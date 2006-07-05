@@ -4,8 +4,8 @@ sr: "0.831.109.268.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/540"
 title: "Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern. In der Fassung von Anhang II zum Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (mit Anlagen)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060401-de-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -46,7 +46,9 @@ Art. 2
 
 Formblätter – Unterrichtung über Rechtsvorschriften – Merkblätter
 
-(1)1 Die Muster für Dokumente, die zur Anwendung der Verordnung und der
+(1)1 Die
+
+Muster für Dokumente, die zur Anwendung der Verordnung und der
 Durchführungsverordnung erforderlich sind, werden von der Verwaltungskommission festgelegt.
 Diese Dokumente können zwischen den Trägern entweder mittels Papiervordrucken
 oder in anderer Form oder mittels genormter elektronischer Nachrichten über Telematikdienste gemäss Titel VIa übermittelt werden. Der Informationsaustausch durch
@@ -101,21 +103,22 @@ legen sind.
 (10) In Anhang 10 sind die Träger oder Stellen aufgeführt, die von den zuständigen
 Behörden insbesondere aufgrund der folgenden Vorschriften bezeichnet worden
 sind:
-a)
 
 2
 
+a)
+
 Verordnung: Artikel 14c, Artikel 14d Absatz 3 und Artikel 17;
+
+b)
+
+Durchführungsverordnung: Artikel 6 Absatz 1, Artikel 8, Artikel 10b, Artikel 11 Absatz 1, Artikel 11a Absatz 1, Artikel 12a, Artikel 13 Absätze 2
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-b)
-Durchführungsverordnung: Artikel 6 Absatz 1, Artikel 8, Artikel 10b, Artikel 11 Absatz 1, Artikel 11a Absatz 1, Artikel 12a, Artikel 13 Absätze 2 und 3,
-Artikel 14 Absätze 1, 2 und 3, Artikel 38 Absatz 1, Artikel 70 Absatz 1, Artikel
-80 Absatz 2, Artikel 81, Artikel 82 Absatz 2, Artikel 85 Absatz 2, Artikel 86 Absatz 2, Artikel 89 Absatz 1, Artikel 91 Absatz 2, Artikel 102 Absatz 2, Artikel
-109, Artikel 110 und Artikel 113 Absatz 2.
+und 3, Artikel 14 Absätze 1, 2 und 3, Artikel 38 Absatz 1, Artikel 70 Absatz 1, Artikel 80 Absatz 2, Artikel 81, Artikel 82 Absatz 2, Artikel 85 Absatz 2, Artikel 86 Absatz 2, Artikel 89 Absatz 1, Artikel 91 Absatz 2, Artikel 102 Absatz 2, Artikel 109, Artikel 110 und Artikel 113 Absatz 2.
 (11) In Anhang 11 sind das System oder die Systeme aufgeführt, die in Artikel 35
 Absatz 2 der Verordnung genannt sind.
 
@@ -148,6 +151,7 @@ Rechtsvorschriften aller anderen Mitgliedstaaten zurückgelegt worden sind. Dies
 Bescheinigung wird auf Antrag der betreffenden Person von dem oder den Trägern
 ausgestellt, die die Rechtsvorschriften anwenden, nach denen die Person diese
 Zeiten zurückgelegt hat.
+
 3
 
 0.831.109.268.11
@@ -747,15 +751,14 @@ iii) so entsprechen einander zweiundzwanzig Tage und ein Monat;
 iv) so entsprechen einander drei Monate, dreizehn Wochen, sechsundsechzig Tage und ein Vierteljahr;
 v) so werden für die Umrechnung der Wochen in Monate und umgekehrt
 die Wochen und Monate in Tage umgerechnet;
-
-15
+vi) so darf die Anwendung der genannten Regeln nicht dazu führen, dass
+als während eines Kalenderjahres insgesamt zurückgelegte Versiche15
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-vi) so darf die Anwendung der genannten Regeln nicht dazu führen, dass
-als während eines Kalenderjahres insgesamt zurückgelegte Versicherungszeiten mehr als zweihundertvierundsechzig Tage oder zweiundfünfzig Wochen oder zwölf Monate oder vier Vierteljahre berücksichtigt werden.
+rungszeiten mehr als zweihundertvierundsechzig Tage oder zweiundfünfzig Wochen oder zwölf Monate oder vier Vierteljahre berücksichtigt werden.
 c)
 
 Handelt es sich bei der betreffenden Person um einen Arbeitnehmer, für den
@@ -823,7 +826,7 @@ ihm gemäss Absatz 1 vorgenommenen Eintragung.
 (5) Die betreffende Person legt bei jedem Antrag auf Sachleistungen die Nachweise
 vor, die nach den Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet sie wohnt,
 für die Gewährung der Sachleistungen erforderlich sind.
-(6) und (7) … 2
+(6) und (7) ... 2
 (8) Der Arbeitnehmer oder Selbstständige oder seine Familienangehörigen haben
 den Träger des Wohnorts von jeder Änderung in ihren Verhältnissen zu unterrichten,
 die den Anspruch auf Sachleistungen ändern kann, insbesondere von jeder Beendigung oder jedem Wechsel der Beschäftigung oder selbstständigen Tätigkeit der
@@ -2131,19 +2134,17 @@ und die beigefügten Unterlagen dem Träger des Mitgliedstaats.
 (3) Stellt der Träger des Mitgliedstaats, unter dessen Rechtsvorschriften der Betroffene zuletzt eine Tätigkeit ausgeübt hat, die die betreffende Berufskrankheit verursachen kann, fest, dass der Betroffene oder seine Hinterbliebenen die Voraussetzungen
 dieser Rechtsvorschriften unter Berücksichtigung des Artikels 57 Absätze 2, 3 und 4
 der Verordnung nicht erfüllen, so wird wie folgt verfahren:
+a)
 
+Der genannte Träger übermittelt die Anzeige und alle beigefügten Unterlagen, einschliesslich der ärztlichen Festlegungen und Gutachten, die der erste
 45
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-a)
-
-Der genannte Träger übermittelt die Anzeige und alle beigefügten Unterlagen, einschliesslich der ärztlichen Festlegungen und Gutachten, die der erste
 Träger veranlasst hat, sowie ein Doppel der in Buchstabe b) genannten Entscheidung unverzüglich dem Träger des Mitgliedstaats, unter dessen Rechtsvorschriften der Betroffene vorher eine Tätigkeit ausgeübt hat, die die
 betreffende Berufskrankheit verursachen kann.
-
 b)
 
 Er unterrichtet die betreffende Person von seiner Entscheidung, wobei er
@@ -2177,25 +2178,27 @@ Aufteilung der Lasten, die durch Geldleistungen bei sklerogener
 Pneumokoniose entstehen
 
 Für die Anwendung des Artikels 57 Absatz 5 der Verordnung gilt folgendes:
-a)
 
 46
+
+a)
 
 Der zuständige Träger des Mitgliedstaats, nach dessen Rechtsvorschriften
 die Geldleistungen gemäss Artikel 57 Absatz 1 der Verordnung gewährt
 werden – im folgenden als «zahlungsbeauftragter Träger» bezeichnet –,
 verwendet ein Formblatt, das insbesondere eine Aufstellung und eine Zusammenfassung aller Versicherungszeiten (Altersversicherung) oder Wohnzeiten enthält, die der Betroffene nach den Rechtsvorschriften jedes der beteiligten Mitgliedstaaten zurückgelegt hat.
 
+b)
+
+Der zahlungsbeauftragte Träger leitet dieses Formblatt sämtlichen Trägern
+der Altersversicherung zu, bei denen der Betroffene in diesen Mitgliedstaaten versichert war; jeder Träger trägt die Versicherungszeiten (Altersversicherung) oder Wohnzeiten, die nach den von ihm anzuwendenden Rechts-
+
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-b)
-
-Der zahlungsbeauftragte Träger leitet dieses Formblatt sämtlichen Trägern
-der Altersversicherung zu, bei denen der Betroffene in diesen Mitgliedstaaten versichert war; jeder Träger trägt die Versicherungszeiten (Altersversicherung) oder Wohnzeiten, die nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegt worden sind, in das Formblatt ein und sendet es an
+vorschriften zurückgelegt worden sind, in das Formblatt ein und sendet es an
 den zahlungsbeauftragten Träger zurück.
-
 c)
 
 Der zahlungsbeauftragte Träger teilt sodann die Lasten zwischen sich und
@@ -2237,6 +2240,7 @@ Voraussetzung der Nachweis, dass die Familienangehörigen überwiegend vom
 Antragsteller unterhalten werden, durch Unterlagen zu erbringen, aus denen die
 regelmässige Übermittlung eines Teils des Arbeitsentgelts oder Arbeitseinkommens
 hervorgeht.
+
 47
 
 0.831.109.268.11
@@ -2640,14 +2644,14 @@ jede Berufstätigkeit, aufgrund deren Familienleistungen auch nach den
 Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet die Familienangehörigen ihren Wohnort haben, geschuldet werden.
 
 Art. 87
-…
+...
 
 Durchführung des Artikels 74 der Verordnung
 Art. 88
 Art. 86 der Durchführungsverordnung gilt für die in Artikel 74 der Verordnung
 genannten arbeitslosen Arbeitnehmer oder Selbstständigen entsprechend.
 Art. 89
-…
+...
 
 56
 
@@ -2863,7 +2867,7 @@ erstattenden Beträge auf andere Weise, insbesondere auf pauschaler Grundlage, e
 auf jede Erstattung zwischen Trägern verzichten.
 
 Art. 98
-…
+...
 
 Gemeinsame Vorschriften für Erstattungen
 Art. 99
@@ -3040,7 +3044,7 @@ Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-(3) …
+(3) ...
 (4) Die Verwaltungskommission setzt auf Vorschlag des Rechnungsausschusses
 den Zeitpunkt fest, der bei der Festlegung der in den Fällen nach Absatz 1 anzuwendenden Umrechnungskurse zu berücksichtigen ist.
 (5) Die in den von Absatz 1 erfassten Fällen anzuwendenden Umrechnungskurse
@@ -3392,99 +3396,62 @@ A. Belgien
 2. Ministre de l’agriculture et des petites et moyennes entreprises, Bruxelles.
 3. Ministre des Pensions, Bruxelles.
 4. Ministre de la Fonction publique, Bruxelles.
-B. Tschechische Republik
-1. Ministerstvo práce a sociálních věcí (Ministerium für Arbeit und Soziale Angelegenheiten), Prag.
-2. Ministerstvo zdravotnictví (Ministerium für Gesundheitswesen), Prag.
-3. Ministerstvo obrany (Ministerium für Verteidigung), Prag.
-4. Ministerstvo vnitra (Ministerium des Innern), Prag.
-5. Ministerstvo spravedlnosti (Ministerium der Justiz), Prag.
-6. Ministerstvo financí (Ministerium der Finanzen), Prag.
-C. Dänemark
+B. Dänemark
 1. Socialministeren, København.
 2. Beskæftigelsesministeriet (Ministerium für Beschäftigung), København.
 3. Indenrigs- og Sundhedsministeriet (Ministerium für innere Angelegenheiten und
 Gesundheit), København.
 4. Finansministeren, København.
-D. Deutschland
+C. Deutschland
 Bundesministerium für Gesundheit und Soziale Sicherung, Bonn.
-E. Estland
-Sotsiaalministeerium (Ministerium für Soziale Angelegenheiten), Tallinn.
+D. Spanien
+Ministro de Trabajo y Asuntos Sociales, Madrid.
+E. Frankreich
+1. Ministre des affaires sociales et de la solidarité nationale, Paris.
+2. Ministre de l’agriculture, Paris.
 F. Griechenland
 1. Minister für Arbeit und soziale Sicherheit, Athen.
-
-13
-
-72
-
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 2. Minister für Gesundheit und Vorsorge, Athen.
 3. Minister für die Handelsmarine, Piräus.
 4. Minister für Verteidigung, Athen.
 5. Minister für Bildung und Glaubensgemeinschaften, Athen.
 6. Minister für Wirtschaft, Athen.
-G. Spanien
-Ministro de Trabajo y Asuntos Sociales, Madrid.
-H. Frankreich
-1. Ministre des affaires sociales et de la solidarité nationale, Paris.
-2. Ministre de l’agriculture, Paris.
-I. Irland
+
+13
+
+72
+
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+G. Irland
 1. Minister for Social and Family Affairs (Minister(in) für soziale und Familienangelegenheiten), Dublin.
 2. Minister for Health and Children (Minister(in) für das Gesundheitswesen und für
 Kinder ), Dublin.
-J. Italien
+H. Italien
 1. Ministero del Lavoro e delle Politiche Sociali, Roma (Ministerium für Arbeit und
 Sozialpolitik, Rom).
 2. Ministero della Salute, Roma (Ministerium für das Gesundheitswesen, Rom).
 3. Ministero della Giustizia, Roma (Justizministerium, Rom).
 4. Ministero dell’Economia e delle Finanze, Roma (Ministerium für Wirtschaft und
 Finanzen, Rom).
-K. Zypern
-1. Υπουργός Εργασίας και Κοινωνικών Ασφαλίσεων (Minister für Arbeit und
-Sozialversicherung), Λευκωσία.
-2. Υπουργός Υγείας (Minister für Gesundheitswesen), Λευκωσία.
-L. Lettland
-Labklājības ministrija (Ministerium für Soziale Sicherheit), Rīga.
-M. Litauen
-1. Socialinės apsaugos ir darbo ministras (Minister für Soziale Sicherheit und Arbeit), Vilnius.
-2. Sveikatos apsaugos ministras (Minister für Gesundheitswesen), Vilnius.
-
-73
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-N. Luxemburg
+I. Luxemburg
 1. Ministre du travail et de la sécurité sociale, Luxembourg.
 2. Ministre de la familie, Luxembourg.
 3. Ministère de la Fonction publique et de la réforme administrative, Luxembourg.
-O. Ungarn
-1. Egészségügyi, Szociális és Családügyi Minisztérium (Ministerium für Gesundheit, Soziales und Familie), Budapest.
-2. Foglalkoztatáspolitikai és Munkaügyi Minisztérium (Ministerium für Beschäftigung und Arbeit), Budapest.
-3. Pénzügyminisztérium (Finanzministerium), Budapest.
-P. Malta
-1. Ministru għall-Politika Socjali (Minister für Sozialpolitik), Valletta.
-2. Ministru tas-Saħħa (Minister für Gesundheitswesen), Valletta.
-Q. Niederlande
+J. Niederlande
 1. Minister van Sociale Zaken en Werkgelegenheid, Den Haag.
 2. Minister van Volksgezondheid, Welzijn, en Sport, Rijswijk.
-R. Österreich
+K. Österreich
 1. Bundesminister für soziale Sicherheit und Generationen, Wien.
 2. Bundesminister für Wirtschaft und Arbeit, Wien.
 3. Sondersysteme für Beamte: Bundesminister für öffentliche Leistung und Sport,
 Wien, beziehungsweise die jeweils betroffene Landesregierung.
-S. Polen
-1. Minister Gospodarki, Pracy i Polityki Społecznej (Minister für Wirtschaft, Arbeit
-und Sozialpolitik), Warschau.
-2. Minister Zdrowia (Minister für Gesundheitswesen), Warschau.
-T. Portugal
+L. Portugal
 1. Ministro do Trabalho e da Solidariedade, Lisboa.
 2. Ministro da Saúde, Lisboa.
 3. Secrétario Regional dos Assuntos Sociais da Regiáo Autónoma da Madeira,
@@ -3493,25 +3460,18 @@ Funchal.
 Angra do Heroísmo.
 5. Ministro das Finanças, Lisboa.
 6. Ministro da Reforma do Estado e da Administração Pública, Lisboa.
-74
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+73
 
 0.831.109.268.11
 
-U. Slowenien
-1. Ministrstvo za delo, družino in socialne zadeve (Ministerium für Arbeit, Familie
-und Soziale Angelegenheiten), Ljubljana.
-2. Ministrstvo za zdravje (Ministerium für Gesundheitswesen), Ljubljana.
-V. Slowakei
-1. Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (Ministerium
-für Arbeit, Soziales und Familie der Slowakischen Republik), Bratislava.
-2. Ministerstvo zdravotníctva Slovenskej republiky (Ministerium für Gesundheitswesen der Slowakischen Republik), Bratislava.
-W. Finnland
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+M. Finnland
 Sosiaali- ja terveysministeriö, Helsinki.
-X. Schweden
+N. Schweden
 Regeringen (Socialdepartementet), Stockholm.
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 1. Secretary of State for Work and Pensions (Minister für Arbeit und Renten), London.
 1a. Secretary of State for Health, London.
 1b. Commissioners of the Inland Revenue or their official representative, London.
@@ -3528,16 +3488,15 @@ Schweiz
 
 14
 
+74
+
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 
-75
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 Anhang 215
 
 Zuständige Träger
@@ -3564,8 +3523,6 @@ des marins
 2. Invalidität
 
 15
-
-76
 
 a)
 
@@ -3596,13 +3553,14 @@ f)
 Invalidität von Personen, die einem Sondersystem unterliegen: Administration des pensions du ministère des finances oder die Dienststelle, die die
 Rentensondersysteme verwaltet
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+75
 
 0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 3. Alter, Tod (Renten):
 a)
@@ -3628,6 +3586,9 @@ e)
 Sondersystem für Beamte: Administration des pensions du ministère des finances oder die Dienststelle, die die Rentensondersysteme verwaltet
 
 4. Arbeitsunfälle
+
+76
+
 a)
 
 Bis zum Ablauf der Revisionsfrist nach dem Gesetz vom 10. April 1971 (Artikel 72)
@@ -3669,15 +3630,14 @@ g)
 System für Angehörige des Militärs und der Gendarmerie: Administration
 des pensions du ministère des finances
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 5. Berufskrankheiten:
 a)
 
 Im Allgemeinen: Fonds des maladies professionelles, Bruxelles
-77
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 b)
 
@@ -3730,15 +3690,15 @@ Für Rentenberechtigte, die einem Sondersystem für Beamte unterliegen:
 Administration des pensions du ministère des finances oder die Dienststelle,
 die die Rentensondersysteme verwaltet
 
-7. Arbeitslosigkeit
-i) Im Allgemeinen: Office national de l’emploi, Bruxelles
-ii) Für Seeleute: Pool des marins de la marine marchande, Anvers
-78
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+77
 
 0.831.109.268.11
 
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+7. Arbeitslosigkeit
+i) Im Allgemeinen: Office national de l’emploi, Bruxelles
+ii) Für Seeleute: Pool des marins de la marine marchande, Anvers
 8. Familienleistungen
 a)
 
@@ -3753,78 +3713,8 @@ c)
 
 System für die ehemals in Belgisch-Kongo und Ruanda-Urundi beschäftigten Personen: Office de sécurité sociale d’outre-mer, Bruxelles
 
-B. Tschechische Republik
+B. Dänemark
 1. Krankheit und Mutterschaft:
-a)
-
-Sachleistungen: die Gesundheitsversicherungsanstalt, bei der die Person versichert ist;
-
-b)
-
-Geldleistungen:
-i) Im Allgemeinen: Česká správa sociálního zabezpečení (die tschechische Sozialversicherungsanstalt Prag und ihre regionalen Einheiten),
-ii) Für Mitglieder der bewaffneten Dienstkräfte:
-– Berufssoldaten: Sozialversicherungsanstalt des Verteidigungsministeriums,
-– Mitglieder des Polizeikorps: Sozialversicherungsanstalt des Innenministeriums,
-– Mitglieder des Gefängnisdienstes: Sozialversicherungsanstalt des
-Justizministeriums,
-– Mitglieder der Zollverwaltung: Sozialversicherungsanstalt des Finanzministeriums.
-
-2. Invalidität, Alter und Tod (Renten):
-a)
-
-Im Allgemeinen: Česká správa sociálního zabezpečení (die tschechische Sozialversicherungsanstalt), Prag;
-
-b)
-
-Für Mitglieder der bewaffneten Dienstkräfte:
-– Berufssoldaten: Sozialversicherungsanstalt des Verteidigungsministeriums,
-– Mitglieder des Polizeikorps: Sozialversicherungsanstalt des Innenministeriums,
-– Mitglieder des Gefängnisdienstes: Sozialversicherungsanstalt des Justizministeriums,
-– Mitglieder der Zollverwaltung: Sozialversicherungsanstalt des Finanzministeriums.
-
-3. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: die Krankenversicherungsanstalt, bei der die Person versichert ist;
-
-b)
-
-Geldleistungen:
-
-79
-
-0.831.109.268.11
-i)
-
-ii)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Im Allgemeinen:
-– Entschädigung bei Arbeitsunfällen und Berufskrankheiten: der Arbeitgeber oder der an seiner Stelle handelnde Versicherer: Česká
-pojišt’ovna a.s. (die tschechische Versicherungsgesellschaft) Kooperativa pojišt’ovna, a.s. (die Versicherungsgesellschaft ‹Kooperativa Inc.›),
-– Renten: Česká správa sociálního zabezpečení (die tschechische
-Sozialversicherungsanstalt), Prag,
-– Kurzfristige Leistungen: Česká správa sociálního zabezpečení (die
-tschechische Sozialversicherungsanstalt Prag und ihre regionalen
-Einheiten),
-Für Mitglieder der bewaffneten Dienstkräfte
-– Berufssoldaten: Sozialversicherungsanstalt des Verteidigungsministeriums, Prag,
-– Mitglieder des Polizeikorps: Sozialversicherungsanstalt des Innenministeriums, Prag,
-– Mitglieder des Gefängnisdienstes: Sozialversicherungsanstalt des
-Justizministeriums, Prag,
-– Mitglieder der Zollverwaltung: Sozialversicherungsanstalt des Finanzministeriums, Prag.
-
-4. Leistungen im Todesfalle: Benannte örtliche Behörden je nach dem Wohn(Aufenthalts-)ort des Betreffenden.
-5. Leistungen bei Arbeitslosigkeit: Arbeitsämter je nach dem Wohn- (Aufenthalts-)
-ort des Betreffenden.
-6. Familienleistungen: Benannte örtliche Behörden je nach dem Wohn- (Aufenthalts-)ort des Betreffenden
-C. Dänemark
-1. Krankheit und Mutterschaft:
-
-80
-
 a)
 
 Sachleistungen:
@@ -3842,10 +3732,6 @@ b)
 Geldleistungen:
 Verwaltung der Gemeinde, in der die betreffende Person wohnt.
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 2. Invalidität
 a)
 
@@ -3862,6 +3748,9 @@ c)
 Ruhegehälter nach dem Beamtenversorgungsrecht: Finansministeriet, Økonomistyrelsen, København
 
 3. Alter und Tod (Renten)
+
+78
+
 a)
 
 Renten nach dem Sozialrentenrecht: Den Sociale Sikringsstyrelse, København
@@ -3870,7 +3759,11 @@ b)
 
 Gesetz über die Arbeitsmarkt-Zusatzrente: Arbejdsmarkedets Tillægspension, Hillerød
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 c)
+
+0.831.109.268.11
 
 Ruhegehälter nach dem Beamtenversorgungsrecht: Finansministeriet, Økonomistyrelsen, København
 
@@ -3899,16 +3792,10 @@ und Gesundheit), København
 6. Arbeitslosigkeit: Arbejdsdirektoratet (Arbeitsverwaltung), København
 7. Familienleistungen (Kindergeld):
 Verwaltung der Gemeinde, in der die betreffende Person wohnt
-D. Deutschland
+C. Deutschland
 Die Zuständigkeit der deutschen Träger richtet sich nach den deutschen Rechtsvorschriften, soweit nachstehend nichts anderes bestimmt ist.
 1. Krankenversicherung
 Bei Anwendung des Artikel 13 Absatz 2 Buchstabe e) der Verordnung
-81
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 a)
 
 Wohnt die betreffende Person im Gebiet der Bundesrepublik Deutschland:
@@ -3928,6 +3815,13 @@ versichert: Träger der Krankenversicherung, bei dem diese Familienangehörigen 
 
 Bei Anwendung des Artikels 25 Absatz 1 der Verordnung: Träger der Krankenversicherung, bei dem der Arbeitslose zu dem Zeitpunkt versichert war, zu dem er das
 Gebiet der Bundesrepublik verliess
+
+79
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Für die Krankenversicherung der Rentenantragsteller und der Rentner sowie deren
 Familienangehörigen nach Titel III Kapitel 1 Abschnitte 4 und 5 der Verordnung:
 Die von der betreffenden Person gewählte Krankenkasse des Wohnorts. Wäre danach eine Allgemeine Ortskrankenkasse zuständig, so gehört die Person der AOK
@@ -3939,7 +3833,7 @@ Versicherung innerhalb dieses Verfahrens und für die Gewährung der Leistungen
 nach der Verordnung
 a)
 
-82
+80
 
 Bei Personen, die ausschliesslich nach den deutschen Rechtsvorschriften
 oder die nach den deutschen Rechtsvorschriften und den Rechtsvorschriften
@@ -3956,16 +3850,7 @@ Mitgliedstaats wohnt: Landesversicherungsanstalt Rheinprovinz, Düsseldorf
 – falls die betreffende Person in Italien oder als italienischer
 Staatsangehöriger im Gebiet eines Nichtmitgliedstaats wohnt:
 Landesversicherungsanstalt Schwaben, Augsburg
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-–
-
-ii)
-
-falls die betreffende Person in Frankreich oder Luxemburg
+– falls die betreffende Person in Frankreich oder Luxemburg
 oder als französischer oder luxemburgischer Staatsangehöriger im Gebiet eines Nichtmitgliedstaats wohnt: Landesversicherungsanstalt Rheinland–Pfalz, Speyer
 – falls die betreffende Person in Dänemark, Finnland oder
 Schweden oder als dänischer, finnischer oder schwedischer
@@ -3973,7 +3858,14 @@ Staatsangehöriger im Gebiet eines Nichtmitgliedstaats wohnt:
 Landesversicherungsanstalt Schleswig-Holstein, Lübeck
 – falls die betreffende Person in Irland oder im Vereinigten Königreich oder als irischer Staatsangehöriger oder Staatsangehöriger des Vereinigten Königreichs im Gebiet eines Nichtmitgliedstaats wohnt: Landesversicherungsanstalt Freie und
 Hansestadt Hamburg, Hamburg
-– falls die betreffende Person in Griechenland oder als griechischer Staatsbürger im Gebiet eines Nichtmitgliedstaats
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+–
+
+falls die betreffende Person in Griechenland oder als griechischer Staatsbürger im Gebiet eines Nichtmitgliedstaats
 wohnt:
 Landesversicherungsanstalt Baden-Württemberg, Karlsruhe
 – falls die betreffende Person in Portugal oder als portugiesischer Staatsangehöriger im Gebiet eines Nichtmitgliedstaats
@@ -3992,20 +3884,11 @@ Landesversicherungsanstalt für das Saarland, Saarbrücken
 – an die Seekasse, Hamburg, entrichtet worden ist oder wenn
 Beiträge für mindestens 60 Monate an die Seekasse (Rentenversicherung der Arbeiter oder der Angestellten), Hamburg,
 entrichtet worden sind: Seekasse, Hamburg
-Wenn der letzte Beitrag zur Rentenversicherung der Angestellten
+ii) Wenn der letzte Beitrag zur Rentenversicherung der Angestellten
 entrichtet worden ist,
 – falls kein Beitrag an die Seekasse, Hamburg, oder zuletzt an
 die Bundesbahnversicherungsanstalt Frankfurt am Main, entrichtet worden ist: Bundesversicherungsanstalt für Angestellte, Berlin
-
-83
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-–
-
-falls ein Beitrag an die Seekasse (Rentenversicherung der Arbeiter oder Angestellten), Hamburg, entrichtet worden ist:
+– falls ein Beitrag an die Seekasse (Rentenversicherung der Arbeiter oder Angestellten), Hamburg, entrichtet worden ist:
 Seekasse, Hamburg
 – falls der letzte Beitrag an die Bahnversicherungsanstalt,
 Frankfurt am Main, entrichtet worden ist: Bahnversicherungsanstalt, Frankfurt am Main
@@ -4013,14 +3896,21 @@ iii) wenn ein Beitrag zur knappschaftlichen Rentenversicherung entrichtet worden
 Bundesknappschaft, Bochum
 b)
 
-84
-
 Bei Personen, die nach den deutschen Rechtsvorschriften und nach den
 Rechtsvorschriften eines oder mehrerer anderer Mitgliedstaaten versichert
 waren oder als versichert galten, sowie bei deren Hinterbliebenen, wenn die
 betreffende Person
 – im Gebiet Deutschlands wohnt oder
-– als deutscher Staatsangehöriger im Gebiet eines Nichtmitgliedstaats
+81
+
+0.831.109.268.11
+–
+
+82
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+als deutscher Staatsangehöriger im Gebiet eines Nichtmitgliedstaats
 wohnt
 i) Wenn der letzte Beitrag nach den deutschen Rechtsvorschriften
 zur Rentenversicherung der Arbeiter entrichtet worden ist,
@@ -4041,16 +3931,7 @@ Mitgliedstaats entrichtete Beitrag an einen dänischen, finnischen oder schwedis
 – falls der letzte nach den Rechtsvorschriften eines anderen
 Mitgliedstaats entrichtete Beitrag an einen irischen Rentenversicherungsträger oder einen Rentenversicherungsträger des
 Vereinigten Königreichs entrichtet worden ist: Landesversicherungsanstalt Freie und Hansestadt Hamburg, Hamburg
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-–
-
-ii)
-
-falls der letzte nach den Rechtsvorschriften eines anderen
+– falls der letzte nach den Rechtsvorschriften eines anderen
 Mitgliedstaats entrichtete Beitrag an einen griechischen Rentenversicherungsträger entrichtet worden ist:
 Landesversicherungsanstalt Baden-Württemberg, Karlsruhe
 – falls der letzte nach den Rechtsvorschriften eines anderen
@@ -4063,6 +3944,11 @@ Rentenversicherungsträger entrichtet worden ist: Landesversicherungsanstalt Obe
 Mitgliedstaats entrichtete Beitrag an einen schweizerischen
 Rentenversicherungsträger entrichtet worden ist:
 Landesversicherungsanstalt Baden-Württemberg, Karlsruhe.
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 Wenn jedoch die betreffende Person im Gebiet Deutschlands im
 Saarland oder als deutscher Staatsangehöriger im Gebiet eines
 Nichtmitgliedstaats wohnt und wenn der letzte nach den deutschen
@@ -4075,7 +3961,7 @@ entrichtete Beitrag
 der deutschen oder ausländischen Seeschifffahrt entrichtet
 worden sind: Seekasse, Hamburg
 – an die Bahnversicherungsanstalt, Frankfurt am Main, entrichtet worden ist: Bahnversicherungsanstalt, Frankfurt am Main
-Wenn der letzte Beitrag zur Rentenversicherung der Angestellten
+ii) Wenn der letzte Beitrag zur Rentenversicherung der Angestellten
 entrichtet worden ist:
 – falls kein Beitrag an die Seekasse, Hamburg, oder zuletzt an
 die Bundesbahnversicherungsanstalt, Frankfurt am Main, entrichtet worden ist: Bundesversicherungsanstalt für Angestellte, Berlin
@@ -4083,13 +3969,6 @@ die Bundesbahnversicherungsanstalt, Frankfurt am Main, entrichtet worden ist: Bu
 Seekasse, Hamburg
 – falls der letzte Beitrag an die Bahnversicherungsanstalt,
 Frankfurt am Main, entrichtet worden ist: Bahnversicherungsanstalt, Frankfurt am Main
-
-85
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 iii) wenn ein Beitrag zur knappschaftlichen Rentenversicherung entrichtet worden ist:
 Bundesknappschaft, Bochum
 c)
@@ -4103,28 +3982,335 @@ Saarland, Saarbrücken
 5. Unfallversicherung (Arbeitsunfälle und Berufskrankheiten): Versicherungsträger,
 der im jeweiligen Fall die gesetzliche Unfallversicherung durchzuführen hat
 6. Leistungen bei Arbeitslosigkeit und Familienleistungen: Bundesanstalt für Arbeit, Nürnberg
-E. Estland
-1. Krankheit und Mutterschaft: Eesti Haigekassa (estnischer Krankenversicherungsfonds), Tallinn.
-2. Invaliditäts-, Alters- und Hinterbliebenenrenten: Sotsiaalkindlustusamet (Sozialversicherungsanstalt),Tallinn.
-3. Arbeitsunfälle und Berufskrankheiten:
+
+83
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+D. Spanien
+1. Alle Systeme, ausser dem System für Seeleute und dem System für Angehörige
+des öffentlichen Dienstes, der Streitkräfte und der Justizbehörden:
 a)
 
-Entschädigung nach dem Zivilgesetzbuch: Arbeitgeber;
+Alle Versicherungsfälle, ausgenommen Arbeitslosigkeit: Direcciones Provinciales del Instituto Nacional de la Seguridad Social
 
 b)
 
-Renten: Sotsiaalkindlustusamet (Sozialversicherungsanstalt), Tallinn.
+Arbeitslosigkeit: Direcciones Provinciales del Instituto Nacional de Empleo
 
-4. Leistungen im Todesfalle: Sotsiaalkindlustusamet (Sozialversicherungsanstalt),
-Tallinn.
-5. Arbeitslosigkeit: Tööturuamet (Arbeitsmarktanstalt), Tallinn.
-6. Familienleistungen: Sotsiaalkindlustusamet (Sozialversicherungsanstalt), Tallinn.
-7. Angelegenheiten im Zusammenhang mit der Zahlung von Sozialversicherungsbeiträgen (Sozialsteuer): Maksuamet (Steuerbehörde), Tallinn.
-F. Griechenland
-1. Krankheit, Mutterschaft
+2. System für Seeleute: Instituto Social de la Marina, Madrid
+3. Für die beitragsunabhängigen Alters- und Invalididätsrenten: Instituto Nacional
+de Servicios Sociales, Madrid
+4. Sondersystem für Angehörige des öffentlichen Dienstes
+a)
+
+Altersruhegehälter, Witwen-/Witwer- und Waisengeld, Ruhegehälter bei Invalidität: Dirección General de Costes de Personal y Pensiones Públicas –
+Ministerio de Economia y Hacienda
+
+b)
+
+Zuerkennung von Zuschlägen wegen schwerer Invalidität und bei Unterhaltspflicht für ein behindertes Kind: Mutualidad General de Funcionarios
+Civiles del Estado, Madrid
+
+5. Sondersystem für Angehörige der Streitkräfte
+a)
+
+Altersruhegehälter, Witwen-/Witwer- und Waisengeld, Ruhegehälter bei Invalidität: Dirección General de Personal, Ministerio de Defensa, Madrid
+
+b)
+
+Zuerkennung eines Ruhegehalts wegen Dienstunfähigkeit, von Leistungen
+wegen schwerer Invalidität und von Familienleistungen bei Unterhaltspflicht
+für ein behindertes Kind: Instituto Social de las Fuerzas Armadas, Madrid
+
+c)
+
+Familienleistungen: Las Direcciones Provinciales del Ministerio de Defensa
+
+6. Sondersystem für Angehörige der Justizbehörden
+a)
+
+Für Versorgungsbezüge bei Alter, Tod (einschliesslich Waisenrenten) und
+Invalidität: Dirección General de Costes de Personal y Pensiones Públicas –
+Ministerio de Economia y Hacienda
+
+b)
+
+Für die Anerkennung von Leistungen bei schwerer Invalidität und Leistungen für ein abhängiges, behindertes Kind: La Mutualidad General Judicial,
+Madrid
+
+E. Frankreich
+1. Bei Anwendung des Artikels 93 Absatz 1 und der Artikel 94 und 95 der Durchführungsverordnung
+A. System für Arbeitnehmer
+
+84
+
+a)
+
+Allgemeines System: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+System für die Landwirtschaft: Caisse centrale de secours mutuels agricoles,
+Paris
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+c)
+
+System für den Bergbau: Caisse autonome nationale de sécurité sociale dans
+les mines, Paris
+
+d)
+
+System für Seeleute: Etablissement national des invalides de la marine, Paris
+
+B. System für Selbstständige
+a)
+
+System für nicht in der Landwirtschaft tätige Selbstständige: Caisse nationale d’assurance maladie et maternité des travailleurs non salariés des professions non agricoles, Saint-Denis
+
+b)
+
+System für die Landwirtschaft:
+Caisse centrale de secours mutuels agricoles, Paris
+Caisse centrale des mutuelles agricoles
+Fédération française des sociétés d’assurance (RAMEX et GAMEX)
+Fédération nationale de la mutualité française
+
+2. Bei Anwendung des Artikels 96 der Durchführungsverordnung
+a)
+
+Allgemeines System: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+System für die Landwirtschaft: Caisse de mutualité sociale agricole
+
+c)
+
+System für den Bergbau: Caisse autonome nationale de sécurité sociale dans
+les mines, Paris
+
+d)
+
+System für Seeleute: Etablissement national des invalides de la marine, Paris
+
+3. Die sonstigen zuständigen Träger sind die in den französischen Rechtsvorschriften benannten Träger
+I. Mutterland
+A. System für Arbeitnehmer
+a)
+
+Allgemeines System:
+i) Krankheit, Mutterschaft, Tod (Sterbegeld): Caisse primaire d’assurance
+maladie
+ii) Invalidität:
+aa) Im Allgemeinen, ohne Paris und den Raum Paris: Caisse primaire
+d’assurance maladie
+Für Paris und den Raum Paris: Caisse régionale d’assurance maladie, Paris
+bb) Sonderregelung nach den Artikeln L 365 bis L 382 des Code de la
+Sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
+iii) Alter:
+aa) Im Allgemeinen, ohne Paris und den Raum Paris: Caisse régionale
+d’assurance maladie (branche vieillesse)
+Für Paris und den Raum Paris: Caisse nationale d’assurance vieillesse des travailleurs salariés, Paris
+
+85
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+bb) Sonderregelung nach den Artikeln L 365 bis L 382 des Code de la
+Sécurité sociale: Caisse régionale d’assurance vieillesse, Strasbourg oder Caisse régionale d’assurance maladie, Strasbourg
+iv) Arbeitsunfall:
+aa) Vorübergehende Erwerbsunfähigkeit: Caisse primaire d’assurance
+maladie
+bb) Dauernde Erwerbsunfähigkeit
+– Renten
+– Unfälle nach dem 31. Dezember 1946: Caisse primaire
+d’assurance maladie
+– Unfälle vor dem 1. Januar 1947: Arbeitgeber oder dessen
+Versicherer
+– Rentenzuschläge
+– Unfälle nach dem 31. Dezember 1946: Caisse primaire
+d’assurance maladie
+– Unfälle vor dem 1. Januar 1947: Caisse des dépôts et consignations
+v) Familienleistungen: Caisse d’allocations familiales
+vi) Arbeitslosigkeit
+– Bei Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
+Wohnorts der betreffenden Person
+– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la region parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
+b)
 
 86
 
+System für die Landwirtschaft
+i) Krankheit, Mutterschaft, Tod (Kapitalabfindung), Familienleistungen:
+Caisse de mutualité sociale agricole
+ii) Invaliditäts- und Altersversicherung sowie Leistungen an den überlebenden Ehegatten: Caisse centrale de secours mutuels agricoles, Paris
+iii) Arbeitsunfall:
+aa) Im Allgemeinen: Arbeitgeber oder dessen Versicherer für Unfälle
+vor dem 1. Juli 1973
+Caisse de mutualité sociale agricole für Unfälle nach dem 30. Juni
+1973
+bb) Bei Rentenzuschlägen: Caisse des dépôts et consignations, Arcueil
+(94), für Unfälle vor dem 1. Juli 1973
+Caisse de mutualité sociale agricole für Unfälle nach dem 30. Juni
+1973
+iv) Arbeitslosigkeit:
+– Bei Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
+Wohnortes der betreffenden Person
+– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la région parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+c)
+
+System für den Bergbau
+i) Krankheit, Mutterschaft, Tod (Sterbegeld): Société de secours minière
+ii) Invalidität, Alter, Tod (Renten): Caisse autonome nationale de sécurité
+sociale dans les mines, Paris
+iii) Arbeitsunfall:
+aa) Vorübergehende Erwerbsunfähigkeit: Société de secours minière
+bb) Dauernde Erwerbsunfähigkeit
+– Renten
+– Unfälle nach dem 31. Dezember 1946: Union régionale des
+sociétés de secours minières
+– Unfälle vor dem 1. Januar 1947: Arbeitgeber oder dessen
+Versicherer
+– Rentenzuschläge
+– Unfälle nach dem 31. Dezember 1946: Union régionale des
+sociétés de secours minières
+– Unfälle vor dem 1. Januar 1947: Caisse des dépôts et consignations
+iv) Familienleistungen: Union régionale des sociétés de secours minières
+v) Arbeitslosigkeit:
+– Bei der Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
+Wohnorts der betreffenden Person
+– Für die Ausstellung der Formulare E 301, E 302, E 303: Agence
+nationale pour l’emploi (service spécialisé pour la sécurité sociale
+des travailleurs migrants), 9, rue Sextius Michel, 75015 Paris
+
+d)
+
+System für die Seeleute
+i) Krankheit, Mutterschaft, Invalidität, Arbeitsunfall, Tod (Sterbegeld)
+und Hinterbliebenenrenten bei Invalidität oder Arbeitsunfall: Section
+«Caisse générale de prévoyance des marins» du quartier des affaires
+maritimes
+ii) Alter, Tod (Renten): Section «Caisse de retraite des marins» du quartier
+des affaires maritimes
+iii) Familienleistungen: Caisse nationale d’allocations familiales des marins
+du commerce bzw. Caisse nationale d’allocations familiales de la pêche
+maritime
+iv) Arbeitslosigkeit:
+– Bei Eintragung als Arbeitssuchender: Für den Wohnort oder den
+Heimathafen zuständiges örtliches Arbeitsamt oder Bureau central
+de la main-d’oeuvre maritime
+– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la région parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
+
+e)
+
+Sondersystem für Beamte
+(Invalidität, Alter, Unfälle und Berufskrankheiten)
+i) Staatsbeamte: Service des pensions du ministère chargé du budget
+
+87
+
+0.831.109.268.11
+ii)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+Bei den Gebietskörperschaften oder im staatlichen Gesundheitswesen
+tätige Beamte: Caisse des dépôts et consignations, Bordeaux Centre
+
+B. System für Selbstständige
+a)
+
+System für nicht in der Landwirtschaft tätige Selbstständige
+i) Krankheit, Mutterschaft: Caisse mutuelle régionale
+ii) Alter:
+aa) System für Handwerker: Caisse nationale de l’organisation autonome d’assurance vieillesse des travailleurs non salariés des professions artisanales (CANCAVA)
+Caisses de base professionnelles ou interprofessionnelles
+bb) System für Handel- und Gewerbetreibende: Caisse nationale de
+l’organisation autonome d’assurance vieillesse des travailleurs non
+salariés des professions industrielles et commerciales (Organic)
+Caisses de base professionnelles ou interprofessionnelles
+cc) System für die freien Berufe: Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL) – Sections professionnelles
+dd) System für Anwälte: Caisse nationale des barreaux français
+(CNBF)
+
+b)
+
+System für die Landwirtschaft
+i) Krankheit, Mutterschaft, Invalidität: Befugter Versicherungsträger, bei
+dem der in der Landwirtschaft tätige Selbstständige versichert ist
+ii) Altersversicherung und Leistungen an den überlebenden Ehegatten:
+Caisse de mutualité sociale agricole
+iii) Unfälle, Arbeitsunfälle und Berufskrankheiten: Zugelassener Träger,
+bei dem der in der Landwirtschaft tätige Selbstständige versichert ist
+Für die Departements Moselle, Bas-Rhin, Haut-Rhin: Caisse d’assurance accidents agricoles
+
+II. Überseeische Departemente
+A. Arbeitnehmer
+(alle Systeme, ausser dem System für Seeleute, und alle Versicherungsfälle, ausgenommen Familienleistungen)
+i)
+
+Im Allgemeinen: Caisse générale de sécurité sociale
+
+ii)
+
+Bei Rentenzulagen aufgrund von Arbeitsunfällen, die sich vor dem 1. Januar
+1952 in den überseeischen Departements ereignet haben: Direction départementale de l’enregistrement
+
+iii) Sondersystem für Beamte
+(Invalidität, Alter, Unfälle und Berufskrankheiten)
+aa) Staatsbeamte: Service des pensions du ministère chargé du budget
+bb) Bei den Gebietskörperschaften oder im staatlichen Gesundheitswesen
+tätige Beamte: Caisse des dépôts et consignations, Bordeaux Centre
+88
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+B. Selbstständige
+i)
+
+Krankheit, Mutterschaft: Caisse mutuelle régionale
+
+ii)
+
+Alter:
+– System für Handwerker: Caisse nationale de l’organisation autonome
+d’assurance vieillesse des travailleurs non salariés des professions artisanales (CANCAVA)
+– System für Handel- und Gewerbetreibende: Caisse interprofessionnelle
+d’assurance vieillesse des industriels et commerçants d’Algérie et
+d’outre-mer (CAVICORG)
+– System für die freien Berufe: Caisse nationale d’assurance vieillesse
+des professions libérales (CNAVPL) – Sections professionnelles
+– System für Anwälte: Caisse nationale des barreaux français (CNBF)
+
+C. Familienleistungen: Caisse d’allocations familiales
+D. System für die Seeleute
+i)
+
+Alle Fälle, ausgenommen Alter und Familienleistungen: Section «Caisse genérale de prévoyance des marins» du quartier des affaires maritimes
+
+ii)
+
+Alter: Section «Caisse de retraite des marins» du quartier des affaires maritimes
+
+iii) Familienleistungen: Caisse d’allocations familiales
+F. Griechenland
+1. Krankheit, Mutterschaft
 a)
 
 Im Allgemeinen: IKA (Institut für Sozialversicherung) oder die Versicherungseinrichtung, der der Arbeitnehmer angehört oder angehörte, Athen
@@ -4136,10 +4322,6 @@ Für Seeleute: Haus der Seeleute, Piräus
 c)
 
 Für die Landwirtschaft: Nationales Versicherungsinstitut für die Landwirtschaft, Athen
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 d)
 
@@ -4156,6 +4338,12 @@ e)
 
 Sonderversorgungsregelung für Studierende höherer und technologischer
 Bildungseinrichtungen: Die höheren und technologischen Bildungseinrichtungen (AEI und TEI), je nach Einzelfall
+
+89
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 2. Invalidität, Alter, Tod (Renten)
 a)
@@ -4215,12 +4403,6 @@ b)
 
 Für die Landwirtschaft: Nationales Versicherungssystem für die Landwirtschaft, Athen
 
-87
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 c)
 
 Für Seeleute: Heimstatt der Seeleute, Piräus
@@ -4231,6 +4413,9 @@ Beamte und ihnen gleichgestellte Personen: Hauptverwaltung «Rechnungswesen», A
 versichert ist oder war
 
 6. Arbeitslosigkeit
+
+90
+
 a)
 
 Im Allgemeinen: Amt für Beschäftigung der Arbeitskräfte, Athen
@@ -4242,326 +4427,11 @@ Für Seeleute: Haus der Seeleute, Piräus
 Für die Arbeitnehmer im Pressebereich: Versicherungskasse der Arbeitnehmer des Pressebereichs, Athen
 Pensionskasse des Personals der Presse von Athen und Saloniki, Athen
 
-G. Spanien
-1. Alle Systeme, ausser dem System für Seeleute und dem System für Angehörige
-des öffentlichen Dienstes, der Streitkräfte und der Justizbehörden:
-a)
-
-Alle Versicherungsfälle, ausgenommen Arbeitslosigkeit: Direcciones Provinciales del Instituto Nacional de la Seguridad Social
-
-b)
-
-Arbeitslosigkeit: Direcciones Provinciales del Instituto Nacional de Empleo
-
-2. System für Seeleute: Instituto Social de la Marina, Madrid
-3. Für die beitragsunabhängigen Alters- und Invalididätsrenten: Instituto Nacional
-de Servicios Sociales, Madrid
-4. Sondersystem für Angehörige des öffentlichen Dienstes
-a)
-
-Altersruhegehälter, Witwen-/Witwer- und Waisengeld, Ruhegehälter bei Invalidität: Dirección General de Costes de Personal y Pensiones Públicas –
-Ministerio de Economia y Hacienda
-
-b)
-
-Zuerkennung von Zuschlägen wegen schwerer Invalidität und bei Unterhaltspflicht für ein behindertes Kind: Mutualidad General de Funcionarios
-Civiles del Estado, Madrid
-
-5. Sondersystem für Angehörige der Streitkräfte
-a)
-
-Altersruhegehälter, Witwen-/Witwer- und Waisengeld, Ruhegehälter bei Invalidität: Dirección General de Personal, Ministerio de Defensa, Madrid
-
-b)
-
-Zuerkennung eines Ruhegehalts wegen Dienstunfähigkeit, von Leistungen
-wegen schwerer Invalidität und von Familienleistungen bei Unterhaltspflicht
-für ein behindertes Kind: Instituto Social de las Fuerzas Armadas, Madrid
-
-c)
-
-Familienleistungen: Las Direcciones Provinciales del Ministerio de Defensa
-
-6. Sondersystem für Angehörige der Justizbehörden
-a)
-
-88
-
-Für Versorgungsbezüge bei Alter, Tod (einschliesslich Waisenrenten) und
-Invalidität: Dirección General de Costes de Personal y Pensiones Públicas –
-Ministerio de Economia y Hacienda
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-b)
-
-0.831.109.268.11
-
-Für die Anerkennung von Leistungen bei schwerer Invalidität und Leistungen für ein abhängiges, behindertes Kind: La Mutualidad General Judicial,
-Madrid
-
-H. Frankreich
-1. Bei Anwendung des Artikels 93 Absatz 1 und der Artikel 94 und 95 der Durchführungsverordnung
-A. System für Arbeitnehmer
-a)
-
-Allgemeines System: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-System für die Landwirtschaft: Caisse centrale de secours mutuels agricoles,
-Paris
-
-c)
-
-System für den Bergbau: Caisse autonome nationale de sécurité sociale dans
-les mines, Paris
-
-d)
-
-System für Seeleute: Etablissement national des invalides de la marine, Paris
-
-B. System für Selbstständige
-a)
-
-System für nicht in der Landwirtschaft tätige Selbstständige: Caisse nationale d’assurance maladie et maternité des travailleurs non salariés des professions non agricoles, Saint-Denis
-
-b)
-
-System für die Landwirtschaft:
-Caisse centrale de secours mutuels agricoles, Paris
-Caisse centrale des mutuelles agricoles
-Fédération française des sociétés d’assurance (RAMEX et GAMEX)
-Fédération nationale de la mutualité française
-
-2. Bei Anwendung des Artikels 96 der Durchführungsverordnung
-a)
-
-Allgemeines System: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-System für die Landwirtschaft: Caisse de mutualité sociale agricole
-
-c)
-
-System für den Bergbau: Caisse autonome nationale de sécurité sociale dans
-les mines, Paris
-
-d)
-
-System für Seeleute: Etablissement national des invalides de la marine, Paris
-
-3. Die sonstigen zuständigen Träger sind die in den französischen Rechtsvorschriften benannten Träger
-I. Mutterland
-A. System für Arbeitnehmer
-a)
-
-Allgemeines System:
-i) Krankheit, Mutterschaft, Tod (Sterbegeld): Caisse primaire d’assurance
-maladie
-
-89
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-ii)
-
-Invalidität:
-aa) Im Allgemeinen, ohne Paris und den Raum Paris: Caisse primaire
-d’assurance maladie
-Für Paris und den Raum Paris: Caisse régionale d’assurance maladie, Paris
-bb) Sonderregelung nach den Artikeln L 365 bis L 382 des Code de la
-Sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
-iii) Alter:
-aa) Im Allgemeinen, ohne Paris und den Raum Paris: Caisse régionale
-d’assurance maladie (branche vieillesse)
-Für Paris und den Raum Paris: Caisse nationale d’assurance vieillesse des travailleurs salariés, Paris
-bb) Sonderregelung nach den Artikeln L 365 bis L 382 des Code de la
-Sécurité sociale: Caisse régionale d’assurance vieillesse, Strasbourg oder Caisse régionale d’assurance maladie, Strasbourg
-iv) Arbeitsunfall:
-aa) Vorübergehende Erwerbsunfähigkeit: Caisse primaire d’assurance
-maladie
-bb) Dauernde Erwerbsunfähigkeit
-– Renten
-– Unfälle nach dem 31. Dezember 1946: Caisse primaire
-d’assurance maladie
-– Unfälle vor dem 1. Januar 1947: Arbeitgeber oder dessen
-Versicherer
-– Rentenzuschläge
-– Unfälle nach dem 31. Dezember 1946: Caisse primaire
-d’assurance maladie
-– Unfälle vor dem 1. Januar 1947: Caisse des dépôts et consignations
-v) Familienleistungen: Caisse d’allocations familiales
-vi) Arbeitslosigkeit
-– Bei Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
-Wohnorts der betreffenden Person
-– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la region parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
-b)
-
-90
-
-System für die Landwirtschaft
-i) Krankheit, Mutterschaft, Tod (Kapitalabfindung), Familienleistungen:
-Caisse de mutualité sociale agricole
-ii) Invaliditäts- und Altersversicherung sowie Leistungen an den überlebenden Ehegatten: Caisse centrale de secours mutuels agricoles, Paris
-iii) Arbeitsunfall:
-aa) Im Allgemeinen: Arbeitgeber oder dessen Versicherer für Unfälle
-vor dem 1. Juli 1973
-Caisse de mutualité sociale agricole für Unfälle nach dem 30. Juni
-1973
-
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-bb) Bei Rentenzuschlägen: Caisse des dépôts et consignations, Arcueil
-(94), für Unfälle vor dem 1. Juli 1973
-Caisse de mutualité sociale agricole für Unfälle nach dem 30. Juni
-1973
-iv) Arbeitslosigkeit:
-– Bei Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
-Wohnortes der betreffenden Person
-– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la région parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
-c)
-
-System für den Bergbau
-i) Krankheit, Mutterschaft, Tod (Sterbegeld): Société de secours minière
-ii) Invalidität, Alter, Tod (Renten): Caisse autonome nationale de sécurité
-sociale dans les mines, Paris
-iii) Arbeitsunfall:
-aa) Vorübergehende Erwerbsunfähigkeit: Société de secours minière
-bb) Dauernde Erwerbsunfähigkeit
-– Renten
-– Unfälle nach dem 31. Dezember 1946: Union régionale des
-sociétés de secours minières
-– Unfälle vor dem 1. Januar 1947: Arbeitgeber oder dessen
-Versicherer
-– Rentenzuschläge
-– Unfälle nach dem 31. Dezember 1946: Union régionale des
-sociétés de secours minières
-– Unfälle vor dem 1. Januar 1947: Caisse des dépôts et consignations
-iv) Familienleistungen: Union régionale des sociétés de secours minières
-v) Arbeitslosigkeit:
-– Bei der Eintragung als Arbeitssuchender: Örtliches Arbeitsamt des
-Wohnorts der betreffenden Person
-– Für die Ausstellung der Formulare E 301, E 302, E 303: Agence
-nationale pour l’emploi (service spécialisé pour la sécurité sociale
-des travailleurs migrants), 9, rue Sextius Michel, 75015 Paris
-
-d)
-
-System für die Seeleute
-i) Krankheit, Mutterschaft, Invalidität, Arbeitsunfall, Tod (Sterbegeld)
-und Hinterbliebenenrenten bei Invalidität oder Arbeitsunfall: Section
-«Caisse générale de prévoyance des marins» du quartier des affaires
-maritimes
-ii) Alter, Tod (Renten): Section «Caisse de retraite des marins» du quartier
-des affaires maritimes
-iii) Familienleistungen: Caisse nationale d’allocations familiales des marins
-du commerce bzw. Caisse nationale d’allocations familiales de la pêche
-maritime
-
-91
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-iv) Arbeitslosigkeit:
-– Bei Eintragung als Arbeitssuchender: Für den Wohnort oder den
-Heimathafen zuständiges örtliches Arbeitsamt oder Bureau central
-de la main-d’oeuvre maritime
-– Für die Ausstellung der Formulare E 301, E 302, E 303: Groupement des ASSEDIC de la région parisienne (GARP), 90, rue Baudin, 92537 Levallois-Perret
-e)
-
-Sondersystem für Beamte
-(Invalidität, Alter, Unfälle und Berufskrankheiten)
-i) Staatsbeamte: Service des pensions du ministère chargé du budget
-ii) Bei den Gebietskörperschaften oder im staatlichen Gesundheitswesen
-tätige Beamte: Caisse des dépôts et consignations, Bordeaux Centre
-
-B. System für Selbstständige
-a)
-
-System für nicht in der Landwirtschaft tätige Selbstständige
-i) Krankheit, Mutterschaft: Caisse mutuelle régionale
-ii) Alter:
-aa) System für Handwerker: Caisse nationale de l’organisation autonome d’assurance vieillesse des travailleurs non salariés des professions artisanales (CANCAVA)
-Caisses de base professionnelles ou interprofessionnelles
-bb) System für Handel- und Gewerbetreibende: Caisse nationale de
-l’organisation autonome d’assurance vieillesse des travailleurs non
-salariés des professions industrielles et commerciales (Organic)
-Caisses de base professionnelles ou interprofessionnelles
-cc) System für die freien Berufe: Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL) – Sections professionnelles
-dd) System für Anwälte: Caisse nationale des barreaux français
-(CNBF)
-
-b)
-
-System für die Landwirtschaft
-i) Krankheit, Mutterschaft, Invalidität: Befugter Versicherungsträger, bei
-dem der in der Landwirtschaft tätige Selbstständige versichert ist
-ii) Altersversicherung und Leistungen an den überlebenden Ehegatten:
-Caisse de mutualité sociale agricole
-iii) Unfälle, Arbeitsunfälle und Berufskrankheiten: Zugelassener Träger,
-bei dem der in der Landwirtschaft tätige Selbstständige versichert ist
-Für die Departements Moselle, Bas-Rhin, Haut-Rhin: Caisse d’assurance accidents agricoles
-
-II. Überseeische Departemente
-A. Arbeitnehmer
-(alle Systeme, ausser dem System für Seeleute, und alle Versicherungsfälle, ausgenommen Familienleistungen)
-92
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-i)
-
-Im Allgemeinen: Caisse générale de sécurité sociale
-
-ii)
-
-Bei Rentenzulagen aufgrund von Arbeitsunfällen, die sich vor dem 1. Januar
-1952 in den überseeischen Departements ereignet haben: Direction départementale de l’enregistrement
-
-iii) Sondersystem für Beamte
-(Invalidität, Alter, Unfälle und Berufskrankheiten)
-aa) Staatsbeamte: Service des pensions du ministère chargé du budget
-bb) Bei den Gebietskörperschaften oder im staatlichen Gesundheitswesen
-tätige Beamte: Caisse des dépôts et consignations, Bordeaux Centre
-B. Selbstständige
-i)
-
-Krankheit, Mutterschaft: Caisse mutuelle régionale
-
-ii)
-
-Alter:
-– System für Handwerker: Caisse nationale de l’organisation autonome
-d’assurance vieillesse des travailleurs non salariés des professions artisanales (CANCAVA)
-– System für Handel- und Gewerbetreibende: Caisse interprofessionnelle
-d’assurance vieillesse des industriels et commerçants d’Algérie et
-d’outre-mer (CAVICORG)
-– System für die freien Berufe: Caisse nationale d’assurance vieillesse
-des professions libérales (CNAVPL) – Sections professionnelles
-– System für Anwälte: Caisse nationale des barreaux français (CNBF)
-
-C. Familienleistungen: Caisse d’allocations familiales
-D. System für die Seeleute
-i)
-
-Alle Fälle, ausgenommen Alter und Familienleistungen: Section «Caisse genérale de prévoyance des marins» du quartier des affaires maritimes
-
-ii)
-
-Alter: Section «Caisse de retraite des marins» du quartier des affaires maritimes
-
-iii) Familienleistungen: Caisse d’allocations familiales
-I. Irland
+G. Irland
 1. Sachleistungen:
 Eastern Health Authority (Gesundheitsbehörde für die Region Ost), Dublin 20
 The Midland Health Board, Tullamore, Co. Offaly
@@ -4571,13 +4441,6 @@ The North-Western Health Board, Manorhamilton, Co. Leitrim
 The South-Eastern Health Board, Kilkenny
 The Southern Health Board, Cork
 The Western Health Board, Galway
-
-93
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 2. Geldleistungen
 a)
 
@@ -4609,12 +4472,9 @@ Andere Geldleistungen:
 Department of Social and Family Affairs
 (Ministerium für soziale Angelegenheiten und Familie)
 
-J. Italien
+H. Italien
 1. Krankheit (einschliesslich Tuberkulose), Mutterschaft
 A. Arbeitnehmer
-
-94
-
 a)
 
 Sachleistungen:
@@ -4624,6 +4484,12 @@ ii) Für bestimmte Gruppen öffentlicher Bediensteter, in der Privatwirtschaft B
 iii) Für Seeleute und fliegendes Personal der Zivilluftfahrt: Ministero della
 sanità – Gebietsmässig zuständiges Gesundheitsamt der Marine oder
 der Luftfahrt
+
+91
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 b)
 
@@ -4636,10 +4502,6 @@ c)
 Bescheinigungen über die Versicherungszeiträume:
 i) Im Allgemeinen: Istituto nazionale della previdenza sociale, Provinzialstellen
 ii) Für Seeleute und fliegendes Personal der Zivilluftfahrt: IPSEMA (Istituto di Previdenza del Settore Marittimo)
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 B. Selbstständige
 Sachleistungen: Unità sanitaria locale, bei der die betreffende Person versichert ist
@@ -4670,6 +4532,9 @@ iii) Gegebenenfalls auch für qualifizierte Arbeitskräfte in der Land- und
 Forstwirtschaft: Ente nazionale di previdenza e assistenza per gli impiegati agricoli
 
 B. Selbstständige (auf Röntgenärzte beschränkt)
+
+92
+
 a)
 
 Sachleistungen: Unità sanitaria locale, bei der die betreffende Person versichert ist
@@ -4680,7 +4545,11 @@ Körperersatzstücke und grössere Hilfsmittel, rechtsmedizinische Leistungen
 und entsprechende Untersuchungen und Bescheinigungen: Istituto nazionale
 per l’assicurazione contro gli infortuni sul lavoro, Provinzialstellen
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 c)
+
+0.831.109.268.11
 
 Geldleistungen: Istituto nazionale per l’assicurazione contro gli infortuni sul
 lavoro, Provinzialstellen
@@ -4695,12 +4564,6 @@ b)
 
 Bei Bühnenarbeitnehmern: Ente nazionale di previdenza ed assistenza per i
 lavoratori dello spettacolo, Roma
-
-95
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 c)
 
@@ -4763,8 +4626,12 @@ consulenti del lavoro
 k)
 
 Für Notare: Cassa nazionale notariato
+93
 
+0.831.109.268.11
 l)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 für Zollagenten:
 Fondo nazionale di previdenza per i lavoratori delle imprese di spedizione
@@ -4775,13 +4642,6 @@ Reedereivertretungen und Schiffsmaklern)
 m) für Biologen:
 Ente Nazionale di previdenza ed assistenza a favore dei biologi (Staatliche
 Vorsorge- und Fürsorgeeinrichtung für Biologen)
-
-96
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 n)
 
 für Agrartechnologen und staatlich geprüfte Landwirte:
@@ -4831,59 +4691,15 @@ Bei Journalisten: Istituto nazionale di previdenza per i giornalisti italiani
 
 7. Beamtenrenten: INPDAP (Istituto nazionale di previdenza per i dipendenti delle
 amministrazioni pubbliche), Roma
-K. Zypern
-1. Sachleistungen: Υπουργείο Υγείας (Ministerium für Gesundheitswesen),
-Λευκωσία.
-2. Geldleistungen: Tμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων (Abteilung Sozialversicherung, Ministerium für Arbeit
-und Sozialversicherung), Λευκωσία.
-L. Lettland
-Die Zuständigkeit der lettischen Träger richtet sich nach den lettischen Rechtsvorschriften, sofern nachstehend nichts anderes bestimmt ist.
-97
+
+94
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-1. Für alle Versicherungsfälle mit Ausnahme von Sachleistungen der Gesundheitsfürsorge: Valsts sociālās apdrošināšanas aģentūra (staatliche Sozialversicherungsanstalt), Rīga.
-2. Sachleistungen der Gesundheitsfürsorge: Valsts obligātās veselības apdrošināšanas aģentūra (staatliche Anstalt für die Sozialpflichtversicherung), Rīga.
-M. Litauen
-1. Krankheit und Mutterschaft:
-a)
-
-Krankheit:
-i) Sachleistungen: Valstybinė ligonių kasa (staatlicher Patientenfonds),
-Vilnius,
-ii) Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (staatliche Sozialversicherungsanstalt);
-
-b)
-
-Mutterschaft:
-i) Sachleistungen: Valstybinė ligonių kasa (staatlicher Patientenfonds),
-Vilnius,
-ii) Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-
-2. Invalidität: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung
-des staatlichen Sozialversicherungsfonds), Vilnius.
-3. Alter, Tod (Renten): Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-4. Arbeitsunfälle, Berufskrankheiten:
-a)
-
-Sachleistungen: Valstybinė ligonių kasa (staatlicher Patientenfonds), Vilnius;
-
-b)
-
-Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-
-5. Leistung im Todesfalle: Savivaldybių Socialinės paramos skyriai (Sozialhilfeämter der Gemeinden).
-6. Arbeitslosigkeit: Respublikinė darbo birža (nationales Arbeitsamt), Vilnius.
-7. Familienleistungen: Savivaldybių Socialinės paramos skyriai (Sozialhilfeämter
-der Gemeinden).
-N. Luxemburg
+I. Luxemburg
 1. Krankheit und Mutterschaft
-
-98
-
 a)
 
 Sachleistungen: zuständige Krankenkasse und/oder Vereinigung der Krankenkassen
@@ -4891,10 +4707,6 @@ Sachleistungen: zuständige Krankenkasse und/oder Vereinigung der Krankenkassen
 b)
 
 Geldleistungen: zuständige Krankenkasse
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 2. Invalidität, Alter, Tod (Renten)
 a)
@@ -4934,77 +4746,7 @@ In allen anderen Fällen von Pflicht- oder freiwilliger Versicherung: Associatio
 6. Sterbegeld
 Bei Anwendung des Artikels 66 der Verordnung: Vereinigung der Krankenkassen,
 Luxembourg
-O. Ungarn
-1. Krankheit und Mutterschaft:
-Sach- und Geldleistungen: Országos Egészségbiztosítási Pénztár (nationaler Krankenversicherungsfonds), Budapest.
-2. Invalidität:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár (nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-3. Alter, Tod (Renten):
-a)
-
-Altersrente – Sozialversicherungszweig: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest;
-
-99
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-b)
-
-Altersrente – privater Zweig: Pénzügyi Szervezetek Állami Felügyelete
-(staatliche Finanzaufsichtsbehörde), Budapest;
-
-c)
-
-Hinterbliebenenrenten: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest;
-
-d)
-
-Beitragsunabhängige Altersbeihilfe: Illetékes helyi önkormányzat (zuständige lokale Verwaltung).
-
-4. Arbeitsunfälle, Berufskrankheiten:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár (nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Geldleistungen – Arbeitsunfälle: Országos Egészségbiztosítási Pénztár (nationaler Krankenversicherungsfonds), Budapest;
-
-c)
-
-sonstige Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-5. Arbeitslosigkeit:
-Geldleistungen: Foglalkoztatási Hivatal (Arbeitsamt), Budapest.
-6. Familie:
-Geldleistungen:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(Zahlstelle für Familienleistungen, wenn der Arbeitgeber über eine solche
-verfügt);
-
-–
-
-Államháztartási Hivatal (Finanzamt);
-
-–
-
-Országos Egészségbiztosítási Pénztár (nationaler Krankenversicherungsfonds).
-
-P. Malta
-1. Geldleistungen: Dipartiment tas-Sigurtà Socjali (Abteilung für soziale Sicherheit), Valletta.
-2. Sachleistungen: Diviżjoni tas- Saħħa (Unterabteilung Gesundheitswesen), Valletta.
-Q. Niederlande
+J. Niederlande
 1. Krankheit und Mutterschaft
 a)
 
@@ -5016,23 +4758,25 @@ Geldleistungen:
 Uitvoeringsinstituut Werknemersverzekeringen, (Durchführungsinstitut für
 Arbeitnehmer-Sozialversicherungen), Amsterdam
 
-100
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 2. Invalidität
 a)
 
 Wenn auch ohne Anwendung der Verordnung und allein schon nach den
 niederländischen Rechtsvorschriften ein Leistungsanspruch besteht:
-i) für Arbeitnehmer: Uitvoeringsinstituut Werknemersverzekeringen,
-(Durchführungsinstitut für Arbeitnehmer-Sozialversicherungen), Amsterdam
-ii) für Selbständige: Uitvoeringsinstituut Werknemersverzekeringen,
-(Durchführungsinstitut für Arbeitnehmer-Sozialversicherungen), Amsterdam
+95
+
+0.831.109.268.11
+i)
+ii)
 
 b)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+für Arbeitnehmer: Uitvoeringsinstituut Werknemersverzekeringen,
+(Durchführungsinstitut für Arbeitnehmer-Sozialversicherungen), Amsterdam
+für Selbständige: Uitvoeringsinstituut Werknemersverzekeringen,
+(Durchführungsinstitut für Arbeitnehmer-Sozialversicherungen), Amsterdam
 
 in den übrigen Fällen:
 für Arbeitnehmer und Selbständige:
@@ -5082,15 +4826,15 @@ an gewährt wird:
 Uitvoeringsinstituut Werknemersverzekeringen, (Durchführungsinstitut für
 Arbeitnehmer-Sozialversicherungen), Amsterdam
 
-101
+K. Österreich
+Sofern nachstehend nichts anderes bestimmt ist, richtet sich die Zuständigkeit der
+österreichischen Träger nach den Bestimmungen der österreichischen Rechtsvorschriften:
+96
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-R. Österreich
-Sofern nachstehend nichts anderes bestimmt ist, richtet sich die Zuständigkeit der
-österreichischen Träger nach den Bestimmungen der österreichischen Rechtsvorschriften:
 1. Krankenversicherung
 a)
 
@@ -5135,12 +4879,6 @@ b)
 Für die Ausstellung der Formulare Nrn. E 301, E 302 und E 303: die für den
 Beschäftigungsort der betreffenden Person zuständige regionale Geschäftsstelle des Arbeitsmarktservice
 
-102
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 4. Familienleistungen
 a)
 
@@ -5151,221 +4889,13 @@ b)
 Karenzgeld: die für den Wohn- oder Aufenthaltsort der betreffenden Person
 zuständige Gebietskrankenkasse
 
-S. Polen
-1. Krankheit und Mutterschaft:
-a)
-
-Sachleistungen: kasa chorych (der Krankheitsfonds, dem die betreffende
-Person angeschlossen ist);
-
-b)
-
-Geldleistungen:
-i) für die Leistungserbringung zuständige Arbeitgeber,
-ii) Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz
-des Arbeitgebers der versicherten Person oder des Selbstständigen während des Versicherungszeitraums und Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher
-Zuständigkeit für den Wohnsitz oder den Aufenthaltsort der versicherten Person nach Ablauf des Versicherungszeitraums,
-iii) regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS) mit
-Zuständigkeit für den Ort, an dem der Landwirt versichert ist.
-
-2. Invalidität, Alter und Tod (Renten):
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte organisatorische Einheiten des Zakład Ubezpieczeń
-Społecznych (Sozialversicherungsanstalt – ZUS);
-
-b)
-
-für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen
-Stellen bestimmter Mitgliedstaaten benannte regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für
-die Landwirtschaft – KRUS);
-
-c)
-
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach
-dem 1. Januar 1999 angetreten haben: besondere Stellen des Verteidigungsministeriums;
-
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst nach dem
-1. Januar 1999 angetreten haben: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-103
+97
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-3. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: kasa chorych (der Krankheitsfonds, dem die betreffende
-Person angeschlossen ist);
-
-b)
-
-Geldleistungen:
-i) im Krankheitsfall:
-– für die Leistungserbringung zuständige Arbeitgeber,
-– Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz des Arbeitgebers der versicherten Person oder des
-Selbstständigen während des Versicherungszeitraums und Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohnsitz
-oder den Aufenthaltsort der versicherten Person nach Ablauf des
-Versicherungszeitraums,
-– Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia
-Społecznego (Sozialversicherungsfonds für die Landwirtschaft –
-KRUS) mit Zuständigkeit für den Ort, an dem der Landwirt versichert ist;
-ii) Invalidität oder Tod des Haushaltsvorstandes:
-– für Arbeitnehmer und Selbstständige (mit Ausnahme selbstständiger Landwirte) und für arbeitslose Hochschulabsolventen, die für
-eine Weiterbildung oder ein Praktikum vorgemerkt sind: für die
-Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-– für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte regionale
-Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego
-(Sozialversicherungsfonds für die Landwirtschaft – KRUS),
-– für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des
-Verteidigungsministeriums,
-– für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999
-angetreten haben: besondere Stellen des Ministeriums für innere
-Angelegenheiten und Verwaltung,
-– für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des
-Justizministeriums,
-– für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-104
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-4. Bestattungsgeld:
-a)
-
-für Arbeitnehmer und Selbstständige (mit Ausnahme selbstständiger Landwirte) sowie für die Arbeitslosen, die Anspruch auf Arbeitslosenunterstützung haben: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohnsitz;
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS) mit Zuständigkeit für den Ort, an dem der Landwirt versichert ist;
-
-c)
-
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst nach dem
-1. Januar 1999 angetreten haben: besondere Stellen des Verteidigungsministeriums;
-
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst nach dem
-1. Januar 1999 angetreten haben: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums;
-
-g)
-
-für Rentner:
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS),
-– besondere Stellen des Verteidigungsministeriums (ehemalige Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach dem
-1. Januar 1999 angetreten haben),
-– besondere Stellen des Ministeriums für innere Angelegenheiten und
-Verwaltung (ehemalige Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für Staatsschutz, Bedienstete des
-Amts für innere Sicherheit und des Amts für Auslandsaufklärung und
-Bedienstete des Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999 angetreten haben),
-– besondere Stellen des Justizministeriums (ehemalige Gefängnisaufseher
-mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999
-angetreten haben),
-– besondere Stellen des Justizministeriums (ehemalige Richter und
-Staatsanwälte);
-
-105
-
-0.831.109.268.11
-h)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-für Personen, die Vorruhestandsleistungen und -beihilfen erhalten: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-5. Arbeitslosigkeit:
-a)
-
-Sachleistungen: kasa chorych (der Krankheitsfonds, dem die betreffende
-Person angeschlossen ist);
-
-b)
-
-Geldleistungen: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-6. Familienleistungen:
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte:
-– für die Leistungserbringung zuständige Arbeitgeber,
-– Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz
-des Arbeitgebers der versicherten Person oder des Selbstständigen;
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft - KRUS) mit Zuständigkeit für den Ort, an dem der Landwirt versichert ist;
-
-c)
-
-für Rentner:
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten benannte regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS),
-– besondere Stellen des Verteidigungsministeriums (ehemalige Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach dem
-1. Januar 1999 angetreten haben),
-– besondere Stellen des Ministeriums für innere Angelegenheiten und
-Verwaltung (ehemalige Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für Staatsschutz, Bedienstete des
-Amts für innere Sicherheit und des Amts für Auslandsaufklärung und
-Bedienstete des Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999 angetreten haben),
-– besondere Stellen des Justizministeriums (ehemalige Gefängnisaufseher
-mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999
-angetreten haben),
-– besondere Stellen des Justizministeriums (ehemalige Richter und
-Staatsanwälte);
-
-106
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-d)
-
-für Arbeitslose: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort;
-
-e)
-
-für andere Personengruppen:
-– ośrodki pomocy społecznej (Sozialhilfezentren) der Gemeinde des
-Wohnorts,
-– powiatowe centra pomocy rodzinie (Familienhilfszentren der Landkreise) mit örtlicher Zuständigkeit für den Wohnort.
-
-T. Portugal
+L. Portugal
 A. Im Allgemeinen:
 I. Mutterland
 1. Krankheit, Mutterschaft, Familienleistungen: Instituto de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança Social, bei dem der
@@ -5398,20 +4928,22 @@ b)
 
 Invalidität, Alter, Tod: Centro de Segurança Social da Madeira, Funchal
 Invalidität, Alter, Tod im Sondersystem der sozialen Sicherheit für Arbeitnehmer in der Landwirtschaft: Centro de Segurança Social da Madeira, Funchal
-107
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 3. Arbeitsunfall und Berufskrankheiten: Centro Nacional de Protecção contra os
 Riscos Profissionais, Lisboa
 4. Leistungen bei Arbeitslosigkeit
 a)
 
-Entgegennahme des Antrags und Prüfung der Beschäftigungsverhältnisse
-(z.B. Feststellung der Beschäftigungszeiten, Klassifizierung der Arbeitslosigkeit, Kontrolle der versicherungsrechtlichen Stellung): Instituto Regional de Emprego: Centro Regional de Emprego, Funchal
+98
 
+Entgegennahme des Antrags und Prüfung der Beschäftigungsverhältnisse
+(z.B. Feststellung der Beschäftigungszeiten, Klassifizierung der Arbeits-
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+losigkeit, Kontrolle der versicherungsrechtlichen Stellung): Instituto Regional de Emprego: Centro Regional de Emprego, Funchal
 b)
 
 Gewährung und Auszahlung der Leistungen bei Arbeitslosigkeit (z. B.
@@ -5453,13 +4985,6 @@ Pecuniárias,bei dem der Betreffende versichert ist.
 5. Leistungen des beitragsfreien Systems der sozialen Sicherheit: Instituto de
 Gestão de Regimes de Segurança Social: Centro de Prestações Pecuniárias des
 Wohnorts des Betreffenden
-
-108
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 B. In Bezug auf Sondersysteme für Beamte:
 1. Krankheit und Mutterschaft:
 –
@@ -5467,7 +4992,12 @@ B. In Bezug auf Sondersysteme für Beamte:
 für Geldleistungen: Generalsekretariat oder entsprechende Stelle oder die
 Abteilung, die in jeder Einrichtung für die Personalverwaltung zuständig ist
 
+99
+
+0.831.109.268.11
 –
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 für Sachleistungen: Direcção-Geral de Protecção social dos Funcionários e
 Agentes administração Pública (ADSE), Lisboa
@@ -5489,252 +5019,7 @@ Geral de Aposentações bei Tod von Pensionsberechtigten, Lisboa
 5. Dienstunfälle, Berufskrankheiten: Generalsekretariat oder entsprechende Stelle
 oder die Abteilung, die in jeder Einrichtung für die Personalverwaltung zuständig ist
 oder Caixa Geral de Aposentações, Lisboa
-U. Slowenien
-1. Geldleistungen:
-a)
-
-Leistungen bei Krankheit und Tod: Zavod za zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens);
-
-b)
-
-Alter, Invalidität und Tod: Zavod za pokojninsko in invalidsko zavarovanje
-Slovenije (Renten- und Invaliditätsversicherungsanstalt Sloweniens);
-
-c)
-
-Arbeitslosigkeit: Zavod Republike Slovenije za zaposlovanje (Arbeitsamt
-Sloweniens);
-
-d)
-
-Familien- und Mutterschaftsleistungen: Center za socialno delo – centralna
-enota Bežigrad (Zentrum für Sozialarbeit – zentrale Einheit Bežigrad).
-
-2. Sachleistungen:
-Krankheit und Mutterschaft: Zavod za zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens).
-V. Slowakei
-1. Krankheit und Mutterschaft:
-A. Geldleistungen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-109
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder des Polizeikorps: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsund Beitragsorganisationen des Polizeikorps im Rahmen des Innenministeriums der Slowakischen Republik)
-
-e)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-f)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-g)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-h)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-B. Sachleistungen: Krankenversicherungsanstalten.
-2. Invalidität:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums der Slowakischen Republik: Ministerstvo vnútra Slovenskej republiky (Innenministerium der Slowakischen Republik), Bratislava;
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-110
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-3. Altersbeihilfen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums der Slowakischen Republik: Ministerstvo vnútra Slovenskej republiky (Innenministerium der Slowakischen Republik), Bratislava;
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-4. Hinterbliebenenbeihilfen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riadite’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riadite’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-111
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-5. Arbeitsunfälle und Berufskrankheiten:
-A. Geldleistungen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder des Polizeikorps: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsund Beitragsorganisationen des Polizeikorps im Rahmen des Innenministeriums der Slowakischen Republik);
-
-e)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-f)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-g)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava.
-
-B. Sachleistungen: Krankenversicherungsanstalten
-6. Leistungen im Todesfalle:
-a)
-
-allgemeine Bestattungsbeihilfen: Bezirksämter;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums der Slowakischen Republik: Rozpočtové a príspevkové organizácie v rámci Ministerstva vnútra Slovenskej republiky (Haushalts- und
-Beitragsorganisationen im Rahmen des Innenministeriums der Slowakischen
-Republik).
-
-7. Arbeitslosigkeit: Národný úrad práce (nationales Arbeitsamt), Bratislava.
-8. Familienleistungen:
-a)
-
-für Arbeitnehmer: Arbeitgeber;
-
-b)
-
-für Selbstständige und Rentner: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-c)
-112
-
-für andere Personen: Bezirksämter.
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-W. Finnland
+M. Finnland
 1. Krankheit und Mutterschaft:
 a)
 
@@ -5763,6 +5048,13 @@ Berufsrenten: der Berufsrententräger, der Renten gewährt und auszahlt
 
 3. Arbeitsunfälle, Berufskrankheiten: der für die Unfallversicherung des Betroffenen zuständige Versicherungsträger
 4. Leistungen im Todesfalle: der für die Zahlung der Leistungen aus der Unfallversicherung zuständige Versicherungsträger
+
+100
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 5. Arbeitslosigkeit:
 a)
 
@@ -5775,7 +5067,7 @@ Einkommensabhängiges System: die zuständige Arbeitslosenversicherung
 
 6. Familienleistungen: Kansaneläkelaitos, Helsinki
 7. Besondere beitragsfreie Leistungen: Kansaneläkelaitos, Helsinki
-X. Schweden
+N. Schweden
 1. Für alle Versicherungsfälle mit Ausnahme von Leistungen bei Arbeitslosigkeit:
 a)
 
@@ -5792,12 +5084,7 @@ Für die Anwendung der Artikel 35 bis 59 der Durchführungsverordnung in
 bezug auf Personen, die keinen Wohnsitz in Schweden haben: Stockholms
 läns allmänna försäkringskassa, utlandsavdelningen
 
-113
-
-0.831.109.268.11
 d)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Für die Anwendung der Artikel 60 bis 77 der Durchführungsverordnung in
 bezug auf Personen, mit Ausnahme von Seeleuten, die keinen Wohnsitz in
@@ -5811,7 +5098,7 @@ die Sozialversicherungsanstalt an dem Ort, an dem sich der Arbeitsunfall ereigne
 Stockholms läns allmänna försäkringskassa, utlandsavdelningen
 
 2. Für Leistungen bei Arbeitslosigkeit: Arbetsmarknadsstyrelsen
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 1. Sachleistungen
 –
 
@@ -5837,6 +5124,12 @@ Entwicklung), Belfast
 Principal Secretary, Social Affairs (Hauptsekretär, soziale Angelegenheiten),
 Gibraltar
 
+101
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 3. Familienleistungen
 –
 
@@ -5861,13 +5154,6 @@ Schweiz
 1. Krankheit und Mutterschaft:
 Versicherer nach dem Bundesgesetz über die Krankenversicherung, bei dem die
 betreffende Person versichert ist
-
-114
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 2. Invalidität:
 a)
 
@@ -5904,10 +5190,15 @@ versichert ist
 
 5. Arbeitslosigkeit:
 a)
+102
 
 Bei Vollarbeitslosigkeit: Vom Arbeitnehmer gewählte Arbeitslosenkasse
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 b)
+
+0.831.109.268.11
 
 Bei Teilarbeitslosigkeit: Vom Arbeitgeber gewählte Arbeitslosenkasse
 
@@ -5924,7 +5215,7 @@ Kantonale Regelungen:
 i) Arbeitnehmer: Familienausgleichskasse, der der Arbeitgeber angeschlossen ist, oder der Arbeitgeber
 ii) Selbstständige: Vom Kanton bestimmter Träger
 
-115
+103
 
 0.831.109.268.11
 
@@ -5978,27 +5269,27 @@ d)
 Invalidität der Personen, die dem System der sozialen Sicherheit in Übersee
 unterliegen: Office de sécurité sociale d’outre-mer, Bruxelles
 
-16
-
-116
-
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 e)
 
 Invalidität der ehemals in Belgisch-Kongo und Ruanda-Urundi beschäftigten
 Personen: Office de sécurité sociale d’outre-mer, Bruxelles
 
+16
+
+104
+
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 f)
 
-Invalidität von Personen, die einem Sondersystem für Beame unterliegen:
-Administration des pensions du Ministère des Finances oder die Dienststelle, die die Rentensondersysteme verwaltet
+0.831.109.268.11
+
+Invalidität von Personen, die einem Sondersystem für Beamte unterliegen:
+Administration des pensions du Ministère des Finances oder die Dienststelle,
+die die Rentensondersysteme verwaltet
 
 3. Alter, Tod (Renten):
 a)
@@ -6059,7 +5350,8 @@ Selbstständige: Institut national d’assurances sociales pour travailleurs ind
 c)
 
 Für die ehemals in Belgisch-Kongo und Ruanda-Urundi beschäftigten Personen: Office de sécurité sociale d’outre-mer, Bruxelles
-117
+
+105
 
 0.831.109.268.11
 
@@ -6073,35 +5365,7 @@ Versicherungseinrichtungen
 Office de sécurité sociale d’outre-mer, Bruxelles
 3. Berufskrankheit: Fonds des maladies professionnelles, Bruxelles
 Office de sécurité sociale d’outre-mer, Bruxelles
-B. Tschechische Republik
-1. Sachleistungen: Krankenversicherungsanstalt (nach Wahl).
-2. Geldleistungen:
-a)
-
-Krankheit und Mutterschaft: Česká správa sociálního zabezpečení (die
-tschechische Sozialversicherungsanstalt Prag und ihre regionalen Stellen);
-
-b)
-
-Invalidität, Alter, Tod (Renten): Česká správa sociálního zabezpečení (die
-tschechische Sozialversicherungsanstalt Prag und ihre regionalen Stellen);
-
-c)
-
-Arbeitsunfälle und Berufskrankheiten: Česká správa sociálního zabezpečení
-(die tschechische Sozialversicherungsanstalt Prag und ihre regionalen Stellen);
-
-d)
-
-Arbeitslosigkeit: Zuständiges Arbeitsamt je nach dem Wohn- (Aufenthalts-)
-ort der betreffenden Person;
-
-e)
-
-Familien- und sonstige Leistungen: Benannte gemeindliche Behörden des
-Wohn- (Aufenthalts-)ortes der betreffenden Person.
-
-C. Dänemark
+B. Dänemark
 I. Träger des Wohnorts
 a)
 
@@ -6124,12 +5388,6 @@ København
 ii) Gesetz über die Arbeitsmarkt-Zusatzrente: Arbejdsmarkedets
 Tillægspension, Hillerød
 
-118
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 d)
 
 Abeitsunfälle und Berufskrankheiten:
@@ -6146,12 +5404,21 @@ und Gesundheit), København
 II. Träger des Aufenthaltsorts
 a)
 
+106
+
 Krankheit und Mutterschaft:
 i) bei Anwendung der Artikel 19a, 20, 21 und 31 der Durchführungsverordnung:
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+ii)
+
+0.831.109.268.11
+
 zuständige ‚amtskommune’ (Landkreisamt). In Kopenhagen: ‚Borgerrepræsentationen’ (Stadtrat). In Frederiksberg: ‚kommunalbestyrelsen’
 (Gemeindeverwaltung). Bei Krankenhausbehandlung in Kopenhagen
 und Frederiksberg: ‚Hovedstadens Sygehusfællesskab’ (Hauptstädtische Krankenhausgesellschaft)
-ii) bei Anwendung des Artikels 24 der Durchführungsverordnung:
+bei Anwendung des Artikels 24 der Durchführungsverordnung:
 Verwaltung der Gemeinde, in der die betreffende Person wohnt.
 
 b)
@@ -6169,18 +5436,11 @@ i) Bei Anwendung von Titel IV Kapitel 6 der Durchführungsverordnung,
 ausgenommen Artikel 83: Zuständige Arbeitslosenkasse
 ii) Bei Anwendung des Artikels 83 der Durchführungsverordnung: Örtliches Arbeitsamt
 
-D. Deutschland
+C. Deutschland
 1. In allen Fällen: Die Krankenkasse des Wohn- oder Aufenthaltsorts, die von der
 betreffenden Person gewählt wird
 2. Unfallversicherung:
 In allen Fällen: Hauptverband der gewerblichen Berufsgenossenschaften, St. Augustin
-
-119
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 3. Rentenversicherung:
 a)
 
@@ -6193,6 +5453,13 @@ iii) Im Verhältnis zu Italien: Landesversicherungsanstalt Schwaben, Augsburg
 iv) Im Verhältnis zu Luxemburg: Landesversicherungsanstalt RheinlandPfalz, Speyer im Verhältnis zu Griechenland: Landesversicherungsanstalt Württemberg, Stuttgart
 v) Im Verhältnis zu den Niederlanden: Landesversicherungsanstalt Westfalen, Münster
 vi) Im Verhältnis zu Dänemark, Finnland und Schweden: Landesversicherungsanstalt Schleswig-Holstein, Lübeck
+
+107
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 vii) Im Verhältnis zu Irland und zum Vereinigten Königreich: Landesversicherungsanstalt Freie und Hansestadt Hamburg, Hamburg
 viii) im Verhältnis zu Griechenland:
 Landesversicherungsanstalt Baden-Württemberg, Karlsruhe
@@ -6218,21 +5485,7 @@ Knappschaftliche Rentenversicherung: Bundesknappschaft, Bochum
 4. Alterssicherung der Landwirte: Gesamtverband der landwirtschaftlichen Alterskassen
 5. Leistungen bei Arbeitslosigkeit und Familienleistungen: Für den Wohnort oder
 den Aufenthaltsort der betreffenden Person zuständiges Arbeitsamt
-E. Estland
-1. Krankheit und Mutterschaft: Eesti Haigekassa (Estnischer Krankenversicherungsfonds).
-2. Invaliditäts-, Alters- und Hinterbliebenenrenten, Leistungen bei Tod und Familienleistungen: Sotsiaalkindlustusamet (Sozialversicherungsanstalt).
-3. Arbeitslosigkeit: das örtliche Arbeitsamt.
-120
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-F. Griechenland
-1. Arbeitslosigkeit, Familienbeihilfen: Amt für Beschäftigung der Arbeitskräfte,
-Athen
-2. Sonstige Leistungen: IKA, Athen
-G. Spanien
+D. Spanien
 1. Sachleistungen:
 a)
 
@@ -6259,14 +5512,20 @@ c)
 Arbeitslosigkeit, ausgenommen von Seeleuten: Direcciones Provinciales del
 Instituto Nacional de Empleo
 
-H. Frankreich
+E. Frankreich
 I. Mutterland
 A. System für Arbeitnehmer
 1. Andere Fälle als Arbeitslosigkeit und Familienleistungen:
 a)
 
+108
+
 Im Allgemeinen: Caisse primaire d’assurance maladie des Wohnorts oder
 des Aufenthaltsorts
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
 
 b)
 
@@ -6282,16 +5541,10 @@ d’assurance maladie
 Für Paris und den Raum Paris: Caisse régionale d’assurance maladie, Paris
 bb) Sonderregelung nach den Artikeln L 365 bis L 382 des Code de la
 Sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
-
-121
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 ii) Landwirtschaftliches System: Caisse de mutualité sociale agricole
 iii) Bergbauystem: Caisse autonome nationale de sécurité sociale dans les
 mines, Paris
+
 d)
 
 Bei Anwendung des Artikels 36 der Durchführungsverordnung, wenn es
@@ -6325,11 +5578,16 @@ a)
 
 Bei Anwendung der Artikel 80 und 81 sowie des Artikels 82 Absatz 2 der
 Durchführungsverordnung: Direction départementale du travail et de la
+109
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 main-d’œuvre des Ortes, an dem die Beschäftigung ausgeübt wurde, für die
 die Bescheinigung beantragt wird
 Örtliche Abteilung des staatlichen Arbeitsamts
 Gemeindeverwaltung des Wohnorts der Familienangehörigen
-
 b)
 
 Bei Anwendung des Artikels 83 Absätze 1 und 2 sowie des Artikels 97 der
@@ -6344,13 +5602,7 @@ commerce (ASSEDIC) des Wohnorts der betreffenden Person
 ii) Kurzarbeit: Direction départementale du travail de la main-d’œuvre des
 Beschäftigungsorts der betreffenden Person
 
-122
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 d)
-
-0.831.109.268.11
 
 Bei Anwendung des Artikels 89 der Durchführungsverordnung: Direction
 départementale du travail de la main-d’œuvre
@@ -6390,9 +5642,15 @@ Landwirtschaftliches System: Caisse nationale d’assurance vieillesse mutuelle 
 C. System der Seeleute
 a)
 
+110
+
 Bei Anwendung des Artikels 27 der Verordnung, wenn es sich um das System der Seeleute handelt: Section «Caisse générale de prévoyance des marins» du quartier des affaires maritimes
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 b)
+
+0.831.109.268.11
 
 Bei Anwendung des Artikels 35 der Durchführungsverordnung: Section
 «Caisse générale de prévoyance des marins» du quartier des affaires maritimes
@@ -6402,13 +5660,6 @@ II. Überseeische Departements
 A. System für Arbeitnehmer
 Andere Fälle als Familienleistungen:
 Im Allgemeinen: Caisse générale de sécurité sociale
-
-123
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 B. System für Selbstständige
 a)
 
@@ -6438,7 +5689,18 @@ Altersrenten: Section «Caisse de retraite des marins» du quartier des affaires
 maritimes
 
 D. Familienleistungen: Caisse d’allocations familiales des Wohnorts der betreffenden Person
-I. Irland
+F. Griechenland
+1. Arbeitslosigkeit, Familienbeihilfen: Amt für Beschäftigung der Arbeitskräfte,
+Athen
+2. Sonstige Leistungen: IKA, Athen
+
+111
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+G. Irland
 1. Sachleistungen:
 Eastern Regional Health Authority (Gesundheitsbehörde für die Region Ost),
 Dublin 20
@@ -6462,10 +5724,6 @@ Alter und Tod (Renten):
 Department of Social and Family Affairs
 (Ministerium für soziale Angelegenheiten und Familie)
 
-124
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 c)
 
 Familienleistungen:
@@ -6484,9 +5742,7 @@ Andere Geldleistungen:
 Department of Social and Family Affairs
 (Ministerium für soziale Angelegenheiten und Familie)
 
-0.831.109.268.11
-
-J. Italien
+H. Italien
 1. Krankheit (einschliesslich Tuberkulose), Mutterschaft:
 A. Arbeitnehmer
 a)
@@ -6502,6 +5758,12 @@ b)
 Geldleistungen:
 i) Im Allgemeinen: Istituto nazionale della previdenza sociale, Provinzialstellen
 ii) Für Seeleute und fliegendes Personal der Zivilluftfahrt: IPSEMA (Istituto di Previdenza del Settore Marittimo )
+
+112
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
 
 B. Selbstständige
 Sachleistungen: Zuständige Unità sanitaria locale
@@ -6519,12 +5781,6 @@ der Luftfahrt
 Körperersatzstücke und grössere Hilfsmittel, rechtsmedizinische Leistungen
 und diesbezügliche Untersuchungen und Bescheinigungen sowie Sachleistungen: Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro,
 Provinzialstellen
-
-125
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 B. Selbstständige (auf Röntgenärzte beschränkt)
 a)
@@ -6577,7 +5833,13 @@ Für Tierärzte: Ente nazionale di previdenza ed assistenza veterinari
 
 d)
 
-…
+...
+
+113
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 e)
 
@@ -6613,12 +5875,6 @@ l)
 
 Für Zollagenten: Fondo di previdenza a favore degli spedizionieri doganali
 
-126
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 4. Sterbegeld: Istituto nazionale della previdenza sociale, Provinzialstellen
 Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro, Provinzialstellen
 Cassa marittima
@@ -6642,51 +5898,7 @@ b)
 Bei Journalisten: Istituto nazionale di previdenza per i giornalisti italiani
 «G. Amendola», Roma
 
-K. Zypern
-1. Sachleistungen: Υπουργείο Υγείας (Gesundheitsministerium), Λευκωσία.
-2. Geldleistungen: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων, (Abteilung Sozialversicherung, Ministerium für Arbeit
-und Sozialversicherung), Λευκωσία.
-L. Lettland
-1. Für alle Versicherungsfälle mit Ausnahme von Sachleistungen der Gesundheitsfürsorge: Valsts sociālās apdrošināšanas aģentūra (Staatliche Sozialversicherungsanstalt), Rīga.
-2. Sachleistungen der Gesundheitsfürsorge: Valsts obligātās veselības apdrošināšanas aģentūra (Staatliche Anstalt für die Krankenpflichtversicherung), Rīga.
-M. Litauen
-1. Krankheit und Mutterschaft:
-a)
-
-Krankheit:
-i) Sachleistungen: Teritorinės ligonių kasos (Örtlicher Patientenfonds),
-ii) Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds);
-
-b)
-
-Mutterschaft:
-i) Sachleistungen: Teritorinės ligonių kasos (Örtlicher Patientenfonds),
-ii) Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-
-127
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-2. Invalidität: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung
-des staatlichen Sozialversicherungsfonds), Vilnius.
-3. Alter, Tod (Renten): Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-4. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: Teritorinės ligonių kasos (Örtlicher Patientenfonds);
-
-b)
-
-Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-
-5. Leistung im Todesfall: Savivaldybių Socialinės paramos skyriai (Sozialhilfeämter der Gemeinden).
-6. Arbeitslosigkeit: Respublikinė darbo birža (Nationales Arbeitsamt), Vilnius.
-7. Familienleistungen: Savivaldybių Socialinės paramos skyriai (Sozialhilfeämter
-der Gemeinden).
-N. Luxemburg
+I. Luxemburg
 1. Krankheit, Mutterschaft
 a)
 
@@ -6697,6 +5909,12 @@ und/oder Vereinigung der Krankenkassen
 b)
 
 Bei Anwendung des Artikels 27 der Verordnung: Die nach den luxemburgischen Rechtsvorschriften für die luxemburgische Teilrente zuständige Krankenkasse und/oder Vereinigung der Krankenkassen
+
+114
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
 
 2. Invalidität, Alter, Tod (Renten):
 a)
@@ -6724,169 +5942,15 @@ Für die Sondersysteme des öffentlichen Sektors: Der zuständige Rentenversiche
 3. Arbeitsunfall und Berufskrankheit:
 a)
 
-128
-
 Für Arbeitnehmer und Selbstständige in Land- und Forstwirtschaft: Association d’assurance contre les accidents, section agricole et forestière, Luxembourg
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 b)
-
-0.831.109.268.11
 
 In allen anderen Fällen von Pflicht- oder freiwilliger Versicherung: Association d’assurance contre les accidents, section industrielle, Luxembourg
 
 4. Arbeitslosigkeit: Administration de l’emploi, Luxembourg
 5. Familienleistungen: Caisse nationale des prestations familiales, Luxembourg
-O. Ungarn
-I. Träger des Wohnorts
-1. Krankheit und Mutterschaft:
-Sach- und Geldleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds).
-2. Invalidität:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds);
-
-b)
-
-Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung).
-
-3. Alter, Tod (Renten):
-a)
-
-Altersrente – Sozialversicherungszweig: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung);
-
-b)
-
-Altersrente – privater Zweig: Pénzügyi Szervezetek Állami Felügyelete
-(Staatliche Finanzaufsichtsbehörde), Budapest;
-
-c)
-
-Hinterbliebenenrenten: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung);
-
-d)
-
-beitragsunabhängige Altersbeihilfe: Illetékes helyi önkormányzat (zuständige lokale Verwaltung).
-
-4. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds);
-
-b)
-
-Geldleistungen – Arbeitsunfälle: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-c)
-
-Sonstige Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung).
-
-5. Arbeitslosigkeit:
-Geldleistungen: Foglalkoztatási Hivatal megyei munkaügyi központja (Kreisbüro
-des Arbeitsamtes).
-
-129
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-6. Familie:
-Geldleistungen:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(Zahlstelle für Familienleistungen, wenn der Arbeitgeber über eine solche
-verfügt);
-
-–
-
-Területi Államháztartás–i Hivatal (Regionales Amt für öffentliche Finanzen);
-
-–
-
-Egészségbiztosítási Országos Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-
-II. Träger des Aufenthaltsorts
-1. Krankheit und Mutterschaft:
-Sach- und Geldleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds).
-2. Invalidität:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds);
-
-b)
-
-Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung).
-
-3. Alter, Tod (Renten):
-a)
-
-Altersrente – Sozialversicherungszweig: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung);
-
-b)
-
-Altersrente – privater Zweig: Pénzügyi Szervezetek Állami Felügyelete
-(Staatliche Finanzaufsichtsbehörde), Budapest;
-
-c)
-
-Hinterbliebenenrenten: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung);
-
-d)
-
-beitragsunabhängige Altersbeihilfe: Illetékes helyi önkormányzat (zuständige lokale Verwaltung).
-
-4. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Kreisbüro des nationalen Krankenversicherungsfonds);
-
-b)
-
-Geldleistungen – Lohn- oder Gehaltsfortzahlung bei Unfall: Országos
-Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-c)
-
-Sonstige Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung).
-
-130
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-5. Arbeitslosigkeit:
-Geldleistungen: Foglalkoztatási Hivatal megyei munkaügyi központja (Kreisbüro
-des Arbeitsamtes).
-6. Familienleistungen:
-Geldleistungen:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(Zahlstelle für Familienleistungen, wenn der Arbeitgeber über eine solche
-verfügt);
-
-–
-
-Területi Államháztartási Hivatal (Regionales Amt für öffentliche Finanzen);
-
-–
-
-Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-
-P. Malta
-1. Geldleistungen: Dipartiment tas-Sigurta’ Socjali (Ministerium für soziale Sicherheit), Valletta.
-2. Sachleistungen: Diviżjoni tas-Saħħa (Abteilung Gesundheitswesen), Valletta.
-Q. Niederlande
+J. Niederlande
 1. Krankheit, Mutterschaft, Arbeitsunfall, Berufskrankheit:
 a)
 
@@ -6908,17 +5972,16 @@ wenn ohne Anwendung der Verordnung allein schon nach den niederländischen Recht
 Uitvoeringsinstituut Werknemersverzekeringen (Durchführungsinstitut für
 Arbeitnehmer-Sozialversicherungen), Amsterdam
 
+115
+
+0.831.109.268.11
 b)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 in allen anderen Fällen:
 Uitvoeringsinstituut Werknemersverzekeringen (Durchführungsinstitut für
 Arbeitnehmer-Sozialversicherungen), Amsterdam
-
-131
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 3. Alter, Tod (Renten):
 Bei Anwendung des Artikels 36 der Durchführungsverordnung
@@ -6940,11 +6003,13 @@ Uitvoeringsinstituut Werknemersverzekeringen (Durchführungsinstitut für Arbeit
 5. Familienbeihilfen:
 Bei Anwendung der Artikel 73 und 74 der Verordnung: Districtskantoor van de
 Sociale Verzekeringsbank, in dessen Bezirk die Familienangehörigen wohnen
-R. Österreich
+K. Österreich
 1. Krankenversicherung:
 a)
 
 b)
+
+116
 
 Für die Anwendung des
 i) Artikels 27 der Verordnung: der zuständige Träger
@@ -6960,16 +6025,14 @@ iii) bei Behandlung in einer anderen Krankenanstalt, die von dem am
 Wirtschaftskammer Österreich erfasst ist, der für diese Krankenanstalten eingerichtete Fonds
 iv) bei Inanspruchnahme einer In-vitro-Fertilisation, der Fonds zur Mitfinanzierung der In-vitro-Fertilisation, Wien
 
-2. Rentenversicherung:
-a)
-
-132
-
-sofern die betreffende Person den österreichischen Rechtsvorschriften unterlag, mit Ausnahme der Anwendung von Artikel 53 der Durchführungsverordnung: der zuständige Träger
-
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
+
+2. Rentenversicherung:
+a)
+
+sofern die betreffende Person den österreichischen Rechtsvorschriften unterlag, mit Ausnahme der Anwendung von Artikel 53 der Durchführungsverordnung: der zuständige Träger
 
 b)
 
@@ -7013,244 +6076,13 @@ b)
 Karenzgeld: die für den Wohn- oder Aufenthaltsort der betreffenden Person
 zuständige Gebietskrankenkasse
 
-S. Polen
-1. Krankheit und Mutterschaft:
-a)
-
-Sachleistungen: kasa chorych (Krankenkasse), der die betreffende Person
-angeschlossen ist;
-
-b)
-
-Geldleistungen:
-i) für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger
-Landwirte: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozi133
+117
 
 0.831.109.268.11
-
-ii)
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-alversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den
-Wohn- oder Aufenthaltsort,
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte – KRUS) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-2. Invalidität, Alter und Tod (Renten):
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń
-Społecznych (Sozialversicherungsanstalt – ZUS);
-
-b)
-
-für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen
-Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der
-Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für
-Landwirte – KRUS);
-
-c)
-
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach
-dem 1. Januar 1999 angetreten haben: besondere Stellen des Verteidigungsministeriums;
-
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst nach dem
-1. Januar 1999 angetreten haben: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-3. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-Sachleistungen: kasa chorych (Krankenkasse, der die betreffende Person angeschlossen ist);
-
-b)
-
-Geldleistungen:
-i) im Krankheitsfall:
-– Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohnoder Aufenthaltsort,
-– Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia
-Społecznego (Sozialversicherungsfonds für Landwirte – KRUS)
-mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort,
-ii) Invalidität oder Tod des Haushaltsvorstands:
-– Arbeitnehmer und Selbstständige (mit Ausnahme selbstständiger
-Landwirte) und für arbeitslose Hochschulabsolventen, die für eine
-Weiterbildung oder ein Praktikum vorgemerkt sind: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitglied-
-
-134
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-–
-
-–
-–
-
-–
-–
-
-0.831.109.268.11
-
-staaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige regionale
-Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego
-(Sozialversicherungsfonds für Landwirte – KRUS),
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des
-Verteidigungsministeriums,
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach dem 1. Januar 1999
-angetreten haben: besondere Stellen des Ministeriums für innere
-Angelegenheiten und Verwaltung,
-für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des
-Justizministeriums,
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-4. Bestattungsgeld:
-a)
-
-Arbeitnehmer und Selbstständige (mit Ausnahme selbstständiger Landwirte)
-sowie für Arbeitslose, die Anspruch auf Arbeitslosenunterstützung haben:
-Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohnort;
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte –
-KRUS) mit örtlicher Zuständigkeit für den Ort, an dem der Landwirt versichert ist;
-
-c)
-
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach
-dem 1. Januar 1999 angetreten haben: besondere Stellen des Verteidigungsministeriums;
-
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnisaufseher mit Ausnahme derjenigen, die ihren Dienst nach dem
-1. Januar 1999 angetreten haben: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums;
-
-g)
-
-für Rentner:
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-135
-
-0.831.109.268.11
-–
-
-–
-–
-
-–
-–
-h)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS),
-besondere Stellen des Verteidigungsministeriums (ehemalige Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach dem
-1. Januar 1999 angetreten haben),
-besondere Stellen des Ministeriums für innere Angelegenheiten und
-Verwaltung (ehemalige Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für Staatsschutz, des Amts für
-innere Sicherheit, des Amts für Auslandsaufklärung und des Büros für
-öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach
-dem 1. Januar 1999 angetreten haben),
-besondere Stellen des Justizministeriums (ehemalige Gefängnisaufseher
-mit Ausnahme derjenigen, die ihren Dienst am oder nach dem 1. Januar
-1999 angetreten haben),
-besondere Stellen des Justizministeriums (ehemalige Richter und
-Staatsanwälte);
-
-für Personen, die Vorruhestandsleistungen und -beihilfen erhalten: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-5. Arbeitslosigkeit:
-a)
-
-Sachleistungen: kasa chorych (Krankenkasse, der die betreffende Person angeschlossen ist);
-
-b)
-
-Geldleistungen: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-6. Familienleistungen:
-a)
-
-Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte:
-Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort;
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für die Landwirtschaft – KRUS) mit örtlicher Zuständigkeit für den Wohnoder Aufenthaltsort;
-
-c)
-
-für Rentner:
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS),
-– für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der Kasa Rolniczego
-
-136
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-–
-–
-
-–
-–
-
-0.831.109.268.11
-
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte –
-KRUS),
-besondere Stellen des Verteidigungsministeriums (ehemalige Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach dem
-1. Januar 1999 angetreten haben),
-besondere Stellen des Ministeriums für innere Angelegenheiten und
-Verwaltung (ehemalige Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für Staatsschutz, des Amts für
-innere Sicherheit, des Amts für Auslandsaufklärung und des Büros für
-öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst nach
-dem 1. Januar 1999 angetreten haben),
-besondere Stellen des Justizministeriums (ehemalige Gefängnisaufseher
-mit Ausnahme derjenigen, die ihren Dienst am oder nach dem 1. Januar
-1999 angetreten haben),
-besondere Stellen des Justizministeriums (ehemalige Richter und
-Staatsanwälte);
-
-d)
-
-für Arbeitslose: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort;
-
-e)
-
-für andere Personengruppen:
-– ośrodki pomocy społecznej (Sozialhilfezentren der Gemeinden) der
-Gemeinde des Wohnorts,
-– powiatowe centra pomocy rodzinie (Familienhilfszentren der Landkreise) mit örtlicher Zuständigkeit für den Wohnort.
-
-T. Portugal
+L. Portugal
 I. Mutterland
 1. Krankheit, Mutterschaft, Familienleistungen (für Sachleistungen bei Krankheit
 und Mutterschaft siehe auch Anhang 10): Instituto de Solidariedade e Segurança
@@ -7267,12 +6099,7 @@ Entgegennahme des Antrags und Prüfung der Umstände hinsichtlich der Beschäfti
 Arbeitslosigkeit, Situationskontrolle): Centro de Emprego des Wohnorts des
 Betreffenden
 
-137
-
-0.831.109.268.11
 b)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Gewährung und Auszahlung der Leistungen bei Arbeitslosigkeit (z. B.
 Überprüfung der Anspruchsvoraussetzungen, Feststellung von Leistungshöhe und -dauer, Kontrolle der versicherungsrechtlichen Stellung im Hinblick auf Weitergewährung, Ruhen oder Entzug der Leistung): Instituto de
@@ -7295,9 +6122,16 @@ Riscos Profissionais
 4. Leistungen bei Arbeitslosigkeit:
 a)
 
-Entgegennahme des Antrags und Prüfung der Beschäftigungsverhältnisse
-(z.B. Feststellung der Beschäftigungszeiten, Klassifizierung der Arbeitslosigkeit, Kontrolle der versicherungsrechtlichen Stellung): Instituto Regional de Emprego: Centro Regional de Emprego, Funchal
+118
 
+Entgegennahme des Antrags und Prüfung der Beschäftigungsverhältnisse
+(z.B. Feststellung der Beschäftigungszeiten, Klassifizierung der Arbeits-
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+losigkeit, Kontrolle der versicherungsrechtlichen Stellung): Instituto Regional de Emprego: Centro Regional de Emprego, Funchal
 b)
 
 Gewährung und Auszahlung der Leistungen bei Arbeitslosigkeit (z. B.
@@ -7311,15 +6145,9 @@ und Mutterschaft siehe auch Anhang 10): Instituto de Gestão dos Regimes de Segu
 Betreffenden
 2. a)
 
-138
-
 Invalidität, Alter, Tod: Instituto de Gestão dos Regimes de Segurança Social: Centro Coordenador de Prestações Diferidas, Angra do Heroísmo
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 b)
-
-0.831.109.268.11
 
 Invalididät, Alter, Tod im Sondersystem der sozialen Sicherheit für Arbeitnehmer in der Landwirtschaft: Instituto de Gestão dos Regimes de Segurança Social: Centro Coordenador de Prestações Diferidas, Angra do Heroísmo
 
@@ -7341,267 +6169,18 @@ Prestações Pecuniárias des Wohnorts des Betreffenden
 5. Leistungen des beitragsfreien Systems der sozialen Sicherheit: Instituto de
 Gestão dos Regimes de Segurança Social: Centro de Prestações Pecuniárias des
 Wohnorts des Betreffenden
-U. Slowenien
-1. Geldleistungen:
-a)
-
-Leistungen bei Krankheit und Tod: Območna enota Zavoda za zdravsteno
-zavarovanje Slovenije (Regionalbüro der Krankenversicherungsanstalt Sloweniens);
-
-b)
-
-Alter, Invalidität und Tod: Zavod za pokojninsko in invalidsko zavarovanje
-Slovenije (Renten- und Invaliditätsversicherungsanstalt Sloweniens), Ljubljana;
-
-c)
-
-Arbeitslosigkeit: Območna enota Zavoda Republike Slovenije za zaposlovanje (Regionalbüro des Arbeitsamtes Sloweniens);
-
-d)
-
-Familien- und Mutterschaftsleistungen: Center za socialno delo – centralna
-enota Bežigrad (Zentrum für Sozialarbeit – zentrale Einheit Bežigrad).
-
-2. Sachleistungen:
-Krankheit und Mutterschaft: Območna enota Zavoda za zdravsteno zavarovanje Slovenije (Regionale Zweigstellen der Krankenversicherungsanstalt
-Sloweniens).
-
-139
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-V. Slowakei
-1. Krankheit und Mutterschaft:
-A. Geldleistungen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder des Polizeikorps: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsund Beitragsorganisationen des Polizeikorps im Rahmen des Innenministeriums der Slowakischen Republik);
-
-e)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-f)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-g)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-h)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-B. Sachleistungen: Krankenversicherungsanstalten.
-2. Invalidität:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums: Ministerstvo vnútra Slovenskej republiky (Innenministerium der Slowakischen Republik), Bratislava;
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-140
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-3. Altersbeihilfen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums der Slowakischen Republik: Ministerstvo vnútra Slovenskej republiky (Innenministerium der Slowakischen Republik), Bratislava;
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava;
-
-4. Hinterbliebenenbeihilfen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-e)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-141
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-f)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-g)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-5. Arbeitsunfälle und Berufskrankheiten:
-A. Geldleistungen:
-a)
-
-Im Allgemeinen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Berufssoldaten der Truppen des Innenministeriums der Slowakischen
-Republik: Rozpočtové organizácie vojsk ministerstva vnútra v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsorganisationen der Truppen des Innenministeriums im Rahmen des Innenministeriums der Slowakischen Republik);
-
-d)
-
-für Mitglieder des Polizeikorps: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (Haushaltsund Beitragsorganisationen des Polizeikorps im Rahmen des Innenministeriums der Slowakischen Republik);
-
-e)
-
-für Mitglieder der Eisenbahnpolizei: Generálne riaditel’stvo Železničnej polície (Generaldirektion der Eisenbahnpolizei), Bratislava;
-
-f)
-
-für Mitglieder des slowakischen Informationsdienstes: Slovenská informačná služba (slowakischer Informationsdienst), Bratislava;
-
-g)
-
-für Mitglieder des Korps der Justiz- und Gefängnisaufseher: Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Generaldirektion des Korps der
-Justiz- und Gefängnisaufseher), Bratislava;
-
-h)
-
-für Zollbeamte: Colné riaditel’stvo Slovenskej republiky (Zolldirektion der
-Slowakischen Republik), Bratislava.
-
-6. Leistungen im Todesfalle:
-a)
-
-allgemeine Bestattungsbeihilfen: Bezirksämter;
-
-b)
-
-für Berufssoldaten der Armee der Slowakischen Republik und Eisenbahntruppen: Vojenský úrad sociálneho zabezpečenia (Amt für soziale Sicherheit
-der Streitkräfte), Bratislava;
-
-c)
-
-für Mitglieder des Polizeikorps und für Berufssoldaten der Truppen des Innenministeriums der Slowakischen Republik: Rozpočtové a príspevkové organizácie v rámci Ministerstva vnútra Slovenskej republiky (Haushalts- und
-Beitragsorganisationen im Rahmen des Innenministeriums der Slowakischen
-Republik).
-
-142
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-7. Arbeitslosigkeit: Národný úrad práce – okresné úrady práce (Nationales Arbeitsamt – Bezirksarbeitsämter)
-8. Familienleistungen:
-a)
-
-für Arbeitnehmer: Arbeitgeber;
-
-b)
-
-für Selbstständige und Rentner: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-c)
-
-für andere Personen: Bezirksämter.
-
-W. Finnland
+M. Finnland
 1. Krankheit und Mutterschaft:
 a)
 
 Geldleistungen: Kansaneläkelaitos
 
+119
+
+0.831.109.268.11
 b)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Sachleistungen:
 i) Krankenversicherungsleistung und Rehabilitationsmassnahmen der Sozialversicherungsanstalt: Kansaneläkelaitos
@@ -7631,19 +6210,12 @@ ii) in den übrigen Fällen: der zuständige Beschäftigungsfonds, bei dem der
 Betreffende versichert ist
 
 5. Familienleistungen: Kansaneläkelaitos
-X. Schweden
+N. Schweden
 1. Für alle Versicherungsfälle, mit Ausnahme von Leistungen bei Arbeitslosigkeit:
 die Sozialversicherungsanstalt des Wohn- oder Aufenthaltsortes
 2. Für Leistungen bei Arbeitslosigkeit: das Bezirksarbeitsamt des Wohn- oder
 Aufenthaltsortes
-
-143
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 1. Sachleistungen:
 –
 
@@ -7666,8 +6238,14 @@ Nordirland:
 Department for Social Development (Ministerium für soziale Entwicklung),
 Northern Ireland Social Security Agency (nordirische Agentur für soziale
 Sicherheit), Network Support Branch (Abteilung Netzwerkunterstützung),
-Overseas Benefits Unit (Referat Leistungen für im Ausland wohnende Anspruchsberechtigte), Block 2, Stormont Estate, Belfast BT4 3SJ
 
+120
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+Overseas Benefits Unit (Referat Leistungen für im Ausland wohnende Anspruchsberechtigte), Block 2, Stormont Estate, Belfast BT4 3SJ
 –
 
 Gibraltar: Department of Social Services (Ministerium für soziale Dienste),
@@ -7706,12 +6284,6 @@ b)
 
 Berufliche Vorsorge: Sicherheitsfonds
 
-144
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 3. Alter und Tod:
 a)
 
@@ -7734,7 +6306,7 @@ Bei Teilarbeitslosigkeit: Vom Arbeitgeber gewählte Arbeitslosenkasse
 
 6. Familienleistungen: Vom Wohn- oder Aufenthaltskanton bestimmter Träger
 
-145
+121
 
 0.831.109.268.11
 
@@ -7792,7 +6364,7 @@ a)
 
 17
 
-146
+122
 
 Bei Anwendung der Artikel 41 bis 43 und 45 bis 50 der Durchführungsverordnung:
 i) Für Arbeiter, Angestellte, Bergleute und Seeleute: Office national des
@@ -7802,9 +6374,8 @@ iii) Für die Personen, die dem System für soziale Sicherheit in Übersee unter
 iv) Für die ehemals in Belgisch-Kongo und Ruanda-Urundi beschäftigten
 Personen: Office de sécurité sociale d’outre-mer, Bruxelles
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
@@ -7871,49 +6442,19 @@ c)
 
 Für die ehemals in Belgisch-Kongo und Ruanda-Urundi beschäftigten Personen: Office de sécurité sociale d’outre-mer, Bruxelles
 
-B. Tschechische Republik
-1. Sachleistungen: Centrum mezistátních úhrad (Zentrum für internationale Erstattungen), Prag.
-
-147
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-2. Geldleistungen:
-a)
-
-Krankheit und Mutterschaft: Česká správa sociálního zabezpečení (Tschechische Sozialversicherungsanstalt), Prag;
-
-b)
-
-Invalidität, Alter, Tod (Renten): Česká správa sociálního zabezpečení
-(Tschechische Sozialversicherungsanstalt), Prag;
-
-c)
-
-Arbeitsunfälle und Berufskrankheiten, für die der Arbeitgeber aufkommt:
-Ministerstvo práce a sociálních věcí (Ministerium für Arbeit und Soziales),
-Prag;
-
-d)
-
-Arbeitslosigkeit: Ministerstvo práce a sociálních věcí- Správa služeb
-zaměstnanosti (Ministerium für Arbeit und Soziales - Arbeitsvermittlungsdienste), Prag;
-
-e)
-
-Familien- und sonstige Leistungen: Ministerstvo práce a sociálních věcí
-(Ministerium für Arbeit und Soziales), Prag.
-
-C. Dänemark
+B. Dänemark
 1. a)
 
 Geldleistungen bei Krankheit sowie Schwangerschaft und Geburt:
 Indenrigs- og Sundhedsministeriet (Ministerium für innere Angelegenheiten
 und Gesundheit), København
 
+123
+
+0.831.109.268.11
 b)
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Geldleistungen bei Krankheit sowie Schwangerschaft und Geburt: Den sociale Sikringsstyrelse, København
 
@@ -7931,14 +6472,7 @@ Indenrigs- og Sundhedsministeriet, København (Ministerium für innere Angelegen
 Den Sociale Sikringsstyrelse (Verwaltung Soziale Sicherung), København
 8. Leistungen bei Arbeitslosigkeit:
 Arbejdsdirektoratet (Arbeitsverwaltung), København
-
-148
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-D. Deutschland
+C. Deutschland
 1. Krankenversicherung: Deutsche Verbindungsstelle Krankenversicherung-Ausland, Bonn
 2. Unfallversicherung: Hauptverband der gewerblichen Berufsgenossenschaften,
 St.Augustin
@@ -7955,6 +6489,13 @@ Rheinprovinz, Düsseldorf
 ii) Im Verhältnis zu Dänemark, Finnland und Schweden: Landesversicherungsanstalt Schleswig-Holstein, Lübeck
 iii) Im Verhältnis zu Frankreich: Landesversicherungsanstalt Rheinland–
 Pfalz, Speyer, oder im Rahmen der in Anhang 2 vorgesehenen Zuständigkeit die Landesversicherungsanstalt Saarland, Saarbrücken
+
+124
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 iv) im Verhältnis zu Griechenland:
 Landesversicherungsanstalt Baden-Württemberg, Karlsruhe
 v) Im Verhältnis zu Italien: Landesversicherungsanstalt Schwaben, Augsburg
@@ -7976,26 +6517,10 @@ Baden-
 4. Rentenversicherung der Angestellten: Bundesversicherungsanstalt für Angestellte, Berlin
 5. Knappschaftliche Rentenversicherung: Bundesknappschaft, Bochum
 5a. Beamtenversorgung: Bundesversicherungsanstalt für Angestellte, Berlin
-
-149
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 6. Alterssicherung der Landwirte: Gesamtverband der landwirtschaftlichen Alterskassen, Kassel
 7. Hüttenknappschaftliche Zusatzversicherung: Landesversicherungsanstalt Saarland, Abteilung Hüttenknappschaftliche Pensionsversicherung, Saarbrücken
 8. Leistungen bei Arbeitslosigkeit und Familienleistungen: Hauptstelle der Bundesanstalt für Arbeit, Nürnberg
-E. Estland
-1. Krankheit und Mutterschaft: Eesti Haigekassa (Estnischer Krankenversicherungsfonds).
-2. Invaliditäts-, Alters- und Hinterbliebenenrenten, Leistungen bei Tod und Familienleistungen: Sotsiaalkindlustusamet (Sozialversicherungsanstalt).
-3. Arbeitslosigkeit: Tööturuamet (Arbeitsmarktanstalt).
-F. Griechenland
-1. Im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
-2. Arbeitslosigkeit, Familienbeihilfen: Landesanstalt für Arbeit, Athen
-3. Für Seeleute: Rentenkasse für Seeleute, Piräus
-4. Bezieher staatlicher Renten: Hauptverwaltung «Rechnungswesen», Athen
-G. Spanien
+D. Spanien
 1. Für alle Zweige des Sozialversicherungssystems, mit Ausnahme des Systems für
 Seeleute und des Systems für Beamte der öffentlichen Verwaltung, der Streitkräfte
 und der Justizbehörden, und für alle Versicherungsfälle, ausgenommen Arbeitslosigkeit: Instituto Nacional de Seguridad Social, Madrid
@@ -8004,19 +6529,19 @@ de la Marina, Madrid
 3. Für Leistungen bei Arbeitslosigkeit, ausgenommen für Seeleute: Instituto Nacional de Empleo, Madrid
 4. Für die beitragsunabhängigen Alters- und Invaliditätsrenten: Instituto Nacional
 de Servicios Sociales, Madrid
+125
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 5. Sondersystem für Beamte der öffentlichen Verwaltung:
 a)
-
-150
 
 Altersruhegehälter, Witwen-/Witwer- und Waisengeld, Ruhegehälter bei Invalidität: Dirección General de Costes de Personal y Pensiones Públicas –
 Ministerio de Economia y Hacienda, Madrid
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 b)
-
-0.831.109.268.11
 
 Zuerkennung von Zuschlägen wegen schwerer Invalidität und bei Unterhaltspflicht für ein behindertes Kind: Mutualidad General de Funcionarios
 Civiles del Estado, Madrid
@@ -8048,14 +6573,26 @@ b)
 Für die Anerkennung von Leistungen bei schwerer Invalidität und Leistungen für ein abhängiges, behindertes Kind: La Mutualidad General Judicial,
 Madrid
 
-H. Frankreich
+E. Frankreich
 1. Im Allgemeinen: Centre de sécurité sociale de travailleurs migrants, Paris
 2. Für das Bergbausystem (Invalidität, Alter und Tod (Renten)): Centre autonome
 nationale de sécurité sociale dans les mines, Paris
-I. Irland
+F. Griechenland
+1. Im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
+2. Arbeitslosigkeit, Familienbeihilfen: Landesanstalt für Arbeit, Athen
+3. Für Seeleute: Rentenkasse für Seeleute, Piräus
+4. Bezieher staatlicher Renten: Hauptverwaltung «Rechnungswesen», Athen
+G. Irland
 1. Sachleistungen:
 Department of Health and Children (Ministerium für Gesundheitswesen und für
 Kinder)
+
+126
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 2. Geldleistungen:
 a)
 
@@ -8075,18 +6612,13 @@ Leistungen bei Invalidität und Mutterschaft:
 Department of Social and Family Affairs
 (Ministerium für soziale Angelegenheiten und Familie)
 
-151
-
-0.831.109.268.11
 d)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Andere Geldleistungen:
 Department of Social and Family Affairs
 (Ministerium für soziale Angelegenheiten und Familie)
 
-J. Italien
+H. Italien
 1. Krankheit (einschliesslich Tuberkulose), Mutterschaft
 A. Arbeitnehmer
 a)
@@ -8128,42 +6660,15 @@ lavoro, direzione generale, Roma
 
 3. Invalidität, Alter, Hinterbliebene, Arbeitslosigkeit, Familienbeihilfe: Istituto
 nazionale della previdenza sociale, direzione generale, Roma
-3a. Invalidität, Alter, Hinterbliebene – Sondersysteme für die Mitarbeiter der öffentlichen Verwaltung und ihnen gleichgestellte Personen: Istituto Nazionale di
-Previdenza per i Dipendenti delle Amministrazioni Pubbliche (INPDAP), Roma
-K. Zypern
-1. Sachleistungen: Υπουργείο Υγείας – Ιατρικές Υπηρεσίες (Gesundheitsministerium – Medizinische Dienstleistungen), Λευκωσία.
-2. Geldleistungen: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων, (Abteilung Sozialversicherung, Ministerium für Arbeit
-und Sozialversicherung), Λευκωσία.
-152
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+127
 
 0.831.109.268.11
 
-L. Lettland
-1. Für alle Versicherungsfälle mit Ausnahme von Sachleistungen der Gesundheitsfürsorge: Valsts sociālās apdrošināšanas aģentūra (Staatliche Sozialversicherungsanstalt), Rīga.
-2. Sachleistungen der Gesundheitsfürsorge: Valsts obligātāsveselības apdrošināšanas aģentūra (Staatliche Anstalt für die Krankenpflichtversicherung) Rīga.
-M. Litauen
-1. Krankheit und Mutterschaft:
-a)
+Alters-, Hinterlassenen- und Invalidenversicherung
 
-Sachleistungen: Valstybinė ligonių kasa (Staatlicher Patientenfonds), Vilnius;
-
-b)
-
-Geldleistungen: Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-
-2. Invalidität, Alter, Tod (Renten): Valstybinio socialinio draudimo fondo valdyba
-(Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-3. Arbeitsunfälle und Berufskrankheiten: Valstybinio socialinio draudimo fondo
-valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-4. Leistung im Todesfalle: Socialinės apsaugos ir darbo ministerija (Ministerium für
-Soziale Sicherheit und Arbeit), Vilnius.
-5. Arbeitslosigkeit: Respublikinė darbo birža (Nationales Arbeitsamt), Vilnius.
-6. Familienleistungen: Socialinės apsaugos ir darbo ministerija (Ministerium für
-Soziale Sicherheit und Arbeit), Vilnius.
-N. Luxemburg
+3a. Invalidität, Alter, Hinterbliebene – Sondersysteme für die Mitarbeiter der öffentlichen Verwaltung und ihnen gleichgestellte Personen: Istituto Nazionale di
+Previdenza per i Dipendenti delle Amministrazioni Pubbliche (INPDAP), Roma
+I. Luxemburg
 I. Für die Leistungsgewährung
 1. Krankheit und Mutterschaft: Vereinigung der Krankenkassen, Luxembourg
 2. Invalidität, Alter, Tod (Renten):
@@ -8190,12 +6695,6 @@ e)
 
 Für die Sondersysteme des öffentlichen Sektors: Der zuständige Rentenversicherungsträger
 
-153
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 3. Arbeitsunfall und Berufskrankheit:
 a)
 
@@ -8218,70 +6717,18 @@ In den übrigen Fällen: je nach leistungspflichtigem Versicherungszweig die
 unter Nummer 1 oder 3 genannten Träger
 
 II. In den übrigen Fällen: Inspection générale de la sécurité sociale, Luxembourg
-O. Ungarn
-1. Krankheit und Mutterschaft:
-Sach- und Geldleistungen: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-2. Invalidität:
-a)
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-3. Alter, Tod (Renten):
-a)
-
-Altersrente – Sozialversicherungszweig: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest;
-
-b)
-
-Altersrente – privater Zweig: Pénzügyi Szervezetek Állami Felügyelete
-(Staatliche Finanzaufsichtsbehörde), Budapest;
-
-c)
-
-Hinterbliebenenrenten: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-4. Arbeitsunfälle und Berufskrankheiten:
-a)
-
-154
-
-Sachleistungen: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-b)
-
-Geldleistungen – Lohn- oder Gehaltsfortzahlung bei Unfall: Országos
-Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-c)
-
-sonstige Geldleistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-5. Arbeitslosigkeit:
-Geldleistungen: Foglalkoztatási Hivatal (Arbeitsamt), Budapest.
-6. Familienleistungen:
-Geldleistungen: Államháztartási Hivatal (Amt für öffentliche Finanzen), Budapest:
-–
-
-Mutterschaftsgeld und Kinderbetreuungsgeld: Országos Egészségbiztosítási
-Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-
-P. Malta
-Dipartiment tas-Sigurta’ Socjali (Ministerium für soziale Sicherheit), Valletta.
-Q. Niederlande
+J. Niederlande
 1. Krankheit, Mutterschaft, Invalidität, Arbeitsunfall, Berufskrankheit und Arbeitslosigkeit:
 a)
+128
 
 Sachleistungen: College voor zorgverzekeringen, Amstelveen
 
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
 b)
+
+0.831.109.268.11
 
 Geldleistungen:
 Uitvoeringsinstituut Werknemersverzekeringen (Durchführungsinstitut für
@@ -8301,7 +6748,7 @@ c)
 
 Im Verhältnis zu Deutschland: Bureau voor Duitse Zaken, Nijmegen
 
-R. Österreich
+K. Österreich
 1. Kranken-, Unfall- und Rentenversicherung: Hauptverband der österreichischen
 Sozialversicherungsträger, Wien
 2. Arbeitslosenversicherung: Landesgeschäftsstelle Wien des Arbeitsmarktservice,
@@ -8316,107 +6763,32 @@ b)
 
 Karenzgeld: Bundesministerium für Wirtschaft und Arbeit, Wien
 
-155
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-S. Polen
-1. Sachleistungen:
-–
-
-Ministerstwo Zdrowia, Biuro Rozliczeń Międzynarodowych (Gesundheitsministerium – Büro für internationalen Zahlungsausgleich), Warschau.
-
-2. Geldleistungen:
-a)
-
-Krankheit, Mutterschaft, Invalidität, Alter, Tod, Arbeitsunfälle und Berufskrankheiten:
-– Zakład Ubezpieczeń Społecznych – Centrala (Sozialversicherungsanstalt – ZUS-Hauptsitz), Warschau,
-– Kasa Rolniczego Ubezpieczenia Społecznego – Centrala (Sozialversicherungsfonds für Landwirte – KRUS-Hauptsitz), Warschau;
-
-b)
-
-Arbeitslosigkeit: Ministerstwo Gospodarki, Pracy i Polityki Społecznej (Ministerium für Wirtschaft, Arbeit und Sozialpolitik, MGPiPS), Warschau;
-
-c)
-
-Familienleistungen und andere beitragsunabhängige Leistungen: Ministerstwo Gospodarki, Pracy i Polityki Społecznej (Ministerium für Wirtschaft, Arbeit und Sozialpolitik – MGPiPS), Warschau.
-
-T. Portugal
+L. Portugal
 Im Verhältnis zu allen Rechtsvorschriften, Systemen und Zweigen der sozialen
 Sicherheit nach Artikel 4 der Verordnung: Departamento de Relaçoes Internacionais
 de Segurança Social, Lisboa
-U. Slowenien
-1. Krankheit und Mutterschaft: Zavod za zdravsteno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens), Ljubljana.
-2. Alter und Invalidität: Zavod za pokojninsko in invalidsko zavarovanje Slovenije
-(Renten- und Invaliditätsversicherungsanstalt Sloweniens), Ljubljana.
-3. Arbeitslosigkeit: Zavod Republike Slovenije za zaposlovanje (Arbeitsamt Sloweniens), Ljubljana.
-4. Familien- und Mutterschaftsleistungen: Ministrstvo za delo, družino in socialne
-zadeve (Ministerium für Arbeit, Familie und Soziale Angelegenheiten), Ljubljana.
-5. Leistungen im Todesfalle: Zavod za zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens), Ljubljana.
-V. Slowakei
-1. Geldleistungen:
-a)
-
-Krankheit und Mutterschaft: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-Leistungen bei Invalidität: Sociálna poist’ovňa (Sozialversicherungsanstalt),
-Bratislava;
-
-156
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-c)
-
-Altersbeihilfen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-d)
-
-Hinterbliebenenbeihilfen: Sociálna poist’ovňa (Sozialversicherungsanstalt),
-Bratislava;
-
-e)
-
-Arbeitsunfälle und Berufskrankheiten: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-f)
-
-Leistungen im Todesfall: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (Ministerium für Arbeit, Soziales und Familie der Slowakischen Republik), Bratislava;
-
-g)
-
-Arbeitslosigkeit: Národný úrad práce (Nationales Arbeitsamt), Bratislava;
-
-h)
-
-Familienleistungen: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej
-republiky (Ministerium für Arbeit, Soziales und Familie der Slowakischen
-Republik), Bratislava.
-
-2. Sachleistungen: Všeobecná zdravotná poist’ovňa (Allgemeine Krankenversicherungsgesellschaft), Bratislava.
-W. Finnland
+M. Finnland
 1. Kranken- und Mutterschaftsversicherung, staatliche Renten, Familienleistungen,
 Leistungen bei Arbeitslosigkeit und Berufsrenten: Kansaneläkelaitos, Helsinki
-2. …
+2. ....
 3. Arbeitsunfälle, Berufskrankheiten: Tapaturmavakuutuslaitosten Liitto, Helsinki
-X. Schweden
+N. Schweden
 1. Für alle Versicherungsfälle ausser Leistungen bei Arbeitslosigkeit: Riksförsäkringsverket
 2. Für Leistungen bei Arbeitslosigkeit: Arbetsmarknadsstyrelsen
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 Grossbritannien:
 a)
 
 Beiträge und Sachleistungen für entsandte Arbeitnehmer:
 Inland Revenue (Finanzverwaltung), Centre for Non Residents, (Zentrum für
+129
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Personen mit Auslandswohnsitz), Benton Park View, Newcastle upon Tyne,
 NE98 1ZZ
-
 b)
 
 Übrige Fälle:
@@ -8428,15 +6800,9 @@ a)
 
 Beiträge und Sachleistungen für entsandte Arbeitnehmer:
 Inland Revenue (Finanzverwaltung), Centre for Non Residents, (Zentrum für
-
-157
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 Personen mit Auslandswohnsitz), Benton Park View, Newcastle upon Tyne,
 NE98 1ZZ
+
 b)
 
 Übrige Fälle:
@@ -8472,12 +6838,12 @@ Berufliche Vorsorge: Sicherheitsfonds
 5. Arbeitslosigkeit: Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern
 6. Familienleistungen: Bundesamt für Sozialversicherungen, Bern
 
-158
+130
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-Anhang 518
+Anhang 5
 
 Weitergeltende Durchführungsbestimmungen zu
 zweiseitigen Abkommen
@@ -8490,17 +6856,12 @@ die entsprechenden Bestimmungen der Verordnung oder der Durchführungsverordnung
 Aufnahme in den Anhang II der Verordnung aufrechterhalten werden.
 II. Die Kündigungsklausel in einem Abkommen, von dem einzelne Bestimmungen
 in diesen Anhang aufgenommen sind, bleibt für diese Bestimmungen gültig.
-1. Belgien–Tschechische Republik
-Gegenstandslos
-2. Belgien–Dänemark
+1. Belgien–Dänemark
 Vereinbarung vom 23. November 1978 über den gegenseitigen Erstattungsverzicht
 nach Artikel 36 Absatz 3 (Sachleistungen bei Krankheit und Mutterschaft) der
 Verordnung und Artikel 105 Absatz 2 (Kosten für verwaltungsmässige und ärztliche
 Kontrolle) der Durchführungsverordnung.
-3. Belgien–Deutschland
-
-18
-
+2. Belgien–Deutschland
 a)
 
 Zweite Verwaltungsvereinbarung vom 20. Juli 1965 zur Durchführung der
@@ -8516,15 +6877,6 @@ c)
 Vereinbarung vom 6. Oktober 1964 über die Erstattung der an Rentner, die
 ehemalige Grenzgänger sind, gewährten Sachleistungen aufgrund des Artikels 14 Absatz 3 der Verordnung Nr. 36/63/EWG und des Artikels 73 Absatz 4 der Verordnung Nr. 4 des Rates der Europäischen Wirtschaftsgemeinschaft.
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am
-1. April 2006 (AS 2009 621).
-
-159
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 d)
 
 Vereinbarung vom 29. Januar 1969 über die Einziehung und Beitreibung
@@ -8535,13 +6887,15 @@ e)
 Vereinbarung vom 4. Dezember 1975 über den Verzicht auf Erstattung der
 an Arbeitslose gewährten Leistungen.
 
-4. Belgien–Estland
-Gegenstandslos
-5. Belgien–Griechenland
+3. Belgien–Spanien
 Keine
-6. Belgien–Spanien
-Keine
-7. Belgien-Frankreich
+131
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+4. Belgien-Frankreich
 a)
 
 Vereinbarung vom 22. Dezember 1951 zur Durchführung des Artikels 23
@@ -8583,22 +6937,25 @@ h)
 Verwaltungsvereinbarung vom 6. März 1979 über die Verfahren zur Durchführung des Zusatzeinkommens vom 12. Oktober 1978 zum Abkommen
 über soziale Sicherheit zwischen Belgien und Frankreich in bezug auf dessen Bestimmungen für Selbstständige.
 
-160
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 i)
-
-0.831.109.268.11
 
 Briefwechsel vom 21. November 1994 und 8. Februar 1995 über die Verrechnungsmodalitäten bei gegenseitigen Forderungen nach den Artikeln 93,
 94, 95 und 96 der Durchführungsverordnung.
 
-8. Belgien–Irland
+5. Belgien–Griechenland
+Keine
+6. Belgien–Irland
 Briefwechsel vom 19. Mai 1981 und 28. Juli 1981 zu Artikel 36 Absatz 3 und Artikel 70 Absatz 3 der Verordnung (gegenseitiger Erstattungsverzicht bei den Kosten
 für Sachleistungen und Leistungen für Arbeitslosigkeit im Rahmen des Titels III
 Kapitel 1 und 6 der Verordnung) und zu Artikel 105 Absatz 2 der Durchführungsverordnung (gegenseitiger Erstattungsverzicht bei den Kosten für verwaltungsmässige und ärztliche Kontrollen).
-9. Belgien-Italien
+
+132
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+7. Belgien-Italien
 a)
 
 Artikel 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, Artikel 24 Absätze 2 und 3, Artikel 28 Absatz 4 der durch die Nachträge Nr. 1 vom 10. April 1952, Nr. 2
@@ -8621,31 +6978,19 @@ e)
 
 Briefwechsel vom 10. Dezember 1991 und 10. Februar 1992 über die Erstattung der gegenseitigen Forderungen nach Artikel 93 der Durchführungsverordnung.
 
-10. Belgien–Zypern
-Gegenstandslos
-11. Belgien–Lettland
-Gegenstandslos
-12. Belgien–Litauen
-Gegenstandslos
-13. Belgien–Luxemburg
+8. Belgien–Luxemburg
 a)
 
-…
+...
 
 b)
 
-…
+...
 
 c)
 
 Vereinbarung vom 28. Januar 1961 über die Einziehung und Beitreibung
 von Beiträgen der sozialen Sicherheit.
-
-161
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 d)
 
@@ -8660,13 +7005,9 @@ nach Artikel 105 Absatz 2 der Durchführungsverordnung.
 
 f)
 
-…
+...
 
-14. Belgien–Ungarn
-Gegenstandslos
-15. Belgien–Malta
-Gegenstandslos
-16. Belgien–Niederlande
+9. Belgien–Niederlande
 a)
 
 Vereinbarung vom 21. März 1968 über die Einziehung und Beitreibung von
@@ -8681,30 +7022,23 @@ c)
 
 Vereinbarung vom 12. August 1982 über Versicherung bei Krankheit, Mutterschaft und Invalidität.
 
-17. Belgien–Österreich
-Keine
-18. Belgien–Polen
-Keine
-19. Belgien–Portugal
-Keine
-20. Belgien–Slowenien
-Keine
-21. Belgien–Slowakei
-Gegenstandslos
-
-162
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+133
 
 0.831.109.268.11
 
-22. Belgien–Finnland
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+10. Belgien–Österreich
+Keine
+11. Belgien–Portugal
+Keine
+12. Belgien–Finnland
 Briefwechsel vom 18. August und 15. September 1994 betreffend Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung (EWG) Nr. 1408/71 (Erstattung oder
 Verzicht auf Erstattung der Ausgaben für Sachleistungen) und Artikel 105 Absatz 2
 der Verordnung (EWG) Nr. 574/72 (Verzicht auf Erstattung der Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-23. Belgien–Schweden
+13. Belgien–Schweden
 Gegenstandslos
-24. Belgien–Vereinigtes Königreich
+14. Belgien–Vereinigtes Königreich
 a)
 
 Briefwechsel vom 4. Mai 1976 und vom 14. Juni 1976 zu Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf Erstattung der Kosten der
@@ -8717,66 +7051,7 @@ Absatz 3 der Verordnung (Vereinbarung über die Erstattung oder den Verzicht auf
 vom 23. Juli 1982 (Vereinbarung über die Erstattung der Aufwendungen
 nach Artikel 22 Absatz 1 Buchstabe a) der Verordnung).
 
-25. Tschechische Republik–Dänemark
-Gegenstandslos
-26. Tschechische Republik–Deutschland
-Gegenstandslos
-27. Tschechische Republik–Estland
-Gegenstandslos
-28. Tschechische Republik–Griechenland
-Keine
-29. Tschechische Republik–Spanien
-Keine
-30. Tschechische Republik–Frankreich
-Keine
-31. Tschechische Republik–Irland
-Gegenstandslos
-32. Tschechische Republik–Italien
-Gegenstandslos
-
-163
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-33. Tschechische Republik–Zypern
-Keine
-34. Tschechische Republik–Lettland
-Gegenstandslos
-35. Tschechische Republik–Litauen
-Keine
-36. Tschechische Republik–Luxemburg
-Keine
-37. Tschechische Republik–Ungarn
-Keine
-38. Tschechische Republik–Malta
-Gegenstandslos
-39. Tschechische Republik–Niederlande
-Gegenstandslos
-40. Tschechische Republik–Österreich
-Keine
-41. Tschechische Republik–Polen
-Keine
-42. Tschechische Republik–Portugal
-Gegenstandslos
-43. Tschechische Republik–Slowenien
-Keine
-44. Tschechische Republik–Slowakei
-Keine
-45. Tschechische Republik–Finnland
-Gegenstandslos
-46. Tschechische Republik–Schweden
-Gegenstandslos
-47. Tschechische Republik–Vereinigtes Königreich
-Keine
-164
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-48. Dänemark–Deutschland
+15. Dänemark–Deutschland
 a)
 
 Artikel 8 bis 14 der Vereinbarung vom 4. Juni 1954 über die Durchführung
@@ -8793,37 +7068,34 @@ ii) Artikel 93 Absatz 6 der Durchführungsverordnung (Verfahrensweise
 bei der Ermittlung des Erstattungsbetrags bei Sachleistungen wegen
 Krankheit und Mutterschaft).
 
-49. Dänemark–Estland
-Gegenstandslos
-50. Dänemark–Griechenland
-Vereinbarung vom 8. Mai 1986 über den teilweisen Erstattungsverzicht nach Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung und über den gegenseitigen
-Erstattungsverzicht nach Artikel 105 Absatz 2 der Durchführungsverordnung (teilweiser Verzicht auf Erstattung der Kosten für Sachleistungen wegen Krankheit,
-Mutterschaft, Arbeitsunfall und Berufskrankheit sowie Verzicht auf Erstattung der
-Kosten für verwaltungsmässige und ärztliche Kontrolle).
-51. Dänemark–Spanien
+134
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+16. Dänemark–Spanien
 Vereinbarung vom 1. Juli 1990 über den teilweisen Erstattungsverzicht nach Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung und den gegenseitigen
 Erstattungsverzicht nach Artikel 105 Absatz 2 der Durchführungsverordnung (teilweiser Verzicht auf Erstattung der Kosten für Sachleistungen wegen Krankheit,
 Mutterschaft, Arbeitsunfall und Berufskrankheit sowie Verzicht auf Erstattung der
 Kosten für verwaltungsmässige und ärztliche Kontrolle).
-52. Dänemark–Frankreich
+17. Dänemark–Frankreich
 Vereinbarung vom 29. Juni 1979 und Zusatzvereinbarung vom 2. Juni 1993 betreffend den Teilverzicht auf Erstattung gemäss Artikel 36 Absatz 3 und Artikel 63
 Absatz 3 der Verordnung und gegenseitiger Erstattungsverzicht gemäss Artikel 105
 Absatz 2 der Durchführungsverordnung (Teilverzicht auf Erstattung der Ausgaben
 für Sachleistungen bei Krankheit, Mutterschaft, Arbeitsunfall und Berufskrankheit
 und Verzicht auf Erstattung der Kosten der verwaltungsmässigen und ärztlichen
 Kontrolle).
-
-165
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-53. Dänemark–Irland
+18. Dänemark–Griechenland
+Vereinbarung vom 8. Mai 1986 über den teilweisen Erstattungsverzicht nach Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung und über den gegenseitigen
+Erstattungsverzicht nach Artikel 105 Absatz 2 der Durchführungsverordnung (teilweiser Verzicht auf Erstattung der Kosten für Sachleistungen wegen Krankheit,
+Mutterschaft, Arbeitsunfall und Berufskrankheit sowie Verzicht auf Erstattung der
+Kosten für verwaltungsmässige und ärztliche Kontrolle).
+19. Dänemark–Irland
 Briefwechsel vom 22. Dezember 1980 und 11. Februar 1981 über den gegenseitigen
 Verzicht auf Erstattung der Sachleistungen der Kranken-, Mutterschafts-, Arbeitsunfall- und Berufskrankheitenversicherung sowie der Leistungen bei Arbeitslosigkeit und der Kosten der verwaltungsmässigen und ärztlichen Kontrollen (Artikel 36
 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung sowie Artikel 105 Absatz 2 der Durchführungsverordnung).
-54. Dänemark–Italien
+20. Dänemark–Italien
 a)
 
 Der Schriftverkehr vom 12. November 1982 und vom 12. Januar 1983
@@ -8838,28 +7110,17 @@ im Rahmen einer Versicherung für Krankheit, Mutterschaft, Arbeitsunfälle
 und Berufskrankheiten) und Artikel 105 der Verordnung (EWG) Nr. 574/72
 (Kosten der verwaltungsmässigen Kontrolle sowie der ärztlichen Untersuchungen).
 
-55. Dänemark–Zypern
-Gegenstandslos
-56. Dänemark–Lettland
-Gegenstandslos
-57. Dänemark–Litauen
-Gegenstandslos
-58. Dänemark–Luxemburg
-Abkommen vom 19. Juni 1978 über den gegenseitigen Verzicht auf Erstattung nach
-Artikel 36 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung
-und Artikel 105 Absatz 2 der Durchführungsverordnung (Aufwendungen für Sachleistungen bei Krankheit, Mutterschaft, Arbeitsunfällen und Berufskrankheiten, Aufwendungen für Leistungen bei Arbeitslosigkeit und Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-59. Dänemark–Ungarn
-Gegenstandslos
-60. Dänemark–Malta
-Gegenstandslos
-
-166
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+135
 
 0.831.109.268.11
 
-61. Dänemark–Niederlande
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+21. Dänemark–Luxemburg
+Abkommen vom 19. Juni 1978 über den gegenseitigen Verzicht auf Erstattung nach
+Artikel 36 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung
+und Artikel 105 Absatz 2 der Durchführungsverordnung (Aufwendungen für Sachleistungen bei Krankheit, Mutterschaft, Arbeitsunfällen und Berufskrankheiten, Aufwendungen für Leistungen bei Arbeitslosigkeit und Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
+22. Dänemark–Niederlande
 a)
 
 Briefwechsel vom 30. März 1979 und 25. April 1979 zu Artikel 36 Absatz 3
@@ -8871,38 +7132,31 @@ Briefwechsel vom 30. März und 25. April 1979 zu Artikel 70 Absatz 3 der
 Verordnung und Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf Erstattung der Kosten der nach Artikel 69 der Verordnung gezahlten Leistungen und der Kosten der verwaltungsmässigen Kontrolle und der
 ärztlichen Untersuchung).
 
-62. Dänemark–Österreich
+23. Dänemark–Österreich
 Vereinbarung vom 13. Februar 1995 über die Kostenerstattung im Bereich der
 sozialen Sicherheit.
-63. Dänemark–Polen
-Gegenstandslos
-64. Dänemark–Portugal
+24. Dänemark–Portugal
 Vereinbarung vom 17. April 1998 über den teilweisen Verzicht auf Kostenerstattung
 gemäss Artikel 36 und 63 der Verordnung (EWG) Nr. 1408/71 (Sachleistungen im
 Rahmen einer Versicherung für Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheiten) und Artikel 105 der Verordnung (EWG) Nr. 574/72 (Kosten der verwaltungsmässigen Kontrolle und der ärztlichen Untersuchung).
-65. Dänemark–Slowenien
-Keine
-66. Dänemark–Slowakei
-Gegenstandslos
-67. Dänemark–Finnland
+25. Dänemark–Finnland
 Artikel 23 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit:
 Vereinbarung des gegenseitigen Verzichts auf Erstattung nach Artikel 36 Absatz 3,
 Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung (Aufwendungen für
 Sachleistungen bei Krankheit und Mutterschaft, Arbeitsunfällen und Berufskrankheiten sowie Leistungen bei Arbeitslosigkeit) und Artikel 105 Absatz 2 der Durchführungsverordnung (Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-68. Dänemark–Schweden
+26. Dänemark–Schweden
 Artikel 23 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit:
 Vereinbarung des gegenseitigen Verzichts auf Erstattung nach Artikel 36 Absatz 3,
 Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung (Aufwendungen für
-Sachleistungen bei Krankheit und Mutterschaft, Arbeitsunfällen und Berufskrank-
+Sachleistungen bei Krankheit und Mutterschaft, Arbeitsunfällen und Berufskrankheiten sowie Leistungen bei Arbeitslosigkeit) und Artikel 105 Absatz 2 der Durchführungsverordnung (Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
 
-167
+136
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-heiten sowie Leistungen bei Arbeitslosigkeit) und Artikel 105 Absatz 2 der Durchführungsverordnung (Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-69. Dänemark–Vereinigtes Königreich
+27. Dänemark–Vereinigtes Königreich
 1. Briefwechsel vom 30. März 1977 und vom 19. April 1977 in der Fassung des
 Briefwechsels vom 8. November 1989 und vom 10. Januar 1990 zu Artikel 36
 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung und Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf Erstattung der
@@ -8913,7 +7167,7 @@ Sachleistungen
 
 b)
 
-…
+...
 
 c)
 
@@ -8922,26 +7176,9 @@ der Durchführungsverordnung)
 
 2. Briefwechsel vom 5. März und 10. September 1984 über die Nichtanwendung der
 Vereinbarung über den Verzicht auf die Erstattung der nach Artikel 69 der Verordnung gewährten Leistungen wegen Arbeitslosigkeit auf Selbstständige in den Beziehungen mit Gibraltar.
-70. Deutschland–Estland
+28. Deutschland–Spanien
 Gegenstandslos
-71. Deutschland–Griechenland
-a)
-
-Artikel 1 und 3 bis 6 der Verwaltungsvereinbarung vom 19. Oktober 1962
-und zweite Verwaltungsvereinbarung vom 23. Oktober 1972 zum Abkommen über Arbeitslosenversicherung vom 31. Mai 1961.
-
-b)
-
-Vereinbarung vom 11. Mai 1981 über die Erstattung von Familienbeihilfen.
-
-c)
-
-Abkommen vom 11. März 1982 über die Erstattungen von Aufwendungen
-für Sachleistungen der Krankenversicherung.
-
-72. Deutschland–Spanien
-Gegenstandslos
-73. Deutschland–Frankreich
+29. Deutschland–Frankreich
 a)
 
 Artikel 2 bis 4 und 22 bis 28 der Zweiten Verwaltungsvereinbarung vom
@@ -8958,12 +7195,6 @@ c)
 
 Abkommen vom 14. Oktober 1977 über den Verzicht auf Erstattung nach
 Artikel 70 Absatz 3 der Verordnung (Aufwendungen für Leistungen bei Arbeitslosigkeit).
-
-168
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 d)
 
@@ -8982,14 +7213,34 @@ f)
 Abkommen vom 26. Mai 1981 über die Durchführung des Artikels 105 Absatz 2 der Durchführungsverordnung (gegenseitiger Erstattungsverzicht bei
 den Kosten für verwaltungsmässige und ärztliche Kontrollen).
 
-74. Deutschland–Irland
+30. Deutschland–Griechenland
+a)
+
+Artikel 1 und 3 bis 6 der Verwaltungsvereinbarung vom 19. Oktober 1962
+und zweite Verwaltungsvereinbarung vom 23. Oktober 1972 zum Abkommen über Arbeitslosenversicherung vom 31. Mai 1961.
+137
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+b)
+
+Vereinbarung vom 11. Mai 1981 über die Erstattung von Familienbeihilfen.
+
+c)
+
+Abkommen vom 11. März 1982 über die Erstattungen von Aufwendungen
+für Sachleistungen der Krankenversicherung.
+
+31. Deutschland–Irland
 Abkommen vom 20. März 1981 nach Artikel 36 Absatz 3, Artikel 63 Absatz 3 und
 Artikel 70 Absatz 3 der Verordnung (gegenseitiger Erstattungsverzicht bei den
 Kosten für Sachleistungen im Falle von Krankheit, Mutterschaft, Arbeitsunfall und
 Berufskrankheit sowie Leistungen wegen Arbeitslosigkeit) und Artikel 105 Absatz 2
 der Durchführungsverordnung (gegenseitiger Erstattungsverzicht bei den Kosten für
 verwaltungsmässige und ärztliche Kontrolle).
-75. Deutschland–Italien
+32. Deutschland–Italien
 a)
 
 Artikel 14, Artikel 17 Absatz 1, Artikel 18, Artikel 42, Artikel 45 Absatz 1
@@ -9013,20 +7264,7 @@ d)
 Abkommen vom 3. April 2000 über die Einziehung und Beitreibung von
 Beiträgen der sozialen Sicherheit.
 
-76. Deutschland–Zypern
-Gegenstandslos
-77. Deutschland–Lettland
-Gegenstandslos
-78. Deutschland–Litauen
-Gegenstandslos
-
-169
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-79. Deutschland–Luxemburg
+33. Deutschland–Luxemburg
 a)
 
 Artikel 1 und 2 der Vereinbarung vom 27. Juni 1963 über die Durchführung
@@ -9055,11 +7293,13 @@ e)
 Vereinbarung vom 25. Januar 1990 über die Durchführung der Artikel 20
 und 22 Absatz 1 Buchstaben b) und c) der Verordnung.
 
-80. Deutschland–Ungarn
-Keine
-81. Deutschland–Malta
-Gegenstandslos
-82. Deutschland–Niederlande
+138
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+34. Deutschland–Niederlande
 a)
 
 Artikel 9, Artikel 10 Absätze 2 bis 5, Artikel 17, 18, 19 und 21 der Ersten
@@ -9089,12 +7329,6 @@ f)
 Abkommen vom 11. Oktober 1979 über die Durchführung des Artikels 92
 der Verordnung (Mindestbetrag für die Eintreibung von Sozialversicherungsbeiträgen).
 
-170
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 g)
 
 Vereinbarung vom 1. Oktober 1981 über die Erstattung von Aufwendungen
@@ -9105,7 +7339,7 @@ h)
 Abkommen vom 15. Februar 1982 über die Durchführung des Artikels 20
 der Verordnung bei Familienangehörigen von Grenzgängern.
 
-83. Deutschland–Österreich
+35. Deutschland–Österreich
 a)
 
 Abschnitt II Nummer 1 und Abschnitt III der Vereinbarung vom 2. August
@@ -9117,41 +7351,20 @@ b)
 Vereinbarung vom 21. April 1999 über die Kostenerstattung im Bereich der
 sozialen Sicherheit.
 
-84. Deutschland–Polen
-a)
-
-Vereinbarung vom 11. Januar 1977 zur Durchführung des Abkommens vom
-9. Oktober 1975 über Renten- und Unfallversicherung;
-
-b)
-
-Artikel 5 der Vereinbarung vom 19. Dezember 1995 zur Durchführung des
-Abkommens vom 8. Dezember 1990 über Soziale Sicherheit betreffend die
-Zahlung von Renten über die Verbindungsstellen;
-
-c)
-
-Artikel 26 der Vereinbarung vom 24. Oktober 1996 betreffend den Verzicht
-auf Erstattung der Kosten für kontrollärztliche Untersuchungen, Beobachtungen, Fahrten der Ärzte und der Versicherten im Hinblick auf Geldleistungen bei Krankheit und Mutterschaft.
-
-85. Deutschland–Portugal
+36. Deutschland–Portugal
 Abkommen vom 10. Februar 1998 über die erstattung von Aufwendungen für Sachleistungen der Krankenversicherung.
-86. Deutschland–Slowenien
+37. Deutschland–Finnland
 Keine
-87. Deutschland–Slowakei
-Gegenstandslos
-88. Deutschland–Finnland
-Keine
-89. Deutschland–Schweden
+38. Deutschland–Schweden
 Keine
 
-171
+139
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-90. Deutschland–Vereinigtes Königreich
+39. Deutschland–Vereinigtes Königreich
 a)
 
 Artikel 8, 9, 25 bis 27 und 29 bis 32 der Vereinbarung vom 10. Dezember
@@ -9168,159 +7381,49 @@ c)
 Briefwechsel vom 18. Juli und 28. September 1983 über die Nichtanwendung der Vereinbarungen über den Verzicht auf die Erstattung der nach Artikel 69 der Verordnung gewährten Leistungen wegen Arbeitslosigkeit auf
 Selbstständige in den Beziehungen mit Gibraltar.
 
-91. Estland–Griechenland
-Gegenstandslos
-92. Estland–Spanien
-Gegenstandslos
-93. Estland–Frankreich
-Gegenstandslos
-94. Estland–Irland
-Gegenstandslos
-95. Estland–Italien
-Gegenstandslos
-96. Estland–Zypern
-Gegenstandslos
-97. Estland–Lettland
+40. Spanien–Frankreich
 Keine
-98. Estland–Litauen
-Keine
-99. Estland–Luxemburg
+41. Spanien–Griechenland
 Gegenstandslos
-100. Estland–Ungarn
+42. Spanien–Irland
 Gegenstandslos
-101. Estland–Malta
-Gegenstandslos
-172
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-102. Estland–Niederlande
-Gegenstandslos
-103. Estland–Österreich
-Gegenstandslos
-104. Estland–Polen
-Gegenstandslos
-105. Estland–Portugal
-Gegenstandslos
-106. Estland–Slowenien
-Gegenstandslos
-107. Estland–Slowakei
-Gegenstandslos
-108. Estland–Finnland
-Keine
-109. Estland–Schweden
-Keine
-110. Estland–Vereinigtes Königreich
-Gegenstandslos
-111. Griechenland–Spanien
-Gegenstandslos
-112. Griechenland–Frankreich
-Keine
-113. Griechenland–Irland
-Gegenstandslos
-114. Griechenland–Italien
-Gegenstandslos
-115. Griechenland–Zypern
-Keine
-116. Griechenland–Lettland
-Gegenstandslos
-173
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-117. Griechenland–Litauen
-Gegenstandslos
-118. Griechenland–Luxemburg
-Gegenstandslos
-119. Griechenland–Ungarn
-Gegenstandslos
-120. Griechenland–Malta
-Gegenstandslos
-121. Griechenland–Niederlande
-Briefwechsel vom 8. September 1992 und 30. Juni 1993 über die Verfahrensweisen
-bei der Erstattung zwischen Trägern.
-122. Griechenland–Österreich
-Vereinbarung über den Verzicht auf Kostenerstattung für verwaltungsmässige
-Kontrollen und ärztliche Untersuchungen gemäss Artikel 105 Absatz 2 der Durchführungsverordnung in Form eines schriftlichen Vermerks vom 29. April 1999.
-123. Griechenland–Polen
-Keine
-124. Griechenland–Portugal
-Gegenstandslos
-125. Griechenland–Slowenien
-Gegenstandslos
-126. Griechenland–Slowakei
-Keine
-127. Griechenland–Finnland
-Keine
-128. Griechenland–Schweden
-Keine
-129. Griechenland–Vereinigtes Königreich
-Gegenstandslos
-130. Spanien–Frankreich
-Keine
-174
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-131. Spanien–Irland
-Gegenstandslos
-132. Spanien–Italien
+43. Spanien–Italien
 Abkommen über ein neues Verfahren für die Verbesserung und Vereinfachung der
 Erstattung von Ausgaben für die Gesundheitsfürsorge vom 21. November 1997
 betreffend Artikel 36 Absatz 3 der Verordnung (Erstattung der Aufwendungen für
 Sachleistungen der Kranken-/Mutterschaftsversicherung) und die Artikel 93, 94, 95,
 100 und 102 Absatz 5 der Durchführungsverordnung (Verfahren bei Erstattung von
 Leistungen der Kranken-/Mutterschaftsversicherung und bei Forderungsrückständen).
-133. Spanien–Zypern
-Gegenstandslos
-134. Spanien–Lettland
-Gegenstandslos
-135. Spanien–Litauen
-Gegenstandslos
-136. Spanien–Luxemburg
+44. Spanien–Luxemburg
 Keine
-137. Spanien–Ungarn
-Gegenstandslos
-138. Spanien–Malta
-Gegenstandslos
-139. Spanien–Niederlande
+45. Spanien–Niederlande
 Vereinbarung vom 21. Februar 2000 zwischen den Niederlanden und Spanien zur
 Erleichterung der Regelung gegenseitiger Forderungen im Zusammenhang mit
 Kranken- und Mutterschaftsversicherungsleistungen bei der Umsetzung der Bestimmungen der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72.
-140. Spanien–Österreich
+46. Spanien–Österreich
 Keine
-141. Spanien–Polen
-Keine
-142. Spanien–Portugal
+47. Spanien–Portugal
 Die Artikel 42, 43 und 44 der Verwaltungsvereinbarung vom 22. Mai 1970.
 
-175
+140
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-143. Spanien–Slowenien
-Gegenstandslos
-144. Spanien–Slowakei
-Gegenstandslos
-145. Spanien–Finnland
+48. Spanien–Finnland
 Keine
-146. Spanien–Schweden
+49. Spanien–Schweden
 Keine
-147. Spanien–Vereinigtes Königreich
+50. Spanien–Vereinigtes Königreich
 Die Vereinbarungen vom 18. Juni 1999 über die Erstattung von Kosten für Sachleistungen, die gemäss den Bestimmungen der Verordnungen (EWG) Nr. 1408/71 und
 (EWG) Nr. 574/72 gewährt werden.
-148. Frankreich–Irland
+51. Frankreich–Griechenland
+Keine
+52. Frankreich–Irland
 Briefwechsel vom 30. Juli und 26. September 1980 über den gegenseitigen Verzicht
 auf Erstattung der Leistungen bei Arbeitslosigkeit (Artikel 70 Absatz 3 der Verordnung).
-149. Frankreich–Italien
+53. Frankreich–Italien
 a)
 
 Artikel 2 bis 4 der Verwaltungsvereinbarung vom 12. April 1950 zur Durchführung des Allgemeinen Abkommens vom 31. März 1948 (Zulage zu französischen Arbeitsunfallrenten).
@@ -9346,20 +7449,7 @@ Die Vereinbarung vom 28. Juni 2000 über den Verzicht der Kostenerstattung
 gemäss Artikel 105 Absatz 1 der Verordnung (EWG) Nr. 574/72 für verwaltungsmässige Kontrollen und ärztliche Untersuchungen, gefordert unter
 Artikel 51 der obengenannten Verordnung.
 
-150. Frankreich–Zypern
-Gegenstandslos
-
-176
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-151. Frankreich–Lettland
-Gegenstandslos
-152. Frankreich–Litauen
-Gegenstandslos
-153. Frankreich–Luxemburg
+54. Frankreich–Luxemburg
 a)
 
 Vereinbarung vom 24. Februar 1962 nach Artikel 51 der Verordnung Nr. 3
@@ -9368,9 +7458,14 @@ und die zur Durchführung dieser Vereinbarung getroffene Verwaltungsvereinbarung
 b)
 
 Vereinbarung vom 2. Juli 1976 über den Verzicht auf die in Artikel 36 Absatz 3 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
+141
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 vorgesehene Erstattung der Aufwendungen für Sachleistungen der Kranken-/
 Mutterschaftsversicherung, die den Familienangehörigen eines Arbeitnehmers gewährt werden, die nicht in demselben Land wie dieser wohnen.
-
 c)
 
 Vereinbarung vom 2. Juli 1976 über den Verzicht auf die in Artikel 36 Absatz 3 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
@@ -9386,11 +7481,7 @@ e)
 
 Briefwechsel vom 17. Juli und 20. September 1995 betreffend die Bedingungen für den Abschluss der gegenseitigen Forderungen gemäss den Artikeln 93, 95 und 96 der Durchführungsverordnung.
 
-154. Frankreich–Ungarn
-Gegenstandslos
-155. Frankreich–Malta
-Gegenstandslos
-156. Frankreich–Niederlande
+55. Frankreich–Niederlande
 a)
 
 Die Vereinbarung vom 28. April 1997 über den Verzicht auf Kostenerstattung für verwaltungsmässige Kontrollen und ärztliche Untersuchungen gemäss Artikel 105 der Durchführungsverordnung.
@@ -9400,31 +7491,16 @@ b)
 Die Vereinbarung vom 29. September 1998 zur Festlegung der Sonderbedingungen für die Ermittlung der für Sachleistungen zu erstattenden Beträge gemäss den Verordnungen (EWG) Nr. 1408/71 und (EWG)
 Nr. 574/72.
 
-177
-
-0.831.109.268.11
 c)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Die Vereinbarungen vom 3. Februar 1999 zur Festlegung der Sonderbedingungen für Verwaltung und Regelung gegenseitiger Forderungen bei Leistungen im Krankheitsfall gemäss den Verordnungen (EWG) Nr. 1408/71
 und (EWG) Nr. 574/72.
 
-157. Frankreich–Österreich
+56. Frankreich–Österreich
 Keine
-158. Frankreich–Polen
-Keine
-159. Frankreich–Portugal
+57. Frankreich–Portugal
 Vereinbarung vom 28. April 1999 zur Festlegung der ausführlichen Sonderregelungen für Verwaltung und Regelung gegenseitiger Forderungen für ärztliche Behandlung gemäss den Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72.
-160. Frankreich–Slowenien
-Keine
-161. Frankreich–Slowakei
-Keine
-162. Frankreich–Finnland
-Gegenstandslos
-163. Frankreich–Schweden
-Gegenstandslos
-164. Frankreich–Vereinigtes Königreich
+58. Frankreich–Vereinigtes Königreich
 a)
 
 Der Schriftwechsel vom 25. März und vom 28. April 1997 betreffend Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf Kostenerstattung für verwaltungsmässige Kontrollen und ärztliche Untersuchungen).
@@ -9434,32 +7510,52 @@ b)
 Die Vereinbarung vom 8. Dezember 1998 über bestimmte Verfahren zur
 Ermittlung der für Sachleistungen zu erstattenden Beträge gemäss den Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72.
 
-165. Irland–Italien
-Gegenstandslos
-166. Irland–Zypern
-Gegenstandslos
-167. Irland–Lettland
-Gegenstandslos
-
-178
+142
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-168. Irland–Litauen
+58a. Frankreich–Finnland
 Gegenstandslos
-169. Irland–Luxemburg
+58b. Frankreich–Schweden
+Gegenstandslos
+59. Griechenland–Irland
+Gegenstandslos
+60. Griechenland–Italien
+Gegenstandslos
+61. Griechenland–Luxemburg
+Gegenstandslos
+62. Griechenland–Niederlande
+Briefwechsel vom 8. September 1992 und 30. Juni 1993 über die Verfahrensweisen
+bei der Erstattung zwischen Trägern.
+63. Griechenland–Österreich
+Vereinbarung über den Verzicht auf Kostenerstattung für verwaltungsmässige
+Kontrollen und ärztliche Untersuchungen gemäss Artikel 105 Absatz 2 der Durchführungsverordnung in Form eines schriftlichen Vermerks vom 29. April 1999.
+64. Griechenland–Portugal
+Gegenstandslos
+65. Griechenland–Finnland
+Keine
+66. Griechenland–Schweden
+Keine
+67. Griechenland–Vereinigtes Königreich
+Gegenstandslos
+68. Irland–Italien
+Gegenstandslos
+69. Irland–Luxemburg
 Briefwechsel vom 26. September 1975 und vom 5. August 1976 zu Artikel 36
 Absatz 3 und Artikel 63 Absatz 3 der Verordnung und Artikel 105 Absatz 2 der
 Durchführungsverordnung (Verzicht auf Erstattung der Aufwendungen für nach
 Titel III Kapitel 1 oder 4 der Verordnung gewährte Sachleistungen und der Kosten
+
+143
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 der verwaltungsmässigen und ärztlichen Kontrollen nach Artikel 105 der Durchführungsverordnung).
-170. Irland–Ungarn
-Gegenstandslos
-171. Irland–Malta
-Gegenstandslos
-172. Irland–Niederlande
+70. Irland–Niederlande
 a)
 
 Briefwechsel vom 28. Juli 1978 und 10. Oktober 1978 zu Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung (teilweise gegenseitiger Verzicht auf Erstattung der Aufwendungen für Sachleistungen bei Krankheit,
@@ -9472,51 +7568,35 @@ der Verordnung (Erstattungsverzicht bei Leistungen nach Artikel 69 der
 Verordnung) und Artikel 105 Absatz 2 der Durchführungsverordnung (Erstattungsverzicht bei Kosten für verwaltungsmässige und ärztliche Kontrolle
 nach Artikel 105 der Durchführungsverordnung).
 
-173. Irland–Österreich
+71. Irland–Österreich
 Vereinbarung vom 25. April 2000 über die Kostenerstattung im Bereich der sozialen
 Sicherheit.
-174. Irland–Polen
+72. Irland–Portugal
 Gegenstandslos
-175. Irland–Portugal
+73. Irland–Finnland
 Gegenstandslos
-176. Irland–Slowenien
-Gegenstandslos
-177. Irland–Slowakei
-Gegenstandslos
-
-179
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-178. Irland–Finnland
-Gegenstandslos
-179. Irland–Schweden
+74. Irland–Schweden
 Vereinbarung vom 8. November 2000 über den Verzicht auf die Erstattung von
 Aufwendungen für Sachleistungen bei Krankheit, Mutterschaft, Arbeitsunfällen und
 Berufskrankheiten sowie der Kosten für verwaltungsmässige und ärztliche Kontrollen.
-180. Irland–Vereinigtes Königreich
+75. Irland–Vereinigtes Königreich
 Briefwechsel vom 9. Juli 1975 zu Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der
 Verordnung (Vereinbarungen über die Erstattung oder den Verzicht auf Erstattung
 der Aufwendungen für nach Titel III Kapitel 1 oder 4 der Verordnung gewährte
 Sachleistungen) und Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht
 auf Erstattung der Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-181. Italien–Zypern
-Gegenstandslos
-182. Italien–Lettland
-Gegenstandslos
-183. Italien–Litauen
-Gegenstandslos
-184. Italien–Luxemburg
+76. Italien–Luxemburg
 Artikel 4 Absätze 5 und 6 der Verwaltungsvereinbarung vom 19. Januar 1955 über
 die Einzelheiten der Durchführung des Allgemeinen Abkommens über die soziale
 Sicherheit (Krankenversicherung der Arbeitnehmer in der Landwirtschaft).
-185. Italien–Ungarn
-Gegenstandslos
-186. Italien–Malta
-Gegenstandslos
-187. Italien–Niederlande
+
+144
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+77. Italien–Niederlande
 a)
 
 Artikel 9 Absatz 3 und Artikel 11 Absatz 3 der Verwaltungsvereinbarung
@@ -9529,135 +7609,24 @@ Vereinbarung vom 27. Juni 1963 zur Durchführung des Artikels 75 Absatz 3
 der Verordnung Nr. 4 (Erstattung der Sachleistungen für Rentenberechtigte
 und für ihre Familienangehörigen).
 
-180
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 c)
-
-0.831.109.268.11
 
 Vereinbarung vom 24. Dezember 1996/27. Februar 1997 betreffend Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung.
 
-188. Italien–Österreich
+78. Italien–Österreich
 Keine
-189. Italien–Polen
+79. Italien–Portugal
 Gegenstandslos
-190. Italien–Portugal
+80. Italien–Finnland
 Gegenstandslos
-191. Italien–Slowenien
+81. Italien–Schweden
 Keine
-192. Italien–Slowakei
-Gegenstandslos
-193. Italien–Finnland
-Gegenstandslos
-194. Italien–Schweden
-Keine
-195. Italien–Vereinigtes Königreich
+82. Italien–Vereinigtes Königreich
 Briefwechsel vom 1. Februar und 16. Februar 1995 zu Artikel 36 Absatz 3 und
 Artikel 63 Absatz 3 der Verordnung (Erstattung oder Verzicht auf Erstattung der
 Aufwendungen für Sachleistungen) und Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf Erstattung der Kosten der verwaltungsmässigen und
 ärztlichen Kontrolle).
-196. Zypern–Lettland
-Gegenstandslos
-197. Zypern–Litauen
-Gegenstandslos
-198. Zypern–Luxemburg
-Gegenstandslos
-199. Zypern–Ungarn
-Gegenstandslos
-200. Zypern–Malta
-Gegenstandslos
-181
-
-0.831.109.268.11
-201. Zypern–Niederlande
-Gegenstandslos
-202. Zypern–Österreich
-Keine
-203. Zypern–Polen
-Gegenstandslos
-204. Zypern–Portugal
-Gegenstandslos
-205. Zypern–Slowenien
-Gegenstandslos
-206. Zypern–Slowakei
-Keine
-207. Zypern–Finnland
-Gegenstandslos
-208. Zypern–Schweden
-Gegenstandslos
-209. Zypern–Vereinigtes Königreich
-Keine
-210. Lettland–Litauen
-Keine
-211. Lettland–Luxemburg
-Gegenstandslos
-212. Lettland–Ungarn
-Gegenstandslos
-213. Lettland–Malta
-Gegenstandslos
-214. Lettland–Niederlande
-Gegenstandslos
-215. Lettland–Österreich
-Gegenstandslos
-182
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-216. Lettland–Polen
-Gegenstandslos
-217. Lettland–Portugal
-Gegenstandslos
-218. Lettland–Slowenien
-Gegenstandslos
-219. Lettland–Slowakei
-Gegenstandslos
-220. Lettland–Finnland
-Keine
-221. Lettland–Schweden
-Keine
-222. Lettland–Vereinigtes Königreich
-Gegenstandslos
-223. Litauen–Luxemburg
-Gegenstandslos
-224. Litauen–Ungarn
-Gegenstandslos
-225. Litauen–Malta
-Gegenstandslos
-226. Litauen–Niederlande
-Gegenstandslos
-227. Litauen–Österreich
-Gegenstandslos
-228. Litauen–Polen
-Gegenstandslos
-229. Litauen–Portugal
-Gegenstandslos
-230. Litauen–Slowenien
-Gegenstandslos
-183
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-231. Litauen–Slowakei
-Gegenstandslos
-232. Litauen–Finnland
-Keine
-233. Litauen–Schweden
-Keine
-234. Litauen–Vereinigtes Königreich
-Gegenstandslos
-235. Luxemburg–Ungarn
-Gegenstandslos
-236. Luxemburg–Malta
-Gegenstandslos
-237. Luxemburg–Niederlande
+83. Luxemburg–Niederlande
 a)
 
 Vereinbarung vom 1. November 1976 über den Verzicht auf Erstattung der
@@ -9675,30 +7644,23 @@ c)
 Vereinbarung vom 20. Dezember 1978 über die Erhebung und Einziehung
 von Sozialversicherungsbeiträgen.
 
-238. Luxemburg–Österreich
+84. Luxemburg–Österreich
 Vereinbarung vom 22. Juni 1995 über die Kostenerstattung im Bereich der sozialen
 Sicherheit.
-239. Luxemburg–Polen
-Keine
-240. Luxemburg–Portugal
-Keine
-241. Luxemburg–Slowenien
-Keine
-
-184
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+145
 
 0.831.109.268.11
 
-242. Luxemburg–Slowakei
-Gegenstandslos
-243. Luxemburg–Finnland
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+85. Luxemburg–Portugal
+Keine
+86. Luxemburg–Finnland
 Erstattungsvereinbarung vom 24. Februar 1994 nach Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung.
-244. Luxemburg–Schweden
+87. Luxemburg–Schweden
 Vereinbarung vom 27. November 1996 über die Erstattung der Aufwendungen im
 Bereich der sozialen Sicherheit.
-245. Luxemburg–Vereinigtes Königreich
+88. Luxemburg–Vereinigtes Königreich
 a)
 
 Briefwechsel vom 28. November 1975 und vom 18. Dezember 1975 zu Artikel 70 Absatz 3 der Verordnung (Verzicht auf Erstattung der Aufwendungen für aufgrund von Artikel 69 der Verordnung erbrachte Leistungen).
@@ -9714,64 +7676,10 @@ c)
 Briefwechsel vom 18. Juli und 27. Oktober 1983 über die Nichtanwendung
 der unter a) erwähnten Vereinbarung auf Selbstständige, die zwischen Luxemburg und Gibraltar zu- und abwandern.
 
-246. Ungarn–Malta
-Gegenstandslos
-247. Ungarn–Niederlande
-Keine
-248. Ungarn–Österreich
-Keine
-249. Ungarn–Polen
-Keine
-250. Ungarn–Portugal
-Gegenstandslos
-251. Ungarn–Slowenien
-Keine
-
-185
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-252. Ungarn–Slowakei
-Keine
-253. Ungarn–Finnland
-Keine
-254. Ungarn–Schweden
-Keine
-255. Ungarn–Vereinigtes Königreich
-Keine
-256. Malta–Niederlande
-Gegenstandslos
-257. Malta–Österreich
-Gegenstandslos
-258. Malta–Polen
-Gegenstandslos
-259. Malta–Portugal
-Gegenstandslos
-260. Malta–Slowenien
-Gegenstandslos
-261. Malta–Slowakei
-Gegenstandslos
-262. Malta–Finnland
-Gegenstandslos
-263. Malta–Schweden
-Gegenstandslos
-264. Malta–Vereinigtes Königreich
-Keine
-265. Niederlande–Österreich
+89. Niederlande–Österreich
 Vereinbarung vom 17. November 1993 über die Kostenerstattung im Bereich der
 sozialen Sicherheit.
-
-186
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-266. Niederlande–Polen
-Gegenstandslos
-267. Niederlande–Portugal
+90. Niederlande–Portugal
 a)
 
 Artikel 33 und 34 der Verwaltungsvereinbarung vom 9. Mai 1980.
@@ -9780,15 +7688,18 @@ b)
 
 Vereinbarung vom 11. Dezember 1987 über die Erstattung von Sachleistungen bei Krankheit und Mutterschaft.
 
-268. Niederlande–Slowenien
-Keine
-269. Niederlande–Slowakei
-Keine
-270. Niederlande–Finnland
+91. Niederlande–Finnland
 Erstattungsvereinbarung vom 26. Januar 1994 nach Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung.
-271. Niederlande–Schweden
+92. Niederlande–Schweden
 Vereinbarung vom 28. Juni 2000 über die Erstattung von Aufwendungen für Sachleistungen nach Titel III Kapitel 1 der Verordnung.
-272. Niederlande–Vereinigtes Königreich
+
+146
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+93. Niederlande–Vereinigtes Königreich
 a)
 
 Artikel 3 Satz 2 der Verwaltungsvereinbarung vom 12. Juni 1956 über die
@@ -9800,28 +7711,15 @@ Briefwechsel vom 25. April und vom 26. Mai 1986 zu Artikel 36 Absatz 3
 der Verordnung (Erstattung oder Verzicht auf Erstattung der Ausgaben für
 Sachleistungen) in der geänderten Fassung.
 
-273. Österreich–Polen
-Keine
-274. Österreich–Portugal
+94. Österreich–Portugal
 Vereinbarung vom 16. Dezember 1998 über die Kostenerstattung von Sachleistungen.
-275. Österreich–Slowenien
-Keine
-276. Österreich–Slowakei
-Gegenstandslos
-
-187
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-277. Österreich–Finnland
+95. Österreich–Finnland
 Vereinbarung vom 23. Juni 1994 über die Kostenerstattung im Bereich der sozialen
 Sicherheit.
-278. Österreich–Schweden
+96. Österreich–Schweden
 Vereinbarung vom 22. Dezember 1993 über die Kostenerstattung im Bereich der
 sozialen Sicherheit.
-279. Österreich–Vereinigtes Königreich
+97. Österreich–Vereinigtes Königreich
 a)
 
 Artikel 18 Absätze 1 und 2 der Vereinbarung vom 10. November 1980 zur
@@ -9841,76 +7739,40 @@ c)
 
 Vereinbarung vom 30. November 1994 über die Kostenerstattung im Bereich der sozialen Sicherheit.
 
-280. Polen–Portugal
+98. Portugal-Finnland
 Gegenstandslos
-281. Polen–Slowenien
+99. Portugal-Schweden
 Keine
-282. Polen–Slowakei
-Keine
-283. Polen–Finnland
-Gegenstandslos
-284. Polen–Schweden
-Keine
-285. Polen–Vereinigtes Königreich
-Keine
-286. Portugal–Slowenien
-Gegenstandslos
-188
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-287. Portugal–Slowakei
-Gegenstandslos
-288. Portugal-Finnland
-Gegenstandslos
-289. Portugal-Schweden
-Keine
-290. Portugal–Vereinigtes Königreich
-Artikel 3 und 4 des Anhangs der Verwaltungsvereinbarung vom 31. Dezember 1981
-zur Anwendung des Protokolls vom 15. November 1978 über die ärztliche Behandlung.
-291. Slowenien–Slowakei
-Keine
-292. Slowenien–Finnland
-Gegenstandslos
-293. Slowenien–Schweden
-Keine
-294. Slowenien–Vereinigtes Königreich
-Keine
-295. Slowakei–Finnland
-Gegenstandslos
-296. Slowakei–Schweden
-Gegenstandslos
-297. Slowakei–Vereinigtes Königreich
-Keine
-298. Finnland–Schweden
-Artikel 23 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit:
-Vereinbarung des gegenseitigen Verzichts auf Erstattungen nach Artikel 36 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung (Aufwendungen
-für Sachleistungen bei Krankheit und Mutterschaft, Arbeitsunfällen und Berufskrankheiten sowie Leistungen bei Arbeitslosigkeit) und Artikel 105 Absatz 2 der
-Durchführungsverordnung (Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-
-189
+147
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-299. Finnland–Vereinigtes Königreich
+100. Portugal–Vereinigtes Königreich
+Artikel 3 und 4 des Anhangs der Verwaltungsvereinbarung vom 31. Dezember 1981
+zur Anwendung des Protokolls vom 15. November 1978 über die ärztliche Behandlung.
+101. Finnland–Schweden
+Artikel 23 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit:
+Vereinbarung des gegenseitigen Verzichts auf Erstattungen nach Artikel 36 Absatz 3, Artikel 63 Absatz 3 und Artikel 70 Absatz 3 der Verordnung (Aufwendungen
+für Sachleistungen bei Krankheit und Mutterschaft, Arbeitsunfällen und Berufskrankheiten sowie Leistungen bei Arbeitslosigkeit) und Artikel 105 Absatz 2 der
+Durchführungsverordnung (Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
+102. Finnland–Vereinigtes Königreich
 Briefwechsel vom 1. und 20. Juni 1995 betreffend Artikel 36 Absatz 3 und Artikel 63 Absatz 3 der Verordnung (EWG) Nr. 1408/71 (Erstattung oder Verzicht auf
 Erstattung der Ausgaben für Sachleistungen) und Artikel 105 Absatz 2 der Verordnung (EWG) Nr. 574/72 (Verzicht auf Erstattung der Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
-300. Schweden–Vereinigtes Königreich
+103. Schweden–Vereinigtes Königreich
 Vereinbarung vom 15. April 1997 betreffend Artikel 36 Absatz 3 und Artikel 63
 Absatz 3 der Verordnung (Erstattung oder Verzicht auf die Erstattung der Aufwendungen für Sachleistungen) sowie Artikel 105 Absatz 2 der Durchführungsverordnung (Verzicht auf die Kosten der verwaltungsmässigen und ärztlichen Kontrolle).
 Schweiz
-Gegenstandslos
+Gegenstandslos.
 
-190
+148
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-Anhang 619
+Anhang 618
 
 Leistungszahlungsverfahren
 (Art. 4 Abs. 6, Art. 53 Abs. 1 und Art. 122 der Durchführungsverordnung)
@@ -9920,11 +7782,9 @@ die Verbindungsstellen geleistet. Die laufenden und andere Zahlungen werden nach
 den in diesem Anhang jeweils bezeichneten Verfahren vorgenommen.
 A. Belgien
 Unmittelbare Zahlung
-B. Tschechische Republik
+B. Dänemark
 Unmittelbare Zahlung
-C. Dänemark
-Unmittelbare Zahlung
-D. Deutschland
+C. Deutschland
 1. Rentenversicherung der Arbeiter (Invalidität, Alter, Tod):
 a)
 
@@ -9954,22 +7814,21 @@ den in Anhang 5 genannten Bestimmungen)
 
 3. Alterssicherung der Landwirte: Unmittelbare Zahlung
 4. Unfallversicherung:
-19
+a)
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
+18
 
-191
+im Verhältnis zu Italien, den Niederlanden und Portugal: Zahlung über die
+Verbindungsstellen des zuständigen Mitgliedstaats und des Wohnmitgliedstaats (gemeinsame Anwendung der Artikel 53 bis 58 der Durchführungsverordnung und der in Anhang 5 genannten Bestimmungen)
+
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+149
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
-
-a)
-
-im Verhältnis zu Italien, den Niederlanden und Portugal: Zahlung über die
-Verbindungsstellen des zuständigen Mitgliedstaats und des Wohnmitgliedstaats (gemeinsame Anwendung der Artikel 53 bis 58 der Durchführungsverordnung und der in Anhang 5 genannten Bestimmungen)
 
 b)
 
@@ -9981,19 +7840,16 @@ im Verhältnis zu Dänemark, Finnland, Irland, Luxemburg, Schweden und
 dem Vereinigten Königreich: unmittelbare Zahlung, sofern nichts anderes
 vorgesehen ist
 
-E. Estland
-1. Im Allgemeinen: unmittelbare Zahlung.
-2. Im Verhältnis zu Lettland und Litauen: Zahlung über Verbindungsstellen.
-F. Griechenland
+D. Spanien
 Unmittelbare Zahlung
-G. Spanien
-Unmittelbare Zahlung
-H. Frankreich
+E. Frankreich
 1. Alle Systeme, ausser dem System der Seeleute: Unmittelbare Zahlung
 2. System der Seeleute: Zahlung durch die hierzu bestimmte Stelle in dem Mitgliedstaat, in dem der Berechtigte wohnt
-I. Irland
+F. Griechenland
 Unmittelbare Zahlung
-J. Italien
+G. Irland
+Unmittelbare Zahlung
+H. Italien
 a)
 
 Arbeitnehmer
@@ -10006,353 +7862,111 @@ b)
 
 Selbstständige: Unmittelbare Zahlung
 
-K. Zypern
+I. Luxemburg
 Unmittelbare Zahlung
-
-192
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-L. Lettland
-1. Unmittelbare Zahlung.
-2. Im Verhältnis zur Republik Estland und zur Republik Litauen: Zahlung über
-Verbindungsstellen.
-M. Litauen
-1. Im Verhältnis zu Belgien, Tschechischen Republik, Dänemark, Deutschland,
-Griechenland, Spanien, Frankreich, Irland, Italien, Zypern, Luxemburg, Ungarn,
-Malta, den Niederlanden, Österreich, Polen, Portugal, Slowenien, der Slowakei,
-Finnland, Schweden und dem Vereinigten Königreich: unmittelbare Zahlung.
-2. Im Verhältnis zu Estland und Lettland: Zahlung über die Verbindungsstellen
-(gemeinsame Durchführung der Art. 53–58 der Durchführungsverordnung).
-N. Luxemburg
-Unmittelbare Zahlung
-O. Ungarn
-Unmittelbare Zahlung
-P. Malta
-Unmittelbare Zahlung
-Q. Niederlande
+J. Niederlande
 1. im Verhältnis zu Belgien, Dänemark, Spanien, Frankreich, Griechenland, Irland,
 Italien, Luxemburg, Portugal und dem Vereinigten Königreich: Unmittelbare Zahlung
 2. im Verhältnis zu Deutschland: Zahlung über die Verbindungsstellen (Anwendung
 der in Anhang 5 genannten Bestimmungen)
-R. Österreich
-Unmittelbare Zahlung
-S. Polen
-1. Allgemeiner Grundsatz: unmittelbare Zahlung von Leistungen.
-2. Im Verhältnis zu Deutschland auf der Grundlage der geschlossenen Vereinbarungen: Zahlung durch Stellen am Wohnsitz des Leistungsempfängers (gleichzeitige
-Anwendung der Art. 53–58 und des Artikels 77 der Durchführungsverordnung und
-der in Anhang 5 genannten Bestimmungen).
-T. Portugal
-Unmittelbare Zahlung
 
-193
-
-0.831.109.268.11
-U. Slowenien
-Unmittelbare Zahlung
-V. Slowakei
-Unmittelbare Zahlung
-W. Finnland
-Unmittelbare Zahlung
-X. Schweden
-Unmittelbare Zahlung
-Y. Vereinigtes Königreich
-Unmittelbare Zahlung
-Schweiz
-Direkte Zahlung
-
-194
-
-Alters-, Hinterlassenen- und Invalidenversicherung
+150
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-Anhang 720
 
-Banken
-(Art. 4 Abs. 7, Art. 55 Abs. 3 und Art. 122 der Durchführungsverordnung)
-A. Belgien: Keine
-B. Tschechische Republik:
-Česká národní banka (Tschechische Nationalbank), Prag
-C. Dänemark: Danmarks Nationalbank, København
-D. Deutschland: Deutsche Bundesbank, Frankfurt am Main
-E. Estland: Hansapank (Hansabank), Tallinn
-F. Griechenland: Bank von Griechenland, Athen
-G. Spanien: Banco Santander, Madrid
-H. Frankreich: Banque de France, Paris
-I. Irland: Central Bank of Ireland, Dublin
-J. Italien: Banca Nazionale deI Lavoro, Roma
-K. Zypern:
-Κεντρική Τράπεζα της Κύπρου (Zentralbank von Zypern), Λευκωσία
-L. Lettland: Keine
-M. Litauen: Hansa – LTB (Hansa – LTB), Vilnius
-N. Luxemburg: Caisse d’épargne, Luxembourg
-O. Ungarn: Keine
-P. Malta: Bank Centrali ta’ Malta (Zentralbank von Malta), Valletta
-Q. Niederlande: Keine
-R. Österreich: Österreichische Nationalbank, Wien
-S. Polen: Narodowy Bank Polski (Polnische Nationalbank), Warschau
-T. Portugal: Banco de Portugal, Lisboa
-U. Slowenien: Bank von Slowenien, Ljubljana
-V. Slowakei:
-Národná banka Slovenska (Slowakische Nationalbank), Bratislava
-W. Finnland: Leonia Pankki Oyj, Helsinki
-X. Schweden: Keine
+K. Österreich
+Unmittelbare Zahlung
+L. Portugal
+Unmittelbare Zahlung
+M. Finnland
+Unmittelbare Zahlung
+N. Schweden
+Unmittelbare Zahlung
+O. Vereinigtes Königreich
+Unmittelbare Zahlung
+Schweiz
+Direkte Zahlung
 
-20
-
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am
-1. April 2006 (AS 2009 621).
-
-195
+151
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Y. Vereinigtes Königreich:
+Anhang 7
+
+Banken
+(Art. 4 Abs. 7, Art. 55 Abs. 3 und Art. 122 der Durchführungsverordnung)
+A. Belgien: Keine
+B. Dänemark: Danmarks Nationalbank, København
+C. Deutschland: Deutsche Bundesbank, Frankfurt am Main
+D. Spanien: Banco Santander, Madrid
+E. Frankreich: Banque de France, Paris
+F. Griechenland: Bank von Griechenland, Athen
+G. Irland: Central Bank of Ireland, Dublin
+H. Italien: Banca Nazionale deI Lavoro, Roma
+I. Luxemburg: Caisse d’épargne, Luxembourg
+J. Niederlande: Keine
+K. Österreich: Österreichische Nationalbank, Wien
+L. Portugal: Banco de Portugal, Lisboa
+M. Finnland: Leonia Pankki Oyj, Helsinki
+N. Schweden: Keine
+O. Vereinigtes Königreich:
 Grossbritannien: Bank of England, London
 Nordirland: Northern Bank Limited, Belfast
 Gibraltar: Barclays Bank, Gibraltar
 Schweiz: UBS S.A., Genf
 
-196
+152
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-Anhang 821
+Anhang 8
 
-Gewährung von Familienleistungen
-(Art. 4 Abs. 8, 10a Bst. d) und 122 der Durchführungsverordnung)
+Gewährung der Familienleistungen
+(Art. 4 Abs. 8, Art. 10a Bst. d) und Art. 122 der Durchführungsverordnung)
 Artikel 10a Buchstabe d) der Durchführungsverordnung gilt für:
 A. Arbeitnehmer und Selbstständige
 a)
 
-21
-
 Mit einem Kalendermonat als Bezugszeitraum in den Beziehungen zwischen:
-– Belgien und Tschechische Republik,
 – Belgien und Deutschland,
-– Belgien und Griechenland,
 – Belgien und Spanien,
 – Belgien und Frankreich,
+– Belgien und Griechenland,
 – Belgien und Irland,
-– Belgien und Litauen,
 – Belgien und Luxemburg,
 – Belgien und Österreich,
-– Belgien und Polen,
 – Belgien und Portugal,
-– Belgien und Slowakei,
 – Belgien und Finnland,
 – Belgien und Schweden,
 – Belgien und Vereinigtes Königreich,
-– Tschechische Republik und Dänemark,
-– Tschechische Republik und Deutschland,
-– Tschechische Republik und Griechenland,
-– Tschechische Republik und Spanien,
-– Tschechische Republik und Frankreich,
-– Tschechische Republik und Irland,
-– Tschechische Republik und Lettland,
-– Tschechische Republik und Litauen,
-– Tschechische Republik und Luxemburg,
-– Tschechische Republik und Ungarn,
-– Tschechische Republik und Malta,
-– Tschechische Republik und Niederlande,
-
-Fassung gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am
-1. April 2006 (AS 2009 621).
-
-197
-
-0.831.109.268.11
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-198
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Tschechische Republik und Österreich,
-Tschechische Republik und Polen,
-Tschechische Republik und Portugal,
-Tschechische Republik und Slowenien,
-Tschechische Republik und Slowakei,
-Tschechische Republik und Finnland,
-Tschechische Republik und Schweden,
-Tschechische Republik und Vereinigtes Königreich,
-Dänemark und Litauen,
-Dänemark und Polen,
-Dänemark und Slowakei,
-Deutschland und Griechenland,
-Deutschland und Spanien,
-Deutschland und Frankreich,
-Deutschland und Irland,
-Deutschland und Litauen,
-Deutschland und Luxemburg,
-Deutschland und Österreich,
-Deutschland und Polen,
-Deutschland und Portugal,
-Deutschland und Slowakei,
-Deutschland und Finnland,
-Deutschland und Schweden,
-Deutschland und Vereinigtes Königreich,
-Griechenland und Litauen,
-Griechenland und Polen,
-Griechenland und Slowakei,
-Spanien und Litauen,
-Spanien und Österreich,
-Spanien und Polen,
-Spanien und Slowenien,
-Spanien und Slowakei,
-Spanien und Finnland,
-Spanien und Schweden,
-Frankreich und Litauen,
-Frankreich und Luxemburg,
-Frankreich und Österreich,
-Frankreich und Polen,
-Frankreich und Portugal,
-Frankreich und Slowenien,
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+– Deutschland und Spanien,
+– Deutschland und Frankreich,
+– Deutschland und Griechenland,
+– Deutschland und Irland,
+– Deutschland und Luxemburg,
+– Deutschland und Österreich,
+– Deutschland und Portugal,
+– Deutschland und Finnland,
+– Deutschland und Schweden,
+– Deutschland und Vereinigtes Königreich,
+– Spanien und Österreich,
+– Spanien und Finnland,
+– Spanien und Schweden,
+– Frankreich und Luxemburg,
+– Frankreich und Österreich,
+– Frankreich und Finnland,
+– Frankreich und Schweden,
+– Irland und Österreich,
+– Irland und Schweden,
+– Luxemburg und Österreich,
+153
 
 0.831.109.268.11
-
-Frankreich und Slowakei,
-Frankreich und Finnland,
-Frankreich und Schweden,
-Irland und Litauen,
-Irland und Österreich,
-Irland und Polen,
-Irland und Portugal,
-Irland und Slowakei,
-Irland und Schweden,
-Lettland und Litauen,
-Lettland und Luxemburg,
-Lettland und Ungarn,
-Lettland und Polen,
-Lettland und Slowenien,
-Lettland und Slowakei,
-Lettland und Finnland,
-Litauen und Luxemburg,
-Litauen und Ungarn,
-Litauen und Niederlande,
-Litauen und Österreich,
-Litauen und Portugal,
-Litauen und Slowenien,
-Litauen und Slowakei,
-Litauen und Finnland,
-Litauen und Schweden,
-Litauen und Vereinigtes Königreich,
-Luxemburg und Österreich,
-Luxemburg und Polen,
-Luxemburg und Portugal,
-Luxemburg und Slowenien,
-Luxemburg und Slowakei,
-Luxemburg und Finnland,
-Luxemburg und Schweden,
-Malta und Slowakei,
-Ungarn und Polen,
-Ungarn und Slowenien,
-Ungarn und Slowakei,
-Niederlande und Österreich,
-Niederlande und Polen,
-Niederlande und Slowakei,
-199
-
-0.831.109.268.11
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10375,51 +7989,34 @@ b)
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+Luxemburg und Finnland,
+Luxemburg und Schweden,
+Niederlande und Österreich,
 Niederlande und Finnland,
 Niederlande und Schweden,
-Österreich und Polen,
 Österreich und Portugal,
-Österreich und Slowenien,
-Österreich und Slowakei,
 Österreich und Finnland,
 Österreich und Schweden,
 Österreich und Vereinigtes Königreich,
-Polen und Portugal,
-Polen und Slowenien,
-Polen und Slowakei,
-Polen und Finnland,
-Polen und Schweden,
-Polen und Vereinigtes Königreich,
-Polen und Slowenien,
-Portugal und Slowakei,
+Portugal und Frankreich,
+Portugal und Irland,
+Portugal und Luxemburg,
 Portugal und Finnland,
 Portugal und Schweden,
 Portugal und Vereinigtes Königreich,
-Slowenien und Slowakei,
-Slowenien und Finnland,
-Slowenien und Vereinigtes Königreich,
-Slowakei und Finnland,
-Slowakei und Schweden,
-Slowakei und Vereinigtes Königreich,
 Finnland und Schweden,
 Finnland und Vereinigtes Königreich,
-Schweden und Vereinigtes Königreich;
+Schweden und Vereinigtes Königreich.
 
-Mit einem Kalendervierteljahr als Bezugszeitraum in den Beziehungen zwischen
+Mit einem Kalendervierteljahr als Bezugszeitraum in den Beziehungen zwischen:
 – Dänemark und Deutschland,
-– Niederlande und Dänemark, Deutschland, Frankreich, Luxemburg, Portugal.
+– Niederlande und Deutschland, Dänemark, Frankreich, Luxemburg, Portugal.
 
 B. Selbstständige
 Mit einem Kalendervierteljahr als Bezugszeitraum in den Beziehungen zwischen:
 –
 
-200
-
 Belgien und Niederlande.
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 C. Arbeitnehmer
 Mit einem Kalendermonat als Bezugszeitraum in den Beziehungen zwischen:
@@ -10428,15 +8025,14 @@ Mit einem Kalendermonat als Bezugszeitraum in den Beziehungen zwischen:
 Belgien und Niederlande.
 
 Schweiz
-Gegenstandslos
+Gegenstandslos.
 
-201
+154
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Anhang 922
+Anhang 919
 
 Berechnung der Jahresdurchschnittskosten für Sachleistungen
 (Art. 4 Abs. 9, Art. 94 Abs. 3 Bst. a) und Art. 95 Abs. 3 Bst. a) der Durchführungsverordnung)
@@ -10446,77 +8042,46 @@ des allgemeinen Systems der sozialen Sicherheit berechnet.
 Für die Anwendung der Artikel 94 und 95 der Durchführungsverordnung in Fällen,
 in denen Artikel 35 Absatz 2 der Verordnung gilt, werden jedoch die Jahresdurchschnittskosten für Sachleistungen unter Berücksichtigung des Systems für Krankheit
 und Mutterschaft für Selbstständige in nicht landwirtschaftlichen Berufen berechnet.
-B. Tschechische Republik
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-des allgemeinen Krankenversicherungssystems berechnet.
-C. Dänemark
+B. Dänemark
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Systeme berechnet, die aufgrund des Gesetzes über den öffentlichen Gesundheitsdienst, des Gesetzes über die Krankenhauspflege und – im Zusammenhang mit
 Rehabilitation – des Gesetzes über Sozialhilfe eingeführt worden sind.
-D. Deutschland
+C. Deutschland
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 des allgemeinen Systems berechnet.
-E. Estland
+D. Spanien
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der von dem Estnischen Krankenversicherungsfonds finanzierten medizinischen
-Dienstleistungen berechnet.
+der Leistungen des Staatlichen Spanischen Gesundheitssystems berechnet.
+E. Frankreich
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
+des allgemeinen Systems der sozialen Sicherheit berechnet.
 F. Griechenland
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 des von dem IKA (Institut für Sozialversicherung) verwalteten allgemeinen Systems
 der sozialen Sicherheit berechnet.
-
-22
-
-202
-
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-G. Spanien
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen des Staatlichen Spanischen Gesundheitssystems berechnet.
-H. Frankreich
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-des allgemeinen Systems der sozialen Sicherheit berechnet.
-I. Irland
+G. Irland
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Sachleistungen (health services) berechnet, die die in Anhang 2 genannten
 Health Boards/Authority (Gesundheitsämter/-behörde) gemäss den ‚Health Acts’
 (Gesundheitsgesetzen) von 1947 bis 1970 gewähren.
-J. Italien
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der vom italienischen Staatlichen Gesundheitsdienst erbrachten Leistungen berechnet.
-K. Zypern
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen des staatlichen Gesundheitswesens in Zypern berechnet.
-L. Lettland
-Die Jahresdurchschnittskosten für Leistungen werden unter Berücksichtigung der
-Sachleistungen (Gesundheitsdienste) der staatlichen gesetzlichen Krankenversicherungsanstalt berechnet.
-M. Litauen
-Die Jahresdurchschnittskosten für Sachleistungen werden auf der Grundlage der
-Bestimmungen des Krankenversicherungsgesetzes berechnet.
-N. Luxemburg
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Einbeziehung aller
-Krankenkassen und der Vereinigung der Krankenkassen berechnet.
-O. Ungarn
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-des allgemeinen Krankenversicherungssystems und der Ausgaben für Leistungen
-der medizinischen Versorgung, die nach den Bestimmungen des Gesundheitsgesetzes getätigt werden, berechnet.
-P. Malta
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen im Rahmen des staatlichen Gesundheitswesens berechnet.
-203
+19
+
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+155
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Q. Niederlande
+H. Italien
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
+der vom italienischen Staatlichen Gesundheitsdienst erbrachten Leistungen berechnet.
+I. Luxemburg
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Einbeziehung aller
+Krankenkassen und der Vereinigung der Krankenkassen berechnet.
+J. Niederlande
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 des allgemeinen Systems der sozialen Sicherheit berechnet.
 Zur Berücksichtigung der Auswirkungen der nebenstehenden Versicherungen wird
@@ -10530,7 +8095,7 @@ Invaliditätsversicherung (Arbeidsongeschiktheidsverzekering, WAO)
 Versicherung für besondere Krankheitskosten (Verzekering tegen bijzondere
 ziektekosten, AWBZ)
 
-R. Österreich
+K. Österreich
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 1.
 
@@ -10550,34 +8115,25 @@ der Leistungen der anderen Krankenanstalten, die von dem am 31. Dezember 2000 ge
 der Leistungen des Fonds zur Mitfinanzierung der In-vitro-Fertilisation,
 Wien, berechnet.
 
-S. Polen
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der vom allgemeinen Krankenversicherungssystem erbrachten Leistungen berechnet.
-T. Portugal
+L. Portugal
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der vom öffentlichen Gesundheitsdienst erbrachten Leistungen berechnet.
-U. Slowenien
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-des allgemeinen Programms zur medizinischen Versorgung berechnet.
-V. Slowakei
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Kosten für die medizinische Versorgung im Rahmen des Krankenversicherungssystems berechnet.
-W. Finnland
+M. Finnland
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der von der Kansaneläkelaitos, Helsinki, verwalteten Systeme der Volksgesundheit
 und Krankenhauspflege sowie der Erstattungen aus der Krankenversicherung und
 den Rehabilitationsdiensten berechnet.
+N. Schweden
+Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
+der vom staatlichen System der Sozialversicherung erbrachten Leistungen berechnet.
 
-204
+156
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-X. Schweden
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der vom staatlichen System der Sozialversicherung erbrachten Leistungen berechnet.
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Sachleistungen berechnet, die der Nationale Gesundheitsdienst im Vereinigten
 Königreich gewährt.
@@ -10585,13 +8141,13 @@ Schweiz
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung gewähren.
 
-205
+157
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang 1023
+Anhang 1020
 
 Träger und Stellen, die von den zuständigen Behörden
 bezeichnet worden sind
@@ -10627,17 +8183,17 @@ der Durchführungsverordnung: Ministère des affaires sociales
 4. Bei Anwendung des Artikels 17 der Verordnung und
 –
 
-23
+20
 
-206
+158
 
 des Artikels 11 Absatz 1 Buchstabe b) der Durchführungsverordnung:
 Ministère des affaires sociales, de la santé publique et de l’environnement;
 administration de la sécurité sociale, service des relations internationales,
 Bruxelles
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2009 621) und Beschluss Nr. 1/2006
-des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten für die
-Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Bereinigt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
@@ -10680,28 +8236,8 @@ Arbeitslosigkeit:
 i) Im Allgemeinen: Office national de l’emploi, Bruxelles
 ii) Für Seeleute: Pool des marins de la marine marchande, Anvers
 
-7. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung: Institut national d’assurance maladie-invalidité, Bruxelles.
-B. Tschechische Republik
-1. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe b und des Artikels 17 der
-Verordnung sowie des Artikels 10 Buchstabe b, des Artikels 11 Absatz 1, des Artikels 11a Absatz 1, des Artikels 12 Buchstabe a, des Artikels 13 Absätze 2 und 3, des
-Artikels 14 Absätze 1, 2 und 3, des Artikels 80 Absatz 2, des Artikels 81 und des
-Artikels 85 Absatz 2 der Durchführungsverordnung: Česká správa sociálního zabezpečení (Tschechische Sozialversicherungsanstalt), Prag.
-2. Bei Anwendung des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 82 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung: Gemeindebehörde (Verwaltungsstelle) des Wohnortes der Familienmitglieder.
-3. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung (in
-Verbindung mit der Erstattung von Aufwendungen für Sachleistungen gemäss den
-
-207
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Artikeln 36 und 63 der Verordnung): Centrum mezistátních úhrad (Zentrum für
-internationale Erstattungen), Prag.
-4. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung (in
-Verbindung mit der Erstattung von Leistungen bei Arbeitslosigkeit gemäss Artikel 70 der Verordnung): Ministerstvo práce a sociálních věcí – Správa služeb
-zaměstnanosti (Ministerium für Arbeit und Soziale Angelegenheiten - Arbeitsvermittlungsdienste), Prag.
-C. Dänemark
+7. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung: Institut national d’assurance maladie-invalidité, Bruxelles
+B. Dänemark
 1. Bei Anwendung der Artikel 11 Absatz 1, 11a Absatz 1, 12a, 13 Absätze 2 und 3
 und 14 Absätze 1, 2 und 3 Durchführungsverordnung:
 Den Sociale Sikringsstyrelse (Verwaltung Soziale Sicherung), København
@@ -10711,6 +8247,13 @@ Gesundheit), København
 2. Bei Anwendung von Artikel 14 Absatz 1 Buchstabe b) und Absatz 2 Buchstabe
 a), Artikel 14a Absatz 1 Buchstabe b) und Artikel 14b Absätze 1 und 2 der Verordnung: Den Sociale Sikringsstyrelse, København
 3. Bei Anwendung des Artikels 17 der Verordnung und des Artikels 10b der Durchführungsverordnung: Den Sociale Sikringsstyrelse, København
+
+159
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 4. Bei Anwendung der Artikel 38 Absatz 1, 70 Absatz 1 und 82 Absatz 2 der
 Durchführungsverordnung:
 Verwaltung der Gemeinde, in der die betreffende Person wohnt.
@@ -10734,15 +8277,9 @@ Arbejdsdirektoratet (Arbeitsverwaltung), København
 7. Bei Anwendung des Artikels 110 der Durchführungsverordnung:
 a)
 
-208
-
 Leistungen gemäss Titel III Kapitel 1 und 5 der Verordnung:
 Indenrigs- og Sundhedsministeriet (Ministerium für innere Angelegenheiten
 und Gesundheit), København
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 b)
 
@@ -10759,7 +8296,7 @@ d)
 Leistungen gemäss Titel III Kapitel 6 der Verordnung:
 Arbejdsdirektoratet (Arbeitsverwaltung), København
 
-D. Deutschland
+C. Deutschland
 1. Bei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung:
 a)
 
@@ -10774,6 +8311,12 @@ c)
 
 bei Personen, die nach den niederländischen Rechtsvorschriften über die allgemeine Versicherung für den Fall des Alters (Algemene Ouderdomswet)
 während einer Tätigkeit versichert waren, die nach den deutschen Rechtsvorschriften nicht versicherungspflichtig gewesen wären: Bundesversicherungsanstalt für Angestellte, Berlin
+
+160
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
 
 2. Bei Anwendung:
 a)
@@ -10794,12 +8337,6 @@ i) krankenversicherte Person: Träger, bei dem sie krankenversichert ist
 ii) nicht krankenversicherte Personen:
 – bei Angestellten: Bundesversicherungsanstalt für Angestellte, Berlin
 – bei Arbeitern: Der jeweils zuständige Träger der Rentenversicherung der Arbeiter
-
-209
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 3. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe b), des Artikels 14a Absatz 1 Buchstabe b), des Artikels 14b Absatz 1 (in Verbindung mit Artikel 14 Absatz 1 Buchstabe b)), des Artikels 14b Absatz 2 (in Verbindung mit Artikel 14a
 Absatz 1 Buchstabe b)) und des Artikels 17 der Verordnung: Deutsche Verbindungsstelle Krankenversicherung-Ausland, Bonn
@@ -10823,6 +8360,11 @@ b)
 Kinderzuschüsse zu den Renten der gesetzlichen Rentenversicherung: In
 Anhang 2 Teil C Nummer 2 als zuständige Träger genannte Träger der Rentenversicherung der Arbeiter, der Rentenversicherung der Angestellten und
 der knappschaftlichen Rentenversicherung
+161
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 8. Bei Anwendung:
 a)
@@ -10840,168 +8382,17 @@ des Artikels 75 der Verordnung und des Artikels 102 Absatz 2 der Durchführungsv
 9. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung:
 a)
 
-210
-
 Erstattungen von Sachleistungen, die nicht leistungsberechtigten Arbeitnehmern bei Vorlage der Bescheinigung nach Artikel 20 Absatz 2 der Durchführungsverordnung gewährt wurden: Deutsche Verbindungsstelle Krankenversicherung-Ausland, Bonn, entsprechend einer Umlage gemäss Anhang VI
 der Verordnung Abschnitt C Nummer 3
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 b)
-
-0.831.109.268.11
 
 Erstattungen von Sachleistungen, die nicht leistungsberechtigten Arbeitnehmern bei Vorlage der Bescheinigung nach Artikel 62 Absatz 2 der Durchführungsverordnung gewährt wurden: Hauptverband der gewerblichen Berufsgenossenschaften, St. Augustin
 
 10. Bei Anwendung des Artikels 14d Absatz 3 der Verordnung: Der Träger, an den
 die Rentenversicherungsbeiträge abgeführt werden, oder, wenn der Antrag gleichzeitig mit dem Rentenantrag oder nach diesem gestellt wird, der mit der Bearbeitung
 dieses Rentenantrags beauftragte Träger
-E. Estland
-1. Bei Anwendung des Artikels 14c und des Artikels 14d Absatz 3 der Verordnung
-sowie des Artikels 6 Absatz 1, des Artikels 10b, des Artikels 11 Absatz 1, des Artikels 11a Absatz 1, des Artikels 12a, des Artikels 13 Absätze 2 und 3, des Artikels
-14 Absätze 1, 2 und 3, des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des
-Artikels 82 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung:
-Sotsiaalkindlustusamet (Sozialversicherungsanstalt), Tallinn.
-2. Bei Anwendung des Artikels 17 der Verordnung und des Artikels 8 sowie des
-Artikels 113 Absatz 2 der Durchführungsverordnung: Eesti Haigekassa (estnischer
-Krankenversicherungsfonds), Tallinn.
-3. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-Krankheit, Mutterschaft, Arbeitsunfälle und Berufskrankheiten: Eesti Haigekassa (estnischer Krankenversicherungsfonds), Tallinn;
-
-b)
-
-Arbeitslosigkeit: Eesti Töötukassa (estnischer Arbeitslosigkeitsversicherungsfonds), Tallinn.
-
-4. Bei Anwendung des Artikels 109 der Durchführungsverordnung: Maksuamet
-(Steuerbehörde), Tallinn.
-F. Griechenland
-1. Bei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung: IKA
-(Sozialversicherungsanstalt), Athen
-2. Bei Anwendung
-a)
-
-des Artikels 14 Absatz 1, des Artikels 14b Absatz 1 und der Vereinbarungen
-auf der Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11
-der Durchführungsverordnung
-
-b)
-
-des Artikels 14 Absatz 2 Buchstabe b) und der Vereinbarungen auf der
-Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11 der
-Durchführungsverordnung:
-i) im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
-ii) für Seeleute: NAT (Rentenkasse für Seeleute), Piräus
-
-211
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-3. Bei Anwendung
-a)
-
-des Artikels 14a Absatz 1, des Artikels 14b Absatz 2 und der Vereinbarungen auf der Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11a der Durchführungsverordnung
-
-b)
-
-des Artikels 14a Absatz 2, des Artikels 14c und der Vereinbarungen auf der
-Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 12a der
-Durchführungsverordnung
-
-c)
-
-des Artikels 13 Absätze 2 und 3 und des Artikels 14 Absätze 1 und 2 der
-Durchführungsverordnung:
-i) für Arbeitnehmer: IKA (Sozialvesicherungsanstalt), Athen
-ii) für Selbstständige:
-Einrichtung, bei der der Arbeitnehmer versichert ist, und insbesondere:
-– für die Besitzer von Verkehrsmitteln für den Einsatz in der Öffentlichkeit: Rentenkasse der Kraftfahrer (TSA), Athen
-– für Freiberufler und Handwerker: Griechische Kasse für Handwerk und Gewerbe (TEBE), Athen
-– für Händler: Versicherungskasse für Händler (TAE), Athen
-– für Agenten für Tourismus und Seeverkehr: Versicherungskasse
-für Arbeitnehmer der Seeagenturen (TANPY), Piräus
-– für Anwälte, Rechtsanwälte und Notare: Juristenkasse, Athen
-– für Ärzte, Zahnärzte, Tierärzte und Apotheker: Renten- und Versicherungskasse des Personals im Gesundheitswesen (TSAY),
-Athen
-– für Ingenieure, Architekten: Rentenkasse der Ingenieure und der
-Unternehmer für öffentliche Arbeiten (TSMEDE), Athen
-– für Journalisten der Tageszeitungen von Athen und Saloniki: Rentenkasse der Arbeitnehmer der Tageszeitungen von Athen und Saloniki (TSPEATH), Athen
-– für Journalisten der regionalen Tageszeitungen und der regelmässig erscheinenden Zeitschriften: Versicherungskasse der Verleger,
-Redakteure und Arbeitnehmer im Pressewesen (TAISYT), Athen
-– für Hotelbesitzer und Gastwirte: Vorsorgekasse der Hotelbesitzer
-und Gastwirte, Athen
-– für Zeitschriftenverkäufer: Rentenkasse der Zeitschriftenverkäufer,
-Athen-Saloniki
-iii) für Seeleute: Rentenkasse der Seeleute (NAT), Piräus
-
-4. Bei Anwendung des Artikels 14c Absatz 3 der Verordnung:
-a)
-
-Im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
-
-b)
-
-Für Seeleute: NAT (Rentenkasse für Seeleute), Piräus
-
-5. Bei Anwendung des Artikels 80 Absatz 2, Artikel 82 Absatz 2 und von Artikel 85 der Durchführungsverordnung:
-OAED (Einrichtung für die Beschäftigung von Arbeitskräften), Glyfada
-
-212
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-6. Bei Anwendung des Artikels 81 der Durchführungsverordnung:
-IKA (Sozialversicherungsanstalt), Athen
-7. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-für die Familienbeihilfen und das Arbeitslosengeld: OAED (Einrichtung für
-Beschäftigung der Arbeitskräfte), Glyfada
-
-b)
-
-für die Leistungen für Seeleute: Haus der Seeleute, Piräus
-
-c)
-
-Sonstige Leistungen:
-i) für Arbeitnehmer, Selbstständige und Bedienstete der Städte und Gemeinden: IKA (Sozialversicherungsanstalt), Athen
-ii) für Beamte: Ministerium für Gesundheit und Vorsorge, Athen
-iii) für Militärpersonen im aktiven Dienst: Ministerium der Verteidigung,
-Athen
-iv) für Militärpersonen der Hafenpolizei im aktiven Dienst: Ministerium
-für die Handelsmarine, Piräus
-v) für Studierende der AEI und der TEI: Ministerium für Bildung und
-Glaubensgemeinschaften, Athen
-
-8. Bei Anwendung des Artikels 110 der Durchführungsverordnung:
-a)
-
-für die Familienbeihilfen und das Arbeitslosengeld: Einrichtung für Beschäftigung der Arbeitskräfte, Athen
-
-b)
-
-für die Leistungen für Seeleute: NAT (Rentenkasse der Seeleute), Piräus
-
-c)
-
-für die sonstigen Leistungen: IKA (Sozialversicherungsanstalt), Athen
-
-9. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung:
-a)
-
-für die Leistungen für Seeleute: NAT (Rentenkasse der Seeleute), Piräus
-
-b)
-
-für die sonstigen Leistungen: IKA (Sozialversicherungsanstalt), Athen
-
-G. Spanien
+D. Spanien
 1. Bei Anwendung des Artikels 17 der Verordnung in Einzelfällen und bei Anwendung des Artikels 6 Absatz 1 (ausgenommen die Sondervereinbarung der Seeleute
 mit dem Instituto Social de la Marina), des Artikels 11 Absatz 1, der Artikel 11a und
 12a, des Artikels 13 Absätze 2 und 3, des Artikels 14 Absätze 1–3 und des Artikels 109 der Durchführungsverordnung: Tesorería General de la Seguridad Social
@@ -11009,17 +8400,16 @@ mit dem Instituto Social de la Marina), des Artikels 11 Absatz 1, der Artikel 11
 Seeleute und für Leistungen bei Arbeitslosigkeit), des Artikels 110 und des Artikels 113 Absatz 2 der Durchführungsverordnung: Instituto Nacional de la Seguridad
 Social, Madrid
 3. Bei Anwendung des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 85 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung, ausgenommen die Regelungen für Seeleute und, in Bezug auf die beiden letztgenannten
-
-213
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 Artikel, ausgenommen die Regelungen des Sondersystems für Angehörige der
 Streitkräfte: Direcciones Provinciales del Instituto Nacional de la Seguridad Social
 4. Bei Anwendung des Artikels 6 Absatz 1 (Sondervereinbarung für Seeleute), des
-Artikels 38 Absatz 1 (hinsichtlich der Seeleute), des Artikels 70 Absatz 1, des Artikels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des Artikels 85 Absatz 2, des Artikels 86 Absatz 2 und des Artikels 102 Absatz 2 (ausgenommen
+Artikels 38 Absatz 1 (hinsichtlich der Seeleute), des Artikels 70 Absatz 1, des Arti162
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+kels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des Artikels 85 Absatz 2, des Artikels 86 Absatz 2 und des Artikels 102 Absatz 2 (ausgenommen
 Leistungen bei Arbeitslosigkeit) der Durchführungsverordnung: Direcciones Provinciales del Instituto Social de la Marina
 5. Bei Anwendung des Artikels 102 Absatz 2, sofern es sich um Leistungen bei
 Arbeitslosigkeit handelt: Instituto Nacional de Empleo, Madrid
@@ -11036,13 +8426,11 @@ und 17 der Verordnung und Artikel 12b der Durchführungsverordnung: Instituto
 Social de las Fuerzas Armadas, Madrid
 10. Sondersystem für Beamte der Justizverwaltung: Bei Anwendung der Artikel 14e, 14f und 17 der Verordnung und Artikel 12b der Durchführungsverordnung:
 Mutualidad General Judicial, Madrid
-H. Frankreich
+E. Frankreich
 1. Bei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung: Direction régionale de la sécurité sociale
 2. Bei Anwendung des Artikels 11 Absatz 1 Buchstabe a) und des Artikels 12a der
 Durchführungsverordnung:
 a)
-
-214
 
 Mutterland
 i) Allgemeines System: Caisse primaire d’assurance maladie
@@ -11050,15 +8438,17 @@ ii) Landwirtschaftliches System: Caisse de mutualité sociale
 iii) Bergbausystem: Société de secours minière
 iv) System der Seeleute: Section «Caisse de retraite des marins» du quartier des affaires maritimes
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
 b)
-
-0.831.109.268.11
 
 Überseeische Departements
 i) Im Allgemeinen: Caisse générale de sécurité sociale
 ii) Für Seeleute: Section «Caisse de retraite des marins» du quartier des affaires maritimes
+
+163
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 3. Bei Anwendung der Artikel 11a Absatz 1 und 12a der Durchführungsverordnung: Caisses mutuelles régionales
 4. Bei Anwendung des Artikels 13 Absätze 2 und 3 und des Artikels 14 Absatz 3
@@ -11100,19 +8490,146 @@ b)
 
 Kurzarbeit: Direction départemenrale du travail et de la main-d’œuvre des
 Beschäftigungsorts der betreffenden Person
-215
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 8. Bei Anwendung der Artikel 36 und 63 der Verordnung und des Artikels 102
 Absatz 2 der Durchführungsverordnung: Centre de sécurité sociale des travailleurs
 migrants, Paris
 Association pour l’emploi dans l’industrie et le commerce (ASSEDIC)
+164
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 9. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung: Centre
 de sécurité sociale des travailleurs migrants, Paris
-I. Irland
+F. Griechenland
+1. Bei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung: IKA
+(Sozialversicherungsanstalt), Athen
+2. Bei Anwendung
+a)
+
+des Artikels 14 Absatz 1, des Artikels 14b Absatz 1 und der Vereinbarungen
+auf der Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11
+der Durchführungsverordnung
+
+b)
+
+des Artikels 14 Absatz 2 Buchstabe b) und der Vereinbarungen auf der
+Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11 der
+Durchführungsverordnung:
+i) im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
+ii) für Seeleute: NAT (Rentenkasse für Seeleute), Piräus
+
+3. Bei Anwendung
+a)
+
+des Artikels 14a Absatz 1, des Artikels 14b Absatz 2 und der Vereinbarungen auf der Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 11a der Durchführungsverordnung
+
+b)
+
+des Artikels 14a Absatz 2, des Artikels 14c und der Vereinbarungen auf der
+Grundlage von Artikel 17 der Verordnung zusammen mit Artikel 12a der
+Durchführungsverordnung
+
+c)
+
+des Artikels 13 Absätze 2 und 3 und des Artikels 14 Absätze 1 und 2 der
+Durchführungsverordnung:
+i) für Arbeitnehmer: IKA (Sozialvesicherungsanstalt), Athen
+ii) für Selbstständige:
+Einrichtung, bei der der Arbeitnehmer versichert ist, und insbesondere:
+– für die Besitzer von Verkehrsmitteln für den Einsatz in der Öffentlichkeit: Rentenkasse der Kraftfahrer (TSA), Athen
+– für Freiberufler und Handwerker: Griechische Kasse für Handwerk und Gewerbe (TEBE), Athen
+– für Händler: Versicherungskasse für Händler (TAE), Athen
+– für Agenten für Tourismus und Seeverkehr: Versicherungskasse
+für Arbeitnehmer der Seeagenturen (TANPY), Piräus
+– für Anwälte, Rechtsanwälte und Notare: Juristenkasse, Athen
+– für Ärzte, Zahnärzte, Tierärzte und Apotheker: Renten- und Versicherungskasse des Personals im Gesundheitswesen (TSAY),
+Athen
+– für Ingenieure, Architekten: Rentenkasse der Ingenieure und der
+Unternehmer für öffentliche Arbeiten (TSMEDE), Athen
+
+165
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+–
+
+für Journalisten der Tageszeitungen von Athen und Saloniki: Rentenkasse der Arbeitnehmer der Tageszeitungen von Athen und Saloniki (TSPEATH), Athen
+– für Journalisten der regionalen Tageszeitungen und der regelmässig erscheinenden Zeitschriften: Versicherungskasse der Verleger,
+Redakteure und Arbeitnehmer im Pressewesen (TAISYT), Athen
+– für Hotelbesitzer und Gastwirte: Vorsorgekasse der Hotelbesitzer
+und Gastwirte, Athen
+– für Zeitschriftenverkäufer: Rentenkasse der Zeitschriftenverkäufer,
+Athen-Saloniki
+iii) für Seeleute: Rentenkasse der Seeleute (NAT), Piräus
+4. Bei Anwendung des Artikels 14c Absatz 3 der Verordnung:
+a)
+
+Im Allgemeinen: IKA (Sozialversicherungsanstalt), Athen
+
+b)
+
+Für Seeleute: NAT (Rentenkasse für Seeleute), Piräus
+
+5. Bei Anwendung des Artikels 80 Absatz 2, Artikel 82 Absatz 2 und von Artikel 85 der Durchführungsverordnung:
+OAED (Einrichtung für die Beschäftigung von Arbeitskräften), Glyfada
+6. Bei Anwendung des Artikels 81 der Durchführungsverordnung:
+IKA (Sozialversicherungsanstalt), Athen
+7. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
+a)
+
+für die Familienbeihilfen und das Arbeitslosengeld: OAED (Einrichtung für
+Beschäftigung der Arbeitskräfte), Glyfada
+
+b)
+
+für die Leistungen für Seeleute: Haus der Seeleute, Piräus
+
+c)
+
+Sonstige Leistungen:
+i) für Arbeitnehmer, Selbstständige und Bedienstete der Städte und Gemeinden: IKA (Sozialversicherungsanstalt), Athen
+ii) für Beamte: Ministerium für Gesundheit und Vorsorge, Athen
+iii) für Militärpersonen im aktiven Dienst: Ministerium der Verteidigung,
+Athen
+iv) für Militärpersonen der Hafenpolizei im aktiven Dienst: Ministerium
+für die Handelsmarine, Piräus
+v) für Studierende der AEI und der TEI: Ministerium für Bildung und
+Glaubensgemeinschaften, Athen
+
+8. Bei Anwendung des Artikels 110 der Durchführungsverordnung:
+a)
+
+für die Familienbeihilfen und das Arbeitslosengeld: Einrichtung für Beschäftigung der Arbeitskräfte, Athen
+
+b)
+
+für die Leistungen für Seeleute: NAT (Rentenkasse der Seeleute), Piräus
+
+c)
+
+für die sonstigen Leistungen: IKA (Sozialversicherungsanstalt), Athen
+
+166
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
+9. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung:
+a)
+
+für die Leistungen für Seeleute: NAT (Rentenkasse der Seeleute), Piräus
+
+b)
+
+für die sonstigen Leistungen: IKA (Sozialversicherungsanstalt), Athen
+
+G. Irland
 1. Bei Anwendung der Artikel 14c und 17 der Verordnung und der Artikel 6 Absatz 1, 11 Absatz 1, 11a Absatz 1, 12a, 13 Absätze 2 und 3, 14 Absätze 1 bis 3, 38
 Absatz 1, 70 Absatz 1, 85 Absatz 2, 86 Absatz 2 und 91 Absatz 2 der Durchführungsverordnung:
 Department of Social and Family Affairs (Ministerium für soziale Angelegenheiten
@@ -11151,17 +8668,16 @@ North Eastern Health Board (Gesundheitsamt für die Region Nord-Ost),
 Ceanannus Mor, County Meath
 North Western Health Board (Gesundheitsamt für die Region Nord-West),
 Manorhamilton, County Leitrim
-
-216
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 South Eastern Health Board (Gesundheitsamt für die Region Süd-Ost), Kilkenny
 Southern Health Board (Gesundheitsamt für die Region Süd), Cork
 Western Health Board (Gesundheitsamt für die Region West), Galway
-J. Italien
+167
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+H. Italien
 1. Bei der Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung:
 Ministero del lavoro e della previdenza sociale, Roma
 2. Bei Anwendung des Artikels 11 Absatz 1, des Artikels 13 Absätze 2 und 3, des
@@ -11227,15 +8743,15 @@ Fondo di previdenza a favore degli spedizionieri doganali
 
 4. Bei Anwendung des Artikels 38 Absatz 1 der Durchführungsverordnung: Istituto
 nazionale della previdenza sociale, Provinzialstellen
+5. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des Artikels 85 Absatz 2, des Artikels 88 und des Artikels 91 Absatz 2 der
+Durchführungsverordnung: Istituto nazionale della previdenza sociale, Provinzialstellen
 
-217
+168
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
 
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-5. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des Artikels 85 Absatz 2, des Artikels 88 und des Artikels 91 Absatz 2 der
-Durchführungsverordnung: Istituto nazionale della previdenza sociale, Provinzialstellen
 6. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung
 a)
 
@@ -11264,107 +8780,7 @@ i) Sachleistungen: Ministero della sanità, Roma
 ii) Körperersatzstücke und grössere Hilfsmittel: Istituto nazionale per
 I’assicurazione contro gli infortuni sul lavoro, Roma
 
-K. Zypern
-1. Bei Anwendung des Artikels 14c, des Artikels 14d Absatz 3 und des Artikels 17
-der Verordnung sowie des Artikels 6 Absatz 1, des Artikels 10b, des Artikels 11
-Absatz 1, des Artikels 11a Absatz 1, des Artikels 12a, des Artikels 13 Absätze 2
-und 3, des Artikels 14 Absätze 1, 2 und 3, des Artikels 38 Absatz 1, des Artikels 70
-Absatz 1, des Artikels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des
-Artikels 85 Absatz 2, des Artikels 86 Absatz 2, des Artikels 91 Absatz 2 und des
-Artikels 109 der Durchführungsverordnung: Τμήμα Κοινωνικών Ασφαλίσεων,
-Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Abteilung Sozialversicherung,
-Ministerium für Arbeit und Sozialversicherung), Λευκωσία.
-2. Bei Anwendung des Artikels 8, des Artikels 102 Absatz 2 und des Artikels 110
-der Durchführungsverordnung (betreffend Geldleistungen): Τμήμα Κοινωνικών
-Ασφαλίσεων, Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων (Abteilung Sozialversicherung, Ministerium für Arbeit und Sozialversicherung), Λευκωσία.
-3. Bei Anwendung des Artikels 8, des Artikels 102 Absatz 2, des Artikels 110 und
-des Artikels 113 Absatz 2 der Durchführungsverordnung (betreffend Sachleistungen) sowie des Artikels 36 und des Artikels 63 der Verordnung: Υπουργείο Υγείας
-(Ministerium für Gesundheitswesen), Λευκωσία.
-
-218
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-L. Lettland
-Bei Anwendung von:
-a)
-
-Artikel 14 Absatz 1, Artikel 14a Absätze 1 und 4, Artikel 14b Absatz 1, Artikel 14d Absatz 3 und Artikel 17 der Verordnung: Valsts sociālās
-apdrošināšanas aģentūra (staatliche Sozialversicherungsanstalt), Rīga;
-
-b)
-
-Artikel 10b, Artikel 11 Absatz 1, Artikel 11a Absatz 1, Artikel 13 Absätze 2
-und 3, Artikel 14 Absätze 1, 2 und 3, Artikel 82 Absatz 2 und Artikel 109
-der Durchführungsverordnung: Valsts sociālās apdrošināšanas aģentūra
-(staatliche Sozialversicherungsanstalt), Rīga;
-
-c)
-
-Artikel 102 Absatz 2 der Durchführungsverordnung (in Verbindung mit Artikel 36 und 63 der Verordnung): Valsts obligātās veselības apdrošināšanas
-aģentūra (staatliche Anstalt für die obligatorische Krankenversicherung),
-Rīga;
-
-d)
-
-Artikel 70 Absatz 2 der Verordnung: Valsts sociālās apdrošināšanas aģentūra (Zentralverwaltung der staatlichen Sozialversicherungsfonds), Rīga.
-
-M. Litauen
-1. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe b, des Artikels 14a Absatz 1
-Buchstabe b, des Artikels 14b Absätze 1 und 2, des Artikels 14d Absatz 3 und des
-Artikels 17 der Verordnung sowie des Artikels 6 Absatz 1, des Artikels 10b, des
-Artikels 11 Absatz 1, des Artikels 11a, des Artikels 12a, des Artikels 13 Absätze 2
-und 3, des Artikels 14 Absätze 1 und 2, des Artikels 85 Absatz 2 und des Artikels 91
-Absatz 2 der Durchführungsverordnung: Valstybinio socialinio draudimo fondo
-valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius.
-2. Bei Anwendung des Artikels 38 Absatz 1, des Artikels 70 Absatz 1 und des
-Artikels 86 Absatz 2 der Durchführungsverordnung: Seniūnijos pagal asmens gyvenamąją vietą (Gemeindeämter des Wohnorts der betreffenden Person).
-3. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81 und des Artikels 82
-Absatz 2 der Durchführungsverordnung: Respublikinė darbo birža (Nationales
-Arbeitsamt), Vilnius.
-4. Bei Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-Erstattung von Aufwendungen nach Artikel 36 und 63 der Verordnung:
-Valstybinė ligonių kasa (Staatlicher Patientenfonds), Vilnius;
-
-b)
-
-Erstattung von Leistungen nach Artikel 70 Absatz 2: Respublikinė darbo
-birža (Nationales Arbeitsamt), Vilnius.
-
-5. Bei Anwendung des Artikels 110 der Durchführungsverordnung:
-a)
-
-Sachleistungen im Rahmen von Titel III Kapitel 1 und 4 der Verordnung:
-Valstybinė ligonių kasa (Staatlicher Patientenfonds), Vilnius;
-
-219
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-b)
-
-Geldleistungen im Rahmen von Titel III Kapitel 1, 4 und 8 der Verordnung:
-Valstybinio socialinio draudimo fondo valdyba (Zentralverwaltung des staatlichen Sozialversicherungsfonds), Vilnius;
-
-c)
-
-Geldleistungen im Rahmen von Titel III Kapitel 6 der Verordnung:
-Respublikinė darbo birža (Nationales Arbeitsamt), Vilnius;
-
-d)
-
-Geldleistungen im Rahmen von Titel III Kapitel 5 und 7 der Verordnung:
-Savivaldybių Socialinės paramos skyriai (Sozialhilfeämter der Gemeinden).
-
-6. Bei Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
-Valstybinė ligonių kasa (Staatlicher Patientenfonds), Vilnius.
-N. Luxemburg
+I. Luxemburg
 1. Bei Anwendung des Artikels 14d Absatz 3 der Verordnung: Der je nach Art
 ausgeübten beruflichen Tätigkeit zuständige Träger
 2 ei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung: Das je
@@ -11380,20 +8796,20 @@ a)
 Invalidität, Alter, Tod (Renten):
 i) Für Arbeiter: Etablissement d’assurance contre la vieillesse et l’invalidité, Luxembourg
 ii) Für Angestellte und selbstständige Angehörige der freien Berufe: Caisse de pension des employés privés, Luxembourg
+
+169
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 iii) Für Selbstständige in Handwerk, Handel und Industrie: Caisse de pension des artisans, des commerçants et industriels, Luxembourg
 iv) Für Selbstständige in der Landwirtschaft: Caisse de pension agricole,
 Luxembourg
 v) Für die Sondersysteme des öffentlichen Sektors: Der zuständige Rentenversicherungsträger
-
 b)
 
 Familienleistungen: Caisse nationale des prestations familiales, Luxembourg
-
-220
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
 
 8. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
 a)
@@ -11417,116 +8833,7 @@ b)
 
 Arbeitsunfälle: Association d’assurance contre les accidents, section industrielle, Luxembourg
 
-O. Ungarn
-1. Bei Anwendung von Artikel 14c, Artikel 14d Absatz 3 und Artikel 17 der Verordnung: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-2. Bei Anwendung von Artikel 6 Absatz 1 der Durchführungsverordnung:
-a)
-
-Krankheit, Mutterschaft, Arbeitsunfälle: Országos Egészségbiztosítási
-Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Alter, Invalidität: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest;
-
-c)
-
-Arbeitslosigkeit: Foglalkoztatási Hivatal (Arbeitsamt), Budapest;
-
-d)
-
-private Pensionsversicherungsfonds, freiwillige Pensionsversicherungsfonds: Pénzügyi Szervezetek Állami Felügyelete (Staatliche Finanzaufsichtsbehörde Ungarns), Budapest.
-
-3. Bei Anwendung des Artikels 8, des Artikels 10b, des Artikels 11 Absatz 1, des
-Artikels 11a Absatz 1, des Artikels 12a, des Artikels 13 Absätze 3 und 4 und des
-Artikels 14 Absätze 1, 2 und 3 der Durchführungsverordnung: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-4. Bei Anwendung des Artikels 38 Absatz 1 der Durchführungsverordnung: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-5. Bei Anwendung des Artikels 70 Absatz 1 der Durchführungsverordnung:
-a)
-
-Lohn- oder Gehaltsfortzahlung bei Unfall und Rente bei Unfall: Országos
-Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-sonstige Leistungen: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-
-6. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81 und des Artikels 82
-Absatz 2 der Durchführungsverordnung: Foglalkoztatási Hivatal (Arbeitsamt),
-Budapest.
-221
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-7. Bei Anwendung des Artikels 85 Absatz 2 und des Artikels 86 Absatz 2 der
-Durchführungsverordnung:
-a)
-
-Mutterschafts- und Kinderbetreuungsgeld: Országos Egészségbiztosítási
-Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-sonstige Familienleistungen: Államháztartási Hivatal (Amt für öffentliche
-Finanzen), Budapest.
-
-8. Bei Anwendung des Artikels 91 Absatz 2 der Durchführungsverordnung: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest.
-9. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-Krankheit, Mutterschaft, Arbeitsunfälle: Országos Egészségbiztosítási
-Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Arbeitslosigkeit: Foglalkoztatási Hivatal (Arbeitsamt), Budapest.
-
-10. Bei Anwendung des Artikels 109 der Durchführungsverordnung: Országos
-Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-11. Bei Anwendung des Artikels 110 der Durchführungsverordnung:
-a)
-
-Krankheit, Mutterschaft, Arbeitsunfälle: Országos Egészségbiztosítási
-Pénztár (Nationaler Krankenversicherungsfonds), Budapest;
-
-b)
-
-Alter, Invalidität: Országos Nyugdíjbiztosítási Főigazgatóság (Zentralverwaltung der staatlichen Rentenversicherung), Budapest;
-
-c)
-
-Leistungen bei Arbeitslosigkeit: Foglalkoztatási Hivatal (Arbeitsamt), Budapest;
-
-d)
-
-Familienleistungen: Államháztartási Hivatal (Amt für öffentliche Finanzen),
-Budapest:
-– Mutterschafts- und Kinderbetreuungsgeld: Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds), Budapest.
-
-12. Bei Anwendung des Artikels 113 Absatz 2 der Durchführungsverordnung:
-Országos Egészségbiztosítási Pénztár (Nationaler Krankenversicherungsfonds),
-Budapest.
-P. Malta
-Bei Anwendung des Artikels 14c, des Artikels 14d Absatz 3 und des Artikels 17 der
-Verordnung sowie des Artikels 6 Absatz 1, des Artikels 8 Absätze 1 und 2, des
-Artikels 10b, des Artikels 11 Absatz 1, des Artikels 11a Absatz 1, des Artikels 12
-Buchstabe a, des Artikels 13 Absätze 2 und 3, des Artikels 14 Absätze 1, 2 und 3,
-des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 80 Absatz 2, des
-Artikels 81, des Artikels 82 Absatz 2, des Artikels 85 Absatz 2, des Artikels 86
-Absatz 2, des Artikels 89 Absatz 1, des Artikels 91 Absatz 2, des Artikels 102
-
-222
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-Absatz 2, des Artikels 109 und des Artikels 110 der Durchführungsverordnung:
-Dipartiment tas-Sigurta Socjali (Ministerium für soziale Sicherheit), Valletta.
-Bei Anwendung des Artikels 8 Absatz 3 und des Artikels 113 Absatz 2 der Durchführungsverordnung: Diviżjoni tas-Saħħa (Abteilung Gesundheitswesen), Valletta.
-Q. Niederlande
+J. Niederlande
 1. Bei Anwendung des Artikels 17 der Verordnung und des Artikels 6 Absatz 1, des
 Artikels 10b, des Artikels 11 Absätze 1 und 2, des Artikels 11a Absätze 1 und 2, des
 Artikels 12a, des Artikels 13 Absätze 2 und 3 und des Artikels 14 Absätze 1 und 2
@@ -11547,9 +8854,15 @@ Erstattungen gemäss Artikel 70 der Verordnung:
 Uitvoeringsinstituut Werknemersverzekeringen (Durchführungsinstitut für
 Arbeitnehmer-Sozialversicherungen), Amsterdam
 
-R. Österreich
+K. Österreich
 1. Für die Anwendung von Artikel 14 Absatz 1 Buchstabe b), Artikel 14a Absatz 1
 Buchstabe b) und Artikel 17 der Verordnung: Bundesminister für soziale Sicherheit
+170
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 und Generationen, in Bezug auf die Sondersysteme für Beamte im Einvernehmen
 mit dem jeweiligen öffentlichrechtlichen Dienstgeber
 2. Für die Anwendung von Artikel 11, 11a, 12a, 13 und 14 der Durchführungsverordnung:
@@ -11565,12 +8878,6 @@ In allen übrigen Fällen: der Hauptverband der österreichischen Sozialversiche
 Träger
 4. Für die Anwendung von Artikel 38 Absatz 1 und Artikel 70 Absatz 1 der Durchführungsverordnung: die für den Wohnort der Familienangehörigen zuständige
 Gebietskrankenkasse
-223
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 5. Für die Anwendung von Artikel 80 Absatz 2, Artikel 81 und Artikel 82 Absatz 2
 der Durchführungsverordnung: die für den letzten Wohn- oder Aufenthaltsort des
 Arbeitnehmers oder den letzten Beschäftigungsort zuständige regionale Geschäftsstelle des Arbeitsmarktservice
@@ -11599,229 +8906,15 @@ Wohnortes
 9. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
 Hauptverband der österreichischen Sozialversicherungsträger, Wien, wobei gilt, dass
 der Kostenersatz aus den Beiträgen zur Krankenversicherung der Rentner erfolgt,
-die an den genannten Hauptverband entrichtet werden.
-S. Polen
-1. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe a und des Artikels 17 der
-Verordnung in Verbindung mit Artikel 11 der Durchführungsverordnung, des Artikels 14 Absätze 2 und 3 der Verordnung in Verbindung mit Artikel 12a der Durchführungsverordnung, des Artikels 14a Absatz 1 Buchstabe a und des Artikels 17 der
-Verordnung in Verbindung mit Artikel 11a der Durchführungsverordnung, des
-Artikels 14a Absätze 2, 3 und 4 der Verordnung in Verbindung mit Artikel 12a der
-Durchführungsverordnung, des Artikels 14b Absätze 1 und 2 in Verbindung mit
-Artikel 14 Absatz 1 Buchstabe a der Verordnung, des Artikels 14c der Verordnung
-in Verbindung mit Artikel 12a der Durchführungsverordnung und des Artikels 14d
-Absatz 3 der Verordnung: Aussenstellen des Zakład Ubezpieczeń Społecznych
-(Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen
-Sitz des Arbeitgebers der versicherten Person (oder des Selbstständigen).
-2. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe b und des Artikels 17 der
-Verordnung in Verbindung mit Artikel 11 der Durchführungsverordnung, des Artikels 14a Absatz 1 Buchstabe b und des Artikels 17 der Verordnung in Verbindung
-mit Artikel 11a der Durchführungsverordnung, des Artikels 14b Absätze 1 und 2 in
-Verbindung mit Artikel 14 Absatz 1 Buchstabe b und Artikel 17 der Verordnung:
-Zakład Ubezpieczeń Społecznych – Centrala (Sozialversicherungsanstalt – ZUSHauptsitz), Warschau.
-224
+die an den genannten Hauptverband entrichtet werden
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-3. Bei Anwendung des Artikels 6 Absatz 1, des Artikels 10b, des Artikels 13 Absätze 2 und 3, des Artikels 14 und des Artikels 109 der Durchführungsverordnung:
-a)
-
-Leistungen der medizinischen Versorgung: kasa chorych (Krankenkasse),
-der die betreffende Person angeschlossen ist;
-
-b)
-
-sonstige Leistungen:
-i) für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger
-Landwirte: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz des Arbeitgebers der versicherten Person (oder des betreffenden Selbstständigen),
-ii) für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte – KRUS) mit örtlicher Zuständigkeit für den Ort, an dem der
-Landwirt versichert ist.
-
-4. Bei Anwendung des Artikels 8 der Durchführungsverordnung:
-a)
-
-Leistungen der medizinischen Versorgung: kasa chorych (Krankenkasse),
-der die betreffende Person angeschlossen ist.
-
-b)
-
-sonstige Leistungen:
-– Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz
-des Arbeitgebers der versicherten Person (oder des betreffenden Selbstständigen) während des Versicherungszeitraums, für Arbeitnehmer und
-Selbstständige mit Ausnahme selbstständiger Landwirte,
-– Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohn- oder
-Aufenthaltsort bei Arbeitnehmern und Selbstständigen, mit Ausnahme
-selbstständiger Landwirte, nach Ablauf des Versicherungszeitraums,
-– Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte – KRUS) mit örtlicher
-Zuständigkeit für den Versicherungsort des selbstständigen Landwirts.
-
-5. Bei Anwendung des Artikels 38 Absatz 1 der Durchführungsverordnung:
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń
-Społecznych (Sozialversicherungsanstalt – ZUS);
-
-b)
-
-für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen
-Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der
-Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für
-Landwirte – KRUS);
-
-c)
-
-für Berufssoldaten: besondere Stellen des Ministeriums für Nationale Verteidigung;
-
-225
-
-0.831.109.268.11
-d)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für die Sicherheit der Regierung: besondere Stellen des Ministeriums
-für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnispersonal: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-6. Bei Anwendung des Artikels 70 Absatz 1 der Durchführungsverordnung:
-a)
-
-Langfristige Leistungen:
-i) für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger
-Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des
-Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS);
-ii) für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte – KRUS);
-iii) für Berufssoldaten: besondere Stellen des Ministeriums für Nationale
-Verteidigung;
-iv) für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete des Amts für innere Sicherheit, des Amts für Auslandsaufklärung
-und des Büros für die Sicherheit der Regierung: besondere Stellen des
-Ministeriums für innere Angelegenheiten und Verwaltung;
-v) für Gefängnispersonal: besondere Stellen des Justizministeriums;
-vi) für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-b)
-
-Kurzfristige Leistungen:
-i) für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger
-Landwirte: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den
-Wohn- oder Aufenthaltsort der Familienmitglieder der versicherten
-Person (oder des betreffenden Selbstständigen),
-ii) für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte – KRUS) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort der Familienmitglieder des Landwirtes.
-
-7. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81, des Artikels 82 Absatz 2, des Artikels 83 Absatz 1 und des Artikels 84 Absatz 2 der Durchführungsverordnung: Wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit
-örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-226
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-8. Bei Anwendung des Artikels 85 Absatz 2 der Durchführungsverordnung:
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den offiziellen Sitz des
-Arbeitgebers der versicherten Person (oder des betreffenden Selbstständigen);
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte –
-KRUS) mit örtlicher Zuständigkeit für den Versicherungsort des Landwirts;
-
-c)
-
-für Arbeitslose: wojewódzkie urzędy pracy (Arbeitsämter der Woiwodschaft) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort.
-
-9. Bei Anwendung des Artikels 86 Absatz 2 der Durchführungsverordnung:
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: Aussenstellen des Zakład Ubezpieczeń Społecznych (Sozialversicherungsanstalt – ZUS) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort der Familienmitglieder der versicherten Person;
-
-b)
-
-für selbstständige Landwirte: Regionale Zweigstellen der Kasa Rolniczego
-Ubezpieczenia Społecznego (Sozialversicherungsfonds für Landwirte –
-KRUS) mit örtlicher Zuständigkeit für den Wohn- oder Aufenthaltsort der
-Familienmitglieder des Landwirtes;
-
-c)
-
-für Berufssoldaten: besondere Stellen des Ministeriums für Nationale Verteidigung;
-
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für die Sicherheit der Regierung: besondere Stellen des Ministeriums
-für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnispersonal: besondere Stellen des Justizministeriums;
-
-f)
-
-für Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-10. Bei Anwendung des Artikels 91 Absatz 2 der Durchführungsverordnung:
-a)
-
-für Arbeitnehmer und Selbstständige mit Ausnahme selbstständiger Landwirte: für die Zusammenarbeit mit den zuständigen Stellen bestimmter Mitgliedstaaten zuständige organisatorische Einheiten des Zakład Ubezpieczeń
-Społecznych (Sozialversicherungsanstalt – ZUS);
-
-b)
-
-für selbstständige Landwirte: für die Zusammenarbeit mit den zuständigen
-Stellen bestimmter Mitgliedstaaten zuständige regionale Zweigstellen der
-Kasa Rolniczego Ubezpieczenia Społecznego (Sozialversicherungsfonds für
-Landwirte – KRUS);
-
-c)
-
-für Berufssoldaten mit Ausnahme derjenigen, die ihren Dienst am oder nach
-dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums
-für Nationale Verteidigung;
-
-227
+171
 
 0.831.109.268.11
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-d)
-
-für Polizeikräfte, Feuerwehrleute, Grenzschutzbedienstete und Bedienstete
-des Amts für innere Sicherheit, des Amts für Auslandsaufklärung und des
-Büros für öffentliche Sicherheit mit Ausnahme derjenigen, die ihren Dienst
-nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Ministeriums für innere Angelegenheiten und Verwaltung;
-
-e)
-
-für Gefängnispersonal mit Ausnahme von Bediensteten, die ihren Dienst am
-oder nach dem 1. Januar 1999 angetreten haben: besondere Stellen des Justizministeriums;
-
-f)
-
-für ehemalige Richter und Staatsanwälte: besondere Stellen des Justizministeriums.
-
-11. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung in
-Verbindung mit Artikel 36 und 63 der Verordnung: Ministerstwo Zdrowia – Biuro
-Rozliczeń Międzynarodowych (Gesundheitsministerium – Büro für internationalen
-Zahlungsausgleich), Warschau.
-12. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung in
-Verbindung mit Artikel 70 der Verordnung: Ministerstwo Gospodarki, Pracy i
-Polityki Społecznej (Ministerium für Wirtschaft, Arbeit und Sozialpolitik –
-MGPiPS), Warschau.
-T. Portugal
+L. Portugal
 A. Im Allgemeinen
 I. Mutterland
 1. Bei Anwendung des Artikels 17 der Verordung: Departamento de Relações
@@ -11837,13 +8930,7 @@ Departamento de Relações Internacionais de Segurança Social, Lisboa
 Departamento de Relações Internacionais de Segurança Social, Lisboa
 6. Bei Anwendung des Artikels 14 Absatz 3 der Durchführungsverordnung: Instituto de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança Social, Lisboa
 7. Bei Anwendung des Artikels 28 Absatz 1, des Artikels 29 Absätze 2 und 5, des
-Artikels 30 Absätze 1 und 3 und des Artikels 31 Absatz 1 Satz 2 der Durchfüh228
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-rungsverordnung (im Hinblick auf die Ausstellung der Bescheinigungen): Instituto
+Artikels 30 Absätze 1 und 3 und des Artikels 31 Absatz 1 Satz 2 der Durchführungsverordnung (im Hinblick auf die Ausstellung der Bescheinigungen): Instituto
 de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança
 Social des Wohnorts des Betreffenden
 8. Bei Anwendung des Artikels 25 Absatz 2, des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 82 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung: Verwaltungsbehörde des Wohnorts der Familienangehörigen
@@ -11855,6 +8942,13 @@ Absatz 2 der Durchführungsverordnung: Instituto de Solidariedade e Segurança
 Social: Centro Distrital de Solidariedade e Segurança Social, bei dem der Betreffende zuletzt versichert war
 11. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
 Departamento de Relações Internacionais de Segurança Social, Lisboa
+
+172
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 II. Autonome Region Madeira
 1. Bei Anwendung des Artikels 17 der Verordnung: Secretário Regional dos Assuntos Sociais, Funchal
 2. Bei Anwendung des Artikels 11 Absatz 1 und des Artikels 11a der Durchführungsverordnung: Centro de Segurança Social da Madeira, Funchal
@@ -11870,12 +8964,6 @@ de Segurança Social da Madeira, Funchal
 Artikels 30 Absätze 1 und 3 und des Artikels 31 Absatz 1 Satz 2 der Durchführungsverordnung (im Hinblick auf die Ausstellung der Bescheinigungen): Centro de
 Segurança Social da Madeira, Funchal
 8. Bei Anwendung des Artikels 25 Absatz 2, des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 82 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung: Verwaltungsbehörde des Wohnorts der Familienangehörigen
-229
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 9. Bei Anwendung des Artikels 17 Absätze 6 und 7, des Artikels 18 Absätze 3, 4
 und 6, des Artikels 20, des Artikels 21 Absatz 1, des Artikels 22, des Artikels 31
 Absatz 1 Satz 1 und des Artikels 34 Absatz 1 und Absatz 2 Unterabsatz 1 der Durchführungsverordnung (im Hinblick auf den Träger des Wohnorts bzw. des Aufenthaltsorts): Centro Regional de Saúde, Funchal
@@ -11888,6 +8976,13 @@ III. Autonome Region der Azoren
 1. Bei Anwendung des Artikels 17 der Verordnung: Direcçaõ Regional da Solidariedade e da Segurança Social, Angra do Heroísmo
 2. Bei Anwendung des Artikels 11 Absatz 1 und des Artikels 11a der Durchführungsverordnung: Instituto de Gestão de Regimes de Segurança Social: Centro de
 Prestações Pecuniárias, bei dem der Betreffende versichert ist
+
+173
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 3. Bei Anwendung des Artikels 12a der Durchführungsverordnung: Instituto de
 Gestão de Regimes de Segurança Social: Centro de Prestações Pecuniárias des
 Wohn- oder des Aufenthaltsorts des Betreffenden
@@ -11904,15 +8999,7 @@ Wohnorts des Betreffenden
 8. Bei Anwendung des Artikels 25 Absatz 2, des Artikels 38 Absatz 1, des Artikels 70 Absatz 1, des Artikels 82 Absatz 2 und des Artikels 86 Absatz 2 der Durchführungsverordnung: Verwaltungsbehörde des Wohnorts der Familienangehörigen
 9. Bei Anwendung des Artikels 17 Absätze 6 und 7, des Artikels 18 Absätze 3, 4
 und 6, des Artikels 20, des Artikels 21 Absatz 1, des Artikels 22, des Artikels 31
-Absatz 1 Satz 1 und des Artikels 34 Absatz 1 und Absatz 2 Unterabsatz 1 der Durch-
-
-230
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-führungsverordnung (im Hinblick auf den Träger des Wohnorts bzw. des Aufenthaltsorts): Centro de Saúde des Wohn- oder Aufenthaltsorts des Betreffenden
+Absatz 1 Satz 1 und des Artikels 34 Absatz 1 und Absatz 2 Unterabsatz 1 der Durchführungsverordnung (im Hinblick auf den Träger des Wohnorts bzw. des Aufenthaltsorts): Centro de Saúde des Wohn- oder Aufenthaltsorts des Betreffenden
 10. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81 und des Artikels 85
 Absatz 2 der Durchführungsverordnung: Instituto de Gestão de Regimes de Segurança Social: Centro de Prestações Pecuniárias, bei dem der Betreffenden zuletzt
 versichert war
@@ -11923,6 +9010,13 @@ B. In Bezug auf Sondersysteme für Beamte:
 Internacionais de Segurança Social, Lisboa
 2. Bei Anwendung des Artikels 11 Absatz 1 und des Artikels 11a der Durchführungsverordnung: Generalsekretariat oder entsprechende Stelle oder die Abteilung,
 die in der Einrichtung, zu der der abgestellte Beamte gehört, für die Personalverwaltung zuständig ist
+
+174
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 3. Bei Anwendung des Artikels 12a der Durchführungsverordnung: Generalsekretariat oder entsprechende Stelle oder die Abteilung, die in der Einrichtung, zu der der
 Beamte gehört, für die Personalverwaltung zuständig ist
 4. Bei Anwendung des Artikels 13 Absätze 2 und 3 der Durchführungsverordnung:
@@ -11936,157 +9030,27 @@ Artikels 30 Absätze 1 und 3 und des Artikels 31 Absatz 1 Satz 2 der Durchführu
 8. Bei Anwendung des Artikels 17 Absätze 6 und 7, des Artikels 18 Absätze 3 und
 6, des Artikels 20, des Artikels 21 Absatz 1, des Artikels 22, des Artikels 31 Absatz 1 Satz 1 und des Artikels 34 Absatz 1 und Absatz 2 Unterabsatz 1 der Durchführungsverordnung (im Hinblick auf den Träger des Wohnorts bzw. des Aufenthaltsorts): Administração Regional de Saúde des Wohn- oder Aufenthaltsorts
 9. Für die Anwendung von Artikel 85 Absatz 2 der Durchführungsverordnung:
-Generalsekretariat oder entsprechende Stelle oder die Abteilung, die in der Ein231
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-richtung, der der Betreffende zuletzt anghört hat, für die Personalverwaltung zuständig ist
+Generalsekretariat oder entsprechende Stelle oder die Abteilung, die in der Einrichtung, der der Betreffende zuletzt anghört hat, für die Personalverwaltung zuständig ist
 10. Für die Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung:
-Departamento de Relações Internacionais de Segurança Social, Lisboa.
-U. Slowenien
-1. Bei Anwendung des Artikels 14 Absatz 1 Buchstabe b, des Artikels 14a Absatz 1
-Buchstabe b und des Artikels 17 der Verordnung: Ministrstvo za delo, družino in
-socialne zadeve (Ministerium für Arbeit, Familie und soziale Angelegenheiten).
-2. Bei Anwendung des Artikels 10b der Durchführungsverordnung: Zavod za
-zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens).
-3. Bei Anwendung der Artikel 11, 11a, 12a, 12b, 13 und 14 der Durchführungsverordnung: Zavod za zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt
-Sloweniens).
-4. Bei Anwendung des Artikels 38 Absatz 1 der Durchführungsverordnung: Ministrstvo za delo, družino in socialne zadeve (Ministerium für Arbeit, Familie und
-soziale Angelegenheiten).
-5. Bei Anwendung des Artikels 70 Absatz 1 der Durchführungsverordnung: Ministrstvo za delo, družino in socialne zadeve (Ministerium für Arbeit, Familie und
-soziale Angelegenheiten).
-6. Bei Anwendung des Artikels 80 Absatz 1, des Artikels 81 und des Artikels 82
-Absatz 2 der Durchführungsverordnung: Zavod Republike Slovenije za zaposlovanje (Arbeitsamt Sloweniens).
-7. Bei Anwendung des Artikels 85 Absatz 2 und des Artikels 86 Absatz 2 der
-Durchführungsverordnung: Ministrstvo za delo, družino in socialne zadeve (Ministerium für Arbeit, Familie und soziale Angelegenheiten).
-8. Bei Anwendung des Artikels 91 Absatz 2 der Durchführungsverordnung: Ministrstvo za delo, družino in socialne zadeve (Ministerium für Arbeit, Familie und
-soziale Angelegenheiten).
-9. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung in
-Verbindung mit Artikel 36 und 63 der Verordnung: Zavod za zdravstveno zavarovanje Slovenije (Krankenversicherungsanstalt Sloweniens).
-10. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung in
-Verbindung mit Artikel 70 der Verordnung: Zavod Republike Slovenije za zaposlovanje (Arbeitsamt Sloweniens).
-11. Bei Anwendung des Artikels 110 der Durchführungsverordnung: die zuständigen Träger.
-
-232
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
-V. Slowakei
-1. Bei Anwendung des Artikels 17 der Verordnung: Ministerstvo práce sociálnych
-vecí a rodiny Slovenskej republiky (Ministerium für Arbeit, Soziales und Familie
-der Slowakischen Republik), Bratislava.
-2. Bei Anwendung des Artikels 6 Absatz 1 der Durchführungsverordnung: Sociálna
-poist’ovňa (Sozialversicherungsanstalt), Bratislava.
-3. Bei Anwendung des Artikels 8 der Durchführungsverordnung:
-a)
-
-Geldleistungen: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-Sachleistungen: zuständige Krankenversicherungsanstalt.
-
-4. Bei Anwendung des Artikels 10b der Durchführungsverordnung:
-a)
-
-Leistungen bei Krankheit, Mutterschaft, Invalidität, Alter, Arbeitsunfälle
-und Berufskrankheiten: Sociálna poist’ovňa (Sozialversicherungsanstalt),
-Bratislava;
-
-b)
-
-Familienleistungen: zuständige Institution für Familienleistungen;
-
-c)
-
-Leistungen bei Arbeitslosigkeit: Národný úrad práce – okresné úrady práce
-(Nationales Arbeitsamt – Bezirksarbeitsämter);
-
-d)
-
-Sachleistungen: zuständige Krankenversicherungsanstalt.
-
-5. Bei Anwendung des Artikels 11 Absatz 1 der Durchführungsverordnung: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava.
-6. Bei Anwendung des Artikels 11a Absatz 1, des Artikels 12a, des Artikels 13
-Absatz 3 und des Artikels 14 Absätze 1, 2 und 3 der Durchführungsverordnung:
-Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava; für Sachleistungen:
-zuständige Krankenversicherungsanstalt.
-7. Bei Anwendung des Artikels 38 Absatz 1 und des Artikels 70 Absatz 1 der
-Durchführungsverordnung: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava.
-8. Bei Anwendung des Artikels 80 Absatz 2, des Artikels 81 und des Artikels 82
-Absatz 2 der Durchführungsverordnung: Národný úrad práce (Nationales Arbeitsamt), Bratislava.
-9. Bei Anwendung des Artikels 85 Absatz 2 der Durchführungsverordnung: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava.
-10. Bei Anwendung des Artikels 86 Absatz 2 der Durchführungsverordnung: Gemeindeamt des Wohnorts der Familienmitglieder, das für Personenstandsfragen
-zuständig ist.
-
-233
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-11. Bei Anwendung des Artikels 91 Absatz 2 der Durchführungsverordnung (im
-Zusammenhang mit der Zahlung von Leistungen nach Artikel 77 und 78 der Verordnung):
-a)
-
-für Arbeitnehmer: Arbeitgeber;
-
-b)
-
-für Selbstständige und Rentner: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-c)
-
-für andere Personen: Bezirksämter.
-
-12. Bei Anwendung des Artikels 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-im Zusammenhang mit Erstattungen nach Artikel 36 und 63 der Verordnung: Všeobecná zdravotná poist’ovňa (Allgemeine Krankenversicherungsgesellschaft), Bratislava;
-
-b)
-
-im Zusammenhang mit Erstattungen nach Artikel 70 der Verordnung:
-Národný úrad práce (Nationales Arbeitsamt), Bratislava.
-
-13. Bei Anwendung des Artikels 109 und des Artikels 110 der Durchführungsverordnung:
-a)
-
-Leistungen in Bezug auf Krankheit, Mutterschaft, Invalidität, Alter, Arbeitsunfälle und Berufskrankheiten: Sociálna poist’ovňa (Sozialversicherungsanstalt), Bratislava;
-
-b)
-
-Sachleistungen: zuständige Krankenversicherungsanstalt;
-
-c)
-
-Leistungen bei Arbeitslosigkeit: Národný úrad práce – okresné úrady práce
-(Nationales Arbeitsamt – Bezirksarbeitsämter).
-
-14. Bei Anwendung des Artikels 113 der Durchführungsverordnung: zuständige
-Krankenversicherungsanstalt.
-W. Finnland
+Departamento de Relações Internacionais de Segurança Social, Lisboa
+M. Finnland
 1. Für die Anwendung von Artikel 14 Absatz 1 Buchstabe b) und Artikel 14a Absatz 1 Buchstabe b) der Verordnung und von Artikel 11 Absatz 1, Artikel 11a Absatz 1, Artikel 12a, Artikel 13 Absatz 2 und Absatz 3 und Artikel 14 Absatz 1 und
 Absatz 2 der Durchführungsverordnung: Eläketurvakeskus, Helsinki
 2. Für die Anwendung von Artikel 10b der Durchführungsverordnung: Kansaneläkelaitos, Helsinki
 3. Für die Anwendung von Artikel 36 und Artikel 90 der Durchführungsverordnung: Kansaneläkelaitos, Helsinki und Työeläkelaitokset und Eläketurvakeskus,
 Helsinki
-4. Für die Anwendung von Artikel 37 Buchstabe b), Artikel 38 Absatz 1, Artikel 70
-Absatz 1, Artikel 82 Absatz 2, Artikel 85 Absatz 2 und Artikel 86 Absatz 2 der
-Durchführungsverordnung: Kansaneläkelaitos, Helsinki
 
-234
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+175
 
 0.831.109.268.11
 
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+4. Für die Anwendung von Artikel 37 Buchstabe b), Artikel 38 Absatz 1, Artikel 70
+Absatz 1, Artikel 82 Absatz 2, Artikel 85 Absatz 2 und Artikel 86 Absatz 2 der
+Durchführungsverordnung: Kansaneläkelaitos, Helsinki
 5. Für die Anwendung von Artikel 41 der Durchführungsverordnung: Eläketurvakeskus, Helsinki
-6. …
+6. ...
 7. Für die Anwendung der Artikel 80 und 81 der Durchführungsverordnung: Der
 zuständige Arbeitslosenfonds im Fall einkommensabhängiger Arbeitslosenleistungen
 Kansaneläkelaitos, Helsinki, im Fall der Grundleistungen bei Arbeitslosigkeit
@@ -12106,7 +9070,7 @@ c)
 
 In allen übrigen Fällen: Kansaneläkelaitos, Helsinki
 
-X. Schweden
+N. Schweden
 1. Für die Anwendung von Artikel 14 Absatz 1, Artikel 14a Absatz 1, Artikel 14b
 Absätze 1 und 2 der Verordnung sowie Artikel 11 Absatz 1 Buchstabe a) und Artikel 11a Absatz 1 der Durchführungsverordnung: die Sozialversicherung, bei der die
 betreffende Person versichert ist
@@ -12120,16 +9084,19 @@ und 3 der Verordnung: die Sozialversicherungsanstalt am Wohnort
 5. Für die Anwendung von Artikel 14a Absatz 4 der Verordnung und Artikel 11
 Absatz 1 Buchstabe b), Artikel 11a Absatz 1 Buchstabe b), Artikel 12a Absatz 5,
 Absatz 6 und Absatz 7 Buchstabe a) der Durchführungsverordnung: die Sozialversicherungsanstalt an dem Ort, an dem die Tätigkeit ausgeübt wird
+
+176
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
+
 6. Für die Anwendung von Artikel 17 der Verordnung:
 a)
 
 die Sozialversicherungskasse am Ort der derzeitigen oder künftigen Erwerbstätigkeit und bei Entsendung in einen anderen Mitgliedstaat die Sozialversicherungskasse, bei der die Person zum Zeitpunkt der Entsendungsabsprache versichert ist
-235
 
-0.831.109.268.11
 b)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Riksförsäkringsverket für die Kategorien Beschäftigte und Selbstständige
 
@@ -12142,7 +9109,7 @@ b)
 
 Arbetsmarknadsstyrelsen für Arbeitslosigkeitsleistungen
 
-Y. Vereinigtes Königreich
+O. Vereinigtes Königreich
 1. Bei Anwendung der Artikel 14c, 14d Absatz 3 und Artikel 17 der Verordnung
 und der Artikel 6 Absatz 1, 11 Absatz 1, 11a Absatz 1, 12a, 13 Absätze 2 und 3, 14
 Absätze 1 bis 3, 80 Absatz 2, 81, 82 Absatz 2 und 109 der Durchführungsverordnung:
@@ -12163,19 +9130,19 @@ Department for Social Development (Ministerium für soziale Entwicklung), Northe
 Network Support Branch (Abteilung Netzwerkunterstützung), Overseas Benefits
 Unit (Referat Leistungen für im Ausland wohnende Anspruchsberechtigte), Block 2,
 Stormont Estate, Belfast BT4 3SJ
+
+177
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 3. Bei Anwendung der Artikel 85 Absatz 2, 86 Absatz 2 und 89 Absatz 1 der
 Durchführungsverordnung:
 Grossbritannien:
 Inland Revenue (Finanzverwaltung), Child Benefit Office of Great Britain (Kindergeldstelle für Grossbritannien), Newcastle upon Tyne, NE88 1AA
 Inland Revenue, Tax Credit Office (Finanzverwaltung, Freibetragsstelle), Preston,
 PR1 0SB
-
-236
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
-
-0.831.109.268.11
-
 Nordirland:
 Inland Revenue, Tax Credit Office (Finanzverwaltung, Freibetragsstelle), Dorchester House, Great Victoria Street, Belfast, BT2 7WF
 Inland revenue, Child Benefit Office (NI) (Finanzverwaltung, Kindergeldstelle),
@@ -12212,8 +9179,14 @@ Gemeindeverwaltung des Wohnortes
 7. Für die Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung:
 a)
 
+178
+
 in Verbindung mit Artikel 36 der Verordnung: Gemeinsame Einrichtung
 KVG, Solothurn
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
+
+0.831.109.268.11
 
 b)
 
@@ -12222,12 +9195,6 @@ in Verbindung mit Artikel 63 der Verordnung: Schweizerische Unfallversicherungsa
 c)
 
 in Verbindung mit Artikel 70 der Verordnung: Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern
-
-237
-
-0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 8. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
 a)
@@ -12239,83 +9206,60 @@ b)
 in Verbindung mit Artikel 62 Absatz 1 der Durchführungsverordnung:
 Schweizerische Unfallversicherungsanstalt, Luzern
 
-238
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+179
 
 0.831.109.268.11
-Anhang 1124
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+Anhang 11
 
 Systeme nach Artikel 35 Absatz 2 der Verordnung
 (Art. 4 Abs. 11 der Durchführungsverordnung)
 A. Belgien
 System zur Ausweitung der Krankenversicherung (Sachleistungen) auf Selbstständige
-B. Tschechische Republik
+B. Dänemark
 Keine
-C. Dänemark
+C. Deutschland
 Keine
-D. Deutschland
+D. Spanien
 Keine
-E. Estland
+E. Frankreich
 Keine
 F. Griechenland
-…
-G. Spanien
+...
+G. Irland
 Keine
-H. Frankreich
+H. Italien
 Keine
-I. Irland
+I. Luxemburg
 Keine
-J. Italien
+J. Niederlande
 Keine
-K. Zypern
+K. Österreich
 Keine
-L. Lettland
+L. Portugal
 Keine
-24
-
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am
-1. April 2006 (AS 2009 621).
-
-239
-
-0.831.109.268.11
-M. Litauen
+M. Finnland
 Keine
-N. Luxemburg
-Keine
-O. Ungarn
-Keine
-P. Malta
-Keine
-Q. Niederlande
-Keine
-R. Österreich
-Keine
-S. Polen
-Keine
-T. Portugal
-Keine
-U. Slowenien
-Keine
-V. Slowakei
-Keine
-W. Finnland
-Keine
-X. Schweden
-Keine
-Y. Vereinigtes Königreich
-Keine
-Schweiz
-Gegenstandslos
-
-240
-
-Alters-, Hinterlassenen- und Invalidenversicherung
+180
 
 Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
+
+N. Schweden
+Keine
+O. Vereinigtes Königreich
+Keine
+Schweiz
+Gegenstandslos
+
+181
+
+0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Inhaltsverzeichnis
 Titel I Allgemeine Vorschriften
@@ -12357,6 +9301,8 @@ während ein und desselben Zeitraums oder eines Teils
 eines Zeitraums nacheinander Rechtsvorschriften mehrerer
 Mitgliedstaaten galten
 
+182
+
 Art. 5
 Art. 6
 Art. 7
@@ -12372,11 +9318,9 @@ Art. 10
 
 Art. 10a
 
-241
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Titel III Durchführung der Vorschriften
 der Verordnung zur Bestimmung der anzuwendenden
@@ -12431,14 +9375,14 @@ Kapitel 2 Krankheit und Mutterschaft
 Bescheinigung über Versicherungszeiten
 Sachleistungen bei Wohnort in einem anderen Mitgliedstaat als dem zuständigen Staat
 
-242
-
 Art. 16
 Art. 17
 
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+183
 
 0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Geldleistungen bei Wohnort in einem anderen Mitgliedstaat als dem zuständigen Staat
 Sondervorschriften für Grenzgänger und deren Familienangehörige
@@ -12476,6 +9420,7 @@ dem sie wohnen
 Träger, an die sich die Arbeitnehmer der Bergwerke und
 gleichgestellter Betriebe sowie ihre Familienangehörigen
 bei Aufenthalt oder Wohnort in einem anderen Mitgliedstaat als dem zuständigen Staat wenden können
+184
 
 Art. 18
 Art. 19
@@ -12502,11 +9447,10 @@ Art. 30
 Art. 31
 
 Art. 32
-243
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Sondersysteme für bestimmte Selbstständige
 Berücksichtigung der Zeit, während der vom Träger eines
@@ -12549,7 +9493,6 @@ Berechnung der geschuldeten Beträge, die den Zeiten
 freiwilliger Versicherung oder freiwilliger Weiterversicherung entsprechen
 Mitteilung der Entscheidung der Träger an den Antragsteller
 Neuberechnung der Leistungen
-244
 
 Art. 35
 
@@ -12571,10 +9514,11 @@ Art. 46
 Art. 47
 Art. 48
 Art. 49
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+185
 
 0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Massnahmen zur beschleunigten Leistungsfeststellung
 (ohne Titel)
@@ -12627,6 +9571,8 @@ eines Rechtsbehelfs gegen eine ablehnende Entscheidung
 – Zahlung von Vorschüssen bei Einlegung eines solchen
 Rechtsbehelfs
 
+186
+
 Art. 60
 Art. 61
 Art. 62
@@ -12641,11 +9587,9 @@ Art. 67
 
 Art. 68
 
-245
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Aufteilung der Lasten, die durch Geldleistungen bei
 sklerogener Pneumokoniose entstehen
@@ -12713,16 +9657,16 @@ selbstständigen Tätigkeit
 (ohne Titel)
 Aufgehoben
 (ohne Titel)
-246
 
 Art. 85
 Art. 86
 Art. 87
 Art. 88
-
-Anwendung der Systeme der sozialen Sicherheit - V EWG
+187
 
 0.831.109.268.11
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 (Aufgehoben)
 
@@ -12767,6 +9711,8 @@ Aufnahme in den Anhang 5 der Vereinbarungen zwischen
 Mitgliedstaaten oder zwischen zuständigen Behörden von
 Mitgliedstaaten über Erstattungen
 
+188
+
 Art. 93
 
 Art. 94
@@ -12785,11 +9731,10 @@ Art. 103
 
 Art. 104
 Art. 105
-247
+
+Anwendung der Systeme der sozialen Sicherheit - V EWG
 
 0.831.109.268.11
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 (ohne Titel)
 Währungsumrechnung
@@ -12850,8 +9795,6 @@ absolvieren
 Zusätzliche Durchführungsvereinbarungen
 Besondere Vorschriften für die Änderung der Anhänge
 
-248
-
 Art. 118
 Art. 119
 
@@ -12859,3 +9802,11 @@ Art. 119a
 Art. 120
 Art. 121
 Art. 122
+
+189
+
+0.831.109.268.11
+
+190
+
+Alters-, Hinterlassenen- und Invalidenversicherung

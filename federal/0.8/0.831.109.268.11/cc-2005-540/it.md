@@ -4,8 +4,8 @@ sr: "0.831.109.268.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/540"
 title: "Regolamento (CEE) n. 574/72 del Consiglio del 21 marzo 1972 che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all'applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all'interno della Comunità. Nella versione dell'Allegato II all'Accordo tra la Comunità europea ed i suoi Stati membri, da una parte, e la Confederazione Svizzera, dall'altra, sulla libera circolazione delle persone (con all.)"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060401-it-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -299,8 +299,7 @@ membro sul cui territorio risiede il membro della famiglia. Le prestazioni
 versate dallo Stato membro sul cui territorio risiede il membro della
 famiglia sono a carico di questo stesso Stato membro;
 ii) nel caso delle prestazioni dovute ai sensi della sola legislazione nazionale di un altro Stato membro oppure ai sensi degli articoli 77 o 78 del
-regolamento, dalla persona che ha diritto a dette prestazioni o dalla
-persona a cui sono versate, è sospeso il diritto a tali prestazioni o assegni
+regolamento, dalla persona che ha diritto a dette prestazioni o dalla persona a cui sono versate, è sospeso il diritto a tali prestazioni o assegni
 familiari dovuti ai sensi della sola legislazione nazionale di detto altro
 Stato membro oppure ai sensi di tali articoli, in tal caso l’interessato
 beneficia delle prestazioni o degli assegni familiari dello Stato membro
@@ -2680,6 +2679,7 @@ partenza. Se il disoccupato non presenta detto attestato, l’istituzione del lu
 è recato si rivolge all’istituzione competente per ottenerlo. I servizi del lavoro dello
 Stato competente devono accertarsi che il disoccupato sia stato informato dei doveri
 impostigli dall’articolo 69 del regolamento e dal presente articolo.
+
 52
 
 Applicazione dei regimi di sicurezza sociale
@@ -3507,9 +3507,8 @@ dazione prima di tale data, detta domanda comporta, sempreché le prestazioni de
 una doppia liquidazione:
 a)
 
-per il periodo anteriore al 1° luglio 1982 o alla data di applicazione del regolamento di applicazione nel territorio dello Stato membro interessato,
-conformemente al regolamento o alle convenzioni vigenti tra gli Stati membri
-in causa, in vigore prima di tale data;
+per il periodo anteriore al 1° luglio 1982 o alla data di applicazione del regolamento di applicazione nel territorio dello Stato membro interessato, conformemente al regolamento o alle convenzioni vigenti tra gli Stati membri in
+causa, in vigore prima di tale data;
 
 b)
 
@@ -3620,30 +3619,29 @@ A. Belgio
 3. Ministre des Pensions, Bruxelles – Minister van Pensioenen, Brussel (Ministero
 delle pensioni, Bruxelles).
 4. Ministre de la Fonction publique – Minister van Ambtenarenzaken, Brussel.
-B. Repubblica Ceca
-1. Ministerstvo práce a sociálních vĕcí (Ministero del lavoro e degli affari sociali),
-Praha.
-2. Ministerstvo zdravotnictví (Ministero della sanità), Praha.
-3. Ministerstvo obrany (Ministero della difesa), Praha.
-4. Ministerstvo vnitra (Ministero dell’interno), Praha.
-5. Ministerstvo spravedlnosti (Ministero della giustizia), Praha.
-6. Ministerstvo financí (Ministero delle finanze), Praha.
-C. Danimarca
+B. Danimarca
 1. Socialministeren, København.
 2. Beskæftigelsesministeriet (ministero dell’Occupazione), København.
 3. Indenrigs- og Sundhedsministeriet (ministero degli Affari interni e della salute),
 København.
 4. Finansministeren, København.
-D. Germania
+C. Germania
 Bundesministerium für Gesundheit und Soziale Sicherung (ministero federale della
 Salute e della sicurezza sociale), Bonn.
-
+D. Spagna
+Ministro de Trabajo y Asuntos Sociales, Madrid.
+E. Francia
+1. Ministre des affaires sociales et de la solidarité nationale, Parigi.
+2. Ministre de l’agriculture, Parigi.
+F. Grecia
+1. Ministro del lavoro e della sicurezza sociale, Atene.
+2. Ministro della sanità e della previdenza, Atene.
+3. Ministro della marina mercantile, Il Pireo.
+4. Ministero della difesa nazionale, Atene.
 13
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 71
 
@@ -3651,36 +3649,39 @@ il 6 lug. 2006 (RU 2008 4273).
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-E. Estonia
-Sotsiaalministeerium (Ministero degli affari sociali), Tallinn.
-F. Grecia
-1. Ministro del lavoro e della sicurezza sociale, Atene.
-2. Ministro della sanità e della previdenza, Atene.
-3. Ministro della marina mercantile, Il Pireo.
-4. Ministero della difesa nazionale, Atene.
 5. Ministero della pubblica istruzione e dei culti, Atene.
 6. Ministero degli affari economici, Atene.
-G. Spagna
-Ministro de Trabajo y Asuntos Sociales, Madrid.
-H. Francia
-1. Ministre des affaires sociales et de la solidarité nationale, Parigi.
-2. Ministre de l’agriculture, Parigi.
-I. Irlanda
+G. Irlanda
 1. Minister for Social and Family Affairs (ministero degli Affari sociali e delle
 questioni relative alla famiglia), Dublino.
 2. Minister for Health and Children (ministero della Sanità e dell’infanzia),
 Dublino.
-J. Italia
+H. Italia
 1. Ministero del Lavoro e delle politiche sociali, Roma.
 2. Ministero della Salute, Roma.
 3. Ministero della Giustizia, Roma.
 4. Ministero dell’Economia e delle finanze, Roma
-K. Cipro
-1. Υπουργός Εργασίας και Κοινωνικών Ασφαλίσεων (Ministro del lavoro e delle
-assicurazioni sociali), Λευκωσία.
-2. Υπουργός Υγείας (Ministro della sanità), Λευκωσία.
-L. Lettonia
-Labklājības ministrija (Ministero delle politiche sociali), Rīga.
+I. Lussemburgo
+1. Ministre du travail et de la sécurité sociale, Luxembourg.
+2. Ministre de la famille, Luxembourg.
+3. Ministère de la Fonction publique et de la réforme administrative, Luxembourg.
+J. Paesi Bassi
+1. Minister van Sociale Zaken en Werkgelegenheid, Den Haag.
+2. Minister van Volksgezondheid, Welzijn en Sport, Rijswijk.
+K. Austria
+1. Bundesminister für soziale Sicherheit und Generationen, Vienna.
+2. Bundesminister für Wirtschaft und Arbeit, Vienna.
+3. Per quanto riguarda i regimi speciali dei funzionari: Bundesminister für
+öffentliche Leistung und Sport, Vienna, o il governo del Land interessato.
+L. Portogallo
+1. Ministro do Trabalho e da Solidariedade, Lisbona.
+2. Ministro da Saúde, Lisbona.
+3. Secrétario Regional dos Assuntos Sociais da Região Autónoma da Madeira,
+Funchal.
+4. Secrétario Regional dos Assuntos Sociais da Região Autónoma dos
+Açores, Angra do Heroísmo.
+5. Ministro das Finanças, Lisbona.
+6. Ministro da Reforma do Estado e da Administração Pública, Lisbona.
 
 72
 
@@ -3690,64 +3691,11 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-M. Lituania
-1. Socialinės apsaugos ir darbo ministras (Ministro della sicurezza sociale e del
-lavoro), Vilnius.
-2. Sveikatos apsaugos ministras (Ministro della sanità), Vilnius.
-N. Lussemburgo
-1. Ministre du travail et de la sécurité sociale, Luxembourg.
-2. Ministre de la famille, Luxembourg.
-3. Ministère de la Fonction publique et de la réforme administrative, Luxembourg.
-O. Ungheria
-1. Egészségügyi, Szociális és Családügyi Minisztérium (Ministero degli affari sociali
-e della famiglia), Budapest.
-2. Foglalkoztatáspolitikai és Munkaügyi Minisztérium (Ministero della politica
-dell’occupazione e del lavoro), Budapest.
-3. Pénzügyminisztérium (Ministero delle finanze), Budapest.
-P. Malta
-1. Ministru għall-Politika Soċjali (Ministro delle politiche sociali), Valletta.
-2. Ministru tas-Saħħa (Ministro della sanità), Valletta.
-Q. Paesi Bassi
-1. Minister van Sociale Zaken en Werkgelegenheid, Den Haag.
-2. Minister van Volksgezondheid, Welzijn en Sport, Rijswijk.
-R. Austria
-1. Bundesminister für soziale Sicherheit und Generationen, Vienna.
-2. Bundesminister für Wirtschaft und Arbeit, Vienna.
-3. Per quanto riguarda i regimi speciali dei funzionari: Bundesminister für
-öffentliche Leistung und Sport, Vienna, o il governo del Land interessato.
-S. Polonia
-1. Minister Gospodarki, Pracy i Polityki Społecznej (Ministro dell’economia, del
-lavoro e delle politiche sociali), Warszawa.
-2. Minister Zdrowia (Ministro della sanità), Warszawa.
-
-73
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-T. Portogallo
-1. Ministro do Trabalho e da Solidariedade, Lisbona.
-2. Ministro da Saúde, Lisbona.
-3. Secrétario Regional dos Assuntos Sociais da Região Autónoma da Madeira,
-Funchal.
-4. Secrétario Regional dos Assuntos Sociais da Região Autónoma dos
-Açores, Angra do Heroísmo.
-5. Ministro das Finanças, Lisbona.
-6. Ministro da Reforma do Estado e da Administração Pública, Lisbona.
-U. Slovenia
-1. Ministrstvo za delo, družino in socialne zadeve (Ministero del lavoro, della famiglia e degli affari sociali), Liubljana.
-2. Ministrstvo za zdravje (Ministero della sanità), Liubljana.
-V. Slovacchia
-1. Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (Ministero del
-lavoro, degli affari sociali e della famiglia della Repubblica slovacca), Bratislava.
-2. Ministerstvo zdravotníctva Slovenskej republiky (Ministero della sanità della
-Repubblica slovacca), Bratislava.
-W. Finlandia
+M. Finlandia
 Sosiaali- ja terveysministeriö, Helsinki.
-X. Svezia
+N. Svezia
 Regeringen (Socialdepartementet), Stoccolma.
-Y. Regno Unito
+O. Regno Unito
 1. Secretary of State for Work and Pensions (ministro del Lavoro e delle pensioni),
 Londra.
 1bis. Secretary of State for Health, Londra.
@@ -3759,31 +3707,17 @@ Department of Health, Social Services and Public Safety (ministero della Salute,
 servizi sociali e della sicurezza pubblica), Belfast.
 5. Principal Secretary, Social Affairs, Gibilterra.
 6. Chief Executive of the Gibraltar Health Authority, Gibilterra.
-
-74
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 Svizzera
 1. Ufficio federale delle assicurazioni sociali, Berna.
-2. Segreteria di Stato dell’economia (SECO)14, Direzione del lavoro, Berna.
+2. Segretariato di Stato dell’economia, Direzione del lavoro, Berna.
 
-14
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-75
+73
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Allegato 215
+Allegato 214
 
 Istituzioni competenti
 (Art. 1 lett. o) del regolamento e art. 4 par. 2 del regolamento di applicazione)
@@ -3810,9 +3744,9 @@ ziekte- en invaliditeisverzekering, Bruxelles, per conto degli organismi assicur
 
 2. Invalidità
 
-15
+14
 
-76
+74
 
 a)
 
@@ -3844,10 +3778,8 @@ invalidità degli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
 sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid,
 Bruxelles
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -3917,7 +3849,7 @@ c)
 Regime dei marittimi e dei pescatori: Fonds des accidents du travail – Fonds
 voor arbeidsongevallen, Bruxelles
 
-77
+75
 
 0.831.109.268.11
 
@@ -3951,8 +3883,7 @@ in linea generale: Fonds des maladies professionelles – Fonds voor beroepsziek
 b)
 
 regime degli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
-sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid,
-Bruxelles
+sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid, Bruxelles
 
 c)
 
@@ -3965,7 +3896,7 @@ Ministerie van Financiën
 
 6. Assegni in caso di morte
 
-78
+76
 
 a)
 
@@ -3986,9 +3917,6 @@ b)
 Infortuni sul lavoro:
 i) in generale: L’assicuratore
 ii) per i marittimi: Fonds des accidents du travail – Fonds voor arbeidsongevallen, Bruxelles
-iii) per gli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
-sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid,
-Bruxelles
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -3996,6 +3924,9 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
+iii) per gli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
+sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid,
+Bruxelles
 iv) per l’intero settore pubblico belga: Dipartimento del personale dell’amministrazione che impiega il dipendente pubblico
 v) per il personale militare e la gendarmeria: Administration des pensions
 du Ministère des Finances – Administratie van Pensioenen van het
@@ -4043,100 +3974,13 @@ regime degli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
 sécurité sociale d’outre-mer – Dienst voor overzeese sociale zekerheid,
 Bruxelles
 
-79
+77
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-B. Repubblica Ceca
-1. Malattia e maternità:
-a)
-
-prestazioni in natura: l’impresa di assicurazione malattia presso la quale la
-persona è assicurata;
-
-b)
-
-prestazioni in denaro:
-i) in generale: Česká správa sociálního zabezpečení (Amministrazione
-ceca della sicurezza sociale) Praha, e relative unità regionali,
-ii) per gli appartenenti alle forze armate:
-– militari di carriera: Agenzia della sicurezza sociale del Ministero
-della difesa
-– appartenenti alle forze di polizia: Agenzia della sicurezza sociale
-del Ministero dell’interno
-– appartenenti alla polizia penitenziaria: Agenzia della sicurezza
-sociale del Ministero della giustizia
-– appartenenti all’amministrazione doganale: Agenzia della sicurezza
-sociale del Ministero delle finanze.
-
-2. Invalidità, vecchiaia e morte (pensioni):
-a)
-
-in generale: Česká správa sociálního zabezpečení (Amministrazione ceca
-della sicurezza sociale), Praha;
-
-b)
-
-per gli appartenenti alle forze armate:
-– militari di carriera: Agenzia della sicurezza sociale del Ministero della
-difesa,
-– appartenenti alle forze di polizia: Agenzia della sicurezza sociale del
-Ministero dell’interno,
-– appartenenti alla polizia penitenziaria: Agenzia della sicurezza sociale
-del Ministero della giustizia,
-– appartenenti all’amministrazione doganale: Agenzia della sicurezza
-sociale del Ministero delle finanze.
-
-3. Infortuni sul lavoro e malattie professionali:
-
-80
-
-a)
-
-prestazioni in natura: l’impresa di assicurazione malattia presso la quale la
-persona è assicurata;
-
-b)
-
-prestazioni in denaro:
-i) in generale:
-– indennità per infortuni sul lavoro e malattie professionali: il datore
-di lavoro o l’assicuratore che ne fa le veci; Česká pojišt’ovna a.s.
-(Compagnia ceca di assicurazioni); Kooperativa pojišt’ovna, a.s.
-(Compagnia di assicurazioni Kooperativa),
-– pensioni: Česká správa sociálního zabezpečení (Amministrazione
-ceca della sicurezza sociale), Praha,
-– prestazioni a breve termine: Česká správa sociálního zabezpečení
-(Amministrazione ceca della sicurezza sociale) Praha, e relative
-unità regionali;
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-ii)
-
-0.831.109.268.11
-
-per gli appartenenti alle forze armate:
-– militari di carriera: Agenzia della sicurezza sociale del Ministero
-della difesa, Praha,
-– appartenenti alle forze di polizia: Agenzia della sicurezza sociale
-del Ministero dell’interno, Praha,
-– appartenenti alla polizia penitenziaria: Agenzia della sicurezza
-sociale del Ministero della giustizia, Praha,
-– appartenenti all’amministrazione doganale: Agenzia della sicurezza
-sociale del Ministero delle finanze, Praha.
-
-4. Assegni in caso di morte: autorità comunale secondo la residenza (dimora) di una
-persona.
-5. Prestazioni di disoccupazione: uffici per l’impiego secondo la residenza (dimora)
-di una persona.
-6. Prestazioni familiari: autorità comunale secondo la residenza (dimora) di una
-persona.
-C. Danimarca
+B. Danimarca
 1. Malattia e maternità
 a)
 
@@ -4171,11 +4015,6 @@ c)
 Pensioni concesse in virtù della legislazione sulle pensioni per dipendenti
 pubblici: Finansministeriet, Økonomistyrelsen (Ministero delle Finanze,
 Agenzia per la gestione finanziaria e gli affari amministrativi), København
-81
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 3. Vecchiaia e morte (pensioni)
 a)
@@ -4199,10 +4038,18 @@ Agenzia per la gestione finanziaria e gli affari amministrativi), København
 4. Infortuni sul lavoro e malattie professionali
 a)
 
+78
+
 Prestazioni in natura e rendite: Sikringsstyrelsen (Ufficio nazionale della
 sicurezza sociale), København
 
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
 b)
+
+0.831.109.268.11
 
 Sussidi giornalieri: amministrazione del comune nel quale risiede il beneficiario.
 
@@ -4222,13 +4069,10 @@ Indenrigs- og Sundhedsministeriet (ministero degli Affari interni e della salute
 6. Disoccupazione: Arbejdsdirektoratet (Direzione del lavoro) Copenaghen.
 7. Prestazioni familiari (assegni familiari): amministrazione del comune nel quale
 risiede il beneficiario.
-D. Germania
+C. Germania
 La competenza delle istituzioni tedesche è regolata dalle disposizioni della legislazione tedesca, a meno che non sia diversamente disposto qui di seguito.
 1. Assicurazione malattia
 Per l’applicazione dell’articolo 13, paragrafo 2, lettera e) del regolamento:
-
-82
-
 a)
 
 Se l’interessato risiede nel territorio della Repubblica federale di Germania:
@@ -4243,15 +4087,9 @@ c)
 
 Se i familiari dell’interessato, prima che egli fosse chiamato o richiamato alle
 armi o al servizio civile, erano iscritti, in conformità dell’articolo 17,
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 paragrafo 1, del regolamento di applicazione, ad una istituzione tedesca:
 L’istituzione di assicurazione malattia presso la quale i familiari sono iscritti
+
 Per l’applicazione dell’articolo 25, paragrafo 1 del regolamento: L’istituzione di
 assicurazione malattia presso la quale era iscritto il disoccupato alla data in cui ha
 lasciato il territorio della Repubblica federale di Germania
@@ -4260,11 +4098,20 @@ familiari ai sensi delle disposizioni del titolo III, capitolo 1, sezioni 4 e 5 
 caso di competenza di una cassa locale di malattia, l’interessato risulta affiliato
 all’AOK-Rheinland, Regionaldirektion Bonn (Cassa locale di malattia della Renania,
 direzione regionale di Bonn)
+
+79
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 2. Assicurazione pensione degli operai, degli impiegati e dei lavoratori delle miniere
 Per l’ammissione all’assicurazione volontaria, nonché per decidere in merito alle
 domande di prestazioni ed alla concessione di prestazioni ai sensi delle disposizioni
 del regolamento:
 a)
+
+80
 
 Per le persone che sono state assicurate o considerate tali esclusivamente ai
 sensi della legislazione tedesca o ai sensi della legislazione tedesca e di quella
@@ -4288,17 +4135,7 @@ essendo cittadino francese o lussemburghese, risiede nel territorio di uno Stato
 Rheinland-Pfalz (Ufficio regionale di assicurazione della
 Renania-Palatinato), Speyer
 – qualora l’interessato risieda in Danimarca, in Finlandia o in
-Svezia, oppure, essendo cittadino danese, finlandese o svedese, risieda sul territorio di uno Stato non membro: Landes83
-
-0.831.109.268.11
-
-ii)
-
-84
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-versicherungsanstalt Schleswig-Holstein (Ufficio regionale di
+Svezia, oppure, essendo cittadino danese, finlandese o svedese, risieda sul territorio di uno Stato non membro: Landesversicherungsanstalt Schleswig-Holstein (Ufficio regionale di
 assicurazione dello Schleswig-Holstein), Lübeck
 – se l’interessato risiede in Irlanda o nel Regno Unito o, essendo
 cittadino irlandese o del Regno Unito, risiede nel territorio di
@@ -4306,7 +4143,15 @@ uno Stato non membro: Landesversicherungsanstalt Freie und
 Hansestadt Hamburg (Ufficio regionale di assicurazione delle
 città libera e anseatica di Amburgo), Hamburg
 – se l’interessato risiede in Grecia o è un cittadino greco residente nel territorio di uno Stato non membro: Landesversicherungsanstalt Baden-Württemberg (Ufficio regionale di assicurazione del Baden-Württemberg), Karlsruhe.
-– se l’interessato risiede in Portogallo o, essendo cittadino portoghese, risiede nel territorio di uno Stato non membro: Landesversicherungsanstalt Unterfranken (Ufficio regionale di
+– se l’interessato risiede in Portogallo o, essendo cittadino portoghese, risiede nel territorio di uno Stato non membro: Lan-
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+desversicherungsanstalt Unterfranken (Ufficio regionale di
 assicurazione della Bassa Franconia), Würzburg
 – qualora l’interessato risieda in Austria, oppure, essendo cittadino austriaco, risieda sul territorio di uno Stato non membro:
 Landesversicherungsanstalt Oberbayern (Ufficio regionale di
@@ -4326,29 +4171,26 @@ Ferrovie), Frankfurt am Main: Bahnversicherungsanstalt
 – alla Seekasse (Rentenversicherung der Arbeiter oder der
 Angestellten) (Cassa di assicurazione dei marittimi; assicurazione pensioni degli operai o degli impiegati), Hamburg, per
 almeno 60 mesi: Seekasse (Cassa di assicurazione dei marittimi), Hamburg
-Qualora l’ultimo contributo sia stato versato all’assicurazione pensioni degli impiegati:
+ii) Qualora l’ultimo contributo sia stato versato all’assicurazione pensioni degli impiegati:
 – se nessun contributo è stato versato alla Seekasse (Cassa di
 assicurazione dei marittimi), Hamburg, né è stato versato alcun
 contributo alla Bahnversicherungsanstalt (Ufficio di
 assicurazione ferrovie federali), Frankfurt am Main: Bundesversicherungsanstalt für Angestellte (Ufficio federale di assicurazione degli impiegati), Berlin
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-–
-
-se è stato versato un contributo alla Seekasse (Rentenversicherung der Arbeiter oder der Angestellten) [Cassa di assicurazione dei marittimi (assicurazione pensioni degli operai o
+– se è stato versato un contributo alla Seekasse (Rentenversicherung der Arbeiter oder der Angestellten) [Cassa di assicurazione dei marittimi (assicurazione pensioni degli operai o
 degli impiegati)], Hamburg: Seekasse (Cassa di assicurazione
 dei marittimi), Hamburg
 – se l’ultimo contributo è stato versato alla Bahnversicherungsanstalt (Ufficio di assicurazione delle ferrovie), Frankfurt am
-Main: Bahnversicherungsanstalt (Ufficio di assicurazione
-delle ferrovie), Frankfurt am Main
+Main: Bahnversicherungsanstalt (Ufficio di assicurazione delle ferrovie), Frankfurt am Main
 iii) se un contributo è stato versato all’assicurazione pensioni dei lavoratori delle miniere: Bundesknappschaft (Fondo assicurativo
 federale per i minatori), Bochum.
+81
+
+0.831.109.268.11
 b)
+
+82
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Per le persone che sono state assicurate o considerate tali ai sensi della legislazione tedesca e della legislazione di uno o più altri Stati membri nonché per
 i loro superstiti, se l’interessato:
@@ -4371,17 +4213,7 @@ Stato membro è stato versato ad una istituzione di assicurazione pensione franc
 – se l’ultimo contributo, ai sensi della legislazione di un altro
 Stato membro, è stato versato ad una istituzione di assicurazione pensioni danese, finlandese o svedese: Landesversicherungsanstalt Schleswig-Holstein (Ufficio regionale di assicurazione dello Schleswig-Holstein), Lübeck
 – se l’ultimo contributo ai sensi della legislazione di un altro
-Stato membro è stato versato ad una istituzione di assicurazione pensione irlandese o del Regno Unito: Landesversiche85
-
-0.831.109.268.11
-
-ii)
-
-86
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-rungsanstalt Freie und Hansestadt Hamburg (Ufficio regionale
+Stato membro è stato versato ad una istituzione di assicurazione pensione irlandese o del Regno Unito: Landesversicherungsanstalt Freie und Hansestadt Hamburg (Ufficio regionale
 di assicurazione della città libera e anseatica di Amburgo),
 Hamburg
 – Se l’ultimo contributo in virtù della legislazione di un altro
@@ -4395,7 +4227,16 @@ Baden-Württemberg), Karlsruhe.
 Stato membro è stato versato ad una istituzione di assicurazione pensione portoghese: Landesversicherungsanstalt
 Unterfranken (Ufficio regionale di assicurazione della Bassa
 Franconia), Würzburg
-– se l’ultimo contributo ai sensi della legislazione di un altro
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+–
+
+se l’ultimo contributo ai sensi della legislazione di un altro
 Stato membro è stato versato ad una istituzione di assicurazione pensioni austriaco: Landesversicherungsanstalt Oberbayern (Ufficio regionale di assicurazione dell’Alta Baviera),
 München
 – se l’ultimo contributo a norma della legislazione di un altro
@@ -4418,24 +4259,13 @@ Seekasse (Cassa di assicurazione dei marittimi), Hamburg
 – alla Bahnversicherungsanstalt (Ufficio di assicurazione delle
 ferrovie), Frankfurt am Main: Bahnversicherungsanstalt
 (Ufficio di assicurazione delle ferrovie), Frankfurt am Main
-se l’ultimo contributo è stato versato all’assicurazione pensioni
+ii) se l’ultimo contributo è stato versato all’assicurazione pensioni
 degli impiegati:
 – se nessun contributo è stato versato alla Seekasse (Cassa di
 assicurazione dei marittimi), Hamburg, né è stato versato alcun
 contributo alla Bahnversicherungsanstalt (Ufficio di
 assicurazione delle ferrovie), Frankfurt am Main: Bundesversicherungsanstalt für Angestellte (Ufficio federale di assicurazione degli impiegati), Berlin
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-–
-
-c)
-
-se è stato versato un contributo alla Seekasse (Rentenversicherung der Arbeiter oder der Angestellten) [Cassa di assicurazione dei marittimi (assicurazione pensioni degli operai o
+– se è stato versato un contributo alla Seekasse (Rentenversicherung der Arbeiter oder der Angestellten) [Cassa di assicurazione dei marittimi (assicurazione pensioni degli operai o
 degli impiegati)], Hamburg: Seekasse (Cassa di assicurazione
 dei marittimi), Hamburg
 – se l’ultimo contributo è stato versato alla Bahnversicherungsanstalt (Ufficio di assicurazione delle ferrovie), Frankfurt
@@ -4443,6 +4273,13 @@ am Main: Bahnversicherungsanstalt (Ufficio di assicurazione
 delle ferrovie), Frankfurt am Main
 iii) se un contributo è stato versato all’assicurazione pensione dei lavoratori delle miniere: Bundesknappschaft (Fondo assicurativo
 federale per i minatori), Bochum
+83
+
+0.831.109.268.11
+c)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 Qualora cambi il paese di residenza dopo la liquidazione della prestazione nei casi di cui alla lettera a), punto i), ed alla lettera b), punto i),
 l’istituzione competente cambia in conformità.
 
@@ -4453,34 +4290,364 @@ Saarbrücken
 5. Assicurazione infortuni (infortuni sul lavoro e malattie professionali): L’istituzione incaricata dell’assicurazione infortuni nel caso di cui trattasi
 6. Prestazioni di disoccupazione e prestazioni familiari: Bundesanstalt für Arbeit
 (Ufficio federale del lavoro), Nürnberg
-E. Estonia
-1. Malattia e maternità: Eesti Haigekassa (Fondo estone di assicurazione malattia),
-Tallinn.
-2. Pensioni di invalidità, vecchiaia, reversibilità: Sotsiaalkindlustusamet (Comitato
-delle assicurazioni sociali), Tallinn.
-3. Infortuni sul lavoro e malattie professionali:
+D. Spagna
+1. Tutti i regimi, esclusi i regimi dei marittimi, dei dipendenti pubblici, del personale
+militare e del personale dell’amministrazione giudiziaria:
 a)
 
-indennità corrisposte a norma del codice civile: datori di lavoro;
+Per tutti i rischi, esclusa la disoccupazione: Direcciones Provinciales del
+Instituto Nacional de la Seguridad Social (Direzioni provinciali dell’istituto
+nazionale di sicurezza sociale)
 
 b)
 
-pensioni: Sotsiaalkindlustusamet (Comitato delle assicurazioni sociali), Tallinn.
+Per la disoccupazione: Direcciones Provinciales del Instituto Nacional de
+Empleo (Direzioni provinciali dell’istituto nazionale dell’impiego)
 
-4. Assegni in caso di morte: Sotsiaalkindlustusamet (Comitato delle assicurazioni
-sociali), Tallinn.
-5. Disoccupazione: Tööturuamet (Consiglio del mercato del lavoro), Tallinn.
-6. Prestazioni familiari: Sotsiaalkindlustusamet (Comitato delle assicurazioni
-sociali), Tallinn.
+2. Regime dei marittimi: Instituto social de la Marina (Istituto sociale della marina),
+Madrid
+3. Per le pensioni di vecchiaia e d’invalidità a carattere non contributivo: Instituto
+Nacional de Servicios Sociales (Istituto nazionale di servizi sociali), Madrid
+4. Regime speciale per gli impiegati pubblici
+a)
 
-87
+Per pensioni di vecchiaia, ai superstiti (compresi gli orfani) e di invalidità:
+Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de
+Economía y Hacienda (Direzione generale delle spese per il personale e le
+pensioni pubbliche – Ministero dell’economia e delle finanze)
+
+b)
+
+Per i diritti ad assegni integrativi per invalidità grave e per i figli disabili a
+carico: Mutualidad General de Funcionarios Civiles del Estado (Mutua generale dei funzionari civili dello Stato), Madrid
+
+5. Regime speciale per il personale militare
+a)
+
+84
+
+Per pensioni di vecchiaia, ai superstiti (compresi gli orfani) e di invalidità:
+Dirección General de Personal, Ministerio de Defensa (Direzione generale del
+Personale, Ministero della difesa), Madrid
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+b)
+
+Per il riconoscimento di pensioni di inabilità al servizio, indennità per invalidità grave e assegni familiari per figli disabili a carico: Instituto Social de las
+Fuerzas Armadas (Istituto sociale delle forze armate), Madrid
+
+c)
+
+Per gli assegni familiari: Las Delegaciones Provinciales del Ministerio de
+Defensa (Delegazioni provinciali del Ministero della difesa)
+
+6. Regime speciale per il personale dell’amministrazione giudiziaria
+a)
+
+Per pensioni di vecchiaia, decesso (comprese le pensioni per orfani) e invalidità: Dirección General de Costes de Personal y Pensiones Públicas –
+Ministerio de Economía y Hacienda (Direzione Generale per i costi del personale e le pensioni pubbliche – Ministero dell’Economia e delle finanze )
+
+b)
+
+Per il riconoscimento di sussidi di invalidità considerevoli e di sussidi per un
+figlio a carico disabile: La Mutualidad General Judicial (Fondo generale per la
+previdenza sociale), Madrid
+
+E. Francia
+1. Per l’applicazione dell’articolo 93, paragrafo 1, e degli articoli 94 e 95 del regolamento d’applicazione
+A. Regimi dei lavoratori subordinati
+a)
+
+Regime generale: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+Regime agricolo: Caisse centrale de secours mutuels agricoles, Paris
+
+c)
+
+Regime minerario: Caisse autonome nationale de sécurité sociale dans les
+mines, Paris
+
+d)
+
+Regime dei marittimi: Établissement national des invalides de la marine, Paris
+
+B. Regimi dei lavoratori autonomi
+a)
+
+Regime non agricolo: Caisse nationale d’assurance maladie et maternité des
+travailleurs non salariés des professions non agricoles, Saint-Denis
+
+b)
+
+Regime agricolo:
+Caisse centrale de secours mutuels agricoles, Paris
+Caisse centrale des mutuelles agricoles
+Fédération française des sociétés d’assurances (Ramex et Gamex)
+Fédération nationale de la mutualité française
+
+2. Per l’applicazione dell’articolo 96 del regolamento di applicazione
+a)
+
+Regime generale: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+Regime agricolo: Caisse de mutualité sociale agricole
+
+c)
+
+Regime minerario: Caisse autonome nationale de sécurité sociale dans les
+mines, Paris
+
+d)
+
+Regime dei marittimi: Établissement national des invalides de la marine, Paris
+85
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-7. Questioni relative al pagamento dei contributi sociali (imposta sociale):
-Maksuamet (Ufficio tributario), Tallinn.
+3. Le altre istituzioni competenti sono quelle definite nel quadro della legislazione
+francese, cioè:
+I. Territorio metropolitano
+A. Regimi dei lavoratori subordinati
+a)
+
+86
+
+Regime generale
+i) malattia, maternità, morte (indennità): Caisse primaire d’assurance
+maladie
+ii) invalidità:
+aa) in generale, salvo Parigi e la regione parigina: Caisse primaire
+d’assurance maladie
+per Parigi e la regione parigina: Caisse régionale d’assurance
+maladie, Paris
+bb) regime particolare previsto dagli articoli da L 365 a L 382 del Code
+de la sécurité sociale (Codice della sicurezza sociale): Caisse régionale d’assurance maladie, Strasbourg
+iii) vecchiaia:
+aa) in generale, salvo Parigi e la regione parigina: Caisse régionale
+d’assurance maladie (branche «vieillesse» – settore «vecchiaia»)
+per Parigi e la regione parigina: Caisse nationale d’assurance vieillesse des travailleurs salariés, Paris
+bb) regime particolare previsto dagli articoli da L 365 a L 382 del Code
+de la sécurité sociale (Codice della sicurezza sociale):
+Caisse régionale d’assurance vieillesse, Strasbourg,
+Caisse régionale d’assurance maladie, Strasbourg
+iv) infortuni sul lavoro:
+aa) inabilità temporanea: Caisse primaire d’assurance maladie
+bb) inabilità permanente:
+– Rendite:
+– Infortuni occorsi dopo il 31 dicembre 1946: Caisse primaire
+d’assurance maladie
+– Infortuni occorsi prima del 1° gennaio 1947: Il datore di lavoro
+o il suo assicuratore
+– Maggiorazioni di rendite:
+– Infortuni occorsi dopo il 31 dicembre 1946: Caisse primaire
+d’assurance maladie
+– Infortuni occorsi prima del 1° gennaio 1947: Caisse des dépôts
+et consignations
+v) prestazioni familiari: Caisse d’allocations familiales
+vi) disoccupazione:
+– per l’iscrizione come richiedente l’occupazione: Agenzia locale
+dell’occupazione del luogo di residenza dell’interessato
+– per il rilascio dei moduli E 301, E 302, E 303:
+Groupement des Assédic de la région parisienne (Garp), 90, rue
+Baudin, 92537 Levallois-Perret
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+b)
+
+Regime agricolo
+i) malattia, maternità, morte (indennità una tantum), prestazioni familiari:
+Caisse de mutualité sociale agricole
+ii) assicurazione invalidità, vecchiaia e prestazioni al coniuge superstite:
+Caisse centrale de secours mutuels agricoles, Paris
+iii) infortuni sul lavoro:
+aa) in generale: Il datore di lavoro o il suo assicuratore, per gli infortuni
+occorsi prima del 1° luglio 1973
+Caisse de mutualité sociale agricole per gli infortuni occorsi dopo il
+30 giugno 1973
+bb) per le maggiorazioni di rendite: Caisse des dépôts et consignations,
+Arcueil (94), per gli infortuni occorsi prima del 1° luglio 1973
+Caisse de mutualité sociale agricole per gli infortuni occorsi dopo il
+30 giugno 1973
+iv) disoccupazione:
+– per l’iscrizione come richiedente l’occupazione: agenzia locale
+dell’occupazione del luogo di residenza dell’interessato
+– per il rilascio dei moduli E 301, E 302, E 303: Groupement
+des Assédic de la région parisienne (Garp), 90, rue Baudin,
+92537 Levallois-Perret
+
+c)
+
+Regime minerario
+i) malattia, maternità, morte (indennità): Société de secours minière
+ii) invalidità, vecchiaia, morte (pensioni): Caisse autonome nationale de
+sécurité sociale dans les mines, Paris
+iii) infortuni sul lavoro:
+aa) inabilità temporanea: Société de secours minière
+bb) inabilità permanente:
+– Rendite:
+– Infortuni occorsi dopo il 31 dicembre 1946: Union régionale
+des sociétés des secours minières
+– Infortuni occorsi prima del 1° gennaio 1947: Il datore di lavoro
+o il suo assicuratore
+– Maggiorazioni di rendite:
+– Infortuni occorsi dopo il 31 dicembre 1946: Union régionale
+des sociétés de secours minières
+– Infortuni occorsi prima del 1° gennaio 1947: Caisse des dépôts
+et consignations
+iv) prestazioni familiari: Union régionale des sociétés de secours minières
+v) disoccupazione:
+– per l’iscrizione come richiedente l’occupazione: agence locale de
+l’emploi du lieu de résidence de l’interessé
+
+87
+
+0.831.109.268.11
+–
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+per il rilascio dei moduli E 301, E 302, E 303: Agence nationale
+pour l’emploi, service spécialisé pour la sécurité sociale des travailleurs migrants, 9, rue Sextius Michel, 75015 Paris
+
+d)
+
+Regime dei marittimi
+i) malattia, maternità, invalidità, infortuni sul lavoro, morte (indennità), e
+pensioni ai superstiti di un invalido o di una vittima di infortunio sul
+lavoro: Section de la Caisse générale de prévoyance des marins du
+quartier des affaires maritimes
+ii) vecchiaia e morte (pensioni): Section de la Caisse de retraite des marins
+du quartier des affaires maritimes
+iii) prestazioni familiari: Caisse nationale d’allocations familiales des marins du commerce, o Caisse nationale d’allocations familiales de la pêche
+maritime, secondo i casi
+iv) disoccupazione:
+– per l’iscrizione come richiedente l’occupazione: Agence locale de
+l’emploi du lieu de résidence ou du port habituel d’embarquement,
+o Bureau central de la main-d’œuvre maritime
+– per il rilascio dei moduli E 301, E 302, E 303: Groupement
+des Assédic de la région parisienne (Garp), 90, rue Baudin,
+92537 Levallois-Perret
+
+e)
+
+Regime speciale per i dipendenti pubblici (invalidità, vecchiaia, infortuni sul
+lavoro e malattie professionali)
+i) dipendenti pubblici nazionali: Service des pensions du ministère chargé
+du budget (Dipartimento pensioni presso il ministero del bilancio)
+ii) dipendenti pubblici di enti regionali o locali o di servizi ospedalieri:
+Caisse des dépôts et consignations, Bordeaux centre
+
+B. Regime dei lavoratori autonomi
+a)
+
+88
+
+Regime non agricolo
+i) malattia o maternità: Caisse mutuelle régionale
+ii) vecchiaia:
+aa) regime degli artigiani:
+Caisse nationale de l’organisation autonome d’assurance vieillesse
+des travailleurs non salariés des professions artisanales (Cancava)
+Caisses de base professionnelles ou interprofessionnelles
+bb) regime degli industriali e dei commercianti:
+Caisse nationale de l’organisation autonome d’assurance vieillesse
+des travailleurs non salariés des professions industrielles et commerciales (Organic)
+Caisses de base professionnelles ou interprofessionnelles
+cc) regime dei liberi professionisti: Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL), sections professionelles
+(Sezioni professionali)
+dd) regime degli avvocati: Caisse nationale des barreaux français
+(CNBF)
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+b)
+
+0.831.109.268.11
+
+Regime agricolo
+i) malattia, maternità, invalidità: Ente assicurativo riconosciuto presso il
+quale il lavoratore autonomo agricolo è iscritto
+ii) assicurazione contro la vecchiaia e prestazioni a favore del coniuge
+superstite: Caisse de mutualité sociale agricole
+iii) infortuni della vita privata, infortuni sul lavoro e malattie professionali:
+Ente riconosciuto presso il quale il lavoratore autonomo agricolo è iscritto
+Per il dipartimento della Mosella, del Basso Reno e dell’Alto Reno:
+Caisse d’assurance accidents agricoles
+
+II. Dipartimenti d’oltremare
+A. Regimi dei lavoratori subordinati (tutti i regimi, escluso il regime dei marittimi, e
+tutti i rischi, salvo le prestazioni familiari):
+i)
+
+in generale: Caisse générale de sécurité sociale
+
+ii)
+
+per le maggiorazioni di rendite relative agli infortuni sul lavoro occorsi nei
+dipartimenti d’oltremare prima del 1o gennaio 1952: Direction départementale
+de l’enregistrement
+
+iii) per il regime speciale per i dipendenti pubblici (invalidità, vecchiaia, infortuni
+sul lavoro e malattie professionali):
+aa) dipendenti pubblici nazionali: Service des pensions du Ministère chargé
+du budget
+bb) dipendenti pubblici di enti regionali o locali o di servizi ospedalieri:
+Caisse des dépôts et consignations, Bordeaux centre
+B. Regimi dei lavoratori autonomi:
+i)
+
+malattia e maternità: Caisse mutuelle régionale
+
+ii)
+
+vecchiaia:
+– regime degli artigiani: Caisse nationale de l’organisation autonome
+d’assurance vieillesse des travailleurs non salariés des professions artisanales (Cancava)
+– regime degli industriali e dei commercianti: Caisse interprofessionnelle
+d’assurance vieillesse des industriels et commercants d’Algerie et
+d’outre-mer (Cavicorg)
+– regime dei liberi professionisti: Caisse nationale d’assurance vieillesse
+des professions libérales (CNAVPL), sections professionnelles (Sezioni
+professionali)
+– regime degli avvocati: Caisse nationale des barreaux français (CNBF).
+
+C. Prestazioni familiari: Caisse d’allocations familiales
+
+89
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+D. Regime dei marittimi:
+i)
+
+tutti i rischi, salvo vecchiaia e prestazioni familiari: Section de la Caisse générale de prévoyance des marins du quartier des affaires maritimes
+
+ii)
+
+vecchiaia: Section de la Caisse de retraite des marins du quartier des affaires
+maritimes
+
+iii) prestazioni familiari: Caisse d’allocations familiales
 F. Grecia
 1. Malattia e maternità
 a)
@@ -4550,8 +4717,16 @@ pensionati statali: Contabilità generale dello Stato, Atene
 4. Assegni in caso di morte (spese funerarie):
 a)
 
+90
+
 in generale: IKA (Istituto di assicurazioni sociali) o organismo assicuratore
 presso il quale il lavoratore è o era iscritto, Atene
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 b)
 
@@ -4564,18 +4739,10 @@ regime agricolo: Istituto nazionale di assicurazioni agricole, Atene
 5. Assegni familiari
 a)
 
-88
-
 regime dei lavoratori subordinati, compresi i regimi aziendali: Ente per
 l’occupazione della manodopera, Atene
 
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
 b)
-
-0.831.109.268.11
 
 regime agricolo: Istituto nazionale di assicurazioni agricole, Atene
 
@@ -4603,366 +4770,7 @@ regime dei lavoratori della stampa, disciplinato da:
 Cassa assicurativa dei lavoratori della stampa, Atene
 Cassa pensioni del personale della stampa di Atene e Salonicco, Atene
 
-G. Spagna
-1. Tutti i regimi, esclusi i regimi dei marittimi, dei dipendenti pubblici, del personale
-militare e del personale dell’amministrazione giudiziaria:
-a)
-
-Per tutti i rischi, esclusa la disoccupazione: Direcciones Provinciales del
-Instituto Nacional de la Seguridad Social (Direzioni provinciali dell’istituto
-nazionale di sicurezza sociale)
-
-b)
-
-Per la disoccupazione: Direcciones Provinciales del Instituto Nacional de
-Empleo (Direzioni provinciali dell’istituto nazionale dell’impiego)
-
-2. Regime dei marittimi: Instituto social de la Marina (Istituto sociale della marina),
-Madrid
-3. Per le pensioni di vecchiaia e d’invalidità a carattere non contributivo: Instituto
-Nacional de Servicios Sociales (Istituto nazionale di servizi sociali), Madrid
-4. Regime speciale per gli impiegati pubblici
-a)
-
-Per pensioni di vecchiaia, ai superstiti (compresi gli orfani) e di invalidità:
-Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de
-Economía y Hacienda (Direzione generale delle spese per il personale e le
-pensioni pubbliche – Ministero dell’economia e delle finanze)
-
-b)
-
-Per i diritti ad assegni integrativi per invalidità grave e per i figli disabili a
-carico: Mutualidad General de Funcionarios Civiles del Estado (Mutua generale dei funzionari civili dello Stato), Madrid
-
-5. Regime speciale per il personale militare
-a)
-
-Per pensioni di vecchiaia, ai superstiti (compresi gli orfani) e di invalidità:
-Dirección General de Personal, Ministerio de Defensa (Direzione generale del
-Personale, Ministero della difesa), Madrid
-
-b)
-
-Per il riconoscimento di pensioni di inabilità al servizio, indennità per invalidità grave e assegni familiari per figli disabili a carico: Instituto Social de las
-Fuerzas Armadas (Istituto sociale delle forze armate), Madrid
-89
-
-0.831.109.268.11
-c)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Per gli assegni familiari: Las Delegaciones Provinciales del Ministerio de
-Defensa (Delegazioni provinciali del Ministero della difesa)
-
-6. Regime speciale per il personale dell’amministrazione giudiziaria
-a)
-
-Per pensioni di vecchiaia, decesso (comprese le pensioni per orfani) e invalidità: Dirección General de Costes de Personal y Pensiones Públicas –
-Ministerio de Economía y Hacienda (Direzione Generale per i costi del personale e le pensioni pubbliche – Ministero dell’Economia e delle finanze )
-
-b)
-
-Per il riconoscimento di sussidi di invalidità considerevoli e di sussidi per un
-figlio a carico disabile: La Mutualidad General Judicial (Fondo generale per la
-previdenza sociale), Madrid
-
-H. Francia
-1. Per l’applicazione dell’articolo 93, paragrafo 1, e degli articoli 94 e 95 del regolamento d’applicazione
-A. Regimi dei lavoratori subordinati
-a)
-
-Regime generale: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-Regime agricolo: Caisse centrale de secours mutuels agricoles, Paris
-
-c)
-
-Regime minerario: Caisse autonome nationale de sécurité sociale dans les
-mines, Paris
-
-d)
-
-Regime dei marittimi: Établissement national des invalides de la marine, Paris
-
-B. Regimi dei lavoratori autonomi
-a)
-
-Regime non agricolo: Caisse nationale d’assurance maladie et maternité des
-travailleurs non salariés des professions non agricoles, Saint-Denis
-
-b)
-
-Regime agricolo:
-Caisse centrale de secours mutuels agricoles, Paris
-Caisse centrale des mutuelles agricoles
-Fédération française des sociétés d’assurances (Ramex et Gamex)
-Fédération nationale de la mutualité française
-
-2. Per l’applicazione dell’articolo 96 del regolamento di applicazione
-a)
-
-Regime generale: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-Regime agricolo: Caisse de mutualité sociale agricole
-
-c)
-
-Regime minerario: Caisse autonome nationale de sécurité sociale dans les
-mines, Paris
-
-d)
-
-Regime dei marittimi: Établissement national des invalides de la marine, Paris
-
-3. Le altre istituzioni competenti sono quelle definite nel quadro della legislazione
-francese, cioè:
-I. Territorio metropolitano
-A. Regimi dei lavoratori subordinati
-a)
-90
-
-Regime generale
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-i)
-
-malattia, maternità, morte (indennità): Caisse primaire d’assurance
-maladie
-ii) invalidità:
-aa) in generale, salvo Parigi e la regione parigina: Caisse primaire
-d’assurance maladie
-per Parigi e la regione parigina: Caisse régionale d’assurance
-maladie, Paris
-bb) regime particolare previsto dagli articoli da L 365 a L 382 del Code
-de la sécurité sociale (Codice della sicurezza sociale): Caisse régionale d’assurance maladie, Strasbourg
-iii) vecchiaia:
-aa) in generale, salvo Parigi e la regione parigina: Caisse régionale
-d’assurance maladie (branche «vieillesse» – settore «vecchiaia»)
-per Parigi e la regione parigina: Caisse nationale d’assurance
-vieillesse des travailleurs salariés, Paris
-bb) regime particolare previsto dagli articoli da L 365 a L 382 del Code
-de la sécurité sociale (Codice della sicurezza sociale):
-Caisse régionale d’assurance vieillesse, Strasbourg,
-Caisse régionale d’assurance maladie, Strasbourg
-iv) infortuni sul lavoro:
-aa) inabilità temporanea: Caisse primaire d’assurance maladie
-bb) inabilità permanente:
-– Rendite:
-– Infortuni occorsi dopo il 31 dicembre 1946: Caisse primaire
-d’assurance maladie
-– Infortuni occorsi prima del 1° gennaio 1947: Il datore di lavoro
-o il suo assicuratore
-– Maggiorazioni di rendite:
-– Infortuni occorsi dopo il 31 dicembre 1946: Caisse primaire
-d’assurance maladie
-– Infortuni occorsi prima del 1° gennaio 1947: Caisse des dépôts
-et consignations
-v) prestazioni familiari: Caisse d’allocations familiales
-vi) disoccupazione:
-– per l’iscrizione come richiedente l’occupazione: Agenzia locale
-dell’occupazione del luogo di residenza dell’interessato
-– per il rilascio dei moduli E 301, E 302, E 303:
-Groupement des Assédic de la région parisienne (Garp), 90, rue
-Baudin, 92537 Levallois-Perret
-b)
-
-Regime agricolo
-i) malattia, maternità, morte (indennità una tantum), prestazioni familiari:
-Caisse de mutualité sociale agricole
-ii) assicurazione invalidità, vecchiaia e prestazioni al coniuge superstite:
-Caisse centrale de secours mutuels agricoles, Paris
-91
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-iii) infortuni sul lavoro:
-aa) in generale: Il datore di lavoro o il suo assicuratore, per gli infortuni
-occorsi prima del 1° luglio 1973
-Caisse de mutualité sociale agricole per gli infortuni occorsi dopo il
-30 giugno 1973
-bb) per le maggiorazioni di rendite: Caisse des dépôts et consignations,
-Arcueil (94), per gli infortuni occorsi prima del 1° luglio 1973
-Caisse de mutualité sociale agricole per gli infortuni occorsi dopo il
-30 giugno 1973
-iv) disoccupazione:
-– per l’iscrizione come richiedente l’occupazione: agenzia locale
-dell’occupazione del luogo di residenza dell’interessato
-– per il rilascio dei moduli E 301, E 302, E 303: Groupement
-des Assédic de la région parisienne (Garp), 90, rue Baudin,
-92537 Levallois-Perret
-
-92
-
-c)
-
-Regime minerario
-i) malattia, maternità, morte (indennità): Société de secours minière
-ii) invalidità, vecchiaia, morte (pensioni): Caisse autonome nationale de
-sécurité sociale dans les mines, Paris
-iii) infortuni sul lavoro:
-aa) inabilità temporanea: Société de secours minière
-bb) inabilità permanente:
-– Rendite:
-– Infortuni occorsi dopo il 31 dicembre 1946: Union régionale
-des sociétés des secours minières
-– Infortuni occorsi prima del 1° gennaio 1947: Il datore di lavoro
-o il suo assicuratore
-– Maggiorazioni di rendite:
-– Infortuni occorsi dopo il 31 dicembre 1946: Union régionale
-des sociétés de secours minières
-– Infortuni occorsi prima del 1° gennaio 1947: Caisse des dépôts
-et consignations
-iv) prestazioni familiari: Union régionale des sociétés de secours minières
-v) disoccupazione:
-– per l’iscrizione come richiedente l’occupazione: agence locale de
-l’emploi du lieu de résidence de l’interessé
-– per il rilascio dei moduli E 301, E 302, E 303: Agence nationale
-pour l’emploi, service spécialisé pour la sécurité sociale des travailleurs migrants, 9, rue Sextius Michel, 75015 Paris
-
-d)
-
-Regime dei marittimi
-i) malattia, maternità, invalidità, infortuni sul lavoro, morte (indennità), e
-pensioni ai superstiti di un invalido o di una vittima di infortunio sul
-lavoro: Section de la Caisse générale de prévoyance des marins du
-quartier des affaires maritimes
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-ii)
-
-vecchiaia e morte (pensioni): Section de la Caisse de retraite des marins
-du quartier des affaires maritimes
-iii) prestazioni familiari: Caisse nationale d’allocations familiales des marins du commerce, o Caisse nationale d’allocations familiales de la pêche
-maritime, secondo i casi
-iv) disoccupazione:
-– per l’iscrizione come richiedente l’occupazione: Agence locale de
-l’emploi du lieu de résidence ou du port habituel d’embarquement,
-o Bureau central de la main-d’œuvre maritime
-– per il rilascio dei moduli E 301, E 302, E 303: Groupement
-des Assédic de la région parisienne (Garp), 90, rue Baudin,
-92537 Levallois-Perret
-e)
-
-Regime speciale per i dipendenti pubblici (invalidità, vecchiaia, infortuni sul
-lavoro e malattie professionali)
-i) dipendenti pubblici nazionali: Service des pensions du ministère chargé
-du budget (Dipartimento pensioni presso il ministero del bilancio)
-ii) dipendenti pubblici di enti regionali o locali o di servizi ospedalieri:
-Caisse des dépôts et consignations, Bordeaux centre
-
-B. Regime dei lavoratori autonomi
-a)
-
-Regime non agricolo
-i) malattia o maternità: Caisse mutuelle régionale
-ii) vecchiaia:
-aa) regime degli artigiani:
-Caisse nationale de l’organisation autonome d’assurance vieillesse
-des travailleurs non salariés des professions artisanales (Cancava)
-Caisses de base professionnelles ou interprofessionnelles
-bb) regime degli industriali e dei commercianti:
-Caisse nationale de l’organisation autonome d’assurance vieillesse
-des travailleurs non salariés des professions industrielles et commerciales (Organic)
-Caisses de base professionnelles ou interprofessionnelles
-cc) regime dei liberi professionisti: Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL), sections professionelles
-(Sezioni professionali)
-dd) regime degli avvocati: Caisse nationale des barreaux français
-(CNBF)
-
-b)
-
-Regime agricolo
-i) malattia, maternità, invalidità: Ente assicurativo riconosciuto presso il
-quale il lavoratore autonomo agricolo è iscritto
-ii) assicurazione contro la vecchiaia e prestazioni a favore del coniuge
-superstite: Caisse de mutualité sociale agricole
-
-93
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-iii) infortuni della vita privata, infortuni sul lavoro e malattie professionali:
-Ente riconosciuto presso il quale il lavoratore autonomo agricolo è iscritto
-Per il dipartimento della Mosella, del Basso Reno e dell’Alto Reno:
-Caisse d’assurance accidents agricoles
-II. Dipartimenti d’oltremare
-A. Regimi dei lavoratori subordinati (tutti i regimi, escluso il regime dei marittimi, e
-tutti i rischi, salvo le prestazioni familiari):
-i)
-
-in generale: Caisse générale de sécurité sociale
-
-ii)
-
-per le maggiorazioni di rendite relative agli infortuni sul lavoro occorsi nei
-dipartimenti d’oltremare prima del 1o gennaio 1952: Direction départementale
-de l’enregistrement
-
-iii) per il regime speciale per i dipendenti pubblici (invalidità, vecchiaia, infortuni
-sul lavoro e malattie professionali):
-aa) dipendenti pubblici nazionali: Service des pensions du Ministère chargé
-du budget
-bb) dipendenti pubblici di enti regionali o locali o di servizi ospedalieri:
-Caisse des dépôts et consignations, Bordeaux centre
-B. Regimi dei lavoratori autonomi:
-i)
-
-malattia e maternità: Caisse mutuelle régionale
-
-ii)
-
-vecchiaia:
-– regime degli artigiani: Caisse nationale de l’organisation autonome
-d’assurance vieillesse des travailleurs non salariés des professions artisanales (Cancava)
-– regime degli industriali e dei commercianti: Caisse interprofessionnelle
-d’assurance vieillesse des industriels et commercants d’Algerie et
-d’outre-mer (Cavicorg)
-– regime dei liberi professionisti: Caisse nationale d’assurance vieillesse
-des professions libérales (CNAVPL), sections professionnelles (Sezioni
-professionali)
-– regime degli avvocati: Caisse nationale des barreaux français (CNBF).
-
-C. Prestazioni familiari: Caisse d’allocations familiales
-D. Regime dei marittimi:
-i)
-
-tutti i rischi, salvo vecchiaia e prestazioni familiari: Section de la Caisse générale de prévoyance des marins du quartier des affaires maritimes
-
-ii)
-
-vecchiaia: Section de la Caisse de retraite des marins du quartier des affaires
-maritimes
-
-iii) prestazioni familiari: Caisse d’allocations familiales
-
-94
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-I. Irlanda
+G. Irlanda
 1. Prestazioni in natura
 Eastern Regional Health Authority, Dublin 20
 The Midland Health Board, Tullamore, Co. Offaly
@@ -4993,12 +4801,17 @@ d)
 Prestazioni di invalidità e di maternità:
 Ministero degli Affari sociali e delle questioni relative alla famiglia.
 
+91
+
+0.831.109.268.11
 e)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Altre prestazioni in denaro:
 Ministero degli Affari sociali e delle questioni relative alla famiglia.
 
-J. Italia
+H. Italia
 1. Malattia (inclusa la tubercolosi) e maternità
 A. Lavoratori subordinati
 a)
@@ -5022,21 +4835,16 @@ c)
 
 Certificazioni relative ai periodi di assicurazione:
 i) in generale: Istituto nazionale della previdenza sociale, sedi provinciali
-
-95
-
-0.831.109.268.11
-ii)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-per il personale marittimo e dell’aviazione civile: IPSEMA (Istituto di
+ii) per il personale marittimo e dell’aviazione civile: IPSEMA (Istituto di
 previdenza del settore marittimo)
 
 B. Lavoratori autonomi
 Prestazioni in natura: Unità sanitaria locale presso la quale è iscritto l’interessato
 2. Infortuni sul lavoro e malattie professionali
 A. Lavoratori subordinati
+
+92
+
 a)
 
 Prestazioni in natura:
@@ -5058,11 +4866,19 @@ c)
 Prestazioni in denaro:
 i) in generale: Istituto nazionale per l’assicurazione contro gli infortuni sul
 lavoro, sedi provinciali
-ii) per il personale navigante marittimo e dell’aviazione civile: IPSEMA
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+ii)
+
+per il personale navigante marittimo e dell’aviazione civile: IPSEMA
 (Istituto di previdenza del settore marittimo)
 iii) eventualmente anche per i lavoratori agricoli e forestali: Ente nazionale
 di previdenza e assistenza per gli impiegati agricoli
-
 B. Lavoratori autonomi (solo per medici radiologi)
 a)
 
@@ -5080,9 +4896,6 @@ Prestazioni in denaro: Istituto nazionale per l’assicurazione contro gli infor
 
 3. Invalidità, vecchiaia e superstiti (pensioni)
 A. Lavoratori subordinati
-
-96
-
 a)
 
 In generale: Istituto nazionale della previdenza sociale, sedi provinciali
@@ -5096,13 +4909,7 @@ c)
 
 Per il personale dirigente delle aziende industriali: Istituto nazionale di previdenza per i dirigenti di aziende industriali, Roma
 
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
 d)
-
-0.831.109.268.11
 
 Per i giornalisti: Istituto nazionale di previdenza per i giornalisti italiani «G.
 Amendola», Roma
@@ -5143,6 +4950,12 @@ h)
 
 Per i dottori commercialisti: Cassa nazionale di previdenza ed assistenza a
 favore dei dottori commercialisti
+
+93
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 i)
 
@@ -5188,12 +5001,6 @@ attuari, dei chimici e dei geologi
 Istituto nazionale della previdenza sociale, sedi provinciali
 Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro, sedi provinciali,
 IPSEMA (Istituto di previdenza del settore marittimo)
-97
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 5. Disoccupazione (lavoratori subordinati)
 a)
 
@@ -5216,67 +5023,11 @@ Per i giornalisti: Istituto nazionale della previdenza per i giornalisti italian
 
 7. Pensioni per i dipendenti pubblici: INPDAP (Istituto nazionale di previdenza per i
 dipendenti delle amministrazioni pubbliche), Roma
-K. Cipro
-1. Prestazioni in natura: Υπουργείο Υγείας (Ministero della sanità), Λευκωσία.
-2. Prestazioni in denaro: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων (Dipartimento delle assicurazioni sociali, Ministero del
-lavoro e delle assicurazioni sociali), Λευκωσία.
-L. Lettonia
-La competenza delle istituzioni è regolata dalle disposizioni della legislazione lettone,
-a meno che non sia diversamente indicato in appresso.
-1. In tutti i casi, ad eccezione delle prestazioni di assistenza sanitaria in natura: Valsts
-sociālās apdrošinā- šanas aģentūra (Agenzia statale delle assicurazioni sociali), Rīga.
-2. Prestazioni di assistenza sanitaria in natura: Valsts obligātās veselības apdrošināšanas aģentūra (Agenzia statale per l’assicurazione obbligatoria contro le malattie),
-Rīga.
-M. Lituania
-1. Malattia e maternità:
-a)
-
-malattia:
-i) prestazioni in natura: Valstybinė ligoniu˛ kasa (Fondo statale per i
-pazienti), Vilnius,
-ii) prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali);
-
-b)
-
-maternità:
-i) prestazioni in natura: Valstybinė ligoniu˛ kasa (Fondo statale per i
-pazienti), Vilnius,
-ii) prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-
-2. Invalidità: Valstybinio socialinio draudimo fondo valdyba (Comitato del fondo
-statale per le assicurazioni sociali), Vilnius.
-
-98
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-3. Vecchiaia, morte (pensioni): Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-4. Infortuni sul lavoro, malattie professionali:
-a)
-
-prestazioni in natura: Valstybinė ligoniu˛ kasa (Fondo statale per i pazienti),
-Vilnius;
-
-b)
-
-prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-
-5. Assegni in caso di morte: Savivaldybių socialinės paramos skyriai (Dipartimenti
-municipali di assistenza sociale).
-6. Disoccupazione: Respublikinė darbo birža (Ufficio nazionale del lavoro), Vilnius.
-7. Prestazioni familiari: Savivaldybių socialinės paramos skyriai (Dipartimenti
-municipali di assistenza sociale).
-N. Lussemburgo
+I. Lussemburgo
 1. Malattia e maternità
+
+94
+
 a)
 
 Prestazioni in natura: Cassa malattia competente e/o Unione delle casse
@@ -5285,6 +5036,12 @@ malattia
 b)
 
 Prestazioni in denaro: Cassa malattia competente
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 2. Invalidità, vecchiaia e morte (pensioni)
 a)
@@ -5323,95 +5080,9 @@ Per altri casi di assicurazione obbligatoria o volontaria: Association d’assur
 
 4. Disoccupazione Administration de l’emploi, Luxembourg
 5. Prestazioni familiari: Caisse nationale des prestations familiales, Lussemburgo
-99
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 6. Assegni in caso di morte
 Ai fini dell’applicazione dell’articolo 66 del regolamento: Unione delle casse malattia, Lussemburgo
-O. Ungheria
-1. Malattia e maternità: prestazioni in natura e prestazioni in denaro: Országos
-Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest.
-2. Invalidità:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár (Fondo nazionale
-di assicurazione malattia), Budapest;
-
-b)
-
-prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale), Budapest.
-
-3. Vecchiaia, morte (pensioni):
-a)
-
-pensione di vecchiaia – pilastro dell’assicurazione sociale: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione
-pensionistica nazionale), Budapest;
-
-b)
-
-pensione di vecchiaia – pilastro privato: Pénzügyi Szervezetek Állami Felügyelete (Autorità statale di vigilanza finanziaria), Budapest;
-
-c)
-
-pensioni di reversibilità: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale),
-Budapest;
-
-d)
-
-indennità di vecchiaia a carattere non contributivo: Illetékes helyi önkormányzat (ente locale competente).
-
-4. Infortuni sul lavoro, malattie professionali:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár (Fondo nazionale
-di assicurazione malattia), Budapest;
-
-b)
-
-prestazioni in denaro – infortuni sul lavoro: Országos Egészségbiztosítási
-Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-c)
-
-altre prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale),
-Budapest.
-
-5. Disoccupazione: prestazioni in denaro: Foglalkoztatási Hivatal (Ufficio per
-l’impiego), Budapest.
-6. Prestazioni familiari:
-prestazioni in denaro:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(ufficio per il pagamento del sostegno alle famiglie, se esiste detto ufficio
-presso il datore di lavoro),
-
-–
-
-Államháztartási Hivatal (Ufficio delle finanze pubbliche),
-
-100
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-–
-
-0.831.109.268.11
-
-Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione
-malattia).
-
-P. Malta
-1. Prestazioni in denaro: Dipartiment tas-Sigurta’ Soċjali (Dipartimento della sicurezza sociale), Valletta.
-2. Prestazioni in natura: Diviżjoni tas-Saħħa (Divisione sanità), Valletta.
-Q. Paesi Bassi
+J. Paesi Bassi
 1. Malattia e maternità
 a)
 
@@ -5428,10 +5099,18 @@ a)
 Quando il diritto alle prestazioni esiste oltre il campo d’applicazione del regolamento, ai sensi della sola legislazione olandese:
 i) per i lavoratori dipendenti: Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per l’assicurazione
 dei lavoratori dipendenti, Amsterdam)
-ii) per i lavoratori autonomi: Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per l’assicurazione
-dei lavoratori dipendenti, Amsterdam)
+
+95
+
+0.831.109.268.11
+ii)
 
 b)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+per i lavoratori autonomi: Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per l’assicurazione
+dei lavoratori dipendenti, Amsterdam)
 
 altri casi:
 per i lavoratori dipendenti e autonomi: Uitvoeringsinstituut
@@ -5463,12 +5142,7 @@ b)
 Quando il beneficiario risiede fuori dei Paesi Bassi, ma il suo datore di lavoro
 risiede o è stabilito nei Paesi Bassi: Districtskantoor van de Sociale Verzekeringsbank nella cui circoscrizione il datore di lavoro risiede o è stabilito
 
-101
-
-0.831.109.268.11
 c)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Negli altri casi: Sociale Verzekeringsbank, Postbus 1100, 1180 BH Amstelveen
 
@@ -5486,23 +5160,36 @@ Se la prestazione è versata con effetto a decorrere dal 30 giugno 1967:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione
 dell’amministrazione per l’assicurazione dei lavoratori dipendenti, Amsterdam)
 
-R. Austria
+K. Austria
 La competenza delle istituzioni austriache è regolata dalle disposizioni della legislazione austriaca, a meno che non sia diversamente indicato in appresso.
 1. Assicurazione malattia
 a)
+
+96
 
 se l’interessato risiede nel territorio di un altro Stato membro ed una
 Gebietskrankenkasse è competente per un’assicurazione e se, in virtù della
 legislazione austriaca, non è possibile decidere la competenza locale, detta
 competenza è stabilita come segue:
-– la Gebietskrankenkasse competente per l’ultima attività lavorativa in
-Austria, ovvero
-– la Gebietskrankenkasse competente per l’ultima attività lavorativa in
-Austria, ovvero
-– se non vi è mai stata un’attività lavorativa per cui una Gebietskrankenkasse fosse competente o se non vi è mai stata una residenza in Austria,
-la Wiener Gebietskrankenkasse,Wien
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+–
+–
+–
 
 b)
+
+0.831.109.268.11
+
+la Gebietskrankenkasse competente per l’ultima attività lavorativa in
+Austria, ovvero
+la Gebietskrankenkasse competente per l’ultima attività lavorativa in
+Austria, ovvero
+se non vi è mai stata un’attività lavorativa per cui una Gebietskrankenkasse fosse competente o se non vi è mai stata una residenza in Austria,
+la Wiener Gebietskrankenkasse,Wien
 
 per l’applicazione della parte III, capitolo 1, sezione 5 del regolamento in
 connessione con l’articolo 95 del regolamento di applicazione, per quanto
@@ -5523,18 +5210,9 @@ b)
 per l’applicazione dell’articolo 45, paragrafo 6, del regolamento, se nessun
 periodo di contribuzione è stato compiuto sotto la legislazione austriaca, e per
 la presa in considerazione dei periodi di servizio militare e civile, nonché dei
-periodi di educazione dei figli, non preceduti o seguiti da un periodo di as-
-
-102
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-sicurazione in Austria: Pensionsversicherungsanstalt der Angestellten,
+periodi di educazione dei figli, non preceduti o seguiti da un periodo di assicurazione in Austria: Pensionsversicherungsanstalt der Angestellten,
 Vienna
+
 3. Assicurazione disoccupazione
 a)
 
@@ -5555,259 +5233,16 @@ b)
 Karenzgeld (assegno speciale di maternità): Gebietskrankenkasse competente
 per il luogo di residenza o il soggiorno dell’interessato
 
-S. Polonia
-1. Malattia e maternità:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è assicurata;
-
-b)
-
-prestazioni in denaro:
-i) datori di lavoro responsabili del pagamento delle prestazioni,
-ii) uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sulla sede ufficiale del datore di lavoro dell’assicurato o del lavoratore autonomo
-durante il periodo di assicurazione, e uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi
-competenza territoriale sul luogo di residenza dell’assicurato, dopo la
-scadenza dell’assicurazione,
-iii) uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) aventi competenza
-territoriale sul luogo di assicurazione dell’agricoltore.
-
-2. Invalidità, vecchiaia, morte (pensioni):
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni
-competenti di specifici Stati membri;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) preposti alla cooperazione con le istituzioni competenti di specifici
-Stati membri;
-
-c)
-
-per i militari di carriera, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999: enti specializzati del Ministero della difesa nazionale;
-
-103
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti, i funzionari dell’Ufficio per la sicurezza governativa,
-esclusi coloro che sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero degli affari interni e dell’amministrazione;
-
-e)
-
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati
-in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero della
-giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia.
-
-3. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è
-assicurata;
-
-b)
-
-prestazioni in denaro:
-i) in caso di malattia:
-– datori di lavoro responsabili del pagamento delle prestazioni,
-– uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle
-assicurazioni sociali – ZUS) aventi competenza territoriale sulla
-sede ufficiale del datore di lavoro dell’assicurato o del lavoratore
-autonomo durante il periodo di assicurazione, e uffici locali dello
-Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni
-sociali – ZUS) aventi competenza territoriale sul luogo di residenza
-o dimora dell’assicurato, dopo la scadenza dell’assicurazione,
-– sedi regionali del Kasa Rolniczego Ubezpieczenia Społecznego
-(Fondo delle assicurazioni sociali per gli agricoltori – KRUS)
-aventi competenza territoriale sul luogo di assicurazione dell’agricoltore;
-ii) invalidità o morte della persona il cui lavoro costituisce la principale
-fonte di reddito della famiglia:
-– per i lavoratori subordinati e autonomi (ad eccezione degli agricoltori autonomi) e per i laureati disoccupati che effettuano una
-formazione o un tirocinio: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS)
-preposte alla cooperazione con le istituzioni competenti di specifici
-Stati membri,
-– per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego
-Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per
-gli agricoltori – KRUS) preposti alla cooperazione con le istituzioni
-competenti di specifici Stati membri,
-– per i militari di carriera, esclusi coloro che sono entrati in servizio
-dopo il 1° gennaio 1999: enti specializzati del Ministero della difesa
-nazionale,
-– per gli operatori di polizia, gli appartenenti al corpo nazionale dei
-vigili del fuoco, le guardie di frontiera, i funzionari dell’Ufficio per
-la sicurezza interna e dei servizi segreti, i funzionari dell’Ufficio per
-
-104
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-–
-–
-
-0.831.109.268.11
-
-la sicurezza governativa, esclusi coloro che sono entrati in servizio
-dopo il 1° gennaio 1999: enti specializzati del Ministero degli affari
-interni e dell’amministrazione,
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che
-sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati
-del Ministero della giustizia,
-per i giudici e i pubblici ministeri: enti specializzati del Ministero
-della giustizia.
-
-4. Indennità per spese funebri:
-a)
-
-per i lavoratori subordinati e autonomi (ad eccezione degli agricoltori autonomi) e per i disoccupati aventi diritto alle prestazioni di disoccupazione:
-uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sul luogo di residenza;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo di assicurazione dell’agricoltore;
-
-c)
-
-per i militari di carriera, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti, i funzionari dell’Ufficio per la sicurezza governativa,
-esclusi coloro che sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero degli affari interni e dell’amministrazione;
-
-e)
-
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati
-in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero della
-giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia;
-
-g)
-
-per i pensionati:
-– unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) preposti alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– enti specializzati del Ministero della difesa nazionale (ex militari di carriera, esclusi coloro che sono entrati in servizio dopo il 1° gennaio 1999),
-– enti specializzati del Ministero degli affari interni e dell’amministrazione
-(ex operatori di polizia, ex appartenenti al corpo nazionale dei vigili del
-fuoco, ex guardie di frontiera, ex funzionari dell’Ufficio per la protezione dello Stato, del Servizio per la sicurezza interna e del Servizio
-105
-
-0.831.109.268.11
-
-–
-–
-h)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-d’informazione esterna ed ex funzionari dell’Ufficio per la sicurezza
-governativa, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-enti specializzati del Ministero della giustizia (ex appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-enti specializzati del Ministero della giustizia (ex giudici e pubblici
-ministeri);
-
-per persone che percepiscono prestazioni e indennità di pensionamento anticipato: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati) aventi
-competenza territoriale sul luogo di residenza o dimora.
-
-5. Disoccupazione:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è
-assicurata;
-
-b)
-
-prestazioni in denaro: wojewódzkie urzędy pracy (uffici del lavoro dei voivodati) aventi competenza territoriale sul luogo di residenza o dimora.
-
-6. Prestazioni familiari:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi:
-– datori di lavoro responsabili del pagamento delle prestazioni,
-– uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sulla sede ufficiale del datore di lavoro dell’assicurato o del lavoratore autonomo;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo di assicurazione dell’agricoltore;
-
-c)
-
-per i pensionati:
-– unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) preposti alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– enti specializzati del Ministero della difesa nazionale (ex militari di
-carriera, esclusi coloro che sono entrati in servizio dopo il 1° gennaio
-1999),
-– enti specializzati del Ministero degli affari interni e dell’amministrazione
-(ex operatori di polizia, ex appartenenti al corpo nazionale dei vigili del
-fuoco, ex guardie di frontiera, ex funzionari dell’Ufficio per la protezione sicurezza dello Stato, del Servizio per la sicurezza interna e del
-Servizio d’informazione esterna ed ex funzionari dell’Ufficio per la si-
-
-106
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-–
-–
-
-0.831.109.268.11
-
-curezza governativa, esclusi coloro che sono entrati in servizio dopo il 1°
-gennaio 1999),
-enti specializzati del Ministero della giustizia (ex appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-enti specializzati del Ministero della giustizia (ex giudici e pubblici
-ministeri);
-
-d)
-
-per i disoccupati: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati)
-aventi competenza territoriale sul luogo di residenza o dimora;
-
-e)
-
-per altre categorie di persone:
-– ośrodki pomocy społecznej (centri comunali di assistenza sociale) aventi
-competenza territoriale nel comune di residenza,
-– powiatowe centra pomocy rodzinie (centri distrettuali di assistenza
-familiare) aventi competenza territoriale nel comune di residenza.
-
-T. Portogallo
+L. Portogallo
 A. In generale:
 I. Continente
+
+97
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 1. Malattia, maternità e prestazioni familiari: Instituto de Solidariedade e Segurança
 Social: Centro Distrital de Solidariedade e Segurança Social cui l’interessato è
 affiliato
@@ -5831,13 +5266,6 @@ l’interessato è affiliato
 
 5. Prestazioni del regime di sicurezza sociale non contributivo: Instituto de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança Social del
 luogo di residenza dell’interessato
-
-107
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 II. Regione autonoma di Madera
 1. Malattia, maternità e prestazioni familiari: Centro de Segurança Social da Madeira,
 Funchal
@@ -5857,12 +5285,20 @@ os Riscos Profissionais
 4. Disoccupazione
 a)
 
+98
+
 Ricevimento della richiesta e verifica della situazione relativa all’occupazione
 (p. es. conferma dei periodi di occupazione, classificazione della
 disoccupazione, controllo della situazione): Instituto Regional de Emprego:
 Centro Regional de Emprego, Funchal
 
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
 b)
+
+0.831.109.268.11
 
 Concessione e pagamento delle indennità di disoccupazione (ad es. verifica
 delle condizioni di apertura del diritto alle indennità, determinazione
@@ -5901,17 +5337,9 @@ b)
 Concessione e pagamento delle indennità di disoccupazione (ad es. verifica
 delle condizioni di apertura del diritto alle indennità, determinazione
 dell’importo e della durata, controllo della situazione per il mantenimento, la
-
-108
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 sospensione o la cessazione del pagamento): Centro de Prestações Pecuniárias
 cui l’interessato è affiliato
+
 5. Prestazioni del regime di sicurezza sociale non contributivo: Instituto de Gestão
 dos Regimes de Segurança Social: Centro de Prestações Pecuniárias del luogo di
 residenza dell’interessato
@@ -5924,7 +5352,12 @@ em cada organismo, exerça as funções de gestão e administração dos recurso
 humanos (Segretariato generale o equivalente o dipartimento che in ciascun
 organo, si occupa della gestione e dell’amministrazione delle risorse umane)
 
+99
+
+0.831.109.268.11
 –
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 prestazioni in natura: Direcção-Geral de Protecção Social dos Funcionários e
 Agentes da Administração Pública (ADSE) (Direzione generale per la protezione sociale dei dipendenti pubblici e altri agenti della pubblica amministrazione), Lisboa
@@ -5958,289 +5391,7 @@ departamento que em cada organismo, exerça as funções de gestão e administra
 dos recursos humanos (Segretariato generale o equivalente o dipartimento che, in
 ciascun organo, si occupa della gestione e dell’amministrazione delle risorse umane)
 oppure Caixa Geral de Aposentações (Fondo generale pensioni), Lisboa
-
-109
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-U. Slovenia
-1. Prestazioni in denaro:
-a)
-
-Malattia e assegni in caso di morte: Zavod za zdravstveno zavarovanje Slovenije (Istituto di assicurazione malattia della Slovenia);
-
-b)
-
-Vecchiaia, invalidità e morte: Zavod za pokojninsko in invalidsko zavarovanje Slovenije (Istituto per l’assicurazione pensionistica e di invalidità della
-Slovenia);
-
-c)
-
-Disoccupazione: Zavod Republike Slovenije za zaposlovanje (Servizio per
-l’impiego della Slovenia);
-
-d)
-
-Prestazioni familiari e per maternità: Center za socialno delo – centralna enota
-Bežigrad (Centro per il lavoro sociale – Unità centrale di Bežigrad).
-
-2. Prestazioni in natura:
-Malattia e maternità: Zavod za zdravstveno zavarovanje Slovenije (Istituto di assicurazione malattia della Slovenia).
-V. Slovacchia
-1. Malattia e maternità:
-A. Prestazioni in denaro:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Forza di polizia: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky
-(Organizzazioni di bilancio e contributive della Forza di polizia nel quadro del
-Ministero dell’interno della Repubblica slovacca);
-
-e)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-f)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-g)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-110
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-h)
-
-0.831.109.268.11
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-B. Prestazioni in natura: imprese di assicurazione malattia.
-2. Invalidità:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno della Repubblica slovacca: Ministerstvo vnútra
-Slovenskej republiky (Ministero dell’interno della Repubblica slovacca),
-Bratislava;
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Ž elezničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-3. Prestazioni di vecchiaia:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno della Repubblica slovacca: Ministerstvo vnútra
-Slovenskej republiky (Ministero dell’interno della Repubblica slovacca),
-Bratislava;
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Ž elezničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-111
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-4. Prestazioni ai superstiti:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-5. Infortuni sul lavoro e malattie professionali:
-A. Prestazioni in denaro:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Forza di polizia: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky
-
-112
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-(Organizzazioni di bilancio e contributive della Forza di polizia nel quadro del
-Ministero dell’interno della Repubblica slovacca);
-e)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-f)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-g)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava.
-
-B. Prestazioni in natura: imprese di assicurazione malattia.
-6. Assegni in caso di morte:
-a)
-
-indennità per spese funebri in generale: Uffici distrettuali;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno della Repubblica slovacca: Rozpočtové a príspevkové organizácie v rámci Ministerstva vnútra Slovenskej republiky
-(Organizzazioni di bilancio e contributive nel quadro del Ministero dell’interno della Repubblica slovacca).
-
-7. Disoccupazione: Národný úrad práce (Ufficio nazionale del lavoro), Bratislava.
-8. Prestazioni familiari:
-a)
-
-per i lavoratori subordinati: datori di lavoro;
-
-b)
-
-per i lavoratori autonomi e i pensionati: Sociálna poist’ovňa (Agenzia delle
-assicurazioni sociali), Bratislava;
-
-c)
-
-per le altre categorie: Uffici distrettuali.
-
-W. Finlandia
+M. Finlandia
 1. Malattia e maternità
 a)
 
@@ -6256,11 +5407,13 @@ i) Rimborsi previsti dall’assicurazione malattia:
 – la cassa occupazione per la quale la persona interessata è assicurata
 ii) riadeguamento dell’istituto delle assicurazioni sociali: Kansaneläkelaitos/Folkpensionsanstalten, Helsinki
 
-113
+100
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 iii) sanità pubblica e servizi ospedalieri: le unità locali che erogano servizi
 nell’ambito del regime
@@ -6292,7 +5445,7 @@ regime complementare: la competente cassa disoccupazione
 
 6. Prestazioni familiari: Kansaneläkelaitos – Folkpensionsanstalten, Helsinki
 7. Prestazioni speciali a carattere non contributivo: Kansaneläkelaitos/Folkpensionsanstalten, Helsinki
-X. Svezia
+N. Svezia
 1. In tutti i casi, ad eccezione delle prestazioni di disoccupazione
 a)
 
@@ -6319,17 +5472,14 @@ naviganti:
 lavoro o si è manifestata la malattia professionale, ovvero
 – Stockholm läns allmänna försäkringskassa utlandsavdelningen
 
-2. Per le prestazioni di disoccupazione: Arbetsmarknadsstyrelsen
-
-114
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+101
 
 0.831.109.268.11
 
-Y. Regno Unito
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+2. Per le prestazioni di disoccupazione: Arbetsmarknadsstyrelsen
+O. Regno Unito
 1. Prestazioni in natura
 –
 
@@ -6377,7 +5527,7 @@ per le prestazioni familiari dell’Irlanda del Nord), Belfast.
 Gibilterra: Principal Secretary, Social Affairs (Primo Segretario agli Affari
 sociali), Gibilterra
 
-Svizzera
+P. Svizzera
 1. Malattia e maternità
 Assicuratore secondo la legge federale sull’assicurazione malattie, presso cui è
 assicurata la persona interessata.
@@ -6394,11 +5544,13 @@ b)
 Previdenza professionale: La cassa pensioni cui è affiliato l’ultimo datore di
 lavoro
 
-115
+102
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 3. Vecchiaia e morte
 a)
@@ -6452,15 +5604,13 @@ i) Lavoratori dipendenti: Cassa di compensazione familiare cui è affiliato il
 datore di lavoro, ovvero lo stesso datore di lavoro
 ii) Lavoratori indipendenti: L’istituzione designata dal Cantone.
 
-116
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+103
 
 0.831.109.268.11
 
-Allegato 316
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+Allegato 315
 
 Istituzioni del luogo di residenza ed istituzioni
 del luogo di dimora
@@ -6498,8 +5648,6 @@ ziekteen invaliditeitsverzekering, Bruxelles, unitamente agli organismi assicura
 per l’applicazione dell’articolo 105 del regolamento di applicazione: Institut
 national d’assurance maladie-invalidité – Rijksinstituut voor ziekteen invaliditeitsverzekering, Bruxelles
 
-16
-
 b)
 
 Invalidità speciale dei minatori: Fonds national de retraite des ouvriers
@@ -6510,21 +5658,23 @@ c)
 Invalidità dei marittimi: Caisse de secours et de prévoyance en faveur des
 marins – Hulp- en voorzorgskas voor zeevarenden, Antwerpen
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
-
-117
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 d)
 
 Invalidità delle persone soggette al regime di sicurezza sociale d’oltremare:
 Office de sécurité sociale d’outre-mer, Bruxelles
+
+15
+
+104
+
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 e)
 
@@ -6591,13 +5741,11 @@ b)
 
 Per i marittimi: Pool des marins de la marine marchande – Pool van de zeelieden ter koopvaardij, Antwerpen
 
-118
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+105
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 8. Prestazioni familiari
 a)
@@ -6623,35 +5771,7 @@ tramite gli organismi assicuratori
 Office de sécurité sociale d’outre-mer, Bruxelles
 3. Malattie professionali: Fonds des maladies professionelles, Bruxelles
 Office de sécurité sociale d’outre-mer, Bruxelles
-B. Repubblica Ceca
-1. Prestazioni in natura: l’impresa di assicurazione malattia (a scelta).
-2. Prestazioni in denaro:
-a)
-
-malattia e maternità: Česká správa sociálního zabezpečení (Amministrazione
-ceca della sicurezza sociale, sede principale e uffici regionali), Praha;
-
-b)
-
-invalidità, vecchiaia, morte (pensioni): Česká správa sociálního zabezpečení
-(Amministrazione ceca della sicurezza sociale), Praga e relativi uffici regionali;
-
-c)
-
-infortuni sul lavoro e malattie professionali: Česká správa sociálního zabezpečení (Amministrazione ceca della sicurezza sociale), Praga e relativi uffici
-regionali;
-
-d)
-
-disoccupazione: uffici per l’impiego secondo il luogo di residenza (dimora) di
-una persona;
-
-e)
-
-prestazioni familiari e altre prestazioni: autorità comunali secondo il luogo di
-residenza (dimora) di una persona.
-
-C. Danimarca
+B. Danimarca
 I. Istituzioni del luogo di residenza
 a)
 
@@ -6662,11 +5782,6 @@ d’attuazione: amministrazione del comune nel quale risiede il beneficiario.
 b)
 
 Invalidità (pensioni): Den Sociale Sikringsstyrelse, København
-119
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 c)
 
@@ -6690,6 +5805,14 @@ assegni in caso di decesso:
 ai fini dell’applicazione dell’articolo 78 del regolamento d’attuazione:
 Indenrigs- og Sundhedsministeriet (ministero degli Affari interni e della
 salute), Copenaghen
+
+106
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 II. Istituzioni del luogo di soggiorno
 a)
@@ -6718,20 +5841,12 @@ del regolamento di applicazione: La cassa di disoccupazione competente
 ii) per l’applicazione dell’articolo 83 del regolamento di applicazione:
 L’ufficio locale di collocamento
 
-D. Germania
+C. Germania
 1. Assicurazione malattie
 In tutti i casi: la cassa malattia scelta dalla persona interessata nel luogo di domicilio o
 di dimora
 2. Assicurazione contro gli infortuni
 In tutti i casi: Hauptverband der gewerblichen Berufsgenossenschaften, St. Augustin
-120
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 3. Assicurazione pensione
 a)
 
@@ -6743,6 +5858,13 @@ iii) rapporti con l’Italia: Landesversicherungsanstalt Schwaben, Augsburg
 iv) rapporti con il Lussemburgo: Landesversicherungsanstalt Rheinland-Pfalz, Speyer
 v) rapporti con i Paesi Bassi: Landesversicherungsanstalt Westfalen,
 Münster
+
+107
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 vi) rapporti con la Danimarca, la Finlandia e la Svezia: Landesversicherungsanstalt Schleswig-Holstein, Lübeck
 vii) rapporti con l’Irlanda e il Regno Unito: Landesversicherungsanstalt
 Freie und Hansestadt Hamburg, Hamburg
@@ -6752,7 +5874,6 @@ ix) rapporti con il Portogallo: Landesversicherungsanstalt Unterfranken,
 Würzburg
 x) rapporti con l’Austria: Landesversicherungsanstalt Oberbayen, München
 rapporti con la Svizzera: Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale del Baden-Württemberg), Karlsruhe
-
 b)
 
 Assicurazione pensione degli impiegati: Bundesversicherungsanstalt für
@@ -6765,22 +5886,7 @@ Bochum
 
 4. Assicurazione di vecchiaia per agricoltori: Gesamtverband der landwirtschaftlichen Alterskassen, Kassel
 5. Disoccupazione e prestazioni familiari: Arbeitsamt (Ufficio del lavoro) competente per il luogo di residenza o di dimora dell’interessato
-E. Estonia
-1. Malattia e maternità: Eesti Haigekassa (Fondo estone di assicurazione malattia);
-2. Pensioni di invalidità, vecchiaia e reversibilità, assegni in caso di morte e prestazioni familiari: Sotsiaalkindlustusamet (Comitato delle assicurazioni sociali);
-3. Disoccupazione: l’ufficio locale per l’impiego.
-
-121
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-F. Grecia
-1. Disoccupazione, assegni familiari: Ente per l’occupazione della manodopera,
-Atene
-2. Altre prestazioni: IKA (Istituto d’assicurazioni sociali), Atene
-G. Spagna
+D. Spagna
 1. Prestazioni in natura
 a)
 
@@ -6811,7 +5917,15 @@ c)
 Disoccupazione, salvo per i marittimi: Direcciones Provinciales del Instituto
 Nacional de Empleo (Direzioni provinciali dell’Istituto nazionale dell’impiego)
 
-H. Francia
+108
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+E. Francia
 I. Territorio metropolitano
 A. Regime dei lavoratori subordinati
 1. Rischi diversi dalla disoccupazione e dalle prestazioni familiari
@@ -6836,20 +5950,12 @@ aa) in generale, salvo Parigi e la regione parigina: Caisse primaire
 d’assurance maladie
 per Parigi e la regione parigina: Caisse régionale d’assurance
 maladie, Paris
-
-122
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 bb) regime particolare previsto dagli articoli da L 365 a L 382 del Code
 de la sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
 ii) regime agricolo: Caisse de mutualité sociale agricole
 iii) regime minerario: Caisse autonome nationale de sécurité sociale dans les
 mines, Paris
+
 d)
 
 Per l’applicazione dell’articolo 36 del regolamento di applicazione, per
@@ -6867,14 +5973,19 @@ quanto riguarda le pensioni di vecchiaia:
 i) regime generale:
 aa) in generale, salvo Parigi e la regione parigina: Caisse régionale
 d’assurance maladie (branche vieillesse)
-per Parigi e la regione parigina: Caisse nationale d’assurance
-vieillesse des travailleurs salariés, Paris
+per Parigi e la regione parigina: Caisse nationale d’assurance vieillesse des travailleurs salariés, Paris
+
+109
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 bb) regime speciale previsto agli articoli da L 365 a L 382 del Code de
 la sécurité sociale: Caisse régionale d’assurance vieillesse, Strasbourg
 ii) regime agricolo: Caisse centrale de secours mutuels agricoles, Paris
 iii) regime minerario: Caisse autonome nationale de sécurité sociale dans les
 mines, Paris
-
 f)
 
 Per l’applicazione dell’articolo 75 del regolamento di applicazione: Caisse
@@ -6899,16 +6010,10 @@ c)
 Per l’applicazione dell’articolo 84 del regolamento di applicazione:
 i) disoccupazione completa: Association pour l’emploi dans l’industrie et
 le commerce (Assédic) del luogo di residenza dell’interessato
-123
-
-0.831.109.268.11
-ii)
-d)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-disoccupazione parziale: Direction départementale du travail et de la
+ii) disoccupazione parziale: Direction départementale du travail et de la
 main-d’œuvre del luogo di occupazione dell’interessato
+
+d)
 
 Per l’applicazione dell’articolo 89 del regolamento di applicazione: Direction
 départementale du travail et de la main-d’œuvre
@@ -6931,6 +6036,14 @@ b)
 
 Regime degli industriali e dei commercianti: Caisse nationale de l’organisation autonome d’assurance vieillesse des travailleurs non salariés des professions industrielles et commerciales (Organic)
 Casse locali professionali o interprofessionali
+
+110
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 c)
 
@@ -6966,18 +6079,10 @@ in generale: Caisse générale de sécurité sociale
 B. Regime dei lavoratori autonomi
 a)
 
-124
-
 Malattia e maternità: Caisse générale de sécurité sociale du lieu de résidence
 ou de séjour
 
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
 b)
-
-0.831.109.268.11
 
 Pensioni di vecchiaia:
 – regime degli artigiani: Caisse nationale de l’organisation autonome
@@ -6999,9 +6104,19 @@ ii)
 pensioni di vecchiaia: Section de la Caisse de retraite des marins du quartier
 des affaires maritimes
 
+111
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 D. Prestazioni familiari: Caisse d’allocations familiales del luogo di residenza
 dell’interessato
-I. Irlanda
+F. Grecia
+1. Disoccupazione, assegni familiari: Ente per l’occupazione della manodopera,
+Atene
+2. Altre prestazioni: IKA (Istituto d’assicurazioni sociali), Atene
+G. Irlanda
 1. Prestazioni in natura
 Eastern Regional Health Authority, Dublin 20
 The Midland Health Board, Tullamore, Co. Offaly
@@ -7036,13 +6151,7 @@ e)
 Altre prestazioni in denaro: Ministero degli Affari sociali e delle questioni
 relative alla famiglia
 
-125
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-J. Italia
+H. Italia
 1. Malattia (inclusa la tubercolosi) e maternità
 A. Lavoratori subordinati
 a)
@@ -7056,7 +6165,18 @@ b)
 
 Prestazioni in denaro:
 i) in generale: Istituto nazionale della previdenza sociale, sedi provinciali
-ii) per il personale navigante marittimo e dell’aviazione civile: IPSEMA
+
+112
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+ii)
+
+0.831.109.268.11
+
+per il personale navigante marittimo e dell’aviazione civile: IPSEMA
 (Istituto di previdenza del settore marittimo)
 
 B. Lavoratori autonomi
@@ -7105,15 +6225,7 @@ c)
 
 Per il personale dirigente delle aziende industriali: Istituto nazionale di previdenza per i dirigenti di aziende industriali, Roma
 
-126
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
 d)
-
-0.831.109.268.11
 
 Per i giornalisti: Istituto nazionale di previdenza per i giornalisti italiani «G.
 Amendola», Roma
@@ -7130,6 +6242,12 @@ Per i farmacisti: Ente nazionale di previdenza ed assistenza farmacisti
 c)
 
 Per i veterinari: Ente nazionale di previdenza ed assistenza veterinari
+
+113
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 d)
 
@@ -7196,70 +6314,7 @@ b)
 Per i giornalisti: Istituto nazionale di previdenza per i giornalisti italiani «G.
 Amendola», Roma
 
-127
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-K. Cipro
-1. Prestazioni in natura: Υπουργείο Υγείας (Ministero della sanità), Λευκωσία.
-2. Prestazioni in denaro: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων (Dipartimento delle assicurazioni sociali, Ministero del
-lavoro e delle assicurazioni sociali), Λευκωσία.
-L. Lettonia
-1. In tutti i casi, ad eccezione delle prestazioni di assistenza sanitaria in natura: Valsts
-sociālās apdrošinā-šanas aģentūra (Agenzia statale delle assicurazioni sociali), Rīga.
-2. Prestazioni di assistenza sanitaria in natura: Valsts obligātās veselības apdrošināšanas aģentūra (Agenzia statale per l’assicurazione obbligatoria contro le malattie),
-Rīga.
-M. Lituania
-1. Malattia e maternità:
-a)
-
-malattia:
-i) prestazioni in natura: Teritorinės ligoniu˛ kasos (Fondi territoriali per i
-pazienti),
-ii) prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali);
-
-b)
-
-maternità:
-i) prestazioni in natura: Teritorinės ligoniu˛ kasos (Fondi territoriali per i
-pazienti),
-ii) prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-
-2. Invalidità: Valstybinio socialinio draudimo fondo valdyba (Comitato del fondo
-statale per le assicurazioni sociali), Vilnius.
-3. Vecchiaia, morte (pensioni): Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-4. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: Teritorinės ligoniu˛ kasos (Fondi territoriali per i
-pazienti);
-
-b)
-
-prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-
-5. Assegni in caso di morte: Savivaldybių socialinės paramos skyriai (Dipartimenti
-municipali di assistenza sociale).
-6. Disoccupazione: Respublikinė darbo birža (Ufficio nazionale del lavoro), Vilnius.
-7. Prestazioni familiari: Savivaldybių socialinės paramos skyriai (Dipartimenti
-municipali di assistenza sociale).
-
-128
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-N. Lussemburgo
+I. Lussemburgo
 1. Malattia e maternità
 a)
 
@@ -7272,6 +6327,14 @@ b)
 
 Per l’applicazione dell’articolo 27 del regolamento: Cassa di malattia competente, secondo la legislazione lussemburghese, per la pensione parziale
 lussemburghese e/o Unione delle casse malattia
+
+114
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 2. Invalidità, vecchiaia e morte (pensioni)
 a)
@@ -7312,168 +6375,7 @@ d’assurance contre les accidents, section industrielle, Luxembourg
 
 4. Disoccupazione: Administration de l’emploi, Luxembourg
 5. Prestazioni familiari: Caisse nationale des prestations familiales, Luxembourg
-O. Ungheria
-I. Istituzioni del luogo di residenza
-1. Malattia e maternità:
-Prestazioni in natura e prestazioni in denaro: Országos Egészségbiztosítási Pénztár
-megyei pénztára (Ufficio regionale del Fondo nazionale di assicurazione malattia).
-2. Invalidità:
-a)
-
-Prestazioni in natura: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Ufficio regionale del Fondo nazionale di assicurazione malattia);
-129
-
-0.831.109.268.11
-b)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale).
-
-3. Vecchiaia, morte (pensioni):
-a)
-
-pensione di vecchiaia – pilastro dell’assicurazione sociale: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione
-pensionistica nazionale);
-
-b)
-
-pensione di vecchiaia – pilastro privato: Pénzügyi Szervezetek Állami Felügyelete (Autorità statale di vigilanza finanziaria), Budapest;
-
-c)
-
-pensioni di reversibilità: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale);
-
-d)
-
-indennità di vecchiaia a carattere non contributivo: Illetékes helyi önkormányzat (ente locale competente).
-
-4. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Ufficio distrettuale del Fondo nazionale di assicurazione malattia);
-
-b)
-
-prestazioni in denaro – infortuni sul lavoro: Országos Egészségbiztosítási
-Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-c)
-
-altre prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale).
-
-5. Disoccupazione:
-prestazioni in denaro: Foglalkoztatási Hivatal megyei munkaügyi központja (Ufficio
-distrettuale dell’Ufficio per l’impiego).
-6. Prestazioni familiari:
-prestazioni in denaro:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(Ufficio per il pagamento del sostegno alle famiglie, se esiste detto ufficio
-presso il datore di lavoro),
-
-–
-
-Területi Államháztartás – i Hivatal (Ufficio regionale delle finanze pubbliche),
-
-–
-
-Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione
-malattia), Budapest.
-
-II. Istituzioni del luogo di dimora
-1. Malattia e maternità:
-prestazioni in natura e prestazioni in denaro: Országos Egészségbiztosítási Pénztár
-megyei pénztára (Ufficio distrettuale del Fondo nazionale di assicurazione malattia).
-2. Invalidità:
-a)
-
-130
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Ufficio distrettuale del Fondo nazionale di assicurazione malattia);
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-b)
-
-0.831.109.268.11
-
-prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale).
-
-3. Vecchiaia, morte (pensioni):
-a)
-
-pensione di vecchiaia – pilastro dell’assicurazione sociale: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione
-pensionistica nazionale);
-
-b)
-
-pensione di vecchiaia – pilastro privato: Pénzügyi Szervezetek Állami Felügyelete (Autorità statale di vigilanza finanziaria), Budapest;
-
-c)
-
-pensioni di reversibilità: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale);
-
-d)
-
-indennità di vecchiaia a carattere non contributivo: Illetékes helyi önkormányzat (ente locale competente).
-
-4. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár megyei pénztára
-(Ufficio distrettuale del Fondo nazionale di assicurazione malattia);
-
-b)
-
-prestazioni in denaro – indennità di infortunio: Országos Egészségbiztosítási
-Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-c)
-
-altre prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale).
-
-5. Disoccupazione:
-prestazioni in denaro: Foglalkoztatási Hivatal megyei munkaügyi központja (Ufficio
-distrettuale dell’Ufficio per l’impiego).
-6. Prestazioni familiari:
-prestazioni in denaro:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(Ufficio per il pagamento del sostegno alle famiglie, se esiste detto ufficio
-presso il datore di lavoro),
-
-–
-
-Területi Államháztartási Hivatal (Ufficio regionale delle finanze pubbliche),
-
-–
-
-Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione
-malattia), Budapest.
-
-P. Malta
-1. Prestazioni in denaro: Dipartiment tas-Sigurta’ Soċjali (Dipartimento della sicurezza sociale), Valletta.
-2. Prestazioni in natura: Diviżjoni tas-Saħħa (Divisione sanità), Valletta.
-
-131
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Q. Paesi Bassi
+J. Paesi Bassi
 1. Malattia, maternità, infortuni sul lavoro e malattie professionali
 a)
 
@@ -7495,8 +6397,12 @@ quando l’interessato è anche titolare di un diritto a prestazioni in virtù d
 sola legislazione olandese, al di fuori dell’applicazione del regolamento:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione
 dell’amministrazione per l’assicurazione dei lavoratori dipendenti, Amsterdam)
+115
 
+0.831.109.268.11
 b)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 in tutti gli altri casi: Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per l’assicurazione dei lavoratori
 dipendenti, Amsterdam)
@@ -7521,26 +6427,18 @@ Nijmegen
 Amsterdam)
 5. Assegni familiari: per l’applicazione dell’articolo 73, e dell’articolo 74, del
 regolamento: Districtskantoor van de Sociale Verzekeringsbank
-R. Austria
+K. Austria
 1. Assicurazione malattia
 a)
-
-132
 
 Per l’applicazione degli articoli:
 i) articolo 27 del regolamento: l’istituzione competente
 ii) articolo 31 del regolamento e articolo 31, paragrafo 1 del regolamento di
 applicazione in relazione all’istituzione del luogo di residenza di un titolare di pensioni di cui all’articolo 27 del regolamento: l’istituzione
 competente
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 iii) articolo 31 del regolamento e articolo 31, paragrafo 1 del regolamento di
 applicazione in relazione all’istituzione del luogo di residenza di un familiare che risieda nello Stato competente: l’istituzione competente
+
 b)
 
 In tutti gli altri casi
@@ -7552,6 +6450,14 @@ residenza o di soggiorno dell’interessato
 iii) in caso di trattamento in un altro ospedale coperto dall’accordo entrato in
 vigore il 31 dicembre 2000, e concluso tra la Hauptverband der österreichischen Sozialversicherungsträger e la Wirtschaftskammer Österreich , fondo istituito per questi ospedali
 iv) in caso di domanda di una fecondazione in vitro, Fonds zur Mitfinanzierung der In-vitro-Fertilisation, Wien
+
+116
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 2. Assicurazione pensioni
 a)
@@ -7586,14 +6492,7 @@ b)
 Prestazioni in denaro:
 i) in tutti i casi, ad eccezione dell’applicazione dell’articolo 53 in connessione con l’articolo 77 del regolamento di applicazione: Allgemeine
 Unfallversicherungsanstalt, Wien
-133
-
-0.831.109.268.11
-ii)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-per l’applicazione dell’articolo 53 in connessione con l’articolo 77 del
+ii) per l’applicazione dell’articolo 53 in connessione con l’articolo 77 del
 regolamento di applicazione: Hauptverband der österreichischen Sozialversicherungsträger, Wien
 
 4. Assicurazione disoccupazione: Regionale Geschäftsstelle des Arbeitsmarktservice
@@ -7610,236 +6509,13 @@ b)
 Karenzgeld (assegno speciale di maternità): Gebietskrankenkasse competente
 per il luogo di residenza o di dimora dell’interessato
 
-S. Polonia
-1. Malattia e maternità:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è
-assicurata o iscritta;
-
-b)
-
-prestazioni in denaro:
-i) per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori
-autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) aventi competenza territoriale sul
-luogo di residenza o dimora,
-ii) per gli agricoltori autonomi: dipendenze regionali del Kasa Rolniczego
-Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli
-agricoltori – KRUS) aventi competenza territoriale sul luogo di residenza o dimora.
-
-2. Invalidità, vecchiaia, morte (pensioni):
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni
-competenti di specifici Stati membri;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) preposti alla cooperazione con le istituzioni competenti di specifici
-Stati membri;
-
-c)
-
-per i militari di carriera, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti e dell’Ufficio per la sicurezza governativa, esclusi coloro
-che sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati del
-Ministero degli affari interni e dell’amministrazione;
-
-134
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-e)
-
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati
-in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero della
-giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia.
-
-3. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è
-assicurata o iscritta;
-
-b)
-
-prestazioni in denaro:
-i) in caso di malattia:
-– uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle
-assicurazioni sociali – ZUS) aventi competenza territoriale sul
-luogo di residenza o dimora,
-– dipendenze regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori – KRUS)
-aventi competenza territoriale sul luogo di residenza o dimora;
-ii) invalidità o morte della persona il cui lavoro costituisce la principale
-fonte di reddito della famiglia:
-– per i lavoratori subordinati e autonomi (ad eccezione degli agricoltori autonomi) e per i laureati disoccupati che effettuano una
-formazione o un tirocinio: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS)
-preposte alla cooperazione con le istituzioni competenti di specifici
-Stati membri,
-– per gli agricoltori autonomi: dipendenze regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni
-sociali per gli agricoltori – KRUS) preposti alla cooperazione con le
-istituzioni competenti di specifici Stati membri,
-– per i militari di carriera, esclusi coloro che sono entrati in servizio
-dopo il 1° gennaio 1999: enti specializzati del Ministero della difesa
-nazionale,
-– per gli operatori di polizia, gli appartenenti al corpo nazionale dei
-vigili del fuoco, le guardie di frontiera, i funzionari dell’Ufficio per
-la sicurezza interna e dei servizi segreti e dell’Ufficio per la
-sicurezza governativa, esclusi coloro che sono entrati in servizio
-dopo il 1° gennaio 1999: enti specializzati del Ministero degli affari
-interni e dell’amministrazione,
-– per gli appartenenti alla polizia penitenziaria, esclusi coloro che
-sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati
-del Ministero della giustizia,
-– per i giudici e i pubblici ministeri: enti specializzati del Ministero
-della giustizia.
-
-135
+117
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-4. Indennità per spese funebri:
-a)
-
-per i lavoratori subordinati e autonomi (ad eccezione degli agricoltori autonomi) e per i disoccupati aventi diritto alle prestazioni di disoccupazione:
-uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sul luogo di residenza;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo di assicurazione dell’agricoltore;
-
-c)
-
-per i militari di carriera, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti e dell’Ufficio per la sicurezza governativa, esclusi coloro
-che sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati del
-Ministero degli affari interni e dell’amministrazione;
-
-e)
-
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati
-in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero della
-giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia;
-
-g)
-
-per i pensionati:
-– unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) preposti alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– enti specializzati del Ministero della difesa nazionale (ex militari di carriera, esclusi coloro che sono entrati in servizio dopo il 1° gennaio 1999),
-– enti specializzati del Ministero degli affari interni e dell’ amministrazione (ex operatori di polizia, ex appartenenti al corpo nazionale dei
-vigili del fuoco, ex guardie di frontiera, ex funzionari dell’Ufficio per la
-protezione sicurezza dello Stato, del Servizio per la sicurezza interna e
-del Servizio d’informazione esterna ed ex funzionari dell’Ufficio per la
-sicurezza governativa, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-– enti specializzati del Ministero della giustizia (ex appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-– enti specializzati del Ministero della giustizia (giudici e pubblici ministeri in pensione);
-
-136
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-h)
-
-0.831.109.268.11
-
-per persone che percepiscono prestazioni e indennità di pensionamento anticipato: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati) aventi
-competenza territoriale sul luogo di residenza o dimora.
-
-5. Disoccupazione:
-a)
-
-prestazioni in natura: kasa chorych (fondo malattia) al quale la persona è
-assicurata o iscritta;
-
-b)
-
-prestazioni in denaro: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati) aventi competenza territoriale sul luogo di residenza o dimora.
-
-6. Prestazioni familiari:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle
-assicurazioni sociali – ZUS) aventi competenza territoriale sul luogo di residenza o dimora;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo di residenza o dimora;
-
-c)
-
-per i pensionati:
-– unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) preposti alla cooperazione con le istituzioni competenti di specifici Stati membri,
-– enti specializzati del Ministero della difesa nazionale (ex militari di carriera, esclusi coloro che sono entrati in servizio dopo il 1° gennaio 1999),
-– enti specializzati del Ministero degli affari interni e dell’amministrazione
-(ex operatori di polizia, ex appartenenti al corpo nazionale dei vigili del
-fuoco, ex guardie di frontiera, ex funzionari dell’Ufficio per la protezione sicurezza dello Stato, del Servizio per la sicurezza interna e del
-Servizio d’informazione esterna ed ex funzionari dell’Ufficio per la sicurezza governativa, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-– enti specializzati del Ministero della giustizia (ex appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999),
-– enti specializzati del Ministero della giustizia (ex giudici e pubblici
-ministeri);
-
-d)
-
-per i disoccupati: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati)
-aventi competenza territoriale sul luogo di residenza o dimora;
-
-137
-
-0.831.109.268.11
-e)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-per altre categorie di persone:
-– ośrodki pomocy społecznej (centri comunali di assistenza sociale) aventi
-competenza territoriale nel comune di residenza,
-– powiatowe centra pomocy rodzinie (centri distrettuali di assistenza
-familiare) aventi competenza territoriale nel comune di residenza;
-
-T. Portogallo
+L. Portogallo
 I. Continente
 1. Malattia, maternità e prestazioni familiari (per quanto riguarda le prestazioni in
 natura di malattia e maternità cfr. anche l’allegato 10): Instituto de Solidariedade e
@@ -7882,7 +6558,8 @@ sociale dei lavoratori agricoli: Centro de Segurança Social da Madeira, Funchal
 
 3. Infortuni sul lavoro e malattie professionali: Centro Nacional de Protecção contra
 os Riscos Profissionais
-138
+
+118
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -7943,292 +6620,13 @@ del luogo di residenza dell’interessato
 dos Regimes de Segurança Social: Centro de Prestações Pecuniárias del luogo di
 residenza dell’interessato
 
-139
+119
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-U. Slovenia
-1. Prestazioni in denaro:
-a)
-
-malattia e assegni in caso di morte: Območna enota Zavoda za zdravsteno
-zavarovanje Slovenije (Ufficio regionale dell’Istituto di assicurazione malattia della Slovenia);
-
-b)
-
-vecchiaia, invalidità e morte: Zavod za pokojninsko in invalidsko zavarovanje
-Slovenije (Istituto per l’assicurazione pensionistica e di invalidità della Slovenia), Ljubljana;
-
-c)
-
-disoccupazione: Območna enota Zavoda Republike Slovenije za zaposlovanje (Ufficio regionale del Servizio per l’impiego della Slovenia);
-
-d)
-
-prestazioni familiari e per maternità: Center za socialno delo – centralna enota
-Bežigrad (Centro per il lavoro sociale – Unità centrale di Bežigrad).
-
-2. Prestazioni in natura:
-malattia e maternità: Območna enota Zavoda za zdravsteno zavarovanje Slovenije
-(Ufficio regionale dell’Istituto di assicurazione malattia della Slovenia).
-V. Slovacchia
-1. Malattia e maternità:
-A. Prestazioni in denaro:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Forza di polizia: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky
-(Organizzazioni di bilancio e contributive della Forza di polizia nel quadro del
-Ministero dell’interno della Repubblica slovacca);
-
-e)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-f)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-g)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-140
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-h)
-
-0.831.109.268.11
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-B. Prestazioni in natura: imprese di assicurazione malattia.
-2. Invalidità:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno: Ministerstvo vnútra Slovenskej republiky
-(Ministero dell’interno della Repubblica slovacca), Bratislava;
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-3. Prestazioni di vecchiaia:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno della Repubblica slovacca: Ministerstvo vnútra
-Slovenskej republiky (Ministero dell’interno della Repubblica slovacca),
-Bratislava;
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-141
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-4. Prestazioni ai superstiti:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-e)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-f)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-g)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-5. Infortuni sul lavoro e malattie professionali:
-A. Prestazioni in denaro:
-a)
-
-in generale: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per i militari di carriera delle truppe del Ministero dell’interno della Repubblica slovacca: Rozpočtové organizácie vojsk ministerstva vnútra v rámci
-Ministerstva vnútra Slovenskej republiky (Organizzazioni di bilancio delle
-truppe del Ministero dell’interno nel quadro del Ministero dell’interno della
-Repubblica slovacca);
-
-d)
-
-per gli appartenenti alla Forza di polizia: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky
-
-142
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-(Organizzazioni di bilancio e contributive della Forza di polizia nel quadro del
-Ministero dell’interno della Repubblica slovacca);
-e)
-
-per gli appartenenti alla Polizia ferroviaria: Generálne riaditel’stvo Železničnej polície (Direzione generale della Polizia ferroviaria), Bratislava;
-
-f)
-
-per gli appartenenti al Servizio informazioni slovacco: Slovenská informačná
-služba (Servizio informazioni slovacco), Bratislava;
-
-g)
-
-per gli appartenenti ai Corpi di polizia giudiziaria e di polizia penitenziaria:
-Generálne riaditel’stvo Zboru väzenskej a justičnej stráže (Direzione generale
-dei Corpi di polizia giudiziaria e di polizia penitenziaria), Bratislava;
-
-h)
-
-per gli appartenenti all’amministrazione doganale: Colné riaditel’stvo Slovenskej republiky (Direzione delle dogane della Repubblica slovacca), Bratislava.
-
-6. Assegni in caso di morte:
-a)
-
-indennità per spese funebri in generale: Uffici distrettuali;
-
-b)
-
-per i militari di carriera dell’Esercito della Repubblica slovacca e della polizia
-ferroviaria: Vojenský úrad sociálneho zabezpečenia (Ufficio della sicurezza
-sociale delle forze armate), Bratislava;
-
-c)
-
-per gli appartenenti alla Forza di polizia e per i militari di carriera delle truppe
-del Ministero dell’interno della Repubblica slovacca: Rozpočtové a príspevkové organizácie v rámci Ministerstva vnútra Slovenskej republiky
-(Organizzazioni di bilancio e contributive nel quadro del Ministero dell’interno della Repubblica slovacca).
-
-7. Disoccupazione: Národný úrad práce – okresné úrady práce (Ufficio nazionale del
-lavoro – Uffici distrettuali del lavoro).
-8. Prestazioni familiari:
-a)
-
-per i lavoratori subordinati: datori di lavoro;
-
-b)
-
-per i lavoratori autonomi e i pensionati: Sociálna poist’ovňa (Agenzia delle
-assicurazioni sociali), Bratislava;
-
-c)
-
-per le altre categorie: Uffici distrettuali.
-
-W. Finlandia
+M. Finlandia
 1. Malattia e maternità
 a)
 
@@ -8241,12 +6639,6 @@ i) rimborsi dell’assicurazione malattia e riadeguamento dell’istituto delle
 assicurazioni sociali: Kansaneläkelaitos – Folkpensionsanstalten
 ii) sanità pubblica e servizi ospedalieri: le unità locali che erogano servizi
 nell’ambito del regime
-
-143
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 2. Vecchiaia, invalidità, morte (pensioni)
 a)
@@ -8272,11 +6664,11 @@ ii) negli altri casi: la competente cassa di occupazione presso la quale la
 persona interessata è assicurata
 
 5. Prestazioni familiari: Kansaneläkelaitos – Folkpensionsanstalten
-X. Svezia
+N. Svezia
 1. In tutti i casi, ad eccezione delle prestazioni di disoccupazione: l’ufficio di previdenza sociale del luogo di residenza o di dimora
 2. Per le prestazioni di disoccupazione: l’ufficio di collocamento locale del luogo di
 residenza o di dimora
-Y. Regno Unito
+O. Regno Unito
 1. Prestazioni in natura
 –
 
@@ -8290,17 +6682,24 @@ Gibilterra: Gibraltar Health Authority, 17 Johnstone’s Passage, Gibilterra
 2. Prestazioni in denaro (eccettuate le prestazioni familiari)
 –
 
+120
+
 Gran Bretagna:
 Department for Work and Pensions, The Pension Service (ministero del
 Lavoro e delle pensioni, Servizio delle pensioni), International Pension
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
 Centre (Centro pensioni internazionali), Tyneview Park, Newcastle upon
 Tyne NE98 1 BA
-
 –
 
 Irlanda del Nord:
-Department for Social Development (ministero dello Sviluppo sociale),
-Northern Ireland Social Security Agency (Agenzia della sicurezza sociale
+Department for Social Development (ministero dello Sviluppo sociale), Northern Ireland Social Security Agency (Agenzia della sicurezza sociale
 dell’Irlanda del Nord), Network Support Branch (Servizio di sostegno alla
 rete), Overseas Benefits Unit (Unità delle prestazioni all’estero), Block 2,
 Stormont Estate, Belfast BT4 3SJ
@@ -8309,14 +6708,6 @@ Stormont Estate, Belfast BT4 3SJ
 
 Gibilterra: Department of Social Services (ministero dei Servizi sociali),
 23 Mackintosh Square, Gibraltar
-
-144
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
 
 3. Prestazioni familiari
 per l’applicazione degli articoli 73 e 74 del regolamento:
@@ -8363,6 +6754,13 @@ b)
 Previdenza professionale:Fondo di garanzia LPP.
 
 4. Infortuni sul lavoro e malattie professionali: Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
+
+121
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 5. Disoccupazione
 a)
 
@@ -8377,13 +6775,15 @@ disoccupazione scelta dal datore di lavoro.
 6. Prestazioni familiari
 L’istituzione designata dal cantone di residenza o di soggiorno.
 
-145
+122
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Allegato 417
+Allegato 416
 
 Organismi di collegamento
 (Art. 3 par. 1, art. 4 par. 4 e art. 122 del regolamento di applicazione)
@@ -8437,9 +6837,7 @@ sécurité sociale d’outre-mer, Bruxelles
 3. Vecchiaia e morte (pensioni)
 a)
 
-17
-
-146
+16
 
 per l’applicazione degli articoli 41, 42 e 43 e da 45 a 50 del regolamento
 d’applicazione:
@@ -8450,16 +6848,14 @@ travailleurs indépendants, Bruxelles
 iii) per le persone soggette al regime di sicurezza sociale d’oltremare: Office
 de sécurité sociale d’outre-mer, Bruxelles
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+123
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 iv) per gli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de
 sécurité sociale d’outre-mer, Bruxelles
@@ -8531,41 +6927,15 @@ c)
 Per gli ex impiegati del Congo Belga e del Ruanda-Urundi: Office de sécurité
 sociale d’outre-mer, Bruxelles
 
-147
+124
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-B. Repubblica Ceca
-1. Prestazioni in natura: Centrum mezistátních úhrad (Centro dei rimborsi internazionali), Praha.
-2. Prestazioni in denaro:
-a)
-
-malattia e maternità: Česká správa sociálního zabezpečení (Amministrazione
-ceca della sicurezza sociale), Praha;
-
-b)
-
-invalidità, vecchiaia, morte (pensioni): Česká správa sociálního zabezpečení
-(Amministrazione ceca della sicurezza sociale), Praha;
-
-c)
-
-indennità per infortuni sul lavoro e malattie professionali pagate dal datore di
-lavoro: Ministerstvo práce a sociálních vĕcí (Ministero del lavoro e degli affari sociali), Praha;
-
-d)
-
-disoccupazione: Ministerstvo práce a sociálních vĕcí- Správa služeb zamĕstnanosti (Ministero del lavoro e degli affari sociali – Amministrazione dei
-servizi per l’impiego), Praha;
-
-e)
-
-prestazioni familiari e altre prestazioni: Ministerstvo práce a sociálních vĕcí
-(Ministero del lavoro e degli affari sociali), Praha.
-
-C. Danimarca
+B. Danimarca
 1. a)
 
 b)
@@ -8589,16 +6959,7 @@ Affari interni e della salute), Copenaghen.
 Sikringsstyrelse (Istituzione di sicurezza sociale), Copenaghen.
 8. Prestazioni di disoccupazione: Arbejdsdirektoratet (Direzione del Lavoro),
 Copenaghen.»
-
-148
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-D. Germania
+C. Germania
 1. Assicurazione malattia: Deutsche Verbindungstelle Krankenversicherung – Ausland, Bonn
 2. Assicurazione infortuni: Hauptverband der gewerblichen Berufsgenossenschaften,
 St. Augustin
@@ -8612,7 +6973,15 @@ b)
 Per l’applicazione dell’articolo 51 e dell’articolo 53, paragrafo 1 del regolamento di applicazione a titolo dell’organismo pagatore di cui all’articolo 55
 del regolamento di applicazione:
 i) rapporti con il Belgio e la Spagna: Landesversicherungsanstalt Rheinprovinz, Düsseldorf
-ii) rapporti con la Danimarca, la Finlandia e la Svezia: Landesversicherungsanstalt Schleswig-Holstein, Lübeck
+125
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+ii)
+
+rapporti con la Danimarca, la Finlandia e la Svezia: Landesversicherungsanstalt Schleswig-Holstein, Lübeck
 iii) rapporti con la Francia: Landesversicherungsanstalt Rheinland-Pfalz,
 Speyer, o, nel quadro della competenza di cui all’allegato 2, Landesverischerungsanstalt Saarland, Saarbrücken
 iv) rapporti con la Grecia: Landesversicherungsanstalt Baden-Württemberg
@@ -8627,36 +6996,27 @@ ix) rapporti con il Portogallo: Landesversicherungsanstalt Unterfranken,
 Würzburg
 x) rapporti con l’Austria: Landesversicherungsanstalt Oberbayen, München
 rapporti con la Svizzera: Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale del Baden-Württemberg), Karlsruhe
-
 4. Assicurazione pensione degli impiegati: Bundesversicherungsanstalt für Angestellte, Berlin
 5. Assicurazione pensioni dei lavoratori delle miniere: Bundesknappschaft, Bochum
 5bis. Pensioni per impiegati statali: Bundesversicherungsanstalt für Angestellte,
 Berlin
-
-149
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 6. Assicurazione di vecchiaia per agricoltori: Gesamtverband der landwirtschaftlichen Alterskassen, Kassel
 7. Assicurazione complementare dei lavoratori dell’industria siderurgica: Landesversicherungsanstalt Saarland, Abteilung Hüttenknappschaftliche Pensionsversicherung, Saarbrücken
 8. Prestazioni di disoccupazione e assegni familiari: Hauptstelle der Bundesanstalt
 für Arbeit, Nürnberg
-E. Estonia
-1. Malattia e maternità: Eesti Haigekassa (Fondo estone di assicurazione malattia).
-2. Pensioni di invalidità, vecchiaia e reversibilità, assegni in caso di morte e prestazioni familiari: Sotsiaalkindlustusamet (Comitato delle assicurazioni sociali).
-3. Disoccupazione: Tööturuamet (Consiglio del mercato del lavoro).
-F. Grecia
-1. In generale: IKA (Istituto delle assicurazioni sociali), Atene
-2. Disoccupazione, assegni familiari: Ente per l’occupazione della manodopera,
-Atene
-3. Per i marittimi: NAT (Cassa pensioni dei marittimi), Il Pireo
-4. Per i pensionati statali: Contabilità generale dello Stato, Atene
-G. Spagna
+D. Spagna
 1. Per tutti i regimi che fanno parte del sistema di sicurezza sociale, eccettuati i regimi
 dei marittimi, dei dipendenti pubblici, del personale militare e dell’amministrazione
 giudiziaria e tutti i rischi, esclusa la disoccupazione: Instituto Nacional de la Seguridad Social, Madrid
+
+126
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
 2. Per il regime speciale dei lavoratori del mare, e per ogni eventualità: Instituto
 Social de la Marina, Madrid
 3. Per le indennità di disoccupazione, salvo nel caso dei lavoratori del mare Instituto:
@@ -8675,14 +7035,6 @@ b)
 Per il riconoscimento degli assegni integrativi per invalidità grave e per figli
 disabili a carico: Mutualidad General de Funcionarios Civiles del Estado,
 Madrid
-
-150
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
 
 6. Regime speciale per il personale militare
 a)
@@ -8712,11 +7064,24 @@ b)
 per il riconoscimento di sussidi di invalidità considerevoli e di sussidi per un
 figlio a carico disabile: La Mutualidad General Judicial, Madrid
 
-H. Francia
+E. Francia
 1. In generale: Centre de sécurité sociale des travailleurs migrants, Paris
 2. Per i lavoratori delle miniere [invalidità, vecchiaia e morte (pensioni)]: Caisse
 autonome nationale de sécurité sociale dans les mines, Paris
-I. Irlanda
+F. Grecia
+1. In generale: IKA (Istituto delle assicurazioni sociali), Atene
+2. Disoccupazione, assegni familiari: Ente per l’occupazione della manodopera,
+Atene
+
+127
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+3. Per i marittimi: NAT (Cassa pensioni dei marittimi), Il Pireo
+4. Per i pensionati statali: Contabilità generale dello Stato, Atene
+G. Irlanda
 1. Prestazioni in natura: Department of Health and Children (ministero della Sanità e
 dell’infanzia).
 2. Prestazioni in denaro
@@ -8744,16 +7109,9 @@ Altre prestazioni in denaro:
 Department of Social and Family Affairs
 (ministero degli Affari sociali e delle questioni relative alla famiglia)
 
-J. Italia
+H. Italia
 1. Malattia (tubercolosi compresa) e maternità
 A. Lavoratori subordinati
-
-151
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 a)
 
 Prestazioni in natura: Ministero della sanità, Roma
@@ -8779,7 +7137,15 @@ essi inerenti nonché prestazioni in denaro: Istituto nazionale per l’assicura
 B. Lavoratori autonomi (soltanto per i medici radiologi)
 a)
 
+128
+
 Prestazioni in natura: Ministero della sanità, Roma
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 b)
 
@@ -8794,48 +7160,7 @@ Prestazioni in denaro: Istituto nazionale per l’assicurazione contro gli infor
 3. Invalidità, vecchiaia, superstiti, disoccupazione, assegni familiari: Istituto nazionale della previdenza sociale, direzione generale, Roma
 3bis. Invalidità, vecchiaia e superstiti – regimi speciali per i dipendenti delle amministrazioni pubbliche e personale assimilato: Istituto nazionale di previdenza per i
 dipendenti delle amministrazioni pubbliche (INPDAP) – Roma
-K. Cipro
-1. Prestazioni in natura: Υπουργείο Υγείας – Ιατρικές Υπηρεσίες (Ministero della
-sanità – Servizi medici), Λευκωσία.
-2. Prestazioni in denaro: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων (Dipartimento delle assicurazioni sociali, Ministero del
-lavoro e delle assicurazioni sociali), Λευκωσία.
-L. Lettonia
-1. In tutti i casi, ad eccezione delle prestazioni di assistenza sanitaria in natura: Valsts
-sociālās apdrošināšanas aģentūra (Agenzia statale delle assicurazioni sociali), Rīga.
-2. Prestazioni di assistenza sanitaria in natura: Valsts obligātās veselības apdrošināšanas aģentūra (Agenzia statale per l’assicurazione obbligatoria contro le malattie),
-Rīga.
-
-152
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-M. Lituania
-1. Malattia e maternità:
-a)
-
-prestazioni in natura: Valstybinė ligoniu˛ kasa (Fondo statale per i pazienti),
-Vilnius;
-
-b)
-
-prestazioni in denaro: Valstybinio socialinio draudimo fondo valdyba
-(Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-
-2. Invalidità, vecchiaia, morte (pensioni): Valstybinio socialinio draudimo fondo
-valdyba (Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-3. Infortuni sul lavoro e malattie professionali: Valstybinio socialinio draudimo
-fondo valdyba (Comitato del fondo statale per le assicurazioni sociali), Vilnius.
-4. Assegni in caso di morte: Socialinės apsaugos ir darbo ministerija (Ministero della
-sicurezza sociale e del lavoro), Vilnius.
-5. Disoccupazione: Respublikinė darbo birža (Ufficio nazionale del lavoro), Vilnius.
-6. Prestazioni familiari: Socialinės apsaugos ir darbo ministerija (Ministero della
-sicurezza sociale e del lavoro), Vilnius.
-N. Lussemburgo
+I. Lussemburgo
 I. Per la concessione delle prestazioni
 1. Malattie e maternità: Unione delle casse malattia, Lussemburgo
 2. Invalidità, vecchiaia e morte (pensioni)
@@ -8877,13 +7202,14 @@ In tutti gli altri casi di assicurazione obbligatoria o facoltativa: Association
 d’assurance contre les accidents, section industrielle, Luxembourg
 
 4. Disoccupazione: Administration de l’emploi, Luxembourg
-153
+5. Prestazioni familiari: Caisse nationale des prestations familiales, Luxembourg
+
+129
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-5. Prestazioni familiari: Caisse nationale des prestations familiales, Luxembourg
 6. Assegni in caso di decesso
 a)
 
@@ -8896,73 +7222,7 @@ Negli altri casi: A seconda del ramo assicurativo che eroga la prestazione, gli
 istituti di cui ai punti 1 o 3
 
 II. Negli altri casi: Inspection générale de la sécurité sociale, Luxembourg
-O. Ungheria
-1. Malattia e maternità:
-prestazioni in natura e prestazioni in denaro: Országos Egészségbiztosítási Pénztár
-(Fondo nazionale di assicurazione malattia), Budapest.
-2. Invalidità:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár (Fondo nazionale
-di assicurazione malattia), Budapest;
-
-b)
-
-prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale), Budapest.
-
-3. Vecchiaia, morte (pensioni):
-a)
-
-pensione di vecchiaia – pilastro dell’assicurazione sociale: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione
-pensionistica nazionale), Budapest;
-
-b)
-
-pensione di vecchiaia – pilastro privato: Pénzügyi Szervezetek Állami Felügyelete (Autorità statale di vigilanza finanziaria), Budapest;
-
-c)
-
-pensioni di reversibilità: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale),
-Budapest.
-
-4. Infortuni sul lavoro e malattie professionali:
-a)
-
-prestazioni in natura: Országos Egészségbiztosítási Pénztár (Fondo nazionale
-di assicurazione malattia), Budapest;
-
-b)
-
-prestazioni in denaro - indennità di infortunio: Országos Egészségbiztosítási
-Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-c)
-
-altre prestazioni in denaro: Országos Nyugdíjbiztosítási Főigazgatóság
-(Amministrazione centrale dell’assicurazione pensionistica nazionale),
-Budapest.
-
-5. Disoccupazione:
-prestazioni in denaro: Foglalkoztatási Hivatal (Ufficio per l’impiego), Budapest.
-6. Prestazioni familiari:
-prestazioni in denaro: Államháztartási Hivatal (Ufficio delle finanze pubbliche),
-Budapest;
-154
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-–
-
-0.831.109.268.11
-
-prestazione per maternità e assegno di maternità: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest.
-
-P. Malta
-Dipartiment tas-Sigurta’ Soċjali (Dipartimento della sicurezza sociale), Valletta.
-Q. Paesi Bassi
+J. Paesi Bassi
 1. Malattia, maternità, invalidità, infortuni sul lavoro, malattie professionali e disoccupazione
 a)
 
@@ -8987,7 +7247,7 @@ c)
 Rapporti con la Repubblica federale di Germania: Bureau voor Duitse Zaken,
 Nijmegen
 
-R. Austria
+K. Austria
 1. Assicurazione malattia, infortuni e pensione: Hauptverband der österreichischen
 Sozialversicherungsträger, Wien
 2. Assicurazione disoccupazione: Landesgeschäftsstelle Wien des Arbeitsmarktservice, Wien
@@ -9002,87 +7262,12 @@ b)
 
 Karenzgeld (indennità di congedo parentale): Bundesministerium für Wirtschaft und Arbeit, Vienna
 
-S. Polonia
-1. Prestazioni in natura:
-–
-
-Ministerstwo Zdrowia, Biuro Rozliczeń Mie˛dzynarodowych (Ministero
-della sanità – Ufficio di compensazione internazionale delle spese), Warzawa.
-
-2. Prestazioni in denaro:
-a)
-
-malattia, maternità, invalidità, vecchiaia, morte, infortuni sul lavoro e malattie
-professionali:
-
-155
-
-0.831.109.268.11
-–
-–
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Zakład Ubezpieczeń Społecznych – Centrala (Istituto delle assicurazioni
-sociali – ZUS Sede principale), Warzawa,
-Kasa Rolniczego Ubezpieczenia Społecznego – Centrala (Fondo delle
-assicurazioni sociali per gli agricoltori – KRUS – Sede principale),
-Warzawa;
-
-b)
-
-disoccupazione: Ministerstwo Gospodarki, Pracy i Polityki Społecznej
-(Ministero dell’economia, del lavoro e delle politiche sociali – MGPiPS),
-Warzawa;
-
-c)
-
-prestazioni familiari e altre prestazioni a carattere non contributivo: Ministerstwo Gospodarki, Pracy i Polityki Społecznej (Ministero dell’economia,
-del lavoro e delle politiche sociali – MGPiPS), Warzawa.
-
-T. Portogallo
+L. Portogallo
 Relativamente a tutte le legislazioni, tutti i regimi e tutti i rami di sicurezza sociale, di
 cui all’articolo 4 del regolamento: Departamento de Relações Internacionais de
 Segurança Social, Lisbona
-U. Slovenia
-1. Malattia e maternità: Zavod za zdravsteno zavarovanje Slovenije (Istituto di
-assicurazione malattia della Slovenia), Ljubljana.
-2. Vecchiaia, invalidità e morte: Zavod za pokojninsko in invalidsko zavarovanje
-Slovenije (Istituto per l’assicurazione pensionistica e di invalidità della Slovenia),
-Ljubljana.
-3. Disoccupazione: Zavod Republike Slovenije za zaposlovanje (Servizio per
-l’impiego della Slovenia), Ljubljana.
-4. Prestazioni familiari e per maternità: Ministrstvo za delo, družino in socialne
-zadeve (Ministero del lavoro, della famiglia e degli affari sociali), Ljubljana.
-5. Assegni in caso di morte: Zavod za zdravstveno zavarovanje Slovenije (Istituto di
-assicurazione malattia della Slovenia), Ljubljana.
-V. Slovacchia
-1. Prestazioni in denaro:
-a)
 
-malattia e maternità: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-prestazioni di invalidità: Sociálna poist’ovňa (Agenzia delle assicurazioni
-sociali), Bratislava;
-
-c)
-
-prestazioni di vecchiaia: Sociálna poist’ovňa (Agenzia delle assicurazioni
-sociali), Bratislava;
-
-d)
-
-prestazioni ai superstiti: Sociálna poist’ovňa (Agenzia delle assicurazioni
-sociali), Bratislava;
-
-e)
-
-infortuni sul lavoro e malattie professionali: Sociálna poist’ovňa (Agenzia
-delle assicurazioni sociali), Bratislava;
-
-156
+130
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -9090,32 +7275,15 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-f)
-
-assegni in caso di morte: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (Ministero del lavoro, degli affari sociali e della famiglia
-della Repubblica slovacca), Bratislava;
-
-g)
-
-disoccupazione: Národný úrad práce (Ufficio nazionale del lavoro), Bratislava;
-
-h)
-
-prestazioni familiari: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej
-republiky (Ministero del lavoro, degli affari sociali e della famiglia della
-Repubblica slovacca), Bratislava.
-
-2. Prestazioni in natura: Všeobecná zdravotná poist’ovňa (Impresa generale di
-assicurazione malattia), Bratislava.
-W. Finlandia
+M. Finlandia
 1. Assicurazione malattia e maternità, pensioni nazionali, assegni familiari, prestazioni di disoccupazione e pensioni da lavoro: Kansaneläkelaitos – Folkpensionsanstalten, Helsinki
 2. ...
 3. Infortuni sul lavoro, malattie professionali: Tapaturmavakuutuslaitosten Liitto
 –Olyckfallsförsäkringsanstalternas Förbund (Federazione delle istituzioni di assicurazione infortuni), Helsinki
-X. Svezia
+N. Svezia
 1. In tutti i casi, ad eccezione delle prestazioni di disoccupazione: Riksförsäkringsverket
 2. Per le prestazioni di disoccupazione: Arbetsmarknadsstyrelsen
-Y. Regno Unito
+O. Regno Unito
 Gran Bretagna:
 a)
 
@@ -9139,16 +7307,11 @@ contributi e prestazioni in natura per i lavoratori distaccati:
 Inland Revenue (Amministrazione fiscale), Centre for Non Residents
 (Centro per i non residenti), Benton Park View, Newcastle upon Tyne,
 NE98 1ZZ
-157
 
-0.831.109.268.11
 b)
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 altre questioni:
-Department for Social Development (ministero dello Sviluppo sociale),
-Northern Ireland Social Security Agency (Agenzia della sicurezza sociale
+Department for Social Development (ministero dello Sviluppo sociale), Northern Ireland Social Security Agency (Agenzia della sicurezza sociale
 dell’Irlanda del Nord), Network Support Branch (Servizio di sostegno alla
 rete), Overseas Benefits Unit (Unità delle prestazioni all’estero), Block 2,
 Stormont Estate, Belfast BT4 3SJ
@@ -9156,6 +7319,13 @@ Stormont Estate, Belfast BT4 3SJ
 Gibilterra:
 Department for Work and Pensions (ministero del Lavoro e delle pensioni),
 The Pension Service (Servizio pensioni), International Pension Centre
+
+131
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 (Centro pensioni internazionali), Tyneview Park, Newcastle upon Tyne NE98
 1BA
 Svizzera
@@ -9183,11 +7353,11 @@ Previdenza professionale:Fondo di garanzia LPP.
 4. Infortuni sul lavoro e malattie professionali
 Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
 5. Disoccupazione
-Segreteria di Stato dell’economia (SECO), Direzione del lavoro
+Segretariato di Stato dell’economia, Direzione del lavoro
 6. Prestazioni familiari
 Ufficio federale delle assicurazioni sociali, Berna.
 
-158
+132
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -9195,7 +7365,7 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Allegato 518
+Allegato 5
 
 Disposizioni di applicazione di convenzioni bilaterali
 mantenute in vigore
@@ -9208,17 +7378,12 @@ sostituiti da riferimenti alle disposizioni corrispondenti del regolamento o del
 mantenute in vigore mediante iscrizione nell’allegato II del regolamento.
 II. La clausola di denuncia prevista in una convenzione, di cui talune disposizioni
 sono iscritte nel presente allegato, è mantenuta per quanto riguarda dette disposizioni.
-1. Belgio–Repubblica Ceca
-Senza oggetto.
-2. Belgio-Danimarca
+1. Belgio-Danimarca
 L’accordo del 23 novembre 1978 concernente le reciproca rinuncia al rimborso a
 norma dell’articolo 36, paragrafo 3 (prestazioni in natura in caso di malattia o
 maternità), del regolamento e dell’articolo 105, paragrafo 2 (spese di controllo
 amministrativo e sanitario), del regolamento di applicazione.
-3. Belgio-Germania
-
-18
-
+2. Belgio-Germania
 a)
 
 L’accordo amministrativo n. 2 del 20 luglio 1965 relativo all’applicazione del
@@ -9238,16 +7403,6 @@ corrisposte ai pensionati ex lavoratori frontalieri in applicazione dell’artic
 14, paragrafo 3 del regolamento n. 36/63/CEE e dell’articolo 73, paragrafo 4
 del regolamento n. 4 del Consiglio della Comunità economica europea.
 
-Aggiornato dal Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE, in vigore per la Svizzera
-dal 1° apr. 2006 (RU 2009 621).
-
-159
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 d)
 
 L’accordo del 29 gennaio 1969 sulla riscossione dei contributi di sicurezza
@@ -9258,13 +7413,16 @@ e)
 L’accordo del 4 dicembre 1975 relativo alla rinuncia al rimborso dell’importo
 delle prestazioni erogate a disoccupati.
 
-4. Belgio–Estonia
-Senza oggetto.
-5. Belgio-Grecia
+3. Belgio-Spagna
 Nulla.
-6. Belgio-Spagna
-Nulla.
-7. Belgio-Francia
+
+133
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+4. Belgio-Francia
 a)
 
 L’accordo del 22 dicembre 1951 concernente l’applicazione dell’articolo 23
@@ -9315,7 +7473,17 @@ i)
 Lo scambio di lettere del 21 novembre 1994 e dell’8 febbraio 1995 riguardante le modalità di compensazione dei crediti reciproci a norma degli articoli
 93, 94, 95 e 96 del regolamento di applicazione.
 
-160
+5. Belgio-Grecia
+Nulla.
+6. Belgio-Irlanda
+Lo scambio di lettere del 19 maggio 1981 e del 28 luglio 1981, concernente gli
+articolo 36, paragrafi 3, e 70 paragrafo 3 del regolamento (mutua rinuncia al rimborso
+del costo delle prestazioni in natura e delle indennità di disoccupazione a norma delle
+disposizioni dei capitoli 1 e 6 del titolo III del regolamento) e dell’articolo 105,
+paragrafo 2, del regolamento di applicazione (rinuncia reciproca al rimborso delle
+spese di controllo amministrativo e sanitario).
+
+134
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -9323,14 +7491,7 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-8. Belgio-Irlanda
-Lo scambio di lettere del 19 maggio 1981 e del 28 luglio 1981, concernente gli
-articolo 36, paragrafi 3, e 70 paragrafo 3 del regolamento (mutua rinuncia al rimborso
-del costo delle prestazioni in natura e delle indennità di disoccupazione a norma delle
-disposizioni dei capitoli 1 e 6 del titolo III del regolamento) e dell’articolo 105,
-paragrafo 2, del regolamento di applicazione (rinuncia reciproca al rimborso delle
-spese di controllo amministrativo e sanitario).
-9. Belgio-Italia
+7. Belgio-Italia
 a)
 
 Gli articoli 7, 8, 9, 10, 12, 13, 14, 15, 17, 18, 19, l’articolo 24, secondo e terzo
@@ -9356,13 +7517,7 @@ e)
 Lo scambio di lettere del 10 dicembre 1991 e 10 febbraio 1992 concernente il
 rimborso dei crediti reciproci di cui all’articolo 93 al regolamento di applicazione.
 
-10. Belgio–Cipro
-Senza oggetto.
-11. Belgio–Lettonia
-Senza oggetto.
-12. Belgio–Lituania
-Senza oggetto.
-13. Belgio-Lussemburgo
+8. Belgio-Lussemburgo
 a)
 
 …
@@ -9380,14 +7535,9 @@ d)
 
 L’accordo del 1o agosto 1975 relativo alla rinuncia al rimborso prevista
 all’articolo 36, paragrafo 3 del regolamento (CEE) n. 1408/71 del Consiglio,
-del 14 giugno 1971, delle spese per prestazioni in natura da parte dell’as161
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-sicurazione malattia-maternità erogate ai familiari di un lavoratore che non
+del 14 giugno 1971, delle spese per prestazioni in natura da parte dell’assicurazione malattia-maternità erogate ai familiari di un lavoratore che non
 risiedono nello stesso Paese di quest’ultimo.
+
 e)
 
 L’accordo del 16 aprile 1976 relativo alla rinuncia al rimborso delle spese per
@@ -9398,11 +7548,7 @@ f)
 
 …
 
-14. Belgio–Ungheria
-Senza oggetto.
-15. Belgio–Malta
-Senza oggetto.
-16. Belgio-Paesi Bassi
+9. Belgio-Paesi Bassi
 a)
 
 L’accordo del 21 marzo 1968 relativo alla riscossione e al recupero dei contributi di sicurezza sociale, nonché l’accordo amministrativo del 25 novembre
@@ -9416,34 +7562,25 @@ c)
 
 L’accordo del 12 agosto 1982 sull’assicurazione malattia, maternità, invalidità.
 
-17. Belgio-Austria
+135
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+10. Belgio-Austria
 Nulla.
-18. Belgio–Polonia
+11. Belgio-Portogallo
 Nulla.
-19. Belgio-Portogallo
-Nulla.
-20. Belgio–Slovenia
-Nulla.
-21. Belgio–Slovacchia
-Senza oggetto.
-22. Belgio-Finlandia
+12. Belgio-Finlandia
 Lo scambio di lettere del 18 agosto e del 15 settembre 1994 in merito all’articolo 36,
 paragrafo 3 e all’articolo 63, paragrafo 3 del regolamento (CEE) n. 1408/71 (rimborso
 o rinuncia al rimborso delle spese per prestazioni in natura), nonché all’articolo 105,
 paragrafo 2 del regolamento (CEE) n. 574/72 (rinuncia al rimborso delle spese per
 controlli amministrativi e sanitari).
-
-162
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-23. Belgio-Svezia
+13. Belgio-Svezia
 Senza oggetto.
-24. Belgio-Regno Unito
+14. Belgio-Regno Unito
 a)
 
 Lo scambio di lettere del 4 maggio e del 14 giugno 1976 relativo all’articolo 105, paragrafo 2 del regolamento di applicazione (rinuncia al rimborso
@@ -9459,69 +7596,7 @@ del 4 maggio e del 23 luglio 1982 [accordo relativo al rimborso delle spese per
 prestazioni corrisposte in applicazione dell’articolo 22, paragrafo 1, lettera a)
 del regolamento].
 
-25. Repubblica Ceca–Danimarca
-Senza oggetto.
-26. Repubblica Ceca–Germania
-Senza oggetto.
-27. Repubblica Ceca–Estonia
-Senza oggetto.
-28. Repubblica Ceca–Grecia
-Nulla.
-29. Repubblica Ceca–Spagna
-Nulla.
-30. Repubblica Ceca–Francia
-Nulla.
-31. Repubblica Ceca–Irlanda
-Senza oggetto.
-32. Repubblica Ceca–Italia
-Senza oggetto.
-33. Repubblica Ceca–Cipro
-Nulla.
-
-163
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-34. Repubblica Ceca–Lettonia
-Senza oggetto.
-35. Repubblica Ceca–Lituania
-Nulla.
-36. Repubblica Ceca–Lussemburgo
-Nulla.
-37. Repubblica Ceca–Ungheria
-Nulla.
-38. Repubblica Ceca–Malta
-Senza oggetto.
-39. Repubblica Ceca–Paesi Bassi
-Senza oggetto.
-40. Repubblica Ceca–Austria
-Nulla.
-41. Repubblica Ceca–Polonia
-Nulla.
-42. Repubblica Ceca–Portogallo
-Senza oggetto.
-43. Repubblica Ceca–Slovenia
-Nulla.
-44. Repubblica Ceca–Slovacchia
-Nulla.
-45. Repubblica Ceca–Finlandia
-Senza oggetto.
-46. Repubblica Ceca–Svezia
-Senza oggetto.
-47. Repubblica Ceca–Regno Unito
-Nulla.
-
-164
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-48. Danimarca-Germania
+15. Danimarca-Germania
 a)
 
 Gli articoli da 8 a 14 dell’accordo del 4 giugno 1954 relativo all’applicazione
@@ -9542,21 +7617,21 @@ ii) all’articolo 93, paragrafo 6 del regolamento d’applicazione (modalità d
 determinazione degli importi delle prestazioni in natura per malattia e
 maternità da rimborsare).
 
-49. Danimarca–Estonia
-Senza oggetto.
-50. Danimarca-Grecia
-L’accordo dell’8 maggio 1986 sulla rinuncia parziale al rimborso di cui all’articolo 36, paragrafo 3, e all’articolo 63, paragrafo 3, del regolamento, nonché sulla
-rinuncia reciproca al rimborso di cui all’articolo 105, paragrafo 2, del regolamento di
-applicazione (Rinuncia parziale al rimborso delle spese sostenute per prestazioni in
-natura in caso di malattia, di maternità, di infortunio sul lavoro e di malattia professionale e rinuncia al rimborso delle spese sostenute per controlli amministrativi e
-medici).
-51. Danimarca-Spagna
+136
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+16. Danimarca-Spagna
 L’accordo del 10 luglio 1990 sulla rinuncia parziale al rimborso di cui all’articolo 36,
 paragrafo 3, e all’articolo 63, paragrafo 3, del regolamento, nonché sulla rinuncia
 reciproca al rimborso di cui all’articolo 105, paragrafo 2, del regolamento di applicazione (Rinuncia parziale al rimborso delle spese sostenute per prestazioni in natura
 in caso di malattia, di maternità, di infortunio sul lavoro e di malattia professionale e
 rinuncia al rimborso delle spese sostenute per controlli amministrativi e medici).
-52. Danimarca-Francia
+17. Danimarca-Francia
 L’accordo del 29 giugno 1979, nonché l’accordo integrativo del 2 giugno 1993 sulla
 rinuncia parziale ai rimborsi ai sensi dell’articolo 36, paragrafo 3 e dell’articolo 63,
 paragrafo 3 del regolamento, nonché sulla rinuncia reciproca al rimborso ai sensi
@@ -9564,19 +7639,19 @@ dell’articolo 105, paragrafo 2 del regolamento di applicazione (rinuncia parzi
 rimborso di spese per prestazioni in natura in caso di malattia, di maternità,
 d’infortunio sul lavoro o di malattie professionali e rinuncia al rimborso di spese per
 controlli amministrativi e sanitari).
-165
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-53. Danimarca-Irlanda
+18. Danimarca-Grecia
+L’accordo dell’8 maggio 1986 sulla rinuncia parziale al rimborso di cui all’articolo 36, paragrafo 3, e all’articolo 63, paragrafo 3, del regolamento, nonché sulla
+rinuncia reciproca al rimborso di cui all’articolo 105, paragrafo 2, del regolamento di
+applicazione (Rinuncia parziale al rimborso delle spese sostenute per prestazioni in
+natura in caso di malattia, di maternità, di infortunio sul lavoro e di malattia professionale e rinuncia al rimborso delle spese sostenute per controlli amministrativi e
+medici).
+19. Danimarca-Irlanda
 Lo scambio di lettere del 22 dicembre 1980 e dell’11 febbraio 1981, relativo alla
 mutua rinuncia al rimborso delle prestazioni in natura dell’assicurazione malattia,
 maternità, infortunio sul lavoro e malattie professionali e delle prestazioni di disoccupazione, nonché delle spese di controllo amministrativo e sanitario (articolo 36,
 paragrafo 3, articolo 63, paragrafo 3 e articolo 70, paragrafo 3 del regolamento e
 articolo 105, paragrafo 2 del regolamento di applicazione).
-54. Danimarca-Italia
+20. Danimarca-Italia
 a)
 
 Scambio di lettere del 12 novembre 1982 e 12 gennaio 1983 riguardante
@@ -9588,35 +7663,22 @@ b)
 
 Accordo del 18 novembre 1998 sul rimborso delle spese in base agli articoli 36 e 63 del regolamento (CEE) n. 1408/71 (prestazioni in natura per
 malattia, maternità, infortuni sul lavoro e malattie professionali) e all’articolo
+
+137
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 105 del regolamento (CEE) n. 574/72 (spese per i controlli amministrativi e
 gli esami medici).
-
-55. Danimarca–Cipro
-Senza oggetto.
-56. Danimarca–Lettonia
-Senza oggetto.
-57. Danimarca–Lituania
-Senza oggetto.
-58. Danimarca-Lussemburgo
+21. Danimarca-Lussemburgo
 L’accordo del 19 giugno 1978 relativo alla mutua rinuncia al rimborso, di cui
 all’articolo 36, paragrafo 3, all’articolo 63, paragrafo 3 e all’articolo 70, paragrafo 3
 del regolamento e all’articolo 105, paragrafo 2 del regolamento d’applicazione (spese
 per prestazioni in natura per malattia, maternità, infortuni sul lavoro e malattie
 professionali, spese per prestazioni di disoccupazione e spese di controllo amministrativo e sanitario).
-59. Danimarca–Ungheria
-Senza oggetto.
-60. Danimarca–Malta
-Senza oggetto.
-
-166
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-61. Danimarca-Paesi Bassi
+22. Danimarca-Paesi Bassi
 a)
 
 Lo scambio di lettere del 30 marzo 1979 e del 25 aprile 1979 relativo agli
@@ -9631,38 +7693,34 @@ paragrafo 3 del regolamento e all’articolo 105, paragrafo 2 del regolamento di
 applicazione (rinuncia al rimborso delle spese per prestazioni corrisposte in
 applicazione dell’articolo 69 del regolamento delle spese per controllo amministrativo e sanitario).
 
-62. Danimarca-Austria
+23. Danimarca-Austria
 Accordo del 13 febbraio 1995 riguardante il rimborso delle spese nel settore della
 sicurezza sociale.
-63. Danimarca–Polonia
-Senza oggetto.
-64. Danimarca-Portogallo
+24. Danimarca-Portogallo
 Accordo del 17 aprile 1998 sulla rinuncia parziale al rimborso delle spese in base agli
 articoli 36 e 63 del regolamento (CEE) n. 1408/71 (prestazioni in natura per malattia,
 maternità, infortuni sul lavoro e malattie professionali) e all’articolo 105 del regolamento (CEE) n. 574/72 (spese per i controlli amministrativi e gli esami medici).
-65. Danimarca–Slovenia
-Nulla.
-66. Danimarca–Slovacchia
-Senza oggetto.
-67. Danimarca-Finlandia
+25. Danimarca-Finlandia
 Articolo 23 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992:
 accordo concernente la reciproca rinuncia al rimborso a norma dell’articolo 36,
 paragrafo 3, dell’articolo 63, paragrafo 3 e dell’articolo 70, paragrafo 3 del regolamento (costi delle prestazioni in natura per malattia e maternità, infortunio sul lavoro
 e malattia professionale, e prestazioni di disoccupazione) e dell’articolo 105, paragrafo 2, del regolamento di applicazione (spese risultanti dal controllo amministrativo
 nonché degli esami medici).
-68. Danimarca-Svezia
+26. Danimarca-Svezia
 Articolo 23 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992:
 accordo concernente la reciproca rinuncia al rimborso a norma dell’articolo 36,
-paragrafo 3, dell’articolo 63, paragrafo 3 e dell’articolo 70, paragrafo 3 del regola167
+paragrafo 3, dell’articolo 63, paragrafo 3 e dell’articolo 70, paragrafo 3 del regolamento (costi delle prestazioni in natura per malattia e maternità, infortunio sul lavoro
+138
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-mento (costi delle prestazioni in natura per malattia e maternità, infortunio sul lavoro
 e malattia professionale, e prestazioni di disoccupazione) e dell’articolo 105, paragrafo 2, del regolamento di applicazione (spese risultanti dal controllo amministrativo
 nonché degli esami medici).
-69. Danimarca-Regno Unito
+27. Danimarca-Regno Unito
 1. Lo scambio di lettere del 30 marzo e del 19 aprile 1977, come modificato dallo
 scambio di lettere dell’8 novembre 1989 e del 10 gennaio 1990, relativo all’articolo 36, paragrafo 3, all’articolo 63, paragrafo 3 e all’articolo 70, paragrafo 3 del
 regolamento, e l’articolo 105, paragrafo 2 del regolamento di applicazione (rinuncia
@@ -9682,44 +7740,19 @@ spese di controllo amministrativo e sanitario di cui all’articolo 105 del rego
 2. Lo scambio di lettere del 5 marzo e 10 settembre 1984 relativo alla non applicazione ai lavoratori autonomi degli accordi di rinuncia al rimborso delle prestazioni di
 disoccupazione corrisposte in applicazione dell’articolo 69 del regolamento, nelle
 relazioni con Gibilterra.
-70. Germania–Estonia
+28. Germania-Spagna
 Senza oggetto.
-71. Germania-Grecia
+29. Germania-Francia
 a)
 
-Gli articoli 1 e da 3 a 6 dell’accordo amministrativo del 19 ottobre 1962 e del
-secondo accordo amministrativo del 23 ottobre 1972 relativo alla convenzione sull’assicurazione-disoccupazione del 31 maggio 1961.
-
-b)
-
-L’accordo dell’11 maggio 1981 relativo al rimborso degli assegni familiari.
-
-c)
-
-L’accordo dell’11 marzo 1982 relativo al rimborso delle spese per prestazioni
-in natura in caso di malattia.
-
-72. Germania-Spagna
-Senza oggetto.
-73. Germania-Francia
-a)
-
-Gli articoli 2, 3 e 4 e da 22 a 28 dell’accordo amministrativo n. 2 del 31
-gennaio 1952 relativo all’applicazione della convenzione generale del 10 luglio 1950.
+Gli articoli 2, 3 e 4 e da 22 a 28 dell’accordo amministrativo n. 2 del 31 gennaio 1952 relativo all’applicazione della convenzione generale del 10 luglio
+1950.
 
 b)
 
 L’articolo 1 dell’accordo del 27 giugno 1963 relativo all’applicazione
 dell’articolo 74, paragrafo 5 del regolamento n. 4 (rimborso delle prestazioni
 in natura corrisposte ai familiari degli assicurati).
-
-168
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
 
 c)
 
@@ -9737,19 +7770,39 @@ e)
 L’accordo del 26 maggio 1981 relativo all’applicazione dell’articolo 92 del
 regolamento (ricupero dei contributi di sicurezza sociale).
 
+139
+
+0.831.109.268.11
 f)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 L’accordo del 26 maggio 1981 relativo all’applicazione dell’articolo 105,
 paragrafo 2 del regolamento d’applicazione (mutua rinuncia al rimborso delle
 spese di controllo amministrativo e sanitario).
 
-74. Germania-Irlanda
+30. Germania-Grecia
+a)
+
+Gli articoli 1 e da 3 a 6 dell’accordo amministrativo del 19 ottobre 1962 e del
+secondo accordo amministrativo del 23 ottobre 1972 relativo alla convenzione sull’assicurazione-disoccupazione del 31 maggio 1961.
+
+b)
+
+L’accordo dell’11 maggio 1981 relativo al rimborso degli assegni familiari.
+
+c)
+
+L’accordo dell’11 marzo 1982 relativo al rimborso delle spese per prestazioni
+in natura in caso di malattia.
+
+31. Germania-Irlanda
 L’accordo del 20 marzo 1981 relativo agli articoli 36, paragrafo 3, 63, paragrafo 3
 e 70, paragrafo 3 del regolamento (mutua rinuncia al rimborso delle spese per prestazioni in natura per malattie, maternità, infortuni sul lavoro e malattie professionali,
 e prestazioni di disoccupazione) e all’articolo 105, paragrafo 2 del regolamento
 d’applicazione (mutua rinuncia al rimborso delle spese di controllo amministrativo e
 sanitario).
-75. Germania-Italia
+32. Germania-Italia
 a)
 
 L’articolo 14, l’articolo 17, paragrafo 1, gli articoli 18 e 42, l’articolo 45,
@@ -9774,19 +7827,7 @@ d)
 Accordo del 3 aprile 2000 riguardante le percezione e il recupero di contributi
 di sicurezza sociale.
 
-76. Germania–Cipro
-Senza oggetto.
-77. Germania–Lettonia
-Senza oggetto.
-169
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-78. Germania–Lituania
-Senza oggetto.
-79. Germania-Lussemburgo
+33. Germania-Lussemburgo
 a)
 
 Gli articoli 1 e 2 dell’accordo del 27 giugno 1963 relativo all’applicazione
@@ -9798,9 +7839,17 @@ b)
 L’accordo del 9 dicembre 1969 in merito alla rinuncia al rimborso previsto
 dall’articolo 14, paragrafo 2 del regolamento n. 36/63/CEE delle spese per
 prestazioni in natura corrisposte in caso di malattia ad un titolare di pensione o
+
+140
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
 di rendita ex lavoratore frontaliero o superstite di un lavoratore frontaliero,
 nonché ai suoi familiari.
-
 c)
 
 L’accordo del 14 ottobre 1975 relativo alla rinuncia al rimborso delle spese di
@@ -9816,11 +7865,7 @@ e)
 L’accordo del 25 gennaio 1990 relativo all’applicazione dell’articolo 20 e
 dell’articolo 22, paragrafo 1, lettere b) e c) del regolamento.
 
-80. Germania–Ungheria
-Nulla.
-81. Germania–Malta
-Senza oggetto.
-82. Germania-Paesi Bassi
+34. Germania-Paesi Bassi
 a)
 
 L’articolo 98, l’articolo 10, paragrafi da 2 a 5, gli articoli 17, 18, 19 e 21
@@ -9846,14 +7891,6 @@ prestazioni in natura corrisposte in caso di malattia ad un titolare di pensione
 di rendita ex lavoratore frontaliero o superstite di un lavoratore frontaliero,
 nonché ai suoi familiari.
 
-170
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 e)
 
 L’accordo del 22 luglio 1976 relativo alla rinuncia al rimborso delle prestazioni di disoccupazione.
@@ -9872,7 +7909,7 @@ h)
 L’accordo del 15 febbraio 1982 relativo all’applicazione dell’articolo 20 del
 regolamento ai familiari del lavoratore frontaliero.
 
-83. Germania-Austria
+35. Germania-Austria
 a)
 
 Sezione II, punto 1, e sezione III dell’accordo del 2 agosto 1979 sull’applicazione della Convenzione sull’assicurazione di disoccupazione del 19 luglio
@@ -9882,45 +7919,20 @@ b)
 
 Accordo del 21 aprile 1999 relativo al rimborso delle spese in materia di
 sicurezza sociale.
-
-84. Germania–Polonia
-a)
-
-L’accordo dell’11 gennaio 1977 relativo all’applicazione della Convenzione
-del 9 ottobre 1975 sulle pensioni di vecchiaia e le prestazioni di infortunio sul
-lavoro.
-
-b)
-
-L’articolo 5 dell’accordo del 19 dicembre 1995 relativo all’applicazione della
-convenzione dell’8 dicembre 1990 sulla sicurezza sociale concernente il pagamento delle pensioni attraverso istituzioni di collegamento.
-
-c)
-
-L’articolo 26 dell’accordo del 24 ottobre 1996 sulla rinuncia ai rimborsi delle
-spese relative a visite mediche, ricoveri in osservazione e viaggi di medici e
-assicurati per quanto riguarda le prestazioni in denaro in caso di malattia e
-maternità.
-
-85. Germania-Portogallo
-L’accordo del 10 febbraio 1998 relativo al rimborso delle spese per prestazioni in
-natura delle assicurazioni malattia.
-86. Germania–Slovenia
-Nulla.
-87. Germania–Slovacchia
-Senza oggetto.
-88. Germania-Finlandia
-Nulla.
-
-171
+141
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-89. Germania-Svezia
+36. Germania-Portogallo
+L’accordo del 10 febbraio 1998 relativo al rimborso delle spese per prestazioni in
+natura delle assicurazioni malattia.
+37. Germania-Finlandia
 Nulla.
-90. Germania-Regno Unito
+38. Germania-Svezia
+Nulla.
+39. Germania-Regno Unito
 a)
 
 Gli articoli 8, 9, da 25 a 27 e da 29 a 32 dell’accordo del 10 dicembre 1964
@@ -9940,166 +7952,52 @@ applicazione ai lavoratori autonomi degli accordi di rinuncia al rimborso delle
 prestazioni di disoccupazione corrisposte in applicazione dell’articolo 69 del
 regolamento nelle relazioni con Gibilterra.
 
-91. Estonia–Grecia
-Senza oggetto.
-92. Estonia–Spagna
-Senza oggetto.
-93. Estonia–Francia
-Senza oggetto.
-94. Estonia–Irlanda
-Senza oggetto.
-95. Estonia–Italia
-Senza oggetto.
-96. Estonia–Cipro
-Senza oggetto.
-97. Estonia–Lettonia
+40. Spagna-Francia
 Nulla.
-98. Estonia–Lituania
-Nulla.
-99. Estonia–Lussemburgo
-Nulla.
-100. Estonia–Ungheria
+41. Spagna-Grecia
 Senza oggetto.
-172
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-101. Estonia–Malta
+42. Spagna-Irlanda
 Senza oggetto.
-102. Estonia–Paesi Bassi
-Senza oggetto.
-103. Estonia–Austria
-Senza oggetto.
-104. Estonia–Polonia
-Senza oggetto.
-105. Estonia–Portogallo
-Senza oggetto.
-106. Estonia–Slovenia
-Senza oggetto.
-107. Estonia–Slovacchia
-Senza oggetto.
-108. Estonia–Finlandia
-Nulla.
-109. Estonia–Svezia
-Nulla.
-110. Estonia–Regno Unito
-Senza oggetto.
-111. Grecia-Spagna
-Senza oggetto.
-112. Grecia-Francia
-Nulla.
-113. Grecia-Irlanda
-Senza oggetto.
-114. Grecia-Italia
-Senza oggetto.
-
-173
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-115. Grecia–Cipro
-Nulla.
-116. Grecia–Lettonia
-Senza oggetto.
-117. Grecia–Lituania
-Senza oggetto.
-118. Grecia-Lussemburgo
-Senza oggetto.
-119. Grecia–Ungheria
-Senza oggetto.
-120. Grecia–Malta
-Senza oggetto.
-121. Grecia-Paesi Bassi
-Lo scambio di lettere dell’8 settembre 1992 e 30 giugno 1993 relativo ai metodi di
-rimborso tra istituzioni.
-122. Grecia-Austria
-Accordo sulla rinuncia al rimborso delle spese per i controlli amministrativi e gli
-esami medici stabilito nell’articolo 105, paragrafo 2, del regolamento di applicazione,
-sotto forma di un documento scritto datato 29 aprile 1999.
-123. Grecia–Polonia
-Nulla.
-124. Grecia-Portogallo
-Senza oggetto.
-125. Grecia–Slovenia
-Senza oggetto.
-126. Grecia–Slovacchia
-Nulla.
-127. Grecia-Finlandia
-Nulla.
-128. Grecia-Svezia
-Nulla.
-174
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-129. Grecia-Regno Unito
-Senza oggetto.
-130. Spagna-Francia
-Nulla.
-131. Spagna-Irlanda
-Senza oggetto.
-132. Spagna-Italia
+43. Spagna-Italia
 Accordo su una nuova procedura per il miglioramento e la semplificazione del
 rimborso delle spese sanitarie del 21 novembre 1997 relativo all’articolo 36, paragrafo 3, del regolamento (rimborso delle prestazioni di malattia e maternità in natura)
 e gli articoli 93, 94, 95, 100 e 102, paragrafo 5 del regolamento d’applicazione
 (modalità di rimborso delle prestazioni dell’assicurazione malattia-maternità e crediti
 arretrati).
-133. Spagna–Cipro
-Senza oggetto.
-134. Spagna–Lettonia
-Senza oggetto.
-135. Spagna–Lituania
-Senza oggetto.
-136. Spagna-Lussemburgo
-Nulla.
-137. Spagna–Ungheria
-Senza oggetto.
-138. Spagna–Malta
-Senza oggetto.
-139. Spagna-Paesi Bassi
-Accordo del 21 febbraio 2000 tra i Paesi Bassi e la Spagna che facilita la soluzione di
-richieste reciproche riguardanti le prestazioni per malattia e maternità nell’attuazione
-delle disposizioni dei regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72.
-140. Spagna-Austria
+44. Spagna-Lussemburgo
 Nulla.
 
-175
+142
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-141. Spagna–Polonia
+45. Spagna-Paesi Bassi
+Accordo del 21 febbraio 2000 tra i Paesi Bassi e la Spagna che facilita la soluzione di
+richieste reciproche riguardanti le prestazioni per malattia e maternità nell’attuazione
+delle disposizioni dei regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72.
+46. Spagna-Austria
 Nulla.
-142. Spagna-Portogallo
+47. Spagna-Portogallo
 Gli articoli 42, 43 e 44 dell’accordo amministrativo del 22 maggio 1970.
-143. Spagna–Slovenia
-Senza oggetto.
-144. Spagna–Slovacchia
-Senza oggetto.
-145. Spagna-Finlandia
+48. Spagna-Finlandia
 Nulla.
-146. Spagna-Svezia
+49. Spagna-Svezia
 Nulla.
-147. Spagna-Regno Unito
+50. Spagna-Regno Unito
 Accordo del 18 giugno 1999 sul rimborso delle spese per le prestazioni in natura
 concesse in base alle disposizioni dei regolamenti (CEE) n. 1408/71 e (CEE)
 n. 574/72.
-148. Francia-Irlanda
+51. Francia-Grecia
+Nulla.
+52. Francia-Irlanda
 Lo scambio di lettere del 30 luglio e 26 settembre 1980 concernente la rinuncia
 reciproca al rimborso delle prestazioni di disoccupazione (articolo 70, paragrafo 3 del
 regolamento).
-149. Francia-Italia
+53. Francia-Italia
 a)
 
 Gli articoli 2, 3 e 4 dell’accordo amministrativo del 12 aprile 1950 relativo
@@ -10121,29 +8019,20 @@ d)
 
 Scambio di lettere del 2 aprile 1997 e del 20 ottobre 1998 che modifica lo
 scambio di lettere menzionato al punto b) e c) riguardante le procedure per il
-saldo di debiti reciproci in conformità agli articoli 93, 94, 95 e 96 del regolamento di applicazione.
+143
 
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+saldo di debiti reciproci in conformità agli articoli 93, 94, 95 e 96 del regolamento di applicazione.
 e)
 
 Accordo del 28 giugno 2000 sulla rinuncia al rimborso delle spese menzionate
 all’articolo 105, paragrafo 1, del regolamento (CEE) n. 574/72 per i controlli
-
-176
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 amministrativi e gli esami medici richiesti in base all’articolo 51 del regolamento suindicato.
-150. Francia–Cipro
-Senza oggetto.
-151. Francia–Lettonia
-Senza oggetto.
-152. Francia–Lituania
-Senza oggetto.
-153. Francia-Lussemburgo
+
+54. Francia-Lussemburgo
 a)
 
 L’accordo del 24 febbraio 1962 concluso in applicazione dell’articolo 51 del
@@ -10176,20 +8065,11 @@ Lo scambio di lettere del 17 luglio e del 20 settembre 1995 in merito alle
 modalità di conguaglio dei crediti reciproci ai sensi degli articoli 93, 95 e 96
 del regolamento di applicazione.
 
-154. Francia–Ungheria
-Senza oggetto.
-155. Francia–Malta
-Senza oggetto.
-156. Francia-Paesi Bassi
+55. Francia-Paesi Bassi
 a)
 
 Accordo del 28 aprile 1997 sulla rinuncia al rimborso delle spese per i controlli amministrativi e gli esami medici in conformità all’articolo 105 del
 regolamento di applicazione.
-177
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 b)
 
@@ -10201,23 +8081,22 @@ c)
 Accordo del 3 febbraio 1999 che stabilisce le condizioni speciali per l’amministrazione e il saldo dei debiti reciproci per le prestazioni di malattia in
 conformità ai regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72.
 
-157. Francia-Austria
+56. Francia-Austria
 Nulla.
-158. Francia–Polonia
-Nulla.
-159. Francia-Portogallo
+
+144
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+57. Francia-Portogallo
 Accordo del 28 aprile 1999 che stabilisce le norme particolari che disciplinano
 l’amministrazione e il pagamento delle richieste reciproche di cure mediche in
 conformità ai regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72.
-160. Francia–Slovenia
-Nulla.
-161. Francia–Slovacchia
-Nulla.
-162. Francia-Finlandia
-Nulla.
-163. Francia-Svezia
-Nulla.
-164. Francia-Regno Unito
+58. Francia-Regno Unito
 a)
 
 Scambio di lettere del 25 marzo e 28 aprile 1997 riguardante l’articolo 105,
@@ -10230,33 +8109,46 @@ Accordo dell’8 dicembre 1998 sui metodi specifici per determinare gli
 importi da rimborsare per le prestazioni in natura in conformità ai regolamenti
 (CEE) n. 1408/71 e (CEE) n. 574/72.
 
-165. Irlanda-Italia
+58bis. Francia-Finlandia
+Nulla.
+58ter. Francia-Svezia
+Nulla.
+59. Grecia-Irlanda
 Senza oggetto.
-166. Irlanda–Cipro
+60. Grecia-Italia
 Senza oggetto.
+61. Grecia-Lussemburgo
+Senza oggetto.
+62. Grecia-Paesi Bassi
+Lo scambio di lettere dell’8 settembre 1992 e 30 giugno 1993 relativo ai metodi di
+rimborso tra istituzioni.
+63. Grecia-Austria
+Accordo sulla rinuncia al rimborso delle spese per i controlli amministrativi e gli
+esami medici stabilito nell’articolo 105, paragrafo 2, del regolamento di applicazione,
+sotto forma di un documento scritto datato 29 aprile 1999.
+64. Grecia-Portogallo
+Senza oggetto.
+65. Grecia-Finlandia
+Nulla.
 
-178
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+145
 
 0.831.109.268.11
 
-167. Irlanda–Lettonia
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+66. Grecia-Svezia
+Nulla.
+67. Grecia-Regno Unito
 Senza oggetto.
-168. Irlanda–Lituania
+68. Irlanda-Italia
 Senza oggetto.
-169. Irlanda-Lussemburgo
+69. Irlanda-Lussemburgo
 Lo scambio di lettere del 26 settembre 1975 e del 5 agosto 1976 relativo all’articolo 36, paragrafo 3 e all’articolo 63, paragrafo 3 del regolamento, nonché all’articolo 105, paragrafo 2 del regolamento di applicazione (rinuncia al rimborso delle
 prestazioni in natura corrisposte in applicazione del titolo III, capitolo 1 o 4 del
 regolamento, nonché delle spese di controllo amministrativo e sanitario di cui
 all’articolo 105 del regolamento di applicazione).
-170. Irlanda–Ungheria
-Senza oggetto.
-171. Irlanda–Malta
-Senza oggetto.
-172. Irlanda-Paesi Bassi
+70. Irlanda-Paesi Bassi
 a)
 
 Lo scambio di lettere del 28 luglio 1978 e del 10 ottobre 1978 concernente
@@ -10270,52 +8162,19 @@ Lo scambio di lettere del 22 aprile e del 27 luglio 1987 concernente l’articol
 controllo amministrativo e medico di cui all’articolo 105 del regolamento di
 applicazione).
 
-173. Irlanda-Austria
+71. Irlanda-Austria
 Accordo del 25 aprile 2000 relativo al rimborso delle spese in materia di sicurezza
 sociale.
-174. Irlanda–Polonia
+72. Irlanda-Portogallo
 Senza oggetto.
-175. Irlanda-Portogallo
+73. Irlanda-Finlandia
 Senza oggetto.
-
-179
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-176. Irlanda–Slovenia
-Senza oggetto.
-177. Irlanda–Slovacchia
-Senza oggetto.
-178. Irlanda-Finlandia
-Senza oggetto.
-179. Irlanda-Svezia
+74. Irlanda-Svezia
 Accordo dell’8 novembre 2000 sulla rinuncia al rimborso dei costi delle prestazioni in
 natura di malattia, maternità, incidenti sul lavoro e malattie professionali, e dei costi
 dei controlli amministrativi e medici.
-180. Irlanda-Regno Unito
-Lo scambio di lettere del 9 luglio 1975 relativo all’articolo 36, paragrafo 3 e
-all’articolo 63, paragrafo 3 del regolamento (accordo relativo al rimborso od alla
-rinuncia al rimborso delle spese per prestazioni in natura corrisposte in applicazione
-del titolo III, capitolo 1 o 4 del regolamento) ed all’articolo 105, paragrafo 2 del
-regolamento di applicazione (rinuncia al rimborso delle spese di controllo amministrativo e sanitario).
-181. Italia–Cipro
-Senza oggetto.
-182. Italia–Lettonia
-Senza oggetto.
-183. Italia–Lituania
-Senza oggetto.
-184. Italia-Lussemburgo
-L’articolo 4, paragrafi 5 e 6 dell’accordo amministrativo del 19 gennaio 1955 relativo
-alle modalità di applicazione della convenzione generale sulla sicurezza sociale
-(assicurazione malattia dei lavoratori agricoli).
-185. Italia–Ungheria
-Senza oggetto.
-186. Italia–Malta
-Senza oggetto.
 
-180
+146
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -10323,7 +8182,17 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-187. Italia-Paesi Bassi
+75. Irlanda-Regno Unito
+Lo scambio di lettere del 9 luglio 1975 relativo all’articolo 36, paragrafo 3 e
+all’articolo 63, paragrafo 3 del regolamento (accordo relativo al rimborso od alla
+rinuncia al rimborso delle spese per prestazioni in natura corrisposte in applicazione
+del titolo III, capitolo 1 o 4 del regolamento) ed all’articolo 105, paragrafo 2 del
+regolamento di applicazione (rinuncia al rimborso delle spese di controllo amministrativo e sanitario).
+76. Italia-Lussemburgo
+L’articolo 4, paragrafi 5 e 6 dell’accordo amministrativo del 19 gennaio 1955 relativo
+alle modalità di applicazione della convenzione generale sulla sicurezza sociale
+(assicurazione malattia dei lavoratori agricoli).
+77. Italia-Paesi Bassi
 a)
 
 L’articolo 9, terzo comma e l’articolo 11, terzo comma dell’accordo amministrativo dell’11 febbraio 1955 relativo all’applicazione della convenzione
@@ -10339,129 +8208,27 @@ c)
 L’accordo del 24 dicembre 1996/27 febbraio 1997 riguardante l’articolo 36,
 paragrafo 3 e l’articolo 63, paragrafo 3 del regolamento.
 
-188. Italia-Austria
+78. Italia-Austria
 Nulla.
-189. Italia–Polonia
+79. Italia-Portogallo
 Senza oggetto.
-190. Italia-Portogallo
+80. Italia-Finlandia
 Senza oggetto.
-191. Italia–Slovenia
+81. Italia-Svezia
 Nulla.
-192. Italia–Slovacchia
-Senza oggetto.
-193. Italia-Finlandia
-Senza oggetto.
-194. Italia-Svezia
-Nulla.
-195. Italia-Regno Unito
+82. Italia-Regno Unito
 Lo scambio di lettere del 10 febbraio e del 16 febbraio 1995 riguardanti l’articolo 36,
 paragrafo 3 e l’articolo 63, paragrafo 3 del regolamento (rimborso o rinuncia al
 rimborso delle spese per prestazioni in natura) e l’articolo 105, paragrafo 2 del
 regolamento di applicazione (rinuncia al rimborso delle spese di controllo amministrativo e medico).
-196. Cipro–Lettonia
-Senza oggetto.
 
-181
-
-0.831.109.268.11
-197. Cipro–Lituania
-Senza oggetto.
-198. Cipro–Lussemburgo
-Senza oggetto.
-199. Cipro–Ungheria
-Senza oggetto.
-200. Cipro–Malta
-Senza oggetto.
-201. Cipro–Paesi Bassi
-Senza oggetto.
-202. Cipro–Austria
-Nulla.
-203. Cipro–Polonia
-Senza oggetto.
-204. Cipro–Portogallo
-Senza oggetto.
-205. Cipro–Slovenia
-Senza oggetto.
-206. Cipro–Slovacchia
-Nulla.
-207. Cipro–Finlandia
-Senza oggetto.
-208. Cipro–Svezia
-Senza oggetto.
-209. Cipro–Regno Unito
-Nulla.
-210. Lettonia–Lituania
-Nulla.
-211. Lettonia–Lussemburgo
-Senza oggetto.
-182
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-212. Lettonia–Ungheria
-Senza oggetto.
-213. Lettonia–Malta
-Senza oggetto.
-214. Lettonia–Paesi Bassi
-Senza oggetto.
-215. Lettonia–Austria
-Senza oggetto.
-216. Lettonia–Polonia
-Senza oggetto.
-217. Lettonia–Portogallo
-Senza oggetto.
-218. Lettonia–Slovenia
-Senza oggetto.
-219. Lettonia–Slovacchia
-Senza oggetto.
-220. Lettonia–Finlandia
-Nulla.
-221. Lettonia–Svezia
-Nulla.
-222. Lettonia–Regno Unito
-Senza oggetto.
-223. Lituania–Lussemburgo
-Senza oggetto.
-224. Lituania–Ungheria
-Senza oggetto.
-225. Lituania–Malta
-Senza oggetto.
-
-183
+147
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-226. Lituania–Paesi Bassi
-Senza oggetto.
-227. Lituania–Austria
-Senza oggetto.
-228. Lituania–Polonia
-Senza oggetto.
-229. Lituania–Portogallo
-Senza oggetto.
-230. Lituania–Slovenia
-Senza oggetto.
-231. Lituania–Slovacchia
-Senza oggetto.
-232. Lituania–Finlandia
-Nulla.
-233. Lituania–Svezia
-Nulla.
-234. Lituania–Regno Unito
-Senza oggetto.
-235. Lussemburgo–Ungheria
-Senza oggetto.
-236. Lussemburgo–Malta
-Senza oggetto.
-237. Lussemburgo-Paesi Bassi
+83. Lussemburgo-Paesi Bassi
 a)
 
 L’accordo del 1° novembre 1976 relativo alla rinuncia al rimborso delle spese
@@ -10478,32 +8245,18 @@ c)
 L’accordo del 20 dicembre 1978 relativo alla riscossione e al recupero dei
 contributi di sicurezza sociale.
 
-184
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-238. Lussemburgo-Austria
+84. Lussemburgo-Austria
 Accordo del 22 giugno 1995 riguardante il rimborso delle spese nel settore della
 sicurezza sociale.
-239. Lussemburgo–Polonia
+85. Lussemburgo-Portogallo
 Nulla.
-240. Lussemburgo-Portogallo
-Nulla.
-241. Lussemburgo–Slovenia
-Nulla.
-242. Lussemburgo–Slovacchia
-Senza oggetto.
-243. Lussemburgo-Finlandia
+86. Lussemburgo-Finlandia
 Rimborso – accordo del 24 febbraio 1994 a norma degli articoli 36, paragrafo 3 e 63,
 paragrafo 3 del regolamento.
-244. Lussemburgo-Svezia
+87. Lussemburgo-Svezia
 Accordo del 27 novembre 1996 sul rimborso delle spese in materia di sicurezza
 sociale.
-245. Lussemburgo-Regno Unito
+88. Lussemburgo-Regno Unito
 a)
 
 Lo scambio di lettere del 28 novembre 1975 e del 18 dicembre 1975 relativo
@@ -10523,46 +8276,10 @@ c)
 Lo scambio di lettere del 18 luglio e 27 ottobre 1983 relativo alla non applicazione dell’accordo di cui al punto a) ai lavoratori autonomi che si spostano
 tra il Lussemburgo e Gibilterra.
 
-246. Ungheria–Malta
-Senza oggetto.
-247. Ungheria–Paesi Bassi
-Nulla.
-185
+89. Paesi Bassi-Austria
+Accordo del 17 novembre 1993 sul rimborso dei costi della sicurezza sociale.
 
-0.831.109.268.11
-248. Ungheria–Austria
-Nulla.
-249. Ungheria–Polonia
-Nulla.
-250. Ungheria–Portogallo
-Senza oggetto.
-251. Ungheria–Slovenia
-Nulla.
-252. Ungheria–Slovacchia
-Nulla.
-253. Ungheria–Finlandia
-Nulla.
-254. Ungheria–Svezia
-Nulla.
-255. Ungheria–Regno Unito
-Nulla.
-256. Malta–Paesi Bassi
-Senza oggetto.
-257. Malta–Austria
-Senza oggetto.
-258. Malta–Polonia
-Senza oggetto.
-259. Malta–Portogallo
-Senza oggetto.
-260. Malta–Slovenia
-Senza oggetto.
-261. Malta–Slovacchia
-Senza oggetto.
-262. Malta–Finlandia
-Senza oggetto.
-186
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
+148
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -10570,15 +8287,7 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-263. Malta–Svezia
-Senza oggetto.
-264. Malta–Regno Unito
-Nulla.
-265. Paesi Bassi-Austria
-Accordo del 17 novembre 1993 sul rimborso dei costi della sicurezza sociale.
-266. Paesi Bassi–Polonia
-Senza oggetto.
-267. Paesi Bassi-Portogallo
+90. Paesi Bassi-Portogallo
 a)
 
 Gli articoli 33 ed 34 dell’accordo amministrativo del 9 maggio 1980.
@@ -10588,17 +8297,13 @@ b)
 L’accordo dell’11 dicembre 1987 relativo al rimborso delle prestazioni in
 natura in caso di malattia e di maternità.
 
-268. Paesi Bassi–Slovenia
-Nulla.
-269. Paesi Bassi–Slovacchia
-Nulla.
-270. Paesi Bassi-Finlandia
+91. Paesi Bassi-Finlandia
 Rimborso – accordo del 26 gennaio 1994 a norma degli articoli 36, paragrafo 3 e 63,
 paragrafo 3 del regolamento.
-271. Paesi Bassi-Svezia
+92. Paesi Bassi-Svezia
 Accordo del 28 giugno 2000 relativo al rimborso dei costi delle prestazioni in natura
 nel quadro del titolo III, capitolo 1, del regolamento.
-272. Paesi Bassi-Regno Unito
+93. Paesi Bassi-Regno Unito
 a)
 
 L’articolo 2, seconda frase dell’accordo amministrativo del 12 giugno 1956
@@ -10610,29 +8315,16 @@ Lo scambio di lettere del 25 aprile e 26 maggio 1986 relativo all’articolo 36,
 paragrafo 3 del regolamento (rimborso o rinuncia al rimborso delle spese per
 prestazioni in natura), come modificato.
 
-273. Austria–Polonia
-Nulla.
-
-187
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-274. Austria-Portogallo
+94. Austria-Portogallo
 Accordo del 16 dicembre 1998 relativo al rimborso delle spese per le prestazioni in
 natura.
-275. Austria–Slovenia
-Nulla.
-276. Austria–Slovacchia
-Senza oggetto.
-277. Austria-Finlandia
+95. Austria-Finlandia
 Accordo del 23 giugno 1994 riguardante il rimborso delle spese nel settore della
 sicurezza sociale.
-278. Austria-Svezia
+96. Austria-Svezia
 Convenzione del 22 dicembre 1993 sul rimborso dei costi nel settore della sicurezza
 sociale.
-279. Austria-Regno Unito
+97. Austria-Regno Unito
 a)
 
 Articolo 18, paragrafi 1 e 2 dell’accordo del 10 novembre 1980 per l’applicazione della convenzione sulla sicurezza sociale del 22 luglio 1980,
@@ -10645,78 +8337,39 @@ Articolo 18, paragrafo 1 di detto accordo, relativamente alle persone che
 possono invocare le prestazioni di cui al titolo III, capitolo 1 del regolamento,
 fermo restando che per i cittadini austriaci residenti in territorio austriaco e
 per i cittadini del Regno Unito residenti nel territorio del Regno Unito (ad
-eccezione di Gibilterra) il passaporto sostituisce il formulario E 111 per tutte
-le prestazioni da esso coperte.
 
-c)
-
-Accordo del 30 novembre 1994 riguardante il rimborso delle spese per le
-prestazioni di sicurezza sociale.
-
-280. Polonia–Portogallo
-Senza oggetto.
-281. Polonia–Slovenia
-Nulla.
-282. Polonia–Slovacchia
-Nulla.
-283. Polonia–Finlandia
-Senza oggetto.
-188
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-284. Polonia–Svezia
-Nulla.
-285. Polonia–Regno Unito
-Nulla.
-286. Portogallo–Slovenia
-Senza oggetto.
-287. Portogallo–Slovacchia
-Senza oggetto.
-288. Portogallo-Finlandia
-Senza oggetto.
-289. Portogallo-Svezia
-Nulla.
-290. Portogallo-Regno Unito
-Gli articoli 3 e 4 dell’allegato dell’accordo amministrativo del 31 dicembre 1981 per
-l’applicazione del protocollo relativo al trattamento medico del 15 novembre 1978.
-291. Slovenia–Slovacchia
-Nulla.
-292. Slovenia–Finlandia
-Senza oggetto.
-293. Slovenia–Svezia
-Nulla.
-294. Slovenia–Regno Unito
-Nulla.
-295. Slovacchia–Finlandia
-Senza oggetto.
-296. Slovacchia–Svezia
-Senza oggetto.
-297. Slovacchia–Regno Unito
-Nulla.
-
-189
+149
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-298. Finlandia-Svezia
+eccezione di Gibilterra) il passaporto sostituisce il formulario E 111 per tutte
+le prestazioni da esso coperte.
+c)
+
+Accordo del 30 novembre 1994 riguardante il rimborso delle spese per le
+prestazioni di sicurezza sociale.
+
+98. Portogallo-Finlandia
+Senza oggetto.
+99. Portogallo-Svezia
+Nulla.
+100. Portogallo-Regno Unito
+Gli articoli 3 e 4 dell’allegato dell’accordo amministrativo del 31 dicembre 1981 per
+l’applicazione del protocollo relativo al trattamento medico del 15 novembre 1978.
+101. Finlandia-Svezia
 Articolo 23 della convenzione nordica sulla sicurezza sociale del 15 giugno 1992:
 accordo concernente la reciproca rinuncia al rimborso a norma dell’articolo 36,
 paragrafo 3, dell’articolo 63, paragrafo 3 e dell’articolo 70, paragrafo 3 del regolamento (costi delle prestazioni in natura per malattia e maternità, infortunio sul lavoro
 e malattia professionale, e prestazioni di disoccupazione) e dell’articolo 105, paragrafo 2 del regolamento di applicazione (spese derivanti dal controllo amministrativo
 nonché degli esami medici).
-299. Finlandia-Regno Unito
+102. Finlandia-Regno Unito
 Lo scambio di lettere del 1o e del 20 giugno 1995 in merito all’articolo 36, paragrafo 3
 e all’articolo 63, paragrafo 3 del regolamento (CEE) n. 1408/71 (rimborso o rinuncia
 al rimborso delle spese per prestazioni in natura) e all’articolo 105, paragrafo 2 del
 regolamento (CEE) n. 574/72 (rinuncia al rimborso delle spese per controlli amministrativi e sanitari).
-300. Svezia-Regno Unito
+103. Svezia-Regno Unito
 L’accordo del 15 aprile 1997 riguardante l’articolo 36, paragrafo 3, e l’articolo 63,
 paragrafo 3 del regolamento (rimborso o rinuncia al rimborso delle spese delle
 prestazioni in natura) e l’articolo 105, paragrafo 2 del regolamento d’applicazione
@@ -10724,7 +8377,7 @@ prestazioni in natura) e l’articolo 105, paragrafo 2 del regolamento d’appli
 Svizzera
 Senza oggetto.
 
-190
+150
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -10732,7 +8385,7 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Allegato 619
+Allegato 617
 
 Procedura di pagamento delle prestazioni
 (Art. 4 par. 6, art. 53 par. 1 e art. 122 del regolamento di applicazione)
@@ -10742,11 +8395,9 @@ massima, tramite gli organismi di collegamento. I pagamenti correnti e vari sono
 effettuati secondo le procedure indicate nel presente allegato.
 A. Belgio
 Pagamento diretto.
-B. Repubblica Ceca
+B. Danimarca
 Pagamento diretto.
-C. Danimarca
-Pagamento diretto.
-D. Germania
+C. Germania
 1. Assicurazione pensione degli operai (invalidità, vecchiaia, morte)
 a)
 
@@ -10771,27 +8422,25 @@ Rapporti con i Paesi Bassi: pagamento tramite gli organismi di collegamento
 (applicazione congiunta degli articoli da 53 a 58 del regolamento di applicazione e delle disposizioni di cui all’allegato 5).
 
 3. Assicurazione vecchiaia per i lavoratori agricoli: pagamento diretto.
+4. Assicurazione infortuni
+a)
 
-19
+17
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
+Relazioni con l’Italia, i Paesi Bassi e il Portogallo: pagamento attraverso gli
+enti di collegamento dello Stato competente e dello Stato di residenza (ap-
 
-191
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
+
+151
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-4. Assicurazione infortuni
-a)
-
-Relazioni con l’Italia, i Paesi Bassi e il Portogallo: pagamento attraverso gli
-enti di collegamento dello Stato competente e dello Stato di residenza (applicazione congiunta degli articoli da 53 a 58 del regolamento d’applicazione
+plicazione congiunta degli articoli da 53 a 58 del regolamento d’applicazione
 e delle disposizioni di cui all’allegato 5).
-
 b)
 
 Relazioni con il Belgio, la Grecia, la Spagna, la Francia e l’Austria: pagamento attraverso l’organismo di collegamento dello Stato competente.
@@ -10801,20 +8450,17 @@ c)
 Rapporti con Danimarca, Finlandia, Irlanda, Lussemburgo, Regno Unito e
 Svezia: pagamento diretto, salvo altrimenti disposto.
 
-E. Estonia
-1. In generale: pagamento diretto.
-2. Rapporti con la Lettonia e la Lituania: pagamento tramite organismi di collegamento.
-F. Grecia
+D. Spagna
 Pagamento diretto.
-G. Spagna
-Pagamento diretto.
-H. Francia
+E. Francia
 1. Tutti i regimi, escluso quello dei marittimi: pagamento diretto.
 2. Regime dei marittimi: pagamento tramite il contabile assegnatario nello Stato
 membro in cui risiede il beneficiario.
-I. Irlanda
+F. Grecia
 Pagamento diretto.
-J. Italia
+G. Irlanda
+Pagamento diretto.
+H. Italia
 a)
 
 Lavoratori subordinati
@@ -10830,66 +8476,15 @@ b)
 
 Lavoratori autonomi: pagamento diretto
 
-K. Cipro
+I. Lussemburgo
 Pagamento diretto.
-192
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-L. Lettonia
-1. Pagamento diretto.
-2. Rapporti con la Repubblica di Estonia e la Repubblica di Lituania: pagamento
-tramite organismi di collegamento.
-M. Lituania
-1. Rapporti con Belgio, Repubblica ceca, Danimarca, Germania, Grecia, Spagna,
-Francia, Irlanda, Italia, Cipro, Lussemburgo, Ungheria, Malta, Paesi Bassi, Austria,
-Polonia, Portogallo, Slovenia, Slovacchia, Finlandia, Svezia e Regno Unito: pagamento diretto;
-2. Rapporti con l’Estonia e la Lettonia: pagamento tramite gli organismi di collegamento (applicazione congiunta degli articoli da 53 a 58 del regolamento di applicazione).
-N. Lussemburgo
-Pagamento diretto.
-O. Ungheria
-Pagamento diretto.
-P. Malta
-Pagamento diretto.
-Q. Paesi Bassi
+J. Paesi Bassi
 1. Rapporti con il Belgio, la Danimarca, la Spagna, la Francia, la Grecia, l’Irlanda,
 l’Italia, il Lussemburgo, il Portogallo ed il Regno Unito: pagamento diretto.
 2. Rapporti con la Germania: pagamento tramite gli organismi di collegamento
 (applicazione delle disposizioni di cui all’allegato 5).
-R. Austria
-Pagamento diretto.
-S. Polonia
-1. Principio generale: pagamento diretto delle prestazioni;
-2. Rapporti con la Germania in base agli accordi conclusi: pagamento tramite le
-istituzioni del luogo di residenza del beneficiario (applicazione simultanea degli
-articoli 53-58 e 77 del regolamento di applicazione e delle disposizioni elencate
-all’allegato 5).
-T. Portogallo
-Pagamento diretto.
 
-193
-
-0.831.109.268.11
-U. Slovenia
-Pagamento diretto.
-V. Slovacchia
-Pagamento diretto.
-W. Finlandia
-Pagamento diretto.
-X. Svezia
-Pagamento diretto.
-Y. Regno Unito
-Pagamento diretto.
-Svizzera
-Pagamento diretto.
-
-194
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
+152
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -10897,54 +8492,50 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Allegato 720
+K. Austria
+Pagamento diretto.
+L. Portogallo
+Pagamento diretto.
+M. Finlandia
+Pagamento diretto.
+N. Svezia
+Pagamento diretto.
+O. Regno Unito
+Pagamento diretto.
+Svizzera
+Pagamento diretto.
 
-Banche
-(Art. 4 par. 7, art. 55 par. 3 e art. 122 del regolamento di applicazione)
-A. Belgio: Nessuna
-B. Repubblica Ceca: Česká národní banka (Banca nazionale ceca), Praha
-C. Danimarca: Danmarks Nationalbank, København
-D. Germania: Deutsche Bundesbank, Frankfurt am Main
-E. Estonia: Hansapank (Banca Hansa), Tallinn
-F. Grecia: Banca di Grecia, Atene
-G. Spagna: Banco Santander, Madrid
-H. Francia: Banque de France, Paris
-I. Irlanda: Central Bank of Ireland, Dublin
-J. Italia: Banca nazionale del lavoro, Roma
-K. Cipro: Κεντρική Τράπεζα της Κύπρου (Banca centrale di Cipro) Λευκωσία
-L. Lettonia: Nulla
-M. Lituania: Hansa – LTB (Hansa – LTB), Vilnius
-N. Lussemburgo: Caisse d’Epargne, Luxembourg
-O. Ungheria: Nulla
-P. Malta: Bank Ċentrali ta Malta (Banca centrale di Malta), Valletta
-Q. Paesi Bassi: Nessuna
-R. Austria: Österreichische Nationalbank, Wien
-S. Polonia: Narodowy Bank Polski (Banca nazionale di Polonia), Warszawa
-T. Portogallo: Banco de Portogal, Lisboa
-U. Slovenia: Banka Slovenije (Banca di Slovenia), Ljubljana
-V. Slovacchia: Národná banka Slovenska (Banca nazionale di Slovacchia), Bratislava
-W. Finlandia: Leonia Pankki Oyj, Helsinki/Leonia bank Abp, Helsingfors
-X. Svezia: Nessuna
-
-20
-
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della Comunità europea, in vigore per
-la Svizzera dal 1° apr. 2006 (RU 2009 621).
-
-195
+153
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Y. Regno Unito:
+Allegato 7
+
+Banche
+(Art. 4 par. 7, art. 55 par. 3 e art. 122 del regolamento di applicazione)
+A. Belgio: Nessuna
+B. Danimarca: Danmarks Nationalbank, København
+C. Germania: Deutsche Bundesbank, Frankfurt am Main
+D. Spagna: Banco Santander, Madrid
+E. Francia: Banque de France, Paris
+F. Grecia: Banca di Grecia, Atene
+G. Irlanda: Central Bank of Ireland, Dublin
+H. Italia: Banca nazionale del lavoro, Roma
+I. Lussemburgo: Caisse d’Epargne, Luxembourg
+J. Paesi Bassi: Nessuna
+K. Austria: Österreichische Nationalbank, Wien
+L. Portogallo: Banco de Portogal, Lisboa
+M. Finlandia: Leonia Pankki Oyj, Helsinki/Leonia bank Abp, Helsingfors
+N. Svezia: Nessuna
+O. Regno Unito:
 Gran Bretagna: Bank of England, London
 Irlanda del Nord: Northern Bank Limited, Belfast
 Gibilterra: Barclays Bank, Gibraltar
 Svizzera: UBS S.A., Ginevra.
 
-196
+154
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -10952,235 +8543,48 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Allegato 821
+Allegato 8
 
 Concessione delle prestazioni familiari
-(art. 4 par. 8, art. 10bis lett. d) e art. 122 del regolamento di applicazione)
-L’articolo 10bis lettera d) del regolamento di applicazione è applicabile a:
+(Art. 4 par. 8, art. 10bis lett. d) e art. 122 del regolamento di applicazione)
+L’articolo 10bis, lettera d) del regolamento d’applicazione è applicabile a:
 A. Lavoratori subordinati e autonomi
 a)
 
-21
-
 con un periodo di riferimento della durata di un mese civile nei rapporti:
-– tra il Belgio e la Repubblica ceca,
-– tra il Belgio e la Germania,
-– tra il Belgio e la Grecia,
-– tra il Belgio e la Spagna,
-– tra il Belgio e la Francia,
-– tra il Belgio e l’Irlanda,
-– tra il Belgio e la Lituania,
-– tra il Belgio e il Lussemburgo,
-– tra il Belgio e l’Austria,
-– tra il Belgio e la Polonia,
-– tra il Belgio e il Portogallo,
-– tra il Belgio e la Slovacchia,
-– tra il Belgio e la Finlandia,
-– tra il Belgio e la Svezia,
-– tra il Belgio e il Regno Unito,
-– tra la Repubblica ceca e la Danimarca,
-– tra la Repubblica ceca e la Germania,
-– tra la Repubblica ceca e la Grecia,
-– tra la Repubblica ceca e la Spagna,
-– tra la Repubblica ceca e la Francia,
-– tra la Repubblica ceca e l’Irlanda,
-– tra la Repubblica ceca e la Lettonia,
-– tra la Repubblica ceca e la Lituania,
-– tra la Repubblica ceca e il Lussemburgo,
-– tra la Repubblica ceca e l’Ungheria,
-– tra la Repubblica ceca e Malta,
-– tra la Repubblica ceca e i Paesi Bassi,
-
-Nuovo testo giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della Comunità europea, in vigore per
-la Svizzera dal 1° apr. 2006 (RU 2009 621).
-
-197
+– tra il Belgio e la Germania
+– tra il Belgio e la Spagna
+– tra il Belgio e la Francia
+– tra il Belgio e la Grecia
+– tra il Belgio e l’Irlanda
+– tra il Belgio e il Lussemburgo
+– tra il Belgio e l’Austria
+– tra il Belgio e il Portogallo
+– tra il Belgio e la Finlandia
+– tra il Belgio e la Svezia
+– tra il Belgio e il Regno Unito
+– tra la Germania e la Spagna
+– tra la Germania e la Francia
+– tra la Germania e la Grecia
+– tra la Germania e l’Irlanda
+– tra la Germania e il Lussemburgo
+– tra la Germania e l’Austria
+– tra la Germania e la Finlandia
+– tra la Germania e il Portogallo
+– tra la Germania e la Svezia
+– tra la Germania e il Regno Unito
+– tra la Spagna e l’Austria
+– tra la Spagna e la Finlandia
+– tra la Spagna e la Svezia
+– tra la Francia e il Lussemburgo
+– tra la Francia e l’Austria
+– tra la Francia e la Finlandia
+– tra la Francia e la Svezia
+– tra l’Irlanda e l’Austria
+– tra l’Irlanda e la Svezia
+155
 
 0.831.109.268.11
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-198
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-tra la Repubblica ceca e l’Austria,
-tra la Repubblica ceca e la Polonia,
-tra la Repubblica ceca e il Portogallo,
-tra la Repubblica ceca e la Slovenia,
-tra la Repubblica ceca e la Slovacchia,
-tra la Repubblica ceca e la Finlandia,
-tra la Repubblica ceca e la Svezia,
-tra la Repubblica ceca e il Regno Unito,
-tra la Danimarca e la Lituania,
-tra la Danimarca e la Polonia,
-tra la Danimarca e la Slovacchia,
-tra la Germania e la Grecia,
-tra la Germania e la Spagna,
-tra la Germania e la Francia,
-tra la Germania e l’Irlanda,
-tra la Germania e la Lituania,
-tra la Germania e il Lussemburgo,
-tra la Germania e l’Austria,
-tra la Germania e la Polonia,
-tra la Germania e il Portogallo,
-tra la Germania e la Slovacchia,
-tra la Germania e la Finlandia,
-tra la Germania e la Svezia,
-tra la Germania e il Regno Unito,
-tra la Grecia e la Lituania,
-tra la Grecia e la Polonia,
-tra la Grecia e la Slovacchia,
-tra la Spagna e la Lituania,
-tra la Spagna e l’Austria,
-tra la Spagna e la Polonia,
-tra la Spagna e la Slovacchia,
-tra la Spagna e la Slovenia,
-tra la Spagna e la Finlandia,
-tra la Spagna e la Svezia,
-tra la Francia e la Lituania,
-tra la Francia e il Lussemburgo,
-tra la Francia e l’Austria,
-tra la Francia e la Polonia,
-tra la Francia e il Portogallo,
-tra la Francia e la Slovenia,
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-0.831.109.268.11
-
-tra la Francia e la Slovacchia,
-tra la Francia e la Finlandia,
-tra la Francia e la Svezia,
-tra l’Irlanda e la Lituania,
-tra l’Irlanda e l’Austria,
-tra l’Irlanda e la Polonia,
-tra l’Irlanda e il Portogallo,
-tra l’Irlanda e la Slovacchia,
-tra l’Irlanda e la Svezia,
-tra la Lettonia e la Lituania,
-tra la Lettonia e il Lussemburgo,
-tra la Lettonia e l’Ungheria,
-tra la Lettonia e la Polonia,
-tra la Lettonia e la Slovenia,
-tra la Lettonia e la Slovacchia,
-tra la Lettonia e la Finlandia,
-tra la Lituania e il Lussemburgo,
-tra la Lituania e l’Ungheria,
-tra la Lituania e i Paesi Bassi,
-tra la Lituania e l’Austria,
-tra la Lituania e il Portogallo,
-tra la Lituania e la Slovenia,
-tra la Lituania e la Slovacchia,
-tra la Lituania e la Finlandia,
-tra la Lituania e la Svezia,
-tra la Lituania e il Regno Unito,
-tra il Lussemburgo e l’Austria,
-tra il Lussemburgo e la Polonia,
-tra il Lussemburgo e il Portogallo,
-tra il Lussemburgo e la Slovenia,
-tra il Lussemburgo e la Slovacchia,
-tra il Lussemburgo e la Finlandia,
-tra il Lussemburgo e la Svezia,
-tra l’Ungheria e la Polonia,
-tra l’Ungheria e la Slovenia,
-tra l’Ungheria e la Slovacchia,
-tra Malta e la Slovacchia,
-tra i Paesi Bassi e l’Austria,
-199
-
-0.831.109.268.11
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -11204,55 +8608,35 @@ b)
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-tra i Paesi Bassi e la Polonia,
-tra i Paesi Bassi e la Slovacchia,
-tra i Paesi Bassi e la Finlandia,
-tra i Paesi Bassi e la Svezia,
-tra l’Austria e la Polonia,
-tra l’Austria e il Portogallo,
-tra l’Austria e la Slovenia,
-tra l’Austria e la Slovacchia,
-tra l’Austria e la Finlandia,
-tra l’Austria e la Svezia,
-tra l’Austria e il Regno Unito,
-tra la Polonia e il Portogallo,
-tra la Polonia e la Slovenia,
-tra la Polonia e la Slovacchia,
-tra la Polonia e la Finlandia,
-tra la Polonia e la Svezia,
-tra la Polonia e il Regno Unito,
-tra la Polonia e la Slovenia,
-tra il Portogallo e la Slovacchia,
-tra il Portogallo e la Finlandia,
-tra il Portogallo e la Svezia,
-tra il Portogallo e il Regno Unito,
-tra la Slovenia e la Slovacchia,
-tra la Slovenia e la Finlandia,
-tra la Slovenia e il Regno Unito,
-tra la Slovacchia e la Finlandia,
-tra la Slovacchia e la Svezia,
-tra la Slovacchia e il Regno Unito,
-tra la Finlandia e la Svezia,
-tra la Finlandia e il Regno Unito,
-tra la Svezia e il Regno Unito.
+tra il Lussemburgo e l’Austria
+tra il Lussemburgo e la Finlandia
+tra il Lussemburgo e la Svezia
+tra i Paesi Bassi e l’Austria
+tra i Paesi Bassi e la Finlandia
+tra i Paesi Bassi e la Svezia
+tra l’Austria e il Portogallo
+tra l’Austria e la Finlandia
+tra l’Austria e la Svezia
+tra l’Austria e il Regno Unito
+tra il Portogallo e la Francia
+tra il Portogallo e l’Irlanda
+tra il Portogallo e il Lussemburgo
+tra il Portogallo e la Finlandia
+tra il Portogallo e la Svezia
+tra il Portogallo e il Regno Unito
+tra la Finlandia e la Svezia
+tra la Finlandia e il Regno Unito
+tra la Svezia e il Regno Unito
 
 con un periodo di riferimento della durata di un trimestre civile nei rapporti:
-– tra la Danimarca e la Germania,
-– tra i Paesi Bassi e la Danimarca, la Germania, la Francia, il Lussemburgo, il Portogallo.
+– tra la Danimarca e la Germania
+– tra i Paesi Bassi e la Germania, la Danimarca, la Francia, il Lussemburgo, il Portogallo.
 
 B. Lavoratori autonomi
 Con un periodo di riferimento della durata di un trimestre civile nei rapporti:
 –
 
-200
-
 tra il Belgio e i Paesi Bassi.
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
 
 C. Lavoratori subordinati
 Con un periodo di riferimento della durata di un mese civile nei rapporti:
@@ -11263,13 +8647,15 @@ tra il Belgio e i Paesi Bassi.
 Svizzera
 Senza oggetto.
 
-201
+156
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Allegato 922
+Allegato 918
 
 Calcolo dei costi medi annui delle prestazioni in natura
 (Art. 4 par. 9, art. 94 par. 3 lett. a) e art. 95 par. 3 lett. a) del regolamento di applicazione)
@@ -11279,66 +8665,38 @@ Tuttavia, per l’applicazione degli articoli 94 e 95 del regolamento d’applic
 casi ai quali si applica l’articolo 35, paragrafo 2 del regolamento, il costo medio annuo
 delle prestazioni in natura è calcolato prendendo in considerazione il regime di
 assicurazione obbligatoria contro le malattie per lavoratori autonomi.
-B. Repubblica Ceca
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il sistema generale di assicurazione malattia.
-C. Danimarca
+B. Danimarca
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione i regimi istituiti dalla legge sul servizio sanitario pubblico, dalla legge sul
 servizio ospedaliero e, per quanto riguarda il costo delle prestazioni di riadattamento,
 dalla legge sull’assistenza sociale.
-D. Germania
+C. Germania
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il regime generale.
-E. Estonia
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione i servizi medici finanziati dal Fondo estone di assicurazione malattia.
+D. Spagna
+Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni fornite dal sistema nazionale di sanità della Spagna.
+E. Francia
+Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il regime generale della sicurezza sociale.
 F. Grecia
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il regime generale della sicurezza sociale gestito dall’Istituto di assicurazioni
 sociali (IKA).
-G. Spagna
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni fornite dal sistema nazionale di sanità della Spagna.
-22
+G. Irlanda
+Il costo annuo medio delle prestazioni in natura sarà calcolato prendendo in considerazione le prestazioni in natura (servizi sanitari) fornite dagli Health Bo18
 
-202
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-H. Francia
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il regime generale della sicurezza sociale.
-I. Irlanda
-Il costo annuo medio delle prestazioni in natura sarà calcolato prendendo in considerazione le prestazioni in natura (servizi sanitari) fornite dagli Health Boards/Authority menzionati all’allegato 2, in conformità con le disposizioni degli
-Health Acts dal 1947 al 1970.
-J. Italia
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dal servizio sanitario nazionale in Italia.
-K. Cipro
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dai servizi sanitari pubblici di Cipro.
-L. Lettonia
-Il costo medio annuo delle prestazioni è calcolato prendendo in considerazione le
-prestazioni in natura (servizi sanitari) concesse dall’Agenzia statale per l’assicurazione obbligatoria contro le malattie.
-M. Lituania
-Il calcolo del costo medio annuo delle prestazioni in natura è basato sulle disposizioni
-della legge sull’assicurazione malattia.
-N. Lussemburgo
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione l’insieme delle casse malattia e l’Unione delle casse malattia.
-O. Ungheria
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il sistema generale di assicurazione malattia e le spese di assistenza sanitaria per
-le prestazioni concesse in conformità delle disposizioni della legge sulla sanità.
-P. Malta
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dal sistema sanitario nazionale.
-
-203
+157
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Q. Paesi Bassi
+ards/Authority menzionati all’allegato 2, in conformità con le disposizioni degli
+Health Acts dal 1947 al 1970.
+H. Italia
+Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dal servizio sanitario nazionale in Italia.
+I. Lussemburgo
+Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione l’insieme delle casse malattia e l’Unione delle casse malattia.
+J. Paesi Bassi
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il regime generale della sicurezza sociale.
 Tuttavia, si applica una riduzione per tenere conto degli effetti:
 1.
@@ -11350,7 +8708,7 @@ dell’assicurazione invalidità (Arbeidsongeschiktheidsverzekering, WAO)
 dell’assicurazione per spese speciali di malattia (verzekering tegen bijzondere
 ziektekosten, AWBZ).
 
-R. Austria
+K. Austria
 Il costo annuo medio delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni fornite dalle seguenti istituzioni:
 1.
 
@@ -11370,21 +8728,15 @@ e la Wirtschaftskammer Österreich
 
 Fonds zur Mitfinanzierung der In-vitro-Fertilisation, Vienna.
 
-S. Polonia
-Il costo medio annuo delle prestazioni mediche in natura è calcolato prendendo in
-considerazione le prestazioni concesse dal regime nazionale di assicurazione malattia.
-T. Portogallo
+L. Portogallo
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dai servizi sanitari ufficiali.
-U. Slovenia
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione il programma generale di assistenza sanitaria.
-V. Slovacchia
-Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le spese di assistenza sanitaria nel quadro del regime di assicurazione malattia.
-W. Finlandia
+M. Finlandia
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione i regimi di sanità pubblica e i servizi ospedalieri, i rimborsi nell’ambito
 dell’assicurazione malattia, nonché i servizi di riabilitazione prestati da Kansaneläkelaitos – Folkpensionsanstalten, Helsinki.
-X. Svezia
+N. Svezia
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dal regime nazionale della previdenza sociale.
-204
+
+158
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -11392,19 +8744,19 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Y. Regno Unito
+O. Regno Unito
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dal servizio nazionale della sanità nel Regno Unito.
 Svizzera
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dagli assicuratori conformemente alle disposizioni
 della legislazione federale sull’assicurazione malattia.
 
-205
+159
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Allegato 1023
+Allegato 1019
 
 Istituzioni e organismi designati dalle autorità competenti
 (Art. 4 par. 10 del regolamento di applicazione)
@@ -11437,16 +8789,14 @@ Sociale Zaken
 4. Per l’applicazione dell’articolo 17 del regolamento e:
 –
 
-23
+19
 
-206
+160
 
 dell’articolo 11, paragrafo 1, lettera b) del regolamento d’applicazione: Ministère des affaires sociales, de la santé publique et de l’environnement; administration de la sécurité sociale, service des relations internationales, Bruxelles
 
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della CE (RU 2009 621) e giusta la
-Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006, in vigore per la Svizzera
-il 6 lug. 2006 (RU 2008 4273).
+Aggiornato giusta la Dec. n. 1/2006 del Comitato misto UE-Svizzera del 6 lug. 2006,
+in vigore per la Svizzera il 6 lug. 2006 (RU 2008 4273).
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -11498,32 +8848,18 @@ zeelieden ter koopvaardij, Antwerpen
 
 7. Per l’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione:
 Institut national d’assurance maladie-invalidité – Rijksinstituut voor ziekteen invaliditeitsverzekering, Bruxelles.
-B. Repubblica Ceca
-1. Ai fini dell’applicazione dell’articolo 14, paragrafo 1, lettera b) e dell’articolo 17
-del regolamento e dell’articolo 10 lettera b), dell’articolo 11, paragrafo 1, dell’articolo
-11bis, paragrafo 1, dell’articolo 12, lettera a), dell’articolo 13, paragrafi 2 e 3,
-dell’articolo 14, paragrafi 1, 2 e 3, dell’articolo 80, paragrafo 2, dell’articolo 81 e
-dell’articolo 85, paragrafo 2 del regolamento di applicazione: Česká správa sociálního
-zabezpečení (Amministrazione ceca della sicurezza sociale), Praha;
+B. Danimarca
+1. Per l’applicazione dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1,
+dell’articolo 12bis, dell’articolo 13, paragrafi 2 e 3, e dell’articolo 14, paragrafi 1, 2 e
+3, del regolamento d’attuazione: Den Sociale Sikringsstyrelse (Direzione della
+sicurezza sociale) Copenaghen.
 
-207
+161
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-2. Ai fini dell’applicazione dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1,
-dell’articolo 82, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione: Autorità municipale (organo amministrativo) in base al luogo in cui
-vivono i familiari;
-3. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione (in connessione con il rimborso dei costi per le prestazioni in natura conformemente agli articoli 36 e 63 del regolamento): Centrum mezistátních úhrad
-(Centro dei rimborsi internazionali), Praha;
-4. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione (in connessione con il rimborso delle prestazioni di disoccupazione conformemente all’articolo 70 del regolamento): Ministerstvo práce a sociálních vĕcí –
-Správa služeb zamĕstnanosti (Ministero del lavoro e degli affari sociali – Amministrazione dei servizi per l’impiego), Praha.
-C. Danimarca
-1. Per l’applicazione dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1,
-dell’articolo 12bis, dell’articolo 13, paragrafi 2 e 3, e dell’articolo 14, paragrafi 1, 2 e
-3, del regolamento d’attuazione: Den Sociale Sikringsstyrelse (Direzione della
-sicurezza sociale) Copenaghen.
 Per l’applicazione dell’articolo 113, paragrafo 2, del regolamento d’attuazione:
 Indenrigs- og Sundhedsministeriet (ministero degli Affari interni e della salute),
 Copenaghen
@@ -11548,14 +8884,6 @@ b)
 
 rimborsi in virtù dell’articolo 70, paragrafo 2, del regolamento: Arbejdsdirektoratet (Direzione del lavoro), Copenaghen
 
-208
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 7. Per l’applicazione dell’articolo 110 del regolamento di applicazione:
 a)
 
@@ -11573,13 +8901,21 @@ d)
 
 Prestazioni in virtù del capitolo 6 del titolo III del regolamento: Arbejdsdirektoratet (Direzione del lavoro), Copenaghen
 
-D. Germania
+C. Germania
 1. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
 a)
+
+162
 
 Secondo la natura dell’ultima attività esercitata: Istituzioni di assicurazione
 pensione degli operai e degli impiegati, indicate nell’allegato 2 secondo i vari
 Stati membri
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
 
 b)
 
@@ -11614,15 +8950,7 @@ all’articolo 17 del regolamento, in relazione all’articolo 12bis del regolam
 di applicazione:
 i) persona iscritta all’assicurazione malattia: Istituzione presso la quale è
 iscritta questa assicurazione
-
-209
-
-0.831.109.268.11
-ii)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-persona non iscritta all’assicurazione malattia:
+ii) persona non iscritta all’assicurazione malattia:
 – impiegati: Bundesversicherungsanstalt für Angestellte, Berlin
 – operai: l’istituzione competente di assicurazione pensioni degli
 operai
@@ -11637,6 +8965,12 @@ trova l’ultimo luogo di residenza o di dimora del lavoratore nella Repubblica 
 di Germania oppure, se il lavoratore non è stato residente e non ha dimorato nella
 Repubblica federale di Germania mentre vi esercitava un’attività: Arbeitsamt nella
 cui circoscrizione si trova l’ultimo luogo di occupazione del lavoratore nella Repubblica federale di Germania
+163
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 6. Per l’applicazione dell’articolo 85, paragrafo 2 del regolamento di applicazione:
 Arbeitsamt nella cui circoscrizione si trova l’ultimo luogo di occupazione del lavoratore
 7. Per l’applicazione dell’articolo 91, paragrafo 2 del regolamento di applicazione:
@@ -11667,19 +9001,11 @@ dell’articolo 75 del regolamento e dell’articolo 102, paragrafo 2 del regola
 9. Per l’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione:
 a)
 
-210
-
 Rimborsi di prestazioni in natura indebitamente corrisposte a lavoratori su
 presentazione dell’attestato di cui all’articolo 20, paragrafo 2 del regolamento
 di applicazione: Deutsche Verbindungstelle Krankenversicherung – Ausland,
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 Bonn per mezzo del fondo di compensazione di cui all’allegato VI del regolamento, punto C, paragrafo 5
+
 b)
 
 Rimborso delle prestazioni in natura erogate indebitamente a lavoratori su
@@ -11688,27 +9014,134 @@ presentazione dell’attestato previsto dall’articolo 62, paragrafo 2 del rego
 10. Per l’applicazione dell’articolo 14quinquies, paragrafo 3 del regolamento: L’istituzione cui sono versati i contributi dell’assicurazione pensione o, qualora la domanda
 sia presentata simultaneamente alla domanda di pensione o dopo di essa, l’istituzione
 incaricata di istruire tale domanda di pensione
-E. Estonia
-1. Ai fini dell’applicazione dell’articolo 14quater e dell’articolo 14quinquies, paragrafo 3
-del regolamento e dell’articolo 6, paragrafo 1, dell’articolo 10ter, dell’articolo 11,
-paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 12bis, dell’articolo 13,
-paragrafi 2 e 3, dell’articolo 14, paragrafi 1, 2 e 3, dell’articolo 38, paragrafo 1,
-dell’articolo 70, paragrafo 1, dell’articolo 82, paragrafo 2 e dell’articolo 86, paragrafo
-2 del regolamento di applicazione: Sotsiaalkindlustusamet (Comitato delle assicurazioni sociali), Tallinn.
-2. Ai fini dell’applicazione dell’articolo 17 del regolamento e dell’articolo 8 e
-dell’articolo 113, paragrafo 2 del regolamento di applicazione: Eesti Haigekassa
-(Fondo estone di assicurazione malattia), Tallinn.
-3. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione:
+D. Spagna
+1. Per l’applicazione dell’articolo 17 del regolamento a casi singoli e per l’applicazione dell’articolo 6, paragrafo 1 (fatta eccezione per la convenzione speciale dei
+lavoratori marittimi con l’Istituto sociale della marina), dell’articolo 11, paragrafo 1,
+degli articoli 11bis e 12bis, dell’articolo 13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1–3 e dell’articolo 109 del regolamento d’applicazione: Tesorería General de la
+Seguridad Social
+164
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+2. Per l’applicazione dell’articolo 102, paragrafo 2 (salvo per quanto concerne i
+lavoratori del mare e le indennità di disoccupazione), dell’articolo 110 e dell’articolo 113, paragrafo 2 del regolamento d’applicazione: Instituto Nacional de la
+Seguridad Social, Madrid
+3. Per l’applicazione dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1,
+dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione, salvo per quanto concerne i lavoratori del mare e per gli ultimi due articoli
+citati, salvo per le persone appartenenti al regime speciale per il personale militare:
+Direcciones Provinciales del Instituto Nacional de la Seguridad Social
+4. Per l’applicazione dell’articolo 6, paragrafo 1 (Convenzione speciale per i lavoratori del mare), dell’articolo 38, paragrafo 1 (per quanto concerne i lavoratori del
+mare), dell’articolo 70, paragrafo 1, dell’articolo 80, paragrafo 2, dell’articolo 81,
+dell’articolo 82, paragrafo 2, dell’articolo 85, paragrafo 2, dell’articolo 86, paragrafo 2 e dell’articolo 102, paragrafo 2 (fatte salve le indennità di disoccupazione) del
+regolamento d’applicazione: Direcciones Provinciales del Instituto Social de la
+Marina
+5. Per l’applicazione dell’articolo 102, paragrafo 2, per quanto concerne le indennità
+di disoccupazione: Instituto Nacional de Empleo, Madrid
+6. Per l’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81, dell’articolo 82,
+paragrafo 2 del regolamento d’applicazione per quanto concerne le indennità di
+disoccupazione, salvo per quanto concerne i lavoratori del mare: Direcciones Provinciales del Instituto Nacional de Empleo
+7. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento d’applicazione riguardo agli assegni familiari per persone
+soggette al regime speciale per il personale militare: La Dirección General de Personal del Ministerio de Defensa
+8. Regimi speciali per impiegati statali:
+Per l’applicazione degli articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del
+regolamento di applicazione: Mutualidad General de Funcionarios Civiles del Estado,
+Servicios Centrales, Madrid
+9. Regime speciale per gli ufficiali delle forze armate: Per l’applicazione degli
+articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del regolamento di applicazione: Instituto Social de las Fuerzas Armadas, Madrid
+10. Regime speciale per i funzionari del sistema giudiziario: Per l’applicazione degli
+articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del regolamento di applicazione: Mutualidad General Judicial, Madrid
+
+165
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+E. Francia
+1. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
+Direction régionale de la sécurité sociale
+2. Per l’applicazione dell’articolo 11, paragrafo 1, lettera a) e articolo 12bis del
+regolamento d’applicazione:
 a)
 
-malattia, maternità, infortuni sul lavoro e malattie professionali: Eesti Haigekassa (Fondo estone di assicurazione malattia), Tallinn;
+Territorio metropolitano:
+i) regime generale: Caisse primaire d’assurance maladie
+ii) regime agricolo: Caisse de mutualité sociale agricole
+iii) regime minerario: Société de secours minière
+iv) regime dei marittimi: Section de la Caisse de retraite des marins du
+quartier des affaires maritimes
 
 b)
 
-disoccupazione: Eesti Töötukassa (Fondo estone di assicurazione disoccupazione), Tallinn.
+Dipartimenti d’oltermare:
+i) in generale: Caisse générale de sécurité sociale
+ii) per i marittimi: Section de la Caisse de retraite des marins du quartier des
+affaires maritimes
 
-4. Ai fini dell’applicazione dell’articolo 109 del regolamento di applicazione:
-Maksuamet (Ufficio tributario), Tallinn.
+3. Per l’applicazione dell’articolo 11bis, paragrafo 1, e dell’articolo 12bis del regolamento d’applicazione: Caisses mutuelles régionales
+4. Per l’applicazione dell’articolo 13, paragrafi 2 e 3 e dell’articolo 14, paragrafo 3
+del regolamento di applicazione: Caisse primaire d’assurance maladie de la région
+parisienne
+4bis. Per l’applicazione dell’articolo 14quater del regolamento e dell’articolo 12bis,
+paragrafi 7 e 8 del regolamento di applicazione:
+a)
+
+Articolo 12bis, paragrafo 7 del regolamento di applicazione:
+i) attività subordinata in Francia e attività autonoma non agricola in un
+altro Stato membro: Caisse mutuelle régionale
+ii) attività subordinata in Francia e attività autonoma agricola in un altro
+Stato membro: Caisse de mutualité sociale agricole
+
+b)
+
+Articolo 12bis, paragrafo 8 del regolamento di applicazione:
+i) attività autonoma non agricola in Francia: Caisse mutuelle régionale
+ii) attività autonoma agricola in Francia: Caisse de mutualité sociale agricole
+
+c)
+
+Nel caso di un’attività autonoma, non agricola in Francia e subordinata in
+Lussemburgo: il modulo E 101 deve essere trasmesso al lavoratore interessato
+che lo presenta alla cassa mutua regionale.
+
+5. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
+paragrafo 1, lettera b), e dell’articolo 17 del regolamento: Centre de sécurité sociale
+des travailleurs migrants, Paris
+
+166
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+6. Per l’applicazione degli articoli 80 e 81, dell’articolo 82, paragrafo 2 e dell’articolo
+85, paragrafo 2 del regolamento di applicazione: Direction départementale du travail
+et de la main-d’œuvredel luogo dove è stata esercitata l’occupazione per la quale è
+richiesto l’attestato
+Sezione locale dell’Ufficio nazionale di collocamento
+Amministrazione comunale del luogo di residenza dei familiari
+7. Per l’applicazione dell’articolo 84 del regolamento di applicazione:
+a)
+
+disoccupazione completa: Association pour l’emploi dans l’industrie et le
+commerce (Assédic) del luogo di residenza dell’interessato
+
+b)
+
+disoccupazione parziale: Direction départementale du travail et de la
+main-d’œuvre del luogo di occupazione dell’interessato
+
+8. Per l’applicazione congiunta degli articoli 36 e 63 del regolamento e dell’articolo 102, paragrafo 2 del regolamento di applicazione:
+Centre de sécurité sociale des travailleurs migrants, Paris
+Association pour l’emploi dans l’industrie et le commerce (Assédic)
+9. Per l’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione:
+Centre de sécurité sociale des travailleurs migrants, Paris
 F. Grecia
 1. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
 Istituto di assicurazioni sociali (IKA), Atene
@@ -11724,16 +9157,8 @@ b)
 dell’articolo 14, paragrafo 2, lettera b) e degli accordi basati sull’articolo 17
 del regolamento, in collegamento con l’articolo 12bis del regolamento
 d’applicazione:
-211
-
-0.831.109.268.11
-i)
-ii)
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-in generale: Istituto di assicurazioni sociali (IKA), Atene
-per i marittimi: Cassa pensioni marittimi (NAT), Pireo
+i) in generale: Istituto di assicurazioni sociali (IKA), Atene
+ii) per i marittimi: Cassa pensioni marittimi (NAT), Pireo
 
 3. Per l’applicazione:
 a)
@@ -11748,7 +9173,12 @@ dell’articolo 14bis, paragrafo 2, dell’articolo 14quater e degli accordi bas
 sull’articolo 17 del regolamento, in collegamento con l’articolo 12bis del
 regolamento d’applicazione
 
+167
+
+0.831.109.268.11
 c)
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 dell’articolo 13, paragrafi 2 e 3 e dell’articolo 14, paragrafi 1 e 2 del regolamento d’applicazione:
 i) per i lavoratori subordinati: Istituto di assicurazioni sociali (IKA), Atene
@@ -11786,15 +9216,6 @@ per i marittimi: Cassa pensione marittimi (NAT), Pireo
 5. Per l’applicazione dell’articolo 80, paragrafo 2, dell’articolo 82, paragrafo 2, e
 dell’articolo 85, paragrafo 2 del regolamento d’applicazione: Ente per l’occupazione
 della manodopera (OAEDI), Glyfada
-
-212
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 6. Per l’applicazione dell’articolo 81 del regolamento d’applicazione: Istituto di
 assicurazioni sociali (IKA), Atene
 7. Per l’applicazione dell’articolo 102, paragrafo 2 del regolamento d’applicazione:
@@ -11810,13 +9231,23 @@ per le prestazioni ai marittimi: Casa del marinaio, Pireo
 c)
 
 altre prestazioni:
-i) lavoratori dipendenti, autonomi e impiegati degli enti locali: Istituzioni
+
+168
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+i)
+
+lavoratori dipendenti, autonomi e impiegati degli enti locali: Istituzioni
 d’assicurazione sociale, Atene
 ii) funzionari: Ministero della sanità e della protezione sociale, Atene
 iii) militari in attività: Ministero della difesa nazionale, Atene
 iv) militari in servizio nella Guardia portuale: Ministero della Marina mercantile, il Pireo
 v) studenti AEI e TEI: Ministero della pubblica istruzione e dei culti, Atene
-
 8. Per l’applicazione dell’articolo 110 del regolamento d’applicazione:
 a)
 
@@ -11840,135 +9271,7 @@ b)
 
 per le rimanenti prestazioni: Istituto di assicurazioni sociali (IKA), Atene
 
-G. Spagna
-1. Per l’applicazione dell’articolo 17 del regolamento a casi singoli e per l’applicazione dell’articolo 6, paragrafo 1 (fatta eccezione per la convenzione speciale dei
-lavoratori marittimi con l’Istituto sociale della marina), dell’articolo 11, paragrafo 1,
-degli articoli 11bis e 12bis, dell’articolo 13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1–3 e dell’articolo 109 del regolamento d’applicazione: Tesorería General de la
-Seguridad Social
-2. Per l’applicazione dell’articolo 102, paragrafo 2 (salvo per quanto concerne i
-lavoratori del mare e le indennità di disoccupazione), dell’articolo 110 e dell’articolo 113, paragrafo 2 del regolamento d’applicazione: Instituto Nacional de la
-Seguridad Social, Madrid
-3. Per l’applicazione dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1,
-dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione, salvo per quanto concerne i lavoratori del mare e per gli ultimi due articoli
-citati, salvo per le persone appartenenti al regime speciale per il personale militare:
-Direcciones Provinciales del Instituto Nacional de la Seguridad Social
-213
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-4. Per l’applicazione dell’articolo 6, paragrafo 1 (Convenzione speciale per i lavoratori del mare), dell’articolo 38, paragrafo 1 (per quanto concerne i lavoratori del
-mare), dell’articolo 70, paragrafo 1, dell’articolo 80, paragrafo 2, dell’articolo 81,
-dell’articolo 82, paragrafo 2, dell’articolo 85, paragrafo 2, dell’articolo 86, paragrafo 2 e dell’articolo 102, paragrafo 2 (fatte salve le indennità di disoccupazione) del
-regolamento d’applicazione: Direcciones Provinciales del Instituto Social de la
-Marina
-5. Per l’applicazione dell’articolo 102, paragrafo 2, per quanto concerne le indennità
-di disoccupazione: Instituto Nacional de Empleo, Madrid
-6. Per l’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81, dell’articolo 82,
-paragrafo 2 del regolamento d’applicazione per quanto concerne le indennità di
-disoccupazione, salvo per quanto concerne i lavoratori del mare: Direcciones Provinciales del Instituto Nacional de Empleo
-7. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento d’applicazione riguardo agli assegni familiari per persone
-soggette al regime speciale per il personale militare: La Dirección General de Personal del Ministerio de Defensa
-8. Regimi speciali per impiegati statali:
-Per l’applicazione degli articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del
-regolamento di applicazione: Mutualidad General de Funcionarios Civiles del Estado,
-Servicios Centrales, Madrid
-9. Regime speciale per gli ufficiali delle forze armate: Per l’applicazione degli
-articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del regolamento di applicazione: Instituto Social de las Fuerzas Armadas, Madrid
-10. Regime speciale per i funzionari del sistema giudiziario: Per l’applicazione degli
-articoli 14e, 14f e 17 del regolamento e dell’articolo 12b del regolamento di applicazione: Mutualidad General Judicial, Madrid
-H. Francia
-1. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
-Direction régionale de la sécurité sociale
-2. Per l’applicazione dell’articolo 11, paragrafo 1, lettera a) e articolo 12bis del
-regolamento d’applicazione:
-a)
-
-Territorio metropolitano:
-i) regime generale: Caisse primaire d’assurance maladie
-ii) regime agricolo: Caisse de mutualité sociale agricole
-iii) regime minerario: Société de secours minière
-iv) regime dei marittimi: Section de la Caisse de retraite des marins du
-quartier des affaires maritimes
-
-b)
-
-Dipartimenti d’oltermare:
-i) in generale: Caisse générale de sécurité sociale
-
-214
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-ii)
-
-0.831.109.268.11
-
-per i marittimi: Section de la Caisse de retraite des marins du quartier des
-affaires maritimes
-
-3. Per l’applicazione dell’articolo 11bis, paragrafo 1, e dell’articolo 12bis del regolamento d’applicazione: Caisses mutuelles régionales
-4. Per l’applicazione dell’articolo 13, paragrafi 2 e 3 e dell’articolo 14, paragrafo 3
-del regolamento di applicazione: Caisse primaire d’assurance maladie de la région
-parisienne
-4bis. Per l’applicazione dell’articolo 14quater del regolamento e dell’articolo 12bis,
-paragrafi 7 e 8 del regolamento di applicazione:
-a)
-
-Articolo 12bis, paragrafo 7 del regolamento di applicazione:
-i) attività subordinata in Francia e attività autonoma non agricola in un
-altro Stato membro: Caisse mutuelle régionale
-ii) attività subordinata in Francia e attività autonoma agricola in un altro
-Stato membro: Caisse de mutualité sociale agricole
-
-b)
-
-Articolo 12bis, paragrafo 8 del regolamento di applicazione:
-i) attività autonoma non agricola in Francia: Caisse mutuelle régionale
-ii) attività autonoma agricola in Francia: Caisse de mutualité sociale agricole
-
-c)
-
-Nel caso di un’attività autonoma, non agricola in Francia e subordinata in
-Lussemburgo: il modulo E 101 deve essere trasmesso al lavoratore interessato
-che lo presenta alla cassa mutua regionale.
-
-5. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
-paragrafo 1, lettera b), e dell’articolo 17 del regolamento: Centre de sécurité sociale
-des travailleurs migrants, Paris
-6. Per l’applicazione degli articoli 80 e 81, dell’articolo 82, paragrafo 2 e dell’articolo
-85, paragrafo 2 del regolamento di applicazione: Direction départementale du travail
-et de la main-d’œuvredel luogo dove è stata esercitata l’occupazione per la quale è
-richiesto l’attestato
-Sezione locale dell’Ufficio nazionale di collocamento
-Amministrazione comunale del luogo di residenza dei familiari
-7. Per l’applicazione dell’articolo 84 del regolamento di applicazione:
-a)
-
-disoccupazione completa: Association pour l’emploi dans l’industrie et le
-commerce (Assédic) del luogo di residenza dell’interessato
-
-b)
-
-disoccupazione parziale: Direction départementale du travail et de la
-main-d’œuvre del luogo di occupazione dell’interessato
-
-8. Per l’applicazione congiunta degli articoli 36 e 63 del regolamento e dell’articolo 102, paragrafo 2 del regolamento di applicazione:
-Centre de sécurité sociale des travailleurs migrants, Paris
-Association pour l’emploi dans l’industrie et le commerce (Assédic)
-
-215
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-9. Per l’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione:
-Centre de sécurité sociale des travailleurs migrants, Paris
-I. Irlanda
+G. Irlanda
 1. Per l’applicazione degli articoli 14quater e 17 del regolamento, dell’articolo 6,
 paragrafo 1, dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo
 12bis, dell’articolo 13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1, 2 e 3, dell’articolo
@@ -11998,6 +9301,12 @@ degli Affari sociali e delle questioni relative alla famiglia)
 b)
 
 Per l’applicazione dell’articolo 110 (per le prestazioni in natura) e 113, paragrafo 2, del regolamento d’attuazione:
+169
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 Eastern Regional Health Authority, Dublin 20,
 Midland Health Board, Tullamore, County Offaly,
 Mid-Western Health Board Limerick,
@@ -12006,8 +9315,7 @@ North-Western Health Board, Manorhamilton, County Leitrim,
 South Eastern Health Board, Kilkenny,
 Southern Health Board, Cork,
 Western Health Board, Galway
-
-J. Italia
+H. Italia
 1. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
 Ministero del lavoro e della previdenza sociale, Roma
 2. Per l’applicazione dell’articolo 11, paragrafo 1, dell’articolo 13, paragrafi 2 e 3 e
@@ -12021,14 +9329,6 @@ per i medici: Ente nazionale di previdenza ed assistenza medici
 –
 
 per i farmacisti: Ente nazionale di previdenza ed assistenza farmacisti
-
-216
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
 
 –
 
@@ -12077,6 +9377,14 @@ Istituto nazionale della previdenza sociale, sedi provinciali
 paragrafo 2, dell’articolo 85, paragrafo 2, dell’articolo 88 e dell’articolo 91, paragrafo
 2 del regolamento di applicazione: Istituto nazionale della previdenza sociale, sedi
 provinciali
+170
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
 6. Per l’applicazione dell’articolo 102, paragrafo 2, del regolamento di applicazione:
 a)
 
@@ -12107,113 +9415,7 @@ i) prestazioni in natura: Ministero della sanità, Roma
 ii) protesi e grandi apparecchi: Istituto nazionale per l’assicurazione contro
 gli infortuni sul lavoro, Roma
 
-217
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-K. Cipro
-1. Ai fini dell’applicazione dell’articolo 14quater, dell’articolo 14quinquies, paragrafo 3 e
-dell’articolo 17 del regolamento e dell’articolo 6, paragrafo 1, dell’articolo 10ter,
-dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 12bis,
-dell’articolo 13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1, 2 e 3, dell’articolo 38,
-paragrafo 1, dell’articolo 70, paragrafo 1, dell’articolo 80, paragrafo 2, dell’articolo 81, dell’articolo 82, paragrafo 2, dell’articolo 85, paragrafo 2, dell’articolo 86,
-paragrafo 2, dell’articolo 91, paragrafo 2 e dell’articolo 109 del regolamento di
-applicazione: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και
-Κοινωνικών Ασφαλίσεων (Dipartimento delle assicurazioni sociali, Ministero del
-lavoro e delle assicurazioni sociali), Λευκωσία
-2. Ai fini dell’applicazione dell’articolo 8, dell’articolo 102, paragrafo 2 e
-dell’articolo 110 del regolamento di applicazione (per prestazioni in denaro): Τμήμα
-Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και Κοι- νωνικών Ασφαλίσεων
-(Dipartimento delle assicurazioni sociali, Ministero del lavoro e delle assicurazioni
-sociali), Λευκωσία
-3. Ai fini dell’applicazione dell’articolo 8, dell’articolo 102, paragrafo 2,
-dell’articolo 110 e dell’articolo 113, paragrafo 2 del regolamento di applicazione (per
-le prestazioni in natura) e degli articoli 36 e 63 del regolamento: Υπουργείο Υγείας
-(Ministero della sanità), Λευκωσία.
-L. Lettonia
-Ai fini dell’applicazione
-a)
-
-dell’articolo 14, paragrafo 1, dell’articolo 14bis, paragrafi 1 e 4, dell’articolo 14ter, paragrafo 1, dell’articolo 14quinquies, paragrafo 3 e dell’articolo 17
-del regolamento: Valsts sociālās apdrošināšanas aģentūra (Agenzia statale
-delle assicurazioni sociali), Rīga.
-
-b)
-
-dell’articolo 10ter, dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1, 2 e 3,
-dell’articolo 82, paragrafo 2 e dell’articolo 109 del regolamento di applicazione: Valsts sociālās apdrošināšanas aģentūra (Agenzia statale delle assicurazioni sociali), Rīga.
-
-c)
-
-dell’articolo 102, paragrafo 2 del regolamento di applicazione (in connessione
-con gli articoli 36 e 63 del regolamento): Valsts obligātās veselības
-apdrošināšanas aģentūra (Agenzia statale per l’assicurazione obbligatoria
-contro le malattie), Rīga.
-
-d)
-
-dell’articolo 70, paragrafo 2 del regolamento: Valsts sociālās apdrošināšanas
-aģentūra (Agenzia statale delle assicurazioni sociali), Rīga.
-
-M. Lituania
-1. Ai fini dell’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
-paragrafo 1, lettera b), dell’articolo 14ter, paragrafi 1 e 2, dell’articolo 14quinquies,
-paragrafo 3 e dell’articolo 17 del regolamento e dell’articolo 6, paragrafo 1,
-dell’articolo 10ter, dell’articolo 11, paragrafo 1, degli articoli 11bis e 12bis, dell’articolo
-218
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-13, paragrafi 2 e 3, dell’articolo 14, paragrafi 1 e 2, dell’articolo 85, paragrafo 2 e
-dell’articolo 91, paragrafo 2 del regolamento di applicazione: Valstybinio socialinio
-draudimo fondo valdyba (Comitato del fondo statale per le assicurazioni sociali),
-Vilnius.
-2. Ai fini dell’applicazione dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1
-e dell’articolo 86, paragrafo 2 del regolamento di applicazione: Seniūnijos pagal
-asmens gyvenamąją vietą (Uffici municipali in base alla residenza della persona).
-3. Ai fini dell’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81 e
-dell’articolo 82, paragrafo 2 del regolamento di applicazione: Respublikinė darbo
-birža (Ufficio nazionale del lavoro), Vilnius.
-4. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione:
-a)
-
-rimborsi ai sensi degli articoli 36 e 63 del regolamento: Valstybinė ligonių
-kasa (Fondo statale per i pazienti), Vilnius;
-
-b)
-
-rimborsi ai sensi dell’articolo 70, paragrafo 2: Respublikinė darbo birža
-(Ufficio nazionale del lavoro), Vilnius.
-
-5. Ai fini dell’applicazione dell’articolo 110 del regolamento di applicazione:
-a)
-
-prestazioni in natura ai sensi dei capitoli 1 e 4 del titolo III del regolamento:
-Valstybinė ligoniu˛ kasa (Fondo statale per i pazienti), Vilnius;
-
-b)
-
-prestazioni in denaro ai sensi dei capitoli da 1 a 4 e 8 del titolo III del regolamento: Valstybinio socialinio draudimo fondo valdyba (Comitato del fondo
-statale per le assicurazioni sociali), Vilnius;
-
-c)
-
-prestazioni in denaro ai sensi del capitolo 6 del titolo III del regolamento:
-Respublikinė darbo birža (Ufficio nazionale del lavoro), Vilnius;
-
-d)
-
-prestazioni in denaro ai sensi dei capitoli 5 e 7 del titolo III del regolamento:
-Savivaldybių socialinės paramos skyriai (Dipartimenti municipali di assistenza sociale).
-
-6. Ai fini dell’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione: Valstybinė ligoniu˛ kasa (Fondo statale per i pazienti), Vilnius.
-N. Lussemburgo
+I. Lussemburgo
 1. Per l’applicazione dell’articolo 14quinquies, paragrafo 3 del regolamento: Autorità
 competente a seconda del tipo di attività professionale esercitata
 2. Per l’applicazione dell’articolo 6, paragrafo 1 del regolamento d’applicazione:
@@ -12222,13 +9424,6 @@ esercitata da ultimo nel Granducato
 3. Per l’applicazione dell’articolo 11, paragrafo 1, dell’articolo 11bis, dell’articolo 13,
 paragrafi 2 e 3, e dell’articolo 14, paragrafi 1, 2 e 3 del regolamento di applicazione:
 Centre commun de la sécurité sociale, Lussemburgo
-
-219
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
 4. Per l’applicazione degli articoli 10ter e 12bis del regolamento d’applicazione:
 Centre commun de la sécurité sociale, Luxembourg
 5. Per l’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81, dell’articolo 82,
@@ -12241,14 +9436,21 @@ a)
 Invalidità, vecchiaia, morte (pensioni):
 i) per i lavoratori manuali: Établissement d’assurance contre la vieillesse et
 l’invalidité, Luxembourg
-ii) per gli impiegati e i liberi professionisti autonomi: Caisse de pension des
+171
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+ii)
+
+per gli impiegati e i liberi professionisti autonomi: Caisse de pension des
 employés privés, Luxembourg
 iii) per i lavoratori autonomi che esercitano un’attività artigianale, commerciale o industriale: Caisse de pension des artisans, des commerçants
 et industriels, Luxembourg
 iv) per i lavoratori autonomi occupati nel settore agricolo: Caisse de pension
 agricole, Luxembourg
 v) per i regimi speciali nel settore pubblico: l’autorità competente in materia di pensioni
-
 b)
 
 Prestazioni familiari: Caisse nationale des prestations familiales, Luxembourg
@@ -12277,116 +9479,7 @@ b)
 Infortuni sul lavoro: Association d’assurance contre les accidents, section
 industrielle, Luxembourg
 
-O. Ungheria
-1. Ai fini dell’applicazione dell’articolo 14quater, dell’articolo 14quinquies, paragrafo 3 e
-dell’articolo 17 del regolamento: Országos Egészségbiztosítási Pénztár (Fondo
-nazionale di assicurazione malattia), Budapest.
-2. Ai fini dell’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione:
-a)
-
-220
-
-Malattia, maternità, infortuni sul lavoro: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-b)
-
-vecchiaia, invalidità: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale), Budapest;
-
-c)
-
-disoccupazione: Foglalkoztatási Hivatal (Ufficio per l’impiego), Budapest;
-
-d)
-
-fondo privato di assicurazione pensionistica, fondo volontario di assicurazione pensionistica: Pénzügyi Szervezetek Állami Felügyelete (Autorità
-ungherese di vigilanza finanziaria), Budapest;
-
-3. Ai fini dell’applicazione dell’articolo 8, dell’articolo 10ter, dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 12bis, dell’articolo 13, paragrafi 3
-e 4 e dell’articolo 14, paragrafi 1, 2 e 3 del regolamento di applicazione: Országos
-Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest.
-4. Ai fini dell’applicazione dell’articolo 38, paragrafo 1 del regolamento di applicazione: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale
-dell’assicurazione pensionistica nazionale), Budapest.
-5. Ai fini dell’applicazione dell’articolo 70, paragrafo 1 del regolamento di applicazione:
-a)
-
-indennità di infortunio e rendita per infortunio: Országos Egészségbiztosítási
-Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-b)
-
-altre prestazioni: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale), Budapest.
-
-6. Ai fini dell’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81 e
-dell’articolo 82, paragrafo 2 del regolamento di applicazione: Foglalkoztatási Hivatal
-(Ufficio per l’impiego), Budapest.
-7. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione:
-a)
-
-prestazione per maternità e assegno di maternità: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-b)
-
-altre prestazioni familiari: Államháztartási Hivatal (Ufficio delle finanze
-pubbliche), Budapest.
-
-8. Ai fini dell’applicazione dell’articolo 91, paragrafo 2 del regolamento di applicazione: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale
-dell’assicurazione pensionistica nazionale), Budapest.
-9. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione:
-a)
-
-malattia, maternità, infortuni sul lavoro: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-b)
-
-disoccupazione: Foglalkoztatási Hivatal (Ufficio per l’impiego), Budapest.
-
-10. Ai fini dell’applicazione dell’articolo 109 del regolamento di applicazione:
-Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia),
-Budapest.
-221
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-11. Ai fini dell’applicazione dell’articolo 110 del regolamento di applicazione:
-a)
-
-malattia, maternità, infortuni sul lavoro: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest;
-
-b)
-
-vecchiaia, invalidità: Országos Nyugdíjbiztosítási Főigazgatóság (Amministrazione centrale dell’assicurazione pensionistica nazionale), Budapest;
-
-c)
-
-prestazioni di disoccupazione: Foglalkoztatási Hivatal (Ufficio per
-l’impiego), Budapest;
-
-d)
-
-prestazioni familiari: Államháztartási Hivatal (Ufficio delle finanze pubbliche), Budapest;
-– in caso di prestazione per maternità e assegno di maternità: Országos
-Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia),
-Budapest.
-
-12. Ai fini dell’applicazione dell’articolo 113, paragrafo 2 del regolamento di
-applicazione: Országos Egészségbiztosítási Pénztár (Fondo nazionale di assicurazione malattia), Budapest.
-P. Malta
-Ai fini dell’applicazione dell’articolo 14quater, dell’articolo 14quinquies, paragrafo 3 e
-dell’articolo 17 del regolamento e dell’articolo 6, paragrafo 1, dell’articolo 8, paragrafi 1 e 2, dell’articolo 10ter, dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 12, lettera a), dell’articolo 13, paragrafi 2 e 3, dell’articolo 14,
-paragrafi 1, 2 e 3, dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1,
-dell’articolo 80, paragrafo 2, dell’articolo 81, dell’articolo 82, paragrafo 2,
-dell’articolo 85, paragrafo 2, dell’articolo 86, paragrafo 2, dell’articolo 89, paragrafo 1, dell’articolo 91, paragrafo 2, dell’articolo 102, paragrafo 2 e degli articoli 109 e 110 del regolamento di applicazione: Dipartiment tas-Sigurta’ Soċjali (Dipartimento della sicurezza sociale), Valletta;
-Ai fini dell’applicazione dell’articolo 8, paragrafo 3 e dell’articolo 113, paragrafo 2
-del regolamento di applicazione: Diviżjoni tas-Saħħa (Divisione sanità), Valletta.
-Q. Paesi-Bassi
+J. Paesi-Bassi
 1. Per l’applicazione dell’articolo 17 del regolamento, dell’articolo 6, paragrafo 1,
 dell’articolo 10ter, dell’articolo 11, paragrafi 1 e 2, dell’articolo 11bis, paragrafi 1 e 2,
 dell’articolo 12bis, dell’articolo 13, paragrafi 2 e 3 e dell’articolo 14, paragrafi 1 e 2 del
@@ -12396,15 +9489,6 @@ residente nei Paesi Bassi (solo per le prestazioni in natura): L’assicurazione
 cui l’interessato è affiliato
 3. Per l’applicazione dell’articolo 82, paragrafo 2, del regolamento d’attuazione:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per l’assicurazione dei lavoratori dipendenti, Amsterdam)
-
-222
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
 4. Per l’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione:
 a)
 
@@ -12415,7 +9499,15 @@ b)
 rimborsi di cui all’articolo 70 del regolamento: Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Istituzione dell’amministrazione per
 l’assicurazione dei lavoratori dipendenti, Amsterdam)
 
-R. Austria
+172
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
+
+0.831.109.268.11
+
+K. Austria
 1. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
 paragrafo 1, lettera b), dell’articolo 17 del regolamento: Bundesminister für soziale
 Sicherheit und Generationen, in accordo con il datore di lavoro di diritto pubblico
@@ -12457,266 +9549,23 @@ con l’articolo 70 del regolamento: Landesgeschäftsstelle Wien des Arbeitsmark
 –
 
 la competente istituzione, ovvero
-223
 
-0.831.109.268.11
 –
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 qualora non vi sia nessuna istituzione austriaca competente, l’istituzione del
 luogo di residenza
 
 9. Per l’applicazione dell’articolo 113, paragrafo 2 del regolamento di applicazione:
 Hauptverband der österreichischen Sozialversicherungsträger, Wien, fermo restando
+173
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 che il rimborso dei costi per le prestazioni in natura è effettuato sulla base dei contributi dell’assicurazione malattia dei pensionati riscossi da detta Associazione
 centrale
-S. Polonia
-1. Ai fini dell’applicazione dell’articolo 14, paragrafo 1, lettera a) e dell’articolo 17
-del regolamento, in connessione con l’articolo 11 del regolamento di applicazione,
-dell’articolo 14, paragrafi 2 e 3 del regolamento, in connessione con l’articolo 12bis
-del regolamento di applicazione, dell’articolo 14bis, paragrafo 1, lettera a) e
-dell’articolo 17 del regolamento, in connessione con l’articolo 11bis del regolamento
-di applicazione, dell’articolo 14bis, paragrafi 2, 3 e 4 del regolamento, in connessione
-con l’articolo 12bis del regolamento di applicazione, dell’articolo 14ter, paragrafi 1 e 2,
-in connessione con l’articolo 14, paragrafo 1, lettera a) del regolamento, dell’articolo
-14quater del regolamento, in connessione con l’articolo 12bis del regolamento di
-applicazione e dell’articolo 14quinquies, paragrafo 3 del regolamento: uffici locali dello
-Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi
-competenza territoriale sulla sede ufficiale del datore di lavoro dell’assicurato (o del
-lavoratore autonomo).
-2. Ai fini dell’applicazione dell’articolo 14, paragrafo 1, lettera b) e dell’articolo 17
-del regolamento, in connessione con l’articolo 11 del regolamento di applicazione,
-dell’articolo 14bis, paragrafo 1, lettera b) e dell’articolo 17 del regolamento, in
-connessione con l’articolo 11bis del regolamento di applicazione, dell’articolo 14ter,
-paragrafi 1 e 2, in connessione con l’articolo 14, paragrafo 1, lettera b) e l’articolo 17
-del regolamento: Zakład Ubezpieczeń Społecznych – Centrala (Istituto
-dell’assicurazione sociale ZUS – quartiere generale), Warzawa.
-3. Ai fini dell’applicazione dell’articolo 6, paragrafo 1, dell’articolo 10ter, dell’articolo 13, paragrafi 2 e 3 e degli articoli 14 e 109 del regolamento di applicazione:
-a)
-
-prestazioni di assistenza sanitaria: kasa chorych (fondo malattia) al quale la
-persona è assicurata;
-
-b)
-
-altre prestazioni:
-i) per i lavoratori subordinati e lavoratori autonomi, ad eccezione degli
-agricoltori autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza
-territoriale sulla sede ufficiale del datore di lavoro dell’assicurato (o del
-lavoratore autonomo),
-ii) per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori – KRUS) aventi competenza territoriale sul luogo di assicurazione dell’agricoltore.
-
-224
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-4. Ai fini dell’applicazione dell’articolo 8 del regolamento di applicazione:
-a)
-
-prestazioni di assistenza sanitaria: kasa chorych (fondo malattia) al quale la
-persona è assicurata;
-
-b)
-
-altre prestazioni:
-– uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sulla sede ufficiale del datore di lavoro dell’assicurato (o del lavoratore autonomo)
-durante il periodo assicurativo per quanto riguarda i lavoratori subordinati e autonomi ad eccezione degli agricoltori autonomi,
-– uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sul luogo di
-residenza o dimora, per quanto riguarda i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi, per il periodo successivo
-alla cessazione della copertura assicurativa,
-– uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo
-delle assicurazioni sociali per gli agricoltori – KRUS) aventi competenza
-territoriale sul luogo in cui un agricoltore autonomo è assicurato.
-
-5. Ai fini dell’applicazione dell’articolo 38, paragrafo 1 del regolamento di applicazione:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposti alla cooperazione con le istituzioni
-competenti di specifici Stati membri;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) preposti alla cooperazione con le istituzioni competenti di specifici
-Stati membri;
-
-c)
-
-per i militari di carriera: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti e dell’Ufficio per la sicurezza governativa: enti specializzati del Ministero degli affari interni e dell’amministrazione;
-
-e)
-
-per gli appartenenti alla polizia penitenziaria: enti specializzati del Ministero
-della giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia.
-
-6. Ai fini dell’applicazione dell’articolo 70, paragrafo 1 del regolamento di applicazione:
-a)
-
-prestazioni a lungo termine:
-
-225
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-i)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori
-autonomi: unità organizzative dello Zakład Ubezpieczeń Społecznych
-(Istituto delle assicurazioni sociali – ZUS) preposte alla cooperazione
-con le istituzioni competenti di specifici Stati membri,
-ii) per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego
-Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli
-agricoltori – KRUS) preposti alla cooperazione con le istituzioni competenti di specifici Stati membri,
-iii) per i militari di carriera: enti specializzati del Ministero della difesa
-nazionale,
-iv) per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili
-del fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna e dei servizi segreti e dell’Ufficio per la sicurezza governativa: enti specializzati del Ministero degli affari interni e
-dell’amministrazione,
-v) per gli appartenenti alla polizia penitenziaria: enti specializzati del
-Ministero della giustizia,
-vi) per i giudici e i pubblici ministeri: enti specializzati del Ministero della
-giustizia;
-
-b)
-
-prestazioni a breve termine:
-i) per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori
-autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) aventi competenza territoriale sul
-luogo di residenza o dimora dei familiari dell’assicurato (o del lavoratore
-autonomo),
-ii) per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori – KRUS) aventi competenza territoriale sul luogo di residenza o
-dimora dei familiari dell’agricoltore.
-
-7. Ai fini dell’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81,
-dell’articolo 82, paragrafo 2, dell’articolo 83, paragrafo 1 e dell’articolo 84, paragrafo
-2 del regolamento di applicazione: Wojewódzkie urze˛dy pracy (uffici del lavoro dei
-voivodati) aventi competenza territoriale sul luogo di residenza o dimora.
-8. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 del regolamento di applicazione:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle assicurazioni sociali – ZUS) aventi competenza territoriale sulla sede ufficiale
-del datore di lavoro dell’assicurato (o del lavoratore autonomo);
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo in cui l’agricoltore è assicurato;
-
-226
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-c)
-
-0.831.109.268.11
-
-per i disoccupati: wojewódzkie urze˛dy pracy (uffici del lavoro dei voivodati)
-aventi competenza territoriale sul luogo di residenza o dimora.
-
-9. Ai fini dell’applicazione dell’articolo 86, paragrafo 2 del regolamento di applicazione:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: uffici locali dello Zakład Ubezpieczeń Społecznych (Istituto delle
-assicurazioni sociali – ZUS) aventi competenza territoriale sul luogo di residenza o dimora dei familiari dell’assicurato;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) aventi competenza territoriale sul luogo di residenza o dimora dei
-familiari dell’agricoltore;
-
-c)
-
-per i militari di carriera: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti e dell’Ufficio per la sicurezza governativa: enti specializzati del Ministero degli affari interni e dell’amministrazione;
-
-e)
-
-per gli appartenenti alla polizia penitenziaria: enti specializzati del Ministero
-della giustizia;
-
-f)
-
-per i giudici e i pubblici ministeri: enti specializzati del Ministero della giustizia.
-
-10. Ai fini dell’applicazione dell’articolo 91, paragrafo 2 del regolamento di applicazione:
-a)
-
-per i lavoratori subordinati e autonomi, ad eccezione degli agricoltori autonomi: unità organizzative dello Zakład Ubezpieczeń Społecznych (Istituto
-delle assicurazioni sociali – ZUS) preposte alla cooperazione con le istituzioni
-competenti di specifici Stati membri;
-
-b)
-
-per gli agricoltori autonomi: uffici regionali del Kasa Rolniczego Ubezpieczenia Społecznego (Fondo delle assicurazioni sociali per gli agricoltori –
-KRUS) preposti alla cooperazione con le istituzioni competenti di specifici
-Stati membri;
-
-c)
-
-per i militari di carriera, esclusi coloro che sono entrati in servizio dopo il
-1° gennaio 1999: enti specializzati del Ministero della difesa nazionale;
-
-d)
-
-per gli operatori di polizia, gli appartenenti al corpo nazionale dei vigili del
-fuoco, le guardie di frontiera, i funzionari dell’Ufficio per la sicurezza interna
-e dei servizi segreti e dell’Ufficio per la sicurezza governativa, esclusi coloro
-che sono entrati in servizio dopo il 1° gennaio 1999: enti specializzati del
-Ministero degli affari interni e dell’amministrazione;
-
-227
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-e)
-
-per gli appartenenti alla polizia penitenziaria, esclusi coloro che sono entrati
-in servizio dopo il 1° gennaio 1999: enti specializzati del Ministero della
-giustizia;
-
-f)
-
-per ex giudici ed ex pubblici ministeri: enti specializzati del Ministero della
-giustizia;
-
-11. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di
-applicazione, in connessione con gli articoli 36 e 63 del regolamento: Ministerstwo
-Zdrowia – Biuro Rozliczeń Mie˛dzynarodowych (Ministero della sanità – Ufficio di
-compensazione internazionale delle spese), Warzawa.
-12. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di
-applicazione, in connessione con l’articolo 70 del regolamento: Ministerstwo
-Gospodarki, Pracy i Polityki Społecznej (Ministero dell’economia, del lavoro e della
-politica sociale – MGPiPS), Warzawa.
-T. Portogallo
+L. Portogallo
 A. In generale:
 I. Continente
 1. Per l’applicazione dell’articolo 17 del regolamento: Departamento de Relações
@@ -12742,7 +9591,12 @@ Distrital de Solidariedade e Segurança Social del luogo di residenza dell’int
 9. Per l’applicazione degli articoli 17, paragrafi 6 e 7, 18, paragrafi 3, 4 e 6, 20, 21,
 paragrafo 1, 22, 31, paragrafo 1, prima frase e 34, paragrafi 1 e 2, primo comma del
 regolamento di applicazione (quale istituzione del luogo di residenza o istituzione del
-228
+luogo di dimora, secondo i casi): Administraçaõ Regional de Saúde del luogo di
+residenza o di dimora dell’interessato
+10. Per l’applicazione degli articoli 80 paragrafo 2; 81; 85 paragrafo 2 del regolamento d’applicazione: Instituto de Solidariedade e Segurança Social: Centro Distrital
+de Solidariedade e Segurança Social nel quale l’interessato è stato da ultimo affiliato
+
+174
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -12750,10 +9604,6 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-luogo di dimora, secondo i casi): Administraçaõ Regional de Saúde del luogo di
-residenza o di dimora dell’interessato
-10. Per l’applicazione degli articoli 80 paragrafo 2; 81; 85 paragrafo 2 del regolamento d’applicazione: Instituto de Solidariedade e Segurança Social: Centro Distrital
-de Solidariedade e Segurança Social nel quale l’interessato è stato da ultimo affiliato
 11. Per l’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione:
 Departamento de Relações Internacionais de Segurança Social, Lisboa
 II. Regione autonoma di Madera
@@ -12782,7 +9632,7 @@ Departamento de Relações Internacionais de Segurança Social, Lisboa
 III. Regione autonoma delle Azzorre
 1. Per l’applicazione dell’articolo 17 del regolamento: Direcção Regional da Solidariedade e da Segurança Social, Angra do Heroísmo
 
-229
+175
 
 0.831.109.268.11
 
@@ -12817,12 +9667,8 @@ B. Relativamente al regime speciale per i dipendenti pubblici:
 Relações Internacionais de Segurança Social, Lisboa
 2. Ai fini dell’applicazione dell’articolo 11, paragrafo 1, e dell’articolo 11bis del
 regolamento di applicazione: Segretariato generale o equivalente, oppure il dipartimento responsabile della gestione ed amministrazione delle risorse umane nell’organismo cui il dipendente pubblico è assegnato
-3. Ai fini dell’applicazione dell’articolo 12bis del regolamento di applicazione:
-Segretariato generale o equivalente, oppure il dipartimento responsabile della
-gestione ed amministrazione delle risorse umane nell’organismo cui il dipendente
-pubblico è assegnato
 
-230
+176
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -12830,6 +9676,10 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
+3. Ai fini dell’applicazione dell’articolo 12bis del regolamento di applicazione:
+Segretariato generale o equivalente, oppure il dipartimento responsabile della
+gestione ed amministrazione delle risorse umane nell’organismo cui il dipendente
+pubblico è assegnato
 4. Ai fini dell’applicazione dell’articolo 13, paragrafi 2 e 3 del regolamento di
 applicazione: Departamento de Relações Internacionais de Segurança Social, Lisboa
 5. Ai fini dell’applicazione dell’articolo 14, paragrafo 3 del regolamento di applicazione: Segretariato generale o equivalente, oppure il dipartimento responsabile della
@@ -12849,145 +9699,17 @@ luogo di residenza o di domicilio dell’interessato
 9. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 del regolamento di applicazione: Segretariato generale o equivalente, oppure il dipartimento dell’ultimo organismo cui l’interessato è stato assegnato, responsabile della gestione ed amministrazione delle risorse umane
 10. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di
 applicazione: Departamento de Relações Internacionais de Segurança Social, Lisboa
-U. Slovenia
-1. Ai fini dell’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
-paragrafo 1, lettera b) e dell’articolo 17 del regolamento: Ministrstvo za delo, družino
-in socialne zadeve (Ministero del lavoro, della famiglia e degli affari sociali).
-2. Ai fini dell’applicazione dell’articolo 10ter del regolamento di applicazione: Zavod
-za zdravstveno zavarovanje Slovenije (Istituto di assicurazione malattia della Slovenia).
-3. Ai fini dell’applicazione degli articoli 11, 11bis, 12bis, 12ter, 13 e 14 del regolamento di applicazione: Zavod za zdravstveno zavarovanje Slovenije (Istituto di
-assicurazione malattia della Slovenia).
-4. Ai fini dell’applicazione dell’articolo 38, paragrafo 1 del regolamento di applicazione: Ministrstvo za delo, družino in socialne zadeve (Ministero del lavoro, della
-famiglia e degli affari sociali).
-
-231
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-5. Ai fini dell’applicazione dell’articolo 70, paragrafo 1 del regolamento di applicazione: Ministrstvo za delo, družino in socialne zadeve (Ministero del lavoro, della
-famiglia e degli affari sociali).
-6. Ai fini dell’applicazione dell’articolo 80, paragrafo 1, dell’articolo 81 e
-dell’articolo 82, paragrafo 2 del regolamento di applicazione: Zavod Republike
-Slovenije za zaposlovanje (Servizio per l’impiego della Slovenia);
-7. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione: Ministrstvo za delo, družino in socialne
-zadeve (Ministero del lavoro, della famiglia e degli affari sociali).
-8. Ai fini dell’applicazione dell’articolo 91, paragrafo 2 del regolamento di applicazione: Ministrstvo za delo, družino in socialne zadeve (Ministero del lavoro, della
-famiglia e degli affari sociali).
-9. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di applicazione, in connessione con gli articoli 36 e 63 del regolamento: Zavod za zdravstveno zavarovanje Slovenije (Istituto di assicurazione malattia della Slovenia).
-10. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di
-applicazione, in connessione con l’articolo 70 del regolamento: Zavod Republike
-Slovenije za zaposlovanje (Servizio per l’impiego della Slovenia);
-11. Ai fini dell’applicazione dell’articolo 110 del regolamento di applicazione: le
-istituzioni competenti.
-V. Slovacchia
-1. Ai fini dell’applicazione dell’articolo 17 del regolamento: Ministerstvo práce
-sociálnych vecí a rodiny Slovenskej republiky (Ministero del lavoro, degli affari
-sociali e della famiglia della Repubblica slovacca), Bratislava.
-2. Ai fini dell’applicazione dell’articolo 6, paragrafo 1 del regolamento di applicazione: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava.
-3. Ai fini dell’applicazione dell’articolo 8 del regolamento di applicazione:
-a)
-
-prestazioni in denaro: Sociálna poist’ovňa (Agenzia delle assicurazioni
-sociali), Bratislava;
-
-b)
-
-prestazioni in natura: impresa di assicurazione malattia competente.
-
-4. Ai fini dell’applicazione dell’articolo 10ter del regolamento di applicazione:
-a)
-
-prestazioni per malattia, maternità, invalidità, vecchiaia, infortuni sul lavoro e
-malattie professionali: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-prestazioni familiari: istituzione competente per il pagamento delle prestazioni familiari;
-
-c)
-
-prestazioni di disoccupazione: Národný úrad práce – okresné úrady práce
-(Ufficio nazionale del lavoro – Uffici distrettuali del lavoro);
-
-d)
-
-prestazioni in natura: impresa di assicurazione malattia competente.
-
-232
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
-
-0.831.109.268.11
-
-5. Ai fini dell’applicazione dell’articolo 11, paragrafo 1 del regolamento di applicazione: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava.
-6. Ai fini dell’applicazione dell’articolo 11bis, paragrafo 1, dell’articolo 12bis,
-dell’articolo 13, paragrafo 3, dell’articolo 14, paragrafi 1, 2 e 3 del regolamento di
-applicazione: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-per prestazioni in natura: impresa di assicurazione malattia competente
-7. Ai fini dell’applicazione dell’articolo 38, paragrafo 1 e dell’articolo 70, paragrafo 1 del regolamento di applicazione: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava.
-8. Ai fini dell’applicazione dell’articolo 80, paragrafo 2, dell’articolo 81 e
-dell’articolo 82, paragrafo 2 del regolamento di applicazione: Národný úrad práce
-(Ufficio nazionale del lavoro), Bratislava.
-9. Ai fini dell’applicazione dell’articolo 85, paragrafo 2 del regolamento di applicazione: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava.
-10. Ai fini dell’applicazione dell’articolo 86, paragrafo 2 del regolamento di applicazione: Ufficio municipale di stato civile del luogo di residenza dei familiari.
-11. Ai fini dell’applicazione dell’articolo 91, paragrafo 2 del regolamento di applicazione (in connessione con il pagamento delle prestazioni conformemente agli
-articoli 77 e 78 del regolamento):
-a)
-
-per i lavoratori subordinati: datori di lavoro;
-
-b)
-
-per i lavoratori autonomi e i pensionati: Sociálna poist’ovňa (Agenzia delle
-assicurazioni sociali), Bratislava;
-
-c)
-
-per le altre categorie: Uffici distrettuali.
-
-12. Ai fini dell’applicazione dell’articolo 102, paragrafo 2 del regolamento di
-applicazione:
-a)
-
-in connessione con i rimborsi conformemente agli articoli 36 e 63 del regolamento: Všeobecná zdravotná poist’ovňa (Impresa generale di assicurazione
-malattia), Bratislava;
-
-b)
-
-in connessione con il rimborso conformemente all’articolo 70 del regolamento: Národný úrad práce (Ufficio nazionale del lavoro), Bratislava.
-
-13. Ai fini dell’applicazione degli articoli 109 e 110 del regolamento di applicazione:
-a)
-
-prestazioni per malattia, maternità, invalidità, vecchiaia, infortuni sul lavoro e
-malattie professionali: Sociálna poist’ovňa (Agenzia delle assicurazioni sociali), Bratislava;
-
-b)
-
-prestazioni in natura: agenzia di assicurazione malattia competente;
-
-c)
-
-prestazioni di disoccupazione: Národný úrad práce – okresné úrady práce
-(Ufficio nazionale del lavoro – Uffici distrettuali del lavoro).
-
-14. Ai fini dell’applicazione dell’articolo 113 del regolamento di applicazione:
-impresa di assicurazione malattia competente.
-233
-
-0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-W. Finlandia
+M. Finlandia
 1. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b), dell’articolo 14bis,
 paragrafo 1, lettera b) del regolamento e dell’articolo 11, paragrafo 1, dell’articolo 11bis, paragrafo 1, dell’articolo 12bis, dell’articolo 13, paragrafi 2 e 3 e dell’articolo
 14, paragrafi 1 e 2 del regolamento di applicazione: Eläketurvakeskus – Pensionsskyddscentralen, Helsinki
 2. Per l’applicazione dell’articolo 10ter del regolamento di applicazione: Kansaneläkelaitos – Folkpensionsanstalten, Helsinki
+177
+
+0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
 3. Per l’applicazione degli articoli 36 e 90 del regolamento di applicazione: Kansaneläkelaitos – Folkpensionsanstalten, Helsinki e Työeläkelaitokset e Eläketurvakeskus – Pensionsskyddscentralen, Helsinki
 4. Per l’applicazione dell’articolo 37ter, dell’articolo 38, paragrafo 1, dell’articolo 70,
 paragrafo 1, dell’articolo 82, paragrafo 2, dell’articolo 85, paragrafo 2 e dell’articolo
@@ -13010,20 +9732,25 @@ caso di pensioni da lavoro
 
 b)
 
-infortuni sul lavoro, malattie professionali: Tapaturmavakuutuslaitosten
-Liitto – Olycksfallsförsäkringsanstalternas Forbund, Helsinki, in caso di assicurazione contro gli infortuni
+infortuni sul lavoro, malattie professionali: Tapaturmavakuutuslaitosten Liitto – Olycksfallsförsäkringsanstalternas Forbund, Helsinki, in caso di assicurazione contro gli infortuni
 
 c)
 
 altri casi: Kansaneläkelaitos – Folkpensionsanstalten, Helsinki
 
-X. Svezia
+N. Svezia
 1. Per l’applicazione dell’articolo 14, paragrafo 1, dell’articolo 14bis, paragrafo 1,
 dell’articolo 14ter, paragrafi 1 e 2 del regolamento, nonché dell’articolo 11, paragrafo
 1, lettera a) e dell’articolo 11bis, paragrafo 1, del regolamento di applicazione:
 L’ufficio di previdenza sociale presso cui la persona interessata è assicurata
+2. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b) e dell’articolo 14bis,
+paragrafo 1, lettera b) nel caso in cui una persona sia distaccata per lavoro in Svezia:
+L’ufficio di previdenza sociale del luogo in cui l’attività lavorativa è svolta
+3. Per l’applicazione dell’articolo 14ter, paragrafi 1 e 2 nel caso in cui una persona sia
+distaccata per lavoro in Svezia per un periodo eccedente 12 mesi: Göteborgs allmänna
+försäkringskassa, sjöfartskontoret
 
-234
+178
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -13031,12 +9758,6 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-2. Per l’applicazione dell’articolo 14, paragrafo 1, lettera b) e dell’articolo 14bis,
-paragrafo 1, lettera b) nel caso in cui una persona sia distaccata per lavoro in Svezia:
-L’ufficio di previdenza sociale del luogo in cui l’attività lavorativa è svolta
-3. Per l’applicazione dell’articolo 14ter, paragrafi 1 e 2 nel caso in cui una persona sia
-distaccata per lavoro in Svezia per un periodo eccedente 12 mesi: Göteborgs allmänna
-försäkringskassa, sjöfartskontoret
 4. Per l’applicazione dell’articolo 14, paragrafi 2 e 3, dell’articolo 14bis, paragrafi 2 e
 3 del regolamento: L’ufficio di previdenza sociale del luogo di residenza
 5. Per l’applicazione dell’articolo 14bis, paragrafo 4 del regolamento nonché
@@ -13062,7 +9783,7 @@ b)
 
 Arbetsmarknadsstyrelsen, per le prestazioni di disoccupazione
 
-Y. Regno Unito
+O. Regno Unito
 1. Per l’applicazione degli articoli 14 quater, 14 quinquies, paragrafo 3, e 17 del
 regolamento e degli articoli 6, paragrafo 1, 11, paragrafo 1, 11bis, paragrafo 1, 12bis,
 13, paragrafi 2 e 3, 14, paragrafi 1, 2 e 3, e degli articoli 80, paragrafo 2, 81, 82,
@@ -13080,17 +9801,17 @@ residenti), Benton Park View, Newcastle upon Tyne, NE 98 1ZZ
 2. Per l’applicazione degli articoli 36 e 63 del regolamento e degli articoli 8, 38,
 paragrafo 1, 70, paragrafo 1, 91, paragrafo 2, 102, paragrafo 2, 110 e 113, paragrafo 2
 del regolamento d’attuazione:
+Gran Bretagna:
+Department for Work and Pensions (ministero del Lavoro e delle pensioni), The
+Pension Service (Servizio pensioni), International Pension Centre (Centro pensioni
+internazionali), Tyneview Park, Newcastle upon Tyne NE98 1BA
 
-235
+179
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Gran Bretagna:
-Department for Work and Pensions (ministero del Lavoro e delle pensioni), The
-Pension Service (Servizio pensioni), International Pension Centre (Centro pensioni
-internazionali), Tyneview Park, Newcastle upon Tyne NE98 1BA
 Irlanda del Nord:
 Department for Social Development (ministero dello Sviluppo sociale), Northern
 Ireland Social Security Agency (Agenzia della sicurezza sociale dell’Irlanda del
@@ -13101,8 +9822,7 @@ del regolamento d’attuazione:
 Gran Bretagna:
 Inland Revenue (Amministrazione fiscale), Child Benefit Office (Ufficio per le
 prestazioni familiari) of Great Britain, Newcastle upon Tyne, NE88 1AA.
-Inland Revenue (Amministrazione fiscale), Tax Credit Office (Ufficio crediti
-d’imposta), Preston, PR1 0SB
+Inland Revenue (Amministrazione fiscale), Tax Credit Office (Ufficio crediti d’imposta), Preston, PR1 0SB
 Irlanda del Nord:
 Inland Revenue (Amministrazione fiscale), Tax Credit Office (Ufficio crediti
 d’imposta), Dorchester House, Great Victoria Street, Belfast, BT2 7WF
@@ -13114,8 +9834,7 @@ Svizzera
 a)
 
 in connessione con l’articolo 14 paragrafo 1 e l’articolo 14ter paragrafo 1 del
-regolamento: la competente Cassa di compensazione dell’assicurazione
-vecchiaia, superstiti e invalidità;
+regolamento: la competente Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità;
 
 b)
 
@@ -13135,8 +9854,9 @@ in connessione con l’articolo 17 del regolamento: Ufficio federale delle assic
 3. Per l’applicazione dell’articolo 12bis del regolamento di applicazione: la competente Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità.
 4. Per l’applicazione dell’articolo 13 paragrafi 2 e 3 e dell’articolo 14 paragrafi 1
 e 2 del regolamento di applicazione: Cassa federale di compensazione, Berna.
+5. Per l’applicazione dell’articolo 38 paragrafo 1, dell’articolo 70 paragrafo 1, dell’articolo 82 paragrafo 2 e dell’articolo 86 paragrafo 2 del regolamento di applicazione: Amministrazione comunale del luogo di residenza.
 
-236
+180
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -13144,9 +9864,8 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-5. Per l’applicazione dell’articolo 38 paragrafo 1, dell’articolo 70 paragrafo 1, dell’articolo 82 paragrafo 2 e dell’articolo 86 paragrafo 2 del regolamento di applicazione: Amministrazione comunale del luogo di residenza.
 6. Per l’applicazione dell’articolo 80 paragrafo 2 e dell’articolo 81 del regolamento di
-applicazione: Segreteria di Stato dell’economia (SECO), Direzione del lavoro, Berna.
+applicazione: Segretariato di Stato dell’economia, Direzione del lavoro, Berna.
 7. Per l’applicazione dell’articolo 102 paragrafo 2 del regolamento di applicazione:
 a)
 
@@ -13160,8 +9879,8 @@ di assicurazione contro gli infortuni, Lucerna;
 
 c)
 
-in relazione con l’articolo 70 del regolamento: Segreteria di Stato
-dell’economia (SECO), Direzione del lavoro, Berna.
+in relazione con l’articolo 70 del regolamento: Segretariato di Stato
+dell’economia, Direzione del lavoro, Berna.
 
 8. Per l’applicazione dell’articolo 113 paragrafo 2 del regolamento di applicazione:
 a)
@@ -13174,47 +9893,44 @@ b)
 in connessione con l’articolo 62 paragrafo 1 del regolamento di applicazione:
 Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.
 
-237
+181
 
 0.831.109.268.11
 
 Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
-Allegato 1124
+Allegato 11
 
 Regimi di cui all’articolo 35, paragrafo 2 del regolamento
 (Art. 4 par. 11 del regolamento d’applicazione)
 A. Belgio
 Regime che estende l’assicurazione relativa alle cure sanitarie (prestazioni in natura)
 ai lavoratori autonomi.
-B. Repubblica Ceca
+B. Danimarca
 Nulla.
-C. Danimarca
+C. Germania
 Nulla.
-D. Germania
+D. Spagna
 Nulla.
-E. Estonia
+E. Francia
 Nulla.
 F. Grecia
 ...
-G. Spagna
+G. Irlanda
 Nulla.
-H. Francia
+H. Italia
 Nulla.
-I. Irlanda
+I. Lussemburgo
 Nulla.
-J. Italia
+J. Paesi Bassi
 Nulla.
-K. Cipro
+K. Austria
 Nulla.
-
-24
-
-238
-
-Aggiornato giusta il Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera
-circolazione delle persone ai nuovi Stati membri della Comunità europea, in vigore per
-la Svizzera dal 1° apr. 2006 (RU 2009 621).
+L. Portogallo
+Nulla.
+M. Finlandia
+Nulla.
+182
 
 Applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
@@ -13222,50 +9938,18 @@ che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-L. Lettonia
+N. Svezia
 Nulla.
-M. Lituania
+O. Regno Unito
 Nulla.
-N. Lussemburgo
-Nulla.
-O. Ungheria
-Nulla.
-P. Malta
-Nulla.
-Q. Paesi Bassi
-Nulla.
-R. Austria
-Nulla.
-S. Polonia
-Nulla.
-T. Portogallo
-Nulla.
-U. Slovenia
-Nulla.
-V. Slovacchia
-Nulla.
-W. Finlandia
-Nulla.
-X. Svezia
-Nulla.
-Y. Regno Unito
-Nulla.
-
-239
-
-0.831.109.268.11
 Svizzera
 Senza oggetto.
 
-240
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+183
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Indice
 Titolo I: Disposizioni generali
@@ -13308,6 +9992,8 @@ autonomo è soggetto successivamente alla legislazione di
 più Stati membri nel corso dello stesso periodo o parte di
 periodo
 
+184
+
 Art. 5
 Art. 6
 Art. 7
@@ -13322,11 +10008,11 @@ Art. 10
 
 Art. 10bis
 
-241
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Titolo III: Applicazione delle disposizioni del
 regolamento relative alla determinazione
@@ -13377,15 +10063,13 @@ Capitolo 1: Regole generali relative alla totalizzazione
 dei periodi
 Art. 15
 
-Capitolo 2: Malattia e maternità
-242
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+185
 
 0.831.109.268.11
 
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
+
+Capitolo 2: Malattia e maternità
 Attestato dei periodi di assicurazione
 Prestazione in natura in caso di residenza in uno Stato
 membro diverso dallo Stato competente
@@ -13425,6 +10109,8 @@ membro ai sensi della cui legislazione beneficiano di una
 pensione o di una rendita ed hanno diritto alle
 prestazioni
 
+186
+
 Art. 16
 Art. 17
 Art. 18
@@ -13447,11 +10133,11 @@ Art. 28
 
 Art. 29
 
-243
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Prestazioni in natura ai familiari che hanno la residenza al
 di fuori dello Stato competente in uno Stato membro
@@ -13505,8 +10191,6 @@ prestazioni
 Procedura da seguire da parte delle istituzioni in causa per
 l’istruttoria della domanda
 
-244
-
 Art. 35
 
 Art. 36
@@ -13519,12 +10203,11 @@ Art. 40
 Art. 41
 Art. 42
 Art. 43
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+187
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Istituzione abilitata ad adottare la decisione relativa allo
 stato d’invalidità
@@ -13583,20 +10266,23 @@ membro diverso dallo Stato competente
 Prestazioni in natura ai lavoratori subordinati o autonomi in
 caso di trasferimento di residenza o di ritorno nel Paese di
 residenza, nonché ai lavoratori subordinati o autonomi
+autorizzati a recarsi in un altro Stato membro per ricevervi
+delle cure
+188
 
 Art. 60
 
 Art. 61
 Art. 62
 
-245
+Art. 63
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-autorizzati a recarsi in un altro Stato membro per ricevervi
-delle cure
 Prestazioni in denaro diverse dalle rendite in caso di
 dimora in uno Stato membro diverso dallo Stato
 competente
@@ -13627,8 +10313,6 @@ competente
 Presa in considerazione del periodo durante il quale sono
 già state corrisposte prestazioni da parte dell’istituzione di
 un altro Stato membro
-
-Art. 63
 
 Art. 64
 
@@ -13661,16 +10345,14 @@ Art. 79
 Capitolo 6: Prestazioni di disoccupazione
 Attestato dei periodi di assicurazione o di occupazione
 Attestato per il calcolo delle prestazioni
-246
 
 Art. 80
 Art. 81
-
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+189
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Attestato relativo ai familiari da prendere in
 considerazione per il calcolo delle prestazioni
@@ -13722,6 +10404,10 @@ Rimborso delle prestazioni in natura dell’assicurazione
 infortuni sul lavoro e malattie professionali, corrisposte
 dall’istituzione di uno Stato membro per conto di
 un’istituzione di un altro Stato membro
+Rimborso delle prestazioni di disoccupazione corrisposte ai
+disoccupati che si recano in un altro Stato membro per
+cercarvi un’occupazione
+190
 
 Art. 93
 
@@ -13731,15 +10417,14 @@ Art. 95
 
 Art. 96
 
-247
+Art. 97
+
+Applicazione dei regimi di sicurezza sociale
+ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità - R con la CEE
 
 0.831.109.268.11
 
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
-
-Rimborso delle prestazioni di disoccupazione corrisposte ai
-disoccupati che si recano in un altro Stato membro per
-cercarvi un’occupazione
 Abrogato
 Spese di amministrazione
 Crediti arretrati
@@ -13753,7 +10438,6 @@ rimborsi
 
 Conversione delle monete
 
-Art. 97
 Art. 98
 Art. 99
 Art. 100
@@ -13801,18 +10485,17 @@ Trattamento dei dati
 Servizi telematici
 Funzionamento dei servizi telematici
 Commissione tecnica per il trattamento dei dati
-248
 
 Art. 117
 Art. 117bis
 Art. 117ter
 Art. 117quater
 
-Applicazione dei regimi di sicurezza sociale
-ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
-che si spostano all’interno della Comunità - R con la CEE
+191
 
 0.831.109.268.11
+
+Assicurazione per la vecchiaia, i superstiti e l'invalidità
 
 Titolo VII: Disposizioni transitorie e finali
 Disposizioni transitorie in materia di pensioni e di rendite
@@ -13828,6 +10511,8 @@ Accordi complementari di applicazione
 Disposizioni specifiche riguardanti la modifica degli
 allegati
 
+192
+
 Art. 118
 Art. 119
 
@@ -13835,11 +10520,3 @@ Art. 119bis
 Art. 120
 Art. 121
 Art. 122
-
-249
-
-0.831.109.268.11
-
-250
-
-Assicurazione per la vecchiaia, i superstiti e l'invalidità
