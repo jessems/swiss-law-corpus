@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20060401-de-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20060706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20060706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 28. März 2006)
+(Stand am 27. Dezember 2006)
 
 Die Schweizerische Eidgenossenschaft einerseits
 und
@@ -1805,11 +1805,11 @@ enthalten.
 28
 
 Bereinigt durch Art. 1 des Beschluss Nr. 2/2003 des Gemischten Ausschusses
-EU-Schweiz vom 15. Juli 2003, in Kraft seit 1. Juni 2002, mit Ausnahme der Änd. von
-Nr. 3 Bst. b) (AS 2004 1277) sowie Anhang II des Prot. vom 26. Okt. 2004 über die
-Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der
-BVers genehmigt am 17. Dez. 2004 und in Kraft seit 1. April 2006 (AS 2006 995;
-BBl 2004 5891 6565).
+EU-Schweiz vom 15. Juli 2003 (AS 2004 1277), Anhang II des Prot. vom 26. Okt. 2004
+über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
+von der BVers genehmigt am 17. Dez. 2004 (AS 2006 995; BBl 2004 5891 6565) sowie
+Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Ausschusses EU-Schweiz vom 6. Juli
+2006 (AS 2006 5851).
 
 37
 
@@ -1908,13 +1908,16 @@ Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
 Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
 der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
 die Europäische Union begründenden Verträge vom 16. April 2003.
-
+304 R 631: Verordnung (EG) Nr. 631/2004 des Europäischen Parlaments und des
+Rates vom 31. März 2004 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
 39
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
+Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
+Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6. 4. 2004, S. 1).
 Die Verordnung gilt für die Zwecke dieses Abkommens mit folgender
 Anpassung:
 a) Artikel 95a findet keine Anwendung;
@@ -1940,10 +1943,6 @@ Schweiz
 Die Geburtszulagen und die Adoptionszulagen nach den einschlägigen kantonalen
 Rechtsvorschriften über Familienleistungen (Freiburg, Genf, Jura, Luzern, Neuenburg, Schaffhausen, Schwyz, Solothurn, Uri, Wallis, Waadt).
 g) Anhang II Teil III wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
-h) Anhang IIa wird wie folgt ergänzt:
-Schweiz
 30
 
 40
@@ -1952,9 +1951,13 @@ SR 831.10
 
 Freizügigkeit - Abk. mit der EG
 
-a)
-
 0.142.112.681
+
+Schweiz
+Gegenstandslos.
+h) Anhang IIa wird wie folgt ergänzt:
+Schweiz
+a)
 
 Ergänzungsleistungen (Bundesgesetz über die Ergänzungsleistungen vom
 19. März 196531) und gleichartige in den kantonalen Rechtsvorschriften
@@ -2001,7 +2004,6 @@ i) Artikel 7 Absatz 1;
 ii) Artikel 8 Absatz 5. Deutschland (Gemeinde Büsingen) beteiligt sich in
 Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen
 kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die
-unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
 
 SR 831.30
 SR 831.20
@@ -2019,6 +2021,7 @@ SR 0.837.913.61
 
 Freundschaft. Niederlassung und Aufenthalt
 
+unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
 Österreich–Schweiz
 Artikel 4 des Abkommens vom 15. November 196740 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 17. Mai 197341, Nr. 2 vom 30. November 197742, Nr. 3 vom 14. Dezember 198743 und Nr. 4 vom 11. Dezember 199644, in
 Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
@@ -2055,7 +2058,6 @@ gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen s
 
 Finnland–Schweiz
 Artikel 5 Absatz 2 des Abkommens vom 28. Juni 198551 über soziale Sicherheit.
-
 40
 41
 42
@@ -2377,7 +2379,8 @@ b)
 
 Die unter Buchstabe a) genannten Personen können auf Antrag von der Versicherungspflicht befreit werden, wenn und solange sie in einem der folgenden Staaten wohnen und nachweisen, dass sie dort für den Krankheitsfall
 abgesichert sind: Deutschland, Österreich, Frankreich, Italien und – was die
-unter Buchstabe a) Ziffern iv) und v) genannten Personen angeht – Finnland.
+unter Buchstabe a) Ziffern iv) und v) genannten Personen angeht – Finnland
+und – in den unter Buchstabe a Ziffer ii genannten Fällen – Portugal.
 
 Freizügigkeit - Abk. mit der EG
 
@@ -2406,10 +2409,11 @@ aufgrund von Ziffer 3 Buchstabe b) der gesetzlichen Krankenversicherung ihres
 Wohnstaates angehören, gelten während eines Aufenthalts in der Schweiz die
 Bestimmungen von Artikel 22 Absatz 1a für jeden Leistungen erfordernden
 Zustand.
-4. Für die Personen, die in Deutschland, Ungarn, Österreich, Belgien oder den
-Niederlanden wohnen, jedoch in der Schweiz für Krankenpflege versichert sind, gilt
-bei einem Aufenthalt in der Schweiz Artikel 20 erster und zweiter Satz der Verordnung sinngemäss. In diesem Fall übernimmt der schweizerische Versicherer den
-Gesamtbetrag der in Rechnung gestellten Kosten.
+4. Für die Personen, die in Deutschland, Ungarn, Österreich, Belgien, Frankreich
+oder den Niederlanden wohnen, jedoch in der Schweiz für Krankenpflege versichert
+sind, gilt bei einem Aufenthalt in der Schweiz Artikel 20 erster und zweiter Satz der
+Verordnung sinngemäss. In diesem Fall übernimmt der schweizerische Versicherer
+den Gesamtbetrag der in Rechnung gestellten Kosten.
 5. Für die Anwendung der Artikel 22, 22a, 22b, 22c, 25 und 31 der Verordnung
 übernimmt der schweizerische Versicherer den Gesamtbetrag der in Rechnung
 gestellten Kosten.
@@ -2441,6 +2445,9 @@ sofern er keine anderweitige Erwerbstätigkeit ausserhalb der Schweiz aufnimmt.
 p) Anhang VII wird wie folgt ergänzt:
 Ausübung einer selbstständigen Tätigkeit in der Schweiz und einer abhängigen
 Tätigkeit in einem anderen Staat, für den dieses Abkommen gilt.
+q) Anhang VIII wird wie folgt ergänzt:
+Schweiz
+Keine
 2.
 
 372 R 0574: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972
@@ -2462,14 +2469,13 @@ abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
 Verordnung (EWG) Nr. 1408/71,
 398 R 1223: Verordnung (EG) Nr. 1223/98 des Rates vom 4. Juni 1998 (ABl. L 168
 vom 13.6.98, S. 1), zur Änderung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige
-sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71.
-
-50
+sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwan50
 
 Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
 
+dern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71.
 398 R 1606: Verordnung (EG) Nr. 1606/98 des Rates vom 29. Juni 1998 (ABl.
 L 209 vom 25.7.98, S.1), zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
 Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
@@ -2502,12 +2508,10 @@ S. 16).
 zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung
 der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen
 Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige,
-die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 62 vom 5.3.2002, S. 17).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
-der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
-die Europäische Union begründenden Verträge vom 16. April 2003.
+die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 62 vom 5.3.2002, S. 17)
+und, nach dem Inkrafttreten des Protokolls zu dem Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im Hinblick auf die
+Aufnahme der Tschechischen Republik, der Republik Estland, der Republik Zypern,
+der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik
 
 51
 
@@ -2515,19 +2519,62 @@ die Europäische Union begründenden Verträge vom 16. April 2003.
 
 Freundschaft. Niederlassung und Aufenthalt
 
+Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik
+als Vertragsparteien infolge ihres Beitritts zur Europäischen Union.
+303 R 1851: Verordnung (EG) Nr. 1851/2003 der Kommission vom 17. Oktober
+2003 zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der
+sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 271 vom
+22.10.2003 S. 3) und nach dem Inkrafttreten des Protokolls zu dem Abkommen
+zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und
+der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im
+Hinblick auf die Aufnahme der Tschechischen Republik, der Republik Estland, der
+Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der
+Slowakischen Republik als Vertragsparteien infolge ihres Beitritts zur Europäischen
+Union.
+12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen
+Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
+der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
+die Europäische Union begründenden Verträge vom 16. April 2003.
+304 R 631: Verordnung (EG) Nr. 631/2004 vom 31. März 2004 des Europäischen
+Parlaments und des Rates zur Änderung der Verordnung (EWG) Nr. 1408/71 des
+Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
+Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6. 4. 2004, S. 1).
 Die Verordnung gilt für die Zwecke dieses Abkommens mit folgenden
 Anpassungen:
 a) Anhang 1 wird wie folgt ergänzt:
 Schweiz
-1. Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
-Berne – Ufficio federale delle assicurazioni sociali, Berna.
+1. Bundesamt für Sozialversicherungen67, Bern – Office fédéral des assurances
+sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
 Labour, Berne.
 b) Anhang 2 wird wie folgt ergänzt:
+67
+
+52
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
+
+C. DEUTSCHLAND
+1. In Nummer 2 «Rentenversicherung der Arbeiter, Rentenversicherung der Angestellten und knappschaftliche Rentenversicherungen» wird Buchstabe a Ziffer i Satz
+1 wie folgt ergänzt:
+‹falls die betreffende Person in der Schweiz oder als schweizerischer Staatsangehöriger im Gebiet eines Nichtmitgliedstaates wohnt:
+Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
+2. In Nummer 2 «Rentenversicherung der Arbeiter, Rentenversicherung der Angestellten und knappschaftliche Rentenversicherungen» wird Buchstabe b Ziffer i Satz
+1 wie folgt ergänzt:
+‹falls der letzte nach den Rechtsvorschriften eines anderen Mitgliedstaats entrichtete
+Beitrag an einen schweizerischen Rentenversicherungsträger entrichtet worden ist:
+Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
 Schweiz
 1. Krankheit und Mutterschaft
-Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung67, bei dem die betreffende Person versichert ist.
+Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung68, bei dem die betreffende Person versichert ist.
 2. Invalidität
 a)
 
@@ -2544,6 +2591,9 @@ Berufliche Vorsorge:
 Pensionskasse, der der letzte Arbeitgeber angeschlossen ist.
 
 3 Alter und Tod
+
+68
+
 a)
 
 Alters- und Hinterlassenenversicherung:
@@ -2558,23 +2608,21 @@ b)
 Berufliche Vorsorge:
 Pensionskasse, der der letzte Arbeitgeber angeschlossen ist.
 
+SR 832.10
+
+53
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
+
 4. Arbeitsunfälle und Berufskrankheiten
 a)
-
-67
-
-52
 
 Arbeitnehmer:
 Unfallversicherer, bei dem der Arbeitgeber versichert ist.
 
-SR 832.10
-
-Freizügigkeit - Abk. mit der EG
-
 b)
-
-0.142.112.681
 
 Selbstständige:
 Unfallversicherer, bei dem die betreffende Person freiwillig versichert ist.
@@ -2602,7 +2650,7 @@ Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantona
 b)
 
 Kantonale Regelungen:
-i) 68 Arbeitnehmer:
+i) 69 Arbeitnehmer:
 Familienausgleichskasse – Caisse de compensation familiale – Cassa di
 compensazione familiale, der der Arbeitgeber angeschlossen ist, oder
 der Arbeitgeber.
@@ -2610,10 +2658,25 @@ ii) Selbstständige:
 Vom Kanton bestimmter Träger.
 
 c) Anhang 3 wird wie folgt ergänzt:
+C. DEUTSCHLAND
+In Nummer 3 «Rentenversicherung» wird Buchstabe a wie folgt ergänzt:
+‹Im Verhältnis zur Schweiz:
+Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
 Schweiz
 1. Krankheit und Mutterschaft
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione commune LaMal, Soletta.
+
+69
+
+54
+
+AS 2003 3541
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
+
 2. Invalidität
 a)
 
@@ -2629,20 +2692,11 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 3. Alter und Tod
 a)
 
-68
-
 Alters- und Hinterlassenenversicherung:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
 
-AS 2003 3541
-
-53
-
-0.142.112.681
 b)
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Berufliche Vorsorge:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
@@ -2665,6 +2719,10 @@ Vom Arbeitgeber gewählte Arbeitslosenkasse.
 6. Familienleistungen
 Vom Wohn- oder Aufenthaltskanton bestimmter Träger.
 d) Anhang 4 wird wie folgt ergänzt:
+C. DEUTSCHLAND
+In Nummer 3 «Rentenversicherung» wird Buchstabe b wie folgt ergänzt:
+‹Im Verhältnis zur Schweiz:
+Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
 Schweiz
 1. Krankheit und Mutterschaft
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
@@ -2676,7 +2734,12 @@ Invalidenversicherung:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
 
+55
+
+0.142.112.681
 b)
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Berufliche Vorsorge:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
@@ -2701,14 +2764,8 @@ contro gli incidenti, Lucerna.
 Arbeitslosigkeit. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’État à l’économie, Direction du travail, Berne.– Segretariato di Stato
 dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs,
 Directorate of Labour, Berne.
-54
-
-Freizügigkeit - Abk. mit der EG
-
-0.142.112.681
-
 6. Familienleistungen
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
+Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances sociales,
 Berne – Ufficio federale delle assicurazioni sociali, Berna.
 e) Anhang 5 wird wie folgt ergänzt:
 Schweiz
@@ -2724,6 +2781,13 @@ Schweiz
 Gegenstandslos.
 i) Anhang 9 wird wie folgt ergänzt:
 Schweiz
+
+56
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
+
 Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
 der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung gewähren.
 j) Anhang 10 wird wie folgt ergänzt:
@@ -2739,26 +2803,21 @@ e invalidità;
 b)
 
 in Verbindung mit Artikel 17 der Verordnung:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
+Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
 2. Für die Anwendung von Artikel 11a Absatz 1 der Durchführungsverordnung:
 a)
 
 in Verbindung mit Artikel 14a Absatz 1 und Artikel 14b Absatz 2 der Verordnung:
-zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversi55
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-cherung – Caisse de compensation de l’assurance-vieillesse, survivants et
+zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de compensation de l’assurance-vieillesse, survivants et
 invalidité – Cassa di compensazione dell’assicurazione vecchiaia, superstiti
 e invalidità;
+
 b)
 
 in Verbindung mit Artikel 17 der Verordnung:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
+Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
 3. Für die Anwendung von Artikel 12a der Durchführungsverordnung:
@@ -2774,6 +2833,13 @@ Artikel 82 Absatz 2 und von Artikel 86 Absatz 2 der Durchführungsverordnung:
 Gemeindeverwaltung – Administration communale – Amministrazione communale,
 des Wohnortes.
 6. Für die Anwendung von Artikel 80 Absatz 2 und Artikel 81 der Durchführungsverordnung:
+
+57
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
+
 Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
 Labour, Berne.
@@ -2801,17 +2867,11 @@ Affairs, Directorate of Labour, Berne.
 8. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
 a)
 
-56
-
 in Verbindung mit Artikel 20 Absatz 1 der Durchführungsverordnung:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
 Soleure – Istituzione commune LaMal, Soletta.
 
-Freizügigkeit - Abk. mit der EG
-
 b)
-
-0.142.112.681
 
 in Verbindung mit Artikel 62 Absatz 1 der Durchführungsverordnung:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
@@ -2829,8 +2889,14 @@ Abschnitt B:
 Beschlüsse, die die Vertragsparteien berücksichtigen
 4.1
 
+58
+
 373 D 0919(02): Beschluss Nr. 74 vom 22. Februar 1973 über die Gewährung von Sachleistungen bei vorübergehendem Aufenthalt nach Artikel 22
 Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG) Nr. 1408/71 und Artikel 21 der Verordnung (EWG) Nr. 574/72 (ABl. C 75 vom 19.9.1973, S. 4).
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
 
 4.2
 
@@ -2864,12 +2930,6 @@ Artikels 68 Absatz 2 der Verordnung (EWG) Nr. 1408/71 und des Artikels
 82 der Verordnung (EWG) Nr. 574/72 bezüglich der Familienzuschläge zu
 den Leistungen bei Arbeitslosigkeit (ABl. C 75 vom 19.9.1973, S. 14).
 
-57
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
 4.7
 
 373 D 0919(13): Beschluss Nr. 85 vom 22. Februar 1973 zur Auslegung des
@@ -2900,6 +2960,12 @@ bezüglich der Mitglieder des Geschäftspersonals der diplomatischen Vertretunge
 Artikels 46 Absatz 3 der Verordnung (EWG) Nr. 1408/71 des Rates über die
 Feststellung der nach Absatz 1 dieses Artikels geschuldeten Leistungen
 (ABl. C 86 vom 20.7.1974, S. 8).
+
+59
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 4.11
 
@@ -2936,16 +3002,9 @@ Erstattung dieser Leistungen (ABl. C 150 vom 5.7.1975, S.3).
 
 4.17
 
-383 D 0115: Beschluss Nr. 115 vom 15. Dezember 1982 über die Gewährung von Körperersatzstücken, grösseren Hilfsmitteln und anderen Sachleistungen von erheblicher Bedeutung, die unter Artikel 24 Absatz 2 der Ver-
-
-58
-
-Freizügigkeit - Abk. mit der EG
-
-0.142.112.681
-
-ordnung (EWG) Nr. 1408/71 des Rates fallen (ABl. C 193 vom 20.7.1983,
+383 D 0115: Beschluss Nr. 115 vom 15. Dezember 1982 über die Gewährung von Körperersatzstücken, grösseren Hilfsmitteln und anderen Sachleistungen von erheblicher Bedeutung, die unter Artikel 24 Absatz 2 der Verordnung (EWG) Nr. 1408/71 des Rates fallen (ABl. C 193 vom 20.7.1983,
 S. 7).
+
 4.18
 
 383 D 0117: Beschluss Nr. 117 vom 7. Juli 1982 über die Durchführung des
@@ -2960,33 +3019,19 @@ Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta,
 der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge vom 16. April 2003.
 Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
 Artikel 2 Absatz 2 wird wie folgt ergänzt:
-Schweiz
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
 
-4.19
+60
 
-383 D 1112(02): Beschluss Nr. 118 vom 20. April 1983 über die Durchführung des Artikels 50 Absatz 1 Buchstabe b der Verordnung (EWG)
-Nr. 574/72 des Rates vom 21. März 1972 (ABl. C 306 vom 12.11.1983,
-S. 2), geändert durch:
-1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
-der Republik Finnland und des Königreichs Schweden und die Anpassungen
-der die Europäische Union begründenden Verträge (ABl. C 241 vom
-29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S.1).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik
-Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta,
-der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge vom 16. April 2003.
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Artikel 2 Absatz 4 wird wie folgt ergänzt:
-Schweiz
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-59
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Schweiz
+Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
+Genève – Cassa svizzera di compensazione, Ginevra.
+4.19
+
+...
 
 4.20
 
@@ -3042,21 +3087,18 @@ der die Europäische Union begründenden Verträge (ABl. C 241 vom
 29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S.1).
 Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
 Artikel 2 Absatz 2 wird wie folgt ergänzt:
-800 Schweizer Franken für den Träger des schweizerischen Wohnortes.
-
-4.27
-
-60
-
-388 D 64: Beschluss Nr. 136 vom 1. Juli 1987 zur Auslegung des Artikels
-45 Absätze 1 bis 3 der Verordnung (EWG) Nr. 1408/71 des Rates bezüglich
-der Berücksichtigung von Versicherungszeiten, die nach den Rechtsvor-
-
-Freizügigkeit - Abk. mit der EG
+61
 
 0.142.112.681
 
-schriften anderer Mitgliedstaaten zurückgelegt worden sind, im Hinblick auf
+Freundschaft. Niederlassung und Aufenthalt
+
+800 Schweizer Franken für den Träger des schweizerischen Wohnortes.
+4.27
+
+388 D 64: Beschluss Nr. 136 vom 1. Juli 1987 zur Auslegung des Artikels
+45 Absätze 1 bis 3 der Verordnung (EWG) Nr. 1408/71 des Rates bezüglich
+der Berücksichtigung von Versicherungszeiten, die nach den Rechtsvorschriften anderer Mitgliedstaaten zurückgelegt worden sind, im Hinblick auf
 den Erwerb, die Aufrechterhaltung oder das Wiederaufleben des Leistungsanspruchs (ABl. C 64 vom 9.3.1988, S. 7), geändert durch:
 1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
 der Republik Finnland und des Königreichs Schweden und die Anpassungen
@@ -3069,6 +3111,7 @@ Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
 Der Anhang wird wie folgt ergänzt:
 Schweiz
 Gegenstandslos.
+
 4.28
 
 389 D 606: Beschluss Nr. 137 vom 15. Dezember 1988 über die Durchführung des Artikels 15 Absatz 3 der Verordnung (EWG) Nr. 574/72 des Rates
@@ -3096,17 +3139,15 @@ bezogene Entgelt anzuwenden ist (ABl. C 94 vom 12.4.1990, S. 4).
 
 4.32
 
-390 Y 412 (03): Beschluss Nr. 141 vom 17. Oktober 1989 zur Änderung des
-Beschlusses Nr. 127 vom 17. Oktober 1985 über die Aufstellung der in Artikel 94 Absatz 4 und Artikel 95 Absatz 4 der Verordnung (EWG) Nr. 574/72
-des Rates vom 21. März 1972 vorgesehenen Verzeichnisse (ABl. C 94 vom
-12.4.1990, S. 5).
+...
 
-61
+62
 
-0.142.112.681
+Freizügigkeit - Abk. mit der EG
+
 4.33
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
 390 Y 330 (01): Beschluss Nr. 142 vom 13. Februar 1990 zur Durchführung
 der Artikel 73, 74 und 75 der Verordnung (EWG) Nr. 1408/71 des Rates
@@ -3154,15 +3195,15 @@ Genève – Cassa svizzera di compensazione, Ginevra.
 
 4.38
 
-62
-
 394 D 602: Beschluss Nr. 151 vom 22. April 1993 zur Anwendung des
 Artikels 10a der Verordnung (EWG) Nr. 1408/71 und des Artikels 2 der
 Verordnung (EWG) Nr. 1247/92 (ABl. L 244 vom 19.9.1994, S. 1).
 
-Freizügigkeit - Abk. mit der EG
+63
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
 Der Anhang wird wie folgt ergänzt:
@@ -3177,7 +3218,8 @@ Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
 d’État à l’économie, Direction du travail, Berne – Segretariato di Stato
 dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of Labour, Berne.
 3. Familienleistungen
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
+Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali,
+Berna.
 4.39
 
 394 D 604: Beschluss Nr. 153 vom 7. Oktober 1993 über die zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des
@@ -3214,18 +3256,19 @@ vom 27.12.1996, S. 1).
 Beschlusses Nr. 86 vom 24. September 1973 über die Arbeitsweise und die
 Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer (ABl. L 294 vom 8.12.1995, S.38).
 
-4.45
+64
 
-396 D 172: Beschluss Nr. 160 vom 28. November 1995 zum Geltungsbereich des Artikels 71 Absatz 1 Buchstabe b Ziffer ii) der Verordnung (EWG)
-63
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+4.45
 
+396 D 172: Beschluss Nr. 160 vom 28. November 1995 zum Geltungsbereich des Artikels 71 Absatz 1 Buchstabe b Ziffer ii) der Verordnung (EWG)
 Nr. 1408/71 des Rates im Zusammenhang mit dem Anspruch auf Leistungen
 wegen Arbeitslosigkeit bei anderen Arbeitnehmern als Grenzgängern, die
 während ihrer letzten Beschäftigung im Gebiet eines anderen als des zuständigen Mitgliedstaats gewohnt haben (ABl. C 49 vom 28.2.1996, S. 31).
+
 4.46
 
 ...
@@ -3236,9 +3279,7 @@ während ihrer letzten Beschäftigung im Gebiet eines anderen als des zuständig
 
 4.48
 
-396 D 555: Beschluss Nr. 163 vom 31. Mai 1996 zur Auslegung des Artikels 22 Absatz 1 Buchstabe a der Verordnung (EWG) Nr. 1408/71 des Rates
-betreffend Personen, die Nierendialyse oder Sauerstofftherapie benötigen
-(ABl. L 241 vom 21.9.1996, S. 31).
+...
 
 4.49
 
@@ -3289,11 +3330,11 @@ des Rates vom 21. März 1972 vorgesehenen Verzeichnisse (ABl. L 275 vom
 Beschlusses Nr. 135 vom 1. Juli 1987 über die Gewährung von Sachleistungen nach Artikel 17 Absatz 7 und Artikel 60 Absatz 6 der Verordnung
 (EWG) Nr. 574/72 und den Begriff der Dringlichkeit im Sinne des Artikels 20 der Verordnung (EWG) Nr. 1408/71 und der äussersten Dringlich-
 
-64
-
-Freizügigkeit - Abk. mit der EG
+65
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 keit im Sinne des Artikels 17 Absatz 7 und des Artikels 60 Absatz 6
 der Verordnung (EWG) Nr. 574/72 (ABl. L 143 vom 8.6.1999, S. 11).
@@ -3362,11 +3403,13 @@ vom 25.1.2001, S. 33).
 4.66.
 
 301 D 0891: Beschluss Nr. 181 vom 13. Dezember 2000 zur Auslegung des
-Artikels 14 Absatz 1, des Artikels 14a Absatz 1 und des Artikels 14b Absät65
+Artikels 14 Absatz 1, des Artikels 14a Absatz 1 und des Artikels 14b Absät-
+
+66
+
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 ze 1 und 2 der Verordnung (EWG) Nr. 1408/71 des Rates hinsichtlich der
 auf entsandte Arbeitnehmer sowie auf Selbstständige, die vorübergehend
@@ -3379,10 +3422,105 @@ Bearbeitung von Rentenanträgen (ABl. L 230 vom 28.8.2001, S. 20).
 
 4.68.
 
-302 D 0155: Beschluss Nr. 183 vom 27. Juni 2001 über die Auslegung des
-Artikels 22 Absatz 1 Buchstabe a) der Verordnung (EWG) Nr. 1408/71 im
-Zusammenhang mit Sachleistungen bei Schwangerschaft und Entbindung
-(ABl. L 54 vom 25.2.2002, S. 39).»
+...
+
+4.69
+
+Beschluss Nr. 184 vom 10. Dezember 2001 über die Muster der zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des
+Rates erforderlichen Vordrucke (E 201 bis E 207, E 210, E 213 und E 215)
+(ABl. L 304 vom 6.11.2002, S.1)
+
+4.70
+
+Beschluss Nr. 185 vom 27. Juni 2002 zur Änderung des Beschlusses Nr. 153
+vom 7. Oktober 1993 (Vordruck E 108) und des Beschlusses Nr. 170 vom
+11. Juni 1998 (Aufstellung der in Artikel 94 Absatz 4 und Artikel 95 Absatz
+4 der Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 vorgesehenen Verzeichnisse) (ABl. L 55 vom 1.3.2003, S.74)
+
+4.71
+
+Beschluss Nr. 186 vom 27. Juni 2002 über die Muster der zur Durchführung
+der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 101) (ABl. L 55, 1.3.2003, S.80)
+
+4.72
+
+Beschluss Nr. 187 vom 27. Juni 2002 über die Muster der zur Durchführung
+der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 111 und E 111B) (ABl. L 93 vom 10.4.2003,
+S. 40)
+
+4.73
+
+Beschluss Nr. 188 vom 10. Dezember 2002 über die Muster der zur Durchführung der Verordnungen (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 210 und E 211) (ABl. L 112 vom 6.5.2003, S. 12)
+
+4.74
+
+Beschluss Nr. 189 vom 18. Juni 2003 zur Ersetzung der zur Durchführung
+der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke für den Zugang zu Sachleistungen bei einem vorübergehenden Aufenthalt in einem anderen Mitgliedstaat als dem zuständigen
+Staat oder Wohnstaat durch die Europäische Krankenversicherungskarte
+(ABl. L 276 vom 27.10.2003, S. 1)
+
+4.75
+
+Beschluss Nr. 190 vom 18. Juni 2003 betreffend die technischen Merkmale
+der Europäischen Krankenversicherungskarte (ABl. L 276 vom 27.10.2003,
+S. 4)
+
+4.76
+
+Beschluss Nr. 191 vom 18. Juni 2003 betreffend die Ersetzung der Vordrucke E 111 und E 111 B durch die Europäische Krankenversicherungskarte
+(ABl. L 276 vom 27.10.2003, S. 19)
+
+4.77
+
+Beschluss Nr. 192 vom 29. Oktober 2003 über die Durchführung des Artikels 50 Absatz 1 Buchstabe b der Verordnung (EWG) Nr. 574/72 des Rates
+(ABl. L 104 vom 8.4.2004, S. 114)
+
+67
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
+
+Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+Ziffer 2.4 wird wie folgt ergänzt:
+Schweiz
+Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
+Genève – Cassa svizzera di compensazione, Ginevra.
+4.78
+
+Beschluss Nr. 193 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 123)
+
+4.79
+
+Beschluss Nr. 194 vom 17. Dezember 2003 zur einheitlichen Anwendung
+von Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG)
+Nr. 1408/71 im Aufenthaltsmitgliedstaat (ABl. L 104 vom 8.4.2004, S.127)
+
+4.80
+
+Beschluss Nr. 195 vom 23. März 2004 über die einheitliche Anwendung von
+Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG)
+Nr. 1408/71 im Zusammenhang mit Sachleistungen bei Schwangerschaft
+und Entbindung (ABl. L 160 vom 30.4.2004, S. 134)
+
+4.81
+
+Beschluss Nr. 196 vom 23. März 2004 in Anwendung von Artikel 22 Absatz
+1a der Verordnung (EWG) Nr. 1408/71 (ABl. L 160 vom 30.4.2004, S.135)
+
+4.82
+
+Beschluss Nr. 197 vom 23. März 2004 zu den Übergangszeiten für die
+Einführung der Europäischen Krankenversicherungskarte gemäß Artikel 5
+des Beschlusses Nr. 191 (ABl. L 343 vom 19.11.2004, S. 28)
+
+4.83
+
+Beschluss Nr. 198 vom 23. März 2004 über den Ersatz und die Aufhebung
+der Muster der zur Durchführung der Verordnungen (EWG) Nr. 1408/71
+und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 110, E 111, E
+111 B, E 113, E 114, E 119, E 128 und E 128 B) (ABl. L 259 vom 5.8.2004,
+S. 1)
 
 Abschnitt C:
 Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
@@ -3402,6 +3540,12 @@ Nr. 1408/71 und (EWG) Nr. 574/72 des Rates (angenommen von der Verwaltungskommis
 385 Y 0016: Empfehlung Nr. 16 vom 12. Dezember 1984 zum Abschluss
 von Vereinbarungen auf Grund des Artikels 17 der Verordnung (EWG)
 Nr. 1408/71 des Rates (ABl. C 273 vom 24.10.1985, S. 3).
+
+68
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
 
 5.4
 
@@ -3427,15 +3571,9 @@ Einreichung und Bereinigung gegenseitiger Forderungen (ABl. L 259 vom
 
 397 Y 0304(01): Empfehlung Nr. 21 vom 28. November 1996 zur Anwendung von Artikel 69 Absatz 1 Buchstabe a der Verordnung (EWG)
 Nr. 1408/71 auf Arbeitslose, die ihren in einem anderen Mitgliedstaat als
-
-66
-
-Freizügigkeit - Abk. mit der EG
-
-0.142.112.681
-
 dem zuständigen Staat beschäftigten Ehepartner begleiten (ABl. C 67 vom
 4.3.1997, S. 3).
+
 5.9
 
 380 Y 0609(03): Aktualisierung der Erklärungen der Mitgliedstaaten zu
@@ -3473,9 +3611,14 @@ den Abschluss eines Abkommens zwischen diesen beiden Regierungen über
 verschiedene Fragen der sozialen Sicherheit gemäss Artikel 8 Absatz 2 und
 Artikel 96 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
+69
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
+
 deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl.
 C 323 vom 11.12.1980, S. 1).
-
 6.4
 
 L/90/87/S. 39: Erklärung der Französischen Republik nach Artikel 1 Buchstabe j der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
@@ -3483,16 +3626,14 @@ L/90/87/S. 39: Erklärung der Französischen Republik nach Artikel 1 Buchstabe j
 und Selbstständige sowie deren Familienangehörige, die innerhalb der
 Gemeinschaft zu- und abwandern (ABl. L 90 vom 2.4.1987, S. 39).
 
-67
+6.5
 
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
+Empfehlung Nr. 23 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 125).
 
 Protokoll
 zu Anhang II des Abkommens über die Freizügigkeit
 Arbeitslosenversicherung
-1.69
+1.70
 
 Betreffend die Arbeitslosenversicherung der Arbeitnehmer mit einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr gilt
 folgende Regelung:
@@ -3500,7 +3641,7 @@ folgende Regelung:
 1.1
 
 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)70 vorgesehenen Mindestzeitraums71 in der Schweiz Beiträge
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)71 vorgesehenen Mindestzeitraums72 in der Schweiz Beiträge
 entrichtet haben und auch die übrigen Voraussetzungen für den Anspruch
 auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen
 Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
@@ -3518,20 +3659,12 @@ unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer dort den
 Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten
 Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
 
-1.3
+70
 
-Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
-Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet.
-a) Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes
-Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
-der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
-
-69
+71
+72
 
 70
-71
-
-68
 
 Für Arbeitnehmer, die Staatsangehörige der Tschechischen Republik, der Republik
 Estland, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik
@@ -3542,18 +3675,21 @@ Derzeit 6 Monate, 12 Monate bei wiederholter Arbeitslosigkeit
 
 Freizügigkeit - Abk. mit der EG
 
-b)
-
-c)
-
 0.142.112.681
 
-Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
+1.3
+
+Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
+Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet.
+a) Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes
+Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
+der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
+b) Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
 Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer
 1.2 genannten Entschädigungen entspricht, den Heimatstaaten der
 Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen
-eine Rücklage einbehält72.
-Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
+eine Rücklage einbehält73.
+c) Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
 Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
 
 2.
@@ -3579,15 +3715,11 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
 Austrittsleistung nach dem schweizerischen Bundesgesetz über die Freizügigkeit in
 der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember
-199373 auf Antrag einem Arbeitnehmer oder Selbstständigen, der beabsichtigt, die
+199374 auf Antrag einem Arbeitnehmer oder Selbstständigen, der beabsichtigt, die
 Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
-nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
-ausgezahlt, sofern er die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses
-Abkommens verlässt.
-
-72
-
 73
+
+74
 
 Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
 Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
@@ -3595,13 +3727,22 @@ mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens se
 Monate lang Beiträge gezahlt haben.
 SR 831.42
 
-69
+71
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Anhang III74
+nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
+ausgezahlt, sofern er die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses
+Abkommens verlässt.
+
+72
+
+Freizügigkeit - Abk. mit der EG
+
+0.142.112.681
+Anhang III75
 
 Anhang III
 Gegenseitige Anerkennung beruflicher Qualifikationen
@@ -3645,7 +3786,7 @@ L 217 vom 23.8.1994, S. 8).
 Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl.
 L 184 vom 3.8.1995, S. 21).
 
-74
+75
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses
 EG-Schweiz vom 30. April 2004 (AS 2004 4203). Bereinigt gemäss Anhang III des Prot.
@@ -3653,10 +3794,9 @@ vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neue
 EG-Mitgliedstaaten, von der BVers genehmigt am 17. Dez. 2004 und in Kraft seit
 1. April 2006 (AS 2006 995; BBl 2004 5891 6565)..
 
-70
+73
 
-Freizügigkeit - Abk. mit der EG
-
+0.142.112.681
 –
 
 –
@@ -3667,7 +3807,7 @@ Freizügigkeit - Abk. mit der EG
 
 3.
 
-0.142.112.681
+Freundschaft. Niederlassung und Aufenthalt
 
 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
 Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
@@ -3709,6 +3849,8 @@ einschliesslich der Berichtigung 31999L0042R(01) in ABl. L 23 vom
 B. Rechtsberufe
 4.
 
+74
+
 377L0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur
 Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs
 der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17), geändert durch:
@@ -3718,12 +3860,11 @@ S. 91).
 und der Portugiesischen Republik und die Anpassungen der Verträge
 (ABl. L 302 vom 15.11.1985, S. 160).
 
-71
+Freizügigkeit - Abk. mit der EG
 
-0.142.112.681
 –
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
 Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
@@ -3758,8 +3899,6 @@ Rechte (ABl. L 385 vom 31.12.1981, S. 25).
 Ärzte
 7.
 
-72
-
 393L0016: Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer
 Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl.
 L 165 vom 7.7.1993, S. 1), geändert durch:
@@ -3769,9 +3908,9 @@ den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
 vom 1.1.1995, S. 1).
 – 398L0021: Richtlinie 98/21/EG der Kommission vom 8. April 1998 zur
 Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der
-Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Dip-
+Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Dip75
 
-Freizügigkeit - Abk. mit der EG
+0.142.112.681
 
 –
 
@@ -3783,7 +3922,9 @@ Freizügigkeit - Abk. mit der EG
 –
 a)
 
-0.142.112.681
+76
+
+Freundschaft. Niederlassung und Aufenthalt
 
 lome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl.
 L 119 vom 22.4.1998, S. 15).
@@ -3820,11 +3961,9 @@ Artikel 3 wird ersetzt durch Anhang A über die Diplome, Prüfungszeugnisse
 und sonstigen Befähigungsnachweise des Arztes; dieser Anhang wird wie
 folgt ergänzt:
 
-73
-
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit - Abk. mit der EG
 
 «Anhang A
 Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes
@@ -3894,15 +4033,15 @@ dei medici svizzeri
 ...»
 c)
 
-74
-
 Artikel 5 Absatz 3 sowie Artikel 7 Absatz 2 werden ersetzt durch Anhang C
 über die Bezeichnungen der fachärztlichen Weiterbildungen; dieser Anhang
 wird wie folgt ergänzt:
 
+77
+
 0.142.112.681
 
-Freizügigkeit - Abk. mit der EG
+Freundschaft. Niederlassung und Aufenthalt
 
 «Anhang C
 Liste der Bezeichnungen der fachärztlichen Weiterbildungen
@@ -3964,17 +4103,17 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
+78
+
 Oto-rhino-laryngologie
 Oto-Rhino-Laryngologie
 Otorinolaringoiatria
 
-75
-
 0.142.112.681
 
-Land
+Freizügigkeit - Abk. mit der EG
 
-Freundschaft. Niederlassung und Aufenthalt
+Land
 
 Titel des Befähigungsnachweises
 
@@ -4034,17 +4173,17 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-76
-
 Psychiatrie et psychothérapie
 Psychiatrie und Psychotherapie
 Psichiatria e psicoterapia
 
+79
+
 0.142.112.681
 
-Freizügigkeit - Abk. mit der EG
-
 Land
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Titel des Befähigungsnachweises
 
@@ -4106,17 +4245,17 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
+80
+
 Gastro-entérologie
 Gastroenterologie
 Gastroenterologia
 
-77
-
 0.142.112.681
 
-Land
+Freizügigkeit - Abk. mit der EG
 
-Freundschaft. Niederlassung und Aufenthalt
+Land
 
 Titel des Befähigungsnachweises
 
@@ -4175,11 +4314,11 @@ viaggio
 Kinder- und Jugendpsychiatrie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-78
+81
 
 0.142.112.681
 
-Freizügigkeit - Abk. mit der EG
+Freundschaft. Niederlassung und Aufenthalt
 
 Land
 
@@ -4244,17 +4383,17 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
+82
+
 Médecine nucléaire
 Nuklearmedizin
 Medicina nucleare
 
-79
-
 0.142.112.681
 
-Land
+Freizügigkeit - Abk. mit der EG
 
-Freundschaft. Niederlassung und Aufenthalt
+Land
 
 Titel des Befähigungsnachweises
 
@@ -4286,8 +4425,6 @@ ii) Berufsbezeichnungen
 Krankenpflegepersonal
 8.
 
-80
-
 377L0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die
 gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
 Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die
@@ -4308,12 +4445,13 @@ und der Portugiesischen Republik und die Anpassungen der Verträge
 (ABl. L 353 vom 17.12.1990, S. 73).
 – 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
 Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
+83
 
 0.142.112.681
 
-Freizügigkeit - Abk. mit der EG
-
 –
+
+Freundschaft. Niederlassung und Aufenthalt
 
 den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
 vom 1.1.1995, S. 1).
@@ -4379,16 +4517,17 @@ Scuole che propongono dei
 cicli di formazione
 riconosciuti dallo Stato
 
+...»
+84
+
 Zusätzliche
 Bescheinigung
 
-...»
-81
+Freizügigkeit - Abk. mit der EG
 
-0.142.112.681
 9.
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
 377L0453: Richtlinie 77/453/EWG des Rates vom 27. Juni 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten der
 Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege
@@ -4414,8 +4553,6 @@ Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
 Zahnärzte
 10.
-
-82
 
 378L0686: Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die
 gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
@@ -4446,10 +4583,11 @@ und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflich
 80/154/EWG,
 80/155/EWG,
 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
+85
 
 0.142.112.681
 
-Freizügigkeit - Abk. mit der EG
+Freundschaft. Niederlassung und Aufenthalt
 
 über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
 die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
@@ -4501,14 +4639,14 @@ Bescheinigung
 ...»
 c)
 
+86
+
 Artikel 5 Nummer 1 wird ersetzt durch Anhang B über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Fachzahnarztes;
 dieser Anhang wird wie folgt ergänzt:
 
-83
-
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit - Abk. mit der EG
 
 «Anhang B
 Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Fachzahnarztes
@@ -4585,20 +4723,18 @@ Bescheinigung
 ...»
 11.
 
-84
-
 378L0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des
 Zahnarztes (ABl. L 233 vom 24.8.1978, S. 10), geändert durch:
 – 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
 Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
 den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
 vom 1.1.1995, S. 1).
-
-Freizügigkeit - Abk. mit der EG
-
-–
+87
 
 0.142.112.681
+–
+
+Freundschaft. Niederlassung und Aufenthalt
 
 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
 des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
@@ -4619,6 +4755,8 @@ Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
 Tierärzte
 12.
+
+88
 
 378L1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978 für
 die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
@@ -4653,12 +4791,11 @@ die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
 Tierarztes, der Hebamme, des Architekten, des Apothekers und des
 Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
-85
-
 0.142.112.681
-a)
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit - Abk. mit der EG
+
+a)
 
 Artikel 3 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes; dieser Anhang
 wird wie folgt ergänzt:
@@ -4722,25 +4859,23 @@ Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 Hebammen/Entbindungspfleger
 14.
 
-86
-
 380L0154: Richtlinie 80/154/EWG des Rates vom 21. Januar 1980 über die
 gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
 Befähigungsnachweise für Hebammen und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
 auf freien Dienstleistungsverkehr (ABl. L 33 vom 11.2.1980, S. 11), geändert durch:
 – 380L1273: Richtlinie 80/1273/EWG des Rates vom 22. Dezember
 1980 (ABl. L 375 vom 31.12.1980, S. 74).
-
-Freizügigkeit - Abk. mit der EG
-
-–
-–
-–
-–
-
-–
+89
 
 0.142.112.681
+–
+–
+–
+–
+
+–
+
+Freundschaft. Niederlassung und Aufenthalt
 
 185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
 und der Portugiesischen Republik und die Anpassungen der Verträge
@@ -4771,6 +4906,9 @@ Tierarztes, der Hebamme, des Architekten, des Apothekers und des
 Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
 Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+
+90
+
 a)
 
 Artikel 1 wird wie folgt ergänzt:
@@ -4784,11 +4922,9 @@ b)
 Artikel 3 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Hebamme; dieser Anhang
 wird wie folgt ergänzt:
 
-87
-
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit - Abk. mit der EG
 
 «Anhang
 Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Hebamme
@@ -4848,8 +4984,6 @@ Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 Apotheker
 16.
 
-88
-
 385L0432: Richtlinie 85/432/EWG des Rates vom 16. September 1985 zur
 Koordinierung der Rechts- und Verwaltungsvorschriften über bestimmte
 pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 34), geändert
@@ -4861,10 +4995,11 @@ und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflich
 77/453/EWG,
 78/686/EWG,
 78/687/EWG,
-
-Freizügigkeit - Abk. mit der EG
+91
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 78/1026/EWG,
 78/1027/EWG,
@@ -4876,6 +5011,8 @@ die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
 Tierarztes, der Hebamme, des Architekten, des Apothekers und des
 Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 17.
+
+92
 
 385L0433: Richtlinie 85/433/EWG des Rates vom 16. September 1985 über
 die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Apothekers und über Massnahmen zur
@@ -4907,11 +5044,9 @@ die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
 Tierarztes, der Hebamme, des Architekten, des Apothekers und des
 Arztes (ABl. L 206 vom 31.7.2001, S. 1).
 
-89
-
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit - Abk. mit der EG
 
 Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 Artikel 4 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und
@@ -4952,8 +5087,6 @@ Bescheinigung
 D. Architektur
 18.
 
-90
-
 385L0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die
 gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
 Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen
@@ -4981,10 +5114,11 @@ und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflich
 78/1027/EWG,
 80/154/EWG,
 80/155/EWG,
-
-Freizügigkeit - Abk. mit der EG
+93
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
 über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
@@ -5027,6 +5161,8 @@ vom 4. Dezember 2003 (mit der Berichtigung im AB1 C 297 vom
 E. Handels- und Vermittlungstätigkeiten
 20.
 
+94
+
 Die Richtlinien 364L022, 364L0223, 364L0224, 368L0363, 368L0364,
 370L0522, 370L0523 und 375L0369 wurden ausser Kraft gesetzt durch die
 Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates vom
@@ -5034,11 +5170,10 @@ Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates vom
 Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung
 der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77, einschliesslich der Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002,
 S. 48).
-91
+
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Handel mit und Verteilung von Giftstoffen
 21.
@@ -5084,17 +5219,17 @@ Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
 G. Hilfsgewerbetreibende des Verkehrs
 24.
 
-92
-
 Die Richtlinie 382L0470 wurde ausser Kraft gesetzt durch die Richtlinie
 1999/42/EG des Europäischen Parlaments und des Rates vom 7. Juni 1999
 über ein Verfahren zur Anerkennung der Befähigungsnachweise für die
 unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77, einschliesslich der
 Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
 
-Freizügigkeit - Abk. mit der EG
+95
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 H. Filmindustrie
 25.
@@ -5128,15 +5263,15 @@ L 23 vom 25.1.2002, S. 48).
 K. Sonstiges
 28.
 
+96
+
 385D0368: 85/368/EWG: Entscheidung des Rates vom 16. Juli 1985 über
 die Entsprechungen der beruflichen Befähigungsnachweise zwischen Mitgliedstaaten der Europäischen Gemeinschaften (ABl. L 199 vom 31.7.1985,
 S. 56).
 
-93
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Rechtsakte, die durch die Akte betreffend den Beitritt der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
 Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
@@ -5193,11 +5328,11 @@ auf freien Dienstleistungsverkehr (ABl. L 233 vom 24.8.1978, S. 1).
 378 L 0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des
 Zahnarztes (ABl. L 233 vom 24.8.1978, S. 10).
 
-94
-
-Freizügigkeit - Abk. mit der EG
+97
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Tierärzte
 8.
@@ -5238,16 +5373,16 @@ S. 15).
 E. Handel und Verteilung von Giftstoffen
 12.
 
+98
+
 374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
 Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbstständigen Tätigkeiten und die Vermittlertätigkeiten
 des Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
 18.11.1974, S. 5).
 
-95
+Freizügigkeit - Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Erklärung der Schweiz zur Anerkennung der Diplome von Hebammen
 und Krankenschwestern/Krankenpflegern, die für die allgemeine
@@ -5279,11 +5414,11 @@ Richtlinie 80/154/EWG in der Fassung anwendet, die sie am Tag des Wirksamwerdens
 ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im Anschluss an die Erweiterung der Europäischen
 Union haben.
 
-96
-
-Freizügigkeit - Abk. mit der EG
+99
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Abschnitt B:
 Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
@@ -5340,17 +5475,18 @@ Verwaltungsvorschriften für die Tätigkeit des Zahnarztes (ABl. C 202 vom
 Tierärzte
 37.
 
+100
+
 378H1029: 78/1029/EWG: Empfehlung des Rates vom 18. Dezember 1978
 betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die
 Inhaber eines in einem Drittstaat ausgestellten tierärztlichen Diploms sind
 (ABl. L 362 vom 23.12.1978, S. 12).
 
-97
+Freizügigkeit - Abk. mit der EG
 
-0.142.112.681
 38.
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
 378Y1223(01): Erklärungen zur Richtlinie über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
 des Tierarztes und über Massnahmen zur Erleichterung der tatsächlichen
@@ -5367,14 +5503,8 @@ L 253 vom 24.9.1985, S. 45).
 Architektur
 40.
 
-98
-
 385H0386: 85/386/EWG: Empfehlung des Rates vom 10. Juni 1985 betreffend die Inhaber eines in einem Drittland erteilten Diploms auf dem Gebiet
 der Architektur (ABl. L 223 vom 21.8.1985, S. 28).
-
-Freizügigkeit - Abk. mit der EG
-
-0.142.112.681
 
 Protokoll über Zweitwohnungen in Dänemark
 Die Vertragsparteien kommen überein, das Protokoll Nr. 1 des Vertrags zur Gründung der Europäischen Gemeinschaft betreffend den Erwerb von Immobilien in
@@ -5386,7 +5516,7 @@ Die Vertragsparteien kommen überein, das Protokoll Nr. 2 der Akte über den Bei
 Finnlands zur Europäischen Union über die Ålandinseln auch auf dieses Abkommen
 anzuwenden.
 
-99
+101
 
 0.142.112.681
 
@@ -5423,7 +5553,7 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 (Es folgen die Unterschriften)
 
-100
+102
 
 Freizügigkeit - Abk. mit der EG
 
@@ -5450,7 +5580,7 @@ Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 275 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 276 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -5459,11 +5589,11 @@ Erklärung der Schweiz über die Verlängerung des Abkommens
 Die Schweiz erklärt, dass sie nach ihren geltenden innerstaatlichen Verfahren im
 siebten Jahr der Anwendung des Abkommens ihren Standpunkt zu dessen Verlängerung festlegen wird.
 
-75
+76
 
 SR 0.632.401.2
 
-101
+103
 
 0.142.112.681
 
@@ -5510,7 +5640,7 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-102
+104
 
 Freizügigkeit - Abk. mit der EG
 
@@ -5519,16 +5649,16 @@ Freizügigkeit - Abk. mit der EG
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese
 Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand
 übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die
-Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen76 konsultieren.
+Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen77 konsultieren.
 
-76
+77
 
 BBl 1992 IV 668
 
-103
+105
 
 0.142.112.681
 
-104
+106
 
 Freundschaft. Niederlassung und Aufenthalt

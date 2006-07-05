@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20060401-it-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20060706/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20060706-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 28 marzo 2006)
+(Stato 27 dicembre 2006)
 
 La Confederazione svizzera, da una parte,
 e
@@ -499,9 +499,9 @@ Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
 
-(6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le
-statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione
-venga esaminata in sede di Comitato misto.
+(6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni
+del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione venga
+esaminata in sede di Comitato misto.
 (7) Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
 (8) Le disposizioni transitorie in materia di sicurezza sociale e di trasferimento dei
 contributi ai fondi per la disoccupazione sono disciplinate dal protocollo all’allegato II.
@@ -781,7 +781,7 @@ contraente o di rimanervi al termine di un impiego di durata inferiore a un anno
 
 14
 
-Aggiornato giusta l’art. 2 lett. c e l'all. I del prot. del 26 ott. 2004 relativo all’estensione
+Aggiornato giusta l’art. 2 lett. c e l’all. I del prot. del 26 ott. 2004 relativo all’estensione
 dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE,
 approvato dall’AF il 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995;
 FF 2004 5203 5863).
@@ -1802,10 +1802,10 @@ a un anno è previsto in un protocollo annesso al presente Allegato.
 28
 
 Aggiornato giusta l’art. 1 della Dec. n. 2/2003 del Comitato misto UE-Svizzera, del
-15 lug. 2003 (RU 2004 1277) e l’all. II del prot. del 26 ott. 2004 relativo all’estensione
+15 lug. 2003 (RU 2004 1277), dall’all. II del Prot. del 26 ott. 2004 relativo all’estensione
 dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE,
-approvato dall’AF il 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995;
-FF 2004 5203 5863).
+approvato dall’AF il 17 dic. 2004 (RU 2006 995; FF 2004 5203 5863) e dall’art. 1 della
+Dec. n. 1/2006 del Comitato misto UE-Svizzera, del 6 lug. 2006 (RU 2006 5851).
 
 35
 
@@ -1906,17 +1906,22 @@ della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
 Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica
 Slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea, adottato
 il 16 aprile 2003.
-Ai fini dell’Accordo, le disposizioni del regolamento si intendono adattate come
-in appresso:
-a) l’articolo 95bis non si applica;
-b) l’articolo 95ter non si applica;
-
+304 R 631: Regolamento (CE) 631/2004 del Parlamento europeo e del Consiglio del
+31 marzo 2004, che modifica il regolamento (CEE) 1408/71 del Consiglio relativo
+all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
+autonomi e ai loro familiari che si spostano all’interno della Comunità ed il regolamento (CEE) 574/72 del Consiglio, che stabilisce le modalità di applicazione del
+regolamento (CEE) 1408/71, per quanto riguarda l’allineamento dei diritti e la
+semplificazione delle procedure (GU L 100 del 6.4.2004, pag. 1).
 37
 
 0.142.112.681
 
 Amicizia. Domicilio. Dimora
 
+Ai fini dell’Accordo, le disposizioni del regolamento si intendono adattate come
+in appresso:
+a) l’articolo 95bis non si applica;
+b) l’articolo 95ter non si applica;
 c) nell’allegato I, parte I è aggiunto il testo seguente:
 Svizzera
 Se un’istituzione svizzera è l’istituzione competente per la concessione delle prestazioni sanitarie conformemente al titolo III, capitolo 1 del regolamento:
@@ -1941,24 +1946,23 @@ Lucerna, Neuchâtel, Sciaffusa, Svitto, Soletta, Uri, Vallese, Vaud).
 g) nell’allegato II, parte III è aggiunto il testo seguente:
 Svizzera
 Senza oggetto.
-h) nell’allegato IIbis è aggiunto il testo seguente:
-Svizzera
-a)
 
 30
-31
 
 38
 
-Le prestazioni complementari (legge federale sulle prestazioni complementari del 19 marzo 196531) e le prestazioni analoghe previste dalle legislazioni
-cantonali.
-
 RS 831.10
-RS 831.30
 
 Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
+
+h) nell’allegato IIbis è aggiunto il testo seguente:
+Svizzera
+a)
+
+Le prestazioni complementari (legge federale sulle prestazioni complementari del 19 marzo 196531) e le prestazioni analoghe previste dalle legislazioni
+cantonali.
 
 a1) L’assegno per persone indifese (legge federale del 19 giugno 195932 relativa
 all’assicurazione invalidità e legge federale del 20 dicembre 194633
@@ -1996,8 +2000,7 @@ al costo dei posti effettivi di misure relative al mercato del lavoro occupati d
 Austria-Svizzera
 L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 196740
 modificata dagli accordi aggiuntivi n. 1 del 17 maggio 197341, n. 2 del 30 novembre
-197742, n. 3 del 14 dicembre 198743 e n. 4 dell’11 dicembre 199644, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un paese
-terzo.
+31
 32
 33
 34
@@ -2006,12 +2009,8 @@ terzo.
 37
 38
 39
-40
-41
-42
-43
-44
 
+RS 831.30
 RS 831.20
 RS 831.10
 RS 831.20
@@ -2020,11 +2019,6 @@ RS 0.831.109.136.121
 RS 0.831.109.136.122
 RS 0.837.913.6
 RS 0.837.913.61
-RS 0.831.109.163.1
-RU 1974 1168
-RU 1979 1595
-RU 1989 2437
-RU 2001 2442
 
 39
 
@@ -2032,6 +2026,8 @@ RU 2001 2442
 
 Amicizia. Domicilio. Dimora
 
+197742, n. 3 del 14 dicembre 198743 e n. 4 dell’11 dicembre 199644, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un paese
+terzo.
 Belgio-Svizzera
 a)
 
@@ -2064,6 +2060,39 @@ sono esentate dall’affiliazione all’assicurazione malattie svizzera.
 Finlandia-Svizzera
 L’articolo 5, paragrafo 2 della convenzione sulla sicurezza sociale del 28 giugno
 198551.
+
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+
+40
+
+RS 0.831.109.163.1
+RU 1974 1168
+RU 1979 1595
+RU 1989 2437
+RU 2001 2442
+RS 0.831.109.172.1
+RS 0.831.109.314.1
+RS 0.831.109.314.111
+RS 0.831.109.314.112
+RS 0.831.109.332.2
+RU 1983 1369
+RS 0.831.109.345.1
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 Francia-Svizzera
 L’articolo 3, paragrafo 1 della convenzione sulla sicurezza sociale del 3 luglio
 197552 per quanto concerne il pagamento di prestazioni in denaro a persone che
@@ -2072,33 +2101,6 @@ Grecia-Svizzera
 L’articolo 4 della convenzione sulla sicurezza sociale del 1° giugno 197353 per
 quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in un
 paese terzo.
-
-45
-46
-47
-48
-49
-50
-51
-52
-53
-
-40
-
-RS 0.831.109.172.1
-RS 0.831.109.314.1
-RS 0.831.109.314.111
-RS 0.831.109.314.112
-RS 0.831.109.332.2
-RU 1983 1369
-RS 0.831.109.345.1
-RS 0.831.109.349.1
-RS 0.831.109.372.1
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 Italia-Svizzera
 a)
 
@@ -2122,14 +2124,9 @@ Portogallo-Svizzera
 L’articolo 3, seconda frase, della convenzione sulla sicurezza sociale dell’11 settembre 197562, modificata dall’accordo aggiuntivo dell’11 maggio 199463, per quanto
 concerne il pagamento di prestazioni in denaro a persone che risiedono in un paese
 terzo.
-Regno Unito-Svizzera
-L’articolo 3, paragrafi 1 e 2, della convenzione sulla sicurezza sociale del 21 febbraio 196864, per quanto concerne il pagamento di prestazioni in denaro a persone
-che risiedono in un paese terzo.
-Svezia-Svizzera
-L’articolo 5, paragrafo 2, della convenzione sulla sicurezza sociale del 20 ottobre
-197865.
-Repubblica Ceca–Svizzera
-Nulla
+
+52
+53
 54
 55
 56
@@ -2140,9 +2137,9 @@ Nulla
 61
 62
 63
-64
-65
 
+RS 0.831.109.349.1
+RS 0.831.109.372.1
 RS 0.831.109.454.2
 RS 0.831.109.454.22
 RS 0.831.109.454.21
@@ -2153,8 +2150,6 @@ RU 1977 2094
 RS 0.831.109.636.2
 RS 0.831.109.654.1
 RS 0.831.109.654.11
-RS 0.831.109.367.1
-RS 0.831.109.714.1
 
 41
 
@@ -2162,6 +2157,14 @@ RS 0.831.109.714.1
 
 Amicizia. Domicilio. Dimora
 
+Regno Unito-Svizzera
+L’articolo 3, paragrafi 1 e 2, della convenzione sulla sicurezza sociale del 21 febbraio 196864, per quanto concerne il pagamento di prestazioni in denaro a persone
+che risiedono in un paese terzo.
+Svezia-Svizzera
+L’articolo 5, paragrafo 2, della convenzione sulla sicurezza sociale del 20 ottobre
+197865.
+Repubblica Ceca–Svizzera
+Nulla
 Estonia–Svizzera
 Nessuna convenzione
 Cipro–Svizzera
@@ -2180,6 +2183,19 @@ Slovenia–Svizzera
 Nulla
 Slovacchia–Svizzera
 Nulla
+
+64
+65
+
+42
+
+RS 0.831.109.367.1
+RS 0.831.109.714.1
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 j) nell’allegato III, parte B, è aggiunto il testo seguente:
 Germania-Svizzera
 a)
@@ -2199,12 +2215,6 @@ al costo dei posti effettivi di misure relative al mercato del lavoro occupati d
 
 Austria-Svizzera
 L’articolo 4 della convenzione sulla sicurezza sociale del 15 novembre 1967, modificata dalle convenzioni completive n. 1 del 17 maggio 1973, n. 2 del 30 novembre
-42
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 1977, n. 3 del 14 dicembre 1987 e n. 4 dell’11 dicembre 1996, per quanto concerne
 il pagamento di prestazioni in denaro a persone che risiedono in un paese terzo.
 Belgio-Svizzera
@@ -2236,6 +2246,12 @@ Il punto 17 del protocollo finale di detta convenzione; le persone assicurate
 nell’ambito dell’assicurazione spagnola in applicazione di tale disposizione
 sono esentate dall’affiliazione all’assicurazione malattia svizzera.
 
+43
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Finlandia-Svizzera
 L’articolo 5, paragrafo 2, della convenzione sulla sicurezza sociale del 28 giugno
 1985.
@@ -2253,14 +2269,9 @@ a)
 L’articolo 3, seconda frase della convenzione sulla sicurezza sociale del
 14 dicembre 1962, modificata dall’accordo complementare del 18 dicembre
 1963, l’accordo aggiuntivo n. 1 del 4 luglio 1969, il protocollo aggiuntivo
-del 25 febbraio 1974 e l’accordo aggiuntivo n. 2 del 2 aprile 1980, per quan43
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
-to concerne il pagamento di prestazioni in denaro a persone che risiedono in
+del 25 febbraio 1974 e l’accordo aggiuntivo n. 2 del 2 aprile 1980, per quanto concerne il pagamento di prestazioni in denaro a persone che risiedono in
 un paese terzo.
+
 b)
 
 L’articolo 9, paragrafo 1, di detta convenzione.
@@ -2280,6 +2291,12 @@ risiedono in un paese terzo.
 Svezia-Svizzera
 L’articolo 5, paragrafo 2, della convenzione sulla sicurezza sociale del 20 ottobre
 1978.
+44
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 Repubblica Ceca–Svizzera
 Nulla
 Estonia–Svizzera
@@ -2292,13 +2309,6 @@ Lituania–Svizzera
 Nessuna convenzione
 Ungheria–Svizzera
 Nulla
-
-44
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 Malta–Svizzera
 Nessuna convenzione
 Polonia–Svizzera
@@ -2317,6 +2327,13 @@ m) nell’allegato IV, parte C, è aggiunto il testo seguente:
 Svizzera
 Tutte le domande di rendite di vecchiaia, superstiti e invalidità del regime di base
 nonché di rendite di vecchiaia del regime di previdenza professionale.
+
+45
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 n) nell’allegato IV, parte D2, è aggiunto il testo seguente:
 Le rendite di superstiti e d’invalidità secondo la legge federale sulla previdenza
 professionale, vecchiaia, superstiti e invalidità del 25 giugno 198266.
@@ -2329,17 +2346,6 @@ all’assicurazione facoltativa entro e non oltre un anno a decorrere dal giorno
 esse hanno cessato di essere assicurate nell’ambito dell’assicurazione svizzera per la
 vecchiaia, i superstiti e l’invalidità dopo un periodo assicurativo ininterrotto di
 almeno cinque anni.
-
-66
-
-RS 831.40
-
-45
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 2. Quando una persona cessa di essere assicurata nell’ambito dell’assicurazione
 svizzera per la vecchiaia, i superstiti e l’invalidità dopo un periodo assicurativo
 ininterrotto di almeno cinque anni, essa ha diritto a continuare l’assicurazione con
@@ -2350,6 +2356,10 @@ di essere assicurata.
 3. Assicurazione obbligatoria nell’assicurazione malattia svizzera e possibilità di
 esenzione.
 a)
+
+66
+
+46
 
 Le disposizioni giuridiche svizzere sull’assicurazione malattia obbligatoria si
 applicano alle seguenti persone che non risiedono in Svizzera:
@@ -2365,13 +2375,19 @@ Regno Unito;
 v) i familiari delle persone citate al punto ii) o di un titolare di pensione o
 di rendita che risiede in Svizzera ed è assicurato dal regime di assicurazione malattia svizzero quando questi familiari non risiedono in uno dei
 seguenti Stati: Danimarca, Portogallo, Svezia e Regno Unito.
-Per ’familiari’ si intendono quelle persone ritenute familiari in conformità con la legislazione dello Stato di residenza;
 
+RS 831.40
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
+Per ’familiari’ si intendono quelle persone ritenute familiari in conformità con la legislazione dello Stato di residenza;
 b)
 
 le persone citate alla lettera a) possono, su richiesta, essere esentate
 dall’assicurazione obbligatoria per tutto il tempo in cui risiedono in uno dei
-seguenti Stati e dimostrano di beneficiare di una copertura in caso di malattia: Germania, Austria, Francia, Italia e – nei casi di cui alla lettera a), punti iv) e v), Finlandia.
+seguenti Stati e dimostrano di beneficiare di una copertura in caso di malattia: Germania, Austria, Francia, Italia e – nei casi di cui alla lettera a), punti iv) e v), Finlandia e, nei casi contemplati alla lettera a), punto ii), Portogallo.
 
 La domanda
 aa) dev’essere presentata entro i tre mesi successivi all’obbligo di
@@ -2381,13 +2397,7 @@ dall’inizio dell’assoggettamento all’assicurazione obbligatoria;
 bb) si applicherà a tutti i familiari residenti nello stesso stato.
 3bis. Quando una persona sottoposta alle disposizioni giuridiche svizzere in virtù del
 titolo II del regolamento, è assoggettata ai fini dell’assicurazione malattia alle disposizioni giuridiche di un altro Stato che fa parte del presente accordo in applicazione
-del punto 3ter, i costi delle prestazioni in natura in caso di infortunio non professionale sono suddivisi al 50 % tra l’assicuratore svizzero contro gli infortuni professio46
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
-nali e non professionali e le malattie professionali e l’istituzione di assicurazione
+del punto 3ter, i costi delle prestazioni in natura in caso di infortunio non professionale sono suddivisi al 50 % tra l’assicuratore svizzero contro gli infortuni professionali e non professionali e le malattie professionali e l’istituzione di assicurazione
 malattia dell’altro Stato, quando esiste un diritto a prestazioni da parte dei due
 organismi. L’assicuratore svizzero contro gli infortuni professionali e non professionali e le malattie professionali prende a suo carico l’integralità dei costi in caso di
 infortunio professionale, di incidente durante il percorso verso il luogo di lavoro o di
@@ -2396,11 +2406,10 @@ malattia professionale anche se esiste un diritto a prestazioni da parte di un o
 un’assicurazione obbligatoria nel loro Stato di residenza in virtù del punto 3ter er
 beneficeranno delle disposizioni dell’articolo 22, paragrafo 1, lettera a), del regolamento per qualsiasi condizione che richieda prestazioni durante un soggiorno in
 Svizzera.
-4. Le persone che risiedono in Germania, Ungheria, Austria, Belgio o nei Paesi
-Bassi, ma che sono assicurate in Svizzera per le cure medico-sanitarie beneficiano,
-in caso di soggiorno in Svizzera, dell’applicazione per analogia dell’articolo 20,
-prima e seconda frase del regolamento. In tal caso, l’assicuratore svizzero prende in
-carico la totalità dei costi fatturati.
+4. Le persone che risiedono in Germania, Ungheria, Austria, Belgio, Francia o nei
+Paesi Bassi, ma che sono assicurate in Svizzera per le cure medico-sanitarie beneficiano, in caso di soggiorno in Svizzera, dell’applicazione per analogia dell’articolo
+20, prima e seconda frase del regolamento. In tal caso, l’assicuratore svizzero prende
+in carico la totalità dei costi fatturati.
 5. Per l’applicazione degli articoli 22, 22a, 22b, 22c, 25 e 31 del regolamento
 l’assicuratore svizzero prende in carico la totalità dei costi fatturati.
 6. Il rimborso delle prestazioni di assicurazione malattia versate dall’istituzione del
@@ -2408,6 +2417,12 @@ luogo di residenza alle persone di cui al punto 4 avviene conformemente all’ar
 7. I periodi di assicurazione d’indennità giornaliera compiuti presso l’assicurazione
 di un altro Stato cui si applica il presente Accordo sono conteggiati per ridurre o
 togliere un’eventuale riserva sull’assicurazione di indennità giornaliera in caso di
+47
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 maternità o di malattia, allorché la persona si assicura presso un assicuratore svizzero entro tre mesi dall’uscita dall’assicurazione straniera.
 8. Malgrado le disposizioni del titolo III del regolamento, ciascun lavoratore dipendente o autonomo che non sia assicurato secondo la legislazione svizzera
 sull’assicurazione invalidità è considerato come assicurato da questa assicurazione
@@ -2425,15 +2440,12 @@ sull’assicurazione invalidità, si considera assicurata da questa assicurazion
 concessione di misure di integrazione e durante il periodo durante il quale essa
 beneficia di tali provvedimenti, purché non abbia ripreso una nuova attività al di
 fuori della Svizzera.
-47
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 p) nell’allegato VII è aggiunto il testo seguente:
 Esercizio di un’attività non salariata in Svizzera e di un’attività salariata in qualsiasi
 altro Stato cui si applica il presente Accordo.
+q) nell’allegato VIII è aggiunto il testo seguente:
+Svizzera
+Nulla
 2.
 
 372 R 0574: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo
@@ -2450,7 +2462,13 @@ regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del rego
 397 R 1290: Regolamento (CE) n. 1290/97 del Consiglio, del 27 giugno 1997 (GU
 L 176 del 4.7.98, pag.1), che modifica il regolamento (CEE) n. 1408/71 relativo
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
-autonomi e ai loro familiari che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
+autonomi e ai loro familiari che si spostano all’interno della Comunità e il regola48
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
+mento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71,
 398 R 1223: Regolamento (CE) n. 1223/98 del Consiglio, del 4 giugno 1997 (GU L
 168 del 13.6.98 pag. 1), che modifica il regolamento (CEE) n. 1408/71 relativo
@@ -2472,12 +2490,6 @@ regolamento (CEE) n. 1408/71, in vista della loro estensione agli studenti.
 modifica il regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori autonomi, ai lavoratori dipendenti e ai loro familiari
 che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che
-48
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 fissa le modalità dell’applicazione del regolamento (CEE) n. 1408/71 (GU L 164 del
 30.6.1999, pag. 1).
 301 R 1386: Regolamento (CE) n. 1386/2001 del Parlamento europeo e del Consiglio, del 5 giugno 2001, che modifica il regolamento (CEE) n. 1408/71 del Consiglio
@@ -2493,13 +2505,40 @@ che si spostano all’interno della Comunità (GU L 14 del 18.1.2001, pag. 16).
 302 R 410: Regolamento (CE) n. 410/2002 della Commissione, del 27 febbraio
 2002, che modifica il regolamento (CEE) n. 574/72 del Consiglio che fissa le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei
 regimi di sicurezza sociale ai lavoratori autonomi, ai lavoratori dipendenti e ai loro
-familiari che si spostano all’interno della Comunità (GU L 62 del 5.3.2002, pag. 17).
+familiari che si spostano all’interno della Comunità (GU L 62 del 5.3.2002, pag. 17)
+e una volta entrato in vigore il protocollo all’Accordo fra la Comunità europea e i
+suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera
+circolazione delle persone, relativo alla partecipazione, in qualità di Parti contraenti,
+49
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
+della Repubblica Ceca, Repubblica di Estonia, Repubblica di Cipro, Repubblica di
+Lettonia, Repubblica di Lituania, Repubblica di Ungheria, Repubblica di Malta,
+Repubblica di Polonia, Repubblica di Slovenia e Repubblica Slovacca, successivamente alla loro adesione all’Unione europea.
+303 R 1851: Regolamento (CE) 1851/2003 della Commissione del 17 ottobre 2003,
+recante modifica del regolamento (CEE) 574/72 del Consiglio che stabilisce le
+modalità di applicazione del regolamento (CEE) 1408/71 relativo all’applicazione
+dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si
+spostano all’interno della Comunità (GU L 271 del 22.10.2003, pag. 3) e una volta
+entrato in vigore il protocollo all’Accordo fra la Comunità europea e i suoi Stati
+membri, da una parte, e la Confederazione svizzera, dall’altra, sulla libera circolazione delle persone, relativo alla partecipazione, in qualità di Parti contraenti, della
+Repubblica Ceca, Repubblica di Estonia, Repubblica di Cipro, Repubblica di Lettonia, Repubblica di Lituania, Repubblica di Ungheria, Repubblica di Malta, Repubblica di Polonia, Repubblica di Slovenia e Repubblica Slovacca, successivamente
+alla loro adesione all’Unione europea.
 12003 TN 02/02/A: Atto relativo alle condizioni di adesione della Repubblica Ceca,
 della Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia,
 della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di
 Malta, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica
 Slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea, adottato
 il 16 aprile 2003.
+304 R 631: Regolamento (CE) 631/2004 del Parlamento europeo e del Consiglio del
+31 marzo 2004, che modifica il regolamento (CEE) 1408/71 del Consiglio relativo
+all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
+autonomi e ai loro familiari che si spostano all’interno della Comunità ed il regolamento (CEE) 574/72 del Consiglio, che stabilisce le modalità di applicazione del
+regolamento (CEE) 1408/71, per quanto riguarda l’allineamento dei diritti e la
+semplificazione delle procedure (GU L 100 del 6.4.2004, pag. 1).
 Ai fini dell’Accordo, le disposizioni del regolamento s’intendono adattate come
 in appresso:
 a) nell’allegato 1 è aggiunto il testo seguente:
@@ -2509,16 +2548,28 @@ Berne - Ufficio federale delle assicurazioni sociali, Berna.
 2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
 l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
 Labour, Berne
-b) nell’allegato 2 è aggiunto il testo seguente:
-Svizzera
-1. Malattia e maternità
 
-49
+50
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
-
+b) nell’allegato 2 è aggiunto il testo seguente:
+C. GERMANIA
+(1) Al punto 2 «Assicurazione pensione degli operai, degli impiegati e dei lavoratori
+delle miniere», lettera a) i), prima frase è aggiunto quanto segue:
+‹se l’interessato risiede in Svizzera o, essendo cittadino svizzero, risiede nel territorio di uno Stato non membro:
+Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale
+del Baden-Württemberg), Karlsruhe›.
+(2) Al punto 2 «Assicurazione pensione degli operai, degli impiegati e dei lavoratori
+delle miniere», lettera b) i), prima frase è aggiunto quanto segue:
+‹se l’ultimo contributo a norma della legislazione di un altro Stato membro è stato
+versato a una istituto di assicurazione pensione svizzera:
+Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale
+del Baden-Württemberg), Karlsruhe›.
+Svizzera
+1. Malattia e maternità
 Versicherer - Assureur - Assicuratore secondo la legge federale sull’assicurazione
 malattie67, presso cui è assicurata la persona interessata.
 2. Invalidità
@@ -2548,51 +2599,48 @@ Schweizerische Ausgleichskasse, Genf - Caisse suisse de compensation, Genève - 
 b) Previdenza professionale:
 La cassa pensioni cui è affiliato l’ultimo datore di lavoro.
 
+67
+
+RS 832.10
+
+51
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 4. Infortuni sul lavoro e malattie professionali
 a)
 
 Lavoratori dipendenti:
-L’assicurazione infortuni presso cui è assicurato il datore di lavoro.
 
 b)
 
 Lavoratori indipendenti:
-L’assicurazione infortuni presso cui l’interessato è assicurato su base volontaria.
 
+L’assicurazione infortuni presso cui è assicurato il datore di lavoro.
+L’assicurazione infortuni presso cui l’interessato è assicurato su base volontaria.
 5. Disoccupazione
 a)
 
 In caso di disoccupazione completa:
-La cassa di assicurazione contro la disoccupazione scelta dal lavoratore.
 
 b)
 
 In caso di disoccupazione parziale:
-La cassa di assicurazione contro la disoccupazione scelta dal datore di lavoro.
 
+La cassa di assicurazione contro la disoccupazione scelta dal lavoratore.
+La cassa di assicurazione contro la disoccupazione scelta dal datore di lavoro.
 6. Prestazioni familiari:
 a)
 
-67
-
-50
-
 Regime federale:
 i) Lavoratori dipendenti:
-
-RS 832.10
-
-Libera circolazione delle persone - Acc. con la CE
-
-ii)
+Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione cui è affiliato il datore di lavoro.
+ii) Lavoratori indipendenti:
+Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione del cantone di residenza.
 
 b)
-
-0.142.112.681
-
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione cui è affiliato il datore di lavoro.
-Lavoratori indipendenti:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione del cantone di residenza.
 
 Regimi cantonali:
 i) Lavoratori dipendenti:
@@ -2603,10 +2651,21 @@ ii) Lavoratori indipendenti:
 L’istituzione designata dal cantone.
 
 c) nell’allegato 3 è aggiunto il testo seguente:
+C. GERMANIA
+Al punto 3, «Assicurazione pensione», lettera a) è aggiunto quanto segue:
+Rapporti con la Svizzera:
+Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale
+del Baden-Württemberg), Karlsruhe.
 Svizzera
 1. Malattia e maternità
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
 Istituzione comune LaMal, Soletta.
+52
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 2. Invalidità
 a)
 
@@ -2637,21 +2696,21 @@ Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse d�
 a)
 
 In caso di disoccupazione completa:
-La cassa di assicurazione contro la disoccupazione scelta dal lavoratore.
 
 b)
 
 In caso di disoccupazione parziale:
-51
 
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
+La cassa di assicurazione contro la disoccupazione scelta dal lavoratore.
 La cassa di assicurazione contro la disoccupazione scelta dal datore di lavoro.
 6. Prestazioni familiari
 L’istituzione designata dal cantone di residenza o di soggiorno.
 d) nell’allegato 4 è aggiunto il testo seguente:
+C. GERMANIA
+Al punto 3, «Assicurazione pensione», lettera b) è aggiunto quanto segue:
+Rapporti con la Svizzera:
+Landesversicherungsanstalt Baden-Württemberg (Istituto di assicurazione regionale
+del Baden-Württemberg), Karlsruhe.
 Svizzera
 1. Malattia e maternità
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
@@ -2660,9 +2719,14 @@ Istituzione comune LaMal, Soletta.
 a)
 
 Assicurazione invalidità:
+53
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
-
 b)
 
 Previdenza professionale:
@@ -2692,13 +2756,6 @@ Berne – Ufficio federale delle assicurazioni sociali, Berna.
 e) nell’allegato 5 è aggiunto il testo seguente:
 Svizzera
 Senza oggetto.
-
-52
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 f) nell’allegato 6 è aggiunto il testo seguente:
 Svizzera
 Pagamento diretto.
@@ -2708,6 +2765,13 @@ UBS SA, Genève – Genf – Ginevra – Geneva.
 h) nell’allegato 8 è aggiunto il testo seguente:
 Svizzera
 Senza oggetto.
+
+54
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 i) nell’allegato 9 è aggiunto il testo seguente:
 Svizzera
 Il costo medio annuo delle prestazioni in natura è calcolato prendendo in considerazione le prestazioni concesse dagli assicuratori conformemente alle disposizioni
@@ -2739,15 +2803,9 @@ et invalidité – Cassa di compensazione dell’assicurazione vecchiaia, supers
 b)
 
 in connessione con l’articolo 17 del regolamento:
-
-53
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
+
 3. Per l’applicazione dell’articolo 12bis del regolamento di applicazione:
 la competente Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
 Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità.
@@ -2756,6 +2814,12 @@ Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità.
 Eidgenössische Ausgleichskasse, Bern – Caisse fédérale de compensation, Berne –
 Cassa federale di compensazione, Berna.
 5. Per l’applicazione dell’articolo 38, paragrafo 1, dell’articolo 70, paragrafo 1, dell’articolo 82, paragrafo 2 e dell’articolo 86, paragrafo 2 del regolamento di applicazione:
+55
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Gemeindeverwaltung – Administration communale – Amministrazione comunale
 del luogo di residenza.
 6. Per l’applicazione dell’articolo 80, paragrafo 2 e dell’articolo 81 del regolamento
@@ -2792,13 +2856,7 @@ in connessione con l’articolo 20, paragrafo 1 del regolamento di applicazione:
 Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
 Soleure – Istituzione comune LaMal, Soletta.
 
-54
-
-Libera circolazione delle persone - Acc. con la CE
-
 b)
-
-0.142.112.681
 
 in connessione con l’articolo 62, paragrafo 1 del regolamento di applicazione:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
@@ -2809,10 +2867,16 @@ Svizzera
 Senza oggetto.
 3.
 
+56
+
 398 L 49: Direttiva 98/49 CE del Consiglio del 29 giugno 1998 relativa alla
 salvaguardia dei diritti a pensione complementare dei lavoratori subordinati
 e dei lavoratori autonomi che si spostano all’interno della Comunità europea
 (GU L 209 del 25.7.1998, pag. 46).
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
 
 Sezione B:
 Atti di cui le parti contraenti tengono debito conto
@@ -2851,11 +2915,6 @@ l’interpretazione dell’articolo 68, paragrafo 2 del regolamento (CEE)
 n. 1408/71, e dell’articolo 82 del regolamento (CEE) n. 574/72, relativi alle
 maggiorazioni delle prestazioni di disoccupazione per familiari a carico (GU
 C 75 del 19.9.1973, pag. 14).
-55
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 4.7
 
@@ -2873,6 +2932,12 @@ modalità di funzionamento ed alla composizione della commissione dei conti pres
 modificata da:
 395 D 0512: Decisione n. 159, del 3 ottobre 1995 (GU L 294 dell’8.12.95,
 pag. 38).
+
+57
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 4.9
 
@@ -2923,16 +2988,9 @@ del 26.5.1976, pag. 3).
 
 4.17
 
-383 D 0115: Decisione n. 115, del 15 dicembre 1982, concernente la concessione delle protesi, dei grandi apparecchi e delle altre prestazioni in natu-
-
-56
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
-ra di notevole importanza, di cui all’articolo 24, paragrafo 2 del regolamento
+383 D 0115: Decisione n. 115, del 15 dicembre 1982, concernente la concessione delle protesi, dei grandi apparecchi e delle altre prestazioni in natura di notevole importanza, di cui all’articolo 24, paragrafo 2 del regolamento
 (CEE) n. 1408/71 del Consiglio (GU C 193 del 20.7.1983, pag. 7).
+
 4.18
 
 383 D 0117: Decisione n. 117, del 7 luglio 1982, relativa alle condizioni di
@@ -2943,6 +3001,13 @@ modificata da:
 della Repubblica di Finlandia e del Regno di Svezia e agli adattamenti dei
 Trattati sui quali si fonda l’Unione europea (GU C 241 del 29.8.1994, pag.
 21, modificata dalla GU L 1 dell’1.1.1995, pag.1).
+
+58
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 12003 TN 02/02/A: Atto relativo alle condizioni di adesione della
 Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro,
 della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica
@@ -2955,33 +3020,9 @@ Nell’articolo 2, paragrafo 2, è aggiunto il testo seguente:
 Svizzera
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
-
 4.19
 
-383 D 1112(02): Decisione n. 118, del 20 aprile 1983, relativa alle condizioni di applicazione dell’articolo 50, paragrafo 1, lettera b) del regolamento
-(CEE) n. 574/72 del Consiglio del 21 marzo 1972 (GU C 306 del
-12.11.1983, pag. 2), modificata da:
-1 94 N: atto relativo alle condizioni di adesione della Repubblica d’Austria,
-della Repubblica di Finlandia e del Regno di Svezia e agli adattamenti dei
-Trattati sui quali si fonda l’Unione europea (GU n. C 241 del 29.8.1994,
-pag. 21, modificata dalla GU L 1 dell’1.1.1995, pag. 1).
-12003 TN 02/02/A: Atto relativo alle condizioni di adesione della
-Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro,
-della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica
-di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della
-Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei
-trattati sui quali si fonda l’Unione europea, adottato il 16 aprile 2003.
-Ai fini dell’Accordo le disposizioni della decisione si intendono adattate
-come in appresso:
-Nell’articolo 2, paragrafo 4, è aggiunto il testo seguente:
-Svizzera
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-57
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
+...
 
 4.20
 
@@ -3025,7 +3066,13 @@ n. 574/72 del Consiglio (GU C 284 del 22.10.1987, pag. 3, e GU C 64 del
 4.26
 
 388 Y 309 (3): Decisione n. 135, del 1° luglio 1987, relativa alla concessione delle prestazioni in natura di cui agli articoli 17, paragrafo 7 e 60, paragrafo 6 del regolamento (CEE) n. 574/72, nonché alla nozione di urgenza ai
-sensi dell’articolo 20 del regolamento (CEE) n. 1408/71 e di urgenza assoluta ai sensi degli articoli 17, paragrafo 7 e 60, paragrafo 6 del regolamento
+sensi dell’articolo 20 del regolamento (CEE) n. 1408/71 e di urgenza assolu59
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
+ta ai sensi degli articoli 17, paragrafo 7 e 60, paragrafo 6 del regolamento
 (CEE) n. 574/72 (GU C 281 del 9.3.1988, pag. 7), modificata da:
 1 94 N: atto relativo alle condizioni di adesione della Repubblica d’Austria,
 della Repubblica di Finlandia e del Regno di Svezia e agli adattamenti dei
@@ -3035,18 +3082,10 @@ Ai fini dell’Accordo le disposizioni della decisione si intendono adattate
 come in appresso:
 Nell’articolo 2; paragrafo 2, è aggiunto il testo seguente:
 800 SFR per l’istituzione del luogo di residenza svizzera.
-
 4.27
-
-58
 
 388 D 64: Decisione n. 136, del 1° luglio 1987, relativa all’interpretazione
 dell’articolo 45, paragrafi 1 a 3 del regolamento (CEE) n. 1408/71 del Consiglio, concernente la presa in considerazione dei periodi di assicurazione
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 compiuti sotto la legislazione di altri Stati membri, ai fini dell’acquisizione,
 del mantenimento o del recupero del diritto a prestazioni (GU C 64 del
 9.3.1988, pag.7), modificata da:
@@ -3064,6 +3103,7 @@ Ai fini dell’Accordo le disposizioni si intendono adattate come in appresso:
 Nell’allegato è aggiunto il testo seguente:
 Svizzera
 Senza oggetto.
+
 4.28
 
 389 D 606: Decisione n. 137, del 15 dicembre 1988, relativa all’applicazione
@@ -3078,6 +3118,12 @@ all’interpretazione dell’articolo 22, paragrafo 1, lettera c) del regolament
 interventi chirurgici che richiedono analisi di campioni biologici mentre
 l’interessato non si trova nello Stato membro in cui vengono effettuate le
 analisi (GU C 287 del 15.11.1989, pag. 3).
+
+60
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
 
 4.30
 
@@ -3096,24 +3142,17 @@ retribuzione dallo stesso percepita nello Stato competente (GU C 94 del
 
 4.32
 
-390 Y 412 (03): Decisione n. 141, del 17 ottobre 1989, che modifica la decisione n. 127 del 17 ottobre 1985, concernente la predisposizione degli inventari previsti dagli articoli 94, paragrafo 4 e 95, paragrafo 4 del regolamento
-(CEE) n. 574/72 (GU C 94 del 12.4. 1990, pag. 5).
+...
 
 4.33
 
 390 Y 330 (01): Decisione n. 142, del 13 febbraio 1990, relativa all’applicazione degli articoli 73, 74 e 75 del regolamento (CEE) n. 1408/71 (GU C 80
 del 30.3.1990, pag. 7).
-
-59
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 Ai fini dell’Accordo le disposizioni della decisione si intendono adattate
 come in appresso:
 a) il punto 1 non si applica;
 b) il punto 3 non si applica.
+
 4.34
 
 391 D 0 140: Decisione n. 144, del 9 aprile 1990, che fissa i modelli dei
@@ -3148,13 +3187,19 @@ pag. 21, modificata dalla GU n. L 1 dell’1.1.1995, pag.1).
 Repubblica Ceca, della Repubblica di Estonia, della Repubblica di Cipro,
 della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica
 di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della
+
+61
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei
 trattati sui quali si fonda l’Unione europea, adottato il 16 aprile 2003.
 Ai fini dell’Accordo le disposizioni della decisione si intendono adattate
 come in appresso:
 Svizzera
 Schweizerische Ausgleichskasse, Genf - Caisse suisse de compensation, Genève - Cassa svizzera di compensazione, Ginevra.
-
 4.38
 
 394 D 602: Decisione n. 151, del 22 aprile 1993, concernente l’applicazione
@@ -3163,13 +3208,6 @@ regolamento (CEE) n. 1247/92 (GU n. L 244 del 19.9.1994, pag. 1).
 Ai fini dell’Accordo le disposizioni della decisione si intendono adattate
 come in appresso:
 Nell’allegato è aggiunto il testo seguente:
-
-60
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 Svizzera
 1. Invalidità, vecchiaia e morte
 a) Assicurazione vecchiaia, reversibilità e invalidità
@@ -3184,6 +3222,7 @@ Affairs, Directorate of Labour, Berne
 3. Prestazioni familiari
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
 sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
+
 4.39
 
 394 D 604: Decisione n. 153, del 7 ottobre 1993, relativa ai modelli dei
@@ -3208,6 +3247,12 @@ n. 574/72 del Consiglio (E 401 - E 411) (GU L 244 del 5.9.1995, pag. 1).
 priorità in materia di diritti all’assicurazione malattia e maternità (GU L 249
 del 17.10.1995, pag. 41).
 
+62
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 4.43
 
 396 D 732: Decisione n. 158, del 27 novembre 1995, relativa ai moduli
@@ -3227,11 +3272,6 @@ migranti (GU L 294 dell’8.12.1995 pag.38).
 (CEE) n. 1408/71 del Consiglio, relativo al diritto alle prestazioni di disoccupazione dei lavoratori diversi dai lavoratori frontalieri che, durante la loro
 ultima occupazione, risiedevano in uno Stato membro diverso dallo Stato
 competente (GU L 49 del 28.2.1996, pag. 31).
-61
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 4.46
 
@@ -3243,10 +3283,7 @@ Amicizia. Domicilio. Dimora
 
 4.48
 
-396 D 555: Decisione n. 163, del 31 maggio 1996, riguardante
-l’interpretazione dell’articolo 22, paragrafo 1, lettera a) del regolamento
-(CEE) n. 1408/71 del Consiglio per le persone sotto dialisi e le persone sotto
-ossigenoterapia (GU L 241 del 21.9.1996, pag. 31).
+...
 
 4.49
 
@@ -3285,6 +3322,11 @@ amministrativa delle Comunità europee per la sicurezza sociale dei lavoratori m
 amministrativa delle Comunità europee per la sicurezza sociale dei lavoratori migranti relativa al funzionamento e alla composizione della Commissione
 tecnica per il trattamento dei dati della Commissione amministrativa per la
 sicurezza sociale dei lavoratori migranti (GU L 195 dell’11.7.1998, pag. 46).
+63
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 4.55
 
@@ -3298,15 +3340,9 @@ dall’articolo 94, paragrafo 4, e dall’articolo 95, paragrafo 4, del regolame
 
 399 D 370: Decisione n. 171, del 9 dicembre 1998, che modifica la decisione n. 135, del 1o luglio 1987, relativa alla concessione di prestazioni in natura di cui agli articoli 17, paragrafo 7, e 60, paragrafo 6, del regolamento
 (CEE) n. 574/72 e alla nozione di urgenza ai sensi dell’articolo 20 del regolamento (CEE) n. 1408/71 e di urgenza assoluta ai sensi degli articoli 17,
-
-62
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 paragrafo 7, e 60, paragrafo 6, del regolamento (CEE) n. 574/72 (GU L 143
 dell’8.6.1999, pag. 11).
+
 4.57
 
 399 D 371: Decisione n. 172, del 9 dicembre 1998, relativa al modello degli
@@ -3354,6 +3390,12 @@ del Consiglio (E 128 ed E 128 B) (GU L 302 dell’1.12.2000, pag. 65).
 dell’articolo 111, paragrafi 1 e 2, del regolamento (CEE) n. 574/72 (GU
 L 302 dell’1.12.2000, pag. 71).
 
+64
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
+
 4.64
 
 302 D 154: Decisione n. 179, del 18 aprile 2000, relativa ai modelli di attestati necessari all’applicazione dei regolamenti (CEE) n. 1408/71 e (CEE)
@@ -3373,14 +3415,9 @@ pag. 33).
 l’interpretazione degli articoli 14, paragrafo 1, 14bis, paragrafo 1 e 14ter,
 paragrafi 1 e 2, del regolamento (CEE) n. 1408/71 del Consiglio, relativi alla
 legislazione applicabile ai lavoratori distaccati e ai lavoratori autonomi che
-63
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 svolgono un’attività all’esterno dello Stato competente (GU L 329 del
 14.12.2001, pag. 73).
+
 4.67
 
 301 D 655: Decisione n. 182, del 13 dicembre 2000, relativa alla realizzazione di un quadro comune per la raccolta di dati relativi alla liquidazione
@@ -3388,18 +3425,119 @@ delle domande di pensione (GU L 230 del 28.8.2001, pag. 20).
 
 4.68
 
-302 D 155: Decisione n. 183, del 27 giugno 2001, sull’interpretazione
-dell’articolo 22, paragrafo 1, lettera a), del regolamento (CEE) n. 1408/71 in
-materia di assistenza sanitaria in caso di gravidanza e parto (GU L 54 del
-25.2.2002, pag. 39).
+...
+
+4.69
+
+decisione n. 184 del 10 dicembre 2001 relativa ai modelli di formulari necessari all’applicazione dei regolamenti (CEE) 1408/71 e (CEE) 574/72 del
+Consiglio (E 201–E 207, E 210, E 213, ed E 215) (GU L 304 del 6.11.2002,
+pag. 1).
+
+4.70
+
+decisione n. 185 del 27 giugno 2002 recante modifica della decisione n. 153
+del 7 ottobre 1993 (formulario E 108) e della decisione n. 170 dell’11 giugno 1998 (redazione degli inventari previsti all’articolo 94, paragrafo 4, e
+all’articolo 95, paragrafo 4, del regolamento (CEE) 574/72 del Consiglio del
+21 marzo 1972) (GU L 55 dell’1.3.2003, pag. 74).
+
+4.71
+
+decisione n. 186 del 27 giugno 2002 relativa ai modelli di formulari necessari per l’applicazione dei regolamenti (CEE) 1408/71 e (CEE) 574/72 del
+Consiglio (E 101) (GU L 55 dell’1.3.2003, pag. 80).
+
+4.72
+
+decisione n. 187 del 27 giugno 2002 relativa ai modelli di formulari necessari per l’applicazione dei regolamenti (CEE) 1408/71 e (CEE) 574/72 del
+Consiglio (E 111 ed E 111B) (GU L 93 del 10.4.2003, pag. 40).
+
+4.73
+
+decisione n. 188 del 10 dicembre 2002 relativa ai modelli di formulari necessari per l’applicazione del regolamento (CEE) 574/72 del Consiglio (E
+210 ed E 211) (GU L 112 del 6.5.2003, pag. 12).
+
+4.74
+
+decisione n. 189 del 18 giugno 2003 relativa alla sostituzione mediante la
+carta europea di assicurazione malattia dei formulari necessari per
+l’applicazione dei regolamenti del Consiglio (CEE) 1408/71 e (CEE) 574/72
+per quanto riguarda l’accesso ai servizi sanitari durante un soggiorno temporaneo in uno Stato membro diverso da quello competente o da quello di residenza (GU L 276 del 27.10.2003, pag. 1).
+
+65
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
+4.75
+
+decisione n. 190 del 18 giugno 2003 relativa alle caratteristiche tecniche
+della carta europea di assicurazione malattia (GU L 276 del 27.10.2003, pag.
+4).
+
+4.76
+
+decisione n. 191 del 18 giugno 2003 relativa alla sostituzione dei formulari E
+111 ed E 111B con la carta europea di assicurazione malattia (GU L 276 del
+27.10.2003, pag. 19).
+
+4.77
+
+decisione n. 192 del 29 ottobre 2003 relativa alle condizioni di applicazione
+dell’articolo 50, paragrafo 1, punto b), del regolamento (CEE) 574/72 del
+Consiglio (GU L 104 dell’8.4.2004, pag. 114).
+
+Ai fini del presente Accordo la decisione è modificata come segue:
+Al punto 2.4 è aggiunto il testo seguente:
+Svizzera
+Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève –
+Cassa svizzera di compensazione, Ginevra.
+4.78
+
+decisione n. 193 del 29 ottobre 2003 relativa al trattamento delle domande di
+pensione (GU L 104 dell’8.4.2004, pag. 123).
+
+4.79
+
+decisione n. 194 del 17 dicembre 2003 relativa all’applicazione uniforme
+dell’articolo 22, paragrafo 1, lettere a) ed i) del regolamento (CEE) 1408/71
+nello Stato membro di soggiorno (GU L 104 dell’8.4.2004, pag. 127).
+
+4.80
+
+decisione n. 195 del 23 marzo 2004 relativa all’applicazione uniforme
+dell’articolo 22, paragrafo 1, a) i) del regolamento (CEE) 1408/71 per quanto riguarda le prestazioni relative alla gravidanza e alla maternità (GU L 160
+del 30.4.2004, pag. 134).
+
+4.81
+
+decisione n. 196 del 23 marzo 2004 in applicazione dell’articolo 22, paragrafo 1 bis, del regolamento (CEE) 1408/71 (GU L 160 del 30.4.2004, pag.
+135).
+
+4.82
+
+decisione n. 197 del 23 marzo 2004 relativa ai periodi transitori per
+l’introduzione della carta europea di assicurazione malattia in conformità
+con l’articolo 5 della decisione n. 191 (GU L 343 del 19.11.2004, pag. 28).
+
+4.83
+
+decisione n. 198 del 23 marzo 2004 relativa alla sostituzione e alla soppressione dei modelli di formulari necessari per l’applicazione dei regolamenti
+(CEE) 1408/71 e 574/72 del Consiglio (E110, E111, E111B, E113, E114,
+E119, E128, E128B) (GU L 259 del 5.8.2004, pag. 1).
 
 Sezione C:
 Atti di cui le parti contraenti prendono atto
 Le parti contraenti prendono atto del contenuto dei seguenti atti:
 5.1
 
+66
+
 Raccomandazione n. 14, del 23 gennaio 1975, riguardante il rilascio del
 formulario E 111 ai lavoratori distaccati all’estero (adottata dalla Commissione amminsitrativa nella 139a sessione del 23 gennaio 1975).
+
+Libera circolazione delle persone - Acc. con la CE
+
+0.142.112.681
 
 5.2
 
@@ -3440,15 +3578,9 @@ della gestione e della compensazione dei crediti reciproci (GU L 259 del
 397 Y 0304(01): Raccomandazione n. 21 del 28 novembre 1996 relativa
 all’applicazione dell’articolo 69, paragrafo 1, lettera a) del regolamento
 (CEE) n. 1408/71 ai disoccupati che accompagnano il loro coniuge occupato
-
-64
-
-Libera circolazione delle persone - Acc. con la CE
-
-0.142.112.681
-
 in uno Stato membro diverso dallo Stato competente (GU C 67 del 4.3.1997,
 pag. 3).
+
 5.9
 
 380 Y 609(03): Aggiornamento delle dichiarazioni degli Stati membri previste all’articolo 5 del regolamento (CEE) n. 1408/71 del Consiglio, del
@@ -3469,6 +3601,12 @@ loro familiari che si spostano all’interno della Comunità (GU C 143 del
 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai
 lavoratori subordinati e ai loro familiari che si spostano all’interno della
 Comunità (GU C 338 del 31.12.1986, pag. 1).
+
+67
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 6.2
 
@@ -3494,11 +3632,10 @@ dell’articolo 1, lettera j) del regolamento (CEE) n. 1408/71 del Consiglio,
 del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale
 ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità (GU L 90 del 2.4.1987, pag. 39).
 
-65
+6.5
 
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
+raccomandazione n. 23 del 29 ottobre 2003 relativa al trattamento delle
+domande di pensione (GU L 104 dell’8 aprile 2004, pag. 125).
 
 Protocollo addizionale
 all’allegato II all’Accordo sulla libera circolazione delle persone
@@ -3511,24 +3648,12 @@ periodo minimo prescritto dalla legge federale sull’assicurazione obbligatoria
 soddisfano inoltre le altre condizioni che danno diritto all’indennità di disoccupazione hanno diritto alle prestazioni dell’assicurazione contro la disoccupazione alle condizioni previste dalla legge.
 1.2. Una parte del prodotto dei contributi ricevuti per i lavoratori che hanno versato contributi per un periodo troppo breve per aver diritto all’indennità di
 disoccupazione in Svizzera conformemente al punto 1.1 è retrocessa al loro
-Stato di origine secondo le modalità previste al punto 1.3 a titolo di contributo ai costi delle prestazioni versate a detti lavoratori in caso di disoccupazione completa; detti lavoratori non hanno d’altronde diritto alle prestazioni
-dell’assicurazione contro la disoccupazione in caso di disoccupazione completa in Svizzera. Tuttavia, essi hanno diritto alle indennità in caso di intemperie e di insolvenza del datore di lavoro. Delle prestazioni in caso di disoccupazione completa si fa carico lo Stato d’origine a condizione che i lavoratori si mettano a disposizione dei servizi dell’occupazione in detto Stato. I
-periodi di assicurazione completati in Svizzera sono conteggiati come se
-fossero stati completati nello Stato d’origine.
-1.3. La parte dei contributi ricevuti per i lavoratori secondo il punto 1.2 è rimborsata annualmente conformemente alle disposizioni legali menzionate qui
-di seguito.
-a) Il prodotto dei contributi di questi lavoratori è calcolato, per paese, sulla
-base del numero annuale dei lavoratori occupati e della media dei contributi annuali versati per ciascun lavoratore (contributi del datore di
-lavoro e del lavoratore).
-b) Dell’importo così calcolato, una parte corrispondente alla percentuale
-delle indennità di disoccupazione rispetto a tutti gli altri tipi di indennità menzionate al punto 1.2 sarà rimborsata agli Stati di orgine dei
-
-68
+Stato di origine secondo le modalità previste al punto 1.3 a titolo di contri68
 
 69
 70
 
-66
+68
 
 Per i lavoratori che sono cittadini della Repubblica ceca, della Repubblica di Estonia,
 della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria,
@@ -3539,16 +3664,24 @@ Attualmente 6 mesi, 12 mesi in caso di disoccupazione ripetuta.
 
 Libera circolazione delle persone - Acc. con la CE
 
-c)
-
 0.142.112.681
 
+buto ai costi delle prestazioni versate a detti lavoratori in caso di disoccupazione completa; detti lavoratori non hanno d’altronde diritto alle prestazioni
+dell’assicurazione contro la disoccupazione in caso di disoccupazione completa in Svizzera. Tuttavia, essi hanno diritto alle indennità in caso di intemperie e di insolvenza del datore di lavoro. Delle prestazioni in caso di disoccupazione completa si fa carico lo Stato d’origine a condizione che i lavoratori si mettano a disposizione dei servizi dell’occupazione in detto Stato. I
+periodi di assicurazione completati in Svizzera sono conteggiati come se
+fossero stati completati nello Stato d’origine.
+1.3. La parte dei contributi ricevuti per i lavoratori secondo il punto 1.2 è rimborsata annualmente conformemente alle disposizioni legali menzionate qui
+di seguito.
+a) Il prodotto dei contributi di questi lavoratori è calcolato, per paese, sulla
+base del numero annuale dei lavoratori occupati e della media dei contributi annuali versati per ciascun lavoratore (contributi del datore di
+lavoro e del lavoratore).
+b) Dell’importo così calcolato, una parte corrispondente alla percentuale
+delle indennità di disoccupazione rispetto a tutti gli altri tipi di indennità menzionate al punto 1.2 sarà rimborsata agli Stati di orgine dei
 lavoratori e una riserva per le prestazioni ulteriori verrà mantenuta dalla
 Svizzera71.
-La Svizzera trasmette annualmente il conteggio dei contributi retrocessi. Essa indica agli Stati di origine, se questi ne fanno richiesta, le
+c) La Svizzera trasmette annualmente il conteggio dei contributi retrocessi. Essa indica agli Stati di origine, se questi ne fanno richiesta, le
 basi di calcolo e l’importo delle retrocessioni. Gli Stati di origine
 comunicano annualmente alla Svizzera il numero dei beneficiari di prestazioni di disoccupazione secondo il punto 1.2.
-
 2.
 
 La retrocessione dei contributi dei lavoratori frontalieri all’assicurazione
@@ -3567,6 +3700,18 @@ saranno iscritti nel testo dell’allegato II all’Accordo sulla libera circola
 persone, all’allegato II bis del regolamento n. 1408/71, con decisione del Comitato
 misto, a decorrere dall’entrata in vigore della revisione di tali leggi stando alla quale
 tali prestazioni sono esclusivamente finanziate dai poteri pubblici.
+71
+
+Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
+contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
+almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
+
+69
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Fatto salvo l’articolo 10, paragrafo 2 del regolamento n. 1408/71, la prestazione di
 uscita prevista dalla legge federale svizzera sul libero passaggio alla previdenza
@@ -3576,21 +3721,15 @@ definitivamente la Svizzera e che non sarà più soggetto alla legislazione sviz
 secondo le disposizioni del titolo II del regolamento, a condizione che detta persona
 lasci la Svizzera entro cinque anni dall’entrata in vigore del presente Accordo.
 
-71
-
 72
 
-Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
-contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
-almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
+70
+
 RS 831.42
 
-67
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 Allegato III73
 
 Reciproco riconoscimento delle qualifiche professionali
@@ -3631,15 +3770,13 @@ pag. 1).
 73
 
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2004 del Comitato misto UE-Svizzera, del
-30 apr. 2004 (RU 2004 4203). Aggiornato giusta l'all. III del prot. del 26 ott. 2004 relativo
-all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della
-CE, approvato dall’AF il 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995; FF
+30 apr. 2004 (RU 2004 4203). Aggiornato giusta l’all. III del prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri
+della CE, approvato dall’AF il 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995; FF
 2004 5203 5863).
 
-68
+71
 
-Libera circolazione delle persone - Acc. con la CE
-
+0.142.112.681
 –
 
 –
@@ -3648,7 +3785,7 @@ Libera circolazione delle persone - Acc. con la CE
 
 3.
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 397 L 0038: Direttiva 97/38/CE della Commissione, del 20 giugno
 1997, che modifica l’allegato C della direttiva 92/51/CEE del Consiglio
@@ -3678,6 +3815,8 @@ pag. 77, con la rettifica 31999L0042R (01) pubblicata nella GU L 23 del
 B. Professioni in ambito giuridico
 4.
 
+72
+
 377 L 0249: Direttiva 77/249/CEE del Consiglio, del 22 marzo 1977, intesa
 a facilitare l’esercizio effettivo della libera prestazione di servizi da parte
 degli avvocati (GU L 78 del 26.3.1977, pag. 17), modificata da:
@@ -3689,11 +3828,9 @@ dei trattati (GU L 302 del 15.11.1985, pag. 160),
 – 95/1/CE, Euratom, CECA: Decisione del Consiglio dell’Unione europea, del 1° gennaio 1995, recante adattamento degli atti relativi all’adesione di nuovi Stati membri all’Unione europea (GU L 1 del 1.1.1995,
 pag. 1).
 
-69
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Ai fini del presente Accordo, la direttiva è modificata come segue:
 all’articolo 1 paragrafo 2 è aggiunto il testo seguente:
@@ -3721,8 +3858,6 @@ acquisiti (GU L 385 del 31.12.1981, pag. 25).
 Medici
 7.
 
-70
-
 393 L 0016: Direttiva 93/16/CEE del Consiglio, del 5 aprile 1993, intesa ad
 agevolare la libera circolazione dei medici e il reciproco riconoscimento dei
 loro diplomi, certificati ed altri titoli (GU L 165 del 7.7.1993, pag. 1), modificata da:
@@ -3737,8 +3872,9 @@ diplomi, certificati ed altri titoli (GU L 119 del 22.4.1998, pag. 15).
 dei loro diplomi, certificati ed altri titoli (GU L 253 del 15.9.1998,
 pag. 24).
 
-Libera circolazione delle persone - Acc. con la CE
+73
 
+0.142.112.681
 –
 
 –
@@ -3747,7 +3883,7 @@ Libera circolazione delle persone - Acc. con la CE
 –
 a)
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 399 L 0046: Direttiva 1999/46/CE della Commissione, del 21 maggio
 1999, che modifica la direttiva 93/16/CEE del Consiglio intesa ad agevolare la libera circolazione dei medici ed il reciproco riconoscimento
@@ -3794,18 +3930,19 @@ Diploma federale di medico
 Dipartimento federale
 dell’interno
 
+…»
+
+74
+
 Certificato che
 accompagna
 il diploma
 
-…»
-
-71
-
 0.142.112.681
-b)
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone - Acc. con la CE
+
+b)
 
 L’articolo 5 è sostituito dall’Allegato B sui diplomi, certificati e altri titoli di
 medico specialista, al quale è aggiunto il testo seguente:
@@ -3867,11 +4004,11 @@ Anestesiologia
 Chirurgia generale
 Durata minima della formazione: 5 anni
 
-72
+75
 
 0.142.112.681
 
-Libera circolazione delle persone - Acc. con la CE
+Amicizia. Domicilio. Dimora
 
 Paese
 
@@ -3935,11 +4072,11 @@ Pediatria
 Pneumologia
 Durata minima della formazione: 4 anni
 
-73
+76
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone - Acc. con la CE
 
 Paese
 
@@ -4006,12 +4143,11 @@ Radiologie
 Radiologia
 Radioterapia
 Durata minima della formazione: 4 anni
-
-74
+77
 
 0.142.112.681
 
-Libera circolazione delle persone - Acc. con la CE
+Amicizia. Domicilio. Dimora
 
 Paese
 
@@ -4079,11 +4215,11 @@ Reumatologia
 Ematologia generale
 Durata minima della formazione: 3 anni
 
-75
+78
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone - Acc. con la CE
 
 Paese
 
@@ -4145,11 +4281,11 @@ dell’adolescenza
 Malattie renali
 Durata minima della formazione: 4 anni
 
-76
+79
 
 0.142.112.681
 
-Libera circolazione delle persone - Acc. con la CE
+Amicizia. Domicilio. Dimora
 
 Paese
 
@@ -4210,18 +4346,19 @@ Durata minima della formazione: 5 anni
 
 Svizzera
 
+...»
+
+80
+
 Chirurgie maxillo-faciale
 Kiefer- und Gesichtschirurgie
 Chirurgia maxillo-facciale
 
-...»
+Libera circolazione delle persone - Acc. con la CE
 
-77
-
-0.142.112.681
 7.a)
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 96/C/216/03: Elenco delle denominazioni dei diplomi, certificati ed altri
 titoli di formazione e dei titoli professionali di medico generico pubblicato a
@@ -4237,8 +4374,6 @@ norma dell’articolo 41 della direttiva 93/16/CEE
 
 Infermieri
 8.
-
-78
 
 377 L 0452: Direttiva 77/452/CEE del Consiglio, del 27 giugno 1977, concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli di
 infermiere responsabile dell’assistenza generale e comportante misure destinate ad agevolare l’esercizio effettivo del diritto di stabilimento e di libera
@@ -4265,9 +4400,11 @@ delle qualifiche professionali e le direttive 77/452/CEE, 77/453/CEE,
 Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e
 medico (GU L 206 del 31.7.2001, pag. 1).
 
-Libera circolazione delle persone - Acc. con la CE
+81
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 Ai fini del presente Accordo, la direttiva è modificata come segue:
 a)
@@ -4319,6 +4456,8 @@ dallo Stato
 …»
 9.
 
+82
+
 377 L 0453: Direttiva 77/453/CEE del Consiglio, del 27 giugno 1977,
 concernente il coordinamento delle disposizioni legislative, regolamentari e
 amministrative per l’attività di infermiere responsabile dell’assistenza generale (GU L 176 del 15.7.1977, pag. 8), modificata da:
@@ -4332,11 +4471,10 @@ delle qualifiche professionali e le direttive 77/452/CEE, 77/453/CEE,
 80/155/CEE, 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del
 Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e
 medico (GU L 206 del 31.7.2001, pag. 1).
-79
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Dentisti
 10.
@@ -4376,14 +4514,14 @@ medico-dentista»;
 
 b)
 
-80
-
 l’articolo 3 è sostituito dall’Allegato A sui diplomi, certificati e altri titoli di
 dentista, al quale è aggiunto il testo seguente:
 
-Libera circolazione delle persone - Acc. con la CE
+83
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 «Allegato A
 Diplomi, certificati e altri titoli di dentista
@@ -4455,16 +4593,17 @@ dell’interno e Società
 Svizzera di Odontologia e
 Stomatologia
 
+84
+
 Certificato che
 accompagna
 il diploma
 
-81
+Libera circolazione delle persone - Acc. con la CE
 
-0.142.112.681
 b)
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 Chirurgia orale
 
@@ -4521,8 +4660,6 @@ medico (GU L 206 del 31.7.2001, pag. 1).
 Veterinari
 12.
 
-82
-
 378 L 1026: Direttiva 78/1026/CEE del Consiglio, del 18 dicembre 1978,
 concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli
 di veterinario e comportante misure destinate ad agevolare l’esercizio effettivo del diritto di stabilimento e di libera prestazione dei servizi (GU L 362
@@ -4530,8 +4667,9 @@ del 23.12.1978, pag. 1), modificata da:
 – 1 79 H: Atto relativo alle condizioni di adesione della Repubblica ellenica alle Comunità europee ed agli adattamenti dei trattati (GU L 291
 del 19.11.1979, pag. 92);
 
-Libera circolazione delle persone - Acc. con la CE
+85
 
+0.142.112.681
 –
 –
 –
@@ -4541,7 +4679,7 @@ Libera circolazione delle persone - Acc. con la CE
 
 a)
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 1 85 I: Atto relativo alle condizioni di adesione del Regno di Spagna e
 della Repubblica portoghese alle Comunità europee ed agli adattamenti
@@ -4599,18 +4737,20 @@ il diploma
 ...»
 13.
 
+86
+
 378 L 1027: Direttiva 78/1027/CEE del Consiglio, del 18 dicembre 1978,
 concernente il coordinamento delle disposizioni legislative, regolamentari ed
 amministrative per le attività di veterinario (GU L 362 del 23.12.1978,
 pag. 7), modificata da:
 – 389 L 0594: Direttiva 89/594/CEE del Consiglio, del 30 ottobre 1989
 (GU L 341 del 23.11.1989, pag. 19);
-83
 
-0.142.112.681
+Libera circolazione delle persone - Acc. con la CE
+
 –
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del
 Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e
@@ -4658,13 +4798,12 @@ sage femme
 Hebamme
 levatrice»;
 
-84
-
-Libera circolazione delle persone - Acc. con la CE
-
-b)
+87
 
 0.142.112.681
+b)
+
+Amicizia. Domicilio. Dimora
 
 l’articolo 3 è sostituito dall’Allegato sui diplomi, certificati e altri titoli di
 ostetrica, al quale è aggiunto il testo seguente:
@@ -4721,6 +4860,8 @@ medico (GU L 206 del 31.7.2001, pag. 1).
 Farmacia
 16.
 
+88
+
 385 L 0432: Direttiva 85/432/CEE del Consiglio, del 16 settembre 1985,
 concernente il coordinamento delle disposizioni legislative, regolamentari e
 amministrative riguardanti talune attività nel settore farmaceutico (GU L 253
@@ -4728,11 +4869,10 @@ del 24.9.1985, pag. 34), modificata da:
 – 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del
 Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e
 92/51/CEE del Consiglio relative al sistema generale di riconoscimento
-85
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 delle qualifiche professionali e le direttive 77/452/CEE, 77/453/CEE,
 78/686/CEE, 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE,
@@ -4765,11 +4905,11 @@ Ai fini del presente Accordo, la direttiva è modificata come segue:
 L’articolo 4 è sostituito dall’Allegato sui diplomi, certificati e altri titoli in farmacia,
 al quale è aggiunto il testo seguente:
 
-86
-
-Libera circolazione delle persone - Acc. con la CE
+89
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 «Allegato
 Diplomi, certificati ed altri titoli in farmacia
@@ -4805,6 +4945,8 @@ il diploma
 D. Architettura
 18.
 
+90
+
 385 L 0384: Direttiva 85/384/CEE del Consiglio, del 10 giugno 1985,
 concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli
 del settore dell’architettura e comportante misure destinate ad agevolare
@@ -4826,12 +4968,11 @@ delle qualifiche professionali e le direttive 77/452/CEE, 77/453/CEE,
 Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e
 medico (GU L 206 del 31.7.2001, pag. 1);
 
-87
+Libera circolazione delle persone - Acc. con la CE
 
-0.142.112.681
 a)
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 all’articolo 11 è aggiunto il testo seguente:
 «in Svizzera:
@@ -4878,18 +5019,17 @@ recanti misure transitorie e che completa il sistema generale di riconoscimento 
 Commercio e distribuzione di prodotti tossici
 21.
 
-88
-
 374 L 0556: Direttiva 74/556/CEE del Consiglio, del 4 giugno 1974, relativa
 alle modalità delle misure transitorie nel settore delle attività attinenti al
 commercio e alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali prodotti, comprese le attività di
 intermediari (GU L 307 del 18.11.1974, pag. 1).
 
-Libera circolazione delle persone - Acc. con la CE
-
-21a.
+91
 
 0.142.112.681
+21a.
+
+Amicizia. Domicilio. Dimora
 
 374 L 0557: Direttiva 74/557/CEE del Consiglio, del 4 giugno 1974, relativa
 all’attuazione della libertà di stabilimento e della libera prestazione dei servizi nel settore delle attività non salariate e delle attività di intermediari attinenti al commercio ed alla distribuzione dei prodotti tossici (GU L 307 del
@@ -4924,14 +5064,15 @@ transitorie e che completa il sistema generale di riconoscimento delle qualifich
 H. Industria cinematografica
 25.
 
+92
+
 Le direttive 363 L 0607, 365 L 0264, 368 L 0369 e 370 L 0451 sono abrogate dalla direttiva 1999/42/CE del Parlamento europeo e del Consiglio, del
 7 giugno 1999, che istituisce un meccanismo di riconoscimento delle qualifiche per le attività professionali disciplinate dalle direttive di liberalizzazione e dalle direttive recanti misure transitorie e che completa il sistema generale di riconoscimento delle qualifiche (GU L 201 del 31.7.1999 pag.77, con
 rettifica 31999L0042R (01) pubblicata nella GU L 23 del 25.1.2002, p 48).
-89
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 I. Altri settori
 26.
@@ -4982,12 +5123,11 @@ degli avvocati (GU L 78 del 26.3.1977, p. 17).
 16 febbraio 1998, volta a facilitare l’esercizio permanente della professione
 di avvocato in uno Stato membro diverso da quello in cui è stata acquisita la
 qualifica (GU L 77 del 14.3.1998, p. 36).
-
-90
-
-Libera circolazione delle persone - Acc. con la CE
+93
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 C. Professioni mediche
 Medici
@@ -5039,17 +5179,17 @@ del diritto di stabilimento e di libera prestazione dei servizi (GU L 33 del
 Farmacisti
 10.
 
+94
+
 385 L 0433: Direttiva 85/433/CEE del Consiglio del 16 settembre 1985
 concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli
 in farmacia e comportante misure destinate ad agevolare l’esercizio effettivo
 del diritto di stabilimento per talune attività nel settore farmaceutico (GU L
 253 del 24.9.1985, p. 37).
 
-91
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 D. Architettura
 11.
@@ -5090,11 +5230,11 @@ Dichiarazione della Pologna relativa al riconoscimento dei diplomi
 di ostetrica e di infermiere responsabile dell’assistenza generale
 La Polonia ha preso atto della dichiarazione della Svizzera relativa al riconoscimento dei diplomi di infermiere responsabile dell’assistenza generale e di ostetrica ma si
 aspetta risolutamente che la Svizzera aderisca pienamente all’articolo 4 ter della
-direttiva 77/452/CEE e all’articolo 5 ter della direttiva 80/154/CEE nella loro formu92
-
-Libera circolazione delle persone - Acc. con la CE
+direttiva 77/452/CEE e all’articolo 5 ter della direttiva 80/154/CEE nella loro formu95
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 lazione alla data in cui prende effetto il protocollo all’accordo tra la Comunità europea ed i suoi Stati membri, da una parte, e la Confederazione svizzera, dall’altra,
 sulla libera circolazione delle persone, in seguito all’allargamento dell’Unione
@@ -5154,13 +5294,14 @@ sanitario (GU L 346 del 27.11.1989, pag. 1).
 Dentisti
 36.
 
+96
+
 378 Y 0824(01): Dichiarazione del Consiglio relativa alla direttiva concernente il coordinamento delle disposizioni legislative, regolamentari ed
 amministrative per le attività di dentista (GU C 202 del 24.8.1978, pag. 1).
-93
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Medicina veterinaria
 37.
@@ -5201,14 +5342,13 @@ Protocollo concernente le Isole Åland
 Le Parti contraenti convengono che il Protocollo n. 2 dell’Atto di adesione della
 Finlandia all’Unione europea, concernente le Isole Åland, si applica anche al presente Accordo.
 
-Atto finale
-
-94
-
-Libera circolazione delle persone - Acc. con la CE
+97
 
 0.142.112.681
 
+Amicizia. Domicilio. Dimora
+
+Atto finale
 I plenipotenziari:
 della Confederazione Svizzera, da una parte, e
 del Regno del Belgio, del Regno di Danimarca, della Repubblica federale
@@ -5237,11 +5377,11 @@ Dichiarazione relativa alla partecipazione della Svizzera ai comitati.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 (Seguono le firme)
 
-95
+98
+
+Libera circolazione delle persone - Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Dichiarazione comune sulla liberalizzazione generale della prestazione
 di servizi
@@ -5277,13 +5417,13 @@ prospettiva essa è disposta a partecipare al sistema di coordinamento dell’UE
 materia di domande d’asilo e propone l’avvio di negoziati per la conclusione di una
 convenzione parallela alla convenzione di Dublino (convenzione sulla determina74
 
-96
-
 RS 0.632.401.2
 
-Libera circolazione delle persone - Acc. con la CE
+99
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 zione dello Stato competente per l’esame di una domanda di asilo presentata in uno
 degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990).
@@ -5329,12 +5469,6 @@ dell’articolo 100 dell’accordo SEE75.
 
 75
 
+100
+
 FF 1992 IV 481
-
-97
-
-0.142.112.681
-
-98
-
-Amicizia. Domicilio. Dimora
