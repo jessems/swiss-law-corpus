@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons et l'hébergement"
 lang: "fr"
-version: "2003-03-13"
-source: "https://www.lexfind.ch/tolv/171481/fr"
+version: "2006-07-06"
+source: "https://www.lexfind.ch/tolv/171482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -146,16 +146,16 @@ Art. 12 Dispense complète de l'examen
 Sont dispensés complètement de l'examen les titulaires d'un diplôme de capacité délivré par l'école professionnelle Vieux-Bois Genève (art. 10 de la loi).
 Art. 13 Dispenses partielles
 1 Sont partiellement dispensés de l'examen (art. 10 de la loi) :
-a) les personnes qui justifient avoir exercé la profession en Suisse, de façon satisfaisante, au bénéfice d'un certificat officiel de capacité non périmé délivré par une autorité
-cantonale compétente. La dispense n'est toutefois admise que si le canton qui a délivré le certificat admet la validité du certificat genevois. Dans ce cas, le candidat passe
-uniquement l'examen concernant la loi et le règlement relatifs à la profession (art. 20, lettre b, 3°, du présent règlement);(18)
+a) les personnes qui ont exercé la profession en Suisse ou dans la communauté européenne, en mesure de justifier d'une formation équivalente à celle délivrée par le
+département. Dans ce cas, le candidat passe uniquement l'examen concernant la loi et le règlement relatifs à la profession (art. 20, al. 1, lettre a, chiffre 1°, du présent
+règlement);(26)
 b) les titulaires d'un diplôme de capacité délivré par des écoles professionnelles reconnues par le département. Le candidat passe uniquement l'examen concernant la loi et le
-règlement relatifs à la profession (art. 20, lettre b, 3°, du présent règlement); (18)
+règlement relatifs à la profession (art. 20, al. 1, lettre a, chiffre 1°, du présent règlement);(26)
 c) les titulaires d'un CFC de cuisinier, de boucher-charcutier-traiteur, de boulanger-pâtissier et de confiseur-pâtissier-glacier qui souhaitent exploiter une buvette permanente
 n'assurant qu'un service de petite restauration au sens de l'article 28A du présent règlement (à l'exclusion de tout autre établissement). Les candidats passent uniquement les
-examens suivants : lois et règlements relatifs à la profession, droit des denrées alimentaires, microbiologie alimentaire - contrôle d'hygiène, loi fédérale sur l'alcool, prévention des
-incendies, drogue, prévention des dépendances, alcool au volant, droit du travail - CCNT, salaires (art. 20, al. 1, lettre a, chiffres 1°, 2°, 3°, 5°, 6°, 8°, 9° et 10°, et lettre d, chiffres
-1° et 2° du présent règlement).(25)
+examens suivants : lois et règlements relatifs à la profession, droit des denrées alimentaires, microbiologie alimentaire – contrôle d'hygiène, loi fédérale sur l'alcool, prévention
+des incendies, drogue, prévention des dépendances, alcool au volant, droit du travail – CCNT, salaires (art. 20, al. 1, lettre a, chiffres 1°, 2°, 3°, 5°, 6°, 8°, 9° et 10°, et lettre d,
+chiffres 1° et 2°, du présent règlement).(25)
 2 Les personnes visées à l'alinéa 1 n'ont pas droit au certificat de capacité.
 
 Section 3 Commission d'examen
@@ -180,7 +180,7 @@ Art. 19 Nature des examens
 2 Ils ne sont pas publics.
 
 Art. 20(22) Matière des examens
-1 Les examens portent sur les 6 modules suivants :
+1 Les examens portent sur les 3 modules suivants : (26)
 a) Module 1 :
 1°
 
@@ -192,7 +192,7 @@ Droit des denrées alimentaires;
 
 3°
 
-Microbiologie alimentaire - contrôle d'hygiène;
+Microbiologie alimentaire – contrôle d'hygiène;
 
 4°
 
@@ -225,37 +225,7 @@ Alcool au volant.
 b) Module 2 :
 1°
 
-Marketing;
-
-2°
-
-Organisation administrative;
-
-3°
-
-Gestion de l'exploitation;
-
-4°
-
-Structure de l'offre et des prix;
-
-5°
-
-Gestion du personnel;
-
-6°
-
-Tourisme.
-
-c) Module 3 :
-1°
-
-Comptabilité.
-
-d) Module 4 :
-1°
-
-Droit du travail - CCNT;
+Droit du travail – CCNT;
 
 2°
 
@@ -263,18 +233,9 @@ Salaires;
 
 3°
 
-Connaissances de droit.(23)
+Connaissances de droit.(26)
 
-e) Module 5 :
-1°
-
-Service/vente;
-
-2°
-
-Vinification, les alcools, la bière.
-
-f) Module 6 :
+c) Module 3 :
 1°
 
 Cuisine;
@@ -285,7 +246,7 @@ Produits du terroir;
 
 3°
 
-Entretien-Nettoyage.
+Entretien-Nettoyage.(26)
 
 2 Chaque module fait l'objet d'une épreuve écrite.
 Art. 21(22) Notes
@@ -317,7 +278,6 @@ F, G, H et I, de la loi).
 2 Toute personne répondant aux conditions de l'article 28 de la loi doit non seulement pouvoir entrer librement et sans condition dans ces établissements, mais encore y être servie.
 3 Une finance d'entrée ne peut être exigée que dans les dancings, les cabarets-dancings et les autres établissements dans lesquels des activités accessoires de divertissement sont
 organisées. Elle ne doit en aucun cas être prohibitive, ni de nature à dissuader la clientèle, ou encore à conférer à l'établissement un caractère privé.
-
 Art. 27 Etablissements à caractère privé
 1 Les cantines, les cercles, les clubs sportifs et les pensions sont des établissements à caractère privé (art. 17, al. 1, lettres B, C, D et E, de la loi).
 2 L'accès à ces établissements est en principe réservé aux seules personnes porteuses d'une carte de membre ou de tout autre signe distinctif.
@@ -335,6 +295,7 @@ notamment des omelettes, soupes, salades, croque-monsieur, ainsi que des mets pr
 professionnelles et des installations de cuisine élémentaires.
 
 Chapitre II Obligations du propriétaire
+
 Art. 29 Désignation de l'exploitant
 La désignation de l'exploitant (art. 19, al. 1, de la loi) est effectuée par le propriétaire de l'établissement en contresignant la formule de requête d'autorisation d'exploiter.
 Art. 30 Changement de propriétaire
@@ -397,7 +358,6 @@ f) les zones de sécurité à proximité des portes d'accès, des sorties de sec
 g) les colonnes, piliers ou autres obstacles fixes permanents.
 Art. 39 Enseignes et risques de confusion
 1 Les enseignes de nature à créer une confusion quant à la catégorie à laquelle appartient un établissement sont interdites (art. 32, al. 3, de la loi).
-
 2 L'appellation « club privé » ne peut en aucun cas être utilisée pour désigner un établissement à caractère public au sens de l'article 26 du règlement.
 Art. 40 Changement d'enseigne
 L'annonce du changement d'enseigne (art. 32, al. 4, de la loi) doit être faite par écrit.
@@ -412,6 +372,7 @@ L'exploitant est tenu d'annoncer par écrit au département toute modification d
 Titre III Hébergement
 Chapitre I Obligations du propriétaire
 Art. 49 Renvoi
+
 Le propriétaire est soumis aux obligations prévues par les articles 29 et 30 du présent règlement.
 
 Chapitre II Obligations de l'exploitant
@@ -505,12 +466,11 @@ autorisation d'animation et de présentation de spectacles :
 
 certificat de capacité
 
-400 F (9)
+300 F (26)
 
 Chapitre II Taxes
 Art. 57 Montant
 1 Le service des autorisations et patentes est habilité à percevoir les taxes suivantes (art. 79 de la loi) : (20)
-
 a) établissements voués à la restauration et au débit de boissons : (19)
 Etablissements dont la surface utile
 est:
@@ -633,6 +593,7 @@ H Buvettes permanentes
 1200 F
 
 b) établissements voués à l'hébergement : (4)
+
 Etablissements dont la capacité d'hébergement est : inférieure à 30 pers.
 
 comprise entre
@@ -760,10 +721,12 @@ Entrée en vigueur
 08.05.2002
 12.02.2003
 05.03.2003
+28.06.2006
 
 16.05.2002
 20.02.2003
 13.03.2003
+06.07.2006
 
 Modifications :
 1. n.t. : 43/2
@@ -797,5 +760,9 @@ a. : 17/2
 23. n.t. : 20/1d; a. : 53, 55
 24. a. : 43
 25. n. : 13/1c, 28A
+26. n.t. : 13/1a-b, 56/g;
+a. : 20/1b-c, 20/1e (d.: 20/1d
+(d.: 20/1f
+20/1c)
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+20/1b),
