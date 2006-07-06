@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2005-04-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-it-pdf-a.pdf"
+version: "2006-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20060707/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20060707-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 3 maggio 2005)
+(Stato 25 luglio 2006)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -602,7 +602,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 13 aprile 2005
+Campo d’applicazione il 7 luglio 20064
 Stati partecipanti
 
 Ratifica
@@ -637,7 +637,7 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada*
+Canada
 Capo Verde
 Ciad
 Cile*
@@ -645,9 +645,6 @@ Cina*
 Hong Konga
 Macaob
 Cipro
-Colombia
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 1° aprile
 11 maggio
@@ -682,9 +679,8 @@ Congo (Kinshasa)
 6 giugno
 13 dicembre
 18 luglio
-8 dicembre
-30 luglio
-18 marzo
+
+4
 
 14
 
@@ -723,9 +719,6 @@ Entrata in vigore
 1997
 1999
 1991
-1987
-2003 A
-1996 A
 
 26 giugno
 10 giugno
@@ -760,9 +753,6 @@ Entrata in vigore
 1° luglio
 20 dicembre
 17 agosto
-7 gennaio
-29 agosto
-17 aprile
 
 1987
 1994
@@ -797,9 +787,9 @@ Entrata in vigore
 1997
 1999
 1991
-1988
-2003
-1996
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.105
 
@@ -814,11 +804,14 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Colombia
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Croazia
 Cuba*
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca**
 Ecuador*
 Egitto
@@ -849,10 +842,10 @@ Italia
 Kazakstan
 Kenya
 Kirghizistan
-Kuwait*
-Lesotho
-Lettonia
 
+8 dicembre
+30 luglio
+18 marzo
 9 gennaio
 11 novembre
 12 ottobre
@@ -888,12 +881,12 @@ Lettonia
 26 agosto
 21 febbraio
 5 settembre
-8 marzo
-12 novembre
-14 aprile
 
 Entrata in vigore
 
+1987
+2003 A
+1996 A
 1995 A
 1993
 1992 S
@@ -929,10 +922,10 @@ Entrata in vigore
 1998 A
 1997 A
 1997 A
-1996 A
-2001 F
-1992 A
 
+7 gennaio
+29 agosto
+17 aprile
 8 febbraio
 11 dicembre
 8 ottobre
@@ -968,10 +961,10 @@ Entrata in vigore
 25 ottobre
 23 marzo
 5 ottobre
-7 aprile
-12 dicembre
-14 maggio
 
+1988
+2003
+1996
 1995
 1993
 1991
@@ -1007,9 +1000,6 @@ Entrata in vigore
 1998
 1997
 1997
-1996
-2001
-1992
 
 15
 
@@ -1026,6 +1016,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Kuwait*
+Lesotho
+Lettonia
 Libano
 Liberia
 Libia
@@ -1033,6 +1026,7 @@ Liechtenstein
 Lituania
 Lussemburgo* **
 Macedonia
+Madagascar
 Malawi
 Maldive
 Mali
@@ -1048,6 +1042,7 @@ Mozambico
 Namibia
 Nauru
 Nepal
+Nicaragua
 Niger
 Nigeria
 Norvegia**
@@ -1059,12 +1054,10 @@ Panama*
 Paraguay
 Perù
 Polonia
-Portogallo
-Qatar*
-Regno Unito*
-Anguilla
-Bermuda
 
+8 marzo
+12 novembre
+14 aprile
 5 ottobre
 22 settembre
 16 maggio
@@ -1072,6 +1065,7 @@ Bermuda
 1° febbraio
 29 settembre
 12 dicembre
+13 dicembre
 11 giugno
 20 aprile
 26 febbraio
@@ -1087,6 +1081,7 @@ Bermuda
 28 novembre
 12 novembre
 14 maggio
+5 luglio
 5 ottobre
 28 giugno
 9 luglio
@@ -1098,16 +1093,14 @@ Bermuda
 12 marzo
 7 luglio
 26 luglio
-9 febbraio
-11 gennaio
-8 dicembre
-8 dicembre
-8 dicembre
 
 16
 
 Entrata in vigore
 
+1996 A
+2001 F
+1992 A
 2000
 2004 A
 1989 A
@@ -1115,6 +1108,7 @@ Entrata in vigore
 1996 A
 1987
 1994 S
+2005
 1996 A
 2004 A
 1999 A
@@ -1130,6 +1124,7 @@ Entrata in vigore
 1994 A
 2001
 1991 A
+2005
 1998 A
 2001
 1986
@@ -1141,12 +1136,10 @@ Entrata in vigore
 1990
 1988
 1989
-1989
-2000 A
-1988
-1988
-1992
 
+7 aprile
+12 dicembre
+14 maggio
 4 novembre
 22 ottobre
 15 giugno
@@ -1154,6 +1147,7 @@ Entrata in vigore
 2 marzo
 29 ottobre
 17 settembre
+12 gennaio
 11 luglio
 20 maggio
 28 marzo
@@ -1169,6 +1163,7 @@ Entrata in vigore
 28 dicembre
 11 dicembre
 13 giugno
+4 agosto
 4 novembre
 28 luglio
 26 giugno
@@ -1180,12 +1175,10 @@ Entrata in vigore
 11 aprile
 6 agosto
 25 agosto
-11 marzo
-10 febbraio
-7 gennaio
-7 gennaio
-8 dicembre
 
+1996
+2001
+1992
 2000
 2004
 1989
@@ -1193,6 +1186,7 @@ Entrata in vigore
 1996
 1987
 1991
+2006
 1996
 2004
 1999
@@ -1208,6 +1202,7 @@ Entrata in vigore
 1994
 2001
 1991
+2005
 1998
 2001
 1987
@@ -1219,11 +1214,6 @@ Entrata in vigore
 1990
 1988
 1989
-1989
-2000
-1989
-1989
-1992
 
 0.105
 
@@ -1240,6 +1230,11 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Portogallo
+Qatar*
+Regno Unito*
+Anguilla
+Bermuda
 Gibilterra
 Guernesey
 Isola di Man
@@ -1249,7 +1244,7 @@ Isole Turche e Caicos
 Isole Vergini britanniche
 Jersey
 Montserrat
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan
 da Cunha)
 gruppo Pitcairn (Ducie, Oeno,
@@ -1261,7 +1256,7 @@ Saint Vincent e Grenadine
 Santa Sede*
 Seicelle*
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Siria*
 Slovacchia
@@ -1273,12 +1268,12 @@ Stati Uniti*
 Sudafrica*
 Svezia**
 Svizzera
-Swaziland
-Tagikistan
-Timor-Leste
-Togo
-Tunisia
 
+9 febbraio
+11 gennaio
+8 dicembre
+8 dicembre
+8 dicembre
 8 dicembre
 8 dicembre
 8 dicembre
@@ -1289,6 +1284,11 @@ Tunisia
 8 dicembre
 8 dicembre
 
+1989
+2000 A
+1988
+1988
+1992
 1988
 1992
 1988
@@ -1299,6 +1299,11 @@ Tunisia
 1992
 1988
 
+11 marzo
+10 febbraio
+7 gennaio
+7 gennaio
+8 dicembre
 7 gennaio
 8 dicembre
 8 dicembre
@@ -1309,6 +1314,11 @@ Tunisia
 8 dicembre
 7 gennaio
 
+1989
+2000
+1989
+1989
+1992
 1989
 1992
 1988
@@ -1347,11 +1357,6 @@ Tunisia
 10 dicembre
 8 gennaio
 2 dicembre
-26 marzo
-11 gennaio
-16 aprile
-18 novembre
-23 settembre
 
 1988
 1993 S
@@ -1373,11 +1378,6 @@ Tunisia
 1998
 1986
 1986
-2004 A
-1995 A
-2003 A
-1987
-1988
 
 7 gennaio
 1° gennaio
@@ -1399,11 +1399,6 @@ Tunisia
 9 gennaio
 26 giugno
 26 giugno
-25 aprile
-10 febbraio
-16 maggio
-18 dicembre
-23 ottobre
 
 1989
 1993
@@ -1425,11 +1420,6 @@ Tunisia
 1999
 1987
 1987
-2004
-1995
-2003
-1987
-1988
 
 17
 
@@ -1446,6 +1436,11 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Swaziland
+Tagikistan
+Timor-Leste
+Togo
+Tunisia
 Turchia*
 Turkmenistan
 Ucraina
@@ -1457,6 +1452,11 @@ Venezuela
 Yemen
 Zambia
 
+26 marzo
+11 gennaio
+16 aprile
+18 novembre
+23 settembre
 2 agosto
 25 giugno
 24 febbraio
@@ -1479,6 +1479,11 @@ b
 
 Entrata in vigore
 
+2004 A
+1995 A
+2003 A
+1987
+1988
 1988
 1999 A
 1987
@@ -1490,6 +1495,11 @@ Entrata in vigore
 1991 A
 1998 A
 
+25 aprile
+10 febbraio
+16 maggio
+18 dicembre
+23 ottobre
 1° settembre
 25 luglio
 26 giugno
@@ -1501,6 +1511,11 @@ Entrata in vigore
 5 dicembre
 6 novembre
 
+2004
+1995
+2003
+1987
+1988
 1988
 1999
 1987
@@ -1518,7 +1533,7 @@ Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi fra
 inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
 Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dall'8 ott. 1992 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
+Dall’8 ott. 1992 al 30 giu. 1997, la Convenzione era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
 è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
 Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Convenzione è applicabile
@@ -1541,7 +1556,9 @@ Australia
 Austria
 Azerbaigian
 Belgio
+Bolivia
 Bosnia-Erzegovina
+Brasile
 Bulgaria
 Burundi
 Camerun
@@ -1554,6 +1571,7 @@ Danimarca
 Ecuador
 Finlandia
 Francia
+Georgia
 Germania
 Ghana
 Giappone
@@ -1564,10 +1582,10 @@ Irlanda
 Islanda
 Italia
 Liechtenstein
+
+5
+
 Lussemburgo
-
-4
-
 Malta
 Messico
 Monaco
@@ -1581,7 +1599,7 @@ Portogallo
 Repubblica Ceca
 Russia
 Senegal
-Serbia e Montenegro
+Serbia
 Seychelles
 Slovacchia
 Slovenia
@@ -1589,7 +1607,7 @@ Spagna
 Stati Uniti
 Sudafrica
 Svezia
-Svizzera4
+Svizzera5
 Togo
 Tunisia
 Turchia
