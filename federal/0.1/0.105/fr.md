@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2005-04-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-fr-pdf-a.pdf"
+version: "2006-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20060707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20060707-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 3 mai 2005)
+(Etat le 25 juillet 2006)
 
 Les Etats parties à la présente Convention,
 Considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -76,8 +76,7 @@ d’exception, ne peut être invoquée pour justifier la torture.
 3. L’ordre d’un supérieur ou d’une autorité publique ne peut être invoqué pour justifier la torture.
 Art. 3
 1. Aucun Etat partie n’expulsera, ne refoulera, ni n’extradera une personne vers un
-autre Etat où il y a des motifs sérieux de croire qu’elle risque d’être soumise à la
-torture.
+autre Etat où il y a des motifs sérieux de croire qu’elle risque d’être soumise à la torture.
 2. Pour déterminer s’il y a de tels motifs, les autorités compétentes tiendront compte
 de toutes les considérations pertinentes, y compris, le cas échéant, de l’existence,
 dans l’Etat intéressé, d’un ensemble de violations systématiques des droits de
@@ -236,17 +235,15 @@ et possédant une compétence reconnue dans le domaine des droits de l’homme, 
 siègent à titre personnel. Les experts sont élus par les Etats parties, compte tenu
 d’une répartition géographique équitable et de l’intérêt que présente la participation
 aux travaux du Comité de quelques personnes ayant une expérience juridique.
-2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
-parmi ses ressortissants. Les Etats parties tiennent compte de l’intérêt qu’il y a à désigner des candidats qui soient également membres du Comité des droits de
+2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi parmi ses ressortissants. Les Etats parties tiennent compte de l’intérêt qu’il y a à désigner des candidats qui soient également membres du Comité des droits de
 l’homme institué en vertu du Pacte international relatif aux droits civils et politiques
 et qui soient disposés à siéger au Comité contre la torture.
 3. Les membres du Comité sont élus au cours de réunions biennales des Etats parties convoquées par le Secrétaire général de l’Organisation des Nations Unies. A ces
 réunions, ou le quorum est constitué par les deux tiers des Etats parties, sont élus
 membres du Comité les candidats qui obtiennent le plus grand nombre de voix et la
 majorité absolue des votes des représentants des Etats parties présents et votants.
-4. La première élection aura lieu au plus tard six mois après la date d’entrée en vigueur de la présente Convention. Quatre mois au moins avant la date de chaque
-élection, le Secrétaire général de l’Organisation des Nations Unies envoie une lettre
-aux Etats parties pour les inviter à présenter leurs candidatures dans un délai de trois
+4. La première élection aura lieu au plus tard six mois après la date d’entrée en vigueur de la présente Convention. Quatre mois au moins avant la date de chaque élection, le Secrétaire général de l’Organisation des Nations Unies envoie une lettre aux
+Etats parties pour les inviter à présenter leurs candidatures dans un délai de trois
 mois. Le Secrétaire général dresse une liste par ordre alphabétique de tous les candidats ainsi désignés, avec indication des Etats parties qui les ont désignés, et la communique aux Etats parties.
 5. Les membres du Comité sont élus pour quatre ans. Ils sont rééligibles s’ils sont
 présentés à nouveau. Toutefois, le mandat de cinq des membres élus lors de la première élection prendra fin au bout de deux ans; immédiatement après la première
@@ -296,9 +293,8 @@ Art. 19
 1. Les Etats parties présentent au Comité, par l’entremise du Secrétaire général de
 l’Organisation des Nations Unies, des rapports sur les mesures qu’ils ont prises pour
 donner effet à leurs engagements en vertu de la présente Convention, dans un délai
-d’un an à compter de l’entrée en vigueur de la Convention pour l’Etat partie intéressé. Les Etats parties présentent ensuite des rapports complémentaires tous les
-quatre ans sur toutes nouvelles mesures prises, et tous autres rapports demandés par
-le Comité.
+d’un an à compter de l’entrée en vigueur de la Convention pour l’Etat partie intéressé. Les Etats parties présentent ensuite des rapports complémentaires tous les quatre ans sur toutes nouvelles mesures prises, et tous autres rapports demandés par le
+Comité.
 2. Le Secrétaire général de l’Organisation des Nations Unies transmet les rapports à
 tous les Etats parties.
 3. Chaque rapport est étudié par le Comité, qui peut faire les commentaires d’ordre
@@ -319,8 +315,7 @@ rapport présenté au titre du par. 1 du présent article.
 Art. 20
 1. Si le Comité reçoit des renseignements, crédibles qui lui semblent contenir des
 indications bien fondées que la torture est pratiquée systématiquement sur le territoire d’un Etat partie, il invite ledit Etat à coopérer dans l’examen des renseignements et, à cette fin, à lui faire part de ses observations à ce sujet.
-2. En tenant compte de toutes observations éventuellement présentées par l’Etat
-partie intéressé et de tous autres renseignements pertinents dont il dispose, le Comité
+2. En tenant compte de toutes observations éventuellement présentées par l’Etat partie intéressé et de tous autres renseignements pertinents dont il dispose, le Comité
 peut, s’il juge que cela se justifie, charger un ou plusieurs de ses membres de procéder à une enquête confidentielle et de lui faire rapport d’urgence.
 3. Si une enquête est faite en vertu du par. 2 du présent article, le Comité recherche
 la coopération de l’Etat partie intéressé. En accord avec cet Etat partie, l’enquête
@@ -331,11 +326,10 @@ soumises conformément au par. 2 du présent article, le Comité transmet ces co
 coopération de l’Etat partie. Une fois achevés ces travaux relatifs à une enquête menée en vertu du par. 2, le Comité peut, après consultations avec l’Etat partie intéressé, décider de faire figurer un compte rendu succinct des résultats des travaux
 dans le rapport annuel qu’il établit conformément à l’art. 24.
 Art. 21
-1. Tout Etat partie à la présente Convention peut, en vertu du présent article, déclarer à tout moment qu’il reconnaît la compétence du Comité pour recevoir et examiner des communications dans lesquelles un Etat partie prétend qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre de la présente Convention. Ces
-communications ne peuvent être reçues et examinées conformément au présent
-article que si elles émanent d’un Etat partie qui a fait une déclaration reconnaissant,
-en ce qui le concerne, la compétence du Comité. Le Comité ne reçoit aucune communication intéressant un Etat partie qui n’a pas fait une telle déclaration. La procédure ci-après s’applique à l’égard des communications reçues en vertu du présent
-article:
+1. Tout Etat partie à la présente Convention peut, en vertu du présent article, déclarer à tout moment qu’il reconnaît la compétence du Comité pour recevoir et examiner des communications dans lesquelles un Etat partie prétend qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre de la présente Convention. Ces communications ne peuvent être reçues et examinées conformément au présent article
+que si elles émanent d’un Etat partie qui a fait une déclaration reconnaissant, en ce
+qui le concerne, la compétence du Comité. Le Comité ne reçoit aucune communication intéressant un Etat partie qui n’a pas fait une telle déclaration. La procédure
+ci-après s’applique à l’égard des communications reçues en vertu du présent article:
 a)
 
 8
@@ -344,12 +338,13 @@ Si un Etat partie à la présente Convention estime qu’un autre Etat égalemen
 partie à la Convention n’en applique pas les dispositions, il peut appeler, par
 communication écrite, l’attention de cet Etat sur la question. Dans un délai
 de trois mois à compter de la date de réception de la communication, l’Etat
+destinataire fera tenir à l’Etat qui a adressé la communication des explica-
 
 Torture et autres peines ou traitements cruels
 
 0.105
 
-destinataire fera tenir à l’Etat qui a adressé la communication des explications ou toutes autres déclarations écrites élucidant la question, qui devront
+tions ou toutes autres déclarations écrites élucidant la question, qui devront
 comprendre, dans toute la mesure possible et utile, des indications sur ses
 règles de procédure et sur les moyens de recours, soit déjà utilisés, soit en
 instance, soit encore ouverts;
@@ -403,6 +398,7 @@ Pour chaque affaire, le rapport est communiqué aux Etats parties intéressés.
 
 2. Les dispositions du présent article entreront en vigueur lorsque cinq Etats parties
 à la présente Convention auront fait la déclaration prévue au par. 1 du présent article.
+Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
 
 9
 
@@ -410,7 +406,6 @@ Pour chaque affaire, le rapport est communiqué aux Etats parties intéressés.
 
 Droits de l’homme et libertés fondamentales
 
-Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
 Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
 qui fait l’objet d’une communication déjà transmise en vertu du présent article; aucune autre communication d’un Etat partie ne sera reçue en vertu du présent article
@@ -449,13 +444,13 @@ prévues dans le présent article.
 7. Le Comité fait part de ses constatations à l’Etat partie intéressé et au particulier.
 8. Les dispositions du présent article entreront en vigueur lorsque cinq Etats parties
 à la présente Convention auront fait la déclaration prévue au par. 1 du présent article.
+Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
 10
 
 Torture et autres peines ou traitements cruels
 
 0.105
 
-Ladite déclaration est déposée par l’Etat partie auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en communique copie aux autres Etats parties.
 Une déclaration peut être retirée à tout moment au moyen d’une notification adressée au Secrétaire général. Ce retrait est sans préjudice de l’examen de toute question
 qui fait l’objet d’une communication déjà transmise en vertu du présent article; aucune autre communication soumise par ou pour le compte d’un particulier ne sera
@@ -482,6 +477,10 @@ Nations Unies.
 Art. 27
 1. La présente Convention entrera en vigueur le trentième jour après la date du dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtième
 instrument de ratification ou d’adhésion.
+2. Pour tout Etat qui ratifiera la présente Convention ou y adhérera après le dépôt du
+vingtième instrument de ratification ou d’adhésion, la Convention entrera en vigueur
+le trentième jour après la date du dépôt par cet Etat de son instrument de ratification
+ou d’adhésion.
 
 11
 
@@ -489,10 +488,6 @@ instrument de ratification ou d’adhésion.
 
 Droits de l’homme et libertés fondamentales
 
-2. Pour tout Etat qui ratifiera la présente Convention ou y adhérera après le dépôt du
-vingtième instrument de ratification ou d’adhésion, la Convention entrera en vigueur
-le trentième jour après la date du dépôt par cet Etat de son instrument de ratification
-ou d’adhésion.
 Art. 28
 1. Chaque Etat pourra, au moment où il signera ou ratifiera la présente Convention
 ou y adhérera, déclarer qu’il ne reconnaît pas la compétence accordée au Comité aux
@@ -520,6 +515,10 @@ l’application de la présente Convention qui ne peut pas être réglé par voi
 mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent pas à
 se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles
 peut soumettre le différend à la Cour internationale de Justice en déposant une requête conformément au Statut de la Cour.
+2. Chaque Etat pourra, au moment où il signera ou ratifiera la présente Convention
+ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du par. 1 du
+présent article. Les autres Etats parties ne seront pas liés par lesdites dispositions
+envers tout Etat partie qui aura formulé une telle réserve.
 
 12
 
@@ -527,10 +526,6 @@ Torture et autres peines ou traitements cruels
 
 0.105
 
-2. Chaque Etat pourra, au moment où il signera ou ratifiera la présente Convention
-ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du par. 1 du
-présent article. Les autres Etats parties ne seront pas liés par lesdites dispositions
-envers tout Etat partie qui aura formulé une telle réserve.
 3. Tout Etat partie qui aura formulé une réserve conformément aux dispositions du
 par. 2 du présent article pourra à tout moment lever cette réserve par une notification
 adressée au Secrétaire général de l’Organisation des Nations Unies.
@@ -572,20 +567,23 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 13 avril 2005
+Champ d'application le 7 juillet 20063
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de
+ratification (Si)
+
+Entrée en vigueur
 
 Afghanistan*
 Afrique du Sud*
 Albanie
-Algérie*
+Algérie
 Allemagne* **
 Antigua-et-Barbuda
 Arabie Saoudite*
@@ -616,98 +614,62 @@ Chine*
 Hong Konga
 Macaob
 Chypre
-Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
 
 1er avril
-10 décembre
+1987
+10 décembre 1998
 11 mai
-12 septembre
-1er octobre
-19 juillet
-23 septembre
-24 septembre
-13 septembre
-8 août
-29 juillet
-16 août
-6 mars
-5 octobre
-13 mars
-25 juin
-17 mars
-12 mars
-12 avril
-1er septembre
-8 septembre
-28 septembre
-16 décembre
-4 janvier
-18 février
-15 octobre
-19 décembre
-24 juin
-4 juin
-30 septembre
-4 octobre
-6 juin
-13 décembre
-18 juillet
-8 décembre
-30 juillet
-18 mars
-9 janvier
-11 novembre
-18 décembre
-
-14
-
-Entrée en vigueur
-
-1987
-1998
 1994 A
-1989
-1990
+12 septembre 1989
+1er octobre 1990
+19 juillet
 1993 A
-1997 A
-1986
-1993 A
+23 septembre 1997 A
+24 septembre 1986
+13 septembre 1993 A
+8 août
 1989
+29 juillet
 1987
+16 août
 1996 A
+6 mars
 1998 A
+5 octobre
 1998 A
+13 mars
 1987
+25 juin
 1999
+17 mars
 1986 A
+12 mars
 1992 A
+12 avril
 1999
-1993 S
-2000
-1989
-1986
+1er septembre 1993 S
+8 septembre 2000
+28 septembre 1989
+16 décembre 1986
+4 janvier
 1999 A
+18 février
 1993 A
+15 octobre
 1992 A
-1986 A
+19 décembre 1986 A
+24 juin
 1987
+4 juin
 1992 A
+30 septembre 1988
+4 octobre
 1988
-1988
+6 juin
 1997
-1999
+13 décembre 1999
+18 juillet
 1991
-1987
-2003 A
-1996 A
-1995 A
-1993
-1995 A
 
 26 juin
 9 janvier
@@ -743,12 +705,10 @@ Entrée en vigueur
 1er juillet
 20 décembre
 17 août
-7 janvier
-29 août
-17 avril
-8 février
-11 décembre
-17 janvier
+
+3
+
+14
 
 1987
 1999
@@ -784,12 +744,9 @@ Entrée en vigueur
 1997
 1999
 1991
-1988
-2003
-1996
-1995
-1993
-1996
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
 
 0.105
 
@@ -801,10 +758,17 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de
+ratification (Si)
 
-Croatie*
+Colombie
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d'Ivoire
+Croatie
 Cuba*
 Danemark**
 Djibouti
@@ -839,14 +803,13 @@ Kenya
 Kirghizistan
 Koweït*
 Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein
-Lituanie
-Luxembourg* **
 
+8 décembre
+30 juillet
+18 mars
+9 janvier
+11 novembre
+18 décembre
 12 octobre
 17 mai
 27 mai
@@ -882,16 +845,15 @@ Luxembourg* **
 5 septembre
 8 mars
 12 novembre
-14 avril
-5 octobre
-22 septembre
-16 mai
-2 novembre
-1er février
-29 septembre
 
 Entrée en vigueur
 
+1987
+2003 A
+1996 A
+1995 A
+1993
+1995 A
 1992 S
 1995
 1987
@@ -927,14 +889,13 @@ Entrée en vigueur
 1997 A
 1996 A
 2001 Si
-1992 A
-2000
-2004 A
-1989 A
-1990
-1996 A
-1987
 
+7 janvier
+29 août
+17 avril
+8 février
+11 décembre
+17 janvier
 8 octobre
 16 juin
 26 juin
@@ -970,14 +931,13 @@ Entrée en vigueur
 5 octobre
 7 avril
 12 décembre
-14 mai
-4 novembre
-22 octobre
-15 juin
-2 décembre
-2 mars
-29 octobre
 
+1988
+2003
+1996
+1995
+1993
+1996
 1991
 1995
 1987
@@ -1013,13 +973,7 @@ Entrée en vigueur
 1997
 1996
 2001
-1992
-2000
-2004
-1989
-1990
-1996
-1987
+
 15
 
 0.105
@@ -1032,10 +986,19 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de
+ratification (Si)
 
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg* **
 Macédoine
+Madagascar
 Malawi
 Maldives
 Mali
@@ -1051,6 +1014,7 @@ Mozambique
 Namibie
 Nauru
 Népal
+Nicaragua
 Niger
 Nigéria
 Norvège**
@@ -1066,19 +1030,16 @@ Pérou
 Philippines
 Pologne
 Portugal
-Qatar*
-République tchèque
-Roumanie
-Royaume-Uni*
-Anguilla*
-Bermudes*
-Gibraltar*
-Guernesey*
-Ile de Man*
-Iles Cayman*
-Iles Falkland*
 
+14 avril
+5 octobre
+22 septembre
+16 mai
+2 novembre
+1er février
+29 septembre
 12 décembre
+13 décembre
 11 juin
 20 avril
 26 février
@@ -1094,6 +1055,7 @@ Iles Falkland*
 28 novembre
 12 novembre
 14 mai
+5 juillet
 5 octobre
 28 juin
 9 juillet
@@ -1109,23 +1071,20 @@ Iles Falkland*
 18 juin
 26 juillet
 9 février
-11 janvier
-22 février
-18 décembre
-8 décembre
-8 décembre
-8 décembre
-8 décembre
-8 décembre
-8 décembre
-8 décembre
-8 décembre
 
 16
 
 Entrée en vigueur
 
+1992 A
+2000
+2004 A
+1989 A
+1990
+1996 A
+1987
 1994 S
+2005
 1996 A
 2004 A
 1999 A
@@ -1141,6 +1100,7 @@ Entrée en vigueur
 1994 A
 2001
 1991 A
+2005
 1998 A
 2001
 1986
@@ -1156,19 +1116,16 @@ Entrée en vigueur
 1986 A
 1989
 1989
-2000 A
-1993 S
-1990 A
-1988
-1988
-1992
-1988
-1992
-1988
-1988
-1988
 
+14 mai
+4 novembre
+22 octobre
+15 juin
+2 décembre
+2 mars
+29 octobre
 17 septembre
+12 janvier
 11 juillet
 20 mai
 28 mars
@@ -1184,6 +1141,7 @@ Entrée en vigueur
 28 décembre
 11 décembre
 13 juin
+4 août
 4 novembre
 28 juillet
 26 juin
@@ -1199,19 +1157,16 @@ Entrée en vigueur
 26 juin
 25 août
 11 mars
-10 février
-1er janvier
-17 janvier
-7 janvier
-7 janvier
-8 décembre
-7 janvier
-8 décembre
-8 décembre
-7 janvier
-7 janvier
 
+1992
+2000
+2004
+1989
+1990
+1996
+1987
 1991
+2006
 1996
 2004
 1999
@@ -1227,6 +1182,7 @@ Entrée en vigueur
 1994
 2001
 1991
+2005
 1998
 2001
 1987
@@ -1242,6 +1198,100 @@ Entrée en vigueur
 1987
 1989
 1989
+
+0.105
+
+Torture et autres peines ou traitements cruels
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de
+ratification (Si)
+
+Entrée en vigueur
+
+Qatar*
+République tchèque
+Roumanie
+Royaume-Uni*
+Anguilla
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Jersey
+Montserrat
+Sainte-Hélène et dépendances
+(Ascension et Tristan
+da Cunha)
+Russie
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
+Sénégal
+Serbie
+Seychelles*
+Sierra Leone
+Slovaquie
+Slovénie
+Somalie
+Sri Lanka
+Suède**
+Suisse
+Swaziland
+Syrie*
+Tadjikistan
+Tchad
+Timor-Leste
+Togo*
+Tunisie*
+
+11 janvier
+22 février
+18 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+
+2000 A
+1993 S
+1990 A
+1988
+1988
+1992
+1988
+1992
+1988
+1988
+1988
+
+10 février
+1er janvier
+17 janvier
+7 janvier
+7 janvier
+8 décembre
+7 janvier
+8 décembre
+8 décembre
+7 janvier
+7 janvier
+
 2000
 1993
 1991
@@ -1254,98 +1304,51 @@ Entrée en vigueur
 1989
 1989
 
-0.105
+8 décembre
+8 décembre
+8 décembre
+8 décembre
+8 décembre
 
-Torture et autres peines ou traitements cruels
+1988
+1988
+1988
+1992
+1988
 
-Etats parties
+7 janvier
+7 janvier
+7 janvier
+8 décembre
+7 janvier
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature sans réserve
-de ratification (Si)
+1989
+1989
+1989
+1992
+1989
 
-Iles Pitcairn (Ducie, Oeno,
 8 décembre
-Henderson et Pitcairn)*
-8 décembre
-Iles Turques et Caïques*
-Iles Vierges britanniques*
-8 décembre
-Jersey*
-8 décembre
-8 décembre
-Montserrat*
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)*
-8 décembre
-Russie
 3 mars
-Saint-Siège*
 26 juin
-Saint-Vincent-et-les Grenadines 1er août
-Sénégal
+1er août
 21 août
-Serbie-et-Monténégro
 12 mars
-Seychelles
 5 mai
-Sierra Leone
 25 avril
-Slovaquie
 28 mai
-Slovénie
 16 juillet
-Somalie
 24 janvier
-Sri Lanka
 3 janvier
-Suède**
 8 janvier
-Suisse
 2 décembre
-Swaziland
 26 mars
-Syrie*
 19 août
-Tadjikistan
 11 janvier
-Tchad
 9 juin
-Timor-Leste
 16 avril
-Togo
 18 novembre
-Tunisie
 23 septembre
-Turkménistan
-25 juin
-Turquie*
-2 août
-Ukraine
-24 février
-
-Entrée en vigueur
-
-1988
-1988
-1988
-1992
-1988
-
-7 janvier
-7 janvier
-7 janvier
-8 décembre
-7 janvier
-
-1989
-1989
-1989
-1992
-1989
 
 1988
 1987
@@ -1368,9 +1371,6 @@ Entrée en vigueur
 2003 A
 1987
 1988
-1999 A
-1988
-1987
 
 7 janvier
 26 juin
@@ -1393,9 +1393,6 @@ Entrée en vigueur
 16 mai
 18 décembre
 23 octobre
-25 juillet
-1er septembre
-26 juin
 
 1989
 1987
@@ -1418,9 +1415,6 @@ Entrée en vigueur
 2003
 1987
 1988
-1999
-1988
-1987
 
 17
 
@@ -1434,14 +1428,21 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de
+ratification (Si)
 
-Uruguay
+Turkménistan
+Turquie*
+Ukraine
+Uruguay*
 Venezuela
 Yémen
 Zambie
 
+25 juin
+2 août
+24 février
 24 octobre
 29 juillet
 5 novembre
@@ -1458,20 +1459,25 @@ b
 
 Entrée en vigueur
 
+1999 A
+1988
+1987
 1986
 1991
 1991 A
 1998 A
 
+25 juillet
+1999
+1er septembre 1988
 26 juin
-28 août
-5 décembre
-6 novembre
-
 1987
+26 juin
+1987
+28 août
 1991
-1991
-1998
+5 décembre 1991
+6 novembre 1998
 
 Réserves et déclarations.
 Objections.
@@ -1479,16 +1485,16 @@ Les réserves, déclarations et objections ne sont pas publiées au RO. Les text
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Du 8 déc. 1992 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du1er juillet 1997,
+Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est
+populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 28 juin 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
+Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
+En vertu de la déclaration chinoise du 13 déc. 1999, la convention est également
+applicable à la RAS Macao à partir du 20 déc. 1999.
 
 Torture et autres peines ou traitements cruels
 
@@ -1504,7 +1510,9 @@ Australie
 Autriche
 Azerbaïdjan
 Belgique
+Bolivie
 Bosnie-Herzégovine
+Brésil
 Bulgarie
 Burundi
 Cameroun
@@ -1519,17 +1527,18 @@ Espagne
 Etats-Unis
 Finlande
 France
+Géorgie
 Ghana
 Grande-Bretagne (ne reconnaît la
 compétence que selon l’art: 21)
 Grèce
 Guatemala
 Hongrie
+
+4
+
 Irlande
 Islande
-
-3
-
 Italie
 Japon
 Liechtenstein
@@ -1548,12 +1557,12 @@ Portugal
 République tchèque
 Russie
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovaquie
 Slovénie
 Suède
-Suisse3
+Suisse4
 Togo
 Tunisie
 Turquie
@@ -1561,7 +1570,7 @@ Ukraine
 Uruguay
 Venezuela
 
-Art. 1, al. 2 de l’AF du 6 oct. 1986 (RO 1987 1306)
+Art. 1 al. 2 de l’AF du 6 oct. 1986 (RO 1987 1306)
 
 19
 

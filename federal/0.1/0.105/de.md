@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2005-04-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20050413/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20050413-de-pdf-a.pdf"
+version: "2006-07-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20060707/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20060707-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 3. Mai 2005)
+(Stand am 25. Juli 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -115,7 +115,7 @@ Art. 6
 Artikel 4 genannten Straftat Verdächtiger befindet, es nach Prüfung der ihm vorliegenden Informationen in Anbetracht der Umstände für gerechtfertigt, so nimmt er
 ihn in Haft oder trifft andere rechtliche Massnahmen, um seine Anwesenheit sicherzustellen. Die Haft und die anderen rechtlichen Massnahmen müssen mit dem Recht
 dieses Staates übereinstimmen; sie dürfen nur so lange aufrechterhalten werden, wie
-es notwendig ist, um die Einleitung eines Straf- der Auslieferungsverfahrens zu
+es notwendig ist, um die Einleitung eines Straf- oder Auslieferungsverfahrens zu
 ermöglichen.
 2. Dieser Staat führt unverzüglich eine vorläufige Untersuchung zur Feststellung
 des Sachverhalts durch.
@@ -581,7 +581,7 @@ Abschriften dieses Übereinkommens.
 
 Folter und andere grausame Behandlung
 
-Geltungsbereich des Übereinkommens am 13. April 2005
+Geltungsbereich am 7. Juli 20064
 Vertragsstaaten
 
 Ratifikation
@@ -594,10 +594,10 @@ Ratifikationsvorbehalt
 Afghanistan*
 Ägypten
 Albanien
-Algerien*
+Algerien
 Antigua und Barbuda
 Äquatorialguinea*
-Argentinien*
+Argentinien
 Armenien
 Aserbaidschan
 Äthiopien
@@ -628,8 +628,6 @@ Ekuador*
 El Salvador
 Estland
 Finnland**
-Frankreich* **
-Gabun
 
 1. April
 25. Juni
@@ -668,8 +666,8 @@ Gabun
 17. Juni
 21. Oktober
 30. August
-18. Februar
-8. September
+
+4
 
 In-Kraft-Treten
 
@@ -710,8 +708,6 @@ In-Kraft-Treten
 1996 B
 1991 B
 1989
-1986
-2000
 
 26. Juni
 26. Juni
@@ -750,8 +746,6 @@ In-Kraft-Treten
 17. Juli
 20. November
 29. September
-26. Juni
-8. Oktober
 
 1987
 1987
@@ -790,8 +784,9 @@ In-Kraft-Treten
 1996
 1991
 1989
-1987
-2000
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 15
 
@@ -808,9 +803,11 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Frankreich* **
+Gabun
 Georgien
 Ghana*
-Griechenland* **
+Griechenland
 Guatemala
 Guinea
 Guyana
@@ -820,13 +817,13 @@ Indonesien*
 Irland
 Island
 Israel*
-Italien* **
+Italien
 Japan
 Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada* **
+Kanada
 Kap Verde
 Kasachstan
 Katar*
@@ -836,7 +833,7 @@ Kolumbien
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
-Kroatien*
+Kroatien
 Kuba*
 Kuwait*
 Lesotho
@@ -847,10 +844,10 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg* **
-Malawi
-Malediven
-Mali
+Madagaskar
 
+18. Februar
+8. September
 26. Oktober
 7. September
 6. Oktober
@@ -890,14 +887,14 @@ Mali
 2. November
 1. Februar
 29. September
-11. Juni
-20. April
-26. Februar
+13. Dezember
 
 16
 
 In-Kraft-Treten
 
+1986
+2000
 1994 B
 2000
 1988
@@ -937,82 +934,93 @@ In-Kraft-Treten
 1990
 1996 B
 1987
-1996 B
-2004 B
-1999 B
+2005
 
-25. November 1994
-7. Oktober
-2000
-5. November 1988
-4. Februar
-1990
-9. November 1989
-18. Juni
-1988
-26. Juli
-2002
-4. Januar
-1997
-27. November 1998
-11. Mai
-2002
-22. November 1996
-2. November 1991
-11. Februar
-1989
-29. Juli
-1999
-5. Dezember 1991
-13. Dezember 1991
-14. November 1992
 26. Juni
-1987
-24. Juli
-1987
-4. Juli
-1992
-25. Oktober
-1998
-10. Februar
-2000
-23. März
-1997
-5. Oktober
-1997
-7. Januar
-1988
-29. August
-2003
-17. April
-1996
-8. Februar
-1995
 8. Oktober
-1991
+25. November
+7. Oktober
+5. November
+4. Februar
+9. November
+18. Juni
+26. Juli
+4. Januar
+27. November
+11. Mai
+22. November
+2. November
+11. Februar
+29. Juli
+5. Dezember
+13. Dezember
+14. November
+26. Juni
+24. Juli
+4. Juli
+25. Oktober
+10. Februar
+23. März
+5. Oktober
+7. Januar
+29. August
+17. April
+8. Februar
+8. Oktober
 16. Juni
-1995
 7. April
-1996
-12. Dezember 2001
+12. Dezember
 14. Mai
-1992
-4. November 2000
+4. November
 22. Oktober
-2004
 15. Juni
-1989
-2. Dezember 1990
+2. Dezember
 2. März
-1996
 29. Oktober
+12. Januar
+
 1987
-11. Juli
+2000
+1994
+2000
+1988
+1990
+1989
+1988
+2002
+1997
+1998
+2002
 1996
-20. Mai
-2004
-28. März
+1991
+1989
 1999
+1991
+1991
+1992
+1987
+1987
+1992
+1998
+2000
+1997
+1997
+1988
+2003
+1996
+1995
+1991
+1995
+1996
+2001
+1992
+2000
+2004
+1989
+1990
+1996
+1987
+2006
 
 0.105
 
@@ -1029,7 +1037,10 @@ Ratifikationsvorbehalt
 
 In-Kraft-Treten
 
-Malta*
+Malawi
+Malediven
+Mali
+Malta
 Marokko*
 Mauretanien*
 Mauritius
@@ -1043,6 +1054,7 @@ Namibia
 Nauru
 Nepal
 Neuseeland*
+Nicaragua
 Niederlande* **
 Aruba
 Niederländische Antillen
@@ -1054,8 +1066,8 @@ Panama*
 Paraguay
 Peru
 Philippinen
-Polen*
-Portugal*
+Polen
+Portugal
 Rumänien
 Russland
 Sambia
@@ -1063,15 +1075,14 @@ St. Vincent und die
 Grenadinen
 Saudi-Arabien*
 Schweden**
-Schweiz* **
+Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen*
-Sierra Leone
-Slowakei
-Slowenien
-Somalia
 
+11. Juni
+20. April
+26. Februar
 13. September
 21. Juni
 17. November
@@ -1086,6 +1097,7 @@ Somalia
 12. November
 14. Mai
 10. Dezember
+5. Juli
 21. Dezember
 21. Dezember
 21. Dezember
@@ -1103,6 +1115,9 @@ Somalia
 3. März
 7. Oktober
 
+1996 B
+2004 B
+1999 B
 1990 B
 1993
 2004 B
@@ -1117,6 +1132,7 @@ Somalia
 2001
 1991 B
 1989
+2005
 1988
 1988
 1988
@@ -1134,6 +1150,12 @@ Somalia
 1987
 1998 B
 
+11. Juli
+1996
+20. Mai
+2004
+28. März
+1999
 13. Oktober
 1990
 21. Juli
@@ -1158,6 +1180,8 @@ Somalia
 1991
 9. Januar
 1990
+4. August
+2005
 20. Januar
 1989
 20. Januar
@@ -1195,10 +1219,6 @@ Somalia
 21. August
 12. März
 5. Mai
-25. April
-28. Mai
-16. Juli
-24. Januar
 
 2001 B
 1997 B
@@ -1207,10 +1227,6 @@ Somalia
 1986
 2001 N
 1992 B
-2001
-1993 N
-1993 B
-1990 B
 
 31. August
 23. Oktober
@@ -1219,10 +1235,6 @@ Somalia
 26. Juni
 27. April
 4. Juni
-25. Mai
-1. Januar
-15. August
-23. Februar
 
 2001
 1997
@@ -1231,10 +1243,6 @@ Somalia
 1987
 1992
 1992
-2001
-1993
-1993
-1990
 17
 
 0.105
@@ -1250,6 +1258,10 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Sierra Leone
+Slowakei
+Slowenien
+Somalia
 Spanien**
 Sri Lanka
 Südafrika*
@@ -1270,24 +1282,28 @@ Uruguay
 Usbekistan
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich* **
-Anguilla*
-Bermudas*
-Britische Jungferninseln*
-Falklandinseln*
-Gibraltar*
-Guernsey*
-Insel Man*
-Jersey*
-Kaimaninseln*
-Montserrat*
+Vereinigtes Königreich*
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
 Pitcairn-Inseln (Ducie,
 Oeno, Henderson und
-Pitcairn)*
+Pitcairn)
 St. Helena und Nebengebiete (Ascension und
-Tristan da Cunha)*
-Turks- und Caicosinseln*
+Tristan da Cunha)
+Turks- und Caicosinseln
 
+25. April
+28. Mai
+16. Juli
+24. Januar
 21. Oktober
 3. Januar
 10. Dezember
@@ -1320,6 +1336,10 @@ Turks- und Caicosinseln*
 8. Dezember
 8. Dezember
 
+2001
+1993 N
+1993 B
+1990 B
 1987
 1994 B
 1998
@@ -1376,6 +1396,14 @@ Turks- und Caicosinseln*
 
 In-Kraft-Treten
 
+25. Mai
+2001
+1. Januar
+1993
+15. August
+1993
+23. Februar
+1990
 20. November 1987
 2. Februar
 1994
@@ -1490,7 +1518,9 @@ Argentinien
 Aserbaidschan
 Australien
 Belgien
+Bolivien
 Bosnien und Herzegowina
+Brasilien
 Bulgarien
 Burundi
 Chile
@@ -1500,6 +1530,7 @@ Deutschland
 Ekuador
 Finnland
 Frankreich
+Georgien
 Ghana
 Griechenland
 Grossbritannien
@@ -1514,12 +1545,12 @@ Kroatien
 Liechtenstein
 Luxemburg
 Malta
-Mexiko
 
-4
+5
 
 20
 
+Mexiko
 Monaco
 Neuseeland
 Niederlande
@@ -1531,9 +1562,9 @@ Polen
 Portugal
 Russland
 Schweden
-Schweiz4
+Schweiz5
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Slowakei
 Slowenien
