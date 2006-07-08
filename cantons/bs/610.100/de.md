@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2003-11-02"
-source: "https://www.lexfind.ch/tolv/11710/de"
+version: "2006-07-09"
+source: "https://www.lexfind.ch/tolv/11712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -40,23 +40,32 @@ oder voraussehbar auf einem gültigen Rechtssatz oder auf einem vom
 zuständigen Organ gefassten Beschluss oder Entscheid beruht.
 2
 
-Haushaltgleichgewicht
-§ 4. Der Finanzhaushalt ist mittelfristig im Gleichgewicht zu halten.
-Schulden sind abzutragen.
-2
-Der Regierungsrat sorgt dafür, dass das Ergebnis der Verwaltungsrechnung im Gesamten nicht schlechter ausfällt als das Budget.
-
 1)
 
 SG 111.100.
 
 1
-1. 5. 2004 67
+1. 10. 2006 74
 
 610.100
 
 Finanzordnung
 
+Haushaltführung2)
+§ 4.2) Die Nettoschuldenquote des Kantons, definiert als Nettoschuld
+des Kantons relativ zum Bruttoinlandprodukt der Schweiz, darf nicht
+mehr als 7,5 Promille betragen.
+2
+Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
+gemäss Abs. 1, darf die Budgetvorgabe für das Folgejahr für den Ordentlichen Nettoaufwand gegenüber der Budgetvorgabe für das laufende Jahr um höchstens die Novemberteuerung des laufenden Jahres
+wachsen. Ist für das laufende Jahr keine Budgetvorgabe festgelegt, bildet das Budget des laufenden Jahres den Ausgangspunkt für die Budgetvorgabe des Folgejahres.
+3
+Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
+gemäss Abs. 1, darf der Grosse Rat bei der Beschlussfassung zum Budget die Budgetvorgabe gemäss Abs. 2 nur mit einer Mehrheit von zwei
+Dritteln der Stimmen überschreiten. Wird diese Mehrheit nicht erreicht, legt der Regierungsrat bis zur nächsten Sitzung des Grossen
+Rats ein neues Budget vor, das die Budgetvorgabe gemäss Abs. 2 einhält.
+4
+Der Regierungsrat sorgt dafür, dass das Ergebnis der Verwaltungsrechnung im Gesamten nicht schlechter ausfällt als das Budget.
 Sparsamkeit, Dringlichkeit
 § 5. Ausgaben sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Sie sind in der Reihenfolge ihrer Dringlichkeit zu tätigen.
 Wirtschaftlichkeit
@@ -68,6 +77,17 @@ und die Nutzniesser besonderer Leistungen des Staates haben in der
 Regel die zumutbaren Kosten zu tragen.
 2
 Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind zumutbare Beiträge zu erheben.
+
+2)
+
+2
+
+§ 4 samt Titel in der Fassung des GRB vom 7. 12. 2005 (wirksam seit 9. 7. 2006;
+Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02).
+
+Finanzhaushaltgesetz
+
+610.100
 
 II. Grundsätze und Aufbau des Rechnungswesens
 Grundsätze
@@ -92,15 +112,9 @@ Bestandesrechnung
 2
 Die Bilanz gibt Aufschluss über den Stand der Bestandesrechnung
 per Ende eines Kalenderjahres.
-
-2
-
-Finanzhaushaltgesetz
-
-610.100
-
 Aktiven
 § 10. Die Aktiven setzen sich zusammen aus dem Finanz- und Verwaltungsvermögen sowie dem allfälligen Bilanzfehlbetrag.
+2
 Das Finanzvermögen besteht aus jenen Vermögenswerten, die nicht
 dem Verwaltungsvermögen zugeordnet sind und nicht direkt der Erfüllung einer bestimmten Staatsaufgabe dienen und die ohne Beeinträchtigung einer dem Staat übertragenen Aufgabe erworben, veräussert
 oder umgelagert werden können.
@@ -113,7 +127,13 @@ Finanzvermögen zu übertragen.
 5
 Der Bilanzfehlbetrag besteht aus jenem Teil der Verpflichtungen, der
 die Vermögenswerte übersteigt.
-2
+
+3
+1. 10. 2006 74
+
+610.100
+
+Finanzordnung
 
 Passiven
 § 11. Die Passiven setzen sich zusammen aus dem Fremdkapital, einschliesslich den Rückstellungen, und dem allfälligen Eigenkapital.
@@ -128,28 +148,41 @@ die wahrheitsgetreue Rechnungsablage erforderlich ist. Der Regierungsrat bestimm
 Das Eigenkapital besteht aus jenem Teil des Vermögens, der die
 Summe aller Verpflichtungen und Rückstellungen übersteigt.
 Bewertungsgrundsätze
-§ 12. Die Aktiven werden unter Vorbehalt der Abschreibungen auf
-dem Verwaltungsvermögen und unter Berücksichtigung der den Umständen angemessenen Wertberichtigungen beim Finanzvermögen
-grundsätzlich zum Beschaffungs- oder Herstellungswert bilanziert.
-Der Buchwert darf den Verkehrswert nicht übersteigen.
+§ 12.3) Die Aktiven und Passiven werden grundsätzlich nach den allgemein anerkannten kaufmännischen Grundsätzen bilanziert.
 2
-Darlehen und Beteiligungen sind in der Regel nach kaufmännischen
-Grundsätzen, Wertschriften im Finanzvermögen zu Einstandspreisen,
-höchstens aber zum Steuerwert zu bewerten.
+Sachgüter im Verwaltungsvermögen sind zu den Anschaffungs- oder
+den Herstellungskosten zu bilanzieren, unter Abzug der notwendigen
+Abschreibungen.
 3
+Darlehen und Beteiligungen im Verwaltungsvermögen sind zu den
+Anschaffungskosten zu bilanzieren, unter Abzug der notwendigen
+Wertberichtigungen. Beteiligungen im Verwaltungsvermögen mit
+Kurswert dürfen insgesamt höchstens zum Durchschnittskurs des letzten Monats vor dem Bilanzstichtag bilanziert werden.
+4
+Sachanlagen im Finanzvermögen dürfen nach dem Grundsatz der
+Einzelbewertung höchstens zu aktuellen Werten bilanziert werden. Solange die aktuellen Werte die Anschaffungs- oder Herstellungskosten
+übersteigen, sind die Wertberichtigungen erfolgsneutral zu behandeln.
+5
+Wertschriften im Finanzvermögen mit Kurswert dürfen höchstens
+zum Durchschnittskurs des letzten Monats vor dem Bilanzstichtag bilanziert werden.
+6
 Die Veräusserung von Vermögenswerten an Dritte erfolgt in der
 Regel zum Verkehrswert. Für die Zuständigkeit gelten die allgemeinen
 Kompetenzvorschriften.
-4
+7
 Der Regierungsrat erlässt nähere Vorschriften über die Bilanzierung, Bewertung und Inventarisierung, wobei er bestimmte Gruppen
 von Vermögenswerten ausnehmen kann.
 
-3
-1. 5. 2004 67
+3)
+
+4
+
+§ 12 Abs. 1 und 2 ersetzt durch Abs. 1 bis 5 in der Fassung des GRB vom 7. 12.
+2005 (wirksam seit 9. 7. 2006; Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02); dadurch wurden die Abs. 3 und 4 zu Abs. 6 und 7.
+
+Finanzhaushaltgesetz
 
 610.100
-
-Finanzordnung
 
 Unselbständige Zweckvermögen
 § 13. Ausgeschiedene Vermögen, die dem Kanton von Dritten mit
@@ -188,11 +221,12 @@ Die übrigen Verrechnungen, welche zum ausschliesslichen Zweck
 der Kosten- und Leistungsabgrenzung vorgenommen werden, sind nur
 in der Kostenrechnung zu berücksichtigen.
 
-4
-
-Finanzhaushaltgesetz
+5
+1. 10. 2006 74
 
 610.100
+
+Finanzordnung
 
 Kostenrechnung
 § 17. Zur Ermittlung von Kosten je Verwaltungseinheit oder Staatsaufgabe wird eine gesamtstaatliche Basiskostenrechnung geführt.
@@ -231,12 +265,11 @@ Genehmigt der Grosse Rat das Budget nicht, ist der Regierungsrat
 ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben
 zu tätigen.
 
-5
-1. 5. 2004 67
+6
+
+Finanzhaushaltgesetz
 
 610.100
-
-Finanzordnung
 
 Staatsrechnung
 § 20. Die Staatsrechnung besteht aus der Verwaltungsrechnung und
@@ -280,11 +313,12 @@ Sind Beiträge und Leistungen Dritter zu erwarten, so bemisst sich die
 Höhe der Ausgabe ohne Berücksichtigung der Drittleistungen nach
 den Gesamtausgaben.
 
-6
-
-Finanzhaushaltgesetz
+7
+1. 10. 2006 74
 
 610.100
+
+Finanzordnung
 
 Nachtragskredit
 § 23. Ist im Budget für eine unaufschiebbare oder vordringliche Ausgabe kein oder kein ausreichender Betrag eingestellt, beantragt der
@@ -319,12 +353,11 @@ Orientierung der Finanzkommision
 § 27. Der Regierungsrat orientiert die Finanzkommission über die
 Ausgabenbeschlüsse in seinem Kompetenzbereich.
 
-7
-1. 5. 2004 67
+8
+
+Finanzhaushaltgesetz
 
 610.100
-
-Finanzordnung
 
 Kreditüberschreitung
 § 28. Ist im Budget für eine Ausgabe ein Betrag eingestellt, zeigt sich
@@ -362,17 +395,18 @@ Regierungsrates bis spätestens Ende April einen ausdrücklichen Kreditübertrag
 3
 Bei über mehrere Jahre verteilten Krediten wird nur die letzte Jahresquote übertragen.
 
-8
-
-Finanzhaushaltgesetz
+9
+1. 10. 2006 74
 
 610.100
+
+Finanzordnung
 
 regierungsrat
 Grundsatz
 § 31. Der Vollzug der Ausgaben obliegt dem Regierungsrat.
 Über den Vollzug gebundener Ausgaben mit einem Gesamtbetrag
-von über Fr. 300 000.– fasst der Regierungsrat auf Antrag eines Departementes ausdrücklich Beschluss.2)
+von über Fr. 300 000.– fasst der Regierungsrat auf Antrag eines Departementes ausdrücklich Beschluss.4)
 2
 
 Übertragung von Vollzugskompetenzen
@@ -396,23 +430,22 @@ für:
 a) Dotationskapitalien;
 b) den Erwerb von Beteiligungen an Unternehmen oder Institutionen des öffentlichen oder privaten Rechts, der im staatlichen Interesse, jedoch nicht zwecks Anlage des Finanzvermögens erfolgt;
 c) den Erwerb, die Aufstockung, einen Abtausch oder eine Veräusserung von Beteiligungen an Kraftwerken zur Stromerzeugung. § 35
-findet keine Anwendung.3)
+findet keine Anwendung.5)
 
-2)
-3)
+4)
+5)
 
 § 31 Abs. 2: Betrag erhöht durch GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
 § 34: lit c beigefügt durch GRB vom 27. 1. 1999 (wirksam seit 15. 3. 1999).
 
-9
-1. 5. 2004 67
+10
+
+Finanzhaushaltgesetz
 
 610.100
 
-Finanzordnung
-
 Kapitalerhöhungen bei Beteiligungen
-§ 35.4) Der Regierungsrat beschliesst Zeichnungen, sofern
+§ 35.6) Der Regierungsrat beschliesst Zeichnungen, sofern
 a) das Beteiligungsverhältnis zum gesamten Kapital der Unternehmung oder Institution nicht erhöht wird und
 b) die Kosten für die zusätzliche Beteiligung den Betrag von
 Fr. 5 000 000.– nicht übersteigen.
@@ -444,15 +477,16 @@ Liegenschaften, Hypotheken, Guthaben und Wertschriften.
 Mittelfristige Finanzanlagen haben eine Laufzeit zwischen ein und
 fünf Jahren, langfristige eine solche von über fünf Jahren.
 
-4)
+6)
 
 § 35 in der Fassung des GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
 
-10
-
-Finanzhaushaltgesetz
+11
+1. 10. 2006 74
 
 610.100
+
+Finanzordnung
 
 Frei verfügbare Finanzmittel
 § 40. Als frei verfügbare Finanzmittel gelten Vermögenswerte, die
@@ -483,12 +517,11 @@ Aufgaben und Grundsätze für die Verwaltung
 § 45. Die Aufgaben und Grundsätze für die Verwaltung des Finanzvermögens werden je in einer Verordnung für die vom Regierungsrat
 bezeichneten Abteilungen festgelegt.
 
-11
-1. 5. 2004 67
+12
+
+Finanzhaushaltgesetz
 
 610.100
-
-Finanzordnung
 
 Informationspflicht
 § 46. Der Regierungsrat informiert den Grossen Rat jährlich
@@ -497,7 +530,7 @@ b) mit der Rechnungsablage über sämtliche Anlagen und übrigen
 Transaktionen.
 
 VI. Finanzkontrolle
-§ 47–52.5)
+§ 47–52.7)
 
 VII. Besondere Bestimmungen
 Interessenkollisionen
@@ -516,16 +549,17 @@ Als Anleihen gelten die auf dem Kapitalmarkt aufgenommenen
 langfristigen Schulden, nicht jedoch die kurzfristigen Verpflichtungen
 mit einer Laufzeit von höchstens zwölf Monaten, insbesondere zur vorübergehenden Sicherung der Zahlungsbereitschaft des Kantons.
 
-5)
+7)
 
 §§ 47–52 aufgehoben durch § 25 des Finanzkontrollgesetzes vom 17. 9. 2003
 (wirksam seit 2. 11. 2003).
 
-12
-
-Finanzhaushaltgesetz
+13
+1. 10. 2006 74
 
 610.100
+
+Finanzordnung
 
 Vorprüfung von Erlassen mit finanziellen Auswirkungen
 § 55. Das zuständige Departement überprüft zuhanden des Regierungsrates die Vorlagen für Verfassungsänderungen, Gesetze, Beschlüsse und Verträge vor der Beschlussfassung durch den Regierungsrat oder den Grossen Rat auf ihre finanzielle und wirtschaftliche Tragweite.
@@ -554,23 +588,23 @@ d) Gesetz betreffend Ausgaben- und Vollzugskompetenzen vom
 e) Gesetz betreffend die Zuständigkeit des Regierungsrates im Bereiche des Finanzvermögens vom 29. Juni 1978.
 Änderung bestehender Gesetze
 § 58. § 3 Abs. 1 des Subventionsgesetzes vom 18. Oktober 1984 erhält
-folgende Fassung:6)
+folgende Fassung:8)
 Übergangsbestimmung
 § 59. Die Anpassungen des Rechnungswesens an die §§ 8–17 haben
 spätestens innert 5 Jahren seit Inkrafttreten dieses Gesetzes zu erfolgen.
-6)
+8)
 
 § 58: Diese Änderung wird hier nicht abgedruckt.
 
-13
-1. 5. 2004 67
+14
+
+Finanzhaushaltgesetz
 
 610.100
-
-Finanzordnung
 
 IX. Inkraftsetzung
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird auf den 1. Januar 1998 wirksam.
 
-14
+15
+1. 10. 2006 74
