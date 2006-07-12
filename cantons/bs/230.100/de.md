@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "230.100"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/14557/de"
+version: "2006-07-13"
+source: "https://www.lexfind.ch/tolv/14559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3481"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ Präsidenten bilden die kantonale Aufsichtsbehörde über das Betreibungs- und K
 Das Zivilgericht ernennt einen derselben zum Vorsitzenden der Aufsichtsbehörde und bezeichnet aus der Zahl seiner Mitglieder drei Suppleanten, aus welchen sich die Aufsichtsbehörde im Fall der Verhinderung eines ihrer Mitglieder ergänzt.
 3
 Beschwerden gegen das Betreibungs- und Konkursamt sind innert
-zehn Tagen schriftlich mit Antrag und Begründung bei der Aufsichtsbehörde einzureichen. Der Vorsitzende kann eine Parteiverhandlung
-anordnen. Im übrigen gelten Art. 20a des Bundesgesetzes sowie sinngemäss die massgeblichen Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 14. Juni 1928 und der Zivilprozessordnung
-vom 8. Februar 1875.5)
+zehn Tagen schriftlich mit Antrag und Begründung bei der Aufsichtsbehörde einzureichen. Der Vorsitzende kann eine Parteiverhandlung anordnen. Im übrigen gelten Art. 20a des Bundesgesetzes sowie sinngemäss die massgeblichen Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 14. Juni 1928 und der Zivilprozessordnung vom
+8. Februar 1875.5)
 4 6)
 
 1)
@@ -52,7 +51,7 @@ SR 281.1.
 2)
 
 1
-1. 9. 2000 56
+1. 1. 2007 75
 
 230.100
 
@@ -111,9 +110,7 @@ Einführungsgesetz zum SchKG
 230.100
 
 § 9.12) Für die Bewilligung von Arresten und die Beurteilung von
-Einsprachen gegen Arrestbefehle sind die Zivilgerichtspräsidenten zuständig. Die Einzelrichter in den Landgemeinden können in ihrer Gemeinde provisorisch Arreste bewilligen und anlegen; sie haben sie wieder aufzuheben, wenn ihnen die Gläubiger nicht binnen drei Tagen
-eine Bescheinigung des Betreibungsbeamten vorlegen, laut welcher
-der Arrest von einem Zivilgerichtspräsidenten bestätigt und vom Betreibungsamt angelegt worden ist.
+Einsprachen gegen Arrestbefehle sind die Zivilgerichtspräsidenten zuständig.
 § 10.13)
 § 11.14) Für das Nachlassverfahren (BG Art. 293–332) ist das Dreiergericht als einzige Instanz zuständig.
 2
@@ -134,12 +131,16 @@ kann jedoch auch ohne Verhandlung entscheiden, wenn es den Beteiligten vorgängi
 hat.
 § 16. Die Betreibung für Forderungen der Pfandleihanstalten (BG
 Art. 45) geschieht nach den Vorschriften von § 18 des Gesetzes über das
-Hausierwesen usw. vom 13. November 188217).
+Hausierwesen usw. vom 13. November 1882.17)
 
 12)
 
-§ 9: Siehe Fussnote 7.
+§ 9: Siehe Fussnote 7. Satz 2 gestrichen durch Abschn. II des GRB vom
+15. 11. 2006 (wirksam seit 13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag
+Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+13)
 § 10 aufgehoben durch GRB vom 8. 2. 1995 (wirksam seit 1. 6. 1995).
+14)
 § 11: Siehe Fussnote 7.
 15)
 § 13 aufgehoben durch Gerichtsorganisationsgesetz vom 27. 6. 1895.
@@ -147,11 +148,9 @@ Hausierwesen usw. vom 13. November 188217).
 § 15: Siehe Fussnote 7.
 17)
 Vgl. jetzt § 37 des G über das Hausierwesen vom 7. 12. 1933.
-13)
-14)
 
 3
-1. 9. 2000 56
+1. 1. 2007 75
 
 230.100
 
@@ -183,8 +182,7 @@ Rest ist binnen drei Monaten, vom Tage der Versteigerung an gerechnet, zu bezahl
 zu 5% zu verzinsen.
 § 22.23) Auf schriftliche Anzeige des Betreibungs- und Konkursamtes
 hat die Grundbuchverwaltung folgende Einträge im Grundbuch vorzunehmen:
-1. Die Übertragung des Eigentums an einer Liegenschaft auf den Ersteigerer sowie während der betreibungsamtlichen Verwaltung
-andere vom Betreibungsamt angeordnete Eintragungen (BG
+1. Die Übertragung des Eigentums an einer Liegenschaft auf den Ersteigerer sowie während der betreibungsamtlichen Verwaltung andere vom Betreibungsamt angeordnete Eintragungen (BG
 Art. 136, 137).
 4. Die Rückübertragung des Eigentums im Falle von Art. 143 des
 Bundesgesetzes sowie bei Aufhebung des Zuschlags durch die
@@ -237,7 +235,6 @@ IV. Bürgerliche Stellung der Falliten und Gepfändeten
 25)
 
 § 24 muss unter Umständen, nachdem das ZGB an die Stelle des früheren kantonalen Zivilrechts getreten ist, als hinfällig betrachtet werden.
-26)
 § 25 in der Fassung von § 255 des EG zum ZGB.
 27)
 § 26: Die früheren §§ 26–29 sind aufgehoben durch § 255 des EG zum ZGB;
@@ -255,9 +252,10 @@ EG zum ZGB. Siehe im übrigen Fussnote 30.
 § 35: Siehe Fussnote 2.
 33)
 §§ 36–41 aufgehoben durch das G betr. die Aufhebung der öffentlich-rechtlichen Ehrenfolge von Konkurs und Auspfändung vom 10. 6. 1915.
+26)
 
 5
-1. 9. 2000 56
+1. 1. 2007 75
 
 230.100
 
