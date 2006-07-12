@@ -3,43 +3,58 @@ jurisdiction: "BS"
 number: "162.300"
 title: "Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/19442/de"
+version: "2006-07-13"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.300/versions/3201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4507"
-format: "pdf"
+format: "lexwork"
 ---
-
-Abbitte der vom Volk gewählten Behördenmitglieder: GRB
 
 162.300
 
-Grossratsbeschluss betreffend Abbitte der von der Gesamtheit
-der Stimmberechtigten gewählten Behördenmitglieder
-von ihren Stellen1)
-Vom 27. Februar 1896
-Der Grosse Rat des Kantons Basel-Stadt, in Erwägung, dass die Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen der Regelung bedarf, beschliesst, was
-folgt:2)
-§ 1. Abbitten von Mitgliedern der von der Gesamtheit der Stimmberechtigten gewählten Behörden, welche während der Amtsdauer erfolgen, sind dem Grossen Rate einzureichen und von ihm zu erledigen.
-2
-Diese Vorschrift gilt auch für die Mitglieder der gewerblichen
-Schiedsgerichte und die Einzelrichter und Ersatzrichter in den Landgemeinden.
-§ 2. Die Mitglieder des Regierungsrates und die Präsidenten der Gerichte können während ihrer Amtsdauer ihre Entlassung verlangen, sofern sie ihr Begehren spätestens sechs Monate vor dem Zeitpunkt einreichen, auf welchen sie entlassen zu werden wünschen.3)
-2
-Der Grosse Rat ist jedoch ermächtigt, ihnen auf ihr Ansuchen die
-Entlassung auch auf einen kürzeren Termin oder auf sofort zu gewähren.
-§ 3. Die gesetzliche Amtsdauer der Mitglieder des Regierungsrates
-endet erst auf den Zeitpunkt der Validierung der Neuwahlen durch den
-Grossen Rat.
+Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen \*
 
-1)
+Vom 27. Februar 1896 (Stand 13. Juli 2006)
 
-Titel und Ingress in der Fassung von § 44 lit. e des Personalgesetzes vom 17. 11.
-1999 (wirksam seit 1. 7. 2000, SG 162.100).
-Ingress: Siehe Fussnote 1.
-3)
-§ 2 Abs. 1 in der Fassung von § 44 lit. e des Personalgesetzes vom 17. 11. 1999
-(wirksam seit 1. 7. 2000, SG 162.100).
-2)
+Der Grosse Rat des Kantons Basel-Stadt,
 
-1
-1. 10. 2005 71
+in Erwägung, dass die Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen der Regelung bedarf, \*
+
+beschliesst, was folgt:
+
+###### § 1
+
+<sup>1</sup> Abbitten von Mitgliedern der von der Gesamtheit der Stimmberechtigten gewählten Behörden, welche während der Amtsdauer erfolgen, sind dem Grossen Rate einzureichen und von ihm zu erledigen.
+
+<sup>2</sup> Diese Vorschrift gilt auch für die Mitglieder der gewerblichen Schiedsgerichte. \*
+
+###### § 2
+
+<sup>1</sup> Die Mitglieder des Regierungsrates und die Präsidenten der Gerichte können während ihrer Amtsdauer ihre Entlassung verlangen, sofern sie ihr Begehren spätestens sechs Monate vor dem Zeitpunkt einreichen, auf welchen sie entlassen zu werden wünschen. \*
+
+<sup>2</sup> Der Grosse Rat ist jedoch ermächtigt, ihnen auf ihr Ansuchen die Entlassung auch auf einen kürzeren Termin oder auf sofort zu gewähren.
+
+###### § 3
+
+<sup>1</sup> Die gesetzliche Amtsdauer der Mitglieder des Regierungsrates endet erst auf den Zeitpunkt der Validierung der Neuwahlen durch den Grossen Rat.
+
+KB 29.02.1896
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.02.1896 | 27.02.1896 | Erlass | Erstfassung | KB 29.02.1896 |
+| 17.11.1999 | 01.07.2000 | Erlasstitel | geändert | - |
+| 17.11.1999 | 01.07.2000 | Ingress | geändert | - |
+| 17.11.1999 | 01.07.2000 | § 2 Abs. 1 | geändert | - |
+| 15.11.2006 | 13.07.2006 | § 1 Abs. 2 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.02.1896 | 27.02.1896 | Erstfassung | KB 29.02.1896 |
+| Erlasstitel | 17.11.1999 | 01.07.2000 | geändert | - |
+| Ingress | 17.11.1999 | 01.07.2000 | geändert | - |
+| § 1 Abs. 2 | 15.11.2006 | 13.07.2006 | geändert | - |
+| § 2 Abs. 1 | 17.11.1999 | 01.07.2000 | geändert | - |
