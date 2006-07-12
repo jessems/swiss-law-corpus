@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2005-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20051031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20051031-it-pdf-a.pdf"
+version: "2006-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Concluso all’Aia il 15 agosto 1996
 Firmato dalla Svizzera il 15 ottobre 19962
 Entrato in vigore per la Svizzera il 1° novembre 1999
 
-(Stato 7 marzo 2006)
+(Stato 22 agosto 2006)
 
 Le Parti contraenti
 ricordando che la Convenzione sulla conservazione delle specie migratrici della
@@ -2258,7 +2258,7 @@ Asia SO (svern) (M. m. merganser)
 
 Conservazione degli uccelli acquatici migratori dell’Africa-Eurasia
 
-Campo d'applicazione il 31 ottobre 2005
+Campo di applicazione il 13 luglio 200610
 Stati partecipanti
 
 Ratifica
@@ -2266,124 +2266,121 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
-Albania
-20 giugno
-2001 A
-Benin
-26 ottobre
-1999 F
-Bulgaria*
-23 novembre 1999
-Comunità europea (CE/UE/CEE) 27 luglio
-2005
-Congo (Brazzaville)
-30 agosto
-1999
-Croazia
-26 giugno
-2000 A
-Danimarcaa
-29 ottobre
-1999
-Egitto
-4 marzo
-1999
-Finlandia*
-29 ottobre
-1999
-Francia
-30 settembre 2003
-Gambia
-12 marzo
-1999
-Georgia
-28 maggio
-2001 A
-Germania
-9 dicembre 1998
-Ghana
-25 luglio
-2005 A
-Gibuti
-31 dicembre 2003 A
-Giordania
-12 marzo
-1997 F
-Guinea
-4 marzo
-1999 F
-Guinea equatoriale
-3 ottobre
-2002 A
-Irlanda
-30 maggio
-2003
-Israele
-14 agosto
-2002 A
-Kenya
-9 marzo
-2001 A
-Libano
-30 settembre 2002 A
-Libia
-31 marzo
-2005 A
-Lituania
-23 agosto
-2004 A
-Lussemburgo
-12 settembre 2003
-Macedonia
-1° novembre 1999 A
-Mali
-18 ottobre
-1999
-Maurizio
-26 ottobre
-2000 A
-Moldova
-17 gennaio
-2001 A
-Monaco
-15 giugno
-1999
-Niger
-31 agosto
-1999
-Nigeria
-13 aprile
-2004 A
-Paesi Bassi
-15 agosto
-1996 F
-Portogallo
-11 dicembre 2003 A
-Regno Unito*
-22 febbraio
-1999
-Gibilterra
-22 febbraio
-1999
-Guernesey
-22 febbraio
-1999
-Isola di Man
-22 febbraio
-1999
-Jersey
-22 febbraio
-1999
-Sant'Elena e dipendenze (Ascen22 febbraio
-1999
-sion e Tristan da Cunha)
-Romania
-4 luglio
-2000
-
 Entrata in vigore
 
+Albania
+Algeria
+Belgio
+Benin
+Bulgaria*
+Comunità europea (CE/UE/CEE)
+Congo (Brazzaville)
+Croazia
+Danimarcaa
+Egitto
+Finlandia*
+Francia
+Gambia
+Georgia
+Germania
+Ghana
+Gibuti
+Giordania
+Guinea
+Guinea equatoriale
+Irlanda
+Israele
+Italia
+Kenya
+Lettonia
+Libano
+Libia
+Lituania
+Lussemburgo
+Macedonia
+Mali
+Maurizio
+Moldova
+Monaco
+Niger
+Nigeria
+Paesi Bassi
+Portogallo
+
+20 giugno
+2001 A
+4 luglio
+2006 A
+3 marzo
+2006
+26 ottobre
+1999 F
+23 novembre 1999
+27 luglio
+2005
+30 agosto
+1999
+26 giugno
+2000 A
+29 ottobre
+1999
+4 marzo
+1999
+29 ottobre
+1999
+30 settembre 2003
+12 marzo
+1999
+28 maggio
+2001 A
+9 dicembre 1998
+25 luglio
+2005 A
+31 dicembre 2003 A
+12 marzo
+1997 F
+4 marzo
+1999 F
+3 ottobre
+2002 A
+30 maggio
+2003
+14 agosto
+2002 A
+1° giugno
+2006 A
+9 marzo
+2001 A
+21 ottobre
+2005 A
+30 settembre 2002 A
+31 marzo
+2005 A
+23 agosto
+2004 A
+12 settembre 2003
+1° novembre 1999 A
+18 ottobre
+1999
+26 ottobre
+2000 A
+17 gennaio
+2001 A
+15 giugno
+1999
+31 agosto
+1999
+13 aprile
+2004 A
+15 agosto
+1996 F
+11 dicembre 2003 A
+
 1° settembre 2001
+1° ottobre
+2006
+1° giugno
+2006
 1° gennaio 2000
 1° febbraio 2000
 1° ottobre
@@ -2408,8 +2405,10 @@ Entrata in vigore
 1° agosto
 2003
 1° novembre 2002
+1° settembre 2006
 1° giugno
 2001
+1° gennaio 2006
 1° dicembre 2002
 1° giugno
 2005
@@ -2427,63 +2426,91 @@ Entrata in vigore
 1° novembre 1999
 1° marzo
 2004
-1° novembre 1999
-1° novembre 1999
-1° novembre 1999
-1° novembre 1999
-1° novembre 1999
-1° novembre 1999
-1° ottobre
-2000
+
+10
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 37
 
 0.451.47
 
-Protezione della natura e del paesaggio
-
 Stati partecipanti
+
+Protezione della natura e del paesaggio
 
 Ratifica
 Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Regno Unito*
+22 febbraio
+Gibilterra
+22 febbraio
+Guernesey
+22 febbraio
+Isola di Man
+22 febbraio
+Jersey
+22 febbraio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+22 febbraio
+Repubblica Ceca
+23 giugno
+Romania
+4 luglio
 Senegal
-Siria
-Slovacchia*
-Slovenia
-Spagna
-Sudafrica
-Sudan
-Svezia*
-Svizzera
-Tanzania
-Togo
-Tunisia
-Ucraina
-Uganda
-Ungheria*
-Uzbekistan
-
 27 aprile
+Siria
 30 maggio
+Slovacchia*
 23 aprile
+Slovenia
 23 luglio
+Spagna
 30 marzo
+Sudafrica
 1° gennaio
+Sudan
 31 dicembre
+Svezia*
 5 ottobre
+Svizzera
 15 ottobre
+Tanzania
 31 agosto
+Togo
 22 marzo
+Tunisia
 26 aprile
+Ucraina
 18 ottobre
+Uganda
 22 settembre
+Ungheria*
 17 dicembre
+Uzbekistan
 30 gennaio
 
 Entrata in vigore
 
+1999
+1999
+1999
+1999
+1999
+
+1° novembre 1999
+1° novembre 1999
+1° novembre 1999
+1° novembre 1999
+1° novembre 1999
+
+1999
+2006 A
+2000
 1999 F
 2003 A
 2001 A
@@ -2501,6 +2528,10 @@ Entrata in vigore
 2002 A
 2004 A
 
+1° novembre 1999
+1° settembre 2006
+1° ottobre
+2000
 1° novembre 1999
 1° agosto
 2003

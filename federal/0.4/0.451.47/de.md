@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen)"
 lang: "de"
-version: "2005-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20051031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20051031-de-pdf-a.pdf"
+version: "2006-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Den Haag am 15. August 1996
 Von der Schweiz unterzeichnet am 15. Oktober 19962
 In Kraft getreten für die Schweiz am 1. November 1999
 
-(Stand am 7. März 2006)
+(Stand am 22. August 2006)
 
 Die Vertragsparteien –
 eingedenk dessen, dass das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten von 19793 ermutigt, auf internationaler Ebene gemeinsame
@@ -1164,7 +1164,7 @@ auszuarbeiten und zu befolgen, der sich auf sachdienliche wissenschaftliche
 Studien abstützt. Die Wiederansiedlungspläne sollten ein integrierender Bestandteil der nationalen Aktionspläne und gegebenenfalls der internationalen
 Aktionspläne nach Art darstellen. Ein Wiederansiedlungsplan sollte eine
 Umweltverträglichkeitsprüfung enthalten; er soll umfassend verbreitet werden. Die Vertragsparteien informieren das Sekretariat des Abkommens im
-voraus über jedes Wiederansiedlungsprogramm für in Tabelle 1 aufgeführte
+Voraus über jedes Wiederansiedlungsprogramm für in Tabelle 1 aufgeführte
 Bestände.
 
 2.5
@@ -2216,7 +2216,7 @@ Asien SW (Wi) (M. m. merganser)
 
 Erhaltung der afrikanisch-eurasischen wandernden Wasservögel
 
-Geltungsbereich am 31. Oktober 2005
+Geltungsbereich am 13. Juli 200610
 Vertragsstaaten
 
 Ratifikation
@@ -2228,7 +2228,9 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Algerien
 Äquatorialguinea
+Belgien
 Benin
 Bulgarien*
 Dänemarka
@@ -2244,10 +2246,12 @@ Ghana
 Guinea
 Irland
 Israel
+Italien
 Jordanien
 Kenia
 Kongo (Brazzaville)
 Kroatien
+Lettland
 Libanon
 Libyen
 Litauen
@@ -2260,20 +2264,17 @@ Monaco
 Niederlande
 Niger
 Nigeria
-Portugal
-Rumänien
-Schweden*
-Schweiz
-Senegal
-Slowakei*
-Slowenien
 
 4. März
 1999
 20. Juni
 2001 B
+4. Juli
+2006 B
 3. Oktober
 2002 B
+3. März
+2006
 26. Oktober
 1999 U
 23. November 1999
@@ -2284,8 +2285,12 @@ Slowenien
 
 1. November 1999
 1. September 2001
+1. Oktober
+2006
 1. Januar
 2003
+1. Juni
+2006
 1. Januar
 2000
 1. Februar
@@ -2313,6 +2318,8 @@ Slowenien
 2003
 14. August
 2002 B
+1. Juni
+2006 B
 12. März
 1997 U
 9. März
@@ -2321,6 +2328,8 @@ Slowenien
 1999
 26. Juni
 2000 B
+21. Oktober
+2005 B
 30. September 2002 B
 31. März
 2005 B
@@ -2342,19 +2351,6 @@ Slowenien
 1999
 13. April
 2004 B
-11. Dezember 2003 B
-4. Juli
-2000
-5. Oktober
-1998 U
-15. Oktober
-1996 U
-27. April
-1999 U
-23. April
-2001 B
-23. Juli
-2003 B
 
 1. Oktober
 2005
@@ -2370,11 +2366,14 @@ Slowenien
 1. August
 2003
 1. November 2002
+1. September 2006
 1. November 1999
 1. Juni
 2001
 1. November 1999
 1. September 2000
+1. Januar
+2006
 1. Dezember 2002
 1. Juni
 2005
@@ -2393,17 +2392,12 @@ Slowenien
 1. November 1999
 1. Juli
 2004
-1. März
-2004
-1. Oktober
-2000
-1. November 1999
-1. November 1999
-1. November 1999
-1. Juli
-2001
-1. Oktober
-2003
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 39
 
 0.451.47
@@ -2419,12 +2413,20 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Schweden*
+Schweiz
+Senegal
+Slowakei*
+Slowenien
 Spanien
 Südafrika
 Sudan
 Syrien
 Tansania
 Togo
+Tschechische Republik
 Tunesien
 Uganda
 Ukraine
@@ -2439,6 +2441,19 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 
+11. Dezember 2003 B
+4. Juli
+2000
+5. Oktober
+1998 U
+15. Oktober
+1996 U
+27. April
+1999 U
+23. April
+2001 B
+23. Juli
+2003 B
 30. März
 1999
 1. Januar
@@ -2450,6 +2465,8 @@ Cunha)
 1999
 22. März
 1999
+23. Juni
+2006 B
 26. April
 2005 B
 22. September 2000 B
@@ -2469,6 +2486,17 @@ Cunha)
 22. Februar
 1999
 
+1. März
+2004
+1. Oktober
+2000
+1. November 1999
+1. November 1999
+1. November 1999
+1. Juli
+2001
+1. Oktober
+2003
 1. November 1999
 1. April
 2002
@@ -2477,6 +2505,7 @@ Cunha)
 2003
 1. November 1999
 1. November 1999
+1. September 2006
 1. Juli
 2005
 1. Dezember 2000
@@ -2504,7 +2533,7 @@ a
 
 1999
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internet-Seite des Aussenministeriums der Niederlande eingesehen
 oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, (in Französisch
