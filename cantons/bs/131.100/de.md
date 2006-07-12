@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "131.100"
 title: "Gesetz betreffend Initiative und Referendum"
 lang: "de"
-version: "1996-10-27"
-source: "https://www.lexfind.ch/tolv/16233/de"
+version: "2006-07-13"
+source: "https://www.lexfind.ch/tolv/16235/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3775"
 format: "pdf"
 ---
@@ -15,8 +15,10 @@ Initiative und Referendum: G
 
 Gesetz betreffend Initiative und Referendum (IRG)
 Vom 16. Januar 1991
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 28, 29,
-39, 49 und 53ff. der Verfassung des Kantons Basel-Stadt vom 2. Dezember 18891), auf Antrag des Regierungsrates, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 41 lit. c, die
+§§ 47–52, § 66 Abs. 1, § 91 Abs. 1 lit. g und § 116 Abs. 1 lit. b und c der
+Verfassung des Kantons Basel-Stadt vom 23. März 20051), auf Antrag
+des Regierungsrates, beschliesst:2)
 
 I. Initiative
 a. arten der initiative
@@ -32,6 +34,39 @@ gelten sie als unformuliert.
 2
 Unformulierte Initiativen müssen den Inhalt und den Zweck des Begehrens umschreiben.
 
+a.BIS volksinitiative und gemeindeinitiative3)
+Volksinitiativen
+§ 2a.3) Die in § 47 Abs. 1 der Verfassung vorgeschriebene Zahl Stimmberechtigter ist berechtigt, eine formulierte oder eine unformulierte
+Initiative einzureichen.
+
+1)
+
+SG 111.100.
+Ingress in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+3)
+Abschnitt A.bis sowie §§ 2a und 2b beigefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+2)
+
+1
+1. 1. 2007 75
+
+131.100
+
+Initiative und Referendum
+
+Gemeindeinitiativen
+§ 2b.4) Eine Einwohnergemeinde ist berechtigt, gemäss § 66 Abs. 1
+der Verfassung eine formulierte oder eine unformulierte Initiative zu
+beschliessen.
+2
+Die Gemeindeinitiative ist der Staatskanzlei zu Handen des Grossen
+Rates einzureichen.
+3
+Ein Prüfungsverfahren gemäss §§ 9–11 dieses Gesetzes findet nicht
+statt.
+
 b. vorprüfung, einreichung, rückzug
 Unterschriftenliste
 § 3. Wird eine Initiative zur Unterzeichnung aufgelegt, so hat die Unterschriftenliste (Bogen, Blatt, Karte) folgende Angaben zu enthalten:
@@ -42,20 +77,6 @@ c) eine vorbehaltlose Rückzugsklausel;
 d) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für eine Initiative fälscht (Art. 282 StGB);
 e) die Namen von mindestens sieben Mitgliedern sowie eine Kontaktadresse des Initiativkomitees. Im weiteren hat das Initiativkomitee die Adressen von mindestens sieben Mitgliedern auf der
 Staatskanzlei zu hinterlegen.
-
-1)
-
-SG 111.100.
-
-1
-1. 5. 1998
-
-49
-
-131.100
-
-Initiative und Referendum
-
 Vorprüfung
 § 4. Die Unterschriftenliste ist vor Beginn der Unterschriftensammlung der Staatskanzlei einzureichen. Diese stellt durch Verfügung fest,
 ob die Unterschriftenliste den gesetzlichen Formvorschriften entspricht.
@@ -66,17 +87,33 @@ Anlass, so verfügt die Staatskanzlei nach Anhörung des Initiativkomitees die �
 Titel und Text der Initiative sowie Kontaktadresse des Initiativkomitees werden im Kantonsblatt veröffentlicht.
 4
 Die Initiativkomitees können sich bei der Abfassung einer Initiative
-von der vom Regierungsrat bezeichneten Stelle rechtlich beraten lassen. Die Auskunft bindet weder das Initiativkomitee noch den Regierungsrat und den Grossen Rat.2)
-Unterschrift
-§ 5. Die Stimmberechtigten müssen ihren Namen handschriftlich
-und leserlich auf die Unterschriftenliste setzen.
+von der vom Regierungsrat bezeichneten Stelle rechtlich beraten lassen. Die Auskunft bindet weder das Initiativkomitee noch den Regierungsrat und den Grossen Rat.5)
+
+4)
+5)
+
 2
-Sie müssen gleichzeitig Vornamen, Jahrgang und Adresse angeben.
+
+§ 2b: Siehe Fussnote 3.
+§ 4 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+
+Initiative und Referendum: G
+
+131.100
+
+Unterschrift
+§ 5.6) Die Stimmberechtigten müssen ihren Namen und Vornamen
+handschriftlich und leserlich sowie ihre eigenhändige Unterschrift auf
+die Unterschriftenliste setzen.
+2
+Sie müssen gleichzeitig Tag, Monat und Jahr ihrer Geburt sowie ihre
+Adresse angeben.
 3
 Sie dürfen die gleiche Initiative nur einmal unterschreiben.
 Einreichung
-§ 6. Die Unterschriftenlisten einer Initiative sind der Staatskanzlei
-zuhanden des Grossen Rates gesamthaft einzureichen.
+§ 6.7) Die Unterschriftenlisten einer Initiative sind der Staatskanzlei
+zu Handen des Grossen Rates gesamthaft und innert der in § 47 Abs. 4
+der Verfassung genannten Frist seit ihrer Veröffentlichung im Kantonsblatt einzureichen.
 2
 Eingereichte Unterschriftenlisten werden nicht zurückgegeben und
 können nicht eingesehen werden.
@@ -89,19 +126,27 @@ der Initiative zur Prüfung der Stimmberechtigung der zuständigen Behörde der 
 Die zuständige Behörde bescheinigt, dass die Unterzeichnenden in
 der auf der Unterschriftenliste bezeichneten Gemeinde stimmberechtigt sind, und gibt die Listen der Staatskanzlei oder dem Initiativkomitee zurück.
 4
-Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert sein, die eigenhändige Unterschrift der Amtsperson aufweisen und deren amtliche
-Eigenschaft durch Stempel oder Zusatz kennzeichnen.
+Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert sein, die eigenhändige
+Unterschrift der Amtsperson aufweisen und deren amtliche Eigenschaft durch Stempel oder Zusatz kennzeichnen.
 5
 Das Stimmrecht der Unterzeichnenden kann für mehrere Listen gesamthaft bescheinigt werden.
-2)
 
-2
+6)
 
-§ 4 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+§ 5 Abs. 1 und 2 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7.
+2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+7)
+§ 6 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
 
-Initiative und Referendum: G
+3
+1. 1. 2007 75
 
 131.100
+
+Initiative und Referendum
 
 Verweigerung der Stimmrechtsbescheinigung
 § 8. Eine Unterschrift ist ungültig, wenn die Voraussetzungen der
@@ -117,7 +162,8 @@ Prüfung des Zustandekommens
 Die Staatskanzlei lässt Mängel der Bescheinigung durch die zuständige Behörde beheben, sofern das Zustandekommen der Initiative
 davon abhängt.
 Verfügung
-§ 10. Die Staatskanzlei stellt durch eine im Kantonsblatt zu veröffentlichende Verfügung fest, ob die Initiative zustande gekommen ist.
+§ 10.8) Nach der Einreichung der Unterschriftenlisten oder nach Ablauf der in § 47 Abs. 4 der Verfassung genannten Frist stellt die Staatskanzlei durch eine im Kantonsblatt zu veröffentlichende Verfügung
+fest, ob die Initiative zustande gekommen ist.
 Rekurs
 § 11. Gegen Verfügungen der Staatskanzlei nach den §§ 4 und 10
 kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege beim Verwaltungsgericht Rekurs erhoben werden.
@@ -125,10 +171,26 @@ kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege beim V
 Zum Rekurs gegen Verfügungen nach § 4 ist einzig die Mehrheit des
 Initiativkomitees befugt. Zum Rekurs gegen Verfügungen nach § 10 ist
 jede stimmberechtigte Person befugt.
+
+8)
+
+4
+
+§ 10 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+
+Initiative und Referendum: G
+
+131.100
+
 Rückzug
-§ 12. Jede Initiative kann von der Mehrheit der im Zeitpunkt der
+§ 12.9) Jede Initiative kann von der Mehrheit der im Zeitpunkt der
 Rückzugserklärung stimmberechtigten Mitglieder des Initiativkomitees zurückgezogen werden.
 2
+Die Behörde, die eine Gemeindeinitiative beschlossen hat, darf diese
+zurückziehen, sofern sie nicht den Gemeinderat zum Rückzug ermächtigt hat.
+3
 Der Rückzug ist nicht mehr möglich, wenn der Regierungsrat den
 Termin der Volksabstimmung über die definitive Vorlage veröffentlicht hat.
 
@@ -138,16 +200,6 @@ Antrag des Regierungsrates
 Staatskanzlei sie an den Regierungsrat. Dieser stellt dem Grossen Rat
 innerhalb von sechs Monaten Antrag, sie für zulässig oder unzulässig
 zu erklären.
-
-3
-1. 5. 1998
-
-49
-
-131.100
-
-Initiative und Referendum
-
 Zulässigkeit der Initiative
 § 14. Die Initiative ist zulässig, wenn sie höherstehendes Recht beachtet, sich nur mit einem Gegenstand befasst und nicht etwas Unmögliches verlangt.
 Zuständigkeit des Grossen Rates
@@ -160,7 +212,26 @@ Beschwerde an das Verfassungsgericht
 Unzulässigkeit einer Initiative kann beim Verfassungsgericht durch
 Beschwerde angefochten werden.
 2
-Zur Beschwerde ist jede stimmberechtigte Person befugt.
+Zur Beschwerde ist jede stimmberechtigte Person befugt und, falls es
+um eine Gemeindeinitiative geht, auch die betreffende Einwohnergemeinde.10)
+
+9)
+
+§ 12: Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02); dadurch wurde der bisherige Abs. 2 zu Abs. 3.
+10)
+§ 16 Abs. 2 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+
+5
+1. 1. 2007 75
+
+131.100
+
+Initiative und Referendum
+
 Beschwerdeverfahren
 § 17. Wer Beschwerde führt, hat die Beschwerde binnen 10 Tagen seit
 der Veröffentlichung des Entscheids des Grossen Rates im Kantonsblatt schriftlich beim Verfassungsgericht anzumelden. Innert 30 Tagen,
@@ -175,7 +246,32 @@ die Verwaltungsrechtspflege sinngemäss.
 4
 Das Verfassungsgericht publiziert das Dispositiv seines Urteils unter
 Angabe des Titels der Initiative im Kantonsblatt. Prozessentscheide
-und Kostenentscheide werden nicht publiziert.3)
+und Kostenentscheide werden nicht publiziert.11)
+Vorlage an das Verfassungsgericht
+§ 17a.12) Überlässt der Grosse Rat gestützt auf § 91 Abs. 1 lit. g der
+Verfassung den Entscheid über die rechtliche Zulässigkeit einer Initiative dem Verfassungsgericht, so legt er diesem den vom Regierungsrat
+gemäss § 13 dieses Gesetzes gestellten Antrag vor.
+2
+Das Verfassungsgericht gibt dem Initiativkomitee der Volksinitiative
+oder der Einwohnergemeinde, von der die Gemeindeinitiative ausgeht, Gelegenheit, sich schriftlich zur rechtlichen Zulässigkeit der
+Initiative zu äussern.
+3
+Das Verfassungsgericht entscheidet ohne Verhandlung. Es publiziert
+seinen Entscheid gemäss § 17 Abs. 4 dieses Gesetzes.
+
+11)
+12)
+
+6
+
+§ 17 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+§ 17a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+
+Initiative und Referendum: G
+
+131.100
 
 d. behandlung
 Verfahrensentscheid des Grossen Rates
@@ -183,17 +279,6 @@ Verfahrensentscheid des Grossen Rates
 der nächsten ordentlichen Sitzung die Initiative entweder
 a) sofort dem Volk ohne Empfehlung und nicht mit einem Gegenvorschlag vorzulegen oder
 b) sie dem Regierungsrat oder einer Grossratskommission zur Berichterstattung zu überweisen.
-
-3)
-
-4
-
-§ 17 Abs. 4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
-
-Initiative und Referendum: G
-
-131.100
-
 Berichterstattung des Regierungsrates oder der Grossratskommission
 § 19. Im Falle der Überweisung an den Regierungsrat oder an eine
 Grossratskommission haben diese innert zwei Jahren seit der Überweisung schriftlich zur Initiative zu berichten. Ihren Bericht zu einer unformulierten Initiative können sie mit einem von ihnen ausgearbeiteten
@@ -207,8 +292,7 @@ Rat aufgrund des Berichtes zu beschliessen, ob er die Initiative dem
 Volk mit der Empfehlung auf Annahme oder Verwerfung vorlegen und
 ob er einen Gegenvorschlag unterbreiten will.
 2
-Bei einer formulierten Initiative dürfen lediglich offensichtliche redaktionelle Versehen im Text behoben und sachlich unumgängliche
-Ergänzungen angebracht werden.
+Bei einer formulierten Initiative dürfen lediglich offensichtliche redaktionelle Versehen im Text behoben und sachlich unumgängliche Ergänzungen angebracht werden.
 3
 Einer formulierten Initiative darf nur ein formulierter Gegenvorschlag gegenübergestellt werden.
 Behandlung unformulierter Initiativen
@@ -219,10 +303,22 @@ Will er sie ausformulieren, so beschliesst er eine Vorlage, welche die
 Anliegen der Initiative erfüllt. Diese ist den Stimmberechtigten zum
 definitiven Entscheid vorzulegen. Wird die Initiative zurückgezogen,
 so unterliegt die Vorlage dem fakultativen Referendum, sofern es sich
-nicht um eine Änderung der Kantonsverfassung handelt.4)
+nicht um eine Änderung der Kantonsverfassung handelt.13)
 3
 Will er sie nicht ausformulieren, so ist sie den Stimmberechtigten
 zum Entscheid vorzulegen. Der Grosse Rat kann ihr dabei einen unformulierten oder formulierten Gegenvorschlag gegenüberstellen.
+
+13)
+
+§ 21 Abs. 2: Vorausgehender Satz beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
+
+7
+1. 1. 2007 75
+
+131.100
+
+Initiative und Referendum
+
 Annahme einer unformulierten Vorlage in der Volksabstimmung
 § 22. Nehmen die Stimmberechtigten in der Volksabstimmung eine
 unformulierte Initiative oder einen unformulierten Gegenvorschlag
@@ -233,29 +329,43 @@ Der Vorlage, welche die Anliegen der unformulierten Initiative erfüllt, kann de
 3
 Der Grosse Rat kann entweder den Regierungsrat oder eine Grossratskommission mit der Ausarbeitung einer Vorlage beauftragen.
 Diese haben innert zwei Jahren schriftlich zu berichten.
-4)
-
-§ 21 Abs. 2: Vorausgehender Satz beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10. 1996).
-
-5
-1. 5. 1998
-
-49
-
-131.100
-
-Initiative und Referendum
-
 4
-
 Die Vorlage und gegebenenfalls der Gegenvorschlag sind den
 Stimmberechtigten zum definitiven Entscheid vorzulegen. Wird die Initiative zurückgezogen, so unterliegt die Vorlage dem fakultativen Referendum. Liegt ein Gegenvorschlag vor und wird die Initiative zurückgezogen, so fällt die Vorlage dahin und der Gegenvorschlag unterliegt
 dem fakultativen Referendum. Änderungen der Kantonsverfassung
-unterliegen in jedem Fall dem obligatorischen Referendum.5)
+unterliegen in jedem Fall dem obligatorischen Referendum.14)
+Beschwerde an das Verfassungsgericht wegen Missachtung der Anliegen
+der Initiative
+§ 22a.15) Eine vom Grossen Rat gemäss § 21 Abs. 2 Satz 1 oder gemäss
+§ 22 Abs. 1 ausgearbeitete Vorlage kann wegen Missachtung von Inhalt
+und Zweck der unformulierten Initiative durch Beschwerde beim Verfassungsgericht angefochten werden.
+2
+Zur Beschwerde ist jede stimmberechtigte Person befugt und, falls es
+um eine Gemeindeinitiative geht, auch die betreffende Einwohnergemeinde.
+3
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des
+§ 17 dieses Gesetzes.
 Erlassstufe bei unformulierten Initiativen
 § 23. Der Grosse Rat bestimmt, ob die Vorlage, welche die Anliegen
 einer unformulierten Initiative erfüllt, auf der Stufe der Verfassung, des
 Gesetzes oder des Beschlusses erlassen wird.
+
+14)
+
+15)
+
+8
+
+§ 22 Abs. 4: Sätze 2–4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit
+27. 10. 1996).
+§ 22a eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 13. 7. 2006;
+publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht
+Nr. 05.0699.02).
+
+Initiative und Referendum: G
+
+131.100
+
 Initiative auf Totalrevision der Kantonsverfassung
 § 24. Verlangt die Initiative die Totalrevision der Kantonsverfassung,
 so hat der Grosse Rat die Frage, ob eine solche vorgenommen werden
@@ -279,20 +389,7 @@ Verfahren bei mehreren Initiativen zum gleichen Gegenstand
 eingereicht worden, so ist vorweg die zuerst eingereichte Initiative
 durch den Grossen Rat zu behandeln und den Stimmberechtigten zum
 Entscheid vorzulegen.
-
-5)
-
-6
-
-§ 22 Abs. 4: Sätze 2–4 beigefügt durch GRB vom 11. 9. 1996 (wirksam seit 27. 10.
-1996).
-
-Initiative und Referendum: G
-
-131.100
-
 2
-
 Die übrigen Initiativen sind in der Reihenfolge ihres Eingangs zu behandeln und den Stimmberechtigten zum Entscheid vorzulegen. Die
 Behandlungsfrist gemäss § 25 läuft in diesem Fall jeweils frühestens ein
 Jahr nach der Volksabstimmung über die zuletzt behandelte Initiative
@@ -306,6 +403,13 @@ Stimmberechtigten vorzulegenden Abstimmungsfragen in der Weise,
 dass alle Stimmberechtigten uneingeschränkt alle Fragen beantworten
 können. Für den Fall, dass mehrere sich gegenseitig ausschliessende Initiativen angenommen werden, ist durch Stichfragen diejenige zu ermitteln, welche von der Mehrheit der Stimmberechtigten vorgezogen
 wird. Die Bestimmungen über die Abstimmung bei Initiative und Gegenvorschlag sind sinngemäss anzuwenden.
+
+9
+1. 1. 2007 75
+
+131.100
+
+Initiative und Referendum
 
 e. volksabstimmung
 Festlegung des Termins
@@ -325,14 +429,11 @@ Betracht.
 3
 Werden sowohl die Initiative als auch der Gegenvorschlag angenommen, so entscheidet das Ergebnis der dritten Frage.
 
-7
-1. 5. 1998
+10
 
-49
+Initiative und Referendum: G
 
 131.100
-
-Initiative und Referendum
 
 II. Referendum
 a. bei der totalrevision der verfassung
@@ -363,11 +464,12 @@ Veröffentlichung, Frist
 2
 Die Referendumsfrist beträgt 42 Tage, vom Tage nach der Veröffentlichung im Kantonsblatt an gerechnet.
 
-8
-
-Initiative und Referendum: G
+11
+1. 1. 2007 75
 
 131.100
+
+Initiative und Referendum
 
 Unterschriftenliste
 § 33. Wird ein Referendum ergriffen, so hat die Unterschriftenliste
@@ -401,14 +503,11 @@ Person beim Verwaltungsgericht nach den Bestimmungen des Gesetzes über die Verw
 Rückzug
 § 38. Der Rückzug eines Referendums ist nicht zulässig.
 
-9
-1. 5. 1998
+12
 
-49
+Initiative und Referendum: G
 
 131.100
-
-Initiative und Referendum
 
 c. volksabstimmung
 Festlegung des Termins
@@ -422,14 +521,12 @@ III. Änderung bisherigen Rechts, Übergangsund Schlussbestimmungen
 Änderung und Aufhebung bisherigen Rechts
 § 40.
 a) Das Gesetz betreffend Wahl und Organisation der Gerichte und
-der richterlichen Beamtungen vom 27. Juni 1895 wird wie folgt geändert:6)
+der richterlichen Beamtungen vom 27. Juni 1895 wird wie folgt geändert:16)
 b) Das Gesetz über die Geschäftsordnung des Grossen Rates vom
-24. März 1988 wird wie folgt geändert:7)
+24. März 1988 wird wie folgt geändert:17)
 c) Das Gesetz betreffend das Verfahren bei Ausübung der Initiative
 und des kantonalen Referendums vom 16. November 1875 ist aufgehoben.
-d) Das Gemeindegesetz vom 17. Oktober 1984 wird wie folgt geändert:8)
-6)7)8)
-
+d) Das Gemeindegesetz vom 17. Oktober 1984 wird wie folgt geändert:18)
 Übergangsbestimmungen
 § 41. Dieses Gesetz findet Anwendung auf alle Initiativen und Referenden, die nach seinem Inkrafttreten zur Unterzeichnung aufgelegt
 werden.
@@ -445,33 +542,31 @@ Initiativen frühestens zwei Jahre nach diesem Datum ab. Massgebend
 für den Beginn der Behandlungsfrist ist für diese Initiativen das Datum
 der Überweisung an den Regierungsrat oder an eine Grossratskommission.
 
-6)
+16)
 
 SG 154.100. Diese Änderung wird hier nicht abgedruckt.
 SG 152.100. Diese Änderung wird hier nicht abgedruckt.
-8)
+18)
 SG 170.100. Diese Änderung wird hier nicht abgedruckt.
-7)
+17)
 
-10
-
-Initiative und Referendum: G
+13
+1. 1. 2007 75
 
 131.100
+
+Initiative und Referendum
 
 Schlussbestimmung
 § 42. Dieses Gesetz ist mit Eintritt der Wirksamkeit der Änderung
 vom 16. Januar 1991 der §§ 28, 39 und 53–56 der Verfassung des Kantons Basel-Stadt zu publizieren. Es unterliegt dem Referendum und
-wird mit Eintritt seiner Rechtskraft wirksam.9) Falls die Änderung der
+wird mit Eintritt seiner Rechtskraft wirksam.19) Falls die Änderung der
 §§ 39 und 53–56 der Kantonsverfassung nicht rechtskräftig wird, fällt
 das vorliegende Gesetz dahin.
 
-9)
+19)
+
+14
 
 Die hier erwähnte Änderung der Verfassung ist wirksam seit 3. 6. 1991. Das
 vorliegende G wurde am 8. 6. 1991, mit Referendumsfrist bis 20. 7. 1991, publiziert.
-
-11
-1. 5. 1998
-
-49
