@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accord du 15 août 1996 sur la conservation des oiseaux d'eaux migrateurs d'Afrique-Eurasie (avec annexes)"
 lang: "fr"
-version: "2005-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20051031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20051031-fr-pdf-a.pdf"
+version: "2006-07-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20060713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-420-20060713-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à la Haye le 15 août 1996
 Signé par la Suisse le 15 octobre 19961
 Entré en vigueur pour la Suisse le 1er novembre 1999
 
-(Etat le 7 mars 2006)
+(Etat le 22 août 2006)
 
 Les Parties contractantes,
 rappelant que la Convention sur la conservation des espèces migratrices appartenant
@@ -2270,7 +2270,7 @@ Conservation des oiseaux d’eaux migrateurs d’Afrique-Eurasie
 
 0.451.47
 
-Champ d’application le 31 octobre 2005
+Champ d’application le 13 juillet 20069
 Etats parties
 
 Ratification
@@ -2279,11 +2279,11 @@ Signature sans
 réserve de ratification
 (Si)
 
-Entrée en vigueur
-
 Afrique du Sud
 Albanie
+Algérie
 Allemagne
+Belgique
 Bénin
 Bulgarie*
 Communauté européenne
@@ -2304,8 +2304,10 @@ Guinée équatoriale
 Hongrie*
 Irlande
 Israël
+Italie
 Jordanie
 Kenya
+Lettonie
 Liban
 Libye
 Lituanie
@@ -2315,35 +2317,36 @@ Mali
 Maurice
 Moldova
 Monaco
-Niger
-Nigéria
-Ouganda
-Ouzbékistan
-Pays-Bas
-Portugal
-Roumanie
 
 1er janvier
 20 juin
+4 juillet
 9 décembre
+3 mars
 26 octobre
 23 novembre
 
 2002
 2001 A
+2006 A
 1998
+2006
 1999 Si
 1999
 
 1er avril
 1er septembre
+1er octobre
 1er novembre
+1er juin
 1er janvier
 1er février
 
 2002
 2001
+2006
 1999
+2006
 2000
 2000
 
@@ -2364,8 +2367,10 @@ Roumanie
 17 décembre
 30 mai
 14 août
+1er juin
 12 mars
 9 mars
+21 octobre
 30 septembre
 31 mars
 23 août
@@ -2375,13 +2380,6 @@ Roumanie
 26 octobre
 17 janvier
 15 juin
-31 août
-13 avril
-22 septembre
-30 janvier
-15 août
-11 décembre
-4 juillet
 
 2005
 1999
@@ -2400,8 +2398,10 @@ Roumanie
 2002 A
 2003
 2002 A
+2006 A
 1997 Si
 2001 A
+2005 A
 2002 A
 2005 A
 2004 A
@@ -2411,13 +2411,6 @@ Roumanie
 2000 A
 2001 A
 1999
-1999
-2004 A
-2000 A
-2004 A
-1996 Si
-2003 A
-2000
 
 1er octobre
 1er novembre
@@ -2436,8 +2429,10 @@ Roumanie
 1er mars
 1er août
 1er novembre
+1er septembre
 1er novembre
 1er juin
+1er janvier
 1er décembre
 1er juin
 1er novembre
@@ -2447,13 +2442,6 @@ Roumanie
 1er janvier
 1er avril
 1er novembre
-1er novembre
-1er juillet
-1er décembre
-1er avril
-1er novembre
-1er mars
-1er octobre
 
 2005
 1999
@@ -2472,8 +2460,10 @@ Roumanie
 2003
 2003
 2002
+2006
 1999
 2001
+2006
 2002
 2005
 2004
@@ -2483,13 +2473,14 @@ Roumanie
 2001
 2001
 1999
-1999
-2004
-2000
-2004
-1999
-2004
-2000
+
+9
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 37
 
 0.451.47
@@ -2504,6 +2495,16 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
+Niger
+Nigéria
+Ouganda
+Ouzbékistan
+Pays-Bas
+Portugal
+République tchèque
+Roumanie
 Royaume-Uni*
 Gibraltar
 Guernesey
@@ -2524,6 +2525,14 @@ Togo
 Tunisie
 Ukraine
 
+31 août
+13 avril
+22 septembre
+30 janvier
+15 août
+11 décembre
+23 juin
+4 juillet
 22 février
 22 février
 22 février
@@ -2531,17 +2540,41 @@ Ukraine
 22 février
 
 1999
+2004 A
+2000 A
+2004 A
+1996 Si
+2003 A
+2006 A
+2000
+1999
 1999
 1999
 1999
 1999
 
 1er novembre
+1er juillet
+1er décembre
+1er avril
+1er novembre
+1er mars
+1er septembre
+1er octobre
+1er novembre
 1er novembre
 1er novembre
 1er novembre
 1er novembre
 
+1999
+2004
+2000
+2004
+1999
+2004
+2006
+2000
 1999
 1999
 1999
@@ -2605,8 +2638,6 @@ Ukraine
 a
 
 38
-
-Entrée en vigueur
 
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
