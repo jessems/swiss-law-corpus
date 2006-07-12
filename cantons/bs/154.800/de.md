@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.800"
 title: "Gesetz über die Gerichtsgebühren"
 lang: "de"
-version: "1975-01-16"
-source: "https://www.lexfind.ch/tolv/14814/de"
+version: "2006-07-13"
+source: "https://www.lexfind.ch/tolv/14816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3532"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz über die Gerichtsgebühren
 Vom 16. Januar 1975
 Der Grosse Rat des Kantons Basel-Stadt, auf den Antrag des Regierungsrates, beschliesst:
 § 1. Die Gebühren für die Verrichtungen des Appellationsgerichts,
-des Zivilgerichts, des Gerichts für Strafsachen, der Einzelrichter in den
-Landgemeinden, der Aufsichtsbehörde über das Erbschaftsamt und
-der Zivilgerichtsschreiberei werden durch den Regierungsrat im Einvernehmen mit dem Appellationsgericht auf dem Verordnungswege
-festgesetzt.
+des Zivilgerichts, des Gerichts für Strafsachen, der Aufsichtsbehörde
+über das Erbschaftsamt und der Zivilgerichtsschreiberei werden durch
+den Regierungsrat im Einvernehmen mit dem Appellationsgericht auf
+dem Verordnungswege festgesetzt.1)
 2
 Hiebei soll das Interesse des Rechtsuchenden an einer Inanspruchnahme der Rechtspflege zu erschwinglichen Ansätzen gewahrt bleiben.
 § 2. Für die Prozessführung vor den gewerblichen Schiedsgerichten
@@ -53,10 +53,13 @@ die Beschwerde gegen ein Urteil.
 In Erbschaftssachen ist die Beschwerde gemäss § 2 EG zum ZGB an
 die Aufsichtsbehörde über das Erbschaftsamt zu richten.
 
-1
-1. 5. 1998
+1)
 
-49
+§ 1 Abs. 1 geändert durch Abschn. II des GRB vom 15. 11. 2006 (wirksam seit
+13. 7. 2006; publiziert am 18. 11. 2006; Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05. 0699.02).
+
+1
+1. 1. 2007 75
 
 154.800
 
@@ -65,9 +68,9 @@ Gerichte / Staatsanwaltschaft
 § 4. Das Gesetz über die Gerichtsgebühren vom 13. Mai 1948 wird
 aufgehoben.
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der
-Regierungsrat setzt den Zeitpunkt der Wirksamkeit fest.1)
+Regierungsrat setzt den Zeitpunkt der Wirksamkeit fest.2)
 
-1)
+2)
 
 2
 
