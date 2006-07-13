@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "910.200"
 title: "Legge sulla conservazione del territorio agricolo"
 lang: "it"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/108455/it"
+version: "2006-07-14"
+source: "https://www.lexfind.ch/tolv/108466/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20437"
 format: "pdf"
 ---
+
+8.1.1.2: L sulla conservazione del territorio agricolo - 19 dicembre 1989
 
 8.1.1.2
 Legge
@@ -40,13 +42,14 @@ Il Cantone delimita nel Piano direttore cantonale le superﬁci per l’avvicend
 b) estensione
 Art. 3
 1:25 000.
-2...1)
+2...[1]
 
 1Il territorio di cui all’art. 2 è indicato nelle rappresentazioni graﬁche del Piano direttore in scala
 
 Capitolo III
 Misure dei Comuni
-Zona agricola comunale2)
+[2]
+Zona agricola comunale
 1
 Art. 4
 I Comuni delimitano e istituiscono la zona agricola, precisando nei loro Piani regolatori almeno il
@@ -56,19 +59,23 @@ In caso di conﬂitto con le indicazioni del Piano direttore i Comuni provvedono
 Piani regolatori entro tre anni dall’adozione del Piano direttore.
 Art. 5-6
 
-…3)
+…
+
+[3]
 Capitolo IV
 Diminuzione del territorio agricolo e compensazione
 
 Diminuzione del territorio agricolo
-Art. 74)
+[4]
+Art. 7
 La diminuzione di aree agricole ai sensi dell’art. 68 cpv. 1 LALPT può essere operata solo per
 importanti esigenze della pianiﬁcazione del territorio e previa modiﬁca degli strumenti pianiﬁcatori cantonali
 e comunali secondo la procedura e le competenze fissate nell’apposita legislazione.
 Compensazione
-a) principio
 
-Art. 85)
+a) principio
+[5]
+Art. 8
 La diminuzione delle aree agricole di cui all’art. 68 cpv. 1 lett. a LALPT deve essere inoltre
 compensata dall’ente pianificante.
 b) reale
@@ -88,10 +95,11 @@ versato un contributo pecuniario sostitutivo.
 di cento volte il valore di reddito agricolo del fondo da compensare.
 3
 Il contributo è stabilito in funzione del valore di reddito agricolo dei fondi indipendentemente dal tipo di
-coltura esercitata.6)
+[6]
+coltura esercitata.
 d) regresso
-1
-Art. 117)8)
+[7] [8] 1
+Art. 11
 All’ente pianiﬁcante che ha versato contributi compensativi o indennità espropriative è
 conferito un diritto di regresso sul proprietario della costruzione o dell’impianto rispettivamente sul
 proprietario del fondo.
@@ -100,7 +108,8 @@ In quest’ultimo caso il diritto di regresso può essere esercitato solo ﬁno 
 metà del contributo o indennità; a garanzia del pagamento di tale quota, l’ente pianiﬁcante può chiedere
 l’iscrizione di un’ipoteca legale sul fondo.
 e) legge applicabile
-Art. 129)
+[9]
+Art. 12
 Per la determinazione del valore di reddito agricolo è applicabile la legge federale sul diritto
 fondiario rurale del 4 ottobre 1991 (LDRF).
 f) competenze
@@ -108,7 +117,8 @@ f) competenze
 Art. 13
 La forma e l’entità della compensazione sono ﬁssati dall’Autorità competente per l’approvazione
 del piano di utilizzazione, con decisione impugnabile nelle vie e nelle forme previste dalla relativa
-procedura.10)
+[10]
+procedura.
 2I proventi del contributo pecuniario sostitutivo alimentano un fondo cantonale destinato all’acquisto, al
 miglioramento o al recupero di aree agricole.
 3Il Consiglio di Stato disciplina mediante regolamento la compensazione, segnatamente il prelievo del
@@ -130,9 +140,9 @@ l’utilizzazione agricola di fondi situati:
 a. nelle zone residue o senza destinazione specifica;
 b. nel territorio escluso dalle zone edificabili provvisorie ai sensi del DEPT.
 2Entro tre mesi dall’entrata in vigore della presente legge il Dipartimento ambiente allestisce e pubblica la
+
 zona ediﬁcabile provvisoria conformemente agli articoli 8, 22 e 23 DEPT nei Comuni sprovvisti di PR o di
 una zona edificabile provvisoria pubblicata.
-
 b) zone di pianificazione
 1Ove sia richiesto dalle circostanze il Consiglio di Stato può pubblicare zone di pianiﬁcazione a
 Art. 16
@@ -141,21 +151,29 @@ attualmente altra regolamentazione pianificatoria.
 2Le zone di pianiﬁcazione entrano in vigore con la loro pubblicazione e restano valide ﬁno all’approvazione,
 da parte del Consiglio di Stato, dell’adeguamento giusta l’articolo 4, comunque non oltre cinque anni dalla
 loro pubblicazione.
-3Esse sono pubblicate per il periodo di 30 giorni presso la Cancelleria dei Comuni interessati. Entro quindici
+3
+Esse sono pubblicate per il periodo di 30 giorni presso la Cancelleria dei Comuni interessati. Entro quindici
 giorni dalla scadenza del termine di pubblicazione il Comune interessato e chiunque dimostri un interesse
-degno di protezione può ricorrere al Tribunale di pianiﬁcazione del territorio; il ricorso non ha eﬀetto
-sospensivo.11)12)
+degno di protezione può ricorrere al Tribunale cantonale amministrativo; il ricorso non ha eﬀetto
+[11] [12]
+sospensivo.
 Art. 17
 Qualora entro il 31 dicembre 1990 la pianificazione prevista dall’art. 2 non fosse entrata in vigore,
 il Consiglio di Stato pubblicherà entro sei mesi le zone di pianificazione previste dall’art. 16.
 Art. 18
 
-…13)
+…
+
+[13]
 
 Entrata in vigore
 Art. 19
-Questa legge entra in vigore 14)con la pubblicazione nel Bollettino uﬃciale delle leggi e degli atti
+Questa legge entra in vigore
 esecutivi del Cantone.
+
+[14]
+
+con la pubblicazione nel Bollettino uﬃciale delle leggi e degli atti
 
 N.B. NORMA TRANSITORIA:
 BU 1992, 210 (18 maggio 1992)
@@ -167,56 +185,39 @@ secondarie, indipendentemente dallo stadio in cui si trova la procedura.
 
 Pubblicata nel BU 1990, 37.
 
-Note:
-1)
-Cpv. abrogato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153; precedente modiﬁca:
-BU 1990, 365.
-2)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
 
+Cpv. abrogato dalla L 6.2.1995; in vigore dal 15.3.1995 - BU 1995, 153; precedente modifica: BU 1990, 365.
 Nota marginale modificata dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-3)
-
 Art. abrogati dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183.
-
-4)
-
 Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003,183.
-
-5)
-Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183; precedente modifica: BU
-2002, 210.
-6)
-
+Art. modificato dalla L 25.2.2003; in vigore dal 1.6.2003 - BU 2003, 183; precedente modifica: BU 2002, 210.
 Cpv. introdotto dalla L 14.12.2005; in vigore dal 1.3.2006 - BU 2006, 67.
-
-7)
-
 Art. modificato dalla L 15.5.2002; in vigore dal 1.9.2002 - BU 2002, 210.
 
-8)
 Norma transitoria:
+La modifica dell’art. 11 del 15 maggio 2002 si applica alle diminuzioni dell’area agricola decise dal Comune dopo
+la sua entrata in vigore: in vigore dal 1.9.2002 - BU 2002, 209.
+[9]
+Art. modificato dalla L 2.12.1996; in vigore dal 21.2.1997 - BU 1997, 145.
+[10]
 La modiﬁca dell’art. 11 del 15 maggio 2002 si applica alle diminuzioni dell’area agricola decise dal Comune
 dopo la sua entrata in vigore: in vigore dal 1.9.2002 - BU 2002, 209.
-9)
+[11]
+Cpv. modiﬁcato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233; precedente modiﬁca: BU 1992,
+208.
 
-Art. modificato dalla L 2.12.1996; in vigore dal 21.2.1997 - BU 1997, 145.
-
-10)
-La modiﬁca dell’art. 11 del 15 maggio 2002 si applica alle diminuzioni dell’area agricola decise
-dal Comune dopo la sua entrata in vigore: in vigore dal 1.9.2002 - BU 2002, 209.
-11)
-
-Cpv. modificato dalla L 18.5.1992; in vigore dal 1.10.1992 - BU 1992, 208.
-
-12)
+[12]
+[13]
+[14]
 
 Norma transitoria: v. BU 1992, 210; testo completo, nota a fine legge.
-
-13)
-
 Art. abrogato dalla L 3.12.2002; in vigore dal 1.1.2003 - BU 2003, 136.
-
-14)
-
 Entrata in vigore: 23 febbraio 1990 - BU 1990, 37.
