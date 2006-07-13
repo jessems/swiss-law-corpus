@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "101.000"
 title: "Costituzione della Repubblica e Cantone Ticino"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/104394/it"
+version: "2006-07-14"
+source: "https://www.lexfind.ch/tolv/104399/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20038"
 format: "pdf"
 ---
@@ -609,7 +609,7 @@ a) dal Tribunale amministrativo;
 b) dal Tribunale delle assicurazioni;
 c) dal Tribunale fiscale;
 d) dal Tribunale delle espropriazioni;
-e) dal Tribunale della pianificazione.
+e) …4)
 2Le decisioni di prima istanza possono essere affidate ad autorità amministrative.
 3La legge stabilisce l’autorità che decide i conflitti di competenza in materia di diritto amministrativo.
 Inchieste giudiziarie e pubblica accusa
@@ -628,7 +628,7 @@ La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure,
 formazione professionale e l’età massima per i magistrati.
 Periodo di nomina ed elezione
 1
-Art. 814)
+Art. 815)
 Il periodo di nomina dei magistrati è di dieci anni.
 2
 I giudici di pace sono eletti con il sistema maggioritario nei circondari uninominali e con il sistema
@@ -652,10 +652,9 @@ c) da almeno diecimila cittadini aventi diritto di voto.
 2La raccolta delle ﬁrme deve avvenire entro sessanta giorni dalla data di pubblicazione nel Foglio uﬃciale
 della domanda di iniziativa.
 2. Procedura
-Art. 845)
 
 1Quando la proposta è di iniziativa popolare o del Gran Consiglio i cittadini aventi diritto di voto
-
+Art. 846)
 devono preliminarmente decidere, in un’unica votazione, se vogliono la revisione totale e se il progetto deve
 essere elaborato dal Gran Consiglio oppure dalla Costituente.
 2L’iniziativa popolare per la revisione totale può essere ritirata sino allo svolgimento della votazione
@@ -664,6 +663,7 @@ preliminare.
 La Costituente viene eletta entro sei mesi nei modi stabiliti per la nomina del Gran Consiglio, con uguale
 numero di deputati, e resta in carica al massimo cinque anni.
 4Consiglio di Stato e Gran Consiglio applicano la procedura prevista per la legislazione cantonale.
+
 Revisione parziale
 1. per iniziativa del Consiglio di Stato o del Gran Consiglio
 2. per iniziativa del popolo
@@ -696,7 +696,7 @@ il controprogetto rispetto al diritto vigente; hanno pure la facoltà di accetta
 proposte e di esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
 Termini
 1
-Art. 896)
+Art. 897)
 Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque anni dalla
 pubblicazione nel Foglio ufficiale dei risultati della votazione preliminare.
 2
@@ -716,8 +716,8 @@ Norme transitorie e finali
 Entrata in vigore
 1La Costituzione entra in vigore il primo gennaio dell’anno successivo a quello dell’approvazione
 Art. 91
-7)
-del popolo.
+del popolo.8)
+
 2Da questa data la Costituzione della Repubblica e Cantone del Ticino del 4 luglio 1830, riordinata il 29
 
 ottobre 1967, è abrogata.
@@ -759,15 +759,19 @@ voti favorevoli 59'745, voti contrari 14'775 - BU 2005, 363.
 Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005:
 voti favorevoli 58'456, voti contrari 15'731 - BU 2005, 363.
 4)
+Abrogazione della lett. e) dell’art. 77 approvata con votazione popolare del 25.9.2005: voti
+favorevoli
+59'767, voti contrari 14'452; in vigore dal 14.7.2006 - BU 2006, 215.
+5)
 Modifica dell’art. 81 cpv. 1 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 42'139, voti contrari 33'912 in vigore dal 1.1.2006 - BU 2005, 365.
-5)
+6)
 Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 59'151, voti contrari 14'847 - BU 2005, 363.
-6)
+7)
 Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 59'453, voti contrari 14'419 - BU 2005, 363.
-7)
+8)
 La Segreteria del Gran Consiglio, visto il regolamento sulle deleghe del 24 agosto 1994; visto
 l’esito della votazione popolare del 14 dicembre 1997,
 ordina:
