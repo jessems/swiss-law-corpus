@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.100"
 title: "Legge sugli assegni di famiglia"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/109701/it"
+version: "2006-07-14"
+source: "https://www.lexfind.ch/tolv/109707/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20580"
 format: "pdf"
 ---
@@ -608,14 +608,14 @@ sostenere per affidare il figlio alla cura di terzi durante l’esercizio di una
 2
 Il collocamento presso terzi è ammesso se il figlio è affidato a:
 a)
-un nido dell’infanzia autorizzato e riconosciuto conformemente alla Legge per la protezione della
-maternità, dell’infanzia, della fanciullezza e dell’adolescenza;
+un nido dell’infanzia autorizzato e riconosciuto conformemente alla Legge sul sostegno alle attività
+delle famiglie e di protezione dei minorenni (Legge per le famiglie);
 b)
-una famiglia diurna riconosciuta ai sensi della Legge per la protezione della maternità, dell’infanzia,
-della fanciullezza e dell’adolescenza.
+una famiglia diurna riconosciuta ai sensi della Legge sul sostegno alle attività delle famiglie e di
+protezione dei minorenni (Legge per le famiglie).67)
 B. Diritto al rimborso della spesa
 1
-Art. 47b67) Hanno diritto al rimborso della spesa di collocamento:
+Art. 47b68) Hanno diritto al rimborso della spesa di collocamento:
 a) i genitori che beneﬁciano di un assegno integrativo o di prima infanzia e che adempiono le condizioni
 legali ed economiche per ottenere un assegno di prima infanzia;
 b)
@@ -628,14 +628,14 @@ alla scuola dell’infanzia ma al massimo ﬁno all’anno in cui il ﬁglio com
 oggettivamente accedere alla scuola dell’infanzia in precedenza.
 C. Spesa di collocamento rimborsata
 1
-Art. 47c68) La spesa di collocamento rimborsata è deﬁnita dalla Legge per la protezione della maternità,
-dell’infanzia, della fanciullezza e dell’adolescenza.
+Art. 47c69) La spesa di collocamento rimborsata è deﬁnita dalla Legge sul sostegno alle attività delle
+famiglie e di protezione dei minorenni (Legge per le famiglie).70)
 2
 Per il calcolo è determinante la situazione economica dei genitori riferita al mese di collocamento del ﬁglio
 presso terzi e per il quale è richiesto il rimborso della relativa spesa.
 D. Procedura
 1
-Art. 47d69) Chi intende chiedere il rimborso della spesa di collocamento del ﬁglio presenta una richiesta
+Art. 47d71) Chi intende chiedere il rimborso della spesa di collocamento del ﬁglio presenta una richiesta
 scritta alla Cassa cantonale per gli assegni familiari.
 2
 La richiesta deve essere corredata da documenti che comprovano:
@@ -647,12 +647,12 @@ Il Regolamento di applicazione definisce i particolari.
 E. Termini per chiedere il rimborso;
 restituzione dei termini
 1
-Art. 47e70) Il rimborso della spesa di collocamento del ﬁglio deve essere richiesto entro un termine di tre
+Art. 47e72) Il rimborso della spesa di collocamento del ﬁglio deve essere richiesto entro un termine di tre
 mesi dall’emissione della relativa fattura di collocamento.
 2
 Una restituzione del termine è accordata qualora l’assicurato, per giustiﬁcati motivi, non ha potuto
 richiedere il rimborso.
-TITOLO V71)
+TITOLO V73)
 Organizzazione
 A. Casse per gli assegni familiari
 I. Applicazione dell’ordinamento
@@ -728,7 +728,7 @@ a) il calcolo ed il pagamento degli assegni integrativi e di prima infanzia;
 b) il controllo dell’assoggettamento di tutti i datori di lavoro e le persone che esercitano un’attività lucrativa
 indipendente, sulla base delle proprie aﬃliazioni e di quelle comunicatele dalle altre Casse
 professionali.
-c) il rimborso della spesa di collocamento del figlio. 72)
+c) il rimborso della spesa di collocamento del figlio. 74)
 2
 La Cassa cantonale può demandare alle Casse professionali di compensazione AVS/AI/IPG l’esecuzione
 di determinati compiti amministrativi.
@@ -756,7 +756,7 @@ concerne il Cantone Ticino:
 a) il numero degli affiliati;
 b) l’importo dei contributi;
 c) l’importo degli assegni;
-d) l’ammontare del Fondo di riserva. 73)
+d) l’ammontare del Fondo di riserva. 75)
 C. Affiliazione alle Casse
 I. Casse cantonali
 1
@@ -778,7 +778,7 @@ fondatrici beneficiano del diritto di opzione.
 2
 Salvo disposizione contraria degli statuti, un membro può dimettersi per la fine dell’anno civile in corso, con
 un preavviso di sei mesi.
-TITOLO VI74)
+TITOLO VI76)
 Finanziamento
 A. Finanziamento dell’assegno di base e per
 giovani in formazione o giovani invalidi
@@ -868,8 +868,8 @@ In caso di fusione con un’altra Cassa professionale o di assorbimento da parte
 professionale, il Fondo di riserva è versato alla nuova Cassa professionale o a quella rimanente.
 D. Finanziamento della spesa di collocamento
 del figlio
-Art. 64a75) La spesa di collocamento del figlio è interamente finanziata dal Cantone.
-TITOLO VII76)
+Art. 64a77) La spesa di collocamento del figlio è interamente finanziata dal Cantone.
+TITOLO VII78)
 Disposizioni penali
 A. Ammonimento
 1
@@ -877,7 +877,7 @@ Art. 65
 Chi viola le prescrizioni d’ordine o di controllo, in quanto non commetta azione punibile secondo
 l’art. 67, è preventivamente ammonito dalla cassa competente al rispetto delle norme legali.
 2
-Resta riservato l’art. 34 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 77)
+Resta riservato l’art. 34 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 79)
 B. Multe d’ordine
 1
 Art. 66
@@ -885,9 +885,9 @@ Chi persevera nella violazione d’ordine o di controllo, può essere punito dal
 competente con una multa fino a cinquecento franchi.
 2
 La procedura è regolata dalle norme della Legge di procedura per le contravvenzioni del 19 dicembre
-1994.78)
+1994.80)
 3
-Resta riservato l’art. 35 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 79)
+Resta riservato l’art. 35 Laps per quanto concerne l’assegno integrativo e di prima infanzia. 81)
 
 C. Contravvenzioni
 1
@@ -897,20 +897,20 @@ ottenere, per sé o per altri, una prestazione che non gli spetta;
 chi dolosamente si sottrae o tenta di sottrarsi all’obbligo di pagare i contributi;
 chi contravviene all’obbligo di serbare il segreto;
 il datore di lavoro che intenzionalmente o per negligenza non versa gli assegni ai propri dipendenti;
-è punito con la multa fino a diecimila franchi o con l’arresto; è riservata l’azione penale. 80)
+è punito con la multa fino a diecimila franchi o con l’arresto; è riservata l’azione penale. 82)
 2
-Per l’assegno integrativo e di prima infanzia si applica il Titolo V della Laps. 81)
+Per l’assegno integrativo e di prima infanzia si applica il Titolo V della Laps. 83)
 3
 Le contravvenzioni sono perseguite dal Dipartimento competente; i casi di particolare gravità sono deferiti
-al Ministero pubblico.82)
+al Ministero pubblico.84)
 4
 La procedura è regolata dalle norme della legge di procedura per le contravvenzioni del 19 dicembre
-1994.83)
-TITOLO VIII84)
+1994.85)
+TITOLO VIII86)
 Mezzi di ricorso
 A. Decisioni delle Casse per gli assegni familiari
 1
-Art. 6885)
+Art. 6887)
 Contro le decisioni pronunciate dalle Casse in materia di assegno di base e per giovani in
 formazione e giovani invalidi è data facoltà di ricorso al Tribunale cantonale delle assicurazioni nel termine
 di 30 giorni dalla loro intimazione.
@@ -932,10 +932,10 @@ Contro le decisioni del Consiglio di Stato che revoca il riconoscimento di una c
 professionale, è data facoltà di ricorso al Tribunale cantonale amministrativo nel temine di 15 giorni dalla
 loro intimazione.
 D. Decisione di multa
-Art. 7186)
+Art. 7188)
 Contro le decisioni di multa è data facoltà di ricorso nel termine di 15 giorni al Tribunale
 cantonale amministrativo in virtù della Legge di procedura per le contravvenzioni del 19 dicembre 1994.
-TITOLO IX87)
+TITOLO IX89)
 Disposizioni finali
 A. Competenze e deleghe
 1
@@ -985,7 +985,7 @@ Il Consiglio di Stato ne ﬁssa l’entrata in vigore, ritenuto che la stessa no
 gennaio 1998. Gli art. 16, 58 cpv. 4, 59 cpv. 1 lett. a), 61 e 75 cpv. 2 entrano in vigore il 1° gennaio 1997.
 F. Valutazione legislativa
 1
-Art. 7788)
+Art. 7790)
 La legge viene valutata dal Gran Consiglio entro il 31 dicembre 2006, sulla base di un rapporto
 allestito dal Consiglio di Stato all’indirizzo del Parlamento, che dovrà in particolare contenere:
 a)
@@ -999,7 +999,7 @@ d) uno studio della possibilità di rendere la legge ugualmente eﬃcace per le 
 meno numerose.
 2
 Il Consiglio di Stato indica ogni anno nel rendiconto l’evoluzione dei costi e del numero dei casi.
-TITOLO X89)
+TITOLO X91)
 Disposizione transitoria
 Finanziamento
 transitorio
@@ -1017,14 +1017,14 @@ raggiunge il 5% del rincaro.
 Gli importi di cui al precedente capoverso sono versati al Fondo di compensazione.
 1
 
-Art. 7990)
+Art. 7992)
 Per l’anno 2005, per il calcolo degli importi ove la legge fa riferimento alla legislazione sulle
 prestazioni complementari all’AVS/AI, vengono applicati i limiti previsti dalla legislazione sulle prestazioni
 complementari all’AVS/AI per gli anni 2003 e 2004.
 2
 Per l’anno 2006, per il calcolo degli importi ove la legge fa riferimento alla legislazione sulle prestazioni
 complementari all’AVS/AI, vengono applicati i limiti previsti dalla legislazione sulle prestazioni
-complementari all’AVS/AI per gli anni 2003 e 2004.91)
+complementari all’AVS/AI per gli anni 2003 e 2004.93)
 
 IL CONSIGLIO Dl STATO, visto l’art. 76 della legge che precede,
 o r d i n a :
@@ -1303,8 +1303,9 @@ Art. modificato dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
 67)
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
-pubblicazione: BU 2002, 496.
+
+Cpv. modificato dalla L 9.5.2006; in vigore dal 14.7.2006 - BU 2006, 260.
+
 68)
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
@@ -1312,37 +1313,36 @@ pubblicazione: BU 2002, 496.
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
 70)
+
+Cpv. modificato dalla L 9.5.2006; in vigore dal 14.7.2006 - BU 2006, 260.
+
+71)
 Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
-71)
-
-Numero del titolo modificato dalla L 26.6.2002; entrata in vigore sospesa - BU 2002, 496.
-
 72)
-Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
 73)
 
-Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
-
-74)
-
 Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
-75)
-Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+74)
+Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
 pubblicazione: BU 2002, 496.
+75)
+
+Lett. introdotta dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+
 76)
 
 Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 77)
-
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
-
+Art. introdotto dalla L 26.6.2002; in vigore dal 1.1.2006 - BU 2005, 457; precedente
+pubblicazione: BU 2002, 496.
 78)
 
-Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 79)
 
@@ -1350,11 +1350,11 @@ Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 80)
 
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 81)
 
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 82)
 
@@ -1362,27 +1362,27 @@ Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 83)
 
-Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
+Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 84)
 
-Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 85)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Cpv. introdotto dalla L 26.6.2002; in vigore dal 1.2.2003 - BU 2003, 32.
 
 86)
 
-Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 87)
 
-Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 88)
 
-Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 24.
 
 89)
 
@@ -1390,8 +1390,16 @@ Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002
 
 90)
 
-Art. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 56.
+Art. modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
 
 91)
+
+Numero del titolo modificato dalla L 26.6.2002; in vigore dal 1.1.2003 - BU 2002, 496.
+
+92)
+
+Art. introdotto dal DL 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 56.
+
+93)
 
 Cpv. introdotto dalla L 12.12.2005 - BU 2006, 42.
