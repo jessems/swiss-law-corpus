@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/103987/it"
+version: "2006-07-14"
+source: "https://www.lexfind.ch/tolv/103990/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -314,7 +314,7 @@ Convenzioni con Cantoni o regioni confinanti
 Art. 33
 interesse, vengono regolati con apposite Convenzioni, che devono in particolare speciﬁcare le rispettive
 partecipazioni finanziarie.
-2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul ﬁnanziamento secondo l’articolo 26.
+2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo l’articolo 26.
 CAPITOLO III
 Linee d’importanza locale
 Principio
@@ -335,14 +335,15 @@ Stato.
 3L’importo a carico di ciascun obbligato è deﬁnito in funzione del volume di traﬃco generato e dei vantaggi
 particolari ottenuti.
 4Il Regolamento stabilisce le ulteriori condizioni.
-5I privati interessati possono ricorrere contro il suo ammontare al Tribunale della pianiﬁcazione del territorio,
-nel termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.
+5
+I privati interessati possono ricorrere contro il suo ammontare al Tribunale cantonale amministrativo, nel
+termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.17)
 
-CAPITOLO V17)
+CAPITOLO V18)
 Traffico regionale
 Art. 35a
 
-…18)
+…19)
 TITOLO V
 Servizi integrativi
 
@@ -414,7 +415,7 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata nel
 Art. 46
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore. 19)
+2Il Consiglio di Stato ne fissa la data di entrata in vigore. 20)
 
 Pubblicata nel BU 1995, 39.
 
@@ -484,11 +485,15 @@ Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 
 17)
 
-Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
 
 18)
+
+Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+
+19)
 Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L
 10.3.1998 - BU 1998, 155.
-19)
+20)
 
 Entrata in vigore: 1° marzo 1995 - BU 1995, 39.
