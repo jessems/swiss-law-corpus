@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/102210/de"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/102220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 154.211
 2)
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
 
 153.3
 3
@@ -67,12 +67,12 @@ c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort
 gehandelt werden muss und der Entscheid des Regierungsrates nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat
 zum Entscheid zu unterbreiten;
 d) Beiträge zu Lasten des Fonds für wohltätige, kulturelle und gemeinnützige Zwecke, sofern sie im Einzelfall den Betrag von Fr. 2000.– nicht übersteigen und in die Zuständigkeit der betreffenden Direktion fallen (§ 9
-Abs. 2 des Finanzhaushaltgesetzes vom 28. Februar 1985, BGS 611.1,
-§ 2 Abs. 2 und 3 des Kantonsratsbeschlusses über die Verwendung des Anteils am Ertrag der Interkantonalen Landes-Lotterie vom 30. November
-1967, BGS 942.42).2)
+Abs. 2 des Finanzhaushaltgesetzes vom 31. August 2006, BGS 611.1,
+§ 27bis des Lotteriegesetzes, BGS 942.41).2)
 e) Verfahrenskompetenzen (§ 15 Abs. 1 Bst. a und b der Submissionsverordnung vom 10. September 1996, BGS 721.53).3)
+
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 723); in Kraft am 15. Juli 2006.
 3)
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 1)
@@ -113,7 +113,7 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 2)
 
 3
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
 
 153.3
 e) Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);1)
@@ -172,29 +172,28 @@ f) Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für
 wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall
 den Betrag von Fr. 10000.– nicht übersteigen (§ 4 Abs. 1 des Gesetzes
 über die Förderung des kulturellen Lebens vom 25. März 1965, BGS
-421.1, § 9 Abs. 2 des Finanzhaushaltgesetzes vom 28. Februar 1985, BGS
-611.1, § 2 Abs. 2 und 3 des Kantonsratsbeschlusses über die Verwendung
-des Anteils am Ertrag der Interkantonalen Landes-Lotterie vom 30. November 1967, BGS 942.42);
-g) …1)
+421.1, § 9 Abs. 2 des Finanzhaushaltgesetzes vom 31. August 2006, BGS
+611.1, § 27bis Lotteriegesetz, BGS 942.41);1)
+g) …2)
 h) Versetzung einer Lehrperson einer gemeindlichen Schule in den Ruhestand (§ 4 Abs. 1 des Lehrerbesoldungsgesetzes vom 21. Oktober 1976,
 BGS 412.31), sofern der Kanton keine Einlagen in die Pensionskasse gemäss Abs.2 desselben Paragraphen zu subventionieren hat.
-
 §6
 Volkswirtschaftsdirektion
 Die Volkswirtschaftsdirektion entscheidet erstinstanzlich über folgende
 Geschäfte:
-
-1)
-
-Aufgehoben durch § 21 Bst. c Sport-Toto-Verordnung vom 4. Okt. 2005 (GS 28, 497).
-
-5
-1. 1. 2006 - 30
-
-153.3
 a) Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 des
 Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom
 1. September 1988, BGS 826.25);
+1)
+2)
+
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 723); in Kraft am 15. Juli 2006.
+Aufgehoben durch § 21 Bst. c Sport-Toto-Verordnung vom 4. Okt. 2005 (GS 28, 497).
+
+5
+2. A. – 1. 4. 2007 – 1
+
+153.3
 b) Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt
 für Landwirtschaft (§ 2 EG Landwirtschaft vom 29. Juni 2000, BGS
 921.1; BGS 831.51; BGS 831.52);1)
@@ -224,6 +223,7 @@ des Kantonsratsbeschlusses betreffend Wohneigentumsförderung vom
 27. August 1992, BGS 851.212);
 n) Verträge über kantonsüberschreitende Tarifangebote und öffentliche Verkehrsangebote (z.B. Bahn und Bus) innerhalb des Kantons sowie für kantonsüberschreitende Linien mit Unternehmungen des öffentlichen Verkehrs (§ 2 Bst. b Alinea 3 des Gesetzes über den öffentlichen Verkehr vom
 3. September 1987, BGS 751.31);4)
+
 Das EG Landwirtschaft vom 25. Febr. 1971 ist aufgehoben.
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 3)
@@ -238,9 +238,7 @@ Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 20
 153.3
 o) Beitrag an den Betrieb des Zuger Aktionszeltes bis zu einem Betrag von
 Fr. 50 000.– pro Jahr aus dem Fonds für wohltätige, gemeinnützige und
-kulturelle Zwecke (§ 9 Abs. 2 Finanzhaushaltgesetz, § 2 Abs. 2 und 3 des
-Kantonsratsbeschlusses über die Verwendung des Anteils am Ertrag der
-interkantonalen Landes-Lotterie vom 30. November 1967, BGS 942.42);
+kulturelle Zwecke (§ 9 Abs. 2 Finanzhaushaltgesetz, § 27bis Lotteriegesetz, BGS 942.41);1)
 p) Eingabe des Kantons zum Fahrplanentwurf gemäss Art. 8 Abs. 2 der Fahrplanverordnung vom 25. November 1998, SR 742.151.4 (§ 27 Abs. 1
 GO RR);
 q) Anerkennung als private Familienausgleichskasse und Festsetzung der
@@ -250,34 +248,36 @@ AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 2 und 17 Abs.
 28. März 1983, BGS 844.411);
 r) Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs
 des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG
-Landwirtschaft vom 29. Juni 2000, BGS 921.1);1)
+Landwirtschaft vom 29. Juni 2000, BGS 921.1);2)
 s) Anpassung der Mindestzahl der Stellen von Kanton und Gemeinden für
 VAM-Beschäftigungsprogramme (§ 8 Abs. 2 des Einführungsgesetzes
 zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und
 die Insolvenzentschädigung vom 29. August 1996, BGS 845.5);
 t) Unterzeichnung der Vereinbarungen mit dem Staatssekretariat für Wirtschaft für den Vollzug der Arbeitslosenversicherungsgesetzgebung (§1
-des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);2)
+des Einführungsgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung, BGS 845.5);3)
 u) Abschluss von Vereinbarungen über innerkantonale oder kantonsüberschreitende Planungen im öffentlichen Verkehr (§ 2 Bst. b Alinea 1 und 4
 des Gesetzes über den öffentlichen Verkehr vom 3. September 1987, BGS
-751.31);2)
-v) …3)
+751.31);3)
+v) …4)
 w) Ausdehnung des Geltungsbereichs des EG Berufsbildung auf Berufe, die
-der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufsbildung, BGS 413.11);4)
+der Bundesgesetzgebung nicht unterstellt sind (§ 2 Abs. 1 Bst. c EG Berufsbildung, BGS 413.11);5)
 x) Entscheid über die Angebotsbereiche und die Rahmenbedingungen der
 vom Kanton geführten oder unterstützten Berufsschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG Berufsbildung,
-BGS 413.11);4)
+BGS 413.11);5)
 y) Entscheid über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte, soweit
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 723); in Kraft am 15. Juli 2006.
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
-Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 3)
-Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 4)
+Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+5)
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
 1)
 2)
 
 7
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
 
 153.3
 keine wesentlichen Zusatzkosten entstehen (§ 2 Abs. 1 Bst. g EG Berufsbildung, BGS 413.11);1)
@@ -350,7 +350,7 @@ Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 20
 2)
 
 9
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
 
 153.3
 k) Genehmigung von Bauabrechnungen bis zum Betrage von 1 Million Franken, sofern keine Kostenüberschreitungen vorliegen und der Kantonsrat
@@ -371,8 +371,7 @@ c) Beizug von anderen Personen und Organisationen als Hilfskräfte der
 Kantonspolizei (§ 3 Abs. 3 des Gesetzes über die Kantonspolizei vom
 31. Oktober 1966, BGS 512.1);
 d) …4)
-e) Beförderung von Angehörigen der Kantonspolizei im Rahmen des von der
-Sicherheitsdirektion errichteten Stellenplans (§ 2 und § 3 Abs. 2 Reglement über die Beförderung von Beamten der Kantonspolizei vom 25. Oktober 1983, BGS 512.4);
+e) …5)
 f) im Einzelfall, ob die Voraussetzungen für die Gewährung des Rechtsschutzes erfüllt sind (§ 8 Abs. 3 des Gesetzes über die Kantonspolizei vom
 31. Oktober 1966, BGS 512.1);2)
 g) Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über
@@ -380,12 +379,15 @@ den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 h) Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9
 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 i) Oberaufsicht über Zeltplätze (§ 7 Abs. 3 der Verordnung über die Errichtung und den Betrieb von Zeltplätzen vom 10. April 1962, BGS 943.15);
+
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 3)
 Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 2000.
 4)
 Aufgehoben durch Änderung vom 31. Mai 2005 (GS 28, 359); in Kraft am 11. Juni 2005.
+5)
+Diese Bestimmung ist im Fachreglement aufgenommen.
 1)
 2)
 
@@ -411,11 +413,11 @@ Regierungsrat zum Entscheid vorzulegen.1)
 § 10
 Finanzdirektion
 Die Finanzdirektion entscheidet erstinstanzlich über folgende Geschäfte:
-a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR; § 38 Bst. l
-des Finanzhaushaltgesetzes vom 28. Februar 1985, BGS 611.1);
+a) Abschluss von Versicherungsverträgen (§ 27 Abs. 1 GO RR);
 b) Erlass von Vorschriften über Buchführung, Rechnungsablage und Aufstellung des Voranschlages (§ 59 GO RR);
 c) Bewilligung eines tieferen Abschreibungssatzes der Gemeinden für eine
-bestimmte Zeitdauer (§ 20 Abs. 3 des Finanzhaushaltgesetzes vom 28. Februar 1985, BGS 611.1).
+bestimmte Zeitdauer (§ 14 Abs. 5 des Finanzhaushaltgesetzes vom 31.
+August 2006, BGS 611.1).
 § 11
 Staatskanzlei
 Die Staatskanzlei entscheidet erstinstanzlich über die Gratisabgabe der
@@ -428,7 +430,7 @@ Fassung gemäss Änderung vom 3. Okt. 2000 (GS 26, 731); in Kraft am 14. Okt. 20
 Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 
 11
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
 
 153.3
 § 12
@@ -511,4 +513,4 @@ GS 14, 345
 1)
 
 13
-1. 1. 2006 - 30
+2. A. – 1. 4. 2007 – 1
