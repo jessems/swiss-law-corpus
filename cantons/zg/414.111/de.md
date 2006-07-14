@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.111"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2005-05-28"
-source: "https://www.lexfind.ch/tolv/102548/de"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/102555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19860"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 412.113
 2)
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 §2
@@ -90,8 +90,8 @@ Es wird durch eine Leiterin bzw. einen Leiter geführt.2)
 
 2
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
 
 414.111
 §7
@@ -129,22 +129,24 @@ die kantonalen Schulen und nach der Schulordnung.
 § 11
 Beiträge
 1
-Die Schulleitung ist berechtigt, für folgende Bereiche Beiträge bzw. Gebühren zu verlangen:
+Die Schulleitung ist berechtigt, für folgende Bereiche Beiträge bzw. Gebühren zu verlangen:2)
 1)
+2)
 
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 20. Juni 2006 (GS 28, 711); in Kraft am 24. Juni 2006.
 
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 a) Schul- und Klassenlager;
-b) Arbeits- und Projektwochen;
-c) Schulreisen, Studienreisen und Exkursionen;
+b) Sprachaufenthalte;
+c) Arbeits- und Projektwochen; Schulreisen, Studienreisen und Exkursionen;
 d) Lehrmittel ab der 4. Klasse; für Lehrmittel, die in der obligatorischen
 Schulzeit abgegeben werden und in der nachobligatorischen noch Verwendung finden, kann ein Kostenbeitrag eingefordert werden;
 e) Materialien für einzelne Fächer (z.B. Taschenrechner, Photokopien u.ä.);
-f) Film-, Theater-, Konzert- und Zirkusbesuche;
+f) Veranstaltungsbesuche;
 g) Kosten für zusätzliche Schulangebote.
 2
 Die Schulkommission legt Höchstansätze für die Beiträge an Schul- und
@@ -167,10 +169,10 @@ für die Fächer Bildnerisches Gestalten, Sport, Musik, Angewandtes Gestalten, H
 4
 Lehrbeauftragte auf bestimmte Zeit werden von der Direktion für Bildung und Kultur1) mit einem befristeten Arbeitsvertrag angestellt. Er kann erneuert werden, darf jedoch insgesamt die Dauer von sechs Jahren nicht überschreiten. Einjährige Verträge sind ohne, zwei- und mehrjährige Verträge mit
 einer Kündigungsmöglichkeit auszustellen.
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
-Fassung gemäss Änderung vom 20. Okt. 1998 (GS 26, 141); in Kraft am 1. Jan. 1999
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 20. Okt. 1998 (GS 26, 141); in Kraft am 1. Jan. 1999.
 3)
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
 1)
 2)
 
@@ -217,7 +219,7 @@ Aufgehoben durch R vom 17. Mai 2005 (GS 28, 351); in Kraft am 28. Mai 2005.
 2)
 
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 4. Abschnitt
@@ -238,8 +240,7 @@ Den vier Schulabteilungen steht je eine Rektorin bzw. ein Rektor vor.
 § 171)
 Schulleitung
 1
-Die Direktorin bzw. der Direktor und die Rektorinnen bzw. Rektoren bilden die Schulleitung. Alle Mitglieder der Schulleitung unterrichten ein Teilpensum. Besoldung und Unterrichtspensum der Mitglieder der Schulleitung
-werden in einem separaten Beschluss des Regierungsrats geregelt.
+Die Direktorin bzw. der Direktor und die Rektorinnen bzw. Rektoren bilden die Schulleitung. Alle Mitglieder der Schulleitung unterrichten ein Teilpensum.2)
 2
 Die Schulleitung trifft sich in regelmässigen Abständen zu ordentlichen
 oder auf Antrag eines Mitglieds zu ausserordentlichen Sitzungen.
@@ -255,10 +256,12 @@ d) koordiniert die Zuteilung der Unterrichtslektionen an die einzelnen Lehrperso
 e) ernennt die Fachvorstände;
 f) ernennt die Stundenplanerinnen bzw. Stundenplaner;
 1)
+2)
 
 6
 
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
+Fassung gemäss Änderung vom 11. Juli 2006 (GS 28, 745); in Kraft am 15. Juli 2006.
 
 414.111
 g) beantragt der Schulkommission die Änderung der Stundentafel und die
@@ -271,35 +274,37 @@ j) behandelt weitere, ihr von der Schulkommission übertragene Aufgaben.
 Die Schulleitung organisiert sich bezüglich der Zuteilung der Fachschaften und Lehrpersonen sowie spezieller Funktionen und Projekte selber.
 6
 Die Beschlüsse der Schulleitung werden nach dem Mehrheitsprinzip gefasst. Die Direktorin bzw. der Direktor hat den Stichentscheid.
-§ 18 1)
-Ernennung der Mitglieder der Schulleitung
+
+§ 181)
+Bestellung der Mitglieder der Schulleitung
 1
-Die Direktorin bzw. der Direktor wird vom Regierungsrat, die Rektorinnen und Rektoren werden von der Direktion für Bildung und Kultur für vier
-Jahre ernannt.
+Regierungsrat stellt die Direktorin bzw. den Direktor an. Die Funktion
+ist auf zwölf Jahre begrenzt. Sie kann auf eine befristete Zeit verlängert werden.
 2
-Die Amtsdauer für die gleiche Funktion ist auf maximal zwölf Jahre begrenzt.
+Die Rektorinnen und Rektoren werden von der Direktion für Bildung
+und Kultur ernannt. Die Funktion ist auf zwölf Jahre begrenzt.
 3
 Das Auswahlverfahren wird wie folgt durchgeführt:
-– Die Direktionsstelle wird in der Regel öffentlich ausgeschrieben.
-– Die Rektoratsstellen werden in der Regel intern ausgeschrieben.
-– Ist bei einer öffentlichen Ausschreibung eine engere Vorauswahl zu treffen, so wird dafür eine Vorbereitungskommission bestellt, welche sich
-paritätisch aus Vertreterinnen und Vertretern der Lehrerschaft einerseits
-und Mitgliedern der Schulkommission und der Schulleitung andererseits
-zusammensetzt.
-– Der Lehrerinnen- und Lehrerkonferenz steht das Recht zu, zuhanden der
-Schulkommission ihre Stellungnahme zu sämtlichen schulinternen Kandidaten und Kandidatinnen sowie zu den in der engeren Auswahl sich befindenden externen Bewerberinnen und Bewerbern abzugeben.
-4
-Besoldung und Unterrichtspensum der Mitglieder der Schulleitung werden in einem separaten Beschluss des Regierungsrats geregelt.
-§ 191)
+– Die Stelle der Direktorin bzw. des Direktors wird in der Regel öffentlich,
+die Stellen der übrigen Schulleitungsmitglieder werden in der Regel
+intern ausgeschrieben.
+– Eine Vorbereitungskommission trifft eine engere Vorauswahl. Die Vorbereitungskommission setzt sich paritätisch aus Vertreterinnen und Vertretern der Lehrerschaft einerseits und Mitgliedern der Schulkommission
+und der Schulleitung andererseits zusammen.
+– Der Lehrerinnen- und Lehrerkonferenz hat das Recht, zuhanden der
+Schulkommission eine konsultative Stellungnahme zu den von der Vorbereitungskommission ausgewählten Bewerberinnen und Bewerbern abzugeben.
+§ 192)
 Direktorin/Direktor
 1
 Die Direktorin bzw. der Direktor führt die Schule im Rahmen der strategischen und operativen Entscheide der übergeordneten Organe.
-1)
 
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
+1)
+2)
+
+Fassung gemäss Änderung vom 11. Juli 2006 (GS 28, 745); in Kraft am 15. Juli 2006.
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
 
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 Die Direktorin bzw. der Direktor
@@ -342,7 +347,7 @@ führen die Mitarbeitergespräche durch;
 
 8
 
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
 
 414.111
 d) teilen die Unterrichtslektionen an die einzelnen Lehrpersonen nach Rücksprache mit dem Fachvorstand zu;
@@ -383,10 +388,10 @@ Weiterentwicklung der Infrastruktur der Schule;
 e) unterstützt die Direktion in Sicherheitsfragen.
 1)
 
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
 
 9
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 § 22
@@ -419,7 +424,7 @@ b) er hat ein Mitspracherecht bei der Anstellung von Hauptlehrerinnen und
 c) er ist Verbindungsorgan zwischen Fachschaft und Schulleitung;
 d) er koordiniert die Zusammenarbeit mit anderen Fachschaften;
 e) er koordiniert die fachschaftsinterne Weiterbildung;
-f) er ist verantwortlich für des Budget gegenüber der Schulleitung;
+f) er ist verantwortlich für das Budget gegenüber der Schulleitung;
 g) sofern eine Assistentin oder ein Assistent in der Fachschaft angestellt ist,
 ist er für eine zweckmässige Zuteilung und für die Überwachung der
 Arbeiten verantwortlich.
@@ -469,11 +474,11 @@ Die Konferenz hat das Recht, dem Regierungsrat Vorschläge zur Ernennung einer V
 1)
 2)
 
-Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. August 2003
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 1. Juli 2003 (GS 27, 777); in Kraft am 1. Aug. 2003.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 11
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.111
 § 28
