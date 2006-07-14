@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "211.6"
-title: "Gesetz über die amtliche Vermessung"
+title: "Gesetz über die amtliche Vermessung und Geoinformation"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/98009/fr"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/98013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19223"
 format: "pdf"
 ---
@@ -13,880 +13,600 @@ format: "pdf"
 -1-
 
 Loi
-sur la mensuration officielle
-du 16 novembre 1994
-
+sur la mensuration officielle et l’information
+géographique
+du 16 mars 2006
+______________________________________________________________
 Le Grand Conseil du canton du Valais
-vu l'article 950 du Code civil suisse;
-vu l'article 52 du titre final du Code civil suisse;
-vu la loi cantonale d'application du 15 mai 1912 du Code civil suisse;
-vu l'ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle;
-vu l'arrêté fédéral du 20 mars 1992 concernant les indemnités fédérales dans
-le domaine de la mensuration officielle;
-vu l'article 42 de la Constitution cantonale;
+vu l’article 950 du code civil suisse;
+vu l’article 52 du titre final du Code civil suisse;
+vu la loi cantonale d’application du Code civil suisse du 24 mars 1998;
+vu l’ordonnance fédérale sur la mensuration officielle du 18 novembre 1992;
+vu l’arrêté fédéral concernant les indemnités fédérales dans le domaine de la
+mensuration officielle du 20 mars 1992;
+vu l’ordonnance fédérale concernant les noms des lieux, des communes et des
+gares du 30 décembre 1970;
+vu l’article 42 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier But et champ d'application
+Section 1: But et norme de délégation
+Art. 1
+But
 1
-La présente loi a pour but de permettre l'application dans le canton de la
-législation fédérale en matière de mensuration officielle, et notamment
-d'assurer l'acquisition, la gestion, la conservation, la mise à jour et la diffusion
-des données de la mensuration officielle sur l'ensemble du territoire cantonal.
+La présente loi a pour but de permettre l’application de la législation fédérale
+en matière de mensuration officielle et d’information géographique.
 2
-Les données de la mensuration officielle doivent également servir à
-l'établissement et à la gestion d'un système d'information du territoire.
+Toute désignation dans la présente loi de personne, de statut, de fonction ou
+de profession s’entend indifféremment au féminin et au masculin.
 Art. 2
-Contenu de la mensuration officielle
-La mensuration officielle comprend:
-a) les points fixes et les signes de démarcation;
-b) le catalogue des données de la Confédération et les options cantonales et
-communales;
-c) le plan du registre foncier et les autres extraits du catalogue des données
-établis en vue de la tenue du registre foncier;
-d) les documents techniques;
-e) les éléments et documents des mensurations officielles exécutées selon les
-anciennes dispositions fédérales et cantonales.
-
-Chapitre 2: Organisation
-Section 1: Autorités
-Art. 3
-Conseil d'Etat
-Le Conseil d'Etat exerce la direction générale et la haute surveillance de la
-mensuration officielle et possède notamment les attributions suivantes:
+Exécution
+Le Conseil d’Etat règle, par voie d’ordonnance, les domaines suivants:
+a) la procédure de détermination des limites territoriales cantonales et communales;
+b) la procédure d’abornement et de premier relevé des limites des immeubles;
+c) la mise à jour permanente et périodique de la mensuration officielle;
+d) les exigences et les modalités pour les mutations;
+e) la coordination des procédures avec la mensuration lors d’améliorations
+foncières agricoles et de remembrements urbains;
+f) la coopération entre la mensuration officielle, le registre foncier et les autorités fiscales;
+g) la diffusion des données et les émoluments;
 
 211.6
--2a) il édicte, par voie de règlement(s) et d'ordonnance(s), les dispositions
-d'exécution et notamment celles concernant l'extension du catalogue des
-données, la répartition des frais, les émoluments et tarifs ainsi que la
-consultation, la diffusion et l'utilisation des données et l'établissement et la
-gestion d'un système d'information du territoire;
-b) il adjuge les travaux de mensuration, les communes entendues
-nécessairement;
-c) il approuve la mensuration et confère à ses documents l'authenticité comme
-actes publics;
-d) il approuve les modifications apportées aux limites territoriales des
-communes, et statue sur les différends concernant la détermination de ces
-limites;
-e) il nomme le géomètre cantonal, le personnel du Service cantonal des
-mensurations cadastrales, la commission de préavis et la commission de
-nomenclature.
+-2h) la procédure pour la détermination du périmètre des territoires en mouvement permanent;
+i) l’organisation et les modalités de fonctionnement du système cantonal
+d’information du territoire;
+j) les tarifs d'honoraires pour la conservation et la mise à jour de la mensuration officielle.
+
+Section 2: Organisation
+Art. 3
+Conseil d’Etat
+1
+Le Conseil d’Etat est responsable de la mensuration officielle.
+2
+Il est notamment chargé des tâches suivantes:
+a) il approuve la mensuration et confère à ses documents l’authenticité
+comme actes publics;
+b) il approuve les modifications apportées aux limites territoriales des communes et statue sur les différends relatifs à la détermination de ces limites;
+c) il nomme les membres de la commission de nomenclature;
+d) il détermine les territoires en mouvement permanent;
+e) il adjuge les travaux de mensuration et de mise à jour de la mensuration
+officielle.
 Art. 4
 Département
-Le département compétent (ci-après: le département) exerce la surveillance de
-la mensuration officielle et possède spécialement les compétences suivantes:
-a) il convient avec la Confédération d'un programme à long terme;
-b) il désigne les géomètres conservateurs, les communes entendues
-nécessairement;
-c) il ordonne l'exécution de l'abornement, du premier relevé, du
-renouvellement et de la mise à jour périodique;
-d) il traite les réclamations d'ordre administratif déposées contre les
-géomètres conservateurs et les commissions de mensuration;
-e) il prononce les amendes administratives;
-f) il ordonne le dépôt public des documents de la mensuration;
-g) il assure la coordination entre la mensuration et l'introduction du registre
-foncier.
-Art. 5
-Service cantonal des mensurations cadastrales
-Le Service cantonal des mensurations cadastrales (ci-après: le service), soumis
-directement au département, est l'organe chargé de la direction, de la
-surveillance et de la vérification des travaux de la mensuration officielle. Il
-possède notamment les attributions suivantes:
-a) il est responsable pour les points fixes planimétriques 2 et les points fixes
-altimétriques 2, ainsi que pour le plan d'ensemble;
-b) il édicte des instructions techniques et administratives;
-c) il assume la surveillance des bureaux des géomètres conservateurs;
-d) il veille à la bonne exécution du programme de mensuration;
-e) il assume la coordination entre la mensuration officielle et d'autres projets
-de mensuration et systèmes d'information du territoire, ainsi que la
-coordination des travaux de numérisation;
-f) il établit et signe les contrats de mensuration;
-g) il décide des cas où il est renoncé à la pose des signes de démarcation;
-h) il statue en cas de litige concernant les points fixes ou la rectification des
+Le département compétent pour la mensuration officielle est chargé des tâches
+suivantes:
+a) il convient avec la Confédération d’un plan de réalisation et d’un mandat
+de prestations;
+b) la commune entendue, il ordonne l’exécution de l’abornement, du premier
+relevé des données, du renouvellement de la mensuration et de la mise à
+jour périodique;
+c) il ordonne le dépôt public des croquis concernant la détermination des
 limites;
-i) il veille à l'entretien et à la mise en sécurité des documents de la
-mensuration.
+d) il ordonne le dépôt public des documents de la mensuration;
+e) il assure la coordination entre le registre foncier, la mensuration et les autorités fiscales.
+Art. 5
+Service
+1
+Le service compétent en matière géomatique (ci-après le service) est chargé
+notamment des tâches suivantes:
+a) il conclut avec la Confédération un accord de prestations;
+b) il est responsable pour les points fixes planimétriques 2 et les points fixes
+altimétriques 2, ainsi que pour le plan d’ensemble;
+c) il assume la surveillance des géomètres et de leurs bureaux;
+d) il établit et signe les contrats de mensuration et les contrats de mise à jour;
+e) il autorise l’utilisation commerciale des données de la mensuration officielle;
+f) il est chargé de la surveillance des travaux de mensuration exécutés en
+application de la loi concernant les expropriations pour cause d’utilité publique du 1er décembre 1887;
 
 211.6
--3Art. 6
-Commission de préavis
-1
-La commission de préavis est chargée d'établir des préavis à l'intention du
-Conseil d'Etat en cas de contestation sur les limites territoriales des
-communes.
+-3g) il est chargé de la direction administrative du système cantonal
+d’information du territoire (SIT-Valais);
+h) il est chargé de la surveillance des travaux de mensuration lors de remembrements urbains.
 2
-Elle se compose d'un président, de deux membres, et de deux membres
-suppléants nommés par le Conseil d'Etat pour la période administrative.
-Art. 7
+Il est responsable pour toutes les tâches en exécution de la présente loi qui ne
+sont pas expressément attribuées à une autre autorité.
+3
+Le service est dirigé par le géomètre cantonal. Celui-ci doit être en possession du brevet fédéral d’ingénieur géomètre.
+Art. 6
 Commission de nomenclature
 1
 Pour chacune des deux langues officielles, il est institué une commission de
-nomenclature chargée d'orthographier les noms locaux.
+nomenclature chargée d’orthographier les noms locaux.
 2
 Chaque commission est composée de trois à cinq membres nommés par le
-Conseil d'Etat pour la période administrative; elle s'organise elle-même.
+Conseil d’Etat pour la période administrative. Le secrétariat est assuré par le
+service.
 3
-La modification de noms locaux existants est soumise à autorisation du
-Conseil d'Etat.
+Le service coordonne les travaux des commissions.
+4
+La commission vérifie l’exactitude des noms locaux relevés par l’ingénieur
+géomètre et en fixe l’orthographe.
+Art. 7
+Conseil municipal
+1
+Le conseil municipal nomme la commission de mensuration et son président.
+2
+Il participe à l’élaboration du programme de mensuration.
+3
+Il approuve les noms locaux fixés par la commission de nomenclature.
+4
+Il détermine les limites territoriales de la commune d’entente avec les communes voisines.
 Art. 8
 Commission de mensuration
 1
-Lors d'un premier relevé ou d'un renouvellement, le conseil municipal de la
-commune concernée nomme, pour la durée des travaux, une commission de
-mensuration.
+Lors de détermination des limites, d’un premier relevé des données ou d’un
+renouvellement de la mensuration, le conseil municipal de la commune
+concernée nomme, pour la durée des travaux, une commission de mensuration.
 2
-Cette commission se compose de trois à sept membres dont un au moins fait
-partie du conseil municipal. Son président et son secrétaire sont désignés par
-ce conseil.
+Cette commission se compose de trois à cinq membres. Le secrétariat en est
+assuré par la commune.
 3
-Les attributions de la commission sont notamment les suivantes:
-a) elle représente le conseil municipal;
-b) elle traite les réclamations et statue sur les frais y relatifs;
-c) elle fixe la répartition des frais au sens des articles 52 et 53;
-d) elle procède aux publications, convocations et notifications nécessaires.
+Les tâches de la commission consistent à coopérer à la détermination des
+limites, à traiter les réclamations et à procéder aux publications nécessaires.
 Art. 9
-Conseil municipal
+Système d’information du territoire
 1
-Le conseil municipal nomme la commission de mensuration, statue sur les
-options communales du système d'information du territoire, décide le report
-des frais de premier relevé, fixe la prise en charge des frais au sens des articles
-55 à 57 et détermine les limites territoriales de la commune.
+Le système cantonal d’information du territoire doit garantir la gestion rationnelle et l’utilisation optimale des données à référence spatiale, en particulier par la coordination entre les services de l’administration, les communes et
+les privés lors de la production et de l’utilisation de ces données.
 2
-Les options communales doivent être compatibles avec le système cantonal.
+Le service établit les lignes directrices nécessaires et exécute la coordination
+entre les services de l’Etat dans le domaine de la géomatique.
 3
-Demeurent réservées les dispositions de l'article 26, alinéa 3, de la
-Constitution cantonale et de l'article 16 de la loi du 13 novembre 1980 sur le
-régime communal.
-
-Section 2: Géomètres et autres spécialistes en mensuration
-Art. 10
-Ingénieurs géomètres brevetés
-L'exécution des travaux de la mensuration officielle doit être confiée à des
-ingénieurs géomètres brevetés, sous réserve des exceptions posées par l'article
-11.
+Toutes les autorités et tous les organes doivent s’annoncer au service avant
+d’entreprendre des travaux en relation avec des informations géographiques,
+afin de pouvoir assurer cette coordination.
 
 211.6
--4Art. 11
-Autres spécialistes en mensuration
-Pour les couches d'information «couverture du sol», «objets divers et éléments
-linéaires» et «altimétrie», les travaux pourront être exécutés par d'autres
-spécialistes en mensuration, sauf en ce qui concerne l'entretien de la
-mensuration officielle.
+-4-
 
-Section 3: Egalité des sexes
-Art. 12
-Egalité des sexes
-Les fonctions prévues par la présente loi sont ouvertes indifféremment aux
-hommes et aux femmes.
-
-Chapitre 3: Exécution de la mensuration officielle
+Chapitre 2: Exécution de la mensuration officielle
 Section 1: Dispositions générales
-Art. 13
+Art. 10
 Programme
-Dans le cadre du programme à long terme arrêté par le département, le service
-fixe, après consultation des communes concernées, et d'entente avec la
-Confédération, le programme à court terme des travaux de mensuration.
-Art. 14
-Accès aux biens-fonds et points fixes
+1
+Le plan de réalisation fixe le moment, la manière et selon quel ordre de priorité la mensuration doit être exécutée sur l’ensemble du territoire.
+2
+Le mandat de prestations décrit la réalisation de la mensuration officielle
+pour une période de quatre ans.
+3
+L’accord de prestations contient les travaux de mensuration exécutés sur
+l’ensemble du territoire cantonal pendant une année et sert de base pour les
+indemnités fédérales.
+4
+Le plan de réalisation est approuvé par la Confédération.
+Art. 11
+Accès aux immeubles et points fixes
 1
 Les personnes chargées des travaux de mensuration officielle ont accès aux
-bien-fonds dans la mesure nécessaire à l'accomplissement de leur tâche.
+immeubles dans la mesure nécessaire à l’accomplissement de leur tâche.
 2
-Les propriétaires fonciers sont tenus de supporter sur leurs fonds, contre
-indemnité équitable, les points fixes nécessaires à la mensuration officielle. En
-cas de litige, le service statue. Aucune indemnité n'est due lorsque le
-propriétaire foncier est une collectivité, une corporation ou un établissement
-de droit public.
+Les propriétaires fonciers (ci-après propriétaires) sont tenus de supporter sur
+leurs immeubles les points fixes nécessaires à la mensuration officielle. En cas
+de litige, le service statue.
 3
-Cette restriction à la propriété peut être mentionnée, sans frais, au registre
-foncier, à la requête du service.
-Art. 15
-Règles d'adjudication
+Les points fixes cantonaux doivent être inscrits au registre foncier.
+4
+Sur requête du service, la restriction de la propriété doit être mentionnée sans
+frais au registre foncier.
+5
+Une indemnité n’est due que si l’utilisation de l’immeuble est fortement réduite. En cas de litige, l’indemnité est fixée selon la procédure
+d’expropriation.
+Art. 12
+Adjudication des travaux
 1
-L'adjudication des travaux de mensuration s'effectue par voie de soumission
-conformément au règlement en vigueur concernant la mise en soumission et
-l'adjudication des travaux et de fournitures, sous réserve des dispositions
-particulières du droit fédéral ou cantonal.
+L’adjudication des travaux s’effectue conformément aux dispositions cantonales sur les marchés publics.
 2
-L'autorité cantonale compétente pour adjuger les travaux est le Conseil
-d'Etat.
-Art. 16
-Système de référence géodésique
-La mensuration officielle se fonde sur le système de coordonnées planes
-rectangulaires et sur le nivellement de la mensuration nationale suisse. Elle
-utilise ses points fixes.
+L’exécution des travaux de la mensuration officielle doit être confiée à des
+ingénieurs géomètres avec brevet fédéral, sous réserve des exceptions de l'alinéa 3.
+3
+Pour les couches d’information «couverture du sol», «objets divers» et «altimétrie», les travaux pourront être exécutés par d’autres spécialistes en mensuration, la conservation et la mise à jour exceptées.
 
 Section 2: Abornement
-Art. 17
-Définition et décision
-1
-L'abornement comprend la détermination des limites et la pose des signes de
-démarcation.
+Art. 13
+Notions et décision
+L’abornement comprend la détermination des limites et la pose des signes de
+démarcation et il est ordonné par le département, une fois la commune entendue. En règle générale, les signes de démarcation sont posés avant la première
+saisie des données de la couche d’information biens-fonds.
 
 211.6
--52
-
-Il précède les autres travaux de la mensuration officielle et est ordonné par le
-département, la commune concernée entendue.
-Art. 18
-I. Limites territoriales – Limites cantonales
-1
-La détermination des limites cantonales est faite conformément aux règles
-posées par le droit fédéral et la Constitution cantonale.
-2
-Le Conseil d'Etat arrête les dispositions nécessaires pour assurer la
-démarcation des limites cantonales.
-Art. 19
+-5Art. 14
 Limites communales
 1
-La détermination des limites communales relève des communes, sous réserve
-des compétences du Grand Conseil (art. 26 de la Constitution cantonale) et
-des dispositions suivantes.
+La détermination des limites communales dans les régions qui n’ont pas fait
+l’objet d’une mensuration relève des communes.
 2
-Si des communes ne peuvent s'entendre sur la détermination des limites
-communales, l'affaire est portée devant le Conseil d'Etat qui statue sur rapport
-de la commission de préavis.
+Si des communes ne peuvent s’entendre sur la détermination des limites
+communales, le Conseil d’Etat statue.
 3
-Les intéressés qui n'acceptent pas cette décision doivent introduire action
-directe devant le Tribunal cantonal (art. 83 lit. d LPJA) dans un délai de 30
-jours.
+Les modifications des limites communales sont soumises à l’approbation du
+Conseil d’Etat.
 4
-Les modifications des limites communales sont soumises à l'approbation du
-Conseil d'Etat.
-5
-Les propriétaires fonciers touchés par ces modifications sont invités par les
-communes à faire valoir leurs observations.
-Art. 20
-II. Autres limites. Détermination des limites a) Principes
+Tous les propriétaires concernés sont informés des modifications par la
+commune.
+Art. 15
+Limites de propriété
 1
-La détermination des limites de biens-fonds et de droits distincts et
-permanents est l'affaire des propriétaires fonciers.
+La détermination des limites des immeubles est du devoir des propriétaires.
 2
-Ceux-ci sont invités, par publication officielle et lettre recommandée, à
-procéder à cette détermination.
+Ceux-ci sont invités, par publication officielle et par lettre recommandée de
+la commission de mensuration, à procéder à cette détermination.
 3
-Si les propriétaires fonciers ne peuvent s'entendre, ou si malgré convocation
-régulière ils ne se présentent pas, la détermination des limites est faite par la
-commission de mensuration avec la collaboration du géomètre.
-Art. 21
-b) Enquête publique
-1
-Les croquis concernant la détermination des limites sont mis à l'enquête
-publique pendant 30 jours.
-2
-Les propriétaires fonciers en sont informés par publication officielle et lettre
-recommandée.
-Art. 22
-c) Réclamation, action et divers
-1
-Les réclamations concernant la détermination des limites doivent être
-adressées pendant le délai de l'enquête publique à la commission de
-mensuration, laquelle statue après instruction.
-2
-Les propriétaires fonciers qui n'acceptent pas cette décision doivent ouvrir
-action auprès du juge civil compétent, dans un délai de 30 jours.
-3
-Jusqu'au moment de la décision définitive de l'autorité judiciaire, la limite
-fixée par la commission de mensuration demeure portée sur les plans comme
-limite litigieuse.
-
-211.6
--64
-
-Une fois cette décision rendue, le géomètre inscrit sur les plans la limite
-définitive.
-Art. 23
-Signes de démarcation a) Principe
-1
-La pose des signes de démarcation doit se faire sous la direction d'un
-ingénieur géomètre breveté.
-2
-Le service détermine quels signes sont autorisés.
-Art. 24
-b) Exceptions
-1
-Il est renoncé à la pose des signes de démarcation lorsque les limites sont
-matérialisées par des éléments naturels ou artificiels et sont clairement
-reconnaissables en tout temps.
-2
-Le service peut décider d'autres exceptions, notamment:
-a) dans les régions où des biens-fonds et des droits distincts et permanents
-devraient faire l'objet d'un remaniement parcellaire;
-b) pour les biens-fonds et les droits distincts et permanents dont les signes de
-démarcation sont constamment menacés par l'exploitation agricole ou
-d'autres effets tels que les glissements de terrains;
-c) dans les régions agricoles et sylvicoles en zone de montagne selon le
-cadastre de la production animale, dans les régions alpestres et de
-pâturages ainsi que dans les régions improductives.
-
-Section 3: Premier relevé et renouvellement
-Art. 25
-I. Premier relevé, définition
-Un premier relevé consiste à saisir les éléments de la mensuration officielle
-dans les régions dépourvues d'une mensuration officielle approuvée
-définitivement, et dans les régions visées par l'article 51, 3e et 4e alinéas de
-l'ordonnance fédérale sur la mensuration officielle.
-Art. 26
-Décision et modalités d'exécution
-1
-Dans le cadre fixé par le programme de mensuration à long terme, le
-département ordonne l'exécution du premier relevé, après avoir entendu la
-commune concernée.
-2
-Cette exécution peut se faire par étapes conformément à l'article 21, alinéa 2,
-de l'ordonnance fédérale sur la mensuration officielle.
-Art. 27
-Enquête publique
-1
-Après vérification par le service et examen préalable par la direction fédérale
-de la mensuration, le département ordonne la mise à l'enquête publique des
-éléments de la mensuration officielle pendant une durée de 30 jours.
-2
-Les propriétaires fonciers en sont informés par publication officielle et par
-lettre recommandée. Celle-ci indique les numéros des parcelles touchées et
-leur surface et est accompagnée de copies d'extraits du plan concernant les
-biens-fonds et les droits distincts et permanents.
-Art. 28
-Réclamation et action
-1
-Durant le délai de mise à l'enquête, les propriétaires fonciers peuvent élever
-réclamation auprès de la commission de mensuration.
-
-211.6
--72
-
-Les propriétaires fonciers qui n'acceptent pas la décision de la commission
-de mensuration doivent ouvrir action dans un délai de 30 jours auprès du juge
-civil compétent, dans la mesure où leurs droits réels sont touchés. Le juge
-statue sur le fond de l'affaire ainsi que sur la prise en charge des frais de
-mensuration.
-Art. 29
-Approbation, reconnaissance et entrée en vigueur
-1
-Lorsque les procédures de réclamation sont terminées, le Conseil d'Etat
-procède à l'approbation du plan du registre foncier et des autres extraits du
-catalogue des données établies en vue de la tenue du registre foncier et
-confère ainsi à ces éléments de la mensuration le caractère d'actes publics.
-2
-La nouvelle mensuration entre en vigueur après reconnaissance par la
-Confédération.
-Art. 30
-II. Renouvellement. Définition et dispositions applicables
-1
-Le renouvellement consiste à modifier et compléter les éléments d'une
-mensuration officielle approuvée définitivement pour les adapter aux
-exigences des nouvelles dispositions de l'ordonnance fédérale sur la
-mensuration officielle.
-2
-Les dispositions des articles 26 à 29 s'appliquent par analogie aux procédures
-de renouvellement.
-
-Section 4: Dispositions particulières
-Art. 31
-Méthode simplifiée de mensuration
-Lors de remaniements parcellaires et dans les régions nécessitant un
-remaniement agricole ou sylvicole que les services cantonaux compétents
-considèrent comme irréalisable dans un proche avenir, les travaux techniques
-de saisie des données pour la couche d'information «biens-fonds» seront
-exécutés de manière simplifiée, conformément aux prescriptions du
-Département fédéral de justice et police.
-Art. 32
-Glissements de terrain permanents a) Principe
-1
-Le département décide d'office, ou sur requête d'un propriétaire foncier
-concerné, si une procédure de définition des territoires en mouvement
-permanent au sens de l'article 660, lettre a, du Code civil suisse, doit être
-introduite.
-2
-Une telle mesure ne sera ordonnée que si elle paraît raisonnablement justifiée
-eu égard notamment à son utilité et à son coût.
-Art. 33
-b) Procédure et frais
-1
-La première constatation du périmètre des territoires en mouvement
-permanent est faite par des spécialistes en mensuration et des géologues
-désignés par le Conseil d'Etat.
-2
-Ce périmètre ainsi constaté est ensuite mis à l'enquête publique pendant une
-durée de 30 jours. Les propriétaires fonciers concernés en sont informés par
-publication officielle et lettre recommandée. Pendant le délai de mise à
-l'enquête, ils peuvent élever réclamation auprès du département.
-
-211.6
--83
-
-Une fois les procédures de réclamation et de recours terminées, le Conseil
-d'Etat désigne les territoires en mouvement permanent en approuvant le plan
-du périmètre. Cette décision est publiée dans le Bulletin officiel et mentionnée
-au registre foncier sur les feuillets des immeubles concernés. Les propriétaires
-en sont informés par lettre recommandée.
+Si les propriétaires ne peuvent s’entendre, ou si malgré une convocation régulière ils ne se présentent pas, la détermination des limites est effectuée par
+la commission de mensuration en collaboration avec l'ingénieur géomètre
+avec brevet fédéral en charge des travaux. Les frais y relatifs sont mis à la
+charge des propriétaires concernés par décision de la commission.
 4
-Les frais de la procédure de définition des territoires en mouvement
-permanent sont à la charge des propriétaires fonciers, la répartition entre eux
-se faisant sur la base de la superficie et de la valeur des biens-fonds. Le canton
-fait les avances nécessaires.
-5
-Contre les décisions du département (ouverture de la procédure, traitement
-des réclamations, répartition des frais) est ouverte la voie du recours auprès du
-Conseil d'Etat, puis du Tribunal cantonal.
-Art. 34
-c) Détermination des nouvelles limites
-Lorsque le périmètre a été approuvé et qu'il n'est pas possible d'obtenir le
-concours de tous les propriétaires à la détermination des nouvelles limites,
-celle-ci a lieu selon la procédure d'office prévue par la législation sur les
-remaniements parcellaires agricoles ou les remembrements urbains, appliquée
-par analogie.
-
-Chapitre 4: Conservation, mise à jour, rectification
-Section 1: Dispositions générales
-Art. 35
-Service
-Le service règle la conservation et la mise à jour de la mensuration officielle
-dans les communes nouvellement mensurées jusqu'au moment où un géomètre
-conservateur est désigné.
-Art. 36
-Géomètre conservateur
+En dehors des zones à bâtir, le service peut prescrire que les limites soient
+déterminées sur la base de plans, de photos aériennes ou de tout autre document approprié.
+Art. 16
+Dépôt public
 1
-Pour chaque commune, et après avoir entendu celle-ci, le département
-désigne un géomètre conservateur titulaire du brevet fédéral. Celui-ci est
-chargé de la conservation et de la mise à jour de la mensuration officielle,
-sous réserve des opérations pouvant être effectuées par d'autres ingénieurs
-géomètres brevetés.
+Le département ordonne le dépôt public des croquis concernant la détermination des limites pendant une durée de 30 jours.
 2
-Un contrat détaillé règle les droits et obligations des parties.
-
-Section 2: Conservation
-Art. 37
-Points fixes
-1
-Les propriétaires fonciers veillent à l'état des points fixes établis sur leurs
-immeubles; il en est de même de l'Etat, des communes, des établissements et
-corporations de droit public, et des entreprises concessionnaires, lorsqu'ils
-exécutent ou font exécuter des travaux sur fonds d'autrui.
-2
-Ils informent immédiatement le géomètre conservateur ou le service lorsque:
-a) ils effectuent des travaux d'exploitation qui menacent ces points;
-b) ils constatent que ces points ont été enlevés, déplacés ou endommagés.
-
-211.6
--93
-
-Le géomètre conservateur ou le service, pour les points fixes dont il est
-responsable, prennent les mesures de conservation ou rétablissent les points
-fixes, lorsqu'ils en sont requis, ou d'office lorsque le rétablissement est
-nécessaire pour l'exécution des travaux de mensuration.
-Art. 38
+Les propriétaires concernés en sont informés par publication officielle et par
+lettre recommandée de la commission de mensuration.
+3
+Ils peuvent former réclamation motivée contre la décision fixant les limites
+auprès de la commission de mensuration, dans le délai prescrit.
+4
+Contre la décision sur réclamation, les propriétaires peuvent ouvrir action
+auprès du juge civil compétent, dans un délai de 30 jours.
+Art. 17
 Signes de démarcation
 1
-Les propriétaires fonciers doivent maintenir en bon état les signes de
-démarcation de leurs immeubles; il en est de même de l'Etat, des communes,
-des établissements et corporations de droit public et des entreprises
-concessionnaires lorsqu'ils exécutent ou font exécuter des travaux sur fonds
-d'autrui.
+Le service fixe quels sont les signes de démarcation autorisés.
 2
-Ils doivent charger le géomètre conservateur du rétablissement des signes de
-démarcation enlevés, déplacés ou endommagés.
+Les signes de démarcation doivent être posés sous la responsabilité d'un ingénieur géomètre breveté.
 3
-Le géomètre conservateur procède au rétablissement des signes de
-démarcation lorsqu'il en est requis, ou d'office lorsque cela est nécessaire pour
-l'exécution des travaux de mensuration.
-4
-Le rétablissement des signes de démarcation des limites territoriales du
-canton incombe au service.
-Art. 39
-Documents et autres supports de données
-1
-Tous les documents et autres supports de données de la mensuration sont
-conservés auprès du géomètre conservateur ou du service, selon instructions
-de ce dernier.
-2
-Ces éléments doivent être assurés contre les dégâts dus aux incendies et
-autres sinistres et être placés dans des locaux et meubles garantissant leur
-sécurité et leur maintien en bon état.
-3
-Ils doivent être traités avec soin et selon les règles de l'art.
+Il peut être renoncé à la pose de signes de démarcation dans les cas prévus
+par le droit fédéral.
 
-Section 3: Mise à jour
-Art. 40
-Mise à jour permanente a) Limites de biens-fonds
-1
-Toute modification des limites d'un bien-fonds ou d'un droit distinct et
-permanent (division ou réunion de parcelle, rectification de limites, cession de
-surface, etc.) ne peut être opérée que sur la base d'un procès-verbal de
-mutation établi par le géomètre conservateur.
-2
-Le procès-verbal de mutation doit, en règle générale, être établi après la
-pose des signes de démarcation.
-3
-Tout procès-verbal de mutation non inscrit au registre foncier dans un délai
-de deux ans à dater de son établissement est caduc.
-Art. 41
-b) Constructions
-1
-Les communes informent le géomètre conservateur des constructions
-autorisées et réalisées.
-2
-Le géomètre conservateur établit ensuite les documents de mutation.
-Art. 42
-c) Autres éléments
-1
-Les teneurs de registre informent une fois par année au moins le géomètre
-conservateur des modifications notables portant sur d'autres éléments,
-conformément au règlement d'exécution.
+Section 3: Premier relevé et renouvellement
+Art. 18
+Premier relevé
+Un premier relevé consiste à saisir les éléments de la mensuration officielle
+dans les régions dépourvues d’une mensuration officielle approuvée définitivement et dans les régions visées par l’article 51 alinéas 3 et 4 de
 
 211.6
-- 10 2
-
-Le géomètre conservateur établit les documents de mutation.
-Il procède de plus, en accord avec la commune, aux modifications
-nécessaires lorsqu'il constate de son propre chef de tels changements.
-3
-
-Art. 43
-Mise à jour périodique
+-6l’ordonnance fédérale sur la mensuration officielle. Le premier relevé est ordonné par le département, la commune entendue.
+Art. 19
+Dépôt public
 1
+Après vérification par le service et examen préalable par la Direction fédérale des mensurations cadastrales, le département ordonne un dépôt public des
+documents de la mensuration officielle pendant une durée de 30 jours.
+2
+Les propriétaires concernés en sont informés par publication officielle et par
+lettre recommandée de la commission de mensuration.
+3
+Ils peuvent contester le contenu des documents de la mensuration officielle
+par voie de réclamation motivée auprès de la commission de mensuration,
+dans le délai prescrit.
+4
+Contre la décision sur réclamation, les propriétaires peuvent ouvrir action
+auprès du juge civil compétent, dans un délai de 30 jours.
+Art. 20
+Renouvellement
+1
+Deux modes de renouvellement sont applicables:
+a) le renouvellement ordinaire qui consiste à modifier et compléter les éléments d’une mensuration officielle approuvée définitivement selon les anciennes dispositions pour les adapter aux exigences des nouvelles dispositions de l’ordonnance fédérale sur la mensuration officielle. Le renouvellement ordinaire est ordonné par le département, une fois la commune entendue;
+b) le renouvellement technique qui consiste à adapter à un nouveau modèle de
+données une mensuration officielle exécutée d’après les dispositions de
+l’ordonnance fédérale sur la mensuration officielle.
+2
+Pour autant que les droits des propriétaires ne soient pas touchés, il n’est pas
+organisé de dépôt public assorti d’une procédure d’opposition.
+
+Chapitre 3: Conservation, mise à jour
+Section 1: Dispositions générales
+Art. 21
+Service
+Le service règle la conservation et la mise à jour de la mensuration officielle.
+Art. 22
+Géomètre officiel
+1
+La commune entendue, le Conseil d'Etat adjuge les travaux de mise à jour de
+la mensuration officielle pour une durée de cinq ans, au sens de l’article 12.
+Par cette procédure d’adjudication, un géomètre officiel est nommé pour chaque commune.
+2
+Le géomètre officiel doit être titulaire du brevet fédéral de géomètre. Il est
+chargé de la conservation et de la mise à jour de la mensuration officielle.
+3
+Un contrat conclu entre le service, le géomètre officiel et son bureau règle les
+droits et obligations des parties.
+
+211.6
+-74
+
+Les tarifs d'honoraires des géomètres officiels pour les opérations relevant de
+la conservation et de la mise à jour de la mensuration officielle sont fixés par
+le Conseil d’Etat.
+
+Section 2: Conservation
+Art. 23
+Points fixes
+1
+Les propriétaires veillent à l’état des points fixes établis sur leurs immeubles.
+Il en est de même de l’Etat, des communes, des établissements et corporations
+de droit public et des entreprises concessionnaires lorsqu’ils exécutent ou font
+exécuter des travaux sur fonds d’autrui.
+2
+Les propriétaires informent immédiatement le géomètre officiel ou le service
+lorsque:
+a) ils effectuent des travaux qui menacent ces points;
+b) ils constatent que ces points ont été enlevés, déplacés ou endommagés.
+3
+Le géomètre officiel ou le service prennent les mesures nécessaires à la
+conservation ou au rétablissement des points fixes dont ils sont responsables.
+Ils prennent ces mesures lorsqu’ils en sont requis ou d’office lorsque le rétablissement est nécessaire pour l’exécution des travaux de mensuration.
+4
+Le rétablissement ne peut se faire que par l’autorité compétente.
+Art. 24
+Signes de démarcation
+1
+Les propriétaires doivent maintenir en bon état les signes de démarcation de
+leurs immeubles. Il en est de même de l’Etat, des communes, des établissements et corporations de droit public et des entreprises concessionnaires lorsqu’ils exécutent ou font exécuter des travaux sur fonds d’autrui.
+2
+Seul le géomètre officiel est habilité à rétablir les signes de démarcation.
+Art. 25
+Documents et autres supports de données
+Les documents et autres supports de données de la mensuration officielle sont
+propriété du canton et sont conservés auprès du géomètre officiel ou du service, selon instructions de ce dernier.
+
+Section 3: Mise à jour
+Art. 26
+Limites des immeubles
+1
+Toute modification de limite des immeubles ne peut être opérée que sur la
+base d’un procès-verbal de mutation signé de la main du géomètre officiel.
+2
+Le procès-verbal de mutation doit, en règle générale, être établi après la pose
+des signes de démarcation et le relevé des nouvelles limites.
+3
+Sur demande du propriétaire, les travaux doivent être effectués par le géomètre officiel dans un délai d’un mois.
+4
+Tout procès-verbal de mutation non inscrit au registre foncier dans un délai
+de trois ans devient caduc et l’ancien état doit être rétabli aux frais du mandant.
+
+211.6
+-85
+
+Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant.
+Art. 27
+Mise à jour permanente
+1
+Les communes ou le canton informent annuellement le géomètre officiel des
+constructions et autres éléments réalisés, soumis à la mise à jour.
+2
+Ne sont pas considérés comme mise à jour permanente:
+a) Remembrement urbain et rectifications de limites;
+b) Améliorations foncières;
+c) Expropriations.
+Art. 28
+Mise à jour périodique
 Les données qui ne sont pas soumises ou appréhendées par la mise à jour
 permanente sont mises à jour périodiquement.
-2
-La mise à jour périodique est ordonnée par le département, la commune
-concernée entendue.
-Art. 44
-Relations avec le registre foncier
-Les questions touchant à la fois la mensuration officielle et la tenue du registre
-foncier sont réglées par concertation entre le service et le service juridique du
+Art. 29
+Obligation d’annonce pour les mutations
+1
+Le registre foncier doit annoncer au service et au géomètre officiel dans un
+délai d’une semaine et dans les formes prescrites les mutations inscrites au
 registre foncier.
+2
+Suite à cette annonce, le géomètre officiel doit effectuer la mise à jour de la
+mutation dans un délai d’un mois.
 
 Section 4: Rectification
-Art. 45
-Principe
-Lorsque le géomètre conservateur constate une erreur dans les documents ou
-données de la mensuration officielle, il veille à ce qu'il y soit remédié, et en
-informe d'office le service.
-Art. 46
+Art. 30
 Limites
 1
-Lorsque la rectification porte sur une limite de bien-fonds ou de droit distinct
-et permanent, le géomètre conservateur ne peut y procéder qu'avec le
-consentement des propriétaires fonciers.
+Lorsque la rectification porte sur une limite d’un immeuble, le géomètre
+officiel ne peut y procéder qu’avec le consentement écrit des propriétaires.
 2
-A défaut de consentement, le service statue. Les propriétaires fonciers qui
-n'acceptent pas cette décision doivent ouvrir action auprès du juge civil
-compétent dans un délai de 30 jours.
-Art. 47
+A défaut de consentement écrit, le service statue. Les propriétaires peuvent
+ouvrir action auprès du juge civil compétent dans un délai de 30 jours.
+Art. 31
 Autres éléments
-Lorsque la rectification porte sur d'autres éléments, le géomètre conservateur
-y procède d'office, après avoir entendu les propriétaires fonciers.
+Lorsque la rectification porte sur d’autres éléments, le géomètre officiel y
+procède d’office et informe par écrit les propriétaires concernés.
 
-Chapitre 5: Consultation et diffusion des données
-Art. 48
-Principe
+Section 5: Diffusion de données et de plans
+Art. 32
+Diffusion de données et de plans
 1
 Les données de la mensuration officielle sont publiques.
 2
-Le canton peut cependant lier la consultation ou la remise des données à des
-conditions et obligations, si l'intérêt public le justifie.
-Art. 49
-Compétence
-1
-Les organes compétents pour donner suite à une demande de consultation ou
-de remise de données sont le géomètre conservateur, respectivement le
-service.
-2
-Demeurent réservées les compétences des communes pour les options
-communales.
+Le géomètre officiel et le service sont compétents pour délivrer les données.
+3
+Les plans de situation officiels doivent être datés et signés par le géomètre
+officiel.
 
 211.6
-- 11 Art. 50
-Utilisation
-1
-L'utilisation commerciale des données de la mensuration officielle est
-soumise à autorisation du service, conformément aux dispositions du droit
-fédéral et à celles du règlement d'exécution.
-2
-Demeurent réservées les compétences des communes pour les options
-communales.
-Art. 51
-Accès direct par ordinateur
-Le règlement d'exécution fixe les principes régissant l'accès direct par
-ordinateur aux données de la mensuration officielle.
+-9-
 
-Chapitre 6: Répartition des frais et émoluments
-Art. 52
-Abornement précédant le premier relevé
+Chapitre 4: Répartition des frais
+Art. 33
+Abornement
 1
-Les frais d'abornement sont à la charge des propriétaires fonciers.
+Les frais d’abornement sont à la charge des propriétaires.
 2
-Lorsque plusieurs propriétaires fonciers sont concernés par l'abornement, les
-frais sont répartis notamment en fonction des signes de démarcation. Ont
-qualité de débiteur les propriétaires fonciers au moment de la notification de la
-facture.
-3
 Pour autant que la Confédération accorde des indemnités, le canton alloue
-une subvention de 20 pour cent des frais mis en compte.
+une subvention de 20 pour cent des frais pris en compte.
+3
+Le canton fait l’avance nécessaire sans intérêt pour les frais pris en compte et
+demande des acomptes à la commune en fonction de l’avancement des travaux.
 4
-Les communes font l'avance des frais nécessaires.
+En zone agricole les frais d’abornement sont répartis de la manière suivante:
+a) un tiers des frais en fonction du nombre de parcelles;
+b) un tiers des frais en fonction du nombre de propriétaires;
+c) un tiers des frais en fonction de la surface des parcelles.
 5
-Au cas où il est renoncé en principe à la pose des signes de démarcation, le
-propriétaire foncier qui demande cependant la pose de tels signes supporte la
-totalité des frais y relatifs.
+En zone à bâtir les frais d’abornement sont répartis de la manière suivante:
+a) un sixième des frais en fonction du nombre de parcelles;
+b) un sixième des frais en fonction du nombre de propriétaires;
+c) un sixi ème des frais en fonction de la surface des parcelles;
+d) la moitié des frais en fonction du nombre de nouveaux signes de démarcation.
 6
-Supporte également la totalité des frais supplémentaires (y compris les frais
-du premier relevé) le propriétaire foncier qui obtient la modification d'une
-limite dans le cadre de la procédure de l'article 28 alors qu'il aurait pu
-intervenir déjà lors de la procédure de détermination des limites.
-Art. 53
+Ont qualité de débiteurs les propriétaires au moment de la notification de la
+facture. Les frais sont fixés par décision communale, contre laquelle une réclamation peut être formée auprès de la commune.
+7
+S’il est renoncé au principe de la pose des signes de démarcation, le propriétaire qui demande cependant la pose de tels signes supporte la totalité des frais
+y relatifs.
+8
+Les communes sont responsables de l’encaissement des frais auprès des propriétaires.
+9
+Les montants dus sont garantis par une hypothèque légale. Ce droit existe
+sans inscription et passe avant tous les droits de gage immobilier inscrits.
+Art. 34
 Premier relevé
 1
-Les frais du premier relevé, des travaux de mensuration devant être refaits
-par suite de phénomènes naturels, et des travaux de mensuration effectués
-dans le cadre de remaniements parcellaires agricoles ou forestiers, sont à la
-charge des communes.
+Les frais du premier relevé des données de la mensuration sont à la charge
+des communes.
 2
-Pour autant que la Confédération accorde des indemnités, le canton alloue
-aux communes, selon leur force financière, une subvention allant de 20 à 50
-pour cent des frais mis en compte, après déduction des subventions fédérales.
+Pour autant que la Confédération accorde des indemnités pour le premier
+relevé des données, le canton et la commune se partagent par moitié les frais
+restants pris en compte.
 3
-Les communes peuvent reporter sur les propriétaires fonciers concernés
-jusqu'à un maximum de 50 pour cent les frais restant après déduction des
-indemnités et subventions fédérales et cantonales. La répartition entre les
-différents propriétaires s'effectue notamment en fonction du nombre de signes
-de démarcation, des superficies et des bâtiments.
+Le canton fait l’avance nécessaire sans intérêt pour les frais pris en compte et
+demande des acomptes à la commune en fonction de l’avancement des travaux.
 4
-Le canton fait l'avance des frais nécessaires.
-5
-Ont qualité de débiteur les propriétaires fonciers au moment de la
-notification de la facture.
+Les frais non pris en compte peuvent être reportés par les communes sur les
+propriétaires concernés. Ces frais sont répartis de la manière suivante:
+a) un tiers des frais en fonction du nombre de parcelles;
+b) un tiers des frais en fonction du nombre de propriétaires;
+c) un tiers des frais en fonction de la surface des parcelles.
 
 211.6
-- 12 Art. 54
+- 10 5
+
+Ont qualité de débiteurs les propriétaires au moment de la notification de la
+facture. Les frais sont fixés par décision communale, contre laquelle une réclamation peut être formée auprès de la commune.
+6
+Les communes sont responsables de l’encaissement des frais auprès des propriétaires.
+7
+Les montants dus sont garantis par une hypothèque légale. Ce droit existe
+sans inscription et passe avant tous les droits de gage immobilier inscrits.
+Art. 35
 Renouvellement
 1
-Les frais du renouvellement d'une mensuration officielle sont à la charge des
-communes.
+Les frais d’un renouvellement ordinaire d’une mensuration officielle sont à
+la charge des communes.
 2
-Pour autant que la Confédération accorde des indemnités, le canton alloue
-aux communes, selon leur force financière, une subvention allant de 10 à 30
-pour cent des frais mis en compte, après déduction des indemnités fédérales.
+Pour autant que la Confédération accorde des indemnités pour le renouvellement des données, le canton alloue une subvention de 15 pour cent des frais
+pris en compte.
 3
-Le canton fait l'avance des frais nécessaires.
-Art. 55
+Le canton fait l’avance nécessaire sans intérêt pour les frais pris en compte et
+demande des acomptes à la commune en fonction de l’avancement des travaux.
+4
+Les frais d’un renouvellement technique sont à la charge du canton.
+Art. 36
 Conservation
 1
-Les frais de protection et de rétablissement des points fixes et des signes de
-démarcation sont à la charge de ceux qui en sont la cause.
+Les frais de rétablissement des points fixes et des signes de démarcation incombent, en règle générale, à ceux qui en sont la cause. Ces frais sont fixés
+par décision de l’autorité compétente (canton ou commune), contre laquelle
+une réclamation motivée peut être formée.
 2
 Les frais qui ne peuvent être imputés à des tiers sont à la charge:
-– du canton pour les points fixes planimétriques 2 et les points fixes
-altimétriques 2;
-– des communes pour les points fixes planimétriques 3 et les points fixes
+a) du canton pour les points fixes planimétriques 2 et les points fixes altimétriques 2;
+b) des communes pour les points fixes planimétriques 3 et les points fixes
 altimétriques 3;
-– des propriétaires fonciers pour les signes de démarcation.
+c) des propriétaires pour les signes de démarcation.
 3
-Le canton supporte el s frais de mise en sécurité des documents de la
-mensuration officielle.
-Art. 56
+La répartition des frais entre les propriétaires se fait proportionnellement au
+nombre de propriétaires concernés par les signes de démarcation remplacés.
+Art. 37
 Mise à jour permanente
 1
-Les frais de mise à jour permanente incombent, en règle générale, à ceux qui
-en sont la cause.
+Les frais de la mise à jour permanente des données incombent, en règle générale, à ceux qui en sont la cause. Ils sont fixés par décision communale, contre
+laquelle une réclamation motivée peut être formée.
 2
-Les frais qui ne peuvent pas être imputés à des tiers sont à la charge des
-communes.
-Art. 57
+Les frais qui ne peuvent pas être imputés à ceux qui en sont la cause sont à la
+charge des communes.
+3
+Les frais pour établir de nouveaux points fixes nécessaires à la mise à jour
+sont à la charge des communes.
+Art. 38
 Mise à jour périodique
-1
-Les frais de mise à jour périodique incombent, en règle générale, à ceux qui
-en sont la cause.
-2
-Les frais qui ne peuvent pas être imputés à des tiers sont, sous réserve des
-indemnités fédérales, à la charge des communes.
-Art. 58
+Les frais de la mise à jour périodique sont à la charge de la Confédération et
+du canton.
+
+211.6
+- 11 Art. 39
 Rectification
 1
-Les propriétaires fonciers supportent les frais de rectification des données de
-la mensuration officielle qui leur sont imputables en raison de négligence, de
-fausses indications ou de dissimulation.
+Les propriétaires supportent les frais de rectification des données de la mensuration officielle qui leur sont imputables en raison de négligence, de fausses
+indications ou de dissimulations d’informations.
 2
-Les frais de rectification sont supportés par les géomètres ou autres
-spécialistes en mensuration dans la mesure où ils leur sont imputables.
+Les frais de rectification sont supportés par les géomètres ou autres spécialistes en mensuration dans la mesure où ils leur sont imputables.
 3
 Le canton prend en charge les frais de rectification non appréhendés par les
-alinéas précédents.
-Art. 59
+alinéas 1 et 2.
+4
+Le service détermine par décision le montant des frais et les personnes qui
+doivent les supporter.
+Art. 40
 Indemnités forfaitaires
-Au lieu des subventions cantonales telles que fixées par les articles 52, 53 et
-54, le département peut, d'entente avec les communes, déterminer des
+Au lieu des subventions cantonales pour l’abornement, le premier relevé et le
+renouvellement, le département peut, d’entente avec les communes, fixer des
 montants forfaitaires.
-Art. 60
-Procédure, réclamation et recours
+
+Chapitre 5: Voies de droit et dispositions finales
+Art. 41
+Action directe
+Les communes concernées qui n’acceptent pas la décision relative à la détermination des limites communales peuvent introduire une action directe devant
+le Tribunal cantonal dans un délai de 30 jours.
+Art. 42
+Recours administratif
+Un recours auprès du Conseil d’Etat peut être interjeté dans un délai de 30
+jours contre les décisions et les décisions sur réclamation prises en application
+de la présente loi. Demeurent réservés les cas où une procédure civile est expressément prévue.
+Art. 43
+Mesures de substitution
+En cas de non-respect des délais, imputable au géomètre, et malgré une mise
+en demeure avec octroi d’un nouveau délai d’exécution, le mandant peut résilier le mandat le liant avec le géomètre et l’adjuger à un autre géomètre par
+procédure de gré à gré, afin de garantir l’exécution du mandat. Les frais supplémentaires qui en résultent sont à la charge du géomètre auquel le mandat a
+été retiré.
+Art. 44
 1
-La répartition des frais entre propriétaires fonciers au sens des articles 52 et
+
+Abrogation
+
+La loi sur la mensuration officielle du 16 novembre 1994 et l’ordonnance sur
+la remise et l’utilisation d’extraits et de restitutions de la mensuration officielle du 11 octobre 1995 sont abrogées.
+2
+Sont également abrogés:
+- le règlement concernant l’organisation du service technique cantonal du
+registre foncier du 17 septembre 1912;
 
 211.6
-- 13 53 est fixée par décision de la commission de mensuration. Demeure réservée
-la compétence du conseil municipal de décider du report des frais (art. 53, al.
-3, 1ère phrase).
-2
-La prise en charge des frais au sens des articles 55 à 57 est fixée par décision
-du conseil municipal, sous réserve des compétences du service pour les frais
-de conservation des points fixes planimétriques 2 et des points fixes
-altimétriques 2.
-3
-La prise en charge des frais de rectification au sens de l'article 58 est fixée
-par le service.
-4
-Les prononcés fixant la répartition ou la prise en charge des frais peuvent
-être attaqués par la voie de la réclamation.
-5
-Contre les décisions sur réclamation est ouverte la voie du recours au Conseil
-d'Etat.
-Art. 61
-Options
+- 12 - l’arrêté concernant la perception de taxes pour la livraison de fiches signalétiques de points trigonométriques avec coordonnées ainsi que de points de
+nivellement du 31 mai 1989;
+- le règlement pour la conservation des mensurations cadastrales du 25 mai
+1937;
+- le règlement concernant l’abornement des propriétés du 25 mai 1937;
+- l’arrêté concernant les échanges de parcelles par voie administrative, en vue
+de la réunion des propriétés, du 5 juillet 1923.
+Art. 45
+Modification du droit existant
+La loi concernant les expropriations pour cause d’utilité publique du 1er décembre 1887 est modifiée de la manière suivante:
+Art. 2 al. 2
+Le service responsable de la mensuration officielle exerce la surveillance
+technique des expropriations exécutées dans le canton.
+Art. 46
+Dispositions transitoires
+La loi s’applique également à tous les contrats d’entreprise en cours à
+l’exception de l’avance des frais pour l’abornement. Celle-ci est assurée par
+les communes.
+Art. 47
+Référendum et entrée en vigueur
 1
-Les frais des options qui élargissent le contenu de la mensuration officielle
-sont, en règle générale, à la charge de la collectivité publique (canton ou
-commune) qui les décide.
+La présente loi est soumise au référendum facultatif.
 2
-Lorsqu'une option présente un intérêt aussi bien pour le canton que pour une
-commune ou un tiers, les frais y relatifs peuvent
-être répartis
-proportionnellement selon entente entre les divers intéressés.
-Art. 62
-Emoluments
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi après son approbation par le Conseil fédéral.1
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 16
+mars 2006.
+Le président du Grand Conseil: Marcel Mangisch
+Le chef du Service parlementaire: Claude Bumann
 1
-La délivrance d'extraits ou de restitutions de la mensuration officielle est
-soumise à émolument.
-2
-Le créancier de l'émolument est le canton, sous réserve de l'émolument de
-traitement revenant au géomètre conservateur.
-3
-Le Conseil d'Etat fixe, par voie d'ordonnance, le tarif des émoluments et
-l'adapte périodiquement.
-4
-Il arrête également les modalités de perception et peut prévoir des cas
-d'exonération notamment en faveur des collectivités publiques.
-5
-Demeurent réservées les compétences des communes pour les options
-communales.
-Art. 62bis1 Réserve de la loi sur les subventions
-Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
-sont applicables directement et dans leur intégralité aux subventions prévues
-par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 
-Chapitre 7: Responsabilité et pénalités
-Art. 63
-
-Responsabilité des ingénieurs géomètres brevetés et autres
-spécialistes en mensuration
-La responsabilité civile des ingénieurs géomètres brevetés et autres
-spécialistes en mensuration est régie par le droit fédéral. La loi du 10 mai
-1978 sur la responsabilité des collectivités publiques et de leurs agents n'est
-pas applicable.
-
-211.6
-- 14 Art. 64
-Protection des points fixes et des signes de démarcation
-Il est interdit d'enlever, de déplacer et de détériorer sans droit les points fixes
-et les signes de démarcation de la mensuration officielle.
-Art. 65
-Amendes
-Le non-respect des prescriptions posées par les articles 14, 37, 38 et 64 de la
-présente loi est passible d'une amende allant de 100 à 5000 francs à prononcer
-par le département.
-
-Chapitre 8: Dispositions finales et transitoires
-Art. 66
-Validité des anciennes dispositions
-1
-Pour les travaux exécutés ou poursuivis conformément aux anciennes
-dispositions selon les articles 52 et 53 de l'ordonnance fédérale du 18
-novembre 1992 sur la mensuration officielle, les anciennes dispositions
-cantonales demeurent applicables.
-2
-Les travaux de premier relevé n'ayant pas atteint le stade du dépôt public
-sont soumis, pour l'achèvement des procédures (enquête publique,
-réclamation, action, etc.) aux nouvelles dispositions.
-Art. 67
-Procès-verbaux de mutation
-Les procès-verbaux de mutation établis sous l'empire de l'ancien droit, mais
-non encore inscrits au registre foncier, deviennent caducs dans un délai de
-deux ans dès l'entrée en vigueur de la présente loi.
-Art. 68
-Expropriation
-Lors d'expropriation dans les communes ne possédant pas une mensuration
-approuvée par la Confédération, le service définit les exigences techniques de
-mensuration.
-Art. 69
-Plan d'ensemble
-1
-Le plan d'ensemble continue à être mis à jour jusqu'à ce que les données du
-catalogue des données nécessaires à son remplacement soient disponibles.
-2
-Les frais concernant le plan d'ensemble sont à la charge du canton.
-Art. 70
-Numérisation préalable
-1
-La numérisation préalable est une mesure provisoire consistant à transformer
-une ancienne mensuration en une mensuration complètement numérique ne
-remplissant pas toutes les exigences du nouveau droit. Elle est ordonnée par le
-département, la commune entendue.
-2
-La numérisation préalable est régie par les anciennes dispositions de la
-mensuration.
-3
-Le coût de cette mesure est à la charge des communes.
-4
-Pour autant que la Confédération accorde des indemnités, le canton alloue
-aux communes, selon leur force financière, une subvention allant de 10 à 30
-pour cent des frais mis en compte, après déduction des indemnités fédérales.
-D'entente avec les communes, le département peut déterminer des montants
-forfaitaires.
-5
-Le canton peut faire l'avance des frais nécessaires.
-
-211.6
-- 15 Art. 71
-Abrogation et dispositions en vigueur
-1
-Sous réserve des exceptions posées par les articles 66 à 70, les dispositions
-contraires à la présente loi sont abrogées, notamment:
-1. le décret du 22 mai 1914 concernant les mensurations cadastrales;
-2. le décret du 14 mai 1930 concernant le versement de subventions
-cantonales aux abornements ainsi que les avances à faire pour les
-abornements des régions levées selon le procédé photogrammétrique;
-3. le décret du 10 novembre 1920 concernant la révision des plans et
-documents cadastraux existants pour servir à l'établissement du registre
-foncier.
-2
-Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les règlements
-et arrêtés déjà édictés par le Conseil d'Etat dans le domaine de la mensuration
-demeurent en vigueur jusqu'à leur remplacement par de nouvelles
-dispositions.
-Art. 72
-Votation populaire et entrée en vigeur
-1
-La présente loi est sujette au référendum facultatif.
-2
-Le Conseil d'Etat fixe la date de son entrée en vigueur.
-Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 16
-novembre 1994.
-Le président du Grand Conseil: Raoul Lovisa
-Les secrétaires: Florian Boisset, Herbert Marty
-Intitulé et modifications
-
-Publication
-
-Entrée
-en vigueur
-
-L sur la mensuration officielle du 16 novembre
-RO/VS 1995,1
-1.7.1995
-1994
-1
-L sur les subventions du 13 novembre 1995: n.:
-62bis
-RO/VS 1996, 54 1.5.1996
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Entrée en vigueur le 15 juillet 2006
