@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.21"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/103284/de"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/103291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19930"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ GS 24, 535
 BGS 111.1
 
 1
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 und diese zur Subdelegation an die ihnen direkt unterstellten Chefbeamtinnen
@@ -128,7 +128,7 @@ h) Tod.
 Eingefügt durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 3
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 2. Abschnitt
@@ -206,7 +206,7 @@ Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 20
 Eingefügt durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 5
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 3
@@ -287,7 +287,7 @@ Tritt die Mitarbeiterin/der Mitarbeiter ohne wichtigen Grund die Arbeitsstelle n
 Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 7
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 los verlassen, so hat der Kanton Anspruch auf eine Entschädigung, die einem
@@ -367,7 +367,7 @@ Das Arbeitsverhältnis endet mit dem Anspruch auf die volle Invalidenrente gemä
 Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 9
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 9. Abschnitt
@@ -441,7 +441,7 @@ guten Treuen zu wahren.
 Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 11
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 § 29
@@ -521,7 +521,7 @@ Die Ausübung einer Nebenerwerbstätigkeit darf die dienstliche Aufgabenerfüllu
 Ausstandspflicht
 Mitarbeiterinnen und Mitarbeiter sind verpflichtet, in den Ausstand zu treten, wenn sie in einer Angelegenheit ein persönliches Interesse haben.
 13
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 § 37
@@ -597,7 +597,7 @@ Für die einzelnen Funktionsgruppen bestehen folgende Gehaltsklassen
 Büroangestellte/Büroangestellter
 Betriebsangestellte/Betriebsangestellter
 15
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 5. Klasse:
@@ -712,7 +712,7 @@ Aufgabe
 Polizeifeldweibel
 Technische Sachbearbeiterin/Technischer Sachbearbeiter
 17
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 Technikerin/Techniker
@@ -821,7 +821,7 @@ Hochschulabschluss
 Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2006.
 
 19
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 
@@ -937,7 +937,7 @@ Fassung gemäss Änderung vom 22. Dez. 2005 (GS 28, 635); in Kraft am 1. April 2
 Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 21
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 5
@@ -1017,13 +1017,17 @@ Anpassung an die Preisentwicklung
 Das Gehalt basiert auf einem Landesindex der Konsumentenpreise von
 100,28 Indexpunkten (Ende Mai 1993 = 100).
 2
-Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang ganz oder
-teilweise der Teuerung anpassen. Dabei können Teuerungseffekte, die auf
-fiskal- oder umweltpolitische Massnahmen des Bundes zurückzuführen sind,
-ausgeklammert werden.
+Der Regierungsrat kann die Gehälter jeweils auf Jahresanfang unter
+Vorbehalt der Budgetgenehmigung durch den Kantonsrat ganz oder teilweise
+der Teuerung anpassen. Dabei können Teuerungseffekte, die auf fiskal- oder
+umweltpolitische Massnahmen des Bundes zurückzuführen sind, ausgeklammert werden.1)
+
+1)
+
+Fassung gemäss Änderung vom 4. Mai 2006 (GS 28, 721); in Kraft am 15. Juli 2006.
 
 23
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 3. Abschnitt
@@ -1107,7 +1111,7 @@ Fassung gemäss Ziff. 2 Änderung des Lehrerbesoldungsgesetzes vom 4. Mai 1995 (
 am 1. Aug. 1995.
 
 25
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 b) bei einem Teilpensum von weniger als 3⁄4, mindestens aber der Hälfte des
@@ -1197,7 +1201,7 @@ Fassung gemäss Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 20
 Aufgehoben durch Änderung vom 28. Okt. 1999 (GS 26, 527); in Kraft am 1. Jan. 2000.
 
 27
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 5
@@ -1273,7 +1277,7 @@ Personalvertretungen
 Der Kanton kann Verbände und Vereine, in denen Mitarbeiterinnen und
 Mitarbeiter zur Wahrung ihrer Interessen zusammengeschlossen sind, als Personalvertretungen anerkennen.
 29
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 6. TITEL
@@ -1357,7 +1361,7 @@ Gesetzes das 60. Altersjahr überschritten haben und in ungekündigter Stellung 
 des Schulhalbjahres, in welchem sie das 65. Altersjahr erfüllen, Anspruch auf
 Fortsetzung des Arbeitsverhältnisses nach den Bestimmungen dieses Gesetzes.
 31
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
 
 154.21
 5
@@ -1416,4 +1420,4 @@ Die Änderungen sind in den entsprechenden Erlassen aufgenommen. Interessierte f
 GS 24, 566.
 
 33
-1. 4. 2006 - 31
+2. A. – 1. 1. 2007 – 0
