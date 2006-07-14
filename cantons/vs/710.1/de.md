@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "710.1"
 title: "Gesetz betreffend Expropriation zum Zwecke öffentlichen Nutzens"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/98457/de"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/98459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19291"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetz
 betreffend Expropriation zum Zwecke
 öffentlichen Nutzens
 vom 1. Dezember 1887
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 Nach Einsicht des Artikels 6 der Verfassung, welcher lautet:
 Das Eigentum ist unverletzbar.
@@ -35,19 +35,24 @@ jeglicher Art und Lage und wessen Eigentum sie auch seien, beschlagen.
 2
 Dieselbe zieht eine zwangsläufige Abtretung entweder der Gesamtheit oder
 eines Teiles des Eigentums nach sich, vermittelst einer billigen und vorläufigen Entschädigung.
-Art. 2
-Die Expropriation kann durch den Staat, die Gemeinden und selbst durch Gesellschaften und Privatpersonen für jedes Werk, welches sich in einem der
+Art. 22
+1
+Die Expropriation kann durch den Staat, die Gemeinden und selbst durch
+Gesellschaften und Privatpersonen für jedes Werk, welches sich in einem der
 vom Gesetze vorgesehenen Fälle befindet und zu dessen Gunsten die Erklärung vorliegt, dass es sich um ein Werk öffentlichen Nutzens handle, begehrt
 werden.
+2
+Die für die amtliche Vermessung zuständige Dienststelle ist mit der technischen Aufsicht über die im Kanton Wallis durchgeführten Expropriationen
+betraut.
 Art. 3
 Werden als Werke allgemeinen Nutzens betrachtet, alle Werke, welche einen
 gemeinnützigen Zweck haben, wie:
 a) die Errichtung der für die Staatsverwaltung erforderlichen Gebäude und
 deren Dependenzen;
-b) die Erstellung und Korrektion der klassifizirten Strassen;
 
 710.1
--2c) die Dämmung und Korrektion der Wasserläufe, Ströme, Flüsse und Wildbäche;
+-2b) die Erstellung und Korrektion der klassifizirten Strassen;
+c) die Dämmung und Korrektion der Wasserläufe, Ströme, Flüsse und Wildbäche;
 d) die Entsumpfungsarbeiten, die Anschlämmungskanäle und Trockenlegungen;
 e) die Schutzarbeiten gegen Lawinen und Erdrutsche;
 f) die Ausbeutung von Bergwerken und Steinbrüchen, sowie die Gewinnung
@@ -257,14 +262,17 @@ Die Schriftführer: P. L. In-Albon, L. Pottier
 Inkrafttreten am 1. Januar 1888.
 Titel und Änderungen
 Publikation
+In Kraft
 G betreffend die Expropriation zum Zwecke
-öffentlichen Nutzens vom 1. Dezember 1887 GS/VS 1887, 237
+öffentlichen Nutzens vom 1. Dezember 1887
+GS/VS 1887, 237
+1.1.1888
 1
 Änderung des Strassengesetzes vom 2. Oktober
 1991: n.W.: Art. 5
 GS/VS 1992, 43
-a.: aufgehoben; n .: neu; n.W.: neuer Wortlaut
-
-In Kraft
-1.1.1888
 1.1.1993
+2
+Änderung vom 16. März 2006: Art. 2
+Abl. Nr. 13/2006 15.7.2006
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut

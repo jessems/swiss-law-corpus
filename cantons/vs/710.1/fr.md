@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "710.1"
 title: "Gesetz betreffend Expropriation zum Zwecke öffentlichen Nutzens"
 lang: "fr"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/98457/fr"
+version: "2006-07-15"
+source: "https://www.lexfind.ch/tolv/98459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19291"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi
 concernant les expropriations
 pour cause d'utilité publique
 du 1er décembre 1887
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu l'article 6 de la Constitution ainsi conçu;
 «La propriété est inviolable.»
@@ -36,24 +36,28 @@ situation.
 2
 Elle entraîne, moyennant une juste et préalable indemnité, une aliénation
 forcée de la totalité ou d'une partie de la propriété.
-Art. 2
+Art. 22
+1
 L'expropriation peut être requise par l'Etat, les communes et même par des
 sociétés ou consortages et des particuliers, pour toute œuvre qui se trouve
 dans les cas prévus par la loi et qui est au bénéfice d'une déclaration d'utilité
 publique.
+2
+Le service responsable de la mensuration officielle exerce la surveillance
+technique des expropriations exécutées dans le canton.
 Art. 3
 Sont considérés comme d'utilité publique tous les travaux d'un intérêt général,
 tels que:
 a) les constructions de bâtiments nécessaires aux services de l'administration
 de l'Etat et leurs dépendances;
 b) l'établissement et les corrections des routes classées;
-c) l'endiguement et les corrections des cours d'eau, fleuves, rivières et
+
+710.1
+-2c) l'endiguement et les corrections des cours d'eau, fleuves, rivières et
 torrents;
 d) le dessèchement des marais, le colmatage et l'assainissement;
 e) les travaux contre les avalanches et contre les éboulements;
-
-710.1
--2f) l'exploitation des mines et carrières avec les terrains et les bois nécessaires;
+f) l'exploitation des mines et carrières avec les terrains et les bois nécessaires;
 g) l'utilisation des eaux thermales et minérales dont l'efficacité est reconnue,
 ainsi que les constructions requises à cet effet;
 h) les constructions entreprises par les communes, telles que celles des
@@ -97,7 +101,10 @@ La décision du Conseil d'Etat peut être déférée par la voie de recours de d
 administratif auprès du Tribunal administratif cantonal, dans les trente jours
 dès la notification.
 
-Chapitre 2:Du mode de procéder pour les expropriations
+710.1
+-3-
+
+Chapitre 2: Du mode de procéder pour les expropriations
 Art. 6
 1
 A défaut d'entente entre les parties, l'indemnité est déterminée par une
@@ -106,9 +113,7 @@ par le préfet du district où a lieu l'expropriation, et le troisième par le c
 de la commune sur le territoire de laquelle sont situés les biens à estimer.
 2
 Le membre nommé par le Conseil d'Etat préside la commission.
-
-710.1
--3Art. 7
+Art. 7
 1
 Le Conseil d'Etat communiquera par lettre chargée la composition de la
 commission aux intéressés qui pourront, dans les quinze jours, faire valoir
@@ -146,7 +151,9 @@ l'expropriation.
 Elle comprend:
 a) la valeur de l'immeuble requis;
 b) celle des récoltes, des arbres et autres plantations à détruire;
-c) la dépréciation, s'il y a lieu, pour la partie laissée au propriétaire quand
+
+710.1
+-4c) la dépréciation, s'il y a lieu, pour la partie laissée au propriétaire quand
 l'expropriation n'est que partielle;
 d) les frais que l'exproprié est tenu de faire pour ouvrir un passage, pour se
 clore et autres charges;
@@ -156,10 +163,7 @@ Art. 14
 Les terrains communaux non cultivés requis pour les travaux de routes
 classées, de correction de cours d'eau publics, de dessèchement, de colmatage
 et d'assainissement, sont livrés sans indemnité.
-
-710.1
--42
-
+2
 Il n'est tenu compte pour les terrains communaux que de la plus-value de
 ceux qui sont cultivés, soit des frais de la mise en culture.
 Art. 15
@@ -191,7 +195,10 @@ Art. 21
 Le bâtiment dont l'expropriation partielle est nécessaire et qui, de ce fait, ne
 répond plus à sa destination première, est acheté en entier, si le propriétaire le
 requiert.
-2
+
+710.1
+-52
+
 Toute parcelle de terrain réduite à une contenance telle que la culture ne
 puisse plus se faire d'une manière rationnelle doit être expropriée, à moins que
 le propriétaire ne déclare vouloir la conserver.
@@ -201,9 +208,7 @@ Art. 22
 Si les travaux projetés procurent une augmentation immédiate de valeur au
 restant de la propriété, cette plus-value sera prise en considération dans la
 fixation de l'indemnité.
-
-710.1
--5Art. 23
+Art. 23
 Les contraventions, plantations et améliorations faites après l'avis officiel ou
 notoire de l'expropriation, dans le but évident d'obtenir une indemnité plus
 élevée, ne donnent lieu à aucun dédommagement.
@@ -232,7 +237,9 @@ concurrence, au créancier hypothécaire, pour être imputé sur sa créance.
 Art. 29
 Le créancier hypothécaire est tenu d'accepter l'indemnité, même dans le cas où
 elle ne couvrirait pas la totalité de sa créance.
-Art. 30
+
+710.1
+-6Art. 30
 Les réclamations de cette nature et autres actions sur l'immeuble requis ne
 peuvent empêcher l'expropriation, ni en suspendre les effets. Les droits des
 tiers restent réservés jusqu'à décision de l'autorité compétente.
@@ -245,9 +252,7 @@ l'expropriation est déclarée par une décision motivée du Conseil d'Etat.
 2
 L'autorité compétente prend les mesures conservatoires pour que la prise de
 possession provisoire ne puisse préjudicier en rien à la fixation de l'indemnité.
-
-710.1
--6Art. 32
+Art. 32
 Le requérant peut, avant la prise de possession, renoncer à l'expropriation, à
 charge par lui de tenir compte des dommages et frais occasionnés.
 Art. 33
@@ -278,21 +283,30 @@ Le président du Grand Conseil: J.-B. Graven
 Les secrétaires: L. Pottier, P.-L. In-Albon
 Promulgué par le Conseil d'Etat à Sion, le 3 décembre 1887 pour entrer en
 vigueur le 1er janvier 1888.
-Intitulé et modifications
 
-Publication
-
+710.1
+-7Intitulé et modifications
 L concernant les expropriations
 pour cause
 d'utilité publique du 1 er décembre 1887
-RO/VS 1887, 270
 1
 L modifiant la L sur les routes du 2 octobre 1991:
 n.t.: art. 5
-RO/VS 1992, 41
+2
+modification du 16 mars 2006: art. 2
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
 
 Entrée en
 vigueur
+
+RO/VS 1887, 270
+
 1.1.1888
+
+RO/VS 1992, 41
+BO No 13/2006
+
 1.1.1993
+15.7.2006
