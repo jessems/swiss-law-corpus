@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "1997-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/19970910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-19970910-it-pdf-a.pdf"
+version: "2006-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20060720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20060720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 13 giugno 19962
 Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996
 Entrata in vigore per la Svizzera il 10 settembre 1997
 
-(Stato 25 novembre 2003)
+(Stato 29 agosto 2006)
 
 Le Parti alla presente Convenzione,
 consapevoli delle reciproche incidenze delle attività economiche e delle loro conseguenze sull’ambiente,
@@ -30,7 +30,8 @@ risolute ad intensificare la cooperazione internazionale nel settore della valut
 dell’impatto ambientale soprattutto in un contesto transfrontaliero,
 consapevoli della necessità e dell’importanza di elaborare una politica di natura
 anticipatoria e di prevenire, attenuare e tenere sotto controllo ogni impatto pregiudizievole importante per l’ambiente in generale, soprattutto in un contesto transfrontaliero,
-richiamando le disposizioni pertinenti dello Statuto del 26 giugno 19453 delle Nazioni Unite, la Dichiarazione della Conferenza delle Nazioni Unite sull’ambiente
+richiamando le disposizioni pertinenti dello Statuto del 26 giugno 19453 delle
+Nazioni Unite, la Dichiarazione della Conferenza delle Nazioni Unite sull’ambiente
 (Conferenza di Stoccolma), l’Atto finale della Conferenza sulla sicurezza e la cooperazione in Europa (CSCE) ed i documenti di chiusura delle Riunioni di Madrid e
 Vienna dei delegati degli Stati che hanno partecipato alla CSCE,
 notando con soddisfazione i provvedimenti che gli Stati stanno adottando affinché la
@@ -45,7 +46,7 @@ contesto transfrontaliero,
 
 RU 2003 4093; FF 1995 IV 392
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell'ediz. franc. della
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
 RU 2003 4091
@@ -114,7 +115,8 @@ Art. 2
 l’espressione «pubblico» indica una o più persone fisiche o giuridiche.
 Disposizioni generali
 
-1. Le Parti adottano, individualmente o insieme, ogni misura appropriata ed efficace per prevenire, ridurre e combattere un impatto transfrontaliero pregiudizievole
+1. Le Parti adottano, individualmente o insieme, ogni misura appropriata ed efficace
+per prevenire, ridurre e combattere un impatto transfrontaliero pregiudizievole
 importante che potrebbe derivare all’ambiente da attività previste.
 2. Ciascuna Parte adotta i provvedimenti giuridici, amministrativi o altri, necessari
 per attuare le disposizioni della presente Convenzione, compresa, per quanto riguarda le attività previste figuranti sulla lista contenuta nell’appendice I che possono
@@ -128,8 +130,8 @@ lista contenuta nell’appendice I, suscettibile di avere un impatto pregiudizie
 transfrontaliero importante.
 4. La Parte di origine vigila, in conformità con le disposizioni della presente Convenzione, affinché ogni attività proposta figurante sulla lista contenuta all’appendice I, suscettibile di avere un impatto transfrontaliero pregiudizievole importante,
 sia notificata alle Parti colpite.
-5. Le Parti interessate, su iniziativa di una qualsiasi di loro, iniziano un dibattito
-per sapere se una o più delle attività previste che non figurano nella lista contenuta
+5. Le Parti interessate, su iniziativa di una qualsiasi di loro, iniziano un dibattito per
+sapere se una o più delle attività previste che non figurano nella lista contenuta
 nell’Appendice I possono avere un impatto pregiudizievole transfrontaliero importante e devono pertanto essere trattate come se fossero iscritte su detta lista. Se le
 Parti convengono dell’opportunità di procedere in tal modo, l’attività o le attività in
 questione saranno trattate in tal modo. L’Appendice III contiene direttive generali
@@ -148,9 +150,11 @@ ambientale nelle politiche, piani e programmi.
 
 Protezione dell'equilibrio ecologico
 
-8. Le disposizioni della presente Convenzione non pregiudicano il diritto delle
-Parti di applicare a livello nazionale le leggi, i regolamenti, le disposizioni amministrative o le prassi legali ammesse miranti a tutelare le informazioni la cui divulgazione potrebbe essere pregiudizievole al segreto industriale e commerciale o alla
-sicurezza nazionale.
+8. Le disposizioni della presente Convenzione non pregiudicano il diritto delle Parti
+di applicare a livello nazionale le leggi, i regolamenti, le disposizioni amministrative
+o le prassi legali ammesse miranti a tutelare le informazioni la cui divulgazione
+potrebbe essere pregiudizievole al segreto industriale e commerciale o alla sicurezza
+nazionale.
 9. Le disposizioni della presente Convenzione non pregiudicano il diritto di ciascuna Parte di applicare, in base ad un accordo bilaterale o multilaterale, se del caso,
 provvedimenti più rigorosi di quelli previsti nella presente Convenzione.
 10. Le disposizioni della presente Convenzione non pregiudicano gli obblighi che
@@ -160,13 +164,11 @@ Art. 3
 
 Notifica
 
-1. Se un’attività prevista iscritta sulla lista che figura nell’Appendice I è suscettibile di avere un impatto transfrontaliero pregiudizievole importante, la Parte di origine, in vista di procedere a consultazioni sufficienti ed efficaci come previsto
-dall’articolo 5, ne dà notifica ad ogni Parte che potrebbe a suo avviso essere colpita,
-non appena possibile e al più tardi quanto detta Parte dà avviso pubblico di tale
-attività.
-2.
-
-La notifica contiene in particolare:
+1. Se un’attività prevista iscritta sulla lista che figura nell’Appendice I è suscettibile
+di avere un impatto transfrontaliero pregiudizievole importante, la Parte di origine,
+in vista di procedere a consultazioni sufficienti ed efficaci come previsto dall’articolo 5, ne dà notifica ad ogni Parte che potrebbe a suo avviso essere colpita, non
+appena possibile e al più tardi quanto detta Parte dà avviso pubblico di tale attività.
+2. La notifica contiene in particolare:
 a)
 
 informazioni sull’attività prevista, compresa ogni informazione disponibile
@@ -182,32 +184,31 @@ l’indicazione di una scadenza ragionevole per la comunicazione di una risposta
 natura dell’attività proposta.
 
 Possono essere incluse le informazioni di cui al paragrafo 5 del presente articolo.
-3. La Parte colpita risponde alla Parte di origine nel termine specificato nella
-notifica per accusare ricezione di quest’ultima e indica se essa intende partecipare
-alla procedura di valutazione dell’impatto ambientale.
-4. Se la Parte colpita fa sapere che non ha intenzione di partecipare alla procedura
-di valutazione dell’impatto ambientale, oppure se non risponde entro il termine
-specificato nella notifica, le norme dei paragrafi 5 a 8 del presente articolo e quelle
-degli articoli 4 a 7 non si applicano. In tal caso, non è pregiudicato il diritto della
-Parte di origine di determinare se essa deve procedere ad una valutazione dell’impatto ambientale in base alla sua normativa e alla sua prassi nazionale.
+3. La Parte colpita risponde alla Parte di origine nel termine specificato nella notifica per accusare ricezione di quest’ultima e indica se essa intende partecipare alla
+procedura di valutazione dell’impatto ambientale.
+4. Se la Parte colpita fa sapere che non ha intenzione di partecipare alla procedura di
+valutazione dell’impatto ambientale, oppure se non risponde entro il termine specificato nella notifica, le norme dei paragrafi 5 a 8 del presente articolo e quelle degli
+articoli 4 a 7 non si applicano. In tal caso, non è pregiudicato il diritto della Parte di
+origine di determinare se essa deve procedere ad una valutazione dell’impatto ambientale in base alla sua normativa e alla sua prassi nazionale.
 5. Nel ricevere la risposta della Parte colpita che indica il suo intento di partecipare
 alla procedura di valutazione dell’impatto ambientale, la Parte di origine comunica
 alla Parte colpita, qualora essa non lo abbia ancora fatto:
-a)
 
 4
+
+a)
 
 informazioni pertinenti relative alla procedura di valutazione dell’impatto
 ambientale con uno scadenziario per la comunicazione di osservazioni;
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
-
 b)
-
-0.814.06
 
 informazioni pertinenti sull’attività prevista e sull’impatto transfrontaliero
 pregiudizievole importante che potrebbe avere.
+
+Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+
+0.814.06
 
 6. La Parte colpita comunica alla Parte di origine, a richiesta di quest’ultima, ogni
 informazione che può ragionevolmente essere ottenuta, concernente l’ambiente
@@ -249,14 +250,14 @@ dell’impatto ambientale
 
 Dopo aver raccolto la documentazione sulla valutazione dell’impatto ambientale, la
 Parte di origine inizia senza eccessivo indugio consultazioni con la Parte colpita,
+concernenti in particolar modo l’impatto transfrontaliero che l’attività prevista
+potrebbe avere ed i provvedimenti atti a consentire di ridurre questo impatto o eliminarlo. Le consultazioni possono vertere:
 5
 
 0.814.06
 
 Protezione dell'equilibrio ecologico
 
-concernenti in particolar modo l’impatto transfrontaliero che l’attività prevista
-potrebbe avere ed i provvedimenti atti a consentire di ridurre questo impatto o eliminarlo. Le consultazioni possono vertere:
 a)
 
 su possibili alternative, compresa una «opzione zero», nonché su misure che
@@ -279,7 +280,8 @@ Art. 6
 
 Decisione definitiva
 
-1. Le Parti vigilano affinché all’atto di prendere una decisione definitiva sull’attività prevista, siano debitamente presi in considerazione i risultati della valutazione
+1. Le Parti vigilano affinché all’atto di prendere una decisione definitiva sull’attività
+prevista, siano debitamente presi in considerazione i risultati della valutazione
 dell’impatto ambientale, compresa la documentazione sulla valutazione dell’impatto
 ambientale e le osservazioni ricevute in merito in conformità con il paragrafo 8
 dell’articolo 3 e del paragrafo 2 dell’articolo 4, come pure l’esito delle consultazioni
@@ -287,8 +289,8 @@ di cui all’articolo 5.
 2. La Parte di origine comunica alla Parte colpita la decisione definitiva adottata
 riguardo all’attività prevista nonché i motivi e le considerazioni sulle quali essa è
 fondata.
-3. Qualora informazioni complementari su un impatto transfrontaliero importante
-di un’attività prevista, che non erano note nel momento in cui una decisione è stata
+3. Qualora informazioni complementari su un impatto transfrontaliero importante di
+un’attività prevista, che non erano note nel momento in cui una decisione è stata
 presa su questa attività e che avrebbero potuto influire sensibilmente su tale decisione, giungano a conoscenza di una Parte interessata prima che abbiano inizio i lavori
 relativi a tale attività, la Parte in questione ne informa immediatamente l’altra Parte
 (o le altre Parti) interessata(e). Qualora una delle Parti interessate lo richieda, avranno luogo consultazioni per determinare se la decisione deve essere riesaminata.
@@ -301,14 +303,14 @@ deve essere effettuata un’analisi successiva al progetto, ed in caso affermati
 deve esserne la portata, in considerazione dell’impatto transfrontaliero pregiudizievole importante che l’attività che è stata oggetto di una valutazione dell’impatto
 ambientale in conformità con la presente Convenzione può avere. Ogni analisi
 successiva al progetto dovrà includere, in particolar modo, il monitoraggio dell’attività e la determinazione di ogni impatto transfrontaliero pregiudizievole. Tali funzioni possono essere svolte in vista di conseguire gli obiettivi enumerati all’Appendice V.
+2. Se, dato l’esito dell’analisi successiva al progetto, la Parte di origine o la Parte
+colpita ha ragionevoli motivi di ritenere che l’attività prevista ha un impatto transfrontaliero pregiudizievole importante o se l’esito di tale analisi ha rivelato elementi
 6
 
 Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
 
 0.814.06
 
-2. Se, dato l’esito dell’analisi successiva al progetto, la Parte di origine o la Parte
-colpita ha ragionevoli motivi di ritenere che l’attività prevista ha un impatto transfrontaliero pregiudizievole importante o se l’esito di tale analisi ha rivelato elementi
 che potrebbero dar luogo a tale impatto, essa ne informa immediatamente l’altra
 Parte. Le Parti interessate intraprendono in tal caso consultazioni sui provvedimenti
 da adottare per diminuire tale impatto o eliminarlo.
@@ -364,6 +366,8 @@ La prima riunione delle Parti è convocata al massimo un anno dopo la data di en
 in vigore della presente Convenzione. Successivamente le Parti si riuniscono in ogni
 altro momento che esse ritengono necessario in una delle loro riunioni o qualora una
 di loro ne faccia domanda per iscritto, sotto riserva che tale domanda sia appoggiata
+da almeno un terzo delle Parti entro sei mesi dalla sua comunicazione a tali Parti da
+parte del Segretariato.
 
 7
 
@@ -371,10 +375,7 @@ di loro ne faccia domanda per iscritto, sotto riserva che tale domanda sia appog
 
 Protezione dell'equilibrio ecologico
 
-da almeno un terzo delle Parti entro sei mesi dalla sua comunicazione a tali Parti da
-parte del Segretariato.
-2. Le Parti seguono costantemente l’attuazione della presente Convenzione e,
-tenendo ben presente questo obiettivo:
+2. Le Parti seguono costantemente l’attuazione della presente Convenzione e, tenendo ben presente questo obiettivo:
 a)
 
 verificano le loro politiche e le loro iniziative metodologiche nell’ambito
@@ -407,12 +408,10 @@ prendono in considerazione ed intraprendono ogni altra azione che potrebbe
 rivelarsi necessaria ai fini della presente Convenzione.
 
 Art. 12
-1.
 
 Diritto di voto
 
-Le Parti alla presente Convenzione hanno ciascuna un voto.
-
+1. Le Parti alla presente Convenzione hanno ciascuna un voto.
 2. Salvo quanto disposto dal paragrafo 1 del presente articolo, le organizzazioni di
 integrazione economica regionale dispongono, nei settori di loro competenza, per
 esercitare il loro diritto di voto, di un numero di voti pari al numero dei loro Stati
@@ -435,19 +434,18 @@ c)
 esercita ogni altra funzione che possa esser prevista nella presente Convenzione o che le Parti possano assegnarli.
 
 Art. 14
-1.
-8
 
 Emendamenti alla Convenzione
 
-Ogni Parte può proporre emendamenti alla presente Convenzione.
+1. Ogni Parte può proporre emendamenti alla presente Convenzione.
+2. Le proposte di emendamento sono sottoposte per scritto al Segretariato che le
+comunica a tutte le Parti. Esse sono esaminate dalle Parti nella riunione successiva a
+8
 
 Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
 
 0.814.06
 
-2. Le proposte di emendamento sono sottoposte per scritto al Segretariato che le
-comunica a tutte le Parti. Esse sono esaminate dalle Parti nella riunione successiva a
 condizione che il Segretariato le abbia distribuite loro con un anticipo di almeno
 novanta giorni.
 3. Le Parti non lesinano alcuno sforzo per pervenire ad un accordo per consenso
@@ -472,8 +470,8 @@ Composizione delle controversie
 
 1. Se una controversia sorge tra due o più Parti per quanto riguarda l’interpretazione o l’applicazione della presente Convenzione, queste Parti ricercano una soluzione negoziale o con ogni altro metodo di composizione delle controversie da esse
 ritenuto accettabile.
-2. Nel firmare, ratificare, accettare, approvare la presente Convenzione o aderirvi,
-o in qualsiasi successivo momento, una Parte può comunicare per iscritto al Depositario che per le controversie che non sono state composte secondo il paragrafo 1 del
+2. Nel firmare, ratificare, accettare, approvare la presente Convenzione o aderirvi, o
+in qualsiasi successivo momento, una Parte può comunicare per iscritto al Depositario che per le controversie che non sono state composte secondo il paragrafo 1 del
 presente articolo, essa accetta di considerare come obbligatorie una delle seguenti
 modalità di soluzione, o entrambe, nelle sue relazioni con ogni Parte che accetti lo
 stesso obbligo:
@@ -489,18 +487,18 @@ arbitrato, in conformità con la procedura definita all’Appendice VII.
 delle controversie di cui al paragrafo 2 del presente articolo, la controversia può
 essere sottoposta soltanto alla Corte internazionale di giustizia, a meno che le Parti
 non convengano diversamente.
-
-9
-
-0.814.06
 Art. 16
-
-Protezione dell'equilibrio ecologico
 
 Firma
 
 La presente Convenzione è aperta alla firma degli Stati membri della Commissione
 economica per l’Europa nonché degli Stati dotati di statuto consultivo presso la
+9
+
+0.814.06
+
+Protezione dell'equilibrio ecologico
+
 Commissione economica per l’Europa, in virtù del paragrafo 8 della Risoluzione 36
 (IV) del Consiglio economico e sociale del 28 marzo 1947, e delle Organizzazioni
 d’integrazione economica regionale costituite da Stati sovrani membri della Commissione economica per l’Europa che hanno delegato loro la competenza per le
@@ -537,17 +535,16 @@ data del deposito del sedicesimo strumento di ratifica, di accettazione, di appr
 2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da
 un’organizzazione d’integrazione economica regionale non sarà considerato come
 aggiuntivo a quelli depositati dagli Stati membri di tale Organizzazione.
-
+3. Nei confronti di ciascuno Stato o Organizzazione di cui all’articolo 16, che
+ratifica, accetta o approva la presente Convenzione o vi aderisce dopo il deposito del
+sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, la
+presente Convenzione entra in vigore il novantesimo giorno successivo alla data di
 10
 
 Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
 
 0.814.06
 
-3. Nei confronti di ciascuno Stato o Organizzazione di cui all’articolo 16, che
-ratifica, accetta o approva la presente Convenzione o vi aderisce dopo il deposito del
-sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, la
-presente Convenzione entra in vigore il novantesimo giorno successivo alla data di
 deposito, da parte di detto Stato o di detta Organizzazione, del suo strumento di
 ratifica, di accettazione, di approvazione o di adesione.
 Art. 19
@@ -590,7 +587,8 @@ uguale o superiore a 300 megawatt e centrali nucleari ed altri reattori nucleari
 eccezione degli impianti di ricerca per la produzione e la conversione di materie
 fissili e di materie fertili la cui potenza massima non eccede un kilowatt di carico
 termico continuo).
-3. Impianti destinati unicamente alla produzione o all’arricchimento di combustibili nucleari, al trattamento di combustibili nucleari irradiati o allo stoccaggio,
+3. Impianti destinati unicamente alla produzione o all’arricchimento di combustibili
+nucleari, al trattamento di combustibili nucleari irradiati o allo stoccaggio,
 all’eliminazione e al trattamento di rifiuti radioattivi.
 4. Grandi impianti per l’elaborazione primaria della ghisa e dell’acciaio e per le
 produzioni di metalli non ferrosi.
@@ -598,26 +596,22 @@ produzioni di metalli non ferrosi.
 amianto e di prodotti contenenti amianto: per i prodotti in amianto-cemento, impianti che producono più di 20 000 tonnellate di prodotti finiti l’anno, per i materiali di
 frizione, impianti che producono oltre 50 tonnellate di prodotti finiti l’anno e per
 altre utilizzazioni dell’amianto, impianti che utilizzano oltre 200 tonnellate di amianto l’anno.
-6.
-
-Impianti chimici integrati.
-
-7. Costruzione di autostrade4, di strade espresse5 (superstrade) e di linee ferroviarie per il traffico ferroviario a lunga distanza nonché di aeroporti muniti di una pista
+6. Impianti chimici integrati.
+7. Costruzione di autostrade4, di strade espresse5 (superstrade) e di linee ferroviarie
+per il traffico ferroviario a lunga distanza nonché di aeroporti muniti di una pista
 principale di lunghezza pari o superiore a 2100 metri.
-8.
-
-Oleodotti e gasodotti di grande sezione.
-
+8. Oleodotti e gasodotti di grande sezione.
 9. Porti commerciali nonché vie d’acqua interne e porti fluviali che consentano il
 passaggio di navi oltre 1350 tonnellate.
-10. Impianti di eliminazione di rifiuti: incenerimento, trattamento chimico o scarico di rifiuti tossici e pericolosi.
+10. Impianti di eliminazione di rifiuti: incenerimento, trattamento chimico o scarico
+di rifiuti tossici e pericolosi.
 4
 
 5
 
 12
 
-Per «autostrada» si intende una strada specialmente progettata e costruita per la
+Per: «autostrada», si intende una strada specialmente progettata e costruita per la
 circolazione automobilistica, dalla quale l’accesso alle proprietà confinanti non è
 consentito e che:
 a) tranne che in determinati punti o in via provvisoria, è costituita, per i due sensi della
@@ -625,35 +619,23 @@ circolazione, da carreggiate distinte separate l’una dall’altra da una stris
 non destinata alla circolazione, o in via eccezionale, da altri mezzi;
 b) non incrocia a livello né strada, né linea ferroviaria o tramvia, né sentiero pedonale;
 c) è specificamente segnalata come autostrada.
-L’espressione «strada espressa (superstrada)» indica una strada riservata alla circolazione
-automobilistica, accessibile unicamente per mezzo di svincoli o incroci regolamentati e
+L’espressione: «strada espressa (superstrada)», indica una strada riservata alla circolazione automobilistica, accessibile unicamente per mezzo di svincoli o incroci regolamentati e
 sulla quale è vietato in particolare sostare e stazionare sulla carreggiata.
 
 Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
 
-11.
-
 0.814.06
 
-Grandi dighe e serbatoi.
-
+11. Grandi dighe e serbatoi.
 12. Lavori di incanalamento di acque sotterranee qualora il volume annuo di acqua
 da incanalare raggiunga o superi 10 milioni di metri cubi.
 13. Impianti per la fabbricazione di carta e di pasta da carta che producano almeno
 200 tonnellate seccate all’aria al giorno.
 14. Sfruttamento minerario su grande scala, estrazione e trattamento in loco di
 minerali metallici o di carbone.
-15.
-
-Produzione di idrocarburi in mare.
-
-16.
-
-Grandi impianti di stoccaggio di prodotti petroliferi, petrolchimici e chimici.
-
-17.
-
-Disboscamento di grandi superfici.
+15. Produzione di idrocarburi in mare.
+16. Grandi impianti di stoccaggio di prodotti petroliferi, petrolchimici e chimici.
+17. Disboscamento di grandi superfici.
 
 13
 
@@ -769,9 +751,8 @@ presidente della Commissione d’inchiesta. Quest’ultimo non deve essere citta
 una delle parti alla procedura d’inchiesta né avere la sua residenza abituale sul
 territorio di una di queste parti, né essere al servizio di una di esse o aver già trattato
 il caso in questione a qualsiasi altro titolo.
-3. Se, entro due mesi dalla nomina del secondo esperto, il presidente della Commissione d’inchiesta non è stato ancora designato, il Segretario esecutivo della
-Commissione economica per l’Europa procede, a richiesta di una o dell’altra parte,
-alla sua nomina entro un successivo periodo di due mesi.
+3. Se, entro due mesi dalla nomina del secondo esperto, il presidente della Commissione d’inchiesta non è stato ancora designato, il Segretario esecutivo della Commissione economica per l’Europa procede, a richiesta di una o dell’altra parte, alla sua
+nomina entro un successivo periodo di due mesi.
 4. Se entro un mese dalla ricezione della notifica indirizzata dal Segretariato, una
 delle parti alla procedura d’inchiesta non nomina un esperto, l’altra parte può informare il Segretario esecutivo della Commissione economica per l’Europa, che nominerà il presidente della Commissione d’inchiesta entro un successivo periodo di due
 mesi. All’atto della sua nomina il presidente della Commissione d’inchiesta chiede
@@ -779,10 +760,7 @@ alla parte che non ha nominato un esperto di provvedere alla sua designazione en
 un mese. Trascorso questo termine, il Presidente ne informa il Segretario esecutivo
 della Commissione economica per l’Europa che provvederà a questa nomina entro
 un ulteriore periodo di due mesi.
-5.
-
-La Commissione d’inchiesta stabilisce il suo regolamento interno.
-
+5. La Commissione d’inchiesta stabilisce il suo regolamento interno.
 6. La Commissione d’inchiesta può adottare ogni provvedimento necessario al fine
 dell’esercizio delle sue funzioni.
 7. Le Parti alla procedura d’inchiesta facilitano il compito della Commissione
@@ -821,8 +799,9 @@ adottate a maggioranza dei voti dei suoi membri. Il parere definitivo della Comm
 13. La Commissione d’inchiesta pronuncia il suo parere definitivo entro due mesi
 dalla data alla quale è stata istituita a meno che non ritenga necessario prolungare
 questo periodo per una durata che non dovrebbe superare due mesi.
-14. Il parere definitivo della Commissione d’inchiesta è basato su principi scientifici riconosciuti. La Commissione d’inchiesta comunica il suo parere definitivo alle
-parti alla procedura d’inchiesta ed al Segretariato.
+14. Il parere definitivo della Commissione d’inchiesta è basato su principi scientifici
+riconosciuti. La Commissione d’inchiesta comunica il suo parere definitivo alle parti
+alla procedura d’inchiesta ed al Segretariato.
 
 17
 
@@ -861,9 +840,7 @@ Appendice VI
 Elementi della cooperazione bilaterale e multilaterale
 1. Le Parti interessate possono, se del caso, concordare intese istituzionali o ampliare la portata delle intese istituzionali esistenti nell’ambito di accordi bilaterali e
 multilaterali al fine di dare pieno effetto alla presente Convenzione.
-2.
-
-Gli accordi bilaterali o multilaterali o altre intese possono prevedere:
+2. Gli accordi bilaterali o multilaterali o altre intese possono prevedere:
 a)
 
 ogni criterio addizionale per l’attuazione della presente Convenzione, in
@@ -932,42 +909,42 @@ sua designazione il Presidente del Tribunale arbitrale chiede alla parte che non
 nominato un arbitro di provvedere entro due mesi. Allo scadere di questo termine, il
 Presidente ne informa il Segretario esecutivo della Commissione economica per
 l’Europa, che procede a detta nomina entro un successivo periodo di due mesi.
-5. Il Tribunale pronuncia la sua sentenza in conformità con il diritto internazionale
-e le disposizioni della presente Convenzione.
+5. Il Tribunale pronuncia la sua sentenza in conformità con il diritto internazionale e
+le disposizioni della presente Convenzione.
 6. Ogni tribunale arbitrale costituito in applicazione delle presenti disposizioni
 stabilisce la sua procedura.
 7. Le decisioni del Tribunale arbitrale, sia sulle questioni di procedura che per
 quanto riguarda il merito, sono adottate alla maggioranza dei suoi membri.
-8. Il Tribunale può adottare ogni provvedimento necessario al fine di stabilire i
-fatti.
+8. Il Tribunale può adottare ogni provvedimento necessario al fine di stabilire i fatti.
 9. Le parti alla controversia agevolano il compito del Tribunale arbitrale ed in
 particolare, con tutti i mezzi a loro disposizione, esse:
-a)
 
 20
+
+a)
 
 forniscono al Tribunale tutti i documenti, le agevolazioni e le informazioni
 pertinenti;
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
-
 b)
-
-0.814.06
 
 lo mettono in grado, ove necessario, di citare testimoni o esperti e di raccogliere la loro testimonianza.
 
+Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+
+0.814.06
+
 10. Le parti e gli arbitri proteggono il segreto di ogni informazione che essi ricevono a titolo riservato durante la procedura di arbitrato.
-11. Il Tribunale arbitrale può, a richiesta di una delle parti, raccomandare ad interim provvedimenti conservativi.
+11. Il Tribunale arbitrale può, a richiesta di una delle parti, raccomandare ad interim
+provvedimenti conservativi.
 12. Se una delle parti alla controversia non si presenta dinnanzi al Tribunale arbitrale o non fa valere i suoi mezzi di difesa, l’altra parte può chiedere al Tribunale di
 proseguire la procedura e di rendere la sentenza definitiva. Il fatto che una parte non
 si presenti o non faccia valere i suoi mezzi di difesa non impedisce lo svolgimento
 della procedura. Prima di pronunciare la sentenza definitiva, il Tribunale arbitrale
 deve accertarsi che il ricorso sia fondato de facto e de jure.
-13. Il Tribunale arbitrale può giudicare e decidere controricorsi direttamente
-connessi all’oggetto della controversia.
-14. A meno che il Tribunale arbitrale non decida diversamente in considerazione
-di particolari circostanze del caso, le sue spese, compresi gli emolumenti dei suoi
+13. Il Tribunale arbitrale può giudicare e decidere controricorsi direttamente connessi all’oggetto della controversia.
+14. A meno che il Tribunale arbitrale non decida diversamente in considerazione di
+particolari circostanze del caso, le sue spese, compresi gli emolumenti dei suoi
 membri, sono sostenuti a parti uguali dalle parti alla controversia. Il Tribunale
 conserva una nota di tutte le sue spese e fornisce un estratto finale alle parti.
 15. Ogni Parte alla presente Convenzione che ha, nei confronti dell’oggetto della
@@ -976,8 +953,9 @@ Tribunale.
 16. Il Tribunale arbitrale pronuncia la sua sentenza cinque mesi dopo la data alla
 quale è stato istituito, a meno che non ritenga necessario prolungare questo termine
 per una durata non superiore a cinque mesi.
-17. La sentenza del Tribunale arbitrale è accompagnata da un esposto delle motivazioni. Essa è definitiva e obbligatoria per tutte le Parti alla controversia. Il Tribunale arbitrale la comunica alle parti alla controversia ed al Segretariato.
-Quest’ultimo trasmette le informazioni ricevute a tutte le parti alla presente Convenzione.
+17. La sentenza del Tribunale arbitrale è accompagnata da un esposto delle motivazioni. Essa è definitiva e obbligatoria per tutte le Parti alla controversia. Il Tribunale
+arbitrale la comunica alle parti alla controversia ed al Segretariato. Quest’ultimo
+trasmette le informazioni ricevute a tutte le parti alla presente Convenzione.
 18. Ogni controversia tra le Parti riguardo all’interpretazione o all’esecuzione della
 sentenza può essere sottoposta da una delle parti al Tribunale arbitrale che ha pronunciato tale sentenza oppure, se quest’ultimo non può esserne investito, ad un altro
 Tribunale a tal fine istituito nella stessa maniera del primo.
@@ -988,7 +966,7 @@ Tribunale a tal fine istituito nella stessa maniera del primo.
 
 Protezione dell'equilibrio ecologico
 
-Campo di applicazione della convenzione il 22 agosto 2003
+Campo d’applicazione il 20 luglio 20066
 Stati partecipanti
 
 Ratifica
@@ -998,6 +976,7 @@ Albania
 Armenia
 Austria*
 Azerbaigian
+Belarus
 Belgio
 Bulgaria*
 Canada*
@@ -1009,20 +988,20 @@ Groenlandia
 Isole Faeröer
 Estonia
 Finlandia
-Francia*
+Francia* **
 Germania
 Grecia
-Irlanda*
-Italia*
-Kazakistan
+Irlanda**
+Italia**
+Kazakstan
 Kirghizistan
 Lettonia
 Liechtenstein*
 Lituania
-Lussemburgo*
+Lussemburgo**
 Macedonia
 Moldova
-Norvegia*
+Norvegia**
 Paesi Bassi* a
 Polonia
 Portogallo
@@ -1033,13 +1012,12 @@ Isola di Man
 Jersey
 Repubblica Cecab
 Romania
-Slovacchiac
-Slovenia
 
 4 ottobre
 21 febbraio
 27 luglio
 25 marzo
+10 novembre
 2 luglio
 12 maggio
 13 maggio
@@ -1075,8 +1053,8 @@ Slovenia
 10 ottobre
 26 febbraio
 29 marzo
-19 novembre
-5 agosto
+
+6
 
 22
 
@@ -1086,6 +1064,7 @@ Entrata in vigore
 1997 A
 1994
 1999
+2005
 1999
 1995
 1998
@@ -1121,64 +1100,91 @@ Entrata in vigore
 1997
 2001
 2001
-1999
-1998 A
 
-10 settembre 1997
-10 settembre 1997
-10 settembre 1997
+10 settembre
+10 settembre
+10 settembre
 23 giugno
-1999
-30 settembre 1999
-10 settembre 1997
+8 febbraio
+30 settembre
+10 settembre
 11 agosto
-1998
 20 luglio
-2000
-10 settembre 1997
-10 settembre 1997
-10 settembre 1997
-12 dicembre 2001
-12 dicembre 2001
+10 settembre
+10 settembre
+10 settembre
+12 dicembre
+12 dicembre
 24 luglio
-2001
-10 settembre 1997
-13 settembre 2001
-6 novembre 2002
+10 settembre
+13 settembre
+6 novembre
 25 maggio
-1998
 23 ottobre
-2002
-10 settembre 1997
+10 settembre
 11 aprile
-2001
 30 luglio
-2001
-29 novembre 1998
+29 novembre
 7 ottobre
-1998
 11 aprile
-2001
-10 settembre 1997
-29 novembre 1999
-10 settembre 1997
-10 settembre 1997
-10 settembre 1997
-10 settembre 1997
+10 settembre
+29 novembre
+10 settembre
+10 settembre
+10 settembre
+10 settembre
 5 luglio
-2000
-8 gennaio 1998
-8 gennaio 1998
-8 gennaio 1998
-8 gennaio 1998
-8 gennaio 1998
+8 gennaio
+8 gennaio
+8 gennaio
+8 gennaio
+8 gennaio
 27 maggio
-2001
 27 giugno
-2001
-17 febbraio
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+1997
+1997
+1997
+1999
+2006
+1999
+1997
+1998
 2000
-3 novembre 1998
+1997
+1997
+1997
+2001
+2001
+2001
+1997
+2001
+2002
+1998
+2002
+1997
+2001
+2001
+1998
+1998
+2001
+1997
+1999
+1997
+1997
+1997
+1997
+2000
+1998
+1998
+1998
+1998
+1998
+2001
+2001
 
 Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
 
@@ -1187,56 +1193,63 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Spagna*
-Svezia*
+Slovacchiac
+Slovenia
+Spagna**
+Svezia**
 Svizzera
 Ucraina
 Ungheria
 
+19 novembre
+5 agosto
 10 settembre
 24 gennaio
 16 settembre
 20 luglio
 11 luglio
 
-*
-
-a
-b
-c
-
 0.814.06
 
 Entrata in vigore
 
+1999
+1998 A
 1992
 1992
 1996 A
 1999
 1997
 
+17 febbraio
+3 novembre
 10 settembre
 10 settembre
 10 settembre
 18 ottobre
 9 ottobre
 
+2000
+1998
 1997
 1997
 1997
 1999
 1997
 
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
+* Riserve e dichiarazioni.
+** Obiezioni.
+
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi inglesi possono
 essere consultati sul sito internet della Commissione economica delle Nazioni Unite per
 l’Europa (UNECE):
-http://www.unece.org/env/eia/convratif.html oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Per il Regno in Europa.
-30.9.1993: successione alla firma della Cecoslovacchia che aveva firmato
-la Convenzione il 30.8.1991.
-28.5.1993: successione alla firma della Cecoslovacchia che aveva firmato
-la Convenzione il 30.8.1991.
+http://www.unece.org/env/eia/convratif.html oppure ottenuti presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Per il Regno in Europa.
+b 30.9.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
+30.8.1991.
+c 28.5.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
+30.8.1991.
 
 23
 

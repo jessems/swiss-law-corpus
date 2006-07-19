@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "1997-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/19970910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-19970910-de-pdf-a.pdf"
+version: "2006-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20060720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20060720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 25. November 2003)
+(Stand am 29. August 2006)
 
 Die Parteien dieses Übereinkommens,
 in Anbetracht der Wechselbeziehung zwischen wirtschaftlichen Aktivitäten und
@@ -119,7 +119,8 @@ Allgemeine Bestimmungen
 
 1. Die Parteien ergreifen einzeln oder gemeinsam alle zweckmässigen und wirksamen Massnahmen zur Verhütung, Reduzierung und Bekämpfung von erheblichen,
 grenzüberschreitenden nachteiligen Auswirkungen eines Vorhabens.
-2. Jede Partei ergreift die erforderlichen rechtlichen, administrativen oder sonstigen Massnahmen zur Durchführung dieses Übereinkommens; dazu gehört bei den in
+2. Jede Partei ergreift die erforderlichen rechtlichen, administrativen oder sonstigen
+Massnahmen zur Durchführung dieses Übereinkommens; dazu gehört bei den in
 Anhang I aufgeführten Vorhaben, die wahrscheinlich erhebliche, grenzüberschreitende nachteilige Auswirkungen zur Folge haben, die Schaffung eines Verfahrens
 zur UVP, das eine Beteiligung der Öffentlichkeit sowie die Ausarbeitung der in
 Anhang II beschriebenen Dokumentation zur UVP gestattet.
@@ -141,8 +142,9 @@ zum Schutz von Informationen anzuwenden, deren Weitergabe der Wahrung von
 Geschäftsgeheimnissen oder der nationalen Sicherheit abträglich wäre.
 9. Dieses Übereinkommen berührt nicht das Recht einzelner Parteien, strengere als
 die in diesem Übereinkommen festgelegten Massnahmen zu ergreifen, gegebenenfalls durch bi- oder multilaterale Übereinkünfte.
-10. Dieses Übereinkommen berührt nicht die völkerrechtlichen Verpflichtungen
-der Parteien in Bezug auf Projekte, die grenzüberschreitende Auswirkungen tatsächlich haben oder wahrscheinlich haben werden.
+10. Dieses Übereinkommen berührt nicht die völkerrechtlichen Verpflichtungen der
+Parteien in Bezug auf Projekte, die grenzüberschreitende Auswirkungen tatsächlich
+haben oder wahrscheinlich haben werden.
 3
 
 0.814.06
@@ -157,9 +159,7 @@ Artikel 5 benachrichtigt die Ursprungspartei bei einem in Anhang I aufgeführten
 Vorhaben, das voraussichtlich erhebliche, grenzüberschreitende nachteilige Auswirkungen hat, jede ihres Erachtens möglicherweise betroffene Partei so bald wie
 möglich, spätestens aber zum Zeitpunkt der Information ihrer eigenen Öffentlichkeit
 über das Vorhaben.
-2.
-
-Die Benachrichtigung hat insbesondere folgendes zu umfassen:
+2. Die Benachrichtigung hat insbesondere folgendes zu umfassen:
 a)
 
 Angaben über das Vorhaben, einschliesslich aller verfügbaren Informationen
@@ -177,9 +177,10 @@ gemäss Absatz 3 dieses Artikels unter Berücksichtigung der Art des Vorhabens,
 und kann die in Absatz 5 dieses Artikels aufgeführten Angaben enthalten.
 3. Die betroffene Partei bestätigt der Ursprungspartei innerhalb der in der Benachrichtigung angegebenen Frist den Eingang der Benachrichtigung und gibt an, ob sie
 am Verfahren der UVP mitwirken will.
-4. Falls die betroffene Partei mitteilt, dass sie am Verfahren der UVP nicht mitwirken will, oder wenn sie sich nicht innerhalb der in der Benachrichtigung angegebenen Frist äussert, finden die nachstehenden Absätze 5–8 sowie die Artikel 4–7
-keine Anwendung. Unter diesen Umständen bleibt das Recht der Ursprungspartei,
-darüber zu entscheiden, ob sie eine UVP aufgrund ihrer innerstaatlichen Rechtsvorschriften und Praktiken durchführen will, unberührt.
+4. Falls die betroffene Partei mitteilt, dass sie am Verfahren der UVP nicht mitwirken will, oder wenn sie sich nicht innerhalb der in der Benachrichtigung angegebenen Frist äussert, finden die nachstehenden Absätze 5–8 sowie die Artikel 4–7 keine
+Anwendung. Unter diesen Umständen bleibt das Recht der Ursprungspartei, darüber
+zu entscheiden, ob sie eine UVP aufgrund ihrer innerstaatlichen Rechtsvorschriften
+und Praktiken durchführen will, unberührt.
 5. Die Ursprungspartei übermittelt, sofern dies noch nicht geschehen ist, der betroffenen Partei nach Eingang einer Mitteilung derselben, dass sie am Verfahren der
 UVP mitzuwirken wünscht, folgendes:
 a)
@@ -220,11 +221,14 @@ Ausarbeitung der Dokumentation zur UVP
 
 1. Die der zuständigen Behörde der Ursprungspartei vorzulegende Dokumentation
 zur UVP muss mindestens die in Anhang II aufgeführten Angaben enthalten.
-2. Die Ursprungspartei übermittelt der betroffenen Partei – gegebenenfalls über
-eine gemeinsame Stelle, soweit eine solche besteht – die Dokumentation zur UVP.
-Die beteiligten Parteien veranlassen die Verteilung der Dokumentation an die Behörden und an die Öffentlichkeit der betroffenen Partei in den voraussichtlich betroffenen Gebieten sowie die Übermittlung von Stellungnahmen an die zuständige
-Behörde der Ursprungspartei auf direktem Wege oder – soweit zweckmässig – über
-die Ursprungspartei selbst innerhalb eines angemessenen Zeitraums vor der endgültigen Entscheidung über das Vorhaben.
+2. Die Ursprungspartei übermittelt der betroffenen Partei – gegebenenfalls über eine
+gemeinsame Stelle, soweit eine solche besteht – die Dokumentation zur UVP. Die
+beteiligten Parteien veranlassen die Verteilung der Dokumentation an die Behörden
+und an die Öffentlichkeit der betroffenen Partei in den voraussichtlich betroffenen
+Gebieten sowie die Übermittlung von Stellungnahmen an die zuständige Behörde
+der Ursprungspartei auf direktem Wege oder – soweit zweckmässig – über die
+Ursprungspartei selbst innerhalb eines angemessenen Zeitraums vor der endgültigen
+Entscheidung über das Vorhaben.
 Art. 5
 
 Beratungen auf der Grundlage der Dokumentation zur UVP
@@ -262,10 +266,8 @@ Art. 6
 
 Endgültige Entscheidung
 
-1. Die Parteien stellen sicher, dass bei der endgültigen Entscheidung über das
-Vorhaben das Ergebnis der UVP, einschliesslich der Dokumentation zur UVP,
-sowie die gemäss Artikel 3 Absatz 8 und Artikel 4 Absatz 2 dazu übermittelten
-Stellungnahmen und das Ergebnis der in Artikel 5 genannten Beratungen angemessen berücksichtigt werden.
+1. Die Parteien stellen sicher, dass bei der endgültigen Entscheidung über das Vorhaben das Ergebnis der UVP, einschliesslich der Dokumentation zur UVP, sowie die
+gemäss Artikel 3 Absatz 8 und Artikel 4 Absatz 2 dazu übermittelten Stellungnahmen und das Ergebnis der in Artikel 5 genannten Beratungen angemessen berücksichtigt werden.
 2. Die Ursprungspartei übermittelt der betroffenen Partei die endgültige Entscheidung über das Vorhaben zusammen mit den für die Entscheidung massgebenden
 Gründen und Überlegungen.
 3. Falls einer beteiligten Partei über die erheblichen, grenzüberschreitenden Auswirkungen eines Vorhabens zusätzliche Informationen, die zum Zeitpunkt der Entscheidung über das betreffende Vorhaben noch nicht vorlagen und die sich wesentlich auf die Entscheidung hätten auswirken können, bekannt werden, bevor die
@@ -287,19 +289,19 @@ nach der Projektdurchführung ausreichenden Grund zur Annahme hat, dass erheblic
 Faktoren, die zu solchen Auswirkungen führen können, festgestellt worden sind,
 informiert sie die andere Partei unverzüglich. Die beteiligten Parteien beraten daraufhin über die notwendigen Massnahmen zur Reduzierung oder Beseitigung der
 Auswirkungen.
-
-6
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
 Art. 8
-
-0.814.06
 
 Bi- und multilaterale Zusammenarbeit
 
 Die Parteien können bestehende bi- oder multilaterale Übereinkünfte oder sonstige
 Vereinbarungen fortführen oder neue abschliessen, um die Verpflichtungen nach
+
+6
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
+0.814.06
+
 diesem Übereinkommen zu erfüllen. Solche Übereinkünfte oder sonstige Vereinbarungen können auf den in Anhang VI aufgeführten Elementen beruhen.
 Art. 9
 
@@ -346,13 +348,6 @@ Zeitpunkten oder auf schriftlichen Antrag einer der Parteien unter der Vorausset
 abgehalten, dass der Antrag innerhalb von sechs Monaten nach seiner Übermittlung
 an die Parteien durch das Sekretariat mindestens von einem Drittel der Parteien
 befürwortet wird.
-
-7
-
-0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 2. Die Parteien überprüfen ständig die Durchführung des Übereinkommens; vor
 diesem Hintergrund:
 a)
@@ -365,9 +360,14 @@ b)
 
 tauschen sie Informationen aus über Erfahrungen mit dem Abschluss und
 der Durchführung bi- und multilateraler Übereinkommen oder sonstiger
+7
+
+0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 Vereinbarungen über die Anwendung der UVP im grenzüberschreitenden
 Rahmen, denen eine oder mehrere der Parteien beigetreten sind,
-
 c)
 
 suchen sie gegebenenfalls die Mitwirkung kompetenter internationaler Gremien und wissenschaftlicher Ausschüsse bei methodischen und fachlichen
@@ -388,12 +388,10 @@ erörtern und treffen sie weitere Massnahmen, die zur Verwirklichung der
 Ziele dieses Übereinkommens notwendig sein können.
 
 Art. 12
-1.
 
 Stimmrecht
 
-Jede Partei dieses Übereinkommens hat eine Stimme.
-
+1. Jede Partei dieses Übereinkommens hat eine Stimme.
 2. Vorbehaltlich des vorstehenden Absatzes 1 üben Organisationen der regionalen
 Wirtschaftsintegration in Fragen innerhalb ihres Zuständigkeitsbereichs ihr Stimmrecht mit einer Stimmenzahl aus, die der Anzahl ihrer Mitgliedstaaten entspricht,
 welche Parteien dieses Übereinkommens sind. Diese Organisationen üben ihr
@@ -404,9 +402,6 @@ Sekretariat
 
 Der Exekutivsekretär der Wirtschaftskommission für Europa nimmt die folgenden
 Sekretariatsaufgaben wahr:
-
-8
-
 a)
 
 Einberufung und Vorbereitung der Konferenzen der Parteien,
@@ -419,17 +414,11 @@ c)
 
 Wahrnehmung sonstiger Aufgaben, die nach diesem Übereinkommen vorgesehen sind oder gegebenenfalls von den Parteien festgelegt werden.
 
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
 Art. 14
-1.
-
-0.814.06
 
 Änderungen des Übereinkommens
 
-Jede Partei kann Änderungen dieses Übereinkommens vorschlagen.
-
+1. Jede Partei kann Änderungen dieses Übereinkommens vorschlagen.
 2. Änderungsvorschläge sind in schriftlicher Form dem Sekretariat zuzuleiten, das
 sie allen Parteien übermittelt. Die Änderungsvorschläge werden auf der nächsten
 Konferenz der Parteien erörtert, vorausgesetzt, dass diese Vorschläge mindestens
@@ -437,7 +426,13 @@ neunzig Tage vorher vom Sekretariat an die Parteien verteilt worden sind.
 3. Die Parteien bemühen sich nach besten Kräften, über jeden Änderungsvorschlag
 zu diesem Übereinkommen einen Konsens zu erzielen. Wenn alle Möglichkeiten zur
 Herbeiführung eines Konsenses erschöpft sind und keine Einigung erzielt wurde,
-wird die Änderung notfalls auf dem Abstimmungswege durch eine DreiviertelMehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
+wird die Änderung notfalls auf dem Abstimmungswege durch eine Dreiviertel8
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
+0.814.06
+
+Mehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
 4. Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
 Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmigung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
 angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
@@ -471,13 +466,7 @@ Schiedsverfahren nach Anhang VII.
 genannten Mitteln zur Beilegung von Streitigkeiten einverstanden erklärt haben, darf
 die Streitigkeit nur dem internationalen Gerichtshof vorgelegt werden, sofern die
 Parteien nichts anderes vereinbaren.
-
-9
-
-0.814.06
 Art. 16
-
-Schutz des ökologischen Gleichgewichts
 
 Unterzeichnung
 
@@ -486,6 +475,13 @@ Espoo (Finnland) und danach bis zum 2. September 1991 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung auf für die Mitgliedstaaten der Wirtschaftskommission für Europa und für die Staaten, die nach Absatz 8 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrates vom 28. März 1947 den Status beratender Mitglieder bei der Wirtschaftskommission für Europa haben, sowie für
 Organisationen der regionalen Wirtschaftsintegration, die von souveränen Mitgliedstaaten der Wirtschaftskommission für Europa gegründet worden sind und denen
 ihre Mitgliedstaaten die Zuständigkeit für Angelegenheiten übertragen haben, die
+
+9
+
+0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 von diesem Übereinkommen erfasst werden, einschliesslich der Befugnis zum
 Abschluss von Verträgen über diese Angelegenheiten.
 Art. 17
@@ -499,14 +495,15 @@ genannten Staaten und Organisationen zum Beitritt auf.
 3. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden
 beim Generalsekretär der Vereinten Nationen hinterlegt, der die Aufgaben des
 Depositars wahrnimmt.
-4. Für jede der in Artikel 16 genannten Organisationen, die diesem Übereinkommen beitritt, ohne dass einer ihrer Mitgliedstaaten Partei des Übereinkommens ist,
-sind alle Verpflichtungen aus diesem Übereinkommen verbindlich. Sind ein oder
-mehrere Mitgliedstaaten einer solchen Organisation Parteien des Übereinkommens,
-so entscheiden die Organisationen und ihre Mitgliedstaaten über ihre jeweilige
-Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. In solchen Fällen sind die Organisationen und ihre Mitgliedstaaten nicht
-berechtigt, ihre Rechte aus diesem Übereinkommen gleichzeitig auszuüben.
-5. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden
-geben die in Artikel 16 genannten Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeit für die unter dieses Übereinkommen fallenden
+4. Für jede der in Artikel 16 genannten Organisationen, die diesem Übereinkommen
+beitritt, ohne dass einer ihrer Mitgliedstaaten Partei des Übereinkommens ist, sind
+alle Verpflichtungen aus diesem Übereinkommen verbindlich. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation Parteien des Übereinkommens, so
+entscheiden die Organisationen und ihre Mitgliedstaaten über ihre jeweilige Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. In
+solchen Fällen sind die Organisationen und ihre Mitgliedstaaten nicht berechtigt,
+ihre Rechte aus diesem Übereinkommen gleichzeitig auszuüben.
+5. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben
+die in Artikel 16 genannten Organisationen der regionalen Wirtschaftsintegration
+den Umfang ihrer Zuständigkeit für die unter dieses Übereinkommen fallenden
 Angelegenheiten an. Sie unterrichten ausserdem den Depositar von jeder relevanten
 Änderung des Umfangs ihrer Zuständigkeit.
 Art. 18
@@ -517,23 +514,24 @@ Inkrafttreten
 2. Im Sinne des vorstehenden Absatzes 1 wird eine von einer Organisation der
 regionalen Wirtschaftsintegration hinterlegte Urkunde nicht zusätzlich zu den von
 ihren Mitgliedstaaten hinterlegten Urkunden gezählt.
-
-10
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-0.814.06
-
-3. Für jeden in Artikel 16 genannten Staat oder jede dort genannte Organisation,
-der (die) nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde dieses Übereinkommen ratifiziert, annimmt oder genehmigt oder ihm beitritt, tritt das Übereinkommen am neunzigsten Tag nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde des
-Staates oder der Organisation in Kraft.
+3. Für jeden in Artikel 16 genannten Staat oder jede dort genannte Organisation, der
+(die) nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde dieses Übereinkommen ratifiziert, annimmt oder genehmigt
+oder ihm beitritt, tritt das Übereinkommen am neunzigsten Tag nach Hinterlegung
+der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde des Staates
+oder der Organisation in Kraft.
 Art. 19
 
 Rücktritt
 
 Eine Partei kann jederzeit nach einem Zeitraum von vier Jahren, nachdem dieses
 Übereinkommen für sie in Kraft getreten ist, durch eine schriftliche Mitteilung an
-den Depositar vom Übereinkommen zurücktreten. Der Rücktritt wird am neunzigsten Tage nach Eingang der Mitteilung beim Depositar wirksam. Ein solcher Rücktritt berührt nicht die Anwendung der Artikel 3–6 des Übereinkommens auf ein
+den Depositar vom Übereinkommen zurücktreten. Der Rücktritt wird am neunzigs10
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
+0.814.06
+
+ten Tage nach Eingang der Mitteilung beim Depositar wirksam. Ein solcher Rücktritt berührt nicht die Anwendung der Artikel 3–6 des Übereinkommens auf ein
 Vorhaben, über das vor Inkrafttreten des Rücktritts eine Benachrichtigung nach
 Artikel 3 Absatz 1 erfolgt ist oder ein Antrag nach Artikel 3 Absatz 7 gestellt wurde.
 Art. 20
@@ -566,25 +564,20 @@ Erzeugung von Nichteisenmetallen.
 Asbest und asbesthaltigen Erzeugnissen, und zwar mit einer Jahresproduktion von
 mehr als 20 000 t Fertigerzeugnissen im Falle von Asbestzementprodukten, von
 mehr als 50 t Fertigerzeugnissen im Fall von Reibungsbelägen und mit einem Jahreseinsatz von mehr als 200 t Asbest bei anderen Verwendungszwecken.
-6.
-
-Integrierte chemische Anlagen.
-
+6. Integrierte chemische Anlagen.
 7. Bau von Autobahnen4, Autostrassen5 und Eisenbahn-Fernstrecken sowie von
 Flugplätzen mit einer Start- und/oder Landebahn-Grundlänge von 2100 m und mehr.
-8.
-
-Öl- und Gaspipelines grossen Durchmessers.
-
-9. Seehäfen sowie Binnenschifffahrtswege und -häfen, die Schiffen mit einer
-Tragfähigkeit von mehr als 1350 t zugänglich sind.
+8. Öl- und Gaspipelines grossen Durchmessers.
+9. Seehäfen sowie Binnenschifffahrtswege und -häfen, die Schiffen mit einer Tragfähigkeit von mehr als 1350 t zugänglich sind.
 10. Abfallbeseitigungsanlagen zur Verbrennung, chemischen Behandlung oder
 Deponielagerung giftiger und gefährlicher Abfälle.
-11.
-
-Grosse Talsperren und Stauseen.
+11. Grosse Talsperren und Stauseen.
 
 4
+
+5
+
+12
 
 Eine Autobahn ist eine Strasse, die ausschliesslich für die Benützung mit Motorfahrzeugen bestimmt ist, zu der von den angrenzenden Grundstücken aus keine unmittelbare
 Zufahrt besteht und die:
@@ -596,25 +589,17 @@ c) als Autobahn besonders gekennzeichnet ist.
 Eine Autostrasse ist eine Strasse, die ausschliesslich für die Benützung mit Motorfahrzeugen bestimmt, nur über niveaufreie Kreuzungen zugänglich ist und auf der besonders
 das Anhalten und Parken auf der Fahrbahn verboten ist.
 
-5
-
-12
-
 Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
 
 0.814.06
 
 12. Massnahmen zur Grundwasserentnahme, soweit die jährliche Wasserabzugsmenge mindestens 10 Millionen m3 beträgt.
 13. Herstellung von Zellstoff und Papier im Umfang von mindestens 200 t (luftgetrocknet) täglich.
-14. Grössere Anlagen für den Bergbau, die Förderung vor Ort sowie die Veredelung von Erzen öder Kohle.
-15.
-
-Offshore-Kohlenwasserstoffförderung.
-
+14. Grössere Anlagen für den Bergbau, die Förderung vor Ort sowie die Veredelung
+von Erzen öder Kohle.
+15. Offshore-Kohlenwasserstoffförderung.
 16. Grössere Anlagen zur Lagerung von Mineralöl, petrochemischen oder chemischen Erzeugnissen.
-17.
-
-Abholzung grosser Flächen.
+17. Abholzung grosser Flächen.
 
 13
 
@@ -706,12 +691,10 @@ Schutz des ökologischen Gleichgewichts
 Anhang IV
 
 Untersuchungsverfahren
-1. Die ersuchende(n) Partei(en) teilt (teilen) dem Sekretariat mit, dass sie die
-Frage, ob eines der in Anhang I aufgeführten Projekte voraussichtlich erhebliche,
-grenzüberschreitende nachteilige Auswirkungen haben wird, einer nach diesem
-Anhang eingesetzten Untersuchungskommission zur Prüfung vorlegt (vorlegen). In
-dieser Mitteilung ist der Gegenstand der Untersuchung anzugeben. Das Sekretariat
-unterrichtet hiervon unverzüglich alle Parteien des Übereinkommens.
+1. Die ersuchende(n) Partei(en) teilt (teilen) dem Sekretariat mit, dass sie die Frage,
+ob eines der in Anhang I aufgeführten Projekte voraussichtlich erhebliche, grenzüberschreitende nachteilige Auswirkungen haben wird, einer nach diesem Anhang
+eingesetzten Untersuchungskommission zur Prüfung vorlegt (vorlegen). In dieser
+Mitteilung ist der Gegenstand der Untersuchung anzugeben. Das Sekretariat unterrichtet hiervon unverzüglich alle Parteien des Übereinkommens.
 2. Die Untersuchungskommission besteht aus drei Mitgliedern. Die ersuchende
 Partei sowie die andere an dem Untersuchungsverfahren beteiligte Partei benennen
 jeweils einen wissenschaftlichen oder technischen Sachverständigen, die zusammen
@@ -731,10 +714,7 @@ den Vorsitzenden der Untersuchungskommission bestellt. Nach seiner Bestellung
 ersucht der Vorsitzende der Untersuchungskommission die Partei, die noch keinen
 Sachverständigen benannt hat, dies innerhalb eines Monats zu tun. Danach unterrichtet der Vorsitzende den Exekutivsekretär der Wirtschaftskommission für Europa,
 der die Benennung innerhalb der nächsten zwei Monate vornimmt.
-5.
-
-Die Untersuchungskommission gibt sich eine Geschäftsordnung.
-
+5. Die Untersuchungskommission gibt sich eine Geschäftsordnung.
 6. Die Untersuchungskommission kann alle zur Erfüllung ihrer Aufgaben erforderlichen Massnahmen ergreifen.
 7. Die am Untersuchungsverfahren beteiligten Parteien haben die Arbeit der Untersuchungskommission zu erleichtern und insbesondere unter Nutzung aller verfügbaren Mittel:
 
@@ -753,8 +733,7 @@ Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
 
 0.814.06
 
-8. Die Parteien und die Sachverständigen haben die Vertraulichkeit aller Informationen zu wahren, die sie während der Tätigkeit der Untersuchungskommission
-vertraulich erhalten.
+8. Die Parteien und die Sachverständigen haben die Vertraulichkeit aller Informationen zu wahren, die sie während der Tätigkeit der Untersuchungskommission vertraulich erhalten.
 9. Falls eine der am Untersuchungsverfahren beteiligten Parteien nicht vor der
 Untersuchungskommission erscheint oder ihren Fall nicht darstellt, kann die andere
 Partei die Untersuchungskommission ersuchen, das Verfahren fortzusetzen und die
@@ -862,8 +841,8 @@ Schutz des ökologischen Gleichgewichts
 Anhang VII
 
 Schiedsverfahren
-1. Die klagende(n) Vertragspartei(en) teilt (teilen) dem Sekretariat mit, dass sich
-die Parteien darauf geeinigt haben, die Streitigkeit im Wege des Schiedsverfahrens
+1. Die klagende(n) Vertragspartei(en) teilt (teilen) dem Sekretariat mit, dass sich die
+Parteien darauf geeinigt haben, die Streitigkeit im Wege des Schiedsverfahrens
 gemäss Artikel 14 Absatz 2 dieses Übereinkommens zu regeln. In der Mitteilung
 sind der Gegenstand des Schiedsverfahrens, insbesondere die Artikel dieses Übereinkommens, anzugeben, deren Auslegung oder Anwendung streitig ist. Das Sekretariat leitet die Information an alle Parteien dieses Übereinkommens weiter.
 2. Das Schiedsgericht besteht aus drei Mitgliedern. Die klagende(n) Vertragspartei(en) und die Gegenpartei(en) benennen jeweils je einen Schiedsrichter, die zusammen einvernehmlich den dritten Schiedsrichter bestimmen, der den Vorsitz im
@@ -881,15 +860,13 @@ Partei den Exekutivsekretär der Wirtschaftskommission für Europa hiervon unter
 Schiedsgerichts bestellt. Nach seiner Bestellung ersucht der Vorsitzende des
 Schiedsgerichts die Partei, die noch keinen Schiedsrichter benannt hat, dies innerhalb von zwei Monaten zu tun. Danach unterrichtet der Vorsitzende den Exekutivsekretär der Wirtschaftskommission für Europa, der die Benennung innerhalb der
 nächsten zwei Monate vornimmt.
-5. Das Schiedsgericht trifft seine Entscheidung in Übereinstimmung mit dem
-Völkerrecht und diesem Übereinkommen.
+5. Das Schiedsgericht trifft seine Entscheidung in Übereinstimmung mit dem Völkerrecht und diesem Übereinkommen.
 6. Jedes nach diesem Anhang eingesetzte Schiedsgericht gibt sich eine Geschäftsordnung.
-7. Die verfahrensrechtlichen und materiellrechtlichen Entscheidungen des
-Schiedsgerichts werden mit der Mehrheit der Stimmen seiner Mitglieder getroffen.
+7. Die verfahrensrechtlichen und materiellrechtlichen Entscheidungen des Schiedsgerichts werden mit der Mehrheit der Stimmen seiner Mitglieder getroffen.
 8. Das Schiedsgericht kann alle zur Ermittlung des Sachverhalts erforderlichen
 Massnahmen ergreifen.
-9. Die streitenden Parteien haben die Arbeit des Schiedsgerichtes zu erleichtern
-und insbesondere unter Nutzung aller verfügbaren Mittel:
+9. Die streitenden Parteien haben die Arbeit des Schiedsgerichtes zu erleichtern und
+insbesondere unter Nutzung aller verfügbaren Mittel:
 a)
 
 20
@@ -916,15 +893,18 @@ sich das Schiedsgericht davon überzeugt haben, dass die Forderung sachlich und
 rechtlich begründet ist.
 13. Das Schiedsgericht kann über Gegenforderungen, die sich unmittelbar aus dem
 Gegenstand der Streitigkeit ergeben, verhandeln und entscheiden.
-14. Soweit das Schiedsgericht aufgrund des besonderen Sachverhaltes keine andere Regelung trifft, sind die Kosten des Schiedsgerichtes, einschliesslich der Vergütung seiner Mitglieder, von den streitenden Parteien zu gleichen Teilen zu tragen.
-Das Gericht hat über seine gesamten Aufwendungen Buch zu führen und den Parteien eine abschliessende Kostenaufstellung vorzulegen.
-15. Jede Partei, die ein rechtliches Interesse am Gegenstand der Streitigkeit hat
-und von einer Entscheidung über diesen Fall berührt sein könnte, kann mit Zustimmung des Schiedsgerichtes dem Verfahren beitreten.
-16. Das Schiedsgericht gibt seinen Schiedsspruch innerhalb von fünf Monaten
-nach seiner Einsetzung bekannt, sofern es nicht eine Verlängerung dieser Frist um
-höchstens fünf Monate als notwendig erachtet.
-17. Dem Schiedsspruch des Schiedsgerichtes ist eine Begründung beizufügen. Er
-ist endgültig und für alle streitenden Parteien verbindlich. Das Schiedsgericht teilt
+14. Soweit das Schiedsgericht aufgrund des besonderen Sachverhaltes keine andere
+Regelung trifft, sind die Kosten des Schiedsgerichtes, einschliesslich der Vergütung
+seiner Mitglieder, von den streitenden Parteien zu gleichen Teilen zu tragen. Das
+Gericht hat über seine gesamten Aufwendungen Buch zu führen und den Parteien
+eine abschliessende Kostenaufstellung vorzulegen.
+15. Jede Partei, die ein rechtliches Interesse am Gegenstand der Streitigkeit hat und
+von einer Entscheidung über diesen Fall berührt sein könnte, kann mit Zustimmung
+des Schiedsgerichtes dem Verfahren beitreten.
+16. Das Schiedsgericht gibt seinen Schiedsspruch innerhalb von fünf Monaten nach
+seiner Einsetzung bekannt, sofern es nicht eine Verlängerung dieser Frist um höchstens fünf Monate als notwendig erachtet.
+17. Dem Schiedsspruch des Schiedsgerichtes ist eine Begründung beizufügen. Er ist
+endgültig und für alle streitenden Parteien verbindlich. Das Schiedsgericht teilt
 seinen Schiedsspruch den streitenden Parteien und dem Sekretariat mit. Das Sekretariat leitet die Information an alle Parteien dieses Übereinkommens weiter.
 18. Jeder Streit zwischen den Parteien über die Auslegung oder Vollstreckung des
 Schiedsspruchs kann von jeder Partei dem Schiedsgericht, das den Schiedsspruch
@@ -938,17 +918,18 @@ gebildet wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich des Übereinkommens am 22. August 2003
+Geltungsbereich am 20. Juli 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Armenien
 Aserbaidschan
+Belarus
 Belgien
 Bulgarien*
 Dänemark*
@@ -959,10 +940,10 @@ Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Finnland
-Frankreich*
+Frankreich* **
 Griechenland
-Irland*
-Italien*
+Irland**
+Italien**
 Kanada*
 Kasachstan
 Kirgisistan
@@ -970,29 +951,29 @@ Kroatien
 Lettland
 Liechtenstein*
 Litauen
-Luxemburg*
+Luxemburg**
 Mazedonien
 Moldau
 Niederlande* a
-Norwegen*
+Norwegen**
 Österreich*
 Polen
 Portugal
 Rumänien
-Schweden*
+Schweden**
 Schweiz
 Slowakeib
 Slowenien
-Spanien*
+Spanien**
 Tschechische Republikc
-Ukraine
-Ungarn
 
-4. Oktober 1991
+4. Oktober
+1991
 21. Februar
 1997 B
 25. März
 1999
+10. November 2005
 2. Juli
 1999
 12. Mai
@@ -1001,7 +982,8 @@ Ungarn
 1997
 12. Dezember 2001
 12. Dezember 2001
-8. August 2002
+8. August
+2002
 25. April
 2001 B
 
@@ -1009,12 +991,14 @@ Ungarn
 10. September 1997
 23. Juni
 1999
+8. Februar
+2006
 30. September 1999
 10. September 1997
 10. September 1997
 12. Dezember 2001
 12. Dezember 2001
-6. November2002
+6. November 2002
 24. Juli
 2001
 
@@ -1066,14 +1050,11 @@ Ungarn
 1992
 16. September 1996 B
 19. November 1999
-5. August 1998 B
+5. August
+1998 B
 10. September 1992
 26. Februar
 2001
-20. Juli
-1999
-11. Juli
-1997
 
 10. September 1997
 10. September 1997
@@ -1091,7 +1072,8 @@ Ungarn
 2001
 10. September 1997
 29. November 1998
-7. Oktober 1998
+7. Oktober
+1998
 11. April
 2001
 10. September 1997
@@ -1109,15 +1091,17 @@ Ungarn
 10. September 1997
 17. Februar
 2000
-3. November1998
+3. November 1998
 10. September 1997
 27. Mai
 2001
-18. Oktober
-1999
-9. Oktober 1997
+
+6
 
 22
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.814.06
 
@@ -1128,6 +1112,8 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Ukraine
+Ungarn
 Vereinigtes Königreich*
 Gibraltar
 Guernsey
@@ -1135,6 +1121,8 @@ Insel Man
 Jersey
 Zypern
 
+20. Juli
+11. Juli
 10. Oktober
 10. Oktober
 10. Oktober
@@ -1143,13 +1131,16 @@ Zypern
 20. Juli
 
 *
+**
 
 a
 b
 c
 
-In-Kraft-Treten
+Inkrafttreten
 
+1999
+1997
 1997
 1997
 1997
@@ -1157,6 +1148,8 @@ In-Kraft-Treten
 1997
 2000 B
 
+18. Oktober
+9. Oktober
 8. Januar
 8. Januar
 8. Januar
@@ -1164,6 +1157,8 @@ In-Kraft-Treten
 8. Januar
 20. Juli
 
+1999
+1997
 1998
 1998
 1998
@@ -1171,14 +1166,14 @@ In-Kraft-Treten
 1998
 2000
 
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internet-Seite der Wirtschaftskommission der
-Vereinten Nationen für Europa (UNECE):
-http://www.unece.org/env/eia/convratif.html eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
-28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslovakei vom 30. Aug.1991.
-30. Sept.1993: Nachfolge zur Unterzeichnung der Tschechoslovakei vom 30. Aug.1991.
+28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
+30. Sept. 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
 
 23
 
