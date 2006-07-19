@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière (Convention d'Espoo) (avec appendices)"
 lang: "fr"
-version: "1997-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/19970910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-19970910-fr-pdf-a.pdf"
+version: "2006-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20060720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20060720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entrée en vigueur pour la Suisse le 10 septembre 1997
 
-(Etat le 25 novembre 2003)
+(Etat le 29 août 2006)
 
 Les Parties à la présente Convention,
 conscientes des incidences réciproques des activités économiques et de leurs conséquences sur l’environnement,
@@ -39,7 +39,7 @@ notant avec satisfaction les mesures que les Etats sont en train de prendre pour
 l’évaluation de l’impact sur l’environnement soit pratiquée en application de leurs
 lois et règlements administratifs et de leur politique nationale,
 conscientes de la nécessité de prendre expressément en considération les facteurs
-environnementaux au début du proccessus décisionnel en recourant à l’évaluation de
+environnementaux au début du processus décisionnel en recourant à l’évaluation de
 l’impact sur l’environnement, à tous les échelons administratifs voulus, en tant
 qu’outil nécessaire pour améliorer la qualité des renseignements fournis aux responsables et leur permettre ainsi de prendre des décisions rationnelles du point de vue
 de l’environnement en s’attachant à limiter autant que possible l’impact préjudiciable important des activités, notamment dans un contexte transfrontière,
@@ -121,13 +121,12 @@ ce qui concerne les activités proposées inscrites sur la liste figurant à l�
 qui sont susceptibles d’avoir un impact transfrontière préjudiciable important, l’établissement d’une procédure d’évaluation de l’impact sur l’environnement permettant
 la participation du public et la constitution du dossier d’évaluation de l’impact sur
 l’environnement décrit dans l’appendice II.
-3. La Partie d’origine veille à ce que, conformément aux dispositions de la présente Convention, il soit procédé à une évaluation de l’impact sur l’environnement
-avant que ne soit prise la décision d’autoriser ou d’entreprendre une activité proposée inscrite sur la liste figurant à l’appendice I, qui est susceptible d’avoir un impact
-transfrontière préjudiciable important.
-4. La Partie d’origine veille, conformément aux dispositions de la présente
-Convention, à ce que toute activité proposée inscrite sur la liste figurant à
-l’appendice I, qui est susceptible d’avoir un impact transfrontière préjudiciable
-important, soit notifiée aux Parties touchées.
+3. La Partie d’origine veille à ce que, conformément aux dispositions de la présente
+Convention, il soit procédé à une évaluation de l’impact sur l’environnement avant
+que ne soit prise la décision d’autoriser ou d’entreprendre une activité proposée inscrite sur la liste figurant à l’appendice I, qui est susceptible d’avoir un impact transfrontière préjudiciable important.
+4. La Partie d’origine veille, conformément aux dispositions de la présente Convention, à ce que toute activité proposée inscrite sur la liste figurant à l’appendice I, qui
+est susceptible d’avoir un impact transfrontière préjudiciable important, soit notifiée
+aux Parties touchées.
 5. Les Parties concernées engagent, à l’initiative de l’une quelconque d’entre elles,
 des discussions sur le point de savoir si une ou plusieurs activités proposées qui ne
 sont pas inscrites sur la liste figurant à l’appendice I sont susceptibles d’avoir un impact transfrontière préjudiciable important et doivent donc être traitées comme si
@@ -167,9 +166,7 @@ Notification
 1. Si une activité proposée inscrite sur la liste figurant à l’appendice I est susceptible d’avoir un impact transfrontière préjudiciable important, la Partie d’origine, en
 vue de procéder à des consultations suffisantes et efficaces comme le prévoit l’art. 5,
 en donne notification à toute Partie pouvant, selon elle, être touchée, dès que possible et au plus tard lorsqu’elle informe son propre public de cette activité.
-2.
-
-La notification contient, notamment:
+2. La notification contient, notamment:
 a)
 
 des renseignements sur l’activité proposée, y compris tout renseignement
@@ -185,14 +182,13 @@ l’indication d’un délai raisonnable pour la communication d’une réponse 
 titre du par. 3 du présent article, compte tenu de la nature de l’activité proposée.
 
 Peuvent y être incluses les informations mentionnées au par. 5 du présent article.
-3. La Partie touchée répond à la Partie d’origine dans le délai spécifié dans la
-notification pour accuser réception de celle-ci et indique si elle a l’intention de
-participer à la procédure d’évaluation de l’impact sur l’environnement.
-4. Si la Partie touchée fait savoir qu’elle n’a pas l’intention de participer à la
-procédure d’évaluation de l’impact sur l’environnement, ou si elle ne répond pas
-dans le délai spécifié dans la notification, les dispositions des par. 5 à 8 du présent
-article et celles des art. 4 à 7 ne s’appliquent pas. En tels cas, il n’est pas porté préjudice au droit de la Partie d’origine de déterminer si elle doit procéder à une évaluation de l’impact sur l’environnement sur la base de sa législation et de sa pratique
-nationales.
+3. La Partie touchée répond à la Partie d’origine dans le délai spécifié dans la notification pour accuser réception de celle-ci et indique si elle a l’intention de participer
+à la procédure d’évaluation de l’impact sur l’environnement.
+4. Si la Partie touchée fait savoir qu’elle n’a pas l’intention de participer à la procédure d’évaluation de l’impact sur l’environnement, ou si elle ne répond pas dans le
+délai spécifié dans la notification, les dispositions des par. 5 à 8 du présent article et
+celles des art. 4 à 7 ne s’appliquent pas. En tels cas, il n’est pas porté préjudice au
+droit de la Partie d’origine de déterminer si elle doit procéder à une évaluation de
+l’impact sur l’environnement sur la base de sa législation et de sa pratique nationales.
 5. Au reçu d’une réponse de la Partie touchée indiquant son désir de participer à la
 procédure d’évaluation de l’impact sur l’environnement, la Partie d’origine communique à la Partie touchée, si elle ne l’a pas encore fait:
 a)
@@ -283,13 +279,12 @@ Art. 6
 
 Décision définitive
 
-1. Les Parties veillent à ce qu’au moment de prendre une décision définitive au
-sujet de l’activité proposée, les résultats de l’évaluation de l’impact sur
-l’environnement, y compris le dossier correspondant, ainsi que les observations
-reçues à son sujet en application du par. 8 de l’art. 3 et du par. 2 de l’art. 4 et l’issue
-des consultations visées à l’art. 5, soient dûment pris en considération.
-2. La Partie d’origine communique à la Partie touchée la décision définitive prise
-au sujet de l’activité proposée ainsi que les motifs et considérations sur lesquels elle
+1. Les Parties veillent à ce qu’au moment de prendre une décision définitive au sujet
+de l’activité proposée, les résultats de l’évaluation de l’impact sur l’environnement,
+y compris le dossier correspondant, ainsi que les observations reçues à son sujet en
+application du par. 8 de l’art. 3 et du par. 2 de l’art. 4 et l’issue des consultations visées à l’art. 5, soient dûment pris en considération.
+2. La Partie d’origine communique à la Partie touchée la décision définitive prise au
+sujet de l’activité proposée ainsi que les motifs et considérations sur lesquels elle
 repose.
 3. Si des informations complémentaires sur l’impact transfrontière important d’une
 activité proposée, qui n’étaient pas disponibles au moment où une décision a été
@@ -371,7 +366,8 @@ Protection de l'équilibre écologique
 
 Réunion des Parties
 
-1. Les Parties se réunissent, autant que possible, à l’occasion des sessions annuelles des Conseillers des gouvernements des pays de la CEE pour les problèmes de
+1. Les Parties se réunissent, autant que possible, à l’occasion des sessions annuelles
+des Conseillers des gouvernements des pays de la CEE pour les problèmes de
 l’environnement et de l’eau. La première réunion des Parties est convoquée un an au
 plus tard après la date d’entrée en vigueur de la présente Convention. Par la suite, les
 Parties se réunissent à tout autre moment si, à l’une de leurs réunions, elles le jugent
@@ -408,12 +404,10 @@ envisagent et entreprennent toute autre action qui peut se révéler nécessaire
 aux fins de la présente Convention.
 
 Art. 12
-1.
 
 Droit de vote
 
-Les Parties à la présente Convention ont chacune une voix.
-
+1. Les Parties à la présente Convention ont chacune une voix.
 2. Nonobstant les dispositions du par. 1 du présent article, les organisations
 d’intégration économique régionale, dans les domaines relevant de leur compétence,
 disposent, pour exercer leur droit de vote, d’un nombre de voix égal au nombre de
@@ -445,12 +439,10 @@ il s’acquitte des autres fonctions qui peuvent être prévues dans la présent
 Convention ou que les Parties peuvent lui assigner.
 
 Art. 14
-1.
 
 Amendements à la Convention
 
-Toute Partie peut proposer des amendements à la présente Convention.
-
+1. Toute Partie peut proposer des amendements à la présente Convention.
 2. Les propositions d’amendement sont soumises par écrit au secrétariat qui les
 communique à toutes les Parties. Elles sont examinées par les Parties à leur réunion
 suivante, à condition que le secrétariat les ait distribuées aux Parties au moins quatre-vingt-dix jours à l’avance.
@@ -516,8 +508,8 @@ Art. 17
 Ratification, acceptation, approbation et adhésion
 
 1. La présente Convention est soumise à la ratification, l’acceptation ou l’approbation des Etats et des organisations d’intégration économique régionale signataires.
-2. La présente Convention est ouverte à l’adhésion des Etats et organisations visés
-à l’art. 16 à partir du 3 septembre 1991.
+2. La présente Convention est ouverte à l’adhésion des Etats et organisations visés à
+l’art. 16 à partir du 3 septembre 1991.
 3. Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion sont
 déposés auprès du Secrétaire général de l’Organisation des Nations Unies, qui
 exerce les fonctions de Dépositaire.
@@ -587,27 +579,20 @@ lubrifiants à partir de pétrole brut) et installations pour la gazéification 
 thermique est égale ou supérieure à 300 mégawatts et centrales nucléaires et autres
 réacteurs nucléaires (à l’exception des installations de recherche pour la production
 et la conversion de matières fissiles et de matières fertiles dont la puissance maximale n’excède pas un kilowatt de charge thermique continue).
-3. Installations destinées uniquement à la production ou à l’enrichissement de
-combustibles nucléaires, au traitement de combustibles nucléaires irradiés ou au
-stockage, à l’élimination et au traitement des déchets radioactifs.
+3. Installations destinées uniquement à la production ou à l’enrichissement de combustibles nucléaires, au traitement de combustibles nucléaires irradiés ou au stockage, à l’élimination et au traitement des déchets radioactifs.
 4. Grandes installations pour l’élaboration primaire de la fonte et de l’acier et pour
 la production de métaux non ferreux.
-5. Installations pour l’extraction d’amiante et pour le traitement et la transformation d’amiante et de produits contenant de l’amiante: pour les produits en amianteciment, installations produisant plus de 20 000 tonnes de produits finis par an, pour
-les matériaux de friction, installations produisant plus de 50 tonnes de produits finis
-par an et pour les autres utilisations de l’amiante, installations utilisant plus de
+5. Installations pour l’extraction d’amiante et pour le traitement et la transformation
+d’amiante et de produits contenant de l’amiante: pour les produits en amiante-ciment, installations produisant plus de 20 000 tonnes de produits finis par an, pour les
+matériaux de friction, installations produisant plus de 50 tonnes de produits finis par
+an et pour les autres utilisations de l’amiante, installations utilisant plus de
 200 tonnes d’amiante par an.
-6.
-
-Installations chimiques intégrées.
-
-7. Construction d’autoroutes3, de routes express4 et de lignes de chemin de fer
-pour le trafic ferroviaire à longue distance ainsi que d’aéroports dotés d’une piste
-principale d’une longueur égale ou supérieure à 2100 mètres.
-8.
-
-Oléoducs et gazoducs de grande section.
-
-9. Ports de commerce ainsi que voies d’eau intérieures et ports fluviaux permettant le passage de bateaux de plus de 1350 tonnes.
+6. Installations chimiques intégrées.
+7. Construction d’autoroutes3, de routes express4 et de lignes de chemin de fer pour
+le trafic ferroviaire à longue distance ainsi que d’aéroports dotés d’une piste principale d’une longueur égale ou supérieure à 2100 mètres.
+8. Oléoducs et gazoducs de grande section.
+9. Ports de commerce ainsi que voies d’eau intérieures et ports fluviaux permettant
+le passage de bateaux de plus de 1350 tonnes.
 10. Installations d’élimination des déchets: incinération, traitement chimique ou
 mise en décharge de déchets toxiques et dangereux.
 3
@@ -629,24 +614,16 @@ en particulier, il est interdit de s’arrêter et de stationner sur la chaussé
 
 Evaluation de l'impact sur l'environnement dans un contexte transfrontière
 
-11.
-
 0.814.06
 
-Grands barrages et réservoirs.
-
+11. Grands barrages et réservoirs.
 12. Travaux de captage d’eaux souterraines si le volume annuel d’eau à capter atteint ou dépasse 10 millions de mètres cubes.
 13. Installations pour la fabrication de papier et de pâte à papier produisant au
 moins 200 tonnes séchées à l’air par jour.
 14. Exploitation minière à grande échelle, extraction et traitement sur place de minerais métalliques ou de charbon.
-15.
-
-Production d’hydrocarbures en mer.
-
+15. Production d’hydrocarbures en mer.
 16. Grandes installations de stockage de produits pétroliers, pétrochimiques et chimiques.
-17.
-
-Déboisement de grandes superficies.
+17. Déboisement de grandes superficies.
 
 13
 
@@ -712,9 +689,9 @@ Appendice III
 Critères généraux visant à aider à déterminer l’importance de
 l’impact sur l’environnement d’activités qui ne sont pas inscrites
 sur la liste figurant à l’appendice I
-1. Lorsqu’elles envisagent des activités proposées auxquelles s’applique le par. 5
-de l’art. 2, les Parties concernées peuvent chercher à déterminer si l’activité envisagée est susceptible d’avoir un impact transfrontière préjudiciable important, en
-particulier au regard d’un ou de plusieurs des critères suivants:
+1. Lorsqu’elles envisagent des activités proposées auxquelles s’applique le par. 5 de
+l’art. 2, les Parties concernées peuvent chercher à déterminer si l’activité envisagée
+est susceptible d’avoir un impact transfrontière préjudiciable important, en particulier au regard d’un ou de plusieurs des critères suivants:
 a)
 
 ampleur: activités qui, vu leur nature, sont de grande ampleur;
@@ -735,9 +712,10 @@ sur l’homme ou sur les espèces ou organismes auxquels on attache une valeur p
 ou l’utilisation potentielle d’une zone touchée et les activités imposant une
 charge supplémentaire que le milieu n’a pas la capacité de supporter.
 
-2. Les Parties concernées procèdent ainsi pour les activités proposées dont le site
-se trouve à proximité d’une frontière internationale et pour les activités proposées
-dont le site est plus éloigné et qui pourraient avoir des effets transfrontières importants à grande distance.
+2. Les Parties concernées procèdent ainsi pour les activités proposées dont le site se
+trouve à proximité d’une frontière internationale et pour les activités proposées dont
+le site est plus éloigné et qui pourraient avoir des effets transfrontières importants à
+grande distance.
 
 15
 
@@ -754,15 +732,14 @@ présent appendice la question de savoir si une activité proposée inscrite sur
 figurant à l’appendice I est susceptible d’avoir un impact transfrontière préjudiciable
 important. L’objet de l’enquête est indiqué dans la notification. Le secrétariat notifie
 immédiatement cette demande d’enquête à toutes les Parties à la présente Convention.
-2. La commission d’enquête est composée de trois membres. La partie requérante
-et l’autre partie à la procédure d’enquête nomment, chacune, un expert scientifique
-ou technique et les deux experts ainsi nommés désignent d’un commun accord le
-troisième expert qui est le président de la commission d’enquête. Ce dernier ne doit
-pas être ressortissant de l’une des parties à la procédure d’enquête ni avoir sa résidence habituelle sur le territoire de l’une de ces parties, ni être au service de l’une
-d’elles, ni s’être déjà occupé de l’affaire en question à quelque autre titre que ce soit.
-3. Si, dans les deux mois suivant la nomination du deuxième expert, le président
-de la commission d’enquête n’a pas été désigne, le Secrétaire exécutif de la Commission économique pour l’Europe procède, à la demande de l’une des parties, à sa
-désignation dans un nouveau délai de deux mois.
+2. La commission d’enquête est composée de trois membres. La partie requérante et
+l’autre partie à la procédure d’enquête nomment, chacune, un expert scientifique ou
+technique et les deux experts ainsi nommés désignent d’un commun accord le troisième expert qui est le président de la commission d’enquête. Ce dernier ne doit pas
+être ressortissant de l’une des parties à la procédure d’enquête ni avoir sa résidence
+habituelle sur le territoire de l’une de ces parties, ni être au service de l’une d’elles,
+ni s’être déjà occupé de l’affaire en question à quelque autre titre que ce soit.
+3. Si, dans les deux mois suivant la nomination du deuxième expert, le président de
+la commission d’enquête n’a pas été désigne, le Secrétaire exécutif de la Commission économique pour l’Europe procède, à la demande de l’une des parties, à sa désignation dans un nouveau délai de deux mois.
 4. Si, dans un délai d’un mois à compter de la réception de la notification adressée
 par le secrétariat, l’une des parties a la procédure d’enquête ne nomme pas un expert, l’autre partie peut en informer le Secrétaire exécutif de la Commission économique pour l’Europe, qui désigne le président de la commission d’enquête dans un
 nouveau délai de deux mois. Dès sa désignation, le président de la commission
@@ -770,10 +747,7 @@ d’enquête demande à la partie qui n’a pas nommé d’expert de le faire da
 d’un mois. Lorsque ce délai est écoulé, le président en informe le Secrétaire exécutif
 de la Commission économique pour l’Europe qui procède à cette nomination dans
 un nouveau délai de deux mois.
-5.
-
-La commission d’enquête arrête elle-même son règlement intérieur.
-
+5. La commission d’enquête arrête elle-même son règlement intérieur.
 6. La commission d’enquête peut prendre toutes les mesures voulues pour exercer
 ses fonctions.
 7. Les parties à la procédure d’enquête facilitent la tâche de la commission
@@ -846,11 +820,8 @@ Evaluation de l'impact sur l'environnement dans un contexte transfrontière
 Appendice VI
 
 Eléments de la coopération bilatérale et multilatérale
-1. Les Parties concernées peuvent établir, s’il y a lieu, des arrangements institutionnels ou élargir le champ des arrangements existants dans le cadre d’accords
-bilatéraux et multilatéraux afin de donner pleinement effet à la présente Convention.
-2.
-
-Les accords bilatéraux ou multilatéraux ou autres arrangements peuvent prévoir:
+1. Les Parties concernées peuvent établir, s’il y a lieu, des arrangements institutionnels ou élargir le champ des arrangements existants dans le cadre d’accords bilatéraux et multilatéraux afin de donner pleinement effet à la présente Convention.
+2. Les accords bilatéraux ou multilatéraux ou autres arrangements peuvent prévoir:
 a)
 
 toute mesure supplémentaire aux fins de l’application de la présente
@@ -914,26 +885,22 @@ est le président du tribunal arbitral. Ce dernier ne doit pas être ressortissa
 des parties au différend ni avoir sa résidence habituelle sur le territoire de l’une de
 ces parties, ni être au service de l’une d’elles, ni s’être déjà occupé de l’affaire à
 quelque autre titre que ce soit.
-3. Si, dans les deux mois suivant la nomination du deuxième arbitre, le président
-du tribunal arbitral n’a pas été désigné, le Secrétaire exécutif de la Commission
-économique pour l’Europe procède, à la demande de l’une des parties au différend, à
-sa désignation dans un nouveau délai de deux mois.
-4. Si, dans un délai de deux mois à compter de la réception de la demande, l’une
-des parties au différend ne procède pas à la nomination d’un arbitre, l’autre partie peut en informer le Secrétaire exécutif de la Commission économique pour
-l’Europe, qui désigne le président du tribunal arbitral dans un nouveau délai de deux
-mois. Dès sa désignation, le président du tribunal arbitral demande à la partie qui n’a
-pas nommé d’arbitre de le faire dans un délai de deux mois. Lorsque ce délai est
-écoulé, le président en informe le Secrétaire exécutif de la Commission économique
-pour l’Europe, qui procède à cette nomination dans un nouveau délai de deux mois.
+3. Si, dans les deux mois suivant la nomination du deuxième arbitre, le président du
+tribunal arbitral n’a pas été désigné, le Secrétaire exécutif de la Commission économique pour l’Europe procède, à la demande de l’une des parties au différend, à sa
+désignation dans un nouveau délai de deux mois.
+4. Si, dans un délai de deux mois à compter de la réception de la demande, l’une des
+parties au différend ne procède pas à la nomination d’un arbitre, l’autre partie peut
+en informer le Secrétaire exécutif de la Commission économique pour l’Europe, qui
+désigne le président du tribunal arbitral dans un nouveau délai de deux mois. Dès sa
+désignation, le président du tribunal arbitral demande à la partie qui n’a pas nommé
+d’arbitre de le faire dans un délai de deux mois. Lorsque ce délai est écoulé, le président en informe le Secrétaire exécutif de la Commission économique pour
+l’Europe, qui procède à cette nomination dans un nouveau délai de deux mois.
 5. Le tribunal rend sa sentence conformément au droit international et aux dispositions de la présente Convention.
 6. Tout tribunal arbitral constitué en application des présentes dispositions arrête
 lui-même sa procédure.
 7. Les décisions du tribunal arbitral, tant sur les questions de procédure que sur le
 fond, sont prises à la majorité de ses membres.
-8.
-
-Le tribunal peut prendre toutes les mesures voulues pour établir les faits.
-
+8. Le tribunal peut prendre toutes les mesures voulues pour établir les faits.
 9. Les parties au différend facilitent la tâche du tribunal arbitral et, en particulier,
 par tous les moyens à leur disposition:
 
@@ -955,19 +922,20 @@ Evaluation de l'impact sur l'environnement dans un contexte transfrontière
 10. Les parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
 11. Le tribunal arbitral peut, à la demande de l’une des parties, recommander des
 mesures conservatoires.
-12. Si l’une des parties au différend ne se présente pas devant le tribunal arbitral
-ou ne fait pas valoir ses moyens, l’autre partie peut demander au tribunal de poursuivre la procédure et de rendre sa sentence définitive. Le fait pour une partie de ne
-pas se présenter ou de ne pas faire valoir ses moyens ne fait pas obstacle au déroulement de la procédure. Avant de rendre sa sentence définitive, le tribunal arbitral
-doit s’assu-rer que la demande est fondée en fait et en droit.
+12. Si l’une des parties au différend ne se présente pas devant le tribunal arbitral ou
+ne fait pas valoir ses moyens, l’autre partie peut demander au tribunal de poursuivre
+la procédure et de rendre sa sentence définitive. Le fait pour une partie de ne pas se
+présenter ou de ne pas faire valoir ses moyens ne fait pas obstacle au déroulement de
+la procédure. Avant de rendre sa sentence définitive, le tribunal arbitral doit s’assurer que la demande est fondée en fait et en droit.
 13. Le tribunal arbitral peut connaître et décider des demandes reconventionnelles
 directement liées à l’objet du différend.
 14. A moins que le tribunal d’arbitrage n’en décide autrement en raison des circonstances particulières de l’affaire, les frais du tribunal, y compris la rémunération
 de ses membres, sont supportés à parts égales par les parties au différend. Le tribunal tient un relevé de tous ses frais et en fournit un état final aux parties.
-15. Toute Partie à la présente Convention ayant, en ce qui concerne l’objet du
-différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision
-rendue dans l’affaire peut intervenir dans la procédure, avec l’accord du tribunal.
-16. Le tribunal arbitral rend sa sentence dans les cinq mois suivant la date à laquelle il a été constitué, à moins qu’il ne juge nécessaire de prolonger ce délai d’une
-durée qui ne devrait pas excéder cinq mois.
+15. Toute Partie à la présente Convention ayant, en ce qui concerne l’objet du différend, un intérêt d’ordre juridique susceptible d’être affecté par la décision rendue
+dans l’affaire peut intervenir dans la procédure, avec l’accord du tribunal.
+16. Le tribunal arbitral rend sa sentence dans les cinq mois suivant la date à laquelle
+il a été constitué, à moins qu’il ne juge nécessaire de prolonger ce délai d’une durée
+qui ne devrait pas excéder cinq mois.
 17. La sentence du tribunal arbitral est assortie d’un exposé des motifs. Elle est définitive et obligatoire pour toutes les parties au différend. Le tribunal arbitral la
 communique aux parties au différend et au secrétariat. Ce dernier transmet les informations reçues à toutes les Parties à la présente Convention.
 18. Tout différend entre les parties au sujet de l’interprétation ou de l’exécution de
@@ -980,7 +948,7 @@ effet de la même manière que le premier.
 
 Protection de l'équilibre écologique
 
-Champ d’application de la convention le 22 août 2003
+Champ d'application le 20 juillet 20065
 Etats parties
 
 Ratification
@@ -991,6 +959,7 @@ Allemagne
 Arménie
 Autriche*
 Azerbaïdjan
+Bélarus
 Belgique
 Bulgarie*
 Canada*
@@ -999,41 +968,37 @@ Communauté européenne
 (CE/UE/CEE)*
 Croatie
 Danemark*
-Groënland
+Groenland
 Iles Féroé
-Espagne*
+Espagne**
 Estonie
 Finlande
-France*
+France* **
 Grèce
 Hongrie
-Irlande*
-Italie*
+Irlande**
+Italie**
 Kazakhstan
 Kirghizistan
 Lettonie
 Liechtenstein*
 Lituanie
-Luxembourg*
+Luxembourg**
 Macédoine
 Moldova
-Norvège*
+Norvège**
 Pays-Bas* a
 Pologne
 Portugal
 République tchèqueb
 Roumanie
-Royaume-Uni*
-Gibraltar
-Guernesey
-Ile de Man
-Jersey
 
 4 octobre
 8 août
 21 février
 27 juillet
 25 mars
+10 novembre
 2 juillet
 12 mai
 13 mai
@@ -1044,22 +1009,32 @@ Jersey
 1997 A
 1994
 1999
+2005
 1999
 1995
 1998
 2000 A
 
-10 septembre 1997
-6 novembre 2002
-10 septembre 1997
-10 septembre 1997
+10 septembre
+6 novembre
+10 septembre
+10 septembre
 23 juin
-1999
-30 septembre 1999
-10 septembre 1997
+8 février
+30 septembre
+10 septembre
 11 août
-1998
 20 juillet
+
+1997
+2002
+1997
+1997
+1999
+2006
+1999
+1997
+1998
 2000
 
 24 juin
@@ -1089,11 +1064,6 @@ Jersey
 6 avril
 26 février
 29 mars
-10 octobre
-10 octobre
-10 octobre
-10 octobre
-10 octobre
 
 1997
 1996 A
@@ -1122,11 +1092,6 @@ Jersey
 2000
 2001
 2001
-1997
-1997
-1997
-1997
-1997
 
 10 septembre
 10 septembre
@@ -1155,15 +1120,6 @@ Jersey
 5 juillet
 27 mai
 27 juin
-8 janvier
-8 janvier
-8 janvier
-8 janvier
-8 janvier
-
-22
-
-Entrée en vigueur
 
 1997
 1997
@@ -1192,11 +1148,15 @@ Entrée en vigueur
 2000
 2001
 2001
-1998
-1998
-1998
-1998
-1998
+
+5
+
+22
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 Evaluation de l'impact sur l'environnement dans un contexte transfrontière
 
@@ -1205,12 +1165,22 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni*
+Gibraltar
+Guernesey
+Ile de Man
+Jersey
 Slovaquiec
 Slovénie
-Suède*
+Suède**
 Suisse
 Ukraine
 
+10 octobre
+10 octobre
+10 octobre
+10 octobre
+10 octobre
 19 novembre
 5 août
 24 janvier
@@ -1218,6 +1188,7 @@ Ukraine
 20 juillet
 
 *
+**
 
 a
 b
@@ -1227,20 +1198,41 @@ c
 
 Entrée en vigueur
 
+1997
+1997
+1997
+1997
+1997
 1999
 1998 A
 1992
 1996 A
 1999
 
+8 janvier
+8 janvier
+8 janvier
+8 janvier
+8 janvier
 17 février
-2000
-3 novembre 1998
-10 septembre 1997
-10 septembre 1997
+3 novembre
+10 septembre
+10 septembre
 18 octobre
+
+1998
+1998
+1998
+1998
+1998
+2000
+1998
+1997
+1997
 1999
 
+Réserves et déclarations.
+Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 pourront être consultés à l’adresse du site Internet de la Commission économique des
 Nations Unies pour l’Europe (UNECE):
