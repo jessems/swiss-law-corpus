@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "314.100"
 title: "Legge sulla magistratura dei minorenni"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/102088/it"
+version: "2006-07-21"
+source: "https://www.lexfind.ch/tolv/102092/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19828"
 format: "pdf"
 ---
@@ -40,12 +40,13 @@ c) il Dipartimento delle istituzioni, Sezione della circolazione.
 Elezione, durata e requisiti:
 a) magistrato
 1
-Art. 3
-Il magistrato è nominato dal Gran Consiglio per un periodo di sei anni.
+Art. 31)
+Il Gran Consiglio nomina il magistrato dei minorenni e il sostituto magistrato dei minorenni.
 2
-Il Gran Consiglio nomina per lo stesso periodo un supplente.
+…
 3
-Il magistrato e il supplente devono avere i requisiti richiesti per essere Pretore.
+Il magistrato e il sostituto devono avere i requisiti ﬁssati all’art. 17 cpv. 1 della legge sull’organizzazione
+giudiziaria del 10 maggio 2006.
 4
 L’ufficio del magistrato è a Lugano.
 b) Consiglio per i minorenni
@@ -56,7 +57,8 @@ giudiziario e da due membri scelti tra persone con una formazione in psichiatria
 2
 Il Presidente e il suo supplente non possono essere scelti tra i membri del Tribunale penale cantonale,
 della Camera dei ricorsi penali, della Corte di cassazione e di revisione penale, del Ministero pubblico, dei
-GIAR e non può essere il Magistrato dei minorenni.
+Giudici dell’istruzione e dell’arresto e non può essere il magistrato dei minorenni o il sostituto di
+quest’ultimo.2)
 3
 Il Presidente, i membri del Consiglio per i minorenni ed i loro supplenti, con gli stessi requisiti, sono
 nominati dal Gran Consiglio per un periodo di sei anni.
@@ -74,13 +76,13 @@ c) per l’esecuzione delle pene e delle misure, comprese quelle ordinate in via
 2
 Sono riservate le competenze del Dipartimento delle istituzioni, Sezione della circolazione, per le infrazioni
 poco gravi alla legge federale sulla circolazione stradale.
-Altre competenze del magistrato
 
+Altre competenze del magistrato
 Art. 6
 Il magistrato:
-1)
+3)
 a) …
-b) …2)
+b) …4)
 c) ordina la cancellazione delle pene e delle misure nel casellario giudiziale;
 d)
 se richiesto dà al giudice il suo preavviso circa l’attribuzione dei ﬁgli nelle azioni di divorzio, di
@@ -94,6 +96,16 @@ sua competenza.
 2
 Egli collabora con i magistrati di uguale ordine negli altri Cantoni e con le Autorità interessate alla
 protezione e all’educazione della gioventù.
+Sostituto magistrato dei minorenni
+1
+Art. 7a5)
+Le disposizioni di legge che reggono l’attività del magistrato dei minorenni si applicano anche al
+sostituto.
+2
+Quest’ultimo agisce sotto la vigilanza del magistrato dei minorenni.
+Ripartizione degli incarti
+Art. 7b6) Il magistrato dei minorenni ripartisce gli incarti e può modiﬁcare, anche in corso di procedura, la
+loro attribuzione.
 Competenze del Consiglio per i minorenni
 Art. 8
 Il Consiglio per i minorenni è l’Autorità competente:
@@ -121,40 +133,40 @@ altre infrazioni che, per la loro gravità oggettiva o soggettiva o per la recid
 particolare pericolosità dello stesso.
 3
 Il Dipartimento delle istituzioni, Sezione della circolazione, è competente a pronunciare l’ammonimento e,
-per gli adolescenti, la multa sino a fr. 300.--, ai sensi degli artt. 87, 95 e 96 del Codice penale.
+per gli adolescenti, la multa sino a fr. 300.--, ai sensi degli art. 87, 95 e 96 del Codice penale.
 4
 Il Dipartimento delle istituzioni, Sezione della circolazione, può convocare il minorenne, accompagnato dai
 genitori o dal suo tutore.
 5
 Contro la decisione del Dipartimento delle istituzioni, Sezione della circolazione, il minorenne e i suoi
-rappresentanti legali possono interporre ricorso alla Pretura penale secondo gli artt. 4 e segg. della legge di
-procedura per le contravvenzioni o proporre la revisione secondo gli artt. 19 e segg. della stessa legge.3)
+rappresentanti legali possono interporre ricorso alla Pretura penale secondo gli art. 4 e segg. della legge di
+procedura per le contravvenzioni o proporre la revisione secondo gli art. 19 e segg. della stessa legge.7)
 TITOLO IV
 Rinvii ad altre leggi
-Applicazione di altre leggi4)
+Applicazione di altre leggi8)
 1
 Art. 10
 Se non disposto altrimenti e compatibilmente con le disposizioni della presente legge, sono
 applicate per analogia le norme previste dalla procedura penale ordinaria e dalla legge sull’assistenza
 giudiziaria e sul patrocinio gratuito, segnatamente in materia di garanzie fondamentali, intimazione di atti
-procedurali e requisiti di forma, esclusione e ricusa, difesa d’ufficio e gratuito patrocinio.5)
+
+procedurali e requisiti di forma, esclusione e ricusa, difesa d’ufficio e gratuito patrocinio.9)
 2
 Il Giudice dell’istruzione e dell’arresto, rispettivamente la Camera dei ricorsi penali e la Corte di revisione e
 cassazione penale esercitano analogamente le proprie competenze processuali.
 Disciplina giudiziaria
-Art. 11
-Le disposizioni comuni e di disciplina giudiziaria di cui agli artt. 66 e segg. e 77 e segg. della
-legge organica giudiziaria civile e penale sono applicabili anche al magistrato e ai membri del Consiglio e ai
-supplenti; ai membri e ai supplenti non si applica l’art. 67 LOG.
+Art. 1110) Le disposizioni comuni e di disciplina giudiziaria di cui agli articoli 18 e seguenti e 74 e seguenti
+della legge sull’organizzazione giudiziaria del 10 maggio 2006 sono applicabili anche al magistrato e al
+sostituto e ai membri e ai supplenti del Consiglio; ai membri e ai supplenti del Consiglio non si applica
+l’articolo 19 della legge sull’organizzazione giudiziaria.
 TITOLO V
 Procedura
-
 Capitolo I
 Disposizioni particolari
 Notifica all’Autorità di tutela
 Art. 12
 Il magistrato segnala all’Autorità di tutela i casi di minorenni che si trovano nelle circostanze di
-cui agli artt. 307 e segg. Codice civile e che vengono a sua conoscenza nel corso di un’inchiesta.
+cui agli art. 307 e segg. Codice civile e che vengono a sua conoscenza nel corso di un’inchiesta.
 Disgiunzione
 1
 Art. 13
@@ -209,6 +221,7 @@ riservato il diritto di ricorso secondo la legge di procedura per le contravvenz
 Quando un rilevante interesse pubblico lo giustiﬁca, il magistrato può rilasciare eccezionalmente un
 comunicato stampa.
 Capitolo II
+
 Inchiesta
 Oggetto
 Art. 18
@@ -223,9 +236,6 @@ Per l’accertamento dei fatti il magistrato può valersi degli organi di polizi
 L’intervento degli agenti in uniforme è ammesso solo quando speciali circostanze lo richiedono.
 Operazioni preliminari di polizia
 1
-
-1
-
 Art. 20
 Gli organi di polizia possono procedere in caso di urgenza ad operazioni preliminari, tenendo
 conto dell’età e delle condizioni del minorenne oggetto d’inchiesta e dandone immediato avviso al
@@ -258,7 +268,7 @@ trasmissione dell’atto d’accusa.
 Misure provvisionali
 1
 Art. 22
-Il magistrato può decretare una delle misure previste agli artt. 91 e 92 CP già nel corso
+Il magistrato può decretare una delle misure previste agli art. 91 e 92 CP già nel corso
 dell’inchiesta, segnatamente collocare provvisoriamente il minorenne presso un istituto o una famiglia.
 2
 Contro la misura provvisionale il minorenne e i suoi rappresentanti legali possono interporre ricorso al
@@ -291,6 +301,9 @@ Terminata l’inchiesta, se non è ravvisata un’azione punibile, il magistrato
 del procedimento.
 Atto d’accusa
 1
+
+1
+
 Art. 26
 Se il minore ha commesso un reato molto grave o si tratta di un caso particolarmente
 complesso, il magistrato formula l’atto d’accusa.
@@ -306,7 +319,6 @@ La proposta cresce in giudicato se non viene interposta opposizione ai sensi del
 legge.
 3
 In caso di opposizione, la proposta di giudizio vale quale deferimento al Consiglio per i minorenni.
-
 Udienza davanti al magistrato
 1
 Art. 28
@@ -375,6 +387,7 @@ l’inchiesta d’ufficio.
 2
 Esaurita l’assunzione delle prove, il magistrato fa la sua esposizione a proposito dell’oggetto dell’accusa e
 propone la sanzione applicabile; in seguito la parola viene data al minorenne, al suo difensore e ai suoi
+
 rappresentanti legali.
 3
 Il Presidente disciplina il dibattimento conformemente all’art. 28 cpv. 2 della presente legge.
@@ -386,31 +399,30 @@ Il giudizio sull’opposizione è di competenza del Presidente del Consiglio per
 giudice unico quando il magistrato ha proposto quale sanzione l’ammonimento o la multa.
 TITOLO VI
 Rimedi giuridici
-
 Reclamo al Giudice dell’istruzione e dell’arresto
 1
 Art. 35
 Contro tutti i provvedimenti e le omissioni del magistrato, in ogni stadio dell’inchiesta il
 minorenne e i suoi rappresentanti legali possono interporre reclamo al Giudice dell’istruzione e dell’arresto
-secondo gli artt. 280 e segg. CPP.
+secondo gli art. 280 e segg. CPP.
 2
 Lo stesso diritto spetta alla parte lesa nella misura necessaria per l’esercizio delle proprie pretese ai sensi
 dell’art. 15 della presente legge.
 Ricorso alla Camera dei ricorsi penali
 Art. 36
 Il ricorso alla Camera dei ricorsi penali avviene contro le decisioni del magistrato o del
-Presidente del Consiglio per i motivi, nei termini e con le modalità previste agli artt. 284 e segg. CPP.
+Presidente del Consiglio per i motivi, nei termini e con le modalità previste agli art. 284 e segg. CPP.
 Ricorso per cassazione
 1
 Art. 37
 Contro le sentenze del Consiglio il minorenne e i suoi rappresentanti legali possono inoltrare
-ricorso per cassazione secondo gli artt. 287 e segg. CPP.
+ricorso per cassazione secondo gli art. 287 e segg. CPP.
 2
 Il ricorso per cassazione non è ammesso contro le sentenze di assoluzione.
 Revisione
 1
 Art. 38
-La revisione di una sentenza di condanna ha luogo secondo gli artt. 299 e segg. CPP.
+La revisione di una sentenza di condanna ha luogo secondo gli art. 299 e segg. CPP.
 2
 La revisione di una sentenza assolutoria non è ammissibile.
 TITOLO VII
@@ -444,12 +456,13 @@ secondo le modalità dell’art. 341 CPP.
 Servizio educativo e Patronato minorile
 1
 Art. 42
-Per l’esecuzione delle misure educative pronunciate a norma degli artt. 84 e 91 CP e del
-Patronato minorile in applicazione degli artt. 47 e 379 CP, il magistrato si avvale di un Servizio minorile
+Per l’esecuzione delle misure educative pronunciate a norma degli art. 84 e 91 CP e del
+Patronato minorile in applicazione degli art. 47 e 379 CP, il magistrato si avvale di un Servizio minorile
 composto di educatori specializzati.
 2
 Il Servizio minorile collabora con le Autorità comunali o altri enti pubblici nell’organizzazione ed esecuzione
-delle prestazioni di lavoro previste agli artt. 87 e 95 CP; collabora inoltre con altre Autorità cantonali ed enti
+delle prestazioni di lavoro previste agli art. 87 e 95 CP; collabora inoltre con altre Autorità cantonali ed enti
+
 privati che operano nel settore minorile.
 TITOLO VIII
 Spese
@@ -461,7 +474,6 @@ collocamenti in osservazioni durante l’inchiesta, sono di regola a carico dell
 2
 Per equità o a scopi educativi il magistrato o il Consiglio possono mettere a carico del minorenne, dei
 genitori o del tutore, tutte o parte di tali spese.
-
 Spese di esecuzione
 1
 Art. 44
@@ -481,37 +493,62 @@ Art. 46
 
 La legge sulla magistratura dei minorenni del 4 novembre 1974 è abrogata.
 
+Nomina del sostituto magistrato dei minorenni
+Art. 46a11) Il primo periodo di nomina del sostituto magistrato dei minorenni scade il 31 dicembre 2008.
 Entrata in vigore
 1
 Art. 47
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
 2
-Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 6)
+Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 12)
 
 Pubblicata nel BU 2000, 80.
 
 Note:
 1)
-
-Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
-
+Art. modiﬁcato dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279; precedente modiﬁca:
+BU 2006, 232.
 2)
 
-Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
+Cpv. modificato dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
 
 3)
 
-Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
+Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 4)
 
-Nota marginale modificata dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+Lett. abrogate dalla L 2.6.2004; in vigore dal 1.1.2005 - BU 2004, 337.
 
 5)
 
-Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
 
 6)
+
+Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
+
+7)
+
+Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 130.
+
+8)
+
+Nota marginale modificata dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+
+9)
+
+Cpv. modificato dalla L 3.6.2002; in vigore dal 30.7.2002 - BU 2002, 220.
+
+10)
+
+Art. modificato dalla L 29.5.2006; in vigore dal 21.5.2006 - BU 2006, 279.
+
+11)
+
+Art. introdotto dalla L 29.5.2006; in vigore dal 21.7.2006 - BU 2006, 279.
+
+12)
 
 Entrata in vigore: 1° aprile 2000 - BU 2000, 87.
