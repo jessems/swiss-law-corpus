@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.200"
 title: "Reglement für die Verleihung des Basler Sozialpreises"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18384/de"
+version: "2006-07-23"
+source: "https://www.lexfind.ch/tolv/18386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4301"
 format: "pdf"
 ---
@@ -22,39 +22,47 @@ Integrationsprogramme für solche Personen durch Auftragserteilungen fördern.
 § 1. Die Höhe des Basler Sozialpreises beträgt Fr. 20 000.–. Er kann
 als Geld- oder Sachleistung ausgerichtet werden. Der Preis wird ab
 2003 in allen ungeraden Jahren verliehen.
-§ 2. Als Kriterien zur Verleihung sollen – unter Berücksichtigung der
-Unternehmensgrösse – die Zahl, die Kontinuität und die Qualität der
-Ausbildungs- und Arbeitsstellen dienen, welche ein Unternehmen
+§ 2.1) Als Kriterien zur Verleihung sollen – unter Berücksichtigung
+der Unternehmensgrösse – die Zahl, die Kontinuität und die Qualität
+der Ausbildungs- und Arbeitsstellen dienen, welche ein Unternehmen
 durch Personen mit eingeschränkter Leistungsfähigkeit besetzt oder
 durch Auftragserteilungen fördert. Zu beachten sind auch besondere
-Projekte von Unternehmungen für diesen Personenkreis.
+Projekte von Unternehmungen für diesen Personenkreis. Ebenso zu
+berücksichtigen sind Unternehmen, welche sich in besonderer Weise
+für die Erhaltung von Arbeitsplätzen für leistungseingeschränkte Menschen bemühen.
 § 3. Der Basler Sozialpreis wird in der Regel an Unternehmen verliehen, die ihren Sitz im Kanton Basel-Stadt haben und/oder Personen
 mit eingeschränkter Leistungsfähigkeit mit Wohnsitz im Kanton BaselStadt fördern.
-§ 4. Der Preis wird von einer Kommission (Jury) zuerkannt.
-Die Kommission besteht aus je einer Vertretung aus dem Departementssekretariat des Wirtschafts- und Sozialdepartements, den Sozialversicherungen des Wirtschafts- und Sozialdepartements, den Sozialhilfestellen des Kantons Basel-Stadt und des Ressorts Dienste des
-Erziehungsdepartements (4 Mitglieder) und je einer Vertretung von
-Arbeitgebern, Gewerkschaften und Betroffenen (3 Mitglieder).
-3
-Die Kommission wird vom Regierungsrat jeweils für die vier Jahre
-seiner Amtsdauer gewählt. Wiederwahl ist möglich.
-4
-Die Kommission konstituiert sich selbst, erarbeitet in eigener Kompetenz die Grundlagen für die Jurierung und sorgt für eine geeignete
-Ausschreibung. Neben den Bewerbungen gemäss Ausschreibung können die Kommissionsmitglieder auch eigene Kandidaten nominieren.
-5
-Die Tätigkeit der Kommission erfolgt ehrenamtlich.
-2
+
+1)
+
+§ 2 letzter Satz beigefügt durch RRB vom 11. 7. 2006 (wirksam seit 23. 7. 2006).
 
 1
-1. 1. 2003 63
+1. 10. 2006 74
 
 890.200
 
 Sozialhilfe/Sozialbeiträge
 
-§ 5. Sitzungen der Kommission finden nach Bedarf oder auf Verlangen von drei Mitgliedern statt.
+§ 4.2) Der Preis wird vom Regierungsrat auf Vorschlag der Jury zuerkannt.
 2
-Die Kommission ist beschlussfähig, wenn vier Mitglieder anwesend
-sind. Jedes Mitglied hat eine Stimme.
+Die Jury besteht aus je einer Vertretung des Wirtschafts- und Sozialdepartements, des Erziehungsdepartements, der Sozialversicherungen,
+der Arbeitgebenden und der Arbeitnehmenden, der Betroffenen
+sowie von Expertinnen und Experten. Sie umfasst maximal 9 Mitglieder.
+3
+Die Jury wird vom Regierungsrat jeweils für die vier Jahre seiner
+Amtsdauer gewählt. Wiederwahl ist möglich.
+4
+Die Jury konstituiert sich selbst, erarbeitet in eigener Kompetenz die
+Grundlagen für die Jurierung und sorgt für eine geeignete Ausschreibung. Neben den Bewerbungen gemäss Ausschreibung können die
+Jurymitglieder auch eigene Kandidaturen vorschlagen.
+5
+Die Tätigkeit der Jury erfolgt ehrenamtlich.
+§ 5.3) Sitzungen der Jury finden nach Bedarf oder auf Verlangen von
+drei Mitgliedern statt.
+2
+Die Jury ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder
+anwesend sind. Jedes Mitglied hat eine Stimme.
 3
 Bei Abstimmungen entscheidet das absolute Mehr; bei Stimmengleichheit hat das Präsidium den Stichentscheid.
 § 6. Der Basler Sozialpreis wird jeweils auf höchstens drei Preisträger
@@ -64,4 +72,11 @@ werden können.
 § 7. Dieses Reglement ist zu publizieren; es wird am 1. Januar 2003
 wirksam.
 
+2)
+3)
+
 2
+
+§ 4 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 23. 7. 2006).
+§ 5 Abs. 1 und 2 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 23. 7.
+2006).
