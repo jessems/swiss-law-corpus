@@ -1,306 +1,296 @@
 ---
 jurisdiction: "ZG"
 number: "414.191"
-title: "Reglement über die Diplomprüfungen an der Diplommittelschule"
+title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/110704/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/110706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "pdf"
 ---
 
 414.191
 
-Reglement über die Diplomprüfungen
-an der Diplommittelschule
-vom 5. Juni 20021)
-Der Erziehungsrat des Kantons Zug,
-gestützt auf § 26 Abs. 3 des Gesetzes über die kantonalen Schulen vom
-27. September 19902),
+Reglement über die Abschlussprüfungen
+an der Fachmittelschule
+vom 20. April 2005
+Die Schulkommission der Fachmittelschule,
+gestützt auf § 2 Abs. 2 Bst. g des Gesetzes über die kantonalen Schulen vom
+27. September 19901) und in Ausführung von Art. 12 des Reglements der Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung
+der Abschlüsse von Fachmittelschulen vom 12. Juni 20032),
 beschliesst:
+
 1. Abschnitt
 Allgemeine Bestimmungen
 §1
-Aufsicht
+Prüfungskommission
 1
-Die Diplomprüfungen werden unter Aufsicht der Schulkommission
-durchgeführt.
+Die Prüfungskommission, bestehend aus der Schulkommission sowie einer Vertretung der Berufsbildung, beaufsichtigt die Abschlussprüfungen.
 2
-Sie hat insbesondere folgende Aufgaben:
-a) Bestimmung der Expertinnen und Experten für die Prüfungsabnahme
-b) Entscheid über das Bestehen der Prüfung (§ 15)
-c) Entscheid über Sanktionen bei Unregelmässigkeiten (§ 6)
+Die Prüfungskommission hat insbesondere folgende Aufgaben:
+a) Bestimmung der Expertinnen und Experten für die Prüfungsabnahme,
+b) Entscheid über das Bestehen der Prüfung (§ 12),
+c) Entscheid über Sanktionen bei Unregelmässigkeiten (§ 2),
+d) Entscheid über Einsprachen (§ 18).
 3
-Die Mitglieder der Schulkommission können auch als Expertinnen und
-Experten tätig sein.
-§2
-Abnahme
-Die Prüfungen werden von den Fachlehrpersonen unter Beizug von Expertinnen und Experten abgenommen. Sie treffen gemeinsam den Entscheid
-über die erreichte Punktzahl.
+In dringenden Einzelfällen bestimmt die Direktion für Bildung und Kultur die Expertinnen und Experten.
 1)
 2)
 
-GS 27, 473
-BGS 414.11
+BGS 412.11
+BGS 414.22
 
 1
-1. 1. 2003 - 21
+1. 8. 2006 - 32
 
 414.191
-§3
-Zulassung
+§2
+Durchführung
 1
-Zu den Diplomprüfungen werden Kandidatinnen und Kandidaten zugelassen, die in der 3. Klasse mindestens 90 % aller Jahreslektionen besucht und
-höchstens drei Fächer bzw. Fachbereiche nicht erreicht haben.
+Die Prüfungen werden von der Fachmittelschule durchgeführt.
 2
+Die Fachlehrpersonen bezeichnen die zulässigen Hilfsmittel.
+3
+Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und
+mit Zustimmung der Aufsichtsperson verlassen werden.
+4
+Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede
+andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die
+Verweigerung oder die Ungültigerklärung des Fachmittelschulausweises zur
+Folge haben. Die Prüfungskommission entscheidet auf Antrag der Schulleitung, ob und gegebenenfalls wann die Prüfung wiederholt werden kann.
+5
+Über jeden Vorfall ist von der Aufsichtsperson ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
+6
+Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen.
+
+2. Abschnitt
+Fachmittelschulausweis
+
+§3
+Organisation
+1
+Die Abschlussprüfungen finden grundsätzlich am Ende der dritten Klasse statt. Sie sind Teil der Fach- bzw. Berufsmaturität.
+2
+Einzelne Prüfungsfächer können früher abgeschlossen werden. Die Prüfungskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest.
+3
+Zu den Abschlussprüfungen werden Lernende zugelassen, die in der
+3. Klasse mindestens 90% aller Jahreslektionen besucht haben.
+4
 Über Ausnahmen entscheidet die Schulkommission auf Antrag der
 Schulleitung.
 §4
-Zeitpunkt
+Zuständigkeit für die Abnahme
 1
-Die Diplomprüfungen finden grundsätzlich am Ende der dritten Klasse
-statt.
+Die Prüfungen werden von Fachlehrpersonen und Expertinnen bzw.
+Experten abgenommen.
 2
-Die Schulleitung kann einzelne Prüfungen früher ansetzen.
-
-2. Abschnitt
-Durchführung der Prüfungen
-§5
-Hilfsmittel
-Die Fachlehrpersonen bezeichnen die zulässigen Hilfsmittel.
-§6
-Unregelmässigkeiten
-1
-Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede
-andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die
-Verweigerung oder die Ungültigerklärung des Diplomzeugnisses zur Folge
-haben. Die Schulkommission entscheidet, ob und gegebenenfalls wann die
-Prüfung wiederholt werden kann.
-2
-Liegt der begründete Verdacht einer Unregelmässigkeit vor, muss die
-Prüfung mit neuen Aufgaben wiederholt werden.
-3
-Über jeden Vorfall ist von der Aufsichtsperson ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
-4
-Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und
-mit Zustimmung der Aufsichtsperson verlassen werden.
-5
-Es darf nur das von der Schulleitung ausgeteilte Schreibpapier benützt
-werden.
-6
-Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen.
+Sie setzen gemeinsam die Prüfungsnote.
 2
 
 414.191
-§7
-Art und Dauer der Prüfungen
+§5
+Dauer der Prüfungen
 1
-Die Fremdsprache wird mündlich, das Fach Deutsch mündlich und
-schriftlich geprüft. Im Fach Kontraste wird in den Teilbereichen Gestalten
-und Musik eine praktische Prüfung, im Teilbereich Kunstgeschichte eine
-mündliche Prüfung durchgeführt. Die Fachbereiche Persönlichkeitsbildung /
-Gesellschaftskunde sowie Naturwissenschaften werden schriftlich geprüft.
-Die Prüfungen in den Berufsfeldern sind in der Regel mündlich. In den Berufsfeldern Gestaltung und Musik erfolgt auch eine praktische Prüfung. Im
-Berufsfeld Gesundheit wird schriftlich geprüft.
+Die Dauer einer schriftlichen oder praktischen Prüfung beträgt mindestens zwei und höchstens vier Stunden.
 2
-Kandidatinnen bzw. Kandidaten mit Berufsfeld Gesundheit werden in
-den Naturwissenschaften ohne den Teilbereich Gesundheitslehre geprüft.
-3
-Kandidatinnen bzw. Kandidaten mit den Berufsfeldern Gestaltung und
-Musik werden im Fach Kontraste im Teilbereich Kunstgeschichte geprüft.
-4
-Die Dauer einer schriftlichen Prüfung beträgt mindestens eineinhalb und
-höchstens vier Stunden.
-5
-Die zulässigen Hilfsmittel sind den Expertinnen und Experten zur
-Kenntnis zu bringen.
-6
-Die praktische Prüfung in Gestalten und Musik dauert vier Stunden. Zusätzlich zur praktischen Arbeit ist ein kurzer Bericht über die Arbeit zu verfassen.
-7
 Die mündlichen Prüfungen dauern 15 Minuten.
-
-3. Abschnitt
-Anforderungen
-§8
+§6
 Inhalte
 1
-Die Schülerinnen und Schüler haben sich durch die Diplomprüfung über
-die von der Schule vermittelten Kenntnisse und von Höheren Fachschulen
-bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen.
+Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung
+über die von der Schule vermittelten Kenntnisse und die von Höheren Fachschulen bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen.
 2
-Es sind die Fachkenntnisse und die Selbständigkeit im Denken zu
-prüfen.
+Es sind die Fachkenntnisse und die Selbständigkeit im Denken zu prüfen.
 3
-Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen und werden von den Fachlehrpersonen festgelegt.
-§9
-Beurteilungsskala
+Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen dem Lehrplan und werden von den Fachlehrpersonen festgelegt.
+§7
+Noten
 1
-Für die Prüfungsleistungen in jedem Fach bzw. Fachbereich werden die
-Beurteilungen «sehr gut erreicht», «erreicht» und «nicht erreicht» erteilt.
-3
-1. 1. 2003 - 21
-
-414.191
+Die Fachnoten in Fächern mit abschliessender Prüfung entsprechen dem
+arithmetischen Mittel aus der Erfahrungsnote und der Prüfungsnote und werden auf eine Dezimalstelle gerundet.
 2
-Eine sehr gut erreichte Prüfung wird mit 1,5, eine erreichte Prüfung mit
-1,0 und eine nicht erreichte Prüfung mit 0 gewertet.
+Die Erfahrungsnote entspricht in der Regel dem arithmetischen Mittel
+der beiden Semesternoten des letzten Jahres, in welchem das jeweilige Fach
+unterrichtet wurde. Die Erfahrungsnote wird auf eine Dezimalstelle gerundet.
 3
-In denjenigen Fächern bzw. Fachbereichen, die mündlich und schriftlich
-bzw. praktisch geprüft werden, entspricht die Prüfungsleistung dem Mittel
-aus der mündlichen und schriftlichen bzw. praktischen Beurteilung.
+Prüfungsergebnisse sind ausschliesslich mit ganzen oder halben Noten
+zu bewerten. Bei Prüfungsfächern, welche schriftlich und mündlich bzw.
+praktisch geprüft werden, entspricht die Prüfungsnote dem arithmetischen
+Mittel der Ergebnisse der beiden Prüfungsteile. Das Mittel ist auf halbe Noten zu runden. Liegt das Ergebnis genau in der Mitte zwischen einer halben
+und einer ganzen Zahl, so ist die Auf- oder Abrundung nach der Seite der
+schriftlichen Prüfungsnote vorzunehmen.
 4
-Die Prüfungsleistungen in allen Fächern bzw. Fachbereichen werden zu
-einem Durchschnitt verrechnet und in Diplompunkte umgesetzt.
-
-§ 10
+In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
+5
+Das arithmetische Mittel aller Fachnoten gilt als Gesamtnote. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
+§8
 Massgebende Fächer
 1
-Das Diplomzeugnis ist über die folgenden Fächer bzw. Fachbereiche
-auszustellen:
+Der Abschluss mit Fachmittelschulausweis umfasst mindestens 11 Noten, nämlich in
+3
+1. 8. 2006 - 32
+
+414.191
 a) Deutsch/Philosophie
-b) zwei Fremdsprachen aus Englisch, Französisch, Italienisch
-c) Naturwissenschaften
+b) und c) zwei Fremdsprachen aus Englisch, Französisch, Italienisch
 d) Mathematik
-e) Gesellschaftskunde/Persönlichkeitsbildung
-f) Massenmedien/Geschichte/Wirtschaftskunde
-g) Kunstgeschichte/Musik/Gestalten
-h) Fitness
-i) zwei Fächer aus dem berufsfeldbezogenen Fachbereich
+e) Integrierte Naturwissenschaften
+f) Volkswirtschaft / Betriebswirtschaft / Recht
+g) Geschichte / Staatslehre
+h) Sport
+i) und j) zwei berufsfeldbezogenen Fächern gemäss gewähltem Berufsfeld
+k) einer selbständigen Arbeit
 2
 Die berufsfeldbezogenen Fächer sind:
-im Berufsfeld Gesundheit: Chemie/Physik und Gesundheitslehre
-im Berufsfeld Soziales: Deutsch und erweiterte Sozialwissenschaften
-in den Berufsfeldern Erziehung und Kommunikation: Deutsch und erweiterte Sozialwissenschaften oder eine zweite Fremdsprache
-in den Berufsfeldern Gestaltung bzw. Musik: Gestalten in Theorie und
-Praxis oder Musik in Theorie und Praxis
-§ 11
-Prüfungsfächer
-Die Prüfung erfolgt in folgenden Fachbereichen bzw. Fächern:
+im Berufsfeld Gesundheit und Soziales: berufsfeldbezogene Naturwissenschaften und Sozialwissenschaften
+im Berufsfeld Pädagogik: Musische Aktivitäten und Sozialwissenschaften
+§9
+Prüfungsfächer und Form der Prüfung
+1
+Geprüft werden 6 Fächer, nämlich
 a) Deutsch
-b) eine Fremdsprache (aus Englisch, Französisch, Italienisch)
-c) Persönlichkeitsbildung / Gesellschaftskunde
-d) Naturwissenschaften
-e) Kontraste (Kunstgeschichte/Musik/Gestalten)
-f) ein berufsfeldbezogenes Fach bzw. ein berufsfeldbezogener Fachbereich:
+b) Französisch oder Italienisch oder Englisch
+c) Mathematik und
+d) drei Fächer aus den vier Lernbereichen
+– Sprachen
+– Naturwissenschaften
+– Gesellschaftswissenschaften
+– Musische Aktivitäten und Sport
+2
+Mindestens eines und höchstens zwei der Fächer gemäss Bst. d müssen
+berufsfeldbezogene Fächer sein.
+3
+Die Schulleitung legt fest, welche der Lernbereiche und Fächer geprüft
+werden.
 4
+Die Prüfung wird in Deutsch und einer Fremdsprache schriftlich und
+mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder
+mündlich oder praktisch durchgeführt.
+§ 10
+Selbstständige Arbeit
+1
+Im Rahmen der selbständigen Arbeit sollen die Lernenden nachweisen,
+dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus den Lernberei4
 
 414.191
-im Berufsfeld Gesundheit: Chemie, Physik und Gesundheitslehre
-im Berufsfeld Soziales: Erweiterte Sozialwissenschaften
-in den Berufsfeldern Erziehung und Kommunikation: Erweiterte Sozialwissenschaften oder eine zweite Fremdsprache
-in den Berufsfeldern Gestaltung bzw. Musik: Gestalten oder Musik
-§ 12
-Diplomarbeit
-1
-Die Schülerinnen und Schüler müssen alleine oder auf Antrag zu zweit
-eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit
-erstellen und präsentieren.
+chen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
 2
-Die Schülerinnen bzw. Schüler wählen das Thema, welches der Genehmigung des Lehrerinnen- und Lehrerteams bedarf.
+Die Schule erlässt dazu eine Wegleitung.
 3
-Die Arbeit selber enthält mindestens drei Teile: Problemformulierung,
-Problementwicklung, Schlussfolgerungen. Eigene Beobachtungen, Befragungen usw. sind wichtige Bestandteile der Arbeit. Auch gestalterische Arbeiten enthalten einen schriftlichen Teil.
-4
-Zu spät abgegebene Arbeiten werden nicht bewertet.
-5
-Einzelheiten regelt die Schulleitung.
-§ 13
-Ermittlung der Diplompunktzahl
-1
-Die Diplompunktzahl wird aus den Bewertungen der Semesterbeurteilungsbogen, der Diplomarbeit und der einzelnen Prüfungen ermittelt.
-2
-Grundsätzlich zählen die Beurteilungen der einzelnen Fächer bzw. Fachbereiche in jenen zwei Semestern für das Diplom, in denen sie abgeschlossen
-werden. Im Berufsfeld Gesundheit zählen für das Fach Gesundheitslehre die
-Semesterbeurteilungen des zweiten und dritten Jahres.
-3
-Die Diplompunkte werden folgendermassen vergeben:
-a) Semesterbeurteilungsbogen 5 4,5 4 3,5 3 2,5 2 1,5 1 0,5
-oder 0 Diplompunkte
-b) Diplomarbeit
-2 1,5 1 0,5
-oder 0 Diplompunkte
-c) Diplomprüfungen 5 4,5 4 3,5 3 2,5 2 1,5 1 0,5
-oder 0 Diplompunkte
-4
-Die Maximalpunktzahl beträgt 12 Diplompunkte.
-5
-Die Schulkommission regelt die Umsetzung der Semesterbeurteilungsbogen und des Durchschnitts aus allen Prüfungen in Diplompunkte.
-5
-1. 1. 2003 - 21
-
-414.191
-§ 14
+Das Verfassen der selbständigen Arbeit und die Präsentation erfolgen
+innerhalb eines klar definierten Zeitraums und werden von einer oder mehreren Lehrpersonen begleitet.
+§ 11
 Bestehensnorm
-1
-Folgende Beurteilungen werden gegeben:
-a) «sehr gut erreicht» für 9,5 – 12 Diplompunkte
-b) «erreicht» für 7,0 – 9,0 Diplompunkte
-2
-Das Diplom ist nicht bestanden, wenn die Punktzahl weniger als 7 beträgt oder wenn einer der Bestandteile der Diplomprüfung fehlt.
-§ 15
+Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
+a) der Durchschnitt aus allen Fachnoten mindestens 4.0 beträgt,
+b) höchstens drei Fachnoten ungenügend sind und
+c) die Summe der Notenabweichungen von 4.0 nach unten nicht mehr als
+2.0 Punkte beträgt.
+§ 12
 Entscheid
 1
-Der Entscheid über das Bestehen der Diplomprüfungen wird auf Antrag
-der Schulleitung von der Schulkommission gefällt.
+Der Entscheid über das Erteilen des Fachmittelschulausweises wird auf
+Antrag der Schulleitung von der Prüfungskommission gefällt.
 2
-Das Nichtbestehen der Prüfung ist der Kandidatin bzw. dem Kandidaten
-mit kurzer Begründung und mit Rechtsmittelbelehrung schriftlich mitzuteilen.
-§ 16
-Wiederholung der Diplomprüfung
+Sind die Bedingungen für das Erteilen des Fachmittelschulausweises
+nicht erfüllt, so ist dies der Kandidatin bzw. dem Kandidaten mit kurzer Begründung und mit Rechtsmittelbelehrung schriftlich mitzuteilen.
+§ 13
+Wiederholung der Abschlussprüfung
 1
-Kandidatinnen und Kandidaten, welche die Prüfung nicht bestanden haben, können sich für die nächste ordentliche Prüfung anmelden, wenn sie den
-Unterricht der dritten Klasse wiederholt haben.
+Kandidatinnen und Kandidaten, welchen der Fachmittelschulausweis
+nicht erteilt werden kann, können sich für die nächste ordentliche Prüfung anmelden, wenn sie den Unterricht der dritten Klasse wiederholt haben.
 2
-Nach Bekanntgabe des Prüfungsresultats, spätestens aber vor Beginn der
-Sommerferien, entscheidet die Schülerin bzw. der Schüler über eine allfällige Wiederholung der Diplomarbeit.
-§ 17
+Nach Bekanntgabe der Abschlussnoten, spätestens aber vor Beginn der
+Sommerferien, entscheidet die Schülerin bzw. der Schüler über eine allfällige Wiederholung der selbständigen Arbeit.
+3
+Bei der zweiten Prüfung sind die Kandidatinnen und Kandidaten von jenen Fächern befreit, in denen sie bei der ersten Prüfung mindestens die Note
+5 erreicht haben.
+§ 14
 Besondere Fälle
-Ist die Ermittlung der Diplompunkte nach den Bestimmungen der Paragraphen 13 und 14 nicht möglich, so entscheidet die Schulleitung nach Rücksprache mit den betreffenden Fachlehrpersonen, wie die Diplompunkte zu ermitteln sind.
-§ 18
-Diplomausweis
-Der Diplomausweis enthält:
-a) den Vermerk: «Dieses Diplom entspricht den Richtlinien der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren»;
-b) die Bezeichnung «Diplom DMS» und die Dauer des Schulbesuchs;
-6
+Ist die Ermittlung der Abschlussnoten nach den Bestimmungen des Paragraphen 11 nicht möglich, so entscheidet die Schulleitung nach Rücksprache
+mit den betreffenden Fachlehrpersonen und Expertinnen bzw. Experten, wie
+die Abschlussnoten zu ermitteln sind.
+5
+1. 8. 2006 - 32
 
 414.191
-c) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) sowie Geburtsdatum der Inhaberin bzw. des
-Inhabers;
-d) einen Hinweis auf die drei Bestandteile des Diploms (§ 13);
-e) die Beurteilung aller Fächer, die in die Diplompunkteberechnung einbezogen werden;
-f) die Beurteilung der einzelnen Prüfungen;
-g) den Titel der Diplomarbeit;
-h) die Gesamtbeurteilung «sehr gut erreicht» oder «erreicht»;
-i) die Unterschriften der Vorsteherin oder des Vorstehers der Direktion für
-Bildung und Kultur und der Schulleitung.
-
+§ 15
+Fachmittelschulausweis
+1
+Der Fachmittelschulausweis wird von der Direktion für Bildung und
+Kultur ausgestellt und von der Schulleitung mit unterzeichnet.
+2
+Der Fachmittelschulausweis enthält:
+a) die Bezeichnung Kanton Zug und den Namen der Schule,
+b) Name, Vorname, Heimatort (für Ausländerinnen und Ausländer: Staatsangehörigkeit und Geburtsort) sowie Geburtsdatum der Absolventin bzw.
+des Absolventen,
+c) den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
+d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
+f) das Thema und die Bewertung der selbständigen Arbeit.
+3. Abschnitt
+Fachmaturität
+§ 16
+Abschluss mit Fachmaturität
+Die Fachmaturität wird entsprechend dem Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 der EDK ausgestaltet.
 4. Abschnitt
+Berufsmaturität
+§ 17
+Abschluss mit Berufsmaturität
+1
+Lernende mit Berufsfeld Gesundheit und Soziales können an der Fachmittelschule schulbegleitend die Berufsmaturität erwerben.
+2
+Der Abschluss mit Berufsmaturität richtet sich nach der eidg. Verordnung über die Berufsmaturität1) und nach den Ausführungsbestimmungen 3
+zum Einführungsgesetz Berufsbildung2). Die Funktion der Prüfungsleitung
+wird von der Schulkommission wahrgenommen.
+3
+Voraussetzung für das Erlangen der Berufsmaturität Gesundheit und
+Soziales ist der Fachmittelschulabschluss im Berufsfeld Gesundheit und
+1)
+2)
+
+6
+
+SR 412.103.1
+BGS 413.113
+
+414.191
+Soziales, der dem allgemein bildenden Teil der Berufsmaturität entspricht,
+sowie ein eidgenössisches Fähigkeitszeugnis im Gesundheits- oder Sozialbereich.
+4
+In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
+
+5. Abschnitt
 Schlussbestimmungen
-§ 19
+§ 18
 Rechtsmittel
 1
-Gegen einzelne Bewertungen bei den Diplomprüfungen kann gemäss
+Gegen einzelne Bewertungen bei den Abschlussprüfungen kann gemäss
 § 84 Bst. c des Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Prüfungskommission Einsprache erhoben werden.
 2
 Gegen Einspracheentscheide der Prüfungskommission kann gemäss
-§ 85 Abs. 1 Bst. c des Schulgesetzes innert 20 Tagen seit der Mitteilung Verwaltungsbeschwerde beim Regierungsrat erhoben werden.
+§ 85 Abs. 1 Bst. c des Schulgesetzes1) innert 20 Tagen seit der Mitteilung
+Verwaltungsbeschwerde beim Regierungsrat erhoben werden.
+§ 19
+Übergangsbestimmung
+Schülerinnen und Schüler, die die Diplomprüfungen nach dem bisherigen
+Reglement im Jahre 2006 nicht bestehen, absolvieren als Repetentinnen und
+Repetenten den Unterricht der 3. Klasse und die Abschlussprüfungen nach
+neuem Reglement. Die Schulleitung regelt die Einzelheiten.
 § 20
 Inkrafttreten
 1
 Dieses Reglement gilt erstmals für die Schülerinnen und Schüler, die im
-Sommer 2004 die Diplomprüfung absolvieren.
+Sommer 2007 die Abschlussprüfung absolvieren.
 2
 Das Reglement über die Diplomprüfungen an der Diplommittelschule
-vom 21. Mai 19972) wird auf den 31. Juli 2003 aufgehoben.
-3
-Schülerinnen und Schüler, die die Diplomprüfungen nach dem bisherigen Reglement im Jahre 2003 nicht bestehen, absolvieren den Unterricht der
-dritten Klasse nach dem neuen Reglement.
+vom 5. Juni 20022) wird auf den 31. Juli 2006 aufgehoben.
 
 1)
 2)
 
 BGS 412.11
-GS 25, 635
+GS 27, 473
 
 7
-1. 1. 2003 - 21
+1. 8. 2006 - 32
