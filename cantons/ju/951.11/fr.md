@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "951.11"
 title: "Loi sur la Banque cantonale du Jura"
 lang: "fr"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/48656/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/48657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9185"
 format: "pdf"
 ---
@@ -53,15 +53,16 @@ d'augmentation sont fixés par les statuts.
 Le Canton détient au moins 51% du capital social; il ne peut aliéner
 cette participation minimale. Au-delà de ce minimum, tout porteur
 d'actions est un actionnaire privé.
+
+1
+
+951.11
+
 Autres fonds
 propres
 
 Art. 5 La Banque peut se créer d'autres fonds propres en constituant
 des réserves.
-
-1
-
-951.11
 
 Garantie de l'Etat
 
@@ -113,18 +114,16 @@ Banque. Pour le reste, les incompatibilités sont réglées par la loi
 d'incompatibilité4)5).
 3
 
-Le mandat des membres du conseil d'administration et du comité de
-Banque prend fin au plus tard lors de l'assemblée générale ordinaire
-suivant la date à laquelle ils ont atteint l'âge de soixante-cinq ans
-révolus.
-Assemblée
-générale
-
-Art. 12 L'assemblée générale est l'organe suprême de la Banque.
+…8)
 
 2
 
 951.11
+
+Assemblée
+générale
+
+Art. 12 L'assemblée générale est l'organe suprême de la Banque.
 
 Conseil
 d'administration
@@ -177,6 +176,11 @@ V. Responsabilité
 Art. 18 Tous les organes ainsi que l'ensemble du personnel de la
 Banque sont responsables de l'exécution de leurs obligations
 conformément à la législation fédérale en vigueur.
+
+3
+
+951.11
+
 VI. Répartition du bénéfice
 Art. 196) 1 Cinq pour cent au minimum du bénéfice net est attribué au
 fonds de réserve.
@@ -184,11 +188,6 @@ fonds de réserve.
 
 Après versement d'un dividende de 5%, le solde est distribué comme
 super-dividende ou consacré à la constitution de réserves.
-
-3
-
-951.11
-
 VII. Dispositions finales
 Dissolution
 
@@ -221,18 +220,17 @@ Le secrétaire général : Joseph Boinay
 6)
 
 7)
+8)
 
 RSJU 101
 RS 220
 RS 952.0
 RSJU 170.31
 Nouvelle teneur selon l'art. 13, al. 3, de la loi d'incompatibilité du 29 avril 1982, en
-er
-vigueur depuis le 1 janvier 1983
-er
-Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1
+vigueur depuis le 1er janvier 1983
+Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er
 octobre 1984
-er
-1 janvier 1985
+1er janvier 1985
+Abrogé par le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
 
 4
