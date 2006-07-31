@@ -4,8 +4,8 @@ sr: "232.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/880_880_880"
 title: "Ordonnance du 11 mai 1977 sur la protection des variétés"
 lang: "fr"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20020701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20020701-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,57 +14,61 @@ sur la protection des variétés
 
 232.161
 
-du 11 mai 1977 (Etat le 28 mai 2002)
+du 11 mai 1977 (Etat le 4 juillet 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1 et 3, 13, al. 2, 14, 36, al. 3, et 54 de la loi fédérale
-du 20 mars 19751 sur la protection des obtentions végétales,2
+du 20 mars 1975 sur la protection des obtentions végétales (loi)1,2
 arrête:
 
-Chapitre premier: Dispositions générales
-Section 1. Organisation et principes de la procédure
+Chapitre 1
+Section 1
+
+Dispositions générales
+Organisation et principes de la procédure
+
 Art. 1
 
 Compétence
 
-1 L’exécution de la loi fédérale du 20 mars 19753 sur la protection des obtentions
+1 L’exécution de la loi et de la présente ordonnance est de la compétence du Bureau
 
-végétales (loi) et de la présente ordonnance est de la compétence du Bureau de la
-protection des variétés (bureau), rattaché à l’Office fédéral de l’agriculture4 et des
-stations fédérales de recherches agronomiques (services chargés de l’examen).
+de la protection des variétés (bureau), rattaché à l’Office fédéral de l’agriculture3 et
+des stations fédérales de recherches agronomiques (services chargés de l’examen).
 2 Le bureau est habilité à délivrer le titre de protection et décide sur les questions qui
-
 s’y rapportent conformément à la loi et à la présente ordonnance (art. 23 et 31 de la
 loi). Il a notamment pour tâche:
+
 a.
 
-D’examiner la demande de protection, y compris la dénomination de la
+d’examiner la demande de protection, y compris la dénomination de la
 variété (art. 14 et 18 à 27);
 
 b.
 
-D’annuler le titre de protection (art. 37, al. 2);
+d’annuler le titre de protection (art. 37, al. 2);
 
 c.
 
-De radier des dénominations (art. 17, al. 1);
+de radier des dénominations (art. 17, al. 1);
 
 d.
 
-D’établir des dénominations provisoires (art. 17, al. 2);
+d’établir des dénominations provisoires (art. 17, al. 2);
 
 e.
 
-De tenir le Registre des titres de protection (art. 39) et le Registre des
-demandes de protection (art. 38);
+de tenir le Registre des titres de protection (art. 39) et le Registre des demandes de protection (art. 38);
 
 f.
 
-De remettre le titre de protection de la variété.
+de remettre le titre de protection de la variété.
 
-3 Il incombe aux services chargés de l’examen d’examiner les variétés déposées et de
+3 Il incombe aux services chargés de l’examen d’examiner les variétés déposées et
 
-contrôler les variétés protégées (art. 24, al. 1, et 30 de la loi) quant à leur homogénéité et à leur stabilité en procédant, s’il le faut, à un examen en culture (art. 28 à
+de contrôler les variétés protégées (art. 24, al. 1, et 30 de la loi) quant à leur homogénéité et à leur stabilité en procédant, s’il le faut, à un examen en culture (art. 28 à
+30). A cet effet ils traitent les questions techniques directement avec le déposant de
+la demande ou avec son mandataire. ...4
 
 RO 1977 880
 1
@@ -73,11 +77,9 @@ RS 232.16
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 1983, en vigueur depuis le 5 avril 1983
 (RO 1983 271).
 3
-RS 232.16
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 4
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié).
+Dernière phrase abrogée par le ch. I de l’O du 11 juin 1990 (RO 1990 1030).
 
 1
 
@@ -85,14 +87,12 @@ offices (non publié).
 
 Propriété industrielle
 
-30). A cet effet ils traitent les questions techniques directement avec le déposant de
-la demande ou avec son mandataire. ...5
 4 Les décisions relatives aux droits et obligations du déposant de la demande de
+
 protection, qui ont un caractère impératif, doivent être prises par le bureau. Elles
 seront désignées comme telles, devront être motivées et indiquer les voies de droit.
 Au surplus, les art. 34 à 39 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative6 sont applicables.
-
+administrative (PA)5 sont applicables.
 Art. 2
 
 Maxima légaux
@@ -105,9 +105,9 @@ Art. 3
 Introduction d’une procédure d’office
 
 Lorsque le bureau introduit une procédure d’office, il en informe immédiatement le
-détenteur du titre de protection, ainsi que les autres ayants cause éventuels inscrits
-au Registre des titres de protection.
-Art. 47
+détenteur du titre de protection, ainsi que les autres ayants cause éventuels inscrits au
+Registre des titres de protection.
+Art. 46
 
 Liste des espèces
 
@@ -126,9 +126,9 @@ la protection de roses s’étend jusqu’aux fleurs coupées (art. 13, al. 2, d
 4 Au moment du dépôt de la demande de protection, la variété en question ne doit
 
 pas encore avoir été offerte ou commercialisée en Suisse ou, depuis plus de quatre
-ans, à l’étranger. Pour les vignes, les arbres forestiers, les arbres fruitiers et les
-arbres d’ornement, y compris leurs porte-greffes, le délai est de six ans (art. 5, al. 3,
-de la loi).
+ans, à l’étranger. Pour les vignes, les arbres forestiers, les arbres fruitiers et les arbres
+d’ornement, y compris leurs porte-greffes, le délai est de six ans (art. 5, al. 3, de la
+loi).
 Art. 5
 
 Date de dépôt
@@ -138,32 +138,29 @@ a.
 
 5
 6
-7
 
 2
 
-Pour les envois en provenance de Suisse: la date à laquelle l’envoi a été
-posté et à défaut, la date d’inscription au Registre des demandes de protec-
+pour les envois en provenance de Suisse: la date à laquelle l’envoi a été posté et à défaut, la date d’inscription au Registre des demandes de protection
+du bureau (art. 21, al. 3, et art. 38), ou la date de remise au bureau ou aux
+services chargés de l’examen;
 
-Dernière phrase abrogée par le ch. I de l’O du 11 juin 1990 (RO 1990 1030).
 RS 172.021
 Nouvelle teneur selon le ch. I de l’O du 11 juin 1990 (RO 1990 1030).
 
 Protection des variétés - O
 
-232.161
-
-tion du bureau (art. 21, al. 3, et art. 38), ou la date de remise au bureau ou
-aux services chargés de l’examen;
 b.
 
-Pour les envois en provenance de l’étranger, adressés directement au bureau
+232.161
+
+pour les envois en provenance de l’étranger, adressés directement au bureau
 ou à un service chargé de l’examen: la date de réception par un bureau de
 poste suisse; à défaut, la date d’inscription au Registre des demandes de protection du bureau (art. 21, al. 3, et art. 38), ou la date de remise au bureau ou
 au service d’examen;
 
-c.8 Pour les paiements par virement: la date de débit du compte postal du déposant; à défaut, la date du timbre postal apposé sur l’avis de crédit;
-d.9 Pour les paiements en provenance de l’étranger:
+c.7 pour les paiements par virement: la date de débit du compte postal du déposant; à défaut, la date du timbre postal apposé sur l’avis de crédit;
+d.8 pour les paiements en provenance de l’étranger:
 par virement, la date de réception de l’avis de virement par le premier centre
 de traitement suisse; à défaut, la date du timbre postal apposé sur l’avis de
 crédit.
@@ -178,13 +175,14 @@ cul de la durée de ce délai.
 
 en la matière, le délai imparti commence à courir dès le jour d’expédition de la décision. Jusqu’à preuve du contraire, la date que porte la décision est réputée jour d’expédition.
 3 Lorsque le dernier jour d’un délai coïncide avec un samedi, un dimanche, avec un
+
 jour où le bureau est fermé ou avec un jour férié officiel au domicile ou au siège
 suisse du requérant ou de son mandataire, le délai expire le premier jour ouvrable
 qui suit.
 4 Le 29 février, dernier jour du mois de l’année bissextile, est assimilé au 28 février
+
 de l’année ordinaire. Lorsqu’un délai compté en mois vient à expiration à la fin de
 février, il expire le 28 février dans l’année ordinaire et le 29 février dans l’année bissextile.
-
 Art. 7
 
 Langue
@@ -194,13 +192,14 @@ Langue
 recours (art. 47) doivent être rédigées en langue allemande, française ou italienne
 (langues officielles). La langue officielle adoptée initialement sera en principe
 maintenue.
-2 Les documents justificatifs qui ne sont
+2 Les documents justificatifs qui ne sont pas rédigés dans une langue officielle doi-
 
-pas rédigés dans une langue officielle
-doivent être accompagnés de leur traduction dans une langue officielle. Le bureau
+vent être accompagnés de leur traduction dans une langue officielle. Le bureau peut
+exiger l’authentification de la traduction. Les art. 22, al. 1, let. c, 24, al. 3, et 47,
+al. 2, sont réservés.
 
+7
 8
-9
 
 Nouvelle teneur selon le ch. II 19 de l’O du 1er déc. 1997, en vigueur depuis
 le 1er janv. 1998 (RO 1997 2779).
@@ -210,12 +209,9 @@ le 1er janv. 1998 (RO 1997 2779).
 3
 
 232.161
+Art. 8
 
 Propriété industrielle
-
-peut exiger l’authentification de la traduction. Les art. 22, al. 1, let. c, 24, al. 3, et
-47, al. 2, sont réservés.
-Art. 8
 
 Demande de protection commune
 
@@ -223,11 +219,12 @@ Demande de protection commune
 
 elles désignent l’une d’entre elles ou un tiers en qualité de représentant habilité à
 traiter avec le bureau au nom de toutes.
-2 Aussi longtemps qu’aucun représentant n’est désigné, le bureau peut adresser toutes ses communications, avec effet pour tous les déposants, à la première personne
+2 Aussi longtemps qu’aucun représentant n’est désigné, le bureau peut adresser tou-
+
+tes ses communications, avec effet pour tous les déposants, à la première personne
 ou entreprise nommée dans la demande de protection. Si l’une des autres personnes
 ou entreprises intéressées fait opposition, le bureau impartit à toutes un délai pour
 désigner leur représentant. Lorsque ce délai n’est pas respecté, la demande de protection est rejetée (art. 27, al. 2, de la loi).
-
 Art. 9
 
 Relations avec le représentant désigné
@@ -237,11 +234,15 @@ Relations avec le représentant désigné
 rités administratives n’acceptent en règle générale des communications ou des propositions n’émanant que de lui. Cependant, le mandant peut également, avec effet
 direct, retirer la demande de protection d’une variété ou d’une dénomination, retirer
 le recours ou renoncer à la protection de variétés.
-2 Lorsque le mandant retire une demande de protection de variétés ou renonce à
+2 Lorsque le mandant retire une demande de protection de variétés ou renonce à cette
 
-cette protection, le représentant reste habilité à recevoir les dossiers et les émoluments que les autorités administratives sont tenues de restituer en vertu de la présente ordonnance.
+protection, le représentant reste habilité à recevoir les dossiers et les émoluments que
+les autorités administratives sont tenues de restituer en vertu de la présente ordonnance.
 
-Section 2. Caractéristiques des variétés
+Section 2
+
+Caractéristiques des variétés
+
 Art. 10
 
 Nouveauté
@@ -257,20 +258,20 @@ qu’elle est déjà inscrite dans un registre public ou que sa description exac
 l’objet d’une publication, lorsqu’elle est cultivée régulièrement ou dans une collection de référence, lorsque son matériel de multiplication ou une quelconque récolte
 est déjà offert sur le marché ou commercialisé avec l’assentiment de son obtenteur,
 ou lorsque son existence est devenue fait notoire d’une autre manière.
-
-4
-
-Protection des variétés - O
-
 Art. 11
-
-232.161
 
 Homogénéité
 
 1 Pour l’octroi de la protection, une variété est réputée suffisamment homogène
 
 (art. 5, al. 1, de la loi) lorsque les plantes ne diffèrent entre elles que selon les caractéristiques propres à l’espèce en question, et lorsque les écarts présentés par les
+
+4
+
+Protection des variétés - O
+
+232.161
+
 variétés cultivées à titre de comparaison sont équivalents, tant physiologiquement
 que morphologiquement.
 2 Il y a lieu de tenir compte des particularités que présentent les espèces allogames,
@@ -285,31 +286,33 @@ Pour l’octroi de la protection, une variété est réputée suffisamment stabl
 al. 1, de la loi) lorsque après chaque multiplication ou après chaque cycle de multiplication s’il faut un cycle spécial, ses particularités essentielles correspondent au
 type décrit.
 
-Section 3. Dénomination des variétés
+Section 3
+
+Dénomination des variétés
+
 Art. 13
 
 Principes
 
-1 La dénomination des variétés peut consister en un ou plusieurs mots, lesquels
+1 La dénomination des variétés peut consister en un ou plusieurs mots, lesquels doi-
 
-doivent être faciles à prononcer, marquants et propres à servir de dénomination
-objective.
+vent être faciles à prononcer, marquants et propres à servir de dénomination objective.
 2 Une dénomination n’est pas admise:
 
 a.
 
-Lorsqu’elle ne permet pas de distinguer la variété, et notamment lorsqu’elle
+lorsqu’elle ne permet pas de distinguer la variété, et notamment lorsqu’elle
 se compose uniquement de chiffres (art. 6, al. 2, let. c, de la loi);
 
 b.
 
-Lorsqu’elle peut être soit assimilée à une autre dénomination de variété de la
+lorsqu’elle peut être soit assimilée à une autre dénomination de variété de la
 même espèce botanique ou d’une espèce similaire, déjà déposée ou enregistrée en Suisse ou dans un Etat membre, soit confondue avec elle (art. 6, al. 2,
 let. a, de la loi);
 
 c.
 
-Lorsqu’elle est contraire à l’ordre public ou peut induire en erreur, en particulier lorsqu’elle est faite du nom botanique ou usuel désignant une autre
+lorsqu’elle est contraire à l’ordre public ou peut induire en erreur, en particulier lorsqu’elle est faite du nom botanique ou usuel désignant une autre
 espèce, ou qu’elle est susceptible de faire naître de fausses idées quant à
 l’origine, aux particularités ou à la valeur de la variété, ainsi qu’au sujet de
 l’obtenteur ou du détenteur de la variété (art. 6, al. 2, let. a et b, de la loi).
@@ -317,22 +320,20 @@ l’obtenteur ou du détenteur de la variété (art. 6, al. 2, let. a et b, de l
 3 Si la même variété a déjà été déposée ou enregistrée dans un autre Etat membre, la
 
 dénomination utilisée doit être reprise, à moins que des motifs d’exclusion selon le
-al. 2 ne s’y opposent, que la dénomination ne convienne pas pour des raisons
-d’ordre linguistique, ou que le détenteur de la variété ne démontre qu’un droit d’un
-tiers s’y oppose (art. 6, al. 3, de la loi).
+al. 2 ne s’y opposent, que la dénomination ne convienne pas pour des raisons d’ordre
+linguistique, ou que le détenteur de la variété ne démontre qu’un droit d’un tiers s’y
+oppose (art. 6, al. 3, de la loi).
 4 Le bureau publie, dans la Feuille suisse des brevets, dessins et marques (art. 40,
-
 al. 3), la liste des espèces à considérer comme apparentées lors de l’examen de la
+dénomination de la variété, au sens de l’al. 2, let. b, du présent article et de l’art. 15,
+al. 1 et 3, de la présente ordonnance, ainsi que de l’art. 6, al. 2, let. a, de la loi.
 
 5
 
 232.161
+Art. 14
 
 Propriété industrielle
-
-dénomination de la variété, au sens de l’al. 2, let. b, du présent article et de l’art. 15,
-al. 1 et 3, de la présente ordonnance, ainsi que de l’art. 6, al. 2, let. a, de la loi.
-Art. 14
 
 Examen de la dénomination des variétés
 
@@ -354,15 +355,14 @@ appartient, est mentionnée dans la liste des espèces.
 2 Les marques inscrites dans le registre des marques de l’Institut fédéral de la pro-
 
 priété intellectuelle sont assimilées à celles qui, conformément à l’arrangement de
-Madrid du 14 juillet 196710 concernant l’enregistrement international des marques
-ou au Protocole du 27 juin 198911 relatif à l’Arrangement de Madrid concernant
-l’enregistrement international des marques, ont fait l’objet d’un enregistrement international en la teneur requise et bénéficient de la protection en Suisse.12
+Madrid du 14 juillet 1967 concernant l’enregistrement international des marques9 ou
+au Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques10, ont fait l’objet d’un enregistrement international en la teneur requise et bénéficient de la protection en Suisse.11
 3 En annonçant la dénomination de la variété, le déposant est tenu de déclarer par
-
 écrit qu’il renonce, à partir de la délivrance du titre de protection, à faire valoir, pour
 la variété qui est l’objet de la demande et pour toute autre variété de la même espèce
 botanique ou d’une espèce botanique apparentée, des droits à des marques correspondant à la dénomination de la variété ou pouvant créer une confusion avec elle,
 qui sont protégées en sa faveur dans un autre Etat de l’Union où un titre de protection est accordé pour des variétés de cette espèce.
+
 Art. 16
 
 Utilisation de la dénomination
@@ -375,9 +375,9 @@ que sous la dénomination de cette variété. Il en est de même une fois que la
 la dénomination de cette variété. La dénomination sera facilement reconnaissable et
 bien lisible; elle peut être accompagnée d’un signe complémentaire.
 
+9
 10
 11
-12
 
 6
 
@@ -398,7 +398,7 @@ Radiation de la dénomination
 
 a.
 
-A la demande du détenteur du titre de protection (détenteur du titre) ou d’un
+à la demande du détenteur du titre de protection (détenteur du titre) ou d’un
 tiers, lorsque est produite une décision passée en force prononcée contre
 ledit titulaire, qui porte sur la radiation de la dénomination, ou qu’un droit
 contraire a été rendu vraisemblable et que le détenteur du titre consent à la
@@ -406,7 +406,7 @@ radiation;
 
 b.
 
-A la demande d’une personne tenue, en vertu de l’art. 16, d’utiliser la dénomination, lorsqu’une décision passée en force lui interdit d’utiliser cette
+à la demande d’une personne tenue, en vertu de l’art. 16, d’utiliser la dénomination, lorsqu’une décision passée en force lui interdit d’utiliser cette
 dénomination et que le détenteur du titre a pris part au litige en qualité de
 tiers intervenant.
 
@@ -417,35 +417,51 @@ le bureau établit une dénomination provisoire, si l’auteur de cette demande 
 d’un intérêt légitime. A l’expiration du délai imparti, le bureau peut établir d’office
 une dénomination provisoire.
 
-Chapitre 2. Demande de protection et examen de la variété
-Section 1. Procédure d’enregistrement
+Chapitre 2
+Section 1
+
+Demande de protection et examen de la variété
+Procédure d’enregistrement
+
 Art. 18
 
 Dépôt
 
 1 Le dépôt d’une variété et d’une dénomination de variété a lieu auprès du bureau,
 
-sur formule officielle et en trois exemplaires (formules A et B). Le dépôt relatif à
-une variété consiste à:
+sur formule officielle (formules A et B)12. Le dépôt relatif à une variété consiste à:13
 a.
 
-Présenter la demande de protection de la variété (formule A, art. 19);
+présenter la demande de protection de la variété (formule A, art. 19);
 
 b.
 
-Fournir la description de la variété (art. 20);
+fournir la description de la variété (art. 20);
 
-c.
+c.14 verser la taxe de dépôt (art. 36, al. 1, let. a, de la loi).
+2 Si le déposant qui fait une demande de protection de variété (formule A) n’annonce
 
-Verser la taxe de dépôt (art. 41).
-
-2 Si le déposant qui fait une demande de protection de variété (formule A) n’an-
-
-nonce pas encore la dénomination de celle-ci (formule B), le bureau le somme de le
-faire dans un délai déterminé.
+pas encore la dénomination de celle-ci (formule B), le bureau le somme de le faire
+dans un délai déterminé.
 3 Chaque variété doit faire l’objet d’un dépôt particulier.
 
+12
+13
+14
+
+Les formules peuvent être commandées au Bureau de la protection des variétés
+ou téléchargées d’Internet (www.blw.ch, rubrique protection des variétés).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2633).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2633).
+
+7
+
+232.161
 Art. 19
+
+Propriété industrielle
 
 Demande
 
@@ -453,83 +469,84 @@ Demande
 
 a.
 
-Le nom ou la raison sociale du déposant, son domicile ou son siège, et son
+le nom ou la raison sociale du déposant, son domicile ou son siège, et son
 adresse exacte;
 
 b.
 
-La nationalité du déposant, lorsque ce déposant est une personne physique;
+la nationalité du déposant, lorsque ce déposant est une personne physique;
 
 c.
 
-La dénomination de la variété ou la désignation indiquée lors de l’inscription (référence de l’obtenteur);
-
-7
-
-232.161
-
-Propriété industrielle
+la dénomination de la variété ou la désignation indiquée lors de l’inscription
+(référence de l’obtenteur);
 
 d.
 
-Le nom et l’adresse de son mandataire éventuel. La procuration doit être
+le nom et l’adresse de son mandataire éventuel. La procuration doit être
 jointe à la demande;
 
 e.
 
-Le nom et l’adresse de l’obtenteur initial ou de l’inventeur de la variété,
+le nom et l’adresse de l’obtenteur initial ou de l’inventeur de la variété,
 accompagnés de la confirmation qu’à la connaissance du déposant aucune
 autre personne n’a participé à l’obtention ou à l’invention de la variété;
 
 f.
 
-Des indications concernant l’acquisition de la variété par le déposant, lorsque celui-ci n’est pas, ou n’est pas seul obtenteur initial ou inventeur de la
-variété;
+des indications concernant l’acquisition de la variété par le déposant, lorsque
+celui-ci n’est pas, ou n’est pas seul obtenteur initial ou inventeur de la variété;
 
 g.
 
-La déclaration que du matériel de multiplication de la variété concernée n’a
+la déclaration que du matériel de multiplication de la variété concernée n’a
 jamais été offert dans un but lucratif ou commercialisé, en Suisse, avant le
 dépôt, et à l’étranger, depuis plus de quatre ans avant le dépôt, avec
 l’approbation d’un détenteur de variété ou d’un prédécesseur;
 
 h.
 
-Lorsque la variété est déjà annoncée ou protégée dans un ou plusieurs autres
+lorsque la variété est déjà annoncée ou protégée dans un ou plusieurs autres
 Etats membres de l’Union, l’indication:
-1. De cet ou de ces autres Etats membres,
-2. De la dénomination de la variété,
-3. Du numéro d’ordre sous lequel la demande ou le titre de protection sont
+1. de cet ou de ces autres Etats membres,
+2. de la dénomination de la variété,
+3. du numéro d’ordre sous lequel la demande ou le titre de protection sont
 enregistrés,
-4. De la date de la demande ou de la délivrance du titre de protection;
+4. de la date de la demande ou de la délivrance du titre de protection;
 
 i.
 
-Lorsqu’une priorité est revendiquée selon l’art. 11 de la loi, l’indication de
-la date de la première demande et de l’Etat membre où elle a été présentée;
+lorsqu’une priorité est revendiquée selon l’art. 11 de la loi, l’indication de la
+date de la première demande et de l’Etat membre où elle a été présentée;
 
 k.
 
-Une déclaration, selon l’art. 15, al. 3;
+une déclaration, selon l’art. 15, al. 3;
 
 l.
 
-La signature du déposant ou de son mandataire.
+la signature du déposant ou de son mandataire.
 
 2 La demande doit être accompagnée:
 
-a.
-
-De la taxe de dépôt (art. 26, al. 1, et art. 36, al. 1, let. a, de la loi, ainsi
-qu’art. 41, al. 1, de la présente ordonnance);
-
+a.15 de la taxe de dépôt (art. 26, al. 1, et 36, al. 1, let. a, de la loi);
 b.
 
-D’une récapitulation des formules et documents remis au bureau. A défaut,
-le bureau dresse lui-même cette récapitulation, laquelle est réputée correcte
-jusqu’à preuve du contraire.
+15
+
+8
+
+d’une récapitulation des formules et documents remis au bureau. A défaut, le
+bureau dresse lui-même cette récapitulation, laquelle est réputée correcte jusqu’à preuve du contraire.
+
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2633).
+
+Protection des variétés - O
 
 Art. 20
+
+232.161
 
 Description de la variété
 
@@ -540,13 +557,6 @@ les plantes sont produites par croisement de certaines composantes génétiques,
 principaux caractères morphologiques et physiologiques des géniteurs doivent être
 également mentionnés. La description doit en outre préciser quelles sont les similitudes de la variété annoncée avec d’autres variétés, et indiquer par quoi elle s’en différencie.
 2 La description de la variété peut être complétée par des illustrations.
-
-8
-
-Protection des variétés - O
-
-232.161
-
 3 L’en-tête de la description de la variété doit porter le nom et le prénom ou la raison
 
 sociale du déposant, son domicile ou son siège, ainsi que la désignation de l’espèce
@@ -562,6 +572,7 @@ Réception et ordre chronologique des demandes
 
 doit la rectifier (art. 27, al. 1, de la loi).
 2 Les demandes venant de l’étranger ne sont acceptées que si elles sont déposées par
+
 l’intermédiaire d’un mandataire établi en Suisse, ou si la procuration en faveur d’un
 mandataire établi en Suisse est jointe à l’envoi (art. 3 de la loi).
 3 En cas de doute, l’ordre chronologique des demandes (art. 5, let. a) se détermine
@@ -579,40 +590,39 @@ Légitimation de la priorité
 remise:
 a.
 
-De reproductions des pièces appartenant au dossier de la première demande
+de reproductions des pièces appartenant au dossier de la première demande
 de protection, certifiées par l’autorité qui a traité cette première demande;
 
 b.
 
-D’une attestation de l’autorité citée sous lettre a, concernant la date de la
-première demande de protection;
+d’une attestation de l’autorité citée sous let. a, concernant la date de la première demande de protection;
 
 c.
 
-D’une traduction dans une langue officielle ou en anglais, lorsque la description et l’attestation mentionnées sous lettres a et b ne sont pas rédigées dans
-une langue officielle ou en anglais.
+d’une traduction dans une langue officielle ou en anglais, lorsque la description et l’attestation mentionnées sous let. a et b ne sont pas rédigées dans une
+langue officielle ou en anglais.
 
 2 Le dossier complet légitimant la priorité attachée à un premier dépôt doit être pré-
 
 senté au bureau dans le délai de trois mois, faute de quoi le droit de priorité s’éteint
 (art. 11, al. 2, de la loi).
-3 Les demandes déposées dans des Etats non membres de l’Union sont assimilées à
-celles qui sont déposées dans des Etats membres lorsque les Etats non membres
-accordent la réciprocité (art. 2, al. 2, de la loi).
-
-Art. 23
-
-Publication
-
-Le dépôt de la demande est publié dans la Feuille suisse des brevets, dessins et marques.
 
 9
 
 232.161
 
-Art. 24
-
 Propriété industrielle
+
+3 Les demandes déposées dans des Etats non membres de l’Union sont assimilées à
+
+celles qui sont déposées dans des Etats membres lorsque les Etats non membres
+accordent la réciprocité (art. 2, al. 2, de la loi).
+Art. 23
+
+Publication
+
+Le dépôt de la demande est publié dans la Feuille suisse des brevets, dessins et marques.
+Art. 24
 
 Objections
 
@@ -623,29 +633,30 @@ dénomination de la variété (art. 29 de la loi) à l’adresse du bureau, par 
 trois exemplaires. Les objections doivent:
 a.
 
-Indiquer le nom et le domicile, ou le siège social, de l’auteur des objections,
+indiquer le nom et le domicile, ou le siège social, de l’auteur des objections,
 ainsi que, le cas échéant, le nom et le siège social de son mandataire;
 
 b.
 
-Désigner exactement et complètement la demande contestée;
+désigner exactement et complètement la demande contestée;
 
 c.
 
-Exposer les motifs pour lesquels la variété annoncée ne peut pas être protégée, ou pour lesquels la dénomination proposée ne saurait être admise.
+exposer les motifs pour lesquels la variété annoncée ne peut pas être protégée, ou pour lesquels la dénomination proposée ne saurait être admise.
 
 Il est possible de tenir compte d’office des objections qui ne satisfont pas à ces exigences.
 2 Lorsque des publications doivent servir à prouver que la variété ne peut pas faire
+
 l’objet d’une protection, ou que la dénomination de la variété ne peut être admise, il
 y a lieu d’indiquer la date de ces publications, ainsi que la désignation exacte des
 passages du texte ou des dessins invoqués; s’il n’est pas donné suite à la sommation
 de fournir ces indications, l’auteur des objections ne peut exiger qu’elles soient prises en considération.
 3 Lorsqu’un document servant de preuve n’est pas rédigé dans une langue officielle
+
 ou en anglais, il est loisible d’ordonner qu’une traduction certifiée, dans une langue
 officielle ou en anglais, soit produite. Si la traduction n’est pas déposée dans le délai
-imparti, l’auteur de l’objection ne peut exiger que le document servant de preuve
-soit pris en considération.
-
+imparti, l’auteur de l’objection ne peut exiger que le document servant de preuve soit
+pris en considération.
 Art. 25
 
 Avis du déposant
@@ -656,9 +667,16 @@ objections présentées conformément aux prescriptions sont transmises au
 déposant pour qu’il puisse s’exprimer à leur sujet (art. 29, al. 3, de la loi). Son avis
 doit être remis en la forme écrite et, en trois exemplaires, dans le délai imparti à cet
 effet. A défaut, le déposant ne peut exiger que son avis soit pris en considération.
+
 2 En règle générale, aucune autre procédure n’est engagée.
 
+10
+
+Protection des variétés - O
+
 Art. 26
+
+232.161
 
 Demande de protection relative à une nouvelle dénomination
 
@@ -671,13 +689,10 @@ Autres propositions
 
 Les autres demandes que celles qui sont prévues aux art. 19 et 26 doivent être présentées au bureau par écrit, en trois exemplaires. Elles doivent contenir les indications nécessaires à leur examen et énoncer les motifs qui les justifient.
 
-10
+Section 2
 
-Protection des variétés - O
+Examen des variétés
 
-232.161
-
-Section 2. Examen des variétés
 Art. 28
 
 Lieu, date et culture
@@ -685,8 +700,9 @@ Lieu, date et culture
 1 Les services chargés de l’examen fixent le lieu et la date de l’examen. Ils peuvent
 
 établir des directives concernant la livraison du matériel de multiplication et l’exécution de l’examen de la variété.
-2 Le déposant est tenu de fournir les renseignements nécessaires à l’examen en culture de la variété; la documentation insuffisante est retournée aux fins d’être complétée.
+2 Le déposant est tenu de fournir les renseignements nécessaires à l’examen en cul-
 
+ture de la variété; la documentation insuffisante est retournée aux fins d’être complétée.
 Art. 29
 
 Matériel de multiplication
@@ -710,9 +726,15 @@ Information du déposant
 
 men en cours.
 2 S’il s’annonce en temps voulu, le déposant peut prendre connaissance sur place des
+
 essais en cours (art. 30, al 3. de la loi).
 
+11
+
+232.161
 Art. 31
+
+Propriété industrielle
 
 Rapport d’examen
 
@@ -726,13 +748,6 @@ l’octroi de la protection qu’il demande.
 de consigner dans un projet de description de la variété les caractéristiques morphologiques et physiologiques, ou les combinaisons de particularités qui donnent à la
 variété son critère nouveau. S’il n’est pas possible de distinguer suffisamment la
 variété en question d’une autre variété existante, il importe de motiver cette insuffisance.
-
-11
-
-232.161
-
-Propriété industrielle
-
 3 Le déposant doit pouvoir s’exprimer sur le rapport d’examen et sur le projet de
 
 description de la variété.
@@ -745,8 +760,8 @@ Collaboration d’autres services
 collaboration d’autres services qualifiés pour procéder à la culture de la variété et
 exécuter d’autres essais (art. 24, al. 2, de la loi).
 2 Lorsqu’un service chargé de l’examen est lui-même déposant, le bureau charge
-d’office un tiers qualifié de procéder à l’examen (art. 10 PA13).
 
+d’office un tiers qualifié de procéder à l’examen (art. 10 PA16).
 Art. 33
 
 Prise en considération de résultats d’examens
@@ -760,8 +775,12 @@ pris en considération que si les méthodes d’examen utilisées satisfont aux 
 de la loi et de la présente ordonnance. Les éventuelles conventions qui seraient passées entre le bureau et des services officiels étrangers sur l’échange de résultats
 d’examens, sont réservées.
 
-Chapitre 3. Protection et contrôle de la variété
-Section 1. Octroi de la protection
+Chapitre 3
+Section 1
+
+Protection et contrôle de la variété
+Octroi de la protection
+
 Art. 34
 
 Décision
@@ -769,6 +788,17 @@ Décision
 1 Sur proposition des services chargés de l’examen, le bureau décide de l’octroi de la
 
 protection ou du rejet de la demande (art. 31 de la loi).
+
+16
+
+12
+
+RS 172.021
+
+Protection des variétés - O
+
+232.161
+
 2 La décision doit être notifiée au déposant ou à son ayant cause, ainsi qu’aux per-
 
 sonnes qui ont présenté des objections contre la demande en vertu de l’art. 24.
@@ -782,26 +812,19 @@ l’octroi de la protection sont réunies (art. 47, al. 1), la protection de la 
 accordée par l’inscription sur le Registre des titres de protection (art. 31, al. 2, de la
 loi).
 2 La date officielle de l’inscription de la protection sur le registre est celle du dernier
+
 jour ouvrable de chaque quinzaine du mois.
-
-13
-
-12
-
-RS 172.021
-
-Protection des variétés - O
-
 Art. 36
-
-232.161
 
 Titre de protection de la variété
 
 Le déposant reçoit un titre de protection certifiant l’inscription de la variété (art. 31,
 al. 2, de la loi).
 
-Section 2. Contrôle de la variété protégée
+Section 2
+
+Contrôle de la variété protégée
+
 Art. 37
 
 Contrôle ultérieur
@@ -817,8 +840,12 @@ stabilité de la variété.
 protégée, ou si cette variété protégée ne se révèle pas suffisamment homogène, stable et identique à elle-même, les services chargés de l’examen transmettent l’affaire
 au bureau, accompagnée d’un rapport de contrôle dans le second cas, aux fins d’introduire une procédure en annulation de la protection selon l’art. 17, al. 1, de la loi.
 
-Chapitre 4. Registres de protection des variétés, publications et taxes
-Section 1. Registres et publications
+Chapitre 4
+Section 1
+
+Registres de protection des variétés, publications et taxes
+Registres et publications
+
 Art. 38
 
 Registre des demandes de protection
@@ -829,26 +856,31 @@ des demandes de protection dans l’ordre chronologique de leur réception; il y
 d’indiquer:
 a.
 
-Le numéro d’ordre provisoire;
+le numéro d’ordre provisoire;
 
 b.
 
-Le genre ou l’espèce à laquelle la variété appartient;
+le genre ou l’espèce à laquelle la variété appartient;
+13
+
+232.161
+
+Propriété industrielle
 
 c.
 
-Le nom ou la raison sociale du déposant, son domicile ou son siège social,
+le nom ou la raison sociale du déposant, son domicile ou son siège social,
 ainsi que son adresse exacte;
 
 d.
 
-La dénomination provisoire de la variété ou, si la variété est déjà annoncée
-ou protégée dans un ou plusieurs autres Etats membres, la dénomination
-donnée dans cet ou ces autres Etats membres;
+la dénomination provisoire de la variété ou, si la variété est déjà annoncée ou
+protégée dans un ou plusieurs autres Etats membres, la dénomination donnée
+dans cet ou ces autres Etats membres;
 
 e.
 
-De la date du dépôt et de l’Etat membre intéressés, si le déposant fait valoir
+de la date du dépôt et de l’Etat membre intéressés, si le déposant fait valoir
 un droit de priorité en vertu de l’art. 11 de la loi.
 
 2 Le Registre des demandes de protection n’est pas un registre public, mais, sur
@@ -856,15 +888,8 @@ un droit de priorité en vertu de l’art. 11 de la loi.
 requête, le bureau renseigne les tiers sur les demandes en suspens en tant que les
 intéressés indiquent le nom du déposant ou le numéro d’ordre provisoire donné à la
 demande.
-13
+3 ...17
 
-232.161
-
-Propriété industrielle
-
-3 Les renseignements fournis aux termes du al. 2 sont soumis à une taxe (art. 44,
-
-al. 2).
 Art. 39
 
 Registre des titres de protection
@@ -880,51 +905,58 @@ déterminées doivent faire l’objet d’une remarque y relative.
 
 a.
 
-Le numéro d’ordre du Titre de protection;
+le numéro d’ordre du Titre de protection;
 
 b.
 
-Le genre ou l’espèce à laquelle appartient la variété protégée;
+le genre ou l’espèce à laquelle appartient la variété protégée;
 
 c.
 
-Les modifications touchant l’existence de la protection;
+les modifications touchant l’existence de la protection;
 
 d.
 
-Les modifications touchant le droit à la protection en tant qu’elles sont
+les modifications touchant le droit à la protection en tant qu’elles sont
 démontrées au bureau. Est également réputé modification l’octroi de droits
 limités résultant par exemple de la mise en gage ou de la délivrance d’une
 licence, ou l’extinction de tels droits;
 
 e.
 
-La révocation du mandat ou les modifications touchant la personne du mandataire, lorsque la procuration donnée au nouveau mandataire est produite.
+la révocation du mandat ou les modifications touchant la personne du mandataire, lorsque la procuration donnée au nouveau mandataire est produite.
 
 3 Aussi longtemps qu’une licence exclusive est inscrite sur le registre, aucune autre
+
 licence incompatible avec elle n’est inscrite pour la même variété.
 4 Le bureau peut inscrire d’autres indications qu’il considère comme utiles.
 
+17
+
+14
+
+Abrogé par le ch. I de l’O du 16 juin 2006, avec effet au 1er août 2006 (RO 2006 2633).
+
+Protection des variétés - O
+
 Art. 40
+
+232.161
 
 Publications
 
-1 En vertu de l’art. 33, al. 1, de la loi, le bureau publie:14
-
-14
-
-14
+1 En vertu de l’art. 33, al. 1, de la loi, le bureau publie:18
 
 a.
 
-L’inscription de la variété sur le Registre des titres de protection, avec indication du numéro d’ordre, du genre ou de l’espèce à laquelle appartient la
+l’inscription de la variété sur le Registre des titres de protection, avec indication du numéro d’ordre, du genre ou de l’espèce à laquelle appartient la
 variété protégée, de la dénomination de la variété, du détenteur du titre et, le
 cas échéant, de son mandataire, de l’obtenteur si celui-ci n’est pas le détenteur du titre, de la date de la demande et de sa publication, le cas échéant du
 pays et de la date prioritaires;
 
 b.
 
-La radiation de la variété du Registre des titres de protection;
+la radiation de la variété du Registre des titres de protection;
 
 c.
 
@@ -933,323 +965,149 @@ dénomination de la variété sur le Registre des titres de protection;
 
 d.
 
-Les modifications inscrites sur le registre touchant l’existence de la protection et le droit à la protection (art. 39, al. 2, let. c et d);
-
-Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 8 mars 2002 sur les designs,
-en vigueur depuis le 1er juillet 2002 (RS 232.121).
-
-Protection des variétés - O
+les modifications inscrites sur le registre touchant l’existence de la protection
+et le droit à la protection (art. 39, al. 2, let. c et d);
 
 e.
 
-232.161
+la révocation du mandat ou les modifications touchant la personne du mandataire (art. 39, al. 2, let. e) portées sur le registre.
 
-La révocation du mandat ou les modifications touchant la personne du mandataire (art. 39, al. 2, let. e) portées sur le registre.
-
-2 Il détermine l’organe de publication.15
+2 Il détermine l’organe de publication.19
 3 Il peut communiquer dans l’organe de publication d’autres renseignements qu’il
-considère comme utiles, ou des informations de nature générale concernant la protection des variétés.16
 
-Section 2. Taxes et délais de paiement
+considère comme utiles, ou des informations de nature générale concernant la protection des variétés.20
+
+Section 221
+
+Taxes
+
 Art. 41
 
-Taxe de dépôt
+Taxes dues
 
-1 La taxe de dépôt (art. 36, al. 1, let. a, de la loi) se monte à 260 francs lorsque la
+En plus des taxes visées à l’art. 36, al. 1, de la loi, des taxes sont dues pour les décisions rendues et les prestations fournies dans le domaine de la protection des variétés.
+Art. 42
 
-demande de protection (formule A) est déposée avec la dénomination de la variété
-(formule B). Lorsque la demande de protection n’est accompagnée que d’une référence de l’obtenteur, la taxe de dépôt est de 350 francs.17
-2 La taxe de dépôt couvre les frais causés par l’examen de la dénomination de la
+Applicabilité de l’ordonnance générale sur les émoluments
 
-variété, de la publication du dépôt et de la dénomination de la variété, ainsi que de
-l’octroi de la protection.
-3 Si la taxe de dépôt n’est pas réglée lors de la présentation de la demande, le bureau
-
-informe le déposant qu’à défaut de paiement dans les trente jours (art. 20 à 24 PA18),
-à compter de la notification, la demande sera considérée comme non avenue.
-Art. 4219 Taxes d’examen
-1 Les taxes d’examen (art. 36, al. 1, let. b, de la loi), sont fixées d’après les frais de la
-station fédérale de recherches compétentes. Lorsque l’examen est effectué par un
-service étranger, le déposant prend à sa charge la totalité des frais facturés par ledit
-service.
-2 Les taxes d’examen sont perçues pour chaque année entière ou fraction d’année
-d’examen. Elles échoient le premier jour de l’année d’examen et sont payables dans
-les trente jours qui suivent. L’année d’examen commence à l’expiration du délai fixé
-pour l’envoi du matériel de multiplication.
-3 Lorsqu’un débiteur est en retard, le bureau lui impartit un nouveau délai de
-30 jours en l’avisant que la demande de protection sera rejetée en cas de nonpaiement dans le délai fixé.
-
-15
-16
-17
+L’ordonnance générale du 8 septembre 2004 sur les émoluments22 s’applique, sauf
+disposition particulière de la loi ou de la présente ordonnance.
 
 18
 19
+20
+21
+22
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 8 mars 2002 sur les designs,
 en vigueur depuis le 1er juillet 2002 (RS 232.121).
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 8 mars 2002 sur les designs,
 en vigueur depuis le 1er juillet 2002 (RS 232.121).
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2370). Le nouveau droit est applicable aux taxes devenues exigibles après le
-1er janv. 1995 (ch. II de ladite modification).
-RS 172.021
-Nouvelle teneur selon le ch. I de l’O du 11 juin 1990 (RO 1990 1030).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 8 mars 2002 sur les designs,
+en vigueur depuis le 1er juillet 2002 (RS 232.121).
+Nouvelle teneur selon le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2633).
+RS 172.041.1
 
 15
 
 232.161
-
-Propriété industrielle
-
-4 Lorsqu’il est fait appel, selon l’art. 32, al. 1, à la collaboration d’autres services
-d’examen, le déposant supporte le montant facturé par ces services.
-5 Lorsque le service chargé de l’examen prend en considération les résultats d’examens exécutés à l’étranger (art. 24, al. 2, de la loi et art. 33, al. 2 de la présente
-ordonnance), les frais qui en résultent sont mis à la charge du déposant.
-
 Art. 43
 
-Taxes annuelles
-
-1 Chaque année, pendant la durée de la protection (année de protection), le détenteur
-
-paie une taxe (art. 36, al. 1, let. c, de la loi) fixée selon le tarif suivant:
-Année de protection
-
-Groupe 1
-
-Groupe 2
-
-Groupe 3
-
-180
-200
-250
-300
-400
-500
-300
-
-150
-175
-200
-225
-250
-300
-225
-
-Francs
-
-1re
-2e
-3e
-4e
-5e
-6e à 15e
-16e à 20e
-(et, le cas échéant, pour chacune des années
-suivantes, selon l’art. 14 de la loi)
-
-240
-300
-400
-500
-600
-700
-500
-
-Groupe 1:
-
-blé tendre (à l’exclusion de l’épeautre), maïs, pomme de terre;
-
-Groupe 2:
-
-toutes les autres céréales, les graines fourragères, les fruits et baies,
-les roses de serre;
-
-Groupe 3:
-
-tous les légumes, les plantes médicinales et toutes les plantes
-ornementales, les roses de plein champ.20
-
-La première année de protection commence au début de l’année civile qui suit l’octroi de la protection (art. 34 à 36). La protection expire à la fin de la vingtième année
-civile (art. 14 de la loi). Durant la période séparant l’octroi de la protection (art. 35)
-et le début de la première année de protection, la taxe annuelle est due au prorata du
-temps écoulé. Selon l’art. 35, al. 2, le temps écoulé se calcule par demi-mois, chacun
-de ceux-ci correspondant à un vingt-quatrième de la première taxe annuelle.21
-2 La taxe annuelle échoit le premier jour de chaque nouvelle année de protection;
-
-elle est payable dans les trois mois qui suivent. Le bureau impartit un nouveau délai
-de trente jours au débiteur en retard, en l’avisant que la protection de la variété
-s’éteindra en cas de non-paiement dans le délai fixé,
-
-20
-
-21
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2370). Le nouveau droit est applicable aux taxes devenues exigibles après le
-1er janv. 1995 (ch. II de ladite modification).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 1979, en vigueur depuis le 3 janv. 1980
-(RO 1979 1875).
-
-Protection des variétés - O
-
-232.161
-
-3 Sur proposition de la Commission de spécialistes de la protection des variétés
-(art. 55 de la loi), les taxes annuelles peuvent être réduites dans une mesure convenable pour les espèces qui n’ont pas d’importance commerciale et qui font l’objet
-d’une inscription nouvelle dans la liste des espèces.
-
-Art. 44
-
-Autres taxes
-
-1 Les autres taxes pouvant être perçues sont fixées comme il suit (art. 36, al. 3, de la
-
-loi):
-Francs
-
-a.
-
-Dépôt d’une nouvelle dénomination de la variété, publication de
-cette nouvelle dénomination (art. 14 et 17, al. 2, 1re phrase)
-
-75
-
-b.
-
-Demande de radiation de la dénomination de la variété
-(art. 17, al. 1)
-
-75
-
-c.
-
-Demande en vue de la fixation d’une dénomination provisoire de la
-variété (art. 17, al. 2, 2e phrase)
-
-75
-
-d.
-
-Demande de modification d’inscriptions sur le Registre des titres de
-protection (art. 39, al. 2, let. c, d et e)
-
-75
-
-e.
-
-Procédure de fixation d’une dénomination provisoire de la variété
-(art. 17, al. 2, 3e phrase)
-
-150
-
-f.
-
-Procédure de radiation du titre de protection à la suite:
-1. De renonciation du détenteur selon l’art. 15, al. 1, let. a,
-de la loi.
-2. De non-paiement à temps de la taxe annuelle échue,
-selon l’art. 15, al. 1, let. b, de la loi (art. 43, al. 2,
-de la présente ordonnance)
-3. D’annulation selon l’art. 17 de la loi
-
-75
-150
-
-30022
-
-2 Le Département fédéral de l’économie23 peut ordonner la perception de taxes pour
-d’autres prestations du bureau telles que présentation des registres, renseignements
-donnés sur le contenu des registres, délivrance d’extraits des registres, certifications,
-etc.
-
-Art. 45
-
-Avances de frais
-
-Tout acte administratif soumis au paiement de taxes Peut être assujetti au versement
-d’une avance de frais appropriée ou à la fourniture de sûretés jusqu’à concurrence
-des taxes totales qui seront dues.
-
-22
-
-23
-
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2370). Le nouveau droit est applicable aux taxes devenues exigibles après le
-1er janv. 1995 (ch. II de ladite modification).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-
-17
-
-232.161
-
-Art. 4624
-
 Propriété industrielle
 
-Exigibilité des taxes
+Calcul des taxes
 
-1 Lorsqu’un déposant retire sa demande ou que celle-ci est rejetée pour une raison
+1 Les taxes sont calculées d’après les tarifs mentionnés à l’annexe 2.
+2 Si l’annexe 2 n’indique pas de tarif, la taxe est calculée en fonction du temps
 
-quelconque, la taxe de dépôt déjà payée revient en entier à la Caisse fédérale..
-2 Les taxes d’examen devenues exigibles vont à la charge du déposant.
+consacré. Le tarif horaire est de 90 à 200 francs selon les connaissances requises de
+la part du personnel exécutant.
+3 Lorsqu’une décision ou une prestation pour laquelle l’annexe 2 indique un tarif
 
-Chapitre 5. Dispositions finales
-Section 1. Juridiction administrative
+occasionne un travail d’une ampleur inhabituelle, les taxes sont calculées selon
+l’al. 2.
+Art. 44
+
+Taxe pour l’examen de la variété
+
+Le service chargé de l’examen calcule la taxe pour l’examen de la variété en fonction du temps consacré. Si un service étranger est chargé de l’examen ou que des
+résultats d’examen sont repris, les frais correspondants sont considérés comme
+débours. Si l’examen dure plusieurs années, la taxe est facturée annuellement.
+Art. 45
+
+Taxe annuelle
+
+1 La taxe annuelle est fixée à 240 francs par an et par variété.
+2 Si la protection de la variété n’est pas accordée le premier jour d’une année civile,
+
+la taxe annuelle est calculée pro rata temporis.
+Art. 46
+Abrogé
+
+Chapitre 5
+Section 1
+
+Dispositions finales
+Juridiction administrative
+
 Art. 47
 
 Recours administratif
 
 1 Les décisions du bureau peuvent faire l’objet d’un recours devant la Commission
 
-de recours en matière de propriété intellectuelle (art. 25 de la loi).25
+de recours en matière de propriété intellectuelle (art. 25 de la loi).23
 2 Lorsqu’un document servant de preuve n’est pas rédigé dans une langue officielle
 ni en anglais, la présentation d’une traduction certifiée conforme, dans une langue
 officielle ou en anglais, peut être ordonnée. Si une telle traduction n’est pas déposée
-dans le délai imparti à cet effet, le document servant de preuve n’est pas pris en considération. Au demeurant, la procédure est régie par la loi fédérale du 20 décembre
-1968 sur la procédure administrative26.
+dans le délai imparti à cet effet, le document servant de preuve n’est pas pris en considération. Au demeurant, la procédure est régie par la PA24.
 
-Art. 4827
+23
 
-Section 2. Commission de spécialistes
+24
+
+16
+
+Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 3 fév. 1993 concernant
+l’organisation et la procédure des commissions fédérales de recours et d’arbitrage,
+en vigueur depuis le 1er janv. 1994 (RS 173.31).
+RS 172.021
+
+Protection des variétés - O
+
+232.161
+
+Art. 4825
+
+Section 2
+
+Commission de spécialistes
+
 Art. 49
 La Commission de spécialistes de la protection des variétés (art. 55 de la loi) se
 compose de 15 membres au plus. Le Département fédéral de l’économie établit le
 règlement de la commission et en désigne les membres.
 
-Section 3. Entrée en vigueur
+Section 3
+
+Entrée en vigueur
+
 Art. 50
 La présente ordonnance entre en vigueur le 1er juin 1977.
-24
 
 25
 
-26
-27
+Abrogé par le ch. 5 l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et
+la procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
 
-18
-
-Nouvelle teneur selon le ch. I de l’O du 19 oct. 1994, en vigueur depuis le 1er janv. 1995
-(RO 1994 2370). Le nouveau droit est applicable aux taxes devenues exigibles après le
-1er janv. 1995 (ch. II de ladite modification).
-Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 3 fév. 1993 concernant
-l’organisation et la procédure des commissions fédérales de recours et d’arbitrage,
-en vigueur depuis le 1er janv. 1994 (RS 173.31).
-RS 172.021
-Abrogé par le ch. 5 l’annexe 3 à l’O du 3 fév. 1993 concernant l’organisation et la
-procédure des commissions fédérales de recours et d’arbitrage (RS 173.31).
+17
 
 232.161
 
-Protection des variétés - O
+Propriété industrielle
 
-Annexe28
+Annexe 126
 (art. 4, al. 1)
 
 Liste des espèces
@@ -1329,15 +1187,16 @@ Broméliacées
 Crucifères
 Buxacées
 
-28
+26
 
-Nouvelle teneur selon le ch. II de l’O du 11 juin 1990 (RO 1990 1030).
+18
 
-19
+Anciennement annexe. Nouvelle teneur selon le ch. II de l’O du 11 juin 1990
+(RO 1990 1030).
 
 232.161
 
-Propriété industrielle
+Protection des variétés - O
 
 Latin
 
@@ -1435,11 +1294,11 @@ Iridaceae
 
 Iridacées
 
-20
+19
 
 232.161
 
-Protection des variétés - O
+Propriété industrielle
 
 Latin
 
@@ -1538,11 +1397,12 @@ Portulacacées
 Primulacées
 Proteacées
 Pteridacées
-21
+
+20
 
 232.161
 
-Propriété industrielle
+Protection des variétés - O
 
 Latin
 
@@ -1624,4 +1484,49 @@ Zingibéracées
 
 La protection porte aussi sur toute espèce produite par hybridation d’espèces appartenant à des familles différentes dont l’une au moins est mentionnée dans la liste.
 
+21
+
+232.161
+
+Propriété industrielle
+
+Annexe 227
+(art. 43, al. 1)
+
+Taxes pour prestations de services et décisions
+Francs
+
+Dépôt relatif à une variété avec indication provisoire ou ultérieure
+de la dénomination
+
+400
+
+Dépôt avec indication définitive de la dénomination de la variété
+
+300
+
+Publication d’une modification dans le registre des dépôts ou le registre
+des titres de protection
+
+100
+
+Demande de prolongation du délai pour la présentation de documents
+et de matériel
+
+100
+
+Dépens en cas de non-respect de délais fixés pour la présentation
+de documents et de matériel
+
+200
+
+Rappel en cas de factures non payées
+
+100
+
+27
+
 22
+
+Introduite par le ch. II de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006
+(RO 2006 2633).
