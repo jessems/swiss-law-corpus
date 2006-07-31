@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060201-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,10 @@ format: "pdf"
 Ordonnance du DFF
 concernant les éléments mobiles applicables à l’importation
 de produits agricoles transformés
-du 27 janvier 2005 (Etat le 7
-
-février 2006)
+du 27 janvier 2005 (Etat le 25 juillet 2006)
 
 Le Département fédéral des finances,
-vu l’art. 3, al.1, de l’ordonnance du 22 décembre 2004 concernant les éléments
+vu l’art. 3, al. 1, de l’ordonnance du 22 décembre 2004 concernant les éléments
 de protection industrielle et les éléments mobiles applicables à l’importation de produits agricoles transformés1,
 en accord avec le Département fédéral de l’économie,
 arrête:
@@ -54,17 +52,18 @@ RS 632.111.722
 Tarif des douanes suisses
 
 Annexe3
+(art. 1)
 
 Eléments mobiles
 Numéro du tarif Elément mobile Elément mobile
-douaniera
 pour les importa- pour les autres
+douaniera
 tions de l’UE aux importations
 taux préférentiels
 
 Numéro du tarif Elément mobile Elément mobile
-douaniera
 pour les importa- pour les autres
+douaniera
 tions de l’UE aux importations
 taux préférentiels
 
@@ -75,11 +74,6 @@ masse nette
 Fr. par 100 kg
 masse nette
 (poids effectif)
-
-2
-
-Fr. par 100 kg
-brut
 
 0403.1010
 .1020
@@ -123,6 +117,8 @@ brut
 .2012
 .2013
 
+2
+
 21.60
 29.25
 121.70
@@ -164,6 +160,9 @@ brut
 487.20
 394.40
 208.80
+
+Fr. par 100 kg
+brut
 
 41.75
 50.75
@@ -208,14 +207,6 @@ brut
 297.35
 
 1806.2014
-
-133.70
-
-210.55
-
-Fr. par 100 kg
-brut
-
 .2015
 .2019
 .2071
@@ -258,6 +249,7 @@ brut
 .2019
 .2081
 
+133.70
 47.75
 88.90
 53.50
@@ -300,6 +292,10 @@ brut
 46.75
 224.85
 
+Fr. par 100 kg
+brut
+
+210.55
 105.75
 125.40
 103.50
@@ -342,15 +338,6 @@ brut
 42.50
 276.45
 
-1901.2082
-.2084
-
-149.70
-106.80
-
-183.55
-140.75
-
 632.111.722.1
 
 Importation de produits agricoles transformés
@@ -375,9 +362,8 @@ Fr. par 100 kg
 masse nette
 (poids effectif)
 
-Fr. par 100 kg
-brut
-
+1901.2082
+.2084
 .2085
 .2089
 .2091
@@ -425,6 +411,8 @@ brut
 .4019
 .4090
 
+149.70
+106.80
 75.15
 57.40
 259.00
@@ -432,7 +420,7 @@ brut
 106.10
 78.25
 64.30
-40.50
+48.60
 46.75
 46.75
 49.80
@@ -472,6 +460,11 @@ brut
 20.60
 32.70
 
+Fr. par 100 kg
+brut
+
+183.55
+140.75
 99.40
 75.95
 328.15
@@ -479,7 +472,7 @@ brut
 138.50
 102.35
 84.30
-56.35
+65.35
 42.50
 42.50
 53.85
@@ -523,20 +516,6 @@ brut
 .1090
 .2000
 .3000
-
-22.75
-8.80
-16.40
-9.60
-
-26.65
-18.00
-17.00
-12.55
-
-Fr. par 100 kg
-brut
-
 .9010
 .9090
 1905.1010
@@ -581,6 +560,10 @@ brut
 .1092
 .1094
 
+22.75
+8.80
+16.40
+9.60
 6.40
 18.35
 38.10
@@ -625,6 +608,13 @@ brut
 73.50
 114.65
 
+Fr. par 100 kg
+brut
+
+26.65
+18.00
+17.00
+12.55
 7.90
 17.70
 35.35
@@ -669,21 +659,6 @@ brut
 70.00
 118.20
 
-2004.9013
-.9043
-2005.2011
-.2012
-
-0.00
-0.00
-114.65
-88.75
-
-8.20
-8.20
-118.20
-84.55
-
 3
 
 632.111.722.1
@@ -710,6 +685,14 @@ Fr. par 100 kg
 masse nette
 (poids effectif)
 
+2004.9013
+.9043
+2005.2011
+.2012
+2007.1000
+.9120
+.9921
+.9929
 2008.1110
 .9998
 2101.1211
@@ -729,17 +712,20 @@ masse nette
 2106.1011
 .9021
 .9022
-.9023
-.9040
-2106.9050
-.9060
-.9061
 3
 a
 b
 
 4
 
+0.00
+0.00
+114.65
+88.75
+0.00
+0.00
+0.00
+0.00
 51.75
 0.00
 69.25
@@ -759,15 +745,18 @@ b
 46.75
 0.00
 0.00
-0.00
-0.00
-45.35
-464.00
-314.80
 
 Fr. par 100 kg
 brut
 
+8.20
+8.20
+118.20
+84.55
+4.30
+21.45
+21.00
+21.45
 39.05
 7.05
 109.20
@@ -787,12 +776,12 @@ brut
 69.75
 37.70
 32.05
-24.00
-8.45
-52.00
-530.15
-335.75
 
+2106.9023
+.9040
+.9050
+.9060
+.9061
 .9062
 .9063
 .9064
@@ -819,6 +808,11 @@ brut
 Fr. par 100 kg
 brut
 
+0.00
+0.00
+45.35
+464.00
+314.80
 232.00
 245.20
 162.40
@@ -842,11 +836,16 @@ brut
 4.40
 382.25
 
-Nouvelle teneur selon le ch. I de l'O du DFF du 11 janv. 2006 (RO 2006 221).
+Nouvelle teneur selon le ch. I de l’O du DFF du 13 juillet 2006 (RO 2006 2941).
 RS 632.10 annexe
 Selon l’O du 8 mars 2002 sur le libre-échange pour les marchandises en
 provenance de l’UE (RS 632.421.0).
 
+24.00
+8.45
+52.00
+530.15
+335.75
 262.55
 256.95
 183.80

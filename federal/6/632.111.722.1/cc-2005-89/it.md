@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordinanza del DFF del 27 gennaio 2005 concernente gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060201-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFF
 concernente gli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
-del 27 gennaio 2005 (Stato 7 febbraio 2006)
+del 27 gennaio 2005 (Stato 25 luglio 2006)
 
 Il Dipartimento federale delle finanze,
 visti l’articolo 3 capoverso 1 dell’ordinanza del 22 dicembre 20041 concernente gli
@@ -97,7 +97,7 @@ Voce di tariffaa
 .2011
 .2012
 .2013
-2014
+1806.2014
 .2015
 .2019
 
@@ -419,6 +419,8 @@ Voce di tariffaa
 .3000
 .9010
 .9090
+1905.1010
+.1020
 
 Elemento
 mobile per le
@@ -439,7 +441,7 @@ Fr. per 100 lordi
 106.10
 78.25
 64.30
-40.50
+48.60
 46.75
 46.75
 49.80
@@ -484,11 +486,13 @@ Fr. per 100 lordi
 9.60
 6.40
 18.35
+38.10
+35.00
 
 138.50
 102.35
 84.30
-56.35
+65.35
 42.50
 42.50
 53.85
@@ -533,11 +537,11 @@ Fr. per 100 lordi
 12.55
 7.90
 17.70
+35.35
+40.40
 
 Voce di tariffaa
 
-1905.1010
-.1020
 .2011
 .2012
 .2013
@@ -577,10 +581,14 @@ Voce di tariffaa
 .1014
 .1092
 .1094
-.9013
+2004.9013
 .9043
 2005.2011
 .2012
+2007.1000
+.9120
+.9921
+.9929
 2008.1110
 .9998
 
@@ -600,8 +608,6 @@ massa netta
 
 Fr. per 100 lordi
 
-38.10
-35.00
 65.30
 56.00
 32.80
@@ -645,11 +651,13 @@ Fr. per 100 lordi
 0.00
 114.65
 88.75
+0.00
+0.00
+0.00
+0.00
 51.75
 0.00
 
-35.35
-40.40
 86.90
 76.00
 48.80
@@ -693,6 +701,10 @@ Fr. per 100 lordi
 8.20
 118.20
 84.55
+4.30
+21.45
+21.00
+21.45
 39.05
 7.05
 
@@ -719,9 +731,9 @@ Voce di tariffaa
 2106.1011
 .9021
 .9022
-.9023
+2106.9023
 .9040
-2106.9050
+.9050
 .9060
 .9061
 3
@@ -881,7 +893,7 @@ Fr. per 100 lordi
 4.00
 476.50
 
-Nuovo testo giusta il n. I dell'O del DFF dell'11 gen. 2006 (RU 2006 221).
-RU 632.10 allegato
+Nuovo testo giusta il n. I dell’O del DFF del 13 lug. 2006 (RU 2006 2941).
+RS 632.10, Allegato
 Secondo l’O dell’8 mar. 2002 sul libero scambio per le merci provenienti dall’UE
 (RS 632.421.0).
