@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "415.11"
 title: "Verordnung des Regierungsrates über die Förderung des Sports"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/87046/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/87049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17675"
 format: "pdf"
 ---
@@ -39,12 +39,12 @@ Departement
 
 Sportamt
 
-1) SR 415.01
+1) SR 415.0
 2) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2011
 
 1
 
@@ -76,8 +76,6 @@ Grundsatz
 Freiwilliger
 Schulsport
 
-Lehrkräfte
-
 2
 
 § 6
@@ -97,17 +95,19 @@ Die Teilnahme am freiwilligen Schulsport ist in der Regel unentgeltlich.
 Der Kanton kann nach Massgabe der Richtlinien des Departementes
 Beiträge an die Entschädigung der Leiterinnen und Leiter sowie an
 kantonale Anlässe leisten.
-§ 8
-Das Sportamt arbeitet mit den Seminaren zur Ausbildung von Lehrkräften
-und dem Amt für Lehrerinnen- und Lehrerfortbildung zusammen, welche
-die Aus- und Fortbildung der Lehrkräfte im Sportunterricht zu
-gewährleisten haben.
 
-1/2006
+2/2011
 
 Förderung des Sports - RRV
 
+§ 8 1)
+Das Sportamt arbeitet mit Lehrerbildungsstätten und Ämtern zusammen,
+die mit der Aus- und Fortbildung der Lehrkräfte im Sportunterricht befasst
+sind.
+
 415.11
+
+Lehrkräfte
 
 III. Jugend und Sport
 § 9
@@ -140,7 +140,28 @@ Planung
 
 Bau, Unterhalt
 
+1) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
+
+des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen
+und Kindergärten, in Kraft gesetzt auf den 1. August 2006.
+
+2/2011
+
+3
+
+415.11
+
+Förderung des Sports - RRV
+
 V. Schlussbestimmungen
+Aufhebung
+bisherigen
+Rechtes
+
+Inkrafttreten
+
+4
+
 § 13
 Die Verordnung über «Jugend und Sport» (J+S) vom 20. Februar 1973
 sowie die Verordnung über Turnen und Sport an den Schulen vom 9. April
@@ -148,12 +169,4 @@ sowie die Verordnung über Turnen und Sport an den Schulen vom 9. April
 § 14
 Diese Verordnung tritt auf den 1. Januar 1996 in Kraft.
 
-1/2006
-
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
-3
+2/2011
