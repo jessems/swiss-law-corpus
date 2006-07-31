@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/68279/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/68281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 416.212
 Ausführungsbestimmungen
 über die Berufsmaturitätsschule
-vom 7. September 20041
+vom 22. August 20061
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 25 des Berufsbildungsgesetzes vom 13. Dezember 20022 und der Berufsmaturitätsverordnung vom 30. November 19983,
-gestützt auf Artikel 3 Buchstabe d, Artikel 19 Absatz 3 Buchstabe b und
-Artikel 23 der Berufsbildungsverordnung vom 8. September 19954 sowie
-Artikel 72 Absatz 1 Buchstabe h des Schulgesetzes vom 28. Mai 19785,
+in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung
+vom 13. Dezember 20022 und der Verordnung über die Berufsmaturität vom
+30. November 19983,
+gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 20064,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -29,48 +29,67 @@ Geltungsbereich
 1
 
 Diese Ausführungsbestimmungen regeln das Angebot, die Organisation,
-die Aufnahme, den Unterricht, die Leistungsbeurteilung und Promotion
-sowie die Berufsmaturitätsprüfung an der Berufsmaturitätsschule am Berufsund Weiterbildungszentrum.
+die Aufnahme, den Unterricht, die Leistungsbeurteilung und die Promotion
+sowie die Berufsmaturitätsprüfung an der Berufsmaturitätsschule.
 2
 
-Inhalt, Struktur und Umfang des Unterrichts, die Zulassung, die Leistungsbeurteilung, die Promotion und der Ausschluss sowie die Berufsmaturitätsprüfung richten sich nach den Bestimmungen der Verordnung über die
-Berufsmaturität6 und den Vorgaben der Zentralschweizer Berufsmaturitätskommission (ZBMK), soweit diese im Folgenden nicht ergänzt werden.
+Inhalt, Dauer und Organisation des Unterrichts, die Zulassung, die
+Leistungsbeurteilung, die Promotion und der Ausschluss sowie die
+Berufsmaturitätsprüfung richten sich nach den Bestimmungen der
+Verordnung über die Berufsmaturität5 und den Vorgaben der
+Zentralschweizer Berufsmaturitätskommission (ZBMK), soweit diese im
+Folgenden nicht ergänzt werden.
 Art. 2
 
 Angebot
 
 1
-Die Ausbildung an
+
+Die Ausbildung an der Berufsmaturitätsschule bereitet auf den Erwerb der
 Berufsmaturität vor.
-
-der
-
-Berufsmaturitätsschule
-
-bereitet
-
-auf
-
-die
-
 2
 
-Die Berufsmaturitätsschule bietet folgende fachliche Richtungen an:
-a. technische Berufsmaturität,
-b. kaufmännische Berufsmaturität,
-c. Berufsmaturität für Gesundheits- und Sozialberufe.
+Die Berufsmaturität wird als Vollzeitmodell angeboten.
+
 3
 
-Die Berufsmaturität kann als berufsbegleitendes Teilzeit- und/oder Vollzeitmodell angeboten werden (BMS-2).
+Die Berufsmaturitätsschule bietet folgende fachliche Richtungen an:
+a. technische Richtung,
+b. kaufmännische Richtung,
+c. gesundheitliche und soziale Richtung.
+4
+
+Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements
+auf Grund der Nachfrage die Anzahl der Klassen und die Durchführung der
+Angebote nach Absatz 3 fest.
 Art. 3
 
 Zuordnung
 
-Die Berufsmaturitätsschule Obwalden ist Teil des Ausbildungsangebots des
+Die Berufsmaturitätsschule Obwalden ist Teil des Leistungsangebots des
 Berufs- und Weiterbildungszentrums.
+Art. 4
+
+Kostentragung durch die Studierenden
+
+1
+Der Berufsmaturitätsunterricht ist für Studierende mit Wohnsitz im Kanton
+Obwalden unentgeltlich.
+2
+
+Für Studierende anderer Kantone wird der entsprechende Betrag gemäss
+interkantonaler Vereinbarungen dem Wohnortskanton in Rechnung gestellt.
+3
+
+Die Studierenden tragen die Kosten für Lehrmittel, Schulmaterial,
+Exkursionen und Reisespesen für den Schulbesuch.
+
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
+416.212
 
 II. Organisation
-Art. 4
+Art. 5
 
 Bildungs- und Kulturdepartement
 
@@ -78,93 +97,91 @@ Das Bildungs- und Kulturdepartement:
 a. stellt die Verbindung zu den eidgenössischen und regionalen Berufsmaturitätsgremien sicher;
 b. stellt Antrag an das Bundesamt für Berufsbildung und Technologie
 betreffend die eidgenössische Anerkennung für die Berufsmaturitätslehrgänge;
-
-Ausführungsbestimmungen über die Berufsmaturitätsschule
-
-416.212
-
 c. genehmigt die Organisation der Berufsmaturitätsschule;
 d. stellt die Berufsmaturitätszeugnisse aus;
-e. entscheidet im Einzelfall über die Anerkennung besonderer Ausbildungsgänge auf Antrag der Schulkonferenz;
-f. entscheidet in allen Fragen, die nicht einer andern Instanz zugewiesen
-sind.
-Art. 5
-1
-
-Berufsmaturitätskommission
-
-Die Berufsbildungskommission amtet als Berufsmaturitätskommission.
-
-2
-
-Die Berufsmaturitätskommission:
-a. legt die Berufsmaturitätsprüfungsfächer und die Prüfungsart fest;
-b. überwacht die ordnungsgemässe Durchführung des Aufnahmeverfahrens und der Berufsmaturitätsprüfungen;
-c. ernennt die Expertinnen und Experten;
-d. entscheidet über die Anerkennung besonderer Ausbildungsgänge im
-Einzelfall auf Antrag der Schulkonferenz.
+e. entscheidet im Einzelfall über die Anerkennung besonderer
+Ausbildungsgänge auf Antrag der Schulkonferenz.
 Art. 6
+
+Amt für Berufsbildung
+
+Das Amt für Berufsbildung:
+a. legt auf Antrag der Schulkonferenz die Berufsmaturitätsprüfungsfächer
+und die Prüfungsart fest;
+b. überwacht die ordnungsgemässe Durchführung des Aufnahmeverfahrens und der Berufsmaturitätsprüfungen;
+c. ernennt auf Antrag der Schulkonferenz die Expertinnen und Experten;
+d. entscheidet über die Anerkennung besonderer Ausbildungsgänge im
+Einzelfall auf Antrag der Schulkonferenz;
+e. entscheidet in allen Fragen, die nicht einer andern Instanz zugewiesen
+sind.
+Art. 7
 
 Schulkonferenz
 
 1
-
 Die Schulkonferenz besteht aus dem Rektor oder der Rektorin und dem
 Prorektor oder der Prorektorin sowie allen Fachlehrpersonen.
 2
 
-Sie:
-a. stellt Antrag an die Berufsmaturitätskommission über die Anerkennung
-besonderer Ausbildungsgänge im Einzelfall sowie über die Berufsmaturitätsprüfungsfächer und die Prüfungsart;
+Die Schulkonferenz:
+a. stellt dem Amt für Berufsbildung Antrag über die Berufsmaturitätsprüfungsfächer, die Prüfungsart sowie die Wahl der Expertinnen und
+Experten;
 b. entscheidet über die Promotion am Semesterende;
-c. legt die Berufsmaturitätsnoten fest.
-Art. 7
+c. legt anlässlich der Prüfungskonferenz die Berufsmaturitätsnoten fest.
+Art. 8
 
-Prüfende
+Fachlehrpersonen
 
 1
 
+Die Fachlehrpersonen verfügen über die in der eidgenössischen Berufsmaturitätsverordnung6 festgelegten beruflichen Qualifikationen. Sie sind
+anstellungsmässig den Lehrpersonen an der Kantonsschule gleichgestellt.
+2
+
 Die Fachlehrpersonen nehmen als Prüfende die Berufsmaturitätsprüfung
 ab.
-2
+3
 
 Sie setzen in Absprache mit den Expertinnen und Experten die
 Prüfungsnoten fest und bestätigen die Richtigkeit der gegebenen Noten
-
 durch ihre Unterschrift auf dem Notenblatt.
-3
+4
 
 Bei Uneinigkeit entscheidet die prüfende Fachlehrperson.
 
-Art. 8
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
+Art. 9
+
+416.212
 
 Expertinnen und Experten
 
 1
 
 Die Expertinnen und Experten sind von der Zentralschweizer
-Berufsmaturitätskommission anerkannte und von der Berufsmaturitäts-
-
-kommission ernannte externe Fachleute.
+Berufsmaturitätskommission anerkannte und vom Amt für Berufsbildung
+ernannte externe Fachleute.
 2
-
 Sie begutachten die schriftliche und überwachen den ordnungsgemässen
 Verlauf der mündlichen Berufsmaturitätsprüfung. Sie verfassen ein
-
 Prüfungsprotokoll.
 3
+
 Sie bestätigen die Richtigkeit der gegebenen Prüfungsnoten durch ihre
 Unterschrift auf dem Notenblatt.
 4
-Expertinnen und Experten werden gemäss der Spesenregelung für die
-kantonale Verwaltung entschädigt.
 
-Ausführungsbestimmungen über die Berufsmaturitätsschule
-
-416.212
+Expertinnen und Experten werden für ihre Tätigkeit analog der Expertinnen
+und Experten der Lehrabschlussprüfung und für Spesen gemäss den
+Ausführungsbestimmungen über die Spesenentschädigungen und Zulagen
+im Staatsdienst7 entschädigt.
+5
+Für kantonale Angestellte gilt dieselbe Regelung, wenn die Tätigkeit
+ausserhalb der Arbeitszeit ausgeführt wird.
 
 III. Aufnahme
-Art. 9
+Art. 10
 
 Aufnahmebedingungen
 
@@ -172,7 +189,7 @@ In die Berufsmaturitätsschule wird aufgenommen, wer:
 a. über eine abgeschlossene anerkannte Berufslehre verfügt und
 b. die Aufnahmeprüfung bestanden hat oder
 c. von der Aufnahmeprüfung dispensiert worden ist.
-Art. 10
+Art. 11
 
 Aufnahmeverfahren
 
@@ -194,7 +211,7 @@ Das Rektorat entscheidet über die Aufnahme in die Ausbildung zur
 Berufsmaturität nach bestandener Aufnahmeprüfung oder erfolgter
 Dispensation, über Gesuche um prüfungsfreie Aufnahme und um
 Teildispensation von der Aufnahmeprüfung.
-Art. 11
+Art. 12
 
 Verzicht auf Aufnahmeprüfung
 
@@ -205,7 +222,12 @@ zurückliegt und bei der Abschlussprüfung ein Notendurchschnitt von 5,0
 oder mehr erzielt worden ist;
 b. der Gesuchsteller oder die Gesuchstellerin vor nicht mehr als einem
 Kalenderjahr, bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule, bereits eine Berufsmaturitäts-Aufnahmeprüfung bestanden hat.
-Art. 12
+
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
+Art. 13
+
+416.212
 
 Aufnahmeprüfung
 
@@ -228,8 +250,6 @@ Aufnahmeprüfung festlegen.
 
 Einzelfall
 
-5
-
 andere
 
 Fachbereiche
@@ -238,22 +258,19 @@ für
 
 die
 
+5
+
 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Noten
 mindestens 4,0 beträgt und nicht mehr als eine Fachnote unter 4,0 liegt.
 6
 
 Die Prüfung bleibt ein Jahr gültig.
 
-Ausführungsbestimmungen über die Berufsmaturitätsschule
-
-416.212
-
 IV. Unterricht
-Art. 13
+Art. 14
+1
 
 Fächer
-
-1
 
 Der Unterricht umfasst
 Ergänzungsfächer.
@@ -268,10 +285,11 @@ und
 Grundlagenfächer sind Deutsch, Französisch, Englisch, Mathematik,
 Geschichte und Staatslehre und Volkswirtschaft/Betriebswirtschaft/Recht.
 3
-Die Schwerpunkt- und Ergänzungsfächer werden durch die Rahmenlehrpläne des Bundesamtes für Berufsbildung und Technologie
-
+Die Schwerpunkt- und Ergänzungsfächer werden durch die
+Rahmenlehrpläne des Bundesamts für Berufsbildung und Technologie
 vorgegeben.
-Art. 14
+
+Art. 15
 
 Dispensation vom Unterricht
 
@@ -279,46 +297,7 @@ Wer in einem Fach über die Kenntnisse gemäss Rahmenlehrplan und
 Schullehrplan verfügt, kann von diesem Fach durch das Rektorat dispensiert
 werden.
 
-V. Leistungsbeurteilung, Promotion und Semesterzeugnis
-Art. 15
-1
-
-Leistungsbeurteilungen
-
-Leistungsbeurteilungen
-
-sind
-
-in
-
-ganzen
-
-und
-
-in
-
-halben
-
-Noten
-
-auszudrücken, 6 ist die beste, 1 die geringste Note:
-6 = sehr gut
-
-3 = ungenügend
-
-5 = gut
-4 = genügend
-
-2 = schwach
-1 = sehr schwach
-
-2
-
-Ergibt sich bei der Berechnung einer Durchschnittsnote ein Bruch, der über
-oder unter einem Viertelswert (0,25/0,75) liegt, wird in Richtung der
-
-nächsten ganzen oder halben Note gerundet. Viertelswerte (0,25 und
-0,75) werden auf die nächste halbe oder ganze Note aufgerundet.
+V. Promotion und Semesterzeugnis
 Art. 16
 
 Promotionsregelung
@@ -331,20 +310,25 @@ b. höchstens zwei Fachnoten unter 4,0 sind;
 c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
 Wert 2,0 nicht übersteigt.
 2
+
 Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch
 promoviert.
 3
-Für die Vollzeitausbildung hat die provisorische Promotion ins zweite
-Semester keine Auswirkungen auf die Zulassung zur Berufsmaturitäts-
 
-prüfung.
+Für die Vollzeitausbildung hat die provisorische Promotion ins zweite
+Semester keine Auswirkungen auf die Zulassung zur Berufsmaturitätsprüfung.
 4
 
 Im Fall der viersemestrigen Teilzeitausbildung ist während der ganzen
 Ausbildung höchstens eine provisorische Promotion zulässig.
+
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
 Art. 17
 
-Zeugnis
+416.212
+
+Semesterzeugnis
 
 1
 
@@ -354,13 +338,8 @@ Beurteilung der Leistung für jedes Fach eingetragen ist.
 
 Die Fachnoten der Semesterzeugnisse ergeben sich aus schriftlichen
 und/oder mündlichen Arbeiten, die sich über das ganze Semester
-
-angemessen verteilen.
-
-Ausführungsbestimmungen über die Berufsmaturitätsschule
-
-416.212
-
+angemessen verteilen. Fachnoten werden in ganzen und halben Noten
+gesetzt.
 3
 
 Sie setzen sich in der Regel aus mindestens drei Einzelnoten pro Semester
@@ -374,7 +353,9 @@ Art. 18
 
 Zulassung
 
-Zur Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht hat.
+Zur Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht hat und die
+Promotionsregelung gemäss Art. 16 dieser Ausführungsbestimmungen
+erfüllt.
 Art. 19
 
 Prüfungsfächer
@@ -385,14 +366,11 @@ Die Berufsmaturitätsprüfung umfasst fünf Grundlagenfächer und
 mindestens ein Schwerpunktfach. Zusätzlich können Ergänzungsfächer
 geprüft werden.
 2
-Die Berufsmaturitätskommission bestimmt, welche Schwerpunkt- und
+
+Das Amt für Berufsbildung bestimmt, welche Schwerpunkt- und
 Ergänzungsfächer geprüft werden, sofern in den Rahmenlehrplänen des
 Bundes nichts festgelegt ist.
 3
-
-Über die Projektarbeit findet ein Prüfungsgespräch statt.
-
-4
 
 Die übrigen Fächer sind prüfungsfrei.
 
@@ -401,17 +379,18 @@ Art. 20
 Prüfungsstoff
 
 1
-Der Prüfungsstoff orientiert sich an den jeweiligen Rahmenlehrplänen des
-Bundes.
-2
-In den Sprachfächern können anerkannte Diplome für die Berufsmaturitätsprüfung angerechnet werden.
 
+Der Prüfungsstoff orientiert sich an den jeweiligen Rahmenlehrplänen des
+Bundes und an den Schullehrplänen.
+2
+
+In den Sprachfächern werden anerkannte Diplome für die Berufsmaturitätsprüfung angerechnet. Die Anrechnung erfolgt gemäss den
+Vorgaben der Eidgenössischen Berufsmaturitätskommission.
 Art. 21
 
 Zeitpunkt und Form der Abschlussprüfung
 
 1
-
 Die Berufsmaturitätsprüfungen finden im
 Vollzeitausbildung am Ende der Ausbildung statt.
 
@@ -424,7 +403,7 @@ einjährigen
 2
 Im Falle einer viersemestrigen Teilzeit-Ausbildung können zwei Fächer
 nach dem dritten Semester abgeschlossen werden. Die Fächer werden
-vorgängig durch die Berufsmaturitätskommission festgelegt.
+vorgängig durch das Amt für Berufsbildung festgelegt.
 
 Art. 22
 
@@ -432,9 +411,42 @@ Prüfungsart
 
 Mögliche Prüfungsarten sind:
 a. schriftliche Prüfung,
-b. mündliche Prüfung,
-c. Projektarbeit (mit Prüfungsgespräch).
+b. mündliche Prüfung.
+
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
 Art. 23
+
+416.212
+
+Notenberechnung
+
+1
+
+Die Erfahrungsnote ist der Durchschnitt der Semesternoten auf 1/10 Note
+gerundet.
+2
+
+Die Prüfungsnote ist die Note der Abschlussprüfung oder des
+arithmetischen Mittels, wenn mehrere Prüfungsteile geprüft werden. Es gibt
+nur ganze und halbe Noten.
+3
+
+Die Fachnote ist der Durchschnitt aus Erfahrungsnote und Prüfungsnote
+und wird auf 1/10 Note gerundet. Bei Fächern ohne Abschlussprüfung
+entspricht sie der Erfahrungsnote.
+4
+
+Die Gesamtnote ist das Mittel aller Fachnoten gemäss Rahmenlehrplan
+des Bundesamts für Berufsbildung und Technologie, gerundet auf 1/10
+Note.
+Art. 24
+
+Interdisziplinäre Projektarbeit
+
+Die Note der Interdisziplinären Projektarbeit wird im Berufsmaturitätszeugnis
+ausgewiesen. Sie wird nicht in die Gesamtnote miteinberechnet.
+Art. 25
 1
 
 Prüfungsorganisation
@@ -445,68 +457,33 @@ Die Prüfungsorganisation obliegt dem Rektorat.
 
 Die Abschlussprüfungen werden von den unterrichtenden Lehrpersonen
 vorbereitet und durchgeführt.
-Art. 24
-1
+Art. 26
 
 Voraussetzung für das Bestehen
 
 Die Berufsmaturitätsprüfung ist bestanden, wenn:
-
-Ausführungsbestimmungen über die Berufsmaturitätsschule
-
-416.212
-
 a. die Gesamtnote mindestens 4,0 beträgt;
 b. höchstens zwei Fachnoten ungenügend sind;
 c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
 Wert 2,0 nicht übersteigt.
-2
-
-Die Gesamtnote der Berufsmaturitätsprüfung ist der Durchschnitt aus allen
-Fachnoten der Prüfungsfächer, der Fächer ohne Abschlussprüfung und der
-Note der Projektarbeit. Sie wird auf eine Dezimalstelle gerundet.
-3
-
-Die Fachnote in den Prüfungsfächern ist der Mittelwert aus dem
-Prüfungsergebnis und der Erfahrungsnote. Sie wird auf eine Dezimalstelle
-gerundet.
-4
-Die Fachnote
-Erfahrungsnote.
-
-in
-
-den
-
-Fächern
-
-ohne
-
-Abschlussprüfung
-
-ist
-
-die
-
-Die Erfahrungsnote ist der Durchschnitt aus den letzten
-Semesterzeugnissen. Sie wird auf eine Dezimalstelle gerundet.
-
-zwei
-
-5
-
-Art. 25
+Art. 27
 
 Wiederholung der Berufsmaturitätsprüfung
 
 1
+
 Wer nicht bestanden hat, kann die Berufsmaturitätsprüfung einmal
 wiederholen. Dabei werden nur jene Fächer geprüft, in denen bei der ersten
 Prüfung eine ungenügende Fachnote erreicht wurde.
 2
-
 In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem
-Prüfungsergebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
+Prüfungsergebnis
+als
+Fachnote,
+ohne
+Berücksichtigung
+von
+Erfahrungsnoten.
 3
 
 An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht geprüft
@@ -521,18 +498,23 @@ Erfahrungsnoten für die Berechnung der Fachnote berücksichtigt.
 In Fächern, in denen der Berufsmaturitätsabschluss nicht wiederholt
 werden muss, wird die Fachnote des ersten Abschlusses übernommen.
 6
+7
 
 Auf Gesuch hin können alle Fächer wiederholt werden.
 
-7
-
 Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
-Über Ausnahmen befindet das Rektorat.
-Art. 26
+Über Ausnahmen entscheidet das Rektorat.
+
+Ausführungsbestimmungen über die Berufsmaturitätsschule
+
+Art. 28
+
+416.212
 
 Berufsmaturitätszeugnis
 
 1
+
 Wer die vorgeschriebene Ausbildung der Berufsmaturitätsschule am
 Berufs- und Weiterbildungszentrum besucht und die Berufsmaturitätsprüfung
 erfolgreich bestanden hat, erhält das eidgenössische Berufsmaturitätszeugnis.
@@ -549,35 +531,21 @@ Leistungen.
 
 Das Berufsmaturitätszeugnis wird vom Bildungs- und Kulturdepartement
 ausgestellt und vom Rektor oder der Rektorin mitunterzeichnet.
-Art. 27
-1
+Art. 29
 
 Unredlichkeiten anlässlich der Prüfung
 
+1
+
 Bei Unredlichkeiten im Zusammenhang mit der Berufsmaturitätsprüfung,
 insbesondere bei Mitnahme oder Gebrauch unerlaubter Hilfsmittel, kann die
-Prüfung von der Berufsmaturitätskommission als nicht bestanden erklärt
-werden. Strafrechtliche Folgen bleiben vorbehalten.
-
-Ausführungsbestimmungen über die Berufsmaturitätsschule
+Prüfung vom Amt für Berufsbildung als nicht bestanden erklärt werden.
+Strafrechtliche Folgen bleiben vorbehalten.
 2
-
-Die Berufsmaturitätskommission entscheidet,
-betreffenden Fach wiederholt werden kann.
-
-ob
-
-die
-
-416.212
-
-Prüfung
-
-im
-
+Das Amt für Berufsbildung entscheidet, ob die Prüfung im betreffenden
+Fach wiederholt werden kann.
 3
-
-In besonders schweren Fällen kann die Berufsmaturitätskommission den
+In besonders schweren Fällen kann das Amt für Berufsbildung den
 Ausschluss für die gesamte Prüfung verfügen.
 4
 
@@ -585,29 +553,23 @@ Bleibt jemand unentschuldigt einer Prüfung fern, so gilt diese als abgelegt
 und wird mit der Note 1 bewertet.
 5
 
-Liegt eine Unredlichkeit vor, so stellt die Berufsmaturitätskommission der
+Liegt eine Unredlichkeit vor, so stellt das Amt für Berufsbildung der
 Kandidatin oder dem Kandidaten im betreffenden Fach neue
 Prüfungsaufgaben.
 
 VII. Schlussbestimmungen
-Art. 28
+Art. 30
 
-Rechtsmittel
+Aufhebung bisherigen Rechts
 
-1
-
-Gegen Entscheide oder Verfügungen im Zusammenhang mit diesen
-Ausführungsbestimmungen kann innert 10 Tagen bei der Berufsmaturitätskommission schriftlich und begründet Beschwerde erhoben werden.
-2
-
-Gegen Entscheide und Verfügungen der Berufsmaturitätskommission kann
-innert 20 Tagen schriftlich und begründet beim Regierungsrat Beschwerde
-eingereicht werden.
-Art. 29
+Die Ausführungsbestimmungen über die Berufsmaturitätsschule vom
+7. September 20048 werden aufgehoben.
+Art. 31
 
 Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Oktober 2004 in Kraft.
+Diese Ausführungsbestimmungen treten rückwirkend auf den 1. August
+2006 in Kraft.
 
 1
 2
@@ -615,10 +577,14 @@ Diese Ausführungsbestimmungen treten am 1. Oktober 2004 in Kraft.
 4
 5
 6
+7
+8
 
-ABl 2004, 1113
+ABl 2006, 1230
 SR 412.10
 SR 412.103.1
-GDB 416.11
 GDB 410.1
 SR 412.103.1
+SR 412.103.1
+GDB 141.114
+ABl 2004, 1113
