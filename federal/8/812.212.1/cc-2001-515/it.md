@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/515"
 title: "Ordinanza del 17 ottobre 2001 sulle autorizzazioni nel settore dei medicamenti (Ordinanza sull'autorizzazione dei medicamenti, OAMed)"
 short: "OAMed"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20040901-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/515/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-515-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle autorizzazioni nel settore dei medicamenti
 812.212.1
 
 (Ordinanza sull’autorizzazione dei medicamenti, OAM)
-del 17 ottobre 2001 (Stato 7 settembre 2004)
+del 17 ottobre 2001 (Stato 25 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 2, 5 capoverso 2, 7 capoverso 2, 18 capoverso 3
@@ -108,8 +108,8 @@ particolare vaccini, tossine e sieri;
 g.
 
 emoderivati labili: i prodotti ottenuti direttamente oppure ricavati dopo una
-o poche fasi di fabbricazione dal sangue di un donatore e che senza alcun intervento esterno si modificano rapidamente (per esempio preparati cellulari e
-plasma);
+o poche fasi di fabbricazione dal sangue di un donatore e che senza alcun
+intervento esterno si modificano rapidamente (per esempio preparati cellulari e plasma);
 
 h.4 operatore sanitario: medici, dentisti, veterinari e farmacisti;
 i.
@@ -125,8 +125,9 @@ misure previste al fine di garantire che i medicamenti dispongano della qualità
 k.
 
 mediazione: l’acquisto, l’importazione, l’esportazione, la conservazione,
-l’immagazzinamento, l’offerta, la pubblicità, la consegna o la cessione, a titolo oneroso o gratuito, di medicamenti, inclusa la fornitura, senza tuttavia la
-dispensazione al pubblico.
+l’immagazzinamento, l’offerta, la pubblicità, la consegna o la cessione, a
+titolo oneroso o gratuito, di medicamenti, inclusa la fornitura, senza tuttavia
+la dispensazione al pubblico.
 
 Capitolo 2: Autorizzazioni d’esercizio
 Sezione 1: Autorizzazione di fabbricazione
@@ -151,8 +152,8 @@ b.
 ogni settore ha a disposizione un numero sufficiente di persone competenti e
 formate per assolvere i rispettivi compiti, in modo da raggiungere gli obiettivi della garanzia della qualità;
 
-Introdotta dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Ordinanza sull’autorizzazione dei medicamenti
 
@@ -174,7 +175,8 @@ una qualifica;
 
 f.
 
-è disponibile un sistema di documentazione che contempli istruzioni di lavoro, descrizioni dei procedimenti e verbali in merito alle operazioni rilevanti nel quadro della fabbricazione;
+è disponibile un sistema di documentazione che contempli istruzioni di lavoro, descrizioni dei procedimenti e verbali in merito alle operazioni rilevanti
+nel quadro della fabbricazione;
 
 g.
 
@@ -187,7 +189,8 @@ il controllo della qualità è indipendente dalla produzione;
 i.
 
 sono rispettati gli obblighi di diligenza conformemente all’articolo 4. Per la
-fabbricazione di emoderivati labili vanno inoltre rispettati gli obblighi di diligenza conformemente agli articoli 16-26.
+fabbricazione di emoderivati labili vanno inoltre rispettati gli obblighi di
+diligenza conformemente agli articoli 16–26.
 
 2 I compiti delle persone con funzione direttiva devono essere fissati in capitolati
 
@@ -215,20 +218,22 @@ Responsabile tecnico
 
 1 Il responsabile tecnico esercita la sorveglianza tecnica diretta sull’azienda e assi-
 
-cura in particolare un trattamento appropriato dei medicamenti. Risponde della qualità dei medicamenti e deve fare in modo che essi corrispondano alle specifiche valide e che siano fabbricati secondo le norme della Buona prassi di fabbricazione
+cura in particolare un trattamento appropriato dei medicamenti. Risponde della qualità dei medicamenti e deve fare in modo che essi corrispondano alle specifiche
+valide e che siano fabbricati secondo le norme della Buona prassi di fabbricazione
 (GMP). È autorizzato a emanare istruzioni nel suo campo d’attività.
 2 Decide, autonomamente dalla direzione dell’azienda, in merito alla liberazione di
 una partita.
 3 Deve disporre delle necessarie conoscenze in materia ed essere affidabile. L’Isti-
 
 tuto può richiedere un estratto del casellario giudiziale.
-4 Egli deve in particolare adempiere i seguenti requisiti professionali:
 
 3
 
 812.212.1
 
 Sostanze terapeutiche
+
+4 Egli deve in particolare adempiere i seguenti requisiti professionali:
 
 a.
 
@@ -242,7 +247,9 @@ deve disporre di una formazione universitaria in medicina o in scienze naturali 
 
 c.
 
-per la fabbricazione di principi attivi farmaceutici o di mangimi medicati deve disporre di una formazione universitaria in scienze naturali e della necessaria esperienza.
+per la fabbricazione di principi attivi farmaceutici o di mangimi medicati
+deve disporre di una formazione universitaria in scienze naturali e della
+necessaria esperienza.
 
 5
 
@@ -300,14 +307,15 @@ d.
 
 l’azienda ha a disposizione un responsabile tecnico ai sensi dell’articolo 10;
 
-e.
-
-l’organizzazione aziendale è adatta allo scopo;
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Ordinanza sull’autorizzazione dei medicamenti
 
 812.212.1
+
+e.
+
+l’organizzazione aziendale è adatta allo scopo;
 
 f.
 
@@ -333,7 +341,7 @@ medicamento viene fabbricato secondo le norme della Buona prassi di fabbricazion
 2 Chi richiede un’autorizzazione di commercio all’ingrosso di medicamenti o di
 
 esportazione di medicamenti pronti per l’uso deve soddisfare i presupposti giusta il
-capoverso 1 lettere a-h.
+capoverso 1 lettere a–h.
 3 Chi richiede un’autorizzazione di commercio all’ingrosso di medicamenti o
 un’autorizzazione di importazione di medicamenti pronti per l’uso e vuole inoltre
 liberare sul mercato medicamenti pronti per l’uso deve inoltre assicurare che:
@@ -366,30 +374,30 @@ fabbricazione e il controllo di un medicamento;
 
 f.
 
-per la farmacovigilanza sia disponibile una persona che abbia le relative conoscenze tecniche e si assuma l’impegno, conformemente agli articoli 35 e
-39 dell’ordinanza del 17 ottobre 20016 sui medicamenti, di notificare effetti
-indesiderati dei medicamenti. Questa persona non deve obbligatoriamente
+per la farmacovigilanza sia disponibile una persona che abbia le relative
+conoscenze tecniche e si assuma l’impegno, conformemente agli articoli 35
+e 39 dell’ordinanza del 17 ottobre 20016 sui medicamenti, di notificare effetti indesiderati dei medicamenti. Questa persona non deve obbligatoriamente
 fare parte dell’impresa, ma le sue responsabilità devono in ogni caso essere
 disciplinate per scritto.
 
 4 L’Istituto può precisare requisiti e dettagli tecnici.
 
-Art. 8
-
-Analisi successiva
-
-Se i medicamenti pronti per l’uso vengono fabbricati in uno Stato con il quale la
-Svizzera non ha concluso alcuna convenzione sul reciproco riconoscimento dei si6
+6
 
 RS 812.212.21
 
 5
 
 812.212.1
+Art. 8
 
 Sostanze terapeutiche
 
-stemi di controllo GMP e se sussistono fondati dubbi riguardo alla sicurezza o alla
+Analisi successiva
+
+Se i medicamenti pronti per l’uso vengono fabbricati in uno Stato con il quale la
+Svizzera non ha concluso alcuna convenzione sul reciproco riconoscimento dei
+sistemi di controllo GMP e se sussistono fondati dubbi riguardo alla sicurezza o alla
 qualità delle partite da importare, l’Istituto può ordinare che ogni partita sia sottoposta in Svizzera a un’analisi successiva.
 Art. 9
 
@@ -415,9 +423,8 @@ medicamenti siano mediati secondo le norme della Buona prassi di distribuzione
 2 Deve disporre della formazione, delle conoscenze tecniche e dell’esperienza neces-
 
 sarie ed essere affidabile. L’Istituto può richiedere un estratto del casellario giudiziale.
-3
+3 Per il rilascio di un’autorizzazione secondo l’articolo 7 capoverso 3, il responsabile
 
-Per il rilascio di un’autorizzazione secondo l’articolo 7 capoverso 3, il responsabile
 tecnico deve inoltre adempiere i seguenti requisiti e compiti:
 a.
 
@@ -440,18 +447,20 @@ per scritto ed è stabilito il tempo di presenza minimo.
 5 Deve essere assicurata la supplenza del responsabile tecnico con specialisti suffi-
 
 cientemente qualificati.
-Art. 11
 
-Eccezioni all’obbligo di autorizzazione
-
-I medici e i veterinari con esercizio transfrontaliero della professione nel quadro degli accordi internazionali vigenti possono importare o esportare senza autorizzazione
-medicamenti pronti per l’uso in piccole quantità, sempreché sia indispensabile per
-l’esercizio della loro professione.
 6
 
 Ordinanza sull’autorizzazione dei medicamenti
 
+Art. 11
+
 812.212.1
+
+Eccezioni all’obbligo di autorizzazione
+
+I medici e i veterinari con esercizio transfrontaliero della professione nel quadro
+degli accordi internazionali vigenti possono importare o esportare senza autorizzazione medicamenti pronti per l’uso in piccole quantità, sempreché sia indispensabile
+per l’esercizio della loro professione.
 
 Sezione 3: Autorizzazione di commercio all’estero
 Art. 12
@@ -496,7 +505,8 @@ acquisti e delle vendite di medicamenti.
 data, della quantità, del numero di partita e della denominazione esatta del medicamento e contenga il nome e l’indirizzo del fornitore e del destinatario.
 3
 Essa deve inoltrare al destinatario o al fornitore tutte le informazioni rilevanti per
-la qualità e per le autorità, che le sono state comunicate da un fornitore o da un destinatario.
+la qualità e per le autorità, che le sono state comunicate da un fornitore o da un
+destinatario.
 
 4 Deve in ogni caso comunicare al destinatario il produttore originale e il numero di
 
@@ -504,7 +514,13 @@ partita originale della merce fornita.
 5 Deve tenere pronta una procedura efficace per eventuali ritiri di medicamenti dal
 
 mercato.
+
+7
+
+812.212.1
 Art. 14
+
+Sostanze terapeutiche
 
 Responsabile tecnico
 
@@ -514,19 +530,10 @@ tisce in particolare lo svolgimento sicuro del commercio di medicamenti. È auto
 2 Deve disporre della formazione, delle conoscenze tecniche e dell’esperienza neces-
 
 sarie ed essere affidabile. L’Istituto può richiedere un estratto del casellario giudiziale.
+3 Sempreché l’estensione e la natura dell’azienda consentano l’esercizio dell’attività
 
-7
-
-812.212.1
-
-Sostanze terapeutiche
-
-3
-
-Sempreché l’estensione e la natura dell’azienda consentano l’esercizio dell’attività
 in un rapporto di lavoro a tempo parziale, le responsabilità sono disciplinate per
 scritto ed è stabilito il tempo di presenza minimo.
-
 4 Deve essere assicurata la supplenza del responsabile tecnico con specialisti suffi-
 
 cientemente qualificati.
@@ -545,7 +552,7 @@ i presupposti dell’articolo 3 sono soddisfatti;
 
 b.
 
-il responsabile tecnico adempie i requisiti dell’articolo 5 capoversi 1-3 e
+il responsabile tecnico adempie i requisiti dell’articolo 5 capoversi 1–3 e
 possiede una formazione universitaria in medicina o in scienze naturali e
 l’esperienza scientifica e medica necessaria per il prelievo di sangue;
 
@@ -575,27 +582,24 @@ del 17 ottobre 20017 sui medicamenti, di notificare effetti indesiderati dei med
 
 formazione professionale, sempre che possano dimostrare di possedere sufficienti
 conoscenze ed esperienze.9
-4 La persona responsabile non deve obbligatoriamente fare parte dell’impresa, ma le
-
-sue responsabilità devono in ogni caso essere disciplinate per scritto.10
-
 7
 8
 9
-10
 
 8
 
 RS 812.212.21
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
-Introdotto dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Ordinanza sull’autorizzazione dei medicamenti
 
-Art. 17
-
 812.212.1
+
+4 La persona responsabile non deve obbligatoriamente fare parte dell’impresa, ma le
+
+sue responsabilità devono in ogni caso essere disciplinate per scritto.10
+Art. 17
 
 Idoneità a donare il sangue
 
@@ -655,6 +659,7 @@ non miscelato per rivelare la presenza del virus HI (HIV-1) e del virus dell’e
 nucleici convalidata conformemente allo stato della scienza e della tecnica.12
 3 In occasione dei test deve essere determinato quanto segue:
 
+10
 11
 12
 
@@ -669,6 +674,15 @@ antigene di superficie del virus dell’epatite B (HBsAg);
 c.
 
 anticorpi contro il virus dell’epatite C (anticorpi anti-HCV);
+Introdotto dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+RS 818.111.3
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+9
+
+812.212.1
+
+Sostanze terapeutiche
 
 d.
 
@@ -677,15 +691,6 @@ anticorpi contro il treponema pallidum;
 e.
 
 alanina-amminotransferasi (ALAT).
-
-RS 818.111.3
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
-
-9
-
-812.212.1
-
-Sostanze terapeutiche
 
 4 Di ogni prelievo di sangue devono essere determinati il gruppo sanguigno A, B, 0 e
 
@@ -697,7 +702,7 @@ i test conformemente al capoverso 3 lettere a–c. Il capoverso 4 non vale per i
 6 Prima di procedere a trasfusioni di sangue o di preparati di eritrociti, occorre veri-
 
 ficarne la compatibilità con il ricevente mediante metodi adeguati.
-7 ... 13
+7 ...13
 
 Art. 19
 
@@ -715,7 +720,8 @@ dei procedimenti relativi ai test.
 4 Nell’effettuare test sul sangue o sui suoi derivati labili per trasfusioni o per la fab-
 
 bricazione di medicamenti devono essere rispettate le norme della Buona prassi di
-cui all’allegato 1 dell’ordinanza del 26 giugno 199614 concernente i laboratori di microbiologia e sierologia.
+cui all’allegato 1 dell’ordinanza del 26 giugno 199614 concernente i laboratori di
+microbiologia e sierologia.
 Art. 20
 
 Procedura in caso di esito positivo del test
@@ -733,24 +739,23 @@ Comunicazione al donatore
 1 L’esito positivo del test può essere comunicato al donatore solamente se è stato
 
 confermato mediante metodi adeguati.
-2 La comunicazione dell’esito positivo del test al donatore deve essere accompa-
-
-gnata da un’offerta di consulenza e assistenza.
-3 Il donatore può chiedere che l’esito positivo del test non gli sia comunicato.
 
 13
 14
 
 10
 
-Abrogato dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Abrogato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 RS 818.123.1
 
 Ordinanza sull’autorizzazione dei medicamenti
 
-Art. 22
-
 812.212.1
+
+2 La comunicazione dell’esito positivo del test al donatore deve essere accompagnata da un’offerta di consulenza e assistenza.
+3 Il donatore può chiedere che l’esito positivo del test non gli sia comunicato.
+
+Art. 22
 
 Caratterizzazione
 
@@ -776,10 +781,12 @@ fornitura, la distruzione e il ritiro di sangue o di suoi derivati labili.
 2 Essa deve assicurare che possa venire ritracciato il percorso del sangue o degli
 
 emoderivati labili fino ai dati della persona che ha donato il sangue. A tal fine, a
-ogni prelievo di sangue è attribuito un numero che consente in ogni momento di assegnare inequivocabilmente il prelievo al donatore, alla sua anamnesi, a tutti i derivati fabbricati con tale prelievo e a tutti i documenti concernenti tali derivati.
-3 A ogni prelievo di sangue devono essere messi a verbale integralmente i dati se-
+ogni prelievo di sangue è attribuito un numero che consente in ogni momento di
+assegnare inequivocabilmente il prelievo al donatore, alla sua anamnesi, a tutti i
+derivati fabbricati con tale prelievo e a tutti i documenti concernenti tali derivati.
+3 A ogni prelievo di sangue devono essere messi a verbale integralmente i dati
 
-guenti:
+seguenti:
 a.
 
 data e identificazione del prelievo e del donatore;
@@ -804,9 +811,6 @@ Conservazione e consegna dei dati
 labili rinuncia all’attività commerciale prima della scadenza del termine di conservazione ai sensi dell’articolo 40 LATer, i dati da conservare devono essere consegnati
 all’Istituto oppure, qualora si tratti di istituti del servizio di trasfusione della Croce
 Rossa Svizzera, a quest’ultimo.
-2 L’Istituto o il servizio di trasfusione della Croce Rossa Svizzera distruggono i dati
-
-una volta scaduto il termine di conservazione.
 
 15
 
@@ -815,9 +819,13 @@ RS 818.123.1
 11
 
 812.212.1
-Art. 25
 
 Sostanze terapeutiche
+
+2 L’Istituto o il servizio di trasfusione della Croce Rossa Svizzera distruggono i dati
+
+una volta scaduto il termine di conservazione.
+Art. 25
 
 Provvedimenti cautelari
 
@@ -920,7 +928,8 @@ Rinnovo dell’autorizzazione
 
 1 La richiesta di rinnovo di un’autorizzazione deve essere presentata spontaneamente
 
-all’Istituto almeno sei mesi prima della sua scadenza, corredata della necessaria documentazione.
+all’Istituto almeno sei mesi prima della sua scadenza, corredata della necessaria
+documentazione.
 2 L’autorizzazione è rinnovata se continuano a essere soddisfatti i presupposti per il
 
 rilascio dell’autorizzazione richiesta.
@@ -936,8 +945,9 @@ rente al contenuto della stessa, una richiesta all’Istituto, corredata della n
 documentazione.
 2 Essa deve notificare le modifiche sostanziali apportate a impianti, equipaggia-
 
-mento o procedimenti che sono utilizzati per la fabbricazione, l’esame o per la mediazione di medicamenti e che potrebbero influenzare la qualità, corredandole con le
-indicazioni necessarie a tale scopo.
+mento o procedimenti che sono utilizzati per la fabbricazione, l’esame o per la
+mediazione di medicamenti e che potrebbero influenzare la qualità, corredandole
+con le indicazioni necessarie a tale scopo.
 3 L’Istituto si pronuncia in merito alla richieste di cui il capoverso 1 e fa valere entro
 30 giorni eventuali obiezioni riguardo a modifiche secondo il capoverso 2.
 
@@ -986,7 +996,8 @@ l’uso, di un’autorizzazione per il commercio all’ingrosso;
 
 b.
 
-i medicamenti, sempreché siano pronti per l’uso, sono omologati a suo nome;
+i medicamenti, sempreché siano pronti per l’uso, sono omologati a suo
+nome;
 
 c.
 
@@ -1006,7 +1017,8 @@ test che corrispondono allo stato della scienza e della tecnica;
 3. sangue e plasma sono importati soltanto non miscelati, a meno che
 l’Istituto non abbia eccezionalmente acconsentito a un’importazione
 miscelata;
-4. sono rispettati i requisiti dell’articolo 15 capoverso 1 lettera c e degli articoli 22, 23 e 25;
+4. sono rispettati i requisiti dell’articolo 15 capoverso 1 lettera c e degli
+articoli 22, 23 e 25;
 
 Art. 34
 
@@ -1021,13 +1033,15 @@ all’Istituto, corredata della necessaria documentazione.
 
 14
 
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Ordinanza sull’autorizzazione dei medicamenti
 
 812.212.1
 
-3 Il richiedente deve aver cura che detta autorizzazione sia presentata all’ufficio doganale al momento dell’importazione.
+3 Il richiedente deve aver cura che detta autorizzazione sia presentata all’ufficio
+
+doganale al momento dell’importazione.
 4 Al momento dello sdoganamento l’ufficio doganale oblitera l’autorizzazione e la
 
 spedisce all’Istituto.
@@ -1043,10 +1057,10 @@ veterinario
 
 nario va indirizzata all’Ufficio federale di veterinaria conformemente all’articolo 34
 capoverso 1.
-2 L’ufficio doganale trasmette l’autorizzazione al servizio veterinario di confine del-
+2 L’ufficio doganale trasmette l’autorizzazione al servizio veterinario di confine
+dell’Ufficio federale di veterinaria, che controlla la spedizione e inoltra
+l’autorizzazione all’Ufficio federale di veterinaria.
 
-l’Ufficio federale di veterinaria, che controlla la spedizione e inoltra l’autorizzazione
-all’Ufficio federale di veterinaria.
 Art. 3617
 
 Importazione di medicamenti pronti per l’uso non omologati
@@ -1098,7 +1112,7 @@ oppure non sia opportuno cambiare la medicazione.
 te e le iscrive in un registro.
 17
 
-Nuovo testo giusta il n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 15
 
@@ -1191,7 +1205,8 @@ accedere a ogni parte di uno stabilimento con o senza preavviso e, sempreché si
 
 c.
 
-copiare documenti, compresi dati memorizzati su supporti elettronici o facenti parte di un sistema informatico;
+copiare documenti, compresi dati memorizzati su supporti elettronici o
+facenti parte di un sistema informatico;
 
 d.
 
@@ -1236,7 +1251,7 @@ scenza e che indicano la presenza di vizi di qualità o di sicurezza.
 formazione continua dei loro ispettori.
 19
 
-Introdotta dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 17
 
@@ -1306,7 +1321,7 @@ d.
 
 periodo di validità dell’autorizzazione.
 
-Introdotta dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Introdotta dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037).
 RS 235.1
 
 Ordinanza sull’autorizzazione dei medicamenti
@@ -1335,9 +1350,9 @@ in base all’articolo 95 capoverso 5 LATer.
 2 L’Istituto e le autorità cantonali disciplinano la consegna reciproca di documenta-
 
 zione risultante da cambiamenti delle attuali competenze.
-3 I Cantoni designano i servizi cantonali ai quali l’Istituto affiderà il compito di ef-
+3 I Cantoni designano i servizi cantonali ai quali l’Istituto affiderà il compito di
 
-fettuare le ispezioni entro tre mesi dall’entrata in vigore della presente ordinanza.
+effettuare le ispezioni entro tre mesi dall’entrata in vigore della presente ordinanza.
 4 I servizi di ispezione designati dai Cantoni possono continuare a esercitare la pro-
 
 pria attività finché l’Istituto non li riconosce formalmente.
@@ -1371,7 +1386,8 @@ medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazion
 b.
 
 Direttiva 91/412/CEE della Commissione del 23 luglio 199124 che stabilisce
-i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali veterinari;
+i principi e le direttrici sulle buone prassi di fabbricazione dei medicinali
+veterinari;
 
 c.
 
@@ -1396,16 +1412,17 @@ concernenti la fabbricazione di prodotti farmaceutici.
 
 20
 
-Aggiornato dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell'O del DFI del
+7 lug. 2006 (RU 2006 2945).
 GU n. L 262 del 14.10.2003, pag. 22. Il testo di questa direttiva può essere consultato
 all’indirizzo Internet http://europa.eu.int/eur-lex/it/index.html.
 GU L 228 del 17.8.1991, pag. 70.
 Il testo di questa guida può essere ottenuto presso il Centro svizzero d’informazione sulle
-regole tecniche, Bürglistr. 29, 8400 Winterthur o consultato all’indirizzo Internet
-http://pharmacos.eudra.org/F2/eudralex/index.htm.
+regole tecniche, Bürglistr. 29, 8400 Winterthur o consultato all’indirizzo internet
+http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/index.htm.
 RS 0.812.101. Il testo di questi principi e di queste direttrici può essere richiesto al
 Segretariato PIC/S, casella postale 5695, CH-1211 Ginevra 11 o consultato all’indirizzo
-Internet www.picscheme.org.
+internet www.picscheme.org.
 GU L 092 del 7.4.1990, pag. 42.
 
 Ordinanza sull’autorizzazione dei medicamenti
@@ -1437,18 +1454,20 @@ uso umano30.
 
 c.
 
-Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, allegato 1831;
+Disposizioni particolari per i principi attivi farmaceutici: EudraLex, volume 4, Part II31;
 
 d.
 
 Disposizioni particolari per i mangimi medicati: Direttiva 90/167/CEE del
 Consiglio del 26 marzo 199032 che stabilisce le condizioni di preparazione,
-di immissione sul mercato e di utilizzazione di mangimi medicati nella Comunità.
+di immissione sul mercato e di utilizzazione di mangimi medicati nella
+Comunità.
 
-Aggiornato dal n. I 2 dell'O del 18 ago. 2004 (RU 2004 4037).
+Aggiornato dal n. I 2 dell’O del 18 ago. 2004 (RU 2004 4037) e dal n. I dell'O del DFI del
+7 lug. 2006 (RU 2006 2945).
 GU n. L 311 del 28.11.2001, pag. 90.
 GU L C 63 dell’1.3.1994, pag. 4.
-http://pharmacos.eudra.org/F2/eudralex/index.htm
+http://ec.europa.eu/enterprise/pharmaceuticals/eudralex/homev4.htm
 GU L 092 del 7.4.1990, pag. 42.
 
 21
