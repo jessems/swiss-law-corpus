@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060101-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 29 novembre 2005)
+du 14 juin 2002 (Etat le 18 juillet 2006)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -388,6 +388,8 @@ Nº
 
 Titre du document
 
+Edition
+
 RIR0000
 RIR0101
 RIR0102
@@ -420,7 +422,7 @@ RIR1010
 RIR1011
 RIR1012
 
-Guide des prescriptions techniques d’interface
+Prescription technique d’interface: document de base
 Communication aéronautique
 Navigation aéronautique
 Surveillance aéronautique
@@ -452,31 +454,31 @@ Réseaux locaux sans fil (SRD)
 Identification par fréquence radio (SRD)
 Télématique des transports et du trafic routiers (SRD)
 
+2
+2
+2
+
 10
 
-Edition
-
-2
-2
-2
 3
-2
+3
+3
 4
 2
 2
-3
+4
 3
 3
 
 2
 3
-2
-3
-2
 3
 3
 2
 4
+3
+2
+5
 3
 3
 4
@@ -485,9 +487,9 @@ Edition
 Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCOM du 19 mai 2003 (RO 2003 1490).
 Mise à jour selon le ch. II al. 2 de l’O de l’OFCOM du 15 déc. 2003 (RO 2003 5193),
 le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 681), le ch. I al. 2 de l’O de
-l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I de l’O de l’OFCOM du
-7 sept. 2005 (RO 2005 4627) et du 21 nov. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 5139).
+l’OFCOM du 19 mai 2005 (RO 2005 2219), le ch. I des O de l’OFCOM du
+7 sept. 2005 (RO 2005 4627), du 21 nov. 2005 (RO 2005 5139) et du 3 juillet 2006
+(RO 2006 2915).
 
 7
 
@@ -508,7 +510,7 @@ RIR1102
 RIR1108
 
 Applications audio sans fil (SRD)
-4
+5
 Transmission vidéo sans fil (SRD)
 2
 Télécommande, transmission de données et télémétrie à puissance élevée 3
