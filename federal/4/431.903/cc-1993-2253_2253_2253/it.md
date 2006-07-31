@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20060529-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro delle imprese e degli stabilimenti
 
 431.903
 
-del 30 giugno 1993 (Stato 23 maggio 2006)
+del 30 giugno 1993 (Stato 18 luglio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19921
@@ -180,11 +180,7 @@ Art. 4
 Fonti
 
 I dati registrati nel RIS provengono dalle seguenti fonti:
-a.
-
-inchieste sulle nuove imprese giusta l’ordinanza del 30 giugno 199314
-sull’esecuzione di rilevazioni statistiche federali;
-
+a.14 rilevazioni per l’aggiornamento del Registro dell’imprese e degli stabilimenti (RIS) giusta l’ordinanza del 30 giugno 199315 sull’esecuzione di rilevazioni statistiche federali;
 b.
 
 ulteriori rilevazioni statistiche presso le imprese e gli stabilimenti;
@@ -197,16 +193,14 @@ d.
 
 registri della Confederazione, dei Cantoni e dei Comuni;
 
-e.15 comunicazioni del personale di distribuzione della Posta Svizzera;
-f.16 elenchi ufficiali di indirizzi;
-g.17 comunicazioni di imprese, di stabilimenti e di associazioni;
-h.18 comunicazioni di utenti di dati del registro;
-i.19 Registri delle casse di compensazione cantonali (CCC);
-j.20 Registri delle casse di compensazione professionali (CCP):
-k.21 Banche dati d’imprese private;
-l.22 Registro IVA dell’Amministrazione federale delle contribuzioni;
-m.23 Banca dati STOLIS dell’Amministrazione federale delle contribuzioni;
-n.24 Banca dati AGIS dell’Ufficio federale dell’agricoltura.
+e.16 comunicazioni del personale di distribuzione della Posta Svizzera;
+f.17 elenchi ufficiali di indirizzi;
+g.18 comunicazioni di imprese, di stabilimenti e di associazioni;
+h.19 comunicazioni di utenti di dati del registro;
+i.20 Registri delle casse di compensazione cantonali (CCC);
+j.21 Registri delle casse di compensazione professionali (CCP):
+k.22 Banche dati d’imprese private;
+l.23 Registro IVA dell’Amministrazione federale delle contribuzioni;
 
 11
 12
@@ -221,13 +215,14 @@ n.24 Banca dati AGIS dell’Ufficio federale dell’agricoltura.
 21
 22
 23
-24
 
 Originaria lett. d
 Originaria lett. e
 Originaria lett. f. Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
-RS 235.1
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2851).
+RS 431.012.1
 Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
 Nuovo testo giusta il n. II 25 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
@@ -240,15 +235,16 @@ Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3373).
 
 3
 
 431.903
-Art. 5
 
 Statistica
+
+m.24 Banca dati STOLIS dell’Amministrazione federale delle contribuzioni;
+n.25 Banca dati AGIS dell’Ufficio federale dell’agricoltura.
+Art. 5
 
 Accesso ai dati
 
@@ -260,7 +256,7 @@ Registrazione e modificazione dei dati
 1 I dati sono registrati dall’Ufficio federale e modificati previa necessaria verifica-
 
 zione.
-2 ...25
+2 ...26
 
 Art. 7
 
@@ -296,25 +292,27 @@ Comunicazione dei dati a scopi statistici
 verso 2 lettera a come pure ai Cantoni e ai Comuni l’esecuzione di lavori statistici,
 conformemente all’articolo 19 della legge, l’Ufficio può rendere noti i dati contenuti
 nel RIS, con l’eccezione della cifra d’affari.
-2 L’Ufficio federale può comunicare il nome, l’indirizzo, il numero RIS, il genere
-dell’attività economica, la classe di grandezza, l’appartenenza a zone di produzione
-e di pianificazione, le coordinate degli edifici, la struttura dell’impresa e la forma
-giuridica delle imprese e degli stabilimenti a servizi ufficiali e a privati, conformemente all’articolo 19 della legge.26
 
+24
 25
 26
 
 4
 
+Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3373).
 Abrogato dal n. I dell’O del 29 giu. 1994 (RU 1994 1585).
-Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
-(RU 2001 1703).
 
 Registro delle imprese e degli stabilimenti
 
-Art. 1027
-
 431.903
+
+2 L’Ufficio federale può comunicare il nome, l’indirizzo, il numero RIS, il genere
+dell’attività economica, la classe di grandezza, l’appartenenza a zone di produzione
+e di pianificazione, le coordinate degli edifici, la struttura dell’impresa e la forma
+giuridica delle imprese e degli stabilimenti a servizi ufficiali e a privati, conformemente all’articolo 19 della legge.27
+
+Art. 1028
 
 Comunicazione dei dati ad altri scopi
 
@@ -343,26 +341,50 @@ siano state prese le misure organizzative e tecniche atte a garantire la protezi
 accesso sono disciplinate nell’allegato.
 4 Per il resto, l’elaborazione dei dati è disciplinata dalle disposizioni della legge
 
-federale del 19 giugno 199228 sulla protezione dei dati.
+federale del 19 giugno 199229 sulla protezione dei dati.
 Art. 11
 
 Servizi ufficiali autorizzati a accedere ai dati
 
-1 I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:29
+1 I seguenti servizi ufficiali sono collegati al sistema a scopi statistici:30
 
 a.
 
 l’Ufficio federale;
 
-b.30 Segretariato di Stato dell’economia (Seco);
+b.31 Segretariato di Stato dell’economia (SECO);
+
+27
+28
+29
+30
+31
+32
+
 c.
 
-Ufficio federale della migrazione (UFM)31;
+Ufficio federale della migrazione (UFM)32;
 
 d.
 
 l’Ufficio federale delle assicurazioni sociali (UFAS);
 
+Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
+(RU 2001 1703).
+Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
+(RU 2001 1703).
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996
+(RU 1996 2274).
+Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
+(RU 2000 1735).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+5
+
+431.903
 e.
 
 l’Ufficio federale dell’energia (UFE);
@@ -371,46 +393,23 @@ f.
 
 gli uffici cantonali e comunali di statistica (UCS);
 
-g.32 gli uffici cantonali dell’economia e del lavoro (UECL);
-
-27
-28
-29
-30
-31
-
-32
-
-Nuovo testo giusta il n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001
-(RU 2001 1703).
-RS 235.1
-Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996
-(RU 1996 2274).
-Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
-(RU 2000 1735).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
-(RU 2003 1989).
-
-5
-
-431.903
-
 Statistica
 
-h.33 gli uffici regionali e comunali dell’economia e del lavoro (URCEL);
-i.34 amministrazione federale delle contribuzioni (AFC);
+g.33 gli uffici cantonali dell’economia e del lavoro (UECL);
+h.34 gli uffici regionali e comunali dell’economia e del lavoro (URCEL);
+i.35 amministrazione federale delle contribuzioni (AFC);
 k.
 
 ...
 
-l.35 Uffici cantonali dell’agricoltura (UCA);
-m.36 Regia federale degli alcool (RFA);
-2 I seguenti servizi sono collegati al sistema ad altri scopi:37
+l.36
 
-a.38 Seco;
+Uffici cantonali dell’agricoltura (UCA);
+
+m.37 Regia federale degli alcool (RFA);
+2 I seguenti servizi sono collegati al sistema ad altri scopi:38
+
+a.39 SECO;
 b.
 
 UFM;
@@ -419,24 +418,23 @@ c.
 
 UFAS;
 
-d.
+d.40
 
-l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP);
+l’Ufficio federale dell’ambiente (UFAM);
 
 e.
 
 l’Ufficio federale dell’agricoltura (UFAG);
 
-f.39 l’Ufficio federale par l’approvvigionamento economico del Paese, Segreteria
+f.41
+
+l’Ufficio federale par l’approvvigionamento economico del Paese, Segreteria
 settore alimentazione (UFAE);
-g.40 UCEL;
-h.41 URCEL;
-i.42 Ufficio federale di veterinaria (UFV);
-k.43 Istituto di virologia e d’immunoprofilassi (IVI);
-l.44 UCA;
-m.45 Uffici cantonali di veterinaria (UCV);
-n.46 RFA;
-o.47 Amministrazione federale delle dogane (AFD);
+
+g.42 UCEL;
+h.43 URCEL;
+i.44 Ufficio federale di veterinaria (UFV);
+k.45 Istituto di virologia e d’immunoprofilassi (IVI);
 
 33
 34
@@ -451,11 +449,11 @@ o.47 Amministrazione federale delle dogane (AFD);
 43
 44
 45
-46
-47
 
 6
 
+Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
+(RU 2003 1989).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
 (RU 2003 1989).
 Introdotta dal n. I dell’O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
@@ -465,6 +463,8 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 199
 (RU 1996 2274).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2851).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
 (RU 2004 3373).
 Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
@@ -473,23 +473,25 @@ Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 200
 (RU 2003 1989).
 Introdotto dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
 Introdotto dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3502).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 
 Registro delle imprese e degli stabilimenti
 
 431.903
 
-p.48 Casse di compensazione cantonali (CCC);
-q.49 Casse di compensazione professionali (CCP);
-r.50 Banca Nazionale Svizzera (BNS);
-s.51 Ufficio federale per l’uguaglianza fra donna e uomo (UFU).
+l.46 UCA;
+m.47 Uffici cantonali di veterinaria (UCV);
+n.48 RFA;
+o.49 Amministrazione federale delle dogane (AFD);
+p.50 Casse di compensazione cantonali (CCC);
+q.51 Casse di compensazione professionali (CCP);
+r.52 Banca Nazionale Svizzera (BNS);
+s.53 Ufficio federale per l’uguaglianza fra donna e uomo (UFU);
+t.54 Chimici cantonali;
+u.55 Commissione federale di coordinamento per la sicurezza sul lavoro.
 3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
 
 mente nell’allegato.
-Art. 1252
+Art. 1256
 
 Pubblicazione dei dati
 
@@ -507,30 +509,41 @@ emolumento.
 
 servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono
 compiti della Confederazione è gratuita.
-3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199353 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
+46
+47
 48
 49
 50
 51
 52
 53
+54
+55
+56
 
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001 (RU 2001 1703).
 Introdotta dal n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003 (RU 2003 1989).
+Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2851).
+Introdotta dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2851).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
-[RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
-Attualmente O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di
-servizi statistici delle unità amministrative della Confederazione (RS 431.09).
 
 7
 
 431.903
 
 Statistica
+
+3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199357 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -540,16 +553,16 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199254 sulla protezione dei dati.
+del 19 giugno 199258 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 1555
+Art. 1559
 
 Sicurezza dei dati
 
 La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-199356 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
-26 settembre 200357 sull’informatica nell’Amministrazione federale.
+199360 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
+26 settembre 200361 sull’informatica nell’Amministrazione federale.
 Art. 16
 
 Disposizioni penali
@@ -562,7 +575,7 @@ Art. 17
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 198858 sulla tenuta di un registro delle imprese e degli
+L’ordinanza del 12 dicembre 198862 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -570,14 +583,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-54
-55
-56
 57
+
 58
+59
+60
+61
+62
 
 8
 
+[RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
+Attualmente O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di
+servizi statistici delle unità amministrative della Confederazione (RS 431.09).
 RS 235.1
 Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
 nell’amministrazione federale (RS 172.010.58).
@@ -585,10 +603,11 @@ RS 235.11
 RS 172.010.58
 [RU 1988 2187, 1990 521]
 
+431.903
+
 Registro delle imprese e degli stabilimenti
 
-431.903
-Allegato59
+Allegato63
 (art. 5, 9, 10)
 
 Contenuto e accesso al RIS
@@ -598,70 +617,71 @@ RIS
 Registro delle imprese e degli stabilimenti dei settori economici
 primario, secondario e terziario
 
-In ordine alfabetico, nella rispettiva lingua:
+In ordine alfabetico nella rispettiva lingua:
 AFC
-AFD
-BNS
-CCC
-CCP
-CD
-IVI
-INSAI
-RFA
-Seco
-UFAE
-UCA
-UCEL
-UCV
-UCS
-URCEL
-UFAG
-UFAFP
-UFAS
-UFE
-UFM
-UST
-UFV
-UFU
-1
-
-59
-
 Amministrazione federale delle contribuzioni
+AFD
 Amministrazione federale delle dogane
+BNS
 Banca Nazionale Svizzera
+CC
+Chimici cantonali
+CCC
 Casse di compensazione cantonali
+CCP
 Casse di compensazione professionali
+CD
 Casse di disoccupazione (riconosciute)
+CFSL
+Commissione federale di coordinamento per la sicurezza sul lavoro
+IVI
 Istituto di virologia e d’immunoprofilassi
+INSAI
 Istituto nazionale svizzero di assicurazione contro gli infortuni
+RFA
 Regia federale degli alcool
-Segretariato di Stato dell’economia
+SECO
+Segreteria di Stato dell’economia
+UFAE
 Ufficio federale par l’approvvigionamento economico del Paese,
 Segreteria settore alimentazione
+UCA
 Uffici cantonali dell’agricoltura
+UCEL
 Uffici cantonali dell’economia e del lavoro
+UCV
 Uffici cantonali di veterinaria
+UCS
 Uffici cantonali e comunali di statistica
+URCEL
 Uffici regionali e comunali dell’economia e del lavoro
+UFAG
 Ufficio federale dell’agricoltura
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
+UFAM
+Ufficio federale dell’ambiente
+UFAS
 Ufficio federale delle assicurazioni sociali
+UFE
 Ufficio federale dell’energia
+UFM
 Ufficio federale della migrazione
+UST
 Ufficio federale di statistica
+UFV
 Ufficio federale di veterinaria
+UFU
 Ufficio federale per l’uguaglianza fra donna e uomo
-Sistema AGIS – Sistema d’informazione della politica agricola
-(UFAG)
 
-Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3373). Aggiornato dal n. 10
-dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+63
+
+Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2851).
 
 9
 
 431.903
 
+1
 2
 3
 4
@@ -682,14 +702,16 @@ D
 
 Statistica
 
+Sistema AGIS – Sistema d’informazione della politica agricola
+(UFAG)
 …
 Sistema COLSTA – mediazione di posti di lavoro e statistica del
-mercato del lavoro (seco)
-Sistema SIMIC d’informazione centrale sulla migrazione (UFM)
-Sistema rifiuti speciali (UFAFP)
+mercato del lavoro (SECO)
+Sistema RCS – Registro centrale degli stranieri (UFM)
+Sistema rifiuti speciali (UFAM)
 Sistema del registro IVA (AFC)
 Sistema STOLIS (AFC)
-SPAD Sistemi di pagamento delle casse di disoccupazione (Seco)
+SPAD Sistemi di pagamento delle casse di disoccupazione (SECO)
 Registri cantonali e comunali
 Contenuto obbligatorio
 Contenuto facoltativo
@@ -773,7 +795,7 @@ B
 
 A,D
 
-UFS
+UST
 
 Utente
 
@@ -811,7 +833,7 @@ A,C
 
 A,C
 
-Seco
+SECO
 
 A,D
 
@@ -859,7 +881,7 @@ A
 
 A
 
-UFAFP
+UFAM
 
 A
 
@@ -1015,6 +1037,16 @@ Tipo di accesso e contenuto
 
 Statistica
 
+A,D
+
+A,D
+
+A,D
+
+A,D
+
+CCP
+
 A,C
 
 A,C
@@ -1035,6 +1067,9 @@ A,C
 
 BNS
 
+A,D
+
+A,D
 A,D
 
 A,D
@@ -1079,7 +1114,7 @@ A,D
 
 A,D
 
-CCP
+CCC
 
 4,9
 
@@ -1091,7 +1126,7 @@ A,D
 
 A,D
 
-CCC
+CC
 
 A
 
@@ -1207,6 +1242,20 @@ A,D
 
 UCV
 
+A,D
+
+A,D
+
+A,D
+
+A,D
+
+A,D
+
+A,D
+
+CFSL
+
 431.903
 
 Contenuto
@@ -1263,7 +1312,7 @@ B
 
 B
 
-UFS
+UST
 
 Utente
 
@@ -1308,7 +1357,7 @@ A,D
 
 A,D
 
-Seco
+SECO
 
 A,D
 
@@ -1338,7 +1387,7 @@ A,D
 
 A,D
 
-UFAFP
+UFAM
 
 A
 
@@ -1446,6 +1495,16 @@ A,D
 
 A,D
 
+CCC
+
+A,D
+
+A,D
+
+A,D
+
+A,D
+
 CCP
 
 A,C
@@ -1473,11 +1532,12 @@ A,C
 
 A,D
 
-A,D
+D
+A, D
 
 A,D
 
-CCC
+CC
 
 F
 
@@ -1588,5 +1648,16 @@ A,D
 A,D
 
 UCV
+
+A,D
+
+A,D
+
+D
+A,D
+
+A,D
+
+CFSL
 
 431.903
