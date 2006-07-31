@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/85652/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/85654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ n) Bio- und Gentechnologie.
 
 Dem Volkswirtschaftsdepartement sind folgende Aufgaben zugeteilt:
 a) Wirtschaftslage, Wirtschaftsförderung und Regionalpolitik,
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 1
 
@@ -97,7 +97,7 @@ Miete und Pacht,
 Wohnbauförderung,
 Arbeitsmarkt, Arbeitnehmerschutz und Arbeitslosenversicherung,
 Landwirtschaft,
-landwirtschaftliche Beratung,
+landwirtschaftliche Beratung und Weiterbildung,
 Tierschutz, Tierseuchenbekämpfung und Fleischhygiene,
 Wald,
 Jagd- und Fischerei,
@@ -205,7 +205,7 @@ Sie ist in folgende Dienststellen gegliedert:
 - Drucksachen- und Materialverwaltung.
 2
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 3
 
@@ -240,7 +240,7 @@ a) Stabstelle:
 b) Ämter:
 - Amt für Industrie, Gewerbe und Arbeit,
 - Landwirtschaftsamt,
-- Amt für landwirtschaftliche Beratung,
+- Amt für landwirtschaftliche Beratung und Weiterbildung,
 - Meliorationsamt,
 - Amt für Wald, Jagd und Fischerei.
 
@@ -330,7 +330,7 @@ b) Ämter:
 - Hochbauamt,
 - Tiefbauamt.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 5
 
@@ -411,7 +411,7 @@ Die Ziffern 4 bis 8 des Anhangs werden aufgehoben.
 1
 
 GS 18-237 mit Änderungen vom 7. Januar 2002 (GS 20-193), vom 11. Februar 2003 (GS 20404), vom 18. März 2003 (GS 20-403), vom 21. Dezember 2004 (GS 20-636), vom 1. Februar
-2005 (GS 21-6) und vom 20. Dezember 2005 (GS 21-53).
+2005 (GS 21-6), vom 20. Dezember 2005 (GS 21-53) und vom 27. Juni 2006 (GS 21-77).
 2
 SRSZ 143.110.
 3
@@ -422,14 +422,14 @@ Fassung vom 7. Januar 2002; ausgenommen Bst. i in der Fassung vom 20. Dezember 2
 
 5
 
-Bst. a bis n in der Fassung vom 7. Januar 2002; Bst. o und p (neu) in der Fassung vom 21.
-Dezember 2004.
+Bst. a bis k sowie m und n in der Fassung vom 7. Januar 2002; Bst. o, p und q (neu) in der
+Fassung vom 21. Dezember 2004 und Bst. l in der Fassung vom 27. Juni 2006.
 6
-Fassung vom 7. Januar 2002; ausgenommen Bst. l, o, p und q in der Fassung vom 20. Dezember 2005.
+Fassung vom 7. Januar 2002.
 7
-Bst. j und k neu eingefügt am 7. Januar 2002; Bst. l aufgehoben am 20. Dezember 2005.
 8
 
+Bst. j und k neu eingefügt am 7. Januar 2002; Bst. l aufgehoben am 20. Dezember 2005.
 Bst. a in der Fassung vom 7. Januar 2002 und Bst. i aufgehoben am 20. Dezember 2005.
 
 9
@@ -444,14 +444,15 @@ Abs. 2 in der Fassung vom 20. Dezember 2005.
 13
 
 Bst. a und c in der Fassung vom 7. Januar 2002.
-Bst. b in der Fassung vom und Bst. c aufgehoben am 20. Dezember 2005.
+Bst. b in der Fassung vom 27. Juni 2006 und Bst. c aufgehoben am 20. Dezember 2005.
 
 14
 
 Bst. b in der Fassung vom 11. Februar 2003 und Bst. d in der Fassung vom 20. Dezember
 2005.
-15
 Bst. b und c. in der Fassung vom 7. Januar 2002.
+
+15
 16
 17
 18
@@ -466,8 +467,8 @@ GS 17-641.
 
 Änderungen vom 7. Januar 2002 sind am 1. Januar 2002 (Abl 2002 54); vom 11. Februar
 2003 am 1. Juli 2003 (Abl 2003 1036), vom 18. März 2003 am 1. April 2003 (Abl 2003 498),
-vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2196), vom 1. Februar 2005 am 1. Februar 2005 (Abl 2005 218) und vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2140) in
-Kraft getreten.
+vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2196), vom 1. Februar 2005 am 1. Februar 2005 (Abl 2005 218), vom 20. Dezember 2005 am 1. Januar 2006 (Abl 2005 2140) und
+vom 27. Juni 2006 am 1. August 2006 (Abl 2006 1170) in Kraft getreten.
 21
 Fassung vom 7. Januar 2002.
 22
@@ -478,6 +479,6 @@ SRSZ 400.111.
 SRSZ 442.111.
 SRSZ 451.111.
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
