@@ -1,89 +1,71 @@
 ---
 jurisdiction: "NE"
 number: "451.201.020"
-title: "Règlement concernant les frais d'immatriculation, les émoluments administratifs et les écolages du Conservatoire neuchâtelois"
+title: "Règlement concernant les frais d’immatriculation, les émoluments administratifs et les écolages du Conservatoire neuchâtelois"
 lang: "fr"
-version: "2005-08-10"
-source: "https://www.lexfind.ch/tolv/59415/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/59417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11247"
 format: "pdf"
 ---
 
 451.201.020
-16
-juin
-2004
+24
+mai
+2006
 
 Règlement
-concernant les frais d'immatriculation, les émoluments
-administratifs et les écolages du Conservatoire neuchâtelois
+concernant les frais d’immatriculation,
+les émoluments administratifs et les écolages
+du Conservatoire neuchâtelois
 
-Tiré à part
-du 10 août 2005
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire neuchâtelois, du 27 juin 19951);
-vu le préavis de la commission du Conservatoire neuchâtelois, du 6 mai
-2004;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu le préavis de la Commission du Conservatoire neuchâtelois, du 2 mai 2006;
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation, de la culture et des sports,
 arrête:
 
 Généralité
 
-Article premier2) Les frais d'immatriculation, les émoluments administratifs
-ainsi que les écolages du Conservatoire neuchâtelois sont fixés, dès
-l'année scolaire 2005-2006, conformément à l'article 7 du présent
-règlement.
+Article premier Les frais d'immatriculation, les émoluments administratifs
+ainsi que les écolages du Conservatoire neuchâtelois sont fixés, pour l'année
+scolaire 2006-2007, conformément à l'article 7 du présent règlement.
 
 Finance
 d'immatriculation
 
-Art. 2 La finance d'immatriculation au Conservatoire neuchâtelois est
-unique; toutefois, elle devra être renouvelée après une interruption des
-études de plus de quatre semestres.
+Art. 2 La finance d'immatriculation au Conservatoire neuchâtelois est unique;
+toutefois, elle devra être renouvelée après une interruption des études de plus
+de quatre semestres.
 
 Ecolage
 
-Art. 33) Sous réserve des exceptions prévues dans le règlement des
-études et des examens du Conservatoire neuchâtelois, du 26 juin 20034),
-l'inscription entraîne l'obligation d'acquitter l'écolage de l'année scolaire
+Art. 3 L'inscription entraîne l'obligation d'acquitter l'écolage du semestre
 même si, par la suite, l'élève est empêché de suivre les cours.
 
 Réduction
 d'écolage
 
 Art. 4 Si plusieurs enfants à charge d'une même famille suivent les cours
-simultanément, il sera accordé sur l'ensemble de la facture une réduction
-de:
-– 10% pour 2 enfants;
-FO 2004 No 47
-1)
-RSN 451.20
-2)
-Teneur selon A du 10 août 2005 (FO 2005 N° 62)
-3)
-Teneur selon A du 10 août 2005 (FO 2005 N° 62)
-4)
-RSN 451.201.05
-
-1
-
-451.201.020
+simultanément, il sera accordé sur l'ensemble de la facture une réduction de:
+–
 –
 –
 –
 –
 
-15% pour 3 enfants;
-20% pour 4 enfants;
-25% pour 5 enfants;
+10% pour 2 enfants,
+15% pour 3 enfants,
+20% pour 4 enfants,
+25% pour 5 enfants,
 et ainsi de suite.
 
 Forfait
 
-Art. 5 L'écolage forfaitaire de la section professionnelle donne droit, en
-plus des leçons de chant ou d'instrument, à toutes les branches théoriques
-de la section dans laquelle l'élève est inscrit et des sections inférieures.
+Art. 5 L'écolage forfaitaire de la section professionnelle donne droit, en plus
+des leçons de chant ou d'instrument, à toutes les branches théoriques de la
+section dans laquelle l'élève est inscrit et des sections inférieures.
 
 Finances
 d'examens
@@ -93,16 +75,28 @@ Art. 6 Les finances d'examens sont payables d'avance.
 Tarif
 
 Art. 7 Le tarif des cours est le suivant:
-Tarif des cours 2004-2005 (prix par semestre)
+
+FO 2006 No 39
+1)
+FO 1995 N° 60; actuellement L du 27 juin 2006 (RSN 451.20)
+
+1
+
+451.201.020
+Tarif des cours 2006–2007 (prix par semestre)
 Conservatoire neuchâtelois
 Immatriculation
 étudiant à charge d'une même famille
-1er étudiant ............................................................................
-2e étudiant .............................................................................
-3e étudiant .............................................................................
-4e étudiant .............................................................................
+1er étudiant .....................................................................................
+2e étudiant .....................................................................................
+3e étudiant .....................................................................................
+4e étudiant .....................................................................................
 
 Fr.
+Fr.
+Fr.
+Fr.
+
 35.—
 25.—
 20.—
@@ -110,65 +104,53 @@ Fr.
 
 Réduction d'écolages
 rabais accordé sur l'ensemble de la facture
-1 enfant .................................................................................
-2 enfants ...............................................................................
-3 enfants ...............................................................................
-4 enfants ...............................................................................
-5 enfants ...............................................................................
+1 enfant .............................................................................................
+2 enfants ............................................................................................
+3 enfants ............................................................................................
+4 enfants ............................................................................................
+5 enfants ............................................................................................
 
-—
-– 10%
-– 15%
-– 20%
-– 25%
+–
+-10%
+-15%
+-20%
+-25%
 
 Section non professionnelle
-Cours théoriques
-
 45 minutes
 Fr.
 
-classe d'ensemble ............................................
-initiation ............................................................
-solfège élémentaire ..........................................
-solfège moyen et secondaire ............................
-solfège terminal ................................................
-solfège préprofessionnel ................................
-(ensemble des cours)
+Cours théoriques
+
+classe d'ensemble (en complément
+à un cours d'instrument) ..............................
+68,85
+classe d'ensemble
+(sans cours d'instrument) ............................ 211,50
+Initiation musicale ....................................... 160,65
+Solfège élémentaire .................................... 160,65
+Solfège moyen et secondaire ..................... 160,65
+Solfège terminal ..........................................
+solfège préprofessionnel
+(ensemble des cours) ..................................
+Cours instrumentaux
+préparatoire .........................
+élémentaire ..........................
+moyen ..................................
+Secondaire I ........................
+Secondaire II .......................
+terminal2) ...............................
+
+supérieur3) (étudiant) ............
+supérieur (adulte) .................
+préprofessionnel (forfait).......
+fanfare (forfait conventionnel)
+classe libre étudiants ............
+classe libre adultes4) .............
+2)
+3)
 
 2
-
-67,50
-157,50
-157,50
-157,50
-
-60 minutes
-Fr.
-
-Fr.
-
-90.—
-
-189.—
-324.—
-
-451.201.020
-Cours instrumentaux
-préparatoire ......................
-élémentaire ......................
-moyen ..............................
-secondaire I ......................
-secondaire II .....................
-terminal1) ...........................
-supérieur1) (étudiant) .........
-supérieur (adulte) ..............
-préprofessionnel (forfait)....
-fanfare (forfait conventionnel)
-classe libre étudiants ........
-classe libre adultes2) .........
-1)
-2)
 
 20 minutes
 Fr.
@@ -176,11 +158,43 @@ Fr.
 30 minutes
 Fr.
 
-236.—
+240,80
 
-354.—
-354.—
-375.—
+361,20
+361,20
+382,50
+
+60 minutes
+Fr.
+
+Fr.
+
+91,80
+282.—
+
+192,60
+330.—
+45 minutes
+Fr.
+
+60 minutes
+Fr.
+
+541,80
+573,75
+596,70
+619,65
+633,60
+
+795,60
+826,20
+844,80
+
+(15 minutes)
+Fr.
+
+30 minutes
+Fr.
 
 45 minutes
 Fr.
@@ -188,36 +202,36 @@ Fr.
 60 minutes
 Fr.
 
-410,40
-684.—
+(209,25)
+(348,75)
 
-531.—
-562,50
-585.—
-607,50
-621.—
-615,60
-1026.—
+418,50
+697,50
+
+627,75
+1046,25
+
+837.—
+1395.—
+765.—
+
+(209,25)
+(348,75)
 
 270.—
-410,40
-684.—
+418,50
+697,50
 
-615,60
-1026.—
+627,75
+1046,25
 
-780.—
-810.—
-828.—
-820,80
-1368.—
-765.—
-820,80
-1368.—
+837.—
+1395.—
 
-Chœur (facultatif), orchestre (facultatif), histoire de la musique (facultatif)
-les adultes "chômeurs" bénéficient du tarif classe libre "étudiant"
+chœur (facultatif), orchestre (facultatif), histoire de la musique (facultatif)
+chœur (facultatif), orchestre (facultatif), histoire de la musique (facultatif)
 
+451.201.020
 Cours instrumentaux collectifs, prix par étudiant
 
 pour 2 étudiants
@@ -232,92 +246,92 @@ pour 4 étudiants
 60 minutes
 Fr.
 
-tarif étudiants ....................
-tarif adultes .......................
+tarif étudiants .......................
+tarif adultes ..........................
 
-205,20
-342.—
+209,25
+348,75
 
-205,20
-342.—
+209,25
+348,75
 
-205,20
-342.—
+209,25
+348,75
 
 Section professionnelle
-– diplôme, tronc commun, filières I et V (forfait)1)
+– diplôme, tronc commun, filière I et V (forfait)5) ............................ Fr. 850.—
 – perfectionnement et virtuosité, cycle post-grade, filière II
-(forfait)1)
-1)
-
-Fr. 850.—
-Fr. 900.—
-
-Les élèves dont le répondant économique est domicilié:
-a) dans un autre canton suisse paient une taxe de 50 francs
-b) à l'étranger paient une taxe de 100 francs
-
+(forfait)6) ...................................................................................... Fr. 900.—
 Prix par cours:
 solfège ........................................................................................
 harmonie .....................................................................................
 contrepoint ..................................................................................
 orchestration ...............................................................................
-composition .................................................................................
-direction .......................................................................................
-analyse et forme ..........................................................................
-histoire de la musique ..................................................................
+composition ................................................................................
+direction ......................................................................................
+analyse et forme .........................................................................
+histoire de la musique .................................................................
 
 Fr.
-320.—
-420.—
-420.—
-420.—
-420.—
-420.—
-265.—
-265.—
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
+Fr.
 
-3
+326,40
+428,40
+428,40
+428,40
+428,40
+428,40
+270,30
+270,30
 
-451.201.020
 Emoluments administratifs
 Examens:
-
-Fr.
-
 Section non professionnelle:
 – examens finaux des degrés terminal, supérieur et
-préprofessionnel .....................................................................
-
-250.—
-
+préprofessionnel ....................................................................... Fr. 250.—
 Section professionnelle:
-– examen d'entrée .....................................................................
+– examen d'entrée ....................................................................... Fr.
 
 50.—
 
 Autres examens sauf 1re année du tronc commun
-(par session) ...............................................................................
-
-250.—
-
+(par session)................................................................................... Fr. 250.—
 Délivrance des titres:
-émoluments chancellerie..............................................................
+émoluments chancellerie................................................................ Fr.
 
 50.—
 
 Entrée en vigueur
 
 Art. 8 Le présent règlement entre en vigueur au début de l'année scolaire
-2004-2005, il sera publié dans la Feuille officielle et inséré au Recueil de la
+2006-2007. Il sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
 Abrogation
 
-Art. 9 Le présent règlement abroge celui du 26 juin 20035).
+Art. 9 Le présent règlement abroge celui du 16 juin 20047).
+
+4)
 
 5)
 
-4
+6)
 
-FO 2003 N° 50
+7)
+
+les adultes "chômeurs" bénéficient du tarif classe libre "étudiant"
+Les élèves dont le répondant économique est domicilié:
+a) dans un autre canton suisse paient une taxe de Fr. 50.–
+b à l'étranger paient une taxe de Fr. 100.–
+Les élèves dont le répondant économique est domicilié:
+a) dans un autre canton suisse paient une taxe de Fr. 50.–
+b) à l'étranger paient une taxe de Fr. 100.–
+FO 2004 N° 47
+
+3
