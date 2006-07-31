@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20020301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20020301-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 12 marzo 2002)
+del 25 febbraio 1998 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -53,11 +53,11 @@ RS 510.10
 3
 RS 172.010
 4
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 5
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 1
 
@@ -108,6 +108,7 @@ per cinque anni.
 
 sono state utilizzate per tre anni.
 3 Se l’autorizzazione di principio è revocata, ritirata o, per altri motivi, è divenuta
+
 priva d’oggetto, il materiale bellico detenuto dal titolare dell’autorizzazione è realizzato o liquidato sotto la sorveglianza dell’autorità competente che rilascia le autorizzazioni.7
 
 Sezione 3: Autorizzazioni specifiche
@@ -123,26 +124,23 @@ a.
 il mantenimento della pace, la sicurezza internazionale e la stabilità regionale;
 
 b.8 la situazione all’interno del Paese destinatario; occorre tener conto in particolare del rispetto dei diritti umani e della rinuncia all’impiego di bambinisoldato;
-
+c.
 6
 7
 8
 
 2
 
+gli sforzi della Svizzera nell’ambito della cooperazione allo sviluppo;
 Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 Materiale bellico - O
 
 514.511
-
-c.
-
-gli sforzi della Svizzera nell’ambito della cooperazione allo sviluppo;
 
 d.
 
@@ -150,7 +148,8 @@ il comportamento del Paese destinatario rispetto alla comunità internazionale, 
 
 e.
 
-la posizione dei Paesi che partecipano con la Svizzera a regimi internazionali di controllo delle esportazioni.
+la posizione dei Paesi che partecipano con la Svizzera a regimi internazionali
+di controllo delle esportazioni.
 
 Art. 5a9
 
@@ -170,14 +169,12 @@ può svolgere attività di mediazione o attività commerciale all’estero senza
 un’autorizzazione specifica soltanto se l’autorizzazione di principio per la mediazione o per il commercio è stata rilasciata per prodotti analoghi a quelli fabbricati
 nell’officina di produzione.
 2 Per la mediazione o il commercio di materiale bellico destinato agli Stati di cui
-
-all’allegato 2, non occorre alcuna autorizzazione specifica; i commercianti e i mediatori a titolo professionale devono tuttavia essere in possesso di un’autorizzazione
-di principio.
-3 I capoversi 1 e 2 si applicano per analogia anche ai casi contemplati negli artico-
-
-li 15 capoverso 3 o 16a capoverso 3 LMB; qualora siano necessarie autorizzazioni
+all’allegato 2, non occorre alcuna autorizzazione specifica; i commercianti e i mediatori a titolo professionale devono tuttavia essere in possesso di un’autorizzazione di
+principio.
+3 I capoversi 1 e 2 si applicano per analogia anche ai casi contemplati negli articoli 15 capoverso 3 o 16a capoverso 3 LMB; qualora siano necessarie autorizzazioni
 specifiche, per ogni domanda d’autorizzazione presentata il richiedente deve fornire
 la prova che dispone di una patente per il commercio di armi.
+
 Art. 6a11
 
 Rinuncia alle autorizzazioni di transito
@@ -186,21 +183,21 @@ Rinuncia alle autorizzazioni di transito
 Alle persone che viaggiano in aereo e fanno scalo intermedio in Svizzera con, nei
 bagagli, armi da fuoco portatili e armi corte da fuoco, relative parti e accessori, nonché munizioni o elementi di munizioni, non è richiesta un’autorizzazione di transito
 sempreché queste merci siano destinate all’uso personale e non lascino la zona di
-transito dell’aeroporto. Questo disciplinamento si applica per analogia anche ai bagagli spediti in precedenza o in seguito.
+transito dell’aeroporto. Questo disciplinamento si applica per analogia anche ai
+bagagli spediti in precedenza o in seguito.
 
 9
 10
 11
 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
 3
 
 514.511
-
 Art. 7
 
 Equipaggiamento
@@ -245,15 +242,17 @@ zione per riesportare e far transitare armi da fuoco portatili, armi corte da fu
 relative munizioni se accompagnano visite ufficiali annunciate o sono in transito.
 2 Gli agenti di scorta incaricati dalla Svizzera non necessitano di alcuna autorizza-
 
-zione per esportare le loro armi e le relative munizioni in caso di visite ufficiali annunciate, all’estero, se in seguito reimportano le medesime armi.
+zione per esportare le loro armi e le relative munizioni in caso di visite ufficiali
+annunciate, all’estero, se in seguito reimportano le medesime armi.
 Art. 9b14
 
 Procedura semplificata nell’ambito dell’attività di scorta
 a trasporti di valori e a persone
 
 1 Gli agenti di scorta che accompagnano trasporti di valori o persone necessitano,
-per esportare, reimportare o far transitare armi da fuoco portatili e armi corte da fuoco nonché le relative munizioni nell’ambito della loro attività di agenti di scorta,
 
+per esportare, reimportare o far transitare armi da fuoco portatili e armi corte da
+fuoco nonché le relative munizioni nell’ambito della loro attività di agenti di scorta,
 12
 13
 
@@ -261,14 +260,14 @@ per esportare, reimportare o far transitare armi da fuoco portatili e armi corte
 
 4
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
-(RS 514.541). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar.
-2002 (RU 2002 312).
+(RS 514.541). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore
+dal 1° mar. 2002 (RU 2002 312).
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
-(RS 514.541). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar.
-2002 (RU 2002 312).
+(RS 514.541). Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal
+1° mar. 2002 (RU 2002 312).
 
 Materiale bellico - O
 
@@ -282,15 +281,17 @@ Art. 9c15
 Procedura semplificata in caso di riparazione, esposizione,
 dimostrazione o valutazione
 
-1 L’autorizzazione di esportazione concessa per materiale bellico esportato temporaneamente a scopo di riparazione, esposizione, dimostrazione o valutazione è valida
+1 L’autorizzazione di esportazione concessa per materiale bellico esportato tempora-
+
+neamente a scopo di riparazione, esposizione, dimostrazione o valutazione è valida
 anche per la sua reimportazione.
 2 Il capoverso 1 si applica per analogia al materiale bellico importato temporanea-
 
 mente a scopo di esposizione, dimostrazione o valutazione.
 3 Per il materiale bellico che rientra anche nel campo d’applicazione della legge del
+
 20 giugno 199716 sulle armi sono fatte salve le disposizioni della legislazione sulle
 armi.
-
 Art. 9d17
 
 Agevolazioni per l’istruzione e l’impiego internazionale
@@ -306,12 +307,12 @@ non hanno bisogno di alcuna autorizzazione per importare o riesportare il materi
 bellico necessario a tale scopo.
 3 Le truppe estere e i relativi membri non hanno bisogno di alcuna autorizzazione
 
-per far transitare attraverso la Svizzera il materiale bellico necessario a corsi d’istruzione in Paesi terzi o a impegni internazionali, per quanto a tali corsi d’istruzione o
-a tali impegni internazionali partecipino anche truppe svizzere o i relativi membri.
+per far transitare attraverso la Svizzera il materiale bellico necessario a corsi d’istruzione in Paesi terzi o a impegni internazionali, per quanto a tali corsi d’istruzione o a
+tali impegni internazionali partecipino anche truppe svizzere o i relativi membri.
 4 Per il materiale bellico che rientra anche nel campo d’applicazione della legge del
+
 20 giugno 199718 sulle armi sono fatte salve le disposizioni della legislazione sulle
 armi.
-
 Art. 9e19
 
 Procedura semplificata in materia di importazione e di transito
@@ -346,17 +347,21 @@ legge del 20 giugno 199720 sulle armi.
 dizione riconosciute possono chiedere un’autorizzazione generale di transito (AGT)
 per far transitare materiale bellico verso i Paesi di destinazione finali menzionati
 nell’allegato 2.
-3 L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai ti-
+3 L’autorità che rilascia l’autorizzazione può domandare in qualsiasi momento ai
 
-tolari di un’autorizzazione informazioni sul genere, la quantità, lo sdoganamento e la
-destinazione finale dei beni che sono o sono stati importati, transitano o sono transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci anni dopo le
-pratiche di sdoganamento.
+titolari di un’autorizzazione informazioni sul genere, la quantità, lo sdoganamento e
+la destinazione finale dei beni che sono o sono stati importati, transitano o sono
+transitati grazie a un’AGI o un’AGT; l’obbligo di informare si estingue dieci anni
+dopo le pratiche di sdoganamento.
 4 L’autorità che rilascia l’autorizzazione rifiuta di concedere un’AGI o un’AGT se la
-persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel corso dei due anni precedenti la presentazione della domanda, per violazione della
+
+persona fisica o giuridica, o gli organi di quest’ultima, sono stati condannati, nel
+corso dei due anni precedenti la presentazione della domanda, per violazione della
 LMB, della legge del 13 dicembre 199621 sul controllo dei beni a duplice impiego o
 della legge del 20 giugno 1997 sulle armi. Essa rifiuta di concedere un’AGI se ha un
 motivo per farlo conformemente all’articolo 24 LMB.
 5 Se del caso, l’AGI o l’AGT è rifiutata per un anno; in casi motivati tale durata può
+
 essere ridotta a sei mesi.
 
 Sezione 4: Certificati di importazione
@@ -364,20 +369,22 @@ Art. 10
 
 Certificato di importazione
 
-1 Su richiesta scritta dell’importatore, il Segretariato di Stato dell’economia (Seco)22
+1 Su
 
-rilascia, assieme all’autorizzazione di importazione, un certificato di importazione
-ufficiale per l’importazione di materiale bellico se:
+richiesta scritta dell’importatore, il Segretariato di Stato dell’economia
+(SECO)22 rilascia, assieme all’autorizzazione di importazione, un certificato di
+importazione ufficiale per l’importazione di materiale bellico se:
 a.
 
 lo Stato che fornisce il materiale bellico lo richiede esplicitamente; e
 
 b.23 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 2 Esso può subordinare il rilascio di certificati di importazione alla presentazione di
-
 prove relative all’importazione prevista (copie delle ordinazioni ecc.), nonché
 all’utilizzazione finale del materiale bellico.
-3 Esso vigila sulle importazioni di beni per i quali ha rilasciato i certificati di importazione.
+3 Esso vigila sulle importazioni di beni per i quali ha rilasciato i certificati di impor-
+
+tazione.
 
 20
 21
@@ -389,11 +396,11 @@ all’utilizzazione finale del materiale bellico.
 
 RS 514.54
 RS 946.202
-Nuova denominazione giusta l’art. 21 n. 4 dell’O del 17 nov. 1999, in vigore dal 1° lug.
-1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente
-testo.
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuova denominazione giusta l’art. 21 n. 4 dell’O del 17 nov. 1999, in vigore
+dal 1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
+presente testo.
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 Materiale bellico - O
 
@@ -407,7 +414,7 @@ Oneri
 
 certificato di importazione entro sei mesi dal rilascio del certificato. Tale termine
 può essere prorogato su richiesta scritta e motivata.
-2 Egli deve dimostrare al Seco l’avvenuta importazione mediante la bolletta doga-
+2 Egli deve dimostrare al SECO l’avvenuta importazione mediante la bolletta doga-
 
 nale originale e le relative fatture dei fornitori. I giustificativi sono da esibire immediatamente dopo la ricezione della bolletta doganale. Le importazioni provvisorie
 con il Carnet ATA o carta di passo non sono considerate sdoganamenti.
@@ -417,18 +424,17 @@ Certificati di importazione inutilizzati o utilizzati solo parzialmente
 
 1 Se il materiale bellico per il quale è stato rilasciato il certificato di importazione
 
-non è importato in Svizzera, il certificato deve essere restituito al Seco.
+non è importato in Svizzera, il certificato deve essere restituito al SECO.
 2 Se il certificato di importazione non può più essere richiesto all’autorità estera o se
-
 solo una parte del materiale bellico notificato è importato, l’importatore deve darne
-comunicazione scritta al Seco entro il termine fissato per l’importazione del materiale.
+comunicazione scritta al SECO entro il termine fissato per l’importazione del materiale.
 
 Sezione 5: Procedura d’autorizzazione
 Art. 13
 
 Autorità di rilascio
 
-1 Fatto salvo il capoverso 3, il Seco è l’autorità preposta al rilascio delle autorizza-
+1 Fatto salvo il capoverso 3, il SECO è l’autorità preposta al rilascio delle autorizza-
 
 zioni.24
 2 ...25
@@ -441,19 +447,21 @@ Art. 14
 Procedura
 (art. 29 LMB)
 
-1 Il Seco decide delle domande di autorizzazione di principio, dopo aver sentito
+1 Il SECO decide delle domande di autorizzazione di principio, dopo aver sentito
 
 l’Ufficio federale di polizia.
-2 Per le autorizzazioni di affari con l’estero (art. 22 LMB) e la conclusione di contratti di cui all’articolo 20 LMB decide il Seco d’intesa con i servizi competenti del
-Dipartimento federale degli affari esteri (DFAE). Il Seco decide inoltre d’intesa con:
+2 Per le autorizzazioni di affari con l’estero (art. 22 LMB) e la conclusione di con-
 
+tratti di cui all’articolo 20 LMB decide il SECO d’intesa con i servizi competenti del
+Dipartimento federale degli affari esteri (DFAE). Il SECO decide inoltre d’intesa
+con:
 24
 25
 26
 27
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 Introdotto dall’art. 50 n. 3 dell’O del 21 set. 1998 sulle armi nel testo del 16 mar. 2001
 (RS 514.541). Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
@@ -480,10 +488,11 @@ l’Ufficio federale dell’energia se sono in gioco interessi in materia nuclea
 estera o di sicurezza ai sensi dell’articolo 29 capoverso 2 LMB e devono pertanto
 essere sottoposte per decisione al Consiglio federale.28
 4 Se i servizi interessati non possono accordarsi sulla trattazione di una domanda ai
+
 sensi dei capoversi 2 e 3, la domanda è sottoposta alla decisione del Consiglio federale.
 5 In casi di importanza minore o qualora vi siano dei precedenti, i servizi interessati
-possono rinunciare a una trattazione comune e autorizzare il Seco a decidere autonomamente.
 
+possono rinunciare a una trattazione comune e autorizzare il SECO a decidere autonomamente.
 Art. 1529
 
 Divieto di trasferire l’autorizzazione e durata della validità
@@ -491,9 +500,9 @@ Divieto di trasferire l’autorizzazione e durata della validità
 1 Le autorizzazioni di principio, quelle generali e quelle specifiche non sono trasfe-
 
 ribili.
-2 Le autorizzazioni specifiche di importazione, di esportazione e di transito sono va-
+2 Le autorizzazioni specifiche di importazione, di esportazione e di transito sono
 
-lide un anno e possono essere prorogate di sei mesi al massimo.
+valide un anno e possono essere prorogate di sei mesi al massimo.
 3 Le autorizzazioni generali d’importazione e le autorizzazioni generali di transito
 
 sono valide due anni. Se sono state rilasciate sulla base di un’autorizzazione di principio, esse perdono la loro validità alla scadenza dell’autorizzazione di principio.
@@ -519,10 +528,10 @@ ogni momento:
 
 8
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 Materiale bellico - O
 
@@ -568,7 +577,7 @@ Art. 19
 
 Controllo
 
-1 Il Seco esegue i controlli.
+1 Il SECO esegue i controlli.
 2 Il controllo al confine compete agli organi doganali. Le autorizzazioni di importa-
 
 zione, esportazione e transito devono essere presentate agli organi doganali.
@@ -576,7 +585,8 @@ Art. 20
 
 Esame da parte dell’Ufficio federale di polizia
 
-L’Ufficio centrale dell’Ufficio federale di polizia per la repressione delle attività illegali concernenti materiale bellico è tenuto in particolare a:
+L’Ufficio centrale dell’Ufficio federale di polizia per la repressione delle attività
+illegali concernenti materiale bellico è tenuto in particolare a:
 a.
 
 verificare l’arrivo delle forniture nel luogo di destinazione previsto e autorizzato;
@@ -597,8 +607,8 @@ premesse per il rifiuto ai sensi dell’articolo 9e capoverso 4.
 
 30
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 9
 
@@ -609,8 +619,9 @@ Equipaggiamento
 2 A chi non rispetta le condizioni e gli oneri relativi all’autorizzazione e ai certificati
 
 di importazione oppure le prescrizioni o le disposizioni emanate in virtù della legislazione sul materiale bellico, l’autorità preposta al rilascio dell’autorizzazione può
-ritirare le autorizzazioni rilasciate, può rifiutare di prorogarle o di rinnovarle o rifiutare di rilasciare, per un periodo determinato, nuove autorizzazioni o certificati di
-importazione.
+ritirare le autorizzazioni rilasciate, può rifiutare di prorogarle o di rinnovarle o
+rifiutare di rilasciare, per un periodo determinato, nuove autorizzazioni o certificati
+di importazione.
 
 Sezione 7: Emolumenti
 Art. 22
@@ -649,14 +660,15 @@ f.33
 giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della
 metà.34
 3 Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo
+
 sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli
 emolumenti riscossi in eccedenza possono essere rimborsati su domanda e dopo aver
 dedotto le spese amministrative. La domanda deve essere presentata entro tre anni
 dal rilascio dell’autorizzazione.
-4 Non è riscosso alcun emolumento per le autorizzazioni di importazione e di
-esportazione di materiale bellico destinato all’esercito svizzero, all’amministrazione
-federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.35
+4 Non è riscosso alcun emolumento per le autorizzazioni di importazione e di espor-
 
+tazione di materiale bellico destinato all’esercito svizzero, all’amministrazione
+federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.35
 31
 32
 33
@@ -665,14 +677,14 @@ federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a orga
 
 10
 
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 Abrogata dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
 Introdotta dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002
-312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 312).
 
 Materiale bellico - O
 
@@ -696,48 +708,64 @@ armi personali e relative munizioni che i membri di organi di polizia o doganali
 scopo professionale o d’istruzione dall’enclave alla madrepatria passando
 dalla Svizzera o viceversa.36
 
+6 Non è riscosso alcun emolumento per:
+
+a.
+
+il rifiuto di una domanda d’autorizzazione, la sospensione e la revoca
+dell’autorizzazione;
+
+b.
+
+la proroga di un’autorizzazione;
+
+c.
+
+i controlli di cui all’articolo 19;
+
+d.
+
+le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
+le ispezioni in aziende e le manifestazioni informative.37
+
+7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
+
+200438 sugli emolumenti.39
+
 Sezione 8: Disposizioni finali
 Art. 23
 
 Esecuzione
 
-1 Il Seco esegue la presente ordinanza.
-2 Le informazioni relative alla legislazione sul materiale bellico sono fornite dal Se-
+1 Il SECO esegue la presente ordinanza.
+2 Le informazioni relative alla legislazione sul materiale bellico sono fornite dal
 
-co.
+SECO.
 Art. 24
 
 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 197337 sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 197340 sul materiale bellico è abrogata.
 Art. 25
 
 Disposizioni transitorie
 
-1 e 2... 38
-3 Un’autorizzazione di principio per la mediazione all’estero di materiale bellico
-soggetto anche alla legislazione sulle armi rimane in vigore fino a quando il titolare
-di quest’ultima presenta una patente per il commercio di armi che sostituisce d’ora
-in poi la prima, sempreché il titolare dell’autorizzazione di principio provi i suoi
-sforzi per ottenere una simile patente; l’autorizzazione di principio conserva tuttavia
-la sua validità per al massimo un anno dall’entrata in vigore della presente disposizione.39
-
-Art. 26
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° aprile 1998.
+1 e 2 ...41
 
 36
 37
 38
 39
+40
+41
 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
+RS 172.041.1
+Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 [RU 1973 120 256, 1978 199, 1980 536 art. 91, 1987 791, 1992 2497, 1996 1035 n. II,
 1997 17 art. 38 n. 2]
 Abrogati dal n. I dell’O del 21 nov. 2001 (RU 2002 312).
-Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
 11
 
@@ -745,13 +773,37 @@ Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2
 
 Equipaggiamento
 
-Allegato 140
+3 Un’autorizzazione di principio per la mediazione all’estero di materiale bellico
+
+soggetto anche alla legislazione sulle armi rimane in vigore fino a quando il titolare
+di quest’ultima presenta una patente per il commercio di armi che sostituisce d’ora
+in poi la prima, sempreché il titolare dell’autorizzazione di principio provi i suoi
+sforzi per ottenere una simile patente; l’autorizzazione di principio conserva tuttavia
+la sua validità per al massimo un anno dall’entrata in vigore della presente disposizione.42
+Art. 26
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° aprile 1998.
+
+42
+
+12
+
+Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
+
+514.511
+
+Materiale bellico - O
+
+Allegato 143
 (art. 2)
 
 Elenco del materiale bellico
 Nota:
 I beni elencati nel presente elenco quale allegato all’ordinanza sul materiale bellico provengono dalla cosiddetta «Munitions List» (ML) del Regime Wassenaar. I numeri delle singole
-voci corrispondono a quelli della ML. Tutti i beni non contenuti nel presente elenco ma che figurano nella ML rientrano, in quanto «beni militari speciali», nel campo di applicazione della
+voci corrispondono a quelli della ML. Tutti i beni non contenuti nel presente elenco ma che
+figurano nella ML rientrano, in quanto «beni militari speciali», nel campo di applicazione della
 legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego (RS 946.202).
 
 Indice
@@ -835,16 +887,16 @@ KM 18
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-40
-
-12
+43
 
 Aggiornato giusta il n. I dell’O del 25 ago. 1999 (RU 1999 2454) e il n. II dell’O del
 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
+13
+
 514.511
 
-Materiale bellico - O
+Equipaggiamento
 
 Voce
 
@@ -882,7 +934,8 @@ delle armi a colpo singolo e delle armi ad avancarica;
 
 c.
 
-delle armi da fuoco portatili e die fucili a ripetizione a munizione a percussione periferica;
+delle armi da fuoco portatili e di fucili a ripetizione a munizione
+a percussione periferica;
 
 d.
 
@@ -894,7 +947,8 @@ Il punto KM 1.d. sottopone a autorizzazione anche le armi seguenti:
 1. moschetti, fucili e carabine anteriori al 1890 e loro riproduzioni;
 2. rivoltelle, pistole e mitragliatrici anteriori al 1890 e loro riproduzioni.
 Nota:
-I punti KM 1.a. – KM 1.d. sottopongono a autorizzazione anche armi appositamente progettate per munizioni a salve, non in grado di sparare alcuna munizione di cui al punto KM 3.
+I punti KM 1.a. – KM 1.d. sottopongono a autorizzazione anche armi appositamente progettate per munizioni a salve, non in grado di sparare alcuna munizione
+di cui al punto KM 3.
 
 KM 2
 
@@ -905,22 +959,22 @@ a.
 
 cannoni, obici, mortai, artiglierie, armi anticarro, lanciaproiettili, lanciafiamme militari e cannoni senza rinculo;
 Nota:
-Il punto KM 2.a. comprende iniettori, dispositivi di misura, serbatoi di
-stoccaggio e loro componenti appositamente progettati per essere utilizzati
-con cariche propulsive liquide per uno die materiali contemplati nel punto
-KM 2.a.
+Il punto KM 2.a. comprende iniettori, dispositivi di misura, serbatoi di stoccaggio e loro componenti appositamente progettati per essere utilizzati con
+cariche propulsive liquide per uno di materiali contemplati nel punto KM
+2.a.
 
 b.
 
 lanciatori o generatori militari di fumo, gas e materiale pirotecnico.
 Nota:
-Il punto KM 2.b. non sottopone ad autorizzazione le pistole da segnalazione.
+Il punto KM 2.b. non sottopone ad autorizzazione le pistole da
+segnalazione.
 
-13
+14
 
 514.511
 
-Equipaggiamento
+Materiale bellico - O
 
 Voce
 
@@ -939,20 +993,25 @@ Note:
 KM 4
 
 I componenti appositamente progettati comprendono:
-a. pezzi in metallo o plastica quali inneschi a percussione, rivestimenti per proiettili, nastri per cartucce, corone di forzamento e
-pezzi metallici per munizioni;
+a. pezzi in metallo o plastica quali inneschi a percussione, rivestimenti
+per proiettili, nastri per cartucce, corone di forzamento e pezzi
+metallici per munizioni;
 b. dispositivi di sicurezza e di armamento, spolette, sensori e dispositivi di accensione;
-c. dispositivi di alimentazione ad elevata potenza di uscita funzionanti una volta sola;
+c. dispositivi di alimentazione ad elevata potenza di uscita funzionanti
+una volta sola;
 d. contenitori di combustibile per cariche;
-e. sottomunizioni compresi le bombe, le mine di ridotte dimensioni e
-i proiettili a guida terminale.
-Il punto KM 3 non sottopone ad autorizzazione le munizioni orlate senza proiettile e le munizioni a salve con camera a polvere forata.
+e. sottomunizioni compresi le bombe, le mine di ridotte dimensioni e i
+proiettili a guida terminale.
+Il punto KM 3 non sottopone ad autorizzazione le munizioni orlate senza
+proiettile e le munizioni a salve con camera a polvere forata.
 
 Bombe, siluri, razzi, missili nonché apparecchiature e accessori
 connessi, appositamente progettati a fini di combattimento e loro
 componenti appositamente progettati:
-Bombe, siluri, granate, candelotti fumogeni, razzi, mine, missili, cariche di profondità, bombe incendiarie e cariche militari da demolizione,
-prodotti pirotecnici militari, cartucce e simulatori (ossia apparecchiature che simulano le caratteristiche di uno die beni contemplati nel punto
+Bombe, siluri, granate, candelotti fumogeni, razzi, mine, missili, cariche
+di profondità, bombe incendiarie e cariche militari da demolizione,
+prodotti pirotecnici militari, cartucce e simulatori (ossia apparecchiature
+che simulano le caratteristiche di uno die beni contemplati nel punto
 KM 4).
 Nota:
 Il punto KM 4 comprende:
@@ -961,25 +1020,27 @@ Il punto KM 4 comprende:
 
 KM 5
 
-14
-
 Materiali per la direzione del tiro, appositamente progettati a fini di
 combattimento nonché loro componenti e accessori appositamente
 progettati
 a.
 
-traguardi di puntamento, calcolatori di bombardamento, apparati di puntamento e sistemi destinati al controllo degli armamenti;
+traguardi di puntamento, calcolatori di bombardamento, apparati
+di puntamento e sistemi destinati al controllo degli armamenti;
 
 b.
 
 sistemi per l’acquisizione, l’attribuzione o la misurazione della
-distanza dei bersagli e sistemi d’inseguimento dei bersagli; dispositivi di localizzazione, dispositivi di fusione dei dati (data
+distanza dei bersagli e sistemi d’inseguimento dei bersagli;
+dispositivi di localizzazione, dispositivi di fusione dei dati (data
 fusion) e equipaggiamenti per l’integrazione di sensori (sensor
 integration equipment).
 
+15
+
 514.511
 
-Materiale bellico - O
+Equipaggiamento
 
 Voce
 
@@ -1002,13 +1063,17 @@ armamento, muniti di supporti per armi, di attrezzature per il collocamento di m
 c. veicoli cingolati appositamente progettati o modificati a fini di
 combattimento.
 2. Per progettazione o modifica appositamente a fini di combattimento di
-uno dei veicoli terrestri summenzionati si intende la modifica strutturale, elettrica o meccanica che concerne uno o più componenti appositamente progettati. Tali componenti comprendono:
-a. i copertoni a prova di proiettile o in grado di essere impiegati anche sgonfi;
+uno dei veicoli terrestri summenzionati si intende la modifica strutturale,
+elettrica o meccanica che concerne uno o più componenti appositamente
+progettati. Tali componenti comprendono:
+a. i copertoni a prova di proiettile o in grado di essere impiegati anche
+sgonfi;
 b. i sistemi di controllo della pressione di gonfiaggio dei pneumatici
 azionati dall’interno del veicolo in moto;
 c. la protezione blindata di parti importanti (per es. serbatoi per il carburante o cabine);
 d. speciali rinforzi strutturali per il montaggio di supporti di armi.
-3. Il punto KM 6 non sottopone ad autorizzazione i veicoli civili o i furgoni blindati per il trasporto di valori.
+3. Il punto KM 6 non sottopone ad autorizzazione i veicoli civili o i furgoni
+blindati per il trasporto di valori.
 
 KM 7
 
@@ -1021,6 +1086,8 @@ Note:
 1.
 
 2.
+
+16
 
 Non sono sottoposti ad autorizzazione:
 a. bromoacetato di etile;
@@ -1035,11 +1102,9 @@ i. iodacetato di etile;
 j. iodacetone.
 Non sono sottoposti a autorizzazione i gas lacrimogeni o altri agenti antisommossa imballati singolarmente e utilizzati per autodifesa.
 
-15
-
 514.511
 
-Equipaggiamento
+Materiale bellico - O
 
 Voce
 
@@ -1060,15 +1125,17 @@ esplosivi e propellenti che rispondono ai parametri seguenti:
 3. propellenti solidi (UN Class 1.1) con impulso teorico specifico (in condizioni normali maggiore di 250 secondi per
 composti non metallizzati o maggiore di 270 secondi per
 composti di alluminio;
-4. propellenti solidi (UN Class 1.3) con impulso teorico specifico di 230 secondi per composti non alogenati, maggiore di 250 secondi per composti non metallizzati e maggiore di 266 secondi per composti metallizzati;
+4. propellenti solidi (UN Class 1.3) con impulso teorico specifico di 230 secondi per composti non alogenati, maggiore
+di 250 secondi per composti non metallizzati e maggiore di
+266 secondi per composti metallizzati;
 5. propellenti per bocche da fuoco dotati di forza costante
 maggiore di 1200 kjoule/kg;
 6. esplosivi, propellenti o materiali pirotecnici che possono
 mantenere un tasso di combustione costante maggiore di
 38 mm al secondo nelle condizioni di pressione normale di
-6,89 Mpa (68,9 bar) alla temperatura di 21 °C (294 K); oppure
-7. propellenti basati su elastomeri modificati su doppia fusione (EMCDB) con allungamento al massimo sforzo
-maggiore del 5 % a -40 °C (233 K);
+6,89 Mpa (68,9 bar) alla temperatura di 21 °C (294 K);
+oppure
+7. propellenti basati su elastomeri modificati su doppia fusione (EMCDB) con allungamento al massimo sforzo maggiore del 5 % a -40 °C (233 K);
 
 b.
 
@@ -1088,11 +1155,11 @@ Nota:
 I combustibili per aeromobili sottoposti a autorizzazione del punto KM 8.c.1.
 sono prodotti finiti e non loro componenti.
 
-16
+17
 
 514.511
 
-Materiale bellico - O
+Equipaggiamento
 
 Voce
 
@@ -1132,7 +1199,8 @@ materiali connessi e loro componenti appositamente progettati o
 modificati a fini di combattimento, come segue:
 a.
 
-aeromobili da combattimento ed elicotteri da attacco nonché loro componenti appositamente progettati;
+aeromobili da combattimento ed elicotteri da attacco nonché
+loro componenti appositamente progettati;
 
 b.
 
@@ -1155,18 +1223,18 @@ Note:
 loro varianti appositamente progettati a fini militari che:
 a. non sono configurati a fini militari e non sono dotati di attrezzature
 tecniche o dispositivi connessi appositamente progettati o modificati a fini militari; e
-b. sono stati autorizzati per l’impiego civile dai servizi dell’aviazione
-civile di uno Stato partecipante.
 
-17
+18
 
 514.511
 
+Materiale bellico - O
+
 Voce
 
-Equipaggiamento
-
 Descrizione dei beni
+
+b.
 
 2.
 
@@ -1176,54 +1244,58 @@ Descrizione dei beni
 
 KM 11
 
+sono stati autorizzati per l’impiego civile dai servizi dell’aviazione
+civile di uno Stato partecipante.
 Il punto KM 10.c. non sottopone ad autorizzazione:
 a. i motori aeronautici appositamente progettati o modificati a fini di
 combattimento, autorizzati dai servizi dell’aviazione civile di uno
 Stato partecipante ad essere utilizzati su aeromobili civili, nonché
 loro componenti appositamente progettati;
 b. i motori alternativi o i loro componenti appositamente progettati.
-Ai sensi dei punti KM 10.b. e KM 10.c. relativi ai componenti appositamente progettati e materiali associati per aeromobili o motori aeronautici non militari modificati a fini di combattimento, sono compresi soltanto i componenti militari e i materiali militari associati necessari alla
-modifica.
+Ai sensi dei punti KM 10.b. e KM 10.c. relativi ai componenti appositamente progettati e materiali associati per aeromobili o motori aeronautici
+non militari modificati a fini di combattimento, sono compresi soltanto i
+componenti militari e i materiali militari associati necessari alla modifica.
 Il punto KM 10.d. non comprende i velivoli teleguidati per la ricognizione.
 
 Apparecchiature elettroniche, non specificate dal presente elenco,
-appositamente progettate a fini di combattimento e loro componenti
-appositamente progettati
+appositamente progettate a fini di combattimento e loro
+componenti appositamente progettati
 Nota:
 Il punto KM 11 comprende:
 a. le apparecchiature di contromisure elettroniche (ECM) e di contro-contromisure elettroniche (ECCM), comprese le apparecchiature elettroniche di disturbo e contro disturbo, cioè apparati progettati per introdurre
-segnali estranei o erronei nei radar o nei ricevitori di radiocomunicazioni o per ostacolare in qualsiasi altra maniera la ricezione, il funzionamento o l’efficacia dei ricevitori elettronici avversari compresi i loro
-apparati di contromisure;
-b. le apparecchiature di contromisure subacquee, compresi gli ingannatori
-e i disturbatori acustici e magnetici, progettate per introdurre segnali
-estranei o erronei in ricevitori sonar.
+segnali estranei o erronei nei radar o nei ricevitori di radiocomunicazioni
+o per ostacolare in qualsiasi altra maniera la ricezione, il funzionamento
+o l’efficacia dei ricevitori elettronici avversari compresi i loro apparati di
+contromisure;
+b. le apparecchiature di contromisure subacquee, compresi gli ingannatori e
+i disturbatori acustici e magnetici, progettate per introdurre segnali estranei o erronei in ricevitori sonar.
 
 KM 12
 
-Sistemi d’arma ad energia cinetica ad alta velocità (high velocity kinetic energy weapon system) come segue nonché loro componenti
+Sistemi d’arma ad energia cinetica ad alta velocità (high velocity
+kinetic energy weapon system) come segue nonché loro componenti
 appositamente progettati:
-Sistemi d’arma ad energia cinetica ad alta velocità (high velocity kinetic energy weapon system) appositamente progettati per la distruzione
-di un bersaglio o per farne fallire la missione.
+Sistemi d’arma ad energia cinetica ad alta velocità (high velocity kinetic
+energy weapon system) appositamente progettati per la distruzione di
+un bersaglio o per farne fallire la missione.
 Note:
 1.
-
-18
 
 Il punto KM 12 comprende le seguenti apparecchiature qualora siano
 appositamente progettate per i sistemi d’arma a energia cinetica ad alta
 velocità:
-a. sistemi di lancio-propulsione in grado di accelerare masse più
-grandi di 0,1 g a velocità maggiori di 1,6 km/s, a fuoco singolo o
-rapido;
+a. sistemi di lancio-propulsione in grado di accelerare masse più grandi di 0,1 g a velocità maggiori di 1,6 km/s, a fuoco singolo o rapido;
 b. apparecchiature di produzione di potenza immediatamente disponibile, di schermatura elettrica (electric armour), di immagazzinamento di energia, di gestione del calore, di condizionamento, di
-commutazione e di manipolazione del combustibile, interfacce
-elettriche fra l’alimentazione di energia, il cannone e le altre funzioni di comando della torretta;
+commutazione e di manipolazione del combustibile, interfacce elettriche fra l’alimentazione di energia, il cannone e le altre funzioni di
+comando della torretta;
+
+19
 
 514.511
 
-Materiale bellico - O
-
 Voce
+
+Equipaggiamento
 
 Descrizione dei beni
 
@@ -1249,8 +1321,7 @@ nelle lettere da a a d).
 Il punto KM 12 non sottopone ad autorizzazione la tecnologia relativa
 all’induzione magnetica per la propulsione continua di dispositivi di trasporto civile.
 per i sistemi d’arma che impiegano munizioni costituite da sotto-calibri
-o utilizzanti solo propulsione chimica, e loro munizioni, confronta i
-punti KM 1, KM 2, KM 3 e KM 4.
+o utilizzanti solo propulsione chimica, e loro munizioni, confronta i punti KM 1, KM 2, KM 3 e KM 4.
 
 Materiali o costruzioni speciali o di protezione e loro componenti
 come segue:
@@ -1284,11 +1355,11 @@ base alla composizione, alla geometria o alla funzione e che sono
 appositamente progettati per un bene contemplato nei punti KM 1,
 KM 2, KM 3, KM 4, KM 6, KM 9, KM 10, Km 12 o KM 19
 
-19
+20
 
 514.511
 
-Equipaggiamento
+Materiale bellico - O
 
 Voce
 
@@ -1300,7 +1371,8 @@ Altre apparecchiature, materiali e biblioteche come segue nonché
 loro componenti appositamente progettati:
 a.
 
-robot, controllori di robot e dispositivi di estremità di robot, appositamente progettati a fini di combattimento;
+robot, controllori di robot e dispositivi di estremità di robot,
+appositamente progettati a fini di combattimento;
 
 b.
 
@@ -1310,13 +1382,16 @@ dal presente elenco;
 
 c.
 
-apparecchiature di produzione di energia e di propulsione nucleare, compresi i reattori nucleari, appositamente progettati a
+apparecchiature di produzione di energia e di propulsione
+nucleare, compresi i reattori nucleari, appositamente progettati a
 fini di combattimento nonché loro componenti appositamente
 progettati o modificati a fini di combattimento.
 
 Nota tecnica:
 Ai sensi del punto KM 17 per «biblioteca» (banca dati tecnica parametrica) si
-intende una collezione di informazioni tecniche a carattere militare la cui consultazione permette di aumentare le prestazioni dei materiali e dei sistemi militari.
+intende una collezione di informazioni tecniche a carattere militare la cui
+consultazione permette di aumentare le prestazioni dei materiali e dei sistemi
+militari.
 
 KM 18
 
@@ -1345,25 +1420,25 @@ Note:
 
 2.
 
-20
-
-I sistemi d’arma ad energia diretta di cui al punto KM 19 comprendono
-i sistemi le cui possibilità derivano dall’applicazione controllata di:
+I sistemi d’arma ad energia diretta di cui al punto KM 19 comprendono i
+sistemi le cui possibilità derivano dall’applicazione controllata di:
 a. laser a impulsi o a onda continua di potenza sufficiente per effettuare una distruzione simile a quella effettuata con munizioni convenzionali;
 b. acceleratori di particelle che proiettano un fascio di particelle cariche o neutre con potenza distruttiva;
 c. emettitori di fasci di microonde di elevata potenza impulsiva o di
 elevata potenza media in grado di produrre campi sufficientemente
 intensi tali da rendere inutilizzabili i circuiti elettronici di un bersaglio distante.
-Il punto KM 19 comprende le apparecchiature seguenti se appositamente progettate per i sistemi d’arma a energia diretta:
-a. apparecchiature di produzione di potenza immediatamente disponibile, di immagazzinamento o di commutazione di energia, di
-condizionamento di potenza e di manipolazione combustibile;
+Il punto KM 19 comprende le apparecchiature seguenti se appositamente
+progettate per i sistemi d’arma a energia diretta:
+a. apparecchiature di produzione di potenza immediatamente disponibile, di immagazzinamento o di commutazione di energia, di condizionamento di potenza e di manipolazione combustibile;
 b. sistemi di acquisizione e di inseguimento del bersaglio;
+
+21
 
 514.511
 
-Materiale bellico - O
-
 Voce
+
+Equipaggiamento
 
 Descrizione dei beni
 
@@ -1381,39 +1456,46 @@ KM 20
 
 sistemi in grado di valutare i danni al bersaglio, la distruzione o il
 fallimento della missione;
-apparecchiature di manipolazione, di propagazione e di puntamento del fascio;
-apparecchiature a scansione rapida del fascio per le operazioni rapide contro i bersagli multipli;
+apparecchiature di manipolazione, di propagazione e di puntamento
+del fascio;
+apparecchiature a scansione rapida del fascio per le operazioni
+rapide contro i bersagli multipli;
 ottiche adattive e dispositivi di coniugazione di fase (phase conjugators);
 iniettori di corrente per fasci di ioni di idrogeno negativi;
 componenti di acceleratore (accelerator components) qualificati per
 impiego spaziale;
 apparecchiature di focalizzazione di fasci di ioni negativi (negative
 ion beam funnelling equipment);
-apparecchiature per il controllo e l’orientamento di un fascio di ioni ad alta energia;
-nastri qualificati per impiego spaziale per la neutralizzazione di fasci di isotopi di idrogeno negativi.
+apparecchiature per il controllo e l’orientamento di un fascio di ioni
+ad alta energia;
+nastri qualificati per impiego spaziale per la neutralizzazione di
+fasci di isotopi di idrogeno negativi.
 
-Apparecchiature criogeniche (a bassa temperatura) e a superconduttori, come segue, e loro componenti e accessori appositamente
-progettati:
+Apparecchiature criogeniche (a bassa temperatura) e a
+superconduttori, come segue, e loro componenti e accessori
+appositamente progettati:
 a.
 
-apparecchiature appositamente progettate o configurate per essere installate a bordo di veicoli per applicazioni da combattimento terrestri, navali, aeronautiche o spaziali conformemente
+apparecchiature appositamente progettate o configurate per
+essere installate a bordo di veicoli per applicazioni da combattimento terrestri, navali, aeronautiche o spaziali conformemente
 al presente elenco, in grado di funzionare durante il moto e di
 produrre o mantenere temperature inferiori a -170°C (103 K);
 
 Nota:
-Il punto KM 20.a. comprende i sistemi mobili contenenti o utilizzanti accessori
-o componenti fabbricati con materiali non metallici o non conduttori di elettricità, come le materie plastiche o i materiali impregnati di resine epossidiche.
+Il punto KM 20.a. comprende i sistemi mobili contenenti o utilizzanti accessori o
+componenti fabbricati con materiali non metallici o non conduttori di elettricità,
+come le materie plastiche o i materiali impregnati di resine epossidiche.
 
 b.
 
 apparecchiature elettriche e superconduttori (macchine rotanti e
-trasformatori), appositamente progettate o configurate per essere installate a bordo di veicoli per applicazioni da combattimento terrestri, navali, aeronautiche o spaziali conformemente
-al presente elenco e in grado di funzionare durante il moto.
+trasformatori), appositamente progettate o configurate per essere installate a bordo di veicoli per applicazioni da combattimento terrestri, navali, aeronautiche o spaziali conformemente al
+presente elenco e in grado di funzionare durante il moto.
 
 Nota:
-Il punto KM 20.b. non sottopone a autorizzazione i generatori omopolari ibridi
-di corrente continua con armature metalliche normali a un solo polo ruotante in
-un campo magnetico prodotto dalle bobine superconduttrici, a condizione che
+Il punto KM 20.b. non sottopone a autorizzazione i generatori omopolari ibridi di
+corrente continua con armature metalliche normali a un solo polo ruotante in un
+campo magnetico prodotto dalle bobine superconduttrici, a condizione che
 queste bobine rappresentino il solo elemento superconduttore del generatore.
 
 KM 21
@@ -1424,16 +1506,15 @@ beni contemplati dal presente elenco.
 
 KM 22
 
+22
+
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-21
+Materiale bellico - O
 
 514.511
-
-Equipaggiamento
-
-Allegato 241
+Allegato 244
 (art. 6 e 7)
 
 Elenco degli Stati per i quali non è richiesta alcuna
@@ -1464,8 +1545,14 @@ Stati Uniti d’America
 Svezia
 Ungheria
 
-41
-
-22
+44
 
 Aggiornato dal n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999 (RU 1999 2454).
+
+23
+
+514.511
+
+24
+
+Equipaggiamento
