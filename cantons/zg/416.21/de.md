@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.21"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2002-09-07"
-source: "https://www.lexfind.ch/tolv/104926/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/104929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20090"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über Ausbildungsbeiträge
 vom 3. Mai 19841)
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Buchstabe b der Kantonsverfassung2),
+gestützt auf § 41 Bst. b der Kantonsverfassung2),
 beschliesst:
 §1
 Zweck
@@ -44,7 +44,7 @@ Fassung gemäss Änderung vom 27. Juni 2002 (GS 27, 497); in Kraft am 7. Sept. 2
 2)
 
 1
-1. 1. 2003 - 21
+1. 8. 2006 - 32
 
 416.21
 §4
@@ -71,9 +71,8 @@ deren berufliche Förderung angezeigt erscheint, die den Anforderungen der
 entsprechenden Ausbildungsstätten genügen und die im Kanton Zug stipendienrechtlichen Wohnsitz haben. Besondere Vorschriften des Bundes bleiben
 vorbehalten.
 2
-Bewerbern und Bewerberinnen, die bei Beginn der Ausbildung das
-50. Altersjahr erfüllt haben, können Beiträge nur noch als Darlehen gewährt
-werden.1)
+Bewerbern, die bei Beginn der Ausbildung das 40. Altersjahr erfüllt haben, können Beiträge nur noch als Darlehen gewährt werden. In Härtefällen
+können ausnahmsweise Stipendien gewährt werden.1)
 §6
 Gesuche
 1
@@ -87,8 +86,8 @@ Zeit eines Ausbildungsjahres berücksichtigt.
 
 2
 
-Fassung gemäss Änderung vom 23. Mai 1991 (GS 23, 775).
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
+Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 415); in Kraft am 1. Aug. 2006.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 416.21
 § 71)
@@ -220,9 +219,9 @@ Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz
 über Stipendien und Studiendarlehen vom 30. Mai 19633) aufgehoben.
 1)
 2)
-
-Fassung gemäss Änderung vom 22. Dezember 1998 (GS 26, 191)
 3)
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 BGS 162.1
 GS 18, 473
 
