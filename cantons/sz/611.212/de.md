@@ -1,350 +1,149 @@
 ---
 jurisdiction: "SZ"
 number: "611.212"
-title: "Weisungen über die Rechte und Pflichten der Lehrer und Schüler an der Volksschule"
+title: "Reglement über die Rechte und Pflichten der Lehrpersonen und Schülerinnen und Schüler an der Volksschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/84166/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17043"
 format: "pdf-layout"
 ---
 
-# Weisungen über die Rechte und Pflichten der Lehrer und Schüler an der Volksschule (Schulreglement)[^1]
+# Reglement über die Rechte und Pflichten der Lehrpersonen und Schülerinnen und Schüler an der Volksschule (Schulreglement)[^1]
 
-(Vom 21. Juni 1976)
+(Vom 1. Februar 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf die §§ 34, 37 und 49 Abs. 5 der Verordnung über die Volksschulen vom 25. Januar 1973,[^2]
+gestützt auf §§ 27 und 55 Abs. 2 des Volksschulgesetzes vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
-# I. Geltungsbereich
+# I. Allgemeines
 
-###### § 1 1. Sachlicher Geltungsbereich
+###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Weisungen umschreiben die Rechte und Pflichten der Lehrer und Schüler in der Schule und auf dem Schulweg. Eingeschlossen sind auch alle schulischen Anlässe, die ausserhalb des Schulhauses stattfinden.
+Das Reglement umschreibt die Rechte und Pflichten der Lehrpersonen sowie der Schülerinnen und Schüler in der Schule und an schulischen Anlässen, soweit diese nicht anderweitig geregelt sind.
 
-<sup>2</sup> Für den Erlass einer Hausordnung ist gemäss § 37 der Volksschulverordnung der Schulrat zuständig.
+# II. Lehrpersonen
 
-###### § 2 2. Personeller Geltungsbereich
+###### § 2 Verantwortung
 
-<sup>1</sup> Diesen Weisungen unterstehen alle haupt- und nebenamtlichen Lehrpersonen sowie von der Schule Beauftragte, einschliesslich der Fachlehrer der in § 8 der Volksschulverordnung genannten Schularten.
+<sup>1</sup> Während der Schulzeit trägt die Lehrperson die Verantwortung für ihre Schülerinnen und Schüler.
 
-<sup>2</sup> Für die Schüler gilt der Abschnitt IV dieser Weisungen.
+<sup>2</sup> Die Lehrperson ist verpflichtet, geeignete Massnahmen einzuleiten und in gravierenden Fällen der Schulleitung und den Erziehungsberechtigten Meldung zu erstatten, wenn sie innerhalb oder ausserhalb der Schule von Zuständen oder Vorkommnissen Kenntnis erhält, welche die geistige oder körperliche Entwicklung der Schülerinnen und Schüler beeinträchtigen könnten.
 
-# II. Rechte der Lehrpersonen
+###### § 3 Sorgfaltspflicht
 
-###### § 3 1. Lehr- und Methodenfreiheit
+<sup>1</sup> Die Lehrpersonen haben gegenüber ihren Schülerinnen und Schülern eine Obhutspflicht. Diese ist verantwortungsbewusst wahrzunehmen und zur Vermeidung von Unfällen sind geeignete und zumutbare Massnahmen zu treffen.
 
-Die Lehr- und Methodenfreiheit ist im Rahmen des § 1 der Volksschulverordnung und der Ausführungsvorschriften gewährleistet
+<sup>2</sup> Bei folgenden Anlässen ist der Sorgfaltspflicht besondere Beachtung zu schenken:
 
-###### § 4[^3] 2. Zusammenarbeit unter Lehrern
+- − Aufträge ausserhalb des Schulzimmers;
+- − Verkehrsunterricht;
+- − Sportanlässe;
+- − Exkursionen und Schulreisen;
+- − Lager und Schulverlegungen.
+
+###### § 4 Haftpflicht
+
+Für einen allfälligen Schaden, den eine Lehrperson in Ausübung ihres Berufes einem Dritten widerrechtlich zufügt, haftet der Schulträger gemäss § 3 des Gesetzes vom 20. Februar 1970 über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre.
+
+###### § 5 Binnendifferenzierung
+
+Jede Lehrperson fördert die Schülerinnen und Schüler entsprechend ihrem Lern- und Entwicklungsstand.
+
+###### § 6 Fächer- und klassenübergreifender Unterricht
 
 <sup>1</sup> Wenn es den Zielen des Unterrichts dient, können die Lehrpersonen den Unterricht gemeinsam planen, durchführen und die Aufgaben aufteilen.
 
-<sup>2</sup> Findet diese gemeinsame Unterrichtsdurchführung (Fächerabtausch, Klassenzusammenlegung usw.) regelmässig statt, so ist beim Schulrat und beim Inspektor eine Bewilligung einzuholen.
+<sup>2</sup> Findet regelmässig ein fächer- und klassenübergreifender Unterricht statt, ist dieser durch die Schulleitung zu bewilligen.
 
-###### § 5 3. Lehrmittel, Unterrichtsmaterial und Schulräume
+###### § 7 Koordination
 
-Der Lehrer hat gemäss den §§ 18 und 22 der Volksschulverordnung sowie § 12 des Volksschulstatuts Anspruch auf die Bereitstellung und Abgabe der zugelassenen Lehrmittel und der notwendigen Verbrauchsmaterialien, Hilfsmittel inkl. Lehrerbibliothek sowie auf eine zweckdienliche Einrichtung der Arbeitsräume. Allfällige Budgettermine sind dabei einzuhalten.
+<sup>1</sup> Jede Lehrperson ist verpflichtet, nach Möglichkeiten der Koordination mit ihren Kolleginnen und Kollegen zu suchen, um die personellen und materiellen Mittel optimal einzusetzen.
 
-###### § 6 4. Anhörungsrecht
+<sup>2</sup> Die Lehrpersonen stellen beim Klassenübergang die Stoffkontinuität sicher und geben unter Berücksichtigung des Datenschutzes nötige Schülerdaten weiter.
 
-Die Lehrer besitzen ein Recht, in Angelegenheiten, die ihren Lehrauftrag betreffen, orientiert und vor dem Entscheid der zuständigen Behörde angehört zu werden, insbesondere in folgenden Fällen:
+###### § 8 Unterrichtszeit
 
-- - Zuweisung von Schülern in die Hilfs- und Sonderschulen (§ 27 der Volksschulverordnung)
-- - Ansetzen der Unterrichtszeit (§ 31 der Volksschulverordnung)
-- - Klassenzuteilung (§ 45 der Volksschulverordnung)
-- - Vertretung der Lehrerschaft im Schulrat (§ 58 der Volksschulverordnung)
+Die zur Verfügung stehende Unterrichtszeit hat die Lehrperson in vollem Umfang für die Arbeit mit den Schülerinnen und Schülern einzusetzen. Unbegründetes Entfernen zur Erledigung von Korrekturarbeiten, Vorbereitungen, privaten Angelegenheiten u.a.m. sind unzulässig.
 
-###### § 7[^4]
+###### § 9 Unterrichtssprache
 
-###### § 8 6. Dispensation der Schüler
+1 Als Unterrichtssprache ist ab der 1. Primarklasse grundsätzlich die Standardsprache zu verwenden.
 
-<sup>1</sup> Bei ausreichender Begründung können die Schüler im Einzelfall wie folgt dispensiert werden:
+<sup>2</sup> Im Kindergarten ist die Standardsprache in verschiedenen Sequenzen sinnvoll einzusetzen.
 
-| - vom Lehrer | für 1 Tag |  |
-|---|---|---|
-| - vom Schulpräsidenten | für 2-3 Tage |  |
-| - vom Schulrat | für 4-6 Tage |  |
-| - vom Erziehungsdepartement für mehr als |  | 6 |
+<sup>3</sup> Auf der Primarstufe und der Sekundarstufe I kann der Unterricht überdies teilweise in einer Fremdsprache erteilt werden.
 
-Tage
+###### § 10 Vor- und Nachbereitung
 
-<sup>2</sup> Vom Lehrer bewilligtes späteres Erscheinen oder vorzeitiges Verlassen des Unterrichts gelten nicht als Absenz.
+<sup>1</sup> Die Lehrperson unterrichtet gemäss schriftlicher Vorbereitung. Sie führt eine Unterrichtsdokumentation.
 
-<sup>3</sup> Für die teilweise oder gänzliche Befreiung von der Schulpflicht ist gemäss § 28 der Volksschulverordnung das Erziehungsdepartement zuständig.
+<sup>2</sup> Jede Lehrperson ist verpflichtet, die schriftlichen Arbeiten der Schülerinnen und Schülern innerhalb nützlicher Frist zu korrigieren bzw. zu kontrollieren und die Ergebnisse bekannt zu geben.
 
-###### § 9[^5]
+<sup>3</sup> Prüfungen sind nach Möglichkeit zu koordinieren.
 
-###### § 10 8. Rechtsschutz des Lehrers – a) Angriffe, Kritik
+###### § 11 Anhörungsrecht
 
-<sup>1</sup> Jeder Lehrer kann angemessenen unentgeltlichen Rechtsschutz beim Schulträger beanspruchen, wenn gegen ihn ungerechtfertigte Angriffe betreffend seinen Lehrauftrag erhoben werden.
+Die Lehrpersonen haben ein Recht, in Angelegenheiten, die ihren Lehrauftrag betreffen, orientiert und vor einem Entscheid der zuständigen Behörde oder Schulleitung angehört zu werden.
 
-<sup>2</sup> Kritik der Berufsarbeit darf dem Lehrer nicht in Gegenwart seiner Schüler vorgetragen werden.
+###### § 12 Schulorganisation
 
-###### § 11 b) Beschwerdeweg
+Die Lehrpersonen haben an Besprechungen oder Konferenzen teilzunehmen, die von der Schulleitung oder Schulbehörden einberufen werden.
 
-Beschwerde gegen Verfügungen und Entscheide kann der Lehrer nach Massgabe der Vorschriften über die Verwaltungsrechtspflege erheben.
+###### § 13 Kontakte mit den Erziehungsberechtigten
 
-###### § 12 c) Haftpflicht
+<sup>1</sup> Es ist Pflicht der Lehrperson, den Kontakt zu den Erziehungsberechtigten in geeigneter Weise zu eröffnen und zu pflegen.
 
-Für einen allfälligen Schaden, den ein Lehrer in Ausübung seines Berufes einem Dritten widerrechtlich zufügt, haftet der Schulträger gemäss § 3 des Gesetzes vom 20. Februar 1970 über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre.
+<sup>2</sup> Sie hat dazu verschiedene Kontaktformen anzubieten und die Elternkontakte zu dokumentieren.
 
-# III. Pflichten der Lehrpersonen
+###### § 14 Rauchverbot
 
-###### § 13 1. Grundhaltung der Erziehung und des Unterrichts
+Es ist untersagt, in allen von Schülerinnen und Schülern benutzten Räumen zu rauchen.
 
-Der Lehrer hat seine persönliche Haltung sowie seine Erziehungs- und Bildungstätigkeit nach dem christlichen Weltbild und der freiheitlich-demokratischen Staatsordnung unseres Landes auszurichten. Er hat sich insbesondere jeglicher Tätigkeit zu enthalten, welche die Missachtung dieser Grundsätze anstrebt. Lehrpersonen, welche diese Grundhaltung trotz schriftlicher Mahnung fortgesetzt verletzen, kann der Erziehungsrat gemäss § 47 der Volksschulverordnung die Lehrtätigkeit untersagen.
+# III. Schülerinnen und Schüler
 
-###### § 14 2. Verantwortung – a) Umfang
+###### § 15 Dispensationen vom Unterricht
 
-Während der Schulzeit trägt der Lehrer die Verantwortung für die geistige und körperliche Entwicklung seiner Schüler.
+<sup>1</sup> Schülerinnen und Schüler können auf begründetes Gesuch der Erziehungsberechtigten hin vom Unterricht ganz oder teilweise dispensiert werden.
 
-###### § 15 b) Meldepflicht
+<sup>2</sup> Für Dispensationen vom Unterricht ist bis zu einem Tag die Klassenlehrperson, bis zu zwei Wochen die Schulleitung und für längere Dispensationen der Schulrat zuständig.
 
-Der Lehrer ist verpflichtet, geeignete Massnahmen einzuleiten oder mindestens an den Schulrat Meldung zu erstatten, wenn er innerhalb und ausserhalb der Schule von Zuständen Kenntnis hat, welche die geistige oder körperliche Entwicklung der Schüler beeinträchtigen können. Das gilt auch für Unfallquellen an den Schulanlagen oder auf dem Schulweg.
+<sup>3</sup> Der Schulrat kann die Selbstdispensation (Jokertage) durch die Erziehungsberechtigten einführen.
 
-###### § 16 c) Sorgfaltspflicht
+<sup>4</sup> Der Schulrat erlässt Richtlinien über das Dispensationswesen, welche auch die Dispensation im Kindergarten und Langzeitbeurlaubungen (z.B. Auslandaufenthalte, Alpzeit) regeln.
 
-<sup>1</sup> Bei allen schulischen Anlässen sind zur Vermeidung von Unfällen besondere Sorgfaltsbestimmungen einzuhalten. Im Einzelnen betrifft dies:
+###### § 16 Absenzen
 
-- - Sportanlässe innerhalb und ausserhalb der Schulanlagen, wie Schwimmen und Skifahren usw.
-- - Exkursionen
-- - Schulreisen, insbesondere Gebirgswanderungen und Skitouren sind nicht ohne vorheriges Rekognoszieren und nötigenfalls unter Beizug von ortskundigen Begleitpersonen durchzuführen
-- - Verkehrsunterricht
-- - Gruppenaufträge ausserhalb des Schulzimmers
-- - besondere Aktionen
+<sup>1</sup> Absenzen unterstehen der Meldepflicht. Sie sind gemäss den schulinternen Richtlinien den zuständigen Stellen zu melden.
 
-<sup>2</sup> Nicht der Regel entsprechende Besammlungs- bzw. Entlassungsorte sind den Eltern mitzuteilen und nötigenfalls der Stufe angemessene Sicherheitsmassnahmen anzuordnen.
+<sup>2</sup> Absenzen, die nicht innert vier Tagen seit Beginn begründet werden oder deren Begründung nicht ausreicht, gelten als unentschuldigte Absenzen.
 
-###### § 17 3. Innere Differenzierung
+<sup>3</sup> Entschuldigte und unentschuldigte Absenzen werden im Zeugnis eingetragen.
 
-Jeder Lehrer hat durch geeignete Massnahmen sowohl die guten wie auch die schwachen Schüler individuell zu fördern.
+###### § 17 Schülerrecht
 
-###### § 18 4. Horizontale und vertikale Koordination
+<sup>1</sup> Schülerinnen und Schüler haben das Recht, bei ungerechtfertigter Behandlung durch die Lehrpersonen von der Schulleitung angehört zu werden.
 
-Jeder Lehrer ist verpflichtet, nach Möglichkeiten der Koordination mit seinen Kollegen zu suchen, um die personellen und materiellen Mittel optimal einzusetzen. Am Ende bzw. zu Beginn eines Schuljahres arbeitet er mit den Lehrpersonen der nachfolgenden Klasse zusammen, um die Stoffkontinuität sicherzustellen.
+<sup>2</sup> Schülerinnen und Schüler dürfen nicht zur Teilnahme an Aktionen gezwungen werden, die nicht dem Unterricht dienen (Markenverkäufe, Sammlungen usw.).
 
-###### § 19 5. Lehrplan, Lehrmittel
+###### § 18 Suchtgefahren
 
-Der Lehrer hat sich an die Lehrpläne, die zugelassenen Lehrmittel sowie an weitere verbindliche Erlasse zu halten.
+Schülerinnen und Schüler ist der Genuss von Suchtmitteln an schulischen Anlässen und auf dem Schulareal untersagt.
 
-###### § 20[^6] 6. Unterrichtszeit
+# IV. Schlussbestimmungen
 
-<sup>1</sup> Die festgesetzten Unterrichtszeiten sind im Rahmen des Stundenplans genau einzuhalten. Die Blockzeiten sind verbindlich und lassen kein vorzeitiges Entlassen der Schüler zu. Ausserordentlicher vorzeitiger oder späterer Schulschluss ist den Eltern vorher mitzuteilen.
+###### § 19 Inkrafttreten
 
-<sup>2</sup> Die zur Verfügung stehende Unterrichtszeit hat der Lehrer in vollem Umfang für die Arbeit mit den Schülern einzusetzen. Unbegründetes Entfernen zur Erledigung von Korrekturarbeiten, Vorbereitungen, privaten Angelegenheiten u.a.m. sind unzulässig.
+<sup>1</sup> Das Reglement tritt auf das Schuljahr 2006/2007 in Kraft.[^3]
 
-<sup>3</sup> Kann ein Lehrer aus nicht voraussehbaren Gründen nicht rechtzeitig zum Unterricht erscheinen, so hat er dies unverzüglich der hiefür bezeichneten Instanz zu melden.
+<sup>2</sup> Mit dem Inkrafttreten des Reglements werden die Weisungen über die Rechte und Pflichten der Lehrer und Schüler an der Volksschule (Schulreglement) vom 21. Juni 1976[^4] aufgehoben.
 
-###### § 21 7. Vor- und Nachbereitung
+<sup>3</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>1</sup> Der Lehrer unterrichtet gemäss schriftlicher Vorbereitung. Er führt ein Unterrichtsheft.
-
-<sup>2</sup> Jeder Lehrer ist verpflichtet, die vom Schüler verlangten schriftlichen Arbeiten innerhalb nützlicher Frist gemäss Weisungen des Inspektors zu korrigieren bzw. zu kontrollieren. Die Prüfungsergebnisse sind dem Schüler mitzuteilen. Er hat den Eltern oder dem Schüler Auskunft über die Bewertung zu erteilen, falls dies gewünscht wird.
-
-###### § 22 8. Hausaufgaben
-
-Die Hausaufgaben sind gemäss den Richtlinien in den Lehrplänen zu erteilen. Es ist eine Möglichkeit einzuräumen, dass die Eltern nachprüfen können, welche Arbeiten auf welchen Tag zu verrichten sind.
-
-###### § 23[^7] 9. Präsenzzeit
-
-Die Lehrpersonen haben ihren beruflichen Auftrag fachgemäss zu erfüllen und sich an die festgelegten Präsenzzeiten für einzelne Aufgabenbereiche (Zusammenarbeit, Aufsicht usw.) zu halten.
-
-###### § 24[^8] 10. Schulorganisation, Administration
-
-<sup>1</sup> Die von übergeordneten Instanzen angeordneten administrativen Arbeiten sind termingerecht und vollständig zu leisten.
-
-<sup>2</sup> Die Lehrpersonen haben inner- und ausserhalb der Unterrichtszeit an Besprechungen oder Konferenzen teilzunehmen, die von der Schulbehörde einberufen werden.
-
-<sup>3</sup> Der Lehrer ist verpflichtet, nachdem er angehört worden ist, die ihm zugewiesenen Schüler und Räume zu übernehmen. Dasselbe gilt auch für Aufträge, die ihm im Rahmen seiner Berufstätigkeit zugemutet werden können.
-
-###### § 25 11. Notengebung
-
-<sup>1</sup> Die zur Berechnung der Zeugnisnoten benützten Noten sind während mindestens 2 Jahren aufzubewahren.
-
-<sup>2</sup> AIIe schriftlichen Schülerarbeiten, die der Notengebung dienen, sind mindestens bis zum Ende des Schuljahres greifbar zu halten.
-
-<sup>3</sup> Abweichungen von den festgelegten Normen der Benotungspflicht (z. B. bei fremdsprachigen oder therapiebedürftigen Kindern) bewilligt in Einzelfällen der Inspektor.
-
-<sup>4</sup> Im Übrigen gelten die in den Zeugnissen und Lehrplänen festgehaltenen Bestimmungen.
-
-###### § 26 12. Promotion, Repetition
-
-Neben der Einhaltung der einschlägigen Vollzugsvorschriften über das Zeugnis hat der Lehrer darauf zu achten, vorgesehene Repetenten rechtzeitig dem Schulrat zu melden und begründeten Antrag zu stellen.
-
-###### § 27 13. Kontakte mit den Eltern – a) Allgemeines
-
-<sup>1</sup> Es ist Pflicht des Lehrers, den Kontakt zum Elternhaus in geeigneter Weise zu eröffnen und zu fördern. Zu diesem Zwecke hat er die Eltern spätestens innerhalb eines Monats nach Schulbeginn über die von ihm angebotenen Formen der Kontakte zu informieren.
-
-<sup>2</sup> Die Eltern sind, sofern das nicht bereits vom Schulrat geschehen ist, zu orientieren über:
-
-- - Personalien, Wohnadresse, Tel.-Nr. des Lehrers
-- - Stundenplan, Unterrichtszeiten
-- - ausserordentliche Anlässe der Schule (Exkursionen, Schulreise, Aktionen usw.)
-- - Abweichungen vom üblichen Schulbetrieb
-- - besondere Unterrichtsanordnungen oder -verfahren
-- - ausserordentliche Beobachtungen über das Verhalten und die Leistungen ihres Kindes
-
-<sup>3</sup> Der Schulrat ist über die Elternkontakte, welche nicht einzelne Schüler betreffen, zu informieren.
-
-###### § 28 b) Kontaktformen
-
-Der Lehrer hat je nach Zweckmässigkeit und Notwendigkeit insbesondere die nachstehend genannten Kontaktformen anzuwenden bzw. anzubieten:
-
-- - Rundbriefe
-- - Elternabende
-- - Sprechstunden
-- - Hausbesuche
-- - Hausaufgaben - oder Mitteilungsheftchen
-- - Wortbericht zum Zeugnis
-- - individueller Schulbesuch
-
-###### § 29 c) Auskunftspflicht, Besuchsrecht der Eltern
-
-Der Lehrer ist verpflichtet, neben dem Zeugnis den Eltern Auskünfte über ihre Kinder zu erteilen, falls dies gewünscht wird. Er hat ihnen nach Vereinbarung auch das Besuchsrecht im Schulzimmer einzuräumen.
-
-###### § 30 14. Vorgehen bei Schulversäumnissen
-
-<sup>1</sup> Der Lehrer trägt die Schulversäumnisse in die Schulkontrolle ein.
-
-<sup>2</sup> Bei unentschuldigten Absenzen hat er zunächst mündlich, später allenfalls schriftlich bei den Eltern nachzufragen. Bei wiederholten unentschuldigten Absenzen ist dem Schulrat Meldung zu erstatten.
-
-###### § 31 15. Rauchverbot im Unterricht
-
-Dem Lehrer ist es untersagt, während der Unterrichtszeit im Schulzimmer zu rauchen.
-
-###### § 32[^9]
-
-# IV. Pflichten und Rechte des Schülers
-
-###### § 33 1. Schulbesuch – a) Gehorsamspflicht
-
-Die Schüler sind verpflichtet, den Unterricht pünktlich und regelmässig zu besuchen, den Anordnungen des Lehrers Folge zu leisten und die Räume, Einrichtungen, Lehrmittel und Unterrichtsmaterialien sorgfältig zu benützen.
-
-###### § 34 b) Unerlaubtes Entfernen
-
-Ohne Bewilligung des Lehrers darf sich kein Schüler vom Unterricht oder von andern schulischen Anlässen entfernen.
-
-###### § 35 2. Suchtgefahren
-
-Jeglicher Genuss von Alkohol, Nikotin oder Drogen ist dem Schüler untersagt.
-
-###### § 36 3. Unfallverhütung
-
-Zur Vermeidung von Unfällen ist es dem Schüler untersagt, auf dem Schulweg und während der Unterrichtszeit (inkl. Pause) mit gefährlichen Gegenständen zu hantieren.
-
-###### § 37 4. Autostop
-
-Auf dem Schulweg und bei allen schulischen Anlässen ist der Autostop untersagt.
-
-###### § 38 5. Schulversäumnisse – a) entschuldigte
-
-<sup>1</sup> Als Entschuldigungsgründe für Absenzen können gelten:
-
-- - voraussehbare dringende persönliche oder familiäre Angelegenheiten. Vor Beginn der Absenz hat der Inhaber der elterlichen Gewalt von der nachstehend bezeichneten Instanz eine Bewilligung einzuholen:
-  - - für 1 Tag Absenz beim Lehrer
-  - - für 2-3 Tage Absenz beim Schulpräsidenten
-  - - für 4-6 Tage Absenz beim Schulrat
-  - - für länger dauernde Absenzen beim Erziehungsdepartement.
-- - nicht voraussehbare Angelegenheiten, wie Krankheit oder Unfall, Notfälle, welche die Hilfe der Kinder erfordern, Todesfall oder ansteckende Krankheit in der Familie sowie Notfälle, die den Besuch des Unterrichts wesentlich erschweren oder verunmöglichen.
-
-Diese Absenzen sind innert nützlicher Frist dem Lehrer zu melden und ausreichend zu begründen, andernfalls gelten sie als unentschuldigt.
-
-<sup>2</sup> Wiederholte unentschuldigte Absenzen werden dem Schulrat gemeldet, der folgende Massnahmen trifft:
-
-- a) schriftlicher Verweis
-- b) Vorladung der Eltern
-- c) Meldung an die Vormundschaftsbehörde
-- d) Androhung der Bestrafung nach Art. 292 StGB
-
-###### § 39 6. Unfallversicherung
-
-Gemäss § 38 der Volksschulverordnung sorgt der Schulträger dafür, dass jeder Schüler gegen Unfallfolgen in der Schule und auf dem Schulweg versichert ist.
-
-###### § 40 7. Schülerrecht
-
-<sup>1</sup> Der Schüler ist berechtigt, vom Lehrer Auskunft über die Bewertung seines Verhaltens und seiner Leistungen zu verlangen.
-
-<sup>2</sup> Er hat auch das Recht, bei ungerechtfertigter Behandlung vom Lehrer oder von einem Mitglied der Schulbehörde angehört zu werden.
-
-<sup>3</sup> Kein Schüler darf zur Teilnahme an Aktionen gezwungen werden, die nicht dem Unterricht dienen (Markenverkäufe, Sammlungen usw.).
-
-# V. Disziplinarordnung[^10]
-
-###### § 40a[^11] 1. Disziplinarmassnahmen des Lehrers – a) allgemein
-
-<sup>1</sup> Disziplinarmassnahmen sollen das Schülerverhalten in positivem Sinne verändern. Im Affekt erteilte oder unverhältnismässige Massnahmen sind deshalb zu unterlassen. Der Lehrer kann folgende Disziplinarmassnahmen verfügen:
-
-- a) Verwarnung
-- b) zusätzliche sinnvolle Hausaufgaben
-- c) zusätzliche Arbeit ausserhalb der Unterrichtszeit
-- d) schriftliche Beanstandung an die Eltern mit Meldung an den Schulrat. Die Beanstandung kann mit Zustimmung des Schulrates im Zeugnis angemerkt werden.
-- e) Disziplinarnote
-- f) Wegweisen aus der Lektion oder aus der besonderen Veranstaltung
-- g) Ausschluss von einer besonderen Veranstaltung, die nicht länger als einen Tag dauert.
-
-<sup>2</sup> Der Lehrer ist berechtigt, Gegenstände wegzunehmen, die der geistigen und körperlichen Entwicklung seiner Schüler schaden oder den Unterricht stören können. Weggenommene Gegenstände sind zur Rückgabe an die Eltern bereitzuhalten.
-
-<sup>3</sup> Für Tatbestände, die dem schweizerischen oder kantonalen Strafgesetz unterliegen, gelten die Vorschriften der Strafprozessordnung. Solche Fälle hat der Lehrer dem Schulpräsidenten zur Weiterleitung an die zuständige Untersuchungsbehörde zu melden.
-
-###### § 40b[^12] b) Ausschluss vom Unterricht
-
-<sup>1</sup> Der Klassenlehrer kann als Disziplinarmassnahme den Ausschluss vom Unterricht für den laufenden Tag verfügen.
-
-<sup>2</sup> Er kann mit Zustimmung der Schulleitung oder des Schulpräsidenten als weitere Disziplinarmassnahme den Ausschluss vom Unterricht bis drei Tage verfügen.
-
-###### § 40c[^13] 2. Disziplinarmassnahmen des Schulrates
-
-<sup>1</sup> Der Schulrat kann als Disziplinarmassnahmen verfügen:
-
-- a) Versetzung in eine andere Klasse
-- b) Ausschluss von einer mehrtägigen besonderen Veranstaltung
-- c) Ausschluss vom Unterricht bis zu drei Wochen
-
-<sup>2</sup> Der vorübergehende Unterrichtsausschluss kann nötigenfalls zweimal angeordnet werden. Insgesamt darf der Ausschluss vom Unterricht nicht mehr als sechs Wochen pro Schuljahr betragen.
-
-<sup>3</sup> Bei einem Ausschluss sorgen die Eltern für eine angemessene Beschäftigung. Der Schüler und die Eltern sind für den verpassten Schulstoff verantwortlich. Allfällige Kosten tragen die Eltern.
-
-###### § 40d[^14] 3. Verfahren
-
-<sup>1</sup> Der Lehrer kann Disziplinarmassnahmen, sofern sie nicht zwingend schriftlich angeordnet werden müssen, mündlich oder schriftlich verfügen. Der Schüler ist vorher anzuhören. Die Eltern sind über angeordnete Disziplinarmassnahmen zu benachrichtigen.
-
-<sup>2</sup> Der Schulrat verfügt Disziplinarmassnahmen schriftlich. Er gewährt den Eltern vor Erlass einer Disziplinarverfügung das rechtliche Gehör. Er kann allfälligen Beschwerden die aufschiebende Wirkung entziehen.
-
-<sup>3</sup> Der Schulrat muss die Vormundschaftsbehörde über die von ihm angeordneten Disziplinarmassnahmen benachrichtigen.
-
-# VI. Schlussbestimmungen[^15]
-
-###### § 41 1. Information der Eltern und Schüler
-
-Abschnitt IV dieser Weisungen ist den Schülern und deren Eltern durch den Schulrat zu Beginn des Schuljahres in geeigneter Form zur Kenntnis zu bringen.
-
-###### § 42 2. Inkrafttreten, Veröffentlichung
-
-<sup>1</sup> Diese Weisungen treten am 1. Januar 1977 in Kraft.[^16]
-
-<sup>2</sup> Mit ihrem Inkrafttreten werden alle ihnen widersprechenden früheren Erlasse, insbesondere die Instruktion für die Lehrerschaft vom 19. Mai 1937[^17] sowie das Reglement über die Schulordnung vom 19. Mai 1937[^18] aufgehoben.
-
-<sup>3</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
-[^1]: GS 16-777 mit Änderungen vom 13. Dezember 2002 (Abl 2003 426), vom 22. Mai 2003 (Abl 2003 970) und vom 11. Dezember 2003 (Abl 2004 138).
+[^1]: GS 21-70.
 [^2]: SRSZ 611.210.
-[^3]: Abs. 1 in der Fassung vom 22. Mai 2003.
-[^4]: Aufgehoben am 13. Dezember 2002.
-[^5]: Aufgehoben am 22. Mai 2003.
-[^6]: Abs. 1 in der Fassung vom 11. Dezember 2003.
-[^7]: Fassung vom 22. Mai 2003.
-[^8]: Abs. 3 in der Fassung vom 22. Mai 2003.
-[^9]: Aufgehoben am 22. Mai 2003.
-[^10]: Neu eingefügt am 13. Dezember 2002.
-[^11]: Neu eingefügt am 13. Dezember 2002.
-[^12]: Neu eingefügt am 13. Dezember 2002.
-[^13]: Neu eingefügt am 13. Dezember 2002.
-[^14]: Neu eingefügt am 13. Dezember 2002.
-[^15]: Neu nummeriert in der Fassung vom 13. Dezember 2002.
-[^16]: Änderungen vom 13. Dezember 2002 am 1. Februar 2003 (Abl 2003 427), vom 22. Mai 2003 am 1. August 2003 (Abl 2003 971) und vom 11. Dezember 2003 am 1. August 2004 (Abl 2004 140) in Kraft getreten.
-[^17]: GS 11-516.
-[^18]: GS 11-509.
+[^3]: 1. August 2006 (Abl 2006 1121).
+[^4]: GS 16-777.
