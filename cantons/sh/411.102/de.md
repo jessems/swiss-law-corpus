@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.102"
 title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/73079/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/73081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
 format: "pdf"
 ---
@@ -372,15 +372,26 @@ Eintritt in die Sekundarschule
 § 37
 Probezeit
 1 Die Zuweisung in die Sekundarschule erfolgt provisorisch.
-2 Die definitive Zuweisung in die Sekundarschule erfolgt nach 11 Schulwochen durch die Lehrpersonen der Orientierungsschule. Während der
+2 Die definitive Zuweisung in die Sekundarschule erfolgt nach 12 Schulwochen durch die Lehrpersonen der Orientierungsschule. Während der
+Probezeit ist den Erziehungsberechtigten ein Zwischenbericht zuzustellen. 4)
+3 Die Probezeit gilt als bestanden, wenn in folgenden Fachbereichen eine Notensumme von mindestens 16 Punkten erreicht wird: 4)
 
-Probezeit ist den Erziehungsberechtigten ein Zwischenbericht zuzustellen.
-3 Die Probezeit gilt als bestanden, wenn in folgenden Fachbereichen eine Notensumme von mindestens 16 Punkten erreicht wird:
+a)
 
-a) Deutsche Sprache;
-b) Fremdsprache(n) (Durchschnitt);
-c) Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
-d) Mensch und Mitwelt (Durchschnitt ohne Individuum, Gemeinschaft und Religion).
+deutsche Sprache;
+
+b)
+
+Französisch;
+
+c)
+
+Mathematik: Arithmetik/Algebra und Geometrie (Durchschnitt);
+
+d)
+
+Mensch und Mitwelt (Bereiche „Natur und Technik“ sowie „Räume und Zeiten“).
+
 4 Vor einer Versetzung in die Realschule ist der ehemalige Klassenlehrer bzw. die ehemalige Klassenlehrerin des Kindes anzuhören.
 5 Eine Rückweisung in die Primarschule ist nicht möglich.
 
@@ -431,4 +442,7 @@ Amtsblatt 2003, S. 745
 2) Fassung gemäss ERB vom 23. Juni 2004, in Kraft getreten am 1. August 2004
 (Amtsblatt 2004, S. 937).
 3) Fassung gemäss ERB vom 8. September 2004, in Kraft getreten am 1.
+
 Oktober 2004 (Amtsblatt 2004, S. 1387).
+4) Fassung gemäss ERB vom 31. Mai 2006, in Kraft getreten am 1. August 2006
+(Amtsblatt 2006, S. 751).
