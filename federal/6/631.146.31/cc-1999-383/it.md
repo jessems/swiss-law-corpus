@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060701-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 18 luglio 2006)
+del 20 settembre 1999 (Stato 15 agosto 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -165,8 +165,8 @@ DFF del 21 giu. 2005 (RU 2005 2509), dai n. I delle O del DFF del 18 ago. 2005
 del 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005
 (RU 2005 5731), del 30 dic. 2005 (RU 2006 75), del 16 gen. 2006 (RU 2006 217),
 del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 2006
-(RU 2006 1431), del 31 mag. 2006 (RU 2006 2405), del 14 giu. 2006 (RU 2006 2407) e
-del 30 giu. 2006 (RU 2006 2859).
+(RU 2006 1431), del 31 mag. 2006 (RU 2006 2405), del 14 giu. 2006 (RU 2006 2407),
+del 30 giu. 2006 (RU 2006 2859) e del 31 lug. 2006 (RU 2006 3245).
 RS 632.10, Allegato
 
 631.146.31
@@ -793,7 +793,7 @@ per il foraggiamento
 10.—
 
 10.—
-15.—
+13.80
 
 —.60
 
@@ -1009,9 +1009,9 @@ peso lordo
 
 1.50
 10.—
-7.60
+6.50
 
-8.65
+7.60
 
 1.85
 
