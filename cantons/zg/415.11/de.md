@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "415.11"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2005-05-07"
-source: "https://www.lexfind.ch/tolv/106999/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/107001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20294"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ der Abgeberschulen zusammensetzt.
 GS 27, 529
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 415.11
 2
@@ -78,60 +78,68 @@ Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular. Beizulegen sind:
 – ein Dossier mit den Nachweisen über erworbene Qualifikationen.
 3
 In begründeten Fällen kann ein ärztliches Zeugnis angefordert werden.
-Art. 6
+Art. 61)
 Voraussetzungen für die Aufnahme
 1
 Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/
-Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität oder ein
-von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkanntes Lehrdiplom voraus.
+Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, ein von
+der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine
+1)
+
 2
+
+Fassung gemäss Änderung vom 3. Juli 2006 (GS 28, 767); in Kraft am 1. Aug. 2006.
 
 415.11
+anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK1) oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
+2
 Kandidatinnen und Kandidaten, die über
-– eine eidgenössisch anerkannte Berufsmaturität,
-– ein Diplom einer anerkannten dreijährigen Diplom- oder Handelsdiplommittelschule oder
+– einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger
+Berufserfahrung,
+– ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
+– ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung oder
 – einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für
-die Primarstufe zugelassen, sofern sie ein erweitertes Aufnahmeverfahren gemäss Art. 7 bis 11 bestehen.
+die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes
+Aufnahmeverfahren gemäss Art. 7 bis 11 mit einer Eintrittsprüfung als
+Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 3
-Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I
-setzt eine gymnasiale Maturität oder ein von der Schweizerischen Konferenz
-der kantonalen Erziehungsdirektoren anerkanntes Lehrdiplom voraus, das an
-einer Hochschule erworben wurde.
+Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe
+I setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom
+für die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
 4
 Kandidatinnen und Kandidaten, die über
-– eine eidgenössisch anerkannte Berufsmaturität,
-– ein Diplom einer anerkannten dreijährigen Diplommittelschule,
-– ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkanntes Lehrdiplom, das nicht an einer Hochschule erworben
-wurde, oder
+– eine Fachmaturität,
+– einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger
+Berufserfahrung,
+– eine Berufsmaturität oder
 – einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen,
-sofern sie ein erweitertes Aufnahmeverfahren gemäss Art. 7 bis 11 bestehen.
+wenn sie ein erweitertes Aufnahmeverfahren gemäss Art. 7 bis 11 bestehen
+und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau
+mittels einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der
+Fächerkanon und das Niveau der Eintrittsprüfung entsprechen mindestens
+demjenigen der Passerelle von der Berufsmaturität an die universitären
+Hochschulen.
 5
-Wer das Aufnahmeverfahren einer anderen Pädagogischen Hochschule
-oder vergleichbaren Lehrerbildungsinstitution nicht bestanden hat, wird nicht
-in die PHZ aufgenommen.1)
-6
 Wer an einer anderen Pädagogischen Hochschule oder vergleichbaren
 Lehrerbildungsinstitution infolge Nichtbestehens von Prüfungen endgültig
-vom Weiterstudium im gewählten Studiengang ausgeschlossen wurde, wird
-an der PHZ nicht mehr zu diesem Studiengang zugelassen.1)
-2
+vom Weiterstudium ausgeschlossen wurde, wird erst nach einer zweijährigen
+Karenzfrist zum Studium an die PHZ zugelassen.
+1)
 
+R über die Anerkennung von Berufsmaturitätsausweisen für die Zulasssung zu den universitären Hochschulen vom 4. März 2004 (Sammlung der EDK Ziff. 4.3.1.3.)
+
+3
+2. A. – 1. 1. 2007 – 0
+
+415.11
 II. Erweitertes Aufnahmeverfahren
 Art. 7
 Ablauf des Aufnahmeverfahrens
 Das Aufnahmeverfahren umfasst:
 – ein Beratungs- und Zuweisungsgespräch zur Abklärung der Vorleistungen
 und der Massnahmen zur Ergänzung der Allgemeinbildung,
-1)
-
-Fassung gemäss Änderung vom 22. April 2005 (GS 28, 335); in Kraft am 7. Mai 2005.
-
-3
-1. 8. 2005 - 29
-
-415.11
 – den Besuch der im Zuweisungsentscheid festgelegten Vorbereitungsmodule bzw. -kurse,
 – eine Eintrittsprüfung.
 Art. 8
@@ -164,14 +172,14 @@ Gegenstand der Eintrittsprüfung
 Die Eintrittsprüfung beinhaltet verpflichtend für alle Bewerberinnen und
 Bewerber die Überprüfung der Kenntnisse in den Fachbereichen Deutsch und
 Mathematik.
+4
+
+415.11
 2
 Sie beinhaltet unter Berücksichtigung der ausgewiesenen Vorleistungen
 eine Überprüfung der Kenntnisse
 – in einer Fremdsprache: Französisch oder Englisch;
 – in den Fachbereichen Naturwissenschaften und Gesellschaftswissenschaften;
-4
-
-415.11
 – in zwei Bereichen aus den Fachbereichen Gestaltung, Musik, Bewegung
 und Sport.
 3
@@ -180,14 +188,24 @@ entspricht.
 4
 Die Eintrittsprüfung ist in allen Fachbereichen, die im Zuweisungsentscheid festgehalten sind, in demselben Jahr durchzuführen. Vorbehalten
 bleibt die Wiederholung einer nicht bestandenen Teilprüfung.
-Art. 11
+
+Art. 111)
 Bestehen der Eintrittsprüfung
 1
 Das Aufnahmeverfahren gilt als bestanden, wenn in allen Prüfungsfächern, die im Zuweisungsentscheid festgelegt sind, mindestens genügende
 Ergebnisse erreicht werden.
 2
-Die Eintrittsprüfung kann in den Fachbereichen, in denen sie nicht bestanden wurde, einmal wiederholt werden.
-
+Wer von den obligatorischen Fächern (Deutsch, Mathematik, Fremdsprache und ein naturwissenschaftliches Fach) maximal zwei Fächer beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht bestanden hat,
+kann die Eintrittsprüfung wiederholen.
+3
+Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens
+vier Wochen vor der Prüfung erfolgen. Bleibt eine Bewerberin oder ein
+Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin
+fern, gilt die ganze Prüfung als nicht bestanden. Wird die Abmeldung mit
+einer Krankheit begründet, ist ein Arztzeugnis vorzulegen.
+4
+Wer das Aufnahmeverfahren einer anderen Pädagogischen Hochschule
+nicht bestanden hat, wird nicht an die PHZ aufgenommen.
 III. Aufnahmeentscheid
 Art. 12
 Gültigkeit des Aufnahmeentscheids
@@ -195,6 +213,14 @@ Gültigkeit des Aufnahmeentscheids
 Der Aufnahmeentscheid berechtigt zum Eintritt in das Grundstudium.
 2
 Soweit der im Aufnahmeverfahren ausgewiesene Stand der Allgemeinbildung nicht den Anforderungen für eine Ausbildung zur Lehrperson für die
+1)
+
+Fassung gemäss Änderung vom 3. Juli 2006 (GS 28, 767); in Kraft am 1. Aug. 2006.
+
+5
+2. A. – 1. 1. 2007 – 0
+
+415.11
 Sekundarstufe I entspricht, gilt der Aufnahmeentscheid nur für die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe.
 Diese Einschränkung der Gültigkeit ist im Aufnahmeentscheid auszuweisen.
 3
@@ -209,10 +235,6 @@ an allen Teilschulen der PHZ.
 2
 Mit der Anmeldung zum Studium an der PHZ geben die Studierenden
 an, an welcher Teilschule sie sich immatrikulieren wollen.
-5
-1. 8. 2005 - 29
-
-415.11
 3
 Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die Direktion auf Antrag der betroffenen
 Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
@@ -220,20 +242,33 @@ Teilschule eine Zuweisung zu einer anderen Teilschule verfügen. Die Auswahl der
 über die Notwendigkeit einer Umteilung informiert und zu einem freiwilligen Wechsel aufgefordert.
 – Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule zugeteilt, für die eine Umverteilung verkehrstechnisch zumutbar
 ist.
-
 IV. Rechtsmittel
 Art. 14
 Rechtsmittel
 1
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
 den Vorschriften des Gesetzes über die Verwaltungsrechtspflege des Kantons
-Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+Luzern vom 3. Juli 1972 (VRG) beim Bildungsdepartement des Kantons
+Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2
 Die Beschwerdefrist beträgt 20 Tage.
+Art. 14bis 1)
+Übergangsregelung
+Bewerberinnen und Bewerber, die am 1. Oktober 2006 bereits eine Fachmittelschulausbildung begonnen haben, werden zur Ausbildung zur Lehrper1)
+
+6
+
+Fassung gemäss Änderung vom 3. Juli 2006 (GS 28, 767); in Kraft am 1. Aug. 2006.
+
+415.11
+son für Kindergarten/Unterstufe und für die Primarstufe gemäss Art. 6 Abs. 2
+auch dann zugelassen, wenn sie nach Abschluss der Fachmittelschule nicht
+über Berufserfahrung verfügen.
 
 V. Schlussbestimmungen
 Art. 15
 Inkrafttreten
 Dieses Reglement tritt auf den 1. Januar 2003 in Kraft. Es ist zu veröffentlichen.
 
-6
+7
+2. A. – 1. 1. 2007 – 0
