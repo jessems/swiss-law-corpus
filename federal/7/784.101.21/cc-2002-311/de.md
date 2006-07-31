@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060101-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 29. November 2005)
+vom 14. Juni 2002 (Stand am 18. Juli 2006)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom
@@ -139,7 +139,7 @@ Verwendung versehen sein.
 angeben:
 a.4 mindestens auf der Verpackung, dass die Anlage in der Schweiz betrieben
 werden darf, ausser wenn die Anlage international harmonisierte Frequenzen
-nutzt und das Betreiben weder Einschränkungen noch einer Konzessionsoder Bewilligungpflicht unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, welche nicht mit dieser
+nutzt und das Betreiben weder Einschränkungen noch einer Konzessionsoder Bewilligungspflicht unterliegt; das Bundesamt bestimmt unter Berücksichtigung der internationalen Praxis die Anlagen, welche nicht mit dieser
 Information versehen werden müssen, und erstellt dafür eine Liste;
 b.
 
@@ -404,6 +404,8 @@ Nr
 
 Titel der technischen Anforderung
 
+Ausgabe
+
 RIR0000
 RIR0101
 RIR0102
@@ -435,9 +437,8 @@ RIR1009
 RIR1010
 RIR1011
 RIR1012
-RIR1013
 
-Leitfaden zu den technischen Schnittstellenanforderungen
+Technische Schnittstellenanforderungen: Basisdokument
 Bodenfunkstellen des Flugfunkdienstes
 Funkanlagen des Flugnavigationsdienstes
 Überwachungssysteme Luftverkehr
@@ -468,44 +469,43 @@ Drahtlose Mikrofonanlagen (SRD)
 Drahtlose lokale Netze (SRD)
 Hochfrequenz-Identifikationsanlagen (SRD)
 Strassentransport- und Verkehrstelematik (SRD)
-Drahtlose Audioanlagen (SRD)
+
+2
+2
+2
 
 10
 
-Ausgabe
-
-2
-2
-2
 3
-2
+3
+3
 4
 2
 2
-3
+4
 3
 3
 
 2
 3
-2
-3
-2
 3
 3
 2
 4
 3
+2
+5
+3
 3
 4
 2
-4
 
 Fassung gemäss Ziff. II der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Bereinigt
 gemäss Ziff. II Abs. 2 der V des BAKOM vom 15. Dez. 2003 (AS 2003 5193), Ziff. I der
 V des BAKOM vom 20. Jan. 2005 (AS 2005 681), Ziff. I Abs. 2 der V des BAKOM vom
 19. Mai 2005 (AS 2005 2219), Ziff. I der V des BAKOM vom 7. Sept. 2005
-(AS 2005 4627) und vom 21. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5139).
+(AS 2005 4627), vom 21. Nov. 2005 (AS 2005 5139) und vom 3. Juli 2006
+(AS 2006 2915).
 
 7
 
@@ -515,6 +515,7 @@ Nr
 
 Titel der technischen Anforderung
 
+RIR1013 Drahtlose Audioanlagen (SRD)
 RIR1020 Drahtlose Videoübertragung (SRD)
 RIR1021 Fernsteuerung, Fernmessung und Datenübertragung mit höheren
 Leistungen
@@ -529,6 +530,7 @@ Fernmeldeverkehr
 
 Ausgabe
 
+5
 2
 3
 3
