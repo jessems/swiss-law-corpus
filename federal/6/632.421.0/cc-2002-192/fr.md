@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordonnance du 8 mars 2002 sur les droits de douane applicables aux marchandises dans le trafic avec l'AELE et la CE (Ordonnance sur le libre-échange)"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060401-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec l’AELE et la CE
 (Ordonnance sur le libre-échange)
-du 8 mars 2002 (Etat le 21 mars 2006)
+du 8 mars 2002 (Etat le 18 juillet 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -32,8 +32,8 @@ Art. 1
 
 La présente ordonnance règle le régime douanier des marchandises qui, lors de leur
 importation depuis les Etats de l’Association européenne de libre-échange (AELE)
-et de la Communauté européenne (CE), bénéficient d’un régime préférentiel, notamment au sens des échanges de lettres, accords et protocoles additionnels suivants
-(marchandises bénéficiant d’un régime préférentiel):5
+et de la Communauté européenne (CE), bénéficient d’un régime préférentiel,
+notamment au sens des échanges de lettres, accords et protocoles additionnels suivants (marchandises bénéficiant d’un régime préférentiel):5
 a.
 
 Convention du 4 janvier 1960 instituant l’Association européenne de libreéchange6;
@@ -378,7 +378,8 @@ vigueur pendant la période contingentée;
 
 b.
 
-pour les autres contingents, au cas où cette ordonnance n’entrant pas en vigueur le 1er janvier.
+pour les autres contingents, au cas où cette ordonnance n’entrant pas en
+vigueur le 1er janvier.
 
 Dispositions finales de la modification du 18 août 200434
 1 Les volumes des contingents tarifaires 119 à 153 pour la période allant du 1er mai
@@ -421,8 +422,7 @@ Ordonnance sur le libre-échange
 Annexe 136
 Les textes relatifs aux numéros indiqués dans la colonne «Numéro de tarif» peuvent
 être consultés dans le tarif général suisse (publié sur Internet à l’adresse
-www.afd.admin.ch) ou dans le tarif douanier électronique (publié sur Internet à
-l’adresse www.tares.ch).
+www.douane.admin.ch) ou dans le Tarif d’usage des douanes suisses D. 3 (disponible auprès de la Direction générale des douanes, 3003 Berne)
 Dans le tableau ci-dessous, les abréviations suivantes sont utilisées:
 ct
 
@@ -465,14 +465,13 @@ applicable
 9010
 0210. 1191
 1991
-2010
+
 36
 
 [37]
 [38]
 [39]
 [40]
-[41]
 
 Etats de l’AELE
 Tarif normal moins
@@ -513,17 +512,16 @@ Tarif normal moins
 ct 128: exempt
 [39]
 [40]
-[41]
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004 (RO 2005 569). Mise à jour
 selon le ch. 3 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le
 tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
-dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
+dénaturation de blé panifiable (RO 2006 867) et le ch. I de l’O du 28 juin 2006,
+en vigueur depuis le 1er août 2006 (RO 2006 2901).
 ex 0106.1900: animaux à fourrure = exempt
 ex 0208.4000: viande de baleine = exempt
 ex 0210.1191: jambons et leurs morceaux, non désossés, ct 101 = exempt
 ex 0210.1991: jambons et leurs morceaux, désossés, ct 101 = exempt
-ex 0210.2010: séchées, ct 102 = exempt
 
 7
 
@@ -537,6 +535,7 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+2010
 0301. 1000/
 0307. 9900
 0403. 1010
@@ -583,21 +582,9 @@ applicable
 0703. 1011/1013
 1020/1021
 1030/1031
-1040/1041
-1050/1051
+[41]
 [42]
 [43]
-
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
 
 Etats de l’AELE
 Tarif normal moins
@@ -605,6 +592,19 @@ Tarif normal moins
 applicable
 
 Tarif normal moins
+
+[41]
+
+em
+em
+em
+em
+em
+em
+em
+em
+em
+em
 
 exempt
 em
@@ -671,9 +671,8 @@ exempt
 exempt
 exempt
 exempt
-exempt
-exempt
 
+ex 0210.2010: séchées, ct 102 = exempt
 0406.1010/9099: ct 201 = exempt (pas de mesures de gestion pour le moment)
 ex 0407.0010: œufs d’oiseaux de consommation, en coquilles, frais, conservés ou cuits,
 ct 129 = fr. 47.00
@@ -691,6 +690,8 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+1040/1041
+1050/1051
 1060/1061
 1070/1071
 1080/2000
@@ -733,8 +734,11 @@ applicable
 1011
 2011
 5000
-0811. 1000
-2090
+
+[45]
+[46]
+[47]
+[48]
 
 Etats de l’AELE
 Tarif normal moins
@@ -743,6 +747,8 @@ applicable
 
 Tarif normal moins
 
+exempt
+exempt
 exempt
 exempt
 exempt
@@ -779,6 +785,12 @@ exempt
 ct 136: exempt
 ct 137: exempt
 ct 139: exempt
+
+exempt
+[47]
+
+ct 138: 0.90
+
 exempt
 exempt
 [48]
@@ -794,34 +806,17 @@ ct 142: exempt
 exempt
 
 exempt
-[47]
-
-ct 138: 0.90
-exempt
 exempt
 
 [48]
 
 exempt
 exempt
-
-[49]
-[50]
-
-[45]
-[46]
-[47]
-[48]
-[49]
 
 ex 0710.8090: champignons = exempt
 ex 0711.2000: noires = exempt
 ex 0712.9081/9089: aulx non mélangés = exempt
 ex 0802.9090: pignons = exempt
-ex 0811.1000: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
-œuvre, ct 143 = fr. 10.00
-[50] ex 0811.2090: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
-œuvre, ct 144 = fr. 10.00
 
 9
 
@@ -835,6 +830,8 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+0811. 1000
+2090
 9010
 9090
 0901. 1100/
@@ -874,18 +871,8 @@ applicable
 1510. 0091/0099
 1515. 9021
 9028/9029
-1516. 1010
-1091/1099
-2010
-2092
-2097
-[51]
-[52]
-[53]
-[54]
-[55]
 
-10
+[49]
 
 Etats de l’AELE
 Tarif normal moins
@@ -893,6 +880,9 @@ Tarif normal moins
 applicable
 
 Tarif normal moins
+
+[49]
+[50]
 
 ct 145: exempt
 ct 146: exempt
@@ -949,28 +939,19 @@ exempt
 [52]
 
 exempt
-[55]
-
-[54]
-[55]
-
-exempt
-exempt
-
-exempt
-exempt
 
 12.00
-[53]
 
-ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: pour usages
+ex 0811.1000: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
+œuvre, ct 143 = fr. 10.00
+[50] ex 0811.2090: sans addition de sucre ou d’autres édulcorants, en gros, pour la mise en
+œuvre, ct 144 = fr. 10.00
+[51] ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: pour usages
 techniques = exempt
-ex 1510.0091/0099: huiles extraites des résidus d’olives à l’aide de produits chimiques,
+[52] ex 1510.0091/0099: huiles extraites des résidus d’olives à l’aide de produits chimiques,
 pour usages techniques = exempt
-ex 1516.1010: provenant exclusivement de poissons ou de mammifères marins = fr. 35.00
-ex 1516.1091/1099: provenant exclusivement de poissons ou de mammifères marins =
-exempt
-ex 1516.2010: huile de ricin hydrogénée (résine opal)= exempt
+
+10
 
 632.421.0
 
@@ -982,6 +963,11 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+1516. 1010
+1091/1099
+2010
+2092
+2097
 1517. 1062
 1067
 1072
@@ -1023,39 +1009,43 @@ applicable
 1090
 2000
 3000
-9010
-9020
-9090
-1905. 1010/4029
-9025/9039
-9040
-9071/9079
 
 Etats de l’AELE
 Tarif normal moins
 
 applicable
 
-em
-em
-em
-em
-em
-em
-em
-em
-exempt
-em
-em
-exempt
-
-exempt
-exempt
-exempt
-
-exempt
-
 Tarif normal moins
+[53]
+
+[55]
+
+exempt
+exempt
+em
+em
+em
+em
+em
+em
+em
+em
+exempt
+em
+em
+exempt
+
+[54]
+[55]
+
+exempt
+exempt
+
+exempt
+exempt
+exempt
+
+exempt
 
 5.00
 40.00
@@ -1092,8 +1082,6 @@ em
 em
 em
 em
-em
-exempt
 
 exempt
 em
@@ -1107,29 +1095,16 @@ em
 exempt
 em
 em
-em
+
+[53]
+[54]
+
+ex 1516.1010: provenant exclusivement de poissons ou de mammifères marins = fr. 35.00
+ex 1516.1091/1099: provenant exclusivement de poissons ou de mammifères marins =
 exempt
-
-em
-em
-exempt
-em
-
-em
-em
-exempt
-em
-
-[57]
-
-[57]
-
-[56]
-
-ex 1603.0000: extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou
+[55] ex 1516.2010: huile de ricin hydrogénée (résine opal)= exempt
+[56] ex 1603.0000: extraits de viande de baleine, extraits et jus de crustacés, de mollusques ou
 d’autres invertébrés aquatiques, jus de poissons = exempt
-[57] 1904.9090: grains de céréales, concassés et préparés pour la fabrication de corn-flakes et
-produits similaires = fr. 4.80; autres = em
 
 11
 
@@ -1143,6 +1118,13 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+9010
+9020
+9090
+1905. 1010/4029
+9025/9039
+9040
+9071/9079
 9081/9089
 2001. 9020
 2002. 1010
@@ -1176,14 +1158,7 @@ applicable
 9100
 9998
 2009. 3919
-3920
-2101. 1100
-1211
-1219
-1291
-1299
-2011
-2019
+[57]
 [58]
 
 [59]
@@ -1191,10 +1166,25 @@ applicable
 [61]
 [62]
 [63]
-[64]
 
 12
 
+em
+exempt
+
+Etats de l’AELE
+Tarif normal moins
+
+applicable
+
+[57]
+
+[57]
+
+em
+em
+exempt
+em
 em
 exempt
 2.50
@@ -1208,23 +1198,16 @@ em
 em
 em
 exempt
-[59]
 
-Etats de l’AELE
-Tarif normal moins
-
-applicable
-
+em
+em
+exempt
+em
+em
+exempt
 [58]
 
 exempt
-em
-em
-em
-em
-exempt
-
-exempt
 
 exempt
 
@@ -1235,6 +1218,7 @@ exempt
 
 em
 
+[59]
 [60]
 
 [61]
@@ -1260,29 +1244,20 @@ em
 exempt
 
 exempt
+em
+em
+em
+em
+exempt
+
+exempt
 exempt
 em
 
 exempt
 
-[64]
-
-exempt
-em
-exempt
-em
-exempt
-em
-exempt
-
-exempt
-em
-exempt
-em
-exempt
-exempt
-exempt
-
+1904.9090: grains de céréales, concassés et préparés pour la fabrication de corn-flakes et
+produits similaires = fr. 4.80; autres = em
 ex 2002.9010: pulpes, purées et concentrés de tomates, en récipients hermétiquement
 fermés, d’une teneur en extrait sec de 25 % en poids ou plus, composés de tomates et
 d’eau, même additionnés de sel ou d’autres matières de conservation ou d’assaisonnement; pulpes, purées et concentrés de tomates en récipients non hermétiquement fermés =
@@ -1292,7 +1267,6 @@ ex 2004.9049: artichauts = fr. 24.50
 ex 2005.9011: câpres et artichauts = fr. 17.50
 ex 2005.9040: câpres et artichauts = fr. 24.50
 ex 2008.1190: arachides grillées = exempt
-ex 2009.3920: concentrés = fr. 14.00
 
 632.421.0
 
@@ -1304,6 +1278,14 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+3920
+2101. 1100
+1211
+1219
+1291
+1299
+2011
+2019
 2091
 2099
 3000
@@ -1337,52 +1319,6 @@ applicable
 9032
 9090
 2203. 0010/0039
-2204. 2121
-2150
-2921/2922
-
-[65]
-[66]
-
-[67]
-
-[68]
-[69]
-
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-em
-em
-em
-exempt
-exempt
-em
-exempt
-exempt
-exempt
-exempt
-em
-em
-exempt
-exempt
-exempt
-exempt
-exempt
-
-[68]
-[69]
-[68]
 
 Etats de l’AELE
 Tarif normal moins
@@ -1391,6 +1327,53 @@ applicable
 
 Tarif normal moins
 
+[64]
+
+exempt
+em
+exempt
+em
+exempt
+em
+exempt
+em
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+em
+em
+em
+exempt
+exempt
+em
+exempt
+exempt
+exempt
+exempt
+em
+em
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+em
+exempt
+em
+exempt
+exempt
+exempt
 em
 exempt
 exempt
@@ -1428,20 +1411,18 @@ exempt
 exempt
 exempt
 
+[64]
+[65]
+
+ex 2009.3920: concentrés = fr. 14.00
 ex 2104.2000: produits de ce numéro, à l’exclusion de ceux contenant de la viande ou des
 abats = exempt
-ex 2202.9031: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
+[66] ex 2202.9031: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
 d’une teneur en jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de
 l’eau, d’une teneur en jus naturel de 35 % ou moins = fr. 4.00
-ex 2202.9032: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
+[67] ex 2202.9032: jus de pêches, de myrtilles, de mûres et de groseilles, dilués avec de l’eau,
 d’une teneur en jus naturel de 60 % ou moins, ainsi que les jus de cassis dilués avec de
 l’eau, d’une teneur en jus naturel de 35 % ou moins = fr. 7.00
-ex 2204.2121, 2921/2922: Retsina (vin blanc grec), dans les limites du ct 116 et selon
-description de l’annexe 2 = exempt
-ex 2204.2150:
-– Porto, dans les limites du ct 115 et selon description de l’annexe 2 = exempt
-– autres vins doux, spécialités et mistelles = fr. 8.50 (ne sont couverts que les produits
-au sens de l’annexe 7 de l’accord)
 
 13
 
@@ -1455,10 +1436,14 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+2204. 2121
+2150
+2921/2922
 2950
 2205. 1010/9020
 2207. 1000/2000
 2208. 2011/7000
+9010
 9021
 9022
 9099
@@ -1489,17 +1474,15 @@ applicable
 3501. 1010/1090
 9011
 9019
-9091
-9099
-3502. 1110
-1190
-1910
-1990
-2000
-9000
-3503. 0000/
-3504. 0000
+[68]
+[69]
+
 [70]
+[71]
+
+[72]
+
+14
 
 Etats de l’AELE
 Tarif normal moins
@@ -1508,8 +1491,12 @@ applicable
 
 Tarif normal moins
 
+[68]
+[69]
+[68]
 [70]
 
+exempt
 exempt
 exempt
 exempt
@@ -1565,40 +1552,26 @@ exempt
 em
 exempt
 em
-exempt
-em
 
 exempt
 em
 exempt
 em
-exempt
-em
 
-exempt
-
-exempt
-exempt
-
-exempt
-
-exempt
-
-80.00
-80.00
-80.00
-80.00
-
+ex 2204.2121, 2921/2922: Retsina (vin blanc grec), dans les limites du ct 116 et selon
+description de l’annexe 2 = exempt
+ex 2204.2150:
+– Porto, dans les limites du ct 115 et selon description de l’annexe 2 = exempt
+– autres vins doux, spécialités et mistelles = fr. 8.50 (ne sont couverts que les produits
+au sens de l’annexe 7 de l’accord)
 ex 2204.2950: = fr. 8.50 (ne sont couverts que les produits au sens de l’annexe 7 de
 l’accord)
-[71] 1.02.2005 – 31.01.2006 = 27.30;
+1.02.2005 – 31.01.2006 = 27.30;
 1.02.2006 – 31.01.2007 = 13.70;
 1.02.2007 = exempt
-[72] 1.02.2005 – 31.01.2006 = 46.70;
+1.02.2005 – 31.01.2006 = 46.70;
 1.02.2006 – 31.01.2007 = 23.30;
 1.02.2007 = exempt
-
-14
 
 632.421.0
 
@@ -1610,6 +1583,16 @@ Droit de douane préférentiel en fr. par 100 kg brut
 Etats de la CE
 applicable
 
+9091
+9099
+3502. 1110
+1190
+1910
+1990
+2000
+9000
+3503. 0000/
+3504. 0000
 3506. 1000/9190
 9910
 9990
@@ -1642,19 +1625,32 @@ applicable
 Etats de l’AELE
 Tarif normal moins
 
-exempt
-exempt
-exempt
-exempt
-exempt
-
 applicable
 
-Tarif normal moins
+exempt
+em
+
+exempt
+em
+
+exempt
+
+exempt
+exempt
 
 exempt
 exempt
 exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+
 4.50
 
 exempt
@@ -1692,6 +1688,13 @@ exempt
 exempt
 
 exempt
+
+Tarif normal moins
+
+80.00
+80.00
+80.00
+80.00
 
 4.50
 5.00
@@ -2174,8 +2177,8 @@ Myrtilles, non cuites ou cuites à l’eau ou à la
 vapeur, congelées, même additionnées de sucre
 ou d’autres édulcorants, en gros
 0811.9090
-Fruits comestibles, non cuits ou cuits à l’eau ou à
-la vapeur, congelés, même additionnés de sucre
+Fruits comestibles, non cuits ou cuits à l’eau ou
+à la vapeur, congelés, même additionnés de sucre
 ou d’autres édulcorants (à l’exclusion des fraises,
 des framboises, des mûres de ronce ou de mûrier,
 des mûres-framboises, des groseilles à grappe ou
@@ -2576,9 +2579,9 @@ vapeur, congelées, sans addition de sucre ou
 d’autres édulcorants, en gros, pour la mise en
 œuvre
 ex 0811.2090 Framboises, mûres de ronce ou de mûrier,
-mûres-framboises et groseilles à grappes ou à
-maquereaux, non cuites ou cuites à l’eau ou à la
-vapeur, congelées, sans addition de sucre ou
+mûres-framboises et groseilles à grappes ou
+à maquereaux, non cuites ou cuites à l’eau ou
+à la vapeur, congelées, sans addition de sucre ou
 d’autres édulcorants, en gros, pour la mise en
 œuvre
 0811.9010
@@ -2586,8 +2589,8 @@ Myrtilles, non cuites ou cuites à l’eau ou à la
 vapeur, congelées, même additionnés de sucre ou
 d’autres édulcorants, en gros
 0811.9090
-Fruits comestibles, non cuits ou cuits à l’eau ou à
-la vapeur, congelés, même additionnés de sucre
+Fruits comestibles, non cuits ou cuits à l’eau ou
+à la vapeur, congelés, même additionnés de sucre
 ou d’autres édulcorants (à l’exclusion des fraises,
 des framboises, des mûres de ronce ou de mûrier,
 des mûres-framboises, des groseilles à grappe ou

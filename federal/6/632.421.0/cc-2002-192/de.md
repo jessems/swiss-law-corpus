@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Verordnung vom 8. März 2002 über die Zollansätze für Waren im Verkehr mit der EFTA und der EG (Freihandelsverordnung)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060401-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit der EFTA und der EG
 632.421.0
 
 (Freihandelsverordnung)
-vom 8. März 2002 (Stand am 21. März 2006)
+vom 8. März 2002 (Stand am 18. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -422,7 +422,7 @@ werden.
 In der nachfolgenden Tabelle werden folgende Abkürzungen verwendet:
 ZK
 
-Nummer des Zollkontingents: Präferenz-Zollansatz im Rahmen einer jährlichen Menge im Rahmen des Zollkontigentes mit der bezeichneten Nummer
+Nummer des Zollkontingents: Präferenz-Zollansatz im Rahmen einer jährlichen Menge im Rahmen des Zollkontigents mit der bezeichneten Nummer
 gemäss Anhang 2 bzw. Anhang 4.
 
 bT
@@ -430,7 +430,7 @@ bT
 beweglicher Teilbetrag: für Waren aus der EG Ansatz in Fr. je 100 kg
 Eigenmasse, für Waren aus der EFTA Ansatz in Fr. je 100 kg brutto.
 
-Tarif-Nr.
+Tarif-Nr.37
 
 Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
@@ -459,16 +459,8 @@ anwendbar
 4000
 9010
 0210. 1191
-1991
 
 36
-
-[37]
-[38]
-[39]
-[40]
-
-8
 
 für EFTA-Staaten
 Normaltarif minus
@@ -493,7 +485,7 @@ Normaltarif minus
 
 10.00
 
-[37]
+[38]
 
 10.00
 10.00
@@ -504,20 +496,23 @@ Normaltarif minus
 10.00
 9.00
 
-[38]
+[39]
 
 ZK 128: frei
-[39]
 [40]
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004 (AS 2005 569). Bereinigt
 gemäss Anhang Ziff. 3 der V vom 1. März 2006 über die Änderung der Anhänge zum
 Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der
-Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
-ex 0106.1900: Pelztiere = frei
-ex 0208.4000: Fleisch von Walen = frei
-ex 0210.1191: Schinken und Stücke davon, nicht augebeint, ZK 101 = frei
-ex 0210.1991: Schinken und Stücke davon, augebeint, ZK 101 = frei
+Denaturierung von Brotgetreide(AS 2006 867) sowie Ziff. I der V vom 28. Juni 2006,
+in Kraft seit 1. Aug. 2006 (AS 2006 2901).
+37
+SR 632.10 Anhang
+[38] ex 0106.1900: Pelztiere = frei
+[39] ex 0208.4000: Fleisch von Walen = frei
+[40] ex 0210.1191: Schinken und Stücke davon, nicht augebeint, ZK 101 = frei
+
+8
 
 632.421.0
 
@@ -529,6 +524,7 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+1991
 2010
 0301. 1000/
 0307. 9900
@@ -574,8 +570,6 @@ anwendbar
 0030
 0090
 0703. 1011/1013
-1020/1021
-1030/1031
 
 für EFTA-Staaten
 Normaltarif minus
@@ -585,31 +579,32 @@ anwendbar
 Normaltarif minus
 
 [41]
-
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-
-frei
-bT
-bT
-bT
-bT
-bT
-bT
-bT
-bT
 [42]
 
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+
+frei
+bT
+bT
+bT
+bT
+bT
+bT
+bT
+bT
 [43]
+
 [44]
+[45]
 
 frei
 frei
@@ -653,8 +648,6 @@ frei
 frei
 frei
 
-frei
-frei
 frei
 frei
 frei
@@ -666,12 +659,14 @@ frei
 [41]
 [42]
 [43]
+[44]
 
+ex 0210.1991: Schinken und Stücke davon, augebeint, ZK 101 = frei
 ex 0210.2010: getrocknet, ZK 102 = frei
 0406.1010/9099: ZK 201 = frei (zur Zeit ohne Bewirtschaftung)
 ex 0407.0010: Vogeleier in der Schale, zum Konsum, frisch, haltbar gemacht oder
 gekocht, ZK 129 = Fr. 47.00
-[44] 0409.0000: Akazienhonig, ZK 130 = Fr. 8.00; anderer, ZK 131 = Fr. 26.00
+[45] 0409.0000: Akazienhonig, ZK 130 = Fr. 8.00; anderer, ZK 131 = Fr. 26.00
 
 9
 
@@ -685,6 +680,8 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+1020/1021
+1030/1031
 1040/1041
 1050/1051
 1060/1061
@@ -729,9 +726,7 @@ anwendbar
 1011
 2011
 5000
-0811. 1000
 
-[45]
 [46]
 [47]
 [48]
@@ -744,6 +739,8 @@ Normaltarif minus
 
 anwendbar
 
+frei
+frei
 frei
 frei
 frei
@@ -774,17 +771,23 @@ frei
 frei
 frei
 
-[45]
-
 [46]
+
+[47]
 
 frei
 ZK 136: frei
 ZK 137: frei
 ZK 139: frei
-frei
+
 frei
 [48]
+
+ZK 138: 0.90
+
+frei
+frei
+[49]
 
 frei
 frei
@@ -796,26 +799,18 @@ ZK 141: frei
 ZK 142: frei
 frei
 
-frei
-[47]
-
-ZK 138: 0.90
-frei
-frei
-
-[48]
+ex 0710.8090: essbare Pilze = frei
+ex 0711.2000: schwarze = frei
+ex 0712.9081/9089: Knoblauch, unvermischt = frei
+ex 0802.9090: Pinienkerne = frei
 
 frei
 frei
 
 [49]
 
-ex 0710.8090: essbare Pilze = frei
-ex 0711.2000: schwarze = frei
-ex 0712.9081/9089: Knoblauch, unvermischt = frei
-ex 0802.9090: Pinienkerne = frei
-ex 0811.1000: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
-zur Weiterverarbeitung, ZK 143 = Fr. 10.00
+frei
+frei
 
 Normaltarif minus
 
@@ -829,6 +824,7 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+0811. 1000
 2090
 9010
 9090
@@ -870,14 +866,12 @@ anwendbar
 1515. 9021
 9028/9029
 1516. 1010
-1091/1099
-2010
+
 [50]
 [51]
 [52]
 [53]
 [54]
-[55]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -887,6 +881,7 @@ anwendbar
 Normaltarif minus
 
 [50]
+[51]
 
 ZK 145: frei
 ZK 146: frei
@@ -935,23 +930,21 @@ frei
 54.55
 77.75
 
-[51]
-[51]
-[51]
-
-[51]
+[52]
+[52]
+[52]
 
 [52]
 
-frei
-[55]
-
-12.00
 [53]
 
-[54]
-[55]
+frei
 
+12.00
+[54]
+
+ex 0811.1000: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
+zur Weiterverarbeitung, ZK 143 = Fr. 10.00
 ex 0811.2090: ohne Zusatz von Zucker oder anderen Süssstoffen, en gros,
 zur Weiterverarbeitung, ZK 144 = Fr. 10.00
 ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: zu technischen
@@ -959,8 +952,6 @@ Zwecken = frei
 ex 1510.0091/0099: Öl, aus Olivenrückständen mit chemischen Mitteln extrahiert, zu
 technischen Zwecken = frei
 ex 1516.1010: ausschliesslich aus Fischen oder Meeressäugetieren hergestellt = Fr. 35.00
-ex 1516.1091/1099: ausschliesslich aus Fischen oder Meeressäugetieren hergestellt = frei
-ex 1516.2010: hydriertes Rizinusöl (sog. Opalwachs) = frei
 
 11
 
@@ -974,6 +965,8 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+1091/1099
+2010
 2092
 2097
 1517. 1062
@@ -1019,9 +1012,13 @@ anwendbar
 3000
 9010
 9020
-9090
-1905. 1010/4029
-9025/9039
+
+[55]
+[56]
+[57]
+
+12
+
 [56]
 
 frei
@@ -1046,14 +1043,17 @@ anwendbar
 
 frei
 frei
+
+frei
+frei
 frei
 
 frei
 
 Normaltarif minus
 
-frei
-frei
+[55]
+[56]
 
 5.00
 40.00
@@ -1061,69 +1061,57 @@ frei
 frei
 frei
 
-[56]
-
-frei
-frei
-bT
-bT
-bT
-bT
-
-frei
-frei
-frei
-bT
-bT
-frei
-bT
-
-frei
-bT
-bT
-bT
-bT
-frei
-bT
-frei
-bT
-bT
-bT
-bT
-bT
-frei
-
-frei
-bT
-bT
-bT
-bT
-frei
-bT
-frei
-bT
-frei
-bT
-bT
-bT
-frei
-
-bT
-bT
-
-bT
-bT
-
 [57]
 
-[57]
+frei
+frei
+bT
+bT
+bT
+bT
 
+frei
+frei
+frei
+bT
+bT
+frei
+bT
+
+frei
+bT
+bT
+bT
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+bT
+bT
+frei
+
+frei
+bT
+bT
+bT
+bT
+frei
+bT
+frei
+bT
+frei
+bT
+bT
+bT
+frei
+
+ex 1516.1091/1099: ausschliesslich aus Fischen oder Meeressäugetieren hergestellt = frei
+ex 1516.2010: hydriertes Rizinusöl (sog. Opalwachs) = frei
 ex 1603.0000: Extrakte aus Fleisch von Walen, Extrakte und Säfte von Krebstieren,
 Weichtieren oder anderen wirbellosen Wassertieren, Säfte von Fischen = frei
-[57] 1904.9090: Getreidekörner, gebrochen und zubereitet für die Herstellung von Corn Flakes
-und dergleichen = Fr. 4.80; andere = bT
-
-12
 
 632.421.0
 
@@ -1135,6 +1123,9 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+9090
+1905. 1010/4029
+9025/9039
 9040
 9071/9079
 9081/9089
@@ -1171,25 +1162,27 @@ anwendbar
 9998
 2009. 3919
 3920
-2101. 1100
-1211
-1219
-1291
-1299
 [58]
-
 [59]
+
 [60]
 [61]
 [62]
 [63]
 [64]
+[65]
 
 für EFTA-Staaten
 Normaltarif minus
 
 anwendbar
 
+[58]
+
+[58]
+
+bT
+bT
 frei
 bT
 bT
@@ -1206,6 +1199,8 @@ bT
 bT
 frei
 
+bT
+bT
 frei
 bT
 bT
@@ -1222,17 +1217,17 @@ frei
 
 bT
 
-[59]
 [60]
-
 [61]
+
 [62]
+[63]
 
 frei
 frei
 bT
 
-[63]
+[64]
 
 frei
 10.00
@@ -1244,7 +1239,7 @@ frei
 
 Normaltarif minus
 
-[58]
+[59]
 
 frei
 bT
@@ -1259,22 +1254,14 @@ bT
 
 frei
 
-[64]
+[65]
 
-frei
-bT
-frei
-bT
-frei
-
-frei
-bT
-frei
-bT
-frei
-
-ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in lufdicht verschlossenen Behältnissen, mit einem Gehalt an Trockenstoff von 25 % des Gewichts oder
-mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder andern Konservierungsoder Würzzusätzen; Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in nicht luftdicht verschlossenen Behältnissen = frei
+1904.9090: Getreidekörner, gebrochen und zubereitet für die Herstellung von Corn Flakes
+und dergleichen = Fr. 4.80; andere = bT
+ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in lufdicht
+verschlossenen Behältnissen, mit einem Gehalt an Trockenstoff von 25 % des Gewichts
+oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder andern
+Konservierungs- oder Würzzusätzen; Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in nicht luftdicht verschlossenen Behältnissen = frei
 ex 2004.9018: Artischocken = Fr. 17.50
 ex 2004.9049: Artischocken = Fr. 24.50
 ex 2005.9011: Kapern und Artischocken = Fr. 17.50
@@ -1294,6 +1281,11 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+2101. 1100
+1211
+1219
+1291
+1299
 2011
 2019
 2091
@@ -1329,35 +1321,39 @@ anwendbar
 9032
 9090
 2203. 0010/0039
-2204. 2121
 
-[65]
+[66]
 
-bT
 frei
 bT
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-bT
-bT
 bT
 frei
+bT
 frei
 bT
 frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+bT
+bT
+bT
+frei
+frei
+bT
+frei
+frei
+frei
+frei
 bT
 bT
 frei
@@ -1365,8 +1361,6 @@ frei
 frei
 frei
 frei
-
-[68]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1376,6 +1370,11 @@ anwendbar
 Normaltarif minus
 
 frei
+bT
+frei
+bT
+frei
+frei
 frei
 bT
 frei
@@ -1391,7 +1390,7 @@ frei
 frei
 frei
 frei
-[65]
+[66]
 
 bT
 bT
@@ -1407,19 +1406,21 @@ bT
 frei
 frei
 frei
-[66]
 [67]
+[68]
 
 frei
 frei
 
 ex 2104.2000: Waren dieser Nummer, ausgenommen solche, die Fleisch oder Schlachtnebenprodukte enthalten = frei
-[66] ex 2202.9031: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder weniger =
-Fr. 4.00
-[67] ex 2202.9032: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder weniger =
-Fr. 7.00
-[68] ex 2204.2121, 2921/2922: Retsina (griechischer Weisswein), innerhalb von ZK 116 und
-gemäss Beschreibung im Anhang 2 = frei
+[67] ex 2202.9031: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
+verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen
+Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder
+weniger = Fr. 4.00
+[68] ex 2202.9032: Pfirsich-, Heidelbeer-, Brombeer- und Stachelbeersaft, mit Wasser
+verdünnt, mit einem Saftanteil von 60 % oder weniger, sowie Saft von schwarzen
+Johannisbeeren (Cassis), mit Wasser verdünnt, mit einem Saftanteil von 35 % oder
+weniger = Fr. 7.00
 
 14
 
@@ -1433,12 +1434,14 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+2204. 2121
 2150
 2921/2922
 2950
 2205. 1010/9020
 2207. 1000/2000
 2208. 2011/7000
+9010
 9021
 9022
 9099
@@ -1469,10 +1472,13 @@ anwendbar
 3501. 1010/1090
 9011
 9019
-9091
-9099
-3502. 1110
-1190
+[69]
+[70]
+
+[71]
+[72]
+
+[73]
 
 für EFTA-Staaten
 Normaltarif minus
@@ -1482,15 +1488,17 @@ anwendbar
 Normaltarif minus
 
 [69]
-[68]
 [70]
-
-frei
-frei
-frei
-
+[69]
 [71]
+
+frei
+frei
+frei
+frei
+
 [72]
+[73]
 
 frei
 frei
@@ -1540,31 +1548,24 @@ frei
 bT
 frei
 bT
-frei
-bT
 
 frei
 bT
 frei
 bT
-frei
-bT
 
-80.00
-80.00
-
-[69]
-
+ex 2204.2121, 2921/2922: Retsina (griechischer Weisswein), innerhalb von ZK 116 und
+gemäss Beschreibung im Anhang 2 = frei
 ex 2204.2150
 – Portwein, innerhalb von ZK 115 und gemäss Beschreibung im Anhang 2 = frei
 – andere Süssweine, Weinspezialitäten und Mistellen = Fr. 8.50 (gilt nur für
 Erzeugnisse im Sinne von Anhang 7 des Abkommens)
-[70] ex 2204.2950: = Fr. 8.50 (gilt nur für Erzeugnisse im Sinne von Anhang 7 des
+ex 2204.2950: = Fr. 8.50 (gilt nur für Erzeugnisse im Sinne von Anhang 7 des
 Abkommens)
-[71] 1.02.2005 – 31.01.2006 = 27.30;
+1.02.2005 – 31.01.2006 = 27.30;
 1.02.2006 – 31.01.2007 = 13.70;
 1.02.2007 = frei
-[72] 1.02.2005 – 31.01.2006 = 46.70;
+1.02.2005 – 31.01.2006 = 46.70;
 1.02.2006 – 31.01.2007 = 23.30;
 1.02.2007 = frei
 
@@ -1580,6 +1581,10 @@ Präferenz-Zollansatz in Fr. je 100 kg brutto
 für EG-Staaten
 anwendbar
 
+9091
+9099
+3502. 1110
+1190
 1910
 1990
 2000
@@ -1623,6 +1628,12 @@ Normaltarif minus
 anwendbar
 
 frei
+bT
+
+frei
+bT
+
+frei
 
 frei
 frei
@@ -1682,6 +1693,8 @@ Normaltarif minus
 
 80.00
 80.00
+80.00
+80.00
 
 4.50
 5.00
@@ -1692,7 +1705,7 @@ Normaltarif minus
 
 Freihandelsverordnung
 
-Anhang 273
+Anhang 274
 (Art. 2)
 Nummer
 Tarifnummer
@@ -1708,7 +1721,7 @@ des Zollkontingents
 
 106
 
-73
+74
 
 2309.1021/
 1029
@@ -2226,7 +2239,7 @@ SR 632.10 Anhang
 
 Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
-Anhang 474
+Anhang 475
 Nummer
 Tarifnummer
 des Zollkontingents
@@ -2339,7 +2352,7 @@ ex 0409.0000 Natürlicher Honig, ausser Akazienhonig
 
 0711.9000
 
-74
+75
 
 22
 
