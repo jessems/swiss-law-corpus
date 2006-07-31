@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "630.11"
 title: "Finanzausgleichsverordnung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/65778/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/65781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12750"
 format: "pdf"
 ---
@@ -27,7 +27,6 @@ Steuerkraft
 Die Steuerkraft einer Einwohnergemeinde bemisst sich nach den
 gesamthaft abgerechneten Staatssteuern, eingeschlossen die Nebensteuern, wie Grundstückgewinn-, Handänderungs-, Erbschafts- und
 Schenkungssteuern sowie Steuerbussen, geteilt durch die Einwohnerzahl.
-
 2
 
 Massgebend ist der mittlere Steuerertrag der zwei der Verteilung
@@ -37,11 +36,9 @@ Art. 2
 Steuerbelastung
 
 1
-
 Die Steuerbelastung einer Einwohnergemeinde bemisst sich nach dem
 Gesamtsteuerfuss der Staats- und Gemeindesteuern, eingeschlossen
 Kultussteuern.
-
 2
 
 Massgebend für die Berechnung der Steuerbelastung ist das Mittel aus
@@ -54,7 +51,25 @@ Massgebende Einwohnerzahl
 
 Als massgebende Einwohnerzahl gilt der Stand der Einwohnerkontrolle am
 31. Dezember des Vorjahres.
-Art. 43
+Art. 3a3
+
+Normaufwand und Normsteuerertrag
+
+1
+
+Der Normaufwand der Einwohnergemeinde für die Volksschule errechnet
+sich auf Grund der Anzahl Schüler und Schülerinnen multipliziert mit einer je
+nach Schulstufe festgelegten Pauschale. Als Mindestgrösse wird von einer
+Anzahl von 350 Schülern und Schülerinnen einer Gemeinde ausgegangen.
+Der Regierungsrat legt je eine gewichtete Pauschale für den Kindergarten,
+die Primar- und die Orientierungsschule fest.
+2
+
+Der Normsteuerertrag der Gemeinde berechnet sich auf Grund des
+Steuerertrags gemäss Art. 1 Abs. 2 dieser Verordnung und aus der
+Steuereinheit, welche die Gemeinden zur Deckung des gesamten
+Normaufwands für die Volksschule gemäss Absatz 1 erheben müssen.
+Art. 44
 
 Beiträge der finanzstarken Gemeinden
 
@@ -63,61 +78,61 @@ einen Prozentsatz des Betrages, um den ihre Steuerkraft über dem Mittel
 aller Einwohnergemeinden liegt, multipliziert mit ihrer Einwohnerzahl. Der
 Prozentsatz ist abhängig von der Höhe der Steuerkraft über dem Mittel und
 beträgt:
-10 Prozent bei einer Steuerkraft von mehr als 130 Prozent,
-15 Prozent bei einer Steuerkraft von mehr als 140 Prozent,
-20 Prozent bei einer Steuerkraft von mehr als 150 Prozent.
-Art. 5
-1
-
-Verteilung
-
-Die Finanzausgleichsbeiträge werden wie folgt verteilt:
-a. als Steuerkraftausgleich ein Vorausanteil an jene Einwohnergemeinden,
-die 80 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus
-den zwei Vorjahren nicht erreichen; dabei darf dieser Vorausanteil an
-eine einzelne Einwohnergemeinde höchstens ¼ des gesamten zur
-Verfügung stehenden Finanzausgleichsbeitrages ausmachen;
 
 Finanzausgleichsverordnung
 
 630.11
 
+10 Prozent bei einer Steuerkraft von mehr als 130 Prozent,
+15 Prozent bei einer Steuerkraft von mehr als 140 Prozent,
+20 Prozent bei einer Steuerkraft von mehr als 150 Prozent.
+Art. 5
+
+Verteilung
+
+1
+
+Der Ressourcenausgleich wird wie folgt verteilt:5
+a. als Steuerkraftausgleich ein Vorausanteil an jene Einwohnergemeinden,
+die 80 Prozent des Steuerkraft-Mittels aller Einwohnergemeinden aus
+den zwei Vorjahren nicht erreichen; dabei darf dieser Vorausanteil an
+eine einzelne Einwohnergemeinde höchstens ¼ des gesamten zur
+Verfügung stehenden Finanzausgleichsbeitrages ausmachen;
 b. der verbleibende Restbetrag:
 ½ nach der unterdurchschnittlichen Steuerkraft, wobei der Vorausanteil
 zum Steuerkraftausgleich voll angerechnet wird,
 ½ nach der überdurchschnittlichen Steuerbelastung.
 2
+Massgebend für die Verteilung des Lastenausgleichs ist die Differenz
+zwischen Normaufwand- und Normsteuerertrag je Gemeinde. Der
+festgesetzte Betrag wird im Verhältnis dieser Differenz auf die
+beitragsberechtigten Gemeinden verteilt.6
 
-Der Finanzausgleich wird für das betreffende Jahr ausgerichtet, sobald
-sämtliche Steueranteile durch die Einwohnergemeinden an den Kanton
-abgeliefert worden sind.
-Art. 6
+Art. 67
 
 Rechnungswesen
 
 1
 
-Die Einwohner- und Bezirksgemeinden führen ihre Rechnungen aufgrund
-des Handbuchs über das Rechnungswesen der Obwaldner Gemeinden.
-
+Die Einwohnergemeinden führen ihre Rechnungen auf Grund des
+Handbuchs über das Rechnungswesen der Obwaldner Gemeinden.
 2
 
-Die Einwohner- und Bezirksgemeinden haben ferner die vom
-Regierungsrat mit dem Musterreglement über den Finanzhaushalt der
-Gemeinden als verbindlich erklärten Bestimmungen und Abschreibungssätze für die ordentlichen Abschreibungen auf Investitionen, Anschaffungen
-und Beitragsleistungen anzuwenden. Zusätzliche Abschreibungen und
-Rückstellungen sind gesondert auszuweisen.
+Die Einwohnergemeinden haben ferner die vom Regierungsrat mit dem
+Musterreglement über den Finanzhaushalt der Gemeinden als verbindlich
+erklärten Bestimmungen und Abschreibungssätze für die ordentlichen
+Abschreibungen auf Investitionen, Anschaffungen und Beitragsleistungen
+anzuwenden. Zusätzliche Abschreibungen und Rückstellungen sind
+gesondert auszuweisen.
 Art. 7
 
 Beitragskürzungen
 
 1
 
-Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn die
-Steuerveranlagungen nicht lückenlos und fristgerecht nach den Bestimmungen des Steuergesetzes durchgeführt werden, die Steuerablieferungen
-nicht rechtzeitig erfolgen oder gegen die einheitliche Rechnungsführung
-bzw. die Abschreibungsvorschriften verstossen wird.
-
+Der Regierungsrat kann Finanzausgleichsbeiträge kürzen, wenn gegen die
+einheitliche Rechnungsführung bzw. die Abschreibungsvorschriften
+verstossen wird.8
 2
 
 Der Regierungsrat hat die Finanzausgleichsbeiträge zu kürzen an
@@ -128,7 +143,6 @@ b. Aufgaben allein übernehmen, die bei Zusammenarbeit mehrerer
 Gemeinden offensichtlich wirtschaftlicher erfüllt werden können;
 c. Ausgaben, Beteiligungen und Beiträge beschliessen, die ausserhalb
 ihres Aufgabenbereichs liegen.
-
 3
 
 Ein durch Kürzung oder Rückforderung frei werdender Anteil ist nach den
@@ -143,44 +157,56 @@ Zuständigkeiten
 Der Regierungsrat legt alljährlich die den Einwohnergemeinden
 zustehenden Finanzausgleichsbeiträge fest. Er verfügt allfällige Kürzungen
 nach Art. 7 dieser Verordnung.
-
 2
 
-Die kantonale Steuerverwaltung und die kantonale Finanzkontrolle
-überwachen die vollständige und rechtzeitige Ablieferung der Steueranteile
-an den Kanton. Die kantonale Finanzkontrolle überwacht die einheitliche
-Rechnungsführung der Einwohner- und Bezirksgemeinden.
-Art. 9
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 19874 wird
-aufgehoben.
-Art. 10
-1
-
-Inkrafttreten und Vollzug
-
-Diese Verordnung tritt ab 1. Januar 1994 in Kraft.
+Die kantonale Finanzkontrolle überwacht die einheitliche Rechnungsführung der Einwohnergemeinden.9
 
 Finanzausgleichsverordnung
 
+Art. 9
+
+630.11
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung über die Finanzausgleichsbeiträge an die Einwohnergemeinden (Finanzausgleichsverordnung) vom 13. November 198710 wird
+aufgehoben.
+Art. 10
+
+Inkrafttreten und Vollzug
+
+1
+
+Diese Verordnung tritt ab 1. Januar 1994 in Kraft.
+
 2
+
+Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 1
 
 2
 3
 4
-
-630.11
-
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+5
+6
+7
+8
+9
+10
 
 LB XXII, 342; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
 und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48)
-LB XXII, 319
+(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
+Bildungsgesetz vom 16. März 2006, in Kraft seit 1. August 2006 (ABl 2006, Anhang
+[Abstimmungsvorlage vom 21. Mai 2006, S. 37] und 806)
+GDB 630.1
+Eingefügt durch Art. 131 Bst. a des Bildungsgesetzes vom 16. März 2006
 Fassung gemäss Art. 27 des Gesetzes über die Aufgabenteilung zwischen Kanton und
 Gemeinden (Finanzpaket) vom 20. September 2001
+Geändert durch Art. 131 Bst. b des Bildungsgesetzes vom 16. März 2006
+Geändert durch Art. 131 Bst. c des Bildungsgesetzes vom 16. März 2006
+Fassung gemäss Art. 131 Bst. d des Bildungsgesetzes vom 16. März 2006
+Geändert durch Art. 131 Bst. e des Bildungsgesetzes vom 16. März 2006
+Geändert durch Art. 131 Bst. f des Bildungsgesetzes vom 16. März 2006
 LB XX, 92
