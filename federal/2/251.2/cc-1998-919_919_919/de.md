@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/919_919_919"
 title: "Verordnung vom 25. Februar 1998 über die Gebühren zum Kartellgesetz (Gebührenverordnung KG, GebV-KG)"
 short: "GebV-KG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20040401-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die Erhebung von Gebühren im Kartellgesetz
+über die Gebühren zum Kartellgesetz
 
 251.2
 
-(KG-Gebührenverordnung)
-vom 25. Februar 1998 (Stand am 23. März 2004)
+(Gebührenverordnung KG, GebV-KG)1
+vom 25. Februar 1998 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 53a des Kartellgesetzes vom 6. Oktober 19951 (KG)
-sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742 über Massnahmen
-zur Verbesserung des Bundeshaushalts,3
+gestützt auf Artikel 53a des Kartellgesetzes vom 6. Oktober 19952 (KG)
+sowie auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19743 über Massnahmen
+zur Verbesserung des Bundeshaushalts,4
 verordnet:
 Art. 1
 
@@ -47,48 +47,59 @@ KG;
 
 d.
 
-Gutachten und sonstige Dienstleistungen.4
+Gutachten und sonstige Dienstleistungen.5
 
 2 Die Gebühren für Strafverfahren gemäss den Artikeln 54 und 55 KG richten sich
 
-nach den Bestimmungen der Verordnung vom 25. November 19745 über Kosten und
+nach den Bestimmungen der Verordnung vom 25. November 19746 über Kosten und
 Entschädigungen im Verwaltungsstrafverfahren.
+Art. 1a7
+
+Anwendbarkeit der Allgemeinen Gebührenverordnung
+
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20048 (AllgGebV).
+
+AS 1998 919
+1
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2637).
+2
+SR 251
+3
+SR 611.010
+4
+Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
+5
+Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
+6
+SR 313.32
+7
+Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2637).
+8
+SR 172.041.1
+
+1
+
+251.2
 Art. 2
+
+Kartelle
 
 Gebührenpflicht
 
 1 Gebührenpflichtig ist, wer Verwaltungsverfahren verursacht oder Gutachten und
 
 sonstige Dienstleistungen nach Artikel 1 veranlasst.
-2 Sind mehrere Unternehmen gebührenpflichtig, so haften sie solidarisch.6
+2 ...9
 
 Art. 3
 
 Gebührenfreiheit
 
-1 Behörden des Bundes und, im Falle des Gegenrechts, der Kantone und Gemeinden
+1 Behörden des Bundes und, soweit sie Gegenrecht gewähren, Kantone, Gemeinden
 
-bezahlen keine Gebühren. Vorbehalten bleiben Gebühren für Gutachten.
-AS 1998 919
-1
-SR 251
-2
-SR 611.010
-3
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
-4
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
-5
-SR 313.32
-6
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1391).
-
-1
-
-251.2
-
-Kartelle
-
+und interkantonale Organe bezahlen keine Gebühren.10 Vorbehalten bleiben Gebühren für Gutachten.
 2 Keine Gebühren bezahlen ferner:
 
 a.
@@ -105,7 +116,7 @@ c.
 
 Beteiligte, die eine Untersuchung verursacht haben, sofern sich die zu
 Beginn vorliegenden Anhaltspunkte nicht erhärten und das Verfahren aus
-diesem Grund eingestellt wird.7
+diesem Grund eingestellt wird.11
 
 Art. 4
 
@@ -115,84 +126,72 @@ Gebührenbemessung
 2 Es gilt ein Stundenansatz von 100–400 Franken. Dieser richtet sich namentlich
 
 nach der Dringlichkeit des Geschäfts und der Funktionsstufe des ausführenden
-Personals.8
+Personals.12
 3 Für die vorläufige Prüfung gemäss Artikel 32 KG erhebt das Sekretariat statt der
 
-Gebühr nach Zeitaufwand eine Pauschalgebühr von 5000 Franken.9
+Gebühr nach Zeitaufwand eine Pauschalgebühr von 5000 Franken.13
 4 Auslagen für Porti sowie Telefon- und Kopierkosten sind sowohl in den Gebühren
 
-nach Aufwand als auch in den Pauschalgebühren eingeschlossen.10
-Art. 511
+nach Aufwand als auch in den Pauschalgebühren eingeschlossen.14
 
-Auslagen
-
-Neben dem Aufwand nach Artikel 4 hat der Gebührenpflichtige folgende zusätzliche
-Auslagen der Wettbewerbskommission und des Sekretariates zu erstatten:
-a.
-
-Reisespesen;
-
-b.
-
-Kosten, die durch Beweiserhebung, besondere Untersuchungsmassnahmen
-oder für die Beschaffung von Unterlagen verursacht werden;
-
-c.
-
-Kosten für Arbeiten, welche durch Experten oder sonstige Beauftragte
-erstellt werden.
-
-Art. 6
-
-Gebührenerlass
-
-Für die Erbringung von Dienstleistungen kleineren Umfangs kann die Gebühr erlassen werden.
-
-7
-8
 9
 10
 11
+12
+13
+14
 
 2
 
+Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1391. Aufgehoben durch
+Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Aug. 2006 (AS 2006 2637).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2637).
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
 Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
 Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1391).
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1391).
 
-KG-Gebührenverordnung
+Gebührenverordnung KG
 
-Art. 7
+Art. 515
 
 251.2
 
-Vorschuss
+Auslagen
 
-Das Sekretariat kann in begründeten Fällen (z. B. Wohnsitz im Ausland, Zahlungsrückstände und umfangreiche Beweisanträge usw.) einen angemessenen Vorschuss
-verlangen.
+Neben dem Aufwand nach Artikel 4 hat der Gebührenpflichtige die Auslagen
+gemäss Artikel 6 AllgGebV16 zu erstatten sowie die Kosten, die durch Beweiserhebung oder besondere Untersuchungsmassnahmen verursacht werden.
+Art. 6 und 717
 Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Juni 199612 über Gebühren für Gutachten der Wettbewerbskommission wird aufgehoben.
-Art. 913
+Die Verordnung vom 17. Juni 199618 über Gebühren für Gutachten der Wettbewerbskommission wird aufgehoben.
+Art. 919
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
-Schlussbestimmung zur Änderung vom 12. März 200414
+Schlussbestimmung zur Änderung vom 12. März 200420
 Bei Verwaltungsverfahren und Dienstleistungen, die beim Inkrafttreten dieser Änderungen noch nicht abgeschlossen sind, gilt für die Bemessung der Gebühren und
 Auslagen für denjenigen Teil der Aufwendungen, der vor dem Inkrafttreten der
 Änderung erfolgt ist, das bisherige Recht.
 
-12
-13
-14
+15
+16
+17
+18
+19
+20
 
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2637).
+SR 172.041.1
+Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Aug. 2006
+(AS 2006 2637).
 [AS 1996 1806]
 Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1391).
 AS 2004 1391
