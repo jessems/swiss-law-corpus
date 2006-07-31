@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung des Regierungsrates über die Berufsbildung in Gewerbe, Industrie, Handel und Hauswirtschaft"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/91179/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/91181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "pdf"
 ---
@@ -46,6 +46,8 @@ Departement
 2) 412.212
 3) Fassung gemäss RRV vom 10. Dezember 2002.
 
+2/2006
+
 1
 
 412.211
@@ -67,7 +69,6 @@ Die Berufsbildungskommission setzt sich aus Vertretern oder Vertreterinnen der A
 Berufsberatung zusammen.
 § 3 1)
 Zuständiges Amt ist das Amt für Berufsbildung und Berufsberatung.
-
 § 4 1)
 
 Arbeitsinspektorat
@@ -99,6 +100,8 @@ von Zwischenlösungen.
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 
 2
+
+2/2006
 
 Berufsbildungsverordnung I - RRV
 
@@ -149,6 +152,8 @@ der Lehrverträge,
 Inhalt
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+2/2006
 
 3
 
@@ -205,6 +210,8 @@ Zivilrichter.
 
 4
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -253,6 +260,8 @@ Befugnisse der
 Berufsschulkommission
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+2/2006
 
 5
 
@@ -317,6 +326,8 @@ bedarf es einer Bewilligung des Amtes, sofern dort nicht der Pflichtunterricht b
 
 6
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -334,9 +345,16 @@ Wer für den Pflichtunterricht ausserkantonalen Berufsschulen zugewiesen ist, be
 3
 Das Amt kann den Besuch einer ausserkantonalen Berufsmaturitätsschule bewilligen.
 § 23a 2)
-Der Rektor oder die Rektorin leitet die Berufsschule und vertritt sie
-gegenüber Eltern, Behörden, Lehrbetrieben, Berufsverbänden und Öffentlichkeit. Die Leitungsfunktion umfasst neben den Pflichten und Rechten
-gemäss anderen Erlassen namentlich folgende Aufgaben:
+Die Schulleitung besteht aus dem Rektor oder der Rektorin und Prorektoren oder Prorektorinnen. Das Departement legt die Anzahl und den
+maximalen Anstellungsumfang fest.
+2
+Eine allfällige Unterrichtstätigkeit eines Schulleitungsmitgliedes darf
+gesamthaft 50 % seines Pensums nicht übersteigen. Für den Unterrichtsteil gelten die Pflichten für Berufsschullehrkräfte sinngemäss.
+3
+Der Rektor oder die Rektorin leitet unter Beizug der Prorektoren oder
+Prorektorinnen die Berufsschule und vertritt sie gegenüber Eltern,
+Behörden, Lehrbetrieben, Berufsverbänden und Öffentlichkeit. Die Leitungsfunktion umfasst neben den Pflichten und Rechten gemäss anderen
+Erlassen namentlich folgende Aufgaben:
 1. Anstellung und Entlassung von Administrativ- und Hauspersonal;
 2. Organisation des Unterrichts;
 3. Regelung des Absenzenwesens;
@@ -347,10 +365,9 @@ gemäss anderen Erlassen namentlich folgende Aufgaben:
 Schulorte der
 Berufsmaturitätsschulen
 
-Aufgaben und
-Befugnisse
-des Rektors oder
-der Rektorin
+1
+
+Schulleitung
 
 § 23b 1)
 Die Rektoren und Rektorinnen bilden eine Konferenz unter der Leitung
@@ -358,25 +375,28 @@ des Chefs oder der Chefin des Amtes. Sie bearbeiten Fragen der Zusammenarbeit un
 
 Rektorenkonferenz
 
-§ 23c 1)
-Die Hauptlehrkräfte bilden den Lehrerkonvent. Das Schulreglement regelt
-die Teilnahme der Lehrbeauftragten.
-
-Lehrerkonvent
-
 1) Fassung gemäss RRV vom 10. Dezember 2002.
-2) Fassung gemäss RRV über die Rechtsstellung der Lehrkäfte an den Berufs- und
+2) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
 
-Mittelschulen vom 2. März 2004, in Kraft gesetzt auf den 1. August 2005.
+des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Berufs- und
+Mittelschulen, in Kraft gesetzt auf den 1. August 2006.
+
+2/2006
 
 7
 
 412.211
 
+Berufsbildungsverordnung I - RRV
+
+Lehrerkonvent
+
+§ 23c 1)
+Die Hauptlehrkräfte bilden den Lehrerkonvent. Das Schulreglement regelt
+die Teilnahme der Lehrbeauftragten.
+
 Tätigkeit des
 Lehrerkonventes
-
-Berufsbildungsverordnung I - RRV
 
 § 23d 1)
 Dem Lehrerkonvent obliegen folgende Aufgaben:
@@ -414,11 +434,12 @@ der Folge alle Mutationen. Das Amt regelt das Meldeverfahren.
 2
 Die Berufsschulen geben Lehrlingsausweise nach den Weisungen des
 Bundes ab.
-
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 2) SR 412.10
 
 8
+
+2/2006
 
 Berufsbildungsverordnung I - RRV
 
@@ -475,6 +496,8 @@ Koordination
 Schule - Einführungskurse
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+2/2006
 
 9
 
@@ -534,6 +557,8 @@ Präsenzkontrolle
 Die Berufsschulen führen Präsenzkontrollen über den Besuch des
 Pflichtunterrichts, von Freifächern und von Stützkursen.
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -580,6 +605,8 @@ Entschuldigungsgründe
 Disziplinarmassnahmen
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
+
+2/2006
 
 11
 
@@ -633,6 +660,8 @@ Lehrlingsausbildung haben.
 
 12
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -674,6 +703,8 @@ Sie können die Teilnahme an kantonalen Expertenkursen für alle Experten oder E
 Für die Teilnahme an kantonalen Expertenkursen werden die gleichen
 Entschädigungen wie für die Abnahme der Lehrabschlussprüfungen
 ausgerichtet. Das Kursprogramm bedarf der Genehmigung durch das Amt.
+
+2/2006
 
 Ernennung
 
@@ -743,6 +774,8 @@ die Prüfungsanforderungen.
 Wer unerlaubte Hilfsmittel verwendet oder sich anderweitig Vorteile
 verschafft, hat die Prüfung nicht bestanden.
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 § 50
@@ -801,6 +834,8 @@ Teilprüfungen
 
 1) SR 412.10
 
+2/2006
+
 15
 
 412.211
@@ -851,6 +886,8 @@ den 1. April 2006.
 
 16
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -887,6 +924,8 @@ Anlehrausweis
 2) Fassung gemäss RRV vom 3. August 2004 betreffend Änderung der RRV zum
 
 Waldgesetz, in Kraft getreten am 30. Oktober 2004.
+
+2/2006
 
 17
 
@@ -940,6 +979,8 @@ Abrechnungsperiode ist das Kalenderjahr.
 2) Fassung gemäss RRV vom 10. Dezember 2002.
 
 18
+
+2/2006
 
 Berufsbildungsverordnung I - RRV
 
@@ -998,6 +1039,8 @@ Einführungskurse
 
 1) Fassung gemäss RRV vom 10. Dezember 2002.
 
+2/2006
+
 19
 
 412.211
@@ -1052,6 +1095,8 @@ unter Vorbehalt der Schulgeldvereinbarung 2).
 
 20
 
+2/2006
+
 Berufsbildungsverordnung I - RRV
 
 412.211
@@ -1082,6 +1127,8 @@ Industrie, Handel und Hauswirtschaft (Berufsbildungsverordnung I) vom
 14. April 1987 wird aufgehoben.
 § 84
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+2/2006
 
 Aufhebung
 bisherigen
