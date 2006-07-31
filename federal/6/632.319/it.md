@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060401-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,56 +14,57 @@ Ordinanza
 sulle aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di libero scambio
 (escluse l’AELS e la CE)
-del 27 giugno 1995 (Stato 21 marzo 2006)
+del 27 giugno 1995 (Stato 18 luglio 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 3 della legge federale del 25 giugno 19821
-sulle misure economiche esterne;
-visti gli articoli 4, 5 e 10 della legge sulla tariffa delle dogane del 9 ottobre 19862;
+visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
+esterne;
+visto l’articolo 142 capoverso 2 della legge federale del 1° ottobre 19252
+sulle dogane;
+visti gli articoli 4, 5 e 10 della legge federale del 9 ottobre 19863 sulla tariffa
+delle dogane;
 viste le disposizioni degli accordi, del protocollo d’intesa e delle convenzioni sotto
-forma di scambio di lettere, menzionate nell’allegato 1,
+forma di scambio di lettere, menzionate nell’allegato 1,4
 ordina:
-Art. 13
+Art. 15
 
 Dazi d’importazione
 
 Per le merci provenienti dalla Turchia, dalle Isole Feroe, da Israele, dalla Romania,
-dalla Bulgaria, dal Marocco, dalla Cisgiordania e dalla Striscia di Gaza, dalla Macedonia, dal Messico, dalla Croazia, dalla Giordania, da Singapore, dal Cile nonché
-dalla Tunisia che fruiscono del trattamento preferenziale giusta gli accordi e le
-convenzioni menzionati nell’allegato 1 fanno stato le aliquote di dazio fissate
-nell’allegato 2.
-Art. 1a4
+dalla Bulgaria, dal Marocco, dalla Cisgiordania e dalla Striscia di Gaza, dalla Macedonia, dal Messico, dalla Croazia, dalla Giordania, da Singapore, dal Cile, dalla
+Tunisia, dal Libano nonché dalla Repubblica di Corea che fruiscono del trattamento
+preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 fanno
+stato le aliquote di dazio fissate nell’allegato 2.
+Art. 1a6
 
 Contingenti tariffali
 
-1 Per le importazioni effettuate nei limiti dei contingenti tariffali sono riscossi i dazi
+1 ...7
+2 La proposta di sdoganamento di merci che fanno parte di contingenti tariffali
 
-che figurano nell’allegato 1 della legge del 9 ottobre 19865 sulla tariffa delle dogane
-(tariffa generale).
-2 L’Amministrazione federale delle dogane assegna le quote del contingente tariffale
+conformemente all’allegato 2 deve essere effettuata per via elettronica.8
 
-su domanda. Determinante a tal riguardo è l’ordine d’arrivo delle domande; per i
-prodotti delle voce di tariffa6 2402.2020 e 2403.1000, l’ordine di accettazione delle
-dichiarazioni doganali. Il giorno in cui il contingente tariffale giunge a esaurimento,
-l’assegnazione avviene proporzionalmente ai quantitativi totali richiesti il giorno
-stesso.
-3 Le domande sono presentate per iscritto all’Amministrazione federale delle dogane
-
-corredate dell’originale delle quietanze doganali e delle copie della dichiarazione
-doganale.
 RU 1995 2695
 1
 RS 946.201
 2
-RS 632.10
+RS 631.0
 3
-Nuovo testo giusta il n. I dell’O dell’11 mag. 2005 (RU 2005 2257).
-4
-Introdotto dal n. I dell’O del 22 ago. 2001, in vigore dal 1° ott. 2001 (RU 2001 2130).
-5
 RS 632.10
+4
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 795).
+5
+Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2863). Per il Libano e la Repubblica di Corea l’entrata in vigore sarà stabilita
+ulteriormente.
 6
-RS 632.10 allegato
+Introdotto dal n. I dell’O del 22 ago. 2001, in vigore dal 1° ott. 2001 (RU 2001 2130).
+7
+Abrogato dal n. I dell’O del 28 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2863).
+8
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 795).
 
 1
 
@@ -71,9 +72,11 @@ RS 632.10 allegato
 
 Ordinamento tariffale AELS
 
-4 L’Amministrazione federale delle dogane restituisce ai titolari delle quote del
-contingente la differenza tra i dazi d’entrata giusta il capoverso l e quelli secondo il
-capoverso 2, sempre che le siano state esibite le necessarie prove d’origine.
+3 Per le importazioni effettuate nei limiti dei contingenti tariffali, le aliquote di dazio
+
+preferenziale di cui all’allegato 2 sono attribuite nell’ordine di accettazione delle
+dichiarazioni, fino ad esaurimento del rispettivo contingente.9
+4 ... 10
 5 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
 nica, lo stato d’utilizzazione dei contingenti tariffali.
@@ -88,15 +91,13 @@ Art. 3
 
 Misure protezionistiche all’esportazione
 
-1 D’intesa
+1 D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale del-
 
-con il Dipartimento federale delle finanze, il Dipartimento federale
-dell’economia7 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
+l’economia11 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
 dipendere l’esportazione delle merci da certe condizioni o oneri al fine di evitare
 che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o all’Associazione europea di libero scambio o in Paesi con i quali non sono
 stati conclusi accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione
 validi per questi Paesi.
-
 2 La sospensione delle aliquote preferenziali o le altre misure giusta il capoverso 1
 
 vengono soppresse non appena le circostanze lo permettono.
@@ -107,26 +108,25 @@ Disposizioni in materia d’origine
 Le aliquote di dazio fissate negli allegati alla presente ordinanza sono applicabili
 solo alle merci che adempiono le condizioni d’origine di cui nei protocolli agli
 accordi e negli allegati alle convenzioni contenute nel preambolo.
-Art. 4a8
+Art. 4a12
 
 Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
 merce, si applicano le disposizioni dell’articolo 40 dell’ordinanza del 10 luglio
-19269 alla legge sulle dogane.
-Art. 5
+192613 alla legge sulle dogane.
 
-Modificazioni di questa ordinanza
-
-Il Dipartimento federale dell’economia è abilitato a modificare gli allegati nella
-misura in cui tale competenza sia fissata da una legge o da un’ordinanza.
-
-7
-8
 9
+10
+11
+12
+13
 
 2
 
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 795).
+Abrogato dal n. I dell’O del 1° feb. 2006, con effetto dal 15 mar. 2006 (RU 2006 795).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Di detta modificazione è stato tenuto conto in tutto il presente testo.
 Introdotto dal n. III 1 dell’O del 18 ago. 2004, in vigore dal 1° gen. 2005 (RU 2004 4599).
@@ -135,51 +135,57 @@ RS 631.01
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
 
-Art. 6
+Art. 5
 
 632.319
+
+Modificazioni di questa ordinanza
+
+Il Dipartimento federale dell’economia è abilitato a modificare gli allegati nella
+misura in cui tale competenza sia fissata da una legge o da un’ordinanza.
+Art. 6
 
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
 a.
 
-ordinanza del 25 marzo 199210 sulle aliquote di dazio per le merci nel traffico con la Turchia;
+ordinanza del 25 marzo 199214 sulle aliquote di dazio per le merci nel traffico con la Turchia;
 
 b.
 
-ordinanza del 24 giugno 199211 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+ordinanza del 24 giugno 199215 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
 
 c.
 
-ordinanza del 14 dicembre 199212 sulle aliquote di dazio per le merci nel
+ordinanza del 14 dicembre 199216 sulle aliquote di dazio per le merci nel
 traffico con Israele;
 
 d.
 
-ordinanza del 31 marzo 199313 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
+ordinanza del 31 marzo 199317 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
 
 e.
 
-ordinanza del 26 aprile 199314 sulle aliquote di dazio per le merci nel traffico con la Romania;
+ordinanza del 26 aprile 199318 sulle aliquote di dazio per le merci nel traffico con la Romania;
 
 f.
 
-ordinanza del 14 giugno 199315 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+ordinanza del 14 giugno 199319 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
 
 g.
 
-ordinanza del 30 settembre 199316 sulle aliquote di dazio per le merci nel
+ordinanza del 30 settembre 199320 sulle aliquote di dazio per le merci nel
 traffico con l’Ungheria;
 
 h.
 
-ordinanza del 12 novembre 199317 sulle aliquote di dazio per le merci nel
+ordinanza del 12 novembre 199321 sulle aliquote di dazio per le merci nel
 traffico con la Polonia;
 
 i.
 
-ordinanza del 14 marzo 199418 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+ordinanza del 14 marzo 199422 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
 
 Art. 7
 
@@ -187,15 +193,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-10
-11
-12
-13
 14
 15
 16
 17
 18
+19
+20
+21
+22
 
 [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
 [RU 1992 1315, 1994 1430 art. 7]
@@ -213,70 +219,70 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 
 Ordinamento tariffale AELS
 
-Allegato 119
+Allegato 123
 
 Elenco degli accordi e delle convenzioni in forma di
 scambi di lettere, citati nell’ingresso
 1.
 
-Articoli 3–6 dell’Accordo del 10 dicembre 1991 tra i Paesi dell’AELS e la
+Articoli 3–6 dell’Accordo del 10 dicembre 199124 tra i Paesi dell’AELS e la
 Turchia (TR), e Accordo in forma di scambio di lettere del 10 dicembre
-199120 tra la Confederazione Svizzera e la Turchia relativo al commercio dei
+1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei
 prodotti agricoli,
 
 2.
 
-Articoli 3–6 dell’Accordo del 17 settembre 1992 tra gli Stati dell’AELS e
-Israele (IL), e Accordo in forma di scambio di lettere del 17 settembre
-199221 tra la Confederazione Svizzera e Israele relativo al commercio di
-prodotti agricoli,
+Articoli 3–6 dell’Accordo del 17 settembre 199225 tra gli Stati dell’AELS e
+Israele (IL), e Accordo in forma di scambio di lettere del 17 settembre 1992
+tra la Confederazione Svizzera e Israele relativo al commercio di prodotti
+agricoli,
 
 3.
 
-Articoli 3–7 dell’Accordo del 10 dicembre 1992 tra gli Stati dell’AELS e la
-Romania (RO), e Accordo in forma di scambio di lettere del 12 marzo
-199322 tra la Confederazione Svizzera e la Romania relativo al commercio di
+Articoli 3–7 dell’Accordo del 10 dicembre 199226 tra gli Stati dell’AELS e
+la Romania (RO), e Accordo in forma di scambio di lettere del 12 marzo
+1993 tra la Confederazione Svizzera e la Romania relativo al commercio di
 prodotti agricoli,
 
 4.
 
-Articoli 3–7 dell’Accordo del 29 marzo 1993 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 29 marzo 199327 tra gli Stati dell’AELS e la
 Repubblica di Bulgaria (BG), e Accordo in forma di scambio di lettere del
-29 marzo 199323 tra la Confederazione Svizzera e la Repubblica di Bulgaria
+29 marzo 1993 tra la Confederazione Svizzera e la Repubblica di Bulgaria
 relativo al commercio di prodotti agricoli,
 
 5.
 
-Articoli 3–4 dell’Accordo del 12 gennaio 199424 tra i governi della Svizzera,
+Articoli 3–4 dell’Accordo del 12 gennaio 199428 tra i governi della Svizzera,
 della Danimarca e delle Isole Feroe, sul libero scambio tra la Svizzera e le
 Isole Feroe (FO),
 
 6.
 
-Articoli 3–7 dell’Accordo del 19 giugno 1997 tra gli Stati dell’AELS e il
+Articoli 3–7 dell’Accordo del 19 giugno 199729 tra gli Stati dell’AELS e il
 Regno del Marocco (MA), e Accordo in forma di scambio di lettere del
-19 giugno 199725 tra la Confederazione Svizzera e il Regno del Marocco
-relativo al commercio dei prodotti agricoli,
+19 giugno 1997 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli,
 
 7.
 
-Articoli 3–7 dell’Accordo interinale del 30 novembre 1998 tra gli Stati
+Articoli 3–7 dell’Accordo interinale del 30 novembre 199830 tra gli Stati
 dell’AELS e l’OLP, per conto dell’Autorità palestinese (PS), e Accordo in
-forma di scambio di lettere del 30 novembre 199826 tra la Confederazione
+forma di scambio di lettere del 30 novembre 1998 tra la Confederazione
 Svizzera e l’Autorità palestinese, relativo al commercio dei prodotti agricoli,
 
-19
-20
-21
-22
 23
 24
 25
 26
+27
+28
+29
+30
 
 4
 
-Nuovo testo giusta il n. II dell’O dell’11 mag. 2005 (RU 2005 2257).
+Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2863).
 RS 0.632.317.631
 RS 0.632.314.491
 RS 0.632.316.631
@@ -292,57 +298,72 @@ accordi di libero scambio (escluse l’AELS e la CE)
 
 8.
 
-Articoli 3–7 dell’Accordo del 19 giugno 2000 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 19 giugno 200031 tra gli Stati dell’AELS e la
 Repubblica di Macedonia (MK), e Accordo in forma di scambio di lettere
-del 19 giugno 200027 tra la Confederazione Svizzera e la Repubblica di
-Macedonia relativo al commercio dei prodotti agricoli,
+del 19 giugno 2000 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli,
 
 9.
 
-Articoli 3–7 dell’Accordo del 27 novembre 200028 tra gli Stati dell’AELS e
-il Messico (MX), e Accordo in materia agricola del 27 novembre 200029 tra
+Articoli 3–7 dell’Accordo del 27 novembre 200032 tra gli Stati dell’AELS e
+il Messico (MX), e Accordo in materia agricola del 27 novembre 200033 tra
 la Svizzera e il Messico,
 
 10.
 
-Articoli 3–7 dell’Accordo del 21 giugno 2001 tra gli Stati dell’AELS e la
-Croazia (HR), e Accordo in forma di scambio di lettere del 21 giugno 200130
+Articoli 3–7 dell’Accordo del 21 giugno 200134 tra gli Stati dell’AELS e la
+Croazia (HR), e Accordo in forma di scambio di lettere del 21 giugno 2001
 tra la Svizzera e la Croazia,
 
 11.
 
-Articoli 4–8 dell’Accordo del 21 giugno 2001 tra gli Stati dell’AELS e il
+Articoli 4–8 dell’Accordo del 21 giugno 200135 tra gli Stati dell’AELS e il
 Regno di Giordania (JO), e Accordo in forma di scambio di lettere del
-21 giugno 200131 tra la Svizzera e il Regno di Giordania,
+21 giugno 2001 tra la Svizzera e il Regno di Giordania,
 
 12.
 
-Articoli 3–11 dell’Accordo del 26 giugno 200232 tra gli Stati dell’AELS e la
+Articoli 3–11 dell’Accordo del 26 giugno 200236 tra gli Stati dell’AELS e la
 Repubblica di Singapore (SG), e Accordo in materia agricola del 26 giugno
-200233 tra la Svizzera e la Repubblica di Singapore,
+200237 tra la Svizzera e la Repubblica di Singapore,
 
 13.
 
-Articoli 4–15 dell’Accordo del 26 giugno 2003 tra gli Stati dell’AELS e la
-Repubblica del Cile (CL), e Accordo in materia agricola del 26 giugno
-200334 tra la Svizzera e la Repubblica del Cile,
+Articoli 4–15 dell’Accordo del 26 giugno 200338 tra gli Stati dell’AELS e la
+Repubblica del Cile (CL), e Accordo in materia agricola del 26 giugno 2003
+tra la Svizzera e la Repubblica del Cile,
 
 14.
 
-Articoli 2–10 dell’Accordo del 17 dicembre 2004 tra gli Stati dell’AELS e la
-Repubblica Tunisina (TN), e Accordo in forma di scambio di lettere del
-17 dicembre 200435 tra la Confederazione Svizzera e la Repubblica Tunisina
-relativo al commercio dei prodotti agricoli.
+Articoli 2–10 dell’Accordo del 17 dicembre 200439 tra gli Stati dell’AELS e
+la Repubblica Tunisina (TN), e Accordo in forma di scambio di lettere del
+17 dicembre 2004 tra la Confederazione Svizzera e la Repubblica Tunisina
+relativo al commercio dei prodotti agricoli,
 
-27
-28
-29
-30
+15.
+
+Articoli 2–10 dell’Accordo del 24 giugno 200440 tra gli Stati dell’AELS e la
+Repubblica Libanese (LB), e Accordo in materia agricola del 24 giugno
+200441 tra la Confederazione Svizzera e la Repubblica Libanese,
+
+16.
+
+Articoli 1.3 e 1.5–2.6 dell’Accordo del 15 dicembre 200542 tra gli Stati
+dell’AELS e la Repubblica di Corea (KR), e Accordo in materia agricola del
+15 dicembre 200543 tra la Confederazione Svizzera e la Repubblica di Corea.
+
 31
 32
 33
 34
 35
+36
+37
+38
+39
+40
+41
+42
+43
 
 RS 0.632.315.201.1
 RS 0.632.315.631.1
@@ -353,6 +374,10 @@ RS 0.632.316.891.1
 RS 0.632.316.891.11
 RS 0.632.312.451
 RS 0.632.317.581
+RS 0.632.314.891 FF 2005 949
+RS 0.632.314.891.1; FF 2005 949
+RS 0.632.312.811; FF 2006 899
+RS 0.632.312.811.1; FF 2006 899
 
 5
 
@@ -360,7 +385,7 @@ RS 0.632.317.581
 
 Ordinamento tariffale AELS
 
-Allegato 236
+Allegato 244
 Voce di tariffa
 
 Aliquota preferenziale
@@ -370,6 +395,7 @@ applicabile
 90 91
 90 95
 0102. 90 11
+90 91
 0103. 91 10
 91 20
 92 10
@@ -382,10 +408,14 @@ applicabile
 12 00
 19 00
 99 00
-0106. 11 00/12 00
+0106. 11 00
+12 00
 19 00
-20 00/32 00
-39 90/90 00
+20 00
+31 00
+32 00
+39 90
+90 00
 0201. 10 11
 10 91
 20 11
@@ -396,20 +426,36 @@ applicabile
 10 91
 20 11
 20 91
-30 11
-30 91
-0203. 11 10
-11 91
-
-36
+44
 
 esente
 80.—
 esente
 85.—
+esente
+esente
 30.—
+esente
 30.—
 20.—
+40.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+85.—
+
+85.—
+
+Paesi beneficianti (Codice ISO 2)
 
 aliquota
 normale
@@ -426,83 +472,65 @@ meno
 3.—
 3.—
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-85.—
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
+9.—
 
-85.—
-
-esente
-30.—
-
-Paesi beneficianti (Codice ISO 2)
-
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-13.—
-
-RO, CL
+RO, CL, KR
 RO
-CL
-CL
-CL
+CL, KR, LB
+CL, KR, LB
+CL, KR
+KR
 BG, CL
+KR
 BG
-CL
+CL, KR
 BG, CL
+KR
 BG
-CL
-RO, BG, CL
+CL, KR
+RO, BG, CL, KR
 RO, BG
-CL
+CL, KR
+RO, KR, LB
 RO
-RO
-SG, CL
-SG, CL
-SG, CL
-BG
+KR, LB
+SG, CL, KR, LB
+SG, CL, KR
+SG, CL, KR
+BG, KR
+TR, IL, RO, MX, SG, CL, KR, LB
 TR, IL, RO, MX, SG, CL
-(TR, IL)[37], RO, MX, SG, CL
-TR, IL, RO, MX, SG, CL
-TR, IL, RO, MX, SG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG,
-CL
+(TR, IL)[45], RO, MX, SG, CL, KR
+TR, IL, RO, MX, SG, CL, KR, LB
+TR, IL, RO, MX, SG, CL, KR
+TR, IL, RO, MX, SG, CL, KR, LB
+TR, IL, RO, MX, SG, CL, KR, LB
+TR, IL, RO, MX, SG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
 
-Nuovo testo giusta il n. II dell’O dell’11 mag. 2005 (RU 2005 2257). Aggiornato dal n. 2
-dell'all. all'O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa della dogane e di altri atti legislativi nell'ambito della soppressione della denaturazione
-di cereali panificabili, in vigore dal 1° apr. 2006 (RU 2006 867).
-[37] animali di questa voce, esclusi i conigli
+Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2863).
+[45] animali di questa voce, esclusi i conigli
 
 6
 
@@ -513,6 +541,10 @@ Voce di tariffa
 Aliquota preferenziale
 applicabile
 
+30 11
+30 91
+0203. 11 10
+11 91
 12 10
 12 91
 19 10
@@ -543,13 +575,8 @@ applicabile
 30 91
 41 10
 41 91
-49 10
-49 91
-80 10
-90 10
-0207. 11 10
-12 10
 
+30.—
 esente
 40.—
 esente
@@ -569,7 +596,7 @@ esente
 20.—
 20.—
 40.—
-
+11.—
 144.—
 70.—
 100.—
@@ -577,10 +604,6 @@ esente
 40.—
 esente
 38.—
-esente
-38.—
-
-632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -588,6 +611,13 @@ aliquota
 normale
 meno
 
+9.—
+9.—
+esente
+
+632.319
+
+13.—
 10.—
 10.—
 13.—
@@ -609,63 +639,58 @@ meno
 40.—
 10.—
 
-9.—
-10.—
-6.—
-15.—
-
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, CL
-RO, BG,
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
-RO, BG, MK
-CL
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
 RO, BG
-RO, CL
+CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, CL, KR
+RO, BG
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR, LB
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG, MK
+CL, KR
+RO, BG
+KR
+RO, CL, KR
 RO
-CL
-RO, CL
-CL
-CL
-CL
-RO, CL
+CL, KR
+RO, CL, KR
+CL, KR
+CL, KR
+CL, KR
+RO, CL, KR
 RO
-CL
-CL
-CL
-CL
-CL
-CL
-CL
-RO, BG, JO, CL
-RO, BG, JO, CL
+CL, KR
+CL, KR
+CL, KR
 
 7
 
@@ -678,8 +703,18 @@ Ordinamento tariffale AELS
 Aliquota preferenziale
 applicabile
 
+49 10
+49 91
+80 10
+90 10
+0207. 11 10
+12 10
 14 81
 14 91
+
+esente
+38.—
+
 24 10
 25 10
 27 81
@@ -691,17 +726,21 @@ applicabile
 34 00
 36 10
 
+9.50
 esente
 
 36 91
 0208. 10 00
 20 00
+30 00
 40 00
 
+11.—
+esente
 esente
 
 90 10
-9080
+90 80
 0210. 11 10
 11 91
 19 10
@@ -716,29 +755,40 @@ esente
 esente
 150.—
 
+0402. 21 11
 0403. 10 10
-10 20
-0406. 10 10
-10 20
-10 90
-20 10
-20 90
-30 90
-0407. 00 10
 
+25.—
 em
-100.—
-20.50
 
-[38]
-[39]
-[40]
-[41]
-[42]
-[43]
+[46]
+[47]
+[48]
+[49]
+[50]
+[51]
 
 8
 
+fegati
+di balena
+di cervo
+di struzzo
+di pernice
+di cammello
+
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+9.—
+10.—
+6.—
+15.—
 15.—
 15.—
 45.—
@@ -760,10 +810,129 @@ em
 15.—
 15.—
 
-esente
+CL, KR
+CL, KR
+CL, KR, LB
+CL, KR
+RO, BG, JO, CL, KR, LB
+RO, BG, JO, CL, KR, LB
+RO, BG, JO, CL, KR, LB
+TR[46], RO, BG, JO, CL, KR
+(RO, BG)[46]
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+TR[46], RO, BG
+(RO, BG)[46]
+CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+RO, BG, CL, KR
+TR, RO, BG, CL
+KR
+TR, RO, BG
+CL, KR
+TR[46], RO, BG, KR
+(RO, BG)[46]
+CL
+RO, BG
+KR
+TR
+KR
+(RO, BG, MA, PS, MK, MX, HR, JO, SG, CL,
+TN, KR, LB)[47]
+BG[48], TN[49], LB[49] + [50]
+TN[51], KR
+CL, KR
+CL, KR
+CL, KR
+CL, KR
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL,TN, KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+10 20
+
+100.—
+
+90 31
+90 41
+90 49
+90 61
+90 72
+90 79
+0406. 10 10
+
+em
+em
+em
+em
+em
+em
+em
+20.50
+19.50
+
+10 20
+10 90
+20 10
+20 90
+30 90
+0407. 00 10
+0408. 91 10
+99 10
+
+256.—
+
+426.—
 47.—
 esente
+239.—
+71.—
+
+0409. 00 00
+
+0410. 00 00
+0501. 00 00
+0502. 10 00/90 00
+0503. 00 10/00 90
+0504. 00 10
+00 39
+00 90
+0505. 10 10/10 90
+90 19/90 90
+[52]
+[53]
+[54]
+[55]
+[56]
+
+38.—
+19.—
+esente
+26.—
+8.—
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -777,81 +946,74 @@ meno
 16.—
 16.—
 3.—
+16.—
+8.—
+5.—
+12.—
 
-RO, BG, JO, CL
-TR[38], RO, BG, JO, CL
-(RO, BG,)[38]
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-TR[38], RO, BG,
-(RO, BG,)[38]
-CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-RO, BG, CL
-TR, RO, BG, CL
-TR, RO, BG,
-CL
-TR[38], RO, BG,
-(RO, BG)[38]
-CL
-RO, BG
-TR
-(RO, BG, MA, PS, MK, MX, HR, JO, SG, CL,
-TN)[39]
-BG[40], TN[41]
-TN[42]
-CL
-CL
-CL
-CL
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL,TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+—.50
+
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+LB
+KR
+KR
+KR
+KR
+KR
+KR
+KR
 HR
+LB
 HR
+LB
 RO, BG, HR
 HR
 HR
 HR
+LB
 MK, MX
-JO, CL
-MX[43]
+JO, CL, KR, LB
+MX[52]
+MX[53]
+CL, KR[53]
+MX[53]
+CL, KR[53]
+TR, IL
+RO, BG, MK
+PS
+MX, CL, PS[54], KR, LB
+MX[55]
+HR
+HR[56]
+MX, SG, CL, KR
+TR, IL, MX, SG, KR
+TR, IL, MX, SG, KR
+TR, IL, MX, SG, KR
+MX, SG, CL, KR, LB
+KR, LB
+TR, IL, MX, SG, CL
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
 
-fegati
-di balena
-di cervo
-di struzzo
-di cammello
 uova, esenti da agenti patogeni specifici, per la fabbricazione di prodotti farmaceutici
 oppure per laboratori o per la ricerca
+senza aggiunta di zucchero o di altri dolcificanti
+in recipienti di ceramica non eccedenti 1 kg
+per la trasformazione industriale
+miele d’acacia
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+9
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-0408. 91 10
-99 10
-
-239.—
-71.—
-
-0409. 00 00
-
-0410. 00 00
-0501. 00 00
-0502. 10 00/90 00
-0503. 00 10/00 90
-0504. 00 10
-00 39/00 90
-0505. 10 10/10 90
-90 19/90 90
 0506. 10 00/90 00
 0507. 10 00
 90 00
@@ -872,133 +1034,44 @@ applicabile
 0602. 10 00
 40 91
 40 99
-[44]
-[45]
-[46]
-[47]
-
-38.—
-19.—
-esente
-26.—
-8.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-16.—
-8.—
-5.—
-12.—
-
-10.—
-
-17.—
-1.40
-20.—
-
-–.04
-20.—
-20.—
-
-MX[44]
-CL
-MX[44]
-CL
-TR, IL
-RO, BG, MK
-PS
-MX, CL, PS[45]
-MX[46]
-HR
-HR[47]
-MX, SG, CL
-TR, IL, MX, SG
-TR, IL, MX, SG
-TR, IL, MX, SG
-MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, SG
-TR, IL, MX, SG
-TR, IL, MX, SG
-TR, IL
-TR, IL, MX, SG
-TR, IL, MX, SG, CL
-TR, IL, RO, MX, SG, CL
-TR, IL, CL
-TR, IL, MX, CL
-TR, IL, MX, SG, CL
-MK, JO, CL
-TR, IL, MK, MX, JO, SG, CL
-CL
-TR, IL
-MX, CL
-TR, IL, MK, CL
-TR, IL, MK, MX, CL
-TR, IL
-CL
-MK, JO
-MK, JO
-
-senza aggiunta di zucchero o di altri dolcificanti
-in recipienti di ceramica non eccedenti 1 kg
-per la trasformazione industriale
-miele d’acacia
-
-9
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-applicabile
-
+90 11
+90 12
+90 19
 90 91
 
 90 99
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+3.80
+3.80
+
 2.—
+4.—
 15.—
+18.—
 
 0603. 10 31
-10 41
 
 4.60
 esente
+
+10 41
+
 esente
 
 10 51
@@ -1009,17 +1082,100 @@ esente
 
 20.—
 
-10 71/10 72
+[57]
+[58]
+
+10
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+10.—
+
+17.—
+1.40
+20.—
+
+–.04
+20.—
+20.—
+1.40
+—.20
+5.20
+18.—
+4.—
+
+15.—
+3.—
+
+12.50
+5.—
+
+piante da ornamento
+diversi dalle piante da ornamento
+
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, SG, KR, LB
+TR, IL, MX, SG, KR, LB
+TR, IL, MX, SG, KR
+TR, IL
+KR
+TR, IL, MX, SG, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, RO, MX, SG, CL, KR
+TR, IL, CL, KR
+TR, IL, MX, CL, KR
+TR, IL, MX, SG, CL, KR
+MK, JO, CL, KR
+TR, IL, MK, MX, JO, SG, CL, KR
+CL, KR
+TR, IL
+MX, CL, KR
+TR, IL, MK, CL, KR
+TR, IL, MK, MX, CL, KR
+TR, IL
+CL, KR
+MK, JO
+KR
+MK, JO
+KR
+KR
+KR
+KR
+(TR, IL, MK)[57]
+CL[57]
+TR, IL
+LB[57]
+CL[58]
+KR, LB[58]
+MK
+TR, IL
+CL, KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, CL,
+TN, KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, TN,
+KR, LB
+CL
+TR, IL, RO, BG, MA, PS, MK, JO, CL, TN,
+KR, LB
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, CL, TN,
+KR, LB
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+10 71
+10 72
 10 91
 10 99
-
-esente
-esente
-esente
-esente
-esente
-esente
-
 90 10
 90 90
 0604. 10 10
@@ -1032,6 +1188,13 @@ esente
 0701. 10 10
 90 10
 
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 esente
 esente
 esente
@@ -1060,14 +1223,46 @@ esente
 
 esente
 
-[48]
-[49]
-[50]
-[51]
-[52]
-[53]
+0703. 10 11/10 13
+10 20/10 21
 
-10
+esente
+esente
+
+10 30/10 31
+
+esente
+
+10 40/10 41
+
+esente
+
+10 50/10 51
+
+esente
+
+10 60/10 61
+
+esente
+
+10 70/10 71
+
+esente
+
+10 80
+
+esente
+
+20 00
+
+esente
+
+[59]
+[60]
+[61]
+[62]
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1075,13 +1270,6 @@ aliquota
 normale
 meno
 
-18.—
-4.—
-15.—
-3.—
-
-12.50
-5.—
 5.—
 
 50.—
@@ -1091,73 +1279,70 @@ meno
 1.40
 3.—
 
-(TR, IL, MK)[48]
-CL[48]
-TR, IL
-CL[49]
-MK
-TR, IL
-CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO, CL, TN
-TR, IL, RO, BG, MA, PS, MK, MX, JO, TN
-CL
-TR, IL, RO, BG, MA, PS, MK, JO, CL, TN
 MX
-TR, IL, RO, BG, MA, PS, MK, JO, CL, TN
+SG[59]
 MX
-SG[50]
+MX, KR
 MX
-MX
-MX, JO[51]
-SG[50]
-TR, IL, RO, BG, MA, MX, JO, CL, TN
+MX, JO[60]
+SG[59]
+TR, IL, RO, BG, MA, MX, JO, CL, TN, KR, LB
 TR
-IL, RO, MA, MX, JO, CL, TN
-MX, CL
+IL, RO, MA, MX, JO, CL, TN, KR, LB
+MX, CL, KR
+MX, KR
+MX, KR, LB
 MX
-MX
-MX
-CL
-MX
-MX, CL
-IL, MA, CL
-CL
+CL, KR, LB
+MX, KR, LB
+MX, CL, KR
+IL, MA, CL, KR
+CL, KR, LB
 MA, MX, JO
-MA, PS, MK, JO, CL
+MA, PS, MK, JO, CL, KR, LB
 HR
-TN[52]
-(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
-JO, CL, TN
-(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
-JO, CL, TN
-(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
-JO, CL, TN
-(TR, IL, RO, BG)[53], MA, PS, MK, MX, HR,
-JO, CL, TN
+TN[61]
+(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+JO, CL, TN, KR, LB
+(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+JO, CL, TN, KR, LB
+(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+JO, CL, TN, KR, LB
+(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+JO, CL, TN, KR, LB
+MA, MK, MX, HR, JO, SG, CL, KR, LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
+BG, MA, MX, JO, SG, CL, TN, KR, LB
 
-piante da ornamento
-diversi dalle piante da ornamento
 orchidee spp. Dendrobiums, Mokaras, Aratheas, Oncidiums
 garofani
 nei limiti di un contingente doganale annuo di 1500 t
 importati dal 1.11.–31.3.
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+11
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-0703. 10 11/10 13
-10 20/10 21
-10 30/10 31
-10 40/10 41
-10 50/10 51
-10 60/10 61
-10 70/10 71
-10 80
-20 00
 90 10/90 11
 90 20/90 21
 90 90
@@ -1192,22 +1377,20 @@ applicabile
 0706. 10 10/10 11
 10 20/10 21
 10 30/10 31
-[54]
-[55]
-[56]
+90 11/90 18
+90 21/90 28
+90 30/90 31
+90 40/90 41
+[63]
+[64]
+[65]
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+12
+
 5.—
 5.—
 3.50
+5.—
 esente
 esente
 esente
@@ -1239,9 +1422,15 @@ esente
 5.—
 3.50
 1.90
+2.—
 1.90
-
-632.319
+2.—
+1.90
+2.—
+2.—
+3.50
+5.—
+5.—
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1255,84 +1444,71 @@ meno
 2.10
 2.10
 
-MA, MK, MX, HR, JO, SG, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-TR, IL, RO, MA, MK, MX, HR, JO, CL
-BG, MA, MX, JO, SG, CL, TN
-TR, MA, MK, HR, JO, CL
-TR, MA, MK, HR, JO
-TR, MA, MK
-HR, JO
-RO, BG, MA, MX, HR, JO, CL
-RO, BG, MA, MX, HR, JO
-RO, BG, MA, PS, MX, HR, JO
-RO, BG, MA, HR, JO, CL
-RO, BG, MA, MK, MX, HR, JO, CL
-RO, BG, MA, MK, MX, HR, JO, CL
-RO, BG, MA, MK, MX, HR, JO, CL
-RO, BG, MA, MK, MX, HR, JO, CL
-TR, IL, MA, MX, JO, CL
-RO
-TR, IL[54], MA, MX, JO, CL
-RO
-IL, RO, MA, PS, MK, HR, JO, CL
-IL[55], RO, MA, PS, MK, HR, JO, CL
-RO, MA, JO, CL
-RO, MA, JO, CL
-RO, MA, JO, CL
-RO, MA, MK, HR, JO, CL
-IL, MA, PS, HR, JO, CL
-IL[56], MA, PS, HR, JO, CL
-IL, MA, HR, JO, CL
-IL[56], MA, HR, JO, CL
-MA, PS, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, JO, CL
-MA, HR, CL
-MA
-JO, CL
-MA
-JO, CL
-MA
-
 importati dal 1.11.–30.11.
 importati dal 1.1.–1.3./10.4.–31.5.
-importati dal 1.3.–31.3./1.11–31.12.
+importati dal 1.3.–31.3./1.11.–31.12.
 
-11
+TR, MA, MK, HR, JO, CL, KR, LB
+TR, MA, MK, HR, JO, KR, LB
+TR, MA, MK
+HR, JO
+KR
+RO, BG, MA, MX, HR, JO, CL, KR, LB
+RO, BG, MA, MX, HR, JO, KR, LB
+RO, BG, MA, PS, MX, HR, JO, KR, LB
+RO, BG, MA, HR, JO, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
+TR, IL, MA, MX, JO, CL, KR, LB
+RO
+TR, IL[63], MA, MX, JO, CL, KR, LB
+RO
+IL, RO, MA, PS, MK, HR, JO, CL, KR, LB
+IL[64], RO, MA, PS, MK, HR, JO, CL, KR, LB
+RO, MA, JO, CL, KR, LB
+RO, MA, JO, CL, KR, LB
+RO, MA, JO, CL, KR, LB
+RO, MA, MK, HR, JO, CL, KR, LB
+IL, MA, PS, HR, JO, CL, KR, LB
+IL[65], MA, PS, HR, JO, CL, KR, LB
+IL, MA, HR, JO, CL, KR, LB
+IL[65], MA, HR, JO, CL, KR, LB
+MA, PS, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA, HR, CL, KR, LB
+MA
+JO, CL
+KR
+MA
+JO, CL
+KR
+MA
+CL
+KR
+MA, JO, CL, KR
+MA, JO, CL, KR
+MA, JO, CL, KR
+MA, JO, CL, KR
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-90 11/90 18
-90 21/90 28
-90 30/90 31
-90 40/90 41
 90 50/90 51
 90 60/90 61
 90 90
 0707. 00 10/00 11
 
-1.90
-2.—
-3.50
-5.—
-5.—
 5.—
 5.—
 5.—
@@ -1368,11 +1544,12 @@ applicabile
 90 80
 90 81
 90 90
-
-[57]
-[58]
-
-12
+0709. 10 10
+10 11
+20 10/20 11
+20 90
+[66]
+[67]
 
 3.50
 esente
@@ -1402,9 +1579,12 @@ esente
 5.—
 5.—
 esente
+esente
+5.—
+5.—
+esente
 
-importati dal 16.11.–31.3.
-importati dal 1.11.–15.11.
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1421,197 +1601,60 @@ meno
 
 5.—
 
-CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
-MA, JO, CL
+3.50
+
+MA, JO, CL, KR
+MA, JO, CL, KR
+MA, JO, CL, KR
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-CL, TN
+CL, TN, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-CL, TN
+CL, TN, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-TN
+TN, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-TN
+TN, KR, LB
 TR, IL, RO, BG, MA, MK, HR
-JO
-(TR, IL)[53], MA, CL
+JO, KR, LB
+(TR, IL)[62], MA, CL, KR
 RO, BG
-RO, BG, MA, CL
-(TR, IL)[53], MA, CL, TN
+RO, BG, MA, CL, KR
+(TR, IL)[62], MA, CL, TN, KR
 RO, BG
-RO, BG, MA, CL, TN
-(TR, IL)[53], MA, PS, MK, JO, CL
+RO, BG, MA, CL, TN, KR
+(TR, IL)[62], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[57], MA, PS, MK, JO, CL
+(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[58], MA, PS, MK, JO, CL
+(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[57], MA, PS, MK, JO, CL
+(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[58], MA, PS, MK, JO, CL
+(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[57], MA, PS, MK, JO, CL
+(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[58], MA, PS, MK, JO, CL
+(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[57], MA, PS, MK, JO, CL
+(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[58], MA, PS, MK, JO, CL
+(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[53], MA
+(TR, IL)[62], MA
 RO
-(TR, IL)[53], MA, CL, TN
+(TR, IL)[62], MA, CL, TN, KR, LB
 RO
-RO, MA, CL, TN
-(TR, IL)[53], MA, CL, TN
+RO, MA, CL, TN, KR, LB
+(TR, IL)[62], MA, CL, TN, KR, LB
 RO
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-applicabile
-
-0709. 10 10
-10 11
-20 10/20 11
-20 90
-30 10
-30 11
-40 10/40 11
-40 20/40 21
-40 90/40 91
-51 00
-52 00
-59 00
-60 11
-60 12
-60 90
-70 10/70 11
-70 90
-90 40/90 41
-90 50/90 51
-90 80
-90 99
-0710. 40 00
-0711. 20 00
-30 00
-40 00
-51 00
-59 00
-90 10
-
-esente
-5.—
-5.—
-esente
-3.50
-2.50
-esente
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-esente
-esente
-esente
-esente
-5.—
-esente
-5.—
-3.50
-5.—
-5.—
-esente
-3.50
-3.50
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-3.50
-
-5.—
-
-5.—
-5.—
-
-(TR, IL)[53], MA, HR, JO, CL, TN
+(TR, IL)[62], MA, HR, JO, CL, TN, KR, LB
 RO
-RO, MA, HR, JO, CL, TN
-MA, MX, HR, JO, CL
+RO, MA, HR, JO, CL, TN, KR, LB
+MA, MX, HR, JO, CL, KR, LB
 MA
-HR
-JO, CL
-(TR, IL)[53], MA, HR, JO, CL
-(TR, IL)[59]
-RO, BG, PS
-TR, IL, RO, BG, MA, PS, HR, JO, CL
-IL, MA, PS, HR, JO, CL
-IL, MA, HR, JO, CL
-IL, MA, HR, JO, CL
-RO, BG, MA, MK, MX, HR, JO, SG, CL
-RO, MA, MK, MX, HR, JO, SG, CL
-RO, BG, MA, MK, MX, HR, JO, SG, CL
-TR, IL, RO, BG, MA, MK, MX, HR, JO, SG,
-CL
-IL, BG, MA, MK, MX, HR, JO
-TR, IL, MA, MX, HR, JO, SG, CL
-MA, HR, JO, CL
-MA
-HR, JO, CL
-IL, MA, PS, HR, JO, CL
-TR, IL, MA, HR, CL
-JO[60]
-IL[61], MA
-HR, CL
-(TR, MA, TN)[62], IL[63], PS[74]
-HR, JO[62]+[64], CL
-JO[65]
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, MA, PS, JO, SG, CL, TN
-TR, IL, MA, MX, JO, SG, CL
-MA, MX, JO, TN[66]
-TR
-TR
-TR
 
-[59]
-[60]
-[61]
-[62]
-[63]
-
-importati dal 16.10.–31.10./1.4.–31.5.
-di tipo «Baladi»
-crescione di fontana
-olive
-olive, aneto, maggiorana coltivata, acetosa, cerfoglio, coriandolo, satureia, levistico,
-rucola, dragoncello
-[64] coriandolo
-[65] «Okra» e «Molochia»
-[66] cetrioli
+importati dal 16.11.–31.3.
+importati dal 1.11.–15.11.
 
 13
 
@@ -1624,13 +1667,179 @@ Ordinamento tariffale AELS
 Aliquota preferenziale
 applicabile
 
+30 11
+40 10/40 11
+40 20/40 21
+40 90/40 91
+51 00
+
+3.50
+2.50
+esente
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+esente
+
+52 00
+59 00
+
+esente
+esente
+
+60 11
+
+esente
+
+60 12
+60 90
+70 10/70 11
+70 90
+
+5.—
+esente
+5.—
+
+30 10
+
+90 40/90 41
+90 50/90 51
+90 80
+90 99
+
+3.50
+5.—
+5.—
+esente
+3.50
+
+0710. 40 00
+
+3.50
+esente
+esente
+
+0711. 20 00
+30 00
+40 00
+51 00
+59 00
+90 10
 90 90
+
+em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+[68]
+[69]
+[70]
+[71]
+[72]
+[73]
+[74]
+[75]
+[76]
+[77]
+[78]
+
+14
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+5.—
+
+5.—
+5.—
+
+HR
+JO, CL, KR, LB
+(TR, IL)[62], MA, HR, JO, CL, KR, LB
+(TR, IL)[68]
+RO, BG, PS
+TR, IL, RO, BG, MA, PS, HR, JO, CL, KR, LB
+IL, MA, PS, HR, JO, CL, KR, LB
+IL, MA, HR, JO, CL, KR, LB
+IL, MA, HR, JO, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, SG, CL, KR,
+LB
+RO, MA, MK, MX, HR, JO, SG, CL, KR, LB
+RO, BG, MA, MK, MX, HR, JO, SG, CL, KR,
+LB
+TR, IL, RO, BG, MA, MK, MX, HR, JO, SG,
+CL, KR, LB
+IL, BG, MA, MK, MX, HR, JO
+TR, IL, MA, MX, HR, JO, SG, CL, KR, LB
+MA, HR, JO, CL, KR, LB
+MA
+HR, JO, CL, KR, LB
+IL, MA, PS, HR, JO, CL, KR, LB
+TR, IL, MA, HR, CL, KR, LB
+JO[69]
+IL[70], MA
+HR, CL, KR, LB
+(TR, MA, TN)[71], IL[72], PS[86]
+HR, JO[71] + [73], CL, KR, LB[74]
+JO[75] + [76], LB[76]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR
+LB
+TR, IL, MA, PS, JO, SG, CL, TN, KR, LB
+TR, IL, MA, MX, JO, SG, CL, KR, LB
+MA, MX, JO, TN[77], KR, LB
+TR, KR, LB
+TR, KR, LB
+TR, KR
+(TR, IL, PS, JO) [78], MA[78] + [79], MX[79],
+SG[80], KR[80] + [81], LB[80]
+
+importati dal 16.10.–31.10./1.4.–31.5.
+di tipo «Baladi»
+crescione di fontana
+olive
+olive, aneto, maggiorana coltivata, acetosa, cerfoglio, coriandolo, satureia, levistico,
+rucola, dragoncello
+coriandolo
+diversi dalla «Molochia»
+«Okra»
+«Molochia»
+cetrioli
+pimenti del genere «Capsicum» o del genere «Pimenta»
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 0712. 20 00
 31 00/39 00
 90 21
 90 70
 90 81
 90 89
+
+esente
+esente
+10.—
+esente
+esente
+esente
+esente
+14.—
 
 0713. 10 11
 10 12
@@ -1658,25 +1867,15 @@ applicabile
 33 19
 33 99
 39 19
-[67]
-[68]
-[69]
-[70]
-[71]
-[72]
-[73]
-[74]
-
-14
-
-esente
-esente
-esente
-10.—
-esente
-esente
-esente
-esente
+39 99
+[79]
+[80]
+[81]
+[82]
+[83]
+[84]
+[85]
+[86]
 
 esente
 
@@ -1693,6 +1892,9 @@ esente
 esente
 esente
 esente
+esente
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1725,67 +1927,71 @@ meno
 –.90
 –.90
 
-(TR, IL, PS, JO)[67], MA[67]+ [68], MX[68],
-SG[69]
 RO
-TR, IL, BG, MA, MK, MX, CL
-TR, IL, RO, BG, MA, MX, SG, CL
-MK, CL
+TR, IL, BG, MA, MK, MX, CL, KR
+TR, IL, RO, BG, MA, MX, SG, CL, KR
+MK, CL, KR
 MA, TN
-IL, MA, MK
-(TR, IL, MA, MK, TN)[70]
-CL[71]
-IL[72]
-(TR, IL, MA, TN)[70]
-CL[71]
-IL[72], RO[73], MK
-IL[74]
+MA, MK
+(TR, IL, MA, MK, TN, KR)[82]
+CL[83]
+IL[84]
+(TR, IL, MA, TN)[82]
+CL[83]
+IL[84, RO[85], MK
+IL[86]
+KR[82]
 RO, BG
 RO, BG
 RO, BG
-RO, BG, MA, MX, SG, CL, TN
+RO, BG, MA, MX, SG, CL, TN, KR, LB
 RO
 RO
 RO
-MA, CL, TN
-MX, JO, SG, CL
+MA, CL, TN, KR, LB
+MX, JO, SG, CL, KR, LB
 TR, IL
 TR, IL
 TR, IL
-MA, JO, CL
-MX, JO, SG, CL
+MA, JO, CL, KR, LB
+MX, JO, SG, CL, KR, LB
 TR, IL, BG
 TR, IL, BG
-TR, IL, BG, MA, MX, JO, CL
+TR, IL, BG, MA, MX, JO, CL, KR, LB
 BG
 BG
 BG
-BG, MA, MX, JO, CL
-MA, JO, CL
+BG, MA, MX, JO, CL, KR, LB
+MA, JO, CL, KR, LB
 IL, RO, BG
 IL, RO, BG
 IL, RO, BG
-IL, RO, BG, MA, MX, JO, CL
-MA, JO, CL
-MA, MX, JO, SG, CL
+IL, RO, BG, MA, MX, JO, CL, KR, LB
+MA, JO, CL, KR, LB
+MA, MX, JO, SG, CL, KR, LB
+MA, JO, CL, KR, LB
 
-pimenti del genere «Capsicum» o del genere «Pimenta»
 cipolle mangerecce
 cipolle
+fagioli dall’occhio (Vigna ungauiculata ssp.), piselli, miscele di ortaggi o legumi, non
+contenenti patate, cipolle e pimenti del genere «Capsicum» o del genere «Pimenta»
 aglio e pomodori, non mescolati
 pomodori
 cerfoglio, rucola, dragoncello, prezzemolo
 miscele di ortaggi o legumi, non contenenti patate
 granoturco dolce
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+15
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-39 99
 40 19
 40 91
 40 92
@@ -1801,7 +2007,6 @@ applicabile
 20 10
 20 90
 
-esente
 esente
 esente
 esente
@@ -1839,8 +2044,11 @@ esente
 20 20
 30 00
 40 00
-[75]
-[76]
+50 00
+[87]
+[88]
+
+16
 
 –.60
 esente
@@ -1861,8 +2069,7 @@ esente
 esente
 esente
 esente
-
-632.319
+esente
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -1889,84 +2096,75 @@ meno
 4.—
 4.—
 
-MA, JO, CL
-JO, SG, CL
+JO, SG, CL, KR, LB
 TR
 TR
-TR, MA, MX, JO, SG, CL
-CL
-CL
-JO, SG, CL
-MA, JO, CL, TN
-MX, JO, SG, CL
-MA, JO, CL
+TR, MA, MX, JO, SG, CL, KR, LB
+CL, KR, LB
+CL, KR, LB
+JO, SG, CL, KR, LB
+MA, JO, CL, TN, KR, LB
+MX, JO, SG, CL, KR, LB
+MA, JO, CL, KR, LB
 TR, IL
 MA
 TR, IL
 MA
-CL
+CL, KR, LB
 RO, BG, MA
-RO, BG, MX, CL
+RO, BG, MX, CL, KR, LB
 MA, PS
 TR, IL
 MA
 TR, IL
 MA
-CL
-TR, IL, MX, SG, CL
-TR, IL, MA[75], PS, MX, CL, TN
-TR, IL, MA[75], PS, MX, CL, TN
-CL[76]
+CL, KR, LB
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, MA[87], PS, MX, CL, TN, KR, LB
+TR, IL, MA[87], PS, MX, CL, TN, KR, LB
+CL[88]
 TR
 TR
-TR, (MA, SG)[75], CL[76]
+TR, (MA, SG) [87], CL[88]
 RO, BG
 RO, BG
-RO, BG, (MA, SG)[75], MX, CL
+RO, BG, (MA, SG) [87], MX, CL, KR, LB
 TR, RO, BG
 TR, RO, BG
-TR, RO, BG, (MA, SG)[75], MX, CL
-BG, MX, SG, CL
-TR, IL, MA[75], MX, SG, CL
-TR, IL, MX, SG, CL
-MX, CL
+TR, RO, BG, (MA, SG)[87], MX, CL, KR, LB
+BG, MX, SG, CL, KR, LB
+TR, IL, MA[87], MX, SG, CL, KR, LB
+TR, IL, MX, SG, CL, KR, LB
+MX, CL, KR, LB
 MX
-TR, IL, MA, MX, JO, SG, CL, TN
-TR, IL, MA, MX, HR, JO, SG, CL
-TR, MA, MX, HR, JO, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MA, MX, SG, CL
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB
+TR, IL, MA, MX, HR, JO, SG, CL, KR, LB
+TR, MA, MX, HR, JO, SG, CL, KR, LB
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, MA, MX, SG, CL, KR, LB
+TR, IL, MX, JO, SG, CL, KR, LB
 
 per l’alimentazione umana
-nei limiti di un contingente doganale annuo totale di 100 t (voci di tariffa 0802.2190 e
+nei limiti di un contingente doganale annuo di 100 t (voci di tariffa 0802.2190 e
 0802.2290)
 
-15
-
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-50 00
 0805. 10 00
 20 00
 40 00
 
-esente
 2.—
 esente
 2.—
 esente
 
 20 00
-0807. 11 00/19 00
-20 00
-0808. 10 11
 
 esente
 esente
@@ -1975,11 +2173,21 @@ esente
 15.—
 esente
 esente
+
+0807. 11 00/19 00
+
+esente
+
+20 00
+0808. 10 11
+
 esente
 esente
-esente
-esente
-esente
+
+50 00
+90 00
+0806. 10 11
+10 12
 
 10 21/10 22
 
@@ -1988,11 +2196,6 @@ esente
 10 31/10 32
 
 2.50
-
-50 00
-90 00
-0806. 10 11
-10 12
 
 20 11
 
@@ -2007,44 +2210,43 @@ esente
 2.50
 
 0809. 10 11/10 18
+
+esente
+
 10 91/10 98
+
+esente
+
 20 10/20 11
+
+esente
+
 40 12/40 13
+
+esente
+
 40 15
+
+esente
+
 40 92/40 93
+
+esente
+
 40 95
+
+esente
+
 0810. 10 10/10 11
-20 10/20 11
-20 20/20 21
-20 30
-30 10/30 11
-30 20
-40 00
-50 00
-60 00
 
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 
-[77]
-[78]
-[79]
+[89]
+[90]
+[91]
+[92]
 
-16
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2062,68 +2264,103 @@ meno
 2.—
 2.—
 2.50
+3.—
+5.—
+3.—
+3.—
+3.—
+10.—
+10.—
 
-TR, IL, MX, JO, SG, CL
 TR, IL, MA, PS
-JO, CL
-MX, TN
+JO, CL, KR
+MX, TN, LB
 TR, IL, MA, PS
-HR, JO, CL
-MX, TN
+HR, JO, CL, KR
+MX, TN, LB
 TR, IL, PS
-MA, MX, JO, SG, CL
-TR, IL, MA, MX, JO, SG, CL,TN
-MX, JO, CL
+MA, MX, JO, SG, CL, KR, LB
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB
+MX, JO, CL, KR, LB
 PS
 PS
-MX[77]
-JO[78]
-CL[79]
-TR, IL, RO, BG, MA, PS, MX, JO, CL, TN
-TR, IL, RO, BG, MA, MK, MX, JO, CL, TN
-TR, IL, MX, SG, CL
+MX[89], JO[90], CL[91], LB[92]
+TR, IL, RO, BG, MA, PS, MX, JO, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, MK, MX, JO, CL, TN,
+KR, LB
+TR, IL, MX, SG, CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 MA, MK, HR
-CL
+CL, KR, LB
 TR, RO, BG, MA, PS, MK, MX, SG, CL, TN
+KR, LB
 TR, RO, BG, MA, PS, MK, MX, SG, CL, TN
+KR, LB
 BG, MA, MK, CL
+KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
+KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
+KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
+KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
-TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
-RO, BG, MA, MK, MX, CL
-RO, BG, MA, MK, MX, CL
-RO, BG, MA, MK, MX, CL
-RO, BG, MA, MK, MX, SG, CL
-RO, BG, MA, MK, MX
-RO, MA, MX, SG, CL
-MA, MX, HR, CL
-TR, IL, MA, MK, MX, SG, CL
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, CL,
+KR, LB
 
 importati dal 1.5.–14.7.
 importati dal 1.3.–31.5.
 importati dal 1.1.–30.6. nei limiti di un contingente doganale annuo di 1000 t
+importati dal 1.12.–31.5. nei limiti di un contingente doganale annuo di 5000 t
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+17
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
+20 10/20 11
+20 20/20 21
+20 30
+30 10/30 11
+
+esente
+esente
+esente
+esente
+
+30 20
+
+esente
+
+40 00
+50 00
+60 00
 90 92
 90 99
+
+esente
+esente
+esente
+esente
+esente
+
 0811. 10 00
 20 10
 20 90
@@ -2142,26 +2379,12 @@ applicabile
 40 89
 40 92
 40 99
-50 19
-50 21
-50 29
-0814. 00 00
-0901. 11 00
-12 00
-21 00
-22 00
-90 19
-0902. 10 00/40 00
-0903. 00 00
-[80]
-[81]
-[82]
-[83]
-[84]
-[85]
-[86]
-[87]
 
+[93]
+[94]
+[95]
+
+15.50
 26.—
 15.50
 esente
@@ -2175,13 +2398,7 @@ esente
 esente
 esente
 29.—
-esente
-esente
-
-esente
-esente
-esente
-
+7.60
 esente
 esente
 esente
@@ -2192,11 +2409,8 @@ aliquota
 normale
 meno
 
-esente
-esente
-15.50
-
-632.319
+5.—
+5.—
 
 22.50
 8.—
@@ -2207,82 +2421,110 @@ esente
 
 9.—
 2.40
+
 8.—
 8.—
-1.20
-2.—
-2.—
-2.40
 
-21.—
-35.—
-35.—
-
-TR, IL, MA, MK, MX, SG, CL, TN
-IL[80], MA, MK, MX, JO, SG, CL, TN[81]
-(BG, MA, MX)[82]
-CL[82]
+RO, BG, MA, MK, MX, CL, KR
+RO, BG, MA, MK, MX, CL, KR
+RO, BG, MA, MK, MX, CL, KR
+RO, BG, MA, MK, MX, SG, CL
+KR, LB
+RO, BG, MA, MK, MX
+KR, LB
+RO, MA, MX, SG, CL, KR, LB
+MA, MX, HR, CL, KR, LB
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+TR, IL, MA, MK, MX, SG, CL, TN, KR, LB
+IL[93], MA, MK, MX, JO, SG, CL, TN[94], KR,
+LB
+(BG, MA, MX)[95]
+CL[95], KR
 MA, MX
-CL
-(MA, MX)[82]
-CL[82]
-MA, CL
-TR, IL, MA, MX, SG, CL
-(MA, MK, SG)[82]
-MX, CL
-TR, IL, MA, MX, SG, CL
-(RO, BG, MA, MX)[83]
-(IL, TN)[84], MA[84]+[85], MX
-CL[83]
-CL[86]
-TR, IL, RO, BG, MA, MK, MX, SG, CL, TN
-RO, BG, MA, MX, SG, CL
-RO, BG, MA, MX, SG, CL
+CL, KR
+(MA, MX) [95]
+CL[95], KR
+MA, CL, KR
+TR, IL, MA, MX, SG, CL, KR
+(MA, MK, SG)[95]
+MX, CL, KR
+TR, IL, MA, MX, SG, CL, KR
+(RO, BG, MA, MX)[96]
+(IL, TN)[97], MA[97] + [98], MX
+CL[96]
+(CL, KR)[99]
+TR, IL, RO, BG, MA, MK, MX, SG, CL, TN,
+LB
+RO, BG, MA, MX, SG, CL, KR, LB
+RO, BG, MA, MX, SG, CL, KR, LB
 RO, BG, MK
-CL
+CL, LB
 RO, BG, MK
-RO, BG, MX, SG, CL
-MX, SG, CL
-(TR, IL)[87]
-(TR, IL, MK)[87]
-MK
-(TR, IL)[87]
-(TR, IL)[87]
-MK
-TR, IL, MA, MX, JO, SG, CL, TN
-MX
-TR, IL
-MX
-TR, IL
-TR, IL
-MX
-MX, SG, CL
-MX, SG, CL, TR
+LB
+RO, BG, MX, SG, CL, KR, LB
+MX, SG, CL, KR, LB
+(TR, IL)[100]
+(TR, IL, MK)[100]
+KR[101]
 
 cachi, melagrane
 melagrane
 senza aggiunta di zucchero o altri dolcificanti, non condizionati per la vendita al minuto,
 per la trasformazione industriale
-fragole
-agrumi
-lamponi, ribes
-diversi dalle fragole
-di frutta tropicale
+[96] fragole
+[97] agrumi
+[98] lamponi, ribes
+[99] diversi dalle fragole
+[100] di frutta tropicale
 
-17
+18
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
+50 19
+50 21
+50 29
+0814. 00 00
+0901. 11 00
+12 00
+21 00
+22 00
+
+2.—
+1.—
+
+1.—
+esente
+esente
+esente
+46.75
+esente
+
+0902. 10 00/40 00
+0903. 00 00
 0904. 11 00/12 00
 20 10
+
+46.75
+esente
+esente
+esente
+esente
+15.40
+esente
+esente
+esente
+esente
+
 20 90
+
+esente
+
 0905. 00 00
 0906. 10 00
 20 00
@@ -2303,8 +2545,118 @@ applicabile
 30 00
 40 00
 50 00
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+90 11
+90 19
+90 20
+
+632.319
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+1.20
+2.—
+2.—
+2.40
+
+21.—
+35.—
+35.—
+
+(KR, LB)[100]
+MK
+(KR, LB)[100]
+(TR, IL)[100]
+(TR, IL)[100]
+MK
+(KR, LB)[100]
+TR, IL, MA, MX, JO, SG, CL, TN, KR
+MX, KR, LB
+TR, IL
+MX, KR, LB
+TR, IL
+LB
+KR
+TR, IL
+LB
+KR
+KR
+MX, KR, LB
+KR
+LB
+MX, SG, CL, KR, LB
+MX, SG, CL, TR, KR, LB
+TR, IL, MX, JO, SG, CL, KR, LB
+TR, IL, BG, MA, MK, MX, JO, SG, CL, KR,
+LB
+TR, IL, BG, MA, MK, MX, JO, SG, CL, KR,
+LB
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, MX, SG, CL, KR
+TR, IL, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, CL, KR
+TR, IL, MX, SG, KR
+TR, IL, KR
+TR, IL, MX, SG, KR
+TR, IL, KR
+TR, IL, CL, KR, LB
+TR, IL, RO, BG, MA, MX, SG, KR, LB
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, BG, MX, SG, CL, KR, LB
+TR, IL, RO, BG, MX, SG, CL, KR, LB
+TR, IL, CL, KR, LB
+TR, IL, MA, KR, LB
+TR, IL, KR, LB
+TR, IL, RO, BG, MA, MX, JO, SG, CL, KR, LB
+TR, IL, CL, KR, LB
+
+[101] cachi
+
+19
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 91 00
 99 00
+1001. 90 80
+1002. 00 80
+1003. 00 90
+1004. 00 90
+1005. 90 90
 1006. 10 10
 10 20
 10 90
@@ -2317,29 +2669,33 @@ applicabile
 40 10
 40 20
 40 90
-1008. 30 90
+1007. 00 90
+1008. 10 90
+20 90
+30 90
 90 38
+90 52
 90 99
+1101. 00 90
+1102. 10 90
+20 90
+90 18
+90 49
 1103. 19 31
 19 32
 1106. 20 10
 20 90
 30 90
 1107. 10 92
-[88]
-[89]
+10 93
+10 99
+1108. 11 10
+11 20
+11 90
+12 10
+12 20
+12 90
 
-18
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 esente
 esente
 esente
@@ -2367,8 +2723,13 @@ esente
 esente
 esente
 
-farina di banane; di nocciole
-farina di banane
+esente
+esente
+
+[102] farina di banane; di nocciole
+[103] farina di banane
+
+20
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -2389,53 +2750,58 @@ meno
 –.50
 1.—
 5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
 
-TR, IL, MX, JO, SG, CL
-TR, IL, BG, MA, MK, MX, JO, SG, CL
-TR, IL, BG, MA, MK, MX, JO, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, CL
-TR, IL, MX, SG
-TR, IL
-TR, IL, MX, SG
-TR, IL
-TR, IL, CL
-TR, IL, RO, BG, MA, MX, SG
-TR, IL, MX, SG, CL
-TR, IL, BG, MX, SG, CL
-TR, IL, RO, BG, MX, SG, CL
-TR, IL, CL
-TR, IL, MA
-TR, IL
-TR, IL, RO, BG, MA, MX, JO, SG, CL
-TR, IL, CL
-TR, IL
-TR, IL, CL
+TR, IL, KR, LB
+TR, IL, CL, KR, LB
+KR
+KR
+KR
+KR
+KR
 TR, IL
 TR, IL
+TR, IL, KR, LB
 TR, IL
 TR, IL
+TR, IL, KR, LB
 TR, IL
 TR, IL
+TR, IL, MK, LB
 TR, IL
 TR, IL
-TR, IL, MK
-TR, IL
-(TR, IL)
-(TR, IL)
-MA
-MA
-MA
+TR, IL, LB
+KR
+KR
+KR
+MA, KR
+MA, KR
+KR
+MA, KR
+KR
+KR
+KR
+KR
+KR
 TR, IL
 TR, IL
 TR, IL
-TR, IL
-TR[88], IL[89]
+TR, IL, KR
+TR[102], IL[103], KR, LB
 HR
+HR
+HR
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL
+TR, IL
+TR, IL, KR
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
@@ -2444,14 +2810,6 @@ Voce di tariffa
 Aliquota preferenziale
 applicabile
 
-10 93
-10 99
-1108. 11 10
-11 20
-11 90
-12 10
-12 20
-12 90
 13 10
 13 20
 13 90
@@ -2469,20 +2827,180 @@ applicabile
 20 90
 1202. 10 91
 10 99
+
+esente
+esente
+esente
+
 20 91
 20 99
+
+esente
+esente
+
 1203. 00 90
 1204. 00 91
+1205. 10 31/ 10 39
+10 61/ 10 69
+90 31/90 39
+90 61/90 69
 1206. 00 31/00 39
+
+–.08
+esente
+
 00 61/00 69
+
+esente
+
 1207. 10 91/10 99
+
+esente
+
+20 91/20 99
 30 91/30 99
+
+esente
+
 40 91
+
+esente
+
+40 99
 50 91/50 99
+
+esente
+
+60 91/60 99
+91 18/91 19
 99 27/99 29
+
+esente
+
 99 98/99 99
-1208. 90 10
+
+esente
+
+esente
+esente
+esente
+esente
+
+3.—
+3.—
+6.—
+6.—
+3.—
+3.—
+5.—
+5.—
+5.—
+5.—
+
+—.10
+
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+
+1208. 10 90
+90 10
 90 90
+
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+—.10
+
+esente
+
+632.319
+
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+—.10
+–.50
+–.50
+
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL
+TR, IL
+TR, IL, KR
+TR, IL, MX, SG, KR
+TR, IL, SG
+KR
+TR, IL, BG, MX, SG, KR
+TR, IL, BG, SG
+KR
+TR, IL
+MX, KR
+KR
+KR
+KR
+KR
+BG, SG
+KR
+BG, SG
+KR
+TR, IL
+KR, LB
+KR, LB
+TR, IL
+KR, LB
+MA, MX, SG
+KR, LB
+KR, LB
+TR, IL
+KR, LB
+KR, LB
+KR, LB
+TR, IL
+KR, LB
+TR, IL
+KR, LB
+KR, LB
+TR, IL
+TR, IL
+KR, LB
+
+21
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 1209. 10 90
 21 00
 22 00
@@ -2495,140 +3013,40 @@ applicabile
 29 90
 30 00
 91 00
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-–.08
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.—
-3.—
-6.—
-6.—
-3.—
-3.—
-5.—
-5.—
-5.—
-5.—
-
-–.50
-–.50
-
-HR
-HR
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL, MX, SG
-TR, IL, SG
-TR, IL, BG, MX, SG
-TR, IL, BG, SG
-TR, IL
-MX
-BG, SG
-BG, SG
-TR, IL
-TR, IL
-MA, MX, SG
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-TR, IL
-MX, HR, CL
-TR, IL, HR, CL
-TR, IL, HR, CL
-TR, IL, HR, CL
-TR, IL, HR, CL
-TR, IL, HR
-TR, IL, HR
-TR, IL, HR
-HR
-TR, IL, MX, HR, CL
-MX, CL
-MX, HR, CL
-
-19
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-applicabile
-
 99 99
 1210. 10 00
 20 00
 1211. 10 00
 20 00
 30 00
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
 40 00
+
+esente
+
 90 00
+
+esente
+
 1212. 10 10
 10 99
 20 10
@@ -2650,9 +3068,12 @@ applicabile
 19 00
 20 11
 20 19
+
+esente
+esente
+
 20 21/20 29
 20 90
-31 00/32 90
 
 esente
 esente
@@ -2663,6 +3084,90 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+–.50
+
+26.—
+
+MX, HR, CL, KR, LB
+TR, IL, HR, CL, KR, LB
+TR, IL, HR, CL, KR, LB
+TR, IL, HR, CL, KR, LB
+TR, IL, HR, CL, KR, LB
+TR, IL, HR, KR
+TR, IL, HR, KR
+TR, IL, HR, KR
+HR, KR, LB
+TR, IL, MX, HR, CL, KR, LB
+MX, CL, KR, LB
+MX, HR, CL, KR, LB
+MX, HR, SG, CL, KR, LB
+BG, MX, KR
+MX, KR
+TR, IL, MX, HR, SG, CL, KR, LB
+TR, IL, MX, HR, SG, CL, KR, LB
+TR, IL, RO, BG, MA, MX, HR, SG, CL, KR,
+LB
+TR, IL, RO, BG, MA, MX, HR, SG, CL, KR,
+LB
+TR, IL, RO, BG, MA, MX, HR, SG, CL, KR,
+LB
+TR, MA, MX, HR, SG, KR, LB
+TR, MA, MX, HR, KR, LB
+TR, IL, MA
+TR, IL, MA, MX, HR, SG, CL, KR, LB
+TR, BG, MA, MX, HR, CL, TN, KR, LB
+MX, HR, CL, KR, LB
+MX, SG, CL, KR
+MX, HR, JO[104], SG, CL, KR, LB
+MX, KR
+MX, CL, KR, LB
+MX, CL, KR, LB
+TR, IL, MX, SG, KR
+MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MA, MX
+TR, IL, MA, MX, CL, KR
+TR, IL, MA, MX, CL, KR
+TR, IL, MA, MX, KR
+TR, IL[105], MX, CL, KR
+MX, KR
+MX
+KR
+MX, KR
+TR, IL, MX, SG, CL, KR
+
+[104] foglie di vite, fresche, per l’alimentazione umana
+[105] per la preparazione di bevande
+
+22
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+31 00/32 90
+
 esente
 
 39 00
@@ -2686,104 +3191,9 @@ esente
 esente
 
 90 90
-
-esente
-
-[90]
-[91]
-[92]
-
-20
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-–.50
-
-26.—
-
-MX, HR, SG, CL
-BG, MX
-MX
-TR, IL, MX, HR, SG, CL
-TR, IL, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, IL, RO, BG, MA, MX, HR, SG, CL
-TR, MA, MX, HR, SG
-TR, MA, MX, HR
-TR, IL, MA
-TR, IL, MA, MX, HR, SG, CL
-TR, BG, MA, MX, HR, CL, TN
-MX, HR, CL
-MX, SG, CL
-MX, HR, JO[90], SG, CL
-MX
-MX, CL
-MX, CL
-TR, IL, MX, SG
-MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MA, MX
-TR, IL, MA, MX, CL
-TR, IL, MA, MX, CL
-TR, IL, MA, MX
-TR, IL[91], MX, CL
-MX
-MX
-MX
-TR, IL, MX, SG, CL
-(IL, RO, BG, MA, PS, MK, JO, TN)[92], TR,
-MX, SG, CL
-(IL, RO, BG, MA, PS, MK, JO, TN)[92], TR,
-MX, SG, CL
-TR, IL, MX, SG
-TR, IL, MX, SG
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, RO, MA, MX, SG, CL
-TR, IL, MX, SG
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
-TR, IL, MX, CL
-
-foglie di vite, fresche, per l’alimentazione umana
-per la preparazione di bevande
-modificati chimicamente
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-applicabile
-
 1504. 10 91
 
+esente
 esente
 
 10 98
@@ -2821,7 +3231,15 @@ esente
 1505. 00 19
 00 99
 1506. 00 91
+
+esente
+esente
+esente
+
 00 99
+
+esente
+
 1508. 10 90
 90 18
 90 19
@@ -2836,43 +3254,6 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
-
-10 99
-
-esente
-60.60
-esente
-86.70
-
-90 10
-90 91
-
-esente
-
-90 99
-
-60.60
-esente
-
-1510. 00 91
-00 99
-1511. 10 90
-90 18
-
-86.70
-esente
-esente
-esente
-esente
-
-[93]
-[94]
-[95]
-[96]
-[97]
 
 632.319
 
@@ -2882,66 +3263,63 @@ aliquota
 normale
 meno
 
-5.50
-5.50
-5.50
-5.50
-5.50
+148.—
+158.20
+
 5.50
 
+(IL, RO, BG, MA, PS, MK, JO, TN)[106], TR,
+MX, SG, CL, KR, LB
+(IL, RO, BG, MA, PS, MK, JO, TN)[106], TR,
+MX, SG, CL, KR, LB
+TR, IL, MX, SG, KR
+TR, IL, MX, SG, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, RO, MA, MX, SG, CL, KR
+TR, IL, MX, SG, KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB
+TR, IL, MX, CL, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
+JO, SG, CL, TN, KR, LB)[107]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
+JO, SG, CL, TN, KR, LB)[107]
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
+JO, SG, CL, TN, KR, LB)[107]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
+JO, SG, CL, TN, KR, LB)[107]
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
+JO, SG, CL, TN, KR, LB)[107]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[93]
-TR, IL
-TR, IL
-(TR, IL)[94]
-(TR, IL)[94]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
+JO, SG, CL, TN, KR, LB)[107]
+TR, IL, KR
+TR, IL, KR
+KR[107], (TR, IL)[108]
+LB[107]
+KR[107], (TR, IL)[108]
+LB[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN)[93], JO[95], TN[96]
-(TR, IL, MA, JO)[97], PS, HR
-CL
-(TR, IL, MA, JO, TN)[93]
-(TR, IL, MA, JO, TN)[97], PS, HR
-CL
-TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN)[93]
-(TR, IL, MA, JO, TN)[97], PS, HR
-CL
-(TR, IL, MA, JO, TN)[93]
-(TR, IL, MA, JO, TN)[97], PS, HR
-CL
-(TR, IL, MA, TN)[93]
-(TR, IL, MA, TN)[93]
-(TR, IL)[93]
-(TR, IL)[93]
+(TR, IL, MA, JO, TN, LB)[107], JO[109],
+TN[110], LB[111]
 
-per usi tecnici
-olio di piede di bue, grassi e oli di ossa, per usi tecnici
-per l’alimentazione umana: nei limiti di un contingente doganale annuo di 200 t
-per l’alimentazione umana: nei limiti di un contingente doganale annuo di 1000 t
-non per usi tecnici
+[106] modificati chimicamente
+[107] per usi tecnici
+[108] olio di piede di bue, grassi e oli di ossa, per usi tecnici
+[109] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 200 t
 
-21
+23
 
 632.319
 
@@ -2952,6 +3330,27 @@ Ordinamento tariffale AELS
 Aliquota preferenziale
 applicabile
 
+60.60
+10 99
+
+esente
+86.70
+
+90 10
+90 91
+
+esente
+60.60
+
+90 99
+
+esente
+86.70
+
+1510. 00 91
+00 99
+1511. 10 90
+90 18
 90 19
 90 98
 90 99
@@ -2979,7 +3378,118 @@ applicabile
 91 90
 99 91
 99 99
-1515. 21 90
+
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+5.50
+40.60
+5.50
+57.30
+5.50
+5.50
+40.60
+5.50
+57.30
+
+(TR, IL, MA, JO)[112], PS, HR
+CL
+KR
+(TR, IL, MA, JO, TN, LB)[107]
+(TR, IL, MA, JO, TN, LB)[112], PS, HR
+CL
+KR
+TR, IL, MA, PS, HR, JO
+(TR, IL, MA, JO, TN, LB)[107]
+(TR, IL, MA, JO, TN, LB)[112], PS, HR
+CL
+KR
+(TR, IL, MA, JO, TN, LB)[107]
+(TR, IL, MA, JO, TN, LB)[112], PS, HR
+CL
+KR
+(TR, IL, MA, TN, KR, LB)[107]
+(TR, IL, MA, TN, KR, LB)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+(TR, IL, KR)[107]
+
+[110] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 1000 t
+[111] non per usi tecnici: nei limiti di un contingente doganale annuo di 500 t
+[112] non per usi tecnici
+
+24
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+1515. 11 90
+21 90
 29 91
 29 99
 30 91
@@ -3009,32 +3519,6 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
 
 90 29
 
@@ -3047,81 +3531,7 @@ esente
 esente
 esente
 esente
-
-[98]
-
-22
-
 esente
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-12.—
-12.—
-12.—
-
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL)[93]
-IL
-(TR, MA)[93]
-IL
-(TR, MA)[93]
-IL
-(TR, IL)[93]
-(TR, IL)[93]
-(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN)[98]
-
-ottenuti esclusivamente da pesci o mammiferi marini
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-applicabile
 
 10 91
 
@@ -3146,15 +3556,115 @@ esente
 esente
 
 20 98
+
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+
+1517. 1062
+1067
+1072
+1077
+1082
+1087
+1092
+1097
+9020
+9062
+
+esente
+
+632.319
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+12.—
+12.—
+12.—
+
+KR[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+IL
+(TR, MA, KR, LB)[107]
+IL
+(TR, MA, KR, LB)[107]
+IL
+(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[107]
+KR[113]
+(TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB)[114]
+(TR, IL, RO, BG, FO)[107], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN, KR, LB)[115]
+(TR, IL, RO, BG, FO)[107], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN, KR, LB)[115]
+(TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
+CL, TN, KR, LB)[116]
+TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
+TN, KR, LB
+(TR, IL, KR, LB)[107]
+TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
+TN, KR, LB
+(TR, IL, KR, LB)[107]
+KR[113]
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+KR
+
+[113] olio di Perilla, presentato sotto forma galenica
+[114] ottenuti esclusivamente da pesci o mammiferi marini
+[115] per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
+[116] olio di ricino idrogenato («opal-wax»)
+
+25
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
+9067
 1518. 00 11
 00 19
 00 81
 00 89
 00 92
-
-esente
-esente
-
 00 93
 00 97
 1520. 00 00
@@ -3165,29 +3675,31 @@ esente
 90 20
 1522. 00 00
 1601. 00 21
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 00 31
 00 49
 
+em
 esente
 esente
-
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 110.—
+60.—
 
 1602. 10 10
-20 10
 
 110.—
 42.50
+
+20 10
+
 esente
 
 31 10
@@ -3200,12 +3712,23 @@ esente
 25.—
 
 41 11
-1603. 00 00
 
 102.—
+
+1603. 00 00
+
 esente
 
-632.319
+1604. 11 00/
+1605. 90 00
+
+esente
+
+1701. 11 00
+12 00
+99 99
+1702. 20 20
+50 00
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -3221,133 +3744,84 @@ meno
 15.—
 15.—
 15.—
-
+42.50
 26.—
 25.—
 25.—
 25.—
+52.—
 
-(TR, IL, RO, BG, FO)[93], (MA, PS, MK, MX,
-HR, JO, SG, CL, TN)[99]
-(TR, IL, RO, BG, FO)[93], (MA, PS, MK, MX,
-HR, JO, SG, CL, TN)[99]
-(TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL, TN)[100]
+22.—
+22.—
+22.—
+esente
+esente
+
+KR
+TR, IL
+(TR, IL, SG, KR, LB)[107]
+TR, IL
+TR, IL, KR, LB
 TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
-TN
-(TR, IL)[93]
-TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
-TN
-(TR, IL)[93]
-TR, IL
-(TR, IL, SG)[93]
+TN, KR, LB
 TR, IL
 TR, IL
-TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
-TN
-TR, IL
-TR, IL
-TR, IL, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-(TR, IL)[101], MX, SG
+TR, IL, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, CL, KR
+(TR, IL)[117], MX, SG, KR
 HR
-CL
+CL, KR, LB
 HR, CL
+KR, LB
 HR
-CL
+CL, KR, LB
 IL, BG, HR
-IL, RO, BG, MX, HR
+KR, LB
+IL, RO, BG, MX, HR, KR, LB
 TR
 IL, HR
-CL
-CL
-IL[102], HR
-CL
+CL, KR, LB
+CL, KR, LB
+IL[118], HR
+CL, KR, LB
 RO, HR
-TR, IL, (RO, BG, FO, MA, PS, MK, HR, JO,
-SG, CL, TN)[103]
+KR, LB
+TR, IL, MX, KR, (RO, BG, FO, MA, PS, MK,
+HR, JO, SG, CL, TN, LB)[119]
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+TR, IL, MX, KR
+TR, IL, HR, KR
+(TR, IL, MX, KR)[120], HR
+MX, SG, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 
-[99] per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
-[100] olio di ricino idrogenato («opal-wax»)
-[101] olio dei conciatori (degras)
-[102] petti d’oca, affumicati
-[103] estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati
+[117] olio dei conciatori (degras)
+[118] petti d’oca, affumicati
+[119] estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati
 
 acquatici
 
-23
+[120] zucchero cristallizzato, non lavorato
 
-632.319
+26
 
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-1604. 11 00/
-1605.90 00
-
-esente
-
-MX
-
-esente
-
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
-TR, IL, MX
-TR, IL, HR
-(TR, IL, MX)[104], HR
-MX, SG
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, FO, MA, PS, MK, MX, JO,
-SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, MX, SG
-TR, IL, MX
-TR, IL, MX, SG, CL
-TR, IL, MX, SG
-TR, IL, RO, MX, SG
-TR, IL, MX, SG
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL , TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-
-1701. 11 00
-12 00
-99 99
-1702. 20 20
-50 00
+90 22
+90 23
 90 24
 
-esente
-esente
 esente
 
 1704. 10 10
@@ -3362,9 +3836,17 @@ em
 
 em
 
-9010/90 31
+90 10/90 31
+
+em
+
 90 32
 90 41/90 93
+
+esente
+em
+em
+
 1801. 00 00
 1802. 00 90
 1803. 10 00
@@ -3372,238 +3854,131 @@ em
 1804. 00 00
 1805. 00 00
 1806. 10 10/10 20
+
+esente
+esente
+esente
+esente
+esente
+esente
+em
+
+20 11/20 19
 20 71/90 69
+
+em
+em
+
 1901. 10 11/10 22
+
+em
+
+20 11/20 19
 20 81/20 82
+
+em
+em
+
 20 84/20 89
+
+em
+
 20 91/20 92
+
+em
+
 20 94/20 98
+
+em
+
+90 11/90 19
 90 21/90 22
+
+em
+em
+
+90 31/90 37
 90 41/90 47
+
+em
+em
+
 90 81/90 82
+
+em
+
 90 89
-90 91/90 92
-90 93/90 96
-90 99
-1902. 11 10/40 90
 
 em
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-
-1903. 00 00
-
-1.80
-esente
-em
-
-1904. 10 10
-
-22.—
-22.—
-22.—
-
-41.—
-41.—
-41.—
-
-[104] zucchero cristallizzato, non lavorato
-
-24
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
-Voce di tariffa
-
-Aliquota preferenziale
-applicabile
-
-10 90
-20 00
-30 00
-90 20
-90 90
-1905. 10 10/40 29
-90 25/90 39
-90 40
-
-18.—
-em
-110.—
-esente
-
-90 81/90 89
-2001. 90 11
-90 20
-90 92
-90 98
-
-em
-esente
-esente
-esente
-esente
-
-em
-em
-esente
-
-90 10
-90 21
-90 29
-2003. 10 00
-20 00
-90 00
-2004. 90 11
-90 12
-90 13
-90 18
-90 39
-90 41
-90 42
-90 43
-90 49
-90 69
-
-25.—
-6.50
-
-2.50
-
-10 20
-
-11.50
-
-4.50
-
-6.50
-
-2.50
-esente
-
-11.50
-
-4.50
-esente
-esente
-esente
-20.60
-esente
-esente
-32.50
-32.50
-11.—
-esente
-esente
-45.50
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
-
-[105]
-
-2002. 10 10
 
 632.319
 
-8.40
+Paesi beneficianti (Codice ISO 2)
 
-10.—
-10.—
-6.—
+aliquota
+normale
+meno
 
-14.—
-14.—
+25.70
+18.70
 
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
-CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, MK, MX, JO, SG, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-HR
-(TR, MA)[106], (IL, PS, JO)[62], MK[107]+[106],
-HR
-TR[67]+[107], (MA, MX)[67], (IL, PS)[108]
-TR, IL, BG, MA, MK
-JO
-TR, IL, BG, MA, MK
-JO
-TR, IL, RO, BG, MA, MK
-JO, CL
-TR, IL, BG, MA, MK, MX, JO, SG, CL
-TR, IL, RO, BG, MA, MK, MX
-JO, CL
-MA, MK, MX, SG, CL
-MX, CL
-MA, MK, MX, SG, CL
-MA, MX
-HR
-TR, IL, MA, PS, HR, JO
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-(MA, MK)[109]
-HR
-(MA)[109], MK[109]+[110]
-HR
-TR, IL, MA, MX
-HR, CL
-TR, IL, MA, PS, HR, JO
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-(MA, MK)[109]
-HR
-(MA)[109], MK[109]+[110]
+41.—
+41.—
+41.—
 
-[105] grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
+KR
+KR
+TR, IL, RO, BG, FO, MA, PS, MK, MX, JO,
+SG, CL, TN, KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+MX
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, MX, SG, KR
+TR, IL, MX, KR
+TR, IL, MX, SG, CL, KR
+TR, IL, MX, SG, KR
+TR, IL, RO, MX, SG, KR, LB
+TR, IL, MX, SG, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 
-= Fr. 4.80; altri = em
-
-[106] olive e capperi
-[107] funghi
-[108] pimenti del genere «Capsicum»
-[109] piselli, fagioli e cipolle
-[110] miscugli di pomodori e peperoni «Ajvar»
-
-25
+27
 
 632.319
 
@@ -3614,7 +3989,300 @@ Ordinamento tariffale AELS
 Aliquota preferenziale
 applicabile
 
+90 91/90 92
+
+em
+
+90 93/90 96
+
+em
+
+90 99
+
+esente
+
+1902. 11 10/19 90
+
+em
+
+20 00
+
+em
+
+30 00/40 90
+
+em
+
+1903. 00 00
+1904. 10 10
+
+1.80
+esente
+em
+
+10 90
+
+18.—
+
+20 00
+
+em
+em
+
+30 00
+
+110.—
+
+90 10
+90 20
+
+em
+em
+esente
+
+90 90
+
+[122]
+
+1905. 10 10/40 29
+
+em
+
+90 25/90 39
+
+em
+
+90 40
+
+esente
+
+90 71/90 79
+90 81/90 89
+
+em
+em
+
+2001. 90 11
+90 20
+
+esente
+esente
+
+90 92
+
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR[121], LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN, LB
+TR, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+LB
+KR
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN, KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, MK, MX, JO, SG, CL, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+HR
+
+[121] contenenti, in peso, 20 % o meno di salsiccia, carne, frattaglie, sangue o combinazioni di
+
+tali prodotti
+
+[122] grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
+
+= Fr. 4.80; altri = em
+
+28
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+90 98
+
+2002. 10 10
+10 20
+90 10
+90 21
+90 29
+2003. 10 00
+20 00
+90 00
+2004. 10 12
+10 14
+10 92
+10 94
+90 11
+90 12
+90 13
+90 18
+90 39
+90 41
+90 42
+90 43
+90 49
+90 69
 2005. 20 11/20 12
+
+2.50
+4.50
+2.50
+esente
+esente
+4.50
+esente
+esente
+esente
+esente
+em
+em
+em
+em
+20.60
+esente
+esente
+em
+32.50
+32.50
+11.—
+20.60
+esente
+esente
+em
+45.50
+45.50
+em
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+esente
+17.50
+
+632.319
+
+25.—
+6.50
+11.50
+6.50
+
+11.50
+
+8.40
+
+10.—
+10.—
+6.—
+
+14.—
+14.—
+
+(TR, MA)[123], (IL, PS, JO)[71], MK[124] + [123],
+HR
+TR[78] + [124], (MA, MX)[78], (IL, PS)[125]
+KR[78]
+TR, IL, BG, MA, MK
+JO
+TR, IL, BG, MA, MK
+JO
+TR, IL, RO, BG, MA, MK
+JO, CL
+KR
+TR, IL, BG, MA, MK, MX, JO, SG, CL, KR
+TR, IL, RO, BG, MA, MK, MX
+JO, CL
+KR
+MA, MK, MX, SG, CL, KR
+MX, CL, KR
+MA, MK, MX, SG, CL, KR
+KR
+KR
+KR
+KR
+MA, MX
+HR, KR
+TR, IL, MA, PS, HR, JO, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR
+LB
+(MA, MK)[126]
+HR, KR
+(MA)[126], MK[126] + [127]
+HR, KR
+TR, IL, MA, MX
+HR, CL
+KR
+TR, IL, MA, PS, HR, JO, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR
+LB
+(MA, MK)[126]
+HR, KR
+(MA)[126], MK[126] + [127]
+HR, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+
+[123] olive e capperi
+[124] funghi
+[125] pimenti del genere «Capsicum»
+[126] piselli, fagioli e cipolle
+[127] miscugli di pomodori e peperoni «Ajvar»
+
+29
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
 40 90
 51 90
 60 90
@@ -3627,22 +4295,9 @@ applicabile
 2006. 00 10
 00 20
 00 80
-
-45.50
-em
-
-8.—
-esente
-esente
-esente
-17.50
-17.50
-24.50
-24.50
-esente
-
-9.50
 2007. 10 00
+91 10
+91 20
 99 11
 99 19
 99 21
@@ -3653,26 +4308,6 @@ esente
 19 90
 20 00
 30 10
-80 00
-
-esente
-esente
-esente
-esente
-em
-esente
-esente
-3.50
-esente
-5.50
-
-91 00
-
-esente
-
-92 11
-
-esente
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -3680,6 +4315,34 @@ aliquota
 normale
 meno
 
+45.50
+8.—
+9.80
+esente
+esente
+esente
+17.50
+17.50
+24.50
+24.50
+esente
+esente
+esente
+9.50
+em
+esente
+em
+esente
+esente
+em
+em
+em
+esente
+esente
+3.50
+esente
+5.50
+
 14.—
 14.—
 6.—
@@ -3688,73 +4351,74 @@ meno
 25.—
 35.—
 35.—
-22.50
-9.—
-22.50
-9.—
 
+22.50
 9.—
+22.50
+
 44.—
 7.50
 10.—
 12.50
-6.—
 
-HR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
 MA, MK
 MA, MK, MX
+KR
 TR, IL, MA, MX
 CL
-TR, IL, MA, PS, HR, JO, CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+KR
+TR, IL, MA, PS, HR, JO, CL, KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 MX
-(TR, IL, PS, MK)[111], MA[112], MX[67]
-HR
-(TR, IL)[111], MA[112], MK[110]+[111]
-HR
-(TR, IL, PS, MK)[111], MA[112], MX[67]
-HR
-(TR, IL)[111], MA[112], MK[110]+[111], MX[67]
-HR
-TR, IL, MA, MK, MX, SG, CL
+(TR, IL, PS, MK)[128], MA[129], MX[78]
+HR, KR[129], LB[78]
+(TR, IL)[128], MA[129], MK[127] + [128]
+HR, KR[129], LB[78]
+(TR, IL, PS, MK)[128], MA[129], MX[78]
+HR, KR[129], LB[78]
+(TR, IL)[128], MA[129], MK[127] + [128], MX[78]
+HR, KR[129], LB[78]
+KR[130]
+TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA, MK
-(TR, IL)[113]
-IL[84], (MA, MK)[114]
-JO[84]
-(TR, IL)[113]
-(TR, IL, CL)[87]
-TR, IL, MK, JO, SG, CL
-TR[115], JO
-TR, IL, MK, JO, SG, CL
-(TR, IL)[113]
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+KR
+(TR, IL)[131]
+IL[97], (MA, MK)[132]
+(JO, KR) [97]
+TR, IL, PS, CL, KR, LB
+KR
+KR
+TR, IL, PS, MK, JO, SG, CL, KR, LB
+TR, JO, KR, LB
+TR, IL, PS, MK, JO, SG, CL, KR, LB
+TR, IL, PS, KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 MX
-TR, IL, MA, MK, MX, SG, CL
-TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA, MK)[116], MX
-CL
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+(TR, IL, MA, MK)[133], MX
+CL, KR, LB
 TR, IL, MA, MX
-MK, SG, CL
+MK, SG, CL, KR, LB
 IL, MA, MK, MX
-CL
-MA, MK, MX
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
-CL, TN
-TR, IL, MA[117], MK, MX, SG, CL
+CL, KR, LB
 
-[111] pimenti del genere «Capsicum», capperi e carciofi
-[112] pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri
+[128] pimenti del genere «Capsicum», capperi e carciofi
+[129] pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri
 
 ortaggi o legumi)
 
-[113] ananassi
-[114] diversi dalle mele e dalle pere
-[115] pasta di castagne e di nocciole
-[116] nocciole, pistacchi
-[117] non contenenti cuori di palma
+[130] cavoli o rafano fermentati, conditi (cosiddetti «Kimchi»), condizionati per la vendita al
 
-26
+minuto
+
+[131] ananassi
+[132] diversi dalle mele e dalle pere
+[133] nocciole, pistacchi
+
+30
 
 Dazio per le merci nel traffico con gli Stati con cui esistono
 accordi di libero scambio (escluse l’AELS e la CE)
@@ -3763,31 +4427,37 @@ Voce di tariffa
 Aliquota preferenziale
 applicabile
 
+80 00
+91 00
+
+19.50
+esente
+
+92 11
 92 99
-99 11
-99 19
 
 esente
 
+99 11
+99 19
 99 96
 99 97
 
+13.—
+esente
+20.—
 esente
 
-99 98
 2009. 11 10
+
+em
+esente
+
 11 20
-
-esente
-esente
-
 12 10
 12 20
 19 30
 19 40
-
-esente
-
 21 20
 29 10
 29 20
@@ -3801,9 +4471,23 @@ esente
 49 20
 50 00
 
-35.—
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+8.—
 esente
 
+99 98
+
+632.319
+
+35.—
+esente
+35.—
+esente
 35.—
 35.—
 esente
@@ -3817,43 +4501,15 @@ esente
 esente
 4.—
 esente
-50.—
 
-69 10
-80 10
-80 81
-80 89
-
-esente
-esente
-
-80 98
-80 99
-
-esente
-esente
-
-90 11
-90 29
-90 61
-90 69
-
-esente
-esente
-
-632.319
-
-Paesi beneficianti (Codice ISO 2)
-
-aliquota
-normale
-meno
+6.—
 
 20.—
 5.—
 6.—
 6.—
 5.—
+
 14.—
 14.—
 14.—
@@ -3867,67 +4523,61 @@ meno
 28.—
 10.—
 
-4.—
-5.60
-14.—
-4.—
-4.—
-
-TR, IL, MA[117], MK
-TR, IL, MA, MK, MX, SG, CL
+MA, MK, MX
+KR
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN, KR, LB
+TR, IL, MA[134], MK, MX, SG, CL, KR, LB
+TR, IL, MA[134], MK
+KR
+TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA, MK
-(TR, IL)[118]
-TR, IL, MA, MK, MX, SG, CL
+(TR, IL)[135]
+KR
+TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA
 MK
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-(TR, IL, MA, PS, JO, SG)[119], MX, CL
-(IL, MA, PS)[119], MX
-JO[119]
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR
+LB
+(TR, IL, MA, PS, JO, SG, KR)[136], MX, CL,
+LB
+(IL, MA, PS)[136], MX
+(JO, KR)[136], LB
+MX, LB
 MX
+KR[136], LB
+TR, IL, MA, PS, MX, JO, SG, CL KR, LB
+(IL, MA, PS)[136], MX
+(JO, KR)[136], LB
 MX
-TR, IL, MA, PS, MX, JO, SG, CL
-(IL, MA, PS)[119], MX
-JO[119]
+JO, KR, LB
+TR, IL, MA, MX, JO, SG, KR, LB
+(IL, MA)[136], MX
+JO, KR, LB
+MA, MX, SG, CL, KR, LB
 MX
-JO
-TR, IL, MA, MX, JO, SG
-(IL, MA)[119], MX
-JO
-MA, MX, SG, CL
-MX
-TR, IL, MA, MX, CL
+TR, IL, MA, MX, CL, KR, LB
 TR, IL, MA, MX
-JO
+JO, KR, LB
 TR, IL, MA
-MX, SG, CL
+MX, SG, CL, KR, LB
 TR, IL, MA
-MX, CL
+MX, CL, KR, LB
 TR, IL, MA
-MX, SG, CL
+MX, SG, CL, KR, LB
 TR, IL, MA
-MX, CL
+MX, CL, KR, LB
 IL, BG, MA, MK
 JO
-MX
-TR, IL, BG, MA, PS, MK, CL
-MA, MK, MX
-TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)[120]
-MK, MX
-TR, IL, MA, MK, MX, SG, CL
-(TR, IL, MA)[120]
-MK, MX
-MA, MK
-MA, MK, MX
-TR, IL, MK, MX, SG, CL
-(TR, IL)[121], MX
+MX, KR, LB
 
-[118] banane
-[119] concentrati
-[120] di datteri
+[134] non contenenti cuori di palma
+[135] banane
+[136] concentrati
 
-27
+31
 
 632.319
 
@@ -3938,6 +4588,40 @@ Ordinamento tariffale AELS
 Aliquota preferenziale
 applicabile
 
+69 10
+80 10
+
+50.—
+
+80 81
+
+10.—
+esente
+
+80 89
+
+esente
+
+80 98
+80 99
+
+14.40
+esente
+esente
+
+90 11
+90 29
+
+45.50
+16.—
+
+90 61
+90 69
+
+13.—
+esente
+esente
+
 90 98
 90 99
 
@@ -3946,34 +4630,132 @@ esente
 
 2101. 11 00
 
+12 91
+
 esente
 150. —
 127.50
 150.—
 127.50
+em
 esente
 150. —
 127.50
-em
-esente
-esente
 esente
 em
+
+12 99
+
 esente
+
+20 11
+20 19
+20 91
+
+esente
+em
+esente
+em
+
+20 99
+
+esente
+
+30 00
+
+esente
+
+2102. 10 91
+10 99
+20 11
+
 esente
 
 12 11
 12 19
-12 91
-12 99
-20 11
-20 19
-20 91
-20 99
-30 00
-2102. 10 91
-10 99
-20 11
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
+4.—
+
+5.60
+
+14.—
+4.—
+4.—
+
+5.60
+14.—
+
+10.—
+6.—
+
+TR, IL, BG, MA, PS, MK, CL, KR, LB
+MA, MK, MX
+KR, LB
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+(TR, IL, MA)[137]
+MK, MX
+LB
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+(TR, IL, MA)[137]
+MK, MX
+LB
+MA, MK
+KR, LB
+MA, MK, MX
+KR, LB
+TR, IL, MK, MX, SG, CL, KR, LB
+(TR, IL)[138], MX, KR, LB
+MK
+TR, IL, MK, MX, SG, CL, KR, LB
+(TR, IL)[138], MX, KR, LB
+MK
+TR, KR
+IL
+CL
+TR, IL
+CL
+KR
+TR
+IL
+CL
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, MX, SG, CL
+KR
+TR, IL, MX, SG, CL, KR
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
+TN, LB)[139], KR
+TR, IL, HR
+TR, IL, MK, MX, HR, SG, CL, KR
+(TR, IL, RO, BG)[140]
+
+[137] di datteri
+[138] a base di ananassi
+[139] diversi dalla cicoria torrefatta e i suoi estratti, essenze e concentrati
+[140] lieviti naturali, morti
+
+32
+
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
 20 19
 
 esente
@@ -3993,37 +4775,84 @@ esente
 esente
 esente
 
-esente
-
 2104. 10 00
 
 esente
 
 20 00
 2105. 00 10
-00 20
-00 30
-00 40
-00 51
-00 52
-00 53
-2106. 10 11
-10 19
-90 10
-90 21/90 23
 
 esente
 em
 em
+
+00 20
+
 em
+
+00 30
+
 em
+
+00 40
+
 em
+
+00 51
+
 em
+
+00 52
+
 em
+
+00 53
+
+em
+
+2106. 10 11
+
+em
+
+10 19
+
+esente
+
+90 10
+90 21/90 22
+
+esente
+em
+
+90 23
+
+em
+
+90 24
+
+esente
+
+90 29
+90 30
+
+90 50
+90 60/90 96
+
+esente
+20.—
+esente
 em
 esente
-esente
 em
+em
+
+90 99
+
+esente
+
+90 40
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -4031,85 +4860,84 @@ aliquota
 normale
 meno
 
-5.60
-14.—
-
-10.—
-6.—
-
 5.—
 
-MK
-TR, IL, MK, MX, SG, CL
-(TR, IL)[121], MX
-MK
-TR
-IL
-CL
-TR, IL
-CL
-TR
-IL
-CL
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, MX, SG, CL
-TR, IL, MX, SG, CL
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN
 TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
-TN)[122]
+TN, LB)[140], KR
+TR, KR
+TR, MX, CL, KR
+TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB
 TR, IL, HR
-TR, IL, MK, MX, HR, SG, CL
-(TR, IL, RO, BG)[123]
-TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
-TN)[123]
-TR
-TR, MX, CL
+TR, IL, MK, HR, SG, CL, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
-TR, IL, HR
-TR, IL, MK, HR, SG, CL
+SG, CL, TN, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
-MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+SG, CL, TN, KR, LB
+MX, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR[141], LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR[141]
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, KR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN, LB
+TR, KR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, MX, KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN, KR, LB
 
-[121] a base di ananassi
-[122] diversi dalla cicoria torrefatta e i suoi estratti, essenze e concentrati
-[123] lieviti naturali, morti
+[141] diversi dagli sciroppi di zucchero colorati o aromatizzati
 
-28
+33
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
-90 24
-90 29
-90 30
-90 40
-90 60/90 96
-90 99
 2201. 10 00
 90 00
 2202. 10 00
+
+esente
+esente
+2.—
+
 90 90
+
+esente
+2.—
+
 2203. 00 10
 00 20
 00 31
@@ -4119,11 +4947,6 @@ applicabile
 29 50
 
 esente
-esente
-2.—
-esente
-2.—
-esente
 6.—
 esente
 3.50
@@ -4132,15 +4955,18 @@ esente
 esente
 8.—
 esente
-
+65.—
 7.50
 
+30 00
 2205. 10 10/90 20
 
 7.50
 8.—
 esente
+esente
 
+2206. 00 90
 2207. 10 00
 20 00
 2208. 20 11
@@ -4151,6 +4977,7 @@ esente
 40 10/40 20
 50 11
 50 19
+50 21/50 29
 60 10/60 20
 70 00
 
@@ -4166,6 +4993,8 @@ esente
 esente
 esente
 esente
+esente
+esente
 
 90 10
 
@@ -4177,83 +5006,65 @@ aliquota
 normale
 meno
 
-esente
-esente
-20.—
-esente
-em
-esente
-em
-esente
-
-65.—
-
-632.319
-
 26.—
 17.50
 15.00
 17.50
 
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR
-IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR
-IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
-CL, TN
-TR, IL, FO, MA, MK, MX, SG
-TR, IL, FO, MA, MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR[124], MX
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR[125]
-IL, RO, BG, MA, PS, MK, SG, CL, TN
-TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL, TN
-TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL, TN
-TR, MX, FO
-IL, RO, BG, MA, PS, MK, SG, CL, TN
-TR, MX, FO
+TR, IL, FO, MA, MK, MX, SG, KR, LB
+TR, IL, FO, MA, MX, KR, LB
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+LB
+TR[142], MX, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+LB
+TR[143], KR
+IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
+TR, MX, FO, KR
+IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
+TR, MX, FO, KR
+IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
+TR, MX, FO, KR
+IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
+TR, MX, FO, KR
 TR, IL, BG, MA, MK
-HR, TN
+HR, TN, KR
 IL, RO, BG, MA, MK
-HR, TN
+HR, TN, KR
 TR, IL, RO, BG
 MA, MK
 HR
-TN
+TN, KR
+KR
 TR, IL, RO, BG, MA, PS, MK, MX, SG, CL,
-TN
+TN, KR, LB
+KR[144]
 IL, MA, MX, HR, SG, CL, TR
-IL, MA, MX, HR, SG, CL, TR
-TR, CL
-TR
-TR, CL
-TR
-TR
-TR, MX
-TR
-TR, CL
-TR, HR, SG, CL
-(IL, RO, BG, MA, PS, MK, SG, TN)[126], HR,
-TR, MX, CL
-MX, HR, SG, CL
+IL, MA, MX, HR, SG, CL, TR, KR
+TR, CL, KR, LB
+TR, KR
+TR, CL, KR, LB
+TR, KR
+TR, KR
+TR, MX, KR
+TR, KR
+TR, CL, KR
+TR, KR
+TR, HR, SG, CL, KR, LB
+(IL, RO, BG, MA, PS, MK, SG, TN, LB)[145],
+HR, TR, MX, CL, KR
+MX, HR, SG, CL, TR, KR, LB
 
-[124] nei limiti di un contingente doganale annuo di 1 925 000 litri
-[125] nei limiti di un contingente doganale annuo di 715 000 litri
-[126] zuccherati o contenenti uova
+[142] nei limiti di un contingente doganale annuo di 1 925 000 litri l
+[143] nei limiti di un contingente doganale annuo di 715 000 litri
+[144] bevande fermentate, di riso: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
+[145] zuccherati o contenenti uova
 
-29
+34
 
-632.319
-
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
 Voce di tariffa
-
-Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
@@ -4261,20 +5072,16 @@ applicabile
 90 21
 
 22.—
+12.—
+esente
+30.—
 esente
 
 29.—
 
-[127]
-
-90 22
-
-30.—
-esente
-
 40.—
 
-[128]
+[147]
 
 90 99
 
@@ -4345,74 +5152,87 @@ aliquota
 normale
 meno
 
-esente
-esente
+[146]
 
-[127] 1.2.2005 – 31.1.2006 = 27.30;
+90 22
+
+632.319
+
+esente
+esente
 
 7.50
 7.50
 
 CL
 HR
+LB
 MX
-TR
+TR, KR
 CL
-HR
+HR, LB
 MX
-TR
-TR, CL[129]
-(IL, RO, BG, MA, PS, MK, SG, CL, TN)[130],
-HR
-TR
+TR, KR
+TR, CL[148], KR
+(IL, RO, BG, MA, PS, MK, SG, CL, TN,
+LB)[149], HR
+TR, KR
 (TR, IL, RO, BG, FO, MA, PS, MK, HR, JO,
-TN)[39], MX, SG, CL
+TN, LB)[47], MX, SG, CL, KR
 RO, BG, FO, MA, PS, MK, HR, JO, SG, CL,
-TN
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-MX, SG
-MX, CL
-MX, SG
-TR, IL, MX, SG
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX, SG
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX
-TR, IL, MX, SG
-TR, IL, MX, SG
-MX, CL
-MX
+TN, KR, LB
+TR, IL, MX, KR
+TR, IL, MX, KR
+TR, IL, MX, KR
+TR, IL, MX, KR
+TR, IL, MX, KR
+MX, SG, KR
+MX, CL, KR, LB
+MX, SG, KR
+TR, IL, MX, SG, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, SG, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, KR, LB
+TR, IL, MX, SG, KR, LB
+TR, IL, MX, SG, KR, LB
+MX, CL, KR
+MX, KR
 TR, IL
 TR, IL
-IL, RO, BG, FO, MX, SG
-MX, SG
+IL, RO, BG, FO, MX, SG, KR
+MX, SG, KR
 
-1.2.2006 – 31.1.2007 = 13.70;
+[146] 1.2.2006 – 31.1.2007 = 13.70;
+
 1.2.2007 = esente
-[128] 1.2.2005 – 31.1.2006 = 46.70;
-1.2.2006 – 31.1.2007 = 23.30;
+
+[147] 1.2.2006 – 31.1.2007 = 23.30;
+
 1.2.2007 = esente
-[129] non contenenti zucchero o uova
-[130] bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
 
-30
+[148] non contenenti zucchero o uova
+[149] bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
 
-Dazio per le merci nel traffico con gli Stati con cui esistono
-accordi di libero scambio (escluse l’AELS e la CE)
+35
+
+632.319
+
 Voce di tariffa
+
+Ordinamento tariffale AELS
 
 Aliquota preferenziale
 applicabile
 
 90 49
+
+esente
+
 90 90
 2401. 10 10
 20 10
@@ -4420,9 +5240,17 @@ applicabile
 2402. 10 00
 20 20
 2403. 10 00
+91 00
+99 10
+99 20
 99 30
 2501. 00 10/
 2904. 90 90
+
+esente
+esente
+esente
+esente
 
 esente
 
@@ -4447,6 +5275,13 @@ esente
 90 91
 3502. 11 10
 
+esente
+esente
+esente
+esente
+esente
+esente
+
 19 10
 
 290.—
@@ -4456,24 +5291,60 @@ esente
 esente
 
 19 90
+esente
 
-(MA, PS, MK, MX, HR, JO, SG, CL, TN)[131]
-MX, SG, CL
-TR, IL, BG, MX, SG
-TR, IL, BG, MX, SG, CL
-TR, IL, BG, MX, SG
+90 00
+
+esente
+
+3503. 00 00/
+3504. 00 00
+
+esente
+
+3505. 10 90
+
+esente
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+[153]
+
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+
+[153]
+
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+[153]
+
+80.—
+
+20 00
+
+(MA, PS, MK, MX, HR, JO, SG, CL, TN, KR,
+LB)[150]
+MX, SG, CL, KR
+TR, IL, BG, MX, SG, KR, LB
+TR, IL, BG, MX, SG, CL, KR, LB
+TR, IL, BG, MX, SG, KR, LB
 MX
-TR[132]
-TR[133]
-SG
+TR[151]
+TR[152]
+KR
+KR
+KR
+SG, KR
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
-MX, HR, TN
+MX, HR, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 
 4. —
 15.—
@@ -4486,85 +5357,40 @@ aliquota
 normale
 meno
 
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
 
-632.319
+[153]
 
-80.—
-
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
-TR, IL, RO, BG, FO, MA, PS, MK, JO
-TR, IL, RO, BG, FO, MA, PS, MK, JO
 (TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[134]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[134]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[134]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[134]
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[134], CL, TN
+SG)[153], CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
-TN
-
-20 00
-
-esente
-
-90 00
-
-esente
-
-3503. 00 00/
-3504. 00 00
-
-esente
-
+TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
+CL, TN, LB
 
-3505. 1090
+[150] «solubles» di pesci
+[151] nei limiti di un contingente doganale annuo di 13 310 kg netti
+[152] nei limiti di un contingente doganale annuo di 5 445 kg netti
+[153] non atte o rese inadatte all’alimentazione umana
 
-esente
+36
 
-2090
+Dazio per le merci nel traffico con gli Stati con cui esistono
+accordi di libero scambio (escluse l’AELS e la CE)
+Voce di tariffa
+
+Aliquota preferenziale
+applicabile
+
+20 90
 
 esente
 
 3506. 10 00/91 90
 
 esente
-
-TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
-CL, TN
-TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
-CL, TN
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-
-[131] «solubles» di pesci
-[132] nei limiti di un contingente doganale annuo di 13 310 kg netti
-[133] nei limiti di un contingente doganale annuo di 5 445 kg netti
-[134] non atte o rese inadatte all’alimentazione umana
-
-31
-
-632.319
-
-Voce di tariffa
-
-Ordinamento tariffale AELS
-
-Aliquota preferenziale
-applicabile
 
 99 10
 99 90
@@ -4624,33 +5450,30 @@ esente
 
 esente
 
-9010
+90 10
 
 esente
 
-9090
+90 90
 
 esente
 
 3901. 10 00/
-4421.9000
-4501. 10 00/9090
+4421. 90 00
+4501. 10 00/90 90
 
 esente
 
 4502. 00 00/
-5212.2500
+5212. 25 00
 5301. 10 00/
-5302.9000
-5303. 10 00/
-9706. 00 00
-
-32
+5302. 90 00
 
 esente
 esente
 esente
-esente
+
+632.319
 
 Paesi beneficianti (Codice ISO 2)
 
@@ -4658,10 +5481,13 @@ aliquota
 normale
 meno
 
-JO, SG, CL, TN
-TR, IL, RO, BG, FO, MA, PS
+TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
+CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, KR
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
 
 4.50
 
@@ -4672,46 +5498,71 @@ JO, SG, CL, TN
 –.50
 
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL
 TR, IL
-MK, HR, JO, SG, CL, TN
+MK, HR, JO, SG, CL, TN, KR, LB
 TR, IL
-TR, IL, MK, HR, JO, SG, CL, TN
+TR, IL, MK, HR, JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR
 TR, IL
-TR, IL, MK, HR, JO, SG, CL, TN
-TR, IL, MK, HR, JO, SG, CL, TN
-TR, IL, RO, BG, FO, MA, PS
+TR, IL, MK, HR, JO, SG, CL, TN, KR, LB
+TR, IL, MK, HR, JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, KR
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
-TR, IL, RO, BG, FO, MA, PS
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, KR
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL
+JO, SG, CL, KR
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
+SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
-SG, CL, TN
+SG, CL, TN, KR, LB
+
+37
+
+632.319
+
+Voce di tariffa
+
+Ordinamento tariffale AELS
+
+Aliquota preferenziale
+applicabile
+
+5303. 10 00/
+9706. 00 00
+
+38
+
+esente
+
+Paesi beneficianti (Codice ISO 2)
+
+aliquota
+normale
+meno
+
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN
+JO, SG, CL, TN, KR, LB
 
 632.319
 
@@ -4767,10 +5618,10 @@ esente
 esente
 esente
 
-33
+39
 
 632.319
 
-34
+40
 
 Ordinamento tariffale AELS
