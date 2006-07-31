@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/677"
 title: "Ordonnance générale du 8 septembre 2004 sur les émoluments (OGEmol)"
 short: "OGEmol"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20050101-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -245,8 +245,8 @@ Art. 15
 
 Modification du droit en vigueur
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération2
-est modifiée comme suit:
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération2 est modifiée
+comme suit:
 Art. 41
 ...
 Art. 16
@@ -265,4 +265,6 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 4
 
-RS 611.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043,
+1999 1167 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537.
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
