@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule und den Kindergarten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/90900/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/90901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Dienstleistungen
 
 nuar 2006.
 
-1/2006
+2/2006
 
 1
 
@@ -104,7 +104,7 @@ nuar 2006.
 
 2
 
-1/2006
+2/2006
 
 Volksschule und Kindergarten - RRV
 
@@ -136,10 +136,6 @@ Der Unterricht wird regelmässig besucht und beurteilt. Es besteht ein
 Konzept für die Besuche und die Beurteilung mittels anerkannter Methoden.
 3
 Das Departement kann die Durchführung von standardisierten Beurteilungstests obligatorisch erklären.
-§ 6b 1)
-Die Schulgemeinden
-1. haben eine Planung der Qualitätssicherung und -entwicklung für Organisation, Führung und Unterricht, die sich auf die Gemeindeebene
-und die Schuleinheiten bezieht,
 
 411.111
 
@@ -149,29 +145,29 @@ Schulleitungspensum
 
 Unterricht
 
-Qualitätssorge
-
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
 
-1/2006
+2/2006
 
 3
 
 411.111
 
-Volksschule und Kindergarten - RRV
-
-2.
-3.
+Qualitätssorge
 
 Weitere
 Qualitätsvorgaben
 
-evaluieren ihre Organisation, die Führung sowie den Unterricht regelmässig intern und lassen sie regelmässig kantonal evaluieren und
-sorgen für die Umsetzung der Planung, Konzepte und Regelungen.
+Volksschule und Kindergarten - RRV
 
+§ 6b 1)
+Die Schulgemeinden
+1. haben eine Planung der Qualitätssicherung und -entwicklung für Organisation, Führung und Unterricht, die sich auf die Gemeindeebene
+und die Schuleinheiten bezieht,
+2. evaluieren ihre Organisation, die Führung sowie den Unterricht regelmässig intern und lassen sie regelmässig kantonal evaluieren und
+3. sorgen für die Umsetzung der Planung, Konzepte und Regelungen.
 § 6c 1)
 Das Departement kann die weiteren Qualitätsvorgaben zu Schulorganisation, Unterricht, Qualitätsentwicklung und Personal- sowie pädagogischer Führung im Rahmen einer Richtlinie regeln.
 
@@ -179,8 +175,6 @@ III. Klassenbestände
 Richtgrösse
 
 Maximalgrösse
-
-Minimalgrösse
 
 § 7
 Pro Abteilung sind folgende Schülerzahlen anzustreben:
@@ -195,40 +189,40 @@ Eine Abteilung darf auf die Dauer folgende Schülerzahlen nicht überschreiten:
 1. Kindergarten 24;
 2. Regelklasse 28;
 3. Einschulungsklasse 16;
-4. Sonderklasse 14;
-5. Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Regelklassen 16;
-6. Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Sonderklassen 10.
-§ 9
-Eine Abteilung darf auf die Dauer folgende Schülerzahlen nicht unterschreiten:
+
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
 
 4
 
-1/2006
+2/2006
 
 Volksschule und Kindergarten - RRV
 
-1.
-2.
-3.
 4.
 5.
 6.
 
 411.111
 
-Kindergarten 10;
-Regelklasse 14;
-Einschulungsklasse 8;
-Sonderklasse 8;
-Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Regelklassen 8;
-Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Sonderklassen 5.
+Sonderklasse 14;
+Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Regelklassen 16;
+Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Sonderklassen 10.
 
+§ 9
+Eine Abteilung darf auf die Dauer folgende Schülerzahlen nicht unterschreiten:
+1. Kindergarten 10;
+2. Regelklasse 14;
+3. Einschulungsklasse 8;
+4. Sonderklasse 8;
+5. Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Regelklassen 8;
+6. Werk-, Textilarbeit/Werk- oder Hauswirtschaftsunterricht an Sonderklassen 5.
 § 10
 Aus wichtigen Gründen kann das Departement in Abweichung der §§ 8
 und 9 höhere oder niedrigere Schülerzahlen bewilligen.
+
+Minimalgrösse
 
 Ausnahmen
 
@@ -243,33 +237,23 @@ pro Woche können in die ordentliche Unterrichtszeit integriert werden.
 Er kann unentgeltlich in Räumlichkeiten der Schulträger abgehalten
 werden. Die übrigen Kosten gehen zu Lasten der Landeskirchen.
 
+2/2006
+
 Begriff
 
 Organisation,
 Kosten
 
-V. Besondere Bestimmungen zu den Schulstufen und
-Schultypen
-§ 13 1)
-1
-Die Kinder besuchen den Kindergarten während 20 bis 24 Lektionen à
-45 Minuten. Die Lektionen sind gleichmässig auf die Wochentage zu verteilen.
-2
-Die Kinder im ersten Kindergartenjahr werden in der Regel während 20
-Lektionen, die anderen während 24 Lektionen unterrichtet.
-
-Unterrichtspensum im
-Kindergarten
-
-1) Fassung gemäss RRV vom 2. März 2004, in Kraft gesetzt auf den 1. August
-
-2004.
-
-1/2006
-
 5
 
 411.111
+
+Volksschule und Kindergarten - RRV
+
+V. Besondere Bestimmungen zu den Schulstufen und
+Schultypen
+Unterrichtspensum im
+Kindergarten
 
 Vorverlegung des
 Schuleintritts
@@ -277,26 +261,23 @@ Schuleintritts
 Hinausschieben
 des Schuleintrittsalters
 
-Berücksichtigung
-der örtlichen
-Situation
-
-Überspringen
-einer Klasse
-
-Volksschule und Kindergarten - RRV
-
+§ 13 1)
+1
+Die Kinder besuchen den Kindergarten während 20 bis 24 Lektionen à
+45 Minuten. Die Lektionen sind gleichmässig auf die Wochentage zu verteilen.
+2
+Die Kinder im ersten Kindergartenjahr werden in der Regel während 20
+Lektionen, die anderen während 24 Lektionen unterrichtet.
 § 14
+1
 Eine Vorverlegung des Schuleintrittsalters ist möglich, wenn ein Kind
 aussergewöhnlich begabt ist und erwartet werden kann, dass es die
 Anforderungen der Schule ohne Probleme sehr gut erfüllen wird, dies die
 Eltern und die Kindergärtnerin sowie allenfalls weitere Personen aufgrund
 ihrer Beobachtungen belegen können.
 2
-Die Schulbehörde 1) holt ein Gutachten des Pädagogisch-psychologischen Dienstes 1) ein, wenn Zweifel bestehen, ob ein Kind die Anforderungen gemäss Absatz 1 erfüllt. Ein Gutachten ist in der Regel einzuholen, wenn der Geburtstag eines Kindes mehr als drei Monate vom
+Die Schulbehörde 2) holt ein Gutachten des Pädagogisch-psychologischen Dienstes 2) ein, wenn Zweifel bestehen, ob ein Kind die Anforderungen gemäss Absatz 1 erfüllt. Ein Gutachten ist in der Regel einzuholen, wenn der Geburtstag eines Kindes mehr als drei Monate vom
 Stichdatum abweicht.
-1
-
 § 15
 1
 Der Schuleintritt kann um ein Jahr hinausgeschoben werden, wenn ein
@@ -304,8 +285,23 @@ Kind nach Beurteilung der Eltern oder der Kindergärtnerin noch nicht
 schulfähig ist.
 2
 Weicht der Geburtstag weniger als neun Monate vom Stichdatum ab, ist
-in der Regel ein Gutachten des Pädagogisch-psychologischen Dienstes 1)
+in der Regel ein Gutachten des Pädagogisch-psychologischen Dienstes 2)
 einzuholen.
+
+1) Fassung gemäss RRV vom 2. März 2004, in Kraft gesetzt auf den 1. August
+
+2004.
+
+2) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2006.
+
+6
+
+2/2006
+
+Volksschule und Kindergarten - RRV
+
 § 16
 Die Schulbehörde 1) kann beim Entscheid über das Vor- oder Hinausschieben des Schuleintrittsalters die Erfordernisse der Schulorganisation
 berücksichtigen.
@@ -317,17 +313,6 @@ sich problemlos in eine höhere Klasse integrieren kann und auch in dieser
 sehr gute Leistungen erbringen wird.
 2
 Das soziale Umfeld ist beim Entscheid mitzuberücksichtigen.
-
-1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2006.
-
-6
-
-1/2006
-
-Volksschule und Kindergarten - RRV
-
 § 18 1)
 1
 Die Klassenlehrkraft stellt der aufnehmenden Schulgemeinde aufgrund
@@ -348,27 +333,22 @@ Zuteilung in Fächern mit Niveauführung, mit denen erst in der Sekundarschule b
 Die Niveaugruppen sind typenübergreifend, das heisst unter Einbezug des
 ganzen Leistungsspektrums der Sekundarschule, zusammenzustellen.
 § 18b 1)
+1
 Für Wechsel von Niveau, Typ und Leistungszug in der Sekundarschule
 gilt § 18 Absatz 1 sinngemäss.
 2
 Wechsel können auf den Beginn jedes Semesters vorgenommen werden.
 Im Einverständnis mit den Erziehungsberechtigten können sie auch zu
 anderen Zeitpunkten erfolgen.
-3
-Das Departement erlässt ergänzende Bestimmungen zur Promotion und
-zu Wechseln.
-1
-
-§ 18c 1)
-In der Sekundarschule kann auf eine äussere Typengliederung oder eine
-Niveauführung verzichtet werden, wenn
-1. in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt
-wird;
-2. der Unterricht in den Fächern Deutsch, Französisch, Englisch,
-Mathematik und Realien, soweit sie von einem Verzicht betroffen
-sind, mit mindestens zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird;
 
 411.111
+
+Berücksichtigung
+der örtlichen
+Situation
+
+Überspringen
+einer Klasse
 
 Übertritt in die
 Sekundarschule
@@ -379,15 +359,11 @@ in der Sekundarschule
 Wechsel in der
 Sekundarschule
 
-Hoher Grad an
-innerer Differenzierung in der
-Sekundarschule
-
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
 
-1/2006
+2/2006
 
 7
 
@@ -395,29 +371,31 @@ nuar 2006.
 
 Volksschule und Kindergarten - RRV
 
-3.
-4.
+3
+Das Departement erlässt ergänzende Bestimmungen zur Promotion und
+zu Wechseln.
 
-10. Schuljahr
+Hoher Grad an
+innerer Differenzierung in der
+Sekundarschule
 
-die Zugehörigkeit zu einem Leistungszug für die in Ziffer 2 genannten Fächer mindestens auf jeden Zeugniszeitpunkt hin festgestellt
+§ 18c 1)
+In der Sekundarschule kann auf eine äussere Typengliederung oder eine
+Niveauführung verzichtet werden, wenn
+1. in jeder Klasse das ganze Leistungsspektrum der Regelschule geführt
 wird;
-für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung oder eine Niveauführung verzichtet wird.
-
-§ 19
-1
-Die aufnehmende Schule klärt ab, ob ein Kind die vom Departement
-festgelegten Aufnahmekriterien erfüllt.
-2
-Der Entscheid über die Aufnahme erfolgt durch die Schulbehörde 1) der
-Wohnortsschulgemeinde des Kindes.
+2. der Unterricht in den Fächern Deutsch, Französisch, Englisch,
+Mathematik und Realien, soweit sie von einem Verzicht betroffen
+sind, mit mindestens zwei Leistungszügen oder einer darüber hinausgehenden Differenzierung geführt wird;
+3. die Zugehörigkeit zu einem Leistungszug für die in Ziffer 2 genannten Fächer mindestens auf jeden Zeugniszeitpunkt hin festgestellt
+wird;
+4. für die ganze Schuleinheit in gleicher Weise auf eine äussere Typengliederung oder eine Niveauführung verzichtet wird.
+§ 19 2)
 
 VI. Fördermassnahmen
 Hausaufgaben
 
 Aufgabenhilfe
-
-Nachhilfeunterricht
 
 § 20
 1
@@ -433,23 +411,31 @@ Ist ein Schüler oder eine Schülerin regelmässig nicht in der Lage, die
 Hausaufgaben ordentlich zu erledigen, sorgt die Schulbehörde 1) dafür,
 dass sie unter Aufsicht und in geeigneten Räumlichkeiten gelöst werden
 können.
-2
-Die Eltern haben die Kosten der Aufgabenhilfe zu übernehmen, sofern
-die Schulbehörde 1) nicht anders entscheidet.
-§ 22
-Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit,
-Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrkraft unentgeltlichen Nachhilfeunterricht.
 
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
+gemäss RRV vom 25. April 2006 betreffend die Änderung der
+Beitragsverordnung, in Kraft gesetzt auf den 1. August 2006.
+
+2) Fassung
 
 8
 
-1/2006
+2/2006
 
 Volksschule und Kindergarten - RRV
 
+411.111
+
+Die Eltern haben die Kosten der Aufgabenhilfe zu übernehmen, sofern
+die Schulbehörde 1) nicht anders entscheidet.
+
+2
+
+§ 22
+Sind bei einem Schüler oder einer Schülerin aus Gründen wie Krankheit,
+Unfall oder Umzug Wissenslücken entstanden, erteilt die Lehrkraft unentgeltlichen Nachhilfeunterricht.
 § 23
 1
 Förderkurse werden von der Schulbehörde 1) angeordnet für Schüler und
@@ -480,15 +466,8 @@ Einschulungsklasse zugewiesen werden.
 2
 In der Einschulungsklasse wird der Lehrstoff der ersten Primarklasse auf
 zwei Jahre verteilt.
-3
-Am Ende der Einschulungsklasse treten die Kinder in der Regel in die
-zweite Primarklasse über.
-§ 26
-1
-Sonderklassen dienen der Förderung von schulbildungsfähigen Kindern
-mit allgemeiner Lernbehinderung oder Verhaltensstörungen.
 
-411.111
+Nachhilfeunterricht
 
 Förderkurse
 
@@ -497,13 +476,11 @@ Massnahmen
 
 Einschulungsklassen
 
-Sonderklassen
-
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
 
-1/2006
+2/2006
 
 9
 
@@ -511,14 +488,23 @@ nuar 2006.
 
 Volksschule und Kindergarten - RRV
 
+3
+Am Ende der Einschulungsklasse treten die Kinder in der Regel in die
+zweite Primarklasse über.
+
+Sonderklassen
+
+Förderkonzept
+
+§ 26
+1
+Sonderklassen dienen der Förderung von schulbildungsfähigen Kindern
+mit allgemeiner Lernbehinderung oder Verhaltensstörungen.
 1)2 Die Schulung in Sonderklassen kann mit teilweisem Unterricht in der
 Regelklasse verbunden werden.
 1)3 Time-out-Klassen sind spezielle Sonderklassen, welche der vorübergehenden Beschulung und der Abklärung verhaltensauffälliger Schüler und
 Schülerinnen dienen. Es ist nach Möglichkeit der Lernstoff der Regelklasse zu vermitteln. Die Reintegration in die Regelklasse ist anzustreben.
 Das Departement erlässt ein verbindliches Konzept.
-
-Förderkonzept
-
 § 26a 2)
 1
 Kinder und Jugendliche sind gemäss ihren individuellen Anlagen angemessen zu fördern.
@@ -540,10 +526,6 @@ maximal drei Jahre übernehmen. Das Departement legt den Betrag und
 die Zahlungsmodalitäten fest.
 § 27
 Besteht zwischen einer Primarschulgemeinde und einer Sekundarschulgemeinde 1) betreffend Eigentums- und Benützungsverhältnissen an bestehenden Schulanlagen keine Einigkeit, gilt folgendes:
-1. Schulhäuser, Turnanlagen und Spielplätze, welche überwiegend der
-Sekundarschule 1) dienen, sind von der Primarschulgemeinde der Sekundarschulgemeinde 1) abzutreten. Dafür darf keine besondere Entschädigung verlangt werden. Dagegen kann die Primarschulgemeinde
-die auf den Anlagen zum Zeitpunkt der Übergabe bestehenden
-
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
 nuar 2006.
@@ -556,15 +538,20 @@ verordnung, in Kraft gesetzt auf den 1. Januar 2006.
 
 10
 
-1/2006
+2/2006
 
 Volksschule und Kindergarten - RRV
+
+1.
 
 2.
 3.
 
 411.111
 
+Schulhäuser, Turnanlagen und Spielplätze, welche überwiegend der
+Sekundarschule 1) dienen, sind von der Primarschulgemeinde der Sekundarschulgemeinde 1) abzutreten. Dafür darf keine besondere Entschädigung verlangt werden. Dagegen kann die Primarschulgemeinde
+die auf den Anlagen zum Zeitpunkt der Übergabe bestehenden
 Schulden der Sekundarschulgemeinde 1) übertragen. Sind diese in der
 Schulrechnung nicht besonders ausgewiesen, so kann jener Teil der
 Schuld übertragen werden, welcher den ursprünglichen Nettogestehungskosten, vermindert um eine jährliche Abschreibung von 1/25,
@@ -586,21 +573,14 @@ Beschulung der Kinder.
 2
 Die Schulbehörde 1) trifft die erforderlichen Vorkehren für einen zeitigen
 Einsatz von Stellvertretungen bei kurzfristigen Ausfällen.
+3)3 Zur Vermeidung von Lücken bei absehbaren Ausfällen kann der Stundenplan entsprechend angepasst werden. Die Erziehungsberechtigten sind
+spätestens einen Monat im Voraus zu informieren.
 
 Trägerschaft für
 andere Schulen
 
 Pflicht zur
 Beschulung
-
-VIIa. Schulleitungen 1)
-§ 28b 1)
-1
-Als Schulleiter oder Schulleiterin darf angestellt werden, wer
-1. über eine pädagogische Ausbildung verfügt, welche im Kanton Thurgau zum Unterricht an der Stufe berechtigt, auf welcher die Leitung
-erfolgt,
-
-Anstellungsvoraussetzungen
 
 1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
@@ -610,8 +590,11 @@ nuar 2006.
 
 len und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den 1. August
 2005.
+3) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
+des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen
+und Kindergärten, in Kraft gesetzt auf den 1. August 2006.
 
-1/2006
+2/2006
 
 11
 
@@ -619,14 +602,61 @@ len und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den 1. August
 
 Volksschule und Kindergarten - RRV
 
-2.
+1)4 Entstehen Lücken aufgrund von Kursen zur Schulentwicklung, kann
+der Unterricht pro Kurs höchstens einen Tag ausfallen. Die Erziehungsberechtigten sind spätestens einen Monat im Voraus zu informieren.
 
-einen anerkannten Nachdiplomkurs zur Ausbildung als Schulleiter
+Begabtenförderung in Sport und
+Musik
+
+§ 28b 2)
+1
+Das Departement erlässt ein vom Regierungsrat zu genehmigendes
+Rahmenkonzept für schulergänzende Angebote zur Begabtenförderung in
+Sport und Musik, das namentlich folgende Belange regelt:
+1. Beitrag des Kantons und Beiträge der Schulortsgemeinde;
+2. Strukturen und Vereinbarungen, welche vorliegen müssen;
+3. Bewilligungsvoraussetzungen und -bedingungen;
+4. Aufnahmeverfahren und -voraussetzungen;
+5. Maximale Anzahl der Angebote und Plätze.
+2
+Das Departement kann auf Ersuchen von Schulgemeinden mit solchen
+Angeboten die Stundentafel anpassen.
+
+VIIa. Schulleitungen 3)
+Anstellungsvoraussetzungen
+
+§ 28c 4)
+1
+Als Schulleiter oder Schulleiterin darf angestellt werden, wer
+1. über eine pädagogische Ausbildung verfügt, welche im Kanton Thurgau zum Unterricht an der Stufe berechtigt, auf welcher die Leitung
+erfolgt,
+2. einen anerkannten Nachdiplomkurs zur Ausbildung als Schulleiter
 oder Schulleiterin oder eine gleichwertige Ausbildung absolviert hat
 oder sich spätestens bei Anstellungsbeginn zu einer solchen Ausbildung verpflichtet und
 3. mindestens 42 Stunden Vertiefungskurse absolviert hat oder sich
 verpflichtet, diese nachzuholen.
-2
+1) Fassung gemäss RRV vom 16. Mai 2006 betreffend Änderung der Verordnung
+
+des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen
+und Kindergärten, in Kraft gesetzt auf den 1. August 2006.
+
+2) Fassung gemäss RRV vom 28. März 2006 betreffend Änderung der Verordnung
+
+des Regierungsrates über Beiträge an Musikschulen für Jugendliche, in Kraft
+gesetzt auf den 1. August 2006.
+3) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006.
+4) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006 und gemäss RRV vom 28. März 2006 betreffend Änderung der
+Verordnung des Regierungsrates über Beiträge an Musikschulen für
+Jugendliche, in Kraft gesetzt auf den 1. August 2006.
+
+12
+
+2/2006
+
+Volksschule und Kindergarten - RRV
+
+411.111
+
 Überdies darf als Schulleiter oder Schulleiterin angestellt werden, wer
 1. über eine anerkannte Ausbildung in Betriebs- oder Personalführung
 verfügt,
@@ -639,20 +669,17 @@ Betroffenen wirken bei der Ermittlung der Massnahmen mit.
 4
 Bei Anstellung noch nicht absolvierte Kurse oder Nachqualifikationen
 sind innert zweier Jahre nachzuholen. Andernfalls ist nach erfolgter Mahnung und angemessener Nachfrist die Entlassung in die Wege zu leiten.
+2
 
-Schulleitungen
-mit Unterrichtspensen
-
-Besoldung
-
-§ 28c 1)
-1
+§ 28d 1)
 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der
 Volksschule oder einem Kindergarten im Teilpensum unterrichten, werden
 einheitlich in der Rechtsstellung als Schulleiter oder Schulleiterin angestellt.
 2
 Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrkräfte sinngemäss. Namentlich gilt für diesen Teil der Berufsauftrag wie für eine Teilzeitlehrkraft.
-§ 28d 1)
+1
+
+§ 28e 1)
 1
 Für die Schulleitungsaufgabe nach § 6 erfolgt an Primarschulen und
 Kindergärten eine Einreihung in die Lohnklasse 21 des Staatspersonals, an
@@ -660,24 +687,39 @@ Sekundarschulen in die Lohnklasse 23.
 2
 Schulleiter und Schulleiterinnen, die in einer Gemeinde gleichzeitig eine
 Primar- und eine Sekundarschule leiten, werden in die Lohnklasse 23 eingereiht.
-1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2006.
-
-12
-
-1/2006
-
-Volksschule und Kindergarten - RRV
-
-411.111
-
+3
 Für einen Unterrichtsteil erfolgt die Besoldung gemäss der Lohnklasse,
 welche dem für die entsprechende Lehrtätigkeit vorbehaltenen Lohnband
 zugrunde liegt.
-3
+
+Schulleitungen
+mit Unterrichtspensen
+
+Besoldung
+
+1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2006 und gemäss RRV vom 28. März 2006 betreffend Änderung der
+Verordnung des Regierungsrates über Beiträge an Musikschulen für
+Jugendliche, in Kraft gesetzt auf den 1. August 2006.
+
+2/2006
+
+13
+
+411.111
+
+Volksschule und Kindergarten - RRV
 
 VIII. Privatschulen
+Bewilligungspflicht
+
+Voraussetzung
+der Bewilligungserteilung
+
+Name,
+Ankündigung
+
 § 29
 Eine Privatschule bedarf der Bewilligung des Regierungsrates, wenn sie
 schulpflichtige Kinder unterrichtet.
@@ -689,50 +731,42 @@ Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 § 31
 Der Name und die Ankündigungen der Schule müssen mit ihren Ausbildungsgängen und -zielen übereinstimmen.
 
-Bewilligungspflicht
-
-Voraussetzung
-der Bewilligungserteilung
-
-Name,
-Ankündigung
-
 VIIIa. Lehrerschaft 1)
-§ 31a 1)
-Das Departement kann Veranstaltungen, welche die Organisationen der
-Lehrerschaft im Auftrag des Kantons durchführen, namentlich Stufenkonferenzen, für die Lehrkräfte obligatorisch erklären.
-
 Veranstaltungen
 der Lehrerschaft
 
-1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
-
-nuar 2006.
-
-1/2006
-
-13
-
-411.111
-
-Volksschule und Kindergarten - RRV
+§ 31a 1)
+Das Departement kann Veranstaltungen, welche die Organisationen der
+Lehrerschaft im Auftrag des Kantons durchführen, namentlich Stufenkonferenzen, für die Lehrkräfte obligatorisch erklären.
 
 IX. Schlussbestimmungen
 Übergangsregelung für
 Unterrichtspensen im
 Kindergarten
 
-Übergangsbestimmung
-geleitete Schule
-
-§ 32 1)
+§ 32 2)
 1
 Schulgemeinden, die vor dem 1. August 2004 Kindergärten mit weniger
 als 16 Stunden pro Woche geführt haben, wird eine Übergangsfrist von
 vier Jahren zur Anpassung des Pensums gemäss § 13 eingeräumt.
 2
 Das Departement kann für Schulgemeinden, die von dieser Übergangsregelung Gebrauch machen, einen von § 1 Absatz 2 der Beitragsverordnung abweichenden Beitragsfaktor festsetzen.
-§ 32a 2)
+1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
+
+nuar 2006.
+
+2) Aufhebung
+
+bisherigen Rechtes, ABl. 1995, Seite 2568; § wieder eingefügt
+durch RRV vom 2. März 2004, in Kraft gesetzt auf den 1. August 2004.
+
+14
+
+2/2006
+
+Volksschule und Kindergarten - RRV
+
+§ 32a 1)
 1
 Hängige Rekursverfahren werden nach bisherigem Verfahrensrecht
 erledigt.
@@ -749,22 +783,26 @@ Sommer 2005 begonnenen Kurs trägt er einen Drittel der Kosten.
 Die bisherigen Schulleitungsanstellungen werden aufgehoben. Die bisherigen Leitungspensen und Besoldungen gelten bis längstens zum Ende
 des Schuljahres 2005/2006 weiter, sofern bis dann keine einvernehmliche
 Anpassung an das neue Recht erfolgt oder dies so vereinbart wird.
-§ 32b 3)
+
+411.111
+
+Übergangsbestimmung
+geleitete Schule
+
+§ 32b 2)
+§ 33
+Das Gesetz über die Volksschule und den Kindergarten 3) sowie diese
+Verordnung treten am 1. Januar 1996 in Kraft.
 
 Inkrafttreten
 
-§ 33
-Das Gesetz über die Volksschule und den Kindergarten 4) sowie diese
-Verordnung treten am 1. Januar 1996 in Kraft.
+1) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Ja-
 
-1) Aufhebung
+nuar 2006.
 
-bisherigen Rechtes, ABl. 1995, Seite 2568; § wieder eingefügt
-durch RRV vom 2. März 2004, in Kraft gesetzt auf den 1. August 2004.
-2) Fassung gemäss RRV vom 13. Dezember 2005, in Kraft gesetzt auf den 1. Januar 2006.
-3) Änderung bisherigen Rechtes, ABl. 2005, Seite 2730 ff.
-4) 411.11
+2) Änderung bisherigen Rechtes, ABl. 2005, Seite 2730 ff.
+3) 411.11
 
-14
+2/2006
 
-1/2006
+15
