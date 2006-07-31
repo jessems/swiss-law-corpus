@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/677"
 title: "Allgemeine Gebührenverordnung vom 8. September 2004 (AllgGebV)"
 short: "AllgGebV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20050101-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Allgemeine Gebührenverordnung
 
 172.041.1
 
-(AllgGV)
-vom 8. September 2004 (Stand am 2. November 2004)
+(AllgGebV)1
+vom 8. September 2004 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19971 (RVOG),
+vom 21. März 19972 (RVOG),
 verordnet:
 Art. 1
 
@@ -68,6 +68,9 @@ es sich um Verfügungen oder Dienstleistungen mit geringem Aufwand, insbesondere
 
 AS 2004 4471
 1
+Fassung gemäss Anhang Ziff. 1 der Gebührenverordnung BBT vom 16. Juni 2006,
+in Kraft seit 1. Aug. 2006 (SR 412.109.3).
+2
 SR 172.010
 
 1
@@ -248,7 +251,7 @@ Art. 15
 
 Änderung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 11. Juni 19902 wird wie folgt geändert:
+Die Finanzhaushaltverordnung vom 11. Juni 19903 wird wie folgt geändert:
 Art. 41
 ...
 Art. 16
@@ -262,8 +265,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-2
+3
 
 4
 
-SR 611.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
+1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537.
+AS 2006 1295 Art. 76]

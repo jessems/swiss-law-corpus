@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/677"
 title: "Ordinanza generale sugli emolumenti dell' 8 settembre 2004 (OgeEm)"
 short: "OgeEm"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20050101-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/677/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-677-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -149,9 +149,11 @@ Art. 7
 
 Determinazione dell’emolumento in casi singoli
 
-1 In casi singoli l’unità amministrativa stabilisce l’emolumento entro i limiti del-
+1 In
 
-l’aliquota determinante.
+casi singoli l’unità amministrativa stabilisce l’emolumento entro i limiti
+dell’aliquota determinante.
+
 2 Essa prende in considerazione le circostanze concrete.
 
 2
@@ -222,18 +224,17 @@ relativa all’emolumento
 2 Il termine di pagamento è di trenta giorni a decorrere dall’inizio dell’esigibilità. In
 
 casi speciali l’unità amministrativa può prorogare il termine di pagamento.
+3 Trascorso infruttuoso il termine di pagamento, l’unità amministrativa concede alla
 
+persona tenuta a pagare l’emolumento, di massima mediante lettera raccomandata, un
+termine supplementare di 20 giorni, con l’indicazione che alla scadenza di siffatto
+termine supplementare l’AFF è incaricata della riscossione del credito.
 3
 
 172.041.1
 
 Tasse e spese riscosse secondo il diritto federale
 
-3 Trascorso infruttuoso il termine di pagamento, l’unità amministrativa concede alla
-
-persona tenuta a pagare l’emolumento, di massima mediante lettera raccomandata, un
-termine supplementare di 20 giorni, con l’indicazione che alla scadenza di siffatto
-termine supplementare l’AFF è incaricata della riscossione del credito.
 4 Con la fissazione del termine supplementare la persona tenuta a pagare l’emolu-
 
 mento è costituita in mora. L’interesse di mora è del 5 per cento.
@@ -256,8 +257,8 @@ Art. 15
 
 Diritto previgente: modifica
 
-L’ordinanza dell’11 giugno 19902 sulle finanze della Confederazione
-è modificata come segue:
+L’ordinanza dell’11 giugno 19902 sulle finanze della Confederazione è modificata
+come segue:
 Art. 41
 ...
 Art. 16
@@ -276,4 +277,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 4
 
-RS 611.01. La modificazione qui appresso é stata inserita nell’O menzionata.
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537. RU 2006 1295 art. 76]
