@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110168/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/110175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ GS 23, 693
 BGS 111.1
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 2
@@ -130,19 +130,17 @@ Fassung gemäss Änderung vom 22. Mai 1997 (GS 25, 671); in Kraft am 1. Aug. 199
 2)
 
 3
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 – die Fachmittelschule1)
 – die Berufsvorbereitungsschule
-– die Berufsschulen:
+– die Berufsfachschulen:2)
 – die Gewerblich-industrielle Berufsschule
 – die Landwirtschaftliche Schule
 – die Kaufmännische Berufsschule
 – die Berufsschule für Gesundheits- und Krankenpflege
-c) Weiterführende Schulen
-– die Schreiner-Technikerschule
-– die Höhere Fachschule für Wirtschaft.
+c) Höhere Fachschulen
 §9
 Schulort
 1
@@ -151,7 +149,7 @@ Schulort ist die Wohnsitzgemeinde der Eltern oder Pflegeeltern.
 Liegen besondere Gründe vor, kann die Schulkommission einem Schüler bewilligen, die öffentliche Schule einer anderen Gemeinde zu besuchen.
 Sofern sich die beteiligten Gemeinden über die Zuweisung und die Höhe des
 Schulgeldes nicht einigen können, entscheidet die Direktion für Bildung und
-Kultur2) endgültig.
+Kultur3) endgültig.
 3
 Wenn eine der beiden Gemeinden ausserhalb des Kantons Zug liegt, bedarf eine vertragliche Abmachung der Zustimmung des Regierungsrates. Dieser entscheidet auch über einen Kantonsbeitrag an allfällige Aufwendungen
 der Gemeinde.
@@ -170,16 +168,17 @@ Unterrichtszeit
 1
 Der Regierungsrat legt auf Antrag des Erziehungsrates für die Schüler
 die wöchentliche Unterrichtszeit fest. Sie ist für die Primarstufe und die Sekundarstufe I auf neun Halbtage, für die ersten zwei Klassen der Primarstufe
-auf acht Halbtage zu verteilen.3)
+auf acht Halbtage zu verteilen.4)
+Fassung in Angleichung an §§ 25 f. Änderung G über die kantonalen Schulen vom 16. Dez. 2004 (GS 28, 279).
+Fassung gemäss Änderung vom 3. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+4)
+Fassung gemäss Änderung vom 24. April 1997 (GS 25, 609); in Kraft am 1. Aug. 1997.
 1)
 2)
 3)
 
 4
-
-Fassung in Angleichung an §§ 25 f. Änderung G über die kantonalen Schulen vom 16. Dez. 2004 (GS 28, 279).
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-Fassung gemäss Änderung vom 24. April 1997 (GS 25, 609); in Kraft am 1. Aug. 1997.
 
 412.11
 Der Mittwochnachmittag und der Samstag sind schulfrei.1)
@@ -248,7 +247,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 63); in Kraft am 9. April 20
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 1997.
 
 5
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 § 14
@@ -337,7 +336,7 @@ d) in die bewerteten Leistungen des eigenen Kindes Einsicht zu nehmen;
 e) über Besonderheiten des Unterrichts, neue Unterrichtsformen und -gegenstände, neue Lehrmittel und -methoden, Schulversuche und Reformen
 rechtzeitig und angemessen informiert zu werden.
 7
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 § 21
@@ -422,7 +421,7 @@ Eintritt der Schulberechtigung den Besuch des Kindergartens zu ermöglichen.
 Eingefügt durch Änderung vom 29. Nov. 2001 (GS 27, 341); in Kraft am 23. Febr. 2002.
 
 9
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 2
@@ -524,7 +523,7 @@ Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 305); in Kraft am 1. Aug. 20
 Fassung gemäss Änderung vom 29. Jan. 2004 (28, 63); in Kraft am 9. April 2004.
 
 11
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 sen ohne Aufteilung in diese Schularten zu bilden. Diese Klassen sind mit
@@ -579,13 +578,12 @@ Der Kanton übernimmt nach Abzug der Bundessubvention 50 Prozent
 der Betriebskosten von gemeindlichen Sonderschulen.
 4
 Bei Privatschulen richten sich die Beiträge der öffentlichen Hand nach
-den Bestimmungen der Interkantonalen Heimvereinbarung1). Die Eltern leisten einen Beitrag an die Verpflegungskosten.
+den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)1). Die Eltern leisten einen Beitrag an die Verpflegungskosten.
 
 § 36
 Ausserkantonale Sonderschulen
 Sofern ein Kind in eine ausserkantonale Sonderschule eingewiesen werden muss, haben der Kanton und die zuständige Gemeinde die Kosten nach
-den Bestimmungen der Interkantonalen Heimvereinbarung1) je zur Hälfte zu
-tragen.
+den Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE)1) je zur Hälfte zu tragen.
 § 37
 Früherfassung
 1
@@ -610,7 +608,7 @@ Das Ziel des Kantonalen Gymnasiums Menzingen ist das Vermitteln der
 Hochschulreife.
 2
 Es gelten die Bestimmungen des Gesetzes über die kantonalen Schulen.3)
-BGS 861.5
+BGS 861.52
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 1997.
 3)
 BGS 414.11
@@ -620,7 +618,7 @@ Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 273); in Kraft am 8. Dez. 2
 2)
 
 13
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 § 39
@@ -629,7 +627,7 @@ Fachmittelschule
 Die Fachmittelschule ist gemäss Reglement über die Anerkennung der
 Abschlüsse von Fachmittelschulen der Schweizerischen Konferenz der Kantonalen Erziehungsdirektoren zu führen.1)
 2
-Es gelten die Bestimmungen des Gesetzes über die kantonalen Schulen2).
+Es gelten die Bestimmungen des Gesetzes über die kantonalen Schulen.2)
 § 40
 Berufsvorbereitungsschule 3)
 1
@@ -637,18 +635,17 @@ Die Berufsvorbereitungsschule bereitet Jugendliche nach Abschluss der
 obligatorischen Schulzeit auf eine Berufslehre oder auf andere Berufsausbildungen vor oder verhilft ihnen zum Berufswahlentscheid. Sie fördert sie in
 der persönlichen Entwicklung.
 2
-Es gelten die Bestimmungen des Gesetzes über die kantonalen Schulen2).
+Es gelten die Bestimmungen des Gesetzes über die kantonalen Schulen.2)
 § 41
-Berufsschulen
+Berufsfachschulen4)
 1
-Das Berufsbildungswesen, insbesondere die Führung der Gewerblichindustriellen und der Kaufmännischen Berufsschule sowie der SchreinerTechnikerschule, richtet sich nach den Bestimmungen des eidgenössischen
-Berufsbildungsgesetzes4) und des kantonalen Einführungsgesetzes5).
+Das Berufsbildungswesen, insbesondere die Führung der Berufsfachschulen4), richtet sich nach den Bestimmungen des eidgenössischen Berufsbildungsgesetzes5) und des kantonalen Einführungsgesetzes.6)
 2
 Das landwirtschaftliche Bildungswesen, insbesondere die Führung der
-Landwirtschaftlichen Schule, richtet sich nach den Bestimmungen des eidgenössischen6) sowie des kantonalen Einführungsgesetzes Landwirtschaft7).
-3
+Landwirtschaftlichen Schule, richtet sich nach den Bestimmungen des eidgenössischen7) sowie des kantonalen Einführungsgesetzes Landwirtschaft.8)
 Die Führung der Schule für allgemeine Krankenpflege richtet sich nach
-dem Gesetz über das Kantonsspital8).
+dem Gesetz über das Kantonsspital.9)
+3
 
 Fassung in Angleichung an §§ 25 f. Änderung G über die kantonalen Schulen vom 16. Dez. 2004.
 (GS 28, 279).
@@ -657,14 +654,16 @@ BGS 414.11
 3)
 Fassung gemäss Änderung vom 22. Mai 1997 (GS 25, 671); in Kraft am 1. Aug. 2000.
 4)
-SR 412.10
+Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
 5)
-BGS 413.11
+SR 412.10
 6)
-SR 910.1
+BGS 413.11
 7)
-BGS 921.1
+SR 910.1
 8)
+BGS 921.1
+9)
 BGS 826.13
 1)
 
@@ -714,7 +713,7 @@ Fassung gemäss Änderung vom 2. Juni 2005 (GS 28, 409); in Kraft am 1. Jan. 200
 BGS 412.31
 
 15
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 b) Berufsberatung gemäss Berufsbildungsgesetz;
@@ -741,7 +740,7 @@ Anstellung
 Der Unterricht wird von Hauptlehrern, Lehrbeauftragten und Stellvertretern erteilt.
 2
 Im Übrigen gelten die Bestimmungen über die Anstellung in den entsprechenden Spezialerlassen des Kantons, insbesondere des Lehrerbesoldungsgesetzes.
-§ 472)
+§ 47
 Auftrag
 1
 Der berufliche Auftrag des Lehrers richtet sich nach dem allgemeinen
@@ -750,11 +749,10 @@ Bildungs- und Erziehungsauftrag und den Lehrplänen.
 Er umfasst die folgenden Teilbereiche:
 a) Unterricht und Erziehung;
 b) Planung, Vorbereitung, Organisation und Auswertung des Unterrichts;
+
 1)
-2)
 
 Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
-Fassung gemäss Änderung vom 4. Mai 1995 (GS 25, 135); in Kraft am 1. Aug. 1995.
 
 16
 
@@ -806,7 +804,7 @@ Fassung gemäss Änderung vom 4. Mai 1995 (GS 25, 135); in Kraft am 1. Aug. 1995
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 17
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 § 51
@@ -863,19 +861,12 @@ Der Regierungsrat regelt den Vollzug. Er schliesst insbesondere die Verträge mi
 Teilschule Zug ab (Art. 5 des Konkordates) und setzt die Ergänzungspauschale fest (Art. 21 Abs. 2 des Konkordates). Er genehmigt Änderungen
 des Konkordats, soweit diese nicht rechtsetzenden Charakter haben.2)
 3
-Der Kanton beteiligt sich an den Kosten nach dem Verursacherprinzip.
-Der Regierungsrat kann in besonderen Fällen zusätzliche Betriebsbeiträge
-gewähren und diese an Bedingungen knüpfen.
-4
 …3)
-§ 57
+4
+…4)
+§ 573)
 Lehrerdiplome
-1
-Der Erziehungsrat erteilt die zugerischen Kindergärtnerinnen- und Lehrerdiplome.
-2
-Er legt die Voraussetzungen und Bedingungen in einem Reglement fest.
-3
-Der Erziehungsrat kann ausserkantonale und in besonderen Fällen ausländische Lehrerdiplome den zugerischen gleichsetzen.
+
 § 58
 Weiterbildung
 1
@@ -884,22 +875,25 @@ oder eine andere schulische Aufgabe zu übernehmen.
 2
 Die Finanzierung der beruflichen Weiterbildung ist Sache des Einzelnen.
 Sofern die Behörde an der Weiterbildung eines Lehrers interessiert ist, kann
-sich der Schulträger mit Zustimmung der Direktion für Bildung und Kultur4)
+sich der Schulträger mit Zustimmung der Direktion für Bildung und Kultur5)
 an den entsprechenden Kosten beteiligen.
 3
 Der Kanton subventioniert die Lohnkosten und das Kursgeld nach dem
 im Lehrerbesoldungsgesetz vorgesehenen Beitragssatz für Lehrerbesoldungen.
+
 Aufgehoben durch § 74 Abs. 2 lit. d Personalgesetz vom 1. Sept. 1994 (GS 24, 535).
 Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
 3)
-Aufgehoben durch Änderung vom 27. Sept. 2001 (GS 27, 251).
+Aufgehoben durch Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 1. Aug. 2006.
 4)
+Aufgehoben durch Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2001.
+5)
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 1)
 2)
 
 19
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 6. Abschnitt
@@ -997,14 +991,13 @@ e) Kindergarten- und Klassenzuteilung;
 Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 305); in Kraft am 1. Aug. 2000.
 
 21
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 f) Zuweisung der Schüler in Niveaukurse der Sekundarstufe I;
 g) Erfüllung der durch das Schulgesetz und von den Schulbehörden übertragenen Aufgaben.
 3
 Die Organisation und die Aufgabenzuteilung ist Sache der Gemeinden.1)
-
 B. Kantonale Schulbehörden
 § 64
 Regierungsrat
@@ -1028,17 +1021,18 @@ c) er befindet über die obligatorischen Lehrmittel;
 d) er beschliesst das Programm für die kantonalen Fortbildungskurse und
 legt fest, welche Kurse von den Lehrern einzelner Stufen obligatorisch zu
 besuchen sind;
-e) er erteilt die zugerischen Lehrerdiplome;
+e) …3)
 f) er wählt die Prüfungskommission für die Maturitäts- und Diplomprüfungen an privaten Mittelschulen;
 g) er nimmt die Amtshandlungen vor, die ihm durch andere Gesetze übertragen sind.
 4
 Er kann zur Begutachtung von Spezialfragen Kommissionen ernennen
 und sich in interkantonalen Kommissionen vertreten lassen.
-1)
-2)
-
 Fassung gemäss Änderung vom 17. Dez. 1998 (GS 26, 305); in Kraft am 1. Aug. 2000.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+3)
+Aufgehoben durch Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 1. Aug. 2006.
+1)
+2)
 
 22
 
@@ -1082,7 +1076,7 @@ geregelt.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 23
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 7. Abschnitt
@@ -1160,7 +1154,7 @@ Fassung gemäss Änderung vom 1. Juli 1993 (GS 24, 269).
 SR 414.23
 
 25
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 4. TITEL
@@ -1256,7 +1250,7 @@ SR 418.0
 2)
 
 27
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 5. TITEL
@@ -1348,7 +1342,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 2)
 
 29
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 412.11
 7. TITEL
@@ -1358,7 +1352,7 @@ Straf-, Übergangs- und Schlussbestimmungen
 Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
-wird mit Haft oder Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft:
+wird mit Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft:
 a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
 b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht
 zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -1427,4 +1421,4 @@ Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 251); in Kraft am 8. Dez. 2
 2)
 
 31
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
