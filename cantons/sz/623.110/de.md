@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/84909/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf-layout"
 ---
@@ -26,13 +26,12 @@ beschliesst:
 An den kantonalen Mittelschulen können folgende Schultypen geführt werden:
 
 - a) Maturitätsschule (Gymnasium)
-- b) Seminar für Lehrpersonen der Primarstufe
-- c) Handelsmittelschule
-- d) Diplommittelschule
+- b) Handelsmittelschule
+- c) Diplommittelschule
 
 ###### § 2[^5] b) Bestimmung der Typen, des Fächerangebots, der Klassen und der Lektionen
 
-<sup>1</sup> Der Regierungsrat legt die Schultypen in den einzelnen kantonalen Mittelschulen und das Fächerangebot (Grundlagen-, Schwerpunkt- und Ergänzungsfächer) an den Maturitätsschulen gemäss Maturitätsanerkennungsreglement (MAR) fest. Er bestimmt auf Antrag der Schulleitung die Zahl der Klassen und legt bei den Maturitätsschulen, den Handels- und Diplommittelschulen die zur Verfügung stehenden Lektionen pro Klasse fest.
+<sup>1</sup> Der Regierungsrat legt die Schultypen in den einzelnen kantonalen Mittelschulen und das Fächerangebot (Grundlagen-, Schwerpunkt- und Ergänzungs-fächer) an den Maturitätsschulen gemäss Maturitätsanerkennungsreglement (MAR) fest. Er bestimmt auf Antrag der Schulleitung die Zahl der Klassen und legt bei den Maturitätsschulen, den Handels- und Diplommittelschulen die zur Verfügung stehenden Lektionen pro Klasse fest.
 
 <sup>2</sup> Er verteilt die einzelnen Schultypen sowie das Fächerangebot gemäss MAR unter Berücksichtigung einer rationellen Schulführung so, dass den einzelnen Regionen möglichst alle Typen sowie ein angemessenes Fächerangebot zugänglich sind.
 
@@ -50,15 +49,7 @@ An den kantonalen Mittelschulen können folgende Schultypen geführt werden:
 
 <sup>2</sup> Der Eintritt in die Handelsmittelschule erfolgt aus der Sekundarstufe I.
 
-###### § 5[^8] e) Lehrerseminar
-
-<sup>1</sup> Das Lehrerseminar dient der Ausbildung und Fortbildung von Primarlehrern. Es vermittelt eine qualifizierte Allgemeinbildung, eine zeitoffene pädagogischpraktische Grundausbildung und eröffnet Erfahrungen in der Berufs- und Wirtschaftswelt.
-
-<sup>2</sup> Die ersten vier Jahre der Ausbildung erfolgen am Unterseminar, das vorwiegend der Allgemeinbildung dient und zu einem kantonalen Abschlusszeugnis führt. Das Unterseminar kann vom Oberseminar getrennt geführt werden.
-
-<sup>3</sup> Weitere zwei Jahre (4 Semester) der Lehrergrundausbildung erfolgen am Oberseminar in Rickenbach. Sie dienen vorwiegend der theoretischen und praktischen Berufsausbildung.
-
-<sup>4</sup> Der Eintritt ins Lehrerseminar erfolgt aus der Sekundarstufe I.
+###### § 5[^8]
 
 ###### § 5a[^9] f) Diplommittelschule
 
@@ -130,12 +121,7 @@ Für die Schüler ist ein vom Regierungsrat festzusetzendes Schulgeld zu entrich
 
 ###### § 20[^21] 2. Schultypen
 
-<sup>1</sup> Ausser den für die kantonalen Mittelschulen in § 1 vorgesehenen Schultypen können an privaten Mittelschulen folgende weitere Typen anerkannt werden:
-
-- a) Kindergärtnerinnenseminar
-- b) Hauswirtschafts- und Arbeitslehrerinnenseminar
-
-<sup>2</sup> Die privaten Mittelschulen können ein Untergymnasium führen.
+Die privaten Mittelschulen können ein Untergymnasium führen.
 
 ###### § 21[^22] 3. Kantonsbeiträge – a) Voraussetzungen
 
@@ -161,9 +147,7 @@ Für die Schüler ist ein vom Regierungsrat festzusetzendes Schulgeld zu entrich
 
 <sup>2</sup> Im Kanton Schwyz wohnhafte Schüler dürfen nicht höher belastet werden als ausserkantonale Schüler.
 
-###### § 24[^25] d) Seminarien
-
-Der Regierungsrat kann den privaten Lehrerinnenseminarien in Ingenbohl und Menzingen Beiträge für Schülerinnen, die im Kanton Schwyz wohnhaft sind, ausrichten und mit den Schulträgern besondere Vereinbarungen über den Besuch des Seminars durch Schwyzer Schülerinnen treffen.
+###### § 24[^25]
 
 ###### § 24a[^26] 4. Untergymnasien
 
@@ -263,8 +247,7 @@ Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden früher
 
 - a) die Verordnung vom 17. September 1964 über Beiträge an die privaten Mittelschulen;[^40]
 - b) die Verordnung vom 23. April 1971 betreffend die Abschlussprüfungen an Mittel- und Fachschulen;[^41]
-
-### c) die Verordnung vom 24. Januar 1934 über die Abschlussprüfungen an Handelsschulen (Handelsdiplom und Handelsmatura).[^42]
+- c) die Verordnung vom 24. Januar 1934 über die Abschlussprüfungen an Handelsschulen (Handelsdiplom und Handelsmatura).[^42]
 
 ###### § 36 2. Inkrafttreten
 
@@ -274,14 +257,14 @@ Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden früher
 
 <sup>3</sup> Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.[^43]
 
-[^1]: GS 16-275 mit Änderungen vom 30. November 1983 (GS 17-462), vom 25. April 1985 (GS 17-542), vom 27. Januar 1993 (GS 18-327), vom 17. März 1999 (GS 19-389), vom 9. Februar 2000 (GS 19-491), vom 6. Februar 2002 (Abl 2002 297) und vom 16. Oktober 2002 (GesV, Abl 2002 1817).
+[^1]: GS 16-275 mit Änderungen vom 30. November 1983 (GS 17-462), vom 25. April 1985 (GS 17-542), vom 27. Januar 1993 (GS 18-327), vom 17. März 1999 (GS 19-389), vom 9. Februar 2000 (GS 19-491), vom 12. September 2001 (PHZ-Verordnung, GS 20-169), vom 6. Februar 2002 (GS 20-209) und vom 16. Oktober 2002 (GesV, GS 20-378).
 [^2]: SRSZ 623.100.
 [^3]: SRSZ 100.000.
-[^4]: Bst. d neu eingefügt am 6. Februar 2002.
+[^4]: Bst. a in der Fassung vom 17. März 1999, Bst. b in der Fassung vom 12. September 2001, Bst. c aufgehoben am 12. September 2001, Bst. d (recte c) neu eingefügt am 6. Februar 2002.
 [^5]: Abs. 1 Fassung vom 6. Februar 2002 und Abs. 2 Fassung vom 17. März 1999.
 [^6]: Abs. 1 und 3 Fassung vom 17. März 1999; Abs. 2 Fassung vom 6. Februar 2002.
 [^7]: Abs. 1 Fassung vom 27. Januar 1993 und Abs. 2 Fassung vom 6. Februar 2002.
-[^8]: Abs. 1 und 2 in der Fassung vom 25. April 1985; Abs. 4 Fassung vom 6. Februar 2002.
+[^8]: Aufgehoben am 12. September 2001.
 [^9]: Neu eingefügt am 6. Februar 2002.
 [^10]: Fassung vom 6. Februar 2002, bisheriger Abs. 2 wird aufgehoben.
 [^11]: Aufgehoben am 6. Februar 2002.
@@ -294,11 +277,11 @@ Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden früher
 [^18]: Aufgehoben am 6. Februar 2002.
 [^19]: Abs. 2 aufgehoben am 17. März 1999.
 [^20]: Abs. 2 in der Fassung vom 17. März 1999.
-[^21]: Abs. 2 in der Fassung vom 27. Januar 1993.
+[^21]: Bisheriger Abs. 1 aufgehoben am 12. September 2001.
 [^22]: Abs. 1 in der Fassung vom 27. Januar 1993.
 [^23]: Fassung vom 17. März 1999, Abs. 3 aufgehoben.
 [^24]: Fassung vom 17. März 1999, Abs. 3 und 4 aufgehoben.
-[^25]: Fassung vom 17. März 1999.
+[^25]: Aufgehoben am 12. September 2001.
 [^26]: Neu eingefügt am 27. Januar 1993.
 [^27]: Randtitel und Abs. 1 in der Fassung vom 27. Januar 1993.
 [^28]: Fassung vom 6. Februar 2002.
@@ -316,4 +299,4 @@ Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden früher
 [^40]: GS 15-23, GS 15-786.
 [^41]: GS 16-51.
 [^42]: GS 11-213, 13-505, 14-65 und 150.
-[^43]: 13. Juli 1973 (GS 16-281); Änderungen vom 25. April 1985 am 1. April 1986 (Abl 1985 538), vom 27. Januar 1993 am 1. April 1993 (Abl 1993 369), § 22 gemäss Änderung vom 17. März 1999 am 1. Januar 1999 und übrige Änderungen vom 17. März 1999 am 1. August 1999 (Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 6. Februar 2002 am 1. August 2002 (Abl 2002 594) und vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514).
+[^43]: 13. Juli 1973 (GS 16-281); Änderungen vom 25. April 1985 am 1. April 1986 (Abl 1985 538), vom 27. Januar 1993 am 1. April 1993 (Abl 1993 369), § 22 gemäss Änderung vom 17. März 1999 am 1. Januar 1999 und übrige Änderungen vom 17. März 1999 am 1. August 1999 (Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 12. September 2001 am 1. August 2006 (Abl 2001 1908), vom 6. Februar 2002 am 1. August 2002 (Abl 2002 594) und vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514).
