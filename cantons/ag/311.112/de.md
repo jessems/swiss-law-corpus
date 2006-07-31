@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.112"
 title: "Verordnung über die Schulen für Gesundheitsberufe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/394/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/84"
 format: "pdf"
 ---
@@ -63,15 +63,30 @@ Operationsassistentin beziehungsweise zum technischen Operationsassistenten der 
 der HF Gesundheit und Soziales Aarau an den bisherigen Standorten zu
 Ende geführt.
 
+Standort
+Bremgarten
+
 Übergangsbestimmung
 
 Inkrafttreten
 
-2
-
+§ 2a 1)
+Das Kompetenzzentrum der BF Gesundheit und Soziales Brugg kann am
+Standort in Bremgarten führen:
+a) den bis Ende des Schuljahrs 2007/2008 auslaufenden Bildungsgang
+Behindertenbetreuung,
+b) die verkürzten Bildungsgänge Fachfrau bzw. Fachmann Betreuung
+(FABE) und Fachangestellte bzw. Fachangestellter Gesundheit
+(FAGE).
 § 3
 Die Schulkommissionen der Schulen gemäss § 2 Abs. 1 werden per
 1. Januar 2006 aufgelöst.
 § 4
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
 am 1. Januar 2006 in Kraft.
+
+1) Eingefügt durch Verordnung vom 10. Mai 2006, in Kraft seit 1. August 2006
+
+(AGS 2006 S. 42).
+
+2
