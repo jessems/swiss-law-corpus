@@ -1,48 +1,63 @@
 ---
 jurisdiction: "SZ"
 number: "613.211"
-title: "Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volksschule"
+title: "Reglement über Schülerinnen- und Schülerbeurteilung, Promotion und Übertritte an der Volksschule"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/82926/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/82928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16798"
 format: "pdf"
 ---
 
 613.211
-Weisungen über Schülerbeurteilung, Promotion und Übertritte an der Volks1
-schule
-(Vom 3. Februar 1988)
+Reglement über Schülerinnen- und Schülerbeurteilung, Promotion und Über1
+tritte an der Volksschule (Promotionsreglement)
+(Vom 13. April 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf § 35 der Verordnung über die Volksschulen vom 25. Januar 1973,
+gestützt auf § 27 der Volksschulverordnung vom 19. Oktober 2005
 
 2
 
 beschliesst:
-Vorbemerkung
-Die Weisungen verzichten auf die Verwendung weiblicher Begriffsbezeichnungen. Selbstverständlich beziehen sich Personenbezeichnungen gleicherweise auf
-3
-beide Geschlechter.
-
-I. Schülerbeurteilung
+I. Allgemeines
 §1
 
-4
-
-Grundsatz
-
-Die Lehrperson hat über jeden Schüler periodisch auf den vom Erziehungsrat
-bestimmten Formularen Bericht zu erstatten über die Leistungen in den einzelnen Unterrichtsfächern, über das Verhalten und über den Schulbesuch.
-§2
-
-Leistungsbewertung
+Geltungsbereich
 
 1
 
-Die Leistungen der Schüler werden mit ganzen und halben Noten bewertet.
-Eine weitere Unterteilung ist unzulässig. Es gilt die folgende Notenskala:
-6 = Sehr gut
+Dieses Reglement gilt für die Primarstufe und die Sekundarstufe I.
+Es regelt die Schülerinnen- und Schülerbeurteilung, die Promotion sowie die
+Übertritte und Umstufungen.
+
+2
+
+II. Beurteilung
+§2
+
+Grundsätze
+
+1
+
+Die Schülerinnen und Schüler werden beurteilt. Die Beurteilung erfolgt während des Lernprozesses vor allem förderorientiert und beim Abschluss einzelner
+Lernsequenzen leistungsorientiert.
+2
+Grundlagen für die Beurteilung bilden die im Lehrplan festgelegten Ziele.
+3
+Die Lehrperson hat über jede Schülerin und jeden Schüler periodisch auf den
+vom Erziehungsrat bestimmten Formularen Bericht zu erstatten über die Leistungen in den einzelnen Unterrichtsfächern, über das Verhalten und über den
+Schulbesuch.
+§3
+
+Leistungsbeurteilung
+
+1
+
+Die Leistungen der Schülerinnen und Schüler werden mit ganzen und halben
+Noten bewertet. Eine weitere Unterteilung ist unzulässig. Es gilt die folgende
+Notenskala:
+6 = sehr gut
 3 = ungenügend
 5 = gut
 2 = schwach
@@ -53,526 +68,502 @@ Die Bewertungsmassstäbe richten sich nach den Lernzielanforderungen der
 betreffenden Schulart.
 3
 Die Fächer, in denen Noten zu erteilen sind, werden in den Vollzugsvorschriften (Anhang der Zeugnisse) genannt.
-§3
+§4
 
-5
-
-Bewertung des Verhaltens
+Verhaltensbeurteilung
 
 1
 
-Die Bewertung des Verhaltens (Arbeitsverhalten und Verhalten in der Gemeinschaft) erfolgt in Worten:
-gut
-befriedigend (befr.)
-unbefriedigend (unbefr.)
-2
-Ist eine unbefriedigende Verhaltensbeurteilung vorauszusehen, so hat die
-Lehrperson frühzeitig mit den Eltern in Verbindung zu treten.
-SRSZ 31.1.2004
+Das Lern- und Arbeitsverhalten sowie das Sozialverhalten werden lernziel- und
+förderorientiert beurteilt.
+
+SRSZ 1.2.2007
 
 1
 
 613.211
-§4
+2
 
-6
+Die Beurteilung des Verhaltens erfolgt im Zeugnis mit den Begriffen:
+Lernziel übertroffen;
+Lernziel erreicht;
+Lernziel teilweise erreicht;
+Lernziel nicht erreicht.
+3
+Die Lernziele, die zu beurteilen sind, sind in den Vollzugsvorschriften (Anhang
+der Zeugnisse) aufgeführt.
+4
+Werden eines oder mehrere der Lernziele voraussichtlich mit “nicht erreicht“
+beurteilt, so hat die Lehrperson frühzeitig mit den Erziehungsberechtigten in
+Verbindung zu treten.
+-
+
+§5
 
 Sonderfälle
 
 1
 
-Besucht ein Schüler die Kleinklasse, die Werkschule oder die Stammklasse
-mit Grundansprüchen, so soll dem Schulzeugnis ein Wortbericht beigelegt werden.
+Besucht eine Schülerin oder ein Schüler die Kleinklasse, die Werkschule oder
+die Stammklasse C, so soll dem Schulzeugnis ein Wortbericht beigelegt werden.
 2
-An Stelle von Zeugnisnoten werden die Eltern von Heilpädagogischen Tagesschülern jährlich mit einem Schulbericht orientiert. Der Besuch der Heilpädagogischen Tagesschule ist beim Schulaustritt auf besonderem Formular zu bestätigen.
+Anstelle von Zeugnisnoten werden die Erziehungsberechtigten von Schülerinnen und Schülern der Heilpädagogischen Tagesschulen jährlich mit einem
+Schulbericht orientiert. Der Besuch der Heilpädagogischen Tagesschule ist beim
+Schulaustritt auf besonderem Formular zu bestätigen.
 3
-Bei einer vom schulpsychologischen Beratungsdienstienst diagnostizierten
-Legasthenie oder Dyskalkulie kann im Einvernehmen mit den Eltern während der
-Therapiedauer die Benotung im sprachlichen bzw. mathematischen Bereich mit
-einem Wortbericht ersetzt werden. In diesem Fall ist in der Rubrik «Administrative Bemerkungen» der Vermerk «ln Legasthenie-Behandlung» bzw. «In Dyskalkulie-Behandlung» beizufügen.
-4
 Am Ende der 1. Primar- und Kleinklasse, in den Einführungsklassen sowie
-nach dem 1. Semester der 2. Primar- und Kleinklasse wird anstelle von Zeugnisnoten mit den Eltern ein Gespräch über den Lernerfolg und das Verhalten des
-Schülers geführt. Das Datum des Gespräches ist mit dem Absenzeneintrag im
-Zeugnis zu vermerken.
+nach dem 1. Semester der 2. Primar- und Kleinklasse wird anstelle von Zeugnisnoten mit den Erziehungsberechtigten ein Beurteilungsgespräch über den
+Lernerfolg und das Verhalten der Schülerin oder des Schülers geführt. Das Datum des Gespräches und der Schulbesuch sind im Zeugnis zu bestätigen.
+4
+In begründeten Fällen (z.B. diagnostizierte Teilleistungsschwäche, grosse
+Sprachschwierigkeiten wegen Fremdsprachigkeit, längere Absenz, probeweise
+Einschulung, besondere Therapien, integrative Förderung) kann mit Bewilligung
+der Fachstelle Schulaufsicht statt der Zeugnisnoten ein schriftlicher Bericht
+abgegeben werden. Der Schulbesuch ist in jedem Fall im Zeugnis zu bestätigen.
 5
-In begründeten Fällen (z.B. fremdsprachige Schüler mit grossen Sprachschwierigkeiten, längere Absenz, probeweise Einschulung, besondere Therapien) kann
-mit Bewilligung des Schulinspektorats statt der Zeugnisnoten ein schriftlicher
-Bericht abgegeben werden. Der Schulbesuch ist in jedem Fall im Zeugnis zu
-bestätigen.
-6
-Die Noten eines allfälligen Zusatzunterrichtes in heimatlicher Sprache und
-Kultur für fremdsprachige Kinder werden in das offizielle Schulzeugnis eingetragen.
-§5
-
-7
+Die Note eines allfälligen Zusatzunterrichtes “Heimatliche Sprache und Kultur“ für fremdsprachige Kinder wird in das offizielle Schulzeugnis eingetragen.
+§6
 
 Zeugnisabgabe
 
 1
 
-Das Zeugnis wird jährlich zweimal ausgestellt. Termine der Abgabe sind Ende
-Januar und Schluss des Schuljahres.
+Das Zeugnis wird jährlich zweimal ausgestellt. Termine der Abgabe sind in der
+Regel Ende Januar und am Schluss des Schuljahres.
 2
-Die Eltern erhalten das Zeugnis zur Einsichtnahme und bestätigen diese mit
-ihrer Unterschrift. Sie haben das Zeugnis innert der von der Lehrperson festgesetzten Frist wieder zurückzugeben.
-§6
+Im Rahmen des Übertrittsverfahrens wird der erste Zeugnistermin für die 6.
+Klasse der Primarstufe auf Mitte März festgelegt. Am Ende der 6. Klasse wird
+zur Berechnung der Zeugnisnoten das ganze Schuljahr berücksichtigt.
+3
+Die Erziehungsberechtigten erhalten das Zeugnis zur Einsichtnahme und bestätigen dies mit ihrer Unterschrift. Sie haben das Zeugnis innert der von der Lehrperson festgesetzten Frist wieder zurückzugeben.
+§7
 
 Wohnortswechsel
 
 Bei Wohnortswechsel ist das Zeugnis mit den übrigen Schulakten durch die
 Schulbehörde weiterzuleiten.
-§7
-
-Schulkontrolle
-
-Schülerbeurteilungen, Mutationen und Absenzen sind in die Schulkontrolle
-einzutragen. Die Schulkontrollen sind vom Schulträger zu archivieren.
 2
 
 613.211
-II. Promotion
 §8
 
-8
+Dokumentation, Schulkontrolle
+
+1
+
+Die Lehrperson führt eine Beurteilungsdokumentation. Die zur Berechnung der
+Zeugnisnoten benützten Noten sind während mindestens zwei Jahren aufzubewahren. Auf Verlangen hat die Lehrperson den Schülerinnen und Schülern sowie
+den Erziehungsberechtigten Auskunft über die Bewertung zu geben.
+2
+AIIe schriftlichen Schülerinnen- und Schülerarbeiten, die der Notengebung
+dienen, sind mindestens bis zum Ende des Schuljahres greifbar zu halten.
+3
+Die wichtigsten Angaben über das Schuljahr sind in der Schulkontrolle einzutragen. Der Erziehungsrat legt Form und Inhalt fest.
+4
+Die Schulkontrollen sind vom Schulträger zu archivieren.
+
+III. Promotion
+§9
 
 Zuständigkeit
 
 1
 
 Im Rahmen der Steignorm verfügt der Schulrat auf Antrag der Lehrperson die
-Promotion bzw. Nichtpromotion der Schüler.
+Promotion bzw. Nichtpromotion der Schülerin oder des Schülers.
 2
 In begründeten Fällen kann der Schulrat für den Promotionsentscheid weitere
-Kriterien wie die Gesamtbeurteilung des Schülers, das Lehrerurteil, die Elternmeinung, die schulischen und ausserschulischen Förderungsmöglichkeiten
-mitberücksichtigen.
-§9
-
-9
+Kriterien wie die Gesamtbeurteilung der Schülerin oder des Schülers, das Lehrerurteil, die Meinung der Erziehungsberechtigten, die schulischen und ausserschulischen Förderungsmöglichkeiten mitberücksichtigen.
+§ 10
 
 Steignorm
 
 1
 
-In der Primarschule ist die Note 3.5 die Steignorm. Sie wird aus dem Durchschnitt der Fächergruppen Deutsch und Mathematik errechnet.
+In der Primarschule ist die Note 3.5 die Steignorm. Sie wird als Promotionsnote wie folgt errechnet:
+2. und 3. Klasse:
+- Deutsch:
+50% Durchschnitt mündliche und schriftliche Note
+- Mathematik:
+50% Notenwert
+Promotionsnote: gewichteter Mittelwert dieser zwei Fachbereiche
+4. bis 6. Klasse:
+- Deutsch:
+40% Durchschnitt mündliche und schriftliche Note
+- Mathematik:
+40% Notenwert
+- Mensch & Umwelt: 20% Notenwert
+Promotionsnote: gewichteter Mittelwert dieser drei Fachbereiche
 2
-
-In der dreiteiligen Orientierungsschule ist die Note 4.0 die Steignorm. Sie wird
-als Promotionsnote aus den Fächergruppen Sprachen, Mathematik und Realien
-wie folgt errechnet:
+In der dreiteiligen Sekundarstufe I ist die Note 4.0 die Steignorm. Sie wird als
+Promotionsnote aus den Fächergruppen Sprachen, Mathematik und Mensch &
+Umwelt wie folgt errechnet:
 Realschule:
 - Deutsch:
-Durchschnitt mündliche und schriftliche Note
+30% Durchschnitt mündliche und schriftliche Note
+- Fremdsprachen:
+10% Durchschnitt der belegten Fremdsprachen
 - Mathematik:
-Notenwert
-- Realien:
-Durchschnitt Naturlehre, Geografie und Geschichte
-Promotionsnote: Mittelwert dieser drei Fachbereiche
+40% Notenwert
+- Mensch & Umwelt: 20% Durchschnitt Naturlehre, Geografie und Geschichte
+Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche
+SRSZ 1.2.2007
 
+3
+
+613.211
 Sekundarschule:
 - Deutsch:
-20%
-Durchschnitt mündliche und schriftliche Note
-- Fremdsprachen: 20%
-Durchschnitt der belegten Fremdsprachen
+20% Durchschnitt mündliche und schriftliche Note
+- Fremdsprachen:
+20% Durchschnitt der belegten Fremdsprachen
 - Mathematik:
-40%
-Notenwert
-- Realien:
-20%
-Durchschnitt Naturlehre, Geografie, Geschichte
-Promotionsnote: Mittelwert dieser vier Fachbereiche
+40% Notenwert
+- Mensch & Umwelt: 20% Durchschnitt Naturlehre, Geografie und Geschichte
+Promotionsnote: gewichteter Mittelwert dieser vier Fachbereiche
 3
 Die Steignorm resp. Promotionsnote wird nach mathematischer Regel auf eine
 Kommastelle gerundet.
 4
-Wer im Schlusszeugnis die Steignorm nicht erreicht, steigt nicht in die nächsthöhere Klasse. Vorbehalten bleiben §§ 8 Abs. 2 und 12 dieser Weisungen.
+Wer Ende Schuljahr die Steignorm nicht erreicht, steigt nicht in die nächsthöhere Klasse. Vorbehalten bleiben §§ 9 Abs. 2 und 13 dieses Reglements.
 5
-Die Kleinklassen, die Werkschulen, die Stammklassen mit Grundansprüchen,
-die Heilpädagogischen Tagesschulen sowie die Einführungsklassen unterstehen
-keiner Promotionsordnung.
+Die Kleinklassen, die Werkschulen, die Stammklassen C, die Heilpädagogischen Tagesschulen und die Einführungsklassen unterstehen keiner Promotionsordnung.
 6
-Die Promotion in der kooperativen Orientierungsschule wird im Rahmen des
-Umstufungsverfahrens geregelt.
-§ 10
-
-10
+Die Promotion in der kooperativen Sekundarstufe I wird im Rahmen des Umstufungsverfahrens geregelt.
+§ 11
 
 Verfahren
 
 1
 
-Erscheint die Promotion eines Schülers gefährdet, so hat die Lehrperson die
-Pflicht, die Eltern mindestens drei Monate vor Schulschluss schriftlich zu informieren.
-SRSZ 31.1.2004
-
-3
-
-613.211
+Erscheint die Promotion einer Schülerin oder eines Schülers gefährdet, so hat
+die Lehrperson die Pflicht, die Erziehungsberechtigten mindestens drei Monate
+vor Schulschluss schriftlich zu informieren.
 2
-
-Der Antrag auf Nichtpromotion eines Schülers ist durch die Lehrperson nach
-Anhören der Eltern bis Ende Juni dem Schulrat einzureichen.
+Der Antrag auf Nichtpromotion ist durch die Lehrperson nach Anhören der
+Erziehungsberechtigten bis Ende Juni dem Schulrat einzureichen.
 3
-Verfügungen über Nichtpromotion und bedingte Promotion (gemäss § 12 Abs.
-1 dieser Weisungen) stellt der Schulrat den Eltern mit Rechtsmittelbelehrung
+Verfügungen über Nichtpromotion und bedingte Promotion (gemäss § 13 Abs.
+1) stellt der Schulrat den Erziehungsberechtigten mit Rechtsmittelbelehrung
 schriftlich zu.
-§ 11
-
-11
+§ 12
 
 Definitive Promotion
 
 1
 
-Der Übertritt in die nächsthöhere Klasse oder Stufe erfolgt definitiv. Vorbehalten bleiben die §§ 12 und 26 dieser Weisungen.
+Der Übertritt in die nächsthöhere Klasse oder Stufe erfolgt definitiv. Vorbehalten bleiben die §§ 13 und 27 dieses Reglements.
 2
-Auf Antrag der Lehrperson und im Einvernehmen mit den Eltern kann der
-Schulrat eine Rückversetzung während des Schuljahres verfügen. Liegt das
-Einverständnis der Eltern nicht vor, kann ein schulpsychologisches Gutachten
-verlangt werden.
-§ 12
-
-12
+Auf Antrag der Lehrperson und im Einvernehmen mit den Erziehungsberechtigten kann der Schulrat eine Rückversetzung während des Schuljahres verfügen.
+Liegt das Einverständnis der Erziehungsberechtigten nicht vor, kann ein schulpsychologisches Gutachten verlangt werden.
+§ 13
+1
 
 Sonderfälle
 
-1
-
-Bei besonderen Verhältnissen, wie Fremdsprachigkeit, Zuzug aus anderen
-Schulverhältnissen, krankheitsbedingtem Leistungsabfall, vom schulpsychologischen Beratungsdienst diagnostizierter Legasthenie, Dyskalkulie usw. kann der
-Schulrat auf Antrag des Schulinspektorats ein bedingtes Aufsteigen in die höhere Klasse gestatten.
+Bei besonderen Verhältnissen wie Fremdsprachigkeit, Zuzug aus anderen
+Schulverhältnissen, krankheitsbedingtem Leistungsabfall, diagnostizierter Teilleistungsschwäche usw. kann der Schulrat mit dem Einverständnis der Schulaufsicht ein bedingtes Aufsteigen in die höhere Klasse gestatten.
 2
 Nach einer Bewährungszeit von frühestens zehn Wochen entscheidet der
-Schulrat auf Antrag der Lehrperson und nach Rücksprache mit dem Schulinspektorat über das Verbleiben in der Klasse oder auf Rückversetzung.
+Schulrat auf Antrag der Klassenlehrperson und nach Rücksprache mit der
+Schulaufsicht über das Verbleiben in der Klasse oder auf Rückversetzung.
 3
 Eine Nichtpromotion am Ende der 1. Primarklasse setzt das Einverständnis der
-Eltern voraus.
-§ 13
-
-13
-
-Einmalige Repetition
-
-Ein Schüler darf eine Klasse nur einmal repetieren. Müsste eine weitere Repetition der gleichen Klasse vorgenommen werden oder wurde bereits eine Klasse
-des gleichen Schultyps wiederholt, so ist eine Abklärung durch den schulpsychologischen Beratungsdienst erforderlich (vorbehältlich § 31 dieser Weisungen).
-§ 14
-
-Freiwillige Repetition
-
-Der Schulrat kann auf begründetes Gesuch der Eltern hin die freiwillige Repetition einer Klasse bewilligen.
-III. Übertritte
-§ 15
-1
-
-14
-
-Durchlässigkeit
-
-Die Durchlässigkeit ist auf allen Stufen der Volksschule grundsätzlich gewährleistet.
-2
-Übertritte und Umstufungen in der Orientierungsschule sind während des
-Schuljahrs möglich.
+Erziehungsberechtigten voraus.
 4
 
 613.211
+§ 14
 
-a) Übertritte auf der Primarstufe
+Einmalige Repetition
+
+Eine Schülerin oder ein Schüler darf eine Klasse nur einmal repetieren. Müsste
+eine weitere Repetition der gleichen Klasse vorgenommen werden oder wurde
+bereits eine Klasse der gleichen Schulstufe wiederholt, so ist eine Abklärung
+durch den Schulpsychologischen Beratungsdienst erforderlich (vorbehältlich
+§ 33 dieses Reglementes).
+§ 15
+
+Freiwillige Repetition
+
+Der Schulrat kann auf begründetes Gesuch der Erziehungsberechtigten hin die
+freiwillige Repetition einer Klasse bewilligen.
+
+IV. Übertritte und Umstufungen
 § 16
 
-15
-
-Übertritte
-- aus der Primarschule in die Kleinklasse oder Heilpädagogische
-Tagesschule
+Durchlässigkeit
 
 1
 
-Über die Zuweisung in die Kleinklasse oder Heilpädagogische Tagesschule
-entscheidet der Schulrat nach Begutachtung durch den schulpsychologischen
-Beratungsdienst und nach Anhören der Eltern und der Klassenlehrperson.
+Die Durchlässigkeit ist auf allen Stufen der Volksschule grundsätzlich gewährleistet.
 2
-Der Schulrat oder die Eltern können zusätzlich eine schulärztliche Begutachtung verlangen (§ 27 Volksschulverordnung).
+Übertritte und Umstufungen auf der Sekundarstufe I sind während des Schuljahrs möglich.
+
+a) Übertritte auf der Primarstufe
 § 17
 
-16
+Übertritte
+- aus der Primarschule in die Kleinklasse oder in die Sonderschule
 
-- aus der Kleinklasse in die Primarschule oder aus der
-Heilpädagogischen Tagesschule in die Kleinklasse
+Über die Zuweisung in die Kleinklasse entscheidet die Schulleitung und über
+die Zuweisung in die Sonderschule das Amt für Schuldienste gemäss Vollzugsverordnung zur Verordnung über die Volksschule.
+§ 18
+
+- aus der Kleinklasse in die Primarschule oder aus der Sonderschule in die Kleinklasse oder in die Primarschule
 
 1
 
-Übertritte von der Kleinklasse in die Primarschule oder von der Heilpädagogischen Tagesschule in die Kleinklasse sind möglich, sofern dafür die nötigen
-Voraussetzungen gegeben sind.
+Übertritte von der Kleinklasse in die Primarschule oder von der Sonderschule
+in die Kleinklasse oder in die Primarschule sind möglich, sofern dafür die nötigen Voraussetzungen gegeben sind.
 2
-Über die Übertritte entscheidet der Schulrat auf Antrag der Kleinklassen- bzw.
-der Lehrperson der Heilpädagogischen Tagesschule. Nebst dem Lehrerurteil
-kann er bei der Entscheidung die Gutachten des schulpsychologischen Beratungsdienstes und des zuständigen Schulinspektorats mitberücksichtigen.
+Über den Übertritt von der Kleinklasse in die Primarschule entscheidet die
+Schulleitung im gleichen Verfahren wie bei der Zuweisung. Sie kann bei der
+Entscheidung den Schulpsychologischen Beratungsdienst und die Fachstelle
+Schulaufsicht beiziehen.
+3
+Über den Übertritt von der Sonderschule in die Kleinklasse oder in die Primarschule entscheidet das Amt für Schuldienste gemäss Vollzugsverordnung zur
+Verordnung über die Volksschule.
+SRSZ 1.2.2007
 
-b)Übertritte in die Orientierungsschule
-§ 18
+5
 
-18
+613.211
 
-17
+b) Übertritte von der Primarstufe in die Sekundarstufe I
+§ 19
 
 Übertritt
 
 1
 
-Der Übertritt in die Orientierungsschule ist generell prüfungsfrei. Er erfolgt in
-der Regel aus der 6. Primar- oder Kleinklasse. Ausnahmen bewilligt das Erziehungsdepartement.
+Der Übertritt in die Sekundarstufe I ist generell prüfungsfrei. Er erfolgt in der
+Regel aus der 6. Primar- oder Kleinklasse. Ausnahmen bewilligt das Amt für
+Volksschulen.
 2
-Für die Übertritte zwischen den Stammklassen der dreiteiligen und der kooperativen Orientierungsschule gelten sinngemäss die Bestimmungen des prüfungsfreien Übertrittsverfahrens. Für die Aufnahmebedingungen im ungestuften Bildungsgang in die Untergymnasien der privaten Mittelschulen sind diejenigen,
-die solche führen, selbst zuständig.
-§ 19
-
-19
+Für die Aufnahmebedingungen im ungestuften Bildungsgang in die Untergymnasien der privaten Mittelschulen sind diejenigen, die solche führen, selbst
+zuständig.
+§ 20
 
 Zuweisungsgrundsatz
 
-Ziel des prüfungsfreien Übertrittsverfahrens ist es, gemeinsam zwischen Lehrperson, Eltern und Schülern am Ende der Primarstufe eine den Fähigkeiten, den
-Neigungen und Berufsabsichten sowie der mutmasslichen Entwicklung des
-Kindes entsprechende Schulart der Orientierungsschule zu finden, die ihm
-möglichst gerecht wird.
-SRSZ 31.1.2004
-
-5
-
-613.211
-§ 20
-
-20
+Ziel des prüfungsfreien Übertrittsverfahrens ist es, gemeinsam zwischen Lehrperson, Erziehungsberechtigten und Schülerinnen und Schülern am Ende der
+Primarstufe eine den Fähigkeiten, den Neigungen und Berufsabsichten sowie
+der mutmasslichen Entwicklung des Kindes entsprechende Schulart der Sekundarstufe I zu finden, die ihm möglichst gerecht wird.
+§ 21
 
 Zuweisungskriterien
 
 1
 
-Die Zuweisung stützt sich auf den bisherigen Entwicklungsverlauf, den derzeitigen Leistungsstand und die zu erwartende Entwicklung des Schülers ab. Zuweisungskriterien sind:
-- Allgemeine Entwicklung und Leistungen in allen Fächern im Laufe des letzten
-Schuljahres,
-- ganzheitliches Persönlichkeitsbild des Schülers,
-- Neigungen und Interessen des Schülers.
+Die Zuweisung stützt sich auf den bisherigen Entwicklungsverlauf, den derzeitigen Leistungsstand und die zu erwartende Entwicklung der Schülerin oder des
+Schülers ab. Zuweisungskriterien sind:
+- Allgemeine Entwicklung und Leistungen in allen Fächern im Laufe des letzten Schuljahres;
+- Entwicklung der Selbst- und Sozialkompetenz;
+- Neigungen und Interessen.
 2
-Diese für den Zuweisungsentscheid massgeblichen Beobachtungen sind umfassend zu dokumentieren und zu begründen.
-§ 21
-
-21
+Diese für den Zuweisungsentscheid massgeblichen Kriterien sind zu dokumentieren und zu begründen.
+§ 22
 
 Orientierung
 
-Spätestens zu Beginn der 6. Klasse stellt die Lehrperson den Eltern und Schülern das Übertrittsverfahren vor. Lehrpersonen der Orientierungsschule können
-beigezogen werden, um über die Anforderungen und den Charakter der verschiedenen Bildungsarten der Orientierungsschule zu informieren. Den Eltern wird
-ausserdem eine Orientierungsschrift mit den wichtigsten Merkmalen des Zuweisungsverfahrens zur Verfügung gestellt.
-§ 22
-
-22
+Spätestens zu Beginn der 6. Klasse stellt die Lehrperson den Erziehungsberechtigten sowie den Schülerinnen und Schülern das Übertrittsverfahren vor. Lehrpersonen der Sekundarstufe I können beigezogen werden, um über die Anforderungen und den Charakter der verschiedenen Bildungsarten der Sekundarstufe I
+zu informieren. Den Erziehungsberechtigten wird ausserdem eine Orientierungsschrift mit den wichtigsten Merkmalen des Zuweisungsverfahrens zur Verfügung
+gestellt.
+§ 23
+1
 
 Zuweisung im Regelfall
 
-1
-
-Im Laufe der 6. Klasse, jedoch spätestens bis zum Beginn der Frühlingsferien,
-ermittelt die Klassenlehrperson zusammen mit den Eltern und dem Schüler,
-welche Schulart den Fähigkeiten, der mutmasslichen Entwicklung und den
-Neigungen des Schülers entspricht.
-2
-Das Zuweisungsgespräch ist nur in Zweifelsfällen verpflichtend und kann im
-gegenseitigen Einverständnis zwischen Lehrperson und Eltern entfallen.
-3
-Die Zuweisung aus der Kleinklasse erfolgt im Normalfall in die Werkschule oder
-Stammklasse mit Grundansprüchen, kann aber nach geeigneter Abklärung durch
-den Schulrat auch in die Realschule oder die Stammklasse mit mittleren Ansprüchen erfolgen. Für den Übertritt von der 6. Primarklasse in die Werkschule
-oder Stammklasse mit Grundansprüchen erfolgt die Abklärung durch den Schulpsychologischen Dienst gemäss § 27 der Volksschulverordnung.
-4
-Eine freiwillige Repetition der 6. Klasse kann der Schulrat bewilligen.
-§ 23
-
-23
-
-Zuweisungsentscheid
-
-Der Zuweisungsentscheid ist von der Klassenlehrperson, von den Eltern und vom
-zuständigen Schulpräsidium zu unterzeichnen. Er ist den Eltern und den Abnehmerschulen bis spätestens 5. Mai zuzustellen.
-§ 24
-
-24
-
-Uneinigkeit
-
-Kommt zwischen Eltern und Lehrperson für die geeignete Schulart keine Übereinstimmung zustande, so meldet die Klassenlehrperson die betreffenden
+Im Laufe der 6. Klasse, jedoch spätestens im November, findet ein Beurteilungsgespräch über den Leistungsstand und die voraussichtliche Zuweisung
+statt. Bis 31. März ermittelt die Klassenlehrperson, zusammen mit den Erziehungsberechtigten und der Schülerin oder dem Schüler, welche Schulart den
+Fähigkeiten, der mutmasslichen Entwicklung und den Neigungen der Schülerin
+oder des Schülers entspricht.
 
 6
 
 613.211
-Schüler dem Schulpräsidium. Dieses sucht in einem weiteren Gespräch zwischen Lehrperson, Eltern und Schüler, allenfalls unter Beizug einer Lehrperson
-der Orientierungsschule, die geeignete Lösung. Es ist ihm freigestellt, weitere
-Abklärungen anzuordnen und allenfalls das Schulinspektorat beizuziehen. Anschliessend erlässt der Schulrat auf Antrag des Schulpräsidiums bis spätestens
-31. Mai eine beschwerdefähige Verfügung.
+2
+
+Ein Zuweisungsgespräch ist nur in Zweifelsfällen verpflichtend und kann im
+gegenseitigen Einverständnis zwischen Lehrperson und Erziehungsberechtigten
+entfallen.
+3
+Die Zuweisung aus der Kleinklasse erfolgt im Normalfall in die Werkschule
+oder Stammklasse C, kann aber nach geeigneter Abklärung durch die Schulleitung auch in die Realschule oder die Stammklasse B erfolgen. Für den Übertritt
+von der 6. Primarklasse in die Werkschule oder Stammklasse C erfolgt die Zuweisung und Abklärung durch die Schulleitung gemäss der Vollzugsverordnung
+zur Verordnung über die Volksschule.
+4
+Eine Repetition der 6. Klasse ist grundsätzlich nicht vorgesehen. Ein begründetes Gesuch kann der Schulrat in Ausnahmefällen bewilligen.
+
+§ 24
+
+Zuweisungsentscheid
+
+Der Zuweisungsentscheid ist von der Klassenlehrperson, von den Erziehungsberechtigten und von der Schulleitung zu unterzeichnen. Er ist den Erziehungsberechtigten und den Abnehmerschulen bis spätestens 5. April zuzustellen.
+
 § 25
 
-25
+Uneinigkeit
+
+Kommt zwischen Erziehungsberechtigten und Klassenlehrperson für die geeignete Schulart keine Übereinstimmung zustande, so meldet die Klassenlehrperson
+die betreffende Schülerin oder den betreffenden Schüler der Schulleitung. Diese
+sucht in einem weiteren Gespräch zwischen Klassenlehrperson, Erziehungsberechtigten und Schülerin oder Schüler, allenfalls unter Beizug einer Lehrperson
+der Sekundarstufe I, die geeignete Lösung. Es ist ihr freigestellt, weitere Abklärungen anzuordnen und bei Bedarf die Fachstelle Schulaufsicht beizuziehen.
+Anschliessend erlässt der Schulrat auf Antrag der Schulleitung bis spätestens
+30. April eine beschwerdefähige Verfügung.
+
+§ 26
 
 Besondere Fälle
 
-In besonderen Fällen, das heisst, wenn kein offizieller Zuweisungsentscheid
-vorliegt, hat das Schulpräsidium das zuständige Schulinspektorat als antragstellende Instanz für den Entscheid beizuziehen. Der Entscheid ist durch den
-Schulrat zu fällen.
-§ 26
+In besonderen Fällen, das heisst wenn kein offizieller Zuweisungsentscheid
+vorliegt, hat die Schulleitung die Fachstelle Schulaufsicht als antragstellende
+Instanz für den Entscheid beizuziehen. Der Entscheid ist durch den Schulrat zu
+fällen.
 
-26
+§ 27
 
 Definitive Aufnahme
 
-Grundsätzlich ist der Schüler berechtigt, während des ersten Semesters die ihm
-zugewiesene Stammklasse der Orientierungsschule zu besuchen. Bei auftretenden Schwierigkeiten ist eine vorzeitige Versetzung im gegenseitigen Einvernehmen zwischen Lehrperson, Schüler und Eltern möglich. Bei fehlendem Einverständnis erlässt der Schulrat nach Rücksprache mit dem Schulinspektorat eine
-beschwerdefähige Verfügung.
-§ 27
+Grundsätzlich ist die Schülerin oder der Schüler berechtigt, während des ersten
+Semesters die ihm zugewiesene Stammklasse der Sekundarstufe I zu besuchen.
+Bei auftretenden Schwierigkeiten ist eine vorzeitige Versetzung im gegenseitigen
+Einvernehmen zwischen Lehrperson, Schülerin oder Schüler und Erziehungsberechtigten möglich. Bei fehlendem Einverständnis erlässt der Schulrat nach
+Rücksprache mit der Fachstelle Schulaufsicht eine beschwerdefähige Verfügung.
+SRSZ 1.2.2007
 
-27
+7
+
+613.211
+§ 28
 
 Rückmeldungen
 
 Gegen Ende des ersten Halbjahres führen die Lehrpersonen der Abgeber- und
 der Abnehmerschule ein Gespräch über den bisherigen Entwicklungsverlauf der
-Schüler in der Orientierungsschule und über die Richtigkeit des Zuweisungsentscheides. Die Einladung erfolgt durch die Abnehmerschule.
-§ 28
-
-28
+Schülerinnen oder Schüler in der Sekundarstufe I und über die Richtigkeit des
+Zuweisungsentscheides. Die Einladung erfolgt durch die Abnehmerschule.
+§ 29
 
 Zuweisungsquoten/Richtwerte
 
 1
 
-Die Sechstklasslehrperson teilt den Abnehmerschulen bis 31. Januar die voraussichtliche Zuweisungsquote ihrer Klasse mit. Bei auffallenden Abweichungen
-kann das zuständige Schulinspektorat zur Abklärung beigezogen werden.
+Die Sechstklasslehrperson teilt den Abnehmerschulen bis Ende Januar die
+voraussichtliche Zuweisungsquote ihrer Klasse mit. Bei auffallenden Abweichungen kann die Fachstelle Schulaufsicht zur Abklärung beigezogen werden.
 2
-Die Ergebnisse des Übertrittsverfahrens sind von den Gemeinde- und Bezirksschulen bis zum 5. Juni dem Erziehungsdepartement zu melden. Anhand kantonaler Erfahrungswerte wird die prozentuale Verteilung auf die verschiedenen
-Züge der Orientierungsschule überprüft und analysiert. Allenfalls können bei
-gravierenden Abweichungen für das künftige Zuweisungsverhalten geeignete
-Massnahmen angeordnet werden.
-§ 29
-
-29
+Die Ergebnisse des Übertrittsverfahrens sind von den betroffenen Schulen bis
+zum 31. Mai dem Amt für Volksschulen zu melden. Anhand kantonaler Erfahrungswerte wird die prozentuale Verteilung auf die verschiedenen Züge der Sekundarstufe I überprüft und analysiert. Allenfalls können bei gravierenden Abweichungen für das künftige Zuweisungsverhalten geeignete Massnahmen angeordnet werden.
+§ 30
 
 Unterstützung der Lehrpersonen
 
-Die Lehrpersonen, welche zusammen mit den Eltern über die Übertritte zu entscheiden haben, sind durch geeignete Massnahmen zu unterstützen, um mögSRSZ 31.1.2004
+Die Lehrpersonen, welche zusammen mit den Erziehungsberechtigten über die
+Übertritte zu entscheiden haben, sind durch geeignete Massnahmen zu unterstützen, um möglichst zuverlässig zuweisen zu können. Dazu gehören Informationen und Kurse zur Schülerinnen- und Schülerbeurteilung, Bereitstellung von
+freiwillig einsetzbaren schriftlichen Unterlagen wie Beobachtungsbogen, Beurteilungsbogen, Informationsschriften für die Erziehungsberechtigten, Vergleichsarbeiten.
 
-7
-
-613.211
-lichst zuverlässig zuweisen zu können. Dazu gehören Informationen und Kurse
-zur Schülerbeurteilung, Bereitstellung von freiwillig einsetzbaren schriftlichen
-Unterlagen wie Beobachtungsbogen, Beurteilungsbogen, Elterninformationsschriften, Vergleichsarbeiten.
-§ 29a
-
-30
-
-Übertrittskommission
-
-Das Erziehungsdepartement bezeichnet eine Kommission, die sich mit Fragen
-des Übertritts befasst und die erforderlichen Instrumente für die Schülerbeurteilung und für die Vergleichsarbeiten ausarbeitet. Sie hat keine Zuweisungsbefugnisse.
-
-c) Übertritte auf der Orientierungsschule
-§ 30
-
-31
+c) Übertritte innerhalb der dreiteiligen Sekundarstufe I
+§ 31
 
 Übertritte
 - aus der Werkschule in die Realschule
 
-Für den Übertritt von der Werkschule in die Realschule findet § 17 dieser Weisungen sinngemässe Anwendung.
-§ 31
+Für den Übertritt von der Werkschule in die Realschule findet § 18 dieses Reglements sinngemässe Anwendung.
+§ 32
 
-32
+- aus der Realschule in die Sekundarschule
 
-- aus der Sekundarschule in die Realschule oder aus der Realschule in die Werkschule
-
+Für die Übertritte von der Realschule in die Sekundarschule gelten sinngemäss
+die Bestimmungen des prüfungsfreien Übertrittsverfahrens.
+§ 33
 1
+
+- aus der Sekundarschule in die Realschule oder aus der Real
+schule in die Werkschule
 
 Der freiwillige Übertritt von einer Sekundarschulklasse in eine Parallelklasse
-der Realschule oder von einer Realschulklasse in eine Parallelklasse der Werkschule ist möglich, wenn die Eltern um eine Versetzung nachsuchen.
-2
-Anstelle einer Repetition können Sekundarschüler in die nächstfolgende Realschulklasse und Realschüler in die nächstfolgende Werkschulklasse übertreten.
-3
-Schüler, welche im ersten Jahr der dreiteiligen Orientierungsschule einer Abstufung in die nächsttiefere Stammklasse entgegenwirken wollen, können das
-Stützangebot aus dem Förderpool besuchen.
-4
-Kann ein Schüler der Orientierungsschule trotz Repetition einer Klasse nicht
-befördert werden, so kann der Schulrat eine Versetzung gemäss Abs. 2 verfügen.
-Vorher hat er die Eltern anzuhören.
-§ 32
-1
+der Realschule oder von einer Realschulklasse in eine Parallelklasse der Werkschule ist möglich, wenn die Erziehungsberechtigten um eine Versetzung nachsuchen.
 
-33
-
-Weitere Übertritte
-
-Schüler können bei entsprechenden Leistungen im Anschluss an den Besuch
-des Förderangebotes aus dem Förderpool im 1. Orientierungsschuljahr ohne
-Zeitverlust von der Realklasse in die Sekundarklasse übertreten.
-2
-Weitere Übertritte innerhalb der Orientierungsschule sind nur möglich, wenn
-die Voraussetzungen zum erfolgreichen Besuch der anspruchsvolleren Klasse
-gegeben sind. Der Schulrat entscheidet nach Rücksprache mit dem Schulinspektorat.
 8
 
 613.211
+2
 
-d) Umstufungsverfahren auf der kooperativen Orientierungsschule
-§ 33
+Anstelle einer Repetition können Schülerinnen und Schüler der Sekundarschule in die nächstfolgende Realschulklasse und Schülerinnen und Schüler der
+Realschule in die nächstfolgende Werkschulklasse übertreten.
+3
+Schülerinnen und Schüler, welche im ersten Jahr der dreiteiligen Sekundarstufe I einer Abstufung in die nächsttiefere Stammklasse entgegenwirken wollen,
+können das Stützangebot aus dem Förderpool besuchen.
+4
+Kann eine Schülerin oder ein Schüler der Sekundarstufe I trotz Repetition
+einer Klasse nicht befördert werden, so kann der Schulrat eine Versetzung gemäss Abs. 2 verfügen. Vorher hat er die Erziehungsberechtigten anzuhören.
+§ 34
 
-35
+Weitere Übertritte
 
-34
+1
+
+Schülerinnen und Schüler können bei entsprechenden Leistungen im Anschluss an den Besuch des Förderangebotes aus dem Förderpool im ersten Jahr
+der Sekundarstufe I ohne Zeitverlust von der Realklasse in die Sekundarklasse
+übertreten.
+2
+Weitere Übertritte innerhalb der Sekundarstufe I sind nur möglich, wenn die
+Voraussetzungen zum erfolgreichen Besuch der anspruchsvolleren Klasse gegeben sind. Die Schulleitung entscheidet nach Rücksprache mit der Fachstelle
+Schulaufsicht.
+
+d) Umstufungsverfahren innerhalb der kooperativen Sekundarstufe I
+§ 35
 
 Umstufungsverfahren
 
-Das Umstufungsverfahren ersetzt auf der kooperativen Orientierungsschule die
-Promotionsregelung. Die Durchlässigkeit zwischen den Stammklassen und den
+Das Umstufungsverfahren ersetzt auf der kooperativen Sekundarstufe I die Promotionsregelung. Die Durchlässigkeit zwischen den Stammklassen und den
 Niveaufächern wird in der Regel zweimal pro Schuljahr gewährleistet.
-§ 34
-
-36
+§ 36
 
 Zuweisungskriterien für die Stammklassen
 
 1
 
-Schüler der Stammklasse mit höheren Ansprüchen (A) erfüllen die Anforderungen des Lehrplanes der Sekundarschule und können höchstens in zwei Niveaufächern dem tieferen Niveau zugeteilt sein.
+Schülerinnen und Schüler der Stammklasse A (höhere Ansprüche) erfüllen die
+Anforderungen des Lehrplans der Sekundarschule und können höchstens in zwei
+Niveaufächern dem tieferen Niveau B zugeteilt sein.
 2
-Schüler der Stammklasse mit mittleren Ansprüchen (B) erfüllen die Anforderungen des Lehrplans der Realschule und können höchstens in zwei Niveaufächern dem höheren Niveau zugeteilt sein.
+Schülerinnen und Schüler der Stammklasse B (mittlere Ansprüche) erfüllen die
+Anforderungen des Lehrplans der Realschule und können höchstens in zwei
+Niveaufächern dem höheren Niveau A zugeteilt sein.
 3
-Schüler der Stammklasse mit Grundansprüchen (C) erfüllen die Anforderungen
-des Lehrplanes der Werkschule.
-§ 35
-
-37
+Schülerinnen und Schüler der Stammklasse C (Grundansprüche) erfüllen die
+Anforderungen des Lehrplans der Werkschule.
+§ 37
 
 Stammklassenumstufung
 
 1
 
 Die Stammklassenumstufung erfolgt unter Berücksichtigung der Fachnoten in
-den Kernfächern Deutsch, Mathematik, Fremdsprachen und Realien und einer
-Gesamtbeurteilung des Lern- und Arbeitsverhaltens.
+den Promotionsfächern Deutsch, Mathematik, Fremdsprachen und Mensch &
+Umwelt (gemäss § 10 Abs. 2) und einer Gesamtbeurteilung des Lern- und Arbeitsverhaltens.
 2
-Eine Aufstufung erfolgt, wenn die Lernziele in den Kernfächern erreicht worden
-sind und die Leistungen gut bis sehr gut sind.
+Eine Aufstufung erfolgt, wenn die Lernziele in den Promotionsfächern erreicht
+worden sind und die Leistungen gut bis sehr gut sind.
+SRSZ 1.2.2007
+
+9
+
+613.211
 3
-Eine Abstufung erfolgt, wenn die Lernziele in den Kernfächern nicht erreicht
-worden sind und wenn die Leistungen nicht genügend sind.
-§ 36
 
-38
+Eine Abstufung erfolgt, wenn die Lernziele in den Promotionsfächern nicht
+erreicht worden sind und wenn die Leistungen nicht genügend sind.
 
-Umstufung in die Stammklasse mit Grundansprüchen
+§ 38
 
-Die Zuweisung in die Stammklasse C ist in der Verordnung über die Volksschulen (§ 27) speziell geregelt.
-§ 37
+Umstufung in die Stammklasse C (Grundansprüche)
 
-39
+Die Zuweisung in die Stammklasse C ist in der Vollzugsverordnung zur Verordnung über die Volksschule speziell geregelt.
+
+§ 39
 
 Zuweisungskriterien für die Niveaufächer
 
@@ -584,23 +575,16 @@ Sekundarschule gefolgt werden kann.
 Die Einteilung in das tiefere Niveau erfolgt, wenn dem Stoff des Lehrplans der
 Sekundarschule nicht gefolgt werden kann.
 3
-Schüler der Stammklasse C können bei entsprechenden Leistungen dem tieferen Niveau zugeteilt sein.
-§ 38
-
-40
+Schülerinnen und Schüler der Stammklasse C können bei entsprechenden
+Leistungen dem tieferen Niveau B zugeteilt sein.
+§ 40
 
 Verfahren für die Ersteinstufung in die Niveaufächer
 
-Die Zuteilung in die Niveaufächer finden analog des Übertrittsverfahrens am
+Die Zuteilung in die Niveaufächer findet analog des Übertrittsverfahrens am
 Ende der 6. Klasse statt.
-SRSZ 31.1.2004
 
-9
-
-613.211
-§ 39
-
-41
+§ 41
 
 Umstufungen in den Niveauklassen
 
@@ -609,199 +593,68 @@ Umstufungen in den Niveauklassen
 Eine Niveauumstufung erfolgt unter Berücksichtigung der Leistungsnote und
 einer Beurteilung im Lern- und Arbeitsverhalten in diesem Niveaufach.
 2
-Bei guten bis sehr guten Fachnoten und gutem Lern- und Arbeitsverhalten
-erfolgt eine Aufstufung.
+Bei guten bis sehr guten Fachnoten und erreichten Lernzielen im Lern- und
+Arbeitsverhalten erfolgt eine Aufstufung.
 3
-Bei ungenügenden Fachnoten und schwachem Lern- und Arbeitsverhalten
-erfolgt eine Abstufung.
-§ 40
+Bei ungenügenden Fachnoten und nicht erreichten Lernzielen im Lern- und
+Arbeitsverhalten erfolgt eine Abstufung.
 
-42
+§ 42
 
 Weitere Umstufungen
 
-1
+Über Sonderfälle entscheidet die Schulleitung nach Rücksprache mit der Fachstelle Schulaufsicht. Sie kann allenfalls den Schulpsychologischen Beratungsdienst beiziehen.
 
-Über Sonderfälle entscheidet der Schulrat nach Rücksprache mit dem Schulinspektor. Er kann allenfalls den schulpsychologischen Beratungsdienst beiziehen.
-§ 41
-
-43
-
-Freiwillige Abstufung
-
-1
-
-Auf begründetes Gesuch der Eltern kann die freiwillige Abstufung in den
-Stammklassen durch den Schulrat bewilligt werden.
-2
-Die freiwillige Abstufung in den Niveaufächern kann durch die Klassenlehrperson nach Anhören der Lehrerschaft bewilligt werden.
-§ 42
-
-44
-
-Verfahren, Zusammenarbeit mit den Eltern, Fristen und Rechtsmittel
-
-1
-
-Zeichnet sich eine Umstufung ab, so hat die Lehrperson die Pflicht, die Eltern
-mindestens einen Monat vor der Zeugnisabgabe zu informieren und ein Umstufungsgespräch mit den Beteiligten zu führen.
-2
-Die Schulleitung fällt die Umstufungsentscheide auf Antrag der Klassenlehrperson. Sind die Eltern mit dem Umstufungsentscheid nicht einverstanden,
-erlässt der Schulrat eine beschwerdefähige Verfügung.
-IV. Schlussbestimmungen
 § 43
-
-45
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Weisungen werden alle ihnen widersprechenden
-Vorschriften aufgehoben, insbesondere die Weisungen über Schülerbeurteilung,
-46
-Promotion und Übertritte an der Volksschule vom 20. November 1979 und das
-Regulativ für den Eintritt und die Aufnahmeprüfung in die Sekundarschule vom
-47
-3. Januar 1968.
-§ 44
 1
 
-48
+Freiwillige Umstufung
 
-Schlussbestimmungen
-49
-
-Diese Weisungen treten am 1. Mai 1988 in Kraft.
-Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
+Auf begründetes Gesuch der Erziehungsberechtigten kann die freiwillige Umstufung in den Stammklassen durch die Schulleitung bewilligt werden.
 2
-
+Die freiwillige Umstufung in den Niveaufächern kann durch die Klassenlehrperson nach Anhören der beteiligten Fachlehrpersonen bewilligt werden.
 10
 
 613.211
+§ 44
+
+Verfahren, Zusammenarbeit mit den Erziehungsberechtigten,
+Fristen und Rechtsmittel
+
+1
+
+Zeichnet sich eine Umstufung ab, so hat die Lehrperson die Pflicht, die Erziehungsberechtigten mindestens sechs Wochen vor der Zeugnisabgabe zu informieren und ein Umstufungsgespräch mit den Beteiligten zu führen.
+2
+Die Schulleitung fällt die Umstufungsentscheide auf Antrag der Klassenlehrperson. Sind die Erziehungsberechtigten mit dem Umstufungsentscheid nicht
+einverstanden, erlässt der Schulrat eine beschwerdefähige Verfügung.
+IV. Schlussbestimmungen
 § 45
 
-50
-
-Übergangsbestimmung
-
-Den beiden kooperativen Orientierungsschulen Einsiedeln und Oberarth wird
-eine Übergangsfrist zur Anpassung der vorgenommenen Bezeichnungen bis
-Anfang Schuljahr 2003 / 2004 eingeräumt.
-
-Übergangsbestimmung zur Änderung vom 22. Mai 2003
-Diese Änderung findet auf Schüler der 2. und 3. Orientierungsschule, die noch
-nicht gemäss dem neuen Mathematiklehrmittel unterrichtet werden, keine Anwendung. Für sie gilt weiterhin die bisherige Regelung.
+Inkrafttreten
 
 1
 
-GS 17-745 mit Änderungen vom 21. September 1994 (GS 18-518); 20. Mai 1999 (GS 19394), vom 5. Juni 2002 (Abl 2002 1186) und vom 22. Mai 2003 (Abl 2003 974).
-SRSZ 611.210.
 3
-Neu eingefügt am 21. September 1994.
-4
-Fassung vom 21. September 1994.
-5
-Abs. 2 Fassung vom 21. September 1994.
-6
-Abs. 1, 2 und 3 Fassung vom 5. Juni 2002; Abs. 4, 5 und 6 Fassung vom 21. September
-1994.
-7
-Abs. 2 Fassung vom 21. September 1994.
-8
-Abs. 1 Fassung vom 21. September 1994.
-9
-Abs. 2 in der Fassung vom 22. Mai 2003, Abs. 3 in der Fassung vom 20. Mai 1999, Abs. 5 in
-der Fassung vom und Abs. 6 neu eingefügt am 5. Juni 2002.
-10
-Abs. 1 und 2 Fassung vom 21. September 1994.
-11
-Fassung vom 21. September 1994.
-12
-Abs. 1 Fassung vom 5. Juni 2002 und Abs. 2 Fassung vom 21. September 1994.
-13
-Fassung vom 5. Juni 2002.
-14
-Abs. 2 Fassung vom 5. Juni 2002.
-15
-Überschrift und Abs. 1 Fassung vom 5. Juni 2002.
-16
-Fassung vom 5. Juni 2002..
-17
-Fassung vom 5. Juni 2002.
-18
-Abs. 1 und 2 Fassung vom 5. Juni 2002.
-19
-Fassung vom 5. Juni 2002.
-20
-Fassung vom 21. September 1994.
-21
-Fassung vom 5. Juni 2002.
-22
-Abs. 2 Fassung vom 21. September 1994; Abs. 1 und 3 Fassung vom 5. Juni 2002.
-23
-Fassung vom 21. September 1994.
-24
-Fassung vom 5. Juni 2002.
-25
-Fassung vom 21. September 1994.
-26
-Fassung vom 5. Juni 2002.
-27
-Fassung vom 5. Juni 2002.
-28
-Abs. 1 Fassung vom 21. September 1994; Abs. 2 Fassung vom 5. Juni 2002.
-29
-Fassung vom 21. September 1994.
-30
-Fassung vom 5. Juni 2002.
+
+Dieses Reglement tritt auf das Schuljahr 2006/2007 in Kraft.
+Mit dem Inkrafttreten des Reglements werden die Weisungen über Schülerbeur4
+teilung, Promotion und Übertritte an der Volksschule vom 3. Februar 1988
+aufgehoben.
+3
+Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
+aufgenommen
 2
 
-SRSZ 31.1.2004
+1
+
+GS 21-74.
+SRSZ 611.210.
+3
+1. August 2006 (Abl 2006 1135).
+4
+GS 17-745.
+2
+
+SRSZ 1.2.2007
 
 11
-
-613.211
-31
-
-Fassung vom 5. Juni 2002.
-Abs. 3 in der Fassung vom und Abs. 4 neu eingefügt am 5. Juni 2002.
-33
-Fassung vom 5. Juni 2002 (Abs. 2 neu).
-34
-Neu eingefügt am 5. Juni 2002.
-35
-Fassung vom 5. Juni 2002.
-36
-Fassung vom 5. Juni 2002.
-37
-Neu eingefügt am 5. Juni 2002.
-38
-Neu eingefügt am 5. Juni 2002.
-39
-Neu eingefügt am 5. Juni 2002.
-40
-Neu eingefügt am 5. Juni 2002.
-41
-Neu eingefügt am 5. Juni 2002.
-42
-Neu eingefügt am 5. Juni 2002.
-43
-Neu eingefügt am 5. Juni 2002.
-44
-Neu eingefügt am 5. Juni 2002.
-45
-In der Fassung vom 5. Juni 2002 wird der bisherige § 33 zu § 43.
-46
-GS 17-185.
-47
-GS 15-511.
-48
-In der Fassung vom 5. Juni 2002 wird der bisherige § 34 zu § 44.
-49
-Änderung vom 20. Mai 1999 ist am 1. August 1999; vom 5. Juni 2002 am 1. August 2002
-(Abl 2002 1190); vom 22. Mai 2003 am 1. August 2003 (Abl 2003 975) in Kraft getreten.
-50
-Neu eingefügt am 5. Juni 2002.
-32
-
-12
