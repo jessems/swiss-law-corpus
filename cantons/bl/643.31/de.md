@@ -3,20 +3,21 @@ jurisdiction: "BL"
 number: "643.31"
 title: "Verordnung über die Abschlussprüfungen der Fachmaturitätsschule an den Gymnasien"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/7252/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/7257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2010"
 format: "pdf"
 ---
 
-1
-
 643.31
+
+1
 
 Verordnung
 über die Abschlussprüfungen der Fachmaturitätsschule
 an den Gymnasien
 Vom 11. Mai 2004
+
 GS 35.0137
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
@@ -27,6 +28,7 @@ Organisation und Durchführung sowie die Erteilung des Fachmittelschul- und des
 Fachmaturitäts-Ausweises.
 2
 Fachmaturitätsschulen werden an den Gymnasien Liestal, Muttenz, Münchenstein und Oberwil geführt.
+
 1
 
 A.
@@ -36,8 +38,9 @@ Fachmittelschul-Ausweis
 §2
 Zweck der Prüfungen
 Durch die Prüfungen weisen sich die Schülerinnen und Schüler über die Erfüllung
-der im Lehrplan aufgeführten Lernziele sowie über die Reife, die der Besuch einer
-Pädagogischen Hochschule, einer Fachhochschule oder einer Höheren Fachschule erfordert, aus.
+der im Lehrplan aufgeführten Lernziele sowie über die Reife, die der Besuch
+einer Pädagogischen Hochschule, einer Fachhochschule oder einer Höheren
+Fachschule erfordert, aus.
 §3
 Zeitpunkt der Prüfungen
 Die Abschlussprüfungen finden am Ende der Schulzeit statt.
@@ -53,7 +56,7 @@ Prüfungen erscheinen können, haben dies umgehend mit einem Arztzeugnis zu
 belegen. Die Schulleitung legt die Termine der Nachholprüfungen fest.
 3
 Sind im letzten Semester vor den Abschlussprüfungen nicht alle verlangten
-73 - 1.9.2004
+79 - 1.9.2007
 
 2
 
@@ -67,7 +70,6 @@ Die Schulleitungskonferenz der Gymnasien (SLK) legt die Prüfungstermine der
 Fachmaturitätsschule fest.
 §6
 Aufsicht über die Prüfungen
-1
 Der Schulrat des jeweiligen Gymnasiums beaufsichtigt die Prüfungen.
 2
 Der Schulrat kann auf Antrag der Schulleitung die Rahmenbedingungen dieser
@@ -77,6 +79,9 @@ DELF, First Certificate usw.) zu ermöglichen.
 3
 Die SLK stellt sicher, dass an den einzelnen Gymnasien für die Prüfungen
 gemäss Absatz 2 gleichwertige Bedingungen herrschen, die Lehrpläne eingehalten werden und die Prüfungen inhaltlich und umfangmässig gleichwertig sind.
+
+1
+
 §7
 
 Prüfungsleitung, Examinatorinnen und Examinatoren,
@@ -109,41 +114,65 @@ Sport,
 11. Selbständige Arbeit.
 
 3
-
-643.31
-
-4
-
 §9
 Prüfungsfächer, Art und Dauer der Prüfungen
+1
 Prüfungen finden in den folgenden Fächern statt:
 1. Deutsch
-4 Std. schriftlich und 15 Min. mündlich
+4 Std. schriftlich und
 2. Französisch
-3 Std. schriftlich und 15 Min. mündlich
+3 Std. schriftlich und
 3. Mathematik
-3 Std. schriftlich und 15 Min. mündlich
+3 Std. schriftlich und
 4. Englisch
-15 Min. mündlich
 5. Biologie
-15 Min. mündlich
 6. Geschichte
-15 Min. mündlich
 7. Geographie
-15 Min. mündlich
-8. Musik (falls der Berufsfeld-Ergän30 Min. mündlich
-zungkurs Instrument besucht wurde, kann das Instru ment in die
+8. Musik (falls der Berufsfeld-Ergänzungkurs Instrument besucht wurde, kann das Instru ment in die
 Prüfung integriert werden)
 9. Bildnerisches Gestalten
 4 Std. gestalterisch
 10. Sport
-30 Min. praktisch
 11. Berufsfeldfächer
-15 Min. mündlich
 Bildnerisches Gestalten/Werken 4 Std. gestalterisch
 Musik
+
+643.31
+
+15 Min. mündlich
+15 Min. mündlich
+15 Min. mündlich
+15 Min. mündlich
+15 Min. mündlich
+15 Min. mündlich
+15 Min. mündlich
 30 Min. mündlich
+
+a.
+b.
+c.
+d.
+
+Deutsch: Ein Aufsatz;
+Französisch: Eine redaktionelle Textarbeit;
+Mathematik: Lösen einiger Aufgaben;
+Bildnerisches Gestalten/Werken: Eine gestalterische Aufgabe.
+
+§ 12
+
+Prüfungsaufgaben der schriftlichen und gestalterischen
+Prüfungen
+Die Themen und Aufgaben für die schriftlichen und gestalterischen Prüfungen
+werden von der Examinatorin oder vom Examinator gestellt und von der Prüfungsleitung der Expertin
+oder dem Experten zur Begutachtung vorgelegt.
+§ 13
+
+30 Min. praktisch
+15 Min. mündlich
+30 Min. mündlich
+
 2
+
 Jede Kandidatin und jeder Kandidat wird in sechs Fächern geprüft.
 3
 Die Prüfungen in den Fächern Deutsch, Französisch und Mathematik sind
@@ -159,19 +188,12 @@ Musik oder Bildnerisches Gestalten;
 d. Soziales:
 Pädagogik und Psychologie oder Soziale Fragestellungen.
 5
+
 Die Kandidatinnen und Kandidaten der Berufsfelder Gesundheit und Soziales
 wählen ihr Berufsfeld-Prüfungsfach.
 6
 Jede Kandidatin und jeder Kandidat wählt zwei weitere Prüfungsfächer gemäss
 Absatz 1. Ausgeschlossen ist Biologie, falls Biologie G gewählt wurde.
-
-a.
-b.
-c.
-d.
-
-1
-
 § 10
 Prüfungsinhalte
 1
@@ -182,22 +204,11 @@ wie auf den Umfang der erworbenen Kenntnisse und Fähigkeiten.
 § 11
 Schriftliche und gestalterische Prüfungen
 An den schriftlichen und gestalterischen Prüfungen werden mindestens verlangt:
-73 - 1.9.2004
+79 - 1.9.2007
 
 643.31
-Deutsch: Ein Aufsatz;
-Französisch: Eine redaktionelle Textarbeit;
-Mathematik: Lösen einiger Aufgaben;
-Bildnerisches Gestalten/Werken: Eine gestalterische Aufgabe.
 
-§ 12
-
-Prüfungsaufgaben der schriftlichen und gestalterischen
-Prüfungen
-Die Themen und Aufgaben für die schriftlichen und gestalterischen Prüfungen
-werden von der Examinatorin oder vom Examinator gestellt und von der Prüfungsleitung der Expertin
-oder dem Experten zur Begutachtung vorgelegt.
-§ 13
+4
 
 Hilfsmittel, Information an den schriftlichen und gestalterischen
 Prüfungen
@@ -227,7 +238,6 @@ Arbeiten werden mit einem Notenvorschlag der Expertin oder dem Experten zur
 Überprüfung zugestellt.
 § 15
 Mündliche Prüfungen
-1
 Die mündlichen Prüfungen finden in Gruppen von höchstens vier Kandidatinnen
 und Kandidaten oder einzeln statt.
 2
@@ -236,29 +246,18 @@ Beachtung von § 10 freigestellt.
 3
 Die Expertin oder der Experte führt ein Protokoll.
 
+1
+
+643.31
+
 5
-
-643.31
-
 4
-
-6
-
-643.31
 
 Die erbrachten Leistungen werden nach jeder Prüfungsgruppe beurteilt.
 Die Examinatorin oder der Examinator beurteilt zusammen mit der Expertin oder
 dem Experten die Prüfung und macht den Vorschlag für die gemeinsam festzusetzende Prüfungsnote. Bei Meinungsverschiedenheiten entscheidet die
 Prüfungsleitung.
-
-§ 19
-Schweigepflicht
-1
-Die Noten der Prüfungen dürfen den Kandidatinnen und Kandidaten erst nach
-der Abschlusskonferenz mitgeteilt werden.
-2
-Weder über die Aufgabenstellung noch die Bewertung der mündlichen und
-schriftlichen Prüfungen darf vor der Abschlusskonferenz Auskunft erteilt werden.
+5
 
 § 16
 Prüfungsnoten
@@ -268,24 +267,8 @@ Die Leistungen in den Prüfungen werden mit ganzen und halben Noten bewertet.
 Die 6 ist die höchste Note, die 1 die tiefste.
 3
 Noten unter 4 stehen für ungenügende Leistungen.
-
-§ 20
-Abschlusskonferenzen
-1
-Die Abschlusskonferenzen der einzelnen Klassen setzen sich zusammen aus
-der Prüfungsleitung und allen Lehrerinnen und Lehrern, die gemäss § 8 für den
-Prüfungserfolg massgebende Noten setzen.
-2
-Sie treten nach Abschluss der Prüfungen zur Feststellung der Prüfungsergebnisse zusammen. Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 22 die
-Prüfung erfolgreich abgeschlossen wurde.
-3
-Sie stellen Antrag an den Schulrat zur Feststellung und Erwahrung der Prüfungsnoten und Prüfungsergebnisse.
-
-5
-
 § 17
 Berechnung der Abschlussnoten
-1
 in jedem der in § 8 erwähnten Fächer wird ein arithmetischer Mittelwert berechnet. Dabei werden folgende Noten berücksichtigt:
 a. In nichtgeprüften Fächern die Noten der letzten beiden Zeugnisse;
 b. in Fächern mit nur einer Prüfung die Noten der letzten beiden Zeugnisse
@@ -294,36 +277,46 @@ c. in Fächern mit zwei Prüfungen die Noten der letzten beiden Zeugnisse sowie
 die beiden Prüfungsnoten;
 d. im Berufsfeld die Berufsfeldnoten der letzten beiden Zeugnisse sowie die
 doppelt gewichtete Prüfungsnote.
+
+1
+
 2
+
 Jeder Mittelwert ist anschliessend auf die nächstgelegene ganze oder halbe
 Note auf- oder abzurunden.
 3
-Liegt der Mittelwert genau zwischen einer ganzen und einer halben Note, ist
-nach der Erfahrungsnote, welche das arithmetisches Mittel der beiden letzten
-Zeugnisnoten bildet, auf- oder abzurunden.
+Liegt der Mittelwert genau in der Mitte zwischen einer ganzen und einer halben
+Note, ist er aufzurunden.1
 4
-Sind Mittelwert und Erfahrungswert gleich und liegen sie genau zwischen einer
-ganzen und einer halben Note, sind gleich viele solcher Mittelwerte auf- wie
-abzurunden, sofern ihre Anzahl gerade ist. Bei ungerader Anzahl ist einer mehr
-auf- als abzurunden.
-5
-Über die Reihenfolge mehrerer auf- und abzurundender Mittelwerte entscheidet
-nach Anhörung der Fachlehrerinnen und Fachlehrer die Prüfungsleitung.
-§ 18
+und 5 ...2
+§ 183
 Kontrolle der Noten
 Nach Abschluss der mündlichen Prüfungen veranlasst die Prüfungsleitung die
-Kontrolle der Abschlussnotenberechnungen und bereinigt die Rundungsanträge
-gemäss § 18 Absätze 4 und 5 zuhanden der Abschlusskonferenz.
+Kontrolle der Abschlussnotenberechnungen zu Handen der Abschlusskonferenz.
 
-73 - 1.9.2004
+643.31
 
-§ 21
+6
+
+§ 20
+Abschlusskonferenzen
+Die Abschlusskonferenzen der einzelnen Klassen setzen sich zusammen aus
+der Prüfungsleitung und allen Lehrerinnen und Lehrern, die gemäss § 8 für den
+Prüfungserfolg massgebende Noten setzen.
+2
+Sie treten nach Abschluss der Prüfungen zur Feststellung der Prüfungsergebnisse zusammen. Es wird in jedem einzelnen Fall festgestellt, ob gemäss § 21
+die Prüfung erfolgreich abgeschlossen wurde.1
+3
+Sie stellen Antrag an den Schulrat zur Feststellung und Erwahrung der Prüfungsnoten und Prüfungsergebnisse.
+1
+
+§ 212
 Erteilung des Fachmittelschul-Ausweises
-Der Fachmittelschul-Ausweis wird erteilt, wenn alle der nachfolgenden Bedingungen erfüllt sind:
-a. der Durchschnitt aus allen Abschlussnoten mindestens 4,0 erreicht;
-b. höchstens drei Abschlussnoten ungenügend sind und
-c. die Summe der Notenabweichungen von 4,0 nach unten nicht mehr als 2,0
-Punkte beträgt.
+Der Fachmittelschul-Ausweis wird erteilt, wenn die beiden folgenden Bedingungen erfüllt sind:
+a. In den 11 Abschlussnoten die doppelte Summe aller Notenabweichungen von
+4 nach unten nicht grösser ist als die Summe aller Notenabweichungen von
+4 nach oben.
+b. In den 11 Abschlussnoten nicht mehr als drei Noten unter 4 erteilt wurden.
 § 22
 Nichterteilung des Fachmittelschul-Ausweises
 1
@@ -333,49 +326,56 @@ schriftlich mit.
 Diese Mitteilung ist mit einer Rechtsmittelbelehrung gemäss § 26 zu versehen.
 § 23
 Wiederholung der Abschlussprüfung
-1
 Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen worden ist,
 kann sie einmal wiederholen.
 2
 In diesem Fall ist das letzte Schuljahr zu wiederholen, unabhängig davon, ob an
 der Fachmaturitätsschule schon einmal ein Schuljahr wiederholt worden ist.
+
+1
+
 § 24
 Nicht massgebliche Fächer und besondere Unterrichtsformen
-1
 In den bis zum Ende des Unterrichts besuchten Freifächern wird die Erfahrungsnote oder der Vermerk "besucht" im Abschlusszeugnis eingetragen.
 2
 Die Erfahrungsnote wird aus dem arithmetischen Mittel der letzten beiden
-
-7
-
-643.31
-
-8
-
-643.31
-
 Zeugnisnoten durch Auf- oder Abrunden auf die nächstliegende ganze oder halbe
 Note bestimmt. Liegt das Mittel genau zwischen einer ganzen und einer halben
 Note, wird gemäss Antrag der Fachlehrerinnen und Fachlehrer gerundet.
 3
 Die Themen der Projektarbeit werden im Fachmittelschul-Ausweis eingetragen.
 
-a.
+1
 
-die Hauptaufschrift: Kanton Basel Landschaft; als Untertitel "FachmaturitätsAusweis", mit dem Vermerk "gesamtschweizerisch anerkannter
-Fachmaturitäts-Ausweis";
-die Bezeichnung der Schule, die ihn ausstellt;
-den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer:
-Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
-oder des Inhabers;
-die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
-die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
-das Thema und die Bewertung der Selbständigen Arbeit;
-die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
-das Thema und die Beurteilung der Fachmaturitätsarbeit;
-die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der
-Bildungs-, Kultur- und Sportdirektion sowie
-den Ort der Fachmaturitätsschule und das Datum.
+§ 19
+Schweigepflicht
+1
+Die Noten der Prüfungen dürfen den Kandidatinnen und Kandidaten erst nach
+der Abschlusskonferenz mitgeteilt werden.
+2
+Weder über die Aufgabenstellung noch die Bewertung der mündlichen und
+schriftlichen Prüfungen darf vor der Abschlusskonferenz Auskunft erteilt werden.
+1
+2
+3
+
+Fassung vom 31. Oktober 2006 (GS 35.1021), rückwirkend in Kraft seit 1. August 2006.
+Aufgehoben am 31. Oktober 2006 (GS 35.1021), mit rückwirkend ab 1. August 2006.
+Fassung vom 31. Oktober 2006 (GS 35.1021), rückwirkend in Kraft seit 1. August 2006.
+
+79 - 1.9.2007
+
+1
+2
+
+Fassung vom 31. Oktober 2006 (GS 35.1021), rückwirkend in Kraft seit 1. August 2006.
+Fassung vom 31. Oktober 2006 (GS 35.1021), rückwirkend in Kraft seit 1. August 2006.
+
+643.31
+
+8
+
+643.31
 
 § 25
 Fachmittelschul-Ausweis
@@ -394,6 +394,23 @@ g. das Thema und die Bewertung der Selbständigen Arbeit;
 h. die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der
 Bildungs-, Kultur- und Sportdirektion sowie
 i. den Ort der Fachmaturitätsschule und das Datum.
+
+c.
+
+den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer:
+Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin
+oder des Inhabers;
+die Bestätigung und Bewertung der Fächer der Allgemeinbildung;
+die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer;
+das Thema und die Bewertung der Selbständigen Arbeit;
+die Bestätigung und Beurteilung der praktischen Leistungen oder der ergänzten Allgemeinbildung für den Zugang zu den Pädagogischen Hochschulen;
+das Thema und die Beurteilung der Fachmaturitätsarbeit;
+die Unterschrift der Schulleitung und der Vorsteherin oder des Vorstehers der
+Bildungs-, Kultur- und Sportdirektion sowie
+den Ort der Fachmaturitätsschule und das Datum.
+
+7
+
 § 26
 Rechtsmittel
 Gegen einzelne Prüfungsnoten oder gegen das Nichtbestehen der Abschlussprüfung kann innert 10 Tagen nach Eröffnung beim Regierungsrat schriftlich und
@@ -401,8 +418,13 @@ begründet Beschwerde erhoben werden.
 
 B.
 
-b.
-c.
+Fachmaturitäts-Ausweis
+
+§ 27
+Erteilung des Fachmaturitäts-Ausweises
+Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des
+Fachmittelschul-Ausweises gegeben sind und die praktischen Leistungen oder
+ergänzte Allgemeinbildung sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet worden sind.
 
 d.
 e.
@@ -423,17 +445,8 @@ Schlussbestimmungen
 
 § 30
 Aufhebung bisherigen Rechts
-Die Verordnung vom 15. Juli 20031 über die Diplomprüfungen der DMS-3 an den
+Die Verordnung vom 15. Juli 2003 1 über die Diplomprüfungen der DMS-3 an den
 Gymnasien wird auf den 31. Juli 2006 aufgehoben.
-
-Fachmaturitäts-Ausweis
-
-§ 27
-Erteilung des Fachmaturitäts-Ausweises
-Die Fachmaturität ist bestanden, wenn die Voraussetzungen für die Erteilung des
-Fachmittelschul-Ausweises gegeben sind und die praktischen Leistungen oder
-ergänzte Allgemeinbildung sowie die Fachmaturitätsarbeit mindestens mit genügend bewertet worden sind.
-
 § 31
 In-Kraft-Treten
 Diese Verordnung tritt am 1. August 2004 in Kraft.
@@ -441,8 +454,12 @@ Diese Verordnung tritt am 1. August 2004 in Kraft.
 § 28
 Fachmaturitäts-Ausweis
 Der Fachmaturitäts-Ausweis enthält:
+a. die Hauptaufschrift: Kanton Basel Landschaft; als Untertitel "FachmaturitätsAusweis", mit dem Vermerk "gesamtschweizerisch anerkannter
+Fachmaturitäts-Ausweis";
+b. die Bezeichnung der Schule, die ihn ausstellt;
+
 1
 
-73 - 1.9.2004
+79 - 1.9.2007
 
 GS 34.1092, SGS 643.31
