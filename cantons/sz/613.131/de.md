@@ -1,136 +1,200 @@
 ---
 jurisdiction: "SZ"
 number: "613.131"
-title: "Weisungen über die Führung von Hilfsschulen"
+title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "1978-04-01"
-source: "https://www.lexfind.ch/tolv/85411/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/85413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
 
-# Weisungen über die Führung von Hilfsschulen[^1]
+# Weisungen über das sonderpädagogische Angebot[^1]
 
-(Vom 26. Januar 1978)
+(Vom 5. Juli 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf § 16 des Volksschul-Statuts vom 18. Februar 1974,[^2]
+gestützt auf §§ 28 und 29 der Verordnung über die Volksschule vom 19. Oktober 2005[^2] und die Vollzugsverordnung zur Verordnung über die Volksschule vom 14. Juni 2006,[^3]
 
 beschliesst:
 
-###### § 1 Begriff
+# I. Allgemeines
 
-Die Hilfsschulen dienen der Erziehung und Bildung jener schulpflichtigen Kinder, welche infolge verminderter Begabung oder einer Lernbehinderung dem Unterricht in den Primarklassen nicht zu folgen vermögen und daher einer besonderen Schulung bedürfen.
+###### § 1 Grundsatz
 
-###### § 2 Organisation
+<sup>1</sup> Die Schulträger entwickeln im Rahmen der kantonalen Vorgaben ein Konzept zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen. Dieses beschreibt das Angebot und die Zuständigkeiten auf der lokalen Ebene.
 
-<sup>1</sup> Die Hilfsschule ist in drei oder mehr Schulabteilungen zu gliedern.
+<sup>2</sup> Der Schulträger legt das Konzept dem Amt für Volksschulen zur Genehmigung vor.
 
-<sup>2</sup> Kleinere Schulorte können die Hilfsschule auch in zwei Abteilungen führen (Unterstufe und Mittelstufe).
+<sup>3</sup> Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement gelten wegleitend.
 
-<sup>3</sup> Weitere Organisationsformen bedürfen der Bewilligung des Erziehungsrates.
+###### § 2 Arten und Umfang
 
-###### § 3 Errichtung, Aufhebung
+<sup>1</sup> Die Arten und der Umfang des sonderpädagogischen Angebots werden in der Vollzugsverordnung zur Verordnung über die Volksschule festgelegt.
 
-Über die Errichtung oder Aufhebung von Hilfsschulen entscheidet der Erziehungsrat auf Antrag des Schulträgers.
+<sup>2</sup> Das sonderpädagogische Angebot umfasst auf allen Stufen der Volksschule die folgenden Arten:
 
-###### § 4 Standorte, Einzugsgebiete
+- a) integrative Förderung;
+- b) Therapien;
+- c) besondere Klassen.
 
-<sup>1</sup> Es werden folgende Hilfsschulen geführt:
+<sup>3</sup> Schulträger, welche diese Angebote oder Teile davon nicht selber führen, stellen entsprechende Fördermöglichkeiten durch Vereinbarungen mit anderen Schulträgern bereit.
 
-- - Schwyz, Arth, Goldau, lngenbohl
-- - Lachen, Siebnen
-- - Einsiedeln
-- - Küssnacht
-- - Freienbach, Wollerau
+# II. Integrative Förderung
 
-<sup>2</sup> Bei ausgewiesenem Bedürfnis legt unter Berücksichtigung des Zuweisungsverfahrens nach § 2 Abs. 2, 3 und 4 sowie § 17 der Verordnung über die Volksschulen der Erziehungsrat weitere Schulorte fest
+###### § 3 Grundsätze
 
-<sup>3</sup> In strittigen Fällen bezeichnet der Erziehungsrat die Einzugsgebiete für die Hilfsschulen.
+<sup>1</sup> Die integrative Förderung dient der Entwicklung der Selbst-, Sozial- und Sachkompetenz von Schülerinnen und Schülern mit Lern-, Leistungs- und Verhaltensproblemen in der Regelklasse.
 
-###### § 5 Zuweisung
+<sup>2</sup> Die Förderung erfolgt in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung.
 
-<sup>1</sup> Über die Zuweisung in die Hilfsschule entscheidet der Schulrat nach Begutachtung durch den Schularzt und den Kinder- und Jugendpsychologischen Dienst und nach Anhören der Eltern und des Lehrers (§ 27 der Verordnung über die Volksschulen).
+###### § 4 Formen und Massnahmen
 
-<sup>2</sup> Aufnahmen in die Hilfsschule sollten nach Möglichkeit auf Schuljahrbeginn und aus den ersten vier Schuljahren vorgenommen werden.
+<sup>1</sup> Die integrative Förderung wird mit folgenden Formen umgesetzt:
 
-<sup>3</sup> Widersetzen sich die Inhaber der elterlichen Gewalt einer Untersuchung ihrer Kinder, so erlässt der Schulrat eine entsprechende Verfügung, welche die Untersuchung anordnet. Ein gleiches Verfahren ist anzuwenden, wenn die Inhaber der elterlichen Gewalt die Einweisung ihrer Kinder in die Hilfsschule verweigern.
+- a) Integrative Förderung in der Regelklasse;
+- b) Unterricht in Lerngruppen;
+- c) Einzelförderung.
 
-###### § 6 Durchlässigkeit, Übertritte
+<sup>2</sup> Die Umsetzung der integrativen Förderung erfolgt mit folgenden Massnahmen:
 
-<sup>1</sup> Übertritte von der Hilfsschule in die Primarschule sind möglich, sofern dafür die nötigen Voraussetzungen gegeben sind.
+- a) Beratung der Lehrpersonen und der Erziehungsberechtigten durch die Fachperson für integrative Förderung zu Fragen der Entwicklung und des Lernens;
+- b) Anpassung der Lernziele für Schülerinnen und Schüler, falls die Vorgaben des Lehrplans trotz individueller Förderung über längere Zeit nicht erreicht werden können.
 
-<sup>2</sup> Über die Übertritte entscheidet der Schulrat auf Antrag des Hilfsschullehrers. Nebst dem Lehrerurteil kann er bei der Entscheidung die Gutachten des Kinder- und Jugendpsychologischen Dienstes und des zuständigen Schulinspektors mitberücksichtigen.
+<sup>3</sup> Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt. Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
 
-<sup>3</sup> Die Übertritte in die Oberstufenschulen werden in besonderen Weisungen geregelt.
+###### § 5 Förderbedürfnis
 
-###### § 7 Lehrplan
+<sup>1</sup> Grundlage für die Ermittlung der besonderen Förderbedürfnisse einer Schülerin oder eines Schülers bildet die förderdiagnostische Planung durch die Klassenlehrperson und die Fachperson für integrative Förderung.
 
-Der Lehrplan für die Primarschule des Kantons Schwyz gilt als wegleitend. Im übrigen erlässt der Erziehungsrat spezielle Lehrplanweisungen.
+<sup>2</sup> Für eine integrative Förderung, die länger als ein halbes Jahr dauert, ist eine Abklärung durch den Schulpsychologischen Beratungsdienst Voraussetzung. Spätestens nach zwei Jahren ist eine erneute Abklärung durch den Schulpsychologischen Beratungsdienst erforderlich.
 
-###### § 8 Lehrmittel
+<sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie der Schulpsychologische Beratungsdienst können beigezogen werden.
 
-Neben den im Lehrmittelverzeichnis für die Primarschule verbindlichen Lehrmitteln können auch zusätzlich geeignete Lehrmittel verwendet werden (z. B. der Schweizerischen heilpädagogischen Gesellschaft).
+###### § 6 Aufgaben der Beteiligten
 
-###### § 9 Unterrichtszeit
+<sup>1</sup> Der Klassenlehrperson obliegen folgende Aufgaben:
 
-Die Lektionentafel der Primarschule ist für die Hilfsschule wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse und Woche.
+- − Zusammenarbeit mit der Fachperson;
+- − Verantwortung für die Förderplanung;
+- − Standortgespräche mit den Erziehungsberechtigten und den Fachpersonen;
+- − Regelmässiges Überprüfen der Förderplanung;
+- − Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit der Fachperson an die Schulaufsicht und Information an die Schulleitung;
+- − Orientierung der Erziehungsberechtigten über die längerfristigen Konsequenzen einer Notenbefreiung.
 
-###### § 10 Schülerzahl
+<sup>2</sup> Der Fachperson für integrierte Förderung obliegen folgende Aufgaben:
 
-Als Richtwert für eine Abteilung gilt die Zahl von 14 Schülern, die nicht überschritten werden sollte.
+- − Zusammenarbeit mit der Klassenlehrperson;
+- − Ganzheitliche Erfassung, Unterstützung und Förderung der einzelnen Schülerinnen und Schüler;
+- − Begleitung und Unterstützung der beteiligten Lehrpersonen, der Erziehungsberechtigten und weiterer Bezugspersonen;
+- − Erstellung der individuellen Förderplanungen in Zusammenarbeit mit der Klassenlehrperson und weiteren Bezugs- oder Fachpersonen;
+- − Regelmässige Überprüfung der Ziele, sowie der Wirksamkeit der getroffenen Massnahmen;
+- − Erstellung des Jahresberichts der integrativen Förderung an die Schulleitung und die Schulaufsicht.
 
-###### § 11 Integration
+# III. Therapie
 
-<sup>1</sup> Die Hilfsschüler sind nach Möglichkeit in die jeweiligen Schulhäuser der gleichen Altersstufe zu integrieren.
+###### § 7 Psychomotorik
 
-<sup>2</sup> Unter Vorbehalt der speziellen therapeutischen Einrichtungen und Materialien entspricht die schulische Infrastruktur grundsätzlich jener der Primarschule.
+<sup>1</sup> Die Psychomotoriktherapie dient der Förderung von Kindern, die in ihrem Bewegungs- und Beziehungsverhalten und damit in ihren Entwicklungsmöglichkeiten eingeschränkt sind.
 
-<sup>3</sup> Die Hilfsschüler sollen am Schulleben der Primarschule beteiligt sein. Insbesondere ist ihnen ein Mitwirken bei gemeinsamen Schulveranstaltungen (Besuchstage, Schultheater, Sportanlässe, Ausstellungen, Lager usw.) zu ermöglichen.
+<sup>2</sup> Die Schulträger können Psychomotoriktherapie als freiwilliges sonderpädagogisches Angebot anbieten. Wird das Angebot geführt, haben die Schulträger entsprechende Räume einzurichten.
 
-<sup>4</sup> Dem Ziele der Integration dienen auch gemeinsam durch Primar- und Hilfsschullehrer geplante und zur Durchführung gelangende Unterrichtsvorhaben. Die §§ 4 und 18 des Schulreglements sind dabei sinngemäss anzuwenden.
+<sup>3</sup> Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine Kosten.
 
-<sup>5</sup> Die Hilfsschüler sollen bezüglich der Schülertransporte, der Betreuung über den Mittag sowie der Mittagsverpflegung den Primarschülern gleichgestellt sein.
+###### § 8 Abklärung
 
-###### § 12 Untersuchungsbericht, Schweigepflicht
+<sup>1</sup> Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch die Erziehungsberechtigten, die Klassenlehrperson, den Schulpsychologischen Beratungsdienst oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
 
-<sup>1</sup> Der Hilfsschullehrer nimmt Einsicht in die vorhandenen Untersuchungsberichte.
+<sup>2</sup> Die Fachperson für Psychomotorik erfasst die psychomotorischen Störungen mittels klinischer Beobachtungsverfahren und informiert die Schulleitung über ihre Abklärungsbefunde.
 
-<sup>2</sup> Er ist an die Schweigepflicht gebunden.
+<sup>3</sup> Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung.
 
-###### § 13 Schülerbeobachtung
+###### § 9 Aufgaben der Fachperson für Psychomotorik
 
-<sup>1</sup> Der Schülerbeobachtung ist während der ganzen Schulzeit die gebührende Beachtung zu schenken. Zu diesem Zwecke ist ein Beobachtungsbogen zu führen, der von Lehrperson zu Lehrperson weitergegeben wird.
+Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
-<sup>2</sup> Dieser Beobachtungsbogen ist als vertraulich zu behandeln und unter Verschluss aufzubewahren.
+- − Zusammenarbeit mit den Lehrpersonen sowie mit weiteren an der Förderung des Kindes beteiligten Personen;
+- − Erstellung eines Jahresberichts an die Schulleitung und die Schulaufsicht.
 
-<sup>3</sup> Am Schluss der Schulzeit wird der Beobachtungsbogen noch während zwei Jahren im Schularchiv aufbewahrt und nachher vernichtet.
+# IV. Besondere Klassen
 
-###### § 14 Notengebung, Beurteilung
+###### § 10 Grundsätze
 
-<sup>1</sup> Für die Notengebung gelten die Vollzugsvorschriften im Primarschulzeugnis.
+<sup>1</sup> Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
 
-<sup>2</sup> Ergänzend zu den Noten soll dem Schlusszeugnis ein Wortbericht beigelegt werden.
+<sup>2</sup> Besondere Klassen sind ausserhalb der Regelklassen geführte Lerngruppen oder Kleinklassen. Auf der Sekundarstufe I entsprechen diese den Werkschulklassen oder den Stammklassen C.
 
-###### § 15 Promotion
+<sup>3</sup> Die Zuweisung in die besondere Klasse erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Rückgliederung in die Regelklasse. Der Schulpsychologische Beratungsdienst und die Fachstelle Schulaufsicht können beigezogen werden.
 
-Der Schulrat entscheidet auf Antrag des Hilfsschullehrers und allenfalls nach Rücksprache mit dem Schulinspektor über die Promotion eines Schülers. Die Promotionsordnung der Primarschule ist dabei sinngemäss anzuwenden.
+<sup>4</sup> Die individuell angepassten Lernziele werden durch die Klassenlehrperson in Form einer Förderplanung festgelegt.
 
-###### § 16 Wahlvoraussetzung
+###### § 11 Formen
 
-<sup>1</sup> Der Lehrer an der Hilfsschule muss sich über eine auf die Lehrtätigkeit an einer Hilfsschule ausgerichtete sonderpädagogische oder heilpädagogische Ausbildung ausweisen können. Der Erziehungsrat entscheidet über die Anerkennung von Ausbildungsgängen und Diplomen.
+Die Schulträger können besondere Klassen als Kleinklassen oder Lerngruppen führen:
 
-<sup>2</sup> In der Phase der berufsbegleitenden Ausbildung können ausnahmsweise mit Bewilligung des Erziehungsrates auch Inhaber eines Primarlehrerdiploms, welche über eine umfassende Unterrichtserfahrung verfügen, befristet eine Hilfsschule führen.
+- a) Kleinklasse zur Förderung von Schülerinnen und Schülern mit Lern- und Leistungsschwierigkeiten;
+- b) Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten;
+- c) Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler.
 
-###### § 17 Inkrafttreten, Veröffentlichung
+###### § 12 Kleinklassen – a) Kleinklasse zur Förderung von Schülerinnen und Schülern mit Lern- und Leistungsschwierigkeiten
 
-<sup>1</sup> Diese Weisungen treten mit Schulbeginn 1978/79 (1. April 1978) in Kraft.
+Die Kleinklasse für Schülerinnen und Schüler mit Lern- und Leistungsschwierigkeiten nimmt Lernende auf, die wegen Lernschwierigkeiten dem Unterricht in der Regelklasse nicht zu folgen vermögen. Unterricht und Lernziele sind dem individuellen Auffassungs- und Leistungsvermögen angepasst.
 
-<sup>2</sup> Mit dem Inkrafttreten dieser Weisungen werden alle ihr widersprechenden Vorschriften des Erziehungsrates aufgehoben, insbesondere die Verordnung über die Hilfsschulen vom 4. Februar 1965.[^3]
+###### § 13 b) Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten
 
-<sup>3</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten nimmt dem Alter entsprechend begabte Lernende mit Verhaltensschwierigkeiten auf, die den Unterricht in der Regelklasse durch ihr Verhalten unzumutbar belasten. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Der Besuch ist in der Regel vorübergehend, Ziel ist die Reintegration in die Regelklasse.
 
-[^1]: GS 17-17.
-[^2]: SRSZ 611.211.
-[^3]: GS 15-69
+###### § 14 c) Kleinklasse zur Förderung und Integration von fremdsprachigen Schülerinnen und Schüler
+
+Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
+
+###### § 15 d) Unterrichtszeit
+
+<sup>1</sup> Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse und Woche.
+
+<sup>2</sup> Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
+
+| Klassen des 7.-9. Schuljahres |  | Minimum | Maximum |
+|---|---|---|---|
+| Sprachen | Deutsch, Französisch, Englisch | 6 | 9 |
+| Mathematik | Mathematik | 6 | 9 |
+| Mensch und Umwelt | Lebenskunde, Klassenlehrerstunde, Naturlehre, Geografie/Geschichte, Tastaturschreiben/Informatik | 7 | 11 |
+| Musik, Gestalten und Sport | Musik, Bildnerisches und Technisches Gestalten, Hauswirtschaft, Turnen und Sport | 8 | 12 |
+|  | Total Lektionen | 32 – 34 |  |
+
+<sup>3</sup> Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
+
+<sup>4</sup> Die Fachstelle Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
+
+###### § 16 Lerngruppen – a) Allgemeines
+
+Spezielle Lerngruppen ermöglichen ein vorübergehendes differenziertes Förderangebot. Ziel dieser Förderangebote ist die Integration bzw. Reintegration der Schülerinnen und Schüler in die Regelklasse.
+
+###### § 17 b) Deutsch als Zweitsprache
+
+<sup>1</sup> Zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler kann Deutsch als Zweitsprache in Form von Lerngruppen angeboten werden. Je nach Grad der vorhandenen Deutschkenntnisse kann Deutsch als Zweitsprache in Form von Intensivkursen oder Stützkursen erfolgen.
+
+<sup>2</sup> Der Intensivkurs ist für Schülerinnen und Schüler gedacht, welche während des Schuljahres in die Schule eintreten. Er dauert einige Wochen bis maximal ein halbes Jahr und findet während der regulären Unterrichtszeit statt. In der Regel erfolgt der Unterricht in Gruppen und umfasst bis acht Lektionen pro Woche. Die Schülerinnen und Schüler werden altersgemäss einer Regelklasse zugeteilt.
+
+<sup>3</sup> Der Stützkurs dauert inklusive allfällig vorangehendem Intensivkurs so lange, bis die sprachliche Integration eine erfolgreiche Mitarbeit in der Regelklasse ermöglicht. In der Regel dauert er höchstens zwei Schuljahre. Die Schulleitung kann in begründeten Einzelfällen eine Verlängerung bewilligen. Pro Woche werden bis vier Lektionen angeboten. Der zusätzliche Deutschunterricht kann während oder nach dem Unterricht in der Regelklasse erfolgen.
+
+# V. Übergangs- und Schlussbestimmungen
+
+###### § 18 Konzept
+
+Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen gemäss § 1 innerhalb von drei Jahren nach Inkrafttreten der Volksschulverordnung.
+
+###### § 19 Inkrafttreten
+
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^4]
+
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^5] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+
+<sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+[^1]: GS 21-84.
+[^2]: SRSZ 611.210.
+[^3]: SRSZ 611.211.
+[^4]: 1. August 2006 (Abl 2006 1227).
+[^5]: GS 17-17.
