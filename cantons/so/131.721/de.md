@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.721"
 title: "Verordnung zum Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/181042/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/181044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32120"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung zum Gesetz über den
 direkten Finanzausgleich
 (Finanzausgleichsverordnung)
-RRB Nr. 2003/614 vom 1. April 2003
+RRB Nr. 2003/614 vom 1. April 2003 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 85 des Gesetzes über den direkten Finanzausgleich vom
@@ -26,7 +26,8 @@ A. Finanzausgleich der Einwohnergemeinden
 § 1.
 Berechnungsgrundsätze (§ 5 Abs. 3 und § 37 FAG)
 1
-Das Finanzdepartement berechnet den Finanzausgleichsindex.
+2
+Das Departement ) berechnet den Finanzausgleichsindex.
 2
 Der Finanzausgleichsindex (FI), der Steuerkraftindex (SKI), der Steuerbedarfsindex (SBI), die Steuerkraft des Kantons (SKK) und der Grenzindex
 (GI), werden in ganzen Zahlen ausgedrückt. Dabei ist die Rundung nach
@@ -47,19 +48,25 @@ a) Aufwand- und Ertragsüberschuss (§ 7 Abs. 1 FAG)
 1
 Die nicht eigenwirtschaftlich geführten Spezialfinanzierungen werden in
 die Berechnung des Gemeindesteuerbedarfs nach § 7 FAG einbezogen.
-2
-Als nicht eigenwirtschaftliche Spezialfinanzierungen gelten alle gebührenfinanzierten Spezialfinanzierungen oder gleichartige, ausgelagerte
-Werkbereiche, welche ergänzend mit Steuermitteln finanziert werden
+
 ________________
 1
 
 )
+)
+
+2
 
 BGS 131.71.
+Bezeichnung vom 12. Juli 2005.
 
 1
 
 131.721
+2
+
+Als nicht eigenwirtschaftliche Spezialfinanzierungen gelten alle gebührenfinanzierten Spezialfinanzierungen oder gleichartige, ausgelagerte
+Werkbereiche, welche ergänzend mit Steuermitteln finanziert werden
 dürfen. Darunter fallen insbesondere die Bereiche Wasserversorgung,
 Forstwirtschaft, Werkhof, Feuerwehr, Altersheime oder Liegenschaftenverwaltungen.
 3
@@ -101,12 +108,13 @@ diesem Masse zusätzliche Abschreibungen vorzunehmen.
 4
 Sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, ist
 die Vorfinanzierung zugunsten der Laufenden Rechnung aufzulösen, spätestens jedoch fünf Jahre nach ihrer erstmaligen Bildung.
-5
-Auf Gesuch kann das zuständige Amt in begründeten Fällen Vorfinanzierungen über die Dauer von 5 Jahren hinaus bewilligen.
 
 2
 
 131.721
+5
+
+Auf Gesuch kann das zuständige Amt in begründeten Fällen Vorfinanzierungen über die Dauer von 5 Jahren hinaus bewilligen.
 § 5.
 
 d) Vorbehalt des Ausgleichs der Laufenden Rechnung und der
@@ -179,18 +187,19 @@ d) eine Nettoverschuldung von über 5'000 Franken pro Einwohner ausweisen.
 g) Stille Reserven infolge Auslagerung von öffentlichen Aufgaben
 (§ 7 Abs. 1 lit. c FAG)
 1
-Aufwertungsgewinne als Folge einer Auflösung von stillen Reserven werden dem Steuerbedarf nicht angerechnet, wenn eine Gemeindeaufgabe
-öffentlichen oder privaten Unternehmungen oder Körperschaften übertragen wird, ohne dass Kapitalanteile veräussert werden und sofern die
-Beteiligung im Finanzvermögen bilanziert ist.
+Aufwertungsgewinne als Folge einer Auflösung von stillen Reserven
+werden dem Steuerbedarf nicht angerechnet, wenn eine Gemeindeaufgabe öffentlichen oder privaten Unternehmungen oder Körperschaften
+übertragen wird, ohne dass Kapitalanteile veräussert werden und sofern
+die Beteiligung im Finanzvermögen bilanziert ist.
 2
 Sofern die Beteiligung an öffentlichen und privaten Unternehmen oder
 Körperschaften im Verwaltungsvermögen verbleibt, ist eine Aufwertung
 nicht zulässig.
 3
 Passivierte Aufwertungsgewinne werden bei der Berechnung der Nettoschuld nach § 6 einbezogen.
-
 § 9.
 h) Investitionen zu Lasten der Laufenden Rechnung (§ 7 Abs. 2 FAG)
+1
 Investitionen sind jene Finanzvorfälle, die das Verwaltungsvermögen
 verändern oder bedeutende eigene oder subventionierte Vermögenswerte
 mit mehrjähriger Nutzungsdauer schaffen.
@@ -199,8 +208,6 @@ Bruttoinvestitionen (bezogen auf ein Einzelobjekt) zu Lasten der Laufenden Rechn
 a) bis 30’000 Franken in Gemeinden bis 999 Einwohner;
 b) bis 50’000 Franken in Gemeinden von 1000–9999 Einwohner;
 c) bis 100’000 Franken in Gemeinden über 10’000 Einwohner.
-1
-
 § 10.
 
 i) Erschliessungsbeiträge an Verkehrsanlagen(§ 7 Abs. 1 lit. b und
@@ -284,6 +291,7 @@ Projekte, die aus betrieblichen Gründen schrittweise ausgeführt werden
 müssen, gelten nur dann als zusammengesetzte Projekte, wenn sie innerhalb von fünf Jahren ab Baubeginn vollendet werden und dafür ein Objektkredit bewilligt wurde.
 § 15
 b) Projekte mehrerer Gemeinden (§ 15 Abs. 2 FAG)
+1
 Wenn mehrere Gemeinden gemeinsam ein Projekt erstellen, so bildet der
 Kostenanteil der einzelnen Gemeinde die Grundlage für allfällige Investitionsbeiträge.
 2
@@ -298,9 +306,8 @@ einzureichen.
 4
 Der Investitionsbeitrag kann direkt an die Trägerin des Projektes ausgerichtet werden, sofern eine Abtretungserklärung der beitragsberechtigten
 Gemeinde vorliegt. Der entsprechende Investitionsbeitrag wird beim Kostenanteil der beitragsberechtigten Gemeinden in Abzug gebracht.
-1
-
 § 16. Projektkriterien( § 18 FAG)
+1
 Folgende Projekte sind beitragsberechtigt: Schulhäuser, Schulturnhallen,
 Schulturnplätze und Kindergärten sowie Sportanlagen als Ergänzung zu
 Schulturnplätzen.
@@ -308,10 +315,8 @@ Schulturnplätzen.
 Bei provisorische Bauten für Schulhäuser und Kindergärten beträgt der
 Investitionsbeitragssatz 30 % des ordentlichen Beitragssatzes.
 3
-Landerwerbskosten werden mit den Projektkosten subventioniert; Investitionsbeiträge, die schon früher an den Landerwerb geleistet wurden, sind
-anzurechnen.
-1
-
+Landerwerbskosten werden mit den Projektkosten subventioniert; Investitionsbeiträge, die schon früher an den Landerwerb geleistet wurden,
+sind anzurechnen.
 § 17.
 
 Kosten
@@ -320,18 +325,12 @@ a) Bruttokosten (§ 20 FAG)
 Die massgebenden Bruttokosten der Hochbauten berechnen sich nach
 dem tatsächlichen Aufwand abzüglich der Kosten insbesondere folgender
 Baukostenplan-Positionen:
-00
-Vorstudien Grundstück
-02
-Nebenkosten zu Grundstück- resp. Baurechterwerb
-03
-Abfindungen, Servitute, Beiträge
-04
-Finanzierung vor Baubeginn
-05
-Erschliessung durch Werkleitungen ausserhalb des Grundstückes
-06
-Erschliessung durch Verkehrsanlagen ausserhalb des Grundstückes
+00 Vorstudien Grundstück
+02 Nebenkosten zu Grundstück- resp. Baurechterwerb
+03 Abfindungen, Servitute, Beiträge
+04 Finanzierung vor Baubeginn
+05 Erschliessung durch Werkleitungen ausserhalb des Grundstückes
+06 Erschliessung durch Verkehrsanlagen ausserhalb des Grundstückes
 6
 
 131.721
@@ -339,26 +338,16 @@ Erschliessung durch Verkehrsanlagen ausserhalb des Grundstückes
 19
 
 Baureklame
-Eigenleistungen von Gemeinden sowie Honorare, Spesen und
-Unkosten öffentlicher Institutionen
-51
-Bewilligung, Gebühren, Beiträge
-52
-Muster, Modelle, Vervielfältigungen
-53
-Versicherungen, Haftpflichtleistungen
-54
-Finanzierungskosten
-59
-Übrige Baunebenkosten
-92
-Textilien
-93
-Kultgegenstände
-95
-Reservematerial, Verbrauchsmaterial
-98
-Künstlerischer Schmuck
+Eigenleistungen von Gemeinden sowie Honorare, Spesen und Unkosten öffentlicher Institutionen
+51 Bewilligung, Gebühren, Beiträge
+52 Muster, Modelle, Vervielfältigungen
+53 Versicherungen, Haftpflichtleistungen
+54 Finanzierungskosten
+59 Übrige Baunebenkosten
+92 Textilien
+93 Kultgegenstände
+95 Reservematerial, Verbrauchsmaterial
+98 Künstlerischer Schmuck
 2
 Zur Berechnung der massgebenden Bruttokosten von Hochbauten sind
 die Subventionsrichtlinien des Amtes für Bundesbauten sinngemäss anwendbar.
@@ -376,8 +365,9 @@ Die Kosteneinheiten richten sich nach der Verordnung über die Festsetzung von K
 Verfahren
 a) Vorprojekt (§ 26 FAG)
 Für die Projekte ist ein Vorprojekt möglichst früh, spätestens jedoch
-6 Monate vor Baubeginn beim Finanzdepartement, Abteilung Finanzausgleich und Statistik, zur Vorprüfung einzureichen. Die Verwaltung hat ihre
-Stellungnahme in der Regel innert 2 Monaten abzugeben.
+2
+6 Monate vor Baubeginn beim Departement ), Abteilung Finanzausgleich
+und Statistik, zur Vorprüfung einzureichen. Die Verwaltung hat ihre Stellungnahme in der Regel innert 2 Monaten abzugeben.
 2
 Das Vorprojekt hat über die Bedürfnisfrage, das Raumprogramm, den
 Standort (vorgesehenes Grundstück), die Erschliessung durch Verkehrsanlagen und Werkleitungen und die geschätzten Kosten Auskunft zu geben.
@@ -386,26 +376,36 @@ Standort (vorgesehenes Grundstück), die Erschliessung durch Verkehrsanlagen und
 § 20. b) Gesuche um Investitionsbeiträge (§ 26 FAG)
 1
 Gesuche um Investitionsbeiträge sind möglichst früh, spätestens jedoch 3
-Monate vor Baubeginn beim Finanzdepartement, Abteilung Finanzausgleich und Statistik, einzureichen.
+3
+Monate vor Baubeginn beim Departement ), Abteilung Finanzausgleich
+und Statistik, einzureichen.
 2
 Dem Gesuch sind beizulegen:
 a) die Baueingabepläne;
 b) ein detaillierter Kostenvoranschlag nach Baukosten (BKP) mit Zusammenstellung der dreistelligen BKP-Nummern;
 c) die Baubewilligung, sofern sie bereits erteilt wurde;
 d) der Kostenverteiler zwischen den Trägern eines Projektes.
-3
-Für die Beitragszusicherung sind zusätzlich zu den Gesuchsunterlagen
-einzureichen:
 ________________
 1
 
 )
+)
+)
+
+2
+3
 
 BGS 131.722.
+Bezeichnung vom 12. Juli 2005.
+Bezeichnung vom 12. Juli 2005.
 
 7
 
 131.721
+3
+
+Für die Beitragszusicherung sind zusätzlich zu den Gesuchsunterlagen
+einzureichen:
 a) ein Auszug aus dem Protokoll der Gemeindeversammlung über die
 Projekt- und Kreditbewilligung;
 b) Angaben über weitere Beiträge von Bund, Kanton und Dritten.
@@ -436,8 +436,8 @@ Eigenständigkeit der beteiligten Einwohnergemeinden.
 2
 Als Machbarkeitsstudien gelten konzeptionelle Vorarbeiten, die zur interkommunalen Zusammenarbeit bei der Erfüllung von öffentlichen Aufgaben führen. Machbarkeitsstudien haben über die Zielsetzung, den Aufgabenumfang, die Organisations- und Rechtsform, die erwarteten Synergien und die Finanzierung der geplanten Kooperation Auskunft zu geben.
 3
-Gesuche für Förderbeiträge an Machbarkeitsstudien sind vor Projektbeginn beim Finanzdepartement, Abteilung Finanzausgleich und Statistik,
-vorzulegen. Nachträglich eingereichte Gesuche sind nicht beitragsberechtigt.
+Gesuche für Förderbeiträge an Machbarkeitsstudien sind vor Projektbe1
+ginn beim Departement ), Abteilung Finanzausgleich und Statistik, vorzulegen. Nachträglich eingereichte Gesuche sind nicht beitragsberechtigt.
 4
 Dem Gesuch ist eine Projektumschreibung mit folgenden Inhalten beizulegen:
 a) Darstellung der Projektziele und –umfanges sowie des zu erwartenden
@@ -448,13 +448,20 @@ d) Detailliertes Projektbudget unter Angabe allfälliger Drittbeiträge;
 e) Projektbeschluss des Gemeinderates der beteiligten Einwohnergemeinden;
 5
 Der Beitrag wird nach Eingang der Projektabrechnung (Schlussabrechnung), der Machbarkeitsstudie und der Umsetzungsbeschlüsse der beteiligten Gemeinden ausgerichtet.
-6
-Als beitragsberechtigte Aufwendungen gelten die anteilsmässigen tatsächlichen Kosten für die Erstellung einer Machbarkeitsstudie wie Sitzungsgelder, Seminaraufwendungen oder Honorare für externe Experten.
+________________
+1
+
+)
+
 8
 
-131.721
-7
+Bezeichnung vom 12. Juli 2005.
 
+131.721
+6
+
+Als beitragsberechtigte Aufwendungen gelten die anteilsmässigen tatsächlichen Kosten für die Erstellung einer Machbarkeitsstudie wie Sitzungsgelder, Seminaraufwendungen oder Honorare für externe Experten.
+7
 Der Beitragssatz an den Aufwendungen nach Absatz 6 abzüglich der
 Beiträge Dritter beträgt einen Drittel. Beiträge unter 1000 Franken werden
 nicht ausgerichtet.
@@ -495,12 +502,13 @@ B. Finanzausgleich der Kirchgemeinden
 § 29. Verteilung der Finanzausgleichssteuer (§ 64 FAG)
 Der Ertrag Finanzausgleichssteuer eines Jahres nach § 63 FAG wird im
 folgenden Jahr verteilt.
-§ 30. Rechenschaftsablage (§ 68 FAG)
-Die Kantonalorganisation der betreffenden Konfessionen hat dem Regierungsrat jährlich über die Verwendung des Anteils nach § 65 litera c FAG
-Rechenschaft abzulegen.
+
 9
 
 131.721
+§ 30. Rechenschaftsablage (§ 68 FAG)
+Die Kantonalorganisation der betreffenden Konfessionen hat dem Regierungsrat jährlich über die Verwendung des Anteils nach § 65 litera c FAG
+Rechenschaft abzulegen.
 § 31.
 
 Datenerfassung (§ 70 Abs. 2 FAG)
@@ -514,8 +522,7 @@ Personen bei einem Satz von 100 %, vermehrt oder vermindert um die
 Steuerausscheidungen.
 § 33. c) Steuerbedarf
 1
-Der Steuerbedarf einer Kirchgemeinde ist die bereinigte Summe ihrer
-Gemeindesteuer.
+Der Steuerbedarf einer Kirchgemeinde ist die bereinigte Summe ihrer Gemeindesteuer.
 2
 Als Bereinigungsgrössen gelten:
 a) als Zuwachs unter Vorbehalt von Absatz 3
@@ -539,13 +546,13 @@ zu berücksichtigen.
 4
 Vorfinanzierungen sind spätestens nach Abschluss des Investitionsvorhabens zugunsten der Laufenden Rechnung aufzulösen. Dabei sind in diesem
 Masse zusätzliche Abschreibungen vorzunehmen.
-5
-Sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, ist
-die Vorfinanzierung zugunsten der Laufenden Rechnung aufzulösen.
-
 10
 
 131.721
+5
+
+Sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, ist
+die Vorfinanzierung zugunsten der Laufenden Rechnung aufzulösen.
 § 34. d) Basisjahr (§ 70 Abs. 2 FAG)
 Das Basisjahr liegt drei Jahre hinter dem Geltungsjahr.
 
@@ -560,7 +567,8 @@ Gesuche, welche bis 31. Dezember 2003 bei der zuständigen Stelle eingereicht we
 Einschränkungen bei der Berechnung des Steuerbedarfs aufgrund
 des Inkraftsetzungszeitpunktes
 1
-Die Berechnung des Steuerbedarfs des Basisjahres 2000 erfolgt nach altem Recht.
+Die Berechnung des Steuerbedarfs des Basisjahres 2000 erfolgt nach
+altem Recht.
 2
 Für die Berechnung des Steuerbedarfs für das Basisjahr 2001 wird die
 Spezialfinanzierung Abwasser als nicht eigenwirtschaftlich geführte Spezialfinanzierung behandelt.
@@ -572,31 +580,40 @@ Finanzausgleich vom 28. Januar 1986 )
 In § 5 wird die Kosteneinheit für Bühnen als Ergänzung zu Schulturnhallen inkl. Nebenräume und Office aufgehoben.
 b) Die Weisung des Regierungsrates über das Verfahren zur Behandlung
 von Gesuchen der Gemeinden um Finanzausgleichsbeiträge und andere Subventionen wird aufgehoben.
-§ 38. Inkrafttreten der Finanzausgleichsverordnung
+2
+
+§ 38. Inkrafttreten der Finanzausgleichsverordnung )
 1
 Diese Verordnung tritt mit Ausnahme von § 12 Absatz 1 am 1. Januar
-2
+3
 2004 in Kraft. )
 2
 § 12 Absatz 1 der Finanzausgleichsverordnung tritt am 1. Januar 2006 in
-3
+4
 Kraft. )
 3
 Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 4
 Die Verordnung ist neu zu drucken.
-
 ________________
 1
 
 )
 )
-)
 
 2
+
 3
 
+)
+)
+
+4
+
 GS 90, 352 (BGS 131.722).
+Inkrafttreten der Änderungen vom:
+- 21. Oktober 2003 am 1. Januar 2004;
+- 12. Juli 2005 am 1. August 2006.
 § 38 Absatz 1 Fassung vom 21. Oktober 2003.
 § 38 Absatz 2 Fassung vom 21. Oktober 2003.
 
