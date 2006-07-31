@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060701-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 18. Juli 2006)
+vom 20. September 1999 (Stand am 15. August 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -165,8 +165,8 @@ des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
 (AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75),
 vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom
 31. März 2006 (AS 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006
-(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407) sowie vom 30. Juni 2006 (AS 2006
-2859).
+(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859)
+und vom 31. Juli 2006 (AS 2006 3245).
 SR 632.10 Anhang
 
 631.146.31
@@ -743,7 +743,7 @@ brutto
 10.—
 
 10.—
-15.––
+13.80
 —.60
 
 10.—
@@ -990,8 +990,8 @@ Viskose
 
 1.—
 
+6.50
 7.60
-8.65
 1.85
 
 1.70
