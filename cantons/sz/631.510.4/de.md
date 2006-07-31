@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.4"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/84666/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17167"
 format: "pdf-layout"
 ---
@@ -21,21 +21,19 @@ beschliesst:
 
 # I. Aufnahmeverfahren
 
-###### Art. 1
+###### Art. 1[^3]
 
-<sup>1</sup> Die Gebühr für die Aufnahme gemäss Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ- Aufnahmereglement) vom 13. September 2002 beträgt für alle Studierenden 200 Franken.
-
-<sup>2</sup> Die Gebühr für das erweiterte Aufnahmeverfahren gemäss Art. 7 - 11 des PHZ-Aufnahmereglements beträgt zusätzlich zu Absatz 1 250 Franken.
+Die Gebühr für die Aufnahme gemäss Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ- Aufnahmereglement) vom 13. September 2002 beträgt für alle Studierenden 200 Franken.
 
 # II. Studien- und Prüfungsgebühren
 
-###### Art. 2 Diplomstudium
+###### Art. 2[^4] Diplomstudium
 
-Die allgemeinen Studiengebühren für die immatrikulierten Studierenden der Pädagogischen Hochschule Zentralschweiz betragen pro Semester 500 Franken.
+Die allgemeinen Studiengebühren für die immatrikulierten Studierenden der Pädagogischen Hochschule Zentralschweiz betragen pro Semester 550 Franken.
 
-###### Art. 3 Vorbereitungskurs
+###### Art. 3[^5] Vorbereitungskurs
 
-Die Studiengebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements[^3] betragen für Studierende mit Wohnsitz in einem Konkordatskanton 500 Franken, für Studierende mit Wohnsitz in einem andern Kanton 5000 Franken. Für die Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
+Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZ-Aufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in einem anderen Kanton 8'400 Franken. Für die Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
 
 ###### Art. 4 Gaststudierende
 
@@ -45,7 +43,7 @@ Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogra
 
 Die Studiengebühren für Hörerinnen und Hörer betragen pro Semesterwochenstunde 150 Franken.
 
-###### Art. 6[^4] Instrumental- oder Gesangsunterricht
+###### Art. 6[^6] Instrumental- oder Gesangsunterricht
 
 <sup>1</sup> Die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters beträgt:
 
@@ -54,17 +52,48 @@ Die Studiengebühren für Hörerinnen und Hörer betragen pro Semesterwochenstun
 | b) freiwilliger Unterricht in Sologesang während des stufenübergreifenden Grundstudiums | unentgeltlich |
 | c) freiwilliger Instrumentalunterricht für Studierende ohne Studienfach Musik während des stufenübergreifenden Grundstudiums | unentgeltlich |
 | d) freiwilliger Instrumentalunterricht für Studierende mit Studienfach Musik während des stufenübergreifenden Grundstudiums: Einzelunterricht (in begründeten Ausnahmefällen) | Fr. 900.– |
-| Gruppenunterricht | Fr. 450.– |
+| Gruppenunterricht Fr. | 450.– |
 | e) freiwilliger Instrumentalunterricht oder freiwilliger Unterricht in Sologesang für alle Studierenden ab dem zweiten Studienjahr: Einzelunterricht (in begründeten Ausnahmefällen) | Fr. 900.– |
-| Gruppenunterricht | Fr. 450.– |
+| Gruppenunterricht Fr. | 450.– |
 
 <sup>2</sup> Die Lektionen bei Instrumental- oder Gesangsunterricht dauern 45 Minuten. Gilt eine andere Lektionsdauer, sind die entsprechenden Gebühren im massgebenden Verhältnis zu bezahlen.
 
 <sup>3</sup> Eine allfällige Instrumentenmiete geht zu Lasten der Studierenden.
 
-###### Art. 7 Prüfungsgebühren
+###### Art. 7[^7] Prüfungsgebühren
 
-Die Gebühr für die Schlussdiplomprüfung beträgt 200 Franken.
+Die Prüfungsgebühren werden wie folgt festgesetzt:
+
+| a) Schlussdiplomprüfung | Fr. 400.– |
+|---|---|
+
+| b) Wiederholungsprüfung bei Nichtbestehen der Schlussdiplomprüfung | Fr. 400.– |
+|---|---|
+
+Müssen nur einzelne Teile der Prüfung wiederholt werden, so wird die Prüfungsgebühr angemessen reduziert.
+
+Zuständig für den Entscheid ist die Direktionskonferenz.
+
+| c) Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens gemäss Art. 7 bis 11 des PHZ-Aufnahmereglements | Fr. 250.– |
+|---|---|
+
+| d) Wiederholungsprüfung bei nicht Bestehen der Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens gemäss Art. 7 bis 11 des PHZ-Aufnahmereglements | Fr. 200.– |
+|---|---|
+
+###### Art 7<sup>bis</sup>[^8] Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
+
+Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen werden folgende Gebühren erhoben:
+
+- a) Diplome:
+
+| - Bachelor-Diplom/Lehrdiplom | Fr. 270.– |
+|---|---|
+| - Master-Diplom/Lehrdiplom | Fr. 135.– |
+| b) alle übrigen Diplome und Zertifikate | Fr. 220.– |
+| c) Bescheinigungen über abgelegte Prüfungen | Fr. 100.– |
+| d) Nachträgliche Ausstellung von Duplikaten: |  |
+| - Semesterzeugnisse, pro Stück | Fr. 50.– |
+| - der Diplome und Zertifikate | Fr. 100.– |
 
 # III. Schlussbestimmungen
 
@@ -86,10 +115,14 @@ Die Gebühr für die Schlussdiplomprüfung beträgt 200 Franken.
 
 ###### Art. 10 Inkrafttreten
 
-Diese Verordnung tritt auf den 1. April 2003 in Kraft.[^5] Sie ist zu veröffentlichen.
+Diese Verordnung tritt auf den 1. April 2003 in Kraft.[^9] Sie ist zu veröffentlichen.
 
-[^1]: Abl 2003 730 mit Änderung vom 19. September 2003 (Abl 2003 1610).
+[^1]: GS 20-405 mit Änderungen vom 19. September 2003 (GS 20-425) und vom 17. November 2005 (GS 21-42).
 [^2]: SRSZ 631.510.1.
-[^3]: SRSZ 631.510.3.
-[^4]: Abs. 1 in der Fassung vom 19. September 2003.
-[^5]: Abl 2003 731; Änderung vom 19. September 2003 ist auf 1. Mai 2003 (Abl 2003 1610) in Kraft getreten.
+[^3]: Bisheriger Abs. 2 aufgehoben am 17. November 2005.
+[^4]: Fassung vom 17. November 2005.
+[^5]: Fassung vom 17. November 2005.
+[^6]: Abs. 1 in der Fassung vom 19. September 2003.
+[^7]: Fassung vom 17. November 2005.
+[^8]: Neu eingefügt am 17. November 2005.
+[^9]: Abl 2003 731; Änderungen vom 19. September 2003 sind am 1. Mai 2003 (Abl 2003 1610) und vom 17. November 2005 am 1. August 2006 (Abl 2005 1938) in Kraft getreten.
