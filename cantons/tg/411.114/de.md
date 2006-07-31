@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrkräfte an den Volksschulen und Kindergärten"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/90297/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/90298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Notsituationen und mit Bewilligung des Amtes für Volksschule und
 Kindergarten eingesetzt werden.
 1
 
-1/2006
+2/2006
 
 Geltungsbereich
 
@@ -67,28 +67,22 @@ Teilzeitbeschäftigung und Ausoder Eintritt
 während des
 Schuljahres
 
-§ 4
+§ 4 2)
 1
-Für Teilzeitbeschäftigte und während des Schuljahres ein- oder austretende Lehrkräfte gelten dieselben Rechte und Pflichten wie für
-Vollzeitbeschäftigte, sofern nicht besondere Bestimmungen, ein Pflichtenheft oder individuelle Leistungsvorgaben Abweichendes vorsehen. Die
-Ansprüche bemessen sich anteilsmässig nach dem Beschäftigungsgrad
-beziehungsweise der Dauer der Leistung im unvollständigen Schuljahr.
+Für Teilzeitbeschäftigte und während des Schuljahres ein- oder austretende Lehrkräfte gelten anteilmässige Rechte und Pflichten, unter
+Vorbehalt von abweichenden Vorgaben für die Stelle oder gemäss dieser
+Verordnung sowie von Vereinbarungen.
 2
-Teilzeitbeschäftigte haben Anspruch auf Ausstellung eines Pflichtenheftes oder auf Leistungsanpassung für Sonderveranstaltungen. Die
-Rechte können anteilsmässig angepasst werden. Die Anpassungen berücksichtigen den reduzierten Beschäftigungsgrad sowie die betrieblichen und
-fachlichen Erfordernisse. Pflichtenhefte sind im Voraus vom Amt zu
-genehmigen.
-3
 Bei unbefristeten Teilzeitarbeitsverhältnissen mit variablem Beschäftigungsgrad ist eine Bandbreite festzulegen, zwischen deren oberem und
 unterem Wert nicht mehr als 30 % einer vollen Anstellung liegen darf.
 Liegen die geleisteten Arbeitszeiten während dreier Jahre ununterbrochen
-über dem oberen Grenzwert, hat die Lehrkraft Anspruch auf eine
-entsprechende Anpassung der Bandbreite.
-4
-Zur näheren Regelung der Teilzeitarbeit erlässt das Departement ergänzende Richtlinien.
+über dem oberen Grenzwert, hat die Lehrkraft Anspruch auf eine entsprechende Anpassung der Bandbreite.
 
 II. Entstehung des Arbeitsverhältnisses
 Ausschreibung
+
+Rechtsnatur der
+Anstellung
 
 § 5
 1
@@ -97,23 +91,27 @@ Stellen sind in der Regel öffentlich auszuschreiben.
 Auf die Ausschreibung kann namentlich verzichtet werden bei der
 Besetzung von Dauerstellen mit bisher befristet beschäftigten Lehrkräften
 oder bei Stellvertretungen.
-1) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
-
-RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-2
-
-1/2006
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
 § 6
 1
 Das Arbeitsverhältnis ist öffentlichrechtlich.
 2
 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von
-§ 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form
+§ 4 des Gesetzes über die Verwaltungsrechtspflege 3) erfolgen in Form
 eines Entscheides.
+
+1) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
+
+RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+2) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+2006.
+3) 170.1
+
+2
+
+2/2006
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
+
 § 7
 1
 Die Anstellung erfolgt in der Schulgemeinde.
@@ -124,7 +122,7 @@ Dienstantritt zu unterbreiten.
 3
 Unterrichtet eine Lehrkraft in mehreren Schulgemeinden, wird sie in
 jeder Gemeinde angestellt.
-2)4 Personen ohne den für den Einsatzbereich erforderlichen Abschluss
+1)4 Personen ohne den für den Einsatzbereich erforderlichen Abschluss
 werden als Stellvertreter oder Stellvertreterinnen angestellt; ausgenommen
 sind Primarlehrkräfte mit einem Einsatz als Lehrkraft der Sekundarstufe I
 oder an einer Sonderklasse.
@@ -142,39 +140,12 @@ werden befristet angestellt. Sie können unbefristet angestellt werden,
 wenn sie sich verpflichten, innert zweier Jahre die notwendige
 Qualifikation nachzuholen. Erfolgt die Nachqualifikation nicht zeitgerecht, ist unter Beachtung der ordentlichen Kündigungsfristen und
 -termine die Versetzung in ein befristetes Verhältnis anzuordnen.
-
-411.114
-
-Rechtsnatur der
-Anstellung
-
-Anstellung
-
 1
-
-Anstellungsdauer
 
 § 9
 Neu und wieder in den Beruf einsteigende Personen durchlaufen eine
 obligatorische Berufseinführung von maximal drei Jahren.
-
-Berufseinführung
-
-1
-
-1) 170.1
-2) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV zur
-
-Besoldungsverordnung.
-
-1/2006
-
-3
-
-411.114
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
+2
 Wieder in den Beruf einsteigende Personen können ganz oder teilweise
 von der Berufseinführung freigestellt werden, wenn die Lücke zwischen
 letzter Anstellung als Lehrkraft und Wiedereinstieg kleiner als fünf Jahre
@@ -183,18 +154,37 @@ ist.
 Nach Abschluss der Berufseinführung wird ein befristetes Arbeitsverhältnis in der Regel in ein unbefristetes überführt.
 4
 Das Departement regelt das Nähere.
-2
+1
+
+411.114
+
+Anstellung
+
+Anstellungsdauer
+
+Berufseinführung
+
+1) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV zur
+
+Besoldungsverordnung.
+
+2/2006
+
+3
+
+411.114
 
 Beginn
 
 Stellvertretungen
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
 § 10
 Hält der Anstellungsentscheid nichts anderes fest oder ergibt sich aus den
 Umständen nichts anderes, beginnt das Arbeitsverhältnis mit dem Anfang
 des nächsten Semesters am 1. August oder 1. Februar.
 § 11
-1
 Ist eine Lehrkraft verhindert, ihre Stelle zu versehen, ist umgehend eine
 Stellvertretung einzusetzen.
 2
@@ -202,11 +192,8 @@ Bei kurzfristiger Verhinderung einer Lehrkraft stehen die anderen
 Lehrkräfte im Rahmen ihrer Pensen zur Überbrückung allfälliger Lücken
 zur Verfügung. Die Wochenlektionenzahl der vom Ausfall betroffenen
 Klassen und der Schulbetrieb können angemessen angepasst werden.
-3
-Werden Kurse zur Schulentwicklung für alle Lehrkräfte obligatorisch
-erklärt, kann der Unterricht pro Kurs höchstens einen Tag ausfallen. Die
-Erziehungsberechtigten sind spätestens einen Monat im Voraus zu
-informieren.
+1)3 ...
+1
 
 III. Beendigung des Arbeitsverhältnisses
 Ende des Arbeitsverhältnisses
@@ -216,36 +203,35 @@ Das Arbeitsverhältnis endet:
 1. mit Fristablauf bei einer befristeten Anstellung;
 2. mit Ablauf der maximalen Lohnfortzahlung infolge von Unfall oder
 Krankheit im Sinne von § 20 der Verordnung des Grossen Rates über
-die Besoldung des Staatspersonals 1), unter Beachtung der Wiederherstellung;
+die Besoldung des Staatspersonals 2), unter Beachtung der Wiederherstellung;
+3. bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf
+Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde,
+sofern während eines Jahres Leistungen zufolge Krankheit oder
+Unfall ausbezahlt wurden;
+4. mit Ablauf des Semesters, während welchem das 65. Altersjahr
+vollendet wurde; es kann ausnahmsweise weitergeführt werden, wenn
+dies im Interesse der Schule liegt, wobei es zu befristen ist;
+5. bei gegenseitiger Absprache mit dem vereinbarten Termin;
+6. bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder vereinbarten Termins;
 
-1) 177.22
+1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+2) 177.22
 
 4
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
-3.
-
-4.
-5.
-6.
 7.
 8.
 9.
 
 411.114
 
-bei voraussichtlich andauernder voller oder teilweiser Arbeitsunfähigkeit aufgrund von Krankheit oder Unfall in der Regel auf
-Ende des Semesters, in welchem das 64. Altersjahr vollendet wurde,
-sofern während eines Jahres Leistungen zufolge Krankheit oder
-Unfall ausbezahlt wurden;
-mit Ablauf des Semesters, während welchem das 65. Altersjahr
-vollendet wurde; es kann ausnahmsweise weitergeführt werden, wenn
-dies im Interesse der Schule liegt, wobei es zu befristen ist;
-bei gegenseitiger Absprache mit dem vereinbarten Termin;
-bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder vereinbarten Termins;
 bei fristloser Kündigung mit dem Empfang der Mitteilung;
 bei Stellvertretungen mit der Rückkehr der vertretenen Lehrkraft;
 mit dem Tod der Lehrkraft.
@@ -273,11 +259,22 @@ Soweit es die betrieblichen Verhältnisse zulassen, kann ein gestaffelter
 Altersrücktritt im Sinne einer Teilpensionierung bewilligt werden.
 1
 
+§ 15
+1
+Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
+2
+Kündigungen der Lehrkräfte sind in schriftlicher Form bei der Anstellungsinstanz einzureichen.
+3
+Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen
+Gründen besteht Anspruch auf berufliche Beratung durch den Kanton.
+
 Auflösung bei
 fortbestehender
 Arbeitsunfähigkeit
 
 Altersrücktritt
+
+Kündigung
 
 1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
 
@@ -285,32 +282,24 @@ Altersrücktritt
 2006.
 2) 177.42
 
-1/2006
+2/2006
 
 5
 
 411.114
-
-Kündigung
 
 Kündigungsfristen und
 -termine
 
 Kündigungsgründe
 
+Kündigung bei
+verbundenen
+Anstellungen
+
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
-§ 15
-Unbefristete oder befristete Arbeitsverhältnisse können beidseitig gekündigt werden.
-2
-Kündigungen der Lehrkräfte sind in schriftlicher Form bei der Anstellungsinstanz einzureichen.
-3
-Im Falle einer Kündigung aus betrieblichen oder wirtschaftlichen
-Gründen besteht Anspruch auf berufliche Beratung durch den Kanton.
-1
-
 § 16
-1
 Arbeitsverhältnisse können unter Vorbehalt abweichender Regelungen
 beidseitig unter Einhaltung einer Frist von drei Monaten auf das Ende
 eines Semesters, das heisst auf den 31. Juli oder den 31. Januar, aufgelöst
@@ -326,6 +315,8 @@ Monat.
 1)4 Bei Schwangerschaft können Lehrerinnen bis spätestens drei Monate
 vor dem ärztlich bestimmten Geburtstermin auf das Ende des bezahlten
 Mutterschaftsurlaubs kündigen.
+1
+
 § 17
 Die Kündigung darf nicht missbräuchlich sein.
 2
@@ -340,21 +331,22 @@ Verhalten ausgesprochen wird, ist ein Gespräch zu führen und in der
 Regel eine Frist zur positiven Veränderung anzusetzen.
 1
 
+§ 18
+Sind mehrere Teilzeitanstellungen vertraglich miteinander verbunden und
+ist vereinbart, dass die Auflösung eines Arbeitsverhältnisses als sachlicher
+Grund für die Kündigung des anderen Arbeitsverhältnisses gilt, hat die
+erstkündigende Partei eine Kündigungsfrist von vier Monaten zu beachten.
+
 1) Fassung gemäss RRV vom 28. Juni 2005 betreffend die Änderung der RRV zur
 
 Besoldungsverordnung.
 
 6
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
-§ 18
-Sind mehrere Teilzeitanstellungen vertraglich miteinander verbunden und
-ist vereinbart, dass die Auflösung eines Arbeitsverhältnisses als sachlicher
-Grund für die Kündigung des anderen Arbeitsverhältnisses gilt, hat die
-erstkündigende Partei eine Kündigungsfrist von vier Monaten zu beachten.
 § 19
 1
 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen
@@ -380,12 +372,19 @@ Ausser bei einer fristlosen Kündigung können Lehrkräfte nicht gekündigt werd
 1. während schweizerischem obligatorischen Militär- oder Schutzdienst
 oder schweizerischem Zivildienst sowie bei einer Dauer der Dienstleistung von mehr als elf Kalendertagen während vier Wochen vorher
 und nachher;
+2. während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung durch Unfall oder Krankheit ohne eigenes, mindestens
+grobfahrlässiges Verschulden, und zwar während längstens zwei
+Jahren beziehungsweise bis der Lohnfortzahlungsanspruch bei
+Krankheit und Unfall erlischt;
+3. während der Schwangerschaft und in den 16 Wochen nach der
+Niederkunft;
+4. während der Teilnahme an einer von einer Bundes-, Kantons- oder
+Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
+2
+Die während einer Sperrfrist ausgesprochene Kündigung ist nichtig und
+entfaltet keine Rechtswirkung.
 
 411.114
-
-Kündigung bei
-verbundenen
-Anstellungen
 
 Folgen einer
 ungerechtfertigten oder
@@ -400,7 +399,7 @@ Unzeit
 1) SR 220
 2) SR 151.1
 
-1/2006
+2/2006
 
 7
 
@@ -408,19 +407,6 @@ Unzeit
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
-2.
-
-während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung durch Unfall oder Krankheit ohne eigenes, mindestens
-grobfahrlässiges Verschulden, und zwar während längstens zwei
-Jahren beziehungsweise bis der Lohnfortzahlungsanspruch bei
-Krankheit und Unfall erlischt;
-3. während der Schwangerschaft und in den 16 Wochen nach der
-Niederkunft;
-4. während der Teilnahme an einer von einer Bundes-, Kantons- oder
-Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
-2
-Die während einer Sperrfrist ausgesprochene Kündigung ist nichtig und
-entfaltet keine Rechtswirkung.
 1)3 Tritt während laufender Kündigungsfrist ein Sperrgrund ein, wird der
 Fristenlauf unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt. Im Falle der Unterbrechung zufolge Krankheit oder Unfall wird
 der Fristenlauf längstens während 30 Tagen im ersten Dienstjahr, während
@@ -448,6 +434,13 @@ thurgauischen Schuldienst gestanden hat und
 Für die Abgangsentschädigung gilt:
 1. sie wird vom Departement nach den Umständen des Einzelfalles
 festgelegt;
+2. sie beträgt im Regelfall bis sechs Monatslöhne, höchstens jedoch
+zwölf Monatslöhne;
+3. die Bemessung trägt dem wirtschaftlichen Fortkommen, dem Alter,
+der Anstellungsdauer, den persönlichen Verhältnissen der Lehrkraft,
+dem Kündigungsgrund und einer allfälligen Kosteneinsparung durch
+die Kündigung Rechnung;
+4. als Bemessungsgrundlage gilt die Monatsgrundbesoldung, bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre massgeblich.
 
 1) Fassung gemäss RRV vom 16. Januar 2006 betreffend die Änderung der RRV
 
@@ -456,22 +449,12 @@ festgelegt;
 
 8
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
 411.114
 
-2.
-
-sie beträgt im Regelfall bis sechs Monatslöhne, höchstens jedoch
-zwölf Monatslöhne;
-3. die Bemessung trägt dem wirtschaftlichen Fortkommen, dem Alter,
-der Anstellungsdauer, den persönlichen Verhältnissen der Lehrkraft,
-dem Kündigungsgrund und einer allfälligen Kosteneinsparung durch
-die Kündigung Rechnung;
-4. als Bemessungsgrundlage gilt die Monatsgrundbesoldung, bei wechselndem Beschäftigungsgrad ist der durchschnittliche Beschäftigungsumfang der letzten fünf Jahre massgeblich.
-3
 Bei einvernehmlicher Versetzung in den Ruhestand kann unter der
 Voraussetzung, dass die Lehrkraft bei Beendigung des Arbeitsverhältnisses das 60. Altersjahr vollendet hat, an Stelle einer Abgangsentschädigung ein Zuschuss zum Pensionskassen-Sparguthaben und/oder eine
 Vorzusatzrente gewährt werden. Ausnahmsweise ist dies schon ab vollendetem 58. Altersjahr möglich. Der Regierungsrat regelt die Einzelheiten.
@@ -480,6 +463,8 @@ Bei einer Wiederanstellung im thurgauischen Schuldienst innerhalb
 zweier Jahre nach Auflösung des Arbeitsverhältnisses entscheidet das
 Departement auf Antrag der Schulgemeinde, welche die Abgangsentschädigung ausgerichtet hat, über die volle oder teilweise Rückerstattung der Entschädigung und die Verteilung zwischen Kanton und
 Gemeinde.
+3
+
 § 23
 Mit Ausnahme der Abgangsentschädigung kann die Auflösung des
 Arbeitsverhältnisses mit schriftlicher Vereinbarung abweichend von den
@@ -502,31 +487,27 @@ Bei Verdacht auf Belästigungen, Mobbing oder Diskriminierung ist auf
 Hinweis der Betroffenen den Vorwürfen nachzugehen, und es sind die
 geeigneten Massnahmen in die Wege zu leiten. Der Kanton gewährt den
 Betroffenen Beratung und Unterstützung.
+§ 25
+Die Schulgemeinde unterstützt die Lehrkraft, wenn diese im Zusammenhang mit der Erfüllung ihrer Aufgaben auf dem Rechtsweg
+belangt wird oder sich die Beschreitung des Rechtsweges als notwendig
+und angemessen erweist.
 
-1/2006
+1
+
+2/2006
 
 Schutz der
 Persönlichkeit
+
+Rechtliche
+Unterstützung
 
 9
 
 411.114
 
-Rechtliche
-Unterstützung
-
-Datenschutz
-
-Vorsorge für
-Alter, Invalidität
-und Tod
-
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
-§ 25
-Die Schulgemeinde unterstützt die Lehrkraft, wenn diese im Zusammenhang mit der Erfüllung ihrer Aufgaben auf dem Rechtsweg
-belangt wird oder sich die Beschreitung des Rechtsweges als notwendig
-und angemessen erweist.
 2
 Dieser Anspruch entfällt bei geringfügigen Übertretungen oder wenn die
 Lehrkraft eine schwerwiegende und offenkundige Pflichtverletzung begangen hat. Sie kann entfallen, wenn die Schulgemeinde, der Kanton oder
@@ -534,7 +515,14 @@ deren Vertreter Gegenpartei ist oder beiden Parteien Rechtsschutz zu
 gewähren wäre.
 3
 Ergibt sich ein schuldhaftes Verhalten der Lehrkraft, kann eine Kostenrückerstattung angeordnet werden.
-1
+
+Datenschutz
+
+Vorsorge für
+Alter, Invalidität
+und Tod
+
+Unfallversicherung
 
 § 26
 1
@@ -558,30 +546,29 @@ zugehörige Verordnung 2).
 § 27
 Die Versicherung gegen die wirtschaftlichen Folgen von Alter, Invalidität
 und Tod richtet sich nach dem Reglement der Pensionskasse 3).
-
-1) 170.7
-2) 170.71
-3) 177.42
-
-10
-
-1/2006
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
 § 28
 1
 Die Lehrkräfte sind gemäss den Bestimmungen des Bundesgesetzes über
-die Unfallversicherung 1) gegen Berufs- und Nichtberufsunfall sowie
+die Unfallversicherung 4) gegen Berufs- und Nichtberufsunfall sowie
 gegen Berufskrankheit versichert.
 2
 Für die Versicherung gegen Nichtberufsunfälle leisten sie den gleichen
 Prämienanteil wie das Staatspersonal.
-§ 29
-Der Kanton sorgt für eine Beratung der Lehrkräfte im schulischen
-Bereich.
+1) 170.7
+2) 170.71
+3) 177.42
+4) SR 832.20
+
+10
+
+2/2006
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
+
+§ 29 1)
+Der Kanton sorgt für eine Beratung der Lehrkräfte in Laufbahnfragen und
+bei beruflichen Veränderungen.
 § 30
-1
 Als Urlaub gilt jede aus anderen Gründen als Krankheit, Unfall,
 Schwangerschaft und Niederkunft oder obligatorischem Militär- oder
 Schutzdienst sowie schweizerischem Zivildienst bewilligte Abwesenheit.
@@ -589,11 +576,23 @@ Schutzdienst sowie schweizerischem Zivildienst bewilligte Abwesenheit.
 Durch den Urlaub wird das Arbeitsverhältnis nicht unterbrochen.
 3
 Nicht bezogene genehmigte Urlaubstage verfallen.
+
+411.114
+
+Beratung
+
+1
+
+Urlaub
+
 § 31
 1
 Urlaub ist in der Regel im Voraus zu bewilligen.
 2
 Mit der Bewilligung wird der Termin des Urlaubs festgelegt.
+
+Bewilligung
+
 § 32
 1
 Unbezahlter Urlaub kann bis längstens 12 Monate bewilligt werden,
@@ -607,33 +606,6 @@ Einlagen gemäss Vorgaben der Pensionskasse kompensiert werden.
 § 33
 Bezahlter Urlaub wird gewährt für Schulbesuche der Lehrkräfte und
 Urlaub aus persönlichen oder familiären Gründen, sofern die entsprechenden Voraussetzungen gegeben sind.
-1
-
-411.114
-
-Unfallversicherung
-
-Beratung
-
-Urlaub
-
-Bewilligung
-
-Unbezahlter
-Urlaub
-
-Bezahlter Urlaub
-
-1) SR 832.20
-
-1/2006
-
-11
-
-411.114
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
 2
 Für J+S-Aus- und Weiterbildungskurse, für die ein Anspruch auf
 Entschädigung aus der Erwerbsersatzordnung besteht, wird bezahlter
@@ -642,6 +614,25 @@ Urlaub bis zu fünf Tagen pro Kalenderjahr gewährt.
 Für die Ausübung öffentlicher Ämter oder im Interesse der Allgemeinheit liegender Tätigkeiten und der entsprechenden Ausbildung
 kann zusätzlich bis zu fünf Tagen pro Kalenderjahr bezahlter Urlaub
 gewährt werden.
+1
+
+Unbezahlter
+Urlaub
+
+Bezahlter Urlaub
+
+1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+2/2006
+
+11
+
+411.114
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
+
 4
 Bezahlter Urlaub kann überdies gewährt werden für den Bildungsurlaub
 und allgemein, wo dies der Urlaubsgrund rechtfertigt, insbesondere bei im
@@ -662,8 +653,9 @@ Das Departement kann einer Lehrkraft auf Gesuch hin unter folgenden
 Voraussetzungen einen einmaligen besoldeten Bildungsurlaub gewähren:
 1. 1) sie muss mindestens zehn Jahre mit einem durchschnittlichen Pensum
 von wenigstens 50 % im thurgauischen Schuldienst unterrichtet
-haben, davon die letzten fünf Jahre ohne Unterbruch; ein Unterbruch
-wegen Tätigkeit als Schulleiter oder Schulleiterin zählt nicht;
+haben, davon die letzten fünf Jahre ohne Unterbruch und unmittelbar
+vor dem Urlaub; nach einer Tätigkeit in einer thurgauischen Schulleitung kann von den letzten beiden Voraussetzungen abgesehen
+werden;
 2. sie muss den Nachweis erbringen, dass sie sich schon bisher
 ausreichend in der unterrichtsfreien Zeit fortgebildet hat;
 3. sie muss sich schriftlich verpflichten, nach Abschluss des Bildungsurlaubs noch mindestens drei Schuljahre im thurgauischen Schuldienst zu unterrichten;
@@ -676,23 +668,20 @@ Regel zusammenhängend zu beziehen. In begründeten Fällen kann eine
 Aufteilung bewilligt werden.
 3
 § 49 Absätze 2 und 3 gelten sinngemäss.
-
-1) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
-
-RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-12
-
-1/2006
-
-Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
-
-411.114
-
+4
 Das Departement erlässt ergänzende Richtlinien zum Bildungsurlaub,
 namentlich über die Mindestanforderungen an das Bildungsprogramm, die
 Kostentragung unter den Schulen und das Verfahren.
-4
+
+1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+12
+
+2/2006
+
+Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
 § 36
 1
@@ -701,6 +690,8 @@ Urlaub. Funktionszulagen werden nicht berücksichtigt. Die Spesen für
 den Bildungsurlaub trägt die Lehrkraft.
 2
 Für die Rückzahlung gilt § 50 sinngemäss.
+
+411.114
 
 Finanzierung und
 Rückzahlung
@@ -745,7 +736,7 @@ Grosseltern
 Begräbnis eines Arbeitskollegen
 oder einer Arbeitskollegin
 
-1/2006
+2/2006
 
 3 Tage
 3 Tage
@@ -818,7 +809,7 @@ Besoldungsverordnung.
 
 14
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -847,25 +838,28 @@ im Voraus durch Veröffentlichung im Schulblatt, über grundlegende
 Veränderungen, Entscheide und Massnahmen im Bereich des Personalrechts, die sich auf grosse Teile von ihr oder ihre Gesamtheit auswirken.
 2
 Über inhaltliche Belange personalrechtlicher Verfahren muss nicht informiert werden.
-§ 41
-Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt der
-Kanton dem Verband Lehrerinnen und Lehrer Thurgau (LTG) und dem
-Verband Thurgauer Schulgemeinden (VTGS) vor Erlass, materieller
-Änderung oder Aufhebung von personalrechtlichen Bestimmungen sowie
-in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich
-auf grosse Teile von Lehrerschaft oder Schulgemeinden oder ihre Gesamtheit auswirken, Gelegenheit zur Vernehmlassung.
-2
-Die genannten Partner können in ihrem Bereich Anträge auf Erlass und
-Vollzug personalrechtlicher Bestimmungen stellen.
-1
-
-1/2006
 
 Arbeitszeugnis
 
 Information
 
+§ 41
+1)1 Unter Vorbehalt abweichender Regelungen in anderen Erlassen gibt
+der Kanton dem Verband Bildung Thurgau (BTG) und dem Verband Thurgauer Schulgemeinden (VTGS) vor Erlass, materieller Änderung oder
+Aufhebung von personalrechtlichen Bestimmungen sowie in grundlegenden Personal-, Führungs- und Organisationsfragen, die sich auf
+grosse Teile von Lehrerschaft oder Schulgemeinden oder ihre Gesamtheit
+auswirken, Gelegenheit zur Vernehmlassung.
+2
+Die genannten Partner können in ihrem Bereich Anträge auf Erlass und
+Vollzug personalrechtlicher Bestimmungen stellen.
+
 Mitwirkung
+
+1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+2/2006
 
 15
 
@@ -926,18 +920,15 @@ Stelle auf Ende des Frühlingssemesters verlässt.
 
 16
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
 411.114
 
-Beginnt oder endet das Arbeitsverhältnis während des Semesters, so
-beginnt oder endet der Besoldungsanspruch mit dem Tage der Begründung oder Auflösung des Arbeitsverhältnisses. Dessen Höhe ergibt
-sich aufgrund der tatsächlich erteilten beziehungsweise noch zu
-erteilenden Unterrichtswochen.
-
-3
+1)3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters
+bemisst sich der Besoldungsanspruch nach den bis zum Beginn oder Ende
+tatsächlich erteilten beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog.
 
 § 47
 Die Lehrkräfte haben Anspruch auf Ersatz der notwendigen Auslagen, die
@@ -972,14 +963,18 @@ Mutterschaftsurlaube führen zu einer Verlängerung der Pflichtzeit bis auf
 maximal vier Schuljahre, wobei der Schuldienst für angebrochene Semester vollständig zu leisten ist.
 1
 
-1/2006
-
 Spesen
 
 Weiterbildungskosten
 
 Folgen einer
 Beteiligung
+
+1) Fassung gemäss RRV vom 16. Mai 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+2/2006
 
 17
 
@@ -1036,7 +1031,7 @@ Einzelnen schriftlich festzuhalten.
 
 18
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -1098,7 +1093,7 @@ Freistellung
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2006
 
 19
 
@@ -1158,7 +1153,7 @@ werden.
 Die Lehrkraft ist zu treuer, sorgfältiger und wirtschaftlicher Arbeitsleistung verpflichtet. Dabei wahrt sie die Interessen der Schulgemeinde
 und unterlässt alles, was diese beeinträchtigt.
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -1202,7 +1197,7 @@ Das Eigentum an Werkexemplaren steht der Schulgemeinde zu, wenn sie
 überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann
 sie auf ihre Kosten Kopien erstellen.
 
-1/2006
+2/2006
 
 Berufsgeheimnis
 
@@ -1258,11 +1253,13 @@ Für Arbeitsverhältnisse, die beim Inkrafttreten dieser Verordnung bereits
 gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
 
 1) 170.3
-2) Aufhebung und Änderung bisherigen Rechtes, ABl. 2005, Seite 234.
+2) Aufhebung und Änderung bisherigen Rechtes, ABl. 2005, Seite 234 und ABl.
+
+2006, Seite 1199 f.
 
 22
 
-1/2006
+2/2006
 
 Rechtsstellung der Lehrkräfte an Volksschulen und Kindergärten - RRV
 
@@ -1287,7 +1284,7 @@ Inkraftsetzung
 über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den 1. Januar
 2006.
 
-1/2006
+2/2006
 
 23
 
@@ -1373,4 +1370,4 @@ RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Janu
 
 24
 
-1/2006
+2/2006
