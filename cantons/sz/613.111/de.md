@@ -1,383 +1,735 @@
 ---
 jurisdiction: "SZ"
 number: "613.111"
-title: "Weisungen über die Führung von Kindergärten"
+title: "Weisungen über die Unterrichtsorganisation an der Volksschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/82307/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/82309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16697"
 format: "pdf"
 ---
 
 613.111
-Weisungen über die Führung von Kindergärten
+Weisungen über die Unterrichtsorganisation an der Volksschule
 
 1
 
-(Vom 3. April 1974)
+(Vom 1. Februar 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf § 9 Abs. 4 der Verordnung vom 25. Januar 1973 über die Volks2
-schulen,
+gestützt auf §§ 11, 12, 13, 16 und 27 der Verordnung über die Volksschule vom
+2
+19. Oktober 2005,
 
 beschliesst:
-Vorbemerkung
-Die Weisungen verzichten auf die Verwendung der männlichen Begriffsbezeichnungen. Selbstverständlich beziehen sich Personenbezeichnungen gleicherweise
-3
-auf beide Geschlechter.
+I. Allgemeines
 §1
 
-1. Geltungsbereich
+Geltungsbereich
 
 1
 
-Diese Weisungen gelten für die gemeindeeigenen Kindergärten und jene, die
-von privaten Trägern gemäss § 9 Abs. 3 der Verordnung geführt werden.
+Diese Weisungen gelten für alle Schularten der öffentlichen Volksschule mit
+Ausnahme der Sonderschule.
 2
-Nicht anwendbar sind die Weisungen auf Kindergärten in Heimen, Tagesheimen, Krippen und Kinderhorten sowie alle Sonderkindergärten, die der Gesetzgebung über das Fürsorgewesen unterstehen.
+Sie regeln den Kindergarten, die Primarstufe mit Primarschule und Einführungsklasse sowie die Sekundarstufe I mit Sekundar- und Realklassen bzw.
+Stammklassen A und B.
+3
+Das sonderpädagogische Angebot wird in einem separaten Erlass geregelt.
 §2
 
-2. Zweck des Kindergartens
+Jährliche Unterrichtszeit
 
 1
 
-Der Kindergarten eröffnet dem Kind einen über die Familie und ihre Umwelt
-hinausführenden Daseins-, Erlebens- und Handlungsraum. Das Kind wird darin
-in pädagogisch verantwortlicher Weise in seinen Möglichkeiten der menschlichen Reife unterstützt.
+Die jährliche Unterrichtszeit an der öffentlichen Volksschule beträgt 326 bis
+334 Schulhalbtage. Falls das Minimum in einem Schuljahr nicht erreicht wird,
+sind die fehlenden Halbtage im folgenden Schuljahr nachzuholen.
 2
-Die verschiedenen Bereiche der werdenden Persönlichkeit sollen im Kindergarten in aufeinander abgestimmter Weise angeregt und gefördert werden:
-- Erlebnisfähigkeit, innere Anteilnahme (emotionaler Bereich);
-- Willensbildung, Entscheidungsfähigkeit (voluntativer Bereich);
-- Wahrnehmungsfähigkeit, sprachbegriffliche Verarbeitung, altersgemässes
-Denkvermögen (kognitiver Bereich);
-- Phantasie, Ausdrucksvermögen, schöpferisches Verhalten (kreativer Bereich);
-- Verantwortlichkeit, Hilfsbereitschaft, Toleranz, Gemeinschaftsfähigkeit
-(religiös-ethischer und sozialer Bereich);
-- Bewegungskoordination, Geschmeidigkeit, Körperhaltung (motorischer
-Bereich).
-3
-Die Kindergärtnerin gestaltet den genannten Lebensraum des Kindergartens in
-ausgewogener und zielgerichteter Weise.
+Die Schulferien haben dem vom Erziehungsrat zu erlassenden Rahmenferienplan zu entsprechen.
 §3
 
-Verhältnis zur Schule
+Lehrpläne
 
-1
-
-Der Kindergarten verzichtet auf eine Vorwegnahme von Lerninhalten, die der
-Schule zugewiesen sind.
-
-SRSZ 1.2.2005
-
-1
-
-613.111
-2
-
-Er weckt durch kindgemässe Formen der Vermittlung nachhaltig die Lernfreude und Lernbereitschaft und vermittelt die Lerngrundlagen für den spätern
-Schulunterricht. Mit der Hinführung zu einem sinnvollen geistigen Verhalten
-und mit der fortschreitenden Gewöhnung des Kindes an einen geregelten Zeitplan und an feste Gemeinschaftsordnungen leistet der Kindergarten eine
-zweckmässige Hilfe für die Schulvorbereitung.
+Für die Unterrichtstätigkeit gelten die vom Erziehungsrat erlassenen Lehrpläne
+und ergänzenden Vorgaben.
 §4
 
-4. Aufsicht
-a) Kompetenz
+Lehrmittel, Materialien
 
 1
 
-Der Schulrat übt die Aufsicht über den Kindergarten aus, soweit die Aufsicht
-Organen des Schulträgers obliegt. Der Gemeinderat kann auf Antrag des Schulrates die Aufsicht einer Kindergartenkommission übertragen, in welcher die
-Kindergärtnerinnen mit Sitz und Stimme vertreten sind.
+Der Erziehungsrat legt für einzelne Fächer und Klassen die obligatorischen
+Lehrmittel fest. Diese sind im Unterricht gemäss Lehrplananforderungen einzusetzen. Als Ergänzung und in den übrigen Fächern können zusätzliche geeignete
+Lehrmittel eingesetzt werden.
 2
-Die fachliche Aufsicht, insbesondere die Beurteilung der Führung des Kindergartens, obliegt dem Inspektorat.
+Das Amt für Volksschulen veröffentlicht periodisch eine Lehrmittelliste mit den
+obligatorischen und weiteren empfohlenen Lehrmitteln.
+3
+Der Erziehungsrat erlässt minimale Vorgaben zum allgemeinen Verbrauchsmaterial und zu den speziellen Krediten für Technisches Gestalten und Hauswirtschaft sowie für den Kindergarten.
+4
+Der Schulträger sorgt für die unentgeltliche Abgabe der notwendigen Lehrmittel
+und Verbrauchsmaterialien.
+SRSZ 1.2.2007
+
+1
+
+613.111
+II. Kindergarten
 §5
 
-b) Aufgaben des Schulrates
+Eintritt
 
 1
 
-Dem Schulrat oder an seiner Stelle der Kindergartenkommission obliegen
-insbesondere:
-a) die Organisation und Leitung der Kindergärten;
-b) die administrative Aufsicht über die Kindergärten, wobei jeder Kindergarten
-wenigstens halbjährlich einmal durch eine Vertretung des Schulrates zu besuchen ist;
-c) die Sorge für die Integration der Kindergärtnerinnen im Lehrkörper, insbesondere jenem der Primarschule.
+Jedes Kind, das am 31. Juli das 5. Altersjahr zurückgelegt hat, besucht im
+nächsten Schuljahr den obligatorischen Kindergarten.
 2
-Zur Behandlung von Problemen, die den Kindergarten berühren, ist eine Vertretung der Kindergärtnerinnen mit beratender Stimme beizuziehen.
+Die Gemeinden können einen altersgemischten Zweijahreskindergarten mit
+reduziertem Pensum für den jüngeren Jahrgang führen, wobei der Stichtag um
+ein Jahr vorverlegt wird.
+3
+Das erste Jahr des Zweijahreskindergartens ist freiwillig und unentgeltlich.
+Nach der Aufnahme sind die Kinder zum regelmässigen Besuch verpflichtet.
 §6
 
-4
-
-a) Anforderungen
+Unterrichtszeit, Alternieren
 
 1
 
-Die Anstellung als Kindergärtnerin setzt einen anerkannten Ausbildungsabschluss voraus.
+Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt im Regelkindergarten 24 Lektionen. Die Unterrichtszeit ist auf höchstens sieben Halbtage
+zu verteilen. Es gilt im Weiteren die Blockzeitenregelung gemäss Verordnung.
 2
-In Ausnahmefällen kann der Erziehungsrat bei genügender Ausbildung eine
-Lehrbewilligung erteilen.
+Im ersten Jahr des Zweijahreskindergarten beträgt die wöchentliche Unterrichtszeit 14 bis 16 Lektionen. Sie ist auf vier bis sechs Halbtage zu verteilen.
+3
+Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren.
+4
+Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
+Betreuung zu organisieren.
 §7
-§8
 
-5
-
-c) Besondere Pflichten
-
-Der Kindergärtnerin obliegen insbesondere folgende Pflichten:
-a) sie führt gewissenhaft den Kindergarten als Erziehungsstätte im Sinne des
-Lehrplans (§ 14);
-b) sie verwaltet das Spiel- und Beschäftigungsmaterial und besorgt die Anschaffungen im Rahmen des ihr eingeräumten Kredites;
-c) sie betreut die Kinder vor und nach der eigentlichen Kindergartenzeit;
-2
-
-613.111
-d) Wo es aus verkehrstechnischen Gründen notwendig ist oder die Sicherheit
-der Kinder es erfordert, sind diese vor dem Überschreiten wichtiger Verkehrsachsen zu besammeln und geschlossen zu führen. Die Besammlungsorte sind in Absprache mit dem Schulrat und den Eltern zu bestimmen.
-§9
-
-d) Verbindung mit den Eltern
-
-1
-
-Die Kindergärtnerin pflegt den Kontakt mit dem Elternhaus.
-Die Gestaltung von Elternabenden im Kindergarten soll das wechselseitige
-Verständnis von Elternhaus, Kindergarten und Schule vertiefen.
-3
-Die Kindergärtnerin bietet den Eltern auch Gelegenheit zu individuellen Besuchen.
-2
-
-§ 10
-
-e) Fortbildung
-
-1
-
-Im Rahmen der obligatorischen und freiwilligen Fortbildung erweitern die
-Kindergärtnerinnen ihre berufliche Grundausbildung.
-2
-In den Pflichten und Rechten sind sie für die Fortbildung den Lehrkräften der
-übrigen Volksschularten gleichgestellt.
-§ 11
-
-6
-
-6. Führung des Kindergartens
-a) Aufnahme
-
-1
-
-Jedes Kind, das am 30. April das 5. Altersjahr zurückgelegt hat, ist berechtigt,
-bis zum Eintritt in die Primarschule, den Kindergarten zu besuchen (§ 29 Abs.
-1 der Verordnung).
-2
-Geistig, körperlich und sozial frühreife Kinder sind auf Gesuch der Eltern an
-den Schulrat und nach Abklärung durch den schulpsychologischen Beratungsdienst vorzeitig in den Einjahreskindergarten aufzunehmen.
-3
-Die Gemeinden können unter Einhaltung der Richtzahl einen altersgemischten
-Zweijahreskindergarten mit reduziertem Pensum für den jüngeren Jahrgang
-führen, wobei der Stichtag um ein Jahr vorverlegt wird.
-4
-Geistig und körperlich schwer gebrechliche Kinder, die sich in den Kindergarten offensichtlich nicht einzugliedern vermöchten, werden nicht aufgenommen.
-In solchen Fällen erwägt der Schulrat nach Rücksprache mit den Eltern und den
-entsprechenden Fachstellen die dem Gebrechen des Kindes angepasste vorschulische Bildungsmöglichkeit.
-5
-Der Besuch des Kindergartens ist freiwillig. Nach der Aufnahme sind die
-Kinder indessen zum regelmässigen Besuch verpflichtet. Die Weisungen für das
-Dispensationswesen der Volksschule gelten sinngemäss.
-§ 12
-
-7
-
-b) Unentgeltlichkeit des Besuches
-
-1
-
-Der Besuch des Kindergartens ist unentgeltlich.
-Die Schulträger sorgen für ein angemessenes Grundinventar nach den einschlägigen Bestimmungen der Weisungen über den Bau und die Ausstattung
-von Schulanlagen.
-
-2
-
-SRSZ 1.2.2005
-
-3
-
-613.111
-3
-
-Für die jährlichen Neuanschaffungen sind entsprechende Budgetposten vorzusehen. Zur Bestreitung der laufenden Ausgaben für Spiel-, Beschäftigungs- und
-Verbrauchsmaterial ist der Kindergärtnerin jährlich ein Rahmenkredit zur Verfügung zu steIlen.
-§ 13
-
-8
-
-c) Kinderzahl
-
-Der Schülerbestand einer Kindergartenabteilung umfasst als Richtwert 25 Kinder.
-§ 14
-
-d) Lehrplan
-
-Für die Erziehungs- und Bildungsarbeit gilt der Rahmenplan des Schweizerischen Kindergartenvereins, sofern nicht abweichende Normen erlassen werden.
-§ 15
-
-9
-
-e) Unterrichtszeit, Alternieren, Ferien
-
-1
-
-Die wöchentliche Unterrichtszeit für das Kindergartenkind beträgt 1080 Minuten. Die Unterrichtszeit ist auf höchstens sieben Halbtage zu verteilen. Es gilt
-im Weiteren die Blockzeitenregelung gemäss Verordnung.
-2
-Beim Zweijahreskindergarten beträgt die wöchentliche Unterrichtszeit im
-ersten Jahr zwischen 630 bis 720 Minuten. Sie ist auf vier bis sechs Halbtage
-zu verteilen.
-3
-Dauert an einem Halbtag die Unterrichtszeit mehr als 90 Minuten, ist eine
-Pause von 20 Minuten einzuplanen. Diese zählt nicht zur Unterrichtszeit.
-4
-Der Schulrat entscheidet nach Anhören der Kindergärtnerin über das Alternieren.
-5
-Die Ferien werden gleich wie bei den Primarschulen angesetzt.
-§ 15a
-
-10
-
-f) Empfangs- und Entlassungszeit, Einführungszeit
+Empfangs- und Entlassungszeit
 
 1
 
 Für die Kindergartenkinder sind Empfangs- und Entlassungszeiten von höchstens 20 Minuten pro Halbtag erlaubt. Diese zählen zur Unterrichtszeit.
 2
-Zu Beginn eines Schuljahres kann für neu eintretende Kinder während einer
-vierwöchigen Einführungszeit pro Halbtag ein verkürzter Unterricht angeboten
-werden.
+Der Schulrat entscheidet über die Aufteilung der Empfangs- und Entlassungszeit.
+
+III. Primarstufe
+§8
+1
+
+a) Unterrichtszeit
+
+Im Sinne einer offenen Lektionentafel wird der Unterricht fächerübergreifend in
+fünf Blöcken mit entsprechenden Fachbereichen erteilt:
+Block A
+Sprache und Umwelt
+Block E
+Fremdsprachen
+Block B
+Gestalten, Sport, Musik
+Block D* Religionsunterricht
+Block C
+Mathematik
+2
+Die wöchentliche Unterrichtzeit für die einzelnen Klassen setzt sich gemäss
+nachstehender Lektionentafel zusammen. Eine Lektion dauert 45 Minuten.
 3
-Der Schulrat entscheidet nach Anhören der Kindergärtnerin über die Aufteilung der Empfangs- und Entlassungszeit sowie über die Einführungszeit.
-§ 15b
+Die Lehrperson bestimmt für die Blöcke A, B, und C die Unterrichtszeit innerhalb der vorgegebenen Zeitspannen. Für jede Klasse ist eine verbindliche Lektionenzahl festgelegt.
 
-11
+2
 
-g) Betreuung
+613.111
 
+Block
+A
+
+Fachbereiche
+
+1. Kl. 2. Kl. 3. Kl. 4. Kl. 5. Kl. 6. Kl.
+
+Deutsch
+Mensch & Umwelt
+Schrift
+
+9-11 10-12 11-13 11-13 9-11
+
+9-11
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+2
+
+Englisch
+E
+
+Französisch
+Bildnerisches Gestalten
+
+2
+
+2
+
+Technisches Gestalten
+
+2
+
+2
+
+2
+
+2
+
+3
+
+3
+
+Turnen und Sport
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+Musik
+
+1-2
+
+1-2
+
+1-2
+
+1-2
+
+1-2
+
+1-2
+
+C
+
+Mathematik
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+5-7
+
+D*
+
+Religion
+
+1
+
+2
+
+2
+
+2
+
+2
+
+2
+
+28
+
+30
+
+30
+
+31
+
+31
+
+B
+
+Verbindliche Lektionenzahl 24-25
+
+* Der Religionsunterricht ist kein obligatorischer Bestandteil der Lektionentafel. Er wird von den
+Landeskirchen organisiert und finanziert.
+
+§9
+
+b) Verteilung der Unterrichtszeit
+
+1
+
+Am Vormittag gilt die Blockzeitenregelung gemäss Verordnung. Die Unterrichtszeit umfasst vier Lektionen plus eine angemessene Pause.
+2
+An Nachmittagen mit Unterricht ist eine Unterrichtszeit von zwei bis drei Lektionen anzusetzen, mit einer Pause nach der zweiten Lektion. Muss aus organisatorischen Gründen davon abgewichen werden, ist bei der Fachstelle für Schulaufsicht eine Genehmigung einzuholen.
+3
+Der Schulrat entscheidet nach Anhören der Lehrpersonen über das Alternieren
+in der ersten und zweiten Primarklasse.
+4
 Bei kurzfristigen Schulausfällen hat der Schulträger für den ersten Tag eine
 Betreuung zu organisieren.
-§ 16
+§ 10
+
+Einführungsklasse
+a) Ziel und Inhalt
+
 1
 
-12
+In die Einführungsklassen werden Kinder der ersten Primarklasse aufgenommen, bei denen eine Rückstellung nicht angezeigt ist. Sie werden in kleineren
+Gruppen individueller unterrichtet, weil Schwierigkeiten in der Bewältigung des
+Lerninhaltes der ersten Klasse voraussehbar sind.
+2
+Die Einführungsklasse vermittelt die Lerninhalte der ersten Klasse in zwei
+Schuljahren.
+§ 11
 
-h) Früherfassung, Schulärztlicher Dienst
+b) Zuweisung
 
-Die Überwachung der gesundheitlichen Verhältnisse im Sinne der Weisungen
-über den Schulärztlichen Dienst wird dem Schularzt übertragen.
+Über die Zuweisung in die Einführungsklasse entscheidet die Schulleitung nach
+Anhören der Erziehungsberechtigten und der Kindergartenlehrperson. Kommt
+keine Einigung über die Zuweisung zustande, ist eine Abklärung durch den
+schulpsychologischen Beratungsdienst vorzunehmen.
+SRSZ 1.2.2007
+
+3
+
+613.111
+§ 12
+
+c) Lehrplan und Unterrichtszeit
+
+1
+
+Der Unterricht in den Einführungsklassen richtet sich nach dem Lehrplan für
+die erste Primarklasse.
+2
+Für die Unterrichtszeit der Einführungsklassen gelten die gleichen Bestimmungen wie für die erste Klasse der Primarschule.
+§ 13
+
+d) Übertritte
+
+1
+
+Nach den zwei Jahren Einführungsklasse, welche als ein Schuljahr zählen,
+erfolgt der Übertritt in die zweite Primarklasse.
+2
+Andere Übertritte können vom Schulrat nach Anhören der Lehrperson und der
+Erziehungsberechtigten und in Beachtung der diesbezüglichen Vorschriften
+bewilligt werden.
+IV. Sekundarstufe I
+§ 14
+
+Organisationsform: Zwei Modelle
+
+1
+
+Für die dreiteilige Sekundarstufe I gilt folgende Gliederung: Sekundarschule
+mit höheren Ansprüchen, Realschule mit mittleren Ansprüchen und Werkschule
+mit Grundansprüchen.
+2
+Für die kooperative Sekundarstufe I gilt folgende Gliederung: Stammklassen A,
+B und C sowie Niveauabteilungen A und B in den Fächern Mathematik, Französisch und Englisch. In der Regel arbeiten mehrere Stammklassen als Betriebseinheit zusammen. Bei einer grossen Schülerzahl kann bei den Niveaufächern eine zusätzliche Abteilung geführt werden.
+
+Stammkl. B
+
+Stammkl. A
+mit höheren
+Ansprüchen
+
+Mathematik A
+
+mit mittleren
+Ansprüchen
+
+Stammkl. C
+
+Mathematik B
+Mathematik,
+
+Französisch A
+Französisch B
+
+Englisch,
+Deutsch,
+
+Deutsch,
+Realien und alle
+weiteren Fächer
+
+mit Grundansprüchen
+
+Französisch,
+
+Französisch,
+Englisch,
+
+Mathematik,
+
+Englisch A
+
+Realien und alle
+weiteren Fächer
+
+Englisch B
+
+Stütz- und Förderkurse
+3
+
+Die Werkschule bzw. Stammklasse C sind besondere Klassen und gehören zum
+sonderpädagogischen Angebot. Sie werden in den entsprechenden Weisungen
+geregelt.
 
 4
 
 613.111
+§ 15
+
+Durchlässigkeit
+
+1
+
+Die kooperative Sekundarstufe I ist durchlässig. Schülerinnen und Schüler
+können bei entsprechenden Leistungen ohne Zeitverlust in die nächst höhere
+Stammklasse oder in das höhere Niveau aufsteigen oder sie werden bei ungenügenden Leistungen in die nächst tiefere Stammklasse oder in das tiefere Niveau
+abgestuft. Für Stütz- und Förderkurse kann ausserhalb der Stundentafel maximal eine Lektion pro Klasse zusätzlich eingesetzt werden.
+2
+Die dreiteilige Sekundarstufe I strebt Durchlässigkeit an. Schülerinnen und
+Schüler können in der 1. Klasse ohne Zeitverlust in den nächst höheren Schultyp aufsteigen. Dafür kann ein Förderpool eingesetzt werden, der maximal 80
+Lektionen pro Schulort und Schuljahr umfasst.
+§ 16
+
+3
+
+Unterrichtszeit
+
+1
+
+Die wöchentliche Unterrichtszeit für die einzelnen Klassen setzt sich gemäss
+nachstehender Lektionentafel zusammen. Eine Lektion entspricht 45 Minuten.
+7. Schuljahr
+Sek
+Real
+KOS
+
+Fachbereiche
+
+8. Schuljahr
+Sek
+Real
+KOS
+
+9. Schuljahr
+Sek
+Real
+KOS
+Obl
+
+Sprachen
+- Deutsch
+- Französisch
+- Englisch
+- Italienisch
+Mathematik
+- Mathematik
+- Geom. Zeichnen
+Mensch u. Umwelt
+- Lebenskunde
+- KL-Stunde
+- Naturlehre
+- Geografie/Gesch.
+- Tast./Informatik
+Musik, Gest., Sport
+- Musik
+- Bildn. Gestalten
+- Techn. Gestalten
+- Hauswirtschaft
+- Turnen und Sport
+Verbindliche Lektionenzahl
+KOS
+Obl
+KL-Stunde
+SRSZ 1.2.2007
+
+=
+=
+=
+
+4
+4
+3
+
+5 /2E
+0 /4WF
+3
+
+4
+4
+3
+
+6
+
+6
+
+6
+
+5
+5
+0 /2WF mind.
+3
+3
+
+6
+
+WF
+
+Obl
+7
+
+3-4
+3-4
+3
+
+7
+
+2-3
+2-3
+3
+7
+
 2
 
-Bei der Erfassung von körperlichen, intellektuellen und physischen Störungen
-arbeitet der Schulrat eng mit dem schulpsychologischen Beratungsdienst zusammen.
+2
+
+1
+1
+2
 3
-Schulreifeabklärungen, Zuweisungen an Spezialdienste und die Einweisung
-von Kindern in die Hilfs- oder Sonderschule sind unter Absprache mit der Kindergärtnerin vorzunehmen.
+1
+
+1
+1
+2
+3
+1
+
+1
+1
+2
+3
+0
+
+1
+1
+2
+3
+1
+
+1
+2
+3
+0
+3
+
+1
+2
+3
+0
+3
+
+1
+
+1
+
+2
+4
+3
+
+3
+4
+3
+
+34
+
+33/35
+
+34
+
+33/35
+
+3
+26
+32–34
+
+WF
+=
+E
+=
+Tast. =
+
+Wahlfachangebot
+Ersatz (für Französisch)
+Tastaturschreiben
+
+Kooperative Sekundarstufe I
+Obligatorische Lektionen
+Klassenlehrerstunde
+
+1
+1
+2
+4
+
+WF
+
+2
+
+1
+1
+2
+4
+
+2
+
+2
+
+2
+
+1-2
+2
+2-3
+2
+
+1-2
+2
+2-3
+2-4
+3
+25
+32–34
+
+5
+
+613.111
+2
+
+Die Fachstelle Schulaufsicht regelt Einzelheiten zur Umsetzung der Lektionentafel und kann zeitlich befristete Ausnahmen von der Lektionentafel bewilligen.
+3
+Für den Religionsunterricht stellt die Schule den Landeskirchen innerhalb der
+Unterrichtszeit eine Lektion zur Verfügung. Der Schulrat kann eine Lösung mit
+Religionstagen oder -halbtagen anstelle von Einzellektionen bewilligen. Zusätzlich können die Landeskirchen in Absprache mit den Schulen bis zu 15 Lektionen für religiöse Bildung beanspruchen. Der Religionsunterricht und die Zusatzlektionen werden von den Landeskirchen organisiert und finanziert.
 § 17
 
-13
+Verteilung der Unterrichtszeit
 
-7. Bau und Ausstattung der Kindergärten
-
-1
-
-Die Architektur des Kindergartens steht im Dienste der Wohnlichkeit. In der
-innern Gestaltung soll sie der Kindergärtnerin die Freiheit zu wechselnden
-Gruppierungen belassen; insbesondere ist die Bildung von Nischen und Spielecken, allenfalls durch Bereitstellung eines zweiten Beschäftigungsraumes zum
-ungestörten Beisammensein kleiner Gruppen zu ermöglichen.
-2
-Kindergärten in Wohnbauten sind nicht zu empfehlen. Erweist sich die Errichtung in einem Wohnbau als unerlässlich, ist dafür beim Erziehungsrat eine
-Bewilligung einzuholen, dies auch dann, wenn keine Kantonsbeiträge für den
-Bau beansprucht werden.
-3
-Für den Bau und die Einrichtung der Kindergärten sowie die Spielplatzgestaltung gelten die Weisungen über den Bau und die Ausstattung von Schulanlagen.
+Die Unterrichtszeit ist grundsätzlich auf neun Halbtage zu verteilen und um die
+Wochenmitte durch einen schulfreien Nachmittag zu unterbrechen. Die tägliche
+Maximalbelastung der Schülerinnen und Schüler wird auf neun Lektionen bzw.
+mit Hauswirtschaftsunterricht auf zehn Lektionen festgelegt. In begründeten
+Fällen kann die Fachstelle Schulaufsicht Ausnahmen bewilligen.
 § 18
 
-8. Neueröffnungen
+Einführung der kooperativen Sekundarstufe I
 
 1
 
-Neueröffnungen von Kindergärten und die Neuschaffung von Kindergartentypen (z. B. Schulkindergärten) sind dem Erziehungsdepartement zu melden.
+Der Schulträger kann einen Wechsel von der dreiteiligen zur kooperativen Sekundarstufe I beschliessen. Er legt die Organisationsform auf Antrag des Schulrates fest. Die Lehrerschaft ist vorgängig anzuhören.
 2
-Der Erziehungsrat entscheidet über die Bewilligung.
+Die Einführung der kooperativen Sekundarstufe I beginnt mit einem Vorbereitungsjahr und wird von einer Basisgruppe vorbereitet. Diese ist verantwortlich für
+den gestaffelten, jahrgangsweisen Wechsel. Die Leitungsperson und die Mitglieder sind entsprechend ihrem Aufwand mit Wochenlektionen aus dem Schulentwicklungspool zu entlasten.
+3
+Ist die kooperative Sekundarstufe I eingeführt, gilt sie mindestens für sechs
+Jahre.
 § 19
 
-9. Ergänzendes Recht
+Abschlussjahr
 
-Soweit diese Weisungen keine besonderen Bestimmungen enthalten, gelten
-sinngemäss die Vorschriften der Verordnung und ihrer Vollzugserlasse.
+1
+
+Das Abschlussjahr der obligatorischen Schulzeit ist ein Übergangsjahr zwischen
+der Volksschule und der weiteren beruflichen oder schulischen Laufbahn der
+Jugendlichen. Diese besondere Situation der 3. Klasse der Sekundarstufe I
+erfordert erweiterte Möglichkeiten in der methodisch-didaktischen Gestaltung.
+2
+Die Wahlfächer und die Wahlpflichtfächer können bei beiden Modellen typenübergreifend durchgeführt werden.
+3
+Im Rahmen der geltenden Lektionentafel können bis 15% der Unterrichtszeit
+für den interessenspezifischen Projektunterricht eingesetzt werden. Dieser wird
+in der Regel mit einer Abschlussarbeit beendet.
+V. Schlussbestimmungen
 § 20
-
-10. Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Weisungen werden alle ihr widersprechenden Vorschriften des Erziehungsrates aufgehoben, insbesondere das Reglement vom
-17. Dezember 1929 für die Kleinkinderschulen und Kindergärten im Kanton
-14
-Schwyz.
-§ 21
 1
 
-11. Schlussbestimmung
-15
+6
 
-Diese Weisungen treten am 15. April 1974 in Kraft.
-Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Inkrafttreten
+4
 
-2
-
-1
-
-GS 16-407 mit Änderungen vom 1. Dezember 1994 (GS 18-535), vom 22. Mai 2003 (Abl 2003
-971) und vom 11. Dezember 2003 (Abl 2004 138).
-2
-GS 16-221.
-SRSZ 1.2.2005
-
-5
+Diese Weisungen treten auf das Schuljahr 2006/07 in Kraft.
 
 613.111
-3
-4
+2
+
+Mit ihrem Inkrafttreten werden folgende Erlasse aufgehoben:
 5
-
-Neu eingefügt am 1. Dezember 1994.
-Fassung vom 22. Mai 2003.
-Aufgehoben am 22. Mai 2003.
-
+− Weisungen über die Führung von Kindergärten vom 3. April 1974
 6
-
-Abs. 1 und 3 in der Fassung vom 1. Dezember 1994 und Abs. 2 in der Fassung vom 11. Dezember 2003.
+− Weisungen über die Einführungsklassen vom 3. Februar 1988
+− Weisungen über die Unterrichtsfächer und den Lehrplan an der Primarschule
 7
-Abs. 2 in der Fassung vom 1. Dezember 1994.
+vom 18. März 1993
 8
+− Weisungen über die Lehrmittel an der Volksschule vom 18. Dezember 1974
 9
+− Weisungen zur Orientierungsschule vom 5. Juni 2002
+3
+Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
+aufgenommen.
+1
 
-Fassung vom 1. Dezember 1994.
-Fassung vom 11. Dezember 2003. Abs. 4 neu eingefügt; bisheriger Abs. 3 wird zu Abs. 5.
-
-10
-11
-12
-13
-14
-15
-
-Fassung vom 11. Dezember 2003. Abs. 3 neu eingefügt.
-Neu eingefügt am 11. Dezember 2003.
-Überschrift und Abs. 2 in der Fassung vom 11. Dezember 2003.
-GS 10-659.
-Abs. 3 in der Fassung vom 1. Dezember 1994.
-
-Änderungen vom 22. Mai 2003 sind am 1. August 2003 (Abl 2003 971) und vom 11. Dezember 2003 am 1. August 2004 (Abl 2004 140) in Kraft getreten.
-
+GS 21-73 mit Berichtigung vom 23. November 2006 (Abl 2006 2123).
+SRSZ 611.210.
+3
+Berichtigte Fassung vom 23. November 2006.
+4
+1. August 2006 (Abl 2006 1111).
+5
+GS 16-407.
 6
+GS 17-763.
+7
+GS 18-333.
+8
+GS 16-613.
+9
+GS 20-229.
+2
+
+SRSZ 1.2.2007
+
+7
