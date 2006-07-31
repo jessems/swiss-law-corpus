@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/112538/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/112541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 413.11
 §2
@@ -123,7 +123,7 @@ Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2
 414.11
 
 3
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
 
 413.11
 2
@@ -135,10 +135,7 @@ Er kann ausserordentlicherweise Beiträge an Kurse im quartären Bereich leisten
 Er kann Investitions- und Betriebsbeiträge an die von ihm anerkannten
 Einrichtungen gewähren.
 5
-Er gewährt Lernenden aus zugerischen Lehrbetrieben Beiträge an die
-Fahrspesen für den Besuch ausserkantonalen Berufsfachschulen sowie unter
-bestimmten Bedingungen an die Kosten für die Unterkunft bei ausserkantonalen Bildungsmassnahmen der beruflichen Grundausbildung.1)
-
+…1)
 §7
 Rechtspflege
 a) Einsprache
@@ -147,6 +144,7 @@ a) gegen die Notengebung bei der Schulleitung. Der Entscheid der Schulleitung is
 b) gegen die Notengebung bei Lehrabschlussprüfungen bei der Prüfungsleitung;
 c) gegen die Notengebung bei Diplomprüfungen der höheren Fachschulen
 bei der zuständigen Prüfungskommission.
+
 §8
 b) Beschwerde
 1
@@ -160,11 +158,12 @@ Die Notengebung wird nur in Bezug auf Verfahrensfehler und Willkür
 §9
 c) Zivilrechtliche Streitigkeiten
 Bei Streitigkeiten aus dem Lehrverhältnis hat in allen Fällen vor Einreichung der Klage ein Einigungsversuch vor dem Amt für Berufsbildung stattzufinden.
+
 1)
 
 4
 
-Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
+Aufgehoben durch Änderung vom 2. Juni 2005 (GS 28, 415; GS 29, 219); in Kraft am 1. Aug. 2006.
 
 413.11
 § 10
@@ -197,4 +196,4 @@ GS 24, 780
 2)
 
 5
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 8. 2007 – 2
