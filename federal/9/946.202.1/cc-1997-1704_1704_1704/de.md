@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20050801-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Aus-, Ein- und Durchfuhr zivil und militärisch
 verwendbarer Güter sowie besonderer militärischer Güter
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 26. Juli 2005)
+vom 25. Juni 1997 (Stand am 11. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -110,46 +110,44 @@ Bewilligungspflicht
 
 1 Wer Güter der Anhänge 2, 3 und 5 ausführen will, braucht für jedes Bestimmungs-
 
-land eine Ausfuhrbewilligung des Staatssekretariats für Wirtschaft (seco).6
+land eine Ausfuhrbewilligung des Staatssekretariats für Wirtschaft (SECO).6
 2 Ebenfalls eine Ausfuhrbewilligung ist für ein Gut erforderlich, das nicht in den
 
 Anhängen 2 und 3 aufgeführt ist, jedoch darin aufgeführte Bestandteile enthält, die
 zu den Hauptelementen des Gutes gehören oder die insgesamt mehr als 25 Prozent
 des Güterwertes ausmachen. Anlagen gelten nicht als Güter im Sinne dieser
 Bestimmung.
-Art. 4
-
-Meldepflicht
-
-1 Die geplante Ausfuhr von Gütern, die nicht der Bewilligungspflicht nach Artikel 3
-
-unterstehen, ist dem seco7 schriftlich zu melden, wenn:
 
 5
 6
-7
 
 2
 
 SR 632.14
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-Bezeichnung gemäss Art. 21 Ziff. 11 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 Güterkontrollverordnung
 
+Art. 4
+
 946.202.1
 
+Meldepflicht
+
+1 Die geplante Ausfuhr von Gütern, die nicht der Bewilligungspflicht nach Artikel 3
+
+unterstehen, ist dem SECO 7 schriftlich zu melden, wenn:
 a.
 
-der Exporteur weiss, dass diese Güter ganz oder teilweise für die Entwicklung, die Herstellung oder die Verwendung von nuklearen, biologischen oder chemischen Waffen (ABC-Waffen) oder von Trägersystemen für den
+der Exporteur weiss, dass diese Güter ganz oder teilweise für die Entwicklung, die Herstellung oder die Verwendung von nuklearen, biologischen
+oder chemischen Waffen (ABC-Waffen) oder von Trägersystemen für den
 Einsatz von ABC-Waffen oder für den Bau von Anlagen für ABC-Waffen
 oder deren Trägersysteme bestimmt sind oder bestimmt sein könnten;
 
 b.
 
-der Exporteur vom seco davon unterrichtet worden ist, dass die Güter ganz
+der Exporteur vom SECO davon unterrichtet worden ist, dass die Güter ganz
 oder teilweise für einen der in Buchstabe a genannten Zwecke bestimmt sein
 könnten.
 
@@ -159,10 +157,9 @@ die bereits eine Ausfuhrbewilligung erteilt worden ist oder für die Erleichteru
 oder Ausnahmen von der Bewilligungspflicht vorgesehen sind.
 3 In den 14 Tagen, die der Meldung folgen, dürfen die Güter nur mit Zustimmung
 
-des seco ausgeführt werden. Das seco überprüft, ob die Ausfuhr mit Artikel 7 des
-Kriegsmaterialgesetzes vom 13. Dezember 19968 vereinbar ist. Reicht die Frist von
-14 Tagen nicht aus, kann es ein vorläufiges Ausfuhrverbot oder andere vorsorgliche
-Massnahmen anordnen.
+des SECO ausgeführt werden. Das SECO überprüft, ob die Ausfuhr mit Artikel 7
+des Kriegsmaterialgesetzes vom 13. Dezember 19968 vereinbar ist. Reicht die Frist
+von 14 Tagen nicht aus, kann es ein vorläufiges Ausfuhrverbot oder andere vorsorgliche Massnahmen anordnen.
 Art. 5
 
 Voraussetzungen für die Erteilung einer Einzelbewilligung
@@ -171,11 +168,7 @@ Voraussetzungen für die Erteilung einer Einzelbewilligung
 
 ihren Wohnsitz beziehungsweise ihre Niederlassung im schweizerischen Zollgebiet
 oder in einem der schweizerischen Zollausschlussgebiete haben. Die Bewilligungsstelle kann in begründeten Fällen Ausnahmen vorsehen.9
-2 Das seco kann namentlich folgende Unterlagen verlangen:
-
-8
-9
-10
+2 Das SECO kann namentlich folgende Unterlagen verlangen:
 
 a.
 
@@ -197,12 +190,15 @@ e.
 
 Endverbleibserklärungen des Empfängers;
 
-f.10
-
-für die Ausfuhr von Hand- und Faustfeuerwaffen, deren Zubehör und
+f.10 für die Ausfuhr von Hand- und Faustfeuerwaffen, deren Zubehör und
 Bestandteilen sowie von Munition und Munitionsbestandteilen: eine Einfuhrbewilligung des Bestimmungslandes, sofern der Empfänger nicht eine
-ausländische Regierung beziehungsweise eine für eine solche tätige Unternehmung ist; an Stelle der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
+ausländische Regierung beziehungsweise eine für eine solche tätige Unter7
+8
+9
+10
 
+Bezeichnung gemäss Art. 21 Ziff. 11 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
+(AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
 SR 514.51
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
@@ -212,9 +208,11 @@ Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 3
 
 946.202.1
-Art. 6
 
 Aussenhandel
+
+nehmung ist; an Stelle der Einfuhrbewilligung kann ein Nachweis eingereicht werden, dass eine Einfuhrbewilligung nicht erforderlich ist.
+Art. 6
 
 Verweigerung der Einzelbewilligung
 
@@ -240,7 +238,7 @@ zur konventionellen Aufrüstung eines Staates beitragen, der durch sein Verhalte
 gesetzes.11
 3 Die Wiederausfuhr eines eingeführten Gutes kann auch verweigert werden, wenn
 
-das Ursprungsland dem seco mitteilt, dass es für die Wiederausfuhr sein Einverständnis verlangt und dieses nicht vorliegt.
+das Ursprungsland dem SECO mitteilt, dass es für die Wiederausfuhr sein Einverständnis verlangt und dieses nicht vorliegt.
 Art. 7
 
 Verbot der Übertragung und Gültigkeitsdauer
@@ -256,19 +254,11 @@ Art. 812
 Ordentliche Generalausfuhrbewilligung
 
 Für die Ausfuhr nach Staaten, die sich an allen von der Schweiz unterstützten völkerrechtlich nicht verbindlichen internationalen Kontrollmassnahmen beteiligen
-(Staatenliste des Anhangs 4), kann das seco für Güter des Anhangs 2 Teil 2 sowie
+(Staatenliste des Anhangs 4), kann das SECO für Güter des Anhangs 2 Teil 2 sowie
 der Anhänge 3 und 5 eine ordentliche Generalausfuhrbewilligung (OGB) erteilen.
-Art. 913
-
-Ausserordentliche Generalausfuhrbewilligung
-
-Für die Ausfuhr von Gütern des Anhangs 2 Teil 2 sowie der Anhänge 3 und 5 nach
-anderen Staaten als denjenigen nach Anhang 4 kann das seco eine ausserordentliche
-Generalausfuhrbewilligung (AGB) erteilen.
 
 11
 12
-13
 
 4
 
@@ -276,14 +266,18 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
+
+946.202.1
 
 Güterkontrollverordnung
 
-Art. 10
+Art. 913
 
-946.202.1
+Ausserordentliche Generalausfuhrbewilligung
+
+Für die Ausfuhr von Gütern des Anhangs 2 Teil 2 sowie der Anhänge 3 und 5 nach
+anderen Staaten als denjenigen nach Anhang 4 kann das SECO eine ausserordentliche Generalausfuhrbewilligung (AGB) erteilen.
+Art. 10
 
 Voraussetzungen für die Erteilung einer Generalausfuhrbewilligung
 
@@ -295,33 +289,36 @@ in einem schweizerischen oder liechtensteinischen Handelsregister eingetragen si
 
 b.
 
-eine ordnungsgemässe Abwicklung grenzüberschreitender Geschäfte gewährleisten;
+eine ordnungsgemässe
+gewährleisten;
+
+Abwicklung
+
+grenzüberschreitender
+
+Geschäfte
 
 c.14 sich verpflichten, Hand- und Faustfeuerwaffen, Bestandteile, Zubehör sowie
 Munition und Munitionsbestandteile erst nach Erhalt einer Einfuhrbewilligung des Bestimmungslandes beziehungsweise des Nachweises, dass keine
 Einfuhrbewilligung erforderlich ist, auszuführen.
-1bis Die Einfuhrbewilligung beziehungsweise der Nachweis, dass keine Einfuhrbewilligung erforderlich ist, ist dem seco jederzeit auf dessen Verlangen vorzulegen.
-Die Vorlagepflicht erlischt fünf Jahre nach einer zollamtlichen Abfertigung.15
+1bis Die Einfuhrbewilligung beziehungsweise der Nachweis, dass keine Einfuhrbewilligung erforderlich ist, ist dem SECO jederzeit auf dessen Verlangen vorzulegen. Die Vorlagepflicht erlischt fünf Jahre nach einer zollamtlichen Abfertigung.15
 2 Für die AGB muss die natürliche oder juristische Person zusätzlich eine zuverläs-
 
 sige firmeninterne Kontrolle bei der Ausfuhr von kontrollpflichtigen Gütern gewährleisten.16
-3 Das seco kann Auskunft über den Endverbleib der Güter verlangen, die mit einer
-
+3 Das SECO kann Auskunft über den Endverbleib der Güter verlangen, die mit einer
 OGB oder einer AGB ausgeführt werden.
+
 Art. 11
 
 Verweigerung der Generalausfuhrbewilligung
 
 1 Die OGB und die AGB werden verweigert, wenn:17
 
+13
 14
 15
 16
 17
-18
-19
-20
-21
 
 a.
 
@@ -332,12 +329,9 @@ b.
 die natürliche oder juristische Person oder deren Organe in den zwei Jahren
 vor der Einreichung des Gesuches rechtskräftig verurteilt worden sind
 wegen Widerhandlungen gegen:
-1. das Güterkontrollgesetz vom 13. Dezember 1996;
-2.18 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
-vom 13. Dezember 199619, des Bundesgesetzes vom 25. Juni 198220
-über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes
-vom 21. März 200321; oder
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
@@ -346,21 +340,19 @@ Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
 (AS 1999 2471).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-Fassung gemäss Anhang 7 Ziff. 4 der Kernenergieverordnung vom 10. Dez. 2004,
-in Kraft seit 1. Febr. 2005 (SR 732.11).
-SR 514.51
-SR 946.201
-SR 732.1
 
 5
 
 946.202.1
-3.
 
 Aussenhandel
 
-...22
-
+1. das Güterkontrollgesetz vom 13. Dezember 1996;
+2.18 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes
+vom 13. Dezember 199619, des Bundesgesetzes vom 25. Juni 198220
+über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes
+vom 21. März 200321; oder
+3. ...22
 2 Die OGB oder die AGB wird gegebenenfalls für eine Dauer von einem Jahr ver-
 
 weigert. Diese Frist kann in begründeten Fällen auf sechs Monate verkürzt werden.23
@@ -378,6 +370,10 @@ Ausnahmen von der Ausfuhrbewilligungspflicht
 
 1 Keine Ausfuhrbewilligung ist erforderlich für:
 
+18
+19
+20
+21
 22
 23
 24
@@ -413,6 +409,20 @@ die Schweiz einführen werden;
 f.
 
 Güter von schweizerischen Truppen und deren Angehörigen, die für internationale Einsätze oder zu Ausbildungszwecken ausgeführt werden;
+Fassung gemäss Anhang 7 Ziff. 4 der Kernenergieverordnung vom 10. Dez. 2004,
+in Kraft seit 1. Febr. 2005 (SR 732.11).
+SR 514.51
+SR 946.201
+SR 732.1
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+
+Güterkontrollverordnung
+
+946.202.1
 
 g.
 
@@ -424,16 +434,6 @@ h.
 Jagd- und Sportwaffen mit dazugehöriger Munition von Personen, die diese
 glaubhaft für die Jagd, den Schiess- oder Kampfsport im Ausland benötigen,
 falls dieselben Waffen anschliessend wieder in die Schweiz eingeführt werden;
-
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 349).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-
-Güterkontrollverordnung
-
-946.202.1
 
 i.
 
@@ -465,9 +465,26 @@ Als Ausfuhr gilt auch die Lieferung an ausländische diplomatische oder konsular
 Fürstentum Liechtenstein.
 Art. 1527
 
-Lieferungen an Zollager
+Lieferungen an Zolllager
 
-Für die Lieferung von Gütern der Anhänge 2, 3 und 5 an Zollager ist eine Einzelbewilligung erforderlich.
+Für die Lieferung von Gütern der Anhänge 2, 3 und 5 an Zolllager ist eine Einzelbewilligung erforderlich.
+
+25
+26
+27
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
+(AS 1999 2471).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 349).
+
+7
+
+946.202.1
+
+Aussenhandel
 
 4. Abschnitt: Verfahren
 Art. 16
@@ -476,40 +493,19 @@ Gesuche von grundsätzlicher Tragweite
 
 1 Über Ausfuhrgesuche von grundsätzlicher, insbesondere politischer Tragweite und
 
-Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das seco im
-Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für
-auswärtige Angelegenheiten, des Eidgenössischen Departementes für Verteidigung,
-Bevölkerungsschutz und Sport28 und des Eidgenössischen Departementes für
-
-25
-26
-27
-28
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Fassung gemäss Ziff. I der V vom 25. August 1999, im Kraft seit 1. Okt. 1999
-(AS 1999 2471).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
-(AS 2002 349).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-
-7
-
-946.202.1
-
-Aussenhandel
-
-Umwelt, Verkehr, Energie und Kommunikation29 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartementes.
+Gesuche um ausserordentliche Generalausfuhrbewilligungen entscheidet das SECO
+im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements
+für auswärtige Angelegenheiten, des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport28 und des Eidgenössischen Departements für
+Umwelt, Verkehr, Energie und Kommunikation29 sowie nach Anhörung des Eidgenössischen Justiz- und Polizeidepartements.
 2 Kommt
 
 keine Einigung zustande, entscheidet auf Antrag des Eidgenössischen
-Volkswirtschaftsdepartementes der Bundesrat.
+Volkswirtschaftsdepartements der Bundesrat.
 Art. 17
 
 Zuzug von Experten zur technischen Beratung
 
-1 Das seco kann zur technischen Beratung andere Bundesbehörden, die Schweizer
+1 Das SECO kann zur technischen Beratung andere Bundesbehörden, die Schweizer
 
 Maschinen-, Elektro- und Metall-Industrie (Swissmem), die Schweizerische Gesellschaft für chemische Industrie (SGCI) oder andere fachkundige Organisationen
 sowie Experten beiziehen.30
@@ -534,9 +530,8 @@ Wer Güter mit einer Bewilligung ausführt, hat auf dem Verzollungsantrag die
 Bewilligungsnummer anzugeben. Handelt es sich um eine Einzelbewilligung, so ist
 diese zusammen mit dem Abfertigungsantrag dem Abfertigungszollamt zur
 Löschung beziehungsweise dem Kontrollzollamt zur Begutachtung vorzulegen.
-Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zolldeklaration
-die Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
 
+28
 29
 30
 31
@@ -544,15 +539,18 @@ die Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
 8
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
 SR 311.0
 
 Güterkontrollverordnung
 
-Art. 20
-
 946.202.1
+
+Handelt es sich um eine Generalausfuhrbewilligung, so muss auf der Zolldeklaration
+die Nummer der Bewilligung (OGB Nr. bzw. AGB Nr.) angebracht werden:
+Art. 20
 
 Nachweis der bewilligungsfreien Ausfuhr
 
@@ -561,9 +559,9 @@ Nachweis der bewilligungsfreien Ausfuhr
 mern 3002.1000/9000), 34, 36–40, 54–56, 59, 62, 65 (nur die Tarifnummer
 6506.1000), 68–76, 79, 81–90 und 93 fallen, jedoch nicht der Ausfuhrbewilligungspflicht nach Artikel 3 unterliegen oder nach Artikel 13 von der Ausfuhrbewilligungspflicht ausgenommen sind, muss auf der Ausfuhrdeklaration den Vermerk
 «bewilligungsfrei» anbringen.33
-2 Auf Verlangen des seco muss mit entsprechenden Unterlagen jederzeit nachgewie-
+2 Auf Verlangen des SECO muss mit entsprechenden Unterlagen jederzeit nachge-
 
-sen werden, dass der Export zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
+wiesen werden, dass der Export zu Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der zollamtlichen Abfertigung.
 Art. 21
 
 Aufbewahrung der Unterlagen
@@ -578,15 +576,18 @@ Art. 22
 
 Einfuhrzertifikat
 
-1 Das seco stellt für die Einfuhr von Gütern auf schriftliches Gesuch des Importeurs
+1 Das SECO stellt für die Einfuhr von Gütern auf schriftliches Gesuch des Impor-
 
-hin ein amtliches Einfuhrzertifikat aus, wenn:34
+teurs hin ein amtliches Einfuhrzertifikat aus, wenn:34
 a.
 
 dies vom Lieferstaat der Güter ausdrücklich verlangt wird; und
 
-b.35 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
+b.35
+
+der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
 niedergelassen ist.
+
 2 Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
 
 über die beabsichtigte Einfuhr (Bestellkopien, usw.) sowie über die Endverwendung
@@ -621,9 +622,9 @@ Auflagen
 
 innert sechs Monaten nach der Ausstellung des Einfuhrzertifikates einführen. Diese
 Frist kann auf ein schriftlich begründetes Gesuch verlängert werden.
-2 Er muss dem seco die erfolgte Einfuhr mit den Originalzollquittungen und den ent-
+2 Er muss dem SECO die erfolgte Einfuhr mit den Originalzollquittungen und den
 
-sprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend
+entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend
 nach dem Eingang der Originalzollquittungen zu erbringen. Temporäre Einfuhren
 mit Carnet ATA oder Freipass stellen keine Einfuhrverzollungen dar.
 Art. 24
@@ -632,11 +633,11 @@ Nicht oder nur teilweise beanspruchte Einfuhrzertifikate
 
 1 Werden Güter, für die ein Einfuhrzertifikat ausgestellt worden ist, nicht in die
 
-Schweiz eingeführt, ist das Einfuhrzertifikat dem seco zurückzugeben.
+Schweiz eingeführt, ist das Einfuhrzertifikat dem SECO zurückzugeben.
 2 Ist das Einfuhrzertifikat von der ausländischen Behörde nicht mehr erhältlich oder
 
 wird nur ein Teil der gemeldeten Güter eingeführt, so muss dies der Importeur vor
-dem Ablauf der Frist zur Einfuhr der Güter dem seco schriftlich melden.
+dem Ablauf der Frist zur Einfuhr der Güter dem SECO schriftlich melden.
 
 2. Abschnitt: Durchfuhr
 Art. 25
@@ -658,9 +659,9 @@ sind. Der Nachweis ist nicht zu erbringen, wenn die Güter für ein in Anhang 4 
 ist beim Eintritt der Güter in das schweizerische Zollgebiet zu erbringen. In begründeten Fällen kann eine Nachfrist gewährt werden.
 4 Besteht Grund zur Annahme, dass eine Durchfuhr den von der Schweiz unterstütz-
 
-ten internationalen Kontrollmassnahmen widerspricht, so verbietet das seco die
+ten internationalen Kontrollmassnahmen widerspricht, so verbietet das SECO die
 Durchfuhr.
-5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem Zollager.
+5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem Zolllager.
 
 36
 37
@@ -693,7 +694,7 @@ Art. 26
 
 Kontrolle
 
-1 Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze ist Sache der Zollorgane.
 3 Das Bundesamt für Polizei (BAP) führt den Informationsdienst.41
 
@@ -707,8 +708,9 @@ so geändert haben, dass die Voraussetzung für die Verweigerung nach Artikel 6 
 11 erfüllt sind.
 2 Wer die an die Bewilligungen und Einfuhrzertifikate geknüpften Bedingungen und
 
-Auflagen oder die gestützt auf das Güterkontrollgesetz vom 13. Dezember 1996 erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann das seco die erteilten Ausfuhrbewilligungen und Einfuhrzertifikate entziehen, nicht verlängern beziehungsweise erneuern oder für eine bestimmte Zeit weitere Ausfuhrbewilligungen
-und Einfuhrzertifikate verweigern.
+Auflagen oder die gestützt auf das Güterkontrollgesetz vom 13. Dezember 1996 erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann das SECO die
+erteilten Ausfuhrbewilligungen und Einfuhrzertifikate entziehen, nicht verlängern
+beziehungsweise erneuern oder für eine bestimmte Zeit weitere Ausfuhrbewilligungen und Einfuhrzertifikate verweigern.
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
@@ -788,9 +790,9 @@ Diese Verordnung tritt am 1. Oktober 1997 in Kraft.
 [AS 1993 2268]
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 349).
-[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Anhang Ziff. 10, 1994 140, 1995
-4959, 1996 2243 Ziff. I 65, 1997 2128, 2002 349 Ziff. I Art. 29. AS 2005 601 Art. 80
-Ziff. 3].
+[AS 1984 209, 1987 546 1484, 1991 1450, 1993 901 Anhang Ziff. 10, 1994 140,
+1995 4959, 1996 2243 Ziff. I 65, 1997 2128, 2002 349 Ziff. I Art. 29.
+AS 2005 601 Art. 80 Ziff. 3].
 
 Güterkontrollverordnung
 
@@ -800,12 +802,10 @@ Anhänge 1–349
 
 49
 
-Der Text der Anhänge 1–3 wird in der AS nicht veröffentlicht. Die Anhänge sind
-im Internet (www.seco.admin.ch [Aussenwirtschaft]) abrufbar. Ein Separatdruck der
-Anhänge ist beim seco, Ressort Exportkontrollen/Industrieprodukte auf Verlangen
-erhältlich. Die Verordnung mit Einschluss der publizierten Anhänge ist beim Bundesamt
-für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, erhältlich (siehe auch
-AS 2004 5109).
+Der Text der Anhänge 1–3 wird in der AS nicht veröffentlicht. Die Anhänge sind im
+Internet (www.seco.admin.ch [Aussenwirtschaft/Exportkontrollen/Industrieprodukte])
+abrufbar. Ein Separatdruck der Anhänge ist beim SECO, Ressort Exportkontrollen/Industrieprodukte erhältlich. Verbindlich ist die Fassung im Internet
+(siehe auch AS 2006 2747).
 
 13
 
