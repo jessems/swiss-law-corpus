@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/84825/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf-layout"
 ---
@@ -41,7 +41,9 @@ beschliesst:
 
 <sup>2</sup> Kann dieser Verordnung oder ihren Vollzugserlassen keine Vorschrift entnommen werden, gilt ergänzend das Dienstrecht für das Kantonspersonal.
 
-###### § 4 Begründung – a) Vertrag
+###### § 4 Begründung
+
+- a) Vertrag
 
 Das Arbeitsverhältnis wird durch schriftlichen Vertrag begründet.
 
@@ -96,7 +98,9 @@ Es gilt keine Probezeit.
 
 <sup>2</sup> Beträgt die Dauer eines befristeten Arbeitsverhältnisses über zwei Jahre, kann es wie ein unbefristetes Arbeitsverhältnis gekündigt werden.
 
-###### § 12 Kündigungsschutz – a) Verfahren
+###### § 12 Kündigungsschutz
+
+- a) Verfahren
 
 <sup>1</sup> Die Anstellungsbehörde hat der Lehrperson vor der Kündigung das rechtliche Gehör zu gewähren.
 
@@ -199,11 +203,33 @@ Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen 
 
 <sup>2</sup> Die Angaben haben sich auf die Art und Dauer des Arbeitsverhältnisses zu beschränken, wenn es die Lehrperson verlangt.
 
-###### § 26 Weiterbildung
+###### § 26[^5] Weiterbildung – a) Grundsatz
 
 <sup>1</sup> Die Lehrperson hat Anspruch auf Weiterbildung und ist verpflichtet, regelmässig an Weiterbildungskursen teilzunehmen und obligatorische Kurse zu besuchen.
 
 <sup>2</sup> Obligatorische Weiterbildung kann vom Erziehungsrat, vom Schulrat oder vom Inspektorat angeordnet werden.
+
+###### § 26a[^6] b) Begriffe
+
+<sup>1</sup> Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der Schulleitungen, Lehrpersonen und Schuleinheiten. Sie trägt zur Optimierung der Unterrichts- und Schulqualität bei.
+
+<sup>2</sup> Mit einer Zusatzausbildung erwerben Lehrkräfte zusätzliche berufliche Qualifikationen.
+
+<sup>3</sup> Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine Intensivweiterbildung gewähren.
+
+###### § 26b[^7] c) Finanzierung
+
+<sup>1</sup> An die Kurskosten der Lehrerweiterbildung und der Intensivweiterbildung leistet der Kanton Beiträge.
+
+<sup>2</sup> Der Regierungsrat kann an die Kosten der Zusatzausbildung der Lehrpersonen Kantonsbeiträge ausrichten.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+###### § 26c[^8] d) Auftragsurlaub
+
+<sup>1</sup> Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
+
+<sup>2</sup> Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
 
 ###### § 27 Beratung
 
@@ -211,7 +237,9 @@ Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen 
 
 <sup>2</sup> Die Beratung kann vom Schulrat angeordnet werden.
 
-###### § 28 Aufgaben – a) Auftrag
+###### § 28 Aufgaben
+
+- a) Auftrag
 
 <sup>1</sup> Die Lehrpersonen erfüllen einen schulischen Gesamtauftrag, der durch die Bildungsziele, die Gesetzgebung der Volksschulen und die Leitideen des Schulträgers umschrieben wird.
 
@@ -271,7 +299,9 @@ Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpe
 |  | Minimum in Fr. | Maximum in Fr. |
 |---|---|---|
 | Kindergarten: | 58 373 | 89 894 |
+
 | Primarstufe, Handarbeit/Hauswirtschaft: | 70 221 | 108 140 |
+|---|---|---|
 | Kleinklasse, Heilpädagogische | 76 458 | 117 745 |
 
 Tagesschule, Heilpädagogische Schülerhilfe:
@@ -296,7 +326,7 @@ Ausbildung sowie der Funktion festzulegenden Richtpositionen.
 
 <sup>3</sup> Die Lohnansätze gemäss Absatz 1 entsprechen dem Landesindex der Konsumentenpreise von 148.9 Punkten (Basisindex Dezember 1982 = 100).
 
-###### § 36[^5] Lohnanstieg
+###### § 36[^9] Lohnanstieg
 
 <sup>1</sup> Der Lohnanstieg vom Minimum zum Maximum erfolgt insgesamt in 18 Lohnstufen von je 3 Prozent, und zwar jährlich bis und mit 15. Dienstjahr und anschliessend periodisch im 18., 21., 24. und 27. Dienstjahr.
 
@@ -310,7 +340,7 @@ Ausbildung sowie der Funktion festzulegenden Richtpositionen.
 
 <sup>2</sup> Ab dem zweiten Dienstjahr entspricht ein Dienstjahr einem Kalenderjahr.
 
-###### § 38[^6] Einreihung
+###### § 38[^10] Einreihung
 
 <sup>1</sup> Die Anstellungsbehörde reiht die Lehrpersonen in die Lohnstufen ein.
 
@@ -364,15 +394,11 @@ In den Vollzugserlassen wird die Lohnfortzahlung während militärischen und äh
 
 Die Schulträger kommen für den Besoldungsaufwand ihrer Lehrpersonen und Stellvertretungen, für die Versicherungsbeiträge der Arbeitgeber sowie für die Überbrückungsrente bei vorzeitiger Pensionierung auf.
 
-###### § 47 Kantonsbeiträge – a) im Allgemeinen
+###### § 47[^11] Kantonsbeiträge
 
-<sup>1</sup> Der Kanton richtet den Schulträgern einen Beitrag von 20 Prozent an die Besoldung ihrer Lehrpersonen aus.
+Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus, dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
 
-<sup>2</sup> Die Beitragsleistung nach §§ 47 und 48 setzt voraus, dass die Schulträger die Personal- und Besoldungsvorschriften für die Volksschullehrpersonen einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
-
-###### § 48 b) für die Berufsvorbereitungsschule
-
-Die Schulträger erhalten an die Besoldung von Lehrpersonen, die in der Berufsvorbereitungsschule Unterricht erteilen, einen Beitrag von 50 Prozent.
+###### § 48[^12]
 
 # VI. Rechtsschutz
 
@@ -380,7 +406,7 @@ Die Schulträger erhalten an die Besoldung von Lehrpersonen, die in der Berufsvo
 
 <sup>1</sup> Das Verwaltungsgericht entscheidet im Klageverfahren über die Verletzung von gesetzlichen oder vertraglichen Pflichten aus dem Arbeitsverhältnis zwischen den Schulträgern und den Lehrpersonen und Stellvertretungen.
 
-<sup>2</sup> Bevor die Klage beim Verwaltungsgericht eingereicht wird, hat die klagende Partei der beklagten Partei ihre Forderung schriftlich anzumelden. Die beklagte Partei hat dazu innert 60 Tagen Stellung zu nehmen. Das Verwaltungsgericht tritt auf die Klage nur ein, wenn dieses Vorverfahren durchgeführt oder auf seine Veranlassung nachgeholt wurde und wenn die beklagte Partei die Forderung nicht anerkannt.
+<sup>2</sup> Bevor die Klage beim Verwaltungsgericht eingereicht wird, hat die klagende Partei der beklagten Partei ihre Forderung schriftlich anzumelden. Die beklagte Partei hat dazu innert 60 Tagen Stellung zu nehmen. Das Verwaltungsgericht tritt auf die Klage nur ein, wenn dieses Vorverfahren durchgeführt oder auf seine Veranlassung nachgeholt wurde und wenn die beklagte Partei die Forderung nicht anerkennt.
 
 <sup>3</sup> Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien keine Kosten auferlegt.
 
@@ -400,11 +426,11 @@ Forderungen aus dem Arbeitsverhältnis zwischen den Schulträgern und den Lehrpe
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^7] aufgehoben.
+Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^13] aufgehoben.
 
 ###### § 53 Änderung bisherigen Rechts
 
-- a) Die Verordnung vom 25. Januar 1973 über die Volksschulen[^8] wird wie folgt geändert:
+- a) Die Verordnung vom 25. Januar 1973 über die Volksschulen[^14] wird wie folgt geändert:
 
 | § 39 | 1. Arbeitsverhältnis |
 |---|---|
@@ -466,7 +492,7 @@ Abs. 4 - 5 werden aufgehoben.
 
 <sup>2</sup> Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern Organ des Schulträgers zugewiesen sind.
 
-- b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^9] wird wie folgt geändert:
+- b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^15] wird wie folgt geändert:
 
 § 60
 
@@ -486,15 +512,21 @@ Abs. 4 - 5 werden aufgehoben.
 
 ###### § 55 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2003[^10] in Kraft.
+Diese Verordnung tritt am 1. Januar 2003[^16] in Kraft.
 
-[^1]: Abl 2002 1091 mit Änderungen vom 19. Mai 2004 (PensionskassenV, Abl 2004 874) und vom 24. Juni 2004 (Abl 2004 1116)..
+[^1]: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575) und vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 1 in der Fassung vom 19. Mai 2004.
 [^4]: Fassung vom 19. Mai 2003.
-[^5]: Abs. 3 neu eingefügt am 24. Juni 2004.
-[^6]: Abs. 4 neu eingefügt am 24. Juni 2004.
-[^7]: GS 15-559.
-[^8]: SRSZ 611.210.
-[^9]: SRSZ 152.100.
-[^10]: Abl 2002 2118; Änderung vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar 2005 (Abl 2004 1418, 1530) in Kraft getreten.
+[^5]: Überschrift in der Fassung vom 19. Oktober 2005.
+[^6]: Neu eingefügt am 19. Oktober 2005.
+[^7]: Neu eingefügt am 19. Oktober 2005.
+[^8]: Neu eingefügt am 19. Oktober 2005.
+[^9]: Abs. 3 neu eingefügt am 24. Juni 2004.
+[^10]: Abs. 4 neu eingefügt am 24. Juni 2004.
+[^11]: Fassung vom 19. Oktober 2005.
+[^12]: Aufgehoben am 19. Oktober 2005.
+[^13]: GS 15-559.
+[^14]: SRSZ 611.210.
+[^15]: SRSZ 152.100.
+[^16]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar 2005 (Abl 2004 1418, 1530) und vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058) in Kraft getreten.
