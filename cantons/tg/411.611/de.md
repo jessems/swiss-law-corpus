@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Kosten der Volksschule und des Kindergartens"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/88110/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/88112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Schulleitung
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2006
 
 1
 
@@ -110,7 +110,7 @@ Besoldungsaufwand hinzugezählt:
 
 2
 
-1/2006
+2/2006
 
 Beitragsverordnung - RRV
 
@@ -159,7 +159,7 @@ gemäss RRV über die Rechtsstellung der Lehrkräfte an den
 Volksschulen und Kindergärten vom 25. Januar 2005, in Kraft gesetzt auf den
 1. August 2005.
 
-1/2006
+2/2006
 
 3
 
@@ -206,8 +206,7 @@ In Schulgemeinden mit kantonal anerkannter Leitung der Schule wird
 ein Zuschlag von Fr. 90.– pro Kind und Jahr gewährt.
 § 11
 4)1 Die Schülerpauschale für Kinder, die ein anerkanntes Angebot für
-Hochbegabte nutzen, wird um 30 % angehoben, jene für Kinder, die ein
-anerkanntes 10. Schuljahr besuchen, um 40 %.
+Hochbegabte besuchen, für das keine kantonalen Direktzahlungen geleistet werden, wird um 30 % angehoben.
 2
 Die Schülerpauschale für Kinder von Fremdsprachen-, Sonder- und
 Einschulungsklassen wird um 50 % angehoben.
@@ -219,12 +218,12 @@ Gemeinden vom 4. März 2003, in Kraft gesetzt auf den 1. Januar 2003.
 2) 131.2
 3) Fassung gemäss RRV vom 13. Dezember 2005 betreffend die Änderung der
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-4) Fassung gemäss RRV vom 29. April 2003, in Kraft gesetzt auf den
-1. August 2003.
+4) Fassung gemäss RRV vom 25. April 2006, in Kraft gesetzt auf den 1. August
+2006.
 
 4
 
-1/2006
+2/2006
 
 Beitragsverordnung - RRV
 
@@ -282,7 +281,7 @@ Jahr 2002
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2006
 
 5
 
@@ -347,7 +346,7 @@ vor den Bauarbeiten das Bauprojekt zur Genehmigung einzureichen.
 
 6
 
-1/2006
+2/2006
 
 Beitragsverordnung - RRV
 
@@ -404,7 +403,7 @@ Einzelgesuche
 
 RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2006
 
 7
 
@@ -446,43 +445,38 @@ Entscheide des Departementes sind mit Beschwerde beim Regierungsrat
 anfechtbar.
 
 V. Übergangs- und Schlussbestimmungen
-Stichtag für die
-Berechnung der
-Schülerzahlen für
-das Jahr 2002
+Übergangsregelung
+10. Schuljahr
 
-Übernahme
-der Berufsschuldefizite durch
-den Kanton
+§ 28 1)
+In der Beitragsberechnung für das Jahr 2006 werden die Schülerpauschale
+einschliesslich Zuschlag von 40 % und die Besoldungen für Kinder, die
+am 15. Februar 2006 ein anerkanntes 10. Schuljahr besuchten, zu 7/12
+anerkannt.
 
-§ 28
-Für die Berechnung der für 2002 massgebenden Schülerzahlen wird auf
-die Verhältnisse per 15. September 2001 abgestellt.
+1) Fassung gemäss RRV vom 25. April 2006, in Kraft gesetzt auf den 1. August
+
+2006.
+
+8
+
+2/2006
+
+Beitragsverordnung - RRV
+
 § 29
 1
 Der Kanton übernimmt den für das Rechnungsjahr 2001 auf die Lehrortsschulgemeinden entfallenden Beitrag an das Berufsschuldefizit
 gemäss § 78 der Berufsbildungsverordnung I 1).
-
-1) 412.211
-
-8
-
-1/2006
-
-Beitragsverordnung - RRV
-
-411.611
-
+2
 Die im ersten Semester des Schuljahres 2000/2001 anfallenden Kosten
 für den Besuch ausserkantonaler Berufsschulen werden den Schulgemeinden belastet. Die Kosten für das zweite Semester übernimmt der
 Kanton.
-2
-
 § 30
 Wenn eine Primarschulgemeinde, die nach altem Recht finanzausgleichsberechtigt gewesen wäre, im Rechnungsjahr 2001 wegen der Zahlung der
 Beiträge an die Berufsschulen ein Defizit ausweist, kann ihr das Departement einen einmaligen Sonderbeitrag ausrichten. Bei dessen Bemessung
 ist ihre Finanzlage gebührend zu berücksichtigen.
-§ 31 1)
+§ 31 2)
 1
 Die Beitragsberechnung für das Jahr 2005 erfolgt in Anwendung der
 §§ 2 und 5 gemäss bisherigem Recht.
@@ -494,45 +488,49 @@ nach § 5 Absatz 2 und den darüber liegenden effektiven Aufwendungen
 der Gemeinde für die jeweilige Stufe entspricht, berechnet aufgrund der
 Daten des Jahres 2004.
 
+411.611
+
+Übernahme
+der Berufsschuldefizite durch
+den Kanton
+
 Sonderbeitrag
 des Kantons
 
 Übergangsregelung Klassenzusammensetzung
 und Massnahmen
 
-§ 31a 2)
-§ 32 3)
-Beim Aufbau der geleiteten Schule setzt die Anerkennung voraus, dass
-die Grundzüge der Qualitätssorge und der Führung sowie die Belange
-nach § 4 Absatz 1 der Verordnung des Regierungsrates über die Volksschule und den Kindergarten 4) geregelt sind.
-2
-Die Zuschläge nach § 10 Absatz 2 und nach § 2 Absatz 1 Ziffer 4 des
-Gesetzes 5) werden für das jeweilige Rechnungsjahr erst im Folgejahr angerechnet.
-1
+§ 31a 3)
 
-Anerkennung
-geleitete Schule
-und Zuschläge
-
-1) Änderung bisherigen Rechtes, ABl. 2001, Seite 1548 f.; § wieder eingefügt
+1) 412.211
+2) Änderung bisherigen Rechtes, ABl. 2001, Seite 1548 f.; § wieder eingefügt
 
 durch RRV vom 8. August 2005, in Kraft gesetzt auf den 1. Januar 2006.
 
-2) Änderung bisherigen Rechtes, ABl. 2005, Seite 1776.
-3) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 1549. § wieder eingefügt durch
+3) Änderung bisherigen Rechtes, ABl. 2005, Seite 1776 und ABl. 2006, Seite 962.
 
-RRV vom 13. Dezember 2005 betreffend die Änderung der RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-4) 411.111
-5) 411.61
-
-1/2006
+2/2006
 
 9
 
 411.611
 
+Anerkennung
+geleitete Schule
+und Zuschläge
+
+Inkrafttreten
+
 Beitragsverordnung - RRV
 
+§ 32 1)
+1
+Beim Aufbau der geleiteten Schule setzt die Anerkennung voraus, dass
+die Grundzüge der Qualitätssorge und der Führung sowie die Belange
+nach § 4 Absatz 1 der Verordnung des Regierungsrates über die Volksschule und den Kindergarten 2) geregelt sind.
+2
+Die Zuschläge nach § 10 Absatz 2 und nach § 2 Absatz 1 Ziffer 4 des
+Gesetzes 3) werden für das jeweilige Rechnungsjahr erst im Folgejahr angerechnet.
 3
 Bei Einrichtung der geleiteten Schule und Meldung bis 15. Februar
 werden die Zuschläge nach § 2 Absatz 1 Ziffer 4 des Gesetzes und von
@@ -543,14 +541,17 @@ erfolgt keine Berücksichtigung mehr.
 Besteht in einer Gemeinde die Anerkennung nur für einen Teil der
 Schulen, werden die Zuschläge im Verhältnis der Kinder in geleiteten
 Schulen zur Gesamtschülerzahl in der Gemeinde gewährt.
-
-Inkrafttreten
-
-10
-
 § 33
 Diese Verordnung sowie das Gesetz über Beitragsleistungen an die Kosten
 der Volksschule und des Kindergartens treten auf den 1. Januar 2002 in
 Kraft.
 
-1/2006
+1) Aufhebung bisherigen Rechtes, ABl. 2001, Seite 1549. § wieder eingefügt durch
+
+RRV vom 13. Dezember 2005 betreffend die Änderung der RRV über die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+2) 411.111
+3) 411.61
+
+10
+
+2/2006
