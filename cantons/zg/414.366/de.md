@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.366"
 title: "Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/112685/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/112691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20874"
 format: "pdf"
 ---
@@ -17,35 +17,42 @@ an der Pädagogischen Hochschule Zentralschweiz
 (PHZ-Gebührenverordnung)
 vom 13. März 20031)
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
-gestützt auf Art. 12 Absatz 4 des Konkordates über die Pädagogische Hochschule Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 2000,
+gestützt auf Art. 12 Abs. 4 des Konkordates über die Pädagogische Hochschule Zentralschweiz (PHZ- Konkordat) vom 15. Dezember 2000,2)
 beschliesst:
 I. Aufnahmeverfahren
 Art. 1
 Die Gebühr für die Aufnahme gemäss Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz (PHZ-Aufnahmereglement) vom
 13. September 2002 beträgt für alle Studierenden 200 Franken.
 2
-Die Gebühr für das erweiterte Aufnahmeverfahren gemäss Art. 7–11 des
-PHZ-Aufnahmereglements beträgt zusätzlich zu Absatz 1 250 Franken.
+…3)
 1
 
 II. Studien- und Prüfungsgebühren
 Art. 2
 Diplomstudium
 Die allgemeinen Studiengebühren für die immatrikulierten Studierenden
-der Pädagogischen Hochschule Zentralschweiz betragen pro Semester 500
-Franken.
-1)
-
+der Pädagogischen Hochschule Zentralschweiz betragen pro Semester 550
+Franken.4)
 GS 27, 727
+BGS 414, 361
+3)
+Aufgehoben durch Änderung vom 17. Nov. 2005 (GS 28, 555).
+4)
+Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
+1)
+2)
 
 1
-1. 1. 2004 - 24
+2. A. – 1. 1. 2007 – 0
 
 414.366
-Art. 3
+Art. 31)
 Vorbereitungskurs
-Die Studiengebühren für den Vorbereitungskurs gemäss Art. 9 des PHZAufnahmereglements betragen für Studierende mit Wohnsitz in einem Konkordatskanton 500 Franken, für Studierende mit Wohnsitz in einem andern
-Kanton 5000 Franken. Für die Feststellung des Wohnsitzes gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
+Die Kursgebühren für den Vorbereitungskurs gemäss Art. 9 des PHZAufnahmereglements betragen für Teilnehmende mit Wohnsitz in einem
+Konkordatskanton oder in einem Kanton, der Mitglied eines regionalen oder
+bilateralen Abkommens ist, 500 Franken, für Studierende mit Wohnsitz in
+einem anderen Kanton 8400 Franken. Für die Feststellung des Wohnsitzes
+gilt die entsprechende Bestimmung der Interkantonalen Fachhochschulvereinbarung (FHV).
 Art. 4
 Gaststudierende
 Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gehen allfällige Studiengeldregelungen der entsprechenden
@@ -53,10 +60,10 @@ Abkommen den Bestimmungen dieser Verordnung vor.
 Art. 5
 Hörerinnen und Hörer
 Die Studiengebühren für Hörerinnen und Hörer betragen pro Semesterwochenstunde 150 Franken.
-Art. 61)
+Art. 6
 Instrumental- oder Gesangsunterricht
 1
-Die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters beträgt:
+Die Gebühr für den Instrumental- oder Sologesangsunterricht pro Lektion von 45 Minuten während eines Semesters beträgt:2)
 a) obligatorischer Instrumentalunterricht
 unentgeltlich
 b) freiwilliger Unterricht in Sologesang während
@@ -71,6 +78,16 @@ Einzelunterricht (in begründeten Ausnahmefällen)
 Fr. 900.–
 Gruppenunterricht
 Fr. 450.–
+
+1)
+2)
+
+2
+
+Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
+Abs. 1 Fassung gemäss Änderung vom 19. Sept. 2003 (GS 27, 833); in Kraft rückwirkend am 1. Mai 2003.
+
+414.366
 e) freiwilliger Instrumentalunterricht oder freiwilliger
 Unterricht in Sologesang für alle Studierenden ab dem
 zweiten Studienjahr:
@@ -78,23 +95,56 @@ Einzelunterricht (in begründeten Ausnahmefällen)
 Fr. 900.–
 Gruppenunterricht
 Fr. 450.–
-1)
-
-2
-
-Abs. 1 Fassung gemäss Änderung vom 19. Sept. 2003 (GS 27, 833); in Kraft rückwirkend am 1. Mai 2003.
-
-414.366
 2
 Die Lektionen bei Instrumental- oder Gesangsunterricht dauern 45 Minuten. Gilt eine andere Lektionsdauer, sind die entsprechenden Gebühren im
 massgebenden Verhältnis zu bezahlen.
 3
 Eine allfällige Instrumentenmiete geht zu Lasten der Studierenden.
-
-Art. 7
+Art. 71)
 Prüfungsgebühren
-Die Gebühr für die Schlussdiplomprüfung beträgt 200 Franken.
+Die Prüfungsgebühren werden wie folgt festgesetzt:
+a) Schlussdiplomprüfung
+b) Wiederholungsprüfung bei Nichtbestehen
+der Schlussdiplomprüfung
+Müssen nur einzelne Teile der Prüfung wiederholt werden,
+so wird die Prüfungsgebühr angemessen reduziert.
+Zuständig für den Entscheid ist die Direktionskonferenz.
+c) Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens gemäss Art.7 bis 11 des PHZ-Aufnahmereglements
+d) Wiederholungsprüfung bei nicht Bestehen der Eintrittsprüfung im Rahmen des erweiterten Aufnahmeverfahrens
+gemäss Art. 7 bis 11 des PHZ-Aufnahmereglements
 
+Fr. 400.–
+Fr. 400.–
+
+Fr. 250.–
+
+Fr. 200.–
+
+Art 7bis 1)
+Diplom-, Zeugnis-, Zertifikats- und Bescheinigungsgebühren
+Für das Ausfertigen von Diplomen, Zeugnissen, Zertifikaten und Bescheinigungen werden folgende Gebühren erhoben:
+a) Diplome:
+– Bachelor-Diplom/Lehrdiplom
+Fr. 270.–
+– Master-Diplom/Lehrdiplom
+Fr. 135.–
+b) alle übrigen Diplome und Zertifikate
+Fr. 220.–
+c) Bescheinigungen über abgelegte Prüfungen
+Fr. 100.–
+d) Nachträgliche Ausstellung von Duplikaten:
+– Semesterzeugnisse, pro Stück
+Fr. 50.–
+– der Diplome und Zertifikate
+Fr. 100.–
+1)
+
+Fassung gemäss Änderung vom 17. Nov. 2005 (GS 28, 555); in Kraft am 1. Aug. 2006.
+
+3
+2. A. – 1. 1. 2007 – 0
+
+414.366
 III. Schlussbestimmungen
 Art. 8
 Fälligkeit
@@ -120,5 +170,4 @@ Art. 10
 Inkrafttreten
 Diese Verordnung tritt auf den 1. April 2003 in Kraft. Sie ist zu veröffentlichen.
 
-3
-1. 1. 2004 - 24
+4
