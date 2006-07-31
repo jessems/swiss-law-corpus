@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "813.11"
 title: "Vollzugsverordnung zum Finanzausgleichsgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/71694/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/71697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14189"
 format: "pdf"
 ---
@@ -49,27 +49,28 @@ Art. 21 und 21bis dieser Verordnung werden sachgemäss angewendet.8
 Staatsbeiträge an Besoldungsaufwendungen für fördernde Massnahmen
 Art. 4ter. 9
 1 Anrechenbar sind Besoldungsaufwendungen nach dem Gesetz über die
-Besoldung der Volksschullehrer10 für: 11
-a) Deutschunterricht für Fremdsprachige;
+Besoldung der Volksschullehrer10 für:
+a) Deutschunterricht für Schüler mit Migrationshintergrund;
 b) Logopädie;
-c)12 Legasthenie- und Diskalkulietherapie;
-d)13 Psychomotorik und Rhythmik;
-e)14 Nachhilfeunterricht.
-2 Das Erziehungsdepartement: 15
+c) Legasthenie- und Diskalkulietherapie;
+d) Psychomotorik und Rhythmik;
+e) Nachhilfeunterricht;
+f) schulische Heilpädagogik als integrierte Schülerförderung.
+2 Das Erziehungsdepartement:
 1. erlässt Einstufungsrichtlinien. Es ist nicht an die Anrechnung von
 Dienstjahren gebunden;
 2. kann in Ausnahmefällen Besoldungsaufwendungen für weitere fördernde
 Massnahmen anrechnen.
 Staatsbeiträge an die Besoldung des Musiklehrers
-Art. 4quater.16
+Art. 4quater.11
 1 Staatsbeiträge werden an 60 Prozent der anrechenbaren Besoldung des
 Musiklehrers ausgerichtet.
 2
 Anrechenbar ist die ausgerichtete Besoldung, höchstens aber:
 a) die Besoldung des Schulischen Heilpädagogen ohne Lehrdiplom für
 Regelklassen oder Kindergarten ohne Sozialzulagen, wenn der
-Musiklehrer das Diplom eines Konservatoriums oder einer
 
+Musiklehrer das Diplom eines Konservatoriums oder einer
 Musikakademie oder einen gleichwertigen Ausweis besitzt;
 b) die Besoldung des Primarlehrers ohne Sozialzulagen, wenn der
 Musiklehrer das Primarlehrerdiplom oder einen gleichwertigen Ausweis
@@ -79,35 +80,38 @@ c) 90 Prozent der Besoldung des Primarlehrers ohne Sozialzulagen in den
 
 Staatsbeiträge an Ausgabenüberschüsse von Zweckverbänden und an
 Schulgelder
-Art. 4quinquies. 17
+Art. 4quinquies. 12
 1 Staatsbeiträge an Anteilen an Ausgabenüberschüssen und an Schulgeldern
-nach Art. 13bis des Finanzausgleichsgesetzes18 werden nach dem
+nach Art. 13bis des Finanzausgleichsgesetzes13 werden nach dem
 durchschnittlichen Besoldungsaufwand je Schüler und Stufe ausgerichtet.
-2 Das Amt für Schulgemeinden ermittelt jährlich den Besoldungsaufwand. 19
-3 Besuchen nur einzelne Schüler den Unterricht in einer fremden
+2 Das Amt für Schulgemeinden ermittelt jährlich den Besoldungsaufwand. 14
+3
+Besuchen nur einzelne Schüler den Unterricht in einer fremden
 Schulgemeinde, so kann das Erziehungsdepartement den tatsächlichen
 Besoldungsaufwand anrechnen.
 Staatsbeitrag an den Besuch des Untergymnasiums der Kantonsschule
 St.Gallen
-Art. 4sexies. 20
-1 Das Erziehungsdepartement bestimmt jährlich die Anrechenbarkeit des
+Art. 4sexies. 15
+1
+Das Erziehungsdepartement bestimmt jährlich die Anrechenbarkeit des
 Aufwandes für den Besuch des Untergymnasiums der Kantonsschule
 St.Gallen.
 Staatsbeiträge an ein freiwilliges zehntes Schuljahr
-Art. 4septies. 21
+Art. 4septies. 16
 1 Das Erziehungsdepartement bestimmt jährlich die Anrechenbarkeit des
 Aufwandes für ein freiwilliges zehntes Schuljahr.
 Staatsbeiträge an Amortisationslasten
 a) Voraussetzungen
 Art. 5.
-1 Voraussetzung für die Ausrichtung von Staatsbeiträgen an
+1
+Voraussetzung für die Ausrichtung von Staatsbeiträgen an
 Amortisationslasten ist die Zustimmung des Erziehungsdepartementes zum
 Investitionsprojekt vor dessen Ausführung.
 2
 Entsteht der Anspruch auf Staatsbeiträge an Amortisationslasten erst nach
 Ausführung der Investition, so kann das Erziehungsdepartement die
 Zustimmung zum Projekt nachträglich erteilen.
-3 ...22
+3 ...17
 b) Verfahren
 Art. 6.
 1 Das Erziehungsdepartement setzt mit der Zustimmung zum Projekt die für
@@ -115,7 +119,7 @@ Staatsbeiträge an Amortisationslasten anrechenbaren
 Investitionsaufwendungen fest.
 2
 Übersteigen die anrechenbaren Investitionsaufwendungen den Betrag von
-Fr. 1 000 000.-, so ist die Zustimmung der Regierung23 einzuholen.
+Fr. 1 000 000.-, so ist die Zustimmung der Regierung18 einzuholen.
 c) anrechenbare Investitionsaufwendungen
 Art. 7.
 1
@@ -138,8 +142,8 @@ d) Abzüge
 Art. 8.
 1 Von den anrechenbaren Investitionsaufwendungen werden abgezogen:
 a) Verkaufserlöse;
-b) der Verkehrswert von Grundstücken, die infolge eines Baues entbehrlich
 
+b) der Verkehrswert von Grundstücken, die infolge eines Baues entbehrlich
 geworden sind;
 c) Bundesbeiträge;
 d) Staatsbeiträge aufgrund anderer Gesetze;
@@ -151,17 +155,16 @@ Schenkungen werden nicht abgezogen.
 e) Abschreibungsquoten
 Art. 9.
 1
-Das Amt für Schulgemeinden 24 ermittelt aufgrund der anrechenbaren
+Das Amt für Schulgemeinden 19 ermittelt aufgrund der anrechenbaren
 Investitionsaufwendungen und des Abschreibungsplanes der Schulgemeinde
 die für die Staatsbeiträge an Amortisationslasten anrechenbaren
 Abschreibungsquoten.
-2
-Die Abschreibungssätze richten sich nach Art. 15 Abs. 2 und 3 dieser
+2 Die Abschreibungssätze richten sich nach Art. 15 Abs. 2 und 3 dieser
 Verordnung.
 f) anrechenbare Amortisationslasten
 Art. 10.
 1 Als anrechenbare Amortisationslasten gelten:
-a) die durch das Amt für Schulgemeinden 25 ermittelten
+a) die durch das Amt für Schulgemeinden 20 ermittelten
 Abschreibungsquoten;
 b) die anteilmässigen Schuldzinsen für die anrechenbaren
 Investitionsaufwendungen.
@@ -196,9 +199,8 @@ a) der Gemeinde durch die Gesetzgebung vorgeschrieben ist;
 b) die Gemeinde im unmittelbaren öffentlichen Interesse selbst wählt, wie
 Kulturförderung, Wanderwege, Sport, Tourismus, Entwicklungsförderung.
 Vorbehalten bleibt die vorgängige Zustimmung des Departementes für
-Inneres und Militär26.
-2
-Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer
+Inneres und Militär21.
+2 Die Aufgaben sind nach wirtschaftlichen Grundsätzen und nach ihrer
 Dringlichkeit zu erfüllen.
 3
 Für die Beurteilung der finanziellen Tragbarkeit und der zeitlichen
@@ -237,25 +239,26 @@ des Gesamtsteuerbedarfs angerechnet werden, soweit dauernde
 Wertverminderungen oder Verluste eingetreten sind.
 d) Investitionsausgaben
 Art. 17.
-1 Das Departement für Inneres und Militär 27 setzt die im direkten
+1
+Das Departement für Inneres und Militär 22 setzt die im direkten
 Finanzausgleich anrechenbaren Investitionsausgaben fest.
 2
 Übersteigen die anrechenbaren Investitionsausgaben den Betrag von Fr.
-1 000 000.-, so ist die Zustimmung der Regierung28 einzuholen.
-3 ...29
+1 000 000.-, so ist die Zustimmung der Regierung23 einzuholen.
+3 ...24
 e) Reserve zur Entwicklung der Infrastruktur
 Art. 18.
-1 Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind bei der
+1
+Einlagen in eine Reserve zur Entwicklung der Infrastruktur sind bei der
 Ermittlung des Gesamtsteuerbedarfs anrechenbar, soweit sie die
 Zinsvergünstigungen des Bundes gemäss Bundesgesetz über die
-Investitionshilfe für Berggebiete30 nicht übersteigen. Der Bestand der Reserve
+Investitionshilfe für Berggebiete25 nicht übersteigen. Der Bestand der Reserve
 ist auf die fünffache Jahreszinsvergünstigung des Bundes begrenzt.
-2
-Die Reserve ist für nicht anrechenbare Aufwendungen der politischen
+2 Die Reserve ist für nicht anrechenbare Aufwendungen der politischen
 Gemeinde und der Schulgemeinden zu verwenden. Sie wird durch die
 politische Gemeinde verwaltet.
 Globalkredit
-Art. 18bis.31
+Art. 18bis.26
 1
 Der Globalkredit gilt als Voranschlagskredit. Er entspricht dem Saldo aus
 Kosten und Erlösen einer Dienststelle oder einer Produktegruppe.
@@ -263,13 +266,14 @@ Kosten und Erlösen einer Dienststelle oder einer Produktegruppe.
 Er ist mit einem Leistungsauftrag verknüpft.
 Globalkreditabweichungen
 a) Grundsatz
-Art. 18ter.32
+Art. 18ter.27
 1
 Der Rat regelt in der Leistungsvereinbarung die Behandlung von
 Abweichungen zum Globalkredit.
-2 Vorbehalten bleiben Art. 18quater und 18quinquies dieses Erlasses.
+2
+Vorbehalten bleiben Art. 18quater und 18quinquies dieses Erlasses.
 b) positive Abweichungen
-Art. 18quater.33
+Art. 18quater.28
 1
 Positive Abweichungen werden bis höchstens 20 Prozent zugunsten der
 Dienststelle reserviert, wenn sie den Leistungsauftrag erfüllt hat und die
@@ -278,7 +282,7 @@ Abweichungen auf von ihr beeinflussbare Sachverhalte zurückzuführen sind.
 des Leistungsauftrages der Dienststelle dienen, verwendet, soweit nicht
 aktivierte Globalkreditabweichungen abzutragen sind.
 c) negative Abweichungen
-Art. 18quinquies. 34
+Art. 18quinquies. 29
 1
 Negative Abweichungen, die auf von der Dienststelle beeinflussbare
 Sachverhalte zurückzuführen sind, werden bis höchstens 20 Prozent aktiviert
@@ -289,21 +293,22 @@ Art. 19.
 1
 Schöpft die Gemeinde die gemeindeeigenen Einnahmequellen nicht aus, so
 wird der Ausgleichsbeitrag um die entgangene Einnahme gekürzt.
-2 Ausgenommen ist die Vergnügungssteuer. 35
+2 Ausgenommen ist die Vergnügungssteuer. 30
 b) Grundsteuer
 Art. 20.
 1 Die politische Gemeinde, die Beiträge aus dem direkten Finanzausgleich
 beansprucht, hat die Grundsteuer gemäss Art. 180 Abs. 1 lit. a des
-Steuergesetzes36 zum Höchstsatz zu erheben.
+
+Steuergesetzes31 zum Höchstsatz zu erheben.
 
 c) Verursacherfinanzierung
-1. Grundsatz37
+1. Grundsatz32
 Art. 21.
 1
 Leistungen der Gemeinde sind vom Verursacher zu finanzieren, soweit ihm
 dies wirtschaftlich zumutbar ist.
 2. Minimalgebühren
-Art. 21bis.38
+Art. 21bis.33
 1
 Der Betrieb von Betagten- und Pflegeheimen ist kostendeckend zu führen.
 Angemessene Rücklagen für grössere Unterhaltsarbeiten sind im Aufwand zu
@@ -320,12 +325,12 @@ wird für den Voranschlag provisorisch ermittelt.
 2
 Unterschiede zwischen Voranschlag und Rechnung sind im Voranschlag
 des übernächsten Rechnungsjahres auszugleichen. Vorbehalten bleibt Art. 28
-des Finanzausgleichsgesetzes39.
+des Finanzausgleichsgesetzes34.
 Kontrolle
 a) Grundsatz
 Art. 23.
 1
-Der Kontrolle nach Art. 23 Abs. 2 des Finanzausgleichsgesetzes 40
+Der Kontrolle nach Art. 23 Abs. 2 des Finanzausgleichsgesetzes 35
 unterliegen die politische Gemeinde und die auf deren Gebiet bestehenden
 Schulgemeinden.
 2
@@ -371,19 +376,21 @@ laufenden Ausgaben je Einwohner aus dem letzten abgeschlossenen
 Rechnungsjahr und den beiden vorangehenden Rechnungsjahren
 (Bemessungsperiode) den laufenden Ausgaben je Einwohner des
 Rechnungsjahres 1985 (Vergleichsperiode) gegenübergestellt.
-2 Ändert sich zwischen der Vergleichsperiode und der Bemessungsperiode
 
+2
+
+Ändert sich zwischen der Vergleichsperiode und der Bemessungsperiode
 die Aufgabenteilung zwischen dem Staat und der politischen Gemeinde
 St.Gallen, so werden die laufenden Ausgaben je Einwohner der
 Vergleichsperiode entsprechend angepasst.
 
-C. Kürzung von Gemeindeanteilen41
+C. Kürzung von Gemeindeanteilen36
 Erbschafts- und Schenkungssteuer, Grundstückgewinnsteuer sowie
 Reinertrags- und Eigenkapitalsteuer
-Art. 27bis.42
+Art. 27bis.37
 1
 Vom Anteil der politischen Gemeinde nach Art. 164 und 197 des
-Steuergesetzes43 werden dem Steuerausgleichskonto für die Gemeinden
+Steuergesetzes38 werden dem Steuerausgleichskonto für die Gemeinden
 zugewiesen:
 a) 0 Prozent bei einem Gesamtsteuerfuss von mehr als 75 Prozent des
 Maximalsteuerfusses;
@@ -396,31 +403,31 @@ III. Schlussbestimmungen
 Übergangsbestimmungen
 a) Verwendung des Eigenkapitals
 Art. 28.
-1
-Der politischen Gemeinde, die im Jahr 1986 direkte Finanzausgleichsmittel
+1 Der politischen Gemeinde, die im Jahr 1986 direkte Finanzausgleichsmittel
 bezieht, wird das am 1. Januar 1986 bestehende Eigenkapital bei der
 Berechnung des Steuerbedarfs im Voranschlag in dem Mass angerechnet, als
 dieses einen Zwölftel des Aufwandes des abgeschlossenen Rechnungsjahres
 übersteigt.
 b) Grundlage für den indirekten Finanzausgleich im Jahr 1986
 Art. 29.
-1 Die Festsetzung der Beitragssätze 1986 nach Art. 16 Abs. 3 des
-Finanzausgleichsgesetzes44 erfolgt aufgrund des Ertrags der Einkommensund Vermögenssteuern 1984 zuzüglich der Steuerausgleichsbeiträge, der
+1
+Die Festsetzung der Beitragssätze 1986 nach Art. 16 Abs. 3 des
+Finanzausgleichsgesetzes39 erfolgt aufgrund des Ertrags der Einkommensund Vermögenssteuern 1984 zuzüglich der Steuerausgleichsbeiträge, der
 Staatsbeiträge an Lehrerbesoldungen sowie Aufwandüberschüsse des Jahres
 1984.
 Änderung bisherigen Rechts
 a) Haushaltverordnung
 Art. 30.
-Die Haushaltverordnung vom 12. Oktober 1981 45 wird wie folgt geändert:
+Die Haushaltverordnung vom 12. Oktober 1981 40 wird wie folgt geändert:
 Steuerplan
 
 Art. 5.
-1
-In den Steuerplan ist der mutmassliche Ertrag der
+1 In den Steuerplan ist der mutmassliche Ertrag der
 Einkommens- und Vermögenssteuern sowie der Grundsteuer
 einzustellen.
 Art. 14 Abs. 2.
-1 Investitionsausgaben können im Einzelfall bis zu folgenden
+1
+Investitionsausgaben können im Einzelfall bis zu folgenden
 Beträgen der laufenden Rechnung belastet werden:
 Fr.
 
@@ -432,20 +439,20 @@ c) in Gemeinden mit mehr als 5000 Einwohnern
 
 b) Kindergartenverordnung
 Art. 31.
-Die Kindergartenverordnung vom 3. Dezember 1974 46 wird wie folgt
+Die Kindergartenverordnung vom 3. Dezember 1974 41 wird wie folgt
 geändert:
 
 Art. 23 bis 26 werden aufgehoben.
 c) V über die Ausrichtung von Staatsbeiträgen an Fürsorgezwecke
 Art. 32.
-Die Verordnung über die Ausrichtung von Staatsbeiträgen an Fürsorgezwecke
 
-vom 23. Juni 196447 wird wie folgt geändert:
+Die Verordnung über die Ausrichtung von Staatsbeiträgen an Fürsorgezwecke
+vom 23. Juni 196442 wird wie folgt geändert:
 
 Art. 1 bis 6 werden aufgehoben.
 d) VV zum Steuergesetz
 Art. 33.
-Die Vollzugsverordnung zum Steuergesetz vom 10. November 1970 48 wird
+Die Vollzugsverordnung zum Steuergesetz vom 10. November 1970 43 wird
 wie folgt geändert:
 
 Art. 58 wird aufgehoben.
@@ -453,7 +460,8 @@ Art. 59 Randtitel. I. Kirchensteuern (Art. 166 StG) 1. Grundsatz
 2. Bei gemischter Ehe
 
 Art. 60.
-1 Bei gemischter Ehe kann ein Ehegatte verlangen, dass die
+1
+Bei gemischter Ehe kann ein Ehegatte verlangen, dass die
 Kirchensteuern nach dem Verhältnis der Kirchenzugehörigkeit
 der Familienmitglieder erhoben werden.
 Art. 61 Abs. 1.
@@ -467,11 +475,10 @@ a) R über die Ausrichtung von Defizitbeiträgen an öffentliche
 Sekundarschulen
 Art. 34.
 1 Das Reglement über die Ausrichtung von Defizitbeiträgen an öffentliche
-Sekundarschulen vom 29. September 195349 wird aufgehoben.
+Sekundarschulen vom 29. September 195344 wird aufgehoben.
 b) V über den Steuerausgleich
 Art. 35.
-1
-Die Verordnung über den Steuerausgleich vom 11. Juli 1947 50 wird
+1 Die Verordnung über den Steuerausgleich vom 11. Juli 1947 45 wird
 aufgehoben.
 Vollzugsbeginn
 Art. 36.
@@ -496,56 +503,53 @@ nGS 31-73 (sGS 213.12); VöB vom 21. April 1998, nGS 33-50 (sGS 841.11);
 IV. Nachtrag vom 23. Februar 1999, nGS 34-38; Art. 44 VDL vom
 23. Februar 1999, nGS 34-45 (sGS 213.14); V. Nachtrag vom 23. April 2003,
 nGS 38-52; Abschnitt II des V. Nachtrags zur Haushaltverordnung vom
-2. Dezember 2003, nGS 39-5 (sGS 151.53).
+2. Dezember 2003, nGS 39-5 (sGS 151.53); Abschnitt II des III. Nachtrags
+zur Verordnung über den Volksschuluntericht vom 23. Mai 2006, nGS 41-46
+(sGS 213.12).
 2 Fassung gemäss IV. Nachtrag.
+
 3 sGS 813.1.
 4 sGS 813.1.
 5 Aufgehoben durch II. Nachtrag.
-
 6 Aufgehoben durch II. Nachtrag.
 7 Eingefügt durch Nachtrag. Fassung gemäss II. Nachtrag.
 8 Zweiter Satz eingefügt durch IV. Nachtrag.
-9 Eingefügt durch Nachtrag. Fassung gemäss II. Nachtrag.
-10 Art. 2 LBG, sGS 213.51; Art. 13 Abs. 3 FAG, sGS 813.1.
-11 Fassung des Ingresses gemäss III. Nachtrag.
-12 Geändert durch VVU.
-13 Fassung gemäss III. Nachtrag.
-14 Geändert durch VVU.
-15 Fassung des Abs. 2 gemäss III. Nachtrag.
-16 Als Art. 4bis eingefügt durch Nachtrag; zu Art. 4quater geworden durch
+9 Geändert durch III. Nachtrag zur V über den Volksschulunterricht.
+10 sGS 213.51.
+11 Als Art. 4bis eingefügt durch Nachtrag; zu Art. 4quater geworden durch
 II. Nachtrag; Fassung gemäss V. Nachtrag.
-17 Als Art. 4ter eingefügt durch Nachtrag; zu Art. 4quinquies geworden
+12 Als Art. 4ter eingefügt durch Nachtrag; zu Art. 4quinquies geworden
 durch II. Nachtrag.
-18 sGS 813.1.
+13 sGS 813.1.
+14 Geändert durch VII. Nachtrag zur EDBO-MS.
+15 Eingefügt durch VII. Nachtrag zum TSG.
+16 Eingefügt durch VVU.
+17 Abs. 3 aufgehoben durch VöB.
+18 Fassung gemäss IV. Nachtrag.
 19 Geändert durch VII. Nachtrag zur EDBO-MS.
-20 Eingefügt durch VII. Nachtrag zum TSG.
-21 Eingefügt durch VVU.
-22 Abs. 3 aufgehoben durch VöB.
+20 Geändert durch VII. Nachtrag zur EDBO-MS.
+21 Fassung gemäss IV. Nachtrag.
+22 Fassung gemäss IV. Nachtrag.
 23 Fassung gemäss IV. Nachtrag.
-24 Geändert durch VII. Nachtrag zur EDBO-MS.
-25 Geändert durch VII. Nachtrag zur EDBO-MS.
-26 Fassung gemäss IV. Nachtrag.
-27 Fassung gemäss IV. Nachtrag.
-28 Fassung gemäss IV. Nachtrag.
-29 Aufgehoben durch VöB.
-30 BG über Investitionshilfe für Berggebiete vom 21. März 1997, SR 901.1.
-31 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-32 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-33 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-34 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
-35 Eingefügt durch Abschnitt I des V. Nachtrags zur VV zum StG.
-36 sGS 811.1.
-37 Fassung gemäss IV. Nachtrag.
-38 Eingefügt durch IV. Nachtrag.
+24 Aufgehoben durch VöB.
+25 BG über Investitionshilfe für Berggebiete vom 21. März 1997, SR 901.1.
+26 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
+27 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
+28 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
+29 Eingefügt durch V. Nachtrag zur Haushaltverordnung, sGS 151.53.
+30 Eingefügt durch Abschnitt I des V. Nachtrags zur VV zum StG.
+31 sGS 811.1.
+32 Fassung gemäss IV. Nachtrag.
+33 Eingefügt durch IV. Nachtrag.
+34 sGS 813.1.
+35 sGS 813.1.
+36 Eingefügt durch II. Nachtrag.
+37 Eingefügt durch II. Nachtrag.
+38 sGS 811.1.
 39 sGS 813.1.
-40 sGS 813.1.
-41 Eingefügt durch II. Nachtrag.
-42 Eingefügt durch II. Nachtrag.
-43 sGS 811.1.
-44 sGS 813.1.
-45 sGS 151.53.
-46 sGS 212.1.
-47 nGS 32-74 (sGS 381.11).
-48 sGS 811.11.
-49 bGS 1, 461 (sGS 213.913).
-50 nGS 14-15; nGS 15-77; nGS 18-26 (sGS 813.1).
+40 sGS 151.53.
+41 sGS 212.1.
+42 nGS 32-74 (sGS 381.11).
+43 sGS 811.11.
+44 bGS 1, 461 (sGS 213.913).
+45 nGS 14-15; nGS 15-77; nGS 18-26 (sGS 813.1).
