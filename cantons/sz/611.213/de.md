@@ -1,173 +1,189 @@
 ---
 jurisdiction: "SZ"
 number: "611.213"
-title: "Weisungen für die Schulräte der Volksschulen"
+title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/85591/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/85594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf-layout"
 ---
 
-# Weisungen für die Schulräte der Volksschulen[^1]
+# Weisungen für geleitete Volksschulen[^1]
 
-(Vom 18. Februar 1976)
+# (Vom 7. März 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf § 55 Abs. 2 der Verordnung vom 25. Januar 1973 über die Volksschulen[^2] und § 2 des Regierungsratsbeschlusses vom 18. Februar 1974 betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut),[^3]
+gestützt auf §§ 22, 55 Abs. 2, 63 und 65 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
-# I. Konstituierung, Kompetenzen, Verfahren
+# I. Allgemeine Bestimmungen
 
-###### § 1 Konstituierung
+###### § 1 Gegenstand
 
-Die Wahlbehörde bezeichnet den Präsidenten und den Sekretär des Schulrates. Im übrigen konstituiert sich der Schulrat selbst. Er bezeichnet insbesondere:
+<sup>1</sup> Diese Weisungen legen den Rahmen für geleitete Schulen fest.
 
-- a) den Vizepräsidenten,
-- b) die verschiedenen Ressortchefs,
-- c) soweit notwendig einen Ausschuss.
+<sup>2</sup> Sie enthalten Aussagen zur Steuerung, Organisation und Unterstützung der Schulen.
 
-###### § 2 Einberufung
+###### § 2 Geltungsbereich
 
-Der Schulrat wird einberufen, wenn
+<sup>1</sup> Die Weisungen gelten für alle öffentlichen Volksschulen mit Ausnahme der Sonderschulen.
 
-- a) der Präsident es für notwendig erachtet,
-- b) mindestens 1/3 der Mitglieder die Einberufung verlangt,
-- c) der Schulinspektor die Einberufung zur Besprechung eines wichtigen Schulgeschäftes wünscht.
+<sup>2</sup> Für kleine Schulen mit weniger als sechs Klassen kann der Erziehungsrat besondere Organisationsformen genehmigen.
 
-###### § 3 Verfahren
+###### § 3 Zielsetzungen von geleiteten Schulen
 
-<sup>1</sup> Für das Verfahren gelten, soweit nicht besondere Vorschriften bestehen, die Bestimmungen des Gesetzes über die Organisation der Gemeinden und Bezirke, insbesondere die §§ 43 bis 49, und sinngemäss jene der Verordnung über die Verwaltungsrechtspflege, insbesondere die §§ 9 bis 34.
+Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen die Führungssituation an Schulen verbessert sowie die Qualität der Schule und des Unterrichts gesichert und gefördert werden.
 
-<sup>2</sup> Der Schulrat ist beschlussfähig, wenn die Mehrzahl seiner Mitglieder anwesend ist.
+# II. Organisation der geleiteten Schule
 
-<sup>3</sup> Der Schulrat übermittelt dem Schulinspektor über jede Sitzung ein Protokollexemplar.
+###### § 4 Schulrat
 
-###### § 4[^4] Kompetenzen
+<sup>1</sup> Der Schulrat nimmt strategische Führungsaufgaben wahr. Er führt mit Zielen und ermöglicht der Schule eine nachhaltige Entwicklung.
 
-<sup>1</sup> Der Schulrat übt die ihm in der Verordnung, den Vollzugserlassen und diesen Weisungen übertragenen Kompetenzen aus. Ist kein anderes Organ des Schulträgers mit einer die Schule betreffenden Aufgabe befasst, so ist er grundsätzlich dafür zuständig (§ 59 Abs. 2 der Verordnung).
+<sup>2</sup> Die Aufgaben des Schulrates sind im Wesentlichen in § 63 der Verordnung über die Volksschule geregelt.
 
-<sup>2</sup> Insbesondere obliegen ihm folgende Aufgaben:
+<sup>3</sup> Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Fachstelle Schulaufsicht erfolgt.
 
-- a) Er regelt die Aufsichts- und Besuchspflicht seiner Mitglieder in der Schule.
-- b) Er umschreibt die Aufgaben und die Kompetenzen der Ressortschefs, des Ausschusses, des Schulrektors, des Schulverwalters oder einzelner Lehrkräfte, die mit der innern Führung des Schulbetriebes beauftragt sind. Diese Reglemente sind dem Erziehungsdepartement zur Genehmigung vorzulegen (§ 60 der Verordnung).
-- c) Er ist in der Regel die Vernehmlassungsinstanz des Schulträgers in allen Schul- und Erziehungsfragen.
-- d) Er holt bei der Lehrerschaft allfällige Anträge für die Nichtpromotion einzelner Schüler frühzeitig ein und stellt den Eltern die entsprechenden Verfügungen zu.
-- e) Er erlässt eine Hausordnung für die ihm unterstellten Schulen und entscheidet, sofern keine andere Instanz dafür vorgesehen ist, über die ausserschulische Benützung der Schulräume und Schulanlagen (§ 56 Abs. 1 der Verordnung).
-- f) Er ist für die Schulplanung verantwortlich.
-- g) Er stellt zuhanden des Bezirks- oder Gemeinderates das Schulbudget auf.
-- h) Er sorgt für die unentgeltliche Abgabe der obligatorischen Lehrmittel und Verbrauchsmaterialien, für die Ausstattung und Einrichtung der Schulhäuser gemäss den Weisungen des Erziehungsrates, für die Durchführung des schulärztlichen und schulzahnärztlichen Dienstes und für den Abschluss der Schülerversicherungen gemäss § 38 der Verordnung.
-- i) Er organisiert und beaufsichtigt die Schülertransporte, die Mittagsverpflegung und die Betreuung der Schüler.
-- l) Er bestimmt nach Anhören der Lehrerschaft die Unterrichtszeiten.
-- m) Er prüft die Stundenpläne bezüglich der Präsenzpflicht der Lehrer und der Unterrichtszeit.
+<sup>4</sup> Die Schulleitung des Schulträgers ist mit einem Mitglied im Schulrat in beratender Funktion vertreten und hat in allen das Schulwesen betreffenden Angelegenheiten Antragsrecht.
 
-###### § 5 Präsidialverfügung
+###### § 5 Schulleitung – a) Aufgaben
 
-<sup>1</sup> In dringenden Fällen kann der Präsident ein Geschäft durch Präsidialverfügung erledigen.
+<sup>1</sup> Die Schulleitung nimmt die operativen Führungsaufgaben wahr. Im Rahmen ihrer Aufgaben und Kompetenzen hat die Schulleitung Weisungsbefugnis. Die Führungsspanne der Personalführung soll 20 Lehrpersonen nicht übersteigen.
 
-<sup>2</sup> Er holt an der nächsten Sitzung die Genehmigung des Schulrates ein.
+<sup>2</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 der Verordnung über die Volksschule geregelt. Daneben nimmt sie folgende Aufgaben wahr:
 
-# II. Kompetenzen für Massnahmen, die Schüler betreffen
+- − jährliche Unterrichtsbesuche bei- und jährliche förderorientierte Mitarbeitergespräche mit allen Lehrpersonen und den vom Schulträger angestellten Fachpersonen;
+- − jährliche schriftliche Berichterstattung an den Schulrat und an die Fachstelle Schulaufsicht.
 
-###### § 6 Schulpflicht
+###### § 6 b) Organe der Schulleitung
 
-Der Schulrat überwacht die Erfüllung der Schulpflicht (§§ 25 Abs. 1, 26 und 28 der Verordnung) und schafft die zum Schuleintritt und -austritt nötigen Vorkehrungen.
+<sup>1</sup> Die Schulleitung umfasst folgende Bezeichnungen:
 
-###### § 7 Rückstellung
+- − Schulleiter oder Schulleiterin;
+- − Team-, Schulhaus- oder Schulteamleiter, -leiterin;
 
-<sup>1</sup> Vor dem Entscheid über die Rückstellung der Schulpflicht (§ 25 Abs. 3 der Verordnung) hört der Schulrat die Eltern an.
+<sup>2</sup> Pro Schulträger nimmt ein Schulleiter oder eine Schulleiterin die Hauptverantwortung wahr. Diese hauptverantwortliche Schulleitungsperson ist den übrigen Mitgliedern der Schulleitung, den Lehrpersonen und den vom Schulträger angestellten Fachpersonen vorgesetzt.
 
-<sup>2</sup> Der Schulrat kann in Zweifelsfällen den Kinder- und Jugendpsychologischen Dienst (KJPD) zur Begutachtung beiziehen.
+<sup>3</sup> Bei Schulträgern mit Schulorten in verschiedenen Gemeinden kann in Abweichung zu Abs. 2 pro Schule als betrieblich-organisatorische Einheit eine hauptverantwortliche Schulleitungsperson eingesetzt werden.
 
-<sup>3</sup> Der Schulrat ist verpflichtet, ein schulpflichtiges Kind, bei dem die Schulunreife nachgewiesen ist, um ein Jahr zurückzustellen, sofern sich im Einverständnis mit dem KJPD keine andere Massnahme aufdrängt.
+<sup>4</sup> Bei grossen und mittleren Schulen können Team-, Schulhaus- oder Schulteamleiter und -leiterinnen eingesetzt werden. Sie sind den zugeteilten Lehrpersonen vorgesetzt.
 
-###### § 8 Zuweisung in Hilfs- und Sonderschulen
+<sup>5</sup> Die Schulleitung wird, unter Berücksichtigung der Grösse der Schule, durch eine Schulverwaltung oder ein Sekretariat unterstützt.
 
-<sup>1</sup> Der Schulrat entscheidet nach Begutachtung durch den Schularzt und den Kinder- und Jugendpsychologischen Dienst sowie nach Anhören der Eltern und des Lehrers über die Zuweisung von Schülern in die Hilfs- und Sonderschulen (§ 27 der Verordnung).
+###### § 7 Steuergruppe
 
-<sup>2</sup> Besondere Weisungen der Invalidenversicherung und des Erziehungsrates bei der Einweisung in Sonderschulen bleiben vorbehalten.
+<sup>1</sup> Jede Schule verfügt über eine Steuergruppe. Diese sorgt für die Schulentwicklungsplanung sowie die Erarbeitung, Einführung und Aktualisierung des Qualitätskonzepts.
 
-<sup>3</sup> Schulträger, die über keine Hilfsschulen verfügen, haben mit dem benachbarten oder ihnen zugewiesenen Schulträger über die Plazierung die nötigen Vereinbarungen zu treffen.
+<sup>2</sup> Der Schulrat setzt die Steuergruppe als ständige Stabsstelle der Schulleitung ein.
 
-###### § 9 Schulbesuch an einem andern Ort
+<sup>3</sup> Der Schulleiter oder die Schulleiterin ist Mitglied der Steuergruppe.
 
-Einzelbewilligungen zum Schulbesuch an einem andern Ort im Sinne von § 33 der Verordnung sind dem Schulinspektor zu melden.
+# III. Instrumente
 
-###### § 10 Wiederholung einer Klasse
+###### § 8 Organisationsstatut
 
-<sup>1</sup> Der Schulrat entscheidet auf Antrag des Lehrers über die Wiederholung einer Klasse durch Schüler nach den Promotionsbestimmungen des Erziehungsrates.
+<sup>1</sup> Der Schulrat erlässt ein Organisationsstatut. Es legt im Rahmen der Rechtsordnung die Aufgaben und Kompetenzen des Schulrats, der Schulleitung, der Lehrpersonen und der Elternorganisation fest und regelt die interne und externe Zusammenarbeit.
 
-<sup>2</sup> Vor dem Entscheid über die Wiederholung einer Klasse holt der Schulrat in Zweifelsfällen, insbesondere bei fremdsprachigen Kindern, bei krankheitsbedingtem Leistungsabfall eines Schülers, bei aus andern Kantonen oder dem Ausland zugezogenen Kindern, die Vernehmlassung des Schulinspektors ein.
+<sup>2</sup> Das Organisationsstatut enthält folgende Elemente:
 
-###### § 11 Schulweg, Verkehrssicherheit
+- − Aufbau der Organisation;
+- − Zuordnung der Aufgaben und Kompetenzen;
+- − Grundsätze der Personalführung.
 
-Der Schulrat überwacht das Verhalten der Schüler auf dem Schulweg (§ 37 Abs. 1 der Verordnung) und fördert Massnahmen zur Sicherheit der Schüler im Verkehr.
+<sup>3</sup> Innerhalb der gesetzlichen Vorgaben können der Schulträger, der Schulrat und die Schulleitung Aufgaben und Kompetenzen delegieren.
 
-###### § 12 Dispensationen
+<sup>4</sup> Das Organisationsstatut ist durch das Amt für Volksschulen zu genehmigen.
 
-Der Schulrat erteilt Dispensationen bis zu 6 Tagen (§ 34 der Verordnung).
+###### § 9 Schulentwicklungsplanung
 
-###### § 13 Strafverfahren
+<sup>1</sup> Die Schule erstellt eine Schulentwicklungsplanung mit einem Leitbild, einem Schul- und Jahresprogramm.
 
-Der Schulrat hat ihm bekannte Verbrechen und Vergehen von Schülern beim Untersuchungsbeamten für Kinderstrafsachen anzuzeigen (§ 58 Abs. 2 der Strafprozessordnung).
+<sup>2</sup> Im Leitbild sind Aussagen zu machen zu den Bereichen:
 
-# III. Kompetenzen, welche die Lehrer betreffen
+- − Unterricht;
+- − Zusammenarbeit in der Schule;
+- − Schulorganisation;
+- − Weiterbildung der Lehrpersonen;
+- − Elternarbeit der Schule;
+- − Kommunikation nach aussen.
 
-###### § 14[^5] Personalrecht
+<sup>3</sup> Das Schulprogramm enthält die Zielsetzungen der Schule für einen mehrjährigen Zeitraum. Periodisch sind Standortbestimmungen einzuplanen.
 
-Die Aufgaben und Kompetenzen in personalrechtlichen Fragen sind in der Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule, in den entsprechenden Vollzugserlassen sowie vereinzelt in der Volksschulverordnung (Zuweisung der Klassen, Auftragsurlaub) geregelt.
+<sup>4</sup> Das Jahresprogramm enthält die pädagogischen und weiteren Aktivitäten während des aktuellen Schuljahres.
 
-###### § 15 – 20[^6]
+<sup>5</sup> Leitbild, Schul- und Jahresprogramm sind durch den Schulrat zu genehmigen.
 
-# IV. Verschiedene Vorschriften
+###### § 10 Qualitätskonzept mit Selbst- und Fremdbeurteilung, interner und externer Evaluation
 
-###### § 21 Einvernehmen mit den Eltern und Lehrern
+<sup>1</sup> Die Schule erarbeitet ein lokales Qualitätskonzept. Dieses dient der Schule zur Überprüfung der Schulqualität – mit Formen und Instrumenten der Selbst- und Fremdbeurteilung sowie der internen und externen Evaluation.
 
-<sup>1</sup> Schulrat, Lehrer und Eltern arbeiten in Fragen der Erziehung und Bildung der Schüler mittels Elternabenden, Orientierungsveranstaltungen, Informationsschriften, Schulanlässen oder dergleichen zusammen. Der Schulrat hat die Eltern regelmässig auf die Stellen aufmerksam zu machen, an die sie sich mit ihren Anliegen wenden können.
+<sup>2</sup> Das Qualitätskonzept orientiert sich an den Vorgaben des kantonalen Qualitätssystems.
 
-<sup>2</sup> Der Schulrat führt zur Information und Zusammenarbeit mit der Lehrerschaft bei Bedarf Konferenzen und Gespräche durch.
+<sup>3</sup> Die interne Schulevaluation überprüft periodisch folgende Bereiche:
 
-###### § 22 Ferien
+- − Unterricht und Lernerfolg;
+- − Schulentwicklung;
+- − Schulleitung;
+- − Zusammenarbeit;
+- − Administration;
+- − Schulklima.
 
-<sup>1</sup> Der Schulrat legt die Schulferien fest; dabei ist der verbindliche Rahmenferienplan des Erziehungsrates zu beachten (§ 30 Abs. 3 der Verordnung).
+<sup>4</sup> Das lokale Qualitätskonzept ist durch den Schulrat und durch das Amt für Volksschulen zu genehmigen.
 
-<sup>2</sup> Die Schul- und Ferientermine sind zwischen den Schulträgern regional auf einander abzustimmen. Die Sorge für die Koordination ist jenem Schulträger überbunden, der die meisten Schüler stellt.
+# IV. Unterstützung durch den Kanton
 
-###### § 23 Schulversuche
+###### § 11 Fachliche Unterstützung
 
-<sup>1</sup> Falls eine Gemeinde Schulversuche durchführen will oder andere Schulstrukturen, als sie in der Verordnung vorgesehen sind, einführen möchte, hat der Schulrat beim Erziehungsrat eine entsprechende Bewilligung einzuholen (§ 24 der Verordnung).
+<sup>1</sup> Die Schulen werden durch die zuständigen Fachstellen des Amtes für Volksschulen unterstützt.
 
-<sup>2</sup> Diese Schulversuche sind der Aufsicht des Erziehungsdepartementes unterstellt.
+<sup>2</sup> Die Schulen können eine externe Prozessbegleitung und –beratung auf eigene Kosten in Anspruch nehmen. Das Amt für Volksschulen führt eine Beraterliste.
 
-###### § 24 Schülertransporte
+###### § 12 Zeitliche Ressourcen
 
-Der Schulrat koordiniert innerhalb einer Region mit den übrigen Schulträgern die Schülertransporte (§ 5 der Verordnung) im Rahmen eines Transportplanes. Für die Koordination gilt § 22 Abs. 2 dieser Weisungen sinngemäss.
+<sup>1</sup> Für die allgemeinen Schulleitungsaufgaben sind 0.8 bis 1 Lektion Zeitressource pro Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
 
-###### § 25 Schulpräsidentenkonferenz
+<sup>2</sup> Für die jährlichen Mitarbeitergespräche und Unterrichtsbesuche werden zusätzlich pro Lehr- und Fachperson fünf Jahresarbeitsstunden (= 0.263 % eines Vollpensums) eingesetzt.
 
-<sup>1</sup> Zur gegenseitigen Information führt das Erziehungsdepartement jährlich mindestens eine Schulpräsidentenkonferenz durch.
+<sup>3</sup> Der Schulrat kann Schulhalbtage für Schulentwicklungsaufgaben einsetzen. Die Hälfte der festgelegten Tage – maximal vier Schulhalbtage – wird bei der Berechnung der vorgeschriebenen Schulhalbtage mitgezählt.
 
-<sup>2</sup> Die ordentliche Konferenz wird im ersten Quartal eines Jahres durchgeführt.
+###### § 13 Finanzielle Unterstützung
 
-<sup>3</sup> Die Schulpräsidenten sind verpflichtet an den Konferenzen teilzunehmen oder einen Stellvertreter abzuordnen.
+<sup>1</sup> Der Aufwand für die Schulleitung wird in die Lohnsumme zur Berechnung der Schülerpauschalen einbezogen.
 
-# V. Schlussbestimmungen
+<sup>2</sup> Der Kanton trägt einen Drittel der Kosten des Grundmoduls der Schulleiterausbildung.
 
-###### § 26 Aufhebung bisheriger Bestimmungen
+# V. Übergangs- und Schlussbestimmungen
 
-Die Instruktion für die Schulräte vom 19. Mai 1937[^7] wird aufgehoben.
+###### § 14 Steuerung der Einführung
 
-###### § 27 Inkraftsetzung
+<sup>1</sup> Die Einführung der geleiteten Schule ist als prozesshaftes Weiterentwicklungsprojekt der Schule zu konzipieren und dauert erfahrungsgemäss insgesamt vier Jahre.
 
-Diese Weisungen treten sofort in Kraft.[^8] Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Der Kanton kann auf Gesuch hin einen Beitrag an die Kosten der externen Prozessbegleitung und –beratung gewähren.
 
-[^1]: GS 16-751 mit Änderung vom 22. Mai 2003 (Abl 2003 970).
+<sup>3</sup> Die Schulen haben eine Übergangsfrist bis Ende Schuljahr 2010/11, um alle Bestandteile der geleiteten Schule zu planen, zu erarbeiten und umzusetzen.
+
+###### § 15 Projektvereinbarung
+
+<sup>1</sup> Die Schule regelt die Einführung der geleiteten Schule mit einer Projektvereinbarung, dabei sind die kantonalen Stellen beizuziehen.
+
+<sup>2</sup> Die Projektvereinbarung legt die Ziele der dreijährigen Hauptprojektphase auf Grund einer Standortbestimmung fest und erläutert Zielsetzungen, Organigramm, Rahmenbedingungen, Ablaufplan, Kostenplanung und Information.
+
+<sup>3</sup> Sie ist vom Schulträger, vom Schulrat sowie einer Vertretung der Lehrerschaft zu unterzeichnen und durch das Amt für Volksschulen zu genehmigen.
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^3]
+
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^4] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^5] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^6] aufgehoben.
+
+<sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+[^1]: GS 21-71.
 [^2]: SRSZ 611.210.
-[^3]: SRSZ 611.211.
-[^4]: Abs. 2 Bst. k aufgehoben am 22. Mai 2003.
-[^5]: Fassung vom 22. Mai 2003.
-[^6]: Aufgehoben am 22. Mai 2003.
-[^7]: GS 11-513.
-[^8]: Änderung vom 22. Mai 2003 ist am 1. August 2003 in Kraft getreten.
+[^3]: 1. August 2006 (Abl 2006 1125).
+[^4]: GS 16-751.
+[^5]: Nicht in GS.
+[^6]: Nicht in GS.
