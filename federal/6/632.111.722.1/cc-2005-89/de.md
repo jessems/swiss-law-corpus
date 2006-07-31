@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060201-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EFD
 über die anwendbaren beweglichen Teilbeträge bei der
 Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten
-vom 27. Januar 2005 (Stand am 7. Februar 2006)
+vom 27. Januar 2005 (Stand am 25. Juli 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 3 Absatz 1 der Verordnung vom 22. Dezember 20041 über
@@ -52,6 +52,7 @@ SR 632.111.722
 Schweizerischer Zolltarif
 
 Anhang3
+(Art. 1)
 
 Bewegliche Teilbeträge
 Tarif-Nummera
@@ -109,7 +110,6 @@ Eigengewicht
 .2013
 1806.2014
 .2015
-.2019
 
 2
 
@@ -156,9 +156,11 @@ Eigengewicht
 208.80
 133.70
 47.75
-88.90
 
 Tarif-Nummera
+
+Fr. je 100 kg
+Eigengewicht
 
 Fr. je 100 kg
 brutto
@@ -206,7 +208,6 @@ brutto
 297.35
 210.55
 105.75
-125.40
 
 Beweglicher
 Beweglicher
@@ -215,9 +216,8 @@ Teilbetrag für
 präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
-Fr. je 100 kg
-Eigengewicht
 
+.2019
 .2071
 .2072
 .2073
@@ -257,14 +257,13 @@ Eigengewicht
 .2018
 .2019
 .2081
-1901.2082
+.2082
 .2084
 .2085
 .2089
 .2091
-.2092
-.2094
 
+88.90
 53.50
 38.20
 21.00
@@ -309,12 +308,11 @@ Eigengewicht
 75.15
 57.40
 259.00
-129.10
-106.10
 
 Fr. je 100 kg
 brutto
 
+125.40
 103.50
 81.80
 60.15
@@ -359,8 +357,6 @@ brutto
 99.40
 75.95
 328.15
-160.55
-138.50
 
 632.111.722.1
 
@@ -379,6 +375,16 @@ aus der EU
 Fr. je 100 kg
 Eigengewicht
 
+Tarif-Nummera
+
+Fr. je 100 kg
+Eigengewicht
+
+Fr. je 100 kg
+brutto
+
+.2092
+.2094
 .2095
 .2096
 .2098
@@ -420,18 +426,12 @@ Eigengewicht
 .4011
 .4019
 .4090
-1904.1010
-.1090
-.2000
-.3000
-.9010
-.9090
-1905.1010
-.1020
 
+129.10
+106.10
 78.25
 64.30
-40.50
+48.60
 46.75
 46.75
 49.80
@@ -470,26 +470,12 @@ Eigengewicht
 12.80
 20.60
 32.70
-22.75
-8.80
-16.40
-9.60
-6.40
-18.35
-38.10
-35.00
 
-Tarif-Nummera
-
-Fr. je 100 kg
-Eigengewicht
-
-Fr. je 100 kg
-brutto
-
+160.55
+138.50
 102.35
 84.30
-56.35
+65.35
 42.50
 42.50
 53.85
@@ -528,14 +514,27 @@ brutto
 16.55
 22.05
 28.90
+
+1904.1010
+.1090
+.2000
+.3000
+.9010
+.9090
+
+22.75
+8.80
+16.40
+9.60
+6.40
+18.35
+
 26.65
 18.00
 17.00
 12.55
 7.90
 17.70
-35.35
-40.40
 
 Beweglicher
 Beweglicher
@@ -545,6 +544,8 @@ präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
 
+1905.1010
+.1020
 .2011
 .2012
 .2013
@@ -584,16 +585,17 @@ aus der EU
 .1014
 .1092
 .1094
-2004.9013
+.9013
 .9043
 2005.2011
 .2012
-2008.1110
-.9998
-2101.1211
-.1291
-.1299
+2007.1000
+.9120
+.9921
+.9929
 
+38.10
+35.00
 65.30
 56.00
 32.80
@@ -637,15 +639,16 @@ aus der EU
 0.00
 114.65
 88.75
-51.75
 0.00
-69.25
-39.80
+0.00
+0.00
 0.00
 
 Fr. je 100 kg
 brutto
 
+35.35
+40.40
 86.90
 76.00
 48.80
@@ -689,11 +692,10 @@ brutto
 8.20
 118.20
 84.55
-39.05
-7.05
-109.20
-70.20
-41.30
+4.30
+21.45
+21.00
+21.45
 
 3
 
@@ -713,20 +715,11 @@ aus der EU
 Fr. je 100 kg
 Eigengewicht
 
-3
-a
-b
-
-4
-
-Tarif-Nummera
-
-Fr. je 100 kg
-Eigengewicht
-
-Fr. je 100 kg
-brutto
-
+2008.1110
+.9998
+2101.1211
+.1291
+.1299
 .2011
 .2091
 .2099
@@ -743,7 +736,19 @@ brutto
 .9022
 .9023
 .9040
+.9050
+.9060
+3
+a
+b
 
+4
+
+51.75
+0.00
+69.25
+39.80
+0.00
 38.20
 19.10
 0.00
@@ -760,7 +765,22 @@ brutto
 0.00
 0.00
 0.00
+45.35
+464.00
 
+Tarif-Nummera
+
+Fr. je 100 kg
+Eigengewicht
+
+Fr. je 100 kg
+brutto
+
+39.05
+7.05
+109.20
+70.20
+41.30
 84.60
 46.45
 19.05
@@ -777,21 +797,8 @@ brutto
 32.05
 24.00
 8.45
-
-2106.9050
-.9060
-.9061
-.9062
-
-45.35
-464.00
-314.80
-232.00
-
 52.00
 530.15
-335.75
-262.55
 
 Beweglicher
 Beweglicher
@@ -801,6 +808,8 @@ präferenzberech- andere Einfuhren
 tigte Einfuhren
 aus der EU
 
+.9061
+.9062
 .9063
 .9064
 .9065
@@ -823,6 +832,8 @@ aus der EU
 .9019
 .9099
 
+314.80
+232.00
 245.20
 162.40
 174.00
@@ -848,6 +859,8 @@ aus der EU
 Fr. je 100 kg
 brutto
 
+335.75
+262.55
 256.95
 183.80
 196.25
@@ -870,7 +883,7 @@ brutto
 4.00
 476.50
 
-Fassung gemäss Ziff. I der V des EFD vom 11. Jan. 2006 (AS 2006 221).
+Fassung gemäss Ziff. I der V des EFD vom 13. Juli 2006 (AS 2006 2941).
 SR 632.10 Anhang
 Gestützt auf die Freihandelsverordnung vom 8. März 2002 für Einfuhren aus der EU
 (SR 632.421.0).
