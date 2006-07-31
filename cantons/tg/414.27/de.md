@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.27"
 title: "Personalreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2004-09-25"
-source: "https://www.lexfind.ch/tolv/181147/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/181149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32127"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Kraft getreten am 1. Juni 2004.
 4) 177.22
 5) 177.223
 
-1/2005
+2/2006
 
 1
 
@@ -106,7 +106,7 @@ Kraft getreten am 25. September 2004.
 
 2
 
-1/2005
+2/2006
 
 Pädagogische Hochschule - Personalreglement
 
@@ -141,8 +141,9 @@ Das Anstellungsverhältnis ist öffentlichrechtlicher Natur.
 Anstellung und Kündigung sowie weitere Anordnungen im Sinne von
 § 4 des Gesetzes über die Verwaltungsrechtspflege 1) erfolgen in Form
 eines Entscheides.
-3
-In betrieblich ausgewiesenen Fällen können privatrechtliche Anstellungen eingegangen werden.
+2)3 In betrieblich ausgewiesenen Fällen, namentlich für Praxislehrkräfte
+oder für Mentoren sowie Mentorinnen, können Verträge abgeschlossen
+werden. Es kann von diesem Reglement abgewichen werden, insbesondere durch Bezeichnung des Obligationenrechts als Vereinbarungsrahmen.
 1
 
 § 9
@@ -161,8 +162,11 @@ Form
 Anstellung
 
 1) 170.1
+2) Fassung gemäss R vom 8. Mai 2006, vom RR genehmigt am 29. Mai 2006, in
 
-1/2005
+Kraft getreten am 1. August 2006.
+
+2/2006
 
 3
 
@@ -226,7 +230,7 @@ Kraft getreten am 1. Juni 2004.
 
 4
 
-1/2005
+2/2006
 
 Pädagogische Hochschule - Personalreglement
 
@@ -261,7 +265,7 @@ für Dozenten und Dozentinnen drei Monate.
 Kündigungen von Schulleitungsmitgliedern sind an den Präsidenten oder
 die Präsidentin des Schulrates zu richten, Kündigungen anderer Mitarbeiter und Mitarbeiterinnen an den Rektor oder die Rektorin.
 
-1/2005
+2/2006
 
 414.27
 
@@ -335,7 +339,7 @@ Kraft getreten am 1. Juni 2004.
 
 6
 
-1/2005
+2/2006
 
 414.27
 
@@ -388,7 +392,7 @@ Kraft getreten am 1. Juni 2004.
 
 2004, in Kraft getreten am 1. Januar 2004.
 
-1/2005
+2/2006
 
 7
 
@@ -452,7 +456,7 @@ Kraft getreten am 1. Juni 2004.
 
 8
 
-1/2005
+2/2006
 
 Pädagogische Hochschule - Personalreglement
 
@@ -523,7 +527,7 @@ Kraft getreten am 1. Juni 2004.
 
 2004, in Kraft getreten am 1. Januar 2004.
 
-1/2005
+2/2006
 
 9
 
@@ -584,7 +588,7 @@ werden.
 
 10
 
-1/2005
+2/2006
 
 Pädagogische Hochschule - Personalreglement
 
@@ -635,7 +639,7 @@ verrichten.
 In diesen Fällen sorgt die Pädagogische Hochschule für geeignete
 Arbeitsplätze.
 
-1/2005
+2/2006
 
 Weiterbildung
 
@@ -713,7 +717,7 @@ Kraft getreten am 1. Juni 2004.
 
 12
 
-1/2005
+2/2006
 
 Pädagogische Hochschule - Personalreglement
 
@@ -771,7 +775,7 @@ Kraft getreten am 1. Juni 2004.
 
 2004, in Kraft getreten am 1. Januar 2004.
 
-1/2005
+2/2006
 
 13
 
@@ -839,4 +843,4 @@ Kraft getreten am 1. Juni 2004.
 
 14
 
-1/2005
+2/2006
