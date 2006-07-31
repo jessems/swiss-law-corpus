@@ -1,157 +1,254 @@
 ---
 jurisdiction: "SZ"
 number: "611.211"
-title: "Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen"
+title: "Vollzugsverordnung zur Verordnung über die Volksschule"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/84972/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf-layout"
 ---
 
-# Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut)[^1]
+# Vollzugsverordnung zur Verordnung über die Volksschule (VVzVSV)[^1]
 
-(Vom 18. Februar 1974)
+(Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Vollzug der Verordnung vom 25. Januar 1973 über die Volksschulen,[^2]
+gestützt auf §§ 21, 25, 29, 32, 59, 68 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
-###### § 1[^3]
+# I. Volksschule
 
-###### § 2 2. Schulräte (§ 55 Abs. 2 der Verordnung)
+###### § 1 Klassengrösse
 
-Der Erziehungsrat erlässt Instruktionen für die Schulräte.
+<sup>1</sup> Es gelten folgende Richtzahlen für die Klassengrössen:
 
-###### § 3[^4] Administratives Schuljahr
+- a) Kindergarten 25
+- b) Primarschule 25
+- c) Einführungsklasse 14
 
-Das administrative Schuljahr beginnt am 1. August und endet am 31. Juli des folgenden Jahres.
+| d) | Besondere Klasse (Kleinklasse, Lerngruppe) | 14 |
+|---|---|---|
 
-###### § 3a[^5] b) befristete Lehrbewilligung (§ 40 Abs. 3 der Verordnung)
+- e) Dreiteilige Sekundarstufe I
+  - − Sekundarschule 25
+  - − Realschule 25
 
-<sup>1</sup> Lehrer, die vom Erziehungsrat eine befristete Lehrbewilligung erhalten, sind vom Schulträger mit befristetem öffentlich-rechtlichem Vertrag anzustellen.
+| − Besondere Klasse (Werkschule, Lerngruppe) | 14 |
+|---|---|
+| f) Kooperative Sekundarstufe I |  |
+| − Höhere Ansprüche | 25 |
+| − Mittlere Ansprüche | 25 |
+| − Besondere Klasse (Grundansprüche, Lerngruppe) | 14 |
+| g) Sonderschulen | 7 |
 
-<sup>2</sup> Die Vertragszeit darf die Geltungsdauer der Lehrbewilligung nicht übersteigen. Soll eine Lehrbewilligung nach Ablauf der Geltungsdauer nicht erneuert werden, hat der Schulrat dies dem Lehrer vier Monate vor Ablauf der Vertragsdauer mitzuteilen.
+<sup>2</sup> Im Technischen Gestalten erfolgt der Unterricht in der Regel in gemischten Halbklassen, für welche die Richtzahl 14 gilt. Für den Hauswirtschaftsunterricht gilt die Richtzahl 16.
 
-###### § 3b[^6] c) Weiterbildung (§ 50 Abs. 1 der Verordnung)
+<sup>3</sup> Werden die Richtzahlen während mehr als einem Jahr überschritten oder um mehr als 50 % unterschritten, so ist beim Erziehungsdepartement eine Genehmigung zur Führung dieser Klassen einzuholen.
 
-<sup>1</sup> An die obligatorische Weiterbildung und die Intensivweiterbildung richtet der Kanton die Kurskosten aus, sofern er die Kurse nicht selber durchführt.
+###### § 2 Schulorte der Sekundarstufe I
 
-<sup>2</sup> Die Höhe der Beiträge an die freiwillige Weiterbildung wird vom Erziehungsrat nach Massgabe des Voranschlages festgelegt.
+<sup>1</sup> Die Sekundarstufe I wird in regionalen Mittelpunktschulen an folgenden Schulorten geführt:
 
-###### § 4[^7] d) Zusatzausbildung (§ 50 Abs. 2 der Verordnung)
+- a) im Bezirk Schwyz: Schwyz, Oberarth, Ingenbohl, Muotathal, Steinen und Unteriberg;
+- b) im Bezirk Gersau: Gersau (die erste und zweite Klasse);
+- c) im Bezirk March: Lachen, Siebnen und Buttikon;
+- d) im Bezirk Einsiedeln: Einsiedeln;
+- e) im Bezirk Küssnacht: Küssnacht;
+- f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
+
+<sup>2</sup> Bei ausgewiesenem Bedürfnis kann, unter Berücksichtigung des Verfahrens nach § 21 Abs. 3 der Verordnung über die Volksschule, der Regierungsrat weitere Schulorte festlegen.
+
+###### § 3 Schülerpauschale
+
+<sup>1</sup> Für die Festsetzung des jährlichen Pauschalbeitrages pro Schulkind ist die Anzahl Schülerinnen und Schüler am Stichtag gemäss kantonaler Schulstatistik massgebend.
+
+<sup>2</sup> Der Pauschalbeitrag wird dem öffentlichen Schulträger ausgerichtet:
+
+- - pro Schulkind, das den Unterricht beim öffentlichen Schulträger besucht und für das kein anderer öffentlicher Schulträger Schulgeld leistet;
+- - pro Schulkind, das bei einem anderen öffentlichen Schulträger den Unterricht oder eine öffentlich anerkannte Sonderklasse besucht und für das der entlastete Schulträger ein Schulgeld leistet.
+
+###### § 4 Spitalschulung, Einzelunterricht
+
+<sup>1</sup> Der Schulträger übernimmt die Kosten für den Unterricht, den ein Kind auf Grund eines Spital- oder Klinikaufenthalts in einer solchen Institution erhält. Der Schulrat hat vorgängig eine Kostengutsprache zu erteilen.
+
+<sup>2</sup> Für Kinder der Primarstufe und Sekundarstufe I, die die öffentliche Schule aus gesundheitlichen Gründen und gemäss ärztlicher Bestätigung mehr als vier Wochen nicht besuchen können, organisiert der Schulträger angemessenen Unterricht und übernimmt Kosten, die höchstens dem Doppelten des gewichteten Durchschnittswertes der Kosten pro Schulkind nach Gemeindefinanzstatistik entsprechen.
+
+# II. Sonderpädagogisches Angebot der Schulträger
+
+###### § 5 Arten – a) Integrative Förderung
+
+Zur integrativen Förderung von Schülerinnen und Schülern mit besonderen pädagogischen Bedürfnissen werden folgende Massnahmen eingesetzt:
+
+- a) heilpädagogischer Unterricht in Schulklassen;
+- b) heilpädagogischer Lerngruppenunterricht;
+- c) Einzelförderung.
+
+###### § 6 b) Therapie
+
+Für die Unterstützung von Schülerinnen und Schülern mit besonderen pädagogisch-therapeutischen Bedürfnissen können die Schulträger Psychomotoriktherapie anbieten.
+
+###### § 7 c) Besondere Klassen
+
+<sup>1</sup> Die Schulträger können verschiedene Formen von besonderen Klassen führen:
+
+- a) Kleinklasse zur Förderung von Kindern mit Lern- und Leistungsschwierigkeiten;
+- b) Kleinklasse zur Förderung von Kindern mit Verhaltensauffälligkeiten;
+- c) Kleinklasse zur Förderung und Integration fremdsprachiger Kinder;
+- d) spezielle Lerngruppen.
+
+<sup>2</sup> Auf der Sekundarstufe I werden die besonderen Klassen als Werkschule oder Stammklasse mit Grundansprüchen bezeichnet.
+
+###### § 8 Umfang
+
+<sup>1</sup> Die Schulträgerhaben haben für das Sonderpädagogische Angebot Pensenpools bereitzustellen, welche der Gemeinde- oder Bezirksrat auf Antrag des Schulrates festlegt.
+
+<sup>2</sup> Für die integrative Förderung und die besonderen Klassen gemäss § 7 Bst. a, b und d sind pro Schulkind minimal 0.13 und maximal 0.21 Lektionen für den Pensenpool bereitzustellen.
+
+<sup>3</sup> Für die Psychomotoriktherapie können pro Schulkind maximal 0.03 Lektionen für den Pensenpool bereitgestellt werden.
+
+<sup>4</sup> Fremdsprachige Schulkinder haben Anspruch auf Förderung in der Unterrichtssprache, sofern sie dem Unterricht nicht zu folgen vermögen. Für die besonderen Klassen zur Förderung und Integration fremdsprachiger Kinder sind pro Schulkind maximal 0.08 Lektionen für den Pensenpool bereitzustellen.
+
+<sup>5</sup> Das Amt für Volksschulen kann auf ein begründetes Gesuch hin Abweichungen vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
+
+<sup>6</sup> Die Schulleitung kontrolliert die Einhaltung des Umfanges der festgelegten Förderangebote und prüft die angeordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
+
+###### § 9 Zuweisung – a) Integrative Förderung und besondere Klassen
+
+<sup>1</sup> Die Zuweisung in die integrative Förderung oder in eine besondere Klasse erfolgt durch die Schulleitung auf Antrag der Klassenlehrperson und im Einverständnis mit den Erziehungsberechtigten.
+
+<sup>2</sup> Falls über die integrative Förderung oder den Besuch einer besonderen Klasse mit den Erziehungsberechtigten keine Einigung zustande kommt, entscheidet der Schulrat gestützt auf eine Abklärung des schulpsychologischen Beratungsdienstes und den Bericht der Klassenlehrperson.
+
+###### § 10 b) Psychomotoriktherapie
+
+<sup>1</sup> Die Zuweisung in die Psychomotoriktherapie erfolgt durch die Schulleitung nach Abklärung durch die zuständige Fachperson und im Einverständnis mit den Erziehungsberechtigten. Es kann zusätzlich eine ärztliche Begutachtung verlangt werden.
+
+<sup>2</sup> Die Klassenlehrperson oder der schulpsychologische Beratungsdienst können im Einverständnis mit den Erziehungsberechtigten Antrag auf Therapiezuweisung bei der Schulleitung stellen.
+
+<sup>3</sup> Falls mit den Erziehungsberechtigten über die Psychomotoriktherapie keine Einigung zustande kommt, entscheidet der Schulrat.
+
+# III. Sonderschulung
+
+###### § 11 Verfahren – a) Abklärung
+
+<sup>1</sup> Die im Zusammenhang mit einer Sonderschulung notwendigen Abklärungen führt der Dienst für Sonderschulung durch. Er schlägt die notwendigen sonderschulischen Massnahmen vor.
+
+<sup>2</sup> Die im Zusammenhang mit einer Sprachheilschulung notwendigen Abklärungen führt der Logopädische Dienst durch. Er schlägt die notwendigen Massnahmen vor.
+
+###### § 12 b) Zuweisung
+
+<sup>1</sup> Das Amt für Schuldienste entscheidet über die Zuweisung in eine Sonderschule oder über sonderschulische Massnahmen nach Anhören des Schulträgers und der Erziehungsberechtigten sowie gestützt auf den Antrag des Dienstes für Sonderschulung.
+
+<sup>2</sup> Die Zuweisung in eine Sprachheilschule erfolgt durch das Amt für Schuldienste nach Anhören des Schulträgers und der Erziehungsberechtigten sowie gestützt auf den Antrag des Logopädischen Dienstes.
+
+<sup>3</sup> Das Amt für Schuldienste legt den Durchführungsort nach Anhören der Erziehungsberechtigten und des Schulträgers fest.
+
+<sup>4</sup> Es entscheidet im gleichen Verfahren über die Aufhebung der Sonderschulung oder der sonderschulischen Massnahmen und kann in diesen Fällen nach Anhören des Schulträgers die Zuweisung in eine besondere Klasse direkt vornehmen.
+
+###### § 13 Finanzierung – a) Heilpädagogische Früherziehung
+
+Der Regierungsrat kann zur Sicherung der heilpädagogischen Früherziehung Leistungsvereinbarungen mit Frühberatungs- und Therapiestellen abschliessen.
+
+###### § 14 b) Gemeindebeitrag
+
+Der Regierungsrat legt jährlich für das kommende Rechnungsjahr die notwendigen Bemessungsgrundlagen fest.
+
+###### § 15 c) Beitrag der Erziehungsberechtigten
+
+<sup>1</sup> Bei Sonderschulung in einer Tagesschule oder in einem Internat leisten die Erziehungsberechtigten einen Beitrag, der sich an den durchschnittlichen Aufwendungen einer Familie für die Verpflegung und Unterkunft eines Kindes orientiert.
+
+<sup>2</sup> Der Beitrag beträgt pro Jahr bei interner Schulung Fr. 2 700.-- und bei externer Schulung Fr. 1 000.--.
+
+<sup>3</sup> Wenn ein Kind nicht das ganze Schuljahr in einer Sonderschule verbringt, wird der jährliche Beitrag anteilmässig nach Schulwochen berechnet.
+
+###### § 16 d) Mehrkosten
+
+Erziehungsberechtigte haben die Mehrkosten der Sonderschulung zu übernehmen, die sich ergeben, wenn
+
+- - sie eine andere Institution der vom zuständigen Amt festgelegten vorziehen;
+- - sie eine Heimplatzierung dem externen Besuch einer Sonderschule oder der Durchführung von ambulanten Massnahmen vorziehen.
+
+###### § 17 Kantonale Sonderschulen – a) Schulorte
+
+Der Kanton führt folgende Sonderschulen als unselbstständig öffentlichrechtliche Anstalten:
+
+- - heilpädagogische Tagesschule in Schwyz;
+- - heilpädagogische Tagesschule in Freienbach.
+
+###### § 18 b) Schulrat
+
+<sup>1</sup> Für die kantonalen Sonderschulen wird ein Schulrat eingesetzt, dem mindestens fünf Mitglieder angehören. Die Vorsteherin oder der Vorsteher des Amtes für Schuldienste präsidiert den Schulrat.
+
+<sup>2</sup> Der Schulrat nimmt folgende Aufgaben wahr:
+
+- - langfristige Planung der Schulen;
+- - Prüfung des Budgetentwurfs der Schulleitung und der Rechnung;
+- - Vorbereitung der Anstellung der Schulleitung;
+- - Entscheid über die Leitbilder;
+- - Entscheid über die Organisationsstatute;
+- - Entscheid über die Qualitätskonzepte.
+
+###### § 19 c) Schulleitung
+
+<sup>1</sup> Die Schulleitung ist für die pädagogische, administrative und personelle Leitung und Führung der Schule verantwortlich. Ihr obliegen alle Aufgaben, die nicht einem anderen Organ zugewiesen sind.
+
+<sup>2</sup> Sie nimmt insbesondere folgende Aufgaben wahr:
+
+- - Umsetzung des Bildungs- sowie des Leistungsauftrags;
+- - Weiterentwickeln des Schulkonzepts;
+- - Vorbereiten der langfristigen Planung der Schule;
+- - Verwaltung der zugeteilten finanziellen Mittel;
+- - Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten Stellenplans;
+- - Umsetzung des Qualitätskonzepts, insbesondere Beurteilung der Lehrpersonen sowie Förderung und Koordination der Weiterbildung der Lehrpersonen;
+- - Zusammenarbeit mit den anderen kantonalen Sonderschulen.
+
+# IV. Übergangs- und Schlussbestimmungen
+
+###### § 20 Sonderpädagogisches Angebot
+
+<sup>1</sup> Die Schulträger haben innert drei Jahren den Pensenpool für die integrative Förderung gemäss § 8 Abs. 2 einzuführen und die entsprechenden Lektionen bereitzustellen.
+
+<sup>2</sup> Bis zur Integration der Legasthenie- und Dyskalkulietherapie in die integrative Förderung der Schulträger (ab Schuljahr 2010/2011) betragen die Faktoren für die integrative Förderung in Abweichung von § 8 Abs. 2 minimal 0.12 und maximal 0.2 Lektionen.
+
+###### § 21 Amtsdauer
+
+Die Amtsdauer der nach bisherigem Recht bestellten Schulkommissionen der Heilpädagogischen Tagesschulen Innerschwyz und Ausserschwyz endet per 31. Juli 2006.
+
+###### § 22 Aufhebung und Änderung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^3] und die Verordnung über die Verteilung der Kosten der Sonderschulung vom 21. April 1998[^4] aufgehoben.
+
+<sup>2</sup> Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002[^5] wird wie folgt geändert:
+
+| § 8a | Weiterbildung |
+|---|---|
+
+<sup>1</sup> Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage Weiterbildung pro Jahr zu besuchen.
+
+<sup>2</sup> Im Rahmen der Weiterbildung richtet der Kanton pro Kurstag und teilnehmende Lehrperson einen Beitrag aus. Deckt dieser die Kurskosten nicht, hat die Lehrperson die Mehrkosten zu übernehmen.
+
+<sup>3</sup> Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse und der Intensivweiterbildung trägt der Kanton.
+
+<sup>4</sup> Die Kursspesen tragen die teilnehmenden Lehrpersonen.
+
+| § 8b | Zusatzausbildung |
+|---|---|
 
 <sup>1</sup> Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
 
-<sup>2</sup> An Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, beteiligt sich der Kanton zu höchstens einem Drittel.
+<sup>2</sup> An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
 
-<sup>3</sup> Die Beiträge können davon abhängig gemacht werden, dass auch der Schulträger gleich hohe Beiträge leistet.
+###### § 23 Veröffentlichung, Inkrafttreten
 
-###### § 5 e) Auftragsurlaub (§ 54 der Verordnung)
+<sup>1</sup> Dieser Beschluss tritt am 1. August 2006[^6] in Kraft.
 
-<sup>1</sup> Lehrkräften, denen der Schulträger einen Auftragsurlaub gewährt, richtet der Kanton die Besoldung ganz aus, wenn das Erziehungsdepartement den Schulträger zur Gewährung des Urlaubs veranlasst hat und dieser ausschliesslich im Interesse des Kantons liegt.
+<sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Einen vom Regierungsrat festzusetzenden Anteil übernimmt der Kanton, wenn der Auftrag teilweise im Interesse des Kantons liegt und das Erziehungsdepartement den Urlaub genehmigt hat.
-
-<sup>3</sup> Der Erziehungsrat kann Weisungen über die Voraussetzungen des Auftragsurlaubs erlassen.
-
-###### § 6 4. Schülertransporte und -verpflegung (§ 5 der Verordnung)
-
-Der Erziehungsrat kann nach Anhören der Schulträger Weisungen über die Schülertransporte sowie über die Verpflegung und Betreuung der Schüler während der Mittagszeit erlassen.
-
-###### § 7 5. Gesundheitspflege – a) Vorsorge (§ 19 Abs. 1 der Verordnung)
-
-<sup>1</sup> Die Schulräte in Verbindung mit den Schulärzten, die Schulinspektoren und die Lehrer überwachen die sanitarischen Verhältnisse in den Schulen, beobachten den Gesundheitszustand der Schüler und veranlassen die nötigen Massnahmen.
-
-<sup>2</sup> Durch geeignete Schuleinrichtungen und Massnahmen der Lehrer wird für eine gesundheitlich zweckmässige Körperhaltung gesorgt.
-
-###### § 8 b) Schulärztlicher Dienst
-
-<sup>1</sup> Die Schulkinder sind während der obligatorischen Schulpflicht periodisch ärztlich zu untersuchen.
-
-<sup>2</sup> Zeigt sich bei einem Kinde mangelhafte körperliche oder geistige Entwicklung oder Verwahrlosung, so trifft der Schulrat mit den zuständigen Spezialdiensten die erforderlichen Massnahmen.
-
-<sup>3</sup> Die Kosten des schulärztlichen Dienstes übernimmt der Schulträger. Die Kosten einer Heilbehandlung trägt, wer zum Unterhalt oder zur Unterstützung des Kindes verpflichtet ist; Beiträge unter besonderen Titeln bleiben vorbehalten.
-
-###### § 9[^8] c) Schulzahnärztlicher Dienst
-
-<sup>1</sup> Zur Vorbeugung gegen Zahnkrankheiten wird für alle Kinder der Volksschulen ein schulzahnärztlicher Dienst eingerichtet.
-
-<sup>2</sup> Um der Zahnkaries zu begegnen, ordnet das zuständige Departement für die Schüler in den Kindergärten und in allen Schulklassen geeignete prophylaktische Massnahmen an.
-
-<sup>3</sup> Die Schulträger übernehmen die Kosten des schulzahnärztlichen Dienstes. Für die Kosten der Heilbehandlung gilt § 8 Abs. 3 dieses Beschlusses.
-
-###### § 10 d) Weitere Weisungen
-
-<sup>1</sup> Der Erziehungsrat erlässt im Einvernehmen mit dem für das Gesundheitswesen zuständigen Departement Weisungen über die Gesundheitsvorsorge, Massnahmen bei ansteckenden Krankheiten, den schulärztlichen und schulzahnärztlichen Dienst und die Pflichten und Befugnisse der Schulbehörden und der Lehrer auf diesem Gebiete.
-
-<sup>2</sup> Die allgemeinen gesundheitspolizeilichen Vorschriften bleiben vorbehalten.
-
-###### § 11 6. Schulpsychologischer Dienst (§ 19 Abs. 2 und 3 der Verordnung)
-
-<sup>1</sup> Der Regierungsrat wählt den Leiter und das Personal des Schulpsychologischen Dienstes.
-
-<sup>2</sup> Der Erziehungsrat regelt die Aufgaben dieses Dienstes.
-
-###### § 12 7. Unentgeltliche Lehrmittel (§ 4 Abs. 2 der Verordnung)
-
-<sup>1</sup> In das vom Erziehungsrat gemäss § 22 der Verordnung zu erlassende Verzeichnis der Lehrmittel dürfen nur solche aufgenommen werden, deren Verwendung für die Erreichung des Lehrzweckes unentbehrlich ist.
-
-<sup>2</sup> Dieser Grundsatz gilt auch für die unentgeltlich abzugebenden Verbrauchsmaterialien.
-
-###### § 13 8. Auswärtiger Schulbesuch (§ 33 Abs. 2 der Verordnung)
-
-Das kostendeckende Schulgeld für auswärtigen Schulbesuch entspricht dem Betrag, den der Schulträger des effektiven Schulortes im Vorjahr für jeden Schüler der betreffenden Schulart nach Abzug der Kantonsbeiträge aufzuwenden hatte. Die Kosten für die Verzinsung und Amortisation von Schulbauten fallen ausser Betracht.
-
-###### § 14 9. Schülerversicherung (§ 38 der Verordnung)
-
-<sup>1</sup> Der Gemeinderat, der Bezirksrat und der Regierungsrat schliessen für die ihnen unterstehenden Schulen Kollektivversicherungen gegen Unfallfolgen im Sinne der Verordnung ab.
-
-<sup>2</sup> Die Kollektivversicherung umfasst alle Schüler, die nicht nachweisen, dass sie bereits anderweitig genügend versichert sind.
-
-###### § 15[^9] 10. Oberstufenschule (§ 13 Abs. 2 der Verordnung)
-
-<sup>1</sup> Es werden folgende Oberstufenschulen geführt:
-
-- a) im Bezirk Schwyz: Schwyz, Oberarth, Ingenbohl, Muotathal, Steinen und Unteriberg
-- b) im Bezirk Gersau: die erste und zweite Klasse der Real- und Sekundarschule
-- c) im Bezirk March: Lachen, Siebnen und Buttikon-Hügelacher
-- d) im Bezirk Einsiedeln: Einsiedeln
-- e) im Bezirk Küssnacht: Küssnacht
-- f) im Bezirk Höfe: Wollerau und Freienbach
-
-<sup>2</sup> Bei ausgewiesenem Bedürfnis kann, unter Berücksichtigung des Verfahrens nach § 13 der Verordnung über die Volksschulen, der Regierungsrat weitere Schulorte festlegen.
-
-<sup>3</sup> Der Erziehungsrat legt für die einzelnen Oberstufenschulen die Einzugsgebiete fest.
-
-###### § 16[^10] Kleinklasse (§ 14 der Verordnung)
-
-Der Erziehungsrat regelt die Organisation und die Gestaltung der Kleinklasse sowie die Pflicht zum Besuch dieses Schultyps.
-
-###### § 17 12. Sonderschule (§ 16 Abs. 2 der Verordnung)
-
-Der Kanton führt je eine Sonderschule in Schwyz (Sonderschule lnnerschwyz) und in Freienbach (Sonderschule Ausserschwyz).
-
-###### § 18[^11]
-
-###### § 19[^12] 14. Veröffentlichung, Inkrafttreten
-
-<sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-
-<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^13]
-
-[^1]: GS 16-375 mit Änderungen vom 8. September 1975 (GS 16-693), vom 2. November 1976 (GS 16-806), vom 29. Mai 1978 (GS 17-67), vom 27. November 1978 (GS 17-108), vom 5. Februar 1985 (GS 17-534), vom 19. Mai 1987 (GS 17-671), vom 26. März 1991, vom 22. Dezember 1998 (GS 19-355), vom 4. Juli 2000 (GS 19-632) und vom 10. Dezember 2002 (VVzPBV Volksschullehrpersonen, Abl 2002 2107).
+[^1]: GS 21-69.
 [^2]: SRSZ 611.210.
-[^3]: Aufgehoben am 19. Mai 1987.
-[^4]: Fassung vom 10. Dezember 2002 (Abs. 1 und 2 aufgehoben).
-[^5]: Fassung vom 4. Juli 2000.
-[^6]: Fassung vom 10. Dezember 2002.
-[^7]: Fassung vom 10. Dezember 2002.
-[^8]: Abs. 1 in der Fassung vom 19. Mai 1987, Abs. 2 in der Fassung vom 29. Mai 1978 und Abs. 3 in der Fassung vom 4. Juli 2000.
-[^9]: Abs. 1 Bst. a, b, d, e und f in der Fassung vom 2. November 1976 und Bst. c in der Fassung vom 22. Dezember 1998.
-[^10]: Fassung vom 4. Juli 2000.
-[^11]: Aufgehoben am 19. Mai 1987.
-[^12]: Unveränderter Text des bisherigen § 18.
-[^13]: In Kraft getreten am 22. Februar 1974 (GS 16-375); die Änderungen vom 8. September 1975, vom 2. November 1976 und vom 29. Mai 1978 mit der Veröffentlichung (am 3. Oktober 1975 bzw. 26. November 1976 bzw. 28. Juli 1978), vom 27. November 1978 am 1. Januar 1979, vom 26. März 1991 am 1. August 1991, vom 22. Dezember 1998 am 8. Januar 1999, vom 4. Juli 2000 am 1. August 2000 (Abl 2000 1002) und vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2116).
+[^3]: GS 16-375.
+[^4]: GS 19-304.
+[^5]: GS 20-319.
+[^6]: Abl 2006 1064.
