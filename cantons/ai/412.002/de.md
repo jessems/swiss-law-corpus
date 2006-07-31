@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.002"
 title: "Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell"
 lang: "de"
-version: "2003-09-09"
-source: "https://www.lexfind.ch/tolv/187593/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/187592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1452"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 463.5
@@ -18,10 +18,12 @@ Weisung des Erziehungsdepartements
 über die Kostentragung für Leistungen
 am Gymnasium Appenzell
 vom 25. Mai 19991
+
 Das Erziehungsdepartement des Kantons Appenzell I. Rh.,
 in Ausführung von Art. 35 und Art. 37 der Gymnasialverordnung vom 30. November
 1998,
 erlässt folgende Weisung:
+
 I. Kosten der Schule
 
 Art. 1
@@ -53,10 +55,11 @@ Für Schüler der 3. - 6. Gymnasialklasse mit Wohnsitz im Kanton Appenzell A.Rh.
 trägt der Kanton Appenzell A.Rh. ein Schulgeld von Fr. 13’000.— pro Schüler und
 Jahr gemäss der Vereinbarung der Kantone Appenzell Ausserrhoden und Appenzell
 Innerrhoden sowie des Vereins "Schweizerische Kapuziner-Provinz" über die Zusammenarbeit im Mittelschulbereich vom 18. Dezember 1995.
-1 Mit Revisionen vom 20. Februar 2002 und 9. September 2003.
+
+1 Mit Revisionen vom 20. Februar 2002, 9. September 2003 und 1. März 2006.
 2 Neue Fassung (Abs. 1) durch Beschluss des Erziehungsdepartementes vom 20. Februar 2002.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 463.5
 
@@ -86,8 +89,7 @@ Kanton und der Trägerschaft des Internats im Rahmen des Internatsauftrages gere
 2
 
 Das Gymnasium St. Antonius erhebt einen Beitrag von rund 60% des Kostgeldes
-bei den die Mittagsverpflegung im Gymnasium St. Antonius einnehmenden Schülern,
-bzw. deren Eltern oder Inhabern der elterlichen Gewalt.
+bei den die Mittagsverpflegung im Gymnasium St. Antonius einnehmenden Schülern, bzw. deren Eltern oder Inhabern der elterlichen Gewalt.
 3
 
 Bei Schülern der 1. - 3. Gymnasialklasse mit Wohnsitz im Kanton Appenzell I.Rh.
@@ -95,23 +97,32 @@ tragen die Schulgemeinden des entsprechenden Wohnsitzes einen Beitrag von 2/3
 des Kostgeldes, die Eltern einen Beitrag von 1/3 des Kostgeldes.
 IV. Übrige Kosten
 
-Art. 7
-Pro Freifach, Schüler und Jahr wird ein Kursgeld von Fr. 75.— beim Schüler erhoben.
-Art. 8
-Die Kosten von Ausflügen, Exkursionen, Sporttagen und dergleichen sind durch die
-Schüler, bzw. deren Eltern oder deren Inhaber der elterlichen Gewalt zu tragen.
+Art. 71
+1
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Ab dem 4. Schuljahr wird pro Freifach, Schüler und Semester ein Kursgeld von Fr.
+50.-- beim Schüler bzw. dessen Inhabern der elterlichen Sorge erhoben.
+2
+
+Prüfungsgebühren für Sprachfächer (wie z.B. DELF etc.) gehen ab dem 4. Schuljahr zu Lasten der Inhaber der elterlichen Sorge.
+
+1 Neue Fassung durch Beschluss des Erziehungsdepartementes vom 1. März 2006 (Inkrafttreten: 1.
+August 2006).
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 463.5
 
+Art. 8
+Die Kosten von Ausflügen, Exkursionen, Sporttagen und dergleichen sind durch die
+Schüler, bzw. deren Eltern oder deren Inhaber der elterlichen Gewalt zu tragen.
 Art. 9
 Die Überwälzung der Kosten für die Lehrmittel wird durch die Landesschulkommission geregelt.
 Art. 10
 Diese Weisung tritt auf den 1. August 1999 in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 463.5
 
