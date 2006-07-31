@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.100"
 title: "Gesetz über die Mittelschulen im Kanton Schwyz"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/84579/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17136"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1[^3]
 
-Der Kanton ist Träger der Mittelschulen in Rickenbach, in Schwyz, in Pfäffikon und in Nuolen.
+Der Kanton ist Träger der Mittelschulen in Schwyz, in Pfäffikon und Nuolen.
 
 ###### § 2[^4]
 
@@ -62,10 +62,10 @@ Für Neubauten und wertvermehrende Umbauten sind, unter Vorbehalt von § 5 diese
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^7] in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 16-130 mit Änderungen vom 29. Juni 1995 (Abl 1995 1495, 1496).
-[^2]: Angenommen in der Volksabstimmung vom 4. Juni 1972 mit 9971 Ja gegen 4242 Nein (Abl 1972 590).
-[^3]: Fassung vom 29. Juni 1995; in Kraft getreten am 1. Januar 1996 (Abl 1996 31).
+[^1]: GS 16-130 mit Änderungen vom 29. Juni 1995 (GS 19-46 und GS 19-47) und vom 12. September 2001 (PHZ-Verordnung, GS 20-169).
+[^2]: Angenommen in der Volksabstimmung vom 4. Juni 1972 mit 9971 Ja gegen 4242 Nein (Abl 1972 590); Änderungen vom 29. Juni 1995 sind in der Volksabstimmung vom 17. Dezember 1995 mit 14 421 Ja gegen 7310 Nein (Kollegium Nuolen) und mit 10 878 Ja gegen 9358 Nein (Abschaffung Mehrkostenausgleich) angenommen worden.
+[^3]: Fassung vom 12. September 2001.
 [^4]: Buchstabe b am 29. Juni 1995 aufgehoben; bisheriger Buchstabe c wird zu Buchstabe b.
-[^5]: Abs. 3 neu eingefügt am 29. Juni 1995; in Kraft getreten am 1. Januar 1996 (Abl 1996 31).
+[^5]: Abs. 3 neu eingefügt am 29. Juni 1995.
 [^6]: Aufgehoben am 29. Juni 1995.
-[^7]: 24. Juli 1972 (GS 16-131).
+[^7]: 24. Juli 1972 (GS 16-131); Änderungen vom 29. Juni 1995 sind am 1. Januar 1996 (Abl 1996 31) und vom 12. September 2001 am 1. August 2006 (Abl 2001 1908) in Kraft getreten.
