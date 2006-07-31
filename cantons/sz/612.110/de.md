@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/84825/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ b) Anstellungsbehörde
 Anstellungsbehörde ist:
 a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde
 Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 1
 
@@ -205,7 +205,7 @@ wegen Krankheit oder Unfall.
 2
 Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfrist
 bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
-SRSZ 1.2.2005
+SRSZ 1.2.2007
 
 3
 
@@ -234,8 +234,7 @@ a) Zeitpunkt
 Die Lehrpersonen können sich nach Vollendung des 59. Altersjahres unter
 Einhaltung der Kündigungsfrist jeweils auf Ende eines Semesters vorzeitig pensionieren lassen.
 2
-Die Anstellungsbehörde kann eine Lehrperson nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand
-versetzen.
+Die Anstellungsbehörde kann eine Lehrperson nach Vollendung des 63. Altersjahres und im gegenseitigen Einvernehmen in den vorzeitigen Ruhestand versetzen.
 § 17
 
 4
@@ -277,8 +276,7 @@ Abfindung und Entschädigung
 
 1
 
-Wird ein Arbeitsverhältnis auf Veranlassung der Anstellungsbehörde im gegenseitigen Einvernehmen beendigt, wird eine Lehrperson vorzeitig in den Ruhestand versetzt oder kann einer Lehrperson bei einer Verminderung der Lehrerstellen keine andere zumutbare Stelle angeboten oder bei einem benachbarten
-Schulträger vermittelt werden, erhält die betroffene Lehrperson eine Abfindung.
+Wird ein Arbeitsverhältnis auf Veranlassung der Anstellungsbehörde im gegenseitigen Einvernehmen beendigt, wird eine Lehrperson vorzeitig in den Ruhestand versetzt oder kann einer Lehrperson bei einer Verminderung der Lehrerstellen keine andere zumutbare Stelle angeboten oder bei einem benachbarten Schulträger vermittelt werden, erhält die betroffene Lehrperson eine Abfindung.
 2
 Die Abfindung entspricht höchstens dem letzten Jahreslohn und wird von der
 Anstellungsbehörde nach den Umständen des Einzelfalles festgesetzt. Berücksichtigt werden das Alter, die Dienstjahre und die persönlichen Verhältnisse der
@@ -291,11 +289,13 @@ betroffene Lehrperson Anspruch auf eine Abfindung nach Abs. 2 und auf eine
 zusätzliche Entschädigung, die höchstens dem letzten halben Jahreslohn entspricht.
 
 III. Rechte und Pflichten
+
 § 20
 
 Besoldung und Versicherung
 
 Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen Folgen von Arbeitslosigkeit, Unfall, Invalidität, Alter und Tod versichert.
+
 § 21
 
 Ferien
@@ -321,6 +321,11 @@ Während des besoldeten Urlaubes ist ein bestimmter Auftrag im Interesse der
 Volksschulen oder des Schulträgers zu erfüllen.
 3
 In den Vollzugserlassen werden die Zuständigkeit für die Gewährung von Urlaub, der besoldete Kurzurlaub für persönliche Anlässe sowie der Mutterschaftsurlaub geregelt.
+SRSZ 1.2.2007
+
+5
+
+612.110
 § 23
 
 Organisationen, Mitwirkung
@@ -328,14 +333,7 @@ Organisationen, Mitwirkung
 1
 
 Die Verbandsfreiheit ist gewährleistet. Lehrpersonen können namentlich Organisationen gründen und ihnen angehören.
-
-SRSZ 1.2.2005
-
-5
-
-612.110
 2
-
 Die Lehrerorganisationen und die einzelnen Lehrpersonen haben das Recht, in
 schulischen Angelegenheiten Vorschläge zu machen.
 3
@@ -365,7 +363,10 @@ Die Angaben haben sich auf die Art und Dauer des Arbeitsverhältnisses zu
 beschränken, wenn es die Lehrperson verlangt.
 § 26
 
+5
+
 Weiterbildung
+a) Grundsatz
 
 1
 
@@ -373,6 +374,53 @@ Die Lehrperson hat Anspruch auf Weiterbildung und ist verpflichtet, regelmässig
 2
 Obligatorische Weiterbildung kann vom Erziehungsrat, vom Schulrat oder vom
 Inspektorat angeordnet werden.
+§ 26a
+
+6
+
+b) Begriffe
+
+1
+
+Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der
+Schulleitungen, Lehrpersonen und Schuleinheiten. Sie trägt zur Optimierung der
+Unterrichts- und Schulqualität bei.
+2
+Mit einer Zusatzausbildung erwerben Lehrkräfte zusätzliche berufliche Qualifikationen.
+3
+Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine
+Intensivweiterbildung gewähren.
+§ 26b
+1
+
+7
+
+c) Finanzierung
+
+An die Kurskosten der Lehrerweiterbildung und der Intensivweiterbildung leistet der Kanton Beiträge.
+
+6
+
+612.110
+2
+
+Der Regierungsrat kann an die Kosten der Zusatzausbildung der Lehrpersonen
+Kantonsbeiträge ausrichten.
+3
+Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
+§ 26c
+
+8
+
+d) Auftragsurlaub
+
+1
+
+Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
+2
+Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
+
 § 27
 
 Beratung
@@ -383,11 +431,13 @@ Der Kanton sorgt für ein professionelles Beratungsangebot im schulischpädagogi
 kann.
 2
 Die Beratung kann vom Schulrat angeordnet werden.
+
 § 28
-1
 
 Aufgaben
 a) Auftrag
+
+1
 
 Die Lehrpersonen erfüllen einen schulischen Gesamtauftrag, der durch die
 Bildungsziele, die Gesetzgebung der Volksschulen und die Leitideen des Schulträgers umschrieben wird.
@@ -398,19 +448,17 @@ Erziehung und leiten die Lernenden zu verantwortungsbewusstem und selbstständig
 3
 Die Lehrpersonen unterstützen sich gegenseitig bei der Aufgabenerfüllung,
 arbeiten zusammen, beteiligen sich am Schulleben und wirken an der Schulentwicklung mit.
-6
-
-612.110
 4
-
 Die Lehrpersonen arbeiten mit den Erziehungsberechtigten, Schulbehörden,
 Schulleitungen und Spezialdiensten zusammen. Sie unterstehen im Rahmen der
 Gesetzgebung dem Weisungsrecht der Vorgesetzten.
+
 § 29
 
 b) Arbeitszeit
 
 Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpersonen in den Vollzugserlassen.
+
 § 30
 
 c) Zusatzaufgaben
@@ -418,7 +466,13 @@ c) Zusatzaufgaben
 1
 
 Die Lehrpersonen sind verpflichtet, ausnahmsweise und in zumutbarem Ausmass Zusatzlektionen zu übernehmen. In den Vollzugserlassen werden die Kompensation und die Vergütung der Zusatzlektionen geregelt.
+SRSZ 1.2.2007
+
+7
+
+612.110
 2
+
 Die Lehrpersonen haben nach Anordnung des Schulrates Spezialaufgaben zu
 übernehmen. Deren Abgeltung regelt der Schulträger.
 § 31
@@ -462,11 +516,6 @@ ihrer Aufgabenerfüllung Geschenke oder andere Vorteile zu fordern, anzunehmen
 oder versprechen zu lassen.
 2
 Ausgenommen sind Höflichkeitsgeschenke von geringem Wert.
-SRSZ 1.2.2005
-
-7
-
-612.110
 § 34
 
 Verweis
@@ -479,13 +528,18 @@ aussprechen.
 Der Verweis erfolgt mündlich nach Abklärung des Sachverhaltes und Anhörung
 der betroffenen Lehrperson. Der Verweis ist zusammen mit der Stellungnahme
 der Lehrperson zu protokollieren.
+
 IV. Besoldung
 § 35
 1
 
+8
+
 Jahreslohn
 
 Der Jahreslohn der vollbeschäftigten Lehrpersonen beträgt:
+
+612.110
 Minimum in Fr.
 
 Maximum in Fr.
@@ -546,6 +600,7 @@ ein. Massgebend für die Einreihung sind die vom Regierungsrat
 nach der Art und Dauer der
 Ausbildung sowie der Funktion
 festzulegenden Richtpositionen.
+
 2
 
 Der Regierungsrat regelt die Besoldung der Stellvertretungen sowie die Zulagen
@@ -553,12 +608,9 @@ für Lehrpersonen, die Schulleitungsaufgaben übernehmen und die mehrklassige
 Abteilungen unterrichten.
 3
 Die Lohnansätze gemäss Absatz 1 entsprechen dem Landesindex der Konsumentenpreise von 148.9 Punkten (Basisindex Dezember 1982 = 100).
-8
-
-612.110
 § 36
 
-5
+9
 
 Lohnanstieg
 
@@ -571,6 +623,12 @@ Der Lohnanstieg erfolgt auf den 1. Januar des jeweiligen Dienstjahres.
 Wenn es eine insgesamt ungünstige Entwicklung der Finanzhaushalte der
 Schulträger erfordert, kann der Regierungsrat den Lohnanstieg nach Absatz 1
 vorübergehend aussetzen und zu diesem Zweck bestimmen, dass das betreffende Jahr nicht als Dienstjahr gemäss §§ 36 und 38 Abs. 3 angerechnet wird.
+
+SRSZ 1.2.2007
+
+9
+
+612.110
 § 37
 
 Dienstjahr
@@ -583,7 +641,7 @@ des Eintrittsjahres unabhängig vom Eintrittsdatum.
 Ab dem zweiten Dienstjahr entspricht ein Dienstjahr einem Kalenderjahr.
 § 38
 
-6
+10
 
 Einreihung
 
@@ -624,16 +682,10 @@ darf.
 Ist der entsprechende Voranschlagskredit bewilligt, kann der Schulrat jenen
 Lehrpersonen, die sich durch aussergewöhnlich gute Leistungen auszeichnen,
 eine Spontanhonorierung ausrichten.
-SRSZ 1.2.2005
-
-9
-
-612.110
 § 42
+1
 
 Treueprämie
-
-1
 
 Wenn eine Lehrperson ihr zehntes Anstellungsjahr beim gleichen Schulträger
 erfüllt, wird ihr im Erfüllungsmonat eine Treueprämie von 3 Prozent des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren
@@ -642,6 +694,9 @@ wird ihr eine jeweils um 1 Prozent höhere Treueprämie ausgerichtet.
 Endet das Arbeitsverhältnis einer anspruchsberechtigten Lehrperson während
 einer Fünfjahresperiode nach Abs. 1 zufolge Erreichen der Altersgrenze, Arbeitsunfähigkeit oder Aufhebung der Stelle, so wird ihr die nächstfällige Treueprämie
 anteilmässig ausgerichtet.
+10
+
+612.110
 § 43
 
 Sozialzulagen
@@ -677,28 +732,18 @@ Die Schulträger kommen für den Besoldungsaufwand ihrer Lehrpersonen und
 Stellvertretungen, für die Versicherungsbeiträge der Arbeitgeber sowie für die
 Überbrückungsrente bei vorzeitiger Pensionierung auf.
 § 47
-1
+
+11
 
 Kantonsbeiträge
-a) im Allgemeinen
 
-Der Kanton richtet den Schulträgern einen Beitrag von 20 Prozent an die Besoldung ihrer Lehrpersonen aus.
-10
-
-612.110
-2
-
-Die Beitragsleistung nach §§ 47 und 48 setzt voraus, dass die Schulträger die
-Personal- und Besoldungsvorschriften für die Volksschullehrpersonen einhalten
-und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort
-nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat
-kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen
-nicht eingehalten werden.
+Die Beitragsleistung nach der Verordnung über die Volksschule setzt voraus,
+dass die Schulträger diese Verordnung einhalten und die Anstellungsverträge mit
+den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen
+Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
 § 48
 
-b) für die Berufsvorbereitungsschule
-
-Die Schulträger erhalten an die Besoldung von Lehrpersonen, die in der Berufsvorbereitungsschule Unterricht erteilen, einen Beitrag von 50 Prozent.
+12
 
 VI. Rechtsschutz
 § 49
@@ -710,13 +755,20 @@ Verwaltungsgerichtliche Klage
 Das Verwaltungsgericht entscheidet im Klageverfahren über die Verletzung von
 gesetzlichen oder vertraglichen Pflichten aus dem Arbeitsverhältnis zwischen
 den Schulträgern und den Lehrpersonen und Stellvertretungen.
+
+SRSZ 1.2.2007
+
+11
+
+612.110
 2
+
 Bevor die Klage beim Verwaltungsgericht eingereicht wird, hat die klagende
 Partei der beklagten Partei ihre Forderung schriftlich anzumelden. Die beklagte
 Partei hat dazu innert 60 Tagen Stellung zu nehmen. Das Verwaltungsgericht
 tritt auf die Klage nur ein, wenn dieses Vorverfahren durchgeführt oder auf seine
 Veranlassung nachgeholt wurde und wenn die beklagte Partei die Forderung
-nicht anerkannt.
+nicht anerkennt.
 3
 Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien keine Kosten auferlegt.
 4
@@ -741,22 +793,18 @@ Die Schulträger reihen ihre Lehrpersonen mit dem Inkrafttreten dieser Verordnun
 Ist die Jahresbesoldung nach neuem Recht geringer als nach altem Recht, wird
 der Besitzstand des Jahres 2002 (Grundgehalt, Jahreszulage, Dienstalterszulagen, Teuerungszulage) garantiert. Der nach altem Recht berechnete Betrag wird
 so lange ausgerichtet, bis die Besoldung nach neuem Recht höher ist.
-SRSZ 1.2.2005
 
-11
-
-612.110
 § 52
 
 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Besoldung der
-7
+13
 Lehrkräfte an den Volksschulen vom 20. November 1968 aufgehoben.
 § 53
 
 Änderung bisherigen Rechts
-8
+14
 
 a) Die Verordnung vom 25. Januar 1973 über die Volksschulen wird wie folgt
 geändert:
@@ -770,8 +818,13 @@ besonderen Erlass geregelt.
 Der Erziehungsrat kann einem Bewerber, der über keinen anerkannten Ausbildungsabschluss verfügt, ausnahmsweise eine Lehrbewilligung erteilen, sofern
 eine genügende Ausbildung nachgewiesen wird.
 Abs. 2 und 3 werden aufgehoben.
+12
+
+612.110
+
 § 41
 3. Verbot der Lehrtätigkeit
+1
 Der Erziehungsrat kann Lehrern, die ihre Verpflichtungen in schwer wiegender
 Weise missachtet, sich grober Verfehlungen schuldig gemacht oder sich den
 Anforderungen ihres Berufs nicht gewachsen gezeigt haben, die Lehrtätigkeit an
@@ -783,8 +836,6 @@ Strafgesetzbuches untersagt werden.
 Auf Gesuch hin kann der Erziehungsrat dem Lehrer die Lehrtätigkeit wieder
 bewilligen, wenn dieser glaubhaft macht, dass die Ursachen entfallen sind, die
 zum Verbot der Lehrtätigkeit geführt haben.
-1
-
 §§ 42 – 48 werden aufgehoben
 § 49
 
@@ -801,16 +852,10 @@ Intensivweiterbildung gewähren.
 Abs. 4 - 5 werden aufgehoben.
 § 50
 b) Finanzierung
+1
 Die Kurskosten der obligatorischen Lehrerweiterbildung und der Intensivweiterbildung trägt der Kanton. An die Kurskosten der freiwilligen Weiterbildung
 der Lehrer leistet der Kanton Beiträge. Die Kursspesen tragen die Teilnehmer.
-
-1
-
-12
-
-612.110
 2
-
 Der Regierungsrat kann an die Kosten der Zusatzausbildung der Lehrer Kantonsbeiträge ausrichten.
 3
 Im Übrigen regelt der Erziehungsrat die Einzelheiten der Weiter- und Zusatzausbildung.
@@ -824,7 +869,6 @@ Die Besoldung während des Urlaubs geht zu Lasten des Auftraggebers.
 § 56 Abs. 2
 Er stellt die Lehrer und das übrige Personal der Schule an, soweit die Anstellungskompetenz nicht dem Schulrat oder der Schulleitung übertragen worden
 ist.
-
 2
 
 § 59 Abs. 2
@@ -832,8 +876,13 @@ Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilunge
 Organ des Schulträgers zugewiesen sind.
 2
 
+SRSZ 1.2.2007
+
+13
+
+612.110
 b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden
-9
+15
 und Bezirke wird wie folgt geändert:
 
 § 60
@@ -853,46 +902,51 @@ Referendum, Vollzug
 
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
+2
 Sie wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt.
-2
-
 § 55
 
 Inkrafttreten
-10
+16
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 1
 
-Abl 2002 1091 mit Änderungen vom 19. Mai 2004 (PensionskassenV, Abl 2004 874) und vom
-24. Juni 2004 (Abl 2004 1116)..
+GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni
+2004 (GS 20-575) und vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b).
 2
 SRSZ 100.000.
-
-SRSZ 1.2.2005
-
-13
-
-612.110
 3
-
 Abs. 1 in der Fassung vom 19. Mai 2004.
+4
 Fassung vom 19. Mai 2003.
 5
-Abs. 3 neu eingefügt am 24. Juni 2004.
+Überschrift in der Fassung vom 19. Oktober 2005.
 6
-Abs. 4 neu eingefügt am 24. Juni 2004.
+Neu eingefügt am 19. Oktober 2005.
 7
-GS 15-559.
+Neu eingefügt am 19. Oktober 2005.
 8
-SRSZ 611.210.
+Neu eingefügt am 19. Oktober 2005.
 9
-SRSZ 152.100.
+Abs. 3 neu eingefügt am 24. Juni 2004.
 10
-Abl 2002 2118; Änderung vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar
-2005 (Abl 2004 1418, 1530) in Kraft getreten.
-4
+Abs. 4 neu eingefügt am 24. Juni 2004.
+11
+Fassung vom 19. Oktober 2005.
+12
+Aufgehoben am 19. Oktober 2005.
+13
+GS 15-559.
+14
+SRSZ 611.210.
+15
+SRSZ 152.100.
+16
+Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 sind am 1. Januar
+2005 (Abl 2004 1418, 1530) und vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058)
+in Kraft getreten.
 
 14
