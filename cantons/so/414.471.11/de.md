@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.11"
 title: "Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/77360/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/77362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15521"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die Erteilung der
 Maturität an den Maturitätsschulen des
 Kantons Solothurn
 (Maturitätsverordnung)
-RRB Nr. 2004/1015 vom 10. Mai 2004
+RRB Nr. 2004/1015 vom 10. Mai 2004 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -340,7 +340,9 @@ Ist die Maturitätsnote im Fach Naturwissenschaften ungenügend, kann
 der Kandidat oder die Kandidatin eine Nachprüfung absolvieren. Die Maturitätsnote ergibt sich aus der Note dieser Nachprüfung und der Erfahrungsnote im Fach Naturwissenschaften.
 
 III. Übergangs- und Schlussbestimmungen
-§ 26. Inkrafttreten
+1
+
+§ 26. Inkrafttreten )
 1
 Diese Verordnung tritt am 1. August 2004 in Kraft.
 2
@@ -352,6 +354,14 @@ erstmals auf die Maturitätsprüfungen (Vormatura) 2005 angewendet.
 § 11, Buchstabe c und § 12, Absatz 1, Buchstaben b und c sowie Absatz 3
 und 4 werden erstmals auf die Maturität 2006 angewendet.
 
+________________
+1
+
+)
+
+Inkrafttreten der Änderungen vom:
+- 25. April 2006 am 1. August 2006.
+
 7
 
 414.471.11
@@ -361,6 +371,11 @@ die Verordnung über die Erteilung der Maturität an den Maturitätsschulen
 1
 des Kantons Solothurn (Maturitätsverordnung) vom 17. März 1998 ) sind
 aufgehoben.
+2
+
+§ 28. ) Schulversuche
+Das Departement kann im Rahmen von befristeten Schulversuchen von
+den Bestimmungen dieser Verordnung abweichen.
 Die Einspruchsfrist ist am 15. Juli 2004 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 30. Juli 2004.
 
@@ -368,7 +383,11 @@ ________________
 1
 
 )
+)
+
+2
 
 8
 
 GS 94, 430 (BGS 414.471.11).
+§ 28 angefügt am 25. April 2006.
