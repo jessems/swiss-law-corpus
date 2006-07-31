@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.255"
 title: "Ordonnance sur la maturité professionnelle"
 lang: "fr"
-version: "2000-03-01"
-source: "https://www.lexfind.ch/tolv/46489/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/46493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8718"
 format: "pdf"
 ---
@@ -53,14 +53,15 @@ Terminologie
 
 Art. 2 Les termes désignant des personnes s’appliquent indistinctement aux
 hommes et aux femmes.
-
 1
 
 413.255
+
 Orientations
 
-Art. 3 La maturité professionnelle est offerte dans les orientations technique
-et commerciale.
+Art. 36)
+La maturité professionnelle est offerte dans les orientations
+technique, commerciale et santé-social.
 
 Filières et
 établissements
@@ -77,25 +78,35 @@ commerciale
 
 2
 
+c) maturité
+professionnelle
+santé-social
+
+3
+
 Collaboration
 
 Art. 5 Dans toute la mesure du possible, les école et centres professionnels
 collaborent entre eux et coordonnent leurs activités pour l’application de la
 présente ordonnance.
 
-− au Centre professionnel de Delémont pendant la formation professionnelle
+au Centre professionnel de Delémont pendant la formation professionnelle
 de base (modèle intégratif);
-− au Centre professionnel de Porrentruy pendant la formation professionnelle
+au Centre professionnel de Porrentruy pendant la formation professionnelle
 de base pour l’école de métiers selon le modèle 3+1;
-− au Centre professionnel de Porrentruy après la formation professionnelle de
+au Centre professionnel de Porrentruy après la formation professionnelle de
 base dans le cadre d’une filière à plein temps.
 La maturité professionnelle commerciale est préparée :
-
-− à l’école professionnelle commerciale de Delémont et Porrentruy, pendant la
+à l’école professionnelle commerciale de Delémont et Porrentruy, pendant la
 formation professionnelle de base (modèle intégratif);
-− à l’école professionnelle commerciale de Delémont et Porrentruy, après la
+à l’école professionnelle commerciale de Delémont et Porrentruy, après la
 formation professionnelle de base dans le cadre d’une filière à plein temps
 ou en emploi.
+La maturité professionnelle santé-social est préparée :
+à l'Ecole de soins infirmiers de la République et Canton du Jura pendant la
+formation professionnelle de base (modèle intégratif);
+au Centre professionnel de Porrentruy après la formation professionnelle de
+base dans le cadre d'une filière à plein temps.7)
 
 SECTION 2 : Formation en cours d’apprentissage
 Durée
@@ -107,6 +118,11 @@ dispensés pendant la formation de base s’étendent sur six semestres.
 Ils débutent au premier semestre de l’apprentissage pour les professions de
 trois ans et au troisième semestre de l’apprentissage pour les professions de
 quatre ans.
+
+2
+
+413.255
+
 Organisation
 
 Art. 7 1 La formation dispensée pour la maturité professionnelle peut
@@ -117,11 +133,6 @@ b) compléter l’enseignement obligatoire (modèle additif).
 
 Si l’organisation de l’école le permet, la formation est conduite selon le
 modèle homogène.
-
-2
-
-413.255
-
 3
 
 En règle générale, les classes sont constituées en fonction des orientations
@@ -132,9 +143,9 @@ se justifie des points de vue thématique, pédagogique ou organisationnel.
 
 L’enseignement dispensé pour la maturité professionnelle peut remplacer
 l’enseignement obligatoire si les exigences retenues dans les programmescadres de l’enseignement préparant à la maturité professionnelle vont au-delà
-de celles de l’enseignement obligatoire. Dans les professions industrielles et
-artisanales, la branche "culture générale" est toujours remplacée par la
-formation de la maturité professionnelle.
+de celles de l’enseignement obligatoire. Dans les professions industrielles,
+artisanales et celles du domaine santé-social, la branche "culture générale"
+est toujours remplacée par la formation de la maturité professionnelle.6)
 5
 
 L’enseignement obligatoire est porté au compte de la formation de la
@@ -159,9 +170,14 @@ niveau d’exigences de celle-ci.
 
 La maturité professionnelle commerciale pendant la
 professionnelle de base est organisée selon le modèle homogène.
-Modèle additif
 
 formation
+
+3
+
+413.255
+
+Modèle additif
 
 Art. 9 1 Si la formation est organisée selon le modèle additif, l’enseignement
 donné dans les branches préparant à la maturité professionnelle vient
@@ -169,19 +185,16 @@ s’ajouter à l’enseignement obligatoire. La formation préparant à la matur
 professionnelle comprend au minimum 1 440 leçons.
 2
 
-La maturité professionnelle technique pendant la formation professionnelle
-de base est organisée selon le modèle additif.
+La maturité professionnelle dans les orientations technique et santé-social
+pendant la formation professionnelle de base est organisée selon le modèle
+additif.6)
+
 Réduction de la
 durée
 
 Art. 10 1 Les apprentis de l’école de métiers qui suivent la maturité
 professionnelle technique peuvent obtenir une réduction d’une année sur la
 durée de leur apprentissage.
-
-3
-
-413.255
-
 2
 
 Au terme de la troisième année d’apprentissage, ils subissent les examens
@@ -202,65 +215,59 @@ semestres à plein temps, sur quatre semestres en emploi.
 Etablissements
 de formation
 
-Art. 12 1 Le Centre professionnel de Porrentruy offre la filière de la maturité
-professionnelle technique destinée aux professionnels qualifiés. La formation
-est à plein temps.
+Art. 12 1 Le Centre professionnel de Porrentruy offre les filières des maturités
+professionnelles technique et santé-social destinées aux professionnels
+qualifiés. La formation est à plein temps.6)
 2
 
 L’Ecole professionnelle commerciale de Delémont et Porrentruy offre la
 filière de la maturité professionnelle commerciale destinée aux professionnels
 qualifiés. La formation peut être effectuée à plein temps ou en emploi.
-SECTION 4 : Admission
-Conditions
-d’admission :
-a) élèves de la
-scolarité
-obligatoire
-
-Art. 13 1 Sont admis aux cours de maturité professionnelle qui débutent au
-premier semestre de l’apprentissage les élèves qui suivent les cours à l’école
-secondaire :
-− au niveau A dans trois disciplines, pour lesquelles ils ont réalisé un total des
-notes de 12 points au moins;
-− au niveau A dans deux disciplines et au niveau B dans une discipline, pour
-lesquelles ils ont réalisé un total de 14 points et obtenu au moins la note 5 au
-niveau B;
-et qui ont réalisé une moyenne générale d’option suffisante et n’ont pas
-obtenu plus d’une note insuffisante dans l’ensemble des disciplines de base
-et des disciplines d’option.
 
 4
 
 413.255
 
+SECTION 4 : Admission
+Conditions
+d’admission :
+a) élèves de la
+scolarité
+obligatoire et
+apprentis6)
+
+Art. 136) 1 Sont admis aux cours de maturité professionnelle dispensés
+pendant la formation de base dès le début du premier ou du troisième
+semestre de l’apprentissage les élèves et les apprentis qui présentent le profil
+scolaire suivant :
+le niveau A dans trois disciplines, pour lesquelles ils ont réalisé un total des
+notes de 12 points au moins;
+le niveau A dans deux disciplines et le niveau B dans une discipline, pour
+lesquelles ils ont réalisé un total de 14 points et obtenu au moins la note 5 au
+niveau B;
+et qui ont réalisé une moyenne générale d’option suffisante et n’ont pas
+obtenu plus d’une note insuffisante dans l’ensemble des disciplines de base
+et des disciplines d’option.
 2
 
-Les élèves qui ne remplissent pas les conditions ci-dessus sont tenus de
-passer un examen de connaissances en français, allemand et mathématique.
-Les candidats à la maturité professionnelle commerciale passent en outre un
-examen dans la troisième langue (nationale ou non nationale). L’examen a
-lieu au plus tard lors de la dernière semaine d’enseignement avant les
-vacances d’été. Les école et centres professionnels organisent un examen de
-difficulté équivalente et veillent à une bonne coordination entre le contenu de
-l’examen et la matière des plans d’études des écoles secondaires.
-b) apprentis
-
+Les élèves et les apprentis qui ne remplissent pas les conditions ci-dessus
+sont tenus de passer un examen de connaissances en français, allemand et
+mathématique. Les candidats à la maturité professionnelle commerciale
+passent en outre un examen en anglais. L’examen a lieu au plus tard lors de
+la dernière semaine d’enseignement avant les vacances d’été. Les écoles et
+centres professionnels organisent un examen de difficulté équivalente et
+veillent à une bonne coordination entre le contenu de l’examen et la matière
+des plans d’études des écoles secondaires.
 3
 
-Sont admis aux cours de maturité professionnelle qui débutent au troisième
-semestre de l’apprentissage, les apprentis qui réussissent l’examen
-mentionné à l’alinéa précédent.
-4
-
-Sont admis dans la filière en école de métiers, les apprentis qui, au terme de
-la première année, ont réussi l’examen d’admission mentionné à l’alinéa 2.
-Pour être admis en classe de maturité professionnelle technique, ils doivent
-avoir terminé la troisième année d’apprentissage et réussi les branches
-professionnelles de l’examen de fin d’apprentissage.
-c) titulaires d'un
+Pour être admis en classe de maturité professionnelle technique selon le
+modèle 3+1 (art. 4, al. 1, 2ème tiret), les apprentis doivent avoir terminé la
+troisième année d'apprentissage et réussi les branches professionnelles de
+l'examen de fin d'apprentissage.
+b) titulaires d'un
 CFC
 
-5
+4
 
 Examen
 d’admission
@@ -269,19 +276,24 @@ Art. 14 L’examen d’admission est réussi si le candidat obtient une moyenne
 générale de 4,0 et pas plus d’une note insuffisante. La moyenne est arrondie
 à la première décimale la plus proche.
 
+Sont admis aux cours de maturité professionnelle après la formation
+professionnelle de base, les personnes en possession d’un CFC d’une durée
+de trois ou quatre ans pour autant qu’elles aient réussi l’examen d’admission
+mentionné à l’alinéa 2. Pour la maturité professionnelle commerciale, cet
+examen a lieu au début de l'année scolaire. Les candidats à la maturité
+professionnelle commerciale qui ont obtenu une moyenne générale de
+certificat fédéral de capacité d'employé de commerce formation élargie égale
+ou supérieure à 4,8 sont admis sans examen.
+
+5
+
+413.255
+
 Dispense
 d’examen
 
 Art. 15 1 Les candidats au bénéfice d’acquis certifiés peuvent être dispensés
 de tout ou partie de l’examen par le Service de la formation professionnelle.
-
-Sont admis aux cours de maturité professionnelle après la formation
-professionnelle de base, les personnes en possession d’un CFC d’une durée
-de trois ou quatre ans pour autant qu’ils aient réussi l’examen d’admission
-mentionné à l’alinéa 2. Les candidats à la maturité professionnelle
-commerciale qui ont obtenu une moyenne générale de certificat fédéral de
-capacité égale ou supérieure à 5,0 sont admis sans examen.
-
 2
 
 Le Service de la formation professionnelle décide souverainement dans les
@@ -294,12 +306,8 @@ Art. 16 Sur autorisation du Service de la formation professionnelle, et pour
 autant que le nombre de candidats soit suffisant, les école et centres
 professionnels peuvent organiser des cours de préparation dans une ou
 plusieurs des branches prévues à l’examen.
-
-5
-
-413.255
-
 SECTION 5 : Notation et promotion
+
 Bulletin de notes
 
 Art. 17 1 A la fin de chaque semestre, l’élève reçoit un bulletin de notes dans
@@ -335,6 +343,18 @@ provisoire
 
 2
 
+a) la moyenne des notes de branches est de 4,0 au minimum;
+b) pas plus de deux notes de branches sont insuffisantes;
+c) la somme des écarts entre les notes de branches insuffisantes et la note
+4,0 est inférieure ou égale à 2,0.
+L’élève qui ne remplit pas les conditions fixées à l’alinéa 1 est promu
+provisoirement; il ne peut être promu provisoirement qu’une seule fois au
+cours de sa formation.
+
+6
+
+413.255
+
 c) formation à
 plein temps ou
 en école de
@@ -362,20 +382,8 @@ apprentissage en quatrième année avec un programme spécial. A la fin de
 son année, il devra repasser les branches dans lesquelles il a échoué et subir
 l’examen de branches générales.
 
-a) la moyenne des notes de branches est de 4,0 au minimum;
-b) pas plus de deux notes de branches sont suffisantes;
-c) la somme des écarts entre les notes de branches insuffisantes et la note
-4,0 est inférieure ou égale à 2,0.
-L’élève qui ne remplit pas les conditions fixées à l’alinéa 1 est promu
-provisoirement; il ne peut être promu provisoirement qu’une seule fois au
-cours de sa formation.
-
 L’élève qui ne remplit pas les conditions fixées ci-dessus est exclu de la
 maturité professionnelle.
-
-6
-
-413.255
 
 SECTION 6 : Enseignement
 Enseignement
@@ -406,16 +414,21 @@ complémentaire.
 
 Les plans d’études sont conformes au programme-cadre de l’Office fédéral
 de la formation et de la technologie pour chaque orientation.
+
+7
+
+413.255
+
 Branches
 fondamentales
 
-Art. 22 Les branches fondamentales comprennent les branches suivantes :
-a) première langue nationale;
-b) deuxième langue nationale;
-c) troisième langue (nationale ou non nationale);
-d) histoire et institutions politiques;
-e) économie politique / économie d’entreprise / droit;
-f) mathématiques.
+Art. 226) Les branches fondamentales comprennent les branches suivantes :
+a) le français;
+b) l'allemand;
+c) l'anglais;
+d) l'histoire et les institutions politiques;
+e) l'économie politique / économie d’entreprise / droit;
+f) les mathématiques.
 
 Branches
 complémentaires
@@ -438,16 +451,12 @@ les
 programmes-cadres
 d'enseignement.
 
-7
-
-413.255
-
 Dispense de
 l’enseignement
 
 Art. 25 1 L’élève qui, dans une des branches, possède les connaissances
-définies dans le programme-cadre d’enseignement, peut être dispensé de
-l’enseignement dans cette branche.
+définies dans le programme-cadre d’enseignement, peut être dispensé par
+l'école de l’enseignement dans cette branche.6)
 2
 
 Pour les branches figurant à la fois aux programmes de la maturité
@@ -456,6 +465,28 @@ d’exigences le plus élevé. Les moyennes semestrielles et les notes d’exame
 sont alors reprises dans les deux bulletins de notes (CFC et maturité
 professionnelle). Le Service de la formation professionnelle décide de la
 dispense d’enseignement et d’examen.
+
+SECTION 6BIS : Travail interdisciplinaire centré sur un projet7)
+Principe
+
+Art. 25a7) Durant la formation pour la maturité professionnelle, l'apprenti
+effectue, seul ou dans le cadre d'un petit groupe, un travail interdisciplinaire
+centré sur un projet. Ce travail est déposé en la forme écrite.
+
+Prise en compte
+
+Art. 25b7) 1 Le travail interdisciplinaire centré sur un projet fait l'objet d'une
+appréciation chiffrée. Il doit être suffisant pour que le candidat puisse se
+présenter à l'examen.
+
+8
+
+413.255
+
+2
+
+Il n'est pas pris en compte dans le calcul des notes.
+
 SECTION 7 : Examen de maturité professionnelle
 Certificat de
 maturité
@@ -468,7 +499,8 @@ maturité professionnelle.
 
 Le certificat fédéral de maturité professionnelle renseigne sur la profession
 apprise et atteste les prestations du titulaire pendant la formation et à
-l’examen.
+l’examen. Il comporte la mention du travail interdisciplinaire centré sur un
+projet.6)
 3
 
 Le certificat fédéral de maturité professionnelle est délivré par le
@@ -476,18 +508,18 @@ Département de l’Economie.
 Certificat fédéral
 de capacité
 
-Art. 27 1 Celui qui a échoué à l’examen de maturité professionnelle
-technique, mais qui satisfait aux exigences du CFC, obtient le CFC pour
+Art. 27 1 Celui qui a échoué à l’examen de maturité professionnelle technique
+ou santé social, mais qui satisfait aux exigences du CFC, obtient le CFC pour
 autant que sa dernière moyenne générale semestrielle de maturité
-professionnelle technique soit égale ou supérieure à 4,0. Le bulletin de notes
-du CFC ne comporte pas de notes de branches générales. Si le candidat ne
-remplit pas ces conditions ou s’il ne s’est pas présenté, l’établissement
-organise un examen de branches générales de substitution.
+professionnelle soit égale ou supérieure à 4,0. Le bulletin de notes du CFC ne
+comporte pas de notes de branches générales. Si le candidat ne remplit pas
+ces conditions ou s’il ne s’est pas présenté, l’établissement organise un
+examen de branches générales de substitution.6)
 2
 
 Celui qui a échoué aux examens de la maturité professionnelle commerciale
-selon le modèle intégratif, mais qui satisfait aux exigences du CFC d’employé
-de commerce, reçoit le CFC.
+selon le modèle intégratif, mais qui satisfait aux exigences du CFC, reçoit ce
+dernier.6)
 3
 
 Le Service de la formation professionnelle établit les règles d’équivalence et
@@ -497,72 +529,135 @@ Examens
 Art. 28 L’examen porte sur 5 branches fondamentales et une branche
 spécifique.
 
-8
-
-413.255
 a) maturité
 professionnelle
 technique
 
-Art. 29 1 Pour la maturité professionnelle technique, l’examen porte sur les
+Art. 296) 1 Pour la maturité professionnelle technique, l’examen porte sur les
 branches fondamentales avec les durées ci-après :
-−
-−
-−
-−
-−
+français
+allemand
+anglais
+mathématiques
 
-écrit 120 min env. et oral 30 min env.
-Français
-écrit 60 min env. et oral 15 min env.
-Allemand
-écrit 60 min env. et oral 15 min env.
-Anglais ou Italien
-écrit 180 min env.
-Mathématiques
-Histoire et institutions politiques en
-alternance avec économie politique /
-économie d’entreprise / droit
-oral 20 min env.
+écrit
+120 min. env.
+90 min. env.
+90 min. env.
+180 min. env.
+
+oral
+30 min. env.
+15 min. env.
+15 min. env.
+--9
+
+413.255
+histoire et institutions politiques
+en alternance avec économie
+politique / économie
+d’entreprise / droit
+
+---
+
+20 min. env.
 
 2
 
 La branche spécifique est la physique. L’examen est écrit et dure 90 minutes
 environs.
+b) maturité
+professionnelle
+santé-social
+
+Art. 29a7) 1 Pour la maturité professionnelle santé-social, l’examen porte sur
+les branches fondamentales avec les durées ci-après :
+français
+allemand
+anglais
+mathématiques
+histoire et institutions politiques
+en alternance avec économie
+politique / économie
+d’entreprise / droit
+
+écrit
+120 min. env.
+90 min. env.
+90 min. env.
+120 min. env.
+
+oral
+30 min. env.
+15 min. env.
+15 min. env.
+---
+
+---
+
+20 min. env.
+
+2
+
+Les sciences naturelles constituent la branche spécifique. L'examen est écrit
+et dure 120 minutes environ.
 c) maturité
 professionnelle
 commerciale
 
-Art. 30 1 Pour la maturité professionnelle commerciale, l’examen porte sur les
-branches fondamentales avec les durées ci-après :
-Français
-Allemand
-Anglais ou Italien
-Mathématiques
-Economie politique / économie
-d’entreprise / droit
+Art. 306) 1 Pour la maturité professionnelle commerciale, l’examen porte sur
+les branches fondamentales avec les durées ci-après :
+français
+allemand
+anglais
+mathématiques
+économie politique et droit
 
-écrit 180 min env. et oral 30 min env.
-écrit 120 min env. et oral 30 min env.
-écrit 180 min env. et oral 30 min env.
-écrit 120 min env.
-écrit 120 min env. et oral 30 min env.
+écrit
+180 min. env.
+120 min. env.
+180 min. env.
+120 min. env.
+120 min. env.
+
+oral
+30 min. env.
+30 min. env.
+30 min. env.
+--30 min. env.
 
 2
 
-L’école peut remplacer l’examen d’économie politique / économie
-d’entreprise / droit par un examen oral d’histoire d’une durée de 30 minutes
-environ.
+L’école peut remplacer l’examen d’économie politique et droit par un
+examen oral d’histoire d’une durée de 30 minutes environ.
+
 3
 
-La branche spécifique est constituée des techniques quantitatives de
-gestion. L’examen est écrit et dure 180 minutes environs.
+La branche spécifique est constituée des techniques quantitatives de gestion
+et de l'économie d'entreprise. L’examen est écrit et dure 180 minutes
+environs.
+
 4
 
 Les candidats à la maturité professionnelle commerciale qui suivent la
-formation professionnelle de base subissent également l’examen du CFC
-dans la branche Travaux pratiques / Connaissances de l’entreprise et de la
-branche.
+formation professionnelle de base subissent également la partie entreprise de
+l'examen de fin d'apprentissage.
+10
+
+413.255
+
+d) dispense pour
+les examens
+d'allemand et
+d'anglais
+
+Art. 30a7) 1 L'apprenti qui possède un diplôme international reconnu en
+allemand ou en anglais peut être dispensé de l'examen dans la branche
+concernée.
+2
+
+La note du diplôme considéré est convertie selon une échelle de conversion
+agréée.
 Période de
 l’examen
 
@@ -575,11 +670,6 @@ Experts
 
 Art. 32 1 L’examen final est en règle générale préparé et conduit par les
 enseignants.
-
-9
-
-413.255
-
 2
 
 Le Service de la formation professionnelle veille à trouver les experts
@@ -601,18 +691,16 @@ professionnels.
 Tâches
 
 Art. 34 Les tâches du collège d’experts sont les suivantes :
-−
-−
-−
-−
-−
-
 élaboration des thèmes d’examen;
 surveillance des examens;
 interrogations orales;
 correction des travaux;
 exécution de travaux administratifs ou autres en rapport direct avec le
 déroulement des examens.
+
+11
+
+413.255
 
 Correction et
 notation
@@ -633,9 +721,10 @@ c) la somme des écarts entre les notes de branches insuffisantes et la note
 4,0 est inférieure ou égale à 2,0.
 2
 
-La branche Travaux pratiques / Connaissances de l’entreprise et de la
-branche compte double pour les candidats à la maturité professionnelle
-commerciale pendant la formation de base.
+La partie entreprise de l'examen de fin d'apprentissage doit être réussie
+conformément au règlement d'apprentissage pour les candidats à la maturité
+professionnelle commerciale pendant la formation de base.6)
+
 3
 
 La note globale de l’examen de maturité professionnelle est égale à la
@@ -643,15 +732,12 @@ moyenne arithmétique de toutes les notes des branches d’examen et des
 notes des branches non soumises à l’examen; elle est arrondie à la première
 décimale la plus proche.
 
-10
-
-413.255
-
 4
 
 Dans les branches soumises à l’examen, la note de branche correspond à la
 moyenne de la note d’examen et de la note d’école. Elle est arrondie à la
 première décimale la plus proche.
+
 5
 
 Pour les branches qui ne font pas l’objet d’un examen, la note d’école tient
@@ -660,17 +746,23 @@ lieu de note de branche.
 
 La note d’école correspond à la moyenne des notes des deux derniers
 bulletins semestriels; elle est arrondie à la première décimale.
+
 7
 
 Les notes sont attribuées conformément à l’article 32 de l’ordonnance
 fédérale sur la formation professionnelle5):
-− la moyenne arithmétique des notes des deux derniers semestres, arrondie à
+la moyenne arithmétique des notes des deux derniers semestres, arrondie à
 une décimale près, et la moyenne arithmétique des notes des examens écrit
 et oral, arrondie au demi-point, constituent les points d’appréciation ; la
 moyenne arithmétique des points d’appréciation, arrondie à la décimale près,
 forme la note de branche;
-− la moyenne arithmétique des notes de branche, arrondie à la décimale près,
+la moyenne arithmétique des notes de branche, arrondie à la décimale près,
 forme la note globale.
+
+12
+
+413.255
+
 Répétition de
 l’examen
 
@@ -696,14 +788,10 @@ Dans les branches qui ne doivent pas être repassées, la note de branche
 obtenue lors du premier essai reste acquise.
 6
 
-Sur demande, l’examen peut être repassé dans toutes les branches.
-
-11
-
-413.255
-
 Organe de
 surveillance
+
+Sur demande, l’examen peut être repassé dans toutes les branches.
 
 Art. 38 Le Service de la formation professionnelle, en collaboration avec la
 Conférence des directeurs des écoles professionnelles, fonctionne comme
@@ -725,12 +813,17 @@ SECTION 9 : Voies de droit
 Art. 40 1 Sauf indication contraire, les décisions prises en vertu de la
 présente ordonnance sont sujettes à opposition et à recours auprès du
 Département de l'Economie.
+
+13
+
+413.255
 2
 
 Les décisions du Département de l'Economie relatives aux résultats des
 examens peuvent être attaquées auprès du Gouvernement. Dans les autres
 cas, le recours auprès de la Cour administrative est ouvert.
 SECTION 10 : Dispositions transitoires et finales
+
 Grilles-horaires
 
 Art. 41 Dans l’attente des nouveaux plans d’études de l’Office fédéral de la
@@ -750,10 +843,6 @@ abrogatoire
 
 Art. 43 La présente ordonnance abroge toute disposition contraire.
 
-12
-
-413.255
-
 Entrée en
 vigueur
 
@@ -770,11 +859,17 @@ Le chancelier : Sigismond Jacquod
 3)
 4)
 5)
+6)
+
+7)
 
 RS 412.10
 RS 412.101
 RS 412.103.1
 RSJU 413.11
 RS 412.101
+Nouvelle teneur selon le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le
+1er août 2006
+Introduit(e) par le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le 1er août 2006
 
-13
+14
