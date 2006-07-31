@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/79600/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/79602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. Januar 2006)
+RRB vom 23. September 2002 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -171,8 +171,10 @@ h) Verordnung über die Entschädigung der Mitglieder und des Sekretärs
 der Rekurs-Schätzungskommission
 der Solothurnischen Gebäudeversi8
 cherung vom 12. April 1988 );
-i) Verordnung 9über die Entschädigung der Gerichtsstatthalter vom 13.
-August 1985 );
+i) Verordnung über
+die Entschädigung der Gerichtsstatthalter vom
+9
+13. August 1985 );
 j) Verordnung über die Entschädigung der kantonalen landwirtschaftlichen Schätzungskommission, der Bodenverbesserungskommission, der
 Bodenrechtskommission und der Rekurskommission für Investitionskredite
 und Betriebshilfe in der Landwirtschaft vom 12. Februar
@@ -305,9 +307,9 @@ schen Lehrabschlussprüfungen, RRB vom 7. Februar 1989 )
 Ziffer 4 lautet neu:
 Die Reisekosten werden nach der Verordnung über die Vergütung der
 Auslagen auf Dienstreisen
-und bei anderen Amtstätigkeiten vom 4.
+und bei anderen Amtstätigkeiten vom
 4
-Dezember 1979 ) entschädigt.
+4. Dezember 1979 ) entschädigt.
 Ziffer 5 lautet neu:
 Die Ausrichtung der Sitzungsgelder der Kreisprüfungskommission richtet sich nach der Verordnung über die Sitzungsgelder und die 23. Sep5
 tember 2002 ).
@@ -393,12 +395,11 @@ Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 h) Verordnung über die Berufsmaturität (Berufsmaturitätsverord6
 nung) vom 7. Juli 2000 )
 § 3 Absatz 4 lautet neu:
+4
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der
 Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 7
 23. September 2002 ).
-4
-
 § 3 Absatz 5 ist aufgehoben.
 
 ________________
@@ -435,9 +436,9 @@ i) Verordnung über den Einsatz und die Entschädigung von Expertinnen und Exper
 § 5 lautet neu:
 § 5. Entschädigung
 Die Entschädigung der Expertinnen und Experten für die Teilnahme an
-Sitzungen der Prüfungskommission nach § 3 richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23.
+Sitzungen der Prüfungskommission nach § 3 richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 2
-September 2002 ).
+23. September 2002 ).
 § 5 Absatz 1 Buchstabe b) ist aufgehoben.
 3
 
@@ -452,12 +453,11 @@ k) Verordnung zum Einführungsgesetz zu den Bundesgesetzen
 5
 Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997 )
 § 3 Absatz 1 lautet neu:
+1
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der
 Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 6
 23. September 2002 ).
-1
-
 l) Verordnung über die Durchführung der Lehrmeisterinnenkurse
 und –prüfungen in der allgemeinen Haushaltlehre vom 25. April
 7
@@ -521,11 +521,11 @@ o) Verordnung über die künstlerische Ausschmückung staatlicher
 5
 Bauten vom 4. Juli 1978 )
 § 5 Absatz 3 lautet neu:
-3
 Die Entschädigung der Kommissionsmitglieder richtet sich nach der
 Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 6
 23. September 2002 ).
+3
 
 § 13. Inkrafttreten
 7
@@ -641,6 +641,8 @@ Kategorie 2: 100 Franken pro Sitzung:
 Maturitätskommissionen (inkl. Maturitätsprüfungsexperten oder –experteninnen,
 wenn sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
 Prüfungskommissionen
+2
+Schulkommission des Bildungszentrums für Gesundheitsberufe )
 Kategorie 4: 140 Franken pro Sitzung:
 Beschwerdekommission in Sachen der Berufsbildung
 Kategorie 5: 160 Franken pro Sitzung:
@@ -649,8 +651,9 @@ Schulrat der Pädagogischen Fachhochschule
 Finanzdepartement
 Kategorie 2: 100 Franken pro Sitzung:
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien
-Kategorie 3: 120 Franken pro Sitzung:
-Finanzausgleichskommission
+3
+
+... )
 Kategorie 5: 160 Franken pro Sitzung:
 Verwaltungskommission der PKS
 Anlageausschuss PKS
@@ -660,11 +663,10 @@ Departement des Innern
 Kategorie 2: 100 Franken pro Sitzung:
 Aufsichtskommission für den Straf- und Massnahmenvollzug des Kantons
 Aufsichtskommission des Therapiezentrums "Im Schache"
-Stiftungsrat Spital Grenchen
-Stiftungsrat Bezirksspital Thierstein, Breitenbach
-Stiftungsrat Solothurnische Höhenklinik Allerheiligenberg
-Stiftungsrat Bürgerspital Solothurn
-Kantonale Ethikkommission
+4
+... )
+5
+... )
 Kontrollkommission für das staatliche Motorfahrzeugwesen
 Kantonale Verkehrskommission
 Schulkommission des Bildungszentrums für Gesundheitsberufe
@@ -675,10 +677,24 @@ ________________
 
 )
 
+2
+
+)
+)
+)
+5
+)
+3
+4
+
 10
 
 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
 12. Juli 2005.
+eingefügt am 12. Juli 2005.
+Kategorie 3 aufgehoben am 12. Juli 2005.
+Stiftungsräge der 4 Spitaler aufgehoben am 12. Juli 2005.
+Ethikkommission aufgehoben am 12. Juli 2005.
 
 126.511.31
 Fachkommission Alter
@@ -701,6 +717,8 @@ Fachkommission Bürgerrecht )
 Kategorie 3: 120 Franken pro Sitzung:
 Aufsichtskommission über AHV, IV und die Familienausgleichskassen
 Begleitkommission Mehrjahresprogramm Landwirtschaft
+3
+Finanzausgleichskommission )
 Kategorie 4: 140 Franken pro Sitzung:
 Kommission für Investitionshilfen in der Landwirtschaft
 Kommission der Kantonalen Arbeitsmarktpolitik
@@ -714,11 +732,14 @@ ________________
 
 )
 )
+)
 
 2
+3
 
 'Kantonale Einbürgergungskommission' aufgehoben am 12. Juli 2005.
 Zeile 5 angefügt am 12. Juli 2005.
+angefügt am 12. Juli 2005.
 
 11
 
