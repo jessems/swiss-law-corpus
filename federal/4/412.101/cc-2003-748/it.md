@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Ordinanza del 19 novembre 2003 sulla formazione professionale (OFPr)"
 short: "OFPr"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20051005-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla formazione professionale
 412.101
 
 (OFPr)
-del 19 novembre 2003 (Stato 4 ottobre 2005)
+del 19 novembre 2003 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 65 capoverso 1 della legge del 13 dicembre 20021 sulla
@@ -157,9 +157,8 @@ di assicurare alle persone in formazione una formazione professionale pratica co
 
 d.
 
-per periodo di pratica s’intende una formazione professionale pratica
-integrata in una formazione di base ad impostazione scolastica ma che si
-svolge al di fuori della scuola.
+per periodo di pratica s’intende una formazione professionale pratica integrata in una formazione di base ad impostazione scolastica ma che si svolge
+al di fuori della scuola.
 
 Art. 7
 
@@ -169,8 +168,7 @@ Preparazione alla formazione professionale di base
 1 Sono considerate preparazione alla formazione professionale di base le offerte
 
 orientate alla pratica e al mondo del lavoro proposte a conclusione della scuola
-dell’obbligo e che ne integrano il programma in funzione delle esigenze della
-formazione professionale di base.
+dell’obbligo e che ne integrano il programma in funzione delle esigenze della formazione professionale di base.
 2 Le offerte di preparazione durano al massimo un anno in sintonia con l’anno scola-
 
 stico.
@@ -248,8 +246,7 @@ semplici. Essa tiene conto delle condizioni individuali delle persone in formazi
 attraverso un’offerta formativa particolarmente differenziata e una didattica adeguata.
 2 Le ordinanze in materia di formazione professionale di base biennale considerano
 
-la possibilità di un successivo passaggio a una formazione di base triennale o
-quadriennale.
+la possibilità di un successivo passaggio a una formazione di base triennale o quadriennale.
 3 La durata della formazione professionale di base biennale può essere abbreviata o
 
 prolungata al massimo di un anno.
@@ -341,7 +338,7 @@ Istruzione speciale
 3 Le prescrizioni sulla formazione che derogano agli articoli 47, 48 lettera b e 49
 
 della legge del 13 marzo 19642 sul lavoro necessitano del consenso del Segretariato
-di Stato dell’economia (Seco).
+di Stato dell’economia (SECO).
 4 Le ordinanze in materia di formazione possono prevedere norme di promozione.
 
 Queste tengono conto della formazione professionale pratica e della formazione
@@ -623,10 +620,10 @@ d’esame nelle professioni affini.
 3 L’Ufficio federale può disporre un’unificazione di esami il cui campo professiona-
 
 le e il cui indirizzo presentano ampie sovrapposizioni.
-4 Se la domanda soddisfa le premesse, l’Ufficio federale rende nota sul Foglio
+4 Se la domanda soddisfa le premesse, l’Ufficio federale rende nota sul Foglio fede-
 
-federale la presentazione del regolamento d’esame e fissa un termine d’opposizione
-di trenta giorni.
+rale la presentazione del regolamento d’esame e fissa un termine d’opposizione di
+trenta giorni.
 5 Le
 
 opposizioni, debitamente motivate, vanno presentate per scritto all’Ufficio
@@ -745,9 +742,8 @@ Valutazione
 intere o con mezze note. La nota migliore è 6 e la peggiore è 1. Le note inferiori a 4
 indicano prestazioni insufficienti.
 2 Note diverse dalle note intere o dalle mezze note sono ammesse soltanto per medie
-basate sulle valutazioni che derivano dalle singole voci dei corrispondenti atti
-normativi in materia di formazione. Le medie sono arrotondate al massimo a una
-cifra decimale.
+basate sulle valutazioni che derivano dalle singole voci dei corrispondenti atti normativi in materia di formazione. Le medie sono arrotondate al massimo a una cifra
+decimale.
 3 Gli atti normativi in materia di formazione possono prevedere altri sistemi di
 
 valutazione.
@@ -768,14 +764,13 @@ procedura di qualificazione, comprese le obiezioni dei candidati.
 3 Se, a causa di un handicap, un candidato necessita di mezzi ausiliari particolari o di
 
 più tempo, questi gli vengono adeguatamente concessi.
-4 Nelle
+4 Nelle materie dispensate in due lingue, l’esame può svolgersi interamente o par-
 
-materie dispensate in due lingue, l’esame può svolgersi interamente o
-parzialmente nella seconda lingua.
+zialmente nella seconda lingua.
+5 Gli organi responsabili dell’organizzazione degli esami finali adottano una deci-
 
-5 Gli organi responsabili dell’organizzazione degli esami finali adottano una decisione formale sul conferimento degli attestati federali di capacità o dei certificati
+sione formale sul conferimento degli attestati federali di capacità o dei certificati
 federali di formazione pratica.
-
 Art. 36
 
 Esami federali di professione ed esami professionali
@@ -795,8 +790,7 @@ Formazione professionale – O
 
 2 Gli attestati professionali e i diplomi sono rilasciati dall’Ufficio federale. I candi-
 
-dati possono scegliere la lingua ufficiale nella quale farsi rilasciare il proprio
-attestato.
+dati possono scegliere la lingua ufficiale nella quale farsi rilasciare il proprio attestato.
 3 Gli
 
 attestati professionali e i diplomi sono firmati dal presidente dell’organo
@@ -819,8 +813,7 @@ data di nascita;
 
 c.
 
-luogo d’origine (per i cittadini svizzeri) o cittadinanza (per i cittadini
-stranieri);
+luogo d’origine (per i cittadini svizzeri) o cittadinanza (per i cittadini stranieri);
 
 d.
 
@@ -846,8 +839,7 @@ Titoli
 
 anche aggiungere una denominazione inglese se questa è univoca a livello internazionale.
 2 Su richiesta del titolare, l’Ufficio federale rilascia un documento contenente la
-descrizione in inglese del contenuto della formazione o della qualifica specifica. Il
-rilascio di tale documento è a pagamento.
+descrizione in inglese del contenuto della formazione o della qualifica specifica. ...7
 
 Art. 39
 
@@ -862,6 +854,10 @@ operatori della formazione professionale pratica.
 
 ne professionale di base l’autorità può addebitare al candidato, interamente o in
 parte, il costo del materiale necessario nonché eventuali ulteriori spese sostenute.
+7
+
+Per. abrogato dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
+con effetto dal 1° ago. 2006 (RS 412.109.3).
 
 13
 
@@ -896,8 +892,7 @@ un diploma federale o da un diploma riconosciuto dalla Confederazione;
 
 b.
 
-per i formatori che frequentano un corso di 40 ore, da un attestato di
-frequenza del corso.
+per i formatori che frequentano un corso di 40 ore, da un attestato di frequenza del corso.
 
 2 Chi non soddisfa ancora i requisiti minimi al momento dell’inizio della propria
 
@@ -1210,10 +1205,9 @@ Composizione e organizzazione
 1 Il Dipartimento istituisce una Commissione federale per i responsabili della forma-
 
 zione professionale.
-2 La
+2 La Commissione è composta di nove a undici membri. Essi rappresentano la Con-
 
-Commissione è composta di nove a undici membri. Essi rappresentano la
-Confederazione, i Cantoni, le organizzazioni del mondo del lavoro e le istituzioni di
+federazione, i Cantoni, le organizzazioni del mondo del lavoro e le istituzioni di
 formazione. I Cantoni hanno diritto di proporre tre membri. La rappresentanza delle
 regioni linguistiche e dei sessi è debitamente considerata.
 
@@ -1294,9 +1288,7 @@ Istruzione speciale
 3 Per
 
 l’insegnamento è necessario un diploma universitario o un diploma di
-un’istituzione riconosciuta dalla Confederazione nel campo dell’orientamento
-professionale, degli studi e della carriera nonché un’attestazione di competenze
-metodologico-didattiche.
+un’istituzione riconosciuta dalla Confederazione nel campo dell’orientamento professionale, degli studi e della carriera nonché un’attestazione di competenze metodologico-didattiche.
 
 4 L’Ufficio
 
@@ -1331,8 +1323,7 @@ metodi di lavoro: consulenza, diagnostica, preparazione alla scelta professional
 
 e.
 
-comprensione dei compiti: etica professionale, identità professionale,
-sviluppo della qualità.
+comprensione dei compiti: etica professionale, identità professionale, sviluppo della qualità.
 
 2 Essa tiene conto delle diverse priorità dell’orientamento professionale dei giovani,
 
@@ -1451,7 +1442,7 @@ anni precedenti.
 superiore e della formazione professionale continua è versato un contributo forfettario conseguentemente inferiore.
 4 I contribuiti forfettari a favore dei Cantoni sono differenziati in base all’ordinanza
 
-del 21 dicembre 19737 che disciplina la graduazione dei contributi federali secondo
+del 21 dicembre 19738 che disciplina la graduazione dei contributi federali secondo
 la capacità finanziaria dei Cantoni.
 5 L’Ufficio federale versa i contributi annualmente in due rate.
 
@@ -1480,7 +1471,7 @@ formazione professionale.
 3 I progetti non sono sostenuti per più di quattro anni. Il sostegno è prorogato al
 
 massimo di un anno.
-7
+8
 
 22
 
@@ -1649,22 +1640,22 @@ dell’articolo 60 capoverso 4 lettera b LFPr, se propone direttamente un’offe
 occupa prevalentemente di formazione e di formazione continua nel ramo o se
 partecipa a una simile offerta.
 
-4 Chi fornisce già prestazioni ai sensi dell’articolo 60 capoverso 6 LFPr versa la
-
-differenza fra la prestazione già fornita e l’importo che viene riscosso per alimentare
 24
 
 Formazione professionale – O
 
 412.101
 
+4 Chi fornisce già prestazioni ai sensi dell’articolo 60 capoverso 6 LFPr versa la
+
+differenza fra la prestazione già fornita e l’importo che viene riscosso per alimentare
 il fondo per la formazione professionale dichiarato di obbligatorietà generale. La
 differenza è calcolata proporzionalmente ai contributi per la stessa prestazione.
 5 L’utilizzazione delle risorse del fondo è verificata periodicamente.
 6 Per la tenuta dei conti dei fondi per la formazione professionale dichiarati obbliga-
 
 tori dal Consiglio federale si applicano le disposizioni di cui agli articoli 957–964
-del Codice delle obbligazioni8.
+del Codice delle obbligazioni9.
 7 I conti dei fondi dichiarati obbligatori dal Consiglio federale sono sottoposti
 annualmente a revisione da parte di servizi indipendenti. I rapporti di revisione sono
 trasmessi per conoscenza all’Ufficio federale.
@@ -1709,26 +1700,15 @@ il ciclo di formazione comprende, oltre a qualifiche teoriche, anche qualifiche 
 lieri.
 4 Sono fatti salvi gli accordi internazionali.
 
-Art. 69a9
+Art. 69a10
 
-Emolumenti
-
-1 Per decisioni e prestazioni nel campo del riconoscimento di diplomi esteri, gli
-
-emolumenti variano tra 100 e 1000 franchi.
-2 La tariffa oraria per emolumenti in funzione del tempo richiesto varia tra 90 e 200
-
-franchi a seconda della funzione del personale competente.
-3 Per il rimanente si applicano le disposizioni dell’ordinanza generale sugli emolu-
-
-menti dell’8 settembre 200410.
-8
 9
 10
 
 RS 220
-Introdotto dal n. II dell'O del 14 set. 2005 (RU 2005 4645).
-RS 172.041.1
+Introdotto dal n. II dell’O del 14 set. 2005 (RU 2005 4645). Abrogato dal n. 2 dell’all.
+all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, con effetto dal 1° ago. 2006
+(RS 412.109.3).
 
 25
 
@@ -1778,7 +1758,32 @@ b.
 Convenzione del 4 gennaio 196012 istitutiva dell’Associazione europea di
 libero scambio (AELS).
 
+Art. 71a13
+
+Emolumenti dell’Ufficio federale
+
+Gli emolumenti per le decisioni di prima istanza e le prestazioni riguardanti il campo
+d’attività dell’Ufficio federale sono disciplinati nell’ordinanza sugli emolumenti
+UFFT del 16 giugno 200614.
+
+11
+12
+13
+14
+
+26
+
+RS 0.142.112.681
+RS 0.632.31
+Introdotto dal n. 2 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, in vigore
+dal 1° ago. 2006 (RS 412.109.3).
+RS 412.109.3
+
+Formazione professionale – O
+
 Art. 72
+
+412.101
 
 Diritto d’accesso e obbligo d’informazione
 (art. 65 cpv. 4 LFPr)
@@ -1789,20 +1794,7 @@ professionale. Possono chiedere informazioni e prendere visione della documentaz
 2 L’Ufficio federale può chiedere informazioni e delucidazioni ai Cantoni e a terzi
 
 direttamente incaricati dello svolgimento di compiti esecutivi.
-
-11
-12
-
-26
-
-RS 0.142.112.681
-RS 0.632.31
-
-Formazione professionale – O
-
 Art. 73
-
-412.101
 
 Ritiro di certificati e titoli
 (art. 63 LFPr)
@@ -1821,7 +1813,7 @@ Art. 74
 
 federale è competente dell’abrogazione dei regolamenti di tirocinio
 emanati dal Dipartimento in base all’articolo 12 della legge federale del 19 aprile
-197813 sulla formazione professionale.
+197815 sulla formazione professionale.
 
 Sezione 3: Disposizioni transitorie
 Art. 75
@@ -1839,34 +1831,33 @@ plinamenti federali nonché le condizioni per eventuali conversioni di titoli so
 stabilite nei rispettivi atti normativi in materia di formazione.
 3 Per il riconoscimento dei cicli di formazione e per le conversioni di titoli nei settori
 
-finora disciplinati dal diritto intercantonale, fino all’entrata in vigore degli atti
-normativi in materia di formazione l’Ufficio federale applica le disposizioni corrispondenti del diritto intercantonale anteriore.
+finora disciplinati dal diritto intercantonale, fino all’entrata in vigore degli atti normativi in materia di formazione l’Ufficio federale applica le disposizioni corrispondenti del diritto intercantonale anteriore.
+15
+
+[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4,
+1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2,
+1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. ch. I 1]
+
+27
+
+412.101
+
+Istruzione speciale
+
 4 Nel settore delle professioni sanitarie, la competenza per il riconoscimento dei cicli
 
 di formazione e per le conversioni di titoli nonché per il riconoscimento di diplomi e
 certificati esteri è della Croce Rossa Svizzera (CRS) fino all’entrata in vigore degli
 atti normativi federali determinanti in materia di formazione.
-
-13
-
-[RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288
-all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 n. 2 e all. n. 1, 1998 1822 art. 2, 1999 2374
-n. I 2, 2003 187 all. n. II 2. RO 2003 4557 all. ch. I 1]
-
-27
-
-412.101
 Art. 76
-
-Istruzione speciale
 
 Responsabili della formazione professionale non soggetti al campo
 di applicazione del diritto anteriore
-(art. 73 FPr)
+(art. 73 LFPr)
 
 1 I responsabili della formazione professionale non soggetti al campo di applicazione
 
-della legge federale del 19 aprile 197814 sulla formazione professionale che hanno
+della legge federale del 19 aprile 197816 sulla formazione professionale che hanno
 svolto un’attività formativa per almeno cinque anni sono considerati qualificati ai
 sensi degli articoli 44 e 45.
 2 La Commissione federale per i responsabili della formazione professionale verifica
@@ -1900,8 +1891,6 @@ cui all’articolo 53 capoverso 2 LFPr sono interamente cofinanziati dalla Confe
 disciplinamento:
 a.
 
-14
-15
 16
 17
 18
@@ -1909,24 +1898,24 @@ a.
 28
 
 i compiti di cui all’articolo 53 capoverso 2 LFPr per i quali finora la Confederazione ha versato contributi in base a una delle seguenti leggi sono sostenuti anche in seguito in base a tali leggi:
-1. legge federale del 19 aprile 197815 sulla formazione professionale,
-2. legge del 29 aprile 199816 sull’agricoltura,
-3. legge forestale del 4 ottobre 199117,
-4. legge federale del 19 giugno 199218 sugli aiuti finanziari alle scuole superiori di lavoro sociale;
-
+1. legge federale del 19 aprile 197817 sulla formazione professionale,
+2. legge del 29 aprile 199818 sull’agricoltura,
+3. legge forestale del 4 ottobre 199119,
 [RU 1979 1687]
 [RU 1979 1687]
 RS 910.1
-RS 921.0
-[RU 1992 1973. RU 2003 4557 all. I 2]
 
 Formazione professionale – O
 
+4.
 b.
 
 Art. 78
 
 412.101
+
+legge federale del 19 giugno 199220 sugli aiuti finanziari alle scuole
+superiori di lavoro sociale;
 
 gli altri compiti di cui all’articolo 53 capoverso 2 LFPr sono sostenuti dalla
 Confederazione nei limiti dei mezzi a disposizione secondo l’articolo 53
@@ -1963,6 +1952,12 @@ Sezione 4: Entrata in vigore
 Art. 79
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
+19
+20
+
+RS 921.0
+[RU 1992 1973. RU 2003 4557 all. I 2]
+
 29
 
 412.101
@@ -1974,30 +1969,30 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 7 novembre 197919 sulla formazione professionale (OFP) è
+L’ordinanza del 7 novembre 197921 sulla formazione professionale (OFP) è
 abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 14 dicembre 199820 sulla gestione immobiliare e la
+1. Ordinanza del 14 dicembre 199822 sulla gestione immobiliare e la
 logistica della Confederazione (OILC)
 Art. 21 cpv. 1
 ...
 
-2. Ordinanza del 30 novembre 199221 sulle foreste
+2. Ordinanza del 30 novembre 199223 sulle foreste
 Art. 33
 ...
 Art. 51 cpv. 2 e 3
 2 Abrogato
 3 ...
 
-19
-20
 21
+22
+23
 
 30
 
-[RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26, 2001
-979 n. II].
+[RU 1979 1712, 1985 670 n. I 1, 1993 7, 1996 208 art. 2 lett. b, 1998 1822 art. 26,
+2001 979 n. II].
 RS 172.010.21. La modificazione qui appresso é stata inserita nell’O menzionata.
 RS 921.01. Le modificazioni qui appresso sono state inserite nell’O menzionata.
