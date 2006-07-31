@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV)"
 short: "FHSV"
 lang: "de"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20051005-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 414.711
 
 (Fachhochschulverordnung, FHSV)
-vom 11. September 1996 (Stand am 4. Oktober 2005)
+vom 11. September 1996 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 1, 19 Absatz 2 und 23 des Fachhochschulgesetzes
@@ -28,16 +28,16 @@ verordnet:
 Art. 1
 
 Studiengänge
-
 (Art. 1 Abs. 1 FHSG)3
 
 1 Die Fachhochschulen können Studiengänge in den Fachbereichen nach Artikel 1
 
 Absatz 1 FHSG anbieten.4
-2 Das Eidgenössische Volkswirtschaftsdepartement (Departement) handelt im Be-
+2 Das
 
-reich der Forstwirtschaft im Einvernehmen mit dem Eidgenössischen Departement
-des Innern.
+Eidgenössische Volkswirtschaftsdepartement (Departement) handelt im
+Bereich der Forstwirtschaft im Einvernehmen mit dem Eidgenössischen Departement des Innern.
+
 3 Das Departement führt ein Verzeichnis der Fachhochschulen und der anerkannten
 
 Studiengänge, die sie anbieten.
@@ -74,7 +74,6 @@ Art. 3
 Hochschule
 
 Praktikumsstellen
-
 (Art. 5 Abs. 1 Bst. b FHSG)7
 
 Die Fachhochschulen unterstützen die Studierenden bei der Suche nach geeigneten
@@ -256,7 +255,6 @@ Fristen fest.
 Art. 14
 
 ...16
-
 (Art. 15 und 18 Abs. 2 FHSG)17
 
 Mit der Genehmigung zur Errichtung und Führung einer Fachhochschule wird festgelegt, für welche Studiengänge und Forschungsbereiche die Fachhochschule Bundesbeiträge erhält.
@@ -272,7 +270,6 @@ Bemessungsgrundlage
 
 für die Lehre. Zu den Betriebskosten zählen die Personalkosten, die Sach- und
 Dienstleistungskosten sowie die sonstigen Betriebskosten wie Nebenkosten, Reinigungskosten und Unterhaltskosten von Anlagen oder Liegenschaften. Die Infrastrukturkosten zählen nicht zu den Betriebskosten.
-
 15
 16
 17
@@ -327,7 +324,8 @@ a.
 60 Prozent des Betrags werden nach der Aktivität in Lehre und angewandter
 Forschung und Entwicklung verteilt. In die Berechnung einbezogen werden
 nur Personen, die mindestens zu 50 Stellenprozent in diesen Bereichen tätig
-sind, wobei der Anteil Lehre und der Anteil angewandte Forschung und Entwicklung je mindestens 20 Stellenprozent betragen müssen. Die Beiträge
+sind, wobei der Anteil Lehre und der Anteil angewandte Forschung und
+Entwicklung je mindestens 20 Stellenprozent betragen müssen. Die Beiträge
 werden den einzelnen Fachhochschulen entsprechend ihrem Anteil an der
 Gesamtsumme der auf die Lehre und die angewandte Forschung und Entwicklung entfallenden Stellenprozente ausgerichtet.
 
@@ -590,31 +588,27 @@ Kontakte aufnehmen.
 3 ...36
 
 2. Abschnitt:37 Gebühren
-Art. 25
-1 Für Verfügungen und Dienstleistungen gelten folgende Gebührenrahmen:
+Art. 2538
+1 Die Gebühren für Verfügungen und für Dienstleistungen im Aufgabenbereich des
 
-a.
+Bundesamtes richten sich nach der Gebührenverordnung BBT vom 16. Juni 200639.
 
-im Bereich der Anerkennung ausländischer Diplome: 100–1000 Franken;
-
-b.
-
-im Bereich Titelumwandlungen: 100–300 Franken.
-
-2 Die Gebühren werden nach Zeitaufwand festgesetzt. Der Stundenansatz beträgt je
-
-nach Funktionsstufe des ausführenden Personals zwischen 90 und 200 Franken.
 33
 34
 35
 36
 37
+38
+39
 
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 Aufgehoben durch Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
+Fassung gemäss Anhang Ziff. 4 der Gebührenverordnung BBT vom 16. Juni 2006,
+in Kraft seit 1. Aug. 2006 (412.109.3).
+SR 412.109.3
 
 9
 
@@ -622,12 +616,32 @@ Fassung gemäss Ziff. I der V vom 14. Sept. 2005 (AS 2005 4645).
 
 Hochschule
 
-3 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
+2 Keine Gebühren werden erhoben für:
 
-8. September 200438.
+a.
+
+die Genehmigung von Fachhochschulen (Art. 14 FHSG);
+
+b.
+
+die Genehmigung von Entwicklungsplänen (Art. 17 FHSG);
+
+c.
+
+die Bestimmung von Studiengängen (Art. 16 Abs. 3 FHSG);
+
+d.
+
+die Anerkennung von Diplomen (Art. 7 Abs. 3 Bst. a FHSG und Art. 8
+Abs. 2 Bst. b FHSG);
+
+e.
+
+die Akkreditierung von Fachhochschulen oder Studiengängen durch das
+Departement (Art. 17a Abs. 2 FHSG).
 
 5. Kapitel: Schlussbestimmungen
-Art. 2639
+Art. 2640
 
 Übergangsbestimmungen
 (Art. 25 Abs. 1 FHSG)
@@ -657,12 +671,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1996 in Kraft.
 
-38
-39
+40
 
 10
 
-SR 172.041.1
 Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1358).
 
@@ -670,13 +682,13 @@ Fachhochschulverordnung
 
 414.711
 
-Übergangsbestimmungen zur Änderung vom 14. September 200540
+Übergangsbestimmungen zur Änderung vom 14. September 200541
 A
 Geschützte Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
 schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200441 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
+17. Dezember 200442 des FHSG in den Fachbereichen nach Artikel 1 Absatz 1
 Buchstaben a–g FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben
 hat, darf je nach Bereich folgende geschützte Titel führen:
 a.
@@ -743,11 +755,11 @@ schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
 17. Dezember 2004 des FHSG in den Bereichen nach Artikel 1 Absatz 1 Buchstaben
 h–k FHSG ein Fachhochschuldiplom nach bisherigem Recht erworben hat, darf je
 nach Bereich die geschützten Titel gemäss dem Beschluss des Fachhochschulrates
-vom 25. Oktober 200142 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
+vom 25. Oktober 200143 (Anhang des R der Erziehungsdirektorenkonferenz [EDK]
 
-40
 41
 42
+43
 
 AS 2005 4645
 SR 414.71 in fine
@@ -772,7 +784,7 @@ Zusätzliche Titel
 1 Wer vor dem Inkrafttreten der Änderung vom 14. September 2005 der Fachhoch-
 
 schulverordnung oder gemäss Übergangsbestimmung A der Änderung vom
-17. Dezember 200443 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
+17. Dezember 200444 des FHSG ein Fachhochschuldiplom nach altem Recht erworben hat, kann ab dem 1. Januar 2009 zusätzlich zu den Titeln nach der Übergangsbestimmung A der Änderung vom 14. September 2005 der Fachhochschulverordnung,
 folgende geschützte Titel führen:
 a.
 
@@ -800,7 +812,7 @@ entfallenden Betriebskosten der Fachhochschulen begrenzt.
 
 Fachhochschulen verteilt.
 
-43
+44
 
 12
 
@@ -815,7 +827,7 @@ Finanzhilfen
 1 Der jährlich zur Verfügung stehende Kredit für die Finanzhilfen gemäss Bestim-
 
 mung C der Übergangsbestimmungen zur Änderung des FHSG vom 17. Dezember
-200444 wird wie folgt aufgeteilt:
+200445 wird wie folgt aufgeteilt:
 a.
 
 Mindestens 90 Prozent entfallen auf Beiträge an die Betriebskosten für Lehre sowie angewandte Forschung und Entwicklung und höchstens 10 Prozent
@@ -848,7 +860,7 @@ Musik, Theater und andere Künste sowie angewandte Linguistik: Faktor 2.
 ten für Lehre und für angewandte Forschung und Entwicklung je Bereich und höchstens 40 Prozent der Kosten für Projekte und Qualifizierungsmassnahmen.
 4 Gesuche um Finanzhilfen sind beim Bundesamt einzureichen.
 
-44
+45
 
 SR 414.71 in fine
 
@@ -858,14 +870,14 @@ SR 414.71 in fine
 
 Hochschule
 
-Anhang45
+Anhang46
 (Art. 11)
 
 Zielvorgaben des Bundes
-Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik46.
+Mit diesen Zielvorgaben bestimmt der Bundesrat die Ziele der gesamtschweizerischen Entwicklung der Fachhochschulen gemäss Artikel 1 FHSG unter Berücksichtigung der nationalen Hochschul- und Forschungspolitik47.
 
-45
 46
+47
 
 14
 

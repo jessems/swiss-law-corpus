@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20051005-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ universitarie professionali
 414.711
 
 (Ordinanza sulle scuole universitarie professionali, OSUP)
-dell’11 settembre 1996 (Stato 4 ottobre 2005)
+dell’11 settembre 1996 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoverso 2 e 23 della legge federale del
@@ -31,14 +31,13 @@ Sezione 1: Compiti e prestazioni
 Art. 1
 
 Cicli di studio
-
 (art. 1 cpv. 1 LSUP)3
 
 1 Le scuole universitarie professionali possono proporre cicli di studio nei campi
-
 specifici di cui all’articolo 1 capoverso 1 LSUP.4
-2 Il Dipartimento federale dell’economia5 (dipartimento) opera nel settore della
-selvicoltura d’intesa con il Dipartimento federale dell’interno.
+2 Il Dipartimento federale dell’economia5 (dipartimento) opera nel settore della sel-
+
+vicoltura d’intesa con il Dipartimento federale dell’interno.
 3 Il dipartimento tiene un elenco delle scuole universitarie professionali e dei cicli di
 
 studio riconosciuti che esse propongono.
@@ -57,17 +56,17 @@ RU 1996 2598
 1
 RS 414.71
 2
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 3
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 4
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 5
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 6
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 7
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 
 1
 
@@ -145,12 +144,12 @@ progetti di ricerca applicata e sviluppo siano eseguiti, di regola, in stretta c
 
 2
 
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1358). Abrogato dal n. I dell'O del
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1358). Abrogato dal n. I dell’O del
 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 
 Scuole universitarie professionali – O
 
@@ -161,22 +160,16 @@ adeguato.13
 2 Le scuole universitarie professionali forniscono in particolare servizi quali attività
 
 di perfezionamento, consulenze, studi e perizie nonché ricerca applicata e sviluppo.14
-3 I servizi sono di principio fatturati ai prezzi praticati sul mercato. Gli organi re-
+3I
 
-sponsabili delle scuole universitarie professionali garantiscono trasparenza nella
+servizi sono di principio fatturati ai prezzi praticati sul mercato. Gli organi
+responsabili delle scuole universitarie professionali garantiscono trasparenza nella
 struttura dei prezzi.
 
 Sezione 2:
 Criteri concernenti l’istituzione e l’esercizio di una scuola
 universitaria professionale
 Art. 8 e 915
-Art. 10
-
-Controllo di qualità e valutazione
-(art. 14 cpv. 2 lett. f LSUP)
-
-La scuola universitaria professionale applica un sistema di controllo della qualità e
-di valutazione interna che tiene conto anche del parere degli studenti.
 Art. 11
 
 Obiettivi fissati dalla Confederazione
@@ -195,11 +188,6 @@ Programmi di sviluppo delle scuole universitarie professionali
 1 I programmi di sviluppo delle scuole universitarie professionali contengono indi-
 
 cazioni relative:
-
-13
-14
-15
-
 a.
 
 all’adempimento dei compiti e agli obiettivi fissati dalla Confederazione;
@@ -217,16 +205,6 @@ d.
 
 all’evoluzione dell’effettivo del personale.
 
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Abrogati dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-
-3
-
-414.711
-
-Scuola universitaria
-
 2 Il dipartimento può esigere altre indicazioni ed emanare direttive in merito alla
 
 forma dei programmi di sviluppo.
@@ -237,6 +215,20 @@ Dati statistici
 1 Le scuole universitarie professionali mettono a disposizione delle autorità federali
 
 competenti le indicazioni o i dati necessari, ossia
+13
+14
+15
+
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Abrogati dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+
+3
+
+414.711
+
+Scuola universitaria
+
 a.
 
 per gli studenti, in particolare il numero, la formazione preliminare, lo svolgimento degli studi, l’esito degli esami e la situazione sociale;
@@ -265,7 +257,6 @@ Sezione 1: Diritto ai sussidi16
 Art. 14
 
 ...17
-
 (art. 15 e 18 cpv. 2 LSUP)18
 
 Nell’autorizzare l’istituzione e l’esercizio di una scuola universitaria professionale si
@@ -278,9 +269,17 @@ Art. 15
 
 Base di calcolo
 
-1 L’ammontare dei sussidi per l’insegnamento è calcolato in base ai corsi di esercizio
+1 L’ammontare dei sussidi per l’insegnamento è calcolato in base ai costi di esercizio
 
 legati all’insegnamento. Sono considerati costi d’esercizio le spese di personale, le
+spese di materiale e di prestazioni di servizio, nonché gli altri costi d’esercizio come
+le spese accessorie, le spese di pulizia e le spese di manutenzione di impianti e
+immobili. Le spese di infrastruttura non sono considerate spese di esercizio.
+2 Sono considerati costi di infrastruttura i costi per l’affitto di oggetti propri o appar-
+
+tenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti
+per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
+
 16
 17
 18
@@ -291,7 +290,7 @@ legati all’insegnamento. Sono considerati costi d’esercizio le spese di pers
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1358).
 Rubrica abrogata dal n. I dell’O del 24 apr. 2002 (RU 2002 1358).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
 Originario avanti l’art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
 1° gen. 2003 (RU 2002 1358).
 
@@ -299,13 +298,6 @@ Scuole universitarie professionali – O
 
 414.711
 
-spese di materiale e di prestazioni di servizio, nonché gli altri costi d’esercizio come
-le spese accessorie, le spese di pulizia e le spese di manutenzione di impianti e
-immobili. Le spese di infrastruttura non sono considerate spese di esercizio.
-2 Sono considerati costi di infrastruttura i costi per l’affitto di oggetti propri o appar-
-
-tenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti
-per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
 3 Il Dipartimento può stabilire che le spese amministrative sono prese in considera-
 
 zione soltanto fino a una determinata quota dei costi totali d’esercizio.
@@ -331,34 +323,35 @@ applicata e lo sviluppo.
 2 I sussidi accordati alle scuole universitarie professionali sono calcolati nel modo
 
 seguente:
-a.
 
 20
 21
 22
 
+a.
+
 il 60 per cento dell’importo del sussidio è ripartito in funzione delle attività
 d’insegnamento, di ricerca applicata e di sviluppo. Sono prese in considerazione nel calcolo soltanto le persone la cui attività in questi campi equivale
 ad almeno il 50 per cento di un posto intero, per quanto esse dedichino
 l’equivalente di almeno il 20 per cento di un posto intero all’insegnamento e
-almeno la stessa parte alla ricerca applicata e altrettanto allo sviluppo. Il
-sussidio è accordato alla scuola universitaria professionale in funzione della
+almeno la stessa parte alla ricerca applicata e altrettanto allo sviluppo. Il sussidio è accordato alla scuola universitaria professionale in funzione della
 percentuale di posti in rapporto all’ammontare totale destinato all’insegnamento, alla ricerca applicata e allo sviluppo;
 
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
+b.
+
+il 40 per cento dell’importo del sussidio è ripartito in funzione dei fondi
+apportati da terzi. Il sussidio è accordato alla scuola universitaria professionale in funzione della sua quota nell’ammontare totale dei fondi apportati da
+terzi.
+
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
 Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
 
 5
 
 414.711
-b.
 
 Scuola universitaria
-
-il 40 per cento dell’importo del sussidio è ripartito in funzione dei fondi
-apportati da terzi. Il sussidio è accordato alla scuola universitaria professionale in funzione della sua quota nell’ammontare totale dei fondi apportati da
-terzi.
 
 Sezione 4:23
 Sussidi per i costi d’esercizio delle misure di qualificazione per
@@ -391,12 +384,6 @@ Art. 16cbis
 tiva fra donna e uomo.
 2 In particolare sono considerate misure volte alla parità effettiva fra donna e uomo:
 
-23
-24
-25
-
-6
-
 a.
 
 misure volte ad aumentare la quota del sesso sottorappresentato a livello di
@@ -411,17 +398,24 @@ misure volte a promuovere lo sviluppo di competenze legate al genere;
 c.
 
 misure volte a promuovere la ricerca sui sessi.
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Introdotta dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-
-Scuole universitarie professionali – O
-
-414.711
 
 3 I sussidi ammontano al massimo al 50 per cento dei costi d’esercizio computabili
 
 giusta l’articolo 15 capoverso 1.
+
+23
+24
+25
+
+6
+
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Introdotta dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+
+Scuole universitarie professionali – O
+
+414.711
 
 Sezione 5:26
 Sussidi ai costi d’esercizio per la locazione di oggetti appartenenti
@@ -463,7 +457,13 @@ Importo del sussidio
 
 locali approvato (forfait per unità di superficie). Il Dipartimento stabilisce i criteri di
 calcolo.
+2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondando-
 
+si sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
+3 Emana direttive sulla procedura di presentazione delle domande, di calcolo e di
+
+pagamento. Di massima sono applicate le direttive per la determinazione dei sussidi
+federali per le costruzioni.
 26
 27
 28
@@ -481,14 +481,6 @@ Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 200
 414.711
 
 Scuola universitaria
-
-2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondando-
-
-si sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
-3 Emana direttive sulla procedura di presentazione delle domande, di calcolo e di
-
-pagamento. Di massima sono applicate le direttive per la determinazione dei sussidi
-federali per le costruzioni.
 
 Sezione 7: Procedura di concessione dei sussidi30
 (art. 19 cpv. 2 LSUP)
@@ -536,11 +528,17 @@ ria professionale presenta, per approvazione, il programma dei locali all’Uffi
 federale prima dell’elaborazione dei piani. Se l’Ufficio federale l’approva, essa gli
 presenta il progetto edile, il programma dei locali, la descrizione del progetto e un
 preventivo.
+4 La domanda deve essere accompagnata dall’attestazione scritta secondo cui l’organo responsabile ha dato il suo consenso di principio di assumere la propria parte di
+finanziamento. Inoltre, la scuola universitaria professionale deve fornire la prova che
+non vi sono più infrastrutture disponibili a livello regionale.
+
+Art. 2134
 
 30
 31
 32
 33
+34
 
 8
 
@@ -549,19 +547,12 @@ Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 200
 (RU 2002 1358).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
 (RU 2002 1358).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
 
 Scuole universitarie professionali – O
 
 414.711
-
-4 La
-
-domanda deve essere accompagnata dall’attestazione scritta secondo cui
-l’organo responsabile ha dato il suo consenso di principio di assumere la propria
-parte di finanziamento. Inoltre, la scuola universitaria professionale deve fornire la
-prova che non vi sono più infrastrutture disponibili a livello regionale.
-Art. 2134
 
 Capitolo 3:35 ...
 Art. 22
@@ -591,39 +582,57 @@ in materia di politica delle scuole universitarie e della ricerca.
 3 ...37
 
 Sezione 2:38 Emolumenti
-Art. 25
-1 Per decisioni e prestazioni valgono i seguenti limiti concernenti gli emolumenti:
+Art. 2539
+1 Gli emolumenti per le decisioni e le prestazioni riguardanti il campo d’attività
 
-a.
-34
+dell’Ufficio federale sono disciplinati nell’ordinanza sugli emolumenti UFFT del
+16 giugno 200640.
+2 Non è riscosso alcun emolumento per:
+
 35
 36
 37
 38
+39
+40
 
-nel campo del riconoscimento di diplomi esteri: 100–1000 franchi;
-Abrogato dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell'O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell'O del 14 set. 2005 (RU 2005 4645).
+a.
+
+l’autorizzazione di scuole universitarie professionali (art. 14 LSUP);
+
+b.
+
+l’autorizzazione di programmi di sviluppo (art. 17 LSUP);
+
+c.
+
+la determinazione di nuovi cicli di studio (art. 16 cpv. 3 LSUP);
+Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. 4 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
+in vigore dal 1° ago. 2006 (RS 412.109.3).
+RS 412.109.3
 
 9
 
 414.711
-b.
 
 Scuola universitaria
 
-nel campo della conversione di titoli: 100–300 franchi.
+d.
 
-2 Gli emolumenti vengono fissati in funzione del tempo richiesto. La tariffa oraria
+il riconoscimento di diplomi (art. 7 cpv. 3 lett. a LSUP e art. 8 cpv. 2 lett. b
+LSUP);
 
-varia tra 90 e 200 franchi a seconda della funzione del personale competente.
-3 Per il rimanente si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 200439.
+e.
+
+l’accreditamento di scuole universitarie professionali o di cicli di studio da
+parte del Dipartimento (art. 17a cpv. 2 LSUP).
 
 Capitolo 5: Disposizioni finali
-Art. 2640
+Art. 2641
 
 Disposizioni transitorie
 (art. 25 cpv. 1 LSUP)
@@ -652,12 +661,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1996.
 
-39
-40
+41
 
 10
 
-RS 172.041.1
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1358).
 
@@ -665,7 +672,7 @@ Scuole universitarie professionali – O
 
 414.711
 
-Disposizioni transitorie relative alla modifica del 14 settembre 200541
+Disposizioni transitorie relative alla modifica del 14 settembre 200542
 A
 Titoli protetti
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
@@ -673,7 +680,7 @@ Titoli protetti
 diritto vigente nei campi specifici di cui all’articolo 1 capoverso 1 lettere a–g LSUP
 prima dell’entrata in vigore della modifica del 14 settembre 2005 dell’ordinanza
 sulle scuole universitarie professionali o in virtù della disposizione transitoria A
-della modifica del 17 dicembre 200442 della LSUP, può portare i seguenti titoli
+della modifica del 17 dicembre 200443 della LSUP, può portare i seguenti titoli
 protetti a dipendenza del campo specifico di studio:
 a.
 
@@ -681,11 +688,11 @@ ingegnere SUP;
 
 b.
 
-architetta SUP / architetto SUP;
+architetta SUP/architetto SUP;
 
 c.
 
-chimica SUP / chimico SUP;
+chimica SUP/chimico SUP;
 
 d.
 
@@ -697,7 +704,7 @@ specialista SUP in informazione e documentazione;
 
 f.
 
-informatica di gestione SUP / informatico di gestione SUP;
+informatica di gestione SUP/informatico di gestione SUP;
 
 g.
 
@@ -705,19 +712,19 @@ designer SUP;
 
 h.
 
-conservatrice-restauratrice SUP / conservatore-restauratore SUP;
+conservatrice-restauratrice SUP/conservatore-restauratore SUP;
 
 i.
 
-infermiera diplomata SUP / infermiere diplomato SUP;
+infermiera diplomata SUP/infermiere diplomato SUP;
 
 j.
 
-esperta in salute e cure infermieristiche SUP / esperto in salute e cure infermieristiche SUP;
+esperta in salute e cure infermieristiche SUP/esperto in salute e cure infermieristiche SUP;
 
 k.
 
-levatrice diplomata SUP / ostetrico diplomato SUP;
+levatrice diplomata SUP/ostetrico diplomato SUP;
 
 l.
 
@@ -730,23 +737,24 @@ dietista diplomata SUP;
 
 o.
 
-specialista in radiologia medico-tecnica diplomata SUP / specialista in radiologia medico-tecnica diplomato SUP.
+specialista in radiologia medico-tecnica diplomata SUP/specialista in radiologia medico-tecnica diplomato SUP.
 
 2 Chiunque ha conseguito un diploma di scuola universitaria professionale nei campi
 
 specifici di cui all’articolo 1 capoverso 1 lettere h–k LSUP prima dell’entrata in
 vigore della modifica del 14 settembre 2005 dell’ordinanza sulle scuole universitarie
 professionali o in virtù della disposizione transitoria A della modifica del 17 dicembre 2004 della LSUP, può portare i rispettivi titoli protetti in virtù della decisione del
-25 ottobre 200143 del Consiglio delle scuole universitarie professionali (allegata al
+25 ottobre 200144 del Consiglio delle scuole universitarie professionali (allegata al
 regolamento della Conferenza dei direttori cantonali della pubblica educazione
 
-41
 42
 43
+44
 
 RU 2005 4645
 RS 414.71 in fine
-Non pubblicato nella RU. Il testo della Dec. può essere richiesto all’UFFT, Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo www.bbt.admin.ch.
+Non pubblicato nella RU. Il testo della Dec. può essere richiesto all’UFFT,
+Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo www.bbt.admin.ch.
 
 11
 
@@ -756,8 +764,9 @@ Scuola universitaria
 
 (CDPE) del 10 giugno 1999 sul riconoscimento dei diplomi cantonali delle scuole
 universitarie professionali).
-3 Al titolo protetto può essere aggiunta la menzione «diplomata / diplomato». Il
-titolo può essere completato con l’indicazione del ciclo di studio.
+3 Al titolo protetto può essere aggiunta la menzione «diplomata/diplomato». Il titolo
+
+può essere completato con l’indicazione del ciclo di studio.
 4 Il dipartimento protegge i titoli per cicli di studio autorizzati a titolo sperimentale.
 
 B
@@ -765,7 +774,7 @@ Titoli supplementari
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
 
 diritto precedente prima dell’entrata in vigore della modifica del ... dell’OSUP o in
-virtù della disposizione transitoria A della modifica del 17 dicembre 200444 della
+virtù della disposizione transitoria A della modifica del 17 dicembre 200445 della
 LSUP, può portare, a partire dal 1o gennaio 2009, i seguenti titoli protetti, in aggiunta ai titoli in virtù della disposizione transitoria A della modifica del 14 settembre
 2005 dell’ordinanza sulle scuole universitarie professionali:
 a.
@@ -797,11 +806,10 @@ D
 Aiuti finanziari
 1 Il credito annualmente disponibile per aiuti finanziari secondo la lettera C delle
 
-disposizioni transitorie della modifica del 17 dicembre 200445 della LSUP è ripartito
+disposizioni transitorie della modifica del 17 dicembre 200446 della LSUP è ripartito
 come segue:
-
-44
 45
+46
 
 12
 
@@ -851,15 +859,15 @@ massimo al 40 per cento dei costi per progetti e misure di qualificazione.
 
 Scuola universitaria
 
-Allegato46
+Allegato47
 (art. 11)
 
 Obiettivi della Confederazione
 Gli obiettivi fissati dal Consiglio federale servono a definire l’evoluzione, su scala
-nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca47.
+nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca48.
 
-46
 47
+48
 
 14
 
@@ -895,6 +903,7 @@ scopo, elaborano congiuntamente i principi e criteri per l’assegnazione dei
 sussidi in conformità alla legislazione in materia (ad esempio tasso standard
 dei costi e dimensioni minime dei cicli di studio).
 
-Nuovo testo giusta il n. IV dell'O del 14 set. 2005 (RU 2005 4645).
-Vedi DCF del 17 nov. 2004 sugli obiettivi di riforma del «panorama universitario svizzero 2008». Il relativo comunicato stampa del 18 nov. 2004 può essere richiesto all’UFFT,
-Effingerstrasse 27, 3003 Berna oppure consultato all’indirizzo www.admin.ch.
+Nuovo testo giusta il n. IV dell’O del 14 set. 2005 (RU 2005 4645).
+Vedi DCF del 17 nov. 2004 sugli obiettivi di riforma del «panorama universitario
+svizzero 2008». Il relativo comunicato stampa del 18 nov. 2004 può essere richiesto
+all’UFFT, Effingerstrasse 27, 3003 Berna oppure consultato all’indirizzo www.admin.ch.
