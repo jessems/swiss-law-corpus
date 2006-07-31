@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "824.21"
 title: "Loi concernant la Chambre cantonale de conciliation"
 lang: "fr"
-version: "1985-09-01"
-source: "https://www.lexfind.ch/tolv/46851/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/46853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8807"
 format: "pdf"
 ---
@@ -94,9 +94,8 @@ Art. 6 1 Le président, son suppléant, les membres et leurs suppléants
 sont nommés par le Gouvernement pour une période de quatre ans.
 2
 
-Ils sont rééligibles au terme de la période quadriennale. Ils quittent
-leurs fonctions à la fin de l'année au cours de laquelle ils atteignent l'âge
-de soixante-cinq ans révolus.
+Ils sont rééligibles au terme de la période quadriennale.7)
+
 3
 
 La nomination a lieu sur proposition des organisations faîtières
@@ -164,6 +163,11 @@ dans une égale proportion.
 Les articles 9 à 13 du Code de procédure civile du canton du Jura4)
 sont applicables par analogie à l'incapacité et à la récusation des
 membres de la Chambre de conciliation.
+
+3
+
+824.21
+
 Défaut ou retard
 des membres
 
@@ -171,11 +175,6 @@ Art. 13 1 Les membres et suppléants qui, sans motif valable et sans
 s'être fait excuser suffisamment tôt, ne participent pas aux audiences ou
 n'arrivent pas à l'heure fixée, s'exposent à se voir infliger par le président
 une amende de 20 à 100 francs.
-
-3
-
-824.21
-
 2
 
 Si le membre absent fait valoir ultérieurement les motifs de son
@@ -225,6 +224,10 @@ complément d'enquête avant de formuler sa proposition de médiation,
 elle ordonne l'administration des preuves et fixe une nouvelle
 audience le plus tôt possible.
 
+4
+
+824.21
+
 Acceptation ou
 refus de la
 proposition de
@@ -236,13 +239,9 @@ suffisant pour se prononcer définitivement; à la requête d'une des
 parties, ce délai peut être prolongé.
 2
 
-A défaut de refus durant le délai, la médiation est réputée acceptée.
-
-4
-
-824.21
-
 Procès-verbal
+
+A défaut de refus durant le délai, la médiation est réputée acceptée.
 
 Art. 18 1 Les débats devant la Chambre sont consignés dans un procèsverbal; il mentionnera la composition de la Chambre, les conclusions des
 parties, le déroulement des débats ainsi que la proposition de médiation.
@@ -287,6 +286,11 @@ travail.
 La Chambre prend acte des violations de la paix du travail et les rend
 publiques selon la manière qu'elle jugera appropriée, lorsque la partie en
 faute ne change pas d'attitude.
+
+5
+
+824.21
+
 5
 
 Demeurent réservées les sanctions prévues dans les contrats collectifs
@@ -297,11 +301,6 @@ Frais
 Art. 21 1 La procédure est gratuite; il n'est pas alloué de dépens;
 toutefois, en cas de défaut injustifié d'une partie, celle-ci supporte les
 frais de procédure qui seraient perçus pour une affaire civile ordinaire.5)
-
-5
-
-824.21
-
 2
 
 Les indemnités dues au président, aux membres et au secrétaire de la
@@ -332,6 +331,10 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
+6
+
+824.21
+
 1)
 
 2)
@@ -340,6 +343,7 @@ Le secrétaire général : Joseph Boinay
 5)
 
 6)
+7)
 
 Loi du 7 février 1978 concernant les chambres cantonales de conciliation
 (RSB 833.21)
@@ -347,9 +351,9 @@ RS 821.41
 RSJU 173.11
 RSJU 271.1
 Nouvelle teneur selon le ch. I de la loi du 20 juin 1985, en vigueur depuis le
-er
-1 septembre 1985
-er
-1 janvier 1979
+1er septembre 1985
+1er janvier 1979
+Nouvelle teneur selon le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août
+2006
 
-6
+7
