@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.311"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/139/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/142/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31"
 format: "pdf"
 ---
@@ -301,10 +301,13 @@ Halbtage schulfrei erklären. 5)
 V Volksschule
 
 3bis
-Im Rahmen der Fortbildungsvorgaben des Erziehungsdepartementes 1)
-kann die Schulpflege für schulinterne Fortbildung der Lehrkräfte pro
-Schuljahr bis zu vier Halbtage zusätzlich frei erklären, soweit der Fortbildungszweck die Teilnahme sämtlicher oder eines Grossteils der Lehrkräfte erfordert und die Stellvertretung nicht gewährleistet werden kann.
-Den Eltern sind die Daten spätestens zu Beginn des betreffenden Semesters mitzuteilen. 2)
+Im Rahmen der Fortbildungsvorgaben des Departements Bildung,
+Kultur und Sport kann die Schulpflege für schulinterne Fortbildung der
+Lehrkräfte pro Schuljahr bis zu vier Halbtage zusätzlich frei erklären,
+soweit der Fortbildungszweck die Teilnahme sämtlicher oder eines
+Grossteils der Lehrkräfte erfordert und die Stellvertretung nicht
+gewährleistet werden kann. Den Eltern sind die Daten spätestens zu
+Beginn des betreffenden Semesters mitzuteilen. 1)
 4
 Andere schulfreie Tage sind nicht zulässig.
 
@@ -312,6 +315,8 @@ Schulanlässe
 
 Absenzen des
 Schülers
+
+Absenzenkontrolle
 
 § 16
 1
@@ -340,9 +345,10 @@ zusätzlich einen Urlaub bis zu einem Tag zu gewähren.
 Für andere voraussehbare Urlaubstage ist im Voraus bei der Schulpflege
 schriftlich die Bewilligung einzuholen. Sie darf nur aus wichtigen
 Gründen erteilt werden.
-
-1) Heute: Departement Bildung, Kultur und Sport
-2) Eingefügt durch Verordnung vom 5. Juni 1996, in Kraft seit 1. August 1996
+§ 18
+1
+Als eine Absenz gilt eine versäumte Unterrichtsstunde oder ein Schulhalbtag.
+1) Eingefügt durch Verordnung vom 5. Juni 1996, in Kraft seit 1. August 1996
 
 (AGS 1996 S. 119).
 
@@ -352,17 +358,14 @@ V Volksschule
 
 421.311
 
-§ 18
-1
-Als eine Absenz gilt eine versäumte Unterrichtsstunde oder ein Schul- Absenzenkontrolle
-halbtag.
-2
 Der Klassenlehrer führt ein Verzeichnis über die Absenzen.
-3
 Fachlehrer melden die Absenzen dem Klassenlehrer.
 4
 Alle Absenzen ohne zureichende Begründung sind unverzüglich der
 Schulpflege zu melden.
+2
+3
+
 § 19 1)
 Bei unvorhersehbaren Absenzen der Lehrpersonen dürfen die Absenzen der
 Schülerinnen und Schüler der Primarstufe nicht ohne vorherige Mitteilung Lehrperson
@@ -386,6 +389,11 @@ Besucht ein Schüler nach Erfüllung der Schulpflicht den Unterricht an Schulbes
 der Volksschule weiter, so ist ein vorzeitiger Austritt nur auf Gesuch der Schulpflicht
 seiner gesetzlichen Vertreter und in der Regel nur auf Semesterende
 möglich.
+2
+Schüler haben das Recht, diejenige Grundausbildung abzuschliessen, die
+ihren Fähigkeiten entspricht und deren Anforderungen sie erfüllen. Sind
+die promotionsrelevanten Voraussetzungen erfüllt, ist ein dazu not-
+
 1) Fassung gemäss Verordnung über die Anstellung und Löhne der Lehrpersonen
 
 (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005 (AGS 2004 S. 260).
@@ -402,17 +410,13 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 V Volksschule
 
-Schüler haben das Recht, diejenige Grundausbildung abzuschliessen, die
-ihren Fähigkeiten entspricht und deren Anforderungen sie erfüllen. Sind
-die promotionsrelevanten Voraussetzungen erfüllt, ist ein dazu notwendiger Übertritt in den entsprechenden Oberstufentyp zu gewährleisten.
+wendiger Übertritt in den entsprechenden Oberstufentyp zu gewährleisten.
 Bezirksschüler, die beim ersten Mal an der Abschlussprüfung die
 Übertrittsberechtigung an eine Maturitätsschule nicht erlangen, haben das
 Recht, die 4. Klasse zu wiederholen. Bestehen in einem konkreten Fall
 Zweifel, dass die Übertrittsberechtigung mit einer Wiederholung erreicht
 werden kann, kann die Schulpflege diese von einem vorgängigen Besuch
 einer Laufbahnberatung abhängig machen.
-
-2
 
 Rechte
 
@@ -423,11 +427,11 @@ Der Schüler hat das Recht, von seinen Lehrern und der Schulleitung in
 schulischen Sachfragen sowie in persönlichen Anliegen und Problemen
 angehört zu werden.
 § 23
+1
 Der Schüler ist zu pünktlichem und regelmässigem Schulbesuch verpflichtet.
 2
 Er hat seine Arbeiten sorgfältig und gewissenhaft auszuführen und die
 Anweisungen des Lehrers im Unterricht zu befolgen.
-1
 
 II. Eltern
 
@@ -448,6 +452,9 @@ Die Eltern beziehungsweise Pflegeeltern
 a) arbeiten mit den Lehrpersonen und der Schule zusammen und
 verhalten sich gegenüber den Lehrpersonen, der Schulleitung und der
 Schulpflege kooperativ;
+b) fördern verbindliche und zuverlässige Leistungen ihrer Kinder in der
+Schule;
+c) haben ihre Kinder zur Erledigung der Hausaufgaben anzuhalten;
 1
 
 1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
@@ -460,12 +467,9 @@ V Volksschule
 
 421.311
 
-b)
+d)
 
-fördern verbindliche und zuverlässige Leistungen ihrer Kinder in der
-Schule;
-c) haben ihre Kinder zur Erledigung der Hausaufgaben anzuhalten;
-d) schicken ihre Kinder ausgeruht, verköstigt, sauber und korrekt sowie
+schicken ihre Kinder ausgeruht, verköstigt, sauber und korrekt sowie
 den Witterungsverhältnissen angepasst gekleidet zur Schule;
 e) unterstützen und verstärken die Erziehungsbemühungen der Schule.
 2
@@ -489,6 +493,9 @@ Schulsozialarbeiter sowie die Schulträger in fachlichen Belangen.
 Die Fachkommission, die vom Departement Bildung, Kultur und Sport
 eingesetzt wird, besteht aus 5–7 Mitgliedern. Sie wird durch die Leiterin
 beziehungsweise den Leiter des Inspektorats Volksschule präsidiert; die
+Leiterin beziehungsweise der Leiter der Sektion Schulpsychologie gehört
+ihr von Amts wegen an.
+
 1) Aufgehoben durch § 30 Abs. 1 der Verordnung zur geleiteten Schule vom 23.
 
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 735).
@@ -511,23 +518,14 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 V Volksschule
 
-Leiterin beziehungsweise der Leiter der Sektion Schulpsychologie gehört
-ihr von Amts wegen an.
-
-10
-
-V Volksschule
-
-421.311
-
 D. 1)
 I. … 2)
 § 30 3)
 
-II. 4)
+I. ... 4)
 §§ 31–32 5)
 
-III. 6)
+III. … 6)
 §§ 33–36 7)
 
 II. … 8)
@@ -565,11 +563,11 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
-11
-
-421.311
+10
 
 V Volksschule
+
+421.311
 
 § 40–40b 1)
 
@@ -578,13 +576,10 @@ IV. … 2)
 § 42–44 4)
 
 V. Privatschulen und private Schulung 5)
-
-Privatschulen:
-Bewilligungsvoraussetzungen
-
 § 44a 6)
-Für die Erteilung einer Bewilligung zur Errichtung einer Privatschule
-gelten folgende Voraussetzungen:
+Für die Erteilung einer Bewilligung zur Errichtung einer Privatschule Privatschulen:
+Bewilligungsgelten folgende Voraussetzungen:
+voraussetzungen
 a) in Bezug auf die Bildungsziele, den Lehrplan, die Ausbildung der
 Lehrpersonen und die räumlichen Anforderungen hat die Privatschule
 den öffentlichen Schulen zu entsprechen;
@@ -614,20 +609,22 @@ November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 734).
 
 (AGS 2005 S. 270).
 
-12
-
-V Volksschule
+11
 
 421.311
 
+Private Schulung:
+Nachweis des
+genügenden
+Unterrichts
+
+V Volksschule
+
 § 44b 1)
 1
-Der Nachweis des genügenden Unterrichts wird seitens der Eltern Private Schulung:
-des
-beziehungsweise Pflegeeltern gegenüber der zuständigen Schulpflege Nachweis
-genügenden
+Der Nachweis des genügenden Unterrichts wird seitens der Eltern
+beziehungsweise Pflegeeltern gegenüber der zuständigen Schulpflege
 erbracht, sofern folgende Bedingungen erfüllt werden:
-Unterrichts
 a) die Bildungsziele haben jenen der öffentlichen Schulen zu
 entsprechen;
 b) eine Person darf im selben Semester nicht mehr als fünf Kinder
@@ -658,10 +655,13 @@ Person der zuständigen Schulpflege die Zuweisung des Kinds in die
 öffentliche Schule.
 
 E. Disziplinarmassnahmen
+
+Schulausschluss 2)
+
 § 45
 1
-Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten Schul2)
-Schulausschlusses Meldung zu erstatten und demselben die Akten über ausschluss
+Die Schulpflege hat dem Inspektorat im Zeitpunkt eines geplanten
+Schulausschlusses Meldung zu erstatten und demselben die Akten über
 
 1) Eingefügt durch Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
 
@@ -670,11 +670,11 @@ Schulausschlusses Meldung zu erstatten und demselben die Akten über ausschluss
 
 (AGS 2005 S. 270).
 
-13
-
-421.311
+12
 
 V Volksschule
+
+421.311
 
 die Schülerin oder den Schüler zur Einsichtnahme zur Verfügung zu
 stellen. 1)
@@ -691,24 +691,17 @@ Im Übrigen gelten die Vorschriften des in Abs. 2 erwähnten Gesetzes. 4)
 § 46 5)
 
 F. Übergangsbestimmungen
-
-Freiwillige
-Wiederholung
-einer Klasse
-
 § 47
-Die freiwillige Wiederholung einer Klasse ist auf begründetes Gesuch der
-Eltern mit Bewilligung der Schulpflege möglich. Als Gründe gelten
+Die freiwillige Wiederholung einer Klasse ist auf begründetes Gesuch der Freiwillige
+Eltern mit Bewilligung der Schulpflege möglich. Als Gründe gelten Wiederholung
+einer Klasse
 längere Krankheit und unregelmässiger Bildungsgang.
 § 48 6)
 
 G. Inkrafttreten
-
-Inkrafttreten
-
 § 49
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt,
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt, Inkrafttreten
 unter Vorbehalt von Absatz 3, mit Beginn des Schuljahres 1985/86 in
 Kraft.
 1) Fassung gemäss Verordnung vom 11. Mai 2005, in Kraft seit 1. August 2005
@@ -729,11 +722,11 @@ Kraft.
 und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
 
-14
-
-V Volksschule
+13
 
 421.311
+
+V Volksschule
 
 Die folgenden Erlasse sind aufgehoben:
 a) Reglement für die Primarschulen vom 20. Februar 1964 1);
@@ -769,14 +762,14 @@ und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004, in
 Kraft seit 1. Januar 2005 (AGS 2004 S. 306).
 10) AGS Bd. 10 S. 91, 142
 
-15
-
-421.311
+14
 
 V Volksschule
 
+421.311
+
 Anhang 1 1)
-Lehrplan für die Volksschule
+Lehrplan für den Kindergarten und die Volksschule
 
 Anhang 2 2)
 Liste der obligatorischen und der empfohlenen Lehrmittel für die
@@ -784,9 +777,9 @@ Volksschule 3)
 Diese Anhänge werden durch Verweisung publiziert. Sie können bei der
 Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei der Staatskanzlei sowie beim Lehrmittelverlag bezogen werden.
 
-1) Fassung gemäss Verordnung vom 26. Mai 2004, in Kraft seit 1. August 2004
+1) Fassung gemäss Verordnung vom 15. Februar 2006, in Kraft seit 1. August
 
-(AGS 2004 S. 68).
+2006 (AGS 2006 S. 28).
 2) Eingefügt durch Verordnung vom 25. September 2002, in Kraft seit 1. Januar
 
 2003 (AGS 2002 S. 422).
@@ -794,4 +787,4 @@ Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und bei 
 
 (AGS 2004 S. 68).
 
-16
+15
