@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/76391/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/76396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,69 +12,67 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-RRB vom 5. Mai 1970
+RRB vom 5. Mai 1970 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 1
 gestützt auf § 92 des Volksschulgesetzes vom 14. September 1969 )
 beschliesst:
+
 I. Teil
 
 Allgemeine Bestimmungen
 § 1.
 Lehrmittel und Schulmaterialien G § 7
 Unter den Begriff der Lehrmittel und Schulmaterialien fallen:
-a) allgemeine Lehrmittel wie Veranschaulichungsmittel (z.B. Wandkarten), Apparate und Gruppenausrüstungen sowie technische Unterrichtshilfen (z.B. Radio, Geräte für den audiovisuellen Unterricht);
+a) allgemeine Lehrmittel, Apparate, Gruppenausrüstungen sowie techni2
+sche Unterrichtshilfen; )
 b) individuelle Lehrmittel und Werkzeuge für die Schüler;
 c) Verbrauchsmaterial.
-2
-
-§ 2. ... )
 3
 
-§ 3. ) 2. Beginn des Schuljahres im Spätsommer
-1
-Das Schuljahr beginnt am Montag nach dem 10. August. Fällt Mariä
-Himmelfahrt auf einen Dienstag, so beginnt das Schuljahr am Mittwoch.
-1bis
-Der Regierungsrat kann zur Koordination mit andern Kantonen den
+§ 2. ... )
 4
-Beginn des Schuljahres auf ein anderes Datum ansetzen. )
+
+§ 3. ) 2. Schuljahr
+1
+Das Schuljahr beginnt administrativ am 1. August und endet am 31. Juli.
+Das erste Semester dauert vom 1. August bis 31. Januar und das 2. Semester vom 1. Februar bis 31. Juli.
 2
-Das Schuljahr endigt frühestens 6 Wochen vor Beginn des neuen Schuljahres.
+Der Unterricht beginnt am Montag nach dem 10. August. Fällt Maria
+Himmelfahrt auf einen Dienstag, so beginnt das Schuljahr am Mittwoch.
 3
 Die Frühlingsferien dauern wenigstens zwei Wochen. Sie müssen ganz im
 April liegen.
 4
-Die Aufsichtsbehörde setzt in regionaler Zusammenarbeit fest:
-a) Die Herbst-, Weihnachts-, Februar- und Frühlingsferien; sie sind so zu
-bemessen, dass die Gesamtzahl der Ferienwochen 13 nicht übersteigt.
-b) Die Dauer der Sommerferien.
+Die kommunale Aufsichtsbehörde setzt in regionaler Zusammenarbeit
+fest:
+a) Die Herbst, Februar-, Frühlings- und Sommerferien; sie sind so zu bemessen, dass die Unterrichtszeit gemäss § 8 Absatz 1 des Volksschulgesetzes nicht unterschritten ist;
 ________________
 1
 
 )
 )
+)
 
 2
-
 3
-
-)
-)
 
 4
 
+)
+
 BGS 413.411.
-§ 2 aufgehoben durch § 20 Ziff. 4. Schuljahrverordnung vom 27. Oktober 1987.
+§ 1 Buchstabe a Fassung vom 4. April 2006.
+§ 2 aufgehoben durch § 20 Ziffer 4. Schuljahrverordnung vom 27. Oktober
+1987.
 GS 90, 994;
-Fassung nach § 20 Ziff. 4 Schuljahrverordnung.
-bis
-§ 3 Abs. 1 eingefügt am 10. April 1990; GS 91, 639.
+§ 3 Fassung vom 4. April 2006.
 
 1
 
 413.121.1
+b) die Dauer der Sommerferien.
 § 4.
 3. Verlegung des Unterrichts in Schullager
 Die Verlegung des Unterrichts in Schullager gilt nicht als Ferien; sie kann
@@ -83,24 +81,24 @@ Die Verlegung des Unterrichts in Schullager gilt nicht als Ferien; sie kann
 4. Sport- und Wanderlager
 Sport- und Wanderlager gelten nicht als Ferien, sofern sie unter Leitung
 der Lehrerschaft stehen und nicht länger als 8 Schultage dauern.
-§ 6.
-5. Ferienplan
 1
-Die Aufsichtsbehörden haben den Ferienplan spätestens ein Jahr vor der
+
+§ 6. ) 5. Ferienplan
 1
-zu regelnden Periode dem Departement für Bildung und Kultur ) einzureichen.
+Die kommunale Aufsichtsbehörde hat den Ferienplan spätestens ein Jahr
+vor der zu regelnden Periode der kantonalen Aufsichtsbehörde einzureichen.
 2
-Die Aufsichtsbehörden haben den Ferienplan in geeigneter Form öffentlich bekannt zu machen.
-§ 7.
+Die kommunale Aufsichtsbehörde hat den Ferienplan in geeigneter Form
+öffentlich bekannt zu machen.
+2
+
+§ 7. )
 
 Bildungsplan
-1. Allgemein G § 9
-1
-Der Regierungsrat erlässt Bildungspläne für die einzelnen Schularten. Für
-die Sonderschule genehmigt er die pädagogischen Richtlinien.
-2
-Arbeitsschul- und Hauswirtschaftsschul-Unterricht sowie Werkunterricht
-werden in diese Bildungspläne einbezogen.
+ter
+1. Allgemein G §§ 9, 79, 79
+Der Regierungsrat erlässt die Bildungspläne (Rahmenlehrpläne) des Kindergartens und der Volksschule. Das Departement erlässt die Standardbildungspläne (Lehrpläne) für die einzelnen Schularten, Schulstufen und
+Unterrichtszweige.
 § 8.
 2. Inhalt
 Die Bildungspläne enthalten:
@@ -115,219 +113,132 @@ d) die wöchentliche Verteilung der Unterrichtsstunden.
 3. Koordination
 Die Bildungspläne gewährleisten die Koordination innerhalb einer Schulstufe (Durchlässigkeit), von Schulstufe zu Schulstufe und im Schulwesen
 der deutschsprachigen Schweiz.
-§ 10. 4. Verfahren
-Mit der Schaffung der Bildungspläne beauftragt das Departement für
-2
-Bildung und Kultur ) Kommissionen. Sie ziehen die interessierten Lehrervereine, Stufen- und Fachkonferenzen zur Vernehmlassung und Mitarbeit
-heran und stehen in Verbindung mit den direkt unter- und übergeordneten Stufen und Schularten, mit den Berufsschulen, den Abteilungen der
-Kantonsschulen und interkantonalen Organen.
+3
 
+§ 10. ) 4. Verfahren
+Mit der Schaffung der Bildungspläne beauftragt das Departement interne
+oder externe Stellen.
+4
+
+§ 11. ... )
 ________________
 1
 
 )
 )
+)
+4
+)
+2
+3
 
 2
 
-2
-
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 6 Fassung vom 4. April 2006.
+§ 7 Fassung vom 4. April 2006.
+§ 10 Fassung vom 4. April 2006.
+§ 11 aufgehoben am 4. April 2006.
 
 413.121.1
-§ 11.
-
-Stundenplan
-1. Genehmigung G § 10
-Die Genehmigung der Stundenpläne obliegt im Namen des Departementes
-1
-für Bildung und Kultur ) dem Inspektorat.
 § 12. 2. Tagesschule
 Wo ein grosser Teil der Schüler weite Schulwege zurückzulegen hat und
 die Mittagsverpflegung in der Schule eingenommen werden kann, bleibt
 eine besondere zeitliche Regelung des Schultages vorbehalten.
 § 13. 3. Religionsunterricht
 Der Religionsunterricht soll so angesetzt werden, dass dadurch keine vermeidbaren Zwischenstunden entstehen.
-2
+bis 1
 
-§ 14. ) Schülerzahl; Grundsatz G § 12
-Die Grösse der Abteilungen in der Volksschule richtet sich nach den folgenden Vorschriften, soweit nicht in aussergewöhnlichen Fällen eine abweichende Regelung notwendig ist.
-bis 3
-
-§ 14 . ) Primarschule
-In Schulgemeinden bis zu 60 Schülern legt der Regierungsrat im Einzelfall
-die Anzahl Lehrerstellen fest.
-2
-In Schulgemeinden mit über 60 Schülern sind grundsätzlich Abteilungsgrössen von 16 bis 26 Schülern einzuhalten. Es ist ein Durchschnitt von
-wenigstens 20 Schülern zu erreichen.
-3
-Gegen den Willen einer Schulgemeinde wird die letzte Lehrerstelle und
-damit die betreffende Schule erst aufgehoben, wenn der Schülerbestand
-nicht nur für kurze Zeit unter 8 sinkt. Die Lehrerstelle kann auf Antrag der
-Schulgemeinde wieder errichtet werden, wenn für drei aufeinanderfolgende Schuljahre mit einer Zahl von wenigstens 10 Schülern zu rechnen
-ist.
-1
-
-ter 4
-
-§ 14 . ) Oberstufe der Volksschule
-An den Sekundar- und Bezirksschulen sind Abteilungsgrössen zwischen
-5
-16 und 26 einzuhalten. )
-2
-Für die Weiterführung des Sonderzuges an der 3. Klasse der Bezirksschule
-können abweichende Regelungen im Einverständnis mit dem Amt für
-Volksschule und Kindergarten getroffen werden.
-3
-Oberschulen sollen zwischen 10 und 18 Schüler zählen.
-4
-Liegt der durchschnittliche Schülerbestand einer Schulgemeinde auf der
-Oberstufe der Volksschule pro Klasse innerhalb eines Schulkreises unter 16,
-so hat das Amt für Volksschule und Kindergarten zu prüfen, ob andere
-Lösungen zu treffen sind (beispielsweise durch Zusammenlegung von
-5
-Schulen). An Klassen des 10. Schuljahres soll der Bestand pro Abteilung in
-der Regel mindestens 12 betragen.
-1
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-neue Departementsbezeichnung ab 1. August 2000
-§ 14 Fassung vom 1. Mai 1984; GS 89, 468.
 bis
-§ 14 Fassung vom 10. Januar 1995; GS 93, 434.
-ter
-§ 14 Fassung vom 6. April 1993; GS 92, 740.
-ter
-§ 14 Abs. 1 Fassung vom 10. Januar 1995. GS 93, 434.
 
+§ 13 . ) Fachliche Leistungsvereinbarung G § 5
+1. Inhalt und Dauer
+1
+Die fachliche Leistungsvereinbarung umschreibt das gesamte Volksschulund Kindergartenangebot der Schulgemeinde, die zu erbringenden Leistungen, die damit verbundenen finanziellen Mittel (Pensenbewilligung),
+die Verantwortlichkeiten sowie die Mitwirkungs- und Kontrollrechte der
+Trägerschaft.
+2
+Die fachliche Leistungsvereinbarung kann für maximal drei Jahre abgeschlossen werden.
 3
+Das kantonale Volksschul- und Kindergartenangebot richtet sich nach
+den Bildungsplänen und beinhaltet:
+a) das obligatorische Bildungsangebot (Pflichtbereich);
+b) das fakultative Bildungsangebot (Wahl- bzw. Wahlpflichtbereich).
+4
+Das kommunale Volksschul- und Kindergartenangebot richtet sich nach
+den speziellen Bedürfnissen der Schulgemeinde und beinhaltet:
+a) das Förderangebot im schriftsprachlichen und mathematischen Bereich
+(Teilleistungsstörungen);
+b) das Förderangebot in Sprachentwicklung und Kommunikation (Logopädie);
+c) das Angebot für die Integration von fremdsprachigen Schülern
+(Deutsch für Fremdsprachige);
+d) das Angebot für zugezogene Schüler im Bereich der Frühfremdsprachen;
+e) das Angebot für Schüler mit besonderer kognitiver Leistungsfähigkeit
+(Begabtenförderung);
+f) den zusätzlichen Unterricht für Blockzeitenmodelle/Tagesschulen;
+g) das Freifachangebot.
+ter 2
 
-413.121.1
-quater 1
-
-. ) Kleinklassen
-§ 14
-Kleinklassen sollen je Abteilung zwischen 6 und 12 Schüler zählen.
-quinquies
-
-.2) Sonderschulen
-§ 14
-Für die Sonderschulen gelten die Vorschriften der Spezialgesetzgebung.
-sexies 3
-
-§ 14 . ) Unterricht in Lerngruppen Primarschule
-Einklassige Abteilungen an Primarschulen, deren Bestand unter 16 liegt,
-septies
-dürfen vorbehältlich § 14
-im Unterricht nicht in Lerngruppen aufgeteilt werden.
-2
-Einklassige Abteilungen an Primarschulen, deren Bestand über 15 liegt,
-müssen im Unterricht in Lerngruppen aufgeteilt werden.
+§ 13 . ) 2. Staatsbeiträge, Terminierung und Einzelheiten
 1
-
-septies 4
-
-§ 14
-. ) Werken, Hauswirtschaft und Kleinklassen
-1
-Im Werk- und Hauswirtschaftsunterricht werden pro Klasse höchstens 2
-Abteilungen gebildet. Die Abteilungen sollen grundsätzlich 8 bis 13 Schüler zählen. Es sind gegebenenfalls klassenübergreifende und in Ausnahmefällen schulart- oder jahrgangsübergreifende Lösungen zu treffen.
+bis
+Für das kantonale sowie das kommunale Bildungsangebot nach § 13
+Absatz 4 Buchstaben a bis d leistet der Kanton Staatsbeiträge.
 2
-Kleinklassen, deren Bestand 10 oder mehr Schüler umfassen, werden in
-der Regel in Lerngruppen (Halbklassen) aufgeteilt. Die Abteilungen sollen
-mindestens 5 Schüler umfassen.
-octies 5
-
-§ 14 . ) Oberstufe
-In andern Fächern dürfen einklassige Abteilungen der Oberstufe nicht
-geteilt werden.
-novies 6
-
-§ 14
-. ) Freifächer
-In den Freifächern haben die Abteilungen in der Regel mindestens
-8 Schüler zu umfassen. Liegt der Abteilungsbestand in den Sprachfächern
-und in der Ergänzungsmathematik unter 6 Schülern, so wird die Lektionszahl gekürzt. Das Amt für Volksschule und Kindergarten bestimmt die
-Lektionszahl.
-decies 7
-
-§ 14
-. ) Ausnahmen und Einsatz von Schulassistenten
-1
-Ausnahmen bedürfen der vorgängigen Bewilligung durch das Amt für
-Volksschule und Kindergarten.
-2
-Das Amt für Volksschule und Kindergarten entscheidet über den Einsatz
-von Schulassistenten.
-
+Die Unterrichtspensen pro Schulgemeinde werden für jedes Schuljahr
+durch die kantonale Aufsichtsbehörde bis spätestens 15. Januar namens
+des Departements festgelegt.
+3
+Die kantonale Aufsichtsbehörde fertigt die Leistungsvereinbarungen bis
+31. März nach dem Prinzip der Chancengerechtigkeit aus. Das Zwischenreporting (ohne Rechungswesen) der kommunalen Aufsichtsbehörde ist bis
 ________________
 1
 
 )
 )
-3
-)
-4
-)
-5
-)
-6
-)
-7
-)
+
 2
 
-4
+bis
 
-quater
+§ 13 eingefügt am 4. April 2006.
+ter
+§ 13 eingefügt am 4. April 2006.
 
-§ 14
-Fassung vom 31. August 1987. GS 90, 949.
-quinquies
-§ 14
-Fassung vom 1. Mai 1984; GS 89, 468.
-sexies
-§ 14
-Fassung vom 10. Januar 1995.
-septies
-§ 14
-eingefügt am 5. Dezember 1995; GS 93, 719
-octies
-§ 14
-Fassung vom 6. April 1993; GS 92, 740.
-novies
-§ 14
-Fassung vom 10. Januar 1995; GS 93, 434.
-decies
-§ 14
-Fassung vom 10. Januar 1995.
+3
 
 413.121.1
-undecies 1
+am 31. August, das Jahresreporting bis am 31. Januar im Folgejahr an die
+kantonale Aufsichtsbehörde einzureichen.
+4
+Die kantonale Aufsichtsbehörde regelt namens des Departements die
+Einzelheiten zur fachlichen Leistungsvereinbarung.
+nonies
 
-. ) Subventionskürzungen
+§§ 14. - 14
+
+1
+
+. ... )
+
+decies 2
+
 § 14
-Werden die Bestimmungen über die Schülerzahlen in Lerngruppen nicht
-eingehalten, so wird für den entsprechenden Unterricht des betreffenden
-Schuljahres keine Subvention ausgerichtet.
+. ) Einsatz von Schulassistenten
+Die kantonale Aufsichtsbehörde entscheidet über den Einsatz von Schulassistenten.
+undecies 3
+
+§ 14
+. ) Subventionskürzungen
+Werden die Bestimmungen über die Schülerzahlen nicht eingehalten,
+indem beispielsweise die von der zuständigen kommunalen Stelle im Pensenbewilligungsprozess gemeldeten Schülerzahlen nachweislich nicht den
+tatsächlichen Schülerzahlen entsprechen, oder werden die im Pensenbewilligungsprozess definierten Fristen nicht eingehalten, so wird für das
+betreffende Kalenderjahr der Staatsbeitrag ausgesetzt. Die Einwohnergemeinde wird unter diesen Umständen rückzahlungspflichtig. Der rückzahlungspflichtige Betrag kann mit dem Staatsbeitrag der Folgejahre verrechnet werden.
 § 15. Zeitpunkt für die Einreichung von Gesuchen G § 13
 Gesuche um Änderungen im Bestand der Schulen sind spätestens 8 Monate vor Beginn des Schuljahres einzureichen.
-§ 16. Generelle Projekte für Schulräume und -anlagen G § 14
-Die generellen Projekte sind vor der Beschlussfassung durch die Schulge2
-meinden dem Departement für Bildung und Kultur ) zu unterbreiten.
+4
+
+§ 16. ) Generelle Projekte für Schulräume und -anlagen G § 14
+Die generellen Projekte sind vor der Beschlussfassung durch die Schulgemeinden der kantonalen Aufsichtsbehörde zu unterbreiten.
 § 17.
 
 Staatsbeiträge an Musikunterricht
@@ -340,27 +251,11 @@ b) der Unterricht muss in der Regel in Gruppen erteilt werden.
 § 18. 2. Berechnung
 Die Berechnung des Staatsbeitrages erfolgt nach der Klassifikation für
 Lehrerbesoldungen.
-bis 3
-
-§ 18 . ) Rahmenlehrplan Kindergarten
-Die Bildungs- und Erziehungsarbeit der Kindergärtnerin richtet sich nach
-dem vom Regierungsrat erlassenen Rahmenlehrplan für den Kindergarten.
-4
-
-§ 19. ) Staatsbeiträge an Kindergärten
-1. Grundsatz
-Staatsbeiträge an die Besoldungen der Kindergärtnerinnen werden nur
-gewährt, wenn nachfolgende Bedingungen erfüllt sind.
 bis
 
 5
 
-§ 19 ... )
-ter 6
-
-§ 19 . ) Eintritt
-Die Aufnahme in den Kindergarten erfolgt nicht früher als zwei Jahre vor
-Eintritt in die Schulpflicht.
+§ 18 . ... )
 
 ________________
 1
@@ -373,58 +268,61 @@ ________________
 )
 5
 )
-6
-)
 2
 
-undecies
+4
 
+nonies
+
+§§ 14 - 14
+aufgehoben am 4. April 2006.
+decies
 § 14
-Fassung vom 6. April 1993.
-neue Departementsbezeichnung ab 1. August 2000
+Fassung vom 4. April 2006.
+undecies
+§ 14
+Fassung vom 4. April 2006.
+§ 16 Fassung vom 4. April 2006.
 bis
-§ 18 eingefügt am 16. Dezember 1997.
-§ 19 Fassung vom 21. Februar 1983; GS 89, 260.
+§ 18 aufgehoben am 4. April 2006.
+
+413.121.1
+1
+
+§ 19. ... )
 bis
-§ 19 aufgehoben am 4. Juli 2000.
-ter
-§ 19 Fassung vom 21. Februar 1983.
+
+2
+
+§ 19 ... )
+ter 3
+
+§ 19 . ) Eintritt
+Die Aufnahme in den Kindergarten erfolgt nicht früher als zwei Jahre vor
+Eintritt in die Schulpflicht.
+quater
+
+§ 19
+
+4
+
+. ... )
+
+quinquies
 
 5
 
-413.121.1
-quater 1
-
-. ) Grösse einer Abteilung
 § 19
-1
-Die Kindergartenabteilung muss auf Dauer 16 Kinder zählen. Sie soll in
-der Regel nicht mehr als 26 Kinder umfassen.
-2
-Übersteigt die Zahl der Kinder, die in einer Gemeinde den Kindergarten
-besuchen, 15 nicht, so wird nur die Hälfte einer Kindergärtnerinnenbesoldung subventioniert.
-3
-In Schulgemeinden von Kindergärten mit über 60 Kindergartenkindern
-sind grundsätzlich Abteilungsgrössen von 16–26 Kindern einzuhalten. Es ist
-ein Durchschnitt von wenigstens 20 Kindern anzustreben, sofern die
-Schulwegsituation dies erlaubt.
-4
-Liegt die Zahl der Kinder unter 7, so trifft das Departement für Bildung
-2
-und Kultur ) auf Antrag der zuständigen Aufsichtsbehörde die angemessene Regelung.
-quinquies 3
-
-§ 19
-. )Stundenzahl des Kindes
+. Stundenzahl des Kindergartenkindes )
 1
 In altersgemischten Abteilungen besuchen die Kinder im letzten vorschulpflichtigen Jahr den Kindergarten während 13 ¼ - 19 ¼ Stunden, die
 Kinder im zweitletzten vorschulpflichtigen Jahr während 7 ¼ - 15 ¼ Stunden.
 2
-Zählt eine Kindergartenabteilung nur Kinder des letzten vorschulpflichtigen Jahres, so besuchen die Kinder den Kindergarten während 17 ¼ - 19
-¼ Stunden.
+Zählt eine Kindergartenabteilung nur Kinder des letzten vorschulpflichtigen Jahres, so besuchen die Kinder den Kindergarten während 17¼ - 19¼
+Stunden.
 3
 Zählt die Abteilung 7 - 15 Kinder, so besuchen die Kinder den Kindergarten während mindestens 9 ¼ Stunden.
-sexies. 4
+sexies. 6
 
 § 19
 . ) Pflichtpensum der Kindergärtnerin
@@ -439,51 +337,66 @@ wenigstens 9 Stunden 40 Minuten, zusätzlich eine Präsenzzeit von jeweils
 Die Grösse des Pensums wird der Kindergärtnerin vor Beginn des neuen
 Schuljahres, und zwar spätestens am 20. März, nachdem die Kinder für den
 Kindergarten eingeschrieben worden sind, mitgeteilt.
-septies 5
+septies 7
 
 § 19
 . ) Altersgemischte Abteilungen und minimale Unterrichtsdauer
+1
 In altersgemischten Abteilungen erteilt die Kindergärtnerin mindestens
 35% ihres Unterrichts im Abteilungsverband.
 2
 Es sollten keine Gruppen gebildet werden, die nur aus Kindern des
 zweitletzten vorschulpflichtigen Jahres bestehen.
 3
-Der Unterricht im Kindergarten dauert für alle Kinder pro Unterrichtshalbtag zwei bis zweieinhalb Stunden (120–150 Minuten).
-1
-
+Der Unterricht im Kindergarten dauert für alle Kinder pro Unterrichtshalbtag zwei bis zweieinhalb Stunden (120 - 150 Minuten). Werden an
+Kindergärten Blockzeiten geführt, kann die kantonale Aufsichtsbehörde
+8
+Abweichungen bewilligen. )
 ________________
 1
 
 )
 )
-3
 )
 4
 )
 5
 )
-2
-
 6
+)
+7
+)
+8
+)
+2
+3
 
+§ 19 aufgehoben am 4. April 2006.
+bis
+§ 19 aufgehoben am 4. Juli 2000.
+ter
+§ 19 Fassung vom 21. Februar 1983.
 quater
-
 § 19
-Fassung vom 1. April 1996.
-neue Departementsbezeichnung ab 1. August 2000.
+aufgehoben am 4. April 2006.
 quinquies
 § 19
-Fassung vom 2. Mai 2000.
+Sachüberschrift Fassung vom 4. April 2006.
 sexies
 § 19
 Fassung vom 2. Mai 2000.
 septies
 § 19
 Fassung vom 16. Dezember 1997.
+septies
+§ 19
+Absatz 3 Fassung vom 4. April 2006.
+
+5
 
 413.121.1
 § 20. 2. Berechnung
+1
 Für die Berechnung des Staatsbeitrages ist die Klassifikation der Sitzgemeinde für die Lehrerbesoldungen der Gruppe 15-90 % massgebend.
 2
 Für private Kindergärten, deren finanzielle Verhältnisse von denjenigen
@@ -493,42 +406,84 @@ der Sitzgemeinde sehr verschieden sind, trifft der Regierungsrat eine Sonderrege
 Private Kindergärten haben dem Departement für Bildung und Kultur )
 ihre Jahresrechnung zu unterbreiten, sofern sie Anspruch auf Subvention
 erheben. auf
-1
+bis
 
-bis 2
+ter
 
-§ 20 . ) Nichtsubventionierung
-Besoldete Studienurlaube werden nicht subventioniert.
-ter 3
+2
 
-§ 20 . ) Einstellung der Subventionen
-4
-Das Departement für Bildung und Kultur ) stellt die Ausrichtung des
-Staatsbeitrages ein, wenn die Führung des Kindergartens trotz Beratung
-und Betreuung durch das Kindergarten-Inspektorat ungenügend bleibt
-oder die Räumlichkeiten oder die Ausstattung den Anforderungen nicht
-genügt.
-quater 5
+§§ 20 - 20 . ... )
+quater 3
 
 § 20
 . ) Aussergewöhnliche Fälle
-Das Amt für Volksschule und Kindergarten kann namens des Departemen6
-tes für Bildung und Kultur ) in besonderen Fällen eine abweichende Regelung treffen.
+Die kantonale Aufsichtsbehörde kann namens des Departements in besonderen Fällen eine abweichende Regelung treffen.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+6
+
+neue Departementsbezeichnung ab 1. August 2000.
+bis
+ter
+§§ 20 - 20 aufgehoben am 4. April 2006.
+quater
+§ 20
+Fassung vom 4. April 2006.
+
+413.121.1
 II. Teil
 
 Schüler
-§ 21.
+1
 
-Schulpflicht
-1. Einschreibung G § 19
-Spätestens 2 Monate vor Beginn des Schuljahres sind die Eltern der schulpflichtig werdenden Kinder von der Schulkommission zur Einschreibung
-einzuladen.
-§ 22. 2. Feststellung der Schulreife und Einschulung
-Kinder, deren Schulreife nicht mit Sicherheit festzustellen ist, sind probeweise aufzunehmen. Spätestens vor den Sommerferien bei Beginn des
-Schuljahres im Frühling und vor Weihnachten bei Beginn des Schuljahres
-im Spätsommer ist zu entscheiden, ob das Kind definitiv aufgenommen
-werden kann oder zurückgestellt werden muss. Ausnahmen von dieser
-Regelung bleiben vorbehalten.
+§ 21. ) Schulpflicht
+Einschreibung G § 19
+Spätestens 2 Monate vor Beginn des administrativen Schuljahres sind die
+Eltern der schulpflichtig werdenden Kinder vom Schulleiter zur Einschreibung einzuladen.
+2
+
+§ 22. ) 2. Feststellung der Schulreife und Einschulung
+Kinder, deren Schulreife nicht mit Sicherheit festzustellen ist, sind probeweise aufzunehmen. Spätestens vor Weihnachten entscheidet die kommunale Aufsichtsbehörde auf Antrag des Einschulungsteams, ob das Kind
+definitiv aufgenommen werden kann oder in die Einführungsklasse versetzt werden muss. Ausnahmen von dieser Regelung bleiben vorbehalten.
+3
+
+§ 23. ) Aufnahme in die Kleinklasse oder Sonderschule
+Grundsatz G § 20
+1
+Die Aufnahme von Kindern in die Kleinklasse oder Sonderschule muss
+von der kommunalen Aufsichtsbehörde geprüft werden auf Wunsch der
+Eltern oder der Kindergärtnerin oder auf Antrag des Lehrers oder der
+zuständigen Fachperson der kantonalen Aufsichtsbehörde nach Rücksprache mit den Eltern.
+2
+Zeigt sich im Verlaufe der Schulzeit, dass ein Kind nicht oder nicht mehr
+in die Kleinklasse oder Sonderschule gehört, hat der Schulleiter auf Antrag
+des Lehrers, der zuständigen Fachperson der kantonalen Aufsichtsbehörde
+oder der Eltern dessen geistige Leistungsfähigkeit und den Entwicklungsstand abklären zu lassen.
+4
+
+§ 24. ) 2. Verfahren
+1
+Die kantonale Aufsichtsbehörde regelt das Einschulungsverfahren.
+2
+In Fällen, in denen eine angeordnete ambulante Untersuchung kein endgültiges Urteil zulässt, soll das Kind durch die kommunale Aufsichtsbehörde einer Beobachtungsstation zugewiesen werden.
+§ 25. Dauer der Schulpflicht G § 21
+1
+Die neunjährige Schulpflicht beginnt mit dem Schuleintritt des Kindes.
+2
+In Fällen, in denen sich das Jahr des tatsächlichen Schuleintritts nicht
+ermitteln lässt oder ein Schüler erst im Verlaufe des schulpflichtigen Alters
+aus einem andern Kanton oder Land mit kürzerer Dauer der Schulpflicht in
+eine solothurnische Schule eintritt, endigt in der Regel die Schulpflicht mit
+
 ________________
 1
 
@@ -537,64 +492,20 @@ ________________
 )
 4
 )
-5
-)
-6
-)
 2
 3
 
-neue Departementsbezeichnung ab 1. August 2000.
-bis
-§ 20 Fassung vom 16. Dezember 1997.
-ter
-§ 20 Fassung vom 21. Februar 1983.
-neue Departementsbezeichnung ab 1. August 2000.
-quater
-§ 20
-Fassung vom 16. Dezember 1997.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 21 Fassung vom 4. April 2006.
+§ 22 Fassung vom 4. April 2006.
+§ 23 Fassung vom 4. April 2006.
+§ 24 Fassung vom 4. April 2006.
 
 7
 
 413.121.1
-§ 23.
-
-Aufnahme in die Hilfs- oder Sonderschule
-1. Grundsatz G § 20
-1
-Die Aufnahme von Kindern in die Kleinklasse ) oder Sonderschule muss
-von der Schulkommission geprüft werden auf Wunsch der Eltern oder der
-Kindergärtnerin oder auf Antrag des Lehrers oder des Inspektors nach
-Rücksprache mit den Eltern.
-2
-Zeigt sich im Verlaufe der Schulzeit, dass ein Kind nicht oder nicht mehr
-2
-in die Kleinklasse ) oder Sonderschule gehört, hat die Schulkommission auf
-Antrag des Lehrers, des Inspektors oder der Eltern dessen geistige Leistungsfähigkeit und den Entwicklungsstand untersuchen zu lassen.
-1
-
-§ 24. 2. Verfahren
-1
-3
-Das Departement für Bildung und Kultur ) kann im Einvernehmen mit
-4
-dem Schulpsychologischen Dienst auch geeignete Kleinklassen- ) beziehungsweise Sonderschullehrer, Inhaber des Diploms für angewandte Psychologie oder Kinderpsychiater zur Mithilfe bei der Begutachtung heranziehen.
-2
-In Fällen, in denen die ambulante Untersuchung kein endgültiges Urteil
-zulässt, soll das Kind durch die Schulkommission einer Beobachtungsstation zugewiesen werden.
-§ 25. Dauer der Schulpflicht G § 21
-Die neunjährige Schulpflicht beginnt mit dem Schuleintritt des Kindes.
-2
-In Fällen, in denen sich das Jahr des tatsächlichen Schuleintritts nicht
-ermitteln lässt oder ein Schüler erst im Verlaufe des schulpflichtigen Alters
-aus einem andern Kanton oder Land mit kürzerer Dauer der Schulpflicht in
-eine solothurnische Schule eintritt, endigt in der Regel die Schulpflicht mit
 dem Schulschluss desjenigen Jahres, in dem der Schüler das 15. Altersjahr
-5
-bis 30. April vollendet hat. )
 1
-
+bis 30. April vollendet hat. )
 § 26.
 
 Begründete Schulversäumnisse
@@ -602,8 +513,9 @@ Begründete Schulversäumnisse
 1
 Als eine Absenz zählt der während eines Halbtages versäumte Unterricht.
 2
-Verlässt ein Schüler mit Einwilligung des Lehrers oder Vorstehers den
-Unterricht vorzeitig, zählt der Halbtag nicht als Absenz.
+Verlässt ein Schüler mit Einwilligung des Lehrers oder Schulleiters den
+2
+Unterricht vorzeitig, zählt der Halbtag nicht als Absenz. )
 § 27. 2. Entschuldigung
 Bei nicht voraussehbaren Schulversäumnissen haben die Schüler eine
 schriftliche, von den Eltern unterzeichnete Entschuldigung beizubringen.
@@ -612,77 +524,82 @@ Ob eine Absenz begründet oder unbegründet ist, entscheidet der Lehrer.
 2
 Als wichtige Gründe im Sinne des Gesetzes gelten unter anderem die
 folgenden:
-1
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-8
-
-Fassung vom 19. September 1983; GS 89, 317.
-Fassung vom 19. September 1983; GS 89, 317.
-neue Departementsbezeichnung ab 1. August 2000.
-Fassung vom 19. September 1983; GS 89, 317.
-§ 25 Abs. 2 Fassung nach § 20 Ziff. 4 Schuljahrverordnung vom 27. Oktober
-1987; GS 90, 994.
-
-413.121.1
 a) Krankheit;
 b) schwere Erkrankung der Eltern, sofern das Kind zu Hause unentbehrlich ist;
 c) Todesfall in der Familie;
 d) schlechte Wegverhältnisse infolge ungünstiger Witterung bei grosser
 Entfernung vom Schulort.
-bis
-
-bis
-
-§ 28 . 3 . Einreichung von Gesuchen
-Gesuche für die Bewilligung von Schulversäumnissen über 4 aufeinanderfolgende Halbtage hinaus sind rechtzeitig bei der zuständigen Aufsichtsbehörde einzureichen. Diese hat Gesuche, soweit sie die Bewilligung von
-Schulversäumnissen für eine längere Dauer als 2 Wochen betreffen, mit
 1
-ihrer Stellungnahme an das Departement für Bildung und Kultur ) weiter2
-zuleiten. ) Der kantonale Schulinspektor entscheidet namens des Departementes.
+
+bis 3
+
+bis
+
+§ 28 . ) 3 . Einreichung von Gesuchen
+Gesuche für die Bewilligung von Schulversäumnissen sind möglichst frühzeitig einzureichen:
+a) Für bis zu vier aufeinander folgende Halbtage mündlich oder schriftlich dem Lehrer,
+b) für längere Versäumnisse schriftlich dem Schulleiter. Dieser entscheidet
+für eine Dauer bis zwei Wochen; für eine längere Dauer leitet er das
+Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde
+weiter. Die kantonale Aufsichtsbehörde entscheidet abschliessend.
 § 29. 4. Lokale schulfreie Tage und Werktags-Gottesdienst
-Die Schulgemeinden können den Samstag vor den Sommer-, Herbst- und
-Februarferien als schulfrei erklären.
-2
-Die Schulbehörde trifft für weitere lokale schulfreie Tage und Werktagsgottesdienste die entsprechenden Massnahmen im Einvernehmen mit dem
-3
-Departement für Bildung und Kultur ).
-1
-
-§ 30. 5. Befreiung von Schulbesuch aus besonderen Gründen
-Schüler, die mit ihren Eltern ein verlängertes Wochenende auswärts verbringen wollen, können vom Lehrer auf mündliches oder schriftliches
-Gesuch der Eltern viermal in einem Schuljahr vom Besuch des Unterrichts
-am Samstagvormittag befreit werden. In der Absenzenkontrolle ist ein
-entsprechender Vermerk anzubringen.
-2
-Schüler, für die der Samstag religiöser Ruhetag ist, sind vom Departement
 4
-für Bildung und Kultur ) auf Begehren der Eltern am Samstag und an ihren
-übrigen religiösen Feiertagen vom Unterricht zu dispensieren.
+... )
+2
+Die kommunale Aufsichtsbehörde trifft für lokale schulfreie Tage gemäss
+GAV die entsprechenden Massnahmen im Einvernehmen mit der kanto5
+nalen Aufsichtsbehörde. )
 1
 
-§ 31. Unbegründete Schulversäumnisse G § 23
-Den Eltern oder Pflegeeltern ist ein Doppel der Meldung an das Oberamt
-und an die Schulbehörde zu senden.
+________________
+1
+
+)
+
+2
+
+)
+)
+)
+5
+)
+3
+4
+
+8
+
+§ 25 Absatz 2 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober
+1987; GS 90, 994.
+§ 26 Absatz 2 Fassung vom 4. April 2006.
+bis
+§ 28 Fassung vom 4. April 2006.
+§ 29 Absatz 1 aufgehoben am 4. April 2006.
+§ 29 Absatz 2 Fassung vom 4. April 2006.
+
+413.121.1
+§ 30. 5. Befreiung von Schulbesuch aus besonderen Gründen
+1
+... )
+2
+Schüler sind vom Schulleiter auf Begehren der Eltern für religiöse Feier2
+tage vom Unterricht zu dispensieren. )
+1
+
+3
+
+§ 31. ... )
 § 32. Massnahmen G § 24
 Anzeigepflicht und Antragsrecht zu vormundschaftlichen Massnahmen
 richten sich nach dem Gesetz über die Einführung des Schweizerischen
 Zivilgesetzbuches ( §§ 87 und 88).
-5
+4
 
 § 33. ... )
+§ 34. Mitgliedschaft in Vereinen G § 27
+Schulpflichtige können Jugendgruppen, Jugendvereinigungen und den
+Jugendorganisationen der Vereine Erwachsener angehören, sofern diese
+Organisationen von eigens ausgebildeten und erzieherisch befähigten
+Personen geführt sind.
 
 ________________
 1
@@ -692,26 +609,17 @@ ________________
 )
 4
 )
-5
-)
 2
 3
 
-neue Departementsbezeichnung ab 1. August 2000.
-bis
-§ 28 Satz 2 Fassung vom 22. Dezember 1998.
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 30 Absatz 1 aufgehoben am 4. April 2006.
+§ 30 Absatz 2 Fassung vom 4. April 2006.
+§ 31 aufgehoben am 4. April 2006.
 § 33 aufgehoben am 22. Dezember 1998.
 
 9
 
 413.121.1
-§ 34. Mitgliedschaft in Vereinen G § 27
-Schulpflichtige können Jugendgruppen, Jugendvereinigungen und den
-Jugendorganisationen der Vereine Erwachsener angehören, sofern diese
-Organisationen von eigens ausgebildeten und erzieherisch befähigten
-Personen geführt sind.
 III. Teil
 
 Schulen
@@ -739,12 +647,14 @@ c) Zuweisung der Schüler an die Sonderklasse einer benachbarten Bezirksschule.
 Bezirksschulen, die für das siebente und achte Schuljahr zusammen mindestens 6, und solche, die für das neunte Schuljahr mindestens 2 Klassen
 umfassen, haben einen Klassenzug als Sonderklassenzug zu führen.
 2
-Bezirksschulen mit 2 Klassenzügen erteilen den vorbereitenden Unterricht
-nur in einem Klassenzug. Sofern die Zahl der Schüler für die Führung eines
-Sonderklassenzuges nicht genügt, sind zusätzliche Unterrichtsstunden
-nach § 40 zu erteilen.
+Bezirksschulen mit 2 Klassenzügen erteilen den vorbereitenden Unterricht nur in einem Klassenzug. Sofern die Zahl der Schüler für die Führung
+eines Sonderklassenzuges nicht genügt, sind zusätzliche Unterrichtsstunden nach § 40 zu erteilen.
 § 40. 3. Erteilung zusätzlicher Unterrichtsstunden
 Bezirksschulen mit einem Klassenzug haben den vorbereitenden Unterricht in Form zusätzlicher Unterrichtsstunden zu erteilen.
+§ 41. 4. Zuweisung an Sonderklassen benachbarter Bezirksschulen
+Wo es die örtlichen Verhältnisse erlauben, können Schüler für den vorbereitenden Unterricht auch den Sonderklassen benachbarter Bezirksschulen
+zugewiesen werden.
+
 ________________
 1
 
@@ -755,15 +665,12 @@ ________________
 Fassung vom 19. September 1983; GS 89, 317.
 
 413.121.1
-§ 41. 4. Zuweisung an Sonderklassen benachbarter Bezirksschulen
-Wo es die örtlichen Verhältnisse erlauben, können Schüler für den vorbereitenden Unterricht auch den Sonderklassen benachbarter Bezirksschulen
-zugewiesen werden.
 § 42. 5. Beginn des vorbereitenden Unterrichts
 1
 Der vorbereitende Unterricht wird ab dem zweiten Schulhalbjahr erteilt. )
 § 43. 6. Bestimmung der Durchführung und Schulgeld
-Der zuständige kantonale Inspektor bestimmt alljährlich nach Anhören
-der zuständigen Aufsichtsbehörde, welche Möglichkeit des vorbereitenden
+Die kantonale Aufsichtsbehörde bestimmt nach Anhören der zuständigen
+kommunalen Aufsichtsbehörde, welche Möglichkeit des vorbereitenden
 2
 Unterrichts nach § 38 an den einzelnen Bezirksschulen durchzuführen ist. )
 2
@@ -777,9 +684,13 @@ Den vorbereitenden Unterricht können mit dem Einverständnis der Eltern
 jene Schüler besuchen, die sich in der Aufnahmeprüfung oder während
 der Probezeit über die nötige Eignung ausgewiesen haben oder von ihrem
 bisherigen Lehrer dafür empfohlen werden.
-§ 45. 8. Späterer Beginn des vorbereitenden Unterrichts
+3
+
+§ 45. ) 8. Späterer Beginn des vorbereitenden Unterrichts
 Der Übertritt einzelner Schüler in eine Sonderklasse oder der Beginn des
-zusätzlichen Unterrichts für sie kann im Einvernehmen von Lehrern, Inspektoren und Eltern auch im Verlauf der ersten Klasse, in der Regel spätestens mit Beginn der zweiten Klasse gestattet werden.
+zusätzlichen Unterrichts für sie kann im Einvernehmen von Lehrern, der
+zuständigen Fachperson der kantonalen Aufsichtsbehörde und Eltern auch
+im Verlauf der ersten Klasse, in der Regel spätestens mit Beginn der zweiten Klasse gestattet werden.
 § 46. 9. Promotion
 Für die Beförderung und Rückversetzung der Schüler der Sonderklassen
 gilt grundsätzlich das Reglement über die Aufnahme, Beförderung und
@@ -789,9 +700,12 @@ für die Beförderung in der Sonderklasse nicht erfüllen, sind vor der Rückver
 Normalklasse aufzunehmen.
 § 47. 10. Vorkurse in Latein
 Für die Durchführung von Vorkursen in Latein gelten sinngemäss die Bestimmungen für den vorbereitenden Unterricht nach den §§ 38 ff.
-§ 48. Dispensation vom neunten Schuljahr G § 35
-Gesuche um Dispensation sind vor Ende des achten Schuljahres der Schul3
-kommission zuhanden des Departementes für Bildung und Kultur ) einzureichen.
+4
+
+§ 48. ) Dispensation vom neunten Schuljahr G § 35
+Gesuche um Dispensation sind vor Ende des achten Schuljahres dem
+Schulleiter zuhanden der kantonalen Aufsichtsbehörde einzureichen.
+
 ________________
 1
 
@@ -801,13 +715,16 @@ ________________
 
 )
 )
+)
 
 3
+4
 
-§ 42 Fassung nach § 20 Ziff. 4 Schuljahrverordnung vom 27. Oktober 1987; GS
+§ 42 Fassung nach § 20 Ziffer 4 Schuljahrverordnung vom 27. Oktober 1987; GS
 90, 994.
-§ 43 Abs. 1 Fassung vom 28. September 1993; GS 92, 951.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 43 Absatz 1 Fassung vom 4. April 2006.
+§ 45 Fassung vom 4. April 2006.
+§ 48 Fassung vom 4. April 2006.
 
 11
 
@@ -824,17 +741,37 @@ sonstwie einer besonderen Förderung bedürftiger bildungsfähiger Kinder.
 Die Kleinklassen ) sind in der Regel als mindestens zweiteilige Schule mit
 Unter- und Oberstufe (erste bis vierte und fünfte bis neunte Klasse) zu
 führen.
-§ 50. Hauswirtschaftliche Prüfung G § 39
-Im Anschluss an das hauswirtschaftliche neunte Schuljahr kann freiwillig
-eine hauswirtschaftliche Prüfung abgelegt werden. Bei der Notengebung
-für das Schlusszeugnis wird diese Prüfung jedoch nicht berücksichtigt.
+4
+
+§ 50. ... )
+
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+12
+
+Fassung vom 19. September 1983, GS 89, 317
+Fassung vom 19. September 1983, GS 89, 317
+Fassung vom 19. September 1983; GS 89, 317
+§ 50 aufgehoben am 4. April 2006.
+
+413.121.1
 IV. Teil
 
 Schulgemeinden und Schulkreise
-§ 51. Vereinbarungen und Statuten G §§ 40 ff.
-Die Vereinbarungen von Schulgemeinden oder die Statuten von Zweckverbänden sind vor der Beschlussfassung durch die Schulgemeinden dem
-4
-Departement für Bildung und Kultur ) zu unterbreiten.
+1
+
+§ 51. ) Vereinbarungen und Statuten G §§ 40 ff.
+Die Vereinbarung von Schulgemeinden oder die Statuten von Zweckverbänden sind vor der Beschlussfassung durch die Schulgemeinde der kantonalen Aufsichtsbehörde zur Genehmigung vorzulegen. Diese entscheidet
+namens des Departements.
 § 52.
 
 Schulgeld
@@ -847,10 +784,35 @@ den Besoldungskosten der Lehrkräfte die entstehenden Unkosten für
 Heizung, Beleuchtung, Wartung, Schulmaterialien, allgemeine und individuelle Lehrmittel usw. sowie ein Anteil Verzinsung und Amortisation der
 Schulanlagen angemessen einbezogen werden.
 2
-Die Kosten des Materialaufwandes für den Arbeitsschul-Unterricht und
-für den Hauswirtschaftsschul-Unterricht können zusätzlich berechnet
-5
-werden. )
+Die Kosten des Materialaufwands für den Werk- und für den Hauswirt2
+schaftsunterricht können zusätzlich berechnet werden. )
+3
+
+§ 53. ) 2. Anteil an den Besoldungskosten
+Von einem Schulgeld nach § 52 wird nur der Besoldungskostenanteil
+subventioniert. Dieser beträgt im Maximum je:
+Franken
+Primarschüler (erstes bis sechstes Schuljahr)
+2'200
+Ober- und Sekundarschüler
+3'000
+Bezirksschüler
+3'500
+4
+Schüler von Klein-, Einführungs- und Auffangklassen
+6'000 )
+1
+
+2
+
+Wenn auf Grund einer Vereinbarung ein Kindergarten ausserhalb der
+Wohngemeinde oder des für den Kindergarten zuständigen Kreises besucht wird, darf der Besoldungskostenanteil, der vom Kanton subventioniert wird, je Kind höchstens 1600 Franken betragen.
+3
+Die Besoldungskostenanteile werden im gleichen Umfang der Teuerungsentwicklung angepasst, wie sich die Lehrerbesoldungen infolge An5
+passung an die Teuerungsentwicklung verändern. )
+4
+Die kantonale Aufsichtsbehörde teilt den Einwohnergemeinden und den
+Schulkreisen die Besoldungskostenanteile namens des Departements jeweils bis Ende August mit. Einwohnergemeinden und Schulkreise haben
 
 ________________
 1
@@ -865,54 +827,24 @@ ________________
 2
 3
 
-12
+§ 51 Fassung vom 4. April 2006.
+§ 52 Absatz 2 Fassung vom 4. April 2006.
+§ 53 Fassung vom 18. Oktober 1983; GS 89, 336.
+§ 53 Absatz 1 Fassung vom 4. April 2006.
+§ 53 Absatz 3 Fassung vom 27. März 2001.
 
-Fassung vom 19. September 1983, GS 89, 317
-Fassung vom 19. September 1983, GS 89, 317
-Fassung vom 19. September 1983; GS 89, 317
-neue Departementsbezeichnung ab 1. Oktober 2000.
-§ 52 Abs. 2 Fassung vom 30. Oktober 1973; GS 86, 243
+13
 
 413.121.1
-1
-
-§ 53. ) 2. Anteil an den Besoldungskosten
-Von einem Schulgeld nach § 52 wird nur der Besoldungskostenanteil subventioniert. Dieser beträgt im Maximum je:
-Franken
-Primarschüler (erstes bis sechstes Schuljahr)
-2200
-Ober- und Sekundarschüler
-3000
-Bezirksschüler
-3500
-Schüler von Klein-, Einführungs- und Auffangklassen
-6000
-Arbeitsschülerin
-450
-Hauswirtschaftsschülerin im achten Schuljahr
-460
-Schülerinnen im hauswirtschaftlichen neunten Schuljahr
-920
-2
-
-Wenn auf Grund einer Vereinbarung ein Kindergarten ausserhalb der
-Wohngemeinde oder des für den Kindergarten zuständigen Kreises besucht wird, darf der Besoldungskostenanteil, der vom Kanton subventioniert wird, je Kind höchstens 1600 Franken betragen.
-3
-Die Besoldungskostenanteile werden im gleichen Umfang der Teuerungsentwicklung angepasst, wie sich die Lehrerbesoldungen infolge Anpassung
-2
-an die Teuerungsentwicklung verändern. )
-4
-3
-Das Departement für Bildung und Kultur ) teilt den Einwohnergemeinden und den Schulkreisen die Besoldungskostenanteile jeweils bis Ende
-August mit. Einwohnergemeinden und Schulkreise haben bis spätestens
-15. Dezember für die Besoldungskostenanteile Rechnung zu stellen.
-bis 4
+bis spätestens 31. Januar des nachfolgenden Jahres für die Besoldungsko1
+stenanteile Rechnung zu stellen. )
+bis 2
 
 bis
 
 § 53 . ) 2 . Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden während mehrerer Jahre wesentliche Mehrkosten, so
-kann der Regierungsrat die Maxima des subventionierten Besoldungskostenanteils nach § 53 Absatz 1 angemessen erhöhen.
+kann das Departement die Maxima des subventionierten Besoldungskostenanteils nach § 53 Absatz 1 angemessen erhöhen.
 § 54. 3. Unkostenbeitrag für Vorkurs in Latein
 Für Primarschüler, die den Vorkurs in Latein ausserhalb ihres Bezirksschulkreises besuchen, bezahlt der Bezirksschulkreis ihres Wohnortes einen
 Unkostenbeitrag von 50 Franken.
@@ -925,7 +857,27 @@ und 53 zu leisten.
 Ein besonderer Fall im Sinne des Gesetzes liegt namentlich vor, wenn der
 Weg zum Schulhaus einer Nachbargemeinde wesentlich kürzer, weniger
 beschwerlich oder weniger gefährlich als zum Schulhaus des Wohnortes ist
+oder die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen und der Schulbesuch in dieser Gemeinde im Interesse des Kindes liegt.
+2
+Die Eltern haben Gesuche für den auswärtigen Schulbesuch nach diesen
+Bestimmungen beim Schulleiter schriftlich einzureichen. Dieser leitet das
+Gesuch mit seiner Stellungnahme an die kantonale Aufsichtsbehörde wei3
+ter. )
+3
+Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines ganzen Quartiers einer Gemeinde, hat die zuständige
+kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde
+4
+schriftlich um die generelle Bewilligung nachzusuchen. )
+4
+Werden gesundheitliche oder soziale Gründe für den auswärtigen Schulbesuch geltend gemacht, kann die kantonale Aufsichtsbehörde eine Stellungnahme des Schulpsychologischen Dienstes oder des Schularztes ein5
+holen. )
 1
+
+bis 6
+
+§ 56 . ) Tragung des Schulgeldes
+Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departements auch
+darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
 
 ________________
 1
@@ -935,49 +887,33 @@ ________________
 )
 4
 )
+5
+)
+6
+)
 2
 3
 
-§ 53 Fassung vom 18. Oktober 1983; GS 89, 336.
-§ 53 Absatz 3 Fassung vom 27. März 2001.
-neue Departementsbezeichnung ab 1. August 2000.
-bis
-§ 53 eingefügt am 28. Mai 1976; GS 87, 66.
+14
 
-13
+§ 43 Absatz 4 Fassung vom 4. April 2006.
+bis
+§ 53 Fassung vom 4. April 2006.
+§ 56 Absatz 2 Fassung vom 4. April 2006.
+§ 56 Absatz 3 Fassung vom 4. April 2006.
+§ 56 Absatz 4 Fassung vom 4. April 2006.
+bis
+§ 56 Fassung vom 4. April 2006.
 
 413.121.1
-oder die Eltern des Schülers in einer anderen Gemeinde ein Geschäft führen und der Schulbesuch in dieser Gemeinde im Interesse des Kindes liegt.
-2
-Die Eltern haben Gesuche für den auswärtigen Schulbesuch nach diesen
-Bestimmungen bei der Schulkommission ihrer Schulgemeinde schriftlich
-einzureichen. Diese leitet das Gesuch mit ihrer Stellungnahme an das De1
-partement für Bildung und Kultur ) weiter.
-3
-Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines ganzen Quartiers einer Gemeinde, hat die zuständige
-2
-Aufsichtsbehörde beim Departement für Bildung und Kultur ) schriftlich
-um die generelle Bewilligung nachzusuchen.
-4
-Werden gesundheitliche oder soziale Gründe für den auswärtigen Schul3
-besuch geltend gemacht, holt das Departement für Bildung und Kultur )
-eine Stellungnahme des Schulpsychologischen Dienstes oder des Schularz4
-tes ein. )
-bis 5
-
-§ 56 . ) Tragung des Schulgeldes
-Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde ent6
-scheidet das Departement für Bildung und Kultur ) auch darüber, wer für
-ein allfälliges Schulgeld aufzukommen hat.
 § 57.
 
 Unkostenbeitrag aus besonderen Gründen.
 1. Voraussetzungen G §§ 46 ff.
-1
 Wird die Bewilligung zum auswärtigen Schulbesuch wegen eines wesentlich kürzeren, weniger beschwerlichen oder weniger gefährlichen Weges,
 wegen des Geschäftsdomizils der Eltern in einer andern Gemeinde oder
 aus andern Gründen erteilt, ist von der entlasteten Schulgemeinde des
-7
+1
 Schülers jährlich nur ein Unkostenbeitrag zu entrichten: )
 a) für das erste bis sechste Schuljahr
 250 Franken
@@ -992,11 +928,95 @@ Besoldungskostenanteile einen Beitrag nach Klassifikation zur Berechnung
 der Staatsanteile an den Lehrerbesoldungen.
 3
 Für die Berechnung der Materialkosten für den Arbeitsschul-Unterricht
-8
+2
 und den Hauswirtschaftsschul-Unterricht gilt § 52 Absatz 2. )
+1
+
 § 58. 2. Sonderregelung
 Erwachsen einer Schulgemeinde durch Übernahme von Schülern aus andern Gemeinden wesentliche Mehrkosten, kann der Regierungsrat eine
 besondere Regelung treffen.
+§ 59.
+
+Transport-, Unterkunfts- und Verpflegungskosten.
+1. Transport insbesondere G § 48
+1
+Der Transport hat in der Regel als Sammeltransport zu erfolgen.
+2
+Begehren um Entrichtung eines Staatsbeitrages sind dem Departement
+3
+für Bildung und Kultur ) innert 4 Wochen nach Beginn des Schuljahres
+unter Angabe der mutmasslichen Kosten anzumelden.
+§ 60. 2. Bestimmungen über die Subventionsgrenze
+Der Regierungsrat erlässt Bestimmungen über die Subventionsgrenze für
+Transport-, Unterkunfts- und Verpflegungskosten der Schulgemeinden.
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+§ 57 Absatz 1 Fassung vom 18. Oktober 1983; GS 89, 336.
+§ 57 Absatz 3 Fassung vom 30. Oktober 1973; GS 86, 243.
+neue Departementsbezeichnung ab 1. August 2000.
+
+15
+
+413.121.1
+V. Teil
+
+Lehrer
+1
+
+§ 61. ) Koordination der Anstellungen bei mehreren Schulleitern
+In Gemeinden mit mehreren Schulleitern ist die Anstellung zu koordinieren.
+2
+
+§ 62. ) Ausschreibung freier Lehrerstellen G § 55
+Die Ausschreibung von freien Lehrerstellen sowie von Teilpensen erfolgt
+auf Antrag des Schulleiters durch die kantonale Aufsichtsbehörde im
+3
+Schulblatt und in anderer geeigneter Weise. )
+2
+Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
+1
+
+4
+
+§ 63. ) Prüfung des Schulbestandes vor Besetzung freier Lehrerstellen
+G §§ 12, 13 und 55
+Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
+prüft die kantonale Aufsichtsbehörde, ob
+a) die frei gewordene Lehrerstelle weiterzuführen ist;
+b) die frei gewordene Lehrerstelle zu befristen ist;
+c) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten
+ist.
+5
+
+§ 64. ... )
+6
+
+§ 65. ) Mitteilung der Anstellung an die kantonale Aufsichtsbehörde
+G § 53
+1
+Der Schulleiter hat der kantonalen Aufsichtsbehörde die durch die Schulgemeinde erfolgten Anstellungen der Lehrerkräfte mitzuteilen. Eine Kopie
+des schriftlichen öffentlich-rechtlichen Anstellungsvertrages ist beizulegen.
+2
+Die Staatsbeiträge werden erst ausgerichtet, wenn die Anstellungsverträge der entsprechenden Schulgemeinde vollständig eingereicht sind.
+§ 66.
+
+Pflichten der Lehrer
+1. Grundsatz G § 60
+1
+Der Lehrer führt ein Tagebuch, das auf Grund seines langfristigen Stoffplanes über den vermittelten Unterrichtsstoff Auskunft gibt.
+2
+Die Zeugnisnoten und das Total der Schulversäumnisse können in die
+Absenzenkontrolle oder auf Schülerkarten eingetragen werden.
+
 ________________
 1
 
@@ -1009,118 +1029,26 @@ ________________
 )
 6
 )
-7
-)
-8
-)
 2
 3
 
-14
+16
 
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 56 Abs. 4 beigefügt am 16. Januar 1990; GS 91, 612.
-bis
-§ 56 eingefügt am 16. Januar 1990.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 57 Abs. 1 Fassung vom 18. Oktober 1983; GS 89, 336.
-§ 57 Abs. 3 Fassung vom 30. Oktober 1973; GS 86, 243.
-
-413.121.1
-§ 59.
-
-Transport-, Unterkunfts- und Verpflegungskosten.
-1. Transport insbesondere G § 48
-Der Transport hat in der Regel als Sammeltransport zu erfolgen.
-2
-Begehren um Entrichtung eines Staatsbeitrages sind dem Departement
-1
-für Bildung und Kultur ) innert 4 Wochen nach Beginn des Schuljahres
-unter Angabe der mutmasslichen Kosten anzumelden.
-1
-
-§ 60. 2. Bestimmungen über die Subventionsgrenze
-Der Regierungsrat erlässt Bestimmungen über die Subventionsgrenze für
-Transport-, Unterkunfts- und Verpflegungskosten der Schulgemeinden.
-V. Teil
-
-Lehrer
-2
-
-§ 61. ) Anstellungsbehörden G § 53
-Die Anstellungsbehörde ist dem Departement für Bildung und Kultur
-bekanntzugeben.
-3
-
-§ 62. ) Ausschreibung freier Lehrerstellen G § 55
-Die Ausschreibung von freien Lehrerstellen wie von Teilpensen erfolgt
-auf Antrag der Schulkommission durch das Departement für Bildung und
-Kultur im Amtsblatt, im Schulblatt und für die Fachlehrkräfte in weiteren
-Publikationsorganen im Zeitraum zwischen dem siebenten und dem zweiten Monat vor Schuljahrbeginn.
-2
-Die Gemeinden können freie Lehrerstellen zusätzlich ausschreiben.
-1
-
-4
-
-§ 63. ) Prüfung des Schulbestandes vor Besetzung freier Lehrerstellen G §§
-12, 13 und 55
-Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
-prüft das Departement für Bildung und Kultur, ob
-a) die frei gewordene Lehrerstelle weiterzuführen ist;
-b) die frei gewordene Lehrerstelle zu befristen ist;
-c) die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten ist.
-5
-
-§ 64. ... )
-6
-
-§ 65. ) Mitteilung der Anstellung an das Departement für Bildung und
-Kultur G § 53
-Die Schulkommission hat dem Departement für Bildung und Kultur die
-durch die Schulgemeinden erfolgten Anstellungen der Lehrkräfte mitzu________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
-3
-
-neue Departementsbezeichnung ab 1. August 2000.
-§ 61 Fassung vom 27. März 2001.
+§ 61 Fassung vom 4. April 2006.
 § 62 Fassung vom 27. März 2001.
-§ 63 Fassung vom 27. März 2001.
+§ 62 Absatz 1 Fassung vom 4. April 2006.
+§ 63 Fassung vom 4. April 2006.
 § 64 aufgehoben am 27. März 2001.
-§ 65 Fassung vom 27. März 2001.
-
-15
+§ 65 Fassung vom 4. April 2006.
 
 413.121.1
-teilen. Eine Kopie des schriftlichen öffentlich-rechtlichen Anstellungsvertrages ist beizulegen.
-§ 66.
-
-Pflichten der Lehrer
-1. Grundsatz G § 60
-1
-Der Lehrer führt ein Tagebuch, das auf Grund seines langfristigen Stoffplanes über den vermittelten Unterrichtsstoff Auskunft gibt.
-2
-Die Zeugnisnoten und das Total der Schulversäumnisse können in die
-Absenzenkontrolle oder auf Schülerkarten eingetragen werden.
 § 67. 2. Differenzierung des Unterrichts
 Die Anforderungen an die Schüler sind insbesondere in der Primarschule
 der Leistungsfähigkeit des einzelnen anzupassen. Besonders begabte
 Schüler sind im Rahmen des vorgeschriebenen Lehrstoffes zusätzlich zu
 fördern.
 § 68. Pflichten bei Schulausfall insbesondere G § 61
+1
 Jeder Schulausfall ist dem Schulvorsteher, in Gemeinden ohne Schulvorsteher dem Präsidenten der Schulkommission zu melden.
 2
 Als wichtige, nicht voraussehbare Gründe gelten namentlich Krankheit
@@ -1128,8 +1056,6 @@ und Todesfall in der Familie.
 3
 1
 ... )
-1
-
 2
 
 § 69. ) Reduktion des Unterrichtspensums ohne Gehaltskürzung G § 62
@@ -1153,72 +1079,20 @@ zusammenhängende Beanspruchung des Lehrers oder aus privaten Gründen entsteht,
 darüber steht der den Urlaub gewährenden Behörde zu. Die dadurch
 bedingte Stundenplanänderung ist dem Schulvorsteher oder dem Präsidenten der Schulkommission sowie den Eltern zu melden.
 
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-16
-
-§ 68 Absatz 3 aufgehoben am 27. März 2001.
-Marginalie § 69 Fassung vom 27. März 2001.
-§ 69 Abs. 2 Fassung vom 28. September 1993; GS 92, 951.
-
-413.121.1
 § 71. 2. Frist zur Einreichung von Urlaubsgesuchen
 1
 Gesuche um länger dauernden Urlaub sind dem Departement für Bildung
-1
+4
 und Kultur ) möglichst frühzeitig unter Kenntnisgabe an die Aufsichtsbehörde einzureichen.
 2
 Im einzelnen gelten für die Einreichung von Gesuchen dieser Art folgende Fristen:
 a) Lehrer, welche zum Militär- oder Zivilschutzdienst aufgeboten werden,
-2
+5
 haben dem Departement für Bildung und Kultur ) sofort nach Empfang
 des Aufgebotes Mitteilung zu machen; Inhalt dieser Mitteilung bildet
 die aufbietende Stelle, das Datum der Einrückung, die Art des Dienstes,
 ihre Einteilung und ihren Grad sowie das Datum der Entlassung, sofern
 dieses nicht feststeht, die voraussichtliche Dauer des Dienstes.
-3
-b) ... )
-c) Lehrer, welche aus anderen Gründen Urlaub wünschen, haben ihr
-Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
-4
-
-§ 72. ) 3. Urlaub bei Geburt
-Der Urlaub bei Geburt richtet sich nach der Gesetzgebung über das
-Staatspersonal.
-5
-
-§ 73. ) Verfahren zum Entzug der Lehrberechtigung G § 64
-Der Inspektor erstattet der Schulbehörde Meldung. Die Schulbehörden
-ihrerseits gelangen an das Departement für Bildung und Kultur.
-§ 74.
-
-Lehrervereine
-1. Konstituierung G § 68
-1
-Die Lehrervereine sowie die Stufen- und Fachkonferenzen sind als Vereine im Sinne des Privatrechtes zu konstituieren. Die Statuten sowie die
-jeweilige Zusammensetzung des Vorstandes sind dem Departement für
-6
-Bildung und Kultur ) bekanntzugeben.
-2
-Die Lehrervereine sollen in angemessener regionaler Gliederung, die
-Stufen- und Fachkonferenzen vorzugsweise als kantonale Organisationen
-gebildet werden.
-§ 75.
-
-2. Staatliche Beiträge
-a) Voraussetzungen
-1
-Staatliche Beiträge werden an den Kantonal-Lehrerverein und seine Pädagogische Kommission, an Lehrervereine sowie Stufen- und Fachkonferenzen ausgerichtet, die politisch und konfessionell neutral sind und sich der
-freiwilligen Fortbildung ihrer Mitglieder widmen. Als freiwillige Fortbildung gilt die Bildungstätigkeit, die nicht vom kantonalen Leiter der Lehrerweiterbildung organisiert oder geleitet wird.
-
 ________________
 1
 
@@ -1229,62 +1103,40 @@ ________________
 )
 5
 )
-6
-)
 2
 3
 
+§ 68 Absatz 3 aufgehoben am 27. März 2001.
+Sachüberschrift § 69 Fassung vom 27. März 2001.
+§ 69 Absatz 2 Fassung vom 28. September 1993; GS 92, 951.
 neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 71 Abs. 2 lit. b aufgehoben am 22. Dezember 1998.
-§ 72 Fassung vom 27. März 2001.
-§ 73 Fassung vom 27. März 2001.
 neue Departementsbezeichnung ab 1. August 2000.
 
 17
 
 413.121.1
+1
+
+b) ... )
+c) Lehrer, welche aus anderen Gründen Urlaub wünschen, haben ihr
+Gesuch in der Regel 6 Wochen vor Urlaubsbeginn einzureichen.
 2
 
-Voraussetzung ist zudem, dass die Lehrervereine auf die Koordination mit
-der Tätigkeit von Lehrerorganisationen anderer Regionen Bedacht nehmen.
-§ 76.
-
-b) Beiträge an den Kantonal-Lehrerverein, die Pädagogische
-Kommission und die Lehrervereine
-Der staatliche Beitrag an den Kantonal-Lehrerverein und die Pädagogische
-Kommission besteht in einer Pauschale, derjenige an die übrigen Lehrervereine in einer Pauschale und einem Beitrag nach Massgabe der Mitgliederzahl.
-§ 77. c) Beiträge an Stufen- und Fachkonferenzen
-Der staatliche Beitrag an Stufen- und Fachkonferenzen wird auf Grund
-ihrer Mitgliederzahl ausgerichtet.
-§ 78. d) Verteilung der Beiträge
-Die Verteilung der im Rahmen des Staatsvoranschlages bewilligten Beiträ1
-ge ist Sache des Departementes für Bildung und Kultur ).
-§ 79. 3. Tätigkeitsbericht
-Die einzelnen Lehrervereine sowie Stufen- und Fachkonferenzen haben
-2
-dem Departement für Bildung und Kultur ) jährlich einen Tätigkeitsbericht
-einzureichen. Diese Berichte sind auf dem entsprechenden Formular zu
-erstatten.
+§ 72. ) 3. Urlaub bei Geburt
+Der Urlaub bei Geburt richtet sich nach der Gesetzgebung über das
+Staatspersonal.
 3
 
-§§ 80. - 83. ... )
-VI. Teil
-
-Behörden
-§ 84. Schulkommissionen für einzelne Schularten G § 70 Abs. 2
-Wo für einzelne Schularten besondere Kommissionen bestehen, sorgen
-diese für die notwendige Koordination.
+§ 73. ) Verfahren zum Entzug der Lehrerberechtigung G § 64
+Der Schulleiter bzw. die zuständige Fachperson der kantonalen Aufsichtsbehörde erstattet der kantonalen und kommunalen Aufsichtsbehörde
+Meldung. Die kantonale Aufsichtsbehörde leitet ein Verfahren um Entzug
+der Lehrberechtigung ein.
 4
 
-§ 85. ) Entscheid über die Aufnahme von Schülern G § 72 lit. b
-Über die Aufnahme der Schüler in die verschiedenen Schularten der Oberstufe entscheidet auf Antrag der Lehrerschaft der betreffenden Schulart
-die zuständige Aufsichtsbehörde.
-§ 86. Beschwerde G §§ 73, 74 Abs. 3, 75 Abs. 3, 86 Abs. 2
-Zur Beschwerde ist legitimiert, wer ein berechtigtes Interesse nachweist,
-insbesondere auch Inspektor und Lehrer.
+§§ 74. - 79. ... )
+5
 
-1
+§§ 80. - 83. ... )
 
 ________________
 1
@@ -1293,91 +1145,98 @@ ________________
 )
 )
 4
+)
+5
 )
 2
 3
 
 18
 
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
+§ 71 Absatz 2 Buchstabe b aufgehoben am 22. Dezember 1998.
+§ 72 Fassung vom 27. März 2001.
+§ 73 Fassung vom 4. April 2006.
+§§ 74-79 aufgehoben am 4. April 2006.
 §§ 80-83 aufgehoben am 22. Dezember 1998.
-§ 85 Fassung vom 10. Januar 1995; GS 93, 427.
 
 413.121.1
+VI. Teil
+
+Behörden
+1
+
+§ 84. ) Kommunale Aufsichtsbehörde G § 70
+a) Gemeinderat
+Die Kommunale Aufsichtsbehörde ist die direkt vorgesetzte Behörde des
+Schulleiters.
+2
+
+§ 85. ) b) Fachkommission
+Die Fachkommission bzw. die Schuldirektion vertritt die Interessen des
+Gemeinderates, des Vorstands bzw. Verwaltungsrats im Schulbereich. Sie
+überwacht die Schulen und koordiniert zwischen den Schulen der Gemeinde bzw. des Zweckverbands.
+2
+Die Fachkommission bzw. die Schuldirektion bereitet die Geschäfte laut
+§ 72 des Volksschulgesetzes zu Handen des Gemeinderats, des Vorstands
+bzw. Verwaltungsrats vor.
+1
+
+§ 86. Beschwerde G §§ 73, 74 Abs. 3, 75 Abs. 3, 86 Abs. 2
+1
+Zur Beschwerde ist legitimiert, wer ein berechtigtes Interesse nachweist,
+insbesondere auch Inspektor und Lehrer.
 2–3
-
-1
-
-... )
-
-§ 87.
-
-Regional-Schulkommission
-1. Aufgaben G § 77
-Die Regional-Schulkommission wirkt an der baulichen und organisatorischen Entwicklung des Schulwesens in der Region beratend mit. Sie gibt
-2
-dem Departement für Bildung und Kultur ) von Planungs- und Bauabsichten Kenntnis und dient ihm als Organ der Vernehmlassung.
-2
-Die Regional-Schulkommission erstattet dem Departement für Bildung
 3
-und Kultur ) grundsätzlich durch Zustellung eines Protokollauszuges Bericht. Bemerkungen zu den Inspektoratsb richten sind auf dem entsprechenden amtlichen Formular anzubringen.
-1
-
+... )
 4
 
-§ 88. ) 2. Entschädigung
-Die Entschädigung der Mitglieder der Regional-Schulkommission richtet
-sich nach der Verordnung über die Sitzungsgelder und die Sitzungspau5
-schalen vom 23. September 2002 ).
-§ 89.
+§§ 87. - 89. ... )
+5
 
-Schulbehörden
-1. Mitgliedschaft G § 78
-Der Aufsichtsbehörde sollen auch Eltern schulpflichtiger Kinder als Mitglieder angehören.
-§ 90. 2. Beizug der Inspektoren
+§ 90. ) Kantonale Aufsichtsbehörde
 1
-Die Inspektoren sollen zu Sitzungen der Aufsichtsbehörde eingeladen
-werden, wenn die Verhandlungsgegenstände dies als notwendig erscheinen lassen.
+Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde sollen
+zu Sitzungen der kommunalen Aufsichtsbehörde eingeladen werden,
+wenn die Verhandlungsgegenstände dies als notwendig erscheinen lassen.
 2
-Die Inspektoren können das Begehren stellen, zu Sitzungen der Aufsichtsbehörde eingeladen zu werden, oder die Einberufung der Aufsichtsbehörde verlangen.
+Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde können
+das Begehren stellen, zu Sitzungen der kommunalen Aufsichtsbehörde
+eingeladen zu werden, oder die Einberufung der kommunalen Aufsichtsbehörde verlangen.
+3
+Die zuständigen Fachpersonen der kantonalen Aufsichtsbehörde können
+Schulleitungskonferenzen einberufen und durchführen.
 6
 
 §§ 91. - 94. ... )
 7
 
 § 95. ... )
-
 ________________
 1
 
 )
+)
+)
 
 2
-
-)
-)
-)
-
 3
+
 4
 
-5
-
 )
 )
 )
-
-6
 7
+)
+5
+6
 
-§ 86 Abs. 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
+§ 84 Fassung vom 4. April 2006.
+§ 85 Fassung vom 4. April 2006.
+§ 86 Absatz 2 und 3 aufgehoben durch § 93 VRG vom 15. November 1970;
 GS 85, 244.
-neue Departementsbezeichnung ab 1. August 2000.
-neue Departementsbezeichnung ab 1. August 2000.
-§ 88 Fassung vom 23. September 2002 Verordnung über Sitzungsgelder und
-Sitzungspauschalen.
-BGS 126.511.31.
+§§ 87-89 aufgehoben am 4. April 2006.
+§ 90 Fassung vom 4. April 2006.
 §§ 91-94 aufgehoben am 3. September 1985; GS 90, 117.
 § 95 aufgehoben am 4. Juli 2000.
 
@@ -1429,7 +1288,9 @@ d) der Regierungsratsbeschluss über den Schulbesuch ausserhalb der
 Wohngemeinde beziehungsweise des Schulkreises vom 26. April 1968;
 e) die Vollzugsbestimmungen für die Abtrennung der unteren Realklassen der Kantonsschule Solothurn und den vorbereitenden Unterricht
 an den Bezirksschulen vom 19. März 1968.
-
+§ 99. Genehmigung durch den Kantonsrat
+Die Kompetenzdelegationen in den §§ 3 Absatz 1, 43 Absatz 1, 78, 82 und
+96 bedürfen der Genehmigung durch den Kantonsrat.
 ________________
 1
 
@@ -1453,9 +1314,6 @@ bis
 neue Departementsbezeichnung ab 1. August 2000.
 
 413.121.1
-§ 99. Genehmigung durch den Kantonsrat
-Die Kompetenzdelegationen in den §§ 3 Absatz 1, 43 Absatz 1, 78, 82 und
-96 bedürfen der Genehmigung durch den Kantonsrat.
 § 100. Inkrafttreten
 1
 Diese Verordnung tritt am 15. April 1970 in Kraft. )
@@ -1506,6 +1364,7 @@ und 97 auf den 1. Januar 1999.
 - 2. Mai 2000 am 1. August 2000;
 - 4. Juli 2000 am 1. August 2000;
 - 27. März 2001 am 1. August 2001;
-- 23. September 2002 am 1. Januar 2003.
+- 23. September 2002 am 1. Januar 2003;
+- 4. April 2006 am 1. August 2006.
 
 21
