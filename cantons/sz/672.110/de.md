@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "672.110"
 title: "Verordnung über die Bibliotheken"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83726/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/83727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16953"
 format: "pdf"
 ---
@@ -46,7 +46,6 @@ In der Regel ist für jeden Schulort eine Bibliothek vorzusehen.
 Der Kanton führt die Kantonsbibliothek.
 Bezirke und Gemeinden können öffentliche Bibliotheken führen und diese mit
 den Schulbibliotheken vereinigen.
-
 2
 
 §4
@@ -68,19 +67,6 @@ Der Regierungsrat erlässt Richtlinien für die Führung der Kantonsbibliothek.
 
 4
 
-b) übrige Bibliotheken
-
-1
-
-Der Erziehungsrat erlässt Richtlinien über die Führung der übrigen Bibliotheken.
-2
-Er bestellt eine kantonale Bibliothekenkommission aus 5 bis 7 Mitgliedern und
-umschreibt deren Aufgaben.
-SRSZ 31.1.2002
-
-1
-
-672.110
 §8
 
 Aufhebung bisherigen Rechts
@@ -88,11 +74,16 @@ Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung wird die Verordnung über die Bekämpfung
 5
 der Schmutz- und Schundliteratur vom 27. Oktober 1960 aufgehoben.
+SRSZ 1.2.2007
+
+1
+
+672.110
 §9
 
-6
-
 Inkrafttreten
+
+6
 
 1
 
@@ -103,16 +94,20 @@ Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-GS 17-443 mit Änderung vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl. 2001 282).
+GS 17-443 mit Änderungen vom 7. Februar 2001 (Finanzausgleichsgesetz, GS 20-42) und vom
+19. Oktober 2005 (VolksschulV, GS 21-38a).
+2
 SRSZ 100.000.
 3
-Aufgehoben am 7. Februar 2001.
 4
-Abs. 1 in der Fassung vom 7. Februar 2001; Abs. 3 aufgehoben.
 5
-GS 14-423.
 6
-In Kraft getreten am 1. Januar 1984 (Abl 1984 3); Änderung vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970).
-2
+
+Aufgehoben am 7. Februar 2001.
+Aufgehoben am 19. Oktober 2005..
+GS 14-423.
+
+Inkrafttreten: 1. Januar 1984 (Abl 1984 3); Änderungen vom 7. Februar 2001 am 1. Januar
+2002 (Abl 2001 970) und vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058).
 
 2
