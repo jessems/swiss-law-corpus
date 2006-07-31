@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2005-08-12"
-source: "https://www.lexfind.ch/tolv/82751/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/82753/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -90,6 +90,22 @@ benötigten Zeiten eingeschlossen.
 
 <sup>2</sup> Der Bezirks- oder Gemeinderat legt fest, aus welchen Gründen und wie lange einer Lehrperson besoldeter Kurzurlaub gewährt werden kann.
 
+###### § 8a[^3] Weiterbildung
+
+<sup>1</sup> Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage Weiterbildung pro Jahr zu besuchen.
+
+<sup>2</sup> Im Rahmen der Weiterbildung richtet der Kanton pro Kurstag und teilnehmende Lehrperson einen Beitrag aus. Deckt dieser die Kurskosten nicht, hat die Lehrperson die Mehrkosten zu übernehmen.
+
+<sup>3</sup> Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse und der Intensivweiterbildung trägt der Kanton.
+
+<sup>4</sup> Die Kursspesen tragen die teilnehmenden Lehrpersonen.
+
+###### § 8b[^4] Zusatzausbildung
+
+<sup>1</sup> Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+
+<sup>2</sup> An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
+
 # II. Nebenbeschäftigung
 
 ###### § 9 Unerlaubte Nebenbeschäftigung
@@ -116,7 +132,7 @@ Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der Lehr
 
 # III. Besoldung
 
-###### § 13[^3] Berechnung der Dienstjahre
+###### § 13[^5] Berechnung der Dienstjahre
 
 <sup>1</sup> Für die Einreihung der Lehrpersonen in die Lohnstufen werden Dienstjahre wie folgt angerechnet:
 
@@ -196,13 +212,13 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
 
-###### § 23[^4] Treueprämie
+###### § 23[^6] Treueprämie
 
 <sup>1</sup> Die Treueprämie wird auf der Grundlage des im Erfüllungsmonat und in den vorangegangenen elf Monaten erzielten Jahreslohnes nach § 35 der Verordnung berechnet.
 
 <sup>2</sup> Für die Treueprämie sind sämtliche Anstellungsjahre beim gleichen Schulträger massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 
-###### § 24[^5] Familienzulage – a) Voraussetzungen
+###### § 24[^7] Familienzulage – a) Voraussetzungen
 
 <sup>1</sup> Eine Lehrperson, die mindestens ein halbes Pensum während eines Semesters unterrichtet, hat Anspruch auf eine Familienzulage, wenn eine der folgenden Voraussetzungen erfüllt ist:
 
@@ -212,13 +228,13 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr betragen.
 
-###### § 25[^6] b) Höhe
+###### § 25[^8] b) Höhe
 
 <sup>1</sup> Erfüllt eine Lehrperson die Voraussetzungen nach § 24 Abs. 1 Buchstabe a, beträgt die Familienzulage bei einem Vollpensum Fr. 170.-- pro Monat.
 
 <sup>2</sup> Die Familienzulage nach § 24 Abs. 1 Buchstabe c beträgt bei einem Vollpensum Fr. 100.-- pro Monat.
 
-###### § 26[^7] c) Anteil
+###### § 26[^9] c) Anteil
 
 <sup>1</sup> Wenn die Lehrperson im Teilpensum unterrichtet, wird die Familienzulage anteilmässig ausgerichtet. Ist die Lehrperson während eines Monats unbesoldet beurlaubt, wird keine Familienzulage ausgerichtet.
 
@@ -260,9 +276,9 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>4</sup> Ist nach Ende der Lohnfortzahlung über die Ansprüche gegenüber den Sozialversicherungen nicht rechtskräftig entschieden, kann der Schulträger der Lehrperson gegen schriftliche Abtretung dieser Ansprüche angemessene Vorschüsse ausrichten. Ein nach Verrechnung mit den abgetretenen Sozialversicherungsleistungen verbleibender Fehlbetrag hat die Lehrperson dem Schulträger zurückzuerstatten.
 
-###### § 32[^8] Mutterschaftsurlaub
+###### § 32[^10] Mutterschaftsurlaub
 
-<sup>1</sup> Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. In Bezug auf die Mutterschaftsentschädigung gelten Art. 16b ff. Erwerbsersatzgesetz.[^9]
+<sup>1</sup> Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. In Bezug auf die Mutterschaftsentschädigung gelten Art. 16b ff. Erwerbsersatzgesetz.[^11]
 
 <sup>2</sup> Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens zwei Jahre, hat die Lehrerin Anspruch auf einen Mutterschaftsurlaub von 16 Wochen. Mindestens 14 Wochen des Mutterschaftsurlaubs müssen nach der Niederkunft bezogen werden. Die Lehrerin hat während des Mutterschaftsurlaubs Anspruch auf volle Besoldung.
 
@@ -312,9 +328,9 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 ###### § 37 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^10] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^12] aufgehoben.
 
-<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^11] wird wie folgt geändert:
+<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^13] wird wie folgt geändert:
 
 | § 3 | Administratives Schuljahr |
 |---|---|
@@ -341,7 +357,7 @@ Abs. 1 und 2 werden aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^12]
+<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^14]
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
@@ -395,17 +411,21 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 - − Lehrpersonen mit mindestens zwei Fachlehrdiplomen
 - − Lehrpersonen mit einem Diplom als Fachgruppenlehrkraft für die Sekundarstufe I
 - − Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
-- − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
+- − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit
 
-[^1]: Abl 2002 2107 und 2003 38 mit Änderungen vom 25. November 2003 (Abl 2003 1942), vom 14. Dezember 2004 (Abl 2004 2103) und vom 9. August 2005 (Abl 2005 1300).
+# in der Sekundarschule vorweisen.
+
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a) und vom 14. Juni 2006 (VVzVSV, GS 21-69b).
 [^2]: SRSZ 612.110.
-[^3]: Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
-[^4]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. November 2003.
-[^5]: Abs, 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
-[^6]: Abs. 1 in der Fassung vom 14. Dezember 2004.
-[^7]: Abs. 2 in der Fassung vom 14. Dezember 2004.
-[^8]: Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 9. August 2005; bisheriger Abs. 4 wird zu Abs. 3.
-[^9]: SR 834.1.
-[^10]: GS 15-591.
-[^11]: SRSZ 611.211.
-[^12]: Abl 2002 2116; Änderungen vom 25. November 2003 sind am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301) in Kraft getreten.
+[^3]: Neu eingefügt am 14. Juni 2006.
+[^4]: Neu eingefügt am 14. Juni 2006.
+[^5]: Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
+[^6]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. November 2003.
+[^7]: Abs, 1 Bst. b und Abs. 3 aufgehoben am 14. Dezember 2004.
+[^8]: Abs. 1 in der Fassung vom 14. Dezember 2004.
+[^9]: Abs. 2 in der Fassung vom 14. Dezember 2004.
+[^10]: Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 9. August 2005; bisheriger Abs. 4 wird zu Abs. 3.
+[^11]: SR 834.1.
+[^12]: GS 15-591.
+[^13]: SRSZ 611.211.
+[^14]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), und vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064).
