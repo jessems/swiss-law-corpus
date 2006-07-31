@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/50082/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/50084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -63,6 +63,7 @@ s'administrer elles-mêmes.
 
 Leurs biens sont garantis comme propriété privée. Elles en ont seules
 l'administration.
+
 3
 
 La haute surveillance de l'Etat demeure réservée.
@@ -92,10 +93,12 @@ dispositions complémentaires.
 
 Cette compétence peut également être attribuée au conseil communal dans
 les règlements établis par le conseil général.
+
 3
 
 Dans les deux cas, les dispositions de base concernant l'objet en question
 doivent être contenues dans le règlement.
+
 3. Dispositions
 pénales
 a) Peines
@@ -152,16 +155,16 @@ effet.
 dispositions
 communales
 
-Art. 10 1 Le règlement communal peut limiter la rééligibilité des membres
-d'autorités communales, mais pas pour une durée supérieure à une période
-de fonctions.
+Art. 1021) 1 Le règlement communal peut limiter la rééligibilité des membres
+d'autorités communales. La durée de non-éligibilité ne peut toutefois pas
+excéder une période de fonction.
 2
 
-Il peut introduire une limite d'âge pour les membres du conseil communal et
-des commissions permanentes ainsi que pour les fonctionnaires.
 G. Incompatibilité
 1. En raison de
 la fonction
+
+Il peut introduire une limite d'âge pour les fonctionnaires.
 
 Art. 11 1 Sont incompatibles avec la qualité de membre d'une autorité
 communale :
@@ -198,6 +201,7 @@ emplois communaux dont l'un est immédiatement subordonné à l'autre.
 
 L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
 mariage.
+
 b) Exceptions
 
 Art. 13 Le Service des communes peut, pour de justes motifs, autoriser des
@@ -213,7 +217,6 @@ pour cause de parenté du sang ou d'alliance dans la ligne collatérale.
 
 Il peut restreindre ou supprimer intégralement cette exclusion en ce qui
 concerne le conseil général.
-
 3. Options
 
 Art. 15 1 En cas d'incompatibilités, un délai d'option est imparti par le Service
@@ -250,13 +253,11 @@ une violation des articles 11, 12 ou 14 de la présente loi.
 
 Le Service des communes annule d'office l'élection faite en violation de ces
 dispositions légales.
-
 3
 
 Sa décision peut, dans les dix jours, faire l'objet d'un recours à la Cour
 administrative de la part de toute personne ayant le droit de vote dans la
 commune.
-
 5. Validation
 
 Art. 17 Si le délai de recours fixé à l'article 60 n'est pas utilisé, les actes
@@ -337,6 +338,7 @@ pendant les deux années qui suivent, toute réélection au même poste.
 La démission doit être présentée trois mois à l'avance au moins. Le conseil
 communal peut l'accepter avec un délai plus bref s'il n'en résulte pas de
 préjudice pour la commune.
+
 J. Promesse
 solennelle
 
@@ -434,7 +436,6 @@ Le compte doit être bouclé chaque année et présenté pour approbation à
 l'organe communal compétent. Le règlement communal peut, avec le
 consentement du Service des communes, prescrire que la reddition du
 compte ait lieu tous les deux ans.
-
 3
 
 Pour le surplus, la gestion financière des communes est réglée par un décret
@@ -471,11 +472,13 @@ Celui-ci doit en tout cas mentionner le nombre des personnes présentes,
 ainsi que toutes les propositions présentées et les décisions prises. Le
 procès-verbal des séances des autorités communales doit en outre indiquer
 quels membres étaient présents.
+
 3
 
 Les procès-verbaux des séances de l'organe supérieur de la commune et du
 conseil général doivent être tenus à la disposition des ayants droit au vote, qui
 peuvent les consulter.
+
 N. Obligation des
 membres
 d'autorités et
@@ -492,6 +495,7 @@ affaires qui parviennent à leur connaissance dans l'exercice de leurs fonctions
 et qui, par leur nature ou en vertu de prescriptions spéciales, doivent être
 tenues secrètes. Cette obligation subsiste même après dissolution du rapport
 de service.
+
 O. Responsabilité disciplinaire
 1. Mesures
 
@@ -534,7 +538,6 @@ manière efficace. L'alinéa 5 demeure réservé.
 
 La Chambre administrative du Tribunal cantonal statue sur les requêtes
 tendant à la révocation.
-
 6
 
 La mise au provisoire, la suspension disciplinaire et la révocation ne peuvent
@@ -567,6 +570,7 @@ Au terme de l'enquête, l'autorité disciplinaire statue sur la base du rapport
 final déposé par les enquêteurs. La décision disciplinaire est sujette à recours
 au juge administratif dans un délai de 30 jours. La procédure d'opposition est
 exclue.18)
+
 4
 
 Pour le surplus, les dispositions régissant la procédure disciplinaire à l'égard
@@ -587,6 +591,7 @@ commissions communales spéciales.
 Le droit fédéral est seul applicable à la responsabilité des organes de tutelle
 et à celle découlant de travaux de caractère industriel effectués par le
 personnel de la commune.
+
 2. Responsabilité
 de la commune à
 l'égard des tiers
@@ -644,14 +649,12 @@ Dès qu'un tiers réclame une indemnité à la commune, celle-ci doit en
 informer le fonctionnaire contre lequel un droit récursoire entre en
 considération. Ce fonctionnaire a un droit d'intervention dans le litige qui
 oppose la commune et le tiers.
-
 4
 
 Si des membres de l'autorité administrative et exécutive ordinaire sont
 recherchés en justice, il appartient au corps électoral ou, dans les communes
 qui ont institué un conseil général, à cette autorité de désigner, en vue d'agir
 au nom de la commune, une commission choisie en son sein.
-
 6. Prescription
 
 Art. 41 1 L'action en réparation du dommage se prescrit par un an à compter
@@ -787,7 +790,6 @@ utilisé, le Service des communes consigne ses constatations dans une
 décision qu'il notifie par écrit à l'autorité communale. Celle-ci peut recourir
 contre la décision dans les trente jours dès la notification auprès du
 Gouvernement.
-
 4
 
 Si le compte est affecté de vices graves, le Service des communes le
@@ -829,6 +831,7 @@ Le département auquel est rattaché le Service des communes propose au
 Gouvernement les mesures provisoires qu'il y aurait lieu de prendre et charge
 le Service des communes, un de ses propres fonctionnaires ou une personne
 prise en dehors de l'administration de procéder à une enquête.
+
 3
 
 L'ouverture de l'enquête est portée à la connaissance du conseil communal.
@@ -840,6 +843,7 @@ de preuve et de se prononcer sur l'affaire.
 
 Le Service des communes établit un rapport et des propositions à la clôture
 de l'enquête à laquelle il a procédé.
+
 b) Mesures du
 Gouvernement
 
@@ -857,6 +861,7 @@ prises par les autorités de surveillance de l'Etat, le Gouvernement peut
 suspendre ces organes dans l'exercice de leurs fonctions et les remplacer par
 une administration extraordinaire jusqu'au moment où la situation redevient
 normale.
+
 3
 
 L'administration extraordinaire a toutes les attributions des organes
@@ -923,7 +928,6 @@ pour le faire un intérêt propre digne de protection.
 Toute personne jouissant du droit de vote communal a par ailleurs qualité
 pour recourir contre des décisions et arrêtés qui touchent aux intérêts
 généraux de la commune, ainsi que contre les élections.
-
 d) Représentation de la
 commune
 
@@ -953,6 +957,7 @@ Dans les cas d'élections, ainsi que dans les cas spécifiés aux articles 108 e
 jours; on peut encore recourir dans les trois jours suivant la publication du
 résultat du scrutin au Journal officiel lorsqu'une telle publication est effectuée,
 même si le délai de dix jours susmentionné est écoulé.11)
+
 3
 
 S'il s'agit de décisions ou d'élections auxquelles a procédé le corps électoral,
@@ -1059,7 +1064,6 @@ l'alimentation du fonds.
 L'organisation et le financement des comités intercommunaux, l'utilisation du
 fonds d'aide aux fusions et la procédure de fusion sont réglés par un décret
 du Parlement.
-
 c) Transfert de
 biens
 
@@ -1076,11 +1080,13 @@ réunion avec une autre, ses biens et ses dettes passent au jour de la réunion
 S'il est constitué une nouvelle commune par la réunion de plusieurs
 communes municipales, les biens et les dettes de ces dernières passent à la
 commune nouvelle au jour de la réunion.
+
 3
 
 Dans les deux cas, les mutations d'immeubles sont inscrites d'office et sans
 frais au registre foncier sur la base d'un état de ces immeubles et d'une
 attestation de la Chancellerie d'Etat établissant que le décret a force de loi.
+
 4
 
 Si une ou plusieurs communes mixtes fusionnent entre elles ou avec une ou
@@ -1098,10 +1104,12 @@ ont eus jusqu'ici.
 
 Ces noms et armoiries peuvent être modifiés avec l'approbation du
 Gouvernement.
+
 3
 
 Demeurent réservées les prescriptions fédérales concernant les noms des
 communes.
+
 C. Attributions
 
 Art. 72 1 La commune municipale a toutes les attributions de caractère
@@ -1112,6 +1120,7 @@ en vertu des dispositions légales.
 Elle décide selon sa libre appréciation, dans les limites de ses possibilités, si
 elle entend assumer de nouvelles attributions qui sont d'intérêt public et qui ne
 lui sont pas déférées par l'Etat.
+
 3
 
 Elle collabore dans la mesure prévue par les lois à l'exécution des
@@ -1145,12 +1154,10 @@ Pour les communes dans lesquelles l'organisation d'assemblées
 communales se révèle difficile, le Gouvernement peut, d'une manière
 générale ou de cas en cas, prescrire le scrutin et, au besoin, l'ouverture de
 plusieurs locaux de vote.
-
 4
 
 A défaut de dispositions contraires, l'expression "scrutin" utilisée dans la
 présente loi, se rapporte également aux élections par voie de scrutin.
-
 B. Affaires
 intransmissibles
 
@@ -1200,6 +1207,7 @@ j) la création de postes permanents à plein emploi.
 L'établissement de prescriptions réglementaires concernant les charges
 préférentielles, ainsi que les affaires mentionnées sous les lettres e à j cidessus peuvent être transmis au conseil général dans les communes qui ont
 institué un tel organe.14)
+
 C. Autres affaires
 
 Art. 75 1 Le règlement communal fixe la compétence quant aux affaires non
@@ -1285,7 +1293,6 @@ règlement communal.
 
 La décision portant convocation d'urgence doit, avant son exécution, être
 communiquée au Service des communes avec l'état des objets à traiter.
-
 4
 
 G. Portée de
@@ -1307,6 +1314,7 @@ des propositions qui ne concernent pas un objet mentionné dans la
 convocation; elle peut les prendre en considération ou les rejeter. Les
 propositions prises en considération doivent être soumises par le conseil
 communal, pour décision, à une assemblée ultérieure.
+
 H. Décision
 
 Art. 81 1 Une assemblée communale régulièrement convoquée peut prendre
@@ -1383,7 +1391,6 @@ communal à une commission permanente ou à un fonctionnaire.
 Les déclarations de portée juridique engagent la commune, pour autant que
 la compétence de les faire n'a pas été outrepassée d'une manière
 reconnaissable pour une tierce personne.
-
 3. Administration
 financière
 
@@ -1408,7 +1415,6 @@ sont notamment admises que dans la mesure et pour aussi longtemps que le
 trouble apporté à l'ordre et à la tranquillité publics ou la mise en danger des
 personnes ou des choses ne peuvent être empêchés ou écartés par des
 moyens moins accusés.
-
 B. Transmission
 d'affaires
 
@@ -1432,7 +1438,6 @@ communes.
 
 Le conseil communal peut être composé, entièrement ou partiellement, de
 membres permanents ou de membres non permanents.
-
 D. Durée des
 fonctions
 
@@ -1452,7 +1457,6 @@ départager.
 
 S'il s'agit d'élections, c'est le règlement communal qui fixe la majorité
 nécessaire.
-
 IV. Les commissions permanentes
 A. Institution
 
@@ -1487,7 +1491,6 @@ crédits ou à conclure des actes juridiques déterminés.
 
 Pour le surplus, elles n’ont pas pouvoir de décision; leurs attributions se
 limitent à la préparation, au préavis ou à la surveillance des affaires.
-
 SECTION 4 : Les fonctionnaires communaux
 
 A. Prescriptions
@@ -1500,7 +1503,6 @@ fonctionnaires communaux.
 
 A défaut de dispositions communales, le droit cantonal régissant le statut
 des fonctionnaires s'applique par analogie.
-
 3
 
 Les fonctionnaires communaux sont tenus de suivre les formations
@@ -1531,7 +1533,6 @@ d) l'exercice des attributions qui leur sont confiées par des lois spéciales.
 Dans la gestion et l'utilisation de sa fortune, ainsi que du produit de cette
 dernière, la commune bourgeoise prendra en considération les besoins de la
 commune municipale.
-
 3
 
 Elle peut, par la voie de ses règlements, se charger d'autres attributions
@@ -1575,10 +1576,12 @@ commune municipale qui représente la bourgeoisie.
 
 Il incombe au conseil communal d'assurer la gestion des biens de
 bourgeoisie qui n'appartiennent à aucune corporation bourgeoise.
+
 3
 
 Les décisions que le conseil communal prend dans l'utilisation des biens de
 bourgeoisie sont soumises à l'approbation du Service des communes.
+
 F. Dispositions
 complémentaires
 
@@ -1596,6 +1599,7 @@ La fusion est possible en tout temps. Elle exige des décisions concordantes
 des ayants droit au vote des communes intéressées; elle déploie ses effets
 dès l'approbation du règlement d'organisation de la commune mixte par le
 Gouvernement.
+
 B. Position
 juridique
 
@@ -1611,7 +1615,6 @@ commune bourgeoise.
 Elle est soumise aux mêmes prescriptions que la commune municipale et
 accomplit les mêmes services; elle administre en outre les biens bourgeois
 conformément à leur destination.
-
 C. Fortune
 1. Dans les
 communes
@@ -1621,6 +1624,12 @@ créées
 
 Art. 109 1 Si la fusion s'opère sous l'empire de la présente loi, les biens des
 communes qui fusionnent passent à la commune mixte.
+2
+
+Si les biens bourgeois sont affectés à des fins purement bourgeoises par la
+fondation, l'acte de classification ou le règlement, ils ne peuvent, même après
+la création de la commune mixte, être utilisés à d'autres fins sans le
+consentement de l'assemblée bourgeoise.
 
 2. Dans les
 communes
@@ -1638,14 +1647,6 @@ bourgeoise
 Art. 111 1 L'assemblée bourgeoise de la commune mixte comprend les
 bourgeois et les bourgeoises qui y sont domiciliés et qui ont le droit de vote en
 matière cantonale.
-
-2
-
-Si les biens bourgeois sont affectés à des fins purement bourgeoises par la
-fondation, l'acte de classification ou le règlement, ils ne peuvent, même après
-la création de la commune mixte, être utilisés à d'autres fins sans le
-consentement de l'assemblée bourgeoise.
-
 2
 
 L'assemblée bourgeoise choisit parmi ses membres son président et son
@@ -1714,7 +1715,6 @@ fortune, d'émoluments, de charges préférentielles ou de subsides de l'Etat.
 
 Le règlement de la commune générale indique s'il revient aux sections une
 part de la taxe immobilière.
-
 E. Position par
 rapport à la
 commune
@@ -1728,6 +1728,7 @@ correctement les attributions qu'elle lui a transférées.
 Les règlements de la section doivent être approuvés par le conseil
 communal de la commune générale avant d'être soumis à l'approbation de
 l'Etat.
+
 F. Formation de
 nouvelles
 sections
@@ -1744,7 +1745,6 @@ d'exercer autrement une attribution communale d'une manière judicieuse.
 La formation d'une nouvelle section exige au préalable l'établissement d'un
 règlement d'organisation à son intention et de prescriptions correspondantes
 dans le règlement d'organisation de la commune générale.
-
 G. Suppression
 
 Art. 120 1 Il peut en tout temps être procédé à la suppression de la section de
@@ -1774,7 +1774,6 @@ personne morale de droit privé.
 
 Le transfert de pouvoirs découlant de la souveraineté à des organisations de
 droit privé est soumis à l'approbation du Gouvernement.
-
 CHAPITRE II : Le syndicat de communes
 A. Notion
 
@@ -1798,6 +1797,7 @@ intéressées, et approuvé par le Gouvernement, fixe la mission, l'organisation
 la fourniture de moyens financiers, la responsabilité quant aux dettes du
 syndicat, ainsi que le sort d'un excédent d'actif ou de passif en cas de
 dissolution. L'article 133, alinéa 2, demeure réservé.
+
 C. Affiliation
 ultérieure
 
@@ -1830,12 +1830,12 @@ décisions prises par l'assemblée des délégués ou par l'ensemble des ayants
 droit au vote, l'accord donné par la majorité simple ou par une majorité plus
 forte de communes affiliées ou par un nombre de communes comprenant la
 majorité de la population du syndicat.
-
 3
 
 Dans les syndicats formés de plus de deux communes, le règlement ne peut
 attribuer à aucune d'entre elles le droit à la majorité des voix à l'assemblée
 des délégués ou au sein de l'autorité générale administrative et exécutive.
+
 F. Moyens
 financiers
 
@@ -1921,6 +1921,7 @@ Art. 133 1 La liquidation incombe aux organes du syndicat.
 
 Les communes affiliées répondent solidairement, à l'égard des créanciers du
 syndicat, des dettes syndicales existant à l'époque de la dissolution.
+
 I. Syndicats
 comprenant des
 communes
@@ -1945,6 +1946,7 @@ position juridique de syndicats intercantonaux.
 
 Le droit applicable et la juridiction doivent être clairement précisés dans le
 règlement d'organisation du syndicat.
+
 J. Dispositions
 complémentaires
 
@@ -2056,6 +2058,8 @@ Nouvelle teneur selon le ch. l de la loi du 20 octobre 2004, en vigueur depuis l
 Introduit(e) par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er janvier 2005
 20)
 Abrogé par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er janvier 2005
+21)
+Nouvelle teneur selon le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
 13)
 
 34
