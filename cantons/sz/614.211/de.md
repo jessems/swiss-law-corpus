@@ -1,86 +1,148 @@
 ---
 jurisdiction: "SZ"
 number: "614.211"
-title: "Reglement über die kantonalen Therapiedienste an den Volksschulen"
+title: "Reglement über die kantonalen Spezialdienste der Volksschule"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/83221/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/83222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16850"
 format: "pdf"
 ---
 
 614.211
-Reglement über die kantonalen Therapiedienste an den Volksschulen
+Reglement über die kantonalen Spezialdienste der Volksschule
 
 1
 
-(Vom 10. Dezember 2002)
+(Vom 14. Juni 2006)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 19 Abs. 2 und 3 der Verordnung über die Volksschulen vom
 2
-25. Januar 1973 und § 1 der Personal- und Besoldungsverordnung für die
+
+gestützt auf § 33 der Verordnung über die Volksschule vom 19. Oktober 2005
+und § 1 der Personal- und Besoldungsverordnung für die Lehrpersonen an der
 3
-Lehrpersonen an der Volksschule vom 27. Juni 2002,
+Volksschule vom 27. Juni 2002,
 
 beschliesst:
-I. Spezialdienste
+I. Allgemeines
 §1
+
+Unterstellung
+
+1
+
+Der Schulpsychologische Beratungsdienst, der Dienst für Sonderschulung sowie
+der Logopädische Dienst sind dem Erziehungsdepartement zugeordnet und dem
+Amt für Schuldienste unterstellt.
+2
+Der Schulgesundheitsdienst ist dem Departement des Innern zugeordnet. Er ist
+administrativ und fachlich dem Kantonsärztlichen Dienst unterstellt.
+§2
+
+Anmeldung
+
+1
+
+Zur Anmeldung beim Schulpsychologischen Beratungsdienst, beim Dienst für
+Sonderschulung oder beim Logopädischen Dienst berechtigt sind:
+− Erziehungsberechtigte;
+− Lehrpersonen, Ärzte und Ärztinnen, Schul- und Vormundschaftsbehörden.
+2
+Die Einwilligung der Erziehungsberechtigten ist Voraussetzung für die Anmeldung eines Kindes. Verweigern diese die Zustimmung, kann die Schulbehörde
+eine Begutachtung anordnen.
+§3
+
+Kosten
+
+1
+
+Die Dienstleistungen der Spezialdienste sind unentgeltlich.
+Beiträge der Invalidenversicherung an das Sprachheilwesen fallen an den
+Kanton.
+
+2
+
+II. Aufgaben
+§4
+
+Schulpsychologischer Beratungsdienst
+
+Der Schulpsychologische Beratungsdienst erfüllt in Zusammenhang mit Kindern
+und Jugendlichen mit besonderen Bedürfnissen folgende Aufgaben:
+a) Beratung von Schülerinnen und Schülern, Erziehungsberechtigten, Lehrpersonen, Schul- und Vormundschaftsbehörden, sowie weiteren an Entwicklung
+und Förderung beteiligten Fachpersonen und Institutionen;
+b) Diagnostik, Begleitung und Koordination;
+SRSZ 1.2.2007
+
+1
+
+614.211
+c) Schulpsychologische Abklärungen und schulische Standortbestimmungen;
+d) Empfehlungen betreffend schulische, sonderschulische, sonderpädagogische, sozialpädagogische und therapeutische Massnahmen
+e) Antragstellung an Schulträger.
+§5
+
+Dienst für Sonderschulung
+
+Der Dienst für Sonderschulung erfüllt folgende Aufgaben:
+a) Abklärungen und Begutachtungen bei Kindern mit speziellem, behinderungsbedingtem Förderbedarf im Alter von vier bis zwanzig Jahren;
+b) Beratung und Begleitung von Erziehungsberechtigten, Lehrpersonen, Schulund Vormundschaftsbehörden und Institutionen bei behinderungsspezifischen schul- und entwicklungsbedingten Fragen;
+c) Einleitung und Begleitung von Sonderschulung in inner- und ausserkantonalen, öffentlichen oder privaten Institutionen; interne oder externe Platzierungen;
+d) Einleitung und Begleitung von integrierter Sonderschulung im Rahmen der
+Volksschule;
+f) Empfehlung betreffend schulischer, sonderschulischer, sonderpädagogischer, sozialpädagogischer und therapeutischer Massnahmen;
+g) Antragstellung an das Amt.
+§6
+
+Logopädischer Dienst
+
+1 Der Logopädische Dienst erfüllt folgende Aufgaben:
+a) Durchführung der Abklärung, Diagnose-Stellung und Therapie bei Kindern
+mit Sprach- Sprech- und Stimmstörungen, sowie Störungen der Schriftsprache;
+b) Beratung von Erziehungsberechtigten, weiteren Bezugspersonen, Fachpersonen im Vorschul- und Schulbereich sowie Behörden und Institutionen bei
+Fragen zur Prävention und Rehabilitation der sprachlichen Kommunikationsfähigkeit;
+c) Durchführung von Reihenuntersuchungen in den Kindergärten und bei Bedarf in den unteren Klassen der Volksschule;
+d) Einleitung und Begleitung von Sonderschulungen in Sprachheilinstitutionen
+in Zusammenarbeit mit Erziehungsberechtigten und Schulbehörden;
+e) Antragstellung an das Amt.
+2
+Für die Durchführung der Therapie werden die Räumlichkeiten und das Mobiliar vom Standortschulträger unentgeltlich zur Verfügung gestellt. Die Beschaffung der Lehrmittel und des Therapiematerials ist Sache des Kantons.
+§7
+1
+
+Schulgesundheitsdienst
+
+Der Schulgesundheitsdienst erfüllt folgende Aufgaben:
+a) Erkennung gesundheitlicher Störungen und Risiken von Schulkindern;
+b) Prävention von Infektionskrankheiten insbesondere durch Kontrolle und
+Förderung der Durchimpfung;
+c) Beratung in Gesundheitsfragen;
+2
+
+614.211
+d) Gesundheitsberichterstattung zuhanden des Kantonsärztlichen Dienstes.
+2
+Im Speziellen gehören die schulärztlichen Untersuchungen nach Vorgaben des
+Kantonsärztlichen Dienstes zu seinem Auftrag.
+§8
+
+Reihenuntersuchung
+
+Schulärztliche Reihenuntersuchungen sind obligatorisch und werden regelmässig durchgeführt.
+III. Personalrecht
+§9
 
 Grundsatz
 
 1
 
-Der Kanton führt Spezialdienste zur Behandlung von Kindern mit Störungen
-der gesprochenen und geschriebenen Sprache sowie des Rechnens.
+Für die Angestellten der Spezialdienste gilt das Personalrecht für das Kantonspersonal mit Ausnahme des Logopädischen Dienstes.
 2
-Für die Behandlung werden Therapeuten oder Therapeutinnen eingesetzt,
-nämlich Logopäden/Logopädinnen zur Behandlung von Störungen der gesprochenen und/oder geschriebenen Sprache, Legasthenietherapeuten/therapeutinnen zur Behandlung von Störungen der geschriebenen Sprache und
-Dyskalkulietherapeuten/-therapeutinnen zur Behandlung von Störungen des
-Rechnens.
-§2
-
-Behandlungskosten
-
-1
-
-Die Behandlung durch die Spezialdienste ist für die Schülerinnen und Schüler
-der Volksschule unentgeltlich.
-2
-Beiträge der Invalidenversicherung an das Sprachheilwesen fallen an den
-Kanton.
-§3
-
-Infrastruktur
-
-1
-
-Die Räumlichkeiten und das Mobiliar werden von Standortbezirken oder –gemeinden unentgeltlich zur Verfügung gestellt. Die allfällige Benützung privater
-Räumlichkeiten wird nicht entschädigt.
-2
-Die Beschaffung der Lehrmittel und des Therapiematerials ist Sache des Kantons.
-§4
-
-Anmeldung
-
-Berechtigt zur Anmeldung bei den Spezialdiensten sind:
-a) Eltern und deren Vertreter
-b) Lehrpersonen, Ärzte, Schul- und Vormundschaftsbehörden; Voraussetzung
-ist die Einwilligung des gesetzlichen Vertreters des Kindes.
-SRSZ 31.1.2003
-
-1
-
-614.211
-II. Therapiepersonal
-§5
-
-Personalrecht
-
-Das Arbeitsverhältnis und die Besoldung des Therapiepersonals richten sich
-nach den für die Lehrpersonen der Volksschule geltenden Vorschriften, soweit
-dieses Reglement keine abweichenden Bestimmungen enthält.
-§6
+Für die Angestellten des Logopädischen Dienstes und des Legasthenie- und
+Dyskalkulietherapeutischen Dienstes (Therapiepersonal) gilt das Personalrecht
+für die Lehrpersonen an der Volksschule, soweit dieses Reglement keine abweichenden Bestimmungen enthält.
+§ 10
 
 Arbeitsverhältnis
 a) Anstellungsbehörde
@@ -94,73 +156,61 @@ Anstellungsbehörde ist:
 a) der Regierungsrat, wenn das Arbeitsverhältnis unbefristet ist und das Arbeitspensum mindestens die Hälfte der Normalarbeitszeit beträgt;
 b) das Erziehungsdepartement, wenn das Arbeitsverhältnis befristet ist oder das
 Arbeitspensum weniger als die Hälfte der Normalarbeitszeit beträgt.
-§7
+§ 11
 
 b) Anforderungen
 
 1
 
-Die Anstellung als Logopäde oder Logopädin, Legasthenietherapeut oder –
-therapeutin, Dyskalkulietherapeut oder –therapeutin setzt eine besondere Ausbildung für Sprachheilbehandlungen, Behandlungen von Lese- /Rechtschreibeschwächen oder Rechenschwächen voraus .
+Die Anstellung als Logopäde oder Logopädin, Legasthenietherapeut oder therapeutin, Dyskalkulietherapeut oder –therapeutin setzt eine besondere Ausbildung für Sprachheilbehandlungen, Behandlungen von Lese-/Rechtschreibeschwächen oder Rechenschwächen voraus.
 2
 Der Erziehungsrat entscheidet über die Anerkennung von Ausbildungsgängen
 und Diplomen; er berücksichtigt allfällige Richtlinien des Bundesamtes für
 Sozialversicherung.
-§8
+§ 12
 
 Beruflicher Auftrag
-a) Logopädischer Dienst
-
-Die Tätigkeit beim Logopädischen Dienst umfasst folgende Aufgaben:
-a) Durchführung der Abklärung, Diagnose-Stellung, Beratung, Prophylaxe und
-Therapie von Sprach-, Sprech- und Stimmstörungen;
-b) Durchführung von Reihenuntersuchen in Kindergärten und bei Bedarf in den
-unteren Klassen der Volksschule;
-c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeits bereichen;
-d) Pflege der interdisziplinären Zusammenarbeit.
-§9
-
-b) Legasthenietherapeutischer Dienst
+a) Legasthenietherapeutischer Dienst
 
 Die Tätigkeit beim Legasthenietherapeutischen Dienst umfasst folgende Aufgaben:
-a) Behandlung von Störungen der geschriebenen Sprache nach Zuweisung
-durch den schulpsychologischen Beratungsdienst der Region;
-2
+SRSZ 1.2.2007
+
+3
 
 614.211
+a) Behandlung von Störungen der geschriebenen Sprache nach Zuweisung
+durch den Schulpsychologischen Beratungsdienst;
 b) Erteilen von Informationen über den Therapieverlauf an die zuweisende
 Stelle;
-c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen;
-d) Pflege der interdisziplinären Zusammenarbeit.
-§ 10
+c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen.
+§ 13
 
-c) Dyskalkulietherapeutischer Dienst
+b) Dyskalkulietherapeutischer Dienst
 
 Die Tätigkeit beim Dyskalkulietherapeutischen Dienst umfasst folgende Aufgaben:
-a) Behandlung von Störungen des Rechnens nach Zuweisung durch den schulpsychologischen Beratungsdienst der Region.
-b) erteilen von Informationen über den Therapieverlauf an die zuweisende
+a) Behandlung von Störungen des Rechnens nach Zuweisung durch den Schulpsychologischen Beratungsdienst;
+b) Erteilen von Informationen über den Therapieverlauf an die zuweisende
 Stelle;
-c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen;
-d) Pflege der interdisziplinären Zusammenarbeit.
-§ 11
+c) fachliche und persönliche Weiterbildung in allen relevanten Tätigkeitsbereichen.
+§ 14
 
 Arbeitszeit
 
 Die Arbeitszeit des voll beschäftigten Therapiepersonals setzt sich zusammen
 aus:
-a) wöchentlich 22.5 Stunden Arbeit mit dem Kind bzw. therapeutische Tätigkeit während den vom Erziehungsrat festgelegten Schulwochen;
+a) wöchentlich 22.5 Stunden Arbeit mit dem Kind bzw. therapeutische Tätigkeit während der vom Erziehungsrat festgelegten Schulwochen;
 b) der erforderlichen Zeit für Vor- und Nachbereitungen, Kontakte mit Eltern,
 Lehrpersonen und Behörden, den therapeutischen Einbezug der Eltern, interdisziplinäre Zusammenarbeit, Weiterbildung, Berichte und Gutachten,
 Administration sowie für alles, was der zweckmässigen Erfüllung der Aufgabe
 dient.
-§ 12
+§ 15
 
 Altersentlastung
 
 1
 
 Die für die Arbeit mit dem Kind bzw. die therapeutische Tätigkeit bestimmte
-Arbeitszeit gemäss § 11 Buchstabe a wird ab erfülltem 55. Altersjahr um eine
+Arbeitszeit gemäss § 14 Buchstabe a wird ab erfülltem 55. Altersjahr um eine
 Stunde und ab erfülltem 60. Altersjahr um zwei Stunden pro Woche reduziert.
 2
 Die Altersentlastung gilt auch für Therapiepersonal, das Teilzeitarbeit leistet,
@@ -168,29 +218,28 @@ wobei die Arbeitszeit anteilmässig reduziert wird.
 3
 Dieser Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem
 diese Altersgrenzen erreicht werden.
-§ 13
+§ 16
 
 Einreihung in die Lohnklassen
 
-Die Therapeutinnen und Therapeuten werden bei der Anstellung in eine Lohnklasse (§ 35 Abs. 1 der Verordnung) eingereiht. Massgebend für die Einreihung
-sind die Richtpositionen im Anhang dieses Erlasses.
-SRSZ 31.1.2003
+Die Therapeutinnen und Therapeuten werden bei der Anstellung in eine Lohnklasse (§ 35 Abs. 1 PBVL) eingereiht. Massgebend für die Einreihung sind die
+Richtpositionen im Anhang dieses Erlasses.
 
-3
+4
 
 614.211
-§ 14
+§ 17
 
 Leitungsfunktion
 
 Für die Leitungsfunktion beim Logopädischen Dienst wird eine Zulage auf das
-Gehalt für Logopädietherapie (§ 35 Abs. 1 der Verordnung) ausgerichtet.
-§ 15
+Gehalt für Logopädietherapie (§ 35 Abs. 1 PBVL) ausgerichtet.
+§ 18
 
 Arbeitsfreie Tage
 
 Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
-§ 16
+§ 19
 
 Ferien
 
@@ -198,11 +247,11 @@ Ferien
 
 Die Ferien des Therapiepersonals entsprechen grundsätzlich den Schulferien.
 Die Therapeutinnen und Therapeuten können während eines Teils der Ferien
-zur Weiterbildung und zur Teilnahme an Schulkonferenzen verpflichtet werden.
+zur Weiterbildung und zur Teilnahme an Konferenzen verpflichtet werden.
 
 2
 
-§ 17
+§ 20
 
 Weiterbildung
 
@@ -211,41 +260,57 @@ Weiterbildung
 Das Therapiepersonal hat bei einem Vollpensum Anspruch auf fünf Tage Weiterbildung pro Schuljahr.
 2
 Weiterbildung kann von der Leitung des Therapiedienstes angeordnet werden.
-III. Schlussbestimmungen
-§ 18
+§ 21
 
-Aufhebung und Änderung bisherigen Rechts
+Spesen
 
-Mit dem Inkrafttreten dieses Beschlusses wird die Vollzugsverordnung über die
-Behandlung von Kindern mit Sprach- und Rechenstörungen vom 17. August
-4
-1993 aufgehoben.
-§ 19
+Für das vom Kanton angestellte Therapiepersonal gilt die gleiche Spesenregelung wie für das Kantonspersonal.
 
-Inkrafttreten
+IV. Übergangs- und Schlussbestimmungen
+§ 22
 
+Dyskalkulie- und Legasthenietherapie
+
+Solange der Kanton die Dyskalkulie- und Legasthenietherapie im bisherigen
+Rahmen anbietet, unterstehen die Legasthenie- und Dyskalkulietherapeutinnen
+und -therapeuten dem Schulpsychologischen Beratungsdienst.
+§ 23
+
+Aufhebung von Erlassen
+
+Mit dem Inkrafttreten dieses Reglements wird das Reglement über die kantona4
+len Therapiedienste an den Volksschulen vom 10. Dezember 2002 aufgehoben.
+§ 24
 1
 
-Dieser Beschluss tritt, mit Ausnahme der Paragraphen 11 und 12, am 1. Januar 2003 in Kraft. Die Paragraphen 11 und 12 treten auf das Schuljahr
-2003/2004 (1. August 2003) in Kraft.
-2
-Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
-aufgenommen.
+Inkrafttreten
+5
 
+Dieses Reglement tritt am 1. August 2006 in Kraft.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
+2
+
+SRSZ 1.2.2007
+
+5
+
+614.211
 Anhang: Umschreibung der Richtpositionen
+
 A. Richtpositionen zur Lohnklasse 1
 
 Funktion:
 Erteilung von Legasthenie- oder Dyskalkulietherapie auf der Volksschule
+
 Ausbildung:
 Lehrdiplom für die Volksschule und Ausweis über Legasthenie- oder Dyskalkulietherapieausbildung
-4
 
-614.211
 B. Richtpositionen zur Lohnklasse 2
 
 Funktion:
 Erteilung von Legasthenie- oder Dyskalkulietherapie an der Volksschule
+
 Ausbildung:
 Lehrdiplom für die Volksschule und Zusatzausbildung für Spezielle Förderung
 ZSF I-Diplom oder gleichwertige Ausbildung
@@ -253,25 +318,39 @@ ZSF I-Diplom oder gleichwertige Ausbildung
 C. Richtpositionen zur Lohnklasse 3
 
 Funktion:
-− Erteilung von Legasthenie- oder Dyskalkulietherapie an der Volksschule
-− Erteilung von Logopädie an der Volksschule
-− Erteilung von Psychomotorik-Therapie an der Volksschule
+−
+−
+−
+−
+
+Erteilung von Legasthenie- oder Dyskalkulietherapie an der Volksschule
+Erteilung von Logopädie an der Volksschule
+Erteilung von Psychomotorik-Therapie an der Volksschule
+Erteilung von Ergotherapie an den Sonderschulen
+
 Ausbildung:
-− Lehrdiplom für die Volksschule und Zusatzausbildung für Spezielle Förderung ZSF II-Diplom oder gleichwertige Ausbildung
-− Lehrdiplom für die Volksschule und Zusatzausbildung in Schulischer Heilpädagogik
-− Diplom für Logopädie
-− Diplom für Psychomotorik-Therapie
+−
+−
+−
+−
+−
 
 1
 
-Abl 2002 2126.
+Lehrdiplom für die Volksschule und Zusatzausbildung für Spezielle Förderung ZSF II-Diplom oder gleichwertige Ausbildung
+Lehrdiplom für die Volksschule und Zusatzausbildung in Schulischer Heilpädagogik
+Diplom für Logopädie
+Diplom für Psychomotorik-Therapie
+Diplom für Ergotherapie
+
+GS 21-76.
 SRSZ 611.210.
-3
 SRSZ 612.110.
 4
-GS 18-351.
-2
-
-SRSZ 31.1.2003
-
+GS 20-348.
 5
+Abl 2006 1068.
+2
+3
+
+6
