@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über den Kindergarten und die Volksschule"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/34196/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/34199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ IV B/31/1
 
 Verordnung über den Kindergarten und die Volksschule
 (Schulverordnung)
-(Vom 27. Juni 2001)
+(Vom 27. Juni 2001; in Kraft bis 31. Juli 2011)
 
 Der Landrat,
 gestützt auf die Artikel 13, 16, 17, 19 und 104 des Gesetzes vom 6. Mai 2001
@@ -37,7 +37,7 @@ Lektionsdauer
 1 Im Kindergarten und an der Primarstufe dauert eine Lektion 50 Minuten.
 2 An der Sekundarstufe I dauert eine Lektion 45 Minuten.
 
-Art. 3
+Art. 3 *
 Wöchentliche Unterrichtszeit der Lernenden
 Die wöchentliche Unterrichtszeit beträgt für Lernende:
 a. im Kindergarten
@@ -45,13 +45,13 @@ a. im Kindergarten
 2. Jahrgang 20 Lektionen;
 b. an der Primarstufe
 1. Klasse
-20 Lektionen,
-2. Klasse
 22 Lektionen,
-3. Klasse
+2. Klasse
 24 Lektionen,
-4. Klasse
+3. Klasse
 26 Lektionen,
+4. Klasse
+28 Lektionen,
 5. Klasse
 28 Lektionen,
 6. Klasse
@@ -65,7 +65,7 @@ GS IV B/1/3
 
 GS IV B/31/8
 
-1. 7. 2004 – 29
+1. 7. 2010 – 35
 
 1
 
@@ -103,12 +103,10 @@ Stundenplan
 die örtlichen Verhältnisse Rücksicht zu nehmen. An der Sekundarstufe I dürfen nicht mehr als neun Unterrichtslektionen pro Tag erteilt und besucht
 werden.
 2 Die Schulbehörde genehmigt den von den Lehrpersonen vorgelegten
-Stundenplan und gibt ihn der Bildungsdirektion bis spätestens Ende Juni
-zur Kenntnis.
+Stundenplan und gibt ihn dem Departement für Bildung und Kultur (Departement) bis spätestens Ende Juni zur Kenntnis.
 Art. 6 *
 Klassengrössen
 1
-
 Die Klassengrösse beträgt in den folgenden Stufen
 minimal/maximal
 a. im Kindergarten
@@ -129,6 +127,7 @@ Kleinklassen
 Textilarbeit/Werken
 10
 14
+
 2
 
 Schulverordnung
@@ -153,22 +152,24 @@ Hauswirtschaft, Textilarbeit/Werken
 10
 14
 2
-Die minimalen oder maximalen Klassengrössen können mit der Genehmigung der Bildungsdirektion unter- oder überschritten werden.
+Die minimalen oder maximalen Klassengrössen können mit der Genehmigung des Departements unter- oder überschritten werden.
 Art. 7 *
 Genehmigung der Lehrstellen; Entlastung
-1 Die Schulbehörden legen der Bildungsdirektion jährlich ihren Stellenplan
+1 Die Schulbehörden legen dem Departement jährlich ihren Stellenplan zur
 
-zur Genehmigung vor. Dieser orientiert sich an den Klassengrössen gemäss
+Genehmigung vor. Dieser orientiert sich an den Klassengrössen gemäss
 Artikel 6, trägt der Entwicklung der Schülerzahlen und den örtlichen Verhältnissen Rechnung und basiert auf einer mehrjährigen Planung.
-2 Die Bildungsdirektion kann befristete Abweichungen von den Klassengrössen bewilligen, namentlich wenn:
+2 Das Departement kann befristete Abweichungen von den Klassengrössen
+bewilligen, namentlich wenn:
 a. die Schülerzahlen nur für kurze Zeit abweichen;
 b. nur ein Teilpensum genehmigt wird;
 c. zusätzliche Entlastungslektionen genehmigt werden.
-3 Die Bildungsdirektion kann Abweichungen auf Dauer bewilligen, wenn:
+3 Es kann Abweichungen auf Dauer bewilligen, wenn:
 a. dies für eine den örtlichen Verhältnissen angepasste Schulstruktur erforderlich ist;
 b. eine Abteilung mit mehr als zwei Klassen geführt wird.
 4
-Aus wichtigem Grund kann die Bildungsdirektion auf Antrag der Schulbehörde zusätzliche Entlastung gewähren.
+Aus wichtigem Grund kann das Departement auf Antrag der Schulbehörde
+zusätzliche Entlastung gewähren.
 
 II. Kindergarten
 Art. 8
@@ -180,7 +181,7 @@ gartenunterricht (Art. 13 Bildungsgesetz) anbieten, bedarf einer Bewilligung
 des Regierungsrates; auf bestehende Privatkindergärten ist Artikel 115
 Absatz 1 des Bildungsgesetzes sinngemäss anwendbar. Für die Bewilligungserteilung sowie die staatliche Aufsicht gilt Artikel 6 des Bildungsgesetzes sinngemäss.
 3 Für Privatkindergärten mit öffentlicher Aufgabenerfüllung, namentlich Spezialkindergärten in Sonderschulen und Sonderschulheimen, gelten die Artikel 8 und 115 Absatz 2 des Bildungsgesetzes sinngemäss.
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 3
 
@@ -195,9 +196,9 @@ Aufnahme
 den Kindergarten sind die Kinder der zwei vorschulpflichtigen Jahrgänge sowie jene Kinder aufzunehmen, deren Schuleintritt um ein Jahr
 hinausgeschoben worden ist.
 2 Dispensationsgesuche betreffend das obligatorische Kindergartenjahr
-(Art. 13 Abs. 2 Bildungsgesetz) sind schriftlich bei der zuständigen Schulbehörde einzureichen. Diese orientiert die Bildungsdirektion über erteilte
+(Art. 13 Abs. 2 Bildungsgesetz) sind schriftlich bei der zuständigen Schulbehörde einzureichen. Diese orientiert das Departement über erteilte
 Dispensationsbewilligungen.
-3 Ueber die Zuweisung in einen Spezialkindergarten entscheidet die zuständige Schulbehörde, nötigenfalls unter Beizug des Schulpsychologischen
+3 Über die Zuweisung in einen Spezialkindergarten entscheidet die zuständige Schulbehörde, nötigenfalls unter Beizug des Schulpsychologischen
 Dienstes.
 Art. 10
 Aufsicht
@@ -265,9 +266,9 @@ Lehrpersonen
 Ausbildung in Schulischer Heilpädagogik gemäss dem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erlassenen
 Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik auszuweisen.
 2
-Mit Bewilligung der Bildungsdirektion können vorübergehend auch Lehrpersonen ohne Ausbildung in Schulischer Heilpädagogik unterrichten.
+Mit Bewilligung des Departements können vorübergehend auch Lehrpersonen ohne Ausbildung in Schulischer Heilpädagogik unterrichten.
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 5
 
@@ -286,19 +287,20 @@ Art. 18
 Lehrplan
 Der Unterricht an den Kleinklassen richtet sich nach dem vom Regierungsrat erlassenen Lehrplan.
 Art. 19
-Uebertritt in die Regelklassen
-1 Erachtet die zuständige Lehrperson einen Uebertritt in die Regelklasse als
+Übertritt in die Regelklassen
+1 Erachtet die zuständige Lehrperson einen Übertritt in die Regelklasse als
 angezeigt, so stellt sie der zuständigen Schulbehörde Antrag.
-2 Wird der Antrag auf Uebertritt von den Erziehungsberechtigten gestellt und
+2 Wird der Antrag auf Übertritt von den Erziehungsberechtigten gestellt und
 stimmt die zuständige Lehrperson diesem nicht zu, so ist der Schulpsychologische Dienst beizuziehen, der nach Massgabe von Artikel 14 Absatz 2
 Bericht erstattet und der zuständigen Schulbehörde Antrag stellt.
 3
-Ueber den Uebertritt in die Regelklasse entscheidet die für die Kleinklassen zuständige Schulbehörde. Artikel 15 Absatz 2 gilt sinngemäss.
+Über den Übertritt in die Regelklasse entscheidet die für die Kleinklassen
+zuständige Schulbehörde. Artikel 15 Absatz 2 gilt sinngemäss.
 
 IV. Einführungsklassen
 Art. 20
 Angebot
-Die Schulgemeinden können mit Bewilligung der Bildungsdirektion Einführungsklassen führen.
+Die Schulgemeinden können mit Bewilligung des Departements Einführungsklassen führen.
 Art. 21
 Zugang
 1 In die Einführungsklassen werden intellektuell normalbegabte Kinder auf-
@@ -344,7 +346,7 @@ Art. 23
 Aufnahme auswärtiger Kinder; Kosten
 1 Kinder aus Schulgemeinden ohne eigene Einführungsklasse müssen aufgenommen werden, soweit in der bestehenden Klasse nach der Aufnahme
 
-1. 7. 2001– 26
+1. 7. 2004 – 29
 
 7
 
@@ -362,13 +364,14 @@ Erziehungsberechtigten soweit die Beteiligten nicht etwas anderes vereinbaren.
 Art. 24
 Unterricht; Beurteilung
 1
-
 Der Unterricht und die pädagogischen Massnahmen müssen den Bedürfnissen, Besonderheiten und dem Entwicklungsstand der Lernenden angepasst sein.
 2
 Die Beurteilung richtet sich nach den vom Regierungsrat erlassenen Promotionsvorschriften.
+
 Art. 25
 Uebertritt
 1
+
 Nach der Einführungsklasse treten die Lernenden in die zweite Klasse der
 Primarschule ein.
 2 Ein vorzeitiger Uebertritt in die erste Regelklasse ist ausnahmsweise bis
@@ -381,12 +384,11 @@ Lernende, die das Unterrichtsziel der Einführungsklassen nicht erreicht
 haben, werden den Kleinklassen zugewiesen, sofern sich keine andere
 Schulung als notwendig erweist. Das Zuweisungsverfahren richtet sich nach
 den Artikeln 14 und 15 bzw. nach der Regelung betreffend das Aufnahmeverfahren für den in Betracht fallenden anderweitigen Schultyp.
-
 Art. 26
 Lehrpersonen
 1 Die Lehrpersonen müssen im Besitze einer anerkannten Ausbildung für die
-
 Primarstufe sein und sollen über eine mindestens zweijährige Erfahrung im
+
 8
 
 Schulverordnung
@@ -395,14 +397,14 @@ IV B/31/1
 
 Unterrichten von Lernenden der ersten Regelklasse und über eine heilpädagogische Ausbildung verfügen.
 2
-Mit Bewilligung der Bildungsdirektion können vorübergehend auch andere
+Mit Bewilligung des Departements können vorübergehend auch andere
 geeignete Lehrpersonen an Einführungsklassen unterrichten.
 
 V. Schlussbestimmungen
 Art. 27
 Rechtsschutz
 Der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung richtet
-sich nach Artikel 114 des Bildungsgesetzes und im Uebrigen nach dem Verwaltungsrechtspflegegesetz1).
+sich nach Artikel 114 des Bildungsgesetzes und im Übrigen nach dem Verwaltungsrechtspflegegesetz1).
 Art. 28
 Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung werden die Verordnung vom 5. September 1984 über die Hilfsschule und die Verordnung vom 5. September 1984
@@ -413,14 +415,19 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 Art. 30
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
-Aenderung der Verordnung:
+Änderungen der Verordnung:
 LR 14. Jan. 2004 (SBE 9. Bd. Heft 2 S. 63)
 Art. 6, 7 in Kraft ab 1. August 2004
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5 Abs. 2, 6 Abs. 2, 7, 9 Abs. 2, 16 Abs. 2, 20, 26 Abs. 2 in Kraft ab LG
+2006
+LR 25. Jan. 2006 (SBE 9. Bd. Heft 6 S. 000)
+Art. 3 Bst. b in Kraft ab 1. August 2006
 
 1)
 
 GS III G/1
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 9
