@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil et du code des obligations"
 lang: "fr"
-version: "2005-01-18"
-source: "https://www.lexfind.ch/tolv/175888/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/175889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -198,8 +198,8 @@ Dans tous les cas prévus par le code civil ou le code des obligations qui ne so
 d'organisation judiciaire.
 
 Chapitre II Autres autorités
-Art. 11(11) Département des institutions
-1 Le département des institutions est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil);
+Art. 11(11) Département des institutions (37)
+1 Le département des institutions (37) est compétent pour les avis concernant les enfants trouvés (art. 46 du code civil);
 2 Il est également compétent pour :
 a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 du code civil);
 b) les mesures concernant les choses trouvées (art. 720 à 722 du code civil).
@@ -208,10 +208,12 @@ les choses dont la valeur excède manifestement 10 F, ainsi que régler la proc�
 Art. 11A(3) Surveillance des fondations et des institutions de prévoyance
 1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. (19)
 2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance.
+3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86 a du code civil), ainsi que pour prononcer leur dissolution (art. 88
+du code civil). Il peut déléguer sa compétence au conseiller d'Etat en charge du département des finances.(38)
 Art. 11B(3) Emoluments
-1 L'autorité de surveillance perçoit des émoluments, de 30 F à 3 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des
+1 L'autorité de surveillance perçoit des émoluments, de 30 F à 5 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des
 fondations ou institutions de prévoyance, pour les opérations usuelles ou extraordinaires de contrôle, pour celles relatives au registre de la prévoyance professionnelle et pour toutes les
-autres opérations relatives aux fondations, telles que modifications de statuts, transferts de capitaux, fusions, liquidations.
+autres opérations relatives aux fondations ou institutions de prévoyance, telles que modifications de statuts, transferts de capitaux, fusions, liquidations.(38)
 2 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête, de publications ou de procédure, est perçu en sus.
 3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d'un organe, de
 l'un d'entre eux ou d'une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l'intervention de l'autorité de surveillance par leur faute ou leur négligence ou qu'ils ont
@@ -225,19 +227,17 @@ Art. 13(36) Département de l'instruction publique
 1 Le département de l'instruction publique est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, code civil).
 2 Le département de l'instruction publique est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, code civil).
 3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268 c, al. 3, code civil).
-Art. 14 Conseil de surveillance psychiatrique
-Les autorités compétentes en vertu des articles 397 a et suivants du code civil pour ordonner les privations de liberté à des fins d'assistance en matière de personnes atteintes
-d'affections mentales sont désignées par la loi sur le régime des personnes atteintes d'affections mentales et sur la surveillance des établissements psychiatriques. La procédure est
-soumise aux dispositions des articles 397 d, 397 e et 397 f, du code civil, ainsi qu'aux règles prévues par la loi sur le régime des personnes atteintes d'affections mentales et sur la
-surveillance des établissements psychiatriques.
+Art. 14(39) Privation de liberté à des fins d'assistance
+Les autorités compétentes en vertu des articles 397a et suivants du code civil pour ordonner les privations de liberté à des fins d'assistance sont désignées par la loi sur la privation de
+liberté à des fins d'assistance, du 7 avril 2006.
 Art. 15 Délégation du Conseil d'Etat
 Un conseiller d'Etat délégué est l'autorité compétente dans les cas suivants :
 a) (3)
 b) contrôle du tirage au sort des titres fonciers (art. 882 du code civil).
 Art. 16 Conseil d'Etat
-Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
+1 Le Conseil d'Etat est l'autorité compétente dans les cas suivants :
 a) autorisation de changer de nom (art. 30 du code civil); (9)
-b) modification de l'organisation ou du but des fondations (art. 85 et 86 du code civil), à l'exception des fondations de prévoyance professionnelle. (15)
+b) (38)
 c) (33)
 d) (33)
 e) autorisation de pratiquer le prêt sur gages (art. 907 du code civil);
@@ -263,7 +263,7 @@ Art. 19 Autorité de surveillance
 Art. 20 Amende d'ordre
 1 Le préposé du registre du commerce est compétent pour infliger l'amende d'ordre dans les cas prévus à l'article 943 du code des obligations.
 2 La décision est notifiée par lettre recommandée. Elle rappelle le délai de recours et l'autorité compétente.
-Art. 21(9) Régimes matrimoniaux - Déclarations
+Art. 21(9) Régimes matrimoniaux – Déclarations
 Le préposé reçoit :
 a) la déclaration écrite des époux qui veulent, conformément à l'article 9 e, alinéa 1, du Titre final du code civil, convenir de maintenir l'union des biens;
 b) la déclaration commune des époux qui veulent, conformément à l'article 10 b, alinéa 1, du Titre final du code civil, convenir de se soumettre au régime de la participation aux
@@ -279,7 +279,7 @@ Art. 22(26) Actes authentiques
 a) les actes spéciaux dressés selon les formes prévues par le droit fédéral;
 b) les actes qui, en vertu de la loi, peuvent être dressés par le conservateur du registre foncier ou par un agent autorisé désigné par lui;
 c) les actes qui, en vertu des articles 71A, alinéa 5, 100 et 114, alinéa 1, lettre b, de la présente loi, peuvent être dressés par un ingénieur géomètre officiel, lorsque la valeur des
-prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat;
+prestations, contre-prestations et soultes relatives à ces actes ne dépasse pas le montant maximum arrêté par le Conseil d'Etat.
 4 L'acte authentique est dressé dans la forme et selon les conditions prescrites par la loi sur le notariat, quel que soit l'auteur de l'acte.
 5 Si l'acte authentique a pour effet de créer, modifier ou supprimer une limite de propriété, il est accompagné d'un dossier de mutation.
 6 Les décisions officielles, déclarations et consentements des titulaires de droits réels ne nécessitant pas la forme authentique sont annexés à l'acte.
@@ -347,8 +347,8 @@ Art. 36(9)
 Section 3 Mesures de sûreté
 Art. 37 Scellés
 Les scellés après décès sont apposés et levés dans les cas et suivant les formes prévues par la loi de procédure civile.
-Art. 38 Inventaire
 
+Art. 38 Inventaire
 L'inventaire prévu à l'article 553 du code civil est dressé par les soins du juge de paix, conformément aux dispositions de la loi de procédure civile.
 Art. 39(25) Ouverture des testaments
 1 Tout testament découvert lors du décès est remis sans délai au juge de paix qui procède à son ouverture (art. 557 du code civil); lorsque le testament est public, le notaire qui en a la
@@ -427,6 +427,7 @@ refus, fait régler par experts les moyens nécessaires pour que le nouvel ouvra
 Art. 63 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s'écoulent sur son terrain ou sur la voie publique; il ne peut les faire verser sur le fonds de son voisin.
 Art. 63A(30) Droit public cantonal
+
 Restrictions
 
 Demeurent réservées les restrictions de droit public, notamment celles résultant de la législation sur l'aménagement du territoire et la police des constructions, telles :
@@ -451,8 +452,13 @@ Art. 64 Plantation des arbres et haies
 a) principe
 
 2 Entre la limite de propriété et deux mètres de celle-ci, aucune plantation ne peut dépasser la hauteur de deux mètres. (30)
-3 Au-delà, leur hauteur doit s'inscrire dans un gabarit tracé à 60°. (30)
+3 A partir de 2 mètres de la limite de propriété, leur hauteur ne doit pas dépasser :
+a) 6 mètres, si la plante pousse entre 2 et 5 mètres de la limite parcellaire;
+b) 12 mètres, si la plante pousse entre 5 et 10 mètres de cette limite.
+Demeurent réservées les dispositions relatives à la protection du patrimoine. (40)
 4 Les conventions contraires sont réservées.
+5 En zone agricole, les prescriptions résultant des articles 64, 64A, 64C, 65 et 65B de la présente section ne s'appliquent pas si celui qui procède à des plantations obtient l'accord de
+tous les propriétaires des parcelles voisines.(40)
 Art. 64A(30)b) arbres fruitiers et plantes grimpantes
 1 Les arbres fruitiers et autres plantes grimpantes peuvent être plantés en treille ou en espaliers jusqu'à la limite de chaque propriété, mais sans qu'ils puissent dépasser la hauteur de
 deux mètres.
@@ -510,6 +516,7 @@ Section 4(30)
 Art. 69(30)
 
 Section 5 Dérivation et utilisation des sources
+
 Art. 70 Sources
 1 Le propriétaire d'une source ne peut en changer le cours, lorsqu'elle fournit aux habitants d'une commune, village ou hameau l'eau qui leur est nécessaire; mais, si les habitants n'en
 ont pas acquis ou prescrit l'usage, le propriétaire peut réclamer une indemnité, laquelle est réglée par experts (art. 709 du code civil).
@@ -594,13 +601,13 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 14° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25); (28)
 15° de la loi sur la gestion des déchets, du 20 mai 1999; (31)
 16° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003; (34)
+
 17° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24). (35)
 e) les émoluments et débours du registre foncier et de la direction cantonale de la mensuration officielle; (26)
 f) les frais résultant des travaux d'office ordonnés par le géomètre cantonal. (26)
 2 Les hypothèques prévues à l'alinéa 1, lettres a à d du présent article, prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours
 avec les autres hypothèques légales de droit public et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au
 même rang que le capital.(26)
-
 3 Les hypothèques prévues à l'alinéa 1, lettres e et f du présent article, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, un an après la date
 d'émission de la facture définitive par le registre foncier ou la direction cantonale de la mensuration officielle. Le chef du département chargé de la surveillance administrative du registre
 foncier et de la direction cantonale de la mensuration officielle en requiert l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance
@@ -671,13 +678,13 @@ foncier.(26)
 Sous-section 2(8) Introduction du feuillet fédéral
 Art. 92(8) Epuration des droits
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
+
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
 b) s'il n'est pas impossible à exercer par suite d'une modification de l'état des lieux;
 c) s'il n'est pas éteint par suite de l'échéance du terme convenu ou du décès du titulaire d'un droit viager;
 d) s'il n'a pas perdu tout intérêt par suite de division du bien-fonds sans application des articles 743 et 744 du code civil.
 e) s'il ne fait pas double emploi avec un autre droit inscrit. (26)
-
 Art. 93(26) Enquête publique
 1 Lorsque la procédure d'épuration est terminée, le conservateur reporte au registre foncier les droits admis à la réinscription, laquelle est soumise à une procédure d'enquête publique.
 2 Les propriétaires, créanciers et titulaires de droits réels et personnels sont invités, par un avis qui leur est adressé personnellement, à examiner si leurs droits sont réinscrits de
@@ -750,13 +757,13 @@ officiel, accompagné d'un dossier de mutation et d'une réquisition d'inscripti
 2 Le dossier de mutation comprend :
 a) le plan de l'état parcellaire avant l'opération;
 b) le plan du nouvel état avec description des immeubles;
+
 c) le dossier des droits réels restreints, personnels annotés et des mentions radiés, maintenus, modifiés et nouveaux;
 d) le tableau des estimations ancien état, nouvel état et des soultes;
 e) le tableau de répartition des frais;
 f) le dossier technique cadastral.
 Art. 101 (26) Rectification judiciaire
 1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de
-
 droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil).
 Procédure
 
@@ -832,13 +839,13 @@ Art. 114 (26) Amélioration de limites
 1 Dans le cadre de l'abornement précédant un premier relevé ou un renouvellement, l'ingénieur géomètre officiel peut procéder à des améliorations de limites qui sont :
 a) les modifications de limites prévues par la législation sur les améliorations foncières et sur l'aménagement du territoire, ainsi que celles consécutives à des réunions parcellaires
 volontaires, au sens de la présente loi;
+
 b) les modifications de limites destinées à adapter celles-ci à l'état des lieux et à réduire le nombre des points limites;
 c) les réunions de biens-fonds contigus, appartenant au même propriétaire.
 2 L'ingénieur géomètre officiel invite par écrit les propriétaires qui veulent procéder à des améliorations de limites à s'annoncer au début des travaux; il peut également leur proposer
 d'effectuer de telles opérations en cours de travaux.
 Art. 115 (26) Prescriptions de forme
 Sauf disposition légale contraire, l'amélioration de limites ne peut être effectuée qu'avec le consentement de tous les intéressés, lequel est assujetti aux exigences de forme suivantes :
-
 a) la forme écrite pour la réunion de biens-fonds appartenant au même propriétaire;
 b) la forme authentique dans les autres cas.
 Art. 116 (26) Régularisation de limites
@@ -849,7 +856,7 @@ concernés, les propriétaires en sont avisés par écrit. Toute réclamation do
 4 Le géomètre cantonal instruit chaque réclamation, au besoin en faisant intervenir des tiers et en faisant procéder à des expertises; il rend une décision motivée, par pli recommandé
 qu'il notifie aux intéressés.
 
-Sous-section 4(26) Premier relevé - Renouvellement
+Sous-section 4(26) Premier relevé – Renouvellement
 Art. 117 (26) Cas d'application
 1 Un premier relevé, selon l'article 18, chiffre 1, de l'ordonnance fédérale sur la mensuration officielle, doit avoir lieu pour remplacer les plans et états descriptifs du cadastre cantonal,
 en vue de l'introduction du registre foncier fédéral.
@@ -913,13 +920,13 @@ de la mensuration.
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives
 techniques de la direction de la mensuration.
 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation à la direction de la mensuration, l'ingénieur géomètre officiel signale le fait et procède d'office à cette
+
 matérialisation dès que possible.
 Art. 128 (26) Cas particuliers
 1 L'ingénieur géomètre officiel peut établir un dossier de mutation sans matérialisation préalable de l'abornement, le cas échéant sans levé préalable :
 a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles sans causer des dégâts importants;
 b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements dont la réalisation est imminente.
 2 Lorsque les obstacles ont disparu ou que les constructions ou les équipements ont été réalisés, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé.
-
 3 Le règlement d'exécution de la présente loi et les directives de la direction de la mensuration précisent les conditions techniques et financières d'exécution et d'inscription au registre
 foncier de telles mutations.
 Art. 129 (26) Construction débordant une limite
@@ -999,12 +1006,12 @@ a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
 d) les points fixes ou signaux de mensuration.
+
 2 Les frais de rétablissement sont à la charge des personnes responsables.
 3 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
 
 Titre III(26) Disposition finales
 Chapitre I(26) Sanctions et voies de recours
-
 Section 1(26) Mesures administratives
 Art. 141 (26) Mesures
 Dans les limites de l'article 142 de la présente loi, le chef du département chargé de la gestion administrative du registre foncier et de la direction de la mensuration peut ordonner les
@@ -1122,32 +1129,16 @@ a. : 7/1j, 8/b 2°, 17/2
 23. n. : 8/b 2°; n.t. : 2
 24. n.t. : 35
 25. n.t. : 39
-26. n. : (d. : 2423) 23, ( d. : 94B24) 24, 71A, 77/2, 80/1f, 88A, 90A, 92/2e,
-(d. : sous-section 3 de la section 1 du chap. V du titre IIsous-section 4 de la section 1 du chap. V du titre II) sous-section 3 de la section 1 du chap. V du titre II,
-(d. : 95-100146-151) 95-100,
-(d. : 101155) 101, sous-sections 1-8 de la section 2 du chap. V du titre II, chap. I-III du titre III, sections 1-3 du chap. I du titre III, 103-145, 152-154;
-n.t. : 4A/2, 22-23, section 6 du chap. IV du titre II, 76/1, §1 de la section 7 du chap. IV du titre II, 80/1d 8°-9°, 80/1d 11°-12°, 80/1e, 80/2-4, 84, chap. V du titre II, 87/1, 88/1-2,
-89/2, 91/2, 93, 93A/1-2, 93B, 93D/1, 93D/3, 94, 102, section 2 du chap. V du titre II, titre III, 146 (note);
-a. : 83/2, 84A-84B, 93D/4, 93E-93I,
-94A-94B, chap. VI du titre II
-27. n. : 4D
-28. n : 80/1d 13°-14°; n.t. : 80/1d 12°
-29. n.t. : 80/1d 11°
-30. n. : (d. : section 1 du chap. IV du titre II section 1A du chap. IV du titre II) section 1 du chap. IV du titre II, 47A, 63A, 63B, section 2A du chap. IV du titre II,
-64A-64C, 65A, 65B;
-n.t. : section 2 du chap. IV du titre II,
-64/1-3, 65, 66/1;
-a. : 55-62, section 4 du chap. IV du titre II, 69, 71
-31. n. : 80/1d 15°
-32. n. : 123/4;
-n.t. : 129/3;
-a. : 22/3d, 107/3, 108, 123/3 (sous-note), 124, section 3 du chap. I du titre III, 145
-33. n. : 12A, 16/2-3;
-n.t. : 3/1d-e, 6/1c;
-a. : 6/1b, 16/1c-d
-34. n. : 80/1d 16°
-35. n. : 80/1d 17°
-36. n.t. : 5/2, 13
+26. n. : (d. : 24
+
+23) 23, (d. : 94B
+
+(d. : sous-section 3 de la section 1 du chap. V du titre II
+titre II,
+(d. : 95-100
+146-151) 95-100,
+
+24) 24, 71A, 77/2, 80/1f, 88A, 90A, 92/2e,
 
 07.05.1981 01.09.1981
 17.12.1981 30.01.1982
@@ -1179,16 +1170,50 @@ a. : 6/1b, 16/1c-d
 26.04.1996 01.02.1997
 28.06.1996 01.01.1997
 
+sous-section 4 de la section 1 du chap. V du titre II) sous-section 3 de la section 1 du chap. V du
+
+(d. : 101
+155) 101, sous-sections 1-8 de la section 2 du chap. V du titre II, chap. I-III du titre III, sections 1-3 du chap. I du titre III, 103-145, 152-154;
+n.t. : 4A/2, 22-23, section 6 du chap. IV du titre II, 76/1, §1 de la section 7 du chap. IV du titre II, 80/1d 8°-9°, 80/1d 11°-12°, 80/1e, 80/2-4, 84, chap. V du titre II, 87/1, 88/1-2,
+89/2, 91/2, 93, 93A/1-2, 93B, 93D/1, 93D/3, 94, 102, section 2 du chap. V du titre II, titre III, 146 (note);
+a. : 83/2, 84A-84B, 93D/4, 93E-93I,
+94A-94B, chap. VI du titre II
+27. n. : 4D
 12.09.1996 09.11.1996
+28. n : 80/1d 13°-14°; n.t. : 80/1d 12°
 11.10.1996 01.01.1997
+29. n.t. : 80/1d 11°
+
 03.10.1997 01.01.1998
-20.05.1999 10.07.1999
 
+30. n. : (d. : section 1 du chap. IV du titre II
+section 1A du chap. IV du titre II) section 1 du chap. IV du titre II, 47A, 63A, 63B, section 2A du chap. IV du titre20.05.1999 10.07.1999
+II,
+64A-64C, 65A, 65B;
+n.t. : section 2 du chap. IV du titre II,
+64/1-3, 65, 66/1;
+a. : 55-62, section 4 du chap. IV du titre II, 69, 71
+31. n. : 80/1d 15°
 20.05.1999 05.08.1999
+32. n. : 123/4;
 11.06.1999 01.01.2000
-
+n.t. : 129/3;
+a. : 22/3d, 107/3, 108, 123/3 (sous-note), 124, section 3 du chap. I du titre III, 145
+33. n. : 12A, 16/2-3;
 16.12.1999 01.01.2000
-
+n.t. : 3/1d-e, 6/1c;
+a. : 6/1b, 16/1c-d
+34. n. : 80/1d 16°
 31.01.2003 27.03.2003
+35. n. : 80/1d 17°
 16.05.2003 01.01.2004
+36. n.t. : 5/2, 13
 19.11.2004 18.01.2005
+37. n.t. : rectification selon 7C/1, B 2 05 (11)
+28.02.2006 28.02.2006
+38. n. : 11A/3; n.t. : 11B/1; a. : 16/1b
+07.04.2006 08.06.2006
+39. n.t. : 14
+07.04.2006 01.09.2006
+40. n. : 64/5; n.t. : 64/3
+19.05.2006 01.08.2006
