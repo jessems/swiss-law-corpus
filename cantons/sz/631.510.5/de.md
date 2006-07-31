@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.5"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/85155/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/85157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17272"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz
 1
 (PHZ-Prüfungsreglement)
-(Vom 6. Februar 2004)
+(Vom 3. Juli 2006)
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Art. 11 des Konkordats über die Pädagogische Hochschule Zentral2
@@ -23,9 +23,7 @@ Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom 13. September
 2002,
 
 beschliesst:
-
 I. Allgemeine Bestimmungen
-
 Art. 1
 
 Geltungsbereich
@@ -36,12 +34,11 @@ Das Reglement regelt die Voraussetzungen für den Abschluss der Ausbildungen
 an der Pädagogischen Hochschule Zentralschweiz (PHZ), die Zuständigkeiten für
 Studienentscheide sowie die Modalitäten von Promotions- und Prüfungsverfahren.
 2
-Das Reglement gilt für die folgenden Ausbildungsgänge:
+Das Reglement gilt für folgende Ausbildungsgänge:
 a) Ausbildung zur Lehrperson für den Kindergarten und die Unterstufe der
-Primarschule,
-b) Ausbildung zur Lehrperson für die Primarschule,
-c) Ausbildung zur Lehrperson für die Sekundarstufe I.
-
+Primarschule
+b) Ausbildung zur Lehrperson der Primarschule,
+c) Ausbildung zur Lehrperson der Sekundarstufe I.
 Art. 2
 
 Anerkennung von Studienleistungen
@@ -52,7 +49,6 @@ Die Rektorin oder der Rektor einer Teilschule entscheidet über die Anerkennung 
 Hochschulen unter Berücksichtigung internationalen und nationalen Rechts.
 2
 Die Direktionskonferenz erlässt entsprechende Richtlinien.
-
 Art. 3
 
 Leistungsbeurteilungen und -bewertungen
@@ -61,77 +57,57 @@ Leistungsbeurteilungen und -bewertungen
 
 Die Studienleistungen werden unter Vorbehalt von Abs. 2 mit den Qualifikationen “bestanden“ oder "nicht bestanden" beurteilt. Sie können nach der Bewertungsskala im European Credit Transfer System (ECTS) bewertet werden.
 2
-Die Zwischenprüfung, die Diplomprüfung und die Diplomarbeit sind in jedem
-Fall nach der Bewertungsskala im ECTS zu bewerten.
-3
-Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach folgenden Standards:
-SRSZ 1.2.2006
+Die Bachelor- und die Masterprüfung sowie die Bachelor- und die Masterarbeit
+sind in jedem Fall nach der Bewertungsskala im ECTS zu bewerten.
+Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach folgenden
+Standards:
+A
+Hervorragend:
+ausgezeichnete Leistungen, nur wenig unbedeutende
+Fehler
+B
+Sehr gut:
+überdurchschnittliche Leistungen, aber einige Fehler
+C
+Gut:
+insgesamt gute und solide Arbeit, jedoch mit einigen
+grundlegenden Fehlern
+D
+Befriedigend:
+mittelmässig, jedoch deutliche Mängel
+SRSZ 1.2.2007
 
 1
 
 631.510.5
-A
-
-Hervorragend:
-
-ausgezeichnete Leistungen, nur wenig unbedeutende Fehler
-
-B
-
-Sehr gut:
-
-C
-
-Gut:
-
-überdurchschnittliche Leistungen, aber einige
-Fehler
-insgesamt gute und solide Arbeit, jedoch mit
-einigen grundlegenden Fehlern
-
-D
-
-Befriedigend:
-
-mittelmässig, jedoch deutliche Mängel
-
 E
+FX
+F
 
 Ausreichend:
 
 die gezeigten Leistungen entsprechen den Mindestanforderungen
-
-FX
-
-Nicht bestanden:
-
-das heisst es sind Verbesserungen erforderlich,
-bevor die Leistungen anerkannt werden
-
-F
-
-Nicht bestanden:
-
-es sind erhebliche Verbesserungen erforderlich
+Nicht bestanden: das heisst es sind Verbesserungen erforderlich, bevor
+die Leistungen anerkannt werden
+Nicht bestanden: es sind erhebliche Verbesserungen erforderlich
 
 Art. 4
 
 ECTS-Punkte
 
-Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Zwischenprüfungs- und Diplomprüfungselement sowie für die Diplomarbeit ist im jeweiligen
-Studienplan festgelegt.
-
+Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelorund Masterprüfungselement sowie für die Bachelor- und die Masterarbeit ist im
+jeweiligen Studienplan festgelegt.
 II. Organe
 Art. 5
 
 Direktionskonferenz
 
-Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die einheitliche Anwendung des Prüfungsreglements durch die Teilschulen. Insbesondere
+Die Direktionskonferenz ist als Koordinationsorgan verantwortlich für die Anwendung des Prüfungsreglements durch die Teilschulen. Insbesondere
 a) erlässt sie für jede Ausbildung einen Studienplan und legt diesen dem Konkordatsrat zur Genehmigung vor,
 b) legt sie das bei einer Ausbildung geltende Beurteilungs- und Bewertungssystem fest und sorgt für eine einheitliche Anwendung der Beurteilungskriterien,
 c) erlässt sie Richtlinien für die Anerkennung bereits erbrachter Studienleistungen,
-d) beschliesst sie über eine Verteilung der Diplomprüfung auf verschiedene
-Zeitpunkte während der Ausbildung und
+d) beschliesst sie über eine Verteilung der Bachelor- und Masterprüfung auf
+verschiedene Zeitpunkte während der Ausbildung und
 e) erlässt sie Richtlinien in Fällen, wo der einheitliche Vollzug des Prüfungsreglements eine Koordination unter den Teilschulen erfordert.
 Art. 6
 
@@ -141,9 +117,6 @@ Im Rahmen der operativen Leitung der Teilschule obliegt der Rektorin oder dem
 Rektor einer Teilschule bezüglich der Ausbildungen insbesondere
 a) die Anerkennung bereits erbrachter Studienleistungen und
 b) der Ausschluss von Studierenden von der Ausbildung.
-2
-
-631.510.5
 Art. 7
 
 Leiterinnen und Leiter eines Studiengangs
@@ -158,6 +131,9 @@ Dozentinnen und Dozenten eines Moduls
 
 Die verantwortliche Dozentin oder der verantwortliche Dozent eines Moduls ist
 für sämtliche Belange der Ausbildung im Rahmen des Moduls zuständig, soweit
+2
+
+631.510.5
 das übergeordnete Recht keine anderen Zuständigkeiten vorsieht. Insbesondere
 a) legt sie oder er das Anspruchsniveau der Prüfungen, der Qualifikationsschritte oder anderer im Rahmen des Moduls zu erbringenden Leistungsnachweise
 fest,
@@ -171,38 +147,37 @@ Prüfungskommission
 
 1
 
-Jede Teilschule verfügt über eine Prüfungskommission, die aus vier bis sechs
-Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der Teilschule,
-Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie
-einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
+Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus vier
+bis sechs Mitgliedern besteht und sich aus der Rektorin oder dem Rektor der
+Teilschule, Vertreterinnen und Vertretern der verschiedenen Ausbildungsbereiche sowie einer Vertreterin oder einem Vertreter einer anderen Teilschule zusammensetzt.
 2
 Sie entscheidet
 a) am Ende des Grundstudiums über die Zulassung zum Hauptstudium,
 b) bei der Ausbildung zur Lehrperson der Sekundarstufe I am Ende des dritten
-Studienjahrs über das Bestehen der Zwischenprüfung und die Zulassung
-zum letzten Studienabschnitt und
-c) am Ende des Studiums über das Bestehen der Diplomprüfung und die Diplomierung.
+Studienjahrs über das Bestehen der Bachelorprüfung gemäss den Art. 16
+und 17 und die Zulassung zur Masterausbildung und
+c) am Ende des Studiums über das Bestehen der Bachelor- oder Masterprüfung
+und das Erteilen des entsprechenden Lehrdiploms.
 Art. 10
 
 Examinierende
 
 1
 
-Die Dozentinnen und Dozenten nehmen als Examinierende die Zwischenprüfungen und die Diplomprüfungen ab.
+Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und
+die Masterprüfung ab.
 2
 Sie beurteilen oder bewerten im Einvernehmen mit den externen Fachexpertinnen und -experten die von den Studierenden erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten.
 Art. 11
 
 Fachexpertinnen und -experten
 
-Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und –experten
-ein, die bei den Diplomprüfungen mitwirken und den ordnungsgemässen Verlauf
-der mündlichen Prüfungen überwachen.
-SRSZ 1.2.2006
+1
 
-3
-
-631.510.5
+Die jeweilige Prüfungskommission setzt externe Fachexpertinnen und -experten
+ein, die bei der Bachelor- und der Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen.
+2
+Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
 III. Ausbildungen
 
 1. Allgemeine Bestimmungen
@@ -213,29 +188,36 @@ Studium
 1
 
 Die Ausbildungen werden in modularer Form durchgeführt, wobei die Studienpläne das Nähere über Inhalt und Dauer der einzelnen Module regeln und festlegen, welche Module fakultativ und welche obligatorisch zu besuchen sind.
+
+SRSZ 1.2.2007
+
+3
+
+631.510.5
 2
+
 Die Dozentin oder der Dozent eines Moduls legt die für das Modul geltenden
 Anforderungen sowie die Voraussetzungen für dessen erfolgreichen Abschluss
 fest und gibt sie den Studierenden im Voraus bekannt.
 3
 Die Studierenden führen eine Lern- und Leistungsdokumentation.
-
-2. Grundstudium
 Art. 13
 
-Grundsatz
+Schlussprüfungen
 
-1
+Die Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe wird mit der Bachelorprüfung, die Ausbildung zur Lehrperson für die Sekundarstufe I mit der Masterprüfung abgeschlossen.
+
+2. Grundstudium
+Art. 14
+
+Grundsatz
 
 Im Rahmen des stufenübergreifenden Grundstudiums wird
 a) die berufsspezifische Eignung für das Studium und für den Beruf abgeklärt
 (Eignungsabklärung) und
 b) im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl bezüglich
 des Hauptstudiums sichergestellt.
-2
-Das Bestehen aller Module im Rahmen des stufenübergreifenden Grundstudiums sowie die erfolgreich bestandene Eignungsabklärung ist Voraussetzung für
-die Zulassung zum Hauptstudium.
-Art. 14
+Art. 15
 
 Bestehen von Modulen und Eignungsabklärung
 
@@ -244,172 +226,167 @@ Bestehen von Modulen und Eignungsabklärung
 Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen
 Module und die Eignungsabklärung festgelegten Anforderungen erfüllt sind.
 2
-Wer ein oder mehrere Module nicht besteht, muss das Grundstudium wiederholen. Liegen besondere Gründe vor, kann die Prüfungskommission auf Antrag der
-oder des Studierenden das Weiterstudium im Hauptstudium zulassen.
+Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung nicht
+bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die Prüfungskommission legt auf der Grundlage der Richtlinien die Wiederholungsauflagen
+für jede Studierende und jeden Studierenden fest.
 3
-Ein Weiterstudium gemäss Abs. 2 erfolgt in jedem Fall mit der Auflage, das
-nicht bestandene Modul oder die nicht bestandenen Module beziehungsweise
-die allenfalls nicht vollständig durchgeführte Eignungsabklärung innerhalb eines
-Jahres erfolgreich abzuschliessen. Der Übertritt ins Hauptstudium ist bis zur
-Erfüllung der entsprechenden Auflagen provisorisch. Wird die Auflage innert der
-gesetzten Frist nicht erfüllt, ist das Grundstudium zu wiederholen.
+Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des Grundjahrs wiederholt werden.
 
-3. Zwischenprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
-Art. 15
-1
+3. Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
+Art. 16
 
 Grundsatz
 
-Studierende der Ausbildung zur Lehrperson der Sekundarstufe I haben nach
-dem dritten Studienjahr eine Zwischenprüfung zu absolvieren, die aus schriftlichen und / oder mündlichen Teilprüfungen in den vier Fächern des Studien-
+1
 
+Studierende der Ausbildung zur Lehrperson der Sekundarstufe I absolvieren
+nach dem dritten Studienjahr eine Bachelorprüfung, die aus schriftlichen
+und/oder mündlichen Teilprüfungen in den vier Fächern des Studienbereichs
+„Fach und Unterricht“ und in einem Fach des Studienbereichs „Kind, Jugend
+und Erziehung“ besteht.
+2
+Das Bestehen der Bachelorprüfung ist Voraussetzung für den Übertritt ins
+Masterstudium.
+Art. 17
+
+Bestehen der Bachelorprüfung
+
+Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I
+ist bestanden, wenn sämtliche Prüfungen mindestens mit dem Leistungswert E
 4
 
 631.510.5
-bereichs „Fach und Unterricht“ und in zwei Fächern des Studienbereichs „Kinder, Jugend und Erziehung“ besteht.
-2
-Das Bestehen der Zwischenprüfung ist Voraussetzung für den Übertritt in den
-letzten Studienabschnitt.
-Art. 16
+gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung
+berücksichtigt werden.
 
-4
-
-Art. 17
-
-Bestehen der Zwischenprüfung
-
-Die Zwischenprüfung ist bestanden, wenn sämtliche Teilprüfungen mindestens
-mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. Bei der
-Bewertung werden die Leistungen in den einzelnen Modulen während der Ausbildung miteinbezogen.
-
-4. Diplomprüfung
+4. Bachelor- und Masterprüfung bei Studienabschluss
 Art. 18
 
-5
+Zulassung zur Bachelor- oder Masterprüfung
 
-Zulassung zur Diplomprüfung
-
-Zur Diplomprüfung wird zugelassen
+Zur Bachelor- oder Masterprüfung gemäss Art. 13 wird zugelassen
 a) wer die bis zum Zeitpunkt der Anmeldung vorgeschriebenen Module im
 Rahmen der Ausbildung erfolgreich absolviert,
 b) sich fristgerecht angemeldet und
 c) die festgelegte Prüfungsgebühr bezahlt hat.
 Art. 19
 
-6
-
-Diplomarbeit
+Bachelor- oder Masterarbeit
 
 1
 
-Mit der Diplomarbeit zeigen Studierende, dass sie eine Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten, in schriftlicher Form
-dokumentieren sowie die Ergebnisse präsentieren und in einem kritischen Diskurs begründen können.
+Mit der Bachelor- oder Masterarbeit zeigen Studierende, dass sie eine Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten und in
+schriftlicher Form dokumentieren sowie die Ergebnisse präsentieren und in
+einem kritischen Diskurs begründen können. Die Bachelor- oder Masterarbeit ist
+Bestandteil der Bachelor- oder Masterprüfung.
 2
-Die Diplomarbeit kann als Einzel- oder als Gruppenarbeit verfasst werden. Bei
-einer Gruppenarbeit muss die Leistung der einzelnen Gruppenmitglieder erkennbar sein.
+Die Bachelor- oder Masterarbeit kann als Einzel- oder als Gruppenarbeit verfasst werden. Bei einer Gruppenarbeit muss die Leistung der einzelnen Gruppenmitglieder erkennbar sein.
 3
-Die Diplomarbeit wird von den betreuenden Dozierenden und einer weiteren
-Fachexpertin oder einem weiteren Fachexperten bewertet.
+Die Bachelor- oder Masterarbeit wird von den betreuenden Dozierenden und
+einer weiteren Fachexpertin oder einem weiteren Fachexperten bewertet.
 4
-Eine nicht bestandene Diplomarbeit kann einmal überarbeitet oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Diplomarbeit gilt als nicht bestanden.
+Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal überarbeitet
+oder neu erarbeitet werden. Eine nicht fristgerecht eingereichte Bachelor- oder
+Masterarbeit gilt als nicht bestanden.
 Art. 20
 
-Diplomprüfung
+Bachelor- oder Masterprüfung
 
 1
 
-Die Diplomprüfung besteht aus schriftlichen, mündlichen oder praktischen
-Teilprüfungen
-a) in denjenigen Fächern, in denen die Unterrichtsberechtigung erworben wird,
-b) in Berufspraxis
-c) in einem weiteren Studienbereich gemäss dem Ausbildungskonzept einer
-Teilschule
-d) in zwei Bereichen der Bildungs- und Sozialwissenschaften.
-SRSZ 1.2.2006
+Die Bachelor- oder Masterprüfung besteht aus schriftlichen, mündlichen oder
+praktischen Teilprüfungen
+a) in den vier Fächern des Studienbereichs „Fach und Unterricht“ für die
+Sekundarstufe I
+b) im Fach Deutsch sowie in den drei Fächern des Studienbereichs „Fach und
+Unterricht“ mit Vertiefung für die Primarstufe,
+c) im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs „Fach
+und Unterricht“ gemäss Vorgaben der Schulleitung für die Ausbildung Kindergarten/Unterstufe,
+d) in Berufspraxis und
+e) in einem Bereich der Bildungs- und Sozialwissenschaften.
+2
+Die Direktionskonferenz kann beschliessen, die Prüfungen auf verschiedene
+Zeitpunkte während der Ausbildung zu verteilen.
+3
+Die weiteren Fächer des Studienbereichs „Fach und Unterricht“ werden mit
+einem qualifizierten und gemäss ECTS differenzierten Leistungsausweis abgeschlossen.
+SRSZ 1.2.2007
 
 5
 
 631.510.5
-2
-
-Die Direktionskonferenz kann beschliessen, die Diplomprüfung auf verschiedene Zeitpunkte während der Ausbildung zu verteilen.
-
 Art. 21
 
-Bestehen der Diplomprüfung
+Bestehen der Bachelor- oder Masterprüfung
 
-Die Diplomprüfung ist bestanden, wenn sämtliche Prüfungen mindestens mit
-dem Leistungswert E gemäss der ECTS-Skala bewertet werden.
-
+Die Bachelor- oder Masterprüfung ist bestanden, wenn sämtliche Prüfungen und
+die Bachelor- oder Masterarbeit mindestens mit dem Leistungswert E gemäss
+der ECTS-Skala bewertet werden.
 Art. 22
 
 Diplom, Diplomzusatz und Diplomzeugnis
 
 1
 
-Das Diplom bestätigt das Bestehen der Diplomprüfung in einem Studiengang
-der Pädagogischen Hochschule Zentralschweiz. Die Urkunde wird von der PHZ
-ausgestellt und von der Präsidentin oder dem Präsidenten des Konkordatsrats,
-der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor
-der Teilschule unterzeichnet.
+Das Diplom bestätigt das Bestehen der Bachelor- oder Masterprüfung in einem
+Studiengang der Pädagogischen Hochschule Zentralschweiz und die damit verbundene Erteilung der Lehrbefugnis für Kindergarten/Unterstufe, für die Primarstufe oder für die Sekundarstufe I. Die Urkunde wird von der PHZ ausgestellt
+und von der Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule unterzeichnet.
 2
 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
-Anerkennungsreglementen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+4
+5
+Anerkennungsreglementen sowie dem Titelreglement der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren (EDK).
 3
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
-a) ein Diplomzeugnis, welches die Prüfungsleistungen der Diplomprüfung, das
-Thema und die Bewertung der Diplomarbeit enthält,
+a) ein Diplomzeugnis, welches die Prüfungsleistungen der Bachelor- oder Masterprüfung, das Thema und die Bewertung der Bachelor- oder Masterarbeit
+enthält,
 b) ein Diplomzusatz, welcher den absolvierten Studiengang näher beschreibt
 und mit Bezug auf die Lern- und Leistungsdokumentation eine Fremd- und
 Selbstevaluation im Hinblick auf die Ausbildungsziele enthält und
 c) eine Bescheinigung über das absolvierte Spezialisierungsstudium.
-
 IV. Schlussbestimmungen
-
 Art. 23
 
 Wiederholung
 
 1
 
-Das Grundstudium, jedes Modul des Hauptstudiums, die Zwischenprüfung bei
-der Ausbildung zur Lehrperson der Sekundarstufe I sowie die Diplomprüfung
-können in der Regel innerhalb eines Jahres an einem nächsten ordentlichen
-Prüfungstermin einmal wiederholt werden.
+Jedes Modul sowie jede Bachelor- und Masterprüfung können in der Regel
+innerhalb eines Jahres an einem nächsten ordentlichen Prüfungstermin einmal
+wiederholt werden.
 2
 Die Prüfungskommission kann die Wiederholung auf einzelne Elemente beschränken.
-
 Art. 24
-1
 
 Ausschluss
+
+1
 
 Die Rektorin oder der Rektor einer Teilschule kann Studierende, bei denen sich
 während der Ausbildung herausstellt, dass die persönliche Eignung für die Berufsausübung fehlt, von der Ausbildung ausschliessen.
 2
 Der Ausschluss ist mündlich zu eröffnen und zu begründen und im Sinn eines
 Entscheids schriftlich zu bestätigen.
-6
-
-631.510.5
 Art. 25
 
 Unredlichkeiten
 
 Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei
-Qualifikationsschritten, Zwischenprüfungen und Diplomprüfungen sowie bei
-Diplomarbeiten können Qualifikationsschritte, Prüfungen und Arbeiten ganz oder
-teilweise für "nicht bestanden" erklärt werden.
+Qualifikationsschritten, Bachelor- oder Masterarbeiten sowie Bachelor- oder
+6
+
+631.510.5
+Masterprüfungen können Qualifikationsschritte, Prüfungen und Arbeiten ganz
+oder teilweise für "nicht bestanden" erklärt werden.
 Art. 26
 
 Verhinderung
 
 1
 
-Wer die Eignungsabklärung, die Zwischenprüfung, die Diplomarbeit oder die
-Diplomprüfung aus wichtigen Gründen nicht antreten oder vollenden kann, hat
-die Prüfungskommission umgehend zu informieren und gegebenenfalls ein
-Arztzeugnis beizubringen.
+Wer die Eignungsabklärung, die Bachelor- oder Masterarbeit sowie die Bachelor- oder Masterprüfung aus wichtigen Gründen nicht antreten oder vollenden
+kann, hat die Prüfungskommission umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 2
 Wer eine andere Prüfung, einen Qualifikationsschritt oder ein Praktikum aus
 wichtigen Gründen nicht antreten oder vollenden kann, hat die verantwortliche
@@ -427,29 +404,38 @@ begründet Verwaltungsbeschwerde geführt werden.
 2
 Die Beschwerdefrist beträgt 20 Tage.
 Art. 28
-
-Inkrafttreten
-7
-
-Dieses Reglement tritt rückwirkend auf den 1. Oktober 2003 in Kraft. Es ist zu
-veröffentlichen.
 1
 
-GS 20-512 mit Änderung vom 17. November 2005 (GS 21-41).
+Inkrafttreten
+6
+
+Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
+Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Päda7
+gogischen Hochschule Zentralschweiz vom 6. Februar 2004 aufgehoben.
+
+2
+
+1
+
+GS 21-86.
 SRSZ 631.510.1.
 SRSZ 631.510.2.
 4
-Aufgehoben am 17. November 2005.
+Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und
+der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung der EDK); Reglement über
+die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August
+1999 (Ziffer 4.3.2. 4. Erlasssammlung der EDK).
 5
-Fassung vom 17. November 2005.
+Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im Bereich der
+Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK).
 6
-Abs. 4 in der Fassung vom 17. November 2005.
+Abl 2006 1534.
 7
-Abl 2004 288; Änderung vom 17. November 2005 ist am 1. Januar 2006 (Abl 2005 1939) in
-Kraft getreten.
+GS 20-512.
 2
+
 3
 
-SRSZ 1.2.2006
+SRSZ 1.2.2007
 
 7
