@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "419.111"
 title: "Ausführungsbestimmungen über Ausbildungsbeiträge"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/68045/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/68048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13269"
 format: "pdf"
 ---
@@ -54,7 +54,6 @@ Anerkannte Ausbildungen und Ausbildungsstätten
 
 Ausbildungsbeiträge werden nur für die im Anhang 1 aufgeführten
 Ausbildungen gewährt. Der Anhang 1 bildet Bestandteil dieser Ausführungsbestimmungen.
-
 2
 
 Das Erziehungsdepartement ist für die Anerkennung der Ausbildungsstätten zuständig. Die Fachstelle führt über die Anerkennung ein
@@ -65,19 +64,16 @@ Teilzeitausbildungen sowie Vollzeitausbildungen
 mit Praktika mit Verdienstmöglichkeit
 
 1
-
 Ausbildungen mit einer Kursdauer von weniger als vier Monaten pro Jahr
 (Kalender-, Schul- oder Ausbildungsjahr) sowie berufsbegleitende Kurse, die
 umgerechnet nicht wenigstens vier Vollzeitmonate dauern, sind nicht
 beitragsberechtigt. Es wird grundsätzlich nur Präsenzunterricht berücksichtigt.
-
 2
-
 Bei Teilzeitausbildungen werden die geleisteten Lektionen einer Vollzeitausbildung gegenüber gestellt. Das Stipendium für Teilzeitausbildungen
 entspricht dem Anteil der Teilzeitausbildung an einer Vollzeitausbildung. Als
 Grundlage für die Berechnung wird von 1920 Lektionen für eine
 Vollzeitausbildung ausgegangen (4 Monate = 640 Lektionen, 12 Monate =
-1 920 Lektionen).
+1920 Lektionen).
 
 Ausführungsbestimmungen über Ausbildungsbeiträge
 
@@ -113,10 +109,10 @@ höchstens + 25 Punkte
 c. Geschwister/Kinder
 – vor- und schulpflichtig
 je
-+ 8 Punkte6
++ 10 Punkte6
 – in Ausbildung
 je
-+ 16 Punkte7
++ 20 Punkte7
 d. Fahrkosten für zuhause Wohnende
 (je Fr. 100.– = 2 Punkte)
 höchstens + 10 Punkte
@@ -128,33 +124,37 @@ f. Hochschulsemester
 höchstens + 10 Punkte
 g. Abschlussprüfungen an Hochschulen und
 höheren Fachschulen (Diplom, Lizentiat,
-Doktorat usw.)
-je
 + 5 Punkte
+je
+Doktorat usw.)
 h. Waise, Halbwaise, geschiedene Ehe,
 alleinerziehende Eltern, Invalidität,
-Krankheit in der Familie, usw.
-je
 + 5 Punkte
+je
+Krankheit in der Familie, usw.
 i. Zuschlag für verheiratete Stipendiaten
 je
 + 15 Punkte
+k. Zuschlag für Studierende auf der Tertiärstufe an ausserregionalen Hochschulen,
++ 15 Punkte8
+Fachhochschulen und höheren Fachschulen
 2
 
 Die ermittelte Punktzahl, multipliziert mit einem Prozent der anerkannten
 Ausbildungskosten gemäss Anhang 1, ergibt das Stipendium.
-
 3
 
-Bei der Berechnung werden die tatsächlichen, vom Stipendiaten
-angegebenen Kosten
-bis höchstens zum Betrag der anerkannten
+Bei der Berechnung werden die tatsächlichen, vom
+angegebenen Kosten bis höchstens zum Betrag der
 Ausbildungskosten gemäss Anhang 1 angerechnet.
 
-4
+Stipendiaten
+anerkannten
 
+4
 Bei der Berechnung der Stipendien wird auf die letzte Veranlagung der
 Steuerbehörden abgestützt.
+
 Art. 7
 
 Steuerbares Einkommen
@@ -171,8 +171,6 @@ Fr.
 3 000.–
 4 000.–
 5 000.–
-6 000.–
-7 000.–
 
 Fr.
 + 25
@@ -181,8 +179,6 @@ Fr.
 + 22
 + 21
 + 20
-+ 19
-+ 18
 
 20 000.–
 21 000.–
@@ -190,8 +186,6 @@ Fr.
 23 000.–
 24 000.–
 25 000.–
-26 000.–
-27 000.–
 
 Fr.
 +
@@ -200,8 +194,6 @@ Fr.
 +
 +
 +
-–
-–
 
 5
 4
@@ -209,8 +201,6 @@ Fr.
 2
 1
 0
-1
-2
 
 40 000.–
 41 000.–
@@ -218,8 +208,6 @@ Fr.
 43 000.–
 44 000.–
 45 000.–
-46 000.–
-47 000.–
 
 – 15
 – 16
@@ -227,11 +215,11 @@ Fr.
 – 18
 – 19
 – 20
-– 21
-– 22
 
 Ausführungsbestimmungen über Ausbildungsbeiträge
 
+6 000.–
+7 000.–
 8 000.–
 9 000.–
 10 000.–
@@ -245,6 +233,8 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 18 000.–
 19 000.–
 
++ 19
++ 18
 + 17
 + 16
 + 15
@@ -258,6 +248,8 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 + 7
 + 6
 
+26 000.–
+27 000.–
 28 000.–
 29 000.–
 30 000.–
@@ -271,6 +263,8 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 38 000.–
 39 000.–
 
+– 1
+– 2
 – 3
 – 4
 – 5
@@ -286,6 +280,10 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 
 419.111
 
+46 000.–
+– 21
+47 000.–
+– 22
 48 000.–
 – 23
 49 000.–
@@ -315,25 +313,22 @@ je – 4 Punkte
 
 Bei den Lehrlingen sind vom errechneten Stipendium 30 Prozent des
 Jahreslohnes in Abzug zu bringen.
-
 3
 
 Werden die Eltern des Stipendiaten steuerlich getrennt erfasst, so wird ihr
 zusammengerechnetes steuerbares Einkommen, abzüglich Fr. 20 000.–,
 angerechnet; das steuerbare Einkommen der Stiefeltern kann angemessen
-mitberücksichtigt werden.8
-
+mitberücksichtigt werden.9
 Art. 8
 
 Anrechnung steuerbares Vermögen
 
 1
-
 Vom gesamten steuerbaren Vermögen werden für die Eltern des
 Stipendiaten Fr. 30 000.–, für den Stipendiaten selber und für jedes seiner
 Geschwister, welches in Ausbildung ist, je weitere Fr. 10 000.– freigestellt.
 Vom Rest werden zehn Prozent zum steuerbaren satzbestimmenden
-Einkommen geschlagen.9
+Einkommen geschlagen.10
 2
 Vom steuerbaren Vermögen des Stipendiaten wird die Hälfte zum
 steuerbaren satzbestimmenden Einkommen geschlagen.
@@ -354,7 +349,6 @@ Auszahlung
 
 Stipendien, die unter dem Minimalansatz gemäss Bundesgesetz liegen,
 werden nicht ausgerichtet.
-
 2
 
 Die Auszahlung der Stipendien hat bei Mündigen an diese selbst, bei
@@ -368,18 +362,18 @@ Voraussetzung
 
 Sofern die Berechnung gemäss Art. 6 Abs. 1 dieser Ausführungsbestimmungen mehr als 60 Minuspunkte ergibt, werden keine Darlehen
 ausgerichtet.
+
+Ausführungsbestimmungen über Ausbildungsbeiträge
+
 Art. 12
+
+419.111
 
 Höchstdarlehen
 
 Die Darlehen für Studien oder Berufsbildung betragen im Jahr höchstens
 Fr. 8 000.– und im gesamten höchstens Fr. 40 000.–.
-
-Ausführungsbestimmungen über Ausbildungsbeiträge
-
 Art. 13
-
-419.111
 
 Darlehensvertrag
 
@@ -388,11 +382,10 @@ Darlehensvertrag
 Die Fachstelle hat für jedes Studiendarlehen einen Darlehensvertrag
 auszufertigen und nach dessen Unterzeichnung diesen der Staatskasse zur
 Auszahlung der Beträge weiterzuleiten.
-
 2
-
 Der Darlehensvertrag wird dreifach ausgefertigt, je ein Exemplar für den
 Darlehensnehmer, die Staatskasse und die Fachstelle.
+
 Art. 14
 
 Verzinsung
@@ -400,7 +393,7 @@ Verzinsung
 Studiendarlehen sind vom Darlehensnehmer vom Zeitpunkt seines Eintritts
 ins Erwerbsleben an, spätestens aber sechs Monate nach Abschluss der
 Ausbildung, zu verzinsen, und zwar zum Zinssatz der Obwaldner
-Kantonalbank für Kredite an öffentlich-rechtliche Körperschaften.10
+Kantonalbank für Kredite an öffentlich-rechtliche Körperschaften.11
 Art. 15
 
 Rückzahlung
@@ -410,7 +403,6 @@ Rückzahlung
 Spätestens zwei Jahre nach abgeschlossenem Studium beginnt die
 Rückzahlungspflicht des Darlehensnehmers. Das Darlehen soll innert
 weiteren fünf Jahren zurückbezahlt sein.
-
 2
 
 Die jährliche Rückzahlungspflicht beträgt mindestens Fr. 4 000.–.
@@ -430,13 +422,11 @@ Art. 16
 
 Die laufenden Darlehensverträge behalten ihre Gültigkeit und sind nach
 den darin enthaltenen Bestimmungen zu erfüllen.
-
 2
 
 Für die Verzinsung von Darlehen, deren Verträge vor dem 1. Februar 2000
-abgeschlossen wurden, gilt die darin vereinbarte Regelung weiter.11
-
-Art. 16a12
+abgeschlossen wurden, gilt die darin vereinbarte Regelung weiter.12
+Art. 16a13
 
 Übergangsbestimmung zum Nachtrag vom 22. März 2005
 
@@ -453,12 +443,11 @@ Ausführungsbestimmungen über Ausbildungsbeiträge
 
 419.111
 
-Anhang 1
+Anhang 114
 zu den Ausführungsbestimmungen über Ausbildungsbeiträge vom 30. Juni
 1992
 Anerkannte Ausbildungen und Höchststipendien
 (Art. 4 Abs. 1 und Art. 6 Abs. 3 der Ausführungsbestimmungen)
-
 Für die anerkannten Ausbildungen werden folgende Höchststipendien
 festgelegt:
 1.
@@ -471,112 +460,51 @@ Fr.
 
 Hochschulen
 
-13 800.–
+16 063.–
 
 1.2
 
-Lehrerausbildungsanstalten Tertiärstufe
+Fachhochschulen sowie Pädagogische Hochschulen
 
-13 800.–
+16 063.–
 
 1.3
 
-Höhere technische und landwirtschaftliche Lehranstalten
-Mittagessen auswärts
-zusätzlich Schulgeld bis
-Kost und Logis auswärts
-zusätzlich Schulgeld bis
+Höhere Fachschulen und Fachschulen
 
-4 600.–
-4 000.–
-9 800.–
-4 000.–
-
-1.4
-
-Höhere kaufmännische Ausbildungen
-Höchststipendien wie 1.3
-
-1.5
-
-Schulen für Sozialarbeit
-Höchststipendien wie 1.3
-
-1.6
-
-Künstlerische Berufe
-Höchststipendien wie 1.3
-
-1.7
-
-Ausbildung von Geistlichen
-(ohne Hochschulen) Höchststipendien wie 1.3
-
-1.8
-
-Weiterbildung von Berufsleuten
-Höchststipendien wie 1.3
+11 405.–
 
 2.
 
-Sekundärstufe
+Sekundarstufe II
 
 2.1
 
-Maturitätsschulen
-Internate (inkl. Sarnen/Engelberg)
-Sarnen/Engelberg:
-Mittagessen auswärts
-Mittagessen zuhause
-Luzern, Stans
+Vollzeitschulen (inkl. Internate, Schüler und Schülerinnen
+der Kantonsschule Obwalden im Austauschjahr) sowie
+Berufslehren, Kost und Logis auswärts
+
+11 405.–
 
 2.2
 
-Lehrerausbildungsstätten Sekundärstufe
-Lehrerbildung, die ohne Maturität absolviert wird, sowie
-Arbeits-, Hauswirtschafts- und Kindergartenseminarien
-Internate
-Luzern (Mittagessen auswärts)
+Vollzeitschulen sowie Berufslehren, Mittagessen auswärts
 
-6 900.–
-4 600.–
-2 000.–
-4 600.–
+5 352.–
 
-6 900.–
-4 600.–
+2.3
 
-2.313
+Vollzeitschulen sowie Berufslehren, Mittagessen zu Hause
+
+2 327.–
+
 2.4
 
-Paramedizinische Berufe
-Vorbereitungskurse inbegriffen
-Höchststipendien wie 1.3
+Zusätzlich zu Ziffer 2.1 bis 2.3 Schulgeld bis höchstens
 
-2.514 Vollzeit-Berufsschulen
-Handelsmittelschulen Höchststipendien wie 1.3
-Lehrwerkstätten auswärts
-2.6
+4 657.–
 
-9 800.–
-
-Berufslehren und Anlehren gemäss Berufsbildungsgesetz
-Alle Berufs- und Anlehren industriell-gewerblicher, kaufmännischer, forstlicher, landwirtschaftlicher und hauswirtschaftlicher
-Richtung (Meisterlehren) sowie deren Vorbereitungen
-Zuhause wohnend
-2 900.–
-
-Ausführungsbestimmungen über Ausbildungsbeiträge
-
-Mittagessen auswärts
-Kost und Logis auswärts
-
-419.111
-
-4 600.–
-9 800.–
-
-Die Höchststipendien beruhen auf dem Landesindex der Konsumentenpreise, Stand Ende Juni 1992 von 134,2 Punkten. Sie werden jährlich mit
+Die Höchststipendien beruhen auf dem Landesindex der Konsumentenpreise, Stand Ende Juni 2006 von 156,2 Punkten. Sie werden jährlich mit
 Stand Ende Juni der Teuerung angepasst und gelten jeweils für die im
 darauffolgenden Herbst und Frühjahr auszuzahlenden Stipendien.
 
@@ -608,11 +536,15 @@ Beispiele von Erstausbildungen:
 – Berufsmatura (lehrbegleitend, berufsbegleitend, Vollzeitmodell),15
 – Diplomhandelsschule gemäss Bundesgesetz über die Berufsbildung,
 – Diplom eines Lehrerseminars,
+
+Ausführungsbestimmungen über Ausbildungsbeiträge
+
+419.111
+
 – Gymnasium/Universität bis zum fachwissenschaftlichen Abschluss
 (Lizentiat),
 – Arztgehilfinnenschule mit Diplomabschluss,
 – Landwirtschaftliche Fachschule.
-
 3.
 
 Weiterbildung
@@ -627,6 +559,10 @@ Handwerkliche Berufslehre
 Maurer
 Kaufmännische Lehre
 Krankenpflegeschule
+Primarlehrer
+
+Universität
+4.
 
 Weiterbildung
 – Ausbildung zum Meister
@@ -636,16 +572,6 @@ Weiterbildung
 – Bauführer
 – HWV
 – Kaderausbildung
-
-Ausführungsbestimmungen über Ausbildungsbeiträge
-
-Primarlehrer
-
-Universität
-4.
-
-419.111
-
 – Sekundarlehrer
 – Reallehrer
 – Sonderschul- oder Kleinklassenlehrer
@@ -692,6 +618,11 @@ Umschulung
 Eine Umschulung ist im Grunde genommen identisch mit einer zweiten
 Ausbildung, also einer Ausbildung, die in Angriff genommen wird, nachdem eine erste Ausbildung mit einem beruflichen Abschluss beendet
 wurde.
+
+Ausführungsbestimmungen über Ausbildungsbeiträge
+
+419.111
+
 Der Entschluss zu einer Umschulung beruht jedoch auf äusseren Einflüssen, allenfalls eventuell höherer Gewalt, wie z.B. nach besonderen
 Sachzwängen wie Krankheit, Invalidität oder Arbeitslosigkeit. Mit einer
 Umschulung ist das Ziel verbunden, einen neuen Weg in einen aktiven
@@ -718,19 +649,20 @@ LB XXII, 94; geändert durch Nachtrag vom 30. September 1997, in Kraft seit
 1. Oktober 1997 (LB XXIV, 408), Nachtrag vom 21. April 1998, in Kraft seit 1. Mai 1998
 (LB XXV, 76), Nachtrag vom 15. Februar 2000, in Kraft seit 1. Februar 2000 (ABl 2000,
 221), Nachtrag vom 14. September 2004, in Kraft rückwirkend seit 1. September 2004
-(ABl 2004, 1122), und Nachtrag vom 22. März 2005, in Kraft seit 1. April 2005
-(ABl 2005, 378)
+(ABl 2004, 1122), Nachtrag vom 22. März 2005, in Kraft seit 1. April 2005 (ABl 2005,
+378), und Nachtrag vom 29. August 2006, in Kraft rückwirkend seit 1. August 2006
+(ABl 2006, 1284)
 GDB 419.11
 Fassung gemäss Nachtrag vom 14. September 2004
 Eingefügt durch Nachtrag vom 21. April 1998
 GDB 419.11
-Geändert durch Nachtrag vom 21. April 1998
-Geändert durch Nachtrag vom 21. April 1998
+Geändert durch Nachtrag vom 29. August 2006
+Geändert durch Nachtrag vom 29. August 2006
+Bst. k eingefügt durch Nachtrag vom 29. August 2006
 Eingefügt durch Nachtrag vom 22. März 2005
 Geändert durch Nachtrag vom 22. März 2005
 Geändert durch Nachtrag vom 15. Februar 2000
 Eingefügt durch Nachtrag vom 15. Februar 2000
 Eingefügt durch Nachtrag vom 22. März 2005
-Aufgehoben durch Nachtrag vom 14. September 2004
-Fassung gemäss Nachtrag vom 14. September 2004
+Fassung gemäss Nachtrag vom 29. August 2006
 Eingefügt durch Nachtrag vom 30. September 1997
