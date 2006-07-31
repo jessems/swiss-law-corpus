@@ -4,8 +4,8 @@ sr: "412.104.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1251_1251_1251"
 title: "Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik"
 lang: "de"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1251_1251_1251/20010401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1251_1251_1251-20010401-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1251_1251_1251/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1251_1251_1251-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für Berufspädagogik
 
 412.104.7
 
-vom 7. September 1983 (Stand am 10. April 2001)
+vom 7. September 1983 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 36 und 66 Absatz 2 des Bundesgesetzes vom 19. April 19781
@@ -31,7 +31,8 @@ Organisation
 
 1 Das Bundesamt für Berufsbildung und Technologie (Bundesamt) führt das Schwei-
 
-zerische Institut für Berufspädagogik (Institut); das Institut ist dem Bundesamt unterstellt.
+zerische Institut für Berufspädagogik (Institut); das Institut ist dem Bundesamt
+unterstellt.
 2 Das Institut besteht aus drei Regionalinstituten: jeweils eines in Zollikofen für die
 
 deutsche Schweiz, in Lausanne für die französische Schweiz und in Lugano für die
@@ -43,26 +44,26 @@ Art. 26
 
 Leitung
 
-1 Das Institut wird von einer Institutsdirektorin geleitet. Diese ist Mitglied der Ge-
+1 Das
 
-schäftsleitung des Bundesamtes
+Institut wird von einer Institutsdirektorin geleitet. Diese ist Mitglied der
+Geschäftsleitung des Bundesamtes
 2 Die Regionalinstitute werden von je einem Regionalleiter geleitet. Diese unterste-
 
 hen der Institutsdirektorin.
-3 Die
-
-Institutsdirektorin und die Regionalleiter bilden zusammen die Geschäftsleitung des Instituts. Die Institutsdirektorin kann zusätzliche Mitglieder der Geschäftsleitung ernennen.
 
 AS 1983 1251
 1
-SR 412.10
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und Anhang
+Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]. Siehe heute das BG vom 13. Dez. 2002 (SR 412.10).
 2
 SR 611.010
 3
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 979).
 4
-Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 979). Ursprünglich 1.
-Abschnitt.
+Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 979). Ursprünglich 1. Abschn.
 5
 Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 979).
 6
@@ -74,27 +75,37 @@ Fassung gemäss Ziff. I der V vom 16. März 2001 (AS 2001 979).
 
 Spezialausbildung
 
+3 Die
+
+Institutsdirektorin und die Regionalleiter bilden zusammen die Geschäftsleitung des Instituts. Die Institutsdirektorin kann zusätzliche Mitglieder der
+Geschäftsleitung ernennen.
+
 4 Die Entwicklungsplanung
 
 ist Sache der Geschäftsleitung des Instituts. Sie bedarf,
 nach Anhörung des Institutsrats, der Genehmigung durch die Geschäftsleitung des
 Bundesamtes.
-5 Die operative Planung ist Sache des jeweiligen Regionalleiters. Sie bedarf bei Fragen von nationaler Tragweite der Genehmigung durch die Geschäftsleitung des Instituts.
 
+5 Die operative Planung ist Sache des jeweiligen Regionalleiters. Sie bedarf bei Fra-
+
+gen von nationaler Tragweite der Genehmigung durch die Geschäftsleitung des
+Instituts.
 Art. 3
 
 Institutsrat
 
-1 Das Eidgenössische Volkswirtschaftsdepartement (Departement) ernennt einen In-
+1 Das
 
-stitutsrat.
+Eidgenössische Volkswirtschaftsdepartement (Departement) ernennt einen
+Institutsrat.
+
 2 Der Direktor des Bundesamtes führt den Vorsitz. Der Direktor des Instituts gehört
 
 dem Institutsrat mit beratender Stimme an.
-3 Das Departement ordnet die Organisation, die Aufgaben und die Befugnisse des In-
+3 Das Departement ordnet die Organisation, die Aufgaben und die Befugnisse des
 
-stitutsrates und erlässt die Absenzenordnung.
-Art. 3a 7
+Institutsrates und erlässt die Absenzenordnung.
+Art. 3a7
 
 Aufgaben
 
@@ -106,13 +117,15 @@ Das Institut hat insbesondere folgende Aufgaben:
 
 a.
 
-Aus- und Weiterbildung der haupt- und nebenamtlichen Lehrkräfte an Berufsschulen sowie von Lehrpersonen an Berufsschulen mit besonderen
+Aus- und Weiterbildung der haupt- und nebenamtlichen Lehrkräfte an
+Berufsschulen sowie von Lehrpersonen an Berufsschulen mit besonderen
 Funktionen wie Schulleitungsmitgliedern, Praxisberatern oder Mediatoren,
 sofern die Aus- und Weiterbildung nicht an einer Hochschule erfolgt;
 
 b.
 
-Durchführung von Kursen für Instruktoren von Lehrmeisterkursen in Zusammenarbeit mit den Kantonen und Berufsverbänden;
+Durchführung von Kursen für Instruktoren von Lehrmeisterkursen in
+Zusammenarbeit mit den Kantonen und Berufsverbänden;
 
 c.
 
@@ -170,42 +183,42 @@ der Abschluss einer Technikerschule vorausgesetzt;
 
 und in einem Aufnahmegespräch über ihre pädagogische Eignung auf der Berufsschulstufe auszuweisen. Diese Abklärungen erfolgen in Zusammenarbeit mit den
 Kantonen.
-3 Die Direktion des Instituts kann Referenzen einholen und weitere Abklärungen an-
+3 Die Direktion des Instituts kann Referenzen einholen und weitere Abklärungen
 
-ordnen.
+anordnen.
 4 Nebenamtliche Lehrer der allgemeinen Richtung werden in Vorbereitungskursen
 
 ausgebildet. Zu diesen Kursen werden nur Kandidaten zugelassen, die ein Primarlehrerdiplom oder ein Maturitätszeugnis vorweisen können.
 5 Nebenamtliche Lehrer der fachkundlichen Richtung werden in Methodikkursen
 
 ausgebildet.
-6 Über die Aufnahme sowie über Ausnahmefälle in bezug auf Vorbildung entschei-
+6 Über die Aufnahme sowie über Ausnahmefälle in Bezug auf Vorbildung entschei-
 
 det der Direktor des Instituts.
+
+8
+9
+
+Titel eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 979).
+Ursprünglich 2. Abschn.
+
+3
+
+412.104.7
 Art. 5
+
+Spezialausbildung
 
 Ausschluss
 
 1 Der Direktor des Instituts entscheidet über den Ausschluss eines Kandidaten aus
 
 einem Studiengang oder Kurs, wenn der betreffende Kandidat offensichtlich charakterlich, pädagogisch oder fachlich nicht genügt.
-8
-9
-
-Titel eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 979).
-Ursprünglich 2. Abschnitt.
-
-3
-
-412.104.7
-
-Spezialausbildung
-
 2 Meldet sich der Ausgeschlossene zu einem späteren Zeitpunkt wieder, so hat er das
 
 Aufnahmeverfahren erneut zu durchlaufen.
 
-2. Abschnitt: Prüfung und Diplomierung 10
+2. Abschnitt: Prüfung und Diplomierung10
 Art. 6
 
 Zulassung zur Prüfung
@@ -234,11 +247,14 @@ Durchführung der Prüfung
 und Korrektur der schriftlichen Prüfungen sowie für die Vorbereitung Durchführung
 und Bewertung der Prüfungslektionen.
 2 Die Prüfungen werden vom Institut organisiert und durchgeführt.
-3 Der Direktor des Instituts stellt den Prüfungsplan auf und unterbreitet ihn dem Präsidenten der Prüfungskommission zur Genehmigung.
+3 Der Direktor des Instituts stellt den Prüfungsplan auf und unterbreitet ihn dem Prä-
+
+sidenten der Prüfungskommission zur Genehmigung.
 4 Zu den Prüfungen haben die Prüfungsorgane, der Direktor des Instituts und von
 
 ihm beauftragte Mitarbeiter Zutritt. Der Präsident der Prüfungskommission kann
-weiteren Personen den Zutritt gestatten. Während der Prüfungslektion kann der zuständige Lehrer der betreffenden Lehrlingsklasse anwesend sein.
+weiteren Personen den Zutritt gestatten. Während der Prüfungslektion kann der
+zuständige Lehrer der betreffenden Lehrlingsklasse anwesend sein.
 Art. 9
 
 Prüfungsorgane
@@ -248,21 +264,28 @@ Prüfungsorgane
 sind die Prüfungskommission, die Examinatoren und die Prü-
 
 fungsexperten.
-2 Die Prüfungskommission wird vom Bundesamt auf Vorschlag des Instituts gewählt. Sie umfasst höchstens neun Mitglieder, wovon mindestens zwei Mitglieder
-dem Institutsrat angehören. Der Direktor des Instituts nimmt an den Sitzungen der
-Prüfungskommission mit beratender Stimme teil. Für die Überwachung der Prüfungen in den verschiedenen Sprachgebieten bildet die Prüfungskommission Untergruppen.
+
 10
 
 4
 
-Ursprünglich 3. Abschnitt.
+Ursprünglich 3. Abschn.
 
 Institut für Berufspädagogik
 
 412.104.7
 
+2 Die
+
+Prüfungskommission wird vom Bundesamt auf Vorschlag des Instituts
+gewählt. Sie umfasst höchstens neun Mitglieder, wovon mindestens zwei Mitglieder
+dem Institutsrat angehören. Der Direktor des Instituts nimmt an den Sitzungen der
+Prüfungskommission mit beratender Stimme teil. Für die Überwachung der Prüfungen in den verschiedenen Sprachgebieten bildet die Prüfungskommission Untergruppen.
+
 3 Examinator ist in der Regel der Dozent des betreffenden Prüfungsfaches.
-4 Die Prüfungskommission kann neben den ordentlichen Prüfungsexperten zusätzlich Experten beiziehen.
+4 Die Prüfungskommission kann neben den ordentlichen Prüfungsexperten zusätzlich
+
+Experten beiziehen.
 5 Personen, zu denen der Student in einem persönlichen Abhängigkeitsverhältnis
 
 steht sowie Verwandte bis und mit dem 3. Grad treten als Experte oder Mitglied der
@@ -291,7 +314,8 @@ den Vizepräsidenten der Prüfungskommission.
 3 Grundsätzlich werden Beschlüsse in offener Abstimmung gefasst. Eine geheime
 
 Abstimmung findet nur statt, wenn dies ein Kommissionsmitglied verlangt. Bei allen
-Beschlüssen entscheidet das einfache Mehr der abgegebenen Stimmen. Der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den Stichentscheid. Die Beschlüsse werden protokolliert. Protokolle erhalten die Mitglieder der Prüfungskommission, der Direktor des Bundesamtes und der Direktor des Instituts.
+Beschlüssen entscheidet das einfache Mehr der abgegebenen Stimmen. Der Vorsitzende stimmt mit und gibt bei Stimmengleichheit den Stichentscheid. Die
+Beschlüsse werden protokolliert. Protokolle erhalten die Mitglieder der Prüfungskommission, der Direktor des Bundesamtes und der Direktor des Instituts.
 4 Die Prüfungskommission wird nach Bedarf durch ihren Präsidenten oder, wenn
 
 dieser verhindert ist, durch den Vizepräsidenten einberufen. Der Direktor des Instituts kann eine Einberufung verlangen. Eine Einberufung erfolgt unter Bekanntgabe
@@ -302,26 +326,25 @@ Diplom und Zeugnisse
 
 1 Wer die Diplomprüfung als Berufsschullehrer bestanden hat, ist berechtigt, den
 
-Titel «Eidgenössisch diplomierter Berufsschullehrer» zu führen. Er erhält ein Diplom, das vom Direktor des Bundesamtes und vom Präsidenten oder Vizepräsidenten der Prüfungskommission unterzeichnet wurde.
-2 Jeder Student, der die Prüfung bestanden hat, erhält zudem ein Prüfungszeugnis
-
-mit den Noten der geprüften Fächer.
-3 Wer das Institut vorzeitig verlässt oder die Prüfung nicht bestanden hat, erhält vom
-
-Direktor des Instituts ein Abgangszeugnis.
-
+Titel «Eidgenössisch diplomierter Berufsschullehrer» zu führen. Er erhält ein
+Diplom, das vom Direktor des Bundesamtes und vom Präsidenten oder Vizepräsidenten der Prüfungskommission unterzeichnet wurde.
 5
 
 412.104.7
 
-Art. 13
-
 Spezialausbildung
+
+2 Jeder Student, der die Prüfung bestanden hat, erhält zudem ein Prüfungszeugnis mit
+
+den Noten der geprüften Fächer.
+3 Wer das Institut vorzeitig verlässt oder die Prüfung nicht bestanden hat, erhält vom
+
+Direktor des Instituts ein Abgangszeugnis.
+Art. 13
 
 Noten
 
 1 Die Leistungen in den Prüfungen werden mit den Noten 6 bis 1 gewertet. 4 und
-
 höhere Noten bezeichnen genügende Leistungen, Noten unter 4 bezeichnen ungenügende Leistungen. Andere als halbe Zwischennoten sind nicht zulässig. Die ganzen
 Noten bedeuten:
 Note 6 = sehr gut
@@ -332,7 +355,8 @@ Note 2 = sehr schwach
 Note 1 = unbrauchbar
 2 Das Ergebnis der Prüfung wird durch eine Gesamtnote ausgedrückt. Diese wird als
 
-Mittelwert aus den Noten der Prüfungsfächer ermittelt und auf eine Dezimalstelle gerundet.
+Mittelwert aus den Noten der Prüfungsfächer ermittelt und auf eine Dezimalstelle
+gerundet.
 3 Die Prüfung ist bestanden, wenn die Lehrbefähigung als genügend beurteilt wird,
 
 gleichzeitig die Gesamtnote mindestens 4,0 beträgt und wenn der Kandidat keine
@@ -355,27 +379,22 @@ Prüfungsakten
 1 Die Prüfungsakten werden während dreier Jahre im Institut aufbewahrt und dann
 
 vernichtet.
-2 Die Kandidaten können ihre Prüfungsarbeiten innerhalb von 30 Tagen seit der Be-
+2 Die Kandidaten können ihre Prüfungsarbeiten innerhalb von 30 Tagen seit der
 
-kanntgabe der Prüfungsnoten im Sekretariat des Instituts einsehen.
-
-3. Abschnitt: Disziplinarordnung 11
-Art. 15
-
-Disziplinarrecht
-
-1 Das Disziplinarrecht soll einen geordneten Betrieb des Instituts gewährleisten.
-
-11
+Bekanntgabe der Prüfungsnoten im Sekretariat des Instituts einsehen.
 
 6
-
-Ursprünglich 4. Abschnitt.
 
 Institut für Berufspädagogik
 
 412.104.7
 
+3. Abschnitt: Disziplinarordnung11
+Art. 15
+
+Disziplinarrecht
+
+1 Das Disziplinarrecht soll einen geordneten Betrieb des Instituts gewährleisten.
 2 Disziplinarfehler begehen Studierende und Teilnehmer an Kursen, Prüfungen und
 
 andern Veranstaltungen des Instituts, die:
@@ -445,7 +464,16 @@ Beginn der Untersuchung kein Entscheid fällt.
 
 der gleichen Sache bereits ein Strafverfahren eröffnet worden ist, es sei denn, die
 Wahrung der Ordnung am Institut erfordere sofort oder zusätzlich eine disziplinarische Massnahme.
+11
+
+Ursprünglich 4. Abschn.
+
+7
+
+412.104.7
 Art. 17
+
+Spezialausbildung
 
 Disziplinarbehörden und -verfahren
 
@@ -462,18 +490,14 @@ der Präsident des Institutsrates;
 c.
 
 der Institutsrat.
-7
-
-412.104.7
-
-Spezialausbildung
 
 2 Der Direktor des Instituts entscheidet über das Einleiten eines Disziplinarverfah-
 
-rens. Er erstellt zu diesem Zweck einen Untersuchungsbericht und überweist ihn
-dem Präsidenten des Institutsrates. Dieser kann weitere Untersuchungs- und Beweismassnahmen vornehmen.
+rens. Er erstellt zu diesem Zweck einen Untersuchungsbericht und überweist ihn dem
+Präsidenten des Institutsrates. Dieser kann weitere Untersuchungs- und Beweismassnahmen vornehmen.
 3 Der Direktor des Instituts kann einen Verweis aussprechen. Für den Verweis mit
-Androhung des Ausschlusses ist der Präsident des Institutsrates zuständig. Der endgültige Ausschluss von Lehrveranstaltungen, Kursen und Prüfungen muss vom Institutsrat verfügt werden.
+Androhung des Ausschlusses ist der Präsident des Institutsrates zuständig. Der endgültige Ausschluss von Lehrveranstaltungen, Kursen und Prüfungen muss vom
+Institutsrat verfügt werden.
 4 Der Beschuldigte hat das Recht:
 
 a.
@@ -486,13 +510,15 @@ vorgeladen und befragt zu werden;
 
 c.
 
-sich selbst oder mit Hilfe eines Vertreters, der nicht zur Ausübung des Anwaltberufs zugelassen sein muss, zu verteidigen.
+sich selbst oder mit Hilfe eines Vertreters, der nicht zur Ausübung des
+Anwaltberufs zugelassen sein muss, zu verteidigen.
 
-5 Der Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu be-
+5 Der
 
-gründen und mit einer Rechtsmittelbelehrung zu versehen.
+Entscheid über eine Disziplinarmassnahme ist schriftlich zu eröffnen, zu
+begründen und mit einer Rechtsmittelbelehrung zu versehen.
 
-4. Abschnitt: Beschwerden 12
+4. Abschnitt: Beschwerden12
 Art. 18
 
 Beschwerden zu Entscheiden betreffend Aufnahme und Ausschluss
@@ -504,11 +530,27 @@ schluss von Lehrveranstaltungen, Kursen und Prüfungen sowie gegen Entscheide de
 Prüfungskommission wegen Nichterteilung des Diploms kann innert 30 Tagen seit
 deren Eröffnung beim Bundesamt Beschwerde eingereicht werden.
 2 Der Entscheid des Bundesamtes kann mit Beschwerde an die Rekurskommission
+
 EVD weitergezogen werden.13
 3 Ist die Prüfung bestanden (Art. 13 Abs. 3), kann keine Beschwerde erhoben wer-
 
 den.
+
+12
+13
+
+8
+
+Ursprünglich 5. Abschn.
+Fassung gemäss Anhang 3 Ziff. 6 der V vom 3. Febr. 1993 über Organisation und
+Verfahren eidgenössischer Schieds- und Rekurskommissionen, in Kraft seit 1. Jan. 1994
+(SR 173.31).
+
+Institut für Berufspädagogik
+
 Art. 19
+
+412.104.7
 
 Beschwerden gegen Disziplinarentscheide
 
@@ -516,19 +558,16 @@ Beschwerden gegen Disziplinarentscheide
 
 30 Tagen beim Bundesamt Beschwerde einlegen.
 2 Gegen Beschwerdeentscheide des Bundesamtes und gegen Disziplinarentscheide
+
 des Institutsrates und seines Präsidenten kann der Betroffene bei der Rekurskommission EVD Beschwerde erheben.14
-
-8
-
-Institut für Berufspädagogik
-
-412.104.7
-
 3 Wird eine Beschwerde abgelehnt, hat der Beschwerdeführer die Kosten des Ver-
 
 fahrens (Spruch- und Schreibgebühren) zu übernehmen.
+Art. 19a15
+Die Gebühren für Dienstleistungen des Instituts richten sich nach der Gebührenverordnung BBT vom 16. Juni 200616.
 
-3. Kapitel:15 Gebühren und Einnahmen aus Forschungs- und
+3. Kapitel:17
+Gebühren und Einnahmen aus Forschungs- und
 Entwicklungsaufträgen und Drittmittel
 1. Abschnitt: Gebühren
 Art. 19a
@@ -542,76 +581,37 @@ nimmt, hat dafür eine Gebühr zu entrichten.
 
 lehrperson zu haben, und wer an Kursen der allgemeinen Weiterbildung teilnimmt,
 hat ein Kursgeld zu entrichten.
-Art. 19b
-
-Berechnung der Gebühren
-
-Das Institut berechnet die Gebühr nach Aufwand. Massgebend sind die effektiven
-Kosten des Instituts.
-Art. 19c
-
-Gebührenerlass
-
-Das Institut kann die Gebühren ganz oder teilweise erlassen, wenn:
-a.
-
-das Erbringen der Dienstleistung für das Institut von besonderem Interesse
-ist; oder
-
-b.
-
-der Aufwand für die Dienstleistung von kleinem Umfang ist.
-
-Art. 19d
-
-Vorschuss
-
-Das Institut kann von den Gebührenpflichtigen einen Vorschuss verlangen.
-Art. 19e
-
-Fälligkeit
-
-1 Die Gebühr wird mit der Rechnungsstellung an die Gebührenpflichtigen fällig.
-2 Die Zahlungsfrist beträgt 30 Tage ab Rechnungsstellung.
-
-12
-13
+Art. 19b–19g18
 
 14
 
 15
+16
+17
+18
 
-Ursprünglich 5. Abschnitt.
 Fassung gemäss Anhang 3 Ziff. 6 der V vom 3. Febr. 1993 über Organisation und
 Verfahren eidgenössischer Schieds- und Rekurskommissionen, in Kraft seit 1. Jan. 1994
 (SR 173.31).
-Fassung gemäss Anhang 3 Ziff. 6 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Schieds- und Rekurskommissionen, in Kraft seit 1. Jan. 1994
-(SR 173.31).
+Eingefügt durch Anhang Ziff. 3 der Gebührenverordnung BBT vom 16 . Juni 2006,
+in Kraft seit 1. Aug. 2006 (SR 412.109.3).
+SR 412.109.3
 Eingefügt durch Ziff. I der V vom 16. März 2001 (AS 2001 979).
+Aufgehoben durch Anhang Ziff. 3 der Gebührenverordnung BBT vom 16 . Juni 2006,
+mit Wirkung seit 1. Aug. 2006 (SR 412.109.3).
 
 9
 
 412.104.7
 
-Art. 19f
-
 Spezialausbildung
 
-Verjährung
-
-Die Gebührenforderung verjährt fünf Jahre ab Rechnungsstellung.
-Art. 19g
-
-Beschwerden gegen Gebührenverfügungen
-
-Gegen Gebührenverfügungen des Instituts kann innert 30 Tagen Beschwerde beim
-Bundesamt erhoben werden.
-
-2. Abschnitt: Einnahmen aus Forschungs- und Entwicklungsaufträgen
+2. Abschnitt:
+Einnahmen aus Forschungs- und Entwicklungsaufträgen
 und Drittmittel
 Art. 19h
 1 Mit Zustimmung der Eidgenössischen Finanzverwaltung und im Einvernehmen mit
+
 der Eidgenössischen Finanzkontrolle kann das Institut im Einzelfall finanzielle Mittel für Forschungs- und Entwicklungsaufträge und Mittel aus Zuwendungen Dritter
 über ein ausserhalb der Finanzrechnung liegendes Konto der Bestandesrechnung
 abwickeln. Die Abrechnung des Bestandesrechnungskontos erfolgt nach Abschluss
@@ -625,24 +625,25 @@ tionen der Forschungsförderung sowie aus Forschungs- und Entwicklungsprojekten
 mit Dritten, welche im überwiegenden Interesse des Instituts durchgeführt werden.
 4
 
-Einen nach Deckung der Ausgaben und gegebenenfalls nach Abzug der Infrastrukturabgabe verbleibenden Rest verwendet das Institut für eigene Forschungsund Entwicklungsprojekte.
+Einen nach Deckung der Ausgaben und gegebenenfalls nach Abzug der Infrastrukturabgabe verbleibenden Rest verwendet das Institut für eigene Forschungs- und
+Entwicklungsprojekte.
 
-4. Kapitel: Schlussbestimmungen16
+4. Kapitel: Schlussbestimmungen19
 Art. 20
 
 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 17. Mai 197217 über die Errichtung des Schweizerischen Instituts für Berufspädagogik wird aufgehoben.
+Der Bundesratsbeschluss vom 17. Mai 197220 über die Errichtung des Schweizerischen Instituts für Berufspädagogik wird aufgehoben.
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1983 in Kraft.
 
-16
-17
+19
+20
 
 10
 
-Ursprünglich 6. Abschnitt.
+Ursprünglich 6. Abschn.
 [AS 1972 817]
