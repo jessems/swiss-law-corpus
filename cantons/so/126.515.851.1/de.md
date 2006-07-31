@@ -3,465 +3,317 @@ jurisdiction: "SO"
 number: "126.515.851.1"
 title: "Gesetz über die Besoldungen der Lehrkräfte an der Volksschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/77575/de"
+version: "2006-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.515.851.1/versions/3273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15570"
-format: "pdf"
+format: "lexwork"
 ---
 
 126.515.851.1
-Gesetz über die Besoldungen der
-Lehrkräfte an der Volksschule1)
+
+Gesetz über die Besoldungen der Lehrkräfte an der Volksschule\*
+
 (Lehrerbesoldungsgesetz)
-Vom 8. Dezember 1963 (Stand 1. Januar 2005)
+
+Vom 08.12.1963 (Stand 01.08.2006)
 
 Der Kantonsrat von Solothurn
+
 beschliesst:
 
-I. Allgemeines
-2
-
-§ 1. ) Geltungsbereich
-Dieses Gesetz ordnet die Besoldungen der Lehrkräfte an der Volksschule
-und die Beiträge des Kantons an die Aufwendungen der Gemeinden für
-die Besoldungen der Lehrer an der Volksschule und für Besoldungsersatzkosten.
-§ 2.
-Begriffsbestimmungen
-1
-Die Bezeichnung Lehrer gilt unter Vorbehalt besonderer Bestimmungen
-für männliche und weibliche Lehrkräfte.
-2
-Unter dem Begriff Schulgemeinden sind in diesem Gesetz auch die Schul3
-kreise zu verstehen. )
-
-II. Lastenverteilung zwischen Staat und
-Gemeinden
-4
-
-§ 3. ) Grundsatz
-Die Besoldungskosten (Lehrerbesoldungskosten und Kosten für die Besoldungen der Kindergärtnerinnen sowie Besoldungs-Ersatzaufwendungen)
-sind von den Einwohnergemeinden unter Mitbeteiligung des Staates auf5
-zubringen. ) In Schulkreisen jeder Rechtsform sind diese Kosten auf die
-Kreisgemeinden nach den Einwohnerzahlen aufzuteilen.
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-2
-3
-
-Titel Fassung vom 23. September 1990; GS 91,755.
-§ 1 Fassung vom 23. September 1990.
-§ 2 Abs. 2 Fassung vom 23. September 1990.
-§ 3 Fassung vom 26. Januar 1969; GS 84, 267.
-§ 3 Satz 1 Fassung vom 7. Juni 1998.
-
-1
-
-126.515.851.1
-1
-
-§ 4. ) Gesamtanteil des Staates
-1
-Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden beträgt für die Lehrkräfte sämtlicher Schularten und Unter2
-richtszweige sowie für die Kindergärtnerinnen 46%. )
-2
-Die staatlichen Anteile an den Lehrerbesoldungskosten der einzelnen
-Gemeinden werden nach einem Verteilungsschlüssel berechnet.
-3
-An die subventionsberechtigten Kosten der Musikschulen wird den Gemeinden der gleiche prozentuale Anteil wie an die Besoldungskosten der
-3
-Lehrkräfte der Volksschule ausgerichtet. )
-4
-
-§ 5. ) Staatlicher Anteil an Besoldungskosten der Einwohnergemeinden
-Die Höhe des staatlichen Anteils an den Besoldungskosten der einzelnen
-Einwohnergemeinden bewegt sich im Rahmen von 15 bis 90% (einschliesslich allfälliger Bundesbeiträge).
-5
-
-§ 6. ) Verteilungsschlüssel und Klassifikation
-1
-Der Verteilungsschlüssel für die Klassifikation der Einwohnergemeinden
-zur Berechnung des staatlichen Anteils an den Besoldungskosten wird vom
-Kantonsrat festgelegt. Dabei sind die Besoldungskosten und das Staatssteueraufkommen der Einwohnergemeinden zu berücksichtigen.
-2
-Der Regierungsrat stellt nach Massgabe des Verteilungsschlüssels jedes
-Jahr die Klassifikation der Einwohnergemeinden fest.
-
-III. Grundbesoldungen und zusätzliche
-Entschädigungen
-6
-
-§ 7. )
-
-Kompetenzen des Regierungsrates
-1. Volksschulen
-Der Regierungsrat regelt für die Lehrer an der Volksschule:
-a) die Besoldungen;
-b) die Ausrichtung von Dienstalters-, Sozial- und Teuerungszulagen;
-c) das wöchentliche Unterrichtspensum;
-d) die Entschädigung für Zusatzstunden;
-e) alle übrigen Entschädigungen;
-f) den Besoldungsanspruch bei Militär-, Zivilschutz- und Ersatzdienstleistungen und
-g) die berufliche Alters-, Invaliden- und Hinterlassenenvorsorge gleich wie
-für das Staatspersonal.
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
-3
-
-2
-
-§ 4 Fassung vom 23. September 1990.
-§ 4 Abs. 1 Fassung vom 7. Juni 1998.
-§ 4 Abs. 3 Fassung vom 7. Juni 1998.
-§ 5 Fassung vom 26. September 1982; GS 89, 192.
-§ 6 Fassung vom 23. September 1990; GS 91, 755.
-§ 7 Fassung vom 21. Februar 2001.
-
-126.515.851.1
-bis 1
-
-§ 7 . ) 2. Kindergärten
-Der Regierungsrat erlässt Bestimmungen über die Besoldungen der Kindergärtnerinnen.
-
-ter 2
-
-3
-
-§ 7 . ) Weitere Kompetenzen des Regierungsrates )
-Der Regierungsrat ordnet:
-a) die staatlichen Zulagen für Lehrkräfte an Bergschulen;
-4
-b) Urlaub und Reduktion des Unterrichtspensums eines Lehrers; )
-c) die Entschädigungen für Stellvertretungen;
-d) die Besoldung der Lehrer ohne entsprechenden Lehrausweis;
-e) die Besoldung für Lehrer mit besonderem Unterricht und besonderen
-Funktionen;
-f) die Voraussetzungen für die Ausrichtung einer Wegentschädigung;
-g) den Beginn und das Ende des Besoldungsanspruches sowie das Verfahren über die Auszahlung;
-h) den Besoldungsanspruch der Lehrerinnen bei Niederkunft.
-quater 5
-
-. ) Gesamtarbeitsverträge
-§7
-Die Vorschriften über den Gesamtarbeitsvertrag nach dem Gesetz über
-6
-das Staatspersonal vom 27. September 1992 ) sowie § 54 des Gesetzes über
-7
-das Staatspersonal vom 27. September 1992 ) sind auch auf die Volksschulen und die Kindergärten anwendbar.
-2
-Der Verband der Solothurner Einwohnergemeinden ist in die Verhandlungen über den Abschluss und die Änderung des Gesamtarbeitsvertrages
-einzubeziehen. Er ist berechtigt, zu Verhandlungsergebnissen Stellung zu
-8
-nehmen. )
-1
-
-9
-
-§ 8. ) Vorberatung von Besoldungsfragen
-Zur Vorberatung von Besoldungsfragen grundsätzlicher Art ist die in § 40
-10
-Absatz 2 des Gesetzes über das Staatspersonal vom 23. November 1941 )
-geschaffene ausserparlamentarische Kommission zuständig.
-bis 11
-
-§ 8 . ) ...
-
-________________
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-
-bis
-
-§ 7 Fassung vom 21. Februar 2001.
-ter
-§ 7 eingefügt am 23. September 1990; GS 91, 755.
-ter
-§ 7 Marginalie Fassung vom 21. Februar 2001.
-ter
-§ 7 Buchstabe b Fassung vom 21. Februar 2001.
-quater
-§7
-eingefügt am 21. Februar 2001; rückwirkendes Inkrafttreten KRB vom
-25. Juni 2003.
-6
-) BGS 126.1.
-7
-) BGS 126.1.
-8
-quater
-) §7
-Absatz 2 angefügt am 23. Juni 2004 GAV.
-9
-) § 8 Fassung vom 23. September 1990.
-10
-) BGS 126.1.
-11
-bis
-) § 8 eingefügt am 2. Dezember 1973 (GS 86, 265 ), aufgehoben am 23. September 1990.
-2
-
-3
-
-126.515.851.1
-1
-
-§§ 9–14. ... )
-2
-
-IV. Fürsorge bei Krankheit und Unfall )
-3
-
-§ 15. ) Lohnfortzahlung und Krankentaggeld
-Der Anspruch auf Lohnfortzahlung bei Krankheit und Unfall sowie der
-Anspruch auf Krankentaggelder nach Ablauf der Lohnfortzahlung richtet
-sich nach der Gesetzgebung über das Staatspersonal. Die Finanzierung der
-nach Ablauf der Lohnfortzahlung ausgerichteten Krankentaggelder und
-der diesbezüglichen Verwaltungskosten sowie die Aufteilung des entsprechenden Anteils der Arbeitgeber auf den Kanton und die Einwohnergemeinden richtet sich nach § 47 Absatz 3 des Gesetzes über das Staatspersonal. Die Einwohnergemeinden sind verpflichtet, sich der vom Regierungsrat gewählten Versicherung anzuschliessen.
-4
-
-§ 16. ) Abtretung von Versicherungs- und Ersatzansprüchen
-Im Umfang der krankheits- oder unfallbedingten Fortzahlung der Besoldung durch die Schulgemeinden (§ 47 Absatz 1 des Gesetzes über das
-Staatspersonal) gehen die Ansprüche der Lehrkraft gegenüber einer staatlichen Sozialversicherung, einer von der Schulgemeinde mitfinanzierten
-Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten
-auf die Schulgemeinde über.
-5
-
-§ 17. ... )
-
-V. Anrechnung von Schuldienst und
-Dienstjahren
-§ 18. Anrechnung von Schuldienst
-1
-Für die Besoldung wird folgender Schuldienst angerechnet:
-a) Schuldienst an andern Schulen, auch ausserkantonalen, in der Regel
-vom Zeitpunkt an, da ein Lehrer die solothurnische Lehrberechtigung
-6
-erworben hat. )
-b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
-die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr er7
-geben. )
-
-________________
-1
-
-)
-
-2
-
-)
-)
-)
-5
-)
-6
-)
-7
-)
-3
-4
-
-4
-
-§§ 9-14 und Abschnitt zusätzliche Entschädigungen aufgehoben am 23. September 1990.
-Titel Fassung vom 23. Juni 2004 GAV.
-§ 15 Fassung vom 23. Juni 2004 GAV.
-§ 16 Fassung vom 8. November 2000.
-§ 17 aufgehoben am 8. November 2000.
-§ 18 Absatz 1 Buchstabe a Fassung vom 23. Juni 2004 GAV.
-§ 18 Absatz 1 Buchstabe b Fassung vom 23. Juni 2004 GAV.
-
-126.515.851.1
-2
-
-1
-
-Im Einzelfalle entscheidet das Departement für Bildung und Kultur )
-unter Würdigung der Verhältnisse.
-§ 19. Berechnung der Dienstjahre
-1
-Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als
-einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
-und mehr gilt als ein ganzes Dienstjahr.
-2
-2
-... )
-.3
-
-§§ 20-21. .. )
-
-VI. Versicherungen und Arbeitgeberbeiträge
-4
-
-§ 22. ) Pensionskasse
-1
-Für die Berechnung der bei der Staatlichen Pensionskasse versicherbaren
-Jahresbesoldungen sind die maximalen Grundbesoldungen nach § 7 massgebend.
-2
-Gemeinde- und Kreiszulagen nach § 11 können durch die Schulgemeinden bei der Staatlichen Pensionskasse oder bei einer andern Kasse versichert werden.
-3
-Die Schulgemeinden erbringen die Arbeitgeberbeiträge.
-5
-
-§ 23. ) Beiträge an AHV, IV, ALV, EO und FAK
-Die Arbeitgeberbeiträge für Alters- und Hinterlassenenversicherung, Invalidenversicherung, Arbeitslosenversicherung, Erwerbsausfallentschädigungen an Wehrpflichtige sowie die kantonale Familienausgleichskasse werden von den Schulgemeinden erbracht.
-
-VII. Nebenbeschäftigungen
-6
-
-§ 24. ) Verweis auf die Staatspersonalgesetzgebung
-1
-Die Nebenbeschäftigungen richten sich nach der Gesetzgebung über das
-Staatspersonal. Vorbehalten bleibt Absatz 2.
-2
-Über die Zulässigkeit von Nebenbeschäftigungen entscheidet die Aufsichtsbehörde nach Massgabe von Absatz 1.
-7
-
-§§ 25-26. ... )
-________________
-1
-
-)
-)
-)
-
-2
-3
-
-4
-
-)
-)
-)
-7
-)
-5
-6
-
-neue Departementsbezeichnung ab 1. August 2000.
-§ 19 Absatz 2 aufgehoben am 23. Juni 2004 GAV.
-§§ 20 und 21 und Abschnitt Beginn und Ende des Besoldungsanspruches aufgehoben am 23. September 1990; GS 91, 755.
-§ 22 Fassung vom 26. September 1982; GS 89, 192.
-§ 23 Fassung vom 26. September 1982.
-§ 24 Fassung vom 8. November 2000.
-§§ 25 und 26 und Abschnitt Vorbehalt besonderer Erlasse aufgehoben am
-23. September 1990; GS 91, 755.
-
-5
-
-126.515.851.1
-VIII. Übergangs- und Schlussbestimmungen
-1
-
-§§ 27-28. ... )
-2
-
-§ 29. ) Besitzstand, Besoldungsanpassungen
-Besitzstand und Besoldungsanpassungen richten sich nach der Gesetzgebung über das Staatspersonal.
-3
-
-§ 30. ) Unzulässigkeit höherer Besoldungen
-Staatsbeiträge aufgrund dieses Gesetzes oder des Volksschulgesetzes werden nur gewährt, wenn die zulässigen Höchstansätze der Besoldungen
-und zusätzlichen Entschädigungen nicht überschritten werden.
-4
-
-§ 31. ... )
-5
-
-§ 32. ... )
-§ 33. Aufhebung alten Rechts
-Mit dem Inkrafttreten dieses Gesetzes fallen alle anderslautenden Be6
-stimmungen dahin. Insbesondere treten ausser Kraft: )
-§ 34. Änderung bestehender Bezeichnungen
-Die nachgenannten Gesetze werden in den Bezeichnungen wie folgt ge7
-ändert: )
-
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
-
-6
-
-§§ 27 und 28 aufgehoben am 23. September 1990.
-§ 29 Fassung vom 8. November 2000.
-§ 30 Fassung vom 2. Dezember 1973; GS 86, 265.
-§ 31 aufgehoben am 7. Juni 1970; GS 85, 140.
-§ 32 aufgehoben am 23. September 1990.
-Diese Bestimmung ist vollzogen, die aufgelisteten Gesetze sind aufgehoben.
-Diese Bestimmung ist vollzogen, die Änderungen in der bereinigten Fassung
-integriert.
-
-126.515.851.1
-§ 35. Inkrafttreten des Gesetzes
-Dieses Gesetz tritt nach Annahme durch das Volk am 1. Januar 1964 in
-1
-Kraft ). Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-________________
-1
-
-)
-
-Inkrafttreten der Änderungen vom:
-- 24. Mai 1964 am 1. Januar 1964
-- 26. Januar 1969 am 1. Januar 1970
-- 2. Dezember 1973 am 1. Januar 1974
-- 26. September 1982 am 1. Januar 1983
-- 23. September 1990 am 1. August 1991
-bis
-(§§ 7 und 7 am 1. August 1992, §§ 4 und 6 am 1. Januar 1991);
-- 7. Juni 1998:
-1. §§ 3 Satz 1 und 4 Absätze 1 und 3 des Lehrerbesoldungsgesetzes, soweit
-sie nicht die Subventionierung der Kosten für allfällige Studienurlaube der
-Kindergärtnerinnen (Besoldungskosten) betreffen, auf den 1. August 1998.
-2. Soweit die in Ziffer 1 genannten Bestimmungen die Subventionierung der
-Aufwendungen für allfällige Studienurlaube der Kindergärtnerinnen betreffen, legt der Regierungsrat deren Inkraftsetzung zu einem späteren
-Zeitpunkt fest;
-- 8. November 2000 am 1. August 2001;
-quater
-- 21. Februar 2001 (§ 7
-)/25. Juni 2003 am 1. Juli 2002;
-- 21. Februar 2001 am 1. Januar 2005;
-- 23. Juni 2004 am 1. Januar 2005.
-
-7
+# 1. Allgemeines
+
+###### § 1\* Geltungsbereich
+
+<sup>1</sup> Dieses Gesetz ordnet die Besoldungen der Lehrkräfte an der Volksschule, der Kindergärtnerinnen und Schulleitungen der Volksschule sowie die Beiträge des Kantons an die Aufwendungen der Gemeinden für die Besoldungen der Lehrer an der Volksschule und für Besoldungsersatzkosten.
+
+###### § 2 Begriffsbestimmungen
+
+<sup>1</sup> Die Bezeichnung Lehrer gilt unter Vorbehalt besonderer Bestimmungen für männliche und weibliche Lehrkräfte.
+
+<sup>2</sup> Unter dem Begriff Schulgemeinden sind in diesem Gesetz auch die Schulkreise zu verstehen.\*
+
+# 2. Lastenverteilung zwischen Staat und Gemeinden
+
+###### § 3\* Grundsatz
+
+<sup>1</sup> Die Besoldungskosten (Lehrerbesoldungskosten für subventionsberechtigten Unterricht einschliesslich Entschädigungen für Mitglieder von Schulleitungen und Kosten für die Besoldung der Kindergärtnerinnen sowie Besoldungsersatzaufwendungen) sind von den Einwohnergemeinden unter Beteiligung des Kantons aufzubringen. In Schulkreisen jeder Rechtsform sind diese Kosten auf Kreisgemeinden nach den Einwohnerzahlen aufzuteilen.
+
+###### § 4\* Gesamtanteil des Staates
+
+<sup>1</sup> Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden beträgt 43.75 %.\*
+
+<sup>2</sup> Die staatlichen Anteile an den Lehrerbesoldungskosten der einzelnen Gemeinden werden nach einem Verteilungsschlüssel berechnet.
+
+<sup>3</sup> An die subventionsberechtigten Kosten der Musikschulen wird den Gemeinden der gleiche prozentuale Anteil wie an die Besoldungskosten der Lehrkräfte der Volksschule ausgerichtet.\*
+
+###### § 5\* Staatlicher Anteil an Besoldungskosten der Einwohnergemeinden
+
+<sup>1</sup> Die Höhe des staatlichen Anteils an den Besoldungskosten der einzelnen Einwohnergemeinden bewegt sich im Rahmen von 15 bis 90% (einschliesslich allfälliger Bundesbeiträge).
+
+###### § 6\* Verteilungsschlüssel und Klassifikation
+
+<sup>1</sup> Der Verteilungsschlüssel für die Klassifikation der Einwohnergemeinden zur Berechnung des staatlichen Anteils an den Besoldungskosten wird vom Kantonsrat festgelegt. Dabei sind die Besoldungskosten und das Staatssteueraufkommen der Einwohnergemeinden zu berücksichtigen.
+
+<sup>2</sup> Der Regierungsrat stellt nach Massgabe des Verteilungsschlüssels jedes Jahr die Klassifikation der Einwohnergemeinden fest.
+
+# 3. Grundbesoldungen und zusätzliche Entschädigungen
+
+###### § 7\* Kompetenzen des Regierungsrates 1. Volksschulen
+
+<sup>1</sup> Der Regierungsrat regelt für die Lehrer an der Volksschule:
+
+- a) die Besoldungen;
+- b) die Ausrichtung von Dienstalters-, Sozial- und Teuerungszulagen;
+- c) das wöchentliche Unterrichtspensum;
+- d) die Entschädigung für Zusatzstunden;
+- e) alle übrigen Entschädigungen;
+- f) den Besoldungsanspruch bei Militär-, Zivilschutz- und Ersatzdienstleistungen und
+- g) die berufliche Alters-, Invaliden- und Hinterlassenenvorsorge gleich wie für das Staatspersonal.
+
+###### § 7<sup>bis</sup>\* 2. Kindergärten
+
+<sup>1</sup> Der Regierungsrat erlässt Bestimmungen über die Besoldungen der Kindergärtnerinnen.
+
+###### § 7<sup>ter</sup>\* Weitere Kompetenzen des Regierungsrates\*
+
+<sup>1</sup> Der Regierungsrat ordnet:
+
+- a) die staatlichen Zulagen für Lehrkräfte an Bergschulen;
+- b)\* Urlaub und Reduktion des Unterrichtspensums eines Lehrers;
+- c) die Entschädigungen für Stellvertretungen;
+- d) die Besoldung der Lehrer ohne entsprechenden Lehrausweis;
+- e) die Besoldung für Lehrer mit besonderem Unterricht und besonderen Funktionen;
+- f) die Voraussetzungen für die Ausrichtung einer Wegentschädigung;
+- g) den Beginn und das Ende des Besoldungsanspruches sowie das Verfahren über die Auszahlung;
+- h) den Besoldungsanspruch der Lehrerinnen bei Niederkunft;
+- i)\* die Entschädigung für Schulleiter.
+
+###### § 7<sup>quater</sup>\* Gesamtarbeitsverträge
+
+<sup>1</sup> Die Vorschriften über den Gesamtarbeitsvertrag nach dem Gesetz über das Staatspersonal vom 27. September 1992[^1] sowie § 54 des Gesetzes über das Staatspersonal vom 27. September 1992[^2] sind auch auf die Volksschulen und die Kindergärten anwendbar.
+
+<sup>2</sup> Der Verband der Solothurner Einwohnergemeinden ist in die Verhandlungen über den Abschluss und die Änderung des Gesamtarbeitsvertrages einzubeziehen. Er ist berechtigt, zu Verhandlungsergebnissen Stellung zu nehmen.\*
+
+###### § 8\* Vorberatung von Besoldungsfragen
+
+<sup>1</sup> Zur Vorberatung von Besoldungsfragen grundsätzlicher Art ist die in § 40 Absatz 2 des Gesetzes über das Staatspersonal vom 23. November 1941[^3] geschaffene ausserparlamentarische Kommission zuständig.
+
+###### § 8<sup>bis</sup>\* …
+
+###### § 9\* …
+
+###### § 10\* …
+
+###### § 11\* …
+
+###### § 12\* …
+
+###### § 13\* …
+
+###### § 14\* …
+
+# 4. Fürsorge bei Krankheit und Unfall\*
+
+###### § 15\* Lohnfortzahlung und Krankentaggeld
+
+<sup>1</sup> Der Anspruch auf Lohnfortzahlung bei Krankheit und Unfall sowie der Anspruch auf Krankentaggelder nach Ablauf der Lohnfortzahlung richtet sich nach der Gesetzgebung über das Staatspersonal. Die Finanzierung der nach Ablauf der Lohnfortzahlung ausgerichteten Krankentaggelder und der diesbezüglichen Verwaltungskosten sowie die Aufteilung des entsprechenden Anteils der Arbeitgeber auf den Kanton und die Einwohnergemeinden richtet sich nach § 47 Absatz 3 des Gesetzes über das Staatspersonal. Die Einwohnergemeinden sind verpflichtet, sich der vom Regierungsrat gewählten Versicherung anzuschliessen.
+
+###### § 16\* Abtretung von Versicherungs- und Ersatzansprüchen
+
+<sup>1</sup> Im Umfang der krankheits- oder unfallbedingten Fortzahlung der Besoldung durch die Schulgemeinden (§ 47 Absatz 1 des Gesetzes über das Staatspersonal) gehen die Ansprüche der Lehrkraft gegenüber einer staatlichen Sozialversicherung, einer von der Schulgemeinde mitfinanzierten Kranken- oder Unfallversicherung sowie gegenüber haftpflichtigen Dritten auf die Schulgemeinde über.
+
+###### § 17\* …
+
+# 5. Anrechnung von Schuldienst und Dienstjahren
+
+###### § 18 Anrechnung von Schuldienst
+
+<sup>1</sup> Für die Besoldung wird folgender Schuldienst angerechnet:
+
+- a)\* Schuldienst an andern Schulen, auch ausserkantonalen, in der Regel vom Zeitpunkt an, da ein Lehrer die solothurnische Lehrberechtigung erworben hat.
+- b)\* Stellvertretungen an einer öffentlichen solothurnischen Schule sowie die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
+
+<sup>2</sup> Im Einzelfalle entscheidet das Departement für Bildung und Kultur[^4] unter Würdigung der Verhältnisse.
+
+###### § 19 Berechnung der Dienstjahre
+
+<sup>1</sup> Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr und mehr gilt als ein ganzes Dienstjahr.
+
+<sup>2</sup> …\*
+
+###### § 20\* …
+
+###### § 21\* …
+
+# 6. Versicherungen und Arbeitgeberbeiträge
+
+###### § 22\* Pensionskasse
+
+<sup>1</sup> Für die Berechnung der bei der Staatlichen Pensionskasse versicherbaren Jahresbesoldungen sind die maximalen Grundbesoldungen nach § 7 massgebend.
+
+<sup>2</sup> Gemeinde- und Kreiszulagen nach § 11 können durch die Schulgemeinden bei der Staatlichen Pensionskasse oder bei einer andern Kasse versichert werden.
+
+<sup>3</sup> Die Schulgemeinden erbringen die Arbeitgeberbeiträge.
+
+###### § 23\* Beiträge an AHV, IV, ALV, EO und FAK
+
+<sup>1</sup> Die Arbeitgeberbeiträge für Alters- und Hinterlassenenversicherung, Invalidenversicherung, Arbeitslosenversicherung, Erwerbsausfallentschädigungen an Wehrpflichtige sowie die kantonale Familienausgleichskasse werden von den Schulgemeinden erbracht.
+
+# 7. Nebenbeschäftigungen
+
+###### § 24\* Verweis auf die Staatspersonalgesetzgebung
+
+<sup>1</sup> Die Nebenbeschäftigungen richten sich nach der Gesetzgebung über das Staatspersonal. Vorbehalten bleibt Absatz 2.
+
+<sup>2</sup> Über die Zulässigkeit von Nebenbeschäftigungen entscheidet die Aufsichtsbehörde nach Massgabe von Absatz 1.
+
+###### § 25\* …
+
+###### § 26\* …
+
+# 8. Übergangs- und Schlussbestimmungen
+
+###### § 27\* …
+
+###### § 28\* …
+
+###### § 29\* Besitzstand, Besoldungsanpassungen
+
+<sup>1</sup> Besitzstand und Besoldungsanpassungen richten sich nach der Gesetzgebung über das Staatspersonal.
+
+###### § 30\* Unzulässigkeit höherer Besoldungen
+
+<sup>1</sup> Staatsbeiträge aufgrund dieses Gesetzes oder des Volksschulgesetzes werden nur gewährt, wenn die zulässigen Höchstansätze der Besoldungen und zusätzlichen Entschädigungen nicht überschritten werden.
+
+###### § 31\* …
+
+###### § 32\* …
+
+###### § 33 Aufhebung alten Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes fallen alle anderslautenden Bestimmungen dahin. Insbesondere treten ausser Kraft:[^5]
+
+###### § 34 Änderung bestehender Bezeichnungen
+
+<sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
+
+###### § 35 Inkrafttreten des Gesetzes
+
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk am 1. Januar 1964 in Kraft. Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+###### § 36\* Übergangsbestimmung der Teilrevision vom 24. April 2005.; Absenkung Beitragssatz
+
+<sup>1</sup> Der Anteil des Staates an den gesamten Besoldungskosten aller Einwohnergemeinden wird bis zum Jahr 2010 stufenweise im Verhältnis der tatsächlich anfallenden Kantonsbeiträge an die Besoldungskosten der kommunalen Schulleitungen gemäss § 3 auf den in § 4 Absatz 1 festgelegten Prozentwert abgesenkt.
+
+GS 82, 461
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 08.12.1963 | 01.01.1964 | Erlass | Erstfassung | GS 82, 461 |
+| 07.06.1970 | 01.01.1970 | § 31 | aufgehoben | - |
+| 02.12.1973 | 01.01.1974 | § 30 | totalrevidiert | - |
+| 26.09.1982 | 01.01.1983 | § 5 | totalrevidiert | - |
+| 26.09.1982 | 01.01.1983 | § 22 | totalrevidiert | - |
+| 26.09.1982 | 01.01.1983 | § 23 | totalrevidiert | - |
+| 23.09.1990 | 01.08.1991 | Erlasstitel | geändert | - |
+| 23.09.1990 | 01.08.1991 | § 2 Abs. 2 | geändert | - |
+| 23.09.1990 | 01.08.1991 | § 4 | totalrevidiert | - |
+| 23.09.1990 | 01.08.1991 | § 6 | totalrevidiert | - |
+| 23.09.1990 | 01.08.1991 | § 7<sup>ter</sup> | eingefügt | - |
+| 23.09.1990 | 01.08.1991 | § 8 | totalrevidiert | - |
+| 23.09.1990 | 01.08.1991 | § 8<sup>bis</sup> | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 9 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 10 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 11 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 12 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 13 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 14 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 20 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 21 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 25 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 26 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 27 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 28 | aufgehoben | - |
+| 23.09.1990 | 01.08.1991 | § 32 | aufgehoben | - |
+| 07.06.1998 | 01.08.1998 | § 4 Abs. 3 | geändert | - |
+| 08.11.2000 | 01.08.2001 | § 16 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 17 | aufgehoben | - |
+| 08.11.2000 | 01.08.2001 | § 24 | totalrevidiert | - |
+| 08.11.2000 | 01.08.2001 | § 29 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2005 | § 7 | totalrevidiert | - |
+| 21.02.2001 | 01.01.2005 | § 7<sup>bis</sup> | totalrevidiert | - |
+| 21.02.2001 | 01.01.2005 | § 7<sup>ter</sup> | Sachüberschrift geändert | - |
+| 21.02.2001 | 01.01.2005 | § 7<sup>ter</sup> Abs. 1, b) | geändert | - |
+| 21.02.2001 | 01.07.2002 | § 7<sup>quater</sup> | eingefügt | - |
+| 23.06.2004 | 01.01.2005 | § 7<sup>quater</sup> Abs. 2 | eingefügt | - |
+| 23.06.2004 | 01.01.2005 | Titel 4. | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 15 | totalrevidiert | - |
+| 23.06.2004 | 01.01.2005 | § 18 Abs. 1, a) | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 18 Abs. 1, b) | geändert | - |
+| 23.06.2004 | 01.01.2005 | § 19 Abs. 2 | aufgehoben | - |
+| 24.04.2005 | 01.08.2006 | § 1 | totalrevidiert | - |
+| 24.04.2005 | 01.08.2006 | § 3 | totalrevidiert | - |
+| 24.04.2005 | 01.08.2006 | § 4 Abs. 1 | geändert | - |
+| 24.04.2005 | 01.08.2006 | § 7<sup>ter</sup> Abs. 1, i) | eingefügt | - |
+| 24.04.2005 | 01.08.2006 | § 36 | eingefügt | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.12.1963 | 01.01.1964 | Erstfassung | GS 82, 461 |
+| Erlasstitel | 23.09.1990 | 01.08.1991 | geändert | - |
+| § 1 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 2 Abs. 2 | 23.09.1990 | 01.08.1991 | geändert | - |
+| § 3 | 24.04.2005 | 01.08.2006 | totalrevidiert | - |
+| § 4 | 23.09.1990 | 01.08.1991 | totalrevidiert | - |
+| § 4 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
+| § 4 Abs. 3 | 07.06.1998 | 01.08.1998 | geändert | - |
+| § 5 | 26.09.1982 | 01.01.1983 | totalrevidiert | - |
+| § 6 | 23.09.1990 | 01.08.1991 | totalrevidiert | - |
+| § 7 | 21.02.2001 | 01.01.2005 | totalrevidiert | - |
+| § 7<sup>bis</sup> | 21.02.2001 | 01.01.2005 | totalrevidiert | - |
+| § 7<sup>ter</sup> | 23.09.1990 | 01.08.1991 | eingefügt | - |
+| § 7<sup>ter</sup> | 21.02.2001 | 01.01.2005 | Sachüberschrift geändert | - |
+| § 7<sup>ter</sup> Abs. 1, b) | 21.02.2001 | 01.01.2005 | geändert | - |
+| § 7<sup>ter</sup> Abs. 1, i) | 24.04.2005 | 01.08.2006 | eingefügt | - |
+| § 7<sup>quater</sup> | 21.02.2001 | 01.07.2002 | eingefügt | - |
+| § 7<sup>quater</sup> Abs. 2 | 23.06.2004 | 01.01.2005 | eingefügt | - |
+| § 8 | 23.09.1990 | 01.08.1991 | totalrevidiert | - |
+| § 8<sup>bis</sup> | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 9 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 10 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 11 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 12 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 13 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 14 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| Titel 4. | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 15 | 23.06.2004 | 01.01.2005 | totalrevidiert | - |
+| § 16 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 17 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
+| § 18 Abs. 1, a) | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 18 Abs. 1, b) | 23.06.2004 | 01.01.2005 | geändert | - |
+| § 19 Abs. 2 | 23.06.2004 | 01.01.2005 | aufgehoben | - |
+| § 20 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 21 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 22 | 26.09.1982 | 01.01.1983 | totalrevidiert | - |
+| § 23 | 26.09.1982 | 01.01.1983 | totalrevidiert | - |
+| § 24 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 25 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 26 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 27 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 28 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 29 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 30 | 02.12.1973 | 01.01.1974 | totalrevidiert | - |
+| § 31 | 07.06.1970 | 01.01.1970 | aufgehoben | - |
+| § 32 | 23.09.1990 | 01.08.1991 | aufgehoben | - |
+| § 36 | 24.04.2005 | 01.08.2006 | eingefügt | - |
+
+[^1]: BGS 126.1.
+[^2]: BGS 126.1.
+[^3]: BGS 126.1.
+[^4]: Neue Departementsbezeichnung ab 1. August 2000.
+[^5]: Diese Bestimmung ist vollzogen, die aufgelisteten Gesetze sind aufgehoben.
