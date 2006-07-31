@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Ordinanza del 22 dicembre 2004 concernente gli elementi di protezione industriale e gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20050201-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente gli elementi di protezione industriale
 e gli elementi mobili applicabili all’importazione
 di prodotti agricoli trasformati
-del 22 dicembre 2004 (Stato 1° febbraio 2005)
+del 22 dicembre 2004 (Stato 18 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -50,6 +50,7 @@ Calcolo degli elementi mobili per importazioni in regime
 preferenziale da Paesi membri dell’UE
 
 1 Per le importazioni in regime preferenziale da Paesi membri dell’UE, l’elemento
+
 mobile viene stabilito in conformità delle disposizioni contenute nella tabella IV del
 protocollo n. 2 del 26 ottobre 20042 concernente determinati prodotti agricoli trasformati.
 2 Qualora l’evoluzione dei prezzi determinasse notevoli scarti rispetto alle differenze
@@ -61,7 +62,7 @@ RU 2005 523
 1
 RS 632.111.72
 2
-RS 0.632.401.2; FF 2004 5601
+RS 0.632.401.2
 
 1
 
@@ -117,17 +118,17 @@ La presente ordinanza entra in vigore il 1° febbraio 2005.5
 
 2
 
-RS 632.10 allegato
+RS 632.10, Allegato
 [RU 1995 4798 5214 5692, 1998 1592 art. 2, 1999 303 n. I 7 314 art. 3 1514 art. 2 1517
 n. II 1653 1710 3579 n. II, 2001 2091 all. n. 8]
-Il D sull’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
+Il D d’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
 
 Elementi di protezione industriale
 ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 
 632.111.722
 
-Allegato
+Allegato6
 (art. 2 e 5 cpv. 1)
 
 Fr. per
@@ -160,7 +161,8 @@ lordi
 1704.1030
 1704.9010
 1704.9020
-1704.9031
+
+6
 
 10.—
 10.—
@@ -186,7 +188,6 @@ lordi
 41.—
 41.—
 41.—
-53.—
 53.—
 53.—
 
@@ -279,7 +280,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 40
 20
 21
-16
 
 80
 80
@@ -296,7 +296,8 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 52
 45
 53
-40
+
+Aggiornato dal n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2861).
 
 3
 
@@ -306,6 +307,7 @@ Fr. per
 100 kg
 lordi
 
+1704.9031
 1704.9032
 1704.9041
 1704.9042
@@ -341,6 +343,7 @@ lordi
 
 4
 
+53.—
 1.—
 53.—
 53.—
@@ -415,12 +418,14 @@ Tariffa doganale svizzera
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
 16
+16
 24
 56
 72
 61
 61
 
+40
 10
 80
 60
@@ -850,7 +855,7 @@ Tariffa doganale svizzera
 Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
 
 55
-75
+90
 60
 60
 60
@@ -1222,14 +1227,14 @@ lordi
 2004.9043
 2005.2011
 2005.2012
+2007.1000
+2007.9120
+2007.9921
+2007.9929
 2008.1110
 2008.9998
 2101.1211
 2101.1291
-2101.1299
-2101.2011
-2101.2091
-2101.2099
 
 8
 
@@ -1258,12 +1263,12 @@ lordi
 10.—
 10.—
 10.—
-44.—
+10.—
+10.—
+10.—
 10.—
 44.—
-44.—
-44.—
-44.—
+10.—
 44.—
 44.—
 
@@ -1380,27 +1385,30 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 2
 
 2
-25
 
+10
+50
+50
+50
+25
 100
 20
 10
-6
-20
-10
-6
 
 45
 35
-5
-55
-35
-5
 
 15
 10
-10
 
+Fr. per
+100 kg
+lordi
+
+2101.1299
+2101.2011
+2101.2091
+2101.2099
 2104.2000
 2105.0010
 2105.0020
@@ -1430,17 +1438,11 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 2106.9073
 2106.9074
 2106.9075
-2106.9076
-2106.9094
-2106.9095
-2106.9096
 
-Fr. per
-100 kg
-lordi
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
+44.—
+44.—
+44.—
+44.—
 2.—
 10.—
 10.—
@@ -1470,44 +1472,6 @@ Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto fin
 44.—
 44.—
 44.—
-44.—
-44.—
-44.—
-44.—
-
-5
-
-10
-
-40
-
-12
-
-10
-10
-10
-10
-10
-10
-10
-10
-
-19
-14
-11
-7
-
-20
-20
-20
-20
-20
-20
-20
-10
-75
-55
-45
 
 Grasso vegetale
 
@@ -1550,6 +1514,54 @@ Elemento di protezione industriale
 Elementi di protezione industriale
 ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 
+Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
+
+6
+20
+10
+6
+
+5
+55
+35
+5
+
+10
+
+5
+
+10
+
+40
+
+12
+
+10
+10
+10
+10
+10
+10
+10
+10
+
+19
+14
+11
+7
+
+20
+20
+20
+20
+20
+20
+20
+10
+75
+55
+45
+
 3
 
 13
@@ -1583,10 +1595,6 @@ ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 15
 15
 10
-10
-5
-
-40
 
 5
 
@@ -1603,9 +1611,6 @@ ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 
 25
 25
-35
-35
-60
 35
 
 6
@@ -1621,9 +1626,6 @@ ed elementi mobili applicabili all'importazione di prodotti agricoli trasformati
 32
 18
 10
-5
-
-20
 
 9
 
@@ -1633,6 +1635,10 @@ Fr. per
 100 kg
 lordi
 
+2106.9076
+2106.9094
+2106.9095
+2106.9096
 2905.4300
 3501.1010
 3501.1090
@@ -1641,19 +1647,15 @@ lordi
 
 10
 
+44.—
+44.—
+44.—
+44.—
 1.50
 1.—
 1.—
 1.—
 1.—
-
-Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
-
-300
-301
-301
-301
-301
 
 Grasso vegetale
 
@@ -1692,3 +1694,23 @@ doganale
 svizzera
 
 Tariffa doganale svizzera
+
+Quantità di prodotti di base in chilogrammi per 100 kg di peso del prodotto finito
+
+10
+5
+
+35
+60
+35
+
+40
+
+5
+
+20
+300
+301
+301
+301
+301
