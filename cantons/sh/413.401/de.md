@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "413.401"
 title: "Verordnung des Erziehungsrates über Aufnahme, Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelschule (DMS)"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/73522/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/73524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14552"
 format: "pdf"
 ---
@@ -121,9 +121,9 @@ Prüfungsfächer und Prüfungsstoff
 1 Die Aufnahmeprüfung erstreckt sich auf die Promotionsfächer der ersten Klasse. Verlangt wird die Beherrschung des Lehrstoffes der ersten
 
 Klasse der Diplommittelschule.
-2 In Deutsch, der 2. Landesprache (Französisch oder Italienisch) und der 3. Sprache (Englisch oder Italienisch oder Französisch) und
+2 In Deutsch, der 2. Landessprache (Französisch) und der 3. Sprache (Englisch) und Mathematik wird schriftlich geprüft; in den übrigen Fächern
+kann schriftlich oder mündlich geprüft werden. 2)
 
-Mathematik wird schriftlich geprüft; in den übrigen Fächern kann schriftlich oder mündlich geprüft werden.
 § 15
 Vorbereitung und Durchführung
 
@@ -196,17 +196,20 @@ Promotions-fächer
 Die Promotionsfächer sind:
 1.
 
-in der 1. Klasse: Deutsch, 2. Landesprache, 3. Sprache, Geschichte, Geographie, Wirtschaft und Recht, Mathematik, Biologie, Chemie,
-Physik, Bildnerisches Gestalten, Musik, Sport inkl. Gymnastik und Tanz.
+in der 1. Klasse: Deutsch, Französisch, Englisch, Geschichte, Geographie, Wirtschaft und Recht, Mathematik, Biologie, Chemie, Physik,
+Bildnerisches Gestalten, Musik, Sport inkl. Gymnastik und Tanz. 2)
 
 2. in der 2. Klasse:
-a) unabhängig vom Berufsfeld: Deutsch, 2. Landesprache, 3. Sprache, Geschichte, Staatskunde, Geographie, Psychologie/Pädagogik,
-Mathematik, Biologie, Sport inkl. Gymnastik und Tanz;
+a)
+
+unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Geschichte, Staatskunde, Geographie, Psychologie/Pädagogik,
+Mathematik, Biologie, Sport inkl. Gymnastik und Tanz; 2)
+
 b) Berufsfeld Gesundheit: Chemie, Physik, Bildnerisches Gestalten oder Musik;
 c) Berufsfeld Erziehung: Chemie oder Physik, Bildnerisches Gestalten, Musik;
 d) Berufsfeld Soziales: Chemie oder Physik, Bildnerisches Gestalten oder Musik, Wirtschaft und Recht.
 3. in der 3. Klasse:
-a) unabhängig vom Berufsfeld: Deutsch, 2. Landesprache, 3. Sprache, Mathematik, Sport inkl. Gymnastik und Tanz;
+a) unabhängig vom Berufsfeld: Deutsch, Französisch, Englisch, Mathematik, Sport inkl. Gymnastik und Tanz; 2)
 b) Berufsfeld Gesundheit: Geschichte oder Geographie oder Rechtskunde, Philosophie/Ethik, Biologie, Chemie, Bildnerisches Gestalten
 oder Musik;
 c)
@@ -480,3 +483,5 @@ Zeugnisse und Promotion sowie die Diplomprüfung der Schüler der Diplommittelsc
 Fussnoten:
 Amtsblatt 2002, S. 797
 1) Amtsblatt 2002, S. 797.
+2) Fassung gemäss ERB vom 25. Januar 2006, in Kraft getreten am 1. August
+2006 (Amtsblatt 2006, S. 144).
