@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.21"
 title: "Verordnung über die Kantonsschule"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/67935/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/67937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13241"
 format: "pdf"
 ---
@@ -69,103 +69,22 @@ Der Regierungsrat legt die Mindestschülerzahl zur Führung eines Schwerpunktfac
 
 II. Zuständigkeit
 Art. 49
-
-Regierungsrat
-
-Dem Regierungsrat obliegen:
-a. die Wahl bzw. Anstellung:
-der Kantonsschulkommission,
-
-Verordnung über die Kantonsschule
-
-414.21
-
-der Maturitätsprüfungskommission und ihres Präsidiums,
-des Rektors;
-b. der Erlass des Reglements über die Maturitätsprüfungen;
-c. der Erlass von Ausführungsbestimmungen über das Arbeitsverhältnis der
-Lehrer.
 Art. 510
 
-Art. 6
-
-Erziehungsdepartement
-
-Dem Erziehungsdepartement obliegen:
-a. die Bezeichnung der obligatorischen Lehrmittel auf Vorschlag des
-Rektors,
-b. die Bezeichnung der obligatorischen und die Genehmigung der
-beitragsberechtigten freiwilligen Lehrerfortbildungskurse,
-c. die Festlegung des Schuljahres und der Schulferien nach Anhören des
-Rektorats,
-d. die Festlegung von Form und Inhalt der Schulzeugnisse,
-e. die Genehmigung der Schulordnung sowie des Pflichtenheftes des
-Rektors, des Prorektors, der Inspektoren und weiterer Aufgabenträger,
-f. die Planung und Koordination im schulischen Bereich sowie die
-Zusammenarbeit mit den anderen kantonalen Stellen und Kantonen,11
-g. das Inkasso des Schulgeldes für die externen Schüler,
-h. die Bewilligung der Intensivfortbildung für die Lehrpersonen,12
-i. die Bewilligung der ausnahmsweisen Fortsetzung des Lehrauftragsverhältnisses nach Ablauf von vier Jahren.13
-Art. 7
-
-Kantonsschulkommission
-a. Bestand
-
-1
-Die Aufsichtskommission für die Kantonsschule (Kantonsschulkommission)
-besteht aus fünf bis sieben Mitgliedern. Den Vorsitz führt der Vorsteher des
-Erziehungsdepartementes.14
-2
-
-Der Rektor, der Prorektor und der Departementssekretär des Erziehungsdepartementes nehmen an den Sitzungen der Kantonsschulkommission mit
-beratender Stimme teil.
-3
-
-Das Departementssekretariat erledigt die administrativen Arbeiten der
-Kantonsschulkommission.15
-Art. 8
-
-b. Aufgaben
-
-1
-
-Der Kantonsschulkommission obliegt die Aufsicht über die Schulführung
-und den Unterricht an der Kantonsschule.
-2
-
-Ihr obliegen insbesondere:16
-a. ...17
-b. die Festlegung der Anzahl Abteilungen pro Klasse,
-c. die Festlegung der Unterrichtsfächer, soweit sie nicht anderweitig
-festgelegt werden, sowie der Erlass der Stundentafeln und der
-Lehrpläne,18
-d. die Festlegung der Dauer der Unterrichtsstunden,
-e. ...19
-f. die Organisation der Schulinspektion für die fachliche und methodischdidaktische Aufsicht über den Unterricht sowie die Beratung der
-Lehrpersonen,
-
 Verordnung über die Kantonsschule
 
 414.21
 
-g. ...20
-h. ...21
-i. der Erlass der Promotionsordnung,
-k. der Erlass der Schulordnung,22
-l. die Behandlung von Beschwerden gegen Verfügungen des Rektors und
-von Lehrern,
-m. die Genehmigung der Statuten der Schülerorganisation (Schülerrat),
-n. die Erledigung weiterer, ihr in dieser Verordnung übertragener Aufgaben.
-3
-
-Sie ist berechtigt, jederzeit dem Unterricht beizuwohnen.
+Art. 611
+Art. 712
+Art. 813
 
 Art. 9
-1
 
 Maturitätsprüfungskommission
 a. Bestand
 
+1
 Die kantonale
 Mitgliedern.
 2
@@ -201,28 +120,28 @@ Art. 11
 Rektor
 
 1
-
 Dem Rektor obliegt die Leitung der Kantonsschule. Er trägt die
 Gesamtverantwortung für die Schulführung und vertritt die Schule nach
 aussen. Er ist die den Lehrern vorgesetzte Instanz, hat aber deren
 methodische Lehrfreiheit zu achten.
 2
+
 Der Rektor trifft alle Massnahmen und Entscheide, für die kein anderes
 Organ ausdrücklich als zuständig erklärt ist. Er hat insbesondere folgende
 Aufgaben:
 a. die Zuteilung der Stunden, Klassen und Fächer an die Lehrer,
 b. den Erlass des Stundenplanes,
 c. den Entscheid über die Durchführung der Wahlpflichtfächer, Freifächer
-und Stützkurse im einzelnen,23
+und Stützkurse im einzelnen,14
 d. die Einreichung der Liste der obligatorischen Lehrmittel an das
-Erziehungsdepartement,24
+Erziehungsdepartement,15
 e. die Überwachung des Unterrichts,
 f. die Organisation der Eltern- und Schülerberatung,
 g. die Genehmigung von Schulanlässen,
 h. die Anstellung der Stellvertreter im Einvernehmen mit dem
-Erziehungsdepartement,25
+Erziehungsdepartement,16
 i. die Begutachtung der Gesuche für die obligatorische und freiwillige
-Lehrerfortbildung zuhanden des Erziehungsdepartementes,26
+Lehrerfortbildung zuhanden des Erziehungsdepartementes,17
 k. die Verhängung von Disziplinarmassnahmen, soweit nicht die Lehrer
 zuständig sind,
 l. die Erstellung des Jahresberichtes.
@@ -240,7 +159,7 @@ Belangen der Schulführung. Es können ihm Teilaufgaben des Rektors
 übertragen werden.
 
 III. Schüler
-Art. 1327
+Art. 1318
 
 Aufnahme von Schülern
 
@@ -258,7 +177,7 @@ Primatklasse. Ein späterer Einstieg in höhere Klassen ist möglich.
 2
 
 Schüler aus dem Kanton werden in die Kantonsschule aufgenommen,
-wenn sie die Aufnahmebedingungen erfüllen.28
+wenn sie die Aufnahmebedingungen erfüllen.19
 3
 
 Schüler aus andern Kantonen unterliegen grundsätzlich dem gleichen
@@ -274,21 +193,21 @@ Das Schulgeld ist nach folgender Regelung zu entrichten:
 a. es beträgt Fr. 1 000.– für Schüler, deren unterstützungspflichtige Eltern
 zivilrechtlichen Wohnsitz im Kanton haben;
 b. es wird für Schüler, deren Eltern keinen zivilrechtlichen Wohnsitz im
-Kanton haben, vom Regierungsrat festgelegt.29
+Kanton haben, vom Regierungsrat festgelegt.20
 2
 
-...30
+...21
 
 3
 
 Das Schulgeld ist für das laufende Schuljahr Ende Oktober fällig und ist
 jeweils für ein volles Semester zu entrichten, auch wenn ein vorzeitiger
-Austritt oder ein späterer Eintritt erfolgt.31
+Austritt oder ein späterer Eintritt erfolgt.22
 4
 
 Die Kosten für den freiwilligen Musikunterricht, für Studienwochen und
-ähnliche Veranstaltungen der Schule sowie für besondere Verbrauchsmaterialien werden dem Schüler gesondert in Rechnung gestellt.32
-Art. 1633
+ähnliche Veranstaltungen der Schule sowie für besondere Verbrauchsmaterialien werden dem Schüler gesondert in Rechnung gestellt.23
+Art. 1624
 
 Erlass und Ermässigung des Schulgeldes
 
@@ -324,7 +243,7 @@ Schulbesuch
 
 Die Schüler haben den obligatorischen Unterricht, die von ihnen belegten
 Wahlpflicht- und Freifächer, die Studienwochen und die übrigen vom Rektor
-als obligatorisch erklärten Veranstaltungen der Schule zu besuchen.34
+als obligatorisch erklärten Veranstaltungen der Schule zu besuchen.25
 2
 Absenzen, Befreiung vom Unterricht und Urlaub werden im übrigen in der
 Schulordnung geregelt.
@@ -393,8 +312,8 @@ des Verstosses und der Urteilsfähigkeit des Schülers angemessen zu sein.
 3
 
 Folgende Disziplinarmassnahmen können ergriffen werden:
-a. zusätzliche Arbeit, nötigenfalls unter Mitteilung an den Rektor,35
-b. ...36
+a. zusätzliche Arbeit, nötigenfalls unter Mitteilung an den Rektor,26
+b. ...27
 c. schlechte Verhaltensnote im Zeugnis,
 
 Verordnung über die Kantonsschule
@@ -433,19 +352,19 @@ Rechtsmittel
 1
 Beschwerden gegen Verfügungen von Lehrern oder des Rektors sind an
 die Kantonsschulkommission zu richten. Diese entscheidet in
-Disziplinarfällen endgültig.37
+Disziplinarfällen endgültig.28
 2
 
 Gegen Verfügungen und Entscheide des Erziehungsdepartementes, der
 Kantonsschulkommission und der Maturitätsprüfungskommission kann beim
-Regierungsrat Beschwerde erhoben werden.38
+Regierungsrat Beschwerde erhoben werden.29
 3
 
-Die Beschwerdefrist beträgt in jedem Fall zwanzig Tage.39
+Die Beschwerdefrist beträgt in jedem Fall zwanzig Tage.30
 
 IV. Lehrer
-Art. 26 und 2740
-Art. 2841
+Art. 26 und 2731
+Art. 2832
 
 Beruflicher Auftrag der Lehrpersonen
 
@@ -460,7 +379,7 @@ Der berufliche Auftrag gilt im Grundsatz sowohl für Vollzeit als auch Teilzeit
 arbeitende Lehrpersonen. Mit Teilzeit arbeitenden Lehrpersonen können
 Sonderregelungen vereinbart werden.
 
-Art. 28a42
+Art. 28a33
 
 Auftragsfeld Klasse
 
@@ -489,7 +408,7 @@ Verordnung über die Kantonsschule
 Die Lehrpersonen begleiten die Lernenden, beraten diese bei schulischen
 und persönlichen Fragen und stehen den Erziehungsberechtigten für
 Auskünfte und Beratung zur Verfügung.
-Art. 28b43
+Art. 28b34
 
 Auftragsfeld Schule
 
@@ -509,7 +428,7 @@ vertreten die Schule bei Bedarf nach aussen.
 Lehrpersonen, die im Interesse der Gesamtschule grössere zusätzliche
 Aufträge übernehmen (Projektleitung, Leitung der Bibliothek oder Mediothek
 oder ähnliche Aufgaben), können entlastet oder entschädigt werden.
-Art. 28c44
+Art. 28c35
 
 Auftragsfeld Lehrperson
 
@@ -526,7 +445,7 @@ Sie bilden sich weiter, um persönlich, fachlich, pädagogisch und didaktisch
 den Anforderungen professionell begegnen zu können. Die persönliche und
 berufliche Fortbildung erfolgt insbesondere durch Selbststudium, durch den
 Besuch schulinterner und -externer Veranstaltungen, durch Intensivfortbildung und allenfalls durch freiwillige Beurlaubung.
-Art. 28d45
+Art. 28d36
 
 Zusammenarbeit
 
@@ -547,26 +466,26 @@ Fortbildung
 1
 
 Die Fort- und Weiterbildung findet in der Regel in der unterrichtsfreien Zeit
-statt.46
+statt.37
 2
 
 Das Erziehungsdepartement kann den Besuch bestimmter Fortbildungskurse obligatorisch erklären, und zwar auch ausserhalb der Unterrichtszeiten
 und während der Schulferien. Für obligatorische Kurse trägt der Kanton die
-Kurskosten.47
+Kurskosten.38
 3
 
 Lehrer, die einen freiwilligen Fortbildungskurs besuchen wollen, haben
 mindestens einen Monat vor Kursbeginn unter Bezeichnung des Kurses und
 der voraussehbaren Kosten über das Rektorat ein Gesuch um Beitragsleistung an das Erziehungsdepartement zu richten. Der Kanton leistet an die
 genehmigten freiwilligen Fortbildungskurse einen Beitrag von zwei Dritteln
-der anrechenbaren Kurskosten.48
+der anrechenbaren Kurskosten.39
 4
 
 Die Spesenentschädigung für Reise, Verpflegung und Unterkunft sowie
-Kursmaterial wird durch das Erziehungsdepartement geregelt.49
+Kursmaterial wird durch das Erziehungsdepartement geregelt.40
 
 Verordnung über die Kantonsschule
-Art. 29a50
+Art. 29a41
 
 414.21
 
@@ -575,7 +494,7 @@ Intensivfortbildung
 1
 
 Das Erziehungsdepartement kann Lehrpersonen, die mindestens zehn
-Jahre unterrichtet haben, eine Intensivfortbildung bewilligen.51
+Jahre unterrichtet haben, eine Intensivfortbildung bewilligen.42
 2
 
 Die Intensivfortbildung dauert in der Regel drei Monate.
@@ -588,7 +507,7 @@ befreit und beziehen das ordentliche Gehalt.
 
 Der Regierungsrat legt die Einzelheiten in Ausführungsbestimmungen fest.
 
-Art. 29b52
+Art. 29b43
 
 Lehrbewilligung
 
@@ -622,7 +541,7 @@ Lehrerkonferenzen
 
 Die Hauptlehrer, Lehrbeauftragten und Stellvertreter bilden die
 Lehrerkonferenz. Die Teilnahme von Mitgliedern des Schülerrates an den
-Lehrerkonferenzen wird in den Statuten der Schülerorganisation geregelt.53
+Lehrerkonferenzen wird in den Statuten der Schülerorganisation geregelt.44
 2
 
 Die Lehrerkonferenz nimmt Stellung zur internen Organisation der Schule
@@ -632,8 +551,10 @@ Lehrpläne, Lehrmittel und Reglemente.
 Die Lehrerkonferenz wird vom Rektor einberufen und geleitet. Ein Drittel
 der Mitglieder kann von sich aus die Einberufung verlangen.
 4
-Lehrer des gleichen Faches treffen sich nach Bedarf in Fachschaftskonferenzen und behandeln besondere Fragen ihres Faches zuhanden der
-Lehrerkonferenz oder des Rektors. Sie organisieren sich selbst.
+Lehrer des gleichen Faches treffen sich nach Bedarf in
+Fachschaftskonferenzen und behandeln besondere Fragen ihres Faches
+zuhanden der Lehrerkonferenz oder des Rektors. Sie organisieren sich
+selbst.
 5
 
 Lehrer der gleichen Klasse treffen sich zur Behandlung besonderer
@@ -673,10 +594,10 @@ Die Schülerzahl einer Klasse beträgt in der Regel auf Dauer höchstens 24.
 
 Über die Anzahl der zu führenden Abteilungen pro Klasse entscheidet die
 Kantonsschulkommission unter Berücksichtigung der erzieherischen,
-schulischen und finanziellen Bedingungen.54
+schulischen und finanziellen Bedingungen.45
 3
 
-...55
+...46
 
 Art. 33
 
@@ -685,13 +606,13 @@ Lehrpläne
 1
 
 Im Lehrplan werden für jedes Fach die Lernziele und die Lerninhalte
-festgelegt.56
+festgelegt.47
 2
 
 Die Lehrpläne der 1. und 2. Klasse der Kantonsschule haben mit jenen der
 Sekundarschule soweit übereinzustimmen, dass ein Übertritt von einem
 Schultyp in den andern gewährleistet ist.
-Art. 33a57
+Art. 33a48
 
 Stundentafeln
 
@@ -707,7 +628,7 @@ einzelne Fächer obligatorische oder zugelassene Hauptlehrmittel.
 2
 
 Die Gebrauchsmittel werden vom Rektor in Absprache mit den Fachlehrern
-bezeichnet.58
+bezeichnet.49
 Art. 35
 
 Religionsunterricht
@@ -719,7 +640,7 @@ Stundenplan eingeräumt.
 2
 
 Die öffentlich-rechtlich anerkannten Kirchen erlassen die Lehrpläne und
-bestimmen die Lehrmittel.59
+bestimmen die Lehrmittel.50
 Art. 36
 
 Zeugnisse
@@ -739,7 +660,7 @@ Die Lehrer haben ein Notenheft zu führen, womit die Entstehung der
 Endnote nachgewiesen werden kann.
 4
 
-...60
+...51
 
 Art. 37
 
@@ -761,8 +682,8 @@ Verordnung über die Kantonsschule
 
 2
 
-Für den Schulgesundheitsdienst wird die Schulgesundheitsverordnung61
-sinngemäss angewendet.62
+Für den Schulgesundheitsdienst wird die Schulgesundheitsverordnung52
+sinngemäss angewendet.53
 Art. 39
 
 Schüler- und Berufsberatung
@@ -783,7 +704,7 @@ Freistellung erfolgt auf Antrag der Kantonsschulkommission durch den
 Regierungsrat.
 4
 Es kann auch ein geeigneter Schülerberater ernannt werden, der nicht der
-Lehrerschaft angehört.63
+Lehrerschaft angehört.54
 
 VI. Schlussbestimmungen
 Art. 40
@@ -793,14 +714,14 @@ Aufhebung bisherigen Rechts
 Die mit dieser Verordnung in Widerspruch stehenden Bestimmungen
 werden aufgehoben, insbesondere:
 a. Die Verordnung über das Schulgeld und die Gebühren an der
-Kantonsschule vom 13. Juli 196764,
+Kantonsschule vom 13. Juli 196755,
 b. der Beschluss des Kantonsrates über die Aufnahmebedingungen an der
-kantonalen Lehranstalt vom 21. April 189265.
+kantonalen Lehranstalt vom 21. April 189256.
 Art. 41
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.66
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.57
 
 1
 
@@ -820,7 +741,6 @@ Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.66
 15
 16
 17
-18
 
 LB XIX, 61; geändert durch Nachtrag vom 4. September 1987, in Kraft seit 15. Oktober
 1987 (LB XX, 68), Nachtrag vom 22. April 1993, in Kraft seit 1. August 1993 (LB XXII,
@@ -830,9 +750,12 @@ Nachtrag vom 25. Juni 1999, in Kraft seit 1. August 1999 (LB XXV, 311), Nachtrag
 25. November 1999, in Kraft seit 1. Januar 2000 (LB XXV, 378), das Gesetz über die
 Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September
 2001, in Kraft seit 1. Januar 2002 (ABl 2001, Anhang: Abstimmungsvorlage vom
-2. Dezember 2001, S. 48), und das Gesetz über das Entlastungsprogramm (GAP) für
-den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. Januar 2005, Art. 15 Abs. 1
-seit 1. August 2005 (ABl 2004, 1486)
+2. Dezember 2001, S. 48), das Gesetz über das Entlastungsprogramm (GAP) für den
+Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. Januar 2005, Art. 15 Abs. 1 seit
+1. August 2005 (ABl 2004, 1486), und die Ausführungsbestimmungen über die
+Kantonsschule (übergangsrechtliche Bestimmungen über die Organe der
+Kantonsschule und die Zuständigkeiten) vom 4. Juli 2006, in Kraft seit 1. August 2006
+(ABl 2006, 1012)
 GDB 101
 GDB 410.1
 Fassung gemäss Nachtrag vom 22. April 1993
@@ -840,21 +763,19 @@ SR 413.11 sowie GDB 414.111
 Eingefügt durch Nachtrag vom 21. Dezember 1995
 Eingefügt durch Nachtrag vom 21. Dezember 1995
 Fassung gemäss Nachtrag vom 21. Dezember 1995
-Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 5.a)
+Aufgehoben durch Art. 3 der AB über die Kantonsschule vom 4. Juli 2006
 Aufgehoben durch Nachtrag vom 22. April 1993
+Aufgehoben durch Art. 3 der AB über die Kantonsschule vom 4. Juli 2006
+Aufgehoben durch Art. 3 der AB über die Kantonsschule vom 4. Juli 2006
+Aufgehoben durch Art. 3 der AB über die Kantonsschule vom 4. Juli 2006
 Geändert durch Nachtrag vom 22. April 1993
-Eingefügt durch Nachtrag vom 25. Juni 1999
-Eingefügt durch Nachtrag vom 25. Juni 1999
 Geändert durch Nachtrag vom 22. April 1993
 Geändert durch Nachtrag vom 22. April 1993
-Fassung von Abs. 2 gemäss Nachtrag vom 22. April 1993
-Aufgehoben durch das Gesetz über das Entlastungsprogramm (GAP) für den
-Staatshaushalt (Ziff. II. 5.b)
-Geändert durch Nachtrag vom 21. Dezember 1995
+Geändert durch Nachtrag vom 22. April 1993
 
 Verordnung über die Kantonsschule
 
+18
 19
 20
 21
@@ -894,26 +815,9 @@ Verordnung über die Kantonsschule
 55
 56
 57
-58
-59
-60
-61
-62
-63
-64
-65
-66
 
 414.21
 
-Aufgehoben durch Nachtrag vom 25. Juni 1999
-Aufgehoben durch Nachtrag vom 25. Juni 1999
-Aufgehoben durch Nachtrag vom 25. Juni 1999
-Geändert durch Nachtrag vom 25. Juni 1999
-Geändert durch Nachtrag vom 22. April 1993
-Geändert durch Nachtrag vom 22. April 1993
-Geändert durch Nachtrag vom 22. April 1993
-Geändert durch Nachtrag vom 22. April 1993
 Fassung gemäss Gesetz über das Entlastungsprogramm (GAP) für den
 Staatshaushalt (Ziff. II. 5.c)
 Geändert durch Nachtrag vom 22. April 1993
