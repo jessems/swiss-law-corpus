@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20031001-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ Verordnung
 
 431.011
 
-vom 30. Juni 1993 (Stand am 21. Oktober 2003)
+vom 30. Juni 1993 (Stand am 18. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Bundesstatistikgesetzes vom 9. Oktober 19921
 (Gesetz),
 verordnet:
-
 Art. 1
 
 Zweck
@@ -115,7 +114,9 @@ Begriffe
 
 1 Statistikproduzenten des Bundes sind die Verwaltungseinheiten der Bundesverwal-
 
-tung (Art. 58 VwOG2 ) oder Teile davon sowie die dem Gesetz teilweise unterstellten Körperschaften, Anstalten und übrigen juristischen Personen, sofern sie statistische Arbeiten durchführen.
+tung (Art. 58 des Verwaltungsorganisationsgesetzes vom 19. Sept. 19782) oder Teile
+davon sowie die dem Gesetz teilweise unterstellten Körperschaften, Anstalten und
+übrigen juristischen Personen, sofern sie statistische Arbeiten durchführen.
 2 Als statistische Arbeiten gelten:
 
 a.
@@ -153,9 +154,9 @@ h.
 die Pflege internationaler Beziehungen betreffend die Koordination und die
 Harmonisierung der Statistiken sowie den Austausch statistischer Informationen.
 
-3 Arbeiten,
+3 Arbeiten, die ausschliesslich der internen administrativen Tätigkeit der Verwal-
 
-die ausschliesslich der internen administrativen Tätigkeit der Verwaltungseinheiten und der übrigen Körperschaften, Anstalten und Privaten dienen und
+tungseinheiten und der übrigen Körperschaften, Anstalten und Privaten dienen und
 deren Resultate keine auf Bundesebene repräsentative Informationen liefern, gelten
 nicht als statistische Arbeiten.
 Art. 4
@@ -172,11 +173,12 @@ benötigten finanziellen und personellen Mittel und über die internationale Zus
 
 2
 
-[AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
-1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 288 Anhang Ziff. 2 510 581 Anhang
-Ziff. 2, 1993 1770, 1995 978 4362 Art. 1, 1996 1486; SR 151.1 Anhang Ziff. 1,
-172.010.18 Art. 1, 172.010.31 Anhang Ziff. 1, 251 Anhang Ziff. 1, 510.10 Anhang Ziff. 2,
-531 Art. 59 Ziff. 2. SR 172.010 Art. 63]
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
+1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1, 288
+Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
+Art. 1 5050 Anhang Ziff. 1, 1996 1486 1498 Anhang Ziff. 1, 546 Anhang Ziff. 1.
+AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
+vom 21. März 1997 (SR 172.010).
 
 Organisation der Bundesstatistik
 
@@ -191,6 +193,7 @@ sicherzustellen.
 möglich die Informationsbedürfnisse der Kantone, der Gemeinden, der Wissenschaft,
 der Privatwirtschaft, der Sozialpartner und der internationalen Organisationen.
 4 Die Statistikproduzenten des Bundes liefern dem Bundesamt Informationen über
+
 Ziel, Inhalt und Art der geplanten statistischen Arbeiten sowie eine Aufstellung der
 vorgesehenen Ressourcen.
 5 Wird eine neue statistische Arbeit, eine grundlegende Änderung oder die Aufhe-
@@ -238,7 +241,8 @@ Schweiz zuhanden des Bundesrates.
 und Experten beiziehen. Rechtsstellung, Amtsdauer und Entschädigung der Mitglieder der Kommission richten sich nach den Vorschriften über die ausserparlamentarischen Kommissionen.
 5 Die Kommission besteht aus höchstens 25 Mitgliedern und tritt in der Regel zwei-
 
-mal im Jahr zusammen. Das Sekretariat der Kommission wird vom Bundesamt geführt.
+mal im Jahr zusammen. Das Sekretariat der Kommission wird vom Bundesamt
+geführt.
 6 Das Eidgenössische Departement des Innern erlässt das Geschäftsreglement.
 
 Art. 6
@@ -292,25 +296,27 @@ Koordination
 
 grundlegenden Änderungen und vor der Aufhebung von statistischen Arbeiten nach
 Artikel 3 Absatz 2 Buchstaben a–c zu konsultieren. Das Bundesamt muss ebenfalls
-vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von administrativen Datensammlungen und Registern des Bundes, welche für die Zwecke
-der Bundesstatistik geeignet sind, konsultiert werden.
+vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von
+administrativen Datensammlungen und Registern des Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, konsultiert werden.
 2 Das Bundesamt berät die Statistikproduzenten des Bundes sowie die regionalen
+
 statistischen Ämter in statistischen Angelegenheiten. Es bietet ihnen eine entsprechende statistische Aus- und Weiterbildung an.
 3 Das Bundesamt kann zwecks Koordination und Harmonisierung der Bundesstati-
 
 stik, nach Anhörung der betroffenen Kreise und im Einvernehmen mit der Statistikkommission, Empfehlungen sowie technische und methodologische Richtlinien über
 die statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c erlassen.
-4 Das Bundesamt erstellt ein Inventar der statistischen Arbeiten nach Artikel 3 Ab-
+4 Das
 
-satz 2 Buchstaben a–c, der administrativen Datensammlungen und Register des
+Bundesamt erstellt ein Inventar der statistischen Arbeiten nach Artikel 3
+Absatz 2 Buchstaben a–c, der administrativen Datensammlungen und Register des
 Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, sowie der Beobachtungs- und Messnetze. Das Inventar wird jährlich nachgeführt.
 
 3
 
 4
 
-[AS 1973 1559, 1989 50; SR 172.056.11 Art. 72 Ziff. 2. SR 172.31 Art. 21 Bst. b]. Siehe
-heute die Verordnung über die Taggelder und Vergütungen der Mitglieder
+[AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b].
+Siehe heute die Verordnung über die Taggelder und Vergütungen der Mitglieder
 ausserparlamentarischer Kommissionen (SR 172.311).
 
 Organisation der Bundesstatistik
@@ -330,9 +336,9 @@ Datenschutz und Datensicherheit
 Gesetzes und der Verordnung vom 30. Juni 19935 über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes
 vom 19. Juni 19926 und der Datenschutzverordnung vom 14. Juni 19937.
 2 Für die Gewährleistung der Datensicherheit gelten neben den Bestimmungen des
+
 Gesetzes auch die der Bundesinformatikverordnung vom 26. September 20038 und
 der Datenschutzverordnung zum Bundesgesetz über den Datenschutz.9
-
 Art. 11
 
 Diffusion
@@ -341,28 +347,34 @@ Diffusion
 
 Ergebnisse und Grundlagen durch geeignete Medien wie Pressemitteilungen, Publikationen, maschinell lesbare Datenträger und Datenbanken. Sie unterhalten nach
 Möglichkeit einen Auskunftsdienst. Zusätzliche Dienstleistungen können gegen Entgelt erbracht werden.
-2 Das Bundesamt stellt nach vorgängiger Vereinbarung seine für die Diffusion not-
+2 Das Bundesamt führt:
 
-wendigen Einrichtungen auch den Statistikproduzenten des Bundes zur Verfügung.
-3 Das Bundesamt führt eine im online-Verkehr zugängliche allgemeine statistische
+a.
 
-Datenbank (STATINF), die ausschliesslich statistische Daten enthält, sowie ein über
-eine Servicestelle erreichbares Geographisches Informationssystem (GEOSTAT).
-Das Bundesamt stellt diese Einrichtungen den Statistikproduzenten des Bundes und
-weiteren Datenlieferanten für die Diffusion zur Verfügung. Es kann betreffend die
-Lieferung von aufzunehmenden Daten Empfehlungen und Richtlinien erlassen.
-Art. 12
+eine integrierte und strukturierte Sammlung statistischer und geographischer
+Daten (Datawarehouse);
 
-Inkrafttreten
+b.
 
-Diese Verordnung tritt am 1. August 1993 in Kraft.
+ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und
+Metadaten aus den damit verbundenen Datenbanken in Ausprägungen für
+verschiedene Zielgruppen zugänglich macht.10
 
+3 Es stellt diese Einrichtungen den Statistikproduzenten des Bundes und weiteren
+
+Datenlieferanten für die Diffusion zur Verfügung.11
+4 Es kann Empfehlungen und Richtlinien für die Lieferung von Daten in diese Ein-
+
+richtungen erlassen.12
 4
 5
 6
 7
 8
 9
+10
+11
+12
 
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 SR 431.012.1
@@ -371,18 +383,35 @@ SR 235.11
 SR 172.010.58
 Fassung gemäss Anhang Ziff. II 2 der Bundesinformatikverordnung vom 26. Sept. 2003
 (SR 172.010.58).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2799).
+Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2799).
+Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2799).
 
 5
 
 431.011
+Art. 12
 
 Statistik
 
-Anhang10
+Inkrafttreten
+
+Diese Verordnung tritt am 1. August 1993 in Kraft.
+
+6
+
+431.011
+
+Organisation der Bundesstatistik
+
+Anhang13
 (Art. 2 Abs. 1)
 
-Dem Gesetz nach Artikel 2 Absätze 2 und 3 unterstellte
-Institutionen
+Dem Gesetz unterstellte Institutionen (Art. 2 Abs. 2 und 3
+des Gesetzes)
 Eidgenössische Technische Hochschule Zürich (ETHZ), Eidgenössische Technische
 Hochschule Lausanne (ETHL), Generalsekretariat des ETH-Rates und folgende Forschungsanstalten:
 –
@@ -406,11 +435,17 @@ Schweizerische Unfallversicherungsanstalt (SUVA)
 Schweizerische Beratungsstelle für Unfallverhütung (BfU)
 Sekretariat des Schweizerischen Bauernverbandes
 Schweizerische Fachstelle für Alkoholfragen (SFA)
-Konkordat der Schweizerischen Krankenkassen (KSK)
+santésuisse, Branchenverband der schweizerischen Krankenversicherer
 
-10
+13
 
-6
+Fassung gemäss Ziff. II der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2799).
 
-Bereinigt gemäss Ziff. II 22 der V vom 1. Dez. 1997 (AS 1997 2779) und Ziff. II 11 der V
-vom 25. Nov. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 704).
+7
+
+431.011
+
+8
+
+Statistik

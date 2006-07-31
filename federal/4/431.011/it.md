@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinanza del 30 giugno 1993 sull'organizzazione della statistica federale"
 lang: "it"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20031001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20031001-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,12 @@ sull’organizzazione della statistica federale
 
 431.011
 
-del 30 giugno 1993 (Stato 21 ottobre 2003)
+del 30 giugno 1993 (Stato 18 luglio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge federale del 9 ottobre 19921 sulla statistica
 federale (legge),
 ordina:
-
 Art. 1
 
 Scopo
@@ -84,11 +83,11 @@ della presente ordinanza);
 
 h.
 
-protezione e sicurezza dei dati (art. 14-16 e 23 della legge, art. 10 della
-presente ordinanza);
+protezione e sicurezza dei dati (art. 14–16 e 23 della legge, art. 10 della presente ordinanza);
 
 RU 1993 2093
-1 RS 431.01
+1
+RS 431.01
 
 1
 
@@ -114,8 +113,7 @@ Definizioni
 
 1 Sono produttori di statistiche della Confederazione le unità amministrative della
 
-Confederazione (art. 58 L sull’organizzazione dell’amministrazione2) o parti di esse
-nonché le corporazioni, gli istituti e le altre persone giuridiche parzialmente sottoposti alla legge, nella misura in cui eseguono lavori statistici.
+Confederazione (art. 58 legge del 19 set. 19782 sull’organizzazione dell’amministrazione) o parti di esse nonché le corporazioni, gli istituti e le altre persone giuridiche parzialmente sottoposti alla legge, nella misura in cui eseguono lavori statistici.
 2 Per lavori statistici s’intendono:
 
 a.
@@ -140,8 +138,7 @@ l’analisi statistica, la diffusione e l’archiviazione;
 
 f.
 
-l’elaborazione di metodi statistici per la statistica federale e dei relativi
-programmi informatici;
+l’elaborazione di metodi statistici per la statistica federale e dei relativi programmi informatici;
 
 g.
 
@@ -153,9 +150,9 @@ le relazioni internazionali concernenti il coordinamento e l’armonizzazione
 delle statistiche nonché lo scambio di informazioni statistiche.
 
 3 Non sono ritenuti lavori statistici quelli che servono esclusivamente alla gestione
+
 interna delle unità amministrative e delle altre corporazioni, istituti e privati e i cui
 risultati non forniscono informazioni rappresentative a livello federale.
-
 Art. 4
 
 Programma pluriennale
@@ -172,7 +169,7 @@ personale necessari e sulla collaborazione internazionale.
 
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510 581 all.
-n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 11486
+n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizzazione
 del Governo e dell’Amministrazione (RS 172.010).
 
@@ -183,12 +180,14 @@ Organizzazione della statistica federale
 2 L’Ufficio federale partecipa alla preparazione del programma di legislatura per
 assicurarne il coordinamento con il programma pluriennale.
 3 Nell’allestire il programma pluriennale, l’Ufficio federale tiene conto, nella misura
+
 del possibile, delle esigenze informative dei Cantoni, dei Comuni, degli ambienti
 scientifici ed economici, delle parti sociali e delle organizzazioni internazionali.
 4I
 
 produttori di statistiche della Confederazione forniscono all’Ufficio federale
 informazioni sullo scopo, il contenuto e la natura dei lavori statistici progettati, nonché un elenco delle risorse previste.
+
 5 Quando si prevede un nuovo lavoro statistico, una modificazione fondamentale
 
 oppure la soppressione di un lavoro statistico in corso, l’Ufficio federale ne dev’essere informato tempestivamente. Esso dev’essere regolarmente informato sull’evoluzione della pianificazione dei lavori statistici.
@@ -196,11 +195,9 @@ Art. 5
 
 Commissione della statistica federale
 
-1 La
+1 La Commissione della statistica federale (Commissione) presta consulenza al Con-
 
-Commissione della statistica federale (Commissione) presta consulenza al
-Consiglio federale e ai produttori di statistiche della Confederazione nei seguenti
-settori:
+siglio federale e ai produttori di statistiche della Confederazione nei seguenti settori:
 a.
 
 allestimento e aggiornamento del programma pluriennale;
@@ -224,11 +221,10 @@ altre questioni importanti volte a migliorare la statistica ufficiale svizzera.
 2 Sono esclusi i settori che rientrano integralmente nella competenza delle istituzioni
 
 parzialmente sottoposte alla legge.
-3 La
+3 La Commissione redige annualmente all’attenzione del Consiglio federale un rap-
 
-Commissione redige annualmente all’attenzione del Consiglio federale un
-rapporto sugli sviluppi del programma pluriennale e sulla situazione ed evoluzione
-della statistica ufficiale svizzera.
+porto sugli sviluppi del programma pluriennale e sulla situazione ed evoluzione della
+statistica ufficiale svizzera.
 4 Per il trattamento di affari specifici, la Commissione può istituire sottocommissioni
 
 e ricorrere a periti. Lo statuto giuridico, la durata del mandato e le indennità dei
@@ -287,16 +283,16 @@ Coordinamento
 1 I produttori di statistiche della Confederazione devono consultare l’Ufficio federale
 
 prima di introdurre, modificare sostanzialmente e sopprimere lavori statistici ai sensi
-dell’articolo 3 capoverso 2 lettere a–c. L’Ufficio federale dev’essere anche
-consultato prima di creare, modificare sostanzialmente e sopprimere collezioni di
-dati amministrativi e registri della Confederazione idonei agli scopi della statistica
-federale.
-2 L’Ufficio federale presta consulenza ai produttori di statistiche della Confederazione e agli uffici regionali di statistica nelle questioni statistiche. Offre loro possibilità di formazione e di perfezionamento specifici.
-3 L’Ufficio federale può, dopo aver sentito gli ambienti interessati e d’intesa con la
+dell’articolo 3 capoverso 2 lettere a–c. L’Ufficio federale dev’essere anche consultato prima di creare, modificare sostanzialmente e sopprimere collezioni di dati
+amministrativi e registri della Confederazione idonei agli scopi della statistica federale.
+2 L’Ufficio federale presta consulenza ai produttori di statistiche della Confedera-
 
+zione e agli uffici regionali di statistica nelle questioni statistiche. Offre loro possibilità di formazione e di perfezionamento specifici.
+3 L’Ufficio federale può, dopo aver sentito gli ambienti interessati e d’intesa con la
 Commissione, emanare raccomandazioni e direttive sui lavori di statistica secondo
 l’articolo 3 capoverso 2 lettere a–c, allo scopo di coordinare e armonizzare la statistica federale.
 4 L’Ufficio federale allestisce un inventario dei lavori statistici secondo l’articolo 3
+
 capoverso 2 lettere a–c, delle collezioni di dati amministrativi e dei registri della
 Confederazione idonei agli scopi della statistica federale, nonché delle reti di osservazione e di misura. L’inventario viene aggiornato annualmente.
 
@@ -304,21 +300,21 @@ Confederazione idonei agli scopi della statistica federale, nonché delle reti d
 
 4
 
-[RU 1952 78, 1957 875, 1970 1 932. RU 1973 1559 art. 12 cpv. 1]. Ora: sono stabilite
-secondo l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni,
-extraparlamentari (RS 172.311).
+[RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora
+«l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni
+extraparlamentari» (RS 172.311).
 
 Organizzazione della statistica federale
 
 431.011
 
 5 L’Ufficio federale coordina le relazioni della Confederazione con le organizzazioni
+
 internazionali nel settore della statistica. Inoltre, assicura lo scambio di dati tra la
 statistica federale e le organizzazioni internazionali competenti, a meno che ciò non
 sia garantito da altri produttori di statistiche della Confederazione. Lo scambio di
 dati via rete è effettuato in collaborazione con l’Ufficio federale dell’informatica e
 della telecomunicazione4.
-
 Art. 10
 
 Protezione e sicurezza dei dati
@@ -328,10 +324,11 @@ Protezione e sicurezza dei dati
 del 30 giugno 19935 sull’esecuzione di rilevazioni statistiche federali, nonché da
 quelle della legge federale del 19 giugno 19926 sulla protezione dei dati e della
 relativa ordinanza del 14 giugno 19937.
-2 La sicurezza dei dati è garantita dalle disposizioni della legge e da quelle
-dell’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale, nonché da quelle dell’ordinanza9 relativa alla legge federale sulla protezione dei
-dati.10
+2 La
 
+sicurezza dei dati è garantita dalle disposizioni della legge e da quelle
+dell’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale, nonché da quelle dell’ordinanza relativa alla legge federale sulla protezione dei
+dati.9
 Art. 11
 
 Diffusione
@@ -341,19 +338,19 @@ Diffusione
 risultati statistici attraverso media adeguati come comunicati stampa, pubblicazioni,
 supporti di dati informatici e banche di dati. Nella misura del possibile essi gestiscono un servizio informazioni. Possono fornire altre prestazioni di servizi contro
 rimunerazione.
-2 L’Ufficio federale, previo accordo, mette le sue attrezzature necessarie per la
-diffusione anche a disposizione dei produttori di statistiche della Confederazione.
-3 L’Ufficio federale gestisce una banca di dati generali (STATINF), accessibile
-on-line, che contiene unicamente dati statistici, e un sistema di informazioni geografiche (GEOSTAT), accessibile tramite un servizio responsabile. Esso mette queste
-infrastrutture a disposizione dei produttori di statistiche della Confederazione e di
-altri fornitori di dati, per la diffusione. Può emanare raccomandazioni e direttive
-concernenti la fornitura dei dati da inserire.
+2 L’Ufficio federale gestisce:
 
-Art. 12
+a.
 
-Entrata in vigore
+una raccolta integrata e strutturata di dati statistici e geografici (Datawarehouse);
 
-La presente ordinanza entra in vigore il 1° agosto 1993.
+b.
+
+un sistema di diffusione online centralizzato che rende accessibili a vari
+gruppi di destinatari risultati statistici e metadati provenienti dalle banche
+dati collegate.10
+
+3 Mette queste strutture a disposizione dei produttori di statistiche della Confederazione e di altri fornitori di dati per la loro diffusione.11
 
 4
 5
@@ -362,15 +359,19 @@ La presente ordinanza entra in vigore il 1° agosto 1993.
 8
 9
 10
+11
 
 Nuova denominazione giusta il DCF del 19 dic. 1997 (non pubblicato).
 RS 431.012.1
 RS 235.1
 RS 235.11
 RS 172.010.58
-RS 235.11
-Nuovo testo giusta il n. II 2 dell’all. all'O del 26 set. 2003 sull’informatica
+Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2003 sull’informatica
 nell’amministrazione federale (RS 172.010.58).
+Nuovo testo giusta il n. I dell'O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2799).
+Nuovo testo giusta il n. I dell'O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2799).
 
 5
 
@@ -378,7 +379,27 @@ nell’amministrazione federale (RS 172.010.58).
 
 Statistica
 
-Allegato11
+4 Può emanare raccomandazioni e direttive per la fornitura di dati a queste struttu-
+
+re.12
+Art. 12
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° agosto 1993.
+
+12
+
+6
+
+Introdotto dal n. II dell'O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2799).
+
+431.011
+
+Organizzazione della statistica federale
+
+Allegato13
 (art. 2 cpv. 1)
 
 Istituzioni sottoposte alla legge sulla statistica federale ai sensi
@@ -399,17 +420,23 @@ Laboratorio federale di prova dei materiali e di ricerca (LPMR)
 –
 
 Istituto federale per l’approvvigionamento, la depurazione e la protezione
-delle acque (IFADPA).
+delle acque (IFADPA)
 
 Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI)
 Ufficio svizzero per la prevenzione degli infortuni (UPI)
 Segretariato dell’Unione svizzera dei contadini (USC)
 Istituto svizzero di profilassi dell’alcolismo (ISPA)
-Concordato svizzero delle casse malati (CSC)
+santésuisse, associazione mantello degli assicuratori malattie svizzeri
 
-11
+13
 
-6
+Nuovo testo giusta il n. I dell'O del 28 giu. 2006, in vigore dal 1° ago. 2006
+(RU 2006 2799).
 
-Aggiornato giusta il n. II 22 dell’O del 1° dic. 1997 (RU 1997 2779), il n. II 11 dell’O del
-25 nov. 1998, in vigore dal 1° gen. 1999 (RU 1999 704).
+7
+
+431.011
+
+8
+
+Statistica
