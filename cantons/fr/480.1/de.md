@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.1"
 title: "Gesetz über die kulturellen Angelegenheiten"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29309/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/29311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6177"
 format: "pdf"
 ---
@@ -77,10 +77,9 @@ e) Er trägt den verschiedenen kulturellen Sparten und Ausdrucksformen
 Rechnung.
 f) Er sorgt für eine angemessene Verteilung der kulturellen Aktivitäten
 im Kanton.
-Art. 6
-c) Mittel
-1 Bei der Wahrnehmung seiner Verantwortlichkeiten setzt der Staat
-folgende Mittel ein:
+g) Er fördert die Zusammenarbeit, die Koordination und den kulturellen
+Austausch auf interkantonaler, nationaler und gegebenenfalls
+internationaler Ebene.
 
 2
 
@@ -88,6 +87,10 @@ Kulturelle Angelegenheiten – G
 
 480.1
 
+Art. 6
+c) Mittel
+1 Bei der Wahrnehmung seiner Verantwortlichkeiten setzt der Staat
+folgende Mittel ein:
 a) Er gewährt Subventionen und setzt weitere zur Förderung geeignete
 Mittel ein.
 b) Er erlässt Bestimmungen über die Rechte und Pflichten der
@@ -110,8 +113,11 @@ wurde.
 3 Der Staat arbeitet mit den betroffenen Gemeinwesen und Privatpersonen
 zusammen.
 Art. 7
+
 Verantwortlichkeiten des Oberamtmannes
+
 1 Der Oberamtmann fördert die kulturellen Aktivitäten in seinem Bezirk,
+
 indem er darauf hinwirkt, dass die Gemeinden sich untereinander
 abstimmen und zusammenarbeiten.
 2 Er trägt gemäss den Aufgaben, die ihm durch die Spezialgesetzgebung
@@ -184,8 +190,11 @@ c) Er setzt die Kriterien für die Subventionsgewährung fest.
 d) Er entscheidet über eine Subvention, einen Kauf oder einen Auftrag,
 wenn die Ausgabe einen im Reglement bestimmten Betrag übersteigt.
 Art. 14
+
 b) Die Direktion
+
 1 Die Direktion, die für die Kultur zuständig ist 1) (die Direktion), übt die
+
 folgenden Befugnisse aus:
 a) Sie behandelt innerhalb des Staates alle Fragen, die in den Bereich der
 Kulturförderung fallen.
