@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "931.12"
 title: "Waldverordnung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/76918/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/76921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15429"
 format: "pdf"
 ---
 
 931.12
 Waldverordnung (WaVSO)
-RRB vom 14. November 1995
+RRB vom 14. November 1995 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 1
@@ -212,8 +212,8 @@ a) Landerwerbskosten;
 b) Projektierungskosten;
 c) Auslagen für die Anlage der Ersatzleistung;
 d) Kosten für den Schutz und die Pflege der Ersatzmassnahme.
-
 § 13. c) Ausgleichsabgabe (§ 5 WaG SO)
+1
 Die Ausgleichsabgabe bemisst sich nach Massgabe der durch die Rodungsbewilligung zu erwartenden Vorteile.
 2
 Als Bemessungskriterien werden insbesondere herangezogen:
@@ -223,7 +223,6 @@ c) Wertdifferenz zu vergleichbarem Boden im offenen Land;
 d) Ausbeutungsmöglichkeiten von Kies, Stein, Ton etc.
 3
 Die Ausgleichsabgabe ist mit Erteilung der Schlagbewilligung geschuldet.
-1
 
 C. Schutz vor anderen Beeinträchtigungen
 § 14. Einschränkung der Zugänglichkeit (§ 6 WaG SO)
@@ -244,12 +243,13 @@ e) der Schutz vor Gefahren wie Felssturz, Lawinen oder Erdrutsch.
 Für sportliche Veranstaltungen im Wald arbeitet der kantonale
 Forstdienst Empfehlungen aus.
 4
-Einzäunungen zum Schutz von Jungwaldflächen bedürfen unter Anhörung der Pachtgesellschaften der Bewilligung durch das Kantonsforstamt.
+Wildschutzmassnahmen zum Schutz von Jungwaldflächen bewilligt das
+Kantonsforstamt. Die Jagdpachtgesellschaften sind vorgängig anzuhö1
+ren. )
 § 15.
 
 Veranstaltungen im Wald (Art. 14 WaG)
 a) Definition
-1
 Unter grossen bewilligungspflichtigen Veranstaltungen im Wald werden
 Anlässe verstanden, die aufgrund der Anzahl Teilnehmer oder aufgrund
 der Benutzung technischer Hilfsmittel geeignet sind, Pflanzen und Tiere
@@ -257,11 +257,19 @@ der Benutzung technischer Hilfsmittel geeignet sind, Pflanzen und Tiere
 2
 Darunter fallen insbesondere:
 a) nationale und internationale Orientierungsläufe;
-b) ähnliche Veranstaltungen mit über 250 Teilnehmern;
+1
+
+________________
+1
+
+)
 
 4
 
+§ 14 Absatz 4 Fassung vom 6. Juni 2006.
+
 931.12
+b) ähnliche Veranstaltungen mit über 250 Teilnehmern;
 c) radsportliche Veranstaltungen mit mehr als 100 Teilnehmern. Vorbehalten bleibt die Verordnung über den Strassenverkehr vom 3. März
 1
 1978 );
@@ -308,7 +316,6 @@ baut und unterhält;
 c) wer gesetzliche Aufgaben im Interesse der Jagd wahrnimmt oder wer
 zur Ausübung der Jagd auf ein Motorfahrzeug angewiesen ist;
 d) wer landwirtschaftliche Liegenschaften bewirtschaftet, deren zweckmässige Zufahrt über die betreffende Waldstrasse führt;
-e) wer über eine Ausnahmebewilligung des Departementes verfügt.
 ________________
 1
 
@@ -319,6 +326,7 @@ BGS 733.11.
 5
 
 931.12
+e) wer über eine Ausnahmebewilligung des Departementes verfügt.
 § 21. b) Signalisation: Verfahren; Einsprache
 1
 Wo für die Strassenbenutzer nicht klar erkennbar ist, dass eine Waldstrasse vorliegt sowie in Fällen. wo in der Praxis das Fahrverbot nicht beachtet
@@ -367,7 +375,6 @@ Nicht zonenkonforme Bauten und Anlagen bedürfen der Ausnahmebewilligung nach Ar
 3
 22. Juni 1979 (RPG) ) sowie der Rodungsbewilligung oder der Bewilligung
 zur nachteiligen Nutzung.
-
 ________________
 1
 
@@ -520,12 +527,11 @@ e) die Finanz- und Investitionsplanung;
 f) die Massnahmen im Bereich Arbeitssicherheit;
 g) die vorgesehenen Kontrollgrössen.
 § 37. b) Wirkung
+1
 Er gibt Auskunft über die Zielsetzungen eines Forstbetriebes oder einer
 Forstbetriebsgemeinschaft für die nächste Planungsperiode.
 2
 Die Vorgaben aus dem Waldentwicklungsplan sind im Betriebsplan umzusetzen.
-1
-
 § 38. c) Genehmigung
 Das Kantonsforstamt genehmigt den Betriebsplan. Gegen den Genehmigungsentscheid kann Beschwerde beim Departement geführt werden.
 § 39. d) Umsetzung und Kontrolle
@@ -1036,9 +1042,10 @@ ________________
 
 Inkrafttreten der Änderungen vom:
 - 23. April 1996 am 12. Juli 1996;
-- 11. August 1998 am 1. Dezember 1998.
-- 6. September 1999 am 1. Januar 2000
+- 11. August 1998 am 1. Dezember 1998;
+- 6. September 1999 am 1. Januar 2000;
 - 29. August 2000 am 1. Januar 2001;
-- 4. März 2003 am 1. Januar 2003.
+- 4. März 2003 am 1. Januar 2003;
+- 6. Juni 2006 am 1. August 2006.
 
 17
