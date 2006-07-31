@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2002-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20020301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20020301-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 12. März 2002)
+vom 25. Februar 1998 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -60,11 +60,11 @@ SR 510.10
 3
 SR 172.010
 4
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 5
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 
 1
 
@@ -74,11 +74,12 @@ Ausrüstung
 
 a.
 
-ein Verzeichnis des Kriegsmaterials, für welches um eine Bewilligung ersucht wird;
+ein Verzeichnis des Kriegsmaterials, für welches um eine Bewilligung
+ersucht wird;
 
 b.
 
-...6;
+...6
 
 c.
 
@@ -101,15 +102,12 @@ Art. 4
 Rückzug und Widerruf
 (Art. 11 KMG)
 
-1
+1 Die Grundbewilligung für die Herstellung wird zurückgezogen, wenn sie während
 
-Die Grundbewilligung für die Herstellung wird zurückgezogen, wenn sie während
 fünf Jahren nicht benützt worden ist.
+2 Grundbewilligungen für den Handel und für die Vermittlung werden zurückgezo-
 
-2
-
-Grundbewilligungen für den Handel und für die Vermittlung werden zurückgezogen, wenn sie während drei Jahren nicht benützt worden sind.
-
+gen, wenn sie während drei Jahren nicht benützt worden sind.
 3 Wird eine Grundbewilligung widerrufen, zurückgezogen oder fällt sie aus einem
 
 anderen Grund dahin, so wird das beim Inhaber oder der Inhaberin der Bewilligung
@@ -149,20 +147,21 @@ d.
 das Verhalten des Bestimmungslandes gegenüber der Staatengemeinschaft,
 insbesondere hinsichtlich der Einhaltung des Völkerrechts;
 
-e.
-
-die Haltung der Länder, die sich zusammen mit der Schweiz an internationalen Exportkontrollregimes beteiligen.
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 
 Kriegsmaterialverordnung
 
-Art. 5a9
+e.
 
 514.511
+
+die Haltung der Länder, die sich zusammen mit der Schweiz an internationalen Exportkontrollregimes beteiligen.
+
+Art. 5a9
 
 Ausfuhren an Nichtregierungsstellen
 (Art. 18 KMG)
@@ -194,10 +193,29 @@ Verzicht auf Durchfuhrbewilligungen
 (Art. 17 KMG)
 
 Flugreisende, die in der Schweiz zwischenlanden, benötigen für die im Reisegepäck
-für den persönlichen Gebrauch mitgeführten Hand- und Faustfeuerwaffen, deren Bestandteile und Zubehör sowie deren Munition und Munitionsbestandteile keine
+für den persönlichen Gebrauch mitgeführten Hand- und Faustfeuerwaffen, deren
+Bestandteile und Zubehör sowie deren Munition und Munitionsbestandteile keine
 Durchfuhrbewilligung, sofern diese Güter den Transitbereich des Flughafens nicht
-verlassen. Diese Regelung gilt sinngemäss auch für voraus- oder nachgesandtes Gepäck.
+verlassen. Diese Regelung gilt sinngemäss auch für voraus- oder nachgesandtes
+Gepäck.
+
+9
+10
+11
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+
+3
+
+514.511
 Art. 7
+
+Ausrüstung
 
 Bewilligung für die Übertragung von Immaterialgütern oder
 die Einräumung von Rechten daran
@@ -207,25 +225,7 @@ Für den Abschluss von Verträgen betreffend die Übertragung von Immaterialgüt
 einschliesslich Know-how für Kriegsmaterial oder die Einräumung von Rechten
 daran nach Staaten, die in Anhang 2 aufgeführt sind, ist keine Einzelbewilligung
 erforderlich.
-
-9
-10
-11
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-
-3
-
-514.511
-
 Art. 8
-
-Ausrüstung
 
 Diplomatische oder konsularische Vertretungen und internationale
 Organisationen
@@ -259,25 +259,17 @@ Wiederaus- und die Durchfuhr von Hand- und Faustfeuerwaffen mit dazugehöriger
 Munition für offizielle, angemeldete Besuche oder Durchreisen keine Bewilligung.
 
 2 Von der Schweiz beauftragte Sicherheitsbegleiter benötigen für die Ausfuhr ihrer
-
 Waffen mit dazugehöriger Munition für offizielle, angemeldete Besuche im Ausland
 keine Bewilligung, falls sie ihre Waffen anschliessend wieder einführen werden.
+
 Art. 9b14
 
 Vereinfachte Verfahren für Sicherheitsbegleiter von Werttransporten
 und Personen
 
-1 Sicherheitsbegleiter
+1 Sicherheitsbegleiter von Werttransporten oder von Personen benötigen für die Aus-
 
-von Werttransporten oder von Personen benötigen für die
-Aus- und Wiedereinfuhr oder die Durchfuhr von Hand- und Faustfeuerwaffen mit
-dazugehöriger Munition im Rahmen ihrer Tätigkeit als Sicherheitsbegleiter pro
-Waffe und dazugehörige Munition nur eine Bewilligung. Diese Bewilligung ist ein
-Jahr gültig und berechtigt zum mehrmaligen Grenzübertritt.
-
-2 Die Ein- und die Wiederausfuhr von Hand- oder Faustfeuerwaffen mit dazugehöri-
-
-ger Munition im Rahmen dieser Tätigkeit richten sich nach der Waffengesetzgebung.
+und Wiedereinfuhr oder die Durchfuhr von Hand- und Faustfeuerwaffen mit dazugehöriger Munition im Rahmen ihrer Tätigkeit als Sicherheitsbegleiter pro Waffe
 
 12
 13
@@ -286,20 +278,25 @@ ger Munition im Rahmen dieser Tätigkeit richten sich nach der Waffengesetzgebun
 
 4
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der
-Fassung vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov.
-2001, in Kraft seit 1. März 2002 (AS 2002 312).
-Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der
-Fassung vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov.
-2001, in Kraft seit 1. März 2002 (AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
+vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov. 2001,
+in Kraft seit 1. März 2002 (AS 2002 312).
+Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
+vom 16. März 2001 (SR 514.541). Fassung gemäss Ziff. I der V vom 21. Nov. 2001,
+in Kraft seit 1. März 2002 (AS 2002 312).
 
 Kriegsmaterialverordnung
 
-Art. 9c15
-
 514.511
+
+und dazugehörige Munition nur eine Bewilligung. Diese Bewilligung ist ein Jahr
+gültig und berechtigt zum mehrmaligen Grenzübertritt.
+2 Die Ein- und die Wiederausfuhr von Hand- oder Faustfeuerwaffen mit dazugehöri-
+
+ger Munition im Rahmen dieser Tätigkeit richten sich nach der Waffengesetzgebung.
+Art. 9c15
 
 Vereinfachte Verfahren für Reparaturen, Ausstellungen,
 Vorführungen oder Evaluationen
@@ -326,6 +323,7 @@ militärischer Truppen
 sie im Rahmen internationaler Einsätze oder zu Ausbildungszwecken ins Ausland
 mitnehmen, weder eine Aus- noch eine Wiedereinfuhrbewilligung.
 2 Ausländische Truppen und deren Angehörige, die zu Ausbildungszwecken in die
+
 Schweiz einreisen, benötigen für das dazu benötigte Kriegsmaterial weder eine Einnoch eine Wiederausfuhrbewilligung.
 3 Ausländische Truppen und deren Angehörige benötigen für Kriegsmaterial, das sie
 
@@ -336,7 +334,25 @@ Truppen oder deren Angehörige teilnehmen.
 4 Für Kriegsmaterial, das auch in den Anwendungsbereich des Waffengesetzes vom
 
 20. Juni 199718 fällt, bleiben die Bestimmungen der Waffengesetzgebung vorbehalten.
+
+15
+16
+17
+18
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+SR 514.54
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+SR 514.54
+
+5
+
+514.511
 Art. 9e19
+
+Ausrüstung
 
 Vereinfachte Verfahren für Ein- und Durchfuhren
 
@@ -345,43 +361,21 @@ Vereinfachte Verfahren für Ein- und Durchfuhren
 Baugruppen oder anonymen Teilen von Kriegsmaterial im Sinne von Artikel 18
 Absatz 2 KMG eine Generaleinfuhrbewilligung (GEB) beantragen, soweit es sich
 dabei nicht um Teile handelt, die auch in den Anwendungsbereich des Waffengesetzes vom 20. Juni 199720 fallen.
-
-15
-16
-17
-18
-19
-20
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-SR 514.54
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-SR 514.54
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-SR 514.54
-
-5
-
-514.511
-
-Ausrüstung
-
 2 Grundbewilligungsinhaber und anerkannte Transport- und Speditionsunternehmen
-können für Durchfuhren von Kriegsmaterial in Endbestimmungsländer, die im Anhang 2 aufgeführt sind, eine Generaldurchfuhrbewilligung (GDB) beantragen.
+
+können für Durchfuhren von Kriegsmaterial in Endbestimmungsländer, die im
+Anhang 2 aufgeführt sind, eine Generaldurchfuhrbewilligung (GDB) beantragen.
 3 Die Bewilligungsbehörde kann von den Bewilligungsnehmern jederzeit Auskunft
 
 über Art, Menge, Zollabfertigungsdaten und Endverbleib der Güter verlangen, die
 im Rahmen einer GEB oder GDB ein- oder durchgeführt werden oder worden sind;
 die Auskunftspflicht erlischt zehn Jahre nach der zollamtlichen Abfertigung.
-4 Die
+4 Die Bewilligungsbehörde verweigert eine GEB oder eine GDB, wenn die natür-
 
-Bewilligungsbehörde verweigert eine GEB oder eine GDB, wenn die
-natürliche oder juristische Person oder deren Organe in den zwei Jahren vor der Einreichung des Gesuches wegen Widerhandlungen gegen das KMG, das Güterkontrollgesetz vom 13. Dezember 199621 oder das Waffengesetz vom 20. Juni 1997
+liche oder juristische Person oder deren Organe in den zwei Jahren vor der Einreichung des Gesuches wegen Widerhandlungen gegen das KMG, das Güterkontrollgesetz vom 13. Dezember 199621 oder das Waffengesetz vom 20. Juni 1997
 rechtskräftig verurteilt worden sind. Sie verweigert eine GEB, wenn ein Verweigerungsgrund nach Artikel 24 KMG vorliegt.
 5 Die GEB oder die GDB wird gegebenenfalls für die Dauer eines Jahres verweigert;
+
 in begründeten Fällen kann diese Dauer auf sechs Monate verkürzt werden.
 
 4. Abschnitt: Einfuhrzertifikate
@@ -389,35 +383,18 @@ Art. 10
 
 Einfuhrzertifikat
 
-1 Das
+1 Das Staatssekretariat für Wirtschaft (SECO)22 stellt für die Einfuhr von Kriegs-
 
-Staatssekretariat für Wirtschaft (seco)22 stellt für die Einfuhr von
-Kriegsmaterial auf schriftliches Gesuch des Importeurs hin zusätzlich zur
-Einfuhrbewilligung ein amtliches Einfuhrzertifikat aus, wenn:23
+material auf schriftliches Gesuch des Importeurs hin zusätzlich zur Einfuhrbewilligung ein amtliches Einfuhrzertifikat aus, wenn:23
 a.
 
 dies vom Lieferstaat des Kriegsmaterials ausdrücklich verlangt wird; und
 
 b.24 der Gesuchsteller in der Schweiz oder in Liechtenstein Wohnsitz hat oder
 niedergelassen ist.
-2
 
-Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
-über die beabsichtigte Einfuhr (Bestellungskopien usw.) sowie über die Endverwendung des Kriegsmaterials abhängig machen.
-
-3
-
-Es überwacht die Einfuhr von Gütern, für die es solche Zertifikate ausgestellt hat.
-
-Art. 11
-
-Auflagen
-
-1
-
-Der Importeur muss das Kriegsmaterial, für das ein Einfuhrzertifikat ausgestellt
-worden ist, innert sechs Monaten nach der Ausstellung des Einfuhrzertifikats einführen. Diese Frist kann auf schriftlich begründetes Gesuch hin verlängert werden.
-
+19
+20
 21
 22
 23
@@ -425,113 +402,115 @@ worden ist, innert sechs Monaten nach der Ausstellung des Einfuhrzertifikats ein
 
 6
 
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+SR 514.54
 SR 946.202
 Bezeichnung gemäss Art. 21 Ziff. 4 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187). Diese Änderung ist im ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
+(AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 
 Kriegsmaterialverordnung
 
 514.511
 
-2
+2 Es kann die Ausstellung von Einfuhrzertifikaten von der Vorlage von Nachweisen
 
-Er muss dem seco die erfolgte Einfuhr mit den Originalzollausweisen und den entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend
+über die beabsichtigte Einfuhr (Bestellungskopien usw.) sowie über die Endverwendung des Kriegsmaterials abhängig machen.
+3 Es überwacht die Einfuhr von Gütern, für die es solche Zertifikate ausgestellt hat.
+
+Art. 11
+
+Auflagen
+
+1 Der Importeur muss das Kriegsmaterial, für das ein Einfuhrzertifikat ausgestellt
+
+worden ist, innert sechs Monaten nach der Ausstellung des Einfuhrzertifikats einführen. Diese Frist kann auf schriftlich begründetes Gesuch hin verlängert werden.
+2 Er muss dem SECO die erfolgte Einfuhr mit den Originalzollausweisen und den
+
+entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend
 nach dem Eingang der Originalzollausweise zu erbringen. Temporäre Einfuhren mit
 Carnet ATA oder Freipass stellen keine Einfuhrverzollungen dar.
 Art. 12
 
 Nicht oder nur teilweise beanspruchte Einfuhrzertifikate
 
-1
+1 Wird Kriegsmaterial, für das ein Einfuhrzertifikat ausgestellt worden ist, nicht in
 
-Wird Kriegsmaterial, für das ein Einfuhrzertifikat ausgestellt worden ist, nicht in
-die Schweiz eingeführt, ist das Einfuhrzertifikat dem seco zurückzugeben.
+die Schweiz eingeführt, ist das Einfuhrzertifikat dem SECO zurückzugeben.
+2 Ist das Einfuhrzertifikat von der ausländischen Behörde nicht mehr erhältlich oder
 
-2
-
-Ist das Einfuhrzertifikat von der ausländischen Behörde nicht mehr erhältlich oder
 wird nur ein Teil des gemeldeten Kriegsmaterials eingeführt, so muss der Importeur
-dies vor dem Ablauf der Frist zur Einfuhr des Materials dem seco schriftlich melden.
+dies vor dem Ablauf der Frist zur Einfuhr des Materials dem SECO schriftlich melden.
 
 5. Abschnitt: Bewilligungsverfahren
 Art. 13
 
 Bewilligungsbehörde
 
-1 Bewilligungsbehörde ist das seco, unter Vorbehalt von Absatz 3.25
-2
+1 Bewilligungsbehörde ist das SECO, unter Vorbehalt von Absatz 3.25
+2 ...26
+2bis ...27
+3 Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
 
-... 26
-
-2bis
-
-...27
-
-3
-
-Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
 (Art. 3a der V vom 17. Okt. 198428 über die Wahrung der Lufthoheit) bleibt vorbehalten.
-Art. 14
-
-Verfahren
-(Art. 29 KMG)
-
-1
-Über Gesuche für die Erteilung einer Grundbewilligung entscheidet das seco nach
-Anhörung des Bundesamtes für Polizei.
-2
-
-Bei der Bewilligung von Auslandsgeschäften (Art. 22 KMG) und des Abschlusses
-von Verträgen nach Artikel 20 KMG entscheidet das seco im Einvernehmen mit den
-zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA). Der Entscheid des seco erfolgt ausserdem im Einvernehmen mit:
-a.
 
 25
 26
 27
 
 28
-29
 
-den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport29 bei Vorliegen von sicherheits- oder
-rüstungspolitischen Belangen;
 Fassung gemäss Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
 1. März 2002 (AS 2002 312).
 Aufgehoben durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001
 (AS 2002 312).
-Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der
-Fassung vom 16. März 2001 (SR 514.541). Augehoben durch Ziff. I der V vom 21. Nov.
-2001 (AS 2001 312).
+Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
+vom 16. März 2001 (SR 514.541). Aufgehoben durch Ziff. I der V vom 21. Nov. 2001
+(AS 2001 312).
 SR 748.111.1
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 7
 
 514.511
-
-b.
+Art. 14
 
 Ausrüstung
+
+Verfahren
+(Art. 29 KMG)
+
+1 Über Gesuche für die Erteilung einer Grundbewilligung entscheidet das SECO
+
+nach Anhörung des Bundesamtes für Polizei.
+2 Bei der Bewilligung von Auslandsgeschäften (Art. 22 KMG) und des Abschlusses
+
+von Verträgen nach Artikel 20 KMG entscheidet das SECO im Einvernehmen mit
+den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA). Der Entscheid des SECO erfolgt ausserdem im Einvernehmen
+mit:
+a.
+
+den zuständigen Stellen des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport29 bei Vorliegen von sicherheits- oder
+rüstungspolitischen Belangen;
+
+b.
 
 dem Bundesamt für Energie bei Vorliegen von nuklearrelevanten Belangen.
 
 3 Die beteiligten Stellen bestimmen, welche Gesuche nach Artikel 29 Absatz 2 KMG
 
 von erheblicher aussen- oder sicherheitspolitischer Tragweite und daher dem Bundesrat zum Entscheid vorzulegen sind.30
-4
+4 Können sich die beteiligten Stellen über die Behandlung eines Gesuchs nach den
 
-Können sich die beteiligten Stellen über die Behandlung eines Gesuchs nach den
 Absätzen 2 oder 3 nicht einigen, so wird das Gesuch dem Bundesrat zum Entscheid
 vorgelegt.
+5 Die beteiligten Stellen können in Fällen von geringer Bedeutung oder bei Vorlie-
 
-5
-
-Die beteiligten Stellen können in Fällen von geringer Bedeutung oder bei Vorliegen von Präzedenzentscheiden auf eine gemeinsame Behandlung verzichten und das
-seco ermächtigen, allein zu entscheiden.
+gen von Präzedenzentscheiden auf eine gemeinsame Behandlung verzichten und das
+SECO ermächtigen, allein zu entscheiden.
 Art. 1531
 
 Verbot der Übertragung und Gültigkeitsdauer
@@ -549,14 +528,30 @@ Zollabfertigung
 
 Die Zollabfertigung bei der Ein-, Aus- und Durchfuhr richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
+29
+30
+31
+
+8
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+
+Kriegsmaterialverordnung
+
+514.511
+
 6. Abschnitt: Kontrolle und Verwaltungsmassnahmen
 Art. 17
 
 Buchführungspflicht
 
-1
+1 Über die Fabrikation, Beschaffung, Verkauf, Vermittlung oder den sonstigen Ver-
 
-Über die Fabrikation, Beschaffung, Verkauf, Vermittlung oder den sonstigen Vertrieb von Kriegsmaterial sowie über Vertragsabschlüsse nach Artikel 20 KMG ist
+trieb von Kriegsmaterial sowie über Vertragsabschlüsse nach Artikel 20 KMG ist
 Buch zu führen. Aus der Buchführung müssen jederzeit ersichtlich sein:
 a.
 
@@ -570,31 +565,17 @@ c.
 
 die Daten und Gegenstände der Geschäftshandlungen.
 
-2
+2 Die folgenden Unterlagen müssen während zehn Jahren als Belege der Buchfüh-
 
-Die folgenden Unterlagen müssen während zehn Jahren als Belege der Buchführung vorgewiesen werden können:
+rung vorgewiesen werden können:
 a.
-
-30
-31
-
-8
 
 die Rechnungen der Lieferanten;
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-
-Kriegsmaterialverordnung
-
-514.511
-
 b.
 
-die Doppel der Rechnungen an die Bezüger und Vertragspartner; bei Barzahlung die unterschriftlichen Empfangsbestätigungen für die Ware durch
-die Bezüger;
+die Doppel der Rechnungen an die Bezüger und Vertragspartner; bei Barzahlung die unterschriftlichen Empfangsbestätigungen für die Ware durch die
+Bezüger;
 
 c.
 
@@ -608,15 +589,13 @@ Sorgfaltspflicht
 Der Buchführungspflichtige hat sich vor der Abgabe des Materials beziehungsweise
 der Übertragung der Immaterialgüter einschliesslich Know-how anhand eines amtlichen Identitätsausweises über Personalien und Adresse des Bezügers oder Vertragspartners zu vergewissern, wenn dieser ihm nicht bereits bekannt ist.
 Art. 19
-1
 
 Kontrolle
 
-Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
+2 Die Kontrolle an der Grenze ist Sache der Zollorgane. Die Ein-, Aus- oder Durch-
 
-2
-
-Die Kontrolle an der Grenze ist Sache der Zollorgane. Die Ein-, Aus- oder Durchfuhrbewilligungen sind den Zollorganen vorzuweisen.
+fuhrbewilligungen sind den Zollorganen vorzuweisen.
 Art. 20
 
 Prüfung durch das Bundesamt für Polizei
@@ -632,7 +611,12 @@ b.
 die Durchführung gerichtspolizeilicher Ermittlungen zur Feststellung von
 Widerhandlungen.
 
+9
+
+514.511
 Art. 2132
+
+Ausrüstung
 
 Verwaltungsmassnahmen
 
@@ -642,20 +626,10 @@ wenn ausserordentliche Umstände es erfordern. Sie werden widerrufen, wenn sich
 nach ihrer Erteilung die Verhältnisse so geändert haben, dass die Voraussetzungen
 für die Verweigerung nach Artikel 9e Absatz 4 erfüllt sind.
 2 Wer die an die Bewilligungen und Einfuhrzertifikate geknüpften Bedingungen
+
 oder Auflagen oder die gestützt auf die Kriegsmaterialgesetzgebung erlassenen Vorschriften oder Verfügungen nicht einhält, dem kann die Bewilligungsbehörde die
 erteilten Bewilligungen entziehen, nicht verlängern oder nicht erneuern oder für eine
 bestimmte Zeit die Erteilung weiterer Bewilligungen oder Einfuhrzertifikate verweigern.
-
-32
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-
-9
-
-514.511
-
-Ausrüstung
 
 7. Abschnitt: Gebühren
 Art. 22
@@ -663,9 +637,8 @@ Art. 22
 Gebühren
 (Art. 31 KMG)
 
-1
+1 Die Gebühren für die Bewilligungen betragen:
 
-Die Gebühren für die Bewilligungen betragen:
 a.
 
 für die Erstausstellung einer Grundbewilligung 500 Franken;
@@ -682,36 +655,48 @@ mindestens 50 und höchstens 5000 Franken;
 
 d.33 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
 KMG: 200 Franken;
-...34;
-
 e.
+
+...34;
 
 f.35 für Durchfuhreinzelbewilligungen: 100 Franken.
 2 Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausser-
 
 ordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um
 höchstens die Hälfte erhöht werden.36
-3
+3 Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
 
-Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
 werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr
 auf Gesuch hin und unter Abzug der Verwaltungskosten zurückerstattet werden. Das
+32
+33
+34
+35
+36
+
+10
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+
+Kriegsmaterialverordnung
+
+514.511
+
 Gesuch muss spätestens drei Jahre nach Ausstellung der Bewilligung eingereicht
 werden.
-
 4 Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische
 
 Armee, die schweizerische Zollverwaltung, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der
 Schweiz bestimmt ist, werden keine Gebühren erhoben.37
 5 Es werden keine Gebühren erhoben für Durchfuhrbewilligungen für:
-
-33
-34
-35
-36
-37
-
-10
 
 a.
 
@@ -724,93 +709,108 @@ b.
 Kriegsmaterial, das im Rahmen polizeilicher oder gerichtlicher Ermittlungsverfahren für Abklärungen in Drittstaaten durch die Schweiz durchgeführt
 werden muss;
 
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
-
-Kriegsmaterialverordnung
-
 c.
-
-514.511
 
 persönliche Waffen und dazugehörige Munition, welche Angehörige von
 Polizei- oder Zollorganen ausländischer Enklaven in der Schweiz bei berufsoder ausbildungsbedingten Reisen von der Enklave durch die Schweiz ins
 Mutterland oder umgekehrt mitnehmen müssen.38
+
+6 Keine Gebühren werden erhoben für:
+
+a.
+
+die Ablehnung von Bewilligungsgesuchen, die Sistierung und den Widerruf
+von Bewilligungen;
+
+b.
+
+die Verlängerung von Bewilligungen;
+
+c.
+
+Kontrollen nach Artikel 19;
+
+d.
+
+Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.39
+
+7 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
+
+8. September 200440.41
 
 8. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Vollzug
 
-1
+1 Das SECO vollzieht diese Verordnung.
+2 Auskünfte über die Kriegsmaterialgesetzgebung werden vom SECO erteilt.
 
-Das seco vollzieht diese Verordnung.
+37
+38
+39
+40
+41
 
-2
+Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
+Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2671).
+SR 172.041.1
+Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2671).
 
-Auskünfte über die Kriegsmaterialgesetzgebung werden vom seco erteilt.
+11
 
+514.511
 Art. 24
+
+Ausrüstung
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Januar 197339 über das Kriegsmaterial wird aufgehoben.
+Die Verordnung vom 10. Januar 197342 über das Kriegsmaterial wird aufgehoben.
 Art. 25
-1
-
-und
-
-2
 
 Übergangsbestimmung
 
-... 40
-
+1 und 2 ...43
 3 Eine Grundbewilligung für die Vermittlung ins Ausland von Kriegsmaterial, das
 
 auch unter die Waffengesetzgebung fällt, bleibt bis zum Vorliegen der neu an ihrer
 Stelle erforderlichen Waffenhandelsbewilligung gültig, sofern ihr Inhaber nachweist,
 dass er sich um eine solche Waffenhandelsbewilligung bemüht; sie bleibt jedoch
-höchstens für die Dauer eines Jahres ab Inkrafttreten dieser Bestimmung gültig.41
+höchstens für die Dauer eines Jahres ab Inkrafttreten dieser Bestimmung gültig.44
 Art. 26
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
-38
-39
-40
-41
+42
+43
+44
 
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002
-312).
+12
+
 [AS 1973 116, 1978 199, 1980 536 Art. 91, 1987 791, 1992 2497, 1996 1035 Ziff. II,
 1997 17 Art. 38 Ziff. 2]
 Aufgehoben durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312).
 Eingefügt durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001, in Kraft seit
 1. März 2002 (AS 2002 312).
 
-11
+Kriegsmaterialverordnung
 
 514.511
-
-Ausrüstung
-
-Anhang 142
+Anhang 145
 (Art. 2)
 
 Liste des Kriegsmaterials
 Anmerkung:
 Die in dieser Liste als Anhang zur Kriegsmaterialverordnung aufgeführten Güter entstammen
-der sogenannten «Munitions List» (ML) der Vereinbarung von Wassenaar. Die Nummern der
+der so genannten «Munitions List» (ML) der Vereinbarung von Wassenaar. Die Nummern der
 einzelnen Positionen entsprechen denjenigen der ML. Alle in dieser Liste nicht aufgeführten,
 jedoch in der ML enthaltenen Güter fallen als «besondere militärische Güter» unter den Geltungsbereich des Güterkontrollgesetzes vom 13. Dezember 1996 (SR 946.202).
 
@@ -836,15 +836,15 @@ Bemannte und unbemannte Luftfahrzeuge inkl. entsprechende Triebwerke
 Elektronische Ausrüstung
 Waffensysteme mit hoher kinetischer Energie
 Spezialpanzer- oder Schutzausrüstungen
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur ML)
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung zur ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung zur ML)
 Schmiedestücke, Gussstücke und andere unfertige Erzeugnisse
 Verschiedene Ausrüstungsgegenstände (Roboter etc.)
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung zur ML)
 Strahlenwaffen-Systeme (z.B. Laser-Systeme)
 Kryogenische (Tieftemperatur-) und supraleitende Ausrüstung
 Software
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung zur ML)
 
 KM 3
 KM 4
@@ -867,16 +867,16 @@ KM 20
 KM 21
 KM 22
 
-42
+45
 
-12
+Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999 (AS 1999 2454) und II der V vom
+21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
 
-Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Okt. 1999 (AS 1999
-2454) und II der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
-
-Kriegsmaterialverordnung
+13
 
 514.511
+
+Ausrüstung
 
 Position
 
@@ -884,8 +884,8 @@ Güterumschreibung
 
 KM 1
 
-Hand- und Faustfeuerwaffen jeglichen Kalibers und Zubehör sowie
-besonders konstruierte Bestandteile hierfür, jedoch ohne:
+Hand- und Faustfeuerwaffen jeglichen Kalibers und Zubehör
+sowie besonders konstruierte Bestandteile hierfür, jedoch ohne:
 a.
 
 eindeutig erkennbare Jagd- und Sportwaffen (z. B. nach ISSFNorm), die in derselben Ausführung nicht auch Kampfwaffen
@@ -913,13 +913,14 @@ Waffen, die keine von Nummer KM 3 erfasste Munition verschiessen können.
 
 KM 2
 
-Bewaffnung oder Waffen jeglichen Kalibers (jedoch ohne Hand und
-Faustfeuerwaffen der KM 1), Werfer und Zubehör wie folgt sowie
-besonders konstruierte Bestandteile hierfür:
+Bewaffnung oder Waffen jeglichen Kalibers (jedoch ohne Hand
+und Faustfeuerwaffen der KM 1), Werfer und Zubehör wie folgt
+sowie besonders konstruierte Bestandteile hierfür:
 a.
 
 Geschütze, Haubitzen, Kanonen, Mörser, Panzerabwehrwaffen,
-Einrichtungen zum Abfeuern von Geschossen und Raketen, militärische Flammenwerfer und rückstossfreie Waffen;
+Einrichtungen zum Abfeuern von Geschossen und Raketen,
+militärische Flammenwerfer und rückstossfreie Waffen;
 
 Anmerkung:
 KM 2.a. schliesst Injektoren, Messgeräte, Speichertanks und besonders konstruierte Bestandteile für den Einsatz von flüssigen Treibladungen für einen der
@@ -935,21 +936,23 @@ KM 2.b. erfasst nicht Signalpistolen.
 
 KM 3
 
-Munition für die von den Positionen KM 1, KM 2 oder KM 12 erfassten Waffen sowie besonders konstruierte Bestandteile hierfür
+Munition für die von den Positionen KM 1, KM 2 oder KM 12
+erfassten Waffen sowie besonders konstruierte Bestandteile hierfür
 Anmerkungen:
 1. Besonders konstruierte Bestandteile schliessen ein:
-a. Metall- oder Kunststoffbestandteile, z.B. Ambosse in Zündhütchen, Geschossmäntel, Patronengurtglieder, Führungsringe und
-andere Munitionsbestandteile aus Metall;
+a. Metall- oder Kunststoffbestandteile, z.B. Ambosse in Zündhütchen,
+Geschossmäntel, Patronengurtglieder, Führungsringe und andere
+Munitionsbestandteile aus Metall;
 b. Sicherungseinrichtungen, Zünder, Sensoren und Anzündvorrichtungen;
 c. Stromquellen für die einmalige Abgabe einer hohen Leistung;
 
-13
+14
 
-514.511
+Kriegsmaterialverordnung
 
 Position
 
-Ausrüstung
+514.511
 
 Güterumschreibung
 
@@ -962,12 +965,15 @@ KM 4
 
 abbrennbare Hülsen für Treibladungen;
 Submunition einschliesslich Bomblets, Minelets und endphasengelenkter Geschosse.
-KM 3 erfasst nicht Munition ohne Geschoss (Manöver-, Signalmunition) und Exerziermunition mit gelochter Pulverkammer.
+KM 3 erfasst nicht Munition ohne Geschoss (Manöver-, Signalmunition)
+und Exerziermunition mit gelochter Pulverkammer.
 
-Bomben, Torpedos, Raketen, Flugkörper sowie zugehörige Ausrüstung und Zubehör wie folgt, besonders konstruiert für Kampf- oder
-Gefechtszwecke, und besonders konstruierte Bestandteile hierfür:
-Bomben, Torpedos, Granaten, Rauch- und Nebelbüchsen, Raketen, Minen, Flugkörper, Wasserbomben, Sprengkörper-Ladungen, Vorrichtungen und Zubehör, militärische Pyrotechnika, Leuchtpatronen und Darstellungsmunition (d.h. Ausrüstung, welche die Eigenschaften einer der
-von KM 4 erfassten Waren simuliert).
+Bomben, Torpedos, Raketen, Flugkörper sowie zugehörige Ausrüstung und Zubehör wie folgt, besonders konstruiert für Kampfoder Gefechtszwecke, und besonders konstruierte Bestandteile
+hierfür:
+Bomben, Torpedos, Granaten, Rauch- und Nebelbüchsen, Raketen,
+Minen, Flugkörper, Wasserbomben, Sprengkörper-Ladungen, Vorrichtungen und Zubehör, militärische Pyrotechnika, Leuchtpatronen und
+Darstellungsmunition (d.h. Ausrüstung, welche die Eigenschaften einer
+der von KM 4 erfassten Waren simuliert).
 Anmerkung:
 KM 4 schliesst ein:
 1. Rauch- und Nebelgranaten, Feuerbomben, Brandbomben und Sprengkörper;
@@ -975,7 +981,8 @@ KM 4 schliesst ein:
 
 KM 5
 
-Feuerleiteinrichtungen, besonders konstruiert für Kampfund Gefechtszwecke, wie folgt, sowie besonders konstruierte Bestandteile und besonders konstruiertes Zubehör hierfür
+Feuerleiteinrichtungen, besonders konstruiert für Kampfund Gefechtszwecke, wie folgt, sowie besonders konstruierte
+Bestandteile und besonders konstruiertes Zubehör hierfür
 a.
 b.
 
@@ -983,17 +990,19 @@ KM 6
 
 Waffenzielgeräte, Bombenzielrechner, Rohrwaffenrichtgeräte und Waffensteuersysteme;
 Zielerfassungs-, Zielzuordnungs-, Zielentfernungsmess- oder Zielverfolgungssysteme; Ortungs- oder Datenverknüpfungsvorrichtungen (data
-fusion) und Ausrüstung zur Sensorintegration (sensor integration
-equipment).
+fusion) und Ausrüstung zur Sensorintegration (sensor integration equipment).
 
-Panzer- und andere Landfahrzeuge und Bestandteile hierfür, besonders konstruiert oder geändert für Kampf- und Gefechtszwecke
+Panzer- und andere Landfahrzeuge und Bestandteile hierfür,
+besonders konstruiert oder geändert für Kampf- und
+Gefechtszwecke
 Technische Anmerkung:
 «Landfahrzeuge» im Sinne der KM 6 schliessen auch entsprechend ausgerüstete
 Anhänger ein.
 Anmerkungen:
 1. KM 6 schliesst ein:
 a. Panzerfahrzeuge mit oder ohne Bewaffnung, die spezifisch für
-Kampf- und Gefechtszwecke konzipiert oder abgeändert sind (umfasst auch Entpannungs- und Bergungspanzer)
+Kampf- und Gefechtszwecke konzipiert oder abgeändert sind
+(umfasst auch Entpannungs- und Bergungspanzer)
 b. andere Fahrzeuge aller Art, die spezifisch für den Einsatz von Waffen konzipiert oder abgeändert worden sind (wie z.B. Kampf- und
 Gefechtsfahrzeuge, bewaffnet oder unbewaffnet, ausgestattet mit
 Lafetten oder Ausrüstung zum Minenlegen oder zum Starten der
@@ -1001,11 +1010,13 @@ von KM 4 erfassten Waffen);
 c. Raupenfahrzeuge, die spezifisch für Kampf- und Gefechtszwecke
 konzipiert oder abgeändert sind.
 
-14
+15
 
-Kriegsmaterialverordnung
+514.511
 
 Position
+
+Ausrüstung
 
 Güterumschreibung
 
@@ -1014,8 +1025,6 @@ Güterumschreibung
 3.
 
 KM 7
-
-514.511
 
 Die Konzipierung oder Änderung eines der erwähnten Landfahrzeuge
 spezifisch für Kampf- und Gefechtszwecke kann eine bauliche, elektrische oder mechanische Änderung bedeuten, die ein oder mehrere entsprechend konstruierte Bestandteile betrifft. Solche Bestandteile schliessen ein:
@@ -1031,6 +1040,7 @@ Tränengase und andere Reizstoffe zur Bekämpfung von Unruhen:
 2. CS: o-Chlorbenzylidenmalodinitril (CAS-Nr. 2698-41-1);
 3. CN: ω-Chloracetophenon (CAS-Nr. 532-27-4);
 4. CR: Dibenz(b,f)-1,4-oxazepin (CAS-Nr. 257-07-8).
+
 Anmerkungen:
 1. Nicht erfasst sind:
 a. Bromessigsäureethylester;
@@ -1051,6 +1061,8 @@ KM 8
 Militärische Explosivstoffe und Brennstoffe, einschliesslich Treibstoffe:
 a.
 
+16
+
 Explosivstoffe und Treibstoffe, welche die folgenden Leistungsparameter erfüllen:
 1. Explosivstoffe mit einer Detonationsgeschwindigkeit grösser als 8700 m/s oder einem Detonationsdruck grösser als
 34 GPa (340 kbar);
@@ -1058,13 +1070,11 @@ Explosivstoffe und Treibstoffe, welche die folgenden Leistungsparameter erfülle
 grösser/gleich 25 GPa (250 kbar) ergeben und bei Temperaturen grösser/gleich 250°C (523 K) für die Dauer von
 5 min oder länger stabil bleiben;
 
-15
-
 514.511
 
-Position
+Kriegsmaterialverordnung
 
-Ausrüstung
+Position
 
 Güterumschreibung
 
@@ -1077,8 +1087,8 @@ Güterumschreibung
 
 7.
 
-Feststofftreibmittel der UN-Klasse 1.1 mit einem theoretisch erreichbaren spezifischen Impuls (bei Standardbedingungen) von mehr als 250 s bei metallfreien oder mehr
-als 270 s bei aluminiumhaltigen Mischungen;
+Feststofftreibmittel der UN-Klasse 1.1 mit einem theoretisch erreichbaren spezifischen Impuls (bei Standardbedingungen) von mehr als 250 s bei metallfreien oder
+mehr als 270 s bei aluminiumhaltigen Mischungen;
 Feststofftreibmittel der UN-Klasse 1.3 mit einem theoretisch erreichbaren spezifischen Impuls von mehr als 230 s
 bei halogenfreien, 250 s bei metallfreien und 266 s bei
 metallhaltigen Mischungen;
@@ -1113,21 +1123,24 @@ und nicht deren Einzelkomponenten
 
 KM 9
 
-Kriegsschiffe und Zubehör wie folgt sowie Bestandteile hierfür, besonders konstruiert für Kampf- und Gefechtszwecke:
+Kriegsschiffe und Zubehör wie folgt sowie Bestandteile hierfür,
+besonders konstruiert für Kampf- und Gefechtszwecke:
 a.
-
-16
 
 Kampfschiffe oder Schiffe, besonders konstruiert oder besonders geändert für Angriffs- oder Verteidigungshandlungen (über
 oder unter Wasser), auch wenn für nicht-militärische Zwecke
 umgebaut, und ungeachtet ihres derzeitigen Reparaturzustands
 oder ihrer Betriebsfähigkeit oder ob sie Waffeneinsatzsysteme
-oder Panzerungen enthalten, sowie Schiffskörper oder Teile
-von Schiffskörpern für solche Schiffe;
+oder Panzerungen enthalten, sowie Schiffskörper oder Teile von
+Schiffskörpern für solche Schiffe;
 
-Kriegsmaterialverordnung
+17
+
+514.511
 
 Position
+
+Ausrüstung
 
 Güterumschreibung
 
@@ -1135,10 +1148,9 @@ b.
 
 KM 10
 
-514.511
-
 Motoren wie folgt:
-1. Dieselmotoren, besonders konstruiert für U-Boote, mit allen folgenden Eigenschaften:
+1. Dieselmotoren, besonders konstruiert für U-Boote, mit
+allen folgenden Eigenschaften:
 a. Leistung grösser/gleich 1,12 MW (1500 PS); und
 b. Drehzahl grösser/gleich 700 U/min;
 2. Elektromotoren, besonders konstruiert für U-Boote, mit
@@ -1147,11 +1159,11 @@ a. Leistung grösser als 0,75 MW (1000 PS);
 b. schnell umsteuerbar;
 c. flüssigkeitsgekühlt; und
 d. vollständig gekapselt;
-3. nicht-magnetische Dieselmotoren mit einer Leistung grösser/gleich 37,3 kW (50 PS) und mit einem nicht-magnetischem Anteil von mehr als 75% des Gesamtgewichts.
+3. nicht-magnetische Dieselmotoren mit einer Leistung grösser/gleich 37,3 kW (50 PS) und mit einem nicht-magnetischem Anteil von mehr als 75 % des Gesamtgewichts.
 
-Luftfahrzeuge, unbemannte Luftfahrzeuge, Triebwerke, Luftfahrzeug-Ausrüstung, Zusatzausrüstung und Bestandteile, besonders
-konstruiert oder geändert für Kampf- oder Gefechtszwecke, wie
-folgt:
+Luftfahrzeuge, unbemannte Luftfahrzeuge, Triebwerke,
+Luftfahrzeug-Ausrüstung, Zusatzausrüstung und Bestandteile,
+besonders konstruiert oder geändert für Kampf- oder Gefechtszwecke, wie folgt:
 a.
 
 Kampfflugzeuge und -hubschrauber und besonders konstruierte
@@ -1177,20 +1189,18 @@ Anmerkungen:
 1. KM 10.b. erfasst nicht Luftfahrzeuge oder Varianten dieser Luftfahrzeuge, besonders konstruiert für militärische Zwecke, die:
 a. nicht für eine militärische Verwendung konfiguriert sind und die
 nicht mit technischen Ausrüstungen oder Zusatzeinrichtungen versehen sind, die für Kampf- oder Gefechtszwecke besonders konstruiert oder geändert sind; und
-b. von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für die zivile Verwendung zugelassen sind.
-2. KM 10.c. erfasst nicht:
-a. Triebwerke, konstruiert oder geändert für Kampf- oder Gefechtszwecke , die von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für die Verwendung in zivilen Luftfahrzeugen zugelassen sind,
-sowie deren besonders konstruierte Bestandteile;
+b. von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für die
+zivile Verwendung zugelassen sind.
 
-17
+18
 
-514.511
+Kriegsmaterialverordnung
 
 Position
 
-Ausrüstung
-
 Güterumschreibung
+
+2.
 
 3.
 
@@ -1198,26 +1208,36 @@ Güterumschreibung
 
 KM 11
 
+514.511
+
+KM 10.c. erfasst nicht:
+a. Triebwerke, konstruiert oder geändert für Kampf- oder Gefechtszwecke , die von einer Zivilluftfahrtbehörde eines Teilnehmerstaates für die Verwendung in zivilen Luftfahrzeugen zugelassen sind,
+sowie deren besonders konstruierte Bestandteile;
 b. Kolbentriebwerke oder deren besonders konstruierte Bestandteile.
 Die Erfassung in KM 10.b. und KM 10.c. von besonders konstruierten
 Bestandteilen und zugehöriger Ausrüstung für nicht-militärische Luftfahrzeuge oder Triebwerke, die für Kampf- und Gefechtszwecke geändert sind, erstreckt sich nur auf solche militärischen Bestandteile und
 zugehörige militärische Ausrüstung, die für die Änderung für Kampfoder Gefechtszwecke nötig sind.
 KM 10.d umfasst keine Aufklärungsdrohnen.
 
-Elektronische Ausrüstung, soweit nicht anderweitig von dieser Liste
-erfasst, besonders konstruiert für Kampf- und Gefechtszwecke, und
-besonders konstruierte Bestandteile hierfür
+Elektronische Ausrüstung, soweit nicht anderweitig von dieser
+Liste erfasst, besonders konstruiert für Kampf- und Gefechtszwecke, und besonders konstruierte Bestandteile hierfür
 Anmerkung:
 KM 11 schliesst folgende Ausrüstung ein:
-a. Ausrüstung für elektronische Gegenmassnahmen (ECM) und elektronische Schutzmassnahmen (ECCM), einschliesslich elektronischer Ausrüstung zum Stören und Gegenstören, d.h. Geräte, konstruiert, um in Radar- oder Funkgeräten Störsignale oder verfälschende Signale zu erzeugen oder auf andere Weise den Empfang, den Betrieb oder die Wirksamkeit gegnerischer Empfänger einschliesslich der Geräte für Gegenmassnahmen zu stören;
+a. Ausrüstung für elektronische Gegenmassnahmen (ECM) und elektronische Schutzmassnahmen (ECCM), einschliesslich elektronischer Ausrüstung zum Stören und Gegenstören, d.h. Geräte, konstruiert, um in
+Radar- oder Funkgeräten Störsignale oder verfälschende Signale zu
+erzeugen oder auf andere Weise den Empfang, den Betrieb oder die
+Wirksamkeit gegnerischer Empfänger einschliesslich der Geräte für
+Gegenmassnahmen zu stören;
 b. Ausrüstung für Unterwassergegenmassnahmen einschliesslich akustischer und magnetischer Störung und Täuschung, die in Sonarempfängern Störsignale oder verfälschende Signale erzeugen.
 
 KM 12
 
 Waffensysteme mit hoher kinetischer Energie (high velocity kinetic
-energy weapon systems) wie folgt sowie besonders konstruierte Bestandteile hierfür:
+energy weapon systems) wie folgt sowie besonders konstruierte
+Bestandteile hierfür:
 Waffensysteme mit hoher kinetischer Energie (kinetic energy weapon
-systems), besonders konstruiert für die Vernichtung oder Abwehr (Unterbrechung des Einsatzes) eines gegnerischen Objekts.
+systems), besonders konstruiert für die Vernichtung oder Abwehr
+(Unterbrechung des Einsatzes) eines gegnerischen Objekts.
 Anmerkungen:
 1. KM 12 schliesst folgende Ausrüstung ein, sofern sie besonders konstruiert ist für Waffensysteme mit hoher kinetischer Energie:
 a. Startantriebssysteme, die Massen grösser als 0,1 g auf Geschwindigkeiten über 1,6 km/s in den Betriebsarten Einzelfeuer oder
@@ -1227,46 +1247,47 @@ b. Ausrüstung für die Erzeugung von Primärenergie, Elektroschutz
 die Handhabung von Treibstoffen, elektrische Schnittstellen zwischen Stromversorgung, Geschütz und anderen elektrischen Richtfunktionen des Turms;
 c. Zielerfassungs-, Zielverfolgungs-, Feuerleitsysteme und Systeme
 zur Wirkungsermittlung;
-d. Zielsuch-, Zielansteuerungssysteme und Systeme zur Umlenkung
-des Vortriebs (seitliche Beschleunigung) für Geschosse.
-2. KM 12 erfasst Systeme, die eine der folgenden Antriebsarten verwenden:
-a. elektromagnetisch;
-b. elektrothermisch;
 
-18
-
-Kriegsmaterialverordnung
-
-Position
+19
 
 514.511
 
+Position
+
+Ausrüstung
+
 Güterumschreibung
 
-c.
 d.
-e.
+
+2.
 
 3.
 4.
 
 KM 13
 
-Plasmaantrieb;
-Leichtgasantrieb; oder
-chemisch (sofern in Kombination mit den zu a bis d aufgeführten
+Zielsuch-, Zielansteuerungssysteme und Systeme zur Umlenkung
+des Vortriebs (seitliche Beschleunigung) für Geschosse.
+KM 12 erfasst Systeme, die eine der folgenden Antriebsarten verwenden:
+a. elektromagnetisch;
+b. elektrothermisch;
+c. Plasmaantrieb;
+d. Leichtgasantrieb; oder
+e. chemisch (sofern in Kombination mit den zu a bis d aufgeführten
 Antriebsarten verwendet).
 KM 12 erfasst nicht die Technologie für die magnetische Induktion zum
 Dauerantrieb ziviler Transporteinrichtungen.
-Waffen, die Unterkalibermunition verwenden oder allein mit chemischem Antrieb arbeiten, und Munition hierfür: siehe KM 1, KM 2,
-KM 3 und KM 4.
+Waffen, die Unterkalibermunition verwenden oder allein mit chemischem Antrieb arbeiten, und Munition hierfür: siehe KM 1, KM 2, KM 3
+und KM 4.
 
 Spezialpanzer- oder Schutzausrüstung und Konstruktionen sowie
 Bestandteile wie folgt:
 a.
 
 Panzerplatten wie folgt:
-1. hergestellt, um einen militärischen Standard oder eine militärische Spezifikation zu erfüllen; oder
+1. hergestellt, um einen militärischen Standard oder eine
+militärische Spezifikation zu erfüllen; oder
 2. geeignet für Kampf- oder Gefechtszwecke;
 
 b.
@@ -1279,66 +1300,77 @@ einer explosionsreaktiven Panzerung oder zum Bau militärischer Unterstände (sh
 
 KM 14
 
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur
-ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung
+zur ML)
 
 KM 15
 
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur
-ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung
+zur ML)
 
 KM 16
 
-Schmiedestücke, Gussstücke und andere unfertige Erzeugnisse, deren Verwendung in einer erfassten Ware anhand von Materialzusammensetzung, Geometrie oder Funktion bestimmt werden kann
-und die für eine der von den Positionen KM 1, KM 2, KM 3, KM 4,
-KM 6, KM 9, KM 10, KM 12 oder KM 19 erfassten Waren besonders konstruiert sind
+Schmiedestücke, Gussstücke und andere unfertige Erzeugnisse,
+deren Verwendung in einer erfassten Ware anhand von Materialzusammensetzung, Geometrie oder Funktion bestimmt werden
+kann und die für eine der von den Positionen KM 1, KM 2, KM 3,
+KM 4, KM 6, KM 9, KM 10, KM 12 oder KM 19 erfassten Waren
+besonders konstruiert sind
+
+20
+
+Kriegsmaterialverordnung
+
+514.511
+
+Position
+
+Güterumschreibung
 
 KM 17
 
-Verschiedene Ausrüstungsgegenstände, Materialien und Bibliotheken wie folgt sowie besonders konstruierte Bestandteile hierfür:
+Verschiedene Ausrüstungsgegenstände, Materialien und
+Bibliotheken wie folgt sowie besonders konstruierte Bestandteile
+hierfür:
 a.
 
-Roboter, Robotersteuerungen und Roboter-Endeffektoren, besonders konstruiert für Kampf- oder Gefechtszwecke;
+Roboter, Robotersteuerungen und Roboter-Endeffektoren,
+besonders konstruiert für Kampf- oder Gefechtszwecke;
 
 b.
 
 Bibliotheken (parametrische technische Datenbanken), besonders entwickelt für Kampf- oder Gefechtszwecke in Verbindung
 mit Ausrüstung, die von dieser Liste erfasst wird;
 
-19
-
-514.511
-
-Position
-
-Ausrüstung
-
-Güterumschreibung
-
 c.
 
-Nukleare Energieerzeugungs- oder Antriebsausrüstung, einschliesslich Kernreaktoren, besonders konstruiert für Kampfoder Gefechtszwecke, sowie besonders für Kampf- oder Gefechtszwecke konstruierte oder geänderte Bestandteile.
+Nukleare Energieerzeugungs- oder Antriebsausrüstung, einschliesslich Kernreaktoren, besonders konstruiert für Kampfoder Gefechtszwecke, sowie besonders für Kampf- oder
+Gefechtszwecke konstruierte oder geänderte Bestandteile.
 
 Technische Anmerkung:
-«Bibliothek» (parametrische technische Datenbank) im Sinne von KM 17 ist eine Sammlung technischer Informationen militärischer Natur, deren Ausnutzung
-die Leistungsfähigkeit militärischer Ausrüstung oder Systeme erhöhen kann.
+«Bibliothek» (parametrische technische Datenbank) im Sinne von KM 17 ist
+eine Sammlung technischer Informationen militärischer Natur, deren Ausnutzung die Leistungsfähigkeit militärischer Ausrüstung oder Systeme erhöhen
+kann.
 
 KM 18
 
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur
-ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung
+zur ML)
 
 KM 19
 
-Strahlenwaffen-Systeme wie folgt und besonders konstruierte Bestandteile hierfür:
+Strahlenwaffen-Systeme wie folgt und besonders konstruierte
+Bestandteile hierfür:
 a.
 
 Laser-Systeme, besonders konstruiert für die Vernichtung oder
-Abwehr (Unterbrechung des Einsatzes) eines gegnerischen Objekts;
+Abwehr (Unterbrechung des Einsatzes) eines gegnerischen
+Objekts;
 
 b.
 
-Teilchenstrahl-Systeme, geeignet für die Vernichtung oder Abwehr (Unterbrechung des Einsatzes) eines gegnerischen Objekts;
+Teilchenstrahl-Systeme, geeignet für die Vernichtung oder
+Abwehr (Unterbrechung des Einsatzes) eines gegnerischen
+Objekts;
 
 c.
 
@@ -1352,46 +1384,43 @@ Strahl mit Vernichtungswirkung aussenden;
 c. Hochfrequenzsendern mit hoher Impulsenergie oder hoher Durchschnittsenergie, die ein ausreichend starkes Feld erzeugen, um
 elektronische Schaltungen in einem entfernt liegenden Ziel ausser
 Betrieb zu setzen.
-2. KM 19 schliesst folgende Ausrüstung ein, sofern sie besonders konstruiert ist für Strahlenwaffensysteme:
+
+21
+
+514.511
+
+Position
+
+Ausrüstung
+
+Güterumschreibung
+
+2.
+
+KM 20
+
+KM 19 schliesst folgende Ausrüstung ein, sofern sie besonders konstruiert ist für Strahlenwaffensysteme:
 a. Geräte für die Erzeugung von Primärenergie, Energiespeicher,
 Schaltvorrichtungen, Geräte für die Energiekonditionierung und
 Geräte für die Handhabung von Treibstoffen;
 b. Zielerfassungs- und Zielverfolgungssysteme;
-c. Systeme für die Auswertung der Schadenswirkung, Zerstörung
-oder Einsatzunterbrechung;
+c. Systeme für die Auswertung der Schadenswirkung, Zerstörung oder
+Einsatzunterbrechung;
 d. Geräte für die Strahllenkung, -ausbreitung und -ausrichtung;
 e. Geräte für die rasche Strahlschwenkung zur schnellen Bekämpfung
 von Mehrfachzielen;
 f. anpassungsfähige Optiken oder Phasenkonjugatoren (phase conjugators);
-
-20
-
-514.511
-
-Kriegsmaterialverordnung
-
-Position
-
-Güterumschreibung
-
-g.
-h.
-i.
-j.
-k.
-
-KM 20
-
-Strominjektoren für negative Wasserstoffionenstrahlen;
-weltraumgeeignete Beschleuniger-Bestandteile (accelerator components);
-negative Ionenstrahl-Ausweitungs-Ausrüstung (negative ion beam
+g. Strominjektoren für negative Wasserstoffionenstrahlen;
+h. weltraumgeeignete Beschleuniger-Bestandteile (accelerator components);
+i. negative Ionenstrahl-Ausweitungs-Ausrüstung (negative ion beam
 funnelling equipment);
-Ausrüstung zur Steuerung und Schwenkung eines energiereichen
+j. Ausrüstung zur Steuerung und Schwenkung eines energiereichen
 Ionenstrahls;
-weltraumgeeignete Folien zur Neutralisierung von negativen Wasserstoffisotopenstrahlen.
+k. weltraumgeeignete Folien zur Neutralisierung von negativen Wasserstoffisotopenstrahlen.
 
 Kryogenische (Tieftemperatur-) und supraleitende Ausrüstung wie
-folgt sowie besonders konstruierte Bestandteile und besonders konstruiertes Zubehör hierfür:
+folgt sowie besonders konstruierte Bestandteile und besonders
+konstruiertes Zubehör hierfür:
 a.
 
 Ausrüstung, besonders konstruiert oder ausgelegt für den Einbau in ein Land-, See-, Luft- oder Raumfahrzeug für Kampfoder Gefechtszwecke nach dieser Liste, und fähig, während der
@@ -1406,35 +1435,45 @@ hergestellt sind.
 
 b.
 
-supraleitende elektrische Ausrüstung (rotierende Maschinen
-und Transformatoren), besonders konstruiert oder besonders
-ausgelegt für den Einbau in ein Land-, See-, Luft- oder Raumfahrzeug für Kampf- oder Gefechtszwecke nach dieser Liste,
-und betriebsfähig während der Fahrt.
+supraleitende elektrische Ausrüstung (rotierende Maschinen und
+Transformatoren), besonders konstruiert oder besonders ausgelegt für den Einbau in ein Land-, See-, Luft- oder Raumfahrzeug
+für Kampf- oder Gefechtszwecke nach dieser Liste, und
+betriebsfähig während der Fahrt.
 
 Anmerkung:
 KM 20.b. erfasst nicht hybride, homopolare Gleichstromgeneratoren mit einem
-einpoligen, normal ausgelegten Metallanker, der in einem Magnetfeld rotiert,
-das mit Hilfe supraleitender Wicklungen erzeugt wird, vorausgesetzt, dass diese
+einpoligen, normal ausgelegten Metallanker, der in einem Magnetfeld rotiert, das
+mit Hilfe supraleitender Wicklungen erzeugt wird, vorausgesetzt, dass diese
 Wicklungen die einzige supraleitende Baugruppe im Generator sind.
+
+22
+
+Kriegsmaterialverordnung
+
+Position
+
+Güterumschreibung
 
 KM 21
 
 Software wie folgt:
+
+514.511
+
 Software, besonders entwickelt oder geändert für die Verwendung von
 Gütern, die von dieser Liste erfasst werden.
-
 KM 22
 
-(Enthält kein KM; aufgeführt nur damit analoge Numerierung zur
-ML)
+(Enthält kein KM; aufgeführt nur damit analoge Nummerierung
+zur ML)
 
-21
+23
 
 514.511
 
 Ausrüstung
 
-Anhang 243
+Anhang 246
 (Art. 6 und 7)
 
 Liste der Länder, für die nach den Artikeln 6 und 7 KMV
@@ -1465,9 +1504,9 @@ Tschechische Republik
 Ungarn
 USA
 
-43
+46
 
-22
+24
 
 Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2454).
