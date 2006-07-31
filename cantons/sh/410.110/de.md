@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.110"
 title: "Schuldekret"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/72399/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/72400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14328"
 format: "pdf"
 ---
@@ -33,7 +33,40 @@ beeinträchtigt wird.
 Verteilung des Unterrichts
 1 Am Kindergarten, an der Primar- und der Orientierungsschule ist der Samstag schulfrei.
 2 Zusätzlich ist ein halber Tag, in der Regel im ganzen Kanton derselbe, schulfrei zu halten.
-3 Der Unterricht ist ausgeglichen auf die Unterrichtstage und auf die Vor- und Nachmittage zu verteilen.
+3 Der Unterricht am Kindergarten und an der Primarschule findet an mindestens acht Halbtagen statt. 34)
+
+§ 2a 35)
+Blockzeiten
+1 An der Primarschule werden die Schüler an allen Vormittagen während mindestens vier Lektionen unterrichtet. Diese vier Lektionen sind im
+
+Stundenplan in den Zeitraum zwischen 08.00 und 12.00 Uhr zu legen.
+2 Innerhalb einer Gemeinde gelten für den Kindergarten und die Primarschule die gleichen Unterrichtszeiten.
+3 Damit Abteilungsunterricht beziehungsweise Teamteaching möglich ist, steht den Klassen insgesamt folgende Anzahl Lektionen zur
+
+Verfügung:
+a)
+
+1. Klasse: 37
+
+b)
+
+2. Klasse: 37
+
+c)
+
+3. Klasse: 33
+
+d)
+
+4. Klasse: 33
+
+e)
+
+5. Klasse: 35
+
+f)
+
+6. Klasse: 35
 
 II.
 
@@ -130,22 +163,25 @@ c)
 
 d)
 
-e)
-
 Orientierungsschule, nach Ablauf der Probezeit
 Sekundarschulklassen
 Realschulklassen
-Schulabteilungen der Orientierungsschule mit
-zusammengelegten Klassen, nach Ablauf der Probezeit
-Sekundarschulklassen
-Realschulklassen
-Kantonsschule, nach Ablauf der Probezeit
 
 24 Schüler
 20 Schüler
 
+Schulabteilungen der Orientierungsschule mit
+zusammengelegten Klassen, nach Ablauf der Probezeit
+Sekundarschulklassen
+Realschulklassen
+
 22 Schüler
+
 18 Schüler
+e)
+
+Kantonsschule, nach Ablauf der Probezeit
+
 25 Schüler
 
 2 Eine Klasse soll nicht mehr umfassen als: 26)
@@ -230,6 +266,7 @@ Die Kantonsschule
 
 § 17
 Aufnahme allgemein
+
 1 Schüler, die mehr als zwei Jahre älter sind als diejenigen des entsprechenden Schülerjahrganges, werden nur mit Zustimmung der Schulleitung
 zur Aufnahmeprüfung in die Maturitätsschule und die Diplommittelschule zugelassen. 7)
 2 Die Einzelheiten der Aufnahmeverfahren für die verschiedenen Abteilungen der Kantonsschule werden durch Verordnung des Erziehungsrates
@@ -246,7 +283,6 @@ Unterrichtsbelastung der Schüler
 Die Unterrichtsbelastung der Schüler an der Kantonsschule darf in den obligatorischen Fächern 39 Lektionen pro Woche nicht übersteigen.
 § 20 7)
 Prüfungen
-
 1 Die Ausbildung an der Kantonsschule wird durch Prüfungen abgeschlossen.
 2 Der Umfang, die Durchführung und die Bestehensbedingungen der Abschlussprüfungen werden unter Berücksichtigung der Maturitäts-
 
@@ -310,16 +346,15 @@ Dauer
 
 Der Unterricht an der Diplommittelschule umfasst drei Schuljahre.
 
-E.
-
 Die Pädagogische Hochschule 23)
+
+E.
 
 § 29 23)
 Zweck
 
 Die Pädagogische Hochschule dient der Aus- und Weiterbildung der Lehrkräfte auf der Stufe Primarschule und Kindergarten.
 § 30 23)
-
 Eintritt
 1 Voraussetzungen für den Eintritt zukünftiger Lehrkräfte der Vorschulstufe sind:
 
@@ -463,6 +498,7 @@ Verpflichtung für die Durchführung von Lagern
 
 Die Schulbehörde kann Lehrer verpflichten, Klassen-, Sport- und Ferienlager oder andere Veranstaltungen für öffentliche Schulen während der
 Schul- oder Ferienzeit zu leiten.
+
 § 46 3)
 Dauer der Unterrichtslektionen
 
@@ -504,7 +540,6 @@ erreicht haben, um drei Lektionen entlastet. Entlastete Lehrer dürfen keine Üb
 2 Lehrer, die auf die Altersentlastung verzichten, haben ein entsprechendes Gesuch an die Schulbehörde zu richten.
 
 § 48
-
 Lehrfreiheit
 
 Die Freiheit in der Wahl des Lehrstoffes und der Lehrverfahren gilt, wenn die Gewähr besteht, dass die Erreichung der Lehrziele gesichert ist,
@@ -579,7 +614,6 @@ der Schulbehörden weisungsberechtigt.
 
 a) sie beaufsichtigt die allgemeine Schulführung sowie das Schulverhalten der Schüler;
 b) sie ist dafür besorgt, dass die Verordnungen über Zeugnisse, Promotionen, Prüfungen und Stundenpläne eingehalten werden und dass die
-
 Schüler vorschriftsgemäss ihre Schulpflicht erfüllen;
 c) sie entscheidet, auf Gesuch der Eltern oder des Lehrers, über den Aufschub der Schulpflicht, über den vorzeitigen Eintritt in die Schule und
 beantragt dem Erziehungsrat die vorzeitige Entlassung aus der Schulpflicht;
@@ -647,7 +681,6 @@ Beitragsleistung des Kantons
 Der Anteil des Kantons an den Ausgaben für die Kindergärten, die Primar- und die Orientierungsschulen, deren Träger die Gemeinden sind,
 beträgt 43,5 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen 32) , eingeschlossen die Arbeitgeberbeiträge für
 Sozialversicherungen.
-
 § 62
 Berechnung der Schulgelder
 
@@ -695,6 +728,7 @@ Amtsblatt 1981, S. 853; Rechtsbuch 1964, Nr. 5
 4) Fassung gemäss D des GR vom 24. März 1986, in Kraft getreten ab Schuljahr
 1990/91 (Amtsblatt 1986, S. 303).
 5) Fassung gemäss GRB vom 6. März 1995, in Kraft getreten am 1. August 1995
+
 (Amtsblatt 1995, S. 362).
 6) SHR 411.102.
 7) Fassung gemäss GRB vom 4. November 1996, in Kraft getreten am 1. August
@@ -712,7 +746,6 @@ August 1997 (Amtsblatt 1996, S. 1609).
 13) SHR 410.302, 413.105.
 14) SHR 413.102.
 15) SHR 410.303.
-
 17) SHR 180.110.
 18) SHR 410.100.
 19) SHR 46.111.
@@ -748,3 +781,11 @@ Abteilungsstunden führen.
 (Amtsblatt 2004, S. 1825, S. 1875).
 33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+34) Fassung gemäss KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006
+(Amtsblatt 2005, S. 641, S. 1522).
+35) Eingefügt durch KRB vom 9. Mai 2005, in Kraft getreten am 1. August 2006
+(Amtsblatt 2005, S. 641, S. 1522). Als Blockzeitenmodell gilt für den
+Kindergarten Modell K 1 gemäss Vorlage des Regierungsrates vom 30.
+November 2004 und für die Primarschule Modell P2+ gemäss Vorlage der
+Spezialkommission vom 24. Februar 2005 zur Einführung von umfassenden
+Blockzeiten am Kindergarten und an der Primarschule.
