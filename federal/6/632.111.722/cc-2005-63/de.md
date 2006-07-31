@@ -4,8 +4,8 @@ sr: "632.111.722"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/63"
 title: "Verordnung vom 22. Dezember 2004 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20050201-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/63/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-63-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ Verordnung
 über die Industrieschutzelemente und
 die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
-vom 22. Dezember 2004 (Stand am 1. Februar 2005)
+vom 22. Dezember 2004 (Stand am 18. Juli 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 1 und 10 des Bundesgesetzes vom 13. Dezember 19741 über
-die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten,
+gestützt auf die Artikel 1 und 10 des Bundesgesetzes vom 13. Dezember 19741
+über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten,
 verordnet:
 Art. 1
 
@@ -64,7 +64,7 @@ AS 2005 523
 1
 SR 632.111.72
 2
-SR 0.632.401.2; BBl 2004 6303
+SR 0.632.401.2
 
 1
 
@@ -129,7 +129,7 @@ Der Beschluss über das Inkrafttreten erfolgte mit Präsidialentscheid vom 26. J
 Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr
 von Erzeugnissen aus Landwirtschaftsprodukten
 
-Anhang
+Anhang6
 (Art. 2 und 5 Abs. 1)
 
 Fr. je
@@ -162,7 +162,7 @@ brutto
 1704.1030
 1704.9010
 1704.9020
-1704.9031
+6
 
 10.—
 10.—
@@ -188,7 +188,6 @@ brutto
 41.—
 41.—
 41.—
-53.—
 53.—
 53.—
 
@@ -277,7 +276,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 40
 20
 21
-16
 
 80
 80
@@ -294,7 +292,9 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 52
 45
 53
-40
+
+Bereinigt gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2861).
 
 3
 
@@ -304,6 +304,7 @@ Fr. je
 100 kg
 brutto
 
+1704.9031
 1704.9032
 1704.9041
 1704.9042
@@ -339,6 +340,7 @@ brutto
 
 4
 
+53.—
 1.—
 53.—
 53.—
@@ -409,12 +411,14 @@ Schweizerischer Zolltarif
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
 16
+16
 24
 56
 72
 61
 61
 
+40
 10
 80
 60
@@ -521,6 +525,7 @@ brutto
 1901.2092
 1901.2094
 1901.2095
+1901.2096
 
 10.—
 10.—
@@ -550,6 +555,7 @@ brutto
 10.—
 10.—
 10.—
+20.—
 20.—
 20.—
 20.—
@@ -625,6 +631,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 50
 55
 55
+55
 
 50
 25
@@ -680,6 +687,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 22
 12
 6
+3
 
 15
 15
@@ -687,6 +695,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 25
 20
 20
+20
 
 17
 12
@@ -718,6 +727,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 5
 5
 
+10
 10
 10
 
@@ -729,7 +739,6 @@ Fr. je
 100 kg
 brutto
 
-1901.2096
 1901.2098
 1901.9011
 1901.9012
@@ -761,10 +770,11 @@ brutto
 1901.9095
 1901.9096
 1902.1110
+1902.1190
+1902.1910
 
 6
 
-20.—
 20.—
 5.—
 5.—
@@ -795,6 +805,8 @@ brutto
 20.—
 20.—
 20.—
+3.—
+3.—
 3.—
 
 Pflanzenfett
@@ -833,24 +845,18 @@ Schweizerischer Zolltarif
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
-55
-75
+90
 60
 60
 60
 60
-
-3
 
 20
-20
-
 5
 5
 5
 5
 
-10
 2
 2
 2
@@ -902,6 +908,8 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 30
 
 145
+30 115
+160
 
 5
 15
@@ -950,6 +958,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 5
 8
 15
+15
 
 30
 
@@ -957,8 +966,6 @@ Fr. je
 100 kg
 brutto
 
-1902.1190
-1902.1910
 1902.1990
 1902.2000
 1902.3000
@@ -989,9 +996,10 @@ brutto
 1905.3210
 1905.3220
 1905.4010
+1905.4021
+1905.4029
+1905.9025
 
-3.—
-3.—
 3.—
 44.—
 44.—
@@ -1022,6 +1030,9 @@ brutto
 27.—
 60.—
 27.—
+60.—
+60.—
+1.—
 
 Pflanzenfett
 
@@ -1062,8 +1073,6 @@ von Erzeugnissen aus Landwirtschaftsprodukten
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
-30 115
-160
 30 130
 60
 60
@@ -1072,8 +1081,6 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 60
 25
 35
-
-15
 
 5
 
@@ -1124,6 +1131,9 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 95
 40
 90
+80
+40
+105
 
 10
 8
@@ -1149,6 +1159,8 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 20
 20
 20
+5
+25
 
 15
 
@@ -1161,6 +1173,8 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 2.5
 25
 5
+5
+15
 
 7
 
@@ -1170,9 +1184,6 @@ Fr. je
 100 kg
 brutto
 
-1905.4021
-1905.4029
-1905.9025
 1905.9029
 1905.9031
 1905.9032
@@ -1197,6 +1208,10 @@ brutto
 2004.9043
 2005.2011
 2005.2012
+2007.1000
+2007.9120
+2007.9921
+2007.9929
 2008.1110
 2008.9998
 2101.1211
@@ -1205,9 +1220,6 @@ brutto
 
 8
 
-60.—
-60.—
-1.—
 1.—
 15.—
 15.—
@@ -1223,6 +1235,10 @@ brutto
 60.—
 60.—
 60.—
+10.—
+10.—
+10.—
+10.—
 10.—
 10.—
 10.—
@@ -1274,9 +1290,8 @@ Schweizerischer Zolltarif
 
 Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
-80
-40
-105
+16
+
 95
 110
 105
@@ -1295,18 +1310,10 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 
 16
 
-16
-
-5
-25
-
 10
 10
 10
 10
-
-5
-15
 
 8
 8
@@ -1355,8 +1362,12 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 2
 
 2
-25
 
+10
+50
+50
+50
+25
 100
 20
 10
@@ -1385,6 +1396,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 120.—
 120.—
 120.—
+44.—
 44.—
 44.—
 44.—
@@ -1455,6 +1467,7 @@ Pflanzenfett
 2106.9073
 2106.9074
 2106.9075
+2106.9076
 
 Frischkartoffeln
 
@@ -1554,6 +1567,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 15
 15
 10
+10
 
 5
 
@@ -1571,6 +1585,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 25
 25
 35
+35
 
 6
 6
@@ -1585,6 +1600,7 @@ Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
 32
 18
 10
+5
 
 9
 
@@ -1594,7 +1610,6 @@ Fr. je
 100 kg
 brutto
 
-2106.9076
 2106.9094
 2106.9095
 2106.9096
@@ -1609,12 +1624,27 @@ brutto
 44.—
 44.—
 44.—
-44.—
 1.50
 1.—
 1.—
 1.—
 1.—
+
+Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
+
+5
+
+60
+35
+
+40
+
+20
+300
+301
+301
+301
+301
 
 Pflanzenfett
 
@@ -1649,23 +1679,3 @@ des schweizerischen
 Zolltarifs
 
 Schweizerischer Zolltarif
-
-Menge der Grundstoffe in Kilo je 100 kg Eigengewicht des Fertigproduktes
-
-10
-5
-
-35
-60
-35
-
-40
-
-5
-
-20
-300
-301
-301
-301
-301
