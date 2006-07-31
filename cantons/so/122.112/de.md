@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/76329/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/76335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-RRB vom 11. April 2000
+RRB vom 11. April 2000 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -67,7 +67,7 @@ BGS 122.111.
 1
 
 122.112
-senem Mitberichtsverfahren nach § 23 Verordnung zum Gesetz über die
+senem Mitberichtsverfahren nach § 26 Verordnung zum Gesetz über die
 1
 wirkungsorientierte Verwaltungsführung. )
 2
@@ -180,7 +180,6 @@ a) Verzeichnis der Kern-Departemente und der Sachgebietszuteilung vom
 11. Dezember 1990 );
 5
 b) Reglement für die Staatskanzlei vom 19. April 1968 );
-
 ________________
 1
 
@@ -269,21 +268,60 @@ c) Die bisher in der Gesetzgebung verwendeten Departementsbezeichnungen werden d
 1
 Diese Verordnung tritt am 1. August 2000 in Kraft ); ausgenommen sind
 die §§ 16 – 18 und § 20; diese treten am 1. August 2001 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+5. Schluss- und Übergangsbestimmungen der
+Teilrevision vom 20. März 20062)
+3
+
+§ 22. ) Schrittweiser Umzug der Konkursämter
+1
+Der Sitz des Konkursamtes Olten für die Amteien Olten-Gösgen sowie
+Thal-Gäu und des Konkursamtes Dornach für die Amtei Dorneck-Thierstein
+befindet sich ab 1. Juli 2006 in Oensingen. Die beiden Konkursämter werden vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt und per 1. Januar 2007 in das kantonale Konkursamt
+integriert.
+2
+Das Konkursamt Solothurn wird per 1. Januar 2007 nach Oensingen verlegt und in das kantonale Konkursamt integriert.
+4
+
+§ 23. ) Führung des Betreibungsamtes Olten-Gösgen vom 1. Juli 2006 bis
+am 31. Dezember 2006
+Das Betreibungsamt Olten-Gösgen wird vom 1. Juli 2006 bis am 31. Dezember 2006 vom Chef des Konkursamtes Olten geführt.
+5
+
+§ 24. ) Inkrafttreten der Teilrevision vom 20. März 2006
+§ 22 und § 23 treten am 1. Juli 2006 in Kraft. Die übrigen Änderungen
+treten am 1. Januar 2007 in Kraft. Vorbehalten bleibt das Einspruchsrecht
+des Kantonsrates.
 Der gegen diese Verordnung erhobene Einspruch wurde vom Kantonsrat
 am 6. September 2000 abgelehnt.
 Publiziert im Amtsblatt vom 15. September 2000.
-
 ________________
 1
 
 )
+
+2
+
+)
+)
+)
+5
+)
+3
+4
 
 Inkrafttreten der Änderungen vom:
 - 11. November 2002 am 1. Januar 2003;
 - 21. Oktober 2003 (Anhang) am 1. Januar 2004;
 - 6. Juli 2004 (WoV-VO) am 1. Januar 2005;
 - 12. Juli 2005 am 1. August 2005; die Änderungen betreffend 'Bildungswesen
-im Bereich der Gesundheitsberufe' sowie 'Schulkommission des Bildungszentrums für Gesundheitsberufe' am 1. Januar 2006, jene betreffend 'Finanzausgleich' am 1. August 2006.
+im Bereich der Gesundheitsberufe' sowie 'Schulkommission des Bildungszentrums für Gesundheitsberufe' am 1. Januar 2006, jene betreffend 'Finanzausgleich' am 1. August 2006;
+- 20. März 2006: § 22 und § 23 am 1. Juli 2006; die übrigen Änderungen am
+1. Januar 2007.
+5. Titel eingefügt am 20. März 2006.
+§ 22 angefügt am 20. März 2006.
+§ 23 angefügt am 20. März 2006.
+§ 24 angefügt am 20. März 2006.
 
 5
 
