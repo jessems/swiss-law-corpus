@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.300"
 title: "Regionales Schulabkommen (RSA 2000) zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/2202/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/2206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/779"
 format: "pdf"
 ---
@@ -294,21 +294,16 @@ Tarifstufe
 –
 –
 
+–
+
 Schulen der beruflichen
 Weiterbildung
 Fach- und Höhere Fachschulen
-
-–
 
 Nachdiplomstudien (NDS) der
 Fach- und Höheren
 Fachschulen, pro
 Jahreswochenlektion
-
-–
-
-Fachhochschulen
-Diplomstudiengänge
 
 1
 2
@@ -326,17 +321,7 @@ Fr.
 200.–
 
 7.8 1)
-
-Tarife gemäss FHV,
-mit einem Zuschlag
-von 6 % im RSA
-–
-
 7.9
-
-Nachdiplomstudien (NDS) der
-Fachhochschulen, pro
-Jahreswochenlektion
 
 Lehrerinnen- und
 Lehrerbildungsstätten
@@ -344,6 +329,18 @@ Lehrerbildungsstätten
 Fr. 22'000.–
 
 * In den Kantonsbeiträgen inbegriffen sind die Beiträge gemäss Schulgeldvereinbarung an die Kosten des beruflichen Unterrichts.
+
+III. Auszubildende
+
+Behandlung von
+Auszubildenden
+
+Art. 8
+1
+Die Standortskantone bzw. die von ihnen angebotenen Schulen gewähren den Auszubildenden, deren Schulbesuch diesem Abkommen untersteht, die gleiche Rechtsstellung wie den eigenen Auszubildenden.
+2
+Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkommenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der
+beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als
 
 1) Aufgehoben durch Änderung vom 30. November
 
@@ -357,15 +354,6 @@ Regionales Schulabkommen (RSA 2000)
 
 400.300
 
-III. Auszubildende
-Art. 8
-1
-Die Standortskantone bzw. die von ihnen angebotenen Schulen gewäh- Behandlung von
-ren den Auszubildenden, deren Schulbesuch diesem Abkommen unter- Auszubildenden
-steht, die gleiche Rechtsstellung wie den eigenen Auszubildenden.
-2
-Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkommenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der
-beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als
 beitragsberechtigt anerkannt worden ist, haben keinen Anspruch auf
 Gleichbehandlung. Sie können zu einem Ausbildungsgang zugelassen
 werden, wenn die Auszubildenden gemäss Absatz 1 Aufnahme gefunden
@@ -388,30 +376,26 @@ Bestätigung über den Wohnsitzkanton zum Zeitpunkt des Ausbildungsbeginns dem z
 2
 Negative Entscheide hinsichtlich der Übernahme des Kantonsbeitrages
 werden innert 40 Tagen der aufnehmenden Schule, dem oder der betroffenen Auszubildenden sowie dem zuständigen Departement des aufnehmenden Kantons mitgeteilt.
+Art. 11
+Stichdaten für die Ermittlung der Auszubildenden aus den Abkommens- Ermittlung
+der Auszukantonen sind der 15. November und der 15. Mai.
+bildendenzahl
+Art. 12
+Der Standortskanton regelt die Zuständigkeit für die Rechnungsstellung Rechnunsder
+an die Abkommenskantone. Die Rechnungsstellung erfolgt semesterweise stellung
+Kantonsbeiträge
+oder jährlich, frühestens am 15. November (Herbstsemester) bzw. am
+15. Mai (Frühlingssemester). Die Rechnung ist innert 30 Tagen zu begleichen.
 
 7
 
 400.300
 
-Regionales Schulabkommen (RSA 2000)
-
-Ermittlung
-der Auszubildendenzahl
-
-Art. 11
-Stichdaten für die Ermittlung der Auszubildenden aus den Abkommenskantonen sind der 15. November und der 15. Mai.
-
-Rechnunsstellung der
-Kantonsbeiträge
-
 Wohnsitzwechsel von
 Auszubildenden
 
-Art. 12
-Der Standortskanton regelt die Zuständigkeit für die Rechnungsstellung
-an die Abkommenskantone. Die Rechnungsstellung erfolgt semesterweise
-oder jährlich, frühestens am 15. November (Herbstsemester) bzw. am
-15. Mai (Frühlingssemester). Die Rechnung ist innert 30 Tagen zu begleichen.
+Regionales Schulabkommen (RSA 2000)
+
 Art. 13
 1
 Verlegen die Eltern ihren zivilrechtlichen Wohnsitz in einen andern
@@ -431,30 +415,35 @@ V. Rechtspflege
 
 Schiedsinstanz
 
-8
-
 Art. 14
 Die Konferenz der Abkommenskantone entscheidet endgültig über allfällige Streitigkeiten, die sich aus der Anwendung oder Auslegung des
 Abkommens ergeben. Vorbehalten bleiben die entsprechenden Bestimmungen der FHV, FSV und Schulgeldvereinbarung.
+
+VI. Übergangs- und Schlussbestimmungen
+
+Vollzug
+
+Beitritt
+
+8
+
+Art. 15
+1
+Die Konferenz der Abkommenskantone setzt sich aus je einer Vertretung
+der Kantone zusammen, die dem Abkommen beigetreten sind. Ihr obliegen die im Abkommen umschriebenen Aufgaben.
+2
+Das Sekretariat der Nordwestschweizerischen Erziehungsdirektorenkonferenz (NW EDK) ist Geschäftsstelle des Abkommens.
+Art. 16
+Der Beitritt zu diesem Abkommen ist dem Sekretariat der NW EDK mitzuteilen.
+2
+Mit Zustimmung der Abkommenskantone können weitere Kantone dem
+Abkommen beitreten.
+1
 
 Regionales Schulabkommen (RSA 2000)
 
 400.300
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 15
-1
-Die Konferenz der Abkommenskantone setzt sich aus je einer Vertretung Vollzug
-der Kantone zusammen, die dem Abkommen beigetreten sind. Ihr obliegen die im Abkommen umschriebenen Aufgaben.
-2
-Das Sekretariat der Nordwestschweizerischen Erziehungsdirektorenkonferenz (NW EDK) ist Geschäftsstelle des Abkommens.
-Art. 16
-1
-Der Beitritt zu diesem Abkommen ist dem Sekretariat der NW EDK mit- Beitritt
-zuteilen.
-2
-Mit Zustimmung der Abkommenskantone können weitere Kantone dem
-Abkommen beitreten.
 Art. 17
 1
 Das RSA 2000 tritt durch Beschluss der Konferenz der Abkommens- Inkrafttreten
@@ -475,7 +464,24 @@ Die Liste der beitragsberechtigten Schulen wird durch Beschluss der
 Konferenz der Abkommenskantone grundsätzlich alle zwei Jahre revidiert, erstmals frühestens per 1. August 2002. Bei Bedarf kann die Liste
 auch nach einem Jahr revidiert werden. Betrifft die Änderung eine Streichung in der Liste der beitragsberechtigten Schulen und kommt eine einvernehmliche Regelung nicht zu Stande, so tritt die Änderung nach einer
 Frist von zwei Jahren jeweils auf Beginn eines Schuljahres in Kraft.
+3
+Die gemäss Artikel 7 festgelegten Kantonsbeiträge werden alle zwei
+Jahre, erstmals auf den 1. August 2002, überprüft und durch Beschluss der
+Konferenz der Abkommenskantone angepasst. Massgebend sind die
+Berechnungsgrundsätze nach Artikel 6.
+4
+Änderungsanträge werden behandelt, soweit sie bis zum 31. Dezember
+des vorangehenden Jahres durch die zuständigen Departemente beim
+Sekretariat NW EDK eingereicht werden. Alle Änderungen treten auf den
+gleichen Zeitpunkt, d.h. jeweils per 1. August eines neuen Schuljahres, in
+Kraft.
 1
+
+Art. 19
+Das Abkommen kann unter Einhaltung einer Frist von zwei Jahren jeweils Kündigung
+auf den 31. Juli durch schriftliche Erklärung an die Konferenz der
+Abkommenskantone gekündigt werden, erstmals jedoch auf den 31. Juli
+2004.
 
 1) Fassung gemäss Änderung vom 30. November
 
@@ -488,32 +494,13 @@ Frist von zwei Jahren jeweils auf Beginn eines Schuljahres in Kraft.
 
 400.300
 
-Regionales Schulabkommen (RSA 2000)
-
-Die gemäss Artikel 7 festgelegten Kantonsbeiträge werden alle zwei
-Jahre, erstmals auf den 1. August 2002, überprüft und durch Beschluss der
-Konferenz der Abkommenskantone angepasst. Massgebend sind die
-Berechnungsgrundsätze nach Artikel 6.
-4
-Änderungsanträge werden behandelt, soweit sie bis zum 31. Dezember
-des vorangehenden Jahres durch die zuständigen Departemente beim
-Sekretariat NW EDK eingereicht werden. Alle Änderungen treten auf den
-gleichen Zeitpunkt, d.h. jeweils per 1. August eines neuen Schuljahres, in
-Kraft.
-3
-
-Kündigung
-
 Weiterdauer der
 Verpflichtungen
 
 10
 
-Art. 19
-Das Abkommen kann unter Einhaltung einer Frist von zwei Jahren jeweils
-auf den 31. Juli durch schriftliche Erklärung an die Konferenz der
-Abkommenskantone gekündigt werden, erstmals jedoch auf den 31. Juli
-2004.
+Regionales Schulabkommen (RSA 2000)
+
 Art. 20
 Auszubildende, die in eine ausserkantonale Schule aufgenommen werden,
 dürfen wegen Kündigung des RSA nicht von der Schule gewiesen werden; der zahlungspflichtige Kanton hat den Kantonsbeitrag bis zum Ende
@@ -527,8 +514,8 @@ Anhang 1)
 Der Anhang wird durch Verweisung publiziert. Er kann bei der Staatskanzlei und beim Departement Bildung, Kultur und Sport eingesehen und
 bezogen werden.
 
-1) Fassung gemäss Änderung vom 6. Juli 2005, in Kraft seit 1. August 2005 (AGS
+1) Fassung gemäss Änderung vom 28. Juni 2006, in Kraft seit 1. August 2006
 
-2005 S. 346).
+(AGS 2006 S. 46).
 
 11
