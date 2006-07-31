@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/79237/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/79239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Solothurn
 
 (Promotionsreglement Maturitätsschulen) )
 Verfügung des Erziehungs-Departementes vom 30. März 1998
-(Stand 1. August 2003)
+(Stand 1. August 2006)
 
 2
 
@@ -143,17 +143,22 @@ und Globalurteil oder auf Erfahrungsnoten und Globalurteil.
 Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren
 bestanden haben, das zum Eintritt in das entsprechende Maturitätsprofil
 berechtigt, werden ohne weiteres Verfahren aufgenommen.
+3
+Für die Sonderklasse stützt sich die Aufnahme zusätzlich auf einen sportlichen beziehungsweise musischen Leistungsausweis. Über die Zulassung
+1
+entscheidet die Schulleitung. )
 1
 
 § 12. Globalurteil
-1
 Die bisherige Schule bewertet die Eignung des Kandidaten oder der Kandidatin für eine Maturitätsausbildung anhand von vorgegebenen Kriterien. Diese werden zu einem Globalurteil zusammengefasst und mit den
 Punktzahlen 6, 5, 4 und 3 bewertet. Zwischenwerte sind möglich.
 2
-Die Mittelschulkonferenz bezeichnet die Kriterien und deren Gewich1
+Die Mittelschulkonferenz bezeichnet die Kriterien und deren Gewich2
 tung. )
 3
 Kann ein Kandidat oder eine Kandidatin aus triftigen Gründen ein aussagekräftiges Globalurteil nicht beibringen, so wird auf dessen Beizug verzichtet.
+1
+
 § 13. Erfahrungsnoten
 Die Erfahrungsnoten geben Auskunft über den Stand des Kandidaten oder
 der Kandidatin in den massgeblichen Fächern Ende März.
@@ -173,18 +178,27 @@ Geometrie und im Globalurteil zusammen mindestens 25 Punkte erreichen.
 3. Schüler und Schülerinnen der dritten Klasse eines Gymnasiums oder der
 dritten Klasse des progymnasialen Zuges einer Bezirksschule, wenn sie
 in den Erfahrungsnoten aller sieben Promotionsfächer und im Globalurteil zusammen mindestens 37 Punkte erreichen.
-§ 15. Verfahren mit Aufnahmeprüfung und Globalurteil
-Das Verfahren mit Aufnahmeprüfung haben alle Kandidaten und Kandidatinnen zu bestehen, die die Voraussetzungen für die Aufnahme, gestützt auf Erfahrungsnoten und Globalurteil, nicht erfüllen.
+
 ________________
 1
 
 )
+)
 
+2
+
+§ 11 Absatz 3 angefügt am 31. Mai 2006.
 § 12 Absatz 2 Fassung vom 10. Dezember 2001.
 
 3
 
 414.441.5
+4. Voraussetzung für die Aufnahme in die Sonderklassen ist zusätzlich das
+Erfüllen der sportlichen oder musischen Leistungsanforderungen. Über
+1
+die prüfungsfreie Zulassung entscheidet die Schulleitung. )
+§ 15. Verfahren mit Aufnahmeprüfung und Globalurteil
+Das Verfahren mit Aufnahmeprüfung haben alle Kandidaten und Kandidatinnen zu bestehen, die die Voraussetzungen für die Aufnahme, gestützt auf Erfahrungsnoten und Globalurteil, nicht erfüllen.
 § 16. Prüfungsfächer
 1
 Prüfungsfächer sind: Deutsch I, Deutsch II, Französisch, Mathematik I und
@@ -209,26 +223,50 @@ b) Alle übrigen Kandidaten und Kandidatinnen, wenn sie in der Prüfung
 erreichen oder, sofern ein Globalurteil nicht beigebracht werden kann
 (§ 12 Abs. 3), 21 Punkte.
 2
-1
-... )
-§ 18. Zuständige Instanzen
-Bei Aufnahme aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung
-entscheidet die Prüfungskonferenz, bei Aufnahmeverfahren ohne Prüfung
-die Schulleitung.
+Die ergänzenden Anforderungen für die Sonderklasse von sportlich oder
+musisch besonders begabten Schüler und Schülerinnen werden von der
 2
+Schulleitung geregelt. )
+3
+
+§ 18. ) Zuständige Instanzen
+Bei Aufnahme aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung entscheidet die Prüfungskonferenz, bei Aufnahmeverfahren ohne
+Prüfung die Schulleitung.
+2
+Über die Aufnahme in die Sonderklasse entscheidet die Schulleitung.
+1
+
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+4
+
+§ 14 Ziffer 4 angefügt am 31. Mai 2006.
+§ 17 Absatz 2 Fassung vom 31. Mai 2006.
+§ 18 Fassung vom 31. Mai 2006.
+
+414.441.5
+1
 
 § 19. ) Form der Aufnahme
-3
+2
 Die Aufnahme in die Maturitätsschule erfolgt definitiv. )
 2
-4
+3
 ... )
 3
-5
+4
 ... )
 1
 
-6
+5
 
 § 20. ) Wechsel des Maturitätsprofils, des Schwerpunktfaches und der
 Ergänzungsfächer
@@ -240,33 +278,7 @@ Innerhalb eines Profils kann die Schulleitung auf schriftliches Gesuch hin
 auch zu einem späteren Zeitpunkt einen Wechsel des Schwerpunktfaches
 bewilligen. Der Gesuchsteller oder die Gesuchstellerin verpflichtet sich zur
 Nacharbeit im neuen Schwerpunktfach.
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-2
 3
-
-4
-
-§ 17 Absatz 2 aufgehoben am 6. April 2000.
-§ 19 Fassung vom 6. April 2000.
-§ 19 Absatz 1 Fassung vom 30. Juli 2003.
-§ 19 Absatz 2 aufgehoben am 30. Juli 2003.
-§ 19 Absatz 3 aufgehoben am 30. Juli 2003.
-§ 20 Fassung vom 30. Juli 2003.
-
-414.441.5
-3
-
 Ergänzungsfächer können nur im Falle einer Repetition neu gewählt
 werden.
 
@@ -289,13 +301,52 @@ Ungenügende Noten sind alle Noten unter 4.
 Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsganges am
 Ende jeden Semesters, im dritten und vierten Jahr am Ende des Schuljahres
 erteilt.
+bis 6
+
+§ 22 . ) Zeugnistermine Sonderklassen
+Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsgangs am
+Ende jeden Semesters, im dritten, vierten und fünften Jahr am Ende des
+Schuljahrs erteilt.
+
+________________
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+§ 19 Fassung vom 6. April 2000.
+§ 19 Absatz 1 Fassung vom 30. Juli 2003.
+§ 19 Absatz 2 aufgehoben am 30. Juli 2003.
+§ 19 Absatz 3 aufgehoben am 30. Juli 2003.
+§ 20 Fassung vom 30. Juli 2003.
+bis
+§ 22 eingefügt am 31. Mai 2006.
+
+5
+
+414.441.5
 § 23. Zwischenberichte während des Semesters
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern
 und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
 benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.
+bis 1
+
+§ 23 . ) Zwischenberichte während des Semesters Sonderklassen
+Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
+Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, bei unmündigen Schülern
+und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
+benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten, vierten und fünften Jahr nach dem 1. Semester.
 § 24. Beurteilung der Leistung
-1
 Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere Arbeiten bewertet werden. Es können schriftliche und mündliche Leistungen berücksichtigt werden.
 Die Schüler und Schülerinnen werden vorgängig über die Art und Weise,
 wie ihre Leistungen bewertet und gewichtet werden, informiert.
@@ -309,10 +360,8 @@ der Klausuren entspricht dabei der Anzahl Wochenstunden des entsprechenden Fache
 4
 Noten für Leistungen, die nach der Notenabgabe am Ende des ersten
 Semesters eines Schuljahres erteilt werden, zählen für die nächste Zeugnisperiode.
+1
 
-5
-
-414.441.5
 § 25. Gruppenarbeiten
 Beabsichtigt eine einzelne Lehrkraft oder eine Gruppe von Lehrkräften,
 für eine Gruppenarbeit Noten zu erteilen, so müssen die Beurteilungskriterien bei der Auftragserteilung festgelegt werden. Insbesondere muss
@@ -320,29 +369,32 @@ festgelegt werden, wie die Anteile der einzelnen Teilnehmer und Teilnehmerinnen 
 § 26. Nachprüfungen
 Verpasste Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen müssen in der von der Lehrkraft gewählten Form nachgeholt
 werden. Für eine versäumte Nachprüfung wird die Note 1 gesetzt. Nachprüfungen dürfen nicht zu einer Bevorzugung führen.
-§ 27. Promotionsfächer
+
+________________
 1
+
+)
+
+6
+
+bis
+
+§ 23 eingefügt am 31. Mai 2006.
+
+414.441.5
+§ 27. Promotionsfächer
 Für die Promotion sind die folgenden Fächer massgebend, soweit sie
 gemäss dem vom betreffenden Schüler oder von der Schülerin gewählten
 Maturitätsprofil besucht werden müssen:
-1.
-Deutsch;
-2.
-Französisch oder Italienisch;
-3.
-Italienisch oder Französisch oder Englisch oder Latein;
-4.
-Mathematik;
-5.
-Physik
-6.
-Chemie;
-7.
-Biologie;
-8.
-Geschichte;
-9.
-Geographie;
+1. Deutsch;
+2. Französisch oder Italienisch;
+3. Italienisch oder Französisch oder Englisch oder Latein;
+4. Mathematik;
+5. Physik
+6. Chemie;
+7. Biologie;
+8. Geschichte;
+9. Geographie;
 10. Einführung in Wirtschaft und Recht;
 11. Musik;
 12. Bildnerisches Gestalten;
@@ -362,6 +414,21 @@ In begründeten Fällen kann die Schulleitung Schüler bzw. Schülerinnen
 von Promotionsfächern dispensieren. Die geltenden Bestimmungen der
 4
 Maturitäts-Anerkennungsverordnung MAV werden vorbehalten. )
+1
+
+§ 28. Promotionstermine
+Es gelten folgende Promotionstermine:
+1. Jahr: Ende des 1. und 2. Semesters
+2. Jahr: Ende des 1. und 2. Semesters
+3. Jahr: Ende des Schuljahres
+bis 5
+
+§ 28 . ) Promotionstermine Sonderklassen
+Es gelten folgende Promotionstermine:
+1. Jahr: Ende des 1. und 2. Semesters;
+2. Jahr: Ende des 1. und 2. Semesters;
+3. Jahr: Ende des Schuljahrs;
+4. Jahr: Ende des Schuljahrs.
 
 ________________
 1
@@ -371,22 +438,21 @@ ________________
 )
 4
 )
+5
+)
 2
 3
-
-6
 
 § 27 Absatz 1 Fassung vom 6. April 2000.
 § 27 Absatz 2 Fassung vom 6. April 2000.
 § 27 Absatz 3 Fassung vom 10. Dezember 2001.
 § 27 Absatz 4 angefügt am 30. Juli 2003.
+bis
+§ 28 eingefügt am 31. Mai 2006.
+
+7
 
 414.441.5
-§ 28. Promotionstermine
-Es gelten folgende Promotionstermine:
-1. Jahr: Ende des 1. und 2. Semesters
-2. Jahr: Ende des 1. und 2. Semesters
-3. Jahr: Ende des Schuljahres
 § 29. Promotionsbedingungen
 Für die Promotion müssen die Noten in den Promotionsfächern nach § 27
 folgenden Bedingungen genügen:
@@ -412,8 +478,12 @@ andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
 Am Ende des zweiten und des dritten Schuljahres müssen die Schüler oder
 Schülerinnen die Promotionsbedingungen erfüllen, andernfalls müssen sie
 repetieren. Zeugnisvermerk: zurückversetzt.
+bis 2
+
+§ 32 . ) Regelung für das Ende des 2., 3. und 4. Schuljahrs Sonderklassen
+Am Ende des zweiten, des dritten und des vierten Schuljahrs müssen die
+Schüler oder Schülerinnen die Promotionsbedingungen erfüllen, andernfalls müssen sie repetieren. Zeugnisvermerk: zurückversetzt.
 § 33. Repetenten und Repetentinnen
-1
 Repetenten oder Repetentinnen müssen beim nächsten und beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls
 müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.
 2
@@ -421,25 +491,36 @@ Es ist nur eine Repetition zulässig.
 3
 Wer die Maturitätsprüfung nicht bestanden hat, kann innert zwei Jahren
 das letzte Schuljahr einmal repetieren. Diese Möglichkeit besteht auch
-dann, wenn er oder sie schon vorher in der Maturitätsschule einmal repe2
+dann, wenn er oder sie schon vorher in der Maturitätsschule einmal repe3
 tiert hat. )
-§ 34. Härtefälle
-Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder der
-Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
+4
+Ist eine Repetition in einem fünfjährigen Maturitätslehrgang der Sonderklassen nicht möglich, erfolgt diese in einer regulären Klasse des vierjähri4
+gen Maturitätslehrgangs. Die Schulleitung regelt die Einzelheiten. )
+1
+
 ________________
 1
 
 )
 )
-
+)
+4
+)
 2
+3
+
+8
 
 § 29 Buchstabe b Fassung vom 30. Juli 2003.
+bis
+§ 32 eingefügt am 31. Mai 2006.
 § 33 Absatz 3 Fassung vom 30. Juli 2003.
-
-7
+§ 33 Absatz 4 angefügt am 31. Mai 2006.
 
 414.441.5
+§ 34. Härtefälle
+Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder der
+Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
 § 35. Besuch von Freifächern
 Freifächer dürfen nur so lange besucht werden, als der Schüler oder die
 Schülerin darin mindestens die Note 4 erreicht. Die Klassenkonferenz kann
@@ -469,39 +550,74 @@ Die Rückkehr muss mindestens ein Jahr vor der Maturität erfolgen.
 Liegen besonders gute schulische Leistungen vor, so kann die Klassenkonferenz von den Bestimmungen des Absatzes 2 abweichen.
 1
 
-IV. Übergangs- und Schlussbestimmungen
-2
-
-§ 39. Inkraftsetzung )
-Dieses Reglement tritt auf den 1. August 1998 in Kraft. Es gilt für alle
-Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn
-3
-vom 30. Juni 1997 ) beginnen.
-4
-
-§ 40. ... )
-Publiziert im Amtsblatt vom 11. April 1998.
 ________________
 1
 
 )
+
+§ 37 Fassung vom 30. Juli 2003.
+
+9
+
+414.441.5
+IV. Übergangs- und Schlussbestimmungen
+1
+
+§ 39. Inkraftsetzung )
+Dieses Reglement tritt auf den 1. August 1998 in Kraft. Es gilt für alle
+Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn
+2
+vom 30. Juni 1997 ) beginnen.
+bis 3
+
+§ 39 . ) Schlussbestimmungen der Teilrevision vom 31. Mai 2006;
+Inkrafttreten und Befristung
+1
+Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt
+das Inkrafttreten der Änderung der Verordnung über die Maturitätsschu4
+len des Kantons Solothurn ) und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des
+5
+Kantons Solothurn (Maturitätsverordnung) ).
+2
+bis
+bis
+bis
+Die §§ 11 Absatz 3, 14 Ziffer 4, 17 Absatz 2, 18 Absatz 2, 22 , 23 , 28 ,
+bis
+bis
+32 , 33 Absatz 4 und 39 treten am 31. Juli 2013 ausser Kraft.
+6
+
+§ 40. ... )
+Publiziert im Amtsblatt vom 11. April 1998.
+
+________________
+1
+
 )
 
 2
 
+)
+)
+)
+5
+)
+6
+)
 3
-
-)
-)
-
 4
 
-8
+10
 
-§ 37 Fassung vom 30. Juli 2003.
 Inkrafttreten der Änderungen vom
 - 6. April 2000 am 1. August 2000;
 - 10. Dezember 2001 am 1. August 2002;
-- 30. Juli 2003 am 1. August 2003.
-BGS 414.114
+- 30. Juli 2003 am 1. August 2003;
+- 31. Mai 2006 am 1. August 2006.
+BGS 414.114.
+bis
+§ 39 eingefügt am 31. Mai 2006.
+BGS 414.114, Änderung RRB Nr. 2006/819 vom 25. April 2006.
+BGS 414.471.11, Änderung RRB Nr. 2006/820 vom 25. April 2006.
 § 40 aufgehoben am 30. Juli 2003.
