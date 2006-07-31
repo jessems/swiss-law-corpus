@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20050801-it-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20060801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esplosivi
 941.411
 
 (OEspl)
-del 27 novembre 2000 (Stato 12 luglio 2005)
+del 27 novembre 2000 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 34a e 42 della legge federale del 25 marzo 19771 sugli esplosivi
@@ -56,7 +56,7 @@ RS 832.20
 4
 RS 946.51
 5
-FF 1993 IV 351, in vigore dal 21 giu. 1998
+RS 0.748.710.4
 6
 Nuovo testo giusta il n. II 22 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
@@ -141,7 +141,7 @@ zazione di fabbricazione e quella d’importazione. Ad essi non sono applicabili
 
 941.411
 
-Esplosivi - O
+Esplosivi – O
 
 Art. 7
 
@@ -212,8 +212,8 @@ sicurezza: la sicurezza che assicura protezione a persone e cose e limita le
 conseguenze di un eventuale incidente, allorché si utilizzano esplosivi in
 modo conforme alla loro destinazione;
 
-GU n. L 121/20 del 15 mag. 1993, p. 20, corretto mediante GU n. L 79 del 7 apr. 1995, p.
-34. Il testo della direttiva può essere richiesto presso il Centro d’informazione svizzero
+GU n. L 121/20 del 15 mag. 1993, p. 20, corretto mediante GU n. L 79 del 7 apr. 1995,
+p. 34. Il testo della direttiva può essere richiesto presso il Centro d’informazione svizzero
 per norme tecniche della SNV (switec), Bürglistrasse 29, 8400 Winterthur.
 
 3
@@ -231,7 +231,7 @@ Norme tecniche
 
 1 L’Ufficio centrale definisce, d’intesa con il Segretariato di Stato per l’economia
 
-(Seco), le norme tecniche atte a concretare i requisiti essenziali di cui alla direttiva
+(SECO), le norme tecniche atte a concretare i requisiti essenziali di cui alla direttiva
 sugli esplosivi.
 2 In merito tiene conto delle norme internazionali armonizzate.
 3 Le norme tecniche così definite sono pubblicate nel Foglio federale con menzione
@@ -290,13 +290,14 @@ organismo preposto alla valutazione della conformità ai sensi dell’articolo 1
 
 4
 
-Figura nell’allegato A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR; RS 0.741.621). L’allegato A dell’ADR non è
-pubblicato né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle
-costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su
+strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è pubblicato
+né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e
+della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 
 941.411
 
-Esplosivi - O
+Esplosivi – O
 
 2 Si presume che gli esplosivi adempiano i requisiti essenziali, se sono stati fabbri-
 
@@ -429,9 +430,8 @@ Provvedimenti nel caso di esplosivi non conformi e pericolosi
 sivi che non soddisfano i requisiti di conformità della presente ordinanza, l’Ufficio
 centrale ingiunge al fabbricante o all’importatore di rendere detti esplosivi conformi
 alle prescrizioni, minacciando il loro ritiro dal commercio in caso di non ottemperanza.
-2 Se esplosivi non conformi rischiano di mettere in pericolo persone o cose quando
 
-sono utilizzati secondo la loro destinazione, l’Ufficio centrale prende le misure ne11
+11
 
 6
 
@@ -439,9 +439,12 @@ RS 946.512
 
 941.411
 
-Esplosivi - O
+Esplosivi – O
 
-cessarie per mettere sotto sequestro gli esplosivi in questione, toglierli dalla circolazione e impedire ogni loro ulteriore rimessa in commercio.
+2 Se esplosivi non conformi rischiano di mettere in pericolo persone o cose quando
+
+sono utilizzati secondo la loro destinazione, l’Ufficio centrale prende le misure
+necessarie per mettere sotto sequestro gli esplosivi in questione, toglierli dalla circolazione e impedire ogni loro ulteriore rimessa in commercio.
 3 L’Ufficio centrale è competente per fornire l’assistenza amministrativa internazio-
 
 nale nell’ambito dell’articolo 22 LOTC.
@@ -488,28 +491,28 @@ indicazioni di cui all’articolo 19 capoverso 3 della legge.
 2 Oltre alle indicazioni secondo il capoverso 1, ogni ulteriore unità d’imballaggio
 
 reca almeno le seguenti indicazioni e designazioni:
+a.
 
 12
 
-a.
-
 per le materie esplosive, l’eventuale percentuale di nitroglicerina o nitroglicolo e la temperatura di congelamento critica;
 
+RS 0.741.621
+
+7
+
+941.411
 b.
+
+Commercio
 
 per i detonatori, i dati specifici dai quali risultano le principali caratteristiche;
 
 c.
 
 per i detonatori a scoppio ritardato, il tempo medio di ritardo in millisecondi;
-RS 0.741.621
 
-7
-
-941.411
 d.
-
-Commercio
 
 per le micce di sicurezza, la durata di combustione in s/m.
 
@@ -520,9 +523,9 @@ Art. 22
 
 Detonatori
 
-1 I detonatori devono essere progettati in modo che ne sia esclusa l’attivazione in-
+1 I detonatori devono essere progettati in modo che ne sia esclusa l’attivazione
 
-volontaria a causa di correnti vaganti o di cariche elettrostatiche o induttive.
+involontaria a causa di correnti vaganti o di cariche elettrostatiche o induttive.
 2 Per principio, all’utilizzatore possono essere forniti soltanto detonatori elettrici che
 
 soddisfano i requisiti di cui all’allegato 3 relativi ai detonatori elettrici a ponte o che
@@ -536,8 +539,7 @@ Marcatura dei detonatori e delle capsule detonanti
 1I
 
 fili d’innesco dei detonatori elettrici devono avere un isolamento di colore
-diverso. Nel caso dei detonatori elettrici a ponte, che soddisfano i requisiti
-dell’allegato 3, l’isolamento di uno di tali fili deve essere di colore blu.
+diverso. Nel caso dei detonatori elettrici a ponte, che soddisfano i requisiti dell’allegato 3, l’isolamento di uno di tali fili deve essere di colore blu.
 
 2 I detonatori devono recare sul bossolo il marchio del fabbricante e il livello di
 
@@ -557,14 +559,18 @@ garantita da altre misure.
 3 Non necessitano dell’ammissione i pezzi pirotecnici incorporati in prodotti che a
 
 loro volta sottostanno a un obbligo d’esame riconosciuto.
+
+8
+
+941.411
+
+Esplosivi – O
+
 Art. 25
 
 Requisiti tecnici
 
 I pezzi pirotecnici sono ammessi, se:
-
-8
-
 a.
 
 in quanto a composizione e caratteristiche corrispondono allo stato della tecnica;
@@ -572,10 +578,6 @@ in quanto a composizione e caratteristiche corrispondono allo stato della tecnic
 b.
 
 in caso di utilizzazione conforme alla loro destinazione, sono di manipolazione sicura e non mettono in pericolo persone e cose; e
-
-941.411
-
-Esplosivi - O
 
 c.
 
@@ -622,10 +624,16 @@ prodotto. Dette istruzioni possono essere redatte anche in forma grafica, a cond
 ciali in modo chiaro e inequivocabile. Per le categorie G1–G3 è sufficiente che le
 indicazioni figurino sull’unità d’imballaggio in una lingua ufficiale, sempreché le
 istruzioni per l’uso siano allegate nelle tre lingue ufficiali.
-5 Le prescrizioni del presente articolo non si applicano ai fuochi d’artificio della ca-
+5 Le prescrizioni del presente articolo non si applicano ai fuochi d’artificio della
 
-tegoria IV. Infatti questi ultimi possono essere forniti dal venditore soltanto dopo
+categoria IV. Infatti questi ultimi possono essere forniti dal venditore soltanto dopo
 che l’utilizzatore è stato specificatamente istruito.
+
+9
+
+941.411
+
+Commercio
 
 Titolo 3: Diritto di commercio
 Capitolo 1: Fabbricazione e importazione13
@@ -637,21 +645,6 @@ Autorizzazione
 1 Le autorizzazioni per la fabbricazione di esplosivi, di pezzi pirotecnici per usi civili
 
 nonché di polvere da sparo sono rilasciate dall’Ufficio centrale.14
-
-13
-14
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 347).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 347).
-
-9
-
-941.411
-
-Commercio
-
 2 Anche chi prepara direttamente gli esplosivi o i pezzi pirotecnici sul luogo di utilizzazione deve avere un’autorizzazione di fabbricazione.
 
 Art. 28
@@ -697,6 +690,26 @@ non era finora autorizzato a fabbricare, presenta una nuova domanda.
 sizione e al tipo di costruzione degli edifici di produzione e di deposito nonché alla
 forma giuridica e alla direzione dell’azienda sono indicati soltanto i cambiamenti
 avvenuti dal rilascio dell’ultima autorizzazione.
+
+13
+14
+15
+
+10
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 347).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 347).
+Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su
+strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è
+pubblicato né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle
+costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+
+941.411
+
+Esplosivi – O
+
 Art. 30
 
 Autorizzazioni eccezionali
@@ -712,22 +725,6 @@ Autorizzazione d’importazione
 1 Le autorizzazioni per l’importazione di esplosivi, di pezzi pirotecnici per usi civili
 
 nonché di polvere da sparo sono rilasciate dall’Ufficio centrale.16
-15
-
-16
-
-10
-
-Figura nell’allegato A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale
-su strada delle merci pericolose (ADR; RS 0.741.621). L’allegato A dell’ADR non è pubblicato né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e
-della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 347).
-
-941.411
-
-Esplosivi - O
-
 2 L’autorizzazione non è necessaria per l’importazione di:
 
 a.
@@ -784,8 +781,22 @@ d.
 il genere di trasporto.
 
 3 Per i pezzi pirotecnici si indica inoltre il numero d’ammissione CH.
+16
+17
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 347).
+Figura nell’all. A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale su
+strada delle merci pericolose (ADR; RS 0.741.621). L’all. A dell’ADR non è
+pubblicato né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle
+costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+
+11
+
+941.411
 Art. 33
+
+Commercio
 
 Autorizzazioni eccezionali
 
@@ -793,21 +804,6 @@ L’articolo 30 è applicabile anche all’importazione.
 
 ...
 Art. 3418
-
-17
-
-18
-
-Figura nell’allegato A dell’Acc. europeo del 30 set. 1957 relativo al trasporto internazionale
-su strada delle merci pericolose (ADR; RS 0.741.621). L’allegato A dell’ADR non è pubblicato né nella RU né nella RS. Il testo è ottenibile presso l’Ufficio federale delle costruzioni e
-della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
-Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 347).
-
-11
-
-941.411
-
-Commercio
 
 Capitolo 2: Vendita
 Art. 35
@@ -843,14 +839,26 @@ Art. 37
 
 Autorizzazione per la fornitura di esplosivi da parte di uffici militari
 
-Il Dipartimento federale dell’economia rilascia all’esercito, alle amministrazioni militari federali e cantonali o alle loro regie l’autorizzazione di fornire esplosivi a uffici
-civili e a privati.
+Il Dipartimento federale dell’economia rilascia all’esercito, alle amministrazioni
+militari federali e cantonali o alle loro regie l’autorizzazione di fornire esplosivi a
+uffici civili e a privati.
 Art. 38
 
 Depositi di esplosivi dei venditori
 
 Il Dipartimento federale di giustizia e polizia, dopo aver sentito i Cantoni, decide
-circa il numero di depositi che possono essere costruiti e sulla loro distribuzione regionale.
+circa il numero di depositi che possono essere costruiti e sulla loro distribuzione
+regionale.
+
+18
+
+12
+
+Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 347).
+
+941.411
+
+Esplosivi – O
 
 Capitolo 3: Disposizioni comuni relative alle autorizzazioni
 Art. 39
@@ -863,13 +871,6 @@ e di imballaggi.
 2 Per valutare la conformità con i requisiti di cui agli articoli 8–25, l’Ufficio centrale
 
 può esigere dal richiedente ulteriori informazioni e documenti tecnici.
-
-12
-
-941.411
-
-Esplosivi - O
-
 Art. 40
 
 Durata, oneri e trasmissibilità
@@ -926,6 +927,12 @@ Permesso per l’acquisto di esplosivi
 
 zioni richieste nell’allegato 4.1 e confermarle con la sua firma. La domanda per un
 permesso d’acquisto è presentata all’autorità designata dal Cantone.
+13
+
+941.411
+
+Commercio
+
 2 Nel permesso d’acquisto figurano tutte le indicazioni necessarie al suo rilascio.
 3 Il permesso d’acquisto vale per un anno.
 
@@ -937,13 +944,6 @@ Disposizioni speciali per piccoli utilizzatori
 
 100 capsule detonanti o detonatori. Deve essere in grado di custodire gli esplosivi in
 modo conforme alle prescrizioni.
-
-13
-
-941.411
-
-Commercio
-
 2 Nel permesso d’acquisto sono autorizzati gli esplosivi di cui ha presumibilmente
 
 bisogno, al massimo nella quantità indicata al capoverso 1.
@@ -989,10 +989,18 @@ Ritiro dei prodotti
 1 Chi ritira i prodotti deve dimostrare, prima della loro fornitura, di essere autoriz-
 
 zato a ritirare la merce per l’avente diritto secondo il permesso d’acquisto.
-2 Gli esplosivi o i pezzi pirotecnici autorizzati nel permesso d’acquisto devono es-
+2 Gli
 
-sere ritirati presso lo stesso venditore, previa consegna dell’originale del permesso.
+esplosivi o i pezzi pirotecnici autorizzati nel permesso d’acquisto devono
+essere ritirati presso lo stesso venditore, previa consegna dell’originale del permesso.
+
 3 Possono essere ritirati in più volte.
+
+14
+
+941.411
+
+Esplosivi – O
 
 Capitolo 5: Permesso di brillamento e di utilizzazione
 Sezione 1: Abilitazioni al brillamento e all’utilizzazione
@@ -1002,12 +1010,6 @@ Principi
 
 1 Nel permesso sono menzionati i lavori che il titolare è abilitato a eseguire.
 2 Le abilitazioni sono rilasciate in base a un esame.
-
-14
-
-941.411
-
-Esplosivi - O
 
 Art. 52
 
@@ -1068,13 +1070,6 @@ Definizioni
 
 ordinari i brillamenti a scopo di scavo o di spianamento nonché quelli di singoli
 massi, di legname, di ceppi d’albero e simili.
-2 I brillamenti speciali esigono conoscenze specialistiche. Sono considerati speciali i
-
-brillamenti per staccare valanghe, abbattere edifici, distruggere grandi quantità di
-esplosivo nonché quelli subacquei.
-3 Il rischio di danni connesso ai brillamenti è classificato nei livelli «scarso», «medio» ed «elevato». I limiti fra i livelli sono stabiliti dall’Ufficio federale della formazione professionale e della tecnologia (UFFT) sotto forma di promemoria di pianificazione. Quest’ultimo tiene conto della formazione relativa alle singole abilitazioni.
-4 Un brillamento comprende l’accensione contemporanea o ritardata di una o più
-cariche.
 
 15
 
@@ -1082,6 +1077,19 @@ cariche.
 
 Commercio
 
+2 I brillamenti speciali esigono conoscenze specialistiche. Sono considerati speciali i
+
+brillamenti per staccare valanghe, abbattere edifici, distruggere grandi quantità di
+esplosivo nonché quelli subacquei.
+3 Il
+
+rischio di danni connesso ai brillamenti è classificato nei livelli «scarso»,
+«medio» ed «elevato». I limiti fra i livelli sono stabiliti dall’Ufficio federale della
+formazione professionale e della tecnologia (UFFT) sotto forma di promemoria di
+pianificazione. Quest’ultimo tiene conto della formazione relativa alle singole abilitazioni.
+
+4 Un brillamento comprende l’accensione contemporanea o ritardata di una o più
+cariche.
 5 È considerato esperto qualificato chi, in base a conoscenze teoriche e pratiche spe-
 
 ciali e al di sopra della media nonché in base alla propria esperienza, è in grado di
@@ -1120,6 +1128,8 @@ Esami
 1 Ogni esame è finalizzato al rilascio di un solo tipo d’abilitazione.
 2 Sono esaminate:
 
+16
+
 a.
 
 la conoscenza delle prescrizioni legali;
@@ -1128,6 +1138,10 @@ b.
 
 la conoscenza degli esplosivi usuali, dei loro mezzi ausiliari, dei pezzi pirotecnici che sottostanno all’obbligo di un’autorizzazione d’acquisto, nonché
 della loro manipolazione e utilizzazione.
+
+941.411
+
+Esplosivi – O
 
 Art. 57
 
@@ -1141,13 +1155,6 @@ brillamenti e da un rappresentante dell’UFFT.
 
 tiene un registro dei permessi rilasciati, consultabile da chiunque.
 L’UFFT mette il registro a disposizione dell’Ufficio centrale e degli organi specializzati dei Cantoni.
-
-16
-
-941.411
-
-Esplosivi - O
-
 Art. 58
 
 Durata della validità e formazione complementare
@@ -1167,7 +1174,8 @@ Riconoscimento di altri permessi
 
 a.
 
-in quale misura i permessi non contemplati nella presente ordinanza sono riconosciuti;
+in quale misura i permessi non contemplati nella presente ordinanza sono
+riconosciuti;
 
 b.
 
@@ -1193,17 +1201,18 @@ degli esplosivi o dei pezzi pirotecnici.
 tamente in considerazione della colpa e della precedente condotta del titolare, l’autorità che ritira il permesso può limitare nel tempo il provvedimento oppure, invece
 del ritiro, pronunciare un avvertimento.
 4 In vista di un imminente procedura di ritiro, gli organi esecutivi sequestrano il
-permesso. Questo rimane sotto sequestro fino alla conclusione della procedura. Durante tale periodo sono ritirate le abilitazioni di brillamento e di utilizzazione.
-
-5 L’Ufficio centrale comunica all’autorità che ritira il permesso tutte le decisioni
-penali che possono comportare il ritiro del permesso.
-6 Il Cantone comunica per scritto e senza indugio all’UFFT ogni ritiro di permesso.
+permesso. Questo rimane sotto sequestro fino alla conclusione della procedura.
+Durante tale periodo sono ritirate le abilitazioni di brillamento e di utilizzazione.
 
 17
 
 941.411
 
 Commercio
+
+5 L’Ufficio centrale comunica all’autorità che ritira il permesso tutte le decisioni
+penali che possono comportare il ritiro del permesso.
+6 Il Cantone comunica per scritto e senza indugio all’UFFT ogni ritiro di permesso.
 
 Sezione 3: Svolgimento della formazione e degli esami
 Art. 61
@@ -1262,6 +1271,13 @@ comunicazione nel Foglio federale.
 3 Contro i regolamenti può essere sollevata opposizione scritta presso l’UFFT entro
 
 30 giorni dalla pubblicazione della comunicazione.
+
+18
+
+941.411
+
+Esplosivi – O
+
 Art. 64
 
 Adattamento dei regolamenti e revoca dell’approvazione
@@ -1274,13 +1290,6 @@ riconosciute sono cambiate.
 
 può revocare l’approvazione del regolamento, se l’organizzatore non
 svolge il corso o non effettua gli esami conformemente alle prescrizioni.
-
-18
-
-941.411
-
-Esplosivi - O
-
 Art. 65
 
 Documentazione relativa alla formazione e agli esami
@@ -1332,6 +1341,12 @@ a.
 le autorizzazioni d’importazione possono essere rilasciate anche per gli
 esplosivi non conformi alle disposizioni d’ammissione degli articoli 8–23;
 
+19
+
+941.411
+
+Commercio
+
 b.
 
 il rilascio del permesso d’acquisto non può essere subordinato all’esistenza
@@ -1348,14 +1363,8 @@ l’acquirente sottostà all’obbligo di tenere registri, analogo a quello dei 
 e.
 
 per l’utilizzazione degli esplosivi e dei pezzi pirotecnici a scopo vincolato
-non è necessario un permesso di brillamento o di utilizzazione. La loro ma19
-
-941.411
-
-Commercio
-
-nipolazione è tuttavia consentita soltanto alle persone o sotto la sorveglianza
-di persone che possono dimostrare di possedere sufficienti conoscenze tecniche nella manipolazione delle sostanze esplosive.
+non è necessario un permesso di brillamento o di utilizzazione. La loro
+manipolazione è tuttavia consentita soltanto alle persone o sotto la sorveglianza di persone che possono dimostrare di possedere sufficienti conoscenze tecniche nella manipolazione delle sostanze esplosive.
 
 Titolo 4: Prescrizioni generali di comportamento
 Art. 68
@@ -1390,18 +1399,15 @@ Titolo 5: Fabbricazione
 Art. 70
 La costruzione, le attrezzature e l’esercizio degli impianti e degli edifici nei quali si
 fabbricano esplosivi, pezzi pirotecnici e polvere da sparo devono essere conformi
-alle prescrizioni della legge sul lavoro e delle relative ordinanze d’esecuzione 3 e 4
-del 18 agosto 199319.
-
-19
 
 20
 
-RS 822.113/.114
-
 941.411
 
-Esplosivi - O
+Esplosivi – O
+
+alle prescrizioni della legge sul lavoro e delle relative ordinanze d’esecuzione 3 e 4
+del 18 agosto 199319.
 
 Titolo 6: Deposito
 Capitolo 1: Fabbriche
@@ -1458,6 +1464,17 @@ presso il fabbricante
 1 I fabbricanti di pezzi pirotecnici della categoria G2 devono depositarli conforme-
 
 mente alle prescrizioni vigenti per i depositi di esplosivi presso il fabbricante.
+
+19
+
+RS 822.113/.114
+
+21
+
+941.411
+
+Commercio
+
 2 I pezzi pirotecnici della categoria G1 possono essere custoditi secondo le prescri-
 
 zioni relative al deposito di fuochi d’artificio.
@@ -1468,12 +1485,6 @@ Deposito di fuochi d’artificio presso le fabbriche
 1 I fabbricanti di fuochi d’artificio devono depositare i prodotti finiti in edifici iso-
 
 lati, a un solo piano, distanti almeno 15 m dalla parte pericolosa della fabbrica e
-21
-
-941.411
-
-Commercio
-
 almeno 20 m dai fondi limitrofi. Fra i singoli depositi, la distanza può essere ridotta
 a 7,5 m.
 2 Le porte e le finestre dei locali di deposito non devono guardare verso porte o fine-
@@ -1516,19 +1527,19 @@ come serbatoi, impianti di trasporto in condotta o cavi.
 
 proca distanza deve essere almeno pari al raggio del cratere (cfr. l’allegato 7); gli
 edifici devono essere separati gli uni dagli altri da un terrapieno privo di passaggi.
+
+22
+
+941.411
+
+Esplosivi – O
+
 5 Se le distanze previste negli allegati 5 e 6 non possono essere rispettate, l’autorità
 
 competente per il rilascio dell’autorizzazione, d’intesa con l’Ufficio centrale, può
 accordare deroghe, a condizione che il richiedente dimostri, per esempio in base a
 calcoli e a una valutazione del rischio corrispondenti allo stato della scienza e della
 tecnica, che la sicurezza delle persone e la proprietà altrui è garantita sufficientemente in altro modo.
-
-22
-
-941.411
-
-Esplosivi - O
-
 Art. 75
 
 Requisiti edilizi minimi; aerazione
@@ -1571,25 +1582,27 @@ Accessi
 1 Gli accessi sono disposti in modo che, in caso d’esplosione, gli effetti all’esterno
 
 dell’opera siano ridotti al minimo possibile.
-2 Il passaggio attraverso il terrapieno libero che porta ai depositi e magazzini in su-
+2 Il passaggio attraverso il terrapieno libero che porta ai depositi e magazzini in
 
-perficie è praticato obliquamente rispetto alla porta d’entrata (cfr. allegato 9.2). Se il
-terrapieno è addossato alla parete esterna, davanti al passaggio va collocato un terrapieno supplementare (cfr. allegato 9.1).
+superficie è praticato obliquamente rispetto alla porta d’entrata (cfr. allegato 9.2). Se
+il terrapieno è addossato alla parete esterna, davanti al passaggio va collocato un
+terrapieno supplementare (cfr. allegato 9.1).
 3 L’entrata dei depositi e magazzini sotterranei non deve guardare verso edifici e
 
 opere da proteggere. Ove questo non sia possibile, davanti all’entrata è eretto un terrapieno più alto della porta.
+
+23
+
+941.411
+
+Commercio
+
 4 Per il tramite della galleria d’accesso (L), i depositi e i magazzini possono essere
 
 collegati con vie di trasporto e posti di lavoro sotterranei, sempreché il corridoio di
 collegamento sia protetto da una chiusura antideflagrazione che in caso d’esplosione
 resista alla prevista pressione dinamica (cfr. allegato 6).
-
-23
-
-941.411
 Art. 77
-
-Commercio
 
 Terrapieno
 
@@ -1639,10 +1652,6 @@ la serratura a doppio cilindro è necessaria una comune chiave a cilindro
 prolungata. La blindatura del cilindro va applicata sulla parte esterna e la sua apertura è fatta in modo che il cilindro possa essere azionato unicamente con una chiave
 prolungata.
 
-4 La chiusura della porta è munita all’esterno di una calotta che chiuda sia la guida
-
-della chiave o la blindatura del cilindro, sia l’azionamento dei chiavistelli della serratura principale. Il congegno di chiusura della calotta stessa deve essere il più possibile a prova di scasso.
-
 20
 
 24
@@ -1652,8 +1661,11 @@ Bürglistrasse 29, 8400 Winterthur.
 
 941.411
 
-Esplosivi - O
+Esplosivi – O
 
+4 La chiusura della porta è munita all’esterno di una calotta che chiuda sia la guida
+
+della chiave o la blindatura del cilindro, sia l’azionamento dei chiavistelli della serratura principale. Il congegno di chiusura della calotta stessa deve essere il più possibile a prova di scasso.
 Art. 80
 
 Impianti elettrici
@@ -1699,14 +1711,7 @@ che sono addette ai lavori.
 
 merci depositate nei depositi e magazzini sotterranei devono essere a una
 distanza di almeno 30 cm dalle pareti e dalla soletta del soffitto.
-Art. 83
 
-Armadi per esplosivi
-
-1 Gli armadi per esplosivi possono contenere al massimo 1000 kg di materie esplo-
-
-sive e 5000 capsule detonanti, detonatori a scoppio ritardato o detonatori. Sotto il
-profilo della costruzione, devono adempire i requisiti edilizi minimi (art. 75) per
 21
 22
 23
@@ -1715,17 +1720,25 @@ International Electrotechnical Commission; le norme sono ottenibili presso
 l’Associazione svizzera di normalizzazione (ASN), Bürglistrasse 29, 8400 Winterthur.
 Comité Européen de Normalisation Electrotecnique; le norme sono ottenibili presso
 l’Associazione svizzera di normalizzazione (ASN), Bürglistrasse 29, 8400 Winterthur.
-I principi sono ottenibili presso l’Associazione svizzera degli elettricisti, Luppmenstrasse 1, 8320 Fehraltorf.
+I principi sono ottenibili presso l’Associazione svizzera degli elettricisti,
+Luppmenstrasse 1, 8320 Fehraltorf.
 
 25
 
 941.411
+Art. 83
 
 Commercio
 
-edifici adibiti a magazzino, avere una porta esterna del tipo prescritto per questo genere di edifici (art. 78 e 79) e rispettare le distanze minime secondo l’articolo 74; il
-compartimento dei mezzi d’innesco deve poter essere chiuso a chiave separatamente
-(cfr. allegato 10.1).
+Armadi per esplosivi
+
+1 Gli armadi per esplosivi possono contenere al massimo 1000 kg di materie esplo-
+
+sive e 5000 capsule detonanti, detonatori a scoppio ritardato o detonatori. Sotto il
+profilo della costruzione, devono adempire i requisiti edilizi minimi (art. 75) per
+edifici adibiti a magazzino, avere una porta esterna del tipo prescritto per questo
+genere di edifici (art. 78 e 79) e rispettare le distanze minime secondo l’articolo 74;
+il compartimento dei mezzi d’innesco deve poter essere chiuso a chiave separatamente (cfr. allegato 10.1).
 2 Gli armadi per esplosivi sono ancorati a un supporto stabile e muniti di messa a
 
 terra conformemente all’articolo 80 capoverso 4; se previsti in superficie, poggiano
@@ -1754,10 +1767,11 @@ Art. 84
 
 Contenitori per esplosivi
 
-1 I piccoli utilizzatori possono custodire al massimo 25 kg di materie esplosive e 100
+1 I piccoli utilizzatori possono custodire al massimo 25 kg di materie esplosive e
 
-capsule detonanti, detonatori a scoppio ritardato o detonatori in un contenitore resistente che possa essere chiuso a chiave e che sia munito di compartimenti separati
-(cfr. allegati 11.1 e 11.2). In casi motivati, i grandi utilizzatori possono essere autorizzati a custodire esplosivi in contenitori per esplosivi, con le stesse limitazioni
+100 capsule detonanti, detonatori a scoppio ritardato o detonatori in un contenitore
+resistente che possa essere chiuso a chiave e che sia munito di compartimenti separati (cfr. allegati 11.1 e 11.2). In casi motivati, i grandi utilizzatori possono essere
+autorizzati a custodire esplosivi in contenitori per esplosivi, con le stesse limitazioni
 vigenti per i piccoli utilizzatori.
 2 L’interno del compartimento per i mezzi d’innesco deve essere rivestito di mate-
 
@@ -1767,18 +1781,19 @@ riale assorbente, antistatico e che non genera scintille in caso di attrito.
 pianterreno, non abitati, chiusi a chiave e non contenenti alcun materiale facilmente
 infiammabile. Sul luogo d’utilizzazione, questi contenitori e il loro contenuto
 devono essere salvaguardati da qualsiasi prelievo non autorizzato.
+
+26
+
+941.411
+
+Esplosivi – O
+
 Art. 85
 
 Quantità ammesse sui cantieri e su altri luoghi d’utilizzazione
 
 Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere il fabbisogno mensile. Quantità superiori possono essere autorizzate per i grandi progetti o
 in caso di difficoltà d’approvvigionamento (p. es. in inverno).
-
-26
-
-941.411
-
-Esplosivi - O
 
 Sezione 2: Pezzi pirotecnici
 Art. 86
@@ -1818,13 +1833,6 @@ protezione contro i fulmini secondo i principi dell’ASE26.
 300 kg di peso lordo sono considerati piccoli depositi. Possono essere situati in zone
 d’abitazione, ma vanno costruiti con materiali refrattari e non devono contenere altre
 merci o sostanze infiammabili.
-6 Per i locali, nei quali sono depositati temporaneamente fuochi d’artificio in quan-
-
-tità pari o inferiore a 50 kg di peso lordo, è sufficiente che siano costruiti con materiali ignifughi e, se il rischio d’incendio è basso, possono servire anche ad altri scopi.
-7 Per il deposito a breve scadenza oppure per la preparazione di grandi fuochi d’arti-
-
-ficio prima della loro accensione, è sufficiente che i locali non servano nello stesso
-tempo ad altri scopi.
 
 24
 25
@@ -1834,14 +1842,23 @@ International Electrotechnical Commission; le norme sono ottenibili presso
 l’Associazione svizzera di normalizzazione (ASN), Bürglistrasse 29, 8400 Winterthur.
 Comité Européen de Normalisation Electrotecnique; le norme sono ottenibili presso
 l’Associazione svizzera di normalizzazione (ASN), Bürglistrasse 29, 8400 Winterthur.
-I principi sono ottenibili presso l’Associazione svizzera degli elettricisti, Luppmenstrasse 1, 8320 Fehraltorf.
+I principi sono ottenibili presso l’Associazione svizzera degli elettricisti,
+Luppmenstrasse 1, 8320 Fehraltorf.
 
 27
 
 941.411
-Art. 88
 
 Commercio
+
+6 Per i locali, nei quali sono depositati temporaneamente fuochi d’artificio in quan-
+
+tità pari o inferiore a 50 kg di peso lordo, è sufficiente che siano costruiti con materiali ignifughi e, se il rischio d’incendio è basso, possono servire anche ad altri scopi.
+7 Per il deposito a breve scadenza oppure per la preparazione di grandi fuochi d’arti-
+
+ficio prima della loro accensione, è sufficiente che i locali non servano nello stesso
+tempo ad altri scopi.
+Art. 88
 
 Prescrizioni d’esercizio per grandi e piccoli depositi
 
@@ -1868,7 +1885,8 @@ Custodia nei locali di vendita
 
 1 Nei locali di vendita, le scorte di fuochi d’artificio non devono superare i 30 kg di
 
-peso lordo. La merce va sistemata separatamente dagli altri materiali e oggetti infiammabili, in contenitori o cassetti chiusi a chiave, non accessibili alla clientela.
+peso lordo. La merce va sistemata separatamente dagli altri materiali e oggetti
+infiammabili, in contenitori o cassetti chiusi a chiave, non accessibili alla clientela.
 2 I fuochi d’artificio destinati direttamente alla vendita devono essere esposti nella
 
 loro confezione più piccola oppure dietro vetro. Nelle vetrine e nelle teche vanno
@@ -1886,6 +1904,13 @@ superiore a 1000 m2.
 Se i fuochi d’artificio sono in vendita in uno speciale locale, il divieto di fumare è
 esposto già all’ingresso, con riferimento alla merce in vendita. Il venditore è tenuto a
 far rispettare tale divieto.
+
+28
+
+941.411
+
+Esplosivi – O
+
 Art. 90
 
 Persone responsabili
@@ -1894,12 +1919,6 @@ I titolari di imprese commerciali e di negozi designano le persone responsabili 
 vigilare sul deposito, sulla spedizione e sulla vendita dei pezzi pirotecnici. Tali persone devono avere esperienza nella manipolazione degli esplosivi, conoscere le
 prescrizioni legali e, in caso di esplosione o d’incendio, essere in grado di prendere i
 necessari provvedimenti di sicurezza.
-
-28
-
-941.411
-
-Esplosivi - O
 
 Titolo 7: Trasporto su strade industriali e fino al luogo d’utilizzazione
 Art. 91
@@ -1940,6 +1959,13 @@ Capo minatore
 
 dell’osservanza delle prescrizioni e delle regole generali riconosciute della tecnica di
 brillamento.
+
+29
+
+941.411
+
+Commercio
+
 2 Quando si ricorre a esperti qualificati, questi sono responsabili che l’esecuzione dei
 
 lavori della loro parte del progetto avvenga secondo le loro istruzioni.
@@ -1950,13 +1976,6 @@ Esplosivi utilizzabili
 1 Le micce di sicurezza utilizzate per un determinato brillamento devono essere dello
 
 stesso fabbricante e avere la stessa durata di combustione. Questo fatto va verificato.
-
-29
-
-941.411
-
-Commercio
-
 2 Le cariche utilizzate per un determinato brillamento devono avere detonatori dello
 
 stesso tipo e dello stesso fabbricante. Sono ammesse combinazioni idonee di diversi
@@ -2000,6 +2019,13 @@ Miccia di sicurezza
 
 tutta sicurezza e permettere alla squadra di brillamento di raggiungere sicuramente il
 coperto. È vietato utilizzare micce di sicurezza con una durata di combustione inferiore a 90 secondi.
+
+30
+
+941.411
+
+Esplosivi – O
+
 2 Per ogni brillamento è permesso accendere al massimo 10 micce di sicurezza. A
 
 questa regola può derogare unicamente chi ha un’espressa autorizzazione scritta
@@ -2007,28 +2033,23 @@ dell’INSAI.
 3 Il collegamento fra la capsula detonante e la miccia di sicurezza va protetto dalle
 
 infiltrazioni d’acqua.
-
-30
-
-941.411
-
-Esplosivi - O
-
 Art. 98
 
 Apparecchi per l’innesco e la verifica
 
-1 Gli apparecchi per l’innesco (esploditori, dispositivi d’innesco, ecc.) devono ga-
+1 Gli apparecchi per l’innesco (esploditori, dispositivi d’innesco, ecc.) devono garan-
 
-rantire un innesco affidabile ed essere costruiti in modo da impedire un azionamento
+tire un innesco affidabile ed essere costruiti in modo da impedire un azionamento
 non autorizzato.
 2 Per la verifica dei detonatori e dei circuiti d’innesco vanno utilizzati soltanto appa-
 
 recchi di misurazione destinati esclusivamente a questo scopo. Essi sono costruiti in
 modo che l’attivazione del detonatore non sia possibile.
-3 Sugli apparecchi devono figurare i dati tecnici necessari per un’utilizzazione si-
+3 Sugli
 
-cura.
+apparecchi devono figurare i dati tecnici necessari per un’utilizzazione
+
+sicura.
 4 Gli apparecchi devono inoltre essere conformi ai requisiti essenziali di sicurezza
 
 secondo la legge federale del 19 marzo 197627 sulla sicurezza delle installazioni e
@@ -2063,15 +2084,7 @@ Misure di sicurezza in caso di temporale
 
 adottare adeguate misure di sicurezza, come la scelta del sistema d’innesco oppure
 l’impiego di un servizio d’allarme.
-2 Le cariche già pronte e provviste di detonatore elettrico vanno fatte brillare il più
 
-rapidamente possibile, rispettando le prescrizioni di sicurezza e quelle sui segnali
-d’avvertimento. Se questo non è più possibile, il luogo di brillamento deve essere
-abbandonato e l’accesso alla zona sbarrato fino alla fine del temporale.
-3 Nel caso di opere sotterranee, si tiene conto della distanza fra il luogo di brilla-
-
-mento e il portale, della profondità come pure delle installazioni di galleria, come
-condutture per aria e acqua, impianti di ventilazione e binari.
 27
 28
 
@@ -2083,6 +2096,16 @@ RS 819.11
 941.411
 
 Commercio
+
+2 Le cariche già pronte e provviste di detonatore elettrico vanno fatte brillare il più
+
+rapidamente possibile, rispettando le prescrizioni di sicurezza e quelle sui segnali
+d’avvertimento. Se questo non è più possibile, il luogo di brillamento deve essere
+abbandonato e l’accesso alla zona sbarrato fino alla fine del temporale.
+3 Nel caso di opere sotterranee, si tiene conto della distanza fra il luogo di brilla-
+
+mento e il portale, della profondità come pure delle installazioni di galleria, come
+condutture per aria e acqua, impianti di ventilazione e binari.
 
 Capitolo 4: Misure di sicurezza prima e dopo l’innesco
 Art. 102
@@ -2127,6 +2150,10 @@ Segnali d’avvertimento
 
 1 Il capo minatore dà i seguenti segnali d’avvertimento:
 
+29
+
+32
+
 a.
 
 primo segnale, avviso di brillamento: almeno 5 suoni prolungati;
@@ -2139,6 +2166,12 @@ c.
 
 terzo segnale, fine del brillamento: un suono prolungato.
 
+RS 741.11
+
+941.411
+
+Esplosivi – O
+
 2 Al primo segnale, tutte le persone devono recarsi nel luogo loro assegnato dal capo
 
 minatore. Dopo il secondo segnale, si può procedere al brillamento. Dopo il terzo
@@ -2150,17 +2183,6 @@ altri mezzi idonei.
 5 Si può rinunciare ai segnali acustici, se tra la squadra di brillamento e gli altri inte-
 
 ressati esiste un collegamento sicuro e la sicurezza rimane garantita.
-
-29
-
-32
-
-RS 741.11
-
-941.411
-
-Esplosivi - O
-
 Art. 105
 
 Tempi d’attesa
@@ -2178,10 +2200,10 @@ d’attesa.
 3 In caso di sistemi d’innesco, come quello elettrico e quello a tubo, il tempo d’attesa
 
 dopo l’innesco stesso e in caso di cariche inesplose corrisponde al tempo di ritardamento dei detonatori utilizzati.
-4 Dopo l’innesco infruttuoso di cariche inesplose munite di miccia di sicurezza, oc-
+4 Dopo l’innesco infruttuoso di cariche inesplose munite di miccia di sicurezza,
 
-corre in ogni caso rispettare un tempo d’attesa di 15 minuti, indipendentemente dal
-sistema d’innesco utilizzato.
+occorre in ogni caso rispettare un tempo d’attesa di 15 minuti, indipendentemente
+dal sistema d’innesco utilizzato.
 5 Dopo l’esplosione di cariche per formare camere di mina, il nuovo caricamento
 
 può avvenire soltanto dopo che la camera si è raffreddata.
@@ -2204,18 +2226,18 @@ modo di comportarsi in caso di ulteriori ritrovamenti di cariche inesplose.
 splose sono state distrutte o marcate in modo evidente e dopo avere personalmente
 informato il suo subentrante sul numero e l’ubicazione esatti delle cariche inesplose
 da distruggere e avergliene conferito la responsabilità.
-4 Se nel corso di brillamenti per staccare valanghe non è possibile distruggere im-
+4 Se
 
-mediatamente le cariche inesplose a causa di circostanze esterne come le condizioni
-meteorologiche, lo stato del manto nevoso o il pericolo di valanghe, il capo minatore
-indica con precisione, in un verbale con allegato schizzo della situazione, la posizione delle cariche inesplose, sbarra la zona a rischio e procede appena possibile alla
-distruzione delle cariche inesplose.
-
-33
+nel corso di brillamenti per staccare valanghe non è possibile distruggere
+immediatamente le cariche inesplose a causa di circostanze esterne come le condi33
 
 941.411
 
 Commercio
+
+zioni meteorologiche, lo stato del manto nevoso o il pericolo di valanghe, il capo
+minatore indica con precisione, in un verbale con allegato schizzo della situazione,
+la posizione delle cariche inesplose, sbarra la zona a rischio e procede appena possibile alla distruzione delle cariche inesplose.
 
 Capitolo 5: Distruzione e smaltimento
 Art. 107
@@ -2260,13 +2282,17 @@ Art. 110
 
 sive e capsule detonanti o detonatori in quantità superiori a quelle menzionate
 all’articolo 46 capoverso 1.
+
+34
+
+941.411
+
+Esplosivi – O
+
 2 Dagli
 
 elenchi dei fabbricanti, importatori, venditori e utilizzatori di esplosivi
 obbligati a tenere registri devono risultare:
-
-34
-
 a.
 
 le entrate, le uscite e le giacenze;
@@ -2275,10 +2301,6 @@ b.
 
 il nome e l’indirizzo dei fornitori e dei clienti nonché le date delle operazioni
 commerciali.
-
-941.411
-
-Esplosivi - O
 
 3 Gli elenchi forniscono informazioni sulle mutazioni quotidiane e sulla ricapitola-
 
@@ -2323,12 +2345,17 @@ Art. 112
 Controlli da parte di organi doganali
 
 1 I controlli alla frontiera spettano agli organi doganali.
-2 Gli invii per i quali manca l’autorizzazione d’importazione sono trattenuti e an-
+2 Gli invii per i quali manca l’autorizzazione d’importazione sono trattenuti e annun-
 
-nunciati all’Ufficio centrale.
-3 Gli invii sono trattenuti e annunciati al Seco, se:
+ciati all’Ufficio centrale.
 
-30
+35
+
+941.411
+
+Commercio
+
+3 Gli invii sono trattenuti e annunciati al SECO, se:
 
 a.
 
@@ -2339,21 +2366,12 @@ b.
 per il transito manca la prova della fornitura giuridicamente conforme
 (art. 25 dell’O del 25 giu. 197730 sul controllo dei beni a duplice impiego).
 
-RS 946.202.1
-
-35
-
-941.411
-
-Commercio
-
 Capitolo 3: Tasse
 Art. 113
 
 Per le autorizzazioni
 
-Per il rilascio di autorizzazioni sono riscosse le seguenti tasse:
-
+1 Per il rilascio di autorizzazioni sono riscosse le seguenti tasse:
 Franchi
 
 a.
@@ -2384,37 +2402,61 @@ e.
 
 permessi d’acquisto per piccoli utilizzatori (art. 46)
 
-da 5 a 50
+da
 
 f.
 
-permessi di brillamento o di utilizzazione (art. 57)
-
-da 20 a 50
+...31
 
 g.
 
 autorizzazioni eccezionali ai sensi degli articoli 30 e 33
 
+5a
+
+50
+
 da 100 a 500
 
+2 Le tasse per i permessi di brillamento e di utilizzazione (art. 57) sono disciplinate
+
+dall’ordinanza sugli emolumenti UFFT del 16 giugno 200632.33
 Art. 114
 
 Per gli esami di capacità cantonali
 
-Per gli esami presso un Cantone in vista del conseguimento del permesso di brillamento o di utilizzazione, la tassa ammonta a 300 - 1000 franchi.
+Per gli esami presso un Cantone in vista del conseguimento del permesso di brillamento o di utilizzazione, la tassa ammonta a 300–1000 franchi.
 Art. 115
 
 Per i controlli
 
-1 Per decisioni nell’ambito dei provvedimenti presi giusta l’articolo 17, la tassa am-
+1 Per decisioni nell’ambito dei provvedimenti presi giusta l’articolo 17, la tassa
 
-monta a 100 - 500 franchi.
+ammonta a 100 - 500 franchi.
 2 Per controlli susseguenti ai sensi dell’articolo 16 possono essere riscosse tasse da
 
 50 a 200 franchi, se viene riscontrato che l’esplosivo non è conforme oppure che la
 dichiarazione o l’attestato di conformità non è sufficiente.
-3 Per controlli speciali possono essere riscosse tasse di 100 - 1000 franchi. Sono
+
+30
+31
+32
+33
+
+36
+
+RS 946.202.1
+Abrogata dal n. 5 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, con effetto
+dal 1° ago. 2006 (RS 412.109.3).
+RS 412.109.3
+Introdotto dal n. 5 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT, in vigore
+dal 1° ago. 2006 (RS 412.109.3).
+
+941.411
+
+Esplosivi – O
+
+3 Per controlli speciali possono essere riscosse tasse di 100–1000 franchi. Sono
 
 considerati tali i controlli eseguiti in seguito a infrazioni alla legge o all’ordinanza e
 quelli cagionati dal comportamento del titolare di un’autorizzazione o permesso.
@@ -2442,12 +2484,6 @@ Esenzione
 Le autorità federali e – in caso di reciprocità – quelle cantonali e comunali non
 pagano le tasse se sollecitano le prestazioni per le proprie esigenze.
 
-36
-
-941.411
-
-Esplosivi - O
-
 Titolo 10: Disposizioni finali
 Art. 118
 
@@ -2464,33 +2500,19 @@ di esplosivi, pezzi pirotecnici, polvere da sparo e munizione industriale, che s
 state rilasciate in base alla legislazione sugli esplosivi prima dell’entrata in vigore
 della presente ordinanza, rimangono valide. Lo stesso vale per le autorizzazioni per
 il deposito di esplosivi e pezzi pirotecnici.
-2 I requisiti di cui agli articoli 8 e 11–17 sulla commercializzazione di esplosivi de-
+2 I requisiti di cui agli articoli 8 e 11–17 sulla commercializzazione di esplosivi
 
-vono essere adempiti a partire dal 1° gennaio 2003.31
+devono essere adempiti a partire dal 1° gennaio 2003.34
 3 Le materie esplosive ai sensi dell’articolo 19, che non sono contrassegnate in modo
-
 conforme, devono essere utilizzate entro il 20 giugno 2001. In caso contrario, entro
 tale data devono venir contrassegnate oppure distrutte.
 4 Trascorsi tre anni dall’entrata in vigore della presente ordinanza, i pezzi pirotecnici
 
 devono adempire i requisiti degli articoli 24 e 25. Se la procedura d’ammissione
 giusta l’articolo 24 dovesse subire ritardi per motivi non dipendenti dal richiedente,
-il termine di transizione è prolungato di due anni.32
-5 I permessi per l’acquisto di esplosivi o pezzi pirotecnici, rilasciati prima dell’en-
-
-trata in vigore della presente ordinanza, rimangono validi.
-6 I permessi di brillamento e di utilizzazione, rilasciati prima dell’entrata in vigore
-
-della presente ordinanza, rimangono validi. L’abilitazione è tuttavia retta dalle
-disposizioni della presente ordinanza. I permessi di brillamento A con data d’esame
-anteriore al 1° gennaio 1991 nonché la menzione speciale per staccare valanghe con
-data d’esame anteriore al 1° gennaio 1988 abilitano però soltanto all’utilizzazione
-nella stessa misura che finora.
-7 A seconda della data dell’ultimo esame, la condizione d’utilizzazione giusta
-l’articolo 58 ha le seguenti scadenze:
-
-31
-32
+il termine di transizione è prolungato di due anni.35
+34
+35
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 347).
@@ -2503,6 +2525,18 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Commercio
 
+5 I permessi per l’acquisto di esplosivi o pezzi pirotecnici, rilasciati prima dell’en-
+
+trata in vigore della presente ordinanza, rimangono validi.
+6 I permessi di brillamento e di utilizzazione, rilasciati prima dell’entrata in vigore
+
+della presente ordinanza, rimangono validi. L’abilitazione è tuttavia retta dalle
+disposizioni della presente ordinanza. I permessi di brillamento A con data d’esame
+anteriore al 1° gennaio 1991 nonché la menzione speciale per staccare valanghe con
+data d’esame anteriore al 1° gennaio 1988 abilitano però soltanto all’utilizzazione
+nella stessa misura che finora.
+7 A seconda della data dell’ultimo esame, la condizione d’utilizzazione giusta
+l’articolo 58 ha le seguenti scadenze:
 Data dell’ultimo esame:
 
 Scadenza della validità
@@ -2534,72 +2568,85 @@ Art. 120
 
 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 198033 è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 198036 è abrogata.
 Art. 121
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2001.
 
-33
+36
 
 38
 
 [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
 
-Esplosivi - O
-
 941.411
+
+Esplosivi – O
+
 Allegato 1
 (art. 6 e 7)
 
 Classificazione dei pezzi pirotecnici
 1
-
-Pezzi pirotecnici per scopi professionali
-
 1.1
 
+Pezzi pirotecnici per scopi professionali
 Categoria G1
 
 I pezzi pirotecnici per scopi industriali, tecnici o agricoli, che per la loro natura e in
 base alle istruzioni per il loro uso garantiscono un’utilizzazione e una manipolazione
 sicuri ed esenti da pericoli.
+
 1.2
 
 Categoria G2
 
-I pezzi pirotecnici come quelli della categoria G1, che per le loro caratteristiche oppure per la massa o genere di carica richiedono però conoscenze specifiche, in particolare per quanto riguarda la manipolazione e le misure di sicurezza.
+I pezzi pirotecnici come quelli della categoria G1, che per le loro caratteristiche
+oppure per la massa o genere di carica richiedono però conoscenze specifiche, in
+particolare per quanto riguarda la manipolazione e le misure di sicurezza.
+
 1.3
 
 Categoria G3
 
 Le cartucce o cartocci che contengono una carica propellente e che attivano o producono un’operazione meccanica di lavoro.
+
 2
-
-Pezzi pirotecnici per lo spettacolo
-
 2.1
 
-Categoria I (giocattoli pirotecnici)
+Pezzi pirotecnici per lo spettacolo
+Categoria I
+(giocattoli pirotecnici)
 
 Oggetti contenenti una carica pirotecnica con pericolosità potenziale molto ridotta,
 compresi quelli previsti per l’utilizzazione all’interno di edifici.
+
 2.2
 
 Categoria II
 
 Fuochi d’artificio con pericolosità potenziale ridotta per l’utilizzazione all’aperto, in
 spazi limitati.
+
 2.3
 
-Categoria III (fornitura proibita a persone di meno di 18 anni)
+Categoria III
+(fornitura proibita a persone di meno di 18 anni)
 
 Fuochi d’artificio con elevata pericolosità potenziale per l’utilizzazione all’aperto, in
 spazi ampi.
+39
+
+941.411
+
 2.4
 
-Categoria IV (possono essere forniti soltanto a persone specificatamente
+Commercio
+
+Categoria IV
+(possono essere forniti soltanto a persone specificatamente
 istruite che abbiano compiuto 18 anni)
 
 Fuochi d’artificio con notevole pericolosità potenziale, che non possono essere venduti nel commercio al dettaglio.
@@ -2607,12 +2654,12 @@ Nota
 Come mezzi d’innesco sono utilizzati in particolare: licci d’innesco, stoppini, micce,
 inneschi meccanici ed elettrici. Non si tratta tuttavia di pezzi pirotecnici ai sensi
 della legge.
-39
+
+40
+
+Esplosivi – O
 
 941.411
-
-Commercio
-
 Allegato 2
 (art. 6, 7 e 26 cpv. 2)
 
@@ -2620,9 +2667,6 @@ Indicazioni e designazioni supplementari sui pezzi pirotecnici per
 scopi professionali e sui fuochi d’artificio
 Su ogni più piccola unità d’imballaggio (confezione singola o di assortimento) e,
 dove possibile, su ogni singolo pezzo, oltre alle indicazioni e denominazioni richieste all’articolo 26 capoverso 1, deve essere almeno indicato:
-
-40
-
 a.
 
 sui pezzi pirotecnici per scopi professionali della categoria G1:
@@ -2641,52 +2685,39 @@ c.
 sui fuochi d’artificio della categoria III:
 «Non può essere fornito a persone di meno di 18 anni».
 
-Esplosivi - O
-
-941.411
-Allegato 3
-(art. 22)
-
-Caratteristiche dei detonatori elettrici
-1.
-
-I detonatori elettrici non devono innescare nel giro di 5 minuti a 20°C e con
-una corrente continua di 4 ampere.
-
-2.
-
-Caratteristiche supplementari per i detonatori elettrici a ponte:
-
-2.1.
-
-non devono innescare se soggetti a un’alimentazione fino a 600 mWs. (Scarica su condensatore di 270 µF caricato a 67 V, a carta metallizzata o equivalente, attraverso il detonatore sotto prova mediante fili non accorciati);
-
-2.2.
-
-non devono innescare se soggetti a un impulso d’innesco di 1100 mWs/ohm.
-(Scarica su condensatore di 270 µF caricato a 190 V, a carta metallizzata o
-equivalente, attraverso il detonatore sotto prova e una resistenza in serie di
-4,4 ohm in totale) e
-
-2.3.
-
-devono innescare se soggetti a un impulso d’innesco di 2500 mWs/ohm.
-(Scarica su condensatore di 270 µF caricato a 190 V, a carta metallizzata o
-equivalente, attraverso il detonatore sotto prova e una resistenza in serie di
-2,0 ohm in totale).
-
 41
 
 941.411
 
-Modello di formulario
-Cantone .......................................................
-
 Commercio
 
+Allegato 3
+(art. 22)
+
+Caratteristiche dei detonatori elettrici
+1. I detonatori elettrici non devono innescare nel giro di 5 minuti a 20°C e con una
+corrente continua di 4 ampere.
+2. Caratteristiche supplementari per i detonatori elettrici a ponte:
+2.1. non devono innescare se soggetti a un’alimentazione fino a 600 mWs. (Scarica
+su condensatore di 270 µF caricato a 67 V, a carta metallizzata o equivalente, attraverso il detonatore sotto prova mediante fili non accorciati);
+2.2. non devono innescare se soggetti a un impulso d’innesco di 1100 mWs/ohm.
+(Scarica su condensatore di 270 µF caricato a 190 V, a carta metallizzata o equivalente, attraverso il detonatore sotto prova e una resistenza in serie di 4,4 ohm in
+totale) e
+2.3. devono innescare se soggetti a un impulso d’innesco di 2500 mWs/ohm. (Scarica su condensatore di 270 µF caricato a 190 V, a carta metallizzata o equivalente,
+attraverso il detonatore sotto prova e una resistenza in serie di 2,0 ohm in totale).
+
+42
+
+Esplosivi – O
+
+941.411
 Allegato 4.1
 (art. 45 cpv. 1)
-N. .................................................................
+
+Modello di formulario
+Cantone ........................................................
+
+N. ................................................................
 
 Permesso per l’acquisto di esplosivi
 Richiedente
@@ -2694,55 +2725,55 @@ Cognome/Ditta ............................................
 Nome ...........................................................
 Data di nascita .............................................
 Luogo d’attinenza ........................................
-Indirizzo ......................................................
+Indirizzo .......................................................
 Domicilio/Sede ............................................
 N. tel. ...........................................................
 
 Rappresentante autorizzato
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
 
 Persona abilitata responsabile, nel caso di grandi utilizzatori il responsabile
 del settore esplosivi
 Cognome ............................
-Nome .................................
-Data di nascita.....................
-Luogo d’attinenza ...............
-Abilitazione .......................
-Permesso di brillamento n. .
+Nome ..................................
+Data di nascita ....................
+Luogo d’attinenza ..............
+Abilitazione ........................
+Permesso di brillamento n.
 chiede l’autorizzazione d’acquisto per le materie esplosive e i mezzi d’innesco seguenti:
-Materie esplosive ........................................
-Quantità .......................................................
+Materie esplosive .........................................
+Quantità ......................................................
 ......................................................................
+.....................................................................
 ......................................................................
+.....................................................................
+Mezzi d’innesco ...........................................
+Quantità ......................................................
 ......................................................................
+.....................................................................
 ......................................................................
-Mezzi d’innesco ..........................................
-Quantità .......................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-Luogo d’acquisto ...........................................................................................................................
-Utilizzazione prevista ....................................................................................................................
-Luogo di custodia ..........................................................................................................................
-Luogo dell’utilizzazione ................................................................................................................
-Il richiedente conferma che l’esattezza delle indicazioni...............................................................
-Luogo ..........................................................
+.....................................................................
+Luogo d’acquisto ..........................................................................................................................
+Utilizzazione prevista ...................................................................................................................
+Luogo di custodia .........................................................................................................................
+Luogo dell’utilizzazione ...............................................................................................................
+Il richiedente conferma che l’esattezza delle indicazioni ..............................................................
+Luogo ...........................................................
 Data .............................................................
-Firma del richiedente o del suo rappresentante .............................................................................
-Decisione dell’autorità ..............................
+Firma del richiedente o del suo rappresentante ............................................................................
+Decisione dell’autorità ...............................
 AUTORIZZATO NON AUTORIZZATO ....
-Osservazioni e oneri ......................................................................................................................
-........................................................................................................................................................
+Osservazioni e oneri .....................................................................................................................
+.......................................................................................................................................................
 Il presente permesso d’acquisto è valido fino al ...........................................................................
 (al massimo 1 anno) ......................................................................................................................
-Luogo ..........................................................
+Luogo ...........................................................
 Data .............................................................
 Tassa ............................................................
 Timbro e firma ............................................
@@ -2753,16 +2784,18 @@ acquirente
 autorità
 p.f. voltare
 
-42
+43
 
 941.411
 
-Esplosivi - O
+Commercio
 
 (Formulario, verso)
 Importante:
 
-34
+37
+
+44
 
 –
 
@@ -2776,7 +2809,8 @@ l’ausilio di tali indicazioni sono perseguibili penalmente.
 
 –
 
-Prima della fornitura del materiale, chi ritira la merce deve dimostrare di essere autorizzato a prenderla in consegna in nome di colui che ne ha diritto
+Prima della fornitura del materiale, chi ritira la merce deve dimostrare di
+essere autorizzato a prenderla in consegna in nome di colui che ne ha diritto
 secondo il permesso d’acquisto.
 
 –
@@ -2791,7 +2825,8 @@ L’acquirente non può cedere a terzi le materie esplosive e i mezzi d’innesc
 –
 
 Le prescrizioni sulla protezione e la sicurezza contenute nella legge federale
-sugli esplosivi e le misure di protezione prescritte sull’imballaggio o nelle istruzioni per l’uso vanno assolutamente rispettate.
+sugli esplosivi e le misure di protezione prescritte sull’imballaggio o nelle
+istruzioni per l’uso vanno assolutamente rispettate.
 
 –
 
@@ -2807,25 +2842,24 @@ esplosivi e, in tre mesi, di al massimo 25 kg di materie esplosive e 100 capsule
 –
 
 Le prescrizioni federali sul trasporto di merci pericolose sulle vie di comunicazione pubbliche (SDR su strada, pubblicata nella Raccolta sistematica del
-diritto federale RS 741.621, RSD per ferrovia, RS 742.401, Allegato I34,
+diritto federale RS 741.621, RSD per ferrovia, RS 742.401, Allegato I37,
 ottenibile presso l’Ufficio centrale federale degli stampati e del materiale,
 3000 Berna) nonché le prescrizioni della legge federale sugli esplosivi e
 della relativa ordinanza concernente il trasporto di esplosivi su strade industriali e al luogo d’utilizzazione vanno assolutamente rispettate.
 
-Oggi: Allegato 1
-
-43
+Oggi: All. 1
 
 941.411
 
-Modello di formulario
-Cantone .......................................................
-
-Commercio
+Esplosivi – O
 
 Allegato 4.2
 (art. 47 cpv. 2)
-N. .................................................................
+
+Modello di formulario
+Cantone ........................................................
+
+N. ................................................................
 
 Permesso per l’acquisto di pezzi pirotecnici per scopi professionali
 della categoria G2
@@ -2834,53 +2868,53 @@ Cognome/Ditta ............................................
 Nome ...........................................................
 Data di nascita .............................................
 Luogo d’attinenza ........................................
-Indirizzo ......................................................
+Indirizzo .......................................................
 Domicilio/Sede ............................................
 N. tel. ...........................................................
 
 Rappresentante autorizzato
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
+.....................................................................
 
 Persona abilitata responsabile
 Cognome ............................
-Nome .................................
-Data di nascita.....................
-Luogo d’attinenza ...............
-Abilitazione .......................
+Nome ..................................
+Data di nascita ....................
+Luogo d’attinenza ..............
+Abilitazione ........................
 Permesso d’utilizzazione n.
 chiede l’autorizzazione per l’acquisto dei seguenti pezzi pirotecnici:
-Genere .........................................................
-Quantità .......................................................
+Genere ..........................................................
+Quantità ......................................................
 ......................................................................
+.....................................................................
 ......................................................................
+.....................................................................
 ......................................................................
+.....................................................................
 ......................................................................
+.....................................................................
 ......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-......................................................................
-Luogo d’acquisto ...........................................................................................................................
-Utilizzazione prevista ....................................................................................................................
-Luogo di custodia ..........................................................................................................................
-Il richiedente conferma l’esattezza delle indicazioni .....................................................................
-Luogo ..........................................................
+.....................................................................
+Luogo d’acquisto ..........................................................................................................................
+Utilizzazione prevista ...................................................................................................................
+Luogo di custodia .........................................................................................................................
+Il richiedente conferma l’esattezza delle indicazioni.....................................................................
+Luogo ...........................................................
 Data .............................................................
-Firma del richiedente o del suo rappresentante .............................................................................
-Decisione dell’autorità ..............................
+Firma del richiedente o del suo rappresentante ............................................................................
+Decisione dell’autorità ...............................
 AUTORIZZATO NON AUTORIZZATO ...
-Osservazioni e oneri ......................................................................................................................
-........................................................................................................................................................
+Osservazioni e oneri .....................................................................................................................
+.......................................................................................................................................................
 Il presente permesso d’acquisto è valido fino al ...........................................................................
 (al massimo 1 anno) ......................................................................................................................
-Luogo ..........................................................
+Luogo ...........................................................
 Data .............................................................
 Tassa ............................................................
 Timbro e firma ............................................
@@ -2891,16 +2925,18 @@ acquirente
 autorità
 p.f. voltare
 
-44
-
-Esplosivi - O
+45
 
 941.411
-(Formulario, verso)
 
+Commercio
+
+(Formulario, verso)
 Importante:
 
-35
+38
+
+46
 
 –
 
@@ -2915,8 +2951,8 @@ inferiore a 18 anni.
 
 –
 
-Prima della fornitura del materiale, chi ritira la merce deve dimostrare di essere autorizzato a prenderla in consegna in nome di chi ne ha diritto secondo
-il permesso d’acquisto.
+Prima della fornitura del materiale, chi ritira la merce deve dimostrare di
+essere autorizzato a prenderla in consegna in nome di chi ne ha diritto secondo il permesso d’acquisto.
 
 –
 
@@ -2936,16 +2972,14 @@ istruzioni per l’uso vanno assolutamente rispettate.
 –
 
 Le prescrizioni federali sul trasporto di merci pericolose sulle vie di comunicazione pubbliche (SDR su strada, pubblicata nella Raccolta sistematica del
-diritto federale RS 741.621, RSD per ferrovia, RS 742.401, Allegato I35, ottenibile presso l’Ufficio federale degli stampati e del materiale, 3000 Berna)
-vanno assolutamente rispettate.
+diritto federale RS 741.621, RSD per ferrovia, RS 742.401, Allegato I38,
+ottenibile presso l’Ufficio federale degli stampati e del materiale, 3000 Berna) vanno assolutamente rispettate.
 
-Oggi: Allegato 1
-
-45
+Oggi: All. 1
 
 941.411
 
-Commercio
+Esplosivi – O
 
 Allegato 5
 (art. 71 cpv. 1, 74 cpv. 1 e 5, 77 cpv. 2)
@@ -3016,19 +3050,19 @@ Le cifre della tabella sono arrotondate al prossimo multiplo di cinque.
 Legenda:
 A = Vie di comunicazione pubbliche (in caso di forte densità di traffico, le distanze vanno
 raddoppiate)
-B = Edifici abitati o nei quali si trattengono persone, come pure
-attrezzature che servono alla collettività
+B = Edifici abitati o nei quali si trattengono persone, come pure attrezzature che servono
+alla collettività
 C = Stabili con alta densità d’occupazione, come per es. scuole, ospedali, ricoveri e asili,
 nonché edifici d’importanza storico-culturale
 P = Punto fisso a 4,5 m sopra la via di comunicazione
 S = Deposito o magazzino di esplosivi
 h = Altezza del terrapieno, almeno pari all’altezza del deposito o magazzino
 
-46
+47
 
 941.411
 
-Esplosivi - O
+Commercio
 
 Allegato 6
 (art. 74 cpv. 2 e 5, 76 cpv. 4)
@@ -3036,15 +3070,15 @@ Allegato 6
 Deposito o magazzino di esplosivi sotterraneo in roccia
 asciutta e compatta
 
-47
+48
 
 941.411
+
+Esplosivi – O
 
 Quantità di materie esplosive in kg
 e per caverna
 Quantità depositata (M)
-
-Commercio
 
 L = Lunghezza dell’accesso in m
 
@@ -3107,11 +3141,11 @@ E=2,3 M(1/3)
 
 Le cifre della tabella sono arrotondate al prossimo multiplo di cinque.
 
-48
+49
 
 941.411
 
-Esplosivi - O
+Commercio
 
 Allegato 7
 (art. 74 cpv. 4)
@@ -3122,11 +3156,11 @@ L = Quantità depositata in chilogrammi
 rK = Raggio del cratere in metri
 rK = 0,7·L(1/3)
 
-49
+50
 
 941.411
 
-Commercio
+Esplosivi – O
 
 Allegato 8.1
 (art. 75 cpv. 4)
@@ -3134,33 +3168,17 @@ Allegato 8.1
 Depositi o magazzini in cemento armato
 
 Soletta e pareti esterne:
-Pavimento:
-Armatura:
-
-50
 
 calcestruzzo B 35/25, PC 300 kg/m3 (norma SIA 162)
+
+Pavimento:
+
 calcestruzzo 30/20, PC 200 kg/m3 (norma SIA 162)
+
+Armatura:
+
 S 500 (norma SIA 162) diametro minimo 10 mm
 larghezza maglia massimo 10 cm (anche rete)
-
-941.411
-
-Esplosivi - O
-
-Allegato 8.2
-(art. 75 cpv. 2)
-
-Canali di aerazione nella parete esterna
-Schizzo di principio
-Lastra di protezione:
-Griglia di protezione:
-
-lamiera d’acciaio 5 mm:
-filo d’acciaio Ø 2 mm:
-
-perforata Ø 10 mm
-larghezza di maglia 10 mm
 
 51
 
@@ -3168,18 +3186,26 @@ larghezza di maglia 10 mm
 
 Commercio
 
-Allegato 9.1
-(art. 75 cpv. 1, 76 cpv. 2)
+Allegato 8.2
+(art. 75 cpv. 2)
 
-Depositi o magazzini di esplosivi in superficie
+Canali di aerazione nella parete esterna
+Schizzo di principio
+Lastra di protezione:
+
+lamiera d’acciaio 5 mm: perforata Ø 10 mm
+
+Griglia di protezione:
+
+filo d’acciaio Ø 2 mm: larghezza di maglia 10 mm
 
 52
 
-Esplosivi - O
+Esplosivi – O
 
 941.411
-Allegato 9.2
-(art. 77 cpv. 2 e 3)
+Allegato 9.1
+(art. 75 cpv. 1, 76 cpv. 2)
 
 Depositi o magazzini di esplosivi in superficie
 
@@ -3187,13 +3213,24 @@ Depositi o magazzini di esplosivi in superficie
 
 941.411
 
+Commercio
+
+Allegato 9.2
+(art. 77 cpv. 2 e 3)
+
+Depositi o magazzini di esplosivi in superficie
+
 54
 
-Commercio
+Esplosivi – O
 
 941.411
 
-Esplosivi - O
+55
+
+941.411
+
+Commercio
 
 Allegato 10.1
 (art. 83 cpv. 1)
@@ -3217,11 +3254,11 @@ larghezza maglia massimo 10 cm (anche rete)
 
 In superficie ricoperto di terra oppure in roccia compatta
 
-55
+56
 
 941.411
 
-Commercio
+Esplosivi – O
 
 Allegato 10.2
 (art. 83 cpv. 2)
@@ -3240,7 +3277,10 @@ Ancoraggio con base stabile
 Cavità rivestite di mattoni
 o di calcestruzzo
 
-Soletta e pareti esterne: calcestruzzo B 35/25, PC 300 kg/m3 (norma SIA 162)
+Soletta e pareti esterne:
+
+calcestruzzo B 35/25, PC 300 kg/m3 (norma SIA 162)
+
 Pavimento:
 
 calcestruzzo 30/20, PC 200 kg/m3 (norma SIA 162)
@@ -3252,11 +3292,11 @@ larghezza maglia massimo 10 cm (anche rete)
 
 In superficie ricoperto di terra oppure in roccia compatta
 
-56
+57
 
 941.411
 
-Esplosivi - O
+Commercio
 
 Allegato 11.1
 (art. 84 cpv. 1)
@@ -3264,82 +3304,48 @@ Allegato 11.1
 Contenitori per esplosivi
 
 Legenda:
-A = scompartimento per mezzi d’innesco (rivestito di materiale assorbente)
-B = scompartimento per materie esplosive
-C = serratura di sicurezza
+A =
+B =
+C =
 
-57
+58
+
+scompartimento per mezzi d’innesco (rivestito di materiale assorbente)
+scompartimento per materie esplosive
+serratura di sicurezza
+
+Esplosivi – O
 
 941.411
-
-Commercio
-
 Allegato 11.2
 (art. 84 cpv. 1, 91 cpv. 2)
 
 Contenitori per il trasporto
 
 Legenda:
-A = capsule detonanti o detonatori
-B = pinza per capsule
-C = nastro isolante
-D = miccia di sicurezza
-E = chiusura
-F = bretella per trasporto
-G = materia esplosiva
+A
+B
+C
+D
+E
+F
+G
 
-58
+=
+=
+=
+=
+=
+=
+=
 
-Esplosivi - O
-
-941.411
-Allegato 12.1
-(art. 14 lett. a)
-
-Esame «CE del tipo»
-1.
-
-Il presente allegato descrive la parte della procedura con cui un organismo
-notificato accerta e dichiara che un esemplare rappresentativo della produzione considerata soddisfa le disposizioni della direttiva ad esso relativa.
-
-2.
-
-La domanda di esame «CE del tipo» è presentata dal fabbricante o dal suo
-mandatario stabilito nella Comunità ad un organismo notificato di sua scelta.
-La domanda contiene:
-– il nome e l’indirizzo del fabbricante e, qualora la domanda sia presentata dal suo mandatario, anche il nome e l’indirizzo di quest’ultimo;
-– una dichiarazione scritta che la stessa domanda non è stata presentata a
-nessun altro organismo notificato;
-– la documentazione tecnica descritta al paragrafo 3.
-Il richiedente mette a disposizione dell’organismo notificato un esemplare
-rappresentativo della produzione considerata, qui di seguito denominato «tipo». L’organismo notificato può chiedere altri esemplari dello stesso tipo
-qualora necessario per eseguire il programma di prove.
-
-3.
-
-La documentazione tecnica deve consentire di valutare la conformità del
-prodotto ai requisiti della direttiva sugli esplosivi. Comprende, nella misura
-necessaria a tale valutazione, il progetto, la fabbricazione e il funzionamento
-del prodotto e contiene, nella misura necessaria alla valutazione:
-– una descrizione generale del tipo;
-– disegni di progettazione e fabbricazione, nonché gli schemi di componenti, sottounità, circuiti, ecc.;
-– la descrizione e le spiegazioni necessarie alla comprensione di tali disegni e schemi e del funzionamento del prodotto;
-– un elenco delle norme di cui all’articolo 4 (della direttiva sugli esplosivi), applicate in tutto o in parte, e la descrizione delle soluzioni adottate per soddisfare i requisiti essenziali qualora non siano state applicate
-le norme di cui a detto articolo;
-– i risultati dei calcoli di progetto e degli esami;
-– i rapporti sulle prove effettuate.
-
-4.
-
-L’organismo notificato:
-
-4.1.
-
-esamina la documentazione tecnica, verifica che il tipo sia stato fabbricato in
-conformità con tale documentazione ed individua gli elementi progettati in
-conformità delle disposizioni delle norme di cui all’articolo 4 (della direttiva
-sugli esplosivi) nonché gli elementi progettati senza applicare le disposizioni
-previste da tali norme;
+capsule detonanti o detonatori
+pinza per capsule
+nastro isolante
+miccia di sicurezza
+chiusura
+bretella per trasporto
+materia esplosiva
 
 59
 
@@ -3347,96 +3353,103 @@ previste da tali norme;
 
 Commercio
 
-4.2.
-
-effettua o fa effettuare gli esami appropriati e le prove necessarie per verificare se le soluzioni adottate dal fabbricante soddisfano i requisiti essenziali
-della direttiva sugli esplosivi qualora non siano state applicate le norme di
-cui all’articolo 4 (della direttiva sugli esplosivi);
-
-4.3.
-
-effettua o fa effettuare gli esami appropriati e le prove necessarie per verificare se, qualora il fabbricante abbia deciso di conformarsi alle norme relative, tali norme siano state effettivamente applicate;
-
-4.4.
-
-concorda con il richiedente il luogo in cui gli esami e le necessarie prove
-devono essere effettuati.
-
-5.
-
-Se il tipo soddisfa le disposizioni della direttiva sugli esplosivi, l’organismo
-notificato rilascia un attestato di esame «CE del tipo» al richiedente. L’attestato contiene il nome e l’indirizzo del fabbricante, le conclusioni
-dell’esame, eventuali condizioni di validità dell’attestato e i dati necessari
-per l’identificazione del tipo approvato.
-All’attestato è allegato un elenco dei fascicoli significativi della documentazione tecnica, di cui l’organismo autorizzato conserva una copia.
-Se al fabbricante o al suo mandatario stabilito nella Comunità viene negato il
-rilascio di un attestato di esame del tipo, l’organismo notificato fornisce i
-motivi dettagliati per tale rifiuto. Deve essere prevista una procedura di
-ricorso.
-
-6.
-
-Il richiedente informa l’organismo notificato che detiene la documentazione
-tecnica relativa all’attestato di esame «CE del tipo» di tutte le modifiche al
-prodotto approvato che devono ricevere un’ulteriore approvazione qualora
-tali modifiche possano influire sulla conformità ai requisiti essenziali o modalità di uso prescritte del prodotto. Questa nuova approvazione viene rilasciata sotto forma di un complemento dell’attestato originale di esame «CE
-del tipo».
-
-7.
-
-Ogni organismo notificato comunica agli altri organismi notificati le informazioni utili riguardanti gli attestati di esame «CE del tipo» ed i complementi rilasciati e ritirati.
-
-8.
-
-Gli altri organismi notificati possono ottenere copia degli attestati di esame
-«CE del tipo» e/o dei loro complementi. Gli allegati degli attestati sono tenuti a disposizione degli altri organismi notificati.
-
-9.
-
-Il fabbricante o il suo mandatario stabilito nella Comunità conserva, insieme
-con la documentazione tecnica, copia degli attestati di esame «CE del tipo» e
-dei loro complementi per almeno dieci anni dall’ultima data di fabbricazione
-del prodotto.
-Nel caso in cui né il fabbricante né il suo mandatario siano stabiliti nella
-Comunità, l’obbligo di tenere a disposizione la documentazione tecnica incombe alla persona responsabile dell’immissione del prodotto nel mercato
-comunitario.
-
-60
-
-Esplosivi - O
-
-941.411
-Allegato 12.2
+Allegato 12.1
 (art. 14 lett. a)
 
-Conformità al tipo
-1.
+Esame «CE del tipo»
+1. Il presente allegato descrive la parte della procedura con cui un organismo notificato accerta e dichiara che un esemplare rappresentativo della produzione considerata soddisfa le disposizioni della direttiva ad esso relativa.
+2. La domanda di esame «CE del tipo» è presentata dal fabbricante o dal suo mandatario stabilito nella Comunità ad un organismo notificato di sua scelta.
+La domanda contiene:
+–
 
-Il presente allegato descrive la parte della procedura in cui il fabbricante o il
-suo mandatario stabilito nella Comunità si accerta e dichiara che gli esplosivi in questione sono conformi al tipo oggetto dell’attestato di esame «CE
-del tipo» e soddisfano i corrispondenti requisiti della direttiva sugli esplosivi. Il fabbricante appone il marchio CE su ciascun esplosivo (non vale per
-la Svizzera) e redige una dichiarazione di conformità.
+il nome e l’indirizzo del fabbricante e, qualora la domanda sia presentata dal
+suo mandatario, anche il nome e l’indirizzo di quest’ultimo;
 
-2.
+–
 
-Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione assicuri la conformità del prodotto fabbricato al tipo oggetto dell’attestato di esame «CE del tipo» e ai requisiti della direttiva sugli esplosivi.
+una dichiarazione scritta che la stessa domanda non è stata presentata a nessun altro organismo notificato;
 
-3.
+–
 
-Il fabbricante o il suo mandatario conserva copia della dichiarazione di
-conformità per almeno dieci anni dall’ultima data di fabbricazione del prodotto. Nel caso in cui né il fabbricante né il suo mandatario siano stabiliti
-nella Comunità, l’obbligo di tenere a disposizione la documentazione tecnica
-incombe alla persona responsabile dell’immissione del prodotto nel mercato
-comunitario.
+la documentazione tecnica descritta al paragrafo 3.
 
-4.
+Il richiedente mette a disposizione dell’organismo notificato un esemplare
+rappresentativo della produzione considerata, qui di seguito denominato «tipo».
+L’organismo notificato può chiedere altri esemplari dello stesso tipo qualora necessario per eseguire il programma di prove.
+3. La documentazione tecnica deve consentire di valutare la conformità del prodotto
+ai requisiti della direttiva sugli esplosivi. Comprende, nella misura necessaria a tale
+valutazione, il progetto, la fabbricazione e il funzionamento del prodotto e contiene,
+nella misura necessaria alla valutazione:
+–
 
-Un organismo notificato, prescelto dal fabbricante, effettua o fa effettuare gli
-esami del prodotto ad intervalli aleatori. Un campione opportuno del prodotto finito, prelevato sul posto dall’organismo notificato, viene esaminato e
-sottoposto alle appropriate prove definite nella o nelle norme applicabili di
-cui all’articolo 4 (della direttiva sugli esplosivi), oppure a prove equivalenti
-intese a verificare la conformità della produzione ai requisiti della direttiva
-corrispondente. Qualora uno o più esemplari dei prodotti esaminati non risultino conformi, l’organismo notificato prende gli opportuni provvedimenti.
+una descrizione generale del tipo;
+
+–
+
+disegni di progettazione e fabbricazione, nonché gli schemi di componenti,
+sottounità, circuiti, ecc.;
+
+–
+
+la descrizione e le spiegazioni necessarie alla comprensione di tali disegni e
+schemi e del funzionamento del prodotto;
+
+–
+
+un elenco delle norme di cui all’articolo 4 (della direttiva sugli esplosivi),
+applicate in tutto o in parte, e la descrizione delle soluzioni adottate per soddisfare i requisiti essenziali qualora non siano state applicate le norme di cui
+a detto articolo;
+
+–
+
+i risultati dei calcoli di progetto e degli esami;
+
+–
+
+i rapporti sulle prove effettuate.
+
+4. L’organismo notificato:
+4.1. esamina la documentazione tecnica, verifica che il tipo sia stato fabbricato in
+conformità con tale documentazione ed individua gli elementi progettati in conformità delle disposizioni delle norme di cui all’articolo 4 (della direttiva sugli esplosivi) nonché gli elementi progettati senza applicare le disposizioni previste da tali
+norme;
+60
+
+Esplosivi – O
+
+941.411
+
+4.2. effettua o fa effettuare gli esami appropriati e le prove necessarie per verificare
+se le soluzioni adottate dal fabbricante soddisfano i requisiti essenziali della direttiva
+sugli esplosivi qualora non siano state applicate le norme di cui all’articolo 4 (della
+direttiva sugli esplosivi);
+4.3. effettua o fa effettuare gli esami appropriati e le prove necessarie per verificare
+se, qualora il fabbricante abbia deciso di conformarsi alle norme relative, tali norme
+siano state effettivamente applicate;
+4.4. concorda con il richiedente il luogo in cui gli esami e le necessarie prove devono essere effettuati.
+5. Se il tipo soddisfa le disposizioni della direttiva sugli esplosivi, l’organismo
+notificato rilascia un attestato di esame «CE del tipo» al richiedente. L’attestato
+contiene il nome e l’indirizzo del fabbricante, le conclusioni dell’esame, eventuali
+condizioni di validità dell’attestato e i dati necessari per l’identificazione del tipo
+approvato.
+All’attestato è allegato un elenco dei fascicoli significativi della documentazione
+tecnica, di cui l’organismo autorizzato conserva una copia.
+Se al fabbricante o al suo mandatario stabilito nella Comunità viene negato il rilascio
+di un attestato di esame del tipo, l’organismo notificato fornisce i motivi dettagliati
+per tale rifiuto. Deve essere prevista una procedura di ricorso.
+6. Il richiedente informa l’organismo notificato che detiene la documentazione
+tecnica relativa all’attestato di esame «CE del tipo» di tutte le modifiche al prodotto
+approvato che devono ricevere un’ulteriore approvazione qualora tali modifiche
+possano influire sulla conformità ai requisiti essenziali o modalità di uso prescritte
+del prodotto. Questa nuova approvazione viene rilasciata sotto forma di un complemento dell’attestato originale di esame «CE del tipo».
+7. Ogni organismo notificato comunica agli altri organismi notificati le informazioni utili riguardanti gli attestati di esame «CE del tipo» ed i complementi rilasciati e ritirati.
+8. Gli altri organismi notificati possono ottenere copia degli attestati di esame «CE
+del tipo» e/o dei loro complementi. Gli allegati degli attestati sono tenuti a disposizione degli altri organismi notificati.
+9. Il fabbricante o il suo mandatario stabilito nella Comunità conserva, insieme con
+la documentazione tecnica, copia degli attestati di esame «CE del tipo» e dei loro
+complementi per almeno dieci anni dall’ultima data di fabbricazione del prodotto.
+Nel caso in cui né il fabbricante né il suo mandatario siano stabiliti nella Comunità,
+l’obbligo di tenere a disposizione la documentazione tecnica incombe alla persona
+responsabile dell’immissione del prodotto nel mercato comunitario.
 
 61
 
@@ -3444,265 +3457,283 @@ corrispondente. Qualora uno o più esemplari dei prodotti esaminati non risultin
 
 Commercio
 
+Allegato 12.2
+(art. 14 lett. a)
+
+Conformità al tipo
+1. Il presente allegato descrive la parte della procedura in cui il fabbricante o il suo
+mandatario stabilito nella Comunità si accerta e dichiara che gli esplosivi in questione sono conformi al tipo oggetto dell’attestato di esame «CE del tipo» e soddisfano i
+corrispondenti requisiti della direttiva sugli esplosivi. Il fabbricante appone il marchio CE su ciascun esplosivo (non vale per la Svizzera) e redige una dichiarazione di
+conformità.
+2. Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione assicuri la conformità del prodotto fabbricato al tipo oggetto dell’attestato di
+esame «CE del tipo» e ai requisiti della direttiva sugli esplosivi.
+3. Il fabbricante o il suo mandatario conserva copia della dichiarazione di conformità per almeno dieci anni dall’ultima data di fabbricazione del prodotto. Nel caso in
+cui né il fabbricante né il suo mandatario siano stabiliti nella Comunità, l’obbligo di
+tenere a disposizione la documentazione tecnica incombe alla persona responsabile
+dell’immissione del prodotto nel mercato comunitario.
+4. Un organismo notificato, prescelto dal fabbricante, effettua o fa effettuare gli
+esami del prodotto ad intervalli aleatori. Un campione opportuno del prodotto finito,
+prelevato sul posto dall’organismo notificato, viene esaminato e sottoposto alle
+appropriate prove definite nella o nelle norme applicabili di cui all’articolo 4 (della
+direttiva sugli esplosivi), oppure a prove equivalenti intese a verificare la conformità
+della produzione ai requisiti della direttiva corrispondente. Qualora uno o più esemplari dei prodotti esaminati non risultino conformi, l’organismo notificato prende gli
+opportuni provvedimenti.
+
+62
+
+Esplosivi – O
+
+941.411
 Allegato 12.3
 (art. 14 lett. a)
 
 Garanzie di qualità della produzione
-1.
-
-Il presente allegato descrive la procedura con cui il fabbricante che soddisfa
-agli obblighi di cui al numero 2 si accerta e dichiara che gli esplosivi in questione sono conformi al tipo oggetto dell’attestato di esame «CE del tipo» e
-soddisfano i requisiti della direttiva sugli esplosivi. Il fabbricante appone il
-marchio CE su ciascun esplosivo (non vale per la Svizzera) e redige una
-dichiarazione di conformità. Il marchio CE dev’essere accompagnato dal
-contrassegno d’identificazione dell’organismo responsabile della sorveglianza di cui al punto 4.
-
-2.
-
-Il fabbricante deve utilizzare un sistema di qualità approvato per la produzione, eseguire l’ispezione e le prove dei prodotti finiti secondo quanto specificato al punto 3 ed è assoggettato alla sorveglianza di cui al punto 4.
-
-3.
-
-Sistema di qualità
-
-3.1.
-
-Il fabbricante presenta una domanda di valutazione del suo sistema di qualità
+1. Il presente allegato descrive la procedura con cui il fabbricante che soddisfa agli
+obblighi di cui al numero 2 si accerta e dichiara che gli esplosivi in questione sono
+conformi al tipo oggetto dell’attestato di esame «CE del tipo» e soddisfano i requisiti
+della direttiva sugli esplosivi. Il fabbricante appone il marchio CE su ciascun esplosivo (non vale per la Svizzera) e redige una dichiarazione di conformità. Il marchio
+CE dev’essere accompagnato dal contrassegno d’identificazione dell’organismo
+responsabile della sorveglianza di cui al punto 4.
+2. Il fabbricante deve utilizzare un sistema di qualità approvato per la produzione,
+eseguire l’ispezione e le prove dei prodotti finiti secondo quanto specificato al punto
+3 ed è assoggettato alla sorveglianza di cui al punto 4.
+3. Sistema di qualità
+3.1. Il fabbricante presenta una domanda di valutazione del suo sistema di qualità
 per gli esplosivi interessati ad un organismo notificato di sua scelta.
 La domanda contiene:
-– tutte le informazioni utili sulla categoria di esplosivi prevista;
-– la documentazione relativa al sistema di qualità;
-– la documentazione tecnica relativa al tipo approvato e una copia
-dell’attestato di esame «CE del tipo».
+–
 
-3.2.
-
-Il sistema di qualità deve garantire la conformità degli esplosivi al tipo
-oggetto dell’attestato di esame «CE del tipo» e ai requisiti della direttiva ad
-essi applicabili.
-Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono
-essere documentati in modo sistematico e ordinato sotto forma di misure,
-procedure e istruzioni scritte. Questa documentazione relativa al sistema di
-qualità deve permettere un’interpretazione uniforme di programmi, schemi,
-manuali e rapporti riguardanti la qualità.
-Detta documentazione include in particolare un’adeguata descrizione:
-– degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione e in materia di qualità degli esplosivi;
-– dei processi di fabbricazione, degli interventi sistematici e delle tecniche di controllo e garanzia della qualità;
-– degli esami e delle prove che saranno effettuati prima, durante e dopo la
-fabbricazione con indicazione della frequenza con cui si intende effettuarli;
-– della documentazione in materia di qualità, quali i rapporti ispettivi e i
-dati sulle prove, le tarature, le qualifiche del personale, ecc.;
-
-62
-
-941.411
-
-Esplosivi - O
+tutte le informazioni utili sulla categoria di esplosivi prevista;
 
 –
 
-3.3.
+la documentazione relativa al sistema di qualità;
 
-dei mezzi di sorveglianza che consentono il controllo della qualità richiesta degli esplosivi e dell’efficacia di funzionamento del sistema di
-qualità.
+–
 
-L’organismo notificato valuta il sistema di qualità per determinare se soddisfa i requisiti di cui al punto 3.2. Esso presume la conformità a tali requisiti
-dei sistemi di qualità che soddisfano alla corrispondente norma armonizzata.
-Nel gruppo incaricato della valutazione deve essere presente almeno un esperto nella tecnologia produttiva oggetto della valutazione. La procedura di
-valutazione deve comprendere una visita presso gli impianti del fabbricante.
-La decisione viene notificata al fabbricante. La notifica contiene le conclusioni dell’esame e la motivazione circostanziata della decisione.
+la documentazione tecnica relativa al tipo approvato e una copia
+dell’attestato di esame «CE del tipo».
 
-3.4.
+3.2. Il sistema di qualità deve garantire la conformità degli esplosivi al tipo oggetto
+dell’attestato di esame «CE del tipo» e ai requisiti della direttiva ad essi applicabili.
+Tutti i criteri, i requisiti e le disposizioni adottati dal fabbricante devono essere
+documentati in modo sistematico e ordinato sotto forma di misure, procedure e
+istruzioni scritte. Questa documentazione relativa al sistema di qualità deve permettere un’interpretazione uniforme di programmi, schemi, manuali e rapporti riguardanti la qualità.
+Detta documentazione include in particolare un’adeguata descrizione:
+–
 
-Il fabbricante si impegna a soddisfare agli obblighi derivanti dal sistema di
-qualità approvato, ed a fare in modo che esso rimanga adeguato ed efficace.
-Il fabbricante o il mandatario informano l’organismo notificato che ha approvato il sistema di qualità di qualsiasi prevista modifica del sistema.
-L’organismo notificato valuta le modifiche proposte e decide se il sistema
-modificato continuerà a soddisfare i requisiti di cui al punto 3.2 o se è necessaria una nuova valutazione.
-Esso comunica la sua decisione al fabbricante. La comunicazione contiene le
-conclusioni dell’esame e la motivazione circostanziata della decisione.
+degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di
+gestione e in materia di qualità degli esplosivi;
 
-4.
+–
 
-Sorveglianza sotto la responsabilità dell’organismo notificato
+dei processi di fabbricazione, degli interventi sistematici e delle tecniche di
+controllo e garanzia della qualità;
 
-4.1.
+–
 
-La sorveglianza deve garantire che il fabbricante soddisfi tutti gli obblighi
-derivanti dal sistema di qualità approvato.
+degli esami e delle prove che saranno effettuati prima, durante e dopo la
+fabbricazione con indicazione della frequenza con cui si intende effettuarli;
 
-4.2.
+–
 
-Il fabbricante consente all’organismo notificato di accedere a fini ispettivi
-nei locali di fabbricazione, ispezione, prove e deposito fornendo tutte le
-necessarie informazioni, in particolare:
-– la documentazione relativa al sistema di qualità;
-– altra documentazione quali i rapporti ispettivi e i dati sulle prove, le tarature, le qualifiche del personale, ecc.
+della documentazione in materia di qualità, quali i rapporti ispettivi e i dati
+sulle prove, le tarature, le qualifiche del personale, ecc.;
 
-4.3.
+–
 
-L’organismo notificato svolge periodicamente verifiche ispettive per assicurarsi che il fabbricante mantenga ed utilizzi il sistema di qualità e fornisce al
-fabbricante un rapporto sulle verifiche ispettive effettuate.
-
-4.4.
-
-Inoltre l’organismo notificato può effettuare visite senza preavviso presso il
-fabbricante. In tale occasione, l’organismo notificato può svolgere o far
-svolgere prove per verificare il buon funzionamento del sistema di qualità,
-se necessario. Esso fornisce al fabbricante un rapporto sulla visita e, se sono
-state svolte prove, una relazione sulle stesse.
-
-5.
-
-Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci
-anni dall’ultima data di fabbricazione del prodotto:
-– la documentazione di cui al numero 3.1, secondo trattino;
-– gli adeguamenti di cui al numero 3.4, secondo comma;
-
+dei mezzi di sorveglianza che consentono il controllo della qualità richiesta
+degli esplosivi e dell’efficacia di funzionamento del sistema di qualità.
 63
 
 941.411
 
 Commercio
 
+3.3. L’organismo notificato valuta il sistema di qualità per determinare se soddisfa i
+requisiti di cui al punto 3.2. Esso presume la conformità a tali requisiti dei sistemi di
+qualità che soddisfano alla corrispondente norma armonizzata. Nel gruppo incaricato
+della valutazione deve essere presente almeno un esperto nella tecnologia produttiva
+oggetto della valutazione. La procedura di valutazione deve comprendere una visita
+presso gli impianti del fabbricante.
+La decisione viene notificata al fabbricante. La notifica contiene le conclusioni
+dell’esame e la motivazione circostanziata della decisione.
+3.4. Il fabbricante si impegna a soddisfare agli obblighi derivanti dal sistema di
+qualità approvato, ed a fare in modo che esso rimanga adeguato ed efficace.
+Il fabbricante o il mandatario informano l’organismo notificato che ha approvato il
+sistema di qualità di qualsiasi prevista modifica del sistema.
+L’organismo notificato valuta le modifiche proposte e decide se il sistema modificato continuerà a soddisfare i requisiti di cui al punto 3.2 o se è necessaria una nuova
+valutazione.
+Esso comunica la sua decisione al fabbricante. La comunicazione contiene le conclusioni dell’esame e la motivazione circostanziata della decisione.
+4. Sorveglianza sotto la responsabilità dell’organismo notificato
+4.1. La sorveglianza deve garantire che il fabbricante soddisfi tutti gli obblighi
+derivanti dal sistema di qualità approvato.
+4.2. Il fabbricante consente all’organismo notificato di accedere a fini ispettivi nei
+locali di fabbricazione, ispezione, prove e deposito fornendo tutte le necessarie
+informazioni, in particolare:
 –
 
-le decisioni e relazioni dell’organismo notificato di cui al numero 3.4,
-ultimo comma, e ai numeri 4.3 e 4.4.
+la documentazione relativa al sistema di qualità;
 
-6.
+–
+
+altra documentazione quali i rapporti ispettivi e i dati sulle prove, le tarature,
+le qualifiche del personale, ecc.
+
+4.3. L’organismo notificato svolge periodicamente verifiche ispettive per assicurarsi
+che il fabbricante mantenga ed utilizzi il sistema di qualità e fornisce al fabbricante
+un rapporto sulle verifiche ispettive effettuate.
+4.4. Inoltre l’organismo notificato può effettuare visite senza preavviso presso il
+fabbricante. In tale occasione, l’organismo notificato può svolgere o far svolgere
+prove per verificare il buon funzionamento del sistema di qualità, se necessario.
+Esso fornisce al fabbricante un rapporto sulla visita e, se sono state svolte prove, una
+relazione sulle stesse.
+5. Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci anni
+dall’ultima data di fabbricazione del prodotto:
 
 64
 
-Ogni organismo notificato comunica agli altri organismi notificati le informazioni utili riguardanti le approvazioni dei sistemi di qualità rilasciate o ritirate.
+–
 
-Esplosivi - O
+la documentazione di cui al numero 3.1, secondo trattino;
+
+–
+
+gli adeguamenti di cui al numero 3.4, secondo comma;
+
+–
+
+le decisioni e relazioni dell’organismo notificato di cui al numero 3.4, ultimo
+comma, e ai numeri 4.3 e 4.4.
+
+Esplosivi – O
 
 941.411
-Allegato 12.4
-(art. 14 lett. a)
 
-Garanzie di qualità del prodotto
-1.
-
-Il presente allegato descrive la procedura con cui il fabbricante che soddisfa
-agli obblighi del numero 2 si accerta e dichiara che gli esplosivi sono
-conformi al tipo oggetto dell’attestato di esame «CE del tipo». Il fabbricante
-appone il marchio CE su ciascun esplosivo (non vale per la Svizzera) e redige una dichiarazione di conformità. Il marchio CE dev’essere accompagnato
-dal contrassegno d’identificazione dell’organismo notificato responsabile
-della sorveglianza di cui al numero 4.
-
-2.
-
-Il fabbricante deve utilizzare un sistema di qualità approvato per l’ispezione
-finale degli esplosivi e le prove, secondo quanto specificato al numero 3 ed è
-assoggettato alla sorveglianza di cui al numero 4.
-
-3.
-
-Sistema di garanzia della qualità
-
-3.1.
-
-Il fabbricante presenta una domanda di valutazione del suo sistema di garanzia della qualità per gli esplosivi ad un organismo notificato di sua scelta.
-La domanda contiene:
-– tutte le informazioni utili sulla categoria di esplosivi previsti;
-– la documentazione relativa al sistema di garanzia della qualità;
-– la documentazione tecnica relativa al tipo approvato e una copia
-dell’attestato di esame «CE del tipo».
-
-3.2.
-
-Nel quadro del sistema di garanzia della qualità ciascun esplosivo viene
-esaminato e su di esso vengono effettuate opportune prove, fissate nelle norme pertinenti di cui all’articolo 4 (della direttiva sugli esplosivi), o prove
-equivalenti per verificarne la conformità ai corrispondenti requisiti della direttiva sugli esplosivi. Tutti i criteri, i requisiti e le disposizioni adottati dal
-fabbricante devono essere documentati in modo sistematico e ordinato sotto
-forma di misure, procedure e istruzioni scritte. Questa documentazione relativa al sistema di garanzia della qualità deve permettere un’interpretazione
-uniforme di programmi, piani, manuali e rapporti aventi attinenza con la
-qualità.
-Detta documentazione include in particolare un’adeguata descrizione:
-– degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di gestione e in materia di qualità del prodotto;
-– degli esami e delle prove che saranno effettuati dopo la fabbricazione;
-– dei mezzi di controllo del funzionamento del sistema di garanzia della
-qualità;
-– della documentazione in materia di qualità, quali i rapporti ispettivi e i
-dati sulle prove, le tarature, le qualifiche del personale, ecc.
+6. Ogni organismo notificato comunica agli altri organismi notificati le informazioni utili riguardanti le approvazioni dei sistemi di qualità rilasciate o ritirate.
 
 65
 
 941.411
-3.3.
 
 Commercio
 
-L’organismo notificato valuta il sistema di garanzia della qualità per determinare se soddisfa i requisiti di cui al numero 3.2. Esso presume la conformità a tali requisiti per i sistemi di garanzia della qualità che soddisfano alla
-corrispondente norma armonizzata. Nel gruppo incaricato della valutazione è
-presente almeno un esperto nella valutazione della tecnologia del prodotto in
-questione. La procedura di valutazione deve comprendere una visita agli impianti del fabbricante.
-La decisione viene notificata al fabbricante. La comunicazione deve contenere le conclusioni dell’esame e la motivazione circostanziata della decisione.
+Allegato 12.4
+(art. 14 lett. a)
 
-3.4.
+Garanzie di qualità del prodotto
+1. Il presente allegato descrive la procedura con cui il fabbricante che soddisfa agli
+obblighi del numero 2 si accerta e dichiara che gli esplosivi sono conformi al tipo
+oggetto dell’attestato di esame «CE del tipo». Il fabbricante appone il marchio CE su
+ciascun esplosivo (non vale per la Svizzera) e redige una dichiarazione di conformità. Il marchio CE dev’essere accompagnato dal contrassegno d’identificazione
+dell’organismo notificato responsabile della sorveglianza di cui al numero 4.
+2. Il fabbricante deve utilizzare un sistema di qualità approvato per l’ispezione
+finale degli esplosivi e le prove, secondo quanto specificato al numero 3 ed è assoggettato alla sorveglianza di cui al numero 4.
+3. Sistema di garanzia della qualità
+3.1. Il fabbricante presenta una domanda di valutazione del suo sistema di garanzia
+della qualità per gli esplosivi ad un organismo notificato di sua scelta.
+La domanda contiene:
+–
 
-Il fabbricante si impegna a soddisfare agli obblighi derivanti dal sistema di
-qualità, ed a fare in modo che esso rimanga adeguato ed efficace.
-Il fabbricante o il suo mandatario tengono informato l’organismo notificato
-che ha approvato il sistema di qualità di qualsiasi prevista modifica del sistema.
-L’organismo notificato valuta le modifiche proposte e decide se il sistema
-modificato soddisfa i requisiti di cui al numero 3.2 o se è necessaria una
-nuova valutazione.
-L’organismo notificato comunica la sua decisione al fabbricante. La comunicazione contiene le conclusioni dell’esame e la motivazione circostanziata
-della decisione.
+tutte le informazioni utili sulla categoria di esplosivi previsti;
 
-4.
+–
 
-Sorveglianza sotto la responsabilità dell’organismo notificato
+la documentazione relativa al sistema di garanzia della qualità;
 
-4.1.
+–
 
-L’obiettivo della sorveglianza è di garantire che il fabbricante soddisfi a tutti
-gli obblighi derivanti dal sistema di qualità approvato.
+la documentazione tecnica relativa al tipo approvato e una copia dell’attestato di esame «CE del tipo».
 
-4.2.
+3.2. Nel quadro del sistema di garanzia della qualità ciascun esplosivo viene esaminato e su di esso vengono effettuate opportune prove, fissate nelle norme pertinenti
+di cui all’articolo 4 (della direttiva sugli esplosivi), o prove equivalenti per verificarne la conformità ai corrispondenti requisiti della direttiva sugli esplosivi. Tutti i
+criteri, i requisiti e le disposizioni adottati dal fabbricante devono essere documentati
+in modo sistematico e ordinato sotto forma di misure, procedure e istruzioni scritte.
+Questa documentazione relativa al sistema di garanzia della qualità deve permettere
+un’interpretazione uniforme di programmi, piani, manuali e rapporti aventi attinenza
+con la qualità.
+Detta documentazione include in particolare un’adeguata descrizione:
+–
 
-Il fabbricante consente all’organismo notificato di accedere a fini ispettivi
-nei locali di ispezione, prova e deposito fornendo tutte le necessarie informazioni, in particolare:
-– la documentazione relativa al sistema di qualità;
-– la documentazione tecnica;
-– altra documentazione in materia di qualità, quali i rapporti ispettivi e i
-dati sulle prove, le tarature, le qualifiche del personale, ecc.
+degli obiettivi di qualità, della struttura organizzativa, delle responsabilità di
+gestione e in materia di qualità del prodotto;
 
-4.3.
+–
 
-L’organismo notificato svolge periodicamente dei controlli per assicurarsi
-che il fabbricante mantenga ed utilizzi il sistema di qualità e fornisce al fabbricante un rapporto sul controllo effettuato.
+degli esami e delle prove che saranno effettuati dopo la fabbricazione;
 
-4.4.
+–
 
-L’organismo notificato può inoltre effettuare visite non preannunciate presso
-il fabbricante. In tale occasione l’organismo notificato può effettuare o fare
-effettuare, se necessario, prove per verificare il corretto funzionamento del
-sistema di qualità; esso fornisce al fabbricante un rapporto sulla visita e, se
-sono state effettuate prove, una relazione sulle stesse.
+dei mezzi di controllo del funzionamento del sistema di garanzia della qualità;
 
+–
+
+della documentazione in materia di qualità, quali i rapporti ispettivi e i dati
+sulle prove, le tarature, le qualifiche del personale, ecc.
+
+3.3. L’organismo notificato valuta il sistema di garanzia della qualità per determinare se soddisfa i requisiti di cui al numero 3.2. Esso presume la conformità a tali
 66
 
-Esplosivi - O
+Esplosivi – O
 
 941.411
 
-5.
+requisiti per i sistemi di garanzia della qualità che soddisfano alla corrispondente
+norma armonizzata. Nel gruppo incaricato della valutazione è presente almeno un
+esperto nella valutazione della tecnologia del prodotto in questione. La procedura di
+valutazione deve comprendere una visita agli impianti del fabbricante.
+La decisione viene notificata al fabbricante. La comunicazione deve contenere le
+conclusioni dell’esame e la motivazione circostanziata della decisione.
+3.4. Il fabbricante si impegna a soddisfare agli obblighi derivanti dal sistema di
+qualità, ed a fare in modo che esso rimanga adeguato ed efficace.
+Il fabbricante o il suo mandatario tengono informato l’organismo notificato che ha
+approvato il sistema di qualità di qualsiasi prevista modifica del sistema.
+L’organismo notificato valuta le modifiche proposte e decide se il sistema modificato soddisfa i requisiti di cui al numero 3.2 o se è necessaria una nuova valutazione.
+L’organismo notificato comunica la sua decisione al fabbricante. La comunicazione
+contiene le conclusioni dell’esame e la motivazione circostanziata della decisione.
+4. Sorveglianza sotto la responsabilità dell’organismo notificato
+4.1. L’obiettivo della sorveglianza è di garantire che il fabbricante soddisfi a tutti gli
+obblighi derivanti dal sistema di qualità approvato.
+4.2. Il fabbricante consente all’organismo notificato di accedere a fini ispettivi nei
+locali di ispezione, prova e deposito fornendo tutte le necessarie informazioni, in
+particolare:
+–
 
-Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci
-anni dall’ultima data di fabbricazione del prodotto:
-– la documentazione di cui al numero 3.1, terzo trattino;
-– gli adeguamenti di cui al numero 3.4, secondo comma;
-– le decisioni e relazioni dell’organismo notificato di cui al numero 3.4,
-ultimo comma, e ai numeri 4.3 e 4.4.
+la documentazione relativa al sistema di qualità;
 
-6.
+–
 
-Ogni organismo notificato comunica agli altri organismi notificati le informazioni riguardanti le approvazioni di sistemi di qualità rilasciate o ritirate.
+la documentazione tecnica;
 
+–
+
+altra documentazione in materia di qualità, quali i rapporti ispettivi e i dati
+sulle prove, le tarature, le qualifiche del personale, ecc.
+
+4.3. L’organismo notificato svolge periodicamente dei controlli per assicurarsi che
+il fabbricante mantenga ed utilizzi il sistema di qualità e fornisce al fabbricante un
+rapporto sul controllo effettuato.
+4.4. L’organismo notificato può inoltre effettuare visite non preannunciate presso il
+fabbricante. In tale occasione l’organismo notificato può effettuare o fare effettuare,
+se necessario, prove per verificare il corretto funzionamento del sistema di qualità;
+esso fornisce al fabbricante un rapporto sulla visita e, se sono state effettuate prove,
+una relazione sulle stesse.
+5. Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci anni
+dall’ultima data di fabbricazione del prodotto:
+–
+
+la documentazione di cui al numero 3.1, terzo trattino;
+
+–
+
+gli adeguamenti di cui al numero 3.4, secondo comma;
+
+–
+
+le decisioni e relazioni dell’organismo notificato di cui al numero 3.4, ultimo
+comma, e ai numeri 4.3 e 4.4.
+
+6. Ogni organismo notificato comunica agli altri organismi notificati le informazioni riguardanti le approvazioni di sistemi di qualità rilasciate o ritirate.
 67
 
 941.411
@@ -3713,85 +3744,77 @@ Allegato 12.5
 (art. 14 lett. a)
 
 Verifica su prodotto
-1.
-
-Il presente allegato descrive la procedura con cui il fabbricante, o il suo
-mandatario stabilito nella Comunità, garantisce e dichiara che gli esplosivi
-cui sono state applicate le disposizioni del numero 3 sono conformi al tipo
-oggetto dell’attestato di esame «CE del tipo» e soddisfano ai corrispondenti
-requisiti della direttiva sugli esplosivi.
-
-2.
-
-Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione garantisca la conformità degli esplosivi al tipo oggetto dell’attestato
-di esame «CE del tipo» e ai requisiti della direttiva sugli esplosivi. Egli
-appone la marcatura CE su ciascun esplosivo (non vale per la Svizzera) e
-redige una dichiarazione di conformità.
-
-3.
-
-L’organismo notificato procede agli esami e alle prove del caso per verificare la conformità dell’esplosivo ai corrispondenti requisiti della direttiva
-sugli esplosivi mediante controllo e prova di ciascun esplosivo come specificato al numero 4.
-Il fabbricante, o il suo mandatario stabilito nella Comunità, conserva copia
-della dichiarazione di conformità durante un periodo di almeno dieci anni a
-decorrere dall’ultima data di fabbricazione dell’esplosivo.
-
-4.
-
-Verifica mediante controllo e prova di ogni esplosivo
-
-4.1.
-
-Tutti gli esplosivi vengono esaminati singolarmente e su di essi vengono
-effettuate opportune prove, definite nelle norme applicabili di cui all’articolo
-4 (della direttiva sugli esplosivi), o prove equivalenti per verificare la conformità al tipo e ai requisiti applicabili della direttiva sugli esplosivi.
-
-4.2.
-
-L’organismo notificato appone o fa apporre il suo contrassegno di identificazione su ciascun apparecchio approvato e redige un attestato di conformità
-inerente alle prove effettuate.
-
-4.3.
-
-Il fabbricante, o il suo mandatario, deve essere in grado di esibire, a richiesta, gli attestati di conformità dell’organismo notificato.
+1. Il presente allegato descrive la procedura con cui il fabbricante, o il suo mandatario stabilito nella Comunità, garantisce e dichiara che gli esplosivi cui sono state
+applicate le disposizioni del numero 3 sono conformi al tipo oggetto dell’attestato di
+esame «CE del tipo» e soddisfano ai corrispondenti requisiti della direttiva sugli
+esplosivi.
+2. Il fabbricante prende tutte le misure necessarie affinché il processo di fabbricazione garantisca la conformità degli esplosivi al tipo oggetto dell’attestato di
+esame «CE del tipo» e ai requisiti della direttiva sugli esplosivi. Egli appone la
+marcatura CE su ciascun esplosivo (non vale per la Svizzera) e redige una dichiarazione di conformità.
+3. L’organismo notificato procede agli esami e alle prove del caso per verificare la
+conformità dell’esplosivo ai corrispondenti requisiti della direttiva sugli esplosivi
+mediante controllo e prova di ciascun esplosivo come specificato al numero 4.
+Il fabbricante, o il suo mandatario stabilito nella Comunità, conserva copia della
+dichiarazione di conformità durante un periodo di almeno dieci anni a decorrere
+dall’ultima data di fabbricazione dell’esplosivo.
+4. Verifica mediante controllo e prova di ogni esplosivo
+4.1. Tutti gli esplosivi vengono esaminati singolarmente e su di essi vengono effettuate opportune prove, definite nelle norme applicabili di cui all’articolo 4 (della
+direttiva sugli esplosivi), o prove equivalenti per verificare la conformità al tipo e ai
+requisiti applicabili della direttiva sugli esplosivi.
+4.2. L’organismo notificato appone o fa apporre il suo contrassegno di identificazione su ciascun apparecchio approvato e redige un attestato di conformità inerente alle prove effettuate.
+4.3. Il fabbricante, o il suo mandatario, deve essere in grado di esibire, a richiesta,
+gli attestati di conformità dell’organismo notificato.
 
 68
 
-Esplosivi - O
-
 941.411
+
+Esplosivi – O
+
 Allegato 13
 (art. 14 lett. b)
 
 Verifica di un unico prodotto
-1.
-
-Il presente allegato descrive la procedura con cui il fabbricante si accerta e
-dichiara che l’esplosivo, cui è stato rilasciato l’attestato di cui al numero 2, è
-conforme ai corrispondenti requisiti della direttiva sugli esplosivi. Il fabbricante appone il marchio CE sull’esplosivo (non vale per la Svizzera) e
-redige una dichiarazione di conformità.
-
-2.
-
-L’organismo notificato esamina l’esplosivo e procede alle opportune prove,
-in conformità delle pertinenti norme di cui all’articolo 4 (della direttiva sugli
-esplosivi) o a prove equivalenti, per verificarne la conformità ai corrispondenti requisiti della direttiva sugli esplosivi.
-L’organismo notificato appone o fa apporre il proprio contrassegno di identificazione sull’esplosivo approvato e redige un attestato di conformità relativo alle prove effettuate.
-
-3.
-
-La documentazione tecnica deve consentire di valutare la conformità
-dell’esplosivo ai requisiti della direttiva sugli esplosivi, nonché di comprenderne il progetto, la fabbricazione ed il funzionamento.
+1. Il presente allegato descrive la procedura con cui il fabbricante si accerta e
+dichiara che l’esplosivo, cui è stato rilasciato l’attestato di cui al numero 2, è conforme ai corrispondenti requisiti della direttiva sugli esplosivi. Il fabbricante appone
+il marchio CE sull’esplosivo (non vale per la Svizzera) e redige una dichiarazione di
+conformità.
+2. L’organismo notificato esamina l’esplosivo e procede alle opportune prove, in
+conformità delle pertinenti norme di cui all’articolo 4 (della direttiva sugli esplosivi)
+o a prove equivalenti, per verificarne la conformità ai corrispondenti requisiti della
+direttiva sugli esplosivi.
+L’organismo notificato appone o fa apporre il proprio contrassegno di identificazione sull’esplosivo approvato e redige un attestato di conformità relativo alle
+prove effettuate.
+3. La documentazione tecnica deve consentire di valutare la conformità
+dell’esplosivo ai requisiti della direttiva sugli esplosivi, nonché di comprenderne il
+progetto, la fabbricazione ed il funzionamento.
 La documentazione tecnica contiene, se necessario ai fini della valutazione:
-– una descrizione generale del prodotto;
-– disegni di progettazione e fabbricazione, nonché schemi di componenti,
-sottounità, circuiti, ecc.;
-– le descrizioni e le spiegazioni necessarie per comprendere detti disegni
-e schemi e il funzionamento dell’esplosivo o il sistema di protezione;
-– un elenco delle norme di cui all’articolo 4 (della direttiva sugli esplosivi) applicate in tutto o in parte, e la descrizione delle soluzioni adottate per soddisfare i requisiti essenziali della direttiva sugli esplosivi
-qualora non siano state applicate le norme di cui all’articolo 4 (della direttiva);
-– i risultati dei calcoli di progetto, degli esami effettuati, ecc.;
-– i rapporti sulle prove effettuate.
+–
+
+una descrizione generale del prodotto;
+
+–
+
+disegni di progettazione e fabbricazione, nonché schemi di componenti, sottounità, circuiti, ecc.;
+
+–
+
+le descrizioni e le spiegazioni necessarie per comprendere detti disegni e
+schemi e il funzionamento dell’esplosivo o il sistema di protezione;
+
+–
+
+un elenco delle norme di cui all’articolo 4 (della direttiva sugli esplosivi)
+applicate in tutto o in parte, e la descrizione delle soluzioni adottate per soddisfare i requisiti essenziali della direttiva sugli esplosivi qualora non siano
+state applicate le norme di cui all’articolo 4 (della direttiva);
+
+–
+
+i risultati dei calcoli di progetto, degli esami effettuati, ecc.;
+
+–
+
+i rapporti sulle prove effettuate.
 
 69
 
