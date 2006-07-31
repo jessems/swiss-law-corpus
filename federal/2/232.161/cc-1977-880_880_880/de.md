@@ -4,8 +4,8 @@ sr: "232.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/880_880_880"
 title: "Sortenschutzverordnung vom 11. Mai 1977"
 lang: "de"
-version: "2002-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20020701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20020701-de-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/880_880_880/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-880_880_880-20060801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Sortenschutzverordnung
 
 232.161
 
-vom 11. Mai 1977 (Stand am 28. Mai 2002)
+vom 11. Mai 1977 (Stand am 6. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absätze 1 und 3, 13 Absatz 2, 14, 36 Absatz 3 und 54
@@ -87,7 +87,8 @@ verkehren zu diesem Zweck in technischen Angelegenheiten direkt mit dem Sortensc
 
 bewerbers berühren, sind durch Verfügung des Büros zu treffen. Sie sind als solche
 zu bezeichnen, zu begründen und mit einer Rechtsmittelbelehrung zu versehen. Im
-übrigen gelten die Art. 34–39 des Verwaltungsverfahrensgesetzes (VwVG)6.
+übrigen gelten die Art. 34–39 des Bundesgesetzes vom 20. Dezember 19686 über
+das Verwaltungsverfahren (VwVG).
 Art. 2
 
 Offizialmaxime
@@ -116,9 +117,9 @@ schweizerische Schutzinhaber sowie für Schutzinhaber von Staaten, die
 Gegenrecht gewähren, wird bei Rosen der Schutzumfang bis auf Schnittrosen ausgedehnt (Art. 13 Abs. 2 des Gesetzes).
 
 4 Die Sorte darf zum Zeitpunkt ihrer Anmeldung in der Schweiz noch nicht und im
+
 Ausland nicht seit mehr als vier Jahren angeboten oder gewerbsmässig vertrieben
 worden sein. Bei Reben, Wald-, Obst- und Zierbäumen einschliesslich ihrer Unterlagen beträgt die Frist sechs Jahre (Art. 5 Abs. 3 des Gesetzes).
-
 Art. 5
 
 Einreichungsdatum
@@ -134,7 +135,6 @@ a.
 
 für Postsendungen aus dem Inland: das Datum der Postaufgabe oder, falls
 dieses nicht nachgewiesen wird, die Eintragung in das Sortenschutzgesuchsregister des Büros (Art. 21 Abs. 3 und Art. 38) oder das Datum der Übergabe an das Büro oder die Prüfungsstelle;
-
 Letzter Satz aufgehoben durch Ziff. I der V vom 11. Juni 1990 (AS 1990 1030).
 SR 172.021
 Fassung gemäss Ziff. I der V vom 11. Juni 1990 (AS 1990 1030).
@@ -150,7 +150,8 @@ Art. 38) oder das Datum der Übergabe an das Büro oder die Prüfungsstellen;
 
 c.8 für Zahlungen durch Überweisungen: das Datum der Belastung des Postkontos des Auftraggebers durch die Schweizerische Post oder, falls dieses
 nicht nachgewiesen wird, des auf der Gutschriftsanzeige angebrachten Poststempels;
-d.9 für Zahlungen aus dem Ausland: durch Überweisungen: das Datum des Eingangs der Überweisungsanzeige beim ersten schweizerischen Verarbeitungszentrum oder, falls dieses nicht nachgewiesen wird, des auf der Gutschriftsanzeige angebrachten Poststempels.
+d.9 für Zahlungen aus dem Ausland: durch Überweisungen: das Datum des Eingangs der Überweisungsanzeige beim ersten schweizerischen Verarbeitungszentrum oder, falls dieses nicht nachgewiesen wird, des auf der
+Gutschriftsanzeige angebrachten Poststempels.
 Art. 6
 
 Fristberechnung
@@ -158,12 +159,13 @@ Fristberechnung
 1 Der Tag, an dem das fristauslösende Ereignis eintrat, wird bei der Berechnung des
 
 Fristenlaufs nicht mitgerechnet.
-2 Wird die Frist durch Verfügung angesetzt, so beginnt sie, wenn nichts anderes vorgeschrieben ist, am Versendungstag zu laufen. Als Versendungstag gilt bis zum
+2 Wird die Frist durch Verfügung angesetzt, so beginnt sie, wenn nichts anderes vor-
+
+geschrieben ist, am Versendungstag zu laufen. Als Versendungstag gilt bis zum
 Beweis des Gegenteils das Datum der Verfügung.
 3 Fällt der letzte Tag einer Frist auf einen Samstag, einen Sonntag oder auf einen
-
 Tag, an welchem das Büro geschlossen ist oder auf einen Tag, der am schweizerischen Wohnort oder Sitz des Antragstellers oder seines Vertreters als staatlicher
-Feiertag anerkannt ist, so endigt die Frist am darauffolgenden Werktag.
+Feiertag anerkannt ist, so endigt die Frist am darauf folgenden Werktag.
 4 Als Jahrestag des 28. Februar gilt im Schaltjahr der 29., und als Jahrestag des
 
 29. Februar gilt in den gewöhnlichen Jahren der 28. Endigt eine nach Monaten
@@ -178,9 +180,9 @@ Sprache
 sen in deutscher, französischer oder italienischer Sprache (Amtssprachen) abgefasst
 sein. Die einmal gewählte Amtssprache ist grundsätzlich beizubehalten.
 2 Beweisurkunden, die nicht in einer Amtssprache abgefasst sind, müssen von einer
+
 Übersetzung in eine Amtssprache begleitet sein. Das Büro kann eine amtliche
-Beglaubigung der Übersetzung verlangen. Vorbehalten bleiben die Artikel 22
-Absatz 1 Buchstabe c, 24 Absatz 3 und 47 Absatz 2.
+Beglaubigung der Übersetzung verlangen. Vorbehalten bleiben die Artikel 22 Absatz 1 Buchstabe c, 24 Absatz 3 und 47 Absatz 2.
 
 8
 9
@@ -193,12 +195,11 @@ Fassung gemäss Ziff. II 19 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 3
 
 232.161
-
 Art. 8
 
 Gewerblicher Rechtsschutz
 
-Gemeinsames Sortenschutzgesetz mehrerer Personen
+Gemeinsames Sortenschutzgesuch mehrerer Personen
 
 1 Reichen mehrere Personen zusammen ein Sortenschutzgesuch ein, so haben sie
 
@@ -235,10 +236,10 @@ aber genau beschreibbar und erkennbar sein müssen, von jeder andern vorhandenen
 Sorte deutlich unterscheidet, die im Zeitpunkt der Anmeldung zum Sortenschutz
 allgemein bekannt ist (Art. 5 Abs. 2 des Gesetzes).
 2 Als allgemein bekannt gilt eine andere Sorte dann, wenn sie bereits in einem
+
 öffentlichen Register eingetragen oder in einer Veröffentlichung genau beschrieben
 ist, wenn sie laufend oder in einer Vergleichssammlung angebaut wird, wenn Vermehrungsmaterial oder sonstiges Erntegut der Sorte mit Zustimmung des Sorteninhabers bereits gewerbsmässig angeboten oder vertrieben worden ist oder wenn sie
 auf sonstige Weise der Allgemeinheit bekannt geworden ist.
-
 Art. 11
 
 Homogenität
@@ -248,7 +249,6 @@ Homogenität
 reichend homogen ist (Art. 5 Abs. 1 des Gesetzes), wenn die Pflanzen untereinander
 so abweichen wie dies für die betreffende Art charakteristisch ist, und die Abweichungen der Sorten, die zum Vergleich angebaut wurden, sowohl physiologisch als
 auch morphologisch gleichwertig sind.
-
 4
 
 Sortenschutzverordnung
@@ -270,12 +270,10 @@ Art. 13
 
 Grundsätze für Bildung
 
-1 Die
+1 Die Sortenbezeichnung kann aus einem oder mehreren Wörtern bestehen, die leicht
 
-Sortenbezeichnung kann aus einem oder mehreren Wörtern bestehen, die
-leicht aussprechbar, einprägsam und geeignet sind, als Sachbezeichnung verwendbar
-zu sein.
-
+aussprechbar, einprägsam und geeignet sind, als Sachbezeichnung verwendbar zu
+sein.
 2 Als Sortenbezeichnung sind Bezeichnungen unzulässig, die
 
 a.
@@ -309,7 +307,6 @@ Gesetzes betrachtet.
 5
 
 232.161
-
 Art. 14
 
 Gewerblicher Rechtsschutz
@@ -326,9 +323,11 @@ Marke des Sorteninhabers
 
 1 Hat der Sorteninhaber für die angemeldete Sorte oder eine andere Sorte der glei-
 
-chen botanischen oder einer verwandten Art ein Recht an einer Marke, die mit seiner Sortenbezeichnung übereinstimmt oder verwechselt werden kann, so können
-Rechte aus der Marke für diese Sorte vom Zeitpunkt der Erteilung des Sortenschutzes an nicht mehr geltend gemacht werden (Art. 7 Abs. 2 des Gesetzes). Diese
-Regelung gilt sinngemäss, wenn für eine Sorte, die ihrer Art nach im Artenverzeichnis aufgeführt ist, in einem andern Staat Sortenschutz erteilt wird.
+chen botanischen oder einer verwandten Art ein Recht an einer Marke, die mit seiner
+Sortenbezeichnung übereinstimmt oder verwechselt werden kann, so können Rechte
+aus der Marke für diese Sorte vom Zeitpunkt der Erteilung des Sortenschutzes an
+nicht mehr geltend gemacht werden (Art. 7 Abs. 2 des Gesetzes). Diese Regelung
+gilt sinngemäss, wenn für eine Sorte, die ihrer Art nach im Artenverzeichnis aufgeführt ist, in einem andern Staat Sortenschutz erteilt wird.
 2 Den im Markenregister des Eidgenössischen Instituts für Geistiges Eigentum ein-
 
 getragenen Marken sind Marken gleichgestellt, die nach dem Madrider Abkommen
@@ -346,9 +345,8 @@ Art. 16
 
 Benützungspflicht
 
-1 Vermehrungsmaterial einer geschützten Sorte darf nur
+1 Vermehrungsmaterial einer geschützten Sorte darf nur unter der eingetragenen
 
-unter der eingetragenen
 Sortenbezeichnung gewerbsmässig vertrieben werden. Die Sortenbezeichnung ist
 auch dann zu verwenden, wenn der Sortenschutz abgelaufen ist (Art. 8 des Gesetzes).
 2 Wer Vermehrungsmaterial einer geschützten Sorte gewerbsmässig vertreibt, hat
@@ -401,10 +399,10 @@ Art. 18
 
 Anmeldung
 
-1 Die Anmeldung einer Sorte und einer Sortenbezeichnung sind in dreifacher Aus-
+1 Die Anmeldung einer Sorte und einer Sortenbezeichnung ist auf amtlichem Formu-
 
-fertigung auf amtlichem Formular (Formulare A und B) beim Büro einzureichen.
-Die Anmeldung einer Sorte besteht aus
+lar (Formulare A und B)13 beim Büro einzureichen. Die Anmeldung einer Sorte
+besteht aus:14
 a.
 
 dem Antrag auf Erteilung des Sortenschutzes (Formular A. Art. 19);
@@ -413,10 +411,7 @@ b.
 
 der Sortenbeschreibung (Art. 20);
 
-c.
-
-der Anmeldungsgebühr (Art. 41).
-
+c.15 der Anmeldungsgebühr (Art. 36 Abs. 1 Bst. a des Gesetzes).
 2 Reicht der Sortenschutzbewerber mit dem Antrag auf Erteilung des Sortenschutzes
 
 (Formular A) noch keine Anmeldung einer Sortenbezeichnung ein (Formular B), so
@@ -424,7 +419,23 @@ fordert ihn das Büro auf, innerhalb einer bestimmten Frist eine Sortenbezeichnu
 anzumelden.
 3 Für jede Sorte ist eine besondere Anmeldung erforderlich.
 
+13
+14
+15
+
+Die Formulare können beim Büro bezogen oder im Internet heruntergeladen werden
+(www.blw.ch, Rubrik «Sortenschutz»).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2633).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2633).
+
+7
+
+232.161
 Art. 19
+
+Gewerblicher Rechtsschutz
 
 Antrag
 
@@ -442,12 +453,6 @@ die Staatsangehörigkeit, falls der Anmelder eine natürliche Person ist;
 c.
 
 die Sortenbezeichnung oder eine vorläufige Anmeldebezeichnung;
-
-7
-
-232.161
-
-Gewerblicher Rechtsschutz
 
 d.
 
@@ -495,17 +500,25 @@ die Unterschrift des Anmelders oder seines Vertreters.
 
 2 Mit dem Antrag ist
 
-a.
-
-die Anmeldungsgebühr zu entrichten (Art. 26 Abs. 1 und Art. 36 Abs. 1
-Bst. a des Gesetzes sowie Art. 41 Abs. 1 dieser Verordnung);
-
+a.16 die Anmeldungsgebühr zu entrichten (Art. 26 Abs. 1 und 36 Abs. 1 Bst. a
+des Gesetzes);
 b.
+
+16
+
+8
 
 ein Verzeichnis der dem Büro zugestellten Formulare und Dokumente einzureichen. Fehlt es, so erstellt das Büro ein solches Verzeichnis, das bis zum
 Beweis des Gegenteils als richtig gilt.
 
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2633).
+
+Sortenschutzverordnung
+
 Art. 20
+
+232.161
 
 Sortenbeschreibung
 
@@ -516,14 +529,8 @@ deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, sind
 auch die wesentlichen morphologischen und physiologischen Merkmale der Kreuzungspartner anzugeben. Ferner ist anzuführen, welchen andern Sorten die angemeldete Sorte ähnlich ist und worin sie sich von ihnen unterscheidet.
 2 Die Sortenbeschreibung kann durch Abbildungen ergänzt werden.
 3 Einleitend zur Sortenbeschreibung sind der Name und Vorname oder die Firma,
+
 der Wohnsitz oder Sitz des Sortenschutzbewerbers sowie die botanische Bezeichnung der Artzugehörigkeit der Sorte aufzuführen.
-
-8
-
-Sortenschutzverordnung
-
-232.161
-
 4 Sämtliche Exemplare der Beschreibung sind vom Sortenschutzbewerber oder sei-
 
 nem Vertreter zu unterzeichnen.
@@ -533,8 +540,7 @@ Entgegennahme und zeitliche Rangfolge
 
 1 Entspricht die Anmeldung den in den Artikeln 18, 19 und 20 genannten Anforde-
 
-rungen nicht, so wird sie zur Behebung des Mangels an den Schutzbewerber
-zurückgesandt (Art. 27 Abs. 1 des Gesetzes).
+rungen nicht, so wird sie zur Behebung des Mangels an den Schutzbewerber zurückgesandt (Art. 27 Abs. 1 des Gesetzes).
 2 Anmeldungen aus dem Ausland werden nur entgegengenommen, wenn sie durch
 
 Vermittlung eines im Inland niedergelassenen Vertreters eingereicht werden oder
@@ -565,7 +571,15 @@ Datum der ersten Schutzanmeldung;
 
 c.
 
-eine Übersetzung der unter den Buchstaben a und b erwähnten Beschreibung und Bescheinigung, falls diese nicht in einer Amtssprache oder in englischer Sprache abgefasst sind, in eine Amtssprache oder ins Englische.
+eine Übersetzung der unter den Buchstaben a und b erwähnten Beschreibung
+und Bescheinigung, falls diese nicht in einer Amtssprache oder in englischer
+Sprache abgefasst sind, in eine Amtssprache oder ins Englische.
+
+9
+
+232.161
+
+Gewerblicher Rechtsschutz
 
 2 Der vollständige Ausweis über die Anmeldungspriorität ist dem Büro für Sorten-
 
@@ -579,14 +593,7 @@ Art. 23
 Bekanntmachung
 
 Die Bekanntmachung der Anmeldung erfolgt im Schweizerischen Patent-, Musterund Marken-Blatt.
-
-9
-
-232.161
-
 Art. 24
-
-Gewerblicher Rechtsschutz
 
 Einwendungen
 
@@ -609,21 +616,26 @@ vorgeschlagene Sortenbezeichnung unzulässig ist.
 
 Einwendungen, die diesen Anforderungen nicht genügen, können von Amtes wegen
 berücksichtigt werden.
-2 Falls Veröffentlichungen geltend gemacht werden zum Beweis dafür, dass
+2 Falls Veröffentlichungen geltend gemacht werden zum Beweis dafür, dass die
 
-die
 Sorte nicht Gegenstand eines gültigen Sortenschutzes sein oder die Sortenbezeichnung nicht zugelassen werden kann, ist deren Veröffentlichungsdatum sowie die
 genaue Bezeichnung der massgebenden Textstellen oder Zeichnungen anzugeben.
 Geschieht dies auf Aufforderung hin nicht, so hat der Einwender keinen Anspruch
 darauf, dass das Beweismittel berücksichtigt wird.
-
 3 Falls eine Beweisurkunde weder in einer Amtssprache noch in englischer Sprache
+
 abgefasst ist, kann die Vorlegung einer als richtig bescheinigten Übersetzung in eine
 Amtssprache oder ins Englische angeordnet werden. Wird eine Übersetzung nicht
 innerhalb der dafür angesetzten Frist eingereicht, so hat der Einwender keinen
 Anspruch darauf, dass die Beweisurkunde berücksichtigt wird.
 
+10
+
+Sortenschutzverordnung
+
 Art. 25
+
+232.161
 
 Stellungnahme des Schutzbewerbers
 
@@ -642,14 +654,7 @@ Anmeldung einer neuen Sortenbezeichnung
 Die Anmeldung einer neuen Sortenbezeichnung nach den Artikeln 14 und 17 Absatz
 2 ist in dreifacher Ausfertigung auf amtlichem Formular (Formular B) beim Büro
 einzureichen. Auf das weitere Verfahren finden die Artikel 14 und 23–25 sinngemäss Anwendung.
-
-10
-
-Sortenschutzverordnung
-
 Art. 27
-
-232.161
 
 Andere Anträge
 
@@ -677,13 +682,19 @@ Vermehrungsmaterial
 
 derlichen Vermehrungsmaterials und legt den Zeitpunkt der Zustellung sowie den
 Bestimmungsort fest. Bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, kann die Prüfungsstelle verlangen, dass auch Vermehrungsmaterial der Erbkomponenten eingesandt wird.
-2 Soweit die Prüfungsstelle nicht etwas anderes zulässt, muss das Vermehrungsmaterial für jede Prüfung aus der der Prüfung vorausgegangenen Vegetationsperiode
+2 Soweit die Prüfungsstelle nicht etwas anderes zulässt, muss das Vermehrungs-
+
+material für jede Prüfung aus der der Prüfung vorausgegangenen Vegetationsperiode
 stammen. Das Vermehrungsmaterial darf keiner chemischen Behandlung unterzogen
 worden sein, es sei denn, dass die Prüfungsstelle eine solche Behandlung gestattet
-oder vorschreibt. Soweit das Vermehrungsmaterial aus Gründen des Pflanzenschutzes chemisch oder physikalisch behandelt worden ist, muss dies im einzelnen
+oder vorschreibt. Soweit das Vermehrungsmaterial aus Gründen des Pflanzenschutzes chemisch oder physikalisch behandelt worden ist, muss dies im Einzelnen
 angegeben werden.
+11
 
+232.161
 Art. 30
+
+Gewerblicher Rechtsschutz
 
 Orientierung des Schutzbewerbers
 
@@ -703,13 +714,7 @@ ausreichend, so erstellt sie einen Prüfungsbericht zuhanden des Büros. Dasselb
 wenn der Schutzbewerber aufgrund mehrjähriger Prüfungsergebnisse die Entscheidung seines Antrags auf Erteilung des Sortenschutzes verlangt.
 2 Im Prüfungsbericht ist festzuhalten, ob die Voraussetzungen der Neuheit, Homo-
 
-genität und Beständigkeit der Sorte erfüllt sind. Trifft dies zu, so sind in einem Ent11
-
-232.161
-
-Gewerblicher Rechtsschutz
-
-wurf zu einer Sortenbeschreibung die morphologischen und physiologischen Merkmale oder Merkmalskombinationen festzulegen, welche die Neuheit der Sorte
+genität und Beständigkeit der Sorte erfüllt sind. Trifft dies zu, so sind in einem Entwurf zu einer Sortenbeschreibung die morphologischen und physiologischen Merkmale oder Merkmalskombinationen festzulegen, welche die Neuheit der Sorte
 bewirken. Eine allfällige ungenügende Unterscheidbarkeit zu einer bestehenden
 Sorte ist zu begründen.
 3 Dem Schutzbewerber ist Gelegenheit zu geben, sich zum Prüfungsbericht und zum
@@ -726,7 +731,7 @@ Abs. 2 des Gesetzes).
 2 Ist eine Prüfungsstelle selber Sortenschutzbewerber, so überträgt das Büro die
 
 Sortenprüfung von Amtes wegen an einen hiefür geeigneten Dritten (Art. 10
-VwVG13).
+VwVG17).
 Art. 33
 
 Übernahme von Prüfungsergebnissen
@@ -734,10 +739,21 @@ Art. 33
 1 Die
 
 Prüfungsstelle kann Ergebnisse von Anbauprüfungen und weiterer Untersuchungen anderer fachlich geeigneter Stellen berücksichtigen.
+
 2 Die Ergebnisse von Anbauprüfungen und Untersuchungen ausländischer Stellen
 
 dürfen nur soweit übernommen werden, als deren Prüfungsmethoden den Anforderungen des Gesetzes und dieser Verordnung entsprechen. Allfällige Vereinbarungen
 zwischen dem Büro und ausländischen Amtsstellen über den Austausch von Prüfungsergebnissen bleiben vorbehalten.
+
+17
+
+12
+
+SR 172.021
+
+Sortenschutzverordnung
+
+232.161
 
 3. Kapitel: Schutz und Überwachung der Sorte
 1. Abschnitt: Erteilung des Sortenschutzes
@@ -761,16 +777,6 @@ Eintragung
 des Sortenschutzes feststellt, rechtskräftig geworden ist (Art. 47 Abs. 1), wird der
 Sortenschutz durch Eintragung im Sortenschutzregister erteilt (Art. 31 Abs. 2 des
 Gesetzes).
-13
-
-12
-
-SR 172.021
-
-Sortenschutzverordnung
-
-232.161
-
 2 Das amtliche Datum der Eintragung des Sortenschutzes fällt jeweils auf den letzten
 
 Werktag jeder Monatshälfte.
@@ -795,9 +801,15 @@ Vermehrungsmaterial verlangen und nötigenfalls eine Nachprüfung anordnen
 Sorte gelten die Artikel 28 und 29 sinngemäss.
 2 Verhindert der Schutzinhaber durch sein Verhalten eine Überwachung der Sorte
 
-oder erweist sich diese bei der Nachprüfung als nicht ausreichend homogen, beständig und sortenidentisch, so überweist die Prüfungsstelle die Angelegenheit, im letztgenannten Fall zusammen mit einem Prüfungsbericht, an das Büro zur Einleitung
-eines Verfahrens zur Aufhebung des Sortenschutzes nach Artikel 17 Absatz 1 des
-Gesetzes.
+oder erweist sich diese bei der Nachprüfung als nicht ausreichend homogen, beständig und sortenidentisch, so überweist die Prüfungsstelle die Angelegenheit, im
+letztgenannten Fall zusammen mit einem Prüfungsbericht, an das Büro zur Einleitung eines Verfahrens zur Aufhebung des Sortenschutzes nach Artikel 17 Absatz 1
+des Gesetzes.
+
+13
+
+232.161
+
+Gewerblicher Rechtsschutz
 
 4. Kapitel: Sortenschutzregister, Veröffentlichungen und Gebühren
 1. Abschnitt: Register und Veröffentlichungen
@@ -830,16 +842,11 @@ e.
 
 des Zeitpunktes und des Verbandsstaates, falls ein Prioritätsrecht nach Artikel 11 des Gesetzes beansprucht wird.
 
-13
-
-232.161
-
-Gewerblicher Rechtsschutz
-
 2 Das Sortenschutzgesuchsregister ist nicht öffentlich; das Büro gibt jedoch Dritten
+
 auf Gesuch hin Auskunft über anhängige Sortenschutzgesuche, sofern der Name des
 Schutzbewerbers oder die vorläufige Ordnungsnummer angegeben wird.
-3 Auskünfte nach Absatz 2 sind gebührenpflichtig (Art. 44 Abs. 2).
+3 ...18
 
 Art. 39
 
@@ -851,6 +858,10 @@ geführten Angaben eingetragen. Die Sortenbeschreibung soll die der Schutzerteil
 zugrunde gelegten morphologischen und physiologischen Merkmale der Sorte enthalten; sie kann durch einen Hinweis auf andere Unterlagen des Büros ersetzt werden. Bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten
 erzeugt werden, ist ein entsprechender Vermerk anzubringen.
 2 Ferner werden eingetragen:
+
+18
+
+14
 
 a.
 
@@ -868,14 +879,21 @@ d.
 
 Änderungen im Recht am Sortenschutz, soweit sie dem Büro nachgewiesen
 werden. Als Änderung gilt auch die Einräumung beschränkter Rechte, wie
-die Verpfändung oder Lizenzerteilung, oder die Löschung solcher Rechte.
+die Verpfändung oder Lizenzerteilung, oder die Löschung solcher Rechte;
 
 e.
 
 Aufhebung der Vertretung oder Änderungen in der Person des Vertreters,
 wenn die Vollmacht für den neuen Vertreter vorliegt.
+Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Aug. 2006
+(AS 2006 2633).
+
+Sortenschutzverordnung
+
+232.161
 
 3 Solange eine ausschliessliche Lizenz im Register eingetragen ist, werden für die
+
 gleiche Sorte keine weiteren Lizenzen eingetragen, die mit der ausschliesslichen
 Lizenz nicht vereinbar sind.
 4 Das Büro kann weitere als nützlich erachtete Angaben eintragen.
@@ -884,17 +902,13 @@ Art. 40
 
 Veröffentlichungen
 
-1 Das Büro veröffentlicht nach Artikel 33 Absatz 1 des Gesetzes:14
-
-14
-
-14
+1 Das Büro veröffentlicht nach Artikel 33 Absatz 1 des Gesetzes:19
 
 a.
 
 die Eintragung des Sortenschutzes in das Sortenschutzregister, unter Angabe
-der Ordnungsnummer, der Gattung oder Art, zu der die geschützte Sorte
-gehört, der Sortenbezeichnung, des Schutzinhabers und gegebenenfalls seines Vertreters, des Züchters, wenn dieser nicht der Schutzinhaber ist, des
+der Ordnungsnummer, der Gattung oder Art, zu der die geschützte Sorte gehört, der Sortenbezeichnung, des Schutzinhabers und gegebenenfalls seines
+Vertreters, des Züchters, wenn dieser nicht der Schutzinhaber ist, des
 Datums der Anmeldung und deren Bekanntmachung sowie gegebenenfalls
 des Prioritätslands und -datums;
 
@@ -907,13 +921,6 @@ c.
 die Löschung einer alten und die Eintragung einer neuen Sortenbezeichnung
 im Sortenschutzregister;
 
-Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
-1. Juli 2002 (SR 232.121).
-
-Sortenschutzverordnung
-
-232.161
-
 d.
 
 die im Register eingetragenen Änderungen im Bestand des Sortenschutzes
@@ -923,247 +930,74 @@ e.
 
 die im Register eingetragene Aufhebung der Vertretung oder die eingetragenen Änderungen in der Person des Vertreters (Art. 39 Abs. 2 Bst. e).
 
-2 Es bestimmt das Publikationsorgan.15
+2 Es bestimmt das Publikationsorgan.20
 3 Es kann im Publikationsorgan weitere als nützlich erachtete Angaben oder den
 
-Sortenschutz betreffende Mitteilungen allgemeiner Natur veröffentlichen.16
+Sortenschutz betreffende Mitteilungen allgemeiner Natur veröffentlichen.21
 
-2. Abschnitt: Gebühren und Zahlungsfristen
+2. Abschnitt:22 Gebühren
 Art. 41
 
-Anmeldungsgebühr
+Gebührenpflicht
 
-1 Die Anmeldungsgebühr (Art. 36 Abs. 1 Bst. a des Gesetzes) beträgt 260 Franken,
+Zusätzlich zu den Gebühren nach Artikel 36 Absatz 1 des Gesetzes sind für Verfügungen und Dienstleistungen im Bereich des Sortenschutzes Gebühren geschuldet.
 
-sofern mit dem Antrag auf Erteilung des Sortenschutzes (Formular A) die Anmeldung einer Sortenbezeichnung (Formular B) eingereicht wird. Wird mit dem Antrag
-auf Erteilung des Sortenschutzes nur eine vorläufige Anmeldebezeichnung angemeldet, beträgt die Anmeldungsgebühr 350 Franken.17
-2 Mit den Anmeldungsgebühren sind die Aufwendungen für die Prüfung der Sorten-
+19
+20
+21
+22
 
-bezeichnung, die Bekanntmachung der Anmeldung und der Sortenbezeichnung
-sowie die Erteilung des Sortenschutzes abgegolten.
-3 Wird die Anmeldungsgebühr nicht bei der Anmeldung der Sorte entrichtet, so teilt
+Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
+1. Juli 2002 (SR 232.121).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2633).
 
-das Büro dem Sortenschutzbewerber mit, dass auf die Anmeldung nicht eingetreten
-werde, falls nicht innert 30 Tagen (Art. 20-24 VwVG18) nach Zustellung der Mitteilung Zahlung erfolge.
-Art. 4219
+15
+
+232.161
+Art. 42
+
+Gewerblicher Rechtsschutz
+
+Anwendbarkeit der Allgemeinen Gebührenverordnung
+
+Soweit das Gesetz oder diese Verordnung keine besondere Regelung enthält, gelten
+die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September
+200423.
+Art. 43
+
+Gebührenbemessung
+
+1 Für die Gebührenbemessung gelten die Ansätze in Anhang 2.
+2 Ist in Anhang 2 kein Ansatz festgelegt, so werden die Gebühren nach Zeitaufwand
+
+berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 90–200 Franken.
+3 Verursacht eine Verfügung oder Dienstleistung, für die in Anhang 2 ein Ansatz
+
+festgelegt ist, einen aussergewöhnlich hohen Aufwand, so wird die Gebühr nach
+Absatz 2 bemessen.
+Art. 44
 
 Prüfungsgebühren
 
-1 Die Prüfungsgebühren (Art. 36 Abs. 1 Bst. b des Gesetzes) werden nach dem
-
-Aufwand der zuständigen Eidgenössischen Forschungsanstalt berechnet. Wird die
-Prüfung von einer ausländischen Prüfstelle durchgeführt, so übernimmt der Anmelder sämtliche Kosten, die diese Stelle in Rechnung stellt.
-2 Die Prüfungsgebühren sind für jedes volle oder angebrochene Prüfungsjahr zu ent-
-
-richten. Sie werden jeweils am ersten Tag des Prüfungsjahres fällig und sind innert
-30 Tagen seit Eintritt der Fälligkeit zu bezahlen. Das Prüfungsjahr beginnt mit dem
-Ablauf der für die Einsendung des Vermehrungsmaterials angesetzten Frist.
-
-15
-16
-17
-
-18
-19
-
-Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
-1. Juli 2002 (SR 232.121).
-Fassung gemäss Anhang Ziff. 3 der Designverordnung vom 8. März 2002, in Kraft seit
-1. Juli 2002 (SR 232.121).
-Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2370). Alle Gebühren, die nach Inkrafttreten dieser Änderung fällig werden, ist
-das neue Recht anwendbar (Ziff. II der genannten Änderung).
-SR 172.021
-Fassung gemäss Ziff. I der V vom 11. Juni 1990 (AS 1990 1030).
-
-15
-
-232.161
-
-Gewerblicher Rechtsschutz
-
-3 ist ein Schuldner säumig, so setzt ihm das Büro eine Nachfrist von 30 Tagen mit
-
-der Androhung, dass die Anmeldung zurükgewiesen wird, wenn nicht innerhalb dieser Frist Zahlung erfolgt.
-4 Werden gemäss Artikel 32 Absatz 1 weitere Stellen zur Durchführung der Prüfung
-herangezogen, so schuldet der Schutzbewerber den Betrag, den diese Stellen in
-Rechnung stellen.
-5 Übernimmt
-
-die Prüfstelle die Prüfungsergebnisse einer ausländischen Stelle
-(Art. 24 Abs. 2 des Gesetzes und Art. 33 Abs. 2 dieser V), so trägt der Schutzbewerber die daraus entstehenden Kosten.
-Art. 43
+Die Prüfungsstelle berechnet die Prüfungsgebühren nach Zeitaufwand. Wird eine
+ausländische Prüfungsstelle mit der Prüfung beauftragt oder werden vorhandene
+Prüfungsergebnisse übernommen, so gelten die entsprechenden Kosten als Auslagen. Erstreckt sich die Prüfung über mehrere Jahre, so wird jährlich Rechnung
+gestellt.
+Art. 45
 
 Jahresgebühren
 
-1 Für jedes Jahr der Dauer des Sortenschutzes (Schutzjahr) hat der Sortenschutzin-
+1 Die Jahresgebühr beträgt 240 Franken pro Jahr und Sorte.
+2 Wird der Sortenschutz nicht ab dem ersten Tag eines Kalenderjahres erteilt, so ist
 
-haber eine Jahresgebühr (Art. 36 Abs. 1 Bst. c des Gesetzes) nach folgendem Tarif
-zu entrichten:
-Schutzjahr
-
-Gruppe 1
-
-Gruppe 2
-
-Gruppe 3
-
-180
-200
-250
-300
-400
-500
-300
-
-150
-175
-200
-225
-250
-300
-225
-
-Franken
-
-1.
-2.
-3.
-4.
-5.
-6.–15.
-16.–20.
-(und allenfalls weitere Jahre
-nach Art. 14 des Gesetzes)
-
-240
-300
-400
-500
-600
-700
-500
-
-Gruppe 1: Weichweizen (ausgenommen Spelz und Dinkel), Mais, Kartoffel;
-Gruppe 2: alle übrigen Getreide, alle Feldsaaten, Obst und Beeren, Glashausrosen;
-Gruppe 3: alle Gemüse, Heilkräuter und Zierpflanzen, Freilandrosen.20
-Das erste Schutzjahr beginnt mit dem ersten Kalenderjahr nach der Erteilung des
-Sortenschutzes (Art. 34–36). Dieser endet nach 20 vollen Kalenderjahren (Art. 14
-des Gesetzes). Für die Zeit von der Erteilung des Sortenschutzes (Art. 35) bis zum
-Beginn des ersten Schutzjahres ist die Jahresgebühr pro rata temporis geschuldet.
-Es werden nach Artikel 35 Absatz 2 halbe Monate berechnet, wobei die Gebühr für
-einen halben Monat einem Vierundzwanzigstel der ersten Jahresgebühr entspricht.21
-2 Die Jahresgebühr wird jeweils am ersten Tag des neuen Schutzjahres fällig und ist
-
-innert dreier Monate seit Eintritt der Fälligkeit zu bezahlen. Dem säumigen Schutz20
-
-21
-
-16
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2370). Alle Gebühren, die nach Inkrafttreten dieser Änderung fällig werden,
-ist das neue Recht anwendbar (Ziff. II der genannten Änderung).
-Fassung gemäss Ziff. I der V vom 7. Nov. 1979, in Kraft seit 3. Jan. 1980
-(AS 1979 1875).
-
-Sortenschutzverordnung
-
-232.161
-
-inhaber setzt das Büro eine Nachfrist von 30 Tagen mit dem Hinweis, dass der Sortenschutz erlischt, falls nicht innerhalb dieser Frist Zahlung geleistet wird.
-3 Auf Vorschlag des Fachausschusses für Sortenschutz (Art. 55 des Gesetzes) könn-
-
-en die Jahresgebühren für Arten, die kommerziell nicht bedeutend sind und neu ins
-Artenverzeichnis aufgenommen werden, angemessen reduziert werden.
-
-Art. 44
-
-Weitere Gebühren
-
-1 Es werden folgende weitere Gebühren festgelegt (Art. 36 Abs. 3 des Gesetzes):
-Franken
-
-a.
-
-Anmeldung einer neuen Sortenbezeichnung, einschliesslich deren
-Bekanntmachung (Art. 14 und 17 Abs. 2 erster Satz)
-
-75
-
-b.
-
-Antrag auf Löschung der Sortenbezeichnung (Art. 17 Abs. 1)
-
-75
-
-c.
-
-Antrag auf Festsetzung einer vorläufigen Sortenbezeichnung
-(Art. 17 Abs. 2 zweiter Satz)
-
-75
-
-d.
-
-Antrag auf Änderung von Eintragungen im Sortenschutzregister
-(Art. 39 Abs. 2 Bst. c, d und e)
-
-75
-
-e.
-
-Verfahren zur Festsetzung einer vorläufigen Sortenbezeichnung
-(Art. 17 Abs. 2 dritter Satz)
-
-150
-
-f.
-
-Verfahren zur Löschung des Sortenschutzes wegen
-1. Verzichts nach Artikel 15 Absatz 1 Buchstabe a des Gesetzes
-2. Unterlassung der Gebührenzahlung nach Artikel 15 Absatz 1
-Buchstabe b des Gesetzes (Art. 43 Abs. 2)
-3. Aufhebung nach Artikel 17 des Gesetzes
-
-75
-150
-300.22
-
-2 Das Eidgenössische Volkswirtschaftsdepartement kann die Erhebung von Gebüh-
-
-ren für anderweitige Inanspruchnahme des Büros wie Einsichtnahme in Register,
-Auskunftserteilung über den Registerinhalt, Ausstellung von Registerauszügen,
-Beglaubigungen und dergleichen vorschreiben.
-Art. 45
-
-Vorschussleistung
-
-Eine kostenpflichtige Amtshandlung kann von der Zahlung eines angemessenen
-Vorschusses oder von einer Sicherheitsleistung bis zur Höhe der geschuldeten
-Gebühren abhängig gemacht werden.
-
-22
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2370). Alle Gebühren, die nach Inkrafttreten dieser Änderung fällig werden,
-ist das neue Recht anwendbar (Ziff. II der genannten Änderung).
-
-17
-
-232.161
-
-Art. 4623
-
-Gewerblicher Rechtsschutz
-
-Verfall von Gebühren
-
-1 Zieht ein Sortenschutzbewerber seine Anmeldung zurück oder wird sie aus irgend-
-
-einem Grund zurückgewiesen, so verfällt die bereits bezahlte Anmeldungsgebühr
-vollumfänglich der Bundeskasse.
-2 Fällig gewordene Prüfungsgebühren werden dem Bewerber belastet.
+die Jahresgebühr pro rata temporis geschuldet.
+Art. 46
+Aufgehoben
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Verwaltungsrechtspflege
@@ -1176,13 +1010,27 @@ Verwaltungsbeschwerde
 Verfügungen des Büros kann bei der Rekurskommission für geistiges
 Eigentum Beschwerde erhoben werden (Art. 25 des Gesetzes)24.
 
+23
+24
+
+16
+
+SR 172.041.1
+Fassung gemäss Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit 1. Jan. 1994
+(SR 173.31).
+
+Sortenschutzverordnung
+
+232.161
+
 2 Falls eine Beweisurkunde weder in einer Amtssprache noch in englischer Sprache
+
 abgefasst ist, kann die Vorlegung einer als richtig bescheinigten Übersetzung in eine
 Amtssprache oder in die englische Sprache angeordnet werden. Wird eine solche
 Übersetzung nicht innerhalb der dafür angesetzten Frist eingereicht, so bleibt die
 Beweisurkunde unberücksichtigt. Im Übrigen richtet sich das Verfahren nach dem
 VwVG25.
-
 Art. 4826
 
 2. Abschnitt: Fachausschuss
@@ -1193,40 +1041,24 @@ Mitgliederzahl und Reglement
 Der Fachausschuss (Art. 55 des Gesetzes) besteht aus höchstens 15 Mitgliedern. Das
 Eidgenössische Volkswirtschaftsdepartement erlässt das Reglement für den Fachausschuss und bezeichnet die Mitglieder.
 
-23
-
-24
-
-25
-26
-
-18
-
-Fassung gemäss Ziff. I der V vom 19. Okt. 1994, in Kraft seit 1. Jan. 1995
-(AS 1994 2370). Alle Gebühren, die nach Inkrafttreten dieser Änderung fällig werden,
-ist das neue Recht anwendbar (Ziff. II der genannten Änderung).
-Fassung gemäss Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen, in Kraft seit 1. Jan. 1994
-(SR 173.31).
-SR 172.021
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
-
-Sortenschutzverordnung
-
-232.161
-
 3. Abschnitt: Inkrafttreten
 Art. 50
 Diese Verordnung tritt am 1. Juni 1977 in Kraft.
 
-19
+25
+26
+
+SR 172.021
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 3. Febr. 1993 über Organisation und
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen (SR 173.31).
+
+17
 
 232.161
 
 Gewerblicher Rechtsschutz
 
-Anhang27
+Anhang 127
 (Art. 4 Abs. 1)
 
 Artenverzeichnis
@@ -1310,9 +1142,9 @@ Buchsbaumgewächse
 
 27
 
-20
+18
 
-Fassung gemäss Ziff. II der V vom 11. Juni 1990 (AS 1990 1030).
+Ursprünglich Anhang. Fassung gemäss Ziff. II der V vom 11. Juni 1990 (AS 1990 1030).
 
 232.161
 
@@ -1414,7 +1246,7 @@ Iridaceae
 
 Schwertliliengewächse
 
-21
+19
 
 232.161
 
@@ -1516,7 +1348,7 @@ Primelgewächse
 Proteagewächse
 Saumfarngewächse
 
-22
+20
 
 232.161
 
@@ -1604,10 +1436,49 @@ Der Schutz erstreckt sich auch auf alle aus einer Arthybridisation hervorgegange
 Arten, die verschiedenen Familien angehören, von denen mindestens eine in der
 Liste aufgeführt ist.
 
-23
+21
 
 232.161
 
-24
-
 Gewerblicher Rechtsschutz
+
+Anhang 228
+(Art. 43 Abs. 1)
+
+Gebühren für Dienstleistungen und Verfügungen
+Franken
+
+Anmeldung zum Sortenschutz mit provisorischer oder nachträglicher
+Angabe der Sortenbezeichnung
+
+400
+
+Anmeldung mit definitiver Sortenbezeichnung
+
+300
+
+Veröffentlichung einer Änderung im Sortenschutzgesuchsregister
+oder im Sortenschutzregister
+
+100
+
+Gesuch um Fristverlängerung zur Einreichung von Unterlagen
+und Material
+
+100
+
+Umtriebe bei Nichteinhalten von Fristen zur Einreichung
+von Unterlagen oder Material
+
+200
+
+Mahnung für Rechnungen
+
+100
+
+28
+
+22
+
+Eingefügt durch Ziff. II der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
+(AS 2006 2633).
