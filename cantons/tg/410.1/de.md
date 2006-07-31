@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "410.1"
 title: "Gesetz über das Unterrichtswesen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/87666/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/87667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17779"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Koordination
 
 1) In Kraft gesetzt auf den 1. März 1980.
 
-1/2006
+2/2006
 
 1
 
@@ -110,7 +110,7 @@ zember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
 2
 
-1/2006
+2/2006
 
 Unterrichtsgesetz
 
@@ -176,7 +176,7 @@ die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
 die Mittelschulen, in Kraft gesetzt auf den 1. April 1993.
 
-1/2006
+2/2006
 
 3
 
@@ -233,7 +233,7 @@ die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2002.
 
 4
 
-1/2006
+2/2006
 
 Unterrichtsgesetz
 
@@ -288,14 +288,15 @@ Schulpflicht
 
 die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
-1/2006
+2/2006
 
 5
 
 410.1
 
-Freiwilliges
-zehntes Schuljahr
+Unterrichtsgesetz
+
+§ 28 1)
 
 Unterricht,
 Lehrpläne
@@ -305,17 +306,11 @@ Klassenbestände
 Durchlässigkeit
 der Schulen
 
-Unterrichtsgesetz
+Unterrichtsform
 
-§ 28
-1)1 Der Regierungsrat kann an der Volksschule einen freiwilligen unentgeltlichen zehnten Jahreskurs bewilligen. Die Schulbehörde entscheidet
-über den Übertritt in das zehnte Schuljahr aufgrund von Aufnahmekriterien, jedoch ohne Prüfung des Schulstoffes.
-2
-Der Kanton fördert solche Kurse mit besonderen Beiträgen im Rahmen
-einer regierungsrätlichen Verordnung.
-2)3 Der Regierungsrat kann mit der Erteilung der Bewilligung die
-Sekundar- und Volksschulgemeinden im Einzugsgebiet des zehnten Schuljahres verpflichten, die Schulgelder für ihre Schüler und Schülerinnen zu
-übernehmen.
+Besondere Schulung körperlich
+oder geistig behinderter Kinder
+
 § 29
 1
 Der Unterricht hat sich den jeweiligen Zeit- und Lebensanforderungen
@@ -338,39 +333,35 @@ können.
 2
 Um Übertritte von einem Schultyp zu einem anderen zu ermöglichen,
 sind die Lehrpläne aufeinander abzustimmen.
-
-1) Fassung gemäss G über die Volksschule und den Kindergarten vom 23. Mai
-
-1995, in Kraft gesetzt auf den 1. Januar 1996.
-
-2) Fassung gemäss G vom 23. Februar 2005 betreffend die Änderung des G über
-
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-6
-
-1/2006
-
-Unterrichtsgesetz
-
 § 32
 Der Unterricht soll so gestaltet werden, dass die Schüler einer Klasse teils
 gemeinschaftlich, teils nach Anlage und teils nach Neigung geschult
 werden.
 § 33
-1)1 Behinderte Kinder können einer besonderen Schulung zugeführt
+2)1 Behinderte Kinder können einer besonderen Schulung zugeführt
 werden. Es sind die erforderlichen Gutachten einzuholen.
-1)2 Das Departement kann solche Kinder von der Schulpflicht befreien.
-3
-Der Staat fördert die besondere Schulung körperlich oder geistig behinderter Kinder durch Beiträge im Rahmen einer regierungsrätlichen Verordnung. Sie obliegt dem Kanton, soweit Sonderklassen dieser Aufgabe
-nicht gerecht werden können.
+2)2 Das Departement kann solche Kinder von der Schulpflicht befreien.
+
+1) Fassung gemäss G vom 17. November 2004 betreffend die Änderung des G
+
+über die Berufsbildung, in Kraft gesetzt auf den 1. August 2006.
+
+2) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
+
+die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+
+6
+
+2/2006
+
+Unterrichtsgesetz
 
 410.1
 
-Unterrichtsform
+Der Staat fördert die besondere Schulung körperlich oder geistig behinderter Kinder durch Beiträge im Rahmen einer regierungsrätlichen Verordnung. Sie obliegt dem Kanton, soweit Sonderklassen dieser Aufgabe
+nicht gerecht werden können.
 
-Besondere Schulung körperlich
-oder geistig behinderter Kinder
+3
 
 VI. Schulbus, Tagesheimschule
 § 34
@@ -385,39 +376,36 @@ Zubringerdienste
 
 Tagesheimschulen
 
-§ 36 2)
-
-1) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
-
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-2) Fassung gemäss G über die familienergänzende Kinderbetreuung vom 11. Au-
-
-gust 2004, in Kraft gesetzt auf den 1. Januar 2005.
-
-1/2006
-
-7
-
-410.1
-
-Unterrichtsgesetz
+§ 36 1)
 
 VII. Schüler
-Betreuung
-durch die Schule
-
-Persönliche
-Verhältnisse
-
-Schulweg
-
 § 37
 1
 Alle Schulträger haben eine individuelle Betreuung der Schüler, in
 besonderen Fällen auch Aufgabenhilfe, Nachhilfeunterricht sowie Förderkurse zu gewährleisten.
 2
 Der Regierungsrat legt fest, in welchem Rahmen diese Dienste beansprucht werden dürfen und wie weit sie kostenlos sind.
+
+Betreuung
+durch die Schule
+
+1) Fassung gemäss G über die familienergänzende Kinderbetreuung vom 11. Au-
+
+gust 2004, in Kraft gesetzt auf den 1. Januar 2005.
+
+2/2006
+
+7
+
+410.1
+
+Persönliche
+Verhältnisse
+
+Schulweg
+
+Unterrichtsgesetz
+
 § 38 1)
 Lehrkräfte, Schulbehörde und Schulleitung haben die persönlichen Verhältnisse der Schüler soweit als nötig im Auge zu behalten. Die Schüler
 dürfen weder durch Hausaufgaben noch durch andere Tätigkeiten übermässig beansprucht werden.
@@ -440,6 +428,19 @@ Dienste
 In der Volksschule und im Kindergarten ist die schulärztliche, schulzahnärztliche und heilpädagogische Betreuung durch die Schulträger zu gewährleisten. Besonderes Gewicht ist auf Früherkennung und Vorbeugung
 zu legen.
 
+Dienst zur pädagogischen und
+psychologischen
+Unterstützung
+
+§ 42 1)
+1
+Der Kanton unterhält einen Dienst zur pädagogischen und psychologischen Unterstützung. Dieser kann von Schulbehörden, Schulleitungen,
+Lehrkräften und Erziehungsverantwortlichen sowie von jedem, der ein
+rechtliches Interesse nachweist, unentgeltlich beansprucht werden. Er
+steht auch für Erziehungsberatung zur Verfügung und vermittelt Hilfsmassnahmen.
+2
+Der Regierungsrat regelt das Nähere durch Verordnung.
+
 1) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
 
 die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
@@ -451,35 +452,21 @@ des Kindergartens vom 8. November 2000, in Kraft gesetzt auf den 1. Januar
 
 8
 
-1/2006
+2/2006
 
 Unterrichtsgesetz
 
-§ 42 1)
-1
-Der Kanton unterhält einen Dienst zur pädagogischen und psychologischen Unterstützung. Dieser kann von Schulbehörden, Schulleitungen,
-Lehrkräften und Erziehungsverantwortlichen sowie von jedem, der ein
-rechtliches Interesse nachweist, unentgeltlich beansprucht werden. Er
-steht auch für Erziehungsberatung zur Verfügung und vermittelt Hilfsmassnahmen.
-2
-Der Regierungsrat regelt das Nähere durch Verordnung.
-
 410.1
 
-Dienst zur pädagogischen und
-psychologischen
-Unterstützung
-
-§ 43 2)
+§ 43 1)
 § 44
+1
 Die freiwillige Lektüre der Schüler ist zu fördern.
 2
 Alle Schulen haben Bibliotheken zu unterhalten oder sich an geeigneten,
 öffentlich zugänglichen Bibliotheken zu beteiligen.
-3)3 ...
-1
-
-§ 45 4)
+2)3 ...
+§ 45 3)
 1
 Das Departement kann für die verschiedenen Schulstufen Lehrmittel als
 obligatorisch erklären.
@@ -487,11 +474,18 @@ obligatorisch erklären.
 Die Kosten der Lehrmittel gehen zu Lasten der Schulgemeinden.
 § 46
 1
-Die Schüler sind durch periodische Berichte oder Zeugnisse zu beurteilen. Das Departement 5) erlässt die erforderlichen Bestimmungen.
+Die Schüler sind durch periodische Berichte oder Zeugnisse zu beurteilen. Das Departement 4) erlässt die erforderlichen Bestimmungen.
 2
 Auf Verlangen ist einem Schüler am Ende der Schulzeit ausserdem ein
 Ausweis auszustellen, der sich ausschliesslich über Art und Dauer des
 Schulbesuches ausspricht.
+§ 47
+Bei Übertritt in eine andere Schule oder beim Wechsel des Wohnortes ist
+dem Schüler ein Ausweis über den bisherigen Schulbesuch auszustellen.
+2
+Dieser Ausweis ist zusammen mit allfälligen Personalblättern, Untersuchungsbefunden und dergleichen von der bisher zuständigen der neuen
+Schulbehörde unaufgefordert zuzustellen.
+1
 
 Lektüre
 
@@ -499,38 +493,26 @@ Lehrmittel
 
 Zeugnisse
 
-1) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
+Übertrittsausweise
 
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-2) Aufgehoben durch G über die Volksschule und den Kindergarten vom 23. Mai
+1) Aufgehoben durch G über die Volksschule und den Kindergarten vom 23. Mai
 
 1995, in Kraft gesetzt auf den 1. Januar 1996.
 
-3) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
+2) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
 
 des Kindergartens vom 8. November 2000, in Kraft gesetzt auf den 1. Januar
 2002.
-4) Fassung gemäss G vom 24. April 1996, in Kraft gesetzt auf den 1. Januar 1997.
-5) Fassung gemäss RRB vom 18. November 1997.
+3) Fassung gemäss G vom 24. April 1996, in Kraft gesetzt auf den 1. Januar 1997.
+4) Fassung gemäss RRB vom 18. November 1997.
 
-1/2006
+2/2006
 
 9
 
 410.1
 
-Übertrittsausweise
-
 Unterrichtsgesetz
-
-§ 47
-1
-Bei Übertritt in eine andere Schule oder beim Wechsel des Wohnortes ist
-dem Schüler ein Ausweis über den bisherigen Schulbesuch auszustellen.
-2
-Dieser Ausweis ist zusammen mit allfälligen Personalblättern, Untersuchungsbefunden und dergleichen von der bisher zuständigen der neuen
-Schulbehörde unaufgefordert zuzustellen.
 
 VIII. Gestaltung des Schuljahres
 Beginn,
@@ -567,6 +549,17 @@ Inhaber der elterlichen Gewalt und Stimmbürger haben das Recht zu
 Schulbesuchen.
 2)2 ...
 
+IX. Lehrstellen
+Errichtung,
+Aufhebung
+
+§ 52
+1
+Die Schulbehörden beschliessen über die Errichtung oder Aufhebung
+von Lehrstellen an der Volksschule.
+3)2 ...
+3)3 ...
+
 1) Fassung gemäss G vom 23. Februar 2005 betreffend die Änderung des G über
 
 die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
@@ -575,37 +568,37 @@ die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
 die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
+3) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
+
+des Kindergartens vom 8. November 2000, in Kraft gesetzt auf den 1. Januar
+2002.
+
 10
 
-1/2006
+2/2006
 
 Unterrichtsgesetz
 
 410.1
 
-IX. Lehrstellen
-§ 52
-1
-Die Schulbehörden beschliessen über die Errichtung oder Aufhebung
-von Lehrstellen an der Volksschule.
-1)2 ...
-1)3 ...
-
-Errichtung,
-Aufhebung
-
 X. Lehrer
-§§ 53 – 54 2)
-§ 55 3)
+§§ 53 – 54 1)
+§ 55 2)
 § 56
 Lehrer können in der Regel nur auf Ende eines Schulhalbjahres entlassen
 werden. Entlassungsbegehren sind drei Monate vorher einzureichen.
-4)2 ...
+3)2 ...
 1
 
 § 57
 Der Regierungsrat legt die Arbeits- und Anstellungsbedingungen sowie
 die Pflicht- und Überstundenzahl der Lehrer fest.
+
+Entlassung,
+Kündigung
+
+Anstellungsund Arbeitsbedingungen
+
 § 58
 1
 Nebenbeschäftigungen, welche die Berufstätigkeit beeinträchtigen, sind
@@ -613,56 +606,56 @@ untersagt.
 2
 Volksschullehrer dürfen dem Grossen Rat angehören.
 
-Entlassung,
-Kündigung
-
-Anstellungsund Arbeitsbedingungen
-
 Nebenbeschäftigungen
-
-1) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
-
-des Kindergartens vom 8. November 2000, in Kraft gesetzt auf den 1. Januar
-2002.
-2) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
-3) Aufgehoben durch G über die Volksschule und den Kindergarten vom 23. Mai
-1995, in Kraft gesetzt auf den 1. Januar 1996.
-4) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-1/2006
-
-11
-
-410.1
-
-Unterrichtsgesetz
-
-Besoldung
 
 § 59
 Die Besoldung der Lehrer richtet sich nach den Bestimmungen des
 kantonalen Rechtes.
-§ 60 1)
+
+Besoldung
+
+§ 60 3)
+
+1) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom 20. De-
+
+zember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+
+2) Aufgehoben durch G über die Volksschule und den Kindergarten vom 23. Mai
+
+1995, in Kraft gesetzt auf den 1. Januar 1996.
+
+3) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
+
+die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
+
+2/2006
+
+11
+
+410.1
 
 Fort- und
 Weiterbildung
 
 Lehrerschaft
 
+Schulleitungen
+
+Unterrichtsgesetz
+
 § 61
-2)1 Die Fort- und Weiterbildung wird durch den Kanton geregelt. Er
+1)1 Die Fort- und Weiterbildung wird durch den Kanton geregelt. Er
 fördert sie zusammen mit den Schulgemeinden.
 2
-Das Departement 3) kann Fortbildungskurse als obligatorisch erklären.
+Das Departement 2) kann Fortbildungskurse als obligatorisch erklären.
 Sie können ausnahmsweise in die Schulzeit verlegt werden.
 3
 Der Regierungsrat kann im Einverständnis mit der Schulbehörde einem
 Lehrer nach mindestens zehnjähriger Tätigkeit im thurgauischen Schuldienst einen einmaligen besoldeten Bildungsurlaub von höchstens einem
 halben Jahr gewähren.
 4
-Der Regierungsrat regelt das Nähere durch Verordnung 4).
-§ 62 1)
+Der Regierungsrat regelt das Nähere durch Verordnung 3).
+§ 62 4)
 1
 Die Lehrerschaft hat das Recht, sich bei Gesetzesentwürfen, die das
 Schulwesen betreffen, bei der Ausarbeitung von Lehrplänen sowie bei der
@@ -677,35 +670,31 @@ abgelten.
 Die Lehrkräfte können zur Teilnahme an Veranstaltungen verpflichtet
 werden; weiteres schulisches Personal kann zur Teilnahme berechtigt
 erklärt werden.
+§ 63 4)
+Versehen Schulleitungen ein Unterrichtspensum, sind sie in der Rechtsstellung anzustellen, die für das Verwaltungspersonal gilt.
 
-1) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
-
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-2) Fassung gemäss G über die Volksschule und den Kindergarten vom 23. Mai
+1) Fassung gemäss G über die Volksschule und den Kindergarten vom 23. Mai
 
 1995, in Kraft gesetzt auf den 1. Januar 1996.
 
-3) Fassung gemäss RRB vom 18. November 1997.
-4) 411.114
+2) Fassung gemäss RRB vom 18. November 1997.
+3) 411.114
+4) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
+
+die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 
 12
 
-1/2006
+2/2006
 
 Unterrichtsgesetz
 
-§ 63 1)
-Versehen Schulleitungen ein Unterrichtspensum, sind sie in der Rechtsstellung anzustellen, die für das Verwaltungspersonal gilt.
-
 410.1
 
-Schulleitungen
-
 XI. Staatsbeiträge an Schulgemeinden und Schulkreise
-§§ 64 – 65 2)
+§§ 64 – 65 1)
 
-XII. Pädagogische Therapeuten und Therapeutinnen 1)
+XII. Pädagogische Therapeuten und Therapeutinnen 2)
 § 66 3)
 Der Regierungsrat regelt die Arbeits- und Anstellungsbedingungen der
 pädagogischen Therapeuten und Therapeutinnen sowie, im Rahmen des
@@ -728,23 +717,19 @@ Zuständigkeit
 
 Grenzgebiete
 
-1) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
-
-die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
-
-2) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
+1) Fassung gemäss G über Beitragsleistungen an die Kosten der Volksschule und
 
 des Kindergartens vom 8. November 2000, in Kraft gesetzt auf den 1. Januar
 2002.
-
+2) Fassung gemäss G vom 31. August 2005 betreffend die Änderung des G über
+die Volksschule und den Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 3) Aufgehoben durch G über die Volksschule und den Kindergarten vom 23. Mai
-
 1995, in Kraft gesetzt auf den 1. Januar 1996; § wieder eingefügt durch G vom
 31. August 2005 betreffend die Änderung des G über die Volksschule und den
 Kindergarten, in Kraft gesetzt auf den 1. Januar 2006.
 4) 177.22
 
-1/2006
+2/2006
 
 13
 
@@ -765,4 +750,4 @@ Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
 14
 
-1/2006
+2/2006
