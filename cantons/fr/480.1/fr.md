@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.1"
 title: "Gesetz über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29309/fr"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/29311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6177"
 format: "pdf"
 ---
@@ -75,19 +75,21 @@ concertation et la coopération entre régions ;
 e) il tient compte de la diversité des disciplines et des expressions
 culturelles ;
 f) il veille à une répartition équitable des activités culturelles dans le
-canton.
+canton ;
+g) il favorise la coopération, la coordination et les échanges culturels sur
+les plans intercantonal, national et, le cas échéant, international.
 Art. 6
 c) Moyens
 1 Dans l’exercice de ses responsabilités, l’Etat met en œuvre les moyens
 suivants :
-a) il attribue des subventions et met en œuvre tout autre moyen approprié
-de promotion ;
 2
 
 Affaires culturelles – L
 
 480.1
 
+a) il attribue des subventions et met en œuvre tout autre moyen approprié
+de promotion ;
 b) il édicte des dispositions sur les droits et les devoirs des particuliers ;
 c) il prend les mesures d’organisation nécessaires ;
 d) il crée et gère des institutions publiques telles qu’archives,
@@ -105,8 +107,11 @@ d’une demande, accompagnée d’un dossier complet.
 3 L’Etat coopère avec les collectivités publiques et les personnes privées
 concernées.
 Art. 7
+
 Responsabilités du préfet
+
 1 Le préfet favorise la promotion des activités culturelles dans son district
+
 en veillant à la concertation et à la coopération intercommunales.
 2 Il contribue à la protection des biens culturels, conformément aux tâches
 que lui attribue la législation spéciale.
@@ -119,13 +124,14 @@ subventions, achats et commandes, par l’animation artistique de bâtiments
 et par des activités spécifiques de ses institutions culturelles.
 2 Il peut aussi participer à l’organisation de manifestations et, à titre
 exceptionnel, en organiser lui-même.
-3 La présente loi ne confère pas de droit à l’obtention d’une prestation.
 
 3
 
 Affaires culturelles – L
 
 480.1
+
+3 La présente loi ne confère pas de droit à l’obtention d’une prestation.
 
 2. Subventions, achats et commandes
 Art. 9
@@ -163,7 +169,6 @@ Organisation
 a) Le Conseil d’Etat
 Le Conseil d’Etat exerce les attributions suivantes :
 a) il définit la politique générale de promotion des activités culturelles ;
-
 4
 
 Affaires culturelles – L
@@ -220,16 +225,21 @@ f) toute question culturelle de portée générale dont la Direction la saisit.
 4 La Commission peut formuler des propositions dans les domaines de ses
 compétences.
 Art. 16
+
 Voies de droit
+
 1 La décision relative à l’attribution d’une subvention peut faire l’objet
+
 d’une réclamation auprès de l’organe qui a pris la décision.
 2 Lorsqu’elle n’émane pas du Conseil d’Etat, la décision sur réclamation
+
 est sujette à recours, conformément au code de procédure et de juridiction
 administrative. L’examen de l’autorité est limité à la violation des règles de
 procédure et à l’arbitraire.
 3. Animation artistique des bâtiments
 Art. 17
 1 Les budgets de construction ou de rénovation importante de bâtiments de
+
 l’Etat ou de ses établissements comprennent un montant réservé à
 l’animation artistique.
 2 Le Conseil d’Etat édicte des dispositions sur le mode de calcul des
