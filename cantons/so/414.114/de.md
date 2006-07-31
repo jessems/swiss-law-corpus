@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/79768/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/79772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.114
 Verordnung über die Maturitätsschulen
 des Kantons Solothurn
-RRB vom 30. Juni 1997
+RRB vom 30. Juni 1997 (Stand 1. August 2006)
 
 Der Regierungsrat des Kantons Solothurn
 in Ausführung der Verordnung über die Anerkennung von gymnasialen
@@ -31,6 +31,11 @@ Geltungsbereich der Verordnung
 Diese Verordnung gilt für die Maturitätsausbildung, soweit sie an den
 Kantonsschulen Olten und Solothurn (nachstehend Schulen) erteilt wird;
 sie bezieht sich auf die letzten vier Jahre vor der Maturität.
+bis 5
+
+§ 1 . ) Schulversuche
+Das Departement kann im Rahmen von befristeten Schulversuchen von
+den Bestimmungen dieser Verordnung abweichen.
 § 2.
 Ziel
 Die Maturitätsschulen bieten Ausbildungsgänge an, die der MaturitätsAnerkennungsverordnung vom 15. Februar 1995 entsprechen und zu eidgenössisch anerkannten Maturitätsausweisen führen.
@@ -40,7 +45,6 @@ II. Fächerangebot
 Die Schülerinnen und Schüler besuchen als Maturitätsfächer sieben
 Grundlagenfächer sowie nach ihrer Wahl ein Schwerpunktfach und zwei
 Ergänzungsfächer aus dem Angebot gemäss §§ 4 bis 6.
-
 ________________
 1
 
@@ -49,6 +53,8 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
@@ -56,6 +62,8 @@ SR 413.11.
 BGS 414.111.
 BGS 414.115.
 BGS 413.111.
+bis
+§ 1 eingefügt am 25. April 2006.
 
 1
 
@@ -266,24 +274,24 @@ nur für den Unterricht in den Schwerpunkt- und in den Ergänzungsfächern
 aufgeteilt werden.
 3
 An den Kantonsschulen Olten und Solothurn werden vier Maturitätsprofile mit folgenden Schwerpunktfächern geführt:
-Sprachliches Maturitätsprofil mit den Schwerpunktfächern Griechisch,
+- Sprachliches Maturitätsprofil mit den Schwerpunktfächern Griechisch,
 Latein, Italienisch und Spanisch;
-Mathematisch-naturwissenschaftliches Maturitätsprofil mit den
-Schwerpunktfächern Physik und Anwendungen der Mathematik sowie
-Biologie und Chemie;
-Wirtschaftlich-rechtliches Maturitätsprofil mit dem Schwerpunktfach
+- Mathematisch-naturwissenschaftliches Maturitätsprofil mit den Schwerpunktfächern Physik und Anwendungen der Mathematik sowie Biologie
+und Chemie;
+- Wirtschaftlich-rechtliches Maturitätsprofil mit dem Schwerpunktfach
 Wirtschaft und Recht;
-Musisches Maturitätsprofil mit den Schwerpunktfächern Bildnerisches
+- Musisches Maturitätsprofil mit den Schwerpunktfächern Bildnerisches
 1
 Gestalten und Musik. )
 § 17. Information und Beratung
-1
 Die Rektorate sorgen für eine umfassende Information der abgebenden
 Schulen und der Öffentlichkeit über die Ausbildungsmöglichkeiten an den
 Maturitätsschulen.
 2
 Die Schulen unterstützen die Schülerinnen und Schüler bei der Wahl ihres
 Ausbildungsganges und ihrer späteren Studienrichtung.
+1
+
 § 18. Lehrerfortbildung
 Die Schulen und die einzelnen Maturitätsprofile organisieren im Rahmen
 der verfügbaren Kredite die für die Erreichung der von der MaturitätsAnerkennungsverordnung vorgegebenen Ziele notwendigen Fortbildungsveranstaltungen.
@@ -322,7 +330,7 @@ entsprechenden Maturitätsprofils eingeteilt.
 § 22. Untere Gymnasialklassen
 Die unteren Gymnasialklassen und die progymnasialen Klassen an Bezirksschulen bereiten Schülerinnen und Schüler vor, die beabsichtigen, das
 Sprachprofil mit einer alten Sprache als Grundlagen- oder Schwerpunktfach zu wählen.
-Die Einspruchsfrist ist am 11. September 1997 unbenutzt abgelaufen
+Die Einspruchsfrist ist am 11. September 1997 unbenutzt abgelaufen.
 
 ________________
 1
@@ -333,4 +341,5 @@ ________________
 
 Inkrafttreten der Änderungen vom
 - 11. April 2000 am 1. August 2000;
-- 10. Dezember 2001 am 1. August 2002.
+- 10. Dezember 2001 am 1. August 2002;
+- 25. April 2006 am 1. August 2006.
