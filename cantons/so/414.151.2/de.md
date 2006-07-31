@@ -3,126 +3,108 @@ jurisdiction: "SO"
 number: "414.151.2"
 title: "Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/75228/de"
+version: "2006-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.151.2/versions/3538/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14959"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.151.2
-Verordnung über die Erhebung von
-Schulgeldern und Einschreibegebühren
-an den Kantonsschulen
-RRB vom 20. Juni 1994
+
+Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen
+
+Vom 20.06.1994 (Stand 01.08.2006)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 13 des Gesetzes über die Kantonsschule Solothurn vom
-1
-29. August 1909 )
+
+gestützt auf § 13 des Gesetzes über die Kantonsschule Solothurn vom 29. August 1909[^1]
+
 beschliesst:
-§ 1.
-Zweck
-Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülern und Schülerinnen an den Kantonsschulen einschliesslich der Seminarien für Lehrkräfte sowie des Kindergärtnerinnenseminars.
-§ 2.
-Schulgelder
-1
-Schulgelder werden ausschliesslich von ausserkantonalen Schülern und
-Schülerinnen erhoben.
-2
-Die Schulgelder richten sich nach dem jeweiligen Regionalen Schulabkommen zwischen den Kantonen Bern, Luzern, Freiburg, Solothurn, BaselStadt, Basel-Landschaft und Aargau über die gegenseitige Aufnahme von
-2
-Schülern und Lehrlingen aus den Partnerkantonen ).
-3
-Schüler und Schülerinnen, deren Wohnsitzkanton das Schulgeld nicht
-übernimmt, haben zusammen mit der Anmeldung für eine Abteilung der
-Kantonsschule eine schriftliche Erklärung ihrer Eltern einzureichen, dass
-diese bereit sind, das Schulgeld zu bezahlen.
-§ 3.
-Einschreibegebühren
-Es werden folgende Einschreibegebühren erhoben:
-a) Allgemeine jährliche Einschreibegebühr: 30 Franken, zuzüglich Prämie
-für die Unfallversicherung;
-b) Einschreibegebühr für den Besuch des Instrumentalunterrichts pro
-Semester:
-225 Franken für Klavier und Orgel;
-200 Franken für alle übrigen Instrumente.
-§ 4.
-Ausnahmen
-Keine Einschreibegebühr für den Instrumentalunterricht zu bezahlen haben Schüler und Schülerinnen, wenn sie ein Seminar für Lehrkräfte beziehungsweise das Kindergärtnerinnenseminar besuchen oder wenn sie ab
-________________
-1
 
-)
-)
+###### § 1 Zweck
 
-2
+<sup>1</sup> Diese Verordnung regelt die Erhebung von Schulgeldern und Einschreibegebühren von Schülern und Schülerinnen an den Kantonsschulen einschliesslich der Seminarien für Lehrkräfte sowie des Kindergärtnerinnenseminars.
 
-BGS 414.111.
-BGS 411.241.
+###### § 2 Schulgelder
 
-1
+<sup>1</sup> Schulgelder werden ausschliesslich von ausserkantonalen Schülern und Schülerinnen erhoben.
 
-414.151.2
-dem neunten Schuljahr bis zum Abschluss des Faches Musik als Maturitätsfach wählen.
-1
+<sup>2</sup> Die Schulgelder richten sich nach dem jeweiligen Regionalen Schulabkommen zwischen den Kantonen Bern, Luzern, Freiburg, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau über die gegenseitige Aufnahme von Schülern und Lehrlingen aus den Partnerkantonen[^2].
 
-§ 5. ) Härtefälle
-In Härtefällen kann die Schulleitung die Einschreibegebühren ganz oder
-teilweise erlassen.
-§ 6.
-Zeitpunkt der Erhebung
-Schulgelder und Einschreibegebühren aufgrund dieser Verordnung sind
-jeweils zu Beginn des Schuljahres beziehungsweise des Semesters zu erheben.
-2
+<sup>3</sup> Schüler und Schülerinnen, deren Wohnsitzkanton das Schulgeld nicht übernimmt, haben zusammen mit der Anmeldung für eine Abteilung der Kantonsschule eine schriftliche Erklärung ihrer Eltern einzureichen, dass diese bereit sind, das Schulgeld zu bezahlen.
 
-§ 7. ) Einzug und Abrechnung
-Die Schulleitung ist für den Gebühren- und Schulgeldereinzug und die
-Abrechnung mit der Staatskasse besorgt.
-§ 8.
-Beiträge für schulische Veranstaltungen
-Für schulische Veranstaltungen kann das Rektorat von Schülern und Schülerinnen Beiträge erheben.
-§ 9.
-Aufhebung bisherigen Rechts
-Folgende Erlasse werden aufgehoben:
-a) Verordnung über Schulgelder und Gebühren nach § 13 des Kantons3
-schulgesetzes vom 5. März 1968 ).
-b) Verordnung über Gebühren für den Besuch des Instrumentalunter4
-richts an den Kantonsschulen vom 28. August 1984 ).
-5
+###### § 3 Einschreibegebühren
 
-§ 10. Inkrafttreten )
-Diese Verordnung tritt mit Ausnahme von § 3 Buchstabe b auf den
-1. August 1994 in Kraft.
-2
-§ 3 Buchstabe b tritt auf den 1. August 1995 in Kraft.
-3
-Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-1
+<sup>1</sup> Es werden folgende Einschreibegebühren erhoben:
 
-§ 11. Übergangsbestimmungen
-Bis zum Inkrafttreten von § 3 Buchstabe b beträgt die Einschreibegebühr
-für den Besuch des Instrumentalunterrichts pro Semester.
-a) 150 Franken für Klavier und Orgel;
-b) 125 Franken für alle übrigen Instrumente.
+- a) Allgemeine jährliche Einschreibegebühr: 30 Franken, zuzüglich Prämie für die Unfallversicherung;
+- b)\* Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester:
+  -  250 Franken für Klavier und Orgel;
+  -  230 Franken für alle anderen Instrumente.
 
-________________
-1
+###### § 4 Ausnahmen
 
-)
-)
-)
-4
-)
-5
-)
-2
-3
+<sup>1</sup> Keine Einschreibegebühr für den Instrumentalunterricht zu bezahlen haben Schüler und Schülerinnen, wenn sie ein Seminar für Lehrkräfte beziehungsweise das Kindergärtnerinnenseminar besuchen oder wenn sie ab dem neunten Schuljahr bis zum Abschluss des Faches Musik als Maturitätsfach wählen.
 
-2
+###### § 5\* Härtefälle
 
-§ 5 Fassung vom 10. Dezember 2001.
-§ 7 Fassung vom 10. Dezember 2001.
-GS nicht publiziert; BGS 414.151.2.
-GS 89, 513; BGS 414.151.3.
-Inkrafttreten der Änderungen vom:
-- 10. Dezember 2001 am 1. August 2002.
+<sup>1</sup> In Härtefällen kann die Schulleitung die Einschreibegebühren ganz oder teilweise erlassen.
+
+###### § 6 Zeitpunkt der Erhebung
+
+<sup>1</sup> Schulgelder und Einschreibegebühren aufgrund dieser Verordnung sind jeweils zu Beginn des Schuljahres beziehungsweise des Semesters zu erheben.
+
+###### § 7\* Einzug und Abrechnung
+
+<sup>1</sup> Die Schulleitung ist für den Gebühren- und Schulgeldereinzug und die Abrechnung mit der Staatskasse besorgt.
+
+###### § 8 Beiträge für schulische Veranstaltungen
+
+<sup>1</sup> Für schulische Veranstaltungen kann das Rektorat von Schülern und Schülerinnen Beiträge erheben.
+
+###### § 9 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- a) Verordnung über Schulgelder und Gebühren nach § 13 des Kantonsschulgesetzes vom 5. März 1968[^3];
+- b) Verordnung über Gebühren für den Besuch des Instrumentalunterrichts an den Kantonsschulen vom 28. August 1984[^4].
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt mit Ausnahme von § 3 Buchstabe b auf den 1. August 1994 in Kraft.
+
+<sup>2</sup> § 3 Buchstabe b tritt auf den 1. August 1995 in Kraft.
+
+<sup>3</sup> Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+###### § 11 Übergangsbestimmungen
+
+<sup>1</sup> Bis zum Inkrafttreten von § 3 Buchstabe b beträgt die Einschreibegebühr für den Besuch des Instrumentalunterrichts pro Semester:
+
+- a) 150 Franken für Klavier und Orgel;
+- b) 125 Franken für alle übrigen Instrumente.
+
+GS 93, 161
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 20.06.1994 | 01.08.1994 | Erlass | Erstfassung | GS 93, 161 |
+| 10.12.2001 | 01.08.2002 | § 5 | totalrevidiert | - |
+| 10.12.2001 | 01.08.2002 | § 7 | totalrevidiert | - |
+| 31.10.2005 | 01.08.2006 | § 3 Abs. 1, b) | geändert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.06.1994 | 01.08.1994 | Erstfassung | GS 93, 161 |
+| § 3 Abs. 1, b) | 31.10.2005 | 01.08.2006 | geändert | - |
+| § 5 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
+| § 7 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
+
+[^1]: BGS 414.111.
+[^2]: BGS 414.241.
+[^3]: GS nicht publiziert; (BGS 414.151.2).
+[^4]: GS 89, 513 (BGS 414.151.3).
