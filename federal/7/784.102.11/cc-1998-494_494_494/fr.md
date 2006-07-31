@@ -4,8 +4,8 @@ sr: "784.102.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/494_494_494"
 title: "Ordonnance de l'Office fédéral de la communication du 9 décembre 1997 sur la gestion des fréquences et les concessions de radiocommunication"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20060101-fr-pdf-a.pdf"
+version: "2006-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/494_494_494/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-494_494_494-20060801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 décembre 1997 (Etat le 29 novembre 2005)
+du 9 décembre 1997 (Etat le 18 juillet 2006)
 
 L’Office fédéral de la communication,
 vu les art. 3, al. 2, 8, al. 2, 11, 22, 25, 33, 36, al. 2, et 37, al. 1, de l’ordonnance
@@ -62,7 +62,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 15 déc. 1998, en vigueu
 4
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 5
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 3 juillet 2006 (RO 2006 2917).
 
 1
 
@@ -86,7 +86,7 @@ En principe au-delà de 1 GHz:
 26.957 – 27.283 MHz
 40.660 – 40.700 MHz
 433.05 – 434.79 MHz
-446.00 – 446.10 MHz
+446.00 – 446.20 MHz
 863
 – 865 MHz
 868
@@ -108,7 +108,7 @@ En principe au-delà de 1 GHz:
 10 mW ERP
 10 mW ERP
 10 mW ERP
-500 mW EIRP
+500 mW ERP
 10 mW ERP
 500 mW ERP
 10 mW EIRP
@@ -166,7 +166,7 @@ Gestion des fréquences et concessions de radiocommunications O de l’OFCOM
 784.102.11
 
 g.8 les installations de radiocommunication exploitées exclusivement dans des
-cuves fermées et utilisant la bande de fréquences 24.05–27 GHz;
+cuves fermées et utilisant les bandes de fréquences prévues à cet effet;
 h.9 les installations d’identification par fréquence radio, conformément au
 tableau ci-dessous:
 Gamme de fréquences
@@ -194,8 +194,12 @@ l.13 les installations de microphones sans fil destinées à être portées cont
 corps et dont la puissance apparente rayonnée n’excède pas 50 mW EIRP
 dans la bande de fréquences 1785–1800 MHz;
 m.14 les installations de radiocommunication à courte portée utilisées dans la
-gamme de fréquences 863–870 MHz avec les puissances correspondantes.
-2 Les installations au sens de l’art. 8, al. 1, let. d, OGC sont:15
+gamme de fréquences 863–870 MHz avec les puissances correspondantes;
+n.15 les installations de radiocommunication à courte portée destinées à des systèmes d’alarme sociale utilisées dans la gamme de fréquences 169.400–
+169.8125 MHz avec les puissances correspondantes.
+2 Les installations au sens de l’art. 8, al. 1, let. d, OGC sont:16
+
+a.
 
 8
 9
@@ -206,19 +210,13 @@ gamme de fréquences 863–870 MHz avec les puissances correspondantes.
 13
 14
 15
-
-a.
+16
 
 les installations réceptrices de radiocommunication utilisées exclusivement
 pour la réception de signaux émis par des stations de radiophare et par des
 satellites d’aide à la navigation;
-
-b.
-
-les installations réceptrices de radiocommunication utilisées exclusivement
-pour la réception d’émissions du service mobile aéronautique sur des fréquences situées entre 108 et 137 MHz;
-
 Introduite par le ch. I de l’O de l’OFCOM du 20 janv. 2005 (RO 2005 687).
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 3 juillet 2006 (RO 2006 2917).
 Introduite par le ch. I de l’O de l’OFCOM du 7 sept. 2005 (RO 2005 4629).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 21 nov. 2005, en vigueur
 depuis le 1er janv. 2006 (RO 2005 5143).
@@ -228,6 +226,7 @@ Introduite par le ch. I de l’O de l’OFCOM du 7 sept. 2005 (RO 2005 4629).
 Introduite par le ch. I de l’O de l’OFCOM du 7 sept. 2005 (RO 2005 4629).
 Introduite par le ch. I de l’O de l’OFCOM du 21 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5143).
+Introduite par le ch. I de l’O de l’OFCOM du 3 juillet 2006 (RO 2006 2917).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 
 3
@@ -235,6 +234,11 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 21
 784.102.11
 
 Télécommunications
+
+b.
+
+les installations réceptrices de radiocommunication utilisées exclusivement
+pour la réception d’émissions du service mobile aéronautique sur des fréquences situées entre 108 et 137 MHz;
 
 c.
 
@@ -278,7 +282,7 @@ c.
 
 d.
 
-1645.5–1646.5 MHz.16
+1645.5–1646.5 MHz.17
 
 Art. 3
 
@@ -294,7 +298,7 @@ Section 2
 
 Concessions de radiocommunication à usage professionnel
 
-Art. 417
+Art. 418
 
 Certificats exigés pour l’utilisation d’installations de
 radiocommunication à bord d’un navire, d’un bateau naviguant
@@ -302,11 +306,8 @@ sur le Rhin ou d’un aéronef
 
 1 Toute personne qui veut utiliser, à bord d’un navire, une installation de radiocom-
 
-munication soumise aux dispositions de la Convention internationale du 1er novembre 1974 pour la sauvegarde de la vie humaine en mer18 (SOLAS; Safety of Life at
-Sea), doit être titulaire de l’un des certificats de capacité suivants, établi selon le
-règlement international des radiocommunications du 21 décembre 195919:
+munication soumise aux dispositions de la Convention internationale du 1er novembre 1974 pour la sauvegarde de la vie humaine en mer19 (SOLAS; Safety of Life at
 
-16
 17
 18
 19
@@ -316,12 +317,13 @@ règlement international des radiocommunications du 21 décembre 195919:
 Introduit par le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
 RS 0.747.363.33
-RS 0.784.403
 
 Gestion des fréquences et concessions de radiocommunications O de l’OFCOM
 
 784.102.11
 
+Sea), doit être titulaire de l’un des certificats de capacité suivants, établi selon le
+règlement international des radiocommunications du 21 décembre 195920:
 a.
 
 le certificat d’électronicien en radiocommunications de 1re classe;
@@ -337,7 +339,7 @@ Certificate);
 
 d.
 
-le certificat restreint d’opérateur en radiocommunications (Restricted Operators Certificate).20
+le certificat restreint d’opérateur en radiocommunications (Restricted Operators Certificate).21
 
 2 Toute personne qui veut utiliser une installation de radiocommunication pour le
 
@@ -356,7 +358,7 @@ Certificate);
 c.
 
 le certificat restreint d’opérateur pour la navigation de plaisance (Short
-Range Certificate).21
+Range Certificate).22
 
 3 Toute personne qui veut utiliser une installation de radiocommunication sur une
 
@@ -379,7 +381,7 @@ le certificat général de radiotéléphoniste du service maritime mobile;
 
 d.
 
-le certificat restreint de radiotéléphoniste du service maritime mobile (valable à bord d’un yacht).22
+le certificat restreint de radiotéléphoniste du service maritime mobile (valable à bord d’un yacht).23
 
 4 Toute personne qui veut utiliser une installation radiotéléphonique à bord d’un
 bateau naviguant sur le Rhin doit être titulaire de l’un des certificats de capacité suivants:
@@ -397,48 +399,48 @@ un des certificats mentionnés aux al. 1, 2 ou 3;
 b.
 
 le certificat de radiotéléphoniste OUC établi par la Convention régionale sur
-les radiocommunications de la navigation intérieure23;
+les radiocommunications de la navigation intérieure24;
 
-c.
-
-le certificat de radiotéléphoniste rhénan, établi selon l’ancien arrangement
-régional relatif au service radiotéléphonique rhénan24.
+RS 0.784.403
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 Non publiée au RO.
-Non publié au RO.
 
 5
 
 784.102.11
+c.
 
 Télécommunications
 
+le certificat de radiotéléphoniste rhénan, établi selon l’ancien arrangement
+régional relatif au service radiotéléphonique rhénan25.
+
 5 Les conditions régissant l’obtention des certificats de capacité mentionnés à l’al. 2,
 
-let. b et c, à l’al. 3, let. d, et à l’al. 4, let. b, sont fixées au chapitre 3.25
+let. b et c, à l’al. 3, let. d, et à l’al. 4, let. b, sont fixées au chapitre 3.26
 6 L’Office fédéral de l’aviation civile (OFAC) détermine les certificats de capacité
 
 nécessaires pour utiliser des installations de radiocommunications aériennes. Il est
 compétent pour reconnaître les certificats de radiocommunications aériennes.
-Art. 526
+Art. 527
 
 Utilisation des installations de radiocommunication mobiles
-aéronautiques, maritimes ou rhénanes27
+aéronautiques, maritimes ou rhénanes28
 
 1 L’utilisation d’installations de radiocommunication à bord d’un navire est régie par
 
-le règlement international des radiocommunications du 21 décembre 195928.
+le règlement international des radiocommunications du 21 décembre 195929.
 2 L’utilisation d’installations de radiocommunication à bord d’un bateau naviguant
 
 sur le Rhin est régie par le règlement international des radiocommunications,
-l’arrangement régional relatif aux radiocommunications de la navigation intérieure29
-et le manuel des radiocommunications de la navigation intérieure30.
+l’arrangement régional relatif aux radiocommunications de la navigation intérieure30
+et le manuel des radiocommunications de la navigation intérieure31.
 3 L’utilisation d’installations de radiocommunication aériennes est régie par le
 règlement international des radiocommunications, les prescriptions de l’Organisation
-de l’aviation civile internationale (OACI)31 et la Publication suisse d’information
-aéronautique (AIP)32.
+de l’aviation civile internationale (OACI)32 et la Publication suisse d’information
+aéronautique (AIP)33.
 
 Art. 6
 
@@ -462,9 +464,11 @@ accompagner chaque appel. Si, au cours d’un exercice, un organisme perturbe le
 30
 31
 32
+33
 
 6
 
+Non publié au RO.
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 nov. 2001 (RO 2001 3392).
@@ -482,7 +486,7 @@ Section 3
 
 Concessions de radioamateurs
 
-Art. 733
+Art. 734
 
 Bandes de fréquences
 
@@ -524,7 +528,7 @@ c
 d
 e
 
-33
+34
 
 2,300 – 2,308 GHzc
 2,308 – 2,312 GHzb
@@ -666,7 +670,7 @@ Gestion des fréquences et concessions de radiocommunications O de l’OFCOM
 3 Le concessionnaire qui exploite son installation de radiocommunication dans la
 
 Principauté de Liechtenstein doit faire précéder son indicatif d’appel de l’adjonction
-«HB0/» (HB zéro barre oblique).34
+«HB0/» (HB zéro barre oblique).35
 
 Section 4
 Concessions d’essai d’installations de
@@ -688,7 +692,7 @@ les ingénieurs EPF, HES ou ETS diplômés en électrotechnique;
 b.
 
 les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la
-Fondation des registres suisses des ingénieurs, des architectes et des techniciens35;
+Fondation des registres suisses des ingénieurs, des architectes et des techniciens36;
 
 c.
 
@@ -698,7 +702,7 @@ les physiciens diplômés d’une université suisse.
 
 fédéral de la communication (office) peut, selon les cas, reconnaître
 comme chefs techniques des personnes ayant acquis une formation équivalente o au
-bénéfice de qualifications adaptées aux essais à effectuer.36
+bénéfice de qualifications adaptées aux essais à effectuer.37
 
 Section 5
 
@@ -711,7 +715,7 @@ Bandes de fréquences
 1 Les radiocommunications à usage général disposent des fréquences de la bande des
 
 27 MHz.
-2 ...37
+2 ...38
 
 Art. 11
 
@@ -720,13 +724,13 @@ Utilisation des installations de radiocommunication
 1 Dans la bande des 27 MHz, le concessionnaire peut utiliser une installation de
 
 radiocommunication dotée en série d’une prise pour une antenne externe, avec une
-antenne quelconque prévue pour la bande de fréquences en question.38
+antenne quelconque prévue pour la bande de fréquences en question.39
 
-34
 35
 36
 37
 38
+39
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
 Fondation des registres suisses des ingénieurs, des architectes et des techniciens,
@@ -741,7 +745,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 avril 2000 (RO 2000 1
 
 Télécommunications
 
-2 ...39
+2 ...40
 3 Il n’a pas le droit d’utiliser un appareil permettant d’augmenter la puissance de
 
 rayonnement de l’antenne.
@@ -751,7 +755,7 @@ tre de la musique ou des programmes radiophoniques.
 5 Lorsqu’une installation de radiocommunication est mise en place ou exploitée, le
 
 concessionnaire et les tiers autorisés en vertu de l’art. 19 OGC doivent se munir de
-l’acte de concession ou d’une attestation délivrée par l’autorité concédante.40
+l’acte de concession ou d’une attestation délivrée par l’autorité concédante.41
 
 Chapitre 3
 Section 1
@@ -759,7 +763,7 @@ Section 1
 Examens des opérateurs en radiocommunications
 Dispositions générales
 
-Art. 1241
+Art. 1242
 
 Catégories de certificats
 
@@ -797,7 +801,7 @@ au sens de l’art. 12, al. 1, let. a à d, une photo d’identité.
 2 Les attestations nécessaires doivent être jointes à une demande de dispense par-
 
 tielle des examens.
-Art. 1442
+Art. 1443
 
 Conditions d’admission
 
@@ -805,10 +809,10 @@ Conditions d’admission
 2 L’âge minimum requis pour s’inscrire à l’examen en vue d’obtenir le certificat de
 
 radiotéléphoniste OUC de la navigation intérieure est fixé à quinze ans.
-39
 40
 41
 42
+43
 
 10
 
@@ -831,7 +835,7 @@ Organisation des examens
 3 Les appareils ou les simulateurs nécessaires au déroulement des examens pratiques
 
 du certificat de capacité au sens de l’art. 12, al. 1, let. b et c, sont fournis par le candidat. Le type des appareils ou des simulateurs est indiqué avec exactitude lors de
-l’inscription.43
+l’inscription.44
 4 Les examens ne sont pas publics.
 
 Art. 16
@@ -865,7 +869,7 @@ Art. 19
 Certificat de capacité
 
 Celui qui a réussi l’examen reçoit un certificat de capacité.
-Art. 2044
+Art. 2045
 
 Perception des émoluments
 
@@ -878,10 +882,10 @@ l’examen.
 base, à moins qu’ils ne se désistent par écrit au plus tard 8 jours avant l’examen.
 3 Les candidats qui sont exclus de l’examen ou qui le quittent prématurément n’ont
 
-pas droit au remboursement des émoluments.45
-43
+pas droit au remboursement des émoluments.46
 44
 45
+46
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
@@ -893,17 +897,17 @@ Introduit par le ch. I de l’O de l’OFCOM du 7 nov. 2001 (RO 2001 3392).
 
 Télécommunications
 
-Section 246 ...
+Section 247 ...
 Art. 21
 
 Section 3
 Certificat restreint d’opérateur pour la navigation de plaisance
-(Short Range Certificate)47
+(Short Range Certificate)48
 Art. 22
 
 Examen pratique
 
-1 L’examen dure 30 minutes.48 Le candidat doit y faire la preuve de connaissances
+1 L’examen dure 30 minutes.49 Le candidat doit y faire la preuve de connaissances
 
 approfondies dans l’utilisation:
 a.
@@ -921,7 +925,7 @@ des sous-systèmes SMDSM suivants:
 2. balises radio de détresse maritime EPIRBs (Emergency Position Identification Radio Beacons),
 3. transpondeur radar de recherche et de sauvetage SART (Search and
 Rescue Transponder);
-4.49 installations de radiocommunication par satellite.
+4.50 installations de radiocommunication par satellite.
 
 2 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspon-
 
@@ -935,18 +939,18 @@ Examen théorique
 L’examen comprend des travaux écrits dans les branches suivantes:
 a.
 
-46
 47
 48
 49
 50
 51
 52
+53
 
 12
 
-règlements et dispositions (durée 30 minutes):50
-1.51 les dispositions fondamentales du règlement international des radiocommunications du 21 décembre 195952, y compris les annexes et les
+règlements et dispositions (durée 30 minutes):51
+1.52 les dispositions fondamentales du règlement international des radiocommunications du 21 décembre 195953, y compris les annexes et les
 décisions, en particulier les prescriptions relatives à la radiotéléphonie à
 bord de navires et les nouvelles dispositions concernant le système
 mondial de détresse et de sécurité en mer (SMDSM),
@@ -968,7 +972,7 @@ Gestion des fréquences et concessions de radiocommunications O de l’OFCOM
 784.102.11
 
 les dispositions de la Convention internationale du 1er novembre 1974
-pour la sauvegarde de la vie humaine en mer SOLAS53, pour autant
+pour la sauvegarde de la vie humaine en mer SOLAS54, pour autant
 qu’elles concernent les radiocommunications,
 les dispositions de l’OGC et de la présente ordonnance,
 d’autres dispositions relatives à l’échange général de messages;
@@ -981,7 +985,7 @@ SMDSM,
 2. mesures de recherche et de sauvetage SAR (Search and Rescue),
 3. procédure d’appel et gestion des communications en radiotéléphonie
 sur OUC au moyen d’un contrôleur DSC,
-4. ... 54;
+4. ... 55;
 
 c.
 
@@ -1003,8 +1007,8 @@ Les titulaires du certificat restreint de radiotéléphoniste du service maritim
 
 Section 4
 Certificat général d’opérateur pour la navigation de plaisance
-(Long Range Certificate)55
-Art. 2556
+(Long Range Certificate)56
+Art. 2557
 
 Examen pratique
 
@@ -1012,10 +1016,10 @@ Examen pratique
 
 approfondies dans les domaines suivants:
 
-53
 54
 55
 56
+57
 
 RS 0.747.363.33
 Abrogé par le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
@@ -1052,28 +1056,28 @@ par satellite.
 dant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
 de faire connaître leur appréciation quant au candidat; s’il existe une divergence
 dans l’appréciation, seule celle de l’instance examinatrice est déterminante.
-Art. 2657
+Art. 2658
 
 Examen théorique
 
 L’examen comprend des travaux écrits dans les branches suivantes:
 
-57
 58
 59
+60
 
 14
 
 a.
 
 règlements et dispositions (durée 30 minutes):
-1. les dispositions fondamentales du règlement international des radiocommunications du 21 décembre 195958, y compris les annexes et les
+1. les dispositions fondamentales du règlement international des radiocommunications du 21 décembre 195959, y compris les annexes et les
 décisions, en particulier les prescriptions relatives à la radiotéléphonie à
 bord de navires et les nouvelles dispositions concernant le système
 mondial de détresse et de sécurité en mer (SMDSM),
 2. les dispositions de la Convention internationale du 1er novembre 1974
 pour la sauvegarde de la vie humaine en mer (SOLAS; Safety of Life at
-Sea)59, pour autant qu’elles concernent les radiocommunications,
+Sea)60, pour autant qu’elles concernent les radiocommunications,
 3. les dispositions de l’OGC et de la présente ordonnance,
 4. d’autres dispositions relatives à l’échange général de messages;
 
@@ -1115,7 +1119,7 @@ Dispense de certaines disciplines d’examen
 Les titulaires du certificat restreint de radiotéléphoniste du service maritime mobile
 (valable à bord de yachts) ne sont pas tenus de passer l’examen dans la branche
 «Règlements et dispositions» au sens de l’art. 26, let. a.
-Art. 2860
+Art. 2861
 
 Examen complémentaire
 
@@ -1147,15 +1151,15 @@ le service maritime mobile par satellite.
 2bis Les titulaires du certificat restreint d’opérateur pour la navigation de plaisance
 
 (Short Range Certificate) doivent seulement passer l’examen complémentaire prévu
-à l’al. 2 et l’examen prévu à l’art. 26, let. b.61
+à l’al. 2 et l’examen prévu à l’art. 26, let. b.62
 3 A condition que l’examen ait lieu dans le cadre d’un cours de formation correspon-
 
 dant, les instructeurs peuvent être invités à assister à l’examen. Ils ont la possibilité
 de faire connaître leur appréciation quant au candidat; s’il existe une divergence
 dans l’appréciation, seule celle de l’instance examinatrice est déterminante.
 
-60
 61
+62
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 6 déc. 2000 (RO 2000 3021).
 Introduit par le ch. I de l’O de l’OFCOM du 20 juin 2002 (RO 2002 2122).
@@ -1169,14 +1173,14 @@ Télécommunications
 Section 5
 Certificat de radiotéléphoniste OUC pour les radiocommunications
 de la navigation intérieure
-Art. 2962
+Art. 2963
 
 Examen
 
 1 L’examen se fait par écrit et dure 50 minutes.
 2 La matière de l’examen est le Guide de radiotéléphonie pour la navigation inté-
 
-rieure (y compris les annexes)63 publié par la Commission du Danube et la Commission centrale de la navigation rhénane et porte essentiellement sur les domaines suivants:
+rieure (y compris les annexes)64 publié par la Commission du Danube et la Commission centrale de la navigation rhénane et porte essentiellement sur les domaines suivants:
 a.
 
 connaissances de base et signes fondamentaux de la navigation intérieure,
@@ -1190,23 +1194,23 @@ c.
 déroulement d’une conversation radio, y compris en cas de détresse,
 d’urgence et de sécurité.
 
-Art. 3064
+Art. 3065
 
 Section 6
 Certificat de capacité pour radioamateur et certificat de
-radioamateur novice65
-Art. 3166
+radioamateur novice66
+Art. 3167
 
 Examen
 
 1 L’examen comprend des travaux écrits dans les disciplines suivantes:
 
-62
 63
 64
 65
 66
 67
+68
 
 16
 
@@ -1215,7 +1219,7 @@ a.
 prescriptions concernant les communications de radioamateurs (durée
 20 minutes):
 1. le règlement international des radiocommunications du 21 décembre
-195967;
+195968;
 2. l’OGC;
 3. la présente ordonnance;
 
@@ -1327,7 +1331,7 @@ s’ajoutent des calculs simples à effectuer dans cette discipline (durée 75 m
 
 cat de capacité pour radioamateur doivent réussir l’examen dans la discipline «Principes fondamentaux de l’électrotechnique et de la radiotechnique» au sens de
 l’art. 31, let. b.
-Art. 32 et 3368
+Art. 32 et 3369
 Art. 34
 
 Dispense partielle de l’examen
@@ -1347,7 +1351,7 @@ les physiciens diplômés d’une université suisse;
 c.
 
 les ingénieurs-électriciens qui sont inscrits dans le registre A ou B de la
-Fondation des registres suisses des ingénieurs, des architectes et des techniciens69;
+Fondation des registres suisses des ingénieurs, des architectes et des techniciens70;
 
 d.
 
@@ -1362,16 +1366,16 @@ f.
 les électroniciens en audio et vidéo qui ont réussi l’examen professionnel
 supérieur;
 
-g.70 les titulaires du certificat général d’opérateur en radiocommunications du
+g.71 les titulaires du certificat général d’opérateur en radiocommunications du
 service mobile maritime;
-h.71 les titulaires du certificat de radiotélégraphiste du service aéronautique.
-2 et 3 ...72
+h.72 les titulaires du certificat de radiotélégraphiste du service aéronautique.
+2 et 3 ...73
 
-68
 69
 70
 71
 72
+73
 
 18
 
@@ -1399,14 +1403,14 @@ La présente ordonnance entre en vigueur le 1er janvier 1998.
 
 Télécommunications
 
-Annexe73
+Annexe74
 (art. 1)
 
-Plan national d’attribution des fréquences74
-
-73
+Plan national d’attribution des fréquences75
 
 74
+
+75
 
 20
 
