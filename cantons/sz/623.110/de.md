@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/84909/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/84911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf"
 ---
@@ -33,9 +33,8 @@ a) Aufzählung
 
 An den kantonalen Mittelschulen können folgende Schultypen geführt werden:
 a) Maturitätsschule (Gymnasium)
-b) Seminar für Lehrpersonen der Primarstufe
-c) Handelsmittelschule
-d) Diplommittelschule
+b) Handelsmittelschule
+c) Diplommittelschule
 §2
 
 5
@@ -45,10 +44,11 @@ der Lektionen
 
 1
 
-Der Regierungsrat legt die Schultypen in den einzelnen kantonalen Mittelschulen und das Fächerangebot (Grundlagen-, Schwerpunkt- und Ergänzungsfächer) an den Maturitätsschulen gemäss Maturitätsanerkennungsreglement
-(MAR) fest. Er bestimmt auf Antrag der Schulleitung die Zahl der Klassen und
-legt bei den Maturitätsschulen, den Handels- und Diplommittelschulen die zur
-Verfügung stehenden Lektionen pro Klasse fest.
+Der Regierungsrat legt die Schultypen in den einzelnen kantonalen Mittelschulen und das Fächerangebot (Grundlagen-, Schwerpunkt- und Ergänzungs-fächer)
+an den Maturitätsschulen gemäss Maturitätsanerkennungsreglement (MAR) fest.
+Er bestimmt auf Antrag der Schulleitung die Zahl der Klassen und legt bei den
+Maturitätsschulen, den Handels- und Diplommittelschulen die zur Verfügung
+stehenden Lektionen pro Klasse fest.
 2
 Er verteilt die einzelnen Schultypen sowie das Fächerangebot gemäss MAR
 unter Berücksichtigung einer rationellen Schulführung so, dass den einzelnen
@@ -78,7 +78,7 @@ Die Handelsmittelschule vermittelt berufliches Wissen und Können, verbunden
 mit einer guten Allgemeinbildung. Sie hat den Anforderungen des Bundesgesetzes über die Berufsbildung zu entsprechen.
 2
 Der Eintritt in die Handelsmittelschule erfolgt aus der Sekundarstufe I.
-SRSZ 1.2.2004
+SRSZ 1.2.2007
 
 1
 
@@ -87,19 +87,6 @@ SRSZ 1.2.2004
 
 8
 
-e) Lehrerseminar
-
-1
-
-Das Lehrerseminar dient der Ausbildung und Fortbildung von Primarlehrern. Es
-vermittelt eine qualifizierte Allgemeinbildung, eine zeitoffene pädagogischpraktische Grundausbildung und eröffnet Erfahrungen in der Berufs- und Wirtschaftswelt.
-2
-Die ersten vier Jahre der Ausbildung erfolgen am Unterseminar, das vorwiegend der Allgemeinbildung dient und zu einem kantonalen Abschlusszeugnis
-führt. Das Unterseminar kann vom Oberseminar getrennt geführt werden.
-3
-Weitere zwei Jahre (4 Semester) der Lehrergrundausbildung erfolgen am Oberseminar in Rickenbach. Sie dienen vorwiegend der theoretischen und praktischen Berufsausbildung.
-4
-Der Eintritt ins Lehrerseminar erfolgt aus der Sekundarstufe I.
 § 5a
 
 9
@@ -146,10 +133,6 @@ c) Kompetenzen
 
 Soweit sich die Obliegenheiten des Rektors und weiterer Angestellter nicht aus
 dieser Verordnung und den Vollziehungsvorschriften des Regierungsrates ergeben, müssen sie vom Schulrat in einem Reglement umschrieben werden.
-
-2
-
-623.110
 § 10
 
 13
@@ -175,6 +158,9 @@ Ausführungsbestimmungen massgebend.
 
 18
 
+2
+
+623.110
 § 15
 
 6. Schüler
@@ -218,11 +204,7 @@ oder das Tagesinternat eine Hausordnung.
 Jede kantonale Mittelschule führt im Rahmen der Vorschriften über den Finanzhaushalt des Kantons eine eigene Rechnung.
 2
 Voranschlag und Rechnung sind mit dem Staatsvoranschlag bzw. der Staatsrechnung dem Kantonsrat zu unterbreiten.
-SRSZ 1.2.2004
 
-3
-
-623.110
 II. Private Mittelschulen
 § 19
 
@@ -241,14 +223,12 @@ Er erteilt die Anerkennung, wenn die Schule den vom Erziehungsrat zu genehmigend
 
 2. Schultypen
 
-1
-
-Ausser den für die kantonalen Mittelschulen in § 1 vorgesehenen Schultypen
-können an privaten Mittelschulen folgende weitere Typen anerkannt werden:
-a) Kindergärtnerinnenseminar
-b) Hauswirtschafts- und Arbeitslehrerinnenseminar
-2
 Die privaten Mittelschulen können ein Untergymnasium führen.
+SRSZ 1.2.2007
+
+3
+
+623.110
 § 21
 
 22
@@ -285,29 +265,22 @@ Schuljahr.
 Dieser Beitrag entspricht dem Landesindex der Konsumentenpreise von 104.1
 Punkten im August 1998 und wird jährlich der Teuerung angepasst.
 § 23
-1
 
 24
 
 c) Schulgeld
+
+1
 
 Die privaten Mittelschulen, die Beiträge nach § 22 beziehen, können für die
 Schüler ein Schulgeld erheben und für den Besuch des Internates oder Tagesinternates Rechnung stellen.
 2
 Im Kanton Schwyz wohnhafte Schüler dürfen nicht höher belastet werden als
 ausserkantonale Schüler.
-4
-
-623.110
 § 24
 
 25
 
-d) Seminarien
-
-Der Regierungsrat kann den privaten Lehrerinnenseminarien in Ingenbohl und
-Menzingen Beiträge für Schülerinnen, die im Kanton Schwyz wohnhaft sind,
-ausrichten und mit den Schulträgern besondere Vereinbarungen über den Besuch des Seminars durch Schwyzer Schülerinnen treffen.
 § 24a
 
 26
@@ -316,17 +289,19 @@ ausrichten und mit den Schulträgern besondere Vereinbarungen über den Besuch d
 
 Die Bezirke können die Untergymnasien mit Beiträgen unterstützen.
 § 25
+1
 
 27
 
 5. Schuldauer
 
-1
-
 An den privaten Mittelschulen ist die Schuldauer für die anerkannten Schultypen gleich wie jene der von den kantonalen Mittelschulen geführten Typen.
 2
 Die Schuldauer der übrigen anerkannten Schultypen regelt der Erziehungsrat
 im Einvernehmen mit den Trägern der privaten Mittelschulen.
+4
+
+623.110
 § 26
 
 28
@@ -337,7 +312,6 @@ Die privaten Mittelschulen haben für den Eintritt in die anerkannten Schultypen
 den Schülern aus dem Kanton Schwyz die gleichen Eintrittsmöglichkeiten zu
 gewähren, wie sie für die kantonalen Mittelschulen vorgesehen sind (§ 3 Abs. 2;
 § 4 Abs. 2; § 5 Abs. 4 und § 5a Abs. 2).
-
 III. Gemeinsame Bestimmungen
 § 27
 
@@ -363,11 +337,6 @@ Schultypen Lehrpläne oder genehmigt deren Schulkonzepte.
 Der Erziehungsrat erlässt im Rahmen des Bundesrechts oder gestützt auf die
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 (Diplomvereinbarung) für die einzelnen Mittelschultypen die Prüfungsreglemente.
-SRSZ 1.2.2004
-
-5
-
-623.110
 § 30
 
 4. Aufnahme und Promotionsordnung
@@ -395,6 +364,11 @@ des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung 
 interkantonalen Trägerschaften vorsehen.
 2
 
+SRSZ 1.2.2007
+
+5
+
+623.110
 § 32
 
 2. Erziehungsrat
@@ -413,6 +387,7 @@ Er begutachtet die Entwürfe der vom Regierungsrat zu erlassenden Vorschriften u
 5
 Beschlüsse des Erziehungsrates, die für den Kanton neue Ausgaben zur Folge
 haben, sind dem Regierungsrat zur Genehmigung vorzulegen.
+
 § 33
 
 33
@@ -426,27 +401,26 @@ des Erziehungsrates vor und vollzieht sie.
 2
 Es entscheidet in den in dieser Verordnung oder in den Vollzugsvorschriften
 genannten Fällen selbständig.
+
 § 34
-1
 
 4. Schulrat
+
+1
 
 Für die kantonalen Mittelschulen wählt der Erziehungsrat die erforderlichen
 Schulräte, deren Zusammensetzung und Obliegenheiten der Regierungsrat
 durch Vollzugsvorschriften regelt.
-
-6
-
-623.110
 2
-
 Vereinbarungen über die Vertretung anderer Gemeinwesen oder Institutionen
 bleiben vorbehalten.
 3
 Für die Koordination unter den einzelnen Schulräten sorgt das Erziehungsdepartement.
 
 V. Übergangsbestimmungen
+
 § 34a
+1
 
 35
 
@@ -455,8 +429,6 @@ V. Übergangsbestimmungen
 1. Übergang zur Tertiarisierung der Ausbildung für Lehrkräfte
 der Primar- und der Vorschulstufe
 
-1
-
 Aufnahmen in die kantonalen Unterseminare erfolgen letztmals im Schuljahr
 2000/01. Dies gilt sowohl für kantonale als auch für ausserkantonale Schüler.
 2
@@ -464,6 +436,10 @@ Ab dem Schuljahr 2001/02 findet die Ausbildung für Lehrkräfte der Primarstufe,
 3
 Die ersten Ausbildungsgänge am Standort Kanton Schwyz der Pädagogischen
 Hochschule Zentralschweiz beginnen im Schuljahr 2004/05.
+
+6
+
+623.110
 § 34b
 
 36
@@ -502,17 +478,9 @@ Mittelschulen;
 b) die Verordnung vom 23. April 1971 betreffend die Abschlussprüfungen an
 41
 Mittel- und Fachschulen;
-SRSZ 1.2.2004
-
-7
-
-623.110
-c)
-
-die Verordnung vom 24. Januar 1934 über die Abschlussprüfungen an
+c) die Verordnung vom 24. Januar 1934 über die Abschlussprüfungen an
 42
 Handelsschulen (Handelsdiplom und Handelsmatura).
-
 § 36
 
 2. Inkrafttreten
@@ -530,24 +498,34 @@ Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.
 1
 
 GS 16-275 mit Änderungen vom 30. November 1983 (GS 17-462), vom 25. April 1985 (GS 17542), vom 27. Januar 1993 (GS 18-327), vom 17. März 1999 (GS 19-389), vom 9. Februar
-2000 (GS 19-491), vom 6. Februar 2002 (Abl 2002 297) und vom 16. Oktober 2002 (GesV, Abl
-2002 1817).
+2000 (GS 19-491), vom 12. September 2001 (PHZ-Verordnung, GS 20-169), vom 6. Februar
+2002 (GS 20-209) und vom 16. Oktober 2002 (GesV, GS 20-378).
 2
 SRSZ 623.100.
 3
+
+SRSZ 100.000.
+
 4
+
+Bst. a in der Fassung vom 17. März 1999, Bst. b in der Fassung vom 12. September 2001,
+Bst. c aufgehoben am 12. September 2001, Bst. d (recte c) neu eingefügt am 6. Februar 2002.
+
+SRSZ 1.2.2007
+
+7
+
+623.110
 5
 6
 7
 8
 9
 
-SRSZ 100.000.
-Bst. d neu eingefügt am 6. Februar 2002.
 Abs. 1 Fassung vom 6. Februar 2002 und Abs. 2 Fassung vom 17. März 1999.
 Abs. 1 und 3 Fassung vom 17. März 1999; Abs. 2 Fassung vom 6. Februar 2002.
 Abs. 1 Fassung vom 27. Januar 1993 und Abs. 2 Fassung vom 6. Februar 2002.
-Abs. 1 und 2 in der Fassung vom 25. April 1985; Abs. 4 Fassung vom 6. Februar 2002.
+Aufgehoben am 12. September 2001.
 Neu eingefügt am 6. Februar 2002.
 
 10
@@ -573,8 +551,6 @@ Neu eingefügt am 6. Februar 2002.
 30
 31
 
-8
-
 Fassung vom 6. Februar 2002, bisheriger Abs. 2 wird aufgehoben.
 Aufgehoben am 6. Februar 2002.
 Fassung vom 6. Februar 2002.
@@ -586,11 +562,11 @@ Aufgehoben am 6. Februar 2002.
 Aufgehoben am 6. Februar 2002.
 Abs. 2 aufgehoben am 17. März 1999.
 Abs. 2 in der Fassung vom 17. März 1999.
-Abs. 2 in der Fassung vom 27. Januar 1993.
+Bisheriger Abs. 1 aufgehoben am 12. September 2001.
 Abs. 1 in der Fassung vom 27. Januar 1993.
 Fassung vom 17. März 1999, Abs. 3 aufgehoben.
 Fassung vom 17. März 1999, Abs. 3 und 4 aufgehoben.
-Fassung vom 17. März 1999.
+Aufgehoben am 12. September 2001.
 Neu eingefügt am 27. Januar 1993.
 Randtitel und Abs. 1 in der Fassung vom 27. Januar 1993.
 Fassung vom 6. Februar 2002.
@@ -598,13 +574,13 @@ Bisheriger Abs. 2 in der Fassung vom 6. Februar 2002 aufgehoben.
 Fassung vom 17. März 1999.
 Fassung vom 17. März 1999.
 
-623.110
 32
 
 Abs. 3 in der Fassung vom 30. November 1983 und Abs. 4 in der Fassung vom 16. Oktober
 2002.
-33
 Fassung vom 30. November 1983.
+
+33
 34
 35
 36
@@ -614,6 +590,7 @@ Fassung vom 30. November 1983.
 40
 41
 42
+43
 
 Neu eingefügt am 9. Februar 2000.
 Neu eingefügt am 9. Februar 2000.
@@ -625,15 +602,11 @@ GS 15-23, GS 15-786.
 GS 16-51.
 GS 11-213, 13-505, 14-65 und 150.
 
-43
-
 13. Juli 1973 (GS 16-281); Änderungen vom 25. April 1985 am 1. April 1986 (Abl 1985
 538), vom 27. Januar 1993 am 1. April 1993 (Abl 1993 369), § 22 gemäss Änderung vom 17.
 März 1999 am 1. Januar 1999 und übrige Änderungen vom 17. März 1999 am 1. August 1999
-(Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 6. Februar 2002
-am 1. August 2002 (Abl 2002 594) und vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003
-1514).
+(Abl 1999 746), vom 9. Februar 2000 am 1. April 2000 (Abl 2000 469), vom 12. September
+2001 am 1. August 2006 (Abl 2001 1908), vom 6. Februar 2002 am 1. August 2002 (Abl 2002
+594) und vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514).
 
-SRSZ 1.2.2004
-
-9
+8
