@@ -1,133 +1,146 @@
 ---
 jurisdiction: "SZ"
 number: "611.214"
-title: "Weisungen für die Schulinspektoren an Volksschulen"
+title: "Weisungen für das kantonale Schulcontrolling"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/82397/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/82399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16714"
 format: "pdf-layout"
 ---
 
-# Weisungen für die Schulinspektoren an Volksschulen[^1]
+# Weisungen für das kantonale Schulcontrolling[^1]
 
-(Vom 10. Juli 1974)
+(Vom 1. Februar 2006)
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf § 66 Abs. 4 der Verordnung über die Volksschulen vom 25. Januar 1973,[^2]
+gestützt auf §§ 10 und 58 der Verordnung über die Volksschule vom 19. Oktober 2005,[^2]
 
 beschliesst:
 
-###### § 1 1. Geltungsbereich
+# I. Allgemeines
 
-<sup>1</sup> Diese Instruktion regelt die Organisation des Volksschulinspektorates sowie die Pflichten und Befugnisse der Inspektoren.
+###### § 1 Geltungsbereich
 
-<sup>2</sup> Sie gilt sinngemäss auch für die Fachinspektoren, soweit für diese keine abweichenden Vorschriften erlassen werden.
+Diese Weisungen regeln die Organisation, die Aufgaben und die Befugnisse der kantonalen Schulaufsicht und Schulbeurteilung im Amt für Volksschulen. Sie gelten für die öffentlichen und privaten Volksschulen mit Ausnahme der Sonderschulen.
 
-###### § 2 2. Allgemeine Aufgaben
+###### § 2 Auftrag
 
-<sup>1</sup> Die Schulinspektoren üben nach Massgabe von § 66 der Verordnung die Aufsicht über die Schulen aus und beraten die Schulbehörden und die Lehrer.
+<sup>1</sup> Die Schulaufsicht und die Schulbeurteilung sorgen im Rahmen des kantonalen Schulcontrollings für die Umsetzung und die Erreichung gesetzlicher Vorgaben sowie für die Qualitätssicherung und –entwicklung im System der geleiteten Volksschulen. Dies ist ein zyklisch angelegter Steuerungs-, Entwicklungs- und Kontrollprozess.
 
-<sup>2</sup> Sie stehen unter der Aufsicht des Erziehungsdepartementes.
+<sup>2</sup> Dazu dienen die Beurteilung, Beaufsichtigung und Überwachung der Volksschulen gemäss § 10 der Verordnung über die Volksschule.
 
-<sup>3</sup> Der Erziehungsrat kann sie zu seinen Sitzungen mit beratender Stimme beiziehen.
+<sup>3</sup> Das Amt für Volksschulen erstattet dem Erziehungsrat periodisch Bericht und unterbreitet Vorschläge zur Steuerung und Weiterentwicklung des kantonalen Schulsystems.
 
-###### § 3 3. Wahl, Kreiseinteilung
+###### § 3 Fachstellen
 
-<sup>1</sup> Der Erziehungsrat schlägt dem Regierungsrat die Zahl der Inspektoren vor und unterbreitet ihm Wahlvorschläge.
+<sup>1</sup> Das kantonale Schulcontrolling basiert auf dem Zusammenwirken der Fachstellen Schulaufsicht mit den Inspektorinnen und Inspektoren und der Fachstelle Schulbeurteilung mit den Evaluatorinnen und Evaluatoren.
 
-<sup>2</sup> Über die Abgrenzung und Zuteilung der Inspektoratskreise und die Zuteilung der Schularten an die einzelnen Inspektoren entscheidet der Erziehungsrat selbst.
+<sup>2</sup> Das Amt für Volksschulen sorgt für die Überprüfung und Abgrenzung der Aufgaben.
 
-###### § 4 4. Pflichten der Inspektoren – a) Aufsicht
+# II. Fachstelle Schulaufsicht
 
-<sup>1</sup> Die Schulinspektoren achten auf den Vollzug der Verordnung über die Volksschulen sowie deren Ausführungsvorschriften. Sie beaufsichtigen die Tätigkeit der Lehrer und überwachen jene der Schulräte und der Gesundheitsdienste.
+###### § 4 Organisation
 
-<sup>2</sup> Es obliegen ihnen insbesondere folgende Aufgaben:
+<sup>1</sup> Die Fachstelle Schulaufsicht ist dem Amt für Volksschulen unterstellt und hat eine eigene Leitung.
 
-- a) Sie überwachen die Einhaltung der Schulzeit und die Durchführung des Lehrplans.
-- b) Sie genehmigen die Stundenpläne der Lehrkräfte oder halten diese nötigenfalls zu einer Änderung an.
-- c) Sie beurteilen die Schulführung und die Fähigkeiten der Lehrkräfte und orientieren sich über den Leistungsstand der Schulen.
-- d) Sie achten darauf, dass die Schulanlagen den Vorschriften entsprechen, mit dem nötigen Mobiliar und den Einrichtungen versehen sind und in gutem Zustand erhalten werden.
-- e) Sie kontrollieren die verwendeten Lehrmittel auf ihre Zulässigkeit.
-- f) Sie sorgen dafür, dass Kinder, die dem Unterricht in den Normalklassen nicht zu folgen vermögen oder einer Sonderbehandlung bedürfen, der richtigen Untersuchungsinstanz zugewiesen werden.
-- g) Sie achten darauf, dass die Schule auch ihre erzieherischen Aufgaben erfüllt.
+<sup>2</sup> Die Leitung der Fachstelle ist zuständig für die fachliche, personelle und administrative Führung der Fachstelle.
 
-<sup>3</sup> Die Inspektoren besuchen die Schulen nach ihrem pflichtgemässen Ermessen, jährlich aber mindestens einmal. Sie widmen jenen Schulen besondere Aufmerksamkeit, deren Ergebnisse zu wünschen übrig lassen.
+###### § 5 Zweck und Funktion
 
-<sup>4</sup> Nach den Inspektionen teilen sie den Lehrkräften und nötigenfalls den Schulräten ihre Eindrücke mit und ermahnen Fehlbare zur Pflichterfüllung.
+<sup>1</sup> Die Fachstelle Schulaufsicht sorgt für den Vollzug der Volksschulverordnung und deren Vollzugserlasse.
 
-###### § 5 b) Beratung
+<sup>2</sup> Sie stellt an der Volksschule vergleichbare Schulbedingungen sicher.
 
-<sup>1</sup> Die Inspektoren beraten die Lehrkräfte in pädagogischen, didaktischen und methodischen Fragen.
+<sup>3</sup> Sie ist Anlaufstelle für Schulorganisations- und Unterrichtsfragen.
 
-<sup>2</sup> Sie beraten die örtlichen Schulbehörden.
+###### § 6 Aufgaben – a) Aufsicht und Kontrolle
 
-<sup>3</sup> Bei Schulhausneu- und -umbauten und deren Einrichtungen beraten sie die Schulträger.
+Die Fachstelle Schulaufsicht beaufsichtigt die geleiteten Schulen und nimmt dabei insbesondere folgende Aufgaben wahr:
 
-<sup>4</sup> Sie begutachten vom Erziehungsdepartement zu beurteilende Beschwerdefälle und die ihnen vom Departement vorgelegten andern Geschäfte.
+- - sie überprüft die Einhaltung der gesetzlichen und schulorganisatorischen Vorgaben;
+- - sie beaufsichtigt die pädagogische Führungstätigkeit der Schulleitungen;
+- - sie überwacht die Tätigkeit der Schulräte;
+- - sie überwacht die Einhaltung der Rahmenbedingungen bei der Schulentwicklung;
+- - sie kontrolliert die Umsetzung der Entwicklungshinweise aus Schulevaluationen;
+- - sie beurteilt den Unterricht der hauptverantwortlichen Schulleitungsperson und kann entsprechende Zielvereinbarungen treffen;
+- - sie überwacht die Anordnung und Umsetzung von Massnahmen für Kinder mit besonderen Bedürfnissen;
+- - sie überprüft, ob die Schulanlagen den Bau- und Ausstattungsvorschriften entsprechen.
 
-###### § 6 c) Mitarbeit beim Departement
+###### § 7 b) Unterstützung
 
-<sup>1</sup> Der Erziehungsrat und der Vorsteher des Erziehungsdepartementes können den Inspektoren Einzelaufträge, die zu ihrer Tätigkeit gehören, erteilen und sie bei Fragen der Schulplanung beiziehen.
+<sup>1</sup> Die Fachstelle Schulaufsicht unterstützt Schulbehörden und Schulleitungen in pädagogischen, personellen und organisatorischen Fragen.
 
-<sup>2</sup> Die Inspektoren führen eine Liste von möglichen Praktikumslehrern und Beratern von Junglehrern.
+<sup>2</sup> Sie steht auch Lehrpersonen und Erziehungsberechtigten unter Einhaltung der Zuständigkeiten zur Verfügung.
 
-###### § 7 d) Andere Pflichten
+<sup>3</sup> Sie berät die Schulträger bei Schulhausbauten und –einrichtungen. Sie begutachtet Projekteingaben.
 
-<sup>1</sup> Die Inspektoren suchen bei Streitigkeiten über Schulangelegenheiten zu vermitteln und erstatten erforderlichenfalls dem Erziehungsrat oder dem Erziehungsdepartement über ihre Erhebungen Bericht.
+###### § 8 Befugnisse
 
-<sup>2</sup> Sie bewahren wichtige Korrespondenzen auf.
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Fachstelle Schulaufsicht sind gegenüber Schulleitungen weisungsbefugt.
 
-###### § 8[^3] 5. Befugnisse der Inspektoren
+<sup>2</sup> Sie können die Schulleitungspersonen oder die Lehrerschaft zu Veranstaltungen einberufen.
 
-<sup>1</sup> Die Inspektoren können bei Visitationen jederzeit prüfend in den Unterricht eingreifen.
+<sup>3</sup> Sie erhalten die Schulratsprotokolle zur Einsicht und können die Einberufung einer Schulratssitzung verlangen.
 
-<sup>2</sup> Sie können die Lehrerschaft ihrer Inspektionskreise zur Besprechung allgemeiner oder organisatorischer Schulfragen einberufen.
+<sup>4</sup> Sie informieren den Erziehungsrat oder weitere zuständige Stellen über Missstände an den Schulen.
 
-<sup>3</sup> Die Inspektoren können die Schulratsprotokolle zur Einsicht verlangen. Wenn sie es für nötig finden, können sie die Einberufung einer Schulratssitzung verlangen.
+# III. Fachstelle Schulbeurteilung
 
-<sup>4</sup> Die Inspektoren können Anträge zur Gestaltung der Lehrerfortbildung stellen. Sie sind befugt, im Einvernehmen mit dem Erziehungsdepartement selbst an Fortbildungskursen teilzunehmen.
+###### § 9 Organisation
 
-###### § 9[^4]
+<sup>1</sup> Die Fachstelle Schulbeurteilung ist dem Amt für Volksschulen unterstellt und hat eine eigene Leitung.
 
-###### § 10 7. Inspektoratskommission – a) Bestand
+<sup>2</sup> Die Leitung der Fachstelle ist zuständig für die fachliche, personelle und administrative Führung der Fachstelle.
 
-<sup>1</sup> Der Inspektoratskommission gehören alle haupt- und nebenamtlichen Inspektoren sowie der pädagogische Mitarbeiter des Erziehungsdepartementes an.
+###### § 10 Zweck und Funktion
 
-<sup>2</sup> Zu den Sitzungen sind der pädagogische Mitarbeiter und die Fachinspektoren einzuladen, wenn sie berührende Fragen behandelt werden.
+<sup>1</sup> Die Fachstelle Schulbeurteilung beurteilt die Schul- und Unterrichtsqualität.
 
-<sup>3</sup> Weitere Fachleute können nach Bedarf beigezogen werden.
+<sup>2</sup> Sie verfasst Evaluationsberichte, die den Schulen zur Rechenschaftslegung und Weiterentwicklung dienen.
 
-###### § 11 b) Leitung und Einberufung
+<sup>3</sup> Sie überprüft das Qualitätssystem an den Volksschulen.
 
-<sup>1</sup> Der Erziehungsrat wählt den Präsidenten der Inspektoratskommission.
+###### § 11 Aufgaben – a) Schulevaluation
 
-<sup>2</sup> Die Kommission tagt, so oft der Präsident sie einberuft oder ein Inspektor die Einberufung verlangt.
+<sup>1</sup> Die Fachstelle Schulbeurteilung überprüft und beurteilt periodisch die Schulqualität in allen öffentlichen und privaten Volksschulen. Sie benennt Stärken und Schwächen und gibt Entwicklungshinweise.
 
-###### § 12 c) Aufgaben
+<sup>2</sup> Der Erziehungsrat legt das Verfahren fest.
 
-<sup>1</sup> Die Inspektoratskommission behandelt die ihr vom Erziehungsrat überwiesenen Geschäfte.
+###### § 12 b) Leistungsmessung
 
-<sup>2</sup> Sie begutachtet Änderungen der geltenden Erlasse, der Lehrmittel und nach besonderen Weisungen die Baupläne von Schulhausneu- und umbauten.
+<sup>1</sup> Die Fachstelle Schulbeurteilung ist für die Organisation und die Durchführung der Leistungsmessungen an den Volksschulen zuständig.
 
-<sup>3</sup> Sie verständigt sich über ein gleichmässiges Verfahren bei Inspektionen und Prüfungen und organisiert die Schlussprüfungen an den Volksschulen sowie die Übertrittsprüfungen in die Schulen der Oberstufe.
+<sup>2</sup> Der Erziehungsrat legt das Verfahren fest.
 
-<sup>4</sup> Sie regelt die gegenseitige Stellvertretung der Inspektoren.
+###### § 13 c) Monitoring
 
-<sup>5</sup> Die Kommission erstattet dem Erziehungsrat jährlich einen schriftlichen Bericht über den Stand der Volksschulen.
+<sup>1</sup> Die Fachstelle Schulbeurteilung überwacht das Bildungssystem des Kantons und liefert Steuerungswissen.
 
-###### § 13 8. Inkrafttreten, Veröffentlichung, Aufhebung bisheriger Instruktionen
+<sup>2</sup> Sie bearbeitet und interpretiert dazu die kantonalen Statistiken und die Evaluationsberichte.
 
-<sup>1</sup> Diese Instruktion tritt am 1. August 1974 in Kraft.[^5]
+###### § 14 Befugnisse
 
-<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Die Fachstelle Schulbeurteilung hat Evaluations- und Beurteilungsbefugnis.
 
-<sup>3</sup> Die Instruktion für die Schulinspektoren vom 25. Januar 1937[^6] wird aufgehoben und durch diese neuen Weisungen ersetzt.
+<sup>2</sup> Sie kann Schulleitungen und Lehrpersonen zu Veranstaltungen einberufen.
 
-[^1]: GS 16-500 mit Änderung vom 22. Mai 2003 (Abl 2003 971).
+<sup>3</sup> Sie kann statistische Daten erheben.
+
+<sup>4</sup> Gravierende Qualitätsmängel werden an die zuständigen Stellen gemeldet.
+
+# IV. Schlussbestimmungen
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^3]
+
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulinspektoren an Volksschulen vom 10. Juli 1974[^4] aufgehoben.
+
+<sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+[^1]: GS 21-72.
 [^2]: SRSZ 611.210.
-[^3]: Abs. 3 am 22. Mai 2003 aufgehoben; die bisherigen Abs. 4 und 5 werden zu Abs. 3 und 4.
-[^4]: Aufgehoben am 22. Mai 2003.
-[^5]: Änderung vom 22. Mai 2003 ist am 1. August 2003 in Kraft getreten (Abl 2003 971).
-[^6]: GS 11-445, 13-503.
+[^3]: 1. August 2006 (Abl 2006 1115).
+[^4]: GS 16-500.
