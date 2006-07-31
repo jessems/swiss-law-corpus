@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/101469/de"
+version: "2006-08-01"
+source: "https://www.lexfind.ch/tolv/101475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 20
 3)
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.113
 2
@@ -147,7 +147,7 @@ Technik, Lebenskunde, Bibel)
 Fassung gemäss Änderung vom 1. Mai 1996 (GS 25, 269); in Kraft am 1. Aug. 1996.
 
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.113
 Mathematik
@@ -239,7 +239,7 @@ Deutsch Förderstunde
 Informatik
 Studium
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.113
 § 231)
@@ -327,7 +327,7 @@ Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 20
 2)
 
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.113
 3
@@ -339,7 +339,7 @@ Schüler aus Privatschulen, die die Bedingungen von Abs. 3 nicht erfüllen, werd
 wird für das Bestehen der Prüfung nicht gezählt.
 
 § 291)
-Fachmittelschule/Handelsmittelschule
+Fachmittelschule
 1
 Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule dem höchsten Niveaukurs in Französisch und Mathematik
 zugewiesen sind und im Zeugnis eine Erfahrungsnote von mindestens 5,0
@@ -362,23 +362,61 @@ Bestimmungen der Abs. 1-3.
 5
 Schüler aus Privatschulen, die die Bedingungen von Abs. 4 nicht erfüllen, werden zu den Aufnahmeprüfungen zugelassen, wenn die Schule bestätigt, dass ein gleichwertiges Niveau erreicht worden ist. Die Erfahrungsnote
 wird für das Bestehen der Prüfung nicht gezählt.
-§ 29bis 1)
-Schulisches Brückenangebot
-Für den Übertritt in das Schulische Brückenangebot ist ein Aufnahmeverfahren zu absolvieren. Zugelassen sind Schüler, die die 3. Klasse der
+§ 29bis 2)
+Wirtschaftsmittelschule
+1
+Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule dem höchsten Niveaukurs in Französisch und Mathematik
 1)
+2)
 
 8
 
 Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); in Kraft am 1. Aug. 2005.
+Fassung gemäss Änderung vom 8. Juni 2006 (GS 28, 719); in Kraft am 1. Aug. 2006.
 
 412.113
+zugewiesen sind, können unter folgenden Bedingungen prüfungsfrei übertreten:
+– in die Abteilung Berufsmatura mit einer Erfahrungsnote von 5,00
+– in die Abteilung Handel mit einer Erfahrungsnote von 4,80
+2
+Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule in Französisch und Mathematik dem höchsten Niveaukurs
+zugewiesen sind, werden unter folgenden Bedingungen zur Aufnahmeprüfung zugelassen:
+– in die Abteilung Berufsmatura: mit einer Erfahrungsnote von 4,50
+– in die Abteilung Handel: mit einer Erfahrungsnote von 4,30
+Für das Bestehen der Aufnahmeprüfung wird die Erfahrungsnote mit einem
+Drittel und die Prüfung mit zwei Dritteln gewichtet.
+3
+Schüler, die im ersten Semester der 3. Sekundarklasse einer öffentlichrechtlichen Schule die Erfahrungsnoten gemäss Abs. 2 nicht erreichen oder in
+Französisch oder Mathematik nicht dem höchsten Niveaukurs zugewiesen
+sind, werden zur Aufnahmeprüfung zugelassen, wobei die Erfahrungsnote für
+das Bestehen der Prüfung nicht gezählt wird.
+4
+Für Schüler aus Privatschulen, die in den Fächern Deutsch, Französisch,
+Englisch und Mathematik die Lehrpläne und Lehrmittel des Kantons Zug verwenden und in Französisch und Mathematik Niveaukurse führen, gelten die
+Bestimmungen der Abs. 1–3.
+5
+Schüler aus Privatschulen, die die Bedingungen von Abs. 4 nicht erfüllen, werden zu den Aufnahmeprüfungen zugelassen, wenn die Schule
+bestätigt, dass ein gleichwertiges Niveau erreicht worden ist. Die Erfahrungsnote wird für das Bestehen der Prüfung nicht gezählt.
+§ 29ter 1)
+Schulisches Brückenangebot
+Für den Übertritt in das Schulische Brückenangebot ist ein Aufnahmeverfahren zu absolvieren. Zugelassen sind Schüler, die die 3. Klasse der
 Sekundarstufe I abgeschlossen und keine der Werkschule entsprechende
 heilpädagogische Förderung beansprucht haben.
-§ 301)
+§ 302)
 Anforderungen
 1
 Für das Gymnasium umfasst die Aufnahmeprüfung für Schüler der
 2. Sekundarklasse den Unterrichtsstoff der ersten drei Semester, für Schüler
+Fassung gemäss Änderung vom 13. Juli 2005 (GS 28, 405); Numerierung durch Änderung vom 8. Juni 2006
+(GS 28, 719).
+2)
+Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
+1)
+
+9
+2. A. – 1. 1. 2007 – 0
+
+412.113
 der 3. Sekundarklasse den Unterrichtsstoff der ersten fünf Semester. Die
 Stoffabgrenzung erfolgt durch das Rektorat und das Amt für gemeindliche
 Schulen.
@@ -390,37 +428,23 @@ die Schulkommission geregelt.
 4
 Die Durchführung der Aufnahmeprüfungen ist Sache der einzelnen
 Schule.
-
 6. Abschnitt
 Schlussbestimmungen
 § 31
 Dieses Reglement tritt vorbehältlich der Genehmigung durch den Regierungsrat auf Beginn des Schuljahres 1982/83 in Kraft.
 2
 Gleichzeitig werden alle widersprechenden Vorschriften über die Promotion an der Volksschule, insbesondere die Verordnung III zum Schulgesetz
-über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar 19712)
-in der Fassung vom 13. August 19813), aufgehoben.
+über die Abgabe der Schulzeugnisse in der Volksschule vom 28. Januar 19711)
+in der Fassung vom 13. August 19812), aufgehoben.
 1
 
-§ 324)
+§ 323)
 Übergangsbestimmung
 1
 Das Reglement in der vorliegenden Fassung gilt erstmals für die Schüler
 der 1. Klassen der Sekundarstufe I im Schuljahr 2000/01. Für jene Schüler,
 die sich im Schuljahr 2000/01 in den 2. und 3. Klassen der Sekundarstufe I
 der gemeindlichen Schulen befinden, gelten weiterhin die bisherigen Bestimmungen.
-Fassung gemäss Änderung vom 23. Sept. 2004 (GS 28, 249); in Kraft am 1. Aug. 2004.
-GS 20, 7
-3)
-GS 22, 187
-4)
-Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
-1)
-2)
-
-9
-1. 8. 2005 - 29
-
-412.113
 2
 Für den Wechsel von der Sekundarschule an die Diplommittelschule und
 an die Handelsmittelschule werden die Leistungen in Englisch bei der Berechnung der Erfahrungsnote gemäss § 23 erst ab Schuljahr 2002/03 berücksichtigt.
@@ -428,5 +452,12 @@ an die Handelsmittelschule werden die Leistungen in Englisch bei der Berechnung 
 Für den Wechsel von der Sekundarschule ans Gymnasium werden die
 Leistungen in Englisch bei der Berechnung der Erfahrungsnote gemäss § 23
 für die Schüler der 2. Sekundarklasse ab Schuljahr 2001/02 und für die Schüler der 3. Sekundarklasse ab Schuljahr 2002/03 berücksichtigt.
+
+GS 20, 7
+GS 22, 187
+3)
+Fassung gemäss Änderung vom 18. Aug. 1999 (GS 26, 405); in Kraft am 1. Aug. 2000.
+1)
+2)
 
 10
