@@ -4,14 +4,13 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2005-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20051118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20051118-fr-pdf-a.pdf"
+version: "2006-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20060802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20060802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.172.030.4
+Texte original
 
 Convention
 supprimant l’exigence de la légalisation
@@ -21,10 +20,11 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 21 février 2006)
+(Etat le 15 janvier 2008)
 
 Les Etats signataires de la présente Convention,
-Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des actes publics étrangers,
+Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
+actes publics étrangers,
 Ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
 suivantes:
 Art. 1
@@ -62,7 +62,7 @@ aux documents administratifs ayant trait directement à une opération commercia
 
 RO 1973 347; FF 1971 II 409
 1
-Art. 1 al. 1 de l’AF du 27 avril 1972 (RS 172.030.4)
+Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
 1
 
@@ -94,12 +94,16 @@ Les mentions qui y figurent peuvent également être données dans une deuxième
 mentionné en langue française.
 Art. 5
 L’apostille est délivrée à la requête du signataire ou de tout porteur de l’acte.
-Dûment remplie, elle atteste la véracité de la signature, la qualité en laquelle le signataire de l’acte a agi et, le cas échéant, l’identité du sceau ou timbre dont cet acte
+Dûment remplie, elle atteste la véracité de la signature, la qualité en laquelle le
+signataire de l’acte a agi et, le cas échéant, l’identité du sceau ou timbre dont cet acte
 est revêtu.
 La signature, le sceau ou timbre qui figurent sur l’apostille sont dispensés de toute
 attestation.
 Art. 6
-Chaque Etat contractant désignera les autorités prises ès qualités, auxquelles est attribuée compétence pour délivrer l’apostille prévue à l’art. 3, al. 1.
+Chaque Etat contractant désignera les autorités prises ès qualités, auxquelles est
+attribuée compétence pour délivrer l’apostille prévue à l’art. 3, al. 1.
+Il notifiera cette désignation au Ministère des Affaires Etrangères des Pays-Bas au
+moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclara-
 
 2
 
@@ -107,8 +111,7 @@ Suppression pour les actes publics étrangers
 
 0.172.030.4
 
-Il notifiera cette désignation au Ministère des Affaires Etrangères des Pays-Bas au
-moment du dépôt de son instrument de ratification ou d’adhésion ou de sa déclaration d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
+tion d’extension. Il lui notifiera aussi toute modification dans la désignation de ces
 autorités.
 Art. 7
 Chacune des autorités désignées conformément à l’article 6 doit tenir un registre ou
@@ -160,8 +163,9 @@ La Convention entrera en vigueur, entre l’Etat adhérant et les Etats n’ayan
 d’objection contre l’adhésion, le soixantième jour après l’expiration du délai de six
 mois mentionné à l’alinéa précédent.
 Art. 13
-Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration
-aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra
+déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il
+représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
 Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires
 Etrangères des Pays-Bas.
 Lorsque la déclaration d’extension sera faite par un Etat ayant signé et ratifié la
@@ -174,20 +178,20 @@ La présente Convention aura une durée de cinq ans à partir de la date de son 
 en vigueur conformément à l’art. 11, al. 1, même pour les Etats qui l’auront ratifiée
 ou y auront adhéré postérieurement.
 La Convention sera renouvelée tacitement de cinq en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas.
 Elle pourra se limiter à certains des territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
-
+Art. 15
+Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
+l’art. 10, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
+l’art. 12:
 4
 
 Suppression pour les actes publics étrangers
 
 0.172.030.4
 
-Art. 15
-Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à
-l’art. 10, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de
-l’art. 12:
 a)
 
 les notifications visées à l’art. 6, al. 2;
@@ -255,14 +259,12 @@ est revêtu du sceau/timbre de .................................................
 Attesté
 5.
 
-à ............................................ 6. le ....................................
+à ............................................ 6. le .....................................
 
 7.
 
 par ..........................................................................................
 ................................................................................................
-
-6
 
 8.
 
@@ -274,9 +276,9 @@ Sceau/timbre:
 
 10. Signature:
 
-..............................................
+.............................................. ..............................................
 
-..............................................
+6
 
 0.172.030.4
 
@@ -338,13 +340,13 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-La Chancellerie d’Etat
+Préfecture du district de Lausanne
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat
 
-RO 1973 354, 1982 155, 2003 2401
+RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 
 7
 
@@ -369,7 +371,7 @@ Direction du droit international public (DDIP), Section des traités internation
 
 Suppression pour les actes publics étrangers
 
-Champ d’application le 18 novembre 2005
+Champ d’application le 11 juillet 20073
 Etats parties
 
 Ratification
@@ -377,10 +379,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afrique du Sud
-Albanie a
+Albaniea
 Allemagne
 Andorre
 Antigua-et-Barbuda
@@ -388,7 +388,7 @@ Argentine*
 Arménie
 Australie
 Autriche
-Azerbaïdjan b
+Azerbaïdjanb
 Bahamas
 Barbade
 Bélarus
@@ -399,11 +399,13 @@ Botswana
 Brunéi
 Bulgarie
 Chine
-Hong Kong c
-Macao d
+Hong Kong* c
+Macaod
 Chypre
 Colombie*
+Corée (Sud)
 Croatie
+Danemarke
 Dominique
 El Salvador
 Equateur
@@ -413,12 +415,9 @@ Etats-Unis*
 Fidji
 Finlande
 France
-Comores
+Comoresf
 Guadeloupe
 Guyana (française)
-Iles de Wallis-et-Futuna
-Martinique
-Nouvelle-Calédonie
 
 3 août
 3 septembre
@@ -500,11 +499,13 @@ Nouvelle-Calédonie
 1987
 2001
 
-24 février
+12 juin
 10 décembre
 26 juillet
 27 avril
+25 octobre
 23 avril
+30 octobre
 22 octobre
 14 septembre
 2 juillet
@@ -517,15 +518,14 @@ Nouvelle-Calédonie
 25 novembre
 25 novembre
 25 novembre
-25 novembre
-25 novembre
-25 novembre
 
-1965 A
+1985
 1999
 1972 A
 2000 A
+2006 A
 1993 S
+2006
 2002 S
 1995 A
 2004 A
@@ -538,15 +538,14 @@ Nouvelle-Calédonie
 1964
 1964
 1964
-1964
-1964
-1964
 
-25 avril
+1er juillet
 20 décembre
 30 avril
 30 janvier
+14 juillet
 7 octobre
+29 décembre
 3 novembre
 31 mai
 2 avril
@@ -559,15 +558,14 @@ Nouvelle-Calédonie
 24 janvier
 24 janvier
 24 janvier
-24 janvier
-24 janvier
-24 janvier
 
-1965
+1997
 1999
 1973
 2001
+2007
 1991
+2006
 1978
 1996
 2005
@@ -580,33 +578,48 @@ Nouvelle-Calédonie
 1965
 1965
 1965
-1965
-1965
-1965
+
+3
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
 9
 
 0.172.030.4
 
+Légalisation
+
 Etats parties
 
-Nouvelles Hébrides e
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Iles de Wallis-et-Futuna
+Martinique
+Nouvelle-Calédonie
+Nouvelles Hébridesf
 (condominium
 franco-britannique)
 Polynésie française
 Réunion
 Saint-Pierre-et-Miquelon
 Territoire de la Côte
-française des Somalis
-(aussi territoire français
-des Afars et des Issas ou
-Djibouti)
+française des Somalis (aussi
+territoire français des Afars et
+des Issas ou Djibouti)
+Géorgie* g
 Grèce
 Grenade
 Honduras
 Hongrie*
 Iles Cook
 Iles Marshall
-Inde f
+Indeh
 Irlande
 Islande
 Israël
@@ -615,7 +628,7 @@ Japon
 Kazakhstan
 Lesotho
 Lettonie
-Libéria g
+Libériai
 Liechtenstein
 Lituanie
 Luxembourg
@@ -624,25 +637,28 @@ Malawi
 Malte
 Maurice
 Mexique
+Moldova j
 Monaco
+Monténégro
 Namibie
 Nioué
 Norvège
-Nouvelle-Zélande*
-Panama
-Pays-Bas
-Antilles néerlandaises
-Aruba
-10
 
-Légalisation
+25 novembre
+25 novembre
+25 novembre
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+1964
+1964
+1964
 
-Entrée en vigueur
+24 janvier
+24 janvier
+24 janvier
+
+1965
+1965
+1965
 
 17 décembre
 25 novembre
@@ -665,6 +681,7 @@ Entrée en vigueur
 1965
 
 25 novembre
+21 août
 19 mars
 17 juillet
 20 janvier
@@ -689,17 +706,15 @@ Entrée en vigueur
 12 juin
 20 décembre
 1er décembre
+19 juin
 24 avril
+30 janvier
 25 avril
 10 juin
 30 mai
-7 février
-30 octobre
-9 août
-1er mars
-1er mars
 
 1964
+2006 A
 1985
 2001 A
 2004 A
@@ -724,17 +739,15 @@ Entrée en vigueur
 1967 A
 1968 S
 1994 A
+2006 A
 2002 A
+2007 S
 2000 A
 1998 A
 1983
-2001 A
-1990 A
-1965
-1967 A
-1967 A
 
 24 janvier
+14 mai
 18 mai
 7 avril
 30 septembre
@@ -759,17 +772,15 @@ Entrée en vigueur
 3 mars
 12 mars
 14 août
+16 mars
 1er novembre
+3 juin
 30 janvier
 2 mars
 29 juillet
-22 novembre
-4 août
-8 octobre
-30 avril
-30 avril
 
 1965
+2007
 1985
 2002
 2004
@@ -794,15 +805,16 @@ Entrée en vigueur
 1968
 1968
 1995
+2007
 2002
+2006
 2001
 1999
 1983
-2001
-1991
-1965
-1967
-1967
+
+10
+
+Entrée en vigueur
 
 0.172.030.4
 
@@ -817,6 +829,11 @@ succession (S)
 
 Entrée en vigueur
 
+Nouvelle-Zélande*
+Panama
+Pays-Bas
+Antilles néerlandaises
+Aruba
 Pologne
 Portugal
 Territoires portugais
@@ -825,22 +842,22 @@ Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltar h
+Gibraltark
 Guernesey
-Guyane britannique e
+Guyane britanniquef
 Ile de Man
 Iles Cayman
 Iles Falkland
-Iles Gilbert et Ellice e
-Iles Salomon britanniques e
+Iles Gilbert et Ellicef
+Iles Salomon britanniquesf
 Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
 Montserrat
-Nouvelles-Hébrides e
+Nouvelles-Hébridesf
 (condominium
 franco-britannique)
-Rhodésie du Sud e
+Rhodésie du Sudf
 Sainte-Hélène et
 dépendances (Ascension
 et Tristan da Cunha)
@@ -853,15 +870,15 @@ Saint-Vincent-et-les
 Grenadines
 Sainte-Lucie
 Samoa
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovaquie
-Slovénie
-Suède
-Suisse
-Suriname
-Swaziland
 
+7 février
+30 octobre
+9 août
+1er mars
+1er mars
 17 novembre
 6 décembre
 22 octobre
@@ -883,6 +900,11 @@ Swaziland
 21 août
 24 février
 
+2001 A
+1990 A
+1965
+1967 A
+1967 A
 2004 A
 1968
 1969 A
@@ -904,6 +926,11 @@ Swaziland
 1964 A
 1965 A
 
+22 novembre
+4 août
+8 octobre
+30 avril
+30 avril
 14 août
 4 février
 21 décembre
@@ -925,6 +952,11 @@ Swaziland
 24 janvier
 25 avril
 
+2001
+1991
+1965
+1967
+1967
 2005
 1969
 1969
@@ -992,11 +1024,6 @@ Swaziland
 26 avril
 9 juin
 6 juin
-8 juin
-2 mars
-10 janvier
-11 novembre
-17 juillet
 
 2002 S
 2001 A
@@ -1004,35 +1031,20 @@ Swaziland
 2001 S
 1978 A
 2001 A
-1992 S
-1999
-1973
-1976 S
-1978 S
 
 25 avril
 7 avril
 13 septembre
-27 avril
+24 janvier
 31 mars
 18 février
-25 juin
-1er mai
-11 mars
-25 novembre
-6 septembre
 
 1965
 2002
 1999
-1992
+1965
 1979
 2002
-1991
-1999
-1973
-1975
-1968
 11
 
 0.172.030.4
@@ -1046,12 +1058,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Suède
+Suisse
+Suriname
+Swaziland
 Tonga
 Trinité-et-Tobago
 Turquie
-Ukraine i
+Ukraine l
 Venezuela
 
+8 juin
+2 mars
+10 janvier
+11 novembre
+17 juillet
 28 octobre
 28 octobre
 31 juillet
@@ -1067,28 +1089,47 @@ c
 d
 
 e
-
 f
+
 g
 h
 i
+
+j
+k
+l
 
 12
 
 Entrée en vigueur
 
+1992 S
+1999
+1973
+1976 S
+1978 S
 1971 S
 1999 A
 1985
 2003 A
 1998 A
 
+25 juin
+1er mai
+11 mars
+25 novembre
+6 septembre
 4 juin
 14 juillet
 29 septembre
 22 décembre
 16 mars
 
+1991
+1999
+1973
+1975
+1968
 1970
 2000
 1985
@@ -1098,30 +1139,32 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
 la Grèce et l’Italie.
 L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne et les Pays-Bas.
-Jusqu'au 30 juin 1997, la convention était applicable à Hong Kong sur la base d'une
-déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
-les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
-populaire de Chine demeurent applicables à la RAS.
-En vertu d'une déclaration de la République populaire de Chine du 10 déc. 1999, la
+Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur
+la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985,
+la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+En vertu d’une déclaration de la République populaire de Chine du 10 déc. 1999, la
 Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir
 du 20 déc. 1999.
+La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
 Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
 vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
 République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
 Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement
 Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues
-la République de Vanuatu (30 juillet 1980); la Rhodésie du Sud est devenue la République du Zimbabwe (18 avril 1980).
+la République de Vanuatu (30 juillet 1980); la Rhodésie du Sud est devenue la
+République du Zimbabwe (18 avril 1980).
+L’adhésion de la Géorgie n’a pas été acceptée par l’Allemagne et la Grèce.
 L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
 la Finlande et les Pays-Bas.
 L’adhésion du Libéria n’a pas été acceptée par l’Allemagne, la Belgique et les
 Etats-Unis.
+L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
 L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
 L’adhésion de l’Ukraine n’a pas été acceptée par l’Allemagne.

@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2005-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20051118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20051118-it-pdf-a.pdf"
+version: "2006-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20060802/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20060802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973
 Entrata in vigore per la Svizzera l’11 marzo 1973
 
-(Stato 21 febbraio 2006)
+(Stato 15 gennaio 2008)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi di sopprimere la legalizzazione diplomatica o consolare degli atti pubblici
@@ -58,21 +58,19 @@ b)
 
 ai documenti amministrativi concernenti direttamente un operazione commerciale o doganale.
 
-Art. 2
-Ciascuno Stato contraente dispensa dalla legalizzazione gli atti cui si applica la presente Convenzione e che devono essere prodotti sul proprio territorio. La legalizzaRU 1973 349; FF 1971 II 163
+RU 1973 349; FF 1971 II 163
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 del DF del 27 apr. 1972 (RS 172.030.4).
+Art. 1 cpv. 1 del DF del 27 apr. 1972 (RU 1973 348).
 
 1
 
-0.172.030.4
-
 Legalizzazioni
 
-zione, giusta la presente Convenzione, concerne solo la formalità secondo la quale
+Art. 2
+Ciascuno Stato contraente dispensa dalla legalizzazione gli atti cui si applica la presente Convenzione e che devono essere prodotti sul proprio territorio. La legalizzazione, giusta la presente Convenzione, concerne solo la formalità secondo la quale
 gli agenti diplomatici o consolari del paese, sul cui territorio l’atto deve essere prodotto, attestano la veracità della firma, il titolo per il quale il firmatario ha agito e,
 ove occorra, l’autenticità del sigillo o del bollo onde l’atto è rivestito.
 Art. 3
@@ -102,8 +100,6 @@ momento del deposito del suo strumento di ratifica o d’adesione o della sua di
 2
 
 Abolizione degli atti pubblici esteri
-
-0.172.030.4
 
 Art. 7
 Ciascuna autorità designata giusta l’articolo 6 è obbligata a tenere un registro o uno
@@ -144,14 +140,13 @@ Ogni Stato non indicato dall’articolo lo potrà aderire alla presente Convenzi
 dopo la sua entrata in vigore in virtù dell’articolo 11 capoverso 1; lo strumento
 d’adesione dovrà essere depositato presso il Ministero degli Affari Esteri dei Paesi
 Bassi.
-Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non
-l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’arti3
 
-0.172.030.4
+3
 
 Legalizzazioni
 
-colo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli
+Nondimeno l’adesione avrà effetto solo rispetto agli Stati contraenti che non
+l’avranno impugnata entro sei mesi dalla ricezione della notifica prevista nell’articolo 15 lettera d). Una tale impugnazione dovrà essere notificata al Ministero degli
 Affari Esteri dei Paesi Bassi. La Convenzione entrerà in vigore, tra lo Stato aderente
 e gli Stati che non avranno impugnato l’adesione, il sessantesimo giorno dopo lo
 scadere dei sei mesi menzionati nel capoverso precedente.
@@ -208,8 +203,6 @@ f)
 
 le disdette di cui all’articolo 14 capoverso 3.
 
-0.172.030.4
-
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aia, il 5 ottobre 1961 in francese ed inglese, il testo francese essendo
 poziore per le divergenze, in un solo esemplare che sarà depositato presso gli archivi
@@ -220,8 +213,6 @@ al Liechtenstein e alla Turchia.
 (Seguono le firme)
 
 5
-
-0.172.030.4
 
 Legalizzazioni
 
@@ -259,8 +250,6 @@ in .......................................... 6. il ............................
 da ............................................................................................
 ................................................................................................
 
-6
-
 8.
 
 col numero .............................
@@ -271,11 +260,9 @@ Sigillo/bollo
 
 10. Firma
 
-..............................................
+.............................................. ..............................................
 
-..............................................
-
-0.172.030.4
+6
 
 Abolizione degli atti pubblici esteri
 
@@ -334,18 +321,15 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-La Chancellerie d’Etat
+Préfecture du district de Lausanne
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat
 
-RU 1973 349, 1982 154, 2003 2401
-AS 1973 356, 1982 155, 2003 2401
+RU 1973 349, 1982 154, 2003 2401, 2008 85, 2009 1657
 
 7
-
-0.172.030.4
 
 Legalizzazioni
 
@@ -357,16 +341,14 @@ Elenco delle autorità estere competenti a postillare giusta l’articolo
 8
 
 L’elenco delle autorità estere non è pubblicato nella RU. Gli elenchi in francese e inglese
-si possono consultare sul Sito Internet della Conferenza dell’Aja:
+si possono consultare sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna (RU 2006 619).
 
-0.172.030.4
-
 Abolizione degli atti pubblici esteri
 
-Campo d'applicazione il 18 novembre 2005
+Campo d’applicazione l’11 giugno 20074
 Stati partecipanti
 
 Ratifica
@@ -374,16 +356,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Albaniaa
+Albania a
 Andorra
 Antigua e Barbuda
 Argentina*
 Armenia
 Australia
 Austria
-Azerbaigianb
+Azerbaigian b
 Bahamas
 Barbados
 Belarus
@@ -393,12 +373,15 @@ Bosnia e Erzegovina
 Botswana
 Brunei
 Bulgaria
+Ceca Repubblica
 Cina
-Hong Kongc
-Macaod
+Hong Kong c *
+Macao d
 Cipro
 Colombia*
+Corea (Sud)
 Croazia
+Danimarca e
 Dominica
 Ecuador
 El Salvador
@@ -406,15 +389,12 @@ Estonia
 Figi
 Finlandia
 Francia
-Comoree
+Comore f
 Guadalupa
 Guayana francese
 Isole Wallis e Futuna
 Martinica
 Nuova Caledonia
-Nuove Ebridi (Condominio
-franco-britannico)e
-Polinesia francese
 
 3 settembre
 15 aprile
@@ -433,6 +413,7 @@ Polinesia francese
 16 settembre
 23 febbraio
 1° agosto
+23 giugno
 
 2003 A
 1996 A
@@ -451,6 +432,7 @@ Polinesia francese
 1968 S
 1987 A
 2000 A
+1998 A
 
 9 maggio
 2004
@@ -481,12 +463,16 @@ Polinesia francese
 3 dicembre 1987
 29 aprile
 2001
+16 marzo
+1999
 
-24 febbraio
+12 giugno
 10 dicembre
 26 luglio
 27 aprile
+25 ottobre
 23 aprile
+30 ottobre
 22 ottobre
 2 luglio
 14 settembre
@@ -501,11 +487,13 @@ Polinesia francese
 25 novembre
 25 novembre
 
-1965 A
+1985
 1999
 1972 A
 2000 A
+2006 A
 1993 S
+2006
 2002 S
 2004 A
 1995 A
@@ -520,11 +508,13 @@ Polinesia francese
 1964
 1964
 
-25 aprile
+1° luglio
 20 dicembre
 30 aprile
 30 gennaio
+14 luglio
 7 ottobre
+29 dicembre
 3 novembre
 2 aprile
 31 maggio
@@ -539,11 +529,17 @@ Polinesia francese
 24 gennaio
 24 gennaio
 
-1965
+4
+
+Entrata in vigore
+
+1997
 1999
 1973
 2001
+2007
 1991
+2006
 1978
 2005
 1996
@@ -558,43 +554,31 @@ Polinesia francese
 1965
 1965
 
-17 dicembre
-25 novembre
-
-1965 A
-1964
-
-15 febbraio
-24 gennaio
-
-1966
-1965
+Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 9
-
-0.172.030.4
 
 Legalizzazioni
 
 Stati partecipanti
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
+Nuove Ebridi (Condominio
+franco-britannico) f
+Polinesia francese
 Riunione
 St. Pierre e Miquelon
 Territori della Costa francese
 dei Somali (anche territori
 francesi degli Afari e degli
 Issa o Gibuti)
+Georgia* g
 Germania
 Giappone
 Grecia
 Grenada
 Honduras
-Indiaf
+India h
 Irlanda
 Islanda
 Isole Cook
@@ -604,7 +588,7 @@ Italia
 Kazakstan
 Lesotho
 Lettonia
-Liberiag
+Liberia i
 Liechtenstein
 Lituania
 Lussemburgo
@@ -613,7 +597,9 @@ Malawi
 Malta
 Maurizio
 Messico
+Moldova j
 Monaco
+Montenegro
 Namibia
 Niue
 Norvegia
@@ -621,21 +607,37 @@ Nuova Zelanda*
 Paesi Bassi
 Antille olandesi
 Aruba
-Panama
-Polonia
-Portogallo
-Territori portoghesi
+10
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+17 dicembre
 25 novembre
 25 novembre
+25 novembre
 
+1965 A
 1964
 1964
+1964
 
+15 febbraio
 24 gennaio
 24 gennaio
+24 gennaio
+
+1966
+1965
+1965
+1965
 
 25 novembre
+21 agosto
 15 dicembre
 28 maggio
 19 marzo
@@ -660,7 +662,9 @@ Territori portoghesi
 12 giugno
 20 dicembre
 1° dicembre
+19 giugno
 24 aprile
+30 gennaio
 25 aprile
 10 giugno
 30 maggio
@@ -668,12 +672,9 @@ Territori portoghesi
 9 agosto
 1° marzo
 1° marzo
-30 ottobre
-17 novembre
-6 dicembre
-22 ottobre
 
 1964
+2006 A
 1965
 1970
 1985
@@ -698,7 +699,9 @@ Territori portoghesi
 1967 A
 1968 S
 1994 A
+2006 A
 2002 A
+2007 S
 2000 A
 1998 A
 1983
@@ -706,13 +709,11 @@ Territori portoghesi
 1965
 1967 A
 1967 A
-1990 A
-2004 A
-1968
-1969 A
 
 24 gennaio
 1965
+14 maggio
+2007
 13 febbraio
 1966
 27 luglio
@@ -756,7 +757,11 @@ Territori portoghesi
 1968
 14 agosto
 1995
+16 marzo
+2007
 1° novembre 2002
+3 giugno
+2006
 30 gennaio
 2001
 2 marzo
@@ -770,22 +775,6 @@ Territori portoghesi
 1967
 30 aprile
 1967
-4 agosto
-1991
-14 agosto
-2005
-4 febbraio
-1969
-21 dicembre 1969
-
-10
-
-Entrata in vigore
-
-1965
-1965
-
-0.172.030.4
 
 Abolizione degli atti pubblici esteri
 
@@ -796,89 +785,77 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Regno Unito
-21 agosto
-Anguilla
-24 febbraio
-Bermuda
-24 febbraio
-Gibilterrah
-24 febbraio
-Guernesey
-21 agosto
-Guiana britannicae
-24 febbraio
-Isola di Man
-21 agosto
-Isole Caimane
-24 febbraio
-Isole Falkland
-24 febbraio
-Isole Gilbert e Ellice (Tuvalu)e 24 febbraio
-Isole Salomone britannichee
-24 febbraio
-Isole Turche e Caicos
-24 febbraio
-Isole Vergini britanniche
-24 febbraio
-Jersey
-21 agosto
-Montserrat
-24 febbraio
-Nuove Ebridi (Condominio
-franco-britannico)e
-24 febbraio
-Rodesia del Sude
-24 febbraio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-24 febbraio
-Terra antartica britannica
-24 febbraio
-Repubblica Ceca
-23 giugno
-Romania
-7 giugno
-Russia
-4 settembre
-Saint Kitts e Nevis
-26 febbraio
-Saint Lucia
-5 dicembre
-Saint Vincent e Grenadine
-2 maggio
-Samoa
-18 gennaio
-San Marino
-26 maggio
-Seicelle
-9 giugno
-Serbia e Montenegro
-26 aprile
-Slovacchia
-6 giugno
-Slovenia
-8 giugno
-Spagna
-27 luglio
-Stati Uniti*
-24 dicembre
-Sudafrica
-3 agosto
-Suriname
-11 novembre
-Svezia
-2 marzo
-Svizzera
-10 gennaio
-Swaziland
-17 luglio
-Tonga
-28 ottobre
-Trinidad e Tobago
-28 ottobre
-
 Entrata in vigore
 
+Panama
+Polonia
+Portogallo
+Territori portoghesi
+Regno Unito
+Anguilla
+Bermuda
+Gibilterra k
+Guernesey
+Guiana britannica f
+Isola di Man
+Isole Caimane
+Isole Falkland
+Isole Gilbert e Ellice (Tuvalu) f
+Isole Salomone britanniche f
+Isole Turche e Caicos
+Isole Vergini britanniche
+Jersey
+Montserrat
+Nuove Ebridi (Condominio
+franco-britannico) f
+Rodesia del Sud f
+Sant’Elena e dipendenze
+(Ascension e Tristan da
+Cunha)
+Terra antartica britannica
+Romania
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino
+Seicelle
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Stati Uniti*
+Sudafrica
+Suriname
+Svezia
+Svizzera
+Swaziland
+
+30 ottobre
+17 novembre
+6 dicembre
+22 ottobre
+21 agosto
+24 febbraio
+24 febbraio
+24 febbraio
+21 agosto
+24 febbraio
+21 agosto
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+21 agosto
+24 febbraio
+
+1990 A
+2004 A
+1968
+1969 A
 1964
 1965 A
 1965 A
@@ -895,6 +872,10 @@ Entrata in vigore
 1964 A
 1965 A
 
+4 agosto
+14 agosto
+4 febbraio
+21 dicembre
 24 gennaio
 25 aprile
 25 aprile
@@ -911,6 +892,10 @@ Entrata in vigore
 24 gennaio
 25 aprile
 
+1991
+2005
+1969
+1969
 1965
 1965
 1965
@@ -926,6 +911,9 @@ Entrata in vigore
 1965
 1965
 1965
+
+24 febbraio
+24 febbraio
 
 1965 A
 1965 A
@@ -936,9 +924,29 @@ Entrata in vigore
 1965
 1965
 
+24 febbraio
+24 febbraio
+7 giugno
+4 settembre
+26 febbraio
+5 dicembre
+2 maggio
+18 gennaio
+26 maggio
+9 giugno
+26 aprile
+6 giugno
+8 giugno
+27 luglio
+24 dicembre
+3 agosto
+11 novembre
+2 marzo
+10 gennaio
+17 luglio
+
 1965 A
 1965 A
-1998 A
 2000 A
 1991 A
 1994 A
@@ -957,12 +965,9 @@ Entrata in vigore
 1999
 1973
 1978 S
-1971 S
-1999 A
 
 25 aprile
 25 aprile
-16 marzo
 16 marzo
 31 maggio
 14 dicembre
@@ -971,7 +976,7 @@ Entrata in vigore
 13 settembre
 13 febbraio
 31 marzo
-27 aprile
+24 gennaio
 18 febbraio
 25 giugno
 25 settembre
@@ -981,12 +986,9 @@ Entrata in vigore
 1° maggio
 11 marzo
 6 settembre
-4 giugno
-14 luglio
 
 1965
 1965
-1999
 2001
 1992
 1994
@@ -995,7 +997,7 @@ Entrata in vigore
 1999
 1995
 1979
-1992
+1965
 2002
 1991
 1978
@@ -1005,12 +1007,7 @@ Entrata in vigore
 1999
 1973
 1968
-1970
-2000
-
 11
-
-0.172.030.4
 
 Legalizzazioni
 
@@ -1021,11 +1018,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tonga
+Trinidad e Tobago
 Turchia
-Ucrainai
+Ucraina l
 Ungheria*
-Venezuela
+Venezuela*
 
+28 ottobre
+28 ottobre
 31 luglio
 2 aprile
 18 aprile
@@ -1040,53 +1041,70 @@ c
 d
 
 e
-
 f
+
 g
 h
 i
+j
+k
+l
 
 12
 
 Entrata in vigore
 
+1971 S
+1999 A
 1985
 2003 A
 1972 A
 1998 A
 
+4 giugno
+14 luglio
 29 settembre
 22 dicembre
 18 gennaio
 16 marzo
 
+1970
+2000
 1985
 2003
 1973
 1999
 
-Riserve e dichiarazioni
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
 possono consultare sul sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 L’adesione dell’Albania non è stata accettata dalla Germania, dal Belgio, dalla Spagna,
 dalla Grecia e dall’Italia.
 L’adesione dell’Azerbaigian non è stata accettata dalla Germania e dai Paesi Bassi.
-Sino al 30 giu. 1997 la Conv. era applicabile anche a Hong Kong sulla base di una dichiarazione de estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù
-della dichiarazione sino-britannica del 19 dic. 1984, gli accordi applicabili a Hong Kong
-prima della retrocessione alla Cina rimangono applicabili alla RAS
-In base a una dichiarazione della Repubblica Popolare Cinese del 10 dic. 1999, la
-Convenzione è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS)
-di Macao.
-Questo paese é diventato indipendente. Nessuna dichiarazione é stata fatta sul mantenimento in vigore della Convenzione. Data dell'indipendenza: la Guyana britannica é
-diventa la Repubblica di Guyana (26 mag. 1966); le Isole Salomone britanniche sono
+Sino al 30 giu. 1997 la Conv. era applicabile anche a Hong Kong sulla base di una
+dichiarazione de estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
+divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
+In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli accordi applicabili a
+Hong Kong prima della retrocessione alla Cina rimangono applicabili alla RAS.
+Dal 4 feb. 1969 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 10 dic. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
+La Conv. non si applica alle Isole Faeröer né alla Groenlandia.
+Questo paese é diventato indipendente. Nessuna dichiarazione é stata fatta sul
+mantenimento in vigore della Convenzione. Data dell’indipendenza: la Guyana britannica
+é diventa la Repubblica di Guyana (26 mag. 1966); le Isole Salomone britanniche sono
 diventata le Isole Salomone (7 lug. 1978); le Isole Gilbert ed Ellice sono diventate
 Kiribati (12 lug. 1979), rispettivamente Tuvalu (1° ott. 1978); le Nuove Ebridi sono
 diventate Repubblica di Vanuatu (30 lug. 1980); la Rhodesia del Sud é diventata la
 Repubblica dello Zimbabwe (18 apr. 1980).
+L’adesione della Moldova non è stata accettata dalla Germania.
 L’adesione dell’India non è stata accettata dalla Germania, dal Belgio, dalla Spagna,
 dalla Finlandia e dai Paesi Bassi.
-L’adesione della Liberia non è stata accettata dalla Germania, dal Belgio e dagli Stati
-Uniti.
+La Germania, il Belgio e gli Stati Uniti non hanno accettato l’adesione della Liberia.
+L’adesione della Georgia non è stata accettata dalla Germania né dalla Grecia.
 L’adesione di Gibilterra non è stata accettata dalla Spagna.
-L’adesione dell’Ukraina non è stata accettata dalla Germania
+L’adesione dell’Ukraina non è stata accettata dalla Germania.

@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2005-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20051118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20051118-de-pdf-a.pdf"
+version: "2006-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20060802/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20060802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973
 In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 21. Februar 2006)
+(Stand am 25. Januar 2009)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, ausländische öffentliche Urkunden von der diplomatischen
@@ -64,7 +64,7 @@ AS 1973 348; BBl 1971 II 405
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Art. 1 Abs. 1 des BB vom 27. April 1972 (SR 172.030.4)
+Art. 1 Abs. 1 des BB vom 27. April 1972 (AS 1973 347)
 
 1
 
@@ -93,8 +93,8 @@ Die in Artikel 3 Absatz 1 vorgesehene Apostille wird auf der Urkunde selbst oder
 einem Anhang angebracht; sie muss dem Muster entsprechen, das diesem Übereinkommen als Anlage beigefügt ist.
 Die Apostille kann jedoch in der Amtssprache der Behörde, die sie ausstellt, abgefasst
 werden. Der vorgedruckte Text des Musters kann auch in einer zweiten Sprache
-wiedergegeben werden. Die Überschrift «Apostille (Convention de La Haye du 5
-octobre 1961)» muss in französischer Sprache abgefasst sein.
+wiedergegeben werden. Die Überschrift «Apostille (Convention de La Haye du
+5 octobre 1961)» muss in französischer Sprache abgefasst sein.
 Art. 5
 Die Apostille wird auf Antrag des Unterzeichners oder des jeweiligen Inhabers der
 Urkunde ausgestellt.
@@ -291,13 +291,10 @@ unter Nr. .................................
 
 Siegel/Stempel:
 
+................................................................................................
 10. Unterschrift:
 
-..............................................
-
-..............................................
-
-................................................................................................
+.............................................. ..............................................
 
 6
 
@@ -362,13 +359,13 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-La Chancellerie d’Etat
+Préfecture du district de Lausanne
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
-La Chancellerie d’Etat
+Le Département des Institutions
 La Chancellerie d’Etat (Die Staatskanzlei)
 
-AS 1973 356, 1982 155, 2003 2401
+AS 1973 356, 1982 155, 2003 2401, 2008 85, 2009 1657
 
 7
 
@@ -385,16 +382,14 @@ des Übereinkommens auszustellen3
 8
 
 Die Übersicht über die ausländischen Behörden wird in der AS nicht veröffentlicht.
-Die französische und englische Übersicht kann auf der Internet-Seite der Haager
-Konferenz: http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die französische und englische Übersicht kann auf der Internetseite der Haager
+Konferenz: http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 0.172.030.4
 
 Befreiung ausländischer öffentlicher Urkunden
 
-Geltungsbereich am 18. November 2005
+Geltungsbereich am 11. Juni 20074
 Vertragsstaaten
 
 Ratifikation
@@ -402,102 +397,76 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Albaniena
-3. September 2003 B
+Inkrafttreten
+
+Albanien*
 Andorra
+Antigua und Barbuda
+Argentinien*
+Armenien
+Aserbaidschan*
+Australien
+Bahamas
+Barbados
+Belarus
+Belgien
+Belize
+Bosnien und Herzegowina
+Botsuana
+Brunei
+Bulgarien
+China
+Hongkong*
+Macau*
+Cook-Inseln
+Dänemark*
+Deutschland
+Dominica
+Ecuador
+El Salvador
+Estland
+Fidschi
+Finnland
+Frankreich
+Französisch Guyana
+Französisch Polynesien
+Guadeloupe
+Komoren*
+Martinique
+Neue Hebriden (Kondominium
+Frankreichs und des
+Vereinigten Königreichs)*
+Neukaledonien
+Réunion
+
+3. September 2003 B
 15. April
 1996 B
-Antigua und Barbuda
 17. Mai
 1985 N
-Argentinien*
 8. Mai
 1987 B
-Armenien
 19. November 1993 B
 13. Mai
 2004 B
-Aserbaidschanb
-Australien
 11. Juli
 1994 B
-Bahamas
 10. Mai
 1976 N
-Barbados
 30. August
 1995 N
-Belarus
 16. Juni
 1992 N
-Belgien
 11. Dezember 1975
-Belize
 17. Juli
 1992 B
-Bosnien und Herzegowina
 1. Oktober
 1993 N
-Botsuana
 16. September 1968 N
-Brunei
 23. Februar
 1987 B
-Bulgarien
 1. August
 2000 B
-China
-Hong Kongc
-24. Februar
-1965 B
-Macaud
-10. Dezember 1999
-Cook-Inseln
-13. Juli
-2004 B
-Deutschland
-15. Dezember 1965
-Dominica
-22. Oktober
-2002 N
-Ecuador
-2. Juli
-2004 B
-El Salvador
-14. September 1995 B
-Estland
-11. Dezember 2000 B
-Fidschi
-29. März
-1971 N
-Finnland
-27. Juni
-1985
-Frankreich
-25. November 1964
-Französisch Guyana
-25. November 1964
-Französisch Polynesien
-25. November 1964
-Guadeloupe
-25. November 1964
-Komoren
-25. November 1964
-Martinique
-25. November 1964
-Neue Hebriden (Kondominium
-Frankreichs und des Vereinigten Königreichs)e
-17. Dezember 1965 B
-Neukaledonien
-25. November 1964
-Réunion
-25. November 1964
-St. Pierre und Miquelon
-25. November 1964
-Territorium Französische Somaliküste (auch Französisches
-25. November 1964
-
-Inkrafttreten
 
 9. Mai
 2004
@@ -526,11 +495,38 @@ Inkrafttreten
 3. Dezember 1987
 29. April
 2001
-25. April
-1965
+
+12. Juni
+1985
+10. Dezember 1999
+13. Juli
+2004 B
+30. Oktober
+2006
+15. Dezember 1965
+22. Oktober
+2002 N
+2. Juli
+2004 B
+14. September 1995 B
+11. Dezember 2000 B
+29. März
+1971 N
+27. Juni
+1985
+25. November 1964
+25. November 1964
+25. November 1964
+25. November 1964
+25. November 1964
+25. November 1964
+
+1. Juli
+1997
 20. Dezember 1999
 30. April
 2005
+29. Dezember 2006
 13. Februar
 1966
 3. November 1978
@@ -555,153 +551,162 @@ Inkrafttreten
 1965
 24. Januar
 1965
+
+17. Dezember 1965 B
+25. November 1964
+25. November 1964
+
 15. Februar
 24. Januar
 24. Januar
-24. Januar
+
+4
 
 1966
 1965
 1965
-1965
 
-24. Januar
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
-1965
 9
 
 0.172.030.4
 
-Vertragsstaaten
-
 Beglaubigung
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Afar- und Issa-Territorium oder
+Inkrafttreten
+
+St. Pierre und Miquelon
+Territorium Französische
+Somaliküste (auch
+Französisches Afar- und
+Issa-Territorium oder
 Dschibuti)
 Wallis und Futuna
-25. November 1964
+Georgien*
 Grenada
+Griechenland
+Honduras
+Indien*
+Irland
+Island
+Israel
+Italien
+Japan
+Kasachstan
+Kolumbien*
+Korea (Süd-)
+Kroatien
+Lesotho
+Lettland
+Liberia*
+Liechtenstein
+Litauen
+Luxemburg
+Malawi
+Malta
+Marshallinseln
+Mauritius
+Mazedonien
+Mexiko
+Moldau*
+Monaco
+Montenegro
+Namibia
+Neuseeland*
+Niederlande
+Aruba
+Niederländische Antillen
+Niue
+Norwegen
+Österreich
+
+25. November 1964
+
+24. Januar
+
+25. November 1964
+25. November 1964
+21. August
+2006 B
 17. Juli
 2001 B
-Griechenland
 19. März
 1985
-Honduras
 20. Januar
 2004 B
-Indienf
 26. Oktober
 2004 B
-Irland
 8. Januar
 1999
-Island
 28. September 2004
-Israel
 11. November 1977 B
-Italien
 13. Dezember 1977
-Japan
 28. Mai
 1970
-Kasachstan
 5. April
 2000 B
-Kolumbien*
 27. April
 2000 B
-Kroatien
+25. Oktober
+2006 B
 23. April
 1993 N
-Lesotho
 24. April
 1972 N
-Lettland
 11. Mai
 1995 B
-Liberiag
 24. Mai
 1995 B
-Liechtenstein
 19. Juli
 1972
-Litauen
 5. November 1996 B
-Luxemburg
 4. April
 1979
-Malawi
 24. Februar
 1967 B
-Malta
 12. Juni
 1967 B
-Marshallinseln
 18. November 1991 B
-Mauritius
 20. Dezember 1968 N
-Mazedonien
 23. September 1993 N
-Mexiko
 1. Dezember 1994 B
-Monaco
+19. Juni
+2006 B
 24. April
 2002 B
-Namibia
+30. Januar
+2007 N
 25. April
 2000 B
-Neuseeland*
 7. Februar
 2001 B
-Niederlande
 9. August
 1965
-Aruba
 1. März
 1967 B
-Niederländische Antillen
 1. März
 1967 B
-Niue
 10. Juni
 1998 B
-Norwegen
 30. Mai
 1983
-Österreich
 14. November 1967
-Panama
-30. Oktober
-1990 B
-Polen
-17. November 2004 B
-Portugal
-6. Dezember 1968
-Portugiesische Gebiete
-22. Oktober
-1969 B
-Rumänien
-7. Juni
-2000 B
-Russland
-4. September 1991 B
-Samoa
-18. Januar
-1999 B
-San Marino
-26. Mai
-1994 B
-10
-
-Inkrafttreten
 
 24. Januar
 1965
+24. Januar
+1965
+14. Mai
+2007
 7. April
 2002
 18. Mai
@@ -722,6 +727,8 @@ Inkrafttreten
 2001
 30. Januar
 2001
+14. Juli
+2007
 7. Oktober
 1991
 4. Oktober
@@ -745,7 +752,11 @@ Inkrafttreten
 17. September 1991
 14. August
 1995
+16. März
+2007
 1. November 2002
+3. Juni
+2006
 30. Januar
 2001
 22. November 2001
@@ -761,6 +772,152 @@ Inkrafttreten
 1983
 13. Januar
 1968
+
+10
+
+1965
+
+0.172.030.4
+
+Befreiung ausländischer öffentlicher Urkunden
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Panama
+Polen
+Portugal
+Portugiesische Gebiete
+Rumänien
+Russland
+Samoa
+San Marino
+Schweden
+Schweiz
+Serbien
+Seychellen
+Slowakei
+Slowenien
+Spanien
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Swasiland
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ukraine*
+Ungarn*
+Venezuela
+Vereinigte Staaten*
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britische Salomon-Inseln*
+Britisches Antarktis-Territorium
+Britisch-Guayana*
+Falklandinseln
+Gibraltar*
+Gilbert- und Ellice-Inseln*
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+
+30. Oktober
+1990 B
+17. November 2004 B
+6. Dezember 1968
+22. Oktober
+1969 B
+7. Juni
+2000 B
+4. September 1991 B
+18. Januar
+1999 B
+26. Mai
+1994 B
+2. März
+1999
+10. Januar
+1973
+26. April
+2001 N
+9. Juni
+1978 B
+6. Juni
+2001 B
+8. Juni
+1992 N
+27. Juli
+1978
+26. Februar
+1994 B
+5. Dezember 2001 B
+2. Mai
+2002 N
+3. August
+1994 B
+11. November 1976 N
+17. Juli
+1978 N
+28. Oktober
+1971 N
+28. Oktober
+1999 B
+23. Juni
+1998 B
+31. Juli
+1985
+2. April
+2003 B
+18. April
+1972 B
+1. Juli
+1998 B
+24. Dezember 1980 B
+21. August
+1964
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+21. August
+1964 B
+21. August
+1964 B
+21. August
+1964 B
+24. Februar
+1965 B
+24. Februar
+1965 B
+
 4. August
 1991
 14. August
@@ -775,140 +932,6 @@ Inkrafttreten
 13. September 1999
 13. Februar
 1995
-
-0.172.030.4
-
-Befreiung ausländischer öffentlicher Urkunden
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Schweden
-2. März
-1999
-Schweiz
-10. Januar
-1973
-Serbien und Montenegro
-26. April
-2001 N
-Seychellen
-9. Juni
-1978 B
-Slowakei
-6. Juni
-2001 B
-Slowenien
-8. Juni
-1992 N
-Spanien
-27. Juli
-1978
-St. Kitts und Nevis
-26. Februar
-1994 B
-St. Lucia
-5. Dezember 2001 B
-St. Vincent und die Grenadinen
-2. Mai
-2002 N
-Südafrika
-3. August
-1994 B
-Suriname
-11. November 1976 N
-Swasiland
-17. Juli
-1978 N
-Tonga
-28. Oktober
-1971 N
-Trinidad und Tobago
-28. Oktober
-1999 B
-Tschechische Republik
-23. Juni
-1998 B
-Türkei
-31. Juli
-1985
-Ukraineh
-2. April
-2003 B
-18. April
-1972 B
-Ungarn*
-Venezuela
-1. Juli
-1998 B
-Vereinigte Staaten*
-24. Dezember 1980 B
-Vereinigtes Königreich
-21. August
-1964
-Anguilla
-24. Februar
-1965 B
-Bermudas
-24. Februar
-1965 B
-Britische Jungferninseln
-24. Februar
-1965 B
-Britische Salomon-Inselne
-24. Februar
-1965 B
-Britisches Antarktis-Territorium 24. Februar
-1965 B
-Britisch-Guayanae
-24. Februar
-1965 B
-Falklandinseln
-24. Februar
-1965 B
-Gibraltari
-24. Februar
-1965 B
-Gilbert- und Ellice-Inselne
-24. Februar
-1965 B
-Guernsey
-21. August
-1964 B
-Insel Man
-21. August
-1964 B
-Jersey
-21. August
-1964 B
-Kaimaninseln
-24. Februar
-1965 B
-Montserrat
-24. Februar
-1965 B
-Neue Hebriden (Kondominium
-Frankreichs und des Vereinigten Königreichs)e
-24. Februar
-1965 B
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-24. Februar
-1965 B
-Süd-Rhodesiene
-24. Februar
-1965 B
-Turks- und Caicosinseln
-24. Februar
-1965 B
-
-Inkrafttreten
-
 1. Mai
 1999
 11. März
@@ -975,83 +998,63 @@ Inkrafttreten
 1965
 25. April
 1965
-25. April
-
-1965
-
-25. April
-25. April
-25. April
-
-1965
-1965
-1965
 11
 
 0.172.030.4
 
-Beglaubigung
-
 Vertragsstaaten
+
+Neue Hebriden (Kondominium
+Frankreichs und des
+Vereinigten Königreichs)*
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Süd-Rhodesien*
+Turks- und Caicosinseln
+Zypern
+*
+
+12
+
+Beglaubigung
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Zypern
-
-26. Juli
-
-*
-
-a
-b
-c
-
-d
-
-e
-
-f
-g
-h
-i
-
-12
-
 Inkrafttreten
 
+24. Februar
+
+1965 B
+
+25. April
+
+1965
+
+24. Februar
+24. Februar
+24. Februar
+26. Juli
+
+1965 B
+1965 B
+1965 B
 1972 B
 
+25. April
+25. April
+25. April
 30. April
 
+1965
+1965
+1965
 1973
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Albaniens wurde durch Belgien, Deutschland, Griechenland, Italien und
-Spanien nicht angenommen.
-Der Beitritt Aserbaidschans wurde durch Deutschland und den Niederlanden nicht angenommen.
-Bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer Ausdehnungserklärung
-Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine
-besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesisch-britischen Erklärung vom 19. Dezember 1984 bleiben diejenigen Abkommen, welche
-vor der Rückgabe an die Volksrepublik China in Hong Kong anwendbar waren, auch in der
-SAR anwendbar.
-Auf Grund einer Erklärung der Volksrepublik China vom 10. Dezember 1999 ist das
-Übereinkommen seit dem 20. Dezember 1999 auf die Besondere Verwaltungsregion
-(SAR) Macau anwendbar.
-Dieses Land ist unabhängig geworden. Es wurde keine Erklärung zu der Frage abgegeben,
-ob das Übereinkommen auch weiterhin in Kraft bleibt. Datum der Unabhängigkeitserklärung: Britisch-Guyana wurde zur Republik Guyana (26. Mai 1966); die britischen Salomon-Inseln wurden zu den Salomon-Inseln (7. Juli 1978); die Gilbert- und Ellice-Inseln
-wurden zur Republik Kiribati (12. Juli 1979) beziehungsweise zu Tuvalu (1. Oktober
-1978); die Neuen Hebriden wurden zur Republik Vanuatu (30. Juli 1980); Süd-Rhodesien
-wurde zur Republik Simbabwe (18. April 1980).
-Der Beitritt Indiens wurde durch Belgien, Deutschland, Finnland, den Niederlanden und
-Spanien nicht angenommen.
-Der Beitritt Liberias wurde durch Belgien, Deutschland und die Vereinigten Staaten nicht
-angenommen.
-Der Beitritt der Ukraine wurde durch Deutschland nicht angenommen.
-Der Beitritt Gibraltar wurde durch Spanien nicht angenommen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
+http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
