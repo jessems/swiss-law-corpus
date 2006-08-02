@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 55.04"
 title: "Règlement de l'institut universitaire de médecine légale"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/172202/fr"
+version: "2006-08-03"
+source: "https://www.lexfind.ch/tolv/172205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
 
 Règlement de l'institut universitaire de médecine
 légale
+(RIUML)
 
 K 1 55.04
 
@@ -61,18 +62,18 @@ Art. 8 Vérification des décès
 1 Les médecins de l'institut procèdent à la vérification des décès.
 2 Les corps des personnes décédées de mort violente ou dans des conditions suspectes sont transférés à l'institut. Un cadavre n'est admis que sur réquisition signée par un officier de
 police et doit être accompagné de tous les objets et documents utiles à la mission du médecin légiste.
-3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département des institutions s'assure préalablement des raisons de la demande et, le cas échéant, des
+3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département des institutions (6) s'assure préalablement des raisons de la demande et, le cas échéant, des
 relations de ces derniers avec le défunt.
 4 Le certificat de décès et le certificat en vue d'incinération ou de transport sont délivrés conformément à la loi sur les cimetières, du 20 septembre 1876, et à son règlement
 d'application.
 Art. 9 Régime de la morgue
 1 Aucune dépouille mortelle ne peut être emportée de l'institut, si ce n'est pour être inhumée, incinérée ou transportée dans les locaux de la faculté de médecine.
 2 Les cadavres déposés à l'institut et non réclamés sont, dans un délai de 5 jours après les constatations légales, mis à la disposition de la faculté de médecine, moyennant
-l'autorisation du département des institutions.
+l'autorisation du département des institutions.(6)
 3 Sont conservés à l'institut les cadavres qui ne sont ni inhumés dans une commune du canton dans les délais légaux, ni déposés dans une chambre mortuaire, et dont la sépulture est
 retardée.
 Art. 10 Contrôle
-La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département des institutions.
+La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département des institutions. (6)
 
 Chapitre III(3) Division de médecine pénitentiaire
 Art. 11(3) Composition
@@ -85,116 +86,270 @@ e) la consultation psychiatrique destinée aux adolescents ou jeunes adultes pla
 f) des consultations psychiatriques et sociothérapeutiques à l'institut.
 Art. 12 Règles applicables et contrôle
 L'activité de l'institut en rapport avec les personnes détenues s'exerce conformément aux dispositions applicables aux établissements concernés, sous la surveillance du département
-des institutions.
+des institutions.(6)
 
 Chapitre IV Honoraires et émoluments
-Art. 13 Travaux pour l'Etat de Genève et les communes
+Art. 13(7) Travaux pour l'Etat de Genève, les communes, d'autres autorités, les entreprises et les particuliers
 1 Les expertises, examens et travaux effectués à la demande d'une autorité judiciaire ou administrative du canton donnent lieu à la perception des honoraires et émoluments suivants :
-a) pathologie :
+a) Médecine légale :
+
 1°
 
 autopsie
 
-300 à 600 F
+800 à 3 000 F
 
 2°
 
 histologie
 
-150 à 300 F
+200 à 500 F
 
 3°
 
 identification par odontogramme
 
-100 à 200 F
+200 à 500 F
 
 4°
 
-examen externe
+radiographies
 
-150 à 300 F
+300 à 2 000 F
 
 5°
 
-certificat de décès, de transport
+examen externe
+
+400 à 800 F
 
 6°
 
-embaumement, selon l'urgence et la difficulté 1 400 à 2 800 F
-embaumement partiel
-
-25 à 50 F
-
-600 à 1 200 F
+remise immédiate à la famille
 
 7°
 
-traitement désinfectant pour transport
+certificat de décès, d'inhumation, d'incinération ou de transport
 
-120 à 240 F
+200 à 1 000 F
 
+40 à 80 F
 8°
 
-retrait de stimulateurs cardiaques
+certificat de non-vie
 
-100 à 200 F
+200 à 400 F
 
-b) toxicologie :
-1° analyses de drogues, de toxiques médicamenteux, de cations, d'anions, d'oxyde de carbone, d'alcool, de poisons techniques divers, de traces de poudre après coup de
-feu, d'osmolarité sanguine, selon le tarif de l'office fédéral des assurances sociales et avec barème dégressif en cas d'analyse simultanée de plusieurs échantillons dans un
-même cas, soit une réduction de 25% pour le deuxième échantillon et de 50% pour les suivants;
-2° dosage de l'alcool éthylique, selon le règlement sur les émoluments et frais des services de police, du 15 décembre 1982. (2)
-c) sérologie-enzymologie :
-1° recherche de paternité :
-détermination des groupes sanguins, calcul biostatistique de la probabilité de paternité, selon le tarif convenu entre la Fédération des médecins suisses, la Caisse nationale
-suisse en cas d'accidents, l'assurance militaire et l'assurance-invalidité;
-2° analyses de taches :
-- recherche de sang et des groupes sanguins
+9°
 
-60 à 120 F
+embaumement, selon urgence et difficulté
 
-- recherche de l'origine humaine ou animale
+10°
 
-120 à 300 F
+embaumement partiel
 
-en cas d'analyse simultanée de plusieurs échantillons dans un même cas, réduction de 25% pour le deuxième échantillon et de 50% pour les suivants;
-- recherche de sperme
+11°
+
+traitement désinfectant pour transport
 
 150 à 300 F
 
-d) médecine et psychologie du trafic :
-1° expertise de l'aptitude à conduire avec tests psychotechniques, entretiens et examen médical
+12°
 
-250 à 500 F
+retrait de stimulateurs cardiaques
 
-en cas d'expertises successives pour la même personne, réduction de 40% pour la deuxième expertise et de 60% pour les suivantes;
-2° examen médical
-e)
+150 à 300 F
 
-60 à 120 F
+13°
 
-psychiatrie légale :
-1° expertise pénale
+détermination de l'âge
 
-800 à 1 600 F
+200 à 300 F
 
-2° expertise civile
+14°
+
+alcoolémie (calcul en retour)
+
+250 à 350 F
+
+15°
+
+constat de lésions traumatiques
+
+1 800 à 3 500 F
+800 à 1 500 F
 
 500 à 1 000 F
 
-f) expertises médicales diverses :
-selon les difficultés et l'importance, d'après le tarif de la Caisse nationale suisse en cas d'accidents, de l'assurance militaire et de l'assurance-invalidité;
-g)
+b) Toxicologie :
+1°
 
-autres examens et interventions 300 à 5 000 F
+détermination de l'alcoolémie
 
-2 En raison de circonstances particulières, notamment de la complexité et de l'ampleur des travaux, le chef du département peut, à titre exceptionnel, autoriser le dépassement des
-maximums indiqués ci-dessus.
-Travaux pour des particuliers ou d'autres autorités
+190 à 300 F
 
-3 Les expertises, examens et travaux effectués à la demande de particuliers ou d'autres autorités que celles mentionnées à l'alinéa 1 sont soumis au tarif de l'office fédéral des
-assurances sociales ou, selon les cas, au tarif convenu entre la Fédération des médecins suisses, la Caisse nationale suisse en cas d'accidents, l'assurance militaire et l'assuranceinvalidité.
+2°
+
+recherche de volatils
+
+80 à 150 F
+
+3°
+
+tests immunologiques, par test
+
+20 à 50 F
+
+4°
+
+tests immunologiques, par batterie de tests
+
+130 à 250 F
+
+5°
+
+analyse qualitative simple par GC-MS
+
+130 à 250 F
+
+6°
+
+analyse qualitative systématique par GC et GC-MS
+200 à 350 F
+
+7°
+
+analyse de cheveux (1 segment)
+
+8°
+
+analyse de cheveux (plusieurs segments)
+
+300 à 500 F
+
+9°
+
+dosage substance toxique ou médicament par GC ou HPLC
+
+500 à 1 000 F
+
+80 à 150 F
+10°
+
+dosage substance toxique ou médicament par GC-MS ou HPLC-MS
+130 à 250 F
+
+11°
+
+dosages divers (CDT, CO, etc.)
+
+30 à 100 F
+
+c) Biologie moléculaire légale :
+1°
+
+analyse de génétique légale dans le domaine des recherches en paternité, liens de parenté par personne
+300 à 500 F
+
+2°
+
+tests indicatifs : détermination de l'origine biologique d'un échantillon (salive, sang et sperme)
+50 à 100 F
+
+3°
+
+analyse de génétique légale de traces biologiques
+400 à 800 F
+
+4°
+
+analyse de génétique légale de personnes
+
+100 à 300 F
+
+5°
+
+frais d'expertise (interprétation), simple
+
+50 à 150 F
+
+6°
+
+frais d'expertise (interprétation), complexe
+
+250 à 1 000 F
+
+d) Médecine et psychologie du trafic :
+1°
+
+expertise psychologique :
+apprentissage (échecs examen permis de conduire
+aptitude caractérielle
+évaluation des fonctions cognitives et motrices
+
+300 à 600 F
+450 à 900 F
+450 à 900 F
+
+2°
+
+expertise médicale :
+
+3°
+
+expertise médico-psychologique :
+candidat moniteur - expert
+expertise d'aptitude
+
+4°
+
+300 à 600 F
+
+300 à 600 F
+600 à 1 200 F
+
+examens de laboratoire selon tarifs des laboratoires
+A ajouter aux honoraires des expertises :
+examen complémentaire psychiatrique
+expertise de dérogation aux exigences médicales
+
+400 à 700 F
+2 000 à 4 000 F
+
+En cas d'expertises successives pour la même personne et dans le cadre de la même procédure de retrait du permis de conduire : réduction de 40% pour la deuxième expertise
+et de 60% pour les suivantes (la réduction ne concerne pas les examens de laboratoire ou complémentaires).
+Psychiatrie légale :
+
+1°
+
+expertise concernant les mesures tutélaires
+
+2°
+
+expertise concernant plusieurs membres d'une famille
+
+1 200 à 2 500 F
+2 000 à 3 500 F
+
+3°
+
+expertise en matière pénale sur la responsabilité et les mesures
+1 700 à 3 500 F
+
+4°
+
+expertise de crédibilité
+
+2 000 à 4 000 F
+
+f) Expertises médicales diverses :
+Une estimation des honoraires sera communiquée au mandant avant de débuter le travail d'expertise.
+2 En raison de circonstances particulières, notamment de la complexité et de l'ampleur des travaux , les maximums indiqués ci-dessus peuvent, à titre exceptionnel, être dépassés. De
+tels dépassements doivent être signalés préalablement à l'autorité qui demande l'expertise.
+Travaux pour des particuliers, des entreprises ou d'autres autorités
+
+3 Les expertises, examens et travaux effectués à la demande des particuliers, des entreprises ou d'autres autorités que celles mentionnées à l'alinéa 1 sont soumis aux tarifs indiqués
+sous lettres a à e. A défaut, le directeur de l'institut indique au mandant le montant des honoraires avant le début du travail d'expertise.
 Art. 14 Remise partielle ou totale
 Sur requête de la personne dépourvue de ressources suffisantes, les honoraires et émoluments prévus à l'article 13, alinéa 1, lettres a et d, peuvent être remis partiellement ou
 totalement.
@@ -211,7 +366,7 @@ Intitulé
 
 K 1 55.04
 
-R de l'institut universitaire de médecine légale
+R de l’institut universitaire de médecine légale
 
 Date d'adoption
 
@@ -235,9 +390,13 @@ Entrée en vigueur
 
 22.12.1993
 21.10.1998
+28.02.2006
+26.07.2006
 
 01.01.1994
 01.01.1999
+28.02.2006
+03.08.2006
 
 Modifications et commentaire :
 a. ad 5/1 : (entrée en vigueur différée)
@@ -249,3 +408,5 @@ n.t. : 3, 5/1, chap. II, 6, chap. III, 11,
 a. : 11A
 4. n.t. : dénomination du département (2/1, 8/3, 9/2, 10, 12)
 5. n. : 7/4; n.t. : 2; a. : 5
+6. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 10, 12)
+7. n.t. : 13
