@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060801-it-pdf-a.pdf"
+version: "2006-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060811-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 8 agosto 2006)
+del 7 dicembre 1998 (Stato 29 agosto 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -5197,8 +5197,8 @@ correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i
 agricoli trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), i n. I
 dell’O del UFAG del 27 set. 2005 (RU 2005 4697), dal n. II cpv. 1 dell’O del
 23 nov. 2005 (RU 2005 5539), dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
-della soppressione della denaturazione di cereali panificabili (RU 2006 867) e dal n. I
-del’O del DFE del 12 mag. 2006 (RU 2006 1993).
+della soppressione della denaturazione di cereali panificabili (RU 2006 867), e dal n. I
+dell'O del DFE del 10 ago. 2006 (RU 2006 3435).
 
 916.01
 
@@ -6082,13 +6082,26 @@ Patate, comprese patate da semina
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
+
+39
+40
+41
+
+48
 
 Aumento temporaneo del contingente doganale
 per il 200639
 Aumento temporaneo del contingente doganale
 per il 200640
+Aumento temporaneo del contingente doganale
+per il 200641
 Prodotti a base di patate
+
+valido dall’8 marzo 2006
+valido dal 15 maggio 2006
+valido dall’11 agosto 2006
 
 0701. 1010
 9010
@@ -6099,6 +6112,10 @@ Prodotti a base di patate
 0701. 9010
 
 8 800
+
+0701. 9010
+
+12 500
 
 0710. 1010
 9021
@@ -6115,26 +6132,19 @@ Prodotti a base di patate
 2005. 2021
 2022
 2092
-2093
-9021
-9051
 
 4 000
-
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-39
-40
-
-48
-
-valido dall’8 marzo 2006
-valido dal 15 maggio 2006
 
 5 000
 
 916.01
 
 Importazione di prodotti agricoli
+
+2093
+9021
+9051
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 8. Disciplinamento del mercato: ortaggi e legumi
 Numero del
@@ -6210,14 +6220,6 @@ doganale
 9040
 9041
 9050
-9051
-9060
-9061
-9063
-9064
-9070
-9071
-9080
 
 166.076
 [2]
@@ -6253,6 +6255,14 @@ doganale
 (tonnellate)
 [1]
 
+9051
+9060
+9061
+9063
+9064
+9070
+9071
+9080
 9081
 1111
 1118
@@ -6300,13 +6310,6 @@ doganale
 9028
 9030
 9031
-9040
-9041
-9050
-9051
-9060
-9061
-9090
 
 916.01
 
@@ -6337,6 +6340,13 @@ doganale
 (tonnellate)
 [1]
 
+9040
+9041
+9050
+9051
+9060
+9061
+9090
 0010
 0011
 0020
@@ -6385,13 +6395,6 @@ doganale
 9020
 9021
 9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
 
 51
 
@@ -6418,6 +6421,13 @@ doganale
 (tonnellate)
 [1]
 
+9031
+9040
+9041
+9050
+9051
+9060
+9061
 9070
 9071
 9080
@@ -6497,12 +6507,6 @@ Albicocche, ciliege, prugne e prugnole, fresche
 1098
 2010
 2011
-4012
-4013
-4015
-4092
-4093
-4095
 
 52
 
@@ -6529,6 +6533,17 @@ di tariffa
 
 [1]
 
+Contingente
+doganale
+(tonnellate)
+[1]
+
+4012
+4013
+4015
+4092
+4093
+4095
 19
 
 Altre frutta fresche
@@ -6543,11 +6558,6 @@ ex
 ex
 ex
 ex
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 1010 13 360
 1011 [2]
@@ -6597,8 +6607,6 @@ contingente doganale autonomo
 31
 
 Prodotti a base di frutta a granella
-(in equivalenti di frutta a granella)
-contingente doganale autonomo
 
 ex
 
@@ -6635,11 +6643,6 @@ ex 1302. 2019 240
 ex
 2029
 2009. 7111 3100
-7121
-7910
-8028
-8031
-8041
 
 53
 
@@ -6661,11 +6664,19 @@ di tariffa
 
 [1]
 
+(in equivalenti di frutta a granella)
+contingente doganale autonomo
+
 Contingente
 doganale
 (tonnellate)
 [1]
 
+7121
+7910
+8028
+8031
+8041
 9011
 9031
 9041
@@ -6676,6 +6687,7 @@ doganale
 9051
 9071
 2206. 0011
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 12. Disciplinamento del mercato: grano duro, cereali panificabili e
@@ -6743,6 +6755,12 @@ Cereali grezzi per l’alimentazione umana
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
+54
+
+916.01
+
+Importazione di prodotti agricoli
+
 13. Disciplinamento del mercato: vino, succo d’uva e mosto
 Numero del
 contingente
@@ -6759,8 +6777,13 @@ Succo d’uva
 
 0806.
 2009.
+2202.
 
-54
+23, 24 e 25
+
+Vino
+
+2204.
 
 Contingente
 doganale
@@ -6771,37 +6794,10 @@ doganale
 6111
 6122
 6910
-
-[2]
-
-916.01
-
-Importazione di prodotti agricoli
-
-Numero del
-contingente
-doganale
-
-Prodotto
-
-23, 24 e 25
-
-Vino
-
-Voce/i di
-tariffa
-
-Contingente
-doganale
-(hl)
-[1]
-
-2202.
-
 9018
 9041
 
-2204.
+[2]
 
 2121
 2131
@@ -6875,7 +6871,7 @@ Caseina
 
 Agricoltura
 
-Allegato 541
+Allegato 542
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -6909,7 +6905,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-41
+42
 
 56
 
@@ -6945,7 +6941,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 642
+Allegato 643
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -6980,7 +6976,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-42
+43
 
 complessivamente
 
@@ -7020,7 +7016,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 743
+Allegato 744
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -7102,7 +7098,7 @@ unico
 
 La tassa viene riscossa per ogni singolo lotto sdoganato.
 
-43
+44
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5539). Aggiornato dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
@@ -7115,7 +7111,7 @@ della soppressione della denaturazione di cereali panificabili, in vigore dal 1�
 
 Importazione di prodotti agricoli
 
-Allegato 844
+Allegato 845
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -7125,7 +7121,7 @@ Voce di tariffa
 0105. 1200
 0105. 9200
 
-44
+45
 
 Designazione delle merci
 
