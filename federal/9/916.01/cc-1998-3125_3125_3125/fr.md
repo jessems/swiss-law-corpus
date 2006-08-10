@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060801-fr-pdf-a.pdf"
+version: "2006-08-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060811-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 8 août 2006)
+du 7 décembre 1998 (Etat le 29 août 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -5341,7 +5341,7 @@ agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O du 10 juin 20
 (RO 2005 2533), le ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al.
 1 de l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006
 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867) et le ch. I de
-l’O du DFE du 12 mai 2006 (RO 2006 1993).
+l'O du DFE du 10 août 2006 (RO 2006 3435).
 
 41
 
@@ -6210,7 +6210,19 @@ Augmentation temporaire du contingent tarifaire
 pour 200640
 Augmentation temporaire du contingent tarifaire
 pour 200641
+Augmentation temporaire du contingent tarifaire
+pour 200642
 Produits à base de pommes de terre
+
+14.1
+14.1.1
+14.1.2
+14.1.3
+14.2
+
+40
+41
+42
 
 0701. 1010
 9010
@@ -6218,9 +6230,13 @@ Produits à base de pommes de terre
 
 18 250
 
-0701 9010
+0701. 9010
 
 8 800
+
+0701. 9010
+
+12 500
 
 0710. 1010
 9021
@@ -6237,32 +6253,47 @@ Produits à base de pommes de terre
 2005. 2021
 2022
 2092
-2093
-9021
-9051
 
 4 000
 
-14.1
-14.1.1
-14.1.2
-14.2
-
 5 000
-
-[1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
-gras
-40
-41
 
 valable à partir du 8 mars 2006
 valable à partir du 15 mai 2006
+valable à partir du 11 août 2006
 
 49
 
 916.01
 
 Agriculture
+
+Numéro du
+contingent
+tarifaire
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
+
+2093
+9021
+9051
+[1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
+gras
 
 8. Organisation de marché: légumes
 Numéro du
@@ -6318,21 +6349,6 @@ du tarif
 2011
 9011
 9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-9063
-9064
-9070
-9071
-9080
 
 Contingent
 tarifaire
@@ -6361,6 +6377,21 @@ tarifaire
 (en tonnes)
 [1]
 
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+9063
+9064
+9070
+9071
+9080
 9081
 0705. 1111
 1118
@@ -6400,22 +6431,6 @@ tarifaire
 1011
 1020
 1021
-1030
-1031
-9011
-9018
-9021
-9028
-9030
-9031
-9040
-9041
-9050
-9051
-9060
-9061
-ex
-9090
 
 51
 
@@ -6433,6 +6448,22 @@ Numéro(s)
 du tarif
 [1]
 
+1030
+1031
+9011
+9018
+9021
+9028
+9030
+9031
+9040
+9041
+9050
+9051
+9060
+9061
+ex
+9090
 0707. 0010
 0011
 0020
@@ -6472,21 +6503,6 @@ du tarif
 4091
 6011
 6012
-6090
-7010
-7011
-7090
-9011
-9018
-9020
-9021
-9030
-9031
-9040
-9041
-9050
-9051
-9060
 
 52
 
@@ -6514,6 +6530,21 @@ tarifaire
 (en tonnes)
 [1]
 
+6090
+7010
+7011
+7090
+9011
+9018
+9020
+9021
+9030
+9031
+9040
+9041
+9050
+9051
+9060
 9061
 9070
 9071
@@ -6579,16 +6610,45 @@ Pommes, poires et coings, frais
 1032
 2021
 2022
-2031
-2032
 
 15 800
 [2]
 
+53
+
+916.01
+
+Numéro du
+contingent
+tarifaire
+[1]
+
+Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+[1]
+
+[1]
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+2031
+2032
 18
 
 Abricots, cerises, prunes et prunelles
 (y compris quetsches), frais
+
+19
+
+Autres fruits, frais
 
 0809. 1011
 1018
@@ -6604,30 +6664,6 @@ Abricots, cerises, prunes et prunelles
 
 16 340
 [2]
-
-53
-
-916.01
-
-Agriculture
-
-Numéro du
-contingent
-tarifaire
-[1]
-
-Désignation de la marchandise
-
-Numéro(s)
-du tarif
-
-[1]
-
-[1]
-
-19
-
-Autres fruits, frais
 
 ex 0810. 1010
 ex
@@ -6648,11 +6684,6 @@ ex
 3011
 ex
 3020
-
-Contingent
-tarifaire
-(tonnes)
-[1]
 
 13 360
 [2]
@@ -6684,9 +6715,12 @@ Fruits pour la cidrerie et la distillation
 
 21
 
-31
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins)
 
 54
+
+ex
 
 Contingent
 tarifaire
@@ -6698,9 +6732,6 @@ tarifaire
 
 172
 
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-
 2009. 7111
 7121
 7910
@@ -6711,32 +6742,8 @@ Produits à base de fruits à pépins
 9031
 9041
 9051
-9071
-9081
-2202. 9021
-9051
-9071
-2206. 0011
 
 244
-
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins);
-contingent tarifaire autonome
-
-2009. 7111
-7121
-7910
-8028
-8031
-8041
-9011
-9031
-9041
-
-3100
-
-ex
 
 916.01
 
@@ -6761,6 +6768,27 @@ tarifaire
 (tonnes)
 [1]
 
+9071
+9081
+2202. 9021
+9051
+9071
+2206. 0011
+31
+
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins);
+contingent tarifaire autonome
+
+2009. 7111
+7121
+7910
+8028
+8031
+8041
+9011
+9031
+9041
 9051
 9071
 9081
@@ -6768,6 +6796,9 @@ tarifaire
 9051
 9071
 2206. 0011
+
+3100
+
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
 
@@ -6824,13 +6855,28 @@ l’homme
 
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
-[2] Dépassement du contingent tarifaire possible
 
 55
 
 916.01
 
+Numéro du
+contingent
+tarifaire
+
 Agriculture
+
+Désignation de la marchandise
+
+Numéro(s)
+du tarif
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+[2] Dépassement du contingent tarifaire possible
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
 Numéro du
@@ -6887,11 +6933,6 @@ Désignation de la marchandise
 Numéro(s)
 du tarif
 
-Contingent
-tarifaire
-(tonnes)
-[1]
-
 [1]
 
 [1]
@@ -6904,10 +6945,21 @@ des animaux pour les produits provenant de la CE
 2309 1021
 1029
 
-6000
-
 [1] Les indications qui s’écartent du tarif général sont imprimées
 en caractères italiques gras
+
+56
+
+Contingent
+tarifaire
+(tonnes)
+[1]
+
+6000
+
+916.01
+
+Importations agricoles
 
 15. Organisation de marché: caséines
 Numéro du
@@ -6934,12 +6986,13 @@ Caséine
 
 [1] Le dépassement du contingent tarifaire est possible
 
-56
-
-Importations agricoles
+57
 
 916.01
-Annexe 542
+
+Agriculture
+
+Annexe 543
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -6981,7 +7034,9 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-42
+43
+
+58
 
 20 kg
 20 kg
@@ -7008,13 +7063,11 @@ illimitée
 Mise à jour selon le ch. 2 de l’annexe 2 à l’O du 30 janv. 2002 sur le trafic des voyageurs,
 en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
-57
-
 916.01
 
-Agriculture
+Importations agricoles
 
-Annexe 643
+Annexe 644
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -7050,9 +7103,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-43
-
-58
+44
 
 au total
 
@@ -7086,11 +7137,13 @@ au total
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 30 janv. 2002 sur le trafic des
 voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
+59
+
 916.01
 
-Importations agricoles
+Agriculture
 
-Annexe 744
+Annexe 745
 (art. 29)
 
 Tarif des émoluments
@@ -7179,20 +7232,19 @@ document unique
 
 L’émolument est perçu sur chaque lot de marchandises dédouané
 
-44
+45
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5539).
 Mise à jour selon le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la
 loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
 dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
 
-59
+60
+
+Importations agricoles
 
 916.01
-
-Agriculture
-
-Annexe 845
+Annexe 846
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -7203,9 +7255,7 @@ Numéro du tarif
 0105. 1200
 0105. 9200
 
-45
-
-60
+46
 
 Désignation de la marchandise
 
@@ -7216,3 +7266,11 @@ Désignation de la marchandise
 – – coqs et poules d’un poids n’excédant pas 2000 g
 
 Introduite par le ch. II al. 3 de l’O du 23 juin 2004 (RO 2004 3055).
+
+61
+
+916.01
+
+62
+
+Agriculture
