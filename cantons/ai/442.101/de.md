@@ -1,83 +1,100 @@
 ---
 jurisdiction: "AI"
 number: "442.101"
-title: "Standeskommissionsbeschluss betreffend die Verwaltung der Innerrhoder Kunststiftung"
+title: "Standeskommissionsbeschluss über die Verwaltung der Innerrhoder Kunststiftung"
 lang: "de"
-version: "1999-06-22"
-source: "https://www.lexfind.ch/tolv/187617/de"
+version: "2006-08-14"
+source: "https://ai.clex.ch/api/de/texts_of_law/442.101/versions/1234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/868"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 48. Nachtrag – Juli 1999
-1
+442.101
 
-476
+Standeskommissionsbeschluss über die Verwaltung der Innerrhoder Kunststiftung \*
 
-Standeskommissionsbeschluss
-betreffend die Verwaltung der Innerrhoder Kunststiftung
-vom 22. Juni 1999
+vom 22.06.1999 (Stand 14.08.2006)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 6 Abs. 3 des Landsgemeindebeschlusses über die Errichtung einer
-Innerrhoder Kunststiftung vom 25. April 1999,
+
+gestützt auf Art. 6 Abs. 3 des Gesetzes über die Errichtung einer Innerrhoder Kunststiftung vom 25. April 1999, \*
+
 beschliesst:
 
-I. Organisation
+# I. Organisation
 
-Art. 1
-Organe der Stiftung sind:
-a. der Stiftungsrat, bestehend aus mindestens drei Mitgliedern;
-b. das Sekretariat;
-c. die Landesbuchhaltung.
-Art. 2
-1
+###### Art. 1
 
-Die Amtsdauer des Stiftungsrates beträgt ein Jahr.
+<sup>1</sup> Organe der Stiftung sind:
 
-2
+- a) der Stiftungsrat, bestehend aus mindestens drei Mitgliedern;
+- b) das Sekretariat;
+- c) die Landesbuchhaltung.
 
-Die Mitglieder sind wieder wählbar.
+###### Art. 2
 
-3
+<sup>1</sup> Die Amtsdauer des Stiftungsrates beträgt ein Jahr.
 
-Mitglieder des Stiftungsrates sind während ihrer Amtszeit von jeglichen Fördermassnahmen der Innerrhoder Kunststiftung ausgeschlossen.
-Art. 3
-1
+<sup>2</sup> Die Mitglieder sind wieder wählbar.
 
-Der Stiftungsrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+<sup>3</sup> Mitglieder des Stiftungsrates sind während ihrer Amtszeit von jeglichen Fördermassnahmen der Innerrhoder Kunststiftung ausgeschlossen.
 
-2
+###### Art. 3
 
-Der Stiftungsrat entscheidet mit der einfachen Mehrheit der Stimmenden. Bei
-Stimmengleichheit zählt die Stimme des Präsidenten doppelt.
-3
+<sup>1</sup> Der Stiftungsrat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-Der Stiftungsrat tagt auf Anordnung des Präsidenten mindestens zweimal im Jahr.
-Er ist auch einzuberufen, wenn zwei Mitglieder es verlangen.
-Art. 4
-Der Stiftungsrat bestimmt die Zeichnungsberechtigten sowie die Art der Zeichnung.
+<sup>2</sup> Der Stiftungsrat entscheidet mit der einfachen Mehrheit der Stimmenden. Bei Stimmengleichheit zählt die Stimme des Präsidenten[^1] doppelt.
 
-Gesetzessammlung Appenzell I. Rh. – 48. Nachtrag – Juli 1999
+<sup>3</sup> Der Stiftungsrat tagt auf Anordnung des Präsidenten mindestens zweimal im Jahr. Er ist auch einzuberufen, wenn zwei Mitglieder es verlangen.
 
-476
+###### Art. 4
 
-2
+<sup>1</sup> Der Stiftungsrat bestimmt die Zeichnungsberechtigten sowie die Art der Zeichnung.
 
-II. Zuständigkeiten
+# II. Zuständigkeiten
 
-Art. 5
-Der Stiftungsrat:
-a. nimmt den Geschäftsbericht und die Jahresrechnung ab und unterbreitet diese
-zuhanden des Grossen Rates der Standeskommission;
-b. beschliesst den Voranschlag;
-c. beschliesst im Rahmen des Voranschlags über die Verwendung der freien Mittel im Rahmen von Art. 2 des Landsgemeindebeschlusses.
-Art. 6
-Die Verwaltung des Stiftungsvermögens und des Stiftungsertrages sowie die Rechnungsführung werden durch die Landesbuchhaltung nach den Weisungen des Stiftungsrates besorgt.
-Art. 7
-Die Stiftungsrechnung ist durch das Revisionsorgan, welches die Staatsrechnung
-revidiert, periodisch zu kontrollieren.
-Art. 8
-Das Kulturamt führt das Sekretariat des Stiftungsrates.
-Art. 9
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+###### Art. 5
+
+<sup>1</sup> Der Stiftungsrat:
+
+- a) nimmt den Geschäftsbericht und die Jahresrechnung ab und unterbreitet diese zuhanden des Grossen Rates der Standeskommission;
+- b) beschliesst den Voranschlag;
+- c) \* beschliesst im Rahmen des Voranschlags über die Verwendung der freien Mittel im Rahmen von Art. 2 des Gesetzes über die Errichtung einer Innerrhoder Kunststiftung.
+
+###### Art. 6
+
+<sup>1</sup> Die Verwaltung des Stiftungsvermögens und des Stiftungsertrages sowie die Rechnungsführung werden durch die Landesbuchhaltung nach den Weisungen des Stiftungsrates besorgt.
+
+###### Art. 7
+
+<sup>1</sup> Die Stiftungsrechnung ist durch das Revisionsorgan, welches die Staatsrechnung revidiert, periodisch zu kontrollieren.
+
+###### Art. 8
+
+<sup>1</sup> Das Kulturamt führt das Sekretariat des Stiftungsrates.
+
+###### Art. 9
+
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 22.06.1999 | 22.06.1999 | Erlass | Erstfassung | - |
+| 14.08.2006 | 14.08.2006 | Erlasstitel | geändert | - |
+| 14.08.2006 | 14.08.2006 | Ingress | geändert | - |
+| 14.08.2006 | 14.08.2006 | Art. 5 Abs. 1, c) | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 22.06.1999 | 22.06.1999 | Erstfassung | - |
+| Erlasstitel | 14.08.2006 | 14.08.2006 | geändert | - |
+| Ingress | 14.08.2006 | 14.08.2006 | geändert | - |
+| Art. 5 Abs. 1, c) | 14.08.2006 | 14.08.2006 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
