@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.310"
 title: "Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/15215/de"
+version: "2006-08-14"
+source: "https://www.lexfind.ch/tolv/15216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3599"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Titel geändert durch RRB vom 7. 12. 2004 (wirksam seit 1. 1. 2005).
 SG 410.100.
 
 1
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
@@ -68,11 +68,10 @@ Mittelschulen
 Noten werden in jedem Zeugnis in allen Pflichtfächern, ausser in den
 Fächern Laufbahnvorbereitung, Lernen am Projekt und Klassenstunde, sowie in allen Pflichtwahlfächern erteilt, welche während der
 vorangehenden Zeugnisperiode unterrichtet wurden. Die Noten für
-die Pflichtfächer Hauswirtschaft und Informatik werden in der
-1. Klasse im Zeugnis am Jahresende erfasst. Ob in den Freiwahlfächern
-Noten erteilt werden, entscheidet die Schulleitung zu Schuljahresbeginn.
-Fächer der allgemeinen Richtung3)
-§ 3. Die Pflichtfächer sind:
+das Fach Informatik werden in der 1. Klasse, diejenigen von Hauswirtschaft in der 1. und 2. Klasse im Zeugnis am Schuljahresende erfasst.
+Ob in den Freiwahlfächern Noten erteilt werden, entscheidet die Schulleitung zu Schuljahresbeginn.3)
+Fächer der allgemeinen Richtung4)
+§ 3.5) Die Pflichtfächer sind:
 – Laufbahnvorbereitung,
 – Lernen am Projekt,
 – Klassenstunde,
@@ -85,30 +84,38 @@ Fächer der allgemeinen Richtung3)
 – Biologie/Chemie,
 – Physik (nur in der 2. Klasse),
 – Informatik (nur in der 1. Klasse),
-– Hauswirtschaft (nur in der 1. Klasse) und
+– Hauswirtschaft und
 – Sport.
 2
 Die Pflichtwahlfächer sind:
 – Bildnerisches Gestalten,
 – Gestalten Werken,
 – Gestalten Textil,
-– Musik und
-– Hauswirtschaft (nur in der 2. Klasse).
+– Musik
 3
 Die Freiwahlfächer werden von den Schulhausleitungen zu Schuljahresbeginn festgelegt.
 
 3)
 
-2
-
+§ 2 Abs. 5 2. Satz in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8.
+2006). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für
+Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
+übertreten, gelten die bisherigen Bestimmungen fort.
+4)
 § 3 Titel in der Fassung des RRB vom12. 10. 2004 (wirksam seit 1. 1. 2005).
+5)
+§ 3 Abs. 1 und 2 geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
+Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten,
+gelten die bisherigen Bestimmungen fort.
+
+2
 
 LernbeurteilungsV WBS
 
 413.310
 
 Fächer der Musikklassen
-§ 3a.4) Die Pflichtfächer sind:
+§ 3a.6) Die Pflichtfächer sind:
 – Laufbahnvorbereitung
 – Lernen am Projekt
 – Klassenstunde
@@ -129,7 +136,7 @@ Fächer der Musikklassen
 Die Freiwahlfächer entsprechen denen der allgemeinen Richtung.
 Die Pflichtwahlfächer entfallen.
 Fächer der Sportklassen
-§ 3b.5) Die Pflichtfächer sind:
+§ 3b.7) Die Pflichtfächer sind:
 – Laufbahnvorbereitung
 – Lernen am Projekt
 – Klassenstunde
@@ -148,14 +155,14 @@ Fächer der Sportklassen
 Die Freiwahlfächer entsprechen denen der allgemeinen Richtung.
 Die Pflichtwahlfächer entfallen.
 
-4)
-5)
+6)
+7)
 
 §§ 3a und 3b eingefügt durch RRB vom 12. 10. 2004 (wirksam seit 1. 1. 2005).
-§ 3b: Siehe Fussnote 4.
+§ 3b: Siehe Fussnote 6
 
 3
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
@@ -245,7 +252,7 @@ Notenabweichungen von 4 nach oben.
 Die Eintragung im Zeugnis lautet: Umstufung in A-Zug.
 
 5
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
@@ -318,7 +325,7 @@ Schüler ausgehändigt.
 
 iv. orientierungsarbeiten
 Allgemeines
-§ 21. Im ersten Semester der 2. Klasse werden im Sinne einer Standortbestimmung zwei schulhausübergreifende schriftliche Orientierungsarbeiten durchgeführt.6)
+§ 21. Im ersten Semester der 2. Klasse werden im Sinne einer Standortbestimmung zwei schulhausübergreifende schriftliche Orientierungsarbeiten durchgeführt.8)
 2
 Eine Orientierungsarbeit dauert je max. 90 Minuten.
 3
@@ -329,20 +336,20 @@ Die Schulleitung trägt die Verantwortung für die Vorbereitung, die
 Durchführung und die Auswertung der Orientierungsarbeiten. Sie erlässt die näheren Bestimmungen, soweit sie nicht in dieser Verordnung
 festgelegt sind.
 
-6)
+8)
 
 In den Schuljahren 2004/05 und 2005/06 werden die Orientierungsarbeiten im
 Juni, statt im ersten Semester der 2. Klasse durchgeführt (Fussnote, eingefügt
 durch RRB vom 7. 12. 2004, wirksam seit 1. 1. 2005, ist Bestandteil des Erlasses).
 
 7
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
 Mittelschulen
 
-§ 22.7) Die Orientierungsarbeiten werden benotet. Diese Noten werden zusammen mit den übrigen Noten im entsprechenden Fach für die
+§ 22.9) Die Orientierungsarbeiten werden benotet. Diese Noten werden zusammen mit den übrigen Noten im entsprechenden Fach für die
 Notensetzung im ersten Semesterzeugnis der 2. Klasse verwendet.
 Fächer und Aufgabenstellung
 § 23. Die Schulleitung bestimmt neben Deutsch oder Mathematik
@@ -368,7 +375,7 @@ sind.
 § 25. Die Schlussprüfungen werden benotet. Die Noten werden im
 zweiten Semesterzeugnis der 2. Klasse separat ausgewiesen. Schlussprüfungen können vorbehältlich §§ 30 und 31 nicht wiederholt werden.
 
-7)
+9)
 
 8
 
@@ -386,7 +393,8 @@ oder praktische Arbeit und präsentieren sie mündlich.
 2
 Das Thema der Projektarbeit wird von den Schülerinnen und Schülern vorgeschlagen und von einer Lehrperson des Schulhauses, welche
 die Projektarbeit begleitet, genehmigt. Es kann aus jedem Pflichtfach
-der 1. und 2. Klasse oder jedem Pflichtwahlfach der 2. Klasse hervorgehen oder innerhalb dieser fächerübergreifend sein.
+der 1. und 2. Klasse oder jedem Pflichtwahlfach hervorgehen oder
+innerhalb dieser fächerübergreifend sein.10)
 3
 Die Schulleitung legt im voraus das Zustandekommen der Projektnote fest.
 4
@@ -408,29 +416,34 @@ der abnehmenden Schulen und Organisationen gutgeheissen werden.
 4
 Eine schriftliche Prüfung dauert max. 90 Minuten.
 Mündliche Prüfungen
-§ 28.8) Im A-Zug werden Schülerinnen und Schüler einzeln in einem
-Pflichtfach der 2. Klasse (ohne Deutsch, Mathematik und die Fächer
-der praktischen Prüfungen) oder – wo vorhanden – in einem Pflichtwahlfach der 2. Klasse ihrer Wahl von der in ihrer Klasse unterrichtenden Fachlehrperson mündlich geprüft.
+§ 28.11) Im A- und E-Zug werden Schülerinnen und Schüler einzeln in
+einem Pflichtfach (ohne Deutsch, Mathematik und die Fächer der
+praktischen Prüfungen) oder – wo vorhanden – einem Pflichtwahlfach
+ihrer Wahl von der in ihrer Klasse unterrichtenden Fachlehrperson
+mündlich geprüft.
 2
-Im E-Zug werden Schülerinnen und Schüler einzeln in einem Pflichtfach der 2. Klasse (ohne die schriftlich geprüften Fächer) oder – wo vorhanden – in einem Pflichtwahlfach der 2. Klasse ihrer Wahl von der in
-ihrer Klasse unterrichtenden Fachlehrperson mündlich geprüft.
-3
 Eine mündliche Prüfung dauert max. 20 Minuten.
 
-8)
+10)
 
-§ 28 Abs. 1 und 2 geändert durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
-2005).
+§ 26 Abs. 2 2. Satz geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
+2006). Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für
+Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse
+übertreten, gelten die bisherigen Bestimmungen fort.
+11)
+§ 28: Abs. 1 in der Fassung des RRB vom 24. 1. 2006 (wirksam seit 14. 8. 2006).
+Abschn. II dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die im Schuljahr 2006/2007 bereits in die 2. Klasse übertreten, gelten die bisherigen Bestimmungen fort. Abs. 2 aufgehoben durch
+denselben RRB, dadurch wurde der bisherige Abs. 3 zu Abs. 2.
 
 9
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
 Mittelschulen
 
 Praktische Prüfungen
-§ 29.9) Schülerinnen und Schüler werden einzeln in einem Fach ihrer
+§ 29.12) Schülerinnen und Schüler werden einzeln in einem Fach ihrer
 Wahl von der in ihrer Klasse unterrichtenden oder im Falle der Sportklassen für das Fach Sport von einer vom Rektorat bestimmten Fachlehrperson praktisch geprüft.
 2
 Prüfungsfach der allgemeinen Richtung kann Informatik, Hauswirtschaft, Sport, Bildnerisches Gestalten, Gestalten Werken oder Gestalten Textil sein.
@@ -467,12 +480,12 @@ Im Falle eines Ausschlusses ist eine einmalige Wiederholung der
 Schlussprüfung anlässlich der folgenden ordentlichen Schlussprüfung
 möglich.
 
-9)
+12)
+
+10
 
 § 29: Abs. 1 und 2 geändert durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
 2005); Abs. 3 in der Fassung und Abs. 4 und 5 beigefügt durch denselben RRB.
-
-10
 
 LernbeurteilungsV WBS
 
@@ -510,7 +523,7 @@ Die Schulleitung der Kleinklassen und der WBS I legen die Modifikationen in enge
 Lehrpersonen fest, welche in Klassen mit besonderem Lehrplan unterrichten.
 
 11
-1. 1. 2005 69
+1. 10. 2006 74
 
 413.310
 
