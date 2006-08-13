@@ -1,25 +1,26 @@
 ---
 jurisdiction: "AI"
 number: "415.011"
-title: "Standeskommissionsbeschluss über den Jugendsport"
+title: "Standeskommissionsbeschluss zur Sportverordnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/187637/de"
+version: "2006-08-14"
+source: "https://www.lexfind.ch/tolv/187636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/714"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 493
 
 Standeskommissionsbeschluss
-über den Jugendsport
+zur Sportverordnung
 vom 9. Oktober 20011
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 6, Art. 11 Abs. 4 und Art. 12 Abs. 1 lit. b der Sportverordnung vom
-19. Juni 2000,
+19. Juni 2000 (SportV),2
 beschliesst:
 Art. 1
 Der Kanton fördert und unterstützt die sportliche Betätigung der Jugend ab dem 7.
@@ -29,48 +30,56 @@ ausgeschlossenen Sportarten werden vom Kanton weder gefördert noch unterstützt
 
 Grundsatz
 
-Art. 2
-Der freiwillige Sportunterricht erfolgt in Form von aufgeteilten Sportkursen, Sportlagern, kantonalen Anlässen sowie Anlässen mit innovativem Charakter zur Einführung und zum Kennenlernen neuer Sportformen und Sportarten.
+Art. 23
+Der freiwillige Sportunterricht erfolgt in Form von Sportkursen, Sportlagern, kantonalen Anlässen sowie Anlässen mit innovativem Charakter zur Einführung und zum
+Kennenlernen neuer Sportformen und Sportarten.
 
 Sporttätigkeiten
 
-Art. 3
+Art. 34
 1
 
-Teilnahmeberechtigt am kantonalen Jugendsport sind Jugendliche beiderlei Geschlechtes mit Wohnsitz im Kanton Appenzell I.Rh., ab 1. Januar des Kalenderjahres, in welchem sie sieben Jahre alt werden, bis zum Beginn des vom Bund geförderten Jugend + Sport-Alters.
-
-Teilnahmeberechtigung
-
+Teilnahmeberechtigt am kantonalen Jugendsport sind Jugendliche beiderlei Geschlechtes mit Wohnsitz im Kanton Appenzell I.Rh., ab 1. Januar des Kalenderjahres, in welchem sie sieben Jahre alt werden, bis zum Beginn des vom Bund geförderten J + S-Alters.
 2
 
 Einzelanlässe, kantonale Anlässe und Anlässe mit innovativem Charakter werden
 für Teilnehmer* vom 7. bis zum 20. Altersjahr unterstützt.
-Art. 4
-1
 
-Leiterberechtigt sind anerkannte J+S-Leiter im betreffenden Sportfach mit einer Zusatzausbildung für Sporttätigkeit mit Jugendlichen des kantonalen Jugendsportes.
-2
+1 Mit Revisionen vom 4. Dezember 2001 und 14. August 2006.
+2 Titel und Ingress abgeändert durch StKB vom 14. August 2006.
+3 Abgeändert durch StKB vom 14. August 2006.
+4 Abs. 1 abgeändert durch StKB vom 14. August 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Als Zusatzausbildung im Sinne von Art. 4 Abs. 1 gelten folgende Kurse:
-a) Spezialkurse von Verbänden:
-1) Kinderfussballkurs (Schweiz. Fussballverband)
-2) Kindertenniskurs (Schweiz. Tennisverband)
-1 Mit Revisionen vom 4. Dezember 2001 und 10. Januar 2006.
-* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+Teilnahmeberechtigung
 
-Leiteranerkennung
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 493
 
 2
 
-3) Mini-Handballkurs (Schweiz. Handballverband)
-4) Schweiz. Jugendriegekurs mit J+S-Anerkennung (Schweiz. Turnverband)
-5) Jugend-Leichtathletikkurs (Schweiz. Leichtathletikverband)
-6) Eidg. Expertenkurse (BASPO, Eidg. Sportschule Magglingen; ESSM)
-b) Kantonaler Jugendsport-Ausbildungskurs (Sportamt Appenzell I.Rh.)
+Art. 41
+Leiteranerkennung
+
+1
+
+Leiterberechtigt sind anerkannte J+S-Leiter im betreffenden Sportfach mit einer
+Zusatzausbildung für Sporttätigkeit mit Jugendlichen des kantonalen Jugendsportes.
+2
+
+Als Zusatzausbildung im Sinne von Art. 4 Abs. 1 dieses Artikels gelten folgende
+Kurse:
+a) Spezialkurse von Verbänden:
+Kinderfussballkurs (Schweizerischer Fussballverband, SFV)
+Kindertenniskurs (Schweizerischer Tennisverband, SWISS TENNIS)
+Mini-Handballkurs (Schweizerischer Handball-Verband, SHV)
+Jugendriegekurs mit J+S-Anerkennung (Schweizerischer Turnverband,
+STV)
+Jugend-Leichtathletikkurs (Schweizerischer Leichtathletik-Verband, SLV)
+Eidg. Expertenkurse (Bundesamt für Sport, BASPO und Eidgenössische
+Sportschule Magglingen, ESSM);
+b) Kantonaler Jugendsport-Ausbildungskurs (Sportamt Appenzell I.Rh., nachfolgend Sportamt genannt).
 3
 
 Leiterberechtigt im kantonalen Jugendsport sind zudem auch alle Lehrkräfte.
@@ -81,34 +90,44 @@ In Ausnahmefällen kann die Leiteranerkennung auch dann erteilt werden, wenn der
 Bewerber nur den kantonalen Jugendsport-Ausbildungskurs besucht hat.
 5
 
-Die Leiteranerkennung wird auf Antrag durch die kantonale Sportkommission oder
-eines Ausschusses derselben erteilt.
-Art. 51
+Die Leiteranerkennung wird auf Antrag durch die kantonale Sportkommission
+erteilt.
+Art. 52
 Entschädigungen
+
+1
 
 Der Kanton unterstützt die Sporttätigkeiten für den kantonalen Jugendsport nach
 folgenden Ansätzen:
-a) für den freiwilligen Sportunterricht wie aufgeteilte Sportkurse sowie Sportlager
-mit Pauschalbeiträgen nach den Ansätzen des Bundes im Rahmen von Jugend
-+ Sport (J+S)
-b) Einzelanlässe, kantonale Anlässe und Anlässe mit innovativem Charakter werden mit Fr. 4.— pro Teilnehmer unterstützt.
+a) für den freiwilligen Sportunterricht, Sportkurse sowie Sportlager mit Pauschalbeiträgen nach den Ansätzen des Bundes im Rahmen von J+S;
+b) Einzelanlässe, kantonale Anlässe und Anlässe mit innovativem Charakter mit
+Fr. 4.— pro Teilnehmer.
 2
 
 Die Betreuung und Aufsicht durch J+S-Experten bei Sportkursen, Sportlagern, kantonalen Anlässen und Anlässen mit innovativem Charakter wird wie folgt entschädigt:
-a) Tagespauschale (Einsatz über 2 h) mit Fr. 60.—
-b) Pauschale (Einsatz bis 2 h) mit Fr. 30.—
-c) effektive Bahnkosten
+a) Tagespauschale (Einsatz über zwei Stunden) mit Fr. 60.—;
+b) Pauschale (Einsatz bis zwei Stunden) mit Fr. 30.—;
+c) effektive Bahnkosten;
 d) Reise mit privatem Auto: Fr. 0.70/km.
-Art. 6
+
+1 Abs. 2 und 5 abgeändert durch StKB vom 14. August 2006.
+2 Ergänzt (Abs. 2) durch StKB vom 4. Dezember 2001. Abgeändert durch StKB vom 14. August 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+3
+
+493
+
+Art. 61
+Der Vollzug der Sportgesetzgebung obliegt dem Sportamt, soweit nicht andere Zuständigkeiten gegeben sind, . Dem Erziehungsdepartement und dem Sportamt wird
+eine kantonale Sportkommission als beratendes Organ zur Seite gestellt.
+
 Organisation
 
-Der Vollzug des Sportgesetzes und der entsprechenden Verordnung und Beschlüsse obliegt dem kantonalen Sportamt, welches dem Erziehungsdepartement unterstellt ist. Dem Departement und dem Sportamt wird eine kantonale Sportkommission
-als beratendes Organ zur Seite gestellt.
-Art. 7
+Art. 72
+Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+1 Abgeändert durch StKB vom 14. August 2006.
+2 Letzter Teilsatz aufgehoben durch StKB vom 14. August 2006.
 
 Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft; er ersetzt denjenigen vom 27. Oktober 1992.
-
-1 Ergänzt (Abs. 2) durch StKB vom 4. Dezember 2001. Abgeändert (Abs. 2 lit. d) durch StKB vom
-10. Januar 2006 (Inkrafttreten: 1. Januar 2006).
