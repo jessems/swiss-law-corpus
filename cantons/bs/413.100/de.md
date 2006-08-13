@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.100"
 title: "Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium"
 lang: "de"
-version: "2003-08-11"
-source: "https://www.lexfind.ch/tolv/18498/de"
+version: "2006-08-14"
+source: "https://www.lexfind.ch/tolv/18500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4328"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Lernberichte berechtigt.
 SG 410.100.
 
 1
-1. 10. 2003 65
+1. 10. 2006 74
 
 413.100
 
@@ -104,8 +104,9 @@ iii. übertritte von der os in die weiterführenden schulen
 Zuteilungsentscheid
 § 8. Die Schülerinnen und Schüler werden entweder der Weiterbildungsschule (WBS I) oder dem Gymnasium zugeteilt.
 Grundlage
-§ 9. Massgebend für den Zuteilungsentscheid sind die in der 3. Klasse
-erbrachten Leistungen in allen Pflichtfächern sowie das Lern-, Arbeitsund Sozialverhalten. Die Leistungen werden mit Punkten erfasst.
+§ 9.2) Massgebend für den Zuteilungsentscheid sind die in der
+3. Klasse erbrachten Leistungen in allen Pflichtfächern sowie das
+Lern-, Arbeits- und Sozialverhalten. Die Leistungen werden mit Punkten erfasst.
 2
 Die Leistungserfassung ist eine gewichtete und pädagogisch begründete Gesamtbeurteilung, die sich nicht rechnerisch aus den einzelnen
 lernzielorientierten Bewertungen im jeweiligen Fach ableitet.
@@ -114,9 +115,10 @@ Sie erfolgt im dritten Quartal der 3. Klasse.
 4
 Massgebend ist das ungerundete Total der erreichten Punkte, das
 sich wie folgt berechnet:
-– Summe der jeweiligen Punkte in den Fächern Deutsch, Französisch
-und Mathematik
+– Summe der jeweiligen Punkte in den Fächern Deutsch und Mathematik
 zuzüglich
+– ungerundetem Durchschnitt der Punkte in den Fächern Französisch
+und Englisch
 – ungerundetem Durchschnitt der Punkte in den Fächern Geschichte
 und Geographie/Naturlehre
 zuzüglich
@@ -135,19 +137,25 @@ A-Zug der WBS I
 3
 Der Zuteilungsentscheid erfolgt lernzielorientiert und unabhängig
 vom Besuch des Grund- oder Erweiterungskurses in Deutsch, Französisch und Mathematik.
-4
-Fremdsprachige Schülerinnen und Schüler können in einzelnen Fächern aufgrund individueller Lernziele beurteilt werden. In diesem Fall
-ist unter Bemerkungen auf die Fremdsprachigkeit und die individuelle
-Beurteilung hinzuweisen.
 2
 
+2)
+
+§ 9: Abs. 4 1. Lemma geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
+2006); 2. Lemma eingefügt durch denselben RRB; dadurch wurden die bisherigen Lemmata 2 und 3 zu Lemmata 3 und 4.
+
 3
-1. 10. 2003 65
+1. 10. 2006 74
 
 413.100
 
 Mittelschulen
 
+4
+
+Fremdsprachige Schülerinnen und Schüler können in einzelnen Fächern aufgrund individueller Lernziele beurteilt werden. In diesem Fall
+ist unter Bemerkungen auf die Fremdsprachigkeit und die individuelle
+Beurteilung hinzuweisen.
 Definitive Zuteilung
 § 11. Eine definitive Zuteilung erhalten Schülerinnen und Schüler
 entsprechend den erreichten Punkten für folgende weiterführende
@@ -206,4 +214,4 @@ Diese Verordnung ist zu publizieren; sie wird auf den Beginn des
 Schuljahres 2003/2004 am 11. August 2003 wirksam.
 
 5
-1. 10. 2003 65
+1. 10. 2006 74
