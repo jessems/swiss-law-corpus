@@ -1,35 +1,35 @@
 ---
 jurisdiction: "AI"
 number: "340.002"
-title: "Standeskommissionsbeschluss betreffend den tageweisen Strafvollzug und die Halbgefangenschaft"
+title: "Standeskommissionsbeschluss über den tageweisen Strafvollzug und die Halbgefangenschaft"
 lang: "de"
-version: "1995-04-04"
-source: "https://www.lexfind.ch/tolv/187514/de"
+version: "2006-08-14"
+source: "https://www.lexfind.ch/tolv/187513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/873"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 41. Nachtrag – Juli 1995
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 372
 
 Standeskommissionsbeschluss
-betreffend
+über
 den tageweisen Strafvollzug und die
 Halbgefangenschaft
-vom 4. April 1995
+vom 4. April 19951
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 4 der Verordnung vom 13. November 1973 zum Schweizerischen
-Strafgesetzbuch (VStGB 1) und Art. 1 VStGB 3 sowie Art. 158 des Gesetzes über
-die Strafprozessordnung für den Kanton Appenzell I. Rh. vom 27. April 1986
-(StPO),
+Strafgesetzbuch (VStGB 1) und Art. 1 der Verordnung 3 vom 16. Dezember 1985
+zum Schweizerischen Strafgesetzbuch (VStGB 3) sowie Art. 173 Abs. 1 des Gesetzes über die Strafprozessordnung für den Kanton Appenzell I. Rh. vom 27. April
+1986 (StPO),2
 beschliesst:
 
 I. Allgemeine Bestimmungen
-Art. 1
-Für den tageweisen Strafvollzug bzw. den Vollzug in der Form der Halbgefangenschaft bedarf es einer Bewilligung des Justiz- und Polizeidepartementes.
+Art. 13
+Für den tageweisen Strafvollzug bzw. den Vollzug in der Form der Halbgefangenschaft bedarf es einer Bewilligung des Justiz- Polizei- und Militärdepartementes.
 
 Grundsatz
 
@@ -41,30 +41,31 @@ personellen Voraussetzungen gegeben sind.
 
 Vollzugsort
 
-Art. 3
+Art. 34
 1
 
-Das kantonale Polizeiamt setzt sich zur Abklärung des tageweisen Strafvollzuges
-bzw. des Vollzuges in der Form der Halbgefangenschaft mit dem rechtskräftig Verurteilten in Verbindung. Ein entsprechendes Gesuch ist vom Verurteilten mit schriftlicher Begründung an das kantonale Polizeiamt zu stellen.
-
+Die Verwaltungspolizei setzt sich zur Abklärung des tageweisen Strafvollzuges
+bzw. des Vollzuges in der Form der Halbgefangenschaft mit dem rechtskräftig Verurteilten* in Verbindung. Ein entsprechendes Gesuch ist vom Verurteilten mit schriftlicher Begründung an die Verwaltungspolizei zu stellen.
 2
 
-Das Polizeiamt klärt zuhanden des Landesfähnrichs die Voraussetzungen ab.
-Letzterer entscheidet anschliessend über das Gesuch und erlässt einen Strafantrittsbefehl.
-
-3
-
-Das Polizeiamt ordnet in zeitlicher Hinsicht den Vollzug der Strafen im Sinne dieses
-Beschlusses an.
+Sie klärt zuhanden des Landesfähnrichs die Voraussetzungen ab. Letzterer entscheidet anschliessend über das Gesuch und erlässt einen Strafantrittsbefehl.
+1 Mit Revision vom 14. August 2006.
+2 Titel und Ingress abgeändert durch StKB vom 14. August 2006.
+3 Abgeändert durch StKB vom 14. August 2006.
+4 Abgeändert durch StKB vom 14. August 2006.
+* Die Verwendung der männlichen Bezeichnung gilt sinngemäss für beide Geschlechter.
 
 Gesuch und Entscheid
 
-Gesetzessammlung Appenzell I. Rh. – 41. Nachtrag – Juli 1995
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 372
 
 2
 
+3
+
+Sie ordnet in zeitlicher Hinsicht den Vollzug der Strafen im Sinne dieses Beschlusses an.
 Art. 4
 Vollzugskosten
 
@@ -101,7 +102,6 @@ widerrufen, wenn
 a) die Voraussetzungen für deren Gewährung wegfallen;
 b) der Gefangene die Vergünstigung missbraucht, z.B. indem er die in der Bewilligung enthaltenen Bedingungen und Auflagen verletzt, oder
 c) der Gefangene auf die Weiterführung verzichtet.
-
 2
 
 Der Verurteilte ist vor dem Entscheid anzuhören.
@@ -109,25 +109,29 @@ Der Verurteilte ist vor dem Entscheid anzuhören.
 3
 
 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
-Art. 7
+Art. 71
 
 Besondere Bestimmungen
 
-Die besonderen Vollzugsformen sind nicht zulässig bei in Haft umgewandelten Bussen. Sie sind ebenso ausgeschlossen bei Flucht- oder Gemeingefahr sowie für
-Reststrafen.
+Die besonderen Vollzugsformen sind nicht zulässig bei in Freiheitsstrafe umgewandelten Bussen. Sie sind ebenso ausgeschlossen bei Flucht- oder Gemeingefahr
+sowie für Reststrafen.
+Art. 82
 
 Urlaub
 
 1
 
-Art. 8
 Die Urlaubsregelung richtet sich nach den jeweils gültigen Richtlinien der Ostschweizerischen Strafvollzugskommission.
-
 2
 
-Zuständig für die Bewilligung von Urlaub ist der Vorsteher des Polizeiamtes. Diesbezüglich können dem Gefangenen verbindliche Auflagen betreffend Übernachtungsort und Alkoholverbot etc. auferlegt werden.
+Zuständig für die Bewilligung von Urlaub ist die Verwaltungspolizei. Diesbezüglich
+können dem Gefangenen verbindliche Auflagen betreffend Übernachtungsort und
+Alkoholverbot etc. auferlegt werden.
 
-Gesetzessammlung Appenzell I. Rh. – 41. Nachtrag – Juli 1995
+1 Abgeändert durch StKB vom 14. August 2006.
+2 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 372
@@ -138,89 +142,72 @@ Besuche werden grundsätzlich nicht gewährt, sofern die Gefangenen die Gelegenh
 Besuche
 
 II. Halbgefangenschaft
-Art. 10
-1
-
-Die Verbüssung von Freiheitsstrafen in Form der Halbgefangenschaft ist zulässig
-bei Strafen zwischen sieben Tagen und sechs Monaten.
+Art. 101
+Freiheitsstrafen von sechs Monaten bis zu einem Jahr können im Sinne des
+Schweizerischen Strafgesetzbuches in der Form der Halbgefangenschaft vollzogen
+werden.
 
 Halbgefangenschaft
 
-2
-
-Bei der Halbgefangenschaft verbringt der Gefangene während der Dauer der Strafverbüssung die Ruhezeit und seine gesamte Freizeit im Gefängnis. Ausserhalb des
-Gefängnisses setzt er seine bisherige Arbeit oder eine begonnene Ausbildung fort.
-Die Halbgefangenschaft setzt jedoch voraus, dass der Gefangene bei Strafantritt in
-ungekündigter Stellung oder in Berufsausbildung steht und dass er die Arbeit oder
-Ausbildung während der Vollzugsdauer und darüber hinaus beibehalten kann; bei
-genügendem Nachweis der Berufstätigkeit kann die Halbgefangenschaft auch einem Selbständigerwerbenden gewährt werden.
-3
-
-Die Zeit einer allfälligen Arbeits- oder Ausbildungsunfähigkeit ist im Gefängnis zu
-verbringen, sofern nicht Gründe für einen Vollzugsunterbruch vorliegen.
-Art. 11
-Gefangene in der erleichterten Vollzugsform der Halbgefangenschaft können während der Arbeitszeit ihren Hausarzt oder Zahnarzt aufsuchen. Bei Arbeitsunfähigkeit
-muss der Gefangene auf der Zelle bleiben. Er hat das Anrecht auf Besuche bei seinem behandelnden Arzt.
+Art. 112
+Gefangene in der erleichterten Vollzugsform der Halbgefangenschaft können während der Arbeitszeit ihren Arzt aufsuchen. Bei Arbeitsunfähigkeit muss der Gefangene auf der Zelle bleiben. Er hat ebenfalls das Anrecht auf Besuche bei seinem
+behandelnden Arzt.
 
 Arztvisite
 
-Art. 12
+Art. 123
 1
 
 Die näheren Bestimmungen über den Vollzug, so auch die Aufenthaltszeiten im
-Gefängnis werden durch das Polizeiamt geregelt. Grundsätzlich kann das Gefängnis frühestens um 07.00 Uhr verlassen werden. Die Abwesenheit im Gefängnis darf
-für die Ausübung der Erwerbstätigkeit höchstens 13 Stunden dauern.
+Gefängnis werden durch die Verwaltungspolizei geregelt. Grundsätzlich kann das
+Gefängnis frühestens um 07.00 Uhr verlassen werden. Die Abwesenheit im Gefängnis darf für die Ausübung der Erwerbstätigkeit höchstens 13 Stunden dauern.
 
-Weitere Bedingungen
+Weitere
+gungen
+
+Bedin-
 
 2
 
 Samstagsarbeit wird bei ausgewiesenen «Notständen» bewilligt, jedoch längstens
 bis 14.00 Uhr.
-Art. 13
+Art. 134
 1
 
-Bezüglich gesetzlichen Mindestanforderungen für die bedingte Entlassung wird auf
-die Bundesgesetzgebung verwiesen.
+Die gesetzlichen Mindestanforderungen für die bedingte Entlassung richten sich
+nach der Bundesgesetzgebung.
+2
+
+Das Gesuch um bedingte Entlassung ist schriftlich zuhanden der zuständigen Behörden an die Verwaltungspolizei zu richten. Die zuständige Behörde prüft von Amtes wegen, ob der Gefangene bedingt entlassen werden kann. Die Verwaltungspolizei hat einen schriftlichen Führungsbericht zu erstellen.
+
+1 Neue Fassung durch StKB vom 14. August 2006.
+2 Abgeändert durch StKB vom 14. August 2006.
+3 Abgeändert (Abs. 1) durch StKB vom 14. August 2006.
+4 Abgeändert durch StKB vom 14. August 2006.
 
 Bedingte Entlassung
 
-Gesetzessammlung Appenzell I. Rh. – 41. Nachtrag – Juli 1995
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 372
 
 4
 
-2
-
-Das Gesuch um bedingte Entlassung ist schriftlich zuhanden der zuständigen Behörden an das Polizeiamt zu richten. Die zuständige Behörde prüft zudem von Amtes wegen, ob der Gefangene bedingt entlassen werden kann. Diesbezüglich hat
-das Polizeiamt einen schriftlichen Führungsbericht abzugeben.
-
 III. Tageweiser Vollzug
 
-Art. 14
+Art. 141
 Tageweiser
 Vollzug
 
-1
+Freiheitstrafen von nicht mehr als vier Wochen können auf Gesuch hin im Sinne des
+Schweizerischen Strafgesetzbuches tageweise vollzogen.
 
-Für Haft-, Gefängnis- und Einschliessungsstrafen zwischen 3 Tagen und 14 Tagen
-ist der tageweise Vollzug zulässig.
-2
-
-Der tageweise Vollzug setzt voraus, dass der Verurteilte bei ununterbrochenem
-Vollzug einen unverhältnismässigen Nachteil erleiden müsste, so z.B. seine Arbeitsoder Lehrstelle verlieren würde.
-3
-
-Die Strafe wird in Teilen von jeweils mindestens zwei Tagen vollzogen; die einzelnen Teile sollen nicht mehr als zwei Wochen auseinanderliegen.
-Art. 15
-
-Rechtsmittel
-
-Gegen Entscheide des Landesfähnrichs kann innert 10 Tagen schriftlich und begründet bei der Standeskommission Rekurs eingereicht werden.
-Art. 16
-
+Art. 152
+Art. 163
 Inkrafttreten
 
-Dieser Beschluss tritt mit der Annahme durch die Standeskommission in Kraft und
-ersetzt denjenigen vom 18. August 1981.
+Dieser Beschluss tritt mit der Annahme durch die Standeskommission in Kraft.
+
+1 Neue Fassung durch StKB vom 14. August 2006.
+2 Aufgehoben durch StKB vom 14. August 2006.
+3 Abgeändert durch StKB vom 14. August 2006.
