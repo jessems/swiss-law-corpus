@@ -1,61 +1,64 @@
 ---
 jurisdiction: "AI"
 number: "160.411"
-title: "Standeskommissionsbeschluss betreffend die Aufrechterhaltung von Ruhe und Ordnung an der Landsgemeinde"
+title: "Standeskommissionsbeschluss über die Sicherung des ungestörten Ablaufs der Landsgemeinde"
 lang: "de"
-version: "2002-04-15"
-source: "https://www.lexfind.ch/tolv/187655/de"
+version: "2006-08-14"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.411/versions/1081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1464"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 52. Nachtrag – Dezember 2002
-1
+160.411
 
-509
+Standeskommissionsbeschluss über die Sicherung des ungestörten Ablaufs der Landsgemeinde
 
-Standeskommissionsbeschluss
-betreffend
-die Aufrechterhaltung von Ruhe
-und Ordnung an der Landsgemeinde
-vom 15. April 2002
+vom 14.08.2006 (Stand 14.08.2006)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 18 der Verordnung betreffend die Landsgemeinde und die Gemeindeversammlungen vom 21. November 1924,
+
+gestützt auf Art. 19 des Übertretungsstrafgesetzes vom 30. April 2006 (UeStG),
+
 beschliesst:
-Art. 1
-1
 
-Der regierende Landammann sorgt für den ungestörten Gang der Verhandlungen.
-Er kann Dritte und im Fall grober oder wiederholter Ordnungsstörungen auch Beteiligte oder ihre Vertreter von der Landsgemeinde wegweisen.
-2
+###### Art. 1
 
-Erscheint die Sicherheit von Personen oder Sachen gefährdet, so veranlasst er
-polizeilichen Schutz und wenn nötig die Durchsuchung von Personen und Sachen.
-Art. 2
-Für den Landsgemeindesonntag gilt für den gesamten innern Landesteil ein Demonstrationsverbot. Das Verteilen von Flugblättern, die Verwendung von Transparenten sowie der Gebrauch von Megaphonen und Tonwiedergabegeräten jeglicher
-Art im Umfeld der Landsgemeinde ist verboten.
-Art. 3
-1
+<sup>1</sup> Der regierende Landammann sorgt für den ungestörten Gang der Verhandlungen. Er kann Dritte und im Fall grober oder wiederholter Ordnungsstörungen auch Beteiligte oder ihre Vertreter[^1] von der Landsgemeinde wegweisen.
 
-Die Kantonspolizei ist ermächtigt:
-a. Allfällige Flugblätter, Transparente, Tonwiedergabegeräte, Megaphone etc.
-einzuziehen und vorläufig zu beschlagnahmen;
-b. Allfällige Störer im Bedarfsfall bis zum Abschluss der Landsgemeinde in Gewahrsam zu nehmen;
-c. Demonstrationen vor, während und nach der Landsgemeinde auf dem Gebiet
-des innern Landesteils aufzulösen.
-2
+<sup>2</sup> Erscheint die Sicherheit von Personen oder Sachen gefährdet, so veranlasst er polizeilichen Schutz und wenn nötig die Durchsuchung von Personen und Sachen.
 
-Die Kantonspolizei ist befugt, die entsprechenden personellen und materiellen Mittel im Bedarfsfall ohne Verzug bei benachbarten Polizeikorps anzufordern.
-3
+###### Art. 2
 
-Der regierende Landammann kann die Feuerwehr der Kantonspolizei unterstellen,
-welcher in diesem Falle die vollen polizeilichen Befugnisse zukommen.
+<sup>1</sup> Für den Landsgemeindesonntag gilt für den gesamten innern Landesteil ein Demonstrationsverbot. Das Verteilen von Flugblättern, die Verwendung von Transparenten sowie der Gebrauch von Megaphonen und Tonwiedergabegeräten jeglicher Art im Umfeld der Landsgemeinde ist verboten.
 
-Gesetzessammlung Appenzell I. Rh. – 52. Nachtrag – Dezember 2002
+###### Art. 3
 
-509
+<sup>1</sup> Die Kantonspolizei ist ermächtigt:
 
-2
+- a) Allfällige Flugblätter, Transparente, Tonwiedergabegeräte, Megaphone etc. einzuziehen und vorläufig zu beschlagnahmen;
+- b) Allfällige Störer im Bedarfsfall bis zum Abschluss der Landsgemeinde in Gewahrsam zu nehmen;
+- c) Demonstrationen vor, während und nach der Landsgemeinde auf dem Gebiet des innern Landesteils aufzulösen.
 
-Art. 4
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+<sup>2</sup> Die Kantonspolizei ist befugt, die entsprechenden personellen und materiellen Mittel im Bedarfsfall ohne Verzug bei benachbarten Polizeikorps anzufordern.
+
+<sup>3</sup> Der regierende Landammann kann die Feuerwehr der Kantonspolizei unterstellen, welcher in diesem Falle die vollen polizeilichen Befugnisse zukommen.
+
+###### Art. 4
+
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 14.08.2006 | 14.08.2006 | Erlass | Erstfassung | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 14.08.2006 | 14.08.2006 | Erstfassung | - |
+
+[^1]: Der Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
