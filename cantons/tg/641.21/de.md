@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.21"
 title: "Verordnung des Regierungsrates über das Halten von Hunden"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/86898/de"
+version: "2006-08-15"
+source: "https://www.lexfind.ch/tolv/86899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17648"
 format: "pdf"
 ---
@@ -33,15 +33,6 @@ ist die Animal Identity Service AG (ANIS).
 2
 Die Rahmenbedingungen werden in einem Vertrag mit dem Departement
 geregelt.
-§ 3 4)
-1
-Für die Registrierung eines Hundes hat die ANIS Anspruch auf eine
-Gebühr von maximal 20 Franken zuzüglich Mehrwertsteuer. Die Gebühr
-kann an die Teuerung angepasst werden.
-2
-Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr zusammen
-mit den Kosten für die Kennzeichnung des Hundes in Rechnung. Die
-Registrierungsgebühr ist an die ANIS zu überweisen.
 
 Grundsatz
 
@@ -50,14 +41,23 @@ Zuständigkeit
 Kennzeichnung
 und Registrierung
 
+§ 3 4)
+5)1 Für die Registrierung eines Hundes hat die ANIS Anspruch auf eine
+Gebühr von maximal Fr. 25.– zuzüglich Mehrwertsteuer.
+2
+Der Tierarzt stellt dem Hundehalter die Registrierungsgebühr zusammen
+mit den Kosten für die Kennzeichnung des Hundes in Rechnung. Die
+Registrierungsgebühr ist an die ANIS zu überweisen.
+
 Registrierungsgebühr
 
 1) 641.2
 2) Eingefügt durch RRV vom 29. März 1994.
 3) Fassung gemäss RRV vom 29. Juni 1999.
 4) Fassung gemäss RRV vom 20. Dezember 2005.
+5) Fassung gemäss RRV vom 4. Juli 2006, in Kraft gesetzt auf den 15. August
 
-1/2006
+2006.
 
 1
 
@@ -67,11 +67,8 @@ Weitergehende
 Nutzung der
 Datenbank
 
-Halten von Hunden - RRV
-
-§ 4 1)
-Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
-§ 5 1)
+Meldungen bei
+Hundebissvorfällen
 
 Kranke und
 gefährliche
@@ -80,8 +77,18 @@ Hunde
 Herrenlose und
 entlaufene Hunde
 
-§ 6
+Halten von Hunden - RRV
+
+§ 4 1)
+Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
+§ 5 2)
 1
+Die Meldepflicht bei Hundebissvorfällen gemäss Artikel 34a der Tierschutzverordnung des Bundes gilt auch für Polizeiorgane und Tierheime.
+2
+Meldestelle ist das Veterinäramt, welches die Meldungen zu statistischen
+Zwecken erfasst und an die zuständige Gemeinde oder das Veterinäramt
+des zuständigen Kantons zur Bearbeitung weiterleitet.
+§ 6
 Der Gemeinderat ordnet die Beseitigung von Hunden, welche wegen
 ansteckender Krankheiten gefährlich sind, nach einer Untersuchung durch
 den Bezirkstierarzt auf dessen Antrag hin an. Die Vorschriften der
@@ -89,6 +96,8 @@ Tierseuchengesetzgebung bleiben vorbehalten.
 2
 Die Beseitigung von Hunden wegen bösartiger Eigenschaften darf nicht
 ohne vorhergehende Mahnung erfolgen.
+1
+
 § 7
 1
 Entlaufene Hunde sind von ihrem Halter unverzüglich öffentlich auszuschreiben.
@@ -106,30 +115,24 @@ geeigneten Platz versorgt. Der Finder kann verlangen, dass der Hund ihm
 Lässt sich der Hund nirgends unterbringen, wird er beseitigt. In diesem
 Falle trägt die Gemeinde die Kosten.
 
-II. Hundesteuer
-Hundezüchter
-und
-Hundehändler
-
-§ 8
-1
-Als Hundezüchter oder Hundehändler im Sinne des § 10 Absatz 2 des
-Gesetzes 2) ist anerkannt,
-a. wer die gewerbsmässige Zucht von Hunden betreibt,
 1) Fassung gemäss RRV vom 20. Dezember 2005.
-2) 641.2
+2) Fassung gemäss RRV vom 20. Dezember 2005; § wieder eingefügt durch RRV
+
+vom 29. August 2006.
 
 2
-
-1/2006
 
 Halten von Hunden - RRV
 
 641.21
 
-b.
-
-wer gewerbsmässig mit Hunden Handel betreibt und im Besitze der
+II. Hundesteuer
+§ 8
+1
+Als Hundezüchter oder Hundehändler im Sinne des § 10 Absatz 2 des
+Gesetzes 1) ist anerkannt,
+a. wer die gewerbsmässige Zucht von Hunden betreibt,
+b. wer gewerbsmässig mit Hunden Handel betreibt und im Besitze der
 kantonalen tierschutzrechtlichen Bewilligung ist und
 c. wer die dafür erforderlichen Einrichtungen besitzt.
 2
@@ -153,24 +156,21 @@ Gesellschaft;
 g. für Blindenhunde die Funktion als Blindenführhund.
 2
 Für den Entscheid über die Steuerbefreiung ist die Hundesteuerbezugsstelle zuständig.
-§ 10
-Keine Hundesteuer ist zu entrichten:
-a. bei Wohnsitzwechsel des Hundehalters, sofern die Steuer des laufenden Jahres bereits in einer anderen Gemeinde des Kantons oder in
-einem anderen Kanton entrichtet wurde;
-b. für Hunde, die sich weniger als drei Monate im Kanton aufhalten;
-c. für Hunde, welche als Ersatz für einen bereits versteuerten Hund
-angeschafft werden.
 
-1/2006
+Hundezüchter
+und
+Hundehändler
 
 Steuerbefreiung
 
-Keine
-Hundesteuer
+1) 641.2
 
 3
 
 641.21
+
+Keine
+Hundesteuer
 
 Keine Steuerrückerstattung
 
@@ -178,18 +178,24 @@ Steuerbezug
 
 Halten von Hunden - RRV
 
+§ 10
+Keine Hundesteuer ist zu entrichten:
+a. bei Wohnsitzwechsel des Hundehalters, sofern die Steuer des laufenden Jahres bereits in einer anderen Gemeinde des Kantons oder in
+einem anderen Kanton entrichtet wurde;
+b. für Hunde, die sich weniger als drei Monate im Kanton aufhalten;
+c. für Hunde, welche als Ersatz für einen bereits versteuerten Hund
+angeschafft werden.
 § 11
 Die Hundesteuer wird weder ganz noch teilweise zurückerstattet, wenn
 ein Hund nicht während des ganzen Jahres gehalten wird, oder wenn ein
 Hundehalter seinen Wohnsitz in der Gemeinde während des Jahres aufgibt.
 § 12
+1
 Die Hundesteuer ist spätestens bis zum 30. April beziehungsweise bis
 einen Monat nach der Anmeldung des Hundes zu entrichten.
 2
 Rekurs und Beschwerde hemmen den Bezug der Hundesteuer bis zum
 rechtskräftigen Entscheid.
-1
-
 § 13 1)
 
 III. Schlussbestimmung
@@ -201,5 +207,3 @@ Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 1) Fassung gemäss RRV vom 29. Juni 1999.
 
 4
-
-1/2006
