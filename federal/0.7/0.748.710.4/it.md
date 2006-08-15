@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convenzione del 1° marzo 1991 sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento (con All.)"
 lang: "it"
-version: "2005-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050915-it-pdf-a.pdf"
+version: "2006-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20060816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20060816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19942
 Ratificata dalla Svizzera con strumento depositato il 3 aprile 1995
 Entrata in vigore per la Svizzera il 21 giugno 1998
 
-(Stato 15 novembre 2005)
+(Stato 5 settembre 2006)
 
 Gli Stati contraenti alla presente Convenzione,
 consapevoli delle incidenze degli atti di terrorismo sulla sicurezza nel mondo,
@@ -37,7 +37,7 @@ da garantire che gli esplosivi plastici ed in foglie siano debitamente contrasse
 fini del rilevamento,
 considerando la Risoluzione 635 del Consiglio di sicurezza delle Nazioni Unite del
 14 giugno 1989, nonché la Risoluzione 44/29 dell’Assemblea generale delle Nazioni
-Unite del 4 dicembre 1989 che invita con urgenza 1’Organizzazione dell’aviazione
+Unite del 4 dicembre 1989 che invita con urgenza l’Organizzazione dell’aviazione
 civile internazionale ad intensificare i lavori da essa svolti ai fini della elaborazione
 di un regime internazionale di contrassegno degli esplosivi plastici o in foglie ai fini
 del rilevamento,
@@ -459,15 +459,13 @@ Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
 0.748.710.4
 
-Campo d’applicazione il 15 settembre 2005
+Campo d’applicazione il 16 agosto 20065
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione
 di successione (S)
-
-Entrata in vigore
 
 Afghanistana
 Albaniaa
@@ -508,7 +506,6 @@ Estoniaa
 Filippinea
 Finlandiab
 Franciab
-Gambiaa
 
 1° ottobre
 20 ottobre
@@ -621,7 +618,6 @@ Gambiaa
 17 dicembre
 5 dicembre
 21 maggio
-20 giugno
 
 2001
 2002 A
@@ -638,7 +634,6 @@ Gambiaa
 2003
 2001
 1997
-2000 A
 
 1° luglio
 19 novembre
@@ -655,7 +650,6 @@ Gambiaa
 15 febbraio
 3 febbraio
 21 giugno
-19 agosto
 
 1997
 2002
@@ -672,7 +666,13 @@ Gambiaa
 2004
 2002
 1998
-2000
+
+5
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 11
 
@@ -687,6 +687,7 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Gambiaa
 Georgiaa
 Germaniab
 Ghanaa
@@ -723,13 +724,15 @@ Messicoa
 Moldaviaa
 Monacoa
 Mongoliaa
+Mozambico* a
 Myanmar* a
+Naurua
+Nicaraguaa
 Nigeriaa
 Norvegiab
 Nuova Zelandaa e
-Omana
-Paesi Bassia
 
+20 giugno
 25 aprile
 17 dicembre
 22 aprile
@@ -766,17 +769,19 @@ Paesi Bassia
 1° dicembre
 14 maggio
 22 settembre
+15 marzo
 1° settembre
+3 aprile
+10 gennaio
 10 maggio
 9 luglio
 19 dicembre
-13 dicembre
-4 maggio
 
 12
 
 Entrata in vigore
 
+2000 A
 2000 A
 1998
 1998
@@ -813,13 +818,15 @@ Entrata in vigore
 1997 A
 1998 A
 1999 A
+2006 A
 2004 A
+2006 A
+2006
 2002 A
 1992
 2003
-2001 A
-1998
 
+19 agosto
 24 giugno
 15 febbraio
 21 giugno
@@ -856,13 +863,15 @@ Entrata in vigore
 21 giugno
 13 luglio
 21 novembre
+14 maggio
 31 ottobre
+2 giugno
+11 marzo
 9 luglio
 21 giugno
 17 febbraio
-11 febbraio
-3 luglio
 
+2000
 2000
 1999
 1998
@@ -899,12 +908,13 @@ Entrata in vigore
 1998
 1998
 1999
+2006
 2004
+2006
+2006
 2002
 1998
 2004
-2002
-1998
 
 Contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento
 
@@ -915,6 +925,8 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Omana
+Paesi Bassia
 Palaua
 Panamaa
 Paraguaya
@@ -935,6 +947,7 @@ Saint Kitts e Nevisa
 Samoaa
 Seicellea
 Senegala
+Serbiaa
 Singaporea
 Siria* a
 Slovacchiab
@@ -947,6 +960,7 @@ Sudana
 Surinamea
 Svizzerab
 Swazilanda
+Tagikistana
 Tanzaniaa
 Togoa
 Tongaa
@@ -955,8 +969,9 @@ Tunisiaa
 Turchia*
 Turkmenistana
 Ucrainaa
-Ugandaa
 
+13 dicembre
+4 maggio
 30 novembre
 12 aprile
 15 ottobre
@@ -977,6 +992,7 @@ Ugandaa
 9 luglio
 14 agosto
 11 febbraio
+22 giugno
 20 gennaio
 29 settembre
 20 marzo
@@ -989,6 +1005,7 @@ Ugandaa
 27 marzo
 3 aprile
 13 maggio
+18 luglio
 11 febbraio
 22 luglio
 10 dicembre
@@ -997,12 +1014,13 @@ Ugandaa
 14 dicembre
 14 gennaio
 18 marzo
-2 luglio
 
 0.748.710.4
 
 Entrata in vigore
 
+2001 A
+1998
 2001 A
 1996 A
 2004 A
@@ -1023,6 +1041,7 @@ Entrata in vigore
 1998 A
 2003 A
 2004
+2006 A
 2003 A
 2004 A
 1995 S
@@ -1035,6 +1054,7 @@ Entrata in vigore
 2003 A
 1995
 2003 A
+2006 A
 2003 A
 2003
 2002 A
@@ -1043,8 +1063,9 @@ Entrata in vigore
 1994
 2005 A
 1999
-2004 A
 
+11 febbraio
+3 luglio
 29 gennaio
 21 giugno
 14 dicembre
@@ -1065,6 +1086,7 @@ Entrata in vigore
 7 settembre
 13 ottobre
 11 aprile
+21 agosto
 21 marzo
 28 novembre
 21 giugno
@@ -1077,6 +1099,7 @@ Entrata in vigore
 26 maggio
 21 giugno
 12 luglio
+16 settembre
 12 aprile
 20 settembre
 8 febbraio
@@ -1085,10 +1108,11 @@ Entrata in vigore
 21 giugno
 16 marzo
 17 maggio
-31 agosto
 
 2002
 1998
+2002
+1998
 2004
 1998
 2002
@@ -1107,6 +1131,7 @@ Entrata in vigore
 1998
 2003
 2004
+2006
 2003
 2004
 1998
@@ -1119,6 +1144,7 @@ Entrata in vigore
 2003
 1998
 2003
+2006
 2003
 2003
 2003
@@ -1127,8 +1153,6 @@ Entrata in vigore
 1998
 2005
 1999
-2004
-
 13
 
 0.748.710.4
@@ -1142,11 +1166,13 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Ugandaa
 Ungheriaa
 Uruguaya
 Uzbekistana
 Zambiaa
 
+2 luglio
 11 gennaio
 14 giugno
 9 giugno
@@ -1165,31 +1191,35 @@ e
 
 Entrata in vigore
 
+2004 A
 1994
 2001 A
 1999 A
 1995 A
 
+31 agosto
 21 giugno
 13 agosto
 8 agosto
 21 giugno
 
+2004
 1998
 2001
 1999
 1998
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare sul Sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao_int od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Conformemente al par. 2 dell’art. XIII della Conv., questo Stato Parte dichiara di non
-essere uno Stato produttore.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono
+essere consultati sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int oppure ottenuti presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
+Conformemente all’art. XIII par. 2 della Conv., questo Stato parte dichiara di non essere
+uno Stato produttore.
 Conformemente al par. 2 dell’art. XIII della Conv., questo Stato Parte dichiara di essere
 uno Stato produttore.
 In base di una dichiarazione della Repubblica popolare cinese del 22 mar. 2001, la
-convenzione è applicabile dal 1° lug. 1997 alla Regione administrativa speciale (RAS) di
+convenzione è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di
 Hong Kong.
 La Conv. non vale per le Isole Faeröer.
 La Conv. non vale per Tokelau.
