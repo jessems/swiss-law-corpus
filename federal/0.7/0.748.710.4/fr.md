@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2005-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20050915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20050915-fr-pdf-a.pdf"
+version: "2006-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20060816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20060816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 15 novembre 2005)
+(Etat le 5 septembre 2006)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -458,7 +458,7 @@ requise, est considéré comme étant marqué.
 
 Aviation
 
-Champ d’application le 15 septembre 2005
+Champ d’application le 16 août 20064
 Etats parties
 
 Ratification
@@ -505,7 +505,6 @@ Emirats arabes unisb
 Equateurb
 Erythréeb
 Espagnea
-Estonieb
 
 1 octobre
 1er décembre
@@ -624,7 +623,6 @@ Estonieb
 15 décembre
 1er décembre
 31 mai
-5 mars
 
 2001
 2002 A
@@ -639,7 +637,6 @@ Estonieb
 1995
 1994 A
 1994
-1996 A
 
 1er juillet
 19 novembre
@@ -650,7 +647,6 @@ Estonieb
 10 août
 21 juin
 18 avril
-21 juin
 21 juin
 21 juin
 21 juin
@@ -669,13 +665,17 @@ Estonieb
 1998
 1998
 1998
-1998
+
+4
 
 10
 
 er
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.).
 
 Marquage des explosifs plastiques et en feuilles aux fins de détection
 
@@ -686,6 +686,7 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Estonieb
 Etats-Unisa
 Finlandea
 Francea
@@ -725,10 +726,12 @@ Mexiqueb
 Moldovab
 Monacob
 Mongolieb
+Mozambique* b
 Myanmar* b
-Nigériab
-Norvègea
+Naurub
+Nicaraguab
 
+5 mars
 9 avril
 5 décembre
 21 mai
@@ -768,15 +771,17 @@ Norvègea
 1er décembre
 14 mai
 22 septembre
+15 mars
 er
 1 septembre
-10 mai
-9 juillet
+3 avril
+10 janvier
 
 0.748.710.4
 
 Entrée en vigueur
 
+1996 A
 1997
 2001
 1997
@@ -816,10 +821,12 @@ Entrée en vigueur
 1997 A
 1998 A
 1999 A
+2006 A
 2004 A
-2002 A
-1992
+2006 A
+2006
 
+21 juin
 21 juin
 3 février
 21 juin
@@ -859,10 +866,12 @@ Entrée en vigueur
 21 juin
 13 juillet
 21 novembre
+14 mai
 31 octobre
-9 juillet
-21 juin
+2 juin
+11 mars
 
+1998
 1998
 2002
 1998
@@ -902,10 +911,10 @@ Entrée en vigueur
 1998
 1998
 1999
+2006
 2004
-2002
-1998
-
+2006
+2006
 11
 
 0.748.710.4
@@ -919,6 +928,8 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Nigériab
+Norvègea
 Nouvelle-Zélandeb e
 Omanb
 Ougandab
@@ -944,8 +955,8 @@ Montserrat
 Saint-Kitts-et-Nevisb
 Samoab
 Sénégalb
+Serbieb
 Seychellesb
-Syrie*b
 Singapourb
 Slovaquiea
 Slovénieb
@@ -954,14 +965,16 @@ Sri Lankab
 Suissea
 Surinameb
 Swazilandb
+Syrie*b
+Tadjikistanb
 Tanzanieb
 Togob
 Tongaa
 Trinité-et-Tobagob
 Tunisieb
-Turkménistanb
-Turquie*
 
+10 mai
+9 juillet
 19 décembre
 13 décembre
 2 juillet
@@ -987,8 +1000,8 @@ Turquie*
 9 mai
 9 juillet
 11 février
+22 juin
 14 août
-29 septembre
 20 janvier
 20 mars
 5 juin
@@ -997,18 +1010,20 @@ Turquie*
 3 avril
 27 mars
 13 mai
+29 septembre
+18 juillet
 11 février
 22 juillet
 10 décembre
 3 avril
 28 mai
-14 janvier
-14 décembre
 
 12
 
 Entrée en vigueur
 
+2002 A
+1992
 2003
 2001 A
 2004 A
@@ -1034,8 +1049,8 @@ Entrée en vigueur
 2002 A
 1998 A
 2004
+2006 A
 2003 A
-2004
 2003 A
 1995 S
 2000 A
@@ -1044,14 +1059,16 @@ Entrée en vigueur
 1995
 2003 A
 2003 A
+2004
+2006 A
 2003 A
 2003
 2002 A
 2001 A
 1997 A
-2005 A
-1994
 
+9 juillet
+21 juin
 17 février
 11 février
 31 août
@@ -1077,8 +1094,8 @@ Entrée en vigueur
 8 juillet
 7 septembre
 11 avril
+21 août
 13 octobre
-28 novembre
 21 mars
 21 juin
 4 août
@@ -1087,14 +1104,16 @@ Entrée en vigueur
 21 juin
 26 mai
 12 juillet
+28 novembre
+16 septembre
 12 avril
 20 septembre
 8 février
 2 juin
 21 juin
-16 mars
-21 juin
 
+2002
+1998
 2004
 2002
 2004
@@ -1120,8 +1139,8 @@ Entrée en vigueur
 2002
 1998
 2004
+2006
 2003
-2004
 2003
 1998
 2000
@@ -1130,12 +1149,12 @@ Entrée en vigueur
 1998
 2003
 2003
+2004
+2006
 2003
 2003
 2003
 2001
-1998
-2005
 1998
 
 0.748.710.4
@@ -1149,10 +1168,14 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Turkménistanb
+Turquie*
 Ukraineb
 Uruguayb
 Zambieb
 
+14 janvier
+14 décembre
 18 mars
 14 juin
 31 mai
@@ -1168,27 +1191,34 @@ e
 
 Entrée en vigueur
 
+2005 A
+1994
 1999
 2001 A
 1995 A
 
+16 mars
+21 juin
 17 mai
 13 août
 21 juin
 
+2005
+1998
 1999
 2001
 1998
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): ou obtenus à la Direction du droit international public (DDIP), Section des
-traités internationaux, 3003 Berne.
+être consultés à l’adresse du site internet de l’Organisation de l’aviation civile
+internationale (OACI): http://www.icao.int ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention, qu’il est un
 Etat producteur.
 Cet Etat partie déclare conformément au par. 2 de l’art. XIII de la convention qu’il n’est
 pas un Etat producteur.
-En vertu d'une déclaration de la République populaire de Chine du 22 mars 2001, la
+En vertu d’une déclaration de la République populaire de Chine du 22 mars 2001, la
 convention est applicable à la Région administrative spéciale (RAS) de Hong Kong à
 partir du 1er juillet 1997.
 La convention ne s’applique pas aux Iles Féroé.
