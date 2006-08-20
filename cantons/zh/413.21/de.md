@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://zh.odat.ch/cc/413.21-043.html"
+version: "2006-08-21"
+source: "https://zh.odat.ch/cc/413.21-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,13 +18,13 @@ Mittelschulgesetz
 
 ###### § 1 Kantonale Mittelschulen
 
-Der Kanton sorgt für die Ausbildung von Mittelschülerinnen und Mittelschülern und führt die dafür notwendigen Schulen.
+<sup>1</sup> Der Kanton sorgt für die Ausbildung von Mittelschülerinnen und Mittelschülern und führt die dafür notwendigen Schulen.
 
-Der Kanton führt eine Maturitätsschule für Erwachsene.
+<sup>2</sup> Der Kanton führt eine Maturitätsschule für Erwachsene.
 
-Die Schulen werden von ihren Organen im Rahmen der Rechtsordnung selbständig geleitet.
+<sup>3</sup> Die Schulen werden von ihren Organen im Rahmen der Rechtsordnung selbständig geleitet.
 
-Der Kantonsrat kann neue Schulen errichten oder bestehende aufheben.
+<sup>4</sup> Der Kantonsrat kann neue Schulen errichten oder bestehende aufheben.
 
 ###### § 2 Auftrag
 
@@ -36,9 +36,9 @@ Die kantonalen Mittelschulen
 
 ###### § 3 Schultypen
 
-Der Regierungsrat beschliesst über die Einführung neuer oder die Aufhebung bestehender Schultypen. Bei neuen Schultypen ist eine schweizerische Anerkennung der Abschlüsse anzustreben.
+<sup>1</sup> Der Regierungsrat beschliesst über die Einführung neuer oder die Aufhebung bestehender Schultypen. Bei neuen Schultypen ist eine schweizerische Anerkennung der Abschlüsse anzustreben.
 
-Der Regierungsrat kann im Rahmen bestehender Schultypen für spezielle Ausbildungsgänge besondere Schulformen beschliessen. Er legt die Zulassungsbedingungen und -beschränkungen fest.[^2]
+<sup>2</sup> Der Regierungsrat kann im Rahmen bestehender Schultypen für spezielle Ausbildungsgänge besondere Schulformen beschliessen. Er legt die Zulassungsbedingungen und -beschränkungen fest.[^2]
 
 ###### § 4 Bildungsrat
 
@@ -56,15 +56,15 @@ Der Bildungsrat ist abschliessend zuständig für:
 
 ###### § 5 Stellung
 
-Die Schulkommission ist das oberste Organ der Schule. Die Verordnung[^5] regelt Zusammensetzung und Verfahrensfragen.
+<sup>1</sup> Die Schulkommission ist das oberste Organ der Schule. Die Verordnung[^5] regelt Zusammensetzung und Verfahrensfragen.
 
-Die für das Bildungswesen zuständige Direktion wählt die Mitglieder. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist zweimal möglich.[^3]
+<sup>2</sup> Die für das Bildungswesen zuständige Direktion wählt die Mitglieder. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist zweimal möglich.[^3]
 
-Die Schulleitung und die Vertreterin oder der Vertreter der Lehrerschaft nehmen mit beratender Stimme an den Sitzungen der Schulkommission teil.
+<sup>3</sup> Die Schulleitung und die Vertreterin oder der Vertreter der Lehrerschaft nehmen mit beratender Stimme an den Sitzungen der Schulkommission teil.
 
 ###### § 6 Aufgaben
 
-Die Schulkommission übt die unmittelbare Aufsicht über die Schule aus und nimmt folgende Aufgaben wahr:
+<sup>1</sup> Die Schulkommission übt die unmittelbare Aufsicht über die Schule aus und nimmt folgende Aufgaben wahr:
 
 - 1. Stellungnahme zu Erlassen für die Mittelschulen zuhanden des Bildungsrates,
 - 2. [^3] Antrag auf Ernennung und Entlassung der Mitglieder der Schulleitung zuhanden des Regierungsrates,
@@ -73,15 +73,17 @@ Die Schulkommission übt die unmittelbare Aufsicht über die Schule aus und nimm
 - 5. Genehmigung des Leitbildes,
 - 6. Erwahrung der Ergebnisse der Abschlussprüfungen,
 - 7. Ausschluss einer Schülerin oder eines Schülers aus disziplinarischen Gründen,
-- 8. [^4] Die Schulkommission kann für besondere Aufgaben Kommissionen einsetzen oder Fachleute beiziehen.
+- 8. [^4]
+
+<sup>2</sup> Die Schulkommission kann für besondere Aufgaben Kommissionen einsetzen oder Fachleute beiziehen.
 
 ### 2. Schulleitung
 
 ###### § 7 Stellung und Aufgaben
 
-Die Schulleitung ist für die pädagogische, administrative und finanzielle Führung der Schule verantwortlich und vertritt die Schule nach aussen.
+<sup>1</sup> Die Schulleitung ist für die pädagogische, administrative und finanzielle Führung der Schule verantwortlich und vertritt die Schule nach aussen.
 
-Die Schulleitung hat insbesondere folgende Aufgaben:
+<sup>2</sup> Die Schulleitung hat insbesondere folgende Aufgaben:
 
 - 1. Festlegung und Organisation des Unterrichtsangebots,
 - 2. Antragstellung auf Ernennung und Entlassung der Lehrpersonen mit unbefristeter Anstellung,
@@ -93,43 +95,43 @@ Die Schulleitung hat insbesondere folgende Aufgaben:
 
 ###### § 8 Zusammensetzung und Wahl
 
-Die Rektorin oder der Rektor und mindestens eine Prorektorin oder ein Prorektor als Stellvertretung bilden die Schulleitung. Sie erhalten eine angemessene Stundenentlastung für ihre Tätigkeit in der Schulleitung.
+<sup>1</sup> Die Rektorin oder der Rektor und mindestens eine Prorektorin oder ein Prorektor als Stellvertretung bilden die Schulleitung. Sie erhalten eine angemessene Stundenentlastung für ihre Tätigkeit in der Schulleitung.
 
-Der Regierungsrat wählt die Rektorin oder den Rektor sowie die Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^3]
+<sup>2</sup> Der Regierungsrat wählt die Rektorin oder den Rektor sowie die Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^3]
 
 ### 3. Konvente der Lehrerschaft
 
 ###### § 9 Konvente
 
-Die Lehrerschaft übt ihre Mitwirkungsrechte im Gesamtkonvent und in Klassenkonventen aus. Die Verordnung[^5] regelt die Zugehörigkeit zu den Konventen, die Beschlussfähigkeit sowie die Aufgaben und Kompetenzen.
+<sup>1</sup> Die Lehrerschaft übt ihre Mitwirkungsrechte im Gesamtkonvent und in Klassenkonventen aus. Die Verordnung[^5] regelt die Zugehörigkeit zu den Konventen, die Beschlussfähigkeit sowie die Aufgaben und Kompetenzen.
 
-Die Vertretung der Schülerschaft im Gesamtkonvent ist stimmberechtigt.
+<sup>2</sup> Die Vertretung der Schülerschaft im Gesamtkonvent ist stimmberechtigt.
 
-Der Gesamtkonvent wird in wesentlichen Fragen, die das Mittelschulwesen betreffen, zur Vernehmlassung beigezogen. Er verabschiedet das Leitbild unter Vorbehalt der Genehmigung durch die Schulkommission und stellt Antrag für den Lehrplan und die Ernennung der Schulleitung.
+<sup>3</sup> Der Gesamtkonvent wird in wesentlichen Fragen, die das Mittelschulwesen betreffen, zur Vernehmlassung beigezogen. Er verabschiedet das Leitbild unter Vorbehalt der Genehmigung durch die Schulkommission und stellt Antrag für den Lehrplan und die Ernennung der Schulleitung.
 
-Der Gesamtkonvent wählt seine Präsidentin oder seinen Präsidenten sowie die Vertreterin oder den Vertreter der Lehrerschaft für die Schulkommission.
+<sup>4</sup> Der Gesamtkonvent wählt seine Präsidentin oder seinen Präsidenten sowie die Vertreterin oder den Vertreter der Lehrerschaft für die Schulkommission.
 
-Der Klassenkonvent entscheidet über Fragen, welche die Schülerinnen und Schüler der Klasse betreffen.
+<sup>5</sup> Der Klassenkonvent entscheidet über Fragen, welche die Schülerinnen und Schüler der Klasse betreffen.
 
 ## B. Lehrpersonen
 
 ###### § 10 Lehrkörper
 
-Der Lehrkörper setzt sich zusammen aus Lehrpersonen mit unbefristeter und mit befristeter Anstellung. Der unbefristeten geht in der Regel eine befristete Anstellung voraus.
+<sup>1</sup> Der Lehrkörper setzt sich zusammen aus Lehrpersonen mit unbefristeter und mit befristeter Anstellung. Der unbefristeten geht in der Regel eine befristete Anstellung voraus.
 
-Eine unbefristete Anstellung setzt voraus, dass die Lehrperson in den Fächern, in denen sie Unterricht erteilt, über einen akademischen Abschluss verfügt und das Diplom für das höhere Lehramt erworben oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau abgeschlossen hat.
+<sup>2</sup> Eine unbefristete Anstellung setzt voraus, dass die Lehrperson in den Fächern, in denen sie Unterricht erteilt, über einen akademischen Abschluss verfügt und das Diplom für das höhere Lehramt erworben oder eine andere fachliche und pädagogische Ausbildung mit gleichem Niveau abgeschlossen hat.
 
 ###### § 11 Pflichten
 
-Zu den Pflichten der Lehrperson gehören insbesondere das Unterrichten der ihr anvertrauten Klassen und Gruppen gemäss Bildungsziel und Leitbild der Schule, die Beurteilung der Leistung und die Betreuung der Schülerinnen und Schüler, Elternkontakte, die Teilnahme an schulischen Veranstaltungen, die Übernahme zusätzlicher Funktionen und Aufgaben im Rahmen des Schulbetriebs und der Schulentwicklung sowie die Zusammenarbeit mit der Schulleitung und dem Lehrerkollegium.
+<sup>1</sup> Zu den Pflichten der Lehrperson gehören insbesondere das Unterrichten der ihr anvertrauten Klassen und Gruppen gemäss Bildungsziel und Leitbild der Schule, die Beurteilung der Leistung und die Betreuung der Schülerinnen und Schüler, Elternkontakte, die Teilnahme an schulischen Veranstaltungen, die Übernahme zusätzlicher Funktionen und Aufgaben im Rahmen des Schulbetriebs und der Schulentwicklung sowie die Zusammenarbeit mit der Schulleitung und dem Lehrerkollegium.
 
-Die Lehrperson kann bei Bedarf zur Mithilfe bei der Ausbildung von Mittelschullehrkräften beigezogen werden.
+<sup>2</sup> Die Lehrperson kann bei Bedarf zur Mithilfe bei der Ausbildung von Mittelschullehrkräften beigezogen werden.
 
 ###### § 12 Weiterbildung
 
-Die Lehrperson ist verpflichtet, sich weiterzubilden. Eine mit der Weiterbildung verbundene Beurlaubung vom Unterricht hat die Interessen der Schule zu wahren.
+<sup>1</sup> Die Lehrperson ist verpflichtet, sich weiterzubilden. Eine mit der Weiterbildung verbundene Beurlaubung vom Unterricht hat die Interessen der Schule zu wahren.
 
-Der Kanton fördert die Weiterbildung der Lehrpersonen.
+<sup>2</sup> Der Kanton fördert die Weiterbildung der Lehrpersonen.
 
 ###### § 13 Gestaltung des Unterrichts
 
@@ -147,9 +149,9 @@ Die Leistungen der Schülerinnen und Schüler werden in Zeugnissen mit Noten bew
 
 ###### § 16 Ausbildungsabschluss
 
-Die Ausbildungsgänge werden mit Prüfungen abgeschlossen. Die Schülerinnen und Schüler erhalten nach bestandener Prüfung ein Abschlusszeugnis.
+<sup>1</sup> Die Ausbildungsgänge werden mit Prüfungen abgeschlossen. Die Schülerinnen und Schüler erhalten nach bestandener Prüfung ein Abschlusszeugnis.
 
-Der Bildungsrat erlässt Bestimmungen für die Abschlussprüfungen, welche insbesondere die Zulassung, das Prüfungsverfahren, die Bedingungen für das Bestehen der Prüfungen und die Wiederholung nicht bestandener Prüfungen regeln.
+<sup>2</sup> Der Bildungsrat erlässt Bestimmungen für die Abschlussprüfungen, welche insbesondere die Zulassung, das Prüfungsverfahren, die Bedingungen für das Bestehen der Prüfungen und die Wiederholung nicht bestandener Prüfungen regeln.
 
 ###### § 17 Unterrichtsbesuch
 
@@ -161,15 +163,15 @@ Die Schülerinnen und Schüler haben auf die Schulgemeinschaft Rücksicht zu neh
 
 ###### § 19 Schülerorganisation
 
-Die Schülerinnen und Schüler einer Schule können sich in einer Organisation zusammenschliessen. Die Statuten der Schülerorganisation bedürfen der Genehmigung durch die Schulleitung.
+<sup>1</sup> Die Schülerinnen und Schüler einer Schule können sich in einer Organisation zusammenschliessen. Die Statuten der Schülerorganisation bedürfen der Genehmigung durch die Schulleitung.
 
-Die Schülerorganisation wählt die Vertretung der Schülerschaft für den Gesamtkonvent.
+<sup>2</sup> Die Schülerorganisation wählt die Vertretung der Schülerschaft für den Gesamtkonvent.
 
 ###### § 20 Disziplinarmassnahmen
 
-Bei Verstössen gegen die Disziplin können Massnahmen verhängt werden, deren schwerwiegendste der Ausschluss aus der Schule ist.
+<sup>1</sup> Bei Verstössen gegen die Disziplin können Massnahmen verhängt werden, deren schwerwiegendste der Ausschluss aus der Schule ist.
 
-Der Bildungsrat legt die disziplinarischen Massnahmen fest und regelt die Zuständigkeit von Schulkommission, Schulleitung, Klassenkonvent und Lehrpersonen.
+<sup>2</sup> Der Bildungsrat legt die disziplinarischen Massnahmen fest und regelt die Zuständigkeit von Schulkommission, Schulleitung, Klassenkonvent und Lehrpersonen.
 
 ###### § 21 Vorschlags- und Beschwerderecht
 
@@ -179,9 +181,9 @@ Die Schülerinnen und Schüler haben das Recht, bei der Schulleitung schriftlich
 
 ###### § 22 Zusammenarbeit
 
-Die Schulen informieren die Eltern oder andere Erziehungsberechtigte über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Schülerinnen und Schüler.
+<sup>1</sup> Die Schulen informieren die Eltern oder andere Erziehungsberechtigte über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Schülerinnen und Schüler.
 
-Die Eltern oder andere Erziehungsberechtigte können sich mit Anliegen, welche die Schule betreffen, an die Schulleitung oder an die Lehrpersonen wenden.
+<sup>2</sup> Die Eltern oder andere Erziehungsberechtigte können sich mit Anliegen, welche die Schule betreffen, an die Schulleitung oder an die Lehrpersonen wenden.
 
 ## E. Schulbetrieb
 
@@ -199,15 +201,15 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 ###### § 26 Unterricht
 
-Der Unterricht wird von Fachlehrpersonen erteilt und erfolgt im allgemeinen im Klassenverband.
+<sup>1</sup> Der Unterricht wird von Fachlehrpersonen erteilt und erfolgt im allgemeinen im Klassenverband.
 
-Der Unterricht besteht aus obligatorischen und fakultativen Fächern. Er umfasst zudem besondere Unterrichtsformen und Veranstaltungen wie Fachwochen, Studientage, Exkursionen und Schulreisen.
+<sup>2</sup> Der Unterricht besteht aus obligatorischen und fakultativen Fächern. Er umfasst zudem besondere Unterrichtsformen und Veranstaltungen wie Fachwochen, Studientage, Exkursionen und Schulreisen.
 
 ###### § 27 Lehrplan
 
-Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
+<sup>1</sup> Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
 
-Das Freifachangebot wird von der Schulleitung bestimmt.
+<sup>2</sup> Das Freifachangebot wird von der Schulleitung bestimmt.
 
 ###### § 28[^4]
 
@@ -217,37 +219,48 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 ###### § 30 Schulleiterkonferenz
 
-Die Schulleitungen der kantonalen Mittelschulen bilden die Schulleiterkonferenz.
+<sup>1</sup> Die Schulleitungen der kantonalen Mittelschulen bilden die Schulleiterkonferenz.
 
-Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
+<sup>2</sup> Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
+
+###### § 30a[^6] Mitwirkung der Lehrerschaft
+
+<sup>1</sup> Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt höchstens zwei Versammlungen jährlich während der Unterrichtszeit durch.
+
+<sup>2</sup> Organe der Lehrpersonenkonferenz sind der Vorstand und die Delegiertenversammlung. Deren Kosten sowie die Kosten der Versammlungen trägt der Kanton in Form einer Pauschale.
+
+<sup>3</sup> Die Lehrerschaft nimmt zu wichtigen Fragen Stellung, insbesondere
+
+- 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
+- 2. zu neuen Schulkonzepten.
 
 ## F. Finanzen
 
 ###### § 31 Finanzierung
 
-Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
+<sup>1</sup> Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
 
-Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^6]
+<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^7]
 
-Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^6]
+<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^7]
 
 ###### § 32 Benutzungsgebühren
 
-Die Schulleitung setzt angemessene Gebühren für die Benutzung von Einrichtungen und Räumlichkeiten durch Dritte fest.
+<sup>1</sup> Die Schulleitung setzt angemessene Gebühren für die Benutzung von Einrichtungen und Räumlichkeiten durch Dritte fest.
 
-Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für gemeinnützige Veranstaltungen kann eine Reduktion oder ein Erlass vorgesehen werden.
+<sup>2</sup> Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für gemeinnützige Veranstaltungen kann eine Reduktion oder ein Erlass vorgesehen werden.
 
 ###### § 33 Schulgeld
 
-Der Unterricht ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich unentgeltlich.
+<sup>1</sup> Der Unterricht ist für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich unentgeltlich.
 
-Von Schülerinnen und Schülern, die im Kanton Zürich keinen Wohnsitz haben, wird ein Schulgeld erhoben. Der Regierungsrat setzt die Höhe fest. Er kann den Begriff des Wohnsitzes näher bestimmen und weitere Vollziehungsbestimmungen erlassen.
+<sup>2</sup> Von Schülerinnen und Schülern, die im Kanton Zürich keinen Wohnsitz haben, wird ein Schulgeld erhoben. Der Regierungsrat setzt die Höhe fest. Er kann den Begriff des Wohnsitzes näher bestimmen und weitere Vollziehungsbestimmungen erlassen.
 
-Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.[^2]
+<sup>3</sup> Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.[^2]
 
-Für besondere Veranstaltungen wie Fachwochen, Exkursionen und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
+<sup>4</sup> Für besondere Veranstaltungen wie Fachwochen, Exkursionen und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
 
-An die Kosten für die von den Schülerinnen und Schülern persönlich benötigten Lehrmittel und Unterrichtsmaterialien werden keine Beiträge ausgerichtet.
+<sup>5</sup> An die Kosten für die von den Schülerinnen und Schülern persönlich benötigten Lehrmittel und Unterrichtsmaterialien werden keine Beiträge ausgerichtet.
 
 ###### § 34 Vereinbarungen mit anderen Kantonen
 
@@ -261,68 +274,67 @@ Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligun
 
 ###### § 36 Anerkennung von Ausbildungsabschlüssen
 
-Die für das Bildungswesen zuständige Direktion entscheidet über die kantonale Anerkennung von Bildungsabschlüssen. Sie erlässt Bestimmungen über die Anerkennung und das Anerkennungsverfahren.[^3]
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die kantonale Anerkennung von Bildungsabschlüssen. Sie erlässt Bestimmungen über die Anerkennung und das Anerkennungsverfahren.[^3]
 
-Die Ausbildungsabschlüsse nichtstaatlicher Mittelschulen werden kantonal anerkannt, wenn die Ausbildungsmöglichkeiten im öffentlichen Interesse liegen, die Bildungsziele erreicht werden und Gewähr für einen Unterricht besteht, der den Anforderungen der staatlichen Schulen des gleichen Schultypus entspricht.
+<sup>2</sup> Die Ausbildungsabschlüsse nichtstaatlicher Mittelschulen werden kantonal anerkannt, wenn die Ausbildungsmöglichkeiten im öffentlichen Interesse liegen, die Bildungsziele erreicht werden und Gewähr für einen Unterricht besteht, der den Anforderungen der staatlichen Schulen des gleichen Schultypus entspricht.
 
-Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
+<sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
 
-###### § 37[^7] Finanzielle Leistungen
+###### § 37[^8] Finanzielle Leistungen
 
-Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
+<sup>1</sup> Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 
-Die Verordnung[^5] regelt die Einzelheiten.
+<sup>2</sup> Die Verordnung[^5] regelt die Einzelheiten.
 
-Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
+<sup>3</sup> Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
 
-###### § 38[^7] Aufsicht
+###### § 38[^8] Aufsicht
 
 Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
 # 4. Teil: Rechtspflege
 
-###### § 39[^8] Rechtspflege
+###### § 39[^9] Rechtspflege
 
-Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
+<sup>1</sup> Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
 
-Entscheide der nichtstaatlichen Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterliegen dem Rekurs an die für das Bildungswesen zuständige Direktion, soweit öffentliches Recht angewendet wird.
+<sup>2</sup> Entscheide der nichtstaatlichen Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterliegen dem Rekurs an die für das Bildungswesen zuständige Direktion, soweit öffentliches Recht angewendet wird.
 
 # 5. Teil: Schluss- und Übergangsbestimmungen
 
 ###### § 40 Verordnung
 
-Der Regierungsrat erlässt die Verordnung[^5].
+<sup>1</sup> Der Regierungsrat erlässt die Verordnung[^5].
 
-Die Ausführungsbestimmungen von § 37 bedürfen der Genehmigung des Kantonsrates.
+<sup>2</sup> Die Ausführungsbestimmungen von § 37 bedürfen der Genehmigung des Kantonsrates.
 
 ###### § 41 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
-- a) das Gesetz über die Kantonsschule Zürcher Oberland vom 5. Oktober 1952
-- b) das Gesetz über die Errichtung weiterer Mittelschulen im Kanton Zürich vom 3. Oktober 1965
-- c) das Gesetz betreffend die Übernahme der Töchterschule der Stadt Zürich durch den Staat vom 2. März 1975
-- d) das Gesetz betreffend die Übernahme der Mädchenschule der Stadt Winterthur durch den Staat vom 2. März 1975.
+- a. das Gesetz über die Kantonsschule Zürcher Oberland vom 5. Oktober 1952
+- b. das Gesetz über die Errichtung weiterer Mittelschulen im Kanton Zürich vom 3. Oktober 1965
+- c. das Gesetz betreffend die Übernahme der Töchterschule der Stadt Zürich durch den Staat vom 2. März 1975
+- d. das Gesetz betreffend die Übernahme der Mädchenschule der Stadt Winterthur durch den Staat vom 2. März 1975.
 
 ###### § 42 Änderung bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a) Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^9]
-- b) Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^9]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^10]
+- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^10]
 
-###### § 43[^6] Übergangsbestimmung
+###### § 43[^7] Übergangsbestimmung
 
 Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 
-<sup>2004</sup>
-
 [^1]: OS 55, 424. In Kraft seit Beginn des Frühlingssemesters 2000 (OS 56, 54).
 [^2]: In Kraft seit 1. November 1999 (OS 55, 501).
-[^3]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^4]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^5]: 413.211.
-[^6]: Eingefügt durch G vom 24. März 2003 (OS 58, 155). In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^7]: In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^8]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3). In Kraft seit 1. Januar (OS 58, 271).
-[^9]: Text siehe OS 55, 432.
+[^3]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^4]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^5]: LS 413.211.
+[^6]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^7]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^8]: In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^9]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^10]: Text siehe OS 55, 432.
