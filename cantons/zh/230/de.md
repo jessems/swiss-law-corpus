@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/123052/de"
+version: "2006-08-21"
+source: "https://www.lexfind.ch/tolv/123056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ jeden Bezirk fest.
 Schätzungen vorgenommen werden, Gelegenheit, sich durch einen
 Abgeordneten vertreten zu lassen. Dieser hat beratende Stimme.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 1
 
@@ -116,7 +116,7 @@ ZGB18),
 im Falle von Art. 261 Abs. 2 a. E. ZGB18 die Vaterschaftsklage zu richten hat.
 66
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 3
 
@@ -195,7 +195,7 @@ Instanz (§ 75), soweit nicht der Rekurs an das Obergericht gegeben ist (§ 44 a
 11.42
 65
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 5
 
@@ -205,12 +205,9 @@ EG zum ZGB
 
 12.65 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung dem
 Kanton oder mehreren Bezirken angehören (Art. 84 ZGB18),
-13.65 für die Änderung der Organisation oder des Zweckes einer
-Stiftung sowie für die Aufhebung oder Änderung von Auflagen
-oder Bedingungen, an die die Stiftung geknüpft ist (Art. 85 und
-86 ZGB18),
-65
-14. für die Aufsicht über Einrichtungen der beruflichen Vorsorge
+13.65 für die Änderung der Organisation oder des Zweckes einer Stiftung
+sowie für die Aufhebung oder Änderung von Auflagen oder Bedingungen, an die die Stiftung geknüpft ist (Art. 85 und 86 ZGB18),
+14.65 für die Aufsicht über Einrichtungen der beruflichen Vorsorge
 (Art. 61 BVG22),
 44
 15. für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
@@ -230,15 +227,15 @@ Blättern zu veröffentlichen sei.
 sowie die vom Zivilgesetzbuch vorgeschriebenen Veröffentlichungen
 im Schweizerischen Handelsamtsblatt.
 
+Zweiter Titel: Kantonales Zivilrecht
+Erster Abschnitt: Personenrecht
+§ 48.
 6
 
 EG zum ZGB
 
 230
 
-Zweiter Titel: Kantonales Zivilrecht
-Erster Abschnitt: Personenrecht
-§ 48.
 § 49. 1 Wald-, Flur-, Viehbesitzer-, Brunnen-, Meliorationsgenossenschaften und Genossenschaften zu ähnlichen Zwecken erhalten das
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
@@ -263,19 +260,18 @@ zu behandeln; die Übertragung und Verpfändung der Teilrechte erfolgt durch Ein
 3 Die näheren Vorschriften7 erlässt das Obergericht.
 4 Die Gebühren für den Verkehr mit Teilrechten richten sich nach
 dem Notariatsgesetz4.45
+§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
+Mitglied zustehen.
+§ 56. Bei der Auflösung wird das Vermögen der Korporation an
+die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 7
 
 230
 
 EG zum ZGB
-
-§ 55. Sofern nichts anderes bestimmt ist, richtet sich die Beitragspflicht nach Zahl und Grösse der Teilrechte, welche dem einzelnen
-Mitglied zustehen.
-§ 56. Bei der Auflösung wird das Vermögen der Korporation an
-die Mitglieder verteilt nach Massgabe ihrer Teilrechte.
 
 Zweiter Abschnitt: Familienrecht
 A. Allgemeine Bestimmungen64
@@ -294,12 +290,6 @@ bezeichneten Stelle.
 aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder
 Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB18).
 
-8
-
-EG zum ZGB
-
-230
-
 Ater. Eltern- und Kindesrecht65
 § 58. 1 Steht die elterliche Sorge65 nur einem Elternteil zu, so hat
 dieser der Vormundschaftsbehörde innerhalb drei Wochen seit Auflösung der Ehe bzw. Aufhebung der Beistandschaft über das Kind ein
@@ -310,18 +300,30 @@ anders ansetzen.
 nicht nachkommt oder wenn Anhaltspunkte dafür vorliegen, dass das
 eingereichte Inventar unvollständig oder unrichtig ist, oder wenn der
 Inhaber der elterlichen Sorge65 es beantragt, so nimmt die Vormundschaftsbehörde ein amtliches Inventar auf.
+
+8
+
+EG zum ZGB
+
+230
+
 3 Auf das private und das amtliche Inventar finden die Vorschriften
 der §§ 93–97 entsprechende Anwendung.
 4 Wird ein amtliches Inventar aufgenommen (§ 125), so fällt die
 Pflicht zur Einreichung eines privaten Inventars dahin.
-§ 59. 1 Die Vormundschaftsbehörde hat von Amtes wegen einzuschreiten, sobald ihr die Gefährdung des leiblichen oder geistigen
-Wohles eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB18) oder des
-Kindesvermögens (Art. 324 und 325 ZGB18) zur Kenntnis kommt.
-2 Insbesondere obliegt es ihr einzuschreiten, wenn Eltern es unterlassen, dem körperlich oder geistig gebrechlichen Kind eine angemessene, seinen Fähigkeiten und Neigungen so weit möglich entsprechende allgemeine und berufliche Ausbildung zu verschaffen (Art. 302
-Abs. 2 ZGB18). Sie trifft auch die erforderlichen Massnahmen zum
-Schutz unbeaufsichtigter Kinder (Förderung der Kinderkrippen, Kindergärten, Jugendhorte usw.).
-§ 60. 1 Anzeigepflichtig ist jeder Beamte, der in Ausübung seines
-Amtes Kenntnis von einem Falle erhält, welcher das vormundschaftliche Einschreiten rechtfertigt, wie namentlich Gerichts- und Polizeibeamte, Armen- und Untersuchungsbehörden, Lehrer und Geistliche.
+
+§ 59.70 1 Die Vormundschaftsbehörde und im Rahmen der Volksschulgesetzgebung die Schulpflege schreiten von Amtes wegen ein,
+sobald ihnen die Gefährdung des leiblichen oder geistigen Wohles
+eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB18) oder des Kindesvermögens (Art. 324 und 325 ZGB18) zur Kenntnis kommt.
+2 Insbesondere obliegt es ihnen einzuschreiten, wenn Eltern es
+unterlassen, dem körperlich oder geistig gebrechlichen Kind eine
+angemessene, seinen Fähigkeiten und Neigungen so weit möglich entsprechende allgemeine und berufliche Ausbildung zu verschaffen
+(Art. 302 Abs. 2 ZGB18). Sie treffen auch die erforderlichen Massnahmen zum Schutz unbeaufsichtigter Kinder (Förderung der Kinderkrippen, Kindergärten, Jugendhorte usw.).
+§ 60. 1 Anzeigepflichtig sind öffentlichrechtlich angestellte Personen sowie Behördenmitglieder, die in Ausübung ihrer Tätigkeit
+Kenntnis von einem Fall erhalten, welcher das vormundschaftliche
+Einschreiten als geboten erscheinen lässt, insbesondere Gerichts- und
+Polizeiorgane, Fürsorge- und Untersuchungsbehörden, Schulpflegen,
+Schulleitungen und Lehrer sowie Geistliche.70
 2 Anzeigeberechtigt ist jedermann.
 § 61. 1 Die Anhörung der Kinder gemäss Art. 314 Ziff. 1 ZGB18
 erfolgt durch ein Mitglied der Vormundschaftsbehörde. Mit der Anhörung kann eine geeignete Drittperson betraut werden.65
@@ -329,7 +331,14 @@ erfolgt durch ein Mitglied der Vormundschaftsbehörde. Mit der Anhörung kann ei
 Vertretungen und weiterer am Verfahren beteiligter Personen. Die
 Anhörung wird in der dem Alter und der Reife des Kindes angemessenen Form durchgeführt. Sie kann ausserhalb des Amtsgebäudes
 stattfinden.64
-1. 7. 06 - 53
+3 Den am Verfahren beteiligten Elternteilen und weiteren am Verfahren beteiligten Personen wird Gelegenheit gegeben, zum Ergebnis
+der Anhörung Stellung zu nehmen.64
+§ 62. 1 Wo es notwendig ist, treffen die Vormundschaftsbehörde
+und im Rahmen ihrer Zuständigkeit die Schulpflege vor der endgültigen Erledigung provisorische Massnahmen.70
+2 Von der Art der Erledigung ist demjenigen, der die Anzeige
+erstattet hat, auf sein Verlangen Kenntnis zu geben.
+
+1. 10. 06 - 54
 
 9
 
@@ -337,14 +346,8 @@ stattfinden.64
 
 EG zum ZGB
 
-3 Den am Verfahren beteiligten Elternteilen und weiteren am Verfahren beteiligten Personen wird Gelegenheit gegeben, zum Ergebnis
-der Anhörung Stellung zu nehmen.64
-
-§ 62. 1 Wo es notwendig ist, trifft die Vormundschaftsbehörde vor
-der endgültigen Erledigung provisorische Massnahmen.
-2 Von der Art der Erledigung ist demjenigen, der die Anzeige
-erstattet hat, auf sein Verlangen Kenntnis zu geben.
 3 Ebenso ist dem Bezirksrat und der Heimatbehörde von der angeordneten Massnahme Mitteilung zu machen.
+
 § 63. Über die Verfügungen der Vormundschaftsbehörde sowie
 über Verschleppung der Angelegenheit steht jedermann, der ein Interesse hat, die Beschwerde zu (Art. 420 Abs. 2 ZGB18).
 § 64.
@@ -364,15 +367,15 @@ B. Vormundschaftswesen
 I. Vormundschaftliche Organe
 § 72.66
 § 73. 1 Vormundschaftsbehörde ist der Gemeinderat der politischen Gemeinde.
+2 Die Vormundschaftsbehörde des Heimatortes kann die Bevormundung oder Verbeiständung bei der Wohnsitzgemeinde beantragen
+und zur Wahrung der Interessen eines Angehörigen, der in einer andern Gemeinde bevormundet werden soll oder bevormundet ist, bei
+der Aufsichtsbehörde Beschwerde führen.
+
 10
 
 EG zum ZGB
 
 230
-
-2 Die Vormundschaftsbehörde des Heimatortes kann die Bevormundung oder Verbeiständung bei der Wohnsitzgemeinde beantragen
-und zur Wahrung der Interessen eines Angehörigen, der in einer andern Gemeinde bevormundet werden soll oder bevormundet ist, bei
-der Aufsichtsbehörde Beschwerde führen.
 
 § 74. 1 Der Gemeinderat kann die Besorgung des Vormundschaftswesens an seiner Statt auch einer Kommission von drei oder
 fünf Mitgliedern aus seiner Mitte übertragen.
@@ -398,19 +401,17 @@ allen Mitwirkenden unterzeichnet und dem Bezirksrat vorgelegt.
 Wenn dieser das Inventar in Ordnung findet, so ist das Original der
 Familie zurückzustellen und eine Abschrift in dem Archiv des Bezirksrates aufzubewahren.
 2 Die Vorschriften der §§ 95 und 96 finden Anwendung.
-
-1. 7. 06 - 53
+3 Den Mitgliedern und dem Schreiber des Bezirksrates ist, besondere gesetzliche Bestimmungen vorbehalten, Verschwiegenheit mit
+Rücksicht auf den Inhalt des Inventars zur Pflicht gemacht. Die Vorschriften über die Mitteilungspflicht der Vormundschaftsbehörden
+gegenüber den Steuerbehörden39 gelten indessen auch für die Fälle der
+Familienvormundschaft.
+1. 10. 06 - 54
 
 11
 
 230
 
 EG zum ZGB
-
-3 Den Mitgliedern und dem Schreiber des Bezirksrates ist, besondere gesetzliche Bestimmungen vorbehalten, Verschwiegenheit mit
-Rücksicht auf den Inhalt des Inventars zur Pflicht gemacht. Die Vorschriften über die Mitteilungspflicht der Vormundschaftsbehörden
-gegenüber den Steuerbehörden39 gelten indessen auch für die Fälle der
-Familienvormundschaft.
 
 § 78. Der Vormund hat dem Familienrat jährlich Bericht und
 Rechnung vorzulegen.
@@ -437,13 +438,13 @@ Kindes durch Bestellung eines Einzelvormundes besser gewahrt werden kann.
 Beistand ernannt; insbesondere soll ihm die Beistandschaft für Kinder
 unverheirateter Frauen (Art. 309 ZGB18) übertragen werden.
 3 Er ist angemessen zu entschädigen.
+4 Ein Amtsvormund kann auch für mehrere Gemeinden gemeinsam bestellt werden.
+
 12
 
 EG zum ZGB
 
 230
-
-4 Ein Amtsvormund kann auch für mehrere Gemeinden gemeinsam bestellt werden.
 
 IV. Entmündigungsverfahren
 § 83. 1 Entmündigungen (Art. 369–372 ZGB18) und Verbeiratungen (Art. 395 ZGB18) erfolgen auf Antrag der Vormundschaftsbehörde
@@ -470,7 +471,10 @@ a. Übernahme des Amtes
 Vormundschaftsbehörde und den Schreiber der Behörde.
 § 93. Bei der Aufnahme des Inventars (Art. 398 ZGB18) sollen die
 Aktiven und Passiven genau verzeichnet, geschätzt und in klare Übersicht gebracht werden.
-1. 7. 06 - 53
+§ 94. Das Inventar ist, sofern Liegenschaften vorhanden sind,
+dem Grundbuchamt zur Revision mitzuteilen.
+
+1. 10. 06 - 54
 
 13
 
@@ -478,8 +482,6 @@ Aktiven und Passiven genau verzeichnet, geschätzt und in klare Übersicht gebra
 
 EG zum ZGB
 
-§ 94. Das Inventar ist, sofern Liegenschaften vorhanden sind,
-dem Grundbuchamt zur Revision mitzuteilen.
 § 95. 1 Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling
 Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen
 Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis auf Fr. 1000 oder mit Haft zu bestrafen.
@@ -540,7 +542,7 @@ dasselbe einen Empfangsschein auszustellen; ebenso ist ihm die Aushingabe durch 
 § 105. Alljährlich wenigstens einmal hat die Vormundschaftsbehörde eine Durchsicht der Schirmlade vorzunehmen, den Inhalt
 derselben mit dem Schirmbuch zu vergleichen und über das Resultat
 dieser Untersuchung an den Bezirksrat Bericht zu erstatten.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 15
 
@@ -611,7 +613,7 @@ Einweisung einer Person in eine Anstalt (Art. 397a Abs. 1 ZGB18).
 die Anstaltseinweisung zu Unrecht, entscheiden an ihrer Stelle die vormundschaftlichen Aufsichtsbehörden entweder kraft ihrer Aufsichtsbefugnis oder auf Rekurs einer nahestehenden Person.
 3 Ist die Person psychisch krank oder droht Gefahr, ist für die Einweisung auch der Arzt zuständig (Art. 397 b Abs. 2, Art. 405 a Abs. 2
 und Art. 314 a Abs. 3 ZGB18).
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 17
 
@@ -685,7 +687,7 @@ ihr nahestehende Person innert zehn Tagen beim Einzelrichter gerichtliche Beurte
 § 117 m.55 Die unentgeltliche Rechtsvertretung richtet sich nach
 den Bestimmungen der Zivilprozessordnung.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 19
 
@@ -752,7 +754,7 @@ die Siegelung beim Einzelrichter beantragen.36
 § 127. 1 Das Erbschaftsinventar enthält ein Verzeichnis der Erbschaftsgegenstände mit Schätzung sowie der Verpflichtungen des Erblassers.
 2 Die Bestimmungen der §§ 94–97 finden entsprechende Anwendung.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 21
 
@@ -828,7 +830,7 @@ Pflanzen und dergleichen,
 Fasslager, Gestelle und dergleichen,
 Löschgerätschaften,
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 23
 
@@ -896,7 +898,7 @@ kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als
 derselben so unter der Schere gehalten werden, dass ihre Höhe nie
 mehr als das Doppelte ihrer Entfernung beträgt.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 25
 
@@ -969,7 +971,7 @@ Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kan
 von Grenzmauern darf der Eigentümer, insoweit das Bedürfnis ihn
 dazu nötigt, den Boden des Nachbars betreten, nachdem er ihn hievon
 in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz zu leisten.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 27
 
@@ -1040,7 +1042,7 @@ von Martini bis Mitte März und nur, wenn der Boden mit Schnee bedeckt oder gefr
 milden Wintern bis Mitte Februar dazu keine Gelegenheit bietet, von
 da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 29
 
@@ -1111,7 +1113,7 @@ Grundbuch voraussetzt, seit der Wahrnehmung durch die für die Einschätzung zus
 lit. g erlöschen, wenn sie nicht innerhalb von zwei Jahren nach der
 Fälligkeit des Anspruchs eingetragen werden.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 31
 
@@ -1185,7 +1187,7 @@ Pfand bestellt, so ist der Verpfänder berechtigt, die Reihenfolge zu
 bestimmen, in welcher sie auf die Gant zu bringen sind.
 2 Der Verkauf ist auf Verlangen des Verpfänders einzustellen, sobald ein Betrag erlöst ist, welcher hinreicht, die Forderung des Pfandleihers an Kapital, Zins und Kosten zu decken.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 33
 
@@ -1248,7 +1250,7 @@ dem Notariatsgesetz4.
 Regierungsrat eine Verordnung8, durch welche die Wahl, die Obliegenheiten und die Besoldungen der Nachführungsgeometer sowie
 die Beaufsichtigung der Nachführungsarbeiten und die Nachführungskosten geregelt werden.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 35
 
@@ -1309,7 +1311,7 @@ Kaufleuten.
 
 D.57
 § 235 a.57
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 37
 
@@ -1385,7 +1387,7 @@ und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.62
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 39
 
@@ -1447,7 +1449,7 @@ gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die B
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 41
 
@@ -1516,7 +1518,7 @@ ordentlichen Verfahren gewiesen.
 für die Einführung des Grundbuches8. Diese Vorschriften unterliegen
 der Genehmigung des Kantonsrates.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 43
 
@@ -1592,7 +1594,7 @@ LS 231.1.
 19 SR 220.
 2
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 45
 
@@ -1692,7 +1694,9 @@ seit 1. Januar 2004 (OS 58, 259).
 seit 1. Juni 2005 (OS 60, 159).
 69 Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft
 seit 1. Juni 2005 (OS 60, 159).
+70 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+412). In Kraft seit 21. August 2006 (OS 61, 219).
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 47
