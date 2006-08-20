@@ -1,0 +1,911 @@
+---
+jurisdiction: "ZH"
+number: "412.100"
+title: "Volksschulgesetz"
+lang: "de"
+version: "2006-08-21"
+source: "https://www.lexfind.ch/tolv/131014/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
+format: "pdf"
+---
+
+Volksschulgesetz (VSG)
+
+412.100
+
+Volksschulgesetz (VSG)
+(vom 7. Februar 2005)1
+Der Kantonsrat,
+nach Einsichtnahme in den Antrag der Kommission für Bildung und
+Kultur vom 31. August 20042,
+beschliesst:
+
+1. Teil: Grundlagen
+§ 1. 1 Dieses Gesetz regelt die Bildung und Erziehung in der Gegenstand,
+Geltungsbereich
+Volksschule.
+2 Das Gesetz gilt für öffentliche Schulen und, soweit es dies ausdrücklich vorsieht, für die privaten Schulen, in denen die Schulpflicht
+erfüllt werden kann.
+§ 2. 1 Die Volksschule erzieht zu einem Verhalten, das sich an Bildungs- und
+christlichen, humanistischen und demokratischen Wertvorstellungen Erziehungsorientiert. Dabei wahrt sie die Glaubens- und Gewissensfreiheit und aufgaben
+nimmt auf Minderheiten Rücksicht. Sie fördert Mädchen und Knaben
+gleichermassen.
+2 Die Volksschule ergänzt die Erziehung in der Familie. Schulbehörden, Lehrkräfte, Eltern und bei Bedarf die zuständigen Organe
+der Jugendhilfe arbeiten zusammen.
+3 Die Volksschule erfüllt ihren Bildungsauftrag durch die Gestaltung des Unterrichts und des Zusammenlebens in der Schule.
+4 Die Volksschule vermittelt grundlegende Kenntnisse und Fertigkeiten; sie führt zum Erkennen von Zusammenhängen. Sie fördert die
+Achtung vor Mitmenschen und Umwelt und strebt die ganzheitliche
+Entwicklung der Kinder zu selbstständigen und gemeinschaftsfähigen
+Menschen an. Die Schule ist bestrebt, die Freude am Lernen und an
+der Leistung zu wecken und zu erhalten. Sie fördert insbesondere
+Verantwortungswillen, Leistungsbereitschaft, Urteils- und Kritikvermögen sowie Dialogfähigkeit. Der Unterricht berücksichtigt die individuellen Begabungen und Neigungen der Kinder und schafft die
+Grundlage zu lebenslangem Lernen.
+
+1. 10. 06 - 54
+
+1
+
+412.100
+Recht auf Schulbesuch und
+Schulpflicht
+
+Volksschulgesetz (VSG)
+
+§ 3.19 1 Alle Kinder mit Aufenthalt im Kanton haben das Recht,
+die öffentliche Volksschule zu besuchen.
+2 Kinder, die bis zum 30. April eines Jahres das vierte Altersjahr
+vollenden, werden auf Beginn des nächsten Schuljahres schulpflichtig.
+Die Schulpflicht dauert elf Jahre, längstens jedoch bis zum Abschluss
+der Volksschule.
+3 Schülerinnen und Schüler, die das 16. Altersjahr vollendet haben,
+werden aus der Schulpflicht entlassen. Sie sind berechtigt, die von
+ihnen besuchte Stufe zu beenden.
+4 Aus wichtigen Gründen kann die Schulpflege auf Gesuch der
+Eltern eine vorzeitige Entlassung aus der Schulpflicht frühestens nach
+zehn Schuljahren oder vollendetem 15. Altersjahr beschliessen, wenn
+eine ausserschulische Beschäftigung gewährleistet ist. Vorbehalten bleibt
+die Entlassung gemäss § 52.
+
+2. Teil: Öffentliche Volksschule
+1. Abschnitt: Allgemeine Bestimmungen
+A. Gliederung
+Stufen
+
+§ 4. Die öffentliche Volksschule besteht aus der Kindergartenstufe, der Primarstufe und der Sekundarstufe.
+
+Kindergartenstufe
+
+§ 5.19 1 Kinder, die bis zum 30. April eines Jahres das vierte Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in den
+Kindergarten ein.
+2 Die Kindergartenstufe dauert zwei Jahre.
+3 Der Übertritt in die Primarstufe kann ausnahmsweise nach einem
+oder drei Jahren erfolgen, wenn die intellektuelle und persönliche
+Entwicklung des Kindes dies erlaubt oder erfordert.
+
+Primarstufe
+
+§ 6. 1 Die Primarstufe dauert sechs Jahre.
+2 Nach drei Jahren wechselt in der Regel die für die Klasse verantwortliche Lehrperson und wenn möglich die Zusammensetzung der
+Klasse.
+
+Sekundarstufe
+
+§ 7. 1 Die Sekundarstufe dauert drei Jahre und umfasst in der
+Regel zwei oder drei Abteilungen.
+
+2
+
+Volksschulgesetz (VSG)
+
+412.100
+
+2 Die Verordnung bezeichnet diejenigen Fächer, in denen die Schülerinnen und Schüler unabhängig von ihrer Zuteilung zu einer Abteilung auf drei Anforderungsstufen unterrichtet werden können.
+
+§ 8. Das letzte Jahr der Schulpflicht kann auch durch den Besuch Jahreskurse
+von Jahreskursen erfüllt werden. Die Direktion genehmigt die Lehrpläne.
+§ 9. Die Gemeinden können im Anschluss an die obligatorische 12. Schuljahr
+Schulpflicht freiwillige Jahreskurse führen. Die Direktion genehmigt
+die Lehrpläne.
+
+B. Schulort und Unentgeltlichkeit
+§ 10. Der Anspruch auf den Schulbesuch gilt am Wohnort. Hal- Schulort
+ten sich Schülerinnen und Schüler an Wochentagen gewöhnlich ausserhalb ihres Wohnortes auf, ist die Schule an diesem Ort zu besuchen.
+§ 11. 1 Der Unterricht ist am Schulort unentgeltlich. Wird der UnentgeltlichUnterricht ausserhalb des Schulortes besucht, kann von den Eltern keit
+oder der abgebenden Gemeinde ein Schulgeld erhoben werden.
+2 Lehrmittel und Schulmaterial werden unentgeltlich zur Verfügung gestellt.
+3 Werden die Schülerinnen und Schüler durch die Schule verpflegt,
+wie bei auswärtigem Schulbesuch und Klassenlagern, können von den
+Eltern Beiträge an die Verpflegungskosten erhoben werden.
+4 Für Betreuungsangebote der Gemeinden, die über § 27 Abs. 2
+hinausgehen, werden von den Eltern Beiträge erhoben.
+§ 12. Können sich die Beteiligten nicht einigen, legt die Direktion Entscheid über
+Schulort und
+den Schulort, die Kostenpflicht und die Höhe des Schulgeldes fest.
+Schulgeld
+
+C. Besondere Regelungen
+§ 13. Der Regierungsrat kann für die Städte Zürich und Winter- Stadt Zürich
+thur von den organisatorischen Bestimmungen dieses Gesetzes ab- und Winterthur
+weichende Regelungen erlassen, sofern die besonderen Verhältnisse
+der Städte dies erfordern.
+
+1. 10. 06 - 54
+
+3
+
+412.100
+Besondere
+Schulen
+
+Volksschulgesetz (VSG)
+
+§ 14. Der Regierungsrat kann für besonders begabte Schülerinnen und Schüler Schulen mit Bildungsschwerpunkten oder Rahmenbedingungen bewilligen, die von der Gesetzgebung abweichen.
+
+D. Ergänzende Angebote zur Volksschule
+Kurse in heimatlicher Sprache
+und Kultur
+
+§ 15. 1 Die Direktion kann von ausserschulischen Trägerschaften
+angebotene Kurse in heimatlicher Sprache und Kultur anerkennen.
+2 Die Verordnung regelt die Voraussetzungen der Anerkennung
+und deren Folgen.
+
+Musikschulen
+
+§ 16. 1 Die Musikschulen bieten als Ergänzung zum Musikunterricht an der Volksschule eine musikalische Ausbildung an.
+2 Die musikalische Früherziehung kann im Rahmen der koordinierten Unterrichtszeiten gemäss § 27 Abs. 2 erteilt werden.
+
+Aufgabenhilfe
+
+§ 17. Die Gemeinden können betreute Aufgabenstunden anbieten und in besonderen Fällen die Schülerinnen und Schüler zur Teilnahme verpflichten.
+
+Freiwilliger
+Schulsport
+
+§ 18. Die Gemeinden bieten im Rahmen ihrer Möglichkeiten
+freiwilligen Schulsport an.
+
+E. Unterstützende Dienste
+Schulpsychologischer
+Dienst
+
+§ 19.19 1 Der Kanton regelt das schulpsychologische Angebot. Er
+kann die Einrichtung der schulpsychologischen Dienste den Gemeinden übertragen.
+2 Die schulpsychologischen Dienste nehmen insbesondere Abklärungen vor und beraten Schülerinnen und Schüler, Eltern, Lehrpersonen und Schulbehörden.
+
+Schulärztlicher
+Dienst
+
+§ 20. 1 Die Gemeinden bezeichnen die schulärztlichen Dienste.
+Diese verrichten die ihnen nach der Gesundheitsgesetzgebung obliegenden Aufgaben.
+2 Die Verordnung regelt Art und Umfang der durchzuführenden
+Untersuchungen und Massnahmen. Die freie Arztwahl ist gewährleistet.
+
+4
+
+Volksschulgesetz (VSG)
+
+412.100
+
+2. Abschnitt: Schulbetrieb
+A. Inhalt
+§ 21. 1 Der Bildungsrat erlässt den Lehrplan. Dieser regelt Lehrplan
+verbindlich die Stufenziele und die grundlegenden Inhalte des Unterrichts. Er kann für einzelne Fächer verbindliche Jahresziele festlegen.
+Der Lehrplan gewährleistet, dass die Stufenziele und Inhalte der
+Folgestufe nicht vorweggenommen werden.
+2 Der Lehrplan umfasst die Lektionentafeln, welche die Unterrichtszeit und den Rahmen für deren Aufteilung auf die Fächer bestimmen.
+3 Er enthält ein Sprachenkonzept, das den Unterricht in Deutsch
+und in Fremdsprachen regelt.
+4 Er bezeichnet die obligatorischen Fächer und den fakultativen
+Unterricht. Für diesen kann er eine Angebotspflicht festlegen.
+§ 22. 1 Der Bildungsrat regelt die Verwendung der Lehrmittel im Lehrmittel
+Unterricht. Er kann bestimmte Lehrmittel für obligatorisch erklären.
+2 Die Gemeinden stellen die Lehrmittel und die notwendige Ausstattung zur Verfügung.
+3 Der Bildungsrat bestellt eine Lehrmittelkommission. Diese ist
+dafür besorgt, dass geeignete, auf den Lehrplan ausgerichtete und
+praxistaugliche Lehrmittel zur Verfügung stehen.
+4 Die Kommission wird von einem Mitglied des Bildungsrates
+geleitet. Sie setzt sich zusammen aus Fachleuten, Lehrpersonen aller
+Stufen der Volksschule sowie einer Vertreterin oder einem Vertreter
+des Lehrmittelverlags.
+§ 23. Die Lehrperson hat das Recht, im Rahmen des Lehrplans, Gestaltung
+der obligatorischen Lehrmittel, des Schulprogramms und der Be- des Unterrichts
+schlüsse der Schulkonferenz den Unterricht frei zu gestalten.
+§ 24.19 Unterrichtssprache ist in der Kindergartenstufe teilweise, Unterrichtsin der Primar- und Sekundarstufe grundsätzlich die Standardsprache. sprache
+§ 25. Schulen mit einem hohen Anteil Fremdsprachiger stellen Zusätzliche
+zusätzliche Angebote zur Verfügung. Diese heben das Leistungs- Angebote
+niveau aller Schülerinnen und Schüler, indem sie insbesondere die
+Deutschkenntnisse der fremdsprachigen Schülerinnen und Schüler
+verbessern sowie die Integration und die Zusammenarbeit zwischen
+Schule und Eltern fördern.
+
+1. 10. 06 - 54
+
+5
+
+412.100
+
+Volksschulgesetz (VSG)
+
+B. Organisation
+Klassen
+
+§ 26. 1 Die Schülerinnen und Schüler werden einer Klasse zugeteilt. Die Verordnung bestimmt die Klassengrösse. Für jede Klasse ist
+eine Lehrperson oder sind zwei Lehrpersonen gemeinsam verantwortlich.
+2 Der Unterricht findet in der Regel in den Klassen statt. Er kann
+teilweise in anderen, insbesondere in klassenübergreifenden Gruppen
+erteilt werden. Die Klassenbildung nach Leistungsanforderungen ist in
+der Kindergarten- und der Primarstufe nicht zulässig.
+3 Ist für eine Schülerin oder einen Schüler der weitere Besuch in
+der angestammten Klasse unzumutbar, wird sie oder er einer anderen
+Klasse zugeteilt, wenn nötig in einer anderen Gemeinde.
+
+Unterrichtszeit
+
+§ 27.16 1 Der Unterricht findet von Montag bis Freitag statt. Die
+Verordnung kann besondere Schulanlässe an Samstagen vorsehen.
+2 Der Stundenplan berücksichtigt in erster Linie die Interessen der
+Schülerinnen und Schüler und gewährleistet einen ununterbrochenen
+Unterricht oder eine anderweitige unentgeltliche Betreuung während
+des ganzen Vormittags. Die Verordnung bestimmt den Umfang des
+Halbklassenunterrichts.
+3 Die Gemeinden bieten bei Bedarf weiter gehende Tagesstrukturen an.
+
+Absenzen und
+Dispensation
+
+§ 28. Die Verordnung regelt das Absenzwesen und die Dispensation vom Unterricht oder von einzelnen Fächern.
+
+Besuchstage
+
+§ 29. Die Schulen führen öffentliche Besuchstage durch. Diese
+können auch an Samstagen stattfinden.
+
+Ferien
+
+§ 30. Die Schulferien dauern für die Schülerinnen und Schüler
+höchstens 13 Wochen jährlich. Die Verordnung regelt die Berechnung
+der Ferien.
+
+C. Beurteilung und Promotion
+Beurteilung
+
+§ 31. 1 Die Schülerinnen und Schüler der Primar- und Sekundarstufe werden regelmässig beurteilt. Berücksichtigt werden insbesondere die Leistung, die Lernentwicklung und das Verhalten.
+2 Die Schülerinnen und Schüler, die Integrative Förderung oder
+Therapien erhalten, werden auch durch die sonderpädagogischen
+Fachlehrpersonen beurteilt.
+3 Der Bildungsrat regelt die schriftliche Form der Beurteilung.
+6
+
+Volksschulgesetz (VSG)
+
+412.100
+
+§ 32. 1 Über die Promotion in die nächste Klasse, den Übertritt in Promotion
+die nächste Stufe und über den Wechsel innerhalb der Sekundarstufe und Übertritte
+entscheiden die betroffenen Lehrpersonen, die Schulleitung und die
+Eltern gemeinsam. Kann keine Einigung erzielt werden, entscheidet
+die Schulpflege, bei Übertritten in die Sekundarstufe die für die Oberstufe zuständige Schulpflege.
+2 Ist es auf Grund von Leistung und Entwicklungsstand angezeigt,
+können Schülerinnen und Schüler Klassen wiederholen oder überspringen.
+3 Schullaufbahnentscheide werden auf Grund einer Gesamtbeurteilung getroffen. Grundlage für die Gesamtbeurteilung bilden die
+Schulleistungen.
+
+3. Abschnitt: Sonderpädagogische Massnahmen
+§ 33.19 1 Die sonderpädagogischen Massnahmen dienen der Schu- Zweck
+lung von Schülerinnen und Schülern mit besonderen pädagogischen
+Bedürfnissen. Die Schülerinnen und Schüler werden wenn möglich in
+der Regelklasse unterrichtet.
+2 Die Verordnung regelt die Einzelheiten und den Umfang der
+sonderpädagogischen Massnahmen gemäss § 34.
+§ 34.19 1 Sonderpädagogische Massnahmen sind Integrative För- Arten
+derung, Therapie, Aufnahmeunterricht, Besondere Klassen und Sonderschulung.
+2 Integrative Förderung ist die Unterstützung der Schülerinnen
+und Schüler durch die Förder- und Regellehrpersonen.
+3 Therapie ist die individuelle Unterstützung von Schülerinnen und
+Schülern mit spezifischen pädagogischen Bedürfnissen.
+4 Aufnahmeunterricht ist der Unterricht für Fremdsprachige, die
+keine Aufnahmeklassen besuchen. Er dient dem Erwerb und der
+Förderung der deutschen Sprache.
+5 Besondere Klassen sind ausserhalb der Regelklassen geführte
+Lerngruppen. Zulässig sind Einschulungsklassen, Aufnahmeklassen
+für Fremdsprachige sowie Kleinklassen für Schülerinnen und Schüler
+mit besonders hohem Förderbedarf.
+6 Sonderschulung ist die Bildung von Kindern, die in Regel- oder
+Kleinklassen nicht angemessen gefördert werden können.
+§ 35.19 Die Gemeinden bieten Integrative Förderung, Therapien Aufgaben
+und Aufnahmeunterricht an. Sie können auch Besondere Klassen füh- der Gemeinden
+ren. Sie gewährleisten die Sonderschulung.
+1. 10. 06 - 54
+
+7
+
+412.100
+
+Volksschulgesetz (VSG)
+
+Bestimmungen
+für die Sonderschulung
+
+§ 36.19 1 Die Sonderschulung umfasst Unterricht, Therapie, Erziehung und Betreuung. Sie erfolgt in einer öffentlichen oder privaten
+Sonderschule, als integrierte Sonderschulung oder als Einzelunterricht.
+2 Der Anspruch auf Sonderschulung besteht vom Zeitpunkt des
+Eintritts in die Kindergartenstufe bis zum Abschluss der Schule, längstens jedoch bis zur Vollendung des 20. Altersjahres.
+3 Die Wahl der Sonderschulung wird unter Berücksichtigung der
+besonderen Bildungsbedürfnisse sowie der übrigen Umstände getroffen. Stehen gleichwertige Sonderschulen zur Verfügung, ist der kostengünstigeren Lösung der Vorzug zu geben.
+4 Die Direktion regelt die Aufsicht über die Sonderschulen.
+
+Zuweisungsverfahren
+
+§ 37. 1 Die Entscheidung über sonderpädagogische Massnahmen
+wird von den Eltern, der Lehrperson und der Schulleitung gemeinsam
+getroffen.
+2 Fällt eine Sonderschulung in Betracht, ist die Mitwirkung und die
+Zustimmung der Schulpflege erforderlich.
+3 In der Regel wird eine sonderpädagogische Fachperson oder eine
+Schulpsychologin oder ein Schulpsychologe beratend beigezogen.
+
+Schulpsychologische
+Abklärung
+
+§ 38.19 1 Kann keine Einigung über die sonderpädagogische
+Massnahme erzielt werden oder bestehen Unklarheiten, wird eine
+schulpsychologische Abklärung durchgeführt. Diese kann von der
+Schulpflege auch gegen den Willen der Eltern angeordnet werden. Die
+Zuweisung zum Aufnahmeunterricht oder zu einer Aufnahmeklasse
+kann ohne Abklärung erfolgen.
+2 Die schulpsychologische Abklärung erfolgt im Rahmen eines von
+der Direktion bezeichneten Klassifikationssystems.
+3 Bei Bedarf können weitere Fachleute beigezogen werden.
+
+Beschluss
+
+§ 39.19 Wird nach durchgeführter schulpsychologischer Abklärung unter den Beteiligten keine Einigung erzielt, entscheidet die
+Schulpflege. Sie berücksichtigt dabei das Kindeswohl und die Auswirkungen auf den Schulbetrieb.
+
+Überprüfung
+
+§ 40.19 Die Gemeinden sorgen für die Überprüfung der angeordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
+
+8
+
+Volksschulgesetz (VSG)
+
+412.100
+
+4. Abschnitt: Organisation und Organe
+§ 41. 1 Die Gemeinden führen die öffentliche Volksschule.
+2 Die Schulpflege bezeichnet die Schulen.
+
+Schulträger
+
+§ 42. 1 Die Schulpflege leitet und beaufsichtigt die Schulen. Sie Schulpflege
+vollzieht die kantonalen Erlasse und Beschlüsse, soweit auf Grund der
+Gesetzgebung oder des Organisationsstatutes nicht ein anderes Organ
+dafür zuständig ist. Sie vertritt die Schulen gegen aussen.
+2 Die Schulpflege führt regelmässig Schulbesuche durch.
+3 Die Schulpflege hat insbesondere folgende Aufgaben:
+1. Festlegung der Organisation und der Angebote der Schulen,
+2. Beschlussfassung über das Organisationsstatut,
+3. Genehmigung des Schulprogramms,
+4. Anstellung und Entlassung der Schulleitung, der Lehrpersonen und
+der übrigen Mitarbeitenden sowie deren Zuteilung an die Schulen,
+5. Aufsicht über die Schulleitung und die Lehrpersonen sowie deren
+Beurteilung,
+6. Zuteilung der Schülerinnen und Schüler an die Schulen,
+7. Zuteilung der finanziellen Mittel an die Schulen und Kontrolle über
+deren Verwendung,
+8. Information der Öffentlichkeit.
+4 Die Schulpflege kann für besondere Aufgaben Kommissionen
+einsetzen oder Fachleute beiziehen.
+§ 43. 1 Das Organisationsstatut regelt im Rahmen der kantonalen Schulen
+Gesetzgebung und der Gemeindeordnung die Kompetenzzuweisung
+und die Organisation der Schule innerhalb der Gemeinde.
+2 Jede Schule organisiert sich im Rahmen des Organisationsstatuts
+selbst.
+3 Sie ist verantwortlich für die Planung und Durchführung des
+Unterrichts. Für die Erreichung der Lernziele gemäss Lehrplan sind
+die Schule und insbesondere die Lehrpersonen verantwortlich.
+4 Sie erlässt ein Schulprogramm, das ihre Ziele für die nächsten
+Jahre und die zur Umsetzung vorgesehenen Massnahmen enthält.
+5 Sie sorgt für die Veröffentlichung des Schulprogramms und legt
+Rechenschaft über die Zielerreichung ab.
+
+1. 10. 06 - 54
+
+9
+
+412.100
+
+Volksschulgesetz (VSG)
+
+Schulleitung
+
+§ 44. 1 Die Schulleitung ist für die administrative, personelle und
+finanzielle Führung und zusammen mit der Schulkonferenz für die
+pädagogische Führung und Entwicklung der Schule verantwortlich.
+Die Schulleitung orientiert sich am Schulprogramm. Sie führt Besuche
+in den Klassen durch.
+2 Die Schulleitung hat insbesondere folgende Aufgaben:
+a. in eigener Kompetenz:
+1. Administrative und personelle Führung der Schule,
+2. Mitwirkung bei Personalgeschäften der Schulpflege,
+3. Durchführung von Mitarbeitergesprächen und Mitwirkung bei
+der Mitarbeiterbeurteilung,
+4. Zuteilung der Schülerinnen und Schüler zu den Klassen,
+5. Förderung und Koordination der Weiterbildung der Lehrpersonen,
+6. Verwaltung der an die Schule zugeteilten Mittel,
+7. Leitung der Schulkonferenz.
+b. unter Mitwirkung der Schulkonferenz:
+1. Qualitätsentwicklung und -sicherung in der Schule,
+2. Festlegen von besonderen Unterrichts- und Organisationsformen
+wie Projektwochen, Klassenlager, Exkursionen,
+3. Festlegen der Stundenpläne.
+3 Die Verordnung kann für kleine Gemeinden Ausnahmen vorsehen.
+
+Schulkonferenz
+
+§ 45. 1 Die an einer Schule unterrichtenden Lehrpersonen bilden
+die Schulkonferenz. Die Verordnung bestimmt für teilzeitarbeitende
+Lehrpersonen ein Mindestpensum als Voraussetzung für die Zugehörigkeit zur Schulkonferenz. Die Schulpflege regelt die Mitwirkung der
+übrigen Mitarbeitenden.
+2 Die Schulkonferenz legt das Schulprogramm fest und beschliesst
+über Massnahmen zu dessen Umsetzung.
+3 Sie setzt sich mit der gemeinsamen pädagogischen Ausrichtung
+der Schule und den Problemen des Schulalltags auseinander. Sie kann
+der Schulpflege Antrag stellen, insbesondere für die Besetzung der
+Schulleitung.
+
+Schulsekretariat
+
+§ 46. 1 Die Gemeinden können organisatorische und administrative Aufgaben von Schulpflege und Schulleitung einem Schulsekretariat übertragen.
+2 Die Schulsekretärin oder der Schulsekretär ist Schreiberin oder
+Schreiber der Schulpflege.
+
+10
+
+Volksschulgesetz (VSG)
+
+412.100
+
+5. Abschnitt: Qualitätssicherung16
+§ 47.16 1 Der Bildungsrat legt die Qualitätsstandards fest.
+Verantwortung
+2 Die Schulen und die Schulpflegen sind für die Qualitätssicherung
+verantwortlich.
+3 Die Überprüfung der Schulqualität erfolgt durch die Fachstelle
+für Schulbeurteilung. Die Fachstelle ist fachlich unabhängig.
+4 Der Regierungsrat ernennt die Mitglieder der Fachstelle. Diese
+müssen neben der fachlichen Befähigung insbesondere auch Kenntnisse des Zürcher Bildungswesens aufweisen.
+§ 48.16 1 Die Fachstelle für Schulbeurteilung überprüft mindes- Beurteilung
+tens alle vier Jahre die Qualität der Schulen in pädagogischer und der Schulen
+organisatorischer Hinsicht. Sie erstattet der Schule und der Schulpflege Bericht und schlägt Massnahmen zur Qualitätssicherung vor.
+2 Die Fachstelle kann auch auf Gesuch der Gemeinde tätig werden.
+3 Werden Qualitätsmängel festgestellt, ordnet die Schulpflege die
+notwendigen Massnahmen an. Die Schulen können dazu Vorschläge
+machen. Die Schulpflege informiert die Fachstelle über die getroffenen
+Massnahmen.
+4 Werden Qualitätsmängel nicht behoben, orientiert die Fachstelle
+die zuständige Behörde.
+§ 49.16 Die Fachstelle erstattet dem Regierungsrat jährlich einen Gesamtbericht
+Gesamtbericht über den Stand der Schulen.
+
+6. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
+A. Schülerinnen und Schüler
+§ 50. 1 Der Schulbetrieb orientiert sich am Wohl der Schülerinnen Grundsätze
+und Schüler.
+2 Die Schülerinnen und Schüler erfüllen ihre Pflichten und beteiligen sich aktiv am Schulbetrieb.
+3 Die Schülerinnen und Schüler werden an den sie betreffenden
+Entscheiden beteiligt, soweit nicht ihr Alter oder andere wichtige
+Gründe dagegen sprechen. Das Organisationsstatut und das Schulprogramm sehen eine dem Alter und dem Entwicklungsstand entsprechende Mitverantwortung und Mitsprache der Schülerinnen und
+Schüler vor.
+
+1. 10. 06 - 54
+
+11
+
+412.100
+
+Volksschulgesetz (VSG)
+
+Meldepflicht
+
+§ 51. Ist das Wohl einer Schülerin oder eines Schülers im Sinne
+von Art. 307 ZGB14 gefährdet, informiert die Schulpflege die für Kindesschutzmassnahmen zuständige Behörde.
+
+Disziplinarmassnahmen
+
+§ 52. 1 Können disziplinarische Schwierigkeiten nicht durch die
+Lehrperson in der Klasse gelöst werden, können folgende Massnahmen
+angeordnet werden:
+a. durch die Schulleitung
+1. Aussprache,
+2. Schriftlicher Verweis,
+3. Versetzung in eine andere Klasse.
+b. durch die Schulpflege
+1. Wegweisung vom fakultativen Unterricht, wenn das fehlbare
+Verhalten damit im Zusammenhang steht,
+2. Vorübergehende Wegweisung vom obligatorischen Unterricht
+bis höchstens vier Wochen,
+3. Versetzung in eine andere Schule,
+4. Entlassung aus der Schulpflicht im letzten Schuljahr.
+2 Bei einer vorübergehenden Wegweisung vom Unterricht werden
+die Eltern frühzeitig informiert. Wird eine Schülerin oder ein Schüler
+aus der Schulpflicht entlassen, leitet die Schulpflege die notwendigen
+Begleitmassnahmen ein.
+
+Sonderschulung
+
+§ 53. 1 Gefährdet eine Schülerin oder ein Schüler andere Personen oder beeinträchtigt sie oder er den Schulbetrieb in schwer wiegender Weise, kann die Schulpflege eine Sonderschulung anordnen.
+2 Stimmen die Eltern einer Sonderschulung mit Fremdplatzierung
+nicht zu, informiert die Schulpflege die für die Anordnung von Kindesschutzmassnahmen zuständige Behörde.
+3 In dringenden Fällen kann die Schulpflege unter Mitteilung an
+die für die Kindesschutzmassnahmen zuständige Behörde einen sofortigen Schulausschluss beschliessen und vorsorgliche Massnahmen, insbesondere eine Heimeinweisung, veranlassen.
+
+B. Eltern
+Zusammenarbeit und
+Information
+
+§ 54. 1 Schulbehörden, Lehrpersonen und Eltern arbeiten im
+Rahmen ihrer Verantwortlichkeiten zusammen.
+
+12
+
+Volksschulgesetz (VSG)
+
+412.100
+
+2 Die Eltern werden regelmässig über das Verhalten und die Leistungen ihrer Kinder informiert. Sie informieren ihrerseits die Lehrpersonen oder die Schulleitung über das Verhalten ihrer Kinder und
+über Ereignisse in deren Umfeld, soweit dies für die Schule von
+Bedeutung ist.
+
+§ 55. Das Organisationsstatut gewährleistet und regelt die Mit- Mitwirkung
+wirkung der Eltern. Bei Personalentscheidungen und methodisch- im Allgemeinen
+didaktischen Entscheidungen ist die Mitwirkung ausgeschlossen.
+§ 56. 1 Die Eltern wirken bei wichtigen Beschlüssen mit, die ihr Individuelle
+Kind individuell betreffen. Sie nehmen an vorbereitenden Gesprächen Mitwirkung
+teil.
+2 Die Eltern sowie die Mütter und Väter, denen die elterliche Sorge
+nicht zusteht, können den Unterricht ihrer Kinder besuchen, soweit
+der Schulbetrieb dadurch nicht beeinträchtigt wird.
+3 In besonderen Fällen kann die Schulleitung oder die Schulpflege
+den Besuch einzelner Elternveranstaltungen obligatorisch erklären.
+§ 57. Die Eltern und Dritte, denen eine Schülerin oder ein Schü- Elternpflichten
+ler anvertraut ist, sind für die Erziehung sowie den regelmässigen
+Schulbesuch, die Erfüllung der Schulpflicht und der damit verbundenen
+Pflichten verantwortlich.
+
+7. Abschnitt: Lehrerschaft
+§ 58. 1 Die in einem Bezirk unterrichtenden Lehrpersonen bilden Öffentlichein oder mehrere Kapitel. Die Mitwirkung der Lehrerschaft wird rechtliche
+Organisation
+grundsätzlich durch die Kapitel ausgeübt.
+2 Jedes Kapitel wählt einen Vorstand und führt bei Bedarf ordentliche Versammlungen durch. Höchstens zwei Versammlungen jährlich
+finden während der Unterrichtszeit statt. Die Teilnahme an diesen
+Versammlungen ist obligatorisch.
+3 Die Präsidentinnen und Präsidenten der Kapitel wählen einen
+kantonalen Vorstand. Dieser koordiniert die Aktivitäten der Kapitel
+und erstattet der Direktion Bericht.
+4 Der Kanton beteiligt sich mit Pauschalen an den Kosten der
+Kapitelvorstände, des kantonalen Vorstandes und der Organisation
+der Versammlungen.
+5 Die Verordnung regelt die Teilnahmeverpflichtung und die Form
+der Berichterstattung.
+
+1. 10. 06 - 54
+
+13
+
+412.100
+
+Volksschulgesetz (VSG)
+
+Mitwirkung im
+Allgemeinen
+
+§ 59. 1 Die Lehrerschaft nimmt zu wichtigen schulischen Fragen
+Stellung, insbesondere
+1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
+2. zu neuen Schulkonzepten,
+3. zur Änderung des Lehrplans,
+4. zur Einführung und Änderung von obligatorischen Lehrmitteln.
+2 Zwischen der Direktion und der Lehrerschaft finden regelmässige Gespräche statt. Bei der Besetzung wichtiger Kommissionen wird
+auf eine angemessene Vertretung der Lehrerschaft geachtet.
+
+Private
+Organisationen
+
+§ 60. Für Fragen, die nur einen Teil der Lehrerschaft betreffen,
+kann die Direktion das Mitwirkungsrecht privaten Organisationen
+übertragen, die diesen Teil der Lehrerschaft vertreten, oder andere
+Formen der Mitwirkung vorsehen.
+
+8. Abschnitt: Finanzen18
+Kostenanteil
+des Kantons
+
+§ 61.18 1 Der Kanton übernimmt insgesamt 32 Prozent der Besoldung für die dem Lehrerpersonalgesetz8 unterstehenden Lehrpersonen.
+Er übernimmt den gleichen Anteil an den Aufwendungen für berufliche Vorsorge, Versicherungen, Abfindungen und Entschädigungen.
+2 Der Regierungsrat teilt die Gemeinden auf Grund der Verordnung in Beitragsklassen ein. Die Verordnung stellt auf die finanzielle
+Leistungsfähigkeit der Gemeinden ab.
+3 Der Regierungsrat kann Grundsätze über die Rechnungslegung
+erlassen.
+
+Weitere
+Beiträge an die
+Gemeinden
+
+§ 62.18 1 Der Kanton leistet den Gemeinden nach ihrer finanziellen Leistungsfähigkeit Kostenanteile
+a. bis zur Hälfte der beitragsberechtigten Kosten für den Neu- und
+Umbau von Schulhausanlagen einschliesslich Landerwerb,
+b. entsprechend den für die Lehrerbesoldung geltenden Beitragssätzen für
+1. die besonderen Schulen gemäss § 14,
+2. den Unterricht in Jahreskursen gemäss § 8 und § 9,
+3. befristete Tätigkeiten, die der Bildungsrat bewilligt und der
+Regierungsrat als beitragsberechtigt erklärt hat.
+
+14
+
+Volksschulgesetz (VSG)
+
+412.100
+
+2 Bis zur vollen Höhe der beitragsberechtigten Kosten richtet der
+Kanton Kostenanteile an die zusätzlichen Angebote gemäss § 25 aus.
+3 Der Kanton richtet Kostenanteile an die Schulung von Kindern
+aus Durchgangszentren für Asylsuchende aus. Er kann in Zeiten
+ausserordentlicher Zuwanderung an von ihm bewilligte besondere
+Schulungsangebote Subventionen ausrichten, beides bis zur vollen
+Höhe der beitragsberechtigten Kosten.
+4 Der Regierungsrat kann Pauschalen und Höchstansätze festsetzen und bestimmen, dass Beiträge unter einem Mindestbetrag nicht
+ausgerichtet werden.
+
+§ 63.18 1 Kanton und Gemeinden leisten Kostenanteile an die Beiträge an
+Musikschulen, sofern diese die vom Regierungsrat erlassenen Bedin- Musikschulen
+gungen und Auflagen erfüllen. Der Kanton entrichtet seine Beiträge
+als Schülerpauschalen.
+2 Der Regierungsrat regelt die Aufteilung der Kosten unter Kanton, Gemeinden und Eltern.
+3 Er kann Höchstansätze festlegen und bestimmen, dass Beiträge
+unter einem Mindestbetrag nicht ausgerichtet werden.
+§ 64.18 1 Die Wohngemeinde der Eltern trägt die Kosten der Kosten der
+Sonderschulung. Darunter fallen die Kosten für Unterricht, Therapien, Sonderschulung
+Erziehung und Betreuung, Schulweg und Unterkunft in Sonderschulen und Schulheimen sowie die Kosten des Einzelunterrichts und
+für den Unterricht in Spitalschulen.
+2 Von den Eltern werden in der Regel Beiträge an die Verpflegungskosten erhoben.
+§ 65.18 1 Der Regierungsrat beschliesst über die Beitragsberechti- Beiträge des
+gung von Sonderschulen und Schulheimen. Sie setzt voraus, dass die Kantons an die
+Einrichtungen einem öffentlichen Bedürfnis entsprechen und die Sonderschulung
+übrigen bundesrechtlichen Voraussetzungen für die Anerkennung
+erfüllen.
+2 Der Kanton richtet folgende Kostenanteile aus:
+a. an private Trägerschaften
+1. bis zur vollen Höhe der beitragsberechtigten Kosten an den
+Betrieb von Sonderschulen und Schulheimen,
+2. bis zur Hälfte der beitragsberechtigten Kosten für den Neuund Umbau von Gebäuden einschliesslich Landerwerb,
+3. in besonderen Fällen für andere Investitionen bis zur Hälfte der
+beitragsberechtigten Kosten.
+
+1. 10. 06 - 54
+
+15
+
+412.100
+
+Volksschulgesetz (VSG)
+
+b. an die Gemeinden nach ihrer finanziellen Leistungsfähigkeit
+1. bis zu drei Viertel der beitragsberechtigten Kosten an den
+Betrieb von Sonderschulen und Schulheimen,
+2. bis zur Hälfte der beitragsberechtigten Kosten für den Neuund Umbau von Gebäuden einschliesslich Landerwerb,
+3. bis zu drei Viertel der Kosten für auswärtige Sonderschulung.
+3 Die Höhe der Beiträge wird unter Berücksichtigung der Leistungen des Trägers, des Bundes und von Dritten festgesetzt. Mit der
+Gewährung von Beiträgen können Auflagen verbunden werden, insbesondere hinsichtlich des Unterrichts, des Personals und der Höhe
+von Schulgeldern.
+4 Der Regierungsrat kann mit anderen Kantonen Vereinbarungen
+treffen über die Beteiligung am Betriebsdefizit von Institutionen der
+Sonderschulung. Gestützt auf solche Vereinbarungen leistet der Kanton anderen Kantonen oder ausserkantonalen Sonderschulen Kostenanteile bis zur vollen Höhe der beitragsberechtigten Ausgaben für
+zürcherische Kinder und Jugendliche.
+Mitteleinsatz
+der Gemeinden
+
+§ 66.18 Gefährdet der Mitteleinsatz einer Gemeinde die Chancengleichheit, insbesondere durch Unter- oder Überschreitung der zugeteilten Vollzeiteinheiten gemäss § 3 des Lehrerpersonalgesetzes8, kann
+der Regierungsrat die Gemeinde zur Senkung oder Erhöhung ihres
+Mitteleinsatzes anhalten. Kommt die Gemeinde dieser Aufforderung
+nicht nach, können der Anteil des Kantons an den Lehrerbesoldungen
+oder die übrigen Kostenbeiträge gekürzt oder verweigert werden.
+
+Drittmittel
+
+§ 67.18 1 Die Unterstützung der Schulen durch Dritte ist zulässig,
+soweit diese keinen Einfluss auf den Schulbetrieb nehmen können und
+die zur Verfügung gestellten Mittel nur ergänzenden Charakter haben.
+2 Die Herkunft der Mittel darf dem Ansehen der Volksschule und
+deren Zweck nicht widersprechen.
+3 Die Schulpflege meldet der Direktion grössere Zuwendungen.
+
+3. Teil: Privatschulen und Privatunterricht16
+Privatschulen
+
+§ 68.16 1 Privatschulen, an denen die Schulpflicht erfüllt werden
+kann, benötigen eine Bewilligung der Direktion. Diese wird erteilt,
+wenn die dort angebotene Bildung gleichwertig ist wie die Bildung an
+der öffentlichen Volksschule.
+
+16
+
+Volksschulgesetz (VSG)
+
+412.100
+
+2 Die Direktion kann Privatschulen, die den Lehrplan nur teilweise
+erfüllen, bewilligen, wenn dort vorwiegend in einer Fremdsprache
+unterrichtet wird. Sie legt die Voraussetzungen für die Aufnahme von
+Schülerinnen und Schülern fest.
+3 Die Trägerschaft einer Privatschule muss Gewähr bieten, dass die
+Schülerinnen und Schüler keinen pädagogischen oder weltanschaulichen
+Einflüssen ausgesetzt werden, die den Zielen der Volksschule in grundlegender Weise zuwiderlaufen. Sie ist verpflichtet, ihre Verbindungen
+zu ideellen Vereinigungen zu veröffentlichen und über die Eigentumsverhältnisse und die personelle Besetzung der leitenden Funktionen
+Auskunft zu erteilen.
+
+§ 69.16 1 Als Privatunterricht gelten der Einzelunterricht und der Privatunterricht
+Unterricht in einer Gruppe bis zu fünf Schülerinnen und Schülern.
+2 Die Eltern melden der Gemeinde ihres Wohnortes und der
+Direktion die Umstände des Privatunterrichts, insbesondere die unterrichtende Person, den Stundenplan und die Räumlichkeiten.
+3 Dauert der Privatunterricht länger als ein Jahr, muss er von einer
+Person mit abgeschlossener Lehrerausbildung erteilt werden.
+§ 70.16 1 Die Privatschulen und der Privatunterricht werden von Aufsicht
+der Direktion beaufsichtigt. Diese kann geeignete Anordnungen treffen, wenn begründete Zweifel bestehen, ob in Privatschulen oder im
+Privatunterricht die Lernziele erreicht werden oder die Bewilligungsvoraussetzungen für die Privatschulen noch gegeben sind.
+2 Dauert der Privatunterricht länger als ein Jahr, ist die Qualität des
+Unterrichts jährlich zu überprüfen.
+3 Die Direktion kann für Lehrpersonen an Privatschulen eine Fachaufsicht gemäss § 24 des Lehrerpersonalgesetzes8 anordnen oder ihnen
+bei schweren Pflichtverletzungen das Unterrichten untersagen.
+4 Die Direktion kann den Privatunterricht bei schwerwiegenden
+Mängeln untersagen.
+§ 71.19 1 Schülerinnen und Schüler, die eine Privatschule besu- Weitere
+chen oder privat unterrichtet werden, können bei der Gemeinde an Leistungen
+ihrem Wohnort die in der Volksschule abgegebenen obligatorischen
+Lehrmittel unentgeltlich beziehen, die Musikschulen besuchen und die
+Angebote des freiwilligen Schulsports benutzen.
+2 Sie haben an ihrem Wohnort Anspruch auf Therapien gemäss
+§ 34 Abs. 3, einschliesslich der dafür notwendigen Abklärungen. Die
+Schulpflege entscheidet über Art und Umfang der Leistungen.
+
+1. 10. 06 - 54
+
+17
+
+412.100
+
+Volksschulgesetz (VSG)
+
+3 Im Übrigen besteht kein Anspruch auf die ausserhalb des ordentlichen Unterrichts von der öffentlichen Volksschule zur Verfügung
+gestellten Leistungen.
+
+Subventionierung von besonderen Privatschulen
+
+§ 72.16 Der Regierungsrat kann an die Schulen gemäss § 68
+Abs. 2, sofern deren Bestand für den Kanton einen besonderen Nutzen
+bietet, Beiträge bis zur Hälfte der anrechenbaren Kosten für den Neuund Umbau von Gebäuden ausrichten. Er kann die Ausrichtung der
+Beiträge mit Auflagen verbinden.
+
+4. Teil: Aufsicht, Rechtsschutz und Strafbestimmungen
+Aufsicht,
+Ersatzvornahme
+
+§ 73. 1 Die Aufsicht über die Gemeinden in den in diesem Gesetz
+geregelten Sachbereichen obliegt der Direktion, soweit nicht ein anderes Organ zuständig ist.
+2 Die Direktion ist befugt, auf Kosten der Gemeinden an Stelle der
+Schulpflege und der Schulleitung zu handeln, wenn diese ihre Pflichten
+beim Vollzug dieses Gesetzes nicht erfüllen.
+
+Anordnungen
+der Schulleitung
+
+§ 74. 1 Anordnungen der Schulleitung müssen nicht schriftlich
+begründet werden. Sie erwachsen in Rechtskraft, wenn nicht innert
+zehn Tagen ein Entscheid der Schulpflege verlangt wird.
+2 Die Schulpflege entscheidet in der Regel innerhalb von 30 Tagen
+nach Eingang des Begehrens.
+
+Rekursinstanzen
+
+§ 75.16 1 Anordnungen der Schulpflege können mit Rekurs beim
+Bezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrerpersonalgesetzes8.
+2 Rekursentscheide des Bezirksrates unterliegen nach Massgabe
+des Verwaltungsrechtspflegegesetzes4 der Beschwerde an das Verwaltungsgericht.
+
+Strafbestimmungen
+
+§ 76. 1 Wer vorsätzlich gegen die §§ 56, 57 und 58 dieses Gesetzes
+verstösst, kann auf Antrag der Schulpflege mit Busse bis zu 5000 Franken bestraft werden.
+2 Zuständig ist unabhängig von der Höhe der Busse das Statthalteramt. Die Gemeinden sind nicht berechtigt, im Schulwesen eigene Strafbestimmungen zu erlassen.
+
+18
+
+Volksschulgesetz (VSG)
+
+412.100
+
+5. Teil: Schluss- und Übergangsbestimmungen
+§ 77. In diesem Gesetz bedeuten:
+Begriffe
+Direktion: Die für das Bildungswesen zuständige Direktion des
+Regierungsrates.
+Gemeinde: Die Schulgemeinde oder die politische Gemeinde, die mit
+der Schulgemeinde vereinigt ist.
+Eltern:
+Eltern oder ein Elternteil, denen oder dem die elterliche
+Sorge zusteht, bzw. die Erziehungsberechtigten.
+Schulen:
+Die von der Schulpflege bezeichneten Organisationseinheiten mit einer Schulleitung.
+§ 78.18 1 Die Kostenanteile gemäss § 61, die der Kanton den Ge- Höhe der
+meinden erstmals nach Inkrafttreten dieses Gesetzes ausrichtet, sollen Kostenanteile
+gesamthaft der Summe entsprechen, die ihnen der Kanton gestützt auf
+folgende Bestimmungen des früheren Rechts ausbezahlt hat:
+1. § 1 Abs. 1 lit. a Ziffer 1 des Schulleistungsgesetzes10,
+2. § 29 der Schulleistungsverordnung11,
+3. § 4 Abs. 1 des Lehrerpersonalgesetzes8,
+4. § 22 der Lehrerpersonalverordnung9.
+2 Zu diesem Zweck kann der Regierungsrat vom Prozentsatz
+gemäss § 61 um höchstens 0,75 Prozent abweichen.
+§ 79. 1 Der Regierungsrat erlässt für die Einführung des Gesetzes Übergangsordnung
+eine Übergangsordnung6.
+2 Während der Einführungszeit der Neuerungen dieses Gesetzes,
+höchstens jedoch während fünf Jahren ab Inkrafttreten dieses Gesetzes,
+kann die Direktion für die Weiterbildung der Lehrpersonen und für
+Umsetzungsarbeiten zusätzlich unterrichtsfreie Zeit für die Schülerinnen und Schüler von insgesamt höchstens 15 Tagen festlegen.
+§ 80. Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze Aufhebung bisherigen Rechts
+aufgehoben:
+a.20 das Volksschulgesetz vom 11. Juni 18997,
+b.17 das Schulleistungsgesetz vom 2. Februar 191910.
+
+1. 10. 06 - 54
+
+19
+
+412.100
+Änderung bisherigen Rechts
+
+a.
+b.
+c.
+d.
+e.
+f.
+
+1
+
+Volksschulgesetz (VSG)
+
+§ 81. Die nachfolgenden Gesetze werden wie folgt geändert: . . .15
+Das Gemeindegesetz vom 6. Juni 19263: . . .15
+Das Verwaltungsrechtspflegegesetz vom 24. Mai 19594: . . .15
+Das EG zum ZGB vom 2. April 19115: . . .15
+Das Lehrerpersonalgesetz vom 10. Mai 19998: . . .15
+Das Mittelschulgesetz vom 13. Juni 199912: . . .15
+Das Gesetz über die Pädagogische Hochschule vom 25. Oktober
+199913: . . .15
+
+OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
+ABl 2005, 412.
+3 LS 131.1.
+4 LS 175.2.
+5 LS 230.
+6 LS 412.100.2.
+7 LS 412.11.
+8 LS 412.31.
+9 LS 412.311.
+10 LS 412.32.
+11 LS 412.321.
+12 LS 413.21.
+13 LS 414.41.
+14 SR 210.
+15 Text siehe OS 61, 194; Inkraftsetzung siehe LS 412.100.1.
+16 Inkrafttreten: 20. August 2007.
+17 Inkrafttreten: 31. Dezember 2007.
+18 Inkrafttreten: 1. Januar 2008.
+19 Inkrafttreten: 18. August 2008.
+20 Inkrafttreten: 15. August 2010.
+2
+
+20
