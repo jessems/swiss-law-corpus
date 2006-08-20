@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59607/fr"
+version: "2006-08-21"
+source: "https://www.lexfind.ch/tolv/59608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études des lycées cantonaux
 (admission, promotion et examens)
 
 Etat au
-24 mai 2006
+21 août 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -438,22 +438,32 @@ au-dessous de 4 sanctionnent des prestations insuffisantes.
 
 Calcul des notes
 
-Art. 29 1La note d'examen est la moyenne arithmétique des examens écrit et
-oral arrondie à la demie ou à l'entier supérieurs.
+Art. 294) 1La note d'examen est la moyenne arithmétique des examens écrit
+et oral arrondie à la demie ou à l'entier supérieurs.
 2
 
 Conformément à l'article 27, la note de maturité est la moyenne arithmétique
 de la note de la dernière année enseignée et de celle de l'examen, arrondie de
-telle façon que, sur l'ensemble des cinq disciplines d'examen, le total des gains
-n'excède pas un quart de point.
+
+4)
 
 6
 
+Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
+
 411.110
+telle façon que, sur l'ensemble des cinq disciplines d'examen, le total des gains
+n'excède pas un quart de point.
 3
 
-S'il y a le choix, les arrondis sont déterminés de manière à s'approcher au
-mieux des critères de réussite définis à l'article 30.
+L'ordre de traitement des notes pour l'application de l'alinéa 2 est défini
+comme suit:
+a) les notes inférieures à 4 sont arrondies à la demie ou à l'entier de manière à
+minimiser le nombre d'insuffisances, avec un gain total nul ou d'un quart de
+point;
+b) les notes supérieures ou égales à 4 sont ensuite arrondies à la demie ou à
+l'entier, avec un gain total, cumulé à celui de la lettre a, nul ou d'un quart de
+point.
 Critères de
 réussite
 
@@ -495,7 +505,7 @@ du travail de maturité ne doit pas dépasser soixante caractères.
 
 Réclamation
 
-Art. 354) Toute décision relative aux admissions, promotions et examens peut
+Art. 355) Toute décision relative aux admissions, promotions et examens peut
 faire l'objet de recours au département, puis au Tribunal administratif,
 conformément à la loi sur la procédure et la juridiction administratives.
 
@@ -506,6 +516,13 @@ Entrée en vigueur
 Art. 36 1Le présent règlement entre en vigueur au début de l'année scolaire
 1999–2000. Il s'applique notamment:
 – à la volée qui entre au lycée à ce moment-là;
+5)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+7
+
+411.110
 – aux élèves qui la rejoignent en cours de scolarité en cas de redoublement
 ou d'arrivée de l'extérieur, selon les modalités de l'article 40.
 2
@@ -517,14 +534,6 @@ maturités à types
 
 Art. 37 Les dernières maturités à type selon l'ordonnance sur la
 reconnaissance de certificats de maturité, du 22 mai 1968, révisée le 1er
-
-4)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-7
-
-411.110
 octobre 1987 (ci-après: ORM) sont délivrées à l'issue de l'année scolaire
 2000–2001, respectivement 2001–2002 pour le type E.
 Art. 38 1Tant qu'une volée ORM demeure, les redoublants de ce système
@@ -568,28 +577,34 @@ sera inséré au Recueil de la législation neuchâteloise.
 A son entrée en vigueur, il abroge les règlements suivants:
 
 – règlement des examens du Gymnase cantonal de Neuchâtel, du 20 juin
-19895);
+19896);
 – règlement des examens du Gymnase cantonal de La Chaux-de-Fonds, du
-31 mai 19906);
+31 mai 19907);
 – règlement interne de l'Ecole supérieure de commerce de Neuchâtel, du 28
-mars 19967);
-– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 19908);
-– règlement des examens, section maturité, du Gymnase Numa-Droz de
-Neuchâtel, du 24 février 19899);
-– règlement du Gymnase du Val-de-Travers, du 7 novembre 198910).
+mars 19968);
 
-5)
+6)
+7)
+8)
+
+8
 
 RLN XIV 282
 RLN XV 72
-7)
 Non publié
-8)
-Non publié
+
+411.110
+– règlement interne de l'Ecole supérieure de commerce de La Chaux-deFonds, du 2 juillet 19909);
+– règlement des examens, section maturité, du Gymnase Numa-Droz de
+Neuchâtel, du 24 février 198910);
+– règlement du Gymnase du Val-de-Travers, du 7 novembre 198911).
+
 9)
+
+Non publié
+Non publié
+11)
 Non publié
 10)
-Non publié
-6)
 
-8
+9
