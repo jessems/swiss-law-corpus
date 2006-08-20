@@ -3,860 +3,2044 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/53611/fr"
+version: "2006-08-21"
+source: "https://www.lexfind.ch/tolv/53613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
 
 414.110
-14
-juin
-1982
+16
+août
+2006
 
-Règlement d'application
-de la loi sur la formation professionnelle
+Règlement
+d’application de la loi sur la formation professionnelle
 
-Tiré à part
-er
-du 1 janvier 2005
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi fédérale sur la formation professionnelle, du 17 avril 1978 ;
-vu la loi sur la formation professionnelle, du 23 juin 19812);
-vu le préavis de la commission cantonale de coordination de la formation
-professionnelle, du 27 mars 19823);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
+20021);
+vu l'ordonnance fédérale sur la formation professionnelle (OFPr), du 19
+novembre 20032);
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20053);
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation, de la culture et des sports,
 arrête:
 
-Organes
-d'exécution
+TITRE PREMIER
+Dispositions générales
+But
 
-Article premier Sous réserve des compétences du Conseil d'Etat, le
-département de l'Instruction publique (ci-après: le département) exerce ses
-attributions concernant l'ensemble de la formation professionnelle par
-l'intermédiaire du service de la formation technique et professionnelle (ciaprès: le service).
+Article premier Le présent règlement fixe les mesures d'exécution des
+dispositions fédérales et cantonales en matière de formation professionnelle et
+de formation continue.
 
-Commission
-cantonale de
-coordination
+Autorités
+compétentes
 
-Art. 2
-La commission cantonale de coordination de la formation
-professionnelle (ci-après: la commission) comprend les membres suivants:
+Art. 2 1Sous réserve des compétences du Conseil d'Etat, le Département de
+l'éducation, de la culture et des sports (ci-après: le département) est chargé de
+l'application des dispositions fédérales et cantonales en matière de formation
+professionnelle et continue.
+2
 
-4)
+Le service de la formation professionnelle et des lycées (ci-après: le service)
+exerce les pouvoirs dévolus à l'autorité cantonale.
+3
 
-1
+Au surplus, les compétences des organes de la formation professionnelle sont
+fixées au titre VI du présent règlement.
 
-– le chef du département, qui assume la présidence;
-– les conseillers communaux responsables du dicastère de l'Instruction
-publique des communes, sièges d'écoles professionnelles communales;
-– deux représentants d'autres communes;
-– deux représentants des employeurs;
-– trois représentants des travailleurs;
-RLN VIII 299
+TITRE II
+Voies de formation, certifications et validations
+CHAPITRE PREMIER
+Voies de formation
+Formation
+professionnelle
+initiale
+1. Mesures
+préparatoires
+
+Art. 3 1Les mesures préparatoires préparent les jeunes gens et jeunes filles à
+la pratique professionnelle afin qu'ils puissent entrer en formation
+professionnelle initiale.
+
+FO 2006 No 63
 1)
 RS 412.10
 2)
-RSN 414.10
+RS 412.101
 3)
-Teneur selon A du 7 novembre 1984 (RLN X 394)
-4)
-Teneur selon A du 7 novembre 1984 (RLN X 394) et A du 13 juin 2005 (FO
-er
-2005 N° 45) avec effet rétroactif au 1 janvier 2005
+RSN 414.10
 
 1
 
 414.110
-
-– un représentant de la Chambre neuchâteloise du commerce et de
-l'industrie;
-– un représentant du secteur de la santé;
-– un représentant du secteur de l'agriculture.
 2
 
-En outre, participent aux travaux de la commission avec voix consultative:
-
-– le chef de service;
-– les directeurs des quatre centres et écoles cantonales énumérés à
-l'article 14, lettres a et b, de la loi sur la formation professionnelle (ciaprès: la loi);
-– la directrice de l'Ecole de couture et de préparation aux formations
-paramédicales et sociales de La Chaux-de-Fonds;
-– un représentant de l'Ecole d'ingénieurs du canton de Neuchâtel ETS;
-– deux représentants du corps enseignants;
-– un représentant du service de l'enseignement universitaire;
-– un représentant
-professionnelle;
-
-de
-
-l'office
-
-cantonal
-
-d'orientation
-
-scolaire
-
-et
-
-– un représentant du service de l'emploi.
+Dans ce but, le service, le service de l'emploi, le service cantonal d'orientation
+scolaire et professionnelle ou tout autre service ou organe concerné par la
+situation des jeunes au sortir de l'école obligatoire collaborent.
 3
 
-La commission siège au moins deux fois par année. Ses attributions sont
-prescrites par l'article 11 de la loi.
+Peuvent bénéficier des mesures préparatoires les jeunes qui ont terminé leur
+scolarité obligatoire et qui sont âgés de moins de 19 ans au début de leur
+formation. Cette restriction ne concerne pas les programmes particuliers liés à
+l'insertion d'étrangers.
 4
 
-Le secrétariat est assumé par le service.
-
-Bureau de la
-commission
-
-Art. 3
-
-1
-
-La commission constitue un bureau composé de la façon suivante:
-
-– le chef du département qui assume la présidence;
-– les conseillers communaux responsables du dicastère de l'Instruction
-publique des communes, sièges d'écoles professionnelles communales;
-– deux représentants d'autres communes;
-– le chef de service.
-2
-
-Le secrétariat est assumé par le service.
-
-3
-
-Le bureau est habilité à entendre toute personne utile à ses délibérations.
-
-2
-
-414.110
-
-Art. 4 Le bureau de la commission est chargé de coordonner et d'animer
-la formation professionnelle. Ses attributions sont notamment les
-suivantes:
-a) exécution des affaires courantes et des problèmes de coordination;
-b) transmission à l'autorité compétente de son préavis quant à la
-nomination des directeurs des écoles ou des centres;
-c) préparation des séances de la commission et fixation de l'ordre du jour.
-Souscommissions
-
-Art. 55) Pour l'examen des problèmes propres à l'enseignement, au droit
-du travail et à la coordination des examens, le Conseil d'Etat nomme au
-début de chaque période administrative quatre sous-commissions, dont les
-présidents sont membres, avec voix délibérative, de la commission prévue
-à l'article 2 du présent règlement.
-
-Sous-commission
-Enseignement
-
-Art. 6 La sous-commission "Enseignement" comprend:
-–
-–
-–
-–
-–
-
-Sous-commission
-Droit du travail
-
-Art. 7 La sous-commission "Droit du travail" comprend:
-–
-–
-–
-–
-–
-–
-–
-
-Sous-commission
-Coordination des
-examens
-
-le président;
-trois représentants des employeurs;
-trois représentants des travailleurs;
-un représentant du service;
-quatre représentants des élèves.
-
-le président;
-trois représentants des employeurs;
-trois représentants des travailleurs;
-un représentant de l'inspection cantonale du travail;
-un représentant du service;
-deux représentants des écoles;
-deux représentants des apprentis.
-
-Art. 8 La sous-commission "Coordination des examens" comprend:
-–
-–
-–
-–
-
-le président;
-trois représentants des employeurs;
-trois représentants des travailleurs;
-un représentant du service;
-
-5)
-
-Teneur selon A du 4 mars 1990 (RLN XV 384)
-
-3
-
-414.110
-– quatre représentants des écoles.
-Art. 8a6)
-Voix consultative
-dans les souscommissions
-
-Art. 97) 1Dans les quatre sous-commissions, les représentants du service,
-de l'inspection cantonale du travail, des écoles, ainsi que les apprentis et
-élèves ont voix consultatives.
-2
-
-Pour l'examen de problèmes particuliers, chaque sous-commission peut
-requérir le concours de personnes qualifiées.
-Associations
-professionnelles
-
-Art. 10 A défaut d'une participation active des associations
-professionnelles, conformément à l'article 13 de la loi, le service prend les
-mesures nécessaires.
-
-Collaboration
-industrie-école
-
-Art. 118)
-
-Programmes
-Art. 129) 1Les écoles élaborent et publient un programme d'études pour
-d'études, horaires,
-chacune de leurs sections; les matières enseignées sont réparties par
-effectifs
-
-année d'études.
-2
-
-Les programmes sont définitivement adoptés après avoir été approuvés
-par le Conseil d'Etat et l'Office fédéral de la formation professionnelle et de
-la technologie (ci-après: OFFT).
-3
-
-Les directions des écoles communiquent au service les horaires des
-cours, les effectifs des apprentis et des élèves inscrits, dans les deux mois
-qui suivent la rentrée scolaire.
-Admission aux
-écoles de métiers
-Contrat
-d'apprentissage
-
-Art. 13 1La direction de l'école est responsable du dépôt des contrats
-d'apprentissage des élèves fréquentant une école de métiers.
-2
-
-L'article 26 ci-après est applicable; l'école n'a toutefois pas d'émolument à
-payer.
-
-6)
-7)
-8)
-
-9)
-
-4
-
-Abrogé par A du 10 décembre 1997
-Teneur selon A du 4 mars 1991 (RLN XV 384)
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1er
-janvier 2005
-er
-Teneur selon A du 13 juin 2005 (FO 2005 N+ 45) avec effet rétroactif au 1
-janvier 2005
-
-414.110
-Examen médical
-
-Art. 1410) 1Tous les apprentis peuvent bénéficier d'un examen médical
-gratuit au début de l'apprentissage. Le Conseil d'Etat édicte des
-prescriptions distinctes pour les professions qui exigent un examen
-médical particulier.
-2
-
-Cet examen a pour but de déceler les contre-indications à l'exercice du
-métier.
-3
-
-En cas de recours à un médecin dont le nom ne figure pas sur la liste
-mise à disposition des apprentis par le service ou les établissements
-d'enseignement professionnel du canton, les frais sont à la charge du
-candidat, le cas échéant de son assurance-maladie.
-Assuranceaccidents
-
-1
-
-Art. 15 Les apprentis doivent être assurés contre les accidents
-professionnels et non professionnels par le maître d'apprentissage et les
-élèves, par l'école de métiers qu'ils fréquentent.
-2
-
-Les primes d'assurance-accidents professionnels sont à la charge du
-maître d'apprentissage ou de l'école de métiers.
-3
-
-La prise en charge des primes d'assurance-accidents non professionnels
-doit être stipulée dans le contrat d'apprentissage.
-4
-
-Si l'entreprise du maître d'apprentissage n'est pas obligatoirement
-assurée par la Caisse nationale suisse en cas d'accidents (CNA), une
-attestation de la compagnie d'assurance doit être présentée à l'autorité
-compétente avec la demande d'enregistrement du contrat d'apprentissage.
+Le département définit les mesures relevant de l'enseignement obligatoire et
+celles relevant de la formation professionnelle.
 5
 
-Le contrat d'assurance doit comporter les prestations minimales prévues
-par les "Conditions de l'assurance-type contre les accidents des apprentis
-et apprenties" édictées par "l'Association suisse des assureurs privés
-maladie et accidents" (AMA).
-6
+Par arrêté, le département dresse, en collaboration avec les établissements
+scolaires, un catalogue des mesures proposées et des établissements qui en
+seront responsables.
+2. Portfolio
 
-Tout maître d'apprentissage qui n'aurait pas assuré un apprenti contre les
-accidents professionnels dès le premier jour d'apprentissage est tenu, en
-cas d'accident, d'assumer la couverture des frais, indemnités et rentes
-dans la limite et la durée des prestations prévues par les "Conditions de
-l'assurance-type contre les accidents des apprentis et apprenties" en lieu
-et place de l'intervention d'une compagnie d'assurances.
-Bourses et
-subsides
+Art. 4 1Le portfolio permet de positionner la personne en formation quant aux
+exigences requises pour une profession donnée et de définir l’encadrement
+individuel dont elle pourra bénéficier en formation professionnelle initiale de
+deux ans conformément à l’article 18, alinéas 2 et 3, LFPr (article 11 LFP).
+2
 
-Art. 1611) Les subsides pour frais de déplacements et de repas dont
-peuvent bénéficier, le cas échéant, les apprentis qui suivent des cours ou
-subissent des examens en dehors du lieu d'apprentissage, ainsi que les
-10)
+Il est dressé par l'établissement scolaire où le-la jeune a suivi les mesures
+préparatoires sur la base d'un formulaire préétabli en collaboration avec
+l'organisation du monde du travail concernée et sur la base de l'ordonnance de
+formation.
+3
 
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1 er
-janvier 2005
-11)
-er
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
+Le service fournit les formulaires.
+
+3. Formation
+professionnelle
+initiale de deux
+ans
+a) déroulement
+
+Art. 5 1La formation professionnelle initiale de deux ans se déroule en voie
+alternée (art. 12 LFP).
+2
+
+Les entreprises et institutions formatrices veillent à encourager les personnes
+en formation à développer les compétences qui permettront ultérieurement
+l'acquisition du certificat fédéral de capacité (CFC).
+3
+
+Le service peut requérir tout élément permettant d'évaluer le niveau de
+compétences du-de la candidat-e à la formation professionnelle initiale de
+deux ans, dans le but de mettre en place des mesures d'accompagnement au
+sens des articles 41 à 46.
+4
+
+Le département détermine les conditions d'ouverture et régit l'organisation des
+filières offertes dans le canton.
+b) formation
+inachevée
+
+Art. 6 1Si cette formation n’est pas achevée, le-la jeune peut faire valider ses
+acquis auprès du département.
+2
+
+La procédure de validation qui intervient dans un délai de cinq ans dès le
+début des mesures préparatoires est gratuite.
+4. Formation
+professionnelle
+initiale de trois
+ou quatre ans
+a) passerelles
+
+Art. 7 1Les ordonnances sur la formation professionnelle initiale de trois ou
+quatre ans définissent les conditions d'accès en deuxième année pour les
+personnes titulaires d'une attestation fédérale de formation professionnelle
+initiale de deux ans.
+2
+
+Les conditions d'une validation d'acquis restent réservées pour la définition
+d'autres passerelles.
+
+2
+
+414.110
+b) déroulement
+
+Art. 8 1La formation professionnelle initiale de trois ou quatre ans se déroule
+en règle générale en voie alternée (art. 13 LFP).
+2
+
+Le département définit les filières offertes dans le canton.
+
+3
+
+Le département décide des filières ouvertes en école de métier en cas de
+déséquilibre du marché des places d'apprentissage, pour autant que cela
+corresponde au besoin du tissu économique régional, après préavis du Conseil
+cantonal de la formation professionnelle et discussion avec les organisations
+du monde du travail concernées.
+5. Maturité
+professionnelle
+a) généralités
+
+Art. 9 1Des cours facultatifs préparatoires à la maturité professionnelle
+peuvent être proposés aux personnes en formation dans les lycées
+d'enseignement professionnel, sur mandat du canton (art. 14 LFP).
+2
+
+Le certificat fédéral de maturité professionnelle est délivré aux personnes
+titulaires d'un CFC d'au minimum trois ans et qui remplissent les conditions de
+réussite définies dans les directives régissant la maturité professionnelle.
+3
+
+La maturité professionnelle peut s'acquérir dans les orientations suivantes:
+
+a) technique;
+b) commerciale;
+c) artistique;
+d) artisanale;
+e) sciences naturelles;
+f) santé-social.
+4
+
+Un-e titulaire de maturité gymnasiale ou de diplôme de culture générale ou
+d'autres titres équivalents n'a en principe pas accès au cours de maturité
+professionnelle. Le service statue sur les cas particuliers.
+b) types de voies
+
+Art. 10 1La fréquentation des cours existe sous forme de trois voies: intégrée,
+échelonnée et post-CFC.
+2
+
+La voie intégrée comprend les cours de maturité en parallèle aux cours
+professionnels.
+3
+
+Les personnes suivant cette formation sont dispensées des cours de culture
+générale et des branches communes entre le CFC et la maturité
+professionnelle.
+4
+
+La voie échelonnée comprend des cours préparatoires à la maturité
+professionnelle en parallèle aux cours professionnels et les cours théoriques
+relatifs à la maturité professionnelle après l'obtention du CFC.
+5
+
+La voie post-CFC comprend uniquement les cours théoriques relatifs à la
+maturité professionnelle et s'effectue après l'obtention du CFC.
+c) compétences
+
+Art. 11 1Le département édicte des directives sur les voies de maturité
+professionnelle et décide de l'offre d'une voie ou d'une orientation dans le
+canton.
+2
+
+Il octroie des mandats de prestations aux
+professionnel pour la mise à disposition de l'offre.
+6. Formation
+professionnelle
+supérieure
+
+lycées
+
+d'enseignement
+
+Art. 12 1Par formation professionnelle supérieure on entend une formation
+tertiaire non universitaire (art. 15 LFP).
+
+3
+
+414.110
+2
+
+Le Conseil d'Etat est compétent pour définir l'offre dispensée par les écoles
+supérieures.
+3
+
+Le mandat de prestations octroyé fixe les activités et compétences
+respectives attribuées à l'établissement scolaire.
+4
+
+La formation proposée doit être reconnue par les autorités fédérales.
 
 5
 
-414.110
-bourses et prêts, sont accordés par l'office des bourses du département
-aux conditions définies par la loi sur les bourses d'étude et d'apprentissage
-et en vertu des barèmes fixés par le Conseil d'Etat.
-Subventions aux
-écoles
-communales
+Les organisations du monde du travail sont compétentes pour définir les
+filières et offres menant à un brevet ou un diplôme fédéral.
+6
 
-Art. 1712)
+Les établissements scolaires peuvent, à la demande des organisations du
+monde du travail, organiser des cours de formation supérieure.
 
-Traitements et
-matériel
-d'enseignement
-subventionnés
+CHAPITRE 2
+Certifications et validations
+1. Compétences
 
-Art. 1813) 1La subvention cantonale sur les traitements et le matériel
-d'enseignement est calculée sur la base des dépenses déterminantes de
-l'OFFT pour les cours de perfectionnement et les cours interentreprises
-des associations et des institutions privées reconnues.
+Art. 13 1Les établissements scolaires participent activement à l'organisation
+des procédures de qualification, en particulier pour les branches générales et
+les examens de maturité professionnelle, et ils collaborent avec les
+commissions d'examen pour la mise en place des épreuves prévues (art. 17
+LFP).
 2
 
-La demande est basée sur le décompte visé du canton de domicile du
-cours et la liste des ressortissants neuchâtelois.
-Equipements et
-Art. 1914)
-matériel
-d'enseignement
-subventionnés
-Conditions d'octroi Art. 2015)
-des subventions
-Procédure d'octroi
-des subventions
+Les candidats à un examen partiel ou avancé sont annoncés par l'école au
+service qui supervise l'organisation des épreuves et valide les résultats.
+3
 
-Art. 21
+Le service fixe la date de clôture de dépôt de dossier pour chaque session de
+procédure de qualification.
+4
 
-16)
+Le service décide de cas en cas, ainsi que sur préavis du-de la chef-fe experte et de l’école, des adaptations requises par un handicap durable ou
+momentané au sens de l’article 17.
+2. Procédure
+a) généralités
 
-Contribution des
-communes de
-domicile des
-élèves
-Répartition des
-frais de cours
-d'introduction
+Art. 14 1La procédure de qualification est identique pour les personnes en
+formation en voie alternée et les personnes en formation en école de métier.
+2
 
-Art. 22
+Les candidats à la procédure de qualification selon l'article 32 OFPr déposent
+un dossier complet auprès du service qui vérifie si les conditions d'admission
+définies dans les ordonnances de formation professionnelle initiale sont
+réunies.
+3
 
-17)
+Une procédure de qualification peut être répétée au maximum deux fois, en
+principe lors des sessions générales organisées dans le canton.
+4
 
-Art. 2318) 1A l'exclusion des secteurs du commerce et de la vente, qui font
-l'objet d'un arrêté séparé du Conseil d'Etat, les frais (traitements, charges
-sociales et matières premières) de cours d'introduction ou de complément
-sont à la charge:
+Seuls les domaines de qualification insuffisants font l'objet d'une nouvelle
+procédure de qualification, sauf demande expresse du-de la candidat-e pour
+répéter l’entier de l'examen.
+b) admission à la
+procédure
 
-12)
+Art. 15 Les candidats doivent avoir accompli la durée légale de la formation
+professionnelle initiale pour se présenter à la procédure finale de qualification,
+sous réserve de l'octroi d'une réduction de la durée de formation par le service.
 
-er
+c) exclusion
 
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
-13)
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1 er
-janvier 2005
-14)
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1er
-janvier 2005
-15)
-er
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
-16)
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1er
-janvier 2005
-17)
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1er
-janvier 2005
-18)
-Teneur selon A du 23 décembre 1987 (RLN XIII 201) et A du 5 mai 2004
-er
-(FO 2004 N° 36) avec effet au 1 janvier 2004
+Art. 16 En cas d'absence injustifiée, d'indiscipline ou de manquement grave
+durant l'examen, le service peut exclure un-e candidat-e aux épreuves de la
+procédure de qualification.
+
+4
+
+414.110
+d) handicap
+
+Art. 17 1Les candidats souffrant d'un handicap informent le service et l'école
+de leurs difficultés six mois avant le début de la session de procédure de
+qualification pour l'organisation de mesures adéquates et équitables.
+2
+
+Les candidats victimes d'un accident ou de maladie les invalidant
+momentanément lors de la procédure de qualification informent le service et
+l'école dans les plus brefs délais. Ils produiront un certificat médical récent
+mentionnant les difficultés rencontrées et l'autorisation du médecin à se
+présenter sans réserve à la procédure de qualification.
+3
+
+En cas d'acceptation des conditions, un abandon en cours de procédure de
+qualification occasionne un échec.
+e) consultation du
+dossier
+d’examen
+
+Art. 18 1En cas d'échec à la procédure de qualification, les candidats sont
+invités à prendre contact avec le service afin de consulter le dossier d'examen
+et prendre connaissance des lacunes relevées.
+2
+
+Les représentants d'un-e candidat-e majeur-e et les formateurs qui souhaitent
+consulter les épreuves produisent une procuration signée du-de la candidat-e.
+3. Dispenses
+
+Art. 19 1Des dispenses partielles ou complètes des domaines de
+qualifications peuvent être octroyées aux personnes en formation sur la base
+d'un titre reconnu ou de compétences attestées.
+2
+
+Pour les domaines non soumis aux procédures de qualifications,
+l'établissement scolaire est compétent pour délivrer une dispense.
+3
+
+Pour les autres domaines, le service décide sur la base d'un dossier
+comprenant en principe le préavis de l'école.
+4
+
+Un règlement précise les modalités de reconnaissance.
+
+4. Frais et
+Art. 20 1L'entreprise formatrice prend en charge les frais de matériel générés
+finances
+par les procédures de qualification subies par l'apprenant-e.
+d'inscription
+2
+a) frais de matériel Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
+dus par
+3
+l’entreprise
+L'entreprise formatrice peut présenter une demande d'aide financière auprès
+
+du Fonds pour la formation et le perfectionnement professionnels (ci-après: le
+FFPP).
+b) taxes et frais
+dus par les
+candidats
+
+Art. 21 1Les candidats à une procédure de qualification selon les articles 31
+et 32 OFPr s’acquittent des frais de matériel dont le montant est fixé par le
+département.
+2
+
+Les candidats à une répétition des procédures de qualification s'acquittent
+d'une taxe d'inscription dont le montant est fixé par le département, ainsi que
+des frais de matériel, s’ils sont sans contrat d’apprentissage (candidats libres).
+3
+
+Les frais d’organisation et d’experts générés par l’organisation d’une
+procédure de qualification en dehors des sessions ordinaires sont à la charge
+du-de la candidat-e.
+4
+
+Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
+
+5. Résultats et
+titres
+a) généralités
+
+Art. 22 1Le certificat fédéral de maturité professionnelle, le diplôme d'école
+supérieure, le certificat fédéral de capacité et l'attestation fédérale de formation
+professionnelle sont délivrés par le département.
+
+5
+
+414.110
+2
+
+Les décisions d'échec au CFC sont émises par le service.
+
+3
+
+L'attestation de notes qui accompagne le certificat fédéral de capacité et
+l'attestation fédérale de formation professionnelle sont validées par le service.
+Elles peuvent être établies par une école, sous supervision du service.
+4
+
+Les candidats inscrits par d'autres cantons aux procédures de qualification
+sont informés de leurs résultats par leur canton respectif.
+b) abus
+
+Art. 23 Les abus de titres font l'objet d'une dénonciation de la part du service
+auprès du ministère public.
+
+6. Commission
+a) nomination et
+révocation
+
+Art. 24 1Des commissions de procédures de qualification sont nommées par
+arrêté du département à chaque début de législature, sur proposition des
+organisations du monde du travail, des écoles et du service.
+2
+
+En cas de difficultés graves, le service peut demander à ce qu'une
+commission soit renommée ou sa composition modifiée en cours de
+législature.
+b) composition
+
+Art. 25 1La commission désigne un-e président-e et constitue un collège
+d'experts dont le nombre permet un déroulement optimal des sessions de
+procédures de qualification.
+2
+
+Lorsqu'il n'existe pas d'association professionnelle ou que celle-ci ne regroupe
+pas la majorité des formateurs, le service désigne parmi ces derniers les
+experts.
+3
+
+Des enseignants peuvent être appelés à collaborer à la préparation des
+épreuves d'examen.
+4
+
+Le collège d'experts devrait idéalement se composer à parts égales de
+professionnels ayant suivi le cours d'experts et d'enseignants de la branche
+ayant suivi le cours d'experts.
+c) compétences
+
+Art. 26 1Le service est responsable de l'organisation et de la surveillance des
+procédures de qualification.
+2
+
+Le matériel et les fournitures d'examen sont commandés par le service ou par
+les commissions d'examen qui en informent le service.
+3
+
+La commission de procédures de qualification collabore activement à la mise
+en place des épreuves d'examen, sous directives du service.
+4
+
+La commission se réunit pour valider les résultats et examiner les cas
+particuliers ou d'échec à la procédure de qualification.
+5
+
+Les experts examinent les candidats, évaluent les prestations et documentent
+la procédure d'examen sur les formulaires établis par le service.
+6
+
+Les indemnités octroyées aux experts et membres des commissions de
+procédures de qualification sont fixées par le Conseil d'Etat.
+
+CHAPITRE 3
+Autres procédures de qualification
+But
 
 6
 
+Art. 27 Les procédures de reconnaissance et validation des acquis
+permettent de prendre en compte des compétences issues de l'expérience
+
 414.110
-– du canton (qui perçoit la subvention fédérale) et du maître
-d'apprentissage pour la durée réglementaire des cours, chacun à raison
-de 50%;
-– du canton et du maître d'apprentissage, chaque cas à concurrence de
-50%, pour la durée supplémentaire des cours.
+professionnelle et non professionnelle afin de dresser un bilan dans un but de
+certification officielle (art. 19 LFP).
+Procédure
+
+Art. 28 1Ces procédures sont ouvertes aux adultes de plus de 25 ans ayant
+une expérience d'au moins cinq ans dans une activité salariée, non salariée ou
+bénévole, en rapport avec le titre visé.
 2
 
-Les frais effectifs, par apprenti, correspondant à la durée supplémentaire
-des cours sont arrêtés dans chaque cas par le service.
+La procédure de reconnaissance et validation d'acquis est précédée d'un
+entretien d'information et d'orientation permettant au-à la demandeur-euse de
+choisir la solution la plus adaptée à sa situation.
 3
 
-Les frais d'acquisition et de renouvellement des machines, appareils,
-outillage et matériel divers utilisés pour l'enseignement de cours
-d'introduction ou de complément sont à la charge des associations
-professionnelles, déduction faite des subventions cantonales et fédérales.
+Le département nomme les institutions habilitées à mener cet entretien.
+
 4
 
-Les équipements précités font l'objet d'un inventaire et restent propriété
-des établissements scolaires. Ces équipements ne peuvent être aliénés
-qu'avec l'assentiment des autorités cantonales et fédérales et celui des
-associations professionnelles intéressées.
-Autorisation de
-former des
-apprentis
+Après avoir été informé-e, le-la candidat-e dépose un formulaire de demande
+d'ouverture de dossier, ainsi qu'une lettre de motivation auprès du service,
+démontrant qu'il-elle répond aux conditions d'admission.
+5
 
-Art. 24 Avant la signature d'un contrat d'apprentissage, toute entreprise
-qui n'a pas formé d'apprentis au cours des cinq dernières années, doit
-présenter une demande d'autorisation écrite au service qui statue.
+Le service est compétent pour accorder des dérogations.
 
-Visite d'entreprise
+Bilan de
+compétence
+1. Généralités
 
-Art. 25 1Le contrôle d'entreprise est effectué au moins par un
-représentant du service et un délégué de l'association professionnelle. Il
-est renouvelé ensuite selon les besoins ou les constatations faites.
+Art. 29 1Le bilan de compétences permet d'identifier les compétences
+développées dans le cadre des activités personnelles et professionnelles.
 2
 
-Ce contrôle consiste plus spécialement à:
+Ce dossier contient notamment les différents éléments du parcours scolaire et
+professionnel, les compétences identifiées et les preuves de celles-ci.
+2. Vérification
 
-a) constater si l'effectif du personnel qualifié correspond aux normes
-prescrites par le règlement d'apprentissage;
-b) vérifier si les locaux satisfont aux normes légales et réglementaires et si
-l'équipement permet une formation valable;
-c) examiner si les travaux exécutés par l'entreprise offrent à l'apprenti la
-possibilité d'exercer convenablement la pratique définie par le règlement
-d'apprentissage.
-Enregistrement et
-approbation du
-contrat
-d'apprentissage
+Art. 30 1Ce bilan est vérifié selon les modalités de la profession par des
+experts nommés par la commission de validation ad hoc.
+2
 
-Art. 2619) 1Le contrat d'apprentissage est signé par le maître
-d'apprentissage, par l'apprenti et, si ce dernier est mineur, par son
-représentant légal. Si l'apprenti est sous tutelle, le contrat doit être
-approuvé par l'autorité tutélaire.
-19)
+Dans le cadre de cette vérification, les experts relèvent les lacunes
+constatées. La commission de validation signale au-à la candidat-e les
+modules de formations complémentaires qui peuvent être suivis, ainsi que les
+voies de financement possibles.
+3
 
-er
+Ces modules peuvent prendre différentes formes (notamment stages en
+entreprise, cours). Chaque branche ou module de formation suivi donne lieu à
+une attestation.
+3. Validation
+a) autorités
+compétentes et
+émoluments
 
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
+Art. 31 1La commission de validation est constituée par champ professionnel
+et nommée par le département. Elle est composée:
+a) d'un-e représentant-e du monde du travail;
+b) d'un-e représentant-e d'une institution de formation;
+c) d'un-e représentant-e du service, qui en assure la présidence;
+d) d’experts dont la commission peut s'adjoindre la collaboration si nécessaire.
+2
+
+Le service délivre le certificat, l'attestation ou le diplôme ainsi obtenu.
+
+3
+
+Le département fixe le montant de l'émolument requis.
+
+4
+
+A l'exception de l'entretien d'information et d'orientation qui est gratuit pour lela candidat-e, les frais de la procédure de validation sont à la charge du-de la
+demandeur-euse.
+b) procédure
+
+Art. 32 1La commission de validation reconnaît les acquis sur la base du
+rapport des experts, des attestations de réussite des cours suivis et d'une
+éventuelle audition du-de la candidat-e.
+2
+
+Ces décisions peuvent faire l'objet d'un recours.
 
 7
 
 414.110
+TITRE III
+Personnes en formation
+CHAPITRE PREMIER
+Domicile et financement de la formation
+Mesures
+préparatoires
 
+Art. 33 Les personnes domiciliées dans le canton bénéficient gratuitement
+des mesures préparatoires ou d'insertion (art. 20 LFP).
+
+Formation duale
+
+Art. 34 1Les personnes en formation sous contrat approuvé par le service
+bénéficient de cours professionnels et de cours facultatifs gratuits.
 2
 
-Il doit être déposé avant le début de l'apprentissage, soit avant que
-commence le temps d'essai, auprès du service. Le maître d'apprentissage
-est responsable de ce dépôt en temps voulu.
+Pour les contrats successifs sur plusieurs cantons, les cours sont en principe
+gratuits si une année scolaire au moins a été effectuée dans le canton.
 3
 
-Le service est
-d'apprentissage.
-
-seul
-
-compétent
-
-pour
-
-approuver
-
-les
-
-contrats
-
+Les personnes en formation suivent les cours professionnels dans le canton
+s'ils y sont offerts ou dans une école hors canton, désignée par le service en
+application des conventions intercantonales. L'inscription hors canton est
+effectuée par le service; en ce cas, la formation est gratuite.
 4
 
-Les avenants au contrat doivent également être déposés en vue de leur
-approbation.
+Les cours professionnels et les cours de maturité professionnelle font l'objet
+d'une facturation pour les auditeurs.
 5
 
-Un émolument fixé par le Conseil d'Etat est dû par le maître
-d'apprentissage pour l'enregistrement de chaque contrat, avenant ou
-notification selon l'alinéa suivant.
-6
+Le service statue sur les cas particuliers, notamment les lieux de formation
+pour les suites d'apprentissage après changement de domicile,
+déménagement de l'entreprise formatrice, changement d'employeur ou pour
+des motifs d'acquisition d'une autre langue que le français.
+Formation à plein
+temps
 
-Un contrat n'est pas exigé lorsque le maître d'apprentissage est le
-détenteur de l'autorité parentale. Celui-ci doit cependant annoncer
-l'apprentissage avant son début, par écrit au moyen de la formule de
-notification, au service ou à l'office communal des apprentissages.
-Durée de
-l'apprentissage
-
-1
-
-Art. 27 Le service peut accorder une réduction de la durée réglementaire
-d'un apprentissage si le candidat:
-a) a déjà accompli avec succès un apprentissage dans une autre
-profession;
-b) obtient des résultats pratiques et scolaires le situant nettement audessus de la moyenne de sa volée.
+Art. 35 1Les élèves des écoles dont les parents sont domiciliés dans le
+canton bénéficient de cours professionnels gratuits.
 2
 
-La demande de réduction de la durée de l'apprentissage doit être
-présentée au service, par écrit, par les parties contractantes, avant la
-conclusion du contrat dans le cas de la lettre a ci-devant; elle doit être
-présentée avant la fin de la première année d'apprentissage dans le cas
-de la lettre b ci-devant.
-Prolongation
+Cette gratuité est étendue aux élèves dont les parents ont été fiscalement
+imposés dans le canton durant les deux années précédant l'entrée en
+formation.
+3
 
-Art. 28 Le service peut autoriser
-réglementaire d'un apprentissage:
+L'inscription dans une école ou une institution hors canton autorisée par le
+service est gratuite.
+4
 
-la
+Les principes mentionnés aux alinéas 4 et 5 de l'article 34 s'appliquent
+également en cas de formation à plein temps.
+Formation
+supérieure
 
-prolongation
+Art. 36 1Les personnes domiciliées dans le canton et suivant une formation
+supérieure à plein temps ou en emploi bénéficient d'une formation gratuite à
+l'exception de l'écolage dû et fixé par le Conseil d'Etat.
+2
 
-de
+Cette gratuité s'étend aux personnes fiscalement imposées dans le canton
+durant les deux années précédant l'entrée en formation.
 
-la
+CHAPITRE 2
+Droits et devoirs
+Droits
 
-durée
+Art. 37 1Les personnes en formation, respectivement leurs représentants
+légaux, ont le droit d'être entendues par les prestataires de formation avant
+toute décision importante relative à leur formation.
+2
 
-a) si les résultats nettement insuffisants du contrôle annuel des
-connaissances font douter que l'apprentissage puisse être mené à
-terme dans le délai initialement prévu;
-b) si les prestations de l'apprenti à l'école professionnelle ou chez le maître
-d'apprentissage font sérieusement douter de la réussite de l'examen
-final;
-
+Le service est tenu informé des questions importantes ou des conflits pouvant
+survenir.
 8
 
 414.110
-c) s'il y a échec à l'examen de fin d'apprentissage. La demande de
-prolongation doit être déposée, au service, avant l'échéance du contrat.
-Dispense de
-l'enseignement
-obligatoire
-
-Art. 29 1Après avoir requis l'avis de la direction d'école intéressée, le
-service peut dispenser, partiellement ou totalement un apprenti de
-l'enseignement obligatoire:
-a) pour les branches de culture générale, s'il possède un certificat fédéral
-de maturité, un titre équivalent ou un certificat fédéral de capacité;
-b) pour certaines branches professionnelles, s'il possède des certificats ou
-titres attestant des connaissances suffisantes.
-2
-
-La demande écrite de dispense doit être adressée au service avec les
-pièces justificatives.
-Surveillance des
-apprentissages
-
-Art. 3020) 1La surveillance des apprentissages est assurée par un
-inspecteur cantonal accompagné, éventuellement, de deux délégués
-professionnels, représentant l'un le patronat, l'autre les travailleurs. Les
-délégués sont désignés par les associations professionnelles, sous
-réserve d'approbation par le service.
-2
-
-Au cours de leur visite, l'inspecteur et les délégués ont des entretiens
-individuels avec le responsable de la formation dans l'entreprise et avec
-chaque apprenti.
 3
 
-A l'issue de la visite, l'inspecteur et les délégués communiquent le résultat
-du contrôle au responsable de la formation de l'entreprise. Les
-observations faisant l'objet d'une contestation sont éclaircies en présence
-de l'apprenti.
+Les personnes en formation ont le droit à une formation comprenant toutes les
+activités requises par l'ordonnance sur la formation professionnelle initiale.
 4
 
-Un rapport sur formule officielle est soumis à la signature du responsable
-de la formation de l'entreprise de l'apprenti, de l'inspecteur et des délégués
-avant d'être transmis au service.
-Suite aux visites
-d'apprentis
+Les signataires du contrat ont le droit de consulter confidentiellement ou non
+le service pour toute question sur les droits et devoirs des parties au contrat.
+5
 
-Art. 3121) 1Le service examine les rapports qui lui parviennent à la suite
-des visites d'apprentis. En cas de lacune ou de conflit, il prend les mesures
-adéquates. Il peut convoquer les partenaires intéressés en vue d'une
-conciliation.
+Les cours facultatifs, les cours d'appui ou de préparation à la maturité sont
+accessibles sans réduction de salaire pour autant que les conditions d'accès
+soient respectées.
+6
+
+Le service décide dans les cas litigieux.
+
+Devoirs
+1. Des personnes
+en formation
+
+Art. 38 1La fréquentation des cours professionnels est obligatoire, sauf
+dispense octroyée par le service.
 2
 
-Celle-ci peut aboutir à la rupture amiable du contrat d'apprentissage, à sa
-prolongation ou à toute autre mesure appropriée.
-20)
+Les personnes en formation se conforment à la réglementation de l'école
+professionnelle suivie, aux dispositions contractuelles et aux dispositions en
+vigueur dans l'entreprise.
+3
 
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1 er
-janvier 2005
-21)
-er
-Teneur selon A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
+Les personnes en formation mettent tout en œuvre pour la réussite de leur
+formation professionnelle initiale.
+4
+
+Les personnes en formation informent le-la formateur-trice du déroulement de
+la formation à l'école professionnelle et aux cours interentreprises.
+2. Des tiers
+
+Art. 39 1Les représentants légaux de la personne en formation appuient les
+prestataires de formation pour un bon déroulement de la formation.
+2
+
+L'entreprise tient au courant régulièrement les représentants légaux du
+déroulement de la formation pratique.
+Contrôle médical
+
+Art. 40 1Le contrôle médical est obligatoire pour l'entrée en formation ou en
+cours de formation si l'ordonnance sur la formation professionnelle initiale
+l'exige, ou en cas de travail régulier de nuit et conformément aux dispositions
+légales édictées par la Confédération.
+2
+
+Le contrôle est effectué par un médecin agréé. Une attestation de contrôle est
+remise au service.
+3
+
+Les frais sont à la charge de la personne en formation, de son-sa
+représentant-e légal-e ou de l'entreprise formatrice.
+
+CHAPITRE 3
+Mesures d’accompagnement
+Personnes
+handicapées
+
+Art. 41 1La personne en formation souffrant d'un handicap avéré en informe
+les prestataires de formation et le service avant l'entrée en formation initiale,
+voire avant l'examen d'admission, afin de permettre la mise en place des
+mesures permettant le bon déroulement de la formation.
+2
+
+Les personnes en formation souffrant d'un handicap peuvent bénéficier de
+mesures particulières visant à leur permettre de se conformer aux exigences
+de l'ordonnance sur la formation professionnelle initiale.
+3
+
+Ces mesures sont définies en collaboration avec l'office AI et les questions
+financières sont réglées de cas en cas.
 
 9
 
 414.110
+Encadrement
+spécialisé
+individuel
+1. Généralités
+
+Art. 42 1L’encadrement individuel spécialisé s'entend par un suivi au niveau
+scolaire, au niveau socio-pédagogique ou au niveau de la pratique en
+entreprise.
+2
+
+Une prise en charge sous forme mixte est possible.
 
 3
 
-Les offices communaux précités sont tenus de faire rapport au service sur
-les cas qu'ils traitent. En cas de rupture unilatérale du contrat
-d'apprentissage, ils transmettent le dossier au service.
-Délégation aux
-offices
-communaux
+La mesure dure jusqu'à ce que le besoin ne soit plus avéré ou que le contrat
+soit résilié.
+4
 
-Art. 3222)
+Des directives fixent les conditions d'octroi et de financement des mesures
+d'accompagnement qui peuvent être déployées.
+5
 
-Contrôle des
-connaissances
-Champ
-d'application
+Les mesures d'accompagnement sont en règle générale gratuites pour les
+parties au contrat.
+2. Bénéficiaires
 
-Art. 33 Un contrôle obligatoire des connaissances intervient à la fin de la
-première année pour tous les apprentis des métiers donnant lieu à un
-enseignement professionnel dans le canton, droguistes compris; en sont
-dispensés, les apprentis des professions commerciales et d'employées de
-maison. Peuvent également en être dispensés les élèves des écoles de
-métiers.
-
-Organisation
-
-Art. 34 1Le contrôle porte sur les aspects essentiels de la profession. Il
-est organisé par les écoles qui requièrent le préavis des associations
-professionnelles intéressées, conformément aux directives du
-département.
+Art. 43 1Les mesures d'encadrement individuel sont destinées aux
+apprenant-e-s au bénéfice d'un contrat de formation menant à l'attestation
+fédérale et éprouvant des difficultés d'apprentissage.
 2
 
-Au besoin, il peut être complété par des épreuves pratiques aux
-conditions fixées à l'article 49 de la loi.
-Résultats
+Les personnes en formation initiale menant à l'attestation fédérale mises au
+bénéfice d'autres mesures de soutien, financées par d'autres organisations,
+peuvent prétendre à un accompagnement individuel si cela se justifie.
+3. Conditions
 
-Art. 35 1Les écoles communiquent au service et aux candidats le résultat
-des épreuves. Sur demande, elles leur soumettent aussi les feuilles
-d'épreuves et les travaux pratiques.
+Art. 44 1L’octroi ou non de mesures d'encadrement individuel est fondé sur
+des bilans du cursus de formation de l'apprenant-e.
 2
 
-En cas de prestations insuffisantes elles prennent les mesures
-appropriées conformément aux directives du département.
-Frais
+Ce-cette dernier-ère peut avoir l'obligation de passer des tests
+supplémentaires, en principe gratuits, pour déterminer son niveau de
+compétence.
+3
 
-Art. 36 1Le département fixe le montant de l'indemnité forfaitaire versée
-aux écoles pour la préparation des épreuves; les directions de celles-ci le
-répartissent entre les membres de leurs groupes de travail.
+Les parties au contrat de formation initiale de deux ans donnent leur accord
+sur leur participation active aux mesures proposées par le service.
+4
+
+Le suivi de la mesure n'entraîne pas de retenue de salaire ni d'autres mesures
+compensatoires.
+5
+
+Les personnes chargées de l'encadrement individuel doivent avoir suivi une
+formation pédagogique complémentaire adaptée à un public rencontrant de
+grandes difficultés.
+6
+
+Le département décide des équivalences et détermine le statut de ces
+personnes.
+4. Compétences
+
+Art. 45 1Le département est chargé de mettre en œuvre les dispositions
+particulières en matière d'encadrement individuel édictées par le Conseil
+fédéral (art. 18, al. 2, LFPr) (art. 30 LFP).
 2
 
-Les écoles mettent gratuitement à disposition les locaux et les installations
-nécessaires au déroulement des contrôles.
-Examens de fin
-d'apprentissage
-Exceptions à la
-gratuité
+Il décide des modèles appropriés d'accompagnement des apprenants en
+difficulté dans une formation initiale menant à une attestation en fonction des
+réalités du terrain, de la cohérence de l'offre avec les cantons voisins, du
+volume de la demande, de l'efficacité des mesures et du budget à disposition.
+3
 
-Art. 37 Les examens de fin d'apprentissage sont gratuits, sous réserve
-des cas suivants:
-a) une finance d'inscription arrêtée par le Conseil d'Etat est perçue auprès
-des apprentis ou des élèves qui se présentent après un échec à
-22)
+Le service décide de l'octroi des mesures d'encadrement individuel.
+
+4
+
+Le service donne le mandat aux organisations spécialisées de mettre en place
+des mesures d'accompagnement, il fixe les conditions et les indicateurs
+d'efficacité ainsi que le budget à disposition.
 
 10
 
-er
-
-Abrogé par A du 13 juin 2005 (FO 2005 N° 45) avec effet rétroactif au 1
-janvier 2005
-
 414.110
-l'examen de fin d'apprentissage, à moins d'une prolongation du contrat
-d'apprentissage conformément à l'article 21, alinéa 1, de l'ordonnance
-sur la formation professionnelle (ci-après: OFPr). La finance d'inscription
-n'est remboursée qu'en cas de force majeure;
-b) une finance d'inscription arrêtée par le Conseil d'Etat est perçue auprès
-des élèves des écoles professionnelles privées et des personnes qui,
-sans avoir effectué un apprentissage, sont admises aux examens finals
-en raison de leur expérience et de leurs connaissances professionnelles
-conformément à l'article 41 de la loi fédérale sur la formation
-professionnelle (ci-après: LFPr);
-c) le prix du matériel nécessaire à l'examen, y compris le façonnage
-(ébauches), est à la charge des candidats mentionnés sous lettres a et
-b ci-devant; le montant de ces frais est déterminé par le service sur la
-base des frais effectifs divisés par le nombre de candidats;
-d) les frais de déplacements et d'entretien des candidats, lorsque les
-examens se déroulent en dehors du lieu d'apprentissage; un subside
-couvrant tout ou partie de ces frais peut être obtenu conformément à
-l'article 16 du présent règlement pour les candidats qui remplissent les
-conditions légales.
-Organisation
+Mesures
+particulières
 
-Art. 3823) Les examens conduisant à la délivrance d'un certificat fédéral
-de capacité sont organisés par le service en collaboration avec les écoles
-et les associations professionnelles conformément aux dispositions
-fédérales.
-
-Experts
-
-Art. 39 1Les associations professionnelles désignent parmi leurs
-membres les experts aux examens de fin d'apprentissage et les proposent
-au service. Lorsqu'il n'existe pas d'association professionnelle ou que
-celle-ci ne regroupe pas la majorité des maîtres d'apprentissage, le service
-désigne parmi ces derniers les experts nécessaires.
+Art. 46 1Les apprenants peuvent consulter en tout temps et sans condition le
+service conseil du centre professionnel pour obtenir un soutien psycho-social
+ou des cours pédagogiques appropriés à leurs difficultés (art. 33 LFP).
 2
 
-La préférence est donnée aux personnes ayant suivi un cours
-"d'instruction pour experts aux examens" organisé par l'OFIAMT.
+Les personnes handicapées ou présentant des difficultés passagères dues à
+un état de santé défaillant peuvent bénéficier, sur demande écrite au service,
+d'aménagements particuliers au sein de l'école professionnelle ou pour les
+procédures de qualification.
 3
 
-Des maîtres professionnels peuvent être appelés à collaborer à la
-préparation des épreuves d'examen.
+Le service fixe par directive la procédure et décide de cas en cas sur préavis
+de l'école et des experts.
+
+TITRE IV
+Responsables de la formation professionnelle
+Formateurs en
+entreprise
+
+Art. 47 1Les formateurs chargés la majeure partie du temps de la formation
+pratique doivent répondre aux exigences de la Confédération du point de vue
+du titre et de la formation pédagogique (art. 40 et 44 OFPr) (art. 36 LFP).
+2
+
+Les formateurs peuvent être amenés à suivre des compléments obligatoires
+de formation, notamment sur le contenu des nouvelles ordonnances sur la
+formation professionnelle initiale.
+3
+
+En cas de formation pratique prise en charge par plusieurs collaborateurs
+dans une même entreprise formatrice ou dans un réseau d'entreprises, la
+totalité des exigences de l'ordonnance doit être garantie.
 4
 
-La liste de l'ensemble des experts est soumise par le service pour préavis
-à la sous-commission "Coordination des examens" prévue à l'article 8 du
-présent règlement.
+Le service décide des cas particuliers sur la base de dossiers et tient compte
+des décisions intercantonales en la matière.
+5
 
-23)
+Le canton ou les organisations autorisées par la Confédération assurent la
+formation des formateurs et délivrent l'attestation de formation.
+6
 
-o
+Les formateurs qui font valoir des acquis pour l'obtention de l'attestation
+peuvent obtenir des équivalences.
+7
 
-Teneur selon A du 7 mai 1997 (FO 1997 N 35)
+Des directives émises par le service fixent la procédure et les conditions
+d'équivalence définies au niveau intercantonal.
+8
+
+Les formateurs des secteurs nouvellement intégrés à la formation
+professionnelle peuvent être dispensés de l'obligation de suivre le cours de
+formateurs en entreprise s'ils peuvent prouver avoir formé avec succès
+pendant au moins cinq ans des personnes en formation.
+Enseignants
+1. Qualifications
+pédagogiques
+requises
+
+Art. 48 1Les enseignants au bénéfice d'un titre professionnel ou académique
+doivent suivre la formation menant à l'obtention du titre pédagogique délivré
+par l'Institut suisse de pédagogie pour la formation professionnelle ou d'un titre
+équivalent (art. 39 LFP).
+2
+
+Cette formation peut être suivie en cours d'emploi, selon les modalités
+prévues dans l'arrêté concernant les conditions de fréquentation de l'Institut
+suisse de pédagogie pour la formation professionnelle4)5).
+2. Conséquences
+salariales
+
+Art. 49 1L'enseignant-e qui n'a pas acquis les qualifications pédagogiques
+lors de son engagement subit une réduction de 15% au plan salarial (art. 12
+RTFP) (art. 45 LFP).
+4)
+5)
+
+RSN 415.511
+dès le 1er janvier 2007, Institut fédéral des hautes études en formation professionnelle (IFFP)
 
 11
 
 414.110
-Commission
-d'examens
-
-Art. 40 1Les experts proposent au service six d'entre-eux au maximum en
-vue de la constitution de la commission d'examens. Le département
-nomme au début de chaque période administrative les membres de
-chaque commission.
 2
 
-Les attributions des commissions sont fixées par des directives du service.
+Cette réduction sera de 5% dès que la formation pédagogique aura débuté.
 
-Locaux et matériel Art. 41
+3
 
-1
+Un délai de cinq ans est fixé pour obtenir le titre requis.
 
-Les locaux et les ateliers nécessaires aux examens de fin
-d'apprentissage sont mis gratuitement à disposition des jurys par les
-écoles, le cas échéant, par les maîtres d'apprentissage.
+Experts
+
+Art. 50 1A la demande des organisations du monde du travail, les experts
+sont inscrits par le canton aux cours organisés par la Confédération (art. 43
+LFP).
 2
 
-Les matières premières nécessaires aux travaux pratiques sont
-commandées par le service ou par les commissions.
+Les frais de formation sont à la charge de la Confédération et l'indemnisation
+des participants est à charge du canton, sur la base des prescriptions de la
+Confédération.
+3
 
-Art. 42
-Certificat fédéral
-de capacité
+En cas de recours à des experts externes au canton, l'indemnisation est prise
+en charge par le canton organisateur de la procédure de qualification.
+4
 
-24)
+Des conventions intercantonales fixent les principes d'indemnisation des
+commissions intercantonales d'experts.
 
-Art. 43 1Le certificat fédéral de capacité, muni du sceau officiel du
-département et de la signature du chef du département, est délivré aux
-apprentis et aux élèves ayant subi avec succès les examens de fin
-d'apprentissage. Les personnes sans formation professionnelle et les
-élèves des écoles professionnelles privées (art. 41 LFPr) qui ont réussi ces
-examens reçoivent le même certificat.
+TITRE V
+Organisation
+CHAPITRE PREMIER
+Prestataires, prestations et compétences
+Prestataire de la
+formation à la
+pratique
+professionnelle
+
+Art. 51 1Est considéré comme prestataire de la formation à la pratique
+professionnelle dans une profession donnée l'entreprise, l'institution ou le
+réseau qui possède les qualités professionnelles requises par l'ordonnance sur
+la formation professionnelle initiale, l'équipement nécessaire pour dispenser la
+formation dans de bonnes conditions et la formation de base de formateur-trice
+en entreprise (art. 50 LFP).
 2
 
-Les diplômes et les brevets délivrés par l'autorité cantonale (art. 5 de la
-loi) portent également ce sceau et la signature du chef du département.
-Mesures
-disciplinaires
+Les prestataires de la formation à la pratique professionnelle doivent
+bénéficier d'une autorisation de former dans une profession avant
+l'engagement d'un-e apprenant-e.
+3
 
-Art. 44 1En cas d'absences non justifiées ou d'actes d'indiscipline durant
-les cours professionnels, les examens périodiques, les contrôles de
-connaissances ou les examens intermédiaires, la direction d'école peut
-infliger à l'apprenti ou à l'élève fautif, en lieu et place de l'amende prévue à
-l'article 71 LFPr, une peine d'arrêts scolaires de dix heures au plus. Pour
-les examens de fin d'apprentissage, le service peut prononcer l'exclusion
-du candidat de la session.
+Les conditions minimales de l'autorisation de former sont régulièrement
+vérifiées.
+Entreprise ou
+institution
+formatrice
+
+Art. 52 1L'entreprise ou l'institution formatrice mise au bénéfice d'une
+autorisation de former peut déléguer à une entreprise ou une institution non
+formatrice au maximum la moitié de la durée légale de l'apprentissage.
 2
 
-Si des absences réitérées de l'apprenti sont le fait du maître
-d'apprentissage, ou si de toute autre manière ce dernier manque
-gravement à ses obligations (art. 10, al. 4, LFPr), le service peut lui retirer
-l'autorisation de former des apprentis lorsqu'un avertissement préalable est
-resté sans effet. Les sanctions pénales prévues à l'article 70 LFPr sont
-réservées.
+L'entreprise ou l'institution formatrice se porte garante de la qualité de la
+formation et demeure l'interlocutrice vis-à-vis des partenaires de la formation
+professionnelle.
+3
 
-24)
+La durée du ou des stages doit être mentionnée dans le contrat
+d'apprentissage.
+4
+
+Les formations qui se déroulent exclusivement en école doivent faire l'objet
+d'un contrat de formation transmis au service pour validation.
+Réseau
+d'entreprises ou
+d'institutions
+formatrices
 
 12
 
-o
-
-Abrogé par A du 7 mai 1997 (FO 1997 N 35)
+Art. 53 1Le réseau d'entreprises ou d'institutions formatrices désigne une
+entreprise ou une institution principale à qui sera délivrée une autorisation de
+former et agira en tant que représentante du réseau vis-à-vis des partenaires
+de la formation professionnelle.
 
 414.110
-Recours
-
-Art. 45 Les décisions des organes chargés de l'application du présent
-règlement peuvent faire l'objet d'un recours au département, puis au
-Tribunal administratif, conformément à la loi sur la procédure et la
-juridiction administratives.
-
-Dispositions
-finales
-
-Art. 46 1Le présent règlement abroge toutes dispositions contraires,
-notamment le règlement d'application de la loi sur la formation
-professionnelle, du 28 mars 193925), révisé le 21 juin 1957 et le 16
-septembre 1958.
 2
 
-Il entre immédiatement en vigueur, sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+L'autorisation de former sera subordonnée à l'organisation de la formation sur
+plusieurs sites pour couvrir toutes les activités pratiques requises par
+l'ordonnance sur la formation professionnelle initiale.
+3
 
-25)
+La majeure partie du temps de formation doit avoir lieu dans l'entreprise
+principale.
+4
 
-RLN I 729
+Le réseau d'entreprises ou d'institutions formatrices constitué par un
+organisme à but non lucratif se voit délivrer une autorisation de former au titre
+de l'organisme.
+5
+
+Celui-ci est le représentant du réseau vis-à-vis des partenaires de la formation
+professionnelle, et le garant de la qualité de la formation, ainsi que d'une
+organisation conforme des activités à l'ordonnance sur la formation
+professionnelle initiale et au guide méthodique.
+6
+
+L'entreprise principale ou l'organisme en charge de la formation est
+responsable du bon déroulement et de la progression de la formation dans les
+entreprises du réseau pour chaque apprenant-e.
+Autorisations de
+former
+1. Compétences
+et procédure
+
+Art. 54 1Le service traite les demandes d'autorisation de former des
+entreprises neuchâteloises, des réseaux d'entreprises ou des succursales
+sises sur le territoire cantonal.
+2
+
+Il est compétent pour délivrer une autorisation si les conditions sont
+conformes à la législation. Il refuse une autorisation dans le cas contraire.
+3
+
+Le service peut délivrer des autorisations de former provisoires à durée limitée
+à des entreprises qui ne remplissent pas toutes les conditions pour former au
+sens de la loi, mais qui donnent des garanties de pouvoir se mettre en
+conformité dans un délai raisonnable.
+4
+
+Il fixe ce délai et les conditions minimales qui doivent être remplies pour que
+l'entreprise puisse prétendre à une autorisation définitive.
+5
+
+En cas de non-conformité aux conditions de l'autorisation de former,
+provisoire ou définitive, le service peut retirer ladite autorisation.
+6
+
+Des critères de qualité de la formation peuvent faire l'objet d'une évaluation et
+peser dans la décision.
+7
+
+Le service peut aussi donner un avertissement avec un délai pour remédier à
+la situation non conforme aux dispositions légales.
+8
+
+Le service peut requérir le préavis des organisations du monde du travail
+avant la délivrance ou le retrait d'une autorisation provisoire ou définitive.
+2. Contenu de
+l’autorisation
+
+Art. 55 L'autorisation de former fixe le nombre d'apprenants qui peuvent être
+en activité simultanément dans une même entreprise, une institution ou un
+réseau d'entreprises et les conditions particulières le cas échéant.
+
+3. Cas particuliers
+
+Art. 56 1Une autorisation exceptionnelle, limitée dans le temps et nominative,
+peut être octroyée afin de permettre à une personne qui se retrouve sans
+solution ad hoc de terminer une formation professionnelle initiale.
+2
+
+Le service prend en règle générale le préavis des organisations du monde du
+travail.
+3
+
+En cas de pénurie de places de formation initiale dans un secteur ou en cas
+de circonstances exceptionnelles, le service peut octroyer une dérogation
 
 13
+
+414.110
+temporaire sur le nombre d'apprenants simultanément en formation dans une
+entreprise, une institution ou un réseau ainsi que des conditions particulières y
+afférentes.
+4
+
+Des directives fixent les conditions minimales d'autorisation de former pour les
+stages organisés par les écoles professionnelles.
+5
+
+Les exigences supplémentaires de certaines ordonnances sur la formation
+professionnelle initiale sur les conditions de formation peuvent faire l'objet
+d'une dérogation sur préavis de l'organisation du monde du travail.
+Etablissement
+scolaire
+
+Art. 57 1L'établissement scolaire dispense les cours requis par l'ordonnance
+sur la formation professionnelle initiale sur la base d'un mandat de prestations
+défini par le département (art. 51 LFP).
+2
+
+L'établissement scolaire dispense les cours facultatifs, les cours d'appui ou
+des cours complémentaires sur la base des mandats confiés.
+3
+
+Il peut organiser, sur demande des organisations du monde du travail et sur
+décision du service, tout ou partie des cours interentreprises.
+4
+
+Les coûts facturés doivent être comparables à ceux du marché.
+
+5
+
+Les cours professionnels théoriques sont élaborés et planifiés afin de
+permettre de constituer des classes d'un effectif ad hoc en regroupant des
+apprenants de plusieurs métiers ou filières, tout en gardant un souci de
+cohérence de la matière.
+6
+
+L'établissement scolaire participe activement à l'organisation des procédures
+de qualification avec les organisations du monde du travail, sur mandat du
+département.
+7
+
+Les procédures de promotion prévues par les ordonnances de formation
+professionnelle initiale sont mises en place par les écoles, en partenariat avec
+le service.
+Mandat de
+prestations
+1. Généralités
+
+Art. 58 1Le mandat de prestations a pour objectif de définir les missions à
+accomplir par le prestataire de formation et les moyens qui y sont consacrés. Il
+concerne principalement les prestations suivantes:
+a) les mesures préparatoires et d'insertion;
+b) la formation professionnelle initiale, continue et supérieure;
+c) l'encadrement, conformément aux prescriptions légales et réglementaires
+applicables.
+2
+
+D’autres mandats demeurent réservés.
+
+3
+
+Le mandat est conclu entre le département et le prestataire de formation, en
+principe pour une durée de quatre ans.
+4
+
+La fixation de critères ou modalités d'application du mandat peut être
+déléguée du département au service.
+5
+
+Dans le cadre délimité par le mandat de prestations, le prestataire de
+formation agit avec autonomie.
+6
+
+Le service en exerce la surveillance.
+
+2. Contenu
+
+14
+
+Art. 59 1Le mandat de prestations définit les prestations à fournir par
+l'établissement scolaire de la formation professionnelle en matière
+
+414.110
+d'enseignement, de gestion administrative et financière ainsi que de
+ressources humaines.
+2
+
+Il détermine notamment:
+
+a) l’unité de formation qui réalise les prestations;
+b) le catalogue des prestations d'enseignement;
+c) les modalités de la gestion administrative et financière;
+d) les critères de qualité exigés.
+3
+
+Il détermine également les ressources financières allouées sous forme
+d'enveloppe financière.
+4
+
+Il fait mention au besoin des moyens de surveillance à mettre en place pour
+assurer la bonne exécution du mandat.
+Formations en
+alternance
+
+Art. 60 1L'établissement scolaire assure le lien avec les entreprises
+formatrices afin de permettre le meilleur transfert de compétence entre théorie
+et pratique.
+2
+
+En fin de première année, un bilan peut être organisé par l'établissement
+scolaire afin de procéder à une évaluation des compétences et connaissances.
+3
+
+L'établissement scolaire signale au service et au prestataire de la formation
+tout résultat insuffisant.
+4
+
+Le service peut déléguer à l'établissement scolaire des activités de
+coordination entre les partenaires de la formation professionnelle.
+Formations en
+école de métier
+
+Art. 61 Sur décision du département, les écoles peuvent offrir des filières
+avec pratique en école si elles peuvent garantir une formation conforme à
+l'ordonnance sur la formation professionnelle initiale.
+
+Cours
+interentreprises
+
+Art. 62 1Les organisations du monde du travail sont responsables de la mise
+en place des cours interentreprises, en collaboration avec les établissements
+scolaires, voire le service.
+2
+
+En cas de manque d'offres ou de places insuffisantes, le canton supplée et
+donne mandat à une institution de son choix (art. 53 LFP).
+3
+
+Les entreprises formatrices se partagent les frais effectifs d'enseignement
+facturés par les organisateurs, sous déduction de la contribution cantonale et
+fédérale, et de la participation éventuelle des organisations du monde du
+travail et du FFPP.
+4
+
+Les organisateurs du cours définissent, en accord avec le service, les experts
+chargés d'évaluer les prestations des apprenants lorsque cela est requis par
+l'ordonnance sur la formation professionnelle initiale.
+Tâches des
+associations
+professionnelles
+
+Art. 63 1Les associations professionnelles élaborent un guide méthodique,
+soutiennent la surveillance des apprentissages, participent activement à
+l'organisation des procédures de qualification en collaboration avec les
+établissements scolaires et assurent la promotion de leur profession.
+2
+
+Les organisations du monde du travail veillent à disposer de suffisamment
+d'experts formés nécessaires au bon déroulement des procédures de
+qualification.
+
+15
+
+414.110
+Autres prestataires Art. 64
+
+1
+
+Le département peut solliciter d'autres prestataires pour une
+prestation particulière liée à la formation sur la base d'un mandat (art. 54 LFP).
+
+2
+
+Il peut solliciter des prestataires privés pour une offre de formation sur la base
+d'un mandat de prestation. Les procédures de qualification restent réservées.
+Qualité de la
+formation en
+entreprise
+
+Art. 65 1Les prestataires de la formation initiale pratique doivent se conformer
+aux normes qualité définies dans le manuel du-de la formateur-trice. La
+Confédération fixe la liste des méthodes de développement de la qualité (art.
+56 LFP).
+2
+
+Le canton veille à former les prestataires à la mise en place et à l'application
+des méthodes proposées. Les évaluations peuvent être prises en compte pour
+l'octroi d'une autorisation de former permanente, pour la formulation d'un
+avertissement ou pour le retrait d'une autorisation de former.
+Surveillance
+
+Art. 66 1La surveillance de la formation est assurée notamment par les
+conseillers en formation professionnelle pour la formation pratique et par les
+directions d'écoles pour la formation scolaire (art. 57 LFP).
+2
+
+Les organes de surveillance peuvent faire appel à d'autres personnes
+spécialisées pour traiter des questions particulières liées à la surveillance.
+Conseiller en
+formation
+1. Compétences
+
+Art. 67 1Le-la conseiller-ère en formation est l'interlocuteur-trice
+personnes en formation et des formateurs en entreprise.
+
+des
+
+2
+
+Il-elle a les compétences suivantes:
+
+a) s’entretenir avec les partenaires, en principe une fois par année;
+b) veiller au développement de la qualité de la formation professionnelle
+pratique et au respect des dispositions légales relatives au contrat
+d'apprentissage;
+c) conseiller les partenaires pour le développement d'une formation de qualité;
+d) promouvoir la formation professionnelle dans les entreprises.
+2. Recours à des
+tiers
+
+Art. 68 1Le-la conseiller-ère en formation peut faire appel aux compétences
+d'un-e spécialiste selon les problèmes relevés au cours d'une formation initiale
+et qui peut assister aux entretiens.
+2
+
+Les spécialistes peuvent avoir entre autres des compétences
+professionnelles, pédagogiques, de soutien d'ordre psycho-social, médical ou
+juridique.
+3
+
+Le service peut déléguer à d'autres instances des tâches relevant de la
+surveillance des apprentissages.
+4
+
+La délégation fait l'objet d'un mandat.
+
+CHAPITRE 2
+Contrats
+Contrat
+Art. 69 1Un contrat d'apprentissage peut être signé par un-e prestataire à la
+1. D'apprentissage
+pratique professionnelle s'il-elle est au bénéfice d'une autorisation valable de
+a) généralités
+
+former définitive, provisoire ou exceptionnelle dans la profession.
+
+16
+
+414.110
+2
+
+Le contrat d'apprentissage est passé par écrit, sur les formulaires délivrés par
+la Confédération que le service tient à disposition sur divers supports.
+3
+
+Il est déposé avant le début de la formation, en principe pour le 30 juin
+précédant la date de la rentrée scolaire.
+4
+
+Il est conclu pour la durée totale de la formation professionnelle initiale.
+
+5
+
+Le contrat peut être résilié par les parties par consentement mutuel.
+
+6
+
+La résiliation est effectuée par écrit et peut l’être sur des formules de
+convention de résiliation que le service tient à disposition.
+7
+
+Les conditions du contrat peuvent faire l'objet d'une modification en tout temps
+par le biais d'un avenant, dans le respect des dispositions légales.
+b) compétences
+du service
+
+Art. 70 1Le service approuve les contrats d’apprentissage, les annule, les
+enregistre, vérifie le nombre de personnes en formation selon le maximum
+autorisé dans les ordonnances de formation professionnelle initiale et veille à
+ce que les dispositions légales et conventions collectives soient respectées.
+2
+
+Si plusieurs contrats couvrent la globalité de la formation, ils sont soumis à
+l’approbation du service avant l'entrée en apprentissage.
+3
+
+Le service peut prendre des mesures particulières, dans l'intérêt des
+personnes en formation et conformément à leurs aspirations, pour leur
+permettre de mener à terme une formation avec un projet précis et cohérent,
+sans approuver tous les contrats couvrant la durée totale de formation.
+2. De formation
+
+Art. 71 1Le contrat de formation est signé par la personne en formation et
+l'école (art. 23 LFP).
+2
+
+Il est passé par écrit et soumis au service.
+
+3
+
+En cas de résiliation, le service doit être informé.
+
+3. De stage
+a) modalités
+d’organisation
+
+Art. 72 1L'école organisatrice des stages fait parvenir au service une liste des
+stages organisés sur l'année scolaire.
+2
+
+Les écoles organisatrices de stages et les entreprises ou institutions qui
+fournissent des places de stages signent une convention sur le contenu de la
+formation pratique dispensée.
+3
+
+Le service peut demander à être informé du contenu de ces conventions.
+
+b) durée
+Art. 73 1Les stages de plus de six mois font l'objet d'un contrat de stage
+supérieure à six
+délivré par le service et approuvé par lui avant l'entrée en stage.
+mois
+2
+
+Le service définit les conditions minimales des prestataires de stage pour
+l'accueil de personnes en formation pour plus de six mois.
+3
+
+Le service, avant de rendre sa décision, peut consulter l'entreprise ou
+institution formatrice et la personne en formation.
+
+17
+
+414.110
+CHAPITRE 3
+Mesures
+Mesures pour les
+personnes en
+formation
+1. Réduction de la
+durée
+
+Art. 74 1Les personnes en formation peuvent bénéficier d'une réduction de la
+durée de la formation professionnelle initiale si elles sont déjà au bénéfice d'un
+titre du secondaire II ou si elles laissent présager des facilités d'apprentissage.
+2
+
+Une demande motivée est déposée auprès du service avec le préavis des
+parties contractantes.
+3
+
+Le service, avant de rendre sa décision, consulte l'établissement scolaire pour
+définir les modalités d'organisation de la formation théorique.
+2. Prolongation
+
+Art. 75 1Les personnes en formation rencontrant des difficultés pour
+l'acquisition des compétences théoriques ou pratiques peuvent bénéficier
+d’une prolongation de la durée de la formation professionnelle initiale.
+2
+
+Les signataires du contrat proposent au service l'établissement d'un avenant
+précisant les modalités de la prolongation.
+3. Dispenses
+
+Art. 76 1Des dispenses partielles ou complètes d'enseignement et d'examen
+peuvent être octroyées aux personnes en formation sur la base d'un titre
+reconnu ou d'un cursus scolaire attesté.
+2
+
+Une demande est déposée auprès du service avec le préavis de l'école.
+
+3
+
+Sauf dispositions contraires de l'ordonnance de formation professionnelle
+initiale, il n'est pas attribué de note à une branche faisant l'objet d'une dispense
+de procédure de qualification.
+4. Résiliation
+
+Art. 77 1En cas de résiliation envisagée des rapports de travail, l'entreprise
+est fortement encouragée à contacter le-la conseiller-ère en formation
+professionnelle avant de procéder à toute rupture du contrat.
+2
+
+L'entreprise formatrice est responsable d'informer le service et l'école
+professionnelle des modifications relatives aux dispositions contractuelles, en
+particulier toute résiliation de contrat.
+
+TITRE VI
+Organes de la formation professionnelle
+Organes de la
+formation
+professionnelle
+1. Organes
+décisionnels
+
+Art. 77 Les organes décisionnels en matière de formation professionnelle et
+de formation continue, tels que définis dans la LFP sont le Conseil d’Etat, le
+département, le service et les directions.
+
+2. Organes
+consultatifs
+
+Art. 78 Les organes consultatifs définis dans la LFP sont constitués du
+Conseil cantonal de la formation professionnelle et de commissions par
+domaine.
+
+Compétences des
+organes
+décisionnels de la
+formation
+professionnelle
+1. Le Conseil
+d'Etat
+
+Art. 79 Le Conseil d'Etat est notamment compétent pour (art. 58 LFP):
+
+18
+
+a) définir périodiquement les grands axes et priorités de la formation
+professionnelle et de la formation continue, dans les limites de la législation
+fédérale et des recommandations ou accords pris par les instances
+
+414.110
+intercantonales de coordination, ainsi que du préavis du Conseil cantonal
+de la formation professionnelle;
+b) déterminer les structures des établissements scolaires conformément au
+décret portant sur les établissements scolaires de la formation
+professionnelle (ci-après: les établissements), du 22 février 20056);
+c) fixer les conditions-cadres permettant aux autres organes d'assurer le
+contrôle et le développement de la formation professionnelle et de la
+formation continue;
+d) déterminer les mesures de surveillance de la formation professionnelle et
+continue;
+e) conclure des accords financiers, dans les limites de ses compétences, dans
+le domaine de la formation professionnelle et de la formation continue;
+f) nommer les directeurs des établissements et des écoles;
+g) nommer les autres membres de la direction, à savoir les sous-directeurs et
+les doyens des établissements;
+h) nommer le personnel enseignant, ainsi que le personnel technique et
+administratif;
+i) nommer les membres du Conseil cantonal de la formation professionnelle et
+des commissions par domaine;
+j) fixer les dispositions applicables en matière de personnel s'il y a lieu.
+2. Le département Art. 80
+
+Le département est notamment compétent pour (art. 59 LFP):
+
+a) assurer la réalisation des objectifs de formation des établissements;
+b) attribuer des mandats de prestations aux différents partenaires de la
+formation professionnelle et de la formation continue et déléguer des tâches
+d'exécution à des organismes privés;
+c) délivrer les titres et autres certifications reconnus aux niveaux fédéral,
+intercantonal et cantonal;
+d) édicter les dispositions d'application de la loi sur délégation du Conseil
+d'Etat;
+e) prendre les mesures appropriées pour éviter un déséquilibre du marché des
+places d'apprentissage en collaboration avec les organisations du monde
+du travail et les départements ou services de l'Etat concernés;
+f) encourager par des mesures idoines la formation professionnelle et la
+formation continue;
+g) conseiller le Conseil d'Etat en matière de formation professionnelle et de
+formation continue, après consultation préalable, et dans la mesure du
+possible, du Conseil cantonal de la formation professionnelle;
+h) préaviser la nomination des membres du Conseil et des commissions par
+domaine.
+3. Le service
+
+Art. 81
+
+1
+
+Le service est notamment compétent pour (art. 60 LFP):
+
+a) exercer la surveillance directe de la formation professionnelle;
+6)
+
+RSN 414.11
+
+19
+
+414.110
+b) prendre les mesures appropriées pour assurer le bon fonctionnement, la
+qualité et le développement de la formation professionnelle et continue à
+des fins professionnelles;
+c) assurer l'harmonisation des décisions prises et des mesures disciplinaires;
+d) veiller à ce qu'une information appropriée soit fournie en matière de
+formation professionnelle et de formation continue au niveau cantonal, plus
+particulièrement en matière d'orientation scolaire et professionnelle;
+e) conseiller les entreprises ou institutions de formation, les établissements et
+le département en matière de formation professionnelle et de formation
+continue;
+f) préaviser l'engagement et la nomination des membres de la direction;
+g) en collaboration avec la Confédération, promouvoir l'apprentissage et la
+création de places d'apprentissage.
+2
+
+Il exerce les compétences en matière de formation professionnelle et de
+formation continue qui ne sont pas dévolues à un autre organe.
+4. La direction
+
+Art. 82 Dans le cadre de ses attributions, la direction de l'établissement est
+notamment compétente pour (art. 61 LFP):
+a) assurer l'organisation et le bon fonctionnement de l'établissement, en
+prenant les mesures et émettant les directives nécessaires;
+b) gérer et coordonner les activités de l'établissement et encourager la
+collaboration;
+c) organiser les offres de formation sur les plans administratif et pédagogique
+et encourager leur développement;
+d) soutenir les personnes en formation et le personnel de l'établissement dans
+le cadre de leurs activités;
+e) gérer la communication et les relations publiques en lien avec les activités
+de l'établissement;
+f) assurer le développement de la qualité au sein de l'établissement;
+g) préparer les dossiers et donner son préavis sur les décisions à prendre par
+les organes concernés;
+h) se prononcer sur l'engagement et la nomination des membres de la
+direction hormis la directrice ou le directeur d'établissement;
+i) engager le personnel enseignant et se prononcer sur sa nomination;
+j) se prononcer sur l'engagement et la nomination du personnel technique et
+administratif de l'établissement;
+k) procéder aux engagements de droit privé;
+l) encourager le perfectionnement et la formation continue;
+m) conseiller les organes pour toutes les questions liées à l'établissement;
+n) représenter l'établissement vis-à-vis de l'extérieur.
+
+Conseil cantonal
+de la formation
+professionnelle
+1. Nomination
+
+20
+
+Art. 83 Le Conseil d'Etat nomme au début de chaque législature un Conseil
+cantonal de la formation professionnelle (ci-après: le Conseil), qui est réuni
+autant de fois que nécessaire mais au moins trois fois l'an (art. 62 LFP).
+
+414.110
+2. Composition
+
+Art. 84
+
+1
+
+Le Conseil est présidé par le ou la chef-fe du département.
+
+2
+
+Il comprend en outre, avec voix décisionnelle:
+
+a) un conseiller ou une conseillère communal-e par ville siège d'une école
+professionnelle du canton en charge de l'éducation;
+b) trois représentants des organisations faîtières de l'économie;
+c) un-e représentant-e des institutions du domaine de la santé et du social;
+d) un-e représentant-e syndical-e;
+e) un-e représentant-e des enseignants;
+f) un-e représentant-e du personnel technique et administratif.
+3
+
+Participent au Conseil avec voix consultative:
+
+a) le ou la chef-fe du service;
+b) les directeurs d'établissements;
+c) un-e représentant-e de la HE-Arc;
+d) un-e représentant-e du service des hautes écoles et de la recherche;
+e) un-e représentant-e du service cantonal de l'orientation scolaire et
+professionnelle;
+f) un-e représentant-e du service de l'enseignement obligatoire;
+g) un-e représentant-e du service de l'emploi;
+h) deux représentants des élèves.
+3. Compétences
+
+Art. 85 Le Conseil a notamment les compétences suivantes:
+a) donner son avis au Conseil d'Etat et au département pour la conduite
+stratégique de la formation professionnelle;
+b) donner des préavis relatifs aux répartitions des tâches entre les différents
+centres de compétences;
+c) tenir compte du contexte régional, cantonal et intercantonal et en assurer la
+coordination;
+d) contribuer à la définition d'une politique de la formation professionnelle, au
+maintien de sa cohérence et à son développement;
+e) préaviser l'offre globale en matière de formation professionnelle dans le
+canton;
+f) être informé et éventuellement se prononcer sur des éléments statistiques
+et financiers relatifs à la formation professionnelle;
+g) préaviser l'engagement et les nominations des membres des directions des
+établissements;
+h) se prononcer sur les modifications législatives et réglementaires liées à la
+formation professionnelle et continue, y compris les règlements généraux
+d'établissements.
+
+4. Organisation
+
+Art. 86 1Le Conseil désigne un bureau composé de cinq membres choisis en
+son sein.
+
+21
+
+414.110
+2
+
+Le secrétariat est assuré par le service.
+
+3
+
+L'organisation du Conseil et de son bureau est régie par un règlement interne.
+
+5. Retrait
+
+Art. 87 Les représentants des enseignants, du personnel technique et
+administratif ainsi que des élèves doivent se retirer lorsque la discussion porte
+sur la direction d'un établissement ou sur des problèmes touchant directement
+le corps enseignant ou un-e élève.
+
+Commissions par
+domaine
+1. Domaines
+concernés
+
+Art. 88 1Des commissions sont créées notamment pour les domaines
+suivants (art. 62 LFP):
+a) artistique et arts appliqués;
+b) arts et métiers;
+c) bâtiment et construction;
+d) commerce et gestion;
+e) formation continue;
+f) santé et social;
+g) technique;
+h) terre et nature.
+2
+
+Chaque domaine fait l'objet d'une description, établie par le service, des
+champs professionnels qu'il comprend.
+3
+
+La commission peut constituer des groupes de travail qui regroupent
+notamment des champs professionnels différents.
+2. Nomination
+
+Art. 89 Le Conseil d'Etat nomme ou désigne, au début de chaque législature,
+les membres des commissions.
+
+3. Composition
+
+Art. 90
+
+1
+
+Chaque commission comprend au minimum sept personnes.
+
+2
+
+Les représentants syndicaux et des organisations du monde du travail du
+domaine concerné sont membres avec voix décisionnelle.
+3
+
+Les directeurs des établissements ou écoles concernés et un-e représentante du service participent avec voix consultative.
+4. Compétences
+
+Art. 91 La commission a notamment les compétences suivantes:
+a) proposer l'offre de formation par domaine;
+b) assurer la promotion des formations et des professions du domaine;
+c) donner son avis sur les plans de formation, l'évolution et l'adéquation des
+programmes;
+d) déterminer et soutenir les professions émergentes ainsi que les projets de
+développement;
+e) réfléchir sur les éventuels champs professionnels;
+f) assurer le relais avec des organismes romands ou suisses, en susciter la
+création ou l'émergence lorsque ceux-ci n'existent pas;
+g) établir des synergies dans les domaines considérés;
+h) déterminer et
+professionnels.
+
+22
+
+soutenir
+
+les
+
+besoins
+
+en
+
+matière
+
+d'équipements
+
+414.110
+5. Organisation
+
+Art. 92 1Chaque commission désigne un-e président-e- et un-e viceprésident-e.
+2
+
+Le secrétariat est assuré par un établissement ou une école délivrant une
+formation dans le domaine concerné.
+3
+
+Chaque commission peut instituer un bureau.
+
+TITRE VII
+Financement
+Principe
+
+Art. 93 1Le canton redistribue aux établissements scolaires et aux autres
+prestataires les subventions fédérales perçues, conformément aux articles 53
+et 54 LFPr.
+2
+
+Le montant redistribué est fixé après déduction des charges courantes
+nécessaires à l'application de la loi, notamment le financement des cours pour
+formateurs, les frais des procédures de qualification, les indemnités de
+formation des experts.
+3
+
+Avant redistribution, les déductions suivantes seront effectuées:
+
+a) un montant sera affecté à la promotion de la formation professionnelle dans
+le canton;
+b) un montant sera destiné au financement de projets novateurs ou
+encourageant le développement de la formation et de la qualité;
+c) dans la mesure du possible, une partie de ce forfait sera mise en réserve
+afin de permettre de financer des objets figurant dans le budget
+d'investissement de l'Etat (notamment construction, transformation,
+équipements, crédit-cadre).
+Mesures
+d'insertion
+
+Art. 94 1Le canton participe au financement des mesures d'insertion et
+préparatoires dont l'organisation est attribuée aux établissements scolaires
+cantonaux.
+2
+
+Ce financement est mentionné dans le mandat de prestation.
+
+Formation
+professionnelle
+initiale
+
+Art. 95 1En matière de formation professionnelle initiale, la redistribution
+intervient sous forme de forfaits fixés en tenant compte des effectifs des filières
+prévues aux articles 10, 12, 13, 14 et 15 LFP (art. 63 LFP).
+2
+
+Lors de l'attribution d'un mandat de prestation à des établissements privés, le
+montant du forfait alloué sera également fixé.
+Formation
+continue
+
+Art. 96
+
+1
+
+La formation continue est en principe autofinancée (art. 64 LFP).
+
+2
+
+Un financement de la formation continue peut intervenir si les conditions de la
+loi sont réunies (art. 64 LFP).
+3
+
+Le financement est alors défini sur la base d'un forfait global fixé dans le
+mandat de prestation.
+4
+
+Par intérêt public au sens de l’article 64 LFP, on entend des formations et
+mesures qui contribuent à l'intégration de l'individu dans la société et dans le
+monde du travail, ainsi qu'à la consolidation des structures économiques,
+sociales et culturelles.
+
+23
+
+414.110
+5
+
+Des directives du département définissent les critères de qualité des actions
+de formation.
+Formation
+professionnelle
+supérieure
+
+Art. 97 1Le canton encourage et soutient ces formations dans la mesure où
+elles répondent à un besoin au niveau cantonal ou conformément aux accords
+intercantonaux.
+2
+
+Le montant du financement est précisé dans le mandat de prestation.
+
+3
+
+En principe de tels cours sont financés par les organisations du monde du
+travail et/ou des participants. Un subventionnement fédéral sera redistribué par
+le canton.
+Enveloppe
+financière
+
+Art. 98 1Le montant de l'enveloppe financière octroyée est constitué par le
+budget accordé à chaque établissement dans le cadre du mandat de
+prestations (art. 65 LFP).
+2
+
+En cas de besoin urgent et non prévu dans le budget, une enveloppe
+financière complémentaire peut être octroyée pour des mandats de prestations
+spécifiques.
+Ecolages, finances Art. 99 1Le montant de l'écolage et ses conditions de facturation sont fixés
+de cours et
+par le Conseil d'Etat (art. 66 LFP).
+émoluments
+2
+
+Les conditions de facturation, ainsi que le montant de la taxe d'inscription, la
+taxe d'auditeur, les émoluments et les frais de matériel facturés aux
+apprenants sont fixés par le service.
+3
+
+L'établissement scolaire est responsable de la perception de ces montants.
+
+Supports
+didactiques et
+moyens
+d'enseignement
+
+Art. 100 Par supports didactiques et moyens d'enseignement à charge de
+l'apprenant-e, on entend le matériel personnel conservé au terme de la
+formation (art. 67 LFP).
+
+Cours
+interentreprises
+
+Art. 101 1Le service détermine, sur la base des recommandations de la
+Conférence des directeurs de l’instruction publique, les montants des
+participations à accorder aux cours interentreprises (art. 69 LFP).
+2
+
+Pour les cours organisés dans les centres professionnels, la part cantonale
+sera incluse dans le budget de l'école.
+Autres efforts en
+faveur de la
+formation
+
+Art. 102 Le financement d'autres actions de formation sera fixé dans des
+enveloppes financières complémentaires au budget de l'établissement ou de
+l'institution au bénéfice d'un mandat de prestations (art. 70 LFP).
+
+Dérogations
+
+Art. 103 1Le service est compétent pour accorder des dérogations aux
+personnes désirant effectuer leur formation hors canton. Ces dérogations
+tiendront notamment compte de la proximité géographique, de la maîtrise de la
+langue, de la filière envisagée (art. 71 LFP).
+2
+
+Les centres de formation sont chargés de la facturation et de la perception
+des contributions prévues dans les accords intercantonaux.
+
+24
+
+414.110
+TITRE VIII
+Dispositions transitoires et finales
+Voies de droit
+
+Art. 104 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours dans les 20 jours au département, puis dans le même
+délai auprès du Tribunal administratif.
+2
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19797), s'applique pour le surplus.
+Dispositions
+transitoires
+
+Art. 105 Le droit en vigueur au 31 décembre 2004 dans les établissements
+communaux et intercommunaux de formation professionnelle et
+d'enseignement secondaire supérieur est prorogé jusqu'à l'échéance de
+l'année scolaire 2006-2007.
+
+Abrogation
+
+Art. 106 Sont abrogés:
+– le règlement d'application de la loi sur la formation professionnelle, du 14
+juin 19828);
+– le règlement organique temporaire d'application de la loi sur la formation
+professionnelle, du 21 septembre 20059).
+
+Modifications
+
+Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
+avant l'entrée en apprentissage dans les professions de boulanger et de
+boulanger–pâtissier, du 11 avril 198410), est modifié comme suit:
+Art. 3, al. 211)
+Art. 412)
+2
+
+L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
+en apprentissage dans les professions de cuisinier, cuisinière ou de
+sommelier, sommelière, du 11 avril 198413), est modifié comme suit:
+Art. 3, al. 214)
+Art. 415)
+3
+
+L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
+en apprentissage dans la profession de peintre en automobiles, du 28 août
+198416), est modifié comme suit:
+Art. 3, al. 217)
+7)
+
+RSN 152.130
+RLN VIII 299
+9)
+FO 2005 N° 74
+10)
+RSN 414.301.1
+11)
+Texte inséré dans ledit A
+12)
+Texte inséré dans ledit A
+13)
+RSN 414.301.2
+14)
+Texte inséré dans ledit A
+15)
+Texte inséré dans ledit A
+16)
+RSN 414.301.3
+17)
+Texte inséré dans ledit A
+8)
+
+25
+
+414.110
+Art. 418)
+4
+
+L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
+en apprentissage dans la profession de peintre en bâtiment, du 28 août
+198419), est modifié comme suit:
+Art. 3, al. 220)
+Art. 421)
+Entrée en vigueur
+
+Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
+
+18)
+
+Texte inséré dans ledit A
+RSN 414.310.4
+20)
+Texte inséré dans ledit A
+21)
+Texte inséré dans ledit A
+19)
+
+26
