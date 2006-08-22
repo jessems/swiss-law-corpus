@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/56371/fr"
+version: "2006-08-23"
+source: "https://www.lexfind.ch/tolv/56372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -18,22 +18,25 @@ Règlement
 d'exécution de la loi sur la profession d'avocat ou
 d'avocate (RLAv)
 
+Etat au
+23 août 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats,
-LLCA), du 23 juin 20001);
+vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
+du 23 juin 20001);
 vu la loi sur la profession d'avocat ou d'avocate (LAv), du 19 juin 20022);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier Le Département de la justice, de la santé et de la sécurité
+Article premier3) Le Département de la justice, de la sécurité et des finances
 (ci-après: le département) est l'autorité compétente pour assurer les tâches
-dévolues à l'Etat par la loi sur la profession d'avocat ou d'avocate (LAv), du
-19 juin 2002, et ses dispositions d'exécution.
+dévolues à l'Etat par la loi sur la profession d'avocat ou d'avocate (LAv), du 19
+juin 2002, et ses dispositions d'exécution.
 
 Service
 
@@ -52,27 +55,29 @@ Le secrétariat de l'autorité de surveillance est assuré par le service.
 
 3
 
-Les membres de l'autorité de surveillance reçoivent pour chaque demi-jour
-de séance, l'indemnité de présence et de déplacement prévue par l'arrêté
-concernant les indemnités de présence et de déplacement des membres
-o
-
-FO 2003 N 40
-1)
-RS 935.61
-2)
-RSN 165.10
-
-1
-
-165.101
-des commissions administratives, consultatives, d'examens ou d'experts, du
-26 décembre 19723).
+Les membres de l'autorité de surveillance reçoivent pour chaque demi-jour de
+séance, l'indemnité de présence et de déplacement prévue par l'arrêté
+concernant les indemnités de présence et de déplacement des membres des
+commissions administratives, consultatives, d'examens ou d'experts, du 26
+décembre 19724).
 4
 
 Les membres de l'autorité de surveillance reçoivent en outre les indemnités
 de subsistance prévues pour les titulaires de fonctions publiques.
 
+FO 2003 No 40
+1)
+RS 935.61
+2)
+RSN 165.10
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4)
+RSN 152.72
+
+1
+
+165.101
 CHAPITRE 2
 Stage
 Demande
@@ -85,41 +90,32 @@ demande écrite au service en justifiant qu'elle remplit les conditions légales
 
 La demande doit être accompagnée:
 
-a) d'une attestation de licence ou de doctorat d'une université suisse ou
-d'un diplôme équivalent délivré par une université de l'un des Etats qui
-ont conclu avec la Suisse un accord de reconnaissance mutuelle des
-diplômes;
-b) d'une déclaration du demandeur ou de la demanderesse attestant qu'il
-ou qu'elle n'a pas échoué de manière définitive à l'examen du barreau
-dans un autre canton, dans un autre Etat membre de l'Union européenne
-(ci-après: UE) ou de l'Association européenne de libre-échange
-(Convention AELE; ci-après: AELE) ou dans un autre Etat;
-c) d'une attestation de l'autorité compétente de son lieu de domicile relative
-à l'exercice de ses droits civils;
-d) d'un extrait du casier judiciaire ou un extrait du registre équivalent de
-l'Etat de provenance du demandeur ou de la demanderesse;
+a) d'une attestation de licence ou de doctorat d'une université suisse ou d'un
+diplôme équivalent délivré par une université de l'un des Etats qui ont
+conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
+b) d'une déclaration du demandeur ou de la demanderesse attestant qu'il ou
+qu'elle n'a pas échoué de manière définitive à l'examen du barreau dans un
+autre canton, dans un autre Etat membre de l'Union européenne (ci-après:
+UE) ou de l'Association européenne de libre-échange (Convention AELE;
+ci-après: AELE) ou dans un autre Etat;
+c) d'une attestation de l'autorité compétente de son lieu de domicile relative à
+l'exercice de ses droits civils;
+d) d'un extrait du casier judiciaire ou un extrait du registre équivalent de l'Etat
+de provenance du demandeur ou de la demanderesse;
 e) d'attestations des offices des poursuites et des faillites ou de l'autorité
-compétente de l'Etat de provenance selon laquelle la demanderesse ou
-le demandeur ne se trouve ni en faillite, ni en sursis concordataire et ne
-fait pas l'objet d'un acte de défaut de biens, depuis sa majorité;
-f) d'une ou de plusieurs attestations d'engagement auprès de maîtres ou
-de maîtresses de stage.
+compétente de l'Etat de provenance selon laquelle la demanderesse ou le
+demandeur ne se trouve ni en faillite, ni en sursis concordataire et ne fait
+pas l'objet d'un acte de défaut de biens, depuis sa majorité;
+f) d'une ou de plusieurs attestations d'engagement auprès de maîtres ou de
+maîtresses de stage.
 3
 
-Les étrangers ou les étrangères doivent en outre justifier d'une autorisation
-de séjour ou d'établissement.
+Les étrangers ou les étrangères doivent en outre justifier d'une autorisation de
+séjour ou d'établissement.
 4
 
-La demanderesse ou le demandeur peut être invité-e au besoin par le
-service à fournir d'autres renseignements ou à produire d'autres pièces.
-
-3)
-
-2
-
-RSN 152.72
-
-165.101
+La demanderesse ou le demandeur peut être invité-e au besoin par le service
+à fournir d'autres renseignements ou à produire d'autres pièces.
 Retrait de
 l'autorisation de
 stage
@@ -128,9 +124,9 @@ Art. 5 L'autorité de surveillance retire l'autorisation de stage:
 
 Début du stage
 
-Art. 6 Dans les limites fixées par la LAv et le présent règlement, le maître
-ou la maîtresse de stage et le ou la stagiaire déterminent librement le début
-du stage.
+Art. 6 Dans les limites fixées par la LAv et le présent règlement, le maître ou
+la maîtresse de stage et le ou la stagiaire déterminent librement le début du
+stage.
 
 Interruption du
 stage
@@ -150,16 +146,18 @@ Stage dans un
 service public:
 statut
 
-Art. 9 Le statut du ou de la stagiaire est déterminé par la collectivité
-publique auprès de laquelle il ou elle effectue son stage.
+Art. 9 Le statut du ou de la stagiaire est déterminé par la collectivité publique
+auprès de laquelle il ou elle effectue son stage.
 
-Formation
-
-Art. 10 La formation des avocat-e-s stagiaires fait l'objet d'un arrêté
-spécial.
+2
 
 a) si les conditions de son octroi ne sont plus remplies;
 b) si le ou la stagiaire contrevient gravement aux règles professionnelles.
+
+165.101
+Formation
+
+Art. 10 La formation des avocat-e-s stagiaires fait l'objet d'un arrêté spécial.
 
 CHAPITRE 3
 Examen
@@ -171,25 +169,21 @@ Art. 11 1La commission d'examen du barreau (ci-après: la commission) se
 réunit sur convocation de son président ou de sa présidente.
 2
 
-Le président ou la présidente en arrête la composition pour chaque
-session, conformément à l'article 22 LAv.
+Le président ou la présidente en arrête la composition pour chaque session,
+conformément à l'article 22 LAv.
 b) secrétariat
 
 Art. 12 Le secrétariat de la commission est assuré par le service.
 
 c) indemnités
 
-Art. 13 1Les membres de la commission reçoivent pour chaque demi-jour
-de séance, l'indemnité de présence et de déplacement prévue à l'article 3,
-alinéa 3.
+Art. 13 1Les membres de la commission reçoivent pour chaque demi-jour de
+séance, l'indemnité de présence et de déplacement prévue à l'article 3, alinéa
+3.
 2
 
-La préparation et la correction des travaux d'examen sont indemnisés
-comme demi-journées de séance.
-
-3
-
-165.101
+La préparation et la correction des travaux d'examen sont indemnisés comme
+demi-journées de séance.
 3
 
 Les membres de la commission reçoivent en outre les indemnités de
@@ -197,36 +191,30 @@ subsistance prévues pour les titulaires de fonctions publiques.
 Organisation
 a) sessions
 
-Art. 14
-année.
-
-1
-
-En principe, la commission organise trois sessions d'examen par
-
+Art. 145) 1En principe, la commission organise les sessions d'examen en
+mars, juin, septembre et novembre.
 2
 
 Elle en arrête les dates.
 
-3
-
-Des sessions supplémentaires peuvent être organisées en cas de besoin.
-
 b) formalités
 d'inscription
 
-Art. 15 1Au terme de son stage, le candidat ou la candidate qui entend se
-présenter à l'examen en fait la demande écrite au service en justifiant qu'il
-ou elle remplit les conditions légales.
+Art. 156) 1Le candidat ou la candidate qui entend se présenter à l'examen en
+fait la demande écrite deux mois au plus avant la fin de son stage au service
+en justifiant qu'il ou elle remplit les conditions légales.
 2
 
 La demande doit être accompagnée:
 
-a) des certificats des maîtres ou maîtresses de stage attestant la durée
-légale;
-b) des attestations de plaidoiries prévues à l'article 20;
-c) des attestations prévues à l'article 4, alinéa 2, lettres c, d et e, si la
+a) des attestations de plaidoiries prévues à l'article 20;
+b) des attestations prévues à l'article 4, alinéa 2, lettres c, d et e, si la
 demande est faite plus de trois mois après la fin du stage.
+3
+
+A l'issue de son stage mais au plus tard avant le début de la session
+d'examen, le candidat ou la candidate doit faire parvenir au service les
+certificats des maîtres ou maîtresses de stage attestant la durée légale.
 c) délai
 d'inscription
 
@@ -234,8 +222,7 @@ Art. 16 1La demande est adressée au service deux mois au moins avant le
 début de la session choisie.
 2
 
-La commission peut limiter à dix le nombre de candidats et candidates
-admis-es à la session.
+La commission peut limiter à dix le nombre de candidats et candidates admises à la session.
 3
 
 L'admission est alors opérée en fonction de l'ordre d'inscription.
@@ -246,12 +233,20 @@ a) généralités
 
 Art. 17 L'examen comporte deux épreuves écrites et une épreuve orale.
 
+5)
+6)
+
+Teneur selon A du 23 août 2006 (FO 2006 N° 64)
+Teneur selon A du 23 août 2006 (FO 2006 N° 64)
+
+3
+
+165.101
 b) épreuves
 écrites
 
-Art. 18 1Les épreuves écrites portent sur les thèmes relevant du droit
-privé, du droit public, du droit pénal, du droit des poursuites et de la
-procédure.
+Art. 18 1Les épreuves écrites portent sur les thèmes relevant du droit privé,
+du droit public, du droit pénal, du droit des poursuites et de la procédure.
 2
 
 Elles consistent dans la rédaction:
@@ -262,10 +257,6 @@ b) d'une consultation juridique.
 
 Elles sont communes à tous les candidats et candidates qui n'ont à leur
 disposition que la documentation choisie par la commission.
-
-4
-
-165.101
 4
 
 Elles se déroulent chacune sur une journée, selon un horaire fixé par la
@@ -278,20 +269,19 @@ Art. 19
 
 L'épreuve orale comporte trois parties:
 
-a) une rapide consultation juridique pouvant porter sur tout domaine du
-droit;
+a) une rapide consultation juridique pouvant porter sur tout domaine du droit;
 b) une question thématique touchant à la profession d'avocat-e;
 c) diverses questions de procédure et d'organisation judiciaire.
 2
 
-Elle a lieu devant la commission, successivement pour tous les candidats
-et candidates qui y sont admis-es, et dure au moins vingt minutes.
+Elle a lieu devant la commission, successivement pour tous les candidats et
+candidates qui y sont admis-es, et dure au moins vingt minutes.
 d) plaidoiries
 
 Art. 20 1Durant son stage, le candidat ou la candidate doit obtenir de
 tribunaux, en matière civile et pénale ou administrative, trois attestations
-établissant qu'il ou elle a participé à une audience et prononcé une
-plaidoirie jugée suffisante.
+établissant qu'il ou elle a participé à une audience et prononcé une plaidoirie
+jugée suffisante.
 2
 
 La plaidoirie devant faire l'objet d'une attestation doit être annoncée
@@ -320,35 +310,33 @@ Art. 23 1Les deux épreuves écrites et l'épreuve orale sont taxées de notes
 allant de 1 à 6. La note 4 signifie que l'épreuve est suffisante.
 2
 
-Le candidat ou la candidate n'est toutefois admis-e à l'épreuve orale que si
-la moyenne de ses notes aux épreuves écrites est de 4 au moins, sans note
+Le candidat ou la candidate n'est toutefois admis-e à l'épreuve orale que si la
+moyenne de ses notes aux épreuves écrites est de 4 au moins, sans note
 inférieure à 3.
 3
 
-Le candidat ou la candidate surpris-e à tricher est réputé-e avoir échoué à
-la session.
-
-5
-
-165.101
+Le candidat ou la candidate surpris-e à tricher est réputé-e avoir échoué à la
+session.
 Communication
 des résultats
 
 Art. 24 1En fin de session, le président ou la présidente de la commission
-communique aux candidats et candidates par écrit les résultats des
-épreuves.
+communique aux candidats et candidates par écrit les résultats des épreuves.
 2
 
 Une attestation d'examen, signée du président ou de la présidente et d'un
 membre de la commission, est transmise au service.
 3
 
-Une expédition en est remise séance tenante au candidat ou à la
-candidate.
+Une expédition en est remise séance tenante au candidat ou à la candidate.
+
+4
+
+165.101
 Péremption
 
-Art. 25 1Le candidat ou la candidate est tenu-e de s'inscrire à l'examen
-dans les douze mois qui suivent la fin de son stage.
+Art. 25 1Le candidat ou la candidate est tenu-e de s'inscrire à l'examen dans
+les douze mois qui suivent la fin de son stage.
 2
 
 En cas d'échec, il ou elle doit se réinscrire dans les six mois qui suivent.
@@ -363,19 +351,33 @@ Les délais fixés pour s'inscrire ou se réinscrire à l'examen peuvent être
 prolongés par le département pour de justes motifs.
 Intendance
 
-Art. 26 1Après consultation de la commission, le service fournit les locaux,
-le matériel et la documentation nécessaires aux examens.
+Art. 26 1Après consultation de la commission, le service fournit les locaux, le
+matériel et la documentation nécessaires aux examens.
 2
 
-Il en organise de même la surveillance et fixe la rémunération des
-surveillants ou surveillantes.
+Il en organise de même la surveillance et fixe la rémunération des surveillants
+ou surveillantes.
 3
 
 Les candidats et les candidates se munissent de la documentation et des
 ouvrages indiqués par la commission.
 
 CHAPITRE 4
-Liste des avocates et des avocats titulaires d'un brevet neuchâtelois
+Liste des avocates
+neuchâtelois
+
+et
+
+des
+
+avocats
+
+titulaires
+
+d'un
+
+brevet
+
 Compétence
 
 Art. 27 Le service gère la liste des avocates et des avocats titulaires d'un
@@ -386,9 +388,6 @@ Inscription
 Art. 28 Sur demande de l'autorité de surveillance, le service procède aux
 inscriptions nécessaires.
 
-6
-
-165.101
 CHAPITRE 5
 Inscriptions au rôle officiel du barreau neuchâtelois
 Requête
@@ -400,8 +399,8 @@ neuchâtelois en justifiant qu'il ou elle remplit les conditions légales.
 
 La requête doit mentionner:
 
-a) le nom, le prénom, la date de naissance et le lieu d'origine ou la
-nationalité de l'avocat-e;
+a) le nom, le prénom, la date de naissance et le lieu d'origine ou la nationalité
+de l'avocat-e;
 b) la ou les adresses professionnelles ainsi que, le cas échéant, le nom de
 l'étude.
 Pièces
@@ -410,91 +409,81 @@ justificatives:
 a) pour les
 a) d'une copie certifiée conforme du brevet d'avocat-e;
 titulaires d'un
-brevet d'avocate cantonal
-b) des attestions prévues à l'article 4, alinéa 2, lettres a, c, d et e;
+brevet d'avocat- b) des attestions prévues à l'article 4, alinéa 2, lettres a, c, d et e;
+e cantonal
 
 c) des pièces nécessaires à établir qu'il ou elle pratique en toute
-indépendance; une déclaration aux termes de laquelle il ou elle a une
-étude ouverte au public ou est employé par des personnes elles-mêmes
-inscrites au rôle officiel du barreau neuchâtelois est réputée suffisante;
+indépendance; une déclaration aux termes de laquelle il ou elle a une étude
+ouverte au public ou est employé par des personnes elles-mêmes inscrites
+au rôle officiel du barreau neuchâtelois est réputée suffisante;
+
+5
+
+165.101
 d) le cas échéant, d'une déclaration aux termes de laquelle il ressort qu'il ou
-elle est employé-e d'une organisation reconnue d'utilité publique et qu'il
-ou elle entend limiter son activité à des mandats concernant
-exclusivement le but visé par cette organisation.
+elle est employé-e d'une organisation reconnue d'utilité publique et qu'il ou
+elle entend limiter son activité à des mandats concernant exclusivement le
+but visé par cette organisation.
 2
 
-L'avocat-e peut être invité-e par le service
-renseignements ou à produire d'autres pièces.
-
-à
-
-fournir
-
-d'autres
-
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
+ou à produire d'autres pièces.
 b) pour les avocat- Art. 31 Hormis les pièces justificatives mentionnées à l'article 30, alinéa 1,
-e-s ressortisl'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE doit
+e-s ressortisl'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE doit déposer
 sant-e-s d'un
-Etat membre de déposer en complément à sa requête:
+Etat membre de en complément à sa requête:
 l'UE ou de
-l'AELE
 a) une attestation démontrant qu'il ou elle a réussi l'épreuve d'aptitude ou
+l'AELE
 
 b) une attestation de l'autorité de surveillance démontrant qu'il ou elle a été
 inscrit-e pendant trois ans au moins au tableau des avocats ou avocates
 pratiquant sous leur titre professionnel d'origine, accompagnée soit des
-justificatifs nécessaires à la constatation que, durant cette période, il ou
-elle a exercé une activité effective et régulière en droit suisse, soit d'une
-attestation de l'autorité de surveillance démontrant qu'il ou elle a passé
-
-7
-
-165.101
-avec succès un entretien de vérification de ses compétences
-professionnelles.
+justificatifs nécessaires à la constatation que, durant cette période, il ou elle
+a exercé une activité effective et régulière en droit suisse, soit d'une
+attestation de l'autorité de surveillance démontrant qu'il ou elle a passé avec
+succès un entretien de vérification de ses compétences professionnelles.
 Décision
 
 Art. 32
-statue.
 
 1
 
-Le service transmet la requête à l'autorité de surveillance, qui
+Le service transmet la requête à l'autorité de surveillance, qui statue.
 
 2
 
-La décision est notifiée à l'avocat-e et aux associations professionnelles
-des avocat-e-s du canton.
+La décision est notifiée à l'avocat-e et aux associations professionnelles des
+avocat-e-s du canton.
 Inscription et
 publication
 
-Art. 33 1Lorsque la décision est devenue définitive et exécutoire, l'autorité
-de surveillance inscrit l'avocat-e au rôle officiel du barreau neuchâtelois,
-lequel est tenu par le service.
+Art. 33 1Lorsque la décision est devenue définitive et exécutoire, l'autorité de
+surveillance inscrit l'avocat-e au rôle officiel du barreau neuchâtelois, lequel est
+tenu par le service.
 2
 
 L'inscription est publiée dans la Feuille officielle.
 
 Consultation
 
-Art. 34 1La demande de consultation du rôle officiel du barreau
-neuchâtelois, au sens de l'article 10, alinéa 1, LLCA, est adressée au
-service.
+Art. 34 1La demande de consultation du rôle officiel du barreau neuchâtelois,
+au sens de l'article 10, alinéa 1, LLCA, est adressée au service.
 2
 
-Le service communique à toute personne qui le demande si un avocat ou
-une avocate est inscrit-e au registre et s'il ou elle fait l'objet d'une
-interdiction de pratiquer.
+Le service communique à toute personne qui le demande si un avocat ou une
+avocate est inscrit-e au registre et s'il ou elle fait l'objet d'une interdiction de
+pratiquer.
 
 CHAPITRE 6
 Inscription au tableau public des avocat-e-s des Etats membres de
 l'UE et de l'AELE
 Requête
 
-Art. 35 1L'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE
-qui entend pratiquer la représentation en justice de manière permanente
-sous son titre d'origine doit adresser au service sa requête d'inscription au
-tableau, en justifiant qu'il ou elle remplit les conditions légales.
+Art. 35 1L'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE qui
+entend pratiquer la représentation en justice de manière permanente sous son
+titre d'origine doit adresser au service sa requête d'inscription au tableau, en
+justifiant qu'il ou elle remplit les conditions légales.
 2
 
 La requête doit mentionner:
@@ -502,16 +491,15 @@ La requête doit mentionner:
 a) le nom, le prénom, la date de naissance, la nationalité et le domicile de
 l'avocat-e;
 b) son adresse professionnelle.
-Attestation
 
-8
-
-Art. 36 L'avocat-e doit établir sa qualité d'avocat-e en joignant à sa
-requête une attestation de son inscription auprès de l'autorité compétente
-de son Etat de provenance. Cette attestation ne doit pas dater de plus de
-trois mois.
+6
 
 165.101
+Attestation
+
+Art. 36 L'avocat-e doit établir sa qualité d'avocat-e en joignant à sa requête
+une attestation de son inscription auprès de l'autorité compétente de son Etat
+de provenance. Cette attestation ne doit pas dater de plus de trois mois.
 
 Compléments
 
@@ -521,11 +509,10 @@ renseignements ou à produire d'autres pièces.
 Décision
 
 Art. 38
-statue.
 
 1
 
-Le service transmet la requête à l'autorité de surveillance qui
+Le service transmet la requête à l'autorité de surveillance qui statue.
 
 2
 
@@ -533,8 +520,8 @@ La décision est notifiée à l'avocat-e.
 
 Information
 
-Art. 39 1Lorsque la décision est devenue définitive et exécutoire, l'autorité
-de surveillance inscrit l'avocat-e au tableau public et en informe l'autorité
+Art. 39 1Lorsque la décision est devenue définitive et exécutoire, l'autorité de
+surveillance inscrit l'avocat-e au tableau public et en informe l'autorité
 compétente de son Etat de provenance.
 2
 
@@ -548,43 +535,31 @@ CHAPITRE 7
 Epreuve d'aptitude
 Requête
 
-Art. 41 1L'avocat-e qui entend se présenter à une épreuve d'aptitude
-adresse sa requête par écrit au service en justifiant qu'il ou elle remplit les
-conditions légales.
+Art. 41 1L'avocat-e qui entend se présenter à une épreuve d'aptitude adresse
+sa requête par écrit au service en justifiant qu'il ou elle remplit les conditions
+légales.
 2
 
 La requête doit être accompagnée:
 
-a) d'une attestation prouvant qu'il ou elle a suivi avec succès un cycle
-d'études d'une durée minimale de trois ans dans une université et, le cas
-échéant, la formation complémentaire requise en plus de ce cycle
-d'études, et
+a) d'une attestation prouvant qu'il ou elle a suivi avec succès un cycle d'études
+d'une durée minimale de trois ans dans une université et, le cas échéant, la
+formation complémentaire requise en plus de ce cycle d'études, et
 b) d'une copie certifiée conforme du diplôme lui permettant l'exercice de la
 profession d'avocat-e dans un Etat membre de l'UE ou de l'AELE.
 3
 
-L'avocat-e peut être invité-e par le service
-renseignements ou à produire d'autres pièces.
-
-à
-
-fournir
-
-d'autres
-
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
+ou à produire d'autres pièces.
 Transmission
 
-Art. 42 Le service transmet au département, qui statue, et, cas échéant,
-saisit la commission d'examen.
+Art. 42 Le service transmet au département, qui statue, et, cas échéant, saisit
+la commission d'examen.
 
 Commission
 
 Art. 43 La commission arrête sa composition, conformément à l'article 22
 LAv.
-
-9
-
-165.101
 
 Contenu de
 l'épreuve
@@ -593,13 +568,16 @@ Art. 44 1La commission établit le contenu de l'épreuve en appliquant, par
 analogie, les articles 17, 18 et 19.
 2
 
-Elle tient compte des matières qui sont substantiellement différentes de
-celles comprises dans le cadre de la formation suivie par l'avocat-e dans
-son Etat de provenance ainsi que de son expérience professionnelle.
+Elle tient compte des matières qui sont substantiellement différentes de celles
+comprises dans le cadre de la formation suivie par l'avocat-e dans son Etat de
+provenance ainsi que de son expérience professionnelle.
 Epreuve
 
 Art. 45 La commission convoque l'avocat-e à l'épreuve.
 
+7
+
+165.101
 Publicité
 
 Art. 46 L'épreuve d'aptitude n'est pas publique.
@@ -608,14 +586,13 @@ Modalités de
 l'épreuve et
 intendance
 
-Art. 47 Les articles 22 et 26 sont applicables par analogie pour les
-modalités de l'épreuve et l'intendance.
+Art. 47 Les articles 22 et 26 sont applicables par analogie pour les modalités
+de l'épreuve et l'intendance.
 
 Appréciation de
 l'épreuve
 
-Art. 48 L'article 23 est applicable par analogie à l'appréciation de
-l'épreuve.
+Art. 48 L'article 23 est applicable par analogie à l'appréciation de l'épreuve.
 
 Communication
 des résultats
@@ -642,25 +619,14 @@ justifiant qu'il ou elle remplit les conditions légales.
 La requête doit être accompagnée:
 
 a) d'une attestation de l'autorité compétente que l'avocat-e a été inscrit-e
-pendant trois ans au moins au tableau des avocat-e-s pratiquant sous
-leur titre professionnel d'origine;
-b) des justificatifs démontrant que l'avocat-e a exercé une activité effective
-et régulière mais d'une durée inférieure à trois ans en droit suisse.
-
-10
-
-165.101
+pendant trois ans au moins au tableau des avocat-e-s pratiquant sous leur
+titre professionnel d'origine;
+b) des justificatifs démontrant que l'avocat-e a exercé une activité effective et
+régulière mais d'une durée inférieure à trois ans en droit suisse.
 3
 
-L'avocat-e peut être invité-e par le service
-renseignements ou à produire d'autres pièces.
-
-à
-
-fournir
-
-d'autres
-
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
+ou à produire d'autres pièces.
 Transmission
 
 Art. 51 Le service transmet la requête au département, qui statue et, cas
@@ -678,8 +644,8 @@ Art. 53 La commission convoque l'avocat-e à l'entretien.
 
 b) contenu
 
-Art. 54 La commission évalue les compétences professionnelles de
-l'avocat-e conformément à l'article 32 LLCA.
+Art. 54 La commission évalue les compétences professionnelles de l'avocat-e
+conformément à l'article 32 LLCA.
 
 Publicité
 
@@ -689,25 +655,29 @@ Modalités de
 l'épreuve et
 intendance
 
-Art. 56 Les articles 22 et 26 sont applicables par analogie pour les
-modalités de l'entretien et l'intendance.
+Art. 56 Les articles 22 et 26 sont applicables par analogie pour les modalités
+de l'entretien et l'intendance.
 
 Appréciation de
 l'entretien
 
 Art. 57 L'entretien est suffisant ou insuffisant.
 
-Communication du Art. 58 1A la fin de l'entretien, le président ou la présidente de
-résultat
-commission communique à l'avocat-e par écrit le résultat de l'entretien.
+8
 
-la
+165.101
+Communication du Art. 58
+résultat
+
+1
+
+A la fin de l'entretien, le président ou la présidente de la commission
+communique à l'avocat-e par écrit le résultat de l'entretien.
 
 2
 
-Une attestation portant sur le résultat de l'entretien, signée du président ou
-de la présidente et d'un membre de la commission, est transmise au
-service.
+Une attestation portant sur le résultat de l'entretien, signée du président ou de
+la présidente et d'un membre de la commission, est transmise au service.
 3
 
 Une expédition en est remise séance tenante à l'avocat-e.
@@ -716,16 +686,11 @@ CHAPITRE 9
 Assurance responsabilité civile
 Couverture exigée
 
-Art. 59 1Les avocat-e-s inscrit-e-s au registre officiel du barreau
-neuchâtelois, les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou
-de l'AELE inscrit-e-s au tableau public ou prestataires de services doivent
-justifier d'une assurance responsabilité civile professionnelle garantissant la
-réparation des dommages qu'ils sont susceptibles de causer dans l'exercice
-de leur profession.
-
-11
-
-165.101
+Art. 59 1Les avocat-e-s inscrit-e-s au registre officiel du barreau neuchâtelois,
+les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou de l'AELE inscrite-s au tableau public ou prestataires de services doivent justifier d'une
+assurance responsabilité civile professionnelle garantissant la réparation des
+dommages qu'ils sont susceptibles de causer dans l'exercice de leur
+profession.
 2
 
 Le montant minimum de la couverture s'élève à deux millions de francs.
@@ -733,8 +698,8 @@ Le montant minimum de la couverture s'élève à deux millions de francs.
 3
 
 Le contrat d'assurance doit en outre stipuler que l'assureur s'engage à
-informer l'autorité de surveillance en cas de résiliation de l'assurance ou si
-la couverture tombe en dessous du montant minimum exigé.
+informer l'autorité de surveillance en cas de résiliation de l'assurance ou si la
+couverture tombe en dessous du montant minimum exigé.
 
 CHAPITRE 10
 Dispositions finales
@@ -742,10 +707,10 @@ Abrogation du
 droit antérieur
 
 Art. 60 Sont abrogés:
-a) le règlement d'exécution de la loi sur la profession d'avocat (RELAv), du
-23 décembre 19984);
+a) le règlement d'exécution de la loi sur la profession d'avocat (RELAv), du 23
+décembre 19987);
 b) l'arrêté d'exécution provisoire de la loi fédérale sur la libre circulation des
-avocats (loi sur les avocats; LLCA), du 8 juillet 20025).
+avocats (loi sur les avocats; LLCA), du 8 juillet 20028).
 
 Entrée en vigueur
 et publication
@@ -761,20 +726,17 @@ Le présent règlement entre en vigueur le 1er juin 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
+7)
+8)
 
-12
-
-o
-
-FO 1999 N 1
+FO 1999 No 1
 Non publié
+
+9
 
 165.101
 Règlement d'exécution de la loi sur la profession d'avocat ou
 d'avocate (RLAv)
-
 TABLE DES MATIERES
 Article
 
@@ -782,57 +744,38 @@ CHAPITRE 1
 
 Organisation
 
-Département .......................................................................................
-Service ................................................................................................
-Autorité de surveillance .......................................................................
+Département .........................................................................................
+Service ..................................................................................................
+Autorité de surveillance ........................................................................
 
 CHAPITRE 2
 
 Stage
 
-Demande d'autorisation de stage ........................................................
-Retrait de l'autorisation de stage .........................................................
-Début du stage ....................................................................................
-Interruption du stage ............................................................................
+Demande d'autorisation de stage .........................................................
+Retrait de l'autorisation de stage ..........................................................
+Début du stage .....................................................................................
+Interruption du stage .............................................................................
 Places de stage auprès des magistrat-e-s ...........................................
-Stage dans un service public: statut ....................................................
-Formation ............................................................................................
+Stage dans un service public: statut .....................................................
+Formation .............................................................................................
 
 CHAPITRE 3
 
-1
-2
-3
+27
+28
 
-4
-5
-6
-7
-8
-9
+Inscriptions au rôle officiel du barreau
+neuchâtelois
+
+Requête ................................................................................................
+Pièces justificatives: .............................................................................
+a) pour les titulaires d'un brevet d'avocat-e cantonal ...........................
+b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou de
+l'AELE ..............................................................................................
+Décision ................................................................................................
+Inscription et publication .......................................................................
 10
-
-Examen
-
-Commission d'examen ........................................................................
-a) convocation .....................................................................................
-b) secrétariat .......................................................................................
-c) indemnités ......................................................................................
-Organisation ........................................................................................
-a) sessions ..........................................................................................
-b) formalités d'inscription .....................................................................
-c) délai d'inscription ............................................................................
-Forme de l'examen ..............................................................................
-a) généralités ......................................................................................
-b) épreuves écrites .............................................................................
-c) épreuve orale ..................................................................................
-d) plaidoiries .......................................................................................
-Publicité ...............................................................................................
-Directives ............................................................................................
-Appréciation de l'examen ....................................................................
-Communication des résultats ..............................................................
-Péremption ..........................................................................................
-Intendance ..........................................................................................
 
 11
 11
@@ -856,70 +799,88 @@ Intendance .....................................................................
 
 Liste des avocates et des avocats titulaires d'un
 brevet neuchâtelois
-Compétence ........................................................................................
-Inscription ............................................................................................
 
-27
-28
-
-Inscriptions au rôle officiel du barreau
-neuchâtelois
-Requête ...............................................................................................
-
-29
-
-CHAPITRE 4
+Compétence .........................................................................................
+Inscription .............................................................................................
 
 CHAPITRE 5
 
-13
+4
+5
+6
+7
+8
+9
+10
 
-165.101
-Pièces justificatives: ............................................................................
-a) pour les titulaires d'un brevet d'avocat-e cantonal ...........................
-b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou
-de l'AELE ........................................................................................
-Décision ..............................................................................................
-Inscription et publication ......................................................................
-Consultation ........................................................................................
-Inscription au tableau public des avocat-e-s des
-Etats membres de l'UE et de l'AELE
-Requête ...............................................................................................
-Attestation ...........................................................................................
-Compléments ......................................................................................
-Décision ..............................................................................................
-Information ..........................................................................................
-Publication ...........................................................................................
+Examen
 
+Commission d'examen .........................................................................
+a) convocation ......................................................................................
+b) secrétariat ........................................................................................
+c) indemnités .......................................................................................
+Organisation .........................................................................................
+a) sessions ...........................................................................................
+b) formalités d'inscription .....................................................................
+c) délai d'inscription .............................................................................
+Forme de l'examen ...............................................................................
+a) généralités .......................................................................................
+b) épreuves écrites ..............................................................................
+c) épreuve orale ...................................................................................
+d) plaidoiries .........................................................................................
+Publicité ................................................................................................
+Directives ..............................................................................................
+Appréciation de l'examen .....................................................................
+Communication des résultats ...............................................................
+Péremption ...........................................................................................
+Intendance ............................................................................................
+
+CHAPITRE 4
+
+1
+2
+3
+
+29
 30
 30
 31
 32
 33
-34
+
+165.101
+Consultation ..........................................................................................
 
 CHAPITRE 6
 
+Inscription au tableau public des avocat-e-s des
+Etats membres de l'UE et de l'AELE
+
+Requête ................................................................................................
+Attestation .............................................................................................
+Compléments .......................................................................................
+Décision ................................................................................................
+Information ............................................................................................
+Publication ............................................................................................
+
 CHAPITRE 7
 
-35
-36
-37
-38
-39
-40
+50
+51
+52
+53
+53
+54
+55
+56
+57
+58
 
-Epreuve d'aptitude
+Assurance responsabilité civile
 
-Requête ...............................................................................................
-Transmission .......................................................................................
-Commission ........................................................................................
-Contenu de l'épreuve ..........................................................................
-Epreuve ...............................................................................................
-Publicité ...............................................................................................
-Modalités de l'épreuve et intendance ...................................................
-Appréciation de l'épreuve ....................................................................
-Communication des résultats ..............................................................
+Couverture exigée ................................................................................
+
+CHAPITRE 10
 
 41
 42
@@ -933,43 +894,51 @@ Communication des résultats ...................................................
 
 Entretien de vérification des compétences
 professionnelles
-Requête ...............................................................................................
-Transmission .......................................................................................
-Commission ........................................................................................
-Entretien ..............................................................................................
-a) convocation .....................................................................................
-b) contenu ...........................................................................................
-Publicité ...............................................................................................
+
+Requête ................................................................................................
+Transmission ........................................................................................
+Commission ..........................................................................................
+Entretien ...............................................................................................
+a) convocation ......................................................................................
+b) contenu ............................................................................................
+Publicité ................................................................................................
 Modalités de l'épreuve et intendance ...................................................
-Appréciation de l'entretien ...................................................................
-Communication du résultat ..................................................................
-
-50
-51
-52
-53
-53
-54
-55
-56
-57
-58
-
-CHAPITRE 8
+Appréciation de l'entretien ....................................................................
+Communication du résultat ...................................................................
 
 CHAPITRE 9
 
-Assurance responsabilité civile
+35
+36
+37
+38
+39
+40
 
-Couverture exigée ...............................................................................
+Epreuve d'aptitude
+
+Requête ................................................................................................
+Transmission ........................................................................................
+Commission ..........................................................................................
+Contenu de l'épreuve ...........................................................................
+Epreuve ................................................................................................
+Publicité ................................................................................................
+Modalités de l'épreuve et intendance ...................................................
+Appréciation de l'épreuve .....................................................................
+Communication des résultats ...............................................................
+
+CHAPITRE 8
+
+34
 
 59
 
-CHAPITRE 10 Dispositions finales
-Abrogation du droit antérieur ...............................................................
-Entrée en vigueur et publication ..........................................................
+Dispositions finales
 
-14
+Abrogation du droit antérieur ................................................................
+Entrée en vigueur et publication ...........................................................
 
 60
 61
+
+11
