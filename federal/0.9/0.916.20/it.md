@@ -4,957 +4,528 @@ sr: "0.916.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515"
 title: "Convenzione internazionale del 6 dicembre 1951 per la protezione dei vegetali (con all.)"
 lang: "it"
-version: "2005-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20051002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20051002-it-pdf-a.pdf"
+version: "2006-08-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1515_1515_1515/20060824/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1515_1515_1515-20060824-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.916.20
 
-Traduzione
+Traduzione1
 
 Convenzione internazionale
 per la protezione dei vegetali
 Conclusa a Roma il 6 dicembre 1951
 Riveduta a Roma il 28 novembre 1979
-Approvata dall’Assemblea federale il 20 marzo 19961
+Approvata dall’Assemblea federale il 20 marzo 19962
 Ratificata dalla Svizzera con strumento depositato il 26 settembre 1996
 Entrata in vigore per la Svizzera il 26 settembre 1996
-Riveduta a Roma il 18 novembre 19972
-Entrata in vigore della Convenzione riveduta per la Svizzera il 2 ottobre 2005
 
-(Stato 21 maggio 2019)
+(Stato 24 agosto 2006)
 
 Preambolo
-Le Parti contraenti,
-riconoscendo la necessità di una cooperazione internazionale per lottare contro gli
-organismi nocivi ai vegetali e ai prodotti vegetali e contro la loro diffusione internazionale, in particolare la loro introduzione in zone a rischio;
-riconoscendo che le misure fitosanitarie devono essere tecnicamente giustificate e
-trasparenti e che non devono essere applicate in modo da costituire uno strumento di
-discriminazione arbitrario o ingiustificato o un mezzo camuffato di restrizione, in
-particolare al commercio internazionale;
-desiderose di assicurare uno stretto coordinamento delle misure destinate a tal fine;
-aspirando a garantire un quadro per la definizione e l’applicazione di misure fitosanitarie armonizzate e per l’elaborazione delle relative norme internazionali;
-tenendo conto dei principi internazionalmente riconosciuti per la protezione della
-salute dei vegetali, dell’uomo, degli animali e dell’ambiente; e
-prendendo atto degli accordi conclusi a seguito dei negoziati commerciali multilaterali dell’Uruguay Round, di cui fa parte l’Accordo sull’applicazione delle misure
-sanitarie e fitosanitarie,
-hanno convenuto quanto segue:
-
+Le Parti contraenti, riconoscendo l’utilità di una cooperazione internazionale in
+materia di lotta contro i nemici dei vegetali e prodotti vegetali e contro la loro diffusione e specialmente la loro introduzione al di là delle frontiere nazionali, desiderose
+di assicurare uno stretto coordinamento delle misure miranti a questo fine, hanno
+convenuto quanto segue:
 Art. I
 
-Obiettivi e obblighi
+Oggetto e obblighi
 
-(1) Per assicurare un’azione comune ed efficace contro la diffusione e l’introduzione di organismi nocivi ai vegetali e ai prodotti vegetali e per promuovere
-RU 2019 1869
-1
-RU 1997 1514; FF 1995 IV 589
-2
-Il 2 ott. 2005, conformemente all’art. XIII par. 4 della Conv. del 6 dic. 1951 (RU 1997
-1515), è entrata in vigore la Conv. riveduta per tutte le Parti contraenti, indipendentemente dalla data della loro adesione.
-
-1
-
-0.916.20
-
-Produzione agricola
-
-l’adozione di misure di lotta idonee, le Parti contraenti s’impegnano ad adottare le
-misure legislative, tecniche e regolamentari specificate nella presente Convenzione e
-negli accordi complementari adottati dalle Parti contraenti in virtù dell’articolo XVI.
-(2) Ogni Parte contraente è responsabile dell’adempimento, sul proprio territorio, di
-tutti i requisiti prescritti dalla presente Convenzione, senza pregiudicare gli altri
-obblighi assunti in virtù di altre convenzioni internazionali.
-(3) Le responsabilità relative all’adempimento dei requisiti della presente Convenzione sono ripartite tra le organizzazioni aderenti alla FAO e i loro Stati membri che
-sono Parti contraenti, in funzione delle rispettive competenze.
-(4) Secondo le necessità, le disposizioni della presente Convenzione possono
-ugualmente applicarsi, se le Parti contraenti lo giudicano utile, oltre che ai vegetali e
-ai prodotti vegetali, anche ai depositi, agli imballaggi, ai mezzi di trasporto, ai contenitori, al suolo e ad altri organismi, oggetti o materiali di qualsiasi natura suscettibili di contenere o di diffondere organismi nocivi ai vegetali, in particolare quelli
-utilizzati nei trasporti internazionali.
+(1) In vista di assicurare un’azione comune ed efficace contro la diffusione e l’introduzione dei nemici dei vegetali e prodotti vegetali, e in vista di promuovere l’adozione di misure a questo effetto, le Parti contraenti s’impegnano a prendere le misure
+legislative, tecniche e regolamentari specificate nella presente Convenzione e negli
+accordi complementari adottati dalle Parti contraenti in virtù dell’articolo III.
+(2) Ogni Parte contraente s’impegna a vigilare, sul proprio territorio, circa l’applicazione delle misure prescritte dalla presente Convenzione.
 Art. II
 
-Definizioni
+Campo d’applicazione
 
-(1) Ai fini della presente Convenzione, s’intende per:
+(1) Nella presente Convenzione, il termine «vegetali» designa le piante vive e parti
+di piante vive, comprese le sementi, delle quali le Parti contraenti giudicano necessario controllare l’importazione in virtù dell’articolo VI della presente Convenzione
+o certificare lo stato fitosanitario in virtù dell’articolo IV, paragrafo 1, punto a) sottopunto iv), e dell’articolo V della presente Convenzione; il termine «prodotti vegetali» designa i prodotti non lavorati di origine vegetale (comprese le sementi non
+contemplate dalla definizione del termine «vegetali»), come anche i prodotti lavorati
+che, per la loro natura o quella della loro trasformazione, possono costituire un
+rischio di diffusione dei nemici dei vegetali e prodotti vegetali.
 
+RU 1997 1515; FF 1997 IV 589
+1
+Il testo originale francese è pubblicato nell’ediz. franc. della presente Raccolta.
 2
+RU 1997 1514
 
-–
-
-«zona a limitata diffusione di organismi nocivi»: zona – intesa come intero
-Paese, parte di esso oppure insieme o parti di più Paesi – definita dalle autorità competenti, in cui si registra la presenza limitata di un determinato organismo nocivo e soggetta a efficaci misure di sorveglianza, lotta o eradicazione;
-
-–
-
-«Commissione»: commissione per le misure fitosanitarie istituita secondo
-l’articolo XI;
-
-–
-
-«zona a rischio»: zona in cui i fattori ecologici favoriscono l’insediamento di
-un organismo nocivo, la cui presenza in questa zona comporterebbe significative perdite economiche;
-
-–
-
-«insediamento»: affermazione, in un prossimo futuro, di un organismo nocivo in una zona dopo il suo ingresso;
-
-–
-
-«misure fitosanitarie armonizzate»: misure fitosanitarie definite dalle Parti
-contraenti sulla base di norme internazionali;
-
-–
-
-«norme internazionali»: norme internazionali stabilite conformemente
-all’articolo X paragrafi 1 e 2;
-
-–
-
-«introduzione»: ingresso di un organismo nocivo, cui fa seguito il suo insediamento;
-
-–
-
-«organismo nocivo»: ogni specie, ceppo o biotipo di vegetale, di animale o
-di agente patogeno nocivo per i vegetali o per i prodotti vegetali;
-
-–
-
-«analisi del rischio fitosanitario»: processo di valutazione delle prove biologiche o di altri dati scientifici ed economici per determinare se un organismo
-nocivo debba essere regolamentato e per definire l’intensità delle eventuali
-misure fitosanitarie da adottare per combatterlo;
-
-Protezione dei vegetali. Conv. internazionale
+1
 
 0.916.20
 
-–
+Produzione, importazione, esportazione e smercio
 
-«misura fitosanitaria»: qualsiasi legislazione, regolamentazione o metodo
-ufficiale volto a prevenire l’introduzione e/o la diffusione di organismi nocivi;
-
-–
-
-«prodotti vegetali»: prodotti non lavorati di origine vegetale (comprese le
-granaglie) e prodotti lavorati che, per loro natura o in ragione della loro trasformazione, possono costituire un rischio di introduzione o di diffusione di
-organismi nocivi;
-
-–
-
-«vegetali»: piante viventi e parti di piante viventi, comprese le sementi e il
-materiale genetico;
-
-–
-
-«organismo da quarantena»: organismo nocivo di potenziale pericolosità per
-l’economia della zona a rischio, ma non ancora presente nella stessa o presente ma scarsamente diffuso e soggetto alle misure ufficiali di sorveglianza
-e di lotta;
-
-–
-
-«norme regionali»: norme elaborate da un’organizzazione regionale per la
-protezione dei vegetali al fine di fornire un orientamento ai membri
-dell’organizzazione stessa;
-
-–
-
-«articolo regolamentato»: qualsiasi vegetale, prodotto vegetale, deposito,
-imballaggio, mezzo di trasporto, contenitore, suolo nonché qualsiasi altro
-organismo, oggetto o materiale di qualsiasi natura suscettibile di contenere o
-diffondere organismi nocivi e per il quale s’impone l’applicazione di misure
-fitosanitarie, in particolare se utilizzato nel trasporto internazionale;
-
-–
-
-«organismo regolamentato non da quarantena»: organismo nocivo non da
-quarantena la cui presenza nei vegetali destinati alla coltivazione incide
-sull’uso previsto per tali vegetali con conseguenze economiche inaccettabili
-e che è pertanto regolamentato sul territorio della Parte contraente importatrice;
-
-–
-
-«organismo nocivo regolamentato»: organismo nocivo da quarantena o organismo regolamentato nocivo non da quarantena;
-
-–
-
-«segretario» segretario della Commissione nominato secondo l’articolo XII;
-
-–
-
-«tecnicamente giustificato»: giustificato sulla base delle conclusioni di
-un’adeguata analisi del rischio fitosanitario o, all’occorrenza, dopo un’altra
-analisi o valutazione comparabile delle informazioni scientifiche disponibili.
-
-(2) Le definizioni formulate in questo articolo si limitano all’applicazione della
-presente Convenzione; non inficiano le definizioni formulate dalle leggi nazionali o
-da altre prescrizioni delle Parti contraenti.
+(2) Ai fini della presente Convenzione, il termine «nemici» designa tutte le forme di
+vita vegetale o animale, come anche tutti gli agenti patogeni, nocivi o potenzialmente nocivi ai vegetali o ai prodotti vegetali, e l’espressione «nemici presi in considerazione dalla regolamentazione fitosanitaria» designa un nemico che ha un’importanza potenziale per l’economia nazionale del Paese esposto e che non è ancora
+presente in questo Paese, o che vi si trova già ma che non è largamente diffuso ed è
+attivamente combattuto.
+(3) Secondo le necessità, le disposizioni della presente Convenzione possono
+ugualmente applicarsi, se le Parti contraenti lo giudicano utile, ai depositi, mezzi di
+trasporto, contenitori e altri oggetti o materiali di altra natura suscettibili di ospitare
+o di diffondere nemici dei vegetali e prodotti vegetali, in particolare quelli che
+intervengono nei trasporti internazionali.
+(4) La presente Convenzione si applica soprattutto ai nemici dei vegetali presi in
+considerazione dalla regolamentazione fitosanitaria che sono veicolati dagli scambi
+internazionali.
+(5) Le definizioni date in quest’articolo sono limitate all’applicazione della presente
+Convenzione, non inficiano le definizioni date dalle leggi o regolamenti delle Parti
+contraenti.
 Art. III
 
-Rapporto con altri accordi internazionali
+Accordi complementari
 
-La presente Convenzione lascia impregiudicati i diritti e gli obblighi delle Parti
-contraenti derivanti dai pertinenti accordi internazionali.
+(1) Accordi complementari applicabili a regioni particolari, a nemici determinati, a
+vegetali e prodotti vegetali specificati o a certi modi di trasporto internazionale dei
+vegetali e prodotti vegetali, o accordi complementari tendenti in un’altra maniera
+all’applicazione delle disposizioni della presente Convenzione, possono essere elaborati dall’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura
+(denominata di seguito «FAO»), sia su raccomandazione di una Parte contraente, sia
+di sua propria iniziativa, al fine di risolvere, in materia di protezione dei vegetali,
+problemi speciali richiedenti un’attenzione o soluzioni particolari.
+(2) Ogni accordo complementare di questa natura entra in vigore, per ciascuna Parte
+contraente, dopo essere stato accettato conformemente alle disposizioni dell’Atto
+costitutivo della FAO3 e del Regolamento generale dell’Organizzazione.
+Art. IV
+
+Organizzazione nazionale della protezione dei vegetali
+
+(1) Ciascuna Parte contraente s’impegna a prendere le disposizioni necessarie per
+mettere a punto, nel più breve termine, e nella misura delle sue possibilità:
+a)
+
+3
+
+2
+
+un’organizzazione ufficiale della protezione dei vegetali, principalmente
+incaricata:
+i) dell’ispezione dei vegetali sul posto, dei terreni coltivati (compresi i
+campi, le piantagioni, i vivai e le serre) e dei vegetali e prodotti vegetali
+immagazzinati o in corso di trasporto, in particolare nell’intento di
+segnalare l’esistenza, la comparsa e la propagazione dei nemici dei
+vegetali e di lottare contro questi nemici,
+
+RS 0.910.5
+
+Protezione dei vegetali - Conv. internazionale
+
+0.916.20
+
+ii)
+
+dell’ispezione degli invii di vegetali e prodotti vegetali oggetto di
+scambi internazionali e, secondo le necessità, dell’ispezione di altri articoli o prodotti trasportati oggetto di scambi internazionali in condizioni
+tali che essi possono essere occasionalmente i veicoli di nemici dei
+vegetali e prodotti vegetali, dell’ispezione e della sorveglianza di installazioni d’immagazzinamento e di mezzi trasporto di ogni ordine utilizzati negli scambi internazionali, trattandosi di vegetali e prodotti vegetali o altri prodotti, nell’intento di impedire la propagazione dei nemici
+dei vegetali e prodotti vegetali oltre le frontiere nazionali,
+iii) della disinfestazione o della disinfezione degli invii di vegetali e prodotti vegetali oggetto di scambi internazionali, nonché dei contenitori
+(compresi i materiali d’imballaggio o materiali di qualsiasi natura che
+accompagnano i vegetali e prodotti vegetali), delle installazioni d’immagazzinamento e dei mezzi di trasporto di ogni ordine che sono utilizzati,
+iv) del rilascio di certificati concernenti lo stato fitosanitario e la provenienza degli invii di vegetali e prodotti vegetali (designati sotto la
+denominazione di «certificati fitosanitari»);
+b)
+
+la diffusione, sul piano nazionale, di informazioni sui nemici dei vegetali e
+prodotti vegetali e i mezzi di prevenzione e di lotta;
+
+c)
+
+la ricerca e l’indagine nel settore della protezione dei vegetali.
+
+(2) Ciascuna Parte contraente presenta al Direttore generale della FAO un rapporto
+sul campo di attività della sua organizzazione nazionale per la protezione dei vegetali e le modifiche che sono state apportate a questa organizzazione; il Direttore
+generale della FAO comunica questo rapporto a tutte le Parti contraenti.
+Art. V
+
+Certificati fitosanitari
+
+(1) Ciascuna Parte contraente prende le disposizioni necessarie per rilasciare certificati fitosanitari conformi alla regolamentazione sulla protezione dei vegetali in
+vigore presso le altri Parti contraenti e alle prescrizioni seguenti:
+a)
+
+l’ispezione degli invii e il rilascio dei certificati fitosanitari possono essere
+affidati soltanto ad agenti tecnicamente competenti e debitamente autorizzati
+o a persone collocate sotto la loro diretta autorità. Questo personale deve
+disporre delle conoscenze e delle informazioni necessarie e esercitare le sue
+funzioni in condizioni tali che le autorità dei Paesi importatori possano
+accettare i certificati come documenti attendibili;
+
+b)
+
+i certificati per l’esportazione e la riesportazione dei vegetali e prodotti vegetali devono essere redatti conformemente ai modelli riprodotti in allegato
+alla presente Convenzione;
+
+c)
+
+le correzioni o soppressioni non validate renderanno nulli i certificati.
 
 3
 
 0.916.20
 
-Produzione agricola
+Produzione, importazione, esportazione e smercio
 
-Art. IV
-
-Disposizioni generali sulle misure organizzative per la protezione dei
-vegetali nei singoli Stati
-
-(1) Ciascuna Parte contraente s’impegna ad adottare le disposizioni necessarie per
-istituire, nella misura delle sue possibilità, un’organizzazione nazionale ufficiale per
-la protezione dei vegetali, le cui competenze principali sono elencate nel presente
-articolo.
-(2) Le competenze dell’organizzazione nazionale ufficiale per la protezione dei
-vegetali includono:
-a)
-
-il rilascio di certificati relativi alle disposizioni fitosanitarie della Parte contraente importatrice per le partite di vegetali, prodotti vegetali e altri articoli
-regolamentati;
-
-b)
-
-la sorveglianza di vegetali durante la crescita, sia sui terreni coltivati (in particolare campi, colture, vivai, giardini, serre e laboratori) sia sui terreni non
-coltivati nonché la sorveglianza di vegetali e prodotti vegetali immagazzinati
-o in corso di trasporto, in particolare nell’intento di notificare la presenza, la
-comparsa e la diffusione di organismi nocivi e nell’intento di lottare contro
-di essi; ciò include la notifica di cui all’articolo VIII paragrafo 1 lettera a;
-
-c)
-
-l’ispezione delle partite di vegetali e prodotti vegetali oggetto di scambi internazionali e, se del caso, l’ispezione di altri articoli regolamentati con
-l’obiettivo, in particolare, d’impedire l’introduzione e/o la diffusione di organismi nocivi;
-
-d)
-
-la disinfestazione o la disinfezione di partite di vegetali, prodotti vegetali e
-altri articoli regolamentati oggetto di scambi internazionali, per garantire il
-rispetto delle prescrizioni fitosanitarie;
-
-e)
-
-la protezione delle zone a rischio nonché la definizione, il mantenimento e la
-sorveglianza di zone indenni da organismi nocivi o con limitata diffusione
-degli stessi;
-
-f)
-
-lo svolgimento di analisi del rischio fitosanitario;
-
-g)
-
-la garanzia, mediante procedure adeguate, che la sicurezza fitosanitaria delle
-partite dopo il rilascio dei certificati fitosanitari sia mantenuta fino
-all’esportazione, per evitare ogni rischio di modifica della composizione, di
-sostituzione o di reinfestazione;
-
-h)
-
-la formazione e il perfezionamento del personale.
-
-(3) Ciascuna Parte contraente deve, nella misura del possibile, adottare provvedimenti per:
-
-4
-
-a)
-
-la divulgazione, sul proprio territorio, di informazioni sugli organismi nocivi
-regolamentati e sui mezzi di prevenzione e di lotta;
-
-b)
-
-la ricerca e le indagini nel campo della protezione dei vegetali;
-
-c)
-
-l’emanazione di disposizioni fitosanitarie;
-
-d)
-
-l’esecuzione di altri compiti eventualmente necessari per l’attuazione della
-presente Convenzione.
-
-Protezione dei vegetali. Conv. internazionale
-
-0.916.20
-
-(4) Ciascuna Parte contraente presenta al segretario un rapporto sulla propria organizzazione nazionale ufficiale per la protezione dei vegetali e sulle modifiche apportate alla stessa. Su richiesta, una Parte contraente fornisce a un’altra Parte contraente
-un rapporto sulle proprie modalità organizzative per la protezione dei vegetali.
-Art. V
-
-Rilascio di certificati fitosanitari
-
-(1) Ciascuna Parte contraente adotta le disposizioni necessarie per il rilascio di
-certificati fitosanitari con l’obiettivo di garantire che i vegetali, i prodotti vegetali,
-gli altri articoli regolamentati esportati e le partite degli stessi siano conformi a
-quanto previsto dai certificati da rilasciare secondo il paragrafo 2 lettera b.
-(2) Ciascuna Parte contraente adotta le disposizioni necessarie per il rilascio dei
-certificati fitosanitari, conformemente alle seguenti disposizioni:
-a)
-
-l’ispezione delle partite e le altre attività correlate in vista del rilascio dei
-certificati fitosanitari possono essere effettuate esclusivamente dall’organizzazione nazionale ufficiale per la protezione dei vegetali o sotto la sua vigilanza. Il rilascio dei certificati fitosanitari è effettuato da agenti pubblici
-tecnicamente competenti e incaricati dall’organizzazione nazionale ufficiale
-per la protezione dei vegetali di operare per suo conto e sotto il suo controllo; tale personale dispone delle competenze e informazioni necessarie, in
-modo che le autorità delle Parti contraenti importatrici possano riconoscere i
-certificati fitosanitari come documenti attendibili;
-
-b)
-
-i certificati fitosanitari o la loro versione elettronica – se accettata dalla Parte
-contraente importatrice interessata – devono essere redatti conformemente ai
-modelli riprodotti in allegato alla presente Convenzione. I certificati devono
-essere compilati e rilasciati nel rispetto delle pertinenti norme internazionali;
-
-c)
-
-le correzioni o le cancellazioni non validate rendono nulli i certificati.
-
-(3) Ciascuna Parte contraente s’impegna a non esigere, per accompagnare le partite
-di vegetali, prodotti vegetali o altri articoli regolamentati importati dentro il proprio
-territorio, certificati fitosanitari non conformi ai modelli riprodotti in allegato alla
-presente Convenzione. Tutte le dichiarazioni supplementari richieste devono limitarsi a quanto tecnicamente giustificato.
+(2) Ciascuna Parte contraente s’impegna a non esigere, per accompagnare gli invii
+di vegetali o prodotti vegetali importati dentro il proprio territorio, certificati fitosanitari non conformi ai modelli riprodotti in allegato alla presente Convenzione.
+Tutte le dichiarazioni supplementari richieste sono ridotte al minimo.
 Art. VI
-
-Organismi nocivi regolamentati
-
-(1) Le Parti contraenti possono chiedere l’adozione di misure fitosanitarie per gli
-organismi nocivi da quarantena e gli organismi nocivi non da quarantena regolamentati, purché tali misure:
-a)
-
-non siano più restrittive di quelle applicate per gli stessi organismi nocivi, se
-presenti nel territorio della Parte contraente importatrice; e
-
-b)
-
-si limitino a quanto necessario per proteggere i vegetali e/o garantirne l’uso
-previsto e siano tecnicamente giustificate dalla Parte contraente interessata.
-
-(2) Le Parti contraenti non possono chiedere l’applicazione di misure fitosanitarie
-nel commercio internazionale per organismi nocivi non regolamentati.
-
-5
-
-0.916.20
-Art. VII
-
-Produzione agricola
 
 Disposizioni concernenti le importazioni
 
-(1) Al fine d’impedire l’introduzione e/o la diffusione di organismi nocivi regolamentati sul proprio territorio, ciascuna Parte contraente ha il diritto sovrano di regolamentare, in conformità con gli accordi internazionali applicabili, l’importazione di
-vegetali, prodotti vegetali e altri articoli regolamentati e, a questo scopo, può:
+(1) Ciascuna Parte contraente ha piena competenza di regolamentare l’importazione
+dei vegetali e dei prodotti vegetali, al fine di lottare contro l’introduzione dei loro
+nemici sul proprio territorio e, a questo scopo, può:
 a)
 
-prescrivere e adottare misure fitosanitarie per l’importazione di vegetali,
-prodotti vegetali e altri articoli regolamentati, ad esempio ispezioni, divieti
-d’importazione e trattamenti;
+imporre restrizioni o condizioni all’importazione dei vegetali e prodotti
+vegetali;
 
 b)
 
-vietare l’importazione, mettere in quarantena o esigere il trattamento, la distruzione o l’allontanamento dal proprio territorio di vegetali, prodotti vegetali e altri articoli regolamentati, o partite degli stessi, non conformi alle misure fitosanitarie prescritte o adottate in virtù della lettera a del presente
-articolo;
+vietare l’importazione di certi vegetali o prodotti vegetali o di certi lotti di
+vegetali o prodotti vegetali;
 
 c)
 
-vietare o limitare l’introduzione sul proprio territorio di organismi nocivi regolamentati;
+ispezionare o mettere in quarantena determinati invii di vegetali e prodotti
+vegetali;
 
 d)
 
-vietare o limitare l’introduzione sul proprio territorio di antiparassitari biologici e di altri organismi di importanza fitosanitaria ritenuti utili.
+procedere alla disinfezione, alla disinfestazione o alla distruzione o vietare
+l’entrata degli invii di vegetali o prodotti vegetali che non adempiono le
+condizioni previste dalle lettere a) o b) del presente paragrafo, o esigere la
+loro disinfezione, disinfestazione, distruzione o evacuazione dal Paese;
 
-(2) Nell’esercizio del diritto accordatole in virtù del paragrafo 1, al fine di ridurre al
-minimo gli ostacoli al commercio internazionale, ciascuna Parte contraente
-s’impegna a rispettare le seguenti disposizioni:
+e)
 
-6
+specificare i nemici la cui importazione è vietata o limitata perché essi presentano un’importanza economica potenziale per il Paese interessato.
+
+(2) Al fine di intralciare il meno possibile il commercio internazionale, ciascuna
+Parte contraente s’impegna a esercitare la sorveglianza prevista nel paragrafo 1 del
+presente articolo in conformità alle disposizioni seguenti:
+
+4
 
 a)
 
 le Parti contraenti non devono prendere, in virtù della loro regolamentazione
-fitosanitaria, alcuna delle misure menzionate al paragrafo 1 del presente articolo, a meno che esse non rispondano a necessità di ordine fitosanitario e
-siano tecnicamente giustificate;
+sulla protezione dei vegetali, nessuna delle misure menzionate dal paragrafo
+1 del presente articolo, a meno che queste rispondano a necessità di ordine
+fitosanitario;
 
 b)
 
-immediatamente dopo l’adozione di prescrizioni, restrizioni e divieti di ordine fitosanitario, le Parti contraenti pubblicano tali misure e le comunicano a
-tutte le altre Parti contraenti direttamente interessate;
+ciascuna Parte contraente che impone restrizioni o condizioni all’importazione dei vegetali e prodotti vegetali nel proprio territorio deve divulgare le
+citate restrizioni o condizioni e comunicarle immediatamente alla FAO, a
+ogni organizzazione regionale della protezione dei vegetali alla quale la Parte contraente potrebbe appartenere e a tutte le altre Parti contraenti direttamente interessate;
 
 c)
 
-su richiesta, le Parti contraenti comunicano alle altre Parti contraenti i motivi
-di tali prescrizioni, restrizioni e divieti di ordine fitosanitario;
+ciascuna Parte contraente che vieta, conformemente alla propria regolamentazione sulla protezione dei vegetali, l’importazione di vegetali o prodotti
+vegetali deve divulgare la propria decisione motivata e informare immediatamente la FAO, ogni organizzazione regionale della protezione dei vegetali
+alla quale la Parte contraente potrebbe appartenere e tutte le altri Parti contraenti direttamente interessate;
 
 d)
 
 ciascuna Parte contraente che limita i punti di entrata per l’importazione di
-determinati vegetali o prodotti vegetali deve scegliere tali punti in modo da
-non ostacolare inutilmente il commercio internazionale. La Parte contraente
-deve pubblicare un elenco dei punti di entrata e comunicarlo al segretario, a
-tutte le organizzazioni regionali per la protezione dei vegetali di cui essa fa
-parte, a tutte le Parti contraenti che essa ritiene potrebbero essere direttamente interessate e a ogni altra Parte contraente che ne faccia richiesta. La limitazione dei punti di entrata è autorizzata soltanto se i vegetali, i prodotti vegetali o gli altri articoli regolamentati sono accompagnati da certificati
-fitosanitari o sottoposti a un’ispezione o a un trattamento;
+certi vegetali o prodotti vegetali deve scegliere i sopraccitati punti in modo
+da non intralciare senza necessità il commercio internazionale. La Parte con-
 
-e)
-
-l’ispezione, o altra procedura fitosanitaria, richiesta dall’organizzazione per
-la protezione dei vegetali di una Parte contraente per partite di vegetali, prodotti vegetali o altri articoli regolamentati destinati all’importazione deve es-
-
-Protezione dei vegetali. Conv. internazionale
+Protezione dei vegetali - Conv. internazionale
 
 0.916.20
 
-sere effettuata nel più breve termine possibile, tenendo debitamente conto
-della natura deteriorabile dei prodotti in questione;
+traente deve divulgare una lista di questi ultimi e comunicarla alla FAO, a
+ogni organizzazione regionale della protezione dei vegetali alla quale la Parte contraente potrebbe appartenere e a tutte le altri Parti contraenti direttamente interessate. Qualsiasi restrizione di questo ordine è autorizzata soltanto se i vegetali o prodotti vegetali in causa devono essere accompagnati da
+certificati fitosanitari o sottoposti a un’spezione o a un trattamento;
+e)
+
+l’ispezione, attraverso l’organizzazione della protezione dei vegetali di una
+Parte contraente, degli invii di vegetali o prodotti vegetali destinati all’importazione deve essere effettuata nel più breve termine possibile, tenendo
+debitamente conto della natura deteriorabile di questi vegetali o prodotti
+vegetali. Se l’invio commerciale o certificato di vegetali o prodotti vegetali è
+riconosciuto non conforme alle esigenze della legislazione fitosanitaria del
+Paese importatore, l’organizzazione della protezione dei vegetali del Paese
+importatore deve controllare che l’organizzazione della protezione dei vegetali del Paese esportatore ne sia debitamente informata. Se l’invio è deperito
+totalmente o in parte, un verbale ufficiale deve essere trasmesso senza proroga all’organizzazione della protezione dei vegetali del Paese esportatore;
+
 f)
 
-le Parti contraenti importatrici comunicano il più presto possibile alla Parte
-contraente esportatrice interessata o, se del caso, alla Parte contraente riesportatrice interessata, i casi significativi di non conformità con i certificati
-fitosanitari. La Parte contraente esportatrice o, se del caso, la Parte contraente riesportatrice interessata, deve effettuare le opportune verifiche e, su richiesta, comunicare i risultati delle stesse alla Parte contraente importatrice
-interessata;
+le Parti contraenti devono fare in modo di ridurre al minimo, nella misura in
+cui la loro propria produzione non sia minacciata, le loro esigenze in materia
+di certificazione, soprattutto quando si tratta dei vegetali o prodotti vegetali
+non destinati alla piantagione come cereali, frutti, legumi e fiori recisi;
 
 g)
 
-le Parti contraenti adottano esclusivamente misure fitosanitarie che sono tecnicamente giustificate e commisurate al rischio fitosanitario in questione,
-che rappresentano la restrizione meno limitante possibile e che comportano i
-minori ostacoli possibili alla circolazione internazionale di persone, merci e
-mezzi di trasporto;
+le Parti contraenti possono prendere disposizioni per importare, al fine della
+ricerca scientifica o al fine educativo, vegetali o prodotti vegetali e campioni
+dei loro nemici, prendendo le precauzioni necessarie. Le precauzioni necessarie devono anche essere prese per introdurre agenti di lotta biologica e
+organismi ritenuti utili.
 
-h)
+(3) Le disposizioni del presente articolo non sono applicabili al transito attraverso il
+territorio delle Parti contraenti, a meno che queste misure non siano necessarie alla
+protezione dei loro vegetali.
+(4) La FAO comunica a intervalli frequenti a tutte le Parti contraenti e alle organizzazioni regionali della protezione dei vegetali le informazioni che ha ricevuto (in
+applicazione dei par. 2 b), 2 c) e 2 d) del presente articolo) sulle restrizioni, condizioni e sui divieti all’importazione.
+Art. VII
 
-qualora la situazione cambi o emergano nuovi fatti, le Parti contraenti devono assicurarsi che le misure fitosanitarie siano immediatamente modificate o
-revocate se si rivela inutile mantenerle;
+Collaborazione Internazionale
+
+Le Parti contraenti collaborano nella misura del possibile alla realizzazione degli
+obiettivi della presente Convenzione, in particolare nella maniera seguente:
+a)
+
+ciascuna Parte contraente si impegna a collaborare con la FAO all’istituzione
+di un servizio mondiale di informazione sui nemici dei vegetali, utilizzando
+pienamente le possibilità e i servizi offerti a questo fine dalle organizzazioni
+esistenti, e, dopo la sua istituzione, a fornire periodicamente alla FAO le
+informazioni così di seguito specificate alle Parti contraenti:
+
+5
+
+0.916.20
+
+Produzione, importazione, esportazione e smercio
 
 i)
 
-nella misura del possibile, le Parti contraenti stilano e aggiornano gli elenchi
-degli organismi nocivi regolamentati, utilizzando le denominazioni scientifiche e li mettono a disposizione del segretario, delle organizzazioni regionali
-per la protezione dei vegetali di cui fanno parte e, su richiesta, delle altre
-Parti contraenti;
+rapporti concernenti l’esistenza, la comparsa e la propagazione sul proprio territorio dei nemici dei vegetali o prodotti vegetali che sono
+importanti dal punto di vista economico e che possono presentare un
+pericolo immediato o potenziale,
+informazioni sui loro metodi di lotta che si sono rivelati efficaci contro i
+nemici dei vegetali e prodotti vegetali;
 
-j)
+ii)
+b)
 
-nella misura del possibile, le Parti contraenti sorvegliano gli organismi nocivi e istituiscono e gestiscono un adeguato sistema d’informazione sulla situazione degli organismi nocivi per contribuire a una categorizzazione degli
-stessi e alla definizione di opportune misure fitosanitarie. Su richiesta, tali
-informazioni sono messe a disposizione delle Parti contraenti.
+ciascuna Parte contraente s’impegna, nella misura del possibile, a partecipare
+a ogni campagna speciale contro alcuni nemici distruttori che possono
+minacciare seriamente i raccolti e la cui gravità esige un’azione internazionale.
 
-(3) Una Parte contraente può applicare le misure elencate nel presente articolo agli
-organismi nocivi che potrebbero non essere in grado di insediarsi sul suo territorio
-ma che, se introdottivi, provocherebbero danni economici. Le misure adottate per
-lottare contro gli organismi nocivi in questione devono essere tecnicamente giustificate.
-(4) Le Parti contraenti possono applicare le disposizioni del presente articolo alle
-partite in transito sul loro territorio solo se siffatte misure sono tecnicamente giustificate e necessarie per prevenire l’introduzione e/o la diffusione di organismi nocivi.
-(5) Il presente articolo non impedisce alle Parti contraenti importatrici di prendere
-misure speciali, applicando le debite precauzioni, in materia di importazione a fini di
-ricerca scientifica, formazione o di altro uso specifico di vegetali, prodotti vegetali e
-altri articoli regolamentati e di organismi nocivi per i vegetali.
-(6) Il presente articolo non impedisce alle Parti contraenti di prendere adeguate
-misure di emergenza a seguito dell’individuazione di organismi nocivi che costituiscono un rischio potenziale per il loro territorio o a seguito di una notifica in tal
-senso. Le misure in questione devono essere valutate quanto prima, per garantire che
-il loro mantenimento sia giustificato. Le misure adottate devono essere immediata7
-
-0.916.20
-
-Produzione agricola
-
-mente comunicate alle Parti contraenti interessate, al segretario e a tutte le organizzazioni regionali per la protezione dei vegetali di cui la Parte contraente è membro.
 Art. VIII
 
-Collaborazione internazionale
+Organizzazioni regionali di protezione dei vegetali
 
-(1) Le Parti contraenti collaborano, nella misura del possibile, alla realizzazione
-degli obiettivi della presente Convenzione, in particolare:
-a)
-
-collaborano allo scambio di informazioni sugli organismi nocivi dei vegetali,
-in particolare notificando la presenza, la comparsa o la diffusione di organismi nocivi che possono costituire un rischio diretto o potenziale, conformemente alle procedure eventualmente decise dalla Commissione;
-
-b)
-
-partecipano, nella misura del possibile, a campagne speciali di lotta agli organismi nocivi che minacciano seriamente i raccolti e la cui gravità esige
-misure internazionali d’emergenza;
-
-c)
-
-collaborano, nella misura del possibile, a preparare informazioni di contenuto tecnico e biologico necessarie per l’analisi del rischio fitosanitario.
-
-(2) Ciascuna Parte contraente designa un referente per lo scambio di informazioni
-inerenti all’attuazione della presente Convenzione.
+(1) Le Parti contraenti si impegnano a collaborare per istituire, nelle regioni appropriate, organizzazioni regionali per la protezione dei vegetali.
+(2) Queste organizzazioni esercitano un ruolo di coordinamento nelle regioni di loro
+competenza, prendendo parte a differenti attività per raggiungere gli obiettivi della
+presente Convenzione e, all’occorrenza, radunano e diffondono le informazioni.
 Art. IX
 
-Organizzazioni regionali per la protezione dei vegetali
+Regolamento delle controversie
 
-(1) Le Parti contraenti s’impegnano a collaborare per istituire, nelle zone appropriate, organizzazioni regionali per la protezione dei vegetali.
-(2) Le organizzazioni regionali per la protezione dei vegetali assumono un ruolo di
-coordinamento nelle zone di loro competenza, partecipano a diverse misure per
-realizzare gli obiettivi della presente Convenzione e, all’occorrenza, raccolgono e
-diffondono informazioni.
-(3) Le organizzazioni regionali per la protezione dei vegetali cooperano con il
-segretario alla realizzazione degli obiettivi della Convenzione e, se del caso, cooperano con il segretario e la Commissione all’elaborazione di norme internazionali.
-(4) Il segretario organizza periodicamente consultazioni tecniche con i rappresentanti delle organizzazioni regionali per la protezione dei vegetali al fine di:
-a)
+(1) In caso di contestazione sull’interpretazione o l’applicazione della presente Convenzione, o se una Parte contraente considera che un’azione intrapresa dall’altra
+Parte contraente sia incompatibile con gli obblighi imposti a quest’ultima dagli articoli V e VI della presente Convenzione, particolarmente per quanto concerne i
+motivi di un divieto o di una restrizione all’importazione di vegetali o di prodotti
+vegetali provenienti dal proprio territorio, il governo o i governi interessati possono
+domandare al Direttore generale della FAO di designare un Comitato incaricato di
+esaminare la controversia.
+(2) Il Direttore generale della FAO, consultando i governi interessati, designa un
+Comitato di esperti che comprende i rappresentanti di detti governi. Questo Comitato esamina la controversia tenendo conto di tutti i documenti e degli elementi probatori utili presentati dai governi interessati. Il Comitato sottopone un rapporto al
+Direttore generale della FAO, che lo comunica ai governi interessati e ai governi
+delle altre Parti contraenti.
+(3) Pur non riconoscendo un carattere obbligatorio alle raccomandazioni del Comitato, le Parti contraenti convengono di prenderle come base di tutti i nuovi esami,
+effettuati dai governi interessati, della questione che è all’origine della controversia.
+(4) I governi interessati si assumono una parte uguale delle spese del mandato affidato a esperti.
 
-promuovere la definizione e l’applicazione di pertinenti norme internazionali
-per le misure fitosanitarie; e
+6
 
-b)
-
-promuovere la cooperazione interregionale per favorire l’adozione di misure
-fitosanitarie armonizzate al fine di lottare contro gli organismi nocivi e impedire la loro introduzione e/o diffusione.
+Protezione dei vegetali - Conv. internazionale
 
 Art. X
 
-Norme
+0.916.20
 
-(1) Le Parti contraenti s’impegnano a cooperare all’elaborazione di norme internazionali conformemente alle procedure adottate dalla Commissione.
-(2) Le norme internazionali sono adottate dalla Commissione.
+Sostituzione di accordi anteriori
 
-8
+La presente Convenzione mette fine e si sostituisce, nelle relazioni tra le Parti contraenti, alla Convenzione internazionale sulle misure contro la fillossera del 3 novembre 18814, alla Convenzione addizionale di Berna del 15 aprile 18895 e alla
+Convenzione internazionale di Roma del 16 aprile 19296 sulla protezione dei vegetali.
+Art. XI
 
-Protezione dei vegetali. Conv. internazionale
+Applicazione territoriale
+
+(1) Ciascuno Stato può, alla data della ratifica o dell’adesione, o in ogni momento
+dopo questa data, comunicare al Direttore generale della FAO una dichiarazione che
+indichi che la presente Convenzione è applicabile a tutti o parte dei territori di cui
+assicura la rappresentanza sul piano internazionale. Questa decisione entra in vigore
+trenta giorni dopo il recepimento da parte del Direttore generale della dichiarazione
+in cui sono specificati detti territori.
+(2) Ciascuno Stato che ha trasmesso al Direttore generale della FAO una dichiarazione, conformemente al paragrafo 1 del presente articolo, può in ogni momento
+comunicare una nuova dichiarazione che modifica la portata della dichiarazione
+precedente, o che mette fine all’applicazione delle disposizioni della presente Convenzione in qualsiasi territorio. Questa dichiarazione entra in vigore trenta giorni
+dopo la data di recepimento da parte del Direttore generale.
+(3) Il Direttore generale della FAO informa tutti gli Stati firmatari o aderenti circa le
+dichiarazioni che ha ricevuto in applicazione del presente articolo.
+Art. XII
+
+Ratifica e adesione
+
+(1) La presente Convenzione è aperta alla firma di tutti gli Stati sino al primo maggio 1952, e sarà ratificata il più presto possibile. Gli strumenti di ratifica saranno
+depositati presso il Direttore generale della FAO che avviserà ciascuno Stato firmatario della data di questo deposito.
+(2) Gli Stati che non hanno firmato la presente Convenzione sono ammessi ad aderirvi non appena quest’ultima sarà entrata in vigore conformemente all’articolo XIV.
+L’adesione si effettua tramite il deposito di uno strumento di adesione presso il
+Direttore generale della FAO, il quale ne informa ognuno degli Stati firmatari e aderenti.
+Art. XIII
+
+Emendamenti
+
+(1) Ogni proposta di emendamento alla presente Convenzione introdotta da una
+Parte contraente deve essere comunicata al Direttore generale della FAO.
+(2) Ogni proposta di emendamento introdotta da una Parte contraente e ricevuta dal
+Direttore generale della FAO deve essere sottoposta per approvazione alla Confe4
+5
+6
+
+[CS 6 228. RU 1954 207]
+[CS 11 338. RU 1954 207]
+[CS 4 713. RU 1984 679 art. 16]
+
+7
 
 0.916.20
 
-(3) Le norme regionali devono essere coerenti con i principi della presente Convenzione; possono essere presentate alla Commissione, che valuta la possibilità di
-trasformarle in norme internazionali per le misure fitosanitarie qualora la loro applicabilità sia più vasta.
-(4) Nello svolgere le attività legate alla presente Convenzione, le Parti contraenti
-devono tenere conto, all’occorrenza, delle norme internazionali.
-Art. XI
+Produzione, importazione, esportazione e smercio
 
-Commissione per le misure fitosanitarie
+renza della FAO, riunita in sessione ordinaria o speciale. Se l’emendamento implica
+importanti modifiche d’ordine tecnico o impone nuovi obblighi alle Parti contraenti,
+è studiato da un Comitato consultivo di esperti convocato dalla FAO prima della
+Conferenza.
+(3) Ogni proposta di emendamento è notificata alle Parti contraenti dal Direttore
+generale della FAO, al più tardi alla data dell’invio dell’ordine del giorno della sessione della Conferenza in cui deve essere esaminata questa proposta.
+(4) Ogni proposta di emendamento deve essere adottata dalla Conferenza della FAO
+ed entra in vigore a partire dal trentesimo giorno che segue la sua accettazione da
+parte dei due terzi delle Parti contraenti. Tuttavia, gli emendamenti che implicano
+nuovi obblighi a carico delle Parti contraenti entrano in vigore, per ogni Parte contraente, soltanto dopo essere stati accettati da essa e a partire dal trentesimo giorno
+che segue questa accettazione.
+(5) Gli strumenti di accettazione degli emendamenti che implicano nuovi obblighi
+devono essere depositati presso il Direttore generale della FAO, che informa tutte le
+Parti contraenti del recepimento di detti strumenti e dell’entrata in vigore degli
+emendamenti suddetti.
+Art. XIV
 
-(1) Le Parti contraenti s’impegnano a istituire la Commissione per le misure fitosanitarie nel quadro dell’Organizzazione delle Nazioni Unite per l’alimentazione e
-l’agricoltura (FAO).
-(2) Nell’adempimento dei propri compiti, la Commissione deve promuovere la
-piena realizzazione degli obiettivi della Convenzione e, in particolare:
-a)
+Entrata in vigore
 
-analizzare la situazione fitosanitaria mondiale e la necessità d’intervenire per
-lottare contro la diffusione degli organismi nocivi a livello internazionale e
-la loro introduzione nelle zone a rischio;
+La presente Convenzione entrerà in vigore tra le Parti allorché tre Stati firmatari
+l’avranno ratificata. Essa entrerà in vigore per gli altri Stati alla data di deposito del
+loro strumento di ratifica o di adesione.
+Art. XV
 
-b)
+Denuncia
 
-definire e verificare periodicamente le disposizioni e le procedure istituzionali necessarie per l’elaborazione e l’adozione di norme internazionali nonché varare tali norme;
+(1) Ciascuna delle Parti contraenti può in ogni momento far sapere che denuncia la
+presente Convenzione tramite notifica indirizzata al Direttore generale della FAO. Il
+Direttore generale della FAO informerà immediatamente tutti gli Stati firmatari o
+aderenti.
+(2) La denuncia produrrà i suoi effetti solo un anno dopo la data di recepimento
+della notifica da parte del Direttore generale della FAO.
 
-c)
+8
 
-definire regole e procedure per la risoluzione delle controversie conformemente all’articolo XIII;
+Protezione dei vegetali - Conv. internazionale
 
-d)
+0.916.20
+Allegato
 
-istituire gli organi sussidiari che ritiene necessari al corretto adempimento
-dei suoi compiti;
+Modello di certificato fitosanitario
+Organizzazione della protezione dei vegetali
+N. ..................................................
+di: ..................................................................................................................................................
+A: Organizzazione(i) della protezione dei vegetali
+di: ..................................................................................................................................................
+Descrizione dell’invio
+Nome e indirizzo del mittente ......................................................................................................
+Nome e indirizzo dichiarati del destinatario .................................................................................
+Numero e natura dei colli .............................................................................................................
+Marchi dei colli .............................................................................................................................
+Luogo d’origine ............................................................................................................................
+Mezzo di trasporto dichiarato .......................................................................................................
+Punto d’entrata dichiarato .............................................................................................................
+Denominazione del prodotto e quantità dichiarata .......................................................................
+Si certifica che i vegetali o i prodotti vegetali sopra descritti sono stati ispezionati secondo procedure appropriate e considerati esenti da nemici contemplati dalla regolamentazione fitosanitaria e praticamente esenti da altri nemici pericolosi, e sono giudicati conformi alla regolamentazione fitosanitaria vigente nel Paese importatore
+Trattamento di disinfestazione e/o disinfezione
+Data .............................................. Trattamento .......................................................................
+Prodotto chimico (sostanza attiva) ................................................................................................
+Durata e temperatura ....................................................................................................................
+Concentrazione .............................................................................................................................
+Informazioni supplementari ..........................................................................................................
+.......................................................................................................................................................
+Dichiarazione supplementare .......................................................................................................
+Luogo di rilascio ................................. Nome del funzionario autorizzato ................................
+Timbro dell’Organizzazione
+Data ..............................................................................
+Firma ............................................................................
+Il presente certificato non comporta nessuna responsabilità finanziaria per ................................
+(nome dell’organizzazione della protezione dei vegetali), né per i suoi funzionari o rappresentanti*.
+* Clausola facoltativa
 
-e)
-
-emanare le linee guida per il riconoscimento delle organizzazioni regionali
-per la protezione dei vegetali;
-
-f)
-
-cooperare con altre organizzazioni internazionali competenti nei settori disciplinati dalla presente Convenzione;
-
-g)
-
-emanare le raccomandazioni necessarie all’attuazione della presente Convenzione; e
-
-h)
-
-adempiere tutti gli altri compiti necessari alla realizzazione degli obiettivi
-della presente Convenzione.
-
-(3) Tutte le Parti contraenti possono essere membri della Commissione.
-(4) Alle sessioni della Commissione, ciascuna Parte contraente può essere rappresentata da un delegato, che può essere accompagnato da un supplente nonché da
-esperti e consulenti. I supplenti, gli esperti e i consulenti possono partecipare alle
-deliberazioni della Commissione, ma non hanno diritto di voto, salvo nel caso in cui
-il supplente sia debitamente autorizzato a sostituire il delegato.
-(5) Le Parti contraenti si adoperano per giungere a un accordo consensuale su tutti
-gli aspetti in discussione. Qualora tutti gli sforzi in tal senso siano stati infruttuosi, la
-decisione è presa, in ultima istanza, a maggioranza di due terzi delle Parti contraenti
-presenti e votanti.
 9
 
 0.916.20
 
-Produzione agricola
-
-(6) Un’organizzazione membro della FAO che sia Parte contraente e gli Stati membri di tale organizzazione che siano a loro volta Parti contraenti esercitano i diritti e
-adempiono agli obblighi legati alla loro qualità di membro conformemente, mutatis
-mutandis, all’atto costitutivo e al regolamento generale della FAO.
-(7) La Commissione può, all’occorrenza, adottare e modificare il proprio regolamento interno, che deve essere tuttavia compatibile con le disposizioni della presente Convenzione o con l’atto costitutivo della FAO.
-(8) Il presidente della Commissione convoca con cadenza annuale una sessione
-ordinaria della stessa.
-(9) Le sessioni straordinarie della Commissione sono convocate dal presidente su
-richiesta di almeno un terzo dei membri.
-(10) La Commissione elegge un presidente e non più di due vicepresidenti il cui
-mandato dura due anni.
-Art. XII
-
-Segreteria
-
-(1) Il segretario della Commissione è nominato dal Direttore generale della FAO.
-(2) All’occorrenza, il segretario è assistito dal personale della segreteria.
-(3) Il segretario è responsabile dell’attuazione delle politiche e delle attività della
-Commissione e dello svolgimento di tutti gli altri compiti conferitigli dalla presente
-Convenzione; egli fa rapporto alla Commissione.
-(4) Il segretario comunica:
-a)
-
-a tutte le Parti contraenti, le norme internazionali entro sessanta giorni dalla
-loro adozione;
-
-b)
-
-a tutte le Parti contraenti, gli elenchi dei punti di entrata di cui all’articolo
-VII paragrafo 2 lettera d, comunicati dalle Parti contraenti;
-
-c)
-
-a tutte le Parti contraenti e alle organizzazioni regionali per la protezione dei
-vegetali, l’elenco degli organismi nocivi regolamentati la cui importazione è
-vietata o che sono menzionati all’articolo VII paragrafo 2 lettera i;
-
-d)
-
-le informazioni ricevute dalle Parti contraenti in materia di prescrizioni, restrizioni e divieti di ordine fitosanitario di cui all’articolo VII paragrafo 2
-lettera b nonché i rapporti delle organizzazioni nazionali ufficiali per la protezione dei vegetali di cui all’articolo IV paragrafo 4.
-
-(5) Il segretario fornisce le traduzioni nelle lingue ufficiali della FAO delle norme
-internazionali e dei documenti destinati alle sessioni della Commissione.
-(6) Il segretario collabora con le organizzazioni regionali per la protezione dei
-vegetali al fine di realizzare gli obiettivi della presente Convenzione.
-Art. XIII
-
-Risoluzione delle controversie
-
-(1) In caso di contestazione sull’interpretazione o sull’applicazione della presente
-Convenzione, o qualora una Parte contraente consideri che un’azione intrapresa da
-un’altra Parte contraente sia incompatibile con gli obblighi che incombono a
-10
-
-Protezione dei vegetali. Conv. internazionale
-
-0.916.20
-
-quest’ultima in virtù degli articoli V e VII della presente Convenzione, in particolare
-per quanto concerne i motivi di un divieto o di una restrizione all’importazione di
-vegetali, di prodotti vegetali o di altri articoli regolamentati provenienti dal suo
-territorio, le Parti contraenti coinvolte si consultano il prima possibile al fine di
-risolvere la controversia.
-(2) Se la controversia non può essere risolta secondo le modalità di cui al paragrafo
-1, la o le Parti contraenti coinvolte possono chiedere al Direttore generale della FAO
-di nominare un Comitato di esperti incaricato di esaminare la controversia secondo
-le regole e le procedure che la Commissione riterrà necessario definire.
-(3) Fanno parte del Comitato di cui al paragrafo 2 i rappresentanti designati da
-ciascuna Parte contraente interessata. Il Comitato esamina la controversia tenendo
-conto di tutti i documenti e gli elementi probatori presentati dalle Parti contraenti
-interessate. Esso redige un rapporto sugli aspetti tecnici della controversia allo scopo
-di pervenire a una sua risoluzione. La redazione del rapporto e la sua approvazione
-devono essere conformi alle regole e alle procedure definite dalla Commissione; il
-Direttore generale trasmette il rapporto alle Parti contraenti interessate. Su richiesta,
-il rapporto può essere trasmesso anche all’organo competente dell’organizzazione
-internazionale responsabile per la risoluzione delle controversie commerciali.
-(4) Pur non riconoscendo un carattere vincolante alle raccomandazioni del Comitato, le Parti contraenti convengono di adottarle come base di tutti i nuovi esami,
-effettuati dalle Parti contraenti interessate, della questione all’origine della controversia.
-(5) Le Parti contraenti interessate si ripartiscono equamente le spese per gli esperti.
-(6) Le disposizioni del presente articolo sono complementari alle procedure di
-risoluzione delle controversie previste da altri accordi internazionali sugli scambi
-commerciali e non costituiscono una deroga alle stesse.
-Art. XIV
-
-Sostituzione di accordi precedenti
-
-Nelle relazioni tra le Parti contraenti, la presente Convenzione mette fine e sostituisce la Convenzione internazionale del 3 novembre 18813 sulle misure da prendersi
-contro la fillossera, la Convenzione addizionale di Berna del 15 aprile 18894 e la
-Convenzione internazionale di Roma del 16 aprile 1929 sulla protezione dei vegetali.
-Art. XV
-
-Applicazione territoriale
-
-(1) Ciascuna Parte contraente può, alla data della ratifica o dell’adesione, o in ogni
-momento successivo a tale data, trasmettere al Direttore generale della FAO una
-dichiarazione in cui comunica che la presente Convenzione è applicabile a tutti o
-parte dei territori di cui assicura la rappresentanza sul piano internazionale. La
-Convenzione entra in vigore trenta giorni dopo il recepimento da parte del Direttore
-generale della dichiarazione in cui sono specificati detti territori.
-3
-4
-
-[CS 14 188; RU 1954 207]
-[CS 14 190; RU 1954 207]
-
-11
-
-0.916.20
-
-Produzione agricola
-
-(2) In qualsiasi momento, ciascuna Parte contraente che ha trasmesso al Direttore
-generale della FAO una dichiarazione conformemente al paragrafo 1 del presente
-articolo, può trasmettere un’altra dichiarazione che modifica la portata di una dichiarazione precedente o che pone fine all’applicazione delle disposizioni della presente
-Convenzione su qualsiasi territorio. Le modifiche o la revoca dell’applicabilità in
-questione entrano in vigore trenta giorni dopo la data di recepimento della dichiarazione da parte del Direttore generale.
-(3) Il Direttore generale della FAO informa tutte le Parti contraenti in merito a ogni
-dichiarazione ricevuta in applicazione del presente articolo.
-Art. XVI
-
-Accordi complementari
-
-(1) Al fine di affrontare problemi specifici di protezione dei vegetali che richiedono
-un’attenzione o misure particolari, le Parti contraenti possono stipulare accordi
-complementari. Tali accordi possono applicarsi a zone, a organismi nocivi, a vegetali e prodotti vegetali, nonché a modalità specifiche di trasporto internazionale di
-vegetali e prodotti vegetali o altrimenti integrare le disposizioni della presente Convenzione.
-(2) Un accordo complementare entra in vigore per ciascuna Parte contraente interessata dopo l’accettazione dello stesso conformemente alle disposizioni
-dell’accordo complementare in questione.
-(3) Gli accordi complementari promuovono gli obiettivi della presente Convenzione
-e sono conformi ai principi e alle disposizioni della stessa, come pure ai principi di
-trasparenza e non discriminazione; non devono inoltre contenere restrizioni dissimulate, in particolare per quanto concerne il commercio internazionale.
-Art. XVII
-
-Ratifica e adesione
-
-(1) La presente Convenzione è aperta alla firma di tutti gli Stati sino al 1° maggio
-1952 e sarà ratificata il più presto possibile. Gli strumenti di ratifica saranno depositati presso il Direttore generale della FAO, che comunica a ciascuno Stato firmatario
-la data del deposito.
-(2) Gli Stati non firmatari e le organizzazioni aderenti alla FAO possono aderire alla
-presente Convenzione non appena quest’ultima sarà entrata in vigore conformemente all’articolo XXII. L’adesione si effettua tramite il deposito di uno strumento di
-adesione presso il Direttore generale della FAO, che ne informa tutte le Parti contraenti.
-(3) Quando un’organizzazione aderente alla FAO diviene Parte contraente della
-presente Convenzione, conformemente all’articolo II paragrafo 7 dell’atto costitutivo della FAO, deve notificare all’atto della sua adesione le eventuali modifiche o gli
-eventuali chiarimenti della sua dichiarazione di competenza presentata secondo
-l’articolo II paragrafo 5 dell’atto costitutivo della FAO, qualora ciò risulti necessario
-ai fini dell’accettazione della presente Convenzione. Ciascuna Parte contraente della
-presente Convenzione può chiedere in qualsiasi momento a un’organizzazione
-aderente alla FAO che sia Parte contraente della presente Convenzione di comunicare chi, tra l’organizzazione aderente e i suoi Stati membri, è competente
-12
-
-Protezione dei vegetali. Conv. internazionale
-
-0.916.20
-
-dell’attuazione degli ambiti disciplinati dalla presente Convenzione. L’organizzazione aderente fornisce tali informazioni entro un termine ragionevole.
-Art. XVIII
-
-Parti non contraenti
-
-Le Parti contraenti incoraggiano tutti gli Stati o tutte le organizzazioni aderenti alla
-FAO che non sono Parti contraenti della presente Convenzione ad accettare la stessa
-e incoraggiano tutte le parti non contraenti ad applicare misure fitosanitarie compatibili con le disposizioni della presente Convenzione e con tutte le norme internazionali adottate in virtù della stessa.
-Art. XIX
-
-Lingue
-
-(1) Le lingue facenti fede per la presente Convenzione sono tutte le lingue ufficiali
-della FAO.
-(2) Nessuna disposizione della presente Convenzione impone a una Parte contraente
-di fornire e pubblicare documenti, o di fornire copie degli stessi, in una lingua diversa da quella o da quelle della Parte contraente, fatta eccezione per i documenti
-indicati al paragrafo 3.
-(3) I seguenti documenti sono redatti in almeno una delle lingue ufficiali della FAO:
-a)
-
-le informazioni comunicate in conformità dell’articolo IV paragrafo 4;
-
-b)
-
-le note di accompagnamento che forniscono indicazioni bibliografiche relative a documenti trasmessi conformemente all’articolo VII paragrafo 2 lettera b;
-
-c)
-
-le informazioni trasmesse conformemente all’articolo VII paragrafo 2 lettere
-b, d, i e j;
-
-d)
-
-le note che forniscono indicazioni bibliografiche e una breve sintesi dei documenti inerenti alle informazioni trasmesse secondo l’articolo VIII paragrafo 1 lettera a;
-
-e)
-
-le richieste di informazioni indirizzate ai punti di contatto e le risposte pertinenti, esclusi gli allegati;
-
-f)
-
-qualsiasi documento messo a disposizione dalle Parti contraenti per le sessioni della Commissione.
-
-Art. XX
-
-Assistenza tecnica
-
-Al fine di agevolare l’applicazione della presente Convenzione, le Parti contraenti
-s’impegnano a promuovere la fornitura di assistenza tecnica alle altre Parti contraenti, in particolare a quelle di Paesi in sviluppo, mediante aiuti bilaterali o con il supporto delle competenti organizzazioni internazionali.
-Art. XXI
-
-Emendamenti
-
-(1) Ogni proposta di emendamento alla presente Convenzione presentata da una
-Parte contraente deve essere comunicata al Direttore generale della FAO.
-13
-
-0.916.20
-
-Produzione agricola
-
-(2) Ogni proposta di emendamento alla presente Convenzione presentata da una
-Parte contraente al Direttore generale della FAO deve essere sottoposta all’approvazione della Commissione, riunita in sessione ordinaria o straordinaria. Se l’emendamento implica importanti modifiche di ordine tecnico o impone nuovi obblighi alle
-Parti contraenti, esso deve essere sottoposto alla verifica di un comitato consultivo di
-esperti convocato dalla FAO prima della sessione della Commissione.
-(3) Ogni proposta di emendamento alla presente Convenzione, ad eccezione di
-quelle riguardanti l’allegato, è notificata alle Parti contraenti dal Direttore generale
-della FAO, al più tardi alla data dell’invio dell’ordine del giorno della sessione della
-Commissione in cui deve essere esaminata questa proposta.
-(4) Ogni proposta di emendamento alla presente Convenzione richiede
-l’approvazione della Commissione ed entra in vigore a decorrere dal trentesimo
-giorno successivo alla sua accettazione da parte dei due terzi delle Parti contraenti.
-Ai fini del presente articolo, uno strumento depositato da un’organizzazione aderente alla FAO non è considerato come addizionale rispetto a quelli depositati dagli
-Stati membri dell’organizzazione stessa.
-(5) Per ciascuna Parte contraente, tuttavia, gli emendamenti che implicano nuovi
-obblighi per le Parti contraenti entrano in vigore soltanto dopo essere stati accettati
-da essa e a decorrere dal trentesimo giorno successivo a tale accettazione. Gli strumenti di accettazione degli emendamenti che implicano nuovi obblighi devono
-essere depositati presso il Direttore generale della FAO, che informa tutte le Parti
-contraenti del ricevimento di detti strumenti e dell’entrata in vigore degli emendamenti in questione.
-(6) Le proposte di emendamento ai modelli di certificato fitosanitario di cui
-nell’allegato della presente Convenzione devono essere inviati al segretario per
-essere esaminati e approvati dalla Commissione. Se approvati, gli emendamenti ai
-modelli di certificato fitosanitario di cui nell’allegato alla presente Convenzione
-entrano in vigore novanta giorni dopo la notifica degli stessi alle Parti contraenti da
-parte del segretario.
-(7) Ai fini della presente Convenzione, le versioni precedenti del certificato fitosanitario restano giuridicamente valide per un periodo non superiore a dodici mesi a
-decorrere dalla data di entrata in vigore di un emendamento ai modelli di certificato
-fitosanitario di cui nell’allegato alla presente Convenzione.
-Art. XXII
-
-Entrata in vigore
-
-La presente Convenzione entra in vigore tra le Parti non appena tre Stati firmatari
-l’avranno ratificata. Per tutti gli altri Stati o le altre organizzazioni aderenti alla
-FAO, essa entra in vigore alla data di deposito del loro strumento di ratifica o di
-adesione.
-
-14
-
-Protezione dei vegetali. Conv. internazionale
-
-Art. XXIII
-
-0.916.20
-
-Denuncia
-
-(1) Ciascuna Parte contraente può, in ogni momento, comunicare la denuncia della
-presente Convenzione mediante notifica indirizzata al Direttore generale della FAO.
-Il Direttore generale della FAO ne informa immediatamente tutte le Parti contraenti.
-(2) La denuncia ha effetto un anno dopo la data di ricevimento della notifica da
-parte del Direttore generale della FAO.
-
-15
-
-0.916.20
-
-Produzione agricola
-
-Allegato
-
-Modello di certificato fitosanitario
-Servizio fitosanitario
-N. ...................................................
-di: ..................................................................................................................................................
-Al: Servizio fitosanitario
-di: ..................................................................................................................................................
-I. Descrizione della partita
-Nome e indirizzo del mittente: ......................................................................................................
-Nome e indirizzo dichiarati del destinatario: ................................................................................
-Numero e descrizione dei colli: .....................................................................................................
-Segni particolari: ...........................................................................................................................
-Luogo di origine: ...........................................................................................................................
-Mezzo di trasporto dichiarato: .......................................................................................................
-Punto di entrata dichiarato: ...........................................................................................................
-Denominazione del prodotto e quantità dichiarata: .......................................................................
-Denominazione botanica dei vegetali: ..........................................................................................
-Si certifica che i vegetali, i prodotti vegetali o gli altri articoli sopra descritti sono stati ispezionati e/o testati secondo procedure ufficiali appropriate e considerati esenti da organismi nocivi
-da quarantena, come specificato dalla Parte contraente, e che sono giudicati conformi alla
-regolamentazione fitosanitaria vigente della Parte contraente importatrice, compresa quella
-concernente gli organismi regolamentati non da quarantena.
-Sono giudicati praticamente esenti da altri organismi nocivi. *
-II. Dichiarazione supplementare
-III. Trattamento di disinfestazione e/o disinfezione
-Data: .............................................. Trattamento: .......................................................................
-Prodotto chimico (principio attivo): ..............................................................................................
-Durata e temperatura: ....................................................................................................................
-Concentrazione: .............................................................................................................................
-Informazioni supplementari: .........................................................................................................
-........................................................................................................................................................
-Luogo del rilascio: .............................. Nome del funzionario autorizzato: ...............................
-Timbro ufficiale
-Data: .............................................................................
-Firma: ...........................................................................
-Il presente certificato non comporta alcuna responsabilità finanziaria per ..................................
-(nome del servizio fitosanitario), i suoi funzionari o rappresentanti*.
-* Clausola facoltativa
-
-16
-
-0.916.20
-
-Protezione dei vegetali. Conv. internazionale
+Produzione, importazione, esportazione e smercio
 
 Modello di certificato fitosanitario per la riesportazione
-Servizio fitosanitario
+Organizzazione della protezione dei vegetali
 di: .................................................................................
-Al: Servizio fitosanitario
-di: ...............................................................................
+A: Organizzazione(i) della protezione dei vegetali
+di: ..............................................................................
 
 N. ..........................................
 (Paese di riesportazione)
-(Paese(i) di importazione)
+(il o i Paesi di riesportazione)
 
-I. Descrizione della partita
-Nome e indirizzo del mittente: .....................................................................................................
-Nome e indirizzo dichiarati del destinatario: ................................................................................
-Numero e descrizione dei colli: ....................................................................................................
-Segni particolari: ..........................................................................................................................
-Luogo di origine: ..........................................................................................................................
-Mezzo di trasporto dichiarato: ......................................................................................................
-Punto di entrata dichiarato: ...........................................................................................................
-denominazione del prodotto e quantità dichiarata: .......................................................................
-Denominazione botanica dei vegetali: ..........................................................................................
-.......................................................................................................................................................
-Si certifica che i vegetali, i prodotti vegetali o gli altri articoli regolamentati sopra descritti
-sono stati importati in .................... (Parte contraente di riesportazione) in provenienza da
-.................... (Parte contraente di origine), corredati del certificato fitosanitario n. ........ di cui
-l’originale *)  la copia certificata conforme  è allegato(a) al presente certificato. Che sono
-imballati *)  reimballati  nell’imballaggio d’origine *)  in nuovi imballaggi  Che, sulla
-base del certificato fitosanitario originale *)  e di un’ispezione supplementare  i vegetali, i
-prodotti vegetali o gli altri articoli sopra descritti sono considerati conformi alle disposizioni
-fitosanitarie in vigore nella Parte contraente importatrice e che durante il deposito in
-.................... (Parte contraente di riesportazione) non sono stati esposti al rischio di infestazione
-o di infezione.
+Descrizione dell’invio
+Nome e indirizzo del mittente .......................................................................................................
+Nome e indirizzo dichiarati del destinatario ..................................................................................
+Numero e natura dei colli ..............................................................................................................
+Marchi dei colli .............................................................................................................................
+Luogo d’origine .............................................................................................................................
+Mezzo di trasporto dichiarato ........................................................................................................
+Punto d’entrata dichiarato .............................................................................................................
+Denominazione del prodotto e quantità dichiarata ........................................................................
+Denominazione botanica dei vegetali ...........................................................................................
+........................................................................................................................................................
+Si certifica che i vegetali o i prodotti vegetali sopra descritti sono stati importati in ....................
+(Paese di riesportazione) in provenienza da .................... (Paese d’origine) e corredati del
+certificato fitosanitario n. ........ il cui originale *) la copia certificata è allegata al presente
+certificato. Che sono imballati *)
+reimballati
+nell’imballaggio d’origine *)
+in nuovi
+imballaggi
+Che, in base al certificato fitosanitario originale *)
+e a un’ispezione supplementare la partita è giudicata conforme alla regolamentazione fitosanitaria vigente nel Paese
+importatore e che durante il deposito in .................... (Paese di riesportazione) essa non è stata
+esposta a rischi di contaminazione o d’infezione.
 * Mettere una x nella casella corrispondente.
-II. Dichiarazione supplementare
-III. Trattamento di disinfestazione e/o disinfezione
-Data: ............................................. Trattamento: ......................................................................
-Prodotto chimico (principio attivo): .............................................................................................
-Durata e temperatura: ...................................................................................................................
-Concentrazione: ............................................................................................................................
-Informazioni supplementari: .........................................................................................................
-Luogo del rilascio: .............................. Nome del funzionario autorizzato: ..............................
-Timbro ufficiale
-Data: .............................................................................
-Firma: ...........................................................................
-Il presente certificato non comporta alcuna responsabilità finanziaria per il ...............................
-(nome del Servizio fitosanitario), i suoi funzionari o rappresentanti**.
-** Clausola facoltativa
+Trattamento di disinfestazione e/o disinfezione
+Data ............................................... Trattamento ........................................................................
+Prodotto chimico (sostanza attiva) ................................................................................................
+Durata e temperatura .....................................................................................................................
+Concentrazione ..............................................................................................................................
+Informazioni supplementari ..........................................................................................................
+........................................................................................................................................................
+Dichiarazione supplementare ........................................................................................................
+Luogo di rilascio ................................ Nome del funzionario autorizzato ................................
+Timbro dell’Organizzazione
+Data ..............................................................................
+Firma ............................................................................
+Il presente certificato non comporta nessuna responsabilità finanziaria per .................................
+(nome dell’organizzazione della protezione dei vegetali), né per i suoi funzionari o rappresentanti*).
+* Clausola facoltativa
 
-17
+10
 
 0.916.20
 
-Produzione agricola
+Protezione dei vegetali - Conv. internazionale
 
-Campo d’applicazione il 21 maggio 20195
+Campo d’applicazione il 24 agosto 20067
 Stati partecipanti
 
 Ratifica
@@ -962,7 +533,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Afghanistan
 Albania
 Algeria
 Antigua e Barbuda
@@ -981,11 +551,9 @@ Barbados
 Belarus
 Belgio
 Belize
-Benin
 Bhutan
 Bolivia
 Bosnia e Erzegovina
-Botswana
 Brasile
 Bulgaria
 Burkina Faso
@@ -994,15 +562,13 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-Ceca, Repubblica
+Ceca Repubblica
 Ciad
 Cile
-Cina a
+Cinaa
 Macao
 Cipro
-Colombia
 
-5 giugno
 29 luglio
 1° ottobre
 24 gennaio
@@ -1021,11 +587,9 @@ Colombia
 21 febbraio
 22 luglio
 14 maggio
-12 ottobre
 20 giugno
 27 ottobre
 30 luglio
-30 giugno
 14 settembre
 8 novembre
 8 giugno
@@ -1040,15 +604,11 @@ Colombia
 20 ottobre
 20 ottobre
 11 febbraio
-26 gennaio
 
-5
-
-18
+7
 
 Entrata in vigore
 
-2013 A
 1999 A
 1985 A
 2006 A
@@ -1067,11 +627,9 @@ Entrata in vigore
 2005 A
 1952
 1987 A
-2010 A
 1994 A
 1960 A
 2003 A
-2009
 1961
 1991 A
 1995 A
@@ -1086,9 +644,7 @@ Entrata in vigore
 2005 A
 2005
 1999 A
-1970
 
-5 giugno
 29 luglio
 1° ottobre
 24 gennaio
@@ -1107,11 +663,9 @@ Entrata in vigore
 21 febbraio
 22 luglio
 14 maggio
-12 ottobre
 20 giugno
 27 ottobre
 30 luglio
-30 giugno
 14 settembre
 8 novembre
 8 giugno
@@ -1126,12 +680,7 @@ Entrata in vigore
 20 ottobre
 20 ottobre
 11 febbraio
-26 gennaio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (www.dfae.admin.ch/trattati).
-
-2013
 1999
 1985
 2006
@@ -1150,11 +699,9 @@ del DFAE (www.dfae.admin.ch/trattati).
 2005
 1952
 1987
-2010
 1994
 1960
 2003
-2009
 1961
 1991
 1995
@@ -1169,11 +716,16 @@ del DFAE (www.dfae.admin.ch/trattati).
 2005
 2005
 1999
-1970
+
+Sostituisce e completa quello in RU 1997 1525. Una versione aggiornata del campo
+d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+11
 
 0.916.20
 
-Protezione dei vegetali. Conv. internazionale
+Produzione, importazione, esportazione e smercio
 
 Stati partecipanti
 
@@ -1182,53 +734,51 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Comore
+Colombia
+Comunità europea
 Congo (Brazzaville)
-Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba
-Danimarca b
+Danimarcab
 Dominica
-Dominicana, Repubblica
+Dominicana Repubblica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
-Eritrea
 Estonia
-Eswatini
 Etiopia
 Figi
 Filippine
 Finlandia
 Francia
-Gabon
-Gambia
-Georgia
 Germania
 Ghana
 Giamaica
 Giappone
-Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
 Guinea
 Guinea equatoriale
-Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India
+Indonesia*
+Iran
+Iraq
+Irlanda
+Islanda
 
-17 gennaio
+26 gennaio
+6 ottobre
 14 dicembre
-4 maggio
 25 agosto
 8 dicembre
 23 luglio
@@ -1242,39 +792,39 @@ India
 22 luglio
 12 febbraio
 2 aprile
-6 aprile
 7 dicembre
-12 luglio
 20 giugno
 10 agosto
 3 dicembre
 22 giugno
 20 agosto
-23 aprile
-17 novembre
-8 marzo
 3 maggio
 22 febbraio
 24 novembre
 11 agosto
-25 marzo
 24 aprile
 9 dicembre
 27 novembre
 25 maggio
 22 maggio
 27 agosto
-24 ottobre
 31 agosto
 6 novembre
 30 luglio
 9 giugno
+21 giugno
+18 settembre
+1° luglio
+31 marzo
+11 aprile
+
+12
 
 Entrata in vigore
 
-2007 A
+1970
+2005 A
 2004 A
-2015 A
 2003 A
 1953 A
 1973
@@ -1288,37 +838,35 @@ Entrata in vigore
 1953
 1953
 2001 A
-2001 A
 2000 A
-2005 A
 1977 A
 2005 A
 1953
 1960 A
 1957
-2008 A
-2016 A
-2007 A
 1957
 1991 A
 1969 A
 1952
-2008 A
 1970 A
 1954 A
 1985 A
 1955
 1991 A
 1991
-2007 A
 1970 A
 1970 A
 2003 A
 1952
+1977
+1972 A
+1954 A
+1955
+2005 A
 
-17 gennaio
+26 gennaio
+6 ottobre
 14 dicembre
-4 maggio
 25 agosto
 8 dicembre
 23 luglio
@@ -1332,37 +880,35 @@ Entrata in vigore
 22 luglio
 12 febbraio
 2 aprile
-6 aprile
 7 dicembre
-12 luglio
 20 giugno
 10 agosto
 3 dicembre
 22 giugno
 20 agosto
-23 aprile
-17 novembre
-8 marzo
 3 maggio
 22 febbraio
 24 novembre
 11 agosto
-25 marzo
 24 aprile
 9 dicembre
 27 novembre
 25 maggio
 22 maggio
 27 agosto
-24 ottobre
 31 agosto
 6 novembre
 30 luglio
 9 giugno
+21 giugno
+18 settembre
+1° luglio
+31 marzo
+11 aprile
 
-2007
+1970
+2005
 2004
-2015
 2003
 1953
 1973
@@ -1376,39 +922,35 @@ Entrata in vigore
 1953
 1953
 2001
-2001
 2000
-2005
 1977
 2005
 1953
 1960
 1957
-2008
-2016
-2007
 1957
 1991
 1969
 1952
-2008
 1970
 1954
 1985
 1955
 1991
 1991
-2007
 1970
 1970
 2003
 1952
-
-19
+1977
+1972
+1954
+1955
+2005
 
 0.916.20
 
-Produzione agricola
+Protezione dei vegetali - Conv. internazionale
 
 Stati partecipanti
 
@@ -1417,243 +959,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Indonesia*
-Iran
-Iraq
-Irlanda
-Islanda
 Isole Cook
 Israele
 Italia
-Kazakistan
 Kenya
 Kirghizistan
 Kuwait
 Laos
-Lesotho
 Lettonia
 Libano
 Liberia
 Libia
 Lituania
 Lussemburgo
-Macedonia del Nord
+Macedonia
 Madagascar
 Malawi
 Malaysia
-Maldive
 Mali
 Malta
 Marocco
 Mauritania
 Maurizio
 Messico
-Micronesia
 Moldova
-Mongolia
-Montenegro
-Mozambico
 Myanmar
-Namibia
 Nepal
 Nicaragua
 Niger
 Nigeria
 Niue
-
-21 giugno
-18 settembre
-1° luglio
-31 marzo
-11 aprile
-2 dicembre
-3 settembre
-3 agosto
-13 settembre
-7 maggio
-11 dicembre
-12 settembre
-28 febbraio
-24 ottobre
-18 agosto
-18 settembre
-2 luglio
-9 luglio
-12 gennaio
-13 gennaio
-9 agosto
-24 maggio
-21 maggio
-17 maggio
-3 ottobre
-31 agosto
-13 maggio
-12 ottobre
-29 aprile
-11 giugno
-26 maggio
-6 luglio
-25 gennaio
-26 maggio
-27 luglio
-15 maggio
-26 maggio
-23 febbraio
-8 maggio
-2 agosto
-4 giugno
-17 agosto
-27 ottobre
-
-20
-
-Entrata in vigore
-
-1977
-1972 A
-1954 A
-1955
-2005 A
-2004 A
-1956
-1955
-2010 A
-1974 A
-2003 A
-2007 A
-1955 A
-2013 A
-2003 A
-1970 A
-1986 A
-1970 A
-2000 A
-1955
-2004 A
-2006 A
-1974 A
-1991 A
-2006 A
-1987 A
-1975 A
-1972 A
-2002 A
-1971 A
-1976 A
-2007 A
-2001 A
-2009 A
-2009 A
-2008 A
-2006 A
-2007 A
-2006 A
-1956 A
-1985 A
-1993 A
-2005 A
-
-21 giugno
-18 settembre
-1° luglio
-31 marzo
-11 aprile
-2 dicembre
-3 settembre
-3 agosto
-13 settembre
-7 maggio
-11 dicembre
-12 settembre
-28 febbraio
-24 ottobre
-18 agosto
-18 settembre
-2 luglio
-9 luglio
-12 gennaio
-13 gennaio
-9 agosto
-24 maggio
-21 maggio
-17 maggio
-3 ottobre
-31 agosto
-13 maggio
-12 ottobre
-29 aprile
-11 giugno
-26 maggio
-6 luglio
-25 gennaio
-26 maggio
-27 luglio
-15 maggio
-26 maggio
-23 febbraio
-8 maggio
-2 agosto
-4 giugno
-17 agosto
-27 ottobre
-
-1977
-1972
-1954
-1955
-2005
-2004
-1956
-1955
-2010
-1974
-2003
-2007
-1955
-2013
-2003
-1970
-1986
-1970
-2000
-1955
-2004
-2006
-1974
-1991
-2006
-1987
-1975
-1972
-2002
-1971
-1976
-2007
-2001
-2009
-2009
-2008
-2006
-2007
-2006
-1956
-1985
-1993
-2005
-
-0.916.20
-
-Protezione dei vegetali. Conv. internazionale
-
-Entrata in vigore
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Norvegia
 Nuova Zelanda
 Oman
@@ -1665,39 +1000,37 @@ Papua Nuova Guinea
 Paraguay
 Perù
 Polonia
-Portogallo
-Qatar
-Regno Unito
-Guernesey
-Isola di Man
-Jersey
-Rep. Centrafricana
-Romania*
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Tutti i territori di cui gli Stati
-Uniti garantiscono le
-relazioni internazionali
-Sudafrica
-Sudan
 
+2 dicembre
+3 settembre
+3 agosto
+7 maggio
+11 dicembre
+7 marzo
+28 febbraio
+18 agosto
+18 settembre
+2 luglio
+9 luglio
+12 gennaio
+13 gennaio
+9 agosto
+24 maggio
+21 maggio
+17 maggio
+31 agosto
+13 maggio
+12 ottobre
+29 aprile
+11 giugno
+26 maggio
+25 gennaio
+26 maggio
+8 maggio
+2 agosto
+4 giugno
+17 agosto
+27 ottobre
 23 aprile
 16 settembre
 23 gennaio
@@ -1709,34 +1042,39 @@ Sudan
 5 aprile
 1° luglio
 29 maggio
-20 ottobre
-8 giugno
-7 settembre
-9 marzo
-1° ottobre
-1° ottobre
-27 ottobre
-17 novembre
-26 agosto
-24 aprile
-17 aprile
-23 ottobre
-15 novembre
-18 ottobre
-2 marzo
-7 aprile
-31 ottobre
-3 marzo
-11 febbraio
-23 giugno
-18 agosto
-5 novembre
-24 marzo
-27 maggio
-18 febbraio
-3 aprile
-18 agosto
 
+Entrata in vigore
+
+2004 A
+1956
+1955
+1974 A
+2003 A
+2006 A
+1955 A
+2003 A
+1970 A
+1986 A
+1970 A
+2000 A
+1955
+2004 A
+2006 A
+1974 A
+1991 A
+1987 A
+1975 A
+1972 A
+2002 A
+1971 A
+1976 A
+2001 A
+2006 A
+2006 A
+1956 A
+1985 A
+1993 A
+2005 A
 1956 A
 1952
 1989 A
@@ -1748,34 +1086,37 @@ Sudan
 1968 A
 1975
 1996 A
-1955
-2006 A
-1953
-1966 A
-1953
-1953 A
-2004 A
-1971 A
-2008 A
-1956 A
-1990 A
-2002 A
-2001 A
-1978 A
-2005 A
-2006 A
-1996
-1975 A
-1955
-1981 A
-2010 A
-2003 A
-2006 A
-1998 A
-1952
-1952
-1972
 
+2 dicembre
+3 settembre
+3 agosto
+7 maggio
+11 dicembre
+7 marzo
+28 febbraio
+18 agosto
+18 settembre
+2 luglio
+9 luglio
+12 gennaio
+13 gennaio
+9 agosto
+24 maggio
+21 maggio
+17 maggio
+31 agosto
+13 maggio
+12 ottobre
+29 aprile
+11 giugno
+26 maggio
+25 gennaio
+26 maggio
+8 maggio
+2 agosto
+4 giugno
+17 agosto
+27 ottobre
 23 aprile
 16 settembre
 23 gennaio
@@ -1787,34 +1128,37 @@ Sudan
 5 aprile
 1° luglio
 29 maggio
-20 ottobre
-8 giugno
-7 settembre
-8 aprile
-1° ottobre
-31 ottobre
-27 ottobre
-17 novembre
-26 agosto
-24 aprile
-17 aprile
-23 ottobre
-15 novembre
-18 ottobre
-2 marzo
-7 aprile
-31 ottobre
-3 marzo
-11 febbraio
-23 giugno
-18 agosto
-5 novembre
-24 marzo
-27 maggio
-3 aprile
-3 aprile
-18 agosto
 
+2004
+1956
+1955
+1974
+2003
+2006
+1955
+2003
+1970
+1986
+1970
+2000
+1955
+2004
+2006
+1974
+1991
+1987
+1975
+1972
+2002
+1971
+1976
+2001
+2006
+2006
+1956
+1985
+1993
+2005
 1956
 1952
 1989
@@ -1826,6 +1170,157 @@ Sudan
 1968
 1975
 1996
+
+13
+
+0.916.20
+
+Stati partecipanti
+
+Produzione, importazione, esportazione e smercio
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Portogallo
+20 ottobre
+Qatar
+8 giugno
+Regno Unito
+7 settembre
+Guernesey
+9 marzo
+Isola di Man
+1° ottobre
+Jersey
+1° ottobre
+Rep. Centrafricana
+27 ottobre
+Romania*
+17 novembre
+Russia
+24 aprile
+Saint Kitts e Nevis
+17 aprile
+Saint Lucia
+23 ottobre
+Saint Vincent e Grenadine
+15 novembre
+Salomone, Isole
+18 ottobre
+Samoa
+2 marzo
+São Tomé e Príncipe
+7 aprile
+Seicelle
+31 ottobre
+Senegal
+3 marzo
+Serbia
+11 febbraio
+Sierra Leone
+23 giugno
+Siria
+5 novembre
+Slovacchia
+24 marzo
+Slovenia
+27 maggio
+Spagna
+18 febbraio
+Sri Lanka
+3 aprile
+Stati Uniti
+18 agosto
+Tutti i territori di cui gli Stati
+Uniti garantiscono le relazioni
+internazionali
+18 agosto
+Sudafrica
+21 settembre
+Sudan
+16 luglio
+Suriname
+22 aprile
+Svezia
+30 maggio
+Svizzera
+26 settembre
+Swaziland
+12 luglio
+Tanzania
+21 febbraio
+Thailandia
+16 agosto
+Togo
+2 aprile
+Tonga
+23 novembre
+Trinidad e Tobago
+30 giugno
+Tunisia
+22 luglio
+Turchia
+29 luglio
+
+14
+
+Entrata in vigore
+
+1955
+2006 A
+1953
+1966 A
+1953
+1953 A
+2004 A
+1971 A
+1956 A
+1990 A
+2002 A
+2001 A
+1978 A
+2005 A
+2006 A
+1996
+1975 A
+1955
+1981 A
+2003 A
+2006 A
+1998 A
+1952
+1952
+1972
+
+20 ottobre
+8 giugno
+7 settembre
+8 aprile
+1° ottobre
+31 ottobre
+27 ottobre
+17 novembre
+24 aprile
+17 aprile
+23 ottobre
+15 novembre
+18 ottobre
+2 marzo
+7 aprile
+31 ottobre
+3 marzo
+11 febbraio
+23 giugno
+5 novembre
+24 marzo
+27 maggio
+3 aprile
+3 aprile
+18 agosto
+
 1955
 2006
 1953
@@ -1834,7 +1329,6 @@ Sudan
 1953
 2004
 1971
-2008
 1956
 1990
 2002
@@ -1846,7 +1340,6 @@ Sudan
 1975
 1955
 1981
-2010
 2003
 2006
 1998
@@ -1854,27 +1347,54 @@ Sudan
 1952
 1972
 
-18 agosto
-21 settembre
-16 luglio
-
 1972
 1956
 1971 A
+1977 S
+1952
+1996
+2005 A
+2005 A
+1978
+1986 A
+2005 A
+1970 A
+1971 A
+1988 A
 
 17 settembre
 21 settembre
 16 luglio
+25 novembre
+30 maggio
+26 settembre
+12 luglio
+21 febbraio
+16 agosto
+2 aprile
+23 novembre
+30 giugno
+22 luglio
+29 luglio
 
 1972
 1956
 1971
-
-21
+1975
+1952
+1996
+2005
+2005
+1978
+1986
+2005
+1970
+1971
+1988
 
 0.916.20
 
-Produzione agricola
+Protezione dei vegetali - Conv. internazionale
 
 Stati partecipanti
 
@@ -1883,139 +1403,65 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sudan del Sud
-Suriname
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Tuvalu
 Ucraina
-Uganda
 Ungheria
-Unione europea
 Uruguay
-Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
-Zimbabwe
 
-6 dicembre
-22 aprile
-30 maggio
-26 settembre
-4 ottobre
-21 febbraio
-16 agosto
-2 aprile
-23 novembre
-30 giugno
-22 luglio
-29 luglio
-15 dicembre
 31 maggio
-29 agosto
 17 maggio
-6 ottobre
 15 luglio
-2 agosto
 12 maggio
 22 febbraio
 20 dicembre
 24 giugno
-30 novembre
+
+*
+
+a
+b
 
 Entrata in vigore
 
-2013 A
-1977 S
-1952
-1996
-2010 A
-2005 A
-1978
-1986 A
-2005 A
-1970 A
-1971 A
-1988 A
 2006 A
-2006 A
-2007 A
 1960 A
-2005 A
 1970
-2007 A
 1966 A
 2005 A
 1990 A
 1986 A
-2012 A
 
-6 dicembre
-25 novembre
-30 maggio
-26 settembre
-4 ottobre
-21 febbraio
-16 agosto
-2 aprile
-23 novembre
-30 giugno
-22 luglio
-29 luglio
-15 dicembre
 31 maggio
-29 agosto
 17 maggio
-6 ottobre
 15 luglio
-2 agosto
 12 maggio
 22 febbraio
 20 dicembre
 24 giugno
-30 novembre
 
-2013
-1975
-1952
-1996
-2010
-2005
-1978
-1986
-2005
-1970
-1971
-1988
 2006
-2006
-2007
 1960
-2005
 1970
-2007
 1966
 2005
 1990
 1986
-2012
 
-* Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito Internet dell’Organizzazione della Nazioni Unite per
-l’alimentazione e l’agricoltura (FAO): www.fao.org/legal o ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a La Conv. non si applica alla Regione amministrava speciale (SAR) di Hong Kong.
-b Il testo emendato della Conv. (1997) non si applica alla Groenlandia e alle Isole Färöer.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite per
+l’alimentazione e l’agricoltura (FAO): http://www.fao.org/legal od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
+Berna.
+La Conv. non vale per la Regione amministrava speciale (SAR) di Hong Kong.
+Il testo emendato della Conv. (1997) non vale per la Groenlandia e le Isole Färöer.
 
-22
+15
+
+0.916.20
+
+16
+
+Produzione, importazione, esportazione e smercio
