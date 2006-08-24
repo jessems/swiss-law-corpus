@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2006-03-17"
-source: "https://www.lexfind.ch/tolv/123278/it"
+version: "2006-08-25"
+source: "https://www.lexfind.ch/tolv/123281/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -102,6 +102,10 @@ possibilità di ricerca.
 Abbreviazioni:
 Legge (L)
 Regolamento (R)
+
+Decreto legislativo (DL)
+Gran Consiglio (GC)
+
 Dipartimento
 dell’educazione, della
 cultura e dello sport
@@ -109,62 +113,53 @@ cultura e dello sport
 Dipartimento delle
 finanze e dell’economia
 (DFE)
-Divisione della scuola
-(DS)
-Divisione risorse (DR)
-Centro
-sistemi
-informativi (CSI)
-Divisione della cultura
-(DCult)
-Divisione dell’ambiente
-(DA)
-Uﬃcio protezione civile
-(UPCi)
 
-Decreto legislativo (DL)
-Gran Consiglio (GC)
+Dipartimento della sanità e
+della socialità (DSS)
+
+Divisione della scuola (DS)
+Divisione risorse (DR)
+Centro sistemi informativi
+(CSI)
+Divisione della cultura (DCult)
+Divisione dell’ambiente (DA)
+
+Ufficio protezione civile (UPCi)
 
 Decreto esecutivo (DE) Bollettino ufficiale (BU)
-Consiglio di Stato (CdS) Dipartimento
-delle
+Consiglio di Stato (CdS) Dipartimento delle
 istituzioni (DI)
-Dipartimento della sanità e Dipartimento
-del
-della socialità (DSS)
+Dipartimento del
 Territorio (DT)
 
-D i v i s i o n e della
-formazione
+Divisione della formazione
 professionale (DFP)
 Sezione della logistica (SL)
 Sezione delle finanze (SF)
-
-Sezione delle boniﬁche e del catasto
-(SBC)
-Sezione delle risorse umane (SRU)
-Sezione promovimento economico lavoro
-(SPEL)
-e Protezione civile (PCi)
-
-S e z i o n e beni
-monumentali
-Ambientali (SBMA)
 Divisione delle costruzioni (DCostr)
+Sezione dello sviluppo territoriale
+(SST)
 
-Divisione della pianiﬁcazione territoriale
-(DPT)
-Sezione pianiﬁcazione urbanistica Amministrazione immobiliare delle strade
-(SPU)
-nazionali (AISN)
+Sezione delle bonifiche e del
+catasto (SBC)
+Sezione delle risorse umane
+(SRU)
+Sezione promovimento
+economico lavoro (SPEL)
+Protezione civile (PCi)
+Divisione dello sviluppo
+territoriale e della mobilità
+(DSTM)
+Amministrazione immobiliare
+delle strade nazionali (AISN)
 
 Uﬃci d’insegnamento o di formazione = (per il rispettivo ordine scolastico) / Uﬃcio dell’educazione
 prescolastica / Uﬃcio dell’insegnamento primario / Uﬃcio dell’educazione speciale / Uﬃcio
 dell’insegnamento medio / Uﬃcio dell’insegnamento medio superiore / Uﬃcio della formazione artigianale /
 Uﬃcio della formazione industriale / Uﬃcio della formazione commerciale / Uﬃcio della formazione
 sociosanitaria
-DELEGHE GENERALI
 
+DELEGHE GENERALI
 DELEGHE GENERALI ESTESE A TUTTA L’AMMINISTRAZIONE:
 QUESTE DELEGHE PREVALGONO SULLE VOCI DI SPESA PREVISTE DAI CENTRI COSTO, SONO
 SUSSIDIARIE A QUELLE SETTORIALI CONTEMPLATE DAI REGOLAMENTI (ALLEGATO).
@@ -573,7 +568,7 @@ L
 
 2.5.1.1
 
-acquisto veicoli, attrezzature tecniche e
+acquisto veicoli, attrezzature tecniche e CdS
 di telecomunicazione, equipaggiamento
 personale, materiale di consumo e di
 riparazione, fornitura di prestazioni di
@@ -581,8 +576,6 @@ manutenzione e di riparazione e
 attribuzione di mandati di consulenza
 tecnica per i Corpi pompieri, la lotta
 contro gli incendi e la polizia del fuoco
-
-CdS
 
 Fino a fr. 20 000.– Ufficio
 della difesa contro gli
@@ -720,6 +713,19 @@ dell’istituto agrario
 CdS
 
 IACM
+
+NO
+
+L
+
+2.5.1.1
+
+34 lett. i
+
+acquisizione di mezzi ﬁnaziari a breve DFE
+termine
+
+SF
 
 NO
 
@@ -895,6 +901,9 @@ SRU
 
 SI
 
+decisione circa l’autorizzazione a
+deporre in giudizio
+
 L
 
 2.5.4.1
@@ -903,20 +912,23 @@ autorizzazione di scambio di impiegati
 fra Amministrazioni pubbliche e
 definizione delle relative condizioni
 
-CdS
-
-SRU
-
-SI
-
-decisione circa l’autorizzazione a
-deporre in giudizio
-
 L
 
 2.5.4.1
 
 67, 68
+
+L
+
+2.5.4.1
+
+L
+
+CdS
+
+SRU
+
+SI
 
 atti procedurali davanti al TRAM escluse CdS
 le transazioni, le acquiescenze e le
@@ -926,10 +938,6 @@ SRU e Sezione
 Amministrativa DECS
 
 NO
-
-L
-
-2.5.4.1
 
 69
 
@@ -941,8 +949,6 @@ assoggettamento individuale)
 SRU
 
 SI
-
-L
 
 2.5.4.2
 
@@ -1015,22 +1021,37 @@ DR
 mensile
 24 cpv. 3 computo di rendite d’invalidità sullo
 stipendio
+
+CdS
+
+SRU / Ufficio degli stipendi SI
+e delle assicurazioni
+SRU / Ufficio degli stipendi SI
+e delle assicurazioni
+
 17
+
+CdS
+
 fissazione della scadenza per il
 pagamento della 13.ma mensilità ai
 pensionati
 
 CdS
 
-SRU / Ufficio degli stipendi SI
-e delle assicurazioni
-SRU / Ufficio degli stipendi SI
-e delle assicurazioni
+NO
+
 DR
+
+NO
+
+SRU
+
 NO
 
 CdS
-CdS
+
+DFE
 
 NO
 
@@ -1045,16 +1066,6 @@ richiesta di autorizzazione alla Camera dei CdS
 ricorsi penali per la consultazione di atti di
 inchieste penali relative a dipendenti dello
 Stato
-
-SRU
-
-NO
-
-CdS
-
-DFE
-
-NO
 
 VOLUME 4
 L
@@ -1101,12 +1112,13 @@ SBC
 
 NO
 
+VOLUME 6
+
 approvazione di una misurazione
 aerofotogrammetrica
 
 CdS
 
-VOLUME 6
 L
 
 6.4.6.2
@@ -1401,12 +1413,14 @@ L
 
 50
 
-decisione sull’esecuzione della
-ricomposizione particellare
-
 CdS
 
 SBC
+
+NO
+
+decisione sull’esecuzione della
+ricomposizione particellare
 
 NO
 
@@ -1416,6 +1430,12 @@ L
 
 55
 
+L
+
+7.3.2.1
+
+L
+
 raggruppamenti volontari
 
 CdS
@@ -1424,10 +1444,6 @@ SBC
 
 NO
 
-L
-
-7.3.2.1
-
 63 cpv. 3 rendiconto
 
 DFE
@@ -1435,10 +1451,6 @@ DFE
 SBC
 
 NO
-
-NO
-
-L
 
 7.3.2.1
 
@@ -1731,6 +1743,12 @@ contravvenzioni
 
 DFE
 
+Fino a fr. 5'000.–
+Sezione agricoltura
+oltre fr. 5'000.–
+Divisione economia
+Sezione agricoltura
+
 NO
 
 R
@@ -1744,11 +1762,25 @@ la conduzione aziendale agricola
 
 DFE
 
-Fino a fr. 5'000.–
-Sezione agricoltura
-oltre fr. 5'000.–
-Divisione economia
-Sezione agricoltura
+ricezione domanda di concessione
+
+CdS
+
+Ufficio energia (UEn)
+
+NO
+
+Dipartimento
+
+Ufficio energia (UEn)
+
+NO
+
+Dipartimento
+
+Ufficio energia (UEn)
+
+NO
 
 NO
 
@@ -1759,39 +1791,19 @@ L
 
 5
 
-ricezione domanda di concessione
-
-CdS
-
-Ufficio energia (UEn)
-
-NO
-
 L
 
 9.1.6.1
 
 24
 
-Dipartimento
-
-Ufficio energia (UEn)
-
-NO
+L
 
 9.1.6.1
 
 competenza autorizzazione per
 utilizzazione acqua
 25 cpv. 1 ricezione domanda d’autorizzazione
-
-L
-
-Dipartimento
-
-Ufficio energia (UEn)
-
-NO
 
 L
 
@@ -1975,6 +1987,7 @@ Premessa
 delega secondo la spesa significa:
 – delega al responsabile del Centro di Costo (capoufficio o direttore di istituto) fino a fr. 10 000.-– delega al direttore di Divisione per importi superiori a fr. 10 000.-- e fino a fr. 30 000.-– delega al Dipartimento per gli importi superiori a fr. 30 000.-- e fino a fr. 100 000.-ritenuto l’importo complessivo determinato da una decisione (sommando p. es. gli importi di casi che
 richiedono una decisione unica)
+
 VOLUME 2
 L
 
@@ -1983,12 +1996,6 @@ L
 4
 
 riconoscimento titoli di abilitazione
-
-CdS
-
-DECS
-
-NO
 
 L
 
@@ -2004,8 +2011,11 @@ L
 
 CdS
 
-calcolo sussidi ai comuni sugli stipendi dei CdS
-docenti
+DECS
+
+NO
+
+CdS
 
 DECS
 
@@ -2018,6 +2028,9 @@ SI
 DFP
 
 NO
+
+calcolo sussidi ai comuni sugli stipendi dei CdS
+docenti
 
 VOLUME 5
 L
@@ -2136,12 +2149,6 @@ L
 
 5.1.1.1
 
-82 cpv. 2 apertura ed esercizio di scuole private
-86 cpv. 2
-88 cpv. 1
-
-CdS
-
 DECS
 
 SI
@@ -2154,13 +2161,17 @@ L
 5.1.1.1.1
 5.1.1.1
 
+82 cpv. 2 apertura ed esercizio di scuole private
+CdS
+86 cpv. 2
+88 cpv. 1
 84
+prestazioni di aiuto sociale allo studio
+DECS
 77-79
 90
-
-prestazioni di aiuto sociale allo studio
-
-DECS
+autorizzazione all’insegnamento presso DECS
+le famiglie
 
 DS, su preavviso di una
 commissione
@@ -2244,16 +2255,12 @@ CdS
 
 CdS
 
-autorizzazione all’insegnamento presso DECS
-le famiglie
-
-DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
-VOLUME 6
-
 NO
 
 SI
 
+DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
+VOLUME 6
 L
 
 6.1.1.1
@@ -2498,40 +2505,8 @@ L
 
 6.1.1.1
 
-Ufficio di sanità
-
-NO
-
-L
-
-6.1.1.1
-
 79 cpv. 2 provvedimento in materia di sicurezza
-DSS
 strutture sanitarie
-82 cpv. 1 modalità allestimento statistiche sanitarie DSS
-
-Sezione sanitaria
-
-NO
-
-L
-
-6.1.1.1
-
-CdS
-
-DSS
-
-NO
-
-L
-
-6.1.1.1
-
-82 cpv. 2 estensione obbligo presentazione
-statistiche
-83 cpv. 1 apertura farmacia
 
 DSS
 
@@ -2574,6 +2549,40 @@ autorizzazione
 CdS
 
 DSS
+
+NO
+
+L
+
+6.1.1.1
+
+82 cpv. 1 modalità allestimento statistiche sanitarie DSS
+
+Sezione sanitaria
+
+NO
+
+L
+
+6.1.1.1
+
+CdS
+
+DSS
+
+NO
+
+L
+
+6.1.1.1
+
+82 cpv. 2 estensione obbligo presentazione
+statistiche
+83 cpv. 1 apertura farmacia
+
+DSS
+
+Ufficio di sanità
 
 NO
 
@@ -2838,6 +2847,33 @@ domiciliare
 
 SI
 
+NO
+
+L
+
+6.1.1.1
+
+13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
+
+CdS
+
+Medico cantonale
+
+NO
+
+L
+
+6.1.1.1
+
+13 cpv. 1 Medicina della procreazione - Revoca
+autorizzazione
+
+CdS
+
+DSS
+
+NO
+
 L
 
 6.4.5.1
@@ -2875,35 +2911,6 @@ DSS
 Sezione istituti e aiuto
 domiciliare
 Ufficio dell’abitazione
-
-NO
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione Autorizzazione, vigilanza
-
-CdS
-
-Medico cantonale
-
-NO
-
-L
-
-6.1.1.1
-
-13 cpv. 1 Medicina della procreazione - Revoca
-autorizzazione
-
-CdS
-
-DSS
-
-NO
 
 DL
 
@@ -2947,6 +2954,8 @@ DSS
 
 Ufficio del veterinario
 cantonale
+
+NO
 
 NO
 
@@ -3108,14 +3117,10 @@ L
 
 92
 
-CdS
-
-Divisione della giustizia
-
-NO
-
 determinazione della data per le elezioni
 del giudice di pace
+
+CdS
 
 L
 
@@ -3194,26 +3199,29 @@ DI
 L
 
 1.5.4.1
-1.5.4.1
-
-emanare prescrizioni sull’istruzione
-nell’ambito della PCi
-designare i destinatari delle riserve di
-materiale decentralizzato
-
-CdS
-
-L
 
 2 cpv. 2
 lett. l
-3 cpv. 2
+
+emanare prescrizioni sull’istruzione
+nell’ambito della PCi
+
+CdS
 
 Sezione del militare e della NO
 protezione della
 popolazione
 UPCi
 NO
+
+L
+
+1.5.4.1
+
+3 cpv. 2
+
+designare i destinatari delle riserve di
+materiale decentralizzato
 
 DI
 
@@ -3315,6 +3323,44 @@ lett. a
 Determinare il numero necessario di
 istruttori cantonali (di milizia)
 
+Sezione del militare e della NO
+protezione della
+popolazione
+
+CdS
+
+Divisione della giustizia
+
+NO
+
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+Sezione del militare e della NO
+protezione della
+popolazione
+
 L
 
 1.5.4.1
@@ -3322,41 +3368,8 @@ L
 17 lett. a Competenze disciplinari (denunce
 all’autorità giudiziaria)
 
-Sezione del militare e della NO
-protezione della
-popolazione
-Sezione del militare e della NO
-protezione della
-popolazione
-
 CdS
 
-CdS
-
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
 Sezione del militare e della NO
 protezione della
 popolazione
@@ -3569,21 +3582,32 @@ L
 
 2.1.1.2
 
+188 cpv. approvazione regolamenti
+1
+193 cpv. approvazione delle convenzioni
+3
+
 CdS
 
 Sezione enti locali
 
 NO
 
+programma, rapporti contrattuali con
+DI
+insegnanti avventizi e ammissione ai corsi
+di abilitazione e ai corsi di aggiornamento
+segretari comunali
+
+NO
+SI
+
 L
 
 2.1.1.2
 
-188 cpv. approvazione regolamenti
-1
-193 cpv. approvazione delle convenzioni
-3
 203
+
 concessione ai Comuni o/e altri Enti
 pubblici della fideiussione solidale
 
@@ -3599,23 +3623,14 @@ L
 
 205
 
+prestiti e apertura di crediti da parte dei
+Comuni non in compensazione (ratifica)
+
 DI
 
 Sezione enti locali
 
 NO
-
-programma, rapporti contrattuali con
-DI
-insegnanti avventizi e ammissione ai corsi
-di abilitazione e ai corsi di aggiornamento
-segretari comunali
-
-prestiti e apertura di crediti da parte dei
-Comuni non in compensazione (ratifica)
-
-NO
-SI
 
 L
 
@@ -4009,11 +4024,11 @@ L
 
 inizio immediato dei lavori per singole
 opere a carattere urgente come
-valanghe, frane, alluvioni
+valanghe, frane, alluvioni.
 
 CdS
 
-DPT/DA/DCostr
+DA/DCostr
 
 NO
 
@@ -4055,7 +4070,7 @@ L
 nell’ambito dell’allestimento del progetto
 di piano direttore
 
-DPT
+DSTM
 
 NO
 
@@ -4066,8 +4081,8 @@ L
 37 cpv. 1 proroga dei termini di consegna degli atti CdS
 relativi alle modifiche di PR
 
-Uffici di circondario della
-SPU
+Ufficio della pianificazione
+locale della SST
 
 NO
 
@@ -4078,30 +4093,32 @@ L
 60 cpv. 1 preavviso su zone di pianificazione di
 competenza dei Municipi
 
-SPU
-
-NO
-
 L
 
 7.1.1.1
 
 65
 
-Servizi generali
+L
 
-NO
+7.1.1.1
+
+L
 
 DT
+
+SST
+
+NO
 
 sospensione della decisione sulla
 DT
 domanda di costruzione in contrasto con
 uno studio pianificatorio in atto
 
-L
+Servizi generali
 
-7.1.1.1
+NO
 
 97
 
@@ -4112,12 +4129,10 @@ comunali e intercomunali
 
 CdS
 
-SPU sino a fr. 30'000.–
-DPT sino a fr. 100'000.–
+SST sino a fr. 30’000.–
+DSTM sino a fr. 100’000.–
 
 NO
-
-L
 
 7.1.1.2
 
@@ -4128,7 +4143,9 @@ territori esposti a pericoli naturali
 
 DT
 
-Divisione della pianificazione NO
+DA
+
+NO
 
 L
 
@@ -4170,58 +4187,55 @@ manutenzione delle strade cantonali
 
 CdS
 
+Sezioni sino a fr. 30'000.–
+per singola opera; DCostr.
+sino a fr. 100'000.– per
+singola opera nel rispetto
+della Lapp
+
+NO
+
 L
 
 7.1.4.1
 
-26 let. g
-
-ratifica delle delibere per opere
+26 lett. g ratifica delle delibere per opere
 sussidiate in materia forestale
 
 DT
 
-Sezioni sino a fr. 30'000.–
-NO
-per singola opera; DCostr
-sino a fr. 100'000.– per
-singola
-opera nel rispetto della Lapp
 Sezione forestale
+
 NO
 
 L
 
 7.1.4.1
 
-26 let. g
+26 lett. g ratifica delibere per altre opere sussidiate DT
 
-ratifica delibere per altre opere sussidiate DT
+Ufficio appalti e lavori
+sussidiati
+
+NO
 
 L
 
 7.1.4.1
 
-26 let. g
-
-ratifica delle delibere per opere
+26 lett. g ratifica delle delibere per opere
 sussidiate in materia di arginatura
+
+DT
+
+Ufficio dei corsi d’acqua
+
+NO
 
 L
 
 7.2.1.2
 7.3.1.1
-
-L
-L
-
-NO
-
-DT
-
-Ufficio appalti e lavori
-sussidiati
-Ufficio dei corsi d’acqua
 
 12 e 22 pubblicazione piani generali e progetti
 8, 20 ss, definitivi e di espropriazione e relative
@@ -4233,6 +4247,9 @@ AISN
 
 NO
 
+L
+L
+
 7.2.1.2
 7.3.1.1
 
@@ -4241,6 +4258,10 @@ NO
 fondi e diritti strade cantonali
 
 CdS
+
+AISN sino a fr. 50'000.–
+Servizi generali
+sino a fr. 100'000.–
 
 NO
 
@@ -4256,11 +4277,10 @@ impianti semaforici, per la realizzazione
 di piste ciclabili e per interventi di
 migliorie stradali da parte dei Comuni
 
-AISN sino a fr. 50'000.–
-Servizi generali sino a
-fr. 100'000.–
-DCostr e/o DPT
-sino a fr. 100'000.–
+DCostr e/o DSTM
+sino a fr. 100’000.–
+
+NO
 
 L
 
@@ -4269,16 +4289,17 @@ L
 44
 
 autorizzazione al deposito e
-all’abbandono del materiale;
-per altri casi speciali
+DT
+all’abbandono del materiale; per altri casi
+speciali
+DT
 
 Sezione esercizio e
 manutenzione;
+DCostr
 
 NO
-
-DT
-DT
+NO
 
 L
 
@@ -4290,6 +4311,11 @@ chiusura strade periodo invernale
 
 CdS
 
+Sezione esercizio e
+manutenzione
+
+NO
+
 L
 
 7.2.1.2
@@ -4300,6 +4326,10 @@ chiusura strade per lavori
 
 DT
 
+DCostr
+
+NO
+
 L
 
 7.2.1.2
@@ -4309,6 +4339,11 @@ L
 autorizzazione per scavi e costruzioni
 
 DT
+
+Sezione esercizio e
+manutenzione
+
+NO
 
 L
 
@@ -4321,6 +4356,12 @@ ordine di rimozione, esecuzione
 sostitutiva e contravvenzioni di
 pertinenza strade cantonali
 
+DT
+
+AISN
+
+NO
+
 L
 
 7.2.1.4
@@ -4331,31 +4372,9 @@ L
 allestimento del piano cantonale dei
 sentieri e pubblicazione
 
-NO
-
-NO
-
-NO
-DCostr
-Sezione esercizio e
-manutenzione
-DCostr
-
-NO
-NO
-NO
-
-DT
-
-Sezione esercizio e
-manutenzione
-AISN
-
 DT
 
 Sezione dei trasporti
-
-NO
 
 NO
 
@@ -4366,7 +4385,7 @@ L
 11 cpv. 1 elaborazione progetto, preventivo e piano DT
 finanziario per nuovi sentieri
 
-Sezione dei trasporti
+Sezione della mobilità
 
 NO
 
@@ -4380,7 +4399,7 @@ segnalazione dei sentieri
 
 DT
 
-Sezione dei trasporti
+Sezione della mobilità
 
 NO
 
@@ -4393,7 +4412,7 @@ escursionistici
 
 DT
 
-Sezione dei trasporti
+Sezione della mobilità
 
 NO
 
@@ -4408,7 +4427,7 @@ escursionistico
 
 DT
 
-Sezione dei trasporti
+Sezione della mobilità
 
 NO
 
@@ -4421,34 +4440,40 @@ L
 accordi per acquisizione fondi nell’ambito CdS
 del raggruppamento terreni
 
+AISN sino a fr. 50'000.–
+Servizi generali sino a fr.
+100'000.–
+
 NO
 
 L
 
 7.4.1.1
 
-11 cpv. 1 autorizzazione ad intimare l’offerta di
+11 cpv. 1, autorizzazione ad intimare l’offerta di
 17 e 44 trasporto ed il progetto di Comunità
 tariffale
 
-AISN sino a fr. 50'000.–
-Servizi generali sino a fr.
-100'000.–
-Sezione dei trasporti
+CdS
+
+Sezione della mobilità
+
+NO
 
 L
 
 7.4.1.1
 
 16 e
-autorizzazione a stipulare mandati di CdS
+autorizzazione a stipulare mandati di
+CdS
 17 cpv. 4 prestazione e contratti per Comunità
-tariﬀali, secondo modalità e importi dei
+tariffali, secondo modalità e importi dei
 relativi Decreti legislativi (art. 12 cpv. 1) o
 delle risoluzioni governative (art. 12 cpv.
 2)
 
-Sezione dei trasporti
+Sezione della mobilità
 
 NO
 
@@ -4456,10 +4481,7 @@ L
 
 7.4.4.1
 
-2, 3, 5, 6, Dichiarazione
-utilità
-pubblica
-e CdS
+2, 3, 5, 6, dichiarazione utilità pubblica e
 7, 9, 13 concessione dell’impianto e esercizio di
 telefoni, compresa l’evasione delle
 opposizioni
@@ -4472,8 +4494,10 @@ L
 
 29
 
+CdS
+
 multe per infrazioni alla legge sulle funi CdS
-metalliche sino a fr. 500.– (1'000.– per la
+metalliche sino a fr. 500.– (1000.– per la
 recidiva)
 
 Sezione forestale
@@ -4486,10 +4510,6 @@ DA/DCostr sino a
 fr. 100'000.–
 DA/DCostr sino a fr.
 100'000.–
-
-NO
-
-CdS
 
 NO
 
@@ -4558,11 +4578,14 @@ L
 
 8 cpv. 2
 
+Ufficio caccia e pesca
+
+NO
+
 revoca della patente ottenuta in contrasto DT
 all’art. 8 LCC
 
-Ufficio caccia e pesca
-
+NO
 NO
 
 L
@@ -4571,16 +4594,20 @@ L
 
 17 let. a
 
+L
+
+8.5.1.1
+
+L
+
 estensione provvisoria dei periodi di
 caccia
+
+CdS
 
 DA
 
 NO
-
-L
-
-8.5.1.1
 
 34 cpv. 4 rilascio del permesso per l’uso di trappole DT
 a trabocchetto nelle immediate adiacenze
@@ -4590,13 +4617,6 @@ non protetti
 Ufficio caccia e pesca
 
 NO
-
-CdS
-
-NO
-NO
-
-L
 
 8.5.1.1
 
@@ -4674,9 +4694,7 @@ L
 
 9.1.1.2
 
-3 cpv. 4
-
-addebito al perturbatore dei costi
+3 cpv. 4 addebito al perturbatore dei costi
 d’intervento in caso d’inquinamento
 
 CdS
@@ -4780,8 +4798,7 @@ L
 
 45-50
 
-ordini di allacciamento alla rete delle
-Dipartimento
+ordini di allacciamento alla rete delle Dipartimento
 canalizzazioni o per sistemi speciali di
 evacuazione e depurazione
 
@@ -4801,8 +4818,6 @@ approvazione impianti comunali o
 consortili per l’evacuazione o
 depurazione delle acque
 
-DA
-
 a) Ufficio canalizzazioni per NO
 singoli collettori quali
 elementi di un PGC
@@ -4813,6 +4828,12 @@ impianti di depurazione
 pubblici, e per progetti
 generali consortili
 equiparabili ad un PGC
+
+DT
+
+DA
+
+NO
 
 L
 
@@ -4843,10 +4864,6 @@ Sezione protezione aria e
 acqua
 
 SI
-
-DT
-
-NO
 
 L
 
@@ -4880,6 +4897,12 @@ L
 
 9.1.1.2
 
+61 cpv. decisioni di sospensione attività o
+5,
+d’esecuzione sostitutiva
+126
+65 cpv. 3 ordine di rimozione discariche
+
 DT
 
 DA
@@ -4890,13 +4913,10 @@ L
 
 9.1.1.2
 
-61 cpv. decisioni di sospensione attività o
-5,
-d’esecuzione sostitutiva
-126
-65 cpv. 3 ordine di rimozione discariche
-
 DT
+
+Sezione protezione aria e
+acqua
 
 SI
 
@@ -4907,9 +4927,9 @@ L
 69 cpv. 2 approvazione impianti pubblici o privati DT
 per l’eliminazione o il riciclaggio rifiuti
 
-Sezione protezione aria e
-acqua
 DA
+
+NO
 
 L
 
@@ -4923,10 +4943,7 @@ separatori idrocarburi
 
 DT
 
-Ufficio industrie e
-idrocarburi
-
-NO
+Ufficio industrie e idrocarburi NO
 
 L
 
@@ -4964,23 +4981,17 @@ L
 
 9.1.1.2
 
-112-120 concessione sussidi per le spese di
-allestimento PGS, piani di protezione
-delle captazioni di acqua potabile
-
 CdS
-
-NO
 
 L
 
 9.1.1.2
 
+112-120 concessione sussidi per le spese di
+allestimento PGS, piani di protezione
+delle captazioni di acqua potabile
 126
-
 provvedimenti coattivi
-
-DT
 
 L
 
@@ -5012,21 +5023,20 @@ sotterranee
 DT
 CdS
 
-Sez. protezione aria e
-acqua
+Sez. protezione aria e acqua NO
 sino a fr. 30'000.–
 DA sino a fr. 100'000.–
-Sez. protezione aria e
-acqua
+Sez. protezione aria e acqua NO
 sino a fr. 10'000.–
 DA sino a fr. 50'000.–
-Sez. protezione aria e
-acqua
+Sez. protezione aria e acqua NO
 sino a fr. 10'000.–
 DA sino a fr. 50'000.–
 Ufficio competente
+SI
 della Sezione aria e acqua
 DA
+NO
 
 L
 
@@ -5063,10 +5073,8 @@ L
 
 33
 
-Multe in materia di acque sotterranee
+Multe in materia di acque sotterranee DT
 sino a fr. 20'000.--
-
-DT
 
 DA
 
@@ -5086,6 +5094,8 @@ DC
 
 NO
 
+DT
+
 L
 
 9.1.4.1
@@ -5095,15 +5105,17 @@ L
 autorizzazioni ai Consorzi per il
 prelievo di contributi
 
-DPT/DA/DCostr
-
-NO
-
 L
 
 9.1.4.1
 
 24
+
+L
+
+DSTM/DA/DCostr
+
+NO
 
 autorizzazione alla cessione di terreni CdS
 bonificati
@@ -5114,31 +5126,16 @@ sino a fr. 100'000.–
 
 NO
 
-DT
-
-NO
-
-NO
-
-NO
-
-SI
-NO
-
-L
-
 9.2.1.2
 
-6 cpv. 1
-
-concessione sussidi per impianti di
+6 cpv. 1 concessione sussidi per impianti di
 CdS
 evacuazione e di smaltimento dei rifiuti
 
 Ufficio competente della
 Sezione protezione aria,
-acqua
-e suolo fino a fr. 30'000.–
+acqua e suolo fino a fr.
+30'000.–
 DA sino a fr. 100'000.–
 
 NO
@@ -5154,8 +5151,8 @@ conservazione del paesaggio
 
 CdS
 
-SPU sino a fr. 10'000.–
-DPT sino a fr. 50'000.–
+SST sino a fr. 10'000.–
+DSTM sino a fr. 50'000.–
 
 SI
 
@@ -5164,54 +5161,70 @@ DL
 9.3.1.1
 
 6
+
+ordine di restituzione sussidi in materia CdS
+di DLBN
+
+SST sino a fr. 10'000.–
+DSTM sino a fr. 50'000.–
+
+SI
+
+DL
 
 9.3.1.1
 
 9
 
-SPU sino a fr. 10'000.–
-DPT sino a fr. 50'000.–
-SBMA fino a fr. 30'000.–
+multe in materia di protezione della
+natura
+
+SST fino a fr. 30'000.–
 
 SI
 
-DL
+R
 
-ordine di restituzione sussidi in materia CdS
-di DLBN
-multe in materia di protezione della
-DT
-natura
+9.3.1.1.1
+
+1
+
+La protezione delle cose immobili che CdS
+concorrono a costituire le bellezze
+naturali del paese e il uso aspetto
+caratteristico
+
+Ufficio natura e paesaggio
+
+NO
 
 O
 
 9.3.1.4
 
-6
+6 a-h
 
 rilascio permessi speciali per attività
 specifiche nelle Bolle di Magadino
 
 DT
 
-Ufficio protezione della
-natura
+Ufficio della natura e del
+paesaggio
 
-NO
+SI
 
 O
 
 9.3.1.4
 
-7 cpv. 2
-
-richieste di deroghe all’Ordinanza sulla DT
+7 cpv. 2 richieste di deroghe all’Ordinanza sulla DT
 protezione delle Bolle di Magadino
 
-Ufficio protezione della
-natura
+Ufficio della natura e del
+paesaggio
 
-NO
+SI
 
 DL
 
@@ -5233,9 +5246,7 @@ DL
 
 9.3.1.5
 
-4 cpv. 4
-
-autorizzazione preventiva per ricerca
+4 cpv. 4 autorizzazione preventiva per ricerca
 rocce, minerali e fossili a scopo
 scientifico
 
@@ -5254,6 +5265,10 @@ L
 
 atti espropriativi per monumenti storici CdS
 
+AISN sino a fr. 50'000.–
+Servizi generali
+sino a fr. 100'000.–
+
 NO
 
 L
@@ -5267,6 +5282,11 @@ CdS
 restauro di monumenti appartenenti ad
 enti di diritto pubblico o privato
 
+SST sino a fr. 30'000.–
+DSTM sino a fr. 100'000.–
+
+NO
+
 L
 
 9.3.2.1
@@ -5276,15 +5296,9 @@ CdS
 menzione di obbligo di restituzione dei
 sussidi
 
-AISN sino a fr. 50'000.–
-Servizi generali
-sino a fr. 100'000.–
-Sezione beni monumentali
-e ambientali sino a fr.
-30'000.–Divisione della
-pianificazione sino a fr.
-100'000.–
 Ufficio dei beni culturali
+
+NO
 
 L
 
@@ -5298,40 +5312,38 @@ sussidi
 
 Ufficio dei beni culturali
 
-NO
-
 L
 
 9.3.2.1
 
 49
 
-SI
+SST
 
 L
 
 9.4.1.1
 
-3, 10 ss
-e 31
-
-Sezione beni monumentali
-ed ambientali
-AISN
-
-multe in materia di monumenti storici DT
-ed artistici sino a fr. 30'000.–
-ordine di rimozione, esecuzione
+3, 10 ss ordine di rimozione, esecuzione
 CdS/DT
+e 31
 sostitutiva e contravvenzioni in materia
 di demanio pubblico
 
+multe in materia di monumenti storici
+ed artistici sino a fr. 30'000.–
+
+DT
+
+DT
+
+DT
+
+AISN
+
+NO
+
 SI
-
-NO
-
-NO
-
 NO
 
 Pubblicato nel BU 2000, 167.
@@ -5344,8 +5356,8 @@ Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU
 BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU 2003, 145; BU
 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU
 2005, 44; BU 2005, 45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005,
-452; BU 2006, 68; BU 2006, 78: BU 2006, 126.
-L’allegato è aggiornato al 17 marzo 2006.
+452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006, 259; BU 2006, 308.
+L’allegato è aggiornato al 25 agosto 2006.
 
 Note:
 1)
