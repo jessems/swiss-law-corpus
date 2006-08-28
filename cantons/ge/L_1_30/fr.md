@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d'application de la loi fédérale sur l'aménagement du territoire"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/172415/fr"
+version: "2006-08-29"
+source: "https://www.lexfind.ch/tolv/172417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -386,17 +386,14 @@ constructions et installations, en dérogeant au besoin aux normes de la 5e zone
 du 9 mars 1929, pour l'adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune
 concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l'issue de
 l'enquête publique. Le silence de la commune vaut approbation sans réserve.(37)
-9 Conformément à l'article 27C de la présente loi, hors des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal, le département des constructions et des
-technologies de l'information(43), par voie dérogatoire, délivre, après adoption d'un plan localisé agricole, des autorisations de construire pour des exploitations existantes et portant sur
-des constructions et installations dépassant le cadre de ce qui peut être admis au titre du développement interne au sens de l'article 16a de la LAT. (37)
 Art. 21(1) Constructions
 1 Les bâtiments d'habitation et les bâtiments d'exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d'habitation ceux nécessaires à l'exploitant, à sa proche famille ainsi qu'à ses employés.
-
 3 Le département des constructions et des technologies de l'information (43) peut assortir l'autorisation de construire d'autres conditions ou charges propres à assurer le maintien des
 constructions et installations à leur affectation agricole.
 
 Section 3(38) Zones de hameaux
+
 Art. 22(38) Zone de hameaux
 1 Lorsque les circonstances le justifient, notamment lorsqu'une partie importante d'un hameau sis en zone agricole n'est manifestement plus affectée à l'agriculture, le Grand Conseil
 peut le déclasser en zone de hameaux. Ce déclassement se fonde sur une étude d'aménagement élaborée par la commune ou par le département, en collaboration, et après
@@ -484,6 +481,7 @@ c) le maintien par un plan de site.
 Chapitre IV(1) Zones protégées
 Art. 28(18) Zones protégées
 Les zones de la Vieille-Ville et du secteur sud des anciennes fortifications, du vieux Carouge, les ensembles du XIX e et du début du XX e siècle, le secteur Rôtisserie-Pélisserie, ainsi
+
 que les villages protégés font l'objet de dispositions particulières incluses dans la loi sur les constructions.
 
 Chapitre V(1) Zones à protéger
@@ -574,10 +572,10 @@ Art. 32(3) Plans de zones
 l'entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l'article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
-
 Art. 33(1) Plans communaux
 Le Conseil d'Etat est chargé, au fur et à mesure des besoins, d'établir et d'adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l'ensemble du territoire cantonal.
+
 Art. 34(40) Recours contre les décisions du département
 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département des
 constructions et des technologies de l'information (43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
@@ -605,7 +603,7 @@ Date d'adoption Entrée en vigueur
 
 L 1 30
 
-L d'application de la loi fédérale sur l'aménagement du territoire
+L d’application de la loi fédérale sur l’aménagement du territoire
 
 04.06.1987
 
@@ -704,12 +702,14 @@ L d'application de la loi fédérale sur l'aménagement du territoire
 24.09.2004
 28.04.2005
 30.05.2006
+09.06.2006
 
 31.01.2004
 29.05.2004
 30.11.2004
 28.06.2005
 30.05.2006
+29.08.2006
 
 Modifications et commentaire :
 1. n. : chap. III du titre III (18-27),
@@ -720,7 +720,7 @@ n.t. : 12
 3. n. : 34;
 n.t. : 13/1, 14, 17/1, 19/2b, 29/c-f, 32,
 titre V
-a. ad 32/1 : plans à disposition au service des plans de zones et de l'information du département de l'aménagement, de l'équipement et du logement
+a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
 4. n. : 29/h
 5. n. : 22/2-3
 6. n. : 26A; n.t. : 22/1; a. : 26/3
@@ -765,4 +765,5 @@ section 4-6 du chap. III du titre III) section 3 du chap. III du titre III
 40. n. : 13A-13B; n.t. : 34; a. : 17
 41. a. : 27D/2d
 42. n.t. : 13/1e
-43. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
+43. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34)
+44. a. : 20/9
