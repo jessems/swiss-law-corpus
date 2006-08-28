@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 17"
 title: "Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/176173/fr"
+version: "2006-08-29"
+source: "https://www.lexfind.ch/tolv/176174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31487"
 format: "pdf"
 ---
@@ -28,14 +28,13 @@ La présente loi s'applique aux magistrats et aux membres du personnel de l'Etat
 l'Etat.
 
 Chapitre II Traitements et prime de fidélité
-Art. 2 (1) Annuités
-1 Pour l'année 2004, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des
-établissements hospitaliers, du 21 décembre 1973, sont différées de six mois et ce sans aucune compensation rétroactive.
-2 Pour l'année 2005, les augmentations annuelles sont suspendues.
-Art. 3 (1) Primes de fidélité
-1 Pour l'année 2004, la progression de la prime de fidélité de l'article 16 de la loi sur le traitement, réduite de moitié, est de 2,5%.
-2 Pour l'année 2004, la prime de fidélité versée pour la première fois à un membre du personnel est diminuée de 2,5%.
-3 Pour l'année 2005, la progression de la prime de fidélité est suspendue.
+Art. 2 (2) Annuités
+Pour l'année 2006, les augmentations annuelles dues selon l'article 12 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des
+établissements hospitaliers, du 21 décembre 1973, sont différées de 6 mois et ce sans aucune compensation rétroactive.
+Art. 3 (2) Primes de fidélité
+1 Pour l'année 2006, la progression de la prime de fidélité est suspendue sous réserve de l'alinéa 2.
+2 Pour l'année 2006, la prime de fidélité perçue pour la première fois par un membre du personnel est versée au taux de l'article 16 alinéa 2 de la loi concernant le traitement et les
+diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
 
 Chapitre III Dispositions finales
 Art. 4 Clause abrogatoire
@@ -61,10 +60,11 @@ progression de la prime de fidélité
 24.08.2004
 
 17.12.2004
+23.06.2006
 
 01.01.2005
+29.08.2006
 
 Modifications :
 1. n.t. : 2, 3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 2, 3
