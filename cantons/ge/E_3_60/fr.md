@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d'application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2002-06-19"
-source: "https://www.lexfind.ch/tolv/175195/fr"
+version: "2006-08-29"
+source: "https://www.lexfind.ch/tolv/175196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -242,7 +242,8 @@ En cas de renvoi de vente, soit parce que les enchères n'ont pas atteint le pri
 vente, faute par l'adjudicataire d'avoir payé dans le délai, les nouvelles enchères doivent être précédées de la publicité prévue à l'article 33 de la présente loi.
 Art. 36(21)
 Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de se conformer aux obligations imposées aux notaires, en ce qui concerne les inscriptions au registre foncier.
-Art. 37(22)
+Art. 37(23) Département des finances
+Le département des finances est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale sur la poursuite pour dettes et la faillite.
 Art. 38
 La loi du 22 juin 1929 règle tout ce qui concerne la caisse publique de prêts sur gages.
 Art. 39(21)
@@ -342,5 +343,5 @@ n.t. : 1-4, 10-11-14, 15/2, 20/1k, 36, 39, 41-42;
 01.12.2002
 22. a. : 37 (ATF 128 I 206)
 19.06.2002 19.06.2002
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+23. n. : 37
+23.06.2006 29.08.2006
