@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Accord du 17 septembre 1992 entre les États de l'AELE et Israël (avec prot., conclusions)"
 lang: "fr"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20040513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20040513-fr-pdf-a.pdf"
+version: "2006-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20060829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20060829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -596,6 +596,22 @@ b)
 
 les arrangements appliqués par les Etats de l’AELE vis-à-vis d’Israël ne devront donner lieu à aucune discrimination entre les ressortissants, les compagnies ou les entreprises d’Israël.
 
+Art. 25bis10
+
+Procédure d’arbitrage
+
+1. Les différends entre Etats parties au présent Accord quant à l’interprétation de
+leurs droits et obligations qui n’ont pas été réglés par des consultations ou dans le
+cadre du comité mixte dans un délai de six mois, peuvent être soumis à l’arbitrage
+par tout Etat partie au différend, qui en adressera la notification écrite à l’autre Etat
+partie. Une copie de cette notification est communiquée à tous les Etats parties au
+présent Accord.
+2. La constitution et le fonctionnement du tribunal arbitral sont régis par l’annexe
+VIII.
+3. Le tribunal arbitral règle le différend selon les dispositions du présent Accord et
+conformément aux règles et aux principes du droit international en vigueur.
+4. La sentence du tribunal arbitral est définitive et obligatoire pour les Etats parties
+au différend.
 Art. 26
 
 Institution du Comité mixte
@@ -606,6 +622,18 @@ Le Comité mixte est chargé de la gestion de l’Accord et veille à sa bonne e
 échanges d’informations et, à la demande de l’une d’entre elles, se consultent au sein
 du Comité mixte. Celui-ci étudie en permanence la possibilité de poursuivre
 l’élimination des obstacles aux échanges entre les Etats de l’AELE et Israël.
+
+10
+
+Introduit par la D n° 5/1997 du Comité mixte AELE-Israël du 12 nov. 1997, en vigueur
+pour la Suisse depuis le 29 août 2006 (RO 2010 4527).
+
+11
+
+0.632.314.491
+
+Régime tarifaire AELE
+
 3. Le Comité mixte peut, dans les conditions prévues au par. 3 de l’art. 27, prendre
 des décisions dans les cas prévus au présent Accord. Sur les autres sujets, le Comité
 mixte peut formuler des recommandations.
@@ -623,13 +651,6 @@ décision entre en vigueur, si elle ne fait pas elle-même mention d’une date 
 4. Aux fins du présent Accord, le Comité mixte établit son règlement intérieur qui
 contient notamment des dispositions relatives à la convocation de ses réunions, à la
 désignation de son président et au mandat de ce dernier.
-
-11
-
-0.632.314.491
-
-Régime tarifaire AELE
-
 5. La Comité mixte peut décider de constituer tout sous-comité ou groupe de travail
 propre à l’assister dans l’accomplissement de ses tâches.
 Art. 28
@@ -657,6 +678,12 @@ celui qui est réservé aux opérateurs nationaux et étrangers sur le territoir
 arrangements résultant de ces négociations seront au besoin soumis à la ratification
 ou à l’approbation des Parties selon leurs propres procédures. Ils seront appliqués
 dans le cadre du présent Accord.
+12
+
+0.632.314.491
+
+Ac. avec Israël
+
 Art. 30
 
 Protocoles et annexes
@@ -676,13 +703,6 @@ Art. 32
 Application territoriale
 
 Le présent Accord s’applique sur le territoire des Parties.
-
-12
-
-0.632.314.491
-
-Ac. avec Israël
-
 Art. 33
 
 Entrée en vigueur
@@ -716,6 +736,13 @@ Adhésion
 présent Accord, à condition que le Comité mixte décide d’approuver son adhésion
 dans les termes et aux conditions énoncés dans la décision. L’instrument d’adhésion
 est remis au gouvernement dépositaire.
+
+13
+
+0.632.314.491
+
+Régime tarifaire AELE
+
 2. A l’égard de l’Etat qui décide d’y adhérer, l’Accord entre en vigueur le premier
 jour du troisième mois qui suit le dépôt de son instrument d’adhésion.
 Art. 36
@@ -729,17 +756,11 @@ Etats de l’AELE se retirent, il expire à la fin de la période du dernier pr�
 3. Tout Etat membre de l’AELE qui se retire de la Convention instituant
 l’Association européenne de libre-échange cesse ipso facto d’être partie au présent
 Accord le jour même où son retrait prend effet.
-
-13
-
-0.632.314.491
 Art. 37
-
-Régime tarifaire AELE
 
 Le Dépositaire
 
-Le Gouvernement de la Norvège10, agissant en qualité de gouvernement dépositaire,
+Le Gouvernement de la Norvège11, agissant en qualité de gouvernement dépositaire,
 notifie à tous les Etats qui ont signé le présent Accord ou qui y ont adhéré le dépôt
 de tout instrument de ratification, d’acceptation ou d’adhésion, l’entrée en vigueur
 du présent Accord, son expiration ou sa dénonciation par l’une ou l’autre des Parties.
@@ -747,7 +768,7 @@ En foi de quoi, les plénipotentiaires soussignés, dûment autorisés à cet ef
 signé le présent Accord.
 Fait à Genève, le 17 septembre 1992, le texte anglais faisant foi, en un seul exemplaire qui sera déposé auprès du gouvernement de la Suède. Le gouvernement dépositaire en transmettra copie certifiée conforme à tous les Etats signataires et adhérents.
 
-10
+11
 
 14
 
@@ -866,7 +887,7 @@ une liste des articles faisant l’objet de licences automatiques d’importatio
 Règles d’origine
 13. Au sujet de la Note explicative 7 de l’Annexe I au protocole B, il est convenu
 que jusqu’à ce qu’Israël devienne Partie à l’accord relatif à la mise en œuvre de
-l’article VII du GATT11, ce pays définira la «valeur en douane» conformément à la
+l’article VII du GATT12, ce pays définira la «valeur en douane» conformément à la
 convention sur la valeur en douane des marchandises.
 14. Israël a l’intention d’adhérer à l’accord relatif à la mise en œuvre de l’art. VII du
 GATT au plus tard cinq ans après l’entrée en vigueur du présent Accord.
@@ -892,7 +913,7 @@ l’importation, à l’exportation ou au transit de marchandises, justifiées p
 religieux ou rituels, sont compatibles avec l’Accord, à condition qu’elles soient
 appliquées en conformité avec le principe du traitement national, suivant les modalités prévues par l’art. 8 de l’Accord et dans le respect de ses dispositions.
 
-11
+12
 
 RS 0.632.231.3
 
@@ -984,6 +1005,7 @@ Difficultés de balance des paiements ..........................................
 Procédures d’application des mesures de sauvegarde ..................Art. 23
 Exceptions au titre de la sécurité .................................................Art. 24
 Non-discrimination ......................................................................Art. 25
+Procédure d'arbitrage ............................................................... Art. 25bis
 Institution du Comité mixte .........................................................Art. 26
 Procédures du Comité mixte ........................................................Art. 27
 Clause évolutive ..........................................................................Art. 28
@@ -993,13 +1015,13 @@ Unions douanières, zones de libre-échange et commerce
 frontalier ......................................................................................Art. 31
 Application territoriale.................................................................Art. 32
 Entrée en vigueur .........................................................................Art. 33
-Amendements ..............................................................................Art. 34
 20
 
 0.632.314.491
 
 Ac. avec Israël
 
+Amendements ............................................................................. Art. 34
 Adhésion ..................................................................................... Art. 35
 Retrait et expiration .................................................................... Art. 36
 Le Dépositaire............................................................................. Art. 37
@@ -1013,7 +1035,7 @@ Conclusions conjointes sur les exportations en provenance des Territoires
 
 Régime tarifaire AELE
 
-Liste des annexes12
+Liste des annexes13
 Record of
 Relating to the Agreement between the EFTA States and Israel;
 Understandings protocole d’entente
@@ -1076,7 +1098,7 @@ Protocol B
 Protocol C
 Annex III
 
-12
+13
 
 22
 

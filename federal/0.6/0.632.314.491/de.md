@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Abkommen vom 17. September 1992 zwischen den EFTA-Staaten und Israel (mit Verständigungsprotokoll, Erkl. und Anhängen)"
 lang: "de"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20040513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20040513-de-pdf-a.pdf"
+version: "2006-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20060829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20060829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -168,7 +168,7 @@ und Massnahmen gleicher Wirkung beseitigt.
 4
 
 Eingefügt durch Beschluss 3/2005 vom 15. Juni 2005 des Gemischten Ausschusses
-EFTA-Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die
+EFTA–Israel, von der BVers genehmigt am 15. März 2008 und in Kraft getreten für die
 Schweiz am 11. Juli 2008 (AS 2008 3967 3759; BBl 2006 1767).
 
 3
@@ -482,7 +482,7 @@ Bestandteil dieses Abkommens erklärt.
 
 10
 
-Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA-Israel vom
+Fassung gemäss Beschluss 4/2005 des Gemischten Ausschusses EFTA–Israel vom
 15. Juni 2005, von der BVers genehmigt am 15. März 2006 und für die Schweiz in Kraft
 seit 11. Juli 2008 (AS 2008 3761 3759; BBl 2006 1767).
 SR 0.632.20 Anhang 1A.1
@@ -586,6 +586,32 @@ b)
 
 sollen die von den EFTA-Staaten gegenüber Israel angewandten Vorschriften keine Diskriminierung zwischen den israelischen Staatsangehörigen, Unternehmen oder Firmen schaffen.
 
+Art. 25bis11
+
+Schiedsverfahren
+
+l. Bei Streitfällen zwischen Vertragsstaaten, die sich auf die Interpretation der
+Rechte und Pflichten der Vertragsstaaten beziehen und die nicht innerhalb von sechs
+Monaten mittels Konsultationen oder im Gemischten Ausschuss geregelt werden
+konnten, kann ein vom Streitfall betroffener Vertragsstaat mittels einer schriftlichen
+11
+
+Eingefügt durch Beschluss 5/1997 des Gemischten Ausschusses EFTA–Israel vom
+12. Nov. 1997, in Kraft für die Schweiz seit 29. Aug. 2006 (AS 2010 4527).
+
+11
+
+0.632.314.491
+
+Zollbehandlung EFTA
+
+Notifikation an den anderen vom Streitfall betroffenen Vertragsstaat das Schiedsgerichtsverfahren einleiten. Eine Kopie dieser Notifikation wird allen Vertragsstaaten
+zugesandt.
+2. Die Zusammensetzung und Arbeitsweise des Schiedsgerichtes ist im Anhang
+VIII geregelt.
+3. Das Schiedsgericht entscheidet den Streitfall in Übereinstimmung mit den Bestimmungen dieses Abkommens und den anwendbaren Regeln und Prinzipien des
+internationalen Rechts.
+4. Der Urteilsspruch des Schiedsgerichtes ist endgültig und bindet die Streitparteien.
 Art. 26
 
 Einsetzung des Gemischten Ausschusses
@@ -595,13 +621,6 @@ Der Gemischte Ausschuss ist mit der Verwaltung des Abkommens betraut und sorgt
 für dessen ordnungsgemässe Durchführung.
 2. Zur ordnungsgemässen Durchführung dieses Abkommens tauschen die Parteien
 Informationen aus und halten auf Antrag einer Partei im Gemischten Ausschuss
-
-11
-
-0.632.314.491
-
-Zollbehandlung EFTA
-
 Konsultationen ab. Der Ausschuss prüft laufend die Möglichkeit, die Handelsschranken zwischen den EFTA-Staaten und Israel weiter abzubauen.
 3. Der Gemischte Ausschuss kann gemäss den Voraussetzungen in Artikel 27
 Absatz 3 in den in diesem Abkommen vorgesehenen Fällen Beschlüsse fassen. In
@@ -623,7 +642,14 @@ Geschäftsordnung, die unter anderem Bestimmungen über die Einberufung von
 Sitzungen und über die Ernennung und die Amtsdauer des Vorsitzenden enthält.
 5. Der Gemischte Ausschuss kann die Einsetzung von Unterausschüssen und Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur Seite
 stehen.
+
+12
+
+Abk. zwischen den EFTA-Staaten und Israel
+
 Art. 28
+
+0.632.314.491
 
 Evolutivklausel
 
@@ -645,13 +671,6 @@ jener der Dienstleistungen und der Investitionen. Im Rahmen ihrer Bemühungen um
 eine schrittweise Vertiefung und Ausweitung ihrer Kooperation arbeiten sie zusammen, um eine schrittweise Liberalisierung und eine gegenseitige Marktöffnung für
 Investitionen und für den Handel mit Dienstleistungen zu erreichen. Sie berücksichtigen dabei die einschlägigen Arbeiten des GATT. Sie trachten danach, einander
 eine nicht ungünstigere Behandlung einzuräumen als den auf ihren Staatsgebieten
-
-12
-
-Abk. zwischen den EFTA-Staaten und Israel
-
-0.632.314.491
-
 tätigen einheimischen und ausländischen Unternehmen, vorausgesetzt, dass ein
 Gleichgewicht der Rechte und Pflichten zwischen den Parteien besteht.
 2. Die Modalitäten dieser Zusammenarbeit werden im Gemischten Ausschuss
@@ -675,7 +694,13 @@ Art. 32
 Räumlicher Anwendungsbereich
 
 Dieses Abkommen findet im Gebiet der Parteien Anwendung.
+
+13
+
+0.632.314.491
 Art. 33
+
+Zollbehandlung EFTA
 
 Inkrafttreten
 
@@ -699,13 +724,7 @@ Sofern es sich nicht um Änderungen im Sinne von Artikel 30 handelt, die vom
 Gemischten Ausschuss zu beschliessen sind, werden Änderungen dieses Abkommens den Parteien zur Ratifikation oder Genehmigung unterbreitet; sie treten in
 Kraft, sobald sie von allen Parteien ratifiziert oder genehmigt worden sind. Die
 Ratifikations- oder Genehmigungsurkunden werden beim Depositarstaat hinterlegt.
-
-13
-
-0.632.314.491
 Art. 35
-
-Zollbehandlung EFTA
 
 Beitritt
 
@@ -722,13 +741,23 @@ dem Zeitpunkt, an welchem der Depositarstaat die Notifikation erhalten hat, wirk
 2. Tritt Israel zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist, und
 treten alle EFTA-Staaten zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
 3. Jeder EFTA-Staat, der vom Übereinkommen zur Errichtung der Europäischen
-Freihandelsassoziation11 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
+Freihandelsassoziation12 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
 Abkommens zu sein.
+12
+
+14
+
+SR 0.632.31
+
+Abk. zwischen den EFTA-Staaten und Israel
+
 Art. 37
+
+0.632.314.491
 
 Depositar
 
-Die Regierung Norwegens12, die als Depositar handelt, notifiziert allen Staaten,
+Die Regierung Norwegens13, die als Depositar handelt, notifiziert allen Staaten,
 welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten dieses Abkommens, seine Erlöschung oder jeden Rücktritt vom Abkommen.
 Zu Urkund dessen haben die Unterzeichner, die hiezu gebührend bevollmächtigt
 sind, das vorliegende Abkommen unterzeichnet.
@@ -736,18 +765,16 @@ Geschehen zu Genf, am 17. September 1992, in einer einzigen verbindlichen Ausfer
 Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten,
 eine beglaubigte Abschrift übermitteln.
 
-11
-12
+13
 
-14
-
-SR 0.632.31
 Formulierung gemäss Beschluss 5/1996 des Gemischten Ausschusses EFTA-Israel vom
 14. Febr. 1996, für die Schweiz in Kraft seit 13. Mai 2004 (AS 2010 4525).
 
-Abk. zwischen den EFTA-Staaten und Israel
+15
 
 0.632.314.491
+
+Zollbehandlung EFTA
 
 Verständigungsprotokoll
 Einfuhrabgabe
@@ -792,14 +819,15 @@ bezüglich welcher das Vergehen begangen wurde.
 Status verlieren, wenn er:
 a)
 
+16
+
 eines Steuerdeliktes gemäss Absatz 5 Buchstabe b) überführt wurde oder
 
-15
+Abk. zwischen den EFTA-Staaten und Israel
 
-0.632.314.491
 b)
 
-Zollbehandlung EFTA
+0.632.314.491
 
 während des vorangegangenen Kalenderjahres und während mindestens eines zusätzlichen Jahres innerhalb der vorangegangenen fünf Jahre Einfuhren
 getätigt hat, deren Gesamtwert den für das laufende Jahr geltenden Schwellenwert nicht übersteigt.
@@ -836,16 +864,16 @@ Einfuhr- und Ausfuhrbewilligungen
 innert 14 Tagen erteilt werden. Die Parteien vereinbaren zudem, sich mit dem Inkrafttreten des Abkommens gegenseitig eine Liste von Erzeugnissen zu unterbreiten,
 für welche die Einfuhrbewilligungen automatisch erteilt werden.
 
-16
-
-Abk. zwischen den EFTA-Staaten und Israel
+17
 
 0.632.314.491
+
+Zollbehandlung EFTA
 
 Ursprungsregeln
 13. Was die erklärende Notiz Nr. 7 in Anhang 1 von Protokoll B anbetrifft, so
 besteht Einvernehmen darüber, dass Israel bis zu seinem Beitritt zum Abkommen
-über die Durchführung von Artikel VII des GATT13 den «Zollwert» im Einklang mit
+über die Durchführung von Artikel VII des GATT14 den «Zollwert» im Einklang mit
 dem Übereinkommen über den Zollwert der Waren bestimmen wird.
 14. Israel beabsichtigt, dem GATT-Abkommen über die Durchführung von Artikel
 VII des GATT spätestens fünf Jahre nach Inkrafttreten des vorliegenden Abkommens beizutreten.
@@ -870,29 +898,27 @@ Artikel 8 des Abkommens festgelegten Voraussetzungen und Bestimmungen angewandt 
 Rechte am geistigen Eigentum
 19. Die Parteien unternehmen im Einklang mit Artikel 15 des Abkommens Schritte,
 um
-
-13
-
 a)
+
+14
+
+18
 
 bis zum 1. Januar 1995 bezüglich des internationalen Abkommens vom
 26. Oktober 1961 zum Schutz der ausübenden Künstler, der Hersteller von
 Tonträgern und der Sendeunternehmen (Rom Abkommen) die Ratifikation,
 den Beitritt sowie die Einhaltung sicherzustellen und alle Gesetze zu erlassen, welche notwendig sind, um dies zu ermöglichen;
 
-b)
-
-während eines Zeitraums von fünf Jahren nach dem Inkrafttreten des Abkommens sicherzustellen, dass aufgrund unterlassener Ausübung erteilte Li-
-
 SR 0.632.231.3
 
-17
+Abk. zwischen den EFTA-Staaten und Israel
+
+b)
 
 0.632.314.491
 
-Zollbehandlung EFTA
+während eines Zeitraums von fünf Jahren nach dem Inkrafttreten des Abkommens sicherzustellen, dass aufgrund unterlassener Ausübung erteilte Lizenzen in dem Masse verwendet werden, als sie zur Belieferung des einheimischen Marktes zu angemessenen Handelsbedingungen notwendig sind.
 
-zenzen in dem Masse verwendet werden, als sie zur Belieferung des einheimischen Marktes zu angemessenen Handelsbedingungen notwendig sind.
 Staatliche Beihilfen
 20. Die Regeln betreffend die staatlichen Beihilfen und ihre Anwendung werden
 vor Ende 1995 überprüft, namentlich um sie an alle Änderungen anzupassen, welche
@@ -907,11 +933,11 @@ Zusammenarbeit
 der Handelsbeziehungen durch Zusammenarbeit besprechen in Bereichen, welche
 mit dem Handel verbunden sind.
 
-18
-
-Abk. zwischen den EFTA-Staaten und Israel
+19
 
 0.632.314.491
+
+Zollbehandlung EFTA
 
 Gemeinsame Erklärung EFTA/Israel
 über Ausfuhren aus den Territorien
@@ -926,69 +952,69 @@ Zur Förderung ihrer Handelsinteressen bleibt es arabischen Produzenten und Expo
 Lokale arabische Handelskammern in den Gebieten sind befugt, Ursprungszeugnisse
 auszustellen.
 
-19
-
-0.632.314.491
-
-Zollbehandlung EFTA
-
-Inhaltsverzeichnis
-Zielsetzung ....................................................................................Art. 1
-Geltungsbereich .............................................................................Art. 2
-Ursprungsregeln.............................................................................Art. 3
-Einfuhrzölle und Abgaben gleicher Wirkung ................................Art. 4
-Fiskalzölle......................................................................................Art. 5
-Ausfuhrzölle und Abgaben gleicher Wirkung ...............................Art. 6
-Mengenmässige Beschränkungen und Massnahmen gleicher Wirkung .................................................................................Art. 7
-Nichtwirtschaftliche Gründe für Beschränkungen .........................Art. 8
-Staatsmonopole..............................................................................Art. 9
-Technische Vorschriften ..............................................................Art. 10
-Handel mit landwirtschaftlichen Erzeugnissen ............................Art. 11
-Interne Steuern.............................................................................Art. 12
-Zahlungen ....................................................................................Art. 13
-Öffentliches Beschaffungswesen .................................................Art. 14
-Schutz des geistigen Eigentums ...................................................Art. 15
-Erfüllung von Verpflichtungen ....................................................Art. 16
-Wettbewerbsregeln für Unternehmen ..........................................Art. 17
-Staatliche Beihilfen......................................................................Art. 18
-Anti-Dumping..............................................................................Art. 19
-Dringlichkeitsmassnahmen bei Einfuhren bestimmter Erzeugnisse .....................................................................................Art. 20
-Wiederausfuhr und ernster Versorgungsengpass .........................Art. 21
-Zahlungsbilanzschwierigkeiten....................................................Art. 22
-Verfahren für die Anwendung von Schutzmassnahmen ..............Art. 23
-Ausnahmen aus Gründen der Sicherheit ......................................Art. 24
-Nichtdiskriminierung ...................................................................Art. 25
-Einsetzung des Gemischten Ausschusses ....................................Art. 26
-Verfahren des Gemischten Ausschusses ......................................Art. 27
-Evolutivklausel ............................................................................Art. 28
-Dienstleistungen und Investitionen ..............................................Art. 29
-Protokolle und Anhänge ..............................................................Art. 30
-Zollunionen, Freihandelszonen und Grenzverkehr ......................Art. 31
-Räumlicher Anwendungsbereich .................................................Art. 32
-Inkrafttreten .................................................................................Art. 33
-Änderungen .................................................................................Art. 34
-
 20
 
 Abk. zwischen den EFTA-Staaten und Israel
 
 0.632.314.491
 
-Beitritt ......................................................................................... Art. 35
-Rücktritt und Beendigung ........................................................... Art. 36
-Depositar..................................................................................... Art. 37
-
-Verständigungsprotokoll
-Gemeinsame Erklärung EFTA/Israel über Ausfuhren
-aus den Territorien
-
+Inhaltsverzeichnis
+Zielsetzung.................................................................................... Art. 1
+Geltungsbereich ............................................................................ Art. 2
+Ursprungsregeln............................................................................ Art. 3
+Einfuhrzölle und Abgaben gleicher Wirkung ............................... Art. 4
+Fiskalzölle..................................................................................... Art. 5
+Ausfuhrzölle und Abgaben gleicher Wirkung .............................. Art. 6
+Mengenmässige Beschränkungen und Massnahmen gleicher Wirkung ................................................................................ Art. 7
+Nichtwirtschaftliche Gründe für Beschränkungen ........................ Art. 8
+Staatsmonopole ............................................................................. Art. 9
+Technische Vorschriften ............................................................. Art. 10
+Handel mit landwirtschaftlichen Erzeugnissen ........................... Art. 11
+Interne Steuern ............................................................................ Art. 12
+Zahlungen ................................................................................... Art. 13
+Öffentliches Beschaffungswesen ................................................ Art. 14
+Schutz des geistigen Eigentums .................................................. Art. 15
+Erfüllung von Verpflichtungen ................................................... Art. 16
+Wettbewerbsregeln für Unternehmen ......................................... Art. 17
+Staatliche Beihilfen ..................................................................... Art. 18
+Anti-Dumping ............................................................................. Art. 19
+Dringlichkeitsmassnahmen bei Einfuhren bestimmter Erzeugnisse..................................................................................... Art. 20
+Wiederausfuhr und ernster Versorgungsengpass ........................ Art. 21
+Zahlungsbilanzschwierigkeiten................................................... Art. 22
+Verfahren für die Anwendung von Schutzmassnahmen ............. Art. 23
+Ausnahmen aus Gründen der Sicherheit ..................................... Art. 24
+Nichtdiskriminierung .................................................................. Art. 25
+Schiedsverfahren...................................................................... Art. 25bis
+Einsetzung des Gemischten Ausschusses ................................... Art. 26
+Verfahren des Gemischten Ausschusses ..................................... Art. 27
+Evolutivklausel ........................................................................... Art. 28
+Dienstleistungen und Investitionen ............................................. Art. 29
+Protokolle und Anhänge ............................................................. Art. 30
+Zollunionen, Freihandelszonen und Grenzverkehr ..................... Art. 31
+Räumlicher Anwendungsbereich ................................................ Art. 32
+Inkrafttreten ................................................................................ Art. 33
+Änderungen ................................................................................ Art. 34
 21
 
 0.632.314.491
 
 Zollbehandlung EFTA
 
-Liste der Anhänge14
+Beitritt..........................................................................................Art. 35
+Rücktritt und Beendigung ............................................................Art. 36
+Depositar .....................................................................................Art. 37
+
+Verständigungsprotokoll
+Gemeinsame Erklärung EFTA/Israel über Ausfuhren
+aus den Territorien
+
+22
+
+Abk. zwischen den EFTA-Staaten und Israel
+
+0.632.314.491
+
+Liste der Anhänge15
 Record of
 Relating to the Agreement between the EFTA States and Israel;
 Understandings Verständigungsprotokoll
@@ -1051,16 +1077,16 @@ Protocol B
 Protocol C
 Annex III
 
-14
-
-22
+15
 
 Die Anhänge, Protokolle und Erklärungen werden (mit Ausnahme des Verständigungsprotokolls und der gemeinsamen Erklärung über Ausfuhren aus den Territorien) weder in
 der AS noch der SR veröffentlicht. Sie sind nur in englischer Originalsprache verfügbar
 und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
 http://www.efta.int/legal-texts/free-trade-relations/israel/
 
-Abk. zwischen den EFTA-Staaten und Israel
+23
+
+0.632.314.491
 
 Annex IV
 Annex V
@@ -1069,7 +1095,7 @@ Annex VII
 Protocol D
 Annex VIII
 
-0.632.314.491
+Zollbehandlung EFTA
 
 Referred to in Paragraph 2 of Article 7 (deleted) – Quantitative restrictions
 and measures having equivalent effect
@@ -1139,11 +1165,11 @@ Sub-committee on customs and origin matters
 No 1-93
 Rules of procedure Joint Committee
 
-23
+24
 
 0.632.314.491
 
-Zollbehandlung EFTA
+Abk. zwischen den EFTA-Staaten und Israel
 
 Geltungsbereich am 1. Juli 1993
 Vertragsstaaten
@@ -1179,6 +1205,12 @@ Schweiz
 
 a
 
-24
+Vorläufige Anwendung seit dem 1. März 1993.
 
-Vorläufige Anwendung seit dem 1. März 199.
+25
+
+0.632.314.491
+
+26
+
+Zollbehandlung EFTA
