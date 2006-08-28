@@ -4,8 +4,8 @@ sr: "0.632.314.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477"
 title: "Accordo del 17 settembre 1992 tra gli Stati dell'AELS e Israele (con Protocollo, Conclusioni e all.)"
 lang: "it"
-version: "2004-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20040513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20040513-it-pdf-a.pdf"
+version: "2006-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2477_2477_2477/20060829/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2477_2477_2477-20060829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -552,25 +552,40 @@ iii) in tempo di guerra o in altra situazione di grave tensione internazionale.
 
 Art. 25
 
-Non discriminazione Nei settori coperti dal presente Accordo:
+Non discriminazione
 
+Nei settori coperti dal presente Accordo:
 a)
+
+10
 
 le prescrizioni applicate da Israele nei confronti degli Stati dell’AELS non
 devono dar luogo a nessuna discriminazione tra questi Stati, i loro cittadini,
 o le loro imprese o aziende;
+
+0.632.314.491
+
+Acc. con Israele
 
 b)
 
 le prescrizioni applicate dagli Stati dell’AELS nei confronti di Israele non
 devono dar luogo a nessuna discriminazione tra i cittadini, le imprese o le aziende d’Israele.
 
-10
+Art. 25bis11
 
-0.632.314.491
+Procedura arbitrale
 
-Acc. con Israele
-
+1. Qualora una controversia tra Stati Parte al presente Accordo riguardo all’interpretazione dei propri diritti e obblighi non sia stata composta, entro sei mesi,
+mediante consultazioni o nel quadro del Comitato misto, ogni Stato Parte alla controversia può ricorrere all’arbitrato indirizzando una notifica scritta all’altro Stato
+Parte alla controversia. Una copia di tale notifica è fatta pervenire a tutti gli Stati
+Parte al presente Accordo.
+2. La costituzione e il funzionamento del tribunale arbitrale sono disciplinati
+nell’allegatoVIII.
+3. Il tribunale arbitrale compone la controversia secondo le disposizioni del presente
+Accordo e conformemente alle norme e ai principi applicabili del diritto internazionale.
+4. La sentenza del tribunale arbitrale è definitiva e obbligatoria per gli Stati Parte
+alla controversia.
 Art. 26
 
 Istituzione di un Comitato misto
@@ -595,6 +610,18 @@ all’anno. Ogni Parte può chiederne la convocazione.
 2. Il Comitato misto si pronuncia all’unanimità.
 3. Qualora un rappresentante di una Parte in seno al Comitato misto accetti una
 decisione, con riserva di compimento delle formalità costituzionali, la decisione
+
+11
+
+Introdotto dalla Dec. n. 5/1997 del Comitato misto AELS-Israele del 12 nov. 1997, in
+vigore per la Svizzera dal 29 ago. 2006 (RU 2010 4527).
+
+11
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
 stessa entra in vigore, se non menziona esplicitamente una data ulteriore, il giorno in
 cui è notificato lo scadere di tale riserva.
 4. Ai fini del presente Accordo, il Comitato misto adotta il proprio regolamento
@@ -620,13 +647,6 @@ Servizi e investimenti
 dei servizi e degli investimenti. Nei loro sforzi volti ad approfondire e estendere
 progressivamente la loro cooperazione, esse agiscono congiuntamente allo scopo di
 pervenire a una liberalizzazione graduale e a un’apertura reciproca dei loro mercati
-
-11
-
-0.632.314.491
-
-Ordinamento tariffale AELS
-
 degli investimenti e dei loro scambi di servizi, considerando i relativi lavori del
 GATT. Esse si sforzano di accordarsi reciprocamente un trattamento non meno
 favorevole di quello riservato alle imprese nazionali e estere sul loro territorio, a
@@ -650,6 +670,12 @@ Il presente Accordo non pregiudica il mantenimento o l’attuazione di unioni do
 quanto gli stessi non abbiano conseguenze negative sul regime degli scambi e in
 particolare sulle disposizioni concernenti le regole d’origine previste nel presente
 Accordo.
+12
+
+0.632.314.491
+
+Acc. con Israele
+
 Art. 32
 
 Applicazione territoriale
@@ -670,13 +696,6 @@ Israele sia tra gli Stati che hanno depositato il loro strumento di ratifica o
 d’accettazione.
 3. Già al momento della firma dell’Accordo, qualsiasi Stato firmatario può dichiarare che, durante una fase iniziale, applicherà l’Accordo provvisoriamente se
 quest’ultimo non può entrare in vigore il 1° gennaio 1993 per questo Stato, a condizione che sia entrato in vigore nei confronti di Israele.
-
-12
-
-0.632.314.491
-
-Acc. con Israele
-
 Art. 34
 
 Emendamenti
@@ -704,14 +723,21 @@ notifica al Governo depositario.
 2. Se Israele si ritira, l’Accordo scade al termine del periodo di preavviso e, se tutti
 gli Stati dell’AELS si ritirano, scade al termine del periodo dell’ultimo preavviso
 ricevuto.
+
+13
+
+0.632.314.491
+
+Ordinamento tariffale AELS
+
 3. Qualsiasi Stato membro dell’AELS che si ritira dalla Convenzione istitutiva
-dell’Associazione europea di libero scambio11 cessa ipso facto di essere Parte al
+dell’Associazione europea di libero scambio12 cessa ipso facto di essere Parte al
 presente Accordo il giorno stesso in cui il suo ritiro diviene effettivo.
 Art. 37
 
 Governo depositario
 
-Il Governo di Norvegia12, in qualità di Governo depositario, notifica a tutti gli Stati
+Il Governo di Norvegia13, in qualità di Governo depositario, notifica a tutti gli Stati
 che hanno firmato il presente Accordo o che vi hanno aderito, il deposito di ogni
 strumento di ratifica, d’accettazione o d’adesione, l’entrata in vigore del presente
 Accordo, la sua scadenza o la sua denuncia.
@@ -719,18 +745,18 @@ In fede di che, i plenipotenziari sottoscritti, debitamente autorizzati, hanno f
 presente Accordo.
 Fatto a Ginevra il 17 settembre 1992, in un solo esemplare in lingua inglese depositato presso il Governo di Svezia. Il Governo depositario ne trasmetterà copia certificata conforme a tutti gli Stati firmatari e aderenti.
 
-11
 12
+13
+
+14
 
 RS 0.632.31
 Nuova locuzione giusta la Dec. n. 5/1996 del Comitato misto AELS-Israele del
 14 feb. 1996, in vigore per la Svizzera dal 13 mag. 2004 (RU 2010 4525).
 
-13
-
 0.632.314.491
 
-Ordinamento tariffale AELS
+Acc. con Israele
 
 Protocollo d’intesa
 Diritti all’importazione
@@ -774,9 +800,6 @@ l’infrazione è stata commessa.
 
 6. Un importatore che in passato ha ottenuto lo statuto d’importatore omologato può
 esserne privato soltanto se:
-
-14
-
 a.
 
 è stato dimostrato colpevole di un’infrazione di natura fiscale ai sensi del paragrafo 5 lettera b); o,
@@ -787,9 +810,11 @@ durante l’anno civile precedente e durante almeno un altro anno dei cinque
 precedenti, non è riuscito a importare merci per un valore totale superiore al
 valore limite applicabile per l’anno in corso.
 
-Acc. con Israele
+15
 
 0.632.314.491
+
+Ordinamento tariffale AELS
 
 7. I moduli di richiesta di statuto devono essere semplici e chiari e contenere una
 disposizione che indica la scelta fatta dal richiedente tra il valore reale del prezzo
@@ -827,13 +852,13 @@ Regole d’origine
 13. In merito alla nota 7 dell’Allegato I al Protocollo B, è stato convenuto che fino
 al momento in cui Israele diventerà Parte all’Accordo relativo all’attuazione
 
-15
+16
+
+Acc. con Israele
 
 0.632.314.491
 
-Ordinamento tariffale AELS
-
-dell’Articolo VII del GATT13, questo Paese definirà il «valore in dogana» in conformità della Convezione sul valore in dogana delle merci.
+dell’Articolo VII del GATT14, questo Paese definirà il «valore in dogana» in conformità della Convezione sul valore in dogana delle merci.
 14. Israele intende aderire all’accordo relativo all’applicazione dell’articolo VII del
 GATT al più tardi cinque anni dopo l’entrata in vigore del presente Accordo.
 Valori limite
@@ -867,15 +892,15 @@ condizioni commerciali ragionevoli.
 
 Aiuti pubblici
 20. Le norme applicabili agli aiuti pubblici e la loro esecuzione saranno riesaminate
-prima della fine del 1995, segnatamente per adeguarle ai cambiamenti che potrebbe13
-
-16
+prima della fine del 1995, segnatamente per adeguarle ai cambiamenti che potrebbe14
 
 RS 0.632.231.3
 
-Acc. con Israele
+17
 
 0.632.314.491
+
+Ordinamento tariffale AELS
 
 ro intervenire nelle relazioni tra le Parti e le Comunità europee per quel che concerne
 gli aiuti pubblici.
@@ -887,11 +912,11 @@ Cooperazione
 22. Il Comitato misto può discutere le possibilità e le modalità per promuovere le
 relazioni commerciali, mediante la cooperazione nell’ambito degli scambi.
 
-17
+18
+
+Acc. con Israele
 
 0.632.314.491
-
-Ordinamento tariffale AELS
 
 Conclusioni congiunte AELS/Israele
 sulle esportazioni provenienti dai Territori
@@ -903,70 +928,71 @@ verso la Comunità europea.
 I produttori e gli esportatori arabi dei Territori possono instaurare liberamente relazioni e negoziare con compratori degli Stati dell’AELS per promuovere i loro interessi commerciali.
 Nei Territori, le Camere di commercio arabe locali sono abilitate a rilasciare certificati d’origine.
 
-18
-
-Acc. con Israele
-
-0.632.314.491
-
-Indice
-Obiettivi ........................................................................................ Art. 1
-Campo d’applicazione .................................................................. Art. 2
-Regole d’origine ........................................................................... Art. 3
-Dazi d’importazione e gravami con effetti equivalenti ................. Art. 4
-Dazi fiscali .................................................................................... Art. 5
-Dazi d’esportazione e gravami con effetti equivalenti .................. Art. 6
-Restrizioni quantitative e provvedimenti con effetti equivalenti ........................................................................................... Art. 7
-Motivazioni non economiche delle restrizioni .............................. Art. 8
-Monopoli di Stato ......................................................................... Art. 9
-Regolamenti tecnici .................................................................... Art. 10
-Scambi di prodotti agricoli ......................................................... Art. 11
-Imposizioni interne ..................................................................... Art. 12
-Pagamenti ................................................................................... Art. 13
-Mercati pubblici .......................................................................... Art. 14
-Protezione della proprietà intellettuale........................................ Art. 15
-Attuazione degli obblighi............................................................ Art. 16
-Regole di concorrenza tra imprese .............................................. Art. 17
-Aiuti governativi ......................................................................... Art. 18
-Anti-dumping.............................................................................. Art. 19
-Misure urgenti applicabili all’importazione di taluni prodotti ............................................................................................. Art. 20
-Riesportazione e penuria grave ................................................... Art. 21
-Difficoltà nella bilancia dei pagamenti ....................................... Art. 22
-Procedure d’applicazione dei provvedimenti di salvaguardia ............................................................................................... Art. 23
-Deroghe per ragioni di sicurezza ................................................ Art. 24
-Non discriminazione Nei settori coperti dal presente Accordo: .......................................................................................... Art. 25
-Istituzione di un Comitato misto ................................................. Art. 26
-Procedure del Comitato misto ..................................................... Art. 27
-Clausola evolutiva ...................................................................... Art. 28
-Servizi e investimenti.................................................................. Art. 29
-Protocolli e allegati ..................................................................... Art. 30
-Unioni doganali, zone di libero scambio e commercio
-frontaliero ................................................................................... Art. 31
-Applicazione territoriale ............................................................. Art. 32
-
 19
 
 0.632.314.491
 
 Ordinamento tariffale AELS
 
-Entrata in vigore ..........................................................................Art. 33
-Emendamenti ...............................................................................Art. 34
-Adesione ......................................................................................Art. 35
-Ritiro e scadenza ..........................................................................Art. 36
-Governo depositario ....................................................................Art. 37
+Indice
+Obiettivi .........................................................................................Art. 1
+Campo d’applicazione ...................................................................Art. 2
+Regole d’origine ............................................................................Art. 3
+Dazi d’importazione e gravami con effetti equivalenti ..................Art. 4
+Dazi fiscali .....................................................................................Art. 5
+Dazi d’esportazione e gravami con effetti equivalenti ...................Art. 6
+Restrizioni quantitative e provvedimenti con effetti equivalenti ............................................................................................Art. 7
+Motivazioni non economiche delle restrizioni ...............................Art. 8
+Monopoli di Stato ..........................................................................Art. 9
+Regolamenti tecnici .....................................................................Art. 10
+Scambi di prodotti agricoli ..........................................................Art. 11
+Imposizioni interne ......................................................................Art. 12
+Pagamenti ....................................................................................Art. 13
+Mercati pubblici...........................................................................Art. 14
+Protezione della proprietà intellettuale ........................................Art. 15
+Attuazione degli obblighi ............................................................Art. 16
+Regole di concorrenza tra imprese ...............................................Art. 17
+Aiuti governativi ..........................................................................Art. 18
+Anti-dumping ..............................................................................Art. 19
+Misure urgenti applicabili all’importazione di taluni prodotti..............................................................................................Art. 20
+Riesportazione e penuria grave ....................................................Art. 21
+Difficoltà nella bilancia dei pagamenti ........................................Art. 22
+Procedure d’applicazione dei provvedimenti di
+salvaguardia .................................................................................Art. 23
+Deroghe per ragioni di sicurezza .................................................Art. 24
+Non discriminazion......................................................................Art. 25
+Procedura arbitrale ................................................................... Art. 25bis
+Istituzione di un Comitato misto ..................................................Art. 26
+Procedure del Comitato misto......................................................Art. 27
+Clausola evolutiva .......................................................................Art. 28
+Servizi e investimenti ..................................................................Art. 29
+Protocolli e allegati ......................................................................Art. 30
+Unioni doganali, zone di libero scambio e commercio
+frontaliero ....................................................................................Art. 31
+Applicazione territoriale ..............................................................Art. 32
+20
+
+Acc. con Israele
+
+0.632.314.491
+
+Entrata in vigore ......................................................................... Art. 33
+Emendamenti .............................................................................. Art. 34
+Adesione ..................................................................................... Art. 35
+Ritiro e scadenza ......................................................................... Art. 36
+Governo depositario.................................................................... Art. 37
 
 Protocollo d’intesa
 Conclusioni congiunte AELS/Israele sulle esportazioni
 provenienti dai Territori
 
-20
+21
 
 0.632.314.491
 
-Acc. con Israele
+Ordinamento tariffale AELS
 
-Lista degli allegati14
+Lista degli allegati15
 Record of
 Relating to the Agreement between the EFTA States and Israel;
 Understandings protocollo d’intesa
@@ -1026,16 +1052,17 @@ Protocol B
 
 Protocol C
 
-14
+15
 
-Questi allegati, protocolli e dichiarazioni (con l’eccezione del protocollo d’intesa e dei
-conclusioni congiunte AELS/Israele sulle esportazioni provenienti dai territori) non sono
-pubblicati né nella RU né nella RS. Sono disponibili solo in inglese e possono essere consultati sul sito internet dell’AELS, all’indirizzo seguente:
+22
+
+Questi all., prot. e dichiarazioni (con l’eccezione del Prot. d’intesa e dei conclusioni
+congiunte AELS/Israele sulle esportazioni provenienti dai territori) non sono pubblicati né
+nella RU né nella RS. Sono disponibili solo in inglese e possono essere consultati sul sito
+internet dell’AELS, all’indirizzo seguente:
 http://www.efta.int/legal-texts/free-trade-relations/israel/
 
-21
-
-0.632.314.491
+Acc. con Israele
 
 Annex III
 Annex IV
@@ -1045,7 +1072,7 @@ Annex VII
 Protocol D
 Annex VIII
 
-Ordinamento tariffale AELS
+0.632.314.491
 
 Referred to in Paragraph 2 of Article 6 (deleted) – Customs duties on exports
 and charges having equivalent effect
@@ -1117,18 +1144,16 @@ Sub-committee on customs and origin matters
 No 1-93
 Rules of procedure Joint Committee
 
-22
+23
 
 0.632.314.491
 
-Acc. con Israele
+Ordinamento tariffale AELS
 
-Campo d’applicazione il l° luglio 199315
+Campo d’applicazione il l° luglio 1993
 Stati partecipanti
 
 Ratificazione
-
-Entrata in vigore
 
 Israele
 Liechtensteina
@@ -1162,14 +1187,6 @@ Svizzera
 
 a Applicazione provvisoria dal 1° mar. 1993.
 
-15
-
-Fussnotentext
-
-23
-
-0.632.314.491
-
 24
 
-Ordinamento tariffale AELS
+Entrata in vigore
