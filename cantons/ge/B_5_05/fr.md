@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2006-05-16"
-source: "https://www.lexfind.ch/tolv/174218/fr"
+version: "2006-08-29"
+source: "https://www.lexfind.ch/tolv/174219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ b) sur l'université, du 26 mai 1973;
 c) sur la police, du 26 octobre 1957;
 d) sur l'organisation et le personnel de la prison, du 21 juin 1984;
 font l'objet d'une réglementation particulière. (5)
-Art. 2 (3) But - Autorité compétente
+Art. 2 (3) But – Autorité compétente
 1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis.
 2 Les membres du personnel de l'administration cantonale relèvent de l'autorité du Conseil d'Etat.
 3 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (6)
@@ -61,8 +61,8 @@ litige. A défaut et sur demande du plaignant, ils confient à une personne form
 procéder à une enquête interne, qui, en principe, ne doit pas dépasser 30 jours. La loi de procédure administrative s'applique pour le surplus. Le plaignant et la personne mise en cause
 ont qualité de parties à la procédure d'enquête et à la suite donnée à celle-ci.
 4 La direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique sont tenus de donner suite à la requête du
-plaignant, d'ouvrir l'enquête demandée et de veiller à ce qu'elle soit poursuivie avec célérité jusqu'à son terme, même si une autre procédure - de quelque nature qu'elle soit - concernant
-le plaignant et la personne mise en cause a été ouverte.
+plaignant, d'ouvrir l'enquête demandée et de veiller à ce qu'elle soit poursuivie avec célérité jusqu'à son terme, même si une autre procédure – de quelque nature qu'elle soit –
+concernant le plaignant et la personne mise en cause a été ouverte.
 5 L'enquêteur rend son rapport à la direction générale de l'office du personnel de l'Etat ou aux services administratifs et financiers du département de l'instruction publique et en
 communique copie au plaignant et à la personne mise en cause.
 6 A l'issue de l'enquête interne, la direction générale de l'office du personnel de l'Etat ou les services administratifs et financiers du département de l'instruction publique communiquent,
@@ -80,7 +80,7 @@ Art. 2C (3) Egalité entre femmes et hommes
 conformément à la loi d'application de la loi fédérale sur l'égalité entre femmes et hommes, du 28 mai 1998.
 2 Les dispositions de la loi d'application de la loi cantonale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
 3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation.
-Art. 3 Fonctions permanentes et non permanentes - Rapports de service
+Art. 3 Fonctions permanentes et non permanentes – Rapports de service
 1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6)
 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l'accomplissement des tâches dévolues de façon durable à
 l'administration ou aux établissements.
@@ -296,6 +296,8 @@ ou au département de l'intérieur, de l'agriculture et de l'environnement, par 
 département, prennent leur retraite à 62 ans.
 2 Le Conseil d'Etat peut déléguer au département désigné à l'alinéa 1 la compétence d'autoriser ces membres du personnel à poursuivre, à leur demande, leur activité au-delà de l'âge
 de 62 ans mais pas au-delà de celui de 65 ans.
+3 Jusqu'au 30 juin 2008, la limitation de la durée de la relation de service prévue à l'article 7, alinéa 2, ne s'applique pas à l'auxiliaire occupant une fonction de conseiller en personnel au
+sein de l'office cantonal de l'emploi, sanctionnée par une formation spécifique, et dont le poste est financé par la Confédération.(7)
 
 RSG
 
@@ -327,8 +329,10 @@ Entrée en vigueur
 01.08.2003
 
 17.03.2006
+09.06.2006
 
 16.05.2006
+29.08.2006
 
 Modifications :
 1. n. : 31A
@@ -338,3 +342,4 @@ Modifications :
 5. n. : (d. : 1/3
 1/4) 1/3
 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b
+7. n. : 36/3
