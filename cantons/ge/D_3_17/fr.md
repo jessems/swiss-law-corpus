@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/175728/fr"
+version: "2006-08-29"
+source: "https://www.lexfind.ch/tolv/175729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -26,11 +26,11 @@ décrète ce qui suit :
 Art. 1 Champ d'application
 La présente loi est applicable aux impôts régis par les lois suivantes et forme avec ces dernières la législation désignée ci-après législation fiscale :
 a) lois sur l'imposition des personnes physiques, à savoir :
-1° loi sur l'imposition des personnes physiques (LIPP-I) - Objet de l'impôt - Assujettissement à l'impôt, du 22 septembre 2000,
+1° loi sur l'imposition des personnes physiques (LIPP-I) – Objet de l'impôt – Assujettissement à l'impôt, du 22 septembre 2000,
 2° loi sur l'imposition dans le temps des personnes physiques (LITPP-II), du 31 août 2000,
-3° loi sur l'imposition des personnes physiques (LIPP-III) - Impôt sur la fortune, du 22 septembre 2000,
-4° loi sur l'imposition des personnes physiques (LIPP‑IV) - Impôt sur le revenu (revenu imposable), du 22 septembre 2000,
-5° loi sur l'imposition des personnes physiques (LIPP-V) - Détermination du revenu net - Calcul de l'impôt et rabais d'impôt - Compensation des effets de la progression à
+3° loi sur l'imposition des personnes physiques (LIPP-III) – Impôt sur la fortune, du 22 septembre 2000,
+4° loi sur l'imposition des personnes physiques (LIPP‑IV) – Impôt sur le revenu (revenu imposable), du 22 septembre 2000,
+5° loi sur l'imposition des personnes physiques (LIPP-V) – Détermination du revenu net – Calcul de l'impôt et rabais d'impôt – Compensation des effets de la progression à
 froid, du 22 septembre 2000;
 b) loi sur l'imposition des personnes morales, du 23 septembre 1994;
 c) loi générale sur les contributions publiques, du 9 novembre 1887, 1 ère partie (Titres I, II et IV) et 2 e partie (Titres I et II).
@@ -261,14 +261,17 @@ c) l'état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d'une comptabilité tenue conformément à l'usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+Art. 29A(2) Déclaration sur un autre support ou par des moyens électroniques
+1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
+2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d'immeubles
 1 Le contribuable propriétaire d'un immeuble est tenu de communiquer au département l'état des revenus bruts de chacun des immeubles qu'il possède ou exploite, ainsi que tous
 autres renseignements jugés nécessaires pour déterminer la situation et la valeur exacte de chaque immeuble et de son revenu.
+
 2 Il doit notamment fournir au département la formule pour les nouvelles constructions, le questionnaire pour déterminer la valeur locative, un état locatif annuel pour chaque immeuble
 locatif, toutes pièces justifiant les loyers encaissés et toutes autres pièces nécessaires propres à justifier une déduction prévue par la législation fiscale.
 Art. 31 Collaboration ultérieure du contribuable
 1 Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
-
 2 Sur demande du département, il doit notamment fournir des renseignements oraux ou écrits, présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que
 les pièces concernant ses relations d'affaires.
 3 Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant dix ans les documents et pièces justificatives en
@@ -349,11 +352,11 @@ ou pour d'autres motifs sérieux, il a été empêché de présenter sa réclama
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
 2 Aucune suite n'est donnée au retrait de la réclamation s'il apparaît, au vu des circonstances, que la taxation était inexacte.
+
 Art. 43 Décision
 1 Le département prend, après instruction, une décision sur la réclamation. Il peut déterminer à nouveau tous les éléments de l'impôt et, après avoir entendu le contribuable, également
 modifier la taxation au désavantage de celui-ci.
 2 La décision doit être motivée et notifiée par écrit au contribuable.
-
 3 La procédure de réclamation est gratuite. Toutefois, tout ou partie des frais entraînés par des mesures d'instruction peuvent être mis à la charge du contribuable ou de toute autre
 personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d'instruction par un manquement coupable aux obligations de procédure.
 
@@ -430,6 +433,7 @@ Art. 54 Pouvoirs de décision du Tribunal administratif et recours au Tribunal f
 l'Administration fédérale des contributions.
 3 Le jugement du Tribunal administratif peut faire l'objet d'un recours de droit administratif devant le Tribunal fédéral, lorsqu'il porte sur une matière réglée dans les titres deuxième à
 cinquième et sixième, chapitre 1 er, LHID.
+
 4 Le contribuable, le département et l'Administration fédérale des contributions ont le droit de recourir.
 5 En cas d'acceptation du recours, le Tribunal fédéral annule la décision attaquée et renvoie l'affaire pour nouvelle décision à l'autorité inférieure.
 
@@ -509,11 +513,11 @@ Art. 64 Mesures conservatoires
 Art. 65 Obligation de collaborer
 1 Les héritiers, les représentants légaux d'héritiers, l'administrateur de la succession et l'exécuteur testamentaire doivent :
 a) donner, conformément à la vérité, tous renseignements utiles à la détermination de la fortune du défunt, de son conjoint ainsi que de celle des enfants mineurs sous son
+
 autorité parentale;
 b) produire tous les livres, pièces justificatives, relevés de situation ou autres documents permettant d'établir l'état de la succession;
 c) donner accès à tous les locaux et meubles dont disposait le défunt.
 2 Les héritiers et les représentants légaux d'héritiers qui faisaient ménage commun avec le défunt ou avaient la garde ou l'administration de certains de ses biens doivent également
-
 permettre la visite de leurs propres locaux et meubles.
 3 Les héritiers, les représentants légaux d'héritiers, ainsi que leur mandataire, l'administrateur de la succession ou l'exécuteur testamentaire qui, après l'établissement de l'inventaire,
 apprennent l'existence de biens successoraux qui n'y figurent pas, doivent en informer l'autorité compétente dans les dix jours.
@@ -592,9 +596,9 @@ Chapitre IV Procédure
 Art. 75 En général
 1 Le département est l'autorité compétente en matière de poursuite en cas de soustraction d'impôt et de violation des règles de procédure.
 2 L'instruction terminée, l'autorité compétente rend une décision de condamnation ou de non-lieu, qui est notifiée par écrit à l'intéressé.
+
 3 Les dispositions sur les principes généraux de procédure, les procédures de taxation et de recours s'appliquent par analogie.
 Art. 76 En cas de soustraction d'impôt
-
 1 L'ouverture d'une procédure pénale pour soustraction d'impôt doit être communiquée par écrit à l'intéressé. Celui-ci est invité à s'exprimer sur les griefs retenus à son encontre.
 2 Les frais occasionnés par des mesures spéciales d'instruction (expertise comptable, rapports d'experts, notamment) sont, en principe, à la charge de la personne reconnue coupable
 de soustraction d'impôt; ils peuvent également être mis à la charge de la personne qui a obtenu un non-lieu lorsqu'en raison de son comportement fautif, elle a amené le département à
@@ -658,18 +662,20 @@ D 3 17
 
 L de procédure fiscale
 
-04.10.2001
-
 Date d'adoption
-
-01.01.2002
 
 Entrée en vigueur
 
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (12)
+04.10.2001
+
+01.01.2002
 
 30.05.2006
+23.06.2006
 
 30.05.2006
+29.08.2006
 
-Modification :
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (12)
+2. n. : 29A
