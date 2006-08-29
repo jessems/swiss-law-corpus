@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.112"
 title: "Ausführungsbestimmungen über die Gebühren und Anzeigebedingungen für das Amtsblatt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/67034/de"
+version: "2006-08-30"
+source: "https://www.lexfind.ch/tolv/67035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13040"
 format: "pdf"
 ---
@@ -27,54 +27,50 @@ Ausland (Westeuropa)
 Ausland Luftpost
 Einzelverkaufspreis
 
-Fr.
-39.50 inkl. MwSt.
-79.–
-95.–
-1.50 inkl. MwSt.
-
 2.
 
 Insertionspreise:
 
 2.1
 
-Inserate (exkl. Mehrwertsteuer):
+Inserate (exkl. Mehrwertsteuer):3
 
+Fr.
+39.50 inkl. MwSt.
+79.–
+95.–
+1.50 inkl. MwSt.
+
+Normalauflage Grossauflage
+
+Fr.
+Fr.
+1 Seite schwarz/weiss Kanton Obwalden
+291.60
+345.60
+1 Seite schwarz/weiss übrige Schweiz/
+telefonische Aufgabe
+345.60
+399.60
+Die Staatskanzlei legt die Abstufung der Tarife für kleinere Inserategrössen innerhalb der Seite fest.
 2.2
 
-Kleininserate im Fliesssatz (nur schriftliche Aufgabe):
-Pauschalpreis Fr. 10.– zuzüglich Mehrwertsteuer.
+Kleininserate schwarz/weiss im Fliesssatz (nur schriftliche Aufgabe):
+Pauschalpreis Fr. 10.– eingeschlossen Mehrwertsteuer.4
 
 2.3
 
-Zuschläge (exkl. Mehrwertsteuer):
+Zuschläge (exkl. Mehrwertsteuer): 5
+Farbzuschlag ROT 20 % auf schwarz/weiss-Preis
+Farbzuschlag VIERFARBIG (Skala) 40 % auf schwarz/weiss-Preis
 Chiffregebühr
 Fr. 20.–
 „Gut-zum-Druck“
 Fr. 25.–
 Einhefter
 Fr. 1 600.– (Grossauflage Fr. 1 800.–)
-Vierfarbendruck
-Fr. 750.–
-
-Normalauflage Grossauflage
-Fr.
-Fr.
-1 Seite schwarz/weiss (Kanton Obwalden)
-291.60
-345.60
-1 Seite ROT (Kanton Obwalden)
-349.90
-414.70
-1 Seite übrige Schweiz/tel. Aufgabe
-345.60
-399.60
-1 Seite übrige Schweiz/tel. Aufgabe ROT
-414.70
-479.50
-
 Diese Zuschläge sind nicht rabattberechtigt.
+
 3.
 
 Rabatte auf Inseraten:
@@ -87,9 +83,12 @@ Fr. 1 500.– 5 %
 Fr. 8 000.– 17,5 %
 Fr. 3 500.– 10 %
 Fr. 11 000.– 20 %
-Zusätzlicher Kombirabatt für Inserate, welche im Obwaldner Amtsblatt
-und bei einem Kombipartner erscheinen: 10 %.
+Zusätzlicher Kombirabatt für Inserate, welche im Obwaldner
+Amtsblatt und bei einem Kombipartner erscheinen: 10 %.
 Vereinsrabatt: 20 % (nicht kumulierbar).
+Die Staatskanzlei kann für besondere Aktionen zur Gewinnung von
+Abonnenten oder Inserenten allgemeine Preisnachlässe auf den
+Bezugs- und Insertionspreisen oder Zuschlägen gewähren.6
 
 4.
 
@@ -102,14 +101,14 @@ Das Amtsblatt erscheint wöchentlich, jeweils am Donnerstag (Postzustellung Frei
 der Erscheinungstag verschoben werden, insbesondere wenn er auf
 einen staatlichen Feiertag fallen würde, oder es kann der Ausfall oder
 die zusätzliche Herausgabe einer Nummer angeordnet werden.
-Letzter Termin für die Annahme von Inseraten und amtlichen Publikationen ist jeweils Mittwoch, 12.00 Uhr, (Farbinserate einen Tag früher)
-beim Verlag. Vorbehalten bleibt eine Verschiebung des Erscheinungstages.
 
 AB über die Gebühren und Anzeigebedingungen für das Amtsblatt
 
-6.
-
 131.112
+
+Letzter Termin für die Annahme von Inseraten und amtlichen Publikationen ist jeweils Mittwoch, 12.00 Uhr, beim Verlag. Vorbehalten bleibt
+eine Verschiebung des Erscheinungstages.7
+6.
 
 Anzeigenbedingungen
 Anzeigen, welche in Darstellung und Inhalt rechts- oder sittenwidrig
@@ -121,11 +120,23 @@ Schweizerischen Werbegesellschaften VSW.
 
 7.
 
-1
-2
-
 Diese Ausführungsbestimmungen ersetzen die bisherigen Bezugspreise sowie Insertionspreise und -bedingungen für das Amtsblatt und
 treten ab 1. Januar 2005 in Kraft.
 
-ABl 2004, 1547
+1
+
+ABl 2004, 1547; geändert durch Nachtrag vom 16. August 2006, in Kraft seit
+30. August 2006 (ABl 2006, 1191)
 GDB 131.1
+Fassung von Ziff. 2.1 gemäss Nachtrag vom 16. August 2006
+Geändert durch Nachtrag vom 16. August 2006
+Fassung von Ziff. 2.3 gemäss Nachtrag vom 16. August 2006
+Eingefügt durch Nachtrag vom 16. August 2006
+Geändert durch Nachtrag vom 16. August 2006
+
+2
+3
+4
+5
+6
+7
