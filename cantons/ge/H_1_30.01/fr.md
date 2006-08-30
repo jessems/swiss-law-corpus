@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d'exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/171826/fr"
+version: "2006-08-31"
+source: "https://www.lexfind.ch/tolv/171827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ Art. 4 Examen des requêtes et délivrance des autorisations d'exploiter
 l'autorisation d'exploiter qu'il sollicite. Il peut également exiger la production d'autres documents nécessaires à l'établissement de ses registres ou de l'autorisation.
 3 Les formulaires pour les personnes physiques et les personnes morales sont distincts, ceux destinés aux personnes morales comprenant en sus les exigences et pièces
 complémentaires nécessitées par l'application des articles 16 et 17 de la loi et de l'article 9 du règlement.
-Art. 5 Autorisation d'exploiter - indépendants
+Art. 5 Autorisation d'exploiter – indépendants
 1 La solvabilité du requérant d'une autorisation d'exploiter en vertu des articles 11 et 14 de la loi est examinée sur la base d'un relevé des offices des poursuites et des faillites de son
 lieu de domicile et le cas échéant du lieu du siège de son établissement professionnel.
 2 Le département peut considérer que n'offre pas les garanties de solvabilité suffisantes le requérant dont les poursuites dirigées à son encontre sont en rapport avec son activité
@@ -81,7 +81,7 @@ département impartit un ultime délai pour que cette condition soit remplie.
 6 Le requérant qui sollicite la délivrance d'une autorisation d'exploiter au sens de l'article 11 de la loi, doit avoir au préalable reçu du département l'avis qu'un permis de service public
 est disponible et qu'il peut en bénéficier, le cas échéant compte tenu de son rang sur la liste d'attente. Il doit en outre produire la preuve, soit par une attestation d'un établissement
 financier, soit en déposant l'argent auprès du département, qu'il dispose de la somme d'argent nécessaire à payer la taxe prévue à l'article 21, alinéa 4 de la loi.
-Art. 6 Autorisation d'exploiter - solvabilité des entreprises
+Art. 6 Autorisation d'exploiter – solvabilité des entreprises
 1 Le département examine la solvabilité de l'entreprise requérant la délivrance d'une autorisation en vertu des articles 12, 13 ou 15 de la loi sur la base de relevés des offices des
 poursuites et des faillites et selon les critères fixés à l'article 5, alinéa 2.
 2 Si l'entreprise requérante est une personne morale et ne remplit pas les conditions de l'article 5, alinéa 2, elle peut solliciter du département l'examen de sa situation de solvabilité sur
@@ -89,7 +89,7 @@ la base de ses comptes, bouclés et révisés au dernier exercice échu. Il est 
 alinéa 3 de la loi, des permis de service public dont la requérante est déjà ou devient titulaire.
 3 En cas de début d'activité ou si une entreprise connaît des difficultés financières qui apparaissent passagères, et s'il y a lieu de considérer que par sa nouvelle activité, l'entreprise sera
 en mesure d'améliorer sa situation financière, le département peut accorder une autorisation provisoire, sous réserve d'un réexamen.
-Art. 7 Autorisation d'exploiter - entreprises de taxis de service public et entreprises de limousines
+Art. 7 Autorisation d'exploiter – entreprises de taxis de service public et entreprises de limousines
 1 Pour solliciter une autorisation d'exploiter une entreprise, le requérant doit être personnellement propriétaire ou preneur de leasing de deux ou plusieurs véhicules taxis disposant du
 permis de service public ou de deux ou plusieurs véhicules limousines. Une entreprise ne peut pas être autorisée par la seule exploitation d'un taxi et d'une limousine.
 2 Deux ou plusieurs exploitants indépendants de taxi de service public ne peuvent pas obtenir l'autorisation d'exploiter une entreprise de taxis de service public en se regroupant. Seule
@@ -114,7 +114,7 @@ la dotation de base de l'entreprise. En cas de situations impliquant un fort acc
 préalablement le département. En cas d'abus, le département peut retirer cette faculté à une entreprise ou prendre les mesures ou sanctions prévues par les articles 45 à 47 de la loi.
 Est réservée la délivrance d'autorisations exceptionnelles au sens de l'article 18, alinéa 9, de la loi.
 8 La sous-traitance à une entreprise autorisée ou par le partenariat d'une partie des prestations d'un contrat de transport n'est pas soumise à l'alinéa 7.
-Art. 8 Autorisation d'exploiter - conditions particulières des centrales d'ordres de courses de taxis
+Art. 8 Autorisation d'exploiter – conditions particulières des centrales d'ordres de courses de taxis
 1 L'article 3, alinéa 3, lettres a et d, est applicable s'agissant des conditions de moralité et de comportement du dirigeant de la centrale.
 2 En application de l'article 13, alinéa 1, lettre f, de la loi, la centrale doit avoir pour affiliés 40 taxis. La centrale qui n'a pas pour affiliés un nombre suffisant de taxis lors de la délivrance
 de l'autorisation, reçoit une autorisation provisoire d'une durée d'un an.
@@ -152,18 +152,15 @@ temps que la demande d'autorisation de transfert est formée.
 personne morale ou le regroupement ou la fusion de plusieurs entreprises. Dans cette dernière hypothèse, les comptes de chacun des exploitants doivent être produits.
 8 En cas de dévolution successorale, au sens de l'article 17, alinéa 5 de la loi, d'actions ou parts sociales, les héritiers informent immédiatement le département des décisions prises
 sur la direction de l'entreprise. L'alinéa 2 est applicable en cas de changement de dirigeant.
-Art. 11 Véhicules d'autres cantons et étrangers
-1 Le département procède aux contrôles nécessaires et prend les mesures adéquates afin d'empêcher que des véhicules en provenance d'autres cantons ou de l'étranger exercent
-sans autorisation une activité de transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève.
-2 Un chauffeur de taxi ou de limousine en provenance d'un autre canton suisse peut sans autorisation déposer un client qu'il a pris en charge en dehors du territoire du canton de
-Genève ou prendre en charge un client qui l'a commandé pour autant que le taxi ou la limousine n'était pas déjà sur le territoire du canton de Genève.
-3 Le chauffeur de taxi ou de limousine qui se rend sur le territoire du canton de Genève pour prendre en charge un client plus de douze fois par mois est présumé exercer une activité
-régulière dans le canton au sens de l'article 18, alinéa 6 de la loi. Les courses régulières pour un même client en provenance d'un autre canton ne sont comptées qu'à raison d'une fois
-par mois.
-4 Un chauffeur de taxi ou de limousine en provenance de l'étranger peut sans autorisation déposer un client qu'il a pris en charge à l'étranger. Il ne peut prendre en charge un client sur
-le territoire genevois. Est réservée la délivrance d'une autorisation en vertu de l'article 27, pour la desserte de l'aéroport international de Genève.
-5 Un exploitant de taxi ou de limousine disposant d'un droit d'exercer sa profession dans un autre canton ou dans un autre pays et le conservant, n'est pas habilité à se voir délivrer une
-autorisation d'exploiter au sens de la loi, même s'il s'établit dans le canton de Genève ou exerce comme frontalier. Est réservée la délivrance de l'autorisation en vertu de l'article 27.
+Art. 11(2) Véhicules d'autres cantons et étrangers
+1 Les chauffeurs de taxis ou de limousines en provenance d'autres cantons ou de la communauté européenne sont soumis au même régime que les chauffeurs de taxis de service privé
+ou de limousines.
+2 Les chauffeurs de taxis ou de limousines en provenance d'autres cantons et de la communauté européenne doivent requérir une autorisation délivrée par le département. Leur titre de
+formation doit être jugé équivalent à celui obtenu par les chauffeurs de taxis genevois.
+3 L'autorisation est strictement personnelle et intransmissible, d'une durée d'une année au plus, renouvelable et peut être retirée en cas de non-respect de ses conditions d'exercice.
+4 Les demandes d'autorisations peuvent être sollicitées du département par une association professionnelle du requérant.
+5 Une vignette, délivrée par le département et comportant la date d'échéance de l'autorisation, est fixée à l'intérieur du véhicule, de manière aisément visible de l'extérieur. Le
+département peut décider d'incorporer dans la vignette des données électroniques de détection permettant le contrôle de l'accès à l'aéroport.
 
 Chapitre III Usage du domaine public et permis de service public
 Art. 12 Usage du domaine public - Principes généraux
@@ -188,9 +185,9 @@ Art. 15 Stationnement et arrêt sur la voie publique
 2 Les chauffeurs de taxis de service privé rejoignent leur place de stationnement privée après chaque course.
 3 Les chauffeurs de limousines sont autorisés à faire usage de places de stationnement sur la voie publique s'ils respectent les dispositions de la loi fédérale sur la circulation routière
 et ses ordonnances d'application et ne recherchent pas par ce moyen des clients.
-
 4 En application de l'article 18 OCR, les chauffeurs de taxis et de limousines peuvent, pour autant qu'ils ne créent pas une gêne importante à la circulation, s'arrêter en deuxième
 position pour déposer ou prendre en charge un client. Les chauffeurs de taxis de service public peuvent également faire un bref arrêt dans une voie réservée aux cycles ou dans une
+
 voie réservée aux transports en commun, pour autant qu'ils ne gênent pas le parcours d'un véhicule de transport public.
 Art. 16 Stations de taxis
 1 Les taxis se rangent sur les stations de taxis dans l'ordre de leur arrivée.
@@ -279,6 +276,7 @@ depuis plus de 720 jours ou s'il est au bénéfice d'une rente entière de l'ass
 défaut, à la date de l'échéance des 720 jours.
 
 Chapitre IV Aéroport international de Genève
+
 Art. 23 Accès aux stations de taxis de l'aéroport
 1 L'accès aux stations de taxis de l'aéroport pour la prise en charge de clients au niveau « Arrivées » est réservé aux seuls taxis de service public.
 2 Les chauffeurs qui accèdent à la station au niveau « Arrivées » s'engagent à accepter le paiement de la course soit par carte de crédit, soit en euros ou en dollars américains, et à se
@@ -313,53 +311,22 @@ solliciter l'intervention de la force publique. L'article 44 de la loi est appli
 7 En respect de leur obligation découlant de l'article 39, alinéa 2, troisième phrase de la loi, les exploitants de taxis de service public peuvent également organiser en concours avec le
 guichet, la mise à disposition provisoire de sièges pour enfants ou d'autres prestations.
 8 Les tâches du guichet sont financées, outre la participation de l'aéroport international de Genève, par l'émolument prévu à l'article 32, alinéa 5, de la loi et par l'émolument prévu à
-l'article 79, alinéa 3, chiffres 14 et 15.
-Art. 25 Taxis de service privé et limousines et transporteurs en provenance d'autres cantons
-1 Les chauffeurs de taxis de service privé et de limousines ainsi que les chauffeurs de taxis et de limousines en provenance d'autres cantons n'ont pas le droit d'accéder aux stations de
-taxis de l'aéroport, même pour déposer ou prendre en charge des clients. Fait exception la faculté prévue à l'article 23, alinéa 5. Ils font usage des emplacements qui leur sont réservés
-au sens de l'article 28 ou des places de parking disponibles pour l'ensemble des usagers de l'aéroport.
-2 Les chauffeurs de taxis et de limousines en provenance d'autres cantons sont autorisés à déposer un client qu'ils ont pris en charge en dehors du territoire du canton de Genève ou
-prendre en charge un client qui l'a commandé pour autant que le taxi ou la limousine n'était pas déjà sur le territoire du canton de Genève lors de la commande.
-3 Pour être autorisé à prendre en charge un client, le chauffeur de taxi de service privé ou de limousine ou le chauffeur en provenance d'un autre canton doit préalablement s'adresser
-au guichet et justifier de sa commande. Si la commande est admise, le responsable du guichet lui remet une fiche de contrôle portant un sceau officiel et désignant le nom du ou des
-clients, la date, l'heure et le numéro de leur vol et leur lieu de destination qui doit être hors du canton de Genève pour les transporteurs en provenance d'autres cantons. Le guichet
-conserve un enregistrement des fiches délivrées, notamment pour le contrôle de la fréquence. En cas de fermeture du guichet, le chauffeur est dispensé de cette formalité mais doit
-pouvoir justifier de sa commande.
-4 Le chauffeur est alors autorisé à ne prendre en charge que le ou les clients désignés sur la fiche de contrôle qu'il est tenu de présenter en tout temps aux autorités.
-5 L'usage d'un panneau d'identification n'est autorisé que si celui-ci porte exclusivement le nom ou une identification du client recherché et, le cas échéant, l'enseigne de l'entreprise à
-laquelle appartient le chauffeur. En cas d'infraction, les articles 44 à 47 de la loi sont applicables.
-Art. 26 Taxis et limousines et transporteurs en provenance d'autres pays
-1 Les chauffeurs de taxis et de limousines en provenance de l'étranger ou dont les véhicules sont immatriculés à l'étranger n'ont pas le droit d'accéder aux stations de taxis de l'aéroport
-pour déposer ou prendre en charge des clients.
-2 Sous réserve du bénéfice d'une autorisation au sens de l'article 27, il est interdit aux chauffeurs de taxis ou de limousines en provenance de l'étranger d'accéder au site de l'aéroport
-pour prendre en charge des clients, même si ces derniers ont passé commande. Les articles 44, alinéas 1 et 2 et 45 de la loi sont applicables en cas de violation de cette interdiction.
-Art. 27 Taxis et limousines d'autres cantons et taxis français frontaliers
-1 Les exploitants suivants peuvent obtenir du département une autorisation pour prendre en charge des clients à l'aéroport international de Genève :
-a) les exploitants de taxis ou de limousines ayant leur domicile ou leur siège dans d'autres cantons suisses et qui entendent exercer une activité régulière à l'aéroport au sens de
-l'article 2, alinéa 4, lettre c, de la loi et 11 alinéa 3 du règlement;
-b) les exploitants de taxis français, dûment autorisés, disposant d'un droit de stationnement sur la voie publique et qui, depuis plus de 3 ans, sont détenteurs d'un véhicule
-immatriculé au lieu de leur domicile ou de leur siège dans les départements français de l'Ain (01) ou de la Haute-Savoie (74). Le département peut, après consultation des milieux
-professionnels genevois, étendre cette faculté aux exploitants d'autres départements français en tenant compte de la réciprocité offerte par les autorités françaises aux taxis
-genevois.
-2 L'autorisation est strictement personnelle et intransmissible ; elle a une durée d'une année au plus, renouvelable. Elle peut être retirée en cas de non-respect de ses conditions
-d'exercice.
-3 Les demandes d'autorisations peuvent être sollicitées du département par une association professionnelle du requérant.
-4 Une vignette, délivrée par le département et comportant la date d'échéance de l'autorisation, est fixée à l'intérieur du véhicule, de manière aisément visible de l'extérieur, selon les
-instructions du département.Le département peut décider d'incorporer dans la vignette des données électroniques de détection permettant le contrôle de l'accès à l'aéroport.
-5 Le bénéficiaire de l'autorisation, si la vignette prévue à l'alinéa 4 est dûment apposée, a le droit de prendre en charge un client qui l'a commandé pour autant que le taxi ou la
-limousine n'était pas déjà sur le territoire du canton de Genève lors de la commande.
-6 Pour être autorisé à prendre en charge un client, le chauffeur doit préalablement s'adresser au guichet, produire son autorisation et justifier de sa commande. Si la commande est
-admise, le responsable du guichet lui remet une fiche de contrôle portant un sceau officiel et désignant le nom du ou des clients, la date, l'heure et le numéro de leur vol et leur lieu de
-destination qui doit être hors du canton de Genève. Les taxis français ne peuvent avoir pour destination qu'un lieu sis en France. En cas de fermeture du guichet, le chauffeur est
+l'article 79, alinéa 1, chiffre 14.(2)
+Art. 25(2) Taxis de service privé et limousines
+1 Les chauffeurs de taxis de service privé et de limousines n'ont pas le droit d'accéder aux stations de taxis de l'aéroport, même pour déposer ou prendre en charge des clients. Fait
+exception la faculté prévue à l'article 23, alinéa 5. Ils font usage des emplacements qui leur sont réservés au sens de l'article 28 ou des places de parking disponibles pour l'ensemble
+des usagers de l'aéroport.
+2 Pour être autorisé à prendre en charge un client, le chauffeur de taxi de service privé ou de limousine doit préalablement s'adresser au guichet et justifier de sa commande. Si la
+commande est admise, le responsable du guichet lui remet une fiche de contrôle portant un sceau officiel et désignant le nom du ou des clients, la date, l'heure et le numéro de leur vol
+et leur lieu de destination. Le guichet conserve un enregistrement des fiches délivrées, notamment pour le contrôle de la fréquence. En cas de fermeture du guichet, le chauffeur est
 dispensé de cette formalité mais doit pouvoir justifier de sa commande.
-7 Le chauffeur est alors autorisé à ne prendre en charge que le ou les clients désignés sur la fiche de contrôle qu'il est tenu de présenter en tout temps aux autorités. L'usage d'un
-panneau d'identification n'est autorisé que si celui-ci porte exclusivement le nom du client recherché et, le cas échéant, l'enseigne de l'entreprise à laquelle appartient le chauffeur. En
-cas d'infraction, les articles 44 à 47 de la loi sont applicables.
-8 L'autorisation ne permet pas de prendre en charge ou de déposer des clients en d'autres points du canton de Genève que l'aéroport international de Genève.
-Art. 28 Emplacement pour les taxis de service privé et limousines et pour les véhicules d'autres cantons et français
-1 Le département du territoire, (1) en concertation avec le département chargé de l'application de la loi, et après consultation des milieux professionnels, peut mettre à disposition des
-taxis de service privé, des limousines et des taxis au bénéfice de l'autorisation délivrée en vertu de l'article 27, des places de stationnement qui leur sont réservées dans le site de
-l'aéroport.
+3 Le chauffeur est alors autorisé à ne prendre en charge que le ou les clients désignés sur la fiche de contrôle qu'il est tenu de présenter en tout temps aux autorités.
+4 L'usage d'un panneau d'identification n'est autorisé que si celui-ci porte exclusivement le nom ou une identification du client recherché et, le cas échéant, l'enseigne de l'entreprise à
+laquelle appartient le chauffeur. En cas d'infraction, les articles 44 à 47 de la loi sont applicables.
+[Art. 26, 27] (2)
+Art. 28 Emplacement pour les taxis de service privé et limousines (2)
+1 Le département du territoire, en concertation avec le département chargé de l'application de la loi, et après consultation des milieux professionnels, peut mettre à disposition des taxis
+de service privé et des limousines, des places de stationnement qui leur sont réservées dans le site de l'aéroport.(2)
 2 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu'aucune confusion ne puisse être faite.
 3 L'accès aux places de stationnement peut être soumis à un moyen électronique de contrôle et au paiement d'un émolument.
 4 L'usage de ces places est strictement limité à déposer un client ou au temps nécessaire à remplir les formalités au guichet ainsi qu'à attendre et prendre en charge le client ayant
@@ -367,13 +334,12 @@ passé commande.
 
 Chapitre V Formation
 Section 1 Dispositions générales
-
 Art. 29 Qualification des formateurs
 1 Les personnes désirant exercer une activité de formateur en vue des examens nécessaires à l'obtention de la carte professionnelle de chauffeur de taxi ou de limousine ou de
 dirigeant d'une entreprise doivent disposer de qualifications suffisantes. En particulier, les formateurs qui exercent la profession de chauffeur de taxi ou de limousine ou d'exploitant
 d'une entreprise de taxis ou de limousines doivent être titulaires de la carte correspondante ou au bénéfice du droit d'exploiter.
-2 Pour la formation aux examens portant sur les branches des rudiments de l'anglais, de droit et de gestion, le département peut exiger que ces branches soient enseignées par un
-établissement spécialisé ou une école de formation autorisée.
+2 Pour la formation aux examens portant sur les branches des rudiments de l'anglais et de droit, le département peut exiger que ces branches soient enseignées par un établissement
+spécialisé ou une école de formation autorisée. (2)
 3 Si la formation est dispensée contre rémunération, le département peut soumettre le formateur ou l'école de formation à son autorisation et à son contrôle.
 Art. 30 Organisation des examens
 1 Le département, ou les milieux professionnels auxquels la tâche est déléguée, organise chaque année, durant le printemps, une session ordinaire des examens nécessaires à
@@ -396,6 +362,7 @@ débuter sa formation peut se renseigner auprès du département en vertu de l'a
 
 Section 2 Commission d'examens
 Art. 32 Composition
+
 1 La commission d'examens est composée de représentants des milieux professionnels nommés en vertu de l'article 73, alinéa 2.
 2 Les membres de la commission représentant les milieux professionnels doivent être titulaires de la carte professionnelle ou du droit d'exploiter correspondant à l'examen pour lequel
 ils exercent une fonction.
@@ -421,27 +388,25 @@ Art. 36 Nature des examens
 3 Le département statue sur les demandes de dispenses, totales ou partielles selon les équivalences de diplômes ou de connaissances du candidat (art. 18, al. 3, et 29, al. 2 de la loi).
 Art. 37 Matière des examens pour la carte professionnelle de chauffeur de taxi
 Les examens portent sur les branches suivantes :
-a) Connaissance de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) et de ses dispositions d'application - épreuve
+a) Connaissance de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) et de ses dispositions d'application – épreuve
 écrite;
 b) Connaissance de la topographie de la ville et du canton :
 1° examen théorique sur la topographie (notamment rues, hôtels, restaurants, établissements publics, salles de spectacles, cinémas, musées, églises, cliniques, consulats,
-sièges des organisations nationales et internationales) - épreuve écrite;
+sièges des organisations nationales et internationales) – épreuve écrite;
 2° examen pratique : le candidat doit accomplir au moins trois parcours différents indiqués lors de l'examen par la sous-commission, suivant l'itinéraire le meilleur marché et
 savoir manier correctement le taximètre.
-c) Maîtrise des langues: rudiments de l'anglais - épreuve orale.
+c) Maîtrise des langues: rudiments de l'anglais – épreuve orale.
 Art. 38 Matière des examens pour la carte professionnelle de chauffeur de limousine
 Les examens portent sur les branches suivantes :
-a) Connaissance de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) et de ses dispositions d'application - épreuve
+a) Connaissance de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) et de ses dispositions d'application – épreuve
 écrite;
-b) Maîtrise des langues: anglais - épreuve orale.
+b) Maîtrise des langues: anglais – épreuve orale.
 Art. 39 Matière des examens pour la carte professionnelle de dirigeant d'une entreprise
 Les examens portent sur les branches suivantes :
 a) Connaissance approfondie des dispositions relatives aux entreprises et aux obligations des employeurs de la loi sur les taxis et limousines (transport professionnel de
-personnes au moyen de voitures automobiles) et de ses dispositions d'application - épreuve écrite;
-b) Droit :
-1° notions de droit d'entreprise - épreuve orale;
-2° notions de droit du travail - épreuve écrite;
-c) Connaissances de gestion : comptabilité générale, gestion des salaires et des assurances sociales, TVA - épreuve écrite.
+personnes au moyen de voitures automobiles) et de ses dispositions d'application – épreuve écrite;
+b) Notions de droit du travail – épreuve écrite; (2)
+c) Connaissances de gestion des salaires et des assurances sociales, TVA – épreuve écrite. (2)
 Art. 40 Notes et réussite des examens
 1 Les connaissances du candidat sont appréciées selon un barème allant de 0 à 6 points, avec une incrémentation d'un demi-point.
 2 Réussit les examens le candidat qui obtient dans chaque épreuve une note égale ou supérieure à 4 points.
@@ -454,7 +419,6 @@ Art. 41 Echecs
 réussi l'ensemble des examens dans le délai de 5 ans dès sa première inscription.
 5 Le candidat qui s'est présenté et a échoué aux examens de la carte professionnelle de chauffeur de taxi peut solliciter la carte professionnelle de chauffeur de limousine s'il a réussi
 les branches de l'article 38.
-
 Art. 42 Fraudes
 Toute fraude ou tentative de fraude entraîne, pour le candidat, l'une des sanctions suivantes prononcées par la commission, selon la gravité du cas :
 a) la diminution de la note de l'examen considéré;
@@ -482,6 +446,7 @@ est possible, à ce que leurs clients sortent du côté opposé à la circulatio
 Art. 46 Informations aux passagers des taxis
 1 Les chauffeurs de taxis sont responsables du maintien en tout temps et en bon état de lisibilité de l'affichage des informations aux passagers, prescrites par l'article 34, alinéa 3, de la
 loi.
+
 2 Le feuillet d'information aux passagers portant sur les tarifs, sur les obligations essentielles des chauffeurs et sur les numéros d'appel pour les réclamations ou les recherches
 d'objets est délivrée par le département pour être affichée ou à disposition immédiate des clients. L'information est donnée en français et en anglais.
 3 Une plaquette, d'un modèle approuvé par le département, et comportant une mention officielle ainsi que le numéro d'immatriculation du taxi est fixée ou collée à l'intérieur du véhicule
@@ -536,7 +501,6 @@ Chapitre VII Obligations des exploitants
 Art. 55 Activité personnelle des exploitants de taxis de service public
 1 L'exploitant de taxi indépendant au sens de l'article 11 de la loi qui sollicite l'autorisation du département pour engager un employé en vertu de l'article 37, alinéa 2, de la loi, doit
 justifier avoir accompli, dans l'année qui précède, une activité personnelle correspondant à une moyenne de 130 jours complets de travail, répartis sur 10 mois au moins de l'année
-
 civile. Il s'engage également à conserver un tel taux d'activité. Si l'exploitant a débuté son activité moins d'une année avant de solliciter l'autorisation, il est tenu compte de la seule
 période d'activité, annualisée.
 2 Est considérée comme un jour complet de travail au sens de l'alinéa 1, une durée de travail correspondant à la mise à disposition du public du taxi durant 6 heures au moins.
@@ -566,6 +530,7 @@ qu'aux assurances sociales de chaque employé qui assure la conduite de leur tax
 2 Les entreprises de taxis et de limousines tiennent à jour le registre prévu par l'article 30, alinéa 2, de la loi. Elles le transmettent d'office au département pour contrôle, avant le 30 juin
 de chaque année.
 3 Le département peut exiger la production de tous justificatifs nécessaires au contrôle du maintien des autorisations délivrées, notamment des attestations relatives au respect des
+
 règles régissant les assurances sociales.
 Art. 58 Indépendants au service d'une entreprise de taxis de service public
 1 Les entreprises de taxis de service public qui souhaitent mettre des taxis à disposition de chauffeurs indépendants doivent préalablement solliciter l'autorisation du département au
@@ -624,7 +589,6 @@ d'identification de la centrale d'ordres de courses ou de l'entreprise à laquel
 ampoules électriques par l'exploitant est réservé.
 Art. 62 Enseigne et témoins lumineux des taxis de service privé
 1 Les taxis de service privé porte la mention « TAXI » à l'avant et à l'arrière du véhicule.
-
 2 La mention est apposée sur des plaquettes, fixées ou collées de manière solide et permanente, répondant au format suivant :
 a) la plaquette est d'une dimension de 20 x 10 centimètres, de couleur blanche, sans bordure;
 b) à l'intérieur du cadre, le mot « TAXI » est inscrit en lettres noires d'une hauteur de 7 centimètres.
@@ -651,6 +615,7 @@ Art. 65 Signe distinctif des limousines
 4 Le département peut décider d'incorporer dans la vignette des données électroniques de détection permettant le contrôle de l'accès des limousines à certains lieux.
 Art. 66 Publicité
 1 Les taxis et les limousines sont autorisés à faire de la publicité pour eux-mêmes ou pour des tiers.
+
 2 Les annonces publicitaires par la diffusion de données sonores ou d'images à l'intérieur du véhicule ne sont autorisées que si le client n'est pas incommodé et si la faculté lui est
 aisément donnée d'éteindre l'émission de sons ou d'images sans devoir le requérir du chauffeur.
 3 Les taxis de service public ne comportent pas sur leur carrosserie d'enseignes publicitaires comportant un fond d'une couleur différente de celle imposée. Ces enseignes ne doivent
@@ -673,7 +638,7 @@ a) tarif enregistré par le taximètre :
 F
 
 2° tarif I / position 1, par km :
-Intérieur du canton, sauf Céligny,
+intérieur du canton, sauf Céligny,
 le jour de 6h31 à 20h30, sauf le samedi dès 18h,
 le dimanche et les jours fériés
 
@@ -681,20 +646,19 @@ le dimanche et les jours fériés
 F
 
 3° tarif II / position 2, par km :
-
 extérieur du canton et dans l'enclave de Céligny;
 transport de 4 personnes ou plus
 4° temps d'attente par heure
 
 3,80
 F
-60,
-—F
+60,00
+F
 
 b) supplément au tarif non enregistré par le taximètre :
 1° taxe de retour :si le lieu de la prise en charge et celui de fin de course se trouvent en dehors du canton et que le trajet s'effectue principalement en dehors du canton, un
-supplément au tarif II est perçu pour chaque kilomètre à vide en dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux lieux qui est
-le plus proche de la frontière du canton, à l'exception de Céligny
+supplément au tarif II est perçu pour chaque kilomètre à vide en dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux lieux qui
+est le plus proche de la frontière du canton, à l'exception de Céligny
 2° bagages :
 2.1
 
@@ -756,6 +720,7 @@ catégories. Elle formule son choix en fonction de la majorité de ses membres l
 professionnelles ne sont prises en compte que comme membres d'une seule association ou organisation. Le département peut exiger que les membres de plusieurs associations
 émettent un choix.
 5 Les associations et autres organisations reconnues et inscrites au registre transmettent une fois par année au département, avant le 30 juin, selon l'état au 31 décembre de l'année
+
 précédente au plus tard :
 a) la liste de leurs membres;
 b) la preuve du paiement des cotisations des membres figurant sur la liste;
@@ -813,7 +778,6 @@ a) cartes professionnelles et autorisations d'exploiter :
 3° préparation des dossiers;
 4° délivrance des cartes professionnelles et autorisations après leur adoption par le département;
 b) transfert des actions ou parts sociales d'une personne morale :
-
 1° délivrance des formulaires de requête;
 2° réception des requêtes et des pièces et consignation de la taxe (art. 17, al. 3 de la loi);
 3° préparation des dossiers;
@@ -853,6 +817,7 @@ j) numéro d'appel général :
 3 Des tâches de contrôle peuvent également être déléguées à l'institution commune. En pareil cas, l'institution commune désigne les personnes habilitées à exercer une activité de
 contrôle, lesquelles doivent être agréées par le département. Ces personnes sont habilitées à exiger des exploitants et employés la présentation et la remise de tous documents, mais
 ne disposent pas d'autres droits, notamment ceux réservés à la force publique.
+
 4 L'institution commune communique au département le résultat de ses contrôles et dénonce les infractions.
 5 Le département peut également déléguer à l'institution commune d'autres tâches connexes à celles qui lui sont déléguées en vertu de l'alinéa 2. L'institution commune peut également
 accomplir des tâches d'intérêt général à la profession, telles que la mise en commun des moyens de paiement par cartes de crédit.
@@ -861,15 +826,17 @@ de l'émolument reste acquis à l'institution commune pour l'accomplissement de 
 
 Chapitre XI Emoluments
 Art. 79 Emoluments
-1 Les services compétents perçoivent les émoluments conformes au présent règlement pour les opérations auxquelles ils procèdent.
-2 Lorsqu'une même opération donne lieu à plusieurs émoluments, ceux-ci sont additionnés et perçus en une seule fois.
-3 Ces émoluments sont les suivants : F
+1 Le montant des émoluments est le suivant : (2)
+F
 1° examen sommaire au sens de l'article 2, alinéa 3
 
 50
 
-2° carte professionnelle de chauffeur de taxi, de chauffeur de limousine ou de dirigeant d'une entreprise
+2°
+carte professionnelle de chauffeur de taxi, de chauffeur de limousine ou de dirigeant d'une entreprise
+
 200
+
 3° autorisation d'exploiter un taxi de service public
 
 400
@@ -882,41 +849,63 @@ Art. 79 Emoluments
 
 30
 
-6° autorisation d'exploiter une limousine, y compris la vignette
+6°
+autorisation d'exploiter une limousine, y compris la vignette
 
 430
 
-7° autorisation d'exploiter une entreprise de taxis ou de limousines ou une centrale d'ordres de courses de taxis
+autorisation d'exploiter une entreprise de taxis ou de limousines ou une centrale d'ordres de courses de taxis
+
 600
+
+7°
+
 8° autorisation d'engager un chauffeur employé
 
 50
 
-9° autorisation de transférer le capital d'une personne morale titulaire de permis de service public (non-compris les frais d'expertise)
+9°
+autorisation de transférer le capital d'une personne morale titulaire de permis de service public (non-compris les frais d'expertise)
+
 400
-10° transfert d'une autorisation d'exploiter un taxi de service public par dévolution successorale
+
+transfert d'une autorisation d'exploiter un taxi de service public par dévolution successorale
+
 200
+
+10°
 11° modification d'une autorisation d'exploiter
 
 100
 
-12° autorisation temporaire au sens de l'article 18, alinéa 9 de la loi
+12°
+autorisation temporaire au sens de l'article 18, alinéa 9 de la loi
 
 100
 
-13° autorisation exceptionnelle au sens de l'article 25 de la loi
-50
-14° autorisation de prendre en charge des clients à l'aéroport (art. 27) - première demande (y compris la vignette)
-530
-15° autorisation de prendre en charge des clients à l'aéroport (art. 27) - renouvellement annuel ou modification
-430
-16° duplicata d'une carte professionnelle ou d'une autorisation
-17° carte d'accès à l'aéroport au sens des articles 23, alinéa 4, et 28, alinéa 3, par véhicule :
-18° inscription aux examens, en fonction du nombre et de la durée des examens
+autorisation exceptionnelle au sens de l'article 25 de la loi
 
 50
+
+13°
+14°
+400 (2)
+autorisation annuelle délivrée aux chauffeurs de taxis en provenance d'autres cantons et de la communauté européenne
+15° (2)
+16°
+duplicata d'une carte professionnelle ou d'une autorisation
+
+50
+
+carte d'accès à l'aéroport au sens des articles 23, alinéa 4, et 28, alinéa 3, par véhicule :
+
 30
-100 à 1200
+
+17°
+18°
+inscription aux examens, en fonction du nombre et de la durée des examens
+
+100 à 1 200
 
 19° diplôme au sens de l'article 43, alinéa 4
 
@@ -926,6 +915,7 @@ Art. 79 Emoluments
 
 200
 
+2 Lorsqu'une même opération donne lieu à plusieurs émoluments, ceux-ci sont additionnés et perçus en une seule fois.
 Chapitre XII Dispositions finales et transitoires
 Art. 80 Tenue des listes d'attente durant la première année
 1 Les personnes qui ne disposent pas de la faculté offerte par l'article 58, alinéa 2 de la loi ou qui n'en ont pas fait usage durant la première année après l'entrée en vigueur de la loi,
@@ -940,7 +930,6 @@ rang à l'entrée en vigueur de la loi. Le département met à jour la liste en 
 nouvelles inscriptions sont faites en vertu de l'article 22, alinéa 5 de la loi.
 5 La renonciation au bénéfice du rang lors de la mise à jour des listes d'attente à l'entrée en vigueur de la loi n'est pas comptabilisée au sens de l'article 20, alinéas 9 et 10.
 Art. 81 Délivrance des permis de service public durant la première année
-
 1 A la délivrance des permis de service public en vertu de l'article 58, alinéa 2 de la loi, le département peut accorder des facilités de paiement de la taxe prévue à l'article 58, alinéa 3
 de la loi.
 2 Ces facilités de paiement de la taxe ne peuvent être accordées que pour autant que, en tenant compte de la liste d'attente des personnes demandant l'annulation de leur permis de
@@ -967,6 +956,7 @@ d'apprentissage liées à la proximité de l'examen après l'entrée en vigueur 
 4 Le département décide, en fonction des demandes, de l'organisation en automne 2005 d'une session extraordinaire d'examens pour l'obtention de la carte de chauffeur de taxis et de
 chauffeur de limousines et de la carte de dirigeant d'une entreprise.
 Art. 84 Taxis français à l'aéroport
+
 1 Les exploitants de taxis français au bénéfice d'une autorisation de prise en charge à l'aéroport international de Genève en application du règlement sur les taxis français du 5 février
 1997, doivent solliciter une nouvelle autorisation avant le 30 juin 2005.
 2 Il est tenu compte de la durée subsistant de leur autorisation précédente dans la perception de l'émolument.
@@ -1007,8 +997,13 @@ voitures automobiles) (RTaxis)
 15.05.2005
 
 30.05.2006
+22.08.2006
 
 30.05.2006
+31.08.2006
 
 Modifications :
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 13, 14, 16, 28)
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 13, 14, 16, 28)
+2. n.t. : 11, 24/8, 25, 28/1, 29/2, 39/b-c, 79/3 14°;
+a. : 26-27, 79/1 (d.: 79/3
+79/1), 79/3 15°
