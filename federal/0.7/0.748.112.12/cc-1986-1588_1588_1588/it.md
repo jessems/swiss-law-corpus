@@ -4,8 +4,8 @@ sr: "0.748.112.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588"
 title: "Accordo multilaterale del 12 febbraio 1981 sulle tasse di rotta (con All.)"
 lang: "it"
-version: "2004-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20040225/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20040225-it-pdf-a.pdf"
+version: "2006-08-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1588_1588_1588/20060831/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1588_1588_1588-20060831-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ Accordo multilaterale sulle tasse di rotta2
 Concluso a Bruxelles il 12 febbraio 1981
 Approvato dall’Assemblea federale il 30 settembre 19823
 Ratificato con strumento depositato dalla Svizzera il 9 febbraio 1983
-Entrato in vigore per la Svizzera il 1o gennaio 1986
+Entrato in vigore per la Svizzera il 1° gennaio 1986
 
-(Stato 29 giugno 2004)
+(Stato 20 febbraio 2007)
 
 La Repubblica Federale di Germania, La Repubblica d’Austria, Il Regno del Belgio,
 La Spagna, La Repubblica Francese, Il Regno Unito della Gran Bretagna
@@ -28,7 +28,8 @@ Paesi Bassi, La Repubblica Portoghese, La Confederazione Svizzera,
 denominati «Stati Contraenti»,
 L’Organizzazione Europea per la sicurezza della Navigazione Aerea, chiamata
 «Eurocontrol»,
-Ritenendo che gli accordi conclusi dagli Stati Europei con l’Eurocontrol per la riscossione delle tasse di rotta debbano essere sostituiti a seguito della modifica della
+Ritenendo che gli accordi conclusi dagli Stati Europei con l’Eurocontrol per la
+riscossione delle tasse di rotta debbano essere sostituiti a seguito della modifica della
 Convenzione Internazionale «Eurocontrol» del 13 dicembre 19604, relativa alla cooperazione per la sicurezza della Navigazione Aerea;
 Riconoscendo che la cooperazione per la istituzione e per la riscossione delle tasse
 di rotta si è dimostrata efficace per il passato;
@@ -47,9 +48,9 @@ RU 1986 1588; FF 1982 I 851
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolota.
 2
-Sostituisce l’Accordo provvisorio tra il Consiglio federale svizzero e l’Organizzazione
+Sostituisce l’Acc. provvisorio tra il Consiglio federale svizzero e l’Organizzazione
 europea per la sicurezza della navigazione aerea «Eurocontrol» concernente la riscossione
-delle tasse di rotta del 9 agosto 1971 [RU 1971 1533, 1973 1581, 1975 1883, 1977 483].
+delle tasse di rotta del 9 ago. 1971 [RU 1971 1533, 1973 1581, 1975 1883, 1977 483].
 3
 RU 1986 1587
 4
@@ -76,19 +77,22 @@ all’approvazione unanime della Commissione allargata se da esso dovesse risult
 una modifica dei limiti complessivi dello spazio aereo coperto dal presente Accordo.
 Qualsiasi emendamento che non comporti modifiche a tali limiti dovrà essere notificato all’Eurocontrol da parte dello Stato Contraente interessato.
 Art. 2
-Ogni Stato Contraente dispone di un voto nella Commissione allargata, salve le disposizioni dell’articolo 6.1 (b).
+Ogni Stato Contraente dispone di un voto nella Commissione allargata, salve le
+disposizioni dell’articolo 6.1 (b).
 Art. 3
 1. La Commissione allargata istituisce il comune sistema di tasse di rotta in modo che:
 (a) dette tasse siano stabilite secondo una comune formula che tenga conto dei
 costi sostenuti dagli Stati Contraenti per gli impianti e i servizi di assistenza
 alla navigazione aerea in rotta e per il funzionamento del sistema come pure
 dei costi sostenuti dall’Eurocontrol per il funzionamento del sistema;
-(b) le tasse siano riscosse dall’Eurocontrol come una tassa unica per ciascun volo.
+(b) le tasse siano riscosse dall’Eurocontrol come una tassa unica per ciascun
+volo.
 2. Ai fini suddetti, la Commissione allargata è incaricata di:
 (a) stabilire i principi necessari per l’accertamento dei costi di cui al paragrafo
 1 (a);
 (b) determinare la formula da applicarsi nel calcolo delle tasse di rotta;
-(c) approvare, per ciascun periodo di tassazione, l’aliquota secondo la quale dovranno essere recuperati i costi di cui al paragrafo 1 (a);
+(c) approvare, per ciascun periodo di tassazione, l’aliquota secondo la quale
+dovranno essere recuperati i costi di cui al paragrafo 1 (a);
 (d) fissare l’unità di conto nella quale le tasse di rotta sono espresse;
 
 2
@@ -104,7 +108,8 @@ pagamento come pure i tassi unitari e le tariffe ed il loro periodo di applicazi
 (h) adottare il regolamento finanziario da applicare al sistema delle tasse di rotta;
 (i)
 
-approvare gli accordi tra l’Eurocontrol ed ogni Stato che voglia avvalersi degli strumenti oppure dell’assistenza tecnica dell’Eurocontrol in materia di
+approvare gli accordi tra l’Eurocontrol ed ogni Stato che voglia avvalersi
+degli strumenti oppure dell’assistenza tecnica dell’Eurocontrol in materia di
 tasse di navigazione aerea non comprese nel presente Accordo;
 
 (j)
@@ -139,15 +144,18 @@ Art. 6
 Aviazione
 
 gli Stati medesimi; in mancanza di unanimità la Commissione allargata adotterà una decisione con la maggioranza dei due terzi dei voti espressi; ogni
-Stato Contraente che, per motivi d’interesse nazionale, non è in grado di applicare tale decisione, presenterà alla suddetta Commissione una relazione
+Stato Contraente che, per motivi d’interesse nazionale, non è in grado di
+applicare tale decisione, presenterà alla suddetta Commissione una relazione
 chiarificatrice di tali motivi;
 (b) nei casi previsti dall’articolo 3.2 (i) e (j) le decisioni saranno prese con la
 maggioranza dei due terzi dei voti espressi sempre che tali voti comprendano
 la maggioranza ponderata degli Stati Membri dell’Eurocontrol come stabilito
 dalle disposizioni riprodotte nell’Allegato 2 al presente Accordo; ogni anno
 l’Eurocontrol notificherà agli Stati Contraenti che non sono Stati Membri il
-numero dei voti di cui detti Stati Membri dispongono in conformità alle disposizioni suddette;
-(c) nei casi previsti dall’articolo 3.2 (g), le decisioni verranno prese con la maggioranza dei due terzi dei voti espressi. La stessa maggioranza vale per i procedimenti avviati a nome dell’Eurocontrol dalla Commissione allargata dinanzi al Tribunale Arbitrale menzionato nell’articolo 25.
+numero dei voti di cui detti Stati Membri dispongono in conformità alle
+disposizioni suddette;
+(c) nei casi previsti dall’articolo 3.2 (g), le decisioni verranno prese con la maggioranza dei due terzi dei voti espressi. La stessa maggioranza vale per i procedimenti avviati a nome dell’Eurocontrol dalla Commissione allargata
+dinanzi al Tribunale Arbitrale menzionato nell’articolo 25.
 2. (a) Il regolamento interno del Comitato allargato, comprese le norme relative
 all’adozione di decisioni, è approvato dalla Commissione allargata mediante
 voto unanime di tutti gli Stati Contraenti.
@@ -179,8 +187,8 @@ idonee per il recupero forzato.
 Art. 12
 1. Le procedure per il recupero dell’ammontare dovuto saranno stabilite o dall’Eurocontrol, oppure, dietro richiesta dell’Eurocontrol, da uno Stato Contraente.
 2. Il recupero può essere effettuato mediante un procedimento giudiziario o amministrativo.
-3. Ogni Stato Contraente informerà l’Eurocontrol delle procedure applicate da esso e
-degli organi amministrativi e giudiziari competenti.
+3. Ogni Stato Contraente informerà l’Eurocontrol delle procedure applicate da esso
+e degli organi amministrativi e giudiziari competenti.
 Art. 13
 I procedimenti di recupero saranno intentati nel territorio dello Stato Contraente:
 (a) là dove il debitore abbia il proprio domicilio o la sede;
@@ -216,13 +224,16 @@ era competente secondo l’articolo 13
 Stato destinatario;
 (c) se il debitore non abbia ricevuto notizia della decisione dell’organo amministrativo oppure dell’introduzione dell’istanza in tempo utile per consentirgli
 di difendersi o di appellarsi alla corte o al tribunale;
-(d) se i procedimenti relativi alle stesse tasse di rotta sono stati in precedenza intentati e sono ancora pendenti dinanzi alla corte, tribunale oppure autorità
+(d) se i procedimenti relativi alle stesse tasse di rotta sono stati in precedenza
+intentati e sono ancora pendenti dinanzi alla corte, tribunale oppure autorità
 amministrativa dello Stato destinatario;
 (e) se la decisione è inconciliabile con un’altra decisione relativa alle stesse tasse di rotta adottata nello Stato destinatario;
 (f) se la corte, tribunale o autorità amministrativa dello Stato d’origine, al fine
 di addivenire ad una decisione, abbia deciso su questioni preliminari concernenti lo stato o la capacità legale delle persone fisiche, i diritti di proprietà
 derivanti da un regime matrimoniale, da testamenti o successioni, in contrasto con una norma del diritto internazionale privato dello Stato presso cui si
-vuole ottenere il riconoscimento, a meno che la stessa decisione non porti allo stesso risultato che si sarebbe ottenuto mediante l’applicazione delle norme di diritto internazionale privato dello stesso Stato destinatario.
+vuole ottenere il riconoscimento, a meno che la stessa decisione non porti
+allo stesso risultato che si sarebbe ottenuto mediante l’applicazione delle
+norme di diritto internazionale privato dello stesso Stato destinatario.
 Art. 17
 Le decisioni di cui all’articolo 15, se rese esecutive nello Stato d’origine, saranno
 applicate in conformità alla legislazione dello Stato destinatario. Se necessario, dietro richiesta, sarà emesso un ordine esecutivo dalla corte, tribunale o organo amministrativo dello Stato destinatario.
@@ -233,8 +244,8 @@ Art. 18
 dell’introduzione dell’istanza è stata consegnata in tempo utile al debitore;
 (c) nel caso di una decisione amministrativa, di un documento comprovante il
 soddisfacimento delle condizioni previste dall’articolo 15;
-(d) di un documento comprovante che la decisione è esecutiva nello Stato di origine e che il debitore ha ricevuto notifica della suddetta decisione in tempo
-utile.
+(d) di un documento comprovante che la decisione è esecutiva nello Stato di
+origine e che il debitore ha ricevuto notifica della suddetta decisione in tempo utile.
 2. Una traduzione debitamente autenticata dei documenti sarà prodotta se la corte, il
 tribunale o l’organo amministrativo dello Stato destinatario la richiede. Non saranno
 necessarie legalizzazioni né altre analoghe formalità.
@@ -249,12 +260,15 @@ Art. 19
 1. L’istanza può essere respinta solo per uno dei motivi previsti nell’articolo 16. In
 nessun caso la decisione potrà essere oggetto di una revisione di merito nello Stato
 destinatario.
-2. Il procedimento relativo al riconoscimento ed all’esecuzione della decisione è regolato dalla legislazione dello Stato destinatario nella misura in cui il presente Accordo non disponga altrimenti.
+2. Il procedimento relativo al riconoscimento ed all’esecuzione della decisione è
+regolato dalla legislazione dello Stato destinatario nella misura in cui il presente
+Accordo non disponga altrimenti.
 Art. 20
 L’ammontare percepito dall’Eurocontrol sarà versato agli Stati Contraenti secondo
 le decisioni del Comitato allargato.
 Art. 21
-Nel momento in cui uno Stato Contraente ha recuperato il credito, l’ammontare riscosso sarà versato senza indugio all’Eurocontrol che procederà in conformità al
+Nel momento in cui uno Stato Contraente ha recuperato il credito, l’ammontare
+riscosso sarà versato senza indugio all’Eurocontrol che procederà in conformità al
 precedente articolo 20. I costi di recupero sostenuti da quello Stato saranno addebitati all’Eurocontrol.
 Art. 22
 Le autorità competenti degli Stati Contraenti coopereranno con l’Eurocontrol per la
@@ -269,7 +283,8 @@ In caso di emergenza o di guerra, le disposizioni del presente Accordo non pregi
 Art. 25
 1. Qualunque controversia che possa sorgere o tra gli Stati Contraenti, oppure fra gli
 Stati contraenti e l’Eurocontrol che è rappresentata dalla Commissione allargata,
-relativa all’interpretazione od all’applicazione del presente Accordo o dei suoi annessi e che non sia stato possibile dirimere attraverso un negoziato diretto o qualunque altro metodo, sarà sottoposta ad arbitrato dietro richiesta di una delle parti.
+relativa all’interpretazione od all’applicazione del presente Accordo o dei suoi
+annessi e che non sia stato possibile dirimere attraverso un negoziato diretto o qualunque altro metodo, sarà sottoposta ad arbitrato dietro richiesta di una delle parti.
 2. A tal fine, ognuna delle parti nominerà, in ogni caso, un arbitro e gli arbitri si
 accorderanno per la nomina di un terzo arbitro.
 3. Il tribunale arbitrale determinerà la propria procedura.
@@ -286,8 +301,9 @@ può, tuttavia, fissare una diversa ripartizione delle spese se lo ritiene oppor
 5. Le decisioni del tribunale arbitrale saranno vincolanti per le parti contendenti.
 Art. 26
 Il presente Accordo sostituirà l’Accordo Multilaterale relativo alla riscossione delle
-tasse di rotta dell’8 settembre 1970. La presente disposizione non pregiudicherà alcun accordo fra l’Eurocontrol ed uno Stato non membro dell’Eurocontrol riguardante la riscossione delle suddette tasse concernenti le Regioni Informazioni Volo di cui
-all’articolo 1 del presente Accordo, che resterà in vigore sino a quando tale Stato
+tasse di rotta dell’8 settembre 1970. La presente disposizione non pregiudicherà
+alcun accordo fra l’Eurocontrol ed uno Stato non membro dell’Eurocontrol riguardante la riscossione delle suddette tasse concernenti le Regioni Informazioni Volo di
+cui all’articolo 1 del presente Accordo, che resterà in vigore sino a quando tale Stato
 non diverrà parte al presente Accordo.
 Art. 27
 1. Il presente Accordo sarà, prima della data della sua entrata in vigore, aperto alla
@@ -322,12 +338,13 @@ Art. 28
 1. Ogni Stato potrà aderire al presente Accordo.
 Ad eccezione degli Stati europei che aderiscono alla Convenzione emendata, di cui
 all’articolo 27.2, gli Stati potranno aderire al presente Accordo solo con l’approvazione della Commissione allargata espressa con voto unanime.
-2. Lo strumento di adesione dovrà essere depositato presso il Governo del Regno del
-Belgio, che ne informerà i Governi degli altri Stati Contraenti.
+2. Lo strumento di adesione dovrà essere depositato presso il Governo del Regno
+del Belgio, che ne informerà i Governi degli altri Stati Contraenti.
 3. L’adesione avrà effetto dal primo giorno del secondo mese successivo al deposito
 dello strumento di adesione.
 Art. 29
-1. Gli Stati Parti della Convenzione emendata saranno vincolati dal presente Accordo per tutto il tempo in cui detta Convenzione emendata resterà in vigore.
+1. Gli Stati Parti della Convenzione emendata saranno vincolati dal presente
+Accordo per tutto il tempo in cui detta Convenzione emendata resterà in vigore.
 2. Gli Stati che non sono parti della Convenzione emendata saranno vincolati dal
 presente Accordo per cinque anni dalla data di entrata in vigore, nei loro confronti,
 dell’Accordo, ovvero fino alla scadenza della Convenzione, se questa data è più
@@ -342,7 +359,8 @@ Art. 30
 Il Governo del Regno del Belgio farà registrare il presente Accordo presso il Segretario Generale delle Nazioni Unite, in conformità a quanto disposto dall’articolo 102
 dello Statuto delle Nazioni Unite5 e presso il Consiglio dell’Organizzazione
 dell’Aviazione Civile Internazionale, come previsto dall’articolo 83 della Convenzione sull’Aviazione Civile Internazionale firmata a Chicago il 7 dicembre 19446.
-In fede di che, i sottoscritti Plenipotenziari, dopo la presentazione dei loro pieni poteri, riconosciuti in buona e debita forma, hanno firmato il presente Accordo.
+In fede di che, i sottoscritti Plenipotenziari, dopo la presentazione dei loro pieni
+poteri, riconosciuti in buona e debita forma, hanno firmato il presente Accordo.
 
 5
 6
@@ -435,16 +453,6 @@ Regione superiore informazione volo Lisboa
 Regione informazione volo Lisboa
 Regione informazione volo Santa Maria
 
-11
-
-0.748.112.12
-
-Aviazione
-
-Stati contraenti
-
-Regioni d’informazione di volo
-
 Confederazione svizzera
 
 Regione superiore informazione volo Genève
@@ -452,35 +460,36 @@ Regione informazione volo Genève
 Regione superiore informazione volo Zürich
 Regione informazione volo Zürich
 
-12
+11
 
 0.748.112.12
 
-Tasse die rotta – Acc. multilaterale
+Aviazione
 
 Annesso 2
 [(b) del par. 1 dell’art. 6]
 
-Estratto della Convenzione internazionale di cooperazione per la
-sicurezza della navigazione aerea «Eurocontrol» del 13 dicembre
-1960 emendata dal Protocollo aperto alla firma nel 1981 a
-Bruxelles7
+Estratto della Convenzione internazionale di cooperazione
+per la sicurezza della navigazione aerea «Eurocontrol»
+del 13 dicembre 1960 emendata dal Protocollo aperto
+alla firma nel 1981 a Bruxelles7
 Art. 7.3 della Convenzione
 Art. 8 della Convenzione
 Art. 19 dell’Allegato 1 alla Convenzione (Statuti dell’Agenzia)
 
 7
 
+12
+
 Vedi RS 0.748.05
 
-13
+Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
-Aviazione
-
 Condizioni d’applicazione del sistema delle tasse di rotta8
 Entrate in vigore il 1° gennaio 1995
+
 Art. 1
 1. Per ciascun volo effettuato conformemente alle regole di volo strumentale (volo
 IFR), è riscossa una tassa in conformità con le procedure adottate in applicazione
@@ -489,14 +498,16 @@ internazionale nello spazio aereo delle Regioni d’informazione di volo dipende
 dalla competenza degli Stati contraenti, così come sono elencate nell’Allegato 1.
 Inoltre, nelle Regioni d’informazione di volo dipendenti dalla propria competenza,
 uno Stato contraente può decidere che una tassa sia riscossa per ogni volo effettuato
-conformemente alle regole di volo a vista (volo VFR). I voli effettuati in parte secondo le regole del volo a vista e in parte secondo le regole del volo strumentale
+conformemente alle regole di volo a vista (volo VFR). I voli effettuati in parte
+secondo le regole del volo a vista e in parte secondo le regole del volo strumentale
 (voli misti VFR/IFR) nelle Regioni d’informazione di volo dipendenti dalla competenza di un determinato Stato contraente sottostanno, per tutta la distanza percorsa in
 dette Regioni d’informazione di volo, alla tassa riscossa in questo Stato per i voli
 IFR.
 2. La tassa costituisce la rimunerazione dei costi sopportati dagli Stati contraenti per
 le installazioni e i servizi di navigazione aerea di rotta e per l’esercizio del sistema
 come anche dei costi sopportati da EUROCONTROL per l’esercizio del sistema.
-3. Le tasse ingenerate nello spazio aereo delle Regioni d’informazione di volo dipendenti dalla competenza di uno Stato contraente possono essere assoggettate
+3. Le tasse ingenerate nello spazio aereo delle Regioni d’informazione di volo
+dipendenti dalla competenza di uno Stato contraente possono essere assoggettate
 all’imposta sul valore aggiunto. In tal caso, EUROCONTROL può riscuotere questa
 imposta secondo le condizioni e le modalità convenute con lo Stato interessato.
 4. La tassa è dovuta dalla persona che esercitava l’aeromobile al momento in cui ha
@@ -508,28 +519,28 @@ uguale alla somma delle tasse ingenerate da questo volo nello spazio aereo delle
 Regioni d’informazione di volo dipendenti dalla competenza di ciascuno Stato contraente:
 R=
 
+8
+
 Σri
 n
 
-La tassa individuale (ri) per i voli nello spazio aereo dipendenti dalla competenza di
-uno Stato contraente è calcolata conformemente alle disposizioni dell’articolo 3.
-
-8
-
-14
-
 RU 1995 473 n. I
 
-Tasse die rotta – Acc. multilaterale
+13
 
 0.748.112.12
 
+Aviazione
+
+La tassa individuale (ri) per i voli nello spazio aereo dipendenti dalla competenza di
+uno Stato contraente è calcolata conformemente alle disposizioni dell’articolo 3.
 Art. 3
 Per lo spazio aereo delle Regioni d’informazione di volo dipendenti dalla competenza di un determinato Stato contraente (i) la tassa per un volo è calcolata secondo la
 formula:
-ri = ti × Ni
+ri = t i × N i
 in cui ri è la tassa, ti il saggio unitario di tassa e Ni il numero di unità di servizio
-corrispondenti a detto volo. I saggi unitari possono all’occorrenza essere stabiliti separatamente per i voli VFR e IFR.
+corrispondenti a detto volo. I saggi unitari possono all’occorrenza essere stabiliti
+separatamente per i voli VFR e IFR.
 Art. 4
 Per un determinato volo, il numero d’unità di servizio designato da Ni, di cui all’articolo precedente, è ottenuto mediante la formula seguente:
 Ni = di ⋅ p
@@ -558,24 +569,24 @@ modificazioni eventualmente intervenute nelle loro strutture e nelle condizioni 
 traffico.
 2. La distanza da prendere in considerazione è diminuita forfettariamente di 20 km
 per ogni decollo o atterraggio effettuato sul territorio di uno Stato contraente.
-Art. 6
-1. Il coefficiente peso è uguale alla radice quadrata del quoziente per cinquanta (50)
-del numero che esprime la misura della massa massima al decollo dell’aereo, espressa in tonnellate metriche, così come figura nel certificato di navigabilità o nel manuale di volo oppure in qualsiasi altro documento ufficiale equivalente, come segue:
 
-15
+14
+
+Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+Art. 6
+1. Il coefficiente peso è uguale alla radice quadrata del quoziente per cinquanta (50)
+del numero che esprime la misura della massa massima al decollo dell’aereo, espressa in tonnellate metriche, così come figura nel certificato di navigabilità o nel manuale di volo oppure in qualsiasi altro documento ufficiale equivalente, come segue:
 p=
-
-Aviazione
 
 Massa massima al decollo
 50
 
 Se la massa massima certificata al decollo dell’aeromobile è ignota agli organismi
-responsabili delle operazioni per la riscossione della tassa, il coefficiente peso è accertato in base alla massa della versione più pesante esistente del tipo di aeromobile
-di cui si tratta.
+responsabili delle operazioni per la riscossione della tassa, il coefficiente peso è
+accertato in base alla massa della versione più pesante esistente del tipo di aeromobile di cui si tratta.
 2. Nondimeno, se l’esercente ha dichiarato agli organismi responsabili delle operazioni di riscossione della tassa di avere a disposizione diversi aeromobili corrispondenti a versioni diversificate dello stesso tipo, il coefficiente peso per ciascun aeromobile di questo tipo impiegato da detto esercente è determinato in base alla media
 delle masse massime al decollo di tutti i suoi aeromobili di questo tipo. Il calcolo del
 coefficiente per tipo di aeromobile e per esercente è effettuato almeno una volta
@@ -589,8 +600,9 @@ ha avuto luogo il volo.
 2. Il corso di cambio applicato è quello pubblicato nella Gazzetta ufficiale delle
 Comunità Europee (Comunicazione e informazioni). Quando il corso di cambio non
 è indicato in questa pubblicazione, lo si calcola in base al corso del cambio tra
-l’ECU e il dollaro degli Stati Uniti d’America e al corso del cambio tra la valuta nazionale interessata e il dollaro degli Stati Uniti d’America così come pubblicato dal
-Fondo monetario internazionale nelle «Statistiche Finanziarie Internazionali».
+l’ECU e il dollaro degli Stati Uniti d’America e al corso del cambio tra la valuta
+nazionale interessata e il dollaro degli Stati Uniti d’America così come pubblicato
+dal Fondo monetario internazionale nelle «Statistiche Finanziarie Internazionali».
 Art. 8
 1. Indipendentemente dalle disposizioni di cui all’articolo 5, la tassa dovuta per voli
 di cui l’aerodromo di partenza o di prima destinazione si trova in una delle zone
@@ -598,16 +610,16 @@ menzionate nell’Allegato 2 (voli transatlantici) è calcolata mediante riferim
 tariffe stabilite in funzione delle distanze medie ponderate e dei tassi unitari vigenti.
 2. Le distanze medie ponderate sono calcolate in base a statistiche del traffico allestite da EUROCONTROL sulla scorta dei dati forniti dai competenti organismi di
 controllo della circolazione aerea.
-I punti di entrata e di uscita dei voli transatlantici sono i punti di varco dei limiti
-delle Regioni d’informazione di volo dipendenti dalla competenza degli Stati contraenti.
-3. Le tariffe sono quelle applicabili a qualsiasi aeromobile di massa massima certificata al decollo di 50 tonnellate metriche. La tassa è calcolata moltiplicando la pertinente tariffa per il coefficiente di peso definito all’articolo 6.1.
 
-16
-
-Tasse die rotta – Acc. multilaterale
+15
 
 0.748.112.12
 
+Aviazione
+
+I punti di entrata e di uscita dei voli transatlantici sono i punti di varco dei limiti
+delle Regioni d’informazione di volo dipendenti dalla competenza degli Stati contraenti.
+3. Le tariffe sono quelle applicabili a qualsiasi aeromobile di massa massima certificata al decollo di 50 tonnellate metriche. La tassa è calcolata moltiplicando la pertinente tariffa per il coefficiente di peso definito all’articolo 6.1.
 4. Le tariffe sono stabilite per determinati periodi e pubblicate conformemente alle
 disposizioni dell’articolo 11.
 5. Le disposizioni dei paragrafi 1, 2 e 4 non si applicano ai voli di cui al paragrafo 1
@@ -616,8 +628,8 @@ Art. 9
 1. I voli seguenti sono esenti dal pagamento della tassa:
 a)
 
-i voli misti VFR/IFR sono esentati unicamente nello spazio aereo delle Regioni d’informazione di volo dipendenti dalla competenza degli Stati contraenti in cui vengono effettuati esclusivamente in VFR e in cui non è riscossa
-la tassa per detti voli;
+i voli misti VFR/IFR sono esentati unicamente nello spazio aereo delle
+Regioni d’informazione di volo dipendenti dalla competenza degli Stati contraenti in cui vengono effettuati esclusivamente in VFR e in cui non è riscossa la tassa per detti voli;
 
 b)
 
@@ -640,6 +652,11 @@ i voli di ricerca e di salvataggio autorizzati da un organismo SAR competente.
 
 2. Inoltre, riguardo alle Regioni d’informazione di volo dipendenti dalla propria
 competenza, lo Stato contraente può decidere di esentare dal pagamento della tassa:
+
+9
+
+16
+
 a)
 
 i voli effettuati interamente all’interno dello spazio aereo delle Regioni d’informazione di volo dipendenti dalla sua competenza9;
@@ -660,14 +677,19 @@ d)
 
 i voli svolti esclusivamente per verificare e collaudare equipaggiamenti utilizzati o da essere utilizzati come ausili terrestri alla navigazione aerea.
 
+Esenzione soppressa a contare dal 1° gen. 1996.
+
+Tasse die rotta – Acc. multilaterale
+
+0.748.112.12
+
 Art. 10
 La somma della tassa è pagabile alla sede di EUROCONTROL conformemente alle
 condizioni di pagamento recate nell’Allegato 3. La valuta di conteggio impiegata è
 l’ECU.
-
-9
-
-Esenzione soppressa a contare dal 1° gen. 1996.
+Art. 11
+Le Condizioni d’applicazione del sistema delle tasse di rotta, le aliquote unitarie e le
+tariffe sono pubblicate dagli Stati contraenti.
 
 17
 
@@ -675,15 +697,6 @@ Esenzione soppressa a contare dal 1° gen. 1996.
 
 Aviazione
 
-Art. 11
-Le Condizioni d’applicazione del sistema delle tasse di rotta, le aliquote unitarie e le
-tariffe sono pubblicate dagli Stati contraenti.
-
-18
-
-Tasse die rotta – Acc. multilaterale
-
-0.748.112.12
 Allegato 1
 
 Regioni d’informazione di volo
@@ -721,16 +734,16 @@ Regione d’informazione di volo Brest
 Regione d’informazione di volo Bordeaux
 Regione d’informazione di volo Marsiglia
 Regione d’informazione di volo Reims
-Regno unito di Gran Bretagna d d’Irlanda del Nord
-Regione superiore d’informazione di volo Scottish
-Regione d’informazione di volo Scottish
 
-19
+18
+
+Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
-Aviazione
-
+Regno unito di Gran Bretagna d d’Irlanda del Nord
+Regione superiore d’informazione di volo Scottish
+Regione d’informazione di volo Scottish
 Regione superiore d’informazione di volo Londra
 Regione d’informazione di volo Londra
 Repubblica Ellenica
@@ -764,6 +777,10 @@ Regione d’informazione di volo Lisbona
 Regione d’informazione di volo Santa Maria
 Repubblica di Slovenia
 Regione d’informazione di volo Ljubljana1)
+
+19
+
+0.748.112.12
 Confederazione Svizzera
 Regione superiore d’informazione di volo Svizzera
 Regione d’informazione di volo Svizzera
@@ -772,6 +789,8 @@ Regione d’informazione di volo Ankara
 Regione d’informazione di volo Istanbul
 
 20
+
+Aviazione
 
 0.748.112.12
 
@@ -813,62 +832,74 @@ Svezia
 Italia
 Slovacchia
 
-ECU.68,39
-ECU.72,89
-ECU.61,89
+ECU 68,39
+ECU 72,89
+ECU 61,89
 
-1.ECU.=.nn 39,3520
-1.ECU.=.nnn 1,91115
-1.ECU.=.nnn 6,50787
+1 ECU =
+1 ECU =
+1 ECU =
+
+39,3520
+1,91115
+6,50787
 
 FB
 DM
 FF
 
-ECU.75,01
-ECU.55,76
-ECU.21,20
-ECU.80,39
-ECU.36,19
-ECU.59,72
-ECU.51,65
-ECU.48,50
-ECU.12,72
-ECU.35,15
-ECU.48,57
-ECU.43,66
-ECU.22,90
-ECU.21,54
-ECU.50,96
-ECU.54,66
-ECU.76,33
-ECU.49,09
-ECU.46.80
-ECU.65.21
-ECU.68.67
+ECU 75,01
+ECU 55,76
+ECU 21,20
+ECU 80,39
+ECU 36,19
+ECU 59,72
+ECU 51,65
+ECU 48,50
+ECU 12,72
+ECU 35,15
+ECU 48,57
+ECU 43,66
+ECU 22,90
+ECU 21,54
+ECU 50,96
+ECU 54,66
+ECU 76,33
+ECU 49,09
+ECU 46.80
+ECU 65.21
+ECU 68.67
 
-1.ECU.=.nnn 0,813841
-1.ECU.=.nnn 2,14253
-1.ECU.=.nnn 0,788059
-1.ECU.=.nn
+1 ECU =
+0,813841
+1 ECU =
+2,14253
+1 ECU =
+0,788059
+1 ECU =
 1,56306
-1.ECU.=. n 195,200
-1.ECU.=.nn 13,4475
-1.ECU.=. n 161,095
-1.ECU.=. n 161,095
-1.ECU.=. n 195,200
-1.ECU.=. n 303,798
-1.ECU.=.112i870,0
-1.ECU.=.nnn 0,457648
-1.ECU.=.nnn 0,588890
-1.ECU.=. n 198,814
-1.ECU.=.nnn 8,19539
-1.ECU.=.nnn 7,36091
-1.ECU.=. n 170,483
-1.ECU.=.nn 33,7305
-1.ECU.=.nnn 8,42542
-1.ECU.=.nn1i929,22
-1.ECU.=.nnnin38,9975
+1 ECU = 195,200
+1 ECU = 13,4475
+1 ECU = 161,095
+1 ECU = 161,095
+1 ECU = 195,200
+1 ECU = 303,798
+1 ECU = 2870,0
+1 ECU =
+0,457648
+1 ECU =
+0,588890
+1 ECU = 198,814
+1 ECU =
+8,19539
+1 ECU =
+7,36091
+1 ECU = 170,483
+1 ECU = 33,7305
+1 ECU =
+8,42542
+1 ECU = 1929,22
+1 ECU = 38,9975
 
 £ St
 Hfl
@@ -906,8 +937,8 @@ Allegato 311
 
 Tariffe per i voli menzionati nell’articolo 8 delle condizioni
 d’applicazione del sistema per un aeromobile il cui coefficiente
-peso è uguale a 1 (50 tonnellate metriche) applicabili dal 1°
-agosto 1997
+peso è uguale a 1 (50 tonnellate metriche) applicabili
+dal 1° agosto 1997
 Approvate dalla Commissione allargata il 16 luglio 1997
 Aerodromi di partenza (o di prima
 destinazione) situati
@@ -1375,6 +1406,7 @@ Tasse die rotta – Acc. multilaterale
 
 Condizioni di pagamento12
 Entrate in vigore il 1° gennaio 1995
+
 Clausola 1
 1. Le somme fatturate sono pagabili alla sede d’EUROCONTROL a Bruxelles.
 2. L’EUROCONTROL considera nondimeno liberatori i pagamenti effettuati su
@@ -1383,35 +1415,25 @@ delle tasse di rotta negli Stati contraenti o negli altri Stati.
 3. La somma della tassa è dovuta alla data dell’attuazione del volo. La data in cui
 dev’essere effettuato il pagamento è indicata nella fattura.
 Clausola 2
-1. A prescindere dai casi di cui al paragrafo 2 della presente clausola, le somme della
-tassa devono essere pagate in ECU.
-2. Nel caso in cui il pagamento deve essere effettuato presso lo stabilimento bancario
-designato situato in uno Stato contraente, gli utenti cittadini di questo Stato possono
-pagare in valuta nazionale convertibile di detto Stato le somme delle tasse che vengono loro fatturate.
+1. A prescindere dai casi di cui al paragrafo 2 della presente clausola, le somme
+della tassa devono essere pagate in ECU.
+2. Nel caso in cui il pagamento deve essere effettuato presso lo stabilimento bancario designato situato in uno Stato contraente, gli utenti cittadini di questo Stato possono pagare in valuta nazionale convertibile di detto Stato le somme delle tasse che
+vengono loro fatturate.
 3. Se si applica la facoltà di cui al capoverso precedente, la conversione in valuta
 nazionale delle somme in ECU avviene al corso di cambio giornaliero praticato nel
 giorno e nel luogo del pagamento, per le transazioni commerciali.
 Clausola 3
 1. La data del pagamento è considerata quella del giorno in cui la somma della tassa
 è stata messa in conto da parte dello stabilimento bancario designato da EUROCONTROL.
-2. I pagamenti mediante assegno sono considerati effettuati alla data del ricevimento
-dell’assegno da parte di EUROCONTROL, sempreché questo sia onorato dalla
+2. I pagamenti mediante assegno sono considerati effettuati alla data del ricevimento dell’assegno da parte di EUROCONTROL, sempreché questo sia onorato dalla
 banca dell’emittente.
 Clausola 4
 1. I pagamenti devono essere corredati di un’indicazione dei riferimenti, date e
 somme in ECU dei fatturati pagati e delle note di credito dedotte. La necessità d’indicare le somme in ECU delle fatture vale anche per gli utenti che ricorrono alla
 possibilità di pagare in valuta nazionale.
-2. Se un pagamento non è corredato delle indicazioni di cui al paragrafo 1 per determinarne la relazione con una fatture specifica, EUROCONTROL può usarlo:
 
 12
 
-–
-
-per gli interessi, e successivamente
-
-–
-
-per le fatture impagate più vetuste.
 RU 1995 473 n. II
 
 27
@@ -1419,6 +1441,15 @@ RU 1995 473 n. II
 0.748.112.12
 
 Aviazione
+
+2. Se un pagamento non è corredato delle indicazioni di cui al paragrafo 1 per determinarne la relazione con una fatture specifica, EUROCONTROL può usarlo:
+–
+
+per gli interessi, e successivamente
+
+–
+
+per le fatture impagate più vetuste.
 
 Clausola 5
 1. Qualsiasi reclamo concernente una fattura dev’essere rivolto per scritto a EUROCONTROL. La fattura menziona la data-limite per l’inoltro dei reclami.
@@ -1442,7 +1473,7 @@ esecuzione.
 28
 
 L’aliquota d’interesse imposta sul pagamento tardivo dei disavanzi di rotta, in vigore
-dopo il 1° genaio 1997, è del 7,27% all’anno (vedi RU 1997 157 n. II).
+dopo il 1° gen. 1997, è del 7,27 % all’anno (vedi RU 1997 157 n. II).
 
 Tasse die rotta – Acc. multilaterale
 
@@ -1455,16 +1486,16 @@ Entrato retroattivamente in vigore il 1o gennaio 1986
 Titolo I
 Disposizioni generali
 Art. 1
-1. Il presente regolamento finanziario si applica al sistema di tasse di rotta deliberato
-dall’Accordo Multilaterale relativo alle tasse di rotta firmato a Bruxelles il 12 febbraio 1981.
+1. Il presente regolamento finanziario si applica al sistema di tasse di rotta deliberato dall’Accordo Multilaterale relativo alle tasse di rotta firmato a Bruxelles il
+12 febbraio 1981.
 2. Le modalità d’esecuzione del presente regolamento finanziario sono fissate conformemente alle disposizioni dell’articolo 21.
 3. L’anno finanziario coincide con l’anno civile.
 Art. 2
-1. Con riserva dei poteri riconosciuti alla Commissione allargata e al Comitato allargato, il Direttore generale è responsabile del funzionamento del Servizio centrale
-delle tasse di rotta.
-2. Il Direttore generale delega, per scritto, al Capo del Servizio centrale delle tasse di
-rotta le responsabilità e attribuzioni necessarie al funzionamento del sistema di tasse
-di rotta e segnatamente:
+1. Con riserva dei poteri riconosciuti alla Commissione allargata e al Comitato
+allargato, il Direttore generale è responsabile del funzionamento del Servizio centrale delle tasse di rotta.
+2. Il Direttore generale delega, per scritto, al Capo del Servizio centrale delle tasse
+di rotta le responsabilità e attribuzioni necessarie al funzionamento del sistema di
+tasse di rotta e segnatamente:
 (a) la copertura delle tasse;
 (b) il pagamento agli Stati contraenti o, in certi casi eccezionali, ai beneficiari
 designati dagli Stati contraenti, delle somme incassate nonché il rimborso
@@ -1477,9 +1508,6 @@ delle tasse di rotta per conto degli Stati contraenti;
 del primo aprile che segue l’anno finanziario considerato.
 3. Per le operazioni finanziarie del Servizio centrale delle tasse di rotta, il Direttore
 generale nomina un contabile le cui attribuzioni e responsabilità figurano agli articoli 3, 5, 9, 10, 11, 12, 14 e 15 seguenti.
-4. Il Direttore generale designa i funzionari che devono supplire il Capo del Servizio
-centrale delle tasse di rotta e il Contabile nelle loro funzioni, in caso d’assenza o
-d’impedimento.
 
 29
 
@@ -1487,6 +1515,8 @@ d’impedimento.
 
 Aviazione
 
+4. Il Direttore generale designa i funzionari che devono supplire il Capo del Servizio centrale delle tasse di rotta e il Contabile nelle loro funzioni, in caso d’assenza o
+d’impedimento.
 Art. 3
 1. Il Capo del Servizio centrale delle tasse di rotta, il Contabile, nonché qualsiasi
 altro funzionario del Servizio centrale delle tasse di rotta, che hanno una responsabilità finanziaria in materia di riscossione e di rimborso delle tasse di rotta, impegnano la loro responsabilità pecuniaria in caso di negligenza o di errore grave in più
@@ -1506,22 +1536,24 @@ caso:
 (b) l’identità del debitore;
 (c) l’identificazione e la giustificazione dell’incasso.
 3. L’emissione dei titoli d’incasso può essere fatta sulla base di bollettini riepilogativi.
-4. Le modalità d’esecuzione regoleranno la procedura da applicare al momento della
-creazione dei titoli d’incasso; esse determineranno parimenti l’ampiezza delle verifiche da operare, nonché le pezze giustificative da stabilire.
+4. Le modalità d’esecuzione regoleranno la procedura da applicare al momento
+della creazione dei titoli d’incasso; esse determineranno parimenti l’ampiezza delle
+verifiche da operare, nonché le pezze giustificative da stabilire.
 5. Dato che la prescrizione dei crediti viene regolata dalle legislazioni nazionali, il
 Capo del Servizio centrale delle tasse di rotta dovrà, nei limiti delle sue responsabilità, prendere tutte le misure utili per evitare che un credito cada in prescrizione del
 tutto o in parte.
-Art. 5
-1. Il Contabile registra i titoli degli incassi sotto la loro data d’emissione.
-2. Gli incassi che non provengono dalle tasse di rotta sono contabilizzati separatamente. Gli incassi seguenti sono ripartiti come segue:
-(a) gli interessi bancari ricevuti nel corso di un esercizio finanziario sono versati
-agli Stati contraenti in proporzione degli incassi delle tasse di rotta rimborsate ad ogni Stato contraente nel corso dell’esercizio considerato;
+
 30
 
 Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+Art. 5
+1. Il Contabile registra i titoli degli incassi sotto la loro data d’emissione.
+2. Gli incassi che non provengono dalle tasse di rotta sono contabilizzati separatamente. Gli incassi seguenti sono ripartiti come segue:
+(a) gli interessi bancari ricevuti nel corso di un esercizio finanziario sono versati
+agli Stati contraenti in proporzione degli incassi delle tasse di rotta rimborsate ad ogni Stato contraente nel corso dell’esercizio considerato;
 (b) gli interessi di mora sono versati agli Stati contraenti ai quali spettano le tasse di rotta corrispondenti e in proporzione a quest’ultime.
 3. Le modalità d’esecuzione regoleranno la destinazione di tutti gli altri incassi.
 Art. 6
@@ -1538,7 +1570,8 @@ trasmesso al Direttore generale per poter avviare la procedura d’esazione forz
 conformemente agli articoli 12 e seguenti dell’Accordo multilaterale.
 3. Oltre che alla concessione di una proroga di termine, il Capo del Servizio centrale
 delle tasse di rotta può autorizzare un utente a dedurre provvisoriamente dal suo
-debito gli importi che sono oggetto di reclami nell’attesa che questi ricevano una risposta definitiva.
+debito gli importi che sono oggetto di reclami nell’attesa che questi ricevano una
+risposta definitiva.
 4. Nonostante le disposizioni del presente articolo, qualora venga avviata una procedura di liquidazione collettiva o di ricupero contro un debitore del sistema di tasse,
 il Capo del Servizio centrale delle tasse di rotta indica al Comitato allargato le misure a lui proposte per poter facilitare la riscossione dei crediti compreso il voto di un
 concordato che prevede perfino un abbuono del debito del debitore.
@@ -1548,6 +1581,13 @@ causa, viene sottoposta a tempo debito per scritto al Capo del Servizio centrale
 tasse di rotta, questi avvia un’azione conforme a questa maggioranza.
 La procedura d’informazione degli Stati contraenti sulle misure prese dal Capo del
 Servizio centrale delle tasse di rotta è definita dalle modalità d’esecuzione.
+
+31
+
+0.748.112.12
+
+Aviazione
+
 Art. 7
 1. Prima che venga deciso un pagamento, il Capo del Servizio centrale delle tasse di
 rotta deve verificare:
@@ -1556,12 +1596,6 @@ del pagamento;
 (b) l’esattezza dell’importo, tenuto conto dell’acconto già versato e del totale
 degli importi dovuti.
 2. Dopo verifica, il Capo del Servizio centrale delle tasse di rotta deve:
-31
-
-0.748.112.12
-
-Aviazione
-
 (a) emettere il titolo di pagamento;
 (b) inviare al Contabile il titolo di pagamento nonché le pezze giustificative corrispondenti.
 3. Le modalità d’esecuzione determinano la natura e il contenuto del documento
@@ -1588,14 +1622,16 @@ Art. 10
 1. In caso d’errore materiale, di contestazione relativa alla validità di un pagamento
 o inosservanza delle forme prescritte dal regolamento finanziario, il Contabile deve
 sospendere il pagamento.
-2. In caso di sospensione dei pagamenti, il Contabile enuncia i motivi di questa sospensione in una dichiarazione scritta che sottopone al Capo del Servizio centrale
-delle tasse di rotta che prende, all’occorrenza, tutte le misure necessarie al caso.
 
 32
 
 Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
+
+2. In caso di sospensione dei pagamenti, il Contabile enuncia i motivi di questa
+sospensione in una dichiarazione scritta che sottopone al Capo del Servizio centrale
+delle tasse di rotta che prende, all’occorrenza, tutte le misure necessarie al caso.
 
 Titolo III
 Contabilità
@@ -1605,16 +1641,18 @@ contabilità generale e espressa in dollari US. È tenuta separatamente dalla co
 dell’Agenzia.
 2. Le operazioni contabili sono registrate per l’anno in cui hanno avuto luogo i voli.
 Tuttavia, i voli dell’anno che non sono stati fatturati nel corso dello stesso, devono
-essere iscritti nel bilancio, da una parte degli introiti stimati in un conto dei ratei attivi registrato all’attivo, e dall’altra dell’importo stimato dovuto agli Stati contraenti
-in un conto dei ratei passivi che sarà registrato al passivo del bilancio. Nell’uno e
-nell’altro caso si tratta di un importo globale. Il saldo, che rappresenta la tassa di
+essere iscritti nel bilancio, da una parte degli introiti stimati in un conto dei ratei
+attivi registrato all’attivo, e dall’altra dell’importo stimato dovuto agli Stati contraenti in un conto dei ratei passivi che sarà registrato al passivo del bilancio. Nell’uno
+e nell’altro caso si tratta di un importo globale. Il saldo, che rappresenta la tassa di
 gestione, è portato in credito, sotto forma di importo globale, nel conto di gestione.
 3. Il bilancio e il conto di gestione dovranno parimenti mostrare gli altri introiti e le
 spese del Servizio centrale delle tasse di rotta.
-4. Ogni operazione nei conti sarà fondata su documenti contabili e sulle pezze giustificative i cui termini di conservazione saranno precisati nelle modalità d’esecuzione.
+4. Ogni operazione nei conti sarà fondata su documenti contabili e sulle pezze
+giustificative i cui termini di conservazione saranno precisati nelle modalità d’esecuzione.
 Art. 12
-1. Le registrazioni sono effettuate secondo il piano contabile la cui nomenclatura per
-articolo comporta una chiara separazione tra i conti del bilancio e i conti di gestione.
+1. Le registrazioni sono effettuate secondo il piano contabile la cui nomenclatura
+per articolo comporta una chiara separazione tra i conti del bilancio e i conti di
+gestione.
 Le registrazioni sono effettuate in maniera tale da permettere in ogni momento di
 stabilire un bilancio generale dei conti.
 2. Le modalità in dettaglio d’istituzione e di funzionamento del piano contabile sono
@@ -1624,12 +1662,9 @@ Art. 13
 delle indicazioni date dagli Stati contraenti, il Capo del Servizio centrale delle tasse
 di rotta, ordina tutte le operazioni in divise necessarie per effettuare i pagamenti agli
 Stati contraenti.
-2. I rimborsi agli Stati contraenti sono effettuati sia in dollari US che nella loro moneta nazionale, al corso del cambio della giornata, nella misura della disponibilità di
-queste monete nei conti bancari. Nei casi in cui uno Stato contraente domanda un
-pagamento nella moneta nazionale invece che in dollari US, gli incombe il rischio
-del corso del cambio.
-3. Un riepilogo dei trasferimenti interni delle divise effettuati tra i conti bancari del
-Servizio centrale delle tasse di rotta durante l’anno verrà allestito e allegato al bilancio.
+2. I rimborsi agli Stati contraenti sono effettuati sia in dollari US che nella loro
+moneta nazionale, al corso del cambio della giornata, nella misura della disponibilità
+di queste monete nei conti bancari. Nei casi in cui uno Stato contraente domanda un
 
 33
 
@@ -1637,6 +1672,10 @@ Servizio centrale delle tasse di rotta durante l’anno verrà allestito e alleg
 
 Aviazione
 
+pagamento nella moneta nazionale invece che in dollari US, gli incombe il rischio
+del corso del cambio.
+3. Un riepilogo dei trasferimenti interni delle divise effettuati tra i conti bancari del
+Servizio centrale delle tasse di rotta durante l’anno verrà allestito e allegato al bilancio.
 Art. 14
 1. Le somme dovute possono essere oggetto di una radiazione dalle registrazioni
 contabili:
@@ -1652,8 +1691,9 @@ spese;
 (d) quando un debitore è stato radiato dal Registro di Commercio (o equivalente) in assenza di una procedura di liquidazione in seguito a cessazione
 dell’attività;
 (e) qualora l’attivo del debitore sia oggetto di una realizzazione – senza l’intervento di un’istanza giudiziaria – (liquidazione volontaria) e se il liquidatore
-fornisce prove o una dichiarazione da cui risulta che l’attivo netto sarà (o era) insufficiente per poter pagare un dividendo all’Organizzazione, nella sua
-qualità di chirografario;
+fornisce prove o una dichiarazione da cui risulta che l’attivo netto sarà
+(o era) insufficiente per poter pagare un dividendo all’Organizzazione, nella
+sua qualità di chirografario;
 (f) qualora il debitore (esercente o proprietario dell’aeromobile) non può essere
 ritrovato.
 2. La radiazione delle somme dovute può essere effettuata dal Capo del Servizio
@@ -1661,15 +1701,10 @@ centrale delle tasse di rotta unicamente nel limite di 5000 dollari US e per la 
 della somma dovuta alla data della radiazione. Qualsiasi radiazione di una somma
 dovuta che supera i 5000 dollari US deve essere sottomessa al Comitato allargato e
 approvata dai rappresentanti degli Stati contraenti interessati.
-3. Nei casi non previsti ai paragrafi precedenti, il Servizio centrale delle tasse di rotta
-sottomette la proposta di radiazione al Comitato allargato per esame e approvazione
-da parte dei rappresentanti degli Stati contraenti interessati.
+3. Nei casi non previsti ai paragrafi precedenti, il Servizio centrale delle tasse di
+rotta sottomette la proposta di radiazione al Comitato allargato per esame e approvazione da parte dei rappresentanti degli Stati contraenti interessati.
 4. La lista delle somme dovute che sono state oggetto di una radiazione deve essere
 allegata al bilancio. Per ognuna delle autorizzazioni precitate, deve essere menzionato:
-(a) il numero dei casi per cui è stata data l’autorizzazione di radiazione;
-(b) il nome del debitore e l’importo annullato per ogni caso.
-5. La radiazione di cui ai capoversi precedenti di questo articolo è una misura a
-carattere amministrativo che non estingue i diritti degli Stati contraenti e dell’Organizzazione, dato che il Servizio centrale delle tasse di rotta deve periodicamente
 
 34
 
@@ -1677,6 +1712,10 @@ Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+(a) il numero dei casi per cui è stata data l’autorizzazione di radiazione;
+(b) il nome del debitore e l’importo annullato per ogni caso.
+5. La radiazione di cui ai capoversi precedenti di questo articolo è una misura a
+carattere amministrativo che non estingue i diritti degli Stati contraenti e dell’Organizzazione, dato che il Servizio centrale delle tasse di rotta deve periodicamente
 esaminare la situazione e prendere, in caso di fatti nuovi, misure per coprire le
 somme dovute.
 Art. 15
@@ -1685,10 +1724,10 @@ Bilancio e il Conto di Gestione. Al bilancio viene allegata una distinta delle p
 2. Il Bilancio e il Conto di Gestione firmati dal Direttore generale, il Capo del Servizio centrale delle tasse di rotta e il Contabile, devono essere inviati prima del
 1o aprile che segue l’anno finanziario considerato al Comitato allargato e alla Commissione di controllo.
 3. Al Comitato allargato deve essere inviato una distinta degli incassi e rimborsi
-corrispondenti ad un esercizio finanziario in cui deve emergere la situazione al 31
-dicembre dell’anno seguente. Questa distinta dà mensilmente e Paese per Paese un
-estratto delle percentuali di copertura delle tasse di rotta relative ai voli dell’anno di
-riferimento.
+corrispondenti ad un esercizio finanziario in cui deve emergere la situazione al
+31 dicembre dell’anno seguente. Questa distinta dà mensilmente e Paese per Paese
+un estratto delle percentuali di copertura delle tasse di rotta relative ai voli dell’anno
+di riferimento.
 4. Una distinta abbreviata dei debiti esigibili è allestita dal Contabile che la allega
 alla distinta degli incassi e dei rimborsi.
 5. Il Comitato allargato rende noto le sue ponderazioni eventuali alla Commissione
@@ -1700,17 +1739,15 @@ Art. 16
 1. La Commissione di controllo istituita in applicazione dell’articolo 22 degli Statuti
 dell’Agenzia procede ogni anno all’esame del Bilancio e del Conto di gestione e presenta un rapporto su questo esame, nonché sulla gestione finanziaria del sistema di
 tasse di rotta da parte del Servizio centrale delle tasse di rotta.
-2. Dopo aver ricevuto il Bilancio e il Conto di gestione dell’anno finanziario trascorso conformemente alle disposizioni dell’articolo 15.2, la Commissione di controllo presenta al Comitato allargato le osservazioni scaturite dalle sue verifiche e
+2. Dopo aver ricevuto il Bilancio e il Conto di gestione dell’anno finanziario
+trascorso conformemente alle disposizioni dell’articolo 15.2, la Commissione di
+controllo presenta al Comitato allargato le osservazioni scaturite dalle sue verifiche e
 che le sembra debbano figurare nel rapporto di cui al punto 4 qui di seguito.
-3. Il Comitato allargato invia alla Commissione di controllo le sue considerazioni
-alle osservazioni presentate entro due mesi dalla loro ricevuta.
-4. La Commissione di controllo invia, al più tardi il 15 ottobre, alla Commissione
-allargata il suo rapporto definitivo sul Bilancio e sul Conto di gestione dell’anno finanziario trascorso, al quale sono allegate le sue osservazioni presentate al Comitato
-allargato nonché le considerazioni su quest’ultime.
+
 14
 
-Nuovo testo giusta il n. II della Dec. della commissione allargata del 7 lug. 1987, in vigore dal
-1° ago. 1987 (RU 1988 578).
+Nuovo testo giusta il n. II della Dec. della commissione allargata del 7 lug. 1987,
+in vigore dal 1° ago. 1987 (RU 1988 578).
 
 35
 
@@ -1718,6 +1755,11 @@ Nuovo testo giusta il n. II della Dec. della commissione allargata del 7 lug. 19
 
 Aviazione
 
+3. Il Comitato allargato invia alla Commissione di controllo le sue considerazioni
+alle osservazioni presentate entro due mesi dalla loro ricevuta.
+4. La Commissione di controllo invia, al più tardi il 15 ottobre, alla Commissione
+allargata il suo rapporto definitivo sul Bilancio e sul Conto di gestione dell’anno
+finanziario trascorso, al quale sono allegate le sue osservazioni presentate al Comitato allargato nonché le considerazioni su quest’ultime.
 5. Il Comitato allargato sottomette il Bilancio e il Conto di gestione alla Commissione allargata, al più tardi il 31 ottobre. Trasmette parimenti questi conti nonché il
 rapporto definitivo della Commissione di controllo alle Amministrazioni nazionali
 degli Stati contraenti.
@@ -1733,27 +1775,35 @@ Art. 18
 dal Direttore generale, su decisione del Comitato allargato, per un periodo non rinnovabile di cinque anni; il suo stipendio è computato nel Titolo II del Preventivo
 (Servizio centrale delle tasse di rotta) ed è finanziato, come l’intero Titolo, mediante
 la tassa amministrativa regionale.
-2. Il Verificatore interno dei conti soggiace allo Statuto amministrativo del personale
-permanente dell’Agenzia, adeguato in funzione delle disposizioni particolari sottoposte all’approvazione della Commissione permanente su decisione della Commissione allargata.
+2. Il Verificatore interno dei conti soggiace allo Statuto amministrativo del personale permanente dell’Agenzia, adeguato in funzione delle disposizioni particolari
+sottoposte all’approvazione della Commissione permanente su decisione della
+Commissione allargata.
 3. La funzione di Verificatore interno dei conti è esclusiva da ogni funzione
 nell’Agenzia per un termine minimo di cinque anni dopo la fine del suo mandato.
 4. Il Verificatore interno dei conti:
 (a) assume i compiti che ritiene necessari o che gli sono stati affidati dal Comitato allargato in relazione al sistema di tasse di rotta e ai servizi dell’Agenzia
 la cui attività si estende alle tasse di rotta;
-(b) effettua segnatamente studi e controlli concernenti il funzionamento del sistema, nonché le scritture contabili, specialmente nei campi qui di seguito:
+(b) effettua segnatamente studi e controlli concernenti il funzionamento del
+sistema, nonché le scritture contabili, specialmente nei campi qui di seguito:
 – sistemi di gestione e controllo interni,
 – dati di base sulle distanze, i voli, le tasse unitarie e gli utenti,
-– fatturazione e reclami,
-– contabilità,
-– gestione e riscossione di crediti,
-– gestione delle casse e rimborsi,
-– integralità e sicurezza delle scritture contabili;
-
 36
 
 Tasse die rotta – Acc. multilaterale
 
+–
+–
+–
+–
+–
+
 0.748.112.12
+
+fatturazione e reclami,
+contabilità,
+gestione e riscossione di crediti,
+gestione delle casse e rimborsi,
+integralità e sicurezza delle scritture contabili;
 
 (c) presenta un rapporto al Comitato allargato.
 Art. 19
@@ -1782,6 +1832,12 @@ Un inventario permanente dei beni ed equipaggiamenti finanziati dal sistema dell
 tasse di rotta deve essere allestito e tenuto in modo distinto dall’inventario degli altri
 beni dell’Agenzia. Sarà espresso nella moneta di conto utilizzata dall’Agenzia.
 
+37
+
+0.748.112.12
+
+Aviazione
+
 Titolo VI
 Disposizioni finali
 Art. 21
@@ -1791,12 +1847,6 @@ Comitato allargato per l’approvazione.
 Art. 22
 Il presente regolamento è pubblicato nelle lingue di lavoro dell’Organizzazione. In
 caso di divergenze fra i testi, fa stato il testo nella versione in lingua francese.
-37
-
-0.748.112.12
-
-Aviazione
-
 Art. 23
 Il Regolamento finanziario applicabile al sistema delle tasse di rotta in vigore al
 1o gennaio 1980 è sostituito dalle disposizioni precedenti a contare dalla data d’entrata in vigore dell’Accordo multilaterale relativo alle tasse di rotta firmato a Bruxelles il 12 febbraio 1981.
@@ -1812,6 +1862,7 @@ del regolamento finanziario applicabile al sistema
 di tasse di rotta
 Approvato dalla Commissione allargata il 28 gennaio 1986
 Entrato retroattivamente in vigore il 1o gennaio 1986
+
 Art. I
 
 (Reg. fin. art. 2)
@@ -1861,6 +1912,12 @@ Art. III
 dei pagamenti effettuati per conto del Servizio centrale, va allegato a titolo di introito o di pagamento.
 2. Quando un giustificativo si riferisce a parecchie operazioni, lo stato di liquidazione deve recare i riferimenti appropriati.
 3. Lo stato di liquidazione contiene le informazioni qui appresso:
+39
+
+0.748.112.12
+
+Aviazione
+
 –
 
 numero dello Stato,
@@ -1868,11 +1925,6 @@ numero dello Stato,
 –
 
 numero dell’operazione,
-39
-
-0.748.112.12
-
-Aviazione
 
 –
 
@@ -1900,7 +1952,8 @@ le pezze giustificative sono da allegare se è il caso.
 
 4. Qualora non si potesse presentare il giustificativo originale, si ricorrerà ad una
 copia certificata conforme. Questa deve essere confrontata dal Capo del Servizio
-centrale. I motivi per i quali l’originale non ha potuto essere presentato devono essere precisati.
+centrale. I motivi per i quali l’originale non ha potuto essere presentato devono
+essere precisati.
 Art. IV
 
 (Reg. fin. art. 5 par. 3)
@@ -1917,15 +1970,15 @@ Art. V
 
 1. Le trattative e la concessione, da parte del Capo del Servizio centrale, di una proroga del termine di pagamento delle tasse (piano di pagamento), prevista nelle condizioni di pagamento, soggiacciono alle condizioni seguenti:
 (a) l’utente in questione conosce difficoltà finanziarie temporanee, o cadrebbe in
-difficoltà pregiudicanti la sua sopravvivenza economica qualora
-l’ammontare totale scaduto venisse riscosso in una sola volta;
+difficoltà pregiudicanti la sua sopravvivenza economica qualora l’ammontare totale scaduto venisse riscosso in una sola volta;
 (b) – oppure, o il debito globale non eccede 2,0 milioni di dollari US,
 – o il piano di pagamento proposto non supera un periodo di 24 mesi.
-2. Gli accordi di proroga le cui disposizioni superino uno dei limiti stipulati nel paragrafo 1 (b) sono sottoposti all’approvazione del Comitato che si pronuncia, eventualmente, per corrispondenza.
+2. Gli accordi di proroga le cui disposizioni superino uno dei limiti stipulati nel
+paragrafo 1 (b) sono sottoposti all’approvazione del Comitato che si pronuncia,
+eventualmente, per corrispondenza.
 3. Non è accordata un’estensione del termine se risulta che il rischio di non copertura dei crediti ne verrebbe aumentato.
 4. Ogni accordo di proroga deve essere conforme ai principi seguenti:
 (a) è concesso per scritto e richiede l’approvazione pure scritta, contemporaneamente e del debitore;
-(b) copre esclusivamente gli arretrati;
 
 40
 
@@ -1933,6 +1986,7 @@ Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+(b) copre esclusivamente gli arretrati;
 (c) stipula che fatture diventate esigibili dopo la data di conclusione
 dell’accordo di proroga sono da pagare conformemente alle condizioni di
 pagamento;
@@ -1940,10 +1994,12 @@ pagamento;
 (e) il primo pagamento a titolo degli arretrati deve essere effettuato entro le
 quattro settimane che seguono la data di firma dell’accordo. Gli intervalli tra
 i pagamenti a titolo degli arretrati non superano un mese;
-(f) prevede che la violazione da parte del debitore, di una qualsiasi delle condizioni produrrà la rescissione di pieno diritto dell’accordo e l’esigibilità immediata della totalità del debito.
-Il Capo del Servizio centrale può includere qualsiasi altra disposizione, ritenuta appropriata date le circostanze al momento della conclusione di un accordo di proroga.
-5. Il Capo del Servizio centrale informa il Comitato, almeno due volte all’anno, circa
-la situazione degli utenti che beneficiano di un accordo di proroga.
+(f) prevede che la violazione da parte del debitore, di una qualsiasi delle condizioni produrrà la rescissione di pieno diritto dell’accordo e l’esigibilità
+immediata della totalità del debito.
+Il Capo del Servizio centrale può includere qualsiasi altra disposizione, ritenuta
+appropriata date le circostanze al momento della conclusione di un accordo di proroga.
+5. Il Capo del Servizio centrale informa il Comitato, almeno due volte all’anno,
+circa la situazione degli utenti che beneficiano di un accordo di proroga.
 Art. VI
 
 (Reg. fin. art. 6 par. 1 e 2)
@@ -1957,22 +2013,25 @@ menzionati nel paragrafo 4 qui sotto, agendo in modo che possa essere evitata qu
 (a) del rischio di «perdite effettive» nei casi di liquidazione o di fallimento;
 (b) dell’ampiezza delle «perdite calcolabili» nel caso degli interessi di mora.
 3. La procedura di richiamo è retta dai principi seguenti:
-(a) è inviato agli utenti in ritardo con il pagamento un primo richiamo entro 15
-giorni dopo la data di scadenza;
+(a) è inviato agli utenti in ritardo con il pagamento un primo richiamo entro
+15 giorni dopo la data di scadenza;
 (b) all’utente, se non dà alcun seguito al richiamo menzionato nel paragrafo
-3 (a), sono indirizzati uno o due nuovi richiami che tengono conto di un ricorso possibile a procedimenti di coercizione;
+3 (a), sono indirizzati uno o due nuovi richiami che tengono conto di un
+ricorso possibile a procedimenti di coercizione;
 (c) eventualmente i richiami di cui nel paragrafo 3 (a) e (b) sono accompagnati
 dai provvedimenti seguenti:
-– contatti diretti con il debitore onde tentare di ottenere il pagamento immediato o di negoziare con lui una proposta di appuramento accettabile
-da parte di EUROCONTROL;
-– domanda d’intervento di un’Amministrazione nazionale affinché essa
-usi tutta la sua influenza presso il debitore;
+– contatti diretti con il debitore onde tentare di ottenere il pagamento
+immediato o di negoziare con lui una proposta di appuramento accettabile da parte di EUROCONTROL;
 
 41
 
 0.748.112.12
+–
 
 Aviazione
+
+domanda d’intervento di un’Amministrazione nazionale affinché essa
+usi tutta la sua influenza presso il debitore;
 
 (d) in generale, la priorità da accordare alle diverse misure di esazione è tributaria dell’importanza del debito.
 4. Quando un utente non dà alcun seguito al secondo richiamo di cui nel paragrafo 3
@@ -1991,8 +2050,7 @@ provvedimenti previsti per facilitare l’esazione di un credito superiore a 500
 US, deve informare gli Stati interessati, e segnatamente:
 –
 
-notificare, per telescrivente, a ogni Stato i provvedimenti proposti;
-l’ammontare dovuto, come pure la data limite di opposizione,
+notificare, per telescrivente, a ogni Stato i provvedimenti proposti; l’ammontare dovuto, come pure la data limite di opposizione,
 
 –
 
@@ -2011,7 +2069,9 @@ disporre di detti conti.
 2. Per l’utilizzazione di questi conti e in particolare per i pagamenti effettuati a partire da essi sono necessarie due firme. I firmatari sono ripartiti in due gruppi:
 –
 
-quelli con il potere d’autorizzare il pagamento a partire dai conti bancari (vale a dire: il Capo del Servizio centrale, il Capo dell’Ufficio «Riscossione delle tasse di rotta», o qualsiasi altro funzionario designato), e
+quelli con il potere d’autorizzare il pagamento a partire dai conti bancari
+(vale a dire: il Capo del Servizio centrale, il Capo dell’Ufficio «Riscossione
+delle tasse di rotta», o qualsiasi altro funzionario designato), e
 
 –
 
@@ -2019,7 +2079,6 @@ quelli con il potere di controfirmare i pagamenti a partire dai conti bancari
 (vale a dire: il Contabile, l’aggiunto contabile o qualsiasi altro membro designato dalla Sezione contabilità).
 
 Per quanto concerne il deposito di assegni o di valuta nei conti bancari, sono autorizzati, con due firme congiunte, gli appartenenti ai predetti due gruppi.
-3. Bisogna badare che:
 
 42
 
@@ -2027,6 +2086,7 @@ Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+3. Bisogna badare che:
 –
 
 le liquidità e gli assegni siano in linea di massima presentati alla banca il
@@ -2059,18 +2119,21 @@ Art. IX
 
 1. La contabilità è stabilita in base ai principi fissati nel Regolamento finanziario
 applicabile al sistema di tasse di rotta come pure nelle presenti modalità d’esecuzione.
-La contabilità ripercorre, per esercizio finanziario, la totalità delle operazioni di introiti e delle spese.
+La contabilità ripercorre, per esercizio finanziario, la totalità delle operazioni di
+introiti e delle spese.
 La contabilità è tenuta secondo il metodo detto «partita doppia».
 2. Il piano contabile (allegato) è stabilito secondo la nomenclatura seguente:
 I conti di bilancio (o conti di situazione)
 Classe 1 – conti di capitali permanenti
 Classe 2 – valori immobilizzati
-Classe 3 – conti di terzi (precedentemente al 1o novembre 1975)
-Classe 4 – conti di terzi (a partire dal 1o novembre 1975)
+Classe 3 – conti di terzi (precedentemente al 1° novembre 1975)
+Classe 4 – conti di terzi (a partire dal 1° novembre 1975)
 Classe 5 – conti finanziari.
 I conti di gestione (oneri e proventi)
 Classe 6 – conti di oneri secondo il genere
 Classe 7 – conti di proventi secondo il genere
+I conti dei risultati (gestione e bilancio)
+Classe 8 – conti di risultati.
 
 43
 
@@ -2078,14 +2141,13 @@ Classe 7 – conti di proventi secondo il genere
 
 Aviazione
 
-I conti dei risultati (gestione e bilancio)
-Classe 8 – conti di risultati.
 3. Un’istruzione interna, concernente la numerazione dei conti, come pure la terminologia utilizzata, va stabilita dal Capo del Servizio centrale e portata a conoscenza
 dei rappresentanti degli Stati contraenti in seno al Comitato.
 4. Le disposizioni interne concernenti l’esercizio e il miglioramento dei conti, come
 pure il loro adeguamento costante ai bisogni del Servizio centrale, sono stabilite dal
 Direttore generale su proposta del Capo del Servizio centrale.
-5. Gli stati di liquidazione e documenti giustificativi degli introiti e delle spese, come pure gli estratti conto saranno conservati durante un periodo di 10 anni almeno
+5. Gli stati di liquidazione e documenti giustificativi degli introiti e delle spese,
+come pure gli estratti conto saranno conservati durante un periodo di 10 anni almeno
 dopo l’approvazione dei conti annuali pertinenti.
 Art. X
 
@@ -2110,8 +2172,8 @@ l’ammontare che deve essere oggetto della radiazione;
 le ragioni motivanti la radiazione che devono corrispondere almeno a uno
 dei casi definiti nell’articolo 14 paragrafo 1 capoversi (a) a (f) del Regolamento finanziario.
 
-2. In virtù dell’autorizzazione di radiazione, il Capo del Servizio centrale dà l’ordine
-di radiazione e lo trasmette al Contabile che procede alle relative scritture.
+2. In virtù dell’autorizzazione di radiazione, il Capo del Servizio centrale dà
+l’ordine di radiazione e lo trasmette al Contabile che procede alle relative scritture.
 Art. XI
 
 (Reg. fin. art. 20)
@@ -2127,8 +2189,8 @@ Tasse die rotta – Acc. multilaterale
 Allegato
 
 Piano contabile
-Nomenclatura del sistema contabile del servizio centrale di tasse di
-rotta
+Nomenclatura del sistema contabile del servizio centrale di tasse
+di rotta
 Le classi sono sistemate in modo da distinguere
 –
 
@@ -2187,8 +2249,6 @@ Classe 3
 332000
 332010
 332020
-332030
-332040
 
 Conti di terzi (vecchio sistema)
 Terzi
@@ -2211,14 +2271,14 @@ Tasse da riscuotere FIR di Santa Maria
 Tasse riscosse Stati
 Tasse riscosse Belgio/Lussemburgo
 Tasse riscosse Germania
-Tasse riscosse Francia
-Tasse riscosse Regno Unito
 45
 
 0.748.112.12
 
 Aviazione
 
+332030
+332040
 332050
 332060
 332070
@@ -2244,6 +2304,8 @@ Aviazione
 341000
 342000
 
+Tasse riscosse Francia
+Tasse riscosse Regno Unito
 Tasse riscosse Paesi Bassi
 Tasse riscosse Irlanda
 Tasse riscosse Svizzera
@@ -2290,8 +2352,6 @@ Classe 4
 432000
 432010
 432020
-432030
-432040
 
 Conti di terzi (nuovo sistema)
 Terzi
@@ -2314,13 +2374,13 @@ Tasse da riscuotere FIR di Santa Maria
 Tasse riscosse Stati
 Tasse riscosse Belgio/Lussemburgo
 Tasse riscosse Germania
-Tasse riscosse Francia
-Tasse riscosse Regno Unito
 
 46
 
 Tasse die rotta – Acc. multilaterale
 
+432030
+432040
 432050
 432060
 432070
@@ -2366,11 +2426,11 @@ Tasse die rotta – Acc. multilaterale
 435080
 435090
 435100
-435110
-435120
 
 0.748.112.12
 
+Tasse riscosse Francia
+Tasse riscosse Regno Unito
 Tasse riscosse Paesi Bassi
 Tasse riscosse Irlanda
 Tasse riscosse Svizzera
@@ -2416,12 +2476,12 @@ Interessi bancari rimborsati Svizzera
 Interessi bancari rimborsati Portogallo
 Interessi bancari rimborsati Austria
 Interessi bancari rimborsati Spagna continentale
-Interessi bancari rimborsati Spagna Canarie
-Interessi bancari rimborsati FIR di Santa Maria
 
 47
 
 0.748.112.12
+435110
+435120
 436000
 440000
 441000
@@ -2467,13 +2527,13 @@ Interessi bancari rimborsati FIR di Santa Maria
 461020
 461030
 461040
-461050
-461060
 
 48
 
 Aviazione
 
+Interessi bancari rimborsati Spagna Canarie
+Interessi bancari rimborsati FIR di Santa Maria
 Interessi fatturati
 Agenzia
 Agenzia – costi correnti
@@ -2519,11 +2579,11 @@ Perdite su FB
 Perdite su DM
 Perdite su FF
 Perdite su LS
-Perdite su FL
-Perdite su LI
 
 Tasse die rotta – Acc. multilaterale
 
+461050
+461060
 461070
 461080
 461090
@@ -2552,6 +2612,8 @@ Tasse die rotta – Acc. multilaterale
 491000
 492000
 
+Perdite su FL
+Perdite su LI
 Perdite su FS
 Perdite su ES
 Perdite su OS
@@ -2598,8 +2660,6 @@ Classe 5
 520910
 520320
 520330
-520340
-520400
 
 Conti finanziari
 Conti finanziari
@@ -2619,17 +2679,14 @@ Société Générale Orly
 Société Générale Orly – Conto corrente FF
 Société Générale Orly – Conto a termine – FF
 Société Générale Orly – Conto corrente – $ EU
-Société Générale Orly – Conto a termine – $ EU
-National Westminster Bank Ltd
 
 0.748.112.12
 
 49
 
 0.748.112.12
-
-Aviazione
-
+520340
+520400
 520410
 520420
 520430
@@ -2675,6 +2732,12 @@ Aviazione
 522030
 522040
 
+50
+
+Aviazione
+
+Société Générale Orly – Conto a termine – $ EU
+National Westminster Bank Ltd
 National Westminster Bank Ltd – Conto corrente – LS
 National Westminster Bank Ltd – Conto a termine LS
 National Westminster Bank Ltd – Conto corrente – $ EU
@@ -2720,18 +2783,11 @@ Banque Internationale Lussemburgo – Conto a termine – FX
 Banque Internationale Lussemburgo – Conto corrente – $ EU
 Banque Internationale Lussemburgo Conto a termine $ EU
 
+Tasse die rotta – Acc. multilaterale
+
 Classe 6
 600000
 610000
-
-Oneri d’esercizio
-Oneri d’esercizio
-Rimborso agenzia
-
-50
-
-Tasse die rotta – Acc. multilaterale
-
 611000
 622000
 612100
@@ -2776,12 +2832,12 @@ Tasse die rotta – Acc. multilaterale
 642021
 642023
 642030
-642031
-642033
-642040
 
 0.748.112.12
 
+Oneri d’esercizio
+Oneri d’esercizio
+Rimborso agenzia
 Costi correnti
 Prefinanziamento completo
 Prefinanziamento
@@ -2826,13 +2882,12 @@ Oneri bancari Deutsche Bank
 Oneri bancari DM
 Oneri bancari $ EU
 Oneri bancari Société Générale
-Oneri bancari FF
-Oneri bancari $ EU
-Oneri bancari National Westminster Bank
-
 51
 
 0.748.112.12
+642031
+642033
+642040
 642041
 642043
 642050
@@ -2877,14 +2932,14 @@ Oneri bancari National Westminster Bank
 670000
 680000
 681000
-682000
-683000
-684000
 
 52
 
 Aviazione
 
+Oneri bancari FF
+Oneri bancari $ EU
+Oneri bancari National Westminster Bank
 Oneri bancari LS
 Oneri bancari $ EU
 Oneri bancari Amsterdam-Rotterdam Bank
@@ -2929,18 +2984,21 @@ Perdite su immobilizzi fluttuazione monetarie
 Perdite su imposte fluttuazioni monetarie
 Tasse amministrative regolarizzazione oneri
 Tasse amministrative EURO (Utenti)
-Tasse amministrative FIR di Santa Maria (Utenti)
-Tasse amministrative EURO (Stati)
-Tasse amministrative FIR di Santa Maria (Stato)
 
 Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+682000
+683000
+684000
 690000
 691000
 692000
 
+Tasse amministrative FIR di Santa Maria (Utenti)
+Tasse amministrative EURO (Stati)
+Tasse amministrative FIR di Santa Maria (Stato)
 Oneri eccezionali
 Guadagni su fluttuazioni monetarie
 Provvigioni imposte belghe
@@ -2986,9 +3044,6 @@ Classe 7
 743011
 743013
 743020
-743021
-743023
-743030
 
 Proventi d’esercizio
 Proventi d’esercizio
@@ -3031,15 +3086,15 @@ Interessi positivi Banque de Bruxelles Lambert
 Interessi positivi FB
 Interessi positivi $ EU
 Interessi positivi Deutsche Bank
-Interessi positivi DM
-Interessi positivi $ EU
-Interessi positivi Société Générale
 53
 
 0.748.112.12
 
 Aviazione
 
+743021
+743023
+743030
 743031
 743033
 743040
@@ -3077,6 +3132,9 @@ Aviazione
 790000
 791000
 
+Interessi positivi DM
+Interessi positivi $ EU
+Interessi positivi Société Générale
 Interessi positivi FF
 Interessi positivi $ EU
 Interessi positivi National Westminster Bank
@@ -3130,22 +3188,30 @@ Conto d’esercizio dell’anno
 Conto d’esercizio dell’anno vecchio sistema
 Bilancio
 
-Classe 9
-900000
-
-Conti speciali
-Non assegnato
-
 54
 
 Tasse die rotta – Acc. multilaterale
 
+Classe 9
+900000
+
 0.748.112.12
+
+Conti speciali
+Non assegnato
+
+55
+
+0.748.112.12
+
+Aviazione
 
 Regolamento interno del Comitato di gestione
 Approvato dalla Commissione allargata in data del 28 gennaio 1986
 Entrato retroattivamente in vigore il 1o gennaio 1986
-I lavori del Comitato esteso sono retti dal Regolamento interno del Comitato di gestione, salvo disposizioni derogatorie enunciate nell’Allegato.
+
+I lavori del Comitato esteso sono retti dal Regolamento interno del Comitato di
+gestione, salvo disposizioni derogatorie enunciate nell’Allegato.
 Art. 1
 
 Composizione del Comitato
@@ -3178,17 +3244,19 @@ Art. 4
 
 Ordine del giorno e documenti di lavoro
 
-Prima di ogni sessione del Comitato, il Segretario stabilisce un ordine del giorno
+1. Prima di ogni sessione del Comitato, il Segretario stabilisce un ordine del giorno
 provvisorio e lo sottopone all’approvazione del Presidente. Qualsiasi punto la cui
-iscrizione all’ordine del giorno sia stata domandata da uno Stato membro o dal Direttore generale deve essere iscritta nell’ordine del giorno provvisorio.
-2. Salvo in caso d’urgenza, debitamente esposto nella convocazione, il Segretario
-indirizza ai membri, almeno tre settimane prima della data d’apertura della sessione,
-55
+iscrizione all’ordine del giorno sia stata domandata da uno Stato membro o dal
+Direttore generale deve essere iscritta nell’ordine del giorno provvisorio.
+
+56
+
+Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
-Aviazione
-
+2. Salvo in caso d’urgenza, debitamente esposto nella convocazione, il Segretario
+indirizza ai membri, almeno tre settimane prima della data d’apertura della sessione,
 l’ordine del giorno provvisorio, come pure i documenti di lavoro relativi alla sessione. I documenti di lavoro presentati a titolo d’informazione possono tuttavia essere
 inviati a una data posteriore.
 3. L’ordine del giorno è adottato dal Comitato all’inizio di ogni sessione. L’unanimità è richiesta per l’iscrizione di una questione che non figura all’ordine del giorno
@@ -3197,7 +3265,8 @@ provvisorio.
 non sia stata trasmessa al più tardi tre settimane prima della data d’apertura della
 sessione è ritirata dall’ordine del giorno salvo se è convenuto all’unanimità di intavolare una discussione sul punto in questione.
 5. Alla conclusione della discussione può essere sottoposta a votazione una proposta
-di decisione, se c’è unanimità; in questo caso e nonostante le disposizioni del capoverso 1 dell’articolo 7, ogni Stato membro può riservarsi la facoltà di far conoscere il suo voto per scritto al Segretario entro un termine di tre settimane.
+di decisione, se c’è unanimità; in questo caso e nonostante le disposizioni del capoverso 1 dell’articolo 7, ogni Stato membro può riservarsi la facoltà di far conoscere
+il suo voto per scritto al Segretario entro un termine di tre settimane.
 6. Se si fa uso di questa facoltà, la procedura di scrutinio sarà considerata chiusa
 soltanto dopo il ricevimento, da parte del Segretario, di tutti i voti che intervengono
 per scritto. Qualora uno degli Stati membri, non abbia fatto conoscere per scritto il
@@ -3210,7 +3279,8 @@ Quorum
 1. Il Comitato delibera validamente quando almeno tutti i rappresentanti degli Stati
 membri che hanno voto deliberatorio, salvo uno, sono presenti (art. 5.1 degli Statuti
 dell’Agenzia).
-2. Se questo quorum non è raggiunto, la deliberazione è rimandata a una seduta ulteriore, che costituisce l’oggetto di una nuova convocazione e può essere tenuta, al
+2. Se questo quorum non è raggiunto, la deliberazione è rimandata a una seduta
+ulteriore, che costituisce l’oggetto di una nuova convocazione e può essere tenuta, al
 più presto, soltanto dieci giorni dopo la precedente; per la seconda deliberazione, il
 quorum richiesto è della metà almeno dei rappresentanti che hanno voto deliberativo
 (art. 5.2 degli Statuti dell’Agenzia).
@@ -3220,7 +3290,7 @@ Modo di scrutinio
 
 1. La votazione si svolge conformemente alle disposizioni degli Statuti dell’Agenzia
 ripresi nell’allegato 1 della Convenzione.
-2. n caso di parità il Presidente decide, sia di procedere a un secondo scrutinio nel
+2. In caso di parità il Presidente decide, sia di procedere a un secondo scrutinio nel
 corso della seduta, sia di iscrivere la proposta nell’ordine del giorno di una nuova
 seduta di cui fissa la data. Se la parità si rinnova in occasione della nuova seduta, il
 voto del Presidente è preponderante (art. 14.3 Statuti dell’Agenzia).
@@ -3229,12 +3299,11 @@ Art. 7
 Ordine di voto e deleghe
 
 1. I rappresentanti degli Stati membri votano nell’ordine alfabetico della denominazione in francese del loro Paese.
-
-56
-
-Tasse die rotta – Acc. multilaterale
+57
 
 0.748.112.12
+
+Aviazione
 
 2. Il rappresentante di uno Stato membro è ammesso a votare in nome di un altro
 Stato membro, con riserva del deposito di uno strumento di delega di voto presso il
@@ -3255,9 +3324,7 @@ Accordo per corrispondenza
 1. A causa della lunghezza degli intervalli tra le sessioni, il Direttore generale può
 invitare il Comitato a segnalare il suo accordo per corrispondenza su questioni di
 routine come pure su certe, questioni particolarmente importanti se ritiene che l’urgenza della decisione l’esiga.
-2. Le proposte sottoposte al Comitato per corrispondenza sono considerate approvate
-a condizione che non ci sia opposizione. Come per i voti per o contro una proposta,
-qualsiasi astensione è notificata per scritto al Segretario.
+2. Le proposte sottoposte al Comitato per corrispondenza sono considerate approvate a condizione che non ci sia opposizione. Come per i voti per o contro una proposta, qualsiasi astensione è notificata per scritto al Segretario.
 3. Se uno o parecchi rappresentanti aventi voto deliberativo si pronunciano contro
 una proposta, la questione è iscritta nell’ordine del giorno della sessione seguente
 del Comitato.
@@ -3265,10 +3332,12 @@ Art. 10
 
 Carattere confidenziale dei dibattiti
 
-1. Le sedute del Comitato non sono pubbliche salvo qualora il Comitato decida altrimenti all’unanimità.
+1. Le sedute del Comitato non sono pubbliche salvo qualora il Comitato decida
+altrimenti all’unanimità.
 2. I rappresentanti degli Stati membri possono farsi accompagnare da esperti.
 3. Il Comitato può decidere d’esaminare questioni particolari durante una seduta
-ristretta alla quale prendono parte soltanto il Direttore generale dell’Agenzia e i direttori interessati.
+ristretta alla quale prendono parte soltanto il Direttore generale dell’Agenzia e i
+direttori interessati.
 Art. 11
 
 Verbale
@@ -3281,12 +3350,13 @@ Incompatibilità di funzioni
 
 È incompatibile con la qualità di rappresentante di uno Stato membro nel Comitato,
 qualsiasi mandato o servizio, anche gratuito, relativo ad affari privati a scopo lucrativo le cui attività abbiano una relazione diretta o indiretta con quelle d’EUROCONTROL.
-57
+58
 
-0.748.112.12
+Tasse die rotta – Acc. multilaterale
+
 Art. 13
 
-Aviazione
+0.748.112.12
 
 Gettoni di presenza
 
@@ -3301,7 +3371,8 @@ Art. 15
 
 Corrispondenza
 
-La corrispondenza destinata al Comitato è indirizzata al Presidente, alla Sede dell’Agenzia.
+La corrispondenza destinata al Comitato è indirizzata al Presidente, alla Sede
+dell’Agenzia.
 Art. 16
 
 Uso delle lingue
@@ -3312,11 +3383,12 @@ in inglese o francese. I documenti di lavoro e la corrispondenza che trattano di
 questioni finanziarie o relative al personale, come pure gli ordini del giorno, sono
 inoltre presentati in tedesco olandese e portoghese.
 
-58
-
-Tasse die rotta – Acc. multilaterale
+59
 
 0.748.112.12
+
+Aviazione
+
 Allegato
 
 Regolamento interno
@@ -3351,22 +3423,24 @@ Art. 3
 
 Ordine del giorno e documenti di lavoro
 
-1. In deroga all’articolo 4.2 del Regolamento interno del Comitato di gestione, il Segretario procede all’invio delle note di lavoro nel più breve termine possibile che
+1. In deroga all’articolo 4.2 del Regolamento interno del Comitato di gestione, il
+Segretario procede all’invio delle note di lavoro nel più breve termine possibile che
 può essere, in caso di forza maggiore, tre settimane prima della sessione considerata.
 2. In deroga all’articolo 4.4 del Regolamento interno del Comitato di gestione,
-qualsiasi punto iscritto nell’ordine del giorno provvisorio, per il quale le note di lavoro sarebbero pervenute a uno o parecchi Stati contraenti a una data troppo tardiva
-per poter essere esaminate, sarà radiato dall’ordine del giorno a meno che i partecipanti convengano a maggioranza di deliberare in materia.
+qualsiasi punto iscritto nell’ordine del giorno provvisorio, per il quale le note di
+lavoro sarebbero pervenute a uno o parecchi Stati contraenti a una data troppo tardiva per poter essere esaminate, sarà radiato dall’ordine del giorno a meno che i partecipanti convengano a maggioranza di deliberare in materia.
+
+60
+
+Tasse die rotta – Acc. multilaterale
+
 Art. 4
+
+0.748.112.12
 
 Quorum
 
 In deroga all’articolo 5.1 del Regolamento interno del Comitato di gestione, il Comitato allargato per le tasse di rotta delibera validamente fintanto che almeno tutti i
-59
-
-0.748.112.12
-
-Aviazione
-
 rappresentanti degli Stati contraenti aventi voto deliberativo, salvo due, sono presenti.
 Art. 5
 
@@ -3375,13 +3449,14 @@ Modo di scrutinio
 1. In deroga all’articolo 6 del Regolamento interno del Comitato di gestione, la procedura di scrutinio da seguire in seno al Comitato allargato per le tasse di rotta
 s’applica alle disposizioni dei paragrafi 2, 3 e 4 seguenti.
 2. Ogni Stato contraente dispone di un voto con riserva delle disposizioni del paragrafo 3 seguente.
-3. La decisione è presa alla maggioranza dei due terzi dei suffragi espressi, con riserva che questi suffragi comprendano la maggioranza ponderata degli Stati membri
-dell’EUROCONTROL, come risulta dalle disposizioni riprodotte nell’allegato 2
+3. La decisione è presa alla maggioranza dei due terzi dei suffragi espressi, con
+riserva che questi suffragi comprendano la maggioranza ponderata degli Stati membri dell’EUROCONTROL, come risulta dalle disposizioni riprodotte nell’allegato 2
 dell’Accordo multilaterale per i rapporti da sottomettere alla Commissione estesa per
 quel che concerne:
 (a) gli accordi tra l’EUROCONTROL e tutti gli Stati che desiderano utilizzare i
-mezzi o l’assistenza tecnica dell’EUROCONTROL in materia di tasse di navigazione aerea non dipendenti dall’Accordo multilaterale relativo alle tasse
-di rotta;
+mezzi o l’assistenza tecnica dell’EUROCONTROL in materia di tasse di
+navigazione aerea non dipendenti dall’Accordo multilaterale relativo alle
+tasse di rotta;
 (b) i mezzi necessari al funzionamento del sistema di tasse di rotta e la presentazione dell’Allegato budgetario relativo alle attività dell’EUROCONTROL in
 materia di tasse di rotta.
 4. Qualsiasi altra misura da prendere da parte del Comitato allargato per le tasse di
@@ -3403,11 +3478,18 @@ Uso delle lingue
 In deroga all’articolo 16 del Regolamento interno del Comitato di gestione,
 (a) le deliberazioni del Comitato allargato sono condotte in inglese e in francese; la corrispondenza generale e i documenti di lavoro del Comitato allargato
 sono parimenti presentate in inglese e in francese;
+
+61
+
+0.748.112.12
+
+Aviazione
+
 (b) l’interpretazione e la traduzione dei documenti in un’altra lingua ufficiale
 degli Stati contraenti vengono garantite a richiesta di uno Stato contraente; le
 spese che ne derivano sono allora sopportate dall’Organizzazione.
 
-60
+62
 
 Tasse die rotta – Acc. multilaterale
 
@@ -3416,6 +3498,7 @@ Tasse die rotta – Acc. multilaterale
 Statuto del Verificatore interno dei conti15
 Approvato dalla Commissione allargata il 7 luglio 1987
 Entrato in vigore il 1o ottobre 1987
+
 Art. 1
 Conformemente all’articolo 18 del regolamento finanziario applicabile al sistema di
 tasse di rotta, il Verificatore interno dei conti è nominato membro del personale
@@ -3439,19 +3522,19 @@ Art. 5
 Il Verificatore interno dei conti viene classificato, per analogia, al grado A 4, quarto
 gradino dello statuto amministrativo del personale stabile dell’Agenzia. Questa
 classificazione non è più modificata per tutta la durata del mandato.
-Art. 6
-Sono applicabili per analogia, al Verificatore interno dei conti, le seguenti disposizioni dello statuto amministrativo del personale stabile dell’Agenzia, nonché i relativi regolamenti d’esecuzione:
 
 15
 
 RU 1995 473 n. III
 
-61
+63
 
 0.748.112.12
 
 Aviazione
 
+Art. 6
+Sono applicabili per analogia, al Verificatore interno dei conti, le seguenti disposizioni dello statuto amministrativo del personale stabile dell’Agenzia, nonché i relativi regolamenti d’esecuzione:
 a.
 
 articolo 10 paragrafo 4 sulla Commissione d’invalidità, articolo 11 capoversi
@@ -3474,8 +3557,8 @@ articoli 62 a 76 sul regime pecuniario e la sicurezza sociale;
 e.
 
 articoli 77 a 87 sulle pensioni. Tuttavia, il Verificatore interno dei conti non
-può beneficiare del diritto alla pensione per anzianità senza condizioni di durata di servizio, giusta l’articolo 86 capoverso 1; la condizione d’età prevista
-all’articolo 86 capoverso 1 non viene richiesta al Verificatore interno dei
+può beneficiare del diritto alla pensione per anzianità senza condizioni di
+durata di servizio, giusta l’articolo 86 capoverso 1; la condizione d’età prevista all’articolo 86 capoverso 1 non viene richiesta al Verificatore interno dei
 conti;
 
 e.
@@ -3488,15 +3571,15 @@ f.
 articoli 92 e 93 sulle vie di ricorso e articoli 100 e 103 concernenti le disposizioni finali. Per l’applicazione degli articoli 92 e 93, qualsiasi richiesta o reclamo dovrà essere indirizzata al Direttore generale e qualsiasi ricorso al Tribunale amministrativo dell’Organizzazione internazionale del lavoro dovrà essere
 diretto contro l’Organizzazione stessa, che sarà rappresentata in giudizio dal
 Direttore generale. Tuttavia, le disposizioni dell’articolo 93 saranno applicabili
-unicamente dal giorno d’accettazione, da parte del Consiglio
-d’amministrazione dell’Organizzazione internazionale del lavoro, della dichiarazione di cui all’articolo 11 paragrafo 5, dello statuto del Tribunale amministrativo di detta Organizzazione;
+unicamente dal giorno d’accettazione, da parte del Consiglio d’amministrazione dell’Organizzazione internazionale del lavoro, della dichiarazione di cui
+all’articolo 11 paragrafo 5, dello statuto del Tribunale amministrativo di detta
+Organizzazione;
 
 g.
 
 allegato II (modalità d’ottenimento dell’indennità prevista agli articoli 41 e
 50 dello statuto), allegato IIbis (modalità dell’attività a metà tempo), allegato
-III (tabella dei trattamenti di base), allegato IV (modalità del regime di pensione) e allegato V (determinazione dell’ammontare e del metodo
-d’imposizione delle rimunerazioni degli impiegati dell’EUROCONTROL).
+III (tabella dei trattamenti di base), allegato IV (modalità del regime di pensione) e allegato V (determinazione dell’ammontare e del metodo d’imposizione delle rimunerazioni degli impiegati dell’EUROCONTROL).
 
 Art. 7
 Le decisioni individuali necessarie all’applicazione del presente statuto sono prese dal
@@ -3504,42 +3587,43 @@ Direttore generale. Tuttavia, le decisioni relative all’applicazione degli art
 paragrafo 1 ultimo capoverso (addizione della Commissione d’invalidità), 92 e 93 (vie
 di ricorso) dello statuto amministrativo del personale stabile dell’Agenzia, sono prese
 dal Direttore generale dopo consultazione del Presidente del Comitato allargato.
-Art. 8
-La funzione di Verificatore dei conti esclude ogni altra funzione nell’Agenzia, per
-un termine minimo di cinque anni dopo la fine del mandato.
 
-62
+64
 
 Tasse die rotta – Acc. multilaterale
 
 0.748.112.12
 
+Art. 8
+La funzione di Verificatore dei conti esclude ogni altra funzione nell’Agenzia, per
+un termine minimo di cinque anni dopo la fine del mandato.
 Art. 9
 In caso di divergenza tra le diverse lingue di redazione dello statuto del Verificatore
 interno dei conti, farà fede il testo in lingua francese.
 Art. 10
-Le presenti disposizioni sostituiscono e annullano con effetto a contare dal 1o ottobre
-1987 quelle applicabili al Delegato permanente.
+Le presenti disposizioni sostituiscono e annullano con effetto a contare dal 1° ottobre 1987 quelle applicabili al Delegato permanente.
 
-63
+65
 
 0.748.112.12
 
 Aviazione
 
-Campo di applicazione dell’accordo il 25 febbraio 2004
+Campo d'applicazione il 1° settembre 200616
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania
+Armenia
 Austria
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -3550,30 +3634,35 @@ Germania
 Grecia
 Irlanda
 Italia
+Lituania
 Lussemburgo
 Macedonia
 Malta
 Moldova
 Monaco
 Norvegia
-Paesi Bassi*
+Paesi Bassi
+Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
 Turchia
+Ucraina
 Ungheria
 
 4 febbraio
+26 gennaio
 30 dicembre
 19 novembre
 21 gennaio
 28 aprile
+27 novembre
 27 novembre
 7 gennaio
 9 giugno
@@ -3584,6 +3673,7 @@ Ungheria
 15 luglio
 23 luglio
 12 febbraio
+27 luglio
 29 marzo
 28 settembre
 8 maggio
@@ -3591,29 +3681,33 @@ Ungheria
 21 ottobre
 21 gennaio
 5 dicembre
+29 luglio
 16 settembre
 16 gennaio
-27 novembre
 16 luglio
+30 maggio
 26 novembre
 22 agosto
 4 maggio
 5 ottobre
 9 febbraio
 12 gennaio
+17 marzo
 12 maggio
 
-* Dichiarazione, vedi qui appresso.
+16
 
-64
+66
 
 Entrata in vigore
 
 2002 A
+2006 A
 1985
 1984
 2004 A
 1997 A
+1995 A
 1990 A
 1997 A
 1994 A
@@ -3624,6 +3718,7 @@ Entrata in vigore
 1988 A
 1985
 1996 A
+2006 A
 1983
 1998 A
 1989 A
@@ -3631,98 +3726,74 @@ Entrata in vigore
 1997 A
 1994 A
 1985
+2004 A
 1983
 1984
-1995 A
 1996 A
+2005 A
 1996 A
 1995 A
 1987
 1995 A
 1983
 1989 A
+2004 A
 1992 A
 
 1° aprile
-1° gennaio
-1° gennaio
-1° marzo
-1° giugno
-1° gennaio
-1° marzo
-1° agosto
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° aprile
-1° gennaio
-1° novembre
-1° luglio
-1° marzo
-1° dicembre
-1° marzo
-1° gennaio
-1° gennaio
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° ottobre
-1° luglio
-1° dicembre
-1° gennaio
-1° marzo
-1° luglio
-
 2002
-1986
-1986
+1° marzo
+2006
+1° gennaio 1986
+1° gennaio 1986
+1° marzo
 2004
+1° giugno
 1997
-1991
+1° gennaio 1996
+1° gennaio 1991
+1° marzo
 1997
+1° agosto
 1994
-1986
-2001
-1986
-1986
-1988
-1986
+1° gennaio 1986
+1° gennaio 2001
+1° gennaio 1986
+1° gennaio 1986
+1° settembre 1988
+1° gennaio 1986
+1° aprile
 1996
-1986
-1998
+1° settembre 2006
+1° gennaio 1986
+1° novembre 1998
+1° luglio
 1989
+1° marzo
 2000
-1997
+1° dicembre 1997
+1° marzo
 1994
-1986
-1986
-1986
-1996
-1996
-1997
+1° gennaio 1986
+1° settembre 2004
+1° gennaio 1986
+1° gennaio 1986
+1° settembre 1996
+1° luglio
+2005
+1° gennaio 1997
+1° ottobre
 1995
+1° luglio
 1987
-1995
-1986
+1° dicembre 1995
+1° gennaio 1986
+1° marzo
 1989
+1° maggio
+2004
+1° luglio
 1992
 
-Tasse die rotta – Acc. multilaterale
-
-0.748.112.12
-
-Dichiarazione
-Paesi Bassi
-L’accordo s’applica al Regno in Europa.
-
-65
-
-0.748.112.12
-
-66
-
-Aviazione
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
