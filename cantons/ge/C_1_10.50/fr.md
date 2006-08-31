@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/171452/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/171455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
 
 Règlement du centre de formation
 professionnelle santé-social(16)
+(RCEFOPS)
 
 C 1 10.50
 
@@ -19,17 +20,17 @@ du 9 août 1989
 (Entrée en vigueur : 28 août 1989)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci-après : loi fédérale) et son ordonnance du 19 novembre 2003, (16)
-vu l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993, (12)
-vu l'accord intercantonal sur les écoles supérieures spécialisées (AESS), du 27 août 1998, (16)
-vu l'ordonnance de la Croix-Rouge suisse concernant la reconnaissance des diplômes cantonaux sanctionnant des formations de la santé publique en Suisse, du 20 mai 1999, (12)
-vu le règlement de la Croix-Rouge suisse concernant la reconnaissance des titres cantonaux, du 9 décembre 1998, (12)
-vu les prescriptions de la Croix-Rouge suisse pour les formations de hygiénistes dentaires, laborantines et laborantins médicaux, ambulancières et ambulanciers, aides soignantes et
-aides soignants,(16)
-vu la loi sur l'instruction publique, du 6 novembre 1940, (12)
-vu la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi cantonale sur la formation professionnelle), (16)
-vu la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, (16)
-vu la loi sur la formation continue des adultes, du 18 mai 2000, (16)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale) et son ordonnance du 19 novembre 2003; (16)
+vu l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993; (12)
+vu l'accord intercantonal sur les écoles supérieures spécialisées (AESS), du 27 août 1998; (16)
+vu l'ordonnance de la Croix-Rouge suisse concernant la reconnaissance des diplômes cantonaux sanctionnant des formations de la santé publique en Suisse, du 20 mai 1999; (12)
+vu le règlement de la Croix-Rouge suisse concernant la reconnaissance des titres cantonaux, du 9 décembre 1998; (12)
+vu les prescriptions de la Croix-Rouge suisse pour les formations de hygiénistes dentaires, laborantines et laborantins médicaux, ambulancières et ambulanciers, aides-soignantes et
+aides-soignants; (16)
+vu la loi sur l'instruction publique, du 6 novembre 1940; (12)
+vu la loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi cantonale sur la formation professionnelle); (16)
+vu la loi sur la santé, du 7 avril 2006; (17)
+vu la loi sur la formation continue des adultes, du 18 mai 2000; (16)
 vu l'ordonnance du 6 juin 2002 de la Conférence suisse des directrices et directeurs cantonaux des affaires sanitaires (CDS) sur les assistantes et assistants en soins et santé
 communautaire, (16)
 arrête :
@@ -112,9 +113,9 @@ d'apprentissage, du 27 novembre 1997.
 Ecole de laborantines et laborantins médicaux
 
 8 L'école de laborantines et laborantins médicaux dispense :
+
 a) en 3 ans, la formation nécessaire à l'obtention du diplôme intercantonal de laborantine médicale et laborantin médical. Le diplôme est reconnu par la Croix-Rouge suisse sur
 mandat de la Conférence suisse des directrices et directeurs cantonaux des affaires sanitaires;
-
 b) dans le cadre de l'école suisse de cytologie qui lui est rattachée, en 12 mois, la formation postdiplôme nécessaire à l'obtention du diplôme cantonal de cytotechnicienne et
 cytotechnicien. Le diplôme est reconnu par la société suisse de cytologie.
 Ecole de pédicures-podologues
@@ -199,9 +200,9 @@ Art. 12 Organisation des commissions consultatives
 6 Le directeur du centre peut assister aux séances, avec voix consultative.
 Art. 13 Compétences des commissions consultatives
 1 Chaque commission consultative donne son avis sur les questions générales relatives notamment aux épreuves et à la procédure d'admission, au programme, au contenu et à
+
 l'organisation de l'enseignement théorique, clinique et pratique, ainsi qu'aux stages. Elle peut être consultée lors de l'engagement d'un maître enseignant une discipline professionnelle.
 2 Elle préavise le règlement d'études.
-
 3 Elle exerce le rôle de responsable scientifique dans les écoles où il n'en est point désigné.
 4 Elle exerce, le cas échéant, le rôle d'organe de surveillance imposé par l'organisme qui reconnaît le programme d'enseignement concerné. Ses attributions spécifiques sont alors
 précisées dans le règlement d'études de l'école.
@@ -291,8 +292,8 @@ communication de la note doit être respecté sous peine d'irrecevabilité d'un 
 Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l'objet du recours.
 4 L'autorité qui a pris la décision doit la reconsidérer, en cas de fait nouveau déterminant, en cas d'erreur manifeste dans l'appréciation d'un fait ou dans l'application d'une prescription
 formelle. Lorsqu'un recours est introduit, cette reconsidération peut intervenir aussi longtemps que l'instruction du recours n'est pas close.
-Art. 24(12) Recours au Tribunal administratif
 
+Art. 24(12) Recours au Tribunal administratif
 1 Le recours au Tribunal administratif est ouvert contre les décisions de la conseillère d'Etat ou du conseiller d'Etat chargé du département portant sur :
 a) l'admission dans une filière de formation;
 b) l'exclusion définitive d'une filière de formation ou du centre;
@@ -378,8 +379,8 @@ Art. 32(12) Tâches et attributions
 2 Elle examine les dossiers des candidates et candidats et les apprécie de façon à pouvoir :
 a) déceler les inaptitudes évidentes en relation avec la profession envisagée;
 b) établir un classement des candidates et candidats qui présentent les qualifications requises.
-3 La commission décide l'admission des candidates et candidats dans l'ordre du classement établi jusqu'à concurrence du contingent fixé. (13)
 
+3 La commission décide l'admission des candidates et candidats dans l'ordre du classement établi jusqu'à concurrence du contingent fixé. (13)
 Art. 32A(12) Participation aux frais
 Une participation aux frais d'élaboration des dossiers est demandée aux candidates et candidats conformément à la convention intercantonale concernant la formation aux professions
 de la santé (professions médicales exceptées) et son financement du 4 mars 1996.
@@ -459,6 +460,7 @@ désigné par la direction d'école.
 Art. 46 Absence au contrôle périodique et aux examens
 1 L'absence à un contrôle périodique ou à un examen est sanctionnée par la note 0, à l'exception de cas de force majeure dûment attesté.
 2 Lorsque le motif d'absence est reconnu valable, l'étudiant est autorisé à rattraper l'épreuve manquée ou à se représenter à l'examen lors de la prochaine session d'examens. (7)
+
 Art. 47 Fraude
 Toute fraude ou tentative de fraude lors d'un contrôle périodique ou lors d'un examen est sanctionnée par la note 0.
 
@@ -541,9 +543,9 @@ des écoles professionnelles du centre.
 Art. 60 Absence aux contrôles périodiques
 1 L'absence à un contrôle périodique est sanctionnée par la note 1, hormis les cas de force majeure dûment attestés.
 2 Lorsque le motif d'absence est reconnu valable, l'apprenti est autorisé à rattraper l'épreuve manquée.
+
 Art. 61(15) Mesures en cours d'année
 1 Lorsqu'un apprenti obtient des résultats insuffisants ou de nature à compromettre sa promotion en fin d'année, la direction d'école transmet les résultats à l'office pour l'orientation, la
-
 formation professionnelle et continue et en informe le maître d'apprentissage, le commissaire d'apprentissage et, le cas échéant, le représentant légal.
 2 Elle consulte l'apprenti de manière adéquate et prend toutes les mesures nécessaires pour l'aider à améliorer ses résultats. Elle peut, notamment, lui imposer des travaux à domicile,
 des travaux pratiques ou lui proposer des cours d'appui.
@@ -553,18 +555,18 @@ Art. 62(1) Certificat de fin d'études professionnelles théoriques
 obtiennent une moyenne suffisante de toutes les notes annuelles figurant dans le bulletin scolaire de l'école professionnelle. Ce certificat est signé par le directeur de l'école.(10)
 2 Cette moyenne est de 4.
 3 L'exercice de la profession de préparateur ou préparatrice en pharmacie implique en outre l'obtention du certificat cantonal de capacité et l'inscription au registre de la profession
-selon la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 16 septembre 1983. (10)
+selon la loi sur la santé, du 7 avril 2006.(17)
 [Art. 63, 64, 65, 66, 67, 68, 69, 70, 71] (12)
 Art. 72(7)
 
-Titre IV Dispositions finales
+Titre IV Dispositions finales et transitoires
 Art. 73 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur les écoles des professions de la santé, du 25 avril 1979;
 b) le règlement concernant la formation de nurse, du 16 janvier 1974.
 Art. 74 Entrée en vigueur
 Le présent règlement entre en vigueur le 28 août 1989.
-Art. 75(12) Disposition transitoire
+Art. 75(12) Dispositions transitoires
 Les étudiantes et étudiants ayant commencé leurs études d'ambulancières ou d'ambulanciers avant le début de l'année scolaire 1999-2000 les terminent, conformément aux
 dispositions du chapitre III, articles 65 à 71 du présent règlement dans sa teneur du 18 août 1997 et aux dispositions du règlement d'exécution de la loi sur la formation des
 ambulanciers et l'équipement des ambulances, du 5 novembre 1986.
@@ -627,6 +629,10 @@ R du centre de formation professionnelle santé-social
 02.04.2005
 26.05.2005
 
+22.08.2006
+
+01.09.2006
+
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
 2. n.t. : 49
@@ -653,7 +659,6 @@ a. : 11/1 (sous-note), 14, 52/d
 16. n. : 10°-11°cons.;
 n.t. : intitulé du règlement, 1°, 3°, 6°, 8°, 9°cons., 1/1-3, 2, 3, 5/2, 7/1, 11/1, titre II, 25/1, 26/3, 26/5e, 27/1, 35/1, 37/1-2, 49/1, titre III, chap. I, 51-56, chap. II, 57-59;
 a. : 18/2 (d. : 18/3-5
+17. n.t. : 9° cons., 62/3
 
 18/2-4), 20/3, 26/5g, 49/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
