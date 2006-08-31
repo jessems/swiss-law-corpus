@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.21.2"
 title: "RÈGLEMENT de l'ordre judiciaire sur l'information"
 lang: "fr"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/94014/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/94015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18675"
 format: "pdf"
 ---
@@ -13,13 +13,18 @@ format: "pdf"
 RÈGLEMENT
 de l'ordre judiciaire sur l'information
 (ROJI)
-du 29 avril 2003 (état: 01.04.2004)
+du 13 juin 2006 (état: 01.09.2006)
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu les articles 1er, 2, lettre c, 3, 14, alinéa 2, lettre c de la loi sur l'information du
+vu les articles 1er, 2, lettre c), 3, 14, alinéa 2, lettre c) de la loi sur l'information du
 24 septembre 2002 A
+vu l'article 9, alinéa 1er, lettre a) du règlement d'administration de l'ordre judiciaire
+du 7 juillet 1992 B
+vu l'article 64, alinéa 1er de la loi d'organisation judiciaire du 12 décembre 1979 C
+
 arrête
+
 Art. 1
 
 Champ d'application
@@ -27,19 +32,12 @@ Champ d'application
 1
 
 Le présent règlement définit pour l'ordre judiciaire les principes, l'organisation et
-la procédure en matière d'information d'office et sur demande.
+la procédure en matière d'information.
 
 Chapitre I
-
-Information d'office
-
-SECTION I
-
-INFORMATION RELATIVE AU FONCTIONNEMENT DE L'ORDRE
-JUDICIAIRE
-
 Art. 2
 
+Objectifs et relations avec les médias
 Principe
 
 1
@@ -47,14 +45,18 @@ Principe
 Le Tribunal cantonal informe régulièrement le public et les médias sur les activités, projets et objectifs de l'ordre judiciaire, de même que sur les sujets judiciaires
 d'actualité qui présentent un intérêt pour le public.
 Art. 3
+1
 
 Information du public
 
-1
+Il met à disposition du public, notamment sur son site Internet, des informations
+utiles à la compréhension du fonctionnement de la justice et de nature à faciliter
+son accès.
 
-Il met à disposition du public, sur son site Internet, des informations utiles à la
-compréhension du fonctionnement de la justice et de nature à faciliter son accès.
+170.21.2
 Art. 4
+
+R.ordre judiciaire sur l'information
 
 Relations avec les médias
 
@@ -65,57 +67,204 @@ tiers.
 2
 
 Le Tribunal cantonal organise une conférence de presse par année au moins, relative à la situation de la justice dans le canton.
-
-170.21.2
-
-R. ordre judiciaire sur l'information
-
 Art. 5
 
 Accréditation
 
 1
 
-Les journalistes professionnels qui désirent suivre régulièrement les affaires judiciaires vaudoises sont, sur demande accompagnée d'une attestation de leur inscription au registre professionnel, accrédités par le Tribunal cantonal. Le secrétariat
-général de l'ordre judiciaire tient à jour une liste des journalistes accrédités.
+Les journalistes professionnels qui désirent suivre régulièrement les affaires judiciaires vaudoises sont, sur demande accompagnée d'une attestation de leur inscription au registre professionnel, accrédités par la Cour administrative. D'autres
+journalistes présentant des garanties analogues quant à l'exercice de leur activité
+peuvent également être accrédités. Le Secrétariat général de l'ordre judiciaire tient
+à jour une liste des journalistes accrédités.
 2
 
-Les représentants des médias accrédités sont convoqués aux conférences de presse et reçoivent les communiqués de presse.
+La Cour administrative décide des avantages accordés aux journalistes accrédités.
 
 3
 
-Le Tribunal cantonal retire leur accréditation aux bénéficiaires qui ne sont plus
-inscrits au registre professionnel des journalistes.
-
-SECTION II
+La Cour administrative retire leur accréditation aux bénéficiaires qui ne sont plus
+inscrits au registre professionnel ou qui ne remplissent plus les garanties d'équivalence.
 Art. 6
 
-INFORMATION RELATIVE À DES PROCÉDURES EN COURS OU
-TERMINÉES
-Procédures en cours
+Prise de son et d'images
 
 1
 
-Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de
-l'article 185b CPP A, les procédures en cours peuvent faire l'objet d'une information
-si cela répond à un intérêt prépondérant, notamment :
-a.
-b.
-c.
+Les enregistrements, prises de vues et films en relation avec une procédure sont
+subordonnés à l'autorisation préalable du magistrat en charge du dossier. Dans les
+autres cas, cette autorisation est délivrée par le magistrat responsable de l'autorité
+judiciaire concernée. L'alinéa 3 ci-après est réservé.
+2
+
+Les enregistrements, prises de vues et films dans les locaux des offices des poursuites et faillites, de l'Office cantonal du registre du commerce ou de l'Office du
+tuteur général sont subordonnés à l'autorisation préalable du secrétaire général de
+l'ordre judiciaire.
+3
+
+Il est interdit de filmer ou photographier les parties et leurs mandataires à l'intérieur des locaux. La Cour administrative est compétente pour octroyer des dérogations à cette interdiction.
+
+Chapitre II
 Art. 7
+1
+
+Chargé de communication
+Désignation
+
+La Cour administrative désigne un chargé de communication.
+
+170.21.2
+
+Information du public
+
+Art. 8
+
+Attributions
+
+1
+
+Le chargé de communication évalue les besoins de l'ordre judiciaire en matière
+d'information et de communication. Il définit les objectifs et les principes généraux
+en la matière et les soumet à la Cour administrative.
+2
+
+Sous la supervision de la Cour administrative, le chargé de communication est
+responsable de la mise en oeuvre de la politique de communication. Il veille à la
+coordination de l'information au sein de l'ordre judiciaire et, le cas échéant, avec
+l'administration cantonale.
+3
+
+Il s'assure que les magistrats et collaborateurs de l'ordre judiciaire bénéficient
+d'une formation adéquate. Il formule à ce sujet toutes propositions utiles à la Cour
+administrative.
+Art. 9
+
+Directives
+
+1
+
+Sur proposition du chargé de communication, la Cour administrative édicte les directives nécessaires concernant l'information.
+
+Chapitre III
+
+Autorisation de s'exprimer publiquement ou de
+participer à des événements médiatiques
+
+Art. 10
+1
+
+Les magistrats et les collaborateurs de l'ordre judiciaire sont astreints au secret de
+fonction.
+
+2
+
+Sous réserve des dispositions contraires du présent règlement, les magistrats de
+première instance et les collaborateurs de l'ordre judiciaire ne s'expriment publiquement ès qualité, par écrit ou par l'intermédiaire des médias, qu'avec l'autorisation préalable de la Cour administrative.
+
+3
+
+La participation d'un magistrat de première instance ou d'un collaborateur de l'ordre judiciaire à une émission de radio ou de télévision prévue à l'avance est subordonnée à l'autorisation préalable de la Cour administrative. Sont réservés les cas
+où le traitement de l'information qui doit être délivrée aux médias en application
+des articles 11 et 12 ne permet pas d'obtenir cette autorisation (cas d'urgence).
+
+Chapitre IV
+Art. 11
+1
+
+Information relative à des procédures
+
+Procédures en cours
+
+Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de
+l'article 185b du code de procédure pénale (CPP) A, les procédures en cours devant
+une autorité ou un office judiciaire peuvent faire l'objet d'une information si cela
+répond à un intérêt prépondérant, notamment :
+
+170.21.2
+
+R.ordre judiciaire sur l'information
+
+a.
 
 lorsque, en présence d'affaires particulièrement graves ou déjà connues
 du public, une information immédiate est indiquée;
+
+b.
+
 s'il est indiqué d'éviter la diffusion d'informations erronées ou de corriger
 de telles informations;
+
+c.
+
 si la protection ou la mise en garde du public l'exige.
+
+Art. 12
+
 Procédures terminées
 
 1
 
-Dans la mesure où l'article 8 n'est pas applicable, les procédures terminées ne peuvent donner lieu à une information qu'aux conditions et sous les réserves énoncées
-à l'article 6.
-Art. 8
+Une fois terminées, les procédures visées par l'article 11 peuvent donner lieu à
+une information lorsque les conditions prévues par cette disposition ou par les articles 14 ou 15 sont réunies.
+Art. 13
+
+Compétence
+
+1
+
+Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de
+l'article 185b CPP A, sont compétents pour délivrer l'information qui se justifie au
+regard des articles 11 et 12, notamment pour répondre aux questions des médias :
+a.
+
+b.
+
+le juge cantonal, le président du tribunal d'arrondissement, le président du
+Tribunal des mineurs, le président du Tribunal des baux, le juge des assurances ou le juge de paix en charge du dossier, ainsi que le chargé de
+communication;
+le secrétaire général ou le chargé de communication s'agissant des affaires traitées par l'Office du tuteur général, l'Office cantonal du registre du
+commerce et les offices des poursuites et faillites. Le secrétaire général
+peut autoriser le chef de l'office concerné à s'exprimer directement.
+
+2
+
+Les premiers présidents et chefs d'office veillent à la cohérence de la pratique en
+matière d'information au sein de leur office.
+Art. 14
+
+Consultation des dossiers archivés
+
+1
+
+Sous réserve des dispositions spéciales de droit fédéral et cantonal, l'autorité compétente (art. 13) peut délivrer, sur demande écrite et motivée d'un avocat, d'un notaire, d'un agent d'affaires breveté, d'une personne effectuant une recherche
+scientifique ou de toute autre personne justifiant d'un intérêt pertinent, une copie
+d'une décision judiciaire rendue dans un dossier archivé ou l'autoriser à consulter
+un dossier archivé.
+2
+
+Elle veille au respect des droits des parties et des tiers.
+
+3
+
+Un émolument est perçu sur la base du Tarif des frais judiciaires en matière
+civile A, du Tarif des frais judiciaires pénaux B ou de l'Ordonnance fédérale sur les
+émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et
+la faillite C. Ils sont le cas échéant applicables par analogie.
+4
+
+En cas de refus, l'autorité compétente rend une décision sommairement motivée
+et indique, s'il y a lieu, les voies et délai de recours.
+
+170.21.2
+
+Information du public
+5
+
+Lorsque des documents officiels sont transmis aux archives cantonales, la compétence de statuer sur une demande de consultation demeure acquise à l'autorité
+désignée par l'article 13, et ce jusqu'à l'expiration du délai de protection fixé. Sont
+réservées les exceptions définies par la Cour administrative. A l'issue du délai de
+protection, les archives cantonales sont seules compétentes.
+Art. 15
 
 Diffusion de la jurisprudence
 
@@ -127,148 +276,60 @@ son site Internet, et de celle proposée à la publication dans des revues jurid
 
 Il veille au respect des droits des parties et des tiers.
 
-Art. 9
+Chapitre V
+Art. 16
 
-Compétence
-
-1
-
-Sous réserve des dispositions spéciales de droit fédéral et cantonal, notamment de
-l'article 185b CPP A, sont compétents pour délivrer l'information qui se justifie au
-regard des articles 6 et 7, notamment pour répondre aux questions des médias :
-a.
-
-le juge cantonal, le président du tribunal d'arrondissement, le président du
-Tribunal des mineurs, le président du Tribunal des baux, le juge des as-
-
-170.21.2
-
-Information du public
-
-surances ou le juge de paix en charge de la cause concernée, ainsi que le
-délégué à la communication;
-b.
-
-le délégué à la communication s'agissant des affaires traitées par l'Office
-du tuteur général, l'Office du registre du commerce et les offices des
-poursuites et faillites. Le délégué à la communication peut toutefois autoriser le chef de l'office concerné à s'exprimer directement.
-
-Art. 10
-
-Consultation des dossiers archivés
-
-1
-
-Une directive (art. 13) règle la consultation, par les avocats, les agents d'affaires
-brevetés et les personnes effectuant une recherche scientifique, des onglets ou registres des décisions rendues par les autorités et offices judiciaires.
-
-SECTION III
-Art. 11
-1
-
-DÉLÉGUÉ À LA COMMUNICATION
-Désignation
-
-Le Tribunal cantonal désigne un délégué à la communication.
-
-Art. 12
-
-Attributions
-
-1
-
-Le délégué à la communication évalue les besoins de l'ordre judiciaire en matière
-d'information et de communication. Il définit les objectifs et les principes généraux
-en la matière et les soumet à la Cour administrative.
-2
-
-Sous la supervision de la Cour administrative ou du juge cantonal désigné par la
-Cour plénière, le délégué à la communication est responsable de la mise en oeuvre
-de la politique de communication. Il veille à la coordination de l'information au
-sein de l'ordre judiciaire et, le cas échéant, avec l'administration cantonale.
-
-3
-
-Il s'assure que les magistrats et collaborateurs de l'ordre judiciaire bénéficient
-d'une formation adéquate. Il formule à ce sujet toutes propositions utiles à la Cour
-administrative.
-Art. 13
-
-Directives
-
-1
-
-Sur proposition du délégué à la communication, la Cour administrative ou le juge
-cantonal désigné émet les directives nécessaires concernant l'information d'office,
-notamment l'autorisation de participer à des émissions de radio ou de télévision,
-ainsi que le traitement des demandes d'information.
-Art. 14
-
-1
-
-Suppléance
-
-La Cour administrative désigne le suppléant du délégué à la communication.
-
-170.21.2
-
-R. ordre judiciaire sur l'information
-
-Chapitre II
-Art. 15
-
-Information sur demande
+Information non juridictionnelle
 Champ d'application
 
 1
 
-Le présent chapitre régit le traitement des demandes d'information et de consultation de documents officiels relatives aux activités non juridictionnelles de l'ordre
-judiciaire.
+Le présent chapitre régit le traitement des demandes d'information et de consultation de documents officiels (art. 9 LInfo A) relatives aux activités non juridictionnelles de l'ordre judiciaire.
 2
 
 Les demandes d'information relatives à une procédure en cours ou terminée sont
-régies par la section II du chapitre premier.
-Art. 16
+régies par le chapitre IV.
+Art. 17
 
 Compétence
 
 1
 
 Sont compétents pour statuer sur les demandes d'information au sens de l'article
-15, alinéa 1er ci-dessus :
+16, alinéa 1er ci-dessus :
 a.
+
+b.
+Art. 18
 
 concernant les autorités qu'ils dirigent, respectivement : le président du
 Tribunal cantonal, les premiers présidents des tribunaux d'arrondissement, le juge d'instruction cantonal, le président du Tribunal des mineurs,
 le président du Tribunal des baux, le président du Tribunal des assurances
-et les premiers juges de paix, ainsi que le délégué à la communication;
-
-b.
-
-concernant les offices judiciaires : le secrétaire général de l'ordre judiciaire et le délégué à la communication.
-
-Art. 17
-
+et les premiers juges de paix, ainsi que le chargé de communication;
+concernant les offices judiciaires : le secrétaire général de l'ordre judiciaire ou le chargé de communication.
 Réception de la demande
 
 1
 
-Les demandes sont transmises immédiatement à l'autorité compétente. Si elles ne
-contiennent pas les indications suffisantes pour qu'il y soit donné suite, l'autorité
-en informe sans délai le requérant.
-Art. 18
-
-Admission de la demande
+Les demandes sont transmises immédiatement à l'autorité compétente ou au chargé de communication. Si elles ne contiennent pas les indications suffisantes pour
+qu'il y soit donné suite, l'autorité en informe sans délai le requérant.
+Art. 19
 
 1
 
+Admission de la demande
+
 Lorsque les conditions d'admission de la demande sont réunies, notamment au regard des articles 9, 15 et 16 de la loi sur l'information A, l'autorité compétente délivre l'information, autorise la consultation sur place du document officiel concerné
 ou en délivre une copie.
+
+170.21.2
 2
+
+R.ordre judiciaire sur l'information
 
 L'information peut, avec l'accord du requérant, être transmise oralement.
 
-Art. 19
+Art. 20
 
 Délai de réponse
 
@@ -283,26 +344,20 @@ demande.
 
 Les demandes d'information émanant des médias sont traitées en tenant compte
 des délais rédactionnels.
-
-170.21.2
-
-Information du public
-
-Art. 20
+Art. 21
 
 Perception d'un émolument
 
 1
 
-Si la perception d'un émolument se justifie (art. 11 LInfo) A, l'autorité en informe
-immédiatement le requérant. Le montant de l'émolument est fixé conformément au
-tarif édicté par le Conseil d'Etat en application de l'article 11, alinéa 4 de la loi sur
-l'information.
+Si la perception d'un émolument se justifie (art. 11 LInfo A), l'autorité en informe
+immédiatement le requérant. Le montant de l'émolument est fixé à l'article 17 du
+règlement d'application de la loi sur l'information B.
 2
 
 Il n'est donné suite à la demande d'information ou de consultation qu'à réception
 de l'émolument requis.
-Art. 21
+Art. 22
 
 Rejet de la demande
 
@@ -310,19 +365,21 @@ Rejet de la demande
 
 Lorsque la demande d'information doit être rejetée, en tout ou en partie, l'autorité
 rend une décision brièvement motivée. Cette décision est notifiée au requérant
-avec, le cas échéant, indication des voie et délai de recours.
+avec, le cas échéant, indication des voies et délai de recours (art. 23 LInfo A).
 
 2
 
 La procédure de recours est gratuite, sauf témérité.
 
-Chapitre III
+Chapitre VI
 
 Disposition finale
 
-Art. 22
+Art. 23
 1
 
-Le présent règlement entre en vigueur en même temps que la loi du 24 septembre
-2002 sur l'information A.
-Entrée en vigueur : 01.09.2003.
+Le présent règlement abroge celui du 29 avril 2003.
+
+2
+
+Il entre en vigueur le 1er septembre 2006.
