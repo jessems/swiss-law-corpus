@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d'application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174484/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/174485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -243,8 +243,8 @@ e) de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983,
 d'installations à l'intérieur d'une entreprise.
 Art. 31 Préavis rendus par l'office
 L'office émet les préavis qui relèvent de sa compétence dans les procédures relatives :
-a) aux autorisations concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article 94 de la
-loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001;
+a) aux autorisations concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article 101 de la
+loi sur la santé, du 7 avril 2006;(3)
 b) aux études d'impact sur l'environnement, au sens du règlement d'application de l'ordonnance fédérale relative à l'étude d'impact sur l'environnement, du 11 avril 2001;
 c) aux législations mentionnées dans le règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour
 l'environnement, du 21 août 2001;
@@ -270,8 +270,8 @@ b) les projets ayant fait l'objet d'une étude d'impact sur l'environnement;
 c) les établissements publics régis par la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
 Art. 34 Risques industriels et biologiques
 1 L'office établit et tient à jour le cadastre cantonal des risques, conformément à l'article 9 lettre c du règlement d'application des dispositions fédérales relatives à la protection contre
-les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001.
 
+les accidents majeurs et les organismes dangereux pour l'environnement, du 21 août 2001.
 2 Sur demande, il fournit aux services concernés et à la population des renseignements, dans les limites prescrites par le règlement précité.
 3 Le cadastre des risques est constitué notamment par l'ensemble des données récoltées dans le cadre des missions décrites dans ce même règlement.
 Art. 35 Moyens
@@ -355,8 +355,8 @@ s'assure en particulier que les quorums sont atteints.
 4 Il prépare le texte des décisions de caractère cantonal.
 Art. 46 Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie pour l'office.
-2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 LECCT.
 
+2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 LECCT.
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est assimilée à un jugement exécutoire, conformément à l'article 15 LECCT.
 Art. 47 Requête d'extension facilitée
 L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
@@ -445,8 +445,8 @@ k) données propres au registre du commerce;
 l) numéro de téléphone;
 m) numéro de télécopieur;
 n) adresse de messagerie électronique;
-o) données relatives à l'emploi;
 
+o) données relatives à l'emploi;
 p) données relatives aux conventions collectives de travail et aux usages;
 q) données de gestion propres au répertoire et qui ne peuvent être considérées comme confidentielles au niveau de l'entreprise.
 Art. 60 Droit des personnes concernées
@@ -787,10 +787,13 @@ Entrée en vigueur
 
 15.02.2006
 30.05.2006
+22.08.2006
 
 23.02.2006
 30.05.2006
+01.09.2006
 
 Modifications :
 1. n.t. : 38/1a, 39
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (6, 12, 14, 32, 33, 52, 62)
+2. n.t. : rectification selon 7C/1, B 2 05 (6, 12, 14, 32, 33, 52, 62)
+3. n.t. : 31/a
