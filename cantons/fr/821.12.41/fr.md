@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.41"
 title: "Verordnung über die Ausbildung zur Pflegefachfrau FH/ zum Pflegefachmann FH an der Hochschule für Gesundheit Freiburg"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/20609/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/20611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4719"
 format: "pdf"
 ---
@@ -127,11 +127,16 @@ Plan d’études
 
 filière.
 2 Elle est organisée selon un système modulaire, avec attribution de crédits
+
 ECTS (European Credit Transfer System).
 3 Elle est structurée par domaines auxquels sont rattachés des modules ; ces
+
 derniers peuvent être obligatoires, optionnels ou facultatifs.
-4 Les étudiants et étudiantes doivent en outre réaliser avec succès un
+Les étudiants et étudiantes doivent en outre réaliser avec succès un
 mémoire de fin d’études.
+
+4
+
 3
 
 Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
@@ -147,8 +152,11 @@ excéder six ans.
 crédits ECTS chacun. La durée de formation du premier cycle est en
 principe de deux ans et ne doit pas dépasser trois ans.
 Art. 10
+
 Formation en alternance
+
 1 La formation se déroule en alternance entre des temps de formation en
+
 école et des temps de formation sur les lieux d’exercice de la pratique
 professionnelle (formation pratique au sens large).
 2 Le temps de formation pratique représente 33 % du temps global de la
@@ -158,7 +166,7 @@ formation.
 dossier de partenariat à l’attention des institutions partenaires de la HESS2.
 Art. 11
 Mobilité
-Le programme respecte les périodes de mobilité des étudiants et
+1 Le programme respecte les périodes de mobilité des étudiants et
 étudiantes définies et coordonnées entre les sites de la filière.
 2 Les étudiants et étudiantes peuvent être appelés à se déplacer sur un autre
 site que celui dans lequel ils sont immatriculés.
@@ -166,13 +174,11 @@ site que celui dans lequel ils sont immatriculés.
 de formation et de filière, selon les modalités fixées dans les directives sur
 les conditions de passage intrafilière, interfilière et de mode de formation
 HES-S2.
-1
-
 CHAPITRE 4
 Organisation des études
 Art. 12
 Calendrier
-1 Le début de l’année académique est fixé au début de la 43e semaine.
+1 Le début de l’année académique est fixé au début de la 38e semaine.
 2 L’année académique compte au total 39 semaines, réparties de la façon
 suivante :
 
@@ -351,7 +357,7 @@ Résultat insuffisant exigeant une nouvelle
 
 Art. 23
 Echec aux cours – Rattrapage
-1 En cas d’obtention de la note « F », l’étudiant ou l'étudiante peut
+En cas d’obtention de la note « F », l’étudiant ou l'étudiante peut
 bénéficier d’un seul rattrapage dont les modalités sont déterminées par
 l’enseignant ou l'enseignante.
 2 La note obtenue lors du rattrapage remplace l’ancienne note.
@@ -359,14 +365,18 @@ l’enseignant ou l'enseignante.
 l'étudiante à proposer, auprès de la personne responsable de cycle, une
 modalité d’obtention des crédits manquants dans le même thème du
 domaine concerné.
+1
+
 Art. 24
 Echec aux cours – Remédiation
-1 En cas d’obtention de la note « FX », l’étudiant ou l'étudiante peut
+En cas d’obtention de la note « FX », l’étudiant ou l'étudiante peut
 effectuer, dans un délai donné, un travail de remédiation défini par
 l’enseignant ou l'enseignante.
 2 Si le travail de remédiation est jugé suffisant, la note est ramenée à « E ».
 3 Si le résultat est de nouveau insuffisant, la note « F » est attribuée. Dans
 ce cas, l’article 23 est applicable.
+1
+
 Art. 25
 Validation des périodes de formation pratique
 1 Les périodes de formation pratique doivent être validées selon les
@@ -406,7 +416,7 @@ La promotion en deuxième cycle est subordonnée à l’acquisition des 120
 crédits ECTS du premier cycle.
 Art. 28
 Promotion conditionnelle
-La promotion conditionnelle en deuxième cycle peut être accordée
+1 La promotion conditionnelle en deuxième cycle peut être accordée
 lorsque l’étudiant ou l'étudiante a acquis au moins 90 % des crédits ECTS
 du premier cycle (108 crédits ECTS).
 2 Les modalités d’application sont définies de cas en cas par la personne
@@ -419,15 +429,14 @@ ses études dans le premier cycle. Ce délai est compris dans le temps
 maximal octroyé pour le premier cycle.
 4 Dans tous les cas, les crédits ECTS du deuxième cycle validés durant
 cette période restent acquis.
-1
-
 Art. 29
 Mémoire de fin d’études
-1 Les étudiants et étudiantes doivent réaliser un mémoire de fin d’études
-représentant une initiation à la recherche et contribuant au développement
-des compétences professionnelles.
-2 Le mémoire de fin d’études équivaut à 18 crédits ECTS attribués au
-domaine VII.
+1 Pour obtenir le diplôme, l’étudiant ou l’étudiante doit réaliser avec succès
+un mémoire de fin d’études et en réussir la soutenance.
+2 Le mémoire de fin d’études et la soutenance équivalent à 18 crédits.
+3 Le mémoire fait l’objet d’un rapport écrit et d’une soutenance orale
+devant un jury composé d’au minimum trois personnes, dont une qui
+enseigne à la HEdS-FR.
 
 9
 
@@ -435,11 +444,14 @@ Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
 
 821.12.41
 
-3
+4 La soutenance tient lieu d’examen de diplôme. Elle doit permettre de
 
-Le mémoire fait l’objet d’un rapport écrit et d’une soutenance orale
-devant un jury composé d’au minimum deux personnes, dont une qui
-enseigne à la HEdS-FR.
+démontrer que l’étudiant ou l’étudiante a acquis le niveau de compétences
+professionnelles requises pour l’exercice de sa profession.
+5 Les directives de diplôme dans les domaines de la santé et du travail
+social HES-SO du 10 mars 2006 et les modalités d’évaluation du mémoire
+de fin d’études et de la soutenance du domaine infirmier/infirmière du 27
+mars 2006 fixent les conditions relatives au mémoire de fin d’études.
 Art. 30
 Echec au mémoire de fin d’études – Rattrapage
 1 En cas d’obtention de la note « F », l’étudiant ou l'étudiante peut
@@ -471,20 +483,18 @@ b) n’ont pas obtenu les crédits nécessaires à l’obtention du diplôme dan
 le délai imparti ;
 c) ont échoué deux fois consécutives :
 – à l’une des périodes de formation pratique ;
-– à leur mémoire de fin d’études ;
-d) ont échoué définitivement dans l’obtention de plus d'un sixième des
-crédits.
-
 10
 
 Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
 
 821.12.41
 
+– à leur mémoire de fin d’études ;
+d) ont échoué définitivement dans l’obtention de plus d'un sixième des
+crédits.
 2 Les cas particuliers sont réservés.
 3 La décision d’élimination est prise par le directeur ou la directrice de la
 HEdS-FR, sur le préavis de la personne responsable de filière.
-
 CHAPITRE 6
 Protection de la santé
 Art. 34
@@ -515,11 +525,6 @@ que les étudiants et étudiantes ont pris toutes les mesures prophylactiques
 d’usage, connaissent les mesures de prévention à respecter sur le terrain et
 disposent d’une couverture d’assurances pour les risques de maladie et
 d’accident à l’étranger.
-Art. 38
-Situations à risques
-La HEdS-FR émet des directives à l’intention des étudiants et étudiantes
-concernant la conduite à adopter en cas d’exposition à des situations à
-risques lors des périodes de formation pratique.
 
 11
 
@@ -527,6 +532,11 @@ Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
 
 821.12.41
 
+Art. 38
+Situations à risques
+La HEdS-FR émet des directives à l’intention des étudiants et étudiantes
+concernant la conduite à adopter en cas d’exposition à des situations à
+risques lors des périodes de formation pratique.
 CHAPITRE 7
 Statut des étudiants et étudiantes
 Art. 39
@@ -556,24 +566,21 @@ et étudiantes peuvent demander à participer à des échanges internationaux.
 2 Un soutien financier et logistique peut être accordé aux étudiants et
 étudiantes qui désirent effectuer une partie de leurs études à l’étranger,
 auprès d’une institution de formation partenaire.
-Art. 44
 
-Frais d’études
-
-1 Une taxe de cours est perçue, dont le montant est fixé par le Conseil
-
-d’Etat sur la base du montant arrêté par le comité stratégique de la HESS2.
-2 Elle est facturée en deux tranches, au début de chaque semestre
-académique.
-3 Le montant n’est pas remboursé en cas d’interruption des études.
 12
 
 Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
 
 821.12.41
 
+Art. 44
+Frais d’études
+1 Une taxe de cours est perçue, dont le montant est fixé par le Conseil
+d’Etat sur la base du montant arrêté par le comité stratégique de la HESS2.
+2 Elle est facturée en deux tranches, au début de chaque semestre
+académique.
+3 Le montant n’est pas remboursé en cas d’interruption des études.
 4 D’autres taxes ou émoluments, dont le montant est fixé par le Conseil
-
 d’Etat, peuvent être perçus.
 Art. 45
 Frais de logement, de repas ou de déplacements
@@ -602,13 +609,6 @@ travaux cliniques et pratiques ainsi que celui des périodes de formation
 pratique est passible des sanctions disciplinaires suivantes, prononcées par
 le directeur ou la directrice de la HEdS-FR :
 a) l’avertissement ;
-b) la suspension d’une période d’enseignement ou d’un module de
-formation ;
-c) l’exclusion d’une période d’enseignement, d’un module de formation,
-d’une séance d’évaluation ou d’examen ou d’une période de formation
-pratique ;
-d) le blâme ;
-e) l’exclusion de la HEdS-FR.
 
 13
 
@@ -616,9 +616,14 @@ Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
 
 821.12.41
 
-2
-
-Avant le prononcé d’une sanction, l’étudiant ou l'étudiante doit être
+b) la suspension d’une période d’enseignement ou d’un module de
+formation ;
+c) l’exclusion d’une période d’enseignement, d’un module de formation,
+d’une séance d’évaluation ou d’examen ou d’une période de formation
+pratique ;
+d) le blâme ;
+e) l’exclusion de la HEdS-FR.
+2 Avant le prononcé d’une sanction, l’étudiant ou l'étudiante doit être
 entendu-e.
 3 La décision est communiquée par écrit.
 Art. 49
@@ -647,7 +652,15 @@ s’accompagne, le cas échéant, d’une procuration et des pièces nécessaire
 son instruction.
 3 L’autorité de réclamation mène la procédure avec célérité. Elle peut
 entendre oralement la personne concernée, si les circonstances le justifient.
+
+14
+
+Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
+
+821.12.41
+
 4 La décision sur réclamation est rendue par écrit et est motivée. Lorsqu’elle
+
 donne entièrement satisfaction à l’auteur-e de la réclamation, l’autorité de
 réclamation peut, si aucune partie ne l’exige, renoncer à la motivation ou ne
 donner les motifs qu’oralement.
@@ -655,14 +668,7 @@ Art. 52
 Recours
 1 Les décisions prises sur réclamation peuvent faire l’objet d’un recours
 auprès de la Direction de l’instruction publique, de la culture et du sport.
-14
-
-Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
-
-821.12.41
-
 2 Le recours doit être déposé dans un délai de trente jours dès réception de la
-
 décision sur réclamation. Il s’exerce au moyen d’un acte écrit, motivé, daté et
 signé par la personne candidate ou par l’étudiant ou l'étudiante, voire par leur
 mandataire, et s’accompagne, le cas échéant, d’une procuration et des pièces
@@ -692,6 +698,13 @@ motivée.
 LEPS, les dépenses occasionnées spécialement par l’instruction de la plainte,
 notamment les frais causés par l’administration de preuves, les indemnités de
 déplacements et les honoraires de tiers.
+
+15
+
+Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
+
+821.12.41
+
 CHAPITRE 10
 Dispositions finales
 Art. 54
@@ -699,12 +712,6 @@ Abrogations
 Sont abrogés :
 a) le règlement du 11 janvier 1983 concernant l’école d’infirmières et
 d’infirmiers en soins généraux (RSF 821.12.41) ;
-15
-
-Haute Ecole de santé, formation initiale d'infirmier et d'infirmière – O
-
-821.12.41
-
 b) le règlement du 11 janvier 1983 concernant l’école d’infirmières et
 d’infirmiers assistants (RSF 821.12.42) ;
 c) le règlement du 11 janvier 1983 concernant l’école d’infirmières et

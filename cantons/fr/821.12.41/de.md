@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.41"
 title: "Verordnung über die Ausbildung zur Pflegefachfrau FH/ zum Pflegefachmann FH an der Hochschule für Gesundheit Freiburg"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/20609/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/20611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4719"
 format: "pdf"
 ---
@@ -129,10 +129,13 @@ Art. 8
 Lehrplan
 
 1 Die Ausbildung wird nach dem Rahmenlehrplan des Studiengangs erteilt.
-2 Sie erfolgt nach einem Modulsystem mit der Anrechnung von ECTSPunkten (European Credit Transfer System).
-3 Sie gliedert sich in Bereiche, denen Module zugeordnet sind; es gibt
+2 Sie erfolgt nach einem Modulsystem mit der Anrechnung von ECTS-
+
+Punkten (European Credit Transfer System).
+Sie gliedert sich in Bereiche, denen Module zugeordnet sind; es gibt
 Pflicht-, Wahlpflicht- und Wahlmodule.
 4 Die Studentin oder der Student muss zudem eine Diplomarbeit erstellen.
+3
 
 3
 
@@ -182,9 +185,9 @@ Studiengängen und Ausbildungsmodi FH-GS kommen zur Anwendung.
 Studienorganisation
 Art. 12
 Studienjahr
-1 Das Studienjahr beginnt in der Kalenderwoche 43.
+1 Der Beginn des Studienjahrs wird auf den Beginn der 38. Woche des
+Kalenderjahrs festgesetzt.
 2 Es dauert insgesamt 39 Wochen, die wie folgt aufgeteilt sind:
-
 4
 
 Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
@@ -201,11 +204,8 @@ darunter fallen insbesondere Validierung, Zusatzarbeit, persönliche
 Arbeit und Arbeit an einem Berufsprojekt.
 
 Art. 13
-
 Ausbildungsbereiche
-
 1 Die Ausbildung gliedert sich in folgende Bereiche:
-
 I.
 Berufliche Intervention
 II.
@@ -314,8 +314,11 @@ Praktikumsphasen und für die Diplomarbeit wird in einer spezifischen
 Dokumentation für die Studierenden und die praktischen Ausbildungsorte
 ausgeführt.
 Art. 21
+
 Verteilung der Anrechnungspunkte
+
 1 ECTS-Punkte können wie folgt erworben werden:
+
 – Bereich I
 53 ECTS-Punkte
 – Bereich II
@@ -436,14 +439,18 @@ Zyklus gewährt wird, hinzugerechnet.
 4 In jedem Fall gilt, dass die im zweiten Zyklus erworbenen ECTS-Punkte
 gültig bleiben.
 Art. 29
+
 Diplomarbeit
-1 Die Studierenden müssen eine Diplomarbeit erstellen. Sie stellt einen
-ersten Schritt in die Forschung dar und unterstützt die Entwicklung der
-beruflichen Kompetenzen der Studierenden.
-2 Die Diplomarbeit entspricht 18 ECTS-Punkten im Bereich VII.
-3 Die Diplomarbeit besteht aus einem schriftlichen Bericht und einer
+
+1 Um das Diplom zu erlangen, müssen die Studierenden erfolgreich eine
+
+Diplomarbeit verfassen und verteidigen.
+2 Die Diplomarbeit und ihre Verteidigung entsprechen 18 ECTS-Punkten.
+3
+
+Die Diplomarbeit besteht aus einem schriftlichen Bericht und einer
 mündlichen Verteidigung vor einer Prüfungskommission, die sich aus
-mindestens zwei Personen zusammensetzt, wovon eine an der HfG-FR
+mindestens drei Personen zusammensetzt, wovon eine an der HfG-FR
 unterrichtet.
 
 9
@@ -452,6 +459,16 @@ Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
 
 821.12.41
 
+4
+
+Die Verteidigung gilt als Diplomprüfung. Mit ihr müssen die
+Studierenden den Nachweis erbringen, dass sie die erforderlichen
+beruflichen Fähigkeiten erworben haben, um ihren Beruf auszuüben.
+5 Die Diplomrichtlinien vom 10. März 2006 für die Bereiche Gesundheit
+und Soziale Arbeit der HES-SO und die Evaluationsmodalitäten vom 27.
+März 2006 für Diplomarbeit und Verteidigung des Studiengangs
+Pflegefachfrau und Pflegefachmann FH legen die Bedingungen für die
+Diplomarbeit fest.
 Art. 30
 Misserfolg bei der Diplomarbeit – Wiederholung
 1 Haben Studierende die Note «F» erzielt, können sie nur einmal
@@ -468,20 +485,31 @@ Erstgutachter der Diplomarbeit festgelegt wird.
 Fall ist Artikel 30 anwendbar.
 Art. 32
 Diplom
-1 Zur Erlangung des Diploms müssen die 240 ECTS-Punkte erworben
+Zur Erlangung des Diploms müssen die 240 ECTS-Punkte erworben
 worden sein, die inklusive Diplomarbeit für jeden Ausbildungsbereich
 festgelegt wurden.
 2 Das Diplom trägt die Unterschriften der Direktorin oder des Direktors der
 HfG-FR und der Direktorin oder des Direktors für Erziehung, Kultur und
 Sport.
+1
+
 Art. 33
+
 Ausschluss vom Studiengang
+
 1 Definitiv vom Studiengang ausgeschlossen wird, wer:
+
 a) die ECTS-Punkte des ersten Zyklus nicht in der erteilten Frist erlangt
 hat, oder
 b) die ECTS-Punkte, die für die Erlangung des Diploms erforderlich sind,
 nicht in der erteilten Frist erworben hat, oder
 c) zweimal nacheinander ungenügend war:
+10
+
+Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
+
+821.12.41
+
 – bei einer praktischen Ausbildungsphase;
 – bei der Diplomarbeit, oder
 d) endgültig nicht mehr als einen Sechstel der ECTS-Punkte erlangt hat.
@@ -489,13 +517,6 @@ d) endgültig nicht mehr als einen Sechstel der ECTS-Punkte erlangt hat.
 3 Der Ausschlussentscheid wird von der Direktorin oder dem Direktor der
 HfG-FR auf Empfehlung der oder des Studiengangsverantwortlichen
 getroffen.
-
-10
-
-Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
-
-821.12.41
-
 6. KAPITEL
 Gesundheitsschutz
 Art. 34
@@ -526,18 +547,17 @@ dass die Studierenden alle üblichen prophylaktischen Massnahmen
 getroffen haben, die vor Ort zu beachtenden Präventionsmassnahmen
 kennen und über einen ausreichenden Versicherungsschutz gegen das
 Krankheits- und Unfallrisiko im Ausland verfügen.
-Art. 38
-Risikosituationen
-La HfG-FR erlässt Verhaltensrichtlinien, die die Studierenden beachten
-müssen, wenn sie in den praktischen Ausbildungsphasen Risikosituationen
-ausgesetzt sind.
-
 11
 
 Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
 
 821.12.41
 
+Art. 38
+Risikosituationen
+La HfG-FR erlässt Verhaltensrichtlinien, die die Studierenden beachten
+müssen, wenn sie in den praktischen Ausbildungsphasen Risikosituationen
+ausgesetzt sind.
 7. KAPITEL
 Stellung der Studierenden
 Art. 39
@@ -580,6 +600,13 @@ Austauschen ersuchen.
 Studierende, die einen Teil ihres Studiums an einer
 Partnerausbildungsstätte im Ausland absolvieren wollen, können finanziell
 und logistisch unterstützt werden.
+
+12
+
+Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
+
+821.12.41
+
 Art. 44
 Studiengebühr
 1 Es wird eine Studiengebühr erhoben. Der Staatsrat legt deren Höhe
@@ -587,16 +614,9 @@ aufgrund der Gebühr fest, die der Strategische Ausschuss der FH-GS
 beschlossen hat.
 2 Sie wird in zwei Teilen in Rechnung gestellt, je eine Hälfte zu Beginn
 eines Semesters.
-12
-
-Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
-
-821.12.41
-
 3 Die Gebühr wird bei einem Studienunterbruch nicht zurückerstattet.
 4 Es können weitere Taxen und Gebühren erhoben werden. Ihre Höhe legt
 der Staatsrat fest.
-
 Art. 45
 Übernachtungs-, Verpflegungs- und Reisekosten
 Die Übernachtungs-, Verpflegungs- und Reisekosten tragen die
@@ -616,7 +636,7 @@ Schadendeckung im Ausland abgeschlossen haben.
 Disziplinarmassnahmen
 Art. 48
 Verletzung der normativen Bestimmungen
-1 Studierende, die die normativen Bestimmungen verletzen, längere
+Studierende, die die normativen Bestimmungen verletzen, längere
 unentschuldigte Absenzen aufweisen oder mit ihrem Verhalten den
 ordentlichen Betrieb der Unterrichtsphasen, der Ausbildungsmodule, der
 klinischen und praktischen Arbeit oder der praktischen Ausbildungsphasen
@@ -625,11 +645,7 @@ der Direktorin oder dem Direktor der HfG-FR beschlossen wird:
 a) Verwarnung;
 b) vorübergehender Ausschluss von einer Unterrichtsphase oder einem
 Ausbildungsmodul;
-c) Ausschluss von einer Unterrichtsphase, von einem Ausbildungsmodul,
-einer Evaluations- oder Prüfungsveranstaltung oder einer praktischen
-Ausbildungsphase;
-d) Verweis;
-e) Ausschluss von der HfG-FR.
+1
 
 13
 
@@ -637,9 +653,12 @@ Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
 
 821.12.41
 
-2
-
-Bevor eine Strafe ausgesprochen wird, muss die Studentin oder der
+c) Ausschluss von einer Unterrichtsphase, von einem Ausbildungsmodul,
+einer Evaluations- oder Prüfungsveranstaltung oder einer praktischen
+Ausbildungsphase;
+d) Verweis;
+e) Ausschluss von der HfG-FR.
+2 Bevor eine Strafe ausgesprochen wird, muss die Studentin oder der
 Student angehört werden.
 3 Der Entscheid wird schriftlich mitgeteilt.
 Art. 49
@@ -671,15 +690,14 @@ kann die betroffene Person anhören, wenn dies von den Umständen her
 gerechtfertigt ist.
 4 Der Einspracheentscheid erfolgt schriftlich und begründet. Entspricht er
 voll und ganz den Anträgen der einsprechenden Person, so kann die
-Einsprachebehörde auf die Begründung verzichten, wenn sie von keiner
-Partei verlangt wird, oder sie kann den Entscheid nur mündlich begründen.
-
 14
 
 Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
 
 821.12.41
 
+Einsprachebehörde auf die Begründung verzichten, wenn sie von keiner
+Partei verlangt wird, oder sie kann den Entscheid nur mündlich begründen.
 Art. 52
 Beschwerde
 1 Gegen den Einspracheentscheid kann bei der Direktion für Erziehung,
@@ -712,11 +730,6 @@ Beschwerdeentscheid erfolgt schriftlich und wird begründet.
 speziell bei der Beschwerdeinstruktion entstandenen Ausgaben, insbesondere
 den Kosten der Beweiserhebung, den Reisekostenentschädigungen und den
 Honoraren für Dritte.
-10. KAPITEL
-Schlussbestimmungen
-Art. 54
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
 
 15
 
@@ -724,6 +737,11 @@ Hochschule für Gesundheit, Ausbildung zur Pflegefachperson – V
 
 821.12.41
 
+10. KAPITEL
+Schlussbestimmungen
+Art. 54
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
 a) das
 Reglement
 vom 11.
