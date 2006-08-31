@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/120385/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/120391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 RÈGLEMENT
 d'administration de l'ordre judiciaire
 (RAOJ)
-du 7 juillet 1992 (état: 01.10.2004)
+du 7 juillet 1992 (état: 01.09.2006)
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
@@ -24,7 +24,7 @@ arrête
 
 Art. 1
 
-Champ d'application 5
+Champ d'application 5, 7
 
 1
 
@@ -61,8 +61,8 @@ f.
 les chefs des offices judiciaires et, selon les cas, les présidents des autorités dont ils dépendent.
 
 L'organisation du Tribunal cantonal, de ses sections et délégations, ainsi que les
-procédures qui régissent leur fonctionnement sont définies par le règlement organique du Tribunal cantonal A. Les principes, l'organisation et la procédure en matière d'information d'office et sur demande sont régies par le règlement de l'ordre
-judiciaire sur l'information B.
+procédures qui régissent leur fonctionnement sont définies par le règlement organique du Tribunal cantonal A. Les principes, l'organisation et la procédure en matière d'information sont régies par le règlement de l'ordre judiciaire sur
+l'information B.
 
 173.01.3
 
@@ -1134,8 +1134,8 @@ f.
 
 des employés agréés d'agents d'affaires brevetés.
 
-Il fait tenir à jour les registres prescrits par la loi sur la profession d'avocat et la
-loi sur la profession d'agent d'affaires breveté.
+Il fait tenir à jour les registres prescrits par la loi sur la profession d'avocat B et la
+loi sur la profession d'agent d'affaires breveté C.
 
 173.01.3
 Art. 69
@@ -1368,7 +1368,7 @@ Tribunal des assurances;
 les juges assesseurs et les experts du Tribunal des baux, sur proposition
 des associations suivantes : l'Association suisse des locataires-Vaud,
 l'Union syndicale vaudoise, la Chambre vaudoise immobilière et la Société vaudoise des régisseurs et courtiers en immeubles;
-les assesseurs des tribunaux d'expropriation, sur proposi-tion de l'une des
+les assesseurs des tribunaux d'expropriation, sur proposition de l'une des
 associations professionnelles suivantes : l'Association des notaires vaudois, la Société vaudoise des ingénieurs-géomètres et du génie rural, la
 Société vaudoise des ingénieurs et architectes;
 les juges assesseurs des tribunaux de prud'hommes, sur proposition des
