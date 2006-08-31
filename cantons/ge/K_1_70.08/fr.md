@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/173065/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/173066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -175,9 +175,9 @@ au service cantonal de protection de l'air les bilans de la mise en oeuvre des m
 4 Le service cantonal de protection de l'air prépare à l'intention du Conseil d'Etat :
 a) chaque année, un bilan de la mise en oeuvre du plan de mesures;
 b) tous les quatre ans, une version actualisée du plan de mesures.
-Art. 22 Plan de communication
-Le service Environnement-Info élabore et exécute un plan de communication relatif aux mesures prévues par le plan de mesures, à leur exécution, ainsi qu'aux bilans de leur mise en
-oeuvre.
+Art. 22(2) Plan de communication
+Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures prévues par le plan de mesures, à leur exécution, ainsi qu'aux
+bilans de leur mise en oeuvre.
 
 Chapitre V Procédures administratives
 Section 1 Mesures administratives et sanctions
@@ -239,8 +239,11 @@ Entrée en vigueur
 01.08.2002
 
 30.05.2006
+22.08.2006
 
 30.05.2006
+01.09.2006
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
+2. n.t. : 22
