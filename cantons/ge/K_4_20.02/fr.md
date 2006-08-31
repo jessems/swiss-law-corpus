@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes, à l'ordonnance sur les stupéfiants et les substances psychotropes et à l'ordonnance sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes"
 lang: "fr"
-version: "1999-09-01"
-source: "https://www.lexfind.ch/tolv/176881/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/176882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -25,12 +25,12 @@ du 9 décembre 1996
 
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
-Art. 1 Compétence - En général
-1 Le département de l'économie et de la santé (ci-après : le département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée d'appliquer la loi fédérale
-sur les stupéfiants et les substances psychotropes, du 3 octobre 1951 (ci-après : loi fédérale), son ordonnance sur les stupéfiants et les substances psychotropes (ci-après : OStup) et
-son ordonnance sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes (ci-après : OPrec), du 29 mai 1996.
+Art. 1 Compétence – En général
+1 Le département de l'économie et de la santé (2) (ci-après : le département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée d'appliquer la loi
+fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951 (ci-après : loi fédérale), son ordonnance sur les stupéfiants et les substances psychotropes (ci-après :
+OStup) et son ordonnance sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes (ci-après : OPrec), du 29 mai 1996.
 2 Demeurent toutefois réservées la compétence du Conseil d'Etat prévue à l'article 2, ainsi que les attributions conférées au département des institutions et aux autorités judiciaires par
-la législation pénale et par la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 16 septembre 1983.
+la législation pénale et par la loi sur la santé, du 7 avril 2006.(3)
 Art. 2 Conseil d'Etat
 1 Le Conseil d'Etat délivre les autorisations, prévues aux articles 4 et 14 de la loi fédérale, aux fabriques, aux maisons de commerce, aux établissements hospitaliers et aux instituts
 scientifiques.
@@ -41,13 +41,13 @@ Art. 3 Médecin cantonal et pharmacien cantonal
 confiés (art. 33 de la loi fédérale). Il est également chargé de veiller à l'application de l'OPrec. Outre les tâches de contrôle définies à l'article 28 de l'OPrec, il délivre les autorisations
 pour le commerce des précurseurs prévues à l'article 6 de la même ordonnance.
 3 Le médecin cantonal, respectivement le pharmacien cantonal, peuvent prendre toute mesure utile selon l'article 68, alinéa 6, de l'OStup.
-Art. 4 Autorisations pour stupéfiants - Emoluments
+Art. 4 Autorisations pour stupéfiants – Emoluments
 1 Pour l'octroi des autorisations citées à l'article 2, les taxes suivantes sont perçues :
 a) pour une première autorisation, une taxe de 250 F; (1)
 b) pour son renouvellement, une taxe de 150 F; (1)
 c) pour toute modification, une taxe de 75 F. (1)
 2 L'autorisation est accordée gratuitement aux établissements publics médicaux et aux instituts scientifiques dépendant de l'université.
-Art. 5 Autorisations pour précurseurs - Emoluments
+Art. 5 Autorisations pour précurseurs – Emoluments
 1 Pour l'octroi des autorisations citées à l'article 3, les taxes suivantes sont perçues :
 a) pour une première autorisation, une taxe de 150 F; (1)
 b) pour son renouvellement, une taxe de 75 F; (1)
@@ -96,5 +96,9 @@ d'adoption vigueur
 
 Modifications :
 1. n.t. : 4/1a-c, 5/1a-c
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : 1/2
 
 28.07.1999 01.09.1999
+28.02.2006 28.02.2006
+22.08.2006 01.09.2006
