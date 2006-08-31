@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 3 05.28"
 title: "Règlement concernant les examens pour la profession de chiropraticien"
 lang: "fr"
-version: "2004-03-04"
-source: "https://www.lexfind.ch/tolv/172468/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/172471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31146"
 format: "pdf"
 ---
 
 Règlement concernant les examens pour la
 profession de chiropraticien
+(REPC)
 
 K 3 05.28
 
@@ -19,7 +20,7 @@ du 19 janvier 1977
 (Entrée en vigueur : 1 er février 1977)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 16 septembre 1983; (1)
+vu la loi sur la santé, du 7 avril 2006; (5)
 vu le règlement de la conférence des directeurs cantonaux des affaires sanitaires concernant l'examen unifié pour chiropraticien, du 19 septembre 1974,
 arrête :
 
@@ -62,7 +63,7 @@ e) une attestation certifiant qu'il a suivi le cours fédéral pour assistants, 
 2 Les inscriptions sont transmises à la commission après vérification de l'admissibilité. La commission fait savoir au secrétariat de la conférence si le candidat peut être admis aux
 examens.
 3 Le secrétariat de la conférence envoie les convocations ou informe le candidat de sa non-admissibilité aux examens.
-4 Pour accomplir, dans le canton de Genève, le stage prévu à la lettre d de l'alinéa 1, le candidat doit obtenir l'autorisation du département de l'économie et de la santé. Cette
+4 Pour accomplir, dans le canton de Genève, le stage prévu à la lettre d de l'alinéa 1, le candidat doit obtenir l'autorisation du département de l'économie et de la santé. (4) Cette
 autorisation est subordonnée aux conditions mentionnées sous lettres a à c de l'alinéa 1.
 Art. 7 Procédure et matières d'examens
 Le comité de la conférence établit sur préavis de la commission un règlement sur la procédure et les matières d'examens.
@@ -91,13 +92,12 @@ Art. 14 Actes déloyaux ou frauduleux
 Si le candidat se rend coupable, pendant les examens, d'actes déloyaux ou frauduleux, il est considéré comme ayant échoué.
 Art. 15 Attestation
 1 A la demande de la commission un certificat de capacité est délivré par le comité de la conférence aux candidats qui ont réussi leurs examens. Le certificat est signé par le président
-de la commission et par le président de la conférence.
 
+de la commission et par le président de la conférence.
 2 La remise des certificats de capacité fait l'objet d'une communication de la conférence à l'office fédéral des assurances sociales afin que le chiropraticien reçu aux examens soit inscrit
 au registre des chiropraticiens autorisés à pratiquer dans le cadre de l'assurance-maladie.
 3 Chaque candidat qui a réussi les examens reçoit, dans la quinzaine qui suit la clôture de la session, une attestation qui lui permet de demander son inscription au registre des
-chiropraticiens. Elle constitue le titre requis par le règlement d'exécution de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du
-domaine médical, du 25 juillet 2001.(3)
+chiropraticiens. Elle constitue le titre requis par le règlement sur les professions de la santé, du 22 août 2006.(5)
 
 Chapitre III Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
@@ -126,12 +126,18 @@ Entrée en vigueur
 09.11.1983
 22.12.1993
 25.02.2004
+28.02.2006
+22.08.2006
 
 01.01.1984
 01.01.1994
 04.03.2004
+28.02.2006
+01.09.2006
 
 Modifications :
 1. n.t. : 1°cons., 15/3; a. : 3°cons.
 2. n.t. : dénomination du département (6/4)
 3. n.t. : 15/3
+4. n.t. : rectification selon 7C/1, B 2 05 (6)
+5. n.t. : 1° cons., 15/3
