@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2006-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060811/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060811-it-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -3936,7 +3936,8 @@ Designazione della merce
 Stabilito dal Dipartimento federale dell’economia (cfr. art. 20 cpv. 3 e 4 LAgr).
 Nuovo testo giusta il n. I dell’O del DFE del 2 mag. 2005 (RU 2005 2143). Aggiornato
 dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge
-sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della denaturazione di cereali panificabili (RU 2006 867) e n. I dell’O del DFE del 9 giu. 2006
+sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della
+denaturazione di cereali panificabili (RU 2006 867) e n. I dell’O del DFE del 9 giu. 2006
 (RU 2006 2515).
 
 Importazione di prodotti agricoli
@@ -5185,20 +5186,22 @@ doganale
 
 Aggiornato giusta l’art. 8 dell’O dell’UFAG del 30 marzo 1999 concernente
 l’importazione di burro (RS 916.357.1), il n. II dell’O del 17 nov. 1999 (RU 1999 3628),
-il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), il n. I dell’O dell’UFAG del
+il n. I dell’O dell’UFAG del 18 set. 2000 (RU 2000 2378), i n. I dell’O dell’UFAG del
 17 ott. 2000 (RU 2000 2580), del 6 nov. 2000 (RU 2000 2926), il n. I cpv. 2 dell’O del
 10 gen. 2001 (RU 2001 299), il n. I dell’O del DFE del 18 mag. 2001 (RU 2001 1474), il
 n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell’O del 21 set. 2001
-(RU 2001 2583), il n. I dell’O dell’8 marzo 2002 (RU 2002 1482), il n. II dell’O del
+(RU 2001 2583), il n. I dell’O dell’8 mar. 2002 (RU 2002 1482), i n. II dell’O del
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
 26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all’O del 22 dic. 2004 concernente la
 modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in
 correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti
-agricoli trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), i n. I
-dell’O del UFAG del 27 set. 2005 (RU 2005 4697), dal n. II cpv. 1 dell’O del
-23 nov. 2005 (RU 2005 5539), dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
-della soppressione della denaturazione di cereali panificabili (RU 2006 867), e dal n. I
-dell'O del DFE del 10 ago. 2006 (RU 2006 3435).
+agricoli trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), il n. I
+dell’O del UFAG del 27 set. 2005 (RU 2005 4697), il n. II cpv. 1 dell’O del
+23 nov. 2005 (RU 2005 5539), il n. 5 dell’all. all’O del 1° mar. 2006 concernente la
+modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi
+nell’ambito della soppressione della denaturazione di cereali panificabili (RU 2006 867),
+il n. I dell'O del DFE del 10 ago. 2006 (RU 2006 3435) ed il n. I dell’O del UFAG del 25
+lug. 2006, in vigore dal 1° set. 2006 (RU 2006 3311).
 
 916.01
 
@@ -5815,23 +5818,21 @@ tariffa
 07.41.2
 07.41.3
 07.41.4
+07.41.5
 07.42
 07.5
 
 Burro
 Fresco, non salato
-0405.
 Altro
 ...
 ...
 ...
-Aumento temporaneo del contingente doganale
-per il 2005
+...
+Aumento temporaneo del contingente
+doganale per il 2006
 altre materie grasse del latte
-0405.
 «Contingente Fontal»
-ex 0406.
-ex
 
 Contingente
 doganale
@@ -5842,10 +5843,15 @@ doganale
 9091
 9081
 2010
+
+0405.
+
 1011
 1091
 
 1100
+
+0405.
 
 1011
 1091
@@ -5853,7 +5859,12 @@ doganale
 9051
 9059
 
-1400
+4500
+
+0405.
+ex 0406.
+ex
+
 10
 2624
 [7]
@@ -5907,7 +5918,6 @@ Altri latticini
 3010
 3090
 4010
-4021
 
 [8]
 
@@ -5934,6 +5944,7 @@ doganale
 (tonnellate)
 [1]
 
+4021
 4029
 4081
 4089
@@ -6085,12 +6096,6 @@ Patate, comprese patate da semina
 14.1.3
 14.2
 
-39
-40
-41
-
-48
-
 Aumento temporaneo del contingente doganale
 per il 200639
 Aumento temporaneo del contingente doganale
@@ -6098,10 +6103,6 @@ per il 200640
 Aumento temporaneo del contingente doganale
 per il 200641
 Prodotti a base di patate
-
-valido dall’8 marzo 2006
-valido dal 15 maggio 2006
-valido dall’11 agosto 2006
 
 0701. 1010
 9010
@@ -6131,9 +6132,19 @@ valido dall’11 agosto 2006
 9051
 2005. 2021
 2022
-2092
 
 4 000
+
+2092
+39
+40
+41
+
+48
+
+valido dall’8 marzo 2006
+valido dal 15 maggio 2006
+valido dall’11 agosto 2006
 
 5 000
 
@@ -6604,10 +6615,6 @@ Pectina, per l’amidazione, l’idrolizzazione
 la saponificazione, la standardizzazione;
 contingente doganale autonomo
 
-31
-
-Prodotti a base di frutta a granella
-
 ex
 
 Contingente
@@ -6642,18 +6649,17 @@ doganale
 ex 1302. 2019 240
 ex
 2029
-2009. 7111 3100
 
 53
 
 916.01
 
+Agricoltura
+
 Numero del
 contingente
 doganale
 [1]
-
-Agricoltura
 
 Prodotto
 
@@ -6664,6 +6670,9 @@ di tariffa
 
 [1]
 
+31
+
+Prodotti a base di frutta a granella
 (in equivalenti di frutta a granella)
 contingente doganale autonomo
 
@@ -6672,6 +6681,7 @@ doganale
 (tonnellate)
 [1]
 
+2009. 7111 3100
 7121
 7910
 8028
@@ -7101,9 +7111,10 @@ La tassa viene riscossa per ogni singolo lotto sdoganato.
 44
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5539). Aggiornato dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
-della soppressione della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006
-(RU 2006 867).
+(RU 2005 5539). Aggiornato dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la
+modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi
+nell’ambito della soppressione della denaturazione di cereali panificabili, in vigore dal
+1° apr. 2006 (RU 2006 867).
 
 58
 

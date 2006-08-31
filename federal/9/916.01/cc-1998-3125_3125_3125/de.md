@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060811/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060811-de-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -110,6 +110,11 @@ Importrichtwerte und Bandbreite
 
 Die Importrichtwerte und die Bandbreite nach Artikel 20 Absätze 3 und 4 LwG sind
 in Anhang 3 festgelegt.
+Art. 8
+
+Preis franko Schweizergrenze, unverzollt
+
+1 Der Preis franko Schweizergrenze, unverzollt, setzt sich zusammen aus:
 
 7
 8
@@ -130,13 +135,7 @@ SR 632.10 Anhang
 
 Agrareinfuhrverordnung
 
-Art. 8
-
 916.01
-
-Preis franko Schweizergrenze, unverzollt
-
-1 Der Preis franko Schweizergrenze, unverzollt, setzt sich zusammen aus:
 
 a.
 
@@ -5165,21 +5164,11 @@ Tiere der Rindergattung
 1010
 9091
 
-1 200
-
-03
-
-Tiere der Schweinegattung
-
-0103.
-
-1010
-
-100
-
 38
 
 40
+
+1 200
 
 Bereinigt gemäss Art. 8 der V des BLW vom 30. März 1999 über die Buttereinfuhr
 (SR 916.357.1), Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628), Ziff. I der V des BLW
@@ -5197,7 +5186,8 @@ EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der
 (AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Anhang
 Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
 weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
-(AS 2006 867) sowie Ziff I der V des EVD vom 10. Aug. 2006 (AS 2006 3435).
+(AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311) sowie Ziff I der
+V des EVD vom 10. Aug. 2006 (AS 2006 3435).
 
 916.01
 
@@ -5220,13 +5210,17 @@ Umfang des Zollkontingentes (Stück)
 
 [1]
 
-04
-
 [1]
 
-9110
-9210
+03
 
+Tiere der Schweinegattung
+
+0103.
+
+100
+
+04
 04.1
 04.2
 
@@ -5234,6 +5228,10 @@ Zollkontingent Nr. 04 wird wie folgt
 unterteilt:
 Tiere der Schafgattung
 Tiere der Ziegengattung
+
+1010
+9110
+9210
 
 0104.
 0104.
@@ -5323,8 +5321,6 @@ gattung
 
 770
 
-2210
-
 41
 
 916.01
@@ -5371,6 +5367,7 @@ Schafgattung
 
 42
 
+2210
 2910
 0204. 1010
 2110
@@ -5423,7 +5420,6 @@ Schafgattung
 0202. 1011
 1091
 2011
-2091
 
 20
 
@@ -5456,6 +5452,11 @@ Zollkontingentes
 
 [1]
 
+05.71
+
+05.711
+
+2091
 3011
 3091
 0204. 1010
@@ -5483,11 +5484,6 @@ Zollkontingentes
 1602. 1010
 2071
 9011
-05.71
-
-05.711
-
-05.712
 
 davon Rindfleisch der unter 05.711,
 05.712 und 05.713 folgenden Tarifnummern:
@@ -5504,12 +5500,6 @@ davon sogenanntes US-Style-Beef:
 
 2000
 [a]
-
-davon Rindfleisch der Qualität
-
-500
-
-0201. 1011
 
 700
 [b]
@@ -5539,10 +5529,14 @@ Zollkontingentes
 
 [1]
 
+05.712
+
+davon Rindfleisch der Qualität
 «high grade» in Übereinstimmung mit
 den Bestimmungen des Bundesamtes
 der folgenden Tarifnummern:
 
+0201. 1011
 1091
 2011
 2091
@@ -5555,6 +5549,7 @@ der folgenden Tarifnummern:
 3011
 3091
 
+500
 [c]
 
 0201. 2091
@@ -5589,8 +5584,6 @@ der folgenden Tarifnummern:
 06.2
 06.3
 
-06.4
-
 44
 
 [c] im Sinne einer Mindestmenge
@@ -5620,8 +5613,6 @@ Blasenschinken und Lachsschinken
 1602. 4910
 0210. 1991
 
-Übriges:
-
 4000
 [e]
 54 500
@@ -5629,8 +5620,6 @@ Blasenschinken und Lachsschinken
 
 71
 3148
-
-50 698
 
 916.01
 
@@ -5655,9 +5644,15 @@ Zollkontingentes
 
 [1]
 
+06.4
+
+Übriges:
 von Geflügel, inkl. Geflügelkonserven
 und Schlachtnebenprodukte von
 Geflügel
+
+vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
+Schlachschweine (Freizonen)
 
 0207. 1110
 1210
@@ -5702,11 +5697,9 @@ Geflügel
 1602. 4210
 4910
 
+50 698
 42 200
 [2]
-
-vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
-Schlachschweine (Freizonen)
 
 8498
 [2]
@@ -5714,13 +5707,13 @@ Schlachschweine (Freizonen)
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Richtmenge
 
-4. Marktordnung Milchprodukte
 45
 
 916.01
 
 Landwirtschaft
 
+4. Marktordnung Milchprodukte
 Nummer des
 Zollkontingentes
 
@@ -5740,13 +5733,12 @@ davon:
 0401. 0406
 [2]
 
-07.1
-
 Milch aus den Freizonen
 
 0401. 1010
 2010
 
+07.1
 07.2
 
 Milchpulver
@@ -5754,15 +5746,6 @@ Milchpulver
 07.3
 
 Verschiedene Milchprodukte
-
-0402. 2111
-2911
-0403. 1091
-9041
-9051
-9091
-0404. 9081
-0405. 2010
 
 07.4
 07.41
@@ -5776,8 +5759,9 @@ andere
 ...
 ...
 ...
+...
 Vorübergehende Erhöhung des
-Zollkontingentes für das Jahr 2005
+Zollkontingentes für das Jahr 2006
 andere Fettstoffe aus der Milch
 «Fontalkontingent»
 
@@ -5794,13 +5778,28 @@ Europäischen Gemeinschaft vom
 07.41.2
 07.41.3
 07.41.4
+07.41.5
+
+46
 
 Tarifnummer(n)
 
+Umfang des
+Zollkontingentes
+(Tonnen)
 [1]
 
 527 000
 (Liter pro Tag)
+
+0402. 2111
+2911
+0403. 1091
+9041
+9051
+9091
+0404. 9081
+0405. 2010
 
 60 000
 [3]
@@ -5817,14 +5816,14 @@ Tarifnummer(n)
 
 1100
 
-1011
+0405. 1011
 1091
 9010
 ex 0406. 9051
 ex
 9059
 
-1400
+4500
 
 0401. 3010
 3020
@@ -5840,14 +5839,6 @@ ex
 9039
 9061
 9069
-9072/
-9079
-
-46
-
-Umfang des
-Zollkontingentes
-(Tonnen)
 
 10
 2 624
@@ -5877,6 +5868,8 @@ Zollkontingentes
 (Tonnen)
 [1]
 
+9072/
+9079
 0404. 1000
 9011
 9019
@@ -5952,7 +5945,14 @@ Nahrungsmittelindustrie
 16 428
 17 307
 
+47
+
+916.01
+
+Landwirtschaft
+
 Nummer des
+Zollkontingentes
 
 Erzeugnis
 
@@ -5960,15 +5960,6 @@ Tarifnummer(n)
 
 Umfang des
 Zollkontingentes
-
-47
-
-916.01
-
-Landwirtschaft
-
-Zollkontingentes
-
 (Tonnen brutto)
 
 [1]
@@ -6058,8 +6049,6 @@ Kartoffeln, inklusive Saatkartoffeln
 14.1.1
 14.1.2
 14.1.3
-Nummer des
-Zollkontingentes
 
 39
 40
@@ -6073,7 +6062,6 @@ Vorübergehende Erhöhung
 des Zollkontingentes für 200640
 Vorübergehende Erhöhung
 des Zollkontingentes für 200641
-Erzeugnis
 
 gültig ab 8. März 2006
 gültig ab 15. Mai 2006
@@ -6093,18 +6081,25 @@ gültig ab 11. August 2006
 
 12 500
 
-Tarifnummer(n)
-
 5 000
-
-Umfang des
-Zollkontingentes
 
 916.01
 
 Agrareinfuhrverordnung
 
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
 (Tonnen)
+
+[1]
+
 [1]
 
 [1]
@@ -6133,8 +6128,6 @@ Kartoffelprodukte
 2093
 9021
 9051
-
-[1]
 
 4 000
 
@@ -6183,8 +6176,6 @@ Zollkontingentes
 1070
 1071
 9010
-9011
-9020
 
 166 076
 [2]
@@ -6210,6 +6201,8 @@ Zollkontingentes
 
 [1]
 
+9011
+9020
 9021
 9090
 0704. 1010
@@ -6262,8 +6255,6 @@ Zollkontingentes
 2911
 2920
 2921
-2930
-2931
 
 50
 
@@ -6286,6 +6277,8 @@ Zollkontingentes
 
 [1]
 
+2930
+2931
 2940
 2941
 2950
@@ -6338,8 +6331,6 @@ ex
 2098
 9080
 9081
-0709. 1010
-1011
 
 51
 
@@ -6362,6 +6353,8 @@ Zollkontingentes
 
 [1]
 
+0709. 1010
+1011
 2010
 2011
 2090
@@ -6422,14 +6415,13 @@ Tiefkühlgemüse
 
 4500
 
-10. Marktordnung Obst
-
 52
 
 916.01
 
 Agrareinfuhrverordnung
 
+10. Marktordnung Obst
 Nummer des
 Zollkontingentes
 
@@ -6537,22 +6529,21 @@ Zollkontingentes
 
 Obst zu Most- und Brennzwecken
 
-0808. 1011
-ex
-2011
-
-172
-
 21
 
 Erzeugnisse aus Kernobst
 (in Kernobstäquivalenten)
 
+ex
+
+0808. 1011
+2011
+
+172
+
 2009. 7111
 7121
 7910
-8028
-8031
 
 244
 
@@ -6581,6 +6572,8 @@ Zollkontingentes
 
 [1]
 
+8028
+8031
 8041
 9011
 9031
@@ -6664,8 +6657,6 @@ Brotgetreide
 1001. 9032
 1002. 0032
 1007. 0021
-1008. 1021
-2021
 
 916.01
 
@@ -6683,6 +6674,8 @@ Zollkontingentes
 (Tonnen)
 [1]
 
+1008. 1021
+2021
 9022
 9051
 28
@@ -6743,14 +6736,13 @@ Wein
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-14. Zubereitungen der für die Tierfütterung verwendeten Art
-
 55
 
 916.01
 
 Landwirtschaft
 
+14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
 Zollkontingentes
 
