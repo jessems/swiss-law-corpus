@@ -1,0 +1,400 @@
+---
+jurisdiction: "GE"
+number: "K 1 03.04"
+title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
+lang: "fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/178772/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
+format: "pdf"
+---
+
+Règlement fixant les émoluments perçus par le
+département de l'économie et de la santé et ses
+services
+
+K 1 03.04
+
+Tableau historique
+du 22 août 2006
+(Entrée en vigueur : 1 er septembre 2006)
+
+Le CONSEIL D'ETAT de la République et canton de Genève
+arrête :
+
+Chapitre I Autorités compétentes et montants des émoluments
+Art. 1 Direction générale de la santé
+Le département de l'économie et de la santé, soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
+a)
+autorisation de pratiquer une profession de la santé :
+1°
+
+900 F
+profession médicale, à l'exception des pharmaciens
+
+2°
+500 F
+autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens et des préparateurs en pharmacie
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+3°
+100 F
+modification d'un arrêté (à l'exception des modifications relatives à l'état-civil, qui sont gratuites)
+b)
+autorisation d'exploiter une institution de santé :
+1°
+1 500 F
+toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'opticien et laboratoires d'analyses médicales
+2°
+
+500 F
+organisation d'aide et de soins à domicile
+
+3°
+150 à
+400 F
+modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
+c)
+procréation médicalement assistée :
+1°
+
+pour la délivrance de l'autorisation de pratiquer la procréation médicalement assistée ou de conserver des gamètes ou des ovules imprégnés ou de pratiquer la cession
+de sperme, au sens de l'article 3 du règlement d'application de la loi fédérale sur la procréation médicalement assistée (ci-après : le règlement)
+
+400 F
+
+2°
+400 F
+pour la délivrance de l'autorisation d'exploiter un laboratoire au sens de l'article 5 du règlement précité
+3°
+200 F
+pour la modification de l'autorisation délivrée au laboratoire précité
+d)
+
+100 à
+1 500 F
+autorisations diverses en fonction du temps consacré
+
+e)
+dépôt de dossiers de patients auprès du médecin cantonal :
+1° dossiers en ordre
+2° dossiers en désordre ou en vrac
+
+500 F
+2 000 F
+
+Les dossiers sont envoyés, à la demande des patients, aux nouveaux professionnels de la santé désignés par eux, en courrier recommandé et contre remboursement
+selon le tarif postal effectif.
+f) inspections de tout lieu de pratique :
+par heure d'inspection et par inspecteur
+
+250 F
+
+Les frais découlant de l'inspection menée par un expert seront directement facturés aux intéressés.
+g)
+inspections d'ambulances :
+250 F
+par heure d'inspection et par inspecteur
+Les frais découlant de l'inspection menée par un expert seront directement facturés aux intéressés.
+h)
+10 F
+authentification d'un certificat international de vaccination, certificat sanitaire
+i)
+150 F
+pièces délivrées en vertu des dispositions légales tant fédérales que cantonales sur l'exhumation et le transport des cadavres
+j)
+
+autorisation pour accomplir dans le canton de Genève un stage de chiropraticien (article 6, alinéa 1, lettre d, et alinéa 4 du règlement concernant les examens pour la
+profession de chiropraticien)
+
+300 F
+
+k)
+400 F
+attestation pour l'exercice d'une pratique complémentaire
+
+l)
+10 F
+carnet à souches d'ordonnances pour stupéfiants (par série de 5 pièces à la fois), le carnet
+m)
+émoluments divers :
+1°
+
+30 F
+attestations diverses, par document
+
+2°
+copie de documents :
+2F
+– par photocopie de page ou fraction de page
+– à partir de la 11 e page, par page
+3°
+
+1F
+30 F
+
+taxe d'urgence
+4°
+taxes administratives pour frais de rappel :
+– 1er rappel
+– 2e rappel
+
+15 F
+25 F
+
+Art. 2 Service du pharmacien cantonal
+1 Le département de l'économie et de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
+a)
+autorisation de pratiquer une profession de la santé :
+1°
+
+900 F
+pharmacien
+
+2°
+500 F
+assistant-pharmacien, droguiste, opticien, préparateur en pharmacie
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+3°
+100 F
+modification d'un arrêté (à l'exception des modifications relatives à l'état-civil, qui sont gratuites)
+b)
+autorisation d'exploiter une institution de santé :
+1°
+1 500 F
+pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales
+2°
+150 à
+400 F
+modification de l'autorisation d'exploiter précitée (selon nature de la modification)
+c)
+médicaments, sang et produits sanguins :
+1°
+
+pour la délivrance de l'autorisation de fabriquer ou de vendre par correspondance des médicaments et de stocker du sang et des produits sanguins selon le règlement
+sur les produits thérapeutiques du 22 août 2006
+
+200 F
+
+2°
+100 F
+pour le renouvellement ou la modification de l'autorisation précitée
+d)
+assistance pharmaceutique dans un établissement médical ou médico-social :
+1°
+300 F
+pour la délivrance de l'autorisation d'assistance pharmaceutique
+2°
+
+100 F
+pour la modification de l'autorisation précitée
+
+e)
+autorisation pour une pharmacie, un établissement médical ou médico-social, de pratiquer des analyses médicales :
+1°
+
+300 F
+délivrance de l'autorisation
+
+2°
+
+100 F
+pour la modification de l'autorisation précitée
+
+f)
+spécialités de comptoir :
+1°
+100 F
+pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant un principe actif
+2°
+150 F
+pour la délivrance de l'autorisation de mettre dans le commerce des spécialités de comptoir contenant plusieurs principes actifs
+3°
+75 F
+pour le renouvellement ou la modification des autorisations précitées
+g)
+inspection déléguée, selon l'article 60 de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000 :
+1°
+
+250 F
+par heure d'inspection et par inspecteur
+
+2°
+
+200 F
+par heure de préparation et de rédaction du rapport
+
+h)
+inspection d'ouverture, de reprise ou de transformation (pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales) :
+250 F
+par heure d'inspection et par inspecteur
+i)
+inspection effectuée en raison d'une infraction à la législation :
+
+250 F
+par heure d'inspection et par inspecteur
+j)
+100 F
+tâches administratives résultant du changement de responsable d'une pharmacie ou d'une droguerie
+k)
+émoluments divers :
+1°
+
+30 F
+attestations diverses, par document
+
+2°
+copie de documents :
+2F
+– par photocopie de page ou fraction de page
+– à partir de la 11 e page, par page
+3°
+
+1F
+30 F
+
+taxe d'urgence
+4°
+taxes administratives pour frais de rappel :
+– 1er rappel
+– 2e rappel
+
+15 F
+25 F
+
+2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
+l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
+Art. 3 Service de protection de la consommation
+1 Le département de l'économie et de la santé, soit pour lui le service de protection de la consommation, est autorisé à percevoir les émoluments suivants :
+a) contrôle officiel des denrées alimentaires et des objets usuels :
+1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse (ci-après : ACCS); des émoluments
+administratifs sont perçus selon le barème horaire (lettre f)
+b) inspection des animaux avant et après l'abattage (ces tarifs peuvent être réduits selon le nombre et la fréquence de ces abattages de manière à correspondre aux coûts
+effectifs du contrôle) :
+1° taxe de base perçue par établissement visité
+
+20
+F
+
+2° taxe additionnelle perçue par bovin ou cheval inspecté
+12
+F
+3° taxe additionnelle perçue par animal inspecté (veau, mouton, chèvre, porc, gibier d'élevage à onglons)
+8F
+4° taxe additionnelle perçue par animal abattu (volaille domestique, lapin domestique, gibier à plumes ou lièvre)
+0,20
+F
+5° recherche de trichinelles
+
+34
+F
+
+c) délivrance, effectuée à la demande de tiers, de certificats pour exportation ou de certificats sanitaires :
+1° première demande avec examen de composition
+
+100
+F
+
+2° renouvellement de certificat, attestation ou légalisation
+60
+F
+3° émolument supplémentaire pour urgence, par document attestation, légalisation
+30
+F
+4° examen de composition complexe ou documents particuliers nécessitant un long travail de recherche : selon le barème horaire (lettre f)
+d) abattoirs :
+1° l'approbation des plans des petits abattoirs est soumise à un émolument fixé en fonction du temps consacré
+2° l'autorisation d'exploitation des abattoirs est soumise à un émolument fixé en fonction du temps consacré au contrôle de la conformité de l'installation aux plans approuvés
+e) analyses et expertises effectuées à la demande de tiers :
+1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'ACCS pour le contrôle officiel et le barème horaire (lettre f)
+2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux analyses et
+expertises
+f) prestations et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par l'ACCS (lettre a), ou
+effectués à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire au déplacement, est facturé selon le barème horaire suivant :
+1° intervention du chimiste cantonal, de son adjoint ou du vétérinaire désigné
+180
+F
+2° intervention d'un chef de section ou d'un vétérinaire
+
+140
+F
+
+3° intervention d'un chimiste
+
+120
+F
+
+4° intervention d'un inspecteur ou d'un contrôleur
+
+95
+F
+
+5° intervention d'un technicien ou d'un laborant
+
+80
+F
+
+6° travaux de secrétariat
+
+80
+F
+
+g) inspections qui ont donné lieu à contestation :
+
+250
+F
+
+(une remise allant jusqu'à 50 % peut être consentie pour des établissements de très petite importance ou en cas d'inspections partielles)
+h) émoluments divers :
+1° attestations diverses (autres que certificats), par document
+30
+F
+2° copie de documents :
+– par photocopie de page ou fraction de page
+
+2F
+
+– à partir de la 11 e page, par page
+
+1F
+
+3° taxe d'urgence
+
+30
+F
+
+4° taxes administratives pour frais de rappel :
+– 1er rappel
+
+15
+F
+
+– 2e rappel
+
+25
+F
+
+2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers (alinéa 1, lettres d, e et f).
+Art. 4 Autres émoluments
+Sont réservés les émoluments que le département de l'économie et de la santé peut percevoir en exécution d'autres législations cantonales.
+
+Chapitre II Dispositions finales
+Art. 5 Clause abrogatoire
+Le règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services, du 18 décembre 1991, est abrogé.
+Art. 6 Entrée en vigueur
+Le présent règlement entre en vigueur le 1 er septembre 2006.
+
+RSG
+
+Intitulé
+
+K 1 03.04
+
+R fixant les émoluments perçus par le département de l'économie et de la santé et ses services
+
+Modification : néant
+
+Date d'adoption
+22.08.2006
+
+Entrée en vigueur
+01.09.2006
