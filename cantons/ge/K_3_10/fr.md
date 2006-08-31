@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10"
 title: "Loi sur le contrôle des entreprises consacrant leurs activités à l'esthétique corporelle"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/173428/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/173429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31238"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ Art. 2 Epilation électrique définitive
 2 Cette autorisation est subordonnée aux conditions suivantes :
 a) être majeur, domicilié dans le canton, jouir de la plénitude de ses droits civils;
 b) avoir subi avec succès un examen théorique et pratique sur les connaissances nécessaires à l'exercice de cette activité, devant un jury d'examen désigné par le département
-de l'économie et de la santé (ci-après : le département);
+de l'économie et de la santé(4) (ci-après : le département);
 c) présenter un extrait du casier judiciaire central datant de moins de 6 mois;
 d) présenter un certificat médical datant de moins d'un mois, établi par un médecin inscrit au registre de sa profession ou des établissements publics médicaux et attestant que le
 candidat n'est pas atteint dans sa santé mentale ou physique de façon incompatible avec la pratique de cette activité;
@@ -64,18 +64,8 @@ Art. 6 En particulier
 Il est interdit de pratiquer dans lesdites entreprises les activités énoncées aux lettres a et b, ainsi que toutes activités similaires ou analogues :
 a) tous traitements ou cures amaigrissantes;
 b) le traitement des verrues de tout type et des grains de beauté.
-Art. 7 Agents thérapeutiques et produits analogues
-1 Les entreprises auxquelles s'appliquent la présente loi ne peuvent ni vendre, ni mettre gratuitement à la disposition de leur clientèle (échantillons inclus) les produits dont la vente
-connaît des restrictions au titre de la législation sanitaire, tels que :
-a) agents thérapeutiques au sens de la convention intercantonale sur le contrôle des médicaments, du 3 juin 1971;
-b) (1)
-c) appareils médicaux désignés par le règlement fixant la liste des appareils médicaux, ne pouvant être vendus au public que par certains commerces spécialisés, du 25
-novembre 1960;
-d) sérums et produits bactériothérapiques soumis au règlement concernant la vente et la distribution des sérums et autres produits bactériothérapiques, du 19 janvier 1977.
-Législations réservées
-
-2 Sont expressément réservées les dispositions d'exécution tant fédérales que cantonales relatives au travail dans l'industrie, l'artisanat et le commerce, au commerce des denrées
-alimentaires et de divers objets usuels et du commerce des toxiques.
+Art. 7 (5) Médicaments
+Les entreprises auxquelles s'applique la présente loi ne peuvent pas remettre des médicaments dont la remise est réservée aux pharmacies et aux drogueries.
 Art. 8 Contrôle
 Les organes chargés par le Conseil d'Etat de l'exécution de la présente loi sont expressément habilités à inspecter les entreprises mentionnées à l'article 1. Ils exercent les contrôles,
 entreprennent ou ordonnent les enquêtes qu'ils jugent nécessaires en rapport avec les :
@@ -117,12 +107,18 @@ Entrée en vigueur
 12.02.1987
 28.04.1994
 11.06.1999
+28.02.2006
+07.04.2006
 
 11.04.1987
 25.06.1994
 01.01.2000
+28.02.2006
+01.09.2006
 
 Modifications :
 1. a. : 7/1b
 2. n.t. : dénomination du département (2/2b)
 3. n. : 3/4; a. : 10
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
+5. n.t. : 7
