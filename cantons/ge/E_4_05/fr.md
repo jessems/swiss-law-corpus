@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 05"
 title: "Loi pénale genevoise"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/174345/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/174346/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31323"
 format: "pdf"
 ---
@@ -204,7 +204,7 @@ l'aérodrome;
 16° ceux qui ont contrevenu aux lois et règlements sur les boucheries et les triperies;
 17° ceux qui ont contrevenu aux lois et règlements sur la vente et la fonte des matières d'or et d'argent;
 18° ceux qui ont contrevenu aux lois et règlements sur la vente, le transport, la manipulation et la détention des poudres et munitions, ainsi que sur l'emploi des armes à feu;
-19° ceux qui ont contrevenu aux lois et règlements sur l'exercice des professions médicales et auxiliaires, ainsi que sur la vente des drogues et médicaments;
+19° ceux qui ont contrevenu aux lois et règlements sur la santé; (23)
 20° (14)
 21° ceux qui, volontairement ou par imprudence, ont jeté contre une personne des immondices, un objet ou un liquide quelconque de nature à l'incommoder ou à la souiller, sans
 préjudice des peines prévues par le code pénal en cas de blessures, maladie ou mort;
@@ -212,7 +212,7 @@ préjudice des peines prévues par le code pénal en cas de blessures, maladie o
 des liquides sales ou nuisibles;
 23° ceux qui, sans être provoqués, ont proféré, dans des lieux ou réunions publics, des injures autres que celles qui sont prévues à l'article 177 du code pénal;
 24° ceux qui ont proféré contre une ou plusieurs personnes des menaces autres que celles qui sont prévues à l'article 180 du code pénal;
-25° ceux qui ont contrevenu aux lois et règlements concernant les épidémies ou les personnes atteintes de maladies mentales ou dangereuses;
+25° ceux qui ont contrevenu aux lois et règlements concernant les épidémies ou concernant la privation de liberté à des fins d'assistance; (24)
 26° ceux qui ont contrevenu aux lois et règlements concernant l'hygiène et la santé publiques;
 27° ceux qui, sans motif légitime, ont excité ou n'ont pas retenu leurs chiens lorsqu'ils attaquent, poursuivent ou effraient les passants, lors même qu'il n'en résulte aucun mal ni
 dommage;
@@ -265,8 +265,8 @@ Art. 39 Autres dispositions applicables
 2 Le renvoi par ces dispositions au code pénal genevois est remplacé par le renvoi aux dispositions correspondantes de la présente loi ou du code pénal.
 Art. 40(4) Clause abrogatoire
 1 Sont abrogées les lois suivantes :
-a) loi sur la peine conditionnelle, du 24 juin 1931;
 
+a) loi sur la peine conditionnelle, du 24 juin 1931;
 b) loi sur la morale publique, du 30 mai 1925;
 c) loi sur le casier judiciaire, de 17 mars 1900;
 d) loi sur l'internement dans une maison de travail, du 28 septembre 1898;
@@ -331,6 +331,8 @@ Entrée en vigueur
 16.12.1999
 26.04.2002
 28.10.2004
+07.04.2006
+07.04.2006
 
 30.01.1982
 28.08.1982
@@ -348,6 +350,8 @@ Entrée en vigueur
 10.02.2000
 01.06.2002
 01.01.2005
+01.09.2006
+01.09.2006
 
 Modifications :
 1. a. : 37/1 44°
@@ -374,5 +378,5 @@ a. : chap. VII du titre I, 19
 20. a. : 37/1 10°
 21. n.t. : 37/1 39°bis
 22. n. : 37/1 54°
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+23. n.t. : 37/1 19°
+24. n.t. : 37/1 25°
