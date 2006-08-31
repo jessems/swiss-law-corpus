@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.11"
 title: "Loi sur les écoles moyennes"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/45382/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/45384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8461"
 format: "pdf"
 ---
@@ -34,17 +34,9 @@ commerce et
 Ecole de culture
 générale
 
-Art. 32) 1 L'Etat entretient le Lycée et l'Ecole supérieure de commerce à
-Porrentruy, l'Ecole supérieure de commerce et l'Ecole de culture générale à
-Delémont.
-2
+Art. 317) Les écoles moyennes sont regroupées au sein du Centre jurassien
+d'enseignement et de formation de la manière suivante :
 
-La suppression ou le transfert de ces établissements ne peut être décidé
-que par une loi.
-3
-
-Le Lycée cantonal et l'Ecole supérieure de commerce de Porrentruy forment
-un seul établissement.4)
 Liberté de
 conscience et de
 croyance; droits
@@ -63,9 +55,15 @@ Sens du terme
 Art. 5 Le terme de "maître" employé dans la présente loi désigne également
 l'institutrice, à moins que le contraire ne résulte du contexte.
 
+a) les écoles supérieures de commerce sont intégrées dans la division
+commerciale;
+b) l'Ecole de culture générale est intégrée dans la division santé-social-arts;
+c) le Lycée cantonal est intégré dans la division lycéenne.
+
 1
 
 412.11
+
 Art. 63)
 TITRE DEUXIEME : Du lycée
 CHAPITRE PREMIER : Dispositions générales
@@ -82,6 +80,7 @@ indépendant.
 
 Le lycée prépare ainsi en même temps ses élèves à suivre les cours de
 l'Université, de l'Ecole polytechnique et d'autres écoles supérieures.
+
 4
 
 Il doit les amener à coopérer activement à la culture humaine, dans le
@@ -107,6 +106,7 @@ que d'une préparation jugée suffisante dans ce qu'elle a d'essentiel.
 Le lycée organise au besoin dans diverses branches, à l'intention de ces
 élèves, des cours d'adaptation d'une durée d'un an au plus. Les frais de ces
 cours sont à la charge de l'Etat.
+
 3
 
 Il peut être institué au lycée, avec l'autorisation du Gouvernement, des
@@ -124,12 +124,10 @@ d'études,
 admission et
 promotion
 
-1
-Art. 10
-Le Département de l'Education7) (dénommé ci-après:
-"Département") édicte, sur préavis de la conférence des maîtres, le plan
-d'études ainsi que les directives relatives à l'admission et à la promotion des
-élèves.4)
+Art. 10 1 Le Département de la Formation, de la Culture et des Sports7)
+(dénommé ci-après: "Département") édicte, sur préavis de la conférence des
+maîtres, le plan d'études ainsi que les directives relatives à l'admission et à la
+promotion des élèves.4)
 2
 
 La commission d'école établit, après avoir entendu la conférence des
@@ -189,6 +187,7 @@ L'Etat veille à l'application de ces principes pour les élèves qui, pour des
 raisons de proximité ou d'autres raisons liées à leur projet de formation,
 fréquentent le lycée public d'un canton voisin. Le Gouvernement en fixe les
 conditions et conclut les accords nécessaires.4)
+
 Art. 163)
 Frais
 d'exploitation
@@ -221,11 +220,14 @@ et de fonctionnement.4)
 
 Le corps enseignant est rétribué conformément à la législation sur les
 traitements des membres du corps enseignant.
+
 4
 
 Les articles 8 à 18 s'appliquent par analogie aux écoles supérieures de
 commerce.2)
+
 TITRE QUATRIEME : De l'Ecole de culture générale10)
+
 Ecole de culture
 générale
 
@@ -237,7 +239,6 @@ préparer à s'engager dans les professions paramédicales, sociales,
 
 L'Etat organise l'Ecole de culture générale dans le cadre des dispositions
 intercantonales applicables aux écoles de degré diplôme.
-
 4
 
 412.11
@@ -294,11 +295,9 @@ Art. 53 à 703)
 412.11
 
 CHAPITRE III : …3)
-
 Art. 71 à 733)
 
 CHAPITRE IV : Les autorités
-
 SECTION 1 : Du Gouvernement
 Attributions
 
@@ -311,7 +310,8 @@ des maîtres habilités à enseigner dans les écoles moyennes;
 5. il est autorité de recours dans les cas expressément prévus par la
 législation scolaire ou par les dispositions du Code de procédure
 administrative11).
-SECTION 2 : Du Département de l'Education7)
+SECTION 2 : Du Département de la Formation, de la Culture et des
+Sports7)
 
 Surveillance
 
@@ -321,11 +321,14 @@ exerce la haute surveillance sur les écoles moyennes.
 
 Il est en particulier compétent :
 
-1. pour approuver la création ou la suppression de classes;
-2. pour ratifier la nomination provisoire des maîtres;2)
-3. pour édicter les plans d'études et les directives relatives à l'admission et à
-la promotion des élèves;12)
-4. pour approuver les règlements des écoles moyennes.13)
+1.
+pour approuver la création ou la suppression de classes;
+2.2) pour ratifier la nomination provisoire des maîtres;
+3.12) pour édicter les plans d'études et les directives relatives à l'admission et
+à la promotion des élèves;
+13)
+4.
+pour approuver les règlements des écoles moyennes.
 Commission
 consultative
 
@@ -382,15 +385,16 @@ réunis en conférence.
 …3)
 
 Art. 84 et 853)
+
+7
+
+412.11
+
 SECTION 5 : Du directeur
 Directeur
 
 Art. 862) 1 Le Gouvernement nomme un directeur dans chaque école
 moyenne, sur proposition de la commission et sur préavis du Département.
-
-7
-
-412.11
 2
 
 Les attributions des directeurs sont spécifiées dans un règlement.
@@ -399,7 +403,9 @@ Les attributions des directeurs sont spécifiées dans un règlement.
 
 La rémunération due au directeur est fixée par une ordonnance du
 Gouvernement.
+
 SECTION 6 : De la conférence des maîtres
+
 Conférence des
 maîtres
 
@@ -418,26 +424,27 @@ dispositions
 
 Art. 892) Les dispositions suivantes de la loi scolaire sont applicables aux
 écoles moyennes :
-− articles 127 à 134 (psychologie scolaire, orientation scolaire
+articles 127 à 134 (psychologie scolaire, orientation scolaire
 professionnelle);
-− articles 135 à 137 (service médical scolaire et service dentaire scolaire).
-CHAPITRE VI : De la promulgation de règlements
+articles 135 à 137 (service médical scolaire et service dentaire scolaire).
 
+et
+
+CHAPITRE VI : De la promulgation de règlements
 Règlement sur
 les écoles
 moyennes
 
 Art. 902) Le Gouvernement édicte un règlement sur les écoles moyennes.
+
 Art. 913)
-TITRE SIXIEME : Dispositions transitoires et finales
-Art. 91a à 933)
 
 8
 
-et
-
 412.11
 
+TITRE SIXIEME : Dispositions transitoires et finales
+Art. 91a à 933)
 Entrée en
 vigueur
 
@@ -468,62 +475,57 @@ supérieure de commerce de Delémont;
 
 5)
 6)
-7)
-
-8)
-
-9)
 
 RSJU 101
 Nouvelle teneur selon l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis
-er
-le 1 août 1991 (RSJU 410.11)
-er
-Abrogé par l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1 août
+le 1er août 1991 (RSJU 410.11)
+Abrogé par l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er août
 1991 (RSJU 410.11)
-er
-Nouvelle teneur selon le ch. I de la loi du 15 novembre 2000, en vigueur depuis le 1
+Nouvelle teneur selon le ch. I de la loi du 15 novembre 2000, en vigueur depuis le 1er
 janvier 2001
 RS 101
 RS 210
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111)
-Nouvelle teneur selon l'art. 62, ch. 5, de la loi du 26 mai 1982 sur la formation du corps
-enseignant, en vigueur depuis le 15 août 1982 (RSJU 410.210.1)
-Nouvelle teneur selon la section 4 de la loi du 14 décembre 1994 modifiant la répartition
-er
-des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1 janvier
-1995
 
 9
 
 412.11
-10)
+7)
 
+Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
+172.111). Nouvelle dénomination selon l'art. 27 de la loi du 24 mai 2006 sur l'organisation
+de l'enseignement et de la formation des niveaux secondaire ll et tertiaire, en vigueur
+depuis le 1er septembre 2006 (RSJU 412.01)
+8)
+Nouvelle teneur selon l'art. 62, ch. 5, de la loi du 26 mai 1982 sur la formation du corps
+enseignant, en vigueur depuis le 15 août 1982 (RSJU 410.210.1)
+9)
+Nouvelle teneur selon la section 4 de la loi du 14 décembre 1994 modifiant la répartition
+des tâches et des charges entre l'Etat et les communes, en vigueur depuis le 1er janvier
+1995
+10)
 Nouvelle teneur du titre selon l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur
-er
-depuis le 1 août 1991 (RSJU 410.11)
+depuis le 1er août 1991 (RSJU 410.11)
 11)
 RSJU 175.1
 12)
-er
-Abrogé par l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1 août
+Abrogé par l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis le 1er août
 1991 (RSJU 410.11). Introduit par le ch. I de la loi du 15 novembre 2000, en vigueur
-er
-depuis le 1 janvier 2001.
+depuis le 1er janvier 2001.
 13)
-er
-Introduit par le ch. I de la loi du 15 novembre 2000, en vigueur depuis le 1 janvier 2001
+Introduit par le ch. I de la loi du 15 novembre 2000, en vigueur depuis le 1er janvier 2001
 14)
 Nouvelle teneur selon l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis
-er
-le 1 août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. I de la loi du 15 novembre
-er
-2000, en vigueur depuis le 1 janvier 2001.
+le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. I de la loi du 15 novembre
+2000, en vigueur depuis le 1er janvier 2001.
 15)
 RSJU 416.31
 16) er
 1 janvier 1979
+17)
+Nouvelle teneur selon l'art. 163 de la loi scolaire du 20 décembre 1990, en vigueur depuis
+le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon l'art. 23 de la loi du 24 mai 2006 sur
+l'organisation de l'enseignement et de la formation des niveaux secondaire ll et tertiaire, en
+vigueur depuis le 1er septembre 2006 (RSJU 412.01)
 
 10
