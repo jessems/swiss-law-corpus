@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/22044/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/22046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -27,22 +27,17 @@ beschliesst:
 Allgemeine Bestimmungen
 Art. 1
 Gegenstand
-Diese Verordnung regelt einerseits die Übertritts- und Zertifikatsprüfungen
-der Musikschule (MS) des Konservatoriums und andererseits die
-Zertifikats- und Diplomprüfungen der Musikhochschule (MHS).
+Diese Verordnung regelt einerseits die Übertrittsprüfungen und die
+Verleihung von Ausweisen der Musikschule des Konservatoriums (MS)
+und andererseits die Zertifikats- und Diplomprüfungen der
+Musikhochschule (MHS). Die Prüfungen für den Bachelor of Arts in Music
+werden durch Bestimmungen des Fachbereichsrats Musik der
+Fachhochschule Westschweiz (HES-SO) geregelt.
 Art. 2
 Technische Bestimmungen
 Die Direktion für Erziehung, Kultur und Sport (EKSD) kann zusätzliche
 technische Bestimmungen, insbesondere über das Prüfungsprogramm,
 erlassen.
-Art. 3
-
-Bestimmungen über die Examinatorinnen oder Examinatoren
-und die Püfungskommissionen
-a) Ausstand der Examinatorinnen oder Examinatoren
-1 Sind Examinatorinnen oder Examinatoren mit der Kandidatin oder dem
-Kandidaten in direkter Linie irgendeines Grades und in der Seitenlinie bis
-und mit dem vierten Grad verwandt oder verschwägert oder sind sie
 
 1
 
@@ -50,6 +45,14 @@ Konservatorium, Prüfungen – V
 
 481.4.12
 
+Art. 3
+
+Bestimmungen über die Examinatorinnen oder Examinatoren
+und die Prüfungskommissionen
+a) Ausstand der Examinatorinnen oder Examinatoren
+1 Sind Examinatorinnen oder Examinatoren mit der Kandidatin oder dem
+Kandidaten in direkter Linie irgendeines Grades und in der Seitenlinie bis
+und mit dem vierten Grad verwandt oder verschwägert oder sind sie
 Vormundin oder Vormund der Kandidatin oder des Kandidaten, so müssen
 sie in den Ausstand treten.
 2 Gibt es triftige Gründe dafür, dass die Unparteilichkeit der
@@ -63,11 +66,8 @@ Stellvertreterin oder einen Stellvertreter.
 müssen ein Gesuch einreichen, sobald sie den Namen der Examinatorin
 oder des Examinators erfahren.
 Art. 4
-
 b) Ausstand eines anderen Mitglieds der Prüfungskommission
-
 1 Ist ein Mitglied der Prüfungskommission mit der Kandidatin oder dem
-
 Kandidaten in direkter Linie oder in der Seitenlinie bis und mit dem
 vierten Grad verwandt oder verschwägert oder ist es Vormundin oder
 Vormund der Kandidatin oder des Kandidaten, so muss es in den Ausstand
@@ -87,15 +87,14 @@ c) Schweigepflicht
 Die Examinatorin oder der Examinator und die Mitglieder der
 Prüfungskommission sind an die Schweigepflicht gebunden in Bezug auf
 alles, was die Prüfungen betrifft, insbesondere die Prüfungsfragen, die
-Besprechungen der Prüfungskommission und die unveröffentlichten
-Prüfungsresultate.
-
 2
 
 Konservatorium, Prüfungen – V
 
 481.4.12
 
+Besprechungen der Prüfungskommission und die unveröffentlichten
+Prüfungsresultate.
 Art. 6
 Betrug
 1 Ein Betrug zieht den Ausschluss von der Prüfung durch die Präsidentin
@@ -118,12 +117,14 @@ Die Übertrittsprüfungen der MS ermöglichen den Übertritt von der Unterin die
 Sekundarstufe in die Amateurzertifikats- oder Vorstudienzertifikatsstufe.
 Art. 10
 Aufnahmebedingungen
-1 Die Schülerinnen und Schüler müssen nach sechs Semestern in einer
+Die Schülerinnen und Schüler müssen nach sechs Semestern in einer
 Ausbildungsstufe die Übertrittsprüfung in die nächste Ausbildungsstufe
 ablegen.
 2 Treten sie nach Abschluss des sechsten Semesters in einer Stufe nicht zur
 Übertrittsprüfung an, so können sie nicht am Konservatorium
 eingeschrieben bleiben. Besondere Umstände bleiben vorbehalten.
+1
+
 Art. 11
 
 Examinatorin oder Examinator
@@ -131,15 +132,17 @@ Examinatorin oder Examinator
 1 Die Direktorin oder der Direktor oder eine Abteilungsleiterin oder ein
 
 Abteilungsleiter prüft die Fähigkeiten der Kandidatinnen und Kandidaten.
-2 Die Direktorin oder der Direktor kann eine Expertin oder einen Experten
-ihrer oder seiner Wahl mit der Prüfung der Kandidatin oder des
-Kandidaten beauftragen.
 
 3
 
 Konservatorium, Prüfungen – V
 
 481.4.12
+
+2 Die Direktorin oder der Direktor kann eine Expertin oder einen Experten
+
+ihrer oder seiner Wahl mit der Prüfung der Kandidatin oder des
+Kandidaten beauftragen.
 
 Art. 12
 Prüfungsverlauf
@@ -163,16 +166,14 @@ getroffen.
 mitgeteilt und begründet. Ein negativer Entscheid wird innert zehn Tagen
 nach der mündlichen Mitteilung schriftlich und mit kurzer Begründung
 bestätigt.
+
 Art. 14
 b) Erfolg
 Wer die Übertrittsprüfung bestanden hat, wird zur nächst höheren Stufe
 zugelassen und erhält eine Bestätigung der Direktion.
 Art. 15
-
 c) Misserfolg
-
 1 Wer die Übertrittsprüfung nicht bestanden hat, kann im darauf folgenden
-
 Jahr ein zweites Mal zur Prüfung zugelassen werden.
 2 Ein zweiter Misserfolg ist endgültig.
 
@@ -266,6 +267,7 @@ Konservatorium, Prüfungen – V
 
 Studienzertifikats muss demjenigen der Prüfungen für die Erlangung des
 MHS-Diploms (Art. 36) entsprechen.
+
 Art. 23
 
 Ergebnis
@@ -280,8 +282,11 @@ darauf folgenden Prüfungssession ein zweites Mal abgelegt werden. Der
 erneute Misserfolg ist endgültig.
 4. Theorieprüfungen
 Art. 25
+
 Fristen
+
 1 Die Kandidatin oder der Kandidat kann die Theorieprüfungen während
+
 der Ausbildung in der Vorstudienzertifikatsstufe oder spätestens an deren
 Ende ablegen.
 2 Die Kandidatin oder der Kandidat kann die Theorieprüfungen am Ende
@@ -382,13 +387,14 @@ Höheres
 Studienzertifikat für Blasorchesterleitung (Studiengang IV).
 Art. 37
 Zusammensetzung der Prüfungskommission
-1 Der Prüfungskommission gehören mindestens drei Mitglieder an: die
+Der Prüfungskommission gehören mindestens drei Mitglieder an: die
 Direktorin oder der Direktor und zwei Expertinnen oder Experten.
 2 Die Prüfungskommission wird von der Direktorin oder vom Direktor
 präsidiert. Sie oder er ist für die Zusammenstellung der
 Prüfungskommission und die Prüfungsorganisation verantwortlich.
 3 Die Dozentin oder der Dozent der Kandidatin oder des Kandidaten kann
 bei der Prüfung anwesend sein.
+1
 
 9
 
@@ -507,12 +513,11 @@ Das Programm muss im Schwierigkeitsgrad den in den LD-Berufsklassen
 erarbeiteten Werken entsprechen.
 Art. 51
 c) Gegenstand der Abschlussprüfungen
-Die Prüfung für das Höhere Studienzertifikat für Blasorchesterleitung
+1 Die Prüfung für das Höhere Studienzertifikat für Blasorchesterleitung
 umfasst die Leitung eines Blasorchesters.
 2 Die Prüfung für das Höhere Studienzertifikat für Chorleitung umfasst die
 Leitung eines Chors a cappella und die Leitung eines Chors mit
 Orchesterbegleitung.
-1
 
 12
 
