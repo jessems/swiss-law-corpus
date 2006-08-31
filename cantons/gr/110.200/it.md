@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "it"
-version: "2005-09-06"
-source: "https://www.lexfind.ch/tolv/50573/it"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/50578/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ Circolo della Bregaglia con i Comuni di Bondo, Castasegna, Soglio, Stampa e Vico
 
 2.
 
-Circolo dell'Oberengadin con i Comuni di Bever, Celerina / Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch,
+Circolo dell'Oberengadin con i Comuni di Bever, Celerina/Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch,
 Samedan, St. Moritz, S-chanf, Sils i.E./Segl, Silvaplana e Zuoz.
 
 VIII.
@@ -190,7 +190,7 @@ Circolo di Küblis con i Comuni di Conters i.P., Küblis e Saas i.P.;
 
 5.
 
-Circolo di Luzein con i Comuni di Luzein, St. Antönien e St. Antönien-Ascharina;
+Circolo di Luzein con i Comuni di Luzein, St. Antönien 6 e St. Antönien-Ascharina 7 ;
 
 6.
 
@@ -216,8 +216,8 @@ Sagogn, Schluein, Schnaus, Sevgein, Valendas e Versam;
 
 3.
 
-Circolo della Lumnezia/Lugnez con i Comuni di Camuns 6 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
-Surcasti 7 , Surcuolm, Tersnaus 8 , Uors-Peiden 9 , Vals, Vignogn, Vella e Vrin;
+Circolo della Lumnezia/Lugnez con i Comuni di Camuns 8 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
+Surcasti 9 , Surcuolm, Tersnaus 10 , Uors-Peiden 11 , Vals, Vignogn, Vella e Vrin;
 
 4.
 
@@ -233,7 +233,7 @@ Art.
 
 Modifiche
 
-1 Le prescrizioni della legge cantonale sui comuni 10 relative alla fusione di comuni e alla determinazione e modifica dei
+1 Le prescrizioni della legge cantonale sui comuni 12 relative alla fusione di comuni e alla determinazione e modifica dei
 
 confini comunali sono applicate per analogia ai circoli appartenenti allo stesso distretto.
 2 La determinazione e la modifica dei confini comunali e di circolo fa pure stato per il distretto.
@@ -267,7 +267,7 @@ M del 23 feb. 1999, 57; PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
 
 2
 
-CSC 100.100
+Nella nuova Cost. cant. art. 68; CSC 110.100
 
 3
 
@@ -286,21 +286,31 @@ Donath e Patzen-Fardün aggregati a formare il Comune di Donat; DGC del 26 nov. 
 
 6
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; DGC del 27 nov. 2001; M dell’11
-set. 2001, 407, PGC 2001/2002, 434
+St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St. Antönien; DGC del 1° set. 2006, M del 30
+mag. 2006, 331, PGC 2006/2007, 272
 
 7
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St. Antönien; DGC del 1° set. 2006, M del 30
+mag. 2006, 331, PGC 2006/2007, 272
 
 8
 
-Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; DGC del 27 nov. 2001; M dell’11
+set. 2001, 407, PGC 2001/2002, 434
 
 9
 
 Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
 
 10
+
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+
+11
+
+Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di Suraua; vedi nota per Camus
+
+12
 
 CSC 175.050
