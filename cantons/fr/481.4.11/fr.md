@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/27336/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/27339/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -67,6 +67,7 @@ concernant l’engagement, le statut ou l’activité du directeur ou de la
 directrice, la désignation des doyens et des doyennes et l’activité d’un
 doyen ou d’une doyenne déterminé-e.
 4 La commission désigne un ou une secrétaire.
+
 Art. 5
 b) Attributions
 1 La commission veille au bon fonctionnement du Conservatoire et
@@ -269,6 +270,7 @@ Conservatoire – O
 
 a lieu entre le 15 août et le 15 septembre.
 3 Le calendrier scolaire et les dispositions sur le nombre et la durée des
+
 leçons sont établis par la Direction.
 Art. 20
 
@@ -278,6 +280,7 @@ a) Principes
 directrice, compte tenu dans la mesure du possible du choix de l’élève.
 2 Le directeur ou la directrice attribue les leçons en priorité aux
 professeur-e-s au bénéfice de la reconnaissance officielle.
+
 Art. 21
 b) Degrés d’enseignement
 1 Le directeur ou la directrice fixe dans quels degrés chaque professeur-e
@@ -332,8 +335,11 @@ b) Responsable local-e
 1 Le ou la responsable local-e est chargé-e de l’organisation administrative
 
 d’un point d’enseignement décentralisé, en collaboration avec l’EM.
-2 Il ou elle participe aux séances d’information et de coordination
+Il ou elle participe aux séances d’information et de coordination
 convoquées par le directeur ou la directrice.
+
+2
+
 3. Elèves
 Art. 26
 Inscription
@@ -411,11 +417,11 @@ Conservatoire – O
 
 2 L’indemnisation se fait par le versement d’une indemnité de transport.
 3 L’indemnité de transport est calculée selon l’article 38 du règlement du 6
+
 juillet 2004 relatif au personnel enseignant de la Direction de l’instruction
 publique, de la culture et du sport (RPens) et sur la base du nombre de
 kilomètres parcourus en sus de ceux qui sont compris entre le domicile de
 l’enseignant ou de l’enseignante et son lieu d’engagement.
-
 CHAPITRE 3
 Haute Ecole de musique (HEM)
 1. Organisation
@@ -456,6 +462,7 @@ Conservatoire – O
 
 Les délibérations de la conférence des professeur-e-s titulaires font
 l’objet d’un procès-verbal.
+
 2. Etudes et enseignement
 Art. 36
 Plan d’études
@@ -493,9 +500,9 @@ Les classes professionnelles formant la HEM se subdivisent en :
 
 11
 
-Conservatoire – O
-
 481.4.11
+
+Conservatoire – O
 
 a) un tronc commun ;
 b) une filière préparant au métier de l’enseignement instrumental ou vocal
@@ -505,51 +512,73 @@ d) une filière préparant au métier de l’enseignement de la musique et du
 chant dans les écoles du cycle d’orientation et du degré secondaire
 supérieur (filière III) ;
 e) une filière préparant au métier de direction chorale ou instrumentale
-(filière IV).
+(filière IV) ;
+f) une filière conduisant au Bachelor of Arts in Music.
 Art. 41
-
 Durée des études
-
-1 La durée globale maximale des études est de sept ans. Pour l’ensemble de
-
-sa formation, l’élève bénéficie d’une année supplémentaire en cas d’échec.
-2 Un seul échec est toléré par discipline entre le début du tronc commun et
-la fin d’une filière.
-3 L’élève a la possibilité d’acquérir plusieurs diplômes dans la limite de la
+1 La durée globale maximale des études en vue de la délivrance des titres
+pour les filières I, II, III et IV est de sept ans. Pour l’ensemble de sa
+formation, l’élève bénéficie d’une année supplémentaire en cas d’échec.
+Un seul échec est toléré par discipline entre le début du tronc commun et la
+fin d’une filière.
+2 La durée globale maximale des études en vue de la délivrance du
+Bachelor of Arts in Music est de six semestres au minimum et de huit
+semestres au maximum.
+3 L’élève a la possibilité d’acquérir plusieurs diplômes, dans la limite de la
 durée maximale des études.
 Art. 42
 Titres délivrés
 Les titres délivrés sont les suivants :
-a) Filière I
+a)
+
+Filière I
+
 Diplôme d’enseignement
-b) Filière II
+
+b)
+
+Filière II
+
 Diplômes de concert et de soliste
-c) Filière III
-Diplôme d’enseignement de la musique et du chant dans
-les cycles d’orientation et écoles secondaires supérieures
-(DEE)
-d) Filière IV Certificats d’études supérieures de direction chorale et
-d’ensembles à vent.
+
+c)
+
+Filière III
+
+Diplôme d’enseignement de la musique et du
+chant dans les cycles d’orientation et écoles
+secondaires supérieures (DEE)
+
+d)
+
+Filière IV
+
+Certificats d’études supérieures de direction
+chorale et d’ensembles à vent
+
+e)
+
+Filière bachelor
+
+Bachelor of Arts in Music.
+
 Art. 43
 Autres prestations
 1 La HEM offre à ses professeur-e-s la possibilité de suivre des cours de
 formation continue ; elle propose également un programme annuel de
-formation (cours postgrades) qu’elle organise elle-même ou en
-collaboration avec d’autres partenaires.
-2 La HEM offre la possibilité à ses élèves de participer à des projets de
-recherches axés en principe sur des applications pratiques. En matière de
-recherches, elle collabore en particulier avec l’Université de Fribourg ainsi
-qu’avec d’autres HEM.
-
 12
 
 Conservatoire – O
 
 481.4.11
 
-3
-
-La HEM organise ou participe à des manifestations dans le domaine
+formation (cours postgrades) qu’elle organise elle-même ou en
+collaboration avec d’autres partenaires.
+2 La HEM offre la possibilité à ses élèves de participer à des projets de
+recherches axés en principe sur des applications pratiques. En matière de
+recherches, elle collabore en particulier avec l’Université de Fribourg ainsi
+qu’avec d’autres HEM.
+3 La HEM organise ou participe à des manifestations dans le domaine
 musical sur les plans régional, national et international. Elle veille à
 obtenir des possibilités particulières de collaboration pour ses professeure-s et ses élèves, par le biais de conventions.
 Art. 44
@@ -563,11 +592,8 @@ L’année académique se compose de deux semestres. Elle commence le 1er
 septembre et finit le 31 août.
 3. Elèves
 Art. 46
-
 Droits et obligations
-
 1 Les élèves prennent une part active à la vie de l’établissement. Ils ont le
-
 droit, individuellement et collectivement, d’être informés par le directeur
 ou la directrice sur les questions les concernant et d’adresser aux organes
 de direction des propositions concernant le fonctionnement de la HEM.
@@ -581,11 +607,6 @@ Art. 47
 Dérogation
 Le directeur ou la directrice détermine le déroulement des études et peut
 accorder des dérogations pour de justes motifs.
-Art. 48
-Inscription
-Tout nouveau ou toute nouvelle élève s’inscrit pour une année scolaire
-dans les délais fixés par la HEM. Sauf avis écrit de sa part, l’élève est
-automatiquement réinscrit-e l’année scolaire suivante.
 
 13
 
@@ -593,6 +614,11 @@ Conservatoire – O
 
 481.4.11
 
+Art. 48
+Inscription
+Tout nouveau ou toute nouvelle élève s’inscrit pour une année scolaire
+dans les délais fixés par la HEM. Sauf avis écrit de sa part, l’élève est
+automatiquement réinscrit-e l’année scolaire suivante.
 Art. 49
 Admission
 1 Le directeur ou la directrice détermine le degré où les élèves sont admis.
@@ -756,6 +782,7 @@ semestrielle fixée par voie d’ordonnance.
 2 Les apprenti-e-s et les étudiants ou étudiantes jusqu’à 25 ans révolus, sur
 présentation d’une carte de légitimation, sont exemptés de cette taxe
 complémentaire.
+
 Art. 66
 b) Elèves domiciliés à l’extérieur du canton
 1 Les élèves domiciliés à l’extérieur du canton paient une taxe
