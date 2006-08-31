@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.455"
 title: "LOI sur l'enseignement privé"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/97560/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/97561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19159"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'enseignement privé
 (LEPr)
-du 12 juin 1984 (état: 01.04.2004)
+du 12 juin 1984 (état: 01.09.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -44,14 +44,13 @@ Principes généraux
 1
 
 Les dispositions légales valables pour les écoles publiques concernant l'hygiène
-ainsi que l'ordre public et les bonnes mesures A sont applicables par analogie aux
+ainsi que l'ordre public et les bonnes moeurs A sont applicables par analogie aux
 écoles privées.
 Art. 3
 
 Autorisations - En général 2
 
 1
-
 Chaque école privée communique au Département de la formation et de la jeunesse (ci-après : le département) l'état nominatif de sa direction et de son corps enseignant au début de chaque année civile.
 2
 
@@ -59,7 +58,6 @@ Lors de chaque engagement, elle prend toutes dispositions pour que l'intéressé
 soit au bénéfice d'une autorisation de diriger ou d'enseigner ou qu'il obtienne ladite
 autorisation dans les meilleurs délais.
 Art. 4
-
 1
 
 Autorisation de diriger une école privée 2
@@ -103,6 +101,7 @@ Autorisation d'enseigner
 
 Nul ne peut enseigner dans un établissement privé s'il n'y est autorisé par le département.
 2
+
 Cette autorisation est délivrée aux conditions prévues par l'article 4, alinéa 2, lettres a, b et c ci-dessus.
 3
 
@@ -115,34 +114,42 @@ Validité de l'autorisation
 L'autorisation de diriger ou d'enseigner est personnelle.
 
 2
-L'autorisation de diriger n'est valable que pour l'établissement qui y est mentionné.
 
+L'autorisation de diriger n'est valable que pour l'établissement qui y est mentionné.
 Art. 7
 
-Surveillance
+Surveillance 3
 
 1
 
 Le département exerce une surveillance générale sur les écoles privées recevant
-des élèves en âge de scolarité obligatoire. Il a le droit d'obtenir tout renseignement
-utile concernant notamment l'organisation et les programmes de l'établissement.
+des élèves en âge de scolarité obligatoire.
+1bis
+Il surveille les activités organisées par ces écoles pour des enfants n’ayant pas
+atteint l’âge de la scolarité obligatoire.
+1ter
+
+Il a le droit d’obtenir tout renseignement utile concernant notamment l’organisation et les programmes de l’établissement.
 2
+
 Il peut s'assurer, au besoin par des examens, que l'instruction est au moins équivalente à celle dispensée par les écoles publiques.
+
 3
 
 Toutefois, il ne se porte garant ni des méthodes ni de la qualité d'enseignement.
+
+400.455
+
+Écoles privées
 
 Art. 8
 
 Publicité et retrait de l'autorisation
 
 1
+
 L'autorisation de diriger ou d'enseigner ne doit en aucun cas être mentionnée dans
 la publicité ni associée de quelque manière que ce soit au nom de l'école.
-
-400.455
-
-Écoles privées
 2
 
 Elle est retirée lorsque les dispositions légales et le règlement ne sont plus respectés, sans préjudice des sanctions pénales ou administratives prévues par la présente
@@ -156,6 +163,7 @@ Enseignement à domicile
 Toute personne se chargeant d'enseigner à domicile communique au début de
 chaque année scolaire à la municipalité la liste de ses élèves.
 2
+
 Cette liste est adressée au département qui contrôle, au besoin par des examens,
 que les exigences des programmes officiels sont satisfaites.
 3
@@ -170,10 +178,9 @@ Commission consultative de l'enseignement privé
 
 Une commission consultative de l'enseignement privé est chargée de préaviser
 sur les demandes d'autorisation de diriger et d'enseigner, ainsi que sur tous les objets qui lui sont soumis par le département.
-
 2
-Cette commission est régie par les dispositions de la loi sur l'organisation du Conseil d'Etat A.
 
+Cette commission est régie par les dispositions de la loi sur l'organisation du Conseil d'Etat A.
 Art. 11
 
 Mesures administratives
@@ -183,7 +190,6 @@ Mesures administratives
 En cas de violation des dispositions de la présente loi ou du règlement
 d'application A, le département prend les mesures nécessaires au rétablissement de
 la légalité.
-
 2
 
 Ces mesures peuvent aller jusqu'à la fermeture de l'école.
@@ -210,6 +216,7 @@ Dispositions finales
 a) clause abrogatoire
 
 1
+
 Dès son entrée en vigueur, la présente loi abroge toutes dispositions légales relatives à l'enseignement privé.
 
 400.455
