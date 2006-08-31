@@ -3,20 +3,21 @@ jurisdiction: "GE"
 number: "K 3 05.02"
 title: "Règlement d'application de la loi fédérale sur la procréation médicalement assistée"
 lang: "fr"
-version: "2005-06-07"
-source: "https://www.lexfind.ch/tolv/177046/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/177049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31563"
 format: "pdf"
 ---
 
 Règlement d'application de la loi fédérale sur la
 procréation médicalement assistée
+(RaLPMA)
 
 K 3 05.02
 
 Tableau historique
 du 30 mai 2005
-(Entrée en vigueur :7 juin 2005)
+(Entrée en vigueur : 7 juin 2005)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi fédérale sur la procréation médicalement assistée (LPMA), du 18 décembre 1998 (ci-après : loi fédérale);
@@ -25,7 +26,7 @@ arrête :
 Art. 1 Objet
 Le présent règlement a pour objet de mettre en œuvre les dispositions de la loi fédérale et de son ordonnance.
 Art. 2 Autorités compétentes
-1 L'octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du département de l'économie et de la santé (ci-après : département).
+1 L'octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du département de l'économie et de la santé (1) (ci-après : département).
 2 Le département, soit pour lui la direction générale de la santé, est chargé de la surveillance telle que prévue par l'article 12 de la loi fédérale.
 Art. 3 Autorisation
 1 Tout médecin qui pratique la procréation médicalement assistée ou qui conserve des gamètes ou des ovules imprégnés ou qui pratique la cession de sperme provenant de dons sans
@@ -39,8 +40,7 @@ Art. 4 Laboratoire
 1 Le titulaire de l'autorisation de pratiquer la procréation médicalement assistée doit disposer de l'équipement de laboratoire nécessaire à son activité.
 2 Lorsqu'il ne dispose pas de son propre laboratoire, celui-ci peut faire appel à un laboratoire extérieur, cela pour autant que :
 a) la séparation géographique ne nuise pas à la qualité du traitement,
-b) ce laboratoire soit autorisé selon l'article 94 de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11
-mai 2001, et selon l'article 5 du présent règlement.
+b) ce laboratoire soit autorisé selon l'article 101 de la loi sur la santé, du 7 avril 2006, et selon l'article 5 du présent règlement. (2)
 Art. 5 Autorisation d'exploiter un laboratoire
 1 Toute création de laboratoire développant les activités nécessaires à la procréation médicalement assistée doit être autorisée par le département, sur préavis du médecin cantonal
 délégué.
@@ -59,8 +59,8 @@ Art. 8 Rapport d'activité
 Toute personne au bénéfice d'une autorisation au sens de la loi fédérale doit présenter un rapport annuel d'activités au médecin cantonal délégué, lequel transmet ces données à l'office
 fédéral de la statistique, conformément à l'article 11, alinéa 4, de la loi fédérale.
 Art. 9 Sanctions
-1 En cas d'infractions à la loi fédérale ou à son ordonnance, ainsi qu'au présent règlement, il est procédé conformément à la loi sur l'exercice des professions de la santé, les
-établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, et en particulier à son chapitre relatif aux sanctions administratives.
+1 En cas d'infractions à la loi fédérale ou à son ordonnance, ainsi qu'au présent règlement, il est procédé conformément à la loi sur la santé, du 7 avril 2006, et en particulier à son
+chapitre relatif aux sanctions administratives. (2)
 2 En cas de violation grave, le département retire la ou les autorisations accordées.
 Art. 10 Recours auprès du Tribunal administratif
 Toutes les décisions rendues en la matière par les autorités compétentes sont susceptibles d'un recours au Tribunal administratif. La loi sur l'organisation judiciaire, du 22 novembre
@@ -77,12 +77,22 @@ Intitulé
 
 K 3 05.02
 
-R d'application de la loi fédérale sur la procréation médicalement assistée
-
-Modification : néant
+R d’application de la loi fédérale sur la procréation médicalement assistée
 
 Date d'adoption
-30.05.2005
 
 Entrée en vigueur
+
+30.05.2005
+
 07.06.2005
+
+28.02.2006
+22.08.2006
+
+28.02.2006
+01.09.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
+2. n.t. : 4/2b, 9/1
