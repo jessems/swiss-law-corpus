@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d'application de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178376/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/178378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -152,8 +152,7 @@ Art. 19 Principe
 Art. 20 Ayants droit
 1 Sous réserve des exceptions prévues par l'article 27, les subsides sont destinés :
 a) aux assurés de condition économique modeste;
-b) aux assurés bénéficiaires des prestations complémentaires à l'AVS/AI ou des prestations d'assistance accordées par l'office cantonal des personnes âgées (ci-après OCPA);
-c) aux assurés bénéficiaires de l'assistance ou d'une aide sociale de l'Hospice général. (7)
+b) aux assurés bénéficiaires des prestations complémentaires à l'AVS/AI accordées par l'office cantonal des personnes âgées (ci-après OCPA). (11)
 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant pas de condition économique modeste, à moins qu'ils ne prouvent que leur
 situation justifie l'octroi de subsides. Le Conseil d'Etat détermine les montants considérés comme importants.(7)
 3 Les assurés ayant atteint leur majorité avant le 1 er janvier de l'année civile et jusqu'à 25 ans révolus sont également présumés n'étant pas de condition économique modeste, à moins
@@ -168,14 +167,13 @@ Art. 22 Montant des subsides
 3 L'état civil de l'assuré ne peut être un critère d'attribution.
 4 Trois paliers progressifs sont constitués.
 5 Le montant des subsides ne peut être supérieur à la prime de l'assurance obligatoire des soins.
-6 Les bénéficiaires des prestations de l'office cantonal des personnes âgées ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins mais au maximum
-au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur. Il en va de même pour les bénéficiaires des prestations d'assistance ou d'aide
-sociale de l'Hospice général.(7)
+6 Les bénéficiaires des prestations de l'OCPA ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant correspondant à la
+prime moyenne cantonale fixée par le Département fédéral de l'intérieur. (11)
 7 Pour le calcul et la distribution des subsides, le service de l'assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des
 départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.
-
 Art. 23(7) Procédure d'attribution des subsides et attestation
 1 L'administration fiscale cantonale transmet au service de l'assurance-maladie, sur support informatique, une liste des contribuables dont les ressources sont comprises dans les
+
 limites de revenu fixées conformément à l'article 21. Cette liste est établie sur la base de la dernière taxation.
 2 Le droit aux subsides est ouvert pour l'année civile à venir, sous réserve des situations visées par l'article 28, alinéas 1 et 2, de la présente loi. En cas de taxation tardive, le droit aux
 subsides est ouvert avec effet rétroactif.(10)
@@ -187,19 +185,20 @@ de l'assureur. Ce document doit être conservé par le bénéficiaire.
 accompagnée des pièces justificatives, au service de l'assurance-maladie. (10)
 6 Il en va de même pour les taxés d'office et les assurés qui font l'objet d'une remise d'impôts.
 7 Des subsides ne peuvent être octroyés que pour les demandes parvenues au service de l'assurance-maladie avant la fin de l'année civile en cours. (10)
-Art. 23A(7) Bénéficiaires des prestations de l'office cantonal des personnes âgées et de l'Hospice général
-1 L'office cantonal des personnes âgées et l'Hospice général communiquent régulièrement au service de l'assurance-maladie le nom des bénéficiaires de leurs prestations, la date
-d'ouverture du droit aux subsides, et le cas échéant, la date de fin du droit aux subsides.
-2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations de l'office cantonal des personnes âgées ou de l'Hospice général, il peut exceptionnellement couvrir
-la prime effective facturée par l'assureur jusqu'au prochain terme de résiliation du contrat d'assurance. Passé ce délai, le subside est limité au montant correspondant à la prime
-moyenne cantonale fixée par le département fédéral de l'intérieur.
-3 Lorsqu'un subside est octroyé à un bénéficiaire des prestations de l'office cantonal des personnes âgées ou de l'Hospice général avec effet rétroactif, le montant du subside rétroactif
-couvre la prime effective facturée par l'assureur.
+Art. 23A(11) Bénéficiaires des prestations de l'Office cantonal des
+personnes âgées
+1 L'OCPA communique régulièrement au service de l'assurance-maladie le nom des bénéficiaires de prestations complémentaires à l'AVS/AI, la date d'ouverture du droit aux subsides,
+et cas échéant, la date de fin du droit aux subsides.
+2 Lorsqu'un subside est octroyé en cours d'année à un bénéficiaire des prestations complémentaires à l'AVS/AI, il peut exceptionnellement couvrir la prime effective facturée par
+l'assureur jusqu'au prochain terme de résiliation du contrat d'assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le
+Département fédéral de l'intérieur.
+3 Lorsqu'un subside est octroyé à un bénéficiaire des prestations complémentaires à l'AVS/AI avec effet rétroactif, le montant du subside rétroactif couvre la prime effective facturée par
+l'assureur.
 4 Le service de l'assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de
 leurs primes.
-5 En cas de remboursement de l'arriéré de primes par l'Etat, conformément à l'article 10, alinéas 3 et 4 de la présente loi, l'assureur, dont l'assuré est bénéficiaire des prestations de
-l'office cantonal des personnes âgées ou de l'Hospice général et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le
-Département fédéral de l'Intérieur et la primeeffectivement facturée, ne peut pas prétendre au remboursement de cette différence.
+5 En cas de remboursement de l'arriéré de primes par l'Etat, conformément à l'article 10, alinéas 4 et 5 de la présente loi, l'assureur, dont l'assuré est bénéficiaire des prestations
+complémentaires à l'AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l'intérieur et la prime
+effectivement versée, ne peut pas prétendre au remboursement de cette différence.
 Art. 24(8) Assuré imposé à la source domicilié en Suisse
 1 L'assuré imposé à la source de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents justifiant
 de sa situation de revenus et de sa fortune.
@@ -225,11 +224,11 @@ Art. 26(7)
 Art. 27 Exceptions
 N'ont pas droit aux subsides :
 a) les assurés et leur conjoint, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des exemptions fiscales en matière
-internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt - Assujettissement à l'impôt);(2)
+internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques (Objet de l'impôt – Assujettissement à l'impôt); (2)
 b) les assurés volontaires;
 c) les ressortissants des Etats membres de l'Union européenne qui reçoivent un titre de séjour conformément à l'article 24, paragraphe 1 ou 4, de l'annexe I de l'Accord entre la
 Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays
-membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K - appendice 1 - de la
+membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la
 convention instituant l'Association européenne de libre-échange.(8)
 Art. 28 Changement de situation
 1 Les bénéficiaires des subsides dont la situation financière ou personnelle s'est améliorée entre l'exercice qui a servi à la taxation et celui où sont accordés les subsides, sont tenus de
@@ -256,9 +255,9 @@ son nouvel assureur pour bénéficier du subside.
 Art. 33 Subsides indûment touchés
 1 Les subsides indûment touchés doivent être restitués. Toutefois, ceux-ci ne peuvent pas être exigés lorsque l'intéressé est de bonne foi et serait mis, du fait de cette restitution, dans
 une situation difficile.
-
 2 Le droit de demander la restitution se prescrit par une année à compter du jour où le service de l'assurance-maladie a eu connaissance de l'irrégularité, mais au plus tard 5 ans après
 le versement.
+
 Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
@@ -339,9 +338,9 @@ Art. 44 Audiences
 Le président fixe la date et le lieu des audiences du tribunal et désigne un greffier ad hoc parmi le personnel des tribunaux.
 Art. 45 Procédure
 1 Le tribunal est saisi par une requête adressée au greffe du Tribunal cantonal des assurances sociales. (5)
-
 2 Si le cas n'a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties.
 3 En cas d'échec, le tribunal statue après avoir permis aux parties de s'expliquer, soit oralement, soit par un échange de mémoires si la nécessité s'en fait sentir, et après avoir procédé
+
 à toute mesure probatoire utile. Il établit les faits d'office et apprécie librement les preuves.
 4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s'appliquent pour le surplus, notamment en ce qui concerne la récusation des
 membres du tribunal et l'établissement des faits.
@@ -362,8 +361,7 @@ sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
 responsables.
 3 Le département peut ordonner la publication de sa décision dans la Feuille d'avis officielle ou selon d'autres modalités.
-4 L'amende peut être cumulée avec les autres sanctions administratives prévues par la loi sur les professions de la santé, les établissements médicaux et diverses entreprises du
-domaine médical, du 16 septembre 1983.
+4 L'amende peut être cumulée avec les autres sanctions administratives prévues par la loi sur la santé, du 7 avril 2006. (12)
 5 Les dispositions pénales de la LAMal sont réservées.
 
 Chapitre IX Dispositions transitoires et finales
@@ -394,7 +392,7 @@ Intitulé
 
 J 3 05
 
-L d’application de la loi fédérale sur l’assurance-maladie (LAMal)
+L d'application de la loi fédérale sur l'assurance-maladie (LAMal)
 
 Date d'adoption
 
@@ -453,10 +451,18 @@ n.t. : 4/2, section 1 du chap. VII, 51/2
 10. n. : 20/3, 23/7, (d. : 28/1-3
 28/1-3, 51/4;
 n.t. : 21/1, 23/2, 23/5
+11. n.t. : 20/1, 22/6, 23A
+12. n.t. : 47/4
 
 17.12.2004
 
 01.01.2005
+
+19.05.2005
+07.04.2006
+
+01.07.2006
+01.09.2006
 
 Modifications
 
