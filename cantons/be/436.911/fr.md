@@ -1,0 +1,883 @@
+---
+jurisdiction: "BE"
+number: "436.911"
+title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
+lang: "fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/113455/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
+format: "pdf"
+---
+
+436.911
+13 avril 2005
+
+Ordonnance
+sur la Haute école pédagogique germanophone (OHEP)
+Le Conseil-exécutif du canton de Berne,
+vu les articles 5, alinéa 4, 19, alinéa 2, 20, alinéa 6, 21, alinéa 2, 22, alinéa 4, 23, alinéa 4, 24, alinéa 2,
+25, alinéa 2, 26, alinéa 2, 27, alinéa 2, 30, alinéa 4, 31, alinéa 4, 41, alinéa 3, 42, alinéa 4, 53, alinéa 4, 54,
+alinéa 3, 56, alinéa 3, 57, alinéa 4, 61, alinéa 1, lettre b et alinéas 2 et 4 de de la loi du 8 septembre 2004
+sur la Haute école pédagogique germanophone (LHEP) [RSB 436.91],
+sur proposition de la Direction de l'instruction publique,
+arrête:
+1. Dispositions générales
+Art. 1
+Objet
+La présente ordonnance régit
+a
+
+les formations de base et le cours préparatoire aux formations de base,
+
+b
+
+le statut des collaborateurs et des collaboratrices,
+
+c
+
+l’admission aux formations de base,
+
+d
+
+l’indemnisation des membres du conseil de l’école,
+
+e
+
+l’administration de la Haute école pédagogique,
+
+f
+
+la commission de recours,
+
+g
+
+le plan de développement et le financement.
+
+Art. 2
+Institutions de formation du corps enseignant sous la responsabilité d’organismes privés
+Les dispositions des articles 34 à 40 s’appliquent aux institutions de formation du corps enseignant
+rattachées et placées sous la responsabilité d’organismes privés.
+2. Formations de base et cours préparatoire aux formations de base
+Art. 3
+Filières d’études des formations de base
+1 La Haute école pédagogique propose les filières d’études suivantes pour les formations de base:
+
+a
+
+cycle préscolaire et cycle primaire,
+
+b
+
+cycle secondaire I,
+
+c
+
+cycle secondaire II,
+
+d
+
+pédagogie curative scolaire.
+
+2 Les objectifs à atteindre dans les filières d’études des formations de base sont fixés dans les objectifs et
+
+les directives du Conseil-exécutif.
+Art. 4
+Cours préparatoire aux formations de base
+La Haute école pédagogique propose un cours préparant à l’examen d’admission visé à l’article 38.
+3. Statut des collaborateurs et des collaboratrices
+3.1 Dispositions communes
+
+Art. 5
+Traitement
+1 Le conseil de l’école fixe le traitement initial du recteur ou de la rectrice et des responsables d’institut
+
+conformément à la législation sur le personnel. [Teneur du 28. 6. 2006]
+2 Le recteur ou la rectrice fixe le traitement initial des autres collaborateurs et collaboratrices sur
+
+proposition de leurs responsables respectifs et conformément à la législation sur le personnel.
+Art. 6
+Activités annexes
+1. Compétence d’autorisation
+1 La compétence d’autoriser les activités annexes soumises à autorisation des enseignants et des
+
+enseignantes est dévolue à l’Office de l’enseignement supérieur.
+2 La compétence d’autoriser les activités annexes soumises à autorisation des autres collaborateurs et
+
+collaboratrices est dévolue à leurs responsables.
+Art. 7
+2. Déclaration personnelle
+1 Les collaborateurs et les collaboratrices communiquent chaque année au recteur ou à la rectrice sous
+
+forme de déclaration personnelle
+a
+
+les activités annexes soumises à autorisation,
+
+b
+
+le temps qui a été consacré à ces activités et à d’autres activités annexes,
+
+c
+
+les revenus qui ont découlé de l’ensemble des activités annexes,
+
+d
+
+l’infrastructure qu’ils ont utilisée à la Haute école pédagogique.
+
+2 Le recteur ou la rectrice établit chaque année un rapport consolidé sur les activités annexes et le
+
+transmet avec ses propositions éventuelles à la Direction de l’instruction publique, conformément à l’article
+6, alinéa 1.
+3 La Direction de l’instruction publique approuve le rapport et prend d’éventuelles mesures.
+
+Art. 8
+3. Interdiction de remplacement
+Il n’est pas permis de se faire remplacer en raison d’une activité annexe.
+Art. 9
+4. Indemnité pour l’utilisation de l’infrastructure
+1 Quiconque utilise l’infrastructure de la Haute école pédagogique pour l’exercice d’activités annexes doit
+
+verser une indemnité couvrant les coûts.
+2 Il y a utilisation de l’infrastructure de la Haute école pédagogique notamment lorsque
+
+a
+
+d’autres collaborateurs et collaboratrices fournissent des prestations pour les activités annexes
+ou effectuent des travaux supplémentaires découlant de ces activités,
+
+b
+
+des appareils ou du matériel sont utilisés ou
+
+c
+
+des locaux sont occupés.
+
+3 S’il est prévisible que l’exercice d’une activité annexe nécessitera une utilisation de l’infrastructure de
+
+longue durée, l’indemnité doit être fixée par contrat entre le recteur ou la rectrice et le collaborateur ou la
+collaboratrice.
+4 L’indemnité peut être calculée sur une base forfaitaire en fonction de valeurs de référence. Le recteur ou
+
+la rectrice fixe les valeurs de référence.
+Art. 10
+Titre de professeur ou de professeure
+1 Le conseil de l’école fixe les conditions que les collaborateurs et les collaboratrices de la Haute école
+
+pédagogique doivent remplir pour avoir le droit de porter le titre de professeur ou de professeure. Le
+règlement requiert l’approbation de la Direction de l’instruction publique.
+2 Le droit de porter le titre de professeur ou de professeure s’éteint en cas de cessation de l’activité à la
+
+Haute école pédagogique.
+3.2 Enseignants et enseignantes
+Art. 11
+Mandat
+1 Les enseignants et les enseignantes exercent une activité dans l’enseignement et en règle générale
+
+dans des projets de recherche appliquée et de développement. Ils peuvent fournir des prestations de
+service.
+2 Ils sont tenus de collaborer et de participer à l’organisation et au fonctionnement de la Haute école
+
+pédagogique.
+3 Ils sont tenus de se perfectionner en permanence dans leur domaine d’activité.
+4 Le volume de chaque domaine d’activité est fixé dans chaque description de poste. Celle-ci est revue
+
+chaque année et adaptée selon les besoins.
+Art. 12
+Temps de travail
+1 Le temps de travail annuel des enseignants et des enseignantes correspond en principe à celui du
+
+personnel de l’administration cantonale bernoise.
+2 Un mandat d’enseignant ou d’enseignante de 16 heures hebdomadaires correspond en principe à un
+
+degré d’occupation de 100 pour cent.
+3 Le conseil de l’école fixe les prestations contenues dans le mandat d’enseignant ou d’enseignante ainsi
+
+que le nombre d’heures hebdomadaires dérogeant au principe énoncé à l’alinéa 2 et consacré à des
+formes d’enseignement particulières. Le règlement requiert l’approbation de la Direction de l’instruction
+publique.
+4 Les enseignants et les enseignantes ayant un degré d’occupation de 100 pour cent sont déchargés de
+
+certaines parties de leur mandat d’enseignement s’ils travaillent à des projets de recherche et de
+développement. La décharge est proportionnelle au volume de leur activité dans ces projets.
+5 Les enseignants et les enseignantes dont le degré d’occupation est inférieur à 100 pour cent peuvent
+
+être déchargés de certaines parties de leur mandat d’enseignement ou être engagés en plus de leur
+mandat, s’ils travaillent à des projets de recherche ou de développement.
+Art. 12a [Introduit le 28. 6. 2006]
+Taux d’occupation des enseignants et des enseignantes pratiquant une forme d’enseignement particulière
+1 Les enseignants et les enseignantes pratiquant une forme d’enseignement particulière peuvent être
+
+engagés à un taux d’occupation fluctuant dans une fourchette de 20 pour cent.
+2 L’engagement des enseignants et des enseignantes peut être adapté à l’intérieur de la fourchette au
+
+début de chaque semestre moyennant un préavis de 30 jours.
+3 Dans la législation sur le personnel et sur la Haute école pédagogique germanophone, le taux
+
+d’occupation effectif moyen des cinq dernières années est en principe déterminant pour les dispositions
+relatives au taux d’occupation.
+4 Pour le calcul du droit aux vacances, aux jours de congé et à la formation continue et pour la saisie du
+
+temps de travail annuel, c’est le taux d’occupation effectif actuel à l’intérieur de la fourchette qui est
+déterminant.
+Art. 13
+Exigences
+Les enseignants et les enseignantes qui ne remplissent pas les conditions énoncées à l’article 21, alinéa
+1 LHEP [RSB 436.91] peuvent être engagés s’ils
+a
+
+peuvent fournir autrement que par un diplôme de haute école dans la spécialité à enseigner la
+preuve de leurs aptitudes à exercer dans cette spécialité;
+
+b
+
+peuvent fournir autrement que par un diplôme d’enseignement la preuve d’une expérience de
+l’enseignement de plusieurs années dans le domaine d’activité correspondant ou dans un
+domaine d’activité comparable.
+
+Art. 14
+Classement
+1 Le classement des enseignants et des enseignantes est fixé conformément aux dispositions de la
+
+législation sur le personnel.
+2 Les enseignants et les enseignantes auxquels un mandat d’enseignement à durée déterminée a été
+
+confié pour un semestre ou une année académique peuvent percevoir une rémunération forfaitaire ou être
+rétribués à la leçon.
+3 Le tarif par leçon visé à l’alinéa 2 est de 85 à 260 francs selon la satisfaction des exigences techniques,
+
+méthodologiques et didactiques. Ni allocation sociale ni 13e mois ne sont versés.
+Art. 15
+Octroi d’indemnités de fonction
+1 Les enseignants et les enseignantes qui assument la direction d’un domaine peuvent être déchargés de
+
+certaines parties de leur mandat et perçoivent une indemnité de fonction annuelle de 2000 à 12 000
+francs.
+2 Le conseil de l’école fixe l’ampleur de l’allégement horaire et le montant de l’indemnité de fonction. Le
+
+règlement requiert l’approbation de la Direction de l’instruction publique et est porté à la connaissance de
+la Direction des finances.
+Art. 16
+Fin de l’engagement
+1 Les enseignants et les enseignantes ainsi que l’autorité de nomination peuvent résilier par écrit
+
+l’engagement pour la fin d’un semestre, moyennant un préavis de trois mois.
+2 Les parties peuvent s’entendre sur un autre terme ou délai de préavis que ceux mentionnés à l’alinéa 1.
+
+Art. 17
+Départ à la retraite
+1 Les enseignants et les enseignantes prennent en règle générale leur retraite au plus tard à la fin du
+
+semestre au cours duquel ils atteignent l’âge de 65 ans.
+2 Dans des cas motivés, l’autorité de nomination peut autoriser un enseignant ou une enseignante à
+
+prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l’âge de 65 ans.
+Art. 18
+Congés de recherche ou de formation
+1. Principe et compétence
+1 Des congés de recherche ou de formation sont accordés afin que les enseignants et les enseignantes
+
+puissent se consacrer à des travaux scientifiques et à une formation continue dans leur domaine de
+spécialité en étant déchargés de toute obligation d’enseignement.
+2 L’élargissement ou le développement des compétences que vise l’enseignant ou l’enseignante en
+
+prenant le congé de recherche ou de formation doit présenter un intérêt pour la Haute école pédagogique.
+3 La compétence d’accorder des congés de recherche ou de formation à des enseignants ou
+
+enseignantes est dévolue au recteur ou à la rectrice.
+4 Le ou la responsable d’institut coordonne les demandes de congé des membres de son corps
+
+enseignant et veille à ce que les activités d’enseignement et de recherche ainsi que les services et les
+tâches administratives continuent d’être assurés.
+Art. 19
+2. Nombre et durée
+1 Un enseignant ou une enseignante ne peut obtenir plus de 18 mois de congé pendant toute la durée de
+
+son engagement à la Haute école pédagogique.
+
+2 Un congé de recherche ou de formation dure en règle générale un semestre.
+
+Art. 20
+3. Demande, rapports
+1 En règle générale, un enseignant ou une enseignante doit faire parvenir sa demande de congé au
+
+recteur ou à la rectrice par la voie de service au moins une année avant le début du congé.
+2 La demande de congé doit être motivée. Elle doit en particulier contenir des indications sur le projet
+
+envisagé.
+3 Une fois le congé terminé, il doit faire l’objet d’un rapport écrit au recteur ou à la rectrice.
+
+Art. 21
+4. Conditions
+1 Les conditions d’octroi d’un congé de recherche ou de formation sont
+
+a
+
+un degré d’occupation de 50 pour cent au moins,
+
+b
+
+un engagement à durée indéterminée,
+
+c
+
+l’accomplissement de six années de service révolues et
+
+d
+
+la satisfaction de l’exigence formulée à l’article 18, alinéa 2.
+
+2 Pour le calcul des années de service, les années accomplies dans les instituts de formation du
+
+personnel enseignant du canton de Berne ainsi qu’à la section du «Höheres Lehramt» de l’Université de
+Berne doivent être prises en compte. Les congés de recherche ou de formation ne sont pas comptabilisés
+dans les années de service.
+3 Le dernier congé de recherche ou de formation doit normalement être commencé au plus tard trois ans
+
+avant que la limite d’âge soit atteinte.
+4 A titre exceptionnel et pour de justes motifs, il peut être dérogé aux conditions énoncées à l’alinéa 1.
+
+Art. 22
+5. Remplacement
+1 L’enseignant ou l’enseignante doit, d’entente avec le ou la responsable d’institut, veiller à ce que son
+
+remplacement soit assuré pendant le congé.
+2 Les remplacements sont financés par la réduction salariale de dix pour cent et par d’autres fonds de la
+
+Haute école pédagogique.
+Art. 23
+6. Ajournement
+1 Si un congé de recherche ou de formation doit être ajourné pour un juste motif, la durée d’attente avant
+
+le prochain congé peut être réduite en conséquence.
+2 Si un congé de recherche ou de formation doit être avancé pour un juste motif, la durée d’attente avant
+
+le prochain congé peut être prolongée en conséquence.
+Art. 24
+7. Obligation de rembourser
+1 Si l’enseignant ou l’enseignante quitte le service du canton pendant le congé ou dans les deux ans
+
+suivant le congé, le traitement perçu pendant le congé (allocations sociales exclues) doit être remboursé
+dans les proportions suivantes:
+a
+
+100 pour cent s’il ou si elle quitte le service du canton pendant le congé;
+
+b
+
+50 pour cent s’il ou si elle quitte le service du canton dans l’année qui suit le congé;
+
+c
+
+25 pour cent s’il ou si elle quitte le service du canton au cours de la deuxième année qui suit le
+congé.
+
+2 L’obligation de rembourser ne s’applique pas en cas de décès ou d’invalidité de l’enseignant ou de
+
+l’enseignante.
+
+3 Si l’obligation de rembourser constitue une situation de rigueur particulière pour l’enseignant ou
+
+l’enseignante, le recteur ou la rectrice peut renoncer totalement ou partiellement au remboursement.
+Art. 25
+Activités annexes
+1 Les activités annexes suivantes, exercées dans le domaine de spécialité d’un enseignant ou d’une
+
+enseignante, ne sont pas soumises à autorisation:
+a
+
+les mandats d’enseignement dans d’autres hautes écoles suisses, s’ils ne représentent pas plus
+de deux leçons par semaine,
+
+b
+
+les mandats d’enseignement dans d’autres écoles suisses, s’ils ne représentent pas plus de deux
+leçons par semaine,
+
+c
+
+les charges d’enseignement occasionnelles pour la formation continue en dehors de la Haute
+école pédagogique,
+
+d
+
+les prestations de service fournies occasionnellement, telles que les exposés, les publications
+scientifiques, l’activité d’expert ou d’experte d’examen ainsi que la collaboration à des instances
+scientifiques, artistiques et spécialisées en dehors de la Haute école pédagogique.
+
+2 Toutes les autres activités annexes, notamment des mandats permanents en matière de conseil ou de
+
+formation continue ainsi que des mandats d’administrateur ou d’administratrice sont régies par les
+dispositions des articles 6 à 9.
+3.3 Assistants et assistantes
+Art. 26
+Catégories
+Les assistants et assistantes se répartissent en
+a
+
+maîtres assistants et maîtres assistantes,
+
+b
+
+assistants et assistantes scientifiques,
+
+c
+
+assistants et assistantes auxiliaires.
+
+Art. 27
+Exigences
+1 L’engagement comme maître assistant ou maître assistante requiert un doctorat.
+2 L’engagement comme assistant ou assistante scientifique requiert une licence, un diplôme universitaire
+
+équivalent, un examen d’Etat équivalent ou un autre titre de fin d’études au degré tertiaire.
+3 L’engagement comme assistant ou assistante auxiliaire requiert l’immatriculation en tant qu’étudiant ou
+
+étudiante dans une haute école.
+Art. 28
+Mandat
+1. Maîtres assistants et maîtres assistantes, assistants et assistantes scientifiques
+1 Les maîtres assistants et maîtres assistantes ainsi que les assistants et les assistantes scientifiques
+
+peuvent en particulier être employés pour
+a
+
+participer à la préparation, à la conduite et à l’évaluation de cours,
+
+b
+
+conduire des cours dispensés en parallèle,
+
+c
+
+collaborer à des projets de recherche et de développement,
+
+d
+
+accomplir des mandats dans le domaine des prestations de service.
+
+2 En règle générale, ils poursuivent simultanément leurs propres travaux scientifiques, notamment la
+
+thèse ou l’habilitation.
+3 Ils ont le droit de consacrer un tiers de leur temps de travail à leurs propres travaux scientifiques.
+
+Art. 29
+
+2. Assistants et assistantes auxiliaires
+Les assistants et les assistantes auxiliaires sont employés en fonction de leurs capacités et de leur niveau
+de formation. Leurs responsables hiérarchiques respectifs définissent leurs tâches.
+Art. 30
+Durée de l’engagement
+1 La durée d’engagement des maîtres assistants et des maîtres assistantes ainsi que des assistants et
+
+des assistantes scientifiques est limitée à six ans.
+2 La durée totale des engagements en tant que maître assistant ou maître assistante et assistant ou
+
+assistante scientifique est de dix ans au plus. L’autorité de nomination peut, pour de justes motifs,
+prolonger la durée de l’engagement de deux ans au plus.
+3 La durée de l’engagement en tant qu’assistant ou assistante auxiliaire est de trois ans au plus.
+
+Art. 31
+Fin de l’engagement
+Chacune des parties peut, avant l’échéance de l’engagement à durée déterminée, résilier celui-ci pour la
+fin d’un mois moyennant les délais de préavis suivants:
+a
+
+un mois lorsque l’engagement a duré un an au maximum,
+
+b
+
+deux mois lorsque l’engagement a duré plus d’un an.
+
+3.4 Formateurs et formatrices en établissement
+Art. 32
+Catégories et mandat
+1 Les formateurs et formatrices en établissement se répartissent en
+
+a
+
+formateurs et formatrices en établissement avec mandat élargi,
+
+b
+
+formateurs et formatrices en établissement avec mandat de base.
+
+2 Le mandat élargi comprend la collaboration à la planification de la formation professionnelle pratique, la
+
+collaboration à des unités de formation qui préparent aux stages et dans le cadre desquelles ceux-ci sont
+évalués et d’autres tâches qui découlent de la collaboration avec les enseignants et les enseignantes.
+3 Le mandat de base comprend la préparation, la conduite et l’évaluation des stages des étudiants et des
+
+étudiantes.
+Art. 33
+Classement
+1 Le classement des formateurs et des formatrices en établissement avec mandat élargi est fixé
+
+conformément aux dispositions de la législation sur le personnel.
+2 Une indemnité de 350 francs par semaine de stage est versée aux formateurs et aux formatrices en
+
+établissement avec mandat de base qui s’occupent totalement de l’encadrement d’un étudiant ou d’une
+étudiante pendant son stage.
+3 Pour l’encadrement simultané de plus d’un étudiant ou d’une étudiante, une indemnité de 200 à 300
+
+francs par étudiant ou étudiante et par semaine de stage est versée.
+4 Le conseil de l’école fixe les indemnités pour les différentes formes de stage conformément à l’alinéa 3
+
+ainsi que les indemnités versées en cas d’encadrement à temps partiel. Le règlement édicté requiert
+l’approbation de la Direction de l’instruction publique.
+4. Admission aux formations de base
+4.1 Conditions d’admission
+Art. 34
+Principe
+Quiconque désire étudier et passer des examens à la Haute école pédagogique doit satisfaire aux
+conditions d’admission et être immatriculé.
+
+Art. 35
+Admission sans examen
+1. Cycle préscolaire, cycle primaire et cycle secondaire I
+1 Est admis aux études quiconque possède une maturité gymnasiale reconnue par la Confédération, ou a
+
+suivi une formation préalable reconnue équivalente, ou a obtenu dans une haute école un diplôme
+d’enseignement reconnu en Suisse.
+2 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence de la formation préalable.
+3 Si une formation préalable n’est reconnue que partiellement, il convient de passer un examen
+
+d’admission conformément à l’article 38, alinéa 2.
+Art. 36
+2. Cycle secondaire II
+1 Est admis aux études quiconque a au moins obtenu un diplôme universitaire intermédiaire dans les
+
+disciplines ayant trait à la formation ou un diplôme intermédiaire d’une haute école spécialisée dans des
+domaines dans lesquels aucune formation universitaire n’est proposée.
+2 Avant l’obtention du diplôme de la Haute école pédagogique germanophone, il faut avoir achevé ses
+
+études dans les disciplines spécialisées au sens de l’alinéa 1 en ayant obtenu un master ou un diplôme
+équivalent. [Teneur du 28. 6. 2006]
+3 Si le diplôme de la Haute école pédagogique germanophone est obtenu dans une spécialité, il faut avoir
+
+réussi ses études dans cette spécialité en tant que branche principale ou major. [Introduit le 28. 6. 2006]
+4 Si le diplôme de la Haute école pédagogique germanophone est obtenu dans deux spécialités, il faut
+
+avoir réussi ses études dans la première spécialité en tant que branche principale ou major et dans la
+deuxième spécialité en tant que branche secondaire ou minor avec au moins 60 points ECTS. [Introduit le
+28. 6. 2006]
+5 Le recteur ou la rectrice décide de la reconnaissance de l’équivalence d’un diplôme au sens de l’alinéa
+
+2. [Introduit le 28. 6. 2006]
+Art. 37
+3. Pédagogie curative scolaire
+1 Est admis aux études quiconque
+
+a
+
+possède un diplôme d’enseignement pour cycle préscolaire, le cycle primaire, le cycle
+secondaire I ou II ou a suivi une formation préalable reconnue équivalente et
+
+b
+
+justifie d’une expérience pratique de l’enseignement d’au moins deux ans à un degré
+d’occupation annuel d’au moins 50 pour cent.
+
+2 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence de la formation préalable.
+
+Art. 38
+Admission à l’examen d’admission
+1 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
+
+quiconque a réussi un examen d’admission et dispose de l’une des formations préalables suivantes:
+a
+
+un diplôme d’enseignement reconnu en Suisse, qui n’a pas été obtenu dans une haute école,
+
+b
+
+une maturité professionnelle,
+
+c
+
+un diplôme ou une attestation délivrée par une école de maturité spécialisée ou une école du
+degré diplôme reconnue à l’issue d’une formation de trois ans,
+
+d
+
+un diplôme sanctionnant une formation professionnelle reconnue d’au moins trois ans, assortie
+d’une expérience professionnelle d’au moins trois ans acquise à un degré d’occupation annuel
+d’au moins 50 pour cent.
+
+2 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
+
+quiconque dispose d’une formation préalable partiellement reconnue conformément à l’article 35 et a
+réussi un examen d’admission dans les domaines de la formation préalable qui n’ont pas été reconnus.
+3 L’examen d’admission sert à constater l’acquisition de la culture générale du niveau de la maturité
+
+gymnasiale.
+4 Le conseil de l’école fixe les modalités de détail de l’examen d’admission, en particulier des disciplines à
+
+examiner. Le règlement requiert l’approbation de la Direction de l’instruction publique.
+4.2 Restrictions d’admission
+Art. 39
+Principe
+1 Tous les moyens permettant aux candidats et aux candidates d’accéder à des filières d’études
+
+menacées de restrictions d’admission doivent être mis en œuvre, pour autant que le financement puisse
+être assuré et que la qualité de l’enseignement reste acceptable.
+2 Le Conseil-exécutif peut, sur proposition du conseil de l’école et aux conditions de l’alinéa 1 et de
+
+l’article 30, alinéa 2 LHEP [RSB 436.91], fixer le nombre de places pour la filière d’études concernée et
+décider que les candidats et candidates à cette filière doivent se soumettre à une procédure permettant de
+déterminer leurs aptitudes à y être admis.
+Art. 40
+Procédure permettant de déterminer les aptitudes
+Sur proposition de la Direction d’école, le conseil de l’école édicte un règlement qui fixe sur le plan du
+contenu et de l’organisation la procédure permettant de déterminer les aptitudes. Ce règlement requiert
+l’approbation de la Direction de l’instruction publique.
+5. Indemnisation des membres du conseil de l’école
+Art. 41
+1 L’indemnité journalière des membres du conseil de l’école qui disposent du droit de vote et ne sont pas
+
+des collaborateurs et collaboratrices de la Haute école pédagogique se monte à 250 francs par séance.
+2 Les indemnités forfaitaires annuelles suivantes sont versées en sus:
+
+a
+
+12 000 francs pour le président ou la présidente,
+
+b
+
+6 000 francs pour le vice-président ou la vice-présidente,
+
+c
+
+2 400 francs pour les autres membres disposant du droit de vote et ne faisant pas partie du
+personnel de la Haute école pédagogique.
+
+3 Les indemnités journalières et annuelles sont imputées aux ressources financières ordinaires de la
+
+Haute école pédagogique.
+4 Au surplus, l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
+
+membres des commissions cantonales [RSB 152.256] est applicable.
+6. Administration de la Haute école pédagogique
+Art. 42
+1 Le ou la responsable de l’administration dirige l’administration.
+2 La Haute école pédagogique fixe les modalités de détail concernant l’administration, en particulier ses
+
+tâches et son organisation, dans les statuts.
+7. Commission de recours
+Art. 43
+Composition
+La commission de recours est composée de
+a
+
+trois enseignants et enseignantes,
+
+b
+
+un autre collaborateur ou une autre collaboratrice,
+
+c
+
+un étudiant ou une étudiante.
+
+Art. 44
+
+Quorum et prise de décision
+1 Le quorum de la commission de recours est de trois membres.
+2 La commission de recours prend ses décisions à la majorité des voix exprimées.
+3 Le président ou la présidente participe au vote. En cas d’égalité des voix, la sienne est prépondérante.
+
+Art. 45
+Règlement
+Le conseil de l’école édicte un règlement concernant la commission de recours, qui fixe en particulier son
+mode de travail et qui est approuvé par la Direction de l’instruction publique.
+8. Plan de développement, financement
+8.1 Plan de développement de la Haute école pédagogique
+Art. 46
+Principe
+1 Le plan de développement de la Haute école pédagogique tient compte du programme de législature et
+
+du plan financier du canton.
+2 Il contribue à coordonner la politique cantonale des hautes écoles dans l’ensemble du degré tertiaire et
+
+prend en considération le développement des institutions suisses de formation à ce degré, en particulier
+celui des hautes écoles pédagogiques.
+Art. 47
+Convention de prestations
+1 La convention de prestations entre la Direction de l’instruction publique et la Haute école pédagogique
+
+concrétise les objectifs et les directives du Conseil-exécutif.
+2 Elle contient en particulier les objectifs de prestations que la Haute école pédagogique doit atteindre
+
+dans les domaines des formations de base, de la formation continue, de la recherche et du
+développement, ainsi que des médias didactiques.
+3 Elle fixe par ailleurs les indicateurs et les valeurs cibles pour les objectifs de prestations visés à l’alinéa
+
+2, ainsi que les moyens à prévoir pour la réalisation de ces objectifs dans le cadre du plan intégré
+«mission-financement».
+4 L’Office de l’enseignement supérieur vérifie la réalisation des objectifs de la Haute école pédagogique
+
+lors du controlling annuel.
+5 La convention de prestations est conclue en principe pour quatre ans. Les modifications du plan intégré
+
+«mission-financement» de la Haute école pédagogique qui concernent la Haute école pédagogique
+donnent lieu à une révision et éventuellement à une adaptation de la convention de prestations.
+Art. 48
+Plan intégré «mission-financement» de la Haute école pédagogique
+1 La Direction de l’école élabore le plan intégré «mission-financement» de la Haute école pédagogique.
+
+Celui-ci est adopté par le conseil de l’école.
+2 Le plan intégré «mission-financement» de la Haute école pédagogique définit les mandats attribués aux
+
+instituts en matière d’enseignement, de recherche et développement et de prestations de service, ainsi
+que les ressources prévues à cet effet.
+8.2 Taxes et redevances
+Art. 49
+Formations de base
+1. Taxe d’inscription et taxe d’immatriculation
+1 La taxe d’inscription aux études s’élève à 100 francs.
+2 La taxe d’immatriculation s’élève à 100 francs.
+3 Si l’inscription aboutit à l’immatriculation, la taxe d’inscription tient lieu de taxe d’immatriculation.
+
+Art. 50
+2. Taxe d’études
+La taxe d’études s’élève à 600 francs par semestre.
+Art. 51
+3. Taxes d'examen
+1 Les taxes d’examen perçues pour une filière d’études achevée sans répétition d’examen ne doivent pas
+
+excéder un montant total de 500 francs.
+2 Les taxes perçues pour les différents examens sont fixées dans les règlements d’études.
+3 Si un candidat ou une candidate retire à temps son inscription à l’examen, la taxe d’examen lui est
+
+remboursée. Le délai de retrait admis est fixé dans les règlements d’études.
+4 Les taxes d’examen perçues ne sont pas considérées commes des fonds de tiers.
+
+Art. 52
+Cours préparatoire aux formations de base
+La taxe perçue pour le cours préparatoire aux formations de base s’élève à 600 francs par semestre.
+Art. 53
+Examen d'admission
+La taxe perçue pour l’examen d’admission s’élève à 200 francs.
+Art. 54
+Procédure servant à déterminer les aptitudes
+La taxe perçue pour la procédure servant à déterminer les aptitudes s’élève à 200 francs.
+Art. 55
+Auditeurs et auditrices
+Les auditeurs et les auditrices sont des personnes qui fréquentent certains cours des formations de base
+pour lesquels elles manifestent un intérêt. Ils s’acquittent de 50 francs par heure de cours hebdomadaire
+sur un semestre, mais de 600 francs par semestre au plus.
+2
+3
+
+Art. 56
+Formation continue du corps enseignant
+Le conseil de l’école fixe les taxes pour la formation continue du corps enseignant. Le règlement requiert
+l’approbation de la Direction de l’instruction publique.
+Art. 57
+Prestations de services fournies dans le domaine des médias didactiques
+Le conseil de l’école fixe les taxes pour l’utilisation des prestations de services dans le domaine des
+médias didactiques. Le règlement requiert l’approbation de la Direction de l’instruction publique.
+Art. 58
+Redevance pour les institutions sociales et culturelles
+1 A l’exception des assistants et des assistantes auxiliaires immatriculés comme étudiants et étudiantes,
+
+les collaborateurs et les collaboratrices de la Haute école pédagogique versent une redevance annuelle
+correspondant à un pour mille de leur traitement annuel (13e mois compris, mais allocation sociales
+exclue) pour contribuer au financement des institutions sociales, culturelles et sportives désignées dans
+les statuts de l’école.
+2 Les étudiants et les étudiantes versent une redevance de 24 francs par semestre pour les institutions
+
+sociales, culturelles et sportives désignées dans les statuts de l’école.
+
+Art. 59
+Exemption de taxes
+Les étudiants et les étudiantes immatriculés dans une autre haute école et qui étudient en même temps à
+la Haute école pédagogique dans le cadre d’une convention sont exemptés des taxes d’inscription et
+d’immatriculation, de la taxe d’études et de la redevance pour les institutions sociales et culturelles.
+9. Dispositions transitoires et dispositions finales
+Art. 60
+Profil requis des enseignants et des enseignantes
+Les enseignants et les enseignantes qui étaient engagés jusqu’ici dans les instituts de formation du corps
+enseignant, à la section du «Höheres Lehramt» de l’Université de Berne ou à la «Zentralstelle für
+Lehrerinnen- und Lehrerfortbildung» et au Centre média Schulwarte Berne ainsi que les animateurs et les
+animatrices de cours peuvent être engagés comme enseignants et enseignantes à la Haute école
+pédagogique, par dérogation aux conditions fixées à l’article 13 de la présente ordonnance et à l’article 21,
+alinéa 1 LHEP [RSB 436.91].
+Art. 61
+Etudiants et étudiantes soumis à l’ancien droit
+1 La Haute école pédagogique veille à ce que les étudiants et les étudiants des institutions de formation
+
+du personnel enseignant en place jusqu’ici, qui ont commencé leurs études avant le 31 août 2005 puissent
+les poursuivre et les achever dans le délai approprié conformément au plan d’études et au règlement
+d’examen en vigueur jusqu’ici.
+2 Le délai visé à l’alinéa 1 expire en règle générale deux ans après la date normale de fin des études à
+
+plein-temps. Dans des cas motivés, le ou la responsable d’institut peut prolonger ce délai.
+Art. 62
+Premiers examens d’admission
+Le conseil de l’école fondateur/premier conseil de l’école édicte le règlement visé à l’article 38, alinéa 4
+dans un délai permettant l’organisation des premiers examens d’admission avant le début du semestre
+d’hiver 2005/2006.
+Art. 63
+Modification d’actes législatifs
+Les actes législatifs suivants sont modifiés:
+1. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE): [Abrogée par O
+du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
+
+2. Ordonnance du 27 mai 1998 sur l’Université (OUni): [RSB 436.111.1]
+3. Ordonnance du 5 mai 2004 sur la Haute école spécialisée bernoise (OHESB): [RSB 436.811]
+Art. 64
+Abrogation d’actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. Verordnung vom 15. August 2001 über die deutschsprachige Lehrerinnen- und Lehrerbildung
+(LLBV) (RSB 430.210.131, seulement en allemand),
+2. Ordonnance du 7 janvier 1976 concernant les commissions chargées du perfectionnement du
+corps enseignant et le Centre de formation continue du corps enseignant de langue allemande
+(Zentralstelle für die Lehrerinnen- und Lehrfortbildung) (RSB 430.210.42),
+3. Ordonnance du 21 août 1985 concernant l’Ecole normale de pédagogie spécialisée pour la partie
+germanophone du canton de Berne (RSB 430.210.511),
+4. Verordnung vom 26. Juni 2002 über die Ausbildung der Lehrkräfte für Schulische Heilpädagogik
+(RSB 430.210.71, seulement en allemand),
+5. Ordonnance du 22 novembre 1977 sur la formation, les examens et le brevet de maître de
+l’enseignement secondaire supérieur (RSB 430.214.11),
+
+6. Ordonnance du 16 septembre 1992 concernant la formation, les examens et le diplôme des
+maîtres et maîtresses de branches économiques (magister rerum politicarum) (RSB 430.215.1).
+Art. 65
+Abrogation d’arrêtés du Conseil-exécutif
+Les arrêtés du Conseil-exécutif suivants sont abrogés:
+1. Regierungsratsbeschluss 1499 vom 25. Juni 1997 über die Universität; Abteilung für das Höhere
+Lehramt, Vergütungen für Lehrpraktika,
+2. Regierungsratsbeschluss 2570 vom 29. August 2001 über die Genehmigung der
+Aufsichtskommission des Institutes für Lehrerinnen- und Lehrerbildung Pädagogisches
+Ausbildungszentrum NMS,
+3. Regierungsratsbeschluss 1558 vom 8. Mai 2002 über die Aufsichtskommission des Institutes für
+Schulische Heilpädagogik; Wahl der Kommissionsmitglieder,
+4. Regierungsratsbeschluss 2546 vom 3. Juli 2002 über das Amt für Lehrerinnen-, Lehrer- und
+Erwachsenenbildung: Aufsichtskommission des Institutes für Allgemeinbildende Studien (ASFB),
+5. Regierungsratsbeschluss 3087 vom 28. August 2002 über die Aufsichtskommission des Institutes
+für die Grundausbildung der Lehrpersonen für die Sekundarstufe I,
+6. Regierungsratsbeschluss 3088 vom 28. August 2002 über die Kantonale Diplomprüfungs- und
+Diplomanerkennungskommission,
+7. Regierungsratsbeschluss 3514 vom 16. Oktober 2002 über die Aufsichtskommission des
+Institutes für die Grundausbildung der Lehrpersonen für den Kindergarten und die Primarstufe
+Bern Marzili,
+8. Regierungsratsbeschluss 0438 vom 11. Februar 2004 über den Stellenplan der Institute und
+Organe der Lehrerinnen- und Lehrerbildung,
+9. Regierungsratsbeschluss 0769 vom 10. März 2004 über die Kantonale Konferenz der
+Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt Präsident und Vizepräsident; Neuwahl
+Präsidium und Vizepräsidium.
+Art. 66
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er septembre 2005.
+Berne, le 13 avril 2005
+Au nom du Conseil-exécutif,
+la présidente: Egger-Jenzer
+le chancelier: Nuspliger
+Appendice
+13.4.2005 O
+ROB 05–34; en vigueur dès le 1. 9. 2005
+Modification
+28.6.2006 O
+ROB 06–77; en vigueur dès le 1. 9. 2006
