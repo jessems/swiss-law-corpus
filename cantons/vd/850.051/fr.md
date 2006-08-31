@@ -3,607 +3,1216 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2006-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3467deba-f6d2-40fe-a817-b36259620dcd/html"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/114198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
-format: "portal-html"
+format: "pdf"
 ---
 
+850.051
 LOI
-
 sur l'action sociale vaudoise
-
 (LASV)
-
-du 2 décembre 2003
+du 2 décembre 2003 (état: 01.09.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu les articles 12, 41, 115 de la Constitution fédérale
-
-vu l'article 60 de la Constitution du canton de Vaud[^1]
-
+vu les articles 12, 41, 115 de la Constitution fédérale A
+vu l'article 60 de la Constitution du canton de Vaud B
 vu le projet de loi présenté par le Conseil d'Etat
 
-décrète
+TITRE I
+Art. 1
 
-# Titre I Dispositions générales
+DISPOSITIONS GÉNÉRALES
+But 2
 
-###### Art. 1 But[^2]
+1
 
-<sup>1</sup> La présente loi a pour but de venir en aide aux personnes ayant des difficultés sociales ou dépourvues des moyens nécessaires à la satisfaction de leurs besoins indispensables pour mener une existence conforme à la dignité humaine.
+La présente loi a pour but de venir en aide aux personnes ayant des difficultés sociales ou dépourvues des moyens nécessaires à la satisfaction de leurs besoins indispensables pour mener une existence conforme à la dignité humaine.
 
-<sup>2</sup> Elle règle l'action sociale cantonale (ci-après : action sociale) qui comprend la prévention, l'appui social et le revenu d'insertion (ci-après : RI).
+2
 
-###### Art. 2 Catégorisation des prestations[^3]
+Elle règle l'action sociale cantonale (ci-après : action sociale) qui comprend la
+prévention, l'appui social et le revenu d'insertion (ci-après : RI).
+3
 
-<sup>1</sup> Selon la catégorisation des prestations prévue par l'article 3 de la loi sur l'organisation et le financement de la politique sociale (ci-après : LOF)[^4] , la prestation financière du RI est une prestation absolue, les mesures d'insertion sociale du RI et d'appui social sont des prestations relatives, alors que les mesures de prévention peuvent constituer des prestations relatives ou optionnelles.
+Elle définit également les conditions d'octroi et le contenu du droit à l'aide dans
+les situations de détresse au sens des articles 12 de la Constitution fédérale A, 33 et
+34 de la Constitution vaudoise du 14 avril 2003 B (ci-après : aide d'urgence).
+Art. 2
 
-###### Art. 3 Subsidiarité
+Catégorisation des prestations 2
 
-<sup>1</sup> L'aide financière aux personnes est subsidiaire à l'entretien prodigué par la famille à ses membres, aux prestations des assurances sociales et aux autres prestations sociales, fédérales, cantonales, communales ou privées; elle peut, le cas échéant, être accordée en complément de revenu ou à titre d'avance sur prestations sociales.
+1
 
-<sup>2</sup> La subsidiarité de l'aide implique pour les requérants l'obligation d'entreprendre toutes démarches utiles auprès des personnes ou organismes concernés pour éviter ou limiter leur prise en charge financière.
+Selon la catégorisation des prestations prévues par l'article 3 de la loi sur l'organisation et le financement de la politique sociale (ci-après : LOF) A, l'aide d'urgence
+et la prestation financière du RI sont des prestations absolues, les mesures d'insertion sociale du RI et d'appui social sont des prestations relatives, alors que les mesures de prévention peuvent constituer des prestations relatives ou optionnelles.
+Art. 3
+1
 
-###### Art. 4 Champ d'application[^5]
+Subsidiarité
 
-<sup>1</sup> Les dispositions de la présente loi, sous réserve de celles relatives aux mesures d'insertion sociale, s'appliquent aux personnes domiciliées ou en séjour dans le canton.
+L'aide financière aux personnes est subsidiaire à l'entretien prodigué par la famille
+à ses membres, aux prestations des assurances sociales et aux autres prestations so-
 
-<sup>2</sup> La législation fédérale et les conventions internationales demeurent réservées.
+850.051
 
-###### Art. 5 Autorités compétentes[^6]
+L. action sociale vaudoise
 
-<sup>1</sup> Sous réserve des compétences du Conseil de politique sociale, le département chargé des affaires sociales (ci-après : le département) est l'autorité compétente pour définir et organiser l'action sociale.
+ciales, fédérales, cantonales, communales ou privées; elle peut, le cas échéant, être
+accordée en complément de revenu ou à titre d'avance sur prestations sociales.
+2
 
-<sup>2</sup> L'action sociale est appliquée par le département, les communes, les associations de communes, le Centre social cantonal, le Centre social d'intégration des réfugiés et les organes délégataires.
+La subsidiarité de l'aide implique pour les requérants l'obligation d'entreprendre
+toutes démarches utiles auprès des personnes ou organismes concernés pour éviter
+ou limiter leur prise en charge financière.
+Art. 4
 
-<sup>3</sup> La commune ou l'association de communes confie les tâches d'action sociale à un service communal, respectivement au Centre social régional (ci-après : CSR) ou au Centre social intercommunal (ci-après : CSI).
+Champ d'application 2
 
-<sup>4</sup> Les compétences du Département de l'économie (ci-après : DEC) en matière d'insertion professionnelle fondées sur la loi sur l'emploi et l'aide aux chômeurs sont réservées.
+1
+Les dispositions de la présente loi s'appliquent aux personnes domiciliées ou en
+séjour dans le canton.
+2
 
-###### Art. 6 Organisation territoriale
+La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers, à l'exception des dispositions
+relatives à l'aide d'urgence.
+Art. 4a
 
-<sup>1</sup> Le canton est divisé en régions d'action sociale (ci-après : RAS) dont les limites sont fixées par le Conseil d'Etat sur préavis des communes.
+Aide d'urgence 2
 
-<sup>2</sup> Les limites peuvent être modifiées avec l'accord du Conseil d'Etat, sur demande des autorités concernées.
+1
 
-<sup>3</sup> Les communes sont autorisées à se regrouper en associations de communes, au sens des articles 112 et suivants de la loi sur les communes .
+Toute personne résidant dans le canton a droit au minimum à l'aide d'urgence si
+elle n'est plus en mesure de subvenir à son entretien en raison d'une situation de
+détresse présente ou inéluctable.
+2
+L'aide d'urgence doit en principe être sollicitée par le bénéficiaire, à qui il peut
+être demandé de collaborer à l'établissement de ses besoins et de quérir les prestations accordées.
+3
 
-<sup>4</sup> Lorsqu'une commune forme à elle seule une région ou qu'elle n'entend pas s'associer avec les autres communes de la RAS, les tâches résultant de la présente loi sont exercées par la commune en lieu et place de l'association de communes. L'article 126a de la loi sur les communes est réservé.
+L'aide d'urgence est dans la mesure du possible allouée sous forme de prestations
+en nature. Elle comprend en principe :
+a.
+b.
+c.
+d.
+Art. 5
 
-# Titre II Organisation
+le logement, en règle générale, dans un lieu d'hébergement collectif;
+la remise de denrées alimentaires et d'articles d'hygiène;
+les soins médicaux d'urgence dispensés en principe par la Policlinique
+Médicale Universitaire (PMU), en collaboration avec les Hospices cantonaux/CHUV;
+l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
+Autorités compétentes
 
-## Chapitre I Compétences des autorités cantonales
+1
 
-###### Art. 7 Compétences générales[^7]
+Sous réserve des compétences du Conseil de politique sociale, le département
+chargé des affaires sociales (ci-après : le département) A est l'autorité compétente
+pour définir et organiser l'action sociale.
+2
 
-<sup>1</sup> Le département :
+L'action sociale est appliquée par le département, les communes, les associations
+de communes, le Centre social cantonal, le Centre social d'intégration des réfugiés
+et les organes délégataires.
+3
 
-- a. veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi ; les dispositions des articles 137 et suivants de la loi sur les communes[^8] s'appliquent par analogie ;
-- b. prend toute mesure utile pour déceler rapidement de nouvelles problématiques sociales susceptibles de justifier ou modifier son intervention ;
-- c. contrôle l'application de la présente loi, des directives du département et vérifie les données financières et administratives qui en découlent ;
-- d. collabore avec les partenaires publics et privés et veille à une bonne coordination de l'action sociale ;
-- e. organise, avec le Service de l'emploi (ci-après : SDE) la collaboration des Offices régionaux de placement (ci-après : ORP) avec les autorités d'application en matière d'insertion ;
-- f. élabore les directives nécessaires au fonctionnement de l'action sociale ;
-- g. assure la formation des collaborateurs du département et, conjointement avec les associations de communes, celle des autorités d'application pour l'exécution de la présente loi ;
-- h. exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code civil ;
-- i. engage la poursuite en vue de l'exécution forcée des décisions entrées en force au sens de l'article 43 de la présente loi ;
-- j. avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales compétentes les infractions à la présente loi ;
-- k. signale à la justice de paix les cas où une tutelle devrait être instituée (art. 369, al. 2 du Code civil ; art. 379 du Code de procédure civile) ;
-- l. cautionne, sur demande des autorités d'application, l'allocation par celles-ci d'aides financières exceptionnelles ;
-- m. signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent leurs devoirs envers leurs pupilles relevant de la présente loi ;
-- n. traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des étrangers ;
-- o. traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux Confédérés.
+La commune ou l'association de communes confie les tâches d'action sociale à un
+service communal, respectivement au Centre social régional (ci-après : CSR) ou
+au Centre social intercommunal (ci-après : CSI).
 
-###### Art. 8 Compétences particulières[^9]
+850.051
 
-<sup>1</sup> Le département applique l'action sociale dans certains domaines ou pour certaines catégories de personnes, notamment :
+Aide sociale
+4
 
-- a. l'aide aux personnes sous mandat suivies par la Fondation vaudoise de probation ;
-- b. l'aide aux personnes suivies par l'Office du tuteur général ;
-- c. l'aide aux victimes d'infractions.
+Les compétences du Département de l'économie (ci-après : DEC) en matière d'insertion professionnelle fondées sur la loi sur l'emploi et l'aide aux chômeurs B sont
+réservées.
+Art. 6
 
-<sup>2</sup> Le département, par le Service des assurances sociales et de l'hébergement (ci- après : SASH), applique l'aide aux personnes hospitalisées, ainsi qu'aux personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt public au sens de l'article 68 de la présente loi.
+Organisation territoriale
 
-###### Art. 9 Délégation
+1
 
-<sup>1</sup> Le département peut déléguer, partiellement ou totalement, les compétences de son ressort mentionnées à l'article 8 à des organismes publics ou privés à but non lucratif.
+Le canton est divisé en régions d'action sociale (ci-après : RAS) dont les limites
+sont fixées par le Conseil d'Etat sur préavis des communes.
+2
 
-<sup>2</sup> Les dépenses effectuées par ces organismes dans le cadre de leur mandat peuvent leur être remboursées.
+Les limites peuvent être modifiées avec l'accord du Conseil d'Etat, sur demande
+des autorités concernées.
 
-###### Art. 10 Contrats de prestations
+3
 
-<sup>1</sup> L'Etat peut conclure des contrats de prestations avec les autorités d'application de l'action sociale.
+Les communes sont autorisées à se regrouper en associations de communes, au
+sens des articles 112 et suivants de la loi sur les communes A.
+4
+Lorsqu'une commune forme à elle seule une région ou qu'elle n'entend pas s'associer avec les autres communes de la RAS, les tâches résultant de la présente loi
+sont exercées par la commune en lieu et place de l'association de communes. L'article 126a de la loi sur les communes est réservé.
 
-###### Art. 11 Directives de financement[^10]
+TITRE II
 
-<sup>1</sup> A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement des autorités d'application.
+ORGANISATION
 
-###### Art. 12 Informatique
+Chapitre I
 
-<sup>1</sup> Le département fournit aux autorités d'application les prestations informatiques telles que matériel, logiciel, prestations d'exploitation et soutien aux utilisateurs, qu'il reconnaît comme nécessaires pour satisfaire les exigences qu'il émet.
+Compétences des autorités cantonales
 
-<sup>2</sup> Le département peut déléguer à une autorité d'application tout ou partie de la fourniture de prestations informatiques. Cette délégation est subordonnée au respect des procédures, directives et prérequis techniques émis par le département.
+Art. 7
+1
 
-###### Art. 13 Qualité des prestations
+Compétences générales
 
-<sup>1</sup> Le département procède à des contrôles réguliers pour évaluer la qualité des prestations fournies dans le cadre de la présente loi. Sont réputées de qualité les prestations conformes aux contrats de prestations conclus ou aux directives émises.
+Le département :
+a.
 
-<sup>2</sup> Il peut en confier l'exécution à un tiers.
+veille en tant qu'autorité de surveillance, à l'application conforme de la
+présente loi; les dispositions des articles 137 et suivants de la loi sur les
+communes A s'appliquent par analogie;
 
-<sup>3</sup> Il veille à la promotion et au maintien de la qualité des prestations et à leur adéquation aux besoins des bénéficiaires.
+b.
 
-<sup>4</sup> Si nécessaire, il définit les mesures à prendre pour assurer la qualité des prestations.
+prend toute mesure utile pour déceler rapidement de nouvelles problématiques sociales susceptibles de justifier ou modifier son intervention;
 
-###### Art. 14 Evaluation
+c.
 
-<sup>1</sup> Les effets de la présente loi sont évalués périodiquement.
+contrôle l'application de la présente loi, des directives du département et
+vérifie les données financières et administratives qui en découlent;
 
-<sup>2</sup> Le Service cantonal de recherche et d'information statistiques (SCRIS) est chargé, en collaboration avec le département, de définir, rassembler, traiter et analyser les données collectées par le département et les autorités d'application.
+d.
 
-## Chapitre II Compétences des communes, des associations de communes, respectivement des Centres sociaux régionaux ou intercommunaux et des autres autorités d'application
+collabore avec les partenaires publics et privés et veille à une bonne coordination de l'action sociale;
 
-###### Art. 15 Centre social cantonal[^11]
+e.
 
-<sup>1</sup> Il est institué, au sein du Service de prévoyance et aide sociales (ci-après : SPAS), un Centre social cantonal (ci-après : CSC).
+organise, avec le Service de l'emploi (ci-après : SDE) la collaboration des
+Offices régionaux de placement (ci-après : ORP) avec les autorités d'application en matière d'insertion;
 
-<sup>2</sup> Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3 de la loi fédérale sur l'assistance des Suisses de l'étranger[^12] .
+f.
 
-###### Art. 16 Centre social d'intégration des réfugiés[^13]
+élabore les directives nécessaires au fonctionnement de l'action sociale;
 
-<sup>1</sup> Il est institué, au sein du SPAS, un Centre social d'intégration des réfugiés (ci-après : CSIR).
+g.
 
-<sup>2</sup> Le CSIR est compétent pour appliquer l'action sociale aux personnes réfugiées statutaires au bénéfice d'une autorisation de séjour ou d'établissement depuis moins de cinq ans dès la décision d'octroi d'asile.
+assure la formation des collaborateurs du département et, conjointement
+avec les associations de communes, celle des autorités d'application pour
+l'exécution de la présente loi;
 
-###### Art. 17 Organisation
+850.051
+h.
+i.
+j.
+k.
+l.
+m.
+n.
+o.
+Art. 8
 
-<sup>1</sup> Le département peut redimensionner le CSIR en fonction du nombre de réfugiés statutaires bénéficiaires du RI.
+L. action sociale vaudoise
 
-<sup>2</sup> Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont au bénéfice d'un contrat de travail soumis à la loi sur le personnel[^14] , à l'exception des dispositions relatives à la résiliation du contrat et à la suppression du poste, pour lesquelles le Code des obligations[^15] est applicable et à titre de droit cantonal supplétif.
+exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code
+civil B;
+engage la poursuite en vue de l'exécution forcée des décisions entrées en
+force au sens de l'article 43 de la présente loi;
+avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales
+compétentes les infractions à la présente loi;
+signale à la justice de paix les cas où une tutelle devrait être instituée (art.
+369, al. 2 du Code civil; art. 379 du Code de procédure civile C);
+cautionne, sur demande des autorités d'application, l'allocation par cellesci d'aides financières exceptionnelles;
+signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent
+leurs devoirs envers leurs pupilles relevant de la présente loi;
+traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des
+étrangers;
+traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux
+Confédérés.
+Compétences particulières 1
 
-###### Art. 18 Attributions des autorités d'application[^16]
+1
 
-<sup>1</sup> Les communes, les associations de communes, par le biais des CSR ou des CSI, le CSC, le CSIR et les organes délégataires ont notamment pour attributions de :
+Le département applique l'action sociale dans certains domaines ou pour certaines
+catégories de personnes, notamment :
+a.
 
-- a. prêter leur concours en matière de prévention et dans l'élaboration de projets d'insertion ;
-- b. appliquer l'action sociale et fournir au département toutes informations relatives à l'exécution de la présente loi, au moyen, notamment, des supports informatiques définis par le département ;
-- c. informer le public sur les services à disposition ;
-- d. signaler aux autorités compétentes les nouvelles problématiques nécessitant leur intervention et proposer des solutions ;
-- e. offrir un appui social aux personnes en difficulté ;
-- f. rendre les décisions en matière de RI, y compris celles concernant le remboursement des prestations reçues indûment ; la commune de domicile du bénéficiaire est informée de l'octroi et de la suppression du RI ;
-- g. verser les montants alloués et vérifier l'évolution de la situation financière et familiale du bénéficiaire ;
-- h. élaborer, négocier et signer avec le bénéficiaire le contrat d'insertion sociale lorsqu'une mesure est accordée ;
-- i. assurer le suivi de l'insertion en collaboration avec les ORP et les autres services concernés ;
-- j. transmettre au département les formulaires de notification s'agissant des dossiers relevant des lois fédérales et des conventions internationales ;
-- k. signaler à la justice de paix les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs pupilles relevant de la présente loi ;
-- l. signaler au Département de la formation et de la jeunesse, Service de protection de la jeunesse, les situations touchant des personnes mineures nécessitant des mesures de protection de la jeunesse ;
-- m. solliciter la collaboration des services sociaux cantonaux, des organismes publics ou privés et des organes délégataires qui poursuivent, sur le plan local et régional, des buts proches ou similaires à ceux qui sont fixés par la présente loi ;
-- n. signaler au département les infractions à la présente loi.
+l'aide aux personnes sous mandat suivies par la Fondation vaudoise de
+probation;
+b.
+l'aide aux personnes suivies par l'Office du tuteur général;
+c.
+l'aide aux victimes d'infractions.
+2
+Le département, par le Service des assurances sociales et de l'hébergement (ciaprès : SASH), applique l'aide aux personnes hospitalisées, ainsi qu'aux personnes
+hébergées dans des établissements médico-sociaux non reconnus d'intérêt public
+au sens de l'article 68 de la présente loi.
+Art. 9
 
-###### Art. 19 Frais de sépulture
+Délégation
 
-<sup>1</sup> Les communes assument les frais de sépulture des Vaudois indigents décédés sur leur territoire, sous réserve des conventions que l'Etat passe avec les communes où se trouve un hôpital ou un établissement médico-social.
+1
 
-<sup>2</sup> Les frais de sépulture des Confédérés et des étrangers indigents qui ne sont pas obligatoirement à la charge des communes en vertu d'une autre disposition légale sont assumés par l'Etat.
+Le département peut déléguer, partiellement ou totalement, les compétences de
+son ressort mentionnées à l'article 8 à des organismes publics ou privés à but non
+lucratif.
 
-# Titre III Action sociale
+2
 
-## Chapitre I Prévention sociale
+Les dépenses effectuées par ces organismes dans le cadre de leur mandat peuvent
+leur être remboursées.
+Art. 10
 
-###### Art. 20 Définition[^17]
+1
 
-<sup>1</sup> La prévention sociale comprend toute mesure générale ou particulière permettant de rechercher les causes de pauvreté et d'exclusion sociale, d'en atténuer les effets, et d'éviter le recours durable aux services d'aide.
+Contrats de prestations
 
-<sup>2</sup> Le département s'efforce par des dispositions appropriées de prévenir les causes de pauvreté et d'exclusion sociale.
+L'Etat peut conclure des contrats de prestations avec les autorités d'application de
+l'action sociale.
 
-###### Art. 21 Information
+850.051
 
-<sup>1</sup> Le département et les autorités d'application de la présente loi informent la population sur les problèmes sociaux et les dispositifs d'action sociale.
+Aide sociale
 
-###### Art. 22 Aide aux organismes privés
+Art. 11
 
-<sup>1</sup> Le département et les communes peuvent soutenir la création et l'activité d'organismes privés à but non lucratif lorsque leur action tend à prévenir les difficultés sociales visées par la présente loi ou à compléter les tâches des autorités compétentes en matière d'action sociale.
+Directives de financement
 
-###### Art. 23 Collaboration
+1
+A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement des autorités d'application.
 
-<sup>1</sup> Le département favorise la collaboration avec les services publics et privés actifs dans le domaine de la prévention sociale.
+Art. 12
 
-## Chapitre II Appui social
+Informatique
 
-###### Art. 24 Définition
+1
 
-<sup>1</sup> L'appui social est une aide personnalisée qui comprend l'activité d'encadrement, de soutien, d'écoute, d'information et de conseil. Il peut prendre également la forme d'interventions en faveur des personnes concernées auprès d'autres organismes, dans le but notamment de prévenir le recours au RI.
+Le département fournit aux autorités d'application les prestations informatiques
+telles que matériel, logiciel, prestations d'exploitation et soutien aux utilisateurs,
+qu'il reconnaît comme nécessaires pour satisfaire les exigences qu'il émet.
 
-###### Art. 25 Bénéficiaires
+2
 
-<sup>1</sup> L'appui social s'adresse à toute personne en difficulté.
+Le département peut déléguer à une autorité d'application tout ou partie de la fourniture de prestations informatiques. Cette délégation est subordonnée au respect
+des procédures, directives et prérequis techniques émis par le département.
+Art. 13
 
-###### Art. 26 Collaboration
+Qualité des prestations
 
-<sup>1</sup> Le département et les communes peuvent encourager la création et l'activité d'organismes publics ou privés à but non lucratif qui offrent des prestations d'appui social.
+1
 
-## Chapitre III Revenu d'insertion
+Le département procède à des contrôles réguliers pour évaluer la qualité des prestations fournies dans le cadre de la présente loi. Sont réputées de qualité les prestations conformes aux contrats de prestations conclus ou aux directives émises.
 
-###### Art. 27 Définition
+2
 
-<sup>1</sup> Le RI comprend une prestation financière et peut, cas échéant, également comprendre des prestations sous forme de mesures d'insertion sociale ou professionnelle.
+Il peut en confier l'exécution à un tiers.
 
-###### Art. 28 Autorités compétentes
+3
 
-<sup>1</sup> Le département, SPAS et le DEC, SDE, sont respectivement compétents pour l'insertion sociale et pour l'insertion professionnelle.
+Il veille à la promotion et au maintien de la qualité des prestations et à leur adéquation aux besoins des bénéficiaires.
 
-###### Art. 29 Collaboration
+4
 
-<sup>1</sup> Le département et le DEC coordonnent leurs actions en matière d'insertion sociale et professionnelle dans leur domaine respectif.
+Si nécessaire, il définit les mesures à prendre pour assurer la qualité des prestations.
+Art. 14
 
-<sup>2</sup> Ils organisent la collaboration entre les organes d'application.
+1
 
-###### Art. 30 Communication et renseignements
+Evaluation
 
-<sup>1</sup> Aux fins de déterminer le droit au RI et aux mesures d'insertion et d'assurer le suivi des bénéficiaires, le SPAS et le SDE ainsi que les organes d'application se transmettent notamment :
+Les effets de la présente loi sont évalués périodiquement.
 
-- a. les données d'identification du bénéficiaire;
-- b. les données relatives au RI;
-- c. les conclusions du bilan professionnel et du bilan social et la stratégie d'insertion;
-- d. les données relatives aux mesures d'insertion professionnelle et sociale;
-- e. les données relatives aux sanctions.
+2
 
-### Section I Prestation financière
+Le Service cantonal de recherche et d'information statistiques (SCRIS) est chargé,
+en collaboration avec le département, de définir, rassembler, traiter et analyser les
+données collectées par le département et les autorités d'application.
 
-###### Art. 31 Définition[^18]
+Chapitre II
 
-<sup>1</sup> La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les limites fixées par le règlement[^19] .
+Art. 15
+1
 
-<sup>2</sup> La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources du requérant, de son conjoint ou concubin faisant ménage commun avec lui et de ses enfants à charge.
+Compétences des communes, des associations de
+communes, respectivement des Centres sociaux régionaux ou intercommunaux et des autres autorités
+d'application
+Centre social cantonal
 
-<sup>3</sup> Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité lucrative, à condition que cette activité ne constitue pas une mesure d'insertion professionnelle. Le règlement fixe les modalités et le montant de la franchise.
+Il est institué, au sein du Service de prévoyance et aide sociales (ci-après : SPAS),
+un Centre social cantonal (ci-après : CSC).
 
-###### Art. 32 Limites de fortune[^20]
+850.051
 
-<sup>1</sup> Cette prestation financière est versée selon les conditions de ressources prévues par la Conférence suisse des institutions d'action sociale (CSIAS).
+L. action sociale vaudoise
 
-###### Art. 33 Frais particuliers et charges[^21]
+2
 
-<sup>1</sup> Selon les cas, certaines charges peuvent être déduites du revenu et des frais particuliers peuvent être payés en raison de problèmes en relation, notamment, avec l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
+Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3 de la loi fédérale sur l'assistance des
+Suisses de l'étranger A.
+Art. 16
 
-###### Art. 34 Bénéficiaires
+Centre social d'intégration des réfugiés
 
-<sup>1</sup> La prestation financière est accordée à toute personne qui se trouve dépourvue des moyens nécessaires pour satisfaire les besoins vitaux et d'autres besoins personnels spécifiques importants.
+1
 
-###### Art. 35 Dessaisissement
+Il est institué, au sein du SPAS, un Centre social d'intégration des réfugiés (ciaprès : CSIR).
+2
 
-<sup>1</sup> Celui qui se sera dessaisi de sa fortune et se trouvera de ce fait dans l'indigence pourra se voir refuser toute prestation au titre du RI ou n'obtenir que des prestations réduites.
+Le CSIR est compétent pour appliquer l'action sociale aux personnes réfugiées
+statutaires au bénéfice d'une autorisation de séjour ou d'établissement depuis
+moins de cinq ans dès la décision d'octroi d'asile.
+Art. 17
 
-<sup>2</sup> Si le dessaisissement a lieu pendant la période durant laquelle le RI est octroyé, les prestations versées à ce titre pourront être soit supprimées soit réduites.
+Organisation
 
-###### Art. 36 Prestation financière
+1
 
-<sup>1</sup> La prestation financière, dont l'importance et la durée dépendent de la situation particulière du bénéficiaire, est versée complètement ou en complément de revenus ou encore à titre d'avance remboursable sur des prestations d'assurances sociales ou privées et d'avances sur pensions alimentaires.
+Le département peut redimensionner le CSIR en fonction du nombre de réfugiés
+statutaires bénéficiaires du RI.
 
-###### Art. 37 Biens immobiliers[^22]
+2
 
-<sup>1</sup> Exceptionnellement, le RI peut être accordé à une personne propriétaire d'un bien immobilier, si ce bien lui sert de demeure permanente. L'immeuble peut alors être grevé d'un gage au profit de l'Etat.
+Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont
+au bénéfice d'un contrat de travail soumis à la loi sur le personnel A, à l'exception
+des dispositions relatives à la résiliation du contrat et à la suppression du poste,
+pour lesquelles le Code des obligations B est applicable et à titre de droit cantonal
+supplétif.
+Art. 18
 
-<sup>2</sup> Peuvent être grevés de ce gage les immeubles inscrits au registre foncier au nom de l'intéressé, au nom de son conjoint ou de son concubin.
+Attributions des autorités d'application
 
-<sup>3</sup> L'inscription, de même que la radiation ont lieu sur réquisition du SPAS.
+1
 
-###### Art. 38 Obligation de renseigner[^23]
+Les communes, les associations de communes, par le biais des CSR ou des CSI,
+le CSC, le CSIR et les organes délégataires ont notamment pour attributions de :
+a.
 
-<sup>1</sup> La personne qui sollicite une aide est tenue de fournir des renseignements complets sur sa situation personnelle et financière et d'autoriser l'autorité compétente à prendre des informations à son sujet. Elle doit signaler sans retard tout changement de sa situation pouvant entraîner la réduction ou la suppression des prestations.
+prêter leur concours en matière de prévention et dans l'élaboration de projets d'insertion;
 
-<sup>2</sup> Les autorités administratives communales et cantonales, les employeurs et les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement aux autorités d'assistance les renseignements et pièces nécessaires à l'application de la présente loi.
+b.
 
-###### Art. 39 Enquête[^24]
+appliquer l'action sociale et fournir au département toutes informations
+relatives à l'exécution de la présente loi, au moyen, notamment, des supports informatiques définis par le département;
 
-<sup>1</sup> Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée sur la situation financière ou personnelle d'un bénéficiaire.
+c.
 
-<sup>2</sup> L'enquête est confiée à un collaborateur spécialisé.
+informer le public sur les services à disposition;
 
-<sup>3</sup> L'enquêteur décide des moyens d'investigation. Il a accès à l'entier du dossier. Il peut exiger toutes les pièces utiles notamment du bénéficiaire ou de tiers susceptibles de détenir des informations.
+d.
 
-<sup>4</sup> L'ensemble des pièces constituées et le rapport de l'enquêteur sont adressés à l'autorité d'application et au département.
+signaler aux autorités compétentes les nouvelles problématiques nécessitant leur intervention et proposer des solutions;
 
-###### Art. 40 Obligation de collaboration[^25]
+e.
 
-<sup>1</sup> La personne au bénéfice d'une aide doit collaborer avec l'autorité d'application.
+offrir un appui social aux personnes en difficulté;
 
-<sup>2</sup> Elle doit tout mettre en oeuvre afin de retrouver son autonomie.
+f.
 
-###### Art. 41 Obligation de rembourser[^26]
+rendre les décisions en matière de RI, y compris celles concernant le remboursement des prestations reçues indûment; la commune de domicile du
+bénéficiaire est informée de l'octroi et de la suppression du RI;
 
-<sup>1</sup> La personne qui, dès la majorité, a obtenu des prestations du RI, y compris les frais particuliers ou aides exceptionnelles, est tenue au remboursement :
+g.
 
-- a. lorsqu'elle les a obtenues indûment ; le bénéficiaire de bonne foi n'est tenu à restitution, totale ou partielle, que dans la mesure où il n'est pas mis de ce fait dans une situation difficile ;
-- b. lorsqu'elle a obtenu une aide lui permettant de subvenir à ses besoins dans l'attente de la réalisation de ses biens ;
-- c. lorsqu'elle entre en possession d'une fortune mobilière ou immobilière ;
-- d. dans le cas mentionné à l'article 46, alinéa premier.
+verser les montants alloués et vérifier l'évolution de la situation financière et familiale du bénéficiaire;
 
-###### Art. 42 Héritiers
+h.
 
-<sup>1</sup> Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt pour autant qu'ils tirent profit de la succession et jusqu'à concurrence de celui-ci.
+élaborer, négocier et signer avec le bénéficiaire le contrat d'insertion sociale lorsqu'une mesure est accordée;
 
-###### Art. 43 Décision
+850.051
 
-<sup>1</sup> L'autorité compétente réclame, par voie de décision, le remboursement des prestations.
+Aide sociale
 
-<sup>2</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^27] .
+i.
 
-###### Art. 44 Prescription[^28]
+assurer le suivi de l'insertion en collaboration avec les ORP et les autres
+services concernés;
 
-<sup>1</sup> L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la succession.
+j.
 
-<sup>2</sup> Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du jour où la dernière prestation a été versée.
+transmettre au département les formulaires de notification s'agissant des
+dossiers relevant des lois fédérales et des conventions internationales;
 
-###### Art. 45 Sanctions[^29]
+h.
 
-<sup>1</sup> La violation par le bénéficiaire des obligations liées à l'octroi des prestations financières, intentionnelle ou par négligence, peut donner lieu à une réduction, voire à la suppression de l'aide.
+signaler à la justice de paix les cas où les tuteurs ou les curateurs négligent leurs devoirs envers leurs pupilles relevant de la présente loi;
 
-<sup>2</sup> Un manque de collaboration du bénéficiaire, l'insuffisance de ses efforts pour retrouver une autonomie ou pour limiter sa prise en charge peuvent donner lieu à une réduction des prestations financières.
+l.
 
-###### Art. 46 Subrogation[^30]
+signaler au Département de la formation et de la jeunesse, Service de protection de la jeunesse, les situations touchant des personnes mineures nécessitant des mesures de protection de la jeunesse;
 
-<sup>1</sup> Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les frais particuliers ou circonstanciels).
+m.
 
-<sup>2</sup> L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
+solliciter la collaboration des services sociaux cantonaux, des organismes
+publics ou privés et des organes délégataires qui poursuivent, sur le plan
+local et régional, des buts proches ou similaires à ceux qui sont fixés par
+la présente loi;
 
-<sup>3</sup> L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de l'obligation d'entretien ou de la dette alimentaire.
+n.
 
-### Section II Mesures d'insertion sociale
+signaler au département les infractions à la présente loi.
 
-###### Art. 47 Définition[^31]
+Art. 19
 
-<sup>1</sup> Les mesures d'insertion sociale comprennent :
+Frais de sépulture
 
-- a. des mesures d'aide au rétablissement du lien social ;
-- b. des mesures d'aide à la préservation de la situation économique ;
-- c. des mesures de formation et des mesures visant à recouvrer l'aptitude au placement.
+1
 
-<sup>2</sup> Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires du RI, adaptées à de nouveaux besoins. Le département peut conduire des expériences pilotes.
+Les communes assument les frais de sépulture des Vaudois indigents décédés sur
+leur territoire, sous réserve des conventions que l'Etat passe avec les communes où
+se trouve un hôpital ou un établissement médico-social.
 
-###### Art. 48 But
+2
 
-<sup>1</sup> Les mesures d'insertion sociale visent à éviter l'exclusion sociale des bénéficiaires et/ou à favoriser leur réinsertion.
+Les frais de sépulture des Confédérés et des étrangers indigents qui ne sont pas
+obligatoirement à la charge des communes en vertu d'une autre disposition légale
+sont assumés par l'Etat.
 
-###### Art. 49 Compétences
+TITRE III
 
-<sup>1</sup> Après consultation des autorités d'application, le SPAS organise et fournit les mesures d'insertion sociale répondant aux besoins des bénéficiaires et encourage leur mise à disposition.
+ACTION SOCIALE
 
-<sup>2</sup> Il peut déléguer l'organisation de telles mesures à d'autres services ou organismes publics ou privés en principe à but non lucratif.
+Chapitre I
 
-<sup>3</sup> Les mesures d'insertion sociale peuvent être délivrées par des organismes publics ou privés en principe à but non lucratif agréés par le SPAS.
+Prévention sociale
 
-###### Art. 50 Projet d'insertion
+Art. 20
 
-<sup>1</sup> L'autorité d'application effectue un bilan social du bénéficiaire.
+Définition
 
-<sup>2</sup> Sur la base du bilan, l'autorité d'application définit, chaque fois que cela est possible, avec le bénéficiaire, un projet d'insertion correspondant à ses capacités et ses potentialités.
+1
 
-<sup>3</sup> Le projet d'insertion peut être concrétisé sous la forme de mesures d'insertion sociale.
+La prévention sociale comprend toute mesure générale ou particulière permettant
+de rechercher les causes de pauvreté et d'exclusion sociale, d'en atténuer les effets,
+et d'éviter le recours durable aux services d'aide.
 
-<sup>4</sup> Le bénéficiaire doit participer activement à la définition du projet et à sa concrétisation.
+2
 
-###### Art. 51 Mesures d'aide au rétablissement du lien social
+Le département s'efforce par des dispositions appropriées de prévenir les causes
+de pauvreté et d'exclusion sociale.
+Art. 21
+1
 
-<sup>1</sup> Les mesures visant à reconstituer le lien social sont de type psychosocial ou éducatif et assurées par des professionnels ou par des organismes agréés par le SPAS.
+Information
 
-###### Art. 52 Mesures d'aide à la préservation de la situation économique
+Le département et les autorités d'application de la présente loi informent la population sur les problèmes sociaux et les dispositifs d'action sociale.
 
-<sup>1</sup> Les mesures d'aide à la préservation de la situation économique peuvent être constituées, notamment, par des aides à la gestion de budget, à l'assainissement financier et visent l'accès à l'information quant aux prestations du réseau social.
+850.051
+Art. 22
 
-###### Art. 53 Mesures de formation ou visant à recouvrer l'aptitude au placement
+L. action sociale vaudoise
 
-<sup>1</sup> Les mesures de formation et les mesures visant à recouvrer l'aptitude au placement sont destinées à des bénéficiaires présentant des difficultés particulières.
+Aide aux organismes privés
 
-<sup>2</sup> Elles consistent en des bilans de compétence, des cours ou d'autres activités.
+1
 
-###### Art. 54 Bénéficiaires
+Le département et les communes peuvent soutenir la création et l'activité d'organismes privés à but non lucratif lorsque leur action tend à prévenir les difficultés
+sociales visées par la présente loi ou à compléter les tâches des autorités compétentes en matière d'action sociale.
+Art. 23
 
-<sup>1</sup> Peuvent bénéficier de mesures d'insertion sociale les personnes domiciliées dans le canton, titulaires d'un titre de séjour valable, et percevant des prestations financières au sens des articles 31 et suivants de la loi.
+Collaboration
 
-<sup>2</sup> Le règlement[^19] peut prévoir l'octroi de mesures d'insertion sociale à des personnes qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+1
 
-###### Art. 55 Contrat
+Le département favorise la collaboration avec les services publics et privés actifs
+dans le domaine de la prévention sociale.
 
-<sup>1</sup> La mesure d'insertion sociale fait l'objet d'un contrat d'insertion qui fixe la nature de l'activité, sa durée et les objectifs à atteindre.
+Chapitre II
+Art. 24
 
-<sup>2</sup> Le contrat est conclu entre le bénéficiaire et l'autorité d'application.
+Appui social
+Définition
 
-<sup>3</sup> Le contrat est renouvelable.
+1
 
-###### Art. 56 Sanctions
+L'appui social est une aide personnalisée qui comprend l'activité d'encadrement,
+de soutien, d'écoute, d'information et de conseil. Il peut prendre également la forme d'interventions en faveur des personnes concernées auprès d'autres organismes,
+dans le but notamment de prévenir le recours au RI.
+Art. 25
 
-<sup>1</sup> La mauvaise exécution fautive du contrat d'insertion par le bénéficiaire peut donner lieu, après avertissement, à une réduction de la prestation financière par l'autorité d'application.
+1
 
-## Chapitre IV Asile
+Bénéficiaires
 
-###### Art. 57 Compétences[^32]
+L'appui social s'adresse à toute personne en difficulté.
 
-<sup>1</sup> Le ou les départements désignés par le Conseil d'Etat sont compétents pour appliquer l'aide aux personnes qui séjournent en Suisse sur la base de la législation fédérale en matière d'asile. Cette compétence peut être déléguée à des institutions officielles ou privées à but non lucratif.
+Art. 26
 
-###### Art. 58 Limitation des prestations[^33]
+Collaboration
 
-<sup>1</sup> Le ou les départements désignés par le Conseil d'Etat limitent les prestations d'assistance conformément à la législation fédérale en matière d'asile. Cette compétence peut être partiellement ou totalement déléguée.
+1
 
-###### Art. 59 Directives fédérales[^34]
+Le département et les communes peuvent encourager la création et l'activité d'organismes publics ou privés à but non lucratif qui offrent des prestations d'appui social.
 
-<sup>1</sup> L'aide aux personnes qui séjournent en Suisse sur la base de la législation fédérale en matière d'asile se fonde sur les directives fédérales d'exécution du Département fédéral de justice et police.
+Chapitre III
+Art. 27
 
-###### Art. 60 Bureau de coordination[^35]
+Revenu d'insertion
 
-<sup>1</sup> Le bureau de coordination au sens du droit fédéral est un département désigné par le Conseil d'Etat. Ce département peut déléguer, partiellement ou totalement, cette compétence.
+Définition
 
-###### Art. 61 Approbation des normes d'assistance et des prestations d'insertion ou d'intégration[^36]
+1
 
-<sup>1</sup> Les normes d'assistance et les prestations d'insertion ou d'intégration appliquées aux requérants d'asile sont soumises pour approbation au Conseil d'Etat.
+Le RI comprend une prestation financière et peut, cas échéant, également comprendre des prestations sous forme de mesures d'insertion sociale ou professionnelle.
+Art. 28
 
-###### Art. 62 Recours[^37]
+Autorités compétentes
 
-<sup>1</sup> Le Tribunal administratif est l'autorité de recours contre les décisions prises dans le cadre du présent chapitre.
+1
 
-<sup>2</sup> L'article 74, alinéa premier, est applicable.
+Le département, SPAS et le DEC, SDE, sont respectivement compétents pour
+l'insertion sociale et pour l'insertion professionnelle.
+Art. 29
 
-# Titre IV Institutions et établissements
+Collaboration
 
-###### Art. 63 …[^38]
+1
 
-###### Art. 64 …[^39]
+Le département et le DEC coordonnent leurs actions en matière d'insertion sociale
+et professionnelle dans leur domaine respectif.
 
-###### Art. 65 …[^40]
+2
 
-###### Art. 66 …[^41]
+Ils organisent la collaboration entre les organes d'application.
 
-###### Art. 67 …[^42]
+850.051
 
-###### Art. 68 Frais de séjour[^43]
+Aide sociale
 
-<sup>1</sup> Pour les frais de séjour des personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins[^44] , le règlement[^19] fixe les règles relatives aux montants que ces établissements peuvent facturer aux résidents ayant droit à une aide financière au sens de la présente loi. A cet effet, ces établissements sont tenus de fournir toutes les informations utiles, en particulier les renseignements d'ordre financier et statistique, et collaborent à l'application de la présente disposition.
+Art. 30
 
-<sup>2</sup> …
+Communication et renseignements
 
-###### Art. 69 …[^45]
+1
 
-# Titre V Révision
+Aux fins de déterminer le droit au RI et aux mesures d'insertion et d'assurer le suivi des bénéficiaires, le SPAS et le SDE ainsi que les organes d'application se transmettent notamment :
+a.
 
-###### Art. 70 Organe de révision
+les données d'identification du bénéficiaire;
 
-<sup>1</sup> L'association de communes est tenue de faire réviser chaque année ses comptes par un organe de révision reconnu et particulièrement qualifié.
+b.
 
-<sup>2</sup> L'organe de révision contrôle la conformité de la comptabilité et des comptes à la loi et aux statuts de l'association. Il présente au conseil intercommunal un rapport écrit sur le résultat de son contrôle; il recommande l'approbation des comptes annuels, avec ou sans réserve, ou leur renvoi au comité de direction.
+les données relatives au RI;
 
-# Titre VI Répartition des charges
+c.
 
-###### Art. 71 Participation des communes
+les conclusions du bilan professionnel et du bilan social et la stratégie
+d'insertion;
 
-<sup>1</sup> La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les principes établis dans la LOF[^4] .
+d.
 
-###### Art. 72 Charges non admises[^46]
+les données relatives aux mesures d'insertion professionnelle et sociale;
 
-<sup>1</sup> Ne font pas l'objet de cette répartition :
+e.
 
-- a. les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux directives cantonales ;
-- b. le préjudice financier pouvant résulter du non respect des normes légales et réglementaires et de directives cantonales.
+les données relatives aux sanctions.
 
-<sup>2</sup> Les montants issus des lettres a et b seront déterminés par le département, cas échéant à l'issue d'une procédure judiciaire et en principe mis à la charge des autorités d'application concernées, sous réserve du remboursement des prestations indues par le bénéficiaire.
+SECTION I
+Art. 31
 
-<sup>3</sup> En cas de désaccord le Conseil de politique sociale tranchera.
+PRESTATION FINANCIÈRE
+Définition
 
-###### Art. 73 Avances
+1
 
-<sup>1</sup> Le département peut avancer aux autorités d'application les fonds nécessaires pour couvrir les prestations financières du RI.
+La prestation financière est composée d'un montant forfaitaire et d'un supplément
+correspondant au loyer effectif dans les limites fixées par le règlement A.
 
-# Titre VII Recours
+2
 
-###### Art. 74 Recours[^47]
+La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources du requérant, de son conjoint ou concubin
+faisant ménage commun avec lui et de ses enfants à charge.
 
-<sup>1</sup> Les décisions des autorités chargées de l'application de la présente loi sont notifiées par écrit aux personnes concernées. Elles sont motivées et indiquent les voies de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé à 30 jours dès la notification.
+3
 
-<sup>2</sup> Le SPAS est l'autorité de recours de première instance contre les décisions prises en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le CSIR et les organes délégataires.
+Une franchise est prise en compte lors de la déduction de ces ressources lorsque
+celles-ci proviennent d'une activité lucrative, à condition que cette activité ne constitue pas une mesure d'insertion professionnelle. Le règlement fixe les modalités et
+le montant de la franchise.
+Art. 32
 
-# Titre VIII Dispositions pénales
+Limites de fortune
 
-###### Art. 75 Dispositions pénales
+1
+Cette prestation financière est versée selon les conditions de ressources prévues
+par la Conférence suisse des institutions d'action sociale (CSIAS).
 
-<sup>1</sup> Celui qui aura trompé l'autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables ou ne lui aura pas fourni les informations par elle requises, est passible d'une amende de dix mille francs au plus.
+Art. 33
 
-<sup>2</sup> Tout autre contravention à la présente loi, ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible d'une amende de dix mille francs au plus.
+Frais particuliers et charges
 
-<sup>3</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^48] .
+1
 
-# Titre IX Dispositions transitoires et finales
+Selon les cas, certaines charges peuvent être déduites du revenu et des frais particuliers peuvent être payés en raison de problèmes en relation, notamment, avec
+l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
+Art. 34
 
-###### Art. 76 Mesures d'insertion
+1
 
-<sup>1</sup> Les bénéficiaires du Revenu minimum de réinsertion (ci-après : RMR) qui, à l'entrée en vigueur de la présente loi, n'auront pas achevé les mesures de réinsertion professionnelle et/ou sociale octroyées en application de la loi sur l'emploi et l'aide aux chômeurs , pourront les poursuivre jusqu'à leurs termes.
+Bénéficiaires
 
-###### Art. 77 Violation des obligations
+La prestation financière est accordée à toute personne qui se trouve dépourvue des
+moyens nécessaires pour satisfaire les besoins vitaux et d'autres besoins personnels
+spécifiques importants.
 
-<sup>1</sup> Les violations de leurs obligations par les bénéficiaires du RMR ou de l'aide sociale vaudoise (ci-après : ASV) qui seront découverts après l'entrée en vigueur de la présente loi seront poursuivies conformément aux articles 41, lettre a et 45.
+850.051
+Art. 35
 
-###### Art. 78 Sanctions LPAS
+L. action sociale vaudoise
 
-<sup>1</sup> Les sanctions rendues sous l'empire de la loi sur la prévoyance et l'aide sociales seront maintenues lors de l'entrée en vigueur de la présente loi.
+Dessaisissement
 
-###### Art. 79 Sanctions LEAC
+1
 
-<sup>1</sup> Les sanctions rendues sous l'empire de la loi sur l'emploi et l'aide aux chômeurs prendront fin à l'entrée en vigueur de la présente loi.
+Celui qui se sera dessaisi de sa fortune et se trouvera de ce fait dans l'indigence
+pourra se voir refuser toute prestation au titre du RI ou n'obtenir que des prestations
+réduites.
+2
 
-<sup>2</sup> Toutefois, si la gravité des faits l'exige, une nouvelle décision de sanction pourra être rendue conformément aux articles 41, lettre a et 45 de la présente loi.
+Si le dessaisissement a lieu pendant la période durant laquelle le RI est octroyé,
+les prestations versées à ce titre pourront être soit supprimées soit réduites.
+Art. 36
 
-###### Art. 80 Obligation de rembourser
+Prestation financière
 
-<sup>1</sup> Les articles 41 à 44 de la présente loi s'appliquent aux prestations d'aide sociale qui ont été versées en vertu de la LPAS.
+1
 
-###### Art. 81 Mise en application
+La prestation financière, dont l'importance et la durée dépendent de la situation
+particulière du bénéficiaire, est versée complètement ou en complément de revenus ou encore à titre d'avance remboursable sur des prestations d'assurances sociales ou privées et d'avances sur pensions alimentaires.
+Art. 37
 
-<sup>1</sup> La présente loi est applicable dès son entrée en vigueur aux demandes d'ASV et de RMR pendantes à cette date.
+Biens immobiliers
 
-###### Art. 82 Clause abrogatoire
+1
 
-<sup>1</sup> La loi du 25 mai 1977 sur la prévoyance et l'aide sociales est abrogée.
+Exceptionnellement, le RI peut être accordé à une personne propriétaire d'un bien
+immobilier, si ce bien lui sert de demeure permanente. L'immeuble peut alors être
+grevé d'un gage au profit de l'Etat.
 
-###### Art. 83 Entrée en vigueur
+2
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+Peuvent être grevés de ce gage les immeubles inscrits au registre foncier au nom
+de l'intéressé, au nom de son conjoint ou de son concubin.
 
-[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^2]: Historique: Modif. 2 du 07.03.2006 (Introduction Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006)
-[^3]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Modification Art. 2; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006)
-[^4]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^5]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Modification Al. 1; entrée en vigueur au 01.09.2006; Modification Al. 2; entrée en vigueur au 01.11.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006) / Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.07.2010; Introduction Art. 31, Al. 1bis; entrée en vigueur au 01.01.2010; Introduction Art. 34a; entrée en vigueur au 01.01.2010; Introduction Art. 38, Al. 3-7; entrée en vigueur au 01.01.2010; Introduction Art. 50a; entrée en vigueur au 01.01.2010)
-[^6]: Historique: Modif. 14 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022)
-[^7]: Historique: Modif. 11 du 29.05.2012 (Modification Al. 1 k,m; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Modification Al. 1 h; entrée en vigueur au 01.01.2017; Introduction Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 15 du 20.12.2022 (Modification Al. 1, j; entrée en vigueur au 01.01.2023)
-[^8]: Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide sociales (RSV 850.051.1)
-[^9]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 2; entrée en vigueur au 01.05.2006) / Modif. 11 du 29.05.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^10]: Historique: Modif. 16 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.03.2024; Introduction Art. 44, Al. 3; entrée en vigueur au 01.03.2024)
-[^11]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Abrogation Art. 15; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^12]: Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
-[^13]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010; Introduction Art. 31, Al. 1bis; entrée en vigueur au 01.01.2010; Introduction Art. 34a; entrée en vigueur au 01.01.2010; Introduction Art. 38, Al. 3-7; entrée en vigueur au 01.01.2010; Introduction Art. 50a; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
-[^14]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^15]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^16]: Historique: Modif. 4 du 01.07.2008 (Modification Al. 1f; entrée en vigueur au 01.11.2008) / Modif. 11 du 29.05.2012 (Modification Al. 1 k; entrée en vigueur au 01.01.2013)
-[^17]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^18]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 6 du 06.10.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2010; Introduction Art. 34a; entrée en vigueur au 01.01.2010; Introduction Art. 38, Al. 3-7; entrée en vigueur au 01.01.2010; Introduction Art. 50a; entrée en vigueur au 01.01.2010) / Modif. 9 du 23.11.2010 (Abrogation Al. 1bis; entrée en vigueur au 01.10.2011; Introduction Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2,2bis,3; entrée en vigueur au 01.01.2012) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2ter, 3; entrée en vigueur au 01.01.2017; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^19]: Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051.1)
-[^20]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^21]: Historique: Modif. 10 du 13.12.2011 (Modification Art. 33; entrée en vigueur au 01.01.2012)
-[^22]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^23]: Historique: Modif. 6 du 06.10.2009 (Introduction Art. 31, Al. 1bis; entrée en vigueur au 01.01.2010; Introduction Art. 34a; entrée en vigueur au 01.01.2010; Modification Al. 1-2; entrée en vigueur au 01.01.2010; Introduction Al. 3-7; entrée en vigueur au 01.01.2010; Introduction Art. 50a; entrée en vigueur au 01.01.2010) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Modification Al. 5-6; entrée en vigueur au 01.03.2020; Introduction Al. 8; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020) / Modif. 14 du 14.12.2021 (Modification Al. 5; entrée en vigueur au 01.01.2022)
-[^24]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Introduction Art. 38, Al. 8; entrée en vigueur au 01.03.2020; Abrogation tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-5; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020)
-[^25]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^26]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^27]: Aucune prescription particulière n'a été arrêtée à ce jour
-[^28]: Historique: Modif. 10 du 13.12.2011 (Abrogation Al. 2; entrée en vigueur au 01.01.2012) / Modif. 16 du 12.12.2023 (Introduction Al. 3; entrée en vigueur au 01.03.2024)
-[^29]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^30]: Historique: Modif. 9 du 23.11.2010 (Introduction Art. 31, Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011; Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012)
-[^31]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^32]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 57; entrée en vigueur au 01.09.2006)
-[^33]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 58; entrée en vigueur au 01.09.2006)
-[^34]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 59; entrée en vigueur au 01.09.2006)
-[^35]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 60; entrée en vigueur au 01.09.2006)
-[^36]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 61; entrée en vigueur au 01.09.2006)
-[^37]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.09.2006; Introduction Art. 4a; entrée en vigueur au 01.11.2006; Abrogation Art. 62; entrée en vigueur au 01.09.2006)
-[^38]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 63; entrée en vigueur au 01.05.2006)
-[^39]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 64; entrée en vigueur au 01.05.2006)
-[^40]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 65; entrée en vigueur au 01.05.2006)
-[^41]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 66; entrée en vigueur au 01.05.2006)
-[^42]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 67; entrée en vigueur au 01.05.2006)
-[^43]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 1; entrée en vigueur au 01.05.2006; Abrogation Al. 2; entrée en vigueur au 01.05.2006)
-[^44]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^45]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 69; entrée en vigueur au 01.05.2006)
-[^46]: Historique: Modif. 8 du 15.06.2010 (Introduction Al. 1 c; entrée en vigueur au 01.01.2011)
-[^47]: Historique: Modif. 5 du 28.10.2008 (Abrogation Al. 1; entrée en vigueur au 01.01.2009; Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^48]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^49]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^50]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^51]: Code civil suisse du 10 décembre 1907, RS 210
-[^52]: Voir l'organigramme de l'Etat de Vaud
-[^53]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[^54]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^55]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
-[^56]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-maladie (BLV 832.01)
-[^57]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^58]: Loi fédérale du 26.09.2014 sur les personnes et les institutions suisses à l'étranger (RS 195.1)
-[^59]: Code des obligations du 30 mars 1911, RS 220
-[^60]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^61]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+3
+
+L'inscription, de même que la radiation ont lieu sur réquisition du SPAS.
+
+Art. 38
+
+Obligation de renseigner
+
+1
+
+La personne qui sollicite une aide est tenue de fournir des renseignements complets sur sa situation personnelle et financière et d'autoriser l'autorité compétente à
+prendre des informations à son sujet. Elle doit signaler sans retard tout changement
+de sa situation pouvant entraîner la réduction ou la suppression des prestations.
+2
+
+Les autorités administratives communales et cantonales, les employeurs et les organismes s'occupant de la personne qui sollicite une aide fournissent gratuitement
+aux autorités d'assistance les renseignements et pièces nécessaires à l'application
+de la présente loi.
+Art. 39
+
+Enquête
+
+1
+
+Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée sur la situation financière ou personnelle d'un bénéficiaire.
+
+2
+3
+
+L'enquête est confiée à un collaborateur spécialisé.
+
+L'enquêteur décide des moyens d'investigation. Il a accès à l'entier du dossier. Il
+peut exiger toutes les pièces utiles notamment du bénéficiaire ou de tiers susceptibles de détenir des informations.
+
+850.051
+
+Aide sociale
+4
+
+L'ensemble des pièces constituées et le rapport de l'enquêteur sont adressés à
+l'autorité d'application et au département.
+Art. 40
+
+Obligation de collaboration
+
+1
+
+La personne au bénéfice d'une aide doit collaborer avec l'autorité d'application.
+
+2
+
+Elle doit tout mettre en oeuvre afin de retrouver son autonomie.
+
+Art. 41
+
+Obligation de rembourser
+
+1
+La personne qui, dès la majorité, a obtenu des prestations du RI, y compris les
+frais particuliers ou aides exceptionnelles, est tenue au remboursement :
+
+a.
+
+lorsqu'elle les a obtenues indûment; le bénéficiaire de bonne foi n'est tenu
+à restitution, totale ou partielle, que dans la mesure où il n'est pas mis de
+ce fait dans une situation difficile;
+
+b.
+
+lorsqu'elle a obtenu une aide lui permettant de subvenir à ses besoins dans
+l'attente de la réalisation de ses biens;
+
+c.
+
+lorsqu'elle entre en possession d'une fortune mobilière ou immobilière;
+
+d.
+
+dans le cas mentionné à l'article 46, alinéa premier.
+
+Art. 42
+
+Héritiers
+
+1
+
+Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt pour autant qu'ils tirent profit de la succession et jusqu'à concurrence de celuici.
+Art. 43
+
+Décision
+
+1
+
+L'autorité compétente réclame, par voie de décision, le remboursement des prestations.
+
+2
+
+La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite A.
+
+Art. 44
+
+Prescription
+
+1
+
+L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la succession.
+2
+
+Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois
+la prescription est acquise dans tous les cas après vingt ans à compter du jour où la
+dernière prestation a été versée.
+
+850.051
+Art. 45
+
+L. action sociale vaudoise
+
+Sanctions
+
+1
+
+La violation par le bénéficiaire des obligations liées à l'octroi des prestations financières, intentionnelle ou par négligence, peut donner lieu à une réduction, voire
+à la suppression de l'aide.
+2
+
+Un manque de collaboration du bénéficiaire, l'insuffisance de ses efforts pour retrouver une autonomie ou pour limiter sa prise en charge peuvent donner lieu à une
+réduction des prestations financières.
+Art. 46
+
+Subrogation
+
+1
+
+Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées
+rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de
+prestations du RI (y compris les frais particuliers ou circonstanciels).
+2
+
+L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
+3
+L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre
+de l'obligation d'entretien ou de la dette alimentaire.
+
+SECTION II
+Art. 47
+1
+
+MESURES D'INSERTION SOCIALE
+Définition
+
+Les mesures d'insertion sociale comprennent :
+a.
+b.
+c.
+
+des mesures d'aide au rétablissement du lien social;
+des mesures d'aide à la préservation de la situation économique;
+des mesures de formation et des mesures visant à recouvrer l'aptitude au
+placement.
+2
+Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires du RI, adaptées à de nouveaux besoins. Le département peut conduire des expériences pilotes.
+Art. 48
+
+But
+
+1
+
+Les mesures d'insertion sociale visent à éviter l'exclusion sociale des bénéficiaires
+et/ou à favoriser leur réinsertion.
+Art. 49
+1
+
+Compétences
+
+Après consultation des autorités d'application, le SPAS organise et fournit les mesures d'insertion sociale répondant aux besoins des bénéficiaires et encourage leur
+mise à disposition.
+
+850.051
+
+Aide sociale
+2
+
+Il peut déléguer l'organisation de telles mesures à d'autres services ou organismes
+publics ou privés en principe à but non lucratif.
+
+3
+
+Les mesures d'insertion sociale peuvent être délivrées par des organismes publics
+ou privés en principe à but non lucratif agréés par le SPAS.
+
+Art. 50
+1
+
+Projet d'insertion
+
+L'autorité d'application effectue un bilan social du bénéficiaire.
+
+2
+
+Sur la base du bilan, l'autorité d'application définit, chaque fois que cela est possible, avec le bénéficiaire, un projet d'insertion correspondant à ses capacités et ses
+potentialités.
+
+3
+
+Le projet d'insertion peut être concrétisé sous la forme de mesures d'insertion sociale.
+4
+
+Le bénéficiaire doit participer activement à la définition du projet et à sa concrétisation.
+Art. 51
+
+Mesures d'aide au rétablissement du lien social
+
+1
+
+Les mesures visant à reconstituer le lien social sont de type psychosocial ou éducatif et assurées par des professionnels ou par des organismes agréés par le SPAS.
+Art. 52
+
+Mesures d'aide à la préservation de la situation économique
+
+1
+
+Les mesures d'aide à la préservation de la situation économique peuvent être
+constituées, notamment, par des aides à la gestion de budget, à l'assainissement financier et visent l'accès à l'information quant aux prestations du réseau social.
+Art. 53
+
+Mesures de formation ou visant à recouvrer l'aptitude au placement
+
+1
+
+Les mesures de formation et les mesures visant à recouvrer l'aptitude au placement sont destinées à des bénéficiaires présentant des difficultés particulières.
+
+2
+
+Elles consistent en des bilans de compétence, des cours ou d'autres activités.
+
+Art. 54
+
+Bénéficiaires
+
+1
+
+Peuvent bénéficier de mesures d'insertion sociale les personnes domiciliées dans
+le canton, titulaires d'un titre de séjour valable, et percevant des prestations financières au sens des articles 31 et suivants de la loi.
+
+2
+
+Le règlement A peut prévoir l'octroi de mesures d'insertion sociale à des personnes
+qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+
+850.051
+Art. 55
+
+L. action sociale vaudoise
+
+Contrat
+
+1
+
+La mesure d'insertion sociale fait l'objet d'un contrat d'insertion qui fixe la nature
+de l'activité, sa durée et les objectifs à atteindre.
+2
+
+Le contrat est conclu entre le bénéficiaire et l'autorité d'application.
+
+3
+
+Le contrat est renouvelable.
+
+Art. 56
+
+Sanctions
+
+1
+
+La mauvaise exécution fautive du contrat d'insertion par le bénéficiaire peut donner lieu, après avertissement, à une réduction de la prestation financière par l'autorité d'application.
+
+Chapitre IV
+Art. 57 2
+
+...
+
+Art. 58 2
+
+...
+
+Art. 59 2
+
+...
+
+Art. 60 2
+
+...
+
+Art. 61 2
+
+...
+
+Art. 62 2
+
+...
+
+TITRE IV
+
+Asile
+
+INSTITUTIONS ET ÉTABLISSEMENTS
+
+Art. 63 1
+
+...
+
+Art. 64 1
+
+...
+
+Art. 65 1
+
+...
+
+Art. 66 1
+
+...
+
+Art. 67 1
+
+...
+
+Art. 68
+
+Frais de séjour 1
+
+1
+
+Pour les frais de séjour des personnes hébergées dans des établissements médicosociaux non reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins A,
+le règlement B fixe les règles relatives aux montants que ces établissements peuvent
+
+850.051
+
+Aide sociale
+
+facturer aux résidents ayant droit à une aide financière au sens de la présente loi.
+A cet effet, ces établissements sont tenus de fournir toutes les informations utiles,
+en particulier les renseignements d'ordre financier et statistique, et collaborent à
+l'application de la présente disposition.
+2
+
+...
+
+Art. 69 1
+
+TITRE V
+Art. 70
+
+...
+
+RÉVISION
+Organe de révision
+
+1
+
+L'association de communes est tenue de faire réviser chaque année ses comptes
+par un organe de révision reconnu et particulièrement qualifié.
+2
+
+L'organe de révision contrôle la conformité de la comptabilité et des comptes à la
+loi et aux statuts de l'association. Il présente au conseil intercommunal un rapport
+écrit sur le résultat de son contrôle; il recommande l'approbation des comptes annuels, avec ou sans réserve, ou leur renvoi au comité de direction.
+
+TITRE VI
+Art. 71
+
+RÉPARTITION DES CHARGES
+Participation des communes
+
+1
+
+La répartition des dépenses et revenus entre l'Etat et les communes, engagés en
+vertu de la présente loi, s'effectue selon les principes établis dans la LOF A.
+Art. 72
+
+1
+
+Charges non admises
+
+Ne font pas l'objet de cette répartition :
+a.
+
+les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux directives cantonales;
+b.
+le préjudice financier pouvant résulter du non respect des normes légales
+et réglementaires et de directives cantonales.
+2
+Les montants issus des lettres a et b seront déterminés par le département, cas
+échéant à l'issue d'une procédure judiciaire et en principe mis à la charge des autorités d'application concernées, sous réserve du remboursement des prestations indues par le bénéficiaire.
+3
+
+En cas de désaccord le Conseil de politique sociale tranchera.
+
+Art. 73
+1
+
+Avances
+
+Le département peut avancer aux autorités d'application les fonds nécessaires
+pour couvrir les prestations financières du RI.
+
+850.051
+
+L. action sociale vaudoise
+
+TITRE VII
+Art. 74
+
+RECOURS
+Recours
+
+1
+
+Les décisions des autorités chargées de l'application de la présente loi sont notifiées par écrit aux personnes concernées. Elles sont motivées et indiquent les voies
+de droit, en particulier l'autorité de recours et le délai de recours, qui est fixé à 30
+jours dès la notification.
+2
+Le SPAS est l'autorité de recours de première instance contre les décisions prises
+en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le
+CSIR et les organes délégataires.
+
+TITRE VIII
+Art. 75
+
+DISPOSITIONS PÉNALES
+
+Dispositions pénales
+
+1
+
+Celui qui aura trompé l'autorité par des déclarations inexactes, aura omis de lui
+fournir les informations indispensables ou ne lui aura pas fourni les informations
+par elle requises, est passible d'une amende de dix mille francs au plus.
+
+2
+
+Tout autre contravention à la présente loi, ses dispositions d'exécution ou à des
+décisions fondées sur celles-ci, est passible d'une amende de dix mille francs au
+plus.
+
+3
+
+Ces infractions sont réprimées conformément à la loi sur les contraventions A.
+
+TITRE IX
+Art. 76
+
+DISPOSITIONS TRANSITOIRES ET FINALES
+Mesures d'insertion
+
+1
+
+Les bénéficiaires du Revenu minimum de réinsertion (ci-après : RMR) qui, à l'entrée en vigueur de la présente loi, n'auront pas achevé les mesures de réinsertion
+professionnelle et/ou sociale octroyées en application de la loi sur l'emploi et l'aide
+aux chômeurs A, pourront les poursuivre jusqu'à leurs termes.
+Art. 77
+
+Violation des obligations
+
+1
+
+Les violations de leurs obligations par les bénéficiaires du RMR ou de l'aide sociale vaudoise (ci-après : ASV) qui seront découverts après l'entrée en vigueur de
+la présente loi seront poursuivies conformément aux articles 41, lettre a et 45.
+Art. 78
+1
+
+Sanctions LPAS
+
+Les sanctions rendues sous l'empire de la loi sur la prévoyance et l'aide sociales
+seront maintenues lors de l'entrée en vigueur de la présente loi.
+
+850.051
+
+Aide sociale
+
+Art. 79
+
+Sanctions LEAC
+
+1
+
+Les sanctions rendues sous l'empire de la loi sur l'emploi et l'aide aux chômeurs A
+prendront fin à l'entrée en vigueur de la présente loi.
+2
+
+Toutefois, si la gravité des faits l'exige, une nouvelle décision de sanction pourra
+être rendue conformément aux articles 41, lettre a et 45 de la présente loi.
+Art. 80
+
+Obligation de rembourser
+
+1
+
+Les articles 41 à 44 de la présente loi s'appliquent aux prestations d'aide sociale
+qui ont été versées en vertu de la LPAS.
+Art. 81
+
+Mise en application
+
+1
+
+La présente loi est applicable dès son entrée en vigueur aux demandes d'ASV et
+de RMR pendantes à cette date.
+Art. 82
+1
+
+Clause abrogatoire
+
+La loi du 25 mai 1977 sur la prévoyance et l'aide sociales est abrogée.
+
+Art. 83
+
+Entrée en vigueur
+
+1
+
+Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte
+conformément à l'article 84, alinéa 1, lettre a de la Constitution cantonale et en
+fixera, par voie d'arrêté, la date d'entrée en vigueur.
+Entrée en vigueur : 01.01.2006
