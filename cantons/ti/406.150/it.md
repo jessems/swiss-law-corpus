@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento concernente l'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2006-06-30"
-source: "https://www.lexfind.ch/tolv/101293/it"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/101299/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -94,6 +94,276 @@ annue di servizio sono ridotte a 1927, rispettivamente 1886 ore.
 3
 La distribuzione delle ore nel corso dell’anno e delle settimane è di competenza della direzione dell’ASP
 che tiene conto dei giorni festivi infrasettimanali e di altri giorni riconosciuti dall’art. 73 LORD.
+Denominatori per le attività di
+non insegnamento o attività particolari
+1
+Art. 1b8)
+Nel contesto del rapporto di nomina o di incarico le ore attribuite per attività di non
+insegnamento o per attività particolari, ai ﬁni del saldo orario e del salario, hanno il seguente denominatore
+riferito all’onere settimanale d’insegnamento a tempo pieno e definito dal rapporto di nomina o di incarico:
+Genere di attività di
+non insegnamento o
+attività particolari
+
+Attività di regola
+presente nei gradi e
+negli ordini scolastici
+
+accompagnamento
+individuale
+altre attività: da
+specificare
+assistenza lavoro di
+diploma
+attività a favore di terzi
+
+SM; SMS; Ssp; SP
+SM; SMS; Ssp; SP
+SP
+SM; SMS; Ssp; SP
+
+attività corali e di
+SMS
+musica d’insieme
+attività parascolastiche SM; SP
+capo ufficio tecnico
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+24
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+
+SP
+
+collaboratore/trice di
+SM; SMS; Ssp; SP
+direzione
+collaborazione uffici
+SM; SMS; Ssp; SP
+dipartimentali
+commissione o gruppo SM; SMS; Ssp; SP
+di lavoro interni alla
+sede
+consulenza per
+SP
+l’alimentazione
+coordinamento stages SP
+direttore/trice
+SM; SMS; SP
+docente di classe
+docente di pratica
+professionale ASP
+
+Denominatore di riferimento (Nomina o incarico
+= fa stato il denominatore definito dal rapporto
+di nomina o di incarico)
+SM
+SMS
+Ssp
+SP
+Nomina o Nomina o Nomina o Nomina o
+incarico
+incarico
+incarico
+incarico
+Nomina o Nomina o Nomina o Nomina o
+incarico
+incarico
+incarico
+incarico
+25
+
+SM; SMS; SP
+SM; SMS; Ssp
+
+esperto scuola media SM; SMS; SP
+formazione a distanza SP
+formazione e
+aggiornamento in
+proprio
+gestione casi difficili
+
+SP
+
+ispettorato
+
+SP
+
+lavoro di maturità
+
+SMS; SP
+
+SM; Ssp
+
+25
+
+24
+
+Nomina o
+incarico
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+
+Nomina o
+incarico
+25
+Nomina o
+incarico
+
+Nomina o
+incarico
+24
+Nomina o
+incarico
+
+24
+
+24
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+Nomina o
+incarico
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+25
+Nomina o
+incarico
+Nomina o
+incarico
+Nomina o
+incarico
+25
+Nomina o
+incarico
+25
+
+Nomina o
+incarico
+24
+Nomina o
+incarico
+Nomina o
+incarico
+Nomina o
+incarico
+
+24
+
+Nomina o
+incarico
+25
+
+monte ore
+
+SM; SMS; Ssp; SP
+
+ora di classe
+progetto
+interdisciplinare
+responsabile
+audiovisivi
+responsabile di
+sezione
+responsabile
+laboratorio di
+informatica
+responsabile
+laboratorio materie
+scientifiche
+responsabile rete
+informatica
+studio assistito
+
+SM
+SP
+
+vicedirettore/trice
+vigilanza didattica
+2
+
+SM; SMS; SP
+SP
+
+SM
+
+Nomina o
+incarico
+25
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+
+25
+
+SP
+
+25
+
+SM
+
+25
+
+SM
+
+25
+
+SMS
+
+24
+
+24
+
+SP
+25
+
+24
+
+Nomina o
+incarico
+25
+24
+
+Se non speciﬁcato nel capoverso 1, per i docenti nominati e/o incaricati in più gradi od ordini scolastici con
+denominatori diﬀerenti, per l’attività di non insegnamento o per le attività particolari fa stato il denominatore
+di nomina o di incarico valido per il grado e l’ordine scolastico dove si presta l’attività non d’insegnamento o
+l’attività particolare. Se l’attività non è prestata per un grado od ordine scolastico, ma ha carattere
+amministrativo, fa stato il denominatore più basso.
+3
+Ritenuto il capoverso precedente, per i docenti nominati e/o incaricati in materie con denominatore diverso,
+fa stato il denominatore più basso.
 Entrata in vigore
 Art. 2
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
@@ -128,3 +398,6 @@ Cpv. introdotto dal R 27.6.2006; in vigore dal 30.6.2006 - BU 2006, 199.
 7)
 Art. modiﬁcato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262; introdotto dal R 2.7.2002
 - BU 2002, 187.
+8)
+
+Art. introdotto dal R 5.9.2006; in vigore dal 1.9.2006 - BU 2006, 323.
