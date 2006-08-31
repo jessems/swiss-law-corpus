@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174182/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/174183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ OPB;
 e) vérifie sur demande des autorités compétentes les expertises confiées à un bureau spécialisé;
 f) peut procéder à des contrôles ou expertises notamment sur demande de particuliers;
 g) contrôle les immissions émanant d'installations dont l'autorisation relève de la compétence d'autorités fédérales (aéroport, lignes ferroviaires, etc.). (1)
-2 En application du principe de prévention et de l'article 15 de la loi fédérale, après avoir consulté le département de l'économie et de la santé, le service peut fixer des valeurs
+2 En application du principe de prévention et de l'article 15 de la loi fédérale, après avoir consulté le département de l'économie et de la santé, (2) le service peut fixer des valeurs
 admissibles indicatives pour les nuisances sonores pour lesquelles le Conseil fédéral n'a pas édicté de valeurs limites d'immissions.
 3 Le service peut être consulté par les communes au sujet de l'octroi d'autorisations pour des procédés de réclame au sens de l'article 21 du règlement d'application de la loi sur les
 procédés de réclame, du 11 octobre 2000.
@@ -75,8 +75,8 @@ mesure où cette compétence n'est pas dévolue à une autre autorité.
 
 Chapitre II Coordination en matière de protection contre les nuisances sonores
 Art. 5 Commission cantonale de protection contre le bruit
-1 La commission cantonale de protection contre le bruit est rattachée au département du territoire. (2) Sa composition, ses compétences et son mode de fonctionnement sont fixés par
-le règlement instituant une commission cantonale de protection contre le bruit, du 20 août 2002.
+La commission cantonale de protection contre le bruit est rattachée au département du territoire. (2) Sa composition, ses compétences et son mode de fonctionnement sont fixés par le
+règlement instituant une commission cantonale de protection contre le bruit, du 20 août 2002.
 Art. 6 Commission de suivi des projets d'assainissement du bruit des routes
 1 Le Conseil d'Etat institue une commission interdépartementale pour le suivi des projets d'assainissement du bruit des routes.
 2 Cette commission est chargée :
@@ -118,8 +118,8 @@ f) la sécurité civile;
 g) la gendarmerie.(1)
 4 La commission est présidée par un représentant de la direction de la police des constructions. Pour le surplus, la commission s'organise librement.
 Art. 8 Information au public
-1 Le service Environnement-Info élabore et exécute un plan de communication relatif aux mesures de réduction des nuisances sonores, à leur exécution et au bilan de leur mise en
-oeuvre.
+1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures de réduction des nuisances sonores, à leur exécution et au bilan
+de leur mise en oeuvre.(3)
 2 Le service cantonal de protection contre le bruit et les rayonnements non ionisants est chargé de la publication et de la mise à jour des cadastres des immissions, notamment par le
 biais du système d'information sur l'environnement et l'énergie de la région genevoise.
 
@@ -149,14 +149,14 @@ d) les mesures prévues pour respecter les valeurs limites d'immissions conform�
 Art. 12 Protection contre le bruit produit par des installations de tir civiles et militaires
 1 La police des constructions prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
 produites par des installations de tir civiles.
-2 Le département du territoire est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
+2 Le département du territoire (2) est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
 installations de tir militaires.
 Art. 13 Protection contre le bruit des installations sportives ou de loisirs en plein air
 La police des constructions est l'autorité compétente pour l'exécution de l'ordonnance sur la protection contre le bruit quand il s'agit de nuisances sonores et de vibrations produites par
 des installations sportives et de loisirs en plein air.
 Art. 14 Protection contre le bruit des routes
 1 La direction du génie civil prend les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites
-par le trafic routier. L'office cantonal de la mobilité(2) est consulté à chaque fois que cela est nécessaire.
+par le trafic routier. L'office cantonal de la mobilité(2)est consulté à chaque fois que cela est nécessaire.
 2 Elle assure la coordination de l'assainissement des routes nationales, cantonales et communales ainsi que la gestion des subventions fédérales. Elle élabore les plans pluriannuels
 d'assainissement et les communique à l'office fédéral des routes selon le calendrier fixé par l'ordonnance sur la protection contre le bruit.
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
@@ -232,11 +232,14 @@ Entrée en vigueur
 05.05.2005
 
 30.05.2006
+22.08.2006
 
 30.05.2006
+01.09.2006
 
 Modifications :
 
 1. n. : 7/3g, (d. : 9/2
 9/3) 9/2; n.t. : 4/1g
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4, 5, 6, 14, 17)
+2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
+3. n.t. : 8/1
