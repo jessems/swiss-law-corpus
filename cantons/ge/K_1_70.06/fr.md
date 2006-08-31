@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement"
 lang: "fr"
-version: "2006-04-13"
-source: "https://www.lexfind.ch/tolv/175015/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/175016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ b) la procédure d'autorisation, au sens de la loi sur les constructions et les 
 requise;
 c) la procédure d'autorisation d'exploiter, au sens de la loi sur la gestion des déchets, du 20 mai 1999, dans les cas où la procédure d'approbation des plans n'est pas requise;
 d) la procédure d'autorisation concernant les laboratoires d'analyses médicales ou de fabrication de produits destinés à la recherche ou à l'analyse médicale, au sens de l'article
-94 de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
+100 de la loi sur la santé, du 7 avril 2006.(4)
 2 A cette fin, les autorités compétentes sollicitent le préavis de l'office.
 
 Section 3 Voies de communication
@@ -252,12 +252,15 @@ vigueur
 23.02.2005
 28.02.2006
 05.04.2006
+22.08.2006
 
 03.03.2005
 28.02.2006
 13.04.2006
+01.09.2006
 
 Modifications :
 1. n.t. : 11/1a
 2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12)
 3. n.t. : 2/1, 4, 8/m, 18/1e
+4. n.t. : 11/1d
