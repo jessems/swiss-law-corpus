@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/114192/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/114198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'action sociale vaudoise
 (LASV)
-du 2 décembre 2003 (état: 01.05.2006)
+du 2 décembre 2003 (état: 01.09.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -25,7 +25,7 @@ TITRE I
 Art. 1
 
 DISPOSITIONS GÉNÉRALES
-But
+But 2
 
 1
 
@@ -35,28 +35,33 @@ La présente loi a pour but de venir en aide aux personnes ayant des difficulté
 
 Elle règle l'action sociale cantonale (ci-après : action sociale) qui comprend la
 prévention, l'appui social et le revenu d'insertion (ci-après : RI).
+3
+
+Elle définit également les conditions d'octroi et le contenu du droit à l'aide dans
+les situations de détresse au sens des articles 12 de la Constitution fédérale A, 33 et
+34 de la Constitution vaudoise du 14 avril 2003 B (ci-après : aide d'urgence).
 Art. 2
 
-Catégorisation des prestations
+Catégorisation des prestations 2
 
 1
 
-Selon la catégorisation des prestations prévue par l'article 3 de la loi sur l'organisation et le financement de la politique sociale (ci-après : LOF) A, la prestation financière du RI est une prestation absolue, les mesures d'insertion sociale du RI et
-d'appui social sont des prestations relatives, alors que les mesures de prévention
-peuvent constituer des prestations relatives ou optionnelles.
+Selon la catégorisation des prestations prévues par l'article 3 de la loi sur l'organisation et le financement de la politique sociale (ci-après : LOF) A, l'aide d'urgence
+et la prestation financière du RI sont des prestations absolues, les mesures d'insertion sociale du RI et d'appui social sont des prestations relatives, alors que les mesures de prévention peuvent constituer des prestations relatives ou optionnelles.
 Art. 3
 1
 
 Subsidiarité
 
 L'aide financière aux personnes est subsidiaire à l'entretien prodigué par la famille
-à ses membres, aux prestations des assurances sociales et aux autres prestations sociales, fédérales, cantonales, communales ou privées; elle peut, le cas échéant, être
-accordée en complément de revenu ou à titre d'avance sur prestations sociales.
+à ses membres, aux prestations des assurances sociales et aux autres prestations so-
 
 850.051
 
 L. action sociale vaudoise
 
+ciales, fédérales, cantonales, communales ou privées; elle peut, le cas échéant, être
+accordée en complément de revenu ou à titre d'avance sur prestations sociales.
 2
 
 La subsidiarité de l'aide implique pour les requérants l'obligation d'entreprendre
@@ -64,20 +69,42 @@ toutes démarches utiles auprès des personnes ou organismes concernés pour év
 ou limiter leur prise en charge financière.
 Art. 4
 
-Champ d'application
+Champ d'application 2
+
+1
+Les dispositions de la présente loi s'appliquent aux personnes domiciliées ou en
+séjour dans le canton.
+2
+
+La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers, à l'exception des dispositions
+relatives à l'aide d'urgence.
+Art. 4a
+
+Aide d'urgence 2
 
 1
 
-Les dispositions de la présente loi, sous réserve de celles relatives aux mesures
-d'insertion sociale, s'appliquent aux personnes domiciliées ou en séjour dans le
-canton.
-
+Toute personne résidant dans le canton a droit au minimum à l'aide d'urgence si
+elle n'est plus en mesure de subvenir à son entretien en raison d'une situation de
+détresse présente ou inéluctable.
 2
+L'aide d'urgence doit en principe être sollicitée par le bénéficiaire, à qui il peut
+être demandé de collaborer à l'établissement de ses besoins et de quérir les prestations accordées.
+3
 
-La législation fédérale et les conventions internationales demeurent réservées.
-
+L'aide d'urgence est dans la mesure du possible allouée sous forme de prestations
+en nature. Elle comprend en principe :
+a.
+b.
+c.
+d.
 Art. 5
 
+le logement, en règle générale, dans un lieu d'hébergement collectif;
+la remise de denrées alimentaires et d'articles d'hygiène;
+les soins médicaux d'urgence dispensés en principe par la Policlinique
+Médicale Universitaire (PMU), en collaboration avec les Hospices cantonaux/CHUV;
+l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
 Autorités compétentes
 
 1
@@ -96,6 +123,9 @@ La commune ou l'association de communes confie les tâches d'action sociale à u
 service communal, respectivement au Centre social régional (ci-après : CSR) ou
 au Centre social intercommunal (ci-après : CSI).
 
+850.051
+
+Aide sociale
 4
 
 Les compétences du Département de l'économie (ci-après : DEC) en matière d'insertion professionnelle fondées sur la loi sur l'emploi et l'aide aux chômeurs B sont
@@ -117,15 +147,9 @@ des autorités concernées.
 
 Les communes sont autorisées à se regrouper en associations de communes, au
 sens des articles 112 et suivants de la loi sur les communes A.
-
 4
-
 Lorsqu'une commune forme à elle seule une région ou qu'elle n'entend pas s'associer avec les autres communes de la RAS, les tâches résultant de la présente loi
 sont exercées par la commune en lieu et place de l'association de communes. L'article 126a de la loi sur les communes est réservé.
-
-850.051
-
-Aide sociale
 
 TITRE II
 
@@ -175,50 +199,34 @@ assure la formation des collaborateurs du département et, conjointement
 avec les associations de communes, celle des autorités d'application pour
 l'exécution de la présente loi;
 
-h.
-
-exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code
-civil B;
-
-i.
-
-engage la poursuite en vue de l'exécution forcée des décisions entrées en
-force au sens de l'article 43 de la présente loi;
-
-j.
-
-avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales
-compétentes les infractions à la présente loi;
-
-k.
-
-signale à la justice de paix les cas où une tutelle devrait être instituée (art.
-369, al. 2 du Code civil; art. 379 du Code de procédure civile C);
-
-l.
-
-cautionne, sur demande des autorités d'application, l'allocation par cellesci d'aides financières exceptionnelles;
-
-m.
-
-signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent
-leurs devoirs envers leurs pupilles relevant de la présente loi;
-
-n.
-
-traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des
-étrangers;
-
-o.
-
-traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux
-Confédérés.
-
 850.051
+h.
+i.
+j.
+k.
+l.
+m.
+n.
+o.
 Art. 8
 
 L. action sociale vaudoise
 
+exerce l'action alimentaire conformément à l'article 329, alinéa 3 du Code
+civil B;
+engage la poursuite en vue de l'exécution forcée des décisions entrées en
+force au sens de l'article 43 de la présente loi;
+avalise la dénonciation ou, le cas échéant, dénonce aux autorités pénales
+compétentes les infractions à la présente loi;
+signale à la justice de paix les cas où une tutelle devrait être instituée (art.
+369, al. 2 du Code civil; art. 379 du Code de procédure civile C);
+cautionne, sur demande des autorités d'application, l'allocation par cellesci d'aides financières exceptionnelles;
+signale à l'autorité tutélaire les cas où les tuteurs ou curateurs négligent
+leurs devoirs envers leurs pupilles relevant de la présente loi;
+traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des
+étrangers;
+traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux
+Confédérés.
 Compétences particulières 1
 
 1
@@ -253,19 +261,24 @@ Les dépenses effectuées par ces organismes dans le cadre de leur mandat peuven
 leur être remboursées.
 Art. 10
 
-Contrats de prestations
-
 1
+
+Contrats de prestations
 
 L'Etat peut conclure des contrats de prestations avec les autorités d'application de
 l'action sociale.
+
+850.051
+
+Aide sociale
+
 Art. 11
 
 Directives de financement
 
 1
-
 A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement des autorités d'application.
+
 Art. 12
 
 Informatique
@@ -281,15 +294,13 @@ qu'il reconnaît comme nécessaires pour satisfaire les exigences qu'il émet.
 Le département peut déléguer à une autorité d'application tout ou partie de la fourniture de prestations informatiques. Cette délégation est subordonnée au respect
 des procédures, directives et prérequis techniques émis par le département.
 Art. 13
-1
 
 Qualité des prestations
 
+1
+
 Le département procède à des contrôles réguliers pour évaluer la qualité des prestations fournies dans le cadre de la présente loi. Sont réputées de qualité les prestations conformes aux contrats de prestations conclus ou aux directives émises.
 
-850.051
-
-Aide sociale
 2
 
 Il peut en confier l'exécution à un tiers.
@@ -318,21 +329,24 @@ données collectées par le département et les autorités d'application.
 Chapitre II
 
 Art. 15
+1
 
 Compétences des communes, des associations de
 communes, respectivement des Centres sociaux régionaux ou intercommunaux et des autres autorités
 d'application
 Centre social cantonal
 
-1
-
 Il est institué, au sein du Service de prévoyance et aide sociales (ci-après : SPAS),
 un Centre social cantonal (ci-après : CSC).
 
+850.051
+
+L. action sociale vaudoise
+
 2
+
 Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3 de la loi fédérale sur l'assistance des
 Suisses de l'étranger A.
-
 Art. 16
 
 Centre social d'intégration des réfugiés
@@ -361,11 +375,7 @@ au bénéfice d'un contrat de travail soumis à la loi sur le personnel A, à l'
 des dispositions relatives à la résiliation du contrat et à la suppression du poste,
 pour lesquelles le Code des obligations B est applicable et à titre de droit cantonal
 supplétif.
-
-850.051
 Art. 18
-
-L. action sociale vaudoise
 
 Attributions des autorités d'application
 
@@ -407,6 +417,10 @@ h.
 
 élaborer, négocier et signer avec le bénéficiaire le contrat d'insertion sociale lorsqu'une mesure est accordée;
 
+850.051
+
+Aide sociale
+
 i.
 
 assurer le suivi de l'insertion en collaboration avec les ORP et les autres
@@ -437,17 +451,15 @@ n.
 signaler au département les infractions à la présente loi.
 
 Art. 19
-1
 
 Frais de sépulture
+
+1
 
 Les communes assument les frais de sépulture des Vaudois indigents décédés sur
 leur territoire, sous réserve des conventions que l'Etat passe avec les communes où
 se trouve un hôpital ou un établissement médico-social.
 
-850.051
-
-Aide sociale
 2
 
 Les frais de sépulture des Confédérés et des étrangers indigents qui ne sont pas
@@ -477,13 +489,16 @@ et d'éviter le recours durable aux services d'aide.
 Le département s'efforce par des dispositions appropriées de prévenir les causes
 de pauvreté et d'exclusion sociale.
 Art. 21
+1
 
 Information
 
-1
-
 Le département et les autorités d'application de la présente loi informent la population sur les problèmes sociaux et les dispositifs d'action sociale.
+
+850.051
 Art. 22
+
+L. action sociale vaudoise
 
 Aide aux organismes privés
 
@@ -512,15 +527,12 @@ L'appui social est une aide personnalisée qui comprend l'activité d'encadremen
 de soutien, d'écoute, d'information et de conseil. Il peut prendre également la forme d'interventions en faveur des personnes concernées auprès d'autres organismes,
 dans le but notamment de prévenir le recours au RI.
 Art. 25
+
 1
 
 Bénéficiaires
 
 L'appui social s'adresse à toute personne en difficulté.
-
-850.051
-
-L. action sociale vaudoise
 
 Art. 26
 
@@ -561,6 +573,10 @@ et professionnelle dans leur domaine respectif.
 
 Ils organisent la collaboration entre les organes d'application.
 
+850.051
+
+Aide sociale
+
 Art. 30
 
 Communication et renseignements
@@ -569,16 +585,24 @@ Communication et renseignements
 
 Aux fins de déterminer le droit au RI et aux mesures d'insertion et d'assurer le suivi des bénéficiaires, le SPAS et le SDE ainsi que les organes d'application se transmettent notamment :
 a.
-b.
-c.
-d.
-e.
 
 les données d'identification du bénéficiaire;
+
+b.
+
 les données relatives au RI;
+
+c.
+
 les conclusions du bilan professionnel et du bilan social et la stratégie
 d'insertion;
+
+d.
+
 les données relatives aux mesures d'insertion professionnelle et sociale;
+
+e.
+
 les données relatives aux sanctions.
 
 SECTION I
@@ -597,9 +621,6 @@ correspondant au loyer effectif dans les limites fixées par le règlement A.
 La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources du requérant, de son conjoint ou concubin
 faisant ménage commun avec lui et de ses enfants à charge.
 
-850.051
-
-Aide sociale
 3
 
 Une franchise est prise en compte lors de la déduction de ces ressources lorsque
@@ -610,9 +631,9 @@ Art. 32
 Limites de fortune
 
 1
-
 Cette prestation financière est versée selon les conditions de ressources prévues
 par la Conférence suisse des institutions d'action sociale (CSIAS).
+
 Art. 33
 
 Frais particuliers et charges
@@ -623,14 +644,18 @@ Selon les cas, certaines charges peuvent être déduites du revenu et des frais 
 l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
 Art. 34
 
-Bénéficiaires
-
 1
+
+Bénéficiaires
 
 La prestation financière est accordée à toute personne qui se trouve dépourvue des
 moyens nécessaires pour satisfaire les besoins vitaux et d'autres besoins personnels
 spécifiques importants.
+
+850.051
 Art. 35
+
+L. action sociale vaudoise
 
 Dessaisissement
 
@@ -670,10 +695,7 @@ de l'intéressé, au nom de son conjoint ou de son concubin.
 
 L'inscription, de même que la radiation ont lieu sur réquisition du SPAS.
 
-850.051
 Art. 38
-
-L. action sociale vaudoise
 
 Obligation de renseigner
 
@@ -696,14 +718,16 @@ Enquête
 Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée sur la situation financière ou personnelle d'un bénéficiaire.
 
 2
+3
 
 L'enquête est confiée à un collaborateur spécialisé.
-
-3
 
 L'enquêteur décide des moyens d'investigation. Il a accès à l'entier du dossier. Il
 peut exiger toutes les pièces utiles notamment du bénéficiaire ou de tiers susceptibles de détenir des informations.
 
+850.051
+
+Aide sociale
 4
 
 L'ensemble des pièces constituées et le rapport de l'enquêteur sont adressés à
@@ -725,31 +749,35 @@ Art. 41
 Obligation de rembourser
 
 1
-
 La personne qui, dès la majorité, a obtenu des prestations du RI, y compris les
 frais particuliers ou aides exceptionnelles, est tenue au remboursement :
+
 a.
-b.
-c.
-d.
-Art. 42
-1
 
 lorsqu'elle les a obtenues indûment; le bénéficiaire de bonne foi n'est tenu
 à restitution, totale ou partielle, que dans la mesure où il n'est pas mis de
 ce fait dans une situation difficile;
+
+b.
+
 lorsqu'elle a obtenu une aide lui permettant de subvenir à ses besoins dans
 l'attente de la réalisation de ses biens;
+
+c.
+
 lorsqu'elle entre en possession d'une fortune mobilière ou immobilière;
+
+d.
+
 dans le cas mentionné à l'article 46, alinéa premier.
+
+Art. 42
+
 Héritiers
 
+1
+
 Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt pour autant qu'ils tirent profit de la succession et jusqu'à concurrence de celuici.
-
-850.051
-
-Aide sociale
-
 Art. 43
 
 Décision
@@ -770,11 +798,15 @@ Prescription
 
 L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la succession.
 2
+
 Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois
 la prescription est acquise dans tous les cas après vingt ans à compter du jour où la
 dernière prestation a été versée.
 
+850.051
 Art. 45
+
+L. action sociale vaudoise
 
 Sanctions
 
@@ -795,8 +827,8 @@ Subrogation
 Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées
 rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de
 prestations du RI (y compris les frais particuliers ou circonstanciels).
-
 2
+
 L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
 3
 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre
@@ -811,24 +843,14 @@ Définition
 
 Les mesures d'insertion sociale comprennent :
 a.
-
-des mesures d'aide au rétablissement du lien social;
-
-850.051
-
-L. action sociale vaudoise
-
 b.
-
-des mesures d'aide à la préservation de la situation économique;
-
 c.
 
+des mesures d'aide au rétablissement du lien social;
+des mesures d'aide à la préservation de la situation économique;
 des mesures de formation et des mesures visant à recouvrer l'aptitude au
 placement.
-
 2
-
 Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires du RI, adaptées à de nouveaux besoins. Le département peut conduire des expériences pilotes.
 Art. 48
 
@@ -839,13 +861,16 @@ But
 Les mesures d'insertion sociale visent à éviter l'exclusion sociale des bénéficiaires
 et/ou à favoriser leur réinsertion.
 Art. 49
+1
 
 Compétences
 
-1
-
 Après consultation des autorités d'application, le SPAS organise et fournit les mesures d'insertion sociale répondant aux besoins des bénéficiaires et encourage leur
 mise à disposition.
+
+850.051
+
+Aide sociale
 2
 
 Il peut déléguer l'organisation de telles mesures à d'autres services ou organismes
@@ -855,8 +880,8 @@ publics ou privés en principe à but non lucratif.
 
 Les mesures d'insertion sociale peuvent être délivrées par des organismes publics
 ou privés en principe à but non lucratif agréés par le SPAS.
-Art. 50
 
+Art. 50
 1
 
 Projet d'insertion
@@ -879,20 +904,16 @@ Art. 51
 Mesures d'aide au rétablissement du lien social
 
 1
-Les mesures visant à reconstituer le lien social sont de type psychosocial ou éducatif et assurées par des professionnels ou par des organismes agréés par le SPAS.
 
+Les mesures visant à reconstituer le lien social sont de type psychosocial ou éducatif et assurées par des professionnels ou par des organismes agréés par le SPAS.
 Art. 52
-1
 
 Mesures d'aide à la préservation de la situation économique
 
+1
+
 Les mesures d'aide à la préservation de la situation économique peuvent être
 constituées, notamment, par des aides à la gestion de budget, à l'assainissement financier et visent l'accès à l'information quant aux prestations du réseau social.
-
-850.051
-
-Aide sociale
-
 Art. 53
 
 Mesures de formation ou visant à recouvrer l'aptitude au placement
@@ -918,11 +939,16 @@ le canton, titulaires d'un titre de séjour valable, et percevant des prestation
 
 Le règlement A peut prévoir l'octroi de mesures d'insertion sociale à des personnes
 qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+
+850.051
 Art. 55
+
+L. action sociale vaudoise
 
 Contrat
 
 1
+
 La mesure d'insertion sociale fait l'objet d'un contrat d'insertion qui fixe la nature
 de l'activité, sa durée et les objectifs à atteindre.
 2
@@ -942,65 +968,33 @@ Sanctions
 La mauvaise exécution fautive du contrat d'insertion par le bénéficiaire peut donner lieu, après avertissement, à une réduction de la prestation financière par l'autorité d'application.
 
 Chapitre IV
-Art. 57
+Art. 57 2
 
-Asile
+...
 
-Compétences
+Art. 58 2
 
-1
+...
 
-Le ou les départements désignés par le Conseil d'Etat sont compétents pour appliquer l'aide aux personnes qui séjournent en Suisse sur la base de la législation fédérale en matière d'asile A. Cette compétence peut être déléguée à des institutions
-officielles ou privées à but non lucratif.
-Art. 58
+Art. 59 2
 
-1
+...
 
-Limitation des prestations
+Art. 60 2
 
-Le ou les départements désignés par le Conseil d'Etat limitent les prestations d'assistance conformément à la législation fédérale en matière d'asile A. Cette compétence peut être partiellement ou totalement déléguée.
+...
 
-850.051
-Art. 59
+Art. 61 2
 
-L. action sociale vaudoise
+...
 
-Directives fédérales
+Art. 62 2
 
-1
-
-L'aide aux personnes qui séjournent en Suisse sur la base de la législation fédérale
-en matière d'asile A se fonde sur les directives fédérales d'exécution du Département fédéral de justice et police.
-Art. 60
-
-Bureau de coordination
-
-1
-
-Le bureau de coordination au sens du droit fédéral est un département désigné par
-le Conseil d'Etat. Ce département peut déléguer, partiellement ou totalement, cette
-compétence.
-Art. 61
-
-Approbation des normes d'assistance et des prestations d'insertion ou d'intégration
-
-1
-
-Les normes d'assistance et les prestations d'insertion ou d'intégration appliquées
-aux requérants d'asile sont soumises pour approbation au Conseil d'Etat.
-Art. 62
-
-Recours
-
-1
-
-Le Tribunal administratif est l'autorité de recours contre les décisions prises dans
-le cadre du présent chapitre.
-2
-
-L'article 74, alinéa premier, est applicable.
+...
 
 TITRE IV
+
+Asile
 
 INSTITUTIONS ET ÉTABLISSEMENTS
 
@@ -1032,24 +1026,25 @@ Frais de séjour 1
 
 Pour les frais de séjour des personnes hébergées dans des établissements médicosociaux non reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins A,
 le règlement B fixe les règles relatives aux montants que ces établissements peuvent
-facturer aux résidents ayant droit à une aide financière au sens de la présente loi.
-A cet effet, ces établissements sont tenus de fournir toutes les informations utiles,
-en particulier les renseignements d'ordre financier et statistique, et collaborent à
-l'application de la présente disposition.
 
 850.051
 
 Aide sociale
+
+facturer aux résidents ayant droit à une aide financière au sens de la présente loi.
+A cet effet, ces établissements sont tenus de fournir toutes les informations utiles,
+en particulier les renseignements d'ordre financier et statistique, et collaborent à
+l'application de la présente disposition.
 2
 
 ...
 
 Art. 69 1
 
-...
-
 TITRE V
 Art. 70
+
+...
 
 RÉVISION
 Organe de révision
@@ -1084,14 +1079,10 @@ Ne font pas l'objet de cette répartition :
 a.
 
 les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux directives cantonales;
-
 b.
-
 le préjudice financier pouvant résulter du non respect des normes légales
 et réglementaires et de directives cantonales.
-
 2
-
 Les montants issus des lettres a et b seront déterminés par le département, cas
 échéant à l'issue d'une procédure judiciaire et en principe mis à la charge des autorités d'application concernées, sous réserve du remboursement des prestations indues par le bénéficiaire.
 3
