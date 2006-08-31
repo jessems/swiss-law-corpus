@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/27336/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/27339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
@@ -51,9 +51,12 @@ Konservatorium – V
 2 Sie oder er bereitet die Geschäfte vor, die von der Kommission behandelt
 
 werden.
+
 3 Die Direktorin oder der Direktor wird von der Direktion für Erziehung,
+
 Kultur und Sport (die Direktion) angestellt und untersteht dem Amt für
 Kultur (das Amt).
+
 Art. 4
 
 Kommission
@@ -71,8 +74,11 @@ Tätigkeit einer bestimmten Abteilungsleiterin oder eines bestimmten
 Abteilungsleiters.
 4 Die Kommission bezeichnet eine Sekretärin oder einen Sekretär.
 Art. 5
+
 b) Befugnisse
+
 1 Die Kommission sorgt für einen guten Betrieb des Konservatoriums und
+
 trägt zu seiner Ausstrahlung bei. Sie ist Bindeglied zu den Kreisen, die an
 den Zielen des Konservatoriums interessiert sind. Sie kann jeden
 Vorschlag vorbringen, der den Betrieb und die Entwicklung des
@@ -377,6 +383,7 @@ Konservatorium – V
 
 Dozenten sowie die betreffenden Schülerinnen und Schüler oder, wenn
 diese minderjährig sind, ihre Eltern an.
+
 Art. 29
 Disziplinarstrafen
 Bei Verstössen gegen die Ordnung der MS kann die Direktorin oder der
@@ -401,31 +408,32 @@ Befugnisse der Dienstchefinnen und Dienstchefs und
 Kompetenzübertragung
 1 Die Kompetenzen der Dienstchefinnen und Dienstchefs nach den
 Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 76 Abs. 1, 79 Abs. 2 und 123 Abs. 2
-des Reglements vom 17. Dezember 2002 über das Dienstverhältnis des
-Staatspersonals (StPR) werden von der Direktorin oder vom Direktor
-ausgeübt.
+des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)
+werden von der Direktorin oder vom Direktor ausgeübt.
 2 Die übrigen den Dienstchefinnen und Dienstchefs vom StPR
 übertragenen Befugnisse werden vom Amt ausgeübt.
+
 Art. 32
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
 Ein Vollpensum umfasst 26 Lektionen pro Woche.
-
+Art. 33
+Fahrt zum Arbeitsort
+1 Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
+Unterrichtsorte entschädigt.
 9
 
 Konservatorium – V
 
 481.4.11
 
-Art. 33
-Fahrt zum Arbeitsort
-1 Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
-Unterrichtsorte entschädigt.
 2 Die Entschädigung besteht in einer Vergütung der Fahrkosten.
 3 Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des
+
 Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für
 Erziehung, Kultur und Sport untersteht (LPR), und aufgrund der
 zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der
 Dozentinnen und Dozenten und ihrem Arbeitsort.
+
 3. KAPITEL
 Musikhochschule (MHS)
 1. Organisation
@@ -452,15 +460,15 @@ von der Direktion auf Antrag des Amtes erlassen wird.
 Präsident es für nötig erachtet. Sie muss ausserdem einberufen werden,
 wenn die Direktion oder drei Kommissionsmitglieder dies verlangen.
 5 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+6 Über die Beratungen der Konferenz der ordentlichen Dozentinnen und
+Dozenten wird Protokoll geführt.
+
 10
 
 Konservatorium – V
 
 481.4.11
 
-6 Über die Beratungen der Konferenz der ordentlichen Dozentinnen und
-
-Dozenten wird Protokoll geführt.
 2. Studium und Unterricht
 Art. 36
 Studienplan
@@ -493,6 +501,11 @@ Ausweisen anderer Musikschulen.
 2 Sie oder er kann die Anerkennung eines Ausweises vom Bestehen einer
 Prüfung abhängig machen, deren Inhalt und Modalitäten sie oder er
 festlegt.
+Art. 40
+Struktur
+Die MHS setzt sich aus den Berufsklassen zusammen; diese gliedern sich
+in:
+a) einen gemeinsamen Stamm;
 
 11
 
@@ -500,11 +513,6 @@ Konservatorium – V
 
 481.4.11
 
-Art. 40
-Struktur
-Die MHS setzt sich aus den Berufsklassen zusammen; diese gliedern sich
-in:
-a) einen gemeinsamen Stamm;
 b) einen Studiengang, der auf den Instrumental- oder Gesangslehrerberuf
 vorbereitet (Studiengang I);
 c) einen Studiengang, der auf den Konzertmusiker- oder Solistenberuf
@@ -512,14 +520,18 @@ vorbereitet (Studiengang II);
 d) einen Studiengang, der auf den Musik- und Gesangslehrerberuf an
 Orientierungs- und Mittelschulen vorbereitet (Studiengang III);
 e) einen Studiengang, der auf das Zertifikat für Chor- oder
-Instrumentalleitung vorbereitet (Studiengang IV).
+Instrumentalleitung vorbereitet (Studiengang IV);
+f) einen Studiengang, der zum Bachelor of Arts in Music führt.
 Art. 41
 Studiendauer
-1 Die gesamte Studiendauer beträgt höchstens sieben Jahre. Bei Misserfolg
-kann sie um ein Jahr verlängert werden.
-2 Je Fach ist zwischen dem Beginn des gemeinsamen Stamms und dem
-Ende eines Studiengangs höchstens ein Misserfolg zulässig.
-3 Die Schülerinnen und Schüler können innerhalb der Studienhöchstdauer
+1 Die gesamte Studiendauer der Studiengänge I, II, III und IV beträgt
+höchstens sieben Jahre. Bei einem Misserfolg kann das Studium um ein
+Jahr verlängert werden. Je Fach ist zwischen dem Beginn des
+gemeinsamen Stamms und dem Ende eines Studiengangs höchstens ein
+Misserfolg zulässig.
+2 Die gesamte Studiendauer zur Erlangung des Bachelor of Arts in Music
+beträgt mindestens sechs und höchstens acht Semester.
+3 Die Schülerinnen und Schüler können innerhalb der Höchststudiendauer
 mehrere Diplome erwerben.
 Art. 42
 Ausweise
@@ -528,24 +540,32 @@ a) Studiengang I
 Lehrdiplom
 b) Studiengang II
 Konzert- und Solistendiplom
-c) Studiengang III Musik- und Singlehrdiplom für Schulen der
-Sekundarstufen 1 und 2 (LDS)
-d) Studiengang IV Höhere Studienzertifikate in Chorleitung und
-Leitung von Bläserensembles.
+c) Studiengang III
+Lehrdiplom
+für
+Instrumentaloder
+Vokalunterricht an Schulen der Sekundarstufen
+I und II (LDS)
+d) Studiengang IV
+Zertifikat für Chor- und Blasmusikleitung
+e) Bachelor-Stud.-gang Bachelor of Arts in Music.
 Art. 43
 Weitere Leistungen
 1 Die MHS ermöglicht ihren Dozentinnen und Dozenten den Besuch von
 Weiterbildungskursen; sie bietet zudem ein Jahresprogramm an
 (Nachdiplomkurse), das sie selber oder in Zusammenarbeit mit anderen
 Partnern organisiert.
-2 Die MHS ermöglicht ihren Schülerinnen und Schülern, sich an
-Forschungsprojekten zu beteiligen, die grundsätzlich auf praktische
+
 12
 
 Konservatorium – V
 
 481.4.11
 
+2
+
+Die MHS ermöglicht ihren Schülerinnen und Schülern, sich an
+Forschungsprojekten zu beteiligen, die grundsätzlich auf praktische
 Anwendungen ausgerichtet sind. In der Forschung arbeitet sie besonders
 mit der Universität Freiburg und mit anderen MHS zusammen.
 3 Die MHS organisiert auf regionaler, nationaler und internationaler Ebene
@@ -585,16 +605,17 @@ Art. 47
 Ausnahme
 Die Direktorin oder der Direktor legt den Studienablauf fest; sie oder er
 kann bei triftigen Gründen Ausnahmen bewilligen.
-Art. 48
-Einschreibung
-Die neuen Schülerinnen und Schüler schreiben sich innerhalb der von der
-MHS festgelegten Frist für ein Schuljahr ein. Sie werden für das folgende
+
 13
 
 Konservatorium – V
 
 481.4.11
 
+Art. 48
+Einschreibung
+Die neuen Schülerinnen und Schüler schreiben sich innerhalb der von der
+MHS festgelegten Frist für ein Schuljahr ein. Sie werden für das folgende
 Schuljahr automatisch wieder eingeschrieben, wenn sie sich nicht
 schriftlich abmelden.
 Art. 49
@@ -631,16 +652,22 @@ Bei Verstössen gegen die Ordnung der MHS kann die Direktorin oder der
 Direktor nach Anhören der betreffenden Schülerinnen und Schüler und,
 wenn sie minderjährig sind, ihrer Eltern, eine der folgenden
 Disziplinarstrafen verhängen:
-a) Verwarnung;
-b) Verweis;
-c) Suspendierung;
 14
 
 Konservatorium – V
 
+a)
+b)
+c)
+d)
+
 481.4.11
 
-d) Ausschluss.
+Verwarnung;
+Verweis;
+Suspendierung;
+Ausschluss.
+
 4. Dozentinnen und Dozenten
 Art. 54
 Kategorien
@@ -712,8 +739,11 @@ Schülerinnen und Schülern aus dem Gemeindegebiet erteilt wird.
 Schuljahres, so erfolgt die Berechnung im Verhältnis zur Anzahl Monate,
 in denen sie in den betroffenen Gemeinden wohnhaft waren.
 Art. 62
+
 e) Beleg
+
 1 Das Konservatorium sendet jeder Gemeinde, aus der junge Schülerinnen
+
 und Schüler an der MS eingeschrieben sind, eine Liste als Beleg für die
 von ihnen während des Schuljahres besuchten Lektionen.
 
@@ -727,6 +757,7 @@ Konservatorium – V
 
 Einsprachen gegen diese Liste können innerhalb von 30 Tagen nach
 Empfang an das Konservatorium gerichtet werden.
+
 Art. 63
 Kurs- und Prüfungsgebühren
 1 Die Kurs- und Prüfungsgebühren werden in einer Verordnung festgelegt.
@@ -741,11 +772,8 @@ ausgeschlossen.
 so werden die Kursgebühren für die Dauer der Überschreitung um 30 %
 erhöht.
 Art. 64
-
 Rückerstattung der Kursgebühren
-
 1 Den Schülerinnen und Schülern, die das Konservatorium im Lauf des
-
 Schuljahrs aufgrund höherer Gewalt verlassen, können die Kursgebühren
 ab ihrem Austritt zurückerstattet werden.
 2 Den Schülerinnen und Schülern, die wegen ärztlich bestätigter Krankheit
@@ -875,6 +903,7 @@ Konservatorium – V
 
 Beschwerde führen, mit dem die Klage für unzulässig oder unbegründet
 erklärt oder Verfahrenskosten auferlegt werden.
+
 Art. 72
 b) Klageverfahren
 1 Die Klage muss schriftlich bei der zuständigen Behörde eingereicht
