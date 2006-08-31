@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "856.911"
 title: "Règlement concernant l’organisation et l’administration de la fondation \"Œuvre jurassienne de secours\""
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/46103/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/46106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8623"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 concernant l’organisation et l’administration
-fondation "Oeuvre jurassienne de secours"1)
+fondation "Œuvre jurassienne de secours"1)
 
 de
 
@@ -46,9 +46,8 @@ Art. 2 1 Le conseil de fondation se réunit aussi souvent que les
 circonstances l'exigent ou si au moins cinq de ses membres en font la
 demande par écrit en indiquant le but de leur requête, mais au moins une
 fois par an.
-2
+2 Il est convoqué et présidé par le président ou, en cas d'empêchement
 
-Il est convoqué et présidé par le président ou, en cas d'empêchement
 de celui-ci, par le vice-président. L'ordre du jour est porté à la
 connaissance des membres en même temps que la convocation.
 
@@ -62,9 +61,8 @@ Le conseil de fondation prend ses décisions et procède aux
 nominations à la majorité des suffrages valablement exprimés par les
 membres présents. En cas d’égalité, la voix présidentielle compte à
 double.
-4
+4 Les délibérations et décisions du conseil de fondation sont consignées
 
-Les délibérations et décisions du conseil de fondation sont consignées
 dans un procès-verbal signé par le président et le secrétaire. Le procèsverbal est remis aux membres et approuvé lors de la prochaine séance.
 Art. 3 Le comité, dont les membres sont nommés pour la même période
 de fonctions que ceux du conseil de fondation, assume notamment les
@@ -88,14 +86,12 @@ jusqu'à 500 francs. Le comité doit en être informé lors de sa prochaine
 séance.
 Art. 5 1 Le comité se réunit aussi souvent que les circonstances
 l'exigent, mais au moins une fois par trimestre.
-2
+2 Il est convoqué et présidé par le président, en cas d'empêchement de
 
-Il est convoqué et présidé par le président, en cas d'empêchement de
 celui-ci par son suppléant. La convocation intervient également si trois
 membres la demandent par écrit en indiquant le but de leur requête.
-3
+3 Le comité prend ses décisions à la majorité des suffrages valablement
 
-Le comité prend ses décisions à la majorité des suffrages valablement
 exprimés par les membres présents. En cas d'égalité, la voix
 présidentielle compte à double.
 
@@ -128,8 +124,7 @@ cantonales.
 L'article 23, alinéa 3, s'applique par analogie au versement des
 indemnités.
 CHAPITRE II : Gestion
-Art. 8 Les membres des organes de la fondation se retirent à la fin de
-l'année au cours de laquelle ils ont atteint l'âge de septante ans révolus.
+Art. 84)
 Art. 9 Un secrétariat spécial est chargé de la gestion de la fondation; il
 est subordonné au comité.
 Art. 10 Le secrétariat assume notamment les tâches suivantes :
@@ -199,9 +194,8 @@ situe entre la libération de la scolarité et leur majorité ou l'achèvement
 d'une formation professionnelle commencée avant l'âge de vingt ans.
 Art. 18 1 L'importance et la situation financière de l'institution sont
 déterminantes quant au montant des subsides à octroyer.
-2
+2 L'approbation du conseil de fondation est nécessaire pour les subsides
 
-L'approbation du conseil de fondation est nécessaire pour les subsides
 dont le montant dépasse 15 000 francs.
 SECTION 3 : Conditions communes et procédure
 Art. 19 Conformément aux articles 12 et 16, nul n'a un droit légal aux
@@ -213,9 +207,8 @@ bureaux d'entraide compétents ou au secrétariat. Celui-ci recueille les
 renseignements complémentaires qui lui paraissent nécessaires. Le
 comité fait appel dans ce dessein à la collaboration d'institutions sociales
 privées.
-2
+2 Les bureaux d'entraide examinent de la manière usuelle les requêtes
 
-Les bureaux d'entraide examinent de la manière usuelle les requêtes
 qui leur sont présentées et, si celles-ci ne se révèlent pas de prime abord
 injustifiées ou ne peuvent être prises en considération par une oeuvre
 d'entraide privée, les transmettent munies de leur préavis au secrétariat.
@@ -235,15 +228,13 @@ d'activité et le dernier compte annuel ou le budget).
 Art. 23 1 Le secrétariat transmet la requête avec sa proposition au
 comité, qui statue souverainement, sous réserve des dispositions des
 articles 4, 18, alinéa 2, et 20.
-2
+2 Les décisions sont exécutées par le secrétariat, qui peut au besoin,
 
-Les décisions sont exécutées par le secrétariat, qui peut au besoin,
 pour s'assurer de l'emploi judicieux du subside octroyé, charger de la
 gestion de ces fonds une personne qualifiée (par exemple une institution
 d'entraide aux invalides ou aux infirmes).
-3
+3 Le secrétariat établit en faveur du bénéficiaire, pour chaque subside
 
-Le secrétariat établit en faveur du bénéficiaire, pour chaque subside
 alloué,un mandat de paiement à l'intention de la Banque cantonale du
 Jura, imputable sur les deniers de la fondation; le président du comité ou,
 en cas d'empêchement son suppléant, est autorisé à signer ce mandat.
@@ -280,11 +271,13 @@ Le secrétaire général : Joseph Boinay
 
 2)
 3)
+4)
 
 Règlement du 21 juin 1972 concernant l'organisation et l'administration de la
 fondation "Oeuvre bernoise de secours" (RSB 866.911)
 RSJU 856.91
-er
-1 janvier 1979
+1er janvier 1979
+Abrogé par le ch. l du règlement du 20 juin 2006, en vigueur depuis le 1er septembre
+2006
 
 7
