@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l'instruction publique"
 lang: "fr"
-version: "2005-05-20"
-source: "https://www.lexfind.ch/tolv/174430/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/174431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -135,9 +135,9 @@ L'instruction publique comprend :
 a) l'enseignement primaire,
 b) l'enseignement secondaire,
 c) l'enseignement tertiaire, soit :
-- l'université régie par la loi sur l'université, du 26 mai 1973;
-- les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998;
-- le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
+– l'université régie par la loi sur l'université, du 26 mai 1973;
+– les hautes écoles spécialisées régies par la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998;
+– le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
 Art. 7A (93) Expérience et innovation pédagogique
 1 Pour prendre en compte les transformations sociales, l'évolution des savoirs et les progrès scientifiques, notamment dans les domaines de la didactique et de la pédagogie, le
 département encourage l'expérience et l'innovation pédagogique. L'expérience est limitée dans le temps et l'espace. L'innovation est durable et généralisée, à des degrés divers.
@@ -238,7 +238,7 @@ d'harmonie;
 b) sous réserve de l'approbation du Grand Conseil, lorsqu'il s'agit, dans les trois domaines considérés, de types de formation répondant à des besoins avérés, dont la qualité est
 reconnue et qui ne figurent pas au programme des trois écoles mentionnées à l'alinéa 3.(100)
 11 Le règlement fixe les conditions d'exécution du présent article. (100)
-Art. 16A(101)Utilisation des nouvelles technologies de l'information et de la communication dans les écoles
+Art. 16A(101) Utilisation des nouvelles technologies de l'information et de la communication dans les écoles
 1 L'utilisation des nouvelles technologies de l'information et de la communication et leurs accès dans les écoles font l'objet d'objectifs généraux et de directives du département.
 2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et le contrôle de l'utilisation des nouvelles technologies de l'information et de la
 communication par les élèves.
@@ -252,21 +252,21 @@ L'enseignement religieux donné dans les locaux scolaires est facultatif. Il est
 département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l'enseignement
 ordinaire.
 Art. 19(21) Cours agricoles (47)
-Le département du territoire peut organiser des cours agricoles.
+Le département du territoire (104) peut organiser des cours agricoles.
 Art. 20(47) Education routière
 1 L'éducation routière est obligatoire dans tous les degrés de l'enseignement primaire et secondaire.
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d'usagers de la route et
 des associations de parents.
 Art. 20A(47) Commission consultative
-1 Il est constitué une commission consultative d'éducation routière pour satisfaire aux exigences de l'article 20.
 
+1 Il est constitué une commission consultative d'éducation routière pour satisfaire aux exigences de l'article 20.
 2 En font partie :
 a) le chef du département ou son représentant;
 b) le directeur de l'enseignement primaire ou son représentant;
 c) le directeur de l'enseignement secondaire ou son représentant;
 d) 4 membres du corps enseignant, soit un appartenant à l'enseignement enfantin, un à l'enseignement primaire, un au cycle d'orientation, et un à l'enseignement secondaire
 supérieur, chaque corps enseignant désignant son délégué;
-e) 4 représentants du département des institutions;
+e) 4 représentants du département des institutions; (104)
 f) 1 représentant des autorités communales désigné par l'Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d'Etat;
 h) 3 représentants des associations de parents à raison de :
@@ -340,6 +340,7 @@ Art. 27A(65) Fête des promotions
 respecter un caractère d'absolue neutralité politique et confessionnelle.
 2 Lors de cette fête, il est remis un souvenir d'égale valeur à tous les élèves qui franchissent une étape importante de leur scolarité. Ce souvenir est offert par l'autorité communale ou, à
 défaut, par le département.
+
 3 Les communes, les fondations, les associations et les particuliers peuvent attribuer des prix spéciaux, selon les critères fixés par le département, et avec son accord.
 
 Chapitre IV(82) Animation parascolaire
@@ -414,8 +415,8 @@ Art. 43(5)
 
 Titre III Enseignement secondaire et enseignement tertiaire ne relevant pas de l'université(93)
 Chapitre I Généralités(53)
-Art. 44(93) Objectifs
 
+Art. 44(93) Objectifs
 1 Le cycle d'orientation regroupe les degrés 7, 8 et 9 de la scolarité obligatoire. Il représente le secondaire I.
 Le cycle d'orientation vise à développer l'ouverture d'esprit, la faculté de discernement, l'autonomie, la solidarité, toutes compétences qui contribuent à l'éducation citoyenne. A
 l'articulation entre l'enseignement primaire et le secondaire II, il assure un équilibre dans le développement des différentes aptitudes (intellectuelles, manuelles, physiques et artistiques)
@@ -433,18 +434,18 @@ Art. 44A(93) Enseignement secondaire
 L'enseignement secondaire est organisé comme suit :
 a) pour la scolarité secondaire I : le cycle d'orientation;
 b) pour la scolarité secondaire II :
-- gymnases et école de degré diplôme :
+– gymnases et école de degré diplôme :
 1° le collège de Genève;
 2° le collège pour adultes;
 3° l'école de culture générale;
-- écoles professionnelles :
+– écoles professionnelles :
 4° l'école de commerce;
 5° l'école d'enseignement technique de l'école d'ingénieurs de Genève;
 6° le centre d'enseignement professionnel technique et artisanal sous réserve de l'enseignement dispensé par l'école technique;
 7° l'école d'arts appliqués de l'école des arts décoratifs;
 8° l'école d'horticulture et l'école pour fleuriste du centre de Lullier;
 9° le centre de formation professionnelle santé-social, sous réserve de l'enseignement dispensé au niveau tertiaire; (102)
-- L'enseignement secondaire II postobligatoire organise en outre des classes d'accueil et des classes d'insertion scolaire et professionnelle destinées aux jeunes filles et
+– L'enseignement secondaire II postobligatoire organise en outre des classes d'accueil et des classes d'insertion scolaire et professionnelle destinées aux jeunes filles et
 jeunes gens non francophones, ainsi qu'à certains élèves libérés de la scolarité obligatoire.(103)
 Art. 44B(102) Enseignement tertiaire ne relevant pas d'une haute école
 L'enseignement tertiaire ne relevant pas d'une haute école comprend :
@@ -500,9 +501,9 @@ Art. 51(69) Fournitures
 
 Chapitre II Cycle d'orientation(53)
 Art. 52(53) Durée
+
 Les établissements du cycle d'orientation dispensent un enseignement de culture générale durant 3 années correspondant aux septième, huitième et neuvième degrés de la scolarité
 obligatoire.
-
 Art. 53(53) Enseignements
 Les enseignements dispensés par les établissements du cycle d'orientation permettent aux élèves d'achever leur scolarité obligatoire et les préparent à leurs études ultérieures.
 Art. 54(88) Orientation, assistance pédagogique et aide psychologique
@@ -580,7 +581,6 @@ Art. 68(93) Direction
 particulier à garantir l'égalité de traitement des élèves entre établissements et régions.
 
 Chapitre VII Ecole d'ingénieurs de Genève(66)
-
 Art. 69(87) Définition et buts
 1 L'école d'ingénieurs de Genève propose des études de niveau universitaire au sens de la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995 (LHES, ci-après : loi
 fédérale), dans les domaines des sciences de l'ingénieur et de l'architecture.
@@ -594,7 +594,7 @@ b) l'école d'enseignement technique, subordonnée à la direction générale de
 2 Le règlement définit, conformément aux dispositions fédérales et concordataires, les filières de formation qu'offre l'école d'ingénieurs HES et les diplômes auxquels elle prépare ses
 étudiants.
 3 L'école d'enseignement technique offre les filières de formation suivantes, conduisant à la maturité technique :
-a) mécanique - électricité;
+a) mécanique – électricité;
 b) génie civil;
 architecture.
 Art. 70(87) Durée de l'enseignement
@@ -640,7 +640,7 @@ diplôme sont compris dans cette durée.
 Art. 73C(102) Travaux d'élèves et d'étudiants
 Les dispositions de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998, relatives aux travaux des étudiants HES, s'appliquent également aux élèves de l'école d'arts
 appliqués.
-Art. 73D(87) Direction - Commissions consultatives
+Art. 73D(87) Direction – Commissions consultatives
 La direction de l'école supérieure des beaux-arts d'une part, et la direction de l'école des arts décoratifs, d'autre part, sont confiées, chacune, à un directeur qui est notamment
 assisté : (93)
 a) pour l'école supérieure des beaux-arts, d'une commission consultative de 5 à 7 membres, nommés par le Conseil d'Etat, pour quatre ans, sur proposition du département; (93)
@@ -660,10 +660,10 @@ professionnelle d'orientations technique et artisanale.
 Art. 74A(86) Secteurs
 Le centre d'enseignement professionnel technique et artisanal comprend 5 domaines : 1 domaine de culture générale et scientifique et 4 domaines d'enseignement professionnel :
 a) mécanique et automobile;
+
 b) horlogerie, électricité et électronique;
 c) bâtiment;
 d) alimentation, chimie et artisanat.
-
 Art. 74B(86) Direction
 1 La direction du centre d'enseignement professionnel technique et artisanal est confiée à une directrice ou à un directeur.
 2 Chaque domaine est placé sous la responsabilité d'une directrice adjointe ou d'un directeur adjoint.
@@ -689,10 +689,10 @@ professionnelles en atelier ou lors de stages prolongés en entreprise.
 3 Ces classes préparent particulièrement les jeunes à intégrer une formation professionnelle initiale menant en priorité à un certificat fédéral de capacité ou à une attestation fédérale de
 formation professionnelle, selon la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
 Art. 74G(103) Coordination
-1 Une commission d'insertion scolaire et professionnelle est instituée au sein du département. Elle est chargée de coordonner les actions des classes d'accueil, des classes
-d'insertionscolaire et professionnelle des écoles, des services de l'office pour l'orientation, la formation professionnelleet continue et des institutions subventionnées concernées afin de
-trouver pour tous les jeunes en âge de formation une solution d'insertion scolaire ou professionnelle adéquate. Elle veille en outre à la collaboration des services, écoles et institutions
-privées subventionnées avec les entreprises offrant des stages. Elle veille aussi au respect de toutes les normes applicables au corps enseignant.
+1 Une commission d'insertion scolaire et professionnelle est instituée au sein du département. Elle est chargée de coordonner les actions des classes d'accueil, des classes d'insertion
+scolaire et professionnelle des écoles, des services de l'office pour l'orientation, la formation professionnelleet continue et des institutions subventionnées concernées afin de trouver
+pour tous les jeunes en âge de formation une solution d'insertion scolaire ou professionnelle adéquate. Elle veille en outre à la collaboration des services, écoles et institutions privées
+subventionnées avec les entreprises offrant des stages. Elle veille aussi au respect de toutes les normes applicables au corps enseignant.
 2 La commission est présidée par la conseillère ou le conseiller d'Etat chargé du département ou son représentant. Un règlement du Conseil d'Etat précise la composition et le
 fonctionnement de la commission.
 Art. 74H(103) Bilan
@@ -738,18 +738,18 @@ santé non médicales, et des professions sociales, de niveau tertiaire non HES.
 domaines de la santé et du social.
 3 En outre, il peut organiser des cours et/ou des stages de perfectionnement professionnel ou en faciliter l'organisation, notamment en collaboration avec les associations
 professionnelles intéressées.
-Art. 81(102) Filières de formation
-1 En application de l'article 80, alinéa 1, le centre prépare, en principe en école à plein temps, aux diplômes professionnels de niveau tertiaire non HES correspondant aux filières de
-formation suivantes :
 
-a) filière de formation des ambulancières et ambulanciers;
-b) filière de formation des assistantes et assistants de médecin;
-c) filière de formation des cytotechnicienennes et cytotechniciens;
-d) filière de formation des éducatrices et éducateurs du jeune enfant;
-e) filière de formation des hygiénistes dentaires;
-f) filière de formation des laborantines et laborantins médicaux;
-g) filière de formation des pédicures-podologues.
-2 Le règlement fixe l'organisation des filières de formation dans les différentes écoles du centre.
+Art. 81(105) Filières de formation
+En application de l'article 80, alinéa 1, le centre comprend 2 divisions préparant, à plein-temps, aux professions suivantes, énumérées dans l'ordre alphabétique :
+a) ambulancières et ambulanciers,
+b) assistantes et assistants de médecin,
+c) assistantes et assistants techniques en radiologie médicale,
+d) diététiciennes et diététiciens,
+e) éducatrices et éducateurs du jeune enfant,
+f) hygiénistes dentaires,
+g) laborantines et laborantins médicaux,
+h) pédicures-podologues,
+i) physiothérapeutes.
 Art. 82(74) Admission et promotion
 1 Le nombre des candidats admis est déterminé notamment en fonction des places de stages disponibles.
 2 Le règlement fixe les autres conditions d'admission, de même que les conditions de promotion des élèves.
@@ -792,8 +792,8 @@ La formation continue se définit comme l'ensemble des mesures dont peuvent bén
 civique, les personnes désireuses d'améliorer leur niveau de formation, de développer leur culture générale ou leurs qualifications professionnelles.
 Art. 90(76) Organisation
 1 Le département organise l'enseignement complémentaire nécessaire.
-2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, en application de la loi sur l'orientation, la formation professionnelle et le travail des
-jeunes gens, du 21 juin 1985.
+2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, (104) en application de la loi sur l'orientation, la formation professionnelle et le travail
+des jeunes gens, du 21 juin 1985.
 Art. 91(76) Financement
 Les dépenses affectées à la formation continue figurent au budget de l'Etat. Des émoluments peuvent être perçus.
 [Art. 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119] (52)
@@ -818,9 +818,9 @@ Art. 122 Nomination
 1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
 2 Le Conseil d'Etat nomme, ou le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l'accord de l'intéressé ou sollicité par lui. (98)
 3 En principe, la nomination intervient après trois années passées au service du département. Lorsque la formation professionnelle est acquise en emploi, elle intervient de surcroît une
+
 année après l'obtention du titre pédagogique requis.(98)
 4 Les membres du corps enseignant de l'université sont nommés, suivant les catégories auxquelles ils appartiennent, à terme ou pour une durée indéterminée. (98)
-
 Art. 123 (98) Délégation
 1 Le Conseil d'Etat engage les membres du corps enseignant. Pour les membres du corps enseignant non-nommés ou stabilisés, il peut déléguer cette compétence aux directions
 d'école, agissant d'entente avec le département.
@@ -900,9 +900,9 @@ c) un membre choisi par le recourant parmi les membres du corps enseignant de l'
 2 L'un des juges du Tribunal administratif préside la commission de recours.
 3 Le recours est déposé au greffe du Tribunal administratif.
 4 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+
 5 Le membre du personnel qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d'Etat chargé du
 département, qui statue définitivement.(92)
-
 6 Pour les membres du corps enseignant en formation, le non-renouvellement et la fin définitive de la formation en emploi sont de la compétence du tribunal administratif. (98)
 7 Le Conseil d'Etat peut instaurer par règlement un recours hiérarchique pour les décisions du département qui ne sont pas visées aux alinéas 5 et 6 du présent article. (98)
 Art. 132 Droit à la retraite (40)
@@ -979,8 +979,8 @@ Enseignements professionnels
 
 3 Les candidats et les candidates à un poste de maître ou maîtresse secondaire d'enseignement professionnel doivent avoir un titre professionnel reconnu (ingénieur EPF, ingénieur
 HES, maîtrise fédérale ou un autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un titre jugé équivalent) ainsi qu'une expérience professionnelle et des
-compétences pédagogiques certifiées.
 
+compétences pédagogiques certifiées.
 Art. 154 (91) Formation professionnelle initiale d'enseignant ou d'enseignante en emploi
 Enseignement général ou technique et enseignement spécial
 
@@ -1068,7 +1068,20 @@ n. : chap. VIIbis du titre III (72bis-72quinquies)
 11. n. : chap. VIIter du titre III (72sexties-72septies);
 n.t. : 69 phr. 1;
 a. : 69/e
-12. n. : (d. : 44/h44/i) 44/h; n.t. : 44/a
+
+02.05.1945 10.06.1945
+06.07.1946 15.08.1946
+09.11.1946 17.12.1946
+18.01.1947 26.02.1947
+25.06.1949 04.08.1949
+25.06.1949 04.08.1949
+16.12.1950 24.01.1951
+04.04.1952 14.05.1952
+08.10.1955 01.01.1956
+25.02.1956 05.04.1956
+
+12. n. : (d. : 44/h
+44/i) 44/h; n.t. : 44/a
 13. n.t. : 49
 14. n. : 157bis; n.t. : 125/1, 157
 15. n. : 165; n.t. : 145-146, 152; a. : 147
@@ -1089,39 +1102,41 @@ a. : 42, 148/2, 149
 25. n. : 169; n.t. : 157/a
 26. n.t. : 108
 27. n. : 72, 72quinquies
-28. n. : (d. : 11/311/4) 11/3; n.t. : 11/1-2
+
+07.06.1957 19.07.1957
+
+28. n. : (d. : 11/3
+11/4) 11/3; n.t. : 11/1-2
 29. n. : 88ter; n.t. : 83
 30. n.t. : 91, 125, 146, 148, 150, 152, 156, 157/a-c, 157/e-f, 166/2;
 a. : 91quinquies;
 n. : 170;
 n.t. : 91bis, 145, 151, 157/d, 157/g, 159, 167/2
-31. a. : 24bis, 27bis ( d. : 27ter27bis)
+31. a. : 24bis, 27bis ( d. : 27ter
 32. n.t. : 145
 33. n. : 135A; n.t. : 146/1-2, 156-157, 157A
 34. n. : chap. V A du titre III (66A-66B);
 n.t. : 44
 35. n. : 145A; n.t. : 135/2, 146/3-5
-36. n. : (d. : chap. IV du titre Vtitre VI) titre VI, 171;
+
+27bis)
+
+36. n. : (d. : chap. IV du titre V
+titre VI) titre VI, 171;
 n.t. : 81/1e;
 a. : 86
 37. n. : 118A, notes (95, 100-101, 109,
 111-112, 119);
 n.t. : 96-99, 110, 118
 38. n.t. : 91/1, 125, 145, 145A, 146/1-4, 148, 151/1, 157, 165, 166/2
+39. n. : titre IV A (119A-119S);
+a. : 50, 52-56, 107-108, 117 phr. 3
+40. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175;
+n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d;
+a. : 95/2 (d. : 95/3
 
-02.05.1945 10.06.1945
-06.07.1946 15.08.1946
-09.11.1946 17.12.1946
-18.01.1947 26.02.1947
-25.06.1949 04.08.1949
-25.06.1949 04.08.1949
-16.12.1950 24.01.1951
-04.04.1952 14.05.1952
-08.10.1955 01.01.1956
-25.02.1956 05.04.1956
 12.01.1957 20.02.1957
 
-07.06.1957 19.07.1957
 29.06.1957 01.09.1957
 26.10.1957 06.12.1957
 26.10.1957 01.01.1958
@@ -1154,14 +1169,11 @@ n.t. : 96-99, 110, 118
 26.06.1965 15.10.1964
 
 25.02.1966 01.01.1966
-
-39. n. : titre IV A (119A-119S);
 13.09.1966 01.09.1967
-a. : 50, 52-56, 107-108, 117 phr. 3
-40. n. : notes (102-105, 113-115, 117, 120-122, 124, 124bis, 125-126, 128-132), 109A, 172-175;
 28.06.1968 01.09.1968
-n.t. : section 1 du chap. II du titre IV (83-93), section 2 du chap. II du titre IV (94, 94A-94I), 106, 116, 127/1d;
-a. : 95/2 (d. : 95/395/2), 112
+
+95/2), 112
+
 41. n. : chap. II A du titre I, 8A; a. : 51
 20.12.1968 01.09.1968
 42. n. : 63/2b-d;
@@ -1170,7 +1182,8 @@ n.t. : 11/3-4, 13/2, 44/g, 44/i-k, 48/d-e, 49, 58/1, 60/2, 62/1, 64, 67, chap. V
 titre III, 69, 70/1, 72/1-2, 72A,
 chap. VIIB du titre III, 72E, 73/1, 73/3, 74,
 119C/1a 4°-5°, 119K/1a 3°, 119K/1b 2°;
-a. : 66 (d. : 66A-66B66-66A)
+a. : 66 (d. : 66A-66B
+66-66A)
 43. n.t. : notes (9-10, 12, 45-47, 57-62, 64-65, 66A, 68, 71, 72B-72D, 73/1-3, 74, 75-79)
 18.04.1969 21.05.1969
 44. n. : 98A; n.t. : 96/1-3, 98
@@ -1205,9 +1218,8 @@ d.t. : 176
 55. n. : 160;
 25.10.1974 01.01.1974
 n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1
-56. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170
-27.06.1975 01.07.1975
 
+56. a. : section 4 du chap. II du titre V (145-152), 157, 157A, 158-160, 165, 170
 57. n. : 156/h; n.t. : 156/g
 58. n.t. : 161/1
 59. n.t. : notes (1-3, 3bis, 3ter, 3quater, 7-8), 4, 5-6
@@ -1217,8 +1229,12 @@ n.t. : section 4 du chap. II du titre V (145-152), 157, 165 phr. 1
 63. a. : 176
 64. n.t. : 135A
 65. n.t. : 27A
-66. n. : (d. : 44/b 6°-8°44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G),
-(d. : 76/276/3) 76/2;
+66. n. : (d. : 44/b 6°-8°
+
+44/b 7°-9°) 44/b 6°, chap. VIIA du titre III (72A-72G),
+
+(d. : 76/2
+76/3) 76/2;
 n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 73, 73A, 74/1, chap. X du titre III, 75, 76/1, 78/1
 67. n. : 71B; n.t. : 66, 74B
 68. n.t. : 131/4
@@ -1230,6 +1246,29 @@ n.t. : 44/b 5°, 49, 50/2c, chap. VII du titre III, 69, 69A, 70/1, 71A, 72/1-2, 
 74. n. : 44/b 10°, 49/1j, chap. XI du titre III (80-87), 156/i-j;
 n.t. : 45/1 phr. 1
 75. n. : 2A; n.t. : 3B/2
+
+27.06.1975 01.07.1975
+19.03.1976 01.05.1976
+23.06.1977 01.01.1977
+23.06.1977 06.08.1977
+19.01.1978 01.09.1977
+09.03.1979 21.04.1979
+26.04.1979 03.07.1979
+14.09.1979 27.10.1979
+07.05.1981 20.06.1981
+10.05.1981 30.05.1981
+14.05.1982 31.03.1982
+
+21.06.1985 01.09.1985
+12.09.1985 01.01.1986
+19.09.1986 15.11.1986
+16.10.1986 13.12.1986
+18.06.1987 15.08.1987
+18.06.1987 15.08.1987
+18.06.1987 15.08.1987
+15.10.1987 12.12.1987
+12.11.1987 09.01.1988
+
 76. n. : titre IV, chap. I du titre IV (88-91);
 a. : 16
 77. n.t. : chap. IV du titre III, 60-62
@@ -1263,45 +1302,39 @@ n.t. : 30/1, 30/3, 131/1
 92. n. : 129A, 130A, 131/5;
 n.t. : 130, 131/1 phr. 1;
 a. : 120/3-5
-93. n. : (d. : 4/c-e4/d-f) 4/c, 7A, 7B, 44A-44B, 49A;
+
+22.01.1988 19.03.1988
+
+93. n. : (d. : 4/c-e
+4/d-f) 4/c, 7A, 7B, 44A-44B, 49A;
 n.t. : 4/e, titre III, 44, 45, 46/1, 49, 56, 57, 60, 62, chap. VI du titre III, 67, 68, 73/1a, 73/2, 73B/1, 73D phr. 1, 73D/a;
 a. : 58-59, 61
 94. n. : chap. VIA, 20F
 95. n. : chap. IXA du titre III, 74D-74H
 96. n.t. : 80/1-2, 81
 97. n. : 120A
-98. n. : (d. : 122/3122/4) 122/3, 123, 126A, 131/6-7;
+
+23.03.2001 19.05.2001
+
+98. n. : (d. : 122/3
 n.t. : 122/1-2;
 a. : 126
-99. n. : (d. : 127/3-4127/4-5) 127/3
-100. n. : (d. : 16/6-1016/7-11) 16/6;
+99. n. : (d. : 127/3-4
+
+122/4) 122/3, 123, 126A, 131/6-7;
+
+127/4-5) 127/3
+
+100. n. : (d. : 16/6-10
+16/7-11) 16/6;
 n.t. : 16/4-5, 16/7, 16/9
 101. n. : 16A
 102. n.t. : 7, 44A/b 9°, 44B, 49/1b 8°, 49A, 71, 73C, chap. XI, 80-81, 84/2, 86/4b, 154/5;
 a. : 44A/b 10°, 49/1b 9°
 103. n.t. : 44A/b, 50/2c, chap. IXA du titre III, 74D, 74F-H
+104. n.t. : rectification selon 7C/1, B 2 05 (19, 20A, 90)
+105. n.t. : 81
 
-19.03.1976 01.05.1976
-23.06.1977 01.01.1977
-23.06.1977 06.08.1977
-19.01.1978 01.09.1977
-09.03.1979 21.04.1979
-26.04.1979 03.07.1979
-14.09.1979 27.10.1979
-07.05.1981 20.06.1981
-10.05.1981 30.05.1981
-14.05.1982 31.03.1982
-
-21.06.1985 01.09.1985
-12.09.1985 01.01.1986
-19.09.1986 15.11.1986
-16.10.1986 13.12.1986
-18.06.1987 15.08.1987
-18.06.1987 15.08.1987
-18.06.1987 15.08.1987
-15.10.1987 12.12.1987
-12.11.1987 09.01.1988
-22.01.1988 19.03.1988
 18.02.1988 16.04.1988
 05.10.1989 02.12.1989
 25.01.1990 24.03.1990
@@ -1323,8 +1356,6 @@ a. : 44A/b 10°, 49/1b 9°
 13.04.2000 10.06.2000
 27.10.2000 21.12.2000
 
-23.03.2001 19.05.2001
-
 05.04.2001 02.06.2001
 16.02.2001 27.08.2001
 11.05.2001 01.09.2001
@@ -1336,3 +1367,5 @@ a. : 44A/b 10°, 49/1b 9°
 12.03.2004 15.05.2004
 11.06.2004 24.08.2004
 19.11.2004 20.05.2005
+28.02.2006 28.02.2006
+07.04.2006 01.09.2006
