@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.455"
 title: "LOI sur l'enseignement privé"
 lang: "fr"
-version: "2002-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f0f1c3ec-9728-4e38-bab9-403f773d68ee/html"
+version: "2006-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d8664c82-64fe-41ba-933b-4e7e3c097242/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19159"
 format: "portal-html"
 ---
@@ -70,7 +70,11 @@ décrète
 
 ###### Art. 7 Surveillance[^5]
 
-<sup>1</sup> Le département exerce une surveillance générale sur les écoles privées recevant des élèves en âge de scolarité obligatoire. Il a le droit d'obtenir tout renseignement utile concernant notamment l'organisation et les programmes de l'établissement.
+<sup>1</sup> Le département exerce une surveillance générale sur les écoles privées recevant des élèves en âge de scolarité obligatoire.
+
+<sup>1bis</sup> Il surveille les activités organisées par ces écoles pour des enfants n'ayant pas atteint l'âge de la scolarité obligatoire.
+
+<sup>1ter</sup> Il a le droit d'obtenir tout renseignement utile concernant notamment l'organisation et les programmes de l'établissement.
 
 <sup>2</sup> Il peut s'assurer, au besoin par des examens, que l'instruction est au moins équivalente à celle dispensée par les écoles publiques.
 
