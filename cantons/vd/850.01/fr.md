@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/124373/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/124375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'organisation et le financement de la politique sociale
 (LOF)
-du 24 novembre 2003 (état: 01.05.2006)
+du 24 novembre 2003 (état: 01.09.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -46,7 +46,7 @@ de régler les modalités de financement de ces coûts.
 Art. 2
 1
 
-Champ d'application 3
+Champ d'application 3, 4
 
 La présente loi s'applique à la législation suivante :
 -
@@ -74,16 +74,42 @@ loi du 25 juin 1996 d'application vaudoise de la loi fédérale sur l'assurance-
 loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance- vieillesse, survivants et invalidité (LVPC) F;
 
 850.01
--
 
 L. organisation et financement politique sociale
 
+-
+
 loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médicosociale (LAPRAMS) G;
+
+-
+
 loi du 5 juillet 2005 sur l'emploi (LEmp) H;
+
+-
+
 loi du 25 mai 1977 sur l'enseignement spécialisé (LES) I;
+
+-
+
 loi du 4 mai 2004 sur la protection des mineurs (LProMin) J;
+
+-
+
 loi du 16 décembre 1992 d'application de la loi fédérale du 4 octobre
-1991 sur l'aide aux victimes d'infractions (LVLAVI) K.
+1991 sur l'aide aux victimes d'infractions (LVLAVI) K;
+
+-
+
+loi scolaire du 12 juin 1984 (LS) L;
+
+-
+
+loi du 17 septembre 1985 sur l'enseignement secondaire supérieur
+(LESS) M;
+
+-
+
+loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) N.
 
 Art. 3
 
@@ -97,14 +123,20 @@ a.
 prestations absolues
 Ces prestations sont obligatoires. Elles sont définies et octroyées selon
 des normes cantonales identiques pour l'ensemble du territoire cantonal;
+
 b.
+
 prestations relatives
 Ces prestations sont obligatoires. Les autorités d'application en déterminent le volume requis en faveur de chaque bénéficiaire;
+
 c.
+
 prestations optionnelles
 Ces prestations sont facultatives. Les autorités d'application décident de
 leur attribution.
+
 2
+
 Les prestations relatives et optionnelles définies par la loi font l'objet d'un catalogue, élaboré par le Conseil de politique sociale en vertu de l'article 10, lettre f de
 la présente loi.
 Art. 4
@@ -123,22 +155,23 @@ du revenu d'insertion, les mesures d'appui social et les mesures de prévention 
 Les prestations optionnelles relevant de la LASV sont les mesures de prévention
 sociale ayant une portée régionale.
 
+Politique et organisation sociale
+
 Chapitre II
 Art. 5
 1
-2
+
+850.01
 
 Conseil de politique sociale
 Conseil de politique sociale
 
 Un Conseil de politique sociale (ci-après : le Conseil) est institué.
 
+2
+
 Il se compose de 7 membres, dont 3 représentants de l'Etat et 3 représentants des
 communes.
-
-Politique et organisation sociale
-
-850.01
 
 3
 
@@ -215,48 +248,43 @@ Compétences
 
 Le Conseil :
 a.
-
-donne son avis lors des consultations portant sur l'adoption ou la modification de lois auxquelles s'applique la présente loi;
-
 b.
 
+donne son avis lors des consultations portant sur l'adoption ou la modification de lois auxquelles s'applique la présente loi;
 participe à l'élaboration de leurs règlements d'application;
 
-c.
-
-est informé et consulté lors de décisions importantes dans les domaines
-réglés par les lois énumérées à l'article 2 de la présente loi;
-
-d.
-
-décide en matière d'octroi des subventions aux organismes selon l'article
-15, lettre f quelles subventions font partie de la répartition financière entre l'Etat et les communes;
-
 850.01
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
 
 L. organisation et financement politique sociale
 
-e.
-
+est informé et consulté lors de décisions importantes dans les domaines
+réglés par les lois énumérées à l'article 2 de la présente loi;
+décide en matière d'octroi des subventions aux organismes selon l'article
+15, lettre f quelles subventions font partie de la répartition financière entre l'Etat et les communes;
 décide en matière d'octroi des subventions aux organismes selon l'article
 15, lettres e et f lorsque ces subventions font partie de la répartition financière entre l'Etat et les communes;
-f.
 définit le catalogue des prestations en fonction de la catégorisation fixée
 aux articles 3 et 4 de la présente loi;
-g.
 vérifie la conformité des dépenses et revenus faisant partie de la répartition financière entre l'Etat et les communes;
-h.
 décide, en cas de désaccord, sur la mise à la charge des autorités d'application concernées des charges et du préjudice financier définis à l'article
 72 LASV A, alinéa premier, et sur les montants y relatifs;
-i.
 participe au niveau stratégique, dans le cadre de l'application de la LASV,
 à l'élaboration et la mise en oeuvre des contrats de prestations ou conventions avec les associations régionales;
-j.
 propose ses bons offices en vue de prévenir et régler les conflits entre
 l'Etat et les communes en matière d'application des lois énumérées à l'article 2 de la présente loi;
-k.
 sert de lieu d'information et d'échange réciproques entre l'Etat et les communes sur la politique sociale.
+
 2
+
 Dans tous les cas énumérés aux lettres a, b, c et i du présent article, l'autorité compétente, à l'exception du Grand Conseil, fait mention de l'avis du Conseil dans sa
 décision. Si elle s'en écarte, elle la motive brièvement.
 Art. 11
@@ -288,6 +316,11 @@ des affaires sociales et de la famille (ci-après : la Commission).
 
 Ses membres sont désignés pour la durée d'une législature. Elle est présidée par
 le chef du département.
+
+Politique et organisation sociale
+
+850.01
+
 3
 
 La représentation des services concernés, des communes, des institutions sociales
@@ -297,7 +330,6 @@ privées et des associations professionnelles des travailleurs sociaux est assur
 La Commission peut constituer des sous-commissions thématiques permanentes
 ou chargées de traiter des sujets ponctuels. Elle arrête leur composition et leurs attributions.
 
-Politique et organisation sociale
 5
 
 Le département assure le secrétariat de la Commission.
@@ -305,19 +337,15 @@ Le département assure le secrétariat de la Commission.
 Art. 13
 1
 
-850.01
-
 Compétences
 
 La Commission :
 a.
+b.
 
 assiste le département, et le Conseil pour les objets de la compétence de
 celui-ci, dans l'élaboration et la mise en oeuvre des politiques sociale et
 familiale cantonales;
-
-b.
-
 donne son avis au département, et au Conseil pour les objets de la compétence de celui-ci, d'office ou sur requête, et fait des propositions sur
 toute question relative aux politiques sociale et familiale cantonales.
 
@@ -338,78 +366,56 @@ Les dépenses prises en compte sont les dépenses de l'exercice en cours.
 
 Art. 15
 
-Types de dépenses
+Types de dépenses 4
 
 1
 
 Font partie de la répartition financière entre l'Etat et les communes les types de
 dépenses suivants :
 a.
-
-les aides et autres prestations financières ou non financières individuelles;
-
 b.
-
-les mesures d'insertion professionnelle et les mesures d'insertion sociale
-pour les personnes en difficulté;
-
 c.
-
-les mesures de prévention et d'information;
-
 d.
-
-les subventions aux institutions hébergeantes, ainsi qu'aux lieux de formation et d'accueil de jour;
-
 e.
-
-les subventions aux organismes en milieu ouvert offrant des prestations
-au niveau cantonal;
-
 f.
 
+les aides et autres prestations financières ou non financières individuelles;
+les mesures d'insertion professionnelle et les mesures d'insertion sociale
+pour les personnes en difficulté;
+les mesures de prévention et d'information;
+les subventions aux institutions hébergeantes, ainsi qu'aux lieux de formation et d'accueil de jour;
+les subventions aux organismes en milieu ouvert offrant des prestations
+au niveau cantonal;
 les subventions aux organismes en milieu ouvert offrant des prestations
 au niveau régional et celles aux organismes n'offrant pas de prestations
 directes aux bénéficiaires, sous réserve des compétences du Conseil en
 vertu de l'article 10, lettre d de la présente loi et de celles du Conseil
 d'Etat;
 
-g.
-
-les subventions aux associations régionales et aux autres organes appliquant la LASV A;
-
-h.
-
-les frais de formation du personnel appliquant l'action sociale cantonale,
-en vertu de l'article 18 de la LASV;
-
 850.01
 
 L. organisation et financement politique sociale
 
-i.
+g.
 
+les subventions aux associations régionales et aux autres organes appliquant la LASV A;
+h.
+les frais de formation du personnel appliquant l'action sociale cantonale,
+en vertu de l'article 18 de la LASV;
+i.
 les charges du Centre d'orientation et de formation professionnelles (ciaprès : COFOP) et de l'Ecole cantonale pour enfants sourds (ci-après :
 ECES);
-
 j.
-
 les frais liés à l'accueil des requérants d'asile qui incombent au canton et
 les frais de scolarisation des enfants de requérants d'asile, pour autant
 dans ce dernier cas qu'il s'agisse de frais ordinairement à charge des communes;
-
 k.
-
 les traitements et charges sociales du personnel des services de l'Etat qui
 effectuent des tâches similaires à celles assumées par les institutions,
 lieux et associations cités aux lettres d et g du présent article;
-
 l.
-
-la participation financière cantonale prévue par la LACI A.
-
+la participation financière cantonale prévue par la LACI B.
 2
-
 Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
 Art. 16
 
@@ -425,20 +431,14 @@ les communes.
 
 Ne font pas partie des revenus déductibles :
 a.
-
-l'allocation et l'utilisation de fonds;
-
 b.
-
-les amortissements;
-
 c.
 
+l'allocation et l'utilisation de fonds;
+les amortissements;
 les loyers et revenus d'immeubles, à l'exception de ceux du COFOP et de
 l'ECES.
-
 3
-
 Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 Art. 17
 
