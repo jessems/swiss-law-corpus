@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 10.03"
 title: "Règlement sur les émoluments de l'administration cantonale"
 lang: "fr"
-version: "2005-06-07"
-source: "https://www.lexfind.ch/tolv/176343/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/176344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31503"
 format: "pdf"
 ---
@@ -80,395 +80,7 @@ f) Autorisation de plaider (art. 133 loi sur l'organisation judiciaire)
 
 150 F
 
-Art. 7A (14) Arrêtés du Conseil d'Etat
-Professions du domaine de la santé (15)
-
-a)
-
-autorisation de pratiquer en qualité de :
-
-1°
-
-médecin
-
-2°
-
-pharmacien
-
-3°
-
-médecin-dentiste
-
-1 000 F
-
-4°
-
-vétérinaire
-
-1 000 F
-
-5°
-
-assistant pharmacien
-
-300 F
-
-6°
-
-assistant en médecine dentaire
-
-400 F
-
-7°
-
-chiropraticien
-
-1 000 F
-
-8°
-
-sage-femme
-
-300 F
-
-9°
-
-préparateur en pharmacie
-
-300 F
-
-10°
-
-masseur-kinésithérapeute
-
-400 F
-
-11°
-
-pédicure
-
-300 F
-
-12°
-
-infirmier(ère)
-
-300 F
-
-1 000 F
-850 F
-
-13.1° physiothérapeute indépendant
-
-500 F
-
-13.2° physiothérapeute dépendant
-
-300 F
-
-14.1° opticien-lunetier du groupe a
-
-500 F
-
-14.2° opticien-lunetier du groupe b
-
-400 F
-
-15°
-
-droguiste(15)
-
-300 F
-
-16°
-
-personne pratiquant l'épilation esthétique
-
-250 F
-
-17°
-
-hygiéniste dentaire
-
-300 F
-
-18°
-
-ambulancier
-
-300 F
-
-19.1° ergothérapeute indépendant (15)
-
-500 F
-
-19.2° ergothérapeute dépendant (15)
-
-300 F
-
-20°
-
-diététicien(ne)
-
-300 F
-
-21°
-
-logopédiste
-
-300 F
-
-22°
-
-assistant de médecins et de médecins-dentistes (15)
-
-300 F
-
-23°
-
-ostéopathe(15)
-
-300 F
-
-24°
-
-psychologue(15)
-
-300 F
-
-25°
-
-psychomotricien(15)
-
-300 F
-
-b)
-
-modification d'autorisation de pratiquer en qualité de (à l'exception des modifications relatives à l'état-civil, qui sont gratuites) :
-
-1°
-
-médecin
-
-200 F
-
-2°
-
-médecin-dentiste
-
-200 F
-
-3°
-
-vétérinaire
-
-200 F
-
-4°
-
-assistant en médecine dentaire
-
-120 F
-
-5°
-
-chiropraticien
-
-200 F
-
-6°
-
-sage-femme
-
-75 F
-
-7°
-
-masseur-kinésithérapeute
-
-120 F
-
-8°
-
-pédicure
-
-75 F
-
-9°
-
-infirmier(ère)
-
-75 F
-
-10.1° physiothérapeute indépendant
-
-100 F
-
-10.2° physiothérapeute dépendant
-
-100 F
-
-11.1° opticien-lunetier du groupe a
-
-100 F
-
-11.2° opticien-lunetier du groupe b
-
-100 F
-
-12°
-
-personne pratiquant l'épilation esthétique
-
-75 F
-
-13°
-
-hygiéniste dentaire
-
-75 F
-
-14°
-
-ambulancier
-
-75 F
-
-15.1° ergothérapeute indépendant (15)
-
-100 F
-
-15.2° ergothérapeute dépendant (15)
-
-100 F
-
-16°
-
-diététicienne
-
-75 F
-
-17°
-
-logopédiste
-
-75 F
-
-18°
-
-assistant de médecins et de médecins-dentistes (15)
-
-75 F
-
-19°
-
-ostéopathe(15)
-
-75 F
-
-20°
-
-psychologue(15)
-
-75 F
-
-21°
-
-psychomotricien(15)
-
-75 F
-
-c) lettres et arrêtés d'autorisation divers, de 50 à 1500 F (15)
-Art. 7B (14) Arrêtés du Conseil d'Etat
-Entreprises diverses
-
-a)
-
-autorisation d'exploitation pour :
-
-1°
-
-Etablissements médicaux, services et entreprises d'ambulances, laboratoires d'analyses médicales (15) 1 500 F
-
-2°
-
-Organisations d'aide et de soins à domicile (15)
-
-3°
-
-(16)
-
-4°
-
-Commerce d'opticiens
-
-5°
-
-(15)
-
-500 F
-
-1 500 F
-
-6.1° Pharmacie (création)
-
-1 000 F
-
-6.2° Pharmacie (reprise)
-
-700 F
-
-7.1° Droguerie (création)
-
-1 000 F
-
-7.2° Droguerie (reprise)
-
-700 F
-
-8°
-
-Commerce de gros d'agents thérapeutiques (avec ou sans fabrication)
-
-9°
-
-Assistance pharmaceutique
-
-1 000 F
-300 F
-
-b) modification d'autorisation d'exploitation pour :
-1° Etablissements médicaux, services et entreprises d'ambulances, laboratoires d'analyses médicales (15)
-
-350 F
-
-2° Organisations d'aide et de soins à domicile (15)
-
-150 F
-
-3° (15)
-4° (16)
-5° Commerce d'opticiens
-
-350 F
-
-6° (15)
-7° Pharmacie
-
-200 à 400 F
-
-8° Droguerie
-
-200 à 400 F
-
-9° Commerce de gros d'agents thérapeutiques (avec ou sans fabrication)
-
-350 F
-
-10° Assistance pharmaceutique
-
-150 F
-
+[Art. 7A, 7B] (17)
 Art. 8 (4) Divers
 a)(2)
 b)
@@ -529,6 +141,7 @@ Acte de signalement
 5F
 
 Chapitre III Administration cantonale
+
 Art. 10(4) Travaux et recherches
 Pour les recherches diverses, la chancellerie et les départements perçoivent un émoluments de 20 F à 200 F de l'heure.
 Art. 10A(6) Reproduction de documents
@@ -542,8 +155,8 @@ Le présent règlement entre en vigueur le 1 er janvier 1976.
 Art. 13(15) Dispositions transitoires
 Modification du 25 juillet 2001
 
-Ne donne pas lieu à émolument le remplacement - consécutif à l'entrée en vigueur de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses
-entreprises du domaine médical, du 11 mai 2001 - de lettres d'autorisation du Conseil d'Etat concernant certains professionnels de la santé par des arrêtés d'autorisation de pratique.
+Ne donne pas lieu à émolument le remplacement – consécutif à l'entrée en vigueur de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses
+entreprises du domaine médical, du 11 mai 2001 – de lettres d'autorisation du Conseil d'Etat concernant certains professionnels de la santé par des arrêtés d'autorisation de pratique.
 
 RSG
 
@@ -551,7 +164,7 @@ Intitulé
 
 B 4 10.03
 
-R sur les émoluments de l’administration cantonale
+R sur les émoluments de l'administration cantonale
 
 Date d'adoption
 
@@ -596,8 +209,10 @@ Entrée en vigueur
 01.09.2001
 
 30.05.2005
+22.08.2006
 
 07.06.2005
+01.09.2006
 
 Modifications :
 1. n. : 2/f
@@ -619,5 +234,4 @@ Modifications :
 n.t. : 7A (sous-note), 7A/a 15°, 7B/a 1°-2°, 7B/b 1°-2°;
 a. : 7A/a 19°, 7A/b 15°, 7B/a 5°, 7B/b 3°, 7B/b 6°
 16. a. : 7B/a 3°, 7B/b 4°
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+17. a. : 7A, 7B
