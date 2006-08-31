@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 05"
 title: "Loi de procédure civile"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/169492/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/169493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30859"
 format: "pdf"
 ---
@@ -1926,7 +1926,7 @@ Chapitre X Privation de liberté à des fins d'assistance (art. 397a à 397f du 
 Art. 411 Compétence
 1 Le Tribunal tutélaire(12) prend d'office les mesures prévues par l'article 397a du code civil.
 2 Sont réservées les lois suivantes :
-a) loi sur le régime des personnes atteintes d'affection mentale et sur la surveillance des établissements psychiatriques, du 7 décembre 1979;
+a) loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006; (29)
 b) loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les épidémies, du 18 décembre 1970, et les dispositions cantonales d'application).
 Art. 412 (12)
 Art. 413 (12) Avocat d'office
@@ -1954,18 +1954,13 @@ D'office
 1 Le Tribunal tutélaire(12) peut, en tout temps, mettre fin à une mesure ordonnée ou suspendre l'exécution.
 2 Il peut surseoir pendant 2 ans au plus à une mesure de placement et imposer des conditions. Le sursis est révoqué lorsque les conditions ne sont pas observées.
 3 Toute décision de placement non exécutée se prescrit par 2 ans dès son prononcé.
-Art. 419 Sur requête
-L'intéressé, sa famille ou ses proches, le tuteur, le curateur, le conseil légal, l'avocat, le médecin responsable de l'établissement ou le directeur de celui-ci peuvent en tout temps
-adresser une requête au Tribunal tutélaire(12) visant à mettre fin au placement; cette autorité doit statuer dans les 3 jours ouvrables.
-Art. 420 Recours
-1 Les décisions prises par le Tribunal tutélaire (12) peuvent faire l'objet d'un recours à la Cour de justice par l'intéressé, sur simple requête écrite, dans le délai de 10 jours dès la
-communication de la décision.
-2 La famille ou les proches de la personne concernée, le tuteur, le curateur ou le conseil légal ont également qualité pour recourir.
-3 La Cour de justice doit convoquer les parties dans les 3 jours ouvrables et statuer à bref délai. Pour le surplus, les dispositions de l'article 416 s'appliquent par analogie.
-4 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice. En cas de demande d'effet suspensif, la Cour de justice doit statuer dans les 3 jours ouvrables sur
-cette requête.
+Art. 419 (29) Sur requête
+Les personnes pouvant saisir le Tribunal tutélaire d'une requête visant à mettre fin à l'hospitalisation sont définies à l'article 18 de la loi concernant la privation de liberté à des fins
+d'assistance, du 7 avril 2006.
+Art. 420 (29) Recours
+La procédure de recours est décrite à l'article 19 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
 Art. 421 Exécution des décisions
-1 L'exécution des décisions est assurée par le département des institutions.
+1 L'exécution des décisions est assurée par le département des institutions. (28)
 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l'assistance de la force publique.
 Art. 422 Examen périodique
 Le Tribunal tutélaire(12) examine périodiquement le cas des personnes placées, au besoin en recourant aux services des institutions médico-sociales.
@@ -1988,10 +1983,10 @@ du 4 décembre 1977.
 Art. 427 (2) Requête
 1 Le tribunal est saisi par une requête écrite et motivée adressée au greffe, en autant de copies qu'il y a de parties citées, accompagnée d'une copie du bail écrit s'il existe et de toutes
 les pièces utiles.(5)
-
 2 Les demandes additionnelles et reconventionnelles sont formées par conclusions écrites.
 Art. 428 Demande reconventionnelle en évacuation
 La demande reconventionnelle en évacuation n'est pas recevable lorsque l'action principale tend à la prolongation du bail.
+
 Art. 429 (2) Instruction préalable
 1 Le président peut ordonner, en tout temps, l'apport de pièces et, s'il s'agit de régler des problèmes de procédure, la comparution des mandataires.
 2 Le président ordonne la comparution des parties d'entrée de cause et à bref délai, à moins que toutes les parties renoncent à cette comparution ou qu'une telle mesure s'avère
@@ -2066,10 +2061,10 @@ Art. 443 Appel
 Délai
 
 1 Les jugements du Tribunal des baux et loyers peuvent, dans les limites de la loi, faire l'objet d'un appel devant la Cour de justice, dans un délai de 30 jours dès leur notification. En
-
 matière de mesures provisionnelles, le délai est de 10 jours.(9)
 2 Les dispositions de la loi sur la juridiction des prud'hommes, du 21 juin 1990, relatives aux compétences de la Cour mixte, sont réservées. (6)
 Art. 444 Forme
+
 1 L'appel est formé par une requête motivée déposée ou adressée par pli recommandé en double exemplaire au greffe de la Cour de justice.
 2 Le tribunal transmet d'office le dossier complet de la cause dont est appel, avec la décision attaquée.
 Art. 445 (26)Procédure
@@ -2143,9 +2138,9 @@ Les autorités judiciaires ordinaires sont compétentes pour ordonner des mesure
 
 Titre XVIII Exécution forcée
 Chapitre I Généralités
-
 Art. 462 Dettes d'argent et sûretés
 L'exécution forcée ayant pour objet une somme d'argent ou des sûretés à fournir s'opère en conformité des dispositions de la loi fédérale sur la poursuite pour dettes et la faillite.
+
 Art. 463 Autres obligations
 En dehors des cas mentionnés à l'article 462, l'exécution forcée ne peut être poursuivie qu'en vertu :
 a) d'un jugement revêtu de la forme exécutoire;
@@ -2224,10 +2219,10 @@ Art. 477 Contestations
 devant le Tribunal de première instance.
 2 Lesdites contestations sont formées, instruites et jugées en procédure sommaire.
 3 L'opposition ne suspend pas l'exécution.
-
 4 Le juge peut cependant ordonner la suspension de l'exécution si des sûretés suffisantes sont fournies. Il en informe le procureur général.
 
 Chapitre V Réception des sûretés et autres dispositions
+
 Art. 478 Sûretés
 1 Les sûretés consistent notamment en espèces, nantissements, gages immobiliers ou cautionnements solidaires.
 2 Elles sont présentées au juge qui les admet ou les refuse. Les sûretés sont reçues par le greffier.
@@ -2307,9 +2302,9 @@ Chapitre II Inventaire (art. 553 du code civil)
 Art. 494 Compétence
 1 Le juge de paix procède à l'inventaire ou commet un notaire à cette fin.
 2 Un ou plusieurs experts peuvent être désignés pour l'estimation des objets inventoriés.
-
 Art. 495 Qualité pour agir
 Tous ceux qui ont le droit de requérir l'apposition des scellés peuvent solliciter l'établissement de l'inventaire.
+
 Art. 496 Convocation des intéressés
 Sont convoqués à l'ouverture et à la clôture de l'inventaire :
 a) le conjoint survivant;
@@ -2389,10 +2384,10 @@ Art. 513 Adjudication
 3 Si pendant la durée de l'une des trois bougies, il est survenu des enchères, l'adjudication n'est faite qu'après l'extinction des deux bougies sans nouvelle enchère.
 4 Le notaire est assisté d'un huissier judiciaire chargé du service des bougies.
 Art. 514 Vente à tout prix
-
 1 Dans le cas où faute d'enchérisseur il y a lieu à une vente au-dessous de l'estimation, il y est procédé sans nouveau cahier des charges, après les mesures de publicité prévues aux
 articles 507 et 508.
 2 La date fixée pour la vente est notifiée aux parties selon la procédure prévue à l'article 505.
+
 Art. 515 Demeure de l'adjudicataire
 1 Faute par l'adjudicataire de payer le prix au terme fixé ou 8 jours après une sommation demeurée infructueuse, la vente est purement et simplement résiliée et le notaire procède à de
 nouvelles enchères, dans un délai qui ne peut être inférieur à 15 jours.
@@ -2435,44 +2430,49 @@ L de procédure civile
 
 Modifications :
 1. n.t. : 70/1
-07.05.1987
 2. n. : 445/2;
-05.06.1987
 n.t. : 426-427, 429-435, 436/1, 438-440, 442-443, 446-447
 3. n. : 361/3;
-15.10.1987
 n.t. : chap. IV du titre XVI,
 phr. 1 du chap. IV du titre XVI
 4. a. : 396/2
-16.03.1989
 5. n.t. : 427/1, 435, 442, 447/1;
-26.04.1990
 a. : 433/3, 437, 449
 6. n. : 291/2, 443/2
-21.06.1990
 7. n. : 474A; n.t. : 474/1
-14.09.1990
 8. n. : 31/3, chap. I du titre XVII, 459/1d, chap. II du titre XVII (461A-461E), 472A;
-28.11.1991
 n.t. : 8;
 a. : 470-472
 9. n. : 472B;
-13.03.1992
 n.t. : 21/2, 74, 75/3, 80/a, 80 (note), 122/1, 136/2, section 2 du chap. II du titre XIII, 396, 443/1, 472A/2
 10. a. : chap. XII du titre XVI (450-456)
-11.02.1993
 11. n.t. : dénomination du département (421/1)
-28.04.1994
 12. n.t. : 369/2, 375/1-2, 376/1, 376/3, 376/5, 411/1, 413-414, 415/2, 416/1, 416/3, 418/1, 419, 420/1, 421/2, 422, 423/1, 425; a. : 412
-26.01.1996
 13. n. : 407/3; n.t. : 406, 407/2, 408/3-4
-26.01.1996
 14. n. : chap. XIII du titre XVI, 456A
-21.06.1996
 15. n.t. : 353/2; a. : 358/2
+
+07.05.1987 24.12.1987
+05.06.1987 01.08.1987
+15.10.1987 01.01.1988
+
+16.03.1989 20.05.1989
+26.04.1990 01.07.1990
+21.06.1990 18.08.1990
+14.09.1990 10.11.1990
+28.11.1991 25.01.1992
+
+13.03.1992 09.05.1992
+11.02.1993
+28.04.1994
+26.01.1996
+26.01.1996
+21.06.1996
 12.09.1996
-16. n. : 225/3, (d. : 364/3-4364/4-5) 364/3, 389A
 12.12.1996
+
+16. n. : 225/3, (d. : 364/3-4
+364/4-5) 364/3, 389A
 17. n. : 306A-306D;
 15.05.1998
 n.t. : 298/1, 300-301, 303-306, 315, 345/1;
@@ -2491,8 +2491,10 @@ a. : 99-101, 469/b
 21. n.t. : 10, 59/1, 148, 199/2, 253/2, 259/2, 261/1, 317/2, 319/2, 326/2, 326/4, 361/2, 364/4, 436/2, 515/2;
 15.12.2000
 a. : 12
-22. n. : (d. : 361/2-3361/3-4) 361/2, 368B/4, ( d. : 380/3380/4) 380/3, section 1A du chap. VII du titre XVI, 387A-387D;
 05.10.2001
+22. n. : (d. : 361/2-3
+361/3-4) 361/2, 368B/4, (d. : 380/3
+380/4) 380/3, section 1A du chap. VII du titre XVI, 387A-387D;
 n.t. : 364/2-3, 368B/3, 372/3, 380/2, 394/1;
 a. : 385
 23. n. : 227/2; n.t. : 150
@@ -2504,22 +2506,13 @@ a. : 385
 26. n. : 78/2;
 16.05.2003
 n.t. : 43/d, 122 (note), 128, 129 (note), 134-135, 306A/1, 356/1, 445;
-a. : 129/1 (d. : 129/2129), 130/2, 138/2, 300/2
+a. : 129/1 (d. : 129/2
+129), 130/2, 138/2, 300/2
 27. n. : titre IIIA, chap. I-III du titre IIIA, 71A-71J;
-28.10.2004
 n.t. : 56/1, 58/1, 69
+28. n.t. : rectification selon 7C/1, B 2 05 (421)
+29. n.t. : 411/2a, 419, 420
 
-24.12.1987
-01.08.1987
-01.01.1988
-
-20.05.1989
-01.07.1990
-18.08.1990
-10.11.1990
-25.01.1992
-
-09.05.1992
 17.04.1993
 25.06.1994
 23.03.1996
@@ -2542,4 +2535,6 @@ n.t. : 56/1, 58/1, 69
 12.07.2003
 12.07.2003
 
-01.01.2005
+28.10.2004 01.01.2005
+28.02.2006 28.02.2006
+07.04.2006 01.09.2006
