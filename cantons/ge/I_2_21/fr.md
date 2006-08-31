@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l'hébergement"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/173296/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/173298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -36,9 +36,8 @@ publiques, du fait de son propriétaire ou de son exploitant, ainsi qu'en raison
 2 Toute autorisation prévue par la présente loi ne peut être délivrée que si le but énuméré à l'alinéa 1 est susceptible d'être atteint.
 Art. 3 Exceptions
 1 Les activités visées à l'article 1 ne sont pas soumises à la présente loi dans la mesure où la législation fédérale les en exempte, de même que lorsqu'elles sont exercées :
-a) dans des hôpitaux, cliniques, permanences médicales ou autres établissements médicaux analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre
-1980, ou à la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, conformément à la
-vocation de ces établissements et en faveur des personnes hospitalisées ou en traitement dans ces derniers;(9)
+a) dans les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à
+la loi sur la santé, du 7 avril 2006, conformément à la vocation de ces établissements et en faveur des personnes hospitalisées ou en traitement dans ces derniers;(11)
 b) dans des établissements socio-éducatifs soumis à la loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales, du 19 avril 1985, conformément
 à la vocation de ces établissements et en faveur des personnes qui y sont reçues ainsi que du personnel de ces établissements;
 c) dans des maisons et foyers d'accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur le placement de mineurs hors du foyer familial, du 27
@@ -621,7 +620,10 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 7. n.t. : 3/1d
 8. a. : titre VII, 80-81
 9. n.t. : 3/1a
-10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
+10. n.t. : rectification selon 7C/1, B 2 05 (4)
+11. n.t. : 3/1a
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 01.01.1997
 
@@ -631,6 +633,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 11.06.1999
 11.05.2001
 30.05.2006
+07.04.2006
 
 25.06.1994
 01.01.1996
@@ -638,3 +641,4 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 01.01.2000
 01.09.2001
 30.05.2006
+01.09.2006
