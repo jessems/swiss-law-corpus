@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/22044/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/22046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "pdf"
 ---
@@ -32,7 +32,10 @@ La présente ordonnance fixe les dispositions applicables, d’une part, aux
 examens de passage et à l’octroi de certificats au sein de l’Ecole de
 musique du Conservatoire (ci-après : l’EM) et, d’autre part, aux examens
 permettant l’octroi de certificats et de diplômes de la Haute Ecole de
-musique (ci-après : la HEM).
+musique (ci-après : la HEM), à l’exception des examens permettant l’octroi
+du Bachelor of Arts in Music, qui sont réglementés par des dispositions
+prises par le Conseil du domaine Musique de la Haute Ecole spécialisée de
+Suisse occidentale (HES-SO).
 Art. 2
 Dispositions techniques
 La Direction de l’instruction publique, de la culture et du sport (ci-après :
@@ -128,6 +131,7 @@ Déroulement de l’examen
 
 la personne candidate.
 2 L’examen porte sur le programme d’études fixé pour chaque degré et
+
 dure quinze minutes pour l’accès au degré moyen, vingt minutes pour
 l’accès au degré secondaire et vingt-cinq minutes pour l’accès au degré
 classe de certificat amateur ou d’études préparatoires.
@@ -155,14 +159,10 @@ b) Réussite
 La personne candidate qui a réussi l’examen de passage est admise au
 degré immédiatement supérieur et reçoit une attestation de la direction.
 Art. 15
-
 c) Echec
-
 1 La personne candidate qui a échoué à l’examen de passage peut être
-
 admise à un second examen au plus tard l’année suivante.
 2 Un nouvel échec est définitif.
-
 CHAPITRE III
 Examens concernant l’octroi de certificats et de diplômes
 SECTION 1
@@ -469,12 +469,16 @@ b) Objet de l’examen éliminatoire
 Le programme doit présenter un degré de difficulté équivalant à celui des
 œuvres étudiées dans les classes professionnelles du DE.
 Art. 51
+
 c) Objet des examens finals
+
 1 Les examens du certificat d’études supérieures de direction d’ensembles
+
 à vent portent sur la direction d’un ensemble à vent.
-2 Les examens du certificat d’études supérieures de direction chorale
+Les examens du certificat d’études supérieures de direction chorale
 portent sur la direction d’un chœur a cappella et la direction d’un chœur
 avec accompagnement orchestral.
+2
 
 11
 
@@ -519,6 +523,7 @@ aa) à la DICS
 dans les trente jours dès sa communication.
 2 La DICS se prononce sur la décision du jury sous l’angle du respect des
 règles d’organisation ou de procédure et de l’interdiction de l’arbitraire.
+
 Art. 57
 bb) au Tribunal administratif
 La décision de la DICS peut faire l’objet d’un recours auprès du Tribunal
