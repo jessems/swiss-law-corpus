@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "453.163"
 title: "Verordnung über den Vorkurs Pädagogik"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/2244/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/2247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/785"
 format: "pdf"
 ---
@@ -19,24 +19,24 @@ Vom 21. Mai 2003
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 8a, 9 Abs. 3 und 11 Abs. 1 des Dekrets über die Errichtung und Organisation der Aargauischen Maturitätsschule für Erwachsene vom 20. August 1991 1),
 beschliesst:
-§ 1
+§ 1 2)
 Die Aargauische Maturitätsschule für Erwachsene führt einen Vorkurs, Zweck
-der Personen ohne gymnasialen Maturitätsausweis auf die Aufnahmeprüfungen in die Diplomstudiengänge Pädagogik der Fachhochschule
-Aargau Nordwestschweiz vorbereitet.
-§ 2
-Zum Vorkurs wird zugelassen, wer sich an der Fachhochschule Aargau ZulassungsNordwestschweiz um die Aufnahme in einen Diplomstudiengang der voraussetzungen
-Pädagogik beworben und eine Aufnahmeprüfung zu absolvieren hat.
-§ 3
-Der Vorkurs beginnt in der zweiten vollständig im Monat August liegen- Beginn
-den Woche.
-§ 4
-1
-Die Ausbildung setzt sich aus Direktunterricht und Selbststudium Ausbildungsform
-zusammen. Der Direktunterricht findet in der Regel an zwei Wochentagen ; Kursangebot
-statt.
-2
-Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
+der Personen ohne gymnasialen Maturitätsausweis auf die
+Aufnahmeprüfung in die aargauischen Diplomstudiengänge der
+Pädagogischen Hochschule der Fachhochschule Nordwestschweiz FHNW
+vorbereitet.
+§ 2 3)
+Zum Vorkurs wird zugelassen, wer sich an der Pädagogischen ZulassungsHochschule FHNW um die Aufnahme in einen aargauischen voraussetzungen
+Diplomstudiengang beworben und eine Aufnahmeprüfung zu absolvieren
+hat.
+
 1) SAR 453.110
+2) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006
+
+(AGS 2006 S. 53).
+3) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006
+
+(AGS 2006 S. 53).
 
 1
 
@@ -44,52 +44,80 @@ Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
 
 V Vorkurs Pädagogik
 
+Beginn
+
+§ 3 1)
+Der Beginn des Vorkurses wird von der Schulleitung der Aargauischen
+Maturitätsschule für Erwachsene unter Berücksichtigung des Datums der
+Aufnahmeprüfung an die Pädagogische Hochschule FHNW festgelegt.
+§ 4
+Die Ausbildung setzt sich aus Direktunterricht und Selbststudium
+zusammen. Der Direktunterricht findet in der Regel an zwei Wochentagen
+statt.
+2
+Die einzelnen Ausbildungsmodule sind im Anhang festgelegt.
+
+Ausbildungsform
+; Kursangebot
+
+1
+
 Kostenbeteiligun
 g der
 Studierenden
 
 1
 
-Ergänzendes
-Recht
-
-Aufhebung
-bisherigen Rechts
-
-Publikation und
-Inkrafttreten
-
 § 5
-Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens 1) ausserhalb des Kantons Aargau haben und für welche kein anderer
+Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens 2) ausserhalb des Kantons Aargau haben und für welche kein anderer
 Staat oder Kanton auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten für das gesamte Kursangebot gemäss
 Anhang (420 Lektionen) ein Kursgeld von Fr. 6'300.–.
 2
 Wer sich nicht für das ganze Kursangebot anmeldet, bezahlt ein anteilsmässig reduziertes Kursgeld.
 3
 Die Kosten für die Lehrmittel tragen die Studierenden.
-§ 6
-Hinsichtlich der Ferien, des Disziplinarverfahrens und der Besoldung der
-Lehrpersonen sind die entsprechenden Bestimmungen der Verordnung
-über die Aargauische Maturitätsschule für Erwachsene vom 9. September
-1991 2) anwendbar.
+
+Ergänzendes
+Recht
+
+§ 6 3)
+Hinsichtlich der Ferien und des Disziplinarverfahrens sind die
+entsprechenden Bestimmungen der Verordnung über die Aargauische
+Maturitätsschule für Erwachsene vom 9. September 1991 4) anwendbar.
+
+Aufhebung
+bisherigen Rechts
+
 § 7
 Die Verordnung über die Zulassung zu den Vorkursen Pädagogik an der
-Aargauischen Maturitätsschule für Erwachsene vom 18. Februar 2003 3)
+Aargauischen Maturitätsschule für Erwachsene vom 18. Februar 2003 5)
 wird aufgehoben.
-§ 8
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt
-am 1. August 2003 in Kraft.
 
-1) Regionales
+1) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006
 
+(AGS 2006 S. 53).
 Schulabkommen (RSA 2000) zwischen den Kantonen Aargau,
 Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich
 über die gegenseitige Aufnahme von Auszubildenden vom 17. Mai 2000
 (SAR 400.300)
-2) SAR 453.111
-3) AGS 2003 S. 97 (SAR 453.161)
+3) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006
+(AGS 2006 S. 53).
+4) SAR 453.111
+5) AGS 2003 S. 97 (SAR 453.161)
+2) Regionales
 
 2
+
+V Vorkurs Pädagogik
+
+453.163
+
+§ 8
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation und
+Inkrafttreten
+am 1. August 2003 in Kraft.
+
+3
 
 453.163
 
@@ -210,11 +238,21 @@ Naturwissenschaften
 
 *
 
-Bei kleinen Kursgruppen kann der Umfang der einzelnen Module auf Antrag
-der Rektorin respektive des Rektors und nach Rücksprache mit der Fachhochschule Aargau Nordwestschweiz, Pädagogik, durch das Departement
-Bildung, Kultur und Sport reduziert werden.
-
+Bei kleineren Kursgruppen kann der Umfang der einzelnen Module auf
+Antrag der Rektorin respektive des Rektors und nach Rücksprache mit der
+Pädagogischen Hochschule FHNW durch das Departement Bildung, Kultur
+und Sport reduziert werden. 1)
 ** Bereitet auf die Zusatzanforderungen vor, welche die Aufnahmeprüfung des
 Diplomstudiengangs Lehrperson Sekundarstufe I im Vergleich zur Aufnahmeprüfung des Diplomstudiengangs Lehrperson Kindergartenstufe respektive Lehrperson Primarstufe stellt.
 
-3
+1) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. September 2006
+
+(AGS 2006 S. 53).
+
+4
+
+V Vorkurs Pädagogik
+
+453.163
+
+5
