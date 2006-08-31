@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 40"
 title: "Loi sur les établissements publics socio-éducatifs pour personnes handicapées mentales"
 lang: "fr"
-version: "1994-06-25"
-source: "https://www.lexfind.ch/tolv/177706/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/177707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31629"
 format: "pdf"
 ---
@@ -74,15 +74,12 @@ Nomination
 2 Ses membres sont rééligibles. Toute vacance doit être repourvue à bref délai.
 3 Les commissaires ne peuvent se faire remplacer.
 4 Elle nomme, pour la durée de leur mandat, son président, son vice-président et son secrétaire. La nomination du président doit être approuvée par le Conseil d'Etat.
-Art. 7 Composition
+Art. 7 (5) Composition
 La composition de la commission administrative est la suivante :
-a) le conseiller d'Etat chargé du département de la solidarité et de l'emploi ou son représentant;
-b) 1 membre par parti représenté au Grand Conseil et élu par lui; (2)
-c) 4 membres désignés par le Conseil d'Etat, dont 2 représentants des associations de parents de handicapés et dont 1 au moins est le parent ou le représentant légal d'une
-personne accueillie par les établissements;
-d) du chef de l'office de coordination et d'information pour personnes handicapées;
-e) du gérant de l'office régional de réadaptation professionnelle (assurance-invalidité fédérale);
-f) 2 représentants du personnel des établissements.
+a) 1 membre par parti représenté au Grand Conseil et élu par lui;
+b) 5 membres désignés par le Conseil d'Etat, dont 2 représentants des associations de parents de personnes handicapées et dont un au moins est le parent ou le représentant
+légal d'une personne accueillie par les établissements;
+c) 2 représentants du personnel des établissements.
 Art. 8 Attributions
 1 La commission administrative a les attributions suivantes :
 a) elle procède à l'organisation des services;
@@ -100,7 +97,6 @@ Art. 9 Directeur
 2 Un règlement interne établit les compétences respectives de la commission et du directeur.
 Art. 10 Responsabilité
 Les établissements sont responsables des actes commis par leurs employés dans l'exercice de leur activité, même s'il s'agit d'un membre du personnel nommé ou employé par l'Etat de
-
 Genève. La loi sur la responsabilité civile de l'Etat et des communes, du 23 mai 1900, s'applique.
 
 Chapitre IV Statut du personnel
@@ -149,12 +145,18 @@ Entrée en vigueur
 08.05.1987
 15.10.1992
 28.04.1994
+28.02.2006
+19.05.2006
 
 04.07.1987
 01.01.1994
 25.06.1994
+28.02.2006
+01.09.2006
 
 Modifications :
 1. n.t. : 13/d
 2. n.t. : 7/b
 3. n.t. : dénomination du département (7/a)
+4. n.t. : rectification selon 7C/1, B 2 05 (7)
+5. n.t. : 7
