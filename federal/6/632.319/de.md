@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060801-de-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ bestehen (ausgenommen EG und EFTA)
 
 632.319
 
-vom 27. Juni 1995 (Stand am 18. Juli 2006)
+vom 27. Juni 1995 (Stand am 29. August 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -44,7 +44,6 @@ Zollkontingente
 2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente nach Anhang 2 hat
 
 mittels elektronischer Datenverarbeitung zu erfolgen.10
-
 AS 1995 2695
 1
 SR 946.201
@@ -61,7 +60,8 @@ Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006
 6
 Das Inkrafttreten wird zu einem späteren Zeitpunkt festgelegt.
 7
-Das Inkrafttreten wird zu einem späteren Zeitpunkt festgelegt.
+Die Änd. vom 28. Juni 2006 tritt für die Republik Korea gemäss der V vom
+24. Aug. 2006 am 1. Sept. 2006 in Kraft (AS 2006 3429).
 8
 Eingefügt durch Ziff. I der V vom 22. Aug. 2001, in Kraft seit 1. Okt. 2001
 (AS 2001 2130).
@@ -921,7 +921,7 @@ frei
 0504. 00 10
 00 39
 00 90
-0505. 10 10/10 90
+
 [53]
 [54]
 [55]
@@ -935,7 +935,6 @@ frei
 frei
 26.—
 8.—
-frei
 frei
 frei
 frei
@@ -999,7 +998,6 @@ MX, SG, CL, KR, LB
 KR, LB
 TR, IL, MX, SG, CL
 TR, IL, MX, SG, CL, KR, LB
-TR, IL, MX, SG, CL, KR
 
 spezifiziert pathogenfreie Eier, zur Herstellung von Arzneimitteln oder zu Labor- oder
 Forschungszwecken
@@ -1021,6 +1019,7 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+0505. 10 10/10 90
 90 19/90 90
 0506. 10 00/90 00
 0507. 10 00
@@ -1049,6 +1048,7 @@ anwend- Normalanbarer satz minus
 
 90 99
 
+frei
 frei
 frei
 frei
@@ -1102,13 +1102,11 @@ frei
 3.—
 
 12.50
-10 51
 
 [58]
 [59]
 
-20.—
-
+TR, IL, MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR, LB
 TR, IL, SG, KR, LB
@@ -1152,8 +1150,6 @@ TN, KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, TN,
 KR, LB
 CL
-TR, IL, RO, BG, MA, PS, MK, JO, CL, TN,
-KR, LB
 
 Zierpflanzen
 andere als Zierpflanzen
@@ -1172,6 +1168,10 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+10 51
+
+20.—
+
 10 59
 
 20.—
@@ -1180,15 +1180,6 @@ anwend- Normalanbarer satz minus
 10 72
 10 91
 10 99
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 90 10
 90 90
 0604. 10 10
@@ -1201,6 +1192,13 @@ frei
 0701. 10 10
 90 10
 
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1251,10 +1249,6 @@ frei
 
 frei
 
-10 70/10 71
-
-frei
-
 [60]
 [61]
 [62]
@@ -1272,6 +1266,8 @@ frei
 1.40
 3.—
 
+TR, IL, RO, BG, MA, PS, MK, JO, CL, TN,
+KR, LB
 MX
 TR, IL, RO, BG, MA, PS, MK, JO, CL, TN,
 KR, LB
@@ -1317,8 +1313,6 @@ TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
 LB
 TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
 LB
-TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
-LB
 
 Orchideen spp. Dendrobiums, Mokaras, Aratheas, Oncidiums
 Nelken
@@ -1337,6 +1331,10 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+10 70/10 71
+
+frei
 
 10 80
 
@@ -1382,7 +1380,7 @@ frei
 0706. 10 10/10 11
 10 20/10 21
 10 30/10 31
-90 11/90 18
+
 [64]
 [65]
 [66]
@@ -1423,9 +1421,6 @@ frei
 2.—
 1.90
 2.—
-1.90
-2.—
-2.—
 
 5.—
 
@@ -1433,6 +1428,8 @@ frei
 2.10
 2.10
 
+TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
+LB
 TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
 LB
 BG, MA, MX, JO, SG, CL, TN, KR, LB
@@ -1478,9 +1475,6 @@ MA
 JO, CL
 KR
 MA
-CL
-KR
-MA, JO, CL, KR
 
 1.11.–30.11.
 1.1.–1.3./10.4.–31.5.
@@ -1500,6 +1494,7 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+90 11/90 18
 90 21/90 28
 90 30/90 31
 90 40/90 41
@@ -1508,6 +1503,9 @@ anwend- Normalanbarer satz minus
 90 90
 0707. 00 10/00 11
 
+1.90
+2.—
+2.—
 3.50
 5.—
 5.—
@@ -1546,8 +1544,7 @@ anwend- Normalanbarer satz minus
 90 80
 90 81
 90 90
-0709. 10 10
-10 11
+
 [67]
 [68]
 
@@ -1584,9 +1581,6 @@ frei
 5.—
 5.—
 frei
-frei
-5.—
-5.—
 
 5.—
 
@@ -1597,6 +1591,9 @@ frei
 
 5.—
 
+CL
+KR
+MA, JO, CL, KR
 MA, JO, CL, KR
 MA, JO, CL, KR
 MA, JO, CL, KR
@@ -1644,9 +1641,6 @@ RO
 RO, MA, CL, TN, KR, LB
 (TR, IL)[63], MA, CL, TN, KR, LB
 RO
-(TR, IL)[63], MA, HR, JO, CL, TN, KR, LB
-RO
-RO, MA, HR, JO, CL, TN, KR, LB
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -1661,9 +1655,14 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+0709. 10 10
+10 11
 20 10/20 11
 20 90
 
+frei
+5.—
+5.—
 frei
 
 30 11
@@ -1723,16 +1722,8 @@ frei
 
 0711. 20 00
 30 00
-40 00
-51 00
-59 00
-90 10
 
 bT
-frei
-frei
-frei
-frei
 frei
 frei
 
@@ -1745,7 +1736,6 @@ frei
 [75]
 [76]
 [77]
-[78]
 
 3.50
 
@@ -1754,6 +1744,9 @@ frei
 5.—
 5.—
 
+(TR, IL)[63], MA, HR, JO, CL, TN, KR, LB
+RO
+RO, MA, HR, JO, CL, TN, KR, LB
 MA, MX, HR, JO, CL, KR, LB
 MA
 HR
@@ -1790,10 +1783,6 @@ KR
 LB
 TR, IL, MA, PS, JO, SG, CL, TN, KR, LB
 TR, IL, MA, MX, JO, SG, CL, KR, LB
-MA, MX, JO, TN[78], KR, LB
-TR, KR, LB
-TR, KR, LB
-TR, KR
 
 16.10.–31.10./1.4.–31.5.
 Typ Baladi
@@ -1805,7 +1794,6 @@ Koriander
 andere als Molochia
 Okra
 Molochia
-Gurken
 
 15
 
@@ -1821,6 +1809,10 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+40 00
+51 00
+59 00
+90 10
 90 90
 0712. 20 00
 31 00/39 00
@@ -1829,6 +1821,10 @@ anwend- Normalanbarer satz minus
 90 81
 90 89
 
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -1858,11 +1854,7 @@ frei
 32 12
 32 13
 32 19
-32 99
-33 11
-33 12
-33 13
-33 19
+[78]
 [79]
 [80]
 [81]
@@ -1881,9 +1873,6 @@ frei
 frei
 
 frei
-frei
-frei
-
 frei
 frei
 
@@ -1910,10 +1899,11 @@ frei
 –.90
 –.90
 –.90
-–.90
-–.90
-–.90
 
+MA, MX, JO, TN[78], KR, LB
+TR, KR, LB
+TR, KR, LB
+TR, KR
 (TR, IL, PS, JO) [79], MA[79] + [80], MX[80],
 SG[81], KR[81] + [82], LB[81]
 RO
@@ -1951,12 +1941,8 @@ BG
 BG
 BG
 BG, MA, MX, JO, CL, KR, LB
-MA, JO, CL, KR, LB
-IL, RO, BG
-IL, RO, BG
-IL, RO, BG
-IL, RO, BG, MA, MX, JO, CL, KR, LB
 
+Gurken
 Früchte der Gattungen Capsicum oder Pimenta
 Speisezwiebeln
 Zwiebeln
@@ -1981,6 +1967,11 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+32 99
+33 11
+33 12
+33 13
+33 19
 33 99
 39 19
 39 99
@@ -1999,6 +1990,9 @@ anwend- Normalanbarer satz minus
 20 10
 20 90
 
+frei
+
+frei
 frei
 frei
 frei
@@ -2033,10 +2027,6 @@ frei
 50 00
 90 10
 90 90
-0803. 00 00
-0804. 10 00
-20 10
-20 20
 [88]
 [89]
 
@@ -2053,10 +2043,10 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
+
+–.90
+–.90
+–.90
 
 2.25
 2.25
@@ -2077,6 +2067,11 @@ frei
 4.—
 4.—
 
+MA, JO, CL, KR, LB
+IL, RO, BG
+IL, RO, BG
+IL, RO, BG
+IL, RO, BG, MA, MX, JO, CL, KR, LB
 MA, JO, CL, KR, LB
 MA, MX, JO, SG, CL, KR, LB
 MA, JO, CL, KR, LB
@@ -2120,10 +2115,6 @@ BG, MX, SG, CL, KR, LB
 TR, IL, MA[88], MX, SG, CL, KR, LB
 TR, IL, MX, SG, CL, KR, LB
 MX, CL, KR, LB
-MX
-TR, IL, MA, MX, JO, SG, CL, TN, KR, LB
-TR, IL, MA, MX, HR, JO, SG, CL, KR, LB
-TR, MA, MX, HR, JO, SG, CL, KR, LB
 
 für die menschliche Ernährung
 im Rahmen eines Zollkontingents von jährlich 100 t (Tarif-Nrn. 0802.2190 und
@@ -2143,6 +2134,10 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+0803. 00 00
+0804. 10 00
+20 10
+20 20
 30 00
 40 00
 50 00
@@ -2150,6 +2145,10 @@ anwend- Normalanbarer satz minus
 20 00
 40 00
 
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -2219,14 +2218,6 @@ frei
 
 frei
 
-40 15
-
-frei
-
-40 92/40 93
-
-frei
-
 [90]
 [91]
 [92]
@@ -2248,9 +2239,11 @@ frei
 5.—
 3.—
 3.—
-3.—
-10.—
 
+MX
+TR, IL, MA, MX, JO, SG, CL, TN, KR, LB
+TR, IL, MA, MX, HR, JO, SG, CL, KR, LB
+TR, MA, MX, HR, JO, SG, CL, KR, LB
 TR, IL, MX, SG, CL, KR, LB
 TR, IL, MA, MX, SG, CL, KR, LB
 TR, IL, MX, JO, SG, CL, KR, LB
@@ -2292,10 +2285,6 @@ BG, MA, MK, CL
 KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
 KR, LB
-TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
-KR, LB
-TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
-KR, LB
 
 1.5.–14.7.
 1.3.–31.5.
@@ -2314,6 +2303,14 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+40 15
+
+frei
+
+40 92/40 93
+
+frei
 
 40 95
 
@@ -2362,9 +2359,6 @@ frei
 20 10
 20 90
 30 00
-40 11
-40 19
-40 89
 
 15.50
 26.—
@@ -2379,11 +2373,9 @@ frei
 frei
 frei
 frei
-29.—
-7.60
-frei
-frei
 
+3.—
+10.—
 10.—
 
 5.—
@@ -2397,8 +2389,11 @@ frei
 5.—
 
 9.—
-2.40
 
+TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
+KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL
 KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, CL,
@@ -2436,11 +2431,6 @@ LB
 RO, BG, MA, MX, SG, CL, KR, LB
 RO, BG, MA, MX, SG, CL, KR, LB
 RO, BG, MK
-CL, LB
-RO, BG, MK
-LB
-RO, BG, MX, SG, CL, KR, LB
-MX, SG, CL, KR, LB
 
 [94]
 [95]
@@ -2468,6 +2458,9 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+40 11
+40 19
+40 89
 40 92
 40 99
 50 19
@@ -2479,6 +2472,10 @@ anwend- Normalanbarer satz minus
 21 00
 22 00
 
+29.—
+7.60
+frei
+frei
 frei
 2.—
 1.—
@@ -2522,17 +2519,7 @@ frei
 30 90
 0909. 10 00
 20 00
-30 00
-40 00
-50 00
-0910. 10 00
-20 00
 
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -2555,6 +2542,8 @@ frei
 
 20
 
+2.40
+
 8.—
 8.—
 1.20
@@ -2566,6 +2555,11 @@ frei
 35.—
 35.—
 
+CL, LB
+RO, BG, MK
+LB
+RO, BG, MX, SG, CL, KR, LB
+MX, SG, CL, KR, LB
 (TR, IL)[101]
 (TR, IL, MK)[101]
 KR[102]
@@ -2609,11 +2603,6 @@ TR, IL, MX, SG, KR
 TR, IL, KR
 TR, IL, CL, KR, LB
 TR, IL, RO, BG, MA, MX, SG, KR, LB
-TR, IL, MX, SG, CL, KR, LB
-TR, IL, BG, MX, SG, CL, KR, LB
-TR, IL, RO, BG, MX, SG, CL, KR, LB
-TR, IL, CL, KR, LB
-TR, IL, MA, KR, LB
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -2628,6 +2617,11 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+30 00
+40 00
+50 00
+0910. 10 00
+20 00
 30 00
 40 00
 50 00
@@ -2667,10 +2661,6 @@ anwend- Normalanbarer satz minus
 1106. 20 10
 20 90
 30 90
-1107. 10 92
-10 93
-10 99
-1108. 11 10
 
 frei
 frei
@@ -2696,6 +2686,14 @@ frei
 frei
 frei
 frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
 frei
 frei
 
@@ -2710,16 +2708,13 @@ frei
 
 –.50
 –.50
-
-frei
-frei
-
 1.—
-5.—
-5.—
-5.—
-5.—
 
+TR, IL, MX, SG, CL, KR, LB
+TR, IL, BG, MX, SG, CL, KR, LB
+TR, IL, RO, BG, MX, SG, CL, KR, LB
+TR, IL, CL, KR, LB
+TR, IL, MA, KR, LB
 TR, IL, KR, LB
 TR, IL, RO, BG, MA, MX, JO, SG, CL, KR, LB
 TR, IL, CL, KR, LB
@@ -2759,10 +2754,6 @@ TR, IL
 TR, IL
 TR, IL, KR
 TR[103], IL[104], KR, LB
-HR
-HR
-HR
-TR, IL
 
 [103] Bananenmehl; von Haselnüssen
 [104] Bananenmehl
@@ -2781,6 +2772,10 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+1107. 10 92
+10 93
+10 99
+1108. 11 10
 11 20
 11 90
 12 10
@@ -2847,48 +2842,44 @@ frei
 
 frei
 
+frei
+frei
+frei
+frei
+frei
+frei
+
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+5.—
+3.—
+3.—
+6.—
+6.—
+3.—
+3.—
+5.—
+5.—
+5.—
+5.—
+
+—.10
+—.10
+
+—.10
+—.10
+—.10
+—.10
+frei
+
+—.10
+—.10
+
 60 91/60 99
-91 18/91 19
-99 27/99 29
-
-frei
-
-99 98/99 99
-
-frei
-
-frei
-frei
-frei
-frei
-frei
-frei
-
-5.—
-5.—
-5.—
-3.—
-3.—
-6.—
-6.—
-3.—
-3.—
-5.—
-5.—
-5.—
-5.—
-
-—.10
-—.10
-
-—.10
-—.10
-—.10
-—.10
-frei
-
-—.10
-—.10
 
 22
 
@@ -2899,10 +2890,11 @@ frei
 —.10
 —.10
 —.10
-—.10
-—.10
-—.10
 
+HR
+HR
+HR
+TR, IL
 TR, IL
 TR, IL, KR
 TR, IL
@@ -2950,11 +2942,6 @@ KR, LB
 TR, IL
 KR, LB
 KR, LB
-KR, LB
-TR, IL
-KR, LB
-TR, IL
-KR, LB
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -2968,6 +2955,15 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+91 18/91 19
+99 27/99 29
+
+frei
+
+99 98/99 99
+
+frei
 
 1208. 10 90
 90 10
@@ -3038,10 +3034,6 @@ frei
 90 10/90 90
 1302. 11 00
 12 00
-13 00
-14 00
-19 00
-20 11
 
 frei
 frei
@@ -3058,16 +3050,20 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
 
+—.10
+—.10
+—.10
 –.50
 –.50
 
 –.50
 
+KR, LB
+TR, IL
+KR, LB
+TR, IL
+KR, LB
 KR, LB
 TR, IL
 TR, IL
@@ -3111,13 +3107,8 @@ MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR
 TR, IL, MA, MX
 TR, IL, MA, MX, CL, KR
-TR, IL, MA, MX, CL, KR
-TR, IL, MA, MX, KR
-TR, IL[106], MX, CL, KR
-MX, KR
 
 [105] frische Weinblätter für die menschliche Ernährung
-[106] für die Zubereitung von Getränken
 
 23
 
@@ -3133,7 +3124,17 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+13 00
+14 00
+19 00
+20 11
 20 19
+
+frei
+frei
+frei
+frei
+
 20 21/20 29
 20 90
 31 00/32 90
@@ -3214,16 +3215,7 @@ frei
 frei
 
 1508. 10 90
-90 18
-90 19
-90 98
-90 99
-1509. 10 10
 
-frei
-frei
-frei
-frei
 frei
 
 26.—
@@ -3231,8 +3223,10 @@ frei
 148.—
 158.20
 
-5.50
-
+TR, IL, MA, MX, CL, KR
+TR, IL, MA, MX, KR
+TR, IL[106], MX, CL, KR
+MX, KR
 MX
 KR
 MX, KR
@@ -3275,12 +3269,8 @@ LB[108]
 KR[108], (TR, IL)[109]
 LB[108]
 (TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-TR, IL, MA, PS, HR, JO
 
+[106] für die Zubereitung von Getränken
 [107] chemisch modifiziert
 [108] zu technischen Zwecken
 [109] Klauenöl, Knochenfett und Knochenöl, zu technischen Zwecken
@@ -3328,6 +3318,11 @@ frei
 frei
 frei
 
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+TR, IL, MA, PS, HR, JO
 (TR, IL, MA, JO, TN, LB)[108], JO[110],
 TN[111], LB[112]
 (TR, IL, MA, JO)[113], PS, HR
@@ -3369,17 +3364,7 @@ KR
 19 99
 21 90
 29 18
-29 19
-29 98
-29 99
-1514. 11 90
-19 91
 
-frei
-frei
-frei
-frei
-frei
 frei
 frei
 frei
@@ -3399,14 +3384,18 @@ frei
 (TR, IL, KR)[108]
 (TR, IL, KR)[108]
 (TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
-(TR, IL, KR)[108]
 
+90 18
+90 19
+90 98
+90 99
+1509. 10 10
 10 91
 
+frei
+frei
+frei
+frei
 frei
 60.60
 
@@ -3426,6 +3415,7 @@ frei
 frei
 86.70
 
+5.50
 5.50
 40.60
 5.50
@@ -3455,6 +3445,11 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+29 19
+29 98
+29 99
+1514. 11 90
+19 91
 19 99
 91 90
 99 91
@@ -3476,6 +3471,11 @@ anwend- Normalanbarer satz minus
 90 21
 90 28
 
+frei
+frei
+frei
+frei
+frei
 frei
 frei
 frei
@@ -3534,19 +3534,6 @@ frei
 
 frei
 frei
-bT
-bT
-bT
-bT
-bT
-bT
-
-1517. 1062
-1067
-1072
-1077
-1082
-1087
 
 frei
 
@@ -3554,6 +3541,11 @@ frei
 12.—
 12.—
 
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
+(TR, IL, KR)[108]
 (TR, IL, KR)[108]
 (TR, IL, KR)[108]
 (TR, IL, KR)[108]
@@ -3595,12 +3587,6 @@ TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
 TN, KR, LB
 (TR, IL, KR, LB)[108]
 KR[114]
-KR
-KR
-KR
-KR
-KR
-KR
 
 [114] Perilla-Öl, in galenischer Form aufgemacht
 [115] vollständig aus Fischen oder Meeressäugetieren hergestellt
@@ -3622,6 +3608,12 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+1517. 1062
+1067
+1072
+1077
+1082
+1087
 1092
 1097
 9020
@@ -3645,6 +3637,12 @@ anwend- Normalanbarer satz minus
 00 31
 00 49
 
+bT
+bT
+bT
+bT
+bT
+bT
 bT
 bT
 frei
@@ -3690,13 +3688,6 @@ frei
 
 frei
 
-1604. 11 00/
-1605. 90 00
-
-frei
-
-1701. 11 00
-
 2.—
 5.—
 
@@ -3712,8 +3703,12 @@ frei
 25.—
 52.—
 
-22.—
-
+KR
+KR
+KR
+KR
+KR
+KR
 KR
 KR
 KR
@@ -3753,9 +3748,6 @@ RO, HR
 KR, LB
 TR, IL, MX, KR, (RO, BG, FO, MA, PS, MK,
 HR, JO, SG, CL, TN, LB)[120]
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB
-TR, IL, MX, KR
 
 [118] Gerberfett (Degras)
 [119] Gänsebrüste, geräuchert
@@ -3777,11 +3769,16 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+1604. 11 00/
+1605. 90 00
+1701. 11 00
 12 00
 99 99
 1702. 20 20
 50 00
 
+frei
+22.—
 22.—
 22.—
 frei
@@ -3856,16 +3853,6 @@ bT
 
 bT
 
-20 94/20 98
-
-bT
-
-90 11/90 19
-90 21/90 22
-
-bT
-bT
-
 [121] Kristallzucker, unbearbeitet
 
 28
@@ -3877,6 +3864,9 @@ bT
 41.—
 41.—
 
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+TR, IL, MX, KR
 TR, IL, HR, KR
 (TR, IL, MX, KR)[121], HR
 MX, SG, KR
@@ -3921,11 +3911,6 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
-KR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -3939,6 +3924,16 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+20 94/20 98
+
+bT
+
+90 11/90 19
+90 21/90 22
+
+bT
+bT
 
 90 31/90 37
 90 41/90 47
@@ -4017,20 +4012,11 @@ bT
 
 bT
 
-90 40
-
-frei
-
-90 71/90 79
-90 81/90 89
-
-bT
-bT
-
-2001. 90 11
-
-frei
-
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
 KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
@@ -4071,12 +4057,6 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
-CL, TN, KR, LB
-KR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
-TR, IL, MK, MX, JO, SG, CL, KR
 
 [122] nicht mehr als 20 % Wurst, Fleisch, Schlachtnebenprodukte, Blut oder Kombinationen
 
@@ -4100,8 +4080,20 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+90 40
+
+frei
+
+90 71/90 79
+90 81/90 89
+
+bT
+bT
+
+2001. 90 11
 90 20
 
+frei
 frei
 
 90 92
@@ -4130,10 +4122,6 @@ frei
 90 39
 90 41
 90 42
-90 43
-90 49
-90 69
-2005. 20 11/20 12
 
 2.50
 4.50
@@ -4158,11 +4146,6 @@ bT
 11.—
 20.60
 frei
-frei
-bT
-45.50
-45.50
-bT
 
 25.—
 6.50
@@ -4177,9 +4160,12 @@ bT
 10.—
 6.—
 
-14.—
-14.—
-
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN, KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, MK, MX, JO, SG, CL, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 HR
@@ -4219,14 +4205,6 @@ TR, IL, MA, MX
 HR, CL
 KR
 TR, IL, MA, PS, HR, JO, KR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR
-LB
-(MA, MK)[127]
-HR, KR
-(MA)[127], MK[127] + [128]
-HR, KR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 
 [124] Oliven und Kapern
 [125] Pilze
@@ -4249,6 +4227,10 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+90 43
+90 49
+90 69
+2005. 20 11/20 12
 40 90
 51 90
 60 90
@@ -4268,12 +4250,12 @@ anwend- Normalanbarer satz minus
 99 19
 99 21
 99 29
-2008. 11 10
-11 90
-19 10
-19 90
-20 00
-30 10
+
+frei
+bT
+45.50
+45.50
+bT
 
 45.50
 8.—
@@ -4296,11 +4278,9 @@ frei
 frei
 bT
 bT
-bT
-frei
-frei
-3.50
-frei
+
+14.—
+14.—
 
 14.—
 14.—
@@ -4315,11 +4295,14 @@ frei
 9.—
 22.50
 
-44.—
-7.50
-10.—
-12.50
-
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR
+LB
+(MA, MK)[127]
+HR, KR
+(MA)[127], MK[127] + [128]
+HR, KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 MA, MK
 MA, MK, MX
@@ -4353,16 +4336,6 @@ TR, IL, PS, MK, JO, SG, CL, KR, LB
 TR, JO, KR, LB
 TR, IL, PS, MK, JO, SG, CL, KR, LB
 TR, IL, PS, KR, LB
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
-MX
-TR, IL, MA, MK, MX, SG, CL, KR, LB
-TR, IL, MA, MK, MX, SG, CL, KR, LB
-(TR, IL, MA, MK)[134], MX
-CL, KR, LB
-TR, IL, MA, MX
-MK, SG, CL, KR, LB
-IL, MA, MK, MX
 
 [129] Früchte der Gattung Capsicum, Kapern und Artischocken
 [130] Früchte der Gattungen Capsicum oder Pimenta, Kapern und Artischocken (ohne andere
@@ -4375,7 +4348,6 @@ Einzelverkauf
 
 [132] Ananas
 [133] andere als Äpfel und Birnen
-[134] Haselnüsse, Pistazien
 
 31
 
@@ -4391,8 +4363,23 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+2008. 11 10
+
+bT
+
+11 90
+19 10
+19 90
+
+frei
+frei
+
+20 00
+30 10
 80 00
 
+3.50
+frei
 5.50
 
 91 00
@@ -4436,12 +4423,6 @@ frei
 31 11
 31 19
 39 11
-39 19
-41 10
-41 20
-49 10
-49 20
-50 00
 
 35.—
 frei
@@ -4453,19 +4434,18 @@ frei
 35.—
 frei
 frei
-6.—
-frei
-frei
-frei
-frei
-4.—
 
+[134] Haselnüsse, Pistazien
 [135] keine Palmherzen enthaltend
 [136] Bananen
 [137] eingedickt
 
 32
 
+44.—
+7.50
+10.—
+12.50
 6.—
 
 20.—
@@ -4480,13 +4460,17 @@ frei
 14.—
 14.—
 14.—
-14.—
-11.—
-28.—
-11.—
-28.—
-10.—
 
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+MX
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+TR, IL, MA, MK, MX, SG, CL, KR, LB
+(TR, IL, MA, MK)[134], MX
+CL, KR, LB
+TR, IL, MA, MX
+MK, SG, CL, KR, LB
+IL, MA, MK, MX
 CL, KR, LB
 MA, MK, MX
 KR
@@ -4524,18 +4508,6 @@ JO, KR, LB
 MA, MX, SG, CL, KR, LB
 MX
 TR, IL, MA, MX, CL, KR, LB
-TR, IL, MA, MX
-JO, KR, LB
-TR, IL, MA
-MX, SG, CL, KR, LB
-TR, IL, MA
-MX, CL, KR, LB
-TR, IL, MA
-MX, SG, CL, KR, LB
-TR, IL, MA
-MX, CL, KR, LB
-IL, BG, MA, MK
-JO
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
@@ -4550,9 +4522,21 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+39 19
+41 10
+41 20
+49 10
+49 20
+50 00
 69 10
 80 10
 
+6.—
+frei
+frei
+frei
+frei
+4.—
 frei
 50.—
 
@@ -4574,15 +4558,9 @@ frei
 90 29
 
 45.50
-16.—
 
 90 61
 90 69
-
-13.—
-frei
-frei
-
 90 98
 90 99
 
@@ -4610,45 +4588,51 @@ bT
 frei
 
 20 11
-20 19
-20 91
 
 frei
 bT
+
+12 19
+
+11.—
+28.—
+11.—
+28.—
+10.—
+
+4.—
+
+5.60
+
+14.—
+4.—
+
+16.—
+13.—
 frei
-bT
-
-20 99
-
-frei
-
-30 00
-
-frei
-
-2102. 10 91
-10 99
-20 11
-
 frei
 
 12 11
-12 19
-
-4.—
-
-5.60
 
 14.—
-4.—
+
 4.—
 
 5.60
 14.—
 
-10.—
-6.—
-
+TR, IL, MA, MX
+JO, KR, LB
+TR, IL, MA
+MX, SG, CL, KR, LB
+TR, IL, MA
+MX, CL, KR, LB
+TR, IL, MA
+MX, SG, CL, KR, LB
+TR, IL, MA
+MX, CL, KR, LB
+IL, BG, MA, MK
+JO
 MX, KR, LB
 TR, IL, BG, MA, PS, MK, CL, KR, LB
 MA, MK, MX
@@ -4687,20 +4671,9 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, IL, MX, SG, CL
 KR
-TR, IL, MX, SG, CL, KR
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
-KR, LB
-TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
-KR, LB
-TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
-TN, LB)[140], KR
-TR, IL, HR
-TR, IL, MK, MX, HR, SG, CL, KR
-(TR, IL, RO, BG)[141]
 
 [138] von Datteln
 [139] auf der Grundlage von Ananas
-[140] andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate
 
 33
 
@@ -4717,7 +4690,25 @@ Begünstigte Länder (ISO 2-Code)
 anwend- Normalanbarer satz minus
 
 20 19
+20 91
 
+frei
+bT
+
+20 99
+
+frei
+
+30 00
+
+frei
+
+2102. 10 91
+10 99
+20 11
+20 19
+
+frei
 frei
 
 20 29
@@ -4788,30 +4779,21 @@ bT
 
 bT
 
-90 24
-
-frei
-
-90 29
-90 30
-
-frei
-20.—
-frei
-bT
-frei
-bT
-bT
-
-90 40
-90 50
-90 60/90 96
-90 99
-
-frei
+10.—
+6.—
 
 5.—
 
+TR, IL, MX, SG, CL, KR
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
+TN, LB)[140], KR
+TR, IL, HR
+TR, IL, MK, MX, HR, SG, CL, KR
+(TR, IL, RO, BG)[141]
 TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
 TN, LB)[141], KR
 TR, KR
@@ -4849,19 +4831,8 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR[142], LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR[142]
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
-TR, KR
-IL, RO, BG, MA, PS, MK, JO, SG, CL, TN, LB
-TR, KR
-IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
-TR, MX, KR, LB
-KR
-TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR, LB
-TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
-CL, TN, KR, LB
 
+[140] andere als geröstete Zichorie und ihre Auszüge, Essenzen und Konzentrate
 [141] Hefen, natürliche, abgestorben
 [142] andere als gefärbte oder aromatisierte Zuckersirupe
 
@@ -4879,6 +4850,28 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+90 24
+
+frei
+
+90 29
+90 30
+
+frei
+20.—
+frei
+bT
+frei
+bT
+bT
+
+90 40
+90 50
+90 60/90 96
+90 99
+
+frei
 
 2201. 10 00
 90 00
@@ -4928,13 +4921,6 @@ frei
 20 19
 20 21
 20 29
-30 10/30 20
-40 10/40 20
-50 11
-50 19
-50 21/50 29
-60 10/60 20
-70 00
 
 frei
 frei
@@ -4943,27 +4929,24 @@ frei
 frei
 frei
 frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
-90 10
-90 21
-
-frei
-22.—
 
 26.—
 17.50
 15.00
 17.50
 
-29.—
-
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, KR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN, LB
+TR, KR
+IL, RO, BG, MA, PS, MK, JO, SG, CL, TN
+TR, MX, KR, LB
+KR
+TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
+KR, LB
+TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
+CL, TN, KR, LB
 TR, IL, FO, MA, MK, MX, SG, KR, LB
 TR, IL, FO, MA, MX, KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
@@ -4998,22 +4981,10 @@ TR, CL, KR, LB
 TR, KR
 TR, CL, KR, LB
 TR, KR
-TR, KR
-TR, MX, KR
-TR, KR
-TR, CL, KR
-TR, KR
-TR, HR, SG, CL, KR, LB
-(IL, RO, BG, MA, PS, MK, SG, TN, LB)[146],
-HR, TR, MX, CL, KR
-MX, HR, SG, CL, TR, KR, LB
-CL
-HR
 
 [143] im Rahmen eines Zollkontingents von jährlich 1 925 000 l
 [144] im Rahmen eines Zollkontingents von jährlich 715 000 l
 [145] gegorene, aus Reis hergestellte Getränke: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
-[146] gezuckert oder Eier enthaltend
 
 35
 
@@ -5029,8 +5000,31 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+30 10/30 20
+40 10/40 20
+50 11
+50 19
+50 21/50 29
+60 10/60 20
+70 00
+
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+
+90 10
+90 21
+
+frei
+22.—
 12.—
 frei
+
+29.—
 
 [147]
 
@@ -5063,13 +5057,6 @@ frei
 30 90
 40 90
 50 90
-
-frei
-frei
-frei
-frei
-frei
-
 2303. 10 90
 20 90
 30 90
@@ -5082,14 +5069,6 @@ frei
 49 90
 50 90
 60 90
-70 90
-90 90
-2307. 00 00
-2308. 00 90
-2309. 10 21
-10 29
-90 20
-90 30
 
 frei
 frei
@@ -5108,11 +5087,18 @@ frei
 frei
 frei
 frei
-frei
 
-7.50
-7.50
-
+TR, KR
+TR, MX, KR
+TR, KR
+TR, CL, KR
+TR, KR
+TR, HR, SG, CL, KR, LB
+(IL, RO, BG, MA, PS, MK, SG, TN, LB)[146],
+HR, TR, MX, CL, KR
+MX, HR, SG, CL, TR, KR, LB
+CL
+HR
 LB
 MX
 TR, KR
@@ -5145,15 +5131,8 @@ TR, IL, MX, KR, LB
 TR, IL, MX, KR, LB
 TR, IL, MX, KR, LB
 TR, IL, MX, KR, LB
-TR, IL, MX, SG, KR, LB
-TR, IL, MX, SG, KR, LB
-MX, CL, KR
-MX, KR
-TR, IL
-TR, IL
-IL, RO, BG, FO, MX, SG, KR
-MX, SG, KR
 
+[146] gezuckert oder Eier enthaltend
 [147] 1.2.2006 – 31.1.2007 = 13.70;
 
 1.2.2007 = frei
@@ -5180,8 +5159,19 @@ Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
 
+70 90
+90 90
+2307. 00 00
+2308. 00 90
+2309. 10 21
+10 29
+90 20
+90 30
 90 49
 
+frei
+frei
+frei
 frei
 
 90 90
@@ -5227,9 +5217,18 @@ frei
 frei
 frei
 frei
+
 frei
 frei
 frei
+frei
+frei
+frei
+
+19 90
+
+290.—
+
 frei
 
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
@@ -5248,45 +5247,17 @@ JO, SG, CL, TN, KR, LB
 11 90
 19 10
 
-290.—
+7.50
+7.50
 
-80.—
-frei
-
-19 90
-frei
-
-90 00
-
-frei
-
-3503. 00 00/
-3504. 00 00
-
-frei
-
-3505. 10 90
-
-frei
-
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, JO
-TR, IL, RO, BG, FO, MA, PS, MK, JO
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
-[154]
-
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
-
-[154]
-
-(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
-[154]
-
-80.—
-
-20 00
-
+TR, IL, MX, SG, KR, LB
+TR, IL, MX, SG, KR, LB
+MX, CL, KR
+MX, KR
+TR, IL
+TR, IL
+IL, RO, BG, FO, MX, SG, KR
+MX, SG, KR
 (MA, PS, MK, MX, HR, JO, SG, CL, TN, KR,
 LB)[151]
 MX, SG, CL, KR
@@ -5301,18 +5272,28 @@ KR
 KR
 SG, KR
 
+80.—
+frei
+
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+TR, IL, RO, BG, FO, MA, PS, MK, JO
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+[154]
+
 (TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
 
 [154]
 
-(TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[154], CL, TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
-TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
-CL, TN, LB
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+[154]
+
+80.—
+
+(TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
+
+[154]
 
 [151] Solubles von Fischen
 [152] im Rahmen eines Zollkontingents von jährlich 13 310 kg netto
@@ -5332,6 +5313,23 @@ Präferenz-Zollansatz
 Begünstigte Länder (ISO 2-Code)
 
 anwend- Normalanbarer satz minus
+
+20 00
+
+frei
+
+90 00
+
+frei
+
+3503. 00 00/
+3504. 00 00
+
+frei
+
+3505. 10 90
+
+frei
 
 20 90
 
@@ -5409,26 +5407,19 @@ frei
 
 3901. 10 00/
 4421. 90 00
-4501. 10 00/90 90
-
-frei
-
-4502. 00 00/
-5212. 25 00
-5301. 10 00/
-5302. 90 00
-5303. 10 00/
-9706. 00 00
 
 frei
 
 38
 
-frei
-
-frei
-frei
-
+(TR, IL, RO, BG, FO, MA, PS, MK, JO,
+SG)[154], CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
+TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
+CL, TN, LB
 TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
 CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
@@ -5478,19 +5469,49 @@ TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
-IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
-SG, CL, TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB
-IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
-SG, CL, TN, KR, LB
-TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB
-
-632.319
 
 Zollansätze für Waren im Verkehr mit Staaten, mit denen
 Freihandelsabkommen bestehen (ausgenommen EG und EFTA)
+
+Tarif-Nr.
+
+Präferenz-Zollansatz
+
+632.319
+
+Begünstigte Länder (ISO 2-Code)
+
+anwend- Normalanbarer satz minus
+
+4501. 10 00/90 90
+
+frei
+
+4502. 00 00/
+5212. 25 00
+5301. 10 00/
+5302. 90 00
+5303. 10 00/
+9706. 00 00
+
+frei
+frei
+frei
+
+IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+IL, RO, BG, FO, MA, PS, MK, MX, HR, JO,
+SG, CL, TN, KR, LB
+TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
+JO, SG, CL, TN, KR, LB
+
+39
+
+632.319
+
+Zollbehandlung EFTA
 
 Anhang 3
 (Art. 2)
@@ -5513,6 +5534,8 @@ Fr. je
 
 155
 
+40
+
 frei
 frei
 frei
@@ -5520,6 +5543,8 @@ frei
 frei
 frei
 frei
+
+SR 632.10 Anhang 1
 
 Zollansatz
 Fr. je
@@ -5540,13 +5565,3 @@ frei
 frei
 frei
 frei
-
-SR 632.10 Anhang 1
-
-39
-
-632.319
-
-40
-
-Zollbehandlung EFTA
