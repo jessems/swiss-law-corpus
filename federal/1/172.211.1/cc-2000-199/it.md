@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/199"
 title: "Ordinanza del 29 marzo 2000 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20020801-it-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20060901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20060901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 29 marzo 2000 (Stato 30 luglio 2002)
+del 29 marzo 2000 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
 sull’organizzazione del Governo e dell’Amministrazione (LOGA);
-nonché in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
+nonché in esecuzione dell’articolo 28 dell’ordinanza del 25 novembre 19982
+sull’organizzazione del Governo e dell’Amministrazione (OLOGA),
 ordina:
 
 Capitolo 1: Il Dipartimento
@@ -30,9 +31,9 @@ Art. 1
 
 Obiettivi e funzioni
 
-1 Il Dipartimento federale degli affari esteri (Dipartimento) tutela gli interessi di po-
+1 Il Dipartimento federale degli affari esteri (Dipartimento) tutela gli interessi di
 
-litica estera della Svizzera nell’ambito del mandato costituzionale.
+politica estera della Svizzera nell’ambito del mandato costituzionale.
 2 A tale scopo persegue i seguenti obiettivi:
 
 a.
@@ -115,7 +116,7 @@ Art. 4
 
 Obiettivi delle unità amministrative
 
-Gli obiettivi secondo gli articoli 6-11 servono da guida alle unità amministrative del
+Gli obiettivi secondo gli articoli 6–11 servono da guida alle unità amministrative del
 Dipartimento nell’adempimento dei loro compiti e competenze, come sono sanciti
 dalla legislazione federale.
 
@@ -147,9 +148,6 @@ d.
 
 esercita la vigilanza sulla gestione diplomatica e consolare delle rappresentanze svizzere all’estero;
 
-e.
-
-esercita la vigilanza sulla gestione finanziaria del Dipartimento;
 Introdotta dal n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2056).
 Nuovo testo giusta il n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1155).
@@ -158,9 +156,14 @@ Organizzazione del DFAE
 
 172.211.1
 
+e.
+
+esercita la vigilanza sulla gestione finanziaria del Dipartimento;
+
 f.
 
-garantisce la parità delle opportunità in rapporto ai sessi e alla lingua nel Dipartimento;
+garantisce la parità delle opportunità in rapporto ai sessi e alla lingua nel
+Dipartimento;
 
 g.
 
@@ -186,7 +189,8 @@ di impartire istruzioni ai Direttori;
 
 d.
 
-coordina le attività di politica estera all’interno del Dipartimento e fra i dipartimenti.
+coordina le attività di politica estera all’interno del Dipartimento e fra i
+dipartimenti.
 
 3 Inoltre, la Segreteria di Stato svolge le seguenti funzioni:
 
@@ -202,7 +206,9 @@ c.
 
 gestisce il servizio del protocollo;
 
-d.5 elabora, d’intesa con i dipartimenti competenti, la politica internazionale di
+d.5
+
+elabora, d’intesa con i dipartimenti competenti, la politica internazionale di
 sicurezza e di disarmo.
 
 Sezione 3: Uffici
@@ -229,21 +235,20 @@ c.
 
 garantisce la coerenza della posizione svizzera nei confronti delle organizzazioni e degli organismi internazionali;
 
-d.
-
-assicura in collaborazione con i dipartimenti competenti, il coordinamento
-in materia di politica estera nei settori della politica delle migrazioni, della
-
 Abrogata dal n. I dell’O del 10 apr. 2002 (RU 2002 1155). Nuovo testo giusta il n. I
 dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2056).
 
 3
 
 172.211.1
+d.
 
 Cancelleria federale e Dipartimenti federali
 
+assicura in collaborazione con i dipartimenti competenti, il coordinamento in
+materia di politica estera nei settori della politica delle migrazioni, della
 piazza finanziaria, dell’ambiente, nonché della politica economica, scientifica e culturale.
+
 2 Nel perseguire tali obiettivi, la Direzione politica svolge le seguenti funzioni:
 
 a.
@@ -286,7 +291,7 @@ LOGA.
 
 rio di Stato del DFE e rappresenta il servizio per l’Unione europea (servizio UE)
 della Direzione politica del Dipartimento e del Segretariato di Stato dell’economia
-(Seco) del DFE.
+(SECO) del DFE.
 3 Esso svolge le seguenti funzioni:
 
 6
@@ -303,16 +308,16 @@ b.
 si occupa della preparazione e della negoziazione di trattati con l’UE in collaborazione con gli uffici competenti in materia e coordina l’esecuzione e
 l’ulteriore sviluppo dei trattati;
 
-c.
-
-osserva e analizza l’evoluzione del diritto europeo;
-
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002
-2056).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° ago. 2002
+(RU 2002 2056).
 
 Organizzazione del DFAE
 
 172.211.1
+
+c.
+
+osserva e analizza l’evoluzione del diritto europeo;
 
 d.
 
@@ -328,14 +333,15 @@ Art. 9
 
 Direzione del diritto internazionale pubblico
 
-1 La Direzione del diritto internazionale pubblico tratta questioni giuridiche che ri-
+1 La Direzione del diritto internazionale pubblico tratta questioni giuridiche che
 
-guardano il diritto internazionale pubblico e le relazioni estere della Svizzera.
+riguardano il diritto internazionale pubblico e le relazioni estere della Svizzera.
 2 Essa persegue i seguenti obiettivi:
 
 a.
 
-provvede alla corretta interpretazione e applicazione di tutte le norme del diritto internazionale pubblico da parte delle autorità svizzere;
+provvede alla corretta interpretazione e applicazione di tutte le norme del
+diritto internazionale pubblico da parte delle autorità svizzere;
 
 b.
 
@@ -356,8 +362,7 @@ nell’ambito di negoziati, della conclusione e dell’attuazione di trattati in
 
 c.
 
-si occupa del diritto di vicinato e della cooperazione transfrontaliera e in
-particolare delle relazioni con il Principato del Liechtenstein;
+si occupa del diritto di vicinato e della cooperazione transfrontaliera e in particolare delle relazioni con il Principato del Liechtenstein;
 
 d.
 
@@ -375,7 +380,12 @@ fatte salve le competenze dell’Ufficio federale di giustizia nell’ambito
 della verifica della compatibilità del diritto svizzero con il diritto europeo,
 5. la navigazione renana e marittima.
 
+5
+
+172.211.1
 Art. 10
+
+Cancelleria federale e Dipartimenti federali
 
 Direzione dello sviluppo e della cooperazione
 
@@ -384,19 +394,7 @@ Direzione dello sviluppo e della cooperazione
 sati nella legge federale del 19 marzo 19767 sulla cooperazione allo sviluppo e
 l’aiuto umanitario internazionali nonché nel decreto federale del 24 marzo 19958
 concernente la cooperazione con gli Stati dell’Europa dell’Est.
-7
-8
-
-RS 974.0
-RS 974.1
-
-5
-
-172.211.1
-
-Cancelleria federale e Dipartimenti federali
-
-2 Nel perseguire questi obiettivi, essa svolge insieme al Seco le seguenti funzioni:
+2 Nel perseguire questi obiettivi, essa svolge insieme al SECO le seguenti funzioni:
 
 a.
 
@@ -421,7 +419,8 @@ direzione delle risorse e assicura le prestazioni necessarie per una gestione in
 
 a.
 
-sostiene il capo del Dipartimento nella realizzazione degli obiettivi del Dipartimento grazie all’impiego efficace delle risorse necessarie;
+sostiene il capo del Dipartimento nella realizzazione degli obiettivi del
+Dipartimento grazie all’impiego efficace delle risorse necessarie;
 
 b.
 
@@ -444,6 +443,13 @@ comunicazione e il coordinamento tra la rete esterna e la Centrale.
 3 Nel perseguimento di questi obiettivi svolge le seguenti funzioni, per quanto esse
 
 non siano delegate ad altre Direzioni:
+
+7
+8
+9
+
+6
+
 a.
 
 gestisce il personale e le finanze e fornisce prestazioni logistiche e telematiche;
@@ -456,6 +462,14 @@ c.
 
 provvede a prestazioni consolari efficienti e rispettose degli utenti;
 
+RS 974.0
+RS 974.1
+Introdotto dal n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1155).
+
+Organizzazione del DFAE
+
+172.211.1
+
 d.
 
 provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il Dipartimento a livello della Direzione;
@@ -467,23 +481,19 @@ del Dipartimento.
 
 4 Sono subordinati alla Direzione delle risorse e rete esterna:
 
-9
-
-6
-
 a.
 
 il consulente per la protezione dei dati;
 
 b.
 
-la Centrale viaggi della Confederazione.
-
-Introdotto dal n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1155).
-
-Organizzazione del DFAE
-
-172.211.1
+la Centrale viaggi della Confederazione. Conformemente al mandato di prestazioni del Consiglio federale, quest’ultima fornisce le seguenti prestazioni
+a profitto o su mandato della Confederazione:
+1. prestazioni di viaggio a livello mondiale, con garanzia di condizioni
+economiche,
+2. prestazioni di servizi nell’ambito dell’esecuzione dell’allontanamento e
+dell’espulsione di stranieri,
+3. prestazioni di servizi nell’ambito dell’organizzazione di conferenze.10
 
 Sezione 4: Rappresentanze svizzere all’estero
 Art. 11
@@ -492,54 +502,60 @@ Art. 11
 ospiti e presso le organizzazioni internazionali e riferiscono alle autorità competenti
 in Svizzera.
 2 Si adoperano per gli interessi della Svizzera e assicurano all’estero la coerenza
+
 della politica estera della Svizzera.
 3 Curano o fungono da intermediari per le relazioni fra le autorità svizzere ed estere,
 
 ad eccezione dei settori in cui le autorità svizzere sono autorizzate in virtù di speciali
-regolamenti giuridici o di speciali accordi con il Dipartimento a intrattenere relazioni dirette con le autorità e gli uffici esteri.
+regolamenti giuridici o di speciali accordi con il Dipartimento a intrattenere relazioni
+dirette con le autorità e gli uffici esteri.
 4 Nell’ambito della loro competenza, forniscono i necessari servizi consolari.
 5 Sono sottoposte alla Direzione politica, ad eccezione delle funzioni della Direzione
 
-delle risorse e dalla rete esterna di cui nell’articolo 10a.10
+delle risorse e dalla rete esterna di cui nell’articolo 10a.11
+
+10
+11
+
+Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° set. 2006
+(RU 2006 2625).
+Nuovo testo giusta il n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1155).
+
+7
+
+172.211.1
+
+Cancelleria federale e Dipartimenti federali
 
 Capitolo 3: Disposizioni finali
 Art. 12
 
 Modifica del diritto vigente
 
-1. L’ordinanza del 9 maggio 197911 sui compiti dei dipartimenti, dei gruppi e degli
+1. L’ordinanza del 9 maggio 197912 sui compiti dei dipartimenti, dei gruppi e degli
 uffici è modificata come segue:
 Art. 2 e 3
 Abrogati
-2. L’ordinanza del 28 marzo 199012 sulla delega di competenze è modificata come
+2. L’ordinanza del 28 marzo 199013 sulla delega di competenze è modificata come
 segue:
 Art. 3, 4, 4a, 27 e 28
 Abrogati
-
-10
-11
-
-12
-
-Nuovo testo giusta il n. I dell’O del 10 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1155).
-[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
-art. 31 cpv. 2, 1994 1080, 1995 2770 art. 16, 1998 650, 1999 909 2179 art. 17 cpv. 2,
-2000 243 allegato n. 3 291 allegato n. II 2 330 art. 18 cpv. 2 1837 art. 19 n. 1.
-RU 2001 267 art. 32 lett. a]
-[RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3 , 2000 243 allegato
-n. 4 291 allegato n. II 3 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c]
-
-7
-
-172.211.1
-
 Art. 13
-
-Cancelleria federale e Dipartimenti federali
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2000.
 
+12
+
+13
+
 8
+
+[RU 1979 684, 1983 1051, 1990 606 art. 30 n. 1 1535 1611, 1992 2 art. 2 lett. b 366
+art. 31 cpv. 2, 1994 1080, 1995 2770 art. 16, 1998 650, 1999 909 2179 art. 17 cpv. 2,
+2000 243 all. n. 3 291 all. n. II 2 330 art. 18 cpv. 2 1837 art. 19 n. 1. RU 2001 267 art. 32
+lett. a]
+[RU 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 cpv. 3 , 2000 243 all. n. 4
+291 all. n. II 3 1837 art. 19 n. 2. RU 2001 267 art. 32 lett. c]

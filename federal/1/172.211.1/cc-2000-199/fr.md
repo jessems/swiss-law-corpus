@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/199"
 title: "Ordonnance du 29 mars 2000 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE)"
 short: "Org DFAE"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20020801-fr-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/199/20060901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-199-20060901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,13 @@ des affaires étrangères
 172.211.1
 
 (Org DFAE)
-du 29 mars 2000 (Etat le 30 juillet 2002)
+du 29 mars 2000 (Etat le 4 juillet 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)1,
-vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)2,
+vu l’art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
+du gouvernement et de l’administration (LOGA)1,
+vu l’art. 28 de l’ordonnance du 25 novembre 1998 sur l’organisation
+du gouvernement et de l’administration (OLOGA)2,
 arrête:
 
 Chapitre 1
@@ -39,7 +41,8 @@ politique extérieure de la Suisse dans le cadre du mandat constitutionnel.
 
 a.
 
-s’efforcer d’assurer une présence active de la Suisse dans les relations interétatiques ainsi qu’un droit de codécision et une participation active aux organisations et enceintes internationales importantes pour la Suisse;
+s’efforcer d’assurer une présence active de la Suisse dans les relations interétatiques ainsi qu’un droit de codécision et une participation active aux
+organisations et enceintes internationales importantes pour la Suisse;
 
 b.
 
@@ -94,7 +97,8 @@ principes généraux qui régissent l’activité administrative (art. 11 OLOGA)
 principes suivants:
 a.
 
-il coordonne les activités de politique extérieure des départements et des offices et travaille, dans ce but, en étroite collaboration avec les unités administratives concernées;
+il coordonne les activités de politique extérieure des départements et des
+offices et travaille, dans ce but, en étroite collaboration avec les unités administratives concernées;
 
 b.
 
@@ -181,8 +185,9 @@ Secrétariat d’Etat
 
 Art. 6
 1 Le Secrétariat d’Etat est dirigé par le secrétaire d’Etat.
-2 Le secrétaire d’Etat exerce, conformément à l’art. 46 LOGA, les fonctions suivantes:
+2 Le secrétaire d’Etat exerce, conformément à l’art. 46 LOGA, les fonctions suivan-
 
+tes:
 a.
 
 il conseille le chef du département sur toutes les questions de politique extérieure;
@@ -201,7 +206,6 @@ d.
 il coordonne les activités de politique extérieure au sein du département et
 entre les départements.
 
-d.
 3 Le Secrétariat d’Etat exerce de plus les fonctions suivantes:
 
 a.
@@ -220,17 +224,6 @@ il assure le service du protocole;
 d.5 il élabore la politique de sécurité internationale et de désarmement en accord
 avec les autres départements compétents.
 
-5
-
-Abrogée par le ch. I de l’O du 10 avril 2002 (RO 2002 1155). Nouvelle teneur selon le
-ch. I de l'O du 26 juin 2002, en vigueur depuis le 1er août 2002 (RO 2002 2056).
-
-3
-
-172.211.1
-
-Chancellerie fédérale et départements fédéraux
-
 Section 3
 
 Offices
@@ -242,9 +235,21 @@ Direction politique
 1 La Direction politique poursuit, sous la direction du secrétaire d’Etat, les objectifs
 
 suivants:
+5
+
+Abrogée par le ch. I de l’O du 10 avril 2002 (RO 2002 1155). Nouvelle teneur selon
+le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er août 2002 (RO 2002 2056).
+
+3
+
+172.211.1
+
+Chancellerie fédérale et départements fédéraux
+
 a.
 
-elle défend les intérêts de la Suisse en matière de politique extérieure et assure le développement optimal des relations bilatérales et multilatérales;
+elle défend les intérêts de la Suisse en matière de politique extérieure et
+assure le développement optimal des relations bilatérales et multilatérales;
 
 b.
 
@@ -256,14 +261,18 @@ elle assure la cohérence de la position de la Suisse par rapport aux organisati
 
 d.
 
-elle assure, en collaboration avec les départements compétents, la coordination, sur le plan extérieur, dans le domaine des politiques relatives aux migrations, à l’économie, à la place financière, à l’environnement, à la science
-et à la culture.
+elle assure, en collaboration avec les départements compétents, la coordination, sur le plan extérieur, dans le domaine des politiques relatives aux
+migrations, à l’économie, à la place financière, à l’environnement, à la
+science et à la culture.
 
 2 Dans ce cadre, elle exerce les fonctions suivantes:
 
 a.
 
-elle coordonne et assure la transmission des affaires entre les unités administratives et les représentations suisses à l’étranger, sous réserve des domaines spécifiques dans lesquels les unités administratives, en vertu de dispositions spéciales, traitent directement avec les représentations suisses à l’étranger. Elle donne aux représentations suisses à l’étranger les instructions nécessaires;
+elle coordonne et assure la transmission des affaires entre les unités administratives et les représentations suisses à l’étranger, sous réserve des domaines
+spécifiques dans lesquels les unités administratives, en vertu de dispositions
+spéciales, traitent directement avec les représentations suisses à l’étranger.
+Elle donne aux représentations suisses à l’étranger les instructions nécessaires;
 
 b.6 en accord avec les autres départements compétents, elle met en oeuvre les
 mesures de politique de paix et s’engage en faveur de la protection des droits
@@ -288,9 +297,15 @@ Art. 8
 
 Bureau de l’intégration
 
-1 Le Bureau de l’intégration est le centre de compétence de la Confédération pour
+1 Le Bureau de l’intégration est le centre de compétence de la Confédération pour les
 
-les questions concernant l’intégration européenne; dans ce domaine, il est l’organe
+questions concernant l’intégration européenne; dans ce domaine, il est l’organe
+commun et permanent de coordination, au sens de l’art. 55 LOGA, du département
+et du DFE.
+2 Il est directement subordonné au secrétaire d’Etat du département et au secrétaire
+
+d’Etat du DFE et constitue le service chargé des affaires ayant trait à l’Union européenne au sein de la Direction politique et du Secrétariat d’Etat à l’économie
+(SECO) du DFE.
 6
 
 4
@@ -302,12 +317,6 @@ Organisation du DFAE
 
 172.211.1
 
-commun et permanent de coordination, au sens de l’art. 55 LOGA, du département
-et du DFE.
-2 Il est directement subordonné au secrétaire d’Etat du département et au secrétaire
-
-d’Etat du DFE et constitue le service chargé des affaires ayant trait à l’Union européenne au sein de la Direction politique et du Secrétariat d’Etat à l’économie (seco)
-du DFE.
 3 Il exerce notamment les fonctions suivantes:
 
 a.
@@ -350,7 +359,8 @@ toutes les règles de droit international public;
 
 b.
 
-elle s’engage en faveur du respect et du développement du droit international public.
+elle s’engage en faveur du respect et du développement du droit international
+public.
 
 3 Dans ce cadre, elle exerce les fonctions suivantes:
 
@@ -366,15 +376,20 @@ de la négociation, la conclusion et la mise en œuvre de traités internationau
 
 c.
 
-elle s’occupe du droit du voisinage et de la coopération transfrontalière, notamment des relations avec la Principauté de Liechtenstein;
+elle s’occupe du droit du voisinage et de la coopération transfrontalière,
+notamment des relations avec la Principauté de Liechtenstein;
 
 d.
 
-elle mène la procédure de conclusion des traités internationaux, gère la documentation qui s’y rapporte et assume la fonction de dépositaire;
+elle mène la procédure de conclusion des traités internationaux, gère la
+documentation qui s’y rapporte et assume la fonction de dépositaire;
 
 e.
 
 elle est en outre en charge des domaines suivants:
+1. les droits de l’homme, compte tenu des compétences des autres départements,
+2 le droit international humanitaire,
+3. la sécurité internationale et la neutralité,
 
 5
 
@@ -382,18 +397,13 @@ elle est en outre en charge des domaines suivants:
 
 Chancellerie fédérale et départements fédéraux
 
-1.
-
-les droits de l’homme, compte tenu des compétences des autres départements,
-le droit international humanitaire,
-la sécurité internationale et la neutralité,
-le droit européen, en collaboration avec le Bureau de l’intégration et
-sous réserve des compétences de l’Office fédéral de la justice en matière de vérification de la compatibilité du droit suisse avec le droit européen,
-la navigation sur le Rhin et la navigation maritime.
-
-2
-3.
 4.
+
+le droit européen, en collaboration avec le Bureau de l’intégration et
+sous réserve des compétences de l’Office fédéral de la justice en
+matière de vérification de la compatibilité du droit suisse avec le droit
+européen,
+la navigation sur le Rhin et la navigation maritime.
 
 5.
 Art. 10
@@ -404,7 +414,7 @@ Direction du développement et de la coopération
 
 fixés dans la loi fédérale du 19 mars 1976 sur la coopération au développement et
 l’aide humanitaire internationale7 et dans l’arrêté fédéral du 24 mars 1995 concernant la coopération avec les Etats d’Europe de l’Est8.
-2 Dans ce cadre, elle exerce conjointement avec le seco les fonctions suivantes:
+2 Dans ce cadre, elle exerce conjointement avec le SECO les fonctions suivantes:
 
 a.
 
@@ -428,12 +438,6 @@ bilité et le pilotage des ressources et assure les prestations nécessaires à 
 de l’administration axée sur les résultats au niveau du département dans son ensemble et des représentations suisses à l’étranger, en particulier.
 2 Elle poursuit les objectifs suivants:
 
-7
-8
-9
-
-6
-
 a.
 
 elle soutient le chef du département dans la mise en œuvre des objectifs du
@@ -449,6 +453,21 @@ c.
 elle crée les conditions nécessaires à une gestion rationnelle et axée sur les
 résultats dans les représentations suisses à l’étranger en fournissant les services appropriés ainsi que les instruments de gestion et de contrôle opérationnel nécessaires;
 
+d.
+
+elle soutient les représentations suisses à l’étranger dans l’accomplissement
+de leur mission et assure la communication et la coordination entre le réseau
+extérieur et la centrale par des services logistiques et informatiques.
+
+3 Dans ce cadre, elle exerce les fonctions suivantes, pour autant qu’elles ne soient
+
+pas déléguées aux autres Directions:
+7
+8
+9
+
+6
+
 RS 974.0
 RS 974.1
 Introduit par le ch. I de l’O du 10 avril 2002, en vigueur depuis le 1er juin 2002
@@ -456,16 +475,7 @@ Introduit par le ch. I de l’O du 10 avril 2002, en vigueur depuis le 1er juin 
 
 Organisation du DFAE
 
-d.
-
 172.211.1
-
-elle soutient les représentations suisses à l’étranger dans l’accomplissement
-de leur mission et assure la communication et la coordination entre le réseau
-extérieur et la centrale par des services logistiques et informatiques.
-
-3 Dans ce cadre, elle exerce les fonctions suivantes, pour autant qu’elles ne soient
-pas déléguées aux autres Directions:
 
 a.
 
@@ -496,11 +506,18 @@ Directions et l’ensemble du département.
 
 a.
 
-le conseiller ou la conseillère à la protection des données;
+le conseiller à la protection des données;
 
 b.
 
-la Centrale des voyages de la Confédération.
+la Centrale des voyages de la Confédération. Conformément au mandat de
+prestations du Conseil fédéral, celle-ci fournit en particulier les prestations
+suivantes au profit ou sur mandat de la Confédération:
+1. prestations de voyage sur le plan mondial, avec garantie de conditions
+économiques,
+2. prestations de services dans le cadre de l’exécution du renvoi et de
+l’expulsion de personnes étrangères,
+3. prestations de services dans le cadre de l’organisation de conférences.10
 
 Section 4
 
@@ -508,9 +525,12 @@ Représentations suisses à l’étranger
 
 Art. 11
 1 Les représentations suisses à l’étranger assurent la défense des intérêts de la Suisse
-dans les Etats d’accueil et les organisations internationales et font rapport à
-l’autorité compétente en Suisse.
-2 Elles s’engagent en faveur des intérêts de la Suisse et assurent à l’étranger la cohérence de la politique extérieure de la Suisse.
+
+dans les Etats d’accueil et les organisations internationales et font rapport à l’autorité
+compétente en Suisse.
+2 Elles s’engagent en faveur des intérêts de la Suisse et assurent à l’étranger la cohé-
+
+rence de la politique extérieure de la Suisse.
 3 Elles veillent à la transmission des affaires entre les organes publics suisses et
 
 étrangers, sous réserve des domaines dans lesquels les organes publics suisses, en
@@ -519,12 +539,11 @@ département, sont autorisées à traiter directement avec les autorités ou les
 4 Dans le cadre de leurs compétences, elles assurent les prestations consulaires.
 5 Elles sont subordonnées à la Direction politique, sous réserve des fonctions attri-
 
-buées à la Direction des ressources et du réseau extérieur par l’art. 10a.10
-
+buées à la Direction des ressources et du réseau extérieur par l’art. 10a.11
 10
 
-Nouvelle teneur selon le ch. I de l’O du 10 avril 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 1155).
+Nouvelle teneur selon le ch. I de l’O du 24 mai 2006, en vigueur depuis le 1er sept. 2006
+(RO 2006 2625).
 
 7
 
@@ -540,10 +559,11 @@ Art. 12
 
 Modification du droit en vigueur
 
-1. L’ordonnance du 9 mai 1979 réglant les tâches des départements, des groupements et des offices11 est modifiée comme suit:
+1. L’ordonnance du 9 mai 1979 réglant les tâches des départements,
+des groupements et des offices12 est modifiée comme suit:
 Art. 2 et 3
 Abrogés
-2. L’ordonnance du 28 mars 1990 sur la délégation de compétences12 est modifiée
+2. L’ordonnance du 28 mars 1990 sur la délégation de compétences13 est modifiée
 comme suit:
 Art. 3, 4, 4a, 27 et 28
 Abrogés
@@ -554,14 +574,17 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juin 2000.
 
 11
-
 12
+
+13
 
 8
 
-[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366 art.
-31 al. 2, 1994 1080, 1995 2770 art. 16, 1998 650, 1999 909 2179 art. 17 al. 2, 2000 243
-annexe ch. 3 291 annexe ch. II 2 330 art. 18 al. 2 1837 art. 19 ch. 1. RO 2001 267 art. 32
-let. a]
-[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3 , 2000 243 annexe ch.
-4 291 annexe ch. II 3 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
+Nouvelle teneur selon le ch. I de l’O du 10 avril 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 1155).
+[RO 1979 684, 1983 1051, 1990 606 art. 30 ch. 1 1535 1611, 1992 2 art. 2 let. b 366
+art. 31 al. 2, 1994 1080, 1995 2770 art. 16, 1998 650, 1999 909 2179 art. 17 al. 2,
+2000 243 annexe ch. 3 291 annexe ch. II 2 330 art. 18 al. 2 1837 art. 19 ch. 1.
+RO 2001 267 art. 32 let. a]
+[RO 1990 606, 1996 2239, 1998 660, 1999 913 2179 art. 17 al. 3 , 2000 243 annexe ch. 4
+291 annexe ch. II 3 1837 art. 19 ch. 2. RO 2001 267 art. 32 let. c]
