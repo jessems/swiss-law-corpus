@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2005-09-06"
-source: "https://www.lexfind.ch/tolv/50573/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/50578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -190,7 +190,7 @@ Kreis Küblis mit den Gemeinden Conters i.P., Küblis und Saas i.P.;
 
 5.
 
-Kreis Luzein mit den Gemeinden Luzein, St. Antönien und St. Antönien-Ascharina;
+Kreis Luzein mit den Gemeinden Luzein, St. Antönien 7 und St. Antönien-Ascharina 8 ;
 
 6.
 
@@ -198,7 +198,7 @@ Kreis Schiers mit den Gemeinden Grüsch und Schiers;
 
 7.
 
-Kreis Seewis mit den Gemeinden Fanas, Seewis 7 und Valzeina.
+Kreis Seewis mit den Gemeinden Fanas, Seewis 9 und Valzeina.
 
 XI.
 
@@ -216,8 +216,8 @@ Sagogn, Schluein, Schnaus, Sevgein, Valendas und Versam;
 
 3.
 
-Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 8 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
-Surcasti 9 , Surcuolm, Tersnaus 10 , Uors-Peiden 11 , Vals, Vignogn, Vella und Vrin;
+Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 10 , Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin,
+Surcasti 11 , Surcuolm, Tersnaus 12 , Uors-Peiden 13 , Vals, Vignogn, Vella und Vrin;
 
 4.
 
@@ -233,7 +233,7 @@ Art.
 
 Änderungen
 
-1 Die Vorschriften des kantonalen Gemeindegesetzes 12 über die Eingemeindung und über die Festsetzung und
+1 Die Vorschriften des kantonalen Gemeindegesetzes 14 über die Eingemeindung und über die Festsetzung und
 
 Änderung von Gemeindegrenzen finden sinngemäss auf die zum gleichen Bezirk gehörenden Kreise Anwendung.
 2 Die Festsetzung und Änderung von Gemeinde- und Kreisgrenzen gilt ohne weiteres auch für den Bezirk.
@@ -258,7 +258,7 @@ Art.
 
 Aufhebung bisherigen Rechts
 
-Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 13 aufgehoben.
+Mit dem In-Kraft-Treten dieses Gesetzes wird das gleichnamige Gesetz vom 1. April 1851 15 aufgehoben.
 Endnoten
 
 1
@@ -267,7 +267,7 @@ B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
 
 2
 
-BR 110.100
+In der neuen KV Art. 68; BR 110.100
 
 3
 
@@ -291,20 +291,22 @@ Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom 26. November 200
 
 7
 
-Seewis im Prättigau
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
 
 8
 
-Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; GRB vom 27. November 2001; B vom 11.
-September 2001, 407; GRP 2001/2002, 434
+St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt; GRB vom 1. September 2006; B vom 30.
+Mai 2006, 331; GRP 2006/2007, 272
 
 9
 
-Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
+Seewis im Prättigau
 
 10
 
-Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
+Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; GRB vom 27. November 2001; B vom
+11. September 2001, 407; GRP 2001/2002, 434
 
 11
 
@@ -312,8 +314,16 @@ Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe 
 
 12
 
-BR 175.050
+Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
 
 13
+
+Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt; siehe FN zu Camuns
+
+14
+
+BR 175.050
+
+15
 
 aRB 17 und Änderungen gemäss Sachwortregister BR

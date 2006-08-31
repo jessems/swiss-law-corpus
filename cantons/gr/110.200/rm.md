@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "rm"
-version: "2005-09-06"
-source: "https://www.lexfind.ch/tolv/50573/rm"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/50578/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ il circul d'Alvaschagn cun las vischnancas d'Alvaschagn (num uffizial: Alvaschei
 2.
 
 il circul da Belfort cun las vischnancas d'Alvagni (Alvaneu), Brinzauls (Brienz/Brinzauls), Ferrera (Schmitten),
-Lantsch (Lantsch/Lenz) e Surava;
+Lantsch (Lantsch/ Lenz) e Surava;
 
 3.
 
@@ -66,7 +66,8 @@ il circul d'Avras cun la vischnanca d'Avras (Avers);
 
 il circul da la Tumleastga cun las vischnancas d'Almen (Almens), Farschno (Fürstenau), Giuvaulta
 (Rothenbrunnen), Pasqual (Paspels), Pratval, Roten (Rodels), Scharàns (Scharans), Sched (Scheid), Seglias
-(Sils i.D.), Tràn (Trans), Tumegl (Tumegl/Tomils) e Veulden (Feldis/Veulden);
+(Sils i.D.), Tràn (Trans), Tumegl (Tumegl/Tomils) e Veulden (Feldis/
+Veulden);
 
 3.
 
@@ -198,7 +199,7 @@ il circul da Küblis cun las vischnancas da Cunter en il Partenz (Conters i.P.),
 
 5.
 
-il circul da Luzein cun las vischnancas da Luzein, St. Antönien e St. Antönien-Ascharina;
+il circul da Luzein cun las vischnancas da Luzein, St. Antönien 7 e St. Antönien-Ascharina 8 ;
 
 6.
 
@@ -206,7 +207,7 @@ il circul da Schiers cun las vischnancas da Grüsch e Schiers;
 
 7.
 
-il circul da Seewis cun las vischnancas da Fanas, Seewis 7 e Valzeina.
+il circul da Seewis cun las vischnancas da Fanas, Seewis 9 e Valzeina.
 
 XI.
 
@@ -224,8 +225,8 @@ Riein, Ruschein, Sagogn, Schluein, Schnaus, Sevgein, Valendau (Valendas) e Verso
 
 3.
 
-il circul da la Lumnezia cun las vischnancas da Camuns 8 , Cumbel, Degen, Duin (Duvin), Lumbrein, Morissen,
-S. Martin, Surcasti 9 , Surcuolm, Tersnaus 10 , Uors-Peiden 11 , Val S. Pieder (Vals), Vella, Vignogn e Vrin;
+il circul da la Lumnezia cun las vischnancas da Camuns 10 , Cumbel, Degen, Duin (Duvin), Lumbrein, Morissen,
+S. Martin, Surcasti 11 , Surcuolm, Tersnaus 12 , Uors-Peiden 13 , Val S. Pieder (Vals), Vella, Vignogn e Vrin;
 
 4.
 
@@ -242,9 +243,9 @@ Art.
 
 Midadas
 
-1 Las prescripziuns da la lescha da vischnancas dal chantun Grischun 12 davart l'incorporaziun sco er davart la fixaziun
+1 Las prescripziuns da la lescha da vischnancas dal chantun Grischun14 davart l'incorporaziun sco er davart la fixaziun e
 
-e davart la midada da cunfins communals vegnan applitgadas confurm al senn per ils circuls che appartegnan al medem
+davart la midada da cunfins communals vegnan applitgadas confurm al senn per ils circuls che appartegnan al medem
 district.
 2 La fixaziun e la midada dals cunfins da la vischnanca e dal circul vala senza auter er per il district.
 3 Midadas en l'effectiv dals districts pon mo succeder cun la revisiun da questa lescha.
@@ -268,7 +269,7 @@ Art.
 
 Aboliziun dal dretg vertent
 
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha cun il medem num dal 1. d'avrigl 1851 13 .
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha cun il medem num dal 1. d'avrigl 1851 15 .
 annotaziun finala
 1
 
@@ -276,7 +277,7 @@ M dals 23 da favrer 1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda
 
 2
 
-DG 110.100
+en la nova CC art. 68; DG 110.100
 
 3
 
@@ -302,20 +303,22 @@ Farden
 
 7
 
-Seewis en il Partenz (Seewis i.P.)
+St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
+dals 30 da matg 2006, 331; PCG 2006/2007, 272
 
 8
 
-Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; CCG dals 27 da november 2001; M
-dals 11 da settember 2001, 407; PCG 2001/2002, 434
+St. Antönien e St. Antönien-Ascharina han fusiunà a la vischnanca da St. Antönien; CCG dal 1. da settember 2006; M
+dals 30 da matg 2006, 331; PCG 2006/2007, 272
 
 9
 
-Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+Seewis en il Partenz (Seewis i.P.)
 
 10
 
-Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; CCG dals 27 da november 2001;
+M dals 11 da settember 2001, 407; PCG 2001/2002, 434
 
 11
 
@@ -323,8 +326,16 @@ Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua
 
 12
 
-DG 175.050
+Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
 
 13
+
+Camuns, Surcasti, Tersnaus ed Uors-Peiden han fusiunà a la vischnanca da Suraua; vesair A davart Camuns
+
+14
+
+DG 175.050
+
+15
 
 vDG 17 e midadas tenor il register da materias dal DG
