@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "143.2"
 title: "Verordnung über den Schweizer Pass und die Identitätskarte"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/126553/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/126556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22634"
 format: "pdf"
 ---
@@ -20,10 +20,10 @@ Der Regierungsrat beschliesst:
 § 1. Antragstellende Behörde im Sinne von Art. 5 Abs. 1 des Antragstellende
 Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige Behörde
 vom 22. Juni 2001 (AwG)2 ist die Einwohnerkontrolle der betreffenden Gemeinde.
-§ 2. Ausstellende Behörde im Sinne von Art. 4 Abs. 1 AwG2 ist Ausstellende
+§ 2. 1 Ausstellende Behörde im Sinne von Art. 4 Abs. 1 AwG2 ist Ausstellende
 Behörde
 das Passbüro.
-Provisorische Pässe können zudem durch die Notpassstelle der
+2 Provisorische Pässe können zudem durch die Notpassstelle der
 Kantonspolizei am Flughafen Zürich ausgestellt werden.
 § 3. Die Aufsicht über das Ausweiswesen obliegt dem Passbüro. Aufsicht
 Es erlässt die für den Vollzug erforderlichen Weisungen.
@@ -34,17 +34,19 @@ den Pass ist bei der antragstellenden Behörde zu stellen.
 AwG2 erfolgt bei der Kantonspolizei, der Stadtpolizei Winterthur oder
 der Stadtpolizei Zürich. Diese stellen die Verlustmeldungen aus und
 sorgen für die entsprechenden Einträge in den Registern.
-§ 6. Die Anordnung des Entzugs eines Ausweises erfolgt durch Entzug
+§ 6. 1 Die Anordnung des Entzugs eines Ausweises erfolgt durch Entzug
 das Passbüro.
-Stellt eine Behörde oder die Polizei das Vorliegen eines Entzugsgrundes nach Art. 7 AwG2 fest, stellt sie den Ausweis sicher und überweist diesen dem Passbüro zur weiteren Veranlassung.
+2 Stellt eine Behörde oder die Polizei das Vorliegen eines Entzugsgrundes nach Art. 7 AwG2 fest, stellt sie den Ausweis sicher und überweist diesen dem Passbüro zur weiteren Veranlassung.
 § 7. Polizeistellen im Sinne von Art. 12 Abs. 2 lit. d AwG2 sind die DatenKantonspolizei sowie die Stadtpolizeien von Winterthur und Zürich. bearbeitung
-§ 8. Der nach Abzug der Produktionskosten und des Anteils des Gebühren
-Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt je für den ordentPass und
+§ 8.3 Der nach Abzug der Produktionskosten und des Anteils des Gebühren
+Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt je für den ordentPass, den
 zur Hälfte an die Gemeinde und an den Kanton. Die ausstellende lichen
-die IdentitätsBehörde rechnet monatlich mit den antragstellenden Behörden ab. karte
-Die übrigen Gebühren verbleiben derjenigen Stelle, die sie erhebt.
+biometrischen
+Behörde rechnet monatlich mit den antragstellenden Behörden ab. Pass und die
+Die übrigen Gebühren sowie die Gebühr für das Biometrieerfassungs- Identitätskarte
+zentrum verbleiben derjenigen Stelle, die sie erhebt.
 
-1. 1. 03 - 39
+1. 10. 06 - 54
 
 1
 
@@ -56,15 +58,15 @@ Gebühren für
 provisorische
 Pässe
 
-§ 9. Wird der Antrag auf Ausstellung eines provisorischen Passes
-bei der Einwohnerkontrolle einer Gemeinde gestellt, so erhebt die
-Einwohnerkontrolle eine Gebühr von Fr. 30, die sie einbehält. Die
+§ 9. 1 Wird der Antrag auf Ausstellung eines provisorischen
+Passes bei der Einwohnerkontrolle einer Gemeinde gestellt, so erhebt
+die Einwohnerkontrolle eine Gebühr von Fr. 30, die sie einbehält. Die
 weiteren Gebühren werden vom Passbüro des Kantons Zürich oder
 von der Notpassstelle am Flughafen Zürich erhoben, und ihr Ertrag
 verbleibt nach Abzug der Kosten für das Passformular beim Kanton.
-Wird der Antrag auf Ausstellung eines provisorischen Passes direkt
-bei der ausstellenden Behörde gestellt, fällt der nach Abzug der Produktionskosten verbleibende Ertrag aus der Gebühr für den Ausweis
-an den Kanton.
+2 Wird der Antrag auf Ausstellung eines provisorischen Passes
+direkt bei der ausstellenden Behörde gestellt, fällt der nach Abzug der
+Produktionskosten verbleibende Ertrag aus der Gebühr für den Ausweis an den Kanton.
 
 Gebühren für
 nachträgliche
@@ -83,24 +85,26 @@ nicht abgedeckt werden, werden nach den Bestimmungen des kantonalen Rechts erhob
 
 Übergangsbestimmung
 
-§ 12. Das Passbüro führt bis 31. Dezember 2007 das bisherige
+§ 12. 1 Das Passbüro führt bis 31. Dezember 2007 das bisherige
 Register über die Passerledigungen, das über die Personalien der
 Passinhaberin oder des Passinhabers sowie über wichtige Vorgänge,
 wie Passsperren und Passverluste, Aufschluss gibt, weiter.
-Es ist berechtigt, die entsprechenden Datenbearbeitungen vorzunehmen.
+2 Es ist berechtigt, die entsprechenden Datenbearbeitungen vorzunehmen.
 
 Inkrafttreten
 und bisheriges
 Recht
 
-§ 13. Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-Die Passverordnung vom 26. August 1992 wird mit Inkrafttreten
+§ 13. 1 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+2 Die Passverordnung vom 26. August 1992 wird mit Inkrafttreten
 dieser Verordnung aufgehoben.
 
 1
-2
-
-2
 
 OS 57, 340.
 SR 143.1.
+3 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 313; ABl 2006, 1065). In Kraft
+seit 1. September 2006.
+2
+
+2
