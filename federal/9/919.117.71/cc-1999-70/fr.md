@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Ordonnance du 7 décembre 1998 sur le relevé et le traitement de données agricoles (Ordonnance sur les données agricoles)"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20060501-fr-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20060901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20060901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -407,9 +407,7 @@ données selon les art. 2, al. 1, let. a, et 8.27
 
 l’office. Les données mentionnées à l’art. 2, al. 1, let. c, doivent être transmises à
 l’office et à l’Office fédéral de la statistique. Ceux-ci fixent les délais à cet effet.
-3 Les données mentionnées à l’art. 2, al. 4, doivent être transmises à l’office le
-
-31 août au plus tard.
+3 ...28
 4 Les données mentionnées à l’art. 2, al. 6, doivent être transmises à l’office au plus
 
 tard le 31 janvier de l’année suivante.
@@ -436,6 +434,7 @@ destinataires des données.
 25
 26
 27
+28
 
 6
 
@@ -445,6 +444,7 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 à l’exception de la let. b qui entre en vigueur le 1er janv. 2007 (RO 2006 897).
 Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
+Abrogé par le ch. I de l’O du 1er mars 2006, avec effet au 1er sept. 2006 (RO 2006 897).
 
 Données agricoles
 
@@ -454,11 +454,11 @@ Données agricoles
 
 SAAL est responsable du développement et de l’exploitation du système
 d’information dans son domaine de compétences. Il coordonne ses activités avec les
-fournisseurs et les destinataires des données.28
+fournisseurs et les destinataires des données.29
 
 3 Le prestataire de services TED du Département fédéral de l’économie offre à
 
-l’office une assistance technique pour le développement et l’exploitation des systèmes d’information.29
+l’office une assistance technique pour le développement et l’exploitation des systèmes d’information.30
 Art. 12
 
 Introduction et modification des données
@@ -481,7 +481,7 @@ Données contenues dans les systèmes d’information
 aux annexes 2 et 3.
 2 Les données contenues dans le système d’information relatif à la mise en valeur du
 
-lait sont énumérées à l’annexe 3 (nos I à VI).30
+lait sont énumérées à l’annexe 3 (nos I à VI). 31
 
 Chapitre 3
 
@@ -493,9 +493,9 @@ Utilisation des données
 
 1 L’office utilise les données de ses systèmes d’information pour:
 
-28
 29
 30
+31
 
 a.
 
@@ -537,7 +537,7 @@ Agriculture
 2 Le SAAL utilise les données du système d’information pour accomplir les tâches
 
 définies par le mandat de prestations (art. 18 de l’O du 7 déc. 1998 concernant le
-prix-cible, les suppléments et les aides dans le domaine du lait31).
+prix-cible, les suppléments et les aides dans le domaine du lait32).
 Art. 15
 
 Communication des données
@@ -553,29 +553,29 @@ de pommes et de poires en Suisse et la comptabilité relative aux fruits à
 pépins (annexe 2, nos XVIII et XIX), en vue de l’exécution du programme
 pluriannuel des activités statistiques;
 
-b.32 à l´Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
+b.33 à l´Office fédéral pour l’approvisionnement économique du pays: les données relatives à l’identification des exploitations, à l’effectif de bétail, à
 l’estivage, aux surfaces cultivées, à la main-d’œuvre et au contingentement
 laitier (annexe 2, nos I et III à VII) ainsi que celles portant sur les aides versées dans le domaine laitier (annexe 3, nos I à VI) et sur le stockage de fruits
 et de produits de fruits (annexe 2, no XIX), pour la planification des mesures
 destinées à assurer l’approvisionnement en produits alimentaires;
-c.33 à la Régie fédérale des alcools: les données relatives à l’identification des
+c.34 à la Régie fédérale des alcools: les données relatives à l’identification des
 exploitations et des personnes, à l’effectif de bétail, aux surfaces cultivées, y
 compris les surfaces viticoles en forte pente et en terrasse et les arbres fruitiers haute-tige, ainsi qu’à la main-d’œuvre (annexe 2, nos I à III, V, VI et
 IX), pour permettre l’approbation et le contrôle du droit à la franchise de
 l’impôt pour l’eau-de-vie destinée à l’autoconsommation;
-d.34 à la Direction générale des douanes: les données relatives à l’identification
+d.35 à la Direction générale des douanes: les données relatives à l’identification
 des exploitations et des personnes, à l’effectif de bétail, à l’estivage et aux
 surfaces cultivées (annexe 2, nos I à V), en vue du remboursement de l’impôt
 sur les huiles minérales, ainsi que les données portant sur le lait et les produits laitiers exportés (annexe 3, nos I à V), en vue des aides accordées dans
 le secteur laitier;
-e.35 à l’Office fédéral de l’environnement: les données relatives à l’identification
+e.36 à l’Office fédéral de l’environnement: les données relatives à l’identification
 des exploitations, à l’effectif de bétail, à l’estivage, aux surfaces cultivées et
 aux paiements (annexe 2, nos I, III à V, IX, XI, XIII à XVII), ainsi que les
-31
 32
 33
 34
 35
+36
 
 8
 
@@ -596,34 +596,32 @@ Données agricoles
 
 données concernant le stockage de fruits et de produits à base de fruits, en
 vue d’évaluer les mesures existantes et de préparer de nouvelles mesures;
-f.36 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie, aux offices vétérinaires cantonaux, à l’exploitant de la BDTA et aux
+f.37 à l’Office vétérinaire fédéral, à l’Institut de virologie et d’immunoprophylaxie, aux offices vétérinaires cantonaux, à l’exploitant de la BDTA et aux
 services d’inspection et de consultation en matière d’économie laitière: les
 données relatives à l’identification des exploitations et des personnes, à
 l’effectif de bétail et à l’estivage, des indications sur la quantité de lait transformée dans l’exploitation (annexe 2, nos I à IV et XVI; annexe 3, nos I à IV)
 pour la mise en oeuvre de mesures relevant du droit vétérinaire, le soutien de
 l’exécution (SICL), ainsi que les données requises pour l’exécution de la loi
-du 9 octobre 1992 sur les denrées alimentaires37 et de l’annexe 11 de
-l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif aux échanges de produits agricoles38 (accord agricole
+du 9 octobre 1992 sur les denrées alimentaires38 et de l’annexe 11 de
+l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles39 (accord agricole
 Suisse-CE) (annexe 2, nos I à V, VII et XVI; annexe 3, nos I à VII);
 g.
 
-à l’Office fédéral des assurances sociales : les données relatives à l’identification des exploitations et des personnes (annexe 2, nos I et II ), en vue de
+à l’Office fédéral des assurances sociales: les données relatives à l’identification des exploitations et des personnes (annexe 2, nos I et II), en vue de
 l’exécution de la loi fédérale du 20 juin 1952 sur les allocations familiales
-dans l’agriculture39;
+dans l’agriculture40;
 
-h.40 au SAAL: les données relatives à l’identification des exploitations et des
+h.41 au SAAL: les données relatives à l’identification des exploitations et des
 personnes, à l’effectif de bétail, à l’estivage et aux surfaces cultivées
 (annexe 2, nos I à V), en vue de l’exécution du contingentement laitier;
-i.41 aux stations fédérales de recherches agronomiques et aux hautes écoles suisses ainsi qu’à l’Union suisse des paysans: les données des systèmes d’information conformément aux annexes 2 et 3, sous forme anonymisée, dans un
+i.42 aux stations fédérales de recherches agronomiques et aux hautes écoles suisses ainsi qu’à l’Union suisse des paysans: les données des systèmes d’information conformément aux annexes 2 et 3, sous forme anonymisée, dans un
 but de recherche et d’études;
-j.42 aux services cantonaux de l’agriculture: les données relatives à l’identification des exploitations et des personnes ainsi que celles concernant le contingentement laitier (annexe 2, partie 1, nos I, II et VII) en vue de l’exécution
+j.43 aux services cantonaux de l’agriculture: les données relatives à l’identification des exploitations et des personnes ainsi que celles concernant le contingentement laitier (annexe 2, partie 1, nos I, II et VII) en vue de l’exécution
 des paiements directs, de même que les données relatives aux peuplements
 des cultures fruitières (annexe 2, partie 1, no XVIII) en vue de l’exécution
 des mesures liées à la culture fruitière;
-k.43 à l’OCBIO: les données relatives à l’identification des exploitations et des
+k.44 à l’OCBIO: les données relatives à l’identification des exploitations et des
 personnes, à l’effectif de bétail, aux surfaces cultivées, au contingentement
-36
 37
 38
 39
@@ -631,6 +629,7 @@ personnes, à l’effectif de bétail, aux surfaces cultivées, au contingenteme
 41
 42
 43
+44
 
 Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er mai 2006
 (RO 2006 897).
@@ -654,28 +653,27 @@ Agriculture
 
 laitier, aux surfaces de compensation écologique, ainsi qu’au versement des
 contributions écologiques et des contributions d’estivage (annexe 2, partie 1,
-nos I à V, VII, IX, XI et XVI), pour l’exécution des contrôles dans les
-exploitations biologiques;
-l.44 aux organisations de producteurs et aux interprofessions désignées par
+nos I à V, VII, IX, XI et XVI), pour l’exécution des contrôles dans les exploitations biologiques;
+l.45 aux organisations de producteurs et aux interprofessions désignées par
 l’exploitant: les données relatives à l’exploitation et à l’exploitant, ainsi
 qu’aux animaux et aux surfaces selon l’annexe 2, nos I à VI et IX à XVI.
 L’office fixe la liste des organisations de producteurs et interprofessions
 auxquelles les données peuvent être transmises;
-m.45 à l’Office fédéral de la santé publique et aux services cantonaux compétents
+m.46 à l’Office fédéral de la santé publique et aux services cantonaux compétents
 pour l’exécution de la loi sur les denrées alimentaires: les données du système d’information (annexe 3, nos I à VI) pour l’exécution de l’ordonnance
-du 28 mai 1997 sur les AOP et les IGP46, ainsi que les données en vue de
+du 28 mai 1997 sur les AOP et les IGP47, ainsi que les données en vue de
 l’exécution de la loi du 9 octobre 1992 sur les denrées alimentaires et de
 l’annexe 11 de l’accord agricole Suisse-CE (annexe 2, nos I à V, VII et XVI;
 annexe 3, nos I à VII);
-n.47 aux services cantonaux compétents et aux organismes de contrôle mandatés
+n.48 aux services cantonaux compétents et aux organismes de contrôle mandatés
 par ces derniers pour surveiller les flux d’engrais de ferme: les données
 visées à l’annexe 2, nos I à IV.
 1bis L’office peut accorder à l’Office fédéral de la statistique et aux services cantonaux compétents un accès en ligne aux données figurant à l’annexe 2, nos I et II ainsi
-que IV à VI.48
+que IV à VI.49
 2 L’Office fédéral de l’environnement et les stations fédérales de recherches agro-
 
 nomiques ne peuvent utiliser les données qu’à des fins ne se rapportant pas à des
-personnes.49
+personnes.50
 3 Les destinataires mentionnés à l’al. 1 sont chargés de la protection des données
 
 dans leur domaine d’attributions.
@@ -688,12 +686,12 @@ publier les données contenues dans les systèmes d’information que sous une f
 excluant toute possibilité d’en tirer des déductions concernant des personnes ou des
 entreprises.
 
-44
 45
 46
 47
 48
 49
+50
 
 10
 
@@ -730,13 +728,13 @@ Rectification de données inexactes
 
 Les organes chargés des relevés ou les organes fédéraux compétents sont tenus de
 rectifier les données inexactes.
-Art. 1950
+Art. 1951
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données51 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale52.
+fédérale sur la protection des données52 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale53.
 
 Chapitre 5
 
@@ -753,17 +751,17 @@ n’en dispose pas autrement.
 3 Les frais liés aux mesures s’imposant suite à des indications fausses ou incomplè-
 
 tes incombent à l’auteur de ces indications.
-Art. 20a53
+Art. 20a54
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-50
 51
 52
 53
+54
 
 Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 26 sept. 2003 sur l’informatique
 dans l’administration fédérale (RS 172.010.58).
@@ -778,7 +776,7 @@ du 1er mars 2006, avec effet au 1er mai 2006 (RO 2006 897).
 
 Agriculture
 
-Annexe 154
+Annexe 155
 
 1
 
@@ -799,7 +797,7 @@ Institut de virologie et d’immunoprophylaxie
 Laboratoires cantonaux
 Offices cantonaux de l’agriculture
 Organismes de certification accrédités selon l’art. 28 de
-l’ordonnance du 22 septembre 1997 sur l’agriculture biologique55
+l’ordonnance du 22 septembre 1997 sur l’agriculture biologique56
 Office fédéral pour l’approvisionnement économique du pays,
 Division Alimentation
 Office fédéral de l’agriculture
@@ -835,8 +833,8 @@ SICL
 SR
 USP
 
-54
 55
+56
 
 12
 
@@ -909,7 +907,7 @@ Zone intermédiaire
 
 14
 
-56
+57
 
 II
 
@@ -1184,7 +1182,7 @@ D, L C
 OCA
 SCEF
 
-Annexe 256
+Annexe 257
 
 919.117.71
 
@@ -2277,8 +2275,7 @@ rocheux
 stabilisés
 – surfaces viticoles à haute
 diversité biologique
-– autres surfaces de
-compensation écologique
+– autres surfaces de compensation écologique
 
 Description du contenu
 
@@ -2496,8 +2493,6 @@ UGB
 contributions à
 l’éthologie: sorties
 régulières en plein air
-– nombre d’autres animaux
-de rente consommant des
 
 – Contribution totale pour
 la culture biologique
@@ -2525,13 +2520,9 @@ C
 C
 C
 
-C
-
 A
 A
 A
-A
-
 A
 
 C
@@ -2573,13 +2564,9 @@ C
 
 C
 
-C
-
 OFS
 
 OFAE RFA
-
-C
 
 C
 
@@ -2621,12 +2608,8 @@ D
 
 D
 
-D
-
 OCA
 SCEF
-
-C
 
 C
 
@@ -2689,6 +2672,8 @@ montant versé
 
 – Montant total versé
 
+– nombre d’autres animaux
+de rente consommant des
 fourrages grossiers et
 nombre de lapins donnant
 droit à la contribution
@@ -2714,15 +2699,17 @@ d’autres
 systèmes
 
 C
+C
+C
+
+A
+A
+A
 
 A
 
 A
-
 A
-A
-A
-
 A
 
 A
@@ -2733,8 +2720,6 @@ C
 
 C
 C
-C
-
 C
 
 C
@@ -2777,11 +2762,15 @@ C
 
 C
 
+C
+
 OFS
 
 OFAE RFA
 
 C
+C
+
 C
 
 C
@@ -2822,8 +2811,12 @@ D
 
 D
 
+D
+
 OCA
 SCEF
+
+C
 
 C
 
@@ -2843,6 +2836,9 @@ XV
 – réduction pour dépassement
 des limites de revenu et de
 fortune
+– montant versé pour les
+cultures des champs et les
+cultures fourragères en pente
 
 – Cultures des champs et
 données relatives au
@@ -2893,6 +2889,9 @@ d’autres
 systèmes
 
 C
+C
+
+A
 
 C
 
@@ -2953,6 +2952,8 @@ C
 C
 
 C
+
+C
 C
 
 C
@@ -2984,6 +2985,8 @@ IVI
 LC
 OVC
 BDTA
+
+D
 
 D
 
@@ -3015,9 +3018,6 @@ BIO
 919.117.71
 
 – montant versé pour les
-cultures des champs et les
-cultures fourragères en pente
-– montant versé pour les
 vignobles en pente
 
 Description du contenu
@@ -3032,17 +3032,18 @@ Remarques
 
 23
 
+58
+
+RS 910.133
+
+– surfaces affectées au féveroles, aux lupins et aux pois
+protéagineux fourragers
+(légumineuses à graines)
+
 XVII – Surfaces affectés au colza, données relatives au
 au soja, au tournesol, aux
 versement des contricourges à huile, au lin et au butions à la culture
 chanvre (oléagineux)
-– surfaces affectées au féveroles, aux lupins et aux pois
-protéagineux fourragers
-(légumineuses à graines)
-– surfaces affectées aux
-plantes à fibres à l’exception
-du chanvre, subdivisées
-selon les cultures
 
 XVI Exploitations d’estivage,
 de pâturage et de pâturages
@@ -3055,7 +3056,7 @@ d’estivage
 – charge usuelle fixée
 – charge effective
 – réductions selon
-l’art. 16 OCest
+l’art. 16 OCes58t
 – contributions d’estivage:
 montant versé
 
@@ -3070,17 +3071,6 @@ d’autres
 systèmes
 
 C
-
-C
-
-A
-
-C
-
-A
-
-A
-
 C
 C
 C
@@ -3088,6 +3078,11 @@ C
 A
 A
 A
+A
+
+A
+
+C
 
 C
 
@@ -3104,10 +3099,6 @@ C
 C
 
 A
-
-A
-
-C
 
 A
 
@@ -3122,14 +3113,10 @@ C
 C
 
 C
-
-C
-C
-C
-
 C
 C
 
+C
 C
 
 C
@@ -3147,8 +3134,6 @@ C
 C
 
 C
-
-C
 C
 
 C
@@ -3159,7 +3144,6 @@ C
 C
 
 C
-
 C
 
 C
@@ -3177,13 +3161,9 @@ D
 D
 
 D
-
-D
 D
 
 D
-D
-
 D
 
 D
@@ -3243,6 +3223,12 @@ et de poires en Suisse
 
 24
 
+A
+
+C
+
+A
+
 XIX Comptabilité relative aux fruits
 à pépins:
 – provenance, transformation, données nécessaires à des
@@ -3251,21 +3237,12 @@ fins statistiques et relatie poires
 ves au versement des
 contributions pour la
 mise en valeur des fruits
-– entrées, transformation,
-sorties et stocks de produits
-de pommes et de poires
 
 C
 
 A
 
 C
-
-C
-
-A
-
-A
 
 C
 C
@@ -3292,6 +3269,10 @@ Remarques
 
 C
 
+– surfaces affectées aux
+plantes à fibres à l’exception
+du chanvre, subdivisées
+selon les cultures
 – montant versé pour les
 oléagineux
 – montant versé pour les
@@ -3323,9 +3304,13 @@ C
 
 C
 
+C
+
 OFS
 
 OFAE RFA
+
+C
 
 OFEV
 
@@ -3347,6 +3332,8 @@ D
 
 D
 
+D
+
 OCA
 SCEF
 
@@ -3354,6 +3341,10 @@ SACL SAAL DGD OC- OPI
 BIO
 
 919.117.71
+
+25
+
+Remarques
 
 – description technique
 du genre d’amélioration
@@ -3365,12 +3356,22 @@ aux contributions
 
 – Données sur l’exploitation
 
+données relatives à l’aide
+aux exploitations
+
+données relatives au
+versement des contributions pour les améliorations structurelles
+
+– entrées, transformation,
+sorties et stocks de produits
+de pommes et de poires
 – stocks de fruits et de
+planification de
 produits de fruits
+l’approvisionnement en
+produits alimentaires
 
 Description du contenu
-
-25
 
 XXI – Aide aux exploitations
 paysannes
@@ -3380,18 +3381,6 @@ XX
 N°
 
 Données agricoles
-
-données relatives à l’aide
-aux exploitations
-
-données relatives au
-versement des contributions pour les améliorations structurelles
-
-planification de
-l’approvisionnement en
-produits alimentaires
-
-Remarques
 
 Transmission à
 d’autres
@@ -3408,6 +3397,10 @@ C, D
 C, D
 
 C, D
+
+A
+
+C
 
 OFAG SR
 HE
@@ -3437,7 +3430,7 @@ BIO
 
 26
 
-57
+59
 
 IV
 
@@ -3684,7 +3677,7 @@ OFSP OCA SACL SAAL DGD OC- SICL
 LC
 BIO
 
-Annexe 357
+Annexe 359
 
 919.117.71
 
