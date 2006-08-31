@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "641.21"
 title: "Verordnung des Regierungsrates über das Halten von Hunden"
 lang: "de"
-version: "2006-08-15"
-source: "https://www.lexfind.ch/tolv/86899/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/86901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17648"
 format: "pdf"
 ---
@@ -59,6 +59,8 @@ Registrierungsgebühr
 
 2006.
 
+1/2007
+
 1
 
 641.21
@@ -83,7 +85,7 @@ Halten von Hunden - RRV
 Die ANIS kann mit den Politischen Gemeinden weitergehende Vereinbarungen über die Nutzung der Datenbank abschliessen und dabei insbesondere den Einzug der Hundesteuer regeln.
 § 5 2)
 1
-Die Meldepflicht bei Hundebissvorfällen gemäss Artikel 34a der Tierschutzverordnung des Bundes gilt auch für Polizeiorgane und Tierheime.
+Die Meldepflicht bei Hundebissvorfällen gemäss Artikel 34a der Tierschutzverordnung des Bundes 3) gilt auch für Polizeiorgane und Tierheime.
 2
 Meldestelle ist das Veterinäramt, welches die Meldungen zu statistischen
 Zwecken erfasst und an die zuständige Gemeinde oder das Veterinäramt
@@ -120,7 +122,11 @@ Falle trägt die Gemeinde die Kosten.
 
 vom 29. August 2006.
 
+3) SR 455.1
+
 2
+
+1/2007
 
 Halten von Hunden - RRV
 
@@ -165,6 +171,8 @@ Steuerbefreiung
 
 1) 641.2
 
+1/2007
+
 3
 
 641.21
@@ -207,3 +215,5 @@ Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 1) Fassung gemäss RRV vom 29. Juni 1999.
 
 4
+
+1/2007
