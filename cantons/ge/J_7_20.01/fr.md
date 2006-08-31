@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi relative aux établissements médico-sociaux accueillant des personnes âgées"
 lang: "fr"
-version: "2005-06-21"
-source: "https://www.lexfind.ch/tolv/177556/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/177558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ Chapitre I Champ d'application et exécution
 Art. 1 But
 Le présent règlement a pour but de définir :
 a) les instances administratives chargées d'appliquer les lois et les règlements relatifs aux établissements;
-b) les conditions de délivrance des autorisations d'exploitation des établissements médico-sociaux accueillant des personnes âgées (ci-après : les établissements);
+b) les conditions de délivrance des autorisations d'exploitation des établissements médico-sociaux accueillant des personnes âgées (ci‑après : les établissements);
 c) les conditions d'octroi des subventions de fonctionnement et d'investissement accordées aux établissement;
 d) les conditions relatives au projet institutionnel et à l'aménagement des locaux des établissements. (1)
 Art. 2 (5) Département compétent
-Le département de l'économie et de la santé (ci-après : le département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi. Il requiert tout préavis
+Le département de l'économie et de la santé (8) (ci-après : le département), soit pour lui la direction générale de la santé, est chargé de l'exécution de la loi. Il requiert tout préavis
 émanant d'autres départements, directions ou services concernés.
 
 Chapitre II Autorisation d'exploitation
@@ -82,15 +82,14 @@ b) les plans des locaux et les aménagements envisagés;
 c) les attestations de conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi
 qu'à la lutte contre l'incendie;
 d) la justification de la nécessité, sur le plan économique et pratique, d'exploiter une pharmacie d'assistance pharmaceutique dans l'établissement.
-2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 68 du règlement d'exécution de la loi sur l'exercice des
-professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 25 juillet 2001.
+2 L'autorisation d'exploiter une pharmacie d'assistance pharmaceutique est en outre subordonnée aux conditions de l'article 81 du règlement sur les institutions de santé, du 22 août
+2006.(9)
 3 Le département délivre l'autorisation d'exploitation sur préavis du pharmacien cantonal et de la direction générale de la santé. (5)
 4 Le changement de pharmacien responsable et/ou de tout autre élément relatif à l'autorisation d'assistance pharmaceutique doit être annoncé au pharmacien cantonal. Le cas échéant,
 l'autorisation sera modifiée ou retirée.
 Art. 8B (2) Acquisition des médicaments par les établissements ne disposant pas de l'assistance pharmaceutique
-1 En application de l'article 102 de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, les
-établissements ne disposant pas d'une pharmacie d'assistance pharmaceutique doivent acquérir les médicaments nécessaires à leurs pensionnaires auprès d'une pharmacie reconnue
-comme fournisseur.
+1 Les établissements ne disposant pas d'une pharmacie d'assistance pharmaceutique doivent acquérir les médicaments nécessaires à leurs pensionnaires auprès d'une pharmacie
+reconnue comme fournisseur.(9)
 2 L'acquisition des médicaments des listes A et B se fait au moyen d'ordonnances médicales nominatives.
 3 Il appartient à l'établissement de mettre en place, le cas échéant avec le pharmacien fournisseur, les procédures relatives à l'acquisition, au stockage, à la distribution, à la remise et à
 l'élimination des médicaments.
@@ -147,15 +146,15 @@ d) le devis estimatif détaillé de leur coût;
 e) le plan de financement des travaux envisagés, avec la répercussion sur les budgets annuels d'exploitation;
 f) un exposé de la situation financière des promoteurs.
 Art. 16 Examen et décision
-1 La demande est examinée conjointement par le département de l'économie et de la santé et par le département des constructions et des technologies de l'information, en particulier
-sous l'angle de la qualité et du coût de la construction.
+1 La demande est examinée conjointement par le département de l'économie et de la santé (8) et par le département des constructions et des technologies de l'information, (7) en
+particulier sous l'angle de la qualité et du coût de la construction.
 2 Sur la base de leur rapport conjoint, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement.
 Art. 17 Versement
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention d'investissement, la subvention est versée à l'établissement à l'achèvement des travaux sur présentation des
 pièces suivantes :
 a) déclarations formelles et sans réserves des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
 de l'article 837, alinéa 1, chiffre 3, du code civil;
-b) permis d'occuper et d'habiter délivrés par le département des constructions et des technologies de l'information;
+b) permis d'occuper et d'habiter délivrés par le département des constructions et des technologies de l'information; (7)
 c) attestation prouvant le paiement des taxes d'équipement, d'épuration des eaux usées et d'écoulement des eaux.
 2 L'Etat peut consentir des versements par acomptes, échelonnés au gré de l'avancement des travaux.
 3 Durant les travaux, les agents et les mandataires de l'Etat ont libre-accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
@@ -179,7 +178,7 @@ sensorielles et cognitives de ceux-ci.
 3 Chaque établissement se conforme aux dispositions légales et réglementaires en matière de construction, de sécurité, de salubrité, d'hygiène et de gestion des déchets.
 
 Art. 20(1) Directives d'exécution
-1 En collaboration avec le département des constructions et des technologies de l'information, le département élabore des directives d'exécution relatives à l'aménagement des
+1 En collaboration avec le département des constructions et des technologies de l'information, (7) le département élabore des directives d'exécution relatives à l'aménagement des
 établissements, qui sont soumises à l'approbation de la commission cantonale des établissements médico-sociaux.
 2 Ces directives portent sur :
 a) l'implantation de l'établissement;
@@ -214,7 +213,7 @@ Intitulé
 
 J 7 20.01
 
-R d'application de la loi relative aux établissements médico-sociaux accueillant des personnes
+R d’application de la loi relative aux établissements médico-sociaux accueillant des personnes
 âgées
 
 Date d'adoption
@@ -234,18 +233,30 @@ Entrée en vigueur
 19.05.2004
 17.11.2004
 13.06.2005
+28.02.2006
+30.05.2006
+22.08.200601.09.2006
 
 01.03.2002
 01.01.2003
 27.05.2004
 01.12.2004
 21.06.2005
+28.02.2006
+30.05.2006
 
 Modifications :
-1. n. : 1/d, ( d. : chap. Vchap. VI) chap.V, ( d. : 20-2121-22) 20, 23;
+
+1. n. : 1/d, ( d. : chap. V
+chap. VI) chap.V, (d. : 20-21
 n.t. : 3/2f, 18-19
 2. n. : 8A-8C
 3. n.t. : 3/2k 2°, 5/2, 9
 4. n.t. : 23/2
 5. n.t. : 2, 3/1, 4/1, 6, 7, 8, 8A/3, 9, 13/2, 15/1
 6. n. : 3A; n.t. : 11/3, 12
+7. n.t. : rectification selon 7C/1, B 2 05 (2, 16, 17, 20)
+8. n.t. : rectification selon 7C/1, B 2 05 (2, 16)
+9. n.t. : 8A/2, 8B/1
+
+21-22) 20, 23;
