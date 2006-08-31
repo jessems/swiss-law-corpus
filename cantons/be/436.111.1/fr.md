@@ -1,0 +1,2173 @@
+---
+jurisdiction: "BE"
+number: "436.111.1"
+title: "Verordnung über die Universität"
+lang: "fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/114165/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
+format: "pdf"
+---
+
+436.111.1
+27 mai 1998
+
+Ordonnance sur l'Université
+(OUni)
+Le Conseil-exécutif du canton de Berne,
+vu les articles 18, 21, 27, 29, 52, 55, 63, 65, 67, 68 et 81 de la loi du 5 septembre 1996 sur l’Université
+(LUni) [RSB 436.11] , [Teneur du 1. 9. 2004]
+sur proposition de la Direction de l'instruction publique,
+arrête:
+I. Dispositions générales
+Article premier
+Champ d'application
+1 La présente ordonnance s'applique à l'Université de Berne.
+2 Elle réglemente notamment
+
+a
+
+l'engagement du personnel universitaire,
+
+b
+
+les services permanents, [Teneur du 4. 7. 2001]
+
+c
+
+les activités annexes ressortissant à la spécialité des intéressés, [Anciennes lettres b à f]
+
+d
+
+la procédure de nomination des professeurs et professeures ordinaires et extraordinaires,
+[Anciennes lettres b à f]
+
+e
+
+l'octroi de congés de recherche ou de formation, [Anciennes lettres b à f]
+
+f
+
+les conditions d'admission aux études et l'obligation de s'immatriculer, [Anciennes lettres b à f]
+
+g
+
+le plan de développement des hautes écoles et les rapports, [Anciennes lettres b à f]
+
+h
+
+les mandats de recherche, les allocations de recherche et les autres prestations de service,
+[Teneur du 4. 7. 2001]
+
+i
+
+les compétences en matière d'autorisation de dépenses et la gestion du patrimoine, [Anciennes
+lettres g à i]
+
+k
+
+les taxes, [Anciennes lettres g à i]
+
+l
+
+la Commission de recours. [Anciennes lettres g à i]
+
+Art. 2
+Année universitaire, semestres
+1 L'année universitaire commence le 1er septembre et se termine le 31 août de l'année suivante. Elle se
+
+décompose en deux semestres.
+2 Le semestre d'hiver dure du 1er septembre au 28 ou 29 février et le semestre d'été du 1er mars au 31
+
+août.
+Art. 3
+Information sur les résultats de recherche
+1 La recherche reste en principe confidentielle jusqu'au moment où les résultats sont communiqués au
+
+public, notamment par voie de publication.
+2 Si des tiers souhaitent en prendre connaissance avant, ils doivent obtenir l'accord préalable du
+
+chercheur ou de la chercheuse concernée.
+3 Les facultés et leurs instituts ainsi que les autres unités administratives veillent à communiquer au public
+
+les résultats de recherche, dans la mesure où aucun intérêt public ou privé prépondérant ne s'y oppose.
+
+II. Engagement du personnel universitaire
+1. Dispositions communes
+Art. 4
+Catégories
+1 Le personnel universitaire se compose
+
+a
+
+des membres du corps enseignant,
+
+b
+
+des assistants et des assistantes,
+
+c
+
+des autres collaborateurs et collaboratrices de l'Université.
+
+2 Les collaborateurs et collaboratrices dont le traitement est financé par des contributions de tiers
+
+appartiennent à l'une des catégories visées au 1er alinéa, en fonction de leurs qualifications et de leur
+statut.
+Art. 5
+Droit applicable
+1 La législation cantonale sur le personnel est applicable si la présente ordonnance ne fixe pas de
+
+dispositions particulières en la matière.
+2 La direction de l'Université peut, dans le cadre de la présente ordonnance et de la législation sur le
+
+personnel, édicter un règlement sur le personnel dans lequel elle fixe notamment les limites d'âge ou les
+degrés d'occupation des différentes catégories de membres du corps enseignant ainsi que d'assistants et
+d'assistantes.
+Art. 6
+Engagement
+1 La direction de l'Université nomme le personnel universitaire sur proposition de l'institut compétent, de la
+
+faculté compétente ou d'une autre unité administrative compétente. L'article 14, 1er alinéa est réservé.
+2 La direction de l'Université nomme en principe le personnel universitaire par voie de décision.
+
+L'engagement par contrat de droit public conformément à l'article 49, 1er alinéa et à la législation sur le
+personnel est réservé.
+Art. 7
+Traitement
+La direction de l'Université fixe le traitement initial d'un collaborateur ou d'une collaboratrice dans le cadre
+de la législation sur le personnel, sur proposition de l'institut compétent, de la faculté compétente ou d'une
+autre unité administrative compétente. [Teneur du 18. 5. 2005]
+Art. 8
+Gestion du personnel
+1 Les collaborateurs et collaboratrices assumant une fonction dirigeante sont responsables de la
+
+sélection, de la direction, de l'encadrement et du développement de leurs subordonnés.
+2 La direction de l'Université développe la capacité à diriger des collaborateurs et collaboratrices
+
+assumant une fonction dirigeante. Elle veille à leur proposer des cours de formation continue et de
+perfectionnement à cet effet.
+3 La direction de l'Université développe la formation continue et le perfectionnement de son personnel, en
+
+collaboration avec les facultés et leurs instituts ainsi que les autres unités administratives.
+2. Corps enseignant
+2.1 Dispositions communes
+Art. 9
+Catégories
+1 Le corps enseignant comprend
+
+a
+
+les professeurs et professeures ordinaires,
+
+b
+
+les professeurs et professeures extraordinaires,
+
+c
+
+les professeurs assistants et professeures assistantes,
+
+d
+
+les enseignants et enseignantes à titre principal,
+
+e
+
+les chargés et chargées de cours,
+
+f
+
+les enseignants et enseignantes invités.
+
+g
+
+les chefs de clinique I et les cheffes de clinique I qui ne sont pas soumis à la législation sur les
+hôpitaux. [Introduite le 4. 7. 2001]
+
+2 Les professeurs et professeures titulaires ainsi que les privat-docents engagés à l'Université
+
+appartiennent à la catégorie des enseignants et enseignantes à titre principal ou à celle des chargés et
+chargées de cours.
+Art. 10
+Lieu d'affectation, déplacement du poste de travail
+1 Les membres du corps enseignant travaillent en principe dans les locaux de l'Université.
+2 Si un membre du corps enseignant accomplit un travail dans un lieu de son choix en dehors de
+
+l'Université, il doit être rapidement atteignable à l'Université.
+3 Si pour des raisons objectives, l'absence pendant la période de cours du semestre dure plus de cinq
+
+jours d'affilée, le doyen ou la doyenne ou le président ou la présidente de la Conférence des unités
+universitaires centrales peut autoriser un déplacement du poste de travail pour dix jours d'affilée au
+maximum. [Teneur du 13. 4. 2005]
+4 Pendant la période de cours du semestre, un poste de travail peut être déplacé au total pour dix jours au
+
+maximum. Pour de justes motifs, le recteur ou la rectrice peut accorder des dérogations. [Teneur du 4. 7.
+2001]
+5 Les absences occasionnées par des cours réglementaires sont réservées. [Ancien alinéa 4]
+
+Art. 11
+Vacances
+Le corps enseignant prend en principe ses vacances en dehors des périodes de cours.
+2.2 Professeurs et professeures ordinaires
+Art. 12
+Conditions d'engagement
+L'engagement comme professeur ou professeure ordinaire requiert
+a
+
+l'habilitation ou une qualification scientifique équivalente,
+
+b
+
+une expérience de l'enseignement et
+
+c
+
+une expérience de la direction, si le poste en question l'exige.
+
+Art. 13
+Tâches
+1 Les professeurs et professeures ordinaires assument des tâches d'enseignement, de recherche et de
+
+promotion de la relève universitaire.
+2 Ils exercent leur mandat de recherche et d'enseignement de manière autonome et sous leur propre
+
+responsabilité.
+3 Ils peuvent fournir des services qui s'inscrivent dans le cadre de la recherche et de l'enseignement. Ils
+
+n'y sont contraints que si un mandat de prestations particulier le prévoit.
+4 En règle générale, ils assument la direction totale ou conjointe d'un institut ou d'une autre unité
+
+administrative.
+5 Ils participent à l'autoadministration de l'Université.
+
+Art. 14
+Nomination
+1 Le Conseil-exécutif nomme les professeurs et professeures ordinaires. La procédure de nomination est
+
+régie par les articles 60 à 71.
+2 Le Conseil-exécutif définit dans l'arrêté de nomination le mandat d'enseignement et de recherche ainsi
+
+que les autres tâches, notamment d'éventuels services dans le cadre d'un mandat de prestations.
+3 La direction de l'Université fixe le traitement initial du professeur ou de la professeure ordinaire d'entente
+
+avec la Direction de l'instruction publique.
+4 Elle peut accorder à un professeur ou une professeure ordinaire une indemnité de déménagement
+
+appropriée lors de sa nomination.
+Art. 15
+Participation au financement du rachat à la caisse de pension
+1. Principe
+1 Lors de la nomination à un professorat ordinaire, la direction de l'Université peut aider la personne
+
+nommée à financer la somme de rachat qu'elle doit verser à la Caisse de pension bernoise, à condition
+que déduction faite des prestations de départ d'autres institutions de prévoyance, cette somme soit
+supérieure à 40 pour cent du traitement annuel initial (13e mois inclus, allocations sociales exclues).
+2 La participation est limitée à 5/9 de la somme de rachat et s'élève au maximum à 200 000 francs.
+3 Si le professeur ou la professeure ordinaire bénéficie d'une participation, il ou elle prend en tous cas à
+
+sa charge une somme de rachat correspondant à 40 pour cent de son traitement initial.
+Art. 16
+2. Octroi d'une participation sous forme de prêt
+1 La participation au financement du rachat à la Caisse de pension bernoise est octroyée sous forme de
+
+prêt sans intérêt de l'Université.
+2 L'octroi de ce prêt est régi par un contrat passé entre l'Université, représentée par sa direction, et le ou
+
+la bénéficiaire.
+3 Le prêt doit être remboursé si l'engagement est résilié avant que la limite d'âge soit atteinte. La somme à
+
+rembourser est réduite de cinq pour cent du prêt total par année de service accomplie.
+4 Si le ou la bénéficiaire atteint la limite d'âge, décède ou devient invalide, le prêt est transformé en
+
+contribution non remboursable.
+Art. 17
+Délai et terme de résiliation, limite d'âge
+1 Le professeur ou la professeure ordinaire ainsi que le Conseil-exécutif peuvent résilier l'engagement
+
+pour la fin d'un semestre, moyennant un préavis de six mois.
+2 Le Conseil-exécutif peut, pour de justes motifs, accorder un délai de préavis plus court ou un autre
+
+terme de résiliation à un professeur ou une professeure ordinaire.
+3 Les professeurs et professeures ordinaires prennent leur retraite au plus tard à la fin du semestre au
+
+cours duquel ils atteignent l'âge de 65 ans.
+4 Le Conseil-exécutif peut, pour des raisons objectives, autoriser un professeur ou une professeure
+
+ordinaire à prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l'âge de 65 ans.
+Art. 18
+Indemnités de fonction
+1 Le recteur ou la rectrice perçoit une indemnité de fonction de 40 000 francs par an. Un vice-recteur ou
+
+une vice-rectrice perçoit une indemnité de fonction de 25 000 francs par an au maximum, proportionnelle à
+son degré d'occupation. [Teneur du 4. 7. 2001]
+2 Les doyens et les doyennes des grandes facultés perçoivent une indemnité de fonction de 8000 francs
+
+par an, ceux et celles des autres facultés ainsi que les présidents et présidentes de la Conférence des
+unités universitaires centrales une indemnité de 4000 francs par an. [Teneur du 13. 4. 2005]
+
+2.3 Professeurs et professeures extraordinaires
+Art. 19
+Conditions d'engagement
+L'engagement comme professeur ou professeure extraordinaire requiert
+a
+
+l'habilitation ou une qualification scientifique équivalente et
+
+b
+
+une expérience de l'enseignement.
+
+Art. 20
+Tâches
+1 Les professeurs et professeures extraordinaires assument des tâches d'enseignement, de recherche et
+
+de promotion de la relève universitaire.
+2 Ils peuvent fournir des services qui s'inscrivent dans le cadre de la recherche et de l'enseignement. Ils
+
+n'y sont contraints que si un mandat de prestations particulier le prévoit.
+3 Ils exercent leurs activités au sein d'un institut ou d'une autre unité administrative.
+4 Ils assument leur mandat de recherche et d'enseignement de manière autonome et sous leur propre
+
+responsabilité.
+5 Ils participent à l'autoadministration de l'Université dans le cadre des règlements des unités
+
+administratives compétentes.
+Art. 21
+Nomination
+1 La direction de l'Université nomme les professeurs et professeures extraordinaires. La procédure de
+
+nomination est régie par les articles 60 à 71.
+2 Elle définit dans la décision de nomination le mandat d'enseignement et de recherche ainsi que les
+
+autres tâches, notamment d'éventuels services dans le cadre d'un mandat de prestations.
+3 Elle peut accorder à un professeur ou une professeure extraordinaire une indemnité de déménagement
+
+appropriée lors de sa nomination.
+Art. 22
+Terme de résiliation, limite d'âge
+1 Le professeur ou la professeure extraordinaire ainsi que la direction de l'Université peuvent résilier
+
+l'engagement pour la fin d'un semestre moyennant un préavis de six mois. [Teneur du 4. 7. 2001]
+2 La direction de l'Université peut, pour de justes motifs, accorder un autre terme de résiliation ou un délai
+
+de résiliation plus court à un professeur ou à une professeure extraordinaire. [Teneur du 4. 7. 2001]
+3 Les professeurs et professeures extraordinaires prennent leur retraite au plus tard à la fin du semestre
+
+au cours duquel ils atteignent l'âge de 65 ans.
+4 La direction de l'Université peut, pour des raisons objectives, autoriser un professeur ou une
+
+professeure extraordinaire à prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l'âge de
+65 ans.
+2.4 Professeurs assistants et professeures assistantes
+Art. 23
+Objectif
+L'occupation d'une charge de professeur assistant ou professeure assistante a pour objet l'acquisition des
+qualifications requises pour la nomination à un professorat ordinaire ou extraordinaire.
+Art. 23a [Introduit le 27. 8. 2003]
+Charge de professorat assistant selon un système de titularisation conditionnelle
+1 Dans la perspective de l’attribution d’une charge précise de professorat ordinaire ou extraordinaire, des
+
+charges de professeur assistant ou de professeure assistante selon un système de titularisation
+conditionnelle peuvent être créées pour des candidats ou des candidates à la relève remarquablement
+
+qualifiés.
+2 La création d’une charge de professeur assistant ou de professeure assistante selon un système de
+
+titularisation conditionnelle ressortit à la direction de l’Université, sur demande de la faculté concernée.
+3 La faculté accompagne sa demande d’un rapport structurel, conformément à l’article 60. La décision
+
+structurelle selon les articles 61 et 62 est alors avancée de cinq années au plus.
+4 Pour les charges de professeur assistant ou de professeure assistante selon un système de
+
+titularisation conditionnelle qui concernent l’Université dans son ensemble, la demande doit être présentée
+par la commission permanente dépendant de l’unité concernée.
+Art. 24
+Conditions d'engagement
+L'engagement comme professeur assistant ou professeure assistante requiert
+a
+
+l'habilitation, une qualification scientifique équivalente ou un projet d'habilitation et
+
+b
+
+un séjour d'au moins un an dans une autre université, de préférence étrangère, ou une activité
+professionnelle de plusieurs années à un haut niveau de compétences.
+
+Art. 25
+Mise au concours
+1 Une charge vacante de professeur assistant ou de professeure assistante doit être mise au concours
+
+par la faculté ou une autre unité administrative équivalente. [Teneur du 27. 8. 2003]
+2 Une charge de professeur assistant ou de professeure assistante selon un système de titularisation
+
+conditionnelle doit être mise au concours par le recteur ou la rectrice une fois qu’il a été décidé si une
+charge de professorat ordinaire ou extraordinaire doit être repourvue en l’état ou modifiée, ou si une telle
+charge doit être créée. [Introduit le 27. 8. 2003]
+Art. 26
+Tâches
+1 Les professeurs assistants et professeures assistantes se consacrent principalement à la recherche et à
+
+l'enseignement.
+2 Ils ont le droit et le devoir de consacrer la moitié de leur temps de travail à des travaux de recherche
+
+personnels.
+3 Ils accomplissent leurs tâches au sein d'un institut ou d'une autre unité administrative.
+4 Ils assument leur mandat de recherche et d'enseignement de manière autonome et sous leur propre
+
+responsabilité.
+Art. 26a [Introduit le 27. 8. 2003]
+Evaluation des professeurs assistants et des professeures assistantes engagés selon un système de
+titularisation conditionnelle
+1 Le travail fourni par les professeurs assistants et les professeures assistantes engagés selon un
+
+système de titularisation conditionnelle est régulièrement soumis à une évaluation par un comité d’experts
+désigné par la faculté.
+2 Une fois par an, les facultés soumettent à la direction de l’Université un rapport sur l’évolution des
+
+prestations fournies par les professeurs assistants et les professeures assistantes engagés selon un
+système de titularisation conditionnelle.
+3 Si un professeur assistant ou une professeure assistante engagée selon un système de titularisation
+
+conditionnelle n’obtient pas les résultats attendus de lui ou d’elle en ne progressant pas suffisamment sur
+le plan scientifique, la direction de l’Université transforme son engagement en un engagement sans
+système de titularisation conditionnelle ou le résilie.
+4 Pour les charges de professeur assistant ou de professeure assistante concernant l’Université dans son
+
+ensemble, la commission permanente dépendant de l’unité concernée est chargée de l’institution d’un
+comité d’experts et de la rédaction des rapports.
+5 La direction de l’Université fixe les modalités de la procédure d’évaluation. Elle détermine notamment
+
+les conditions dans lesquelles l’engagement d’un professeur assistant ou d’une professeure assistante
+selon un système de titularisation conditionnelle doit être transformé en un engagement hors système ou
+
+quand il y a lieu de licencier le professeur assistant ou la professeure assistante.
+Art. 27 [Teneur du 27. 8. 2003]
+Nomination
+1 Pour préparer la nomination de professeurs assistants et de professeures assistantes selon un système
+
+de titularisation conditionnelle, la faculté concernée constitue une commission de nomination. Les articles
+64 et 65 sont applicables par analogie.
+2 La direction de l’Université détermine la procédure à adopter pour la préparation de la nomination des
+
+autres professeurs assistants et professeures assistantes.
+3 La commission permanente dépendant de l’unité concernée est compétente pour instituer la
+
+commission de nomination chargée de préparer la nomination des professeurs assistants et des
+professeures assistantes selon un système de titularisation conditionnelle s’il s’agit d’une charge qui
+concerne l’Université dans son ensemble.
+4 La direction de l’Université définit le mandat de recherche et d’enseignement des professeurs assistants
+
+ou des professeures assistantes lors de leur nomination. [Teneur du 28. 6. 2006]
+Art. 28
+Durée de l'engagement
+1 Les professeurs assistants et professeures assistantes, quel que soit leur degré d'occupation, sont
+
+engagés pour une durée maximale de quatre ans.
+2 Si les circonstances le justifient, l'engagement peut être prolongé de deux ans au plus après la
+
+réalisation d'une évaluation par la faculté ou une autre unité administrative équivalente.
+3 Les congés non payés ne sont pas comptabilisés dans les années de service.
+
+Art. 29
+Délai et terme de résiliation
+1 Le professeur assistant ou la professeure assistante ainsi que la direction de l'Université peuvent résilier
+
+l'engagement pour la fin d'un mois, moyennant les délais de préavis suivants:
+a
+
+lorsque l'engagement a duré un an au plus: un mois;
+
+b
+
+lorsque l'engagement a duré entre un et trois ans: deux mois;
+
+c
+
+lorsque l'engagement a duré plus de trois ans: trois mois.
+
+2 Le calcul de la durée de l'engagement se fonde sur le nombre total d'années de service ininterrompu
+
+dans l'unité administrative concernée.
+3 La direction de l'Université peut, pour de justes motifs, accorder un délai de préavis plus court au
+
+professeur assistant ou à la professeure assistante.
+2.5 Enseignants et enseignantes à titre principal
+Art. 30 [Teneur du 13. 4. 2005]
+Conditions d'engagement
+L'engagement comme enseignant ou enseignante à titre principal requiert une habilitation ou un doctorat.
+Art. 31
+Tâches
+1 Les enseignants et enseignantes à titre principal accomplissent leurs tâches dans les domaines de
+
+l'enseignement, de la recherche ou des services au sein de leur institut ou d'une autre unité administrative.
+2 Ils assument leur mandat d'enseignement et de recherche de manière autonome et sous leur propre
+
+responsabilité.
+Art. 32
+Nomination
+1 Les enseignants et enseignantes à titre principal sont engagés à plein temps ou à temps partiel à
+
+l'Université.
+
+2 La direction de l'Université définit dans la décision de nomination le mandat d'enseignement et de
+
+recherche d'un enseignant ou d'une enseignante à titre principal, ainsi que d'autres tâches éventuelles.
+[Teneur du 13. 4. 2005]
+
+Art. 33
+Terme de résiliation, limite d'âge
+1 L'enseignant ou l'enseignante à titre principal ainsi que la direction de l'Université peuvent résilier
+
+l'engagement pour la fin d'un semestre.
+2 La direction de l'Université peut, pour de justes motifs, accorder un autre terme à un enseignant ou à
+
+une enseignante à titre principal.
+3 Les enseignants et enseignantes à titre principal prennent leur retraite au plus tard à la fin du semestre
+
+au cours duquel ils atteignent l'âge de 65 ans.
+4 La direction de l'Université peut, pour des raisons objectives, autoriser un enseignant ou une
+
+enseignante à titre principal à prendre sa retraite à la fin du mois au cours duquel il ou elle atteint l'âge de
+65 ans.
+2.5a Chefs de clinique I et cheffes de clinique I [Introduit le 4. 7. 2001]
+Art. 33a [Introduit le 4. 7. 2001]
+Les chefs de clinique I et les cheffes de clinique I qui ne sont pas soumis à la législation sur les hôpitaux
+sont en principe soumis aux mêmes dispositions que les enseignants et les enseignantes à titre principal.
+2.6 Chargés et chargées de cours
+Art. 34
+Mandat d'enseignement
+1 Les chargés et chargées de cours ont un mandat d'enseignement à l'Université à titre accessoire.
+2 Un mandat d'enseignement est attribué pour un semestre ou une année universitaire.
+3 Un mandat d'enseignement à durée indéterminée peut être attribué si les circonstances le justifient.
+
+Art. 35
+Engagement
+1 La décision d'engagement des chargés et chargées de cours peut prévoir des dispositions dérogeant à
+
+la législation sur le personnel en matière de termes, de délais et de motifs de résiliation, d'activités
+annexes, de vacances, de congés, de versement du traitement en cas de maladie ou d'accident et de
+congé de maternité payé.
+2 Les droits minimaux prescrits impérativement par le Code des obligations sont garantis.
+
+Art. 36
+Rémunération
+1 Les chargés et chargées de cours investis d'un mandat d'enseignement payé sont rémunérés par heure
+
+hebdomadaire annuelle, heure individuelle ou bloc de cours. Ils ne perçoivent ni allocation sociale ni 13e
+mois.
+2 La direction de l'Université fixe les tarifs de rémunération par voie de règlement.
+
+Art. 37
+Chargés et chargées de cours enseignant principalement en milieu scolaire
+D'entente avec la Direction de l'instruction publique, la direction de l'Université peut octroyer un congé
+payé à des chargés et chargées de cours enseignant principalement en milieu scolaire et qui présentent
+une demande de congé de perfectionnement à la Direction de l'instruction publique conformément aux
+dispositions sur le perfectionnement du personnel enseignant.
+Art. 38
+Mandat de droit privé
+Un mandat d'enseignement à durée limitée peut être attribué par mandat de droit privé.
+
+2.7 Enseignants et enseignantes invités
+Art. 39
+Définition
+Les enseignants et enseignantes invités sont des enseignants et des enseignantes d'autres universités,
+notamment étrangères, qui exercent provisoirement une activité à l'Université de Berne.
+Art. 40
+Engagement, rémunération
+1 La décision d'engagement des enseignants et enseignantes invités peut prévoir des dispositions
+
+dérogeant à la législation sur le personnel en matière de termes, de délais et de motifs de résiliation,
+d'activités annexes, de vacances, de congés, de versement du traitement en cas de maladie ou d'accident
+et de congé de maternité payé.
+2 Les droits minimaux prescrits impérativement par le Code des obligations sont garantis.
+3 Durant leur séjour, les enseignants et enseignantes invités rémunérés pour leur activité sont affectés à
+
+une classe de traitement, se voient attribuer une charge d'enseignement rétribuée ou perçoivent un
+montant forfaitaire.
+3. Assistants et assistantes
+3.1 Dispositions communes
+Art. 41
+Catégories
+Les assistants et les assistantes se répartissent en
+a
+
+maîtres assistants et maîtres assistantes,
+
+b
+
+chefs de clinique II et cheffes de clinique II non soumis à la législation sur les hôpitaux, [Teneur
+du 4. 7. 2001]
+
+c
+
+assistants et assistantes scientifiques, [Ancienne lettre b]
+
+d
+
+médecins assistants et médecins assistantes non soumis à la législation sur les hôpitaux,
+[Teneur du 4. 7. 2001]
+
+e
+
+assistants et assistantes auxiliaires. [Ancienne lettre c]
+
+Art. 42
+Délai et terme de résiliation
+1 L'assistant ou l'assistante ainsi que la direction de l'Université peuvent résilier l'engagement pour la fin
+
+d'un mois, moyennant les délais de préavis suivants:
+a
+
+lorsque l'engagement a duré un an au plus: un mois;
+
+b
+
+lorsque l'engagement a duré entre un et trois ans: deux mois;
+
+c
+
+lorsque l'engagement a duré plus de trois ans: trois mois.
+
+2 Le calcul de la durée de l'engagement se fonde sur le nombre total d'années de service ininterrompu
+
+dans l'unité administrative concernée.
+3 La direction de l'Université peut, pour de justes motifs, accorder un délai de préavis plus court à
+
+l'assistant ou l'assistante.
+3.2 Maîtres assistants et maîtres assistantes, chefs de clinique II et cheffes de clinique II,
+assistants scientifiques et assistantes scientifiques, médecins assistants et médecins assistantes
+[Teneur du 4 7. 2001]
+
+Art. 43
+Objectif
+L'assistanat a pour objet l'acquisition de qualifications scientifiques complémentaires et d'une expérience
+professionnelle.
+
+Art. 44
+Conditions d'engagement
+1 L'engagement comme maître assistant ou maître assistante requiert un doctorat.
+2 L'engagement comme chef de clinique II ou cheffe de clinique II requiert un diplôme fédéral en
+
+médecine, un diplôme d'une faculté ou un titre équivalent sanctionnant des études à l'étranger et, en règle
+générale, un titre de spécialiste en médecine. [Teneur du 4. 7. 2001]
+3 L’engagement comme assistant ou assistante scientifique requiert une licence, un master délivré par
+
+une haute école universitaire suisse, un diplôme universitaire ou un examen d’Etat équivalents. [Teneur du
+28. 6. 2006]
+4 L'engagement comme médecin assistant ou médecin assistante requiert un diplôme fédéral en
+
+médecine, un diplôme d'une faculté ou un titre équivalent sanctionnant des études à l'étranger. [Introduit le
+4. 7. 2001]
+
+Art. 45
+Tâches
+1 Les assistants et les assistantes au sens de l'article 41, lettres a à d participent aux tâches
+
+d'enseignement et de recherche et le cas échéant aux services de leur institut ou d'une autre unité
+administrative. [Teneur du 4. 7. 2001]
+2 Ils poursuivent simultanément leurs propres travaux scientifiques, notamment la thèse ou l'habilitation.
+3 Ils ont le droit de consacrer un tiers de leur temps de travail à leurs propres travaux scientifiques,
+
+notamment la thèse ou l'habilitation, ainsi qu'à des activités de perfectionnement et de formation continue.
+Art. 46
+Durée de l'engagement
+1 Les assistants et les assistantes au sens de l'article 41, lettres a à d, quel que soit leur degré
+
+d'occupation, sont engagés pour une durée maximale de six ans. [Teneur du 4. 7. 2001]
+2 La durée de l'engagement en tant qu'assistant scientifique ou assistante scientifique, maître assistant ou
+
+maître assistante, chef ou cheffe de clinique II, médecin assistant ou médecin assistante, ne peut
+dépasser dix ans au total. [Teneur du 4. 7. 2001]
+3 Dans des cas exceptionnels justifiés, la direction de l'Université peut prolonger une seule fois la durée
+
+de l'engagement pour une période limitée. [Teneur du 4. 7. 2001]
+4 Les chefs de clinique II et les cheffes de cliniques II peuvent être engagés pour une durée indéterminée,
+
+pour autant que leur tâche consiste principalement à fournir des services. [Teneur du 4. 7. 2001]
+5 Les congés non payés ne sont pas comptabilisés dans les années de service. [Ancien alinéa 3]
+
+3.3 Assistants et assistantes auxiliaires
+Art. 47
+Conditions d'engagement
+1 L’engagement comme assistant ou assistante auxiliaire requiert l’immatriculation en tant qu’étudiant ou
+
+étudiante à l’Université de Berne. Une dérogation pour de justes motifs peut être accordée aux étudiants
+et aux étudiantes qui sont immatriculés dans une autre haute école. [Teneur du 28. 6. 2006]
+2 L’engagement comme assistant ou assistante auxiliaire après l’obtention de la licence ou du master
+
+requiert [Teneur du 28. 6. 2006]
+a
+
+l'immatriculation en tant que candidat ou candidate au doctorat et
+
+b
+
+la préparation exclusive du doctorat.
+
+Art. 48
+Durée de l'engagement
+1 Les assistants et les assistantes auxiliaires, quel que soit leur degré d'occupation, sont engagés pour
+
+une durée maximale de quatre ans.
+2 Les congés non payés ne sont pas comptabilisés dans les années de service.
+
+4. Personnel universitaire rétribué par des contributions de tiers
+Art. 49
+Engagement
+1 Les membres du personnel universitaire dont le traitement est financé par des contributions de tiers sont
+
+engagés par contrat de droit public.
+2 Les parties contractantes sont l'Université, représentée par sa direction, et le collaborateur ou la
+
+collaboratrice.
+Art. 50
+Traitement
+1 Pour les collaborateurs et collaboratrices dont le traitement est financé par le Fonds national suisse de
+
+la recherche scientifique, la direction de l'Université fixe par voie de règlement, après avoir consulté ce
+dernier, une grille salariale particulière.
+2 Elle peut également prévoir l'application de cette grille salariale à d'autres collaborateurs et
+
+collaboratrices dont le traitement est financé par des contributions de tiers et possédant des qualifications
+et un statut comparables.
+3 Si les circonstances le justifient, elle peut fixer un traitement forfaitaire unique.
+4 Le versement du traitement en cas de maladie, d'accident et de maternité ainsi que pendant le service
+
+militaire, le service civil ou le service dans la protection civile est régi par la législation sur le personnel.
+Art. 51
+Prévoyance professionnelle
+1 La direction de l'Université peut, pour des raisons objectives, dispenser un collaborateur ou une
+
+collaboratrice dont le traitement est financé par des contributions de tiers d'adhérer à la Caisse de pension
+bernoise.
+2 En cas de dispense, la prévoyance professionnelle est conforme au minimum exigé par la loi fédérale du
+
+25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) [RS 831.40]. Elle
+est confiée à une institution de prévoyance reconnue par la LPP.
+3 Les médecins dont le traitement est financé par des contributions de tiers peuvent s'assurer auprès de
+
+l'Association suisse des médecins-assistants et chefs de clinique.
+Art. 52
+Résiliation de l'engagement
+1 Le collaborateur ou la collaboratrice dont le traitement est financé par des contributions de tiers ainsi
+
+que la direction de l'Université peuvent résilier l'engagement pour la fin d'un mois, moyennant les délais de
+préavis suivants:
+a
+
+lorsque l'engagement a duré un an au plus: un mois;
+
+b
+
+lorsque l'engagement a duré entre un et trois ans: deux mois;
+
+c
+
+lorsque l'engagement a duré plus de trois ans: trois mois.
+
+2 Le calcul de la durée de l'engagement se fonde sur le nombre total d'années de service ininterrompu
+
+dans l'unité administrative concernée.
+3 La direction de l'Université peut, pour de justes motifs, accorder un délai de préavis plus court au
+
+collaborateur ou à la collaboratrice.
+4 Pour résilier l'engagement, elle doit faire valoir des motifs pertinents. Le motif est considéré comme
+
+pertinent, s'il s'agit notamment de l'épuisement des contributions de tiers.
+IIa. Services permanents [Introduit le 4. 7. 2001]
+Art. 52a [Introduit le 4. 7. 2001]
+Définition
+1 Par services permanents, il faut entendre les activités obligatoires comprises dans le mandat de
+
+prestations de certaines unités administratives, à exercer sur mandat de tiers et axées sur un résultat.
+
+2 Les unités administratives suivantes fournissent des services permanents:
+
+a
+
+Institut de pharmacologie clinique,
+
+b
+
+Institut d'hygiène et de microbiologie médicale,
+
+c
+
+Institut de pathologie,
+
+d
+
+Institut de médecine légale,
+
+e
+
+Cliniques de médecine dentaire,
+
+f
+
+Département de médecine vétérinaire clinique,
+
+g
+
+Institut de parasitologie,
+
+h
+
+Institut de pathologie animale,
+
+i
+
+... [Abrogée le 28. 6. 2006]
+
+k
+
+Institut de bactériologie vétérinaire,
+
+l
+
+Institut de virologie vétérinaire.
+
+3 Le genre et le volume des services sont fixés dans le mandat de prestations assigné à l'unité
+
+administrative en vertu de la convention de prestations passée entre le canton et l'Université.
+Art. 52b [Introduit le 4. 7. 2001]
+Recettes
+1 Au moins 75 pour cent des recettes totales des services permanents sont comptabilisées dans le
+
+compte d'Etat sous les comptes de recettes ordinaires de l'Université et au plus 25 pour cent sont gérées
+comme des contributions de tiers par l'Université dans le cadre d'un compte particulier et autonome.
+[Teneur du 30. 10. 2002]
+2 En cas d'intérêt important pour l'enseignement ou pour la recherche, il peut être dérogé aux principes de
+
+la couverture totale des coûts et de l'alignement sur les prix du marché pour la rémunération de services
+permanents.
+3 La direction de l'Université édicte les dispositions régissant la comptabilité, la facturation et les
+
+conditions de paiement.
+Art. 52c [Introduit le 4. 7. 2001]
+Part des recettes revenant à l'unité administrative
+1 Une part des recettes provenant des services peut être mise à la disposition de l'unité administrative.
+
+Cette part est fixée dans le mandat de prestations et considérée comme une contribution de tiers.
+2 Cette part correspond au plus à la somme globale de l'excédent dépassant le degré de couverture des
+
+coûts fixé dans le mandat de prestations.
+3 Elle doit être utilisée exclusivement dans le cadre du mandat de prestations de l'unité administrative et
+
+pour la rémunération de prestations.
+Art. 52c [Introduit le 4. 7. 2001]
+Part des recettes revenant à l'unité administrative
+1 Le mandat de prestations des unités administratives qui fournissent des services permanents fixe le
+
+niveau de marge contributive par rapport auquel il faut viser un excédent. [Teneur du 30. 10. 2002]
+2 La direction de l'Université peut fixer dans le cadre de l'article 52b, alinéa 1 une part mise à la
+
+disposition de l'unité administrative qui fournit le service permanent et qu'elle pourra gérer de manière
+autonome. [Teneur du 30. 10. 2002]
+3 Elle doit être utilisée exclusivement dans le cadre du mandat de prestations de l'unité administrative et
+
+pour la rémunération de prestations.
+Art. 52d [Introduit le 4. 7. 2001]
+Rémunération des prestations
+1 Aux conditions fixées dans le décret du 19 novembre 1997 sur les principes régissant la rémunération et
+
+d'autres prestations allouées au personnel universitaire (DUni) [RSB 436.111], la part des recettes des
+services attribuée à l'unité administrative peut être utilisée pour la rémunération de prestations
+
+personnelles.
+2 Les contributions de l'employeur aux assurances sociales vont à la charge de la part des recettes
+
+revenant à l'unité administrative.
+3 La faculté peut renoncer à la rémunération de prestations personnelles des collaborateurs et des
+
+collaboratrices de ses unités administratives.
+III. Activités annexes ressortissant à la spécialité
+Art. 53
+Droit applicable
+1 La présente ordonnance réglemente les activités annexes du corps enseignant ainsi que des assistants
+
+et des assistantes ressortissant à leur spécialité.
+2 Les autres activités annexes du corps enseignant ainsi que des assistants et des assistantes, celles des
+
+autres collaborateurs et collaboratrices ainsi que l'exercice d'une charge publique sont régis par la
+législation sur le personnel.
+3 L'activité médicale privée exercée par les professeurs et professeures ordinaires dans les hôpitaux
+
+universitaires est régie par les dispositions de la législation sur les hôpitaux.
+Art. 54
+Définition
+1 Sont considérées comme annexes au sens de la présente ordonnance des activités
+
+a
+
+qui ne sont pas directement liées à l'accomplissement du mandat d'enseignement ou de
+recherche ou d'un éventuel mandat de prestations de services et
+
+b
+
+que la personne accomplit en grande partie personnellement.
+
+2 Il peut notamment s'agir
+
+a
+
+de mandats d'enseignement dans le domaine de la formation, du perfectionnement ou de la
+formation continue dans d'autres hautes écoles ou institutions,
+
+b
+
+de services tels que des activités de conseil, des mandats d'administrateur ou d'administratrice
+ou des arbitrages.
+
+Art. 55
+Autorisation
+1 Les activités annexes suivantes sont autorisées de manière générale:
+
+a
+
+les mandats d'enseignement dans d'autres universités ou hautes écoles spécialisées suisses,
+s'ils comprennent deux leçons au maximum par semaine, ou quatre leçons au maximum par
+semaine pour la durée d'une année universitaire au plus; [Teneur du 4. 7. 2001]
+
+b
+
+les mandats d'enseignement dans d'autres écoles suisses, s'ils comprennent deux leçons au
+maximum par semaine;
+
+c
+
+les activités d'expert ou d'experte lors d'examens cantonaux ou fédéraux;
+
+d
+
+les charges d'enseignement occasionnelles dans le domaine du perfectionnement et de la
+formation continue en dehors de l'Université;
+
+e
+
+les prestations de services fournies occasionnellement.
+
+2 Les autres activités annexes exercées par des professeurs et professeures ordinaires, notamment les
+
+mandats permanents dans le domaine du conseil ou du perfectionnement et de la formation continue ainsi
+que les mandats d'administrateur ou d'administratrice requièrent l'autorisation de la Direction de
+l'instruction publique. Celles des autres membres du corps enseignant ainsi que des assistants et
+assistantes requièrent l'autorisation de la direction de l'Université.
+3 Les membres du corps enseignant ainsi que les assistants et assistantes exerçant à temps partiel n'ont
+
+besoin d'une autorisation que si la durée totale des activités annexes et de l'activité ordinaire dépassent le
+temps de travail normal.
+Art. 56
+
+Conditions et étendue de l'activité
+1 Les activités annexes du personnel ne doivent pas nuire à l'exercice de ses fonctions ni entraver le
+
+fonctionnement de l'Université.
+2 L'animation des cours d'un enseignant ou d'une enseignante exerçant une activité annexe ne peut en
+
+principe pas être confiée à un remplaçant ou une remplaçante.
+3 Si l'activité annexe mobilise durablement et substantiellement la personne intéressée, il y a lieu en
+
+principe de réduire en conséquence son degré d'occupation.
+Art. 57
+Déclaration personnelle
+1 Les professeurs et professeures ordinaires et extraordinaires sont tenus de déclarer personnellement
+
+chaque année à la Direction de l'instruction publique leurs activités annexes par l'intermédiaire du recteur
+ou de la rectrice.
+2 Ils indiquent sur un formulaire les activités annexes exercées au cours de l'année concernée, le temps
+
+qui y a été consacré, les revenus qui en ont découlé ainsi que l'infrastructure utilisée.
+3 Il en va de même pour les autres membres du corps enseignant ainsi que pour les assistants et les
+
+assistantes, dans la mesure où ceux-ci ont exercé des activités annexes au cours de l'année concernée.
+4 Les professeurs et professeures ordinaires et extraordinaires veillent à ce que les autres membres du
+
+corps enseignant ainsi que les assistants et assistantes de leur institut ou d'une autre unité administrative
+remplissent le formulaire, si ces derniers ont exercé des activités annexes au cours de l'année concernée.
+5 Il n'est pas nécessaire de déclarer les activités annexes si les revenus qui en découlent sont intégrés
+
+aux contributions de tiers.
+Art. 58
+Indemnité pour l'utilisation de l'infrastructure
+1 Si l'infrastructure de l'Université est utilisée pour l'accomplissement d'activités annexes, il y a lieu de
+
+verser une indemnité couvrant les coûts.
+2 Il y a utilisation de l'infrastructure de l'Université notamment lorsque
+
+a
+
+des membres du personnel universitaire collaborent à des activités annexes ou effectuent des
+travaux supplémentaires découlant de ces activités;
+
+b
+
+des appareils ou du matériel sont utilisés ou que
+
+c
+
+des locaux de l'Université sont occupés.
+
+3 Si l'exercice d'une activité annexe nécessite une utilisation de l'infrastructure de longue durée,
+
+l'indemnité doit être fixée dans un contrat conclu entre l'Université, représentée par sa direction, et
+l'enseignant ou l'enseignante concernée ou l'assistant ou l'assistante concernée.
+4 L'indemnité peut être fixée forfaitairement sur la base de valeurs indicatives déterminées par la direction
+
+de l'Université.
+5 Il n'y a pas d'indemnité à verser si les revenus découlant des activités annexes sont intégrés aux
+
+contributions de tiers.
+Art. 59
+Assurance
+Il incombe à l'enseignant ou l'enseignante et à l'assistant ou l'assistante de s'assurer contre les risques
+encourus lors d'une activité annexe.
+IV. Procédure de nomination des professeurs et professeures ordinaires et extraordinaires
+1. Vacance ou création d'une charge de professorat ordinaire ou extraordinaire
+Art. 60
+Rapport structurel
+1 Si une charge de professorat ordinaire ou extraordinaire devient vacante ou doit être créée, la faculté
+
+concernée élabore un rapport structurel à l’intention de la direction de l’Université. S’il s’agit d’une charge
+de professorat assortie d’un mandat de prestations médicales auprès d’une des unités administratives
+
+énumérées à l’annexe 2, la commission structurelle compte au moins un représentant ou une
+représentante de la direction de l’hôpital ou du service concerné, siégeant avec le droit de vote. [Teneur du
+1. 9. 2004]
+2 Si une charge de professorat devient vacante, il y a lieu en particulier de montrer si cette dernière doit
+
+être repourvue en l'état, modifiée, notamment si le mandat d'enseignement et de recherche doit être
+redéfini, ou si elle doit être supprimée et pour quelles raisons. Si une charge de professorat est créée, il
+faut en particulier indiquer ce qui justifie cette création et les moyens requis à cet effet.
+3 Le rapport structurel est élaboré sur la base des objectifs et des directives du Conseil-exécutif ainsi que
+
+de la convention de prestations. S'il s'avère qu'il existe de justes motifs de déroger aux objectifs et aux
+directives du Conseil-exécutif ainsi qu'à la convention de prestations, ceux-ci doivent être exposés.
+4 Pour les charges de professorat concernant l'Université dans son ensemble, l'élaboration du rapport
+
+structurel est confiée à la commission permanente dépendant de l'unité concernée.
+Art. 61
+Décision structurelle
+1. Charge de professorat ordinaire
+1 La direction de l’Université examine le rapport structurel. Elle décide de repourvoir la charge de
+
+professorat ordinaire en l’état et en informe la Direction de l’instruction publique. S’il s’agit d’une charge de
+professorat ordinaire assortie d’un mandat de prestations médicales auprès d’une des unités
+administratives énumérées à l’annexe 2, la Direction de la santé publique et de la prévoyance sociale est
+informée aussi. [Teneur du 1. 9. 2004]
+2 Elle présente à la Direction de l'instruction publique une demande de modification, de suppression ou de
+
+création d'une charge de professorat ordinaire.
+3 La Direction de l'instruction publique examine la demande et présente à son tour au Conseil-exécutif
+
+une proposition de modification, de suppression ou de création de charge de professorat ordinaire. S’il
+s’agit d’une charge de professorat ordinaire assortie d’un mandat de prestations médicales auprès des
+unités administratives énumérées à l’annexe 2, une proposition conjointe avec la Direction de la santé
+publique et de la prévoyance sociale est présentée. [Teneur du 1. 9. 2004]
+Art. 62
+2. Charge de professorat extraordinaire
+La direction de l'Université examine le rapport structurel et décide de repourvoir en l'état, de modifier, de
+supprimer ou de créer une charge de professorat extraordinaire.
+2. Attribution d'une charge de professorat ordinaire ou extraordinaire
+Art. 63
+Mise au concours
+1 Après qu’il a été décidé de repourvoir en l’état, de modifier ou de créer une charge de professorat
+
+ordinaire ou extraordinaire, le recteur ou la rectrice met le poste au concours. [Teneur du 27. 8. 2003]
+2 La charge n’est pas mise au concours s’il est prévu de nommer un professeur assistant ou une
+
+professeure assistante déjà en fonction selon un système de titularisation conditionnelle. [Introduit le 27. 8.
+2003]
+
+Art. 64
+Préparation de la proposition de nomination
+1 La faculté concernée constitue une commission de nomination pour préparer la proposition de
+
+nomination.
+2 Le règlement d’organisation de la faculté définit la composition des commissions de nomination. Il peut
+
+prévoir qu’elles comprennent des membres ne faisant pas partie de l’Université, notamment des
+spécialistes issus d’autres hautes écoles. Les commissions compétentes pour la nomination à des charges
+de professorat assorties d’un mandat de prestations médicales auprès d’une des organisations énumérées
+à l’annexe 2 comptent deux représentants ou représentantes de l’hôpital ou du service concerné siégeant
+avec le droit de vote, l’un ou l’une des deux faisant partie de la direction de l’hôpital ou du service
+représenté. [Teneur du 1. 9. 2004]
+3 La commission de nomination
+
+a
+
+examine les candidatures reçues du point de vue des exigences formelles et des qualifications
+scientifiques;
+
+b
+
+vérifie que les candidats et candidates sélectionnés ont les aptitudes pédagogiques nécessaires
+en situation;
+
+c
+
+examine, pour les charges de professorat assorties d’un mandat de prestations, la qualification à
+diriger une institution ayant un mandat de prestations; [Teneur du 1. 9. 2004]
+
+d
+
+détermine les autres conditions ainsi que les intentions et les objectifs des candidats et
+candidates dans des entretiens; [Anciennes lettres c et d]
+
+e
+
+prépare la proposition de nomination. [Anciennes lettres c et d]
+
+4 Elle peut également considérer dans la procédure de sélection des personnes qui ne se sont pas
+
+portées candidates.
+5 Pour les charges de professorat concernant l'Université dans son ensemble, la constitution d'une
+
+commission de nomination incombe à la commission permanente dépendant de l'unité concernée.
+Art. 64a [Introduit le 27. 8. 2003]
+Procédure à adopter pour la nomination de professeurs assistants et de professeures assistantes déjà en
+fonction selon un système de titularisation conditionnelle
+1 Pour préparer la proposition de nomination d’un professeur assistant ou d’une professeure assistante
+
+déjà en fonction selon un système de titularisation conditionnelle, le comité d’experts chargé de
+l’évaluation scientifique rédige un rapport final faisant état notamment de l’évolution des qualifications
+scientifiques du candidat ou de la candidate et de ses aptitudes didactiques.
+2 Si un candidat ou une candidate est jugée inapte par le comité d’experts, celui-ci demande à la faculté,
+
+ou à la commission compétente s’il s’agit de charges de professeur assistant ou de professeure assistante
+concernant l’Université dans son ensemble, de mettre au concours le poste et d’engager la procédure de
+nomination selon l’article 64.
+3 La mise au concours du poste et l’engagement de la procédure de nomination doivent être approuvés
+
+par la direction de l’Université.
+Art. 65
+Proposition de nomination
+1 La faculté concernée arrête la proposition de nomination à l'intention de la direction de l'Université.
+2 La proposition de nomination contient en règle générale trois noms. La proposition d’un seul nom est
+
+autorisée lorsqu’il s’agit d’un professeur assistant ou d’une professeure assistante déjà en fonction selon
+le système de titularisation conditionnelle; pour le reste, elle n’est autorisée qu’à titre exceptionnel et que si
+de justes motifs le justifient. [Teneur du 27. 8. 2003]
+3 La proposition de nomination doit être assortie
+
+a
+
+d’un rapport sur la procédure de sélection comprenant aussi les résultats du vote au sein de la
+commission de nomination ou du comité d’experts et de la faculté ainsi que des rapports et du
+rapport final du comité d’experts selon l’article 64a, alinéa 1, si la proposition porte sur la
+nomination d’un professeur assistant ou d’une professeure assistante déjà en fonction selon un
+système de titularisation conditionnelle; [Teneur du 27. 8. 2003]
+
+b
+
+du curriculum vitae et de la liste des publications scientifiques des candidats et candidates ainsi
+que
+
+c
+
+d'au moins deux expertises externes sur les candidats et candidates.
+
+4 Pour les charges de professorat concernant l'Université dans son ensemble, il incombe à la commission
+
+permanente dépendant de l'unité concernée d'arrêter la proposition de nomination.
+Art. 66
+Examen de la proposition de nomination
+1. Charge de professorat ordinaire
+1 La direction de l'Université examine la proposition de nomination à une charge de professorat ordinaire
+
+et propose à la Direction de l'instruction publique l'ouverture de négociations avec un ou une candidate
+déterminée.
+
+2 Après l’approbation de la Direction de l'instruction publique, des négociations sont ouvertes. S’il s’agit
+
+d’une charge de professorat ordinaire assortie d’un mandat de prestations médicales auprès d’une des
+unités administratives énumérées à l’annexe 2, l’approbation de la Direction de la santé publique et de la
+prévoyance sociale est requise en sus. [Teneur du 1. 9. 2004]
+3 Si la Direction de l'instruction publique entend considérer dans la procédure de sélection un candidat ou
+
+une candidate qui n'a pas été proposée, elle donne à l'Université la possibilité de se prononcer.
+Art. 67
+2. Charge de professorat extraordinaire
+La direction de l'Université examine la proposition de nomination à une charge de professorat
+extraordinaire et décide avec quel candidat ou quelle candidate elle va entamer des négociations.
+Art. 68
+Négociations
+1 Le recteur ou la rectrice conduit les négociations avec le candidat ou la candidate.
+2 Les négociations ont lieu en présence du doyen ou de la doyenne de la faculté concernée ou du
+
+président ou de la présidente de la commission permanente dépendant de l'unité concernée, s'il s'agit
+d'une charge de professorat concernant l'Université dans son ensemble.
+3 S’il s’agit d’une charge de professorat ordinaire, le recteur ou la rectrice invite un représentant ou une
+
+représentante de la Direction de l'instruction publique. S’il s’agit d’une charge de professorat ordinaire ou
+extraordinaire assortie d’un mandat de prestations médicales auprès d’une des unités administratives
+énumérées à l’annexe 2, le recteur ou la rectrice invite un représentant ou une représentante de la
+Direction de la santé publique et de la prévoyance sociale. [Teneur du 1. 9. 2004]
+4 Si besoin est, le recteur ou la rectrice associe aux négociations d'autres représentants ou
+
+représentantes, notamment des facultés concernées ou des Directions cantonales.
+5 Les frais de déplacement et d'hébergement des candidats et candidates convoqués leur sont
+
+remboursés.
+Art. 69
+Nomination
+1. Charge de professorat ordinaire
+1 Lorsque les négociations sont terminées et que le candidat ou la candidate a donné son consentement,
+
+la direction de l'Université propose à la Direction de l'instruction publique la nomination du candidat ou de
+la candidate au poste de professeur ou professeure ordinaire.
+2 La Direction de l'instruction publique examine la proposition et propose à son tour au Conseil-exécutif la
+
+nomination d’un professeur ou d’une professeure ordinaire. S’il s’agit d’une charge de professorat
+ordinaire assortie d’un mandat de prestations médicales auprès d’une des unités administratives
+énumérées à l’annexe 2, la Direction de l'instruction publique adresse une proposition conjointe avec la
+Direction de la santé publique et de la prévoyance sociale. [Teneur du 1. 9. 2004]
+Art. 70
+2. Charge de professorat extraordinaire
+Lorsque les négociations sont terminées et que le candidat ou la candidate a donné son consentement, la
+direction de l'Université nomme ce dernier ou cette dernière au poste de professeur ou professeure
+extraordinaire.
+Art. 71
+Information du public
+Après la nomination d'un professeur ou d'une professeure ordinaire ou d'un professeur ou d'une
+professeure extraordinaire, le recteur ou la rectrice en informe le public.
+V. Congés de recherche et de formation
+1. Dispositions communes
+Art. 72
+Principe
+
+1 La direction de l'Université peut, d'entente avec la faculté concernée, accorder un congé à un membre
+
+du corps enseignant qui souhaite se consacrer à une activité de recherche ou de formation.
+2 La faculté coordonne les demandes de congé des membres de son corps enseignant et veille à ce que
+
+les activités d'enseignement et de recherche ainsi que les services et les tâches administratives continuent
+d'être assurés.
+3 S'il s'agit de membres du corps enseignant appartenant à des unités universitaires centrales pratiquant
+
+une activité scientifique, la faculté est remplacée par la commission permanente compétente. [Teneur du
+13. 4. 2005]
+4 S’il s’agit de membres du corps enseignant employés par un hôpital universitaire, la direction de
+
+l’Université entend la direction de l’hôpital concerné. [Introduit le 30. 11. 2005]
+Art. 73
+Demande, rapports
+1 Le membre du corps enseignant doit faire parvenir sa demande de congé à la direction de l'Université
+
+par la voie de service au moins six mois avant le début du congé.
+2 La demande de congé doit être motivée. Elle doit en particulier contenir des indications sur le projet
+
+poursuivi.
+3 Une fois le congé terminé, celui-ci doit faire l'objet d'un rapport présenté à la direction de l'Université.
+
+Cette dernière en transmet une copie à la Direction de l'instruction publique.
+Art. 74
+Réduction du traitement
+Pendant le congé, le traitement mensuel d'un membre du corps enseignant, y compris le 13e mois, est
+réduit de dix pour cent. Les allocations sociales ne sont pas réduites.
+Art. 75
+Remplacement
+1 Le membre du corps enseignant doit, d'entente avec l'institut ou une autre unité administrative et la
+
+faculté, veiller à ce que son remplacement soit assuré.
+2 Les remplacements sont financés par la réduction salariale de dix pour cent et par d'autres fonds de
+
+l'institut ou d'une autre unité administrative ou de la faculté.
+2. Professeurs et professeures ordinaires ou extraordinaires
+Art. 76
+Principe
+1 Un congé peut être accordé à des professeurs et professeures ordinaires ou extraordinaires afin de leur
+
+permettre de se consacrer pleinement à leurs recherches en étant déchargés de toute activité
+d'enseignement.
+2 Un congé de recherche dure en général un semestre.
+
+Art. 77
+Conditions
+1 Les conditions d'octroi d'un congé de recherche sont
+
+a
+
+un degré d'occupation de 50 pour cent au moins,
+
+b
+
+un engagement à durée indéterminée et
+
+c
+
+l'accomplissement de six années de service avant chaque congé.
+
+2 Le congé de recherche n'est pas compté comme temps de travail.
+3 Il est possible de déroger exceptionnellement et pour de justes motifs aux conditions visées au 1er
+
+alinéa.
+Art. 78 [Teneur du 4. 7. 2001]
+
+Ajournement
+1 Si un congé de recherche doit être ajourné pour de justes motifs, la durée d'attente avant le prochain
+
+congé peut être réduite en conséquence.
+2 Si un congé de recherche doit être avancé pour de justes motifs, la durée d'attente avant le prochain
+
+congé est prolongée en conséquence. Un congé peut être avancé d'une année au plus.
+Art. 79
+Dernier congé avant la limite d'âge
+Le dernier congé de recherche doit en principe être commencé au plus tard trois ans avant que la limite
+d'âge ne soit atteinte.
+Art. 80
+Validation des activités de recherche et d'enseignement effectuées
+Lors de la nomination de professeurs ou de professeures ordinaires ou extraordinaires, les activités de
+recherche et d'enseignement que ces personnes ont effectuées antérieurement peuvent être prises en
+compte de manière appropriée dans le calcul des années de service nécessaires à l'octroi du premier
+congé de recherche. Cette validation est limitée à trois années de service.
+Art. 81
+Congé de recherche exceptionnel
+1 La Direction de l'instruction publique peut octroyer au recteur ou à la rectrice ou au vice-recteur ou à la
+
+vice-rectrice un congé de recherche exceptionnel à l'expiration de son mandat.
+2 La direction de l'Université peut octroyer au doyen ou à la doyenne d'une grande faculté un congé de
+
+recherche exceptionnel à l'expiration de son mandat.
+3. Autres membres du corps enseignant
+Art. 82
+Principe
+Au plus trois congés de recherche ou de formation d'une durée maximale de six mois chacun peuvent
+être accordés aux autres membres du corps enseignant. Ces congés leur permettent de se consacrer
+pleinement à leurs recherches ou au perfectionnement dans leur domaine de spécialité en étant
+déchargés de toute activité d'enseignement.
+Art. 83
+Conditions
+1 Les conditions d'octroi d'un congé de recherche ou de formation sont
+
+a
+
+un degré d'occupation de 50 pour cent au moins,
+
+b
+
+un engagement à durée indéterminée et
+
+c
+
+l'accomplissement d'au moins six années de service.
+
+2 Le congé de recherche ou de formation n'est pas compté comme temps de travail.
+3 Le dernier congé de recherche ou de formation doit en principe être commencé au plus tard trois ans
+
+avant que la limite d'âge ne soit atteinte.
+4. Obligation de rembourser
+Art. 84
+Principe
+1 Le membre du corps enseignant s'engage par écrit avant le début du congé de recherche ou de
+
+formation à rembourser la totalité ou une partie du traitement perçu pendant le congé, s'il ou elle quitte le
+service du canton pendant le congé ou dans les deux années qui suivent le congé. La date du départ
+détermine l'étendue du remboursement.
+2 L'obligation de rembourser ne s'applique pas lors de congés de recherche exceptionnels, ni en cas de
+
+décès ou d'invalidité du membre du corps enseignant.
+
+Art. 85
+Etendue
+Si le membre du corps enseignant quitte le service du canton pendant le congé ou dans les deux années
+qui suivent le congé, le pourcentage du traitement à rembourser (allocations sociales exclues) est le
+suivant:
+a
+
+100 pour cent, s'il quitte le service du canton pendant le congé;
+
+b
+
+50 pour cent, s'il quitte le service du canton dans l'année qui suit le congé;
+
+c
+
+25 pour cent, s'il quitte le service du canton au cours de la deuxième année qui suit le congé.
+
+Art. 86
+Dispense
+Si l'obligation de rembourser constitue pour le membre du corps enseignant concerné une situation de
+rigueur particulière, la direction de l'Université peut, d'entente avec la Direction de l'instruction publique,
+renoncer totalement ou partiellement au remboursement.
+VI. Admission à l'Université
+1. Conditions d'admission aux études
+Art. 87
+Diplômes reconnus pour toutes les filières d'études
+1 Les diplômes suivants donnent l’accès à toutes les filières d'études menant à la licence ou au bachelor
+
+ainsi qu’aux études de médecine: [Teneur du 28. 6. 2006]
+a
+
+un certificat de maturité fédéral,
+
+b
+
+une maturité professionnelle complétée d’un certificat d’examen complémentaire réussi, délivré
+par la Commission suisse de maturité, [Teneur du 28. 6. 2006]
+
+c
+
+un certificat de maturité gymnasiale cantonal ou un certificat de maturité gymnasiale reconnu par
+le canton, reconnus par la Confédération, [Teneur du 28. 6. 2006]
+
+d
+
+un bachelor délivré par une haute école universitaire suisse, [Introduite le 28. 6. 2006]
+
+e
+
+une licence, un master ou un titre de fin d’études équivalent, délivré par une haute école suisse.
+[Introduite le 28. 6. 2006]
+
+2 Un bachelor délivré par une haute école universitaire suisse ou un titre de fin d’études équivalent
+
+donnent l’accès à tous les cursus de master de la filière d’études correspondante. [Teneur du 28. 6. 2006]
+3 Un bachelor, un master, une licence d’une haute école universitaire suisse ou un titre de fin d’études
+
+équivalent donnent l’accès à tous les cursus de master d’une autre filière d’études, pour autant que les
+exigences complémentaires fixées dans les règlements d’études soient remplies. [Introduit le 28. 6. 2006]
+4 Pour les filières d'études médicales, d'autres conditions d'admission prévues par le droit fédéral sont
+
+réservées. [Ancien alinéa 2]
+Art. 88
+Autres diplômes suisses
+1. Principe
+1 D'autres diplômes suisses peuvent être reconnus ou partiellement reconnus pour toutes les filières
+
+d'études non médicales ou ils peuvent être reconnus pour certaines filières d'études non médicales.
+2 Les diplômes partiellement reconnus le deviennent totalement pour toutes les filières d'études non
+
+médicales après la réussite d'un examen d'admission.
+Art. 89 [Teneur du 28. 6. 2006]
+2. Reconnaissance
+1 L’annexe 1 indique les diplômes suisses qui sont reconnus ou partiellement reconnus pour toutes les
+
+filières d'études non médicales menant à la licence ou au bachelor ou qui sont reconnus pour certaines
+filières d’études non médicales menant à la licence ou au bachelor.
+
+2 La direction de l’Université examine les autres diplômes suisses qui ne figurent pas dans l’annexe 1 afin
+
+de déterminer s'ils sont équivalents à un certificat suisse de maturité gymnasiale. Elle tient compte pour ce
+faire de directives applicables à l’échelle nationale. Elle peut reconnaître partiellement ou totalement un
+diplôme pour l’admission à toutes les filières d’études non médicales menant à la licence ou au bachelor.
+Art. 90
+3. Examen d'admission
+1 Pour les diplômes partiellement reconnus, la direction de l'Université définit l'étendue de l'examen
+
+d'admission. Celui-ci peut porter sur cinq disciplines au plus.
+2 L'examen d'admission est régi par l'ordonnance du 17 août 1988 concernant les examens d'admission
+
+et les examens complémentaires à l'Université de Berne [RSB 436.73].
+Art. 91
+Diplômes étrangers
+1. Principe
+1 Les diplômes étrangers peuvent être reconnus ou partiellement reconnus pour toutes les filières
+
+d'études non médicales.
+2 Les diplômes partiellement reconnus le deviennent totalement pour toutes les filières d'études non
+
+médicales après la réussite d'un examen d'admission.
+3 Pour les filières d'études médicales, la reconnaissance des diplômes étrangers est régie par le droit
+
+fédéral.
+Art. 92
+2. Reconnaissance
+1 La direction de l'Université détermine quels diplômes sont reconnus ou partiellement reconnus pour
+
+l'accès à toutes les filières d'études non médicales, en fonction de leur équivalence à un certificat suisse
+de maturité gymnasiale et des directives applicables à l'échelle nationale.
+2 Les contrats de droit international public directement applicables sont réservés.
+3 La direction de l'Université édicte des directives bernoises sur les diplômes étrangers reconnus ou
+
+partiellement reconnus. Celles-ci sont publiées au sein de l'Université.
+Art. 93
+3. Examen d'admission
+1 Pour les diplômes étrangers partiellement reconnus, la direction de l'Université définit l'étendue de
+
+l'examen d'admission. Celui-ci peut porter sur six disciplines au plus.
+2 L'examen d'admission est régi par l'ordonnance du 17 août 1988 concernant les examens d'admission
+
+et les examens complémentaires à l'Université de Berne [RSB 436.73].
+3 La direction de l'Université peut également reconnaître l'examen d'admission organisé par la
+
+Conférence des recteurs des universités suisses.
+Art. 94
+4. Connaissances linguistiques [Teneur du 4. 7. 2001]
+1 La direction de l'Université peut exiger que les candidats et candidates aux études universitaires
+
+prouvent qu'ils possèdent des connaissances suffisantes dans la langue d'enseignement.
+2 ... [Abrogé le 4. 7. 2001]
+3 ... [Abrogé le 4. 7. 2001]
+
+Art. 95
+Examen d'aptitude
+Pour les filières de sport, de musique et de dessin, un examen d'aptitude peut en outre être exigé.
+Art. 96
+Etudiants et étudiantes temporaires
+
+1 Les détenteurs et détentrices d'un diplôme qui n'a pas été reconnu ou contrôlé peuvent être
+
+immatriculés en qualité d'étudiants ou étudiantes temporaires dans leur filière d'études ou dans une filière
+apparentée, sur présentation du certificat d'exmatriculation ou de l'attestation de congé d'une autre
+université et à condition qu'ils aient été inscrits à cette université durant deux semestres au moins.
+2 Le fait d'être immatriculé en qualité d'étudiant ou étudiante temporaire n'implique pas le droit de se
+
+présenter aux contrôles des connaissances [Teneur du 28. 6. 2006] réglementaires de l'Université. Les
+conventions passées avec l'université concernée sont réservées.
+3 Les étudiants et étudiantes temporaires sont admis pour deux semestres au plus. Si les circonstances le
+
+justifient, la direction de l'Université peut prolonger la durée d'admission de deux semestres au plus.
+Art. 97
+Poursuite des études
+1 Un titre certifiant la réussite d'une partie de formation effectuée dans une autre université suisse et
+
+considéré comme suffisant est reconnu pour la poursuite des études dans la même filière,
+indépendamment du certificat de formation préalable ou du titre de fin d'études.
+2 La faculté ou une autre unité administrative équivalente décide de la validation des études déjà
+
+effectuées.
+Art. 98
+Non-admission
+Tout étudiant ou toute étudiante d'une autre université n'ayant définitivement pas été autorisée à
+poursuivre ses études dans une filière à la suite de l'échec à des contrôles des connaissances [Teneur du
+28. 6. 2006] n'est pas admise à ces études à l'Université de Berne.
+2. Obligation de s'immatriculer
+Art. 99
+Etudes
+1 Tous les étudiants et les étudiantes doivent s'immatriculer.
+2 Les personnes qui ne sont pas immatriculés ne peuvent prétendre à aucune prestation universitaire,
+
+notamment suivre des cours ou se présenter à des contrôles des connaissances [Teneur du 28. 6. 2006] .
+3 Cette obligation ne s'applique pas aux étudiants et étudiantes immatriculés dans une autre haute école
+
+et qui effectuent une partie de leurs études à l'Université de Berne en vertu d'une convention.
+Art. 100
+Etudes de doctorat
+1 Les candidats et candidates au doctorat doivent s'immatriculer.
+2 La direction de l'Université peut dispenser sur demande les candidats et candidates au doctorat de
+
+l'obligation de s'immatriculer, s'ils n'utilisent aucune prestation de l'Université.
+3 Tous les candidats et candidates au doctorat doivent être immatriculés au semestre pendant lequel leur
+
+thèse est acceptée.
+VII. Plan de développement des hautes écoles et rapports
+Art. 101
+Principe
+1 Le plan de développement des hautes écoles relève à la fois de la compétence du canton et de celle de
+
+l'Université.
+2 Il tient compte du programme de législature et du plan financier du canton ainsi que des objectifs de
+
+politique scientifique fixés à l'échelle nationale.
+3 Il contribue à coordonner la politique cantonale de l'enseignements supérieur dans l'ensemble du degré
+
+tertiaire et constitue la base de la participation du canton de Berne au plan de développement fédéral.
+4 La Direction de l'instruction publique garantit la collaboration des Directions concernées, la direction de
+
+l'Université, celle des unités administratives concernées et de la communauté universitaire.
+5 La Direction de l'instruction publique édicte, après avoir consulté la direction de l'Université, des
+
+directives pour l'élaboration des bases du plan de développement.
+Art. 102
+Programme général
+1 L'Université élabore un programme général.
+2 Le programme général définit en particulier les objectifs généraux de l'Université en se référant aux
+
+besoins scientifiques et sociaux.
+3 Le Conseil-exécutif arrête le programme général sur proposition de la Direction de l'instruction publique.
+
+Art. 103
+Objectifs et directives
+1 Les objectifs et les directives du Conseil-exécutif fixent en particulier des priorités dans les domaines de
+
+l'enseignement, de la recherche et des services ainsi que des valeurs financières de référence. Ils
+indiquent quels sont les domaines qu'il faut développer, maintenir en l'état, réduire ou supprimer.
+2 Afin de préparer les objectifs et les directives, la Direction de l'instruction publique ainsi que la direction
+
+de l'Université, les facultés et la Conférence des unités universitaires centrales élaborent conjointement un
+catalogue d'objectifs (portfolio) pour ces unités administratives et l'Université dans son ensemble.
+3 Le Conseil-exécutif arrête les objectifs et les directives sur proposition de la Direction de l'instruction
+
+publique.
+4 Les objectifs et les directives du Conseil-exécutif sont régulièrement, en général tous les quatre ans,
+
+révisés et adaptés à la situation.
+Art. 104
+Convention de prestations
+1 S’appuyant sur les objectifs et les directives du Conseil-exécutif, la Direction de l’instruction publique
+
+conclut une convention de prestations avec la direction de l’Université. [Teneur du 28. 6. 2006]
+2 La convention de prestations définit notamment des stratégies, des données chiffrées concernant les
+
+prestations de l'Université ainsi que des normes quantitatives et qualitatives pour les prestations offertes
+en matière d'enseignement, de recherche et de services. Elle présente les différentes modalités d'action et
+les calendriers pour les domaines qu'il faut développer, réduire ou supprimer.
+3 Elle se réfère au plan financier et au budget de l'Université.
+4 Les modifications du plan financier et du budget de l'Université ainsi que les rapports structurels peuvent
+
+donner lieu à une révision et éventuellement une adaptation de la convention de prestations.
+5 La convention de prestations est en principe conclue pour quatre ans.
+
+Art. 105
+Plan pluriannuel
+1 La direction de l'Université élabore le plan pluriannuel, lequel est arrêté par le sénat.
+2 Le plan pluriannuel définit les mandats de prestations confiés aux facultés et à la Conférence des unités
+
+universitaires centrales en matière d'enseignement, de recherche et de services ainsi que les ressources
+prévues à cet effet.
+Art. 106
+Rapport de gestion
+1 La direction de l'Université établit chaque année un rapport de gestion qui est adopté par le sénat.
+2 Le rapport de gestion donne des informations sur les prestations fournies par l'Université. Il se réfère à
+
+l'année civile pour les données chiffrées concernant les prestations de l'Université et les données
+financières et à l'année universitaire pour les aspects académiques.
+3 Le rapport est en principe présenté dans le cadre du rapport de gestion de l'administration cantonale.
+
+Art. 107
+Rapport sur l'exécution de prestations
+
+1 Un an avant l'expiration de la convention de prestations, la direction de l'Université établit un rapport sur
+
+l'exécution de prestations, qui est adopté par le sénat.
+2 Le rapport sur l'exécution de prestations indique dans quelle mesure la convention de prestations a pu
+
+être appliquée et donne des informations sur les évaluations réalisées dans cet espace de temps et sur
+leurs résultats.
+3 La Direction de l'instruction publique donne son avis sur le rapport sur l'exécution de prestations et
+
+soumet ce rapport assorti de la nouvelle convention de prestations au Conseil-exécutif.
+VIIa. Mandats de recherche, allocations de recherche et autres services [Introduit le 4. 7. 2001]
+Art. 107a [Introduit le 4. 7. 2001]
+Mandats
+1 Les contrats de recherche, de développement et de prestations de services portant sur un montant
+
+inférieur à 50 000 francs par an doivent être signalés à la direction de l'Université.
+2 Les contrats portant sur une somme supérieure à 50 000 francs par an sont soumis à l'approbation de la
+
+direction de l'Université. L'approbation tient compte de la liberté académique.
+3 La direction de l'Université détermine les mandats pour lesquels une contribution aux frais administratifs
+
+doit être versée et elle en fixe le montant.
+Art. 107b [Introduit le 4. 7. 2001]
+Allocations de recherche
+L'acceptation d'allocations de recherche d'un montant supérieur à 50 000 francs par an ne provenant pas
+du Fonds national suisse pour la recherche est soumise à l'approbation de la direction de l'Université.
+L'approbation tient compte de la liberté académique.
+Art. 107c [Introduit le 4. 7. 2001]
+Gestion fiduciaire
+La direction de l'Université peut accepter des moyens ayant un rapport avec l'accomplissement des
+tâches ressortissant à l'Université pour en assumer la gestion fiduciaire. Elle conclut des contrats à cet
+effet.
+Art. 107d [Introduit le 4. 7. 2001]
+Droits d'auteur et brevets
+1 La direction de l'Université édicte des directives pour la conclusion de contrats avec des tiers sur les
+
+brevets, les droits d'auteur et les droits de protection apparentés.
+2 Les contrats avec des tiers, relatifs à l'exploitation d'un brevet acquis dans le cadre du mandat de base
+
+d'un collaborateur ou d'une collaboratrice, sont en règle générale conclus par la direction de l'Université.
+3 La direction de l'Université règle les exceptions à l'alinéa 2, l'utilisation des recettes ainsi que l'avance de
+
+frais d'acquisition de brevets ou d'autres frais en rapport direct avec l'exploitation des droits d'auteurs ou
+des brevets.
+Art. 107e [Introduit le 4. 7. 2001]
+Gestion des contributions de tiers
+1 La direction de l'Université édicte des dispositions régissant la comptabilité, la facturation et les
+
+modalités de paiement des contributions de tiers.
+2 La direction de l'Université peut autoriser la tenue de comptes postaux ou bancaires pour la gestion des
+
+contributions de tiers.
+3 Les bénéficiaires de crédits désignés par la direction de l'Université sont responsables de la tenue des
+
+comptes de leurs contributions de tiers.
+Art. 107f [Introduit le 4. 7. 2001]
+Propriété
+1 A défaut de convention contraire, les investissements matériels financés par des contributions de tiers
+
+font partie du patrimoine de l'Université.
+
+2 Ils doivent figurer séparément dans l'inventaire de l'Université.
+
+Art. 107g [Introduit le 4. 7. 2001]
+Assurance
+Les activités financées par des contributions de tiers doivent être couvertes par l'assurance responsabilité
+civile d'exploitation de l'Université. Les risques particuliers sont assurés séparément à la charge des
+contributions de tiers.
+VIII. Gestion du patrimoine [Teneur du 15. 10. 2003]
+Art. 108
+... [Abrogé le 15. 10. 2003]
+Art. 109
+Gestion du patrimoine
+La direction de l'Université gère le patrimoine de l'Université de manière à garantir la sécurité, un revenu
+conforme au marché, une répartition appropriée des risques et les liquidités.
+IX. Taxes
+1. Taxes pour les études
+Art. 110
+Taxe d'inscription et taxe d'immatriculation
+1 La taxe d'inscription aux études s'élève à 100 francs.
+2 La taxe d'immatriculation s'élève à 100 francs.
+3 Si l'inscription aboutit à l'immatriculation, la taxe d'inscription tient lieu de taxe d'immatriculation.
+
+Art. 111
+Taxe universitaire
+1 La taxe universitaire se monte à 600 francs par semestre.
+2 La direction de l’Université peut augmenter de 300 francs par semestre supplémentaire la taxe d’études
+
+des étudiants et des étudiantes qui dépassent sans justes motifs la durée d’études réglementaire définie
+dans le règlement d’études au plus tôt à partir du septième semestre des études de bachelor et au plus tôt
+au quatrième ou au cinquième semestre des études de master (90 ou 120 points ECTS). La taxe d’études
+semestrielle s’élève au maximum au décuple de la taxe d’études prévue à l’alinéa 1. [Teneur du 28. 6.
+2006]
+
+Art. 112
+Taxe semestrielle
+1 Tous les étudiants et les étudiantes sont tenus de s'acquitter d'une taxe semestrielle d'un montant total
+
+de 34 francs.
+2 Cette taxe se décompose comme suit:
+
+a
+b
+c
+
+assurance contre les accidents à l'Université
+sport universitaire
+institutions sociales et culturelles
+
+8 francs,
+13 francs,
+13 francs.
+
+3 Pour les étudiants et les étudiantes qui font partie de l'Association des étudiants et des étudiantes
+
+(AEB), la taxe semestrielle est augmentée de 21 francs.
+Art. 113
+Taxe de mise en congé
+1 La taxe de mise en congé se monte à 100 francs.
+2 Les étudiants et étudiantes mis en congé et qui font partie de l'Association des étudiants et des
+
+étudiantes (AEB) s'acquittent par ailleurs de la taxe visée à l'article 112, 3e alinéa.
+
+Art. 114
+Taxes administratives
+Les étudiants et étudiantes doivent s'acquitter d'une taxe maximale de 50 francs pour les prestations
+particulières qui ne relèvent pas de la procédure d'immatriculation et de mise en congé.
+Art. 115
+Taxes prélevées pour le contrôle des connaissances [Teneur du 28. 6. 2006]
+1 Les facultés et les autres unités administratives équivalentes fixent dans leurs règlements d’études le
+
+montant des taxes prélevées pour le contrôle des connaissances ainsi que les modalités de perception et
+de remboursement. [Teneur du 28. 6. 2006]
+2 Les taxes prélevées pour l’ensemble des contrôles de connaissances s’élèvent par filière d’études:
+
+[Teneur du 28. 6. 2006]
+
+a
+
+à 600 francs au plus pour les études de licence,
+
+b
+
+à 300 francs au plus pour les études de bachelor,
+
+c
+
+à 300 francs au plus pour les études de master.
+
+3 En cas d’interruption des études, les taxes ne sont généralement pas remboursées. Le doyen ou la
+
+doyenne statue sur les dérogations. [Teneur du 28. 6. 2006]
+4 Si un étudiant ou une étudiante retire à temps son inscription à un contrôle des connaissances, la taxe
+
+qu’il ou elle a versée lui est remboursée. Le délai de retrait de l’inscription est fixé dans les règlements
+d’études. [Teneur du 28. 6. 2006]
+5 Pour les filières d'études médicales, les taxes d'examen sont régies par le droit fédéral.
+
+2. Autres taxes et redevances
+Art. 116
+Candidats et candidates au doctorat
+1 Les candidats et candidates au doctorat tenus de s'immatriculer s'acquittent d'une taxe d'immatriculation
+
+de 100 francs.
+2 La taxe de doctorat s'élève à 200 francs par semestre.
+
+Art. 117
+Promotion
+1 Les facultés peuvent fixer des taxes de promotion dans leurs règlements d'études.
+2 Celles-ci ne doivent pas dépasser 600 francs au total.
+
+Art. 118
+Habilitation
+1 Les facultés peuvent fixer des taxes d'habilitation dans leurs règlements d'études.
+2 Celles-ci ne doivent pas dépasser 600 francs au total.
+
+Art. 119
+Auditeurs et auditrices
+Les auditeurs et auditrices s'acquittent, par semestre, des taxes suivantes pour les cours qu'ils
+fréquentent:
+a
+
+100 francs jusqu'à deux heures hebdomadaires au plus,
+
+b
+
+300 francs pour trois à cinq heures hebdomadaires,
+
+c
+
+600 francs à partir de six heures hebdomadaires.
+
+Art. 120
+Personnel universitaire
+
+Le personnel universitaire, à l'exception des assistants et assistantes auxiliaires immatriculés en tant
+qu'étudiants et étudiantes, verse une redevance annuelle correspondant à un pour mille de son traitement
+annuel (13e mois compris, mais allocations sociales exclues) pour contribuer au financement des
+institutions sociales et culturelles désignées dans les statuts de l'Université.
+3. Exemption
+Art. 121
+1 Les étudiants et étudiantes immatriculés dans une autre haute école qui effectuent une partie de leurs
+
+études à l'Université de Berne dans le cadre d'une convention sont exemptés des taxes d'inscription et
+d'immatriculation, de la taxe universitaire et de la taxe semestrielle.
+2 Les boursiers et boursières fédéraux ainsi que les étudiants et étudiantes d'échange bénéficiant d'une
+
+bourse sont exemptés des taxes d'inscription et d'immatriculation ainsi que de la taxe universitaire et de la
+taxe de doctorat.
+4. Utilisation des taxes prélevées par les facultés
+Art. 122
+1 Les taxes prélevées par les facultés ou les autres unités administratives équivalentes pour le contrôle
+
+des connaissances, les promotions et les habilitations sont considérées comme des contributions de tiers.
+[Teneur du 28. 6. 2006]
+2 Elles ne peuvent être utilisées que pour l'Université.
+3 Les membres du corps enseignant n'exerçant pas à titre accessoire ne perçoivent aucune rémunération
+
+pour les tâches qu'ils assument dans le cadre des contrôles des connaissances [Teneur du 28. 6. 2006] ,
+des promotions et des habilitations.
+4 Le sénat fixe les modalités de détail par voie de règlement.
+
+5. Taxes pour les services permanents [Introduit le 3. 11. 2004]
+Art. 122a [Introduit le 3. 11. 2004]
+La Direction de l'instruction publique fixe des tarifs pour les services permanents de l'Université visés à
+l'article 68 LUni [RSB 436.11]. Elle peut déclarer obligatoires des conventions tarifaires conclues avec les
+services de santé ou avec les services de médécine vétérinaire.
+X. Commission de recours
+Art. 123
+Statut
+1 La Commission de recours est l'autorité de justice administrative interne de l'Université.
+2 Elle ne dépend pas des autres organes de l'Université.
+
+Art. 124
+Composition
+1 La Commission de recours se compose de cinq membres de la communauté universitaire.
+2 Elle se compose
+
+a
+
+de trois professeurs ou professeures ordinaires ou extraordinaires, [Teneur du 4. 7. 2001]
+
+b
+
+d'un enseignant ou d'une enseignante au sens de l'article 21, alinéa 1, lettres b à e LUni [RSB
+436.11] ou d'un assistant ou une assistante au sens de l'article 41, lettres a à d, [Teneur du 4. 7.
+2001]
+
+c
+
+d'un étudiant ou d'une étudiante. [Ancienne lettre b]
+
+Art. 125
+Désignation, durée de mandat
+1 Le sénat désigne les membres et le président ou la présidente de la Commission de recours.
+
+2 La durée du mandat est de deux ans et celui-ci est reconductible.
+
+Art. 126
+Quorum et prise de décision
+1 La Commission de recours ne peut rendre valablement une décision que lorsqu'au moins trois membres
+
+sont présents.
+2 Elle décide à la majorité des voix des membres présents.
+3 Le président ou la présidente dispose d'une voix. Il ou elle tranche en cas d'égalité des voix.
+
+Art. 127
+Règlement
+Le sénat édicte un règlement sur la Commission de recours, notamment sur le fonctionnement et le
+secrétariat.
+XI. Dispositions transitoires et finales
+Art. 128
+Dispositions transitoires
+1. Participation au financement du rachat à la caisse de pension
+Pour les contrats de prêt qui ont été conclus sur la base de l'article 17 du décret du 10 décembre 1991 sur
+les traitements et l'assurance des enseignants et enseignantes de l'Université [Abrogé par L du 5. 9. 1996
+sur l'Université; RSB 436.11], la somme à rembourser est réduite, conformément à l'ancien droit, de quatre
+pour cent par année de service effectuée.
+Art. 129
+2. Limitation de la durée des assistanats
+La durée de l'engagement des assistants et assistantes qui ont été engagés à l'Université avant le 1er
+septembre 1998 est régie par l'article 15, 1er alinéa de l'ordonnance du 17 septembre 1980 concernant
+l'engagement et la rétribution des assistants à l'Université [Abrogée, cf. art. 133] .
+Art. 130
+3. Congé de recherche
+1 Pour les professeurs et professeures ordinaires âgés de plus de 55 ans au 1er janvier 1999, le rythme
+
+auquel les congés de recherche sont octroyés continue d'être régi par l'article 14, 1er alinéa du décret du
+10 décembre 1991 sur les traitements et l'assurance des enseignants et enseignantes de l'Université
+[Abrogé par L du 5. 9. 1996 sur l'Université; RSB 436.11] .
+2 Les semestres de recherche extraordinaires accordés par un arrêté du Conseil-exécutif conformément à
+
+l'article 14, 2e alinéa du décret du 10 décembre 1991 sur les traitements et l'assurance des enseignants et
+enseignantes de l'Université demeurent acquis.
+3 En matière de congés de recherche extraordinaires, les vice-doyens et vice-doyennes de la Faculté de
+
+droit et des sciences économiques sont traités de la même manière que les doyens et doyennes des
+grandes facultés, jusqu'à ce que le Grand Conseil ait adopté un nouvel arrêté sur la création et la
+suppression des facultés au début de l'année universitaire 2000/2001.
+4 En matière de congés de recherche, les professeurs et professeures extraordinaires à titre accessoire
+
+désignés à l'article 21 de la loi du 7 février 1954 sur l'Université [RSB 436.11] sont traités de la même
+manière que les professeurs et professeures extraordinaires.
+Art. 131
+4. Limitation de la durée des études
+Les règlements d'études prévoyant l'introduction d'une limitation de la durée des études fixe des délais
+transitoires appropriés pour les étudiants et étudiantes qui ont déjà commencé leur formation.
+Art. 132
+Modification de textes législatifs
+Les textes législatifs ci-après sont modifiés:
+
+1. Ordonnance du 12 mai 1993 sur le statut général de la fonction publique (Ordonnance sur
+le personnel, OPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01;
+actuellement O du 18. 5. 2005 sur le personnel (OPers); RSB 153.011.1]
+
+2. Ordonnance du 26 juin 1996 sur les traitements (OTr) [Abrogée par L du 16. 9. 2004 sur le
+personnel (LPers); RSB 153.01]
+
+3. Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de
+l'instruction publique (Ordonnance d'organisation INS, OO INS) [Abrogée par O du 27. 11.
+2002 sur l'organisation et les tâches de la Direction de l'instruction publique (O d'organisation INS, OO
+INS); RSB 152.221.181]
+
+Art. 133
+Abrogation de textes législatifs
+Les textes législatifs ci-après sont abrogés:
+1. règlement du 18 octobre 1955 concernant la discipline à l'Université de Berne,
+2. ordonnance du 20 septembre 1978 sur l'admission aux études à l'Université de Berne,
+3. ordonnance du 13 décembre 1978 sur l'Institut d'éducation physique et de sport de l'Université
+de Berne,
+4. ordonnance du 17 septembre 1980 concernant l'engagement et la rétribution des assistants à
+l'Université,
+5. ordonnance du 31 août 1982 concernant les droits de cours et les émoluments perçus à
+l'Université de Berne,
+6. ordonnance du 13 novembre 1984 sur la nomination des professeurs à l'Université,
+7. ordonnance du 3 juillet 1985 réglant l'indemnisation des frais de déplacement des professeurs et
+des collaborateurs de l'Université de Berne,
+8. ordonnance du 16 octobre 1991 sur les activités accessoires du personnel enseignant de
+l'Université et des médecins appartenant à ses unités,
+9. ordonnance du 16 décembre 1992 sur le statut et le traitement des collaborateurs et
+collaboratrices de l'Université rétribués par des contributions de tiers,
+10. ordonnance du 20 septembre 1995 sur la formation continue universitaire.
+Art. 134
+Abrogation d'arrêtés
+1 Les arrêtés suivants sont abrogés:
+
+1. arrêté du Conseil-exécutif no 3161 du 19 juillet 1989: «Rektoratszulagen»,
+2. arrêté du Conseil-exécutif no 0018 du 10 janvier 1990: «Anstellungsbedingungen und
+Vergütungen für nebenamtliche Dozentinnen und Dozenten und Lehrbeauftragte»,
+3. arrêté du Conseil-exécutif no 0863 du 21 mars 1990: «Rücktritt von akademischen Lehrerinnen
+und Lehrern und Regelung von Altersrente und Besoldung bei Verlängerungen»,
+4. arrêté du Conseil-exécutif no 4227 du 11 novembre 1992: «Einkauf von Dozentinnen und
+Dozenten in die Versicherungskasse der bernischen Staatsverwaltung»,
+5. arrêté du Conseil-exécutif no 3779 du 27 octobre 1993: «Bildungsurlaub»,
+6. arrêté du Conseil-exécutif no 3780 du 27 octobre 1993: «Forschungssemester für Professorinnen
+und Professoren»,
+7. arrêté du Conseil-exécutif no 4059 du 24 novembre 1993: «Funktionszulagen für Dekaninnen
+und Dekane»,
+8. arrêté du Conseil-exécutif no 1421 du 24 mai 1995: «Anstellungsbedingungen und Vergütungen
+für Lehrkräfte, die an der Universität einen nebenamtlichen Lehrauftrag ausüben».
+2 Toutes les dispositions d'autres arrêtés dérogeant à la présente ordonnance ou aux statuts de
+
+l'Université du 17 décembre 1997 sont abrogées.
+
+Art. 135
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er septembre 1998.
+Berne, 27 mai 1998
+Au nom du Conseil-exécutif,
+la présidente: Zölch
+le chancelier: Nuspliger
+Annexe 1 [Teneur du 28. 6. 2006]
+à l'article 89, alinéa 1
+Reconnaissance d’autres diplômes suisses pour les études de licence et de bachelor à l’Université
+1. Reconnaissance pour toutes les filières d’études non médicales menant au bachelor
+1.1 Maturité gymnasiale non reconnue par la Confédération, dans la mesure où elle est reconnue par
+une université suisse pour l’admission aux études.
+1.2 Diplôme d’une haute école spécialisée suisse.
+1.3 Brevet de maître secondaire ou de maître d’école d’arrondissement, dans la mesure où il a été
+obtenu au terme d’une formation universitaire effectuée en Suisse.
+1.4 Brevet bernois d’enseignement primaire sanctionnant une formation de cinq ans.
+1.5 Brevet d’enseignement primaire d’un autre canton sanctionnant une formation de cinq ans, dans
+la mesure où il est reconnu par une université suisse pour l’admission aux études.
+1.6 Diplôme d’un degré de la formation du personnel enseignant bernois.
+1.7 Diplôme de la Haute école pédagogique pour le cycle préscolaire, le cycle primaire et le cycle
+secondaire I.
+1.8 Diplôme de bachelor d’une haute école pédagogique suisse.
+2. Reconnaissance partielle pour toutes les filières d’études non médicales menant à la licence et
+au bachelor
+2.1 Maturité gymnasiale non reconnue par la Confédération, dans la mesure où elle n'est pas
+reconnue par une université suisse pour l’admission aux études.
+2.2 Diplôme d’une école technique supérieure (ETS) ou d’une école supérieure de cadres pour
+l’économie et l’administration (ESCEA).
+2.3 Maturité commerciale.
+2.4 Brevet d’enseignement primaire d’un autre canton sanctionnant une formation de cinq ans, dans
+la mesure où il n’est pas reconnu par une université suisse pour l’admission aux études.
+2.5 Brevet bernois d’enseignement primaire sanctionnant une formation de quatre ans.
+2.6 Brevet bernois d’enseignement de l’économie familiale et des disciplines manuelles et artistiques
+sanctionnant une formation de cinq ans.
+3. Reconnaissance pour certaines filières d’études non médicales menant à la licence et au
+bachelor
+3.1
+3.2
+
+3.3
+
+Maturité pour les études de théologie évangélique
+Etudes de théologie évangélique et
+des cantons de Berne et de Bâle:
+catholique chrétienne.
+Diplôme d’une école technique supérieure (ETS) ou Etudes dans la même filière d’études ou
+d’une école supérieure de cadres pour l’économie et dans une filière étroitement apparentée.
+l’administration (ESCEA):
+Brevet bernois d’enseignement primaire sanctionnant Etudes de théologie évangélique et
+une formation de quatre ans:
+catholique chrétienne.
+
+3.4
+
+Brevet bernois d’enseignement primaire sanctionnant Etudes de sciences de l’éducation et de
+une formation de quatre ans suivie d’une expérience psychologie.
+d’au moins deux ans dans l’enseignement:
+
+Annexe 2 [Introduite le 1. 9. 2004]
+aux articles 60, alinéa 1, 61, alinéas 1 et 3, 64, alinéas 2 et 3, 66, alinéa 2, 68, alinéa 3 et 69, alinéa 2
+Unités administratives ayant un mandat de prestations médicales
+Les unités administratives suivantes peuvent accueillir une charge de professorat assortie d’un mandat de
+prestations médicales:
+I. Unités administratives de l’Hôpital de l’Île ayant un mandat de prestations médicales
+1. Département d’anesthésiologie, de médecine interne générale, de soins intensifs et de médecine
+d’urgence et policlinique psychiatrique
+1.1 Clinique de médecine intensive
+1.2 Clinique et policlinique d’anesthésiologie
+1.3 Clinique et policlinique de médecine interne générale, policlinique psychiatrique
+1.4 Centre de médecine d’urgence
+2. Département de gynécologie, de pédiatrie et d’endocrinologie
+2.1 Clinique et policliniques de gynécologie
+2.2 Clinique et policlinique de pédiatrie
+2.3 Clinique et policlinique de chirurgie pédiatrique
+2.4 Policlinique d’endocrinologie, de diabétologie et de nutrition clinique [Teneur du 25. 1. 2006]
+3. Département de dermatologie, d’urologie, de rhumatologie et de néphrologie
+3.1 Clinique et policlinique de dermatologie
+3.2 Clinique et policliniques de rhumatologie, d’immunologie clinique et d’allergologie
+3.3 Clinique et policlinique d’urologie
+3.4 Clinique et policlinique de néphrologie et d’hypertension
+4. Département de cardiologie et de chirurgie cardio-vasculaire
+4.1 Clinique et policlinique de cardiologie
+4.2 Clinique et policlinique de chirurgie cardio-vasculaire
+4.3 Clinique et policlinique d’angiologie
+5. Département de chirurgie orthopédique, de chirurgie plastique et de chirurgie de la main
+5.1 Clinique et policlinique de chirurgie orthopédique
+5.2 Clinique et policlinique de chirurgie plastique, reconstructive et esthétique
+5.3 Clinique et policlinique de chirurgie de la main et de chirurgie des nerfs périphériques
+5.4 Policlinique de l’ostéoporose
+6. Département des neurosciences
+6.1 Clinique et policlinique d’ophtalmologie
+6.2 Clinique et policlinique d’oto-rhino-laryngologie (ORL) et de chirurgie cervico-faciale
+6.3 Clinique et policlinique de chirurgie cranio-maxillo-faciale [Teneur du 25. 1. 2006]
+
+6.4 Clinique et policlinique de neurologie
+6.5 Clinique de neurochirurgie
+7. Département d’hématologie, d’oncologie, d’infectiologie, de médecine de laboratoire et de
+pharmacie hospitalière
+7.1 Clinique et policlinique d’hématologie et laboratoire central d’hématologie
+7.2 Clinique et policlinique de radio-oncologie
+7.3 Clinique et policlinique d’oncologie médicale
+7.4 Clinique et policlinique d’infectiologie
+7.5 Institut de chimie clinique
+7.6 Institut d’immunologie
+7.7 Institut de pharmacie hospitalière
+8. Département de gastroentérologie, d’hépatologie et de pneumologie
+8.1 Clinique et policlinique de chirurgie viscérale et de transplantation
+8.2 Clinique et policlinique de gastroentérologie
+8.3 Clinique et policlinique de chirurgie thoracique
+8.4 Clinique et policlinique de pneumologie
+9. Département de radiologie, de neuroradiologie et de médecine nucléaire
+9.1 Institut de radiologie diagnostique, interventionnelle et pédiatrique
+9.2 Institut de neuroradiologie diagnostique et interventionnelle
+9.3 Clinique et policlinique de médecine nucléaire
+II. Autres unités ayant un mandat de prestations médicales
+1. Hôpital Ziegler de Berne: clinique universitaire de gériatrie du canton de Berne
+2. Services psychiatriques universitaires de Berne
+2.1 Direction de psychiatrie sociale et communautaire
+2.2 Direction de psychiatrie hospitalière
+2.3 Direction de psychiatrie pour enfants et adolescents
+
+Appendice
+27.5.1998 O
+ROB 98–34; en vigueur dès le 1. 9. 1998
+Modifications
+4.7.2001 O
+ROB 01–55; en vigueur dès le 1. 9. 2001 et le 1. 1. 2002
+Dispositions transitoires
+La rémunération de prestations personnelles fournies par des collaborateurs et des collaboratrices d'unités
+administratives nanties d'un mandat de prestations permanent est régie par l'ancien droit durant deux ans
+à partir de l'entrée en vigueur de la modification du 2 février 2000 [Rectifié par le Conseil-exécutif le 19
+septembre 2001 en application de l'article 27, alinéa 1 de la loi sur les publications officielles] du décret sur les
+principes régissant la rémunération et d'autres prestations allouées au personnel universitaire (DUni).
+Entrée en vigueurLes présentes modifications entrent en vigueur
+
+1. le 1er septembre 2001: articles 9, 10, 18, 22, 33a, 41, 44, 45, 46, 48, 55, 78, 94, 124, chiffre II et
+annexe à l'article 89, alinéa 1; [Rectifié par le Conseil-exécutif le 19 septembre 2001 en application de
+l'article 27, alinéa 1 de la loi sur les publications officielles]
+
+2. le 1er janvier 2002: articles 1, 52a à 52d, 107a à 107g et dispositions transitoires (ch. III). [Rectifié
+par le Conseil-exécutif le 19 septembre 2001 en application de l'article 27, alinéa 1 de la loi sur les
+publications officielles]
+
+3.7.2002 O
+ROB 02–50; en vigueur dès le 1. 9. 2002
+30.10.2002 O
+ROB 02–87; en vigueur dès le 1. 1. 2003
+27.8.2003 O
+ROB 03–82; en vigueur dès le 1. 3. 2004
+15.10.2003 O
+ROB 04–37 (art. 14); O sur le compte spécial de l'Université; en vigueur dès le 1. 1. 2005
+3.11.2004 O
+ROB 04–97; en vigueur dès le 1. 1. 2005
+1.9.2004 O
+ROB 04–68; en vigueur dès le 1. 3. 2005
+18.5.2005 O
+ROB 05–42 (art. 224); O sur le personnel (OPers); en vigueur dès le 1. 7. 2005
+13.4.2005 O
+ROB 05–34 (art. 63); O sur la Haute école pédagogique germanophone (OHEP); en vigueur dès le 1. 9.
+2005
+30.11.2005 O
+ROB 06–10 (art. 123); O sur les soins hospitaliers (OSH); en vigueur dès le 1. 1. 2006
+25.1.2006 O
+ROB 06–31; en vigueur dès le 1. 4. 2006
+28.6.2006 O
+ROB 06–76; en vigueur dès le 1. 9. 2006 et le 1. 8. 2007*
+Dispositions transitoires
+1. Les professeurs et professeures ordinaires qui sont nés aux mois de février 1943, 1944 ou 1945
+ou aux mois d’août 1942, 1943 ou 1944 peuvent prendre leur retraite à la fin du mois au cours
+duquel ils atteignent l’âge de 65 ans.
+2. Les licences et les diplômes qui ont été délivrés par l’Université sont équivalents au diplôme de
+master. L’Université atteste sur demande l’équivalence. Les titulaires d’une licence ou d’un
+diplôme sont habilités à porter le titre de master à la place de l’ancien titre.
+Entrée en vigueur*
+A l’exception du chiffre I., article 2 et de la disposition transitoire, chiffre IV. 1., la présente modification
+entre en vigueur le 1er septembre 2006. Le chiffre I., article 2 et la disposition transitoire, chiffre IV. 1.
+entrent en vigueur le 1er août 2007.
