@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "419.1"
-title: "Gesetz über die Höhere Pädagogische Lehranstalt"
+title: "Gesetz über die Pädagogische Hochschule Wallis (PH-VS)"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/96657/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/96660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19047"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 -1-
 
 Gesetz
-über die Höhere Pädagogische Lehranstalt
+über die Pädagogische Hochschule Wallis (PH-VS)
 vom 4. Oktober 1996
-
+______________________________________________________________
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 13, 27, Absatz 5 und 31, Absatz 1 der Kantonsverfassung;
 eingesehen die Artikel 74 bis 74e und 90c des Gesetzes vom 4. Juli 1962 über
@@ -24,28 +24,31 @@ auf Antrag des Staatsrates,
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 12
 Ziel des Gesetzes
 1
-Das vorliegende Gesetz errichtet und organisiert die Höhere Pädagogische
-Lehranstalt (PH).
+Das vorliegende Gesetz errichtet und organisiert die Pädagogische Hochschule
+Wallis (PH-VS).
 2
-Es legt den Auftrag fest.
-Art. 2
+Es legt die Aufträge fest.
+Art. 22
 Allgemeine Organisation
 1
-Die PH untersteht dem Erziehungsdepartement (fortan Departement genannt).
+Die PH-VS untersteht dem Departement für Erziehung, Kultur und Sport
+(nachfolgend: das Departement).
 2
 Sie kann mit anderen Ausbildungsstätten innerhalb oder ausserhalb des Kantons in einem Verbundsystem organisiert werden.
 Art. 3
 Unterrichtsstufe
-Die PH ist eine Bildungsinstitution der tertiären Stufe.
-Art. 4
-Auftrag der Schule
+Die PH-VS ist eine Bildungsinstitution der tertiären Stufe.
+Art. 42
+Aufträge der Schule
 1
-Die PH hat als Hauptaufgabe, die berufliche Grundausbildung der Kandidaten
-für den Unterricht an den Kindergärten und Primarschulen sicherzustellen; sie
-fördert die Entfaltung der Persönlichkeit. Sie gewährleistet ein Anforderungsniveau, das die interkantonale und internationale Anerkennung der Lehrerermächtigung ermöglicht.
+Die PH-VS hat als Hauptaufgabe, die berufliche Grundausbildung der Kandidaten für den Unterricht, namentlich an den Kindergärten, Primarschulen und
+an den Schulen der Sekundarstufe I und/oder II sicherzustellen. Sie fördert die
+Entfaltung ihrer Persönlichkeit. Sie gewährleistet ein Anforderungsniveau, das
+die interkantonale und internationale Anerkennung der durch sie verliehenen
+Lehrerermächtigungen ermöglicht.
 2
 Sie organisiert die Zusatzausbildung sowie die Fort- und Weiterbildung der
 Lehrpersonen für den Kindergarten und die Primarschule.
@@ -60,9 +63,10 @@ und der MS).
 Sie kann an der Ausbildung von Personen, die im Erziehungssektor tätig sind,
 mitwirken.
 5
-Sie nimmt Forschungsaufträge im Erziehungsbereich wahr und zwar in Zusammenarbeit mit den zuständigen Stellen des Departements.
+Sie entwickelt Forschungsarbeiten im Erziehungsbereich in Zusammenarbeit
+namentlich mit den zuständigen Stellen des Departements.
 6
-Sie arbeitet in der pädagogischen Beratung und Betreuung mit.
+Sie stellt die pädagogische Beratung sicher.
 7
 Der Staatsrat kann ihr andere Aufträge zuweisen. Er bestimmt den Rahmen
 und die Dauer derselben.
@@ -74,13 +78,14 @@ Funktion unterschiedslos für Mann oder Frau.
 2. Kapitel: Grundausbildung der Kandidaten für Unterricht
 an Kindergärten und Primarschulen
 1. Abschnitt: Dauer der Ausbildung - Zulassungsbedi ngungen
-Art. 6
+Art. 62
 Dauer der Ausbildung
 1
 Die Ausbildung der Kandidaten für den Unterricht an den Kindergärten und
 Primarklassen dauert im Prinzip drei Jahre.
 2
-Die Probezeit, die Praktika, die Forschungsarbeit, die eventuellen Sprachaufenthalte sind in dieser Zeitspanne enthalten.
+Die Probezeit, die Praktika, die Diplomschlussarbeit und die eventuellen
+Sprachaufenthalte sind in dieser Zeitspanne enthalten.
 Art. 7
 Zulassung
 1
@@ -94,19 +99,19 @@ Es definiert die zusätzlichen Anforderungen für Kandidaten, die sich nicht
 Art. 8
 Probezeit
 1
-Die ersten Ausbildungswochen an der PH beinhalten eine Probezeit, während
-der die zum Unterrichten notwendigen Eigenschaften und Motivationen evaluiert werden.
+Die ersten Ausbildungswochen an der PH-VS beinhalten eine Probezeit, während der die zum Unterrichten notwendigen Eigenschaften und Motivationen
+evaluiert werden.
 2
-Alle Kandidaten haben diese Probezeit zu absolvieren, nur jene, deren Fähigkeiten und Kompetenzen in den beobachteten Situationen als genügend erscheinen, werden zur weiteren Ausbildung an der PH zugelassen.
+Alle Kandidaten haben diese Probezeit zu absolvieren, nur jene, deren Fähigkeiten und Kompetenzen in den beobachteten Situationen als genügend erscheinen, werden zur weiteren Ausbildung an der PH-VS zugelassen.
 3
 Die Kandidaten können sich zur Probezeit höchstens zweimal melden.
 4
 Eine Verordnung des Staatsrates legt deren Organisation und die Bedingungen
 fest.
-Art. 9
+Art. 92
 Finanzielle Beteiligung der Studenten
-Der Staatsrat setzt den Betrag fest, der von den Studenten für die Probezeit
-und als Schulgeld zu entrichten ist.
+Der Staatsrat legt die zu entrichtenden Beträge für die Probezeit, das Schulgeld
+pro Semester sowie für die verschiedenen Spesen fest.
 
 419.1
 -3-
@@ -114,7 +119,7 @@ und als Schulgeld zu entrichten ist.
 2. Abschnitt: Ausbildungsbereiche und Ausbildungsgänge
 Art. 10
 Ausbildungsbereiche
-Das Programm der PH umfasst folgende Ausbildungsbereiche:
+Das Programm der PH-VS umfasst folgende Ausbildungsbereiche:
 a) pädagogische, psychologische und soziologische Ausbildung;
 b) Ausbildung in allgemeiner Didaktik und in Fachdidaktik;
 c) praktische Ausbildung verzahnt mit der theoretischen;
@@ -127,7 +132,7 @@ Ausbildungsgänge
 Die Grundausbildung für die Lehrpersonen ist im Prinzip die gleiche für den
 ganzen Kanton.
 2
-Auf Vorschlag der PH und im Hinblick auf die Entwicklung der pädagogischen, gesellschaftlichen und schulischen Bedürfnisse entscheidet der Staatsrat
+Auf Vorschlag der PH-VS und im Hinblick auf die Entwicklung der pädagogischen, gesellschaftlichen und schulischen Bedürfnisse entscheidet der Staatsrat
 über Differenzierungen sowohl, was die Ausbildungsgänge wie auch die Unterrichtsfächer oder die vorgeschlagenen Optionen betrifft.
 Art. 12
 Studienplan
@@ -154,26 +159,28 @@ Art. 14
 Prüfung der Kompetenzen und Kenntnisse
 1
 Im Laufe der Studien und bei Abschluss derselben absolvieren die Studenten
-der PH Prüfungen, durch welche sowohl die Kompetenzen wie auch die
+der PH-VS Prüfungen, durch welche sowohl die Kompetenzen wie auch die
 Kenntnisse evaluiert werden.
 2
 Ein Reglement legt die Promotionsbedingungen fest. Dasselbe gilt für die Abschlussexamen zur Erlangung der Lehrermächtigung.
 
 419.1
--4Art. 15
+-4Art. 152
 Diplomschlussarbeit
 1
 Jeder Student hat während seiner Ausbildung eine Diplomschlussarbeit zu
 erstellen.
 2
-Diese wird bei der Schlussbewertung mitberücksichtigt. Die Anerkennung
-dieser Arbeit wird für die Zulassung zu den Schlussexamen vorausgesetzt.
+Diese wird bei der Schlussbewertung mitberücksichtigt. Die fristgerechte
+Abgabe dieser Diplomschlussarbeit ist eine Voraussetzung für die Zulassung
+zum Abschlussexamen.
 Art. 16
 Zweite Landessprache
 1
 Bei Studienende werden von jedem Studenten als genügend erachtete Kenntnisse der zweiten Landessprache gefordert.
 2
-Die PH ist besorgt, jegliche Initiative zur Verbesserung der Fremdsprachenkompetenz zu unterstützen.
+Die PH-VS ist besorgt, jegliche Initiative zur Verbesserung der
+Fremdsprachenkompetenz zu unterstützen.
 Art. 16bis1
 1
 Die theoretische Ausbildung und die berufspraktischen Ausbildungen dauern
@@ -186,92 +193,96 @@ Fragen der Gleichwertigkeit fest.
 Art. 17
 Verliehene Titel
 1
-Die PH schlägt dem Departement die Verleihung der Lehrermächtigungen vor.
+Die PH-VS schlägt dem Departement die Verleihung der Lehrermächtigungen
+vor.
 2
 Der Staatsrat kann über die Verleihung anderer Titel entscheiden.
 
 3. Kapitel: Fort-, Weiter- und Zusatzausbildung
-Art. 18
+Art. 182
 Verantwortlichkeit
 1
-Die PH übernimmt die Verantwortung für die Fort-, Weiter- und Zusatzausbildung und zwar in den folgenden Bereichen:
-a) Bedürfnisabklärung;
-b) Ausarbeitung eines den Bedürfnissen entsprechenden Ausbildungskonzepts;
-c) Erarbeitung der Programme;
-d) Organisation, Evaluation, Kontrolle, Qualitätssicherung;
-e) Verbreitung der Information;
-f) Wiedereinstieg in den Beruf;
-g) individuelle und gemeinsame Ausbildungsprojekte;
-h) Begleitung von schulhausinternen Projekten.
+Die PH-VS übernimmt die Verantwortung für die Weiter- und Zusatzausbildung und zwar in den nachfolgenden Bereichen:
+a) Ausarbeitung eines Ausbildungskonzeptes;
+b) Erarbeitung der Programme;
+c) Organisation, Evaluation, Kontrolle, Qualitätssicherung;
+d) Verbreitung der Information;
+e) individuelle und gemeinsame Ausbildungsprojekte;
+f) Wiedereinstieg in den Lehrberuf;
+g) Begleitung von schulinternen Projekten.
 2
-Sie kann mit andern Ausbildungsinstitutionen zusammenarbeiten.
+Sie arbeitet mit den zuständigen Stellen des Departements bei der Definition
+und der Bestimmung der Prioritäten sowie der schulischen und erzieherischen
+Bedürfnisse hinsichtlich der festgelegten Zielsetzungen zusammen.
 Art. 19
 Kommission, Ernennung, Zusammensetzung
 1
-Der PH steht eine Beratungs- und Unterstützungskommission zur Seite.
+Der PH-VS steht eine Beratungs- und Unterstützungskommission zur Seite.
 2
 Die Kommission wird vom Staatsrat ernannt.
-3
-Die PH-Direktion, die den Vorsitz übernimmt sowie die beiden Adjunkte
-gehören ihr von Rechts wegen an.
 
 419.1
--54
+-53
 
+Die PH-Direktion, die den Vorsitz übernimmt sowie die beiden Adjunkte
+gehören ihr von Rechts wegen an.
+4
 Die anderen Mitglieder werden unter den Hauptpartnern des Erziehungsbereichs innerhalb und ausserhalb des Kantons ausgewählt.
 Art. 20
 Zusatzausbildung
-Bei Bedarf und im Einverständnis mit dem Departement organisiert die PH
+Bei Bedarf und im Einverständnis mit dem Departement organisiert die PH-VS
 Zusatzausbildungsangebote z.B. für Praktikumslehrer, Direktoren, Fachberater, Mediatoren, Lehrpersonen für Spezialfächer.
-Art. 21
+Art. 212
 Verliehene Titel
 1
 Das Departement verleiht:
 a) die Bestätigung für absolvierte Fort- und Weiterbildungsaktivitäten;
-b) die Zeugnisse für Zusatzausbildungen.
+b) die Zeugnisse für Zusatzausbildungen;
+c) Masters of advanced studies (MAS).
 2
 Der Staatsrat kann über die Verleihung anderer Titel entscheiden.
 
-4. Kapitel: Zusatzausbildung für Lehrpersonen
-der Sekundarstufe I und II
-Art. 22
-Zusatzausbildung
+4. Kapitel:
+
+Zusatzausbildung für Lehrpersonen der Sekundarstufe I und II
+
+Art. 222
+Ausbildungsstätten
 1
-Die Inhaber eines Lizenziats oder eines gleichwertigen Titels erwerben die
-psychopädagogische, didaktische und praktische Ausbildung entweder an der
-Universität oder an einer andern Institution, welche die Lehrermächtigung zum
-Unterrichten verleiht.
+Die Inhaber eines anerkannten Titels, der durch eine Hochschule für den Unterricht in den Schulen der Sekundarstufe I und/oder II verliehen worden ist,
+oder eines gleichwertigen Titels erwerben die psychopädagogische, didaktische
+und praktische Ausbildung entweder an der Universität oder an einer Ausbildungsstätte, die einen Titel zur Lehrermächtigung verleiht.
 2
-Bei Bedarf kann diese Ausbildung von der PH angeboten werden. In diesem
-Fall sorgt diese dafür, dass das Anforderungsniveau eine interkantonale und
-internationale Anerkennung der von ihr verliehenen Lehrermächtigungen gewährleistet.
-Art. 23
+Die PH-VS wird beauftragt, diese Ausbildung anzubieten. Sie stellt ein Anforderungsniveau sicher, das eine interkantonale und internationale Anerkennung der von ihr verliehenen Lehrermächtigungen gewährleistet.
+Art. 232
 Psychopädagogische, didaktische und praktische Ausbildung
 1
 Die psychopädagogische, didaktische und praktische Ausbildung umfasst
-einen theoretischen Unterricht an der PH sowie Praktika auf der Sekundarstufe
-I oder II.
+einen theoretischen Unterricht an der PH-VS sowie Praktika auf der Sekundarstufe I oder II.
 2
-Die Organisation der Praktika ist Sache der PH.
-Art. 24
+Die organisatorischen Modalitäten der in Absatz 1 vorgesehenen Ausbildung
+sowie die Modalitäten der Praktika werden in einer Verordnung des Staatsrats
+bestimmt, die insbesondere Folgendes festlegt:
+a) die Zulassungsbedingungen;
+b) die Dauer und den Ablauf der Ausbildung;
+c) die Ausbildungsbereiche und -gebiete;
+d) die Studienpläne;
+e) die Bewertung der Kenntnisse;
+f) die Diplomschlussarbeit;
+g) die verliehenen Titel;
+h) die Bedingungen der finanziellen Beteiligung der Kandidaten.
+
+419.1
+-6Art. 242
 Verliehene Titel
-1
-Das Departement verleiht auf Vorschlag der PH das Zusatzzeugnis für die
-absolvierte psychopädagogische, didaktische und praktische Ausbildung jener
-Lehrpersonen der Sekundarstufen I und II, welche diese Kompetenzen nicht
-laut dem Artikel 21 Absatz 1 erworben haben.
-2
-Der Staatsrat kann über die Verleihung anderer Titel entscheiden.
+Auf Vorschlag der PH-VS verleiht das Departement Titel für die Lehrermächtigung in der Sekundarstufe I und/oder II gemäss den Bestimmungen der Erziehungsdirektorenkonferenz (EDK).
 
 5. Kapitel: Besondere Ausbildungsgänge
 Art. 25
 Grundausbildung
 1
 Die Kandidaten für Ausbildung in Hauswirtschaft, in technisch angewandtem
-Gestalten, in musischen und andern ähnlichen Fächern müssen sich grundsätz-
-
-419.1
--6lich über eine eidgenössisch anerkannte Maturität ausweisen.
+Gestalten, in musischen und andern ähnlichen Fächern müssen sich grundsätzlich über eine eidgenössisch anerkannte Maturität ausweisen.
 2
 Das Departement entscheidet über die Gleichwertigkeit anderer Vorbildungen.
 3
@@ -286,7 +297,7 @@ Die psychopädagogische, didaktische und praktische Ausbildung sowie die
 fachspezifische Ausbildung werden entweder an einer kantonalen oder interkantonalen Institution erworben, welche berechtigt ist, die Lehrermächtigung
 zu verleihen.
 2
-Bei Bedarf kann diese Aufgabe der PH anvertraut werden; gegebenenfalls
+Bei Bedarf kann diese Aufgabe der PH-VS anvertraut werden; gegebenenfalls
 trifft sie die nötigen Vereinbarungen.
 Art. 27
 Ausbildung von Fächergruppenlehrpersonen
@@ -297,35 +308,34 @@ mehreren Fächern oder Lernbereichen ermöglichen.
 Sie werden in Zusammenarbeit mit den andern verantwortlichen Ausbildungspartnern erstellt und sind im Sinne eines Baukastensystems zu organisieren.
 
 6. Kapitel: Organe
-Art. 28
-Das Erziehungsdepartement
+Art. 282
+Departement für Erziehung, Kultur und Sport
 Das Departement hat in allen Fällen, für die nicht der Staatsrat zuständig ist,
 die Entscheidungsbefugnis. Es hat namentlich folgende Aufgaben zu erfüllen:
 a) es legt die Rahmenlehrpläne fest und unterbreitet sie dem Staatsrat zur Billigung;
-b) es schlägt dem Staatsrat die Ernennung des Direktors und der Professoren
-vor;
+b) es schlägt dem Staatsrat die Ernennung des Direktors und des Lehrpersonals vor;
 c) es verleiht die Lehrermächtigungen;
 d) es entscheidet über die Politik in der Fort-, Weiter- und Zusatzausbildung
 gemäss den Bedürfnissen der Schule.
-Art. 29
+
+419.1
+-7Art. 29
 Direktionsrat
 1
-Der Direktionsrat der PH beaufsichtigt den pädagogischen und administrativen Bereich der Institution.
+Der Direktionsrat der PH-VS beaufsichtigt den pädagogischen und administrativen Bereich der Institution.
 2
 Er sorgt dafür, dass die Ausbildungsprojekte den Bedürfnissen der Walliser
 Schule entsprechen, sowohl in der Grundausbildung wie in der Fort- und Weiterbildung.
 3
 Die Zusammensetzung, Organisation und Verantwortlichkeit werden vom
 Staatsrat definiert.
-
-419.1
--7Art. 30
-Professorenkonferenz
+Art. 302
+Konferenz des Lehrpersonals
 1
-Die allgemeine Professorenkonferenz der PH trifft sich so oft es von der Direktion für notwendig erachtet wird.
+Die allgemeine Konferenz des Lehrpersonals versammelt sich so oft es von
+der Direktion für notwendig erachtet wird.
 2
-Die Lehrerkonferenz jedes Studienortes trifft sich wenigstens zweimal pro
-Semester und so oft es der betreffende Adjunkt für nötig erachtet.
+Aufgehoben.
 3
 Die Konferenz hat vor allem folgende Aufgaben:
 a) sie arbeitet an der Abklärung der für die Schulorganisation wichtigen Fragen
@@ -335,57 +345,74 @@ c) sie äussert ihre Meinung bei der Verleihung der Lehrermächtigung.
 Art. 31
 Studentenvereinigung
 1
-Die Studierenden der PH können sich in einer Vereinigung zusammenschliessen.
+Die Studierenden der PH-VS können sich in einer Vereinigung zusammenschliessen.
 2
 Die Vereinigung kann bei Fragen der Studienorganisation, der Anforderungen
 zur Erlangung der Lehrermächtigung, der kulturellen und pädagogischen Animation konsultiert werden.
 
-7. Kapitel: Lehrpersonal, technisches und administratives
-Personal
+7. Kapitel: Lehrpersonal, technisches und administratives Personal, Praktikumslehrer und pädagogische Fachberater
 Art. 32
 Lehrpersonal
 1
 Das Lehrpersonal setzt sich zusammen aus:
 a) dem Direktor;
 b) den Adjunkten;
-c) den Professoren;
+c) den Professoren/Lehrbeauftragten;
 d) den Lehrbeauftragten.
 2
 Das Lehrpersonal wird vom Staatsrat ernannt.
-Art. 33
+Art. 32bis2 Gastreferenten
+Die Direktion der PH-VS kann mit dem Einverständnis der Dienststelle für
+tertiäre Bildung für eine bestimmte Zeitdauer, aber maximal für ein Jahr Gastreferenten anstellen.
+Art. 332
 Direktion
 1
-Der Staatsrat ernennt den Direktor der PH.
-2
-Sein Pflichtenheft und die Dauer des Mandats werden vom Staatsrat festgelegt.
-Art. 34
-Adjunkte des Direktors
-1
-Der Staatsrat ernennt auf Vorschlag der Direktion, nach Anhören der Professorenkonferenz, je einen Adjunkten pro Studienort.
-2
-Ihr Pflichtenheft und die Dauer der Mandate werden vom Staatsrat festgelegt.
-Art. 35
-Qualifikation der Professoren
-1
-Die Professoren der PH müssen im Besitze eines von einer Universität verliehenen oder eines als gleichwertig anerkannten Titels sein, sich über Unterrichtserfahrung ausweisen können und eine Zusatzausbildung in Erziehungswissenschaften abgeschlossen haben.
-2
-Das Anstellungsverhältnis kann einerseits aus Unterricht und andererseits aus
-Supervision der Schulpraktika, Begleitung der Diplomabschlussarbeiten, päda-
+Der Staatsrat ernennt den Direktor der PH-VS. Er legt dessen Pflichtenheft
+fest.
 
 419.1
--8gogischer Unterstützung, Lehrerfortbildung und Begleitarbeiten bestehen.
+-82
+
+Aufgehoben.
+Art. 342
+Adjunkte des Direktors
+1
+Der Staatsrat ernennt auf Vormeinung des Direktors zwei Adjunkten, die für
+eine oder mehrere Aufträge der Schule zuständig sind. Ihre Aufgaben werden in
+einem Pflichtenheft festgelegt.
+2
+Aufgehoben.
+Art. 352
+Qualifikation der Professoren/Lehrbeauftragten
+1
+Die Professoren/Lehrbeauftragten der PH-VS müssen im Besitze eines von
+einer Universität verliehenen oder eines als gleichwertig anerkannten Titels
+sein, sich über Unterrichtserfahrung ausweisen können und eine Zusatzausbildung in Erziehungswissenschaften abgeschlossen haben.
+2
+Aufgehoben.
 3
-Die Professoren für Psychopädagogik und allgemeine Didaktik, die für die
-Zusatzausbildung der Sekundar- und Mittelschullehrer verantwortlich sind,
-müssen sich über eine zusätzlich abgeschlossene Universitätsausbildung im
-Bereiche der Erziehungswissenschaften ausweisen. Ausserdem müssen sie
-entweder eine praktische Lehrerfahrung an den Orientierungs- und Mittelschulen, eine Ausbildung als Erwachsenenbildner oder eine als gleichwertig angesehene Erfahrung verfügen.
-Art. 36
+Für die Grundausbildung der Lehrpersonen der Sekundarschulen müssen die
+Professoren/Lehrbeauftragten für Psychopädagogik und allgemeine Didaktik
+über ein universitäres Nachdiplomstudium in einem Bereich der Erziehungswissenschaften oder eine für gleichwertig befundene Ausbildung verfügen.
+Ausserdem müssen sie entweder eine praktische Lehrerfahrung an einer Orientierungs- und Mittelschule, eine Ausbildung als Erwachsenenbildner oder eine
+als gleichwertig angesehene Erfahrung vorweisen können.
+Art. 362
 Rechte, Pflichten, Besoldung
 1
 Alle Rechte und Pflichten des Lehrpersonals sind in einer vom Staatsrat erlassenen und vom Grossen Rat gebilligten Verordnung festgehalten.
 2
-Die Besoldung des Lehrpersonals ist im Gesetz, das die Besoldung des Lehrpersonals der höheren Berufsschulen regelt, und in der dazugehörigen Verordnung festgehalten.
+Die Arbeitszeit der Professoren/Lehrbeauftragten wird jährlich durch die Direktion zwischen den Aufgaben der Professoren/Lehrbeauftragten (Art. 14 der
+Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule
+Wallis) und der Lehrbeauftragten (Art. 15 der Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis) aufgeteilt.
+3
+Zum Erlangen des Titels eines Professoren/Lehrbeauftragten muss die betreffende Lehrperson für einen Beschäftigungsgrad von mindestens 50 Prozent
+ernannt sein und einen Beschäftigungsgrad von mindestens acht Prozent, der
+der gängigen Unterrichtsaktivität gewidmet ist, ausweisen können.
+4
+Die Besoldung des Lehrpersonals ist im Gesetz über die Besoldung des Lehrpersonals der Lehranstalten des Kantons Wallis für eine höhere berufliche
+Ausbildung vorgesehen.
+5
+Die Jahreslöhne der Professoren/Lehrbeauftragten hängen von der prozentualen Aufgabenzuteilung ab.
 Art. 37
 Technisches und administratives Personal
 Die Dienstverhältnisse des technischen und administrativen Personals werden
@@ -394,8 +421,15 @@ Art. 38
 Praktikumslehrpersonen
 1
 Die Praktikumslehrpersonen sind erfahrene, speziell dazu ausgebildete Lehrpersonen.
-2
+
+419.1
+-92
+
 Ihr Pflichtenheft wird vom Staatsrat festgelegt.
+Art. 38bis2 Pädagogische Berater
+Die pädagogischen Berater sind in der Regel Lehrpersonen der Primar- und
+Sekundarschulen, die durch den Staatsrat je nach Bedarf teilzeitlich und/oder
+für eine beschränkte Dauer ernannt werden, um besondere Aufgaben oder Aufträge bei den Lehrpersonen ihrer Stufe wahrzunehmen.
 
 8. Kapitel: Schlussbestimmungen
 Art. 39
@@ -418,9 +452,7 @@ Abänderung des Gesetzes vom 4. Juli 1962 über das öffentliche
 Unterrichtswesen
 Nachfolgende Artikel des Gesetzes über das öffentliche Unterrichtswesen vom
 4. Juli 1962 werden wie folgt geändert:
-
-419.1
--9Art. 74, Abs. 5
+Art. 74, Abs. 5
 Die berufsspezifische Ausbildung erfolgt an einer Schule des tertiären Bereichs: der Höheren Pädagogischen Lehranstalt (PH).
 Art. 74c, und Art. 74d
 In diesen Artikeln wird im französischen Text «PH» durch «PH» ersetzt.
@@ -436,26 +468,35 @@ Referendum und Inkrafttreten
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat legt den Zeitpunkt seines Inkrafttretens fest.
-So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 4. Oktober
+
+419.1
+- 10 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 4. Oktober
 1996.
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
 Titel und Änderungen
+G über die Höhere Pädagogische Lehran stalt vom 4. Oktober 1996
+1
+Änderung vom 12. Mai 2000: n.: Art. 16bis;
+n.W.; Art. 40
+2
+Änderung vom 9. November 2006: Titel;
+n.W.: Art. 1, 2, 4, 6, 9, 15, 18, 21-24, 28, 30,
+32bis, 33-36, 38bis
+a.: aufgehoben; n .: neu; n.W .: neuer Wortlaut
 
 Publikation
 
 In Kraft
 
-G über die Höhere Pädagogische Lehran stalt vom 4. Oktober 1996
 GS/VS 1997, 55
 
 1.7.1997
 
-1
-
-Änderung vom 12. Mai 2000: n.: Art. 16bis;
-n.W.; Art. 40
 Abl. Nr. 25/2000
-a.: aufgehoben; n .: neu; n.W .: neuer Wortlaut
 
 1.1.2001
+
+Abl. Nr. 50/2006
+
+1.9.2006
