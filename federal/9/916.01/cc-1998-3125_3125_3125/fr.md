@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060811-fr-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -573,7 +573,8 @@ Art. 27
 
 Modification des annexes
 
-Le Département fédéral de l’économie (DFE) peut, après avoir consulté le Département fédéral des finances (Administration fédérale des douanes), modifier les annexes 5 et 6.
+Le Département fédéral de l’économie (DFE) peut, après avoir consulté le Département fédéral des finances (Administration fédérale des douanes), modifier les
+annexes 5 et 6.
 
 Chapitre 5
 Relevé des données, émoluments et mesures de sauvegarde
@@ -5338,10 +5339,12 @@ le ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II des O du 26 juin 2002
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en
 relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits
 agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O du 10 juin 2005
-(RO 2005 2533), le ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al.
-1 de l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006
-modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867) et le ch. I de
-l'O du DFE du 10 août 2006 (RO 2006 3435).
+(RO 2005 2533), le ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II
+al. 1 de l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006
+modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en
+relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867), le ch. I
+de l’O de l’OFAG du 25 juillet 2006, en vigueur depuis le 1er sept. 2006 (RO 2006 3311)
+et le ch. I de l’O du DFE du 10 août 2006 (RO 2006 3435).
 
 41
 
@@ -5373,8 +5376,8 @@ Contingent tarifaire
 Animaux de l’espèce porcine
 
 0103.1010
-9110
-9210
+.9110
+.9210
 
 04
 04.1
@@ -5630,8 +5633,6 @@ Contingent tarifaire
 
 05.712
 
-05.713
-
 44
 
 dont viande de bœuf figurant aux numéros
@@ -5662,8 +5663,6 @@ suivants:
 3011
 3091
 [c] au sens d’une quantité minimale
-dont solde:
-0201. 2091
 
 2000
 [a]
@@ -5672,8 +5671,6 @@ dont solde:
 [b]
 500
 [c]
-
-–
 
 916.01
 
@@ -5696,16 +5693,43 @@ Contingent tarifaire
 
 [1]
 
-3091
+05.713
+
+dont solde:
+
+–
 
 05.72
+
+dont viande de mouton figurant aux
+numéros du tarif suivants:
+
+0201. 2091
+3091
+0202. 2091
+3091
+0206. 1011
+2110
+0204. 1010
+2110
+2210
+2310
+3010
+4110
+4210
+4310
+
+4500
+[d]
+
+0205. 0010
+
+4000
+[e]
 
 05.73
 06
 06.1
-
-dont viande de mouton figurant aux
-numéros du tarif suivants:
 
 [d] au sens d’une quantité minimale
 dont viande de cheval figurant aux
@@ -5735,27 +5759,7 @@ Autres viandes:
 de volaille, y compris volaille
 en conserves et abats de volaille
 
-0202. 2091
-3091
-0206. 1011
-2110
-0204. 1010
-2110
-2210
-2310
-3010
-4110
-4210
-4310
-0205. 0010
-
-4500
-[d]
-
-4000
-[e]
 54 500
-
 0210. 1191
 
 1991
@@ -5948,6 +5952,7 @@ tarifaire (t)
 07.41.1 à
 0.7.41.3
 07.41.4
+0.741.5
 
 Beurre
 frais, non salé
@@ -5957,8 +5962,9 @@ autres
 07.5
 
 ...
+...
 Augmentation temporaire du contingent tarifaire
-pour l’an 2005
+pour l’an 2006
 autres matières grasses du lait
 «Contingent fontal»
 
@@ -5974,7 +5980,7 @@ Autres produits laitiers
 0405. 1011
 1091
 
-1011
+0405. 1011
 1091
 9010
 ex 0406. 9051
@@ -6012,13 +6018,11 @@ ex
 4021
 4029
 4081
-4089
-9011
 
 [6]
 1 100
 
-1400
+4500
 10
 2 624
 [7]
@@ -6053,6 +6057,8 @@ contingent
 tarifaire (t)
 [1]
 
+4089
+9011
 9019
 9021
 9031
@@ -6609,7 +6615,6 @@ Pommes, poires et coings, frais
 1031
 1032
 2021
-2022
 
 15 800
 [2]
@@ -6639,6 +6644,7 @@ tarifaire
 (tonnes)
 [1]
 
+2022
 2031
 2032
 18
@@ -6741,7 +6747,6 @@ tarifaire
 9011
 9031
 9041
-9051
 
 244
 
@@ -6768,6 +6773,7 @@ tarifaire
 (tonnes)
 [1]
 
+9051
 9071
 9081
 2202. 9021
@@ -6831,14 +6837,6 @@ Froment (blé) dur, pour l’alimentation humaine
 
 Céréales panifiables
 
-70 000
-[2]
-
-28
-
-Céréales secondaire destinées à l’alimentation de
-l’homme
-
 1001. 9032
 1002. 0032
 1007. 0021
@@ -6846,25 +6844,19 @@ l’homme
 2021
 9022
 9051
-1003. 0061
-1004. 0031
-1005. 9021
 
 70 000
 [2]
-
-[1] Les indications qui s’écartent du tarif général sont imprimées
-en caractères italiques gras
 
 55
 
 916.01
 
+Agriculture
+
 Numéro du
 contingent
 tarifaire
-
-Agriculture
 
 Désignation de la marchandise
 
@@ -6876,6 +6868,20 @@ tarifaire
 (tonnes)
 [1]
 
+28
+
+Céréales secondaire destinées à l’alimentation de
+l’homme
+
+1003. 0061
+1004. 0031
+1005. 9021
+
+70 000
+[2]
+
+[1] Les indications qui s’écartent du tarif général sont imprimées
+en caractères italiques gras
 [2] Dépassement du contingent tarifaire possible
 
 13. Organisation de marché: vin, jus de raisin et moût de raisin
