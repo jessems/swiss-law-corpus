@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.81"
 title: "Verordnung über die schulärztliche Betreuung im Kindergarten"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/23834/de"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/23836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5384"
 format: "pdf"
 ---
@@ -27,20 +27,20 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-Jedes Kind muss im Jahr vor seinem Eintritt in die Primarschule ärztlich
-untersucht werden.
+1 Im Lauf des Jahres vor dem Eintritt in die Primarschule wird jedes Kind
+von der amtlich bezeichneten Schulärztin oder dem amtlich bezeichneten
+Schularzt in Anwendung des Freiburger Protokolls der schulärztlichen
+Betreuung untersucht.
+2 Von der ärztlichen Untersuchung befreit werden Kinder, die
+grundsätzlich im Alter von 5 Jahren von einer Privatärztin oder einem
+Privatarzt im Rahmen der Vorsorgeuntersuchungen gemäss den
+Empfehlungen der Schweizerischen Gesellschaft für Pädiatrie SGP oder
+allenfalls nach dem Freiburger Protokoll der schulärztlichen Betreuung
+untersucht worden sind.
 Art. 2
-Die Untersuchung kann von der amtlich bezeichneten Schulärztin
-beziehungsweise vom amtlich bezeichneten Schularzt oder von einer von
-den Eltern gewählten Privatärztin beziehungsweise einem von ihnen
-gewählten Privatarzt durchgeführt werden. Die Privatärztin oder der
-Privatarzt muss das Freiburger Protokoll der schulärztlichen Betreuung
-sowie den kantonalen Tarif anwenden.
-Art. 3
-Die Untersuchung dauert je Kind rund eine halbe Stunde und findet
-vorzugsweise in der Praxis der Ärztin oder des Arztes oder im Schuldienst
-der Gemeinde statt. Sie kann ausnahmsweise im Kindergarten erfolgen,
-wenn ein geeigneter Raum zur Verfügung steht.
+1 Die Untersuchung durch die amtlich bezeichnete Schulärztin oder den
+amtlich bezeichneten Schularzt geht zu Lasten der Gemeinden; dabei gilt
+der Tarif nach Artikel 13.
 
 1
 
@@ -48,6 +48,15 @@ Schulärztliche Betreuung im Kindergarten – V
 
 821.0.81
 
+2 Die Untersuchung durch eine Privatärztin oder einen Privatarzt geht zu
+
+Lasten der Eltern; die Kostenübernahme durch die obligatorische
+Krankenversicherung (Art. 12 Bst. a KLV) ist vorbehalten.
+Art. 3
+Die Untersuchung dauert je Kind rund eine halbe Stunde und findet
+vorzugsweise in der Praxis der Ärztin oder des Arztes oder im Schuldienst
+der Gemeinde statt. Sie kann ausnahmsweise im Kindergarten erfolgen,
+wenn ein geeigneter Raum zur Verfügung steht.
 Art. 4
 1 Zu Beginn des Kindergartenjahrs benachrichtigt die Gemeinde alle Eltern
 von Kindern, die im folgenden Jahr in die obligatorische Schule eintreten
@@ -56,9 +65,11 @@ Mitteilung die vom Kantonsarztamt gelieferten Unterlagen bei.
 2 Im Laufe des letzten Schulhalbjahres erinnert die Gemeinde die Eltern an
 diese Verpflichtung.
 Art. 5
-Das Formular über die Wahl der Ärztin oder des Arztes muss der
-Kindergärtnerin zurückgegeben werden; diese leitet es an die Schulärztin
-oder den Schularzt weiter.
+Die Eltern verlangen von der Privatärztin oder dem Privatarzt eine
+Bescheinigung über die Untersuchung des Kindes entsprechend den
+Anforderungen nach Artikel 1 Abs. 2. Sie händigen die Bescheinigung der
+Lehrperson der Kindergartenklasse aus, und diese leitet sie an die
+Schulärztin oder den Schularzt weiter.
 Art. 6
 Die Schulärztinnen und Schulärzte arbeiten für die Organisation der von
 ihnen durchzuführenden Untersuchungen mit den Gemeindebehörden und
@@ -72,12 +83,22 @@ Art. 8
 Die Untersuchung des Sehvermögens kann entweder von der Ärztin oder
 dem Arzt, einer diplomierten Augenoptikerin oder einem diplomierten
 Augenoptiker mit Bewilligung zur selbständigen Berufsausübung oder
+2
+
+821.0.81
+
+Schulärztliche Betreuung im Kindergarten – V
+
 einer
 Schulkrankenschwester
-oder
-einem
-Schulkrankenpfleger
 vorgenommen werden.
+
+oder
+
+einem
+
+Schulkrankenpfleger
+
 Art. 9
 1 Die für dieses Alter empfohlenen freiwilligen und unentgeltlichen
 Impfungen gegen Tetanus, Keuchhusten, Kinderlähmung sowie Masern,
@@ -85,19 +106,12 @@ Mumps und Röteln (Infanrix® DTPa-IPV und MMR) werden auf
 Verlangen der Eltern während dieses Arztbesuchs verabreicht.
 2 Die Auffrischimpfung gegen Diphterie wird ebenfalls bei diesem Besuch
 verabreicht, es sei denn, die Eltern lehnten dies ausdrücklich ab.
-
-2
-
-Schulärztliche Betreuung im Kindergarten – V
-
-821.0.81
-
 Art. 10
 Das Datum des Arztbesuchs, die Ergebnisse der Untersuchung des Sehund Hörvermögens sowie das Gewicht und die Grösse des Kindes müssen
 auf der Gesundheitskarte eingetragen werden, die den Eltern mit dem
 Impfausweis übergeben wird.
 Art. 11
-1 Das medizinische Dossier, das nach den Artikeln 56 ff. des
+Das medizinische Dossier, das nach den Artikeln 56 ff. des
 Gesundheitsgesetzes vom 16. November 1999 von der Schulärztin oder
 dem Schularzt für jede Schülerin und jeden Schüler geführt wird, ist nur
 dieser Ärztin oder diesem Arzt und je nach Notwendigkeit der
@@ -106,6 +120,8 @@ Schulkrankenschwester oder dem Schulkrankenpfleger zugänglich.
 in der Gemeindeschreiberei aufbewahrt werden.
 3 Verlässt das Kind die Gemeinde, so muss das Dossier mit der neuen
 Adresse unverzüglich dem Kantonsarztamt zugestellt werden.
+1
+
 Art. 12
 1 Während des ersten Primarschuljahrs sammelt die Lehrperson die
 Gesundheitskarten ein und schickt sie der Schulärztin oder dem Schularzt
@@ -114,24 +130,26 @@ zur Überprüfung.
 Weihnachtsferien bei der Schulärztin oder dem Schularzt nachgeholt
 werden.
 Art. 13
-1 Die von den Schulärztinnen und Schulärzten oder Privatärztinnen und
-Privatärzten durchgeführten Untersuchungen werden mit 14,67 Punkten
-(TARMED UV/KV/IV) je 5 Minuten verrechnet. Für Administratives, die
-Vorbereitung der Visite und die Fahrten werden 5 Minuten je Kind
-bewilligt.
-2 Untersuchungen durch Schulkrankenschwestern und Schulkrankenpfleger
-oder diplomierte Augenoptikerinnen und -optiker werden der Gemeinde
-nach einem vorher vereinbarten Tarif verrechnet.
-Art. 14
-Die Schulärztin oder der Schularzt, die Schulkrankenschwester oder der
-Schulkrankenpfleger und die Augenoptikerin oder der Augenoptiker
-
+1 Die Untersuchung durch die Schulärztin oder den Schularzt wird mit
+einer Pauschale von 90 Franken verrechnet; allfällige Fahrkosten sind
 3
 
 Schulärztliche Betreuung im Kindergarten – V
 
 821.0.81
 
+inbegriffen. Dieser Betrag basiert auf dem Jahresdurchschnitt des
+Konsumentenpreisindexes 2005, d.h. 99,4 Punkten (Dezember 2005 = 100
+Pt.). Er wird angepasst, wenn der Jahresdurchschnitt des
+Konsumentenpreisindexes gegenüber dem Jahresdurchschnitt, der für die
+Festsetzung des geltenden Betrags berücksichtigt wurde, um mehr als 3
+Punkte steigt; die Anpassung wird auf das folgende Schuljahr wirksam.
+2 Untersuchungen durch Schulkrankenschwestern und Schulkrankenpfleger
+oder diplomierte Augenoptikerinnen und -optiker werden der Gemeinde
+nach einem vorher vereinbarten Tarif verrechnet.
+Art. 14
+Die Schulärztin oder der Schularzt, die Schulkrankenschwester oder der
+Schulkrankenpfleger und die Augenoptikerin oder der Augenoptiker
 senden die Rechnung gemäss Vereinbarung mindestens einmal jährlich an
 die Gemeinde oder an den Schulkreis.
 Art. 15
@@ -154,3 +172,9 @@ gesetzt.
 2004 in Kraft gesetzt.
 
 4
+
+Schulärztliche Betreuung im Kindergarten – V
+
+821.0.81
+
+5
