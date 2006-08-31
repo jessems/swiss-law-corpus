@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060801-fr-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats ayant conclu des accords de libre-échange
 (excepté la CE et l’AELE)
-du 27 juin 1995 (Etat le 18 juillet 2006)
+du 27 juin 1995 (Etat le 29 août 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -60,7 +60,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1e
 6
 Entrée en vigueur fixée ultérieurement.
 7
-Entrée en vigueur fixée ultérieurement.
+Entrée en vigueur le 1er sept. 2006 selon l'O du 24 août 2006 (RO 2006 3429).
 8
 Introduit par le ch. I de l’O du 22 août 2001, en vigueur depuis le 1er oct. 2001
 (RO 2001 2130).
@@ -271,15 +271,13 @@ Iles Féroé d’autre part, sur le libre-échange entre la Suisse et les Iles F
 
 art. 3 à 7 de l’accord du 19 juin 1997 entre les Etats de l’AELE et le
 Royaume du Maroc (MA), et arrangement du 19 juin 1997 sous la forme
-d’un échange de lettres entre la Confédération suisse et le Royaume du
-Maroc relatif au commerce des produits agricoles32,
+d’un échange de lettres entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles32,
 
 7.
 
 art. 3 à 7 de l’accord intérimaire du 30 novembre 1998 entre les Etats de
 l’AELE et l’OLP agissant pour le compte de l’Autorité palestinienne (PS), et
-arrangement du 30 novembre 1998 sous la forme d’un échange de lettres
-entre la Confédération suisse et l’Autorité palestinienne relatif au commerce
+arrangement du 30 novembre 1998 sous la forme d’un échange de lettres entre la Confédération suisse et l’Autorité palestinienne relatif au commerce
 des produits agricoles33,
 
 26

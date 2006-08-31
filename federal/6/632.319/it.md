@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordinanza del 27 giugno 1995 sulle aliquote di dazio per le merci nel traffico con partner di libero scambio (esclusi gli Stati membri dell'UE e dell'AELS) (Ordinanza sul libero scambio 2)"
 lang: "it"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060801-it-pdf-a.pdf"
+version: "2006-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20060901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20060901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulle aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di libero scambio
 (escluse l’AELS e la CE)
-del 27 giugno 1995 (Stato 18 luglio 2006)
+del 27 giugno 1995 (Stato 29 agosto 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -32,18 +32,16 @@ Dazi d’importazione
 
 Per le merci provenienti dalla Turchia, dalle Isole Feroe, da Israele, dalla Romania,
 dalla Bulgaria, dal Marocco, dalla Cisgiordania e dalla Striscia di Gaza, dalla Macedonia, dal Messico, dalla Croazia, dalla Giordania, da Singapore, dal Cile, dalla
-Tunisia, dal Libano nonché dalla Repubblica di Corea che fruiscono del trattamento
-preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 fanno
+Tunisia, dal Libano6 nonché dalla Repubblica di Corea7 che fruiscono del trattamento preferenziale giusta gli accordi e le convenzioni menzionati nell’allegato 1 fanno
 stato le aliquote di dazio fissate nell’allegato 2.
-Art. 1a6
+Art. 1a8
 
 Contingenti tariffali
 
-1 ...7
+1 ...9
 2 La proposta di sdoganamento di merci che fanno parte di contingenti tariffali
 
-conformemente all’allegato 2 deve essere effettuata per via elettronica.8
-
+conformemente all’allegato 2 deve essere effettuata per via elettronica.10
 RU 1995 2695
 1
 RS 946.201
@@ -56,13 +54,17 @@ Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 200
 (RU 2006 795).
 5
 Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
-(RU 2006 2863). Per il Libano e la Repubblica di Corea l’entrata in vigore sarà stabilita
-ulteriormente.
+(RU 2006 2863).
 6
-Introdotto dal n. I dell’O del 22 ago. 2001, in vigore dal 1° ott. 2001 (RU 2001 2130).
+Per il Libano l’entrata in vigore sarà stabilita ulteriormente.
 7
-Abrogato dal n. I dell’O del 28 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2863).
+Entrata in vigore per la Repubblica di Corea: 1° set. 2006 giusta l'O del 24 ago. 2006
+(RU 2006 3429).
 8
+Introdotto dal n. I dell’O del 22 ago. 2001, in vigore dal 1° ott. 2001 (RU 2001 2130).
+9
+Abrogato dal n. I dell’O del 28 giu. 2006, con effetto dal 1° ago. 2006 (RU 2006 2863).
+10
 Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
 (RU 2006 795).
 
@@ -75,8 +77,8 @@ Ordinamento tariffale AELS
 3 Per le importazioni effettuate nei limiti dei contingenti tariffali, le aliquote di dazio
 
 preferenziale di cui all’allegato 2 sono attribuite nell’ordine di accettazione delle
-dichiarazioni, fino ad esaurimento del rispettivo contingente.9
-4 ... 10
+dichiarazioni, fino ad esaurimento del rispettivo contingente.11
+4 ... 12
 5 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
 
 nica, lo stato d’utilizzazione dei contingenti tariffali.
@@ -93,7 +95,7 @@ Misure protezionistiche all’esportazione
 
 1 D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale del-
 
-l’economia11 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
+l’economia13 può sospendere le aliquote preferenziali di cui all’allegato 3 o far
 dipendere l’esportazione delle merci da certe condizioni o oneri al fine di evitare
 che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o all’Associazione europea di libero scambio o in Paesi con i quali non sono
 stati conclusi accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione
@@ -108,19 +110,19 @@ Disposizioni in materia d’origine
 Le aliquote di dazio fissate negli allegati alla presente ordinanza sono applicabili
 solo alle merci che adempiono le condizioni d’origine di cui nei protocolli agli
 accordi e negli allegati alle convenzioni contenute nel preambolo.
-Art. 4a12
+Art. 4a14
 
 Preferenza doganale in base all’utilizzo della merce
 
 Se l’attribuzione di preferenze doganali è vincolata a un determinato utilizzo della
 merce, si applicano le disposizioni dell’articolo 40 dell’ordinanza del 10 luglio
-192613 alla legge sulle dogane.
+192615 alla legge sulle dogane.
 
-9
-10
 11
 12
 13
+14
+15
 
 2
 
@@ -150,42 +152,42 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 a.
 
-ordinanza del 25 marzo 199214 sulle aliquote di dazio per le merci nel traffico con la Turchia;
+ordinanza del 25 marzo 199216 sulle aliquote di dazio per le merci nel traffico con la Turchia;
 
 b.
 
-ordinanza del 24 giugno 199215 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
+ordinanza del 24 giugno 199217 sulle aliquote di dazio per le merci nel traffico con la Repubblica federativa ceca e slovacca;
 
 c.
 
-ordinanza del 14 dicembre 199216 sulle aliquote di dazio per le merci nel
+ordinanza del 14 dicembre 199218 sulle aliquote di dazio per le merci nel
 traffico con Israele;
 
 d.
 
-ordinanza del 31 marzo 199317 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
+ordinanza del 31 marzo 199319 sulle aliquote di dazio per le merci nel traffico con gli Stati Baltici (Estonia, Lettonia, Lituania);
 
 e.
 
-ordinanza del 26 aprile 199318 sulle aliquote di dazio per le merci nel traffico con la Romania;
+ordinanza del 26 aprile 199320 sulle aliquote di dazio per le merci nel traffico con la Romania;
 
 f.
 
-ordinanza del 14 giugno 199319 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
+ordinanza del 14 giugno 199321 sulle aliquote di dazio per le merci nel traffico con la Bulgaria;
 
 g.
 
-ordinanza del 30 settembre 199320 sulle aliquote di dazio per le merci nel
+ordinanza del 30 settembre 199322 sulle aliquote di dazio per le merci nel
 traffico con l’Ungheria;
 
 h.
 
-ordinanza del 12 novembre 199321 sulle aliquote di dazio per le merci nel
+ordinanza del 12 novembre 199323 sulle aliquote di dazio per le merci nel
 traffico con la Polonia;
 
 i.
 
-ordinanza del 14 marzo 199422 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
+ordinanza del 14 marzo 199424 sulle aliquote di dazio per le merci nel traffico con le Isole Färöer
 
 Art. 7
 
@@ -193,8 +195,6 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1995.
 
-14
-15
 16
 17
 18
@@ -202,6 +202,8 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 20
 21
 22
+23
+24
 
 [RU 1992 823 1315 art. 5 n. 3, 1994 1430 art. 5]
 [RU 1992 1315, 1994 1430 art. 7]
@@ -219,65 +221,65 @@ La presente ordinanza entra in vigore il 1° luglio 1995.
 
 Ordinamento tariffale AELS
 
-Allegato 123
+Allegato 125
 
 Elenco degli accordi e delle convenzioni in forma di
 scambi di lettere, citati nell’ingresso
 1.
 
-Articoli 3–6 dell’Accordo del 10 dicembre 199124 tra i Paesi dell’AELS e la
+Articoli 3–6 dell’Accordo del 10 dicembre 199126 tra i Paesi dell’AELS e la
 Turchia (TR), e Accordo in forma di scambio di lettere del 10 dicembre
 1991 tra la Confederazione Svizzera e la Turchia relativo al commercio dei
 prodotti agricoli,
 
 2.
 
-Articoli 3–6 dell’Accordo del 17 settembre 199225 tra gli Stati dell’AELS e
+Articoli 3–6 dell’Accordo del 17 settembre 199227 tra gli Stati dell’AELS e
 Israele (IL), e Accordo in forma di scambio di lettere del 17 settembre 1992
 tra la Confederazione Svizzera e Israele relativo al commercio di prodotti
 agricoli,
 
 3.
 
-Articoli 3–7 dell’Accordo del 10 dicembre 199226 tra gli Stati dell’AELS e
+Articoli 3–7 dell’Accordo del 10 dicembre 199228 tra gli Stati dell’AELS e
 la Romania (RO), e Accordo in forma di scambio di lettere del 12 marzo
 1993 tra la Confederazione Svizzera e la Romania relativo al commercio di
 prodotti agricoli,
 
 4.
 
-Articoli 3–7 dell’Accordo del 29 marzo 199327 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 29 marzo 199329 tra gli Stati dell’AELS e la
 Repubblica di Bulgaria (BG), e Accordo in forma di scambio di lettere del
 29 marzo 1993 tra la Confederazione Svizzera e la Repubblica di Bulgaria
 relativo al commercio di prodotti agricoli,
 
 5.
 
-Articoli 3–4 dell’Accordo del 12 gennaio 199428 tra i governi della Svizzera,
+Articoli 3–4 dell’Accordo del 12 gennaio 199430 tra i governi della Svizzera,
 della Danimarca e delle Isole Feroe, sul libero scambio tra la Svizzera e le
 Isole Feroe (FO),
 
 6.
 
-Articoli 3–7 dell’Accordo del 19 giugno 199729 tra gli Stati dell’AELS e il
+Articoli 3–7 dell’Accordo del 19 giugno 199731 tra gli Stati dell’AELS e il
 Regno del Marocco (MA), e Accordo in forma di scambio di lettere del
 19 giugno 1997 tra la Confederazione Svizzera e il Regno del Marocco relativo al commercio dei prodotti agricoli,
 
 7.
 
-Articoli 3–7 dell’Accordo interinale del 30 novembre 199830 tra gli Stati
+Articoli 3–7 dell’Accordo interinale del 30 novembre 199832 tra gli Stati
 dell’AELS e l’OLP, per conto dell’Autorità palestinese (PS), e Accordo in
 forma di scambio di lettere del 30 novembre 1998 tra la Confederazione
 Svizzera e l’Autorità palestinese, relativo al commercio dei prodotti agricoli,
 
-23
-24
 25
 26
 27
 28
 29
 30
+31
+32
 
 4
 
@@ -298,61 +300,59 @@ accordi di libero scambio (escluse l’AELS e la CE)
 
 8.
 
-Articoli 3–7 dell’Accordo del 19 giugno 200031 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 19 giugno 200033 tra gli Stati dell’AELS e la
 Repubblica di Macedonia (MK), e Accordo in forma di scambio di lettere
 del 19 giugno 2000 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli,
 
 9.
 
-Articoli 3–7 dell’Accordo del 27 novembre 200032 tra gli Stati dell’AELS e
-il Messico (MX), e Accordo in materia agricola del 27 novembre 200033 tra
+Articoli 3–7 dell’Accordo del 27 novembre 200034 tra gli Stati dell’AELS e
+il Messico (MX), e Accordo in materia agricola del 27 novembre 200035 tra
 la Svizzera e il Messico,
 
 10.
 
-Articoli 3–7 dell’Accordo del 21 giugno 200134 tra gli Stati dell’AELS e la
+Articoli 3–7 dell’Accordo del 21 giugno 200136 tra gli Stati dell’AELS e la
 Croazia (HR), e Accordo in forma di scambio di lettere del 21 giugno 2001
 tra la Svizzera e la Croazia,
 
 11.
 
-Articoli 4–8 dell’Accordo del 21 giugno 200135 tra gli Stati dell’AELS e il
+Articoli 4–8 dell’Accordo del 21 giugno 200137 tra gli Stati dell’AELS e il
 Regno di Giordania (JO), e Accordo in forma di scambio di lettere del
 21 giugno 2001 tra la Svizzera e il Regno di Giordania,
 
 12.
 
-Articoli 3–11 dell’Accordo del 26 giugno 200236 tra gli Stati dell’AELS e la
+Articoli 3–11 dell’Accordo del 26 giugno 200238 tra gli Stati dell’AELS e la
 Repubblica di Singapore (SG), e Accordo in materia agricola del 26 giugno
-200237 tra la Svizzera e la Repubblica di Singapore,
+200239 tra la Svizzera e la Repubblica di Singapore,
 
 13.
 
-Articoli 4–15 dell’Accordo del 26 giugno 200338 tra gli Stati dell’AELS e la
+Articoli 4–15 dell’Accordo del 26 giugno 200340 tra gli Stati dell’AELS e la
 Repubblica del Cile (CL), e Accordo in materia agricola del 26 giugno 2003
 tra la Svizzera e la Repubblica del Cile,
 
 14.
 
-Articoli 2–10 dell’Accordo del 17 dicembre 200439 tra gli Stati dell’AELS e
+Articoli 2–10 dell’Accordo del 17 dicembre 200441 tra gli Stati dell’AELS e
 la Repubblica Tunisina (TN), e Accordo in forma di scambio di lettere del
 17 dicembre 2004 tra la Confederazione Svizzera e la Repubblica Tunisina
 relativo al commercio dei prodotti agricoli,
 
 15.
 
-Articoli 2–10 dell’Accordo del 24 giugno 200440 tra gli Stati dell’AELS e la
+Articoli 2–10 dell’Accordo del 24 giugno 200442 tra gli Stati dell’AELS e la
 Repubblica Libanese (LB), e Accordo in materia agricola del 24 giugno
-200441 tra la Confederazione Svizzera e la Repubblica Libanese,
+200443 tra la Confederazione Svizzera e la Repubblica Libanese,
 
 16.
 
-Articoli 1.3 e 1.5–2.6 dell’Accordo del 15 dicembre 200542 tra gli Stati
+Articoli 1.3 e 1.5–2.6 dell’Accordo del 15 dicembre 200544 tra gli Stati
 dell’AELS e la Repubblica di Corea (KR), e Accordo in materia agricola del
-15 dicembre 200543 tra la Confederazione Svizzera e la Repubblica di Corea.
+15 dicembre 200545 tra la Confederazione Svizzera e la Repubblica di Corea.
 
-31
-32
 33
 34
 35
@@ -364,6 +364,8 @@ dell’AELS e la Repubblica di Corea (KR), e Accordo in materia agricola del
 41
 42
 43
+44
+45
 
 RS 0.632.315.201.1
 RS 0.632.315.631.1
@@ -385,7 +387,7 @@ RS 0.632.312.811.1; FF 2006 899
 
 Ordinamento tariffale AELS
 
-Allegato 244
+Allegato 246
 Voce di tariffa
 
 Aliquota preferenziale
@@ -426,7 +428,7 @@ applicabile
 10 91
 20 11
 20 91
-44
+46
 
 esente
 80.—
@@ -509,7 +511,7 @@ SG, CL, KR
 BG, KR
 TR, IL, RO, MX, SG, CL, KR, LB
 TR, IL, RO, MX, SG, CL
-(TR, IL)[45], RO, MX, SG, CL, KR
+(TR, IL)[47], RO, MX, SG, CL, KR
 TR, IL, RO, MX, SG, CL, KR, LB
 TR, IL, RO, MX, SG, CL, KR
 TR, IL, RO, MX, SG, CL, KR, LB
@@ -530,7 +532,7 @@ RO, BG, CL, KR
 
 Nuovo testo giusta il n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006
 (RU 2006 2863).
-[45] animali di questa voce, esclusi i conigli
+[47] animali di questa voce, esclusi i conigli
 
 6
 
@@ -761,12 +763,12 @@ esente
 25.—
 em
 
-[46]
-[47]
 [48]
 [49]
 [50]
 [51]
+[52]
+[53]
 
 8
 
@@ -817,13 +819,13 @@ CL, KR
 RO, BG, JO, CL, KR, LB
 RO, BG, JO, CL, KR, LB
 RO, BG, JO, CL, KR, LB
-TR[46], RO, BG, JO, CL, KR
-(RO, BG)[46]
+TR[48], RO, BG, JO, CL, KR
+(RO, BG)[48]
 RO, BG, CL, KR
 RO, BG, CL, KR
 RO, BG, CL, KR
-TR[46], RO, BG
-(RO, BG)[46]
+TR[48], RO, BG
+(RO, BG)[48]
 CL, KR
 RO, BG, CL, KR
 RO, BG, CL, KR
@@ -833,17 +835,17 @@ TR, RO, BG, CL
 KR
 TR, RO, BG
 CL, KR
-TR[46], RO, BG, KR
-(RO, BG)[46]
+TR[48], RO, BG, KR
+(RO, BG)[48]
 CL
 RO, BG
 KR
 TR
 KR
 (RO, BG, MA, PS, MK, MX, HR, JO, SG, CL,
-TN, KR, LB)[47]
-BG[48], TN[49], LB[49] + [50]
-TN[51], KR
+TN, KR, LB)[49]
+BG[50], TN[51], LB[51] + [52]
+TN[53], KR
 CL, KR
 CL, KR
 CL, KR
@@ -911,11 +913,11 @@ esente
 00 90
 0505. 10 10/10 90
 90 19/90 90
-[52]
-[53]
 [54]
 [55]
 [56]
+[57]
+[58]
 
 38.—
 19.—
@@ -973,18 +975,18 @@ HR
 LB
 MK, MX
 JO, CL, KR, LB
-MX[52]
-MX[53]
-CL, KR[53]
-MX[53]
-CL, KR[53]
+MX[54]
+MX[55]
+CL, KR[55]
+MX[55]
+CL, KR[55]
 TR, IL
 RO, BG, MK
 PS
-MX, CL, PS[54], KR, LB
-MX[55]
+MX, CL, PS[56], KR, LB
+MX[57]
 HR
-HR[56]
+HR[58]
 MX, SG, CL, KR
 TR, IL, MX, SG, KR
 TR, IL, MX, SG, KR
@@ -1082,8 +1084,8 @@ esente
 
 20.—
 
-[57]
-[58]
+[59]
+[60]
 
 10
 
@@ -1145,12 +1147,12 @@ KR
 KR
 KR
 KR
-(TR, IL, MK)[57]
-CL[57]
+(TR, IL, MK)[59]
+CL[59]
 TR, IL
-LB[57]
-CL[58]
-KR, LB[58]
+LB[59]
+CL[60]
+KR, LB[60]
 MK
 TR, IL
 CL, KR, LB
@@ -1257,10 +1259,10 @@ esente
 
 esente
 
-[59]
-[60]
 [61]
 [62]
+[63]
+[64]
 
 632.319
 
@@ -1280,12 +1282,12 @@ meno
 3.—
 
 MX
-SG[59]
+SG[61]
 MX
 MX, KR
 MX
-MX, JO[60]
-SG[59]
+MX, JO[62]
+SG[61]
 TR, IL, RO, BG, MA, MX, JO, CL, TN, KR, LB
 TR
 IL, RO, MA, MX, JO, CL, TN, KR, LB
@@ -1301,14 +1303,14 @@ CL, KR, LB
 MA, MX, JO
 MA, PS, MK, JO, CL, KR, LB
 HR
-TN[61]
-(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+TN[63]
+(TR, IL, RO, BG)[64], MA, PS, MK, MX, HR,
 JO, CL, TN, KR, LB
-(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+(TR, IL, RO, BG)[64], MA, PS, MK, MX, HR,
 JO, CL, TN, KR, LB
-(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+(TR, IL, RO, BG)[64], MA, PS, MK, MX, HR,
 JO, CL, TN, KR, LB
-(TR, IL, RO, BG)[62], MA, PS, MK, MX, HR,
+(TR, IL, RO, BG)[64], MA, PS, MK, MX, HR,
 JO, CL, TN, KR, LB
 MA, MK, MX, HR, JO, SG, CL, KR, LB
 TR, IL, RO, MA, MK, MX, HR, JO, CL, KR,
@@ -1381,9 +1383,9 @@ applicabile
 90 21/90 28
 90 30/90 31
 90 40/90 41
-[63]
-[64]
 [65]
+[66]
+[67]
 
 12
 
@@ -1463,18 +1465,18 @@ RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
 RO, BG, MA, MK, MX, HR, JO, CL, KR, LB
 TR, IL, MA, MX, JO, CL, KR, LB
 RO
-TR, IL[63], MA, MX, JO, CL, KR, LB
+TR, IL[65], MA, MX, JO, CL, KR, LB
 RO
 IL, RO, MA, PS, MK, HR, JO, CL, KR, LB
-IL[64], RO, MA, PS, MK, HR, JO, CL, KR, LB
+IL[66], RO, MA, PS, MK, HR, JO, CL, KR, LB
 RO, MA, JO, CL, KR, LB
 RO, MA, JO, CL, KR, LB
 RO, MA, JO, CL, KR, LB
 RO, MA, MK, HR, JO, CL, KR, LB
 IL, MA, PS, HR, JO, CL, KR, LB
-IL[65], MA, PS, HR, JO, CL, KR, LB
+IL[67], MA, PS, HR, JO, CL, KR, LB
 IL, MA, HR, JO, CL, KR, LB
-IL[65], MA, HR, JO, CL, KR, LB
+IL[67], MA, HR, JO, CL, KR, LB
 MA, PS, HR, JO, CL, KR, LB
 MA, HR, JO, CL, KR, LB
 MA, HR, JO, CL, KR, LB
@@ -1548,8 +1550,8 @@ applicabile
 10 11
 20 10/20 11
 20 90
-[66]
-[67]
+[68]
+[69]
 
 3.50
 esente
@@ -1616,38 +1618,38 @@ TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
 TN, KR, LB
 TR, IL, RO, BG, MA, MK, HR
 JO, KR, LB
-(TR, IL)[62], MA, CL, KR
+(TR, IL)[64], MA, CL, KR
 RO, BG
 RO, BG, MA, CL, KR
-(TR, IL)[62], MA, CL, TN, KR
+(TR, IL)[64], MA, CL, TN, KR
 RO, BG
 RO, BG, MA, CL, TN, KR
-(TR, IL)[62], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[64], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[68], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[69], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[68], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[69], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[68], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[69], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[66], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[68], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[67], MA, PS, MK, JO, CL, KR, LB
+(TR, IL)[69], MA, PS, MK, JO, CL, KR, LB
 RO, BG
-(TR, IL)[62], MA
+(TR, IL)[64], MA
 RO
-(TR, IL)[62], MA, CL, TN, KR, LB
+(TR, IL)[64], MA, CL, TN, KR, LB
 RO
 RO, MA, CL, TN, KR, LB
-(TR, IL)[62], MA, CL, TN, KR, LB
+(TR, IL)[64], MA, CL, TN, KR, LB
 RO
-(TR, IL)[62], MA, HR, JO, CL, TN, KR, LB
+(TR, IL)[64], MA, HR, JO, CL, TN, KR, LB
 RO
 RO, MA, HR, JO, CL, TN, KR, LB
 MA, MX, HR, JO, CL, KR, LB
@@ -1739,8 +1741,6 @@ esente
 esente
 esente
 
-[68]
-[69]
 [70]
 [71]
 [72]
@@ -1750,6 +1750,8 @@ esente
 [76]
 [77]
 [78]
+[79]
+[80]
 
 14
 
@@ -1766,8 +1768,8 @@ meno
 
 HR
 JO, CL, KR, LB
-(TR, IL)[62], MA, HR, JO, CL, KR, LB
-(TR, IL)[68]
+(TR, IL)[64], MA, HR, JO, CL, KR, LB
+(TR, IL)[70]
 RO, BG, PS
 TR, IL, RO, BG, MA, PS, HR, JO, CL, KR, LB
 IL, MA, PS, HR, JO, CL, KR, LB
@@ -1787,23 +1789,23 @@ MA
 HR, JO, CL, KR, LB
 IL, MA, PS, HR, JO, CL, KR, LB
 TR, IL, MA, HR, CL, KR, LB
-JO[69]
-IL[70], MA
+JO[71]
+IL[72], MA
 HR, CL, KR, LB
-(TR, MA, TN)[71], IL[72], PS[86]
-HR, JO[71] + [73], CL, KR, LB[74]
-JO[75] + [76], LB[76]
+(TR, MA, TN)[73], IL[74], PS[88]
+HR, JO[73] + [75], CL, KR, LB[76]
+JO[77] + [78], LB[78]
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR
 LB
 TR, IL, MA, PS, JO, SG, CL, TN, KR, LB
 TR, IL, MA, MX, JO, SG, CL, KR, LB
-MA, MX, JO, TN[77], KR, LB
+MA, MX, JO, TN[79], KR, LB
 TR, KR, LB
 TR, KR, LB
 TR, KR
-(TR, IL, PS, JO) [78], MA[78] + [79], MX[79],
-SG[80], KR[80] + [81], LB[80]
+(TR, IL, PS, JO) [80], MA[80] + [81], MX[81],
+SG[82], KR[82] + [83], LB[82]
 
 importati dal 16.10.–31.10./1.4.–31.5.
 di tipo «Baladi»
@@ -1868,14 +1870,14 @@ esente
 33 99
 39 19
 39 99
-[79]
-[80]
 [81]
 [82]
 [83]
 [84]
 [85]
 [86]
+[87]
+[88]
 
 esente
 
@@ -1933,14 +1935,14 @@ TR, IL, RO, BG, MA, MX, SG, CL, KR
 MK, CL, KR
 MA, TN
 MA, MK
-(TR, IL, MA, MK, TN, KR)[82]
-CL[83]
-IL[84]
-(TR, IL, MA, TN)[82]
-CL[83]
-IL[84, RO[85], MK
+(TR, IL, MA, MK, TN, KR)[84]
+CL[85]
 IL[86]
-KR[82]
+(TR, IL, MA, TN)[84]
+CL[85]
+IL[86, RO[87], MK
+IL[88]
+KR[84]
 RO, BG
 RO, BG
 RO, BG
@@ -2045,8 +2047,8 @@ esente
 30 00
 40 00
 50 00
-[87]
-[88]
+[89]
+[90]
 
 16
 
@@ -2120,20 +2122,20 @@ TR, IL
 MA
 CL, KR, LB
 TR, IL, MX, SG, CL, KR, LB
-TR, IL, MA[87], PS, MX, CL, TN, KR, LB
-TR, IL, MA[87], PS, MX, CL, TN, KR, LB
-CL[88]
+TR, IL, MA[89], PS, MX, CL, TN, KR, LB
+TR, IL, MA[89], PS, MX, CL, TN, KR, LB
+CL[90]
 TR
 TR
-TR, (MA, SG) [87], CL[88]
+TR, (MA, SG) [89], CL[90]
 RO, BG
 RO, BG
-RO, BG, (MA, SG) [87], MX, CL, KR, LB
+RO, BG, (MA, SG) [89], MX, CL, KR, LB
 TR, RO, BG
 TR, RO, BG
-TR, RO, BG, (MA, SG)[87], MX, CL, KR, LB
+TR, RO, BG, (MA, SG)[89], MX, CL, KR, LB
 BG, MX, SG, CL, KR, LB
-TR, IL, MA[87], MX, SG, CL, KR, LB
+TR, IL, MA[89], MX, SG, CL, KR, LB
 TR, IL, MX, SG, CL, KR, LB
 MX, CL, KR, LB
 MX
@@ -2241,10 +2243,10 @@ esente
 
 esente
 
-[89]
-[90]
 [91]
 [92]
+[93]
+[94]
 
 632.319
 
@@ -2284,7 +2286,7 @@ TR, IL, MA, MX, JO, SG, CL, TN, KR, LB
 MX, JO, CL, KR, LB
 PS
 PS
-MX[89], JO[90], CL[91], LB[92]
+MX[91], JO[92], CL[93], LB[94]
 TR, IL, RO, BG, MA, PS, MX, JO, CL, TN,
 KR, LB
 TR, IL, RO, BG, MA, MK, MX, JO, CL, TN,
@@ -2380,9 +2382,9 @@ esente
 40 92
 40 99
 
-[93]
-[94]
 [95]
+[96]
+[97]
 
 15.50
 26.—
@@ -2436,23 +2438,23 @@ RO, MA, MX, SG, CL, KR, LB
 MA, MX, HR, CL, KR, LB
 TR, IL, MA, MK, MX, SG, CL, KR, LB
 TR, IL, MA, MK, MX, SG, CL, TN, KR, LB
-IL[93], MA, MK, MX, JO, SG, CL, TN[94], KR,
+IL[95], MA, MK, MX, JO, SG, CL, TN[96], KR,
 LB
-(BG, MA, MX)[95]
-CL[95], KR
+(BG, MA, MX)[97]
+CL[97], KR
 MA, MX
 CL, KR
-(MA, MX) [95]
-CL[95], KR
+(MA, MX) [97]
+CL[97], KR
 MA, CL, KR
 TR, IL, MA, MX, SG, CL, KR
-(MA, MK, SG)[95]
+(MA, MK, SG)[97]
 MX, CL, KR
 TR, IL, MA, MX, SG, CL, KR
-(RO, BG, MA, MX)[96]
-(IL, TN)[97], MA[97] + [98], MX
-CL[96]
-(CL, KR)[99]
+(RO, BG, MA, MX)[98]
+(IL, TN)[99], MA[99] + [100], MX
+CL[98]
+(CL, KR)[101]
 TR, IL, RO, BG, MA, MK, MX, SG, CL, TN,
 LB
 RO, BG, MA, MX, SG, CL, KR, LB
@@ -2463,19 +2465,19 @@ RO, BG, MK
 LB
 RO, BG, MX, SG, CL, KR, LB
 MX, SG, CL, KR, LB
-(TR, IL)[100]
-(TR, IL, MK)[100]
-KR[101]
+(TR, IL)[102]
+(TR, IL, MK)[102]
+KR[103]
 
 cachi, melagrane
 melagrane
 senza aggiunta di zucchero o altri dolcificanti, non condizionati per la vendita al minuto,
 per la trasformazione industriale
-[96] fragole
-[97] agrumi
-[98] lamponi, ribes
-[99] diversi dalle fragole
-[100] di frutta tropicale
+[98] fragole
+[99] agrumi
+[100] lamponi, ribes
+[101] diversi dalle fragole
+[102] di frutta tropicale
 
 18
 
@@ -2588,13 +2590,13 @@ meno
 35.—
 35.—
 
-(KR, LB)[100]
+(KR, LB)[102]
 MK
-(KR, LB)[100]
-(TR, IL)[100]
-(TR, IL)[100]
+(KR, LB)[102]
+(TR, IL)[102]
+(TR, IL)[102]
 MK
-(KR, LB)[100]
+(KR, LB)[102]
 TR, IL, MA, MX, JO, SG, CL, TN, KR
 MX, KR, LB
 TR, IL
@@ -2637,7 +2639,7 @@ TR, IL, KR, LB
 TR, IL, RO, BG, MA, MX, JO, SG, CL, KR, LB
 TR, IL, CL, KR, LB
 
-[101] cachi
+[103] cachi
 
 19
 
@@ -2726,8 +2728,8 @@ esente
 esente
 esente
 
-[102] farina di banane; di nocciole
-[103] farina di banane
+[104] farina di banane; di nocciole
+[105] farina di banane
 
 20
 
@@ -2792,7 +2794,7 @@ TR, IL
 TR, IL
 TR, IL
 TR, IL, KR
-TR[102], IL[103], KR, LB
+TR[104], IL[105], KR, LB
 HR
 HR
 HR
@@ -3136,7 +3138,7 @@ TR, IL, MA, MX, HR, SG, CL, KR, LB
 TR, BG, MA, MX, HR, CL, TN, KR, LB
 MX, HR, CL, KR, LB
 MX, SG, CL, KR
-MX, HR, JO[104], SG, CL, KR, LB
+MX, HR, JO[106], SG, CL, KR, LB
 MX, KR
 MX, CL, KR, LB
 MX, CL, KR, LB
@@ -3147,15 +3149,15 @@ TR, IL, MA, MX
 TR, IL, MA, MX, CL, KR
 TR, IL, MA, MX, CL, KR
 TR, IL, MA, MX, KR
-TR, IL[105], MX, CL, KR
+TR, IL[107], MX, CL, KR
 MX, KR
 MX
 KR
 MX, KR
 TR, IL, MX, SG, CL, KR
 
-[104] foglie di vite, fresche, per l’alimentazione umana
-[105] per la preparazione di bevande
+[106] foglie di vite, fresche, per l’alimentazione umana
+[107] per la preparazione di bevande
 
 22
 
@@ -3268,9 +3270,9 @@ meno
 
 5.50
 
-(IL, RO, BG, MA, PS, MK, JO, TN)[106], TR,
+(IL, RO, BG, MA, PS, MK, JO, TN)[108], TR,
 MX, SG, CL, KR, LB
-(IL, RO, BG, MA, PS, MK, JO, TN)[106], TR,
+(IL, RO, BG, MA, PS, MK, JO, TN)[108], TR,
 MX, SG, CL, KR, LB
 TR, IL, MX, SG, KR
 TR, IL, MX, SG, KR
@@ -3284,40 +3286,40 @@ TR, IL, MX, CL, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[107]
+JO, SG, CL, TN, KR, LB)[109]
 TR, IL, KR
 TR, IL, KR
-KR[107], (TR, IL)[108]
-LB[107]
-KR[107], (TR, IL)[108]
-LB[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
+KR[109], (TR, IL)[110]
+LB[109]
+KR[109], (TR, IL)[110]
+LB[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN, LB)[107], JO[109],
-TN[110], LB[111]
+(TR, IL, MA, JO, TN, LB)[109], JO[111],
+TN[112], LB[113]
 
-[106] modificati chimicamente
-[107] per usi tecnici
-[108] olio di piede di bue, grassi e oli di ossa, per usi tecnici
-[109] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 200 t
+[108] modificati chimicamente
+[109] per usi tecnici
+[110] olio di piede di bue, grassi e oli di ossa, per usi tecnici
+[111] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 200 t
 
 23
 
@@ -3427,57 +3429,57 @@ meno
 5.50
 57.30
 
-(TR, IL, MA, JO)[112], PS, HR
+(TR, IL, MA, JO)[114], PS, HR
 CL
 KR
-(TR, IL, MA, JO, TN, LB)[107]
-(TR, IL, MA, JO, TN, LB)[112], PS, HR
+(TR, IL, MA, JO, TN, LB)[109]
+(TR, IL, MA, JO, TN, LB)[114], PS, HR
 CL
 KR
 TR, IL, MA, PS, HR, JO
-(TR, IL, MA, JO, TN, LB)[107]
-(TR, IL, MA, JO, TN, LB)[112], PS, HR
+(TR, IL, MA, JO, TN, LB)[109]
+(TR, IL, MA, JO, TN, LB)[114], PS, HR
 CL
 KR
-(TR, IL, MA, JO, TN, LB)[107]
-(TR, IL, MA, JO, TN, LB)[112], PS, HR
+(TR, IL, MA, JO, TN, LB)[109]
+(TR, IL, MA, JO, TN, LB)[114], PS, HR
 CL
 KR
-(TR, IL, MA, TN, KR, LB)[107]
-(TR, IL, MA, TN, KR, LB)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
-(TR, IL, KR)[107]
+(TR, IL, MA, TN, KR, LB)[109]
+(TR, IL, MA, TN, KR, LB)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
+(TR, IL, KR)[109]
 
-[110] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 1000 t
-[111] non per usi tecnici: nei limiti di un contingente doganale annuo di 500 t
-[112] non per usi tecnici
+[112] per l’alimentazione umana: nei limiti di un contingente doganale annuo di 1000 t
+[113] non per usi tecnici: nei limiti di un contingente doganale annuo di 500 t
+[114] non per usi tecnici
 
 24
 
@@ -3595,43 +3597,43 @@ meno
 12.—
 12.—
 
-KR[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
+KR[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
 IL
-(TR, MA, KR, LB)[107]
+(TR, MA, KR, LB)[109]
 IL
-(TR, MA, KR, LB)[107]
+(TR, MA, KR, LB)[109]
 IL
-(TR, IL, KR, LB)[107]
-(TR, IL, KR, LB)[107]
-KR[113]
+(TR, IL, KR, LB)[109]
+(TR, IL, KR, LB)[109]
+KR[115]
 (TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
-JO, SG, CL, TN, KR, LB)[114]
-(TR, IL, RO, BG, FO)[107], (MA, PS, MK, MX,
-HR, JO, SG, CL, TN, KR, LB)[115]
-(TR, IL, RO, BG, FO)[107], (MA, PS, MK, MX,
-HR, JO, SG, CL, TN, KR, LB)[115]
+JO, SG, CL, TN, KR, LB)[116]
+(TR, IL, RO, BG, FO)[109], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN, KR, LB)[117]
+(TR, IL, RO, BG, FO)[109], (MA, PS, MK, MX,
+HR, JO, SG, CL, TN, KR, LB)[117]
 (TR, IL, RO, BG, MA, PS, MK, HR, JO, SG,
-CL, TN, KR, LB)[116]
+CL, TN, KR, LB)[118]
 TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
 TN, KR, LB
-(TR, IL, KR, LB)[107]
+(TR, IL, KR, LB)[109]
 TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
 TN, KR, LB
-(TR, IL, KR, LB)[107]
-KR[113]
+(TR, IL, KR, LB)[109]
+KR[115]
 KR
 KR
 KR
@@ -3643,10 +3645,10 @@ KR
 KR
 KR
 
-[113] olio di Perilla, presentato sotto forma galenica
-[114] ottenuti esclusivamente da pesci o mammiferi marini
-[115] per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
-[116] olio di ricino idrogenato («opal-wax»)
+[115] olio di Perilla, presentato sotto forma galenica
+[116] ottenuti esclusivamente da pesci o mammiferi marini
+[117] per usi tecnici, ottenuti esclusivamente da pesci o mammiferi marini
+[118] olio di ricino idrogenato («opal-wax»)
 
 25
 
@@ -3759,7 +3761,7 @@ esente
 
 KR
 TR, IL
-(TR, IL, SG, KR, LB)[107]
+(TR, IL, SG, KR, LB)[109]
 TR, IL
 TR, IL, KR, LB
 TR, IL, RO, BG, MA, PS, MK, HR, JO, SG, CL,
@@ -3772,7 +3774,7 @@ TR, IL, MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR
 TR, IL, MX, SG, CL, KR
-(TR, IL)[117], MX, SG, KR
+(TR, IL)[119], MX, SG, KR
 HR
 CL, KR, LB
 HR, CL
@@ -3786,28 +3788,28 @@ TR
 IL, HR
 CL, KR, LB
 CL, KR, LB
-IL[118], HR
+IL[120], HR
 CL, KR, LB
 RO, HR
 KR, LB
 TR, IL, MX, KR, (RO, BG, FO, MA, PS, MK,
-HR, JO, SG, CL, TN, LB)[119]
+HR, JO, SG, CL, TN, LB)[121]
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
 JO, SG, CL, TN, KR, LB
 TR, IL, MX, KR
 TR, IL, HR, KR
-(TR, IL, MX, KR)[120], HR
+(TR, IL, MX, KR)[122], HR
 MX, SG, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 
-[117] olio dei conciatori (degras)
-[118] petti d’oca, affumicati
-[119] estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati
+[119] olio dei conciatori (degras)
+[120] petti d’oca, affumicati
+[121] estratti e sughi di carne di balena, di pesci, di crostacei, di molluschi o di altri invertebrati
 
 acquatici
 
-[120] zucchero cristallizzato, non lavorato
+[122] zucchero cristallizzato, non lavorato
 
 26
 
@@ -4042,7 +4044,7 @@ esente
 
 90 90
 
-[122]
+[124]
 
 1905. 10 10/40 29
 
@@ -4087,7 +4089,7 @@ KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR[121], LB
+KR[123], LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 IL, RO, BG, MA, PS, MK, JO, SG, CL, TN, LB
@@ -4121,11 +4123,11 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 HR
 
-[121] contenenti, in peso, 20 % o meno di salsiccia, carne, frattaglie, sangue o combinazioni di
+[123] contenenti, in peso, 20 % o meno di salsiccia, carne, frattaglie, sangue o combinazioni di
 
 tali prodotti
 
-[122] grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
+[124] grani di cereali, frantumati e preparati, per la fabbricazione di corn flakes e prodotti simili
 
 = Fr. 4.80; altri = em
 
@@ -4220,10 +4222,10 @@ esente
 14.—
 14.—
 
-(TR, MA)[123], (IL, PS, JO)[71], MK[124] + [123],
+(TR, MA)[125], (IL, PS, JO)[73], MK[126] + [125],
 HR
-TR[78] + [124], (MA, MX)[78], (IL, PS)[125]
-KR[78]
+TR[80] + [126], (MA, MX)[80], (IL, PS)[127]
+KR[80]
 TR, IL, BG, MA, MK
 JO
 TR, IL, BG, MA, MK
@@ -4248,9 +4250,9 @@ TR, IL, MA, PS, HR, JO, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR
 LB
-(MA, MK)[126]
+(MA, MK)[128]
 HR, KR
-(MA)[126], MK[126] + [127]
+(MA)[128], MK[128] + [129]
 HR, KR
 TR, IL, MA, MX
 HR, CL
@@ -4259,18 +4261,18 @@ TR, IL, MA, PS, HR, JO, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR
 LB
-(MA, MK)[126]
+(MA, MK)[128]
 HR, KR
-(MA)[126], MK[126] + [127]
+(MA)[128], MK[128] + [129]
 HR, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 
-[123] olive e capperi
-[124] funghi
-[125] pimenti del genere «Capsicum»
-[126] piselli, fagioli e cipolle
-[127] miscugli di pomodori e peperoni «Ajvar»
+[125] olive e capperi
+[126] funghi
+[127] pimenti del genere «Capsicum»
+[128] piselli, fagioli e cipolle
+[129] miscugli di pomodori e peperoni «Ajvar»
 
 29
 
@@ -4371,21 +4373,21 @@ TR, IL, MA, PS, HR, JO, CL, KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 MX
-(TR, IL, PS, MK)[128], MA[129], MX[78]
-HR, KR[129], LB[78]
-(TR, IL)[128], MA[129], MK[127] + [128]
-HR, KR[129], LB[78]
-(TR, IL, PS, MK)[128], MA[129], MX[78]
-HR, KR[129], LB[78]
-(TR, IL)[128], MA[129], MK[127] + [128], MX[78]
-HR, KR[129], LB[78]
-KR[130]
+(TR, IL, PS, MK)[130], MA[131], MX[80]
+HR, KR[131], LB[80]
+(TR, IL)[130], MA[131], MK[129] + [130]
+HR, KR[131], LB[80]
+(TR, IL, PS, MK)[130], MA[131], MX[80]
+HR, KR[131], LB[80]
+(TR, IL)[130], MA[131], MK[129] + [130], MX[80]
+HR, KR[131], LB[80]
+KR[132]
 TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA, MK
 KR
-(TR, IL)[131]
-IL[97], (MA, MK)[132]
-(JO, KR) [97]
+(TR, IL)[133]
+IL[99], (MA, MK)[134]
+(JO, KR) [99]
 TR, IL, PS, CL, KR, LB
 KR
 KR
@@ -4398,25 +4400,25 @@ KR, LB
 MX
 TR, IL, MA, MK, MX, SG, CL, KR, LB
 TR, IL, MA, MK, MX, SG, CL, KR, LB
-(TR, IL, MA, MK)[133], MX
+(TR, IL, MA, MK)[135], MX
 CL, KR, LB
 TR, IL, MA, MX
 MK, SG, CL, KR, LB
 IL, MA, MK, MX
 CL, KR, LB
 
-[128] pimenti del genere «Capsicum», capperi e carciofi
-[129] pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri
+[130] pimenti del genere «Capsicum», capperi e carciofi
+[131] pimenti del genere «Capsicum» o del genere «Pimenta», capperi e carciofi (senza altri
 
 ortaggi o legumi)
 
-[130] cavoli o rafano fermentati, conditi (cosiddetti «Kimchi»), condizionati per la vendita al
+[132] cavoli o rafano fermentati, conditi (cosiddetti «Kimchi»), condizionati per la vendita al
 
 minuto
 
-[131] ananassi
-[132] diversi dalle mele e dalle pere
-[133] nocciole, pistacchi
+[133] ananassi
+[134] diversi dalle mele e dalle pere
+[135] nocciole, pistacchi
 
 30
 
@@ -4527,12 +4529,12 @@ MA, MK, MX
 KR
 TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
 CL, TN, KR, LB
-TR, IL, MA[134], MK, MX, SG, CL, KR, LB
-TR, IL, MA[134], MK
+TR, IL, MA[136], MK, MX, SG, CL, KR, LB
+TR, IL, MA[136], MK
 KR
 TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA, MK
-(TR, IL)[135]
+(TR, IL)[137]
 KR
 TR, IL, MA, MK, MX, SG, CL, KR, LB
 MA
@@ -4541,20 +4543,20 @@ KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR
 LB
-(TR, IL, MA, PS, JO, SG, KR)[136], MX, CL,
+(TR, IL, MA, PS, JO, SG, KR)[138], MX, CL,
 LB
-(IL, MA, PS)[136], MX
-(JO, KR)[136], LB
+(IL, MA, PS)[138], MX
+(JO, KR)[138], LB
 MX, LB
 MX
-KR[136], LB
+KR[138], LB
 TR, IL, MA, PS, MX, JO, SG, CL KR, LB
-(IL, MA, PS)[136], MX
-(JO, KR)[136], LB
+(IL, MA, PS)[138], MX
+(JO, KR)[138], LB
 MX
 JO, KR, LB
 TR, IL, MA, MX, JO, SG, KR, LB
-(IL, MA)[136], MX
+(IL, MA)[138], MX
 JO, KR, LB
 MA, MX, SG, CL, KR, LB
 MX
@@ -4573,9 +4575,9 @@ IL, BG, MA, MK
 JO
 MX, KR, LB
 
-[134] non contenenti cuori di palma
-[135] banane
-[136] concentrati
+[136] non contenenti cuori di palma
+[137] banane
+[138] concentrati
 
 31
 
@@ -4698,11 +4700,11 @@ TR, IL, BG, MA, PS, MK, CL, KR, LB
 MA, MK, MX
 KR, LB
 TR, IL, MA, MK, MX, SG, CL, KR, LB
-(TR, IL, MA)[137]
+(TR, IL, MA)[139]
 MK, MX
 LB
 TR, IL, MA, MK, MX, SG, CL, KR, LB
-(TR, IL, MA)[137]
+(TR, IL, MA)[139]
 MK, MX
 LB
 MA, MK
@@ -4710,10 +4712,10 @@ KR, LB
 MA, MK, MX
 KR, LB
 TR, IL, MK, MX, SG, CL, KR, LB
-(TR, IL)[138], MX, KR, LB
+(TR, IL)[140], MX, KR, LB
 MK
 TR, IL, MK, MX, SG, CL, KR, LB
-(TR, IL)[138], MX, KR, LB
+(TR, IL)[140], MX, KR, LB
 MK
 TR, KR
 IL
@@ -4737,15 +4739,15 @@ KR, LB
 TR, IL, RO, BG, MA,PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
-TN, LB)[139], KR
+TN, LB)[141], KR
 TR, IL, HR
 TR, IL, MK, MX, HR, SG, CL, KR
-(TR, IL, RO, BG)[140]
+(TR, IL, RO, BG)[142]
 
-[137] di datteri
-[138] a base di ananassi
-[139] diversi dalla cicoria torrefatta e i suoi estratti, essenze e concentrati
-[140] lieviti naturali, morti
+[139] di datteri
+[140] a base di ananassi
+[141] diversi dalla cicoria torrefatta e i suoi estratti, essenze e concentrati
+[142] lieviti naturali, morti
 
 32
 
@@ -4863,7 +4865,7 @@ meno
 5.—
 
 TR, (IL, RO, BG, MA, PS, MK, JO, SG, CL,
-TN, LB)[140], KR
+TN, LB)[142], KR
 TR, KR
 TR, MX, CL, KR
 TR, IL, RO, BG, MA, PS, MK, MX, HR, JO,
@@ -4896,9 +4898,9 @@ TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR[141], LB
+KR[143], LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
-KR[141]
+KR[143]
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 KR, LB
 TR, KR
@@ -4912,7 +4914,7 @@ KR, LB
 TR, IL, RO, BG, MA, PS, MK, MX, JO, SG,
 CL, TN, KR, LB
 
-[141] diversi dagli sciroppi di zucchero colorati o aromatizzati
+[143] diversi dagli sciroppi di zucchero colorati o aromatizzati
 
 33
 
@@ -5015,10 +5017,10 @@ TR, IL, FO, MA, MK, MX, SG, KR, LB
 TR, IL, FO, MA, MX, KR, LB
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 LB
-TR[142], MX, KR
+TR[144], MX, KR
 TR, IL, RO, BG, MA, PS, MK, JO, SG, CL, TN,
 LB
-TR[143], KR
+TR[145], KR
 IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
 TR, MX, FO, KR
 IL, RO, BG, MA, PS, MK, SG, CL, TN, LB
@@ -5038,7 +5040,7 @@ TN, KR
 KR
 TR, IL, RO, BG, MA, PS, MK, MX, SG, CL,
 TN, KR, LB
-KR[144]
+KR[146]
 IL, MA, MX, HR, SG, CL, TR
 IL, MA, MX, HR, SG, CL, TR, KR
 TR, CL, KR, LB
@@ -5051,14 +5053,14 @@ TR, KR
 TR, CL, KR
 TR, KR
 TR, HR, SG, CL, KR, LB
-(IL, RO, BG, MA, PS, MK, SG, TN, LB)[145],
+(IL, RO, BG, MA, PS, MK, SG, TN, LB)[147],
 HR, TR, MX, CL, KR
 MX, HR, SG, CL, TR, KR, LB
 
-[142] nei limiti di un contingente doganale annuo di 1 925 000 litri l
-[143] nei limiti di un contingente doganale annuo di 715 000 litri
-[144] bevande fermentate, di riso: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
-[145] zuccherati o contenenti uova
+[144] nei limiti di un contingente doganale annuo di 1 925 000 litri l
+[145] nei limiti di un contingente doganale annuo di 715 000 litri
+[146] bevande fermentate, di riso: «Cheong ju», «Yak ju», «Tak ju», «Makkoli»
+[147] zuccherati o contenenti uova
 
 34
 
@@ -5081,7 +5083,7 @@ esente
 
 40.—
 
-[147]
+[149]
 
 90 99
 
@@ -5152,7 +5154,7 @@ aliquota
 normale
 meno
 
-[146]
+[148]
 
 90 22
 
@@ -5173,12 +5175,12 @@ CL
 HR, LB
 MX
 TR, KR
-TR, CL[148], KR
+TR, CL[150], KR
 (IL, RO, BG, MA, PS, MK, SG, CL, TN,
-LB)[149], HR
+LB)[151], HR
 TR, KR
 (TR, IL, RO, BG, FO, MA, PS, MK, HR, JO,
-TN, LB)[47], MX, SG, CL, KR
+TN, LB)[49], MX, SG, CL, KR
 RO, BG, FO, MA, PS, MK, HR, JO, SG, CL,
 TN, KR, LB
 TR, IL, MX, KR
@@ -5207,16 +5209,16 @@ TR, IL
 IL, RO, BG, FO, MX, SG, KR
 MX, SG, KR
 
-[146] 1.2.2006 – 31.1.2007 = 13.70;
+[148] 1.2.2006 – 31.1.2007 = 13.70;
 
 1.2.2007 = esente
 
-[147] 1.2.2006 – 31.1.2007 = 23.30;
+[149] 1.2.2006 – 31.1.2007 = 23.30;
 
 1.2.2007 = esente
 
-[148] non contenenti zucchero o uova
-[149] bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
+[150] non contenenti zucchero o uova
+[151] bevande spiritose, zuccherate, anche aromatizzate: zuccherate o contenenti uova
 
 35
 
@@ -5311,28 +5313,28 @@ JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, JO
 TR, IL, RO, BG, FO, MA, PS, MK, JO
 (TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
-[153]
+[155]
 
 (TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
 
-[153]
+[155]
 
 (TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
-[153]
+[155]
 
 80.—
 
 20 00
 
 (MA, PS, MK, MX, HR, JO, SG, CL, TN, KR,
-LB)[150]
+LB)[152]
 MX, SG, CL, KR
 TR, IL, BG, MX, SG, KR, LB
 TR, IL, BG, MX, SG, CL, KR, LB
 TR, IL, BG, MX, SG, KR, LB
 MX
-TR[151]
-TR[152]
+TR[153]
+TR[154]
 KR
 KR
 KR
@@ -5359,10 +5361,10 @@ meno
 
 (TR, IL, RO, BG, FO, MA, PS, MK, JO, SG)
 
-[153]
+[155]
 
 (TR, IL, RO, BG, FO, MA, PS, MK, JO,
-SG)[153], CL, TN, KR, LB
+SG)[155], CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, JO, SG, CL,
 TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, MX, HR,
@@ -5370,10 +5372,10 @@ JO, SG, CL, TN, KR, LB
 TR, IL, RO, BG, FO, MA, PS, MK, HR, JO, SG,
 CL, TN, LB
 
-[150] «solubles» di pesci
-[151] nei limiti di un contingente doganale annuo di 13 310 kg netti
-[152] nei limiti di un contingente doganale annuo di 5 445 kg netti
-[153] non atte o rese inadatte all’alimentazione umana
+[152] «solubles» di pesci
+[153] nei limiti di un contingente doganale annuo di 13 310 kg netti
+[154] nei limiti di un contingente doganale annuo di 5 445 kg netti
+[155] non atte o rese inadatte all’alimentazione umana
 
 36
 
