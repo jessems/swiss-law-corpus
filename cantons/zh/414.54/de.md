@@ -1,208 +1,271 @@
 ---
 jurisdiction: "ZH"
 number: "414.54"
-title: "Reglement über die Diplomprüfung für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen an der Universität"
+title: "Reglement über den Studiengang Master of Advanced Studies in Secondary and Higher Education für das Erteilen von allgemein bildendem Unterricht an Berufsfachschulen"
 lang: "de"
-version: "1999-10-01"
-source: "https://www.lexfind.ch/tolv/126853/de"
+version: "2006-09-01"
+source: "https://zh.odat.ch/cc/414.54-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22672"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Diplomprüfung für das höhere Lehramt
+Reglement über den Studiengang Master of Advanced Studies in Secondary and Higher Education für das Erteilen von allgemein bildendem Unterricht an Berufsfachschulen
 
-414.54
+(vom 6. Februar 2006)[^1]
 
-Reglement
-über die Diplomprüfung für das höhere Lehramt
-im allgemein bildenden Unterricht der Berufsschulen
-an der Universität4
-(vom 31. August 1983)1
-I. Allgemeines
-§ 1.4 Die Diplomprüfung bildet den Abschluss der fachwissenschaftlichen und berufspädagogisch-didaktischen Ausbildung zum
-Lehrer allgemein bildender Richtung an Berufsschulen. Sie ist ein
-Staatsexamen.
-§ 2.4 Das Diplom wird ausgestellt auf Grund des Hochschulabschlusses, der fachwissenschaftlichen Ergänzungsprüfungen und der
-in der berufspädagogisch-didaktischen Prüfung gezeigten Leistungen.
-Das Diplom berechtigt auf Grund der Bestätigung des Bundesamtes
-für Industrie, Gewerbe und Arbeit vom 11. August 1983 zur Lehrtätigkeit im allgemein bildenden Unterricht an den Berufsschulen.
+Der Universitätsrat beschliesst:
 
-II. Diplomkommission und Prüfungsausschuss
-§ 3. Die Diplomkommission wird vom Regierungsrat ernannt.
-Sie setzt sich zusammen aus:
-a)2 je einem Mitglied der Rechtswissenschaftlichen Fakultät, der Wirtschaftswissenschaftlichen Fakultät und der Philosophischen Fakultät I;
-b) zwei Leitern und zwei Lehrern von gewerblich-industriellen Berufsschulen im Kanton Zürich, darunter einem Mitglied der Kommission für Lehrerbildungskurse;
-c)5 einem Vertreter der Bildungsdirektion;
-d)5 einem Vertreter des Bundesamtes für Berufsbildung und Technologie (BBT);
-e) dem vom Regierungsrat ernannten Leiter des Studienganges zur
-Vorbereitung auf die Diplomprüfung.
+# A. Allgemeine Bestimmungen
 
-1.4.00 - 28
+###### § 1 Titel
 
-1
+Der Titel «Master of Advanced Studies in Secondary and Higher Education» wird vom Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) und der Universität Zürich verliehen und bescheinigt den erfolgreichen Abschluss einer pädagogisch-didaktischen Grundausbildung für die Lehrtätigkeit im allgemein bildenden Unterricht an Berufsfachschulen.
 
-414.54
+###### § 2 Trägerschaft
 
-Diplomprüfung für das höhere Lehramt
+Das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) der Pädagogischen Hochschule Zürich, der Universität Zürich und der ETH Zürich sowie die Universität Zürich sind Träger des Studienganges «Master of Advanced Studies in Secondary an Higher Education».
 
-Die Berufsschulleiter werden aus den Vorschlägen der Konferenz
-der Schulleiter gewerblich-industrieller Berufsschulen im Kanton
-Zürich, die Lehrer aus denjenigen der Delegiertenversammlung der
-Lehrerkonferenz der Berufsschulen des Kantons Zürich ernannt. Der
-Regierungsrat bestimmt den Präsidenten der Diplomkommission. Die
-Diplomkommission tritt nach Bedarf zusammen. Sie befasst sich mit
-allgemeinen Fragen des Studienganges, der Zulassung von Kandidaten
-gemäss § 7 sowie mit den Anliegen der Studierenden. Sie amtet als
-konsultatives Organ der Bildungsdirektion.5
-§ 4. Die Bildungsdirektion5 bestimmt im Einvernehmen mit dem
-Präsidenten der Diplomkommission für die Dauer von vier Jahren
-einen Berufsschulleiter zum Präsidenten des Prüfungsausschusses. Er
-ist Mitglied der Diplomkommission oder nimmt an ihren Sitzungen
-mit beratender Stimme teil.
-Der Präsident des Prüfungsausschusses bezeichnet die zur Durchführung der Prüfungen für jeden Kandidaten notwendigen Experten
-und Examinatoren.
-Diese bilden den Prüfungsausschuss. Er entscheidet in erster Instanz über die Prüfungsergebnisse.
+###### § 3 Zielsetzung
 
-III. Vorbereitung auf die Prüfung
-§ 5.4 Die Kandidaten haben ihre Kenntnisse aus dem Fachstudium in Beachtung des Studienplans durch entsprechende Ergänzungsstudien in Volks- und Betriebswirtschaftslehre, Privatrecht und
-öffentlichem Recht sowie in einzelnen Bereichen der Philosophischen
-Fakultät I so zu erweitern, dass sie über die notwendigen fachlichen
-Grundlagen zur Erteilung des allgemein bildenden Unterrichts verfügen. Über die Anrechnung von Studien, die nicht gemäss Studienplan erfolgt sind, entscheidet ein Ausschuss der Diplomkommission.
-§ 6. Die Kandidaten erwerben sich die notwendigen pädagogisch-didaktischen Kenntnisse und Fähigkeiten in Beachtung des Studienplans durch:
-a)4 den Besuch einer Einführung in die Berufspädagogik und der drei
-Didaktikkurse: Didaktik für allgemein bildenden Unterricht, Bereichsdidaktik Sprache und Kommunikation sowie Bereichsdidaktik Gesellschaft.
+<sup>1</sup> Der Studiengang zum Master «Master of Advanced Studies in Secondary and Higher Education» für den allgemein bildenden Unterricht an Berufsfachschulen ist eine Ausbildung mit dem Zweck, die Voraussetzungen und Fähigkeiten für den Unterricht an Berufsfachschulen zu vermitteln. Die Ausbildung wird in der Regel berufsbegleitend absolviert. Durch diese Verbindung von Theorie und Praxis wird gemäss Rahmenlehrplan für die Berufsbildungsverantwortlichen des Bundesamtes für Berufsbildung und Technologie (BBT) eine berufspädagogische Handlungskompetenz erworben.
 
-2
+<sup>2</sup> Der Studiengang orientiert sich an folgenden Zielen:
 
-Diplomprüfung für das höhere Lehramt
+- 1. Wissensvermittlung, d. h. die Vermittlung von Theorien und empirischen Befunden zur Gestaltung des Unterrichts an Berufsfachschulen und zum Verständnis berufspädagogischer Zusammenhänge,
+- 2. Wissensvertiefung, d. h. die Analyse des neuen Wissens aus der Sicht der praktischen Anwendung,
+- 3. Wissensanwendung, d. h. die konkrete Umsetzung in unterrichtliche Situationen an Berufsfachschulen.
 
-414.54
+###### § 4 Finanzen
 
-b) eine Unterrichtstätigkeit an Berufsschulen im Umfang von mindestens drei Stunden pro Woche während mindestens dreier Semester und den gleichzeitigen Besuch eines Kolloquiums, das die
-Erfahrungen aus der Unterrichtstätigkeit für die didaktische Ausbildung der Kandidaten nutzbar macht.
-Der Besuch der Didaktikkurse und der Kolloquien setzt im Sinne
-eines Praktikums eine vorgängige Unterrichtstätigkeit als allgemein
-bildende Lehrkraft an einer Berufsschule von mindestens einem Semester oder 50 Lektionen voraus.4
+Studierende in diesem Studiengang bezahlen neben dem obligatorischen Semesterbeitrag der Universität Zürich ein Kursgeld von Fr. 580. Davon sind Fr. 290 bei der erstmaligen Einschreibung und Fr. 290 bei der Anmeldung zur modulübergreifenden Prüfung zu bezahlen. Die Prüfungsgebühren sind im Kursgeld enthalten.
 
-IV. Zulassung, Anmeldung und Gebühren
-§ 7. Zur Prüfung über das Ergänzungsstudium zugelassen werden
-Kandidaten mit einem Doktorat oder Lizentiat der Rechtswissenschaftlichen Fakultät, der Wirtschaftswissenschaftlichen Fakultät oder
-der Philosophischen Fakultät I der Universität Zürich sowie Inhaber
-des Sekundarlehrerdiploms sprachlich-historischer Richtung der Universität Zürich und Inhaber des eidgenössischen Turn- und Sportlehrerdiploms II. Über die Zulassung von Kandidaten mit anderen
-Studienabschlüssen entscheidet die Diplomkommission.2
-. . .3
-§ 8.4 Voraussetzungen für die Anmeldung sind zudem:
-a) die Teilnahme an je einer Lehrveranstaltung aus den Gebieten der
-deutschen Linguistik und Literatur (Proseminar);
-b) die Teilnahme an mindestens einer Lehrveranstaltung (Proseminar
-oder Vorlesung) aus den Gebieten Filmwissenschaft, Geschichte
-und Politik, neuere deutsche Literaturgeschichte, Kunstwissenschaft, Musikwissenschaft, Publizistikwissenschaft, Umweltwissenschaft;
-c) die Teilnahme an der berufspädagogisch-didaktischen Ausbildung
-gemäss § 6;
-d) eine von der Diplomkommission anerkannte Betriebstätigkeit von
-acht Wochen Dauer, die einen Einblick in die Berufswelt der Schüler der gewerblich-industriellen Berufsschulen vermittelt.
-§ 9. Die Anmeldung zur Prüfung ist schriftlich an den Präsidenten des Prüfungsausschusses zu richten.
-Der Anmeldung sind beizulegen:
-a) ein Lebenslauf mit kurzer Darstellung des Bildungsganges und der
-bisherigen Lehrtätigkeit;
-1.4.00 - 28
+###### § 5 Kompetenzbereiche
 
-3
+Der «Master of Advanced Studies in Secondary and Higher Education» qualifiziert für das Unterrichten der Allgemeinbildung an Berufsfachschulen. Die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung sind in der entsprechenden Verordnung des Bundesamtes für Berufsbildung und Technologie (BBT) gestützt auf das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002[^2] aufgeführt. Die Allgemeinbildung soll grundlegende Kompetenzen zur Orientierung im persönlichen Lebenskontext und in der Gesellschaft sowie zur Bewältigung von privaten und beruflichen Herausforderungen vermitteln. Die Aufgaben der Allgemeinbildung werden in einem Rahmenlehrplan konkretisiert, in dem so genannte Kompetenzbereiche definiert sind.
 
-414.54
+# B. Fachwissenschaftliche Voraussetzungen
 
-Diplomprüfung für das höhere Lehramt
+###### § 6 Fachwissenschaftliche Voraussetzungen
 
-b) eine Zusammenstellung über die im Fachstudium besuchten Veranstaltungen;
-c) ein Ausweis über den Universitätsabschluss;
-d) ein Nachweis über die in § 8 erwähnten Voraussetzungen;
-e) die Quittung über die Entrichtung der Prüfungsgebühr.
-Die Prüfungsanmeldung ist verbindlich und definitiv. Die Verschiebung wird nur bei Vorliegen zwingender Gründe, die unabwendbar
-sind, insbesondere bei Krankheit, bewilligt.
-§ 10. Für die Prüfung wird eine Gebühr von Fr. 300 erhoben. Sie
-ist an die Kanzlei der Universität einzuzahlen.
+<sup>1</sup> Grundlagen für den allgemein bildenden Unterricht an Berufsfachschulen bilden Fächer der philosphischen, rechtswissenschaftlichen und wirtschaftswissenschaftlichen Fakultät.
 
-V. Umfang und Inhalt der Prüfung
-§ 11.4 Der fachwissenschaftliche Teil der Diplomprüfung umfasst
-folgende mündliche Prüfungen von je 20 Minuten Dauer:
-a) Kandidaten mit einem Lizentiat in Germanistik oder einem Sekundarlehrerdiplom sprachlich-historischer Richtung haben in den
-Fächern Betriebswirtschaft, Volkswirtschaft, Privatrecht und Öffentliches Recht je eine Prüfung abzulegen.
-b) Kandidaten mit einem zürcherischen Lizentiat der Rechtswissenschaftlichen oder Wirtschaftswissenschaftlichen Fakultät haben in
-den Bereichen Wirtschaft und Recht keine Prüfungen zu absolvieren; bei andern Studienabschlüssen der Rechts- oder Wirtschaftswissenschaft entscheidet die Diplomkommission über die abzulegenden Prüfungen.
-c) Kandidaten mit einem anderen Lizentiat haben drei Prüfungen abzulegen, wobei die Fächer Betriebswirtschaft und Privatrecht verpflichtend geprüft werden. Für die dritte Prüfung kann Volkswirtschaft oder Öffentliches Recht gewählt werden. Der Besuch des
-nicht geprüften Fachs muss durch Testat nachgewiesen werden.
-d) Alle Kandidaten, ausser diejenigen mit einem Lizentiat in Germanistik oder einem Sekundarlehrerdiplom sprachlich-historischer
-Richtung, haben die Prüfung in deutscher Linguistik zu absolvieren. Der Besuch des Proseminars für Literatur muss durch Testat
-nachgewiesen werden.
+<sup>2</sup> Die fachwissenschaftliche Ausbildung wird durch einen universitären Abschluss bescheinigt (Lizenziat, Diplom oder Master).
 
-4
+<sup>3</sup> Die für die Zulassung anerkannten Abschlüsse werden in den Richtlinien zur fachwissenschaftlichen Ausbildung festgelegt. Diese werden vom Höheren Lehramt Berufsschulen (HLBS/HLM) zusammen mit den zuständigen Fakultäten oder Instituten in Zusammenarbeit mit den Berufsfachschulen erarbeitet und vom ZHSF erlassen.
 
-Diplomprüfung für das höhere Lehramt
+###### § 7 Anerkennung auswärtiger Abschlüsse
 
-414.54
+Über die Anerkennung auswärtiger universitärer Fachabschlüsse entscheiden die zuständigen Fakultäten.
 
-Als Examinatoren amten Mitglieder der Rechtswissenschaftlichen
-Fakultät, der Wirtschaftswissenschaftlichen Fakultät und der Philosophischen Fakultät I oder von ihnen in Absprache mit dem Präsidenten
-des Prüfungsausschusses bestimmte Vertreter. Als Experten werden
-Mitglieder der Diplomkommission bestimmt, üblicherweise die Vertreter der Berufsschulen.
-§ 12. Der berufspädagogisch-didaktische Teil der Prüfung umfasst zwei Lehrproben von höchstens je 90 Minuten. Die Prüfung
-findet an zwei verschiedenen Tagen statt. Jede Prüfung wird mit einem
-Kolloquium von 30 bis 45 Minuten ergänzt. Am Unterricht und an den
-Kolloquien nehmen ein Didaktiker und ein vom Präsidenten des Prüfungsausschusses bezeichneter Experte teil. Der Didaktiker führt das
-Kolloquium.4
-Die Dauer der Prüfung und der Kolloquien wird von der Diplomkommission festgelegt.2
-Die Mitglieder der Diplomkommission haben zu allen Prüfungen
-Zutritt.2
+###### § 8 Zusätzliche fachwissenschaftliche Ergänzungsleistungen
 
-VI. Bewertung der Prüfungen
-§ 13. Die Prüfungsergebnisse werden durch Noten von 6 bis 1
-festgestellt. 6 bedeutet die beste, 1 die geringste Note, wobei die Abstufung in halben Noten erfolgt.
-§ 14.2 Die Prüfung gilt als bestanden, wenn sowohl der Durchschnitt der Noten der Ergänzungsprüfungen als auch derjenige der
-zwei berufspädagogisch-didaktischen Prüfungen mindestens vier beträgt und keine Note unter drei liegt.
-§ 15.4 Wird der fachwissenschaftliche oder der berufspädagogischdidaktische Teil oder werden beide Teile der Prüfung nicht
-bestanden, so kann der nichtbestandene Teil frühestens nach 6, spätestens nach 24 Monaten wiederholt werden. Eine weitere Wiederholung ist nicht zulässig. Prüfungen, in denen mindestens die Note 5
-und Lehrproben, in denen mindestens die Note 4 erreicht wurde, müssen nicht wiederholt werden.
+<sup>1</sup> Die fachlichen Anforderungen werden in den Richtlinien zur fachwissenschaftlichen Ausbildung gemäss § 6 Abs. 3 aufgeführt.
 
-1.4.00 - 28
+<sup>2</sup> Die fachwissenschaftlichen Voraussetzungen, die von Studierenden nicht bereits im Rahmen ihres Fachstudiums erbracht worden sind, können ergänzend nachgeholt werden. Über die Anerkennung von Leistungen entscheidet das HLBS/HLM nach einer Abklärung sur dossier. Der Nachweis der ergänzend zu erbringenden Leistungen hat in der Regel nach dem ersten Studienjahr der Ausbildung zu erfolgen.
 
-5
+# C. Studiengang
 
-414.54
+###### § 9 Umfang und Dauer des Studiums
 
-Diplomprüfung für das höhere Lehramt
+<sup>1</sup> Die Ausbildung zum Erwerb des «Master of Advanced Studies in Secondary and Higher Education» umfasst 60 Kreditpunkte (KP) nach dem Europäischen Kreditpunktesystem (European Credit Transfer- und Accumulationsystem). Voraussetzung für den Erwerb von Kreditpunkten ist das Erbringen von als genügend bewerteten Leistungsnachweisen. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Stunden.
 
-VII. Das Diplom
-§ 16. Das Diplom dient dem Kandidaten als Nachweis über die
-zur Ausübung eines Lehramtes allgemein bildender Richtung an einer
-Berufsschule notwendige Vorbildung. Es wird ergänzt durch ein Attest
-mit folgenden Angaben:
-a) die Aufzählung der einzelnen Fächer des Universitätsabschlusses
-gemäss § 7;
-b)2 die Zensuren der fachwissenschaftlichen Ergänzungsprüfungen
-sowie der zwei berufspädagogisch-didaktischen Prüfungen.
-§ 17.5 Das Diplom trägt die Unterschrift des Bildungsdirektors,
-der Dekane der prüfenden Fakultäten sowie des Prüfungsleiters.
+<sup>2</sup> Die Kreditpunkte können bis höchstens sechs Jahre nach dem Ende desjenigen Semesters, in dem sie erworben wurden, für den Abschluss verwendet werden. Eine Verlängerung aus triftigen Gründen ist möglich.
 
-VIII. Rechtsmittel
-§ 18.5 Der Entscheid des Prüfungsausschusses kann innert 30 Tagen
-seit der Mitteilung an die Diplomkommission weitergezogen werden.
-Gegen den Entscheid der Diplomkommission ist der Rekurs an die
-Schulrekurskommission des Bildungsrates zulässig; deren Entscheid
-ist endgültig.
+###### § 10 Zulassungszeitpunkt und Immatrikulation
 
-IX. Schlussbestimmungen
-§ 19. Dieses Reglement tritt auf Beginn des Wintersemesters
-1983/84 in Kraft.
+<sup>1</sup> Der Studiengang setzt eine ausreichende fachwissenschaftliche Ausbildung voraus und kann frühestens nach dem Erwerb von 120 Kreditpunkten in den Fachwissenschaften begonnen werden. Die Einzelheiten werden in den Richtlinien zur fachwissenschaftlichen Ausbildung geregelt.
 
-1
+<sup>2</sup> Studierende, die nach dem vorliegenden Reglement studieren, müssen an der Universität Zürich immatrikuliert sein. Für Studierende der ETH Zürich erfolgt die Immatrikulation an der Universität nach Abschluss des Fachstudiums.
 
-OS 48, 769.
-Fassung gemäss RRB vom 2. Dezember 1992 (OS 52, 323).
-3 Aufgehoben durch RRB vom 14. Mai 1997 (OS 54, 115). In Kraft seit 1. Juni
-1997.
-4 Fassung gemäss RRB vom 14. Mai 1997 (OS 54, 115). In Kraft seit 1. Juni 1997.
-5 Fassung gemäss RRB vom 29. September 1999 (OS 55, 488). In Kraft seit
-1. Oktober 1999.
-2
+###### § 11 Ausbildungsbereiche
 
-6
+<sup>1</sup> Die Ausbildung besteht aus den Bereichen Erziehungswissenschaften und Berufspädagogik, Fachdidaktik und Berufspraxis. Die Anteile der Bereiche richten sich nach der Struktur- und Stundentafel des ZHSF und den Vorgaben des Rahmenlehrplans für Berufsbildungsverantwortliche des Bundesamtes für Berufsbildung und Technologie (BBT).
+
+<sup>2</sup> Im Rahmen der Berufspraxis werden Unterrichtspraktika absolviert.
+
+<sup>3</sup> Einzelheiten zu den Unterrichtspraktika werden in den Richtlinien für die berufspraktische Ausbildung geregelt, die vom ZHSF erlassen werden.
+
+###### § 12 Portfolio
+
+Die Studierenden führen studienbegleitend ein Portfolio. Dies ist eine Sammlung von Arbeiten, mit der Aspekte des Lernprozesses sowie Fortschritte im Leistungsstand dokumentiert werden sollen.
+
+###### § 13 Eignungsbeurteilung
+
+<sup>1</sup> Im Rahmen der berufspraktischen Ausbildung findet eine Eignungsbeurteilung statt. Wird bei einer Studentin oder einem Studenten festgestellt, dass sie oder er sich für den Lehrberuf nicht eignet, erfolgt der Ausschluss vom weiteren Studium.
+
+<sup>2</sup> Eine Ausschlussverfügung erfolgt durch die Universität Zürich und kann mit Rekurs an die Rekurskommission der Zürcher Hochschulen angefochten werden.
+
+<sup>3</sup> Für das Verfahren der Eignungsabklärung erlässt das ZHSF Richtlinien.
+
+###### § 14 Studienordnungen
+
+Das ZHSF erlässt die Studienordnung, die es in Kooperation mit den Partnerhochschulen entwickelt hat.
+
+# D. Vorschriften über Module und Kreditpunkte
+
+###### § 15 An- und Abmeldung
+
+<sup>1</sup> Für jedes Modul ist eine Einschreibung erforderlich. Diese enthält auch die Anmeldung für den Leistungsnachweis.
+
+<sup>2</sup> In einer Frist von vier Wochen vor Vorlesungsbeginn bis zwei Wochen nach Vorlesungsbeginn können Moduleinschreibungen beliebig vorgenommen werden. Bis vier Wochen nach Vorlesungsbeginn können bestehende Einschreibungen jederzeit annulliert werden.
+
+<sup>3</sup> Wer die Kriterien für den Leistungsnachweis eines Moduls insbesondere wegen Fernbleibens, Nichtabgabe oder Abbruchs nicht erfüllt, hat den Leistungsnachweis nicht bestanden. Das HLBS/HLM kann bei Vorliegen triftiger und belegbarer Gründe oder eines ärztlichen Zeugnisses eine bereits erfolgte Anmeldung auf Antrag nachträglich annullieren. Der Antrag ist unmittelbar nach Kenntnis des Verhinderungsgrundes oder in der Regel spätestens innert 10 Tagen nach dem Termin des Leistungsnachweises einzureichen. Zu ärztlichen Zeugnissen kann eine Zweitmeinung oder ein kantonsärztliches Gutachten verlangt werden.
+
+###### § 16 Betrugshandlungen
+
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines Leistungsnachweises unerlaubterweise unterhält oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt das HLBS/HLM den Leistungsnachweis als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
+
+<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser auf Grund eines Beschlusses der Universitätsleitung und des ZHSF aberkannt; allfällige Urkunden werden eingezogen.
+
+###### § 17 Zulassung zu Modulen
+
+<sup>1</sup> Die Studierenden können nur dann zu einem Modul zugelassen werden, wenn sie die Voraussetzungen erfüllen, die in der Studienordnung für das betreffende Modul genannt sind.
+
+<sup>2</sup> Die Fachdidaktikmodule können in der Regel nur dann besucht werden, wenn gleichzeitig mindestens drei Lektionen allgemein bildender Unterricht an einer Berufsfachschule erteilt werden. In begründeten Einzelfällen kann die Leitung HLBS/HLM Ausnahmen bewilligen.
+
+###### § 18 Wiederholung von Modulen
+
+Nicht bestandene Module können einmal wiederholt werden. Ist ein Wahlpflichtmodul nach der Repetition nicht bestanden, kann es einmal durch ein anderes Modul substituiert werden.
+
+###### § 19 Kreditpunkte für gleiche oder ähnliche Module
+
+Wurde ein Modul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden. In Zweifelsfällen entscheidet das HLBS/ HLM über die Ähnlichkeit von Modulen.
+
+###### § 20 Vergabe von Kreditpunkten
+
+Die für den Erwerb von Kreditpunkten zu erbringenden Leistungen werden mit der Aussage «bestanden» oder «nicht bestanden» bewertet. Kreditpunkte werden entweder vollständig oder gar nicht vergeben.
+
+###### § 21 Anrechnung bereits erbrachter Kreditpunkte
+
+Im Rahmen des Master-, Lizenziats- oder Diplomstudiums erbrachte Leistungen sowie auswärtige oder im Hinblick auf den Unterricht auf einer anderen Schulstufe erbrachte Leistungen können anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Äquivalenz entscheidet das HLBS/ HLM.
+
+###### § 22 Mitteilung der Studienresultate
+
+Die Studierenden erhalten am Ende jedes Semesters eine Aufstellung über die bisher erworbenen Kreditpunkte. Sie sind verpflichtet, allfällige Unstimmigkeiten schriftlich innert 30 Tagen dem HLBS/HLM zu melden. Nach Ablauf dieser Frist gelten die aufgeführten Daten als akzeptiert.
+
+###### § 23 Rekurs
+
+Ein allfälliger Rekurs richtet sich nach der Verordnung über die Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen vom 19. Oktober 1998[^3].
+
+# E. Modulübergreifende Prüfung
+
+###### § 24 Voraussetzungen
+
+Die modulübergreifende Prüfung kann abgelegt werden, wenn das fachwissenschaftliche Studium abgeschlossen ist und die Voraussetzungen gemäss Studienordnung erfüllt sind. Zusätzlich muss der Nachweis eines ausserschulischen Praktikums von mindestens sechs Monaten Dauer erbracht worden sein.
+
+###### § 25 Inhalte
+
+Die modulübergreifende Prüfung umfasst folgende Teile:
+
+- eine halbstündige mündliche Prüfung in Berufspädagogik,
+- eine viertelstündige mündliche Prüfung in Fachdidaktik,
+- zwei Prüfungslektionen im allgemein bildenden Unterricht.
+
+###### § 26 Geltung
+
+Die modulübergreifende Prüfung wird als ein Modul aufgefasst. Der entsprechende Leistungsnachweis ist erbracht, wenn sämtliche Teilprüfungen mit einer genügenden Leistung bestanden sind. Kompensationen sind nicht möglich.
+
+###### § 27 Benotung
+
+Die Teilprüfungen der modulübergreifenden Prüfung werden je mit einer Note zwischen 1 und 6 bewertet, wobei 6 die beste und 1 die niedrigste Leistung bezeichnet. Halbe Noten sind zulässig. Noten unter 4 stehen für ungenügende Leistungen.
+
+###### § 28 Validierung
+
+Das ZHSF validiert die Ergebnisse der modulübergreifenden Prüfungen.
+
+###### § 29 Repetition
+
+Die Teilprüfungen der modulübergreifenden Masterprüfung können je einmal wiederholt werden. Beim wiederholten Nichtbestehen einer Teilprüfung erfolgt der Ausschluss vom Studiengang.
+
+###### § 30 Prüfungen in Berufspädagogik und Fachdidaktik
+
+<sup>1</sup> Die Prüfung in Berufspädagogik wird von einem zuständigen Professor oder einer zuständigen Professorin durchgeführt: Eine vom HLBS/HLM bezeichnete, fachlich und didaktisch qualifizierte Person ist als Beisitzer anwesend.
+
+<sup>2</sup> Die Prüfung in Fachdidaktik wird von einer Dozentin oder einem Dozenten für Erziehungswissenschaften oder der Fachdidaktik durchgeführt; eine zweite vom HLBS/HLM bezeichnete, fachlich und didaktisch qualifizierte Person ist als Beisitzer anwesend.
+
+###### § 31 Prüfungslektionen
+
+<sup>1</sup> Prüfende Person ist eine Fachdidaktikerin oder ein Fachdidaktiker. Diese führt im Anschluss an die Prüfungslektionen ein halbstündiges Kolloquium durch. Die beiden Prüfungslektionen sowie das Kolloquium werden mit je einer Note bewertet.
+
+<sup>2</sup> Als weitere prüfende Personen fungieren eine vom HLBS/HLM bezeichnete fachlich qualifizierte Person und eine didaktisch-pädagogisch qualifizierte Person.
+
+<sup>3</sup> Die Prüfung wird von einem Prüfungsleiter oder einer Prüfungsleiterin in Zusammenarbeit mit der Studienleitung organisiert.
+
+###### § 32 Anmeldung zur modulübergreifenden Prüfung
+
+<sup>1</sup> Bei der Anmeldung zur Prüfung müssen folgende Dokumente vorliegen:
+
+- Lizenziat, Master oder Diplom der fachwissenschaftlichen Ausbildung,
+- Allfällige Ausweise über erfolgreich erbrachte ergänzende Studienleistungen im fachwissenschaftlichen Bereich,
+- Bestätigung über das ausserschulische Praktikum,
+- Bestätigung über eine Unterrichtspraxis im allgemein bildenden Unterricht,
+- Nachweis über die erbrachten Leistungen bzw. die erworbenen Kreditpunkte in den Bereichen Erziehungswissenschaften, Fachdidaktik und Berufspraxis,
+- Abgeschlossenes Portfolio.
+
+<sup>2</sup> Eine Verschiebung eines festgelegten Prüfungstermins ist nur bei Vorliegen zwingender Gründe, insbesondere bei Krankheit, möglich.
+
+###### § 33 Wiederholung der Prüfungsteile
+
+<sup>1</sup> Wird eine Prüfung nicht bestanden, so kann der nicht bestandene Teil frühestens nach 6, spätestens nach 24 Monaten wiederholt werden. Eine weitere Wiederholung ist nicht zulässig.
+
+<sup>2</sup> An allen Wiederholungsprüfungen nimmt eine Vertreterin oder ein Vertreter des HLBS/HLM als Experte oder Expertin mit Stimmrecht teil. Ansonsten gelten die gleichen Bedingungen für Organisation und Durchführung der Prüfung wie bei der ersten Durchführung.
+
+# F. Titel und Diplomurkunde
+
+###### § 34 Titel «Master of Advanced Studies in Secondary and Higher Education»
+
+<sup>1</sup> Der Titel eines «Master of Advanced Studies in Secondary and Higher Education für den allgemein bildenden Unterricht an Berufsfachschulen» wird verliehen, wenn alle Bedingungen gemäss Reglement erfüllt sind.
+
+<sup>2</sup> Studierende, bei denen die modulübergreifende Prüfung als ungenügend qualifiziert wurde, erhalten einen Nachweis über die erzielten Leistungen.
+
+###### § 35 Diplomurkunde
+
+Die Diplomurkunde enthält
+
+- die Bezeichnungen «Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik der Pädagogischen Hochschule Zürich, der Universität Zürich und der ETH Zürich» und «Universität Zürich»,
+- die Personalien der oder des Diplomierten,
+- den Vermerk «Lehrdiplom für Berufsfachschulen und höhere Schulen»,
+- den Titel «Master of Advanced Studies in Secondary and Higher Education – allgemein bildender Unterricht an Berufsfachschulen»,
+- die Kompetenzbereiche, für die es ausgestellt ist, sowie die in den Teilprüfungen der modulübergreifenden Prüfung erzielten Noten,
+- die Unterschrift der Rektorin oder des Rektors der Universität Zürich sowie des Vorstehers oder der Vorsteherin des Zürcher Hochschulinstituts für Schulpädagogik und Fachdidaktik,
+- den Ort und das Datum,
+- den Vermerk[^1]: «Eidgenössich anerkanntes Diplom».
+
+###### § 36 Transcript of record
+
+Im Transcipt of record werden die Leistungen mit den zugehörigen Kreditpunkten aufgeführt.
+
+###### § 37 Diploma supplement
+
+<sup>1</sup> Zu jedem Diplom wird ein «Diploma supplement» in deutscher und englischer Sprache ausgestellt.
+
+<sup>2</sup> Zusätzlich werden Status und Funktion der ZHSF mit folgendem Text erklärt: «Die Eidgenössische Technische Hochschule Zürich, die Universität Zürich und die Pädagogische Hochschule Zürich haben am 15. August 2002 das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) errichtet, um in der Lehrerbildung zu kooperieren und die Studiengänge strukturähnlich zu gestalten und zu koordinieren. Das ZHSF ist zuständig für die Ausarbeitung des Studiengangreglements an der Universität Zürich. Die Rektoren der drei Institutionen bilden die oberste Leitung des ZHSF.»
+
+<sup>1</sup> Vorbehältlich der Anerkennung durch das Bundesamt für Berufsbildung und Technologie (BBT) gemäss Art. 51 und 52 der Verordnung über die Berufsbildung (BBV) vom 19. November 2003[^4] und zukünftig in Zusammenarbeit mit der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gemäss Art. 3 lit. c der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen.
+
+###### § 38 Weitere Unterrichtsfächer
+
+Die Prüfung für zusätzliche Unterrichtsfächer an Gymnasien kann abgelegt werden, wenn das fachwissenschaftliche Studium in einem Unterrichtsfach abgeschlossen und die Leistungen in den Bereichen Fachdidaktik und Berufspraxis des entsprechenden Faches erbracht worden sind. Die §§ 36–41 des Reglements über den Studiengang Master of Advanced Studies in Secondary and Higher Education in zwei Schritten (Gymnasialpädagogik) vom 24. Oktober 2005[^5] kommen sinngemäss zur Anwendung.
+
+# G. Übergangsbestimmungen
+
+###### § 39 Inkrafttreten
+
+Dieses Reglement tritt auf den 1. September 2006 in Kraft. Es ersetzt das Reglement über die Diplomprüfung für das höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen an der Universität vom 31. August 1983.
+
+###### § 40 Übergangsbestimmungen
+
+<sup>1</sup> Studierende, welche ihr Studium in den Fachwissenschaften an der Universität Zürich noch vor dem 1. Oktober 2006 aufgenommen haben, sind berechtigt, die fachwissenschaftlichen Bedingungen nach alter Ordnung während längstens fünf Jahren geltend zu machen.
+
+<sup>2</sup> Studierende, welche ihr Studium des pädagogisch-praktischen Teils der Berufsschullehrerausbildung noch vor dem 1. Oktober 2006 aufgenommen haben, sind berechtigt, die Prüfungen während längstens vier Jahren noch nach alter Ordnung abzulegen. Dabei können sie keinen Anspruch auf das Angebot der Lehrveranstaltungen nach alter Ordnung geltend machen, sondern müssen gegebenenfalls äquivalente Lehrveranstaltungen nach neuer Ordnung belegen. Über die Äquivalenz entscheidet das HLBS/HLM.
+
+<sup>3</sup> Die ersten Studiengänge gemäss neuem Reglement beginnen im Wintersemester 2006/07. Auf Gesuch kann der Wechsel zur neuen Studienordnung bewilligt und Leistungen, die vor Inkrafttreten dieses Reglements erbracht wurden, können anerkannt und die entsprechenden Kreditpunkte angerechnet werden, sofern sie äquivalent sind. Über die Äquivalenz entscheidet das HLBS/HLM.
+
+<sup>4</sup> Die bisher von den Diplomkommissionen unter der alten Ordnung wahrgenommenen Aufgaben und Kompetenzen werden auf das Inkrafttreten dieses Reglements hin an die darin bestimmten Gremien übertragen.
+
+[^1]: OS 61, 123.
+[^2]: SR 412.10.
+[^3]: LS 415.111.7.
+[^4]: SR 412.101.
+[^5]: LS 414.582.
