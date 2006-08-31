@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi relative aux établissements médico-sociaux accueillant des personnes âgées"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170777/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/170778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ e) prend toute mesure utile à l'amélioration de la qualité des prestations fo
 Art. 6 Commission cantonale
 1 Dans l'accomplissement de ses tâches, le Conseil d'Etat est assisté par une commission cantonale des établissements médico-sociaux (ci-après : la commission).
 2 La commission se compose de 16 membres, soit :
-a) 2 représentants de l'administration cantonale (département de l'économie et de la santé et département des constructions et des technologies de l'information);
+a) 2 représentants de l'administration cantonale (département de l'économie et de la santé et département des constructions et des technologies de l'information); (8)
 b) 3 représentants de la Fédération genevoise des établissements médico-sociaux;
 c) 3 représentants du personnel employé par les établissements médico-sociaux, élus en appliquant par analogie les dispositions relatives à l'élection des représentants du
 personnel au conseil d'administration des Hôpitaux universitaires de Genève;
@@ -58,7 +58,7 @@ f) 1 représentant de la Fédération des services privés d'aide et de soins à
 g) 1 représentant du comité de direction des Hôpitaux universitaires de Genève;
 h) 1 représentant de la Fédération genevoise des assureurs-maladie;
 i) 2 représentants des services sociaux, privés et publics, s'occupant de personnes âgées.
-3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé (ci-après : le département) ou son représentant.
+3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé (8) (ci-après : le département) ou son représentant.
 4 Les membres de la commission sont nommés par le Conseil d'Etat pour la durée de la législature.
 5 La commission élit un bureau, chargé des affaires courantes, formé, outre le président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail
 ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix consultative.
@@ -72,10 +72,11 @@ d) donne son préavis sur les documents soumis à l'approbation du Conseil d'Eta
 e) propose toute mesure utile à l'amélioration des prestations offertes par les établissements médico-sociaux.
 
 Chapitre II Autorisation d'exploitation
-Art. 8 Principe
-Tout établissement médico-social soumis à la présente loi doit être au bénéfice d'une autorisation d'exploitation.
+Art. 8 (9) Principe
+Tout établissement médico-social soumis à la présente loi doit être au bénéfice d'une autorisation d'exploitation et ce, conformément à l'article 101 de la loi sur la santé, du 7 avril 2006.
 Art. 9 Conditions
-L'autorisation d'exploitation est délivrée au requérant qui, en conformité avec la planification sanitaire cantonale :
+L'autorisation d'exploitation est délivrée au requérant qui réunit les conditions énoncées à l'article 101 de la loi sur la santé, du 7 avril 2006, et qui, en conformité avec la planification
+sanitaire cantonale :(9)
 a) met à disposition des locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité, permettant aussi bien de vivre dans la tranquillité que de
 participer à une vie communautaire;
 b) applique le contrat-type d'accueil des pensionnaires fixé selon les principes définis par la commission et approuvé par le département;
@@ -100,9 +101,9 @@ d) le nom du médecin-répondant;
 e) le nombre de places d'accueil;
 f) la classification des places d'accueil, établie en fonction de l'intensité de l'encadrement médico-social;
 g) les différents types d'accueil, durables ou temporaires, possibles.
+
 3 Faisant l'objet d'une publication officielle, l'autorisation d'exploitation est inscrite dans un registre public tenu par le département.
 4 Le titulaire de l'autorisation est tenu d'informer préalablement le département de tout fait pouvant entraîner une modification des critères de l'autorisation définie à l'alinéa 2 et de
-
 l'inscription dans le registre.
 Art. 11 Retrait
 L'autorisation d'exploitation peut être suspendue ou retirée ou modifiée par le département pour des motifs d'intérêt public, en particulier lorsque les conditions de sa délivrance ne sont
@@ -183,9 +184,9 @@ Art. 20A(5) Fédération genevoise des établissements médico-sociaux (FEGEMS)
 2 Elle représente les établissements auprès des autorités, des syndicats et de diverses instances.
 3 Elle est partenaire de l'Etat pour une gestion efficace et de qualité des établissements. A cet effet, l'Etat est autorisé à lui déléguer des tâches spécifiques sous la forme de contrats de
 prestations.
+
 4 La FEGEMS travaille en coordination avec le réseau socio-sanitaire du canton afin d'améliorer la prise en charge de la personne âgée et de favoriser des solutions harmonisées qui
 respectent la volonté de la personne dans toute la mesure du possible.
-
 5 Ses autres compétences sont définies par ses statuts.
 Art. 21 Exceptions
 A titre exceptionnel, les établissements ayant un but lucratif peuvent bénéficier de l'aide financière de l'Etat pour autant :
@@ -269,6 +270,7 @@ construction et la transformation de maisons d'accueil et d'immeubles avec encad
 subventions par année d'activité, lorsque :
 a) la subvention n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée;
 b) la maison d'accueil ou l'immeuble locatif avec encadrement médico-social change de destination ou cesse son activité;
+
 c) la subvention a été obtenue sur la base d'allégations inexactes.
 Modification du 27 juin 2003
 
@@ -324,9 +326,13 @@ Entrée en vigueur
 
 27.06.2003
 17.12.2004
+28.02.2006
+07.04.2006
 
 23.08.2003
 01.01.2005
+28.02.2006
+01.09.2006
 
 Modifications :
 1. n.t. : 17
@@ -338,3 +344,5 @@ n.t. : 14/2, 20/1a, chap. VII, 38 (note), 40;
 a. : 41
 6. n.t. : 19, 22
 7. n.t. : 39
+8. n.t. : rectification selon 7C/1, B 2 05 (6)
+9. n.t. : 8, 9 phr. 1
