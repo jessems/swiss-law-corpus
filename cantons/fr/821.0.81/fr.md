@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.81"
 title: "Verordnung über die schulärztliche Betreuung im Kindergarten"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/23834/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/23836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5384"
 format: "pdf"
 ---
@@ -26,18 +26,21 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-Chaque enfant doit passer un examen médical l’année précédant son entrée
-à l’école primaire.
+1 Au cours de l’année précédant son entrée à l’école primaire, chaque
+enfant est examiné par le ou la médecin scolaire officiellement désigné-e,
+en application du protocole fribourgeois de la médecine scolaire.
+2 Sont dispensés de l’examen médical les enfants qui ont été examinés par
+un ou une médecin privé-e, soit lors des bilans de santé effectués selon les
+recommandations de la Société suisse de pédiatrie SSP, soit, le cas échéant,
+suivant le protocole fribourgeois de la médecine scolaire, en principe à
+l’âge de 5 ans.
 Art. 2
-L’examen médical peut être fait soit par le ou la médecin scolaire
-officiellement désigné-e, soit par un ou une médecin choisi-e par les
-parents. Le ou la médecin privé-e doit appliquer le protocole fribourgeois
-de la médecine scolaire ainsi que le tarif cantonal.
-Art. 3
-L’examen médical, d’une durée d’environ une demi-heure par enfant, se
-fait de préférence dans le cabinet du ou de la médecin ou au service
-scolaire de la commune. Il peut se faire exceptionnellement à l’école
-enfantine, si un local adéquat est disponible.
+1 L’examen médical effectué par le ou la médecin scolaire officiellement
+désigné-e est à la charge des communes, en application du tarif fixé à
+l’article 13.
+2 L’examen médical effectué par un ou une médecin privé-e est à la charge
+des parents, sous réserve de la prise en charge par l’assurance-maladie
+obligatoire (art. 12 let. a OPAS).
 
 1
 
@@ -45,6 +48,11 @@ Médecine scolaire à l'école enfantine – O
 
 821.0.81
 
+Art. 3
+L’examen médical, d’une durée d’environ une demi-heure par enfant, se
+fait de préférence dans le cabinet du ou de la médecin ou au service
+scolaire de la commune. Il peut se faire exceptionnellement à l’école
+enfantine, si un local adéquat est disponible.
 Art. 4
 1 Au début de l'année scolaire enfantine, la commune avise tous les parents
 ayant des enfants qui vont entrer à l’école obligatoire l’année suivante de
@@ -53,9 +61,10 @@ fournis par le Service du médecin cantonal.
 2 Au cours du dernier semestre scolaire, la commune rappelle cette
 obligation aux parents.
 Art. 5
-Le formulaire du choix du ou de la médecin doit être remis à la personne
-enseignant dans la classe enfantine, qui le transmet par la suite au ou à la
-médecin scolaire.
+Les parents demandent au ou à la médecin privé-e une attestation relative à
+l’examen de l’enfant effectué conformément aux exigences fixées à
+l’article 1 al. 2. Ils remettent l’attestation à la personne enseignant dans la
+classe enfantine, qui la transmet par la suite au ou à la médecin scolaire.
 Art. 6
 Le ou la médecin scolaire collabore avec les autorités communales et le
 corps enseignant pour l’organisation des examens qu’il ou elle doit
@@ -73,14 +82,16 @@ Art. 9
 contre le tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole,
 les oreillons et la rougeole (Infanrix® DTPa-IPV et ROR) seront
 appliquées pendant cette visite, à la demande des parents.
-2 Le rappel du vaccin contre la diphtérie est fait pendant cette visite
-également, sauf refus explicite des parents.
-
 2
 
 Médecine scolaire à l'école enfantine – O
 
 821.0.81
+
+2
+
+Le rappel du vaccin contre la diphtérie est fait pendant cette visite
+également, sauf refus explicite des parents.
 
 Art. 10
 La date de la visite médicale, le résultat des examens de la vue et de l’ouïe
@@ -88,6 +99,7 @@ ainsi que le poids et la taille de l’enfant doivent être inscrits sur la cart
 santé, qui est remise aux parents avec le carnet de vaccinations.
 Art. 11
 1 Le dossier médical tenu pour chaque élève par le ou la médecin scolaire,
+
 conformément aux articles 56 et suivants de la loi du 16 novembre 1999
 sur la santé, n’est accessible qu’à ce ou cette médecin et, selon les
 nécessités, à l’infirmier ou l’infirmière scolaire.
@@ -98,23 +110,22 @@ retard au Service du médecin cantonal, avec indication de la nouvelle
 adresse.
 Art. 12
 1 En première année primaire, l’enseignant ou l’enseignante collecte les
-
 cartes de santé au début de l’année scolaire et les transmet au ou à la
 médecin scolaire pour vérification.
 2 Les enfants qui n’ont pas encore subi l’examen médical devront le faire
 chez le ou la médecin scolaire avant les vacances de Noël.
 Art. 13
-1 L’examen pratiqué par le ou la médecin scolaire ou le ou la médecin
-privé-e est facturé à 14,67 points (TARMED AA/AM/AI) par cinq
-minutes. Un temps de cinq minutes par enfant est accordé pour les travaux
-administratifs, la préparation de la visite et les déplacements.
+1 L’examen pratiqué par le ou la médecin scolaire est facturé à un montant
+forfaitaire de 90 francs, qui inclut les éventuels déplacements. Ce montant
+se fonde sur la moyenne annuelle de l’indice des prix à la consommation
+2005, soit 99,4 points (base décembre 2005 = 100 pts). Il est adapté chaque
+fois que la moyenne annuelle de l’indice des prix à la consommation
+augmente de plus de 3 points par rapport à la moyenne annuelle prise en
+compte pour la détermination du montant en vigueur, avec effet pour
+l’année scolaire suivante.
 2 L’examen pratiqué par un infirmier ou une infirmière scolaire ou un
 opticien ou une opticienne diplômé-e est facturé à la commune, selon un
 tarif préalablement convenu.
-Art. 14
-Le ou la médecin scolaire, l’infirmier ou l’infirmière scolaire et l’opticien
-ou l’opticienne envoient la facture, au moins une fois par an, à la commune
-ou au cercle scolaire, selon entente.
 
 3
 
@@ -122,6 +133,10 @@ Médecine scolaire à l'école enfantine – O
 
 821.0.81
 
+Art. 14
+Le ou la médecin scolaire, l’infirmier ou l’infirmière scolaire et l’opticien
+ou l’opticienne envoient la facture, au moins une fois par an, à la commune
+ou au cercle scolaire, selon entente.
 Art. 15
 Le ou la médecin scolaire doit commander les vaccins directement chez les
 fournisseurs, avec les formulaires ad hoc. Les factures pour les injections
