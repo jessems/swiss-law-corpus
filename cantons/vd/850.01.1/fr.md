@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01.1"
 title: "RÈGLEMENT d'application de la loi sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d1d9f23a-2e12-4b8e-b1c8-d9ee001f179a/html"
+version: "2006-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/226ade00-81bc-4e00-89fc-b2eb9cc4eec3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19853"
 format: "portal-html"
 ---
@@ -79,9 +79,9 @@ arrête
 
 |  | Lettre a : |
 |---|---|
-| - | les aides individuelles octroyées dans le canton ; |
+| - | les aides individuelles octroyées dans le canton, y compris celles octroyées aux personnes séjournant illégalement sur territoire vaudois ; |
 | - | les aides individuelles octroyées hors du canton à des personnes dont le domicile d'assistance est situé dans le canton de Vaud, conformément à la législation fédérale ou en vertu de conventions intercantonales et internationales ; |
-| - | les frais de renvoi occasionnés par les requérants d'asile déboutés et les étrangers sans autorisation de séjour. |
+| - | les frais de renvois, y compris les frais d'aide au retour, occasionnés par les requérants d'asile déboutés et les étrangers sans autorisation de séjour, pour autant qu'ils ne soient pas remboursés par la Confédération ; |
 |  | Lettre b : |
 | - | les mesures d'insertion sociale et professionnelle, que la dépense soit engagée pour rétribuer les organisateurs de telles mesures, y compris les organes chargés de l'application de la loi sur l'action sociale vaudoise (ci-après : LASV) ou de celle sur l'emploi et l'aide aux chômeurs (ci-après : LEACh), ou versée directement aux personnes qui en bénéficient. |
 |  | Lettre c : |
@@ -101,7 +101,7 @@ arrête
 |  | Lettre i : |
 | - | l'ensemble des charges du Centre d'orientation et de formation professionnelle (ci-après : COFOP) et de l'Ecole cantonale pour enfants sourds (ci-après : ECES). |
 |  | Lettre j : |
-| - | les subventions pour l'assurance-maladie des requérants d'asile et les mesures d'urgence liées à leur hébergement, ainsi que les frais de scolarisation des enfants de requérants d'asile pour autant qu'il s'agisse de frais ordinairement à charge des communes selon l'article 114b de la loi scolaire. |
+| - | la part cantonale de la subvention annuelle versée à l'établissement cantonal pour l'accueil des requérants d'asile, les dépenses pour la prise en charge médico-sanitaire et l'assurance maladie des demandeurs d'asile et des personnes séjournant illégalement sur territoire vaudois pour autant qu'elles ne soient pas couvertes par les subventions fédérales, ainsi que les frais de scolarisation des enfants de demandeurs d'asile, pour autant dans ce dernier cas qu'il s'agisse de frais ordinairement à la charge des communes selon l'article 114b de la loi scolaire ; |
 |  | Lettre k : |
 | - | les charges de fonctionnement de l'Etat, lorsque les prestations correspondantes sont également offertes par des partenaires dont les frais sont répartis entre l'Etat et les communes ; font partie des ces charges, notamment, les traitements et charges sociales du CSC, du CSIR et des enseignants spécialisés de l'école publique. |
 |  | Lettre l : |
