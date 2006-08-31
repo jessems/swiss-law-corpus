@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.19"
 title: "Ordonnance concernant les élections communales"
 lang: "fr"
-version: "2005-09-06"
-source: "https://www.lexfind.ch/tolv/47657/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/47659/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8969"
 format: "pdf"
 ---
@@ -88,9 +88,8 @@ La durée de non-éligibilité ne peut excéder une période de fonction.
 
 4
 
-Le règlement communal peut introduire une limite d'âge pour les membres
-du conseil communal et des commissions permanentes ainsi que pour les
-fonctionnaires.
+Le règlement communal peut introduire une limite d'âge pour les
+fonctionnaires.15)
 
 Fonctions
 incompatibles
@@ -122,21 +121,19 @@ conjoints de frères ou sœurs.
 2
 
 161.19
+
 2
 
 Les personnes ainsi apparentées ne peuvent pas non plus occuper des
 emplois communaux dont l'un est immédiatement subordonné à l'autre.
-
 3
 
 Le règlement communal peut étendre jusqu'au quatrième degré l'exclusion
 pour cause de parenté de sang ou d'alliance dans la ligne collatérale.
-
 4
 
 Il peut restreindre ou supprimer intégralement cette exclusion en ce qui
 concerne le conseil général.
-
 5
 
 L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
@@ -163,12 +160,10 @@ Lorsqu'un nouvel élu se trouve, à l'égard d'une personne déjà en fonction,
 dans un rapport de parenté entraînant l'incompatibilité au sens de l'article 5 de
 la présente ordonnance ou selon le règlement communal, son élection est
 nulle si cette personne ne se retire pas.
-
 4
 
 Dans les cas visés aux alinéas 2 et 3 ci-dessus, la fonction de maire
 l'emporte sur celle de conseiller communal.
-
 Organes
 électoraux
 
@@ -192,6 +187,7 @@ a) le maire;
 b) le président des assemblées;
 c) les membres du conseil communal;
 d) les membres du conseil général.
+
 3
 
 Le règlement communal peut prévoir l'élection d'un vice-président des
@@ -202,8 +198,8 @@ dispositions de la présente ordonnance.
 
 Si le règlement communal prévoit d'autres élections par les urnes, les
 dispositions de la présente ordonnance s'appliquent.
-
 SECTION 2 : Exercice du droit de vote
+
 Lieu du scrutin
 
 Art. 8 Le scrutin se déroule dans les locaux désignés par le conseil
@@ -223,7 +219,6 @@ b) le dimanche, de 10 à 12 heures.
 
 Le bureau électoral suspend les opérations à l'heure précise fixée et déclare
 clos le scrutin. Il est interdit de voter une fois cette clôture prononcée.
-
 Matériel de vote
 
 Art. 103) Le conseil communal fait imprimer les cartes d'électeur et les
@@ -247,7 +242,6 @@ Journal officiel et selon l'usage local.
 La convocation est publiée, au plus tard, dans l'édition du Journal officiel de
 la sixième semaine précédant le jour du scrutin; elle indique le genre, l'horaire
 et le lieu du scrutin et de l'éventuel ballottage.
-
 Publication des
 listes et actes
 de candidature
@@ -268,7 +262,6 @@ heures avant l'ouverture du scrutin. La nouvelle carte délivrée doit porter la
 mention "duplicata". A l'ouverture du scrutin, l'administration communale
 communique au bureau électoral les noms des personnes ayant obtenu un
 duplicata.3)
-
 3
 
 La commune prend en charge les frais d'impression et de distribution du ou
@@ -344,11 +337,11 @@ bourgeoises.
 
 Les autorités se constituent dans les quinze premiers jours de l'année civile
 qui suit le jour de l'élection.
-
 4
 
 Leurs charges prennent fin la veille de la séance constitutive des nouvelles
 autorités.
+
 Ballottage
 
 Art. 223) Les scrutins de ballottage ont lieu le troisième dimanche après le
@@ -396,7 +389,6 @@ juge administratif.
 
 Le recours doit être interjeté dans les dix jours qui suivent la décision
 attaquée; en cas de scrutin, il doit être interjeté dans les dix jours qui suivent.
-
 3
 
 Lorsque les résultats du scrutin sont publiés dans le Journal officiel, on peut
@@ -585,14 +577,6 @@ Répartition des
 sièges
 
 Art. 39 Les sièges sont répartis entre les listes selon les règles suivantes :
-
-Désignation
-des élus
-
-Art. 40 1 Sont élus, à concurrence du nombre des sièges qui reviennent à
-chaque liste, ceux des candidats qui ont obtenu le plus grand nombre de
-suffrages nominatifs.
-
 a) le nombre total des suffrages de toutes les listes est divisé par le nombre
 des sièges de la commune, augmenté d'un; le résultat porté au nombre
 entier immédiatement supérieur est le quotient électoral;
@@ -605,6 +589,12 @@ se répète jusqu'à ce que tous les sièges soient répartis. En cas d'égalit�
 de quotient pour le dernier siège, le sort décide;
 d) le bureau électoral procède au tirage au sort.
 
+Désignation
+des élus
+
+Art. 40 1 Sont élus, à concurrence du nombre des sièges qui reviennent à
+chaque liste, ceux des candidats qui ont obtenu le plus grand nombre de
+suffrages nominatifs.
 2
 
 Les candidats non élus sont rangés selon le nombre des suffrages
@@ -661,7 +651,6 @@ majorité relative.
 
 Si plusieurs sièges sont vacants, l'élection a lieu selon le système de la
 représentation proportionnelle.
-
 Défaut de liste
 
 Art. 45 Si aucune liste n'est déposée, l'élection a lieu à la majorité relative.
@@ -708,6 +697,7 @@ lundi de la quatrième semaine qui précède l'élection, jusqu'à 18 heures.
 
 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 profession du candidat ou des candidats.
+
 3
 
 Il doit porter la signature manuscrite du candidat et celle d'au moins cinq
@@ -759,7 +749,6 @@ pourvoir.
 
 Il ne peut donner ses suffrages qu'à des candidats et n'en peut donner qu'un
 à chaque candidat.
-
 3
 
 Les candidats en surnombre sont annulés comme suit :
@@ -810,6 +799,7 @@ second tour.
 Les candidatures doivent être remises au conseil communal le mercredi qui
 suit le premier tour, jusqu'à 18 heures. Elles sont rendues publiques selon
 l'usage local.3)
+
 3
 
 Ne peuvent faire acte de candidature que les personnes qui s'étaient
@@ -892,7 +882,6 @@ d'autres mesures ne soient pas applicables.
 
 Le conseil communal prononce les amendes selon le décret concernant le
 pouvoir répressif des communes9).
-
 SECTION 8 : Voies de recours et droit supplétif
 Voies de recours
 
@@ -940,7 +929,6 @@ Lors d'élections selon le système de la représentation proportionnelle, la
 suppression du cumul ne sera possible qu'en vertu du règlement communal
 adapté après l'entrée en vigueur des modifications apportées le 5 juillet 1984
 à la loi sur les droits politiques.
-
 Abrogation du
 droit antérieur
 
@@ -988,6 +976,9 @@ RSJU 161.15
 RSJU 190.111
 14)
 Nouvelle teneur selon le ch. l de l'ordonnance du 6 septembre 2005
+15)
+Nouvelle teneur selon le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le
+1er septembre 2006
 10)
 
 16
