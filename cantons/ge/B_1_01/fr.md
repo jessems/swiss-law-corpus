@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2005-11-22"
-source: "https://www.lexfind.ch/tolv/174648/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/174649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -364,9 +364,9 @@ pour assurer aux organes du Grand Conseil et aux députés l'accès à la docume
 Art. 45B(26) Politique d'information du Grand Conseil
 1 Le Grand Conseil mène une politique active d'information relative à ses travaux et à ses décisions à l'égard de la population et de la presse.
 2 A cette fin,
-- le bureau du Grand Conseil peut informer la presse des objets mis en discussion;
-- le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population;
-- le Grand Conseil peut recourir aux services de professionnels de la communication.
+– le bureau du Grand Conseil peut informer la presse des objets mis en discussion;
+– le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population;
+– le Grand Conseil peut recourir aux services de professionnels de la communication.
 
 Chapitre XII Indemnités
 Art. 46 Fixation du montant
@@ -591,9 +591,9 @@ a) Points initiaux
 3. Procès-verbal des précédentes séances
 4. Discussion et approbation de l'ordre du jour
 5. Démission et prestation de serment
-- de députés;
-- de conseillers d'Etat;
-- de magistrats ou d'autres personnes.
+– de députés;
+– de conseillers d'Etat;
+– de magistrats ou d'autres personnes.
 6. Déclarations du Conseil d'Etat
 7. Communications de la Présidence
 8. Correspondance
@@ -617,30 +617,30 @@ h) questions écrites.
 sur ces projets de lois.(47)
 b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19)
 1. Initiatives :
-- initiatives,
-- rapports de commissions sur les initiatives;
+– initiatives,
+– rapports de commissions sur les initiatives;
 2. Projets de lois :
-- projets de lois,
-- rapports de commissions sur les projets de lois;
+– projets de lois,
+– rapports de commissions sur les projets de lois;
 3. Motions :
-- motions,
-- rapports de commissions sur les motions,
-- rapports du Conseil d'Etat sur les motions;
+– motions,
+– rapports de commissions sur les motions,
+– rapports du Conseil d'Etat sur les motions;
 4. Résolutions :
-- résolutions,
-- rapports de commissions sur les résolutions;
+– résolutions,
+– rapports de commissions sur les résolutions;
 5. Pétitions :
-- rapports de la commission des pétitions,
-- rapports du Conseil d'Etat sur les pétitions;
+– rapports de la commission des pétitions,
+– rapports du Conseil d'Etat sur les pétitions;
 6. Rapports divers :
-- rapports divers,
-- rapports du Conseil d'Etat sur les divers objets;
+– rapports divers,
+– rapports du Conseil d'Etat sur les divers objets;
 7. Interpellations :
-- réponses du Conseil d'Etat aux interpellations en suspens,
-- développement des interpellations,
-- répliques de députés à la suite de réponses écrites du Conseil d'Etat aux interpellations;
+– réponses du Conseil d'Etat aux interpellations en suspens,
+– développement des interpellations,
+– répliques de députés à la suite de réponses écrites du Conseil d'Etat aux interpellations;
 8. Demande de réexamen en matière de naturalisation :
-- rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14)
+– rapport à huis clos de la commission chargée d'examiner les demandes de réexamen en matière de naturalisation. (14)
 2 Le bureau du Grand Conseil fixe l'ordre dans lequel les départements doivent être examinés lors de chaque session. (47)
 Séance de procédure accélérée
 
@@ -1264,9 +1264,8 @@ Section 3A (9) Commission de la santé
 Art. 200A(9) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission de la santé composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la santé publique en général, y inclus l'activité des établissements publics
-médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980, et la police sanitaire selon les dispositions de la loi sur l'exercice des professions de la
-santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001, ainsi que les questions relevant de la protection des consommateurs et de
-l'écotoxicologie.(41)
+médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980, et la police sanitaire selon les dispositions de la loi sur la santé, du 7 avril 2006, ainsi que
+les questions relevant de la protection des consommateurs et de l'écotoxicologie.(62)
 
 Section 3B (9) Commission des affaires sociales
 Art. 200B(9) Composition et attributions
@@ -1333,8 +1332,8 @@ Art. 201D(36) Composition et attributions
 Fondation). Elle est composée de neuf membres désignés au sein du Grand Conseil. Ses membres respectent les obligations de confidentialité pour les faits soumis au secret bancaire.
 2 Cette commission a pour but :
 a) de veiller au respect des dispositions légales et réglementaires applicables à la Fondation;
-
 b) de contrôler la gestion de la Fondation et notamment examiner le rapport de gestion et les comptes annuels de la Fondation soumis à l'approbation du Grand Conseil par le
+
 Conseil d'Etat;
 c) d'examiner, dès que le Grand Conseil en est saisi par le Conseil d'Etat en vertu de l'article 80A de la constitution, les projets de lois portant sur l'aliénation de biens immobiliers
 propriété de la Fondation. (44)
@@ -1499,6 +1498,7 @@ octobre 1993, ou portant sur des travaux financés ou subventionnés par l'Etat.
 3 Elle exerce en outre les compétences que lui confèrent les articles 3 et 4 de la loi précitée.
 
 Section 16(15) Commission des droits politiques et du règlement du Grand Conseil
+
 Art. 224 (15) Composition et attributions
 1 Dès le début de la législature, le Grand Conseil nomme une commission des droits politiques et du règlement du Grand Conseil composée de 15 membres.
 2 Cette commission est chargée d'étudier les objets que le Grand Conseil décide de lui renvoyer concernant les droits politiques et les modifications à la présente loi.
@@ -1688,117 +1688,130 @@ L portant règlement du Grand Conseil de la République et canton de Genève
 13.09.1985 21.06.1986
 
 Modifications :
-1. n. : (d. : 205/9205/10) 205/9
-18.02.1988 16.04.1988
+
+1. n. : (d. : 205/9
+205/10) 205/9
 2. n. : 11/3; n.t. : 11 (note)
-24.02.1989 22.04.1989
 3. n.t. : 227/2
-16.03.1989 20.05.1989
 4. n.t. : section 13 du chap. II du titre IV, 221
-12.05.1989 08.07.1989
 5. n. : section 18 du chap. II du titre IV, 230A
-06.10.1989 02.12.1989
 6. n.t. : section 1 du chap. II du titre IV, 198/1-2
-01.12.1989 27.01.1990
 7. n.t. : 214
-26.01.1990 24.03.1990
 8. n.t.: section 14 du chap. II du titre IV, 222
-01.03.1990 28.04.1990
 9. n. : section 3A-3B du chap. II du titre IV, 200A-200B
-21.06.1990 18.08.1990
 10. n.t. : section 14 du chap. II du titre IV, 222/1
-20.06.1991 17.08.1991
 11. n.t.: 107/3, 108/1
-20.06.1991 17.08.1991
 12. n.t.: 200B/2
-16.02.1992 10.03.1992
 13. n. : section 19 du chap. II du titre IV, 230B
-13.03.1992 09.05.1992
 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1
-13.03.1992 21.07.1992
 15. n. : 224A;
-05.06.1992 04.11.1993
 n.t. : section 16 du chap. II du titre IV, 224
 16. n.t. : 207/1
-12.11.1992 16.01.1993
 17. n.: 119A-119B, 122A-122B, 123A, 180/1g;
-01.04.1993 22.05.1993
 n.t.: 119, 120, 121, 122, 123, 216/2
 18. n.: 179/4
+
+18.02.1988 16.04.1988
+24.02.1989 22.04.1989
+16.03.1989 20.05.1989
+12.05.1989 08.07.1989
+06.10.1989 02.12.1989
+01.12.1989 27.01.1990
+26.01.1990 24.03.1990
+01.03.1990 28.04.1990
+21.06.1990 18.08.1990
+20.06.1991 17.08.1991
+20.06.1991 17.08.1991
+16.02.1992 10.03.1992
+13.03.1992 09.05.1992
+13.03.1992 21.07.1992
+05.06.1992 04.11.1993
+12.11.1992 16.01.1993
+01.04.1993 22.05.1993
 25.06.1993 04.11.1993
-19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4109/2-5) 109/1,
+
 03.12.1993 29.01.1994
+19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, ( d. : 109/1-4
+109/2-5) 109/1,
 chap. X A du titre III, 162A-162D, 216/5;
 n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2,
-(a. : 205/3, d. : 205/4-10205/3-9) 205/4,
+(a. : 205/3, d. : 205/4-10
+205/3-9) 205/4,
 225/1, section 18 du chap. II du titre IV, 230A/1;
 a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149,
-203/6 (d. : 203/7-8203/6-7),
-205/3 (d. : 205/4-10205/3-9), section 8 du chap. II du titre IV, 213-215
+203/6 (d. : 203/7-8
+203/6-7),
+205/3 (d. : 205/4-10
+205/3-9), section 8 du chap. II du titre IV, 213-215
 20. a.: 173/2i
-18.11.1994 01.01.1995
 21. n.t. : 198
-08.12.1994 04.02.1995
 22. n. : 29A
-30.03.1995 01.01.1997
 23. n.t.: 13
-08.06.1995 29.07.1995
 24. n.t. : 8/2
-15.09.1995 09.11.1995
 25. a. : 186/2a
-23.05.1996 20.07.1996
 26. n. : chap. XI A du titre I (45A-45B), 173A;
-02.05.1997 06.11.1997
 n.t. : 29/1, chap. IX du titre I, 40-41
 27. n.t. : 223/2
-23.04.1998 27.06.1998
 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C;
-14.05.1998 11.07.1998
 n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
-a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4222/3), 230B/3
+a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 ( d. : 222/4
+222/3), 230B/3
 29. n.t. : 29A/2b, 29A/5
-05.11.1998 31.12.1998
 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3
-05.11.1998 31.12.1998
 31. n. : section 4A du chap. II du titre IV (201A-201C);
-26.03.1999 22.05.1999
 n.t. : 201
 32. n. : 162E; n.t. : 162A-162D
-25.06.1999 21.08.1999
 33. n. : 177A-177F; n.t. : 177
-25.06.1999 21.08.1999
 34. n. : 228A-228B, 230/3;
-21.09.2000 18.11.2000
 n.t. : 203/7, 225/1-2, 227-228, 229/1, 229/3
 35. n. : section 21 du chap. II du titre IV, 230D
-21.09.2000 18.11.2000
 36. n. : section 4B du chap. II du titre IV, 201D, 201E
-26.10.2000 23.12.2000
 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 230E-230J
-26.10.2000 23.12.2000
 38. n.t. : 58
-23.03.2001 19.05.2001
 39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 156/1
-06.04.2001 02.06.2001
 40. n.t. : 84-86
-06.04.2001 24.01.2002
 41. n.t. : 200A/2
-11.05.2001 01.09.2001
 42. n. : 230A/3
-14.06.2001 11.08.2001
 43. n. : 147A; n.t. : 143 phr. 1, 147 (note)
-28.06.2001 15.11.2001
 44. n. : 95/1a ch. 14; n.t. : 201D/2c
-21.09.2001 17.11.2001
 45. n. : 201A/7-11
+
+18.11.1994 01.01.1995
+08.12.1994 04.02.1995
+30.03.1995 01.01.1997
+08.06.1995 29.07.1995
+15.09.1995 09.11.1995
+23.05.1996 20.07.1996
+02.05.1997 06.11.1997
+23.04.1998 27.06.1998
+14.05.1998 11.07.1998
+
+05.11.1998 31.12.1998
+05.11.1998 31.12.1998
+26.03.1999 22.05.1999
+25.06.1999 21.08.1999
+25.06.1999 21.08.1999
+21.09.2000 18.11.2000
+21.09.2000 18.11.2000
+26.10.2000 23.12.2000
+26.10.2000 23.12.2000
+23.03.2001 19.05.2001
+06.04.2001 02.06.2001
+06.04.2001 24.01.2002
+11.05.2001 01.09.2001
+14.06.2001 11.08.2001
+28.06.2001 15.11.2001
+21.09.2001 17.11.2001
 04.10.2001 01.12.2001
-46. n. : (d. : 2/p-q2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6;
 05.10.2001 01.03.2002
+
+46. n. : (d. : 2/p-q
+2/q-r) 2/p, 32/1g, 205/1 phr. 2, 216/5 phr.2, 216/6;
 n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1
 47. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 162D/2, 186/2c;
 29.11.2001 26.01.2002
-n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phrase 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126,
-134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
+n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2,
+135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
 a. : 76, 131
 48. n.t. : 189/5-6, 195/1
 26.04.2002 01.03.2002
@@ -1810,23 +1823,33 @@ a. : 76, 131
 28.02.2003 26.04.2003
 52. n.t. : 143 phr. 1, 147 (note); a. : 147A
 02.05.2003 20.09.2003
-53. a. : 201/2b ( d. : 201/2c-d201/2b-c), 201A/5c (d. : 201A/5d201A/5c)
 01.10.2003 01.01.2004
+53. a. : 201/2b ( d. : 201/2c-d
+201/2b-c), 201A/5c (d. : 201A/5d
+201A/5c)
 54. n. : 126 (note), 126/2-4; a. : 130
-23.10.2003 15.01.2004
 55. n.t. : 162A-162B, 162D-162E; a. : 162C
-24.10.2003 30.12.2003
 56. n. : 189A
-24.10.2003 30.12.2003
-57. n. : 95/3, (d. : 97/397/4) 97/3
-03.12.2004 05.02.2005
+57. n. : 95/3, (d. : 97/3
 58. n. : 2/s, 21/1f, 201/2d, 201A/5d;
-10.06.2005 26.01.2006
 n.t. : 2/m, 201A/7
 59. n. : 216A; n.t. : 135/1
-23.06.2005 30.08.2005
-60. n. : 171/4, (d. : 172/2-4172/3-5) 172/2;
-02.09.2005 01.12.2005
+60. n. : 171/4, (d. : 172/2-4
 n.t. : 171/3, 172/1
 61. n.t. : 203/4, 203/6-7
+62. n.t. : 200A/2
+
+97/4) 97/3
+
+23.10.2003 15.01.2004
+24.10.2003 30.12.2003
+24.10.2003 30.12.2003
+03.12.2004 05.02.2005
+10.06.2005 26.01.2006
+
+172/3-5) 172/2;
+
+23.06.2005 30.08.2005
+02.09.2005 01.12.2005
 16.09.2005 22.11.2005
+07.04.2006 01.09.2006
