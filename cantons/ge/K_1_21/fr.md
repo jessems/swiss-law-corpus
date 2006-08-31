@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2001-09-01"
-source: "https://www.lexfind.ch/tolv/177682/fr"
+version: "2006-09-01"
+source: "https://www.lexfind.ch/tolv/177683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31627"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ b) par le service incendie et secours de la Ville de Genève;
 c) par des entreprises privées d'ambulances, selon les modalités d'un contrat de prestations conclu avec le Conseil d'Etat.
 Art. 4 Exigences
 Les services publics et les entreprises privées effectuant les transports sanitaires urgents doivent :
-a) répondre aux exigences de la loi sur l'exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001; (1)
+a) répondre aux exigences de la loi sur la santé, du 7 avril 2006; (3)
 b) assurer une disponibilité 24 heures sur 24, 7 jours sur 7, y compris les jours fériés;
 c) justifier de l'expérience professionnelle, qualitative et quantitative nécessaire afin d'assurer la sécurité des patients et la qualité des soins prodigués, selon les normes édictées
 par le Conseil d'Etat;
@@ -101,7 +101,7 @@ Art. 13 Sanctions pour les agents publics
 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les agents publics sont soumis aux sanctions disciplinaires découlant des statuts et
 règlements de la fonction publique qui leur sont applicables.
 Art. 14 Sanctions administratives pour les entreprises privées
-1 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les sanctions suivantes sont infligées par le département de l'économie et de la santé aux
+1 En cas d'infraction aux dispositions de la présente loi et de ses dispositions d'application, les sanctions suivantes sont infligées par le département de l'économie et de la santé (2) aux
 entreprises privées d'ambulances et à leur personnel :
 a) l'avertissement;
 b) le blâme;
@@ -146,10 +146,14 @@ Entrée en vigueur
 01.01.2001
 
 11.05.2001
+28.02.2006
+07.04.2006
 
 01.09.2001
+28.02.2006
+01.09.2006
 
-Modification :
+Modifications :
 1. n.t. : 4/a
-
-.
+2. n.t. : rectification selon 7C/1, B 2 05 (14)
+3. n.t. : 4/a
