@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030801-it-pdf-a.pdf"
+version: "2006-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20060904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20060904-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui documenti d’identità dei cittadini svizzeri
 143.11
 
 (Ordinanza sui documenti d’identità, ODI)
-del 20 settembre 2002 (Stato 29 luglio 2003)
+del 20 settembre 2002 (Stato 4 luglio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3, 4 capoverso 3, 5 capoverso 2, 9 e 15 della legge
@@ -66,6 +66,25 @@ f.
 
 passaporto di servizio provvisorio.
 
+Art. 2a2
+
+Passaporti biometrici
+
+I passaporti ordinari, i passaporti diplomatici ordinari e i passaporti di servizio
+ordinari possono essere muniti di un microchip. In tal caso sono denominati «passaporti biometrici». Essi sono rilasciati nel quadro del progetto pilota di cui all’articolo 58a.
+
+RU 2002 3151
+1
+RS 143.1
+2
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+1
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 3
 
 Passaporto provvisorio
@@ -78,22 +97,11 @@ non vi è sufficiente tempo per rilasciare un passaporto ordinario;
 
 b.
 
-non è momentaneamente possibile reperire o presentare un documento
-d’identità valido;
+non è momentaneamente possibile reperire o presentare un documento d’identità valido;
 
 c.
 
 un documento d’identità valido non soddisfa le esigenze del paese di destinazione.
-
-RU 2002 3151
-1
-RS 143.1
-
-1
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 2 Un passaporto provvisorio può essere rilasciato se altrimenti il rientro in Svizzera
 
@@ -125,12 +133,24 @@ c.
 tre anni, alle persone che al momento della domanda non hanno ancora
 compiuto 3 anni.
 
-2 Il
+1bis Il passaporto biometrico è rilasciato per:
 
-passaporto provvisorio è rilasciato per la durata del soggiorno all’estero,
-eventualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per
-un massimo di 12 mesi.
+a.
+
+cinque anni, alle persone che al momento della domanda hanno compiuto
+3 anni;
+
+b.
+
+tre anni, alle persone che al momento della domanda non hanno ancora
+compiuto 3 anni.3
+
+2 Il passaporto provvisorio è rilasciato per la durata del soggiorno all’estero, even-
+
+tualmente per la durata richiesta dal paese di soggiorno, in ogni caso però per un
+massimo di 12 mesi.
 3 In caso di perdita nell’arco di cinque anni di tre o più documenti d’identità dello
+
 stesso tipo, la validità del nuovo documento d’identità è limitata a 2 anni, sempre
 che la persona dia motivo di ritenere che non si tratti di un abuso.
 4 La validità di un documento d’identità non è prorogabile.
@@ -139,47 +159,83 @@ che la persona dia motivo di ritenere che non si tratti di un abuso.
 ancora validi possono essere prorogati di 3 anni al massimo e i passaporti provvisori
 possono essere rilasciati per 3 anni. Il Dipartimento disciplina i dettagli.
 
+3
+
+2
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
+
 Capitolo 2: Richiesta, rilascio, perdita e restituzione
 Sezione 1: Autorità richiedente
 Art. 6
 
-Documenti d’identità ordinari
+Documenti d’identità ordinari e passaporto biometrico4
 
 1 L’autorità richiedente in Svizzera è il Comune di domicilio e, se del caso, uno o
 
 più altri servizi designati dal Cantone.
-2 L’autorità richiedente all’estero è la rappresentanza diplomatica o consolare svizzera presso cui la persona richiedente è immatricolata.
+2 L’autorità richiedente all’estero è la rappresentanza diplomatica o consolare sviz-
+
+zera presso cui la persona richiedente è immatricolata.
 3 Le persone che non sono immatricolate presso una rappresentanza diplomatica o
+
 consolare oppure che non hanno un domicilio fisso in Svizzera, chiedono il documento d’identità all’autorità richiedente del loro luogo di dimora attuale.
+4 In casi motivati, anche l’autorità del luogo di dimora può accettare, previo accordo
 
-2
-
-Documenti d’identità - O
-
+con la competente autorità richiedente, una domanda di rilascio di un documento
+d’identità.5
 Art. 7
-
-143.11
 
 Passaporti provvisori
 
-1 Il passaporto provvisorio va chiesto alla competente autorità richiedente (art. 6). Se
+1 Il passaporto provvisorio va chiesto alla competente autorità richiedente (art. 6).
 
-per ragioni di tempo questo non fosse possibile, il passaporto provvisorio può essere
-richiesto direttamente all’autorità di rilascio.
+...6.
 2 Le persone che presentano una notifica di perdita di un documento d’identità
+
 oppure il cui documento d’identità scade prima della fine del viaggio possono, in
 casi urgenti, chiedere un passaporto provvisorio all’autorità competente del loro
 luogo di dimora attuale. Previa intesa con la competente autorità richiedente,
 l’autorità del luogo di dimora può accettare anche la domanda di un passaporto
 ordinario (art. 6).
-3 Non è ammesso chiedere documenti d’identità ordinari in un aeroporto.
+3 ...7
 
+Art. 7a8
+
+Eccezione
+
+Non è ammesso richiedere documenti d’identità ordinari o passaporti biometrici in
+un aeroporto.
 Art. 8
 
 Conflitti di competenza
 
 In caso di dubbio o controversia sull’autorità competente, decide l’Ufficio federale
 di polizia (Ufficio federale).
+
+4
+5
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Per. abrogato dal dal n. I dell’O del 17 mar. 2006, con effetto dal 4 set. 2006
+(RU 2006 2611).
+Abrogato dal dal n. I dell’O del 17 mar. 2006, con effetto dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+3
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 2: Procedura di richiesta
 Art. 9
@@ -193,9 +249,9 @@ Art. 10
 
 Eccezioni all’obbligo di presentarsi personalmente
 
-1 In casi eccezionali, l’autorità richiedente può esonerare l’interessato dall’obbligo
+1 In casi eccezionali, l’autorità richiedente può esonerare l’interessato dall’obbligo di
 
-di presentarsi personalmente se l’identità può essere stabilita inequivocabilmente in
+presentarsi personalmente se l’identità può essere stabilita inequivocabilmente in
 altro modo.
 2 Sono casi eccezionali:
 
@@ -217,14 +273,7 @@ dei due.
 2 Se le circostanze non permettono di presumerlo con certezza, il consenso dell’altro
 
 genitore va richiesto.
-
-3
-
-143.11
-
 Art. 12
-
-Cittadinanza. Domicilio. Dimora
 
 Compilazione del modulo di richiesta
 
@@ -232,6 +281,7 @@ Compilazione del modulo di richiesta
 
 registro delle famiglie, o del registro elettronico dello stato civile, e lo firma.
 2 In Svizzera queste indicazioni possono essere dedotte anche dall’atto d’origine o
+
 dal registro degli abitanti, tenuto in base agli atti d’origine.
 3 All’estero è determinante il registro d’immatricolazione.
 4 La persona richiedente deve confermare con la propria firma la correttezza dei dati.
@@ -246,18 +296,24 @@ mente compilato.
 2 Nei casi urgenti la persona richiedente può essere autorizzata a consegnare diret-
 
 tamente all’autorità di rilascio il modulo di richiesta di un passaporto provvisorio.
+
+4
+
+Documenti d’identità - O
+
 Art. 14
+
+143.11
 
 Contenuto del documento d’identità
 
-1 Il nome di cui all’articolo 2 capoverso 1 lettera a LDI è quello indicato nel registro
+1 I dati di cui all’articolo 2 capoverso 1 lettere a–e LDI sono quelli indicati nel
 
-delle famiglie o nel registro elettronico dello stato civile. La persona richiedente può
-tuttavia domandare l’iscrizione del proprio cognome d’affinità.2
+registro delle famiglie o nel registro elettronico dello stato civile.9 La persona
+richiedente può tuttavia domandare l’iscrizione del proprio cognome d’affinità.10
 2 Se ha più luoghi d’origine, la persona richiedente può scegliere liberamente quale
-iscrivere nel documento d’identità. L’autorità richiedente registra nel sistema
-d’informazione per documenti d’identità (ISA) al massimo tre ulteriori luoghi
-d’origine.
+
+iscrivere nel documento d’identità. L’autorità richiedente registra nel sistema d’informazione per documenti d’identità (ISA) al massimo tre ulteriori luoghi d’origine.
 3 La statura dei bambini di età inferiore a 14 anni non è indicata. Tale indicazione
 
 può pure essere omessa per le persone permanentemente in sedia a rotelle.
@@ -270,21 +326,60 @@ renderla verosimile. Chi intende iscrivere un nome d’arte deve dimostrare di e
 generalmente noto nella società con questo nome. La decisione su questa richiesta
 spetta all’autorità di rilascio.
 6 Sulla carta d’identità non sono possibili iscrizioni aggiuntive particolari secondo
-
 l’articolo 2 capoverso 4 e 5 LDI, fatta salva quella concernente il cognome
-d’affinità.3
+d’affinità.11
 
-2
-3
+Art. 14a12
 
-4
+Contenuto del passaporto biometrico
 
+1 Il passaporto biometrico contiene:
+
+a.
+
+i dati di cui all’articolo 2 capoverso 1 lettere a–h nonché j–m LDI;
+
+b.
+
+una fotografia digitale del viso; e
+
+c.
+
+un microchip munito di antenna.
+
+2 L’articolo 14 si applica per analogia.
+3 I dati di cui al capoverso 1 lettere a e b sono inoltre registrati sul microchip. Il
+
+contenuto del microchip è certificato da una firma elettronica.
+4 Sono applicabili il regolamento (CE) n. 2252/2004 del 13 dicembre 2004 del
+
+Consiglio, che fissa le norme per gli elementi di sicurezza e gli elementi biometrici
+integrati nei passaporti e nei documenti di viaggio rilasciati dai Paesi membri, e le
+pertinenti disposizioni esecutive.
+Art. 14b13
+
+Accesso al contenuto del microchip di un passaporto biometrico
+
+Per accedere al contenuto del microchip, la zona leggibile elettronicamente del
+passaporto biometrico dev’essere posta su un lettore apposito.
+9
+10
+11
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
 Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2195).
 Nuovo testo giusta il n. I dell’O del 2 lug. 2003 (RU 2003 2195).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
 
-Documenti d’identità - O
+5
 
 143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 3: Procedura di rilascio
 Art. 15
@@ -297,9 +392,18 @@ Art. 16
 Controllo e registrazione dei dati figuranti nei documenti d’identità
 
 1 L’autorità di rilascio controlla la completezza delle richieste e la qualità della foto.
-2 Essa registra i dati in ISA. I dati e in particolare la cittadinanza svizzera sono verificati in base al registro delle famiglie o con il registro elettronico dello stato civile.
+2 Essa registra i dati in ISA. I dati e in particolare la cittadinanza svizzera sono
+
+verificati in base al registro delle famiglie o con il registro elettronico dello stato
+civile.
 3 Se non è possibile effettuare il controllo mediante il registro elettronico dello stato
-civile, in caso di dubbio sull’esattezza dei dati personali l’autorità di rilascio procede a un confronto con le informazioni contenute nel registro delle famiglie.
+
+civile, in caso di dubbio sull’esattezza dei dati personali l’autorità di rilascio procede
+a un confronto con le informazioni contenute nel registro delle famiglie.
+4
+
+Se i dati sono inesatti o incompleti, l’autorità di rilascio ne informa l’autorità
+richiedente. Quest’ultima lo comunica senza indugio al richiedente.14
 
 Art. 17
 
@@ -328,14 +432,47 @@ esiste un altro motivo di rifiuto secondo l’articolo 6 LDI.
 2 Per l’esame di cui al capoverso 1 lettere b-d essa si basa su ISA e sul sistema
 
 informatizzato di ricerca RIPOL.
-3 Essa notifica alla persona richiedente un’eventuale decisione di rifiuto con l’indicazione dei rimedi giuridici. L’autorità richiedente è informata del diniego.
+3 Essa notifica alla persona richiedente un’eventuale decisione di rifiuto con l’indi-
+
+cazione dei rimedi giuridici. L’autorità richiedente è informata del diniego.
+Art. 17a15
+
+Procedura complementare per i passaporti biometrici
+
+1 La persona che richiede il rilascio di un passaporto biometrico deve recarsi in un
+
+centro per la registrazione dei dati biometrici (art. 58 cpv. 4) entro 30 giorni lavorativi, ma non prima di 5 giorni lavorativi dopo la presentazione della richiesta. La
+richiesta è annullata se la persona non adempie tale obbligo entro il termine stabilito
+di 30 giorni lavorativi.
+
+14
+15
+
+6
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
+
+2 In casi giustificati, l’autorità di rilascio che funge anche da centro per la registra-
+
+zione dei dati biometrici può rilevare immediatamente i dati biometrici. Il risparmio
+di tempo non costituisce di per sé un motivo di giustificazione sufficiente.
+3 Se la persona presenta la richiesta presso una rappresentanza svizzera all’estero che
+
+funge da centro per la registrazione dei dati biometrici, quest’ultima può rilevare
+immediatamente i dati biometrici se non vi è alcun dubbio circa l’identità del richiedente.
+4 Il centro per la registrazione dei dati biometrici effettua una fotografia digitale del
+viso del richiedente e la registra in ISA.
 
 Art. 18
 
 Preparazione dei passaporti provvisori
 
-I passaporti provvisori sono preparati dall’autorità di rilascio e consegnati alla
-persona richiedente.
+I passaporti provvisori sono preparati dall’autorità di rilascio e consegnati alla persona richiedente.
 Art. 19
 
 Conservazione del modulo di richiesta
@@ -343,15 +480,10 @@ Conservazione del modulo di richiesta
 1 L’autorità di rilascio conserva il modulo di richiesta per due mesi. In seguito, lo
 
 distrugge.
+1bis I moduli di richiesta per un passaporto biometrico sono conservati sei mesi.16
 2 Se la decisione su una richiesta dipende dall’esito di una causa, il modulo corri-
 
 spondente è conservato fino alla pronuncia.
-
-5
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Passaporti sostitutivi
 Art. 20
@@ -370,9 +502,19 @@ Deposito
 1 Se è stato rilasciato un passaporto sostitutivo, uno dei due passaporti va depositato
 
 presso un’autorità di rilascio.
-2 L’autorità può eccezionalmente permettere un altro tipo di deposito, sempre che
+2 L’autorità può eccezionalmente permettere un altro tipo di deposito, sempre che sia
 
-sia esclusa ogni possibilità di abuso.
+esclusa ogni possibilità di abuso.
+
+16
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+7
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 Sezione 5: Perdita
 Art. 22
@@ -389,11 +531,13 @@ Denuncia di perdita e notifica
 
 polizia locale dal suo titolare.
 2 Gli Svizzeri all’estero che perdono un documento d’identità all’estero lo notificano
+
 a una rappresentanza diplomatica o consolare. Questa notifica la perdita all’Ufficio
 federale per l’iscrizione nella ricerca d’oggetti RIPOL.
-3 Gli Svizzeri che soggiornano temporaneamente all’estero e non vi richiedono
-alcun documento d’identità sostitutivo, dopo il rientro in Svizzera notificano inoltre
-la perdita del documento d’identità a un ufficio di polizia svizzero.
+3 Gli Svizzeri che soggiornano temporaneamente all’estero e non vi richiedono alcun
+
+documento d’identità sostitutivo, dopo il rientro in Svizzera notificano inoltre la
+perdita del documento d’identità a un ufficio di polizia svizzero.
 4 Chi
 
 richiede un documento d’identità sostitutivo deve presentare la denuncia
@@ -406,21 +550,16 @@ b.
 
 dell’ufficio di polizia straniero competente, se è all’estero.
 
-Art. 24
+Art. 2417
 
-Documenti scomparsi e ritrovati
+Documenti d’identità persi e documenti d’identità ritrovati
 
-1 I documenti d’identità di cui è stata notificata la perdita sono dichiarati non validi.
+1 La perdita di un documento d’identità ai sensi dell’articolo 22 comporta il suo
 
-Non possono più essere utilizzati.
-2 I documenti d’identità ritrovati vanno consegnati a un’autorità di rilascio. Questa
-informa la polizia.
+annullamento. Il documento d’identità non è più utilizzabile.
+2 I documenti d’identità ritrovati non sono restituiti al loro titolare ma consegnati a
 
-6
-
-Documenti d’identità - O
-
-143.11
+un’autorità di rilascio. Essa li rende inutilizzabili.
 
 Sezione 6: Restituzione e annullamento
 Art. 25
@@ -432,11 +571,28 @@ Principio
 richiesta per il nuovo documento. Questa lo rende inservibile prima di trasmettere la
 richiesta.
 2 Se al momento della richiesta il vecchio documento d’identità non può essere
+
 consegnato, perché ad esempio serve ancora per un atto giuridico, lo scambio dei
 documenti d’identità può essere effettuato da un’altra autorità, come un ufficio di
 stato civile o un tribunale.
-3 Su richiesta e se non siano da temere abusi, il documento d’identità reso inservibile può essere lasciato al titolare o, se di una persona deceduta, al parente.
 
+17
+
+8
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
+
+3 Su richiesta e se non siano da temere abusi, il documento d’identità reso inservibile
+
+può essere lasciato al titolare o, se di una persona deceduta, al parente.
+4 L’Ufficio federale può esigere la consegna di vecchi documenti d’identità inalterati
+
+a fini di controllo e di valutazione.18
 Art. 26
 
 Restituzione dei passaporti provvisori
@@ -448,23 +604,76 @@ Svizzera
 
 alla scadenza della validità.
 
-Sezione 7: Consegna dei documenti d’identità
+Sezione 7: Consegna, controllo e trattamento19
 Art. 27
+
+Consegna20
+
 1 Il servizio preposto alla stesura consegna il documento d’identità direttamente
+
 all’indirizzo di consegna indicato sul modulo della richiesta.
-2 Il Dipartimento federale degli affari esteri (DFAE) può emanare disposizioni derogatorie per la consegna di documenti d’identità all’estero.
+2 Il
+
+Dipartimento federale degli affari esteri (DFAE) può emanare disposizioni
+derogatorie per la consegna di documenti d’identità all’estero.
+
 3 I documenti d’identità non consegnabili o non ritirati sono rimessi all’autorità di
+
 rilascio. Questa li conserva per 12 mesi dalla data di consegna dopo di che li
 distrugge.
-4 Il destinatario verifica subito che il documento d’identità consegnatogli non sia
-difettoso né danneggiato. Il servizio preposto alla stesura rende espressamente
-attento il destinatario sull’obbligo di procedere a tale verifica.
+4 Prima di inviarlo al titolare, il servizio preposto alla stesura dei documenti verifica
 
-7
+il buon funzionamento del passaporto biometrico.21
+Art. 27a22
+
+Controllo
+
+1 Il
+
+destinatario controlla subito che il documento d’identità consegnatogli non
+contenga errori e non sia danneggiato.
+
+2 Il titolare di un passaporto biometrico deve poter verificare il suo buon funziona-
+
+mento e accedere al contenuto del microchip presso un punto di controllo dei dati
+biometrici (art. 58 cpv. 4).
+3 Il servizio preposto alla stesura dei documenti informa il titolare:
+
+18
+19
+20
+21
+22
+
+a.
+
+dell’obbligo di controllare il documento d’identità secondo il capoverso 1;
+
+b.
+
+dell’obbligo di trattare il documento d’identità con cura secondo l’articolo 27b; e
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+9
 
 143.11
+c.
 
 Cittadinanza. Domicilio. Dimora
+
+della possibilità di verificare il buon funzionamento del passaporto biometrico secondo il capoverso 2.
+
+Art. 27b23
+
+Trattamento dei documenti d’identità
+
+I documenti d’identità devono essere trattati con cura.
 
 Capitolo 3: Elaborazione e protezione dei dati
 Sezione 1: Disposizioni generali
@@ -473,10 +682,7 @@ Art. 28
 Scopi
 
 ISA serve in particolare per:
-a.
-
-verificare l’identità asserita in base al documento presentato;
-
+a.24 verificare l’identità asserita in base al documento presentato o ai dati biometrici;
 b.
 
 controllare documenti d’identità esistenti validi e non validi;
@@ -520,6 +726,11 @@ non è ancora stato rilasciato alcun documento d’identità secondo la LDI poss
 essere elaborati in relazione:
 a.
 
+23
+24
+
+10
+
 al blocco del documento d’identità;
 
 b.
@@ -529,6 +740,14 @@ al deposito di un documento d’identità;
 c.
 
 al ritiro di un documento d’identità;
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
 
 d.
 
@@ -548,15 +767,12 @@ Diritti d’accesso
 
 disciplinati nell’allegato 1.
 2 La consultazione dei dati ISA per la verifica dell’identità avviene esclusivamente
-mediante il numero del documento d’identità da controllare.
 
-8
-
-Documenti d’identità - O
-
+mediante il numero del documento d’identità da controllare. Se una persona non può
+presentare un documento d’identità, il Corpo delle guardie di confine e i servizi di
+polizia designati dai Cantoni possono consultare i dati ISA mediante il cognome e i
+dati biometrici, sempre che la persona vi abbia acconsentito. È vietata la consultazione per verificare l’identità unicamente in base al cognome o ai dati biometrici.25
 Art. 31
-
-143.11
 
 Comunicazione dei dati per scopi amministrativi
 
@@ -570,6 +786,7 @@ Comunicazione dei dati per la registrazione delle notifiche di perdita
 
 uffici cantonali registrano le perdite dei documenti d’identità nel sistema
 informatizzato di ricerca RIPOL.
+
 2 ISA mette a disposizione un’interfaccia affinché gli uffici cantonali possano trasfe-
 
 rire da ISA al loro sistema cantonale i dati di cui hanno bisogno per preparare la
@@ -591,6 +808,18 @@ merito ad altre possibilità per la registrazione dei dati in ISA.
 
 l’elaborazione elettronica dei dati, l’Ufficio federale stabilisce una regolamentazione
 previa consultazione del DFAE.
+
+25
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+11
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 35
 
 Rettifica e riunione dei dati
@@ -602,26 +831,20 @@ LDI.
 
 record diversi, questi vengono riuniti dall’autorità di rilascio in maniera tale che la
 loro connessione sia visibile.
-3 Se il cambiamento di nome è dovuto ad adozione o cambiamento di sesso le registrazioni non sono riunite.
+3 Se il cambiamento di nome è dovuto ad adozione o cambiamento di sesso le regi-
 
+strazioni non sono riunite.
 Art. 36
 
 Esattezza dei dati
 
-1 Tutte le autorità coinvolte provvedono nel loro settore affinché i dati personali sia-
+1 Tutte le autorità coinvolte provvedono nel loro settore affinché i dati personali
 
-no elaborati conformemente alle prescrizioni.
+siano elaborati conformemente alle prescrizioni.
 2 Ogni persona che elabora dati personali deve accertarsi che i dati che immette nel
-
 sistema o che comunica alle autorità competenti siano completi, esatti e aggiornati.
 
-9
-
-143.11
-
 Art. 37
-
-Cittadinanza. Domicilio. Dimora
 
 Archiviazione e distruzione dei dati
 
@@ -630,7 +853,60 @@ Archiviazione e distruzione dei dati
 dalla loro prima memorizzazione, sempre che non siano da custodire nell’Archivio
 federale. L’Archivio federale decide sul valore archivistico dei dati personali.
 2 I dati relativi al blocco e al deposito del documento d’identità sono distrutti il
+
 giorno stesso in cui perviene la decisione di revoca.
+
+Sezione 2a:26
+Sistema d’informazione dei servizi di controllo dei dati biometrici
+Art. 37a
+1 L’Ufficio federale gestisce un sistema d’informazione relativo ai punti di controllo
+
+dei dati biometrici. Il sistema serve a registrare i risultati dei controlli dei passaporti
+biometrici previsti dall’articolo 27a capoverso 2.
+2 Il sistema contiene:
+
+26
+
+12
+
+a.
+
+il luogo e la data del controllo;
+
+b.
+
+i numeri dei passaporti biometrici controllati;
+
+c.
+
+le indicazioni relative al controllo (esame completo del funzionamento del
+microchip e verifica dell’identità del titolare mediante il confronto con i dati
+biometrici che figurano sul microchip).
+
+Introdotta dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
+
+3 Sono autorizzati a consultare online i dati del sistema:
+
+a.
+
+l’Ufficio federale;
+
+b.
+
+le autorità di rilascio;
+
+c.
+
+i centri per la registrazione dei dati biometrici.
+
+4 I dati del sistema sono cancellati cinque anni dopo il controllo.
+5 Il sistema può essere integrato in ISA. Gli articoli 38–41 sono applicabili per
+
+analogia.
 
 Sezione 3: Sicurezza dei dati e controllo
 Art. 38
@@ -652,8 +928,9 @@ Art. 40
 Verbalizzazione
 
 1 Ogni elaborazione dei dati è verbalizzata.
-2 I verbali sono conservati per un anno e in forma adeguata alle esigenze della revisione.
+2 I verbali sono conservati per un anno e in forma adeguata alle esigenze della revi-
 
+sione.
 Art. 41
 
 Vigilanza della Confederazione
@@ -663,6 +940,7 @@ Vigilanza della Confederazione
 Coordina la sua attività con le autorità coinvolte in ISA.
 2 Emana un regolamento per gli utenti.
 3 Sorveglia il rispetto della presente ordinanza e delle istruzioni emanate in base ad
+
 essa.
 
 Sezione 4: Diritti delle persone interessate
@@ -676,15 +954,15 @@ suo riguardo.
 2 L’informazione è data per scritto ed è gratuita. Comprende tutti i dati memorizzati
 
 nel sistema d’informazione sul richiedente.
-
-10
-
-Documenti d’identità - O
+13
 
 143.11
 
+Cittadinanza. Domicilio. Dimora
+
 3 Per rifiutare, limitare o differire l’informazione è applicabile l’articolo 9 della
-legge del 19 giugno 19924 sulla protezione dei dati.
+
+legge del 19 giugno 199227 sulla protezione dei dati.
 4 Chiunque può esigere che i dati inesatti sul suo conto siano rettificati.
 
 Art. 43
@@ -692,7 +970,7 @@ Art. 43
 Altri diritti delle persone interessate
 
 Gli altri diritti delle persone interessate sono retti dall’articolo 25 della legge del
-19 giugno 19925 sulla protezione dei dati.
+19 giugno 199228 sulla protezione dei dati.
 
 Sezione 5: Ripartizione dei costi tra Confederazione e Cantoni
 Art. 44
@@ -701,27 +979,55 @@ Art. 44
 ne dei dati dal computer centrale a un raccordo centrale (distributore principale) del
 capoluogo cantonale.
 2 I Cantoni assumono i costi d’istallazione e di gestione per la distribuzione capillare
-sul loro territorio.
-3 I Cantoni e le altre autorità collegate a ISA assumono i costi d’acquisto e di
 
-gestione dei loro apparecchi, sempre che questi non siano parte integrante dei
-pacchetti d’equipaggiamento prefinanziati dalla Confederazione.
+sul loro territorio.
+3 I Cantoni e le altre autorità collegate a ISA assumono i costi d’acquisto e di gestio-
+
+ne dei loro apparecchi, sempre che questi non siano parte integrante dei pacchetti
+d’equipaggiamento prefinanziati dalla Confederazione.
+4 L’acquisto degli apparecchi di registrazione e di controllo dei dati biometrici
+incombe alla Confederazione. L’acquisto di siffatti apparecchi sottostà al diritto
+federale in materia di acquisti pubblici.29
+5 Le autorità cantonali o federali responsabili dei centri per la registrazione dei dati
+
+biometrici e dei punti di controllo dei dati biometrici si procurano gli apparecchi di
+cui al capoverso 4 esclusivamente presso la Confederazione.30
+6 Le autorità che gestiscono i centri per la registrazione dei dati biometrici e i punti
+
+di controllo dei dati biometrici assumono i costi di gestione e i costi per la sostituzione degli apparecchi.31
 
 Capitolo 4: Emolumenti
-Art. 45
+Art. 4532
 
 Emolumenti per i documenti d’identità
 
-Chi richiede una carta d’identità, un passaporto ordinario o provvisorio, versa un
-emolumento.
+Chi richiede un documento d’identità versa un emolumento.
+27
+28
+29
+30
+31
+32
+
+14
+
+RS 235.1
+RS 235.1
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità - O
+
 Art. 46
+
+143.11
 
 Emolumenti per altre prestazioni
 
 1 Per le seguenti altre prestazioni sono riscossi emolumenti:
-
-4
-5
 
 a.
 
@@ -737,23 +1043,10 @@ c.
 
 rilascio di passaporti provvisori in un aeroporto.
 
-RS 235.1
-RS 235.1
-
-11
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 2 Per le seguenti altre prestazioni possono essere riscossi emolumenti:
 
-a.
-
-ulteriori chiarimenti particolari in relazione al rilascio di un documento
-d’identità ordinario o di un passaporto provvisorio secondo l’articolo 7
-capoverso 2;
-
+a.33 ulteriori chiarimenti in relazione al rilascio di un documento d’identità ordinario, di un passaporto biometrico o di un passaporto provvisorio secondo
+gli articoli 6 capoverso 4, 7 capoverso 2 o 17a capoverso 2 o 3;
 b.
 
 ritiro di un documento d’identità;
@@ -798,6 +1091,8 @@ Spese
 se assieme agli emolumenti.
 2 Sono spese tutti i costi supplementari dovuti alle singole prestazioni di servizio:
 
+33
+
 a.
 
 le spese di porto, di telefono e di fax in Svizzera e all’estero;
@@ -810,6 +1105,15 @@ c.
 
 le spese di materiale e di distribuzione.
 
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+15
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 50
 
 Riscossione
@@ -817,7 +1121,12 @@ Riscossione
 1 Gli emolumenti per i documenti d’identità sono versati contemporaneamente alla
 
 presentazione della richiesta all’ufficio competente.
+1bis In caso di richiesta di un passaporto biometrico, la persona richiedente versa
+
+direttamente al centro per la registrazione dei dati biometrici la quota di emolumento
+che gli spetta.34
 2 In caso di richiesta di un passaporto provvisorio, l’ufficio competente riscuote solo
+
 la quota dei suoi emolumenti; il resto è riscosso dall’autorità di rilascio.
 3 Gli emolumenti per altre prestazioni e le spese sono versati all’autorità che fornisce
 
@@ -826,42 +1135,70 @@ il servizio.
 
 DFAE può emanare disposizioni derogatorie. Le rappresentanze stabiliscono il corso
 del cambio secondo le istruzioni del DFAE.
-
-12
-
-Documenti d’identità - O
-
 Art. 51
-
-143.11
 
 Rimborso spese nel caso di documenti d’identità rifiutati
 
 Se il documento d’identità richiesto non può essere rilasciato, l’autorità richiedente
 restituisce la quota per la produzione in base all’allegato 3, sempre che il documento
 non sia già stato prodotto.
-Art. 52
+Art. 5235
 
 Assunzione delle spese nel caso di errori e ritardi
 
 1 Se la persona richiedente riceve un documento d’identità errato, incompleto o
 
-rovinato, le viene gratuitamente fornito un documento d’identità sostitutivo se segnala il difetto entro 10 giorni dal ricevimento.
+danneggiato, le viene gratuitamente fornito un documento d’identità sostitutivo se
+segnala il difetto:
+a.
+
+entro 30 giorni lavorativi dal ricevimento di un passaporto biometrico rilasciato in Svizzera;
+
+b.
+
+entro 60 giorni lavorativi dal ricevimento di un passaporto biometrico rilasciato all’estero;
+
+c.
+
+entro 10 giorni lavorativi dal ricevimento di qualsiasi altro documento
+d’identità.
+
 2 In Svizzera il termine di consegna del documento d’identità è di 15 giorni lavorati-
 
-vi dalla richiesta. All’estero il termine di consegna è di 40 giorni lavorativi dal ricevimento della richiesta. La rappresentanza all’estero può fissare in singoli casi un
-termine di consegna più lungo.
-3 Se il termine di consegna non è rispettato, la persona richiedente può reclamare
+vi dalla richiesta. All’estero il termine di consegna è di 40 giorni lavorativi dal
+ricevimento della richiesta. La rappresentanza all’estero può fissare in singoli casi
+un termine di consegna più lungo.
+3 Il termine di consegna dei passaporti biometrici decorre dal giorno in cui i dati
+
+biometrici della persona richiedente sono registrati presso un centro per la registrazione dei dati biometrici. Esso è di 30 giorni lavorativi in Svizzera e di 60 giorni
+lavorativi all’estero. In casi motivati, ad esempio in caso di problemi tecnici, il
+
+34
+35
+
+16
+
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità - O
+
+143.11
+
+Dipartimento può decidere un termine più lungo. La proroga del termine è pubblicata sul Foglio federale.
+4 Se il termine di consegna non è rispettato, la persona richiedente può reclamare
 
 entro 5 giorni. In questo caso ha diritto gratuitamente ad un nuovo documento
-d’identità. Se il tempo per ricevere un documento d’identità ordinario non è sufficiente, l’autorità di rilascio, se necessario, rilascia gratuitamente anche un passaporto provvisorio.
-4 Se la responsabilità per gli errori del documento d’identità o per il ritardo nella
+d’identità. Se il tempo per ricevere un documento d’identità ordinario non è sufficiente, l’autorità di rilascio, se necessario, rilascia gratuitamente anche un passaporto
+provvisorio.
+5 Se la responsabilità per gli errori nel documento d’identità o per il ritardo nella
 
-consegna incombe al servizio preposto alla stesura, l’autorità richiedente o l’autorità
-di rilascio gli consegnano i documenti che giustificano la stesura gratuita del documento d’identità.
-5 In caso di divergenza fra l’autorità di rilascio e il servizio preposto alla stesura
-decide l’Ufficio federale.
+consegna incombe al servizio preposto alla stesura, l’autorità richiedente, l’autorità
+di rilascio o il centro per la registrazione dei dati biometrici gli consegnano i documenti che giustificano la stesura gratuita del documento d’identità.
+6 In caso di divergenza fra l’autorità di rilascio, il centro per la registrazione dei dati
 
+biometrici e il servizio preposto alla stesura, decide l’Ufficio federale.
 Art. 53
 
 Conteggio degli emolumenti e loro ripartizione.
@@ -876,15 +1213,11 @@ Art. 54
 so conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono
 impugnabili con ricorso di diritto amministrativo dinanzi al Tribunale federale.
 2 L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio
+
 federale.
 3 I rimedi giuridici sono disciplinati dalle disposizioni generali sull’amministrazione
+
 della giustizia federale.
-
-13
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 Capitolo 6: Passaporti diplomatici e di servizio
 Art. 55
@@ -906,6 +1239,11 @@ delle loro famiglie e ai loro accompagnatori;
 c.
 
 alle persone in missione ufficiale all’estero, per la durata della missione;
+17
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 d.
 
@@ -921,16 +1259,32 @@ f.
 ai presidenti del Consiglio nazionale e del Consiglio degli Stati e alle persone che esercitano una funzione in seno alle Camere federali e che viaggiano
 all’estero nell’ambito di una commissione parlamentare.
 
-2 Questi documenti d’identità possono essere consegnati all’avente diritto per una
-durata limitata o illimitata.
-3 Il DFAE disciplina i dettagli.
+2 Essi possono essere consegnati all’avente diritto per una durata limitata o illimita-
 
-Art. 56
+ta.36
+3 Il passaporto diplomatico biometrico e il passaporto di servizio biometrico sono
+
+tuttavia rilasciati per una durata massima di:
+a.
+
+cinque anni;
+
+b.
+
+tre anni alle persone che al momento della domanda non hanno ancora compiuto 3 anni.37
+
+4 Il DFAE disciplina i dettagli.38
+
+Art. 5639
 
 Particolarità
 
-Il DFAE disciplina le particolarità per i passaporti diplomatici e di servizio secondo
-i capitoli 1–5 della presente ordinanza.
+1 Il DFAE disciplina le particolarità per i passaporti diplomatici e di servizio secon-
+
+do i capitoli 1–5 della presente ordinanza.
+2 Gestisce un centro per la registrazione dei dati biometrici per il rilascio e il control-
+
+lo dei passaporti biometrici. Può inoltre gestire un punto di controllo dei dati biometrici.
 Art. 57
 
 Decisioni
@@ -939,24 +1293,82 @@ Le decisioni e gli ordini di servizio del DFAE relativi al rilascio e alla conse
 nonché al ritiro dei passaporti diplomatici e di servizio non sono decisioni soggette
 all’ordinaria procedura di ricorso.
 
-Capitolo 7: Disposizioni finali
-Art. 58
+36
+37
+38
+39
 
-Esecuzione
+18
 
-1 Il Dipartimento esegue la presente ordinanza.
-2 Esso emana per il passaporto ordinario, per il passaporto provvisorio e per la carta
-d’identità le istruzioni necessarie all’esecuzione della presente ordinanza.
-3 Esso emana istruzioni per l’utilizzo di ISA e per la sicurezza dei dati. Stabilisce le
-esigenze che le istallazioni tecniche per la trasmissione dei dati devono soddisfare.
-
-14
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
 
 Documenti d’identità - O
 
 143.11
 
-A tal fine si basa in particolare sulle raccomandazioni dell’organo di strategia informatica della Confederazione.
+Capitolo 7: Disposizioni finali
+Art. 5840
+
+Esecuzione
+
+1 Il Dipartimento esegue la presente ordinanza.
+2 Esso emana le istruzioni relative ai documenti d’identità necessarie all’esecuzione
+della presente ordinanza.
+3 Durante il progetto pilota di cui dall’articolo 58a e dopo aver consultato i Cantoni,
+
+esso fissa il numero e l’ubicazione dei centri per la registrazione dei dati biometrici e
+dei punti di controllo dei dati biometrici. Il Dipartimento tiene conto delle peculiarità
+geografiche e linguistiche della Svizzera. Dopo aver consultato il DFAE, fissa il
+numero e l’ubicazione dei centri per la registrazione dei dati biometrici e dei servizi
+di controllo dei dati biometrici all’estero.
+4 I Cantoni gestiscono i centri per la registrazione dei dati biometrici e i punti di
+
+controllo dei dati biometrici situati sul loro territorio. La Confederazione gestisce i
+centri per la registrazione dei dati biometrici e i punti di controllo dei dati biometrici
+situati all’estero nonché il centro per la registrazione e il punto di controllo di cui
+all’articolo 56.
+Art. 58a41
+
+Progetto pilota e rapporto di valutazione
+
+1 Le disposizioni della presente ordinanza concernenti i passaporti biometrici sono
+
+applicate nell’ambito di un progetto pilota.
+2 Il progetto pilota dura al massimo cinque anni. Il suo scopo è quello di preparare
+
+l’introduzione definitiva dei documenti d’identità biometrici.
+3 Nel corso del progetto pilota, la produzione annuale di passaporti biometrici è
+
+limitata a 100 000 esemplari. Raggiunta questa cifra, il Dipartimento può sospendere, per un periodo di tempo limitato, la possibilità di richiedere un passaporto biometrico. Può anche aumentare la capacità di produzione annuale massima. Le comunicazioni a questo proposito sono pubblicate sul Foglio federale.
+4 All’entrata in vigore della presente modifica, la Confederazione s’incarica di
+acquistare e installare due apparecchi di registrazione per ogni centro per la registrazione dei dati biometrici. S’incarica inoltre di acquistare e installare un apparecchio
+di controllo dei dati biometrici per ogni centro per la registrazione dei dati biometrici
+in Svizzera, fatto salvo il centro di cui all’articolo 56 capoverso 2.
+5 Al più tardi due anni dopo l’inizio del progetto pilota, l’Ufficio federale presenta
+
+un rapporto al Consiglio federale. Tale rapporto valuta le esperienze fatte durante il
+progetto pilota e costituisce la base per eventuali adeguamenti delle basi legali
+applicabili ai passaporti biometrici.
+
+40
+41
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+19
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 59
 
 Abrogazione del diritto previgente
@@ -964,77 +1376,76 @@ Abrogazione del diritto previgente
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 17 luglio 19596 concernente il passaporto svizzero;
+Ordinanza del 17 luglio 195942 concernente il passaporto svizzero;
 
 2.
 
-Ordinanza del 18 maggio 19947 relativa alla carta d’identità svizzera.
+Ordinanza del 18 maggio 199443 relativa alla carta d’identità svizzera.
 
 Art. 60
 
 Modifica del diritto vigente
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 ottobre 1999 8 sugli emolumenti in materia di stato civile
+1. Ordinanza del 27 ottobre 1999 44 sugli emolumenti in materia di stato civile
 Allegato 1, n. 2.1
 ...
 Allegato 4, n. 3.1–3.1.2
 Abrogati
-2. Ordinanza del 17 novembre 1999 9 sull’organizzazione
+2. Ordinanza del 17 novembre 1999 45 sull’organizzazione
 del Dipartimento federale di giustizia e polizia
 Art. 11 cpv. 4
 ...
-
-3. Ordinanza RIPOL del 19 giugno 1995 10
+3. Ordinanza RIPOL del 19 giugno 1995 46
 Art. 3 cpv. 3 lett. i
 ...
-
-4. Ordinanza del 30 gennaio 198511 sulle tasse delle rappresentanze
+4. Ordinanza del 30 gennaio 198547 sulle tasse delle rappresentanze
 diplomatiche e consolari svizzere
 Art. 14
 Abrogato
-
-6
-7
-8
-9
-10
-11
-
-[RU 1959 583, 1969 81 n. II lett. C n. 1]
-[RU 1994 1412]
-RS 172.042.110. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 172.213.1. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 172.213.61. La modificazione qui apresso è stata inserita nel testo menzionato.
-RS 191.11
-
-15
-
-143.11
-
 Art. 61
-
-Cittadinanza. Domicilio. Dimora
 
 Disposizioni transitorie
 
 1 Le perdite di documenti d’identità rilasciati prima del 1° gennaio 2003 non posso-
 
 no essere registrate in ISA.
-2 Per impedire i rilasci multipli non autorizzati, le autorità di rilascio consultano la
 
+42
+43
+44
+45
+46
+47
+
+20
+
+[RU 1959 583, 1969 81 n. II lett. C n. 1]
+[RU 1994 1412]
+RS 172.042.110. La modificazione qui apresso è stata inserita nel testo menzionato.
+RS 172.213.1. La modificazione qui apresso è stata inserita nel testo menzionato.
+RS 172.213.61. La modificazione qui apresso è stata inserita nel testo menzionato.
+[RU 1985 294, 1988 1910, 1989 220 n. II, 1996 2976, 1999 3480 art. 17 n. 2,
+2000 1480, 2001 1370. RU 2004 815 art. 16]
+
+Documenti d’identità - O
+
+143.11
+
+2 Per impedire i rilasci multipli non autorizzati, le autorità di rilascio consultano la
 banca dati della Confederazione sulla carta d’identità 95 e il loro registro cantonale,
 fintantoché vi si trovano registrazioni su documenti d’identità validi. A questo scopo
 possono comparare i dati ISA con il loro registro valido.
-Art. 61bis12
+
+Art. 61bis 48
 
 Nuovo documento d’identità con cognome d’affinità
 
-1 Chi ha ricevuto o ordinato un documento d’identità sul quale non figuri il cogno-
+1 Chi ha ricevuto o ordinato un documento d’identità sul quale non figuri il cognome
 
-me d’affinità può chiedere, a un prezzo ridotto della quota della Confederazione
-(quota per la produzione e quota della Confederazione in senso stretto; allegato 3),
-un documento d’identità nuovo sul quale figuri detto cognome. La presente disposizione non si applica ai passaporti provvisori.
+d’affinità può chiedere, a un prezzo ridotto della quota della Confederazione (quota
+per la produzione e quota della Confederazione in senso stretto; allegato 3), un
+documento d’identità nuovo sul quale figuri detto cognome. La presente disposizione non si applica ai passaporti provvisori.
 2 La presente regolamentazione vige fino al 31 luglio 2004.
 
 Art. 62
@@ -1044,48 +1455,40 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2002.
 2 Gli articoli 59 e 60 entrano in vigore il 1° gennaio 2003.
 
-12
-
-16
+48
 
 Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
 
+21
+
 143.11
 
-Documenti d’identità - O
+Cittadinanza. Domicilio. Dimora
 
-Allegato 113
-(art. 30 cpv.1)
+Allegato 149
+(art. 30 cpv. 1)
 
-Autorizzazione per l’elaborazione o la consultazione
-dei dati registrati in ISA
-A = domanda; E = registrazione e domanda; K = correzione tecnica
+Autorizzazione per l’elaborazione o la consultazione dei dati
+registrati in ISA
+A = consultazione; E = entrata e consultazione
 
-DFAE int. UPP
-
-DFAE est. UPP
-
-CGCF
+Cgcf
 
 Cant. A. rilascio
 
-Cant. UPP
+UPP
 
-Uff. pol. CID chiarimenti
+Uff. pol. CID
+chiarimenti
 
-Uff. pol perdita
+Uff. pol. perdita
 
-Cognome ufficiale,
-art. 2 cpv. 1 lett. a LDI, o
-cognome d’affinità
+Cognome ufficiale, art. 2 cpv. 1 lett. a
+LDI o cognome d’affinità
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1101,15 +1504,11 @@ A
 
 A
 
-Nome (i), lett. b
+Nome(i), lett. b
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1135,10 +1534,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1154,10 +1549,6 @@ Data di nascita, lett. d
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1183,10 +1574,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1202,10 +1589,6 @@ Nazionalità, lett. f
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1231,10 +1614,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1255,10 +1634,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1269,17 +1644,12 @@ A
 
 A
 
-K
-
-Fotografia, lett. i
+Fotografia, lett. i /fotografia digitale
+(art. 14a cpv. 1, ODI)
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1294,18 +1664,12 @@ E
 A
 
 A
-
-K
 
 Autorità di rilascio, lett. j
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1326,10 +1690,6 @@ Data di rilascio, lett. k
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1357,10 +1717,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1373,81 +1729,11 @@ A
 
 E
 
-S. stesura
-
-DFAE A. int. rilascio
-
-Terzi
-
-DFAE A. est. rilascio
-
-Cantoni
-
-UFP Pol
-
-Confederazione
-
-UFP doc. id.
-
-Nome del campo dei dati
-
-Record doc. d’id.
-+ banca dati
-I. Dati del documento
-d’identità
-
-13
-
-Aggiornato dal n. II dell’O del 2 lug. 2003 (RU 2003 2195).
-
-17
-
-143.11
-
-Nome del campo dei dati
-
-Confederazione
-
-UFP doc. id.
-
-UFP Pol
-
-DFAE A. est. rilascio
-
-DFAE A. int. rilascio
-
-DFAE int. UPP
-
-DFAE est. UPP
-
-CGCF
-
-Cant. A. rilascio
-
-Cant. UPP
-
-Uff. pol. CID chiarimenti
-
-Uff. pol perdita
-
-S. stesura
-
-Cittadinanza. Domicilio. Dimora
-
-Cantoni
-
-Terzi
-
-Numero del documento,
-lett. m
+Numero del documento, lett. m
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1475,10 +1761,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1489,90 +1771,79 @@ A
 
 A
 
-Zona leggibile elettronicamente, art. 2 cpv. 2 LDI
+S. stesura
+
+DFAE A. int.
+rilascio
+
+Terzi
+
+DFAE A. est.
+rilascio
+
+Cantoni
+
+Fedpol Pol
+
+Confederazione
+Fedpol Doc. id
+
+Nome del campo dei dati
+
+Record doc. d’id. + banca dati
+I. Dati del documento d’identità
+
+49
+
+22
+
+Nuovo testo giusta il n. II dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
 
 E
 
 E
 
-E
+143.11
 
-E
+Documenti d’identità - O
 
-E
+DFAE A. int.
+rilascio
 
-E
+Cgcf
 
-A
+Cant. A. rilascio
 
-E
+UPP
 
-E
+Uff. pol. CID
+chiarimenti
 
-A
+Uff. pol. perdita
 
-A
+S. stesura
 
-Limitazione della validità,
-cpv. 3
+Terzi
 
-E
+DFAE A. est.
+rilascio
 
-A
+Cantoni
 
-E
+Fedpol Pol
 
-E
+Confederazione
+Fedpol Doc. id
 
-E
+Nome del campo dei dati
 
-E
-
-A
-
-E
-
-E
-
-A
-
-A
-
-Registrazioni su domanda
-del/la richiedente, cpv. 4
-
-E
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-
-E
-
-A
-
-A
-
-Rappresentanti legali dei
-minorenni, cpv. 5
+Zona leggibile elettronicamente,
+art. 2 cpv. 2 LDI
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1588,16 +1859,13 @@ A
 
 A
 
-Autorità richiedente,
-art. 11 cpv. 1 lett. a LDI
+E
+
+Limitazione della validità, cpv. 3
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1612,13 +1880,230 @@ E
 A
 
 A
+
+Registrazione su domanda del
+richiedente, cpv. 4
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Rappresentanti legali dei minorenni,
+cpv. 5
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Autorità richiedente, art. 11 cpv. 1 lett. a
+LDI
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Numero della richiesta
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Data della richiesta
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Data della registrazione
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Servizio di produzione
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Stato della produzione
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Numero dell’invio
+
+E
+
+E
+
+E
+
+E
+
+A
+
+Codice della lingua
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Data dell’incarico
+
+E
+
+E
+
+E
+
+E
+
+Tipo di emolumento
+
+E
+
+E
+
+E
+
+E
+
+Conferma della produzione
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Conferma dell’invio
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Indirizzo dell’invio
+
+E
+
+E
+
+E
+
+E
+
+E
 
 Luogo di nascita, lett. b
 
 E
 
-A
-
 E
 
 E
@@ -1626,22 +2111,18 @@ E
 E
 
 E
-
-A
-
-E
-
-E
-
-A
-
-A
 
 Altri luoghi d’origine, lett. c
 
 E
 
-A
+E
+
+E
+
+E
+
+E
 
 E
 
@@ -1651,97 +2132,39 @@ E
 
 E
 
-A
+II. Dati supplementari nella banca dati
 
+Cognome, cognome prima del
 E
-
-E
-
-A
-
-A
-
-Nome dei genitori, lett. d
-
-E
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-
-E
+matrimonio e nome(i) dei genitori, lett. d
 
 A
 
 A
 
-Data del primo e del nuovo
-rilascio, lett. e
-
-E
-
 A
 
-E
-
-E
-
-E
-
-E
-
 A
-
-E
-
-E
 
 A
 
 A
 
-Modifiche dei dati contenuti
-nel documento
-
-E
+A
 
 A
 
 E
-
-E
-
-E
-
-E
+A
 
 A
 
 E
-
 E
 
 A
 
 A
-
-Iscrizioni inerenti al blocco,
-lett. f
-
-E
-
-A
-
 E
 
 E
@@ -1752,11 +2175,92 @@ A
 
 A
 
+A
+
+23
+
+143.11
+
+Nome del campo dei dati
+
+DFAE A. est.
+rilascio
+
+DFAE A. int.
+rilascio
+
+Cgcf
+
+Cant. A. rilascio
+
+UPP
+
+Uff. pol. CID
+chiarimenti
+
+Uff. pol. perdita
+
+Terzi
+
+Fedpol Pol
+
+Cantoni
+
+Fedpol Doc. id
+
+Confederazione
+
+Data del primo e del nuovo rilascio,
+lett. e
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
 E
 
 A
 
 A
+
+Modifiche dei dati contenuti nel
+documento
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+E
+
+A
+
+A
+
+Iscrizioni inerenti al blocco, lett. f
+
+E
+
+E
+
+E
+
+E
 
 A
 
@@ -1769,12 +2273,6 @@ A
 E
 
 E
-
-A
-
-A
-
-A
 
 E
 
@@ -1794,26 +2292,11 @@ E
 
 E
 
-A
-
-A
-
-A
-
 E
 
 A
 
-A
-
-A
-
-Notifica o revoca della
-perdita
-
-E
-
-A
+Notifica o revoca della perdita
 
 E
 
@@ -1824,20 +2307,64 @@ E
 E
 
 A
-
-E
-
-E
-
-A
-
-E
 
 Ritiro
 
 E
 
+E
+
+E
+
+E
+
 A
+
+Misure di protezione di minorenni o
+interdetti, lett. g
+
+E
+
+E
+
+E
+
+E
+
+A
+
+Firma/e del rappresentante legale per
+documenti intestati a minorenni, lett. h
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Perdita e revoca della cittadinanza, lett. i
+
+E
+
+E
+
+E
+
+E
+
+A
+
+Particolarità dei documenti d’identità
+diplomatici e consolari, lett. j
+(campo particolare)
+
+A
+
+Statuto del documento
 
 E
 
@@ -1849,316 +2376,224 @@ A
 
 A
 
+A
+
+S. stesura
+
+Cittadinanza. Domicilio. Dimora
+
+E
+A
+
+A
+
+A
+
+A
+
 E
 
 A
 
-A
-
-A
-
-II. Dati supplementari nella
-banca dati
-
-18
+E
 
 E
+
+A
+
+Abbreviazioni:
+Fedpol doc. id.:
+
+Ufficio federale di polizia, sezione Documenti d’identità
+(servizio federale competente,
+art. 12 cpv. 1 lett. a LDI)
+
+Fedpol Pol:
+
+Ufficio federale di polizia come servizio di polizia
+competente della Confederazione (art. 12 cpv. 2 lett. e LDI)
+
+DFAE A. est. rilascio: Autorità di rilascio esterne del DFAE per i documenti
+d’identità, i passaporti provvisori e i passaporti biometrici
+all’estero (art. 12 cpv. 1 lett. b LDI) = rappresentanze
+svizzere all’estero compresi i centri per la registrazione dei
+dati biometrici e i punti di controllo di cui all’articolo 56
+ODI.
+
+24
 
 143.11
 
 Documenti d’identità - O
 
-CGCF
-
-Cant. A. rilascio
-
-Cant. UPP
-
-Uff. pol. CID chiarimenti
-
-Uff. pol perdita
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-Firma/e del rappresentante
-E
-legale per documenti intestati
-a minorenni, lett. h
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-
-E
-
-A
-
-A
-
-Perdita e revoca della cittadi- E
-nanza, lett. i
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-
-E
-
-Particolarità dei documenti
-A
-d’identità diplomatici e
-consolari, lett. j (campo particolare)
-
-S. stesura
-
-DFAE est. UPP
-
-Misure di protezione di mino- E
-renni o interdetti, lett. g
-
-UFP doc. id.
-
-DFAE int. UPP
-
-Terzi
-
-DFAE A. int. rilascio
-
-Cantoni
-
-DFAE A. est. rilascio
-
-Confederazione
-
-UFP Pol
-
-Nome del campo dei dati
-
-K
-
-Abbreviazioni
-UFP doc.id.
-
-Ufficio federale di polizia, Sezione documenti
-d’identità (servizio federale competente, art. 12 cpv. 1
-lett. a LDI)
-
-UFP Pol
-
-Ufficio federale di polizia come servizio di polizia
-competente della Confederazione (art. 12 cpv. 2 lett. e
-LDI)
-
-DFAE A. int. di rilascio
-
-DFAE autorità di rilascio interne per passaporti
-diplomatici e di servizio
-
-DFAE int. UPP
-
-DFAE autorità di rilascio interne per passaporti
-diplomatici e di servizio provvisori
-
-DFAE. A. est di rilascio
-
-DFAE autorità di rilascio esterne per passaporti
-ordinari all’estero
-
-DFAE est. UPP
-
-DFAE autorità di rilascio esterne per passaporti
-provvisori all’estero
-
-CGCF
-
-Corpo delle guardie di confine (art. 12 cpv. 2 lett. c
-LDI)
-
-Cant A. di rilascio
-
-Autorità cantonale di rilascio per passaporti ordinari
+DFAE A. int. rilascio: Autorità di rilascio interne del DFAE per passaporti
+diplomatici, passaporti di servizio e passaporti provvisori
 (art. 12 cpv. 1 lett. b LDI)
-19
+Cgcf:
+
+Corpo delle guardie di confine (art. 12 cpv. 2 lett. c LDI)
+
+Cant. A. rilascio:
+
+Autorità cantonale di rilascio (art. 12 cpv. 1 lett. b LDI)
+compresi i centri per la registrazione dei dati biometrici
+Autorità di rilascio per passaporti provvisori
+(art. 12 cpv. 1 lett. b LDI)
+
+UPP:
+Uff. pol. CID
+chiarimenti:
+
+Uffici di polizia designati dai Cantoni per chiarimenti
+sull’identità (art. 12 cpv. 2 lett. d LDI)
+
+Uff. pol. perdita:
+
+Uffici di polizia designati dai Cantoni per ricevere
+le notifiche di perdita (art. 12 cpv. 2 lett. d LDI)
+
+S. stesura:
+
+Servizio preposto alla stesura dei documenti d’identità
+ordinari (art. 12 cpv. 1 lett. c LDI) e dei passaporti biometrici
+
+25
 
 143.11
 
 Cittadinanza. Domicilio. Dimora
 
-Cant. UPP
-
-Autorità cantonale di rilascio per passaporti provvisori
-
-Uff. pol. CID-chiarimenti
-
-Uffici di polizia designati dai Cantoni per chiarimenti
-sull’identità
-
-Uff. pol perdita
-
-Uffici di polizia designati dai Cantoni per ricevere le
-notifiche di perdita
-
-S. stesura
-
-Servizio preposto alla stesura dei documenti d’identità
-ordinari (art. 12 cpv. 1 lett. c LDI)
-
-20
-
-143.11
-
-Documenti d’identità - O
-
-Allegato 2
+Allegato 250
 (art. 47)
 
 Emolumenti per i documenti d’identità (art. 45)
 
-Bambini
-Adulti
+Bambini*
+Adulti*
 
-CID
-fr.
+CID fr.
 
-Pass.
-fr.
+Pass. fr.
 
-Pass + CID
-assieme
+Pass. + CID assieme fr. Pass. provv. Fr.
 
-Pass. provv.
-fr.
+Pass. biometrico fr.
 
-30.00
-65.00
+30.–
+65.–
 
-55.00
-120.00
+55.–
+120.–
 
-63.00
-128.00
+63.–
+128.–
 
-100.00
-100.00
+180.–***
+250.–***
+
+100.–**
+100.–**
+
+*
+
+Per il passaporto biometrico, bambini = persone che non hanno ancora compiuto 3 anni;
+adulti = tutte le persone che hanno compiuto 3 anni
+** di cui una parte è riscossa dal servizio competente (art. 50 cpv. 2)
+*** di cui 50 franchi sono riscossi da un centro per la registrazione dei dati biometrici
+(art. 50 cpv. 1bis)
 
 Emolumenti per altre prestazioni (art. 46)
-Supplementi obbligatori (giusta il capoverso 1)
+Supplementi obbligatori (giusta il capoverso 1):
 
 Fr.
 
 a.
 
-registrazioni successive presso un’autorità di rilascio
+registrazioni successive presso un’autorità di rilascio;
 
-20.00
+20.–
 
 b.
 
-rilascio di un passaporto provvisorio
-– al di fuori degli ordinari orari d’ufficio
-– il sabato, la domenica e nei giorni festivi legali
+rilascio di un passaporto provvisorio:
+– al di fuori degli ordinari orari d’ufficio,
+– il sabato, la domenica e nei giorni festivi legali,
 
-25.00
-50.00
+25.–
+50.–
 
-rilascio di un passaporto provvisorio in un aeroporto
+rilascio di un passaporto provvisorio in un aeroporto.
 
-50.00
+50.–
 
 c.
 
-Supplementi facoltativi (giusta il capoverso 2)
+Supplementi facoltativi (giusta il capoverso 2):
 a.
 
-per particolari verifiche in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio
-– tempo di lavoro tariffa oraria
-80.00
+50
+
+26
+
+per particolari verifiche in relazione al rilascio
+di un documento d’identità ordinario,
+di un passaporto biometrico o di un passaporto
+provvisorio:
+– tempo di lavoro/tariffa oraria.
+
+80.–
 
 b.
 
-ritiro di un documento
+ritiro di un documento;
 
-40.00
+40.–
 
 c.
 
-restituzione di un documento
+restituzione di un documento;
 
-40.00
+40.–
 
 d.
 
-richiesta di documenti e trasmissione di documenti
-– emolumento di base
-– spese giusta l’articolo 49
+richiesta di documenti e trasmissione di documenti:
+– emolumento di base,
+– spese giusta l’articolo 49.
 
-20.00
-secondo i costi
+20.–
+Secondo i costi
 effettivi
 
-21
+Nuovo testo giusta il n. II dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
 
 143.11
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità - O
 
-Allegato 3
+Allegato 351
 (art. 53 cpv. 2)
 
 Ripartizione degli emolumenti tra Confederazione e Cantoni
-Documenti d’identità
+Documenti
 
 Confederazione
+
 Quota per la
 produzione
+
+Cantoni o
+rappresentanze
+svizzere all’estero
+
 fr.
 
-Cantoni
-Quota della Confederazione in senso stretto
+Quota della
+Confederazione in
+senso stretto
 fr.
 
-Quota del
-Cantone
 fr.
 
 CID
@@ -2200,7 +2635,7 @@ Adulti
 34.40
 75.—
 
-Pass. provv.
+Pass. provvisorio
 
 30.—
 
@@ -2208,4 +2643,37 @@ Pass. provv.
 
 70.—
 
-22
+Pass. biometrico
+Bambini fino a 3 anni
+Altre persone
+
+57.20
+77.50
+
+38.40
+47.50
+
+34.40
+75.—
+
+51
+
+Centri per la
+registrazione dei
+dati biometrici
+Quota del centro
+fr.
+
+50.—
+50.—
+
+Nuovo testo giusta il n. II dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+27
+
+143.11
+
+28
+
+Cittadinanza. Domicilio. Dimora
