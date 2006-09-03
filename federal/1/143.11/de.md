@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20030801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20030801-de-pdf-a.pdf"
+version: "2006-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20060904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20060904-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 143.11
 
 (Ausweisverordnung, VAwG)
-vom 20. September 2002 (Stand am 29. Juli 2003)
+vom 20. September 2002 (Stand am 4. Juli 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 3, 4 Absatz 3, 5 Absatz 2, 9 und 15
@@ -66,7 +66,26 @@ f.
 
 provisorischer Dienstpass.
 
+Art. 2a2
+
+Biometrische Pässe
+
+Ordentliche Pässe, ordentliche Diplomatenpässe und ordentliche Dienstpässe können mit einem Datenchip ausgestattet werden. Diese Passarten werden als «biometrische Pässe» bezeichnet. Sie werden im Rahmen des Pilotprojekts nach Artikel 58a
+ausgestellt.
+
+AS 2002 3151
+1
+SR 143.1
+2
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+1
+
+143.11
 Art. 3
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Provisorischer Pass
 
@@ -88,17 +107,7 @@ ein gültiger Ausweis den Anforderungen eines Ziellandes nicht genügt.
 
 provisorischer Pass kann ausgestellt werden, wenn eine Rückreise in die
 Schweiz auf andere Weise nicht möglich ist.
-AS 2002 3151
-1
-SR 143.1
-
-1
-
-143.11
-
 Art. 4
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Form und Herausgabe
 
@@ -125,6 +134,17 @@ c.
 für Personen, die im Zeitpunkt des Antrages das 3. Altersjahr noch nicht
 zurückgelegt haben: für 3 Jahre.
 
+1bis Der biometrische Pass wird ausgestellt:
+
+a.
+
+für Personen, die im Zeitpunkt des Antrages das dritte Altersjahr zurückgelegt haben: für 5 Jahre;
+
+b.
+
+für Personen, die im Zeitpunkt des Antrages das dritte Altersjahr noch nicht
+zurückgelegt haben: für 3 Jahre.3
+
 2 Der provisorische Pass wird für die Dauer des Auslandaufenthaltes, allenfalls für
 
 die vom Einreiseland geforderte Dauer, jedoch für maximal 12 Monate ausgestellt.
@@ -139,20 +159,38 @@ handelt.
 bestehende Pässe um bis zu 3 Jahre verlängert und provisorische Pässe für 3 Jahre
 ausgestellt werden. Das Departement regelt die Einzelheiten.
 
+3
+
+2
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
+
 2. Kapitel: Antrag, Ausstellung, Verlust und Rückgabe
 1. Abschnitt: Antragstellende Behörde
 Art. 6
 
-Ordentliche Ausweise
+Ordentliche Ausweise und biometrische Pässe4
 
 1 Antragstellende Behörde im Inland ist die Wohnsitzgemeinde und allenfalls eine
 
 oder mehrere zusätzliche, vom Kanton bezeichnete Stellen.
 2 Antragstellende Behörde im Ausland ist die schweizerische diplomatische oder
+
 konsularische Vertretung, bei der die antragstellende Person immatrikuliert ist.
-3 Personen, die nicht bei einer diplomatischen oder konsularischen Vertretung
+3 Personen,
+
+die nicht bei einer diplomatischen oder konsularischen Vertretung
 immatrikuliert sind oder die keinen festen Wohnsitz in der Schweiz haben, beantragen den Ausweis bei der antragstellenden Behörde ihres gegenwärtigen Aufenthaltsortes.
 
+4 In begründeten Fällen kann auch die Behörde des Aufenthaltsortes nach Rückspra-
+
+che mit der zuständigen antragstellenden Behörde einen Antrag auf einen Ausweis
+entgegennehmen.5
 Art. 7
 
 Provisorische Pässe
@@ -161,25 +199,45 @@ Provisorische Pässe
 
 tragen (Art. 6). Ist dies aus Zeitgründen nicht möglich, so kann der provisorische
 Pass direkt bei der zuständigen ausstellenden Behörde beantragt werden.
-2
-
-Ausweisverordnung
-
-143.11
-
 2 Personen, die eine Verlustmeldung vorweisen oder deren Ausweis vor Ablauf der
 
 Reise seine Gültigkeit verliert, können in dringenden Fällen bei der zuständigen
-Behörde ihres gegenwärtigen Aufenthaltsortes einen provisorischen Pass beantragen. Nach Rücksprache mit der zuständigen antragstellenden Behörde kann die
-Behörde des Aufenthaltsortes auch einen Antrag auf einen ordentlichen Pass entgegennehmen (Art. 6).
-3 An Flughäfen können keine ordentlichen Ausweise beantragt werden.
+Behörde ihres gegenwärtigen Aufenthaltsortes einen provisorischen Pass beantragen. ...6
+3 ...7
 
+Art. 7a8
+
+Ausnahme
+
+An Flughäfen können weder ordentliche Ausweise noch biometrische Pässe beantragt werden.
 Art. 8
 
 Kompetenzkonflikte
 
 Ist fraglich oder strittig, welche Behörde zuständige antragstellende Behörde ist, so
 entscheidet das Bundesamt für Polizei (Bundesamt).
+4
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Satz aufgehoben durch Ziff. I der V vom 17. März 2006, mit Wirkung seit 4. Sept. 2006
+(AS 2006 2611).
+Aufgehoben durch Ziff. I der V vom 17. März 2006, mit Wirkung seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+3
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 2. Abschnitt: Antragsverfahren
 Art. 9
@@ -212,9 +270,9 @@ Einwilligung der gesetzlichen Vertretung
 1 Sind beide Eltern Inhaber der elterlichen Sorge, so genügt die Unterschrift einer
 
 sorgeberechtigten Person.
-2 Kann die Zustimmung des anderen Elternteils aus den Umständen nicht ohne wei-
+2 Kann die Zustimmung des anderen Elternteils aus den Umständen nicht ohne
 
-teres vermutet werden, so ist sie ebenfalls einzuholen.
+weiteres vermutet werden, so ist sie ebenfalls einzuholen.
 Art. 12
 
 Ausfüllen des Antragsformulars
@@ -223,18 +281,13 @@ Ausfüllen des Antragsformulars
 
 des Familienregisters beziehungsweise des elektronischen Personenstandsregisters
 aus und unterzeichnet dieses.
-2 Im Inland können diese Angaben auch dem Heimatschein oder dem Einwohnerregister, welches gestützt auf die Heimatscheine geführt wird, entnommen werden.
+2 Im Inland können diese Angaben auch dem Heimatschein oder dem Einwohner-
+
+register, welches gestützt auf die Heimatscheine geführt wird, entnommen werden.
 3 Im Ausland ist das Immatrikulationsregister massgebend.
-
-3
-
-143.11
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 4 Die antragstellende Person hat mit ihrer Unterschrift die Richtigkeit der Angaben
-zu bestätigen.
 
+zu bestätigen.
 Art. 13
 
 Weiterleitung des Antragsformulars
@@ -247,18 +300,27 @@ die ausstellende Behörde.
 dringenden Fällen kann der antragstellenden Person gestattet werden, das
 Antragsformular für einen provisorischen Pass der ausstellenden Behörde direkt zu
 überbringen.
+
+4
+
+Ausweisverordnung
+
 Art. 14
+
+143.11
 
 Inhalt des Ausweises
 
-1 Der amtliche Name nach Artikel 2 Absatz 1 Buchstabe a AwG ist derjenige Name,
+1 Als Daten nach Artikel 2 Absatz 1 Buchstaben a–e AwG gelten die im Familien-
 
-der dem Familienregister oder dem elektronischen Personenstandsregister entnommen wird. Die antragstellende Person kann indessen verlangen, dass ihr Allianzname eingetragen werde.2
+register oder im elektronischen Zivilstandsregister aufgeführten Daten.9 Die antragstellende Person kann indessen verlangen, dass ihr Allianzname eingetragen werde.10
 2 Besitzt die antragstellende Person mehrere Heimatorte, so kann sie den Heimatort,
 
 der in den Ausweis eingetragen werden soll, frei wählen. Die ausstellende Behörde
 nimmt zusätzlich bis zu drei weitere Heimatorte ins Informationssystem Ausweisschriften (ISA) auf.
-3 Bei Kindern, die das 14. Altersjahr noch nicht zurückgelegt haben, werden Angaben über die Grösse weggelassen. Bei dauernd rollstuhlabhängigen Personen kann
+3 Bei Kindern, die das 14. Altersjahr noch nicht zurückgelegt haben, werden Anga-
+
+ben über die Grösse weggelassen. Bei dauernd rollstuhlabhängigen Personen kann
 die Grösse weggelassen werden.
 4 Kinder, die das 7. Altersjahr noch nicht zurückgelegt haben, sowie nicht schreib-
 
@@ -271,7 +333,58 @@ zu belegen, dass er oder sie unter diesem Namen in der Gesellschaft allgemein
 bekannt ist. Über diesen Antrag entscheidet die ausstellende Behörde.
 6 Bei der Identitätskarte sind, abgesehen vom Allianznamen, besondere Einträge
 
-nach Artikel 2 Absätze 4 und 5 AwG nicht möglich.3
+nach Artikel 2 Absätze 4 und 5 AwG nicht möglich.11
+Art. 14a12
+
+Inhalt des biometrischen Passes
+
+1 Der biometrische Pass enthält:
+
+a.
+
+die Daten nach Artikel 2 Absatz 1 Buchstaben a–h und j–m AwG;
+
+b.
+
+eine digitale Fotografie des Gesichts;
+
+c.
+
+einen Datenchip mit Antenne.
+
+2 Artikel 14 wird sinngemäss angewendet.
+3 Die Daten nach Absatz 1 Buchstaben a und b werden ausserdem auf dem Daten-
+
+chip gespeichert. Der Inhalt des Datenchips wird durch eine elektronische Signatur
+zertifiziert.
+4 Die Verordnung (EG) Nr. 2252/2004 des Rates vom 13. Dezember 2004 über
+
+Normen für Sicherheitsmerkmale und biometrische Daten in den von den Mitgliedstaaten ausgestellten Pässen und Reisedokumenten sowie deren Ausführungsbestimmungen finden Anwendung.
+
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+5
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Art. 14b13
+
+Zugriff auf den Inhalt des Datenchips eines biometrischen Passes
+
+Damit auf den Inhalt des Datenchips zugegriffen werden kann, muss die maschinenlesbare Zone des biometrischen Passes auf ein dazu bestimmtes Lesegerät platziert
+werden.
 
 3. Abschnitt: Ausstellungsverfahren
 Art. 15
@@ -279,20 +392,7 @@ Art. 15
 Ausstellende Behörde im Ausland
 
 Ausstellende Behörde im Ausland ist eine schweizerische diplomatische oder konsularische Vertretung.
-
-2
-3
-
-4
-
-Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
-Fassung gemäss Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
-
-Ausweisverordnung
-
 Art. 16
-
-143.11
 
 Überprüfung und Erfassung der Ausweisdaten
 
@@ -307,6 +407,13 @@ Schweizer Staatsangehörigkeit werden anhand des Familienregisters beziehungswei
 eine Überprüfung anhand des elektronischen Personenstandsregisters nicht
 möglich, so nimmt die ausstellende Behörde bei Zweifeln über die Richtigkeit der
 Personendaten einen Vergleich mit dem Eintrag im Familienregister vor.
+
+4 Wenn
+
+die Daten ungenau oder unvollständig sind, orientiert die ausstellende
+Behörde die antragstellende Behörde. Diese Behörde orientiert unverzüglich die
+antragstellende Person.14
+
 Art. 17
 
 Weitere Prüfungen und Ausstellungsentscheid
@@ -335,10 +442,47 @@ ein weiterer Verweigerungsgrund nach Artikel 6 AwG besteht.
 2 Sie stützt sich bei der Prüfung von Absatz 1 Buchstaben b–d auf das ISA und auf
 
 das automatisierte Fahndungssystem RIPOL.
-3 Sie stellt der antragstellenden Person einen allfälligen Verweigerungsentscheid mit
 
+13
+14
+
+6
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
+
+3 Sie stellt der antragstellenden Person einen allfälligen Verweigerungsentscheid mit
 Rechtsmittelbelehrung zu. Die antragstellende Behörde wird über die Tatsache der
 Verweigerung informiert.
+
+Art. 17a15
+
+Zusätzliches Verfahren für den biometrischen Pass
+
+1 Wird ein Antrag auf Ausstellung eines biometrischen Passes gestellt, so hat die
+
+antragstellende Person innerhalb von 30, frühestens aber nach fünf Arbeitstagen
+nach Einreichung ihres Antrags bei einem Biometrieerfassungszentrum (Art. 58
+Abs. 4) persönlich zu erscheinen. Der Antrag verfällt, wenn die dreissigtägige Frist
+ungenutzt verstreicht.
+2 In begründeten Fällen kann die ausstellende Behörde, die auch ein Biometrieerfas-
+
+sungszentrum in der Schweiz ist, die Daten unverzüglich erheben. Ein Zeitgewinn
+allein stellt keinen begründeten Fall dar.
+3 Wird der Antrag bei einer schweizerischen Vertretung im Ausland gestellt, die ein
+
+Biometrieerfassungszentrum betreibt, können die biometrischen Daten unverzüglich
+erhoben werden, wenn kein Zweifel über die Identität der antragstellenden Person
+besteht.
+4 Das Biometrieerfassungszentrum erstellt eine digitale Fotografie des Gesichts der
+
+antragstellenden Person und erfasst die Fotografie im ISA.
 Art. 18
 
 Ausfertigung provisorischer Pässe
@@ -352,11 +496,19 @@ Aufbewahrung des Antragsformulars
 1 Die ausstellende Behörde bewahrt das Antragsformular zwei Monate lang auf.
 
 Danach vernichtet sie es.
+1bis Antragsformulare für biometrische Pässe werden sechs Monate aufbewahrt.16
 2 Ist der Entscheid über einen Antrag vom Ausgang eines Rechtsstreits abhängig, so
-
 wird das entsprechende Formular bis zum Entscheid über diesen Rechtsstreit aufbewahrt.
 
-5
+15
+16
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+7
 
 143.11
 
@@ -367,9 +519,8 @@ Art. 20
 
 Voraussetzung
 
-1 Zu einem bestehenden Pass kann
+1 Zu einem bestehenden Pass kann ein Austauschpass ausgestellt werden, wenn
 
-ein Austauschpass ausgestellt werden, wenn
 andernfalls eine Reise erschwert oder verunmöglicht würde.
 2 Der Antrag auf einen Austauschpass ist schriftlich zu begründen.
 
@@ -389,7 +540,8 @@ Art. 22
 
 Begriff
 
-Als Verlust gilt jegliches Abhandenkommen des Ausweises, namentlich durch Diebstahl, Verlieren oder vollständige Zerstörung.
+Als Verlust gilt jegliches Abhandenkommen des Ausweises, namentlich durch
+Diebstahl, Verlieren oder vollständige Zerstörung.
 Art. 23
 
 Verlustanzeige und Meldung
@@ -398,6 +550,7 @@ Verlustanzeige und Meldung
 
 sofort nach Feststellung der örtlichen Polizei anzuzeigen.
 2 Auslandschweizerinnen und Auslandschweizer melden den Verlust des Ausweises,
+
 welcher im Ausland eingetreten ist, zusätzlich einer diplomatischen oder konsularischen Vertretung. Diese meldet den Verlust dem Bundesamt zur Eintragung in die
 RIPOL-Sachfahndung.
 3 Schweizerinnen und Schweizer, welche vorübergehend im Ausland weilen und
@@ -414,22 +567,27 @@ b.
 
 im Ausland: der zuständigen ausländischen Polizeistelle.
 
-Art. 24
+Art. 2417
 
-Abhanden gekommene und wieder aufgefundene Ausweise
+Verlorene und wieder aufgefundene Ausweise
 
-1 Ausweise, deren Verlust einmal gemeldet ist, werden für ungültig erklärt. Sie dür-
+1 Der Verlust eines Ausweises im Sinne von Artikel 22 hat dessen Ungültigkeit zur
 
-fen nicht weiterverwendet werden.
-2 Wieder aufgefundene Ausweise müssen einer ausstellenden Behörde abgegeben
+Folge. Der Ausweis darf nicht weiterverwendet werden.
+17
 
-werden. Diese informiert die Polizei.
+8
 
-6
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
 
 Ausweisverordnung
 
 143.11
+
+2 Ein aufgefundener Ausweis darf nicht zurückerstattet werden; er ist einer ausstel-
+
+lenden Behörde abzugeben. Diese macht ihn unbrauchbar.
 
 6. Abschnitt: Rückgabe und Unbrauchbarmachung
 Art. 25
@@ -448,6 +606,9 @@ Gericht erfolgen.
 
 Angehörigen einer verstorbenen Person auf Wunsch belassen werden, wenn kein
 Missbrauch zu befürchten ist.
+4 Das Bundesamt kann verlangen, dass ihm alte Ausweise zur Kontrolle und Aus-
+
+wertung unbeschädigt ausgehändigt werden.18
 Art. 26
 
 Rückgabe provisorischer Pässe
@@ -456,31 +617,78 @@ Rückgabe provisorischer Pässe
 
 Pässe sind der ausstellenden Behörde nach der Einreise in die
 Schweiz zurückzugeben.
+
 2 In begründeten Fällen kann ein provisorischer Pass bis spätestens zum Ablauf der
 
 Gültigkeit weiterbenützt werden.
 
-7. Abschnitt: Zustellung der Ausweise
+7. Abschnitt: Zustellung, Kontrolle und Behandlung19
 Art. 27
+
+Zustellung20
+
 1 Die Ausfertigungsstelle stellt den Ausweis direkt an die auf dem Antragsformular
 
 aufgeführte Zustelladresse zu.
 2 Das Eidgenössische Departement für auswärtige Angelegenheiten (EDA) kann für
 
 die Zustellung von Ausweisen ins Ausland abweichende Bestimmungen erlassen.
-3 Nicht zustellbare oder nicht abgeholte Ausweise werden der ausstellenden Behörde
 
-übergeben. Diese bewahrt sie 12 Monate ab Ausstelldatum auf und vernichtet sie
-anschliessend.
-4 Die Empfängerin oder der Empfänger hat einen zugestellten Ausweis sofort auf
-Mängel oder Beschädigungen hin zu überprüfen. Die Ausfertigungsstelle macht die
-Empfängerin oder den Empfänger ausdrücklich auf die Überprüfungspflicht aufmerksam.
+18
+19
+20
 
-7
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+9
 
 143.11
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+3 Nicht zustellbare oder nicht abgeholte Ausweise werden der ausstellenden Behörde
+
+übergeben. Diese bewahrt sie 12 Monate ab Ausstelldatum auf und vernichtet sie
+anschliessend.
+4 Die Ausfertigungsstelle prüft die Funktionstüchtigkeit des biometrischen Passes,
+
+bevor er dessen Inhaberin oder Inhaber zugestellt wird.21
+Art. 27a22
+
+Kontrolle
+
+1 Die Inhaberin oder der Inhaber muss einen Ausweis sofort nach Erhalt auf Fehler
+
+oder Beschädigungen hin überprüfen.
+2 Die Inhaberin oder der Inhaber des biometrischen Passes muss bei einer Bio-
+
+metriekontrollstelle (Art. 58 Abs. 4) dessen Funktionstüchtigkeit überprüfen und den
+Inhalt des Datenchips einsehen können.
+3 Die Ausfertigungsstelle informiert die Inhaberin oder den Inhaber:
+
+a.
+
+über die Pflicht, den Ausweis nach Absatz 1 zu überprüfen;
+
+b.
+
+über die Pflicht, ihn nach Artikel 27b sorgfältig zu behandeln, und
+
+c.
+
+über die Möglichkeit, biometrische Pässe auf die Funktionstüchtigkeit nach
+Absatz 2 zu überprüfen.
+
+Art. 27b23
+
+Behandlung
+
+Die Ausweise sind sorgfältig zu behandeln.
 
 3. Kapitel: Datenbearbeitung und Datenschutz
 1. Abschnitt: Allgemeine Bestimmungen
@@ -489,9 +697,14 @@ Art. 28
 Zweck
 
 Das ISA dient insbesondere:
-a.
+a.24 der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises oder der biometrischen Daten;
 
-der Überprüfung der geltend gemachten Identität auf Grund eines vorgelegten Ausweises;
+21
+22
+23
+24
+
+10
 
 b.
 
@@ -500,6 +713,19 @@ der Kontrolle über vorhandene gültige und ungültige Ausweise;
 c.
 
 der Verhinderung unberechtigter Ausstellung und Veränderung von Ausweisen;
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
 
 d.
 
@@ -564,16 +790,25 @@ Zugriffsrechte
 1 Die Berechtigungen der beteiligten Behörden zum Zugriff auf das ISA und der
 
 Umfang der Zugriffsrechte sind im Anhang 1 geregelt.
-8
+2 Die Abfrage der ISA-Daten zur Identitätsklärung erfolgt ausschliesslich anhand der
 
-Ausweisverordnung
+Ausweisnummer des zu kontrollierenden Ausweises. Kann sich eine Person nicht
+ausweisen, können das Grenzwachtkorps und die von den Kantonen bezeichneten
+Polizeidienststellen die ISA-Daten anhand des Namens und der biometrischen Daten
+abfragen, sofern sich die Person damit einverstanden erklärt hat. Die der Klärung der
+Identität dienende Abfrage allein anhand eines Namens oder allein anhand biometrischer Daten ist verboten.25
+
+25
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+11
 
 143.11
-
-2 Die Abfrage der ISA-Daten zur Identitätsabklärung erfolgt ausschliesslich mit der
-
-Ausweisnummer des zu kontrollierenden Ausweises.
 Art. 31
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Datenbekanntgabe zu administrativen Zwecken
 
@@ -631,13 +866,14 @@ vorschriftsgemäss bearbeitet werden.
 
 die sie in das System eingibt oder der zuständigen Behörde bekannt gibt, vollständig
 und richtig sind und dem aktuellen Stand entsprechen.
-9
 
-143.11
+12
+
+Ausweisverordnung
 
 Art. 37
 
-Bürgerrecht. Niederlassung. Aufenthalt
+143.11
 
 Archivierung und Vernichtung von Daten
 
@@ -646,7 +882,49 @@ Archivierung und Vernichtung von Daten
 ersten Speicherung vernichtet, soweit sie nicht im Bundesarchiv aufzubewahren
 sind. Über die Archivwürdigkeit der Personendaten entscheidet das Bundesarchiv.
 2 Daten über Schriftensperren und Ausweishinterlegungen werden am gleichen Tag
+
 vernichtet, an dem die Aufhebungsverfügung eintrifft.
+
+2a. Abschnitt:26 Informationssystem für die Biometriekontrollstellen
+Art. 37a
+1 Das Bundesamt betreibt ein Informationssystem für die Biometriekontrollstellen.
+
+Dieses System hat zum Zweck, die Ergebnisse der Kontrollen von biometrischen
+Pässen nach Artikel 27a Absatz 2 zu speichern.
+2 Das System enthält:
+
+a.
+
+Ort und Datum der Kontrolle;
+
+b.
+
+die Nummern der kontrollierten biometrischen Pässe;
+
+c.
+
+Angaben zur Kontrolle (vollständiger Test der Funktionstüchtigkeit des
+Datenchips und Überprüfung der Identität der Inhaberin oder des Inhabers
+durch einen Vergleich mit den auf dem Datenchip gespeicherten biometrischen Daten).
+
+3 Zum Online-Zugriff auf die Daten des Systems berechtigt sind:
+
+a.
+
+das Bundesamt;
+
+b.
+
+die ausstellenden Behörden;
+
+c.
+
+die Biometrieerfassungszentren.
+
+4 Die Daten des Systems werden fünf Jahre nach der Kontrolle vernichtet.
+5 Das System kann ins ISA integriert werden. Artikel 38–41 dieser Verordnung sind
+
+sinngemäss anwendbar.
 
 3. Abschnitt: Datensicherheit und Aufsicht
 Art. 38
@@ -660,7 +938,17 @@ müssen den technischen Vorschriften für Computeranlagen des Bundes entsprechen
 
 2 Das Bundesamt legt die Einzelheiten fest.
 
+26
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+13
+
+143.11
 Art. 39
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Chiffrierung
 
@@ -695,28 +983,34 @@ sie bearbeitet werden.
 2 Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im Infor-
 
 mationssystem gespeicherten Daten über die ersuchende Person.
-
-10
-
-Ausweisverordnung
-
-143.11
-
 3 Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt
-Artikel 9 des Datenschutzgesetzes vom 19. Juni 19924.
+
+Artikel 9 des Datenschutzgesetzes vom 19. Juni 199227.
 4 Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
 Art. 43
 
 Weitere Ansprüche der Betroffenen
 
-Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 19925.
+Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 199228.
 
 5. Abschnitt: Aufteilung der Kosten zwischen Bund und Kantonen
 Art. 44
 1 Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen vom
 
 Zentralrechner zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
+27
+28
+
+14
+
+SR 235.1
+SR 235.1
+
+Ausweisverordnung
+
+143.11
+
 2 Die Kantone übernehmen die Installations- und Betriebskosten für die Feinvertei-
 
 lung innerhalb der Kantone.
@@ -724,18 +1018,32 @@ lung innerhalb der Kantone.
 
 Anschaffungs- und Betriebskosten ihrer Geräte, soweit sie nicht Bestandteil der vom
 Bund vorfinanzierten Ausrüstungspakete sind.
+4 Der Bund beschafft die Geräte zur Erfassung und Kontrolle biometrischer Daten.
+Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz über das öffentliche
+Beschaffungswesen.29
+5 Die für die Biometrieerfassungszentren und Biometriekontrollstellen verantwort-
+
+lichen Behörden beim Bund und in den Kantonen beziehen die in Absatz 4 erwähnten Geräte ausschliesslich beim Bund.30
+6 Die Behörden, die die Biometrieerfassungszentren und Biometriekontrollstellen
+
+betreiben, tragen die Betriebskosten und die Kosten für den Ersatz der Geräte.31
 
 4. Kapitel: Gebühren
-Art. 45
+Art. 4532
 
 Gebühren für Ausweise
 
-Wer eine Identitätskarte, einen ordentlichen oder einen provisorischen Pass beantragt, muss eine Gebühr entrichten.
+Wer einen Ausweis beantragt, muss eine Gebühr entrichten.
 Art. 46
 
 Gebühren für weitere Dienstleistungen
 
 1 Für die folgenden weiteren Dienstleistungen werden Gebühren erhoben:
+
+29
+30
+31
+32
 
 a.
 
@@ -750,28 +1058,27 @@ c.
 
 Ausstellung von provisorischen Pässen am Flughafen.
 
-2 Für die nachfolgenden weiteren Dienstleistungen können Gebühren erhoben wer-
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
 
-den:
-
-4
-5
-
-SR 235.1
-SR 235.1
-
-11
+15
 
 143.11
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-a.
+2 Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:33
 
-besondere zusätzliche Abklärungen im Zusammenhang mit der Ausstellung
-eines ordentlichen Ausweises oder provisorischen Passes gemäss Artikel 7
-Absatz 2;
-
+a.34 Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines
+ordentlichen Ausweises, eines biometrischen oder eines provisorischen
+Passes nach Artikel 6 Absatz 4, nach Artikel 7 Absatz 2 beziehungsweise
+nach Artikel 17a Absatz 2 oder 3;
 b.
 
 Entzug eines Ausweises;
@@ -814,10 +1121,9 @@ Auslagen
 1 Auslagen werden separat und nach den effektiven Kosten berechnet. Diese werden
 
 zusammen mit den Gebühren erhoben.
-2 Als
+2 Als Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen zusätz-
 
-Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen
-zusätzlich anfallen, namentlich:
+lich anfallen, namentlich:
 a.
 
 Porti, Telefon- und Telefaxkosten im In- und Auslandverkehr;
@@ -838,53 +1144,92 @@ Inkasso
 1 Die Gebühren für Ausweise sind gleichzeitig mit der Antragstellung bei der dafür
 
 zuständigen Stelle zu entrichten.
+33
+34
+
+16
+
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+Ausweisverordnung
+
+143.11
+
+1bis Bei biometrischen Pässen entrichtet die antragstellende Person den für das Biometrieerfassungszentrum bestimmten Teil der geschuldeten Gebühr direkt beim
+Erfassungszentrum.35
 2 Bei der Beantragung eines provisorischen Passes erhebt die dafür zuständige Stelle
 
 nur ihren Gebührenanteil; die restlichen Gebühren erhebt die ausstellende Behörde.
 3 Gebühren für weitere Dienstleistungen und Auslagen sind bei der leistungserbrin-
 
 genden Behörde zu entrichten.
+4 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswäh-
 
-12
-
-Ausweisverordnung
-
-143.11
-
-4 Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswährung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den
-Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
-
+rung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
 Art. 51
 
 Kostenrückerstattung bei abgelehnten Ausweisen
 
 Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die antragstellende Behörde den Anteil für die Ausfertigung gemäss Anhang 3 zurück, sofern die
 Ausfertigung noch nicht erfolgt ist.
-Art. 52
+Art. 5236
 
 Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
 
 1 Erhält die antragstellende Person einen fehlerhaften, unvollständigen oder beschä-
 
-digten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innert
-10 Tagen ab Erhalt geltend macht.
+digten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innerhalb der folgenden Fristen geltend macht:
+a.
+
+innerhalb von 30 Arbeitstagen nach Empfang eines in der Schweiz ausgestellten biometrischen Passes;
+
+b.
+
+innerhalb von 60 Arbeitstagen nach Empfang eines im Ausland ausgestellten
+biometrischen Passes;
+
+c.
+
+innerhalb von zehn Arbeitstagen nach Empfang aller anderen Ausweise.
+
 2 Die Frist für die Zustellung des Ausweises beträgt im Inland 15 Arbeitstage ab
 
 Beantragung. Im Ausland beträgt die Zustellfrist 40 Arbeitstage ab Eingang des
 Antrages. Die Auslandvertretung kann im Einzelfall eine längere Zustellfrist festlegen.
-3 Wird die Zustellfrist nicht eingehalten, so kann die antragstellende Person dies
+3 Die Frist für die Zustellung des biometrischen Passes beginnt an dem Tag zu
 
-innert 5 Tagen rügen. In diesem Fall hat sie Anrecht auf einen kostenlosen neuen
+laufen, an dem die biometrischen Daten der antragstellenden Person in einem Biometrieerfassungszentrum erfasst werden. Sie beträgt 30 Arbeitstage im Inland und
+60 Arbeitstage im Ausland. In begründeten Fällen, namentlich wenn technische
+Probleme auftreten, kann das Departement eine längere Frist festlegen. Die Fristverlängerung wird im Bundesblatt publiziert.
+4 Wird die Zustellfrist nicht eingehalten, so kann die antragstellende Person dies
+innert fünf Tagen rügen. In diesem Fall hat sie Anrecht auf einen kostenlosen neuen
 Ausweis. Reicht die Zeit zum Erhalt des ordentlichen Ausweises nicht aus, so stellt
+35
+36
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+17
+
+143.11
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 die ausstellende Behörde, sofern notwendig, zusätzlich einen provisorischen Pass
 kostenlos aus.
-4 Trägt die Ausfertigungsstelle die Verantwortung für den mangelhaften Ausweis
+5 Trägt die Ausfertigungsstelle die Verantwortung für einen mangelhaften Ausweis
 
-oder für das Versäumnis der Zustellfrist, so liefert die antragstellende oder ausstellende Behörde ihr die Unterlagen aus, welche die kostenlose Ausweisherstellung
-rechtfertigen.
-5 Bei Differenzen zwischen den ausstellenden Behörden und den Ausfertigungsstel-
+oder für das Versäumnis der Zustellfrist, liefert ihr die antragstellende Behörde, die
+ausstellende Behörde oder das Biometrieerfassungszentrum die Unterlagen, die die
+kostenlose Ausweisherstellung rechtfertigen.
+6 Bei Differenzen zwischen der ausstellenden Behörde, dem Biometrieerfassungszentrum und der Ausfertigungsstelle entscheidet das Bundesamt.
 
-len entscheidet das Bundesamt.
 Art. 53
 
 Gebührenabrechnung und -aufteilung
@@ -900,13 +1245,9 @@ kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entschei
 2 Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfü-
 
 gende Behörde.
-13
+3 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen der Bundes-
 
-143.11
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-3 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen der Bundesrechtspflege.
+rechtspflege.
 
 6. Kapitel: Diplomaten- und Dienstpässe
 Art. 55
@@ -914,6 +1255,8 @@ Art. 55
 Berechtigte Personen
 
 1 Diplomaten- und Dienstpässe können ausgestellt werden:
+
+18
 
 a.
 
@@ -940,22 +1283,43 @@ e.
 für Mitglieder des Bundesrates, inklusive Bundeskanzlerin oder Bundeskanzler, im Amt oder im Ruhestand, sowie für deren Familienmitglieder
 beziehungsweise Begleitpersonen;
 
+Ausweisverordnung
+
 f.
+
+143.11
 
 für die Präsidentinnen oder Präsidenten des Nationalrates und des Ständerates und für Funktionsträgerinnen und Funktionsträger der eidgenössischen
 Räte, die im Rahmen einer parlamentarischen Kommission ins Ausland reisen.
 
-2 Diese Ausweise können der anspruchsberechtigten Person zeitlich beschränkt oder
+2 Sie
 
-unbeschränkt überlassen werden.
-3 Das EDA regelt die Einzelheiten.
+können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.37
 
-Art. 56
+3 Die biometrischen Diplomaten- und Dienstpässe werden ausgestellt:
+
+a.
+
+mit einer Gültigkeitsdauer von höchstens fünf Jahren;
+
+b.
+
+mit einer Gültigkeitsdauer von höchstens drei Jahren für Personen, die im
+Zeitpunkt des Antrages das dritte Altersjahr noch nicht zurückgelegt
+haben.38
+
+4 Das EDA regelt die Einzelheiten.39
+
+Art. 5640
 
 Besonderheiten
 
-Das EDA regelt die Besonderheiten für die Diplomaten- und Dienstpässe bezüglich
-der Kapitel 1–5 dieser Verordnung.
+1 Das EDA regelt die Besonderheiten für die Diplomaten- und Dienstpässe bezüg-
+
+lich der Kapitel 1–5 dieser Verordnung.
+2 Zur Ausstellung und Kontrolle der biometrischen Pässe betreibt es ein eigenes
+
+Biometrieerfassungszentrum. Es kann auch eine Biometriekontrollstelle betreiben.
 Art. 57
 
 Entscheide
@@ -964,93 +1328,160 @@ Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und
 Abgabe sowie des Entzugs von Diplomaten- und Dienstpässen stellen keine Verfügungen dar, welche dem ordentlichen Beschwerdeverfahren zugänglich sind.
 
 7. Kapitel: Schlussbestimmungen
-Art. 58
+Art. 5841
 
 Vollzug
 
 1 Das Departement vollzieht diese Verordnung.
+2 Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über
 
-14
+Ausweise.
 
-Ausweisverordnung
+37
+38
+39
+40
+41
 
-143.11
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
 
-2 Es erlässt für den ordentlichen Pass, den provisorischen Pass und die Identitätskarte Weisungen, die zur Durchführung dieser Verordnung erforderlich sind.
-3 Es erlässt Weisungen für die Benützung des ISA und für die Datensicherheit. Es
-
-bestimmt die Anforderungen an die technischen Einrichtungen für die Datenübermittlung. Dabei stützt es sich insbesondere auf die Empfehlungen des Informatikstrategieorganes des Bundes.
-Art. 59
-
-Aufhebung bisherigen Rechts
-
-Folgende Verordnungen werden aufgehoben:
-1.
-
-Verordnung vom 17. Juli 19596 über den Schweizerpass;
-
-2.
-
-Verordnung vom 18. Mai 19947 über die schweizerische Identitätskarte.
-
-Art. 60
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 27. Oktober 19998 über die Gebühren im Zivilstandswesen
-Anhang 1, Ziff. 2.1
-...
-Anhang 4, Ziff. 3.1–3.1.2
-Aufgehoben
-2. Organisationsverordnung vom 17. November 19999
-für das Eidgenössische Justiz- und Polizeidepartement
-Art. 11 Abs. 4
-...
-3. RIPOL-Verordnung vom 19. Juni 199510
-Art. 3 Abs. 3 Bst. i
-...
-
-6
-7
-8
-9
-10
-
-[AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
-[AS 1994 1412]
-SR 172.042.110. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.213.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-15
+19
 
 143.11
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-4. Verordnung vom 30. Januar 198511 über die Gebühren der diplomatischen
-und konsularischen Vertretungen der Schweiz
+3 Nach Anhörung der Kantone bestimmt es im Rahmen des Pilotprojekts (Art. 58a)
+
+die Zahl der Biometrieerfassungszentren und Biometriekontrollstellen und die Orte,
+an denen sie eingerichtet werden. Es trägt den geografischen und sprachlichen
+Besonderheiten der Schweiz Rechnung. Nach Anhörung des EDA bestimmt es die
+Zahl und die Standorte der Biometrieerfassungszentren und Biometriekontrollstellen
+im Ausland.
+4 Die Kantone betreiben die Biometrieerfassungszentren und die Biometriekontroll-
+
+stellen auf ihrem Gebiet. Der Bund betreibt die Biometrieerfassungszentren und die
+Biometriekontrollstellen im Ausland sowie das Erfassungszentrum und gegebenenfalls die Kontrollstelle nach Artikel 56.
+Art. 58a42
+
+Pilotprojekt und Auswertungsbericht
+
+1 Die Bestimmungen dieser Verordnung über biometrische Pässe werden im Rah-
+
+men eines Pilotprojekts angewendet.
+2 Das Pilotprojekt dauert höchstens fünf Jahre. Mit dem Pilotprojekt wird die defini-
+
+tive Einführung biometrischer Ausweise vorbereitet.
+3 Die jährliche Produktion biometrischer Pässe ist im Rahmen des Pilotprojekts auf
+100 000 Exemplare begrenzt. Wird diese Zahl überschritten, kann das Departement
+die Möglichkeit, einen Antrag auf einen biometrischen Pass einzureichen, für eine
+bestimmte Dauer aufheben. Es kann die maximale jährliche Produktionszahl auch
+erhöhen. Diese Bekanntmachungen erscheinen im Bundesblatt.
+4 Bei Inkrafttreten der vorliegenden Revision finanziert und liefert der Bund pro
+
+Biometrieerfassungszentrum zwei Erfassungsgeräte. Der Bund finanziert und liefert
+ausserdem pro Biometrieerfassungszentrum im Inland ein Kontrollgerät, ausser für
+das Zentrum gemäss Artikel 56 Absatz 2.
+5 Das Bundesamt erstellt spätestens zwei Jahre nach Beginn des Pilotprojekts zu
+
+Handen des Bundesrates einen Bericht. Der Bericht wertet die während des Pilotprojekts gemachten Erfahrungen aus und dient als Grundlage für allfällige Anpassungen
+der gesetzlichen Grundlagen für biometrische Pässe.
+Art. 59
+
+Aufhebung bisherigen Rechts
+
+Folgende Verordnungen werden aufgehoben:
+
+42
+43
+44
+
+20
+
+1.
+
+Verordnung vom 17. Juli 195943 über den Schweizerpass;
+
+2.
+
+Verordnung vom 18. Mai 199444 über die schweizerische Identitätskarte.
+
+Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+[AS 1959 581, 1969 77 Ziff. II Bst. C Ziff. 1]
+[AS 1994 1412]
+
+Ausweisverordnung
+
+Art. 60
+
+143.11
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Verordnungen werden wie folgt geändert:
+1. Verordnung vom 27. Oktober 199945 über die Gebühren im Zivilstandswesen
+Anhang 1, Ziff. 2.1
+...
+Anhang 4, Ziff. 3.1–3.1.2
+Aufgehoben
+2. Organisationsverordnung vom 17. November 199946 für das Eidgenössische
+Justiz- und Polizeidepartement
+Art. 11 Abs. 4
+...
+3. RIPOL-Verordnung vom 19. Juni 199547
+Art. 3 Abs. 3 Bst. i
+...
+4. Verordnung vom 30. Januar 198548 über die Gebühren der diplomatischen und
+konsularischen Vertretungen der Schweiz
 Art. 14
 Aufgehoben
 Art. 61
 
 Übergangsbestimmungen
 
-1 Verluste von Ausweisen, die vor dem 1. Januar 2003 ausgestellt worden sind, kön-
+1 Verluste von Ausweisen, die vor dem 1. Januar 2003 ausgestellt worden sind,
 
-nen nicht ins ISA eingetragen werden.
-2 Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstellenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre
+können nicht ins ISA eingetragen werden.
+2 Zur Verhinderung von unberechtigten Mehrfachausstellungen haben die ausstel-
+
+lenden Behörden die Datenbank des Bundes über die Identitätskarte 95 und ihre
 kantonalen Register so lange zu konsultieren, als darin Einträge von gültigen Ausweisen bestehen. Zu diesem Zweck können sie die Daten aus dem ISA mit ihrem
 bestehenden Register vergleichen.
 
-Art. 61bis 12
+45
+46
+47
+48
+
+SR 172.042.110. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 172.213.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1985 294, 1988 1910, 1989 220 Ziff II, 1996 2976, 1999 3480 Art. 17 Ziff. 2,
+2000 1480, 2001 1370. AS 2004 815 Art 16]
+
+21
+
+143.11
+Art. 61bis 49
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Neuer Ausweis mit Allianznamen
 
-1 Wer einen Ausweis ohne Allianznamen bereits erhalten oder bestellt hat, kann ei-
+1 Wer einen Ausweis ohne Allianznamen bereits erhalten oder bestellt hat, kann
 
-nen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produktion und Bundesanteil i. e. S.; Anhang 3) reduzierten Preis beantragen. Diese Bestimmung gilt nicht für provisorische Pässe.
+einen neuen Ausweis mit Allianznamen zum durch den Bundesanteil (Anteil Produktion und Bundesanteil i. e. S.; Anhang 3) reduzierten Preis beantragen. Diese
+Bestimmung gilt nicht für provisorische Pässe.
 2 Diese Regelung gilt bis zum 31. Juli 2004.
 
 Art. 62
@@ -1060,28 +1491,22 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Oktober 2002 in Kraft.
 2 Die Artikel 59 und 60 treten am 1. Januar 2003 in Kraft.
 
-11
-12
+49
 
-16
+22
 
-SR 191.11
 Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195).
 
 143.11
 
 Ausweisverordnung
 
-Anhang 113
+Anhang 150
 (Art. 30 Abs. 1)
 
 Berechtigung zur Bearbeitung oder Abfrage
 von im ISA gespeicherten Daten
-A = Abfrage; E = Eingabe und Abfrage; K = technische Korrektur
-
-EDA Int PPS
-
-EDA Ext PPS
+A = Abfrage; E = Eingabe und Abfrage
 
 GWK
 
@@ -1093,17 +1518,12 @@ Pol St ID-Abkl
 
 Pol St Verlust
 
-Amtlicher Name nach Art. 2
-Abs. 1 Bst. a AwG,
-oder Allianzname
+Amtlicher Name nach Art. 2 Abs. 1
+Bst. a AwG, oder Allianzname
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1129,10 +1549,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1148,10 +1564,6 @@ Geschlecht, Bst. c
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1177,10 +1589,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1196,10 +1604,6 @@ Heimatort, Bst. e
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1225,10 +1629,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1244,10 +1644,6 @@ Grösse, Bst. g
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1273,10 +1669,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1287,17 +1679,10 @@ A
 
 A
 
-K
-
-Fotografie, Bst. i
-
-E
+Fotografie, Bst. i/digitalisierte Fotografie E
+(Art. 14a, Abs. 1, VAwG)
 
 A
-
-E
-
-E
 
 E
 
@@ -1312,8 +1697,6 @@ E
 A
 
 A
-
-K
 
 Ausstellende Behörde, Bst. j
 
@@ -1325,10 +1708,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1339,16 +1718,11 @@ A
 
 A
 
-Datum der Ausstellung,
-Bst. k
+Datum der Ausstellung, Bst. k
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1366,16 +1740,11 @@ A
 
 E
 
-Datum Gültigkeitsablauf,
-Bst. l
+Datum Gültigkeitsablauf, Bst. l
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1392,79 +1761,12 @@ A
 A
 
 E
-
-Asf St
-
-EDA Int AsB
-
-Dritte
-
-EDA Ext AsB
-
-Kantone
-
-BAP Pol
-
-Bund
-
-BAP Aw
-
-Datenfeldname
-
-Datensatz Ausweis + Datenbank
-I. Ausweisdaten
-
-13
-
-Bereinigt gemäss Ziff. II der V vom 2. Juli 2003 (AS 2003 2195).
-
-17
-
-143.11
-
-Datenfeldname
-
-Bund
-
-BAP Aw
-
-BAP Pol
-
-EDA Ext AsB
-
-EDA Int AsB
-
-EDA Int PPS
-
-EDA Ext PPS
-
-GWK
-
-Kant. AsB
-
-Kant. PPS
-
-Pol St ID-Abkl
-
-Pol St Verlust
-
-Asf St
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Kantone
-
-Dritte
 
 Ausweisnummer, Bst. m
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1492,10 +1794,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1505,17 +1803,77 @@ E
 A
 
 A
+
+Asf St
+
+EDA Int AsB
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+Fedpol Pol
+
+Bund
+
+Fedpol Aw
+
+Datenfeldname
+
+Datensatz Ausweis + Datenbank
+I. Ausweisdaten
+
+50
+
+E
+
+E
+
+Fassung gemäss Ziff. II der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+23
+
+143.11
+
+EDA Int AsB
+
+GWK
+
+Kant. AsB
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
+
+Asf St
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+Fedpol Pol
+
+Bund
+
+Fedpol Aw
+
+Datenfeldname
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Maschinenlesbare Zone,
 Art. 2 Abs. 2 AwG
 
 E
 
-E
-
-E
-
-E
+A
 
 E
 
@@ -1530,6 +1888,8 @@ E
 A
 
 A
+
+E
 
 Einschränkung Geltungsbereich, Abs. 3
 
@@ -1541,10 +1901,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1555,17 +1911,12 @@ A
 
 A
 
-Vom/n AntragstellerIn
-verlangte Eintragungen,
-Abs. 4
+Vom/n AntragstellerIn verlangte
+Eintragungen, Abs. 4
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1592,10 +1943,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1617,10 +1964,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1631,15 +1974,11 @@ A
 
 A
 
-Geburtsort, Bst. b
+Antragsnummer
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1655,15 +1994,11 @@ A
 
 A
 
-weitere Heimatorte, Bst. c
+Antragsdatum
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1679,40 +2014,234 @@ A
 
 A
 
-Namen der Eltern, Bst. d
+Eingabedatum
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Produktionsstätte
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Produktionszustand
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Versandnummer
+
+E
+
+E
+
+E
 
 E
 
 A
 
+Sprachcode
+
+E
+
 E
 
 E
 
+E
+
+E
+
+Zustelldatum Produzent
+
+E
+
+E
+
+E
+
+E
+
+Verrechnungsart
+
+E
+
+E
+
+E
+
+E
+
+Produktionsbestätigung
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Versanddatum
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Versandadresse
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Geburtsort nach Art. 11 Abs. 1 Bst. b
+AwG
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Weitere Heimatorte, Bst. c
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Namen, Namen vor Eheschliessung und
+Vornamen der Eltern, Bst. d
+
+E
+
+E
+
+E
+
+E
+
+E
+
+II. Zusatzdaten in Datenbank
+
+24
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+A
+
+A
+
+E
+E
+
+A
+
+A
 E
 
 E
 
 A
 
-E
-
-E
-
 A
 
 A
 
-Datum der Erst- und der
-Neuausstellung, Bst. e
+A
+
+EDA Int AsB
+
+GWK
+
+Kant. AsB
+
+Kant. PPS
+
+Pol St ID-Abkl
+
+Pol St Verlust
+
+Dritte
+
+EDA Ext AsB
+
+Kantone
+
+Fedpol Pol
+
+Bund
+
+Fedpol Aw
+
+Datenfeldname
+
+Datum der Erst- und der Neuausstellung, Bst. e
 
 E
 
 A
-
-E
-
-E
 
 E
 
@@ -1739,10 +2268,6 @@ E
 
 E
 
-E
-
-E
-
 A
 
 E
@@ -1753,26 +2278,15 @@ A
 
 A
 
-Einträge über Schriftensperre, E
-Bst. f
-
-A
+Einträge über Schriftensperre, Bst. f
 
 E
 
 E
 
-A
-
-A
-
-A
-
 E
 
-A
-
-A
+E
 
 A
 
@@ -1785,12 +2299,6 @@ A
 E
 
 E
-
-A
-
-A
-
-A
 
 E
 
@@ -1810,17 +2318,7 @@ E
 
 E
 
-A
-
-A
-
-A
-
 E
-
-A
-
-A
 
 A
 
@@ -1828,10 +2326,6 @@ Verlustanzeige/-revokation
 
 E
 
-A
-
-E
-
 E
 
 E
@@ -1839,20 +2333,66 @@ E
 E
 
 A
-
-E
-
-E
-
-A
-
-E
 
 Entzug
 
 E
 
+E
+
+E
+
+E
+
 A
+
+Schutzmassnahmen für Minderjährige/
+Entmündigte, Bst. g
+
+E
+
+E
+
+E
+
+E
+
+A
+
+Unterschrift/en der gesetzlichen
+Vertretung bei Ausweisen
+für Minderjährige, Bst. h
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Verlust und Widerruf des Bürgerrechts,
+Bst. i
+
+E
+
+E
+
+E
+
+E
+
+A
+
+Besonderheiten diplomatische
+und konsularische Ausweise, Bst. j
+(besonderes Feld)
+
+A
+
+Ausweiszustand
 
 E
 
@@ -1864,49 +2404,16 @@ A
 
 A
 
-E
-
 A
 
-A
-
-A
-
-II. Zusatzdaten
-in Datenbank
-
-18
-
-E
+Asf St
 
 143.11
 
 Ausweisverordnung
 
-EDA Int PPS
-
-EDA Ext PPS
-
-GWK
-
-Kant. AsB
-
-Kant. PPS
-
-Pol St ID-Abkl
-
-Pol St Verlust
-
-Schutzmassnahmen für
 E
-Minderjährige / Entmündigte,
-Bst. g
-
 A
-
-E
-
-E
 
 A
 
@@ -1918,131 +2425,88 @@ E
 
 A
 
-A
-
-A
-
-Unterschrift/en der gesetzlichen Vertretung bei Ausweisen für Minderjährige, Bst. h
-
-E
-
-A
-
-E
-
-E
-
 E
 
 E
 
 A
-
-E
-
-E
-
-A
-
-A
-
-Verlust und Widerruf
-des Bürgerrechts, Bst. i
-
-E
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-
-E
-
-Besonderheiten diplomatische A
-und konsularische Ausweise,
-Bst. j (besonderes Feld)
-
-Asf St
-
-EDA Int AsB
-
-Dritte
-
-EDA Ext AsB
-
-Kantone
-
-BAP Pol
-
-Bund
-
-BAP Aw
-
-Datenfeldname
-
-K
 
 Abkürzungen:
-BAP Aw:
-BAP Pol:
-EDA Int AsB:
-EDA Int PPS:
-EDA Ext AsB:
-EDA Ext PPS:
-GWK:
-Kant. AsB:
-Kant. PPS:
-Pol St ID-Abkl:
-Pol St Verlust:
-Asf St:
+Fedpol Aw:
 
 Bundesamt für Polizei, Sektion Ausweisschriften
 (zuständige Stelle des Bundes, Art. 12 Abs. 1 Bst. a AwG)
+
+Fedpol Pol:
+
 Bundesamt für Polizei als zuständige Polizeistelle des Bundes
 (Art. 12 Abs. 2 Bst. e AwG)
-EDA interne ausstellende Behörde für Diplomatenund Dienstpässe
-EDA interne ausstellende Behörde für prov. Diplomatenund Dienstpässe
-EDA externe ausstellende Behörde für ord. Pässe im Ausland
-EDA externe ausstellende Behörde für prov. Pässe im Ausland
-Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
-kantonale ausstellende Behörden für ord. Pässe
-(Art. 12 Abs. 1 Bst. b AwG)
-kantonale ausstellende Behörde für provisorische Pässe
-von den Kantonen bezeichnete Polizeistellen
-zur Identitätsabklärung
-von den Kantonen bezeichnete Polizeistellen zur Aufnahme
-von Verlustmeldungen
-ausfertigende Stelle für ordentliche Ausweise
-(Art. 12 Abs. 1 Bst. c AwG)
 
-19
+EDA Ext AsB:
+
+EDA-externe ausstellende Behörde für Ausweise, provisorische
+Pässe und biometrische Pässe (Art. 12 Abs. 1 Bst. b AwG) =
+Auslandsvertretung, inkl. Biometrieerfassungszentrum und
+Biometriekontrollstelle gemäss Artikel 56 VAwG
+
+EDA Int AsB:
+
+EDA-interne ausstellende Behörde für Diplomaten- und Dienstpässe und provisorische Pässe (Art. 12 Abs. 1 Bst. b AwG)
+
+GWK:
+
+Grenzwachtkorps (Art. 12 Abs. 2 Bst. c AwG)
+25
 
 143.11
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang 2
+Kant. AsB:
+
+kantonale ausstellende Behörden (Art. 12 Abs. 1 Bst. b AwG),
+inkl. Biometrieerfassungszentren
+
+Kant. PPS:
+
+kantonale ausstellende Behörde für provisorische Pässe
+(Art. 12 Abs. 1 Bst. b AwG)
+
+Pol St ID-Abkl:
+
+von den Kantonen bezeichnete Polizeistellen
+zur Identitätsabklärung (Art. 12 Abs. 2 Bst. d AwG)
+
+Pol St Verlust:
+
+von den Kantonen bezeichnete Polizeistellen zur Aufnahme
+von Verlustmeldungen (Art. 12 Abs. 2 Bst. d AwG)
+
+Asf St:
+
+Ausfertigungsstelle für ordentliche Ausweise
+(Art. 12 Abs. 1 Bst. c AwG) und biometrische Pässe
+
+26
+
+143.11
+
+Ausweisverordnung
+
+Anhang 251
 (Art. 47)
 
 Gebühren für Ausweise (Art. 45)
 
-Kinder
-Erwachsene
+Kinder*
+Erwachsene*
 
 IDK
 
 Pass
+
+biometrischer Pass
+
 Fr.
 
 Pass + IDK
@@ -2053,19 +2517,31 @@ prov. Pass
 
 Fr.
 
-30.00
-65.00
-
-55.00
-120.00
-
-63.00
-128.00
-
-100.00
-100.00
+Fr.
 
 Fr.
+
+30.–
+65.–
+
+55.–
+120.–
+
+63.–
+128.–
+
+100.–**
+100.–**
+
+180.–***
+250.–***
+
+*
+
+Biometrischer Pass: Kinder = Personen, die das 3. Lebensjahr noch nicht vollendet haben;
+Erwachsene = Personen, die das 3. Lebensjahr vollendet haben.
+** Ein Teil des Betrages ist an die zuständige Stelle zu entrichten (Art. 50 Abs. 2).
+*** 50 Franken sind an das Biometrieerfassungszentrum zu entrichten (Art. 50 Abs. 1bis).
 
 Gebühren für weitere Dienstleistungen (Art. 46)
 obligatorische Zuschläge (gem. Abs. 1)
@@ -2097,9 +2573,10 @@ c.
 25.–
 
 fakultative Zuschläge (gem. Abs. 2)
-a.
 
-20
+51
+
+a.
 
 für besondere Abklärungen im Zusammenhang
 mit der Ausstellung eines ordentlichen Ausweises
@@ -2131,25 +2608,35 @@ von Dokumenten
 nach effektiven
 Kosten
 
+Fassung gemäss Ziff. II der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
+
+27
+
 143.11
 
-Ausweisverordnung
+Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang 3
+Anhang 352
 (Art. 53 Abs. 2)
 
 Gebührenaufteilung zwischen Bund und Kantonen
 Ausweise
 
 Bund
-Anteil Produktion
+
+Kantone oder
+schweizerische
+Auslandsvertretungen
+
+Anteil
+Produktion
 Fr.
 
-Kantone
-Bundesanteil i. e. S.
+Bundesanteil
+i. e. S.
 Fr.
 
-Anteil Kanton
 Fr.
 
 IDK
@@ -2199,10 +2686,29 @@ prov. Pass
 
 70.—
 
-21
+biometrischer Pass
+Kinder
+Erwachsene
 
-143.11
+57.20
+77.50
 
-22
+38.40
+47.50
 
-Bürgerrecht. Niederlassung. Aufenthalt
+34.40
+75.—
+
+52
+
+28
+
+Biometrieerfassungszentren
+Anteil Zentrum
+Fr.
+
+50.—
+50.—
+
+Fassung gemäss Ziff. II der V vom 17. März 2006, in Kraft seit 4. Sept. 2006
+(AS 2006 2611).
