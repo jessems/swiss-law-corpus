@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "161.31"
 title: "Règlement d'exécution de la loi sur l'assistance judiciaire et administrative"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56934/fr"
+version: "2006-09-04"
+source: "https://www.lexfind.ch/tolv/56936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10779"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'assistance judiciaire et administrative
 (RELAJA)
 
 Etat au
-24 mai 2006
+4 septembre 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'assistance judiciaire et administrative (LAJA), du 2 février 19991);
@@ -65,6 +65,7 @@ Le service de la justice est l'organe d'exécution du département.
 
 Il accomplit les tâches qui lui sont confiées en collaboration avec l'office du
 contentieux général.
+
 b) communcations Art. 3
 
 Sont communiqués d'office au département:
@@ -134,19 +135,15 @@ Elle est limitée à l'activité nécessaire à la défense des intérêts confi
 
 b) tarif horaire
 
-Art. 9 L'indemnité versée à l'avocat d'office est en principe calculée selon le
+Art. 93) L'indemnité versée à l'avocat d'office est en principe calculée selon le
 tarif horaire suivant:
-a) pour l'activité d'un avocat indépendant ..................................
-b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ..
-c) pour l'activité d'un avocat-stagiaire ........................................
+a) pour l'activité d'un avocat indépendant ....................................... Fr.
+b) pour l'activité d'un collaborateur titulaire du brevet d'avocat ....... Fr.
+c) pour l'activité d'un avocat-stagiaire ............................................. Fr.
 
-Fr.
-Fr.
-Fr.
-
-135.–
-100.–
-60.–
+170.–
+125.–
+75.–
 
 taxe sur la valeur ajoutée (TVA) non comprise.
 c) frais de
@@ -166,12 +163,14 @@ les besoins de la cause.
 Abrogation
 
 Art. 12 L'arrêté d'exécution de la loi sur
-administrative, du 9 juillet 19803), est abrogé.
+administrative, du 9 juillet 19804), est abrogé.
 
 3)
+4)
 
 2
 
+Teneur selon A du 4 septembre 2006 (FO 2006 N° 68)
 RLN VII 736
 
 l'assistance
