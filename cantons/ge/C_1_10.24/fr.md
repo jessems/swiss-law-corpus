@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l'enseignement secondaire"
 lang: "fr"
-version: "2005-04-02"
-source: "https://www.lexfind.ch/tolv/172707/fr"
+version: "2006-09-07"
+source: "https://www.lexfind.ch/tolv/172708/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ c) planification des constructions scolaires, avec l'appui du service technique 
 d) établissement des normes budgétaires et d'équipement des écoles, avec l'appui des services spécialisés du département;
 e) programmes et méthodes.
 2 Le directeur général prend à cet effet toutes les mesures nécessaires, en liaison avec les directions d'écoles. Ils procède avec ces dernières à des études diverses, auxquelles il
-associe les représentants du corps enseignant - notamment ceux des associations professionnelles - chaque fois que celui-ci est concerné. Des commissions inter-écoles peuvent
+associe les représentants du corps enseignant – notamment ceux des associations professionnelles – chaque fois que celui-ci est concerné. Des commissions inter-écoles peuvent
 également être associées aux études de coordination.
 Art. 4 Conférence des directeurs
 1 Les directeurs des écoles secondaires sont réunis régulièrement en conférences générales ou sectorielles présidées par le directeur général ou son représentant.
@@ -151,7 +151,7 @@ directeurs;
 b) par des réunions de parents par classe;
 c) par des réunions de parents dans le cadre d'une école ou d'une section;
 d) par une information écrite.
-4 Il incombe à l'école de communiquer aux parents - et, dans les écoles professionnelles, aux employeurs et aux commissaires d'apprentissage - régulièrement et dans des délais les
+4 Il incombe à l'école de communiquer aux parents – et, dans les écoles professionnelles, aux employeurs et aux commissaires d'apprentissage – régulièrement et dans des délais les
 plus brefs possibles, favorisant la recherche de solutions satisfaisantes, les informations concernant les résultats du travail, la conduite et la fréquentation des cours.
 5 Le département, par l'intermédiaire des directions d'écoles et des maîtres, encourage la création d'associations de parents et favorise leur activité, notamment en leur prêtant son
 appui technique et en mettant à leur disposition des locaux scolaires et des listes d'élèves.
@@ -168,9 +168,9 @@ Chapitre II Enseignement secondaire postobligatoire ou enseignement secondaire I
 subséquentes
 Cursus de l'élève et de l'apprenti
 Section 1 Admission
-Art. 13(4) Généralités
+Art. 13(8) Généralités
 Sous réserve des dispositions réglementaires spécifiques à la filière de formation et selon les modalités précisées à l'article 16 du présent règlement, les conditions d'admission au 10 e
-degré sont fixées à titre transitoire pour les années scolaires 2003-2004 et 2004-2005 par des directives internes établies par les directions générales du cycle d'orientation et de
+degré sont fixées à titre transitoire pour les années scolaires 2006-2007 et 2007-2008 par des directives internes établies par les directions générales du cycle d'orientation et de
 l'enseignement secondaire postobligatoire et approuvées par le conseiller ou la conseillère d'Etat responsable du département de l'instruction publique.
 Art. 14 Mobilité des élèves
 Les directions, le personnel et l'ensemble des collaborateurs de l'Etat et des établissements publics intervenant auprès des écoles facilitent la mobilité des élèves au sein d'une même
@@ -187,16 +187,18 @@ Réserves
 
 2 Demeurent réservées les dispositions concernant :
 a) les apprentis au bénéfice d'un contrat d'apprentissage dans une entreprise qui ont l'obligation de fréquenter l'enseignement professionnel obligatoire;
-b) la convention entre la République et canton de Genève et le canton de Vaud relative à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur le territoire
-de l'autre canton;
+b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l'admission dans leurs écoles publiques respectives d'élèves domiciliés sur
+le territoire de l'autre canton;(8)
 c) les élèves dont l'un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente
 
 dans le canton;
 d) les personnes qui remplissent les conditions particulières d'admission dans une filière professionnelle ou spécifique pour adultes.
 Exception
 
-3 A titre exceptionnel, un élève non domicilié dans le canton peut être admis dans une école pour des motifs impérieux et avec l'accord préalable de la direction générale de
-l'enseignement secondaire postobligatoire.
+3 Les élèves ne remplissant pas les conditions des alinéas 1 et 2 du présent article peuvent être admis dans l'enseignement secondaire postobligatoire dans la limite des places
+disponibles et pour autant qu'ils s'acquittent du coût de leur formation prévu par les conventions.(8)
+4 A titre exceptionnel, un élève non domicilié dans le canton peut être admis dans une école pour des motifs impérieux et avec l'accord préalable de la direction générale de
+l'enseignement secondaire postobligatoire.(8)
 Art. 16(4) Modalités d'admission des élèves du cycle d'orientation au 10 e degré
 1 Afin de faciliter l'intégration des élèves dans une filière du postobligatoire, une commission d'admission, formée de représentants des directions du cycle d'orientation et des écoles de
 l'enseignement secondaire postobligatoire, examine la situation des élèves du cycle d'orientation qui, au moment des inscriptions du printemps, ne sont pas admissibles au 10e degré
@@ -206,10 +208,6 @@ dans une filière de leur choix.
 3 Durant la période qui s'étend des pré-inscriptions aux confirmations d'inscription, les élèves sont invités à réajuster leur projet pour le 10 e degré en fonction de l'évolution de leurs
 résultats scolaires, en concertation avec les écoles concernées.
 4 Lors des confirmations des inscriptions en fin d'année scolaire, ces élèves s'inscrivent dans les filières pour lesquelles ils ont atteint les normes d'admission.
-5 Dans des cas exceptionnels, les directions des écoles de l'enseignement secondaire postobligatoire peuvent prendre en compte une demande d'admission motivée, présentée par
-une directrice ou un directeur du cycle d'orientation, pour des élèves qui ne remplissent pas toutes les conditions exigées pour la filière envisagée par l'élève et ses parents.
-6 La direction générale de l'enseignement secondaire postobligatoire est l'autorité de recours contre un refus d'admission, conformément à l'article 29, alinéa 1, lettre b, du présent
-règlement.
 Art. 17 Admission au 10 e degré des élèves qui ne sont pas issus de l'école publique
 1 Les élèves qui ne sont pas issus d'une école publique suisse, ou ceux qui proviennent d'autres filières que celles mentionnées dans les conditions d'admission de l'école ou de la
 formation, sont astreints à des examens d'admission.
@@ -235,7 +233,7 @@ Art. 19 Evaluation
 1 = nul (annulé)
 Les notes égales ou supérieures à 4,0 sont suffisantes et celles inférieures à 4,0 sont insuffisantes. La note 1 est attribuée au travail non rendu, rendu en dehors des délais, non exécuté
 ou annulé sauf exception pour motif reconnu valable par la direction de l'établissement. L'absence à une épreuve ou à un examen sans motif reconnu valable entraîne la note 1.
-3 La fraction ½ peut être employée.
+3 La fraction ½ peut être employée à partir de 1,5. (8)
 4 Les notes moyennes peuvent être établies à une décimale. Une précision supérieure n'est pas autorisée.
 5 L'appréciation d'un travail tient compte des éléments positifs.
 6 L'appréciation générale de l'activité scolaire des élèves tient compte d'éléments tels que l'état de santé, la langue maternelle ou d'autres situations particulières.
@@ -253,23 +251,32 @@ Promotion par dérogation
 
 2 La direction d'un établissement, sur proposition de la conférence des maîtres ou maîtresses ou des maîtres ou maîtresses de la classe ou du groupe ou, dans des cas exceptionnels,
 de sa propre initiative, peut accorder la promotion à des élèves qui, sans satisfaire complètement aux conditions de promotion, semblent présenter les aptitudes nécessaires pour suivre
-l'enseignement du degré suivant avec succès; il sera tenu compte notamment des progrès accomplis au cours de l'année.
-3 En principe, un élève ne peut bénéficier de cette mesure deux années consécutives.
-Art. 22 Répétition d'une année
+l'enseignement du degré suivant avec succès; il est tenu compte des progrès accomplis, de la fréquentation régulière des cours et du comportement adopté par l'élève durant
+l'année. (8)
+3 Un élève ne peut bénéficier de cette mesure deux années consécutives. (8)
+Art. 22(8) Répétition d'une année
 1 L'orientation des élèves constitue une part importante de la mission de l'école; dans cette optique, la direction d'un établissement, sur proposition de la conférence des maîtres ou
-maîtresses de la classe ou du groupe ou, dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à répéter l'année. Il sera tenu compte en particulier des
-circonstances qui ont entraîné l'échec, de la motivation de l'élève et des aptitudes pressenties à suivre la filière choisie. Est réservée l'application de l'article 27, alinéa l.
-2 En principe, un élève ne peut bénéficier de cette mesure deux années consécutives.
+maîtresses de la classe ou du groupe ou, dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à répéter l'année. Il est tenu compte des circonstances
+qui ont entraîné l'échec, de la fréquentation régulière des cours et du comportement adopté par l'élève durant l'année. Est réservée l'application de l'article 27, alinéa l.
+2 Un élève ne peut bénéficier de cette mesure ni deux années consécutives ni deux degrés consécutifs.
 Art. 23 Essai
-1 Un élève peut bénéficier d'un essai pour une période scolaire lors d'une admission par dérogation dans une école, lors d'une promotion au degré supérieur ou lors d'un redoublement.
+1 Sous réserve des dispositions spécifiques des règlements des filières, un élève peut bénéficier d'un essai pour une période scolaire lors d'une admission par dérogation dans une
+école, lors d'une promotion au degré supérieur ou lors d'un redoublement. (8)
 2 La situation de l'élève au bénéfice d'un essai est examinée par la direction de l'école et les maîtres qui enseignent à cet élève à la fin de la période. En cas d'échec, la direction peut
 imposer une réorientation de l'élève.
+Art. 23A(8) Transfert
+1 Sous réserve des places disponibles, un transfert d'une filière à l'autre est possible.
+2 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
+3 Les conditions de transfert sont réglées par des dispositions internes publiées chaque année par la direction générale de l'enseignement secondaire postobligatoire.
+4 Un transfert qui implique le triplement d'un degré scolaire n'est pas possible, sous réserve des dispositions de la loi fédérale sur la formation professionnelle pour les formations
+duales.
 Art. 24 Elèves quittant l'école
 1 L'école offre aide et conseil à l'élève qui interrompt ses études et quitte l'école dans sa recherche d'une nouvelle intégration scolaire ou professionnelle en collaboration avec les
 services compétents.
-2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22.
+2 L'année scolaire de l'élève qui a quitté l'école avant le 30 septembre n'est pas prise en considération dans l'application de l'article 22. (8)
 
 Section 4 Obtention du certificat ou diplôme final
+
 Art. 25 Candidat ou candidate aux examens finals
 1 Sont admis aux examens finals les élèves qui ont suivi régulièrement les cours pendant toute la dernière année.
 2 Les élèves qui ne sont pas admis aux examens finals sont astreints à refaire l'année terminale avec toutes ses exigences. (6)
@@ -366,10 +373,11 @@ b) les élèves genevois quel que soit le domicile de leurs parents ou de leur r
 c) les apprentis en entreprise qui suivent la formation professionnelle selon la loi fédérale sur la formation professionnelle;
 d) les élèves de l'enseignement secondaire postobligatoire et les apprentis en école à plein temps qui remplissent les conditions de l'article 10 de la loi sur l'encouragement aux
 études;
-
 e) les élèves de l'enseignement secondaire postobligatoire et les apprentis en école à plein temps, dont le répondant ou son conjoint bénéficie de l'immunité fiscale en matière
 internationale, pour autant que l'administration fiscale genevoise perçoive un impôt sur la part des revenus du couple qui provient d'un activité rémunérée imposable, exercée de
-manière permanente dans le canton.
+manière permanente dans le canton;
+f) les élèves, étudiants et apprentis dont les parents sont domiciliés dans un autre canton suisse dont le canton de résidence paie un écolage en vertu des accords
+intercantonaux.(8)
 2 Les élèves de l'enseignement secondaire postobligatoire et les apprentis en école à plein temps domiciliés dans le canton et qui ne remplissent pas les conditions de l'article 10 de la
 loi sur l'encouragement aux études paient une taxe semestrielle de 500 F.
 3 Lorsqu'un élève non domicilié dans le canton est admis exceptionnellement au cycle d'orientation, bien qu'il ne soit ni genevois, ni frontalier, ni régi par la convention entre le canton
@@ -441,6 +449,7 @@ qui précise les conditions d'admission, d'évaluation du travail, de promotion 
 a) maturité gymnasiale;
 b) maturité professionnelle, sous réserve de l'alinéa 2 du présent article;
 c) maturité technique;
+
 d) culture générale menant au diplôme de culture générale;
 e) études commerciales menant au diplôme de commerce.
 2 Pour les formations d'horticulteur complet et de fleuriste, dispensées par le centre de Lullier, qui mènent chacune à un diplôme professionnel équivalant à un certificat fédéral de
@@ -451,7 +460,6 @@ Art. 49 Formations subséquentes, règlements d'études
 la direction générale.
 2 Le règlement d'études précise au minimum les conditions d'admission, les conditions d'évaluation des travaux et examens, les conditions relatives à la promotion et celles relatives à
 l'obtention du diplôme.
-
 3 Les règlements d'études sont préalablement approuvés par le conseiller ou la conseillère d'Etat chargé du département.
 4 Ils ne peuvent être modifiés que si l'évolution de la formation l'exige. Dans ce cas, les modifications doivent être portées à la connaissance des élèves au plus tard au début de
 l'année scolaire au cours de laquelle intervient le changement.
@@ -472,15 +480,17 @@ Intitulé
 
 C 1 10.24
 
-R de l’enseignement secondaire
-
-Date d'adoption
-
-Entrée en vigueur
+R de l'enseignement secondaire
 
 14.10.1998
 
+Date d'adoption
+
 22.10.1998
+
+Entrée en vigueur
+
+25/2)
 
 17.05.2000
 19.09.2001
@@ -497,8 +507,10 @@ Entrée en vigueur
 02.04.2005
 
 23.03.2005
+30.08.2006
 
 02.04.2005
+07.09.2006
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -509,6 +521,9 @@ Modifications :
 6. a. : 25/2 (d. : 25/3
 7. n.t. : 1/6, 2/1, 5/6
 
-25/2)
+8. n. : (d. : 15/3
+15/4) 15/3; 23A, 35/1f;
+n.t. : 13, 15/2b, 19/3, 21/2-3, 22, 23/1, 24/2;
+a. :16/5-6
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
