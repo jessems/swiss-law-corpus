@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l'Etat de Genève"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/178457/fr"
+version: "2006-09-07"
+source: "https://www.lexfind.ch/tolv/178459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -68,6 +68,9 @@ charges en diminution régulière chaque année.(14)
 de fonctionnement en cours d'élaboration (année N+1) doit inclure l'amortissement du découvert du bilan correspondant à la différence entre l'excédent de charges observé lors des
 comptes de l'exercice N-1 et la limite prévue à l'alinéa 2. Par ailleurs, le Conseil d'Etat doit soumettre simultanément au Grand Conseil un plan financier démontrant le retour à l'équilibre
 dans un délai de quatre ans au maximum tel que prévu à l'alinéa 3.(14)
+5 Si le compte de fonctionnement relatif aux opérations courantes de l'Etat de Genève n'est pas équilibré au bout d'une période maximale de quatre ans, des modifications de rang
+législatif sont soumises au vote du Conseil général. Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation
+d'impôts d'effet équivalent. Le Conseil général doit faire un choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(14)
 Art. 8 Non-affectation des impôts
 Les impôts ne peuvent pas en règle générale être attribués à la couverture d'un type particulier de tâches.
 Art. 9 Paiement par l'utilisateur
@@ -86,10 +89,10 @@ IFRS.
 3 Le respect des normes IPSAS ou IFRS doit garantir la transparence à travers une information immédiatement compréhensible et complète et fournir une présentation fidèle de la
 situation financière, afin de faciliter la prise de décision.
 4 Les caractéristiques qualitatives de la planification financière, du budget et des comptes, tenus conformément aux normes IPSAS ou IFRS, sont notamment l'intelligibilité, la
+
 pertinence, la comparabilité et la fiabilité qui se basent sur les principes de l'image fidèle, de la prééminence de la substance sur la forme, de la neutralité, de la prudence et de
 l'exhaustivité.
 5 Pour le surplus, les principes de l'annualité, de l'antériorité du vote, de la publicité, des spécialités qualitatives, quantitatives et temporelles et de l'échéance sont applicables.
-
 Art. 12 Annualité
 Le budget et les comptes sont établis pour l'année civile.
 Art. 13 Antériorité
@@ -163,6 +166,7 @@ les normes IPSAS ou IFRS.(13)
 contrôle.
 Art. 33(13)
 Art. 34 Remboursement des dettes
+
 1 Dans la mesure où la situation financière et la conjoncture le permettent, des réserves doivent être constituées.
 2 La trésorerie qu'elles dégagent doit être utilisée au remboursement de la dette.
 
@@ -238,11 +242,11 @@ nouvelles dépenses ne puissent être engagées.
 Art. 50 Crédit cadre
 1 Un crédit cadre est une dotation budgétaire générale pour un ou plusieurs exercices, en vue de fournir une ou plusieurs prestations publiques, dans le cadre d'un acte d'engagement
 pluriannuel.
+
 2 Un crédit cadre peut varier selon l'évolution de la production des quatre impôts de base :
 a) impôt sur le revenu de la personne physique;
 b) impôt sur la fortune de la personne physique;
 c) impôt sur le bénéfice des personnes morales;
-
 d) impôt sur le capital des personnes morales.
 
 Section 3 Le budget d'investissement
@@ -325,10 +329,10 @@ Lors du bouclement des comptes, il convient de présenter les soldes suivants :
 a) compte de fonctionnement : excédent de revenus ou de charges;
 b) compte d'investissement :
 1° accroissement ou diminution de l'investissement net,
+
 2° besoin ou excédent de financement,
 3° variation de la fortune nette ou du découvert.
 Art. 60 Délai
-
 1 Les comptes, accompagnés du rapport de gestion, sont présentés par les départements au Conseil d'Etat au plus tard le 31 mars de l'année suivante.
 2 Le Conseil d'Etat transmet ces documents au Grand Conseil au plus tard le 30 avril.
 
@@ -410,11 +414,11 @@ générale de l'Etat.
 Art. 71 Département des finances (1)
 Le département des finances (1) est compétent pour :
 a) la préparation des directives relatives à la gestion économique financière comptable, ainsi qu'à l'utilisation des crédits;
+
 b) la réunion des informations relatives à l'élaboration du plan financier global et pluriannuel, du budget, des crédits supplémentaires, complémentaires et extraordinaires ainsi que
 des comptes;
 c) la rédaction d'avis au Conseil d'Etat sur les affaires ayant une incidence financière;
 d) l'organisation de la comptabilité de l'Etat, les opérations de comptabilité et de trésorerie générale.
-
 e) l'instauration d'un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d'édicter des normes et des procédures de contrôle
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l'Etat, conformément à l'article 2, alinéa 2, de la loi sur la surveillance de la
 gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.(12)
@@ -438,7 +442,7 @@ Intitulé
 
 D 1 05
 
-L sur la gestion administrative et financière de l'Etat de Genève
+L sur la gestion administrative et financière de l’Etat de Genève
 
 Date d'adoption
 
@@ -481,9 +485,9 @@ Entrée en vigueur
 04.08.2005
 
 16.09.2005
-15.12.2005
 
 22.11.2005
+07.09.2006
 01.01.2006
 
 Modifications :
@@ -505,6 +509,8 @@ n.t. : 1/2, 32/1-2, titre VI
 23/2-3) 23/1;
 n.t. : 1, 1A, 11, 32/1-2, 43/1, 58, 66/1, 67A, 72;
 a. : 15-19, 33
-14. n.t. : 7/1-4
-15. n. : 35/3;
-n.t. : 35/2, 36, 37, 39, 40, 41, 42
+14. n.t. : 7/1-4;
+n.t. : 7/5
+15. n. : 35/3; n.t. : 35/2, 36, 37, 39, 40, 41, 42
+
+15.12.2005
