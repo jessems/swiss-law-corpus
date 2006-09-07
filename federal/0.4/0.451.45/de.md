@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2005-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20050304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20050304-de-pdf-a.pdf"
+version: "2006-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20060908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20060908-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19751
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1976
 In Kraft getreten für die Schweiz am 16. Mai 1976
 
-(Stand am 29. März 2005)
+(Stand am 31. Oktober 2006)
 
 Die Vertragsparteien,
 in der Erkenntnis der wechselseitigen Abhängigkeit des Menschen und seiner Umwelt;
@@ -354,7 +354,7 @@ Schweiz seit 1. Okt. 1986 (SR 0.451.451).
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 4. März 2005
+Geltungsbereich am 8. September 200613
 Vertragsstaaten
 
 Ratifikation
@@ -366,6 +366,7 @@ Ratifikationsvorbehalt
 
 Albanien
 Algerien
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
@@ -373,6 +374,7 @@ Aserbaidschan
 Australien
 Bahrain
 Bangladesch
+Barbados
 Belarus
 Belgien
 Belize
@@ -395,18 +397,14 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Fidschi
 Finnland
 Gabun
 Gambia
-Ghana
-Griechenland
-Guatemala
-Guinea
-Honduras
-Indien
 
 31. Oktober
 4. November
+2. Juni
 2. Juni
 4. Mai
 6. Juli
@@ -414,6 +412,7 @@ Indien
 8. Mai
 27. Oktober
 21. Mai
+12. Dezember
 10. September
 4. März
 22. April
@@ -436,22 +435,20 @@ Indien
 7. September
 22. Januar
 29. März
+11. April
 28. Mai
 30. Dezember
 16. September
-22. Februar
-21. August
-26. Juni
-18. November
-23. Juni
-1. Oktober
+
+13
 
 8
 
-In-Kraft-Treten
+Inkrafttreten
 
 1995 B
 1983 B
+2005 B
 2003 B
 1992
 1993 B
@@ -459,6 +456,7 @@ In-Kraft-Treten
 1974 U
 1997 B
 1992 B
+2005 B
 1999 N
 1986
 1998 B
@@ -481,18 +479,14 @@ In-Kraft-Treten
 1990 B
 1999
 1994
+2006 B
 1974
 1986 U
 1996
-1988 B
-1975 B
-1990 B
-1992 B
-1993 B
-1981 B
 
 29. Februar
 4. März
+2. Oktober
 2. Oktober
 4. September
 6. November
@@ -500,6 +494,7 @@ In-Kraft-Treten
 21. Dezember
 27. Februar
 21. September
+12. April
 21. Dezember
 4. Juli
 22. August
@@ -522,18 +517,17 @@ In-Kraft-Treten
 7. Januar
 22. Mai
 29. Juli
+11. August
 21. Dezember
 30. April
 16. Januar
-22. Juni
-21. Dezember
-26. Oktober
-18. März
-23. Oktober
-1. Februar
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 1996
 1984
+2005
 2003
 1992
 1993
@@ -541,6 +535,7 @@ In-Kraft-Treten
 1975
 1998
 1992
+2006
 1991
 1986
 1998
@@ -563,15 +558,10 @@ In-Kraft-Treten
 1991
 1999
 1994
+2006
 1975
 1987
 1997
-1988
-1975
-1990
-1993
-1993
-1982
 
 0.451.45
 
@@ -586,6 +576,12 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Ghana
+Griechenland
+Guatemala
+Guinea
+Honduras
+Indien
 Indonesien
 Iran
 Irland
@@ -596,7 +592,9 @@ Jamaika
 Japan
 Jordanien
 Kambodscha
+Kamerun
 Kanada
+Kap Verde
 Kenia
 Kolumbien
 Komoren
@@ -620,15 +618,13 @@ Marokko
 Marshallinseln
 Mauretanien
 Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco
-Mongolei
-Mosambik
-Myanmar
-Namibia
 
+22. Februar
+21. August
+26. Juni
+18. November
+23. Juni
+1. Oktober
 8. April
 23. Juni
 15. November
@@ -639,7 +635,9 @@ Namibia
 17. Juni
 10. Januar
 23. Juni
+20. März
 15. Januar
+18. Juli
 5. Juni
 18. Juni
 9. Februar
@@ -663,17 +661,15 @@ Namibia
 13. Juli
 22. Oktober
 30. Mai
-4. April
-4. Juli
-20. Juni
-20. August
-8. Dezember
-3. August
-17. November
-23. August
 
-In-Kraft-Treten
+Inkrafttreten
 
+1988 B
+1975 B
+1990 B
+1992 B
+1993 B
+1981 B
 1992 B
 1975
 1984
@@ -684,7 +680,9 @@ In-Kraft-Treten
 1980 B
 1977 B
 1999 B
+2006 B
 1981 B
+2005 B
 1990 B
 1998 B
 1995 B
@@ -708,15 +706,13 @@ In-Kraft-Treten
 2004 B
 1982 B
 2001
-1995 N
-1986 B
-2000 B
-1997
-1997 B
-2004 B
-2004 B
-1995 B
 
+22. Juni
+21. Dezember
+26. Oktober
+18. März
+23. Oktober
+1. Februar
 8. August
 21. Dezember
 15. März
@@ -727,7 +723,9 @@ In-Kraft-Treten
 17. Oktober
 10. Mai
 23. Oktober
+20. Juli
 15. Mai
+18. November
 5. Oktober
 18. Oktober
 9. Juni
@@ -751,15 +749,13 @@ In-Kraft-Treten
 13. November
 22. Februar
 30. September
-17. September
-4. November
-20. Oktober
-20. Dezember
-8. April
-3. Dezember
-17. März
-23. Dezember
 
+1988
+1975
+1990
+1993
+1993
+1982
 1992
 1975
 1985
@@ -770,7 +766,9 @@ In-Kraft-Treten
 1980
 1977
 1999
+2006
 1981
+2005
 1990
 1998
 1995
@@ -794,14 +792,6 @@ In-Kraft-Treten
 2004
 1983
 2001
-1991
-1986
-2000
-1997
-1998
-2004
-2005
-1995
 9
 
 0.451.45
@@ -817,6 +807,14 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Mongolei
+Mosambik
+Myanmar
+Namibia
 Nepal
 Neuseeland
 Nicaragua
@@ -836,6 +834,7 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
 Russland
 St. Lucia
@@ -844,22 +843,21 @@ Samoa
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Sierra Leone
 Slowakei
 Slowenien
 Spanien
 Sri Lanka
-Südafrika
-Suriname
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
 
+4. April
+4. Juli
+20. Juni
+20. August
+8. Dezember
+3. August
+17. November
+23. August
 17. Dezember
 13. August
 30. Juli
@@ -879,6 +877,7 @@ Tschad
 8. Juli
 22. November
 24. November
+1. Dezember
 21. Mai
 11. Oktober
 19. Februar
@@ -893,20 +892,19 @@ Tschad
 5. November
 4. Mai
 15. Juni
-12. März
-22. Juli
-5. März
-18. Juli
-13. April
-13. Mai
-4. Juli
-21. Dezember
-13. Juni
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
+1995 N
+1986 B
+2000 B
+1997
+1997 B
+2004 B
+2004 B
+1995 B
 1987 B
 1976 U
 1997 B
@@ -926,6 +924,7 @@ In-Kraft-Treten
 1994 B
 1977 B
 1980
+2005 B
 1991 B
 1976
 2002 B
@@ -940,16 +939,15 @@ In-Kraft-Treten
 1992 N
 1982 B
 1990 B
-1975 U
-1985 B
-1998 B
-2001 B
-2000 B
-1998 U
-1995 B
-1992 B
-1990 B
 
+17. September
+4. November
+20. Oktober
+20. Dezember
+8. April
+3. Dezember
+17. März
+23. Dezember
 17. April
 13. Dezember
 30. November
@@ -969,6 +967,7 @@ In-Kraft-Treten
 8. November
 22. März
 24. März
+1. April
 21. September
 11. Februar
 19. Juni
@@ -983,16 +982,15 @@ In-Kraft-Treten
 25. Juni
 4. September
 15. Oktober
-21. Dezember
-22. November
-5. Juli
-18. November
-13. August
-13. September
-4. November
-21. April
-13. Oktober
 
+1991
+1986
+2000
+1997
+1998
+2004
+2005
+1995
 1988
 1976
 1997
@@ -1012,6 +1010,7 @@ In-Kraft-Treten
 1994
 1978
 1981
+2006
 1991
 1977
 2002
@@ -1025,15 +1024,6 @@ In-Kraft-Treten
 1993
 1991
 1982
-1990
-1975
-1985
-1998
-2001
-2000
-1998
-1995
-1993
 1990
 
 0.451.45
@@ -1049,6 +1039,26 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Südafrika
+12. März
+Sudan
+7. Januar
+Suriname
+22. Juli
+Syrien
+5. März
+Tadschikistan
+18. Juli
+Tansania
+13. April
+Thailand
+13. Mai
+Togo
+4. Juli
+Trinidad und Tobago
+21. Dezember
+Tschad
+13. Juni
 Tschechische Republik
 26. März
 Tunesien
@@ -1104,12 +1114,19 @@ Turks- und Caicosinseln
 5. Januar
 Vietnam
 20. September
-Zypern
-11. Juli
-a
 
-In-Kraft-Treten
+Inkrafttreten
 
+1975 U
+2005 B
+1985 B
+1998 B
+2001 B
+2000 B
+1998 U
+1995 B
+1992 B
+1990 B
 1993 N
 1980 B
 1994 B
@@ -1124,6 +1141,16 @@ In-Kraft-Treten
 1976
 1991
 
+21. Dezember
+7. Mai
+22. November
+5. Juli
+18. November
+13. August
+13. September
+4. November
+21. April
+13. Oktober
 1. Januar
 24. März
 13. November
@@ -1138,6 +1165,16 @@ In-Kraft-Treten
 5. Mai
 15. Juni
 
+1975
+2005
+1985
+1998
+2001
+2000
+1998
+1995
+1993
+1990
 1993
 1981
 1994
@@ -1191,27 +1228,51 @@ In-Kraft-Treten
 1976
 1976
 1988 B
-2001 B
 
 5. Mai
 5. Mai
 20. Januar
-11. November
 
 1976
 1976
 1989
+11
+
+0.451.45
+
+Natur- und Heimatschutz
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt
+(U)
+
+Zentralafrikanische Republik
+Zypern
+
+5. Oktober
+11. Juli
+
+a
+
+12
+
+Inkrafttreten
+
+2005 B
+2001 B
+
+5. April
+11. November
+
+2006
 2001
 
 Vom 10. Sept. 1979 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 1. Juli 1997 ist das Übereink. seit dem
 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-
-11
-
-0.451.45
-
-12
-
-Natur- und Heimatschutz
