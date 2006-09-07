@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2005-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20050510/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20050510-de-pdf-a.pdf"
+version: "2006-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20060908/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20060908-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Paris am 3. Dezember 1982
 Von der Schweiz unterzeichnet am 30. Mai 19842
 In Kraft getreten für die Schweiz am 1. Oktober 1986
 
-(Stand am 29. März 2005)
+(Stand am 31. Oktober 2006)
 
 Die Vertragsparteien,
 in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 19713 in Ramsar
@@ -149,7 +149,7 @@ SR 0.120
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 10. März 2005
+Geltungsbereich am 8. September 20066
 Vertragsstaaten
 
 Ratifikation
@@ -161,12 +161,14 @@ Ratifikationsvorbehalt
 
 Ägypten
 Albanien
+Antigua und Barbuda
 Argentinien
 Armenien
 Aserbaidschan
 Australien
 Bahrain
 Bangladesch
+Barbados
 Belgien
 Belize
 Benin
@@ -183,6 +185,7 @@ Deutschland
 Dominikanische Republik
 El Salvador
 Estland
+Fidschi
 Finnland
 Frankreich
 Gambia
@@ -194,20 +197,17 @@ Indien
 Indonesien
 Iran
 Irland
-Island
-Israel
-Italien
-Jamaika
-Japan
 
 9. September
 31. Oktober
+2. Juni
 4. Mai
 6. Juli
 21. Mai
 12. August
 27. Oktober
 21. Mai
+12. Dezember
 28. Oktober
 22. April
 24. Januar
@@ -224,6 +224,7 @@ Japan
 15. Mai
 22. Januar
 29. März
+11. April
 15. Mai
 26. Juli
 16. September
@@ -235,24 +236,23 @@ Japan
 8. April
 29. April
 15. November
-11. Juni
-12. November
-27. Juli
-7. Oktober
-26. Juni
+
+6
 
 4
 
-In-Kraft-Treten
+Inkrafttreten
 
 1988 B
 1995 B
+2005 B
 1992
 1993 B
 2001 B
 1983 B
 1997 B
 1992 B
+2005 B
 1998 B
 1998 B
 2000 B
@@ -269,6 +269,7 @@ In-Kraft-Treten
 2002 B
 1999
 1994
+2006 B
 1984
 1984
 1996
@@ -280,20 +281,17 @@ In-Kraft-Treten
 1992 B
 1986 B
 1984 U
-1986 U
-1996
-1987
-1997 B
-1987 B
 
 9. September
 29. Februar
+2. Oktober
 4. September
 6. November
 21. September
 1. Oktober
 27. Februar
 21. September
+12. April
 28. Oktober
 22. August
 24. Mai
@@ -310,6 +308,7 @@ In-Kraft-Treten
 15. September
 22. Mai
 29. Juli
+11. August
 1. Oktober
 1. Oktober
 16. Januar
@@ -321,20 +320,17 @@ In-Kraft-Treten
 8. August
 1. Oktober
 1. Oktober
-1. Oktober
-12. März
-27. Juli
-7. Februar
-26. Juni
 
 1988
 1996
+2005
 1992
 1993
 2001
 1986
 1998
 1992
+2006
 1998
 1998
 2000
@@ -351,6 +347,7 @@ In-Kraft-Treten
 2002
 1999
 1994
+2006
 1986
 1986
 1997
@@ -362,13 +359,9 @@ In-Kraft-Treten
 1992
 1986
 1986
-1986
-1997
-1987
-1998
-1987
 
-0.451.451
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 Feuchtgebiete als Lebensraum für Wasser- und Watvögel – Protokoll
 
@@ -381,10 +374,15 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
-In-Kraft-Treten
-
+Island
+Israel
+Italien
+Jamaika
+Japan
 Jordanien
+Kamerun
 Kanada
+Kap Verde
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -418,16 +416,16 @@ Aruba
 Niederländische Antillen
 Nigeria
 Norwegen
-Österreich
-Pakistan
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
 
+11. Juni
+12. November
+27. Juli
+7. Oktober
+26. Juni
 15. März
+20. März
 2. Juni
+18. Juli
 18. Juni
 9. Februar
 18. Juni
@@ -458,8 +456,15 @@ Philippinen
 30. Juli
 12. Oktober
 
+1986 U
+1996
+1987
+1997 B
+1987 B
 1984 U
+2006 B
 1983 U
+2005
 1998 B
 1995 B
 1998 B
@@ -493,27 +498,24 @@ Philippinen
 12. Oktober
 2. Oktober
 3. Dezember
-18. Dezember
-13. August
-26. November
-16. März
-7. Juni
-30. März
-8. Juli
 
 1983
 2000 B
 1982 U
-1992
-1985 B
-1990 B
-1993 B
-1995
-1992
-1994 B
+
+0.451.451
+
+Inkrafttreten
 
 1. Oktober
+12. März
+27. Juli
+7. Februar
+26. Juni
 1. Oktober
+20. Juli
+1. Oktober
+18. November
 18. Oktober
 9. Juni
 18. Oktober
@@ -547,16 +549,16 @@ Philippinen
 1. Oktober
 2. Februar
 1. Oktober
-18. Dezember
-1. Oktober
-26. November
-16. Juli
-7. Oktober
-30. März
-8. November
 
 1986
+1997
+1987
+1998
+1987
 1986
+2006
+1986
+2005
 1998
 1995
 1998
@@ -590,20 +592,13 @@ Philippinen
 1986
 2001
 1986
-1992
-1986
-1990
-1993
-1995
-1992
-1994
 5
 
 0.451.451
 
-Vertragsstaaten
-
 Natur- und Heimatschutz
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
@@ -612,94 +607,103 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
 Polen
-8. Februar
 Portugal
-18. Dezember
+Ruanda
 Russland
-11. Februar
 Sambia
-28. August
 Samoa
-6. Oktober
 Schweden
-3. Mai
 Schweiz
-30. Mai
 Senegal
-15. Mai
+Seychellen
 Sierra Leone
-13. Dezember
 Slowakei
-31. März
 Slowenien
-13. April
 Spanien
-27. Mai
 Südafrika
-26. Mai
 Syrien
-5. März
 Tadschikistan
-18. Juli
 Tansania
-13. April
 Thailand
-13. Mai
 Togo
-4. Juli
 Trinidad und Tobago
-21. Dezember
 Tschechische Republik
-26. März
 Tunesien
-15. Mai
 Türkei
-13. Juli
 Ungarn
-28. August
 Usbekistan
-8. Oktober
 Venezuela
-23. November
 Vereinigte Staaten
-18. Dezember
 Vereinigtes Königreich
-19. April
 Akrotiri und Dhekelia
-28. Juni
 Bermudas
-19. April
 Britisches Territorium im
 Indischen Ozean
-8. September
-Falkland-Inseln und abhängige Gebiete (Südgeorgien
-und Südliche SandwichInseln)
-19. April
-Gibraltar
-19. April
-Guernsey
-8. September
-Jersey
-19. April
-Kaimaninseln
-19. April
-Montserrat
-19. April
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 19. April
-6
 
-In-Kraft-Treten
+18. Dezember
+13. August
+26. November
+16. März
+7. Juni
+30. März
+8. Juli
+8. Februar
+18. Dezember
+1. Dezember
+11. Februar
+28. August
+6. Oktober
+3. Mai
+30. Mai
+15. Mai
+22. November
+13. Dezember
+31. März
+13. April
+27. Mai
+26. Mai
+5. März
+18. Juli
+13. April
+13. Mai
+4. Juli
+21. Dezember
+26. März
+15. Mai
+13. Juli
+28. August
+8. Oktober
+23. November
+18. Dezember
+19. April
+28. Juni
+19. April
 
+1992
+1985 B
+1990 B
+1993 B
+1995
+1992
+1994 B
 1984 B
 1984 B
+2005 B
 1992 B
 1991 B
 2004 B
 1984 U
 1984 U
 1985
+2004 B
 1999 B
 1993 N
 2004 B
@@ -722,14 +726,23 @@ In-Kraft-Treten
 2002 B
 1984
 
+18. Dezember
+1. Oktober
+26. November
+16. Juli
+7. Oktober
+30. März
+8. November
 1. Oktober
 1. Oktober
+1. April
 11. Februar
 28. Dezember
 6. Februar
 1. Oktober
 1. Oktober
 1. Oktober
+22. März
 13. April
 1. Januar
 13. August
@@ -752,14 +765,23 @@ In-Kraft-Treten
 28. Oktober
 1. Oktober
 
+1992
+1986
+1990
+1993
+1995
+1992
+1994
 1986
 1986
+2006
 1992
 1991
 2005
 1986
 1986
 1986
+2005
 2000
 1993
 2004
@@ -782,38 +804,17 @@ In-Kraft-Treten
 2002
 1986
 
+8. September
+
 1998
 
 8. Januar
 
 1999
 
-1984
-1984
-1998
-1984
-1984
-1984
+6
 
-1. Oktober
-1. Oktober
-8. Januar
-1. Oktober
-1. Oktober
-1. Oktober
-
-1986
-1986
-1999
-1986
-1986
-1986
-
-1984
-
-1. Oktober
-
-1986
+Inkrafttreten
 
 0.451.451
 
@@ -828,28 +829,77 @@ Unterzeichnet ohne
 Ratifikationsvorbehalt
 (U)
 
+Falkland-Inseln und
+abhängige Gebiete (Südgeorgien und Südliche
+Sandwich-Inseln)
+19. April
+Gibraltar
+19. April
+Guernsey
+8. September
+Jersey
+19. April
+Kaimaninseln
+19. April
+Montserrat
+19. April
+Pitcairn-Inseln (Ducie,
+Oeno, Henderson und
+Pitcairn)
+19. April
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 19. April
 Turks- und Caicosinseln
 19. April
+Zentralafrikanische Republik 5. Dezember
 Zypern
 11. Juli
 a
 
-In-Kraft-Treten
+Inkrafttreten
 
 1984
 1984
+1998
+1984
+1984
+1984
+
+1. Oktober
+1. Oktober
+8. Januar
+1. Oktober
+1. Oktober
+1. Oktober
+
+1986
+1986
+1999
+1986
+1986
+1986
+
+1984
+
+1. Oktober
+
+1986
+
+1984
+1984
+2005 B
 2001 B
 
 1. Oktober
 1. Oktober
+5. April
 11. November
 
 1986
 1986
+2006
 2001
 
 Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
