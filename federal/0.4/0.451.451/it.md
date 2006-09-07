@@ -4,8 +4,8 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protocollo del 3 dicembre 1982 che modifica la Convenzione sulle zone umide d'importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri"
 lang: "it"
-version: "2005-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20050510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20050510-it-pdf-a.pdf"
+version: "2006-09-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20060908/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20060908-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,12 +21,11 @@ Conchiuso a Parigi il 3 dicembre 1982
 Firmato dalla Svizzera il 30 maggio 19842
 Entrato in vigore per la Svizzera il 1° ottobre 1986
 
-(Stato 29 marzo 2005)
+(Stato 31 ottobre 2006)
 
 Le Parti contraenti,
 considerato che per l’efficacia della Convenzione sulle zone umide d’importanza
-internazionale segnatamente come habitat degli uccelli acquatici e palustri,
-conchiusa a Ramsar il 2 febbraio 19713 (detta qui di seguito: «Convenzione») è indispensabile aumentare il numero delle Parti contraenti;
+internazionale segnatamente come habitat degli uccelli acquatici e palustri, conchiusa a Ramsar il 2 febbraio 19713 (detta qui di seguito: «Convenzione») è indispensabile aumentare il numero delle Parti contraenti;
 coscienti che l’aumento delle versioni considerate autentiche promuoverebbe una
 più ampia partecipazione alla Convenzione;
 considerato inoltre che il testo della Convenzione non prevede una procedura di
@@ -34,13 +33,14 @@ emendamento, per cui risulterebbe ardua qualsiasi modificazione del testo eventu
 hanno convenuto quanto segue:
 Art. 1
 Tra gli articoli 10 e 11 della Convenzione è inserito l’articolo seguente:
-Articolo 10 bis
+Art. 10bis
 …4
 Art. 2
 Alla locuzione «il testo inglese servendo da riferimento in caso di divergenze
 d’interpretazione», contenuta nella clausola seguente l’articolo 12 della Convenzione, è sostituita la locuzione «tutti i testi essendo parimenti autentici».
 
 RU 1987 380
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
@@ -48,8 +48,7 @@ Senza riserva di ratificazione.
 3
 RS 0.451.145
 4
-Testo inserito nella conv. menzionata.
-1
+Testo inserito nella Conv. menzionata.
 
 1
 
@@ -99,8 +98,6 @@ vi hanno aderito.
 dell’articolo 5, il Protocollo entra in vigore alla data della sua firma senza riserva di
 ratificazione, accettazione o approvazione oppure della ratificazione, accettazione,
 approvazione o adesione.
-3. Per quanto concerne qualsiasi Stato che diventa Parte contraente del presente
-Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo
 
 2
 
@@ -109,6 +106,8 @@ degli uccelli acquatici e palustri – Prot.
 
 0.451.451
 
+3. Per quanto concerne qualsiasi Stato che diventa Parte contraente del presente
+Protocollo nel modo descritto nei numeri 1 e 2 dell’articolo 5 durante il periodo
 intercorrente tra l’apertura alla firma e l’entrata in vigore del presente Protocollo,
 quest’ultimo entra in vigore alla data stabilita nel numero I.
 Art. 7
@@ -150,17 +149,18 @@ RS 0.120
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 10 marzo 2005
+Campo d’applicazione l'8 settembre 20066
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania
+Antigua e Barbuda
 Argentina
 Armenia
 Australia
@@ -168,16 +168,19 @@ Austria
 Azerbaigian
 Bahrein
 Bangladesh
+Barbados
 Belgio
 Belize
 Benin
 Brasile
 Bulgaria
 Burundi
+Camerun
 Canada
+Capo Verde
 Cile
 Cina
-Hong Kong a
+Hong Konga
 Cipro
 Colombia
 Comore
@@ -185,23 +188,18 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
 Egitto
 El Salvador
 Estonia
+Figi
 Filippine
 Finlandia
 Francia
-Gambia
-Germania
-Giamaica
-Giappone
-Giordania
-Grecia
-Guinea
 
 31 ottobre
+2 giugno
 4 maggio
 6 luglio
 12 agosto
@@ -209,13 +207,16 @@ Guinea
 21 maggio
 27 ottobre
 21 maggio
+12 dicembre
 28 ottobre
 22 aprile
 24 gennaio
 24 maggio
 27 febbraio
 5 giugno
+20 marzo
 2 giugno
+18 luglio
 14 febbraio
 31 marzo
 9 giugno
@@ -231,22 +232,19 @@ Guinea
 9 settembre
 22 gennaio
 29 marzo
+11 aprile
 8 luglio
 15 maggio
 26 luglio
-16 settembre
-13 gennaio
-7 ottobre
-26 giugno
-15 marzo
-2 giugno
-18 novembre
+
+6
 
 4
 
 Entrata in vigore
 
 1995 A
+2005 A
 1992
 1993 A
 1983 A
@@ -254,13 +252,16 @@ Entrata in vigore
 2001 A
 1997 A
 1992 A
+2005 A
 1998 A
 1998 A
 2000 A
 1993 A
 1986 F
 2002 A
+2006 A
 1983 F
+2005
 1985
 1992 A
 1997
@@ -276,18 +277,13 @@ Entrata in vigore
 1988 A
 1999
 1994
+2006 A
 1994 A
 1984
 1984
-1996
-1983 F
-1997 A
-1987 A
-1984 F
-1988 A
-1992 A
 
 29 febbraio
+2 ottobre
 4 settembre
 6 novembre
 1° ottobre
@@ -295,13 +291,16 @@ Entrata in vigore
 21 settembre
 27 febbraio
 21 settembre
+12 aprile
 28 ottobre
 22 agosto
 24 maggio
 24 settembre
 1° ottobre
 5 ottobre
+20 luglio
 1° ottobre
+18 novembre
 1° ottobre
 31 luglio
 1° luglio
@@ -317,18 +316,16 @@ Entrata in vigore
 9 settembre
 22 maggio
 29 luglio
+11 agosto
 8 novembre
 1° ottobre
 1° ottobre
-16 gennaio
-1° ottobre
-7 febbraio
-26 giugno
-1° ottobre
-2 giugno
-18 marzo
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE: (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 1996
+2005
 1992
 1993
 1986
@@ -336,13 +333,16 @@ Entrata in vigore
 2001
 1998
 1992
+2006
 1998
 1998
 2000
 1993
 1986
 2002
+2006
 1986
+2005
 1986
 1992
 1997
@@ -358,16 +358,10 @@ Entrata in vigore
 1988
 1999
 1994
+2006
 1994
 1986
 1986
-1997
-1986
-1998
-1987
-1986
-1988
-1993
 
 0.451.451
 
@@ -380,11 +374,16 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
-Entrata in vigore
-
+Gambia
+Germania
+Giamaica
+Giappone
+Giordania
+Grecia
+Guinea
 Guinea-Bissau
 Honduras
 India
@@ -419,14 +418,14 @@ Nicaragua
 Nigeria
 Norvegia
 Nuova Zelanda
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
 
+16 settembre
+13 gennaio
+7 ottobre
+26 giugno
+15 marzo
+2 giugno
+18 novembre
 14 maggio
 23 giugno
 9 marzo
@@ -461,9 +460,16 @@ Paraguay
 2 ottobre
 3 dicembre
 9 febbraio
-12 ottobre
-12 ottobre
 
+Entrata in vigore
+
+1996
+1983 F
+1997 A
+1987 A
+1984 F
+1988 A
+1992 A
 1990 A
 1993 A
 1984 A
@@ -498,19 +504,14 @@ Paraguay
 2000 A
 1982 F
 1987 F
-1983
-1983
 
-13 agosto
-26 novembre
-16 marzo
-7 giugno
-
-1985 A
-1990 A
-1993 A
-1995
-
+16 gennaio
+1° ottobre
+7 febbraio
+26 giugno
+1° ottobre
+2 giugno
+18 marzo
 14 maggio
 23 ottobre
 1° ottobre
@@ -545,14 +546,14 @@ Paraguay
 2 febbraio
 1° ottobre
 9 febbraio
-1° ottobre
-1° ottobre
-1° ottobre
-1° ottobre
-26 novembre
-16 luglio
-7 ottobre
 
+1997
+1986
+1998
+1987
+1986
+1988
+1993
 1990
 1993
 1986
@@ -587,13 +588,6 @@ Paraguay
 2001
 1986
 1987
-1986
-1986
-1986
-1986
-1990
-1993
-1995
 5
 
 0.451.451
@@ -606,9 +600,22 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Paesi Bassi
+12 ottobre
+Antille olandesi
+12 ottobre
+Aruba
+Pakistan
+13 agosto
+Panama
+26 novembre
+Papua Nuova Guinea
+16 marzo
+Paraguay
+7 giugno
 Perù
 30 marzo
 Polonia
@@ -637,21 +644,31 @@ Jersey
 19 aprile
 Montserrat
 19 aprile
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
 19 aprile
-Territorio britannico dell'O8 settembre
-ceano Indiano
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 19 aprile
+Territorio britannico
+dell’Oceano Indiano
+8 settembre
+Gruppo Pitcairn (Ducie,
+Oeno, Henderson e
+Pitcairn)
+19 aprile
+Rep. Centrafricana
+5 dicembre
 Repubblica Ceca
 26 marzo
 Repubblica Dominicana
 15 maggio
+Ruanda
+1° dicembre
 Russia
 11 febbraio
 Samoa
 6 ottobre
+Seicelle
+22 novembre
 Senegal
 15 maggio
 Sierra Leone
@@ -662,32 +679,16 @@ Slovacchia
 31 marzo
 Slovenia
 13 aprile
-Spagna
-27 maggio
-Stati Uniti
-18 dicembre
-Sudafrica
-26 maggio
-Svezia
-3 maggio
-Svizzera
-30 maggio
-Tagikistan
-18 luglio
-Tanzania
-13 aprile
-Thailandia
-13 maggio
-Togo
-4 luglio
-Trinidad e Tobago
-21 dicembre
-Tunisia
-15 maggio
 6
 
 Entrata in vigore
 
+1983
+1983
+1985 A
+1990 A
+1993 A
+1995
 1992
 1984 A
 1984 A
@@ -698,6 +699,13 @@ Entrata in vigore
 1998
 1984
 
+1° ottobre
+1° ottobre
+1° ottobre
+1° ottobre
+26 novembre
+16 luglio
+7 ottobre
 30 marzo
 1° ottobre
 1° ottobre
@@ -708,6 +716,13 @@ Entrata in vigore
 8 gennaio
 1° ottobre
 
+1986
+1986
+1986
+1986
+1990
+1993
+1995
 1992
 1986
 1986
@@ -746,70 +761,46 @@ Entrata in vigore
 1999
 
 1984
+2005 A
 1993 S
 2002 A
+2005 A
 1992 A
+2004 A
 2004 A
 1985
 1999 A
 1998 A
 1993 S
 2004 A
-1987
-1986
-1983 F
-1984 F
-1984 F
-2001 A
-2000 A
-1998
-1995 A
-1992 A
-1987 A
 
 1° ottobre
+5 aprile
 1° gennaio
 15 settembre
+1° aprile
 11 febbraio
 6 febbraio
+22 marzo
 1° ottobre
 13 aprile
 5 luglio
 1° gennaio
 13 agosto
-27 maggio
-18 dicembre
-1° ottobre
-1° ottobre
-1° ottobre
-18 novembre
-13 agosto
-13 settembre
-4 novembre
-21 aprile
-15 maggio
 
 1986
+2006
 1993
 2002
+2006
 1992
+2005
 2005
 1986
 2000
 1998
 1993
 2004
-1987
-1986
-1986
-1986
-1986
-2001
-2000
-1998
-1995
-1993
-1987
 
 0.451.451
 
@@ -822,15 +813,37 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Spagna
+Stati Uniti
+Sudafrica
+Svezia
+Svizzera
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
 Turchia
 Ungheria
 Uzbekistan
 Venezuela
 Zambia
 
+27 maggio
+18 dicembre
+26 maggio
+3 maggio
+30 maggio
+18 luglio
+13 aprile
+13 maggio
+4 luglio
+21 dicembre
+15 maggio
 13 luglio
 28 agosto
 8 ottobre
@@ -841,28 +854,62 @@ a
 
 Entrata in vigore
 
+1987
+1986
+1983 F
+1984 F
+1984 F
+2001 A
+2000 A
+1998
+1995 A
+1992 A
+1987 A
 1994 A
 1986 A
 2001 A
 1988 A
 1991 A
 
+27 maggio
+18 dicembre
+1° ottobre
+1° ottobre
+1° ottobre
+18 novembre
+13 agosto
+13 settembre
+4 novembre
+21 aprile
+15 maggio
 13 novembre
 1° ottobre
 8 febbraio
 23 novembre
 28 dicembre
 
+1987
+1986
+1986
+1986
+1986
+2001
+2000
+1998
+1995
+1993
+1987
 1994
 1986
 2002
 1988
 1991
 
-Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS Hong Kong dal
-1° lug. 1997.
+Dal 1° ott. 1986 al 30 giu. 1997 il Prot. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 9 giu. 1997, il Prot. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
 
 7
 
