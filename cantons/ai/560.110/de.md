@@ -3,163 +3,116 @@ jurisdiction: "AI"
 number: "560.110"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/187719/de"
+version: "2006-09-12"
+source: "https://ai.clex.ch/api/de/texts_of_law/560.110/versions/1078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1282"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-1
+560.110
 
-662
+Verordnung zum Hundegesetz
 
-Verordnung
-zum
-Hundegesetz (HuV)
-vom 21. November 2005
+(HuV)
+
+vom 21.11.2005 (Stand 12.09.2006)
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
+
 gestützt auf Art. 16 und 19 des Hundegesetzes vom 24. April 2005 (HuG),
+
 beschliesst:
-I. Hundesteuer
-Art. 1
-Für jeden über drei Monate alten Hund si t vom Halter* eine Hundesteuer von
-Fr. 80.—, für einen landwirtschaftlichen Hofhund Fr. 50.— pro Jahr zu entrichten.
-1
 
-Ansätze
+# I. Hundesteuer
 
-2
+###### Art. 1 Ansätze
 
-Beim Halten von mehreren Hunden im gleichen Haushalt beträgt die Hundesteuer
-in jedem Fall für jeden weiteren Hund Fr. 160.— pro Jahr.
-3
+<sup>1</sup> Für jeden über drei Monate alten Hund ist vom Halter[^1] eine Hundesteuer von Fr. 80.--, für einen landwirtschaftlichen Hofhund Fr. 50.-- pro Jahr zu entrichten.
 
-Für gewerbsmässige Hundezuchten sowie für Tierheime im Sinne der Richtlinien
-des Bundesamtes für Veterinärwesen kann vom Bezirksrat eine pauschale Hundesteuer von Fr. 600.— pro Jahr festgelegt werden.
-Art. 2
-Das Abgabejahr ist mit dem Kalenderjahr identisch.
+<sup>2</sup> Beim Halten von mehreren Hunden im gleichen Haushalt beträgt die Hundesteuer in jedem Fall für jeden weiteren Hund Fr. 160.-- pro Jahr.
 
-Abgabejahr
+<sup>3</sup> Für gewerbsmässige Hundezuchten sowie für Tierheime im Sinne der Richtlinien des Bundesamtes für Veterinärwesen kann vom Bezirksrat eine pauschale Hundesteuer von Fr. 600.-- pro Jahr festgelegt werden.
 
-Art. 3
-Keine Hundesteuer wird erhoben für:
-a) Diensthunde der Armee, Polizei und Zollorgane;
-b) Lawinen- und Blindenhunde;
-c) Hunde, für welche die Hundesteuer des laufenden Abgabejahres bereits in einem anderen Bezirk bezahlt worden ist;
-d) Hunde, die während des Abgabejahres als Ersatz für eingegangene Hunde
-angeschafft worden sind;
-e) Appenzeller Sennenhunde mit anerkanntem Abstammungsausweis (Schweizerisch kynologische Gesellschaft).
+###### Art. 2 Abgabejahr
 
-Befreiung
-von
-der Hundesteuer
+<sup>1</sup> Das Abgabejahr ist mit dem Kalenderjahr identisch.
 
-Art. 4
-Die Bezirke haben der kantonalen Tierseuchenkasse jährlich für jeden besteuerten
-Hund Fr. 5.— abzuliefern.
-*Die Verwendung der männlichen Bezeichnung gilt für beide Geschlechter
+###### Art. 3 Befreiung von der Hundesteuer
 
-Aufteilung
-des
-Steuerertrages
+<sup>1</sup> Keine Hundesteuer wird erhoben für:
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+- a) Diensthunde der Armee, Polizei und Zollorgane;
+- b) Lawinen- und Blindenhunde;
+- c) Hunde, für welche die Hundesteuer des laufenden Abgabejahres bereits in einem anderen Bezirk bezahlt worden ist;
+- d) Hunde, die während des Abgabejahres als Ersatz für eingegangene Hunde angeschafft worden sind;
+- e) Appenzeller Sennenhunde mit anerkanntem Abstammungsausweis (Schweizerisch kynologische Gesellschaft).
 
-662
+###### Art. 4 Aufteilung des Steuerertrages
 
-2
+<sup>1</sup> Die Bezirke haben der kantonalen Tierseuchenkasse jährlich für jeden besteuerten Hund Fr. 5.-- abzuliefern.
 
-II. Kennzeichnung und Registrierung
-Art. 5
-Kennzeichnung
+# II. Kennzeichnung und Registrierung
 
-1
+###### Art. 5 Kennzeichnung
 
-Hunde von im Kanton wohnhaften Haltern sind nach den Vorschriften der Tierseuchengesetzgebung des Bundes zu kennzeichnen. Die diesbezügliche Kontrolle obliegt dem Bezirk.
-2
+<sup>1</sup> Hunde von im Kanton wohnhaften Haltern sind nach den Vorschriften der Tierseuchengesetzgebung des Bundes zu kennzeichnen. Die diesbezügliche Kontrolle obliegt dem Bezirk.
 
-Vor dem 1. Januar 2006 geborene Hunde sind bis spätestens 31. Dezember 2006
-zu kennzeichnen und zu registrieren. Sie können bis zu diesem Zeitpunkt nach den
-bisherigen Vorschriften kontrollmässig erfasst werden.
-Art. 6
-Registrierung
+<sup>2</sup> Vor dem 1. Januar 2006 geborene Hunde sind bis spätestens 31. Dezember 2006 zu kennzeichnen und zu registrieren. Sie können bis zu diesem Zeitpunkt nach den bisherigen Vorschriften kontrollmässig erfasst werden.
 
-1
+###### Art. 6 Registrierung
 
-Die Standeskommission bestimmt eine Stelle, bei welcher die mit der Kennzeichnung erhobenen Daten zu melden und zu erfassen sind.
-2
+<sup>1</sup> Die Standeskommission bestimmt eine Stelle, bei welcher die mit der Kennzeichnung erhobenen Daten zu melden und zu erfassen sind.
 
-Registrierte Hundehalter müssen Änderungen ihres Namens oder ihrer Adresse
-sowie Name und Adresse eines neuen Halters ihres registrierten Hundes dieser
-Stelle umgehend melden.
-3
+<sup>2</sup> Registrierte Hundehalter müssen Änderungen ihres Namens oder ihrer Adresse sowie Name und Adresse eines neuen Halters ihres registrierten Hundes dieser Stelle umgehend melden.
 
-Dem Kantonstierarzt, der Kantonspolizei und den Bezirken wird der kostenlose
-Zugang zu den registrierten Daten der Hundehaltung gewährleistet.
-Art.7
-Abgabe
-des
-Hundeausweises
+<sup>3</sup> Dem Kantonstierarzt, der Kantonspolizei und den Bezirken wird der kostenlose Zugang zu den registrierten Daten der Hundehaltung gewährleistet.
 
-Die Standeskommission bestimmt eine Stelle, die für die Abgabe des Hundeausweises zuständig ist.
-Art. 8
+###### Art. 7 Abgabe des Hundeausweises
 
-Vorlage
-des
-Hundeausweises
+<sup>1</sup> Die Standeskommission bestimmt eine Stelle, die für die Abgabe des Hundeausweises zuständig ist.
 
-Der Hundehalter ist verpflichtet, den Organen der Seuchenpolizei, dem Kantonstierarzt, der Kantonspolizei und Funktionären der Bezirke den Hundeausweis vorzulegen.
-III. Übrige Bestimmungen
-Art. 9
+###### Art. 8 Vorlage des Hundeausweises
 
-Vorschriften der
-Alp- sowie Jagdgesetzgebung
+<sup>1</sup> Der Hundehalter ist verpflichtet, den Organen der Seuchenpolizei, dem Kantonstierarzt, der Kantonspolizei und Funktionären der Bezirke den Hundeausweis vorzulegen.
 
-Zusätzlich zu den Vorschriften der Hundegesetzgebung sind von den Hundehaltern
-insbesondere Art. 5 der Verordnung zum Alpgesetz vom 12. Februar 1996 und Art.
-41 der Verordnung zum Jagdgesetz vom 13. Juni 1989 zu beachten, wonach Hunde
-während der Alpzeit an der Leine zu führen sind, bzw. Hunde, die unberechtigt dem
-Wild nachstellen, vom Wildhüter und von diesem Beauftragten erlegt werden dürfen.
-Art. 10
+# III. Übrige Bestimmungen
 
-Zulassung von
-Hunden in Gastgewerbelokalitäten
+###### Art. 9 Vorschriften der Alp- sowie Jagdgesetzgebung
 
-Sofern ein Patent- oder Bewilligungsinhaber Hunde in seinen Gastgewerberäumlichkeiten zulässt, hat er dies den Gästen in geeigneter Form bekannt zu geben.
+<sup>1</sup> Zusätzlich zu den Vorschriften der Hundegesetzgebung sind von den Hundehaltern insbesondere Art. 5 der Verordnung zum Alpgesetz vom 12. Februar 1996 und Art. 41 der Verordnung zum Jagdgesetz vom 13. Juni 1989 zu beachten, wonach Hunde während der Alpzeit an der Leine zu führen sind, bzw. Hunde, die unberechtigt dem Wild nachstellen, vom Wildhüter und von diesem Beauftragten erlegt werden dürfen.
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-3
+###### Art. 10 Zulassung von Hunden in Gastgewerbelokalitäten
 
-662
+<sup>1</sup> Sofern ein Patent- oder Bewilligungsinhaber Hunde in seinen Gastgewerberäumlichkeiten zulässt, hat er dies den Gästen in geeigneter Form bekannt zu geben.
 
-IV. Schlussbestimmungen
-Art. 11
-Ziff. 2622 "Veterinärwesen" der Verordnung über die Gebühren der kantonalen
-Verwaltung vom 26. März 2001 wird um eine neue Alinea mit folgendem Wortlaut
-ergänzt:
-- Gebühren für tierärztliche Abklärungen im Sinne
-von Art. 10 und 13 des Hundegesetzes
-140.— pro Stunde
+# IV. Schlussbestimmungen
 
-Änderung
-der
-Gebührenverordnung
+###### Art. 11 \* …
 
-Art. 12
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen, insbesondere die Verordnung über das Halten von Hunden im Kanton Appenzell I.Rh. vom 19. März 1970 und Art. 17 lit. d der Tierseuchenverordnung vom
-11. September 2000 aufgehoben.
+###### Art. 12 \*
 
-Aufhebung bisherigen Rechts
+###### Art. 13 \* Inkrafttreten
 
-Art. 13
-1
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat auf den 1. Januar 2006 in Kraft.
 
-Diese Verordnung tritt nach Annahme durch den Grossen Rat auf den 1. Januar
-2006 in Kraft.
-2
+cGS -
 
-Die Standeskommission hebt die Art. 11 und 12 dieser Verordnung nach deren
-Vollzug auf.
+# Änderungstabelle – Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 21.11.2005 | 01.01.2006 | Erlass | Erstfassung | - |
+| 12.09.2006 | 12.09.2006 | Art. 11 | aufgehoben | - |
+| 12.09.2006 | 12.09.2006 | Art. 12 | aufgehoben | - |
+| 12.09.2006 | 12.09.2006 | Art. 13 | geändert | - |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 21.11.2005 | 01.01.2006 | Erstfassung | - |
+| Art. 11 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
+| Art. 12 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
+| Art. 13 | 12.09.2006 | 12.09.2006 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
