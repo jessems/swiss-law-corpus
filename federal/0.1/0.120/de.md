@@ -4,8 +4,8 @@ sr: "0.120"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/160"
 title: "Charta der Vereinten Nationen vom 26. Juni 1945"
 lang: "de"
-version: "2002-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20020910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20020910-de-pdf-a.pdf"
+version: "2006-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20060912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20060912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Erklärung zur Erfüllung der in der UN-Charta
 enthaltenen Verpflichtungen hinterlegt am 10. September 2002
 Für die Schweiz in Kraft getreten am 10. September 2002
 
-(Stand am 29. April 2003)
+(Stand am 24. Oktober 2006)
 
 Wir, die Völker der Vereinten Nationen – fest entschlossen,
 künftige Geschlechter vor der Geissel des Krieges zu bewahren, die zweimal zu
@@ -28,8 +28,9 @@ unseren Lebzeiten unsagbares Leid über die Menschheit gebracht hat,
 unseren Glauben an die Grundrechte des Menschen, an Würde und Wert der
 menschlichen Persönlichkeit, an die Gleichberechtigung von Mann und Frau sowie
 von allen Nationen, ob gross oder klein, erneut zu bekräftigen,
-Bedingungen zu schaffen, unter denen Gerechtigkeit und die Achtung vor den Verpflichtungen aus Verträgen und anderen Quellen des Völkerrechts gewahrt werden
-können,
+Bedingungen zu schaffen, unter denen Gerechtigkeit und die Achtung vor den
+Verpflichtungen aus Verträgen und anderen Quellen des Völkerrechts gewahrt
+werden können,
 den sozialen Fortschritt und einen besseren Lebensstandard in grösserer Freiheit zu
 fördern,
 und für diese Zwecke
@@ -62,8 +63,9 @@ Kapitel I: Ziele und Grundsätze
 Art. 1
 Die Vereinten Nationen setzen sich folgende Ziele:
 1. den Weltfrieden und die internationale Sicherheit zu wahren und zu diesem
-Zweck wirksame Kollektivmassnahmen zu treffen, um Bedrohungen des Friedens zu
-verhüten und zu beseitigen, Angriffshandlungen und andere Friedensbrüche zu unterdrücken und internationale Streitigkeiten oder Situationen, die zu einem Friedensbruch führen könnten, durch friedliche Mittel nach den Grundsätzen der
+Zweck wirksame Kollektivmassnahmen zu treffen, um Bedrohungen des Friedens
+zu verhüten und zu beseitigen, Angriffshandlungen und andere Friedensbrüche zu
+unterdrücken und internationale Streitigkeiten oder Situationen, die zu einem Friedensbruch führen könnten, durch friedliche Mittel nach den Grundsätzen der
 Gerechtigkeit und des Völkerrechts zu bereinigen oder beizulegen;
 2. freundschaftliche, auf der Achtung vor dem Grundsatz der Gleichberechtigung
 und Selbstbestimmung der Völker beruhende Beziehungen zwischen den Nationen
@@ -81,8 +83,8 @@ Mitglieder.
 2. Alle Mitglieder erfüllen, um ihnen allen die aus der Mitgliedschaft erwachsenden
 Rechte und Vorteile zu sichern, nach Treu und Glauben die Verpflichtungen, die sie
 mit dieser Charta übernehmen.
-3. Alle Mitglieder legen ihre internationalen Streitigkeiten durch friedliche Mittel
-so bei, dass der Weltfriede, die internationale Sicherheit und die Gerechtigkeit nicht
+3. Alle Mitglieder legen ihre internationalen Streitigkeiten durch friedliche Mittel so
+bei, dass der Weltfriede, die internationale Sicherheit und die Gerechtigkeit nicht
 gefährdet werden.
 4. Alle Mitglieder unterlassen in ihren internationalen Beziehungen jede gegen die
 territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates gerichtete oder sonst mit den Zielen der Vereinten Nationen unvereinbare Androhung oder
@@ -97,10 +99,14 @@ Charta der Vereinten Nationen
 
 0.120
 
-6. Die Organisation trägt dafür Sorge, dass Staaten, die nicht Mitglieder der Vereinten Nationen sind, insoweit nach diesen Grundsätzen handeln, als dies zur Wahrung des Weltfriedens und der internationalen Sicherheit erforderlich ist.
+6. Die Organisation trägt dafür Sorge, dass Staaten, die nicht Mitglieder der Vereinten Nationen sind, insoweit nach diesen Grundsätzen handeln, als dies zur Wahrung
+des Weltfriedens und der internationalen Sicherheit erforderlich ist.
 7. Aus dieser Charta kann eine Befugnis der Vereinten Nationen zum Eingreifen in
-Angelegenheiten, die ihrem Wesen nach zur inneren Zuständigkeit eines Staates gehören, oder eine Verpflichtung der Mitglieder, solche Angelegenheiten einer Regelung auf Grund dieser Charta zu unterwerfen, nicht abgeleitet werden; die Anwendung von Zwangsmassnahmen nach Kapitel VII wird durch diesen Grundsatz nicht
-berührt.
+Angelegenheiten, die ihrem Wesen nach zur inneren Zuständigkeit eines Staates
+gehören, oder eine Verpflichtung der Mitglieder, solche Angelegenheiten einer
+Regelung auf Grund dieser Charta zu unterwerfen, nicht abgeleitet werden; die
+Anwendung von Zwangsmassnahmen nach Kapitel VII wird durch diesen Grundsatz
+nicht berührt.
 
 Kapitel II: Mitgliedschaft
 Art. 3
@@ -116,8 +122,7 @@ Urteil der Organisation fähig und willens sind, diese Verpflichtungen zu erfül
 (2) Die Aufnahme eines solchen Staates als Mitglied der Vereinten Nationen erfolgt
 auf Empfehlung des Sicherheitsrats durch Beschluss der Generalversammlung.
 Art. 5
-Einem Mitglied der Vereinten Nationen, gegen das der Sicherheitsrat Vorbeugungsoder Zwangsmassnahmen getroffen hat, kann die Generalversammlung auf Empfehlung des Sicherheitsrats die Ausübung der Rechte und Vorrechte aus seiner Mitgliedschaft zeitweilig entziehen. Der Sicherheitsrat kann die Ausübung dieser
-Rechte und Vorrechte wieder zulassen.
+Einem Mitglied der Vereinten Nationen, gegen das der Sicherheitsrat Vorbeugungsoder Zwangsmassnahmen getroffen hat, kann die Generalversammlung auf Empfehlung des Sicherheitsrats die Ausübung der Rechte und Vorrechte aus seiner Mitgliedschaft zeitweilig entziehen. Der Sicherheitsrat kann die Ausübung dieser Rechte und Vorrechte wieder zulassen.
 Art. 6
 Ein Mitglied der Vereinten Nationen, das die Grundsätze dieser Charta beharrlich
 verletzt, kann auf Empfehlung des Sicherheitsrats durch die Generalversammlung
@@ -134,7 +139,8 @@ Art. 7
 (1) Als Hauptorgane der Vereinten Nationen werden eine Generalversammlung, ein
 Sicherheitsrat, ein Wirtschafts- und Sozialrat, ein Treuhandrat, ein Internationaler
 Gerichtshof und ein Sekretariat eingesetzt.
-(2) Je nach Bedarf können in Übereinstimmung mit dieser Charta Nebenorgane eingesetzt werden.
+(2) Je nach Bedarf können in Übereinstimmung mit dieser Charta Nebenorgane
+eingesetzt werden.
 Art. 8
 Die Vereinten Nationen schränken hinsichtlich der Anwartschaft auf alle Stellen in
 ihren Haupt- und Nebenorganen die Gleichberechtigung von Männern und Frauen
@@ -156,28 +162,41 @@ Rahmen dieser Charta fallen oder Befugnisse und Aufgaben eines in dieser Charta
 vorgesehenen Organs betreffen; vorbehaltlich des Artikels 12 kann sie zu diesen
 Fragen und Angelegenheiten Empfehlungen an die Mitglieder der Vereinten Nationen oder den Sicherheitsrat oder an beide richten.
 Art. 11
-(1) Die Generalversammlung kann sich mit den allgemeinen Grundsätzen der Zusammenarbeit zur Wahrung des Weltfriedens und der internationalen Sicherheit einschliesslich der Grundsätze für die Abrüstung und Rüstungsregelung befassen und
-in Bezug auf diese Grundsätze Empfehlungen an die Mitglieder oder den Sicherheitsrat oder an beide richten.
-(2) Die Generalversammlung kann alle die Wahrung des Weltfriedens und der internationalen Sicherheit betreffenden Fragen erörtern, die ihr ein Mitglied der Vereinten Nationen oder der Sicherheitsrat oder nach Artikel 35 Absatz 2 ein Nichtmitgliedstaat der Vereinten Nationen vorlegt; vorbehaltlich des Artikels 12 kann sie zu
-diesen Fragen Empfehlungen an den oder die betreffenden Staaten oder den Sicherheitsrat oder an beide richten. Macht eine derartige Frage Massnahmen erforderlich,
-so wird sie von der Generalversammlung vor oder nach der Erörterung an den
-Sicherheitsrat überwiesen.
+(1) Die Generalversammlung kann sich mit den allgemeinen Grundsätzen der
+Zusammenarbeit zur Wahrung des Weltfriedens und der internationalen Sicherheit
+einschliesslich der Grundsätze für die Abrüstung und Rüstungsregelung befassen
+und in Bezug auf diese Grundsätze Empfehlungen an die Mitglieder oder den Sicherheitsrat oder an beide richten.
+(2) Die Generalversammlung kann alle die Wahrung des Weltfriedens und der
+internationalen Sicherheit betreffenden Fragen erörtern, die ihr ein Mitglied der
+Vereinten Nationen oder der Sicherheitsrat oder nach Artikel 35 Absatz 2 ein
+Nichtmitgliedstaat der Vereinten Nationen vorlegt; vorbehaltlich des Artikels 12
+kann sie zu diesen Fragen Empfehlungen an den oder die betreffenden Staaten oder
+den Sicherheitsrat oder an beide richten. Macht eine derartige Frage Massnahmen
+erforderlich, so wird sie von der Generalversammlung vor oder nach der Erörterung
+
 4
 
 Charta der Vereinten Nationen
 
 0.120
 
+an
+Sicherheitsrat überwiesen.
+
+den
+
 (3) Die Generalversammlung kann die Aufmerksamkeit des Sicherheitsrats auf
 Situationen lenken, die geeignet sind, den Weltfrieden und die internationale
 Sicherheit zu gefährden.
-(4) Die in diesem Artikel aufgeführten Befugnisse der Generalversammlung schränken die allgemeine Tragweite des Artikels 10 nicht ein.
+(4) Die in diesem Artikel aufgeführten Befugnisse der Generalversammlung
+schränken die allgemeine Tragweite des Artikels 10 nicht ein.
 Art. 12
 (1) Solange der Sicherheitsrat in einer Streitigkeit oder einer Situation die ihm in
 dieser Charta zugewiesenen Aufgaben wahrnimmt, darf die Generalversammlung zu
 dieser Streitigkeit oder Situation keine Empfehlung abgeben, es sei denn auf Ersuchen des Sicherheitsrats.
 (2) Der Generalsekretär unterrichtet mit Zustimmung des Sicherheitsrats die Generalversammlung bei jeder Tagung über alle die Wahrung des Weltfriedens und der
-internationalen Sicherheit betreffenden Angelegenheiten, die der Sicherheitsrat behandelt; desgleichen unterrichtet er unverzüglich die Generalversammlung oder,
+internationalen Sicherheit betreffenden Angelegenheiten, die der Sicherheitsrat
+behandelt; desgleichen unterrichtet er unverzüglich die Generalversammlung oder,
 wenn diese nicht tagt, die Mitglieder der Vereinten Nationen, sobald der Sicherheitsrat die Behandlung einer solchen Angelegenheit einstellt.
 Art. 13
 (1) Die Generalversammlung veranlasst Untersuchungen und gibt Empfehlungen
@@ -214,15 +233,16 @@ Art. 15
 (1) Die Generalversammlung erhält und prüft Jahresberichte und Sonderberichte
 des Sicherheitsrats; diese Berichte enthalten auch eine Darstellung der Massnahmen,
 die der Sicherheitsrat zur Wahrung des Weltfriedens und der internationalen Sicherheit beschlossen oder getroffen hat.
-(2) Die Generalversammlung erhält und prüft Berichte der anderen Organe der Vereinten Nationen.
+(2) Die Generalversammlung erhält und prüft Berichte der anderen Organe der
+Vereinten Nationen.
 Art. 16
 Die Generalversammlung nimmt die ihr bezüglich des internationalen Treuhandsystems in den Kapiteln XII und XIII zugewiesenen Aufgaben wahr; hierzu gehört
 die Genehmigung der Treuhandabkommen für Gebiete, die nicht als strategische
 Zonen bezeichnet sind.
 Art. 17
 (1) Die Generalversammlung prüft und genehmigt den Haushaltsplan der Organisation.
-(2) Die Ausgaben der Organisation werden von den Mitgliedern nach einem von
-der Generalversammlung festzusetzenden Verteilungsschlüssel getragen.
+(2) Die Ausgaben der Organisation werden von den Mitgliedern nach einem von der
+Generalversammlung festzusetzenden Verteilungsschlüssel getragen.
 (3) Die Generalversammlung prüft und genehmigt alle Finanz- und Haushaltsabmachungen mit den in Artikel 57 bezeichneten Sonderorganisationen; sie prüft deren
 Verwaltungshaushalt mit dem Ziel, Empfehlungen an sie zu richten.
 Art. 18
@@ -231,22 +251,24 @@ Abstimmung
 
 (1) Jedes Mitglied der Generalversammlung hat eine Stimme.
 (2) Beschlüsse der Generalversammlung über wichtige Fragen bedürfen einer
-Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder. Zu diesen Fragen gehören: Empfehlungen hinsichtlich der Wahrung des Weltfriedens und der internationalen Sicherheit, die Wahl der nichtständigen Mitglieder des Sicherheitsrats,
-die Wahl der Mitglieder des Wirtschafts- und Sozialrats, die Wahl von Mitgliedern
-des Treuhandrats nach Artikel 86 Absatz 1 Buchstabe c, die Aufnahme neuer Mitglieder in die Vereinten Nationen, der zeitweilige Entzug der Rechte und Vorrechte
-aus der Mitgliedschaft, der Ausschluss von Mitgliedern, Fragen betreffend die Wirkungsweise des Treuhandsystems sowie Haushaltsfragen.
+Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder. Zu diesen
+Fragen gehören: Empfehlungen hinsichtlich der Wahrung des Weltfriedens und der
+internationalen Sicherheit, die Wahl der nichtständigen Mitglieder des Sicherheitsrats, die Wahl der Mitglieder des Wirtschafts- und Sozialrats, die Wahl von Mitgliedern des Treuhandrats nach Artikel 86 Absatz 1 Buchstabe c, die Aufnahme neuer
+Mitglieder in die Vereinten Nationen, der zeitweilige Entzug der Rechte und Vorrechte aus der Mitgliedschaft, der Ausschluss von Mitgliedern, Fragen betreffend die
+Wirkungsweise des Treuhandsystems sowie Haushaltsfragen.
 (3) Beschlüsse über andere Fragen, einschliesslich der Bestimmung weiterer Gruppen von Fragen, über die mit Zweidrittelmehrheit zu beschliessen ist, bedürfen der
 Mehrheit der anwesenden und abstimmenden Mitglieder.
 Art. 19
 Ein Mitglied der Vereinten Nationen, das mit der Zahlung seiner finanziellen Beiträge an die Organisation im Rückstand ist, hat in der Generalversammlung kein
-Stimmrecht, wenn der rückständige Betrag die Höhe der Beiträge erreicht oder über6
+Stimmrecht, wenn der rückständige Betrag die Höhe der Beiträge erreicht oder
+6
 
 Charta der Vereinten Nationen
 
 0.120
 
-steigt, die dieses Mitglied für die vorausgegangenen zwei vollen Jahre schuldet. Die
-Generalversammlung kann ihm jedoch die Ausübung des Stimmrechts gestatten,
+übersteigt, die dieses Mitglied für die vorausgegangenen zwei vollen Jahre schuldet.
+Die Generalversammlung kann ihm jedoch die Ausübung des Stimmrechts gestatten,
 wenn nach ihrer Überzeugung der Zahlungsverzug auf Umständen beruht, die dieses
 Mitglied nicht zu vertreten hat.
 Art. 20
@@ -269,27 +291,27 @@ Zusammensetzung
 
 (1) Der Sicherheitsrat besteht aus fünfzehn Mitgliedern der Vereinten Nationen. Die
 Republik China, Frankreich, die Union der Sozialistischen Sowjetrepubliken, das
-Vereinigte Königreich Grossbritannien und Nordirland sowie die Vereinigten Staaten von Amerika sind ständige Mitglieder des Sicherheitsrats. Die Generalversammlung wählt zehn weitere Mitglieder der Vereinten Nationen zu nichtständigen
-Mitgliedern des Sicherheitsrats; hierbei sind folgende Gesichtspunkte besonders zu
+Vereinigte Königreich Grossbritannien und Nordirland sowie die Vereinigten Staaten von Amerika sind ständige Mitglieder des Sicherheitsrats. Die Generalversammlung wählt zehn weitere Mitglieder der Vereinten Nationen zu nichtständigen Mitgliedern des Sicherheitsrats; hierbei sind folgende Gesichtspunkte besonders zu
 berücksichtigen: in erster Linie der Beitrag von Mitgliedern der Vereinten Nationen
 zur Wahrung des Weltfriedens und der internationalen Sicherheit und zur Verwirklichung der sonstigen Ziele der Organisation sowie ferner eine angemessene geographische Verteilung der Sitze.
 (2) Die nichtständigen Mitglieder des Sicherheitsrats werden für zwei Jahre gewählt. Bei der ersten Wahl der nichtständigen Mitglieder, die nach Erhöhung der
 Zahl der Ratsmitglieder von elf auf fünfzehn stattfindet, werden zwei der vier zusätzlichen Mitglieder für ein Jahr gewählt. Ausscheidende Mitglieder können nicht
 unmittelbar wiedergewählt werden.
 (3) Jedes Mitglied des Sicherheitsrats hat in diesem einen Vertreter.
+
+7
+
+0.120
 Art. 24
+
+Internationale Zusammenarbeit
 
 Aufgaben und Befugnisse
 
 (1) Um ein schnelles und wirksames Handeln der Vereinten Nationen zu gewährleisten, übertragen ihre Mitglieder dem Sicherheitsrat die Hauptverantwortung für
-7
-
-0.120
-
-Internationale Zusammenarbeit
-
 die Wahrung des Weltfriedens und der internationalen Sicherheit und erkennen an,
-dass der Sicherheitsrat bei der Wahrnehmung der sich aus dieser Verantwortung ergebenden Pflichten in ihrem Namen handelt.
+dass der Sicherheitsrat bei der Wahrnehmung der sich aus dieser Verantwortung
+ergebenden Pflichten in ihrem Namen handelt.
 (2) Bei der Erfüllung dieser Pflichten handelt der Sicherheitsrat im Einklang mit
 den Zielen und Grundsätzen der Vereinten Nationen. Die ihm hierfür eingeräumten
 besonderen Befugnisse sind in den Kapiteln VI, VII, VIII und XII aufgeführt.
@@ -308,16 +330,17 @@ Abstimmung
 (2) Beschlüsse des Sicherheitsrats über Verfahrensfragen bedürfen der Zustimmung
 von neun Mitgliedern.
 (3) Beschlüsse des Sicherheitsrats über alle sonstigen Fragen bedürfen der Zustimmung von neun Mitgliedern einschliesslich sämtlicher ständigen Mitglieder, jedoch
-mit der Massgabe, dass sich bei Beschlüssen auf Grund des Kapitels VI und des Artikels 52 Absatz 3 die Streitparteien der Stimme enthalten.
+mit der Massgabe, dass sich bei Beschlüssen auf Grund des Kapitels VI und des
+Artikels 52 Absatz 3 die Streitparteien der Stimme enthalten.
 Art. 28
 
 Verfahren
 
-(1) Der Sicherheitsrat wird so organisiert, dass er seine Aufgaben ständig wahrnehmen kann. Jedes seiner Mitglieder muss zu diesem Zweck jederzeit am Sitz der Organisation vertreten sein.
-(2) Der Sicherheitsrat tritt regelmässig zu Sitzungen zusammen; bei diesen kann jedes seiner Mitglieder nach Wunsch durch ein Regierungsmitglied oder durch einen
+(1) Der Sicherheitsrat wird so organisiert, dass er seine Aufgaben ständig wahrnehmen kann. Jedes seiner Mitglieder muss zu diesem Zweck jederzeit am Sitz der
+Organisation vertreten sein.
+(2) Der Sicherheitsrat tritt regelmässig zu Sitzungen zusammen; bei diesen kann
+jedes seiner Mitglieder nach Wunsch durch ein Regierungsmitglied oder durch einen
 anderen eigens hierfür bestellten Delegierten vertreten sein.
-(3) Der Sicherheitsrat kann ausser am Sitz der Organisation auch an anderen Orten
-zusammentreten, wenn dies nach seinem Urteil seiner Arbeit am dienlichsten ist.
 
 8
 
@@ -325,6 +348,8 @@ Charta der Vereinten Nationen
 
 0.120
 
+(3) Der Sicherheitsrat kann ausser am Sitz der Organisation auch an anderen Orten
+zusammentreten, wenn dies nach seinem Urteil seiner Arbeit am dienlichsten ist.
 Art. 29
 Der Sicherheitsrat kann Nebenorgane einsetzen, soweit er dies zur Wahrnehmung
 seiner Aufgaben für erforderlich hält.
@@ -334,23 +359,23 @@ Verfahren für die Wahl seines Präsidenten.
 Art. 31
 Ein Mitglied der Vereinten Nationen, das nicht Mitglied des Sicherheitsrats ist, kann
 ohne Stimmrecht an der Erörterung jeder vor den Sicherheitsrat gebrachten Frage
-teilnehmen, wenn dieser der Auffassung ist, dass die Interessen dieses Mitglieds besonders betroffen sind.
+teilnehmen, wenn dieser der Auffassung ist, dass die Interessen dieses Mitglieds
+besonders betroffen sind.
 Art. 32
-Mitglieder der Vereinten Nationen, die nicht Mitglied des Sicherheitsrats sind, sowie Nichtmitgliedstaaten der Vereinten Nationen werden eingeladen, an den Erörterungen des Sicherheitsrats über eine Streitigkeit, mit der dieser befasst ist, ohne
-Stimmrecht teilzunehmen, wenn sie Streitpartei sind. Für die Teilnahme eines
-Nichtmitgliedstaats der Vereinten Nationen setzt der Sicherheitsrat die Bedingungen
-fest, die er für gerecht hält.
+Mitglieder der Vereinten Nationen, die nicht Mitglied des Sicherheitsrats sind, sowie
+Nichtmitgliedstaaten der Vereinten Nationen werden eingeladen, an den Erörterungen des Sicherheitsrats über eine Streitigkeit, mit der dieser befasst ist, ohne Stimmrecht teilzunehmen, wenn sie Streitpartei sind. Für die Teilnahme eines Nichtmitgliedstaats der Vereinten Nationen setzt der Sicherheitsrat die Bedingungen fest, die
+er für gerecht hält.
 
 Kapitel VI: Die friedliche Beilegung von Streitigkeiten
 Art. 33
 (1) Die Parteien einer Streitigkeit, deren Fortdauer geeignet ist, die Wahrung des
-Weltfriedens und der internationalen Sicherheit zu gefährden, bemühen sich zunächst um eine Beilegung durch Verhandlung, Untersuchung, Vermittlung, Vergleich, Schiedsspruch, gerichtliche Entscheidung, Inanspruchnahme regionaler Einrichtungen oder Abmachungen oder durch andere friedliche Mittel eigener Wahl.
+Weltfriedens und der internationalen Sicherheit zu gefährden, bemühen sich zunächst um eine Beilegung durch Verhandlung, Untersuchung, Vermittlung, Vergleich, Schiedsspruch, gerichtliche Entscheidung, Inanspruchnahme regionaler
+Einrichtungen oder Abmachungen oder durch andere friedliche Mittel eigener Wahl.
 (2) Der Sicherheitsrat fordert die Parteien auf, wenn er dies für notwendig hält, ihre
 Streitigkeit durch solche Mittel beizulegen.
 Art. 34
 Der Sicherheitsrat kann jede Streitigkeit sowie jede Situation, die zu internationalen
 Reibungen führen oder eine Streitigkeit hervorrufen könnte, untersuchen, um festzustellen, ob die Fortdauer der Streitigkeit oder der Situation die Wahrung des Weltfriedens und der internationalen Sicherheit gefährden könnte.
-
 9
 
 0.120
@@ -362,17 +387,19 @@ Art. 35
 der in Artikel 34 bezeichneten Art lenken.
 (2) Ein Nichtmitgliedstaat der Vereinten Nationen kann die Aufmerksamkeit des
 Sicherheitsrats oder der Generalversammlung auf jede Streitigkeit lenken, in der er
-Partei ist, wenn er im voraus hinsichtlich dieser Streitigkeit die in dieser Charta für
+Partei ist, wenn er im Voraus hinsichtlich dieser Streitigkeit die in dieser Charta für
 eine friedliche Beilegung festgelegten Verpflichtungen annimmt.
 (3) Das Verfahren der Generalversammlung in Angelegenheiten, auf die ihre Aufmerksamkeit gemäss diesem Artikel gelenkt wird, bestimmt sich nach den Artikeln
 11 und 12.
 Art. 36
 (1) Der Sicherheitsrat kann in jedem Stadium einer Streitigkeit im Sinne des Artikels 33 oder einer Situation gleicher Art geeignete Verfahren oder Methoden für
 deren Bereinigung empfehlen.
-(2) Der Sicherheitsrat soll alle Verfahren in Betracht ziehen, welche die Parteien
-zur Beilegung der Streitigkeit bereits angenommen haben.
-(3) Bei seinen Empfehlungen auf Grund dieses Artikels soll der Sicherheitsrat ferner berücksichtigen, dass Rechtsstreitigkeiten im allgemeinen von den Parteien dem
-Internationalen Gerichtshof im Einklang mit dessen Statut zu unterbreiten sind.
+(2) Der Sicherheitsrat soll alle Verfahren in Betracht ziehen, welche die Parteien zur
+Beilegung der Streitigkeit bereits angenommen haben.
+(3) Bei seinen Empfehlungen auf Grund dieses Artikels soll der Sicherheitsrat
+ferner berücksichtigen, dass Rechtsstreitigkeiten im Allgemeinen von den Parteien
+dem Internationalen Gerichtshof im Einklang mit dessen Statut3 zu unterbreiten
+sind.
 Art. 37
 (1) Gelingt es den Parteien einer Streitigkeit der in Artikel 33 bezeichneten Art
 nicht, diese mit den dort angegebenen Mitteln beizulegen, so legen sie die Streitigkeit dem Sicherheitsrat vor.
@@ -383,7 +410,11 @@ Unbeschadet der Artikel 33 bis 37 kann der Sicherheitsrat, wenn alle Parteien ei
 Streitigkeit dies beantragen, Empfehlungen zu deren friedlicher Beilegung an die
 Streitparteien richten.
 
+3
+
 10
+
+RS 0.193.501
 
 Charta der Vereinten Nationen
 
@@ -416,13 +447,15 @@ der Luft-, See- oder Landstreitkräfte von Mitgliedern der Vereinten Nationen ei
 Art. 43
 (1) Alle Mitglieder der Vereinten Nationen verpflichten sich, zur Wahrung des
 Weltfriedens und der internationalen Sicherheit dadurch beizutragen, dass sie nach
-Massgabe eines oder mehrerer Sonderabkommen dem Sicherheitsrat auf sein Ersuchen Streitkräfte zur Verfügung stellen, Beistand leisten und Erleichterungen einschliesslich des Durchmarschrechts gewähren, soweit dies zur Wahrung des Weltfriedens und der internationalen Sicherheit erforderlich ist.
+Massgabe eines oder mehrerer Sonderabkommen dem Sicherheitsrat auf sein Ersuchen Streitkräfte zur Verfügung stellen, Beistand leisten und Erleichterungen ein-
+
 11
 
 0.120
 
 Internationale Zusammenarbeit
 
+schliesslich des Durchmarschrechts gewähren, soweit dies zur Wahrung des Weltfriedens und der internationalen Sicherheit erforderlich ist.
 (2) Diese Abkommen haben die Zahl und Art der Streitkräfte, ihren Bereitschaftsgrad, ihren allgemeinen Standort sowie die Art der Erleichterungen und des Beistands vorzusehen.
 (3) Die Abkommen werden auf Veranlassung des Sicherheitsrats so bald wie möglich im Verhandlungswege ausgearbeitet. Sie werden zwischen dem Sicherheitsrat
 einerseits und Einzelmitgliedern oder Mitgliedergruppen andererseits geschlossen
@@ -436,28 +469,32 @@ Mitglieds teilzunehmen.
 Art. 45
 Um die Vereinten Nationen zur Durchführung dringender militärischer Massnahmen
 zu befähigen, halten Mitglieder der Organisation Kontingente ihrer Luftstreitkräfte
-zum sofortigen Einsatz bei gemeinsamen internationalen Zwangsmassnahmen bereit.
-Stärke und Bereitschaftsgrad dieser Kontingente sowie die Pläne für ihre gemeinsamen Massnahmen legt der Sicherheitsrat mit Unterstützung des Generalstabsausschusses im Rahmen der in Artikel 43 erwähnten Sonderabkommen fest.
+zum sofortigen Einsatz bei gemeinsamen internationalen Zwangsmassnahmen
+bereit. Stärke und Bereitschaftsgrad dieser Kontingente sowie die Pläne für ihre
+gemeinsamen Massnahmen legt der Sicherheitsrat mit Unterstützung des Generalstabsausschusses im Rahmen der in Artikel 43 erwähnten Sonderabkommen fest.
 Art. 46
 Die Pläne für die Anwendung von Waffengewalt werden vom Sicherheitsrat mit
 Unterstützung des Generalstabsausschusses aufgestellt.
 Art. 47
 (1) Es wird ein Generalstabsausschuss eingesetzt, um den Sicherheitsrat in allen
-Fragen zu beraten und zu unterstützen, die dessen militärische Bedürfnisse zur Wahrung des Weltfriedens und der internationalen Sicherheit, den Einsatz und die Führung der dem Sicherheitsrat zur Verfügung gestellten Streitkräfte, die Rüstungsregelung und eine etwaige Abrüstung betreffen.
+Fragen zu beraten und zu unterstützen, die dessen militärische Bedürfnisse zur
+Wahrung des Weltfriedens und der internationalen Sicherheit, den Einsatz und die
+Führung der dem Sicherheitsrat zur Verfügung gestellten Streitkräfte, die Rüstungsregelung und eine etwaige Abrüstung betreffen.
 (2) Der Generalstabsausschuss besteht aus den Generalstabschefs der ständigen
 Mitglieder des Sicherheitsrats oder ihren Vertretern. Ein nicht ständig im Ausschuss
 vertretenes Mitglied der Vereinten Nationen wird vom Ausschuss eingeladen, sich
 ihm zu assoziieren, wenn die Mitarbeit dieses Mitglieds für die wirksame Durchführung der Aufgaben des Ausschusses erforderlich ist.
 (3) Der Generalstabsausschuss ist unter der Autorität des Sicherheitsrats für die
 strategische Leitung aller dem Sicherheitsrat zur Verfügung gestellten Streitkräfte
-verantwortlich. Die Fragen bezüglich der Führung dieser Streitkräfte werden später
-geregelt.
+
 12
 
 Charta der Vereinten Nationen
 
 0.120
 
+verantwortlich. Die Fragen bezüglich der Führung dieser Streitkräfte werden später
+geregelt.
 (4) Der Generalstabsausschuss kann mit Ermächtigung des Sicherheitsrats nach
 Konsultation mit geeigneten regionalen Einrichtungen regionale Unterausschüsse
 einsetzen.
@@ -486,15 +523,14 @@ Sicherheit für erforderlich hält.
 
 Kapitel VIII: Regionale Abmachungen
 Art. 52
-(1) Diese Charta schliesst das Bestehen regionaler Abmachungen oder Einrichtungen zur Behandlung derjenigen die Wahrung des Weltfriedens und der internationalen Sicherheit betreffenden Angelegenheiten nicht aus, bei denen Massnahmen
-regionaler Art angebracht sind; Voraussetzung hierfür ist, dass diese Abmachungen
-
-13
+(1) Diese Charta schliesst das Bestehen regionaler Abmachungen oder Einrichtungen zur Behandlung derjenigen die Wahrung des Weltfriedens und der internationa13
 
 0.120
 
 Internationale Zusammenarbeit
 
+len Sicherheit betreffenden Angelegenheiten nicht aus, bei denen Massnahmen
+regionaler Art angebracht sind; Voraussetzung hierfür ist, dass diese Abmachungen
 oder Einrichtungen und ihr Wirken mit den Zielen und Grundsätzen der Vereinten
 Nationen vereinbar sind.
 (2) Mitglieder der Vereinten Nationen, die solche Abmachungen treffen oder solche
@@ -526,7 +562,6 @@ und sozialem Gebiet
 Art. 55
 Um jenen Zustand der Stabilität und Wohlfahrt herbeizuführen, der erforderlich ist,
 damit zwischen den Nationen friedliche und freundschaftliche, auf der Achtung vor
-dem Grundsatz der Gleichberechtigung und Selbstbestimmung der Völker beruhende Beziehungen herrschen, fördern die Vereinten Nationen
 
 14
 
@@ -534,6 +569,7 @@ Charta der Vereinten Nationen
 
 0.120
 
+dem Grundsatz der Gleichberechtigung und Selbstbestimmung der Völker beruhende Beziehungen herrschen, fördern die Vereinten Nationen
 a)
 
 die Verbesserung des Lebensstandards, die Vollbeschäftigung und die Voraussetzungen für wirtschaftlichen und sozialen Fortschritt und Aufstieg;
@@ -552,13 +588,15 @@ Sprache oder der Religion.
 Art. 56
 Alle Mitgliedstaaten verpflichten sich, gemeinsam und jeder für sich mit der Organisation zusammenzuarbeiten, um die in Artikel 55 dargelegten Ziele zu erreichen.
 Art. 57
-(1) Die verschiedenen durch zwischenstaatliche Übereinkünfte errichteten Sonderorganisationen, die auf den Gebieten der Wirtschaft, des Sozialwesens, der Kultur, der Erziehung, der Gesundheit und auf verwandten Gebieten weitreichende, in
-ihren massgebenden Urkunden umschriebene internationale Aufgaben zu erfüllen
-haben, werden gemäss Artikel 63 mit den Vereinten Nationen in Beziehung gebracht.
+(1) Die verschiedenen durch zwischenstaatliche Übereinkünfte errichteten Sonderorganisationen, die auf den Gebieten der Wirtschaft, des Sozialwesens, der Kultur,
+der Erziehung, der Gesundheit und auf verwandten Gebieten weit reichende, in ihren
+massgebenden Urkunden umschriebene internationale Aufgaben zu erfüllen haben,
+werden gemäss Artikel 63 mit den Vereinten Nationen in Beziehung gebracht.
 (2) Diese mit den Vereinten Nationen in Beziehung gebrachten Organisationen sind
-im folgenden als «Sonderorganisationen» bezeichnet.
+im Folgenden als «Sonderorganisationen» bezeichnet.
 Art. 58
-Die Organisation gibt Empfehlungen ab, um die Bestrebungen und Tätigkeiten dieser Sonderorganisationen zu koordinieren.
+Die Organisation gibt Empfehlungen ab, um die Bestrebungen und Tätigkeiten
+dieser Sonderorganisationen zu koordinieren.
 Art. 59
 Die Organisation veranlasst gegebenenfalls zwischen den in Betracht kommenden
 Staaten Verhandlungen zur Errichtung neuer Sonderorganisationen, soweit solche
@@ -581,7 +619,8 @@ Zusammensetzung
 (1) Der Wirtschafts- und Sozialrat besteht aus vierundfünfzig von der Generalversammlung gewählten Mitgliedern der Vereinten Nationen.
 (2) Vorbehaltlich des Absatzes 3 werden alljährlich achtzehn Mitglieder des Wirtschafts- und Sozialrats für drei Jahre gewählt. Ein ausscheidendes Mitglied kann
 unmittelbar wiedergewählt werden.
-(3) Bei der ersten Wahl, die nach Erhöhung der Zahl der Ratsmitglieder von siebenundzwanzig auf vierundfünfzig stattfindet, werden zusätzlich zu den Mitgliedern, die anstelle der neun Mitglieder gewählt werden, deren Amtszeit mit dem
+(3) Bei der ersten Wahl, die nach Erhöhung der Zahl der Ratsmitglieder von siebenundzwanzig auf vierundfünfzig stattfindet, werden zusätzlich zu den Mitgliedern,
+die anstelle der neun Mitglieder gewählt werden, deren Amtszeit mit dem
 betreffenden Jahr endet, siebenundzwanzig weitere Mitglieder des Wirtschafts- und
 Sozialrats gewählt. Die Amtszeit von neun dieser siebenundzwanzig zusätzlichen
 Mitglieder endet nach einem Jahr, diejenige von neun weiteren Mitgliedern nach
@@ -592,10 +631,11 @@ Art. 62
 Aufgaben und Befugnisse
 
 (1) Der Wirtschafts- und Sozialrat kann über internationale Angelegenheiten auf
-den Gebieten der Wirtschaft, des Sozialwesens, der Kultur, der Erziehung, der Gesundheit und auf verwandten Gebieten Untersuchungen durchführen oder bewirken
-sowie Berichte abfassen oder veranlassen; er kann zu jeder derartigen Angelegenheit
-an die Generalversammlung, die Mitglieder der Vereinten Nationen und die in Betracht kommenden Sonderorganisationen Empfehlungen richten.
-(2) Er kann Empfehlungen abgeben, um die Achtung und Verwirklichung der Menschenrechte und Grundfreiheiten für alle zu fördern.
+den Gebieten der Wirtschaft, des Sozialwesens, der Kultur, der Erziehung, der
+Gesundheit und auf verwandten Gebieten Untersuchungen durchführen oder bewirken sowie Berichte abfassen oder veranlassen; er kann zu jeder derartigen Angelegenheit an die Generalversammlung, die Mitglieder der Vereinten Nationen und die
+in Betracht kommenden Sonderorganisationen Empfehlungen richten.
+(2) Er kann Empfehlungen abgeben, um die Achtung und Verwirklichung der
+Menschenrechte und Grundfreiheiten für alle zu fördern.
 (3) Er kann über Angelegenheiten, für die er zuständig ist, Übereinkommen entwerfen und der Generalversammlung vorlegen.
 (4) Er kann nach den von den Vereinten Nationen festgesetzten Regeln internationale Konferenzen über Angelegenheiten einberufen, für die er zuständig ist.
 Art. 63
@@ -616,7 +656,8 @@ Art. 64
 den Sonderorganisationen regelmässig Berichte zu erhalten. Er kann mit den Mitgliedern der Vereinten Nationen und mit den Sonderorganisationen Abmachungen
 treffen, um Berichte über die Massnahmen zu erhalten, die zur Durchführung seiner
 Empfehlungen und der Empfehlungen der Generalversammlung über Angelegenheiten getroffen werden, für die er zuständig ist.
-(2) Er kann der Generalversammlung seine Bemerkungen zu diesen Berichten mitteilen.
+(2) Er kann der Generalversammlung seine Bemerkungen zu diesen Berichten
+mitteilen.
 Art. 65
 Der Wirtschafts- und Sozialrat kann dem Sicherheitsrat Auskünfte erteilen und ihn
 auf dessen Ersuchen unterstützen.
@@ -654,7 +695,9 @@ Beratungen der von ihm eingesetzten Kommissionen teilnehmen und dass seine
 eigenen Vertreter an den Beratungen der Sonderorganisationen teilnehmen.
 Art. 71
 Der Wirtschafts- und Sozialrat kann geeignete Abmachungen zwecks Konsultation
-mit nichtstaatlichen Organisationen treffen, die sich mit Angelegenheiten seiner Zuständigkeit befassen. Solche Abmachungen können mit internationalen Organisationen und, soweit angebracht, nach Konsultation des betreffenden Mitglieds der Vereinten Nationen auch mit nationalen Organisationen getroffen werden.
+mit nichtstaatlichen Organisationen treffen, die sich mit Angelegenheiten seiner
+Zuständigkeit befassen. Solche Abmachungen können mit internationalen Organisationen und, soweit angebracht, nach Konsultation des betreffenden Mitglieds der
+Vereinten Nationen auch mit nationalen Organisationen getroffen werden.
 Art. 72
 (1) Der Wirtschafts- und Sozialrat gibt sich eine Geschäftsordnung; in dieser regelt
 er auch das Verfahren für die Wahl seines Präsidenten.
@@ -676,7 +719,8 @@ des Weltfriedens und der internationalen Sicherheit das Wohl dieser Einwohner au
 a)
 
 den politischen, wirtschaftlichen, sozialen und erzieherischen Fortschritt, die
-gerechte Behandlung und den Schutz dieser Völker gegen Missbräuche unter gebührender Achtung vor ihrer Kultur zu gewährleisten;
+gerechte Behandlung und den Schutz dieser Völker gegen Missbräuche unter
+gebührender Achtung vor ihrer Kultur zu gewährleisten;
 
 b)
 
@@ -702,8 +746,9 @@ e)
 
 dem Generalsekretär mit der durch die Rücksichtnahme auf Sicherheit und
 Verfassung gebotenen Einschränkung zu seiner Unterrichtung regelmässig
-statistische und sonstige Informationen technischer Art über das Wirtschafts-, Sozial- und Erziehungswesen in den nicht unter die Kapitel XII
-und XIII fallenden Hoheitsgebieten zu übermitteln, für die sie verantwortlich sind.
+statistische und sonstige Informationen technischer Art über das Wirtschafts-, Sozial- und Erziehungswesen in den nicht unter die Kapitel XII und
+XIII fallenden Hoheitsgebieten zu übermitteln, für die sie verantwortlich
+sind.
 
 Art. 74
 Die Mitglieder der Vereinten Nationen sind sich ferner darin einig, dass die Politik,
@@ -713,7 +758,7 @@ auf dem allgemeinen Grundsatz der guten Nachbarschaft in sozialen, wirtschaftlic
 Kapitel XII: Das internationale Treuhandsystem
 Art. 75
 Die Vereinten Nationen errichten unter ihrer Autorität ein internationales Treuhandsystem für die Verwaltung und Beaufsichtigung der Hoheitsgebiete, die auf Grund
-späterer Einzelabkommen in dieses System einbezogen werden. Diese Hoheitsgebiete werden im folgenden als Treuhandgebiete bezeichnet.
+späterer Einzelabkommen in dieses System einbezogen werden. Diese Hoheitsgebiete werden im Folgenden als Treuhandgebiete bezeichnet.
 Art. 76
 Im Einklang mit den in Artikel 1 dieser Charta dargelegten Zielen der Vereinten
 Nationen dient das Treuhandsystem hauptsächlich folgenden Zwecken:
@@ -743,7 +788,6 @@ Staatsangehörigen in sozialen, wirtschaftlichen und Handelsangelegenheiten
 sowie die Gleichbehandlung dieser Staatsangehörigen in der Rechtspflege
 sicherzustellen, ohne jedoch die Verwirklichung der vorgenannten Zwecke
 zu beeinträchtigen; Artikel 80 bleibt unberührt.
-
 19
 
 0.120
@@ -775,10 +819,9 @@ Das Treuhandsystem findet keine Anwendung auf Hoheitsgebiete, die Mitglied der
 Vereinten Nationen geworden sind; die Beziehungen zwischen Mitgliedern beruhen
 auf der Achtung des Grundsatzes der souveränen Gleichheit.
 Art. 79
-Für jedes in das Treuhandsystem einzubeziehende Hoheitsgebiet werden die Treuhandbestimmungen einschliesslich aller ihrer Änderungen und Ergänzungen von
-den unmittelbar beteiligten Staaten, zu denen bei Mandatsgebieten eines Mitglieds
-der Vereinten Nationen auch die Mandatsmacht zählt, in Form eines Abkommens
-vereinbart; sie bedürfen der Genehmigung nach den Artikeln 83 und 85.
+Für jedes in das Treuhandsystem einzubeziehende Hoheitsgebiet werden die Treuhandbestimmungen einschliesslich aller ihrer Änderungen und Ergänzungen von den
+unmittelbar beteiligten Staaten, zu denen bei Mandatsgebieten eines Mitglieds der
+Vereinten Nationen auch die Mandatsmacht zählt, in Form eines Abkommens vereinbart; sie bedürfen der Genehmigung nach den Artikeln 83 und 85.
 Art. 80
 (1) Soweit in einzelnen, auf Grund der Artikel 77, 79 und 81 geschlossenen Treuhandabkommen zur Einbeziehung eines Treuhandgebiets in das Treuhandsystem
 nichts anderes vereinbart wird und solange derartige Abkommen noch nicht geschlossen sind, ist dieses Kapitel nicht so auszulegen, als ändere es unmittelbar oder
@@ -794,25 +837,30 @@ Charta der Vereinten Nationen
 0.120
 
 Art. 81
-Jedes Treuhandabkommen enthält die Bestimmungen, nach denen das Treuhandgebiet zu verwalten ist, und bezeichnet die verwaltende Obrigkeit. Diese, im folgenden als «Verwaltungsmacht» bezeichnet, kann ein Staat oder eine Staatengruppe
+Jedes Treuhandabkommen enthält die Bestimmungen, nach denen das Treuhandgebiet zu verwalten ist, und bezeichnet die verwaltende Obrigkeit. Diese, im Folgenden als «Verwaltungsmacht» bezeichnet, kann ein Staat oder eine Staatengruppe
 oder die Organisation selbst sein.
 Art. 82
 Jedes Treuhandabkommen kann eine oder mehrere strategische Zonen bezeichnen,
-die das ganze Treuhandgebiet, für welches das Abkommen gilt, oder einen Teil davon umfassen; Sonderabkommen nach Artikel 43 bleiben unberührt.
+die das ganze Treuhandgebiet, für welches das Abkommen gilt, oder einen Teil
+davon umfassen; Sonderabkommen nach Artikel 43 bleiben unberührt.
 Art. 83
-(1) Alle Aufgaben der Vereinten Nationen in bezug auf strategische Zonen, einschliesslich der Genehmigung der Treuhandabkommen sowie ihrer Änderungen und
+(1) Alle Aufgaben der Vereinten Nationen in Bezug auf strategische Zonen, einschliesslich der Genehmigung der Treuhandabkommen sowie ihrer Änderungen und
 Ergänzungen, nimmt der Sicherheitsrat wahr.
-(2) Die in Artikel 76 dargelegten Hauptzwecke gelten auch für die Bevölkerung jeder strategischen Zone.
+(2) Die in Artikel 76 dargelegten Hauptzwecke gelten auch für die Bevölkerung
+jeder strategischen Zone.
 (3) Unter Beachtung der Treuhandabkommen nimmt der Sicherheitsrat vorbehaltlich der Sicherheitserfordernisse die Unterstützung des Treuhandrats in Anspruch,
 um im Rahmen des Treuhandsystems diejenigen Aufgaben der Vereinten Nationen
 wahrzunehmen, die politische, wirtschaftliche, soziale und erzieherische Angelegenheiten in den strategischen Zonen betreffen.
 Art. 84
 Die Verwaltungsmacht hat die Pflicht, dafür zu sorgen, dass das Treuhandgebiet
-seinen Beitrag zur Wahrung des Weltfriedens und der internationalen Sicherheit leistet. Zu diesem Zweck kann sie freiwillige Streitkräfte, Erleichterungen und Beistand von dem Treuhandgebiet in Anspruch nehmen, um die Verpflichtungen zu
+seinen Beitrag zur Wahrung des Weltfriedens und der internationalen Sicherheit
+leistet. Zu diesem Zweck kann sie freiwillige Streitkräfte, Erleichterungen und
+Beistand von dem Treuhandgebiet in Anspruch nehmen, um die Verpflichtungen zu
 erfüllen, die sie in dieser Hinsicht gegenüber dem Sicherheitsrat übernommen hat,
-und um die örtliche Verteidigung und die Aufrechterhaltung von Recht und Ordnung innerhalb des Treuhandgebiets sicherzustellen.
+und um die örtliche Verteidigung und die Aufrechterhaltung von Recht und Ordnung
+innerhalb des Treuhandgebiets sicherzustellen.
 Art. 85
-(1) Die Aufgaben der Vereinten Nationen in bezug auf Treuhandabkommen für alle
+(1) Die Aufgaben der Vereinten Nationen in Bezug auf Treuhandabkommen für alle
 nicht als strategische Zonen bezeichneten Gebiete, einschliesslich der Genehmigung
 der Treuhandabkommen sowie ihrer Änderungen und Ergänzungen, werden von der
 Generalversammlung wahrgenommen.
@@ -875,7 +923,8 @@ diese und sonstige Massnahmen in Übereinstimmung mit den Treuhandabkommen treff
 Art. 88
 Der Treuhandrat arbeitet einen Fragebogen über den politischen, wirtschaftlichen,
 sozialen und erzieherischen Fortschritt der Einwohner jedes Treuhandgebiets aus;
-die Verwaltungsmacht jedes Treuhandgebiets, für das die Generalversammlung zuständig ist, erstattet dieser auf Grund des Fragebogens alljährlich Bericht.
+die Verwaltungsmacht jedes Treuhandgebiets, für das die Generalversammlung
+zuständig ist, erstattet dieser auf Grund des Fragebogens alljährlich Bericht.
 Art. 89
 
 Abstimmung
@@ -906,25 +955,29 @@ zuständig sind.
 Kapitel XIV: Der Internationale Gerichtshof
 Art. 92
 Der Internationale Gerichtshof ist das Hauptrechtsprechungsorgan der Vereinten
-Nationen. Er nimmt seine Aufgaben nach Massgabe des beigefügten Statuts wahr,
+Nationen. Er nimmt seine Aufgaben nach Massgabe des beigefügten Statuts4 wahr,
 das auf dem Statut des Ständigen Internationalen Gerichtshofs beruht und Bestandteil dieser Charta ist.
 Art. 93
 (1) Alle Mitglieder der Vereinten Nationen sind ohne weiteres Vertragsparteien des
-Statuts des Internationalen Gerichtshofs.
+Statuts des Internationalen Gerichtshofs5.
 (2) Ein Staat, der nicht Mitglied der Vereinten Nationen ist, kann zu Bedingungen,
 welche die Generalversammlung jeweils auf Empfehlung des Sicherheitsrats festsetzt, Vertragspartei des Statuts des Internationalen Gerichtshofs werden.
 Art. 94
 (1) Jedes Mitglied der Vereinten Nationen verpflichtet sich, bei jeder Streitigkeit, in
 der es Partei ist, die Entscheidung des Internationalen Gerichtshofs zu befolgen.
 (2) Kommt eine Streitpartei ihren Verpflichtungen aus einem Urteil des Gerichtshofs nicht nach, so kann sich die andere Partei an den Sicherheitsrat wenden; dieser
-kann, wenn er es für erforderlich hält, Empfehlungen abgeben oder Massnahmen beschliessen, um dem Urteil Wirksamkeit zu verschaffen.
+kann, wenn er es für erforderlich hält, Empfehlungen abgeben oder Massnahmen
+beschliessen, um dem Urteil Wirksamkeit zu verschaffen.
 Art. 95
 Diese Charta schliesst nicht aus, dass Mitglieder der Vereinten Nationen auf Grund
 bestehender oder künftiger Abkommen die Beilegung ihrer Streitigkeiten anderen
 Gerichten zuweisen.
-Art. 96
-(1) Die Generalversammlung oder der Sicherheitsrat kann über jede Rechtsfrage ein
-Gutachten des Internationalen Gerichtshofs anfordern.
+
+4
+5
+
+RS 0.193.501
+RS 0.193.501
 
 23
 
@@ -932,6 +985,9 @@ Gutachten des Internationalen Gerichtshofs anfordern.
 
 Internationale Zusammenarbeit
 
+Art. 96
+(1) Die Generalversammlung oder der Sicherheitsrat kann über jede Rechtsfrage ein
+Gutachten des Internationalen Gerichtshofs anfordern.
 (2) Andere Organe der Vereinten Nationen und Sonderorganisationen können mit
 jeweiliger Ermächtigung durch die Generalversammlung ebenfalls Gutachten des
 Gerichtshofs über Rechtsfragen anfordern, die sich in ihrem Tätigkeitsbereich stellen.
@@ -951,18 +1007,21 @@ Art. 100
 Organisation Weisungen weder erbitten noch entgegennehmen. Sie haben jede
 Handlung zu unterlassen, die ihrer Stellung als internationale, nur der Organisation
 verantwortliche Bedienstete abträglich sein könnte.
-(2) Jedes Mitglied der Vereinten Nationen verpflichtet sich, den ausschliesslich internationalen Charakter der Verantwortung des Generalsekretärs und der sonstigen
-Bediensteten zu achten und nicht zu versuchen, sie bei der Wahrnehmung ihrer Aufgaben zu beeinflussen.
-Art. 101
-(1) Die Bediensteten werden vom Generalsekretär im Einklang mit Regelungen
-ernannt, welche die Generalversammlung erlässt.
-(2) Dem Wirtschafts- und Sozialrat, dem Treuhandrat und erforderlichenfalls anderen Organen der Vereinten Nationen werden geeignete ständige Bedienstete zugeteilt. Sie gehören dem Sekretariat an.
+(2) Jedes Mitglied der Vereinten Nationen verpflichtet sich, den ausschliesslich
+internationalen Charakter der Verantwortung des Generalsekretärs und der sonstigen
+Bediensteten zu achten und nicht zu versuchen, sie bei der Wahrnehmung ihrer
+Aufgaben zu beeinflussen.
+
 24
 
 Charta der Vereinten Nationen
 
 0.120
 
+Art. 101
+(1) Die Bediensteten werden vom Generalsekretär im Einklang mit Regelungen
+ernannt, welche die Generalversammlung erlässt.
+(2) Dem Wirtschafts- und Sozialrat, dem Treuhandrat und erforderlichenfalls anderen Organen der Vereinten Nationen werden geeignete ständige Bedienstete zugeteilt. Sie gehören dem Sekretariat an.
 (3) Bei der Einstellung der Bediensteten und der Regelung ihres Dienstverhältnisses
 gilt als ausschlaggebend der Gesichtspunkt, dass es notwendig ist, ein Höchstmass
 an Leistungsfähigkeit, fachlicher Eignung und Ehrenhaftigkeit zu gewährleisten. Der
@@ -975,7 +1034,8 @@ Art. 102
 Vereinten Nationen nach dem Inkrafttreten dieser Charta schliesst, werden so bald
 wie möglich beim Sekretariat registriert und von ihm veröffentlicht.
 (2) Werden solche Verträge oder internationalen Übereinkünfte nicht nach Absatz 1
-registriert, so können sich ihre Vertragsparteien bei einem Organ der Vereinten Nationen nicht auf sie berufen.
+registriert, so können sich ihre Vertragsparteien bei einem Organ der Vereinten
+Nationen nicht auf sie berufen.
 Art. 103
 Widersprechen sich die Verpflichtungen von Mitgliedern der Vereinten Nationen
 aus dieser Charta und ihre Verpflichtungen aus anderen internationalen Übereinkünften, so haben die Verpflichtungen aus dieser Charta Vorrang.
@@ -988,8 +1048,6 @@ Immunitäten, die zur Verwirklichung ihrer Ziele erforderlich sind.
 (2) Vertreter der Mitglieder der Vereinten Nationen und Bedienstete der Organisation geniessen ebenfalls die Vorrechte und Immunitäten, deren sie bedürfen, um ihre
 mit der Organisation zusammenhängenden Aufgaben in voller Unabhängigkeit
 wahrnehmen zu können.
-(3) Die Generalversammlung kann Empfehlungen abgeben, um die Anwendung der
-Absätze 1 und 2 im einzelnen zu regeln, oder sie kann den Mitgliedern der Vereinten Nationen zu diesem Zweck Übereinkommen vorschlagen.
 
 25
 
@@ -997,16 +1055,21 @@ Absätze 1 und 2 im einzelnen zu regeln, oder sie kann den Mitgliedern der Verei
 
 Internationale Zusammenarbeit
 
+(3) Die Generalversammlung kann Empfehlungen abgeben, um die Anwendung der
+Absätze 1 und 2 im Einzelnen zu regeln, oder sie kann den Mitgliedern der Vereinten Nationen zu diesem Zweck Übereinkommen vorschlagen.
+
 Kapitel XVII: Übergangsbestimmungen betreffend die Sicherheit
 Art. 106
 Bis das Inkrafttreten von Sonderabkommen der in Artikel 43 bezeichneten Art den
 Sicherheitsrat nach seiner Auffassung befähigt, mit der Ausübung der ihm in Artikel 42 zugewiesenen Verantwortlichkeiten zu beginnen, konsultieren die Parteien
 der am 30. Oktober 1943 in Moskau unterzeichneten Viermächte-Erklärung und
-Frankreich nach Absatz 5 dieser Erklärung einander und gegebenenfalls andere Mitglieder der Vereinten Nationen, um gemeinsam alle etwa erforderlichen Massnahmen zur Wahrung des Weltfriedens und der internationalen Sicherheit im Namen
+Frankreich nach Absatz 5 dieser Erklärung einander und gegebenenfalls andere
+Mitglieder der Vereinten Nationen, um gemeinsam alle etwa erforderlichen Massnahmen zur Wahrung des Weltfriedens und der internationalen Sicherheit im Namen
 der Organisation zu treffen.
 Art. 107
-Massnahmen, welche die hierfür verantwortlichen Regierungen als Folge des Zweiten Weltkriegs in bezug auf einen Staat ergreifen oder genehmigen, der während
-dieses Krieges Feind eines Unterzeichnerstaats dieser Charta war, werden durch diese Charta weder ausser Kraft gesetzt noch untersagt.
+Massnahmen, welche die hierfür verantwortlichen Regierungen als Folge des Zweiten Weltkriegs in Bezug auf einen Staat ergreifen oder genehmigen, der während
+dieses Krieges Feind eines Unterzeichnerstaats dieser Charta war, werden durch
+diese Charta weder ausser Kraft gesetzt noch untersagt.
 
 Kapitel XVIII: Änderungen
 Art. 108
@@ -1019,15 +1082,16 @@ einer Zweidrittelmehrheit der Mitglieder der Generalversammlung und durch Beschl
 (2) Jede Änderung dieser Charta, die von der Konferenz mit Zweidrittelmehrheit
 empfohlen wird, tritt in Kraft, sobald sie von zwei Dritteln der Mitglieder der Vereinten Nationen einschliesslich aller ständigen Mitglieder des Sicherheitsrats nach
 Massgabe ihres Verfassungsrechts ratifiziert worden ist.
-(3) Ist eine solche Konferenz nicht vor der zehnten Jahrestagung der Generalversammlung nach Inkrafttreten dieser Charta zusammengetreten, so wird der Vorschlag, eine solche Konferenz einzuberufen, auf die Tagesordnung jener Tagung gesetzt; die Konferenz findet statt, wenn dies durch Beschluss der Mehrheit der Mit-
-
 26
 
 Charta der Vereinten Nationen
 
 0.120
 
-glieder der Generalversammlung und durch Beschluss von sieben beliebigen Mitgliedern des Sicherheitsrats bestimmt wird.
+(3) Ist eine solche Konferenz nicht vor der zehnten Jahrestagung der Generalversammlung nach Inkrafttreten dieser Charta zusammengetreten, so wird der Vorschlag, eine solche Konferenz einzuberufen, auf die Tagesordnung jener Tagung
+gesetzt; die Konferenz findet statt, wenn dies durch Beschluss der Mehrheit der
+Mitglieder der Generalversammlung und durch Beschluss von sieben beliebigen
+Mitgliedern des Sicherheitsrats bestimmt wird.
 
 Kapitel XIX: Ratifizierung und Unterzeichnung
 Art. 110
@@ -1035,10 +1099,9 @@ Art. 110
 Massgabe ihres Verfassungsrechts.
 (2) Die Ratifikationsurkunden werden bei der Regierung der Vereinigten Staaten
 von Amerika hinterlegt; diese notifiziert jede Hinterlegung allen Unterzeichnerstaaten sowie dem Generalsekretär der Organisation, sobald er ernannt ist.
-(3) Diese Charta tritt in Kraft, sobald die Republik China, Frankreich, die Union
-der Sozialistischen Sowjetrepubliken, das Vereinigte Königreich Grossbritannien
-und Nordirland und die Vereinigten Staaten von Amerika sowie die Mehrheit der
-anderen Unterzeichnerstaaten ihre Ratifikationsurkunden hinterlegt haben. Die Regierung der Vereinigten Staaten von Amerika errichtet sodann über die Hinterlegung
+(3) Diese Charta tritt in Kraft, sobald die Republik China, Frankreich, die Union der
+Sozialistischen Sowjetrepubliken, das Vereinigte Königreich Grossbritannien und
+Nordirland und die Vereinigten Staaten von Amerika sowie die Mehrheit der anderen Unterzeichnerstaaten ihre Ratifikationsurkunden hinterlegt haben. Die Regierung der Vereinigten Staaten von Amerika errichtet sodann über die Hinterlegung
 der Ratifikationsurkunden ein Protokoll, von dem sie allen Unterzeichnerstaaten
 Abschriften übermittelt.
 (4) Die Unterzeichnerstaaten dieser Charta, die sie nach ihrem Inkrafttreten ratifizieren, werden mit dem Tag der Hinterlegung ihrer Ratifikationsurkunde ursprüngliche Mitglieder der Vereinten Nationen.
@@ -1057,7 +1120,7 @@ Geschehen in der Stadt San Francisco am 26. Juni 1945.
 
 Internationale Zusammenarbeit
 
-Geltungsbereich der Charta am 31. März 2003
+Geltungsbereich am 12. September 20066
 Vertragsstaaten
 
 Afghanistana
@@ -1101,9 +1164,8 @@ Dominikanische Republikb
 Dschibutic
 Ecuadorb
 El Salvadorb
-Eritreac
-Estlandc
-Fidschic
+6
+
 28
 
 Ratifikation
@@ -1201,9 +1263,6 @@ In-Kraft-Treten
 20. September
 21. Dezember
 24. Oktober
-28. Mai
-17. September
-13. Oktober
 
 1946
 1945
@@ -1246,9 +1305,9 @@ In-Kraft-Treten
 1977
 1945
 1945
-1993
-1991
-1970
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.120
 
@@ -1256,6 +1315,9 @@ Charta der Vereinten Nationen
 
 Vertragsstaaten
 
+Eritreac
+Estlandc
+Fidschic
 Finnlandc
 Frankreichb
 Gabunc
@@ -1298,10 +1360,6 @@ Kongo (Kinshasa)c
 Korea (Nord-)c
 Korea (Süd-)c
 Kroatienc d
-Kubab
-Kuwaitc
-Laosc
-Lesothoc
 
 Ratifikation
 
@@ -1339,10 +1397,9 @@ In-Kraft-Treten
 
 1945
 
-15. Oktober
-
-1945
-
+28. Mai
+17. September
+13. Oktober
 14. Dezember
 24. Oktober
 20. September
@@ -1385,11 +1442,10 @@ In-Kraft-Treten
 17. September
 17. September
 22. Mai
-24. Oktober
-14. Mai
-14. Dezember
-17. Oktober
 
+1993
+1991
+1970
 1955
 1945
 1960
@@ -1432,16 +1488,20 @@ In-Kraft-Treten
 1991
 1991
 1992
-1945
-1963
-1955
-1966
 29
 
 0.120
 
+Internationale Zusammenarbeit
+
 Vertragsstaaten
 
+Ratifikation
+
+Kubab
+Kuwaitc
+Laosc
+Lesothoc
 Lettlandc
 Libanonb
 Liberiab
@@ -1465,6 +1525,7 @@ Mikronesienc
 Moldauc
 Monacoc
 Mongoleic
+Montenegroa
 Mosambikc
 Myanmarc
 Namibiac
@@ -1482,19 +1543,10 @@ Pakistana
 Palauc
 Panamab
 Papua-Neuguineac
-Paraguayb
-Perub
-Philippinenb
-Polenb
-Portugalc
-Ruandac
-30
 
-Internationale Zusammenarbeit
+15. Oktober
 
-Ratifikation
-
-In-Kraft-Treten
+1945
 
 15. Oktober
 2. November
@@ -1526,16 +1578,14 @@ In-Kraft-Treten
 
 1945
 
-12. Oktober
-31. Oktober
-11. Oktober
+30
+
+In-Kraft-Treten
+
 24. Oktober
-
-1945
-1945
-1945
-1945
-
+14. Mai
+14. Dezember
+17. Oktober
 17. September
 24. Oktober
 2. November
@@ -1559,6 +1609,7 @@ In-Kraft-Treten
 2. März
 28. Mai
 27. Oktober
+28. Juni
 16. September
 19. April
 23. April
@@ -1576,13 +1627,11 @@ In-Kraft-Treten
 15. Dezember
 13. November
 10. Oktober
-24. Oktober
-31. Oktober
-24. Oktober
-24. Oktober
-14. Dezember
-18. September
 
+1945
+1963
+1955
+1966
 1991
 1945
 1945
@@ -1606,6 +1655,7 @@ In-Kraft-Treten
 1992
 1993
 1961
+2006
 1975
 1948
 1990
@@ -1623,12 +1673,6 @@ In-Kraft-Treten
 1994
 1945
 1975
-1945
-1945
-1945
-1945
-1955
-1962
 
 0.120
 
@@ -1636,6 +1680,16 @@ Charta der Vereinten Nationen
 
 Vertragsstaaten
 
+Ratifikation
+
+In-Kraft-Treten
+
+Paraguayb
+Perub
+Philippinenb
+Polenb
+Portugalc
+Ruandac
 Rumänienc
 Russlandb
 Salomoninselnc
@@ -1647,7 +1701,7 @@ Saudi-Arabienb
 Schwedena
 Schweiz* c
 Senegalc
-Serbien und Montenegroc d
+Serbienc d
 Seychellenc
 Sierra Leonec
 Simbabwec
@@ -1675,17 +1729,16 @@ Tongac
 Trinidad und Tobagoc
 Tschadc
 Tschechische Republikc g
-Tunesienc
-Türkeib
-Turkmenistanc
-Tuvaluc
-Ugandac
-Ukraineb
-Ungarnc
 
-Ratifikation
+12. Oktober
+31. Oktober
+11. Oktober
+24. Oktober
 
-In-Kraft-Treten
+1945
+1945
+1945
+1945
 
 24. Oktober
 
@@ -1703,14 +1756,12 @@ In-Kraft-Treten
 
 1945
 
-28. September
-
-1945
-
 24. Oktober
-
-1945
-
+31. Oktober
+24. Oktober
+24. Oktober
+14. Dezember
+18. September
 14. Dezember
 24. Oktober
 19. September
@@ -1735,6 +1786,12 @@ In-Kraft-Treten
 23. September
 18. September
 
+1945
+1945
+1945
+1945
+1955
+1962
 1955
 1945
 1978
@@ -1774,13 +1831,6 @@ In-Kraft-Treten
 18. September
 20. September
 19. Januar
-12. November
-24. Oktober
-2. März
-5. September
-25. Oktober
-24. Oktober
-14. Dezember
 
 1980
 1945
@@ -1797,13 +1847,6 @@ In-Kraft-Treten
 1962
 1960
 1993
-1956
-1945
-1992
-2000
-1962
-1945
-1955
 31
 
 0.120
@@ -1814,17 +1857,26 @@ Internationale Zusammenarbeit
 
 Ratifikation
 
+Tunesienc
+Türkeib
+28. September
+Turkmenistanc
+Tuvaluc
+Ugandac
+Ukraineb
+24. Oktober
+Ungarnc
 Uruguayb
 18. Dezember
 Usbekistanc
 Vanuatuc
-15. November
 Venezuelab
+15. November
 Vereinigte Arabische Emiratec
 8. August
 Vereinigte Staatenb
-20. Oktober
 Vereinigtes Königreichb
+20. Oktober
 Vietnamc
 Zentralafrikanische Republikc
 Zypernc
@@ -1845,10 +1897,20 @@ g
 In-Kraft-Treten
 
 1945
+
+1945
+1945
 1945
 1945
 1945
 
+12. November
+24. Oktober
+2. März
+5. September
+25. Oktober
+24. Oktober
+14. Dezember
 18. Dezember
 2. März
 15. September
@@ -1860,6 +1922,13 @@ In-Kraft-Treten
 20. September
 20. September
 
+1956
+1945
+1992
+2000
+1962
+1945
+1955
 1945
 1992
 1981
@@ -1873,18 +1942,21 @@ In-Kraft-Treten
 
 Beitrittsgesuch der Schweiz mit Neutralitätserklärung, siehe hiernach.
 nach Artikel 4 der Charta aufgenommenes Mitglied (In-Kraft-Treten gemäss internem
-provisorischem Reglement der Generalversammlung, d.h. am Datum der Hinterlegung
-der Beitrittsurkunde)
+provisorischem Reglement der Generalversammlung, d.h. am Datum der Hinterlegung der
+Beitrittsurkunde)
 ursprüngliches Mitglied der Vereinten Nationen nach Artikel 3 der Charta
 nach Artikel 4 der Charta aufgenommenes Mitglied
-Die Sozialistische Bundesrepublik Jugoslawien war bis zu ihrer Aufteilung eines der ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta (Ratifikation:
+Die Sozialistische Bundesrepublik Jugoslawien war bis zu ihrer Aufteilung eines der
+ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta (Ratifikation:
 19.10.1945 / In-Kraft-Treten: 24.10.1945).
-Am 20.01.1965 hat Indonesien seinen Entscheid bekannt gegeben, sich von der UNO zurückzuziehen. Am 28.09.1966 hat die Generalversammlung vom Entscheid Indonesiens
+Am 20.01.1965 hat Indonesien seinen Entscheid bekannt gegeben, sich von der UNO
+zurückzuziehen. Am 28.09.1966 hat die Generalversammlung vom Entscheid Indonesiens
 vom 19.09.1966, seine Teilnahme an den Tätigkeiten der UNO wieder aufzunehmen,
 Kenntnis genommen und seine Vertreter eingeladen, der Versammlung beizuwohnen.
 Am 16.09.1963 wurden Singapur, Sabah (Nordborneo) und Sarawak in den Malaiischen
 Bund (Malaysia) aufgenommen. Singapur erlangte seine Unabhängigkeit am 09.08.1965.
-Die Tschechoslowakei war bis zu ihrer Auflösung am 31.12.1992 ursprüngliches Mitglied der Vereinten Nationen nach Artikel 3 der Charta (Ratifikation: 19.10.1945/
+Die Tschechoslowakei war bis zu ihrer Auflösung am 31.12.1992 ursprüngliches Mitglied
+der Vereinten Nationen nach Artikel 3 der Charta (Ratifikation: 19.10.1945/
 In-Kraft-Treten 24.10.1945).
 
 Charta der Vereinten Nationen

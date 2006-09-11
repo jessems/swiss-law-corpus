@@ -4,8 +4,8 @@ sr: "0.120"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/160"
 title: "Charte des Nations Unies du 26 juin 1945"
 lang: "fr"
-version: "2002-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20020910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20020910-fr-pdf-a.pdf"
+version: "2006-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20060912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20060912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Déclaration d’acceptation des obligations contenues dans
 la Charte de l’ONU déposée par la Suisse le 10 septembre 2002
 Entrée en vigueur pour la Suisse le 10 septembre 2002
 
-(Etat le 29 avril 2003)
+(Etat le 24 octobre 2006)
 
 Nous, peuples des Nations Unies, résolus
 à préserver les générations futures du fléau de la guerre qui deux fois en l’espace
@@ -39,8 +39,9 @@ usage de la force des armes, sauf dans l’intérêt commun,
 à recourir aux institutions internationales pour favoriser le progrès économique et
 social de tous les peuples,
 avons décidé d’associer nos efforts pour réaliser ces desseins.
-En conséquence, nos gouvernements respectifs, par l’intermédiaire de leurs représentants, réunis en la ville de San Francisco, et munis de pleins pouvoirs reconnus
-en bonne et due forme, ont adopté la présente Charte des Nations Unies et établissent par les présentes une organisation internationale qui prendra le nom de Nations
+En conséquence, nos gouvernements respectifs, par l’intermédiaire de leurs représentants, réunis en la ville de San Francisco, et munis de pleins pouvoirs reconnus en
+bonne et due forme, ont adopté la présente Charte des Nations Unies et établissent
+par les présentes une organisation internationale qui prendra le nom de Nations
 Unies.
 
 RO 2003 866; FF 2001 1170
@@ -120,18 +121,17 @@ inhérents à la qualité de Membre. L’exercice de ces droits et privilèges p
 Art. 6
 Si un Membre de l’Organisation enfreint de manière persistante les principes énoncés dans la présente Charte, il peut être exclu de l’Organisation par l’Assemblée générale sur recommandation du Conseil de sécurité.
 
-Chapitre III Organes
-Art. 7
-(1) Il est créé comme organes principaux de l’Organisation des Nations Unies: une
-Assemblée générale, un Conseil de sécurité, un Conseil économique et social, un
-Conseil de tutelle, une Cour internationale de Justice et un Secrétariat.
-
 3
 
 0.120
 
 Coopération internationale
 
+Chapitre III Organes
+Art. 7
+(1) Il est créé comme organes principaux de l’Organisation des Nations Unies: une
+Assemblée générale, un Conseil de sécurité, un Conseil économique et social, un
+Conseil de tutelle, une Cour internationale de Justice et un Secrétariat.
 (2) Les organes subsidiaires qui se révéleraient nécessaires pourront être créés
 conformément à la présente Charte.
 Art. 8
@@ -161,10 +161,6 @@ de la paix et de la sécurité internationales dont elle aura été saisie par l
 Membre de l’Organisation conformément aux dispositions du par. 2 de l’art. 35, et,
 sous réserve de l’art. 12, faire sur toutes questions de ce genre des recommandations
 soit à l’Etat ou aux Etats intéressés, soit au Conseil de sécurité, soit aux Etats et au
-Conseil de sécurité. Toute question de ce genre qui appelle une action est renvoyée
-au Conseil de sécurité par l’Assemblée générale, avant ou après discussion.
-(3) L’Assemblée générale peut attirer l’attention du Conseil de sécurité sur les situations qui semblent devoir mettre en danger la paix et la sécurité internationales.
-(4) Les pouvoirs de l’Assemblée générale énumérés dans le présent article ne limitent pas la portée générale de l’art. 10.
 
 4
 
@@ -172,12 +168,16 @@ Charte des Nations Unies
 
 0.120
 
+Conseil de sécurité. Toute question de ce genre qui appelle une action est renvoyée
+au Conseil de sécurité par l’Assemblée générale, avant ou après discussion.
+(3) L’Assemblée générale peut attirer l’attention du Conseil de sécurité sur les situations qui semblent devoir mettre en danger la paix et la sécurité internationales.
+(4) Les pouvoirs de l’Assemblée générale énumérés dans le présent article ne limitent pas la portée générale de l’art. 10.
 Art. 12
 (1) Tant que le Conseil de sécurité remplit, à l’égard d’un différend ou d’une situation quelconque, les fonctions qui lui sont attribuées par la présente Charte, l'Assemblée générale ne doit faire aucune recommandation sur ce différend ou cette situation, à moins que le Conseil de sécurité ne le lui demande.
 (2) Le Secrétaire général, avec l’assentiment du Conseil de sécurité, porte à la connaissance de l’Assemblée générale, lors de chaque session, les affaires relatives au
-maintien de la paix et de la sécurité internationales dont s’occupe le Conseil de sécurité; il avise de même l’Assemblée générale ou, si l’Assemblée générale ne siège pas,
-les Membres de l’Organisation, dès que le Conseil de sécurité cesse de s’occuper
-desdites affaires.
+maintien de la paix et de la sécurité internationales dont s’occupe le Conseil de sécurité; il avise de même l’Assemblée générale ou, si l’Assemblée générale ne siège
+pas, les Membres de l’Organisation, dès que le Conseil de sécurité cesse de
+s’occuper desdites affaires.
 Art. 13
 (1) L’Assemblée générale provoque des études et fait des recommandations en vue
 de:
@@ -200,11 +200,6 @@ soit l’origine, qui lui semble de nature à nuire au bien général ou à comp
 relations amicales entre nations, y compris les situations résultant d’une infraction
 aux dispositions de la présente Charte où sont énoncés les buts et les principes des
 Nations Unies.
-Art. 15
-(1) L’Assemblée générale reçoit et étudie les rapports annuels et les rapports
-spéciaux du Conseil de sécurité; ces rapports comprennent un compte rendu des mesures que le Conseil de sécurité a décidées ou prises pour maintenir la paix et la sécurité internationales.
-(2) L’Assemblée générale reçoit et étudie les rapports des autres organes de
-l’Organisation.
 
 5
 
@@ -212,6 +207,11 @@ l’Organisation.
 
 Coopération internationale
 
+Art. 15
+(1) L’Assemblée générale reçoit et étudie les rapports annuels et les rapports
+spéciaux du Conseil de sécurité; ces rapports comprennent un compte rendu des mesures que le Conseil de sécurité a décidées ou prises pour maintenir la paix et la sécurité internationales.
+(2) L’Assemblée générale reçoit et étudie les rapports des autres organes de
+l’Organisation.
 Art. 16
 L’Assemblée générale remplit, en ce qui concerne le régime international de tutelle,
 les fonctions qui lui sont dévolues en vertu des Chapitres XII et XIII; entre autres,
@@ -239,6 +239,13 @@ Membres, l’exclusion de Membres, les questions relatives au fonctionnement du
 régime de tutelle et les questions budgétaires.
 (3) Les décisions sur d’autres questions, y compris la détermination de nouvelles
 catégories de questions à trancher à la majorité des deux tiers, sont prises à la majorité des membres présents et votants.
+
+6
+
+Charte des Nations Unies
+
+0.120
+
 Art. 19
 Un Membre des Nations Unies en retard dans le paiement de sa contribution aux
 dépenses de l’Organisation ne peut participer au vote à l’Assemblée générale si le
@@ -246,14 +253,7 @@ montant de ses arriérés est égal ou supérieur à la contribution due par lui
 deux années complètes écoulées. L’Assemblée générale peut néanmoins autoriser ce
 Membre à participer au vote si elle constate que le manquement est dû à des
 circonstances indépendantes de sa volonté.
-
-6
-
-Charte des Nations Unies
-
 Art. 20
-
-0.120
 
 Procédure
 
@@ -282,7 +282,13 @@ nombre des membres du Conseil de sécurité aura été porté de onze à quinze,
 des quatre membres supplémentaires seront élus pour une période d’un an. Les
 membres sortants ne sont pas immédiatement rééligibles.
 (3) Chaque membre du Conseil de sécurité a un représentant au Conseil.
+
+7
+
+0.120
 Art. 24
+
+Coopération internationale
 
 Fonctions et pouvoirs
 
@@ -291,12 +297,6 @@ sécurité internationales et reconnaissent qu’en s’acquittant des devoirs q
 (2) Dans l’accomplissement de ces devoirs, le Conseil de sécurité agit conformément aux buts et principes des Nations Unies. Les pouvoirs spécifiques accordés au
 Conseil de sécurité pour lui permettre d’accomplir lesdits devoirs sont définis aux
 Chapitres VI, VII, VIII et XII.
-7
-
-0.120
-
-Coopération internationale
-
 (3) Le Conseil de sécurité soumet pour examen des rapports annuels et, le cas
 échéant, des rapports spéciaux à l’Assemblée générale.
 Art. 25
@@ -324,13 +324,6 @@ Procédure
 (1) Le Conseil de sécurité est organisé de manière à pouvoir exercer ses fonctions
 en permanence. A cet effet, chaque membre du Conseil de sécurité doit avoir en tout
 temps un représentant au siège de l’Organisation.
-(2) Le Conseil de sécurité tient des réunions périodiques auxquelles chacun de ses
-membres peut, s’il le désire, se faire représenter par un membre de son gouvernement ou par quelque autre représentant spécialement désigné.
-(3) Le Conseil de sécurité peut tenir des réunions à tous endroits autres que le siège
-de l’Organisation qu’il juge les plus propres à faciliter sa tâche.
-Art. 29
-Le Conseil de sécurité peut créer les organes subsidiaires qu’il juge nécessaires à
-l’exercice de ses fonctions.
 
 8
 
@@ -338,13 +331,20 @@ Charte des Nations Unies
 
 0.120
 
+(2) Le Conseil de sécurité tient des réunions périodiques auxquelles chacun de ses
+membres peut, s’il le désire, se faire représenter par un membre de son gouvernement ou par quelque autre représentant spécialement désigné.
+(3) Le Conseil de sécurité peut tenir des réunions à tous endroits autres que le siège
+de l’Organisation qu’il juge les plus propres à faciliter sa tâche.
+Art. 29
+Le Conseil de sécurité peut créer les organes subsidiaires qu’il juge nécessaires à
+l’exercice de ses fonctions.
 Art. 30
 Le Conseil de sécurité établit son règlement intérieur, dans lequel il fixe le mode de
 désignation de son Président.
 Art. 31
 Tout Membre de l’Organisation qui n’est pas membre du Conseil de sécurité peut
-participer, sans droit de vote, à la discussion de toute question soumise au Conseil
-de sécurité, chaque fois que celui-ci estime que les intérêts de ce Membre sont particulièrement affectés.
+participer, sans droit de vote, à la discussion de toute question soumise au Conseil de
+sécurité, chaque fois que celui-ci estime que les intérêts de ce Membre sont particulièrement affectés.
 Art. 32
 Tout Membre des Nations Unies qui n’est pas membre du Conseil de sécurité ou
 tout Etat qui n’est pas Membre des Nations Unies, s’il est partie à un différend examiné par le Conseil de sécurité, est convié à participer, sans droit de vote, aux discussions relatives à ce différend. Le Conseil de sécurité détermine les conditions
@@ -358,13 +358,6 @@ maintien de la paix et de la sécurité internationales doivent en rechercher la
 avant tout, par voie de négociation, d’enquête, de médiation, de conciliation,
 d’arbitrage, de règlement judiciaire, de recours aux organismes ou accords régionaux, ou par d’autres moyens pacifiques de leur choix.
 (2) Le Conseil de sécurité, s’il le juge nécessaire, invite les parties à régler leur différend par de tels moyens.
-Art. 34
-Le Conseil de sécurité peut enquêter sur tout différend ou toute situation qui pourrait entraîner un désaccord entre nations ou engendrer un différend, afin de déterminer si la prolongation de ce différend ou de cette situation semble devoir menacer le
-maintien de la paix et de la sécurité internationales.
-Art. 35
-(1) Tout Membre de l’Organisation peut attirer l’attention du Conseil de sécurité ou
-de l’Assemblée générale sur un différend ou une situation de la nature visée dans
-l’art. 34.
 
 9
 
@@ -372,6 +365,14 @@ l’art. 34.
 
 Coopération internationale
 
+Art. 34
+Le Conseil de sécurité peut enquêter sur tout différend ou toute situation qui pourrait
+entraîner un désaccord entre nations ou engendrer un différend, afin de déterminer si
+la prolongation de ce différend ou de cette situation semble devoir menacer le maintien de la paix et de la sécurité internationales.
+Art. 35
+(1) Tout Membre de l’Organisation peut attirer l’attention du Conseil de sécurité ou
+de l’Assemblée générale sur un différend ou une situation de la nature visée dans
+l’art. 34.
 (2) Un Etat qui n’est pas Membre de l’Organisation peut attirer l’attention du Conseil de sécurité ou de l’Assemblée générale sur tout différend auquel il est partie,
 pourvu qu’il accepte préalablement, aux fins de ce différend, les obligations de règlement pacifique prévues dans la présente Charte.
 (3) Les actes de l’Assemblée générale relativement aux affaires portées à son attention en vertu du présent article sont soumis aux dispositions des art. 11 et 12.
@@ -383,7 +384,7 @@ adoptées par les parties pour le règlement de ce différend.
 (3) En faisant les recommandations prévues au présent article, le Conseil de sécurité
 doit aussi tenir compte du fait que, d’une manière générale, les différends d’ordre
 juridique devraient être soumis par les parties à la Cour internationale de Justice
-conformément aux dispositions du Statut de la Cour.
+conformément aux dispositions du Statut de la Cour2.
 Art. 37
 (1) Si les parties à un différend de la nature mentionnée à l’art. 33 ne réussissent pas
 à le régler par les moyens indiqués audit article, elles le soumettent au Conseil de
@@ -391,6 +392,17 @@ sécurité.
 (2) Si le Conseil de sécurité estime que la prolongation du différend semble, en fait,
 menacer le maintien de la paix et de la sécurité internationales, il décide s’il doit agir
 en application de l’art. 36 ou recommander tels termes de règlement qu’il juge appropriés.
+
+2
+
+10
+
+RS 0.193.501
+
+Charte des Nations Unies
+
+0.120
+
 Art. 38
 Sans préjudice des dispositions des art. 33 à 37, le Conseil de sécurité peut, si toutes
 les parties à un différend le demandent, faire des recommandations à celles-ci en vue
@@ -402,13 +414,6 @@ et d’acte d’agression
 Art. 39
 Le Conseil de sécurité constate l’existence d’une menace contre la paix, d’une rupture de la paix ou d’un acte d’agression et fait des recommandations ou décide
 quelles mesures seront prises conformément aux art. 41 et 42 pour maintenir ou rétablir la paix et la sécurité internationales.
-
-10
-
-Charte des Nations Unies
-
-0.120
-
 Art. 40
 Afin d’empêcher la situation de s’aggraver, le Conseil de sécurité, avant de faire les
 recommandations ou de décider des mesures à prendre conformément à l’art. 39,
@@ -427,6 +432,13 @@ Si le Conseil de sécurité estime que les mesures prévues à l’art. 41 serai
 aériennes, navales ou terrestres, toute action qu’il juge nécessaire au maintien ou au
 rétablissement de la paix et de la sécurité internationales. Cette action peut comprendre des démonstrations, des mesures de blocus et d’autres opérations exécutées
 par des forces aériennes, navales ou terrestres de Membres des Nations Unies.
+
+11
+
+0.120
+
+Coopération internationale
+
 Art. 43
 (1) Tous les Membres des Nations Unies, afin de contribuer au maintien de la paix
 et de la sécurité internationales, s’engagent à mettre à la disposition du Conseil de
@@ -435,17 +447,10 @@ spéciaux, les forces armées, l’assistance et les facilités, y compris le dr
 (2) L’accord ou les accords susvisés fixeront les effectifs et la nature de ces forces,
 leur degré de préparation et leur emplacement général, ainsi que la nature des facilités et de l’assistance à fournir.
 (3) L’accord ou les accords seront négociés aussitôt que possible, sur l’initiative du
-Conseil de sécurité. Ils seront conclus entre le Conseil de sécurité et des Membres
-de l’Organisation, ou entre le Conseil de sécurité et des groupes de Membres de
+Conseil de sécurité. Ils seront conclus entre le Conseil de sécurité et des Membres de
+l’Organisation, ou entre le Conseil de sécurité et des groupes de Membres de
 l’Organisation, et devront être ratifiés par les Etats signataires selon leurs règles
 constitutionnelles respectives.
-
-11
-
-0.120
-
-Coopération internationale
-
 Art. 44
 Lorsque le Conseil de sécurité a décidé de recourir à la force, il doit, avant d’inviter
 un Membre non représenté au Conseil à fournir des forces armées en exécution des
@@ -463,6 +468,13 @@ Art. 47
 (1) Il est établi un Comité d’état-major chargé de conseiller et d’assister le Conseil
 de sécurité pour tout ce qui concerne les moyens d’ordre militaire nécessaires au
 Conseil pour maintenir la paix et la sécurité internationales, l’emploi et le commandement des forces mises à sa disposition, la réglementation des armements et le désarmement éventuel.
+
+12
+
+Charte des Nations Unies
+
+0.120
+
 (2) Le Comité d’état-major se compose des chefs d’état-major des membres permanents du Conseil de sécurité ou de leurs représentants. Il convie tout Membre des
 Nations Unies qui n’est pas représenté au Comité d’une façon permanente à
 s’associer à lui, lorsque la participation de ce Membre à ses travaux lui est nécessaire pour la bonne exécution de sa tâche.
@@ -474,12 +486,6 @@ avec l’autorisation du Conseil de sécurité et après consultation des organi
 Art. 48
 (1) Les mesures nécessaires à l’exécution des décisions du Conseil de sécurité pour
 le maintien de la paix et de la sécurité internationales sont prises par tous les Membres des Nations Unies ou certains d’entre eux, selon l’appréciation du Conseil.
-12
-
-Charte des Nations Unies
-
-0.120
-
 (2) Ces décisions sont exécutées par les Membres des Nations Unies directement et
 grâce à leur action dans les organismes internationaux appropriés dont ils font partie.
 Art. 49
@@ -498,6 +504,12 @@ rien le pouvoir et le devoir qu’a le Conseil, en vertu de la présente Charte,
 tout moment de la manière qu’il juge nécessaire pour maintenir ou rétablir la paix et
 la sécurité internationales.
 
+13
+
+0.120
+
+Coopération internationale
+
 Chapitre VIII Accords régionaux
 Art. 52
 (1) Aucune disposition de la présente Charte ne s’oppose à l’existence d’accords ou
@@ -512,12 +524,6 @@ soumettre au Conseil de sécurité.
 (3) Le Conseil de sécurité encourage le développement du règlement pacifique des
 différends d’ordre local par le moyen de ces accords ou de ces organismes régionaux, soit sur l’initiative des Etats intéressés, soit sur renvoi du Conseil de sécurité.
 (4) Le présent article n’affecte en rien l’application des art. 34 et 35.
-13
-
-0.120
-
-Coopération internationale
-
 Art. 53
 (1) Le Conseil de sécurité utilise, s’il y a lieu, les accords ou organismes régionaux
 pour l’application des mesures coercitives prises sous son autorité. Toutefois, aucune action coercitive ne sera entreprise en vertu d’accords régionaux ou par des
@@ -535,6 +541,12 @@ Le Conseil de sécurité doit, en tout temps, être tenu pleinement au courant d
 action entreprise ou envisagée, en vertu d’accords régionaux ou par des organismes
 régionaux, pour le maintien de la paix et de la sécurité internationales.
 
+14
+
+Charte des Nations Unies
+
+0.120
+
 Chapitre IX Coopération économique et sociale internationale
 Art. 55
 En vue de créer les conditions de stabilité et de bien-être nécessaires pour assurer
@@ -546,8 +558,7 @@ le relèvement des niveaux de vie, le plein emploi et des conditions de progrès
 
 b.
 
-la solution des problèmes internationaux dans les domaines économique, social, de la santé publique et autres problèmes connexes, et la coopération
-internationale dans les domaines de la culture intellectuelle et de l’éducation;
+la solution des problèmes internationaux dans les domaines économique, social, de la santé publique et autres problèmes connexes, et la coopération internationale dans les domaines de la culture intellectuelle et de l’éducation;
 
 c.
 
@@ -556,13 +567,6 @@ le respect universel et effectif des droits de l’homme et des libertés fondam
 Art. 56
 Les Membres s’engagent, en vue d’atteindre les buts énoncés à l’art. 55, à agir, tant
 conjointement que séparément, en coopération avec l’Organisation.
-
-14
-
-Charte des Nations Unies
-
-0.120
-
 Art. 57
 (1) Les diverses institutions spécialisées créées par accords intergouvernementaux
 et pourvues, aux termes de leurs statuts, d’attributions internationales étendues dans
@@ -576,6 +580,13 @@ activités des institutions spécialisées.
 Art. 59
 L’Organisation provoque, lorsqu’il y a lieu, des négociations entre les Etats intéressés en vue de la création de toutes nouvelles institutions spécialisées nécessaires
 pour atteindre les buts énoncés à l’art. 55.
+
+15
+
+0.120
+
+Coopération internationale
+
 Art. 60
 L’Assemblée générale et, sous son autorité, le Conseil économique et social, qui
 dispose à cet effet des pouvoirs qui lui sont attribués aux termes du Chapitre X, sont
@@ -597,14 +608,7 @@ neuf de ces vingt-sept membres supplémentaires expirera au bout d’un an et ce
 de neuf autres au bout de deux ans, selon les dispositions prises par l’Assemblée
 générale.
 (4) Chaque membre du Conseil économique et social a un représentant au Conseil.
-
-15
-
-0.120
-
 Art. 62
-
-Coopération internationale
 
 Fonctions et pouvoirs
 
@@ -620,6 +624,13 @@ Art. 63
 (1) Le Conseil économique et social peut conclure, avec toute institution visée à
 l’art. 57, des accords fixant les conditions dans lesquelles cette institution sera reliée
 à l’Organisation. Ces accords sont soumis à l’approbation de l’Assemblée générale.
+
+16
+
+Charte des Nations Unies
+
+0.120
+
 (2) Il peut coordonner l’activité des institutions spécialisées en se concertant avec
 elles, en leur adressant des recommandations, ainsi qu’en adressant des recommandations à l’Assemblée générale et aux Membres des Nations Unies.
 Art. 64
@@ -636,13 +647,6 @@ Art. 66
 l’Assemblée générale, s’acquitte de toutes les fonctions qui entrent dans sa compétence.
 (2) Il peut, avec l’approbation de l’Assemblée générale, rendre les services qui lui
 seraient demandés par des Membres de l’Organisation ou par des institutions spécialisées.
-
-16
-
-Charte des Nations Unies
-
-0.120
-
 (3) Il s’acquitte des autres fonctions qui lui sont dévolues dans d’autres parties de la
 présente Charte ou qui peuvent lui être attribuées par l’Assemblée générale.
 Art. 67
@@ -661,22 +665,21 @@ commissions nécessaires à l’exercice de ses fonctions.
 Art. 69
 Le Conseil économique et social, lorsqu’il examine une question qui intéresse particulièrement un Membre de l’Organisation, convie celui-ci à participer, sans droit de
 vote, à ses délibérations.
-Art. 70
-Le Conseil économique et social peut prendre toutes dispositions pour que des représentants des institutions spécialisées participent, sans droit de vote, à ses délibérations et à celles des commissions instituées par lui, et pour que ses propres représentants participent aux délibérations des institutions spécialisées.
-Art. 71
-Le Conseil économique et social peut prendre toutes dispositions utiles pour consulter les organisations non gouvernementales qui s’occupent de questions relevant
-de sa compétence. Ces dispositions peuvent s’appliquer à des organisations internationales et, s’il y a lieu, à des organisations nationales après consultation du
-Membre intéressé de l’Organisation.
-Art. 72
-(1) Le Conseil économique et social adopte son règlement intérieur, dans lequel il
-fixe le mode de désignation de son Président.
-(2) Il se réunit selon les besoins, conformément à son règlement; celui-ci comportera des dispositions prévoyant la convocation du Conseil sur la demande de la majorité de ses membres.
-
 17
 
 0.120
 
 Coopération internationale
+
+Art. 70
+Le Conseil économique et social peut prendre toutes dispositions pour que des représentants des institutions spécialisées participent, sans droit de vote, à ses délibérations et à celles des commissions instituées par lui, et pour que ses propres représentants participent aux délibérations des institutions spécialisées.
+Art. 71
+Le Conseil économique et social peut prendre toutes dispositions utiles pour consulter les organisations non gouvernementales qui s’occupent de questions relevant
+de sa compétence. Ces dispositions peuvent s’appliquer à des organisations internationales et, s’il y a lieu, à des organisations nationales après consultation du Membre intéressé de l’Organisation.
+Art. 72
+(1) Le Conseil économique et social adopte son règlement intérieur, dans lequel il
+fixe le mode de désignation de son Président.
+(2) Il se réunit selon les besoins, conformément à son règlement; celui-ci comportera des dispositions prévoyant la convocation du Conseil sur la demande de la majorité de ses membres.
 
 Chapitre XI Déclaration relative aux territoires non autonomes
 Art. 73
@@ -684,6 +687,9 @@ Les Membres des Nations Unies qui ont ou qui assument la responsabilité
 d’administrer des territoires dont les populations ne s’administrent pas encore complètement elles-mêmes reconnaissent le principe de la primauté des intérêts des habitants de ces territoires. Ils acceptent comme une mission sacrée l’obligation de
 favoriser dans toute la mesure possible leur prospérité, dans le cadre du système de
 paix et de sécurité internationales établi par la présente Charte et, à cette fin:
+
+18
+
 a.
 
 d’assurer, en respectant la culture des populations en question, leur progrès
@@ -692,8 +698,8 @@ politique, économique et social, ainsi que le développement de leur instructio
 b.
 
 de développer leur capacité de s’administrer elles-mêmes, de tenir compte
-des aspirations politiques des populations et de les aider dans le développement progressif de leurs libres institutions politiques, dans la mesure appropriée aux conditions particulières de chaque territoire et de ses populations
-et à leurs degrés variables de développement;
+des aspirations politiques des populations et de les aider dans le développement progressif de leurs libres institutions politiques, dans la mesure appropriée aux conditions particulières de chaque territoire et de ses populations et
+à leurs degrés variables de développement;
 
 c.
 
@@ -704,8 +710,12 @@ d.
 de favoriser des mesures constructives de développement, d’encourager des
 travaux de recherche, de coopérer entre eux et, quand les circonstances s’y
 prêteront, avec les organismes internationaux spécialisés, en vue d’atteindre
-effectivement les buts sociaux, économiques et scientifiques énoncés au présent article;
 
+Charte des Nations Unies
+
+0.120
+
+effectivement les buts sociaux, économiques et scientifiques énoncés au présent article;
 e.
 
 de communiquer régulièrement au Secrétaire général, à titre d’information,
@@ -718,13 +728,7 @@ territoires métropolitains, sur le principe général du bon voisinage dans le 
 social, économique et commercial, compte tenu des intérêts et de la prospérité du
 reste du monde.
 
-18
-
-Charte des Nations Unies
-
 Chapitre XII
-
-0.120
 
 Régime international de tutelle
 
@@ -745,13 +749,19 @@ b.
 favoriser le progrès politique, économique et social des populations des territoires sous tutelle ainsi que le développement de leur instruction; favoriser
 également leur évolution progressive vers la capacité à s’administrer euxmêmes ou l’indépendance, compte tenu des conditions particulières à
 chaque territoire et à ses populations, des aspirations librement exprimées
-des populations intéressées et des dispositions qui pourront être prévues
-dans chaque accord de tutelle;
+des populations intéressées et des dispositions qui pourront être prévues dans
+chaque accord de tutelle;
 
 c.
 
 encourager le respect des droits de l’homme et des libertés fondamentales
 pour tous, sans distinction de race, de sexe, de langue ou de religion, et développer le sentiment de l’interdépendance des peuples du monde;
+
+19
+
+0.120
+
+Coopération internationale
 
 d.
 
@@ -778,13 +788,6 @@ leur administration.
 
 (2) Un accord ultérieur déterminera quels territoires, entrant dans les catégories
 susmentionnées, seront placés sous le régime de tutelle, et dans quelles conditions.
-
-19
-
-0.120
-
-Coopération internationale
-
 Art. 78
 Le régime de tutelle ne s’appliquera pas aux pays devenus Membres des Nations
 Unies, les relations entre celles-ci devant être fondées sur le respect du principe de
@@ -804,6 +807,12 @@ les dispositions d’actes internationaux en vigueur auxquels des Membres de l�
 ou un ajournement de la négociation et de la conclusion d’accords destinés à placer
 sous le régime de tutelle des territoires sous mandat ou d’autres territoires ainsi qu’il
 est prévu à l’art. 77.
+20
+
+Charte des Nations Unies
+
+0.120
+
 Art. 81
 L’accord de tutelle comprend, dans chaque cas, les conditions dans lesquelles le territoire sous tutelle sera administré et désigne l’autorité qui en assurera l’administration. Cette autorité, désignée ci-après par l’expression «autorité chargée de
 l’administration», peut être constituée par un ou plusieurs Etats ou par l’Organisation elle-même.
@@ -817,12 +826,6 @@ Art. 83
 l’Organisation, y compris l’approbation des termes des accords de tutelle ainsi que
 de la modification ou de l’amendement éventuels de ceux-ci, sont exercées par le
 Conseil de sécurité.
-20
-
-Charte des Nations Unies
-
-0.120
-
 (2) Les fins essentielles énoncées à l’art. 76 valent pour la population de chacune
 des zones stratégiques.
 (3) Le Conseil de sécurité, eu égard aux dispositions des accords de tutelle et sous
@@ -831,8 +834,9 @@ dans l’exercice des fonctions assumées par l’Organisation, au titre du rég
 les zones stratégiques.
 Art. 84
 L’autorité chargée de l’administration a le devoir de veiller à ce que le territoire sous
-tutelle apporte sa contribution au maintien de la paix et de la sécurité internationales. A cette fin, elle peut utiliser des contingents de volontaires, les facilités et l’aide
-du territoire sous tutelle pour remplir les obligations qu’elle a contractées à cet égard
+tutelle apporte sa contribution au maintien de la paix et de la sécurité internationales.
+A cette fin, elle peut utiliser des contingents de volontaires, les facilités et l’aide du
+territoire sous tutelle pour remplir les obligations qu’elle a contractées à cet égard
 envers le Conseil de sécurité, ainsi que pour assurer la défense locale et le maintien
 de l’ordre à l’intérieur du territoire sous tutelle.
 Art. 85
@@ -841,6 +845,12 @@ pas désignées comme zones stratégiques, les fonctions de l’Organisation, y 
 l’approbation des termes des accords de tutelle et de leur modification ou amendement, sont exercées par l’Assemblée générale.
 (2) Le Conseil de tutelle, agissant sous l’autorité de l’Assemblée générale, assiste
 celle-ci dans l’accomplissement de ces tâches.
+
+21
+
+0.120
+
+Coopération internationale
 
 Chapitre XIII Conseil de tutelle
 Art. 86
@@ -866,14 +876,7 @@ des territoires sous tutelle et ceux qui n’en administrent pas.
 
 (2) Chaque membre du Conseil de tutelle désigne une personne particulièrement
 qualifiée pour le représenter au Conseil.
-
-21
-
-0.120
-
 Art. 87
-
-Coopération internationale
 
 Fonctions et pouvoirs
 
@@ -908,7 +911,14 @@ Vote
 
 (1) Chaque membre du Conseil de tutelle dispose d’une voix.
 (2) Les décisions du Conseil de tutelle sont prises à la majorité des membres présents et votants.
+
+22
+
+Charte des Nations Unies
+
 Art. 90
+
+0.120
 
 Procédure
 
@@ -922,21 +932,15 @@ Le Conseil de tutelle recourt, quand il y a lieu, à l’assistance du Conseil �
 et social et à celle des institutions spécialisées, pour les questions qui relèvent de
 leurs compétences respectives.
 
-22
-
-Charte des Nations Unies
-
-0.120
-
 Chapitre XIV Cour internationale de justice
 Art. 92
 La Cour internationale de Justice constitue l’organe judiciaire principal des Nations
-Unies. Elle fonctionne conformément à un Statut établi sur la base du Statut de la
+Unies. Elle fonctionne conformément à un Statut3 établi sur la base du Statut de la
 Cour permanente de Justice internationale et annexé à la présente Charte dont il fait
 partie intégrante.
 Art. 93
 (1) Tous les Membres des Nations Unies sont ipso facto parties au Statut de la Cour
-internationale de Justice.
+internationale de Justice4.
 (2) Les conditions dans lesquelles les Etats qui ne sont pas Membres de l’Organisation peuvent devenir parties au Statut de la Cour internationale de Justice sont
 déterminées, dans chaque cas, par l’Assemblée générale sur recommandation du
 Conseil de sécurité.
@@ -947,22 +951,29 @@ Cour internationale de Justice dans tout litige auquel il est partie.
 vertu d’un arrêt rendu par la Cour, l’autre partie peut recourir au Conseil de sécurité
 et celui-ci, s’il le juge nécessaire, peut faire des recommandations ou décider des
 mesures à prendre pour faire exécuter l’arrêt.
-Art. 95
-Aucune disposition de la présente Charte n’empêche les Membres de l’Organisation
-de confier la solution de leurs différends à d’autres tribunaux en vertu d’accords
-déjà existants ou qui pourront être conclus à l’avenir.
-Art. 96
-(1) L’Assemblée générale ou le Conseil de sécurité peut demander à la Cour internationale de Justice un avis consultatif sur toute question juridique.
-(2) Tous autres organes de l’Organisation et institutions spécialisées qui peuvent, à
-un moment quelconque, recevoir de l’Assemblée générale une autorisation à cet effet ont également le droit de demander à la Cour des avis consultatifs sur des questions juridiques qui se poseraient dans le cadre de leur activité.
+
+3
+4
+
+RS 0.193.501
+RS 0.193.501
 
 23
 
 0.120
 
-Chapitre XV
-
 Coopération internationale
+
+Art. 95
+Aucune disposition de la présente Charte n’empêche les Membres de l’Organisation
+de confier la solution de leurs différends à d’autres tribunaux en vertu d’accords déjà
+existants ou qui pourront être conclus à l’avenir.
+Art. 96
+(1) L’Assemblée générale ou le Conseil de sécurité peut demander à la Cour internationale de Justice un avis consultatif sur toute question juridique.
+(2) Tous autres organes de l’Organisation et institutions spécialisées qui peuvent, à
+un moment quelconque, recevoir de l’Assemblée générale une autorisation à cet effet ont également le droit de demander à la Cour des avis consultatifs sur des questions juridiques qui se poseraient dans le cadre de leur activité.
+
+Chapitre XV
 
 Secrétariat
 
@@ -982,6 +993,12 @@ leur situation de fonctionnaires internationaux et ne sont responsables qu’env
 l’Organisation.
 (2) Chaque Membre de l’Organisation s’engage à respecter le caractère exclusivement international des fonctions du Secrétaire général et du personnel et à ne pas
 chercher à les influencer dans l’exécution de leur tâche.
+24
+
+Charte des Nations Unies
+
+0.120
+
 Art. 101
 (1) Le personnel est nommé par le Secrétaire général conformément aux règles
 fixées par l’Assemblée générale.
@@ -990,12 +1007,6 @@ fixées par l’Assemblée générale.
 d’emploi du personnel doit être la nécessité d’assurer à l’Organisation les services
 de personnes possédant les plus hautes qualités de travail, de compétence et d’intégrité. Sera dûment prise en considération l’importance d’un recrutement effectué sur
 une base géographique aussi large que possible.
-
-24
-
-Charte des Nations Unies
-
-0.120
 
 Chapitre XVI Dispositions diverses
 Art. 102
@@ -1016,10 +1027,15 @@ Art. 105
 et immunités qui lui sont nécessaires pour atteindre ses buts.
 (2) Les représentants des Membres des Nations Unies et les fonctionnaires de
 l’Organisation jouissent également des privilèges et immunités qui leur sont nécessaires pour exercer en toute indépendance leurs fonctions en rapport avec l’Organisation.
-(3) L’Assemblée générale peut faire des recommandations en vue de fixer les détails
-d’application des par. 1 et 2 du présent article ou proposer aux Membres des Nations Unies des conventions à cet effet.
+(3) L’Assemblée générale peut faire des recommandations en vue de fixer les détails d’application des par. 1 et 2 du présent article ou proposer aux Membres des
+Nations Unies des conventions à cet effet.
+25
+
+0.120
 
 Chapitre XVII
+
+Coopération internationale
 
 Dispositions transitoires de sécurité
 
@@ -1030,12 +1046,6 @@ Quatre Nations signée à Moscou le 30 octobre 1943 et la France se concerteront
 aux dispositions du par. 5 de cette Déclaration, en vue d’entreprendre en commun,
 au nom des Nations Unies, toute action qui pourrait être nécessaire pour maintenir la
 paix et la sécurité internationales.
-25
-
-0.120
-
-Coopération internationale
-
 Art. 107
 Aucune disposition de la présente Charte n’affecte ou n’interdit, vis-à-vis d’un Etat
 qui, au cours de la seconde guerre mondiale, a été l’ennemi de l’un quelconque des
@@ -1054,10 +1064,18 @@ tous les membres permanents du Conseil de sécurité.
 Art. 109
 (1) Une conférence générale des Membres des Nations Unies, aux fins d’une révision de la présente Charte, pourra être réunie aux lieu et date qui seront fixés par un
 vote de l’Assemblée générale à la majorité des deux tiers et par un vote de neuf
-quelconques des membres du Conseil de sécurité. Chaque Membre de l’Organisation disposera d’une voix à la conférence.
+quelconques des membres du Conseil de sécurité. Chaque Membre de l’Organisation
+disposera d’une voix à la conférence.
 (2) Toute modification à la présente Charte recommandée par la conférence à la
 majorité des deux tiers prendra effet lorsqu’elle aura été ratifiée, conformément à
 leurs règles constitutionnelles respectives, par les deux tiers des Membres des Nations Unies, y compris tous les membres permanents du Conseil de sécurité.
+
+26
+
+Charte des Nations Unies
+
+0.120
+
 (3) Si cette conférence n’a pas été réunie avant la dixième session annuelle de
 l’Assemblée générale qui suivra l’entrée en vigueur de la présente Charte, une proposition en vue de la convoquer sera inscrite à l’ordre du jour de cette session, et la
 conférence sera réunie, s’il en est ainsi décidé par un vote de la majorité de
@@ -1070,13 +1088,6 @@ Art. 110
 règles constitutionnelles respectives.
 (2) Les ratifications seront déposées auprès du Gouvernement des Etats-Unis
 d’Amérique, qui notifiera chaque dépôt à tous les Etats signataires ainsi qu’au Secrétaire général de l’Organisation, lorsque celui-ci aura été nommé.
-
-26
-
-Charte des Nations Unies
-
-0.120
-
 (3) La présente Charte entrera en vigueur après le dépôt des ratifications par la République de Chine, la France, l’Union des Républiques socialistes soviétiques, le
 Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, les Etats-Unis d’Amérique
 et par la majorité des autres Etats signataires. Un procès-verbal de dépôt des ratifications sera ensuite dressé par le Gouvernement des Etats-Unis d’Amérique qui en
@@ -1089,7 +1100,7 @@ La présente Charte, dont les textes chinois, français, russe, anglais et espag
 également foi, sera déposée dans les archives du Gouvernement des Etats-Unis
 d’Amérique. Des copies dûment certifiées conformes en seront remises par lui aux
 Gouvernements des autres Etats signataires.
-En foi de quoi les représentants des Gouvernements des Nations Unies ont signé la
+En foi de quoi, les représentants des Gouvernements des Nations Unies ont signé la
 présente Charte.
 Fait à San Francisco le vingt-six juin mil neuf cent quarante-cinq.
 (Suivent les signatures)
@@ -1100,7 +1111,7 @@ Fait à San Francisco le vingt-six juin mil neuf cent quarante-cinq.
 
 Coopération internationale
 
-Champ d’application de la Charte le 31 mars 2003
+Champ d'application le 12 septembre 20065
 Etats parties
 
 Afghanistana
@@ -1143,29 +1154,22 @@ Chineb
 Chyprec
 Colombieb
 Comoresc
-Congo (Brazzaville)c
-Congo (Kinshasa)c
-Corée (Nord)c
-Corée (Sud)c
+5
+
 28
 
 Ratification
 
-Entrée en vigueur
-
 7 novembre
+
+Entrée en vigueur
 
 1945
 
 18 octobre
-24 septembre
-
 1945
-1945
-
-1er novembre
-
-1945
+24 septembre 1945
+1er novembre 1945
 
 24 octobre
 27 décembre
@@ -1177,113 +1181,74 @@ Entrée en vigueur
 
 1945
 
-21 septembre
-
-1945
+21 septembre 1945
 
 9 novembre
 
 1945
 
 11 octobre
-28 septembre
-
 1945
-1945
-
+28 septembre 1945
 5 novembre
 
 1945
 
-19 novembre
-7 novembre
-14 décembre
+19 novembre 1946
+7 novembre 1945
+14 décembre 1955
 8 octobre
-18 septembre
+1962
+18 septembre 1973
 28 juillet
-1er décembre
-11 novembre
-24 octobre
-24 octobre
-2 mars
-1er novembre
-14 décembre
-2 mars
-18 septembre
-21 septembre
-17 septembre
-9 décembre
-24 octobre
-27 décembre
-25 septembre
-20 septembre
-21 septembre
-14 novembre
-22 mai
-17 octobre
-24 octobre
-21 septembre
-14 décembre
-20 septembre
-18 septembre
-14 décembre
-20 septembre
-9 novembre
-16 septembre
-24 octobre
-24 octobre
-20 septembre
-5 novembre
-12 novembre
-20 septembre
-20 septembre
-17 septembre
-17 septembre
-
-1946
-1945
-1955
-1962
-1973
 1993
-1976
-1981
+1er décembre 1976
+11 novembre 1981
+24 octobre
 1945
+24 octobre
 1945
+2 mars
 1992
-1945
-1955
+1er novembre 1945
+14 décembre 1955
+2 mars
 1992
-1973
-1971
-1974
+18 septembre 1973
+21 septembre 1971
+17 septembre 1974
+9 décembre 1966
+24 octobre
+1945
+27 décembre 1945
+25 septembre 1981
+20 septembre 1960
+21 septembre 1971
+14 novembre 1945
+22 mai
+1992
+17 octobre
 1966
+24 octobre
 1945
+21 septembre 1984
+14 décembre 1955
+20 septembre 1960
+18 septembre 1962
+14 décembre 1955
+20 septembre 1960
+9 novembre 1945
+16 septembre 1975
+24 octobre
 1945
-1981
-1960
-1971
+24 octobre
 1945
-1992
-1966
-1945
-1984
-1955
-1960
-1962
-1955
-1960
-1945
-1975
-1945
-1945
-1960
-1945
-1975
-1960
-1960
-1991
-1991
+20 septembre 1960
+5 novembre 1945
+12 novembre 1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.120
 
@@ -1291,8 +1256,12 @@ Charte des Nations Unies
 
 Etats parties
 
+Congo (Brazzaville)c
+Congo (Kinshasa)c
+Corée (Nord)c
+Corée (Sud)c
 Costa Ricab
-Côte d’Ivoirec
+Côte d'Ivoirec
 Croatiec d
 Cubab
 Danemarkb
@@ -1324,19 +1293,14 @@ Guyanac
 Haïtib
 Hondurasb
 Hongriec
+Iles Marshallc
+Iles Salomonc
 Indeb
 Indonésiec e
 Iranb
 Iraqb
 Irlandec
 Islandea
-Israëlc
-Italiec
-Jamaïquec
-Japonc
-Jordaniec
-Kazakhstanc
-Kenyac
 
 Ratification
 
@@ -1353,11 +1317,8 @@ Entrée en vigueur
 1945
 
 22 octobre
-26 septembre
-
 1945
-1945
-
+26 septembre 1945
 21 décembre
 
 1945
@@ -1380,11 +1341,8 @@ Entrée en vigueur
 
 1945
 
-27 septembre
-17 décembre
-
-1945
-1945
+27 septembre 1945
+17 décembre 1945
 
 30 octobre
 
@@ -1396,6 +1354,10 @@ Entrée en vigueur
 1945
 1945
 
+20 septembre
+20 septembre
+17 septembre
+17 septembre
 2 novembre
 20 septembre
 22 mai
@@ -1429,20 +1391,19 @@ Entrée en vigueur
 24 octobre
 17 décembre
 14 décembre
+17 septembre
+19 septembre
 30 octobre
 28 septembre
 24 octobre
 21 décembre
 14 décembre
 19 novembre
-11 mai
-14 décembre
-18 septembre
-18 décembre
-14 décembre
-2 mars
-16 décembre
 
+1960
+1960
+1991
+1991
 1945
 1960
 1992
@@ -1476,25 +1437,27 @@ Entrée en vigueur
 1945
 1945
 1955
+1991
+1978
 1945
 1950
 1945
 1945
 1955
 1946
-1949
-1955
-1962
-1956
-1955
-1992
-1963
 29
 
 0.120
 
 Etats parties
 
+Israëlc
+Italiec
+Jamaïquec
+Japonc
+Jordaniec
+Kazakhstanc
+Kenyac
 Kirghizistanc
 Kiribatic
 Koweïtc
@@ -1515,7 +1478,6 @@ Maldivesc
 Malic
 Maltec
 Marocc
-Marshall, Ilesc
 Mauricec
 Mauritaniec
 Mexiqueb
@@ -1523,6 +1485,7 @@ Micronésiec
 Moldovac
 Monacoc
 Mongoliec
+Monténégroc
 Mozambiquec
 Myanmarc
 Namibiec
@@ -1532,15 +1495,7 @@ Nicaraguab
 Nigerc
 Nigériac
 Norvègeb
-Nouvelle-Zélandeb
-Omanc
-Ougandac
-Ouzbékistanc
-Pakistana
-Palaosc
-Panamab
-Papouasie-Nouvelle-Guinéec
-Paraguayb
+
 30
 
 Coopération internationale
@@ -1563,117 +1518,73 @@ Entrée en vigueur
 
 1945
 
-6 septembre
-
-1945
-
+6 septembre 1945
 27 novembre
-19 septembre
-
-1945
-1945
-
-13 novembre
 
 1945
 
-12 octobre
-
-1945
-
+11 mai
+1949
+14 décembre 1955
+18 septembre 1962
+18 décembre 1956
+14 décembre 1955
 2 mars
-14 septembre
+1992
+16 décembre 1963
+2 mars
+1992
+14 septembre 1999
 14 mai
-14 décembre
-17 octobre
-17 septembre
-24 octobre
-2 novembre
-14 décembre
-18 septembre
-17 septembre
-24 octobre
-8 avril
-20 septembre
-17 septembre
-1er décembre
-21 septembre
-28 septembre
-1er décembre
-12 novembre
-17 septembre
-24 avril
-27 octobre
-7 novembre
-17 septembre
-2 mars
-28 mai
-27 octobre
-16 septembre
-19 avril
-23 avril
-14 septembre
-14 décembre
-24 octobre
-20 septembre
-7 octobre
-27 novembre
-24 octobre
-7 octobre
-25 octobre
-2 mars
-30 septembre
-15 décembre
-13 novembre
-10 octobre
-24 octobre
-
-1992
-1999
 1963
-1955
+14 décembre 1955
+17 octobre
 1966
-1991
+17 septembre 1991
+24 octobre
 1945
+2 novembre 1945
+14 décembre 1955
+18 septembre 1990
+17 septembre 1991
+24 octobre
 1945
-1955
-1990
-1991
-1945
+8 avril
 1993
-1960
-1957
-1964
-1965
-1960
-1964
-1956
-1991
+20 septembre 1960
+17 septembre 1957
+1er décembre 1964
+21 septembre 1965
+28 septembre 1960
+1er décembre 1964
+12 novembre 1956
+24 avril
 1968
+27 octobre
 1961
-1945
-1991
+7 novembre 1945
+17 septembre 1991
+2 mars
 1992
+28 mai
 1993
+27 octobre
 1961
-1975
+28 juin
+2006
+16 septembre 1975
+19 avril
 1948
+23 avril
 1990
-1999
-1955
+14 septembre 1999
+14 décembre 1955
+24 octobre
 1945
+20 septembre 1960
+7 octobre
 1960
-1960
-1945
-1945
-1971
-1962
-1992
-1947
-1994
-1945
-1975
-1945
+27 novembre 1945
 
 0.120
 
@@ -1683,6 +1594,17 @@ Etats parties
 
 Ratification
 
+Entrée en vigueur
+
+Nouvelle-Zélandeb
+Omanc
+Ougandac
+Ouzbékistanc
+Pakistana
+Palaosc
+Panamab
+Papouasie-Nouvelle-Guinéec
+Paraguayb
 Pays-Basb
 Péroub
 Philippinesb
@@ -1699,13 +1621,11 @@ Rwandac
 Sainte-Luciec
 Saint-Kitts-et-Nevisc
 Saint-Marinc
-Saint-Vincent-et-les
-Grenadinesc
-Salomon, Ilesc
+Saint-Vincent-et-les Grenadinesc
 Samoac
 Sao Tomé-et-Principec
 Sénégalc
-Serbie et Monténégroc d
+Serbiec d
 Seychellesc
 Sierra Leonec
 Singapourc g
@@ -1720,16 +1640,77 @@ Surinamec
 Swazilandc
 Syrieb
 Tadjikistanc
-Tanzaniec
-Tchadc
-Thaïlandea
-Timor-Lestec
-Togoc
-Tongac
-Trinité-et-Tobagoc
-Tunisiec
-Turkménistanc
 
+19 septembre 1945
+
+24 octobre
+1945
+7 octobre
+1971
+25 octobre
+1962
+2 mars
+1992
+30 septembre 1947
+15 décembre 1994
+13 novembre 1945
+10 octobre
+1975
+24 octobre
+1945
+10 décembre 1945
+31 octobre
+1945
+24 octobre
+1945
+24 octobre
+1945
+14 décembre 1955
+21 septembre 1971
+20 septembre 1960
+24 octobre
+1945
+19 janvier
+1993
+14 décembre 1955
+24 octobre
+1945
+24 octobre
+1945
+18 septembre 1962
+18 septembre 1979
+23 septembre 1983
+2 mars
+1992
+16 septembre 1980
+15 décembre 1976
+16 septembre 1975
+28 septembre 1960
+1er novembre 2000
+21 septembre 1976
+27 septembre 1961
+21 septembre 1965
+19 janvier
+1993
+22 mai
+1992
+20 septembre 1960
+12 novembre 1956
+14 décembre 1955
+19 novembre 1946
+10 septembre 2002
+4 décembre 1975
+24 septembre 1968
+24 octobre
+1945
+2 mars
+1992
+
+13 novembre
+
+1945
+
+12 octobre
 10 décembre
 31 octobre
 11 octobre
@@ -1739,11 +1720,9 @@ Turkménistanc
 1945
 1945
 1945
-
-4 septembre
-
 1945
 
+4 septembre 1945
 20 octobre
 24 octobre
 
@@ -1752,113 +1731,23 @@ Turkménistanc
 
 19 octobre
 
-Entrée en vigueur
-
 1945
 
-10 décembre
-31 octobre
-24 octobre
-24 octobre
-14 décembre
-21 septembre
-20 septembre
-24 octobre
-19 janvier
-14 décembre
-24 octobre
-24 octobre
-18 septembre
-18 septembre
-23 septembre
-2 mars
-
-1945
-1945
-1945
-1945
-1955
-1971
-1960
-1945
-1993
-1955
-1945
-1945
-1962
-1979
-1983
-1992
-
-16 septembre
-19 septembre
-15 décembre
-16 septembre
-28 septembre
-1er novembre
-21 septembre
-27 septembre
-21 septembre
-19 janvier
-22 mai
-20 septembre
-12 novembre
-14 décembre
-19 novembre
-10 septembre
-4 décembre
-24 septembre
-24 octobre
-2 mars
-14 décembre
-20 septembre
-16 décembre
-27 septembre
-20 septembre
-14 septembre
-18 septembre
-12 novembre
-2 mars
-
-1980
-1978
-1976
-1975
-1960
-2000
-1976
-1961
-1965
-1993
-1992
-1960
-1956
-1955
-1946
-2002
-1975
-1968
-1945
-1992
-1961
-1960
-1946
-2002
-1960
-1999
-1962
-1956
-1992
 31
 
 0.120
 
-Coopération internationale
-
 Etats parties
 
-Ratification
-
+Tanzaniec
+Tchadc
+Thaïlandea
+Timor-Lestec
+Togoc
+Tongac
+Trinité-et-Tobagoc
+Tunisiec
+Turkménistanc
 Turquieb
 Tuvaluc
 Ukraineb
@@ -1869,21 +1758,6 @@ Vietnamc
 Yémena
 Zambiec
 Zimbabwec
-
-28 septembre
-
-1945
-
-24 octobre
-18 décembre
-
-1945
-1945
-
-15 novembre
-
-1945
-
 *
 a
 
@@ -1899,44 +1773,63 @@ g
 
 32
 
+Coopération internationale
+
+Ratification
+
 Entrée en vigueur
 
-24 octobre
-5 septembre
-24 octobre
-18 décembre
-15 septembre
-15 novembre
-20 septembre
-30 septembre
-1er décembre
-25 août
+28 septembre 1945
 
+14 décembre 1961
+20 septembre 1960
+16 décembre 1946
+27 septembre 2002
+20 septembre 1960
+14 septembre 1999
+18 septembre 1962
+12 novembre 1956
+2 mars
+1992
+24 octobre
 1945
-2000
+5 septembre 2000
+24 octobre
 1945
-1945
-1981
-1945
-1977
-1947
-1964
+18 décembre 1945
+15 septembre 1981
+15 novembre 1945
+20 septembre 1977
+30 septembre 1947
+1er décembre 1964
+25 août
 1980
 
+24 octobre
+18 décembre
+
+1945
+1945
+
+15 novembre
+
+1945
+
 Demande d’adhésion de la Suisse et déclaration concernant la neutralité, voir ci-après.
-membre admis conformément à l’art. 4 de la Charte (entrée en vigueur selon règlement
+Membre admis conformément à l’art. 4 de la Charte (entrée en vigueur selon règlement
 intérieur provisoire de l’Assemblée générale, soit à la date du dépôt de l’instrument
-d’adhésion)
-membre originaire des Nations Unies selon l’art. 3 de la Charte
-membre admis conformément à l’art. 4 de la Charte
-Jusqu’à son démembrement, la République fédérale socialiste de Yougoslavie fut l’un
-des membres originaires des Nations Unies selon l’art. 3 de la Charte (ratification:
-19.10.1945 / entrée en vigueur: 24.10.1945).
+d’adhésion).
+Membre originaire des Nations Unies selon l’art. 3 de la Charte.
+Membre admis conformément à l’art. 4 de la Charte.
+Jusqu’à son démembrement, la République fédérale socialiste de Yougoslavie fut l’un des
+membres originaires des Nations Unies selon l’art. 3 de la Charte (ratification: 19.10.1945
+/ entrée en vigueur: 24.10.1945).
 Le 20.01.1965, l’Indonésie a annoncé sa décision de se retirer de l’ONU. Le 28.09.1966,
 l’Assemblée générale a pris acte de la décision de l’Indonésie du 19.09.1966 de reprendre
 sa participation aux activités de l’Organisation et a invité ses représentants à siéger à
 l’Assemblée.
-Jusqu’à sa dissolution le 31.12.1992, la Tchécoslovaquie fut l’un des membres originaires des Nations Unies selon l’art. 3 de la Charte (ratification: 19.10.1945/
+Jusqu’à sa dissolution le 31.12.1992, la Tchécoslovaquie fut l’un des membres originaires
+des Nations Unies selon l’art. 3 de la Charte (ratification: 19.10.1945/
 entrée en vigueur: 24.10.1945).
 Le 16.09.1963, le Singapour, Sabah (Bornéo septentrional) et Sarawak ont été admis à la
 Fédération de Malaisie (Malaisie). Singapour est devenu un Etat indépendant le

@@ -4,8 +4,8 @@ sr: "0.120"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/160"
 title: "Statuto delle Nazioni Unite del 26 giugno 1945"
 lang: "it"
-version: "2002-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20020910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20020910-it-pdf-a.pdf"
+version: "2006-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/160/20060912/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-160-20060912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Dichiarazione d’accettazione degli obblighi contenuti nello
 Statuto dell’ONU depositata dalla Svizzera il 10 settembre 2002
 Entrato in vigore per la Svizzera il 10 settembre 2002
 
-(Stato 29 aprile 2003)
+(Stato 24 ottobre 2006)
 
 Noi, popoli delle Nazioni Unite, decisi
 a salvare le future generazioni dal flagello della guerra, che per due volte nel corso
@@ -33,7 +33,8 @@ trattati e dalle altri fonti del diritto internazionale possano essere mantenuti
 a promuovere il progresso sociale ed un più elevato tenore di vita in una più ampia
 libertà,
 e per tali fini
-a praticare la tolleranza ed a vivere in pace l’uno con l’altro in rapporti di buon vicinato,
+a praticare la tolleranza ed a vivere in pace l’uno con l’altro in rapporti di buon
+vicinato,
 ad unire le nostre forze per mantenere la pace e la sicurezza internazionale,
 ad assicurare, mediante l’accettazione di principi e l’istituzione di sistemi, che la
 forza delle armi non sarà usata, salvo che nell’interesse comune,
@@ -89,15 +90,16 @@ Unite.
 5. I Membri devono dare alle Nazioni Unite ogni assistenza in qualsiasi azione che
 queste intraprendono in conformità alle disposizioni del presente Statuto, e devono
 astenersi dal dare assistenza a qualsiasi Stato contro cui le Nazioni Unite intraprendono un’azione preventiva o coercitiva.
-6. L’Organizzazione deve fare in modo che Stati che non sono Membri delle
-Nazioni Unite agiscano in conformità a questi princìpi, per quanto possa essere
-necessario per il mantenimento della pace e della sicurezza internazionale.
+
 2
 
 Statuto delle Nazioni Unite
 
 0.120
 
+6. L’Organizzazione deve fare in modo che Stati che non sono Membri delle
+Nazioni Unite agiscano in conformità a questi princìpi, per quanto possa essere
+necessario per il mantenimento della pace e della sicurezza internazionale.
 7. Nessuna disposizione del presente Statuto autorizza le Nazioni Unite ad intervenire in questioni che appartengono essenzialmente alla competenza interna di uno
 Stato, né obbliga i Membri a sottoporre tali questioni ad una procedura di regolamento in applicazione del presente Statuto; questo principio non pregiudica però
 l’applicazione di misure coercitive a norma del capitolo VII.
@@ -191,8 +193,7 @@ promuovere la cooperazione internazionale nel campo politico ed incoraggiare lo 
 
 b.
 
-sviluppare la cooperazione internazionale nei campi economico, sociale,
-culturale, educativo e della sanità pubblica, e promuovere il rispetto dei
+sviluppare la cooperazione internazionale nei campi economico, sociale, culturale, educativo e della sanità pubblica, e promuovere il rispetto dei
 diritti dell’uomo e delle libertà fondamentali per tutti senza distinzione di
 razza, di sesso, di lingua, o di religione.
 
@@ -211,8 +212,10 @@ princìpi delle Nazioni Unite.
 Cooperazione internazionale
 
 Art. 15
-(1) L’Assemblea Generale riceve ed esamina le relazioni annuali e speciali del Consiglio di Sicurezza; queste relazioni comprendono un resoconto delle misure decise
-od intraprese dal Consiglio di Sicurezza per mantenere la pace e la sicurezza internazionale.
+(1) L’Assemblea Generale riceve ed esamina le relazioni annuali e speciali del
+Consiglio di Sicurezza; queste relazioni comprendono un resoconto delle misure
+decise od intraprese dal Consiglio di Sicurezza per mantenere la pace e la sicurezza
+internazionale.
 (2) L’Assemblea Generale riceve ed esamina le relazioni degli altri organi delle
 Nazioni Unite.
 Art. 16
@@ -273,10 +276,9 @@ Composizione
 (1) Il Consiglio di Sicurezza si compone di quindici Membri delle Nazioni Unite.
 La Repubblica di Cina, la Francia, l’Unione delle Repubbliche Socialiste Sovietiche,
 il Regno Unito di Gran Bretagna e l’Irlanda Settentrionale e gli Stati Uniti
-d’America sono Membri permanenti del Consiglio di Sicurezza. L’Assemblea Generale elegge dieci altri Membri delle Nazioni Unite quali Membri non permanenti del
-Consiglio di Sicurezza, avendo speciale riguardo, in primo luogo, al contributo dei
-Membri delle Nazioni Unite al mantenimento della pace e della sicurezza internazionale ed agli altri fini dell’Organizzazione, ed inoltre ad un’equa distribuzione
-geografica.
+d’America sono Membri permanenti del Consiglio di Sicurezza. L’Assemblea
+Generale elegge dieci altri Membri delle Nazioni Unite quali Membri non permanenti del Consiglio di Sicurezza, avendo speciale riguardo, in primo luogo, al contributo dei Membri delle Nazioni Unite al mantenimento della pace e della sicurezza
+internazionale ed agli altri fini dell’Organizzazione, ed inoltre ad un’equa distribuzione geografica.
 (2) I Membri non permanenti del Consiglio di Sicurezza sono eletti per un periodo
 di due anni. Tuttavia nella prima elezione successiva all’aumento da 11 a 15 del
 numero dei Membri del Consiglio di Sicurezza, due dei quattro Membri aggiuntivi
@@ -290,14 +292,15 @@ Funzioni e Poteri
 (1) Al fine di assicurare un’azione pronta ed efficace da parte delle Nazioni Unite, i
 Membri conferiscono al Consiglio di Sicurezza la responsabilità principale del
 mantenimento della pace e della sicurezza internazionale, e riconoscono che il
-Consiglio di Sicurezza, nell’adempiere i suoi compiti inerenti a tale responsabilità,
-agisce in loro nome.
+
 7
 
 0.120
 
 Cooperazione internazionale
 
+Consiglio di Sicurezza, nell’adempiere i suoi compiti inerenti a tale responsabilità,
+agisce in loro nome.
 (2) Nell’adempimento di questi compiti il Consiglio di Sicurezza agisce in conformità ai fini ed ai principi delle Nazioni Unite. I poteri specifici attribuiti al Consiglio
 di Sicurezza per l’adempimento di tali compiti sono indicati nei capitoli VI, VII,
 VIII e XII.
@@ -316,8 +319,8 @@ Art. 27
 Votazione
 
 (1) Ogni Membro del Consiglio di Sicurezza dispone di un voto.
-(2) Le decisioni del Consiglio di Sicurezza su questioni di procedura sono prese
-con un voto favorevole di nove Membri.
+(2) Le decisioni del Consiglio di Sicurezza su questioni di procedura sono prese con
+un voto favorevole di nove Membri.
 (3) Le decisioni del Consiglio di Sicurezza su ogni altra questione sono prese con
 un voto favorevole di nove Membri, nel quale siano compresi i voti dei Membri
 permanenti: tuttavia nelle decisioni previste dal capitolo VI e dal paragrafo 3
@@ -334,22 +337,23 @@ Membri può, ove lo desideri, essere rappresentato da un Membro del Governo o da
 un altro rappresentante appositamente designato.
 (3) Il Consiglio di Sicurezza può tenere riunioni in quelle località diverse dalla sede
 dell’Organizzazione che, a suo giudizio, possano meglio facilitare i suoi lavori.
-Art. 29
-Il Consiglio di Sicurezza può istituire gli organi sussidiari che ritenga necessari per
-l’adempimento delle sue funzioni.
+
 8
 
 Statuto delle Nazioni Unite
 
 0.120
 
+Art. 29
+Il Consiglio di Sicurezza può istituire gli organi sussidiari che ritenga necessari per
+l’adempimento delle sue funzioni.
 Art. 30
 Il Consiglio di Sicurezza stabilisce il proprio regolamento, nel quale fissa le norme
 concernenti il sistema di scelta del suo Presidente.
 Art. 31
 Ogni Membro delle Nazioni Unite che non sia Membro del Consiglio di Sicurezza
-può partecipare, senza diritto di voto, alla discussione di qualsiasi questione sottoposta al Consiglio di Sicurezza, ogniqualvolta quest’ultimo ritenga che gli interessi
-di tale Membro siano particolarmente coinvolti.
+può partecipare, senza diritto di voto, alla discussione di qualsiasi questione sottoposta al Consiglio di Sicurezza, ogniqualvolta quest’ultimo ritenga che gli interessi di
+tale Membro siano particolarmente coinvolti.
 Art. 32
 Ogni Membro delle Nazioni Unite che non sia Membro del Consiglio di Sicurezza
 od ogni Stato che non sia Membro delle Nazioni Unite, qualora sia parte in una
@@ -363,7 +367,8 @@ Art. 33
 (1) Le parti di una controversia, la cui continuazione sia suscettibile di mettere in
 pericolo il mantenimento della pace e della sicurezza internazionale, devono,
 anzitutto, perseguirne una soluzione mediante negoziati, inchiesta, mediazione,
-conciliazione, arbitrato, regolamento giudiziale, ricorso ad organizzazioni od accordi regionali, od altri mezzi pacifici di loro scelta.
+conciliazione, arbitrato, regolamento giudiziale, ricorso ad organizzazioni od accordi
+regionali, od altri mezzi pacifici di loro scelta.
 (2) Il Consiglio di Sicurezza ove lo ritenga necessario, invita le parti a regolare la
 loro controversia mediante tali mezzi.
 Art. 34
@@ -395,7 +400,7 @@ indicata nell’articolo 33, o di una situazione di natura analoga raccomandare 
 soluzione della controversia che siano già state adottate dalle parti.
 (3) Nel fare raccomandazioni a norma di questo articolo il Consiglio di Sicurezza
 deve inoltre tenere presente che le controversie giuridiche, dovrebbero, di regola
-generale, essere deferite dalle parti alla Corte Internazionale di Giustizia in conformità alle disposizioni dello Statuto della Corte.
+generale, essere deferite dalle parti alla Corte Internazionale di Giustizia in conformità alle disposizioni dello Statuto della Corte3.
 Art. 37
 (1) Se le parti di una controversia della natura indicata nell’articolo 33 non riescono
 a regolarla con i mezzi indicati in tale articolo, esse devono deferirla al Consiglio di
@@ -409,7 +414,11 @@ Senza pregiudizio delle disposizioni degli articoli 33–37, il Consiglio di Sic
 può, se tutte le parti di una controversia lo richiedono, fare ad esse raccomandazioni
 per una soluzione pacifica della controversia.
 
+3
+
 10
+
+RS 0.193.501
 
 Statuto delle Nazioni Unite
 
@@ -423,8 +432,8 @@ Il Consiglio di Sicurezza accerta l’esistenza di una minaccia alla pace, di un
 misure debbano essere prese in conformità agli articoli 41 e 42 per mantenere o
 ristabilire la pace e la sicurezza internazionale.
 Art. 40
-Al fine di prevenire un aggravarsi della situazione, il Consiglio di Sicurezza prima
-di fare le raccomandazioni o di decidere sulle misure previste all’articolo 39, può
+Al fine di prevenire un aggravarsi della situazione, il Consiglio di Sicurezza prima di
+fare le raccomandazioni o di decidere sulle misure previste all’articolo 39, può
 invitare le parti interessate ad ottemperare a quelle misure provvisorie che esso
 consideri necessarie o desiderabili. Tali misure provvisorie non devono pregiudicare
 i diritti, le pretese o la posizione delle parti interessate. Il Consiglio di Sicurezza
@@ -463,8 +472,9 @@ costituzionali.
 Art. 44
 Quando il Consiglio di Sicurezza abbia deciso di impiegare la forza, esso, prima di
 richiedere ad un Membro non rappresentato nel Consiglio di fornire forze armate in
-esecuzione degli obblighi assunti a norma dell’articolo 43, inviterà tale Membro,
-ove questi lo desideri, a partecipare alle decisioni del Consiglio di Sicurezza concernenti l’impiego di contingenti di forze armate del Membro stesso.
+esecuzione degli obblighi assunti a norma dell’articolo 43, inviterà tale Membro, ove
+questi lo desideri, a partecipare alle decisioni del Consiglio di Sicurezza concernenti
+l’impiego di contingenti di forze armate del Membro stesso.
 Art. 45
 Al fine di dare alle Nazioni Unite la possibilità di prendere misure militari urgenti, i
 Membri terranno ad immediata disposizione contingenti di forze aeree nazionali per
@@ -514,7 +524,8 @@ consultare il Consiglio di Sicurezza riguardo ad una soluzione di tali difficolt
 Art. 51
 Nessuna disposizione del presente Statuto pregiudica il diritto naturale di autotutela
 individuale o collettiva, nel caso che abbia luogo un attacco armato contro un Membro delle Nazioni Unite, fintantoché il Consiglio di Sicurezza non abbia preso le
-misure necessarie per mantenere la pace e la sicurezza internazionale. Le misure prese da Membri nell’esercizio di questo diritto di autotutela sono immediatamente
+misure necessarie per mantenere la pace e la sicurezza internazionale. Le misure
+prese da Membri nell’esercizio di questo diritto di autotutela sono immediatamente
 portate a conoscenza del Consiglio di Sicurezza e non pregiudicano in alcun modo il
 potere e il compito spettanti, secondo il presente Statuto, al Consiglio di Sicurezza,
 di intraprendere in qualsiasi momento quell’azione che esso ritenga necessaria per
@@ -652,8 +663,8 @@ con tali istituti e raccomandazioni ad essi come mediante raccomandazioni all’
 Art. 64
 (1) Il Consiglio Economico e Sociale può prendere opportune disposizioni per
 ricevere rapporti regolari dagli istituti specializzati. Esso può concludere accordi con
-i Membri delle Nazioni Unite e con gli istituti specializzati al fine di ottenere rapporti sulle misure prese per attuare le sue raccomandazioni e le raccomandazioni
-fatte dall’Assemblea Generale su questioni che rientrino nella sua competenza.
+i Membri delle Nazioni Unite e con gli istituti specializzati al fine di ottenere rapporti sulle misure prese per attuare le sue raccomandazioni e le raccomandazioni fatte
+dall’Assemblea Generale su questioni che rientrino nella sua competenza.
 (2) Esso può comunicare all’Assemblea Generale le sue osservazioni su tali relazioni.
 Art. 65
 Il Consiglio Economico e Sociale può fornire informazioni al Consiglio di Sicurezza
@@ -736,8 +747,7 @@ d.
 
 di promuovere misure costruttive di sviluppo, di incoraggiare ricerche, e di
 collaborare tra loro, e, quando e dove ne sia il caso, con gli istituti
-internazionali specializzati, per il pratico raggiungimento dei fini sociali,
-economici e scientifici enunciati in questo articolo;
+internazionali specializzati, per il pratico raggiungimento dei fini sociali, economici e scientifici enunciati in questo articolo;
 
 e.
 
@@ -774,11 +784,10 @@ rinsaldare la pace e la sicurezza internazionale;
 
 b.
 
-promuovere il progresso politico, economico, sociale ed educativo degli
-abitanti dei territori in amministrazione fiduciaria, ed il loro progressivo
-avviamento all’autonomia o all’indipendenza, tenendo conto delle particolari condizioni di ciascun territorio e delle sue popolazioni, delle aspirazioni
-liberamente manifestate dalle popolazioni interessate, e delle disposizioni
-che potranno essere previste da ciascuna convenzione di amministrazione
+promuovere il progresso politico, economico, sociale ed educativo degli abitanti dei territori in amministrazione fiduciaria, ed il loro progressivo
+avviamento all’autonomia o all’indipendenza, tenendo conto delle particolari
+condizioni di ciascun territorio e delle sue popolazioni, delle aspirazioni liberamente manifestate dalle popolazioni interessate, e delle disposizioni che
+potranno essere previste da ciascuna convenzione di amministrazione
 fiduciaria;
 
 c.
@@ -789,8 +798,8 @@ riconoscimento della interdipendenza dei popoli del mondo;
 
 d.
 
-di assicurare parità di trattamento in materia sociale, economica e commerciale a tutti i Membri delle Nazioni Unite ed ai loro cittadini e così pure
-uguaglianza di trattamento a questi ultimi nell’amministrazione della giustizia senza pregiudizio per il conseguimento dei sopraindicati obiettivi, e
+di assicurare parità di trattamento in materia sociale, economica e commerciale a tutti i Membri delle Nazioni Unite ed ai loro cittadini e così pure uguaglianza di trattamento a questi ultimi nell’amministrazione della giustizia
+senza pregiudizio per il conseguimento dei sopraindicati obiettivi, e
 subordinatamente alle disposizioni dell’articolo 80.
 
 Art. 77
@@ -807,10 +816,11 @@ guerra mondiale;
 
 c.
 
-territori sottoposti volontariamente a tale regime dagli Stati responsabili
-della loro amministrazione.
+territori sottoposti volontariamente a tale regime dagli Stati responsabili della loro amministrazione.
 
-(2) Sarà oggetto di successivo accordo stabilire quali territori delle precedenti categorie saranno sottoposti al regime di amministrazione fiduciaria ed a quali condizioni.
+(2) Sarà oggetto di successivo accordo stabilire quali territori delle precedenti
+categorie saranno sottoposti al regime di amministrazione fiduciaria ed a quali
+condizioni.
 19
 
 0.120
@@ -833,7 +843,8 @@ in maniera da modificare in alcun modo i diritti di uno Stato o di una popolazio
 le disposizioni di atti internazionali vigenti, di cui siano parte Membri delle Nazioni
 Unite.
 (2) Il paragrafo 1 di questo articolo non deve essere interpretato in modo da dar
-motivo a ritardo o rinvio della negoziazione e stipulazione di convenzione per sottoporre al regime di amministrazione fiduciaria dei territori sotto mandato, od altri, secondo quanto è previsto dall’articolo 77.
+motivo a ritardo o rinvio della negoziazione e stipulazione di convenzione per sottoporre al regime di amministrazione fiduciaria dei territori sotto mandato, od altri,
+secondo quanto è previsto dall’articolo 77.
 Art. 81
 La convenzione di amministrazione fiduciaria dovrà in ogni caso comprendere le
 condizioni in base alle quali il territorio in questione sarà amministrato e designare
@@ -857,13 +868,16 @@ l’approvazione delle disposizioni delle convenzioni di amministrazione fiducia
 dei loro mutamenti od emendamenti, sono esercitate dal Consiglio di Sicurezza.
 (2) Gli obiettivi fondamentali indicati nell’articolo 76 valgono per la popolazione di
 ogni zona strategica.
-(3) Il Consiglio di Sicurezza si avvale, nel rispetto delle disposizioni delle convenzioni di amministrazione fiduciaria e senza pregiudizio delle considerazioni di sicurezza, dell’ausilio del Consiglio di Amministrazione Fiduciaria per esercitare, nelle
-zone strategiche, quelle funzioni che, in base al regime di amministrazione fiduciaria
-spettano alle Nazioni Unite in materia politica, economica, sociale ed educativa.
+(3) Il Consiglio di Sicurezza si avvale, nel rispetto delle disposizioni delle convenzioni di amministrazione fiduciaria e senza pregiudizio delle considerazioni di
+sicurezza, dell’ausilio del Consiglio di Amministrazione Fiduciaria per esercitare,
+nelle zone strategiche, quelle funzioni che, in base al regime di amministrazione
+fiduciaria spettano alle Nazioni Unite in materia politica, economica, sociale ed
+educativa.
 Art. 84
 L’autorità amministratrice ha il dovere di fare in modo che il territorio amministrato
 prenda la sua parte al mantenimento della pace e della sicurezza internazionale. A
-questo fine l’autorità amministratrice può servirsi di forze armate volontarie, di facilitazioni e di assistenza da parte del territorio in amministrazione fiduciaria per
+questo fine l’autorità amministratrice può servirsi di forze armate volontarie, di
+facilitazioni e di assistenza da parte del territorio in amministrazione fiduciaria per
 l’adempimento degli obblighi da essa assunti a tale riguardo verso il Consiglio di
 Sicurezza, come pure per la difesa locale e per il mantenimento dell’ordine nel
 territorio in amministrazione.
@@ -964,12 +978,12 @@ attengano alle loro rispettive competenze.
 Capitolo XIV: Corte internazionale di giustizia
 Art. 92
 La Corte Internazionale di Giustizia costituisce il principale organo giurisdizionale
-delle Nazioni Unite. Essa funziona in conformità allo Statuto annesso che è basato
+delle Nazioni Unite. Essa funziona in conformità allo Statuto4 annesso che è basato
 sullo Statuto della Corte Permanente di Giustizia Internazionale e forma parte
 integrante del presente Statuto.
 Art. 93
 (1) Tutti i Membri delle Nazioni Unite sono ipso facto aderenti allo Statuto della
-Corte Internazionale di Giustizia.
+Corte Internazionale di Giustizia5.
 (2) Uno Stato non Membro delle Nazioni Unite può aderire allo Statuto della Corte
 Internazionale di Giustizia alle condizioni da determinarsi caso per caso dall’Assemblea Generale su proposta del Consiglio di Sicurezza.
 Art. 94
@@ -978,8 +992,21 @@ della Corte Internazionale di Giustizia in ogni controversia di cui esso sia par
 (2) Se una delle parti di una controversia non adempie agli obblighi che le incombono per effetto di una sentenza resa dalla corte, l’altra parte può ricorrere al Consiglio di Sicurezza, il quale ha facoltà, ove lo ritenga necessario di fare raccomandazioni o di decidere circa le misure da prendere perché la sentenza abbia esecuzione.
 Art. 95
 Nessuna disposizione del presente Statuto impedisce ai Membri delle Nazioni Unite
-di deferire la soluzione delle loro controversie ad altri tribunali in virtù di accordi
-già esistenti o che possano essere conclusi in avvenire.
+di deferire la soluzione delle loro controversie ad altri tribunali in virtù di accordi già
+esistenti o che possano essere conclusi in avvenire.
+
+4
+5
+
+RS 0.193.501
+RS 0.193.501
+
+23
+
+0.120
+
+Cooperazione internazionale
+
 Art. 96
 (1) L’Assemblea Generale od il Consiglio di Sicurezza possono chiedere alla Corte
 Internazionale di Giustizia un parere consultivo su qualunque questione giuridica.
@@ -988,20 +1015,14 @@ autorizzati in qualunque momento dall’Assemblea Generale, hanno anch’essi la
 facoltà di chiedere alla Corte pareri su questioni giuridiche che sorgano nell’ambito
 delle loro attività.
 
-23
-
-0.120
-
-Cooperazione internazionale
-
 Capitolo XV: Segretariato
 Art. 97
 Il Segretariato comprende un Segretario Generale ed il personale che l’Organizzazione possa richiedere. Il Segretario Generale è nominato dall’Assemblea Generale
 su proposta del Consiglio di Sicurezza. Egli è il più alto funzionario amministrativo
 dell’Organizzazione.
 Art. 98
-Il Segretario Generale agisce in tale qualità in tutte le riunioni dell’Assemblea Generale, del Consiglio di Sicurezza, del Consiglio Economico e Sociale, del Consiglio
-di Amministrazione fiduciaria, ed esplica altresì quelle altre funzioni che gli siano
+Il Segretario Generale agisce in tale qualità in tutte le riunioni dell’Assemblea Generale, del Consiglio di Sicurezza, del Consiglio Economico e Sociale, del Consiglio di
+Amministrazione fiduciaria, ed esplica altresì quelle altre funzioni che gli siano
 affidate da tali organi. Il Segretario Generale presenta all’Assemblea Generale una
 relazione annuale sul lavoro svolto dall’Organizzazione.
 Art. 99
@@ -1016,6 +1037,13 @@ compromettere la loro posizione di funzionari internazionali responsabili solo d
 fronte all’Organizzazione.
 (2) Ciascun Membro delle Nazioni Unite si impegna a rispettare il carattere esclusivamente internazionale delle funzioni del Segretario Generale e del personale, ed a
 non cercare di influenzarli nell’adempimento delle loro mansioni.
+
+24
+
+Statuto delle Nazioni Unite
+
+0.120
+
 Art. 101
 (1) Il personale é nominato dal Segretario Generale secondo le norme stabilite
 dall’Assemblea Generale.
@@ -1027,19 +1055,14 @@ grado di efficienza, competenza ed integrità. Sarà data la debita considerazio
 all’importanza di reclutare il personale sulla base del criterio geografico più esteso
 possibile.
 
-24
-
-Statuto delle Nazioni Unite
-
-0.120
-
 Capitolo XVI: Disposizioni varie
 Art. 102
 (1) Ogni trattato ed ogni accordo internazionale stipulato da un Membro delle
 Nazioni Unite dopo l’entrata in vigore del presente Statuto deve essere registrato al
 più presto possibile presso il Segretariato e pubblicato a cura di quest’ultimo.
 (2) Nessuno dei contraenti di un trattato o accordo internazionale che non sia stato
-registrato in conformità alle disposizioni del paragrafo 1 di questo articolo, potrà invocare il detto trattato o accordo davanti ad un organo delle Nazioni Unite.
+registrato in conformità alle disposizioni del paragrafo 1 di questo articolo, potrà
+invocare il detto trattato o accordo davanti ad un organo delle Nazioni Unite.
 Art. 103
 In caso di contrasto tra gli obblighi contratti dai Membri delle Nazioni Unite con il
 presente Statuto e gli obblighi da esso assunti in base a qualsiasi altro accordo internazionale prevarranno gli obblighi derivanti dal presente Statuto.
@@ -1053,7 +1076,13 @@ e delle immunità necessari per il conseguimento dei suoi fini.
 (2) I rappresentanti dei Membri delle Nazioni Unite ed i funzionari dell’Organizzazione godranno parimenti dei privilegi e delle immunità necessari per l’esercizio
 indipendente delle loro funzioni inerenti all’Organizzazione.
 (3) L’Assemblea Generale può fare raccomandazioni allo scopo di determinare i
-dettagli dell’applicazione dei paragrafi 1 e 2 di questo articolo, o proporre ai Membri delle Nazioni Unite delle convenzioni a tal fine
+dettagli dell’applicazione dei paragrafi 1 e 2 di questo articolo, o proporre ai Membri
+delle Nazioni Unite delle convenzioni a tal fine
+25
+
+0.120
+
+Cooperazione internazionale
 
 Capitolo XVII: Disposizioni transitorie di sicurezza
 Art. 106
@@ -1063,12 +1092,6 @@ giusta le disposizioni del paragrafo 5 di quella Dichiarazione, si consulteranno
 loro e, quando lo richiedano le circostanze, con altri Membri delle Nazioni Unite in
 vista di quell’azione comune necessaria al fine di mantenere la pace e la sicurezza
 internazionale.
-25
-
-0.120
-
-Cooperazione internazionale
-
 Art. 107
 Nessuna disposizione del presente Statuto può infirmare o precludere, nei confronti
 di uno Stato che nella seconda guerra mondiale sia stato nemico di uno dei firmatari
@@ -1078,8 +1101,7 @@ azione.
 Capitolo XVIII: Emendamenti
 Art. 108
 Gli emendamenti al presente Statuto entreranno in vigore per tutti i Membri delle
-Nazioni Unite quando saranno stati adottati alla maggioranza dei due terzi dei
-Membri dell’Assemblea Generale e ratificati, in conformità alle rispettive norme
+Nazioni Unite quando saranno stati adottati alla maggioranza dei due terzi dei Membri dell’Assemblea Generale e ratificati, in conformità alle rispettive norme
 costituzionali, da due terzi dei Membri delle Nazioni Unite, ivi compresi tutti i
 Membri permanenti del Consiglio di Sicurezza.
 Art. 109
@@ -1089,8 +1111,15 @@ maggioranza dei due terzi dei Membri dell’Assemblea Generale e con un voto di
 nove Membri qualsiasi del Consiglio di Sicurezza. Ogni Membro delle Nazioni
 Unite disporrà di un voto alla Conferenza.
 (2) Qualunque modificazione del presente Statuto proposta dalla Conferenza alla
-maggioranza dei due terzi entrerà in vigore quando sarà stata ratificata, in conformità alle rispettive norme costituzionali, dai due terzi dei Membri delle Nazioni
-Unite, ivi compresi tutti i Membri permanenti del Consiglio di Sicurezza.
+maggioranza dei due terzi entrerà in vigore quando sarà stata ratificata, in conformità alle rispettive norme costituzionali, dai due terzi dei Membri delle Nazioni Unite,
+ivi compresi tutti i Membri permanenti del Consiglio di Sicurezza.
+
+26
+
+Statuto delle Nazioni Unite
+
+0.120
+
 (3) Se tale Conferenza non sarà tenuta prima della decima sessione annuale
 dell’Assemblea Generale susseguente all’entrata in vigore del presente Statuto, la
 proposta di convocare tale Conferenza dovrà essere iscritta all’ordine del giorno di
@@ -1104,17 +1133,10 @@ Art. 110
 (2) Le ratifiche saranno depositate presso il Governo degli Stati Uniti d’America
 che notificherà ogni deposito a tutti gli Stati firmatari ed al Segretario Generale
 dell’Organizzazione non appena questi sia stato nominato.
-26
-
-Statuto delle Nazioni Unite
-
-0.120
-
-(3) Il presente Statuto entrerà in vigore dopo il deposito delle ratifiche da parte
-della Repubblica di Cina, della Francia, dell’Unione delle Repubbliche Socialiste
-Sovietiche, del Regno Unito di Gran Bretagna ed Irlanda Settentrionale, degli Stati
-Uniti d’America e della maggioranza degli altri Stati firmatari. Un processo verbale
-del deposito delle ratifiche sarà quindi redatto a cura del Governo degli Stati Uniti
+(3) Il presente Statuto entrerà in vigore dopo il deposito delle ratifiche da parte della
+Repubblica di Cina, della Francia, dell’Unione delle Repubbliche Socialiste Sovietiche, del Regno Unito di Gran Bretagna ed Irlanda Settentrionale, degli Stati Uniti
+d’America e della maggioranza degli altri Stati firmatari. Un processo verbale del
+deposito delle ratifiche sarà quindi redatto a cura del Governo degli Stati Uniti
 d’America che ne comunicherà copia a tutti gli Stati firmatari.
 (4) Gli Stati firmatari del presente Statuto che lo ratificheranno dopo la sua entrata
 in vigore diventeranno Membri originari delle Nazioni Unite dalla data del deposito
@@ -1134,7 +1156,7 @@ Fato a San Francisco il ventisei giugno millenovecentoquarantacinque.
 
 Cooperazione internazionale
 
-Campo di applicazione dello Statuto il 31 marzo 2003
+Campo d'applicazione il 12 settembre 20066
 Stati partecipanti
 
 Afghanistana
@@ -1178,9 +1200,8 @@ Colombiac
 Comoreb
 Congo (Brazzaville)b
 Congo (Kinshasa)b
-Corea (Nord)b
-Corea (Sud)b
-Costa Ricac
+6
+
 28
 
 Ratifica
@@ -1225,10 +1246,6 @@ Entrata in vigore
 
 1945
 
-2 novembre
-
-1945
-
 19 novembre
 14 dicembre
 8 ottobre
@@ -1270,9 +1287,9 @@ Entrata in vigore
 12 novembre
 20 settembre
 20 settembre
-17 settembre
-17 settembre
-2 novembre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 1946
 1955
@@ -1315,9 +1332,6 @@ Entrata in vigore
 1975
 1960
 1960
-1991
-1991
-1945
 
 0.120
 
@@ -1325,6 +1339,9 @@ Statuto delle Nazioni Unite
 
 Stati partecipanti
 
+Corea (Nord)b
+Corea (Sud)b
+Costa Ricac
 Côte d’Ivoireb
 Croaziab d
 Cubac
@@ -1367,14 +1384,14 @@ Irlandab
 Islandaa
 Israeleb
 Italiab
-Kasakstanb
-Kenyab
-Kirghizistanb
-Kiribatib
 
 Ratifica
 
 Entrata in vigore
+
+2 novembre
+
+1945
 
 15 ottobre
 9 ottobre
@@ -1424,6 +1441,9 @@ Entrata in vigore
 1945
 1945
 
+17 settembre
+17 settembre
+2 novembre
 20 settembre
 22 maggio
 24 ottobre
@@ -1466,11 +1486,10 @@ Entrata in vigore
 19 novembre
 11 maggio
 14 dicembre
-2 marzo
-16 dicembre
-2 marzo
-14 settembre
 
+1991
+1991
+1945
 1960
 1992
 1945
@@ -1513,16 +1532,16 @@ Entrata in vigore
 1946
 1949
 1955
-1992
-1963
-1992
-1999
 29
 
 0.120
 
 Stati partecipanti
 
+Kasakstanb
+Kenyab
+Kirghizistanb
+Kiribatib
 Kuwaitb
 Laosb
 Lesothob
@@ -1549,6 +1568,7 @@ Micronesiab
 Moldovab
 Monacob
 Mongoliab
+Montenegroa
 Mozambicob
 Myanmarb
 Namibiab
@@ -1563,12 +1583,6 @@ Omanb
 Paesi Bassic
 Pakistana
 Palaub
-Panamac
-Papua Nuova Guineab
-Paraguayc
-Perùc
-Poloniac
-Portogallob
 30
 
 Cooperazione internazionale
@@ -1605,18 +1619,10 @@ Entrata in vigore
 
 1945
 
-13 novembre
-
-1945
-
-12 ottobre
-31 ottobre
-24 ottobre
-
-1945
-1945
-1945
-
+2 marzo
+16 dicembre
+2 marzo
+14 settembre
 14 maggio
 14 dicembre
 17 ottobre
@@ -1643,6 +1649,7 @@ Entrata in vigore
 2 marzo
 28 maggio
 27 ottobre
+28 giugno
 16 settembre
 19 aprile
 23 aprile
@@ -1657,13 +1664,11 @@ Entrata in vigore
 10 dicembre
 30 settembre
 15 dicembre
-13 novembre
-10 ottobre
-24 ottobre
-31 ottobre
-24 ottobre
-14 dicembre
 
+1992
+1963
+1992
+1999
 1963
 1955
 1966
@@ -1690,6 +1695,7 @@ Entrata in vigore
 1992
 1993
 1961
+2006
 1975
 1948
 1990
@@ -1704,12 +1710,6 @@ Entrata in vigore
 1945
 1947
 1994
-1945
-1975
-1945
-1945
-1945
-1955
 
 0.120
 
@@ -1717,6 +1717,16 @@ Statuto delle Nazioni Unite
 
 Stati partecipanti
 
+Ratifica
+
+Entrata in vigore
+
+Panamac
+Papua Nuova Guineab
+Paraguayc
+Perùc
+Poloniac
+Portogallob
 Qatarb
 Regno Unitoc
 Repubblica Centrafricanab
@@ -1734,7 +1744,7 @@ San Marinob
 São Tomé e Príncipeb
 Seicelleb
 Senegalb
-Serbia e Montenegrob d
+Serbiab d
 Sierra Leoneb
 Singaporeb g
 Siriac
@@ -1756,17 +1766,18 @@ Thailandiaa
 Timor-Lesteb
 Togob
 Tongab
-Trinidad e Tobagob
-Tunisiab
-Turchiac
-Turkmenistanb
-Tuvalub
-Ucrainac
-Ugandab
 
-Ratifica
+13 novembre
 
-Entrata in vigore
+1945
+
+12 ottobre
+31 ottobre
+24 ottobre
+
+1945
+1945
+1945
 
 20 ottobre
 
@@ -1790,14 +1801,12 @@ Entrata in vigore
 1945
 1945
 
-28 settembre
-
-1945
-
+13 novembre
+10 ottobre
 24 ottobre
-
-1945
-
+31 ottobre
+24 ottobre
+14 dicembre
 21 settembre
 24 ottobre
 20 settembre
@@ -1837,14 +1846,13 @@ Entrata in vigore
 27 settembre
 20 settembre
 14 settembre
-18 settembre
-12 novembre
-24 ottobre
-2 marzo
-5 settembre
-24 ottobre
-25 ottobre
 
+1945
+1975
+1945
+1945
+1945
+1955
 1971
 1945
 1960
@@ -1884,19 +1892,19 @@ Entrata in vigore
 2002
 1960
 1999
-1962
-1956
-1945
-1992
-2000
-1945
-1962
 31
 
 0.120
 
 Stati partecipanti
 
+Trinidad e Tobagob
+Tunisiab
+Turchiac
+Turkmenistanb
+Tuvalub
+Ucrainac
+Ugandab
 Ungheriab
 Uruguayc
 Uzbekistanb
@@ -1927,6 +1935,14 @@ Ratifica
 
 Entrata in vigore
 
+28 settembre
+
+1945
+
+24 ottobre
+
+1945
+
 18 dicembre
 
 1945
@@ -1935,6 +1951,13 @@ Entrata in vigore
 
 1945
 
+18 settembre
+12 novembre
+24 ottobre
+2 marzo
+5 settembre
+24 ottobre
+25 ottobre
 14 dicembre
 18 dicembre
 2 marzo
@@ -1945,6 +1968,13 @@ Entrata in vigore
 1° dicembre
 25 agosto
 
+1962
+1956
+1945
+1992
+2000
+1945
+1962
 1955
 1945
 1992
@@ -1957,19 +1987,20 @@ Entrata in vigore
 
 Domanda d’adesione della Svizzera con una dichiarazione di neutralità, vedi qui
 appresso
-membro ammesso secondo l’articolo 4 dello Statuto (entrata in vigore secondo regolamento interno provvisorio dell’Assemblea generale, ovvero alla data del deposito dello
-strumento di adesione)
-membro ammesso secondo l’articolo 4 dello Statuto
-membro originario delle Nazioni Unite secondo l’articolo 3 dello Statuto
+Membro ammesso secondo l’art. 4 dello Statuto (entrata in vigore secondo Reg. interno
+provvisorio dell’Assemblea generale, ovvero alla data del deposito dello strumento di
+adesione)
+Membro ammesso secondo l’art. 4 dello Statuto
+Membro originario delle Nazioni Unite secondo l’art. 3 dello Statuto
 Fino al suo smembramento, la Repubblica federale socialista di Jugoslavia fu uno dei
-membri originari delle Nazioni Unite secondo l’articolo 3 dello Statuto
-(ratifica: 19.10.1945/ entrata in vigore: 24.10.1945).
-Il 20.01.1965 l’Indonesia ha annunciato la sua decisione di ritirarsi dalle Nazioni Unite.
-Il 28.09.1966 l’Assemblea generale ha preso atto della decisione dell’Indonesia del
+membri originari delle Nazioni Unite secondo l’art. 3 dello Statuto (ratifica: 19.10.1945/
+entrata in vigore: 24.10.1945).
+Il 20.01.1965 l’Indonesia ha annunciato la sua decisione di ritirarsi dalle Nazioni Unite. Il
+28.09.1966 l’Assemblea generale ha preso atto della decisione dell’Indonesia del
 19.09.1966 di riprendere la propria partecipazione alle attività dell’Organizzazione e ha
 invitato i rappresentanti di tale Paese a partecipare all’Assemblea.
 Fino alla sua dissoluzione il 31.12.1992 la Cecoslovacchia fu uno dei membri originari
-delle Nazioni Unite secondo l’articolo 3 dello Statuto (ratifica: 19.10.1945/ entrata in
+delle Nazioni Unite secondo l’art. 3 dello Statuto (ratifica: 19.10.1945/ entrata in
 vigore: 24.10.1945).
 Il 16.09.1963, il Singapore, Sabah (Borneo settentrionale) e Sarawak sono stati ammessi
 alla Federazione di Malaysia (Malaysia). Singapore è diventato Stato indipendente il
