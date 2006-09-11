@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo"
 lang: "it"
-version: "1983-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/19830820/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-19830820-it-pdf-a.pdf"
+version: "2006-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20060912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20060912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19822
 Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983
 Entrata in vigore per la Svizzera il 20 agosto 1983
 
-(Stato 10 agosto 2004)
+(Stato 31 ottobre 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 tenendo conto che l’obiettivo del Consiglio d’Europa è quello di raggiungere una
@@ -47,7 +47,8 @@ Montreal il 23 settembre 19714;
 c.
 
 un reato grave che comporta un attentato alla vita, alla integrità fisica o alla
-libertà di persone che godono di protezione internazionale, ivi inclusi gli agenti diplomatici;
+libertà di persone che godono di protezione internazionale, ivi inclusi gli
+agenti diplomatici;
 
 d.
 
@@ -248,7 +249,8 @@ all’articolo 11 della stessa;
 
 d.
 
-ogni dichiarazione o notifica ricevuta in ottemperanza alle disposizioni dell’articolo 12;
+ogni dichiarazione o notifica ricevuta in ottemperanza alle disposizioni
+dell’articolo 12;
 
 e.
 
@@ -279,7 +281,7 @@ d’Europa ne trasmetterà copia autenticata a ciascuno Stato firmatario.
 
 Repressione del terrorismo
 
-Campo di applicazione della convenzione il 14 maggio 2004
+Campo d'applicazione il 12 settembre 20067
 Stati partecipanti
 
 Ratifica
@@ -307,6 +309,7 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Malta*
 Moldova
 Norvegia
@@ -322,11 +325,8 @@ Repubblica Cecaa
 Romania
 Russia*
 San Marino*
+Serbia*
 Slovacchiaa
-Slovenia
-Spagna
-Svezia*
-Svizzera*
 
 21 settembre
 23 marzo
@@ -351,6 +351,7 @@ Svizzera*
 13 giugno
 7 febbraio
 11 settembre
+29 novembre
 19 marzo
 23 settembre
 10 gennaio
@@ -366,11 +367,10 @@ Svizzera*
 2 maggio
 4 novembre
 17 aprile
+15 maggio
 15 aprile
-29 novembre
-20 maggio
-15 settembre
-19 maggio
+
+7
 
 Entrata in vigore
 
@@ -397,6 +397,7 @@ Entrata in vigore
 1979
 1997
 1981
+2004
 1996
 1999
 1980
@@ -412,11 +413,8 @@ Entrata in vigore
 1997
 2000
 2002
+2003
 1992
-2000
-1980
-1977
-1983
 
 22 dicembre
 24 giugno
@@ -441,6 +439,7 @@ Entrata in vigore
 14 settembre
 8 maggio
 12 dicembre
+1° marzo
 20 giugno
 24 dicembre
 11 aprile
@@ -456,11 +455,8 @@ Entrata in vigore
 3 agosto
 5 febbraio
 18 luglio
+16 agosto
 1° gennaio
-1° marzo
-21 agosto
-4 agosto
-20 agosto
 
 2000
 2004
@@ -485,6 +481,7 @@ Entrata in vigore
 1979
 1997
 1981
+2004
 1996
 1999
 1980
@@ -500,11 +497,12 @@ Entrata in vigore
 1997
 2001
 2002
+2003
 1993
-2001
-1980
-1978
-1983
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 7
 
 0.353.3
@@ -515,65 +513,55 @@ Stati partecipanti
 
 Ratifica
 
+Slovenia
+Spagna
+Svezia*
+Svizzera
 Turchia
 Ucraina
 Ungheria*
 
+29 novembre
+20 maggio
+15 settembre
+19 maggio
 19 maggio
 13 marzo
 6 maggio
 
-*
-**
+* Riserve e dichiarazioni.
+** Obiezioni.
 
 Entrata in vigore
 
+2000
+1980
+1977
+1983
 1981
 2002
 1997
 
+1° marzo
+21 agosto
+4 agosto
+20 agosto
 20 agosto
 14 giugno
 7 agosto
 
+2001
+1980
+1978
+1983
 1981
 2002
 1997
 
-Riserve e dichiarazioni
-Obiezioni
-Le riserve,dichiarazioni e obbiezioni, a eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi in francese e in inglese possono essere consultati sul sito
-Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-Data del deposito dello strumento di ratificazione della Repubblica federativa ceca e
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione
+trattati internazionali, 3003 Berna.
+a Data del deposito dello strumento di ratificazione della Repubblica federativa ceca e
 slovacca.
 
-a
-
-Riserve e dichiarazioni
-Svizzera7
-La Svizzera si riserva il diritto di rifiutare l’estradizione riguardo a qualsiasi reato
-citato nell’articolo 1 che essa consideri un reato politico, un reato connesso a un
-reato politico o un reato ispirato da ragioni politiche; in questi casi la Svizzera si
-impegna a tener debito conto, nel valutare la natura del reato, di ogni aspetto particolarmente grave, ivi incluso:
-
-7
-
 8
-
-a.
-
-il fatto che esso ha costituito un pericolo collettivo per la vita, l’integrità fisica o la libertà delle persone; o
-
-b.
-
-il fatto che abbia colpito persone estranee alle ragioni che l’hanno ispirato; o
-
-c.
-
-il fatto che si è ricorso a mezzi crudeli o malvagi nel perpetrare il reato.
-
-Art. 1 cpv. 1 del DF del 14 dic. 1982 (RU 1983 1040).
