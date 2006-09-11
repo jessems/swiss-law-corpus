@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "560.110"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/187719/de"
+version: "2006-09-12"
+source: "https://www.lexfind.ch/tolv/187718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1282"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 662
@@ -17,14 +17,16 @@ Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
 Verordnung
 zum
 Hundegesetz (HuV)
-vom 21. November 2005
+vom 21. November 20051
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 gestützt auf Art. 16 und 19 des Hundegesetzes vom 24. April 2005 (HuG),
 beschliesst:
 I. Hundesteuer
 Art. 1
-Für jeden über drei Monate alten Hund si t vom Halter* eine Hundesteuer von
+Für jeden über drei Monate alten Hund ist vom Halter* eine Hundesteuer von
 Fr. 80.—, für einen landwirtschaftlichen Hofhund Fr. 50.— pro Jahr zu entrichten.
+
 1
 
 Ansätze
@@ -51,27 +53,29 @@ d) Hunde, die während des Abgabejahres als Ersatz für eingegangene Hunde
 angeschafft worden sind;
 e) Appenzeller Sennenhunde mit anerkanntem Abstammungsausweis (Schweizerisch kynologische Gesellschaft).
 
+1 Mit Revision vom 12. September 2006.
+*Die Verwendung der männlichen Bezeichnungen gilt für beide Geschlechter
+
 Befreiung
 von
 der Hundesteuer
 
-Art. 4
-Die Bezirke haben der kantonalen Tierseuchenkasse jährlich für jeden besteuerten
-Hund Fr. 5.— abzuliefern.
-*Die Verwendung der männlichen Bezeichnung gilt für beide Geschlechter
-
-Aufteilung
-des
-Steuerertrages
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 662
 
 2
 
+Art. 4
+Aufteilung
+des
+Steuerertrages
+
+Die Bezirke haben der kantonalen Tierseuchenkasse jährlich für jeden besteuerten
+Hund Fr. 5.— abzuliefern.
 II. Kennzeichnung und Registrierung
 Art. 5
+
 Kennzeichnung
 
 1
@@ -95,8 +99,7 @@ sowie Name und Adresse eines neuen Halters ihres registrierten Hundes dieser
 Stelle umgehend melden.
 3
 
-Dem Kantonstierarzt, der Kantonspolizei und den Bezirken wird der kostenlose
-Zugang zu den registrierten Daten der Hundehaltung gewährleistet.
+Dem Kantonstierarzt, der Kantonspolizei und den Bezirken wird der kostenlose Zugang zu den registrierten Daten der Hundehaltung gewährleistet.
 Art.7
 Abgabe
 des
@@ -121,45 +124,26 @@ insbesondere Art. 5 der Verordnung zum Alpgesetz vom 12. Februar 1996 und Art.
 41 der Verordnung zum Jagdgesetz vom 13. Juni 1989 zu beachten, wonach Hunde
 während der Alpzeit an der Leine zu führen sind, bzw. Hunde, die unberechtigt dem
 Wild nachstellen, vom Wildhüter und von diesem Beauftragten erlegt werden dürfen.
-Art. 10
 
-Zulassung von
-Hunden in Gastgewerbelokalitäten
-
-Sofern ein Patent- oder Bewilligungsinhaber Hunde in seinen Gastgewerberäumlichkeiten zulässt, hat er dies den Gästen in geeigneter Form bekannt zu geben.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 662
 
+Art. 10
+Sofern ein Patent- oder Bewilligungsinhaber Hunde in seinen Gastgewerberäumlichkeiten zulässt, hat er dies den Gästen in geeigneter Form bekannt zu geben.
 IV. Schlussbestimmungen
-Art. 11
-Ziff. 2622 "Veterinärwesen" der Verordnung über die Gebühren der kantonalen
-Verwaltung vom 26. März 2001 wird um eine neue Alinea mit folgendem Wortlaut
-ergänzt:
-- Gebühren für tierärztliche Abklärungen im Sinne
-von Art. 10 und 13 des Hundegesetzes
-140.— pro Stunde
 
-Änderung
-der
-Gebührenverordnung
+Zulassung
+von
+Hunden in Gastgewerbelokalitäten
 
-Art. 12
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen, insbesondere die Verordnung über das Halten von Hunden im Kanton Appenzell I.Rh. vom 19. März 1970 und Art. 17 lit. d der Tierseuchenverordnung vom
-11. September 2000 aufgehoben.
-
-Aufhebung bisherigen Rechts
-
-Art. 13
-1
-
+Art. 11 - Art. 121
+Art. 132
 Diese Verordnung tritt nach Annahme durch den Grossen Rat auf den 1. Januar
 2006 in Kraft.
-2
 
-Die Standeskommission hebt die Art. 11 und 12 dieser Verordnung nach deren
-Vollzug auf.
+1 Aufgehoben durch StKB vom 12. September 2006.
+2 Bisherige Absatzzahl 1 und Abs. 2 aufgehoben durch StKB vom 12. September 2006.
 
 Inkrafttreten
