@@ -3,22 +3,24 @@ jurisdiction: "AI"
 number: "173.510"
 title: "Verordnung über die Anstellung des Bezirksgerichtspräsidenten"
 lang: "de"
-version: "2005-04-25"
-source: "https://www.lexfind.ch/tolv/187456/de"
+version: "2006-09-12"
+source: "https://www.lexfind.ch/tolv/187457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1141"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 183
 
 Verordnung über die Anstellung
 des Bezirksgerichtspräsidenten
-vom 14. Februar 2005
+vom 14. Februar 20051
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 29bis Abs. 2 der Kantonsverfassung vom 24. Wintermonat 1872
+bis
+gestützt auf Art. 29 Abs. 2 der Kantonsverfassung vom 24. Wintermonat 1872
 (KV),
 beschliesst:
 Art. 1
@@ -49,7 +51,7 @@ Art. 4
 1
 
 Die Amtsdauer des Bezirksgerichtspräsidenten beträgt vier Jahre. Sie richtet sich
-nach der Gesamterneuerung des Grossen Rates .
+nach der Gesamterneuerung des Grossen Rates.
 2
 
 Eine allfällige Neuausschreibung der Stelle des Bezirksgerichtspräsidenten hat
@@ -63,11 +65,12 @@ Kündigungsfrist von drei Monaten während der Amtsdauer kündigen.
 Aus wichtigen Gründen kann der Grosse Rat das Arbeitsverhältnis auch während
 der Amtsdauer auflösen.
 
+1 Mit Revision vom 12. September 2006.
 ∗ Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 183
 
@@ -89,19 +92,11 @@ Ergänzendes
 Recht
 
 Die Personalverordnung findet als ergänzendes Recht sinngemäss Anwendung.
+Art. 71
 
 Inkrafttreten
 
-1
-
-Art. 7
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 25. April 2005 in
 Kraft.
-2
 
-Vorbehalten bleibt die Annahme des Landsgemeindebeschlusses betreffend Revision der Kantonsverfassung (Bezirksgerichtspräsident) durch die Landsgemeinde
-vom 24. April 2005.
-3
-
-Die Standeskommission hebt die Abs. 2 und 3 dieses Artikels nach deren Vollzug
-auf.
+1 Bisherige Absatzzahl 1 sowie Abs. 2 und 3 aufgehoben durch StKB vom 12. September 2006.
