@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convention européenne du 27 janvier 1977 pour la répression du terrorisme"
 lang: "fr"
-version: "1983-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/19830820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-19830820-fr-pdf-a.pdf"
+version: "2006-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20060912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20060912-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19821
 Instrument de ratification déposé par la Suisse le 19 mai 1983
 Entrée en vigueur pour la Suisse le 20 août 1983
 
-(Etat le 10 août 2004)
+(Etat le 31 octobre 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -224,7 +224,7 @@ que des moyens cruels ou perfides ont été utilisés pour sa réalisation.
 
 2. Tout Etat peut retirer en tout ou en partie une réserve formulée par lui en vertu du
 paragraphe précédent, au moyen d’une déclaration adressée au Secrétaire Général du
-Conseil de l'Europe et qui prendra effet à la date de sa réception.
+Conseil de l’Europe et qui prendra effet à la date de sa réception.
 3. Un Etat qui a formulé une réserve en vertu du paragraphe 1er de cet article ne
 peut prétendre à l’application de l’article 1er par un autre Etat; toutefois, il peut, si la
 réserve est partielle ou conditionnelle, prétendre à l’application de cet article dans la
@@ -295,7 +295,7 @@ certifiée conforme à chacun des Etats signataires.
 
 Répression du terrorisme
 
-Champ d’application de la convention le 14 mai 2004
+Champ d’application le 12 septembre 20066
 Etats parties
 
 Ratification
@@ -325,6 +325,7 @@ Lettonie
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Malte*
 Moldova
 Norvège
@@ -339,10 +340,6 @@ Guernesey
 Ile de Man
 Jersey
 Russie*
-Saint-Marin*
-Slovaquiea
-Slovénie
-Suède*
 
 21 septembre
 3 mai
@@ -369,6 +366,7 @@ Suède*
 13 juin
 7 février
 11 septembre
+29 novembre
 19 mars
 23 septembre
 10 janvier
@@ -383,10 +381,8 @@ Suède*
 24 juillet
 24 juillet
 4 novembre
-17 avril
-15 avril
-29 novembre
-15 septembre
+
+6
 
 Entrée en vigueur
 
@@ -415,6 +411,7 @@ Entrée en vigueur
 1979
 1997
 1981
+2004
 1996
 1999
 1980
@@ -429,10 +426,6 @@ Entrée en vigueur
 1978
 1978
 2000
-2002
-1992
-2000
-1977
 
 22 décembre
 4 août
@@ -459,6 +452,7 @@ Entrée en vigueur
 14 septembre
 8 mai
 12 décembre
+1er mars
 20 juin
 24 décembre
 11 avril
@@ -473,10 +467,6 @@ Entrée en vigueur
 25 octobre
 25 octobre
 5 février
-18 juillet
-1er janvier
-1er mars
-4 août
 
 2000
 1978
@@ -503,6 +493,7 @@ Entrée en vigueur
 1979
 1997
 1981
+2004
 1996
 1999
 1980
@@ -517,10 +508,10 @@ Entrée en vigueur
 1978
 1978
 2001
-2002
-1993
-2001
-1978
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 7
 
 0.353.3
@@ -531,10 +522,20 @@ Etats parties
 
 Ratification
 
-Suisse*
+Saint-Marin*
+Serbie*
+Slovaquiea
+Slovénie
+Suède*
+Suisse
 Turquie
 Ukraine
 
+17 avril
+15 mai
+15 avril
+29 novembre
+15 septembre
 19 mai
 19 mai
 13 mars
@@ -542,53 +543,45 @@ Ukraine
 *
 **
 
+a
+
+8
+
 Entrée en vigueur
 
+2002
+2003
+1992
+2000
+1977
 1983
 1981
 2002
 
+18 juillet
+16 août
+1er janvier
+1er mars
+4 août
 20 août
 20 août
 14 juin
 
+2002
+2003
+1993
+2001
+1978
 1983
 1981
 2002
 
 Réserves, déclarations
 Objections
-Les réserves, déclarations et objections à l’exception de celles de la Suisse ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet du Conseil de l’Europe:
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
 international public (DDIP), Section des traités
 internationaux, 3003 Berne.
 Date du dépôt de l’instrument de ratification de la République fédérative tchèque et
 slovaque.
-
-a
-
-Réserves et déclarations
-Suisse6
-La Suisse se réserve le droit de refuser l’extradition en ce qui concerne toute infraction, énumérée dans l’article premier, qu’elle considère comme une infraction politique, comme une infraction connexe à une infraction politique ou comme une infraction inspirée par des motifs politiques; dans ces cas la Suisse s’engage à prendre
-dûment en considération, lors de l’évaluation du caractère de l’infraction, son caractère de particulière gravité, y compris le fait:
-
-6
-
-8
-
-a.
-
-Qu’elle a créé un danger collectif pour la vie, l’intégrité corporelle ou la liberté des personnes; ou bien
-
-b.
-
-Qu’elle a atteint des personnes étrangères aux mobiles qui l’ont inspirée; ou
-bien
-
-c.
-
-Que des moyens cruels ou perfides ont été utilisés pour sa réalisation.
-
-Art. 1er al. 1 de l’AF du 14 déc. 1982 (RO 1983 1040)
