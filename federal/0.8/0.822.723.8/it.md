@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2004-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20041123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20041123-it-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20060913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20060913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 1999 2
 Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 3
 Entrata in vigore per la Svizzera il 17 agosto 2000 4
 
-(Stato 12 aprile 2005)
+(Stato 24 ottobre 2006)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -52,7 +52,7 @@ Conv. n. 123 del 22 giu. 1965 sull’età minima di ammissione ai lavori sotterr
 miniere [RU 1968 175].
 4
 All’atto dell’entrata in vigore, la Svizzera è liberata con effetto immediato dagli obblighi
-che scaturiscono dalle seguenti Convenzioni dell’OIL:
+che scaturiscono dalle seguenti Conv. dell’OIL:
 Conv. n. 5 del 28 nov. 1919 che fissa l’età minima per l’ammissione dei fanciulli ai lavori
 industriali [CS 14 8; RU 1962 1411 1413 art. 1].
 Conv. n. 15 dell’11 nov. 1921 concernente l’età minima per l’assunzione nel servizio
@@ -390,16 +390,22 @@ contenuto per i Membri che l’hanno ratificata e che non ratificano la nuova Co
 
 RS 0.120
 
-0.822.723.8
-
 Età minima di ammissione all’impiego - Conv. n. 138
+
+0.822.723.8
 
 Art. 18
 Le versioni francese e inglese del testo della presente Convenzione fanno parimente
 fede.
 (Seguono le firme)
 
-Campo d’applicazione il 23 novembre 2004
+9
+
+0.822.723.8
+
+Tutela dei lavoratori
+
+Campo d’applicazione il 13 settembre 200613
 Stati partecipanti
 
 Ratifica
@@ -408,44 +414,50 @@ successione (S)
 
 Albaniaa
 Algeriaa
-Angolab
+Angolac
 Antigua e Barbudaa
-Argentinab
-Austriac
+Argentinac
+Armeniaa
+Austriab
 Azerbaigiana
-Bahamasb
-Barbadosc
+Bahamasc
+Barbadosb
 Belarusa
-Belgioc
-Belizeb
-Beninb
-Boliviab
-Bosnia ed Erzegovinac
-Botswanab
+Belgiob
+Belizec
+Beninc
+Boliviac
+Bosnia e Erzegovinab
+Botswanac
 Brasilea
 Bulgariaa
-Burkina Fasoc
-Burundib
-Cambogiab
-Camerunb
-Cilec
+Burkina Fasob
+Burundic
+Cambogiac
+Camerunc
+Ciadc
+Cileb
 Cinaa *
-Hong Kongc d *
+Hong Kongb f *
 Macaoa e
-Ciproc
-Colombiab
-Comorec
-Congo (Brazzaville) b
-Congo (Kinshasa) b
-Corea del Sudc
-Costa Ricac
-Côte d’Ivoireb
+Ciprob
+Colombiac
+Comoreb
+Congo (Brazzaville)c
+Congo (Kinshasa)c
+Corea (Sud)b
+Costa Ricab
+Côte d’Ivoirec
+Croaziab
+Cubab
+Danimarcab d
 
 16 febbraio
 30 aprile
 13 giugno
 17 marzo
 11 novembre
+27 gennaio
 18 settembre
 19 maggio
 31 ottobre
@@ -463,6 +475,7 @@ Côte d’Ivoireb
 19 luglio
 23 agosto
 13 agosto
+21 marzo
 1° febbraio
 28 aprile
 28 aprile
@@ -475,6 +488,13 @@ Côte d’Ivoireb
 28 gennaio
 11 giugno
 7 febbraio
+8 ottobre
+7 marzo
+13 novembre
+
+13
+
+10
 
 Entrata in vigore
 
@@ -483,6 +503,7 @@ Entrata in vigore
 2001
 1983
 1996
+2006
 2000
 1992
 2001
@@ -500,6 +521,7 @@ Entrata in vigore
 2000
 1999
 2001
+2005
 1999
 1999
 1999
@@ -512,12 +534,16 @@ Entrata in vigore
 1999
 1976
 2003
+1991
+1975
+1997
 
 16 febbraio
 30 aprile
 13 giugno
 17 marzo
 11 novembre
+27 gennaio
 18 settembre
 19 maggio
 31 ottobre
@@ -535,6 +561,7 @@ Entrata in vigore
 19 luglio
 23 agosto
 13 agosto
+21 marzo
 1° febbraio
 28 aprile
 28 aprile
@@ -547,12 +574,19 @@ Entrata in vigore
 28 gennaio
 11 giugno
 7 febbraio
+S 8 ottobre
+19 giugno
+13 novembre
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 1999
 1985
 2002
 1984
 1997
+2007
 2001
 1993
 2002
@@ -570,6 +604,7 @@ Entrata in vigore
 2001
 2000
 2002
+2006
 2000
 2000
 2000
@@ -582,11 +617,13 @@ Entrata in vigore
 2000
 1977
 2004
-9
+1991
+1976
+1998
 
 0.822.723.8
 
-Tutela dei lavoratori
+Età minima di ammissione all’impiego - Conv. n. 138
 
 Stati partecipanti
 
@@ -594,54 +631,51 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Croaziac
-Cubac
-Danimarcac f
-Dominicac
-Ecuadorb
-Egittob
-El Salvadorb
-Emirati Arabi Unitic
-Eritreab
-Etiopiab
-Figic
-Filippinec
-Finlandiac
+Dominicab
+Ecuadorc
+Egittoc
+El Salvadorc
+Emirati Arabi Unitib
+Eritreac
+Etiopiac
+Figib
+Filippineb
+Finlandiab
 Franciaa
-Gambiab
-Georgiac
-Germaniac
-Giamaicac
-Giapponec
+Gambiac
+Georgiab
+Germaniab
+Giamaicab
+Giapponeb
+Gibutia
 Giordaniaa
-Greciac
+Greciab
 Grenadaa
-Guatemalab
+Guatemalac
 Guineaa
-Guinea equatorialeb
-Guyanac
-Hondurasb
-Indonesiac
-Iraqc
+Guinea equatorialec
+Guyanab
+Hondurasc
+Indonesiab
+Iraqb
 Irlandaa
-Islandac
-Israelec
-Italiac
+Islandab
+Israeleb
+Italiab
 Kazakstana
 Kenyaa
 Kirghizistana
-Kuweitc
-Lesothoc
-Libanob
+Kuweitb
+Laosc
+Lesothob
+Lettoniab
+Libanoc
 Libiac
 Lituaniaa
-Lussemburgoc
-Macedoniac
-Madagascarc
+Lussemburgob
+Macedoniab
+Madagascarb
 
-8 ottobre
-7 marzo
-13 novembre
 27 settembre
 19 settembre
 9 giugno
@@ -658,6 +692,7 @@ Madagascarc
 8 aprile
 13 ottobre
 5 giugno
+14 giugno
 23 marzo
 14 marzo
 14 maggio
@@ -676,7 +711,9 @@ Madagascarc
 9 aprile
 31 marzo
 15 novembre
+13 giugno
 14 giugno
+2 giugno
 10 giugno
 19 giugno
 22 giugno
@@ -684,13 +721,8 @@ Madagascarc
 17 novembre
 31 maggio
 
-10
-
 Entrata in vigore
 
-1991
-1975
-1997
 1983
 2000
 1999
@@ -707,6 +739,7 @@ Entrata in vigore
 1976
 2003
 2000
+2005
 1998
 1986
 2003
@@ -725,7 +758,9 @@ Entrata in vigore
 1979
 1992
 1999
+2005
 2001
+2006
 2003
 1975
 1998
@@ -733,9 +768,6 @@ Entrata in vigore
 1991
 2000
 
-S 8 ottobre
-19 giugno
-13 novembre
 27 settembre
 19 settembre
 9 giugno
@@ -752,6 +784,7 @@ S 8 ottobre
 8 aprile
 13 ottobre
 5 giugno
+14 giugno
 23 marzo
 14 marzo
 14 maggio
@@ -770,7 +803,9 @@ S 8 ottobre
 9 aprile
 31 marzo
 15 novembre
+13 giugno
 14 giugno
+2 giugno
 10 giugno
 19 giugno
 22 giugno
@@ -778,9 +813,6 @@ S 8 ottobre
 S17 novembre
 31 maggio
 
-1991
-1976
-1998
 1984
 2001
 2000
@@ -797,6 +829,7 @@ S17 novembre
 1977
 2004
 2001
+2006
 1999
 1987
 2004
@@ -815,250 +848,15 @@ S17 novembre
 1980
 1993
 2000
+2006
 2002
+2007
 2004
 1976
 1999
 1978
 1991
 2001
-
-0.822.723.8
-
-Età minima di ammissione all’impiego - Conv. n. 138
-
-Stati partecipanti
-
-Ratifica
-Dichiarazione di
-successione (S)
-
-Malawib
-Malaysiac
-Malic
-Maltaa
-Maroccoc
-Maurizioc
-Mautitania b
-Moldovaa
-Mongoliac
-Mozambicoc
-Namibiab
-Nepalb
-Nicaraguab
-Nigerb
-Nigeriac
-Norvegiac
-Paesi Bassic *
-Arubab e
-Panama b *
-Papua Nuova Guineaa
-Paraguayb
-Perùb
-Poloniac
-Portogalloa *
-Regno Unito a *
-Rep. Centrafricanab
-Rep. Dominicanab *
-Romaniaa
-Ruandab
-Russiaa
-San Marinoa
-Seicellec
-Senegalc *
-Serbia e Montenegroc
-Siriac
-Slovacchiac
-Sloveniac
-Spagnac
-Sri Lankab
-Sudafricac
-Sudanb
-Sveziac
-Svizzerac *
-Swazilandc
-
-19 novembre
-9 settembre
-11 marzo
-9 giugno
-6 gennaio
-30 luglio
-3 dicembre
-21 settembre
-16 dicembre
-16 giugno
-15 novembre
-30 maggio
-2 novembre
-4 dicembre
-2 ottobre
-8 luglio
-14 settembre
-24 marzo
-31 ottobre
-2 giugno
-3 marzo
-13 novembre
-22 marzo
-20 maggio
-7 giugno
-28 giugno
-15 giugno
-19 novembre
-15 aprile
-3 maggio
-1° febbraio
-7 marzo
-15 dicembre
-24 novembre
-18 settembre
-29 settembre
-29 maggio
-16 maggio
-11 febbraio
-30 marzo
-7 marzo
-23 aprile
-17 agosto
-23 ottobre
-
-Entrata in vigore
-
-1999
-1997
-2002
-1988
-2000
-1990
-2001
-1999
-2002
-2003
-2000
-1997
-1981
-1978
-2002
-1980
-1976
-1987
-2000
-2000
-2004
-2002
-1978
-1998
-2000
-2000
-1999
-1975
-1981
-1979
-1995
-2000
-1999
-2000 S
-2001
-1997
-1992 S
-1997
-2000
-2000
-2003
-1990
-1999
-2002
-
-19 novembre
-9 settembre
-11 marzo
-9 giugno
-6 gennaio
-30 luglio
-3 dicembre
-21 settembre
-16 dicembre
-16 giugno
-15 novembre
-30 maggio
-2 novembre
-4 dicembre
-2 ottobre
-8 luglio
-14 settembre
-24 marzo
-31 ottobre
-2 giugno
-3 marzo
-13 novembre
-22 marzo
-20 maggio
-7 giugno
-28 giugno
-15 giugno
-19 novembre
-15 aprile
-3 maggio
-1° febbraio
-7 marzo
-15 dicembre
-6 dicembre
-18 settembre
-29 settembre
-29 maggio
-16 maggio
-11 febbraio
-30 marzo
-7 marzo
-23 aprile
-17 agosto
-23 ottobre
-
-2000
-1998
-2003
-1989
-2001
-1991
-2002
-2000
-2003
-2004
-2001
-1998
-1982
-1979
-2003
-1981
-1977
-1987
-2001
-2001
-2005
-2003
-1979
-1999
-2001
-2001
-2000
-1976
-1982
-1980
-1996
-2001
-2000
-1984
-2002
-1998
-1993
-1978
-2001
-2001
-2004
-1991
-2000
-2003
 11
 
 0.822.723.8
@@ -1071,26 +869,281 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Malawic
+Malaysiab
+Malib
+Maltaa
+Maroccob
+Mauritaniac
+Mauriziob
+Moldovaa
+Mongoliab
+Mozambicob
+Namibiac
+Nepalc
+Nicaraguac
+Nigerc
+Nigeriab
+Norvegiab
+Omana
+Paesi Bassib *
+Arubac e
+Pakistanc
+Panama c *
+Papua Nuova Guineaa
+Paraguayc
+Perùc
+Poloniab
+Portogalloa *
+Qatara
+Regno Unito a *
+Rep. Centrafricanac
+Rep. Dominicanac *
+Romaniaa
+Ruandac
+Russiaa
+Saint Kitts e Nevisa
+Saint Vincent e Grenadinec
+San Marinoa
+São Tomé e Príncipeb
+Seicelleb
+Senegalb *
+Serbiab
+Singaporeb
+Siriab
+Slovacchiab
+Sloveniab
+
+19 novembre
+9 settembre
+11 marzo
+9 giugno
+6 gennaio
+3 dicembre
+30 luglio
+21 settembre
+16 dicembre
+16 giugno
+15 novembre
+30 maggio
+2 novembre
+4 dicembre
+2 ottobre
+8 luglio
+21 luglio
+14 settembre
+24 marzo
+6 luglio
+31 ottobre
+2 giugno
+3 marzo
+13 novembre
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
+28 giugno
+15 giugno
+19 novembre
+15 aprile
+3 maggio
+3 giugno
+25 luglio
+1° febbraio
+4 maggio
+7 marzo
+15 dicembre
+24 novembre
+7 novembre
+18 settembre
+29 settembre
+29 maggio
+
+12
+
+Entrata in vigore
+
+1999
+1997
+2002
+1988
+2000
+2001
+1990
+1999
+2002
+2003
+2000
+1997
+1981
+1978
+2002
+1980
+2005
+1976
+1987
+2006
+2000
+2000
+2004
+2002
+1978
+1998
+2006
+2000
+2000
+1999
+1975
+1981
+1979
+2005
+2006
+1995
+2005
+2000
+1999
+2000 S
+2005
+2001
+1997
+1992 S
+
+19 novembre
+9 settembre
+11 marzo
+9 giugno
+6 gennaio
+3 dicembre
+30 luglio
+21 settembre
+16 dicembre
+16 giugno
+15 novembre
+30 maggio
+2 novembre
+4 dicembre
+2 ottobre
+8 luglio
+21 luglio
+14 settembre
+24 marzo
+6 luglio
+31 ottobre
+2 giugno
+3 marzo
+13 novembre
+22 marzo
+20 maggio
+3 gennaio
+7 giugno
+28 giugno
+15 giugno
+19 novembre
+15 aprile
+3 maggio
+3 giugno
+25 luglio
+1° febbraio
+4 maggio
+7 marzo
+15 dicembre
+6 dicembre
+7 novembre
+18 settembre
+29 settembre
+29 maggio
+
+2000
+1998
+2003
+1989
+2001
+2002
+1991
+2000
+2003
+2004
+2001
+1998
+1982
+1979
+2003
+1981
+2006
+1977
+1987
+2007
+2001
+2001
+2005
+2003
+1979
+1999
+2007
+2001
+2001
+2000
+1976
+1982
+1980
+2006
+2007
+1996
+2006
+2001
+2000
+1984
+2006
+2002
+1998
+1993
+
+0.822.723.8
+
+Età minima di ammissione all’impiego - Conv. n. 138
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Spagnab
+Sri Lankac
+Sudafricab
+Sudanc
+Sveziab
+Svizzerab *
+Swazilandb
 Tagikistana
-Tanzaniab
-Thailandia c *
-Togob
+Tanzaniac
+Thailandiab *
+Togoc
+Trinidad e Tobagoa
 Tunisiaa
-Turchiac
+Turchiab
 Ucrainaa
-Ugandab
+Ugandac
 Ungheriaa
-Uruguayc
-Venezuelab
-Vietnamc
-Yemenb
-Zambiac
+Uruguayb
+Venezuelac
+Vietnamb
+Yemenc
+Zambiab
 Zimbabwe
 
+16 maggio
+11 febbraio
+30 marzo
+7 marzo
+23 aprile
+17 agosto
+23 ottobre
 26 novembre
 16 dicembre
 11 maggio
 16 marzo
+3 settembre
 19 ottobre
 30 ottobre
 3 maggio
@@ -1114,10 +1167,18 @@ f
 
 Entrata in vigore
 
+1997
+2000
+2000
+2003
+1990
+1999
+2002
 1993
 1998
 2004
 1984
+2004
 1995
 1998
 1979
@@ -1130,10 +1191,18 @@ Entrata in vigore
 1976
 2000
 
+16 maggio
+11 febbraio
+30 marzo
+7 marzo
+23 aprile
+17 agosto
+23 ottobre
 26 novembre
 16 dicembre
 11 maggio
 16 marzo
+3 settembre
 19 ottobre
 30 ottobre
 3 maggio
@@ -1146,10 +1215,18 @@ Entrata in vigore
 9 febbraio
 6 giugno
 
+1978
+2001
+2001
+2004
+1991
+2000
+2003
 1994
 1999
 2005
 1985
+2005
 1996
 1999
 1980
@@ -1163,21 +1240,26 @@ Entrata in vigore
 2001
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul Sito Internet
-dell’Organizzazione internazionale del lavoro:
-http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
+internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni.
-L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
 L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni.
+L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni.
+Non si applica alle Isole Faeröer né alla Groenlandia.
 Applicazione con deroghe.
 Applicazione senza deroghe.
-Non si applica alle Isole Faeröer né alla Groenlandia.
 
 Riserve e dichiarazioni
 Svizzera
 Ai fini dell’articolo 3 della Convenzione, in caso di lavori sotterranei l’età minima è
 fissata al diciannovesimo anno compiuto e al ventesimo anno compiuto per gli apprendisti.
 
-12
+13
+
+0.822.723.8
+
+14
+
+Tutela dei lavoratori
