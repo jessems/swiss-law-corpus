@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20040901-it-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 2000 2
 Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000
 Entrata in vigore per la Svizzera il 28 giugno 2001
 
-(Stato 19 aprile 2005)
+(Stato 24 ottobre 2006)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -49,8 +49,8 @@ lavoro in occasione della sua 86a sessione;
 
 RU 2003 927; FF 2000 277
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ ediz. franc. della
-presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
 2
 Art. 1 cpv. 1 lett. c del DF del 9 mar. 2000 (RU 2003 926)
 3
@@ -78,8 +78,8 @@ Ciascun Membro che ratifica la presente Convenzione deve prendere provvedimenti
 immediati ed efficaci per garantire il divieto e l’abolizione delle forme più manifeste
 di sfruttamento del fanciullo sul lavoro, e ciò con la massima urgenza.
 Art. 2
-Ai sensi della presente Convenzione il termine «fanciullo» si applica a tutte le
-persone minori di 18 anni.
+Ai sensi della presente Convenzione il termine «fanciullo» si applica a tutte le persone
+minori di 18 anni.
 Art. 3
 Ai sensi della presente Convenzione, l’espressione «le forme più manifeste di sfruttamento del fanciullo sul lavoro» comprende:
 
@@ -131,8 +131,8 @@ lavoro e dei lavoratori interessate, deve individuare i tipi di lavoro così fis
 3. La lista dei tipi di lavoro compilata conformemente al paragrafo 1 del presente
 articolo deve essere esaminata periodicamente e, se opportuno, riveduta in consultazione con le organizzazioni dei datori di lavoro e dei lavoratori interessate.
 Art. 5
-Ciascun Membro deve, previa consultazione delle organizzazioni dei datori di
-lavoro e dei lavoratori, elaborare o designare meccanismi appropriati per sorvegliare
+Ciascun Membro deve, previa consultazione delle organizzazioni dei datori di lavoro
+e dei lavoratori, elaborare o designare meccanismi appropriati per sorvegliare
 l’applicazione delle disposizioni della presente Convenzione.
 Art. 6
 1. Ciascun Membro deve elaborare e attuare programmi d’azione volti all’abolizione
@@ -152,8 +152,8 @@ manifeste di sfruttamento;
 
 b)
 
-prevedere un aiuto diretto e appropriato per sottrarre i fanciulli a queste
-forme di sfruttamento e assicurarne la riabilitazione e l’integrazione sociale;
+prevedere un aiuto diretto e appropriato per sottrarre i fanciulli a queste forme
+di sfruttamento e assicurarne la riabilitazione e l’integrazione sociale;
 
 c)
 
@@ -258,7 +258,7 @@ RS 0.120
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 1° settembre 2004
+Campo d'applicazione il 13 settembre 20068
 Stati partecipanti
 
 Ratifica
@@ -269,6 +269,7 @@ Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina
+Armenia
 Austria
 Azerbaigian
 Bahamas
@@ -286,6 +287,7 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
@@ -293,19 +295,15 @@ Ciad
 Cile
 Cina
 Cipro
+Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Danimarcaa
-Dominica
-Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
 
 2 agosto
 9 febbraio
@@ -313,6 +311,7 @@ Emirati Arabi Uniti
 16 settembre
 8 ottobre
 5 febbraio
+2 gennaio
 4 dicembre
 30 marzo
 14 giugno
@@ -330,6 +329,7 @@ Emirati Arabi Uniti
 28 luglio
 25 luglio
 11 giugno
+14 marzo
 5 giugno
 6 giugno
 23 ottobre
@@ -337,6 +337,7 @@ Emirati Arabi Uniti
 17 luglio
 8 agosto
 27 novembre
+28 gennaio
 17 marzo
 29 aprile
 20 giugno
@@ -345,11 +346,8 @@ Emirati Arabi Uniti
 7 febbraio
 17 luglio
 14 agosto
-4 gennaio
-19 settembre
-6 maggio
-12 ottobre
-28 giugno
+
+8
 
 6
 
@@ -361,6 +359,7 @@ Entrata in vigore
 2002
 2001
 2001
+2006
 2001
 2004
 2001
@@ -378,6 +377,7 @@ Entrata in vigore
 2000
 2001
 2002
+2006
 2002
 2000
 2001
@@ -385,6 +385,7 @@ Entrata in vigore
 2000
 2002
 2000
+2005
 2004
 2002
 2001
@@ -393,11 +394,6 @@ Entrata in vigore
 2003
 2001
 2000
-2001
-2000
-2002
-2000
-2001
 
 2 agosto
 9 febbraio
@@ -405,6 +401,7 @@ Entrata in vigore
 16 settembre
 8 ottobre
 5 febbraio
+2 gennaio
 4 dicembre
 30 marzo
 14 giugno
@@ -422,6 +419,7 @@ Entrata in vigore
 28 luglio
 25 luglio
 11 giugno
+14 marzo
 5 giugno
 6 giugno
 23 ottobre
@@ -429,6 +427,7 @@ Entrata in vigore
 17 luglio
 8 agosto
 27 novembre
+28 gennaio
 17 marzo
 29 aprile
 20 giugno
@@ -437,11 +436,6 @@ Entrata in vigore
 7 febbraio
 17 luglio
 14 agosto
-4 gennaio
-19 settembre
-6 maggio
-12 ottobre
-28 giugno
 
 2002
 2002
@@ -449,6 +443,7 @@ Entrata in vigore
 2003
 2002
 2002
+2007
 2002
 2005
 2002
@@ -466,6 +461,7 @@ Entrata in vigore
 2001
 2002
 2003
+2007
 2003
 2001
 2002
@@ -473,6 +469,7 @@ Entrata in vigore
 2001
 2003
 2001
+2006
 2005
 2003
 2002
@@ -481,11 +478,9 @@ Entrata in vigore
 2004
 2002
 2001
-2002
-2001
-2003
-2001
-2002
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
@@ -494,6 +489,11 @@ Stati partecipanti
 
 Ratifica
 
+Dominica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
 Estonia
 Etiopia
 Figi
@@ -507,6 +507,7 @@ Germania
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
@@ -520,26 +521,25 @@ Iran
 Iraq
 Irlanda
 Islanda
+Israele
 Italia
 Kazakstan
 Kenya
 Kirghizistan
 Kuwait
+Laos
 Lesotho
+Lettonia
 Libano
 Liberia
 Libia
 Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Malaysia
-Mali
-Malta
-Marocco
-Mauritania
 
+4 gennaio
+19 settembre
+6 maggio
+12 ottobre
+28 giugno
 24 settembre
 2 settembre
 17 aprile
@@ -553,6 +553,7 @@ Mauritania
 13 giugno
 13 ottobre
 18 giugno
+28 febbraio
 20 aprile
 6 novembre
 14 maggio
@@ -566,31 +567,30 @@ Mauritania
 9 luglio
 20 dicembre
 29 maggio
+15 marzo
 7 giugno
 26 febbraio
 7 maggio
 11 maggio
 15 agosto
+13 giugno
 14 giugno
+2 giugno
 11 settembre
 2 giugno
 4 ottobre
 29 settembre
-21 marzo
-30 maggio
-4 ottobre
-19 novembre
-10 novembre
-14 luglio
-15 giugno
-26 gennaio
-3 dicembre
 
 0.822.728.2
 
 Entrata in vigore
 
 2001
+2000
+2002
+2000
+2001
+2001
 2003
 2002
 2000
@@ -603,6 +603,7 @@ Entrata in vigore
 2000
 2003
 2001
+2005
 2000
 2001
 2003
@@ -616,26 +617,25 @@ Entrata in vigore
 2001
 1999
 2000
+2005
 2000
 2003
 2001
 2004
 2000
+2005
 2001
+2006
 2001
 2003
 2000
 2003
-2001
-2002
-2001
-1999
-2000
-2000
-2001
-2001
-2001
 
+4 gennaio
+19 settembre
+6 maggio
+12 ottobre
+28 giugno
 24 settembre
 2 settembre
 17 aprile
@@ -649,6 +649,7 @@ Entrata in vigore
 13 giugno
 13 ottobre
 18 giugno
+28 febbraio
 20 aprile
 6 novembre
 14 maggio
@@ -662,27 +663,26 @@ Entrata in vigore
 9 luglio
 20 dicembre
 29 maggio
+15 marzo
 7 giugno
 26 febbraio
 7 maggio
 11 maggio
 15 agosto
+13 giugno
 14 giugno
+2 giugno
 11 settembre
 2 giugno
 4 ottobre
 29 settembre
-21 marzo
-30 maggio
-4 ottobre
-19 novembre
-10 novembre
-14 luglio
-15 giugno
-26 gennaio
-3 dicembre
 
 2002
+2001
+2003
+2001
+2002
+2002
 2004
 2003
 2001
@@ -695,6 +695,7 @@ Entrata in vigore
 2001
 2005
 2002
+2006
 2001
 2002
 2004
@@ -708,25 +709,19 @@ Entrata in vigore
 2002
 2000
 2001
+2006
 2001
 2004
 2002
 2005
 2001
+2006
 2002
+2007
 2002
 2004
 2001
 2004
-2002
-2003
-2002
-2000
-2001
-2001
-2002
-2002
-2002
 7
 
 0.822.728.2
@@ -737,6 +732,15 @@ Stati partecipanti
 
 Ratifica
 
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Mali
+Malta
+Marocco
+Mauritania
 Maurizio
 Messico
 Moldova
@@ -771,18 +775,18 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 San Marino
+São Tomé e Príncipe
 Seicelle
-Senegal
-Serbia e Montenegro
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
 
+21 marzo
+30 maggio
+4 ottobre
+19 novembre
+10 novembre
+14 luglio
+15 giugno
+26 gennaio
+3 dicembre
 8 giugno
 30 giugno
 14 giugno
@@ -817,68 +821,68 @@ Sudafrica
 6 dicembre
 4 dicembre
 15 marzo
+4 maggio
 28 settembre
-1° giugno
-10 luglio
-14 giugno
-22 maggio
-20 dicembre
-8 maggio
-2 aprile
-1° marzo
-2 dicembre
-7 giugno
 
 8
 
 Entrata in vigore
 
-2000
-2000
-2002
-2001
-2003
-2000
-2002
-2000
-2000
-2002
-2000
-2001
 2001
 2002
-2001
-2000
-2000
-2001
-2002
-2002
-2000
-2000
-2000
-2001
-2000
-2001
-2000
-2000
-2000
-2003
-2000
-2000
-2001
-2000
-1999
-2000
-2003
-2001
-2003
-1999
-2001
-2001
 2001
 1999
 2000
+2000
+2001
+2001
+2001
+2000
+2000
+2002
+2001
+2003
+2000
+2002
+2000
+2000
+2002
+2000
+2001
+2001
+2002
+2001
+2000
+2000
+2001
+2002
+2002
+2000
+2000
+2000
+2001
+2000
+2001
+2000
+2000
+2000
+2003
+2000
+2000
+2001
+2000
+2005
+1999
 
+21 marzo
+30 maggio
+4 ottobre
+19 novembre
+10 novembre
+14 luglio
+15 giugno
+26 gennaio
+3 dicembre
 8 giugno
 30 giugno
 14 giugno
@@ -913,63 +917,54 @@ Entrata in vigore
 6 dicembre
 4 dicembre
 15 marzo
+4 maggio
 19 novembre
-1° giugno
-10 luglio
-14 giugno
-22 maggio
-20 dicembre
-8 maggio
-2 aprile
-1° marzo
-2 dicembre
-7 giugno
 
-2001
-2001
-2003
-2002
-2004
-2001
-2003
-2001
-2001
-2003
-2001
-2002
 2002
 2003
-2002
-2001
-2001
-2002
-2003
-2003
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2004
-2001
-2001
-2002
-2001
-2000
-2001
-2004
-2002
-2004
-2000
-2002
-2002
 2002
 2000
 2001
+2001
+2002
+2002
+2002
+2001
+2001
+2003
+2002
+2004
+2001
+2003
+2001
+2001
+2003
+2001
+2002
+2002
+2003
+2002
+2001
+2001
+2002
+2003
+2003
+2001
+2001
+2001
+2001
+2001
+2002
+2001
+2001
+2001
+2004
+2001
+2001
+2002
+2001
+2006
+2000
 
 Divieto delle forme più manifeste di sfruttamento del fanciullo
 sul lavoro e l’azione immediata volta alla loro abolizione - Conv. n. 182
@@ -978,10 +973,22 @@ Stati partecipanti
 
 Ratifica
 
+Senegal
+Serbia
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti*
+Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
 Swaziland
+Tagikistan
 Tanzania
 Thailandia
 Togo
@@ -992,15 +999,28 @@ Ucraina
 Uganda
 Ungheria
 Uruguay
+Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+1° giugno
+10 luglio
+14 giugno
+22 maggio
+20 dicembre
+8 maggio
+2 aprile
+1° marzo
+2 dicembre
+7 giugno
 7 marzo
+12 aprile
 13 giugno
 28 giugno
 23 ottobre
+8 giugno
 12 settembre
 16 febbraio
 19 settembre
@@ -1011,6 +1031,7 @@ Zimbabwe
 21 giugno
 20 aprile
 3 agosto
+8 giugno
 19 dicembre
 15 giugno
 10 dicembre
@@ -1020,10 +1041,22 @@ Zimbabwe
 
 Entrata in vigore
 
+2000
 2003
+2001
+2003
+1999
+2001
+2001
+2001
+1999
+2000
+2003
+2006
 2001
 2000
 2002
+2005
 2001
 2001
 2000
@@ -1034,15 +1067,28 @@ Entrata in vigore
 2001
 2000
 2001
+2005
 2000
 2000
 2001
 2000
 
+1° giugno
+10 luglio
+14 giugno
+22 maggio
+20 dicembre
+8 maggio
+2 aprile
+1° marzo
+2 dicembre
+7 giugno
 7 marzo
+12 aprile
 13 giugno
 28 giugno
 23 ottobre
+8 giugno
 12 settembre
 16 febbraio
 19 settembre
@@ -1053,15 +1099,28 @@ Entrata in vigore
 21 giugno
 20 aprile
 3 agosto
+8 giugno
 19 dicembre
 15 giugno
 10 dicembre
 11 dicembre
 
+2001
 2004
+2002
+2004
+2000
+2002
+2002
+2002
+2000
+2001
+2004
+2007
 2002
 2001
 2003
+2006
 2002
 2002
 2001
@@ -1072,31 +1131,38 @@ Entrata in vigore
 2002
 2001
 2002
+2006
 2001
 2001
 2002
 2001
 
-Comunicazione, vedi qui appresso.
+Riserve e dichiarazioni, vedi qui appresso.
 Non si applica alle Isole Faeröer né alla Groenlandia.
-b Si applica senza modifiche a Guernesey (ad eccezione di «Bailiwick» di Guernesey,
-la cui autorità si estende alle isole di Aurigny e Sercq).
+b S'applica senza modifiche a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui
+autorità si estende alle isole di Aurigny e Sercq).
 *
 a
 
-Comunicazione
+Riserve e dichiarazioni
 Stati Uniti
 Gli Stati Uniti hanno ratificato la Convenzione (n. 182) concernente le forme più
 manifeste di sfruttamento del fanciullo sul lavoro, 1999, formulando le considerazioni
 (understandings) seguenti:
+
+9
+
+0.822.728.2
+
+Tutela dei lavoratori
+
 1)
 
 Fanciulli che lavorano nelle aziende agricole: gli Stati Uniti considerano che
 l’articolo 3 d) della Convenzione n. 182 non copra le situazioni in cui un
 fanciullo è impiegato da un genitore o da una persona che detiene l’autorità
 parentale su di lui in un’azienda agricola che appartiene a questo genitore o a
-questa persona o che è da essi condotta, né modifichi o dia motivo per
-modificare le disposizioni sull’impiego nel settore agricolo o qualsiasi altra
+questa persona o che è da essi condotta, né modifichi o dia motivo per modificare le disposizioni sull’impiego nel settore agricolo o qualsiasi altra
 disposizione della legge sulle norme di lavoro eque.
 
 2)
@@ -1106,12 +1172,6 @@ di base» che figura all’articolo 7 della Convenzione n. 182 si intenda
 un’istruzione primaria più un anno, cioè otto o nove anni di scolarità,
 calcolata in funzione del programma di studi e non dell’età.
 
-9
-
-0.822.728.2
-
-Tutela dei lavoratori
-
 Prima di registrare questa ratifica, il Direttore generale dell’Ufficio internazionale del
 lavoro ha indirizzato al Governo degli Stati Uniti una comunicazione datata
 9 febbraio 2000, del tenore seguente:
@@ -1119,25 +1179,22 @@ Ho preso nota che lo strumento indica che l’autorizzazione della ratifica è
 subordinata a due considerazioni che espongono l’interpretazione del
 Governo in merito a talune disposizioni della Convenzione. In quanto depositario ho l’autorità di accettare la ratifica in queste circostanze, nella misura
 in cui tali considerazioni chiarificano o precisano il senso della Convenzione
-in merito alla legislazione o alla pratica nazionali o si riferiscono a una
-questione accessoria che concerne l’applicazione della Convenzione a
-livello nazionale, e non hanno l’obiettivo di apportare una riserva che modifica o limita gli obblighi internazionali del Paese.
+in merito alla legislazione o alla pratica nazionali o si riferiscono a una questione accessoria che concerne l’applicazione della Convenzione a livello
+nazionale, e non hanno l’obiettivo di apportare una riserva che modifica o
+limita gli obblighi internazionali del Paese.
 La prima considerazione indica che l’articolo 3 d) della Convenzione «non
 copre le situazioni in cui un fanciullo è impiegato da un genitore o da una
 persona che detiene l’autorità parentale su di lui in un’azienda agricola che
 appartiene a questo genitore o a questa persona o che è da essi condotta».
-L’articolo 3 d) della Convenzione dispone che «i lavori che, a causa della
-loro natura o delle condizioni in cui vengono effettuati, possono mettere a
-repentaglio la salute, la sicurezza o la morale dei fanciulli» devono essere
-inclusi tra «le forme più manifeste di sfruttamento del fanciullo sul lavoro» ai
-sensi della Convenzione. Dal punto di vista dell’Ufficio, tale disposizione in
-sé non comprende né esclude nessun settore specifico di attività economico o
-genere specifico di impresa. Tale disposizione non deve inoltre
-essere letta separatamente dall’articolo 4 paragrafo 1, secondo cui i lavori in
-questione, inclusa la maniera in cui il lavoro è svolto, devono essere stabiliti
-dal Membro che ratifica la Convenzione alle condizioni previste in tale
-paragrafo. In queste circostanze può essere realizzato l’obiettivo della prima
-considerazione.
+L’articolo 3 d) della Convenzione dispone che «i lavori che, a causa della loro
+natura o delle condizioni in cui vengono effettuati, possono mettere a repentaglio la salute, la sicurezza o la morale dei fanciulli» devono essere inclusi tra
+«le forme più manifeste di sfruttamento del fanciullo sul lavoro» ai sensi della
+Convenzione. Dal punto di vista dell’Ufficio, tale disposizione in sé non
+comprende né esclude nessun settore specifico di attività economico o genere
+specifico di impresa. Tale disposizione non deve inoltre essere letta separatamente dall’articolo 4 paragrafo 1, secondo cui i lavori in questione, inclusa
+la maniera in cui il lavoro è svolto, devono essere stabiliti dal Membro che
+ratifica la Convenzione alle condizioni previste in tale paragrafo. In queste
+circostanze può essere realizzato l’obiettivo della prima considerazione.
 Di conseguenza concludo che il Governo degli Stati Uniti non ha l’intenzione
 di vincolare la sua ratifica della Convenzione concernente le forme più
 manifeste di sfruttamento del fanciullo sul lavoro, 1999, a nessuna riserva e
