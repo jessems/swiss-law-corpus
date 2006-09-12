@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2004-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20041123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20041123-de-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20060913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-204-20060913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 17. August 19993
 In Kraft getreten für die Schweiz am 17. August 20004
 
-(Stand am 12. April 2005)
+(Stand am 24. Oktober 2006)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -298,8 +298,7 @@ Mindestalter für die Zulassung zur Beschäftigung
 
 ein Mitglied, das jenes Übereinkommen ratifiziert hat und gemäss Artikel 2
 dieses Übereinkommens ein Mindestalter angibt, das nicht unter 15 Jahren
-liegt, schliesst ohne weiteres die sofortige Kündigung des vorgenannten
-Übereinkommens in sich,
+liegt, schliesst ohne weiteres die sofortige Kündigung des vorgenannten Übereinkommens in sich,
 d)
 
 in Bezug auf die Beschäftigung in der Seeschifffahrt durch ein Mitglied, das
@@ -411,7 +410,13 @@ Art. 18
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. November 2004
+9
+
+0.822.723.8
+
+Arbeitnehmerschutz
+
+Geltungsbereich am 13. September 200613
 Vertragsstaaten
 
 Ratifikation
@@ -427,6 +432,7 @@ Angolaa
 Antigua und Barbudab
 Äquatorialguineaa
 Argentiniena
+Armenienb
 Aserbaidschanb
 Äthiopiena
 Bahamasa
@@ -437,6 +443,27 @@ Belizea
 Benina
 Boliviena
 Bosnien und Herzegowinac
+Botsuanaa
+Brasilienb
+Bulgarienb
+Burkina Fasoc
+Burundia
+Chilec
+China* b
+Hongkong* c d
+Macaub e
+Costa Ricac
+Côte d’Ivoirea
+Dänemarkc f
+Deutschlandc
+Dominicac
+Dominikanische Republik* a
+Dschibutib
+Ecuadora
+El Salvadora
+Eritreaa
+Fidschic
+Finnlandc
 
 9. Juni
 1999
@@ -451,6 +478,8 @@ Bosnien und Herzegowinac
 12. Juni
 1985
 11. November 1996
+27. Januar
+2006
 19. Mai
 1992
 27. Mai
@@ -471,101 +500,6 @@ Bosnien und Herzegowinac
 1997
 2. Juni
 1993
-
-9. Juni
-16. Februar
-30. April
-13. Juni
-17. März
-12. Juni
-11. November
-19. Mai
-27. Mai
-31. Oktober
-4. Januar
-3. Mai
-19. April
-6. März
-11. Juni
-11. Juni
-2. Juni
-
-2000
-1999
-1985
-2002
-1984
-1986
-1997
-1993
-2000
-2002
-2001
-1980
-1989
-2001
-2002
-1998
-1994
-9
-
-0.822.723.8
-
-Arbeitnehmerschutz
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Botsuanaa
-Brasilienb
-Bulgarienb
-Burkina Fasoc
-Burundia
-Chilec
-China* b
-Hongkong* c d
-Macaub e
-Costa Ricac
-Côte d’Ivoirea
-Dänemarkc f
-Deutschlandc
-Dominicac
-Dominikanische Republik* a
-Ecuadora
-El Salvadora
-Eritreaa
-Fidschic
-Finnlandc
-Frankreichb
-Gambiaa
-Georgienc
-Grenadab
-Griechenlandc
-Guatemalaa
-Guineab
-Guyanac
-Hondurasa
-Indonesienc
-Irakc
-Irlandb
-Islandc
-Israelc
-Italienc
-Jamaikac
-Japanc
-Jemena
-Jordanienb
-Kambodschaa
-Kameruna
-Kasachstanb
-Keniab
-Kirgisistanb
-
 5. Juni
 1997
 28. Juni
@@ -594,6 +528,8 @@ Kirgisistanb
 27. September 1983
 15. Juni
 1999
+14. Juni
+2005
 19. September 2000
 23. Januar
 1996
@@ -603,6 +539,151 @@ Kirgisistanb
 2002
 13. Januar
 1976
+
+9. Juni
+16. Februar
+30. April
+13. Juni
+17. März
+12. Juni
+11. November
+27. Januar
+19. Mai
+27. Mai
+31. Oktober
+4. Januar
+3. Mai
+19. April
+6. März
+11. Juni
+11. Juni
+2. Juni
+5. Juni
+28. Juni
+23. April
+11. Februar
+19. Juli
+1. Februar
+28. April
+28. April
+6. Oktober
+11. Juni
+7. Februar
+13. November
+8. April
+27. September
+15. Juni
+14. Juni
+19. September
+23. Januar
+22. Februar
+3. Januar
+13. Januar
+
+13
+
+10
+
+2000
+1999
+1985
+2002
+1984
+1986
+1997
+2007
+1993
+2000
+2002
+2001
+1980
+1989
+2001
+2002
+1998
+1994
+1998
+2002
+1981
+2000
+2001
+2000
+2000
+2000
+2000
+1977
+2004
+1998
+1977
+1984
+2000
+2006
+2001
+1997
+2001
+2004
+1977
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+Mindestalter für die Zulassung zur Beschäftigung
+
+0.822.723.8
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Frankreichb
+Gambiaa
+Georgienc
+Grenadab
+Griechenlandc
+Guatemalaa
+Guineab
+Guyanac
+Hondurasa
+Indonesienc
+Irakc
+Irlandb
+Islandc
+Israelc
+Italienc
+Jamaikac
+Japanc
+Jemena
+Jordanienb
+Kambodschaa
+Kameruna
+Kasachstanb
+Katarb
+Keniab
+Kirgisistanb
+Kolumbiena
+Komorenc
+Kongo (Brazzaville)a
+Kongo (Kinshasa)a
+Korea (Süd-)c
+Kroatienc
+Kubac
+Kuwaitc
+Laosa
+Lesothoc
+Lettlandc
+Libanona
+Libyenc
+Litauenb
+Luxemburgc
+Madagaskarc
+Malawia
+Malaysiac
+Maltab
+
 13. Juli
 1990
 4. September 2000
@@ -644,31 +725,47 @@ Kirgisistanb
 2001
 18. Mai
 2001
+3. Januar
+2006
 9. April
 1979
 31. März
 1992
+2. Februar
+2001
+17. März
+2004
+26. November 1999
+20. Juni
+2001
+28. Januar
+1999
+8. Oktober
+1991 N
+7. März
+1975
+15. November 1999
+13. Juni
+2005
+14. Juni
+2001
+2. Juni
+2006
+10. Juni
+2003
+19. Juni
+1975
+22. Juni
+1998
+24. März
+1977
+31. Mai
+2000
+19. November 1999
+9. September 1997
+9. Juni
+1988
 
-5. Juni
-28. Juni
-23. April
-11. Februar
-19. Juli
-1. Februar
-28. April
-28. April
-6. Oktober
-11. Juni
-7. Februar
-13. November
-8. April
-27. September
-15. Juni
-19. September
-23. Januar
-22. Februar
-3. Januar
-13. Januar
 13. Juli
 4. September
 23. September
@@ -691,31 +788,29 @@ Kirgisistanb
 23. August
 13. August
 18. Mai
+3. Januar
 9. April
 31. März
+2. Februar
+17. März
+26. November
+20. Juni
+28. Januar
+8. Oktober
+7. März
+15. November
+13. Juni
+14. Juni
+2. Juni
+10. Juni
+19. Juni
+22. Juni
+24. März
+31. Mai
+19. November
+9. September
+9. Juni
 
-10
-
-1998
-2002
-1981
-2000
-2001
-2000
-2000
-2000
-2000
-1977
-2004
-1998
-1977
-1984
-2000
-2001
-1997
-2001
-2004
-1977
 1991
 2001
 1997
@@ -738,12 +833,33 @@ Kirgisistanb
 2000
 2002
 2002
+2007
 1980
 1993
-
-Mindestalter für die Zulassung zur Beschäftigung
+2002
+2005
+2000
+2002
+2000
+1991
+1976
+2000
+2006
+2002
+2007
+2004
+1976
+1999
+1978
+2001
+2000
+1998
+1989
+11
 
 0.822.723.8
+
+Arbeitnehmerschutz
 
 Vertragsstaaten
 
@@ -753,23 +869,6 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
-Kolumbiena
-Komorenc
-Kongo (Brazzaville)a
-Kongo (Kinshasa)a
-Korea (Süd-)c
-Kroatienc
-Kubac
-Kuwaitc
-Lesothoc
-Libanona
-Libyenc
-Litauenb
-Luxemburgc
-Madagaskarc
-Malawia
-Malaysiac
-Maltab
 Malic
 Marokkoc
 Mauretaniena
@@ -786,7 +885,9 @@ Arubaa e
 Nigera
 Nigeriac
 Norwegenc
+Omanb
 Österreichc
+Pakistana
 Panama* a
 Papua-Neuguineab
 Paraguaya
@@ -797,37 +898,22 @@ Portugal* b
 Ruandaa
 Rumänienb
 Russlandb
+Sambiac
+San Marinob
+São Tomé und Príncipea
+Schwedenc
+Schweiz* c
+Senegal* c
+Serbienc
+Seychellen c
+Simbabwe
+Singapurc
+Slowakeic
+Slowenienc
+Spanienc
+Sri Lankaa
+St. Kitts und Nevisb
 
-2. Februar
-2001
-17. März
-2004
-26. November 1999
-20. Juni
-2001
-28. Januar
-1999
-8. Oktober
-1991 N
-7. März
-1975
-15. November 1999
-14. Juni
-2001
-10. Juni
-2003
-19. Juni
-1975
-22. Juni
-1998
-24. März
-1977
-31. Mai
-2000
-19. November 1999
-9. September 1997
-9. Juni
-1988
 11. März
 2002
 6. Januar
@@ -852,7 +938,11 @@ Russlandb
 2002
 8. Juli
 1980
+21. Juli
+2005
 18. September 2000
+6. Juli
+2006
 31. Oktober
 2000
 2. Juni
@@ -871,122 +961,115 @@ Russlandb
 19. November 1975
 3. Mai
 1979
-
-2. Februar
-17. März
-26. November
-20. Juni
-28. Januar
-8. Oktober
+9. Februar
+1976
+1. Februar
+1995
+4. Mai
+2005
+23. April
+1990
+17. August
+1999
+15. Dezember 1999
+24. November 2000 N
 7. März
-15. November
-14. Juni
-10. Juni
-19. Juni
-22. Juni
-24. März
-31. Mai
-19. November
-9. September
-9. Juni
-11. März
-6. Januar
-3. Dezember
-30. Juli
-17. November
-21. September
-16. Dezember
-16. Juni
-15. November
-30. Mai
-2. November
-14. September
-24. März
-4. Dezember
-2. Oktober
-8. Juli
-18. September
-31. Oktober
-2. Juni
-3. März
-13. November
-4. Juni
-22. März
-20. Mai
-15. April
-19. November
-3. Mai
-
-2002
-2005
 2000
-2002
+6. Juni
 2000
-1991
-1976
-2000
-2002
-2004
-1976
-1999
-1978
-2001
-2000
-1998
-1989
-2003
-2001
-2002
-1991
-1991
-2000
-2003
-2004
-2001
-1998
-1982
+7. November 2005
+29. September 1997
+29. Mai
+1992 N
+16. Mai
 1977
-1987
-1979
-2003
-1981
-2001
-2001
-2001
+11. Februar
+2000
+3. Juni
 2005
+
+11. März
 2003
+6. Januar
+2001
+3. Dezember 2002
+30. Juli
+1991
+17. November 1991
+21. September 2000
+16. Dezember 2003
+16. Juni
+2004
+15. November 2001
+30. Mai
+1998
+2. November 1982
+14. September 1977
+24. März
+1987
+4. Dezember 1979
+2. Oktober
+2003
+8. Juli
+1981
+21. Juli
+2006
+18. September 2001
+6. Juli
+2007
+31. Oktober
+2001
+2. Juni
+2001
+3. März
+2005
+13. November 2003
+4. Juni
 1999
+22. März
 1979
+20. Mai
 1999
+15. April
 1982
-1976
+19. November 1976
+3. Mai
 1980
-11
+9. Februar
+1977
+1. Februar
+1996
+4. Mai
+2006
+23. April
+1991
+17. August
+2000
+15. Dezember 2000
+6. Dezember 1984
+7. März
+2001
+6. Juni
+2001
+7. November 2006
+29. September 1998
+29. Mai
+1993
+16. Mai
+1978
+11. Februar
+2001
+3. Juni
+2006
 
-0.822.723.8
+12
 
-Arbeitnehmerschutz
+Mindestalter für die Zulassung zur Beschäftigung
 
 Vertragsstaaten
 
-Ratifikation
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Sambiac
-San Marinob
-Schwedenc
-Schweiz* c
-Senegal* c
-Serbien und Montenegroc
-Seychellen c
-Simbabwe
-Slowakeic
-Slowenienc
-Spanienc
-Sri Lankaa
+St. Vincent und die
+Grenadinena
 Südafrikac
 Sudana
 Swasilandc
@@ -995,6 +1078,8 @@ Tadschikistanb
 Tansaniaa
 Thailand* c
 Togoa
+Trinidad und Tobagob
+Tschada
 Tunesienb
 Türkeic
 Ugandaa
@@ -1007,28 +1092,25 @@ Vereinigtes Königreich* b
 Vietnamc
 Zentralafrikanische Republika
 Zypernc
+*
 
-9. Februar
-1976
-1. Februar
-1995
-23. April
-1990
-17. August
-1999
-15. Dezember 1999
-24. November 2000 N
-7. März
-2000
-6. Juni
-2000
-29. September 1997
-29. Mai
-1992 N
-16. Mai
-1977
-11. Februar
-2000
+a
+b
+c
+d
+e
+f
+
+0.822.723.8
+
+Ratifikation
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+25. Juli
+2006
 30. März
 2000
 7. März
@@ -1042,6 +1124,9 @@ Zypernc
 2004
 16. März
 1984
+3. September 2004
+21. März
+2005
 19. Oktober
 1995
 30. Oktober
@@ -1067,18 +1152,7 @@ Zypernc
 2. Oktober
 1997
 
-9. Februar
-1. Februar
-23. April
-17. August
-15. Dezember
-6. Dezember
-7. März
-6. Juni
-29. September
-29. Mai
-16. Mai
-11. Februar
+25. Juli
 30. März
 7. März
 23. Oktober
@@ -1087,6 +1161,8 @@ Zypernc
 16. Dezember
 11. Mai
 16. März
+3. September
+21. März
 19. Oktober
 30. Oktober
 25. März
@@ -1100,29 +1176,7 @@ Zypernc
 28. Juni
 2. Oktober
 
-*
-
-a
-b
-c
-d
-e
-f
-
-12
-
-1977
-1996
-1991
-2000
-2000
-1984
-2001
-2001
-1998
-1993
-1978
-2001
+2007
 2001
 2004
 2003
@@ -1131,6 +1185,8 @@ f
 1999
 2005
 1985
+2005
+2006
 1996
 1999
 2004
@@ -1155,10 +1211,6 @@ Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt.
 Anwendung mit Abweichungen.
 Anwendung ohne Abweichungen.
 Nicht anwendbar auf die Färöer-Inseln und Grönland.
-
-Mindestalter für die Zulassung zur Beschäftigung
-
-0.822.723.8
 
 Vorbehalte und Erklärungen
 Schweiz
