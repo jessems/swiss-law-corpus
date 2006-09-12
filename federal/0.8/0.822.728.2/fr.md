@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20040901-fr-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 28 juin 2000
 Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 19 avril 2005)
+(Etat le 24 octobre 2006)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -47,7 +47,7 @@ travail et son suivi, adoptée par la Conférence internationale du Travail à s
 
 RO 2003 927; FF 2000 292
 1
-Art. 1 al. 1 let. c de l'AF du 9 mars 2000 (RO 2003 926)
+Art. 1 al. 1 let. c de l’AF du 9 mars 2000 (RO 2003 926)
 2
 RS 0.822.723.8
 3
@@ -61,7 +61,7 @@ Protection des travailleurs
 
 rappelant que certaines des pires formes de travail des enfants sont couvertes par
 d’autres instruments internationaux, en particulier la Convention sur le travail forcé4,
-1930, et la Convention supplémentaire des Nations Unies relative à l'abolition de
+1930, et la Convention supplémentaire des Nations Unies relative à l’abolition de
 l’esclavage, de la traite des esclaves et des institutions et pratiques analogues à
 l’esclavage5, 1956;
 après avoir décidé d’adopter diverses propositions relatives au travail des enfants,
@@ -245,7 +245,7 @@ Art. 16
 Les versions française et anglaise du texte de la présente Convention font également
 foi.
 
-Champ d’application le 1er septembre 2004
+Champ d’application le 13 septembre 20067
 Etats parties
 
 Ratification
@@ -258,6 +258,7 @@ Angola
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Autriche
 Azerbaïdjan
 Bahamas
@@ -275,19 +276,15 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
 Chili
 Chine
 Chypre
+Colombie
 Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
 
 7 juin
 2 août
@@ -297,6 +294,7 @@ Croatie
 16 septembre
 8 octobre
 5 février
+2 janvier
 4 décembre
 30 mars
 14 juin
@@ -314,19 +312,17 @@ Croatie
 28 juillet
 25 juillet
 11 juin
+14 mars
 5 juin
 6 juin
 23 octobre
 17 juillet
 8 août
 27 novembre
+28 janvier
 17 mars
-29 avril
-20 juin
-29 mars
-10 septembre
-7 février
-17 juillet
+
+7
 
 6
 
@@ -340,6 +336,7 @@ Entrée en vigueur
 2002
 2001
 2001
+2006
 2001
 2004
 2001
@@ -357,19 +354,15 @@ Entrée en vigueur
 2000
 2001
 2002
+2006
 2002
 2000
 2001
 2000
 2002
 2000
+2005
 2004
-2002
-2001
-2001
-2001
-2003
-2001
 
 7 juin
 2 août
@@ -379,6 +372,7 @@ Entrée en vigueur
 16 septembre
 8 octobre
 5 février
+2 janvier
 4 décembre
 30 mars
 14 juin
@@ -396,19 +390,15 @@ Entrée en vigueur
 28 juillet
 25 juillet
 11 juin
+14 mars
 5 juin
 6 juin
 23 octobre
 17 juillet
 8 août
 27 novembre
+28 janvier
 17 mars
-29 avril
-20 juin
-29 mars
-10 septembre
-7 février
-17 juillet
 
 2001
 2002
@@ -418,6 +408,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2007
 2002
 2005
 2002
@@ -435,19 +426,18 @@ Entrée en vigueur
 2001
 2002
 2003
+2007
 2003
 2001
 2002
 2001
 2003
 2001
+2006
 2005
-2003
-2002
-2002
-2002
-2004
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 Interdiction des pires formes de travail des enfants
 et action immédiate en vue de leur élimination - conv. no 182
@@ -456,7 +446,14 @@ Etats parties
 
 Ratification
 
-Danemark a
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
+Côte d'Ivoire
+Croatie
+Danemarka
+Djibouti
 Dominique
 Egypte
 El Salvador
@@ -486,6 +483,7 @@ Iran
 Iraq
 Irlande
 Islande
+Israël
 Italie
 Jamaïque
 Japon
@@ -493,16 +491,15 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
-Lesotho
-Liban
-Libéria
-Libye
-Lituanie
-Luxembourg
-Macédoine
 
+29 avril
+20 juin
+29 mars
+10 septembre
+7 février
+17 juillet
 14 août
+28 février
 4 janvier
 6 mai
 12 octobre
@@ -532,6 +529,7 @@ Macédoine
 9 juillet
 20 décembre
 29 mai
+15 mars
 7 juin
 13 octobre
 18 juin
@@ -539,20 +537,19 @@ Macédoine
 26 février
 7 mai
 11 mai
-15 août
-14 juin
-11 septembre
-2 juin
-4 octobre
-29 septembre
-21 mars
-30 mai
 
 0.822.728.2
 
 Entrée en vigueur
 
+2002
+2001
+2001
+2001
+2003
+2001
 2000
+2005
 2001
 2002
 2000
@@ -582,6 +579,7 @@ Entrée en vigueur
 2001
 1999
 2000
+2005
 2000
 2003
 2001
@@ -589,16 +587,15 @@ Entrée en vigueur
 2003
 2001
 2004
-2000
-2001
-2001
-2003
-2000
-2003
-2001
-2002
 
+29 avril
+20 juin
+29 mars
+10 septembre
+7 février
+17 juillet
 14 août
+28 février
 4 janvier
 6 mai
 12 octobre
@@ -628,6 +625,7 @@ Entrée en vigueur
 9 juillet
 20 décembre
 29 mai
+15 mars
 7 juin
 13 octobre
 18 juin
@@ -635,16 +633,15 @@ Entrée en vigueur
 26 février
 7 mai
 11 mai
-15 août
-14 juin
-11 septembre
-2 juin
-4 octobre
-29 septembre
-21 mars
-30 mai
 
+2003
+2002
+2002
+2002
+2004
+2002
 2001
+2006
 2002
 2003
 2001
@@ -674,6 +671,7 @@ Entrée en vigueur
 2002
 2000
 2001
+2006
 2001
 2005
 2002
@@ -681,14 +679,6 @@ Entrée en vigueur
 2004
 2002
 2005
-2001
-2002
-2002
-2004
-2001
-2004
-2002
-2003
 7
 
 0.822.728.2
@@ -699,6 +689,16 @@ Etats parties
 
 Ratification
 
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Lituanie
+Luxembourg
+Macédoine
 Madagascar
 Malaisie
 Malawi
@@ -734,17 +734,17 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni
-Guernesey b
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Sénégal
-Serbie-et-Monténégro
 
+15 août
+13 juin
+14 juin
+2 juin
+11 septembre
+2 juin
+4 octobre
+29 septembre
+21 mars
+30 mai
 4 octobre
 10 novembre
 19 novembre
@@ -780,21 +780,21 @@ Serbie-et-Monténégro
 15 novembre
 19 juin
 13 décembre
-22 mars
-15 octobre
-25 mars
-23 mai
-6 décembre
-12 octobre
-15 mars
-4 décembre
-1er juin
-10 juillet
 
 8
 
 Entrée en vigueur
 
+2000
+2005
+2001
+2006
+2001
+2003
+2000
+2003
+2001
+2002
 2001
 2000
 1999
@@ -830,17 +830,17 @@ Entrée en vigueur
 2000
 2001
 2000
-2000
-2001
-2003
-2000
-2000
-2000
-2000
-2001
-2000
-2003
 
+15 août
+13 juin
+14 juin
+2 juin
+11 septembre
+2 juin
+4 octobre
+29 septembre
+21 mars
+30 mai
 4 octobre
 10 novembre
 19 novembre
@@ -876,17 +876,17 @@ Entrée en vigueur
 15 novembre
 19 juin
 13 décembre
-22 mars
-15 octobre
-25 mars
-23 mai
-6 décembre
-12 octobre
-15 mars
-4 décembre
-1er juin
-10 juillet
 
+2001
+2006
+2002
+2007
+2002
+2004
+2001
+2004
+2002
+2003
 2002
 2001
 2000
@@ -922,16 +922,6 @@ Entrée en vigueur
 2001
 2002
 2001
-2001
-2001
-2004
-2001
-2001
-2001
-2001
-2002
-2001
-2004
 
 Interdiction des pires formes de travail des enfants
 et action immédiate en vue de leur élimination - conv. no 182
@@ -940,6 +930,17 @@ Etats parties
 
 Ratification
 
+Royaume-Uni
+Guerneseyb
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
+Sénégal
+Serbie
 Seychelles
 Singapour
 Slovaquie
@@ -948,8 +949,10 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
 Swaziland
 Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -959,11 +962,23 @@ Tunisie
 Turquie
 Ukraine
 Uruguay
+Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+22 mars
+15 octobre
+25 mars
+23 mai
+6 décembre
+12 octobre
+15 mars
+4 décembre
+4 mai
+1er juin
+10 juillet
 28 septembre
 14 juin
 20 décembre
@@ -972,8 +987,10 @@ Zimbabwe
 1er mars
 13 juin
 28 juin
+12 avril
 23 octobre
 22 mai
+8 juin
 12 septembre
 6 novembre
 16 février
@@ -983,6 +1000,7 @@ Zimbabwe
 2 août
 14 décembre
 3 août
+8 juin
 19 décembre
 15 juin
 10 décembre
@@ -992,6 +1010,17 @@ Zimbabwe
 
 Entrée en vigueur
 
+2000
+2001
+2003
+2000
+2000
+2000
+2000
+2001
+2005
+2000
+2003
 1999
 2001
 1999
@@ -1000,8 +1029,10 @@ Entrée en vigueur
 2001
 2001
 2000
+2006
 2002
 2003
+2005
 2001
 2000
 2001
@@ -1011,11 +1042,23 @@ Entrée en vigueur
 2001
 2000
 2001
+2005
 2000
 2000
 2001
 2000
 
+22 mars
+15 octobre
+25 mars
+23 mai
+6 décembre
+12 octobre
+15 mars
+4 décembre
+4 mai
+1er juin
+10 juillet
 19 novembre
 14 juin
 20 décembre
@@ -1024,8 +1067,10 @@ Entrée en vigueur
 1er mars
 13 juin
 28 juin
+12 avril
 23 octobre
 22 mai
+8 juin
 12 septembre
 6 novembre
 16 février
@@ -1035,11 +1080,23 @@ Entrée en vigueur
 2 août
 14 décembre
 3 août
+8 juin
 19 décembre
 15 juin
 10 décembre
 11 décembre
 
+2001
+2001
+2004
+2001
+2001
+2001
+2001
+2002
+2006
+2001
+2004
 2000
 2002
 2000
@@ -1048,8 +1105,10 @@ Entrée en vigueur
 2002
 2002
 2001
+2007
 2003
 2004
+2006
 2002
 2001
 2002
@@ -1059,6 +1118,7 @@ Entrée en vigueur
 2002
 2001
 2002
+2006
 2001
 2001
 2002
@@ -1066,8 +1126,14 @@ Entrée en vigueur
 
 * Communication, voir ci-après.
 a Non applicable aux îles Féroé et au Groenland.
-b Applicable sans modification à Guernesey (à l'exception de "Bailiwick" de Guernesey dont
-l'autorité s'étend aux îles d'Aurigny et Sercq).
+b Applicable sans modification à Guernesey (à l’exception de "Bailiwick" de Guernesey dont
+l’autorité s’étend aux îles d’Aurigny et Sercq).
+
+9
+
+0.822.728.2
+
+Protection des travailleurs
 
 Communication
 Etats-Unis
@@ -1080,12 +1146,8 @@ lesquelles les enfants sont employés par un parent ou par une personne ayant
 l’autorité parentale dans une exploitation agricole qui appartient à ce parent
 ou à cette personne ou qu’ils exploitent, et ne modifie pas ou n’a pas vocation à modifier les dispositions sur l’emploi dans le secteur agricole ou toute
 autre disposition de la Loi sur les normes de travail équitables aux EtatsUnis.
-9
 
-0.822.728.2
 2)
-
-Protection des travailleurs
 
 Education de base: les Etats-Unis considèrent que l’expression «éducation
 de base» figurant à l’art. 7 de la Convention n° 182 s’entend d’une éducation
@@ -1113,9 +1175,23 @@ devrait pas être lue séparément du par. 1 de l’art. 4 qui prévoit que les 
 de travail concernés, y compris la manière dont le travail est effectué, sont
 déterminés par le Membre ayant ratifié dans les conditions prévues à ce paragraphe. Dans ces circonstances, le résultat de la première considération
 peut être atteint.
+
+10
+
+Interdiction des pires formes de travail des enfants
+et action immédiate en vue de leur élimination - conv. no 182
+
+0.822.728.2
+
 En conséquence, j’en conclus que le gouvernement des Etats-Unis
 d’Amérique n’a pas l’intention d’assortir sa ratification de la convention sur
 les pires formes de travail des enfants, 1999, d’aucune réserve et je considère avoir l’autorité nécessaire pour enregistrer l’instrument de ratification
 susmentionné.
 
-10
+11
+
+0.822.728.2
+
+12
+
+Protection des travailleurs

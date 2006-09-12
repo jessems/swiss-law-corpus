@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20040901-de-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20060913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-168-20060913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Juni 2000
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 19. April 2005)
+(Stand am 24. Oktober 2006)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -261,7 +261,7 @@ der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
 
 0.822.728.2
 
-Geltungsbereich am 1. September 2004
+Geltungsbereich am 13. September 20068
 Vertragsstaaten
 
 Ratifikation
@@ -275,6 +275,7 @@ Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien
 Bahamas
@@ -300,16 +301,12 @@ Dänemarka
 Deutschland
 Dominica
 Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Estland
 Fidschi
 Finnland
-Frankreich
-Gabun
-Gambia
-Georgien
-Ghana
 
 6. Mai
 2002
@@ -324,6 +321,8 @@ Ghana
 2001
 5. Februar
 2001
+2. Januar
+2006
 30. März
 2004
 2. September 2003
@@ -370,6 +369,8 @@ Ghana
 4. Januar
 2001
 15. November 2000
+28. Februar
+2005
 19. September 2000
 12. Oktober
 2000
@@ -377,15 +378,6 @@ Ghana
 17. April
 2002
 17. Januar
-2000
-11. September 2001
-28. März
-2001
-3. Juli
-2001
-24. Juli
-2002
-13. Juni
 2000
 
 6. Mai
@@ -401,6 +393,8 @@ Ghana
 2002
 5. Februar
 2002
+2. Januar
+2007
 30. März
 2005
 2. September 2004
@@ -447,6 +441,8 @@ Ghana
 4. Januar
 2002
 15. November 2001
+28. Februar
+2006
 19. September 2001
 12. Oktober
 2001
@@ -455,15 +451,12 @@ Ghana
 2003
 17. Januar
 2001
-11. September 2002
-28. März
-2002
-3. Juli
-2002
-24. Juli
-2003
-13. Juni
-2001
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 7
 
 0.822.728.2
@@ -476,6 +469,11 @@ Ratifikation
 
 In-Kraft-Treten
 
+Frankreich
+Gabun
+Gambia
+Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -487,11 +485,13 @@ Irak
 Iran
 Irland
 Island
+Israel
 Italien
 Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -499,29 +499,31 @@ Kasachstan
 Katar
 Kenia
 Kirgisistan
+Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuwait
+Laos
 Lesotho
+Lettland
 Libanon
 Liberia
 Libyen
 Litauen
 Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
 
+11. September 2001
+28. März
+2001
+3. Juli
+2001
+24. Juli
+2002
+13. Juni
+2000
 14. Mai
 2003
 6. November 2001
@@ -542,15 +544,20 @@ Mexiko
 20. Dezember 1999
 29. Mai
 2000
+15. März
+2005
 7. Juni
 2000
-13. Oktober 2003
+13. Oktober
+2003
 18. Juni
 2001
 15. Juni
 2000
 20. April
 2000
+14. März
+2006
 5. Juni
 2002
 6. Juni
@@ -565,6 +572,8 @@ Mexiko
 2001
 11. Mai
 2004
+28. Januar
+2005
 17. März
 2004
 29. April
@@ -577,8 +586,12 @@ Mexiko
 2001
 15. August
 2000
+13. Juni
+2005
 14. Juni
 2001
+2. Juni
+2006
 11. September 2001
 2. Juni
 2003
@@ -587,24 +600,16 @@ Mexiko
 29. September 2003
 21. März
 2001
-4. Oktober
-2001
-19. November 1999
-10. November 2000
-14. Juli
-2000
-15. Juni
-2001
-26. Januar
-2001
-3. Dezember 2001
-8. Juni
-2000
-30. Mai
-2002
-30. Juni
-2000
 
+11. September 2002
+28. März
+2002
+3. Juli
+2002
+24. Juli
+2003
+13. Juni
+2001
 14. Mai
 2004
 6. November 2002
@@ -625,6 +630,8 @@ Mexiko
 20. Dezember 2000
 29. Mai
 2001
+15. März
+2006
 7. Juni
 2001
 13. Oktober
@@ -635,6 +642,8 @@ Mexiko
 2001
 20. April
 2001
+14. März
+2007
 5. Juni
 2003
 6. Juni
@@ -649,6 +658,8 @@ Mexiko
 2002
 11. Mai
 2005
+28. Januar
+2006
 17. März
 2005
 29. April
@@ -661,8 +672,12 @@ Mexiko
 2002
 15. August
 2001
+13. Juni
+2006
 14. Juni
 2002
+2. Juni
+2007
 11. September 2002
 2. Juni
 2004
@@ -671,23 +686,6 @@ Mexiko
 29. September 2004
 21. März
 2002
-4. Oktober
-2002
-19. November 2000
-10. November 2001
-14. Juli
-2001
-15. Juni
-2002
-26. Januar
-2002
-3. Dezember 2002
-8. Juni
-2001
-30. Mai
-2003
-30. Juni
-2001
 
 8
 
@@ -702,6 +700,16 @@ Ratifikation
 
 In-Kraft-Treten
 
+Madagaskar
+Malawi
+Malaysia
+Mali
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
 Moldau
 Mongolei
 Mosambik
@@ -731,22 +739,29 @@ St. Lucia
 St. Vincent und die Grenadinen
 Sambia
 San Marino
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
-Seychellen
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Sudan
-Swasiland
 
+4. Oktober
+2001
+19. November 1999
+10. November 2000
+14. Juli
+2000
+15. Juni
+2001
+26. Januar
+2001
+3. Dezember 2001
+8. Juni
+2000
+30. Mai
+2002
+30. Juni
+2000
 14. Juni
 2002
 26. Februar
@@ -763,7 +778,8 @@ Swasiland
 2002
 23. Oktober
 2000
-2. Oktober 2002
+2. Oktober
+2002
 21. Dezember 2000
 11. Juni
 2001
@@ -795,6 +811,8 @@ Swasiland
 10. Dezember 2001
 15. März
 2000
+4. Mai
+2005
 8. Oktober
 2001
 13. Juni
@@ -803,25 +821,24 @@ Swasiland
 2000
 1. Juni
 2000
-10. Juli
-2003
-28. September 1999
-11. Dezember 2000
-14. Juni
-2001
-20. Dezember 1999
-8. Mai
-2001
-2. April
-2001
-1. März
-2001
-7. Juni
-2000
-7. März
-2003
-23. Oktober 2002
 
+4. Oktober
+2002
+19. November 2000
+10. November 2001
+14. Juli
+2001
+15. Juni
+2002
+26. Januar
+2002
+3. Dezember 2002
+8. Juni
+2001
+30. Mai
+2003
+30. Juni
+2001
 14. Juni
 2003
 26. Februar
@@ -871,6 +888,8 @@ Swasiland
 10. Dezember 2002
 15. März
 2001
+4. Mai
+2006
 8. Oktober
 2002
 13. Juni
@@ -879,25 +898,6 @@ Swasiland
 2001
 1. Juni
 2001
-10. Juli
-2004
-19. November 2000
-11. Dezember 2001
-14. Juni
-2002
-20. Dezember 2000
-8. Mai
-2002
-2. April
-2002
-1. März
-2002
-7. Juni
-2001
-7. März
-2004
-23. Oktober
-2003
 9
 
 0.822.728.2
@@ -910,7 +910,20 @@ Ratifikation
 
 In-Kraft-Treten
 
+Serbien
+Seychellen
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Suriname
+Swasiland
 Syrien
+Tadschikistan
 Tansania
 Thailand
 Togo
@@ -923,6 +936,7 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
@@ -931,8 +945,31 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+10. Juli
+2003
+28. September 1999
+11. Dezember 2000
+14. Juni
+2001
+20. Dezember 1999
+8. Mai
+2001
+2. April
+2001
+1. März
+2001
+7. Juni
+2000
+7. März
+2003
+12. April
+2006
+23. Oktober
+2002
 22. Mai
 2003
+8. Juni
+2005
 12. September 2001
 16. Februar
 2001
@@ -953,6 +990,8 @@ Zypern
 2000
 3. August
 2001
+8. Juni
+2005
 28. Juni
 2001
 2. Dezember 1999
@@ -965,8 +1004,31 @@ Zypern
 2000
 27. November 2000
 
+10. Juli
+2004
+19. November 2000
+11. Dezember 2001
+14. Juni
+2002
+20. Dezember 2000
+8. Mai
+2002
+2. April
+2002
+1. März
+2002
+7. Juni
+2001
+7. März
+2004
+12. April
+2007
+23. Oktober
+2003
 22. Mai
 2004
+8. Juni
+2006
 12. September 2002
 16. Februar
 2002
@@ -987,6 +1049,8 @@ Zypern
 2001
 3. August
 2002
+8. Juni
+2006
 28. Juni
 2002
 2. Dezember 2000
@@ -1003,19 +1067,23 @@ Zypern
 a
 b
 
+10
+
 Mitteilung siehe hiernach.
 Nicht anwendbar auf die Färöer-Inseln und Grönland.
 Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick»
 Guernsey, welchem die Inseln Alderney und Sark unterstehen).
+
+Verbot und unverzügliche Massnahmen zur Beseitigung
+der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
+
+0.822.728.2
 
 Mitteilung
 Vereinigte Staaten
 Die Vereinigten Staaten von Amerika haben das Übereinkommen (182) über die
 schlimmsten Formen der Kinderarbeit im Jahr 1999 mit folgenden Betrachtungen
 (Understandings) ratifiziert:
-
-10
-
 1)
 
 Kinder, die in Landwirtschaftsbetrieben arbeiten: Die Vereinigten Staaten
@@ -1030,13 +1098,8 @@ andere Bestimmung des amerikanischen Gesetzes über faire Arbeitsnormen
 
 Grundausbildung: Die Vereinigten Staaten von Amerika sind der Ansicht,
 dass sich der in Artikel 7 des Übereinkommens 182 festgehaltene Ausdruck
-
-Verbot und unverzügliche Massnahmen zur Beseitigung
-der schlimmsten Formen der Kinderarbeit – Übereink. Nr. 182
-
-0.822.728.2
-
 «Grundausbildung» auf eine schulische Grundausbildung plus ein Jahr bezieht, d.h. auf eine Schulzeit von acht oder neun Jahren, bei der das Lehrprogramm und nicht das Alter massgebend ist.
+
 Bevor der Generaldirektor des Internationalen Arbeitsamtes die Eintragung der
 Ratifizierung des Übereinkommens durch die Vereinigten Staaten von Amerika
 vornahm, hat er der Regierung der USA eine auf den 9. Februar 2000 datierte Mitteilung mit folgendem Inhalt zukommen lassen:
@@ -1057,7 +1120,13 @@ ihrer Natur nach oder auf Grund der Umstände, unter denen sie verrichtet
 wird, voraussichtlich für die Gesundheit, die Sicherheit oder die Sittlichkeit
 von Kindern schädlich ist», zu den «schlimmsten Formen der Kinderarbeit»
 im Sinne des Übereinkommens zu rechnen ist. Aus Sicht des Internationalen
-Arbeitsamtes kann diese Bestimmung als solche keine spezifische Wirtschaftsbranche oder Unternehmensart betreffen oder ausschliessen. Diese
+Arbeitsamtes kann diese Bestimmung als solche keine spezifische Wirt11
+
+0.822.728.2
+
+Arbeitnehmerschutz
+
+schaftsbranche oder Unternehmensart betreffen oder ausschliessen. Diese
 Bestimmung sollte auch nicht losgelöst von Artikel 4 Abschnitt 1 gelesen
 werden, der besagt, dass die betreffenden Formen der Arbeit und die Art der
 Verrichtung der Arbeit durch das Mitgliedsland, unter Beachtung der im Abschnitt definierten Bedingungen, selbst bestimmt werden. Unter diesen Umständen kann das in der ersten Betrachtung anvisierte Ziel erreicht werden.
@@ -1066,10 +1135,4 @@ Staaten von Amerika nicht die Absicht hat, ihre Ratifizierung des Übereinkommen
 meiner Befugnisse die Eintragung für das oben genannte Instrument zur
 Ratifizierung vornehmen.
 
-11
-
-0.822.728.2
-
 12
-
-Arbeitnehmerschutz
