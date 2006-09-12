@@ -4,30 +4,30 @@ sr: "0.231.172"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718"
 title: "Convenzione del 29 ottobre 1971 per la protezione dei produttori di fonogrammi contro la riproduzione non autorizzata dei loro fonogrammi"
 lang: "it"
-version: "2003-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20030214/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20030214-it-pdf-a.pdf"
+version: "2006-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2718_2718_2718/20060913/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2718_2718_2718-20060913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Testo ufficiale italiano1
 
+0.231.172
+
 Convenzione
 per la protezione dei produttori di fonogrammi
 contro la riproduzione non autorizzata
 dei loro fonogrammi
-
-0.231.172
-
 Conclusa a Ginevra il 29 ottobre 1971
 Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 30 settembre 1993
 
-(Stato 12 agosto 2003)
+(Stato 24 ottobre 2006)
 
 Gli Stati contraenti,
 preoccupati dell’espansione crescente della riproduzione non autorizzata dei fonogrammi e per il danno che ne risulta per gli interessi degli autori, degli artisti interpreti o esecutori e dei produttori di fonogrammi;
-convinti che la protezione dei produttori di fonogrammi contro atti del genere favorirà anche gli interessi degli artisti interpreti o esecutori e degli autori le cui esecuzioni e opere sono registrate sui detti fonogrammi;
+convinti che la protezione dei produttori di fonogrammi contro atti del genere favorirà anche gli interessi degli artisti interpreti o esecutori e degli autori le cui esecuzioni
+e opere sono registrate sui detti fonogrammi;
 riconoscendo il valore del lavoro effettuato in questo campo dall’Organizzazione
 delle Nazioni Unite per l’educazione, la scienza e la cultura e dall’Organizzazione
 mondiale per la proprietà intellettuale;
@@ -35,7 +35,6 @@ preoccupati di non arrecare pregiudizio in alcun modo alle convenzioni internazi
 artisti interpreti o esecutori e agli organismi di radiodiffusione, nonché ai produttori
 di fonogrammi;
 hanno convenuto quanto segue:
-
 Art. 1
 Ai fini della presente convenzione, s’intende per:
 a)
@@ -47,14 +46,9 @@ b)
 
 «produttore di fonogrammi», la persona fisica o morale che, per prima, registra i suoni provenienti da un’esecuzione o da altri suoni;
 
-c)
-
-«copia», un supporto contenente dei suoni ripresi direttamente o indirettamente da un fonogramma e che incorpora la totalità o una parte sostanziale
-dei suoni registrati in tale fonogramma;
-
 RU 1993 2718; FF 1989 III 413
 1
-Stabilito in virtù dell’articolo 13 paragrafo 2.
+Stabilito in virtù dell’art. 13 par. 2.
 2
 Art. 1 cpv. 1 lett. c del DF del 4 giu. 1992 (RU 1993 2634).
 
@@ -62,9 +56,14 @@ Art. 1 cpv. 1 lett. c del DF del 4 giu. 1992 (RU 1993 2634).
 
 0.231.172
 
-d)
-
 Diritti d’autore
+
+c)
+
+«copia», un supporto contenente dei suoni ripresi direttamente o indirettamente da un fonogramma e che incorpora la totalità o una parte sostanziale
+dei suoni registrati in tale fonogramma;
+
+d)
 
 «distribuzione al pubblico», qualunque atto il cui scopo sia di offrire delle
 copie, direttamente o indirettamente, al pubblico in genere o a una qualsiasi
@@ -95,19 +94,19 @@ l’adempimento di formalità quale condizione per la protezione dei produttori 
 fonogrammi, tale condizione sarà considerata soddisfatta se tutte le copie autorizzate
 del fonogramma che sono distribuite al pubblico o l’astuccio che le contiene recano
 una menzione costituita dal simbolo (P) accompagnato dall’indicazione dell’anno
-della prima pubblicazione, apposta in modo da mostrare chiaramente che la protezione è riservata; se le copie o il loro astuccio non permettono d’identificare il
-produttore, il suo avente diritto o il titolare della licenza esclusiva (tramite il nome,
-il marchio, o qualsiasi altra designazione appropriata), la menzione dovrà comprendere anche il nome del produttore, del suo avente diritto o del titolare della licenza
-esclusiva.
-Art. 6
-Qualsiasi Stato contraente che assicuri la protezione tramite il diritto d’autore o un
-altro diritto specifico, o altrimenti per mezzo di sanzioni penali, può nella sua legislazione nazionale, porre delle limitazioni alla protezione dei produttori di fonogrammi, dello stesso tipo di quelle che sono ammesse in materia di protezione degli
+della prima pubblicazione, apposta in modo da mostrare chiaramente che la protezione è riservata; se le copie o il loro astuccio non permettono d’identificare il produttore, il suo avente diritto o il titolare della licenza esclusiva (tramite il nome, il
+marchio, o qualsiasi altra designazione appropriata), la menzione dovrà comprendere
+anche il nome del produttore, del suo avente diritto o del titolare della licenza esclusiva.
+
 2
 
 Protezione dei produttori di fonogrammi
 
 0.231.172
 
+Art. 6
+Qualsiasi Stato contraente che assicuri la protezione tramite il diritto d’autore o un
+altro diritto specifico, o altrimenti per mezzo di sanzioni penali, può nella sua legislazione nazionale, porre delle limitazioni alla protezione dei produttori di fonogrammi, dello stesso tipo di quelle che sono ammesse in materia di protezione degli
 autori di opere letterarie e artistiche. Tuttavia, nessuna licenza obbligatoria potrà
 essere prevista se non previo adempimento delle condizioni seguenti:
 a)
@@ -126,8 +125,9 @@ che è stabilita dalla suddetta autorità tenendo conto, tra gli altri elementi,
 numero delle copie che saranno eseguite.
 
 Art. 7
-1. La presente convenzione non dovrà in alcun modo essere interpretata come limitativa o arrecante pregiudizio alla protezione concessa agli autori, agli artisti interpreti o esecutori, ai produttori di fonogrammi, o agli organismi di radiodiffusione, in
-virtù delle leggi nazionali o delle convenzioni internazionali.
+1. La presente convenzione non dovrà in alcun modo essere interpretata come
+limitativa o arrecante pregiudizio alla protezione concessa agli autori, agli artisti
+interpreti o esecutori, ai produttori di fonogrammi, o agli organismi di radiodiffusione, in virtù delle leggi nazionali o delle convenzioni internazionali.
 2. La legislazione nazionale di ogni Stato contraente stabilirà, all’occorrenza, la
 durata della protezione concessa agli artisti interpreti o esecutori la cui esecuzione è
 registrata su un fonogramma, nonché le condizioni alle quali essi beneficeranno di
@@ -137,11 +137,20 @@ convenzione per quel che concerne i fonogrammi registrati prima che quest’ulti
 sia entrata in vigore nei confronti dello Stato considerato.
 4. Ogni Stato la cui legislazione nazionale in vigore al 29 ottobre 1971 assicuri ai
 produttori di fonogrammi una protezione stabilita soltanto in funzione del luogo
-della prima registrazione può, con una notifica depositata presso il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale, dichiarare che applicherà tale criterio invece di quello della nazionalità del produttore.
+della prima registrazione può, con una notifica depositata presso il Direttore generale
+dell’Organizzazione mondiale per la proprietà intellettuale, dichiarare che applicherà
+tale criterio invece di quello della nazionalità del produttore.
 Art. 8
 1. L’Ufficio internazionale dell’Organizzazione mondiale per la proprietà intellettuale raccoglie e pubblica le informazioni concernenti la protezione dei fonogrammi.
 Ogni Stato contraente comunica non appena possibile all’Ufficio internazionale il
 testo di ogni nuova legge nonché tutti i testi ufficiali concernenti tale questione.
+
+3
+
+0.231.172
+
+Diritti d’autore
+
 2. L’Ufficio internazionale fornisce a ogni Stato contraente, dietro sua richiesta,
 informazioni sulle questioni relative alla presente convenzione; esso procede anche a
 degli studi e fornisce dei servizi destinati a facilitare la protezione prevista dalla
@@ -150,13 +159,6 @@ convenzione.
 sopra in collaborazione, per le questioni riguardanti le loro competenze rispettive,
 con l’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura e
 l’Organizzazione internazionale del lavoro.
-
-3
-
-0.231.172
-
-Diritti d’autore
-
 Art. 9
 1. La presente convenzione viene depositata presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite. Essa resta aperta fino alla data del 30
@@ -178,19 +180,8 @@ Art. 11
 1. La presente convenzione entrerà in vigore tre mesi dopo il deposito del quinto
 strumento di ratifica, d’accettazione o d’adesione.
 2. Nei confronti di ciascuno Stato che ratifica o accetta la presente convenzione o vi
-aderisce dopo il deposito del quinto strumento di ratifica, d’accettazione o d’adesione, la presente convenzione entrerà in vigore tre mesi dopo la data in cui il
-Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale avrà
-informato gli Stati, in conformità con l’articolo 13 paragrafo 4) del deposito del suo
+aderisce dopo il deposito del quinto strumento di ratifica, d’accettazione o d’adesione, la presente convenzione entrerà in vigore tre mesi dopo la data in cui il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale avrà informato gli Stati, in conformità con l’articolo 13 paragrafo 4) del deposito del suo
 strumento.
-3. Qualsiasi Stato può, al momento della ratifica, dell’accettazione o dell’adesione,
-o in qualsiasi successivo momento, dichiarare mediante notifica indirizzata al
-Segretario generale dell’Organizzazione delle Nazioni Unite che la presente convenzione vie applicata all’insieme o a uno qualsiasi dei territori di cui esso assicura le
-relazioni internazionali. Tale notifica avrà effetto tre mesi dopo la data del suo ricevimento.
-4. Tuttavia, il paragrafo precedente non dovrà in alcun caso essere interpretato
-come se sottintendesse il riconoscimento o l’accettazione tacita, da parte di uno
-qualunque degli Stati contraenti, della situazione di fatto di qualsiasi territorio al
-quale la presente convenzione viene applicata da parte di un altro Stato contraente in
-virtù di detto paragrafo.
 
 3
 
@@ -202,6 +193,14 @@ Protezione dei produttori di fonogrammi
 
 0.231.172
 
+3. Qualsiasi Stato può, al momento della ratifica, dell’accettazione o dell’adesione,
+o in qualsiasi successivo momento, dichiarare mediante notifica indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite che la presente convenzione
+vie applicata all’insieme o a uno qualsiasi dei territori di cui esso assicura le relazioni internazionali. Tale notifica avrà effetto tre mesi dopo la data del suo ricevimento.
+4. Tuttavia, il paragrafo precedente non dovrà in alcun caso essere interpretato come
+se sottintendesse il riconoscimento o l’accettazione tacita, da parte di uno qualunque
+degli Stati contraenti, della situazione di fatto di qualsiasi territorio al quale la
+presente convenzione viene applicata da parte di un altro Stato contraente in virtù di
+detto paragrafo.
 Art. 12
 1. Qualsiasi Stato contraente ha la facoltà di denunciare la presente convenzione, sia
 in nome proprio sia in nome di uno qualunque o dell’insieme dei territori previsti
@@ -238,32 +237,41 @@ e)
 
 il ricevimento delle notifiche di denuncia.
 
-4. Il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale
-informa gli Stati previsti nell’articolo 9, paragrafo 1), delle notifiche ricevute in
-applicazione del paragrafo precedente, nonché delle dichiarazioni fatte ai sensi
-dell’articolo 7 paragrafo 4). Egli notifica dette dichiarazioni anche al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
-e al Direttore generale dell’Ufficio internazionale del lavoro.
-5. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà due
-copie certificate conformi della presente convenzione agli Stati previsti nell’articolo
-9 paragrafo 1).
-In fede di che, i sottoscritti, debitamente autorizzati a tale scopo hanno firmato la
-presente Convenzione.
-Fatto a Ginevra il 29 ottobre 197 l.
-
 5
 
 0.231.172
 
 Diritti d’autore
 
+4. Il Direttore generale dell’Organizzazione mondiale per la proprietà intellettuale
+informa gli Stati previsti nell’articolo 9, paragrafo 1), delle notifiche ricevute in
+applicazione del paragrafo precedente, nonché delle dichiarazioni fatte ai sensi
+dell’articolo 7 paragrafo 4). Egli notifica dette dichiarazioni anche al Direttore
+generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la
+cultura e al Direttore generale dell’Ufficio internazionale del lavoro.
+5. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà due
+copie certificate conformi della presente convenzione agli Stati previsti nell’articolo
+9 paragrafo 1).
+In fede di che, i sottoscritti, debitamente autorizzati a tale scopo hanno firmato la
+presente Convenzione.
+Fatto a Ginevra il 29 ottobre 197 l.
 (Seguono le firme)
 
-Campo di applicazione della convenzione il 14 febbraio 2003
+6
+
+0.231.172
+
+Protezione dei produttori di fonogrammi
+
+Campo d'applicazione il 13 settembre 20064
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 Argentina
 Armenia
@@ -278,7 +286,7 @@ Burkina Faso
 Cile
 Cina*
 Hong Kong
-Cipro*
+Cipro
 Colombia
 Congo (Kinshasa)
 Corea (Sud)
@@ -292,7 +300,7 @@ Estonia
 Figi
 Finlandia*
 Francia
-Germania*
+Germania
 Giamaica
 Giappone
 Grecia
@@ -301,93 +309,70 @@ Honduras
 India
 Israele
 Italia*
-Kazakstan
-Kenya
-Kirghizistan
 
 19 marzo
-31 ottobre
-12 marzo
-6 maggio
-1° giugno
-23 marzo
-17 gennaio
-6 agosto
-31 maggio
-14 ottobre
-15 dicembre
-5 gennaio
-17 giugno
-25 giugno
-14 febbraio
-25 luglio
-1° luglio
-1° marzo
-20 gennaio
-7 dicembre
-4 giugno
-15 dicembre
-25 ottobre
-28 febbraio
-15 giugno
-18 dicembre
-12 settembre
-7 febbraio
-7 ottobre
-19 giugno
-2 novembre
-14 ottobre
-16 novembre
-1° novembre
-10 gennaio
-20 dicembre
-3 maggio
-6 gennaio
-12 luglio
-
-6
-
-Entrata in vigore
-
 1973 A
+31 ottobre
 2002 A
+12 marzo
 1974 A
+6 maggio
 1982
+1° giugno
 2001 A
+23 marzo
 1983 A
+17 gennaio
 2003 A
+6 agosto
 1975
+31 maggio
 1995 A
+14 ottobre
 1987 A
-1976 A
+15 dicembre 1976 A
+5 gennaio
 1993 A
+17 giugno
 1997
+25 giugno
 1993 A
+14 febbraio
 1994
+25 luglio
 1977 A
+1° luglio
 1987 A
+1° marzo
 1982 A
+20 gennaio
 2000 A
-1976
+7 dicembre 1976
+4 giugno
 1974
-1977 A
+15 dicembre 1977 A
+25 ottobre
 1978 A
+28 febbraio
 2000 A
+15 giugno
 1972 A
-1972
-1972
+18 dicembre 1972
+12 settembre 1972
+7 febbraio
 1974
+7 ottobre
 1993 A
+19 giugno
 1978
-1993 A
+2 novembre 1993 A
+14 ottobre
 1976 A
-1989 A
-1974
+16 novembre 1989 A
+1° novembre 1974
+10 gennaio
 1978
-1976
-2001 A
-1976
-2002 A
+20 dicembre 1976
 
 30 giugno
 31 gennaio
@@ -425,9 +410,8 @@ Entrata in vigore
 12 febbraio
 1° maggio
 24 marzo
-3 agosto
-21 aprile
-12 ottobre
+
+4
 
 1973
 2003
@@ -465,21 +449,28 @@ Entrata in vigore
 1975
 1978
 1977
-2001
-1976
-2002
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+7
 
 0.231.172
 
-Protezione dei produttori di fonogrammi
+Diritti d’autore
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Kazakstan
+Kenya
+Kirghizistan
 Lettonia
+Liberia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -506,20 +497,22 @@ Romania
 Russia
 Saint Lucia
 Santa Sede
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Stati Uniti
 Svezia
 Svizzera
+Togo
 Trinidad e Tobago
 Ucraina
-Ungheria
-Uruguay
-Venezuela
 
+3 maggio
+6 gennaio
+12 luglio
 29 aprile
+16 settembre
 12 luglio
 27 ottobre
 25 novembre
@@ -553,17 +546,19 @@ Venezuela
 26 novembre
 18 gennaio
 24 giugno
+10 marzo
 27 giugno
 18 novembre
-24 febbraio
-6 ottobre
-30 luglio
 
-*
+8
 
 Entrata in vigore
 
+2001 A
+1976
+2002 A
 1997 A
+2005 A
 1999
 1999 A
 1975
@@ -590,20 +585,22 @@ Entrata in vigore
 1994 A
 2001 A
 1977
-2003 S
+2003
 1993 S
 1996 A
 1974
 1973
 1973
 1993
+2003 A
 1988 A
 1999 A
-1975 A
-1982
-1982 A
 
+3 agosto
+21 aprile
+12 ottobre
 23 agosto
+16 dicembre
 12 ottobre
 27 gennaio
 8 marzo
@@ -637,13 +634,15 @@ Entrata in vigore
 10 marzo
 18 aprile
 30 settembre
+10 giugno
 1° ottobre
 18 febbraio
-28 maggio
-18 gennaio
-18 novembre
 
+2001
+1976
+2002
 1997
+2005
 1999
 2000
 1976
@@ -677,32 +676,72 @@ Entrata in vigore
 1974
 1973
 1993
+2003
 1988
 2000
-1975
-1983
-1982
-
-Dichiarazioni vedi qui appresso
-
-7
 
 0.231.172
 
-Diritti d’autore
+Protezione dei produttori di fonogrammi
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Uruguay
+Venezuela
+Vietnam
+
+24 febbraio
+6 ottobre
+30 luglio
+6 aprile
+
+*
+
+Entrata in vigore
+
+1975 A
+1982
+1982 A
+2005 A
+
+28 maggio
+18 gennaio
+18 novembre
+6 luglio
+
+1975
+1983
+1982
+2005
+
+Riserve e dichiarazioni, vedi qui appresso.
 
 Dichiarazioni
+Cina
+Dal 4 marzo 1975 al 30 giugno 1997, la convenzione era applicabile a Hong Kong in
+base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
+1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della
+Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 17 giugno 1997,
+la convenzione è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
 Finlandia
 Conformemente all’articolo 7 paragrafo 4 della Convenzione, la Finlandia ha dichiarato che applicherà il criterio secondo cui essa garantirà ai produttori di fonogrammi
-una protezione stabilita soltanto in funzione del luogo della prima registrazione invece di quello della nazionalità del produttore.
-Cina
-Dal 4 marzo 1975 al 30 giugno 1997, la convenzione era applicabile a Hong Kong
-in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio
-1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 17 giugno 1997, la
-convenzione è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
+una protezione stabilita soltanto in funzione del luogo della prima registrazione
+invece di quello della nazionalità del produttore.
 Italia
 La stessa dichiarazione della Finlandia.
 Paesi Bassi
 La Convenzione si applica al Regno in Europa.
 
-8
+9
+
+0.231.172
+
+10
+
+Diritti d’autore
