@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.)"
 lang: "it"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20040625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20040625-it-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 8 marzo 2005)
+(Stato 28 novembre 2006)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -577,7 +577,7 @@ Protezione delle vittime dei conflitti armati non internazionali – Prot. II
 
 0.518.522
 
-Campo d'applicazione del protocollo il 25 giugno 2004
+Campo di applicazione il 14 settembre 20068
 Stati partecipanti
 
 Ratifica
@@ -589,7 +589,7 @@ Albania
 Algeria
 Antigua e Barbuda
 Arabia Saudita
-Argentina* a
+Argentina* **
 Armenia
 Australia
 Austria*
@@ -613,19 +613,17 @@ Cambogia
 Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
-Hong Kongb
-Macaoc
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
-Croazia
 
 16 luglio
 16 agosto
@@ -655,6 +653,7 @@ Croazia
 16 marzo
 20 novembre
 16 marzo
+5 febbraio
 17 gennaio
 24 aprile
 14 settembre
@@ -665,9 +664,8 @@ Croazia
 21 novembre
 10 novembre
 12 dicembre
-15 gennaio
-15 dicembre
-11 maggio
+
+8
 
 Entrata in vigore
 
@@ -699,6 +697,7 @@ Entrata in vigore
 1984 A
 1990
 1995 A
+1993 S
 1997 A
 1991
 1983 A
@@ -709,9 +708,6 @@ Entrata in vigore
 1985 A
 1983 A
 2002 A
-1982
-1983 A
-1992 S
 
 16 gennaio
 16 febbraio
@@ -741,6 +737,7 @@ Entrata in vigore
 16 settembre
 20 maggio
 16 settembre
+1° gennaio
 17 luglio
 24 ottobre
 14 marzo
@@ -751,9 +748,6 @@ Entrata in vigore
 21 maggio
 10 maggio
 12 giugno
-15 luglio
-15 giugno
-8 ottobre
 
 1994
 1990
@@ -783,6 +777,7 @@ Entrata in vigore
 1984
 1991
 1995
+1993
 1997
 1991
 1984
@@ -793,9 +788,10 @@ Entrata in vigore
 1986
 1984
 2003
-1982
-1984
-1991
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 11
 
 0.518.522
@@ -809,10 +805,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Cuba
+Corea (Sud)
+Costa Rica
 Côte d'Ivoire
+Croazia
+Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -828,6 +828,7 @@ Georgia
 Germania*
 Ghana
 Giamaica
+Giappone
 Gibuti
 Giordania
 Grecia
@@ -848,16 +849,15 @@ Kirghizistan
 Kuwait
 Laos
 Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein*
 
-23 giugno
+15 gennaio
+15 dicembre
 20 settembre
+11 maggio
+23 giugno
 17 giugno
 25 aprile
+26 maggio
 10 aprile
 9 ottobre
 23 novembre
@@ -873,6 +873,7 @@ Liechtenstein*
 14 febbraio
 28 febbraio
 29 luglio
+31 agosto
 8 aprile
 1° maggio
 15 febbraio
@@ -893,20 +894,19 @@ Liechtenstein*
 17 gennaio
 18 novembre
 20 maggio
-24 dicembre
-23 luglio
-30 giugno
-7 giugno
-10 agosto
 
 12
 
 Entrata in vigore
 
-1999 A
+1982
+1983 A
 1989
+1992 S
+1999 A
 1982
 1996 A
+1994 A
 1979
 1992
 1978
@@ -922,6 +922,7 @@ Entrata in vigore
 1991
 1978
 1986 A
+2004 A
 1991 A
 1979
 1993 A
@@ -942,101 +943,84 @@ Entrata in vigore
 1985 A
 1980
 1994 A
-1991 A
-1997 A
-1988 A
-1978 A
-1989
 
-23 dicembre
-20 marzo
-17 dicembre
-25 ottobre
-10 ottobre
-9 aprile
-23 maggio
-9 settembre
-18 luglio
-8 ottobre
-11 giugno
-7 febbraio
-24 agosto
-8 ottobre
-12 luglio
-14 marzo
-14 agosto
-7 dicembre
-29 gennaio
-8 ottobre
-1° novembre
-15 agosto
-23 marzo
-19 aprile
-11 gennaio
-24 gennaio
-21 aprile
-18 luglio
-16 agosto
-19 novembre
-10 ottobre
-7 novembre
-27 agosto
-21 dicembre
-23 agosto
-21 dicembre
-17 luglio
-18 maggio
-20 novembre
-24 giugno
-23 gennaio
-30 dicembre
-7 dicembre
-10 febbraio
-
-1999
-1990
+15 luglio
 1982
-1996
-1979
-1993
-1979
-1983
-1993
-1994
-1987
-1981
+15 giugno
 1984
-1980
-1989
-1994
-1991
-1978
-1987
-1991
-1979
-1993
-1999
-1988
-1985
-1987
-1987
-1988
-1995
-1999
-1987
-2002
-1986
-1991
-1999
-1991
-1985
-1981
-1994
-1992
-1998
-1988
-1978
+20 marzo
 1990
+8 ottobre
+1991
+23 dicembre 1999
+17 dicembre 1982
+25 ottobre
+1996
+26 novembre 1994
+10 ottobre
+1979
+9 aprile
+1993
+23 maggio
+1979
+9 settembre 1983
+18 luglio
+1993
+8 ottobre
+1994
+11 giugno
+1987
+7 febbraio
+1981
+24 agosto
+1984
+8 ottobre
+1980
+12 luglio
+1989
+14 marzo
+1994
+14 agosto
+1991
+7 dicembre 1978
+29 gennaio
+1987
+28 febbraio
+2005
+8 ottobre
+1991
+1° novembre 1979
+15 agosto
+1993
+23 marzo
+1999
+19 aprile
+1988
+11 gennaio
+1985
+24 gennaio
+1987
+21 aprile
+1987
+18 luglio
+1988
+16 agosto
+1995
+19 novembre 1999
+10 ottobre
+1987
+7 novembre 2002
+27 agosto
+1986
+21 dicembre 1991
+23 agosto
+1999
+21 dicembre 1991
+17 luglio
+1985
+18 maggio
+1981
+20 novembre 1994
 
 Protezione delle vittime dei conflitti armati non internazionali – Prot. II
 
@@ -1047,91 +1031,101 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein*
 Lituania
-13 luglio
 Lussemburgo
-29 agosto
 Macedonia
-1° settembre
 Madagascar
-8 maggio
 Malawi
-7 ottobre
 Maldive
-3 settembre
 Mali
-8 febbraio
 Malta*
-17 aprile
 Mauritania
-14 marzo
-Maurizioa
-22 marzo
+Maurizio
 Micronesia
-19 settembre
 Moldova
-24 maggio
 Monaco
-7 gennaio
 Mongolia
-6 dicembre
+Mozambico
 Namibia
-18 ottobre
+Nauru
 Nicaragua
-19 luglio
 Niger
-8 giugno
 Nigeria
-10 ottobre
 Norvegia
-14 dicembre
-Nuova Zelanda*
-8 febbraio
+Nuova Zelandac
 Oman
-29 marzo
-Paesi Bassi*
-26 giugno
+Paesi Bassi
 Antille olandesi
-26 giugno
 Aruba
-26 giugno
 Palau
-25 giugno
 Panama
-18 settembre
 Paraguay
-30 novembre
 Perù
-14 luglio
 Polonia
-23 ottobre
 Portogallo
-27 maggio
+Qatar
 Regno Unito
-28 gennaio
 Akrotiri e Dhekelia
-2 luglio
 Anguilla
-2 luglio
 Bermuda
+
+24 dicembre
+23 luglio
+30 giugno
+7 giugno
+10 agosto
+13 luglio
+29 agosto
+1° settembre
+8 maggio
+7 ottobre
+3 settembre
+8 febbraio
+17 aprile
+14 marzo
+22 marzo
+19 settembre
+24 maggio
+7 gennaio
+6 dicembre
+12 novembre
+18 ottobre
+27 giugno
+19 luglio
+8 giugno
+10 ottobre
+14 dicembre
+8 febbraio
+29 marzo
+26 giugno
+26 giugno
+26 giugno
+25 giugno
+18 settembre
+30 novembre
+14 luglio
+23 ottobre
+27 maggio
+5 gennaio
+28 gennaio
 2 luglio
-Georgia del Sud e Isole Sandwich del Sud
 2 luglio
-Isole Caimane
-2 luglio
-Isole Falkland
-2 luglio
-Isole Turche e Caicos
-2 luglio
-Isole Vergini britanniche
-2 luglio
-Montserrat
 2 luglio
 
 0.518.522
 
 Entrata in vigore
 
+1991 A
+1997 A
+1988 A
+1978 A
+1989
 2000 A
 1989
 1993 S
@@ -1146,7 +1140,9 @@ Entrata in vigore
 1993 A
 2000 A
 1995
+2002 A
 1983 A
+2006 A
 1999
 1979
 1988 A
@@ -1162,11 +1158,17 @@ Entrata in vigore
 1989
 1991
 1992
+2005 A
 1998
 2002
 2002
 2002
 
+24 giugno
+23 gennaio
+30 dicembre
+7 dicembre
+10 febbraio
 13 gennaio
 28 febbraio
 8 settembre
@@ -1181,7 +1183,9 @@ Entrata in vigore
 24 novembre
 7 luglio
 6 giugno
+12 maggio
 18 aprile
+27 dicembre
 19 gennaio
 8 dicembre
 10 aprile
@@ -1197,11 +1201,17 @@ Entrata in vigore
 14 gennaio
 23 aprile
 27 novembre
+5 luglio
 28 luglio
 2 gennaio
 2 gennaio
 2 gennaio
 
+1992
+1998
+1988
+1978
+1990
 2001
 1990
 1991
@@ -1216,7 +1226,9 @@ Entrata in vigore
 1993
 2000
 1996
+2003
 1984
+2006
 2000
 1979
 1989
@@ -1232,28 +1244,8 @@ Entrata in vigore
 1990
 1992
 1992
+2005
 1998
-2003
-2003
-2003
-
-2002
-2002
-2002
-2002
-2002
-2002
-
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-
-2003
-2003
-2003
 2003
 2003
 2003
@@ -1271,20 +1263,31 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Sant'Elena e dipendenze
-(Ascension e Tristan da Cun2 luglio
-ha)
+Georgia del Sud e Isole Sandwich
+del Sud
+2 luglio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+2 luglio
+Isole Caimane
+2 luglio
+Isole Falkland
+2 luglio
+Isole Turche e Caicos
+2 luglio
+Isole Vergini britanniche
+2 luglio
+Montserrat
+2 luglio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+2 luglio
 Terra antartica britannica
 2 luglio
-Territorio britannico dell'Oceano Indiano
+Territorio britannico dell'Oceano
+Indiano
 2 luglio
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 2 luglio
 Rep. Centrafricana
 17 luglio
-Repubblica Ceca
-5 febbraio
-Repubblica Dominicana
-26 maggio
 Romania
 21 giugno
 Ruanda
@@ -1305,11 +1308,13 @@ San Marino
 5 aprile
 Santa Sede
 21 novembre
+São Tomé e Príncipe
+5 luglio
 Seicelle
 8 novembre
 Senegal
 7 maggio
-Serbia e Montenegro
+Serbia
 16 ottobre
 Sierra Leone
 21 ottobre
@@ -1321,6 +1326,8 @@ Spagna
 21 aprile
 Sudafrica
 21 novembre
+Sudan
+13 luglio
 Suriname
 16 dicembre
 Svezia
@@ -1329,51 +1336,58 @@ Svizzera
 17 febbraio
 Swaziland
 2 novembre
-São Tomé e Príncipe
-5 luglio
 Tagikistan
 13 gennaio
 Tanzania
 15 febbraio
+Timor-Leste
+12 aprile
 Togo
 21 giugno
 Tonga
 20 gennaio
-Trinidad e Tobago
-20 luglio
-Tunisia
-9 agosto
-Turkmenistan
-10 aprile
-Ucraina
-25 gennaio
-Uganda
-13 marzo
-Ungheria
-12 aprile
 14
 
 Entrata in vigore
 
 2002
+
+2 gennaio
+
+2003
+
+2002
+2002
+2002
+2002
+2002
+2002
+
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+
+2003
+2003
+2003
+2003
+2003
+2003
+
+2002
 2002
 
 2 gennaio
 2 gennaio
 
 2003
-2003
-
-2002
-
-2 gennaio
-
 2003
 
 2002
 1984 A
-1993 S
-1994 A
 1990
 1984 A
 1989
@@ -1384,6 +1398,7 @@ Entrata in vigore
 1984 A
 1994
 1985
+1996 A
 1984 A
 1985
 2001 S
@@ -1392,26 +1407,19 @@ Entrata in vigore
 1992 S
 1989
 1995 A
+2006 A
 1985 A
 1979
 1982
 1995 A
-1996 A
 1993 S
 1983 A
+2005 A
 1984
 2003 A
-2001 A
-1979
-1992 S
-1990
-1991 A
-1989
 
 2 gennaio
 17 gennaio
-1° gennaio
-26 novembre
 21 dicembre
 19 maggio
 29 marzo
@@ -1422,6 +1430,7 @@ Entrata in vigore
 23 febbraio
 5 ottobre
 21 maggio
+5 gennaio
 8 maggio
 7 novembre
 27 aprile
@@ -1430,26 +1439,19 @@ Entrata in vigore
 25 giugno
 21 ottobre
 21 maggio
+13 gennaio
 16 giugno
 29 febbraio
 17 agosto
 2 maggio
-5 gennaio
 21 dicembre
 15 agosto
+12 ottobre
 21 dicembre
 20 luglio
-20 gennaio
-9 febbraio
-26 dicembre
-25 luglio
-13 settembre
-12 ottobre
 
 2003
 1985
-1993
-1994
 1990
 1985
 1990
@@ -1460,6 +1462,7 @@ Entrata in vigore
 1985
 1994
 1986
+1997
 1985
 1985
 1992
@@ -1468,21 +1471,16 @@ Entrata in vigore
 1991
 1989
 1996
+2007
 1986
 1980
 1982
 1996
-1997
 1991
 1983
+2005
 1984
 2003
-2002
-1980
-1991
-1990
-1991
-1989
 
 Protezione delle vittime dei conflitti armati non internazionali – Prot. II
 
@@ -1493,6 +1491,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Trinidad e Tobago
+Tunisia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
 Uruguay
 Uzbekistan
 Vanuatu
@@ -1501,6 +1505,12 @@ Yemen
 Zambia
 Zimbabwe
 
+20 luglio
+9 agosto
+10 aprile
+25 gennaio
+13 marzo
+12 aprile
 13 dicembre
 8 ottobre
 28 febbraio
@@ -1509,10 +1519,23 @@ Zimbabwe
 4 maggio
 19 ottobre
 
+*
+**
+
+a
+b
+c
+
 0.518.522
 
 Entrata in vigore
 
+2001 A
+1979
+1992 S
+1990
+1991 A
+1989
 1985 A
 1993 A
 1985 A
@@ -1521,6 +1544,12 @@ Entrata in vigore
 1995 A
 1992 A
 
+20 gennaio
+9 febbraio
+26 dicembre
+25 luglio
+13 settembre
+12 ottobre
 13 giugno
 8 aprile
 28 agosto
@@ -1529,6 +1558,12 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+2002
+1980
+1991
+1990
+1991
+1989
 1986
 1994
 1985
@@ -1538,16 +1573,17 @@ Entrata in vigore
 1993
 
 Riserve e dichiarazioni.
-* Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet del Comitato internazionale della Croce Rossa:
-http://www.icrc.org/dih.nsf/WEB?OpenNavigator oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Pubblicazione al fine di menzionare l’obiezione di questo Stato nei confronti d'una
-dichiarazione territoriale di un altro Stato partecipante.
-b In base a una dichiarazione della Repubblica Popolare Cinese del 14 apr. 1999, il Prot. è
+Obbiezioni.
+Le riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU. I testi francese e
+inglese possono essere consultati sul sito Internet del Comitato internazionale della Croce
+Rossa: http://www.icrc.org/dih.nsf/WEB?OpenNavigator oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
+In base ad una dichiarazione della Repubblica Popolare Cinese del 14 apr. 1999, il Prot. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
-c In base a una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot. è
-applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+In base ad una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot.
+è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+Il Prot. non vale per Nioue né per Tokelau.
 
 15
 

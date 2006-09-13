@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II)"
 lang: "de"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20040625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20040625-de-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 8. März 2005)
+(Stand am 28. November 2006)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -113,7 +113,7 @@ Grundlegende Garantien
 auf Achtung ihrer Person, ihrer Ehre, ihrer Überzeugungen und ihrer religiösen Gepflogenheiten. Sie werden unter allen Umständen mit Menschlichkeit und ohne jede
 nachteilige Unterscheidung behandelt. Es ist verboten, den Befehl zu erteilen, niemanden am Leben zu lassen.
 2. Unbeschadet der allgemeinen Gültigkeit der vorstehenden Bestimmungen sind
-und bleiben in bezug auf die in Absatz 1 genannten Personen jederzeit und überall
+und bleiben in Bezug auf die in Absatz 1 genannten Personen jederzeit und überall
 verboten
 a)
 
@@ -165,7 +165,7 @@ Gruppen eingegliedert werden noch darf ihnen die Teilnahme an Feindseligkeiten e
 
 d)
 
-gilt der in diesem Art. für Kinder unter fünfzehn Jahren vorgesehene besondere Schutz auch dann für sie, wenn sie trotz der Bestimmungen des Buchstabens c unmittelbar an Feindseligkeiten teilnehmen und gefangengenommen werden;
+gilt der in diesem Art. für Kinder unter fünfzehn Jahren vorgesehene besondere Schutz auch dann für sie, wenn sie trotz der Bestimmungen des Buchstabens c unmittelbar an Feindseligkeiten teilnehmen und gefangen genommen werden;
 
 e)
 
@@ -184,7 +184,7 @@ Art. 5
 
 Personen, denen die Freiheit entzogen ist
 
-1. Ausser den Bestimmungen des Artikels 4 werden mindestens folgende Bestimmungen in bezug auf Personen befolgt, denen aus Gründen im Zusammenhang mit
+1. Ausser den Bestimmungen des Artikels 4 werden mindestens folgende Bestimmungen in Bezug auf Personen befolgt, denen aus Gründen im Zusammenhang mit
 dem bewaffneten Konflikt die Freiheit entzogen ist, gleichviel ob sie interniert oder
 in Haft gehalten sind:
 a)
@@ -213,7 +213,7 @@ falls sie zur Arbeit herangezogen werden, haben sie Anspruch auf vergleichbare A
 Zivilbevölkerung.
 
 2. Die für die Internierung oder Haft der in Absatz 1 genannten Personen Verantwortlichen befolgen im Rahmen ihrer Möglichkeiten nachstehende Bestimmungen
-in bezug auf diese Personen:
+in Bezug auf diese Personen:
 
 4
 
@@ -423,7 +423,7 @@ Verbot von Zwangsverlegungen
 
 1. Die Verlegung der Zivilbevölkerung darf nicht aus Gründen im Zusammenhang
 mit dem Konflikt angeordnet werden, sofern dies nicht im Hinblick auf die Sicherheit der betreffenden Zivilpersonen oder aus zwingenden militärischen Gründen geboten ist. Muss eine solche Verlegung vorgenommen werden, so sind alle durchführbaren Massnahmen zu treffen, damit die Zivilbevölkerung am Aufnahmeort
-befriedigende Bedingungen in bezug auf Unterbringung, Hygiene, Gesundheit,
+befriedigende Bedingungen in Bezug auf Unterbringung, Hygiene, Gesundheit,
 Sicherheit und Ernährung vorfindet.
 2. Zivilpersonen dürfen nicht gezwungen werden, ihr eigenes Gebiet aus Gründen
 zu verlassen, die mit dem Konflikt im Zusammenhang stehen.
@@ -533,7 +533,7 @@ Registrierung
 1. Nach seinem Inkrafttreten wird dieses Protokoll vom Depositar dem Sekretariat
 der Vereinten Nationen zur Registrierung und Veröffentlichung gemäss Art. 102 der
 Charta der Vereinten Nationen7 übermittelt.
-2. Der Depositar setzt das Sekretariat der Vereinten Nationen auch von allen Ratifikationen und Beitritten in Kenntnis, die er in bezug auf dieses Protokoll erhält.
+2. Der Depositar setzt das Sekretariat der Vereinten Nationen auch von allen Ratifikationen und Beitritten in Kenntnis, die er in Bezug auf dieses Protokoll erhält.
 Art. 28
 
 Authentische Texte
@@ -553,7 +553,7 @@ Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
 
 0.518.522
 
-Geltungsbereich des Zusatzprotokolls am 25. Juni 2004
+Geltungsbereich am 14. September 20068
 Vertragsstaaten
 
 Ratifikation
@@ -565,7 +565,7 @@ Albanien
 Algerien
 Antigua und Barbuda
 Äquatorialguinea
-Argentinien* a
+Argentinien* **
 Armenien
 Äthiopien
 Australien
@@ -587,11 +587,11 @@ Burkina Faso
 Burundi
 Chile
 China
-Hongkongb
-Macauc
+Hongkonga
+Macaub
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica
@@ -599,9 +599,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
-Estland
-Finnland
-Frankreich
 
 9. Oktober
 16. Juli
@@ -642,11 +639,10 @@ Frankreich
 8. April
 10. April
 23. November
-18. Januar
-7. August
-24. Februar
 
-In-Kraft-Treten
+8
+
+Inkrafttreten
 
 1992
 1993 B
@@ -687,9 +683,6 @@ In-Kraft-Treten
 1991 B
 1979
 1978
-1993 B
-1980
-1984 B
 
 9. April
 16. Januar
@@ -730,9 +723,6 @@ In-Kraft-Treten
 8. Oktober
 10. Oktober
 23. Mai
-18. Juli
-7. Februar
-24. August
 
 1993
 1994
@@ -773,9 +763,10 @@ In-Kraft-Treten
 1991
 1979
 1979
-1993
-1981
-1984
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 11
 
 0.518.522
@@ -788,6 +779,9 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Estland
+Finnland
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -804,6 +798,7 @@ Irland*
 Island
 Italien
 Jamaika
+Japan
 Jemen
 Jordanien
 Kambodscha
@@ -811,6 +806,7 @@ Kamerun
 Kanada*
 Kap Verde
 Kasachstan
+Katar
 Kenia
 Kirgisistan
 Kolumbien
@@ -827,12 +823,10 @@ Lettland
 Libanon
 Liberia
 Libyen
-Liechtenstein*
-Litauen
-Luxemburg
-Madagaskar
-Malawi
 
+18. Januar
+7. August
+24. Februar
 8. April
 12. Januar
 14. September
@@ -849,6 +843,7 @@ Malawi
 10. April
 27. Februar
 29. Juli
+31. August
 17. April
 1. Mai
 14. Januar
@@ -856,6 +851,7 @@ Malawi
 20. November
 16. März
 5. Mai
+5. Januar
 23. Februar
 18. September
 14. August
@@ -872,16 +868,14 @@ Malawi
 23. Juli
 30. Juni
 7. Juni
-10. August
-13. Juli
-29. August
-8. Mai
-7. Oktober
 
 12
 
-In-Kraft-Treten
+Inkrafttreten
 
+1993 B
+1980
+1984 B
 1980 B
 1989 B
 1993 B
@@ -898,6 +892,7 @@ In-Kraft-Treten
 1987
 1986
 1986 B
+2004 B
 1990
 1979
 1998 B
@@ -905,6 +900,7 @@ In-Kraft-Treten
 1990
 1995 B
 1992 N
+2005 B
 1999 B
 1992 N
 1995 B
@@ -921,12 +917,10 @@ In-Kraft-Treten
 1997 B
 1988 B
 1978 B
-1989
-2000 B
-1989
-1992
-1991 B
 
+18. Juli
+7. Februar
+24. August
 8. Oktober
 12. Juli
 14. März
@@ -943,6 +937,7 @@ In-Kraft-Treten
 10. Oktober
 27. August
 29. Januar
+28. Februar
 17. Oktober
 1. November
 14. Juli
@@ -950,6 +945,7 @@ In-Kraft-Treten
 20. Mai
 16. September
 21. Dezember
+5. Juli
 23. August
 21. Dezember
 14. Februar
@@ -966,12 +962,10 @@ In-Kraft-Treten
 23. Januar
 30. Dezember
 7. Dezember
-10. Februar
-13. Januar
-28. Februar
-8. November
-7. April
 
+1993
+1981
+1984
 1980
 1989
 1994
@@ -988,6 +982,7 @@ In-Kraft-Treten
 1987
 1986
 1987
+2005
 1990
 1979
 1998
@@ -995,6 +990,7 @@ In-Kraft-Treten
 1991
 1995
 1991
+2005
 1999
 1991
 1996
@@ -1011,15 +1007,8 @@ In-Kraft-Treten
 1998
 1988
 1978
-1990
-2001
-1990
-1992
-1992
 
 Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
-
-0.518.522
 
 Vertragsstaaten
 
@@ -1027,22 +1016,27 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Liechtenstein*
+Litauen
+Luxemburg
+Madagaskar
+Malawi
 Malediven
 Mali
 Malta*
 Mauretanien
-Mauritiusa
+Mauritius
 Mazedonien
 Mikronesien
 Moldau
 Monaco
 Mongolei
+Mosambik
 Namibia
-Neuseeland*
+Nauru
+Neuseelandc
 Nicaragua
-Niederlande*
+Niederlande
 Aruba
 Niederländische Antillen
 Niger
@@ -1066,14 +1060,12 @@ Samoa
 San Marino
 St. Kitts und Nevis
 St. Lucia
-St. Vincent und die
-Grenadinen
-São Tomé und Príncipe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
 
+10. August
+13. Juli
+29. August
+8. Mai
+7. Oktober
 3. September
 8. Februar
 17. April
@@ -1084,7 +1076,9 @@ Senegal
 24. Mai
 7. Januar
 6. Dezember
+12. November
 18. Oktober
+27. Juni
 8. Februar
 19. Juli
 26. Juni
@@ -1112,6 +1106,15 @@ Senegal
 14. Februar
 7. Oktober
 
+0.518.522
+
+Inkrafttreten
+
+1989
+2000 B
+1989
+1992
+1991 B
 1991 B
 1989 B
 1989 B
@@ -1122,7 +1125,9 @@ Senegal
 1993 B
 2000 B
 1995
+2002 B
 1983 B
+2006 B
 1988
 1999
 1987
@@ -1150,6 +1155,11 @@ Senegal
 1986 B
 1982 B
 
+10. Februar
+13. Januar
+28. Februar
+8. November
+7. April
 3. März
 8. August
 17. Oktober
@@ -1160,7 +1170,9 @@ Senegal
 24. November
 7. Juli
 6. Juni
+12. Mai
 18. April
+27. Dezember
 8. August
 19. Januar
 26. Dezember
@@ -1188,6 +1200,11 @@ Senegal
 14. August
 7. April
 
+1990
+2001
+1990
+1992
+1992
 1992
 1989
 1989
@@ -1198,7 +1215,9 @@ Senegal
 1993
 2000
 1996
+2003
 1984
+2006
 1988
 2000
 1987
@@ -1225,39 +1244,56 @@ Senegal
 1994
 1986
 1983
-
-8. April
-5. Juli
-28. November
-31. August
-17. Februar
-7. Mai
-
-1983 B
-1996 B
-2001 B
-1979
-1982
-1985
-
-8. Oktober
-5. Januar
-28. Mai
-29. Februar
-17. August
-7. November
-
-1983
-1997
-2002
-1980
-1982
-1985
 13
 
 0.518.522
 
 Vertragsstaaten
+
+St. Vincent und die
+Grenadinen
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tadschikistan
+Tansania
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisches AntarktisTerritorium
+
+14
 
 Schutz der Kriegsopfer
 
@@ -1265,91 +1301,55 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Serbien und Montenegro
+Inkrafttreten
+
+8. April
+5. Juli
+28. November
+31. August
+17. Februar
+7. Mai
 16. Oktober
-Seychellen
 8. November
-Sierra Leone
 21. Oktober
-Simbabwe
 19. Oktober
-Slowakei
 2. April
-Slowenien
 26. März
-Spanien
 21. April
-Südafrika
 21. November
-Suriname
+13. Juli
 16. Dezember
-Swasiland
 2. November
-Tadschikistan
 13. Januar
-Tansania
 15. Februar
-Togo
-21. Juni
-Tonga
-20. Januar
-Trinidad und Tobago
-20. Juli
-Tschad
-17. Januar
-Tschechische Republik
-5. Februar
-Tunesien
-9. August
-Turkmenistan
-10. April
-Uganda
-13. März
-Ukraine
-25. Januar
-Ungarn
 12. April
-Uruguay
+21. Juni
+20. Januar
+20. Juli
+17. Januar
+5. Februar
+9. August
+10. April
+13. März
+25. Januar
+12. April
 13. Dezember
-Usbekistan
 8. Oktober
-Vanuatu
 28. Februar
-Venezuela
 23. Juli
-Vereinigte Arabische Emirate 9. März
-Vereinigtes Königreich
+9. März
 28. Januar
-Akrotiri und Dhekelia
 2. Juli
-Anguilla
 2. Juli
-Bermudas
 2. Juli
-Britische Jungferninseln
 2. Juli
-Britisches AntarktisTerritorium
-2. Juli
-Britisches Territorium im
-Indischen Ozean
-2. Juli
-Falklandinseln
-2. Juli
-Kaimaninseln
-2. Juli
-Montserrat
-2. Juli
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-2. Juli
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-2. Juli
-Cunha)
-14
 
-In-Kraft-Treten
-
+1983 B
+1996 B
+2001 B
+1979
+1982
+1985
 2001 N
 1984 B
 1986 B
@@ -1358,10 +1358,12 @@ In-Kraft-Treten
 1992 N
 1989
 1995 B
+2006 B
 1985 B
 1995 B
 1993 N
 1983 B
+2005 B
 1984
 2003 B
 2001 B
@@ -1383,6 +1385,12 @@ In-Kraft-Treten
 2002
 2002
 
+8. Oktober
+5. Januar
+28. Mai
+29. Februar
+17. August
+7. November
 27. April
 8. Mai
 21. April
@@ -1391,10 +1399,12 @@ In-Kraft-Treten
 25. Juni
 21. Oktober
 21. Mai
+13. Januar
 16. Juni
 2. Mai
 21. Dezember
 15. August
+12. Oktober
 21. Dezember
 20. Juli
 20. Januar
@@ -1416,6 +1426,12 @@ In-Kraft-Treten
 2. Januar
 2. Januar
 
+1983
+1997
+2002
+1980
+1982
+1985
 1992
 1985
 1987
@@ -1424,10 +1440,12 @@ In-Kraft-Treten
 1991
 1989
 1996
+2007
 1986
 1996
 1991
 1983
+2005
 1984
 2003
 2002
@@ -1449,26 +1467,7 @@ In-Kraft-Treten
 2003
 2003
 
-2002
-
-2. Januar
-
-2003
-
-2002
-2002
-2002
-2002
-
-2. Januar
-2. Januar
-2. Januar
-2. Januar
-
-2003
-2003
-2003
-2003
+2. Juli
 
 2002
 
@@ -1476,39 +1475,75 @@ In-Kraft-Treten
 
 2003
 
-2002
-
-2. Januar
-
-2003
+0.518.522
 
 Schutz der Opfer nicht internationaler bewaffneter Konflikte – Prot. II
 
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Britisches Territorium im
+2. Juli
+Indischen Ozean
+Falklandinseln
+2. Juli
+Kaimaninseln
+2. Juli
+Montserrat
+2. Juli
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+2. Juli
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+2. Juli
 Südgeorgien und Südliche
 Sandwichinseln
+2. Juli
 Turks- und Caicosinseln
-Zentralafrikanische Republik
+2. Juli
+Zentralafrikanische Republik 17. Juli
 Zypern
+18. März
 *
+**
 
 a
 b
 c
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+Inkrafttreten
 
-2. Juli
-2. Juli
-17. Juli
-18. März
+2002
+2002
+2002
+2002
 
-0.518.522
+2. Januar
+2. Januar
+2. Januar
+2. Januar
 
-In-Kraft-Treten
+2003
+2003
+2003
+2003
+
+2002
+
+2. Januar
+
+2003
+
+2002
+
+2. Januar
+
+2003
 
 2002
 2002
@@ -1526,15 +1561,17 @@ In-Kraft-Treten
 1996
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Internationalen Komitees vom
-Roten Kreuz: http:www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Publikation auf Grund einer Einwendung dieses Staates gegen die HoheitsgebietsErklärung einer anderen Vertragspartei.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internet-Seite des Internationalen
+Komitees vom Roten Kreuz: http:www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 Auf Grund einer Erklärung der Volksrepublik China vom 14. April 1999 ist das Protokoll
 seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Protokoll
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
+Das Protokoll gilt nicht für Niue und Tokelau.
 
 15
 
