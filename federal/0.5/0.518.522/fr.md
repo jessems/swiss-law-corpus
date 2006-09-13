@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés non internationaux (Protocole II)"
 lang: "fr"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20040625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20040625-fr-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20060914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 8 mars 2005)
+(Etat le 28 novembre 2006)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -533,7 +533,7 @@ Art. 25
 
 Dénonciation
 
-1. Au cas ou une Haute Partie contractante dénoncerait le présent Protocole, la
+1. Au cas où une Haute Partie contractante dénoncerait le présent Protocole, la
 dénonciation ne produira ses effets que six mois après réception de l’instrument de
 dénonciation. Si toutefois, à l’expiration des six mois, la Partie dénonçante se trouve
 dans la situation visée à l’article premier, la dénonciation ne prendra effet qu’à la fin
@@ -589,7 +589,7 @@ RS 0.120
 Protection des victimes des conflits armés
 non internationaux – Protocole II
 
-Champ d’application du protocole le 25 juin 2004
+Champ d’application le 14 septembre 20067
 Etats parties
 
 Ratification
@@ -603,7 +603,7 @@ Algérie
 Allemagne*
 Antigua-et-Barbuda
 Arabie Saoudite
-Argentine* a
+Argentine* **
 Arménie
 Australie
 Autriche*
@@ -629,14 +629,11 @@ Canada*
 Cap-Vert
 Chili
 Chine
-Hong Kongb
-Macaoc
+Hong Konga
+Macaob
 Chypre
 Colombie
 Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)
 
 21 novembre
 16 juillet
@@ -675,9 +672,8 @@ Corée (Sud)
 18 mars
 14 août
 21 novembre
-10 novembre
-12 décembre
-15 janvier
+
+7
 
 Entrée en vigueur
 
@@ -718,9 +714,6 @@ Entrée en vigueur
 1996 A
 1995 A
 1985 A
-1983 A
-2002 A
-1982
 
 21 mai
 16 janvier
@@ -759,9 +752,6 @@ Entrée en vigueur
 18 septembre
 14 février
 21 mai
-10 mai
-12 juin
-15 juillet
 
 1996
 1994
@@ -800,9 +790,10 @@ Entrée en vigueur
 1996
 1996
 1986
-1984
-2003
-1982
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 11
 
 0.518.522
@@ -816,6 +807,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
@@ -850,17 +844,17 @@ Irlande*
 Islande
 Italie
 Jamaïque
+Japon
 Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
 Koweït
 Laos
-Lesotho
-Lettonie
-Liban
-Libéria
 
+10 novembre
+12 décembre
+15 janvier
 15 décembre
 20 septembre
 11 mai
@@ -895,21 +889,21 @@ Libéria
 10 avril
 27 février
 29 juillet
+31 août
 1er mai
 5 mai
 23 février
 18 septembre
 17 janvier
 18 novembre
-20 mai
-24 décembre
-23 juillet
-30 juin
 
 12
 
 Entrée en vigueur
 
+1983 A
+2002 A
+1982
 1983 A
 1989
 1992 S
@@ -944,17 +938,17 @@ Entrée en vigueur
 1987
 1986
 1986 A
+2004 A
 1979
 1992 S
 1999 A
 1992 S
 1985 A
 1980
-1994 A
-1991 A
-1997 A
-1988 A
 
+10 mai
+12 juin
+15 juillet
 15 juin
 20 mars
 8 octobre
@@ -989,17 +983,17 @@ Entrée en vigueur
 10 octobre
 27 août
 29 janvier
+28 février
 1er novembre
 21 décembre
 23 août
 21 décembre
 17 juillet
 18 mai
-20 novembre
-24 juin
-23 janvier
-30 décembre
 
+1984
+2003
+1982
 1984
 1990
 1991
@@ -1034,16 +1028,13 @@ Entrée en vigueur
 1987
 1986
 1987
+2005
 1979
 1991
 1999
 1991
 1985
 1981
-1994
-1992
-1998
-1988
 
 0.518.522
 
@@ -1057,6 +1048,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lesotho
+Lettonie
+Liban
+Libéria
 Libye
 Liechtenstein*
 Lituanie
@@ -1067,40 +1062,40 @@ Malawi
 Maldives
 Mali
 Malte*
-Mauricea
+Maurice
 Mauritanie
 Micronésie
 Moldova
 Monaco
 Mongolie
+Mozambique
 Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande*
+Nouvelle-Zélande* c
 Oman
 Ouganda
 Ouzbékistan
 Palaos
 Panama
 Paraguay
-Pays-Bas*
+Pays-Bas
 Antilles néerlandaises
 Aruba
 Pérou
 Philippines
 Pologne
 Portugal
+Qatar
 République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni
-Akrotiri et Dhekelia
-Anguilla
-Bermudes
 
+20 mai
+24 décembre
+23 juillet
+30 juin
 7 juin
 10 août
 13 juillet
@@ -1117,7 +1112,9 @@ Bermudes
 24 mai
 7 janvier
 6 décembre
+12 novembre
 18 octobre
+27 juin
 19 juillet
 8 juin
 10 octobre
@@ -1136,17 +1133,15 @@ Bermudes
 11 décembre
 23 octobre
 27 mai
+5 janvier
 17 juillet
-26 mai
-5 février
-21 juin
-28 janvier
-2 juillet
-2 juillet
-2 juillet
 
 Entrée en vigueur
 
+1994 A
+1991 A
+1997 A
+1988 A
 1978 A
 1989
 2000 A
@@ -1163,7 +1158,9 @@ Entrée en vigueur
 1993 A
 2000 A
 1995
+2002 A
 1983 A
+2006 A
 1999
 1979
 1988 A
@@ -1182,15 +1179,13 @@ Entrée en vigueur
 1986 A
 1991
 1992
+2005 A
 1984 A
-1994 A
-1993 S
-1990
-1998
-2002
-2002
-2002
 
+20 novembre
+24 juin
+23 janvier
+30 décembre
 7 décembre
 10 février
 13 janvier
@@ -1207,7 +1202,9 @@ Entrée en vigueur
 24 novembre
 7 juillet
 6 juin
+12 mai
 18 avril
+27 décembre
 19 janvier
 8 décembre
 10 avril
@@ -1226,15 +1223,13 @@ Entrée en vigueur
 11 juin
 23 avril
 27 novembre
+5 juillet
 17 janvier
-26 novembre
-1er janvier
-21 décembre
-28 juillet
-2 janvier
-2 janvier
-2 janvier
 
+1994
+1992
+1998
+1988
 1978
 1990
 2001
@@ -1251,7 +1246,9 @@ Entrée en vigueur
 1993
 2000
 1996
+2003
 1984
+2006
 2000
 1979
 1989
@@ -1270,14 +1267,8 @@ Entrée en vigueur
 1987
 1992
 1992
+2005
 1985
-1994
-1993
-1990
-1998
-2003
-2003
-2003
 13
 
 0.518.522
@@ -1291,9 +1282,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Géorgie du Sud et Iles
-Sandwich du Sud
+République dominicaine
+26 mai
+République tchèque
+5 février
+Roumanie
+21 juin
+Royaume-Uni
+28 janvier
+Akrotiri et Dhekelia
 2 juillet
+Anguilla
+2 juillet
+Bermudes
+2 juillet
+Géorgie du Sud et Iles
+2 juillet
+Sandwich du Sud
 Iles Cayman
 2 juillet
 Iles Falkland
@@ -1308,10 +1313,10 @@ Iles Vierges britanniques
 Montserrat
 2 juillet
 Sainte-Hélène et dépendances (Ascension et Tristan
-2 juillet
 da Cunha)
-Territoire antarctique britannique
 2 juillet
+Territoire antarctique britan2 juillet
+nique
 Territoire britannique de
 l’Océan Indien
 2 juillet
@@ -1336,7 +1341,7 @@ Sao Tomé-et-Principe
 5 juillet
 Sénégal
 7 mai
-Serbie-et-Monténégro
+Serbie
 16 octobre
 Seychelles
 8 novembre
@@ -1346,6 +1351,8 @@ Slovaquie
 2 avril
 Slovénie
 26 mars
+Soudan
+13 juillet
 Suède
 31 août
 Suisse
@@ -1354,25 +1361,33 @@ Suriname
 16 décembre
 Swaziland
 2 novembre
-Tadjikistan
-13 janvier
-Tanzanie
-15 février
-Tchad
-17 janvier
-Togo
-21 juin
-Tonga
-20 janvier
-Trinité-et-Tobago
-20 juillet
-Tunisie
-9 août
-Turkménistan
-10 avril
 14
 
 Entrée en vigueur
+
+1994 A
+1993 S
+1990
+1998
+2002
+2002
+2002
+
+26 novembre
+1er janvier
+21 décembre
+28 juillet
+2 janvier
+2 janvier
+2 janvier
+
+1994
+1993
+1990
+1998
+2003
+2003
+2003
 
 2002
 2002
@@ -1430,18 +1445,11 @@ Entrée en vigueur
 1986 A
 1993 S
 1992 S
+2006 A
 1979
 1982
 1985 A
 1995 A
-1993 S
-1983 A
-1997 A
-1984
-2003 A
-2001 A
-1979
-1992 S
 
 2 janvier
 29 mars
@@ -1460,18 +1468,11 @@ Entrée en vigueur
 21 avril
 1er janvier
 25 juin
+13 janvier
 29 février
 17 août
 16 juin
 2 mai
-21 décembre
-15 août
-17 juillet
-21 décembre
-20 juillet
-20 janvier
-9 février
-26 décembre
 
 2003
 1990
@@ -1490,18 +1491,11 @@ Entrée en vigueur
 1987
 1993
 1991
+2007
 1980
 1982
 1986
 1996
-1991
-1983
-1997
-1984
-2003
-2002
-1980
-1991
 
 0.518.522
 
@@ -1515,6 +1509,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tadjikistan
+Tanzanie
+Tchad
+Timor-Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
 Ukraine
 Uruguay
 Vanuatu
@@ -1523,6 +1526,15 @@ Yémen
 Zambie
 Zimbabwe
 
+13 janvier
+15 février
+17 janvier
+12 avril
+21 juin
+20 janvier
+20 juillet
+9 août
+10 avril
 25 janvier
 13 décembre
 28 février
@@ -1532,14 +1544,25 @@ Zimbabwe
 19 octobre
 
 *
+**
 
 a
+
 b
 
 c
 
 Entrée en vigueur
 
+1993 S
+1983 A
+1997 A
+2005 A
+1984
+2003 A
+2001 A
+1979
+1992 S
 1990
 1985 A
 1985 A
@@ -1548,6 +1571,15 @@ Entrée en vigueur
 1995 A
 1992 A
 
+21 décembre
+15 août
+17 juillet
+12 octobre
+21 décembre
+20 juillet
+20 janvier
+9 février
+26 décembre
 25 juillet
 13 juin
 28 août
@@ -1556,6 +1588,15 @@ Entrée en vigueur
 4 novembre
 19 avril
 
+1991
+1983
+1997
+2005
+1984
+2003
+2002
+1980
+1991
 1990
 1986
 1985
@@ -1565,19 +1606,19 @@ Entrée en vigueur
 1993
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet du Comité international
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet du Comité international
 de la Croix Rouge: http://www.icrc.org/dih.nsf/WEB OpenNavigator
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Publication afin de mentionner l’objection de cet Etat à l’encontre d’une déclaration
-territoriale d’un autre Etat partie.
-En vertu d’une déclaration de la République populaire de Chine du 14 avril 1999, le prot.
-est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du
-1er juillet 1997.
+En vertu d’une déclaration de la République populaire de Chine du 14 avril 1999, le
+protocole est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir
+du 1er juillet 1997.
 En vertu d’une déclaration de la République populaire de Chine du 31 mai 1999,
-le prot. est applicable à la Région administrative spéciale (RAS) de Macao à partir du
+le protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir du
 20 déc. 1999.
+Le protocole ne s'applique pas à Nioué et Tokélaou.
 
 15
 
