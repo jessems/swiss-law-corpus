@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-it-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 28 febbraio 2006)
+(Stato 14 novembre 2006)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -1368,7 +1368,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d'applicazione il 22 novembre 2005
+Campo d’applicazione il 14 novembre 20064
 Stati partecipanti
 
 Ratifica
@@ -1401,6 +1401,7 @@ Cipro
 Colombia
 Comunità europea
 (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Croazia
@@ -1413,8 +1414,6 @@ El Salvador
 Eritrea
 Estonia
 Etiopia
-Figi
-Finlandia
 
 8 febbraio
 5 agosto
@@ -1524,6 +1523,7 @@ Finlandia
 2003
 2003
 
+13 luglio
 23 marzo
 29 luglio
 29 agosto
@@ -1536,9 +1536,8 @@ Finlandia
 10 marzo
 24 marzo
 9 ottobre
-5 giugno
-9 luglio
 
+2006
 2005 A
 2003
 2002
@@ -1551,9 +1550,8 @@ Finlandia
 2005 A
 2004
 2003
-2001
-2004
 
+11 ottobre
 21 giugno
 27 ottobre
 11 settembre
@@ -1566,9 +1564,8 @@ Finlandia
 8 giugno
 22 giugno
 7 gennaio
-11 settembre
-7 ottobre
 
+2006
 2005
 2003
 2003
@@ -1581,12 +1578,15 @@ Finlandia
 2005
 2004
 2004
-2003
-2004
+
+4
 
 26
 
 Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.451.431
 
@@ -1597,6 +1597,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Figi
+Finlandia
 Francia
 Gambia
 Germania
@@ -1641,6 +1643,8 @@ Niger
 Nigeria
 Niue
 
+5 giugno
+9 luglio
 7 aprile
 9 giugno
 20 novembre
@@ -1687,6 +1691,8 @@ Niue
 
 Entrata in vigore
 
+2001
+2004
 2003
 2004
 2003
@@ -1731,6 +1737,8 @@ Entrata in vigore
 2003
 2002 A
 
+11 settembre
+7 ottobre
 11 settembre
 7 settembre
 18 febbraio
@@ -1777,6 +1785,8 @@ Entrata in vigore
 
 2003
 2004
+2003
+2004
 2004
 2003
 2004
@@ -1818,7 +1828,6 @@ Entrata in vigore
 2004
 2003
 2003
-
 27
 
 0.451.431
@@ -1843,6 +1852,7 @@ Polonia
 Portogallo
 Regno Unito
 Repubblica Ceca
+Repubblica Dominicana
 Romania
 Ruanda
 Saint Kitts e Nevis
@@ -1852,6 +1862,7 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
+Serbia
 Siria*
 Slovacchia
 Slovenia
@@ -1861,6 +1872,7 @@ Sudafrica
 Sudan
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Thailandia
@@ -1872,7 +1884,6 @@ Turchia
 Ucraina
 Uganda
 Ungheria
-Venezuela
 
 10 maggio
 24 febbraio
@@ -1887,6 +1898,7 @@ Venezuela
 30 settembre
 19 novembre
 8 ottobre
+20 giugno
 30 giugno
 22 luglio
 23 maggio
@@ -1896,6 +1908,7 @@ Venezuela
 30 maggio
 13 maggio
 8 ottobre
+8 febbraio
 1° aprile
 24 novembre
 20 novembre
@@ -1905,6 +1918,7 @@ Venezuela
 13 giugno
 8 agosto
 26 marzo
+13 gennaio
 12 febbraio
 24 aprile
 10 novembre
@@ -1916,7 +1930,6 @@ Venezuela
 6 dicembre
 30 novembre
 13 gennaio
-13 maggio
 
 28
 
@@ -1935,6 +1948,7 @@ Entrata in vigore
 2004
 2003
 2001
+2006 A
 2003
 2004
 2001 A
@@ -1944,6 +1958,7 @@ Entrata in vigore
 2002
 2004
 2003
+2006 A
 2004 A
 2003
 2002
@@ -1953,6 +1968,7 @@ Entrata in vigore
 2005 A
 2002
 2002
+2006 A
 2004 A
 2003 A
 2005 A
@@ -1964,7 +1980,6 @@ Entrata in vigore
 2002 A
 2001
 2004
-2002
 
 11 settembre
 25 maggio
@@ -1979,6 +1994,7 @@ Entrata in vigore
 29 dicembre
 17 febbraio
 11 settembre
+18 settembre
 28 settembre
 20 ottobre
 11 settembre
@@ -1988,6 +2004,7 @@ Entrata in vigore
 11 settembre
 11 agosto
 6 gennaio
+9 maggio
 30 giugno
 22 febbraio
 11 settembre
@@ -1997,6 +2014,7 @@ Entrata in vigore
 11 settembre
 11 settembre
 11 settembre
+13 aprile
 12 maggio
 11 settembre
 8 febbraio
@@ -2008,7 +2026,6 @@ Entrata in vigore
 11 settembre
 11 settembre
 12 aprile
-11 settembre
 
 2003
 2005
@@ -2023,6 +2040,7 @@ Entrata in vigore
 2004
 2004
 2003
+2006
 2003
 2004
 2003
@@ -2032,6 +2050,7 @@ Entrata in vigore
 2003
 2004
 2004
+2006
 2004
 2004
 2003
@@ -2041,6 +2060,7 @@ Entrata in vigore
 2005
 2003
 2003
+2006
 2004
 2003
 2006
@@ -2052,7 +2072,6 @@ Entrata in vigore
 2003
 2003
 2004
-2003
 
 0.451.431
 
@@ -2063,25 +2082,35 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Venezuela
 Vietnam
+Yemen
 Zambia
 Zimbabwe
 
+13 maggio
 21 gennaio
+1° dicembre
 27 aprile
 25 febbraio
 
 Entrata in vigore
 
+2002
 2004 A
+2005 A
 2004 A
 2005
 
+11 settembre
 20 aprile
+1° marzo
 25 luglio
 26 maggio
 
+2003
 2004
+2006
 2004
 2005
 
@@ -2090,10 +2119,10 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e ingl
 essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Il Prot. non s'applica a Macao e Hong Kong, Regioni amministrativi speciali della
+a Il Prot. non s’applica a Macao e Hong Kong, Regioni amministrative speciali della
 Repubblica popolare di Cina.
 b Il Prot. non si applica alle Isole Feroe e alla Groenlandia.
-c Il Prot. non s'applica a Tokelau.
+c Il Prot. non s’applica a Tokelau.
 
 29
 

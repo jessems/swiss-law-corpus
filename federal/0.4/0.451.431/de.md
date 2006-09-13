@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protokoll von Cartagena vom 29. Januar 2000 über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt (mit Anlagen)"
 lang: "de"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-de-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 26. März 2003
 In Kraft getreten für die Schweiz am 11. September 2003
 
-(Stand am 28. Februar 2006)
+(Stand am 14. November 2006)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Übereinkommens vom 5. Juni 19923 über die biologische
@@ -94,16 +94,13 @@ Völkerrecht festgelegtes Küstenmeer, die souveränen Rechte und die Hoheitsbef
 Völkerrecht vorgesehenen und in einschlägigen internationalen Übereinkünften
 niedergelegten Rechte und Freiheiten der Schiff- und der Luftfahrt durch Schiffe
 und durch Luftfahrzeuge aller Staaten.
-4. Dieses Protokoll ist nicht so auszulegen, als beschränke es das Recht einer Vertragspartei, Massnahmen zu ergreifen, welche die Erhaltung und nachhaltige
-Nutzung der biologischen Vielfalt stärker als in diesem Protokoll vorgeschrieben
-schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses
-2
+4. Dieses Protokoll ist nicht so auszulegen, als beschränke es das Recht einer Vertragspartei, Massnahmen zu ergreifen, welche die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt stärker als in diesem Protokoll vorgeschrieben schützen, sofern solche Massnahmen mit dem Ziel und den Bestimmungen dieses Proto2
 
 Biologische Sicherheit - Prot.
 
 0.451.431
 
-Protokolls vereinbar sind und im Einklang mit den anderen völkerrechtlichen Verpflichtungen dieser Vertragspartei stehen.
+kolls vereinbar sind und im Einklang mit den anderen völkerrechtlichen Verpflichtungen dieser Vertragspartei stehen.
 5. Die Vertragsparteien werden ermutigt, gegebenenfalls verfügbare Fachkenntnisse, Mittel und Arbeiten internationaler Fachgremien auf dem Gebiet der Risiken
 für die menschliche Gesundheit zu berücksichtigen.
 Art. 3
@@ -117,8 +114,8 @@ bedeutet «Konferenz der Vertragsparteien» die Konferenz der Vertragsparteien d
 
 b)
 
-bedeutet «Anwendung in geschlossenen Systemen» jede in einer Einrichtung, Anlage oder anderen Baulichkeit vorgenommene Handlung, an der
-lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der äusseren Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
+bedeutet «Anwendung in geschlossenen Systemen» jede in einer Einrichtung, Anlage oder anderen Baulichkeit vorgenommene Handlung, an der lebende veränderte Organismen beteiligt sind, die durch besondere Massnahmen überwacht werden, die den Kontakt dieser Organismen mit der äusseren
+Umwelt und ihre Auswirkungen auf sie wirksam begrenzen;
 
 c)
 
@@ -127,9 +124,7 @@ dem Gebiet einer Vertragspartei in dasjenige einer anderen Vertragspartei;
 
 d)
 
-bedeutet «Exporteur» jede juristische oder natürliche Person unter der
-Hoheitsgewalt der ausführenden Vertragspartei, welche die Ausfuhr eines
-lebenden veränderten Organismus veranlasst;
+bedeutet «Exporteur» jede juristische oder natürliche Person unter der Hoheitsgewalt der ausführenden Vertragspartei, welche die Ausfuhr eines lebenden veränderten Organismus veranlasst;
 
 e)
 
@@ -138,9 +133,7 @@ das Gebiet einer Vertragspartei aus demjenigen einer anderen Vertragspartei;
 
 f)
 
-bedeutet «Importeur» jede juristische oder natürliche Person unter der
-Hoheitsgewalt der einführenden Vertragspartei, welche die Einfuhr eines
-lebenden veränderten Organismus veranlasst;
+bedeutet «Importeur» jede juristische oder natürliche Person unter der Hoheitsgewalt der einführenden Vertragspartei, welche die Einfuhr eines lebenden veränderten Organismus veranlasst;
 
 g)
 
@@ -159,9 +152,8 @@ bedeutet «moderne Biotechnologie» die Anwendung
 a. von In-vitro-Nukleinsäure-Techniken, einschliesslich rekombinanter
 Desoxyribonukleinsäure (DNS) und der Direkteinspritzung von Nukleinsäure in Zellen oder Organellen, oder
 b. der Verschmelzung von Zellen über die taxonomische Familie hinaus,
-wodurch natürliche physiologische Grenzen für die Vermehrung oder
-Rekombination überschritten werden, sofern dies keine Techniken sind, die
-bei der herkömmlichen Zucht und Auswahl eingesetzt werden;
+wodurch natürliche physiologische Grenzen für die Vermehrung oder Rekombination überschritten werden, sofern dies keine Techniken sind, die bei
+der herkömmlichen Zucht und Auswahl eingesetzt werden;
 
 3
 
@@ -178,8 +170,8 @@ Verfahren ordnungsgemäss ermächtigt ist, dieses zu unterzeichnen, zu ratifizie
 
 k)
 
-bedeutet «grenzüberschreitende Verbringung» die Verbringung eines lebenden veränderten Organismus aus dem Gebiet einer Vertragspartei in dasjenige einer anderen Vertragspartei; für die Zwecke der Artikel 17 und 24
-umfasst die grenzüberschreitende Verbringung auch die Verbringung zwischen Vertragsparteien und Nichtvertragsparteien.
+bedeutet «grenzüberschreitende Verbringung» die Verbringung eines lebenden veränderten Organismus aus dem Gebiet einer Vertragspartei in dasjenige einer anderen Vertragspartei; für die Zwecke der Artikel 17 und 24 umfasst die grenzüberschreitende Verbringung auch die Verbringung zwischen
+Vertragsparteien und Nichtvertragsparteien.
 
 Art. 4
 
@@ -234,8 +226,7 @@ veränderter Organismen, die zur unmittelbaren Verwendung als Lebens- oder Futte
 4. Das Verfahren der vorherigen Zustimmung in Kenntnis der Sachlage findet keine
 Anwendung auf die absichtliche grenzüberschreitende Verbringung lebender veränderter Organismen, die nach einer Entscheidung der Konferenz der Vertragsparteien,
 die als Tagung der Vertragsparteien dieses Protokolls dient, wahrscheinlich keine
-nachteiligen Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben, wobei auch Risiken für die menschliche Gesundheit zu
-berücksichtigen sind.
+nachteiligen Auswirkungen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt haben, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind.
 Art. 8
 
 Anmeldung
@@ -305,10 +296,7 @@ Verbot der Einfuhr;
 
 c)
 
-Anforderung zusätzlicher einschlägiger Angaben im Einklang mit ihrem
-innerstaatlichen Recht oder Anlage I; bei der Berechnung des Zeitraums,
-innerhalb dessen die einführende Vertragspartei antworten muss, wird die
-Anzahl der Tage, die sie auf zusätzliche einschlägige Angaben warten muss,
+Anforderung zusätzlicher einschlägiger Angaben im Einklang mit ihrem innerstaatlichen Recht oder Anlage I; bei der Berechnung des Zeitraums, innerhalb dessen die einführende Vertragspartei antworten muss, wird die Anzahl der Tage, die sie auf zusätzliche einschlägige Angaben warten muss,
 nicht berücksichtigt, oder
 
 d)
@@ -336,9 +324,7 @@ Biologische Sicherheit - Prot.
 
 des Absatzes 3 zu treffen, um derartige mögliche nachteilige Auswirkungen zu verhindern oder auf ein Mindestmass zu beschränken.
 7. Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses
-Protokolls dient, beschliesst auf ihrer ersten Tagung geeignete Verfahren und
-Mechanismen, um die Entscheidungsfindung einführender Vertragsparteien zu
-erleichtern.
+Protokolls dient, beschliesst auf ihrer ersten Tagung geeignete Verfahren und Mechanismen, um die Entscheidungsfindung einführender Vertragsparteien zu erleichtern.
 Art. 11
 
 Verfahren bei lebenden veränderten Organismen, die zur
@@ -481,9 +467,9 @@ Risikobeurteilung
 
 1. Risikobeurteilungen nach diesem Protokoll sind streng wissenschaftlich, im
 Einklang mit Anlage III und unter Berücksichtigung anerkannter Risikobeurteilungsverfahren durchzuführen. Solche Risikobeurteilungen sind mindestens auf die
-nach Artikel 8 gemachten Angaben und andere verfügbare wissenschaftliche
-Erkenntnisse zu stützen, um die möglichen nachteiligen Auswirkungen lebender
-veränderter Organismen auf die Erhaltung und nachhaltige Nutzung der biologischen Vielfalt, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind, festzustellen und zu beurteilen.
+nach Artikel 8 gemachten Angaben und andere verfügbare wissenschaftliche Erkenntnisse zu stützen, um die möglichen nachteiligen Auswirkungen lebender veränderter Organismen auf die Erhaltung und nachhaltige Nutzung der biologischen
+Vielfalt, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen
+sind, festzustellen und zu beurteilen.
 2. Die einführende Vertragspartei stellt sicher, dass für Entscheidungen nach Artikel 10 Risikobeurteilungen durchgeführt werden. Sie kann den Exporteur verpflichten, die Risikobeurteilung durchzuführen.
 3. Die Kosten der Risikobeurteilung sind vom Anmelder zu tragen, wenn die einführende Vertragspartei dies verlangt.
 Art. 16
@@ -543,9 +529,8 @@ verfügbare einschlägige Angaben über die geschätzten Mengen und wesentlichen
 
 b)
 
-Angaben über die Umstände und das ungefähre Datum der Freisetzung
-sowie über die Verwendung des lebenden veränderten Organismus im
-Gebiet der Ursprungsvertragspartei;
+Angaben über die Umstände und das ungefähre Datum der Freisetzung sowie über die Verwendung des lebenden veränderten Organismus im Gebiet
+der Ursprungsvertragspartei;
 
 c)
 
@@ -578,9 +563,7 @@ Natur- und Heimatschutz
 Handhabung, Transport, Verpackung und Identifizierung
 
 1. Um nachteilige Auswirkungen auf die Erhaltung und nachhaltige Nutzung der
-biologischen Vielfalt zu vermeiden, wobei auch Risiken für die menschliche
-Gesundheit zu berücksichtigen sind, erlässt jede Vertragspartei die erforderlichen
-Vorschriften, damit lebende veränderte Organismen bei der absichtlichen grenzüberschreitenden Verbringung innerhalb des Geltungsbereichs dieses Protokolls unter
+biologischen Vielfalt zu vermeiden, wobei auch Risiken für die menschliche Gesundheit zu berücksichtigen sind, erlässt jede Vertragspartei die erforderlichen Vorschriften, damit lebende veränderte Organismen bei der absichtlichen grenzüberschreitenden Verbringung innerhalb des Geltungsbereichs dieses Protokolls unter
 Berücksichtigung einschlägiger internationaler Regeln und Normen auf sichere
 Weise gehandhabt, verpackt und transportiert werden.
 2. Jede Vertragspartei sorgt dafür, dass die Begleitunterlagen folgende Angaben
@@ -614,9 +597,8 @@ Protokolls muss aus den Unterlagen deutlich hervorgehen, dass es sich um
 lebende veränderte Organismen handelt; weiter sind darin die Identität und
 wichtige Merkmale und/oder Eigenschaften, die Erfordernisse für die sichere
 Handhabung, Lagerung, Beförderung und Verwendung, die Kontaktstelle
-für weitere Informationen sowie gegebenenfalls Name und Adresse des
-Importeurs und des Exporteurs zu nennen; ferner ist eine Erklärung beizufügen, der zufolge die Verbringung im Einklang mit den für den Exporteur
-geltenden Vorschriften dieses Protokolls steht.
+für weitere Informationen sowie gegebenenfalls Name und Adresse des Importeurs und des Exporteurs zu nennen; ferner ist eine Erklärung beizufügen,
+der zufolge die Verbringung im Einklang mit den für den Exporteur geltenden Vorschriften dieses Protokolls steht.
 
 3. Die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses
 Protokolls dient, prüft in Abstimmung mit anderen einschlägigen internationalen
@@ -693,9 +675,8 @@ alle bilateralen, regionalen und multilateralen Übereinkünfte und Abmachungen;
 
 c)
 
-Zusammenfassungen ihrer Risikobeurteilungen oder ihrer unter Umweltgesichtspunkten vorgenommenen Überprüfungen lebender veränderter
-Organismen, die im Rahmen ihres Regelungsverfahrens vorgenommen und
-im Einklang mit Artikel 15 durchgeführt wurden; dabei sind gegebenenfalls
+Zusammenfassungen ihrer Risikobeurteilungen oder ihrer unter Umweltgesichtspunkten vorgenommenen Überprüfungen lebender veränderter Organismen, die im Rahmen ihres Regelungsverfahrens vorgenommen und im
+Einklang mit Artikel 15 durchgeführt wurden; dabei sind gegebenenfalls
 wichtige Angaben über Verarbeitungserzeugnisse zu machen, die aus lebenden veränderten Organismen hergestellt wurden und nachweisbare neuartige
 Kombinationen vermehrungsfähigen genetischen Materials enthalten, die
 durch die Nutzung der modernen Biotechnologie erzielt wurden;
@@ -711,10 +692,8 @@ die von ihr nach Artikel 33 übermittelten Berichte einschliesslich derjenigen
 über die Durchführung des Verfahrens der vorherigen Zustimmung in
 Kenntnis der Sachlage.
 
-4. Die näheren Einzelheiten der Arbeit der Informationsstelle für biologische
-Sicherheit einschliesslich ihrer Tätigkeitsberichte werden von der Konferenz der
-Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, auf
-ihrer ersten Tagung erörtert und beschlossen und danach fortlaufend überprüft.
+4. Die näheren Einzelheiten der Arbeit der Informationsstelle für biologische Sicherheit einschliesslich ihrer Tätigkeitsberichte werden von der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, auf ihrer
+ersten Tagung erörtert und beschlossen und danach fortlaufend überprüft.
 Art. 21
 
 Vertrauliche Informationen
@@ -920,8 +899,7 @@ gibt Empfehlungen in allen Fragen ab, die für die Durchführung dieses Protokol
 
 b)
 
-setzt die zur Durchführung dieses Protokolls für notwendig erachteten
-Nebenorgane ein;
+setzt die zur Durchführung dieses Protokolls für notwendig erachteten Nebenorgane ein;
 
 Biologische Sicherheit - Prot.
 
@@ -945,11 +923,9 @@ Durchführung dieses Protokolls für notwendig erachtet werden, und
 
 f)
 
-nimmt sonstige Aufgaben wahr, die zur Durchführung dieses Protokolls
-erforderlich sein können.
+nimmt sonstige Aufgaben wahr, die zur Durchführung dieses Protokolls erforderlich sein können.
 
-5. Die Geschäftsordnung der Konferenz der Vertragsparteien und die Finanzordnung des Übereinkommens finden im Rahmen dieses Protokolls entsprechend
-Anwendung, sofern die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, nicht durch Konsens etwas anderes beschliesst.
+5. Die Geschäftsordnung der Konferenz der Vertragsparteien und die Finanzordnung des Übereinkommens finden im Rahmen dieses Protokolls entsprechend Anwendung, sofern die Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, nicht durch Konsens etwas anderes beschliesst.
 6. Die erste Tagung der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, wird vom Sekretariat zusammen mit der ersten
 nach dem Inkrafttreten dieses Protokolls anberaumten Tagung der Konferenz der
 Vertragsparteien einberufen. Nachfolgende ordentliche Tagungen der Konferenz der
@@ -963,13 +939,12 @@ notwendig erachtet oder eine Vertragspartei dies schriftlich beantragt, sofern d
 Antrag innerhalb von sechs Monaten nach seiner Übermittlung an die Vertragsparteien durch das Sekretariat von mindestens einem Drittel der Vertragsparteien unterstützt wird.
 8. Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atomenergie-Organisation sowie alle Mitgliedstaaten einer dieser Organisationen oder
 Beobachter bei diesen, die nicht Vertragsparteien des Übereinkommens sind, können
-als Beobachter auf den Tagungen der Konferenz der Vertragsparteien, die als
-Tagung der Vertragsparteien dieses Protokolls dient, vertreten sein. Jede andere
-Stelle, ob national oder international, ob staatlich oder nichtstaatlich, die in Fragen,
-die von diesem Protokoll erfasst werden, fachlich befähigt ist und dem Sekretariat
-ihren Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien,
-die als Tagung der Vertragsparteien dieses Protokolls dient, als Beobachter vertreten
-zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden
+als Beobachter auf den Tagungen der Konferenz der Vertragsparteien, die als Tagung der Vertragsparteien dieses Protokolls dient, vertreten sein. Jede andere Stelle,
+ob national oder international, ob staatlich oder nichtstaatlich, die in Fragen, die von
+diesem Protokoll erfasst werden, fachlich befähigt ist und dem Sekretariat ihren
+Wunsch mitgeteilt hat, auf einer Tagung der Konferenz der Vertragsparteien, die als
+Tagung der Vertragsparteien dieses Protokolls dient, als Beobachter vertreten zu
+sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden
 Vertragsparteien widerspricht. Sofern dieser Artikel nichts anderes vorsieht, unterliegen die Zulassung und Teilnahme von Beobachtern der in Absatz 5 genannten
 Geschäftsordnung.
 
@@ -1134,8 +1109,7 @@ des Erwerbs sowie Merkmale des Spenderorganismus oder der Spenderorganismen in B
 
 h)
 
-Beschreibung der Nukleinsäure oder der eingeführten Veränderung, der
-angewandten Technik und der daraus resultierenden Merkmale des lebenden
+Beschreibung der Nukleinsäure oder der eingeführten Veränderung, der angewandten Technik und der daraus resultierenden Merkmale des lebenden
 veränderten Organismus;
 
 i)
@@ -1300,9 +1274,7 @@ zu diesen nachteiligen Auswirkungen kommt, und der Konsequenzen in diesem Fall;
 
 e)
 
-Empfehlung im Hinblick darauf, ob diese Risiken annehmbar oder
-beherrschbar sind, erforderlichenfalls mit Angabe von Strategien zur
-Bewältigung dieser Risiken, und,
+Empfehlung im Hinblick darauf, ob diese Risiken annehmbar oder beherrschbar sind, erforderlichenfalls mit Angabe von Strategien zur Bewältigung dieser Risiken, und,
 
 f)
 
@@ -1321,8 +1293,8 @@ die Organismen fortbestehen oder sich vermehren können;
 
 b)
 
-Spenderorganismus oder Spenderorganismen: Taxonomischer Status,
-gebräuchliche Bezeichnung, Herkunft und einschlägige biologische Merkmale der Spenderorganismen;
+Spenderorganismus oder Spenderorganismen: Taxonomischer Status, gebräuchliche Bezeichnung, Herkunft und einschlägige biologische Merkmale
+der Spenderorganismen;
 
 c)
 
@@ -1361,14 +1333,13 @@ neuen oder geänderten Verwendung, und
 h)
 
 aufnehmende Umwelt: Angaben über die Örtlichkeit und die geografischen,
-klimatischen und ökologischen Merkmale, einschliesslich einschlägiger
-Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtlichen aufnehmenden Umwelt.
+klimatischen und ökologischen Merkmale, einschliesslich einschlägiger Angaben über die biologische Vielfalt und die Ursprungszentren der voraussichtlichen aufnehmenden Umwelt.
 
 0.451.431
 
 Biologische Sicherheit - Prot.
 
-Geltungsbereich am 22. November 2005
+Geltungsbereich am 14. September 20064
 Vertragsstaaten
 
 Ratifikation
@@ -1400,6 +1371,7 @@ Chinaa
 Dänemarkb
 Deutschland
 Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -1415,9 +1387,6 @@ Ghana
 Grenada
 Griechenland
 Guatemala
-Indien
-Indonesien
-Iran
 
 23. Dezember 2003
 8. Februar
@@ -1462,6 +1431,8 @@ Iran
 20. November 2003
 13. Juli
 2004 B
+20. Juni
+2006 B
 8. April
 2002 B
 30. Januar
@@ -1509,6 +1480,7 @@ Iran
 2004
 11. Oktober
 2004
+18. September 2006
 11. September 2003
 11. September 2003
 25. Dezember 2003
@@ -1518,27 +1490,14 @@ Iran
 2004
 
 27. August
-2002
 5. Juni
-2001
 9. Juli
-2004
 7. April
-2003
 9. Juni
-2004
 30. Mai
-2003 B
 5. Februar
-2004
 21. Mai
-2004
 28. Oktober
-2004 B
-17. Januar
-2003
-3. Dezember 2004
-20. November 2003
 
 11. September 2003
 11. September 2003
@@ -1553,11 +1512,21 @@ Iran
 2004
 26. Januar
 2005
-11. September 2003
-3. März
-2005
-18. Februar
+
+4
+
+2002
+2001
 2004
+2003
+2004
+2003 B
+2004
+2004
+2004 B
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 29
 
@@ -1572,9 +1541,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Indien
+Indonesien
+Iran
 Irland
 Italien
 Japan
+Jemen
 Jordanien
 Kambodscha
 Kamerun
@@ -1583,6 +1556,7 @@ Kenia
 Kirgisistan
 Kiribati
 Kolumbien
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Kroatien
@@ -1612,15 +1586,16 @@ Neuseelandc
 Nicaragua
 Niederlande
 Niger
-Nigeria
-Niue
-Norwegen
-Oman
 
+17. Januar
+2003
+3. Dezember 2004
+20. November 2003
 14. November 2003
 24. März
 2004
 21. November 2003 B
+1. Dezember 2005 B
 11. November 2003
 17. September 2003 B
 20. Februar
@@ -1634,6 +1609,8 @@ Oman
 2004
 20. Mai
 2003
+13. Juli
+2006
 23. März
 2005 B
 29. Juli
@@ -1684,21 +1661,20 @@ Oman
 8. Januar
 2002
 30. September 2004
-15. Juli
-2003
-8. Juli
-2002 B
-10. Mai
-2001
-11. April
-2003 B
 
+11. September 2003
+3. März
+2005
+18. Februar
+2004
 12. Februar
 2004
 22. Juni
 2004
 19. Februar
 2004
+1. März
+2006
 9. Februar
 2004
 16. Dezember 2003
@@ -1711,6 +1687,8 @@ Oman
 19. Juli
 2004
 11. September 2003
+11. Oktober
+2006
 21. Juni
 2005
 27. Oktober
@@ -1749,11 +1727,6 @@ Oman
 11. September 2003
 11. September 2003
 29. Dezember 2004
-13. Oktober
-2003
-11. September 2003
-11. September 2003
-11. September 2003
 
 30
 
@@ -1768,6 +1741,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nigeria
+Niue
+Norwegen
+Oman
 Österreich
 Palau
 Panama
@@ -1787,6 +1764,7 @@ Samoa
 Schweden
 Schweiz
 Senegal
+Serbien
 Seychellen
 Simbabwe
 Slowakei
@@ -1795,6 +1773,7 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
+Swasiland
 Syrien*
 Tadschikistan
 Tansania
@@ -1807,10 +1786,15 @@ Tunesien
 Türkei
 Uganda
 Ukraine
-Ungarn
-Venezuela
-Vereinigtes Königreich
 
+15. Juli
+2003
+8. Juli
+2002 B
+10. Mai
+2001
+11. April
+2003 B
 27. August
 2002
 13. Juni
@@ -1847,6 +1831,8 @@ Vereinigtes Königreich
 2002
 8. Oktober
 2003
+8. Februar
+2006 B
 13. Mai
 2004
 25. Februar
@@ -1861,6 +1847,8 @@ Vereinigtes Königreich
 2003 B
 13. Juni
 2005 B
+13. Januar
+2006 B
 1. April
 2004 B
 12. Februar
@@ -1881,12 +1869,12 @@ Vereinigtes Königreich
 2003
 30. November 2001
 6. Dezember 2002 B
-13. Januar
-2004
-13. Mai
-2002
-19. November 2003
 
+13. Oktober
+2003
+11. September 2003
+11. September 2003
+11. September 2003
 11. September 2003
 11. September 2003
 11. September 2003
@@ -1914,6 +1902,8 @@ Vereinigtes Königreich
 11. September 2003
 6. Januar
 2004
+9. Mai
+2006
 11. August
 2004
 26. Mai
@@ -1926,6 +1916,8 @@ Vereinigtes Königreich
 2004
 12. November 2003
 11. September 2005
+13. April
+2006
 30. Juni
 2004
 12. Mai
@@ -1942,12 +1934,6 @@ Vereinigtes Königreich
 2004
 11. September 2003
 11. September 2003
-12. April
-2004
-11. September 2003
-17. Februar
-2004
-
 31
 
 0.451.431
@@ -1961,15 +1947,30 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ungarn
+Venezuela
+Vereinigtes Königreich
 Vietnam
 Zypern
 
+13. Januar
+2004
+13. Mai
+2002
+19. November 2003
 21. Januar
 2004 B
 5. Dezember 2003 B
 
+12. April
+2004
+11. September 2003
+17. Februar
+2004
 20. April
+2004
 4. März
+2004
 
 *
 
@@ -1978,9 +1979,6 @@ b
 c
 
 32
-
-2004
-2004
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
