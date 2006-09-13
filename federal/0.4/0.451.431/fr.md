@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20051122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20051122-fr-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20060914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 28 février 2006)
+(Etat le 14 novembre 2006)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -1333,7 +1333,7 @@ géographiques, climatiques et écologiques du milieu récepteur potentiel proba
 
 Prévention des risques biotechnologiques - Prot.
 
-Champ d'application le 22 novembre 2005
+Champ d’application le 14 septembre 20063
 Etats parties
 
 Ratification
@@ -1370,6 +1370,7 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Croatie
@@ -1380,8 +1381,6 @@ Dominique
 Egypte
 El Salvador
 Equateur
-Erythrée
-Espagne
 
 14 août
 2003 A
@@ -1488,6 +1487,7 @@ Espagne
 2003
 
 27 août
+13 juillet
 23 mars
 29 juillet
 29 août
@@ -1498,10 +1498,9 @@ Espagne
 23 décembre
 26 septembre
 30 janvier
-10 mars
-16 janvier
 
 11 septembre
+11 octobre
 21 juin
 27 octobre
 11 septembre
@@ -1512,10 +1511,9 @@ Espagne
 22 mars
 25 décembre
 11 septembre
-8 juin
-11 septembre
 
 2003
+2006
 2005
 2003
 2003
@@ -1526,10 +1524,11 @@ Espagne
 2004
 2003
 2003
-2005
-2003
+
+3
 
 2002
+2006
 2005 A
 2003
 2002
@@ -1540,8 +1539,9 @@ Espagne
 2003
 2003
 2003
-2005 A
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 27
 
@@ -1554,6 +1554,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Erythrée
+Espagne
 Estonie
 Ethiopie
 Fidji
@@ -1598,6 +1600,8 @@ Namibie
 Nauru
 Nicaragua
 
+10 mars
+16 janvier
 24 mars
 9 octobre
 5 juin
@@ -1646,6 +1650,8 @@ Nicaragua
 
 Entrée en vigueur
 
+2005 A
+2002
 2004
 2003
 2001
@@ -1690,6 +1696,9 @@ Entrée en vigueur
 2001 A
 2002
 
+8 juin
+2005
+11 septembre 2003
 22 juin
 2004
 7 janvier
@@ -1779,6 +1788,7 @@ Pays-Bas
 Pérou
 Pologne
 Portugal
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1789,6 +1799,7 @@ Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Samoa
 Sénégal
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -1796,6 +1807,7 @@ Soudan
 Sri Lanka
 Suède
 Suisse
+Swaziland
 Syrie*
 Tadjikistan
 Tanzanie
@@ -1806,7 +1818,6 @@ Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
-Venezuela
 
 30 septembre
 15 juillet
@@ -1823,6 +1834,7 @@ Venezuela
 14 avril
 10 décembre
 30 septembre
+20 juin
 8 octobre
 30 juin
 19 novembre
@@ -1833,6 +1845,7 @@ Venezuela
 28 juillet
 30 mai
 8 octobre
+8 février
 13 mai
 24 novembre
 20 novembre
@@ -1840,6 +1853,7 @@ Venezuela
 28 avril
 8 août
 26 mars
+13 janvier
 1er avril
 12 février
 24 avril
@@ -1850,7 +1864,6 @@ Venezuela
 22 janvier
 24 octobre
 6 décembre
-13 mai
 
 Entrée en vigueur
 
@@ -1869,6 +1882,7 @@ Entrée en vigueur
 2004
 2003
 2004
+2006 A
 2001
 2003
 2003
@@ -1879,6 +1893,7 @@ Entrée en vigueur
 2004 A
 2002
 2003
+2006 A
 2004
 2003
 2002
@@ -1886,6 +1901,7 @@ Entrée en vigueur
 2004
 2002
 2002
+2006 A
 2004 A
 2004 A
 2003 A
@@ -1896,7 +1912,6 @@ Entrée en vigueur
 2003
 2003
 2002 A
-2002
 
 29 décembre
 13 octobre
@@ -1913,6 +1928,7 @@ Entrée en vigueur
 13 juillet
 9 mars
 29 décembre
+18 septembre
 11 septembre
 28 septembre
 17 février
@@ -1923,6 +1939,7 @@ Entrée en vigueur
 26 octobre
 11 septembre
 6 janvier
+9 mai
 11 août
 22 février
 11 septembre
@@ -1930,6 +1947,7 @@ Entrée en vigueur
 26 juillet
 11 septembre
 11 septembre
+13 avril
 30 juin
 12 mai
 11 septembre
@@ -1940,7 +1958,6 @@ Entrée en vigueur
 11 septembre
 24 janvier
 11 septembre
-11 septembre
 
 2004
 2003
@@ -1957,6 +1974,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2006
 2003
 2003
 2004
@@ -1967,6 +1985,7 @@ Entrée en vigueur
 2004
 2003
 2004
+2006
 2004
 2004
 2003
@@ -1974,6 +1993,7 @@ Entrée en vigueur
 2004
 2003
 2003
+2006
 2004
 2004
 2003
@@ -1984,8 +2004,6 @@ Entrée en vigueur
 2003
 2004
 2003
-2003
-
 29
 
 0.451.431
@@ -1997,25 +2015,35 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Venezuela
 Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+13 mai
 21 janvier
+1er décembre
 27 avril
 25 février
 
 Entrée en vigueur
 
+2002
 2004 A
+2005 A
 2004 A
 2005
 
+11 septembre
 20 avril
+1er mars
 25 juillet
 26 mai
 
+2003
 2004
+2006
 2004
 2005
 
@@ -2024,9 +2052,9 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a La Chine déclare le 8 juin 2005 que le Protocole ne s'applique pas aux Régions
+a La Chine déclare le 8 juin 2005 que le Protocole ne s’applique pas aux Régions
 administratives spéciales de Hong Kong et Macao.
-b Exclusion territoriale à l'égard des îles Féroés et Groenland
-c Le Protocole ne s'applique pas aux Tokélaou.
+b Exclusion territoriale à l’égard des îles Féroés et Groenland
+c Le Protocole ne s’applique pas aux Tokélaou.
 
 30
