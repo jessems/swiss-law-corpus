@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2005-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20050809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20050809-fr-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19841
 Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 15 novembre 2005)
+(Etat le 24 octobre 2006)
 
 Les Etats parties à la présente Convention,
 Ayant présents à l’esprit les buts et principes de la Charte des Nations Unies2
@@ -311,7 +311,7 @@ ont signé la présente Convention ouverte à la signature à New York le 14 dé
 
 (Suivent les signatures)
 
-Champ d'application le 9 août 2005
+Champ d’application le 14 septembre 20063
 Etats parties
 
 Ratification
@@ -338,10 +338,6 @@ Bangladesh
 Barbade
 Bélarus*
 Belgique
-Belize
-Bénin
-Bhoutan
-Bolivie
 
 24 septembre
 23 septembre
@@ -362,10 +358,8 @@ Bolivie
 26 octobre
 5 février
 19 mai
-14 novembre
-31 juillet
-16 janvier
-22 janvier
+
+3
 
 Entrée en vigueur
 
@@ -388,10 +382,6 @@ Entrée en vigueur
 1979 A
 1976
 2004 A
-2001 A
-2003 A
-1989 A
-2002 A
 
 24 octobre
 23 octobre
@@ -412,10 +402,6 @@ Entrée en vigueur
 25 novembre
 20 février
 18 juin
-14 décembre
-30 août
-15 février
-21 février
 
 2003
 2003
@@ -436,10 +422,10 @@ Entrée en vigueur
 1979
 1977
 2004
-2001
-2003
-1989
-2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 7
 
 0.351.5
@@ -455,6 +441,10 @@ succession (S)
 
 Entrée en vigueur
 
+Belize
+Bénin
+Bhoutan
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil*
@@ -462,6 +452,7 @@ Brunéi
 Bulgarie
 Burkina Faso
 Burundi*
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -472,8 +463,8 @@ Macao
 Chypre
 Colombie*
 Comores
-Congo (Kinshasa) *
-Corée (Nord) *
+Congo (Kinshasa)*
+Corée (Nord)*
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -492,14 +483,14 @@ Etats-Unis
 Ethiopie*
 Finlande*
 France*
-Gabon
-Géorgie
-Ghana*
-Grèce
-Grenade
-Guatemala
-Guinée
 
+14 novembre 2001 A
+31 juillet
+2003 A
+16 janvier
+1989 A
+22 janvier
+2002 A
 1er septembre 1993 S
 25 octobre
 2000 A
@@ -510,6 +501,8 @@ Guinée
 1974
 1er octobre 2003 A
 17 décembre 1980 A
+27 juillet
+2006 A
 8 juin
 1992 A
 4 août
@@ -563,19 +556,11 @@ Guinée
 1978
 26 août
 2003 A
-14 octobre
-1981 A
-18 février
-2004 A
-25 avril
-1975 A
-3 juillet
-1984 A
-13 décembre 2001 A
-18 janvier
-1983
-22 décembre 2004 A
 
+14 décembre
+30 août
+15 février
+21 février
 6 mars
 24 novembre
 7 juillet
@@ -583,6 +568,7 @@ Guinée
 20 février
 31 octobre
 16 janvier
+26 août
 8 juillet
 20 février
 10 octobre
@@ -613,16 +599,13 @@ Guinée
 16 mai
 30 novembre
 25 septembre
-13 novembre
-19 mars
-20 février
-2 août
-12 janvier
-17 février
-21 janvier
 
 8
 
+2001
+2003
+1989
+2002
 1992
 2000
 1999
@@ -630,6 +613,7 @@ Guinée
 1977
 2003
 1981
+2006
 1992
 1977
 2002
@@ -660,13 +644,6 @@ Guinée
 2003
 1978
 2003
-1981
-2004
-1977
-1984
-2002
-1983
-2005
 
 0.351.5
 
@@ -680,6 +657,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Gabon
+Géorgie
+Ghana*
+Grèce
+Grenade
+Guatemala
+Guinée
 Guinée équatoriale
 Haïti
 Honduras
@@ -707,23 +691,21 @@ Libéria
 Libye
 Liechtenstein*
 Lituanie*
+Luxembourg*
 Macédoine
 Madagascar
 Malaisie*
 Malawi*
 Maldives
 Mali
-Malte
-Maroc
-Maurice*
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie*
-Mozambique*
 
+14 octobre
+18 février
+25 avril
+3 juillet
+13 décembre
+18 janvier
+22 décembre
 7 février
 25 août
 29 janvier
@@ -751,25 +733,23 @@ Mozambique*
 25 septembre
 28 novembre
 23 octobre
+10 mai
 12 mars
 24 septembre
 24 septembre
 14 mars
 21 août
 12 avril
-11 novembre
-9 janvier
-24 septembre
-9 février
-22 avril
-6 juillet
-8 septembre
-27 novembre
-8 août
-14 janvier
 
 Entrée en vigueur
 
+1981 A
+2004 A
+1975 A
+1984 A
+2001 A
+1983
+2004 A
 2003 A
 1980 A
 2003 A
@@ -797,23 +777,27 @@ Entrée en vigueur
 2000 A
 1994 A
 2002 A
+2006 A
 1998 S
 2003 A
 2003 A
 1977 A
 1990 A
 2002 A
-2001 A
-2002 A
-2003 A
-1998 A
-1980 A
-2004 A
-1997 A
-2002 A
-1975
-2003 A
 
+13 novembre 1981
+19 mars
+2004
+20 février
+1977
+2 août
+1984
+12 janvier
+2002
+17 février
+1983
+21 janvier
+2005
 9 mars
 2003
 24 septembre 1980
@@ -860,6 +844,8 @@ Entrée en vigueur
 2000
 28 décembre 1994
 22 novembre 2002
+9 juin
+2006
 17 novembre 1991
 24 octobre
 2003
@@ -870,24 +856,7 @@ Entrée en vigueur
 20 septembre 1990
 12 mai
 2002
-11 décembre 2001
-8 février
-2002
-24 octobre
-2003
-11 mars
-1998
-22 mai
-1980
-5 août
-2004
-8 octobre
-1997
-27 décembre 2002
-20 février
-1977
-13 février
-2003
+
 9
 
 0.351.5
@@ -901,6 +870,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Malte
+Maroc
+Maurice*
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie*
+Mozambique*
 Myanmar*
 Nauru
 Népal
@@ -933,19 +912,17 @@ Royaume-Uni**
 Akrotiri et Dhekelia
 Anguilla
 Bermudes
-Gibraltar
-Guernesey
-Ile de Man
-Iles Cayman
-Iles Falkland et dépendances
-(Géorgie du Sud et îles
-Sandwich du Sud)
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
-Iles Turques et Caïques
-Iles Vierges britanniques
-Jersey
 
+11 novembre
+9 janvier
+24 septembre
+9 février
+22 avril
+6 juillet
+8 septembre
+27 novembre
+8 août
+14 janvier
 4 juin
 2 août
 9 mars
@@ -978,11 +955,21 @@ Jersey
 2 mai
 16 novembre
 2 mai
-2 mai
-2 mai
-2 mai
-2 mai
 
+10
+
+Entrée en vigueur
+
+2001 A
+2002 A
+2003 A
+1998 A
+1980 A
+2004 A
+1997 A
+2002 A
+1975
+2003 A
 2004 A
 2005 A
 1990 A
@@ -1015,11 +1002,25 @@ Jersey
 1979
 1989
 1979
-1979
-1979
-1979
-1979
 
+11 décembre 2001
+8 février
+2002
+24 octobre
+2003
+11 mars
+1998
+22 mai
+1980
+5 août
+2004
+8 octobre
+1997
+27 décembre 2002
+20 février
+1977
+13 février
+2003
 4 juillet
 2004
 1er septembre 2005
@@ -1077,46 +1078,6 @@ Jersey
 1987
 1er juin
 1979
-1er juin
-1979
-1er juin
-1979
-1er juin
-1979
-1er juin
-1979
-
-2 mai
-
-1979
-
-1er juin
-
-1979
-
-2 mai
-2 mai
-2 mai
-2 mai
-
-1979
-1979
-1979
-1979
-
-1er juin
-1er juin
-1er juin
-1er juin
-
-1979
-1979
-1979
-1979
-
-10
-
-Entrée en vigueur
 
 0.351.5
 
@@ -1130,6 +1091,27 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Gibraltar
+2 mai
+Guernesey
+2 mai
+Ile de Man
+2 mai
+Iles Cayman
+2 mai
+Iles Falkland et dépendances
+(Géorgie du Sud et îles
+Sandwich du Sud)
+2 mai
+Iles Pitcairn (Ducie, Oeno,
+2 mai
+Henderson et Pitcairn)
+Iles Turques et Caïques
+2 mai
+Iles Vierges britanniques
+2 mai
+Jersey
+2 mai
 Montserrat
 2 mai
 Sainte-Hélène et dépendances
@@ -1144,8 +1126,13 @@ Russie*
 15 janvier
 Rwanda
 29 novembre
-Saint-Vincent-et-les Grenadines* 12 septembre
-Serbie-et-Monténégro
+Saint-Vincent-et-les Grenadines*
+12 septembre
+Sao Tomé-et-Principe
+12 avril
+Sénégal
+7 avril
+Serbie
 12 mars
 Seychelles
 29 mai
@@ -1179,28 +1166,46 @@ Tunisie*
 21 janvier
 Turkménistan
 25 juin
-Turquie
-11 juin
-Ukraine*
-20 janvier
-Uruguay
-13 juin
-Venezuela*
-19 avril
-Vietnam*
-2 mai
-Yémen*
-9 février
-*
-**
-*
 
 Entrée en vigueur
+
+1979
+1979
+1979
+1979
+
+1er juin
+1er juin
+1er juin
+1er juin
+
+1979
+1979
+1979
+1979
 
 1979
 
 1er juin
 
+1979
+
+1979
+1979
+1979
+1979
+1979
+
+1er juin
+1er juin
+1er juin
+1er juin
+1er juin
+
+1979
+1979
+1979
+1979
 1979
 
 1979
@@ -1216,6 +1221,8 @@ Entrée en vigueur
 1976
 1977
 2000 A
+2006 A
+2006 A
 2001 S
 1980 A
 2003 A
@@ -1233,17 +1240,13 @@ Entrée en vigueur
 1979 A
 1977
 1999 A
-1981 A
-1976
-1978 A
-2005 A
-2002 A
-1987 A
 
 1er juin
 20 février
 29 décembre
 12 octobre
+12 mai
+7 mai
 27 avril
 28 juin
 26 octobre
@@ -1261,17 +1264,13 @@ Entrée en vigueur
 15 juillet
 20 février
 25 juillet
-11 juillet
-20 février
-13 juillet
-19 mai
-1er juin
-11 mars
 
 1979
 1977
 1977
 2000
+2006
+2006
 1992
 1980
 2003
@@ -1289,6 +1288,53 @@ Entrée en vigueur
 1979
 1977
 1999
+
+11
+
+0.351.5
+
+Entraide judiciaire
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Turquie
+Ukraine*
+Uruguay
+Venezuela*
+Vietnam*
+Yémen*
+
+11 juin
+20 janvier
+13 juin
+19 avril
+2 mai
+9 février
+
+*
+**
+
+Entrée en vigueur
+
+1981 A
+1976
+1978 A
+2005 A
+2002 A
+1987 A
+
+11 juillet
+20 février
+13 juillet
+19 mai
+1er juin
+11 mars
+
 1981
 1977
 1978
@@ -1304,19 +1350,13 @@ ne sont pas publiées au RO. Les textes en français et en anglais pourront êtr
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
-11
-
-0.351.5
-
-Entraide judiciaire
-
 Déclaration
-Suisse3
+Suisse4
 Le Conseil fédéral suisse interprète les articles 4 et 5, paragraphe 1, de la convention
 dans le sens que la Suisse s’engage à remplir les obligations qui sont contenues dans
 les conditions prévues par sa législation interne.
 
-3
+4
 
 12
 
