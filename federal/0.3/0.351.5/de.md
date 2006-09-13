@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten"
 lang: "de"
-version: "2005-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20050809/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20050809-de-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 29. November 19842
 Schweizerische Beitrittsurkunde hinterlegt am 5. März 1985
 In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 15. November 2005)
+(Stand am 24. Oktober 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen3 betreffend die Wahrung des Weltfriedens und die Förderung freundschaftlicher Beziehungen und der Zusammenarbeit zwischen den Staaten,
@@ -300,7 +300,7 @@ Unterzeichnung aufgelegt wurde, unterschrieben.
 Verhütung und Verfolgung von Straftaten gegen
 völkerrechtlich geschützte Personen
 
-Geltungsbereich am 9. August 2005
+Geltungsbereich am 14. September 20064
 Vertragsstaaten
 
 Ratifikation
@@ -344,13 +344,10 @@ China*
 Hongkong*
 Macau
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland* **
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 24. September 2003 B
 25. Juni
@@ -417,22 +414,14 @@ Ecuador
 25. Januar
 1977
 24. September 2004 B
-8. Juli
-1977 B
-1. Juni
-2004 B
-12. März
-1975
 
-24. Oktober
-2003
+24. Oktober 2003
 25. Juli
 1986
 21. Februar
 2002
 7. Dezember 2000
-23. Oktober
-2004
+23. Oktober 2004
 18. August
 1993
 9. März
@@ -449,8 +438,7 @@ Ecuador
 1977
 21. August
 1986
-16. Oktober
-2005
+16. Oktober 2005
 19. Juni
 2005
 25. November 1979
@@ -473,8 +461,7 @@ Ecuador
 13. Dezember 1997
 20. Februar
 1977
-31. Oktober
-2003
+31. Oktober 2003
 16. Januar
 1981
 20. Februar
@@ -490,14 +477,13 @@ Ecuador
 1977
 24. Februar
 1977
-24. Oktober
-2004
-7. August
-1977
-1. Juli
-2004
-20. Februar
-1977
+24. Oktober 2004
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 7
 
 0.351.5
@@ -513,6 +499,9 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador*
 Estland
 Finnland*
@@ -537,6 +526,7 @@ Jamaika*
 Japan
 Jemen*
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -553,11 +543,13 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
-Laos*
-Lettland
-Libanon
-Liberia
 
+8. Juli
+1977 B
+1. Juni
+2004 B
+12. März
+1975
 8. August
 1980 B
 21. Oktober
@@ -602,6 +594,8 @@ Liberia
 9. Februar
 1987 B
 18. Dezember 1984 B
+27. Juli
+2006 B
 8. Juni
 1992 B
 4. August
@@ -629,14 +623,13 @@ Liberia
 1998 B
 1. März
 1989 B
-22. August
-2002 B
-14. April
-1992 B
-3. Juni
-1997 B
-30. September 1975 B
 
+7. August
+1977
+1. Juli
+2004
+20. Februar
+1977
 7. September 1980
 20. November 1991
 30. November 1978
@@ -669,50 +662,40 @@ Liberia
 30. August
 1980
 29. September 1985
-21. Oktober
-1978
+21. Oktober 1978
 8. Juli
 1987
 11. März
 1987
 17. Januar
 1985
+26. August
+2006
 8. Juli
 1992
 20. Februar
 1977
-10. Oktober
-2002
+10. Oktober 2002
 22. März
 1996
 2. April
 1997
 16. Dezember 2001
 1. November 2003
-15. Oktober
-2005
+15. Oktober 2005
 15. Februar
 1996
-25. Oktober
-2003
+25. Oktober 2003
 24. August
 1977
 31. Dezember 1982
 24. Juni
 1983
-8. Oktober
-1991
+8. Oktober 1991
 10. Juli
 1998
 31. März
 1989
-21. September 2002
-14. Mai
-1992
-3. Juli
-1997
-20. Februar
-1977
 
 8
 
@@ -730,9 +713,14 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Laos*
+Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein*
 Litauen*
+Luxemburg*
 Madagaskar
 Malawi*
 Malaysia*
@@ -768,16 +756,20 @@ Pakistan*
 Palau
 Panama
 Papua-Neuguinea
-Paraguay
-Peru*
-Philippinen
-Polen
-Portugal*
 
+22. August
+2002 B
+14. April
+1992 B
+3. Juni
+1997 B
+30. September 1975 B
 25. September 2000 B
 28. November 1994 B
 23. Oktober
 2002 B
+10. Mai
+2006 B
 24. September 2003 B
 14. März
 1977 B
@@ -834,23 +826,23 @@ Portugal*
 17. Juni
 1980 B
 30. September 2003 B
-24. November 1975
-25. April
-1978 B
-26. November 1976 B
-14. Dezember 1982
-11. September 1995 B
 
-25. Oktober
-2000
+21. September 2002
+14. Mai
+1992
+3. Juli
+1997
+20. Februar
+1977
+25. Oktober 2000
 28. Dezember 1994
 22. November 2002
-24. Oktober
-2003
+9. Juni
+2006
+24. Oktober 2003
 13. April
 1977
-24. Oktober
-2003
+24. Oktober 2003
 20. September 1990
 12. Mai
 2002
@@ -861,15 +853,13 @@ Portugal*
 2003
 11. März
 1998
-24. Oktober
-2003
+24. Oktober 2003
 17. November 1991
 22. Mai
 1980
 5. August
 2004
-8. Oktober
-1997
+8. Oktober 1997
 27. Dezember 2002
 20. Februar
 1977
@@ -903,8 +893,144 @@ Portugal*
 14. Dezember 2001
 17. Juli
 1980
-30. Oktober
-2003
+30. Oktober 2003
+9
+
+0.351.5
+
+Rechtshilfe
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+In-Kraft-Treten
+
+Paraguay
+Peru*
+Philippinen
+Polen
+Portugal*
+Ruanda
+Rumänien*
+Russland*
+St. Vincent und die Grenadinen*
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweden
+Schweiz*
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Swasiland
+Syrien*
+Tadschikistan
+Togo
+Tonga
+Trinidad und Tobago*
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan
+Uganda
+Ukraine*
+Ungarn
+Uruguay
+Usbekistan
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich**
+Akrotiri und Dhekelia
+Anguilla
+
+24. November 1975
+25. April
+1978 B
+26. November 1976 B
+14. Dezember 1982
+11. September 1995 B
+29. November 1977
+15. August
+1978
+15. Januar
+1976
+12. September 2000 B
+12. April
+2006 B
+1. März
+2004 B
+1. Juli
+1975
+5. März
+1985 B
+7. April
+2006 B
+12. März
+2001 N
+29. Mai
+1980 B
+26. September 2003 B
+28. Mai
+1993 N
+6. Juli
+1992 N
+8. August
+1985 B
+27. Februar
+1991 B
+23. September 2003 B
+10. Oktober
+1994 B
+4. April
+2003 B
+25. April
+1988 B
+19. Oktober
+2001 B
+30. Dezember 1980 B
+9. Dezember 2002 B
+15. Juni
+1979 B
+22. Februar
+1993 N
+21. Januar
+1977
+11. Juni
+1981 B
+25. Juni
+1999 B
+5. November 2003 B
+20. Januar
+1976
+26. März
+1975
+13. Juni
+1978 B
+19. Januar
+1998 B
+19. April
+2005 B
+25. Februar
+2003 B
+26. Oktober
+1976
+2. Mai
+1979
+2. Mai
+1979
+16. November 1989
+
 20. Februar
 1977
 25. Mai
@@ -913,160 +1039,27 @@ Portugal*
 1977
 13. Januar
 1983
-11. Oktober
-1995
-9
-
-0.351.5
-
-Vertragsstaaten
-
-Rechtshilfe
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Ruanda
-29. November 1977
-Rumänien*
-15. August
-1978
-Russland*
-15. Januar
-1976
-12. September 2000 B
-St. Vincent und die Grenadinen*
-Saudi-Arabien*
-1. März
-2004 B
-Schweden
-1. Juli
-1975
-Schweiz*
-5. März
-1985 B
-Serbien und Montenegro
-12. März
-2001 N
-Seychellen
-29. Mai
-1980 B
-Sierra Leone
-26. September 2003 B
-Slowakei
-28. Mai
-1993 N
-Slowenien
-6. Juli
-1992 N
-Spanien
-8. August
-1985 B
-Sri Lanka
-27. Februar
-1991 B
-Südafrika
-23. September 2003 B
-Sudan
-10. Oktober
-1994 B
-Swasiland
-4. April
-2003 B
-Syrien*
-25. April
-1988 B
-Tadschikistan
-19. Oktober
-2001 B
-Togo
-30. Dezember 1980 B
-Tonga
-9. Dezember 2002 B
-Trinidad und Tobago*
-15. Juni
-1979 B
-Tschechische Republik
-22. Februar
-1993 N
-Tunesien*
-21. Januar
-1977
-Türkei
-11. Juni
-1981 B
-Turkmenistan
-25. Juni
-1999 B
-Uganda
-5. November 2003 B
-Ukraine*
-20. Januar
-1976
-Ungarn
-26. März
-1975
-Uruguay
-13. Juni
-1978 B
-Usbekistan
-19. Januar
-1998 B
-Venezuela*
-19. April
-2005 B
-Vereinigte Arabische Emirate
-25. Februar
-2003 B
-Vereinigte Staaten
-26. Oktober
-1976
-Vereinigtes Königreich**
-2. Mai
-1979
-Akrotiri und Dhekelia
-2. Mai
-1979
-Anguilla
-16. November 1989
-Bermudas
-2. Mai
-1979
-Britische Jungferninseln
-2. Mai
-1979
-Britisches Antarktis-Territorium 2. Mai
-1979
-Britisches Territorium im Indi2. Mai
-1979
-schen Ozean
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Süd- 2. Mai
-1979
-10
-
-In-Kraft-Treten
-
+11. Oktober 1995
 29. Dezember 1977
 14. September 1978
 20. Februar
 1977
-12. Oktober
-2000
+12. Oktober 2000
+12. Mai
+2006
 31. März
 2004
 20. Februar
 1977
 4. April
 1985
+7. Mai
+2006
 27. April
 1992
 28. Juni
 1980
-26. Oktober
-2003
+26. Oktober 2003
 1. Januar
 1993
 25. Juni
@@ -1074,8 +1067,7 @@ In-Kraft-Treten
 7. September 1985
 29. März
 1991
-23. Oktober
-2003
+23. Oktober 2003
 9. November 1994
 4. Mai
 2003
@@ -1117,19 +1109,8 @@ In-Kraft-Treten
 1979
 26. März
 1987
-1. Juni
-1979
-1. Juni
-1979
-1. Juni
-1979
-1. Juni
 
-1979
-
-1. Juni
-
-1979
+10
 
 0.351.5
 
@@ -1138,43 +1119,77 @@ völkerrechtlich geschützte Personen
 
 Vertragsstaaten
 
-liche Sandwich-Inseln)
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
-Montserrat
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-Turks- und Caicosinseln
-Vietnam*
-Zypern
-*
-**
-
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Bermudas
+2. Mai
+1979
+Britische Jungferninseln
+2. Mai
+1979
+Britisches Antarktis-Territorium 2. Mai
+1979
+Britisches Territorium im Indischen Ozean
+2. Mai
+1979
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+2. Mai
+1979
+Gibraltar
+2. Mai
+1979
+Guernsey
+2. Mai
+1979
+Insel Man
+2. Mai
+1979
+Jersey
+2. Mai
+1979
+Kaimaninseln
+2. Mai
+1979
+Montserrat
+2. Mai
+1979
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+2. Mai
+1979
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+2. Mai
+1979
+Turks- und Caicosinseln
+2. Mai
+1979
+Vietnam*
+2. Mai
+2002 B
+Zypern
+24. Dezember 1975 B
+*
+**
+
 In-Kraft-Treten
 
-2. Mai
-2. Mai
-2. Mai
-2. Mai
-2. Mai
-2. Mai
+1. Juni
+1. Juni
+1. Juni
 
 1979
 1979
 1979
-1979
-1979
+
+1. Juni
+
 1979
 
 1. Juni
@@ -1183,6 +1198,7 @@ In-Kraft-Treten
 1. Juni
 1. Juni
 1. Juni
+1. Juni
 
 1979
 1979
@@ -1190,9 +1206,6 @@ In-Kraft-Treten
 1979
 1979
 1979
-
-2. Mai
-
 1979
 
 1. Juni
@@ -1209,14 +1222,6 @@ In-Kraft-Treten
 2002
 1977
 
-2. Mai
-1979
-2. Mai
-1979
-2. Mai
-2002 B
-24. Dezember 1975 B
-
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
@@ -1225,11 +1230,11 @@ Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder b
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärung
-Schweiz4
+Schweiz5
 Der Schweizerische Bundesrat interpretiert die Artikel 4 und 5 Absatz 1 des Übereinkommens dahingehend, dass die Schweiz die in den betreffenden Bestimmungen
 enthaltenen Verpflichtungen in dem vom Landesrecht gesetzten Rahmen erfüllt.
 
-4
+5
 
 Art. 1 Abs. 1 des BB vom 29. Nov. 1984 (AS 1985 438)
 

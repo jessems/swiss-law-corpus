@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2005-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20050809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20050809-it-pdf-a.pdf"
+version: "2006-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20060914/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20060914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 29 novembre 19842
 Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985
 Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 15 novembre 2005)
+(Stato 24 ottobre 2006)
 
 Gli Stati contraenti la presente Convenzione,
 Avendo presenti gli scopi e i principi della Carta delle Nazioni Unite3 concernenti il
@@ -323,7 +323,7 @@ firmato la presente Convenzione, aperta alla firma a Nuova York il 14 dicembre
 
 Assistenza giudiziaria
 
-Campo d’applicazione il 9 agosto 2005
+Campo d’applicazione il 14 settembre 20064
 Stati partecipanti
 
 Ratifica
@@ -342,8 +342,8 @@ Armenia
 Australia
 Austria
 Azerbaigian
-Bahrein
 Bahamas
+Bahrein
 Bangladesh
 Barbados
 Belarus*
@@ -359,6 +359,7 @@ Brunei
 Bulgaria
 Burkina Faso
 Burundi*
+Cambogia
 Camerun
 Canada
 Capo Verde
@@ -368,10 +369,6 @@ Hong Kong
 Macao
 Cipro
 Colombia*
-Comore
-Congo (Kinshasa) *
-Corea (Nord) *
-Corea (Sud)
 
 24 settembre
 22 gennaio
@@ -384,8 +381,8 @@ Corea (Sud)
 20 giugno
 3 agosto
 2 aprile
-16 settembre
 22 luglio
+16 settembre
 20 maggio
 26 ottobre
 5 febbraio
@@ -401,6 +398,7 @@ Corea (Sud)
 18 luglio
 1° ottobre
 17 dicembre
+27 luglio
 8 giugno
 4 agosto
 10 settembre
@@ -410,10 +408,8 @@ Corea (Sud)
 13 dicembre
 24 dicembre
 16 gennaio
-25 settembre
-25 luglio
-1° dicembre
-25 maggio
+
+4
 
 8
 
@@ -430,8 +426,8 @@ Entrata in vigore
 1977
 1977 A
 2001 A
-2005 A
 1986 A
+2005 A
 2005 A
 1979 A
 1976
@@ -447,6 +443,7 @@ Entrata in vigore
 1974
 2003 A
 1980 A
+2006 A
 1992 A
 1976
 2002 A
@@ -456,10 +453,6 @@ Entrata in vigore
 1999
 1975 A
 1996 A
-2003 A
-1977 A
-1982 A
-1983 A
 
 24 ottobre
 21 febbraio
@@ -472,8 +465,8 @@ Entrata in vigore
 20 luglio
 2 settembre
 2 maggio
-16 ottobre
 21 agosto
+16 ottobre
 19 giugno
 25 novembre
 20 febbraio
@@ -489,6 +482,7 @@ Entrata in vigore
 20 febbraio
 31 ottobre
 16 gennaio
+26 agosto
 8 luglio
 20 febbraio
 10 ottobre
@@ -498,10 +492,6 @@ Entrata in vigore
 20 dicembre
 20 febbraio
 15 febbraio
-25 ottobre
-24 agosto
-31 dicembre
-24 giugno
 
 2003
 2002
@@ -514,8 +504,8 @@ Entrata in vigore
 1977
 1977
 2001
-2005
 1986
+2005
 2005
 1979
 1977
@@ -531,6 +521,7 @@ Entrata in vigore
 1977
 2003
 1981
+2006
 1992
 1977
 2002
@@ -540,10 +531,9 @@ Entrata in vigore
 1999
 1977
 1996
-2003
-1977
-1982
-1983
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.351.5
 
@@ -557,6 +547,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
+Congo (Kinshasa)*
+Corea (Nord)*
+Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
@@ -596,11 +590,11 @@ Isole Marshall
 Israele* **
 Italia**
 Kazakstan
-Kenya
-Kirghizistan
-Kiribati
-Kuwait
 
+25 settembre
+25 luglio
+1° dicembre
+25 maggio
 2 novembre
 13 marzo
 12 ottobre
@@ -640,13 +634,13 @@ Kuwait
 31 luglio
 30 agosto
 21 febbraio
-16 novembre
-2 ottobre
-15 settembre
-1° marzo
 
 Entrata in vigore
 
+2003 A
+1977 A
+1982 A
+1983 A
 1977 A
 2002 A
 1992 S
@@ -686,11 +680,11 @@ Entrata in vigore
 1980 A
 1985
 1996 A
-2001 A
-2003 A
-2005 A
-1989 A
 
+25 ottobre
+24 agosto
+31 dicembre
+24 giugno
 2 dicembre
 12 aprile
 8 ottobre
@@ -730,11 +724,11 @@ Entrata in vigore
 30 agosto
 29 settembre
 22 marzo
-16 dicembre
-1° novembre
-15 ottobre
-31 marzo
 
+2003
+1977
+1982
+1983
 1977
 2002
 1991
@@ -774,10 +768,6 @@ Entrata in vigore
 1980
 1985
 1996
-2001
-2003
-2005
-1989
 9
 
 0.351.5
@@ -791,6 +781,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
 Laos*
 Lettonia
 Libano
@@ -798,6 +792,7 @@ Liberia
 Libia
 Liechtenstein*
 Lituania*
+Lussemburgo*
 Macedonia
 Madagascar
 Malawi*
@@ -830,12 +825,11 @@ Aruba
 Pakistan*
 Palau
 Panama
-Papua Nuova Guinea
-Paraguay
-Perù*
-Polonia
-Portogallo*
 
+16 novembre
+2 ottobre
+15 settembre
+1° marzo
 22 agosto
 14 aprile
 3 giugno
@@ -843,6 +837,7 @@ Portogallo*
 25 settembre
 28 novembre
 23 ottobre
+10 maggio
 12 marzo
 24 settembre
 14 marzo
@@ -875,16 +870,15 @@ Portogallo*
 29 marzo
 14 novembre
 17 giugno
-30 settembre
-24 novembre
-25 aprile
-14 dicembre
-11 settembre
 
 10
 
 Entrata in vigore
 
+2001 A
+2003 A
+2005 A
+1989 A
 2002 A
 1992 A
 1997 A
@@ -892,6 +886,7 @@ Entrata in vigore
 2000 A
 1994 A
 2002 A
+2006 A
 1998 S
 2003 A
 1977 A
@@ -924,12 +919,11 @@ Entrata in vigore
 1976 A
 2001 A
 1980 A
-2003 A
-1975
-1978 A
-1982
-1995 A
 
+16 dicembre
+1° novembre
+15 ottobre
+31 marzo
 21 settembre
 14 maggio
 3 luglio
@@ -937,6 +931,7 @@ Entrata in vigore
 25 ottobre
 28 dicembre
 22 novembre
+9 giugno
 17 novembre
 24 ottobre
 13 aprile
@@ -969,12 +964,11 @@ Entrata in vigore
 20 febbraio
 14 dicembre
 17 luglio
-30 ottobre
-20 febbraio
-25 maggio
-13 gennaio
-11 ottobre
 
+2001
+2003
+2005
+1989
 2002
 1992
 1997
@@ -982,6 +976,7 @@ Entrata in vigore
 2000
 1994
 2002
+2006
 1991
 2003
 1977
@@ -1014,11 +1009,6 @@ Entrata in vigore
 1977
 2001
 1980
-2003
-1977
-1978
-1983
-1995
 
 0.351.5
 
@@ -1032,6 +1022,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Papua Nuova Guinea
+30 settembre
+Paraguay
+24 novembre
+Perù*
+25 aprile
+Polonia
+14 dicembre
+11 settembre
+Portogallo*
 Qatar
 3 marzo
 Regno Unito**
@@ -1068,8 +1068,8 @@ Cunha)
 Terra antartica britannica
 2 maggio
 Territorio britannico
-dell’Oceano Indiano
 2 maggio
+dell’Oceano Indiano
 gruppo Pitcairn (Ducie,
 Oeno, Henderson e
 Pitcairn)
@@ -1086,9 +1086,13 @@ Russia*
 15 gennaio
 Saint Vincent e Grenadine*
 12 settembre
+São Tomé e Príncipe
+12 aprile
 Seicelle
 29 maggio
-Serbia e Montenegro
+Senegal
+7 aprile
+Serbia
 12 marzo
 Sierra Leone
 26 settembre
@@ -1096,27 +1100,28 @@ Siria*
 25 aprile
 Slovacchia
 28 maggio
-Slovenia
-6 luglio
-Spagna
-8 agosto
-Sri Lanka
-27 febbraio
-Stati Uniti
-26 ottobre
-Sudafrica
-23 settembre
-Sudan
-10 ottobre
-Svezia
-1° luglio
 
 Entrata in vigore
 
+2003 A
+1975
+1978 A
+1982
+1995 A
 1997 A
 
+30 ottobre
+20 febbraio
+25 maggio
+13 gennaio
+11 ottobre
 2 aprile
 
+2003
+1977
+1978
+1983
+1995
 1997
 
 1979
@@ -1183,18 +1188,13 @@ Entrata in vigore
 1977
 1976
 2000 A
+2006 A
 1980 A
+2006 A
 2001 S
 2003 A
 1988 A
 1993 S
-1992 S
-1985 A
-1991 A
-1976
-2003 A
-1994 A
-1975
 
 1° giugno
 1° gennaio
@@ -1203,18 +1203,13 @@ Entrata in vigore
 29 dicembre
 20 febbraio
 12 ottobre
+12 maggio
 28 giugno
+7 maggio
 27 aprile
 26 ottobre
 25 maggio
 1° gennaio
-25 giugno
-7 settembre
-29 marzo
-20 febbraio
-23 ottobre
-9 novembre
-20 febbraio
 
 1979
 1993
@@ -1223,18 +1218,13 @@ Entrata in vigore
 1977
 1977
 2000
+2006
 1980
+2006
 1992
 2003
 1988
 1993
-1991
-1985
-1991
-1977
-2003
-1994
-1977
 11
 
 0.351.5
@@ -1248,6 +1238,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Svezia
 Svizzera*
 Swaziland
 Tagikistan
@@ -1266,6 +1263,13 @@ Venezuela*
 Vietnam*
 Yemen*
 
+6 luglio
+8 agosto
+27 febbraio
+26 ottobre
+23 settembre
+10 ottobre
+1° luglio
 5 marzo
 4 aprile
 19 ottobre
@@ -1289,6 +1293,13 @@ Yemen*
 
 Entrata in vigore
 
+1992 S
+1985 A
+1991 A
+1976
+2003 A
+1994 A
+1975
 1985 A
 2003 A
 2001 A
@@ -1307,6 +1318,13 @@ Entrata in vigore
 2002 A
 1987 A
 
+25 giugno
+7 settembre
+29 marzo
+20 febbraio
+23 ottobre
+9 novembre
+20 febbraio
 4 aprile
 4 maggio
 18 novembre
@@ -1325,6 +1343,13 @@ Entrata in vigore
 1° giugno
 11 marzo
 
+1991
+1985
+1991
+1977
+2003
+1994
+1977
 1985
 2003
 2001
@@ -1346,18 +1371,18 @@ Entrata in vigore
 Riserve e dichiarazioni, vedi qui appresso.
 Obiezioni, vedi qui appresso.
 Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi possono essere consultati sul sito internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può
+essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazione
-Svizzera4
+Svizzera5
 Il Consiglio federale svizzero interpreta l’articolo 4 e l’articolo 5 paragrafo 1 della
 convenzione nel senso che la Svizzera si impegna ad adempiere gli obblighi ivi
 contenuti alle condizioni previste dalla sua legislazione interna.
 
-4
+5
 
 12
 
