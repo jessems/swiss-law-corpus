@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.250"
 title: "Regolamento per l’ottenimento del certificato d’abilitazione alla caccia"
 lang: "it"
-version: "2005-02-25"
-source: "https://www.lexfind.ch/tolv/117477/it"
+version: "2006-09-15"
+source: "https://www.lexfind.ch/tolv/117479/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21373"
 format: "pdf"
 ---
@@ -49,10 +49,12 @@ d’esame.
 2Il Presidente della Commissione è designato dal Consiglio di Stato.
 CAPITOLO III
 Presupposti per l’ottenimento del certificato d’abilitazione
-Domanda per l’ottenimento del certificato di abilitazione
-1Può richiedere l’ottenimento del certificato d’abilitazione colui che:
+Domanda per l’ottenimento del certificato
+di abilitazione
+1
 Art. 4
-a) ha compiuto i 17 anni;
+Può richiedere l’ottenimento del certificato d’abilitazione colui che:
+a) ha compiuto i 16 anni; 3)
 b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
 c)
 se privato del diritto di cacciare, al momento della scadenza del termine di iscrizione deve ancora
@@ -63,7 +65,8 @@ a) una fotografia formato passaporto recente;
 b) copia della ricevuta di versamento del premio attestante la copertura assicurativa per la responsabilità
 civile per una somma minima di fr. 2,0 mio.
 3L'UCP veriﬁcata la ricevibilità della domanda, invia al richiedente la tessera d'iscrizione, il materiale teorico
-e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.3)
+e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.4)
+
 4La tassa d’iscrizione è fissata a fr. 250.--, oltre al costo del materiale didattico pari a fr. 100.--.
 
 Rimborso della tassa d’iscrizione
@@ -72,60 +75,64 @@ Art. 5
 all’UCP entro la prima giornata di formazione, la tassa d’iscrizione è rimborsata in ragione di fr. 200.(deduzione di fr. 50.- per copertura delle spese amministrative).
 2L’importo di fr. 100.- (costo del materiale) non viene rimborsato.
 Ottenimento del certificato di abilitazione
-Art. 64)
+Art. 65)
 Il certificato di abilitazione viene rilasciato a colui che:
 a) ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie previste
 all'art. 8;
 b) ha superato l'esame di abilitazione.
 CAPITOLO IV
 Giornate di formazione, di cura della selvaggina e di lavoro
-Giornate di formazione, di cura della selvaggina
-e di lavoro a) definizione
-Art. 75)
+Giornate di formazione, di cura della
+selvaggina e di lavoro
+a) definizione
+Art. 76)
 Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie possono comprendere
 in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto ai posti di controllo, tiro e maneggio
 dell'arma, giornate teoriche.
 b) organizzazione, numero delle giornate,
 tessera di iscrizione
 1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono organizzate
-Art. 86)
+Art. 87)
 dall'UCP.
 2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di formazione la
 cui frequenza è facoltativa.
 3L’UCP ﬁssa sulla tessera d’iscrizione il genere e il numero di giornate obbligatorie per ogni candidato
-cacciatore.7)
+cacciatore.8)
 CAPITOLO V
 Esame di abilitazione
 Ammissione all’esame di abilitazione
-1È ammesso all’esame di abilitazione colui che:
+1
 Art. 9
-a) ha compiuto 18 anni entro il 31 dicembre;
-b) è in possesso di una tessera personale d’iscrizione valida; 8)
+È ammesso all’esame di abilitazione colui che:
+a) ha compiuto i 17 anni; 9)
+b) è in possesso di una tessera personale d’iscrizione valida; 10)
 c) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
 d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene inoltrata
 la richiesta.
 2L’iscrizione all’esame o alle singole sessioni avviene tramite l’invio per lettera raccomandata all’UCP della
-tessera d’iscrizione entro il 30 aprile di ogni anno.9)
+tessera d’iscrizione entro il 30 aprile di ogni anno.11)
 Validità della tessera d’iscrizione
-Art. 1010) La tessera d’iscrizione perde la sua validità:
+Art. 1012) La tessera d’iscrizione perde la sua validità:
 a) dopo 5 anni a decorrere dalla data d’emissione
 b) in caso di bocciatura durante quattro sessioni d’esame.
 Forma e contenuto dell’esame
 1L’esame comporta una sessione scritta, una orale e una di tiro.
 Art. 11
-2La Commissione fissa al momento dell’iscrizione le modalità d’esame di ogni singola sessione. 11)
+2La Commissione fissa al momento dell’iscrizione le modalità d’esame di ogni singola sessione. 13)
 3Ad ogni sessione il candidato deve presentarsi con un documento di legittimazione valido.
 Tassa in caso di ripetizione di una sessione d’esame
-Art. 1212) In caso di ripetizione di una sessione d’esame, sono fissate le seguenti tasse d’iscrizione:
+Art. 1214) In caso di ripetizione di una sessione d’esame, sono fissate le seguenti tasse d’iscrizione:
 a) per la ripetizione della sessione scritta: fr. 150.--;
 b) per la ripetizione della sessione orale: fr. 100.--;
-c) per la ripetizione della sessione di tiro: fr. 50.--.
-Auditori
 
+c)
+
+per la ripetizione della sessione di tiro: fr. 50.--.
+
+Auditori
 1Gli esami non sono pubblici.
 Art. 13
 2Il Presidente, sentito il parere della Commissione, può in via eccezionale accordare deroghe.
-
 Sessione scritta
 Art. 14
 La sessione scritta comprende domande che vertono fra l’altro sui seguenti argomenti:
@@ -171,12 +178,12 @@ La Commissione è competente per decidere sul superamento dell’esame.
 Sessione scritta
 1La sessione scritta è superata se il candidato raggiunge il punteggio minimo ﬁssato dalla
 Art. 19
-Commissione.13)
+Commissione.15)
 2Il risultato della sessione scritta viene comunicato per iscritto al candidato entro 15 giorni dalla data della
 sessione.
 Sessione orale
 1La prestazione in ciascuna prova orale viene valutata da almeno due membri della
-Art. 2014)
+Art. 2016)
 Commissione esaminatrice con il seguente punteggio: 1 punto (insuﬃciente); 2 punti (debole), 3 punti
 (sufficiente); 4 punti (buono).
 2La sessione orale è superata se il candidato raggiunge il punteggio complessivo minimo ﬁssato dalla
@@ -184,11 +191,12 @@ Commissione e se in nessuna prova ottiene il punteggio 1.
 3Al candidato non è concessa la partecipazione alle prove rimanenti qualora in una prova ottenga il
 punteggio 1, oppure non gli sia più possibile raggiungere il punteggio complessivo minimo richiesto per il
 superamento della sessione.
-4In caso di ripetizione della sessione orale il candidato deve presentarsi a tutte le prove ﬁssate quell’anno
-dalla Commissione.
 
+4In caso di ripetizione della sessione orale il candidato deve presentarsi a tutte le prove ﬁssate quell’anno
+
+dalla Commissione.
 Sessione di tiro
-Art. 2115) 1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi minimi ﬁssati
+Art. 2117) 1La sessione di tiro è superata se per ogni singola prova si ottengono i punteggi minimi ﬁssati
 dalla Commissione.
 2In caso di bocciatura, al candidato non è concessa la partecipazione alle prove rimanenti.
 3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove ﬁssate quell’anno
@@ -205,13 +213,13 @@ suggerire), vengono immediatamente allontanati e l’esame è considerato non su
 CAPITOLO VII
 Ricorsi, norme transitorie e finali
 Ricorsi
-Art. 2316) Contro le decisioni della Commissione o del suo Presidente può essere interposto ricorso entro
+Art. 2318) Contro le decisioni della Commissione o del suo Presidente può essere interposto ricorso entro
 15 giorni presso il Consiglio di Stato.
-Art. 24-25 ...17)
+Art. 24-25 ...19)
 Entrata in vigore
 1Il presente regolamento viene pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi
 Art. 26
-ed entra in vigore18)immediatamente.
+ed entra in vigore20)immediatamente.
 2Esso abroga il regolamento dipartimentale concernente l’esame dei candidati cacciatori del 2 gennaio
 1986.
 
@@ -228,11 +236,11 @@ RS 922.01
 
 3)
 
-Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
 
 4)
 
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 
 5)
 
@@ -244,28 +252,28 @@ Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 
 7)
 
-Cpv. introdotto dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 
 8)
 
-Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+Cpv. introdotto dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 9)
 
-Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+Lett. modificata dal R 12.9.2006; in vigore dal 15.9.2006 - BU 2006, 325.
 
 10)
-1999, 50.
 
-Art. modiﬁcato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modiﬁca: BU
+Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 11)
 
 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 12)
+1999, 50
 
-Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
+Art. modiﬁcato dal R 28.1.2003; in vigore dal 31.1.2003 - BU 2003, 50; precedente modiﬁca: BU
 
 13)
 
@@ -273,20 +281,28 @@ Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 14)
 
-Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
 
 15)
 
-Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
+Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 16)
 
-Art. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 17)
 
-Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 
 18)
+
+Art. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+
+19)
+
+Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+
+20)
 
 Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
