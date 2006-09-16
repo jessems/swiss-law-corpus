@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.325"
 title: "Verordnung über die Zulassungsbeschränkung zum Studium der Pflegewissenschaft an der Universität Basel"
 lang: "de"
-version: "2001-10-28"
-source: "https://www.lexfind.ch/tolv/12856/de"
+version: "2006-09-17"
+source: "https://www.lexfind.ch/tolv/12859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3179"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Sie regelt das Aufnahmeverfahren im Falle einer Zulassungsbeschränkung.
 § 2. Der Regierungsrat legt jährlich nach Anhörung der medizinischen Fakultät und der Universitätsleitung die maximale Aufnahmekapazität (Anzahl Studienplätze) für das erste Studienjahr fest.
 2
 Er schöpft dabei die Lehrkapazität im Fach Pflegewissenschaft hinsichtlich Personal, Räumlichkeiten, Finanzmittel und Infrastruktur aus.
-§ 3.2a) Voraussetzungen zum Studium der Pflegewissenschaft sind die
+§ 3.3) Voraussetzungen zum Studium der Pflegewissenschaft sind die
 Erfüllung der allgemeinen Zulassungsbedingungen der Universität
 Basel sowie der vom Rektorat für das Studium der Pflegewissenschaft
 festgesetzten besonderen Zulassungsbedingungen.
@@ -36,21 +36,24 @@ Diese sind:
 – Für ausländische Diplome wird eine Anerkennung des Schweizerischen Roten Kreuzes verlangt.
 – Mindestens zwei Jahre Berufspraxis in der direkten Pflege.
 3
-Die Anmeldefrist für das Studium der Pflegewissenschaft ist jeweils
-der 15. April. Verspätete Anmeldungen werden nicht berücksichtigt.
+Die Anmeldung für das Studium der Pflegewissenschaft hat jeweils
+bis zum 15. Februar zu erfolgen. Verspätete Anmeldungen werden
+nicht berücksichtigt.
 § 4. Erfüllen mehr Studienanwärterinnen und -anwärter die allgemeinen und die besonderen Zulassungsbedingungen, als Studienplätze
 zur Verfügung stehen, so entscheidet der Regierungsrat über die Einleitung des Aufnahmeverfahrens.
 
 1)
 
 SG 440.100.
-SG 442.400.
-2a)
-§§ 3 und 6 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 28. 10. 2001).
+Dieser Universitätsvertrag ist aufgehoben. Massgebend ist jetzt der Vertrag
+zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel vom 27. 6. 2006 (SG 442.400).
+3)
+§ 3: Abs. 1 und 2 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 28. 10.
+2001); Abs. 3 in der Fassung des RRB vom 12. 9. 2006 (wirksam seit 17. 9. 2006).
 2)
 
 1
-1. 1. 2002 60
+1. 5. 2007 76
 
 446.325
 
@@ -62,8 +65,7 @@ der Durchführung des Aufnahmeverfahrens beauftragt.
 Es setzt dazu eine Aufnahmekommission ein. Die Aufnahmekommission besteht aus fünf Mitgliedern, wovon drei Mitglieder dem Institut für Pflegewissenschaft angehören.
 3
 Die Aufnahmekommission bestimmt, im Einvernehmen mit dem Institut für Pflegewissenschaft, die spezifischen Bewertungskriterien.
-§ 6.2b) Das Aufnahmeverfahren besteht aus der Einreichung eines
-persönlichen Dossiers, aus einem Aufnahmegespräch sowie aus einem
+§ 6.4) Das Aufnahmeverfahren besteht aus der Einreichung eines persönlichen Dossiers, aus einem Aufnahmegespräch sowie aus einem
 schriftlichen Test. Sowohl das Aufnahmeverfahren als auch der schriftliche Test erfolgen teilweise in englischer Sprache.
 2
 Alle Verfahrensteile werden von der Aufnahmekommission bewertet, wobei die Bewertung des persönlichen Dossiers doppelt zählt.
@@ -88,11 +90,11 @@ Bleibt die Bestätigung aus, gilt die Zulassungsverfügung als aufgehoben, und d
 Verordnung verteilt.
 § 11. Wer das Zulassungsverfahren durch Unredlichkeit zu beeinflussen versucht, kann vom Zulassungsverfahren ausgeschlossen werden.
 
-2b)
+4)
 
 2
 
-§ 6: Siehe Fussnote 2a.
+§ 6 in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 28. 10. 2001).
 
 Pflegewissenschaft, Zulassungsbeschränkung: V
 
@@ -100,11 +102,11 @@ Pflegewissenschaft, Zulassungsbeschränkung: V
 
 § 12. Gegen Verfügungen des Rektorats kann nach Massgabe des
 Universitätsgesetzes rekurriert werden.
-§ 13. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
+§ 13. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.5)
 
-3)
+5)
 
 Wirksam seit 20. 4. 2000.
 
 3
-1. 1. 2002 60
+1. 5. 2007 76
