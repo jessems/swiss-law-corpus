@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.110"
 title: "Schulordnung"
 lang: "de"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/11992/de"
+version: "2006-09-17"
+source: "https://www.lexfind.ch/tolv/11994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3051"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ des Erlasses).
 vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 
 1
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -101,8 +101,8 @@ Schulordnung
 § 13. Schüler, die während des Schuljahres die Wohnung wechseln,
 werden, wenn möglich, in das ihrer Wohnung zunächst gelegene Schulhaus versetzt; doch kann ihnen auf Wunsch der Eltern das Verbleiben
 in der bisherigen Klasse gestattet werden.
-§ 14.6) Die Schulleitung entscheidet über die Zuweisung der Kinder
-in die Schulhäuser.
+§ 14.6) Die Schulleitung trifft die organisatorischen Anordungen für
+die Zuweisung der Kinder in die Schulhäuser.
 5. Zeugnisse
 § 15. In allen öffentlichen Schulen sind den Schülern zuhanden der
 Eltern Zeugnisse auszustellen, in die Noten über Leistungen, gegebenenfalls Bemerkungen über Betragen und Fleiss, die Anzahl der Versäumnisse und Verspätungen, Bemerkungen über Beförderung oder
@@ -128,11 +128,11 @@ Fällen der Schulleitung rechtzeitig schriftlich anzuzeigen.
 6)
 7)
 
-§ 14: Ein zweiter Satz gestrichen durch ERB vom 22. 6. 1977.
+§ 14 in der Fassung des ERB vom 21. 8. 2006 (wirksam seit 17. 9. 2006).
 § 17: Diese V ist aufgehoben.
 
 3
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -209,7 +209,7 @@ die Angelegenheit der Schulleitung.
 §§ 32 und 58: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 
 5
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -249,7 +249,7 @@ Turn- oder Sportunterrichts beigezogen werden.
 2. Zwischentitel sowie § 33a eingefügt durch ERB vom 11. 4. 2005 (wirksam
 seit 15. 8. 2005); dadurch wurden die bisherigen Zwischentitel 2.–4. zu Zwischentitel 3.–5.
 12)
-§ 33: Siehe Fussnote 11.
+§ 33a: Siehe Fussnote 11.
 13)
 3. Zwischentitel: Siehe Fussnote 11.
 14)
@@ -285,7 +285,7 @@ und Wanderungen sind alle Schüler verpflichtet. Für Wegbleiben gelten die Best
 4. Zwischentitel: Siehe Fussnote 11.
 
 7
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -364,7 +364,7 @@ sowie vom Samstag auf den Montag, über öffentliche Feiertage und
 Klasse unterrichtenden Lehrern dafür, dass die Hausaufgaben möglichst gleichmässig auf die einzelnen Tage verteilt werden.
 
 9
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -389,7 +389,6 @@ von höchstens einer Woche. Die Eltern und der Präsident der Inspektion sind zu
 Massnahmen der Schule keine Besserung herbeiführen, ist mit den Eltern Rücksprache zu nehmen.
 § 60. In schweren Fällen kann die Schulleitung nach vorausgegangener Warnung und nach Anhörung des Schülers und seiner Eltern ein
 Ausschlussverfahren gemäss § 61 Schulgesetz einleiten.
-
 d. beziehungen des elternhauses zur schule23)
 § 61. Die Eltern besprechen Schulprobleme ihrer Kinder zunächst
 mit den Lehrern. Können sie sich mit diesen nicht verständigen, so wenden sie sich an die Schulleitung. Kommt keine Einigung zustande, können sich die Eltern an die Schulinspektion wenden.
@@ -452,7 +451,7 @@ entscheidet das Los.
 2000, publiziert am 26. 8. 2000).
 
 11
-1. 5. 2006 73
+1. 10. 2006 74
 
 410.110
 
@@ -521,4 +520,4 @@ Kraft.
 § 71 gestrichen durch ERB vom 22. 6. 1977.
 
 13
-1. 5. 2006 73
+1. 10. 2006 74
