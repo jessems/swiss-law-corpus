@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.101"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis"
 lang: "de"
-version: "2005-10-15"
-source: "https://www.lexfind.ch/tolv/94057/de"
+version: "2006-09-18"
+source: "https://www.lexfind.ch/tolv/94058/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18679"
 format: "pdf"
 ---
@@ -14,14 +14,17 @@ format: "pdf"
 
 Studienreglement
 für die Studiengänge der Fachhochschule Wallis
-vom 6. März 2002
+vom 20. September 2006
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Fachhochschulen (Fachhochschulgesetz, FHSG) vom 6. Oktober 1995;
+eingesehen das Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen
+(Fachhochschulgesetz, FHSG);
 eingesehen das Gesetz über den Beitritt des Kantons Wallis zum interkantonalen Konkordat zur Schaffung der Fachhochschule Westschweiz (HES-SO)
 vom 13. Mai 1998;
 eingesehen das Ausführungsgesetz über die Fachhochschule Wallis (FHWallis) vom 22. September 1999;
+eingesehen die Rahmenrichtlinien des Leitungsausschusses der HES-SO für
+das Bachelorstudium;
 auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
@@ -29,499 +32,288 @@ beschliesst:
 Art. 1
 Anwendungsbereich
 Das vorliegende Reglement legt die Ausführungsbestimmungen bezüglich der
-Organisation und des Ablaufs der Studien an der Hochschule Wallis (HEVs)
+Organisation des Studiums und der Modalitäten für die Evaluation, Promotion
+und Verleihung von Diplomen in den Bachelorstudiengängen der Bereiche
+Ingenieurwissenschaften und Wirtschaft & Dienstleistungen der FH-Wallis
 fest.
 Art. 2
-Studienform und Dauer
-Die HEVs vermittelt eine praxisorientierte Ausbildung, die mit einem Diplom
-abgeschlossen wird und ihre Absolventen auf berufliche Tätigkeiten vorbereitet, welche die Anwendung wissenschaftlicher Erkenntnisse und Methoden
-erfordern. Die Ausbildung dauert je nach Studiengang drei Jahre (Vollzeit)
-oder vier Jahre (berufsbegleitend). Die Diplomarbeit wird nicht zur Studiendauer gerechnet.
+Gleichstellungsprinzip
+Jede Bezeichnung der Person, des Status oder der Funktion gilt unterschiedslos für Frau und Mann.
 Art. 3
-Zulassung
-Die HEVs steht allen Kandidaten offen, welche die Zulassungsbedingungen
-der Gesetzgebungen des Bundes, des Kantons und der HES-SO erfüllen.
-Art. 4
-Studenten
-Als Studenten gelten gemäss dem vorliegenden Reglement alle Personen,
-welche das Grundstudium absolvieren und mit einem FH-Diplom abschliessen.
+Form und Dauer des Studiums
+1
+Die Ausbildung kann als Vollzeit- oder Teilzeitstudium oder in einer Mischform absolviert werden.
+2
+Die Ausbildung dauert mindestens sechs Semester und höchstens zwölf Semester. In Ausnahmefällen können Sonderregelungen getroffen werden.
+3
+In der Höchstdauer des Studiums sind Unterbrüche in Form von Urlauben
+nicht inbegriffen.
 
 417.101
--2-
+-2Art. 4
+
+Zulassung – Studenten
+
+1
+
+Die Studienanwärter müssen die Zulassungsbedingungen erfüllen, die in den
+entsprechenden Richtlinien der HES-SO festgehalten sind, die auf den bundesrechtlichen Bestimmungen betreffend die Fachhochschulen beruhen.
+2
+Als Studenten gelten gemäss dem vorliegenden Reglement alle Personen, die
+in einem Studiengang der Bereiche Ingenieurwissenschaften oder Wirtschaft
+& Dienstleistungen der FH-Wallis immatrikuliert sind, um ein Bachelordiplom zu erwerben.
 
 2. Abschnitt: Aufbau des Studiums
 Art. 5
-Prinzip
-Die HEVs wendet ein QM -System an, das alle Verfahren und Richtlinien bezüglich ihrer Unterrichtsauftrag umfasst und zwar von der Zulassung der Studenten bis und mit der Diplomübergabe.
-Art. 63
-Schuljahr
-Das Schuljahr beginnt im Prinzip in der 43. Kalenderwoche. Es umfasst zwei
-Semester zu je 16 Wochen, wobei unterrichtsbezogene Aktivitäten wie
-Projekte und Nachprüfungen nicht eingeschlossen sind.
-Art. 7
-Studienplan
-Die Studienpläne der HEVs werden pro Studiengang und -jahr ausgearbeitet.
-Sie werden vom Staatsrat genehmigt.
-Art. 8
-Unterrichtssprachen
-1
-Prinzipiell sind die Unterrichtssprachen Deutsch und/oder Französisch
-2
-Test- und Prüfungsaufgaben werden in der Muttersprache (Deutsch oder
-Französisch) des Studenten formuliert oder in beiden Sprachen, wenn der
-Unterricht zweisprachig ist.
-3
-Um die Zweisprachigkeit zu fördern, werden die Vorlesungen im letzten
-Studienjahr auf Deutsch oder Französisch gehalten. Die HEVs achtet darauf,
-dass zwischen den beiden offiziellen Sprachen ein Gleichgewicht herrscht.
-4
-Gewisse Vorlesungen können auch auf Englisch gehalten werden.
 
-3. Abschnitt: Studenten
-Art. 9
-Besuch der Vorlesungen
+Prinzip
+
+Die FH-Wallis wendet ein QM-System an, das alle Verfahren und Richtlinien
+bezüglich ihres Unterrichtsauftrags umfasst, und zwar von der Zulassung der
+Studenten bis und mit der Diplomübergabe.
+Art. 6
+Studienjahr
 1
-Der Besuch der Vorlesungen, die praktischen Übungen und die Teilnahme
-an anderen durch die HEVs vorgesehenen Tätigkeiten sind für alle Studenten
-obligatorisch.
+Das Studienjahr beginnt in der 38. Woche. Es umfasst zwei Semester zu je
+16 Wochen. Feiertage können kompensiert werden.
 2
-Ein ordnungsmässig begründeter und kurzer Urlaub kann in Ausnahmefällen
+In der 16-wöchigen Studienzeit sind der Unterricht sowie die Evaluationen/Prüfungen inbegriffen. Ein Teil der pädagogischen Aktivitäten kann ausserhalb der 16 Wochen geplant werden.
+3
+Die Semesterferien werden von der HES-SO festgelegt.
+Art. 7
+Organisation der Ausbildung und Studienpläne
+1
+Die Ausbildung beruht auf einem Modulsystem mit ECTS-Credits (nachfolgend Credits) gemäss dem europäischen System zur Anrechnung, Übertragung und Akkumulierung von Studienleistungen.
+2
+Der Bachelorstudiengang entspricht 180 Credits.
+3
+Die Studienprogramme werden jeweils vor Beginn des Studienjahres festgelegt und von der Direktion der FH-Wallis genehmigt. Sie entsprechen den
+Rahmenstudienplänen derselben Studiengänge der HES-SO.
+Art. 8
+1
+
+Unterrichtssprachen
+
+In der Regel sind die Unterrichtssprachen Deutsch und/oder Französisch. Die
+FH-Wallis sorgt für einen ausgewogenen Unterricht in diesen beiden Sprachen.
+2
+Die fortlaufenden Kontrollen und Prüfungen werden in der vom Studenten
+gewählten Sprache (Deutsch oder Französisch) formuliert oder, wenn der Unterricht zweisprachig ist, in beiden Sprachen.
+3
+Gewisse Vorlesungen können auf Engl isch gehalten werden.
+
+417.101
+-3-
+
+3. Abschnitt: Evaluation, Promotion und Verleihung von
+Diplomen
+Art. 9
+Validierung der Module und Vergabe der ECTS-Credits
+1
+Für jedes Modul besteht ein entsprechender Modulbeschrieb gemäss den
+Standardvorschriften der HES-SO. Die Studenten erhalten dieses Dokument,
+das unter anderem die Modalitäten für die Evaluation und Validierung der
+Module beschreibt, jeweils zu Beginn des Semesters.
+2
+Die Credits werden für jedes Modul gesamthaft verliehen oder verweigert.
+3
+Das Modul gilt als bestanden, wenn der Student eine Note zwischen A (ausgezeichnet) und E (genügend) erzielt. In diesem Fall erhält er die entsprechenden Credits.
+4
+Wenn die Anforderungen für die Validierung des Moduls nicht erfüllt werden (knapp ungenügend oder stark ungenügend), erhält der Student die Note
+FX oder F. Er erhält die entsprechenden Credits nicht.
+Art. 10
+Zusatzarbeit
+1
+Wenn der Student in einem Modul die Note FX (knapp ungenügend) erzielt
+und dies im Modulbeschrieb ausdrücklich vorgesehen ist, kann er eine Zusatzarbeit leisten.
+2
+Je nach Note, die nach dieser Zusatzarbeit erzielt wird, A bis E oder F (sofern im Modulbeschrieb nicht explizit Einschränkungen vorgesehen sind),
+werden dem Studenten die Credits verliehen oder verweigert.
+Art. 11
+Wiederholung
+1
+Der Student, der ein Modul nicht besteht, muss dieses wiederholen, sobald es
+erneut angeboten wird.
+2
+Jedes Modul kann nur einmal wiederholt werden. Wird ein Modul abgebrochen, gilt es als nicht bestanden. Spezialfälle bleiben vorbehalten.
+3
+Der Unterricht desselben Moduls kann für einen Studenten, der das Modul
+zum ersten Mal absolviert und denjenigen, der das Modul wiederholt, unterschiedlich sein.
+Art. 12
+Experten
+1
+Die Experten beteiligen sich an der Bewertung der Module, die wiederholt
+werden.
+2
+Die Direktion stellt die Experten auf Vorschlag des Direktors der Ausbildung
+an.
+Art. 13
+Validierungskommission
+1
+Die Direktion ernennt für jeden Studiengang eine Kommission, die für die
+Validierung der Module verantwortlich ist. Diese setzt sich zusammen aus
+dem Direktor der Ausbildung, der den Vorsitz führt, dem Leiter des betroffenen Studiengangs sowie aus Vertretern des Lehrkörpers.
+
+417.101
+-42
+
+Die Vergabe der Credits muss durch diese Kommission erfolgen. Es ist ihr
+zudem vorbehalten, eine Prüfungsnote zu ändern, jedoch erst nach Rücksprache mit dem oder den Dozenten des Moduls.
+Art. 14
+Definitives Nichtbestehen
+1
+Wenn die Leistungen des Studenten in einem wiederholten Modul ungenügend sind, gilt dieses Modul als definitiv nicht bestanden.
+2
+Vorbehalten bleiben besondere Umstände, die eindeutig belegt werden müssen.
+Art. 15
+Ausschluss aus dem Studiengang
+Der Student wird in folgenden Fällen vom Studiengang ausgeschlossen:
+a) definitives Nichtbestehen eines obligatorischen Moduls;
+b) Nichterwerb der 180 Credits innerhalb der vorgegebenen Zeit.
+
+4. Abschnitt: Studenten
+Art. 16
+Teilnahme am Unterricht, Absenzen
+1
+Die Teilnahme am Unterricht und den Vorlesungen sowie an allen anderen
+vom Studiengang organisierten Lehrveranstaltungen ist obligatorisch.
+2
+Wenn die Absenzen in einem Modul 20 Prozent der gesamten Unterrichtsstunden übersteigen, kann der Leiter des Studiengangs dem Kandidaten eine
+zusätzliche persönliche Arbeit auferlegen, bevor die Evaluation vorgenommen
+wird.
+3
+Ein ordnungsgemäss begründeter und kurzer Urlaub kann in Ausnahmefällen
 durch den Leiter des Studiengangs bewilligt werden. Bei krankheitsbedingten
 Absenzen von mehr als drei Tagen kann vom Studenten die Vorlage eines
 ärztlichen Zeugnisses verlangt werden.
+4
+Der Student, der seine Ausbildung unterbrechen will, um sie später wieder
+aufzunehmen, kann einen Urlaub von einem Semester oder einem Jahr beantragen. Die Direktion fällt den Entscheid auf Vormeinung des Leiters des Studiengangs.
+Art. 17
+Studiengebühren und -kosten
+1
+Die von der HES-SO vorgesehenen Studiengebühren müssen spätestens 45
+Tage nach Beginn des Schuljahres bezahlt werden.
+2
+Die Kosten für Unterrichtsmaterial und andere Leistungen für die Studenten
+(Studienreisen, kulturelle Veranstaltungen, Vorbereitung von Praktika usw.)
+müssen spätestens 45 Tage nach Beginn des Semesters beglichen werden.
 3
-Wenn die Absenzen in einem Fach 20 Prozent der jährlichen Unterrichtsstunden übersteigen, kann der Leiter des Studiengangs dem Kandidaten eine
-zusätzliche persönliche Arbeit als Übertrittsbedingung in eine höhere Klasse
-auferlegen.
-Art. 10
+Falls diese Rechnungen ohne hinreichende Begründung innerhalb der festgesetzten Frist nicht bezahlt werden, kann dem Studenten der Besuch der Vorlesungen verweigert werden.
+Art. 18
 Versicherungen
 Die Studenten müssen auf ihre Kosten eine Kranken- und Unfallversicherung
 sowie eine Haftpflichtversicherung abschliessen.
 
 417.101
--3Art. 11
-Studiengebühren und -kosten
-1
-Die von der HES-SO vorgesehenen Studiengebühren müssen spätestens
-45 Tage nach Beginn des Schuljahres bezahlt werden.
-2
-Die Kosten für Unterrichtsmaterial und andere Leistungen der Schule (Studienreisen, kulturelle Veranstaltungen, Vorbereitung von Praktika usw.) müssen spätestens 45 Tage nach Beginn des Semesters beglichen werden.
-3
-Falls diese Rechnungen ohne hinreichende Begründung innerhalb der festgesetzten Frist nicht bezahlt werden, kann dem Studenten der Besuch der Vorlesungen verweigert werden.
-Art. 12
-Pflichten und Sanktionen
-1
-Die Studenten müssen sich an die QM-Richtlinien und -Prozeduren ihrer
-Studiengänge halten.
-2
-Die Studenten müssen mit den Gegenständen, Geräten und Werkzeugen, die
-ihnen im Rahmen der praktischen Arbeiten zur Verfügung gestellt werden,
-sorgfältig umgehen. Sie können für eventuelle Beschädigungen der Infrastruktur und der Räume verantwortlich gemacht werden.
-3
-Bei fehlender Disziplin, unregelmässigem Vorlesungsbesuch und Nichteinhaltung der Vorschriften müssen die Studenten mit folgenden Sanktionen
-rechnen:
-a) schriftlicher Verweis durch den Leiter des Studiengangs;
-b) Verweigerung der Teilnahme an den Vorlesungen durch den Leiter des
-Studiengangs;
-c) Ausschluss aus der HEVs durch die Direktion.
-4
-Bevor eine Sanktion verhängt wird, muss der Student angehört werden.
-Art. 13
-Verband
+-5Art. 19
+Mitspracherecht und Organisationsfreiheit
 1
 Die Studenten können sich in einem Verband zusammenschliessen, der alle
 Studenten vertreten muss.
 2
-Der Verband kann unter anderem für die Organisation der Studien um seine
-Meinung gefragt werden.
-
-4. Abschnitt: Beurteilung der Kenntnisse und Promotion
-Art. 14
-Kontrolle der Kenntnisse
-Die Beurteilung der Kenntnisse umfasst:
-a) die Kontrollen während jedes Semesters;
-b) die Jahresprüfung am Ende des 1. Studienjahres;
-c) die Vordiplomprüfung am Ende des 2. Studienjahres für die Vollzeitausbildung und am Ende des 3. Studienjahres für die berufsbegleitende Ausbildung;
-d) die Diplomprüfung am Ende des Studiums;
-e) die Diplomarbeit;
-f) Prüfungen, mit denen in gewissen Fächern Kredite erworben werden können.
-
-417.101
--4Art. 15
-Betrug
-1
-Dem Studenten werden vor jeder Prüfung die erlaubten Hilfsmittel mitgeteilt. Die Benutzung von unerlaubten Hilfsmitteln wird bestraft.
-2
-Falls ein Dozent einen Studenten beim Betrug ertappt, muss er ihn unverzüglich verbal darauf hinweisen. Solange die Sanktion nicht ausgesprochen ist,
-kann der Student die Prüfungen fortsetzen.
-3
-Bei einem Betrug muss der Dozent den Leiter seines Studiengangs informieren, der die notwendigen Massnahmen trifft.
-4
-Im Fall eines Betrugs oder versuchten Betrugs im Rahmen von Semesterkontrollen, Prüfungen oder der Diplomarbeit können folgende Sanktionen getroffen werden: Note 1, Ungültigkeit der Prüfung, Verweigerung des Diploms
-oder sogar dessen Annullierung.
-Art. 16
+Der Verband kann unter anderem bezüglich Organisation, Studiengang und
+Schulalltag konsultiert werden.
+Art. 20
 Abwesenheit bei Prüfungen und/oder Kontrollen
 1
 Die Prüfungen und Kontrollen sind obligatorisch. Jede Abwesenheit muss
-zuhanden der Direktion schriftlich begründet werden. Für die Prüfungen muss
-auf jeden Fall ein ärztliches Zeugnis vorgelegt werden.
+gegenüber dem Leiter des Studiengangs schriftlich begründet werden. Für die
+Prüfungen muss in allen Fällen ein ärztliches Zeugnis vorgelegt werden.
 2
-Bei unentschuldigtem Fernbleiben erhält der Student die Note 1. Er darf die
-Prüfung zudem nicht nachholen.
+Bei entschuldigtem Fernbleiben muss der Student an einem vom Leiter des
+Studiengangs festgelegten Datum Nachprüfungen ablegen. Diese Nachprüfungen können ausserhalb des normalen Stundenplans stattfinden.
 3
-Bei entschuldigtem Fernbleiben muss der Student die Nachprüfungen ablegen, die an einem von der Direktion festgelegten Datum stattfinden, und zwar
-nicht unbedingt innerhalb des normalen Stundenplans.
-Art. 17
-Prüfungsfächer
-1
-Die Prüfungsfächer und die entsprechenden Koeffizienten sind in einem
-Dokument festgehalten, das die Studenten zu Beginn jedes Schuljahres erhalten.
-2
-Die Dauer und die Art der Prüfungen (mündlich und/oder schriftlich) werden
-jedes Jahr bei der Ausarbeitung des Prüfungsplans festgelegt.
-Art. 18
-Durchschnitte – Promotion – Wiederholung
-1
-In einem Anhang zum vorliegenden Reglement wird pro Studiengang Folgendes festgehalten:
-a) der Berechnungsmodus der Durchschnitte (Semester-, Jahres- oder Prüfungsdurchschnitt);
-b) die Bedingungen für die Zulassung zum nächsthöheren Jahr;
-c) die Bedingungen für die Wiederholung eines Jahres.
-2
-Zudem gelten folgende gemeinsamen Bestimmungen:
-1. Noten
-1.1. Jede vom Studenten erbrachte Leistung wird mit einer Note von 1 bis 6,
-auf einen Zehntel genau, oder mit Krediten bewertet. Die Note der praktischen Diplomarbeit wird auf einen Zehntel gerundet.
-1.2. Die Jahresnoten der einzelnen Fächer sind ein gewichteter Durchschnitt
-der einzelnen Noten; sie werden auf einen Zehntel gerundet.
-1.3. Noten unter 4.0 sind ungenügend.
-1.4. Die Dozenten und die Experten sind die zur Notenvergabe ermächtigten
-Personen
-
-417.101
--52. Diplomarbeit
-2.1. Um zur Diplomarbeit zugelassen zu werden, muss der Student das letzte
-Studienjahr bestanden haben, unter Vorbehalt der speziellen Bestimmungen der HES-SO für die Studiengänge des Bereichs Wirtschaft und
-Dienstleistungen.
-2.2. Die Bestimmungen für die Durchführung der Diplomarbeit sind im QM System festgehalten.
-2.3. In der Regel dauert die Diplomarbeit 12 Wochen (ca. 600 Arbeitsstunden,
-d.h. 20 ECTS-Anrechnungspunkte).
-2.4. Die Diplomarbeit umfasst die Verfassung eines Berichts und die mündliche Verfechtung in Anwesenheit von Experten.
-2.5. Die Diplomarbeit kann nur einmal wiederholt werden.
-3. Experten
-3.1. Die Experten werden vom Leiter der Ausbildung vorgeschlagen und vom
-Departement ernannt. Sie beteiligen sich an der Befragung des Studenten
-und der Notenvergabe, vor allem im Rahmen der Vordiplom- und Diplomprüfungen.
-4. Prüfungskommission
-4.1. Die Direktion ernennt für jeden Studiengang der HEVs eine Prüfungskommission. Diese setzt sich zusammen aus dem Leiter der Ausbildung,
-der den Vorsitz führt, dem Leiter des betreffenden Studiengangs sowie
-aus Vertretern des Lehrkörpers des betreffenden Studiengangs.
-4.2. Die Kommission tritt bei den Vordiplom- und Diplomprüfungen immer in
-Funktion, bei den Jahresprüfungen nur auf Anfrage des Leiters des Studiengangs.
-4.3. Sie achtet vor allem darauf, dass für die Bewertung der Leistungen immer
-derselbe Massstab angewandt wird. Es ist ihr zudem vorbehalten, eine
-Prüfungsnote zu ändern, jedoch erst nach Rücksprache mit dem betreffenden Dozenten.
-5. Verliehene Titel
-5.1. Das FH-Diplom wird an alle Studenten verliehen, die das letzte Jahr bestanden, für die Diplomarbeit mindestens die Note 4.0 und die notwendigen ECTS-Anrechnungspunkte erhalten haben. Es wird vom Präsidenten
-oder einem Mitglied des strategischen Ausschusses der HES-SO und vom
-Direktor der HEVs unterzeichnet.
-
-5. Abschnitt: Modulare Ausbildung und modulweise Promotion
-Art. 191
-Anwendungsbereich
-1
-Dieser Abschnitt legt die Regeln betreffend die modulare Ausbildung und
-die modulweise Promotion fest.
-2
-Er gilt für die Studiengänge Ingenieurwissenschaften und Wirtschaftsinformatik.
-3
-Er gilt für alle Studenten, die auf Beginn des Schuljahres 2003/04 das Studium aufnehmen oder das 1. Schuljahr wiederholen.
-
-417.101
--64
-
-Die in diesem Abschnitt aufgeführten Studienrichtungen unterliegen ausserdem den weiteren Bestimmungen des Reglements, mit Ausnahme der Artikel
-2, 7, 9 Absatz 3, 14, 15 Absatz 4, 17 und 18.
-Art. 19bis2 Studiengang Betriebsökonomie
-Die Bestimmungen des vorliegenden Abschnitts gelten für die Studenten des
-Studiengangs Betriebsökonomie (Vollzeit- und berufsbegleitende Ausbildung), die im Schuljahr 2004/2005 ihre Ausbildung beginnen oder ihr erstes
-Jahr wiederholen.
-Art. 201
-Dauer des Studiums
-1
-In der Regel dauert die Vollzeitausbildung sechs Semester und die berufsbegleitende Ausbildung acht Semester. Die maximale Dauer der Ausbildung
-beträgt zwölf Semester.
-2
-Die Zeit für die Diplomarbeit (mindestens 12 Wochen) ist darin nicht eingeschlossen.
-Art. 211
-Organisation der Ausbildung
-1
-Die Ausbildung ist modulartig aufgebaut.
-2
-In dem vom Staatsrat genehmigten Studienplan sind die Module auf Semester verteilt und die Anzahl Anrechnungspunkte pro Modul angegeben.
-3
-Jedes Modul wird in einem Dokument (Modulbeschrieb) beschrieben, das im
-QM -Handbuch unter der Rubrik „Ausbildung“ abgelegt wird. Dieses Dokument wird gemäss den entsprechenden Vorschriften der HES-SO ausgearbeitet und den Studenten bei Semesterbeginn ausgeteilt. Darin sind unter anderem die für die Validierung des Moduls notwendigen Regeln definiert.
-Art. 221
-Bewertung, Anrechnungspunkte
-1
-Während der ganzen Ausbildung werden die Kenntnisse und Kompetenzen
-der Studenten beurteilt.
-2
-Die Leistungen des Studenten werden für jedes Modul gemäss folgender
-Skala bewertet:
-A: Ausgezeichnet
-B: Sehr gut
-C: Gut
-D: Befriedigend
-E: Genügend
-FX: Ungenügend
-F: Deutlich ungenügend
-3
-Um die Anrechnungspunkte für ein Modul zu erhalten, muss der Student
-mindestens die Note E erreichen.
-4
-Wird die Leistung des Studenten in einem Modul als ungenügend beurteilt
-(Note FX), kann er eine Nachprüfung absolvieren. Falls er diese besteht, erhält er die Note E und die entsprechenden Anrechnungspunkte.
-
-417.101
--75
-
-Wenn die Absenzen für ein Modul mehr als 20 Prozent der effektiven Unterrichtsstunden ausmachen, kann der Leiter des Studiengangs vom Studenten
-eine zusätzliche Arbeit verlangen, damit er die Anrechnungspunkte erhält.
-6
-Zur Notenvergabe sind nur die Dozenten und Experten befugt.
-Art. 231
-Wiederholung
-1
-Wenn ein Student die Bedingungen zum Erhalt der Anrechnungspunkte nicht
-erfüllt, muss er das Modul wiederholen, sobald dieses wieder angeboten wird.
-Falls es sich um ein Wahlmodul handelt, kann der Student entweder dieses
-Modul wiederholen oder ein anderes auswählen, das vom Leiter des Studiengangs genehmigt wurde.
-2
-Jedes Modul kann nur einmal wiederholt werden. Wird ein Modul abgebrochen, gilt es als nicht bestanden. Spezialfälle bleiben vorbehalten.
-Art. 241
-Diplomarbeit
-1
-Um zur Diplomarbeit zugelassen zu werden, muss der Student jedes im Studienplan vorge sehene obligatorische Modul bestehen (Note E). Er muss mindestens 180 Anrechnungspunkte (einschliesslich der Wahlmodule) vorweisen
-können.
-2
-Die Bestimmungen für die Durchführung der Diplomarbeit sind im QM System festgehalten.
-3
-Die Diplomarbeit dauert mindestens zwölf Wochen (ca. 600 Arbeitsstunden,
-d.h. 20 Anrechnungspunkte).
-4
-Die Diplomarbeit umfasst die Verfassung eines Berichts und die mündliche
-Verfechtung.
-5
-Die Diplomarbeit kann nur einmal wiederholt werden.
-Art. 251
-Experten
-Die Experten werden vom Leiter der Ausbildung vorgeschlagen und vom
-Departement ernannt. Sie beteiligen sich an der Bewertung der Module, falls
-eine Nachprüfung absolviert oder das Modul wiederholt werden muss.
-Art. 261
-Prüfungskommission
-1
-Die Direktion ernennt für jeden Studiengang der HEVs eine Prüfungskommission. Diese setzt sich zusammen aus dem Leiter der Ausbildung, der den
-Vorsitz führt, dem Leiter des betreffenden Studiengangs sowie aus Vertretern
-des Lehrkörpers des betreffenden Studiengangs.
-2
-Die Vergabe der Anrechnungspunkte muss durch die Prüfungskommission
-erfolgen. Es ist ihr zudem vorbehalten, eine Prüfungsnote zu ändern, jedoch
-erst nach Rücksprache mit dem oder den Dozenten des Moduls.
-Art. 271
-Verliehene Titel
-Das FH-Diplom wird an alle Studenten verliehen, die für die Diplomarbeit
-mindestens die Note E erhalten haben. Es wird vom Präsidenten oder einem
-Mitglied des strategischen Ausschusses der HES-SO und dem Direktor der
-HEVs unterzeichnet.
-
-417.101
--8Art. 281
+Für Fälle unentschuldigten Fernbleibens ist die Direktion zuständig.
+Art. 21
 Betrug
-Fälle von Betrug oder Betrugsversuche werden wie folgt bestraft:
-- Note F für das entsprechende Modul, falls der Betrug im Rahmen der Evaluation der Kenntnisse und Kompetenzen des Studenten erfolgt.
-- Nichtbestehen der Diplomarbeit, falls der Betrug im Rahmen der Durchführung der Diplomarbeit erfolgt.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 291
-Streitfälle
 1
-Gegen auf dem vorliegenden Reglement basierende Beschlüsse der Direktion
-der HEVs kann innert 30 Tagen nach deren Eröffnung beim Staatsrat Beschwerde eingelegt werden.
+Die Studenten werden vor jeder Prüfung über die erlaubten Hilfsmittel informiert. Die Benutzung von unerlaubten Hilfsmitteln wird bestraft.
 2
-Das Beschwerdeverfahren unterliegt dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+Der Dozent, der einen Studenten beim Betrug ertappt, muss augenblicklich
+mündlich intervenieren. Solange die Sanktion nicht ausgesprochen ist, kann
+der Student die Prüfungen fortsetzen.
 3
-Beschwerde eingelegt werden kann unter anderem gegen folgende Beschlüsse:
-- Verweis von der HEVs;
-- Nichtpromotion;
-- definitives Nichtbestehen eines Moduls (5. Abschnitt);
-- Verweigerung, den FH-Titel zu verleihen.
-Art. 301
+Im Fall eines Betrugs muss der Dozent den Leiter seines Studiengangs informieren, der die Sanktion ausspricht.
+4
+Jeder Betrug, einschliesslich Plagiats oder Betrugsversuchs im Rahmen von
+Evaluationen, Prüfungen und der Verfassung der Diplomarbeit hat den Nichterhalt der entsprechenden Credits bzw. des Diploms oder dessen Annullierung
+zur Folge.
+Art. 22
+Pflichten und Sanktionen
+1
+Der Student muss sich an die QM-Richtlinien und –Prozeduren seines Studiengangs halten. Er hat mit den Gegenständen, Geräten und Werkzeugen, die
+ihm im Rahmen der praktischen Arbeiten zur Verfügung gestellt werden,
+sorgfältig umzugehen. Er ist für an Ausrüstung und Räumen verursachte
+Schäden verantwortlich.
+2
+Der Student, der gegen Vorschriften verstösst oder dem grobes Verschulden
+nachgewiesen werden kann, wird je nach Grad des Verschuldens mit einer der
+folgenden Disziplinarmassnahmen belegt:
+a) Verweis;
+b) vorübergehender Ausschluss von den Vorlesungen;
+c) endgültiger Verweis von der FH-Wallis;
+d) Ausschluss aus dem Studiengang der HES-SO.
+3
+Bevor eine Sanktion ausgesprochen wird, muss der Student angehört werden.
+4
+Der Beschluss wird dem Studenten schriftlich mitgeteilt.
+
+417.101
+-6-
+
+5. Abschnitt: Schlussbestimmungen
+Art. 23
+Rechtsmittel
+1
+Gegen die gestützt auf das vorliegende Reglement erlassenen Verfügungen
+der Direktion der FH-Wallis kann innert 30 Tagen nach deren Eröffnung beim
+Staatsrat Beschwerde eingelegt werden.
+2
+Das Beschwerdeverfahren richtet sich nach dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
+3
+Folgende Verfügungen können Gegenstand einer Beschwerde sein:
+a) Verweis von der FH-Wallis;
+b) definitives Nichtbestehen eines Moduls;
+c) Verweigerung des Titels.
+Art. 24
+Exmatrikulation
+1
+Ein Student wird exmatrikuliert, wenn er:
+a) ein Bachelordiplom erhalten hat;
+b) auf Grund eines definitiven Nichtbestehens ausgeschlossen wird;
+c) in Folge von Disziplinarmassnahmen ausgeschlossen wird;
+d) seine Ausbildung abgebrochen hat.
+2
+Die Exmatrikulation hat den unmittelbaren Entzug der Studentenkarte zur
+Folge.
+Art. 25
 Übergangsbestimmungen
 1
-Die Bestimmungen des 5. Abschnitts gelten für die Studenten der Studiengänge Ingenieurwissenschaften und Wirtschaftsinformatik, die das Studium
-vor dem Schuljahr 2003/2004 aufgenommen haben und die aufgrund einer
-Nichtpromotion:
-a) im Schuljahr 2004/2005 das zweite Jahr wiederholen
-b) im Schuljahr 2005/2006 das dritte Jahr wiederholen.
+Alle bei Inkrafttreten des vorliegenden Reglements laufenden Verfahren
+bleiben grundsätzlich dem alten Reglement unterstellt.
 2
-Um den Übergang zum neuen Ausbildungssystem sicherzustellen, werden
-für diese Fälle die angeeigneten Kenntnisse wie folgt bewertet:
-a) Promotion am Ende des 1. Jahres und Nichtpromotion am Ende des 2. Jahres: 60 Anrechnungspunkte
-b) Promotion am Ende des 2. Jahres und Nichtbestehen am Ende des 3. Jahres: 120 Anrechnungspunkte.
-Art. 30bis2 Übergangsbestimmungen – Änderung vom 27.10.2004
+Um den Übergang vom alten zum neuen Ausbildungssystem sicherzustellen,
+werden folgende Grundsätze beschlossen:
+a) Nichtbestehen eines Moduls: die Gleichwertigkeit der Credits des nicht
+bestandenen Moduls wird garantiert; die Modalitäten bezüglich der Wiederholung des Moduls, insbesondere bezüglich der Form des Unterrichts,
+werden vom Direktor der Ausbildung auf Vorschlag des Leiters des Studiengangs festgelegt;
+b) für die Studenten des Studiengangs Betriebsökonomie in berufsbegleitender Ausbildung, die das vierte Jahr nicht bestanden haben und dieses im
+Studienjahr 2007/2008 wiederholen: Gutschrift von 135 Credits.
+3
+Für die Studenten, die ihre Ausbildung vor der Einführung der Bachelorstudiengänge begonnen haben, bleibt das Studienreglement für die Studiengänge
+der Fachhochschule Wallis vom 6. März 2002 bis zum regulären Ende ihrer
+Hochschulausbildung gültig.
+Art. 26
+Inkrafttreten
 1
-Die Bestimmungen des 5. Abschnitts gelten für die Studenten des
-Studiengangs Betriebsökonomie, die das Studium vor dem Schuljahr
-2004/2005 aufgenommen haben und die auf Grund einer Nichtpromotion:
-Vollzeitausbildung:
-a) im Schuljahr 2005/2006 das zweite Jahr wiederholen
-b) im Schuljahr 2006/2007 das dritte Jahr wiederholen
-Berufsbegleitende Ausbildung:
-c) im Schuljahr 2005/2006 das zweite Jahr wiederholen
-d) im Schuljahr 2006/2007 das dritte Jahr wiederholen
+Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt auf
+den 18. September 2006 in Kraft.
+2
+Es hebt das Reglement vom 6. März 2002 betreffend die Studiengänge der
+Fachhochschule Wallis sowie dessen Anhänge auf.
 
 417.101
--9e) im Schuljahr 2007/2008 das vierte Jahr wiederholen.
-2
-Um den Übergang zum neuen Ausbildungssystem sicherzustellen, werden für
-diese Fälle die angeeigneten Kenntnisse wie folgt bewertet:
-Vollzeitausbildung:
-a) Promotion am Ende des 1. Jahres und Nichtpromotion am Ende des 2.
-Jahres: 60 Anrechnungspunkte
-b) Promotion am Ende des 2. Jahres und Nichtbestehen am Ende des 3.
-Jahres: 120 Anrechnungspunkte
-Berufsbegleitende Ausbildung:
-c) Promotion am Ende des 1. Jahres und Nichtpromotion am Ende des 2.
-Jahres: 45 Anrechnungspunkte
-d) Promotion am Ende des 2. Jahres und Nichtpromotion am Ende des 3.
-Jahres: 90 Anrechnungspunkte
-e) Promotion am Ende des 3. Jahres und Nichtbestehen am Ende des 4.
-Jahres: 135 Anrechnungspunkte
-So beschlossen im Staatsrat zu Sitten, den 6. März 2002.
-Der Präsident des Staatsrats: Wilhelm Schnyder
+-7So beschlossen im Staatsrat zu Sitten, den 20. September 2006.
+Der Präsident des Staatsrats: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
-
-Publikation
-
-In Kraft
-
-Studienreglement für die Studiengänge der
-Fachhochschule Wallis vom 6. März 2002
-GS/VS 2002, 132 15.10.2001
-1
-Änderung vom 8. Oktober 2003: n.: Art. 19-28;
-n.W.: Art. 29, 30
-GS/VS 2003, 218 15.10.2003
-2
-Änderung vom 27. Oktober 2004: n.: Art. 19bis,
-30bis
-GS/VS 2004, 331 15.10.2004
-3
-Änderung vom 8. März 2006: n.W.: Art. 6
-Abl. Nr. 12/2006 15.10.2005
-a.: aufgehoben; n.: neu; n. W.: neuer Wortlaut
-
-Studiengänge Ingenieurwissenschaften
-
-Anhang 1
-
-Durchschnitte
-1
-Der Semesterdurchschnitt ist der gewichtete Durchschnitt der Semesternoten
-aller Fächer.
-2
-Der Prüfungsdurchschnitt ist der gewichtete Durchschnitt der Prüfungsnoten
-aller geprüften Fächer. Die Gewichtungskoeffizienten jedes Faches sind in
-einem Dokument festgehalten, das die Studenten zu Beginn jedes Schuljahres
-erhalten.
-3
-Die Durchschnitte werden auf einen Zehntel gerundet.
-Promotion
-1
-Um das erste Jahr zu bestehen und zum zweiten Studienjahr zugelassen zu
-werden, muss der Student einen Notendurchschnitt von mindestens 4.0 erreichen (arithmetischer Durchschnitt des 1. Semesters, des 2. Semesters und der
-
-417.101
-- 10 Jahresprüfung).
-2
-Um das zweite Jahr zu bestehen und zum dritten Studienjahr zugelassen zu
-werden, muss der Student einen Notendurchschnitt von mindestens 4.0 erreichen (arithmetischer Durchschnitt des 3. Semesters, des 4. Semesters und der
-Vordiplomprüfung).
-3
-Um das dritte Studienjahr zu bestehen und zur praktischen Diplomarbeit
-zugelassen zu werden, muss der Student einen Durchschnitt von mindestens
-4.0 erreichen (gewichteter Durchschnitt des 5. Semesters, des 6. Semesters
-und der Diplomprüfung; Gewichtungs-Koeffizienten: 5. Semester: 25 %,
-6. Semester: 25%, Diplomprüfung: 50 %).
-Wiederholung
-Jedes Jahr kann nur einmal wiederholt werden. Bricht ein Student das Studium während eines Schuljahres ab, gilt das Jahr als nicht bestanden. Spezialfälle sind vorbehalten.
-
-Anhang 2
-
-Studiengänge Betriebsökonomie Vollzeit und berufsbegleitend
-Jahresdurchschnitt der Fächer
-1
-Jedes Fach des Studienplans wird mit einer Promotionsnote bewertet. Im
-1. Jahr entspricht diese Note dem arithmetischen Durchschnitt der Semesternoten; sie wird auf einen Zehntel gerundet.
-2
-Für die Fächer, in denen die Studenten Examen ablegen müssen, entspricht
-die Promotionsnote dem arithmetischen Durchschnitt der Promotionsnote des
-Fachs und der Examensnote. Diese Note wird auf einen Zehntel gerundet.
-3
-Im Fall des Modulunterrichts kann das Examen durch ein System mit Anrechnungspunkten ersetzt oder ergänzt werden.
-Promotion
-Um ein Jahr zu bestehen und zum nächsten Studienjahr oder zur Diplomarbeit
-zugelassen zu werden, muss der Student alle nachfolgenden Bedingungen
-erfüllen:
-– er muss einen Jahresdurchschnitt von mindestens 4.0 erreichen;
-– nicht mehr als drei Promotionsnoten der Fächer dürfen unter 4.0 liegen;
-– die Summe der unter 4.0 liegenden Noten darf nicht mehr als 1.5 Punkte
-ausmachen;
-– keine Fächernote darf unter 3.0 liegen.
-Wiederholung
-Jedes Jahr kann nur einmal wiederholt werden. Zwei aufeinanderfolgende
-Jahre können nicht wiederholt werden. Bricht ein Student das Studium während eines Schuljahres ab, gilt das Jahr als nicht bestanden. Spezialfälle sind
-vorbehalten.
-
-417.101
-- 11 -
-
-Studiengang Wirtschaftsinformatik
-
-Anhang 3
-
-Jahresnoten, Examensnoten, Promotionsnoten und Jahresdurchschnitte
-1
-Die Fächer sind gemäss dem Dokument, das die Studenten zu Beginn des
-Schuljahres erhalten, in fünf Gruppen eingeteilt.
-2
-Die Jahresnote einer Fächergruppe ist der arithmetische Durchschnitt der
-Jahres- oder der Semesternoten (falls sich der Unterricht nur auf ein einziges
-Semester erstreckt) vom jedem Fach der Gruppe. Im 1. Jahr entspricht die
-Jahresnote dem Durchschnitt der Semesternoten. Im 2. und 3. Jahr ist die Jahresnote der Durchschnitt der Noten des Jahres.
-3
-Die Examensnote einer Fächergruppe ist der arithmetische Durchschnitt der
-Noten der Jahresprüfungen in den Fächern dieser Gruppe.
-4
-Die Promotionsnote einer Fächergruppe ist der arithmetische Durchschnitt
-der Jahresnote und der Examensnote der Gruppe. Diese Promotionsnote wird
-auf einen Zehntel gerundet.
-5
-Der Jahresdurchschnitt ist der Durchschnitt der fünf Fächergruppen. Er wird
-auf einen Zehntel gerundet.
-Promotion
-Um ein Jahr zu bestehen und zum nächsten Studienjahr oder zur Diplomarbeit
-zugelassen zu werden, muss der Student alle nachfolgenden Bedingungen
-erfüllen:
-– er muss einen Jahresdurchschnitt von mindestens 4.0 erreichen
-– nicht mehr als eine Gruppennote darf unter 4.0 liegen
-– keine Gruppennote darf unter 3.0 liegen
-– die Summe der Differenzen der ungenügenden Jahres- und Prüfungsnoten
-zur Note 4.0 darf nicht mehr als drei Punkte ausmachen.
-Wiederholung
-Jedes Jahr kann nur einmal wiederholt werden. Zwei aufeinanderfolgende
-Jahre können nicht wiederholt werden. Bricht ein Student das Studium während eines Schuljahres ab, gilt das Jahr als nicht bestanden. Spezialfälle sind
-vorbehalten.
