@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20040319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20040319-it-pdf-a.pdf"
+version: "2006-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 6 luglio 2004)
+(Stato 7 novembre 2006)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -42,7 +42,7 @@ Definizione del termine «apolide»
 
 1. Ai fini della presente Convenzione, il termine «apolide» indica una persona che
 nessuno Stato considera come suo cittadino nell’applicazione della sua legislazione.
-2. Questa Convenzione non sarà applicabile:
+
 RU 1972 2150; FF 1971 II 181
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -60,6 +60,7 @@ RS 0.142.30
 
 Apolidi
 
+2. Questa Convenzione non sarà applicabile:
 i)
 
 alle persone che beneficiano attualmente di una protezione o di un’assistenza
@@ -112,7 +113,6 @@ implica che tutte le condizioni (segnatamente quelle riguardanti la durata e le 
 poter esercitare il diritto in causa, se non fosse un apolide, devono essere adempiute
 dallo stesso, escluse le condizioni che per loro natura non possono essere adempiute
 da un apolide.
-
 2
 
 0.142.40
@@ -201,7 +201,7 @@ Proprietà mobiliare ed immobiliare
 Gli Stati contraenti concedono a ciascun apolide un trattamento quanto favorevole
 possibile e, in ogni caso, un trattamento non meno favorevole di quello concesso,
 nelle stesse circostanze, agli stranieri in genere per quanto concerne l’acquisto della
-proprietà mobiliare ed immobiliare ed i diritti a ciò relativi, nonchè i contratti di
+proprietà mobiliare ed immobiliare ed i diritti a ciò relativi, nonché i contratti di
 locazione e gli altri contratti concernenti la proprietà mobiliare ed immobiliare.
 Art. 14
 
@@ -327,21 +327,21 @@ a)
 
 6
 
-la retribuzione, compresi gli assegni familiari se tali assegni fanno parte
-della retribuzione, la durata del lavoro, le ore supplementari, i congedi pagati, le limitazioni poste al lavoro a domicilio, l’età minima dei lavoratori, il
-tirocinio e la formazione professionale, il lavoro delle donne e degli adolescenti ed il godimento dei vantaggi offerti dai contratti collettivi di lavoro,
+la retribuzione, compresi gli assegni familiari se tali assegni fanno parte della retribuzione, la durata del lavoro, le ore supplementari, i congedi pagati, le
+limitazioni poste al lavoro a domicilio, l’età minima dei lavoratori, il tirocinio e la formazione professionale, il lavoro delle donne e degli adolescenti
+ed il godimento dei vantaggi offerti dai contratti collettivi di lavoro, nella
 
 0.142.40
 
 Stato giuridico
 
-nella misura in cui tali problemi siano disciplinati dalla legislazione o siano
-di competenza delle autorità amministrative;
+misura in cui tali problemi siano disciplinati dalla legislazione o siano di
+competenza delle autorità amministrative;
 b)
 
 la sicurezza sociale (le disposizioni legali in materia di infortuni sul lavoro,
 di malattie professionali, di maternità, di malattie, d’invalidità, di vecchiaia e
-di morte, di disoccupazione, di oneri familiari, nonchè quelle relative a tutti
+di morte, di disoccupazione, di oneri familiari, nonché quelle relative a tutti
 gli altri rischi che, conformemente alla legislazione nazionale, sono coperti
 da un sistema di assicurazioni sociali), con riserva:
 i) di accordi appropriati intesi a salvaguardare diritti acquisiti e diritti in
@@ -355,7 +355,7 @@ una rendita ordinaria.
 sul lavoro o a malattia professionale non sono lesi dal fatto che l’avente diritto
 risiede fuori del territorio dello Stato contraente.
 3. Gli Stati contraenti estenderanno agli apolidi i vantaggi degli accordi conchiusi o
-che dovessero conchiudere tra di loro, concernenti la conservazione dei diritti acquisiti o in corso d’acquisizione in materia di sicurezza sociale, semprechè gli apolidi
+che dovessero conchiudere tra di loro, concernenti la conservazione dei diritti acquisiti o in corso d’acquisizione in materia di sicurezza sociale, sempreché gli apolidi
 adempiano le condizioni previste per i cittadini dei paesi firmatari di siffatti accordi.
 4. Gli Stati contraenti esaminano con benevolenza la possibilità di estendere agli
 apolidi, entro i limiti dei possibile, i vantaggi di accordi analoghi in vigore o che
@@ -376,7 +376,6 @@ straniero dalle sue autorità nazionali o per il loro tramite.
 3. I documenti o gli attestati rilasciati in tal modo sostituiscono gli atti ufficiali
 rilasciati agli stranieri dalle loro autorità nazionali o per il loro tramite e fanno fede
 fino a prova del contrario.
-4. Con riserva delle eccezioni che potrebbero essere ammesse in favore degli indigenti, per i servizi indicati nel presente articolo possono essere riscosse delle tasse,
 
 7
 
@@ -384,6 +383,7 @@ fino a prova del contrario.
 
 Apolidi
 
+4. Con riserva delle eccezioni che potrebbero essere ammesse in favore degli indigenti, per i servizi indicati nel presente articolo possono essere riscosse delle tasse,
 che devono tuttavia essere moderate e corrispondere a quelle imposte ai cittadini
 dello Stato di cui si tratta, per servizi analoghi.
 5. Le disposizioni dei presente articolo non pregiudicano affatto gli articoli 27 e 28.
@@ -406,7 +406,7 @@ Titoli di viaggio
 
 1. Gli Stati contraenti rilasciano agli apolidi che risiedono regolarmente sul loro
 territorio titoli di viaggio che permettano loro di viaggiare fuori di tale territorio,
-semprechè non vi si oppongano motivi impellenti di sicurezza nazionale o d’ordine
+sempreché non vi si oppongano motivi impellenti di sicurezza nazionale o d’ordine
 pubblico. Le disposizioni dell’allegato alla presente Convenzione sono applicabili a
 siffatti titoli. Gli Stati contraenti possono rilasciare un titolo di viaggio di questa
 natura a qualsiasi altro apolide che si trovi sul loro territorio; essi esamineranno con
@@ -683,7 +683,7 @@ Apolidi
 
 Paragrafo 8
 Le autorità competenti del paese nel quale l’apolide desidera recarsi devono, se sono
-disposte a permettergli l’entrata, apporre il loro visto sul titolo di viaggio, semprechè
+disposte a permettergli l’entrata, apporre il loro visto sul titolo di viaggio, sempreché
 un visto sia necessario.
 Paragrafo 9
 1. Gli Stati contraenti s’impegnano a rilasciare visti di transito agli apolidi che
@@ -726,10 +726,16 @@ Stato giuridico
 
 Paragrafo 15
 Il rilascio del titolo, come pure le iscrizioni che vi sono contenute, non determinano
-nè pregiudicano lo statuto del titolare, in particolare per quanto concerne la cittadinanza.
+né pregiudicano lo statuto del titolare, in particolare per quanto concerne la cittadinanza.
 Paragrafo 16
 Il rilascio del titolo non conferisce al titolare diritto alcuno alla protezione dei rappresentanti diplomatici e consolari dello Stato che rilascia il titolo, e non conferisce
 ipso facto, a questi rappresentanti, un diritto di protezione.
+
+15
+
+0.142.40
+
+Apolidi
 
 Modello del titolo di viaggio
 Si raccomanda che il titolo abbia la forma di un libretto (cm 15 × 10 circa), stampato
@@ -741,12 +747,6 @@ Copertina del libretto
 
 Titolo di viaggio
 (Convenzione del 28 settembre 1954)
-
-15
-
-0.142.40
-
-Apolidi
 
 No. .....................
 (1)
@@ -766,12 +766,16 @@ cittadinanza del titolare e non ha effetto alcuno sulla stessa.
 
 Il titolare è autorizzato a ritornare in ................... (indicazione del paese le
 cui autorità rilasciano il titolo) fino al ................. salvo indicazione qui
-appresso di una data posteriore. (Il periodo durante il quale il titolare è
-autorizzato a ritornare non deve essere inferiore a tre mesi, salvo il caso in
-cui il paese nel quale il titolare desidera recarsi non esige che tale documento
-implichi il diritto di rientro).
+appresso di una data posteriore. (Il periodo durante il quale il titolare è autorizzato a ritornare non deve essere inferiore a tre mesi, salvo il caso in cui il
+paese nel quale il titolare desidera recarsi non esige che tale documento implichi il diritto di rientro).
+
+16
+
+Stato giuridico
 
 3.
+
+0.142.40
 
 In caso di trasferimento del domicilio in un paese diverso da quello in cui il
 presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nuovamente, richiedere un nuovo titolo alle autorità competenti dei paese di residenza.
@@ -782,13 +786,13 @@ nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato5).
 
 5
 
-16
-
 La frase tra parentesi può venire inserita dai Governi che lo desiderano.
+
+17
 
 0.142.40
 
-Stato giuridico
+Apolidi
 
 (2)
 Luogo e data di nascita .................................................................................................
@@ -819,40 +823,56 @@ Sesso
 
 ..............................
 
-............................... ............................... ...............................
+...............................
 
 ..............................
 
-............................... ............................... ...............................
+...............................
 
 ..............................
 
-............................... ............................... ...............................
+...............................
 
 ..............................
 
-............................... ............................... ...............................
+...............................
+
+..............................
+
+...............................
+
+..............................
+
+...............................
+
+..............................
+
+...............................
+
+..............................
+
+...............................
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
-
-17
-
-0.142.40
-
-Apolidi
-
-(3)
-Fotografia del titolare e sigillo dell’autorità che rilascia il titolo Impronte digitali del
-titolare (facoltativo)
-Firma dei titolare:
-.....................................................................
-(Il presente titolo consta di 32 pagine, copertina esclusa)
 
 18
 
 0.142.40
 
 Stato giuridico
+
+(3)
+Fotografia del titolare e sigillo dell’autorità che rilascia il titolo Impronte digitali del
+titolare (facoltativo)
+Firma dei titolare:
+....................................................................
+(Il presente titolo consta di 32 pagine, copertina esclusa)
+
+19
+
+0.142.40
+
+Apolidi
 
 (4)
 1. Questo titolo è rilasciato per i paesi seguenti:
@@ -862,59 +882,12 @@ Stato giuridico
 2. Documento (i) sulla cui base il presente titolo è rilasciato:
 .......................................................................................................................................
 .......................................................................................................................................
-Rilasciato a ...................................................................................................................
+Rilasciato a ....................................................................................................................
 Data: ..............................................................................................................................
 Firma e sigillo dell’autorità che rilascia
 il titolo:
-....................................................................
+.....................................................................
 Tassa riscossa: .........................................
-(Il presente titolo consta di 32 pagine, copertina esclusa)
-
-19
-
-0.142.40
-
-Apolidi
-
-(5)
-Proroga
-Tassa riscossa: ....................................
-Fatto a ................................................
-
-dal
-
-.......................................................
-
-al
-
-.......................................................
-
-il
-
-.......................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
-Proroga
-Tassa riscossa: ....................................
-Fatto a ................................................
-
-dal
-
-.......................................................
-
-al
-
-.......................................................
-
-il
-
-.......................................................
-Firma e sigillo dell’autorità
-di proroga:
-.........................................................
-
 (Il presente titolo consta di 32 pagine, copertina esclusa)
 
 20
@@ -923,7 +896,7 @@ di proroga:
 
 Stato giuridico
 
-(6)
+(5)
 Proroga
 Tassa riscossa: ...................................
 Fatto a ................................................
@@ -971,6 +944,53 @@ di proroga:
 
 Apolidi
 
+(6)
+Proroga
+Tassa riscossa: ....................................
+Fatto a ................................................
+
+dal
+
+.......................................................
+
+al
+
+.......................................................
+
+il
+
+.......................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
+Proroga
+Tassa riscossa: ....................................
+Fatto a ................................................
+
+dal
+
+.......................................................
+
+al
+
+.......................................................
+
+il
+
+.......................................................
+Firma e sigillo dell’autorità
+di proroga:
+.........................................................
+
+(Il presente titolo consta di 32 pagine, copertina esclusa)
+
+22
+
+Stato giuridico
+
+0.142.40
+
 (7–32)
 Visti
 Iscrivere in ogni visto il nome del titolare.
@@ -980,13 +1000,13 @@ Iscrivere in ogni visto il nome del titolare.
 .......................................................................................................................................
 .......................................................................................................................................
 
-22
+23
 
 0.142.40
 
-Stato giuridico
+Apolidi
 
-Campo d'applicazione della convenzione il 19 marzo 2004
+Campo di applicazione il 18 settembre 20066
 Stati partecipanti
 
 Ratifica
@@ -994,79 +1014,62 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Algeria
-15 luglio
 Antigua e Barbuda*
-25 ottobre
-1° giugno
 Argentina*
 Armenia
-18 maggio
 Australia
-13 dicembre
 Azerbaigian
-16 agosto
 Barbados*
-6 marzo
 Belgio
-27 maggio
+Belize
 Bolivia
-6 ottobre
 Bosnia e Erzegovina
-1° settembre
 Botswana*
-25 febbraio
 Brasile
-13 agosto
 Ciad
-12 agosto
 Cina
-Hong Konga
-10 giugno
+Cina-Hong Kong*
 Corea (Sud)
-22 agosto
 Costa Rica
-2 novembre
 Croazia
-12 ottobre
 Danimarca*
-17 gennaio
 Ecuador
-2 ottobre
 Figi*
-12 giugno
 Finlandia*
-10 ottobre
 Francia*
-8 marzo
-Comore
-Guadalupa
-Guayana francese
-Martinica
-Nuova Caledonia
-Polinesia francese
-St. Pierre e Miquelon
-Territori della Costa francese
-dei Somali (anche territori
-francesi degli Afari e degli
-Issa o Gibuti)
 Germania*
-2 agosto
 Grecia
-4 novembre
 Guatemala*
-28 novembre
 Guinea
-21 marzo
 Irlanda*
-17 dicembre
 Israele
-23 dicembre
 Italia*
-3 dicembre
+Kiribati*
+Lesotho*
+Lettonia*
+Liberia
+Libia
+Lituania
 
-Entrata in vigore
+23 giugno
+15 luglio
+25 ottobre
+1° giugno
+18 maggio
+13 dicembre
+16 agosto
+6 marzo
+27 maggio
+14 settembre
+6 ottobre
+1° settembre
+25 febbraio
+13 agosto
+12 agosto
 
+2003 A
 1964 A
 1988 S
 1972 A
@@ -1075,39 +1078,58 @@ Entrata in vigore
 1996 A
 1972
 1960
+2006 A
 1983 A
 1993 S
 1969
 1996
 1999 A
 
+22 settembre 2003
 13 ottobre
-1° novembre
-30 agosto
-16 agosto
-13 marzo
-14 novembre
-30 novembre
-25 agosto
-4 gennaio
-6 marzo
-30 settembre
-11 novembre
-10 novembre
-
 1964
-1981
+1° novembre 1981
+30 agosto
 1972
+16 agosto
 1994
+13 marzo
 1974
-1996
+14 novembre 1996
+30 novembre 1960
+25 agosto
 1960
-1960
+13 dicembre 2006
+4 gennaio
 1984
+6 marzo
 1992
-1966
-1996
-1999
+30 settembre 1966
+11 novembre 1996
+10 novembre 1999
+
+10 giugno
+22 agosto
+2 novembre
+12 ottobre
+17 gennaio
+2 ottobre
+12 giugno
+10 ottobre
+8 marzo
+2 agosto
+4 novembre
+28 novembre
+21 marzo
+17 dicembre
+23 dicembre
+3 dicembre
+29 novembre
+4 novembre
+5 novembre
+11 settembre
+16 maggio
+7 febbraio
 
 1997
 1962 A
@@ -1118,6 +1140,19 @@ Entrata in vigore
 1972
 1968 A
 1960
+1976
+1975 A
+2000
+1962 A
+1962 A
+1958
+1962
+1983 S
+1974
+1999 A
+1964 A
+1989 A
+2000 A
 
 1° luglio
 20 novembre
@@ -1128,15 +1163,27 @@ Entrata in vigore
 10 ottobre
 8 gennaio
 6 giugno
-8 marzo
-8 marzo
-8 marzo
-8 marzo
-8 marzo
-8 marzo
-8 marzo
+24 gennaio
+2 febbraio
+26 febbraio
+19 giugno
+17 marzo
+23 marzo
+3 marzo
+12 luglio
+4 ottobre
+3 febbraio
+10 dicembre
+14 agosto
+7 maggio
 
-1997
+6
+
+24
+
+Entrata in vigore
+
+1999
 1962
 1978
 1991
@@ -1145,24 +1192,6 @@ Entrata in vigore
 1970
 1969
 1960
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-
-8 marzo
-24 gennaio
-2 febbraio
-26 febbraio
-19 giugno
-17 marzo
-23 marzo
-3 marzo
-
-1960
 1977
 1976
 2001
@@ -1170,194 +1199,15 @@ Entrata in vigore
 1963
 1959
 1963
-
-1976
-1975 A
-2000
-1962 A
-1962 A
-1958
-1962
-
-23
-
-0.142.40
-
-Stati partecipanti
-
-Apolidi
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Kiribati*
-29 novembre
-Lesotho*
-4 novembre
-Lettonia*
-5 novembre
-Liberia
-11 settembre
-Libia
-16 maggio
-Lituania
-7 febbraio
-Lussemburgo
-27 giugno
-Macedonia
-18 gennaio
-Messico*
-7 giugno
-Norvegia
-19 novembre
-12 aprile
-Paesi Bassi*
-Guayana olandese*
-Suriname*
-Regno Unito
-16 aprile
-Aden
-Basutoland*
-Bechuanaland*
-Bermuda
-Borneo del Nord*
-Gambia*
-Guiana britannica*
-Honduras britannico*
-Indie occidentali*
-Isole Falkland*
-Isole Gilbert e Ellice (Tuvalu)*
-Isole Salomone britanniche*
-Isole Vergini britanniche
-Isole del Canale*
-Kenya*
-Malta
-Maurizio*
-Niassa*
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-Sarawak
-Seicelle
-Singapore*
-Zanzibar
-Saint Vincent e Grenadine*
-27 aprile
-Serbia e Montenegro
-12 marzo
-Slovacchia*
-3 aprile
-Slovenia
-6 luglio
-24
-
-Entrata in vigore
-
-1983 S
-1974
-1999 A
-1964 A
-1989 A
-2000 A
-1960
-1994 S
-2000 A
-1956
-1962
-1959
-
-1999 S
-2001 S
-2000 A
-1992 S
-
-12 luglio
-4 ottobre
-3 febbraio
-10 dicembre
-14 agosto
-7 maggio
-25 settembre
-17 settembre
-5 settembre
-17 febbraio
-11 luglio
-12 aprile
-12 aprile
-15 luglio
-19 marzo
-7 dicembre
-7 dicembre
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-
 1979
 1966
 2000
 1964
 1989
 2000
-1960
-1991
-2000
-1957
-1962
-1962
-1962
-1959
-1962
-1959
-1959
-1962
-1962
-1962
-1962
-1962
-1962
-1962
 
-19 marzo
-19 marzo
-19 marzo
-16 aprile
-19 marzo
-19 marzo
-19 marzo
-9 dicembre
-
-1962
-1962
-1962
-1959
-1962
-1962
-1962
-1959
-
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-19 marzo
-27 ottobre
-27 aprile
-2 luglio
-25 giugno
-
-1962
-1962
-1962
-1962
-1962
-1979
-1992
-2000
-1991
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.142.40
 
@@ -1370,6 +1220,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Lussemburgo
+Macedonia
+Messico*
+Norvegia
+Paesi Bassi*
+Regno Unito*
+Repubblica Ceca*
+Romania*
+Saint Vincent e Grenadine*
+Senegal
+Serbia
+Slovacchia*
+Slovenia
 Spagna*
 Svezia*
 Svizzera
@@ -1378,37 +1243,66 @@ Trinidad e Tobago
 Tunisia
 Uganda
 Ungheria*
+Uruguay
 Zambia*
 Zimbabwe
 
+27 giugno
+1960
+18 gennaio
+1994 S
+7 giugno
+2000 A
+19 novembre 1956
+12 aprile
+1962
+16 aprile
+1959
+19 luglio
+2004 A
+27 gennaio
+2006 A
+27 aprile
+1999 S
+21 settembre 2005 A
+12 marzo
+2001 S
+3 aprile
+2000 A
+6 luglio
+1992 S
 12 maggio
-2 aprile
-3 luglio
-16 novembre
-11 aprile
-29 luglio
-15 aprile
-21 novembre
-1° novembre
-1° dicembre
-
-*
-
-a
-
-Entrata in vigore
-
 1997 A
+2 aprile
 1965
+3 luglio
 1972
-1999 A
+16 novembre 1999 A
+11 aprile
 1966
+29 luglio
 1969 A
+15 aprile
 1965 A
-2001 A
-1974
-1998 S
+21 novembre 2001 A
+2 aprile
+2004 A
+1° novembre 1974
+1° dicembre 1998 S
 
+25 settembre
+17 settembre
+5 settembre
+17 febbraio
+11 luglio
+17 luglio
+17 ottobre
+27 aprile
+27 ottobre
+20 dicembre
+27 aprile
+2 luglio
+25 giugno
 10 agosto
 1° luglio
 1° ottobre
@@ -1417,9 +1311,25 @@ Entrata in vigore
 27 ottobre
 14 luglio
 19 febbraio
+1° luglio
 24 ottobre
 18 aprile
 
+*
+
+1960
+1991
+2000
+1957
+1962
+1959
+2004
+2006
+1979
+2005
+1992
+2000
+1991
 1997
 1965
 1972
@@ -1428,19 +1338,15 @@ Entrata in vigore
 1969
 1965
 2002
+2004
 1964
 1980
 
-Riserve e dichiarazioni, vedi qui appresso
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
 
 25
 
