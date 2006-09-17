@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20040319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20040319-de-pdf-a.pdf"
+version: "2006-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 6. Juli 2004)
+(Stand am 7. November 2006)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -102,7 +102,7 @@ Art. 4
 Religion
 
 Die vertragschliessenden Staaten gewähren den Staatenlosen auf ihrem Gebiet eine
-mindestens ebenso günstige Behandlung in bezug auf die Freiheit in der Religionsausübung und die Freiheit des Religionsunterrichts ihrer Kinder wie den eigenen
+mindestens ebenso günstige Behandlung in Bezug auf die Freiheit in der Religionsausübung und die Freiheit des Religionsunterrichts ihrer Kinder wie den eigenen
 Staatsangehörigen.
 Art. 5
 
@@ -129,11 +129,10 @@ Art. 7
 
 Befreiung vom Erfordernis der Gegenseitigkeit
 
-1. Unter Vorbehalt der in diesem Übereinkommen vorgesehenen günstigeren Bestimmungen gewährt jeder vertragschliessende Staat den Staatenlosen die Behandlung, die er Ausländern im allgemeinen gewährt.
+1. Unter Vorbehalt der in diesem Übereinkommen vorgesehenen günstigeren Bestimmungen gewährt jeder vertragschliessende Staat den Staatenlosen die Behandlung, die er Ausländern im Allgemeinen gewährt.
 2. Nach dreijährigem Aufenthalt sind die Staatenlosen in den vertragschliessenden
-Staaten von der Gegenseitigkeit in bezug auf die gesetzlichen Bestimmungen befreit.
-3. Die vertragschliessenden Staaten gewähren den Staatenlosen weiterhin die Rechte
-und Vergünstigungen, die ihnen ohne Rücksicht auf Gegenseitigkeit schon beim
+Staaten von der Gegenseitigkeit in Bezug auf die gesetzlichen Bestimmungen befreit.
+3. Die vertragschliessenden Staaten gewähren den Staatenlosen weiterhin die Rechte und Vergünstigungen, die ihnen ohne Rücksicht auf Gegenseitigkeit schon beim
 Inkrafttreten dieses Übereinkommens zukamen.
 4. Die vertragschliessenden Staaten prüfen wohlwollend die Möglichkeit, den
 Staatenlosen bei fehlender Gegenseitigkeit weiter gehende Rechte und Vergünstigungen als die zu gewähren, auf die sie nach den Absätzen 2 und 3 Anspruch erheben können, sowie ferner die Möglichkeit, Staatenlose, die die Voraussetzungen
@@ -158,14 +157,16 @@ Vorläufige Massnahmen
 Keine Bestimmung dieses Übereinkommens hindert einen vertragschliessenden
 Staat daran, in Kriegszeiten oder bei andern schwerwiegenden und aussergewöhnlichen Umständen gegenüber einer bestimmten Person vorübergehend die für die
 Staatssicherheit erforderlichen Massnahmen zu ergreifen, bis abgeklärt ist, ob die
-Person tatsächlich staatenlos ist und ob die gegen sie ergriffenen Massnahmen im
-Interesse der Staatssicherheit aufrechterhalten bleiben müssen.
+
 3
 
 0.142.40
-Art. 10
 
 Staatenlose
+
+Person tatsächlich staatenlos ist und ob die gegen sie ergriffenen Massnahmen im
+Interesse der Staatssicherheit aufrechterhalten bleiben müssen.
+Art. 10
 
 Fortdauer des Aufenthaltes
 
@@ -203,10 +204,10 @@ Art. 13
 
 Bewegliches und unbewegliches Eigentum
 
-Die vertragschliessenden Staaten gewähren den Staatenlosen in bezug auf den Erwerb von beweglichem und unbeweglichem Eigentum und den dazu gehörenden
-Rechten und in bezug auf Miet- und andere Verträge über bewegliches und unbewegliches Eigentum eine möglichst günstige Behandlung, die auf alle Fälle nicht
+Die vertragschliessenden Staaten gewähren den Staatenlosen in Bezug auf den
+Erwerb von beweglichem und unbeweglichem Eigentum und den dazu gehörenden
+Rechten und in Bezug auf Miet- und andere Verträge über bewegliches und unbewegliches Eigentum eine möglichst günstige Behandlung, die auf alle Fälle nicht
 ungünstiger ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gewährt wird.
-
 4
 
 0.142.40
@@ -217,7 +218,7 @@ Art. 14
 
 Geistiges und gewerbliches Eigentum
 
-In bezug auf den Schutz des gewerblichen Eigentums, insbesondere von Erfindungen, technischen Plänen, Modellen, Fabrikmarken, Handelsfirmen, und auf den
+In Bezug auf den Schutz des gewerblichen Eigentums, insbesondere von Erfindungen, technischen Plänen, Modellen, Fabrikmarken, Handelsfirmen, und auf den
 Schutz von Werken der Literatur, Kunst und Wissenschaft geniessen Staatenlose im
 Land, wo sie ihren gewöhnlichen Aufenthalt haben, den Schutz, der den eigenen
 Staatsangehörigen gewährt wird. Im Gebiet eines andern vertragschliessenden
@@ -228,8 +229,8 @@ Art. 15
 Vereinsrecht
 
 Die vertragschliessenden Staaten gewähren den Staatenlosen, die sich rechtmässig
-auf ihrem Gebiet aufhalten, in bezug auf Vereinigungen zu unpolitischen und nicht
-auf Erwerb gerichteten Zwecken sowie in bezug auf Gewerkschaften eine möglichst
+auf ihrem Gebiet aufhalten, in Bezug auf Vereinigungen zu unpolitischen und nicht
+auf Erwerb gerichteten Zwecken sowie in Bezug auf Gewerkschaften eine möglichst
 günstige Behandlung, die auf alle Fälle nicht ungünstiger ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gewährt wird.
 Art. 16
 
@@ -240,7 +241,7 @@ zu den Gerichten.
 2. Staatenlosen wird im vertragschliessenden Staat, wo sie ihren gewöhnlichen
 Aufenthalt haben, hinsichtlich der Zulassung vor Gericht, einschliesslich des Armenrechts und der Befreiung von der cautio judicatum solvi, die gleiche Behandlung
 zuteil wie den Angehörigen dieses Staates.
-3. In den vertragschliessenden Staaten, in denen ein Staatenloser nicht seinen gewöhnlichen Aufenthalt hat, geniesst er in bezug auf die in Absatz 2 erwähnten
+3. In den vertragschliessenden Staaten, in denen ein Staatenloser nicht seinen gewöhnlichen Aufenthalt hat, geniesst er in Bezug auf die in Absatz 2 erwähnten
 Rechte die gleiche Behandlung wie ein Angehöriger des Landes, in dem er seinen
 gewöhnlichen Aufenthalt hat.
 
@@ -249,11 +250,11 @@ Art. 17
 
 Stellenantritt
 
-1. Die vertragschliessenden Staaten gewähren Staatenlosen, die sich rechtmässig auf
-ihrem Gebiet aufhalten, in bezug auf den Stellenantritt eine möglichst günstige
+1. Die vertragschliessenden Staaten gewähren Staatenlosen, die sich rechtmässig
+auf ihrem Gebiet aufhalten, in Bezug auf den Stellenantritt eine möglichst günstige
 Behandlung, die auf alle Fälle nicht ungünstiger ist als die, welche Ausländern im
 allgemeinen unter den gleichen Umständen gewährt wird.
-2. Die vertragschliessenden Staaten prüfen wohlwollend die Möglichkeit, Massnahmen zu treffen, um die Rechte aller Staatenlosen in bezug auf den Stellenantritt
+2. Die vertragschliessenden Staaten prüfen wohlwollend die Möglichkeit, Massnahmen zu treffen, um die Rechte aller Staatenlosen in Bezug auf den Stellenantritt
 den eigenen Staatsangehörigen anzugleichen, insbesondere der Staatenlosen, die auf
 Grund eines Anwerbungsprogramms für Arbeitskräfte oder eines Einwanderungsplanes in ihr Gebiet gekommen sind.
 
@@ -267,7 +268,7 @@ Staatenlose
 Selbständige Erwerbstätigkeit
 
 Die vertragschliessenden Staaten gewähren den Staatenlosen, die sich rechtmässig
-auf ihrem Gebiet aufhalten, in bezug auf die selbständige Erwerbstätigkeit in der
+auf ihrem Gebiet aufhalten, in Bezug auf die selbständige Erwerbstätigkeit in der
 Landwirtschaft, Industrie, im Gewerbe und Handel sowie auf die Gründung von
 Handels- oder Industriefirmen eine möglichst günstige Behandlung, die auf alle
 Fälle nicht ungünstiger ist als die, welche Ausländern im allgemeinen unter den
@@ -292,16 +293,15 @@ Art. 21
 
 Unterkunft
 
-In bezug auf die Unterkunft gewähren die vertragschliessenden Staaten, soweit diese
-Frage durch Gesetze und Verordnungen geregelt ist oder unter der Kontrolle der
-öffentlichen Behörden steht, den Staatenlosen, die sich rechtmässig auf ihrem Gebiet
-aufhalten, eine möglichst günstige Behandlung, die auf alle Fälle nicht ungünstiger
-ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gewährt wird.
+In Bezug auf die Unterkunft gewähren die vertragschliessenden Staaten, soweit
+diese Frage durch Gesetze und Verordnungen geregelt ist oder unter der Kontrolle
+der öffentlichen Behörden steht, den Staatenlosen, die sich rechtmässig auf ihrem
+Gebiet aufhalten, eine möglichst günstige Behandlung, die auf alle Fälle nicht ungünstiger ist als die, welche Ausländern im allgemeinen unter den gleichen Umständen gewährt wird.
 Art. 22
 
 Öffentlicher Unterricht
 
-1. Die vertragschliessenden Staaten gewähren Staatenlosen in bezug auf den Unterricht in den Primarschulen die gleiche Behandlung wie den eigenen Staatsangehörigen.
+1. Die vertragschliessenden Staaten gewähren Staatenlosen in Bezug auf den Unterricht in den Primarschulen die gleiche Behandlung wie den eigenen Staatsangehörigen.
 2. Die vertragschliessenden Staaten gewähren den Staatenlosen hinsichtlich des
 Unterrichts in andern als den Primarschulen, insbesondere was die Zulassung zum
 Studium, die Anerkennung von ausländischen Studienzeugnissen, Diplomen und
@@ -327,7 +327,7 @@ Art. 24
 Arbeitsgesetzgebung und soziale Sicherheit
 
 1. Die vertragschliessenden Staaten gewähren den rechtmässig auf ihrem Gebiet
-sich aufhaltenden Staatenlosen die gleiche Behandlung wie den eigenen Staatsangehörigen in bezug auf:
+sich aufhaltenden Staatenlosen die gleiche Behandlung wie den eigenen Staatsangehörigen in Bezug auf:
 a)
 
 Entlöhnung mit Einschluss der Familienzulagen, die Bestandteil des Lohnes
@@ -388,7 +388,7 @@ Freizügigkeit
 
 Jeder vertragschliessende Staat räumt den Staatenlosen, die sich rechtmässig auf
 seinem Gebiet aufhalten, das Recht ein, dort ihren Aufenthaltsort zu wählen und sich
-frei zu bewegen, vorbehältlich der Bestimmungen, die unter den gleichen Umständen für Ausländer im allgemeinen gelten.
+frei zu bewegen, vorbehältlich der Bestimmungen, die unter den gleichen Umständen für Ausländer im Allgemeinen gelten.
 Art. 27
 
 Identitätsausweise
@@ -471,8 +471,8 @@ Art. 34
 
 Regelung von Streitigkeiten
 
-Jede Streitigkeit zwischen den Parteien dieses Übereinkommens über dessen Auslegung oder Durchführung, die auf andere Weise nicht beigelegt werden kann, ist auf
-Begehren einer der an der Streitigkeit beteiligten Parteien dem Internationalen
+Jede Streitigkeit zwischen den Parteien dieses Übereinkommens über dessen Auslegung oder Durchführung, die auf andere Weise nicht beigelegt werden kann, ist
+auf Begehren einer der an der Streitigkeit beteiligten Parteien dem Internationalen
 Gerichtshof zu unterbreiten.
 Art. 35
 
@@ -531,13 +531,13 @@ Im Falle eines Bundesstaates oder eines Staates, der kein Einheitsstaat ist, fin
 nachstehende Bestimmungen Anwendung:
 a)
 
-in bezug auf die Artikel dieses Übereinkommens, deren Durchführung in die
+in Bezug auf die Artikel dieses Übereinkommens, deren Durchführung in die
 Zuständigkeit der gesetzgebenden Organe des Bundes fällt, sind die Verpflichtungen der Bundesregierung die gleichen wie die von Staaten, die nicht
 Bundesstaaten sind;
 
 b)
 
-in bezug auf die Artikel dieses Übereinkommens, deren Durchführung in die
+in Bezug auf die Artikel dieses Übereinkommens, deren Durchführung in die
 Zuständigkeit der Gesetzgebung jedes der Gliedstaaten, Provinzen oder Kantone fällt, die nach der Bundesverfassung nicht verpflichtet sind, gesetzgeberische Massnahmen zu ergreifen, wird die Bundesregierung diese Artikel so
 bald als möglich den zuständigen Behörden der Gliedstaaten, Provinzen oder
 Kantone befürwortend zur Kenntnis bringen;
@@ -547,7 +547,7 @@ c)
 ein Bundesstaat, der Vertragspartei dieses Übereinkommens ist, wird auf das
 ihm vom Generalsekretär der Vereinten Nationen übermittelte Begehren jedes anderen vertragschliessenden Staates eine Darstellung der im Bund oder
 seinen Gliedstaaten geltenden gesetzlichen Bestimmungen und der Praxis in
-bezug auf irgendeine Bestimmung des Übereinkommens geben; darin soll
+Bezug auf irgendeine Bestimmung des Übereinkommens geben; darin soll
 dargelegt werden, inwieweit diese Bestimmung durch einen gesetzgeberischen Akt oder eine andere Massnahme wirksam geworden ist.
 
 Art. 38
@@ -591,7 +591,7 @@ Revision
 
 1. Jeder vertragschliessende Staat kann jederzeit durch eine an den Generalsekretär
 der Vereinten Nationen zu richtende Mitteilung die Revision dieses Übereinkommens verlangen.
-2. Die Generalversammlung der Vereinten Nationen empfiehlt die in bezug auf
+2. Die Generalversammlung der Vereinten Nationen empfiehlt die in Bezug auf
 dieses Begehren gegebenenfalls zu treffenden Massnahmen.
 Art. 42
 
@@ -599,10 +599,12 @@ Mitteilungen des Generalsekretärs der Vereinten Nationen
 
 Der Generalsekretär der Vereinten Nationen macht allen Mitgliedstaaten der Vereinten Nationen sowie den in Artikel 35 bezeichneten Nichtmitgliedstaaten Mitteilung
 über:
+
+12
+
 a)
 
-die Unterzeichnungen, Ratifikationen und Betrittserklärungen gemäss Artikel
-35;
+die Unterzeichnungen, Ratifikationen und Beitrittserklärungen gemäss Artikel 35;
 
 b)
 
@@ -625,15 +627,12 @@ f)
 
 die Revisionsbegehren gemäss Artikel 41.
 
-Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten dieses
-Übereinkommen im Namen ihrer Regierungen unterzeichnet.
-
-12
-
 Rechtsstellung
 
 0.142.40
 
+Zu Urkund dessen haben die gehörig bevollmächtigten Unterzeichneten dieses
+Übereinkommen im Namen ihrer Regierungen unterzeichnet.
 Geschehen zu New York, am achtundzwanzigsten September eintausendneunhundertvierundfünfzig, in einer einzigen Ausfertigung, deren englischer, spanischer und
 französischer Wortlaut gleichermassen verbindlich ist, die in den Archiven der
 Organisation der Vereinten Nationen hinterlegt wird und von welcher allen Mitgliedstaaten der Vereinten Nationen sowie den in Artikel 35 bezeichneten Nichtmitgliedstaaten beglaubigte Abschriften übermittelt werden.
@@ -713,7 +712,7 @@ den Inhaber, vorbehältlich eines anders lautenden Vermerks, jederzeit während 
 Gültigkeitsdauer des Ausweises in das Gebiet des ausstellenden Staates zurückzukehren. Die Frist zur Rückkehr darf aber nicht weniger als drei Monate betragen,
 ausser wenn das Land, in welches der Staatenlose reisen will, keine Rückkehrgarantie im Reiseausweis verlangt.
 2. Unter Vorbehalt von Absatz 1 kann jeder vertragschliessende Staat verlangen,
-dass sich der Inhaber des Ausweises allen Formalitäten unterwirft, die in bezug auf
+dass sich der Inhaber des Ausweises allen Formalitäten unterwirft, die in Bezug auf
 Ausreise oder Rückkehr in das Land vorgeschrieben werden können.
 Paragraph 14
 Die Bestimmungen dieses Anhanges, mit Ausnahme von Paragraph 13, berühren in
@@ -727,8 +726,9 @@ Aufenthalt, die Niederlassung und die Ausreise regeln.
 Staatenlose
 
 Paragraph 15
-Weder die Abgabe des Ausweises noch die eingetragenen Vermerke bestimmen oder
-berühren den Status des Inhabers, insbesondere was die Staatsangehörigkeit anbelangt.
+Weder die Abgabe des Ausweises noch die eingetragenen Vermerke bestimmen
+oder berühren den Status des Inhabers, insbesondere was die Staatsangehörigkeit
+anbelangt.
 Paragraph 16
 Die Ausstellung des Ausweises gibt dem Inhaber keinen Anspruch auf diplomatischen oder konsularischen Schutz des Staates, der den Ausweis abgegeben hat, und
 überträgt nicht ipso facto dessen Vertretern Schutzbefugnisse.
@@ -769,8 +769,7 @@ Inhabers nicht vor und hat auf diese keinen Einfluss.
 Der Inhaber ist berechtigt, bis zum ................... , wenn nachstehend kein
 späteres Datum angegeben ist, nach ................. zurückzukehren. (Hier ist das
 Land anzugeben, dessen Behörden den Ausweis ausstellen. Der Zeitraum,
-während dessen es dem Inhaber erlaubt ist, zurückzukehren, darf nicht weniger als drei Monate betragen, ausser wenn das Land, in welches der Inhaber
-reisen will, keine Rückkehrgarantie im Ausweis verlangt.
+während dessen es dem Inhaber erlaubt ist, zurückzukehren, darf nicht weniger als drei Monate betragen, ausser wenn das Land, in welches der Inhaber reisen will, keine Rückkehrgarantie im Ausweis verlangt.
 
 17
 
@@ -780,9 +779,7 @@ reisen will, keine Rückkehrgarantie im Ausweis verlangt.
 Staatenlose
 
 Lässt sich der Inhaber in einem anderen Lande nieder als dem, in dem der
-Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen
-neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde,
-die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn
+Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde, die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn
 ausgestellt hat, zurückzuschicken.5
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
@@ -845,6 +842,7 @@ Geschlecht
 
 ...............................
 
+(Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 5
 
 18
@@ -856,7 +854,6 @@ werden.
 
 Rechtsstellung
 
-(Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 (3)
 Lichtbild des Inhabers und Stempel der den Ausweis ausstellenden Behörde. Fingerabdrücke des Inhabers (wenn erforderlich).
 Unterschrift des Inhabers
@@ -951,15 +948,14 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung
 
-Geltungsbereich des Übereinkommens am 19. März 2004
+Geltungsbereich am 18. September 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Albanien
 Algerien
 Antigua und Barbuda*
 Argentinien*
@@ -968,6 +964,7 @@ Aserbaidschan
 Australien
 Barbados*
 Belgien
+Belize
 Bolivien
 Bosnien und Herzegowina
 Botsuana*
@@ -981,18 +978,6 @@ Ecuador
 Fidschi*
 Finnland*
 Frankreich*
-Französisch Guyana
-Französisch Polynesien
-Guadeloupe
-Komoren
-Martinique
-Neukaledonien
-St. Pierre und Miquelon
-Territorium Französische
-Somaliküste (auch
-Französisches Afar- und
-Issa-Territorium oder
-Dschibuti)
 Griechenland
 Guatemala*
 Guinea
@@ -1002,7 +987,15 @@ Italien*
 Kiribati*
 Korea (Süd-)
 Kroatien
+Lesotho*
+Lettland*
+Liberia
+Libyen
+Litauen
+Luxemburg
+Mazedonien
 
+23. Juni
 15. Juli
 25. Oktober
 1. Juni
@@ -1011,11 +1004,13 @@ Kroatien
 13. Dezember
 6. März
 27. Mai
+14. September
 6. Oktober
 1. September
 25. Februar
 13. August
 
+2003
 1964 B
 1988 N
 1972 B
@@ -1024,11 +1019,13 @@ Kroatien
 1973 B
 1972
 1960
+2006 B
 1983 B
 1993 N
 1969
 1996
 
+22. September
 13. Oktober
 1. November
 30. August
@@ -1037,11 +1034,13 @@ Kroatien
 13. März
 30. November
 25. August
+13. Dezember
 4. Januar
 6. März
 30. September
 11. November
 
+2003
 1964
 1981
 1972
@@ -1050,6 +1049,7 @@ Kroatien
 1974
 1960
 1960
+2006
 1984
 1992
 1966
@@ -1063,48 +1063,6 @@ Kroatien
 12. Juni
 10. Oktober
 8. März
-
-1997
-1977
-1956
-1976
-1970
-1972
-1968 B
-1960
-
-1. Juli
-31. Januar
-16. April
-24. Januar
-31. Dezember
-10. Oktober
-8. Januar
-6. Juni
-8. März
-8. März
-8. März
-8. März
-8. März
-8. März
-8. März
-
-1997
-1978
-1956
-1977
-1970
-1970
-1969
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-
 4. November
 28. November
 21. März
@@ -1114,7 +1072,22 @@ Kroatien
 29. November
 22. August
 12. Oktober
+4. November
+5. November
+11. September
+16. Mai
+7. Februar
+27. Juni
+18. Januar
 
+1997
+1977
+1956
+1976
+1970
+1972
+1968 B
+1960
 1975 B
 2000
 1962 B
@@ -1124,8 +1097,22 @@ Kroatien
 1983 N
 1962 B
 1992 N
+1974
+1999 B
+1964 B
+1989 B
+2000 B
+1960
+1994 N
 
-8. März
+1. Juli
+31. Januar
+16. April
+24. Januar
+31. Dezember
+10. Oktober
+8. Januar
+6. Juni
 2. Februar
 26. Februar
 19. Juni
@@ -1135,7 +1122,21 @@ Kroatien
 12. Juli
 20. November
 8. Oktober
+4. Oktober
+3. Februar
+10. Dezember
+14. August
+7. Mai
+25. September
+17. September
 
+1997
+1978
+1956
+1977
+1970
+1970
+1969
 1960
 1976
 2001
@@ -1146,6 +1147,21 @@ Kroatien
 1979
 1962
 1991
+1966
+2000
+1964
+1989
+2000
+1960
+1991
+
+6
+
+In-Kraft-Treten
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 23
 
 0.142.40
@@ -1158,261 +1174,143 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Lesotho*
-Lettland*
-Liberia
-Libyen
-Litauen
-Luxemburg
-Mazedonien
 Mexiko*
 Niederlande*
-Niederländisch Guayana*
-Suriname*
 Norwegen
+Rumänien*
 Sambia*
-St. Vincent und die
-Grenadinen*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Senegal
+Serbien
 Simbabwe
 Slowakei*
 Slowenien
 Spanien*
+St. Vincent und die
+Grenadinen*
 Swasiland
 Trinidad und Tobago
 Tschad
+Tschechische Republik*
 Tunesien
 Uganda
 Ungarn*
+Uruguay
 Vereinigtes Königreich*
-Aden
-Basutoland*
-Bermudas
-Betschuanaland*
-Borneo-Nord*
-Britisch-Guayana*
-Britisch-Honduras*
-Britische Jungferninseln
-Britische Salomon-Inseln*
-Falklandinseln*
-Gambia*
-Gilbert- und Ellice-Inseln*
-Kanalinseln*
-Kenia*
-Malta
 
-4. November
-5. November
-11. September
-16. Mai
-7. Februar
-27. Juni
-18. Januar
 7. Juni
 12. April
-
-1974
-1999 B
-1964 B
-1989 B
-2000 B
-1960
-1994 N
-2000 B
-1962
-
 19. November
+27. Januar
 1. November
-
-1956
-1974
-
-27. April
 2. April
 3. Juli
+21. September
 12. März
 1. Dezember
 3. April
 6. Juli
 12. Mai
-16. November
-11. April
-12. August
-29. Juli
-15. April
-21. November
-16. April
 
-1999 N
+2000 B
+1962
+1956
+2006 B
+1974
 1965
 1972
+2005 B
 2001 N
 1998 N
 2000 B
 1992 N
 1997 B
-1999 B
-1966
-1999 B
-1969 B
-1965 B
-2001 B
-1959
 
-24
-
-In-Kraft-Treten
-
-4. Oktober
-3. Februar
-10. Dezember
-14. August
-7. Mai
-25. September
-17. September
 5. September
 11. Juli
-12. April
-12. April
 17. Februar
+27. April
 24. Oktober
-
-1966
-2000
-1964
-1989
-2000
-1960
-1991
-2000
-1962
-1962
-1962
-1957
-1964
-
-27. Oktober
 1. Juli
 1. Oktober
+20. Dezember
 27. April
 18. April
 2. Juli
 25. Juni
 10. August
-14. Februar
-31. August
-10. November
-27. Oktober
-14. Juli
-19. Februar
-15. Juli
-19. März
-7. Dezember
-19. März
-7. Dezember
-19. März
-19. März
-19. März
-19. März
-19. März
-19. März
-19. März
-19. März
-16. April
-19. März
-19. März
 
-1979
+2000
+1962
+1957
+2006
+1964
 1965
 1972
+2005
 1992
 1980
 2000
 1991
 1997
+
+27. April
+16. November
+11. April
+12. August
+19. Juli
+29. Juli
+15. April
+21. November
+2. April
+16. April
+
+1999 N
+1999 B
+1966
+1999 B
+2004 B
+1969 B
+1965 B
+2001 B
+2004 B
+1959
+
+27. Oktober
+14. Februar
+31. August
+10. November
+17. Oktober
+27. Oktober
+14. Juli
+19. Februar
+1. Juli
+15. Juli
+
+1979
 2000
 1962
 1999
+2004
 1969
 1965
 2002
+2004
 1959
-1962
-1959
-1962
-1959
-1962
-1962
-1962
-1962
-1962
-1962
-1962
-1962
-1959
-1962
-1962
 
-0.142.40
-
-Rechtsstellung
-
-Vertragsstaaten
-
-Mauritius*
-Njassaland*
-Sansibar
-Sarawak
-Seychellen
-Singapur*
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-Westindien*
 *
 
 a
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+24
 
 In-Kraft-Treten
 
-19. März
-9. Dezember
-19. März
-19. März
-19. März
-19. März
-
-1962
-1959
-1962
-1962
-1962
-1962
-
-19. März
-19. März
-
-1962
-1962
-
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-
-25
-
-0.142.40
-
-26
-
-Staatenlose

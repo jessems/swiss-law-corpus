@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2004-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20040319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20040319-fr-pdf-a.pdf"
+version: "2006-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20060918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20060918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 6 juillet 2004)
+(Etat le 7 novembre 2006)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -30,7 +30,8 @@ Unies ont affirmé ce principe que les êtres humains, sans discrimination, doiv
 jouir des droits de l’homme et des libertés fondamentales,
 Considérant que l’Organisation des Nations Unies a, à plusieurs reprises, manifesté
 la profonde sollicitude qu’elle éprouve pour les apatrides et qu’elle s’est préoccupée
-d’assurer à ceux-ci l’exercice le plus large possible des droits de l’homme et des libertés fondamentales,
+d’assurer à ceux-ci l’exercice le plus large possible des droits de l’homme et des
+libertés fondamentales,
 Considérant que seuls les apatrides qui sont aussi des réfugiés peuvent bénéficier de
 la convention du 28 juillet 19513 relative au statut des réfugiés et qu’il existe de
 nombreux apatrides auxquels ladite Convention n’est pas applicable,
@@ -146,7 +147,8 @@ En ce qui concerne les mesures exceptionnelles qui peuvent être prises contre l
 Etat déterminé, les Etats contractants n’appliqueront pas ces mesures à un apatride
 uniquement parce qu’il a possédé la nationalité de l’Etat en question. Les Etats
 contractants qui, de par leur législation, ne peuvent appliquer le principe général
-consacré dans cet article, accorderont dans des cas appropriés des dispenses en faveur de tels apatrides.
+consacré dans cet article, accorderont dans des cas appropriés des dispenses en
+faveur de tels apatrides.
 Art. 9
 
 Mesures provisoires
@@ -170,8 +172,7 @@ séjour forcé comptera comme résidence régulière sur ce territoire.
 Apatrides
 
 2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
-deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette
-Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
+deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
 déportation seront considérées, à toutes les fins pour lesquelles une résidence ininterrompue est nécessaire, comme ne constituant qu’une seule période ininterrompue.
 Art. 11
 
@@ -224,8 +225,9 @@ Droit d’association
 
 Les Etats contractants accorderont aux apatrides qui résident régulièrement sur leur
 territoire, en ce qui concerne les associations à but non politique et non lucratif et les
-syndicats professionnels, un traitement aussi favorable que possible et, de toute façon, un traitement qui ne soit pas moins favorable que celui qui est accordé, dans les
-mêmes circonstances, aux étrangers en général.
+syndicats professionnels, un traitement aussi favorable que possible et, de toute
+façon, un traitement qui ne soit pas moins favorable que celui qui est accordé, dans
+les mêmes circonstances, aux étrangers en général.
 Art. 16
 
 Droit d’ester en justice
@@ -294,7 +296,8 @@ Art. 22
 
 Education publique
 
-1. Les Etats contractants accorderont aux apatrides le même traitement qu’aux nationaux en ce qui concerne l’enseignement primaire.
+1. Les Etats contractants accorderont aux apatrides le même traitement qu’aux
+nationaux en ce qui concerne l’enseignement primaire.
 2. Les Etats contractants accorderont aux apatrides un traitement aussi favorable
 que possible et, de toute façon, un traitement qui ne soit pas moins favorable que
 celui qui est accordé aux étrangers en général, dans les mêmes circonstances, quant
@@ -343,7 +346,8 @@ payables exclusivement sur les fonds publics, ainsi que les allocations
 versées aux personnes qui ne réunissent pas les conditions de cotisation
 exigées pour l’attribution d’une pension normale.
 
-2. Les droits à prestation ouverts par le décès d’un apatride survenu du fait d’un accident du travail ou d’une maladie professionnelle ne seront pas affectés par le fait
+2. Les droits à prestation ouverts par le décès d’un apatride survenu du fait d’un
+accident du travail ou d’une maladie professionnelle ne seront pas affectés par le fait
 que l’ayant droit réside en dehors du territoire de l’Etat contractant.
 3. Les Etats contractants étendront aux apatrides le bénéfice des accords qu’ils ont
 conclus ou viendront à conclure entre eux concernant le maintien des droits acquis
@@ -359,10 +363,9 @@ Art. 25
 
 Aide administrative
 
-1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le
-concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants
-sur le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par
-leurs propres autorités.
+1. Lorsque l’exercice d’un droit par un apatride nécessiterait normalement le concours d’autorités étrangères auxquelles il ne peut recourir, les Etats contractants sur
+le territoire desquels il réside veilleront à ce que ce concours lui soit fourni par leurs
+propres autorités.
 
 7
 
@@ -397,10 +400,11 @@ Titres de voyage
 
 Les Etats contractants délivreront aux apatrides résidant régulièrement sur leur territoire des titres de voyage destinés à leur permettre de voyager hors de ce territoire,
 à moins que des raisons impérieuses de sécurité nationale ou d’ordre public ne s’y
-opposent. Les dispositions de l’annexe à cette Convention s’appliqueront à ces documents. Les Etats contractants pourront délivrer un tel titre de voyage à tout autre
-apatride se trouvant sur leur territoire; ils accorderont une attention particulière aux
-cas d’apatrides se trouvant sur leur territoire et qui ne sont pas en mesure d’obtenir
-un titre de voyage du pays de leur résidence régulière.
+opposent. Les dispositions de l’annexe à cette Convention s’appliqueront à ces
+documents. Les Etats contractants pourront délivrer un tel titre de voyage à tout
+autre apatride se trouvant sur leur territoire; ils accorderont une attention particulière
+aux cas d’apatrides se trouvant sur leur territoire et qui ne sont pas en mesure
+d’obtenir un titre de voyage du pays de leur résidence régulière.
 Art. 29
 
 Charges fiscales
@@ -475,7 +479,8 @@ Apatrides
 
 Signature, ratification et adhésion
 
-1. Cette Convention sera ouverte à la signature au Siège de l’Organisation des Nations Unies jusqu’au 31 décembre 1955.
+1. Cette Convention sera ouverte à la signature au Siège de l’Organisation des
+Nations Unies jusqu’au 31 décembre 1955.
 2. Elle sera ouverte à la signature:
 a)
 
@@ -494,7 +499,8 @@ une invitation à signer ou à adhérer.
 3. Elle devra être ratifiée et les instruments de ratification seront déposés auprès du
 Secrétaire général des Nations Unies.
 4. Les Etats visés au par. 2 du présent article pourront adhérer à cette Convention.
-L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire général des Nations Unies.
+L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Secrétaire
+général des Nations Unies.
 Art. 36
 
 Clause d’application territoriale
@@ -503,7 +509,8 @@ Clause d’application territoriale
 que cette Convention s’étendra à l’ensemble des territoires qu’il représente sur le
 plan international, ou à l’un ou plusieurs d’entre eux. Une telle déclaration produira
 ses effets au moment de l’entrée en vigueur de la Convention pour ledit Etat.
-2. A tout moment ultérieur, cette extension se fera par notification adressée au Secrétaire général des Nations Unies et produira ses effets à partir du quatre-vingtdixième jour qui suivra la date à laquelle le Secrétaire général des Nations Unies
+2. A tout moment ultérieur, cette extension se fera par notification adressée au
+Secrétaire général des Nations Unies et produira ses effets à partir du quatre-vingtdixième jour qui suivra la date à laquelle le Secrétaire général des Nations Unies
 aura reçu la notification ou à la date d’entrée en vigueur de la Convention pour ledit
 Etat si cette dernière date est postérieure.
 3. En ce qui concerne les territoires auxquels cette Convention ne s’appliquerait pas
@@ -520,7 +527,8 @@ a)
 
 10
 
-En ce qui concerne les articles de cette Convention dont la mise en œuvre relève de l’action législative du pouvoir législatif fédéral, les obligations du
+En ce qui concerne les articles de cette Convention dont la mise en œuvre
+relève de l’action législative du pouvoir législatif fédéral, les obligations du
 gouvernement fédéral seront, dans cette mesure, les mêmes que celle des
 parties qui ne sont pas des Etats fédératifs;
 
@@ -572,10 +580,8 @@ Dénonciation
 2. La dénonciation prendra effet pour l’Etat intéressé un an après la date à laquelle
 elle aura été reçue par le Secrétaire général des Nations Unies.
 3. Tout Etat qui a fait une déclaration ou une notification conformément à l’art. 36
-pourra notifier ultérieurement au Secrétaire général des Nations Unies que la
-Convention cessera de s’appliquer à tout territoire désigné dans la notification. La
-Convention cessera alors de s’appliquer au territoire en question un an après la date
-à laquelle le Secrétaire général aura reçu cette notification.
+pourra notifier ultérieurement au Secrétaire général des Nations Unies que la Convention cessera de s’appliquer à tout territoire désigné dans la notification. La Convention cessera alors de s’appliquer au territoire en question un an après la date à
+laquelle le Secrétaire général aura reçu cette notification.
 
 11
 
@@ -594,7 +600,8 @@ Art. 42
 
 Notifications par le Secrétaire général des Nations Unies
 
-Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres des Nations Unies et aux Etats non membres visés à l’art. 35:
+Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres des
+Nations Unies et aux Etats non membres visés à l’art. 35:
 a)
 
 Les signatures, ratifications et adhésions visées à l’art. 35;
@@ -636,7 +643,8 @@ Annexe
 
 Par. 1
 1. Le titre de voyage visé par l’art. 28 de cette Convention doit indiquer que le porteur est un apatride au sens de la Convention du 28 septembre 1954.
-2. Ce titre sera rédigé en deux langues au moins: l’une des deux sera la langue anglaise ou la langue française.
+2. Ce titre sera rédigé en deux langues au moins: l’une des deux sera la langue
+anglaise ou la langue française.
 3. Les Etats contractants examineront la possibilité d’adopter un titre de voyage du
 modèle ci-joint.
 Par. 2
@@ -697,7 +705,8 @@ Toutefois, la période pendant laquelle le titulaire pourra rentrer dans le pays
 délivré le titre de voyage ne pourra être inférieure à trois mois, sauf lorsque le pays
 où l’apatride désire se rendre n’exige pas que le titre de voyage comporte le droit de
 rentrée.
-2. Sous réserve des dispositions de l’alinéa précédent, un Etat contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
+2. Sous réserve des dispositions de l’alinéa précédent, un Etat contractant peut exiger que le titulaire de ce titre se soumette à toutes les formalités qui peuvent être
+imposées à ceux qui sortent du pays ou à ceux qui y rentrent.
 Par. 14
 Sous la seule réserve des stipulations du paragraphe 13, les dispositions de la présente annexe n’affectent en rien les lois et règlements régissant, dans les territoires
 des Etats contractants, les conditions d’admission, de transit, de séjour, d’établissement et de sortie.
@@ -722,9 +731,9 @@ Apatrides
 
 Modèle du titre de voyage
 Il est recommandé que le titre ait la forme d’un carnet (15 cm x 10 cm environ),
-qu’il soit imprimé de telle façon que les ratures ou altérations par des moyens chimiques ou autres puissent se remarquer facilement, et que les mots «Convention du 28
-septembre 1954» soient imprimés en répétition continue sur chacune des pages, dans
-la langue du pays qui délivre le titre.
+qu’il soit imprimé de telle façon que les ratures ou altérations par des moyens chimiques ou autres puissent se remarquer facilement, et que les mots «Convention du
+28 septembre 1954» soient imprimés en répétition continue sur chacune des pages,
+dans la langue du pays qui délivre le titre.
 
 Couverture du carnet
 
@@ -747,7 +756,8 @@ Prénom(s): ....................................................................
 Accompagné de ........ enfant(s)
 1.
 
-Ce titre délivré uniquement en vue de fournir au titulaire un document de voyage pouvant tenir lieu de passeport national. Il ne préjuge pas de la nationalité du titulaire et est sans effet sur celle-ci.
+Ce titre délivré uniquement en vue de fournir au titulaire un document de
+voyage pouvant tenir lieu de passeport national. Il ne préjuge pas de la nationalité du titulaire et est sans effet sur celle-ci.
 
 2.
 
@@ -988,7 +998,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Apatrides
 
-Champ d’application de la convention le 19 mars 2004
+Champ d’application le 18 septembre 20065
 Etats parties
 
 Ratification
@@ -996,6 +1006,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Algérie
 Allemagne*
 Antigua-et-Barbuda*
@@ -1005,6 +1016,7 @@ Australie
 Azerbaïdjan
 Barbade*
 Belgique
+Belize
 Bolivie
 Bosnie et Herzégovine
 Botswana*
@@ -1020,24 +1032,21 @@ Espagne*
 Fidji*
 Finlande*
 France*
-Comores
-Guadeloupe
-Guyana (française)
-Martinique
-Nouvelle-Calédonie
-Polynésie française
-Saint-Pierre-et-Miquelon
-Territoire de la Côte
-française des Somalis
-(aussi territoire français
-des Afars et des Issas ou
-Djibouti)
 Grèce
 Guatemala*
 Guinée
 Hongrie*
 Irlande*
+Israël
+Italie*
+Kiribati*
+Lesotho*
+Lettonie*
+Libéria
+Libye
+Lituanie
 
+23 juin
 15 juillet
 2 août
 25 octobre
@@ -1047,11 +1056,60 @@ Irlande*
 16 août
 6 mars
 27 mai
+14 septembre
 6 octobre
 1er septembre
 25 février
 13 août
-10 juin
+
+2003 A
+1964 A
+1976
+1988 S
+1972 A
+1994 A
+1973 A
+1996 A
+1972
+1960
+2006 A
+1983 A
+1993 S
+1969
+1996
+
+22 septembre
+13 octobre
+24 janvier
+1er novembre
+30 août
+16 août
+13 mars
+14 novembre
+30 novembre
+25 août
+13 décembre
+4 janvier
+6 mars
+30 septembre
+11 novembre
+
+2003
+1964
+1977
+1981
+1972
+1994
+1974
+1996
+1960
+1960
+2006
+1984
+1992
+1966
+1996
+
 10 juin
 22 août
 2 novembre
@@ -1062,21 +1120,20 @@ Irlande*
 12 juin
 10 octobre
 8 mars
+4 novembre
+28 novembre
+21 mars
+21 novembre
+17 décembre
+23 décembre
+3 décembre
+29 novembre
+4 novembre
+5 novembre
+11 septembre
+16 mai
+7 février
 
-1964 A
-1976
-1988 S
-1972 A
-1994 A
-1973 A
-1996 A
-1972
-1960
-1983 A
-1993 S
-1969
-1996
-1997
 1997
 1962 A
 1977
@@ -1087,37 +1144,20 @@ Irlande*
 1972
 1968 A
 1960
-
-4 novembre
-28 novembre
-21 mars
-21 novembre
-17 décembre
-
 1975 A
 2000
 1962 A
 2001 A
 1962 A
+1958
+1962
+1983 S
+1974
+1999 A
+1964 A
+1989 A
+2000 A
 
-24
-
-Entrée en vigueur
-
-13 octobre
-24 janvier
-1er novembre
-30 août
-16 août
-13 mars
-14 novembre
-30 novembre
-25 août
-4 janvier
-6 mars
-30 septembre
-11 novembre
-1er juillet
 1er juillet
 20 novembre
 31 janvier
@@ -1128,28 +1168,20 @@ Entrée en vigueur
 10 octobre
 8 janvier
 6 juin
-8 mars
-8 mars
-8 mars
-8 mars
-8 mars
-8 mars
-8 mars
+2 février
+26 février
+19 juin
+19 février
+17 mars
+23 mars
+3 mars
+12 juillet
+4 octobre
+3 février
+10 décembre
+14 août
+7 mai
 
-1964
-1977
-1981
-1972
-1994
-1974
-1996
-1960
-1960
-1984
-1992
-1966
-1996
-1997
 1997
 1962
 1978
@@ -1160,27 +1192,28 @@ Entrée en vigueur
 1970
 1969
 1960
-1960
-1960
-1960
-1960
-1960
-1960
-1960
-
-8 mars
-2 février
-26 février
-19 juin
-19 février
-17 mars
-
-1960
 1976
 2001
 1962
 2002
 1963
+1959
+1963
+1979
+1966
+2000
+1964
+1989
+2000
+
+5
+
+24
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.142.40
 
@@ -1193,219 +1226,68 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Luxembourg
+27 juin
+Macédoine
+18 janvier
+Mexique*
+7 juin
+Norvège
+19 novembre
+Ouganda
+15 avril
+Pays-Bas*
+12 avril
+République tchèque*
+19 juillet
+Roumanie*
+27 janvier
+Royaume-Uni
+16 avril
+Saint-Vincent-et-les Grenadines* 27 avril
+Sénégal
+21 septembre
+Serbie
+12 mars
+Slovaquie*
+3 avril
+Slovénie
+6 juillet
+Suède*
+2 avril
+Suisse
+3 juillet
+Swaziland
+16 novembre
+Tchad
+12 août
+Trinité-et-Tobago
+11 avril
+Tunisie
+29 juillet
+Uruguay
+2 avril
+Zambie*
+1er novembre
+Zimbabwe
+1er décembre
+*
+
+a
+
 Entrée en vigueur
 
-Israël
-Italie*
-Kiribati*
-Lesotho*
-Lettonie*
-Libéria
-Libye
-Lituanie
-Luxembourg
-Macédoine
-Mexique*
-Norvège
-Ouganda
-Pays-Bas*
-Guinée néerlandaise*
-Suriname*
-Royaume-Uni
-Aden
-Basutoland*
-Bermudes
-Bornéo Nord*
-Bétchouanaland*
-Gambie*
-Guyane britannique*
-Honduras britannique*
-Iles Falkland*
-Iles Gilbert et Ellice
-(Tuvalu)*
-Iles Salomon britanniques*
-Iles Vierges britanniques
-Iles de la Manche*
-Indes occidentales*
-Kenya*
-Malte
-Maurice*
-Nyassaland*
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
-Sarawak
-Seychelles
-Singapour*
-Zanzibar
-
-23 décembre
-3 décembre
-29 novembre
-4 novembre
-5 novembre
-11 septembre
-16 mai
-7 février
-27 juin
-18 janvier
-7 juin
-19 novembre
-15 avril
-12 avril
-
-1958
-1962
-1983 S
-1974
-1999 A
-1964 A
-1989 A
-2000 A
 1960
 1994 S
 2000 A
 1956
 1965 A
 1962
-
-16 avril
-
+2004 A
+2006 A
 1959
-
-23 mars
-3 mars
-12 juillet
-4 octobre
-3 février
-10 décembre
-14 août
-7 mai
-25 septembre
-17 septembre
-5 septembre
-17 février
-14 juillet
-11 juillet
-12 avril
-12 avril
-15 juillet
-19 mars
-7 décembre
-19 mars
-19 mars
-7 décembre
-19 mars
-19 mars
-19 mars
-19 mars
-
-1959
-1963
-1979
-1966
-2000
-1964
-1989
-2000
-1960
-1991
-2000
-1957
-1965
-1962
-1962
-1962
-1959
-1962
-1959
-1962
-1962
-1959
-1962
-1962
-1962
-1962
-
-19 mars
-19 mars
-19 mars
-16 avril
-19 mars
-19 mars
-19 mars
-19 mars
-9 décembre
-
-1962
-1962
-1962
-1959
-1962
-1962
-1962
-1962
-1959
-
-19 mars
-19 mars
-19 mars
-19 mars
-19 mars
-
-1962
-1962
-1962
-1962
-1962
-
-25
-
-0.142.40
-
-Etats parties
-
-Saint-Vincent-et-les
-Grenadines*
-Serbie-et-Monténégro
-Slovaquie*
-Slovénie
-Suède*
-Suisse
-Swaziland
-Tchad
-Trinité-et-Tobago
-Tunisie
-Zambie*
-Zimbabwe
-*
-
-a
-
-26
-
-Apatrides
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-27 avril
-12 mars
-3 avril
-6 juillet
-2 avril
-3 juillet
-16 novembre
-12 août
-11 avril
-29 juillet
-1er novembre
-1er décembre
-
-Entrée en vigueur
-
 1999 S
+2005 A
 2001 S
 2000 A
 1992 S
@@ -1415,10 +1297,21 @@ Entrée en vigueur
 1999 A
 1966
 1969 A
+2004 A
 1974
 1998 S
 
+25 septembre
+17 septembre
+5 septembre
+17 février
+14 juillet
+11 juillet
+17 octobre
+27 avril
+15 juillet
 27 octobre
+20 décembre
 27 avril
 2 juillet
 25 juin
@@ -1428,10 +1321,21 @@ Entrée en vigueur
 10 novembre
 31 août
 27 octobre
+1er juillet
 24 octobre
 18 avril
 
+1960
+1991
+2000
+1957
+1965
+1962
+2004
+2006
+1959
 1979
+2005
 1992
 2000
 1991
@@ -1441,10 +1345,11 @@ Entrée en vigueur
 1999
 1962
 1969
+2004
 1964
 1980
 
-Réserves et déclarations, voir ci-après.
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
@@ -1454,3 +1359,11 @@ d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er 
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+25
+
+0.142.40
+
+26
+
+Apatrides
