@@ -4,24 +4,23 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final)"
 lang: "fr"
-version: "2002-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20020430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20020430-fr-pdf-a.pdf"
+version: "2006-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20060918/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20060918-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Traité
-sur la Charte de l’énergie
-
 0.730.0
 
+Traité
+sur la Charte de l’énergie
 Conclu à Lisbonne le 17 décembre 1994
 Approuvé par l’Assemblée fédérale le 14 décembre 19951
 Instrument de ratification déposé par la Suisse le 19 septembre 1996
 Entré en vigueur pour la Suisse le 16 avril 1998
 
-(Etat le 3 décembre 2002)
+(Etat le 21 novembre 2006)
 
 Préambule
 Les parties contractantes au présent traité,
@@ -40,7 +39,8 @@ souhaitant mettre en œuvre le concept de base de l’initiative de la Charte eu
 de l’énergie, qui est de catalyser la croissance économique par des mesures destinées
 à libéraliser les investissements et les échanges en matière d’énergie;
 affirmant que les parties contractantes attachent la plus grande importance à
-l’application effective et complète du traitement national et du traitement de la nation la plus favorisée et que ces engagements seront appliqués à la réalisation des
+l’application effective et complète du traitement national et du traitement de la
+nation la plus favorisée et que ces engagements seront appliqués à la réalisation des
 investissements conformément à un traité complémentaire;
 considérant l’objectif de libéralisation progressive des échanges internationaux et le
 principe de non-discrimination dans les échanges internationaux tels qu’énoncés
@@ -48,7 +48,6 @@ dans l’accord général sur les tarifs douaniers et le commerce et ses instrum
 déterminées à éliminer progressivement les obstacles techniques, administratifs et
 autres au commerce de matières et de produits énergétiques et des équipements,
 technologies et services connexes;
-envisageant l’adhésion future à l’accord général sur les tarifs douaniers et le commerce des parties contractantes qui n’y sont actuellement pas parties, et soucieuses
 
 RO 1998 2734
 1
@@ -60,6 +59,7 @@ RO 1998 2733
 
 Energie
 
+envisageant l’adhésion future à l’accord général sur les tarifs douaniers et le commerce des parties contractantes qui n’y sont actuellement pas parties, et soucieuses
 de prévoir un régime commercial transitoire qui aide ces parties contractantes et
 n’entrave pas leur préparation à cette adhésion;
 conscientes des droits et obligations de certaines parties contractantes qui sont également parties à l’accord général sur les tarifs douaniers et le commerce et aux instruments connexes;
@@ -85,6 +85,7 @@ Art. 1
 Définitions
 
 Tels qu’ils sont employés dans le présent traité, les termes qui suivent ont la signification indiquée ci-après:
+1)
 
 2
 3
@@ -92,11 +93,17 @@ Tels qu’ils sont employés dans le présent traité, les termes qui suivent on
 
 2
 
-1)
-
 «Charte» désigne la Charte européenne de l’énergie adoptée par le moyen du
 document de clôture de la Conférence de La Haye sur la Charte européenne
 de l’énergie, signé à La Haye le 17 décembre 1991; la signature du document de clôture est considérée comme valant signature de la Charte.
+
+RS 0.515.03
+RS 0.814.01
+RS 0.814.32
+
+Charte de l’énergie – Traité
+
+0.730.0
 
 2)
 
@@ -104,18 +111,10 @@ de l’énergie, signé à La Haye le 17 décembre 1991; la signature du documen
 économique régionale qui a accepté d’être lié par le présent traité et à l’égard
 duquel ou de laquelle celui-ci est en vigueur.
 
-RS 0.515.03
-RS 0.814.01
-RS 0.814.32
-
-Charte de l’énergie - Traité
-
-0.730.0
-
 3)
 
-«Organisation d’intégration économique régionale» désigne toute organisation constituée par des Etats à laquelle ils ont transféré des compétences
-dans des domaines déterminés, dont certains sont régis par le présent traité, y
+«Organisation d’intégration économique régionale» désigne toute organisation constituée par des Etats à laquelle ils ont transféré des compétences dans
+des domaines déterminés, dont certains sont régis par le présent traité, y
 compris le pouvoir de prendre des décisions qui les lient dans ces domaines.
 
 4)
@@ -140,7 +139,8 @@ droits de propriété tels que location, hypothèques, créances privilégiées
 et gages;
 b) une société ou entreprise commerciale ou les actions, capitaux ou toute
 autre forme de participation au capital dans une société ou entreprise
-commerciale, ainsi que les obligations, titres ou autres dettes d’une société ou d’une entreprise commerciale;
+commerciale, ainsi que les obligations, titres ou autres dettes d’une
+société ou d’une entreprise commerciale;
 c) les créances liquides ou les droits à prestations au titre d’un contrat à
 valeur économique et associé à un investissement;
 d) la propriété intellectuelle;
@@ -156,8 +156,7 @@ pour la partie contractante d’où provient l’investisseur ou pour la partie
 contractante dans la zone de laquelle l’investissement est réalisé, ci-après
 appelée «date effective», à condition que le traité ne s’applique qu’aux matières affectant ces investissements après la date effective.
 Le terme «investissement» vise tout investissement associé à une activité
-économique dans le secteur de l’énergie et tout investissement ou toute catégorie d’investissements réalisés dans sa zone par une partie contractante, désignés par elle comme des «projets d’efficacité de la Charte», et notifiées en
-tant que tels au Secrétariat.
+économique dans le secteur de l’énergie et tout investissement ou toute catégorie d’investissements réalisés dans sa zone par une partie contractante,
 
 3
 
@@ -165,7 +164,11 @@ tant que tels au Secrétariat.
 
 Energie
 
-7) «Investisseur» désigne:
+désignés par elle comme des «projets d’efficacité de la Charte», et notifiées
+en tant que tels au Secrétariat.
+7)
+
+«Investisseur» désigne:
 a) en ce qui concerne une partie contractante:
 i) toute personne physique jouissant de la citoyenneté ou de la nationalité de cette partie contractante, ou résidant en permanence sur
 son territoire conformément à sa législation applicable;
@@ -174,17 +177,24 @@ législation applicable sur le territoire de cette partie contractante;
 b) en ce qui concerne un «Etat tiers», toute personne physique, entreprise
 ou organisation qui remplit, mutatis mutandis, les conditions énoncées
 au point a) pour une partie contractante.
-8) «Investir» ou «réaliser des investissements» désigne le fait de réaliser de
+
+8)
+
+«Investir» ou «réaliser des investissements» désigne le fait de réaliser de
 nouveaux investissements, en acquérant tout ou partie des investissements
 existants ou en se tournant vers d’autres domaines d’activités d’investissement.
-9) «Rendement» désigne les revenus qui découlent d’un investissement ou qui
+
+9)
+
+«Rendement» désigne les revenus qui découlent d’un investissement ou qui
 y sont associés, quelle que soit la forme sous laquelle le paiement est effectué, y compris les profits, dividendes, intérêts, plus-values, royalties, frais de
 gestion, d’assistance technique ou tout autre droit ou paiement en nature.
+
 10) «Zone» désigne, par rapport à un Etat qui est partie contractante:
 a) le territoire qui relève de sa souveraineté, étant entendu que ce territoire
 inclut les terres, les eaux intérieures et les eaux territoriales; et
-b) sous réserve du droit international de la mer et en conformité avec celui-ci: la mer, les fonds marins et leur sous-sol sur lesquels cette partie
-contractante exerce des droits souverains et sa juridiction.
+b) sous réserve du droit international de la mer et en conformité avec
+celui-ci: la mer, les fonds marins et leur sous-sol sur lesquels cette partie contractante exerce des droits souverains et sa juridiction.
 En ce qui concerne les organisations d’intégration économique régionale qui
 sont parties contractantes, on entend par «zone» la zone des Etats membres
 de cette organisation conformément aux dispositions contenues dans l’acte
@@ -209,18 +219,18 @@ ou modifié ultérieurement.
 «GATT 1994» désigne l’accord général sur les tarifs douaniers et le
 commerce tel que spécifié à l’annexe 1A de l’Accord instituant l’Organisation mondiale du commerce6, tel que corrigé, amendé ou modifié
 ultérieurement.
-Une partie à l’accord établissant l’Organisation mondiale du commerce
-est considérée comme étant partie au GATT 1994.
 
 RS 0.632.21
 RS 0.632.20
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 d)
 
 0.730.0
 
+Une partie à l’accord établissant l’Organisation mondiale du commerce
+est considérée comme étant partie au GATT 1994.
 «Instruments connexes» désigne, selon le cas:
 i) les accords, arrangements ou autres instruments juridiques, y compris les décisions, déclarations et clauses interprétatives, conclus
 sous les auspices du GATT 1947, tels que rectifiés, amendés ou
@@ -228,8 +238,9 @@ modifiés ultérieurement; ou
 ii) l’accord établissant l’Organisation mondiale du commerce, y compris son annexe 1 (à l’exclusion du GATT 1994), ses annexes 2, 3
 et 4, et les décisions, déclarations et clauses interprétatives y relatives, tels que rectifiés, amendés ou modifiés ultérieurement.
 
-12) «Propriété intellectuelle» comprend les droits d’auteur et les droits connexes, les marques commerciales, les indications géographiques, les dessins
-et modèles industriels, les brevets, les topographies des circuits intégrés et la
+12) «Propriété intellectuelle» comprend les droits d’auteur et les droits connexes,
+les marques commerciales, les indications géographiques, les dessins et
+modèles industriels, les brevets, les topographies des circuits intégrés et la
 protection d’informations non divulguées
 13) a)
 
@@ -237,8 +248,8 @@ b)
 
 «Protocole sur la Charte de l’énergie» ou «protocole» désignent un
 traité dont la négociation est autorisée et le texte adopté par la Conférence de la Charte et qui est conclu par deux ou plusieurs parties contractantes en vue de compléter, remplacer, étendre ou amplifier les dispositions du présent traité pour un secteur ou une catégorie d’activité
-spécifique entrant dans le champ d’application du présent traité, ou
-pour les domaines de coopération visés au titre III de la Charte.
+spécifique entrant dans le champ d’application du présent traité, ou pour
+les domaines de coopération visés au titre III de la Charte.
 «Déclaration de la Charte de l’énergie» ou «déclaration» désignent un
 instrument non contraignant dont la négociation est autorisée et le texte
 approuvé par la Conférence de la Charte et qui est conclu par deux ou
@@ -262,11 +273,9 @@ Marchés internationaux
 
 Les parties contractantes œuvrent en vue de promouvoir l’accès aux marchés internationaux des matières et produits énergétiques à des conditions commerciales et, de
 manière générale, de développer un marché ouvert et concurrentiel de l’énergie.
-
 5
 
 0.730.0
-
 Art. 4
 
 Energie
@@ -280,25 +289,30 @@ Art. 5
 Mesures d’investissement liées au commerce
 
 1. Aucune partie contractante ne peut appliquer des mesures d’investissement liées
-au commerce qui sont incompatibles avec les dispositions des articles III ou XI du
+au commerce qui sont incompatibles avec les dispositions des art. III ou XI du
 GATT; cette disposition s’entend sans préjudice des droits et obligations des parties
-contractantes découlant du GATT et des instruments connexes ainsi que l’article 29.
+contractantes découlant du GATT et des instruments connexes ainsi que l’art. 29.
 2. Les mesures en question comprennent toute mesure d’investissement qui est
-obligatoire ou exécutable en vertu du droit national ou de tout règlement administratif, ou dont le respect est nécessaire pour l’obtention d’un avantage, et qui requiert:
+obligatoire ou exécutable en vertu du droit national ou de tout règlement administratif, ou dont le respect est nécessaire pour l’obtention d’un avantage, et qui
+requiert:
 a)
 
 l’achat ou l’utilisation par une entreprise de produits d’origine nationale ou
-de toute autre source nationale, que ce soit en termes de produits particuliers, en termes de volume ou de valeur des produits, ou en termes de proportion de volume ou de valeur de sa production locale; ou
+de toute autre source nationale, que ce soit en termes de produits particuliers,
+en termes de volume ou de valeur des produits, ou en termes de proportion
+de volume ou de valeur de sa production locale; ou
 
 b)
 
-un achat ou une utilisation, par une entreprise, de produits ou services importés qui soient limités à un montant proportionnel au volume ou à la valeur des produits ou services locaux qu’il exporte,
+un achat ou une utilisation, par une entreprise, de produits ou services
+importés qui soient limités à un montant proportionnel au volume ou à la
+valeur des produits ou services locaux qu’il exporte,
 ou qui restreint:
 
 c)
 
-l’importation, par une entreprise, de produits utilisés dans sa production locale ou en rapport avec elle de façon générale ou à un montant proportionnel
-au volume ou à la valeur de la production locale qu’elle exporte;
+l’importation, par une entreprise, de produits utilisés dans sa production
+locale ou en rapport avec elle de façon générale ou à un montant proportionnel au volume ou à la valeur de la production locale qu’elle exporte;
 
 d)
 
@@ -308,21 +322,24 @@ limité au change pour un montant proportionnel à l’afflux de devises étrang
 
 e)
 
-l’exportation ou la vente pour exportation de produits par une entreprise,
-que ce soit en termes de produits particuliers, en termes de volume ou de
-valeur des produits ou en termes d’une proportion du volume ou de la valeur
-de sa production locale.
+l’exportation ou la vente pour exportation de produits par une entreprise, que
+ce soit en termes de produits particuliers, en termes de volume ou de valeur
+des produits ou en termes d’une proportion du volume ou de la valeur de sa
+production locale.
 
-3. Aucune disposition du paragraphe 1 ne peut être interprétée comme empêchant
-une partie contractante d’appliquer les mesures d’investissement liées au commerce
-décrites au paragraphe 2 points a) et c) en tant que condition d’éligibilité à la promotion des exportations, à l’aide étrangère, aux marchés publics ou aux programmes
-de tarifs ou de quotas préférentiels.
-4. Nonobstant le paragraphe 1, une partie contractante peut temporairement maintenir les mesures d’investissement liées au commerce qui étaient appliquées depuis
-plus de 180 jours à la date de la signature du présent traité, sous réserve des dispositions de l’annexe TRM relatives à la notification et à l’élimination progressive.
+3. Aucune disposition du par. 1 ne peut être interprétée comme empêchant une
+partie contractante d’appliquer les mesures d’investissement liées au commerce
+décrites au par. 2, points a) et c) en tant que condition d’éligibilité à la promotion des
+exportations, à l’aide étrangère, aux marchés publics ou aux programmes de tarifs ou
+de quotas préférentiels.
+4. Nonobstant le par. 1, une partie contractante peut temporairement maintenir les
+mesures d’investissement liées au commerce qui étaient appliquées depuis plus de
+180 jours à la date de la signature du présent traité, sous réserve des dispositions de
+l’annexe TRM relatives à la notification et à l’élimination progressive.
 
 6
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 Art. 6
 
@@ -336,14 +353,15 @@ l’énergie.
 et applique les dispositions législatives nécessaires et appropriées pour faire face à
 tout comportement anticoncurrentiel unilatéral et concerté dans les activités économiques du secteur de l’énergie.
 3. Les parties contractantes disposant d’une expérience dans l’application des règles
-régissant la concurrence examinent avec attention la possibilité de fournir, sur demande et dans les limites des ressources disponibles, une assistance technique aux
+régissant la concurrence examinent avec attention la possibilité de fournir, sur
+demande et dans les limites des ressources disponibles, une assistance technique aux
 autres parties contractantes pour l’élaboration et la mise en œuvre de règles de concurrence.
 4. Les parties contractantes peuvent coopérer dans l’application de leurs règles de
 concurrence en procédant à des consultations et des échanges d’informations.
-5. Lorsqu’une partie contractante estime qu’un comportement anticoncurrentiel déterminé observé dans la zone d’une autre partie contractante a un effet négatif sur un
-intérêt important relatif aux objectifs définis au présent article, elle peut le notifier à
-l’autre partie contractante et demander que les autorités de celle-ci compétentes en
-matière de concurrence entament une action coercitive appropriée. La partie contractante qui procède à la notification inclut dans cette dernière des informations
+5. Lorsqu’une partie contractante estime qu’un comportement anticoncurrentiel
+déterminé observé dans la zone d’une autre partie contractante a un effet négatif sur
+un intérêt important relatif aux objectifs définis au présent article, elle peut le notifier à l’autre partie contractante et demander que les autorités de celle-ci compétentes en matière de concurrence entament une action coercitive appropriée. La partie
+contractante qui procède à la notification inclut dans cette dernière des informations
 suffisantes pour permettre à la partie contractante qui reçoit la notification
 d’identifier le comportement anticoncurrentiel qui fait l’objet de la notification et
 propose en même temps toute autre information et toute coopération qu’elle est en
@@ -354,18 +372,18 @@ notification et prennent pleinement en considération la requête de l’autre p
 rapport avec le comportement anticoncurrentiel allégué indiqué dans la notification.
 La partie contractante qui a reçu la notification informe l’autre partie contractante de
 sa décision ou de la décision de ses autorités compétentes en matière de concurrence
-et lui fait connaître, si elle le souhaite, les motifs de la décision. Si l’action coercitive est engagée, la partie contractante qui a reçu la notification avise l’autre partie
+et lui fait connaître, si elle le souhaite, les motifs de la décision. Si l’action coercitive
+est engagée, la partie contractante qui a reçu la notification avise l’autre partie
 contractante de son résultat et, dans la mesure du possible, de toute évolution intermédiaire significative.
 6. Aucune disposition du présent article n’impose à une partie contractante de fournir des informations contraires à ses lois sur la divulgation de renseignements, la
 confidentialité ou le secret commercial.
-7. Les procédures décrites au paragraphe 5 et à l’article 27 paragraphe 1 constituent
-les seuls moyens prévus par le présent traité pour le règlement des différends qui
-pourraient survenir au sujet de l’application ou de l’interprétation du présent article.
+7. Les procédures décrites au par. 5 et à l’art. 27, par. 1, constituent les seuls
+moyens prévus par le présent traité pour le règlement des différends qui pourraient
+survenir au sujet de l’application ou de l’interprétation du présent article.
 
 7
 
 0.730.0
-
 Art. 7
 
 Energie
@@ -400,9 +418,10 @@ d)
 3. Chaque partie contractante s’engage à ce que ses dispositions relatives au transport des matières et produits énergétiques et l’utilisation des équipements de transport d’énergie traitent les matières et produits énergétiques en transit d’une manière
 non moins favorable que les matières et produits originaires de sa propre zone ou
 destinés à celle-ci, à moins qu’un accord international existant n’en dispose autrement.
-4. Dans le cas où les équipements de transport d’énergie ne permettent pas un transit de matières et produits énergétiques à des conditions commerciales, les parties
+4. Dans le cas où les équipements de transport d’énergie ne permettent pas un transit
+de matières et produits énergétiques à des conditions commerciales, les parties
 contractantes ne créent aucun obstacle à l’établissement de nouvelles capacités, sauf
-disposition contraire d’une législation applicable et conforme au paragraphe 1.
+disposition contraire d’une législation applicable et conforme au par. 1.
 5. Une partie contractante dans la zone de laquelle transitent des matières et produits énergétiques n’est pas tenue:
 a)
 
@@ -415,42 +434,45 @@ de permettre d’autres transits ou des transits supplémentaires utilisant les
 équipements de transport d’énergie existants,
 
 si elle peut prouver aux autres parties contractantes concernées que la sécurité ou
-l’efficacité de ses systèmes énergétiques, y compris sa sécurité d’approvisionnement,
-seraient ainsi mises en péril.
-Les parties contractantes garantissent, sous réserve des paragraphes 6 et 7, le transit
-de flux établis de matières et produits énergétiques à destination ou en provenance
-des zones d’autres parties contractantes ou entre ces zones.
+l’efficacité de ses systèmes énergétiques, y compris sa sécurité d’approvisionnement, seraient ainsi mises en péril.
+Les parties contractantes garantissent, sous réserve des par. 6 et 7, le transit de flux
+établis de matières et produits énergétiques à destination ou en provenance des zones
+d’autres parties contractantes ou entre ces zones.
 6. Une partie contractante dans la zone de laquelle transitent des matières et produits énergétiques s’abstient, en cas de différend portant sur une question quelconque soulevée par ce transit, d’interrompre ou de réduire le flux existant de matières
 et produits énergétiques, ou de permettre à toute entité soumise à son contrôle ou
 d’enjoindre à une entité relevant de sa juridiction d’interrompre ou de réduire ce
 8
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-flux, avant l’achèvement des procédures de règlement de différend décrites au paragraphe 7, sauf si cela est expressément prévu par un contrat ou un autre accord régissant ce transit ou autorisé en conformité avec la décision du conciliateur.
-7. Les dispositions qui suivent s’appliquent au différend décrit au paragraphe 6,
-mais uniquement après épuisement de tous les moyens contractuels ou autres de règlement des différends préalablement convenus entre les parties contractantes parties
-au différend ou entre toute entité visée au paragraphe 6 et une entité d’une autre
+flux, avant l’achèvement des procédures de règlement de différend décrites au par. 7,
+sauf si cela est expressément prévu par un contrat ou un autre accord régissant ce
+transit ou autorisé en conformité avec la décision du conciliateur.
+7. Les dispositions qui suivent s’appliquent au différend décrit au par. 6, mais
+uniquement après épuisement de tous les moyens contractuels ou autres de
+règlement des différends préalablement convenus entre les parties contractantes
+parties au différend ou entre toute entité visée au par. 6 et une entité d’une autre
 partie contractante partie au différend:
 a)
 
 Une partie contractante partie au différend peut déférer celui-ci au Secrétaire
-général par une notification résumant l’objet du différend. Le Secrétaire général notifie cette saisine à toutes les parties contractantes.
+général par une notification résumant l’objet du différend. Le Secrétaire
+général notifie cette saisine à toutes les parties contractantes.
 
 b)
 
-Dans les 30 jours suivant la réception de cette notification, le Secrétaire général, en consultation avec les parties au différend et les autres parties contractantes concernées, nomme un conciliateur. Ce conciliateur doit avoir une
+Dans les 30 jours suivant la réception de cette notification, le Secrétaire
+général, en consultation avec les parties au différend et les autres parties contractantes concernées, nomme un conciliateur. Ce conciliateur doit avoir une
 expérience des questions faisant l’objet du différend et ne doit pas être un
-ressortissant, un citoyen ou un résident permanent sur le territoire d’une
-partie au différend ou de l’une ou l’autre des parties contractantes concernées.
+ressortissant, un citoyen ou un résident permanent sur le territoire d’une partie au différend ou de l’une ou l’autre des parties contractantes concernées.
 
 c)
 
 Le conciliateur recherche l’accord des parties au différend sur une solution
-de celui-ci ou sur une procédure permettant de parvenir à une telle résolution. Si, dans les 90 jours de sa nomination, il n’est pas parvenu à dégager
-un tel accord, il recommande une résolution du différend ou une procédure
+de celui-ci ou sur une procédure permettant de parvenir à une telle résolution. Si, dans les 90 jours de sa nomination, il n’est pas parvenu à dégager un
+tel accord, il recommande une résolution du différend ou une procédure
 permettant de parvenir à une telle résolution et il décide des tarifs douaniers
 provisoires et d’autres conditions et modalités devant être respectées pour le
 transit à partir de la date qu’il détermine jusqu’au règlement du différend.
@@ -480,13 +502,15 @@ relatives aux câbles et pipelines sous-marins.
 9. Le présent article ne peut être interprété comme obligeant une partie contractante
 qui ne dispose pas d’un type déterminé d’équipements de transport d’énergie pour le
 transit à prendre des mesures au titre de cet article en ce qui concerne ce type
+
 9
 
 0.730.0
 
 Energie
 
-d’équipements de transport d’énergie. Une telle partie contractante est toutefois tenue de se conformer aux dispositions du paragraphe 4.
+d’équipements de transport d’énergie. Une telle partie contractante est toutefois
+tenue de se conformer aux dispositions du par. 4.
 10. Aux fins du présent article:
 a)
 
@@ -501,7 +525,10 @@ matières énergétiques originaires de la zone d’une autre partie contractant
 deux parties contractantes concernées en décident autrement et qu’elles
 enregistrent leur décision par une inscription commune à l’annexe N.
 Les deux parties contractantes peuvent supprimer leur inscription à
-l’annexe N en notifiant conjointement, par écrit, leur intention au Secrétariat, qui transmet cette notification à toutes les autres parties contractantes. La suppression prend effet quatre semaines après cette notification.
+l’annexe N en notifiant conjointement, par écrit, leur intention au
+Secrétariat, qui transmet cette notification à toutes les autres parties
+contractantes. La suppression prend effet quatre semaines après cette
+notification.
 
 b)
 
@@ -518,24 +545,27 @@ l’énergie et les transferts de celle-ci sur une base commerciale et non discr
 afin de favoriser des échanges efficaces de produits et matériaux énergétiques et des
 investissements et de mettre en œuvre les objectifs de la Charte, sous réserve de
 leurs lois et règlements et de la protection des droits de propriété intellectuelle.
-2. En conséquence, dans la mesure nécessaire pour donner effet au paragraphe 1, les
-parties contractantes éliminent les obstacles existants et n’en créent pas de nouveaux
-au transfert de technologie dans le domaine des matières et produits énergétiques et
-des équipements et services connexes, sous réserve des obligations de non-prolifération et des autres obligations internationales.
+2. En conséquence, dans la mesure nécessaire pour donner effet au par. 1, les parties
+contractantes éliminent les obstacles existants et n’en créent pas de nouveaux au
+transfert de technologie dans le domaine des matières et produits énergétiques et des
+équipements et services connexes, sous réserve des obligations de non-prolifération
+et des autres obligations internationales.
 Art. 9
 
 Accès aux capitaux
 
-1. Les parties contractantes reconnaissent l’importance des marchés ouverts de capitaux pour encourager les flux de capitaux destinés à financer les échanges de matières et produits énergétiques et pour réaliser et faciliter les investissements dans les
-activités économiques du secteur de l’énergie dans les zones des autres parties con10
+1. Les parties contractantes reconnaissent l’importance des marchés ouverts de
+capitaux pour encourager les flux de capitaux destinés à financer les échanges de
+matières et produits énergétiques et pour réaliser et faciliter les investissements dans
+les activités économiques du secteur de l’énergie dans les zones des autres parties
+10
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-tractantes, en particulier de celles qui connaissent une économie de transition. Par
-conséquent, chaque partie contractante s’efforce de favoriser l’accès à son marché
-des capitaux aux entreprises et ressortissants des autres parties contractantes, aux
+contractantes, en particulier de celles qui connaissent une économie de transition.
+Par conséquent, chaque partie contractante s’efforce de favoriser l’accès à son marché des capitaux aux entreprises et ressortissants des autres parties contractantes, aux
 fins du financement des échanges de matières et produits énergétiques et aux fins
 des investissements concernant les activités économiques du secteur de l’énergie
 dans les zones de ces autres parties contractantes, sur la base d’un traitement non
@@ -566,8 +596,9 @@ b)
 
 une partie contractante de prendre des mesures:
 i) pour des raisons prudentielles, y compris pour assurer la protection des
-investisseurs, des consommateurs, des déposants, des titulaires de police ou des personnes bénéficiant d’une obligation fiduciaire de la part
-d’un prestataire de services financiers; ou
+investisseurs, des consommateurs, des déposants, des titulaires de
+police ou des personnes bénéficiant d’une obligation fiduciaire de la
+part d’un prestataire de services financiers; ou
 ii) pour assurer l’intégralité et la stabilité du système financier et des marchés des capitaux.
 
 Partie III
@@ -590,38 +621,43 @@ un traitement loyal et équitable aux investissements des investisseurs des autr
 d’une sécurité les plus constantes possible, et aucune partie contractante n’entrave,
 en aucune manière, par des mesures déraisonnables ou discriminatoires, leur gestion,
 maintien, utilisation, jouissance ou disposition. En aucun cas, ces investissements ne
-peuvent être traités d’une manière moins favorable que celle requise par le droit international, y compris les obligations conventionnelles. Chaque partie contractante
+peuvent être traités d’une manière moins favorable que celle requise par le droit
+international, y compris les obligations conventionnelles. Chaque partie contractante
 respecte les obligations qu’elle a contractées vis-à-vis d’un investisseur ou à l’égard
 des investissements d’un investisseur d’une autre partie contractante.
 2. Chaque partie contractante s’efforce d’accorder aux investisseurs des autres parties contractantes, en ce qui concerne la réalisation d’investissements dans sa zone,
-le traitement défini au paragraphe 3.
-3. Aux fins du présent article, on entend par «traitement» le traitement qui est accordé par une partie contractante et qui n’est pas moins favorable que celui qu’elle
+le traitement défini au par. 3.
+3. Aux fins du présent article, on entend par «traitement» le traitement qui est
+accordé par une partie contractante et qui n’est pas moins favorable que celui qu’elle
 accorde à ses propres investisseurs ou aux investisseurs de toute autre partie contractante ou de tout Etat tiers, le traitement à retenir étant celui qui est le plus favorable.
 4. Un traité complémentaire obligera toute partie à celui-ci, aux conditions qui y
 seront stipulées, à accorder aux investisseurs des autres parties, pour la réalisation
-d’investissements dans sa zone, le traitement défini au paragraphe 3. Ce traité sera
-ouvert à la signature des Etats et des organisations d’intégration économique régionale qui ont signé le présent traité ou y ont adhéré. Les négociations relatives à ce
-traité complémentaire commenceront au plus tard le 1er janvier 1995, la conclusion
-de celui-ci étant prévue d’ici au 1er janvier 1998.
+d’investissements dans sa zone, le traitement défini au par. 3. Ce traité sera ouvert à
+la signature des Etats et des organisations d’intégration économique régionale qui
+ont signé le présent traité ou y ont adhéré. Les négociations relatives à ce traité
+complémentaire commenceront au plus tard le 1er janvier 1995, la conclusion de
+celui-ci étant prévue d’ici au 1er janvier 1998.
 5. Chaque partie contractante s’efforce, en ce qui concerne la réalisation d’investissements dans sa zone:
 a)
 
-de limiter au maximum les exceptions au traitement défini au paragraphe 3;
+de limiter au maximum les exceptions au traitement défini au par. 3;
 
 b)
 
-de supprimer progressivement les restrictions existantes qui touchent les investisseurs des autres parties contractantes.
+de supprimer progressivement les restrictions existantes qui touchent les
+investisseurs des autres parties contractantes.
 
 6. a)
 
-Une partie contractante peut, en ce qui concerne la réalisation d'investissements dans sa zone, déclarer volontairement à tout moment à la Conférence
+Une partie contractante peut, en ce qui concerne la réalisation d’investissements dans sa zone, déclarer volontairement à tout moment à la Conférence
 de la Charte, par l’intermédiaire du Secrétariat, qu’elle a l’intention de ne
-pas introduire de nouvelles exceptions au traitement défini au paragraphe 3.
+pas introduire de nouvelles exceptions au traitement défini au par. 3.
 
 b)
 
 En outre, une partie contractante peut à tout moment s’engager volontairement à accorder aux investisseurs des autres parties contractantes pour la
-réalisation, dans sa zone, d’investissements portant sur certaines ou l’ensemble des activités économiques du secteur de l’énergie, le traitement défini au paragraphe 3. Ces engagements sont notifiés au Secrétariat et consignés à l’annexe VC et sont contraignants dans le cadre du présent traité.
+réalisation, dans sa zone, d’investissements portant sur certaines ou l’ensemble des activités économiques du secteur de l’énergie, le traitement défini au par. 3. Ces engagements sont notifiés au Secrétariat et consignés à
+l’annexe VC et sont contraignants dans le cadre du présent traité.
 
 7. Chaque partie contractante accorde aux investissements réalisés dans sa zone par
 des investisseurs d’autres parties contractantes, ainsi qu’à leurs activités connexes, y
@@ -629,44 +665,44 @@ compris leur gestion, entretien, utilisation, jouissance ou disposition, un trai
 aussi favorable que celui qu’elle accorde aux investissements de ses propres investisseurs ou des investisseurs de toute autre partie contractante ou de tout Etat tiers,
 12
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
 ainsi qu’à leur gestion, entretien, utilisation, jouissance ou disposition, le traitement
 à retenir étant celui qui est le plus favorable.
-8. Les modalités d’application du paragraphe 7 dans le cadre des programmes en
-vertu desquels une partie contractante octroie une subvention ou une autre aide financière ou passe un contrat de recherche et de développement technologique dans
-le domaine de l’énergie sont réservées au traité complémentaire visé au paragraphe
-4. Chaque partie contractante informe la Conférence de la Charte, par l'intermédiaire
-du Secrétariat, des modalités qu’elle applique aux programmes visés au présent paragraphe.
+8. Les modalités d’application du par. 7 dans le cadre des programmes en vertu
+desquels une partie contractante octroie une subvention ou une autre aide financière
+ou passe un contrat de recherche et de développement technologique dans le
+domaine de l’énergie sont réservées au traité complémentaire visé au par. 4. Chaque
+partie contractante informe la Conférence de la Charte, par l’intermédiaire du Secrétariat, des modalités qu’elle applique aux programmes visés au présent paragraphe.
 9. Chaque Etat ou organisation d’intégration économique régionale qui signe le présent traité ou y adhère présente au Secrétariat, à la date à laquelle il signe le traité ou
 dépose son instrument d’adhésion, un rapport résumant l’ensemble des dispositions
 législatives, réglementaires ou autres relatives:
 a)
 
-aux exceptions au paragraphe 2; ou
+aux exceptions au par. 2; ou
 
 b)
 
-aux programmes visés au paragraphe 8.
+aux programmes visés au par. 8.
 
 Les parties contractantes tiennent leur rapport à jour en communiquant rapidement
 les changements au Secrétariat. La Conférence de la Charte examine ces rapports
 périodiquement.
 En ce qui concerne le point a), le rapport peut indiquer les segments du secteur de
 l’énergie dans lesquels une partie contractante accorde aux investisseurs des autres
-parties contractantes le traitement défini au paragraphe 3.
+parties contractantes le traitement défini au par. 3.
 En ce qui concerne le point b), l’examen effectué par la Conférence de la Charte
-peut considérer les effets des programmes en question sur la concurrence et les investissements.
+peut considérer les effets des programmes en question sur la concurrence et les
+investissements.
 10. Nonobstant les autres dispositions du présent article, le traitement défini aux
-paragraphes 3 et 7 ne s’applique pas à la protection de la propriété intellectuelle; le
-traitement entrant en ligne de compte est celui qui est prévu par les dispositions correspondantes des accords internationaux applicables à la protection des droits de
+par. 3 et 7 ne s’applique pas à la protection de la propriété intellectuelle; le traitement entrant en ligne de compte est celui qui est prévu par les dispositions correspondantes des accords internationaux applicables à la protection des droits de
 propriété intellectuelle auxquelles les parties contractantes respectives sont parties.
-11. Aux fins de l’article 26, l’application par une partie contractante d’une des mesures d’investissement liées au commerce décrites à l’article 5 paragraphes 1 et 2 à
-un investissement d’un investisseur d’une autre partie contractante existant au moment de cette application est considérée, sous réserve de l’article 5 paragraphes 3 et
-4, comme une violation d’une obligation de la première partie contractante au titre
-de la présente partie.
+11. Aux fins de l’art. 26, l’application par une partie contractante d’une des mesures
+d’investissement liées au commerce décrites à l’art. 5, par. 1 et 2, à un investissement d’un investisseur d’une autre partie contractante existant au moment de cette
+application est considérée, sous réserve de l’art. 5, par. 3 et 4, comme une violation
+d’une obligation de la première partie contractante au titre de la présente partie.
 12. Chaque partie contractante veille à ce que son droit interne offre des moyens
 efficaces pour introduire des revendications et faire valoir des droits en ce qui concerne les investissements, les accords d’investissement et les autorisations
 d’investissement.
@@ -674,7 +710,6 @@ d’investissement.
 13
 
 0.730.0
-
 Art. 11
 
 Energie
@@ -682,9 +717,13 @@ Energie
 Personnel de base
 
 1. Sous réserve de ses lois et règlements concernant l’entrée, le séjour et le travail
-des personnes physiques, chaque partie contractante examine de bonne foi les demandes formulées par les investisseurs d’une autre partie contractante et par le personnel qui est employé par ces investisseurs ou dans le cadre des investissements de
-ces investisseurs pour être autorisés à entrer et à séjourner temporairement dans sa
-zone en vue de s’engager dans des activités liées à la réalisation ou au développement, à la gestion, à la maintenance, à l’utilisation, à la jouissance ou à la disposition des investissements en question, y compris la fourniture de conseils ou de services techniques de base.
+des personnes physiques, chaque partie contractante examine de bonne foi les
+demandes formulées par les investisseurs d’une autre partie contractante et par le
+personnel qui est employé par ces investisseurs ou dans le cadre des investissements
+de ces investisseurs pour être autorisés à entrer et à séjourner temporairement dans
+sa zone en vue de s’engager dans des activités liées à la réalisation ou au développement, à la gestion, à la maintenance, à l’utilisation, à la jouissance ou à la disposition
+des investissements en question, y compris la fourniture de conseils ou de services
+techniques de base.
 2. Toute partie contractante permet aux investisseurs d’une autre partie contractante
 qui ont des investissements dans sa zone, ainsi qu’aux investissements de ces investisseurs, d’employer du personnel de base choisi par ces investisseurs ou ces investissements sans considération de nationalité ou de citoyenneté pour autant que ce
 personnel de base ait été autorisé à entrer, à séjourner et à travailler dans la zone de
@@ -694,15 +733,18 @@ Art. 12
 
 Compensation pour perte
 
-1. Sauf dans le cas où l’article 13 s’applique, un investisseur d’une partie contractante qui subit des pertes concernant un investissement réalisé dans la zone d’une
-autre partie contractante en raison d’une guerre ou de tout autre conflit armé, d’un
-état d’urgence national, de troubles civils ou d’autres événements similaires survenant dans cette zone bénéficie de la part de cette autre partie contractante, en ce qui
+1. Sauf dans le cas où l’art. 13 s’applique, un investisseur d’une partie contractante
+qui subit des pertes concernant un investissement réalisé dans la zone d’une autre
+partie contractante en raison d’une guerre ou de tout autre conflit armé, d’un état
+d’urgence national, de troubles civils ou d’autres événements similaires survenant
+dans cette zone bénéficie de la part de cette autre partie contractante, en ce qui
 concerne toute restitution, indemnisation ou compensation ou tout autre règlement,
-du traitement le plus favorable que cette partie contractante accorde aux autres investisseurs, qu’il s’agisse de ses propres investisseurs, des investisseurs d’une autre
-partie contractante ou d’un Etat tiers.
-2. Sans préjudice du paragraphe 1, un investisseur d’une partie contractante qui,
-dans une des situations visées audit paragraphe, subit des pertes dans la zone d’une
-autre partie contractante qui résulte:
+du traitement le plus favorable que cette partie contractante accorde aux autres
+investisseurs, qu’il s’agisse de ses propres investisseurs, des investisseurs d’une
+autre partie contractante ou d’un Etat tiers.
+2. Sans préjudice du par. 1, un investisseur d’une partie contractante qui, dans une
+des situations visées audit paragraphe, subit des pertes dans la zone d’une autre
+partie contractante qui résulte:
 a)
 
 de la réquisition de ses investissements ou d’une partie de ceux-ci par les
@@ -718,7 +760,7 @@ prompte, adéquate et effective.
 
 14
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 Art. 13
 
@@ -744,7 +786,8 @@ est effectuée avec les garanties prévues par la loi, et
 
 d)
 
-est accompagnée du prompt versement d’une compensation adéquate et effective.
+est accompagnée du prompt versement d’une compensation adéquate et
+effective.
 
 Cette compensation équivaut à la valeur marchande équitable de l’investissement
 exproprié au moment qui précède immédiatement celui où l’expropriation ou
@@ -757,14 +800,16 @@ d’expropriation jusqu’à la date de paiement.
 2. L’investisseur concerné a le droit de faire procéder à un prompt réexamen, selon
 la loi de la partie contractante qui exproprie, par une autorité judiciaire ou une autre
 autorité compétente et indépendante de cette partie contractante, de son cas, de
-l’estimation de son investissement et du paiement de la compensation, conformément aux principes énoncés au paragraphe 1.
-3. Pour prévenir toute équivoque, l’expropriation couvre les situations dans lesquelles une partie contractante exproprie les avoirs d’une compagnie ou d’une entreprise qui opère dans sa zone et dans laquelle un investisseur d’une autre partie
+l’estimation de son investissement et du paiement de la compensation, conformément aux principes énoncés au par. 1.
+3. Pour prévenir toute équivoque, l’expropriation couvre les situations dans lesquelles une partie contractante exproprie les avoirs d’une compagnie ou d’une
+entreprise qui opère dans sa zone et dans laquelle un investisseur d’une autre partie
 contractante a un investissement, y compris par le biais de la détention de titres.
 Art. 14
 
 Transfert des paiements afférents aux investissements
 
-1. Chaque partie contractante garantit, en ce qui concerne les investissements effectués dans sa zone par des investisseurs d’une autre partie contractante, la liberté
+1. Chaque partie contractante garantit, en ce qui concerne les investissements
+effectués dans sa zone par des investisseurs d’une autre partie contractante, la liberté
 des transferts dans sa zone et hors de celle-ci, y compris le transfert:
 a)
 
@@ -778,19 +823,21 @@ des rendements;
 c)
 
 des paiements effectués au titre d’un contrat, et notamment de
-l’amortissement du principal et des paiements d’intérêts dus au titre d’un accord d’emprunt;
+l’amortissement du principal et des paiements d’intérêts dus au titre d’un
+accord d’emprunt;
+
+15
+
+0.730.0
+
+Energie
 
 d)
 
 des recettes non dépensées et des autres rémunérations de personnel engagé
 à l’étranger en rapport avec cet investissement;
-15
-
-0.730.0
 
 e)
-
-Energie
 
 du produit de la vente ou de la liquidation de tout ou partie d’un investissement;
 
@@ -800,7 +847,7 @@ des paiements résultant du règlement d’un différend;
 
 g)
 
-des paiements de compensations en application des articles 12 et 13.
+des paiements de compensations en application des art. 12 et 13.
 
 2. Les transferts visés au paragraphe 1 sont effectués sans délai et (sauf en cas de
 rendements en nature) dans une devise librement convertible.
@@ -808,41 +855,47 @@ rendements en nature) dans une devise librement convertible.
 du transfert en ce qui concerne les transactions au comptant effectuées dans la devise
 à transférer. En l’absence de marché des changes, le taux à utiliser est le taux le plus
 récent appliqué aux investissements nationaux ou le taux de change le plus récent
-pour la conversion de devises en droits de tirage spéciaux, le taux à retenir étant celui qui est le plus favorable pour l’investisseur.
-4. Nonobstant les paragraphes 1 à 3, une partie contractante peut protéger les droits
-des créanciers ou assurer le respect des lois sur l’émission, le commerce et l’échange
+pour la conversion de devises en droits de tirage spéciaux, le taux à retenir étant
+celui qui est le plus favorable pour l’investisseur.
+4. Nonobstant les par. 1 à 3, une partie contractante peut protéger les droits des
+créanciers ou assurer le respect des lois sur l’émission, le commerce et l’échange
 d’obligations et l’exécution de jugements dans des procédures civiles, administratives et pénales, par l’application équitable, non discriminatoire et de bonne foi de ses
 lois et règles.
-5. Nonobstant le paragraphe 2, les parties contractantes qui étaient des Etats membres de l’ancienne Union des républiques socialistes soviétiques peuvent prévoir
-dans des accords conclus entre elles que les transferts de paiements sont effectués
-dans les monnaies de ces parties contractantes, pour autant que les accords en question ne traitent pas les investissements des investisseurs des autres parties contractantes réalisés dans leur zone d’une manière moins favorable que les investissements
-des investisseurs des parties contractantes qui ont conclu ces accords ou les investissements des investisseurs d’un Etat tiers.
-6. Nonobstant le paragraphe 1 point b), une partie contractante peut restreindre le
-transfert d’un rendement en nature lorsque la partie contractante est autorisée par
-l’article 29 paragraphe 2 point a) ou par le GATT et les instruments connexes à restreindre ou à interdire les exportations ou la vente à l’exportation de produits constituant un rendement en nature, pour autant que cette partie contractante permette
-d’effectuer des transferts de rendements en nature tels qu’autorisés ou spécifiés dans
-un accord d’investissement, une autorisation d’investissement ou tout autre accord
-écrit conclu entre elle et un investisseur d’une autre partie contractante ou son investissement.
+5. Nonobstant le par. 2, les parties contractantes qui étaient des Etats membres de
+l’ancienne Union des républiques socialistes soviétiques peuvent prévoir dans des
+accords conclus entre elles que les transferts de paiements sont effectués dans les
+monnaies de ces parties contractantes, pour autant que les accords en question ne
+traitent pas les investissements des investisseurs des autres parties contractantes
+réalisés dans leur zone d’une manière moins favorable que les investissements des
+investisseurs des parties contractantes qui ont conclu ces accords ou les investissements des investisseurs d’un Etat tiers.
+6. Nonobstant le par. 1, point b), une partie contractante peut restreindre le transfert
+d’un rendement en nature lorsque la partie contractante est autorisée par l’art. 29,
+par. 2, point a), ou par le GATT et les instruments connexes à restreindre ou à interdire les exportations ou la vente à l’exportation de produits constituant un rendement
+en nature, pour autant que cette partie contractante permette d’effectuer des transferts de rendements en nature tels qu’autorisés ou spécifiés dans un accord
+d’investissement, une autorisation d’investissement ou tout autre accord écrit conclu
+entre elle et un investisseur d’une autre partie contractante ou son investissement.
 Art. 15
 
 Subrogation
 
-1. Si une partie contractante ou une institution désignée par elle, ci-après dénommée «partie indemnisante», effectue un paiement à titre d’indemnité ou de garantie
+1. Si une partie contractante ou une institution désignée par elle, ci-après dénommée
+«partie indemnisante», effectue un paiement à titre d’indemnité ou de garantie
 octroyée pour un investissement réalisé par un investisseur, ci-après dénommée
 «partie indemnisée», réalisé dans la zone d’une autre partie contractante, ci-après
 dénommée «partie hôte», la partie hôte reconnaît:
-a)
 
 16
+
+Charte de l’énergie – Traité
+
+0.730.0
+
+a)
 
 la cession à la partie indemnisante de tous les droits et de toutes les créances
 relatifs à un tel investissement; et
 
-Charte de l’énergie - Traité
-
 b)
-
-0.730.0
 
 le droit de la partie indemnisante d’exercer ces droits et de faire valoir ces
 créances par voie de subrogation.
@@ -851,7 +904,7 @@ créances par voie de subrogation.
 a)
 
 de bénéficier du même traitement en ce qui concerne ses droits et créances
-acquis en vertu de la cession visée au paragraphe 1, et
+acquis en vertu de la cession visée au par. 1, et
 
 b)
 
@@ -859,10 +912,9 @@ de percevoir les mêmes paiements dus au titre de ces droits et de ces créances
 
 que ceux auxquels la partie indemnisée avait droit en vertu du présent traité pour
 l’investissement en question.
-3. Dans toute procédure engagée au titre de l’article 26, une partie contractante ne
-peut invoquer pour sa défense, aux fins d’une demande reconventionnelle ou d’un
-droit de compensation ou pour toute autre raison que l’indemnisation ou toute autre
-compensation pour tout ou partie du dommage allégué a été reçue ou sera reçue en
+3. Dans toute procédure engagée au titre de l’art. 26, une partie contractante ne peut
+invoquer pour sa défense, aux fins d’une demande reconventionnelle ou d’un droit
+de compensation ou pour toute autre raison que l’indemnisation ou toute autre compensation pour tout ou partie du dommage allégué a été reçue ou sera reçue en
 application d’un contrat d’assurance ou de garantie.
 Art. 16
 
@@ -897,22 +949,18 @@ sont propriétaires ou ont le contrôle de cette entité et si celle-ci n’exer
 d’activités commerciales substantielles dans la zone de la partie contractante
 dans laquelle elle est constituée; ou
 
+17
+
+0.730.0
 2)
+
+Energie
 
 à un investissement si la partie contractante qui refuse établit qu’il s’agit
 d’un investissement d’un investisseur d’un Etat tiers avec lequel ou à l’égard
 duquel elle:
 a) n’entretient pas de relations diplomatiques, ou
-
-17
-
-0.730.0
-
-Energie
-
-b)
-
-adopte ou maintient des mesures qui:
+b) adopte ou maintient des mesures qui:
 i) interdisent des transactions avec les investisseurs de cet Etat, ou
 ii) seraient enfreintes ou contournées si les avantages prévus dans la
 présente partie étaient accordés aux investisseurs de cet Etat ou à
@@ -928,14 +976,17 @@ Souveraineté sur les ressources énergétiques
 souverains sur les ressources énergétiques. Elles réaffirment qu’ils doivent être exercés en conformité et sous réserve des règles du droit international.
 2. Sans affecter les objectifs de promotion de l’accès aux ressources énergétiques
 ainsi que de leur exploration et de leur exploitation sur une base commerciale, le
-présent traité ne porte en rien préjudice aux règles des parties contractantes qui régissent le régime de propriété des ressources énergétiques.
+présent traité ne porte en rien préjudice aux règles des parties contractantes qui
+régissent le régime de propriété des ressources énergétiques.
 3. Chaque Etat conserve en particulier le droit de décider des secteurs géographiques de sa zone qui sont destinés à être mis à disposition pour l’exploration et
-l’exploitation de ses ressources énergétiques, de l’optimalisation de leur récupération et du rythme auquel elles peuvent être extraites ou autrement exploitées, de déterminer et de percevoir les taxes, redevances ou autres paiements financiers qui sont
-payables au titre de cette exploration et de cette exploitation et de régir les aspects
-environnementaux et de sécurité de cette exploration, de cette exploitation et de
-cette mise en valeur dans sa zone, ainsi que de participer à cette exploration et cette
-exploitation, notamment par une participation directe de son gouvernement ou des
-entreprises d’Etat.
+l’exploitation de ses ressources énergétiques, de l’optimalisation de leur récupération
+et du rythme auquel elles peuvent être extraites ou autrement exploitées, de
+déterminer et de percevoir les taxes, redevances ou autres paiements financiers qui
+sont payables au titre de cette exploration et de cette exploitation et de régir les
+aspects environnementaux et de sécurité de cette exploration, de cette exploitation et
+de cette mise en valeur dans sa zone, ainsi que de participer à cette exploration et
+cette exploitation, notamment par une participation directe de son gouvernement ou
+des entreprises d’Etat.
 4. Les parties contractantes s’engagent à faciliter l’accès aux ressources énergétiques, notamment en octroyant d’une manière non discriminatoire, sur la base de
 critères publiés, des autorisations, des licences, des concessions et des contrats de
 prospection et d’exploration en vue de l’exploitation ou l’extraction des ressources
@@ -946,18 +997,18 @@ Aspects environnementaux
 
 1. En poursuivant l’objectif de développement durable et en tenant compte des
 obligations qui lui incombent en vertu des accords internationaux concernant
-l’environnement auxquels elle est partie, chaque partie contractante s’efforce de réduire à un minimum, d’une manière économiquement efficace, tout impact nuisible
-à l’environnement, produit à l’intérieur ou à l’extérieur de sa zone par toutes les
+l’environnement auxquels elle est partie, chaque partie contractante s’efforce de
+réduire à un minimum, d’une manière économiquement efficace, tout impact nuisible à l’environnement, produit à l’intérieur ou à l’extérieur de sa zone par toutes les
+18
+
+Charte de l’énergie – Traité
+
+0.730.0
+
 opérations du cycle énergétique menées dans cette zone, en veillant au respect des
 normes de sécurité. Pour ce faire, chaque partie contractante agit de manière efficace
 au niveau des coûts. Dans ces politiques et ses actions, chaque partie contractante
 s’efforce de prendre des mesures préventives pour empêcher ou réduire à un minimum les dommages à l’environnement. Les parties contractantes conviennent que le
-18
-
-Charte de l’énergie - Traité
-
-0.730.0
-
 pollueur opérant dans leurs zones devrait, en principe, supporter le coût de cette
 pollution, y compris la pollution transfrontière, dans le respect de l’intérêt public et
 sans que soient faussés les investissements dans le cycle énergétique ou le commerce
@@ -970,15 +1021,15 @@ et de la mise en œuvre de leurs politiques énergétiques;
 b)
 
 favorisent une formation des prix axée sur le marché et une meilleure prise
-en considération des coûts et des avantages environnementaux sur
-l’ensemble du cycle énergétique;
+en considération des coûts et des avantages environnementaux sur l’ensemble du cycle énergétique;
 
 c)
 
-eu égard à l’article 34, paragraphe 4, encourageant la coopération dans la
-réalisation des objectifs environnementaux de la Charte et la coopération
-dans le domaine des normes environnementales internationales applicables
-au cycle énergétique, compte tenu des différences qui existent entre les parties contractantes quant aux effets néfastes et aux coûts de réduction;
+eu égard à l’art. 34, par. 4, encourageant la coopération dans la réalisation
+des objectifs environnementaux de la Charte et la coopération dans le
+domaine des normes environnementales internationales applicables au cycle
+énergétique, compte tenu des différences qui existent entre les parties
+contractantes quant aux effets néfastes et aux coûts de réduction;
 
 d)
 
@@ -1005,9 +1056,7 @@ les aspects du cycle énergétique;
 
 h)
 
-encouragent l’instauration de conditions favorables pour le transfert et la
-diffusion de ces technologies qui soient compatibles avec une protection
-adéquate et effective des droits de propriété intellectuelle;
+encouragent l’instauration de conditions favorables pour le transfert et la diffusion de ces technologies qui soient compatibles avec une protection adéquate et effective des droits de propriété intellectuelle;
 
 i)
 
@@ -1016,21 +1065,22 @@ décision, et le contrôle ultérieur de l’impact environnemental des projets
 d’investissement en matière d’énergie qui présente un intérêt significatif
 pour l’environnement;
 
+19
+
+0.730.0
+
+Energie
+
 j)
 
 favorisent la sensibilisation internationale et l’échange d’informations en ce
 qui concerne les programmes et les normes pertinents des parties contractantes en matière d’environnement ainsi que la mise en œuvre de ces programmes et de ces normes;
 
-19
-
-0.730.0
-
 k)
 
-Energie
-
 participent, sur demande et dans les limites de leurs ressources disponibles, à
-l’élaboration et à la mise en œuvre de programmes environnementaux appropriés dans les parties contractantes.
+l’élaboration et à la mise en œuvre de programmes environnementaux
+appropriés dans les parties contractantes.
 
 2. A la demande d’une ou de plusieurs parties contractantes, les différends relatifs à
 l’application ou à l’interprétation des dispositions du présent article sont examinés
@@ -1042,7 +1092,8 @@ a)
 «Cycle énergétique» désigne la chaîne énergétique complète, y compris les
 activités liées à la prospection, à l’exploration, à la production, à la conversion, au stockage, au transport, à la distribution et à la consommation des
 différentes formes d’énergie, le traitement et l’élimination des déchets, ainsi
-que le déclassement, la cessation ou la clôture de ces activités, l’impact néfaste pour l’environnement devant être réduit à un minimum.
+que le déclassement, la cessation ou la clôture de ces activités, l’impact
+néfaste pour l’environnement devant être réduit à un minimum.
 
 b)
 
@@ -1055,7 +1106,8 @@ c)
 
 «Améliorer l’efficacité énergétique» désigne le fait d’agir pour maintenir la
 même unité de production (d’un bien ou d’un service) sans réduire la qualité
-ou le rendement de la production, tout en réduisant la quantité d’énergie requise pour générer cette production.
+ou le rendement de la production, tout en réduisant la quantité d’énergie
+requise pour générer cette production.
 
 d)
 
@@ -1067,24 +1119,26 @@ Art. 20
 Transparence
 
 1. Les lois, règlements, décisions judiciaires et mesures administratives d’application générale qui affectent les échanges de matières et produits énergétiques font
-partie, aux termes de l’article 29 paragraphe 2 point a), des mesures qui sont sujettes
-aux disciplines de transparence du GATT et des instruments connexes pertinents.
+partie, aux termes de l’art. 29, par. 2, point a), des mesures qui sont sujettes aux
+disciplines de transparence du GATT et des instruments connexes pertinents.
 2. Les lois, règlements, décisions judiciaires et mesures administratives d’application générale qui sont rendues effectifs par une partie contractante, ainsi que les
 accords en vigueur entre les parties contractantes qui affectent d’autres matières
 couvertes par le présent traité, sont également publiés rapidement de manière à permettre aux parties contractantes et aux investisseurs d’en prendre connaissance. Les
-dispositions du présent paragraphe n’imposent pas à une partie contractante de divulguer des informations confidentielles si cette divulgation empêche l’application
-du droit ou est contraire de toute autre manière à l’intérêt public ou porte préjudice
-aux intérêts commerciaux légitimes de tout investisseur.
 
 20
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
+dispositions du présent paragraphe n’imposent pas à une partie contractante de
+divulguer des informations confidentielles si cette divulgation empêche l’application
+du droit ou est contraire de toute autre manière à l’intérêt public ou porte préjudice
+aux intérêts commerciaux légitimes de tout investisseur.
 3. Chaque partie contractante désigne un ou plusieurs bureaux de renseignements
-auxquels peuvent être adressées les demandes d’information concernant les lois, règlements, décisions judiciaires et mesures administratives visés ci-dessus et communique rapidement la localisation de ces bureaux au Secrétariat, qui les fournit à toute
-personne qui le demande.
+auxquels peuvent être adressées les demandes d’information concernant les lois,
+règlements, décisions judiciaires et mesures administratives visés ci-dessus et communique rapidement la localisation de ces bureaux au Secrétariat, qui les fournit à
+toute personne qui le demande.
 Art. 21
 
 Fiscalité
@@ -1092,11 +1146,12 @@ Fiscalité
 1. A moins que le présent article n’en dispose autrement, aucune disposition du présent traité ne crée des droits ni impose des obligations en ce qui concerne les mesures fiscales des parties contractantes. En cas d’incompatibilité entre le présent article
 et toute autre disposition du traité, le présent article prévaut, dans la mesure où il y a
 incompatibilité.
-2. Le paragraphe 3 de l’article 7 s’applique aux mesures fiscales autres que les impôts sur le revenu ou sur la fortune; toutefois, il ne s’applique pas:
+2. Le par. 3 de l’art. 7 s’applique aux mesures fiscales autres que les impôts sur le
+revenu ou sur la fortune; toutefois, il ne s’applique pas:
 a)
 
 à un avantage accordé par une partie contractante en application des dispositions en matière fiscale contenues dans une convention, un accord ou un
-arrangement tels que visés au paragraphe 7 point a) ii); ou
+arrangement tels que visés au par. 7, point a) ii); ou
 
 b)
 
@@ -1104,15 +1159,16 @@ b)
 lorsqu’une telle mesure d’une partie contractante établit une discrimination
 arbitraire à l’encontre des matières et produits énergétiques qui sont originaires de la zone d’une autre partie contractante ou destinés à une telle zone ou
 restreint de manière arbitraire les avantages accordés conformément à
-l’article 7 paragraphe 3.
+l’art. 7, par. 3.
 
-3. Les paragraphes 2 et 7 de l’article 10 s’appliquent aux mesures fiscales des parties contractantes autres que les impôts sur le revenu ou sur la fortune; toutefois, ils
-ne s’appliquent pas:
+3. Les par. 2 et 7 de l’art. 10 s’appliquent aux mesures fiscales des parties contractantes autres que les impôts sur le revenu ou sur la fortune; toutefois, ils ne
+s’appliquent pas:
 a)
 
 pour l’imposition d’obligations de la nation la plus favorisée par rapport aux
 avantages accordés par une partie contractante en application des dispositions fiscales d’une convention, d’un accord ou d’un arrangement tels que
-visés au paragraphe 7 point a) ii) ou résultant de l’adhésion d’une organisation d’intégration économique régionale; ou
+visés au par. 7, point a) ii), ou résultant de l’adhésion d’une organisation
+d’intégration économique régionale; ou
 
 b)
 
@@ -1122,44 +1178,46 @@ investisseur d’une autre partie contractante ou restreint de manière arbitrai
 les avantages accordés en vertu des dispositions en matière d’investissement
 contenues dans le présent traité.
 
-4. L’article 29 paragraphes 2 à 6 s’applique aux mesures fiscales autres que les impôts pour le revenu ou la fortune.
+4. L’art. 29, par. 2 à 6, s’applique aux mesures fiscales autres que les impôts pour le
+revenu ou la fortune.
 
 21
 
 0.730.0
-
 5. a)
 b)
 
 Energie
 
-L’article 13 s’applique aux impôts.
-Lorsqu’un problème se pose au sujet de l’article 13 et porte sur le point de
-savoir si une mesure fiscale constitue une expropriation ou si une mesure
-fiscale alléguée comme constitutive d’une expropriation est discriminatoire,
-les dispositions suivantes s’appliquent:
+L’art. 13 s’applique aux impôts.
+Lorsqu’un problème se pose au sujet de l’art. 13 et porte sur le point de
+savoir si une mesure fiscale constitue une expropriation ou si une mesure fiscale alléguée comme constitutive d’une expropriation est discriminatoire, les
+dispositions suivantes s’appliquent:
 i) l’investisseur ou la partie contractante alléguant l’expropriation saisit
 l’autorité fiscale compétente de la question de savoir si la mesure fiscale constitue une expropriation ou si elle est discriminatoire. En
 l’absence d’une telle saisine par l’investisseur ou la partie contractante,
-les organes appelés à trancher le différend conformément à l’article 26
-paragraphe 2 point c) ou à l’article 27 paragraphe 2 renvoient l’affaire
-aux autorités fiscales compétentes.
+les organes appelés à trancher le différend conformément à l’art. 26,
+par. 2, point c) ou à l’art. 27, par. 2, renvoient l’affaire aux autorités fiscales compétentes.
 ii) Les autorités fiscales compétentes s’efforcent, dans un délai de six mois
-à compter de ce renvoi, de régler les questions qui leur sont ainsi soumises. Lorsqu’il s’agit d’une question de non-discrimination, elles appliquent les dispositions en matière de non-discrimination de la convention fiscale pertinente ou, s’il n’existe aucune disposition sur la nondiscrimination dans la convention fiscale pertinente applicable à la mesure fiscale en cause ou si aucune convention fiscale n’est en vigueur
+à compter de ce renvoi, de régler les questions qui leur sont ainsi soumises. Lorsqu’il s’agit d’une question de non-discrimination, elles
+appliquent les dispositions en matière de non-discrimination de la convention fiscale pertinente ou, s’il n’existe aucune disposition sur la nondiscrimination dans la convention fiscale pertinente applicable à la
+mesure fiscale en cause ou si aucune convention fiscale n’est en vigueur
 entre les parties contractantes concernées, elles appliquent les principes
-de non-discrimination de la convention modèle d’imposition sur le revenu et la fortune de l’Organisation de coopération et de développement économiques.
-iii) Les organes appelés à régler les différends conformément à l’article 2
-paragraphe 2 point c) ou à l’article 27 paragraphe 2 peuvent prendre en
-considération les conclusions auxquelles ont abouti les autorités fiscales
-compétentes au sujet de la question de savoir si la mesure fiscale constitue une expropriation. Ils prennent en considération les conclusions
-auxquelles ont abouti les autorités fiscales compétentes, dans le délai de
-six mois visé au point ii), au sujet de la question de savoir si la mesure
-fiscale est discriminatoire. Ils peuvent également prendre en considération les conclusions auxquelles ont abouti les autorités fiscales compétentes à l’expiration du délai de six mois.
+de non-discrimination de la convention modèle d’imposition sur le
+revenu et la fortune de l’Organisation de coopération et de développement économiques.
+iii) Les organes appelés à régler les différends conformément à l’art. 2,
+par. 2, point c) ou à l’art. 27, par. 2, peuvent prendre en considération
+les conclusions auxquelles ont abouti les autorités fiscales compétentes
+au sujet de la question de savoir si la mesure fiscale constitue une expropriation. Ils prennent en considération les conclusions auxquelles ont
+abouti les autorités fiscales compétentes, dans le délai de six mois visé
+au point ii), au sujet de la question de savoir si la mesure fiscale est discriminatoire. Ils peuvent également prendre en considération les
+conclusions auxquelles ont abouti les autorités fiscales compétentes à
+l’expiration du délai de six mois.
 iv) En aucun cas, l’intervention des autorités fiscales compétentes, au-delà
-du délai de six mois visé au point ii), ne doit entraîner un retard dans
-les procédures prévues aux articles 26 et 27.
+du délai de six mois visé au point ii), ne doit entraîner un retard dans les
+procédures prévues aux art. 26 et 27.
 
-6. Pour prévenir toute équivoque, l’article 14 ne limite pas le droit d’une partie
+6. Pour prévenir toute équivoque, l’art. 14 ne limite pas le droit d’une partie
 contractante d’imposer ou de percevoir un impôt par retenue à la source ou par
 d’autres moyens.
 7. Aux fins du présent article:
@@ -1168,21 +1226,22 @@ a)
 22
 
 le terme «mesure fiscale» couvre:
-i) toute disposition fiscale de la législation nationale de la partie contractante ou d’une de ses subdivisions politiques ou d’une autorité locale;
-et
+i) toute disposition fiscale de la législation nationale de la partie contractante ou d’une de ses subdivisions politiques ou d’une autorité locale; et
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 ii)
 
 0.730.0
 
-toute disposition fiscale d’une convention visant à éviter la double imposition et d’un arrangement ou règlement international par lequel la
+toute disposition fiscale d’une convention visant à éviter la double
+imposition et d’un arrangement ou règlement international par lequel la
 partie contractante est liée.
 
 b)
 
-Sont considérés comme impôts sur le revenu ou sur la fortune tous les impôts sur l’ensemble du revenu, sur l’ensemble de la fortune ou sur des éléments du revenu ou de la fortune, y compris les impôts sur les plus-values
+Sont considérés comme impôts sur le revenu ou sur la fortune tous les
+impôts sur l’ensemble du revenu, sur l’ensemble de la fortune ou sur des éléments du revenu ou de la fortune, y compris les impôts sur les plus-values
 provenant de la cession de propriété, les impôts sur les immeubles, les héritages et les donations, ou les impôts substantiellement similaires, les impôts
 sur le montant total des salaires ou rémunérations payés par des entreprises,
 ainsi que les impôts sur les plus-values en capital.
@@ -1190,7 +1249,8 @@ ainsi que les impôts sur les plus-values en capital.
 c)
 
 On entend par «autorité fiscale compétente» l’autorité compétente en vertu
-d’une convention sur la double imposition en vigueur entre les parties contractantes ou, lorsqu’aucune convention de ce type n’est en vigueur, le ministre ou le ministère responsables en matière d’impôts ou leurs représentants autorisés.
+d’une convention sur la double imposition en vigueur entre les parties contractantes ou, lorsqu’aucune convention de ce type n’est en vigueur, le
+ministre ou le ministère responsables en matière d’impôts ou leurs représentants autorisés.
 
 d)
 
@@ -1202,15 +1262,16 @@ Art. 22
 Entreprises d’Etat et entités privilégiées
 
 1. Chaque partie contractante veille à ce que toute entreprise d’Etat qu’elle maintient ou crée mène ses activités en matière de vente ou de fourniture de biens et de
-services dans sa zone d’une manière compatible avec les obligations qui incombent
-à la partie contractante en vertu de la partie III du présent traité.
+services dans sa zone d’une manière compatible avec les obligations qui incombent à
+la partie contractante en vertu de la partie III du présent traité.
 2. Aucune partie contractante n’encourage ni contraint une telle entreprise d’Etat à
 mener ses activités dans sa zone d’une manière non compatible avec les obligations
 qui incombent à la partie contractante en vertu d’autres dispositions du présent traité.
-3. Chaque partie contractante veille à ce que, lorsqu’elle crée ou maintient une entité et lui délègue des pouvoirs réglementaires, administratifs ou autres, cette entité
-exerce ces pouvoirs d’une manière compatible avec les obligations qui incombent à
-la partie contractante en vertu du présent traité.
-4. Aucune partie contractante n’encourage ni contraint une entité à laquelle elle accorde des privilèges exclusifs ou spéciaux à mener ses activités dans sa zone d’une
+3. Chaque partie contractante veille à ce que, lorsqu’elle crée ou maintient une
+entité et lui délègue des pouvoirs réglementaires, administratifs ou autres, cette
+entité exerce ces pouvoirs d’une manière compatible avec les obligations qui incombent à la partie contractante en vertu du présent traité.
+4. Aucune partie contractante n’encourage ni contraint une entité à laquelle elle
+accorde des privilèges exclusifs ou spéciaux à mener ses activités dans sa zone d’une
 façon non compatible avec les obligations qui incombent à la partie contractante en
 vertu du présent traité.
 5. Aux fins du présent article, on entend par «entité» toute entreprise, institution ou
@@ -1229,17 +1290,17 @@ autorités régionales et locales situées dans sa zone.
 
 Energie
 
-2. Les dispositions des parties II, IV et V du présent traité relatives au règlement
-des différends peuvent être invoquées à l’égard des mesures prises par les administrations publiques ou autorités régionales ou locales de la zone d’une partie contractante lorsque ces mesures affectent le respect du présent traité par la partie contractante.
+2. Les dispositions des parties II, IV et V du présent traité relatives au règlement des
+différends peuvent être invoquées à l’égard des mesures prises par les administrations publiques ou autorités régionales ou locales de la zone d’une partie contractante lorsque ces mesures affectent le respect du présent traité par la partie contractante.
 Art. 24
 
 Exceptions
 
-1. Le présent article ne s’applique pas aux articles 12, 13 et 29.
+1. Le présent article ne s’applique pas aux art. 12, 13 et 29.
 2. Les dispositions du présent traité autres que:
 a)
 
-celles visées au paragraphe 1, et
+celles visées au par. 1, et
 
 b)
 
@@ -1262,17 +1323,18 @@ contractante; et
 B) ne fassent pas de distinction entre les investisseurs d’autres parties
 contractantes et les investisseurs de cette partie contractante qui ne
 figurent pas parmi les bénéficiaires de ces mesures,
-à condition qu’aucune mesure ne constitue une restriction déguisée aux activités économiques du secteur de l’énergie ou une discrimination arbitraire
-ou injustifiable entre les parties contractantes ou entre les investisseurs ou
+à condition qu’aucune mesure ne constitue une restriction déguisée aux activités économiques du secteur de l’énergie ou une discrimination arbitraire ou
+injustifiable entre les parties contractantes ou entre les investisseurs ou
 d’autres personnes intéressées des parties contractantes. Ces mesures sont
 dûment motivées et n’annulent ni entravent, plus que ce qui est strictement
 nécessaire à l’objectif déclaré, les avantages qu’une ou plusieurs autres parties contractantes peuvent raisonnablement attendre au titre du présent traité.
 
-3. Les dispositions du présent traité autres que celles visées au paragraphe 1 ne doivent pas être interprétées comme empêchant une partie contractante de prendre toute
-mesure qu’elle estime nécessaire:
+3. Les dispositions du présent traité autres que celles visées au par. 1 ne doivent pas
+être interprétées comme empêchant une partie contractante de prendre toute mesure
+qu’elle estime nécessaire:
 24
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
@@ -1296,7 +1358,8 @@ c)
 au maintien de l’ordre public.
 
 Une telle mesure ne peut constituer une restriction déguisée du transit.
-4. Les dispositions du présent traité qui accordent le bénéfice de la clause de la nation la plus favorisée n’obligent aucune partie contractante à étendre aux investisseurs d’une autre partie contractante un traitement préférentiel résultant:
+4. Les dispositions du présent traité qui accordent le bénéfice de la clause de la
+nation la plus favorisée n’obligent aucune partie contractante à étendre aux investisseurs d’une autre partie contractante un traitement préférentiel résultant:
 a)
 
 de sa participation à une zone de libre échange ou à une union douanière; ou
@@ -1304,7 +1367,8 @@ de sa participation à une zone de libre échange ou à une union douanière; ou
 b)
 
 d’un accord bilatéral ou multilatéral de coopération économique entre les
-Etats ayant fait partie de l’ancienne Union des républiques socialistes soviétiques, dans l’attente de l’établissement de leurs relations économiques mutuelles sur une base définitive.
+Etats ayant fait partie de l’ancienne Union des républiques socialistes soviétiques, dans l’attente de l’établissement de leurs relations économiques
+mutuelles sur une base définitive.
 
 Art. 25
 
@@ -1312,13 +1376,15 @@ Accords d’intégration économique
 
 1. Les dispositions du présent traité ne doivent pas être interprétées comme obligeant une partie contractante qui est partie à un accord d’intégration économique
 (AIE) à étendre, sous le couvert du traitement de la nation la plus favorisée, à une
-autre partie contractante qui n’est pas partie à cet AIE, un traitement préférentiel applicable entre les parties à cet AIE en raison du fait qu’elles sont parties à cet AIE.
-2. Aux fins du paragraphe 1, on entend par «AIE» tout accord visant à une libéralisation substantielle, entre autres, du commerce et des investissements, en veillant à
+autre partie contractante qui n’est pas partie à cet AIE, un traitement préférentiel
+applicable entre les parties à cet AIE en raison du fait qu’elles sont parties à cet AIE.
+2. Aux fins du par. 1, on entend par «AIE» tout accord visant à une libéralisation
+substantielle, entre autres, du commerce et des investissements, en veillant à
 l’absence ou à l’élimination de toute discrimination substantielle entre les parties à
 cet accord grâce à la suppression des mesures discriminatoires existantes et/ou à
 l’interdiction de mesures discriminatoires nouvelles ou plus discriminatoires, soit au
 moment de l’entrée en vigueur de cet accord, soit sur la base d’un calendrier raisonnable.
-3. Le présent article n’affecte pas l’application du GATT et des instruments connexes conformément à l’article 29.
+3. Le présent article n’affecte pas l’application du GATT et des instruments connexes conformément à l’art. 29.
 
 25
 
@@ -1335,8 +1401,9 @@ contractante
 
 1. Les différends qui opposent une partie contractante et un investisseur d’une autre
 partie contractante au sujet d’un investissement réalisé par ce dernier dans la zone de
-la première et qui portent sur un manquement allégué à une obligation de la première partie contractante au titre de la partie III sont, dans la mesure du possible,
-réglés à l’amiable.
+la première et qui portent sur un manquement allégué à une obligation de la première
+partie contractante au titre de la partie III sont, dans la mesure du possible, réglés à
+l’amiable.
 2. Si un différend de ce type n’a pu être réglé conformément aux dispositions du
 paragraphe 1 dans un délai de trois mois à compter du moment où l’une des parties
 au différend a sollicité un règlement à l’amiable, l’investisseur partie au différend
@@ -1348,8 +1415,7 @@ est partie au différend; ou
 
 b)
 
-conformément à toute procédure de règlement des différends applicable
-préalablement convenue; ou
+conformément à toute procédure de règlement des différends applicable préalablement convenue; ou
 
 c)
 
@@ -1362,42 +1428,45 @@ b)
 Sous réserve des seuls points b) et c), chaque partie contractante donne son
 consentement inconditionnel à la soumission de tout différend à une procédure d’arbitrage ou de conciliation internationale, conformément aux dispositions du présent article.
 i)
-
 ii)
 
 c)
 
 Les parties contractantes énumérées à l’annexe ID ne donnent pas ce
 consentement inconditionnel si l’investisseur a, au préalable, soumis ce
-différend selon les procédures prévues au paragraphe 2) points a) ou b).
-Pour des raisons de transparence, chaque partie contractante qui est indiquée à l’annexe ID communique par écrit ses politiques, pratiques et
-conditions en la matière au Secrétariat au plus tard à la date de dépôt de
-son instrument de ratification, d’acceptation ou d’approbation conformément à l’article 39 ou au dépôt de son instrument d’adhésion conformément à l’article 41.
+différend selon les procédures prévues au par. 2) points a) ou b).
+Pour des raisons de transparence, chaque partie contractante qui est
+indiquée à l’annexe ID communique par écrit ses politiques, pratiques
+et conditions en la matière au Secrétariat au plus tard à la date de dépôt
+de son instrument de ratification, d’acceptation ou d’approbation
+conformément à l’art. 39 ou au dépôt de son instrument d’adhésion conformément à l’art. 41.
 
-Les parties contractantes énumérées à l’annexe IA ne donnent pas ce consentement inconditionnel pour les différends survenant au sujet de la disposition contenue dans la dernière phrase de l’article 10 paragraphe 1.
+Les parties contractantes énumérées à l’annexe IA ne donnent pas ce consentement inconditionnel pour les différends survenant au sujet de la disposition contenue dans la dernière phrase de l’art. 10, par. 1.
 
 4. Si un investisseur choisit de soumettre le différend en vue de son règlement,
-conformément au paragraphe 2 point c), il donne son consentement par écrit pour
-que le différend soit porté devant:
+conformément au par. 2, point c), il donne son consentement par écrit pour que le
+différend soit porté devant:
 a)
 
 26
 
 i)
 
-le Centre international pour le règlement des différends relatifs aux investissements, créé en application de la Convention pour le règlement
+le Centre international pour le règlement des différends relatifs aux
+investissements, créé en application de la Convention pour le règlement
 des différends relatifs aux investissements entre Etats et ressortissants
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 ii)
 
 0.730.0
 
 d’autres Etats, du 18 mars 19657, ci-après dénommée «convention
-CIRDI», si la partie contractante de l’investisseur et la partie contractante partie au différend sont toutes deux parties à la convention
-CIRDI; ou
-le Centre international pour le règlement des différends relatifs aux investissements, créé en application de la convention visée au point a),
+CIRDI», si la partie contractante de l’investisseur et la partie contractante partie au différend sont toutes deux parties à la convention CIRDI;
+ou
+le Centre international pour le règlement des différends relatifs aux
+investissements, créé en application de la convention visée au point a),
 sur la base du règlement du mécanisme supplémentaire pour l’administration des procédures par le Secrétariat du Centre, ci-après dénommé
 «règlement du mécanisme supplémentaire», si la partie contractante de
 l’investisseur ou la partie contractante partie au différend, mais non les
@@ -1411,18 +1480,17 @@ commercial international (CNUDCI); ou
 
 c)
 
-à une procédure d’arbitrage sous l’égide de l’Institut d’arbitrage de la
-Chambre de commerce de Stockholm.
+à une procédure d’arbitrage sous l’égide de l’Institut d’arbitrage de la Chambre de commerce de Stockholm.
 
 5. a)
 
-Le consentement prévu au paragraphe 3, ainsi que le consentement écrit de
-l’investisseur donné en application du paragraphe 4, sont considérés comme
-satisfaisant aux exigences suivantes:
+Le consentement prévu au par. 3, ainsi que le consentement écrit de
+l’investisseur donné en application du par. 4, sont considérés comme satisfaisant aux exigences suivantes:
 i) l’existence d’un consentement écrit des parties à un différend aux fins
-du chapitre II de la convention CIRDI et du règlement du mécanisme
-supplémentaire;
-ii) l’existence d’un accord par écrit aux fins de l’article II de la Convention des Nations Unies pour la reconnaissance et l’exécution des sentences arbitrales étrangères, faite à New York le 10 juin 19588, ci-après
+du chap. II de la convention CIRDI et du règlement du mécanisme supplémentaire;
+ii) l’existence d’un accord par écrit aux fins de l’art. II de la Convention
+des Nations Unies pour la reconnaissance et l’exécution des sentences
+arbitrales étrangères, faite à New York le 10 juin 19588, ci-après
 dénommée «convention de New York»; et
 iii) l’existence d’un accord par écrit des parties à un contrat aux fins de
 l’article 1er du règlement d’arbitrage de la CNUDCI.
@@ -1432,16 +1500,15 @@ b)
 Tout arbitrage effectué en vertu du présent article se déroule à la demande de
 l’une des parties au différend dans un Etat qui est partie à la convention de
 New York. Les réclamations soumises à l’arbitrage conformément aux présentes dispositions sont considérées comme découlant d’une relation ou
-d’une transaction commerciale aux fins de l’article 1er de ladite convention.
+d’une transaction commerciale aux fins de l’art. 1 de ladite convention.
 
-6. Un tribunal constitué selon les dispositions du paragraphe 4 statue sur les questions litigieuses conformément au présent traité et aux règles et principes applicables
-de droit international.
+6. Un tribunal constitué selon les dispositions du par. 4 statue sur les questions
+litigieuses conformément au présent traité et aux règles et principes applicables de
+droit international.
 7. Un investisseur, autre qu’une personne physique, qui a la nationalité d’une partie
-contractante partie au différend à la date du consentement écrit visé au paragraphe 4
-et qui, avant qu’un différend ne survienne entre lui et cette partie contractante, était
-contrôlé par les investisseurs d’une autre partie contractante est traité, aux fins de
-l’article 25 paragraphe 2 point b) de la convention CIRDI, comme un «ressortissant
-
+contractante partie au différend à la date du consentement écrit visé au par. 4 et qui,
+avant qu’un différend ne survienne entre lui et cette partie contractante, était contrôlé par les investisseurs d’une autre partie contractante est traité, aux fins de l’art. 25,
+par. 2, point b), de la convention CIRDI, comme un «ressortissant d’une autre partie
 7
 8
 
@@ -1454,24 +1521,26 @@ RS 0.277.12
 
 Energie
 
-d’une autre partie contractante» et, aux fins de l’article 1er paragraphe 6 du règlement du mécanisme supplémentaire, comme un «ressortissant d’un autre Etat».
+contractante» et, aux fins de l’art. 1, par. 6, du règlement du mécanisme supplémentaire, comme un «ressortissant d’un autre Etat».
 8. Les sentences arbitrales, qui peuvent inclure l’attribution d’intérêts, sont définitives et obligatoires pour les parties au différend. Les sentences arbitrales concernant
 une mesure prise par une administration politique ou une autorité sous-nationale de
-la partie contractante en litige prévoient que la partie contractante peut payer un dédommagement monétaire à la place de toute autre réparation accordée. Chaque partie contractante exécute ces sentences sans retard et prend des mesures en vue de
+la partie contractante en litige prévoient que la partie contractante peut payer un
+dédommagement monétaire à la place de toute autre réparation accordée. Chaque
+partie contractante exécute ces sentences sans retard et prend des mesures en vue de
 leur exécution effective dans sa zone.
 Art. 27
 
 Règlement des différends entre parties contractantes
 
 1. Les Parties contractantes s’efforcent de régler les différends relatifs à l’application ou l’interprétation du présent traité par la voie diplomatique.
-2. Lorsqu’un différend n’a pas été réglé conformément au paragraphe 1 dans un
-délai raisonnable, chaque partie au différend peut, à moins que le présent traité n’en
+2. Lorsqu’un différend n’a pas été réglé conformément au par. 1 dans un délai
+raisonnable, chaque partie au différend peut, à moins que le présent traité n’en
 dispose autrement ou que les parties contractantes en aient convenu autrement par
-écrit, et sauf s’il s’agit de l’application ou de l’interprétation de l’article 6 ou de
-l’article 19 ou, pour les parties contractantes énumérées à l’annexe IA, de la dernière
-phrase de l’article 10 paragraphe 1, soumettre le différend à un tribunal d’arbitrage
-ad hoc en vertu du présent article, moyennant notification écrite adressée à l’autre
-partie au différend.
+écrit, et sauf s’il s’agit de l’application ou de l’interprétation de l’art. 6 ou de
+l’art. 19 ou, pour les parties contractantes énumérées à l’annexe IA, de la dernière
+phrase de l’art. 10, par. 1, soumettre le différend à un tribunal d’arbitrage ad hoc en
+vertu du présent article, moyennant notification écrite adressée à l’autre partie au
+différend.
 3. Le tribunal d’arbitrage ad hoc est constitué de la manière suivante:
 
 28
@@ -1480,33 +1549,39 @@ a)
 
 La partie contractante engageant la procédure nomme un membre du tribunal
 et informe l’autre partie contractante de cette nomination dans les 30 jours
-suivant la réception de la notification visée au paragraphe 2 et faite par
-l’autre partie contractante.
+suivant la réception de la notification visée au par. 2 et faite par l’autre partie
+contractante.
 
 b)
 
-Dans les 60 jours suivant la réception de la notification écrite visée au paragraphe 2, l’autre partie contractante partie au différend nomme un membre.
-Si cette nomination n’est pas effectuée dans le délai prescrit, la partie contractante ayant engagé la procédure peut, dans les 90 jours suivant la notification écrite visée au paragraphe 2, requérir que la nomination soit effectuée
-conformément au présent paragraphe point d).
+Dans les 60 jours suivant la réception de la notification écrite visée au par. 2,
+l’autre partie contractante partie au différend nomme un membre. Si cette
+nomination n’est pas effectuée dans le délai prescrit, la partie contractante
+ayant engagé la procédure peut, dans les 90 jours suivant la notification
+écrite visée au par. 2, requérir que la nomination soit effectuée conformément au présent paragraphe, point d).
 
 c)
 
 Un troisième membre, qui ne peut être un ressortissant ou un citoyen d’une
 partie contractante partie au différend, est nommé par les parties contractantes parties au différend. Ce membre sera le président du tribunal. Si, dans les
-150 jours suivant la réception de la notification visée au paragraphe 2, les
-parties contractantes ne parviennent pas à se mettre d’accord sur la nomination d’un troisième membre, cette nomination est effectuée, conformément
-au présent paragraphe point d), à la demande de l’une des deux parties contractantes présentée dans les 180 jours suivant la réception de cette notification.
+150 jours suivant la réception de la notification visée au par. 2, les parties
+contractantes ne parviennent pas à se mettre d’accord sur la nomination d’un
+troisième membre, cette nomination est effectuée, conformément au présent
+paragraphe, point d), à la demande de l’une des deux parties contractantes
+présentée dans les 180 jours suivant la réception de cette notification.
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
 d)
 
-Les nominations qu’il est demandé d’effectuer conformément au présent paragraphe sont faites par le secrétaire général de la Cour permanente
+Les nominations qu’il est demandé d’effectuer conformément au présent
+paragraphe sont faites par le secrétaire général de la Cour permanente
 d’arbitrage international dans les 30 jours suivant la réception d’une demande à cette fin. Si le secrétaire général n’est pas en mesure de s’acquitter
 de cette tâche, le premier secrétaire du bureau procède à la nomination. Si, à
-son tour, ce dernier n’est pas en mesure de s’acquitter de cette tâche, les nominations sont effectuées par le doyen des juges de la Cour.
+son tour, ce dernier n’est pas en mesure de s’acquitter de cette tâche, les
+nominations sont effectuées par le doyen des juges de la Cour.
 
 e)
 
@@ -1532,9 +1607,9 @@ La sentence arbitrale est définitive et obligatoire pour les parties contractan
 i)
 
 Lorsque, dans sa sentence, le tribunal estime qu’une mesure adoptée par une
-administration publique ou autorité régionale ou locale de la zone d’une
-partie contractante mentionnée à la partie I de l’annexe P n’est pas conforme
-au présent traité, chacune des parties au différend peut invoquer les dispositions de la partie II de l’annexe P.
+administration publique ou autorité régionale ou locale de la zone d’une partie contractante mentionnée à la partie I de l’annexe P n’est pas conforme au
+présent traité, chacune des parties au différend peut invoquer les dispositions
+de la partie II de l’annexe P.
 
 j)
 
@@ -1551,10 +1626,10 @@ Une copie de la sentence est déposée au Secrétariat, qui la tient à la dispo
 
 Art. 28
 
-Non-application de l’article 27 à certains différends
+Non-application de l’art. 27 à certains différends
 
-Les différends entre les parties contractantes relatifs à l’application ou à l'interprétation de l’article 5 ou de l’article 29 ne sont pas réglés conformément à l’article 27,
-sauf accord contraire des parties contractantes parties au différend.
+Les différends entre les parties contractantes relatifs à l’application ou à l’interprétation de l’art. 5 ou de l’art. 29 ne sont pas réglés conformément à l’art. 27, sauf
+accord contraire des parties contractantes parties au différend.
 
 29
 
@@ -1574,11 +1649,10 @@ GATT et aux instruments connexes.
 2. a)
 
 Le commerce des matières et des produits énergétiques entre des parties
-contractantes dont l’une au moins n’est pas partie au GATT ou à un instrument connexe pertinent est régi, sous réserve des points b) et c) et des exceptions et règles prévues à l’annexe G, par les dispositions du GATT 1947
-et des instruments connexes, tels qu’appliqués au 1er mars 1994 et pratiqués,
-en ce qui concerne les matières et les produits énergétiques, par les parties
-au GATT 1947 entre elles, comme si toutes les parties contractantes étaient
-parties au GATT 1947 et aux instruments connexes.
+contractantes dont l’une au moins n’est pas partie au GATT ou à un instrument connexe pertinent est régi, sous réserve des points b) et c) et des exceptions et règles prévues à l’annexe G, par les dispositions du GATT 1947 et
+des instruments connexes, tels qu’appliqués au 1er mars 1994 et pratiqués, en
+ce qui concerne les matières et les produits énergétiques, par les parties au
+GATT 1947 entre elles, comme si toutes les parties contractantes étaient parties au GATT 1947 et aux instruments connexes.
 
 b)
 
@@ -1609,23 +1683,23 @@ autres taxes perçues à l’importation ou à l’exportation:
 a)
 
 dans le cas des importations de matières et produits énergétiques visés à la
-partie 1 du programme concernant la partie contractante visée à l’article II
-du GATT, au-delà du niveau indiqué dans ce programme, si la partie contractante est partie au GATT;
+partie 1 du programme concernant la partie contractante visée à l’art. II du
+GATT, au-delà du niveau indiqué dans ce programme, si la partie contractante est partie au GATT;
 
 b)
 
 dans le cas des exportations de matières et de produits énergétiques, ainsi
 que des importations de tels matières et produits, si la partie contractante
 n’est pas partie au GATT, au-dessus du niveau notifié le plus récemment au
-Secrétariat, à moins que les dispositions applicables en vertu du paragraphe
-2 point a) l’autorisent.
+Secrétariat, à moins que les dispositions applicables en vertu du par. 2,
+point a), l’autorisent.
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
 5. Une partie contractante ne peut augmenter les droits de douane ou autres taxes
-au-dessus du niveau visé au paragraphe 4 que si:
+au-dessus du niveau visé au par. 4 que si:
 a)
 
 dans le cas de droits de douane ou de taxe perçus à l’importation, une telle
@@ -1649,18 +1723,17 @@ cet amendement.
 7. L’annexe D s’applique aux différends qui portent sur le respect des dispositions
 applicables aux échanges aux termes du présent article, sauf convention contraire
 entre les deux parties contractantes, ainsi qu’aux différends qui portent sur le respect
-de l’article 5 entre les parties contractantes dont l’une au moins n’est pas partie au
+de l’art. 5 entre les parties contractantes dont l’une au moins n’est pas partie au
 GATT, étant entendu que l’annexe D ne s’applique pas aux différends survenant
 entre parties contractantes et découlant, quant au fond, d’un accord qui:
 a)
 
-a été notifié conformément au paragraphe 2 point b) et à l’annexe TFU et qui
-satisfait aux autres exigences de ceux-ci; ou
+a été notifié conformément au par. 2, point b), et à l’annexe TFU et qui satisfait aux autres exigences de ceux-ci; ou
 
 b)
 
 établit une zone de libre échange ou une union douanière telle que décrite à
-l’article XXIV du GATT.
+l’art. XXIV du GATT.
 
 Art. 30
 
@@ -1669,8 +1742,9 @@ Evolution des accords commerciaux internationaux
 Les parties contractantes s’engagent, à la lumière des résultats des négociations
 commerciales multilatérales de l’Uruguay Round, repris principalement dans l’Acte
 final établi à Marrakech le 15 avril 1994, à entamer, au plus tard le 1er juillet 1995
-ou à la date d’entrée en vigueur du présent traité, la date la plus tardive étant retenue, l’examen de modifications appropriées du présent traité en vue de leur adoption
-par la Conférence de la Charte.
+ou à la date d’entrée en vigueur du présent traité, la date la plus tardive étant retenue,
+l’examen de modifications appropriées du présent traité en vue de leur adoption par
+la Conférence de la Charte.
 Art. 31
 
 Equipement lié à l’énergie
@@ -1681,7 +1755,6 @@ l’examen de l’inclusion de l’équipement lié à l’énergie dans les dis
 31
 
 0.730.0
-
 Art. 32
 
 Energie
@@ -1690,31 +1763,36 @@ Dispositions transitoires
 
 1. Etant donné que l’adaptation aux exigences d’une économie de marché requiert
 du temps, les parties contractantes énumérées à l’annexe T peuvent temporairement
-suspendre le respect de leurs obligations découlant d’une ou de plusieurs des dispositions suivantes du présent traité, sous réserve des conditions énoncées aux paragraphes 3 à 6:
-Article 6 paragraphes 2 et 5,
-Article 7 paragraphe 4,
-Article 9 paragraphe 1,
-Article 10 paragraphe 7 – mesures spécifiques,
-Article 14 paragraphe 1 point d) – uniquement en ce qui concerne les transferts de
-recettes non dépensées,
-Article 20 paragraphe 3,
-Article 22 paragraphes 1 et 3.
+suspendre le respect de leurs obligations découlant d’une ou de plusieurs des dispositions suivantes du présent traité, sous réserve des conditions énoncées aux par. 3,
+à 6:
+Art. 6, par. 2 et 5,
+Art. 7, par. 4,
+Art. 9, par. 1,
+Art. 10, par. 7 – mesures spécifiques,
+Art. 14, par. 1, point d) – uniquement en ce qui concerne les transferts de recettes
+non dépensées,
+Art. 20, par. 3,
+Art. 22, par. 1 et 3.
 2. Les autres parties contractantes aident toute partie contractante qui a suspendu le
-respect total des dispositions en vertu du paragraphe 1 à réaliser les conditions permettant de mettre un terme à cette suspension. Cette assistance peut être donnée sous
-toute forme que les autres parties contractantes estiment la plus efficace pour répondre aux besoins notifiés conformément au paragraphe 4 point c), y compris, le cas
-échéant, au moyen d’arrangements bilatéraux ou multilatéraux.
+respect total des dispositions en vertu du par. 1 à réaliser les conditions permettant
+de mettre un terme à cette suspension. Cette assistance peut être donnée sous toute
+forme que les autres parties contractantes estiment la plus efficace pour répondre aux
+besoins notifiés conformément au par. 4, point c), y compris, le cas échéant, au
+moyen d’arrangements bilatéraux ou multilatéraux.
 3. Les dispositions applicables, les étapes vers une application intégrale de chacune,
 les mesures à prendre et la date ou, exceptionnellement, l’événement aléatoire qui
 marquera la fin de chaque étape et l’adoption des mesures sont énumérés à l’annexe
 T pour chaque partie contractante qui sollicite un régime transitoire. Chacune de ces
 parties contractantes prend la mesure prévue à la date indiquée pour la disposition et
 l’étape pertinentes telles que prévues à l’annexe T. Les parties contractantes qui ont
-temporairement suspendu le respect de leurs obligations conformément au paragraphe 1 s’engagent à se conformer entièrement aux obligations correspondantes d’ici
-au 1er juillet 2001. Si, en raison de circonstances exceptionnelles, une partie contractante estime nécessaire de demander que cette période de suspension temporaire
+temporairement suspendu le respect de leurs obligations conformément au par. 1
+s’engagent à se conformer entièrement aux obligations correspondantes d’ici au
+1er juillet 2001. Si, en raison de circonstances exceptionnelles, une partie contractante estime nécessaire de demander que cette période de suspension temporaire
 soit prolongée ou considère qu’une suspension temporaire non encore prévue à
 l’annexe T doit être introduite, la Conférence de la Charte statue sur cette demande
 de modification de l’annexe T.
-4. Une partie contractante qui a invoqué des dispositions transitoires notifie au Secrétariat au moins une fois tous les 12 mois:
+4. Une partie contractante qui a invoqué des dispositions transitoires notifie au
+Secrétariat au moins une fois tous les 12 mois:
 
 32
 
@@ -1728,7 +1806,7 @@ b)
 les progrès qu’elle espère réaliser au cours des 12 mois suivants en vue du
 respect intégral de ses obligations, tout problème qu’elle prévoit et ses propositions visant à régler un tel problème;
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
@@ -1742,29 +1820,31 @@ orientées vers le marché ainsi que la modernisation de son secteur énergétiq
 
 d)
 
-le besoin éventuel de formuler une demande du type visé au paragraphe 3.
+le besoin éventuel de formuler une demande du type visé au par. 3.
 
 5. Le Secrétariat:
 a)
 
-communique à toutes les parties contractantes les notifications visées au paragraphe 4;
+communique à toutes les parties contractantes les notifications visées au
+par. 4;
 
 b)
 
 communique et favorise activement, en recourant le cas échéant à des arrangements existant dans le cadre d’autres organisations internationales,
 l’adéquation entre les besoins et les offres d’assistance technique visées au
-paragraphe 2 et au paragraphe 4 point c);
+par. 2 et au par. 4, point c);
 
 c)
 
 communique à toutes les parties contractantes, à la fin de chaque période de
-six mois, un résumé de toutes les notifications effectuées au titre du paragraphe 4 points a) ou d),
+six mois, un résumé de toutes les notifications effectuées au titre du par 4,
+points a) ou d),
 
 6. La Conférence de la Charte examine annuellement les progrès réalisés par les
 parties contractantes en ce qui concerne l’application des dispositions du présent
 article et l’adéquation entre les besoins et les offres d’assistance technique visée au
-paragraphe 2 et au paragraphe 4 point c). Lors de cet examen, elle peut décider de
-prendre les mesures qui s’imposent.
+par. 2 et au par. 4, point c). Lors de cet examen, elle peut décider de prendre les
+mesures qui s’imposent.
 
 Partie VII
 Structure et institutions
@@ -1778,8 +1858,7 @@ objectifs et des principes de celle-ci.
 2. Tout signataire de la Charte peut participer à une telle négociation.
 3. Un Etat ou une organisation d’intégration économique régionale ne peuvent être
 parties à un protocole ou à une déclaration que s’ils sont ou deviennent simultanément signataires de la Charte et parties contractantes au présent traité.
-4. Sous réserve du paragraphe 3 et du paragraphe 6 point a), les dispositions finales
-qui s’appliquent à un protocole sont définies dans ce protocole.
+4. Sous réserve du par. 3 et du par. 6, point a), les dispositions finales qui s’appliquent à un protocole sont définies dans ce protocole.
 5. Un protocole ne s’applique qu’aux parties contractantes qui consentent à être
 liées par celui-ci et ne déroge pas aux droits et obligations des parties contractantes
 qui ne sont pas parties à ce protocole.
@@ -1795,19 +1874,18 @@ Energie
 Un protocole peut attribuer des tâches à la Conférence de la Charte et des
 fonctions au Secrétariat, à condition qu’aucune attribution de cette nature ne
 soit faite par la voie d’un amendement du protocole, sauf si cet amendement
-est approuvé par la Conférence de la Charte, dont l’approbation ne sera
-soumise à aucune des dispositions du protocole qui sont autorisées par le
-point b);
+est approuvé par la Conférence de la Charte, dont l’approbation ne sera soumise à aucune des dispositions du protocole qui sont autorisées par le point
+b);
 
 b)
 
 Un protocole qui prévoit les décisions à prendre par la Conférence de la
 Charte au titre de ses dispositions peut, sous réserve du point a), stipuler, en
 ce qui concerne ces décisions:
-i) des règles de vote autres que celles contenues dans l’article 36;
+i) des règles de vote autres que celles contenues dans l’art. 36;
 ii) que seules les parties au protocole sont considérées comme parties
-contractantes aux fins de l’article 36 ou sont habilitées à voter en vertu
-des règles stipulées dans le protocole.
+contractantes aux fins de l’art. 36 ou sont habilitées à voter en vertu des
+règles stipulées dans le protocole.
 
 Art. 34
 
@@ -1815,8 +1893,9 @@ Conférence sur la Charte de l’énergie
 
 1. Les parties contractantes se réunissent périodiquement au sein de la Conférence
 sur la Charte de l’énergie, ci-après dénommée «Conférence de la Charte», auprès de
-laquelle chaque partie contractante est habilitée à avoir un représentant. Les réunions ordinaires se tiennent à des intervalles réguliers déterminés par la Conférence
-de la Charte.
+laquelle chaque partie contractante est habilitée à avoir un représentant. Les réunions
+ordinaires se tiennent à des intervalles réguliers déterminés par la Conférence de la
+Charte.
 2. Des réunions extraordinaires de la Conférence de la Charte peuvent être tenues
 sur décision de celle-ci ou à la demande écrite de toute partie contractante, pour autant que, dans un délai de six semaines suivant la notification de cette demande aux
 parties contractantes par le Secrétariat, cette demande reçoive l’appui d’au moins un
@@ -1853,7 +1932,7 @@ f)
 elle examine et approuve ou adopte les conditions de tout accord de siège ou
 autre, y compris les privilèges et immunités jugées nécessaires pour la Conférence de la Charte et le Secrétariat;
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
@@ -1896,12 +1975,13 @@ fonctionnaires et agents.
 4. Dans l’accomplissement de sa mission, la Conférence de la Charte, agissant par
 l’entremise du Secrétariat, coopère avec les services et programmes d’autres institutions et organisations ayant une compétence reconnue dans les matières qui se rapportent aux objectifs du présent traité, et elle fait le plus grand usage, d’une manière
 aussi économique et efficace que possible, de ces services et programmes.
-5. La Conférence de la Charte peut créer les organes subsidiaires qu’elle estime appropriés pour l’accomplissement de sa mission.
+5. La Conférence de la Charte peut créer les organes subsidiaires qu’elle estime
+appropriés pour l’accomplissement de sa mission.
 6. La Conférence de la Charte examine et adopte le règlement intérieur et le règlement financier.
 7. En 1999 et, par la suite, à des intervalles (de cinq ans au maximum) à fixer par
 elle, la Conférence de la Charte réexaminera en profondeur les fonctions prévues par
 le présent traité en fonction de la manière dont les dispositions du présent traité et
-des protocoles ont été appliquées. A l’issue de chaque réexamen, elle pourra modifier ou supprimer les fonctions indiquées au paragraphe 3 et peut dissoudre le Secrétariat.
+des protocoles ont été appliquées. A l’issue de chaque réexamen, elle pourra modifier ou supprimer les fonctions indiquées au par. 3 et peut dissoudre le Secrétariat.
 Art. 35
 
 Secrétariat
@@ -1913,13 +1993,14 @@ membres doit correspondre au nombre minimal nécessaire à un fonctionnement eff
 mandat est d’une durée de cinq ans maximum.
 3. Dans l’accomplissement de sa mission, le Secrétariat est responsable devant la
 Conférence de la Charte, à laquelle il fait rapport.
+
 35
 
 0.730.0
 
 Energie
 
-4. Le Secrétariat prête à la Conférence de la Charte toute l'assistance nécessaire à
+4. Le Secrétariat prête à la Conférence de la Charte toute l’assistance nécessaire à
 l’accomplissement de sa mission et exerce les fonctions qui lui sont attribuées par le
 présent traité ou par tout protocole et toute autre fonction que lui confère la Conférence de la Charte.
 5. Le Secrétariat peut conclure les arrangements administratifs et contractuels qui
@@ -1933,12 +2014,13 @@ Conférence de la Charte appelée à statuer sur ces questions est requise pour 
 a)
 
 d’adopter des amendements du présent traité autres que des amendements
-des articles 34 et 35 et de l’annexe T;
+des art. 34 et 35 et de l’annexe T;
 
 b)
 
-d’approuver les adhésions au présent traité, en vertu de l’article 41, d’Etats
-ou d’organisations d’intégration économique régionale qui n’étaient pas signataires de la Charte au 16 juin 1995;
+d’approuver les adhésions au présent traité, en vertu de l’art. 41, d’Etats ou
+d’organisations d’intégration économique régionale qui n’étaient pas
+signataires de la Charte au 16 juin 1995;
 
 c)
 
@@ -1956,49 +2038,52 @@ d’adopter les modifications techniques des annexes du présent traité; et
 f)
 
 d’approuver les nominations, par le Secrétaire général, des membres de jurys
-visés à l’annexe D paragraphe 7.
+visés à l’annexe D par. 7.
 
 Les parties contractantes font tous les efforts nécessaires pour parvenir à un accord
 par consensus sur toute question requérant leur décision aux termes du présent traité.
-Si un accord ne peut être dégagé par consensus, les paragraphes 2 à 5 s’appliquent.
-2. Les décisions concernant les questions budgétaires visées à l’article 34 paragraphe 3 point e) sont adoptées à la majorité qualifiée des parties contractantes dont les
+Si un accord ne peut être dégagé par consensus, les par. 2 à 5 s’appliquent.
+2. Les décisions concernant les questions budgétaires visées à l’art. 34, par. 3,
+point e), sont adoptées à la majorité qualifiée des parties contractantes dont les
 contributions estimées, telles qu’indiquées à l’annexe B, représentent, ensemble, au
 moins trois quarts du total des contributions estimées qui y sont indiquées.
-3. Les décisions concernant les questions visées à l’article 34 paragraphe 7 sont
-adoptées à la majorité des trois quarts des parties contractantes.
-4. Sauf dans les cas indiqués au paragraphe 1 points a) à f) et aux paragraphes 2 et
-3, et sous réserve du paragraphe 6, les décisions prévues par le présent traité sont
-adoptées à la majorité des trois quarts des parties contractantes présentes et votantes
-à la réunion de la Conférence de la Charte appelée à statuer sur ces questions.
-5. Aux fins du présent article, on entend par «parties contractantes présentes et votantes» les parties contractantes qui sont présentes et qui expriment un vote affirmatif ou négatif, étant entendu que la Conférence de la Charte peut adopter des règles
-de procédure permettant aux parties contractantes de prendre ces décisions par correspondance.
-6. Sauf dans le cas prévu au paragraphe 2, les décisions visées au présent article
-sont valables si elles recueillent la majorité simple des voix des parties contractantes.
+3. Les décisions concernant les questions visées à l’art. 34, par. 7, sont adoptées à la
+majorité des trois quarts des parties contractantes.
+4. Sauf dans les cas indiqués au par. 1, points a) à f) et aux par. 2 et 3, et sous
+réserve du par. 6, les décisions prévues par le présent traité sont adoptées à la majorité des trois quarts des parties contractantes présentes et votantes à la réunion de la
+Conférence de la Charte appelée à statuer sur ces questions.
+5. Aux fins du présent article, on entend par «parties contractantes présentes et
+votantes» les parties contractantes qui sont présentes et qui expriment un vote affirmatif ou négatif, étant entendu que la Conférence de la Charte peut adopter des
+règles de procédure permettant aux parties contractantes de prendre ces décisions par
+correspondance.
+
 36
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
+6. Sauf dans le cas prévu au par. 2, les décisions visées au présent article sont valables si elles recueillent la majorité simple des voix des parties contractantes.
 7. Lors d’un vote, les organisations d’intégration économique régionale ont un
 nombre de voix égal à celui de leurs Etats membres parties contractantes au présent
-traité, à condition qu’elles n’exercent pas leur droit de vote lorsque leurs Etats
-membres exercent le leur, et inversement.
+traité, à condition qu’elles n’exercent pas leur droit de vote lorsque leurs Etats membres exercent le leur, et inversement.
 8. En cas d’arriéré persistant d’une partie contractante dans le respect de ses obligations financières au titre du présent traité, la Conférence de la Charte peut suspendre l’exercice du droit de vote de cette partie contractante en tout ou en partie.
 Art. 37
 
 Principes de financement
 
-1. Chaque partie contractante supporte ses propres frais de représentation aux réunions de la Conférence de la Charte et de tout organe subsidiaire.
+1. Chaque partie contractante supporte ses propres frais de représentation aux
+réunions de la Conférence de la Charte et de tout organe subsidiaire.
 2. Les frais afférents aux réunions de la Conférence de la Charte et de tout organe
 subsidiaire sont considérés comme des frais du Secrétariat.
 3. Les frais du Secrétariat sont couverts par les parties contractantes en fonction de
-leur capacité de paiement telle qu’indiquée à l’annexe B, dont les dispositions peuvent être modifiées conformément à l’article 36 paragraphe 1 point d).
-4. Les protocoles contiennent des dispositions garantissant que tous les frais du Secrétariat qui en découlent sont supportés par les parties à ces protocoles.
+leur capacité de paiement telle qu’indiquée à l’annexe B, dont les dispositions peuvent être modifiées conformément à l’art. 36, par. 1, point d).
+4. Les protocoles contiennent des dispositions garantissant que tous les frais du
+Secrétariat qui en découlent sont supportés par les parties à ces protocoles.
 5. La Conférence de la Charte peut en outre accepter des contributions volontaires
 d’une ou plusieurs parties contractantes ou d’autres sources. Les frais supportés au
 moyen de ces contributions ne sont pas considérés comme des frais du Secrétariat
-aux fins du paragraphe 3.
+aux fins du par. 3.
 
 Partie VIII
 Dispositions finales
@@ -2014,29 +2099,33 @@ Art. 39
 Ratification, acceptation ou approbation
 
 Le présent traité est soumis à la ratification, à l’acceptation ou à l’approbation des
-signataires. Les instruments de ratification, d’acceptation ou d’approbation sont déposés auprès du dépositaire.
+signataires. Les instruments de ratification, d’acceptation ou d’approbation sont
+déposés auprès du dépositaire.
 Art. 40
 
 Application aux territoires
 
-1. Tout Etat ou toute organisation d’intégration économique régionale peut, au moment de la signature, de la ratification, de l’acceptation, de l’approbation ou de
-l’adhésion, déclarer par une déclaration déposée auprès du dépositaire, que le présent traité le lie pour tous les territoires pour lesquels il est responsable en matière
+1. Tout Etat ou toute organisation d’intégration économique régionale peut, au
+moment de la signature, de la ratification, de l’acceptation, de l’approbation ou de
 37
 
 0.730.0
 
 Energie
 
-de relations internationales, ou pour l’un ou plusieurs d’entre eux. Cette déclaration
+l’adhésion, déclarer par une déclaration déposée auprès du dépositaire, que le présent traité le lie pour tous les territoires pour lesquels il est responsable en matière de
+relations internationales, ou pour l’un ou plusieurs d’entre eux. Cette déclaration
 prend effet au moment où le présent traité entre en vigueur pour cette partie contractante.
 2. Toute partie contractante peut à une date ultérieure, par une déclaration déposée
 auprès du dépositaire, se déclarer liée par le présent traité pour d’autres territoires
-indiqués dans sa déclaration. En ce qui concerne ces territoires, le présent traité entre en vigueur le quatre-vingt-dixième jour suivant la réception par le dépositaire de
+indiqués dans sa déclaration. En ce qui concerne ces territoires, le présent traité entre
+en vigueur le quatre-vingt-dixième jour suivant la réception par le dépositaire de
 ladite déclaration.
 3. Toute déclaration faite en vertu des deux paragraphes précédents au sujet des territoires qu’elle indique peut être retirée par notification au dépositaire. Sous réserve
-de l’article 47 paragraphe 3, le retrait devient effectif à l’expiration du délai d’un an
-à compter de la réception de ladite notification par le dépositaire.
-4. La définition du terme «zone» contenue à l’article 1er point 10 doit être interprétée eu égard à toute déclaration déposée conformément au présent article.
+de l’art. 47, par. 3, le retrait devient effectif à l’expiration du délai d’un an à compter
+de la réception de ladite notification par le dépositaire.
+4. La définition du terme «zone» contenue à l’art. 1, point 10, doit être interprétée
+eu égard à toute déclaration déposée conformément au présent article.
 Art. 41
 
 Adhésion
@@ -2061,11 +2150,12 @@ vigueur, entre les parties contractantes qui les ont ratifiés, acceptés ou app
 quatre-vingt-dixième jour après le dépôt auprès du dépositaire des instruments de
 leur ratification, acceptation ou approbation par au moins les trois quarts des parties
 contractantes. Ensuite, les amendements entrent en vigueur, pour toute autre partie
-contractante, le quatre-vingt-dixième jour après que ladite partie contractante a déposé ses instruments de ratification, d’acceptation ou d’approbation des amendements.
+contractante, le quatre-vingt-dixième jour après que ladite partie contractante a
+déposé ses instruments de ratification, d’acceptation ou d’approbation des amendements.
 
 38
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 Art. 43
 
@@ -2087,30 +2177,37 @@ Entrée en vigueur
 
 1. Le présent traité entre en vigueur le quatre-vingt-dixième jour après la date de
 dépôt du trentième instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion d’un Etat ou d’une organisation d’intégration économique régionale signataire de la Charte à la date du 16 juin 1995.
+d’adhésion d’un Etat ou d’une organisation d’intégration économique régionale
+signataire de la Charte à la date du 16 juin 1995.
 2. Pour tout Etat ou toute organisation d’intégration économique régionale qui ratifie, accepte ou approuve le présent traité ou y adhère après le dépôt du trentième
 instrument de ratification d’acceptation ou d’approbation, le présent traité entre en
-vigueur le quatre-vingt-dixième jour après la date de dépôt, par cet Etat ou cette organisation d’intégration économique régionale, de ses instruments de ratification,
+vigueur le quatre-vingt-dixième jour après la date de dépôt, par cet Etat ou cette
+organisation d’intégration économique régionale, de ses instruments de ratification,
 d’acceptation, d’approbation ou d’adhésion.
-3. Aux fins du paragraphe 1, tout instrument déposé par une organisation
-d’intégration économique régionale ne s’additionne pas aux instruments déposés par
-les Etats membres de cette organisation.
+3. Aux fins du par. 1, tout instrument déposé par une organisation d’intégration
+économique régionale ne s’additionne pas aux instruments déposés par les Etats
+membres de cette organisation.
 Art. 45
 
 Application provisoire
 
-1. Les signataires conviennent d’appliquer le présent traité à titre provisoire, en attendant son entrée en vigueur pour ces signataires conformément à l’article 44, dans
+1. Les signataires conviennent d’appliquer le présent traité à titre provisoire, en
+attendant son entrée en vigueur pour ces signataires conformément à l’art. 44, dans
 la mesure où cette application provisoire n’est pas incompatible avec leur Constitution ou leurs lois et règlements.
 2. a)
 
-Nonobstant le paragraphe 1, tout signataire peut, lors de la signature, déposer auprès du dépositaire une déclaration selon laquelle il n’est pas en mesure d’accepter l’application provisoire. L’obligation énoncée au paragraphe
-1 ne s’applique pas au signataire qui a procédé à cette déclaration. Tout signataire de ce type peut à tout moment retirer cette déclaration par notification écrite au dépositaire.
+Nonobstant le par. 1, tout signataire peut, lors de la signature, déposer auprès
+du dépositaire une déclaration selon laquelle il n’est pas en mesure
+d’accepter l’application provisoire. L’obligation énoncée au par. 1 ne
+s’applique pas au signataire qui a procédé à cette déclaration. Tout signataire
+de ce type peut à tout moment retirer cette déclaration par notification écrite
+au dépositaire.
 
 b)
 
 Ni un signataire qui procède à une déclaration telle que visée au point a) ni
 des investisseurs de ce signataire ne peuvent se prévaloir du bénéfice de
-l’application provisoire au titre du paragraphe 1.
+l’application provisoire au titre du par. 1.
 
 39
 
@@ -2120,24 +2217,24 @@ Energie
 
 c)
 
-Nonobstant le point a), tout signataire qui procède à une déclaration telle
-que visée à ce point applique à titre provisoire la partie VII, en attendant
-l’entrée en vigueur du présent traité pour ledit signataire conformément à
-l’article 44, dans la mesure où cette application provisoire n’est pas incompatible avec ses lois et règlements.
+Nonobstant le point a), tout signataire qui procède à une déclaration telle que
+visée à ce point applique à titre provisoire la partie VII, en attendant l’entrée
+en vigueur du présent traité pour ledit signataire conformément à l’art. 44,
+dans la mesure où cette application provisoire n’est pas incompatible avec
+ses lois et règlements.
 
 3. a)
 
 Tout signataire peut mettre un terme à son application provisoire du présent
-traité en notifiant par écrit au dépositaire son intention de ne pas devenir
-partie contractante au présent traité. La fin de l’application provisoire prend
+traité en notifiant par écrit au dépositaire son intention de ne pas devenir partie contractante au présent traité. La fin de l’application provisoire prend
 effet, pour tout signataire, à l’expiration d’un délai de 60 jours à compter du
 jour où le dépositaire reçoit la notification écrite du signataire.
 
 b)
 
-Lorsqu’un signataire met fin à son application provisoire en vertu du point
-a), l’obligation qu’il a, en vertu du paragraphe 1, d’appliquer les parties III
-et V à tout investissement réalisé dans sa zone au cours de l’application provisoire par des investisseurs des autres signataires reste néanmoins valable,
+Lorsqu’un signataire met fin à son application provisoire en vertu du
+point a), l’obligation qu’il a, en vertu du par. 1, d’appliquer les parties III et
+V à tout investissement réalisé dans sa zone au cours de l’application provisoire par des investisseurs des autres signataires reste néanmoins valable,
 en ce qui concerne ces investissements, pendant vingt ans à compter de la
 date effective de fin d’application, sauf disposition contraire du point c).
 
@@ -2149,19 +2246,20 @@ demande à cet effet au dépositaire.
 
 4. En attendant l’entrée en vigueur du présent traité, les signataires se réunissent
 périodiquement au sein de la Conférence provisoire de la Charte, dont la première
-réunion est convoquée par le Secrétariat provisoire visé au paragraphe 5 au plus tard
+réunion est convoquée par le Secrétariat provisoire visé au par. 5 au plus tard
 180 jours après la date d’ouverture à la signature du présent traité, indiquée à
-l’article 38.
+l’art. 38.
 5. Les fonctions du Secrétariat sont exercées à titre provisoire par un Secrétariat
-provisoire jusqu’à l’entrée en vigueur du présent traité conformément à l’article 44
-et jusqu’à la mise en place d’un Secrétariat.
-6. En conformité et sous réserve des dispositions du paragraphe 1 ou du paragraphe
-2 point c), selon le cas, les signataires contribuent, en vertu de l’article 37 paragraphe 3, aux frais encourus par le Secrétariat provisoire comme s’ils étaient des parties
-contractantes. Toute modification de l’annexe B par les signataires prend fin lors de
-l’entrée en vigueur du présent traité.
+provisoire jusqu’à l’entrée en vigueur du présent traité conformément à l’art. 44 et
+jusqu’à la mise en place d’un Secrétariat.
+6. En conformité et sous réserve des dispositions du par. 1 ou du par. 2, point c),
+selon le cas, les signataires contribuent, en vertu de l’art. 37, par. 3, aux frais encourus par le Secrétariat provisoire comme s’ils étaient des parties contractantes. Toute
+modification de l’annexe B par les signataires prend fin lors de l’entrée en vigueur
+du présent traité.
 7. Jusqu’à l’entrée en vigueur du présent traité, un Etat ou une organisation
 d’intégration économique régionale qui adhère à celui-ci avant son entrée en vigueur
-conformément à l’article 41 possède les droits et assume les obligations d’un signataire qui découlent du présent article.
+conformément à l’art. 41 possède les droits et assume les obligations d’un signataire
+qui découlent du présent article.
 Art. 46
 
 Réserves
@@ -2170,7 +2268,7 @@ Aucune réserve ne peut être faite à l’égard du présent traité.
 
 40
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 Art. 47
 
@@ -2181,9 +2279,10 @@ Retrait
 1. A l’issue d’une période de cinq ans à compter de la date à laquelle le présent
 traité est entré en vigueur pour une partie contractante, celle-ci peut à tout moment
 notifier au dépositaire, par écrit, son retrait du présent traité.
-2. Ce retrait prend effet au terme d’un an après la date de réception de la notification par le dépositaire, ou à une date ultérieure indiquée dans la notification du retrait.
-3. Les dispositions du présent traité continuent à s’appliquer pendant une période
-de 20 ans aux investissements réalisés dans la zone d’une partie contractante par des
+2. Ce retrait prend effet au terme d’un an après la date de réception de la notification
+par le dépositaire, ou à une date ultérieure indiquée dans la notification du retrait.
+3. Les dispositions du présent traité continuent à s’appliquer pendant une période de
+20 ans aux investissements réalisés dans la zone d’une partie contractante par des
 investisseurs d’autres parties contractantes ou dans la zone d’autres parties contractantes par des investisseurs de cette partie contractante, à compter du moment où le
 retrait de la partie contractante du présent traité prend effet.
 4. Tout protocole auquel une partie contractante est partie cesse d’être en vigueur
@@ -2204,9 +2303,9 @@ Art. 50
 
 Authenticité des textes
 
-En foi de quoi, les soussignés, dûment mandatés à cet effet, ont signé le présent
-traité en langues allemande, anglaise, espagnole, française, italienne et russe, chaque
-texte faisant également foi, en un exemplaire original, qui est déposé auprès du gouvernement de la République portugaise.
+En foi de quoi, les soussignés, dûment mandatés à cet effet, ont signé le présent traité
+en langues allemande, anglaise, espagnole, française, italienne et russe, chaque texte
+faisant également foi, en un exemplaire original, qui est déposé auprès du gouvernement de la République portugaise.
 Fait à Lisbonne, le 17 décembre 1994.
 (Suivent les signatures)
 
@@ -2219,12 +2318,40 @@ Energie
 1. Annexe EM
 
 Matières et produits énergétiques
-(conformément à l’article 1er, point 4)
+(conformément à l’art. 1, point 4)
+
 Energie nucléaire
 
 26.12
 
 28.44
+
+Minerais d’uranium ou de thorium et leurs concentrés.
+26.12.10
+Minerais d’uranium et leurs concentrés.
+26.12.20
+Minerais de thorium et leurs concentrés
+Eléments chimiques radioactifs et isotopes radioactifs
+(y compris les éléments chimiques et isotopes fissiles ou
+fertiles) et leurs composés; mélanges et résidus contenant
+ces produits.
+28.44.10
+Uranium naturel et ses composés.
+28.44.20
+Uranium enrichi en U235 et ses composés;
+plutonium et ses composés.
+28.44.30
+Uranium appauvri en U235 et ses composés;
+thorium et ses composés.
+28.44.40
+Eléments et isotopes radioactifs et composés
+radioactifs autres que ceux des nos 28.44.10,
+28.44.20 ou 28.44.30.
+28.44.50
+Eléments combustibles (cartouches) usés
+(irradiés) de réacteurs nucléaires.
+28.45.10
+Eau lourde (oxyde de deutérium).
 
 Charbon, gaz
 27.01
@@ -2232,79 +2359,69 @@ naturel, pétrole et
 produits pétroliers, énergie
 électrique
 
+Houilles; briquettes, boulets et combustibles solides
+similaires obtenus à partir de la houille.
+
 27.02
-27.03
-27.04
-27.05
 
-27.06
-
-27.07
-
-42
-
-Minerais d’uranium ou de thorium et leurs concentrés.
-26.12.10
-Minerais d’uranium et leurs concentrés.
-26.12.20
-Minerais de thorium et leurs concentrés
-Eléments chimiques radioactifs et isotopes radioactifs (y
-compris les éléments chimiques et isotopes fissiles ou
-fertiles) et leurs composés; mélanges et résidus contenant ces produits.
-28.44.10
-Uranium naturel et ses composés.
-28.44.20
-Uranium enrichi en U235 et ses composés;
-plutonium et ses composés.
-28.44.30
-Uranium appauvri en U235 et ses composés; thorium et ses composés.
-28.44.40
-Eléments et isotopes radioactifs et composés radioactifs autres que ceux des
-nos 28.44.10, 28.44.20 ou 28.44.30.
-28.44.50
-Eléments combustibles (cartouches) usés
-(irradiés) de réacteurs nucléaires.
-28.45.10
-Eau lourde (oxyde de deutérium).
-Houilles; briquettes, boulets et combustibles solides similaires obtenus à partir de la houille.
 Lignites, même agglomérées, à l’exclusion du jais.
-Tourbe (y compris la tourbe pour litière), même agglomérée.
+
+27.03
+
+Tourbe (y compris la tourbe pour litière), même
+agglomérée.
+
+27.04
+
 Cokes et semi-cokes de houille, de lignite ou de tourbe,
 même agglomérés; charbon de cornue.
+
+27.05
+
 Gaz de houille, gaz à l’eau, gaz pauvre et gaz similaires,
 à l’exclusion des gaz de pétrole et autre hydrocarbures
 gazeux.
+
+27.06
+
 Goudrons de houille, de lignite ou de tourbe et autres
-goudrons minéraux, même déshydratés ou étêtés, y compris les goudrons reconstitués.
-Huiles et autres produits provenant de la distillation des
-goudrons de houille à haute température; produits analogues dans lesquels les constituants aromatiques prédo-
+goudrons minéraux, même déshydratés ou étêtés,
+y compris les goudrons reconstitués.
 
-Charte de l’énergie - Traité
-
-27.08
-27.09
-27.10
-27.11
-
-27.13
-27.14
-27.15
-
-Autre énergie
-
-27.16
-44.01.10
-44.02
+42
 
 0.730.0
 
-minent en poids par rapport aux constituants non aromatiques (par exemple, les benzols, toluols, xylols, naphtalènes, autres mélanges d’hydrocarbures aromatiques,
-phénols, huiles de créosote et autres).
+Charte de l’énergie – Traité
+
+Autre énergie
+
+27.07
+
+Huiles et autres produits provenant de la distillation des
+goudrons de houille à haute température; produits
+analogues dans lesquels les constituants aromatiques
+prédominent en poids par rapport aux constituants non
+aromatiques (par exemple, les benzols, toluols, xylols,
+naphtalènes, autres mélanges d’hydrocarbures
+aromatiques, phénols, huiles de créosote et autres).
+
+27.08
+
 Brai et coke de brai de goudron de houille ou d’autres
 goudrons minéraux.
+
+27.09
+
 Huiles brutes de pétrole ou de minéraux bitumineux.
+
+27.10
+
 Huiles de pétrole ou de minéraux bitumineux, autres que
 les huiles brutes.
+
+27.11
+
 Gaz de pétrole et autres hydrocarbures gazeux liquéfiés:
 – gaz naturel
 – propane
@@ -2314,15 +2431,35 @@ Gaz de pétrole et autres hydrocarbures gazeux liquéfiés:
 à l’état gazeux:
 – gaz naturel
 – autres.
+
+27.13
+
 Coke de pétrole, bitume de pétrole et autres résidus des
 huiles de pétrole ou de minéraux bitumineux.
-Bitumes et asphaltes, naturels; schistes et sables bitumineux; asphaltites et roches asphaltiques.
+
+27.14
+
+Bitumes et asphaltes, naturels; schistes et sables
+bitumineux; asphaltites et roches asphaltiques.
+
+27.15
+
 Mélanges bitumineux à base d’asphalte ou de bitume
 naturels, de bitume de pétrole, de goudron minéral ou de
-brai de goudron minéral (mastics bitumineux, «cutbacks», par exemple).
+brai de goudron minéral (mastics bitumineux,
+«cut-backs», par exemple).
+
+27.16
+
 Energie électrique.
+
+44.01.10
+
 Bois de chauffage en rondins, billettes, bûches, fagots ou
 sous formes similaires.
+
+44.02
+
 Charbon de bois (y compris le charbon de coques ou de
 noix), même aggloméré.
 
@@ -2337,35 +2474,36 @@ Energie
 Matières et produits énergétiques non applicables aux
 investissements pour la définition de l’«activité économique
 du secteur de l’énergie»
-(conformément à l’article 1er, point 5)
-
+(conformément à l’art. 1, point 5)
 27.07
-
-44.01.10
-44.02
-
-44
 
 Huiles et autres produits provenant de la distillation des goudrons de
 houille à haute température, produits analogues dans lesquels les
-constituants aromatiques prédominent en poids par rapport aux constituants non aromatiques (par exemple, les benzols, toluols, xylols,
+constituants aromatiques prédominent en poids par rapport aux
+constituants non aromatiques (par exemple, les benzols, toluols, xylols,
 naphtalènes, autres mélanges d’hydrocarbures aromatiques, phénols,
 huiles de créosote et autres).
+
+44.01.10
+
 Bois de chauffage en rondins, billettes, bûches, fagots ou sous formes
 similaires.
+
+44.02
+
 Charbon de bois (y compris le charbon de coques ou de noix), même
 aggloméré.
 
-Charte de l’énergie - Traité
+44
+
+Charte de l’énergie – Traité
 
 0.730.0
-
 3. Annexe TRM
 
 Notification et élimination progressive (TRM)
-(conformément à l’article 5, paragraphe 4)
-
-1. Chaque partie contractante notifie au Secrétariat toutes les mesures d’investissement liées au commerce qu’elle applique et qui ne sont pas conformes aux dispositions de l’article 5, dans un délai de:
+(conformément à l’art. 5, par. 4)
+1. Chaque partie contractante notifie au Secrétariat toutes les mesures d’investissement liées au commerce qu’elle applique et qui ne sont pas conformes aux dispositions de l’art. 5, dans un délai de:
 a)
 
 90 jours après l’entrée en vigueur du présent traité si la partie contractante
@@ -2381,7 +2519,7 @@ Ces mesures d’investissement liées au commerce, d’application générale ou
 en vertu d’un pouvoir discrétionnaire, chaque application spécifique est notifiée.
 Aucune information susceptible de porter préjudice aux intérêts commerciaux légitimes d’entreprises particulières ne doit être divulguée.
 3. Chaque partie contractante élimine toutes les mesures d’investissement liées au
-commerce qui ont été notifiées conformément au paragraphe 1:
+commerce qui ont été notifiées conformément au par. 1:
 a)
 
 dans les deux ans suivant la date d’entrée en vigueur du présent traité si la
@@ -2392,17 +2530,14 @@ b)
 dans les trois ans suivant la date d’entrée en vigueur du présent traité si la
 partie contractante n’est pas partie au GATT.
 
-4. Durant la période applicable visée au paragraphe 3, une partie contractante ne
-modifie pas les clauses d’une mesure d’investissement liée au commerce qui à été
-notifiée conformément au paragraphe 1 par rapport à celles qui étaient utilisées à la
-date d’entrée en vigueur du présent traité d’une manière qui aboutirait à augmenter
-le degré d’incompatibilité par rapport aux dispositions de l’article 5 du présent
-traité.
-5. Nonobstant les dispositions du paragraphe 4, une partie contractante peut, pour
-ne pas désavantager des entreprises établies qui sont soumises à une mesure
-d’investissement liée au commerce qui a été notifiée conformément au paragraphe 1,
-appliquer cette mesure à un nouvel investissement pendant la période d’élimination
-lorsque:
+4. Durant la période applicable visée au par. 3, une partie contractante ne modifie
+pas les clauses d’une mesure d’investissement liée au commerce qui à été notifiée
+conformément au paragraphe 1 par rapport à celles qui étaient utilisées à la date
+d’entrée en vigueur du présent traité d’une manière qui aboutirait à augmenter le
+degré d’incompatibilité par rapport aux dispositions de l’art. 5 du présent traité.
+5. Nonobstant les dispositions du par. 4, une partie contractante peut, pour ne pas
+désavantager des entreprises établies qui sont soumises à une mesure d’investissement liée au commerce qui a été notifiée conformément au par. 1, appliquer
+cette mesure à un nouvel investissement pendant la période d’élimination lorsque:
 a)
 
 les produits d’un tel investissement sont similaires aux produits des entreprises établies; et
@@ -2426,28 +2561,25 @@ et la mesure s’éteint à la même échéance.
 
 a)
 
-la notification visée aux paragraphes 1 et 2 est effectuée à la date applicable
-selon le paragraphe 1 ou à la date du dépôt de l’instrument d’adhésion, la
-date la plus tardive étant retenue; et
+la notification visée aux par. 1 et 2 est effectuée à la date applicable selon le
+par. 1 ou à la date du dépôt de l’instrument d’adhésion, la date la plus tardive
+étant retenue; et
 
 b)
 
-la période d’élimination prend fin à la date applicable selon le paragraphe 3
-ou à la date d’entrée en vigueur du présent traité pour cet Etat ou cette organisation d’intégration économique régionale, la date la plus tardive étant retenue.
+la période d’élimination prend fin à la date applicable selon le par. 3 ou à la
+date d’entrée en vigueur du présent traité pour cet Etat ou cette organisation
+d’intégration économique régionale, la date la plus tardive étant retenue.
+
+Charte de l’énergie – Traité
 
 0.730.0
-
-Charte de l’énergie - Traité
-
 4. Annexe N
 
 Liste des Parties contractantes demandant qu’au moins
 trois zones différentes soient concernées par un transit
-(conformément à l’article 7, paragraphe 10, point a))
-
-1.
-
-Le Canada et les Etats-Unis d’Amérique.
+(conformément à l’art. 7, par. 10, point a))
+1. Le Canada et les Etats-Unis d’Amérique.
 
 47
 
@@ -2458,23 +2590,22 @@ Energie
 5. Annexe VC
 
 Liste des Parties contractantes qui se sont volontairement
-engagées à respecter l’article 10, paragraphe 3
-(conformément à l’article 10, paragraphe 6)
+engagées à respecter l’art. 10, par. 3
+(conformément à l’art. 10, par. 6)
 
 48
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 6. Annexe ID
 
 Liste des Parties contractantes qui ne permettent pas à un
 investisseur de soumettre de nouveau le même différend
-à un arbitrage international à un stade ultérieur au titre de
-l’article 26
-(conformément à l’article 26, paragraphe 3, point b) i))
-
+à un arbitrage international à un stade ultérieur au titre
+de l’art. 26
+(conformément à l’art. 26, par. 3, point b) i))
 1. Australie
 2. Azerbaïdjan
 3. Bulgarie
@@ -2508,57 +2639,43 @@ Energie
 
 7. Annexe IA
 
-Liste des Parties contractantes qui n’autorisent pas un investisseur ou une partie contractante à soumettre un différend concernant la dernière phrase de l’article 10, paragraphe 1,
+Liste des Parties contractantes qui n’autorisent pas
+un investisseur ou une partie contractante à soumettre
+un différend concernant la dernière phrase de l’art. 10, par. 1,
 à un arbitrage international
-(conformément à l’article 26, paragraphe 3, point c) et à l’article 27, paragraphe 2)
+(conformément à l’art. 26, par. 3, point c) et à l’art. 27, par. 2)
+1. Australie
+2. Canada
+3. Hongrie
+4. Norvège
 
 50
 
-1.
-
-Australie
-
-2.
-
-Canada
-
-3.
-
-Hongrie
-
-4.
-
-Norvège
-
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
-
 8. Annexe P
 
 Procédure spéciale sous-nationale de règlement des différends
-(conformément à l’article 27, paragraphe 3, point i))
+(conformément à l’art. 27, par. 3, point i))
 
 Partie I
-1.
-
-Canada
-
-2.
-
-Australie
+1. Canada
+2. Australie
 
 Partie II
 1. Lorsque, dans sa sentence, un tribunal estime qu’une mesure appliquée par une
-administration publique ou autorité régionale ou locale d’une partie contractante, ciaprès dénommée «partie responsable», n’est pas conforme à une disposition du traité, la partie responsable prend toutes les mesures raisonnables dont elle dispose pour
-assurer le respect du traité en ce qui concerne cette mesure.
+administration publique ou autorité régionale ou locale d’une partie contractante, ciaprès dénommée «partie responsable», n’est pas conforme à une disposition du
+traité, la partie responsable prend toutes les mesures raisonnables dont elle dispose
+pour assurer le respect du traité en ce qui concerne cette mesure.
 2. Dans les 30 jours suivant le jour où la sentence est prononcée, la partie responsable adresse au Secrétariat une notification écrite précisant ses intentions en ce qui
 concerne le respect du traité concernant cette mesure. Le Secrétariat soumet la notification à la Conférence de la Charte dans les meilleurs délais, mais au plus tard lors
 de la réunion de la Conférence de la Charte suivant la réception de la notification.
 S’il est impossible d’assurer immédiatement le respect, la partie responsable dispose
-d’un délai raisonnable pour y parvenir. Ce délai raisonnable est convenu par les
-deux parties au différend. S’il n’est pas possible de parvenir à un accord à ce sujet,
-la partie responsable propose un délai raisonnable qui est approuvé par la Conférence de la Charte.
+d’un délai raisonnable pour y parvenir. Ce délai raisonnable est convenu par les deux
+parties au différend. S’il n’est pas possible de parvenir à un accord à ce sujet, la
+partie responsable propose un délai raisonnable qui est approuvé par la Conférence
+de la Charte.
 3. Lorsque la partie responsable omet de respecter la mesure dans le délai raisonnable, elle s’efforce, à la demande de l’autre partie contractante partie au différend, ciaprès dénommée «partie lésée», de convenir avec la partie lésée d’une compensation
 appropriée à titre de règlement mutuellement satisfaisant du différend.
 4. Si aucune compensation satisfaisante n’a été convenue dans un délai de 20 jours
@@ -2566,20 +2683,21 @@ suivant la demande déposée par la partie lésée, celle-ci peut, avec l’auto
 Conférence de la Charte, suspendre les obligations qui lui incombent en vertu du
 traité à l’égard de la partie responsable si elle les estime équivalentes à celles refusées par la mesure en question, et ce jusqu’à ce que les parties contractantes parviennent à un accord sur un règlement de leur différend ou jusqu’à ce que la mesure
 en cause a été rendue conforme au traité.
-5. La partie lésée applique les principes et procédures suivants lorsqu’elle
-s’interroge sur les obligations à suspendre:
-a)
-
-Elle cherche d’abord à suspendre les obligations qui concernent la même
-partie du traité que celle a l’égard de laquelle le tribunal a découvert une infraction.
+5. La partie lésée applique les principes et procédures suivants lorsqu’elle s’interroge sur les obligations à suspendre:
 
 51
 
 0.730.0
 
-b)
-
 Energie
+
+a)
+
+Elle cherche d’abord à suspendre les obligations qui concernent la même
+partie du traité que celle a l’égard de laquelle le tribunal a découvert une
+infraction.
+
+b)
 
 Si elle estime qu’il n’est pas praticable ou efficace de suspendre des obligations relevant de la même partie du traité, elle peut chercher à suspendre des
 obligations relevant d’autres parties du traité. Si elle décide de demander
@@ -2590,7 +2708,9 @@ de la Charte.
 6. A la demande écrite de la partie responsable, adressée à la partie lésée et au président du tribunal qui a rendu la sentence, le tribunal détermine si le niveau des
 obligations suspendues par la partie lésée est excessif et, dans ce cas, dans quelle
 mesure il l’est. Si le tribunal ne peut être reconstitué, cette détermination est effectuée par un ou plusieurs arbitres désignés par le Secrétaire général. Les déterminations effectuées en vertu du présent paragraphe doivent être terminées dans les
-60 jours suivant la demande faite au tribunal ou la désignation effectuée par le Secrétaire général. Les obligations ne sont pas suspendues dans l’attente de la détermination, laquelle sera définitive et contraignante.
+60 jours suivant la demande faite au tribunal ou la désignation effectuée par le
+Secrétaire général. Les obligations ne sont pas suspendues dans l’attente de la
+détermination, laquelle sera définitive et contraignante.
 7. En suspendant ses obligations à l’égard de la partie responsable, la partie lésée
 s’efforce dans toute la mesure du possible de ne pas affecter de manière négative les
 droits que possèdent et dont jouissent les autres parties contractantes en vertu du
@@ -2600,16 +2720,15 @@ traité.
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 9. Annexe G
 
 Exceptions et règles régissant l’application des dispositions
 du GATT et des instruments connexes
-(conformément à l’article 29, paragraphe 2, point a)
-
-1. En vertu de l’article 29 paragraphe 2 point a), les dispositions suivantes du
-GATT 1947 et des instruments connexes ne sont pas applicables:
+(conformément à l’art. 29, par. 2, point a)
+1. En vertu de l’art. 29 par. 2 point a), les dispositions suivantes du GATT 1947 et
+des instruments connexes ne sont pas applicables:
 a)
 
 L’accord général sur les tarifs et le commerce (GATT)
@@ -2633,8 +2752,8 @@ XXVII
 Suspension ou retrait de concessions
 XXVIII
 Modification des listes
-Négociations tarifaires
 XXVIIIbis
+Négociations tarifaires
 XXIX
 Rapports de l’accord avec la Charte de La Haye
 XXX
@@ -2646,7 +2765,8 @@ Parties contractantes
 XXXIII
 Adhésion
 XXXV
-Non-application de l’accord entre certaines parties contractantes
+Non-application de l’accord entre certaines parties
+contractantes
 XXXVI
 Principes et objectifs
 XXXVII
@@ -2656,34 +2776,39 @@ Action commune
 Annexe H
 Concernant l’article XXVI
 Annexe I
-Notes et dispositions complémentaires (concernant les articles du GATT mentionnés ci-dessus).
+Notes et dispositions complémentaires (concernant les
+articles du GATT mentionnés ci-dessus).
 
 Action de sauvegarde à des fins de développement
 Clause interprétative concernant la notification, les consultations, le règlement des
 différends et la surveillance.
-b)
 
-Les instruments connexes
-i) L’accord sur les entraves techniques au commerce (code normatif)
-Préambule (paragraphes 1, 8, 9)
-1.3
-Disposition générales
-2.6.4
-Préparation, adoption et application des règlements et
-des normes techniques par les organes du gouvernement
 53
 
 0.730.0
+b)
+
+54
 
 Energie
 
+Les instruments connexes
+i) L’accord sur les entraves techniques au commerce (code normatif)
+Préambule (par. 1, 8, 9)
+1.3
+Disposition générales
+2.6.4
+Préparation, adoption et application des règlements et des
+normes techniques par les organes du gouvernement
 central
+10.6
 Information sur les règlements techniques, les normes et
 les systèmes de certification
 11
 Assistance technique aux parties
 12
-Traitement spécial de différentiel des pays en développement
+Traitement spécial de différentiel des pays en
+développement
 13
 Comité des entraves techniques aux échanges
 14
@@ -2695,14 +2820,15 @@ Groupes d’experts techniques
 Annexe 3
 Jurys
 ii) L’accord sur les marchés publics
-iii) L’accord sur l’interprétation et l’application des articles VI, XVI et
-XXIII (subventions et droits compensateurs)
+iii) L’accord sur l’interprétation et l’application des art. VI, XVI et XXIII
+(subventions et droits compensateurs)
 10
 Subventions à l’exportation de certains produits primaires
 12
 Consultations
 13
-Conciliation, règlement des différends et mesures de rétorsion autorisées
+Conciliation, règlement des différends et mesures de
+rétorsion autorisées
 14
 Pays en développement
 16
@@ -2730,7 +2856,7 @@ Secrétariat
 Dépôt
 19.13
 Enregistrement
-iv) L’accord sur l’application de l’article VII (valeurs en douane)
+iv) L’accord sur l’application de l’art. VII (valeurs en douane)
 1.2(b) iv)
 Valeur de transaction
 11.1
@@ -2743,8 +2869,15 @@ Institutions (Comité sur les valeurs en douane)
 Consultations
 20
 Règlement des différends
+
+Charte de l’énergie – Traité
+
+0.730.0
+
 21
-Traitement spécial et différentiel des pays en développement
+
+Traitement spécial et différentiel des pays en
+développement
 22
 Acceptation et adhésion
 24
@@ -2755,14 +2888,6 @@ Législation nationale
 Réexamen
 27
 Amendements
-10.6
-
-54
-
-Charte de l’énergie - Traité
-
-0.730.0
-
 28
 Retrait
 29
@@ -2773,8 +2898,7 @@ Dépôt
 Enregistrement
 Annexe II Comité technique des valeurs en douane
 Annexe III Jurys ad hoc
-Protocole à l’accord en vertu de l’article VII (sauf 1.7 et 1.8; avec les
-formules introductives idoines)
+Protocole à l’accord en vertu de l’art. VII (sauf 1.7 et 1.8; avec les formules introductives idoines)
 v) L’accord sur les procédures afférentes aux licences d’importation
 1.4
 Dispositions générales (dernière phrase)
@@ -2783,8 +2907,8 @@ Licence automatique d’importation (note en bas de page 2)
 4
 Institutions, consultation et règlement des différends
 5
-Dispositions définitives (sauf le paragraphe 2)
-vi) L’accord sur l’application de l’article VI (code antidumping)
+Dispositions définitives (sauf le par. 2)
+vi) L’accord sur l’application de l’art. VI (code antidumping)
 13
 Pays en développement
 14
@@ -2792,7 +2916,7 @@ Comité des pratiques antidumping
 15
 Consultations, conciliation et règlement des différends
 16
-Dispositions finales (sauf les paragraphes 1 et 3)
+Dispositions finales (sauf les par. 1 et 3)
 vii) Disposition concernant la viande bovine
 viii) Disposition internationale en matière de produits laitiers
 ix) Accord sur le commerce en aviation civile
@@ -2802,29 +2926,30 @@ c)
 
 Toutes les autres dispositions du GATT ou des instruments connexes qui
 concernent:
-i) l’assistance gouvernementale au développement économique et au traitement des pays en développement, à l’exception des paragraphes 1 à 4
-de la décision du 28 novembre 1979 (L/4903) sur le traitement différentiel et le traitement de la nation la plus favorisée, la réciprocité et la
-pleine participation des pays en développement;
+i) l’assistance gouvernementale au développement économique et au traitement des pays en développement, à l’exception des par. 1 à 4 de la
+décision du 28 novembre 1979 (L/4903) sur le traitement différentiel et
+le traitement de la nation la plus favorisée, la réciprocité et la pleine
+participation des pays en développement;
 ii) la création ou le fonctionnement des comités de spécialistes et d’autres
 institutions subsidiaires;
 iii) la signature, l’adhésion, l’entrée en vigueur, le retrait, le dépôt et l’enregistrement.
 
 d)
 
-Tous accords, arrangements, décisions, clauses interprétatives ou autres actions communes adoptées conformément aux dispositions énoncées au paragraphe 1 points a) à c).
-
-2. Les parties contractantes appliquent les dispositions de la «déclaration sur les
-mesures commerciales prises à des fins de balance des paiements» aux mesures prises par les parties contractantes qui ne sont pas parties au GATT, pour autant que les
-autres dispositions du traité le permettent.
-3. En ce qui concerne les notifications requises par les dispositions applicables en
-vertu de l’article 29 paragraphe 2 point a):
-
+Tous accords, arrangements, décisions, clauses interprétatives ou autres
+actions communes adoptées conformément aux dispositions énoncées au
+par. 1, points a) à c).
 55
 
 0.730.0
 
 Energie
 
+2. Les parties contractantes appliquent les dispositions de la «déclaration sur les
+mesures commerciales prises à des fins de balance des paiements» aux mesures prises par les parties contractantes qui ne sont pas parties au GATT, pour autant que les
+autres dispositions du traité le permettent.
+3. En ce qui concerne les notifications requises par les dispositions applicables en
+vertu de l’art. 29, par. 2, point a):
 a)
 
 les parties contractantes qui ne sont pas parties au GATT ou à un instrument
@@ -2846,17 +2971,16 @@ Conférence sur la Charte européenne de l’énergie.
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 10. Annexe TFU
 
 Dispositions concernant les Accords commerciaux entre
 les Etats qui ont fait partie de l’ancienne Union des
 Républiques socialistes soviétiques
-(conformément à l’article 29, paragraphe 2, point b)
-
-1. Tout accord visé à l’article 29 paragraphe 2 point b) est notifié par écrit au Secrétariat par toutes les parties à cet accord qui signent le traité ou y adhèrent, ou en
-leur nom:
+(conformément à l’art. 29, par. 2, point b)
+1. Tout accord visé à l’art. 29, par. 2, point b), est notifié par écrit au Secrétariat par
+toutes les parties à cet accord qui signent le traité ou y adhèrent, ou en leur nom:
 a)
 
 dans le cas d’un accord en vigueur trois mois après la date à laquelle la première de ces parties signe ou dépose ses instruments d’adhésion au traité, au
@@ -2883,8 +3007,9 @@ une description, par référence aux positions figurant à l’annexe EM, des ma
 c)
 
 une explication, séparée pour chacune des dispositions pertinentes du GATT
-et des instruments connexes applicables en vertu de l’article 29 paragraphe 2
-point a), des circonstances à cause desquelles il est impossible ou impraticable pour les parties à l’accord de se conformer totalement à cette disposition;
+et des instruments connexes applicables en vertu de l’art. 29, par. 2, point a),
+des circonstances à cause desquelles il est impossible ou impraticable pour
+les parties à l’accord de se conformer totalement à cette disposition;
 
 d)
 
@@ -2896,61 +3021,63 @@ e)
 une description des programmes des parties en vue de parvenir à une réduction progressive et, en définitive, à une suppression des dispositions non
 conformes de l’accord.
 
-3. Les parties à un accord notifié conformément au paragraphe 1 offrent aux parties
-intéressées une possibilité raisonnable de les consulter au sujet de cet accord et
-prennent leurs observations en considération. A la demande d’une des parties intéressées, l’accord est examiné par la Conférence de la Charte, qui peut adopter des
-recommandations à cet égard.
-4. La Conférence de la Charte révise régulièrement l’application des accords notifiés conformément au paragraphe 1 ainsi que les progrès réalisés en vue de la suppression des dispositions de ces accords qui ne sont pas conformes aux dispositions
+3. Les parties à un accord notifié conformément au par. 1 offrent aux parties intéressées une possibilité raisonnable de les consulter au sujet de cet accord et prennent
+leurs observations en considération. A la demande d’une des parties intéressées,
+l’accord est examiné par la Conférence de la Charte, qui peut adopter des recommandations à cet égard.
+4. La Conférence de la Charte révise régulièrement l’application des accords notifiés conformément au par. 1 ainsi que les progrès réalisés en vue de la suppression
+des dispositions de ces accords qui ne sont pas conformes aux dispositions du GATT
 57
 
 0.730.0
 
 Energie
 
-du GATT et des instruments connexes applicables en vertu de l’article 29 paragraphe 2 point a). A la demande d’une des parties intéressées, la Conférence de la
-Charte peut adopter des recommandations au sujet d’un tel accord.
-5. Un accord tel que visé à l’article 29 paragraphe 2 point b) peut, dans des cas
-d’urgence exceptionnelle, entrer en vigueur sans la notification et la consultation
-prévues au paragraphe 1 point b) et aux paragraphes 2 et 3, à condition que la notification ait lieu et que la possibilité de consultation soit offerte rapidement. Dans ce
-cas, les parties à l’accord communiquent néanmoins promptement le texte de
-l’accord, conformément au paragraphe 2 point a), après son entrée en vigueur.
+et des instruments connexes applicables en vertu de l’art. 29, par. 2, point a). A la
+demande d’une des parties intéressées, la Conférence de la Charte peut adopter des
+recommandations au sujet d’un tel accord.
+5. Un accord tel que visé à l’art. 29, par. 2, point b), peut, dans des cas d’urgence
+exceptionnelle, entrer en vigueur sans la notification et la consultation prévues au
+par. 1, point b) et aux par. 2 et 3, à condition que la notification ait lieu et que la
+possibilité de consultation soit offerte rapidement. Dans ce cas, les parties à l’accord
+communiquent néanmoins promptement le texte de l’accord, conformément au
+par. 2 point a), après son entrée en vigueur.
 6. Les parties contractantes qui sont ou deviennent parties à un accord tel que visé à
-l’article 29 paragraphe 2 point b) s’engagent à en limiter la non-conformité avec les
-dispositions du GATT et des instruments connexes applicables en vertu de
-l’article 29 paragraphe 2 point a) aux cas strictement nécessaires pour faire face aux
-circonstances particulières et à appliquer cet accord d’une manière qui s’écarte le
-moins possible desdites dispositions. Elles mettent tout en œuvre pour prendre des
-mesures de redressement à la lumière des observations des parties intéressées et des
-recommandations de la Conférence de la Charte.
+l’art. 29, par. 2, point b), s’engagent à en limiter la non-conformité avec les dispositions du GATT et des instruments connexes applicables en vertu de l’art. 29, par. 2,
+point a), aux cas strictement nécessaires pour faire face aux circonstances particulières et à appliquer cet accord d’une manière qui s’écarte le moins possible desdites
+dispositions. Elles mettent tout en œuvre pour prendre des mesures de redressement
+à la lumière des observations des parties intéressées et des recommandations de la
+Conférence de la Charte.
 
 58
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 11. Annexe D
 
 Dispositions provisoires pour le règlement des différents
 commerciaux
-(conformément à l’article 29, paragraphe 7)
-
+(conformément à l’art. 29, par. 7)
 1. a)
 
-Dans leurs relations mutuelles, les parties contractantes mettent tout en œuvre par la voie de la coopération et de consultations pour parvenir à une solution mutuellement satisfaisante de tout différend relatif aux mesures existantes susceptibles d’affecter sensiblement le respect des dispositions applicables aux échanges en vertu des articles 5 ou 29.
+Dans leurs relations mutuelles, les parties contractantes mettent tout en œuvre par la voie de la coopération et de consultations pour parvenir à une
+solution mutuellement satisfaisante de tout différend relatif aux mesures
+existantes susceptibles d’affecter sensiblement le respect des dispositions
+applicables aux échanges en vertu des art. 5 ou 29.
 
 b)
 
 Une partie contractante peut adresser une demande écrite à toute autre partie
 contractante en vue de consultations sur toute mesure existante de l’autre
 partie contractante dont elle considère qu’elle peut affecter sensiblement le
-respect des dispositions applicables aux échanges en vertu des articles 5 ou
-29. Une partie contractante qui demande des consultations indique de façon
-aussi précise que possible la mesure qui fait l’objet d’une plainte et indique
-les dispositions de l’article 5 ou de l’article 29 ainsi que du GATT et des
-instruments connexes qu’elle estime pertinentes. Les demandes de consultations en application du présent paragraphe sont notifiées au Secrétariat, qui
-informe périodiquement les parties contractantes des consultations en cours
-qui ont été notifiées.
+respect des dispositions applicables aux échanges en vertu des art. 5 ou 29.
+Une partie contractante qui demande des consultations indique de façon aussi précise que possible la mesure qui fait l’objet d’une plainte et indique les
+dispositions de l’art. 5 ou de l’art. 29 ainsi que du GATT et des instruments
+connexes qu’elle estime pertinentes. Les demandes de consultations en
+application du présent paragraphe sont notifiées au Secrétariat, qui informe
+périodiquement les parties contractantes des consultations en cours qui ont
+été notifiées.
 
 c)
 
@@ -2963,23 +3090,21 @@ d)
 
 Lorsqu’elles tentent de résoudre des questions dont une partie contractante
 estime qu’elles affectent le respect des dispositions applicables au commerce
-en vertu des articles 5 ou 29 entre elles et une autre partie contractante, les
-parties contractantes qui participent aux consultations ou à un autre mode de
+en vertu des art. 5 ou 29 entre elles et une autre partie contractante, les parties contractantes qui participent aux consultations ou à un autre mode de
 règlement du différend mettent tout en œuvre pour éviter une solution qui ait
 un impact négatif sur le commerce de toute autre partie contractante.
 
 2. a)
 
 Si, dans les 60 jours après réception de la demande de consultations visée au
-paragraphe 1 point b), les parties contractantes n’ont pas réglé leur différend
-ni convenu de le régler par voie de conciliation, de médiation ou d’arbitrage
-ou par une autre méthode, l’une ou l’autre des parties contractantes peut
-adresser au Secrétariat une demande écrite en vue de la constitution du jury
-prévu aux points b) à f). Dans sa demande, la partie contractante requérante
-précise l’objet du différend et indique les dispositions des articles 5 ou 29
-ainsi que des articles du GATT et des instruments connexes qu’elle juge
-pertinentes. Le Secrétariat fournit promptement des copies de la demande à
-toutes les parties contractantes.
+par. 1 point b), les parties contractantes n’ont pas réglé leur différend ni
+convenu de le régler par voie de conciliation, de médiation ou d’arbitrage ou
+par une autre méthode, l’une ou l’autre des parties contractantes peut adresser au Secrétariat une demande écrite en vue de la constitution du jury prévu
+aux points b) à f). Dans sa demande, la partie contractante requérante précise
+l’objet du différend et indique les dispositions des art. 5 ou 29 ainsi que des
+articles du GATT et des instruments connexes qu’elle juge pertinentes. Le
+Secrétariat fournit promptement des copies de la demande à toutes les parties
+contractantes.
 
 59
 
@@ -2996,16 +3121,15 @@ au plus tard à la date de constitution du jury, faite conformément au point c)
 
 c)
 
-Le jury est supposé constitué 45 jours après la date de réception de la demande écrite d’une partie contractante par le Secrétariat conformément au
+Le jury est supposé constitué 45 jours après la date de réception de la
+demande écrite d’une partie contractante par le Secrétariat conformément au
 point a).
 
 d)
 
-Le jury se compose de trois membres qui sont choisis par le Secrétaire général sur la liste visée au paragraphe 7. Sauf convention contraire entre les
-deux parties contractantes en litige, les membres d’un jury ne peuvent être
-des citoyens des parties contractantes qui sont parties au différend ou ont
-notifié leur intérêt conformément au point b), ni des citoyens d’Etats membres d’une organisation d’intégration économique régionale qui est partie au
-différend ou a notifié son intérêt conformément au point b).
+Le jury se compose de trois membres qui sont choisis par le Secrétaire général sur la liste visée au par. 7. Sauf convention contraire entre les deux parties contractantes en litige, les membres d’un jury ne peuvent être des citoyens des parties contractantes qui sont parties au différend ou ont notifié
+leur intérêt conformément au point b), ni des citoyens d’Etats membres
+d’une organisation d’intégration économique régionale qui est partie au différend ou a notifié son intérêt conformément au point b).
 
 e)
 
@@ -3017,7 +3141,8 @@ f)
 
 Les membres du jury officient en leur qualité de particuliers et ne reçoivent
 d’instructions d’aucun gouvernement ni d’aucun autre organe. Chaque partie
-contractante s’engage à respecter ces principes et à ne pas chercher à influencer les membres du jury dans l’exécution de leur tâche. Lors du choix
+contractante s’engage à respecter ces principes et à ne pas chercher à
+influencer les membres du jury dans l’exécution de leur tâche. Lors du choix
 des membres du jury, il est tenu compte de la nécessité de garantir
 l’indépendance des membres et de faire en sorte que le jury reflète des horizons suffisamment différents et dispose d’un large éventail d’expériences.
 
@@ -3031,31 +3156,34 @@ La Conférence de la Charte adopte pour les débats du jury un règlement de
 procédure conforme à la présente annexe. Ce règlement de procédure doit
 être aussi proche que possible de celui du GATT et des instruments connexes. Le jury a en outre le droit d’adopter des règles supplémentaires de
 procédure qui ne soient pas incompatibles avec le règlement de procédure
-adopté par la Conférence de la Charte ou des règles contenues dans la présente annexe. Lorsqu’une procédure est engagée devant un jury, chaque partie contractante en litige et toute autre partie contractante qui a notifié son
-intérêt conformément au paragraphe 2 point b) a droit à être entendue au
-moins par le jury et à présenter des observations écrites. Les parties contractantes en litige ont également le droit de fournir par écrit une argumentation de réfutation. Le jury peut accueillir favorablement une demande faite
-par une autre partie contractante qui a notifié son intérêt conformément au
-paragraphe 2 point b) en vue d’avoir accès à toute observation écrite présentée au jury, avec le consentement de la partie contractante qui l’a formulée.
+adopté par la Conférence de la Charte ou des règles contenues dans la présente annexe. Lorsqu’une procédure est engagée devant un jury, chaque partie contractante en litige et toute autre partie contractante qui a notifié son intérêt conformément au par. 2, point b), a droit à être entendue au moins par
+le jury et à présenter des observations écrites. Les parties contractantes en litige ont également le droit de fournir par écrit une argumentation de réfutation. Le jury peut accueillir favorablement une demande faite par une autre
+partie contractante qui a notifié son intérêt conformément au par. 2, point b),
+en vue d’avoir accès à toute observation écrite présentée au jury, avec le
+consentement de la partie contractante qui l’a formulée.
+Les débats du jury sont confidentiels. Le jury procède à une appréciation
+objective des questions qui lui sont soumises, y compris les éléments de fait
 
 60
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-Les débats du jury sont confidentiels. Le jury procède à une appréciation
-objective des questions qui lui sont soumises, y compris les éléments de fait
 du différend et la conformité des mesures avec les dispositions applicables
-au commerce en vertu des articles 5 ou 29. Dans l’exercice de ses fonctions,
-le jury consulte les parties contractantes en litige et leur donne une possibilité adéquate de parvenir à une solution mutuellement satisfaisante. Sauf accord contraire des parties contractantes, le jury fonde sa décision sur les arguments et les observations des parties contractantes en litige. Il s’inspire
-des interprétations données au GATT et aux instruments connexes au sein du
-GATT et ne met pas en doute la compatibilité avec l’article 5 ou l’article 29
-de pratiques qui sont suivies par une partie contractante partie au GATT à
+au commerce en vertu des art. 5 ou 29. Dans l’exercice de ses fonctions, le
+jury consulte les parties contractantes en litige et leur donne une possibilité
+adéquate de parvenir à une solution mutuellement satisfaisante. Sauf accord
+contraire des parties contractantes, le jury fonde sa décision sur les arguments et les observations des parties contractantes en litige. Il s’inspire des
+interprétations données au GATT et aux instruments connexes au sein du
+GATT et ne met pas en doute la compatibilité avec l’art. 5 ou l’art. 29 de
+pratiques qui sont suivies par une partie contractante partie au GATT à
 l’égard d’autres parties au GATT auxquelles elle applique le GATT et qui ne
 sont pas suivies par les autres parties à la procédure dans le cadre du GATT.
 Sauf accord contraire des parties contractantes en litige, toutes les procédures qui impliquent un jury, y compris la publication de son rapport final,
-doivent se terminer au plus tard 180 jours après la date de constitution du jury; toutefois, le non-achèvement de l’ensemble des procédures dans ce délai
-n’affecte pas la validité du rapport final.
+doivent se terminer au plus tard 180 jours après la date de constitution du
+jury; toutefois, le non-achèvement de l’ensemble des procédures dans ce
+délai n’affecte pas la validité du rapport final.
 b)
 
 Le jury détermine sa compétence; cette décision est finale et obligatoire.
@@ -3067,7 +3195,8 @@ l’affaire.
 c)
 
 Lorsque deux ou plusieurs demandes de constitution d’un jury sont présentées pour des différends qui sont substantiellement similaires, le Secrétaire
-général peut, avec le consentement de toutes les parties contractantes en litige, nommer un jury unique.
+général peut, avec le consentement de toutes les parties contractantes en
+litige, nommer un jury unique.
 
 4. a)
 
@@ -3077,24 +3206,23 @@ compris une énonciation des faits et un résumé des arguments avancés par
 les parties contractantes en litige. Celles-ci se voient accorder la possibilité
 de soumettre des observations écrites à propos de la partie descriptive dans
 le délai fixé par le jury.
-Après la date fixée pour la réception des observations des parties contractantes, le jury délivre aux parties contractantes en litige un rapport écrit intermédiaire, comprenant aussi bien la partie descriptive que les constatations
-et les conclusions proposées par le jury. Dans un délai déterminé par le jury,
-une partie contractante en litige peut soumettre au jury une requête écrite
-demandant qu’il réexamine des aspects spécifiques du rapport intermédiaire
-avant la publication du rapport final. Avant de publier un rapport final, le jury peut, à sa discrétion, se réunir avec les parties contractantes en litige afin
-d’examiner les questions soulevées dans cette requête.
+Après la date fixée pour la réception des observations des parties contractantes, le jury délivre aux parties contractantes en litige un rapport écrit
+intermédiaire, comprenant aussi bien la partie descriptive que les constatations et les conclusions proposées par le jury. Dans un délai déterminé par le
+jury, une partie contractante en litige peut soumettre au jury une requête
+écrite demandant qu’il réexamine des aspects spécifiques du rapport intermédiaire avant la publication du rapport final. Avant de publier un rapport
+final, le jury peut, à sa discrétion, se réunir avec les parties contractantes en
+litige afin d’examiner les questions soulevées dans cette requête.
 Le rapport final comporte la partie descriptive de l’affaire (comprenant une
 énonciation des faits et un résumé des arguments avancés par les parties
 contractantes en litige), les constatations et les conclusions du jury, ainsi
-
+qu’une discussion des arguments formulés sur les aspects spécifiques du
+rapport intermédiaire au moment de sa révision. Le rapport final traite toutes
 61
 
 0.730.0
 
 Energie
 
-qu’une discussion des arguments formulés sur les aspects spécifiques du
-rapport intermédiaire au moment de sa révision. Le rapport final traite toutes
 les questions substantielles soulevées devant le jury et nécessaires au règlement du différend et il motive les conclusions du jury.
 Le jury publie son rapport final en le mettant rapidement à la disposition du
 Secrétariat et des parties contractantes en litige. Le Secrétariat distribue à
@@ -3104,11 +3232,11 @@ voir annexer.
 b)
 
 Lorsqu’il conclut qu’une mesure introduite ou maintenue par une partie
-contractante n’est pas conforme à une disposition des articles 5 ou 29 ou à
-une disposition du GATT ou d’un instrument connexe qui est applicable en
-vertu de l’article 29, le jury peut, dans son rapport final, recommander à
-cette partie contractante de modifier ou d’abandonner la mesure ou son
-comportement de manière à se conformer à cette disposition.
+contractante n’est pas conforme à une disposition des art. 5 ou 29 ou à une
+disposition du GATT ou d’un instrument connexe qui est applicable en vertu
+de l’art. 29, le jury peut, dans son rapport final, recommander à cette partie
+contractante de modifier ou d’abandonner la mesure ou son comportement
+de manière à se conformer à cette disposition.
 
 c)
 
@@ -3117,11 +3245,12 @@ donner suffisamment de temps à la Conférence de la Charte pour examiner
 les rapports du jury, un rapport n’est adopté par celle-ci que 30 jours après
 que le Secrétariat a fourni le rapport à toutes les parties contractantes. Les
 parties contractantes qui ont des objections à l’encontre du rapport d’un jury
-indiquent par écrit au Secrétariat les raisons de leurs objections au moins 10
-jours avant la date à laquelle le rapport doit être examiné en vue de son
+indiquent par écrit au Secrétariat les raisons de leurs objections au moins
+10 jours avant la date à laquelle le rapport doit être examiné en vue de son
 adoption par la Conférence de la Charte, et le Secrétariat les communique
-rapidement à toutes les parties contractantes. Les parties contractantes en litige et les parties contractantes qui ont notifié leur intérêt conformément au
-paragraphe 2 point b) ont le droit de participer pleinement à l’examen par la
+rapidement à toutes les parties contractantes. Les parties contractantes en
+litige et les parties contractantes qui ont notifié leur intérêt conformément au
+par. 2, point b), ont le droit de participer pleinement à l’examen par la
 Conférence de la Charte du rapport du jury relatif au différend en question,
 et leurs opinions sont enregistrées intégralement.
 
@@ -3133,42 +3262,44 @@ Charte soient respectées rapidement. Une partie contractante qui fait l’objet
 d’une décision ou d’une recommandation d’un rapport final de jury qui a été
 adopté par la Conférence de la Charte informe celle-ci de son intention de se
 conformer à cette décision ou à cette recommandation. S’il lui est impossible
-de s’y conformer immédiatement, elle en explique les raisons à la Conférence de la Charte et, à la lumière de cette explication, elle dispose d’un délai raisonnable pour s’y conformer. Le but du règlement d’un différend est la
-modification ou l’élimination de mesures incompatibles.
+de s’y conformer immédiatement, elle en explique les raisons à la Conférence de la Charte et, à la lumière de cette explication, elle dispose d’un
+délai raisonnable pour s’y conformer. Le but du règlement d’un différend est
+la modification ou l’élimination de mesures incompatibles.
 
 5. a)
 
 Lorsqu’une partie contractante ne s’est pas conformée dans un délai raisonnable à une décision ou à une recommandation d’un rapport final de jury qui
 a été adopté par la Conférence de la Charte, une partie contractante partie au
-différend qui est lésée par ce manquement peut adresser à la partie contractante défaillante une demande écrite tendant à ce que celle-ci entame des négociations en vue de convenir d’une compensation mutuellement acceptable.
+différend qui est lésée par ce manquement peut adresser à la partie contractante défaillante une demande écrite tendant à ce que celle-ci entame des
+négociations en vue de convenir d’une compensation mutuellement
+acceptable. Si elle est ainsi saisie, la partie contractante défaillante engage
+rapidement ces négociations.
 
 62
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-Si elle est ainsi saisie, la partie contractante défaillante engage rapidement
-ces négociations.
 b)
 
-Si la partie contractante défaillante refuse de négocier, ou si les parties contractantes ne sont pas parvenues à un accord dans les 30 jours suivant
-l’envoi d’une demande de négociations, la partie contractante lésée peut introduire une requête écrite demandant à la Conférence de la Charte
-l’autorisation de suspendre les obligations qu’elle doit remplir à l’égard de la
-partie contractante défaillante au titre des articles 5 ou 29.
+Si la partie contractante défaillante refuse de négocier, ou si les parties contractantes ne sont pas parvenues à un accord dans les 30 jours suivant l’envoi
+d’une demande de négociations, la partie contractante lésée peut introduire
+une requête écrite demandant à la Conférence de la Charte l’autorisation de
+suspendre les obligations qu’elle doit remplir à l’égard de la partie contractante défaillante au titre des art. 5 ou 29.
 
 c)
 
-La Conférence de la Charte peut autoriser la partie contractante lésée à suspendre celles de ses obligations à l’égard de la partie contractante défaillante, conformément aux dispositions des articles 5 ou 29 ou conformément aux dispositions du GATT ou des instruments connexes qui
-s’appliquent en vertu de l’article 29, que la partie contractante lésée estime
-équivalentes eu égard aux circonstances.
+La Conférence de la Charte peut autoriser la partie contractante lésée à suspendre celles de ses obligations à l’égard de la partie contractante défaillante, conformément aux dispositions des art. 5 ou 29 ou conformément aux
+dispositions du GATT ou des instruments connexes qui s’appliquent en vertu
+de l’art. 29, que la partie contractante lésée estime équivalentes eu égard aux
+circonstances.
 
 d)
 
 La suspension d’obligations est temporaire et n’est applicable que jusqu’au
-moment où la mesure jugée incompatible avec l’article 5 ou l’article 29 a été
-supprimée ou jusqu’au moment où une solution mutuellement satisfaisante a
-été trouvée.
+moment où la mesure jugée incompatible avec l’art. 5 ou l’art. 29 a été supprimée ou jusqu’au moment où une solution mutuellement satisfaisante a été
+trouvée.
 
 6. a)
 
@@ -3178,16 +3309,17 @@ qu’elle propose. Si la partie contractante défaillante adresse au Secrétaire
 général une objection écrite concernant le niveau de suspension des obligations proposé par la partie contractante lésée, l’objection est soumise à
 l’arbitrage tel que prévu ci-dessous. Il est sursis à la suspension proposée des
 obligations jusqu’au moment où l’arbitrage est terminé et où la décision du
-jury d’arbitrage est devenue définitive et obligatoire conformément au point
-e).
+jury d’arbitrage est devenue définitive et obligatoire conformément au
+point e).
 
 b)
 
-Conformément au paragraphe 2 points d) à f), le Secrétaire général constitue
-un jury d’arbitrage, qui, dans la mesure du possible, doit être le même jury
-que celui qui a adopté la décision ou la recommandation visée au paragraphe
-4 point d), afin qu’il examine le niveau des obligations que la partie contractante lésée propose de suspendre. Sauf décision contraire de la Conférence de la Charte, le règlement de procédure applicable aux délibérations
-du jury est adopté conformément au paragraphe 3 point a).
+Conformément au par. 2, points d) à f), le Secrétaire général constitue un jury d’arbitrage, qui, dans la mesure du possible, doit être le même jury que
+celui qui a adopté la décision ou la recommandation visée au par. 4, point d),
+afin qu’il examine le niveau des obligations que la partie contractante lésée
+propose de suspendre. Sauf décision contraire de la Conférence de la Charte,
+le règlement de procédure applicable aux délibérations du jury est adopté
+conformément au par. 3, point a).
 
 c)
 
@@ -3204,20 +3336,20 @@ jury ou dans tout autre délai convenu entre les parties contractantes lésée e
 défaillante. Le Secrétariat soumet la décision à la Conférence de la Charte
 dans les meilleurs délais possibles, mais au plus tard lors de la réunion de
 celle-ci qui suit la réception de la décision.
+
+e)
+
+La décision du jury d’arbitrage devient définitive et obligatoire 30 jours
+après la date de sa soumission à la Conférence de la Charte, et le niveau de
 63
 
 0.730.0
 
 Energie
 
-e)
-
-La décision du jury d’arbitrage devient définitive et obligatoire 30 jours
-après la date de sa soumission à la Conférence de la Charte, et le niveau de
 suspension des avantages qu’elle autorise peut être appliqué par la partie
 contractante lésée d’une manière qu’elle juge équivalente eu égard aux circonstances, à moins que la Conférence de la Charte en décide autrement
 avant l’expiration de la période de 30 jours.
-
 f)
 
 En suspendant une obligation à l’égard de la partie contractante défaillante,
@@ -3227,18 +3359,24 @@ pas affecter négativement les échanges de toute autre partie contractante.
 7. Chaque partie contractante, au cas où elle est également partie au GATT, peut
 désigner deux personnes qui, si elles se déclarent disposées et sont aptes à servir
 comme membre d’un jury au titre de la présente annexe, sont des membres en passe
-d’être nommés dans des jurys chargés de différends liés au GATT. Le Secrétaire général peut également désigner, avec l’approbation de la Conférence de la Charte, au
-maximum dix personnes qui se déclarent disposées et sont aptes à servir comme
-membres d’un jury aux fins du règlement de différends conformément aux paragraphes 2 à 4. La Conférence de la Charte peut en outre décider de désigner aux mêmes
-fins jusqu’à 20 personnes qui figurent sur les listes d’autres organismes internationaux pour le règlement de différends et qui se déclarent disposés et sont aptes à faire
-partie de jurys. Les personnes ainsi désignées constituent la liste de membres de jurys pour le règlement des différends. Elles sont désignées selon des critères stricts
-d’objectivité, d’honnêteté et d’esprit de discernement et doivent avoir, autant que
-possible, une expérience dans le domaine du commerce international et des matières
-énergétiques, notamment en ce qui concerne les dispositions applicables en vertu de
-l’article 29. Dans l’exercice de toute fonction relevant de la présente annexe, les personnes désignées ne doivent pas être liées à une partie contractante et ne pas en recevoir d’instructions. Elles ont un mandat renouvelable de cinq ans, qui court jusqu’à ce que leurs successeurs soient désignés. Une personne désignée dont le mandat vient à expiration continue à remplir toute fonction pour laquelle elle a été choisie au titre de la présente annexe. En cas de décès, de démission ou d’incapacité
-d’une personne désignée, la partie contractante ou le Secrétaire général qui avait désigné cette personne a le droit de désigner une autre personne pour le mandat restant
-à courir, la désignation par le Secrétaire général étant soumise à l’approbation de la
-Conférence de la Charte.
+d’être nommés dans des jurys chargés de différends liés au GATT. Le Secrétaire
+général peut également désigner, avec l’approbation de la Conférence de la Charte,
+au maximum dix personnes qui se déclarent disposées et sont aptes à servir comme
+membres d’un jury aux fins du règlement de différends conformément aux par. 2 à 4.
+La Conférence de la Charte peut en outre décider de désigner aux mêmes fins jusqu’à 20 personnes qui figurent sur les listes d’autres organismes internationaux pour
+le règlement de différends et qui se déclarent disposés et sont aptes à faire partie de
+jurys. Les personnes ainsi désignées constituent la liste de membres de jurys pour le
+règlement des différends. Elles sont désignées selon des critères stricts d’objectivité,
+d’honnêteté et d’esprit de discernement et doivent avoir, autant que possible, une
+expérience dans le domaine du commerce international et des matières énergétiques,
+notamment en ce qui concerne les dispositions applicables en vertu de l’art. 29. Dans
+l’exercice de toute fonction relevant de la présente annexe, les personnes désignées
+ne doivent pas être liées à une partie contractante et ne pas en recevoir d’instructions. Elles ont un mandat renouvelable de cinq ans, qui court jusqu’à ce que leurs
+successeurs soient désignés. Une personne désignée dont le mandat vient à expiration continue à remplir toute fonction pour laquelle elle a été choisie au titre de la
+présente annexe. En cas de décès, de démission ou d’incapacité d’une personne
+désignée, la partie contractante ou le Secrétaire général qui avait désigné cette personne a le droit de désigner une autre personne pour le mandat restant à courir, la
+désignation par le Secrétaire général étant soumise à l’approbation de la Conférence
+de la Charte.
 8. Nonobstant les dispositions de la présente annexe, les parties contractantes sont
 invitées à se consulter pendant toute la procédure de règlement du différend qui les
 oppose, en vue de résoudre celui-ci.
@@ -3249,18 +3387,17 @@ et au Secrétaire général.
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 12. Annexe B
 
 Formules de répartition des frais découlant de la Charte
-(conformément à l’article 37, paragraphe 3)
-
+(conformément à l’art. 37, par. 3)
 1. Les contributions payables par les parties contractantes sont déterminées par le
 Secrétariat chaque année sur la base de leur contribution en pourcentage fixée par la
 dernière grille relative à l’évaluation du budget régulier des Nations Unies (complétée par des informations sur leurs contributions théoriques pour les parties contractantes qui ne sont pas membres des Nations Unies).
 2. Les contributions sont adaptées, si nécessaire, afin que le total des contributions
-des parties contractantes atteigne 100 pour cent.
+des parties contractantes atteigne 100 %.
 
 65
 
@@ -3271,44 +3408,25 @@ Energie
 13. Annexe PA
 
 Liste des signataires qui n’acceptent pas l’application provisoire
-de l’article 45, paragraphe 3, point b)
-(conformément à l’article 45, paragraphe 3, point c))
+de l’art. 45, par. 3, point b)
+(conformément à l’art. 45, par. 3, point c))
+1. La République tchèque
+2. L’Allemagne
+3. La Hongrie
+4. La Lituanie
+5. La Pologne
+6. La Slovaquie
 
 66
 
-1.
-
-La République tchèque
-
-2.
-
-L’Allemagne
-
-3.
-
-La Hongrie
-
-4.
-
-La Lituanie
-
-5.
-
-La Pologne
-
-6.
-
-La Slovaquie
-
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 14. Annexe T
 
 Mesures transitoires adoptées par les Parties contractantes
-(conformément à l’article 32, paragraphe 1)
-
+(conformément à l’art. 32, par. 1)
 Liste des parties contractantes pouvant bénéficier d’un régime transitoire
 Albanie
 Arménie
@@ -3338,7 +3456,8 @@ Suit la liste de dérogations transitoires par pays.9
 
 9
 
-Les listes de dérogations par pays contenues dans l’Annexe T peuvent être obtenues auprès de l’Office fédéral des affaires économiques extérieures, 3003 Berne.
+Les listes de dérogations par pays contenues dans l’Annexe T peuvent être obtenues
+auprès de l’Office fédéral des affaires économiques extérieures, 3003 Berne.
 
 67
 
@@ -3356,17 +3475,19 @@ l’emporte pour tout ce qui concerne ledit conflit, sans préjudice des positio
 parties contractantes au sujet du traité de Svalbard. En cas de conflit de ce genre, ou
 en cas de différend sur le point de savoir s’il existe un tel conflit ou sur son étendue,
 l’article 16 et la partie V du traité sur la Charte de l’énergie ne sont pas applicables.
-2. En ce qui concerne l’article 10 paragraphe 7
+2. En ce qui concerne l’art. 10, par. 7
 La Fédération de Russie peut demander que les entreprises à participation étrangère
 obtiennent une autorisation législative pour le crédit-bail relatif à un bien de propriété fédérale, pour autant qu’elle assure que, sans exception aucune, cette procédure n’est pas appliquée de manière à introduire une discrimination entre les investissements des investisseurs des autres parties contractantes.
-3. En ce qui concerne l’article 14
-1) Le terme «liberté des transferts» apparaissant à l’article 14 paragraphe 1 n’empêche pas une partie contractante, ci-après dénommée «partie restreignante»,
-d’appliquer des restrictions aux mouvements de capitaux de ses propres investisseurs, à condition que:
+3. En ce qui concerne l’art. 14
+1) Le terme «liberté des transferts» apparaissant à l’art. 14 par. 1 n’em-pêche pas
+une partie contractante, ci-après dénommée «partie restreignante», d’appliquer des
+restrictions aux mouvements de capitaux de ses propres investisseurs, à condition
+que:
 a)
 
 ces restrictions n’entravent pas l’exercice des droits accordés en vertu de
-l’article 14 paragraphe 1 aux investisseurs des autres parties contractantes en
-ce qui concerne leurs investissements;
+l’art. 14, par. 1, aux investisseurs des autres parties contractantes en ce qui
+concerne leurs investissements;
 
 b)
 
@@ -3376,43 +3497,45 @@ c)
 
 la partie contractante assure que les investissements effectués dans sa zone
 par les investisseurs de toutes les autres parties contractantes bénéficient, en
-matière de transferts, d’un traitement aussi favorable que celui qu’elle accorde aux investissements des investisseurs de toute autre partie contractante
-ou de tout Etat tiers, le traitement à retenir étant celui qui est le plus favorable.
+matière de transferts, d’un traitement aussi favorable que celui qu’elle
+accorde aux investissements des investisseurs de toute autre partie contractante ou de tout Etat tiers, le traitement à retenir étant celui qui est le plus
+favorable.
 
 2) La présente décision sera examinée par la Conférence de la Charte cinq ans après
-l’entrée en vigueur du traité, mais au plus tard à la date prévue à l’article 32 paragraphe 3.
+l’entrée en vigueur du traité, mais au plus tard à la date prévue à l’art. 32, par. 3.
 3) Aucune partie contractante n’a le droit d’appliquer ces restrictions à moins
 qu’elle ne soit un Etat qui a fait partie de l’ancienne Union des républiques socialistes soviétiques et qu’elle ait fait savoir par écrit au Secrétariat provisoire, avant le
-
+1er juillet 1995, qu’elle souhaite pouvoir appliquer des restrictions conformément à
+la présente décision.
 10
 
 68
 
 RS 0.142.115.981
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-1er juillet 1995, qu’elle souhaite pouvoir appliquer des restrictions conformément à
-la présente décision.
 4) Afin de prévenir toute équivoque, la présente décision ne déroge en rien, en ce
-qui concerne l’article 16, aux droits qui en découlent pour les parties contractantes,
-ses investisseurs ou leurs investissements, ni aux obligations des parties contractantes.
-5) Aux fins de la présente décision:
-les «opérations commerciales courantes» sont les paiements courants liés aux mouvements de biens, de services ou de personnes qui sont effectués conformément aux
-pratiques internationales normales et ne comprennent pas les arrangements qui combinent concrètement une opération commerciale courante et une opération en capital, tels que sursis de paiement et avances, qui visent à contourner la législation respective de la partie restreignante en la matière.
-4. En ce qui concerne l’article 14 paragraphe 2
-Sans préjudice des conditions énoncées à l’article 14 et de ses autres obligations internationales, la Roumanie s’efforce, au cours de la transition vers une convertibilité
+qui concerne l’art. 16, aux droits qui en découlent pour les parties contractantes, ses
+investisseurs ou leurs investissements, ni aux obligations des parties contractantes.
+5) Aux fins de la présente décision: les «opérations commerciales courantes» sont
+les paiements courants liés aux mouvements de biens, de services ou de personnes
+qui sont effectués conformément aux pratiques internationales normales et ne comprennent pas les arrangements qui combinent concrètement une opération commerciale courante et une opération en capital, tels que sursis de paiement et avances, qui
+visent à contourner la législation respective de la partie restreignante en la matière.
+4. En ce qui concerne l’art. 14, par. 2
+Sans préjudice des conditions énoncées à l’art. 14 et de ses autres obligations internationales, la Roumanie s’efforce, au cours de la transition vers une convertibilité
 totale de sa monnaie nationale, de prendre les mesures appropriées pour améliorer
 l’efficacité de ses procédures de transfert de revenus d’investissements et garantit,
-dans tous les cas, ces transferts en une monnaie librement convertible sans restriction ni retard excédant six mois. La Roumanie assure que les investissements effectués dans sa zone par les investisseurs de toutes les autres parties contractantes bénéficient, en matière de transferts, d’un traitement aussi favorable que celui qu’elle
-accorde aux investissements des investisseurs de toute autre partie contractante ou
-de tout Etat tiers, le traitement à retenir celui qui est le plus avantageux.
-5. En ce qui concerne l’article 24 paragraphe 4 point a) et l’article 25
-Les investissements d’un investisseur visés à l’article 1er paragraphe 7 point a) ii) ou
-d’une partie contractante qui n’est pas partie à un AIE ni membre d’une zone de libre échange ou d’une union douanière bénéficient du traitement accordé par cet
-AIE, cette zone de libre échange ou cette union douanière, à condition que les bénéficiaires de ces investissements:
+dans tous les cas, ces transferts en une monnaie librement convertible sans restriction ni retard excédant six mois. La Roumanie assure que les investissements effectués dans sa zone par les investisseurs de toutes les autres parties contractantes
+bénéficient, en matière de transferts, d’un traitement aussi favorable que celui
+qu’elle accorde aux investissements des investisseurs de toute autre partie contractante ou de tout Etat tiers, le traitement à retenir celui qui est le plus avantageux.
+5. En ce qui concerne l’art. 24, par. 4, point a) et l’art. 25
+Les investissements d’un investisseur visés à l’art. 1, par. 7, point a) ii), ou d’une
+partie contractante qui n’est pas partie à un AIE ni membre d’une zone de libre
+échange ou d’une union douanière bénéficient du traitement accordé par cet AIE,
+cette zone de libre échange ou cette union douanière, à condition que les bénéficiaires de ces investissements:
 a)
 
 aient leur siège social, leur administration centrale ou leur principal établissement dans la zone d’une partie à l’AIE ou d’un membre de cet espace de
@@ -3441,18 +3564,17 @@ de la République de Croatie, du Royaume de Danemark, des Etats-Unis d’Amériq
 du Royaume d’Espagne, de la République d’Estonie, de la République de Finlande,
 de la République française, de la République de Géorgie, de la République hellénique, de la République de Hongrie, de l’Irlande, de la République de l’Islande, de la
 République italienne, du Japon, de la République du Kazakhstan, de la République
-kirghize, de la République de Lettonie, de la Principauté du Liechtenstein, de la République de Lituanie, du Grand-Duché de Luxembourg, de la République de Malte,
-de la République de Moldova, du Royaume de Norvège, de la République
-d’Ouzbékistan, du Royaume des Pays-Bas, de la République de Pologne, de la République portugaise, de la Roumanie, de la Fédération de Russie, de la République
-slovaque, de la République de Slovénie, du Royaume de Suède, de la Confédération
-suisse, de la République tchèque, de la République de Turquie, de la République du
-Tadjikistan, du Turkménistan, de l’Ukraine et du Royaume de Grande-Bretagne et
-d’Irlande du Nord, ci-après dénommés «représentants», ont participé à la Conférence, de même que des observateurs de certains pays et de certaines organisations
-internationales qui étaient invités à y prendre part.
+kirghize, de la République de Lettonie, de la Principauté du Liechtenstein, de la
+République de Lituanie, du Grand-Duché de Luxembourg, de la République de
+Malte, de la République de Moldova, du Royaume de Norvège, de la République
+d’Ouzbékistan, du Royaume des Pays-Bas, de la République de Pologne, de la
+République portugaise, de la Roumanie, de la Fédération de Russie, de la République slovaque, de la République de Slovénie, du Royaume de Suède, de la Confédération suisse, de la République tchèque, de la République de Turquie, de la République du Tadjikistan, du Turkménistan, de l’Ukraine et du Royaume de GrandeBretagne et d’Irlande du Nord, ci-après dénommés «représentants», ont participé à la
+Conférence, de même que des observateurs de certains pays et de certaines organisations internationales qui étaient invités à y prendre part.
 
 Contexte
-II. Lors de la réunion du Conseil européen de Dublin de juin 1990, le Premier ministre des Pays-Bas a suggéré que le redressement économique en Europe de l’Est et
-dans l’ancienne Union des républiques socialistes soviétiques pouvait être catalysé
+II. Lors de la réunion du Conseil européen de Dublin de juin 1990, le Premier
+ministre des Pays-Bas a suggéré que le redressement économique en Europe de l’Est
+et dans l’ancienne Union des républiques socialistes soviétiques pouvait être catalysé
 et accéléré par une coopération dans le secteur de l’énergie. Cette suggestion a été
 accueillie favorablement par le Conseil, qui a invité la Commission des Communautés européennes à étudier la meilleure manière de mettre en œuvre cette coopération. En février 1991, la Commission a proposé l’idée d’une Charte européenne de
 l’énergie.
@@ -3466,7 +3588,7 @@ l’énergie.
 
 70
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
@@ -3479,12 +3601,15 @@ Les signataires de la Charte européenne de l’énergie se sont engagés:
 –
 
 à poursuivre les objectifs et de respecter les principes de la Charte, ainsi que
-de mettre en œuvre et d’élargir leur coopération dès que possible dans le cadre de la négociation en bonne intelligence d’un accord de base et de protocoles.
+de mettre en œuvre et d’élargir leur coopération dès que possible dans le
+cadre de la négociation en bonne intelligence d’un accord de base et de protocoles.
 
-La Conférence de la Charte européenne de l’énergie a parallèlement entamé des négociations sur un accord de base – appelé plus tard «traité sur la Charte de l’énergie»
-– destiné à promouvoir la coopération industrielle Est-Ouest en prévoyant des garanties juridiques dans des domaines tels que les investissements, le transit et le
-commerce. Elle a également commencé des négociations sur des protocoles dans les
-domaines de l’efficacité énergétique, de la sûreté nucléaire et des hydrocarbures,
+La Conférence de la Charte européenne de l’énergie a parallèlement entamé des
+négociations sur un accord de base – appelé plus tard «traité sur la Charte de
+l’énergie» – destiné à promouvoir la coopération industrielle Est-Ouest en prévoyant
+des garanties juridiques dans des domaines tels que les investissements, le transit et
+le commerce. Elle a également commencé des négociations sur des protocoles dans
+les domaines de l’efficacité énergétique, de la sûreté nucléaire et des hydrocarbures,
 bien que dans ce dernier cas les négociations aient été suspendues jusqu’à la conclusion du traité sur la Charte de l’énergie.
 Les négociations relatives au traité sur la Charte de l’énergie et le protocole de la
 Charte de l’énergie sur l’efficacité énergétique et les aspects environnementaux connexes se sont terminées en 1994.
@@ -3517,16 +3642,17 @@ Energie
 b)
 
 Les dispositions du traité:
-i) n’obligent aucune partie contractante à instituer un accès obligatoire
-des tiers; ou
-ii) n’empêchent pas l’utilisation de systèmes de fixation des prix qui appliqueraient, à l’intérieur d’une catégorie déterminée de consommateurs, des prix identiques à des clients situés en différents endroits.
+i) n’obligent aucune partie contractante à instituer un accès obligatoire des
+tiers; ou
+ii) n’empêchent pas l’utilisation de systèmes de fixation des prix qui
+appliqueraient, à l’intérieur d’une catégorie déterminée de consommateurs, des prix identiques à des clients situés en différents endroits.
 
 c)
 
 Les dérogations à la clause de la nation la plus favorisée ne sont pas destinées à couvrir les mesures spécifiques pour un investisseur ou un groupe
 d’investisseurs, au lieu de s’appliquer de manière générale.
 
-2. En ce qui concerne l’article 1er, point 5
+2. En ce qui concerne l’art. 1, point 5
 a)
 
 Il est entendu que le traité ne confère aucun droit de se livrer à des activités
@@ -3537,14 +3663,16 @@ b)
 Les activités suivantes constituent des exemples d’activités relevant des activités économiques du secteur de l’énergie:
 i) la prospection, l’exploration et l’extraction de pétrole, de gaz, de charbon et d’uranium, par exemple;
 ii) la construction et l’exploitation de centrales électriques, y compris les
-centrales tirant leur énergie du vent ou d’autres sources d’énergie renouvelables;
+centrales tirant leur énergie du vent ou d’autres sources d’énergie
+renouvelables;
 iii) le transport par voie terrestre, la distribution, le stockage et la fourniture
-de matières et de produits énergétiques, par exemple au moyen de réseaux et de pipelines ou de lignes ferroviaires spéciales de transmission
-et de distribution, ainsi que la construction d’équipements à ces fins, y
-compris la pose d’oléoducs, de gazoducs et de conduites pour
+de matières et de produits énergétiques, par exemple au moyen de
+réseaux et de pipelines ou de lignes ferroviaires spéciales de transmission et de distribution, ainsi que la construction d’équipements à ces
+fins, y compris la pose d’oléoducs, de gazoducs et de conduites pour
 l’acheminement de boues de charbon;
 iv) l’enlèvement et l’élimination des déchets provenant d’installations liées
-à l’énergie, telles que les centrales électriques, y compris les déchets radioactifs provenant des centrales nucléaires;
+à l’énergie, telles que les centrales électriques, y compris les déchets
+radioactifs provenant des centrales nucléaires;
 v) le déclassement des installations liées à l’énergie, y compris les platesformes pétrolières, les raffineries de pétrole et les centrales électriques;
 vi) la commercialisation, la vente et les échanges de matières et de produits
 énergétiques, par exemple la vente d’essence au détail; et
@@ -3552,7 +3680,7 @@ vii) les activités de recherche, de conseil, de planification, de gestion et de
 conception liées aux activités mentionnées ci-dessus, y compris celles
 visant à améliorer l’efficacité énergétique.
 
-3. En ce qui concerne l’article 1er, point 6
+3. En ce qui concerne l’art. 1, point 6
 Pour permettre de déterminer avec plus de clarté si un investissement réalisé dans la
 zone d’une partie contractante est contrôlé, directement ou indirectement, par un
 investisseur d’une autre partie contractante, on entend par «contrôle d’un investissement» le contrôle de fait, effectué après un examen des éléments concrets de chaque situation. Lors de cet examen, tous les éléments pertinents devraient être pris en
@@ -3560,7 +3688,7 @@ considération, et notamment:
 
 72
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
@@ -3575,28 +3703,32 @@ la capacité de l’investisseur à exercer une influence substantielle sur la g
 
 c)
 
-la capacité de l’investisseur à exercer une influence substantielle sur la sélection des membres du conseil d’administration ou de tout autre organe de
-direction.
+la capacité de l’investisseur à exercer une influence substantielle sur la
+sélection des membres du conseil d’administration ou de tout autre organe
+de direction.
 
 En cas de doute sur le point de savoir si l’investisseur contrôle, directement ou indirectement, un investissement, l’investisseur revendiquant ce contrôle doit fournir la
 preuve de l’existence de ce contrôle.
-4. En ce qui concerne l’article 1er, point 8
+4. En ce qui concerne l’art. 1, point 8
 En conformité avec la politique de l’Australie en matière d’investissements étrangers, le lancement d’un nouveau projet d’extraction ou de traitement de matières
 premières en Australie, avec un investissement total de 10 millions de dollars australiens ou davantage par un intérêt étranger, est considéré comme un nouvel investissement, même lorsque cet intérêt étranger exploite déjà une entreprise similaire en
 Australie.
-5. En ce qui concerne l’article 1er, point 12
+5. En ce qui concerne l’art. 1, point 12
 Les représentants reconnaissent la nécessité d’une protection adéquate et efficace
 des droits de propriété intellectuelle, en conformité avec les normes les plus élevées
 internationalement acceptées.
-6. En ce qui concerne l’article 5, paragraphe 1
-L’accord des représentants sur l’article 5 ne signifie pas qu’il constitue implicitement une position quelconque sur la question de savoir si, et dans quelle mesure, les
-dispositions de l’accord relatif aux mesures d’investissement liées au commerce, annexé à l’Acte final des négociations commerciales multilatérales de l’Uruguay
-Round sont implicites dans les articles III et XI du GATT.
-7. En ce qui concerne l’article 6
+6. En ce qui concerne l’art. 5, par. 1
+L’accord des représentants sur l’art. 5 ne signifie pas qu’il constitue implicitement
+une position quelconque sur la question de savoir si, et dans quelle mesure, les
+dispositions de l’accord relatif aux mesures d’investissement liées au commerce,
+annexé à l’Acte final des négociations commerciales multilatérales de l’Uruguay
+Round sont implicites dans les art. III et XI du GATT.
+7. En ce qui concerne l’art. 6
 a)
 
-Le comportement anticoncurrentiel unilatéral et concerté visé l’article 6 paragraphe 2 doit être défini par chaque partie contractante conformément à sa
-législation et peut inclure les exploitations abusives.
+Le comportement anticoncurrentiel unilatéral et concerté visé l’art. 6, par. 2,
+doit être défini par chaque partie contractante conformément à sa législation
+et peut inclure les exploitations abusives.
 
 b)
 
@@ -3604,7 +3736,7 @@ Les termes «application» et «applique» visent toute mesure prise conforméme
 d’enquête, de procédure judiciaire ou de mesure administrative ou sous
 forme de décision ou de nouvelle loi accordant ou prorogeant une autorisation.
 
-8. En ce qui concerne l’article 7, paragraphe 4
+8. En ce qui concerne l’art. 7, par. 4
 La législation applicable comprend en principe les dispositions en matière de protection de l’environnement, d’utilisation des terres, de sécurité ou de normes techniques.
 
 73
@@ -3613,55 +3745,55 @@ La législation applicable comprend en principe les dispositions en matière de 
 
 Energie
 
-9. En ce qui concerne les articles 9 et 10 et la partie V
+9. En ce qui concerne les art. 9 et 10 et la partie V
 Etant donné que les programmes d’une partie contractante qui accorde des prêts,
 subventions, garanties ou assurances publics en vue de faciliter les échanges ou les
 investissements à l’étranger ne sont pas liées à des investissements ou à des activités
 connexes d’investisseurs d’autres parties contractantes opérant dans sa zone, ces
 programmes peuvent faire l’objet de restrictions en ce qui concerne la participation à
 ceux-ci.
-10. En ce qui concerne l’article 10, paragraphe 4
-Le traité complémentaire précisera les conditions d’application du traitement défini
-à l’article 10 paragraphe 3. Ces conditions comprendront, entre autres, des dispositions relatives à la vente ou à toute autre cession de biens publics (privatisation) et
-au démantèlement de monopoles (démonopolisation).
-11. En ce qui concerne l’article 10, paragraphe 4 et l’article 29, paragraphe 6
+10. En ce qui concerne l’art. 10, par. 4
+Le traité complémentaire précisera les conditions d’application du traitement défini à
+l’art. 10, par. 3. Ces conditions comprendront, entre autres, des dispositions relatives
+à la vente ou à toute autre cession de biens publics (privatisation) et au démantèlement de monopoles (démonopolisation).
+11. En ce qui concerne l’art. 10, par. 4 et l’art. 29, par. 6
 Les parties contractantes peuvent envisager de faire un lien entre les dispositions de
-l’article 10 paragraphe 4 et celles de l’article 29 paragraphe 6.
-12. En ce qui concerne l’article 14, paragraphe 5
+l’art. 10, par. 4 et celles de l’art. 29, par. 6.
+12. En ce qui concerne l’art. 14, par. 5
 Il est considéré qu’une partie contractante qui devient partie à un accord visé à
-l’article 14 paragraphe 5 devra veiller à ce que les conditions de cet accord ne soient
-pas en contradiction avec les obligations de cette partie contractante qui découlent
-du statut du Fonds monétaire international.
-13. En ce qui concerne l’article 19, paragraphe 1, point i)
+l’art. 14, par. 5, devra veiller à ce que les conditions de cet accord ne soient pas en
+contradiction avec les obligations de cette partie contractante qui découlent du statut
+du Fonds monétaire international.
+13. En ce qui concerne l’art. 19, par. 1, point i)
 Il appartient à chaque partie contractante de décider dans quelle mesure l’évaluation
 et la surveillance de l’impact environnemental doivent faire l’objet de prescriptions
 juridiques, de déterminer les autorités compétentes appelées à prendre des décisions
 au sujet de ces prescriptions, ainsi que de fixer les procédures appropriées à suivre.
-14. En ce qui concerne les articles 22 et 23
+14. En ce qui concerne les art. 22 et 23
 Pour ce qui est des échanges de matières et de produits énergétiques régis par
-l’article 29, celui-ci indique les dispositions relatives aux questions couvertes par les
-articles 22 et 23.
-15. En ce qui concerne l’article 24
+l’art. 29, celui-ci indique les dispositions relatives aux questions couvertes par les
+art. 22 et 23.
+15. En ce qui concerne l’art. 24
 Les exceptions figurant dans le GATT et les instruments connexes s’appliquent entre
 les parties contractantes concernées qui sont parties au GATT, comme le reconnaît
-l’article 4. Pour ce qui est des échanges de matières et des produits énergétiques régis par l’article 29, celui-ci indique les dispositions relatives aux questions couvertes
-par l’article 24.
-16. En ce qui concerne l’article 26, paragraphe 2, point a)
-L’article 26 paragraphe 2 point a) ne devrait pas être interprété comme exigeant
-d’une partie contractante qu’elle transpose la partie III du traité dans sa législation
-nationale.
+l’art. 4. Pour ce qui est des échanges de matières et des produits énergétiques régis
+par l’art. 29, celui-ci indique les dispositions relatives aux questions couvertes par
+l’art. 24.
+16. En ce qui concerne l’art. 26, par. 2, point a)
+L’art. 26, par. 2, point a), ne devrait pas être interprété comme exigeant d’une partie
+contractante qu’elle transpose la partie III du traité dans sa législation nationale.
 
 74
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-17. En ce qui concerne les articles 26 et 27
+17. En ce qui concerne les art. 26 et 27
 La référence aux obligations conventionnelles faite dans l’avant-dernière phrase de
-l’article 10 paragraphe 1 n’inclut pas les décisions prises par des organisations internationales, même si elles sont juridiquement contraignantes, ni les traités entrés en
+l’art. 10, par. 1, n’inclut pas les décisions prises par des organisations internationales, même si elles sont juridiquement contraignantes, ni les traités entrés en
 vigueur avant le 1er janvier 1970.
-18. En ce qui concerne l’article 29, paragraphe 2, point a)
+18. En ce qui concerne l’art. 29, par. 2, point a)
 a)
 
 Lorsqu’une disposition du GATT 1947 ou d’un instrument connexe visée au
@@ -3676,28 +3808,27 @@ XXXV du GATT, décidant par là de ne pas appliquer le GATT vis-à-vis
 d’une autre partie au GATT, mais implique néanmoins l’application de facto, sur une base unilatérale, de certaines dispositions du GATT vis-à-vis de
 cette autre partie au GATT.
 
-19. En ce qui concerne l’article 33
-La Conférence provisoire de la Charte devrait, dès que possible, décider de la
-meilleure façon de donner effet au but du titre III de la Charte européenne de
-l’énergie, à savoir la négociation de protocoles dans des domaines de coopération
-tels que ceux énumérés au titre III de la Charte.
-20. En ce qui concerne l’article 34
+19. En ce qui concerne l’art. 33
+La Conférence provisoire de la Charte devrait, dès que possible, décider de la meilleure façon de donner effet au but du titre III de la Charte européenne de l’énergie, à
+savoir la négociation de protocoles dans des domaines de coopération tels que ceux
+énumérés au titre III de la Charte.
+20. En ce qui concerne l’art. 34
 a)
 
 Le Secrétaire général provisoire devrait prendre immédiatement contact avec
 les autres instances internationales afin de déterminer les conditions auxquelles elles seraient disposées à se charger de tâches découlant du traité et
 de la Charte. Il pourrait faire rapport à la Conférence provisoire de la Charte
-lors de la réunion qui, aux termes de l’article 45 paragraphe 4, doit être convoquée au plus tard 180 jours après la date d’ouverture à la signature du
-traité.
+lors de la réunion qui, aux termes de l’art. 45, par. 4, doit être convoquée au
+plus tard 180 jours après la date d’ouverture à la signature du traité.
 
 b)
 
 La Conférence de la Charte devrait adopter le budget annuel avant le début
 de l’exercice financier.
 
-21. En ce qui concerne l’article 34, paragraphe 3, point m)
-Les modifications techniques des annexes pourraient inclure, par exemple, la radiation des pays non signataires ou signataires qui ont manifesté leur intention de ne
-pas ratifier, ou des additions aux annexes N et VC. Il est considéré que le Secrétariat
+21. En ce qui concerne l’art. 34, par. 3, point m)
+Les modifications techniques des annexes pourraient inclure, par exemple, la radiation des pays non signataires ou signataires qui ont manifesté leur intention de ne pas
+ratifier, ou des additions aux annexes N et VC. Il est considéré que le Secrétariat
 devrait proposer ces modifications à la Conférence de la Charte au moment opportun.
 
 75
@@ -3706,77 +3837,89 @@ devrait proposer ces modifications à la Conférence de la Charte au moment oppo
 
 Energie
 
-22. En ce qui concerne l’annexe TFU paragraphe 1
+22. En ce qui concerne l’annexe TFU par. 1
 a)
 
-Si certaines des parties à un accord visé au paragraphe 1 n’ont pas signé le
-traité ou n’y ont pas adhéré au moment requis pour la notification, les parties
-à l’accord qui ont signé le traité ou y ont adhéré peuvent faire une notification en leur nom.
+Si certaines des parties à un accord visé au par. 1 n’ont pas signé le traité ou
+n’y ont pas adhéré au moment requis pour la notification, les parties à
+l’accord qui ont signé le traité ou y ont adhéré peuvent faire une notification
+en leur nom.
 
 b)
 
-Il n’est pas prévu qu’il sera nécessaire de notifier de façon générale les accords de nature purement commerciale étant donné que ces accords ne posent pas de problème de conformité avec l’article 29 paragraphe 2 point a),
-même lorsqu’ils sont conclus par des organismes publics. La Conférence de
-la Charte pourrait toutefois préciser, aux fins de l’annexe TFU, les types
-d’accords visés à l’article 29 paragraphe 2 point b) qui requièrent une notification en vertu de l’annexe et ceux qui n’en requièrent pas.
+Il n’est pas prévu qu’il sera nécessaire de notifier de façon générale les
+accords de nature purement commerciale étant donné que ces accords ne
+posent pas de problème de conformité avec l’art. 29, par. 2, point a), même
+lorsqu’ils sont conclus par des organismes publics. La Conférence de la
+Charte pourrait toutefois préciser, aux fins de l’annexe TFU, les types
+d’accords visés à l’art. 29, par. 2, point b), qui requièrent une notification en
+vertu de l’annexe et ceux qui n’en requièrent pas.
 
 Déclarations
-V. Les représentants déclarent que l’article 18 paragraphe 2 ne doit pas être interprété comme permettant de circonvenir l’application des autres dispositions du traité.
+V. Les représentants déclarent que l’art. 18, par. 2, ne doit pas être interprété
+comme permettant de circonvenir l’application des autres dispositions du traité.
 VI. Les représentants prennent également acte des déclarations suivantes faites au
 sujet du traité:
-1. En ce qui concerne l’article 1er, point 6
-La Fédération de Russie souhaite que soit reconsidéré, dans le cadre des négociations relatives au traité complémentaire visé à l’article 10 paragraphe 4, le rôle de la
-législation nationale en ce qui concerne la question du contrôle telle que formulée
-dans la clause interprétative relative à l’article 1er paragraphe 6.
-2. En ce qui concerne l’article 5 et l’article 10, paragraphe 11
-L’Australie note que les dispositions de l’article 5 et de l’article 10 paragraphe 11 ne
-diminuent pas les droits et obligations découlant du GATT, y compris ceux prévus
-dans l’accord relatif aux mesures d’investissement liées au commerce, notamment en
-ce qui concerne la liste des exceptions figurant à l’article 5 paragraphe 3, liste
-qu’elle estime incomplète.
+1. En ce qui concerne l’art. 1, point 6
+La Fédération de Russie souhaite que soit reconsidéré, dans le cadre des négociations relatives au traité complémentaire visé à l’art. 10, par. 4, le rôle de la législation nationale en ce qui concerne la question du contrôle telle que formulée dans la
+clause interprétative relative à l’art. 1, par. 6.
+2. En ce qui concerne l’art. 5 et l’art. 10, par. 11
+L’Australie note que les dispositions de l’art. 5 et de l’art. 10, par. 11, ne diminuent
+pas les droits et obligations découlant du GATT, y compris ceux prévus dans
+l’accord relatif aux mesures d’investissement liées au commerce, notamment en ce
+qui concerne la liste des exceptions figurant à l’art. 5, par. 3, liste qu’elle estime
+incomplète.
 L’Australie note en outre qu’il ne serait pas approprié que les organes de règlement
-des différends institués par le traité donnent des interprétations des articles III et XI
-du GATT dans le cadre de différends opposant des parties au GATT ou un investisseur d’une partie au GATT et une autre partie au GATT. Elle considère que, pour ce
-qui est de l’application de l’article 10 paragraphe 11 entre un investisseur et une
-partie au GATT, la seule question susceptible d’être examinée dans le cadre de
-l’article 26 est celle des sentences arbitrales dans le cas où un jury du GATT ou un
-organe de règlement des différends de l’OMC établit dans un premier temps qu’une
-mesure d’investissement liée au commerce qui est maintenue par une partie contractante est incompatible avec ses obligations au titre du GATT ou de l’accord relatif aux mesures d’investissement liées au commerce.
+des différends institués par le traité donnent des interprétations des art. III et XI du
+GATT dans le cadre de différends opposant des parties au GATT ou un investisseur
+d’une partie au GATT et une autre partie au GATT. Elle considère que, pour ce qui
+est de l’application de l’art. 10, par. 11, entre un investisseur et une partie au GATT,
+la seule question susceptible d’être examinée dans le cadre de l’art. 26 est celle des
+sentences arbitrales dans le cas où un jury du GATT ou un organe de règlement des
+différends de l’OMC établit dans un premier temps qu’une mesure d’investissement
+liée au commerce qui est maintenue par une partie contractante est incompatible
+avec ses obligations au titre du GATT ou de l’accord relatif aux mesures d’investissement liées au commerce.
 
 76
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-3. En ce qui concerne l’article 7
-Les Communautés européennes et leurs Etats membres, ainsi que l’Autriche, la Norvège, la Suède et la Finlande, déclarent que les dispositions de l’article 7 sont soumises aux règles d’usage du droit international en matière de juridiction sur les câbles et pipelines sous-marins ou, en l’absence de telles règles, au droit international
-général.
-Ils déclarent également que l’article 7 n’est pas destiné à affecter l’interprétation du
+3. En ce qui concerne l’art. 7
+Les Communautés européennes et leurs Etats membres, ainsi que l’Autriche, la Norvège, la Suède et la Finlande, déclarent que les dispositions de l’art. 7 sont soumises
+aux règles d’usage du droit international en matière de juridiction sur les câbles et
+pipelines sous-marins ou, en l’absence de telles règles, au droit international général.
+Ils déclarent également que l’art. 7 n’est pas destiné à affecter l’interprétation du
 droit international existant en matière de juridiction sur les câbles et pipelines sousmarins et qu’il ne peut être considéré comme ayant un tel effet.
-4. En ce qui concerne l’article 10
+4. En ce qui concerne l’art. 10
 Le Canada et les Etats-Unis affirment tous deux qu’ils appliqueront les dispositions
-de l’article 10 en conformité avec les considérations suivantes:
+de l’art. 10 en conformité avec les considérations suivantes:
 Aux fins de l’appréciation du traitement qui doit être accordé aux investisseurs des
 autres parties contractantes et à leurs investissements, il sera nécessaire d’examiner
-les circonstances cas par cas. Une comparaison entre le traitement accordé aux investisseurs d’une partie contractante ou aux investissements des investisseurs d’une
-partie contractante et celui accordé aux investisseurs ou aux investissements d’une
-autre partie contractante n’est valable que si elle est faite entre investisseurs et investissements se trouvant dans des circonstances similaires. Pour déterminer si un
+les circonstances cas par cas. Une comparaison entre le traitement accordé aux
+investisseurs d’une partie contractante ou aux investissements des investisseurs
+d’une partie contractante et celui accordé aux investisseurs ou aux investissements
+d’une autre partie contractante n’est valable que si elle est faite entre investisseurs et
+investissements se trouvant dans des circonstances similaires. Pour déterminer si un
 traitement différentiel des investisseurs ou des investissements est compatible avec
-l’article 10, il y a lieu de prendre en considération deux facteurs fondamentaux.
+l’art. 10, il y a lieu de prendre en considération deux facteurs fondamentaux.
 Le premier facteur réside dans les objectifs de politique générale des parties contractantes dans différents domaines, dans la mesure où ils sont compatibles avec les
-principes de non-discrimination énoncés à l’article 10. Des objectifs légitimes peuvent justifier un traitement différentiel des investisseurs ou des investissements
-étrangers afin de refléter une différence de circonstances pertinentes entre ces investisseurs et ces investissements et leurs homologues nationaux. A titre d’exemple,
-l’objectif visant à assurer l’intégrité du système financier d’un pays peut justifier des
-mesures prudentielles raisonnables envers des investisseurs ou investissements
-étrangers, alors que de telles mesures ne sont pas nécessaires pour assurer la réalisation des mêmes objectifs lorsqu’il s’agit d’investisseurs ou d’investissements nationaux. Ces investisseurs étrangers ou leurs investissements ne se trouveraient ainsi
-pas dans des «circonstances similaires» à celles des investisseurs nationaux ou de
-leurs investissements. Par conséquent, même si une telle mesure revient à accorder
-un traitement différentiel, elle n’est pas contraire à l’article 10.
+principes de non-discrimination énoncés à l’art. 10. Des objectifs légitimes peuvent
+justifier un traitement différentiel des investisseurs ou des investissements étrangers
+afin de refléter une différence de circonstances pertinentes entre ces investisseurs et
+ces investissements et leurs homologues nationaux. A titre d’exemple, l’objectif
+visant à assurer l’intégrité du système financier d’un pays peut justifier des mesures
+prudentielles raisonnables envers des investisseurs ou investissements étrangers,
+alors que de telles mesures ne sont pas nécessaires pour assurer la réalisation des
+mêmes objectifs lorsqu’il s’agit d’investisseurs ou d’investissements nationaux. Ces
+investisseurs étrangers ou leurs investissements ne se trouveraient ainsi pas dans des
+«circonstances similaires» à celles des investisseurs nationaux ou de leurs investissements. Par conséquent, même si une telle mesure revient à accorder un traitement
+différentiel, elle n’est pas contraire à l’art. 10.
 Le deuxième facteur réside dans l’ampleur avec laquelle la mesure est motivée par le
 fait que l’investisseur ou l’investissement concerné est l’objet d’une propriété étrangère ou d’un contrôle étranger. Une mesure visant spécifiquement des investisseurs
 parce qu’ils sont étrangers, sans raison compensatoires suffisantes de politique générale, compatible avec le paragraphe précédent, serait contraire aux principes de
-l’article 10. L’investisseur ou l’investissement étranger se trouverait dans des «circonstances similaires» à celles des investisseurs nationaux et de leurs investissements, et la mesure serait contraire à l’article 10.
+l’art. 10. L’investisseur ou l’investissement étranger se trouverait dans des «circonstances similaires» à celles des investisseurs nationaux et de leurs investissements, et la mesure serait contraire à l’art. 10.
 
 77
 
@@ -3784,13 +3927,14 @@ l’article 10. L’investisseur ou l’investissement étranger se trouverait d
 
 Energie
 
-5. En ce qui concerne l’article 25
-Les Communautés européennes et leurs Etats membres rappellent que, conformément à l’article 58 du traité instituant la Communauté européenne:
+5. En ce qui concerne l’art. 25
+Les Communautés européennes et leurs Etats membres rappellent que, conformément à l’art. 58 du traité instituant la Communauté européenne:
 a)
 
 les sociétés ou entreprises constituées en conformité avec la législation d’un
 Etat membre et ayant siège social, leur administration centrale ou leur principal établissement à l’intérieur de la Communauté sont traitées, en ce qui
-concerne le droit d’établissement prévu par la troisième partie, titre III, chapitre 2, du traité instituant la Communauté européenne, de la même manière
+concerne le droit d’établissement prévu par la troisième partie, titre III,
+chap. 2, du traité instituant la Communauté européenne, de la même manière
 que les personnes physiques qui sont des ressortissants d’un Etat membre;
 les sociétés ou entreprises qui ont seulement leur siège social à l’intérieur de
 la Communauté doivent, à cette fin, présenter un lien effectif et continu avec
@@ -3798,20 +3942,23 @@ l’économie de l’un des Etats membres;
 
 b)
 
-par «société ou entreprises» on entend les sociétés ou entreprises de droit civil ou commercial, y compris les coopératives, et les autres personnes morales régies par le droit public ou privé, à l’exception de celles qui ne poursuivent pas de but lucratif.
+par «société ou entreprises» on entend les sociétés ou entreprises de droit
+civil ou commercial, y compris les coopératives, et les autres personnes
+morales régies par le droit public ou privé, à l’exception de celles qui ne
+poursuivent pas de but lucratif.
 
 Les Communautés européennes et leurs Etats membres rappellent en outre que: la
 législation communautaire prévoit la possibilité d’élargir le traitement décrit ci-dessus aux filiales et aux agences des sociétés ou entreprises qui ne sont pas établies
-dans l’un des Etats membres; et l’application de l’article 25 du traité sur la Charte de
+dans l’un des Etats membres; et l’application de l’art. 25 du traité sur la Charte de
 l’énergie n’admet que les dérogations nécessaires pour préserver le traitement préférentiel résultant du processus plus large d’intégration économique qui découle des
 traités instituant les Communautés européennes.
-6. En ce qui concerne l’article 40
+6. En ce qui concerne l’art. 40
 Le Danemark rappelle que la Charte européenne de l’énergie ne s’applique pas au
-Groenland ni aux îles Féroé tant qu’une notification à cet effet n’a pas été reçue de
-la part des gouvernements locaux du Groenland et des îles Féroé.
-A ce sujet, le Danemark affirme que l’article 40 du traité s’applique au Groenland et
+Groenland ni aux îles Féroé tant qu’une notification à cet effet n’a pas été reçue de la
+part des gouvernements locaux du Groenland et des îles Féroé.
+A ce sujet, le Danemark affirme que l’art. 40 du traité s’applique au Groenland et
 aux îles Féroé.
-7. En ce qui concerne l’annexe G paragraphe 4
+7. En ce qui concerne l’annexe G par. 4
 
 78
 
@@ -3819,39 +3966,38 @@ a)
 
 Les Communautés européennes et la Fédération de Russie déclarent que les
 échanges de matières nucléaires entre elles sont régis, jusqu’au moment où
-elles parviendront à un autre accord, par les dispositions de l’article 22 de
+elles parviendront à un autre accord, par les dispositions de l’art. 22 de
 l’accord sur le partenariat et la coopération établissant un partenariat entre
-les Communautés européennes et leurs Etats membres, d’une part, et la Fédération de Russie, d’autre part, signé à Corfou le 24 juin 1994, les échanges
-de lettres y annexés et la déclaration commune y afférente, et que les différends relatifs à ces échanges seront soumis aux procédures dudit accord.
+les Communautés européennes et leurs Etats membres, d’une part, et la
+Fédération de Russie, d’autre part, signé à Corfou le 24 juin 1994, les échanges de lettres y annexés et la déclaration commune y afférente, et que les différends relatifs à ces échanges seront soumis aux procédures dudit accord.
 
 b)
 
 Les Communautés européennes et l’Ukraine déclarent que, conformément à
-l’accord de partenariat et de coopération signé à Luxembourg le 14 juin
-1994 et l’accord intérimaire y relatif paraphé au même lieu et à la même
-date, les échanges de matières nucléaires entre elles seront exclusivement ré-
+l’accord de partenariat et de coopération signé à Luxembourg le 14 juin 1994
+et l’accord intérimaire y relatif paraphé au même lieu et à la même date, les
+échanges de matières nucléaires entre elles seront exclusivement régis par
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 
-gis par les dispositions d’un accord spécial à conclure entre la Communauté
-européenne de l’énergie atomique et l’Ukraine.
+les dispositions d’un accord spécial à conclure entre la Communauté européenne de l’énergie atomique et l’Ukraine.
 Jusqu’à l’entrée en vigueur de cet accord spécial, les dispositions de l’accord
 entre la Communauté économique européenne et la Communauté européenne de l’énergie atomique et l’Union des républiques socialistes soviétiques concernant le commerce et la coopération commerciale et économique,
 signé à Bruxelles le 18 décembre 1989, continueront à s’appliquer exclusivement aux échanges de matières nucléaires entre elles.
 c)
 
-Les Communautés européennes et le Kazakhstan déclarent que, conformément à l’accord de partenariat et de coopération paraphé à Bruxelles le 20
-mai 1994, les échanges de matières nucléaires entre eux seront exclusivement régis par les dispositions d’un accord spécial à conclure entre la Communauté européenne de l’énergie atomique et le Kazakhstan.
+Les Communautés européennes et le Kazakhstan déclarent que, conformément à l’accord de partenariat et de coopération paraphé à Bruxelles le
+20 mai 1994, les échanges de matières nucléaires entre eux seront exclusivement régis par les dispositions d’un accord spécial à conclure entre la Communauté européenne de l’énergie atomique et le Kazakhstan.
 Jusqu’à l’entrée en vigueur de cet accord spécial, les dispositions de l’accord
 entre la Communauté économique européenne et la Communauté européenne de l’énergie atomique et l’Union des républiques socialistes soviétiques concernant le commerce et la coopération commerciale et économique,
 signé à Bruxelles le 18 décembre 1989 continueront à s’appliquer exclusivement aux échanges de matières nucléaires entre eux.
 
 d)
 
-Les Communautés européennes et le Kirghistan déclarent que, conformément à l’accord de partenariat et de coopération paraphé à Bruxelles le 31
-mai 1994, les échanges de matières nucléaires entre eux seront exclusivement régis par les dispositions d’un accord spécial à conclure entre la Communauté européenne de l’énergie atomique et le Kirghistan.
+Les Communautés européennes et le Kirghistan déclarent que, conformément à l’accord de partenariat et de coopération paraphé à Bruxelles le
+31 mai 1994, les échanges de matières nucléaires entre eux seront exclusivement régis par les dispositions d’un accord spécial à conclure entre la Communauté européenne de l’énergie atomique et le Kirghistan.
 Jusqu’à l’entrée en vigueur de cet accord spécial, les dispositions de l’accord
 entre la Communauté économique européenne et la Communauté européenne de l’énergie atomique et l’Union des républiques socialistes soviétiques concernant le commerce et la coopération commerciale et économique,
 signé à Bruxelles le 18 décembre 1989 continueront à s’appliquer exclusivement aux échanges de matières nucléaires entre eux.
@@ -3870,7 +4016,6 @@ f)
 Les Communautés européennes et l’Ouzbékistan déclarent que les échanges
 de matières nucléaires entre eux seront exclusivement régis par les dispositions d’un accord spécial à conclure entre la Communauté européenne de
 l’énergie atomique et l’Ouzbékistan.
-
 79
 
 0.730.0
@@ -3902,15 +4047,13 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 0.730.0
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
-Champ d’application du traité le 30 avril 2002
+Champ d’application le 18 septembre 200611
 Etats parties
 
 Ratification
 Adhésion (A)
-
-Entrée en vigueur
 
 Albanie
 Allemagne
@@ -3921,6 +4064,8 @@ Belgique
 Bosnie et Herzégovine
 Bulgarie
 Chypre
+Communautés européennes
+(CEE/UE/CEE)
 Croatie
 Danemark
 Espagne
@@ -3932,6 +4077,7 @@ Grèce
 Hongrie
 Irlande
 Italie*
+Japon
 Kazakhstan
 Kirghizistan
 Lettonie
@@ -3946,13 +4092,8 @@ Ouzbékistan
 Pays-Bas
 Pologne*
 Portugal
+République tchèque
 Roumanie
-Royaume-Uni
-Jersey
-Ile de Man
-Slovaquie
-Slovénie
-Suède
 
 12 février
 16 décembre
@@ -3963,6 +4104,41 @@ Suède
 17 mai
 15 novembre
 16 janvier
+16 décembre
+
+1998
+1997
+1998
+1997
+1997
+1998
+2001
+1996
+1998
+1997
+
+13 mai
+16 avril
+19 avril
+16 avril
+16 avril
+6 août
+16 août
+16 avril
+16 avril
+16 avril
+
+1998
+1998
+1998
+1998
+1998
+1998
+2001
+1998
+1998
+1998
+
 9 décembre
 16 décembre
 16 décembre
@@ -3974,6 +4150,7 @@ Suède
 8 avril
 15 avril
 16 décembre
+23 juillet
 6 août
 7 juillet
 15 janvier
@@ -3988,18 +4165,9 @@ Suède
 16 décembre
 24 avril
 16 décembre
+17 juin
 12 août
-16 décembre
 
-1998
-1997
-1998
-1997
-1997
-1998
-2001
-1996
-1998
 1997
 1997
 1997
@@ -4011,6 +4179,7 @@ Suède
 1998
 1999
 1997
+2002
 1996
 1997
 1996
@@ -4025,18 +4194,9 @@ Suède
 1997
 2001
 1997
-1997
+1996
 1997
 
-13 mai
-16 avril
-19 avril
-16 avril
-16 avril
-6 août
-16 août
-16 avril
-16 avril
 16 avril
 16 avril
 16 avril
@@ -4048,6 +4208,7 @@ Suède
 7 juillet
 14 juillet
 16 avril
+21 octobre
 16 avril
 16 avril
 16 avril
@@ -4070,21 +4231,13 @@ Suède
 1998
 1998
 1998
-1998
-2001
-1998
-1998
-1998
-1998
-1998
-1998
-1998
 1999
 1998
 1998
 1998
 1999
 1998
+2002
 1998
 1998
 1998
@@ -4102,25 +4255,12 @@ Suède
 1998
 1998
 
-16 décembre
-16 octobre
-10 septembre
-16 décembre
+11
 
-1997
-1995
-1997
-1997
+Entrée en vigueur
 
-16 avril
-16 avril
-16 avril
-16 avril
-
-1998
-1998
-1998
-1998
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 81
 
@@ -4133,54 +4273,77 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Jersey
+Ile de Man
+Slovaquie
+Slovénie
+Suède
 Suisse
 Tadjikistan
-République tchèque
 Turkménistan
 Turquie
 Ukraine
-Communautés européennes
 
+16 décembre
+
+1997
+
+16 avril
+
+1998
+
+16 décembre
+16 octobre
+10 septembre
+16 décembre
 19 septembre
 25 juin
-17 juin
 17 juillet
 5 avril
 29 octobre
-16 décembre
 
-Entrée en vigueur
-
-1996
+1997
+1995
+1997
 1997
 1996
+1997
 1997
 2001
 1998
-1997
 
+16 avril
+16 avril
+16 avril
 16 avril
 16 avril
 16 avril
 16 avril
 4 juillet
 27 janvier
-16 avril
 
+1998
+1998
+1998
 1998
 1998
 1998
 1998
 2001
 1999
-1998
 
-* Déclarations, voir ci-après.
+*
+
+Entrée en vigueur
+
+Déclarations, voir ci-après.
 
 Déclarations
 Italie
-L’Italie, au sens de l’article 26, paragraphe 3, lettre b), chiffre ii), déclare qu’elle ne
-consentira pas à ce que les différends surgis entre un investisseur et une Partie contractante soient soumis à un arbitrage ou à la conciliation internationale, lorsque ledit investisseur a:
+L’Italie, au sens de l’art. 26, par. 3, let. b), ch. ii), déclare qu’elle ne consentira pas à
+ce que les différends surgis entre un investisseur et une Partie contractante soient
+soumis à un arbitrage ou à la conciliation internationale, lorsque ledit investisseur a:
 a)
 
 déjà saisi du différend les Cours ou les tribunaux administratifs italiens; ou
@@ -4193,8 +4356,9 @@ A ce propos, il y a lieu de distinguer deux hypothèses:
 1)
 
 si le jugement relatif au différend est encore pendant devant un tribunal ou
-un organe de conciliation internes, l’investisseur pourra se dessaisir, au
-cours du procès ou en dehors de celui-ci, de l’action judiciaire ou de la procédure d’arbitrage, en recourant à d’autres formes de conciliation;
+un organe de conciliation internes, l’investisseur pourra se dessaisir, au cours
+du procès ou en dehors de celui-ci, de l’action judiciaire ou de la procédure
+d’arbitrage, en recourant à d’autres formes de conciliation;
 
 2)
 
@@ -4210,7 +4374,7 @@ d’activer les moyens normaux d’opposition.
 
 82
 
-Charte de l’énergie - Traité
+Charte de l’énergie – Traité
 
 0.730.0
 

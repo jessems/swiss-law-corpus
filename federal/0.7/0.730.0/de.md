@@ -4,24 +4,23 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Vertrag vom 17. Dezember 1994 über die Energiecharta (mit Anlagen, Beschlüssen und Schlussakte)"
 lang: "de"
-version: "2002-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20020430/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20020430-de-pdf-a.pdf"
+version: "2006-09-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20060918/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20060918-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Originaltext
 
-Vertrag
-über die Energiecharta
-
 0.730.0
 
+Vertrag
+über die Energiecharta
 Abgeschlossen in Lissabon am 17. Dezember 1994
 Von der Bundesversammlung genehmigt am 14. Dezember 19951
 Schweizerische Ratifikationsurkunde hinterlegt am 19. September 1996
 In Kraft getreten für die Schweiz am 16. April 1998
 
-(Stand am 3. Dezember 2002)
+(Stand am 21. November 2006)
 
 Präambel
 Die Vertragsparteien dieses Vertrags,
@@ -37,16 +36,14 @@ die Energiecharta und Protokolle aushandeln, und in dem Wunsch, die in der Chart
 enthaltenen Verpflichtungen auf eine sichere und bindende völkerrechtliche Grundlage zu stellen;
 ferner in dem Wunsch, einen festen Rahmen zu schaffen, der für die Verwirklichung
 der in der Europäischen Energiecharta verkündeten Grundsätze erforderlich ist;
-von dem Wunsch geleitet, den Grundgedanken der Europäischen Energiecharta-Initiative zu verwirklichen, der darin besteht, das Wirtschaftswachstum durch Massnahmen zur Liberalisierung der Investitionen und des Handels mit Primärenergieträgern und Energieerzeugnissen zu fördern;
+von dem Wunsch geleitet, den Grundgedanken der Europäischen EnergiechartaInitiative zu verwirklichen, der darin besteht, das Wirtschaftswachstum durch Massnahmen zur Liberalisierung der Investitionen und des Handels mit Primärenergieträgern und Energieerzeugnissen zu fördern;
 in Bekräftigung dessen, dass die Vertragsparteien einer wirksamen Anwendung der
 vollen Inländerbehandlung und der Meistbegünstigungsbehandlung grösste Bedeutung beimessen und dass diese Verpflichtungen auf die Vornahme von Investitionen
 entsprechend einem Zusatzvertrag angewandt werden;
 im Hinblick auf das Ziel einer schrittweisen Liberalisierung des Welthandels und auf
 den Grundsatz, Diskriminierungen im Welthandel zu vermeiden, der im Allgemeinen Zoll- und Handelsabkommen und seinen dazugehörigen Rechtsinstrumenten
 niedergelegt und in diesem Vertrag im übrigen vorgesehen ist;
-entschlossen, technische, verwaltungsrechtliche und sonstige Hemmnisse im Handel
-mit Primärenergieträgern und Energieerzeugnissen und damit zusammenhängenden
-Ausrüstungen, Technologien und Dienstleistungen schrittweise zu beseitigen;
+
 AS 1998 2734
 1
 AS 1998 2733
@@ -57,6 +54,9 @@ AS 1998 2733
 
 Energie
 
+entschlossen, technische, verwaltungsrechtliche und sonstige Hemmnisse im Handel
+mit Primärenergieträgern und Energieerzeugnissen und damit zusammenhängenden
+Ausrüstungen, Technologien und Dienstleistungen schrittweise zu beseitigen;
 in der Erwartung, dass die Vertragsparteien, die derzeit noch nicht Vertragsparteien
 des Allgemeinen Zoll- und Handelsabkommens sind, schliesslich dessen Vertragsparteien werden, und in dem Bestreben, vorläufige Handelsvereinbarungen zu treffen, welche diese Vertragsparteien unterstützen und ihrer Vorbereitung auf eine solche Vertragszugehörigkeit nicht im Wege stehen;
 eingedenk der Rechte und Pflichten derjenigen Vertragsparteien, die auch Vertragsparteien des Allgemeinen Zoll- und Handelsabkommens und seiner dazugehörigen
@@ -68,7 +68,7 @@ in Anerkennung der Notwendigkeit einer höchst effizienten Aufsuchung, Produktio
 eingedenk des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen3, des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung4 und seiner Protokolle sowie anderer internationaler Umweltübereinkünfte
 mit energiebezogenen Aspekten und
 in der Erkenntnis, dass Massnahmen zum Schutz der Umwelt, einschliesslich der
-Stillegung energietechnischer Anlagen und der Abfallentsorgung, sowie international vereinbarte Ziele und Kriterien für diesen Zweck immer grössere Dringlichkeit
+Stilllegung energietechnischer Anlagen und der Abfallentsorgung, sowie international vereinbarte Ziele und Kriterien für diesen Zweck immer grössere Dringlichkeit
 erlangen –
 sind wie folgt übereingekommen:
 
@@ -79,6 +79,7 @@ Art. 1
 Begriffsbestimmungen
 
 Im Sinne dieses Vertrags
+1.
 
 2
 3
@@ -86,16 +87,9 @@ Im Sinne dieses Vertrags
 
 2
 
-1.
-
 bedeutet «Charta» die im Abschlussdokument der Haager Konferenz über
 die Europäische Energiecharta angenommene Europäische Energiecharta,
 das am 17. Dezember 1991 in Den Haag unterzeichnet wurde; die Unterzeichnung des Abschlussdokuments gilt als Unterzeichnung der Charta;
-
-2.
-
-bedeutet «Vertragspartei» einen Staat oder eine Organisation der regionalen
-Wirtschaftsintegration, die zugestimmt haben, durch diesen Vertrag gebunden zu sein und für die der Vertrag in Kraft ist;
 
 SR 0.515.03
 SR 0.814.01
@@ -104,6 +98,11 @@ SR 0.814.32
 Energiecharta – Vertrag
 
 0.730.0
+
+2.
+
+bedeutet «Vertragspartei» einen Staat oder eine Organisation der regionalen
+Wirtschaftsintegration, die zugestimmt haben, durch diesen Vertrag gebunden zu sein und für die der Vertrag in Kraft ist;
 
 3.
 
@@ -134,7 +133,8 @@ unbewegliche Sachen sowie Eigentumsrechte jeder Art wie Pachtverträge, Hypothek
 b) eine Gesellschaft oder ein gewerbliches Unternehmen oder Anteilsrechte, Aktien oder sonstige Formen der Kapitalbeteiligung an einer
 Gesellschaft oder einem gewerblichen Unternehmen, Schuldverschreibungen und sonstige Verbindlichkeiten einer Gesellschaft oder eines
 gewerblichen Unternehmens;
-c) Geldforderungen und Ansprüche auf vertraglich begründete Leistungen, die einen wirtschaftlichen Wert haben und mit einer Investition zusammenhängen;
+c) Geldforderungen und Ansprüche auf vertraglich begründete Leistungen,
+die einen wirtschaftlichen Wert haben und mit einer Investition zusammenhängen;
 d) geistiges Eigentum;
 e) Erträge;
 f) jedes kraft Gesetzes oder Vertrags verliehene Recht oder jede kraft Gesetzes erteilte Lizenz und Genehmigung zur Ausübung von Wirtschaftstätigkeiten im Energiebereich.
@@ -144,42 +144,50 @@ Investitionen ein, die bis zu dem Tag, an oder nach dem späteren der Tage
 vorgenommen sind oder werden, an denen der Vertrag für die Vertragspartei
 des Investors, der die Investition vornimmt, oder für die Vertragspartei, in
 deren Gebiet die Investition vorgenommen wird, in Kraft tritt (im folgenden
-als «Tag des Inkrafttretens» bezeichnet); der Vertrag gilt jedoch nur für Angelegenheiten, die sich auf solche Investitionen nach dem Tag des Inkrafttretens auswirken.
-
-3
+als «Tag des Inkrafttretens» bezeichnet); der Vertrag gilt jedoch nur für An3
 
 0.730.0
 
 Energie
 
+gelegenheiten, die sich auf solche Investitionen nach dem Tag des Inkrafttretens auswirken.
 «Investition» bezieht sich auf jede Investition im Zusammenhang mit einer
 Wirtschaftstätigkeit im Energiebereich und auf Investitionen oder Klassen
 von Investitionen, die von einer Vertragspartei in ihrem Gebiet als «ChartaEffizienzvorhaben» bezeichnet und als solche dem Sekretariat notifiziert
 werden;
-7. bedeutet «Investor»
-a) in bezug auf eine Vertragspartei
+7.
+
+bedeutet «Investor»
+a) in Bezug auf eine Vertragspartei
 i) eine natürliche Person, welche die Staatsangehörigkeit oder Staatsbürgerschaft nach den Rechtsvorschriften dieser Vertragspartei besitzt oder dort ihren ständigen Aufenthalt hat;
-ii) eine Gesellschaft oder eine andere Organisation, die in Übereinstimmung mit den in dieser Vertragspartei geltenden Rechtsvoschriften gegründet ist;
-b) in bezug auf einen «dritten Staat» eine natürliche Person, eine Gesellschaft oder eine andere Organisation, welche die unter Buchstabe a für
+ii) eine Gesellschaft oder eine andere Organisation, die in Übereinstimmung mit den in dieser Vertragspartei geltenden Rechtsvorschriften gegründet ist;
+b) in Bezug auf einen «dritten Staat» eine natürliche Person, eine Gesellschaft oder eine andere Organisation, welche die unter Buchstabe a für
 eine Vertragspartei angegebenen Voraussetzungen sinngemäss erfüllt;
-8. bedeutet «Investitionen vornehmen» oder «Vornahme von Investitionen» das
-Tätigen neuer Investitionen, den vollständigen oder teilweisen Erwerb vorhandener Investitionen oder die Verlagerung in andere Bereiche der Investitionstätigkeit;
-9. bedeutet «Erträge» die aus einer Investition herrührenden oder mit ihr zusammenhängenden Beträge, unabhängig von der Form, in der sie gezahlt
+
+8.
+
+bedeutet «Investitionen vornehmen» oder «Vornahme von Investitionen»
+das Tätigen neuer Investitionen, den vollständigen oder teilweisen Erwerb
+vorhandener Investitionen oder die Verlagerung in andere Bereiche der Investitionstätigkeit;
+
+9.
+
+bedeutet «Erträge» die aus einer Investition herrührenden oder mit ihr zusammenhängenden Beträge, unabhängig von der Form, in der sie gezahlt
 werden, einschliesslich Gewinne, Dividenden, Zinsen, Kapitalzuwächse, Lizenzentgelte, Entgelt für die Betriebsleitung, technische Hilfe oder sonstige
 Entgelte und Sachleistungen;
-10. bedeutet «Gebiet» in bezug auf einen Staat, der Vertragspartei ist,
+
+10. bedeutet «Gebiet» in Bezug auf einen Staat, der Vertragspartei ist,
 a) das Hoheitsgebiet unter seiner Souveränität, wobei davon ausgegangen
 wird, dass das Hoheitsgebiet das Land, die inneren Gewässer und das
 Küstenmeer umfasst, und
 b) vorbehaltlich des internationalen Seerechts und im Einklang mit diesem
 das Meer, den Meeresboden und seinen Untergrund, über welche die
 Vertragspartei souveräne Rechte und Hoheitsbefugnisse ausübt.
-In bezug auf eine Organisation der regionalen Wirtschaftsintegration, die
+In Bezug auf eine Organisation der regionalen Wirtschaftsintegration, die
 Vertragspartei ist, bedeutet «Gebiet» die einzelnen Gebiete der Mitgliedstaaten dieser Organisation entsprechend den in dem Übereinkommen zur
 Gründung der Organisation enthaltenen Bestimmungen;
 11 a)
 b)
-
 5
 
 4
@@ -188,7 +196,6 @@ bedeutet «GATT» entweder «GATT 1947» oder «GATT 1994» oder
 beide, sofern beide anwendbar sind;
 «GATT 1947» bedeutet das Allgemeine Zoll- und Handelsabkommen
 vom 30. Oktober 19475, das der Schlussakte beigefügt war, die auf der
-Zweiten Tagung des Vorbereitenden Ausschusses der Konferenz der
 
 SR 0.632.21
 
@@ -200,6 +207,7 @@ d)
 
 0.730.0
 
+Zweiten Tagung des Vorbereitenden Ausschusses der Konferenz der
 Vereinten Nationen für Handel und Beschäftigung angenommen wurde,
 in seiner später berichtigten, ergänzten oder geänderten Fassung;
 «GATT 1994» bedeutet das Allgemeine Zoll- und Handelsübereinkommen, das in Anlage 1 A des Übereinkommens zur Errichtung der
@@ -214,29 +222,23 @@ und Vereinbarungen in ihren später berichtigten, geänderten oder
 ergänzten Fassungen;
 
 12. schliesst «geistiges Eigentum» Urheberrechte und verwandte Rechte, Marken, geographische Angaben, gewerbliche Muster, Patente, Layout-Designs
-integrierter Schaltkreise und den Schutz nicht offengelegter Informationen
+integrierter Schaltkreise und den Schutz nicht offen gelegter Informationen
 ein;
 13. a)
 
 b)
 
-bedeutet «Energiechartaprotokoll» oder «Protokoll» einen Vertrag, dessen Aushandlung die Chartakonferenz genehmigt und dessen Wortlaut
-sie angenommen hat und den zwei oder mehr Vertragsparteien geschlossen haben, um die Bestimmungen dieses Vertrags in bezug auf
+bedeutet «Energiechartaprotokoll» oder «Protokoll» einen Vertrag,
+dessen Aushandlung die Chartakonferenz genehmigt und dessen Wortlaut sie angenommen hat und den zwei oder mehr Vertragsparteien geschlossen haben, um die Bestimmungen dieses Vertrags in Bezug auf
 jeden Tätigkeitsbereich oder jede Tätigkeitsart, die unter diesen Vertrag
-fallen, oder die unter Titel III der Charta genannten Bereiche der
-Zusammenarbeit zu vervollständigen, zu ergänzen, auszudehnen oder
-zu erweitern;
+fallen, oder die unter Titel III der Charta genannten Bereiche der Zusammenarbeit zu vervollständigen, zu ergänzen, auszudehnen oder zu
+erweitern;
 bedeutet «Energiechartaerklärung» oder «Erklärung» ein nicht bindendes Rechtsinstrument, dessen Aushandlung die Chartakonferenz genehmigt und dessen Wortlaut sie gebilligt hat und das von zwei oder
 mehr Vertragsparteien zur Ergänzung oder Vervollständigung dieses
 Vertrags geschlossen wurde;
 
 14. bedeutet «frei konvertierbare Währung» eine Währung, die in erheblichem
 Umfang an den internationalen Devisenmärkten gehandelt und in erheblichem Umfang bei internationalen Transaktionen verwendet wird.
-Art. 2
-
-Zweck des Vertrags
-
-Dieser Vertrag schafft den rechtlichen Rahmen für die Förderung langfristiger Zusammenarbeit im Energiebereich auf der Grundlage der gegenseitigen Ergänzung
 
 6
 
@@ -248,6 +250,12 @@ SR 0.632.20
 
 Energie
 
+Art. 2
+
+Zweck des Vertrags
+
+Dieser Vertrag schafft den rechtlichen Rahmen für die Förderung langfristiger
+Zusammenarbeit im Energiebereich auf der Grundlage der gegenseitigen Ergänzung
 und des gegenseitigen Nutzens im Einklang mit den Zielen und Grundsätzen der
 Charta.
 
@@ -296,20 +304,21 @@ einheimischer Waren, die es ausführt, richtet oder die
 
 c)
 
-die Einfuhr von Waren durch ein Unternehmen, die bei dessen einheimischer Produktion verwendet werden oder diese Produktion betreffen, sei es
-generell oder auf einen Umfang beschränkt, der sich nach der Menge oder
-dem Wert der von dem Unternehmen ausgeführten einheimischen Produktion richtet;
-
-d)
-
-die Einfuhr von Waren durch ein Unternehmen, die bei dessen einheimischer Produktion verwendet werden oder diese Produktion betreffen, durch
+die Einfuhr von Waren durch ein Unternehmen, die bei dessen einheimischer
+Produktion verwendet werden oder diese Produktion betreffen, sei es generell oder auf einen Umfang beschränkt, der sich nach der Menge oder dem
+Wert der von dem Unternehmen ausgeführten einheimischen Produktion
+richtet;
 
 Energiecharta – Vertrag
 
 0.730.0
 
-Beschränkung des Zugangs zu Devisen auf einen Betrag beschränkt, der sich
+d)
+
+die Einfuhr von Waren durch ein Unternehmen, die bei dessen einheimischer
+Produktion verwendet werden oder diese Produktion betreffen, durch Beschränkung des Zugangs zu Devisen auf einen Betrag beschränkt, der sich
 nach den dem Unternehmen anzurechnenden Devisenzuflüssen richtet, oder
+
 e)
 
 die Ausfuhr oder den Verkauf zur Ausfuhr von Waren durch ein Unternehmen beschränkt, wobei bestimmte Waren, eine Warenmenge oder ein Warenwert oder ein Anteil an der Menge oder dem Wert seiner einheimischen
@@ -329,22 +338,28 @@ Wettbewerb
 und im Rahmen verfügbarer Mittel technische Hilfe bei der Entwicklung und Umsetzung von Wettbewerbsregeln zu leisten.
 (4) Die Vertragsparteien können bei der Durchsetzung ihrer Wettbewerbsregeln
 durch Konsultationen und Informationsaustausch zusammenarbeiten.
-(5) Ist eine Vertragspartei der Auffassung, dass ein bestimmtes wettbewerbswidriges
-Verhalten im Gebiet einer anderen Vertragspartei sich auf wichtige Interessen nachteilig auswirkt, die für die Zwecke dieses Artikels von Bedeutung sind, so kann die
-Vertragspartei dies der anderen Vertragspartei mitteilen und diese darum ersuchen,
-dass ihre Wettbewerbsbehörden geeignete Durchsetzungsmassnahmen ergreifen. Die
-notifizierende Vertragspartei macht in ihrer Notifikation ausreichende Angaben,
-damit die andere Vertragspartei das in der Notifikation angesprochene wettbewerbswidrige Verhalten feststellen kann; die notifizierende Vertragspartei bietet
-weitere Informationen und ihre Zusammenarbeit an, soweit sie dazu in der Lage ist.
-Die Vertragspartei, welche die Notifikation erhalten hat, beziehungsweise ihre zuständigen Wettbewerbsbehörden können die Wettbewerbsbehörden der notifizierenden Vertragspartei konsultieren und prüfen umfassend das Ersuchen der notifizierenden Vertragspartei, wenn sie darüber entscheiden, ob sie Durchsetzungsmassnahmen gegen das in der Notifikation behauptete wettbewerbswidrige Verhalten
-einleiten. Die Vertragspartei, welche die Notifikation erhalten hat, teilt der notifizie7
+(5) Ist eine Vertragspartei der Auffassung, dass ein bestimmtes wettbewerbswidriges Verhalten im Gebiet einer anderen Vertragspartei sich auf wichtige Interessen
+nachteilig auswirkt, die für die Zwecke dieses Artikels von Bedeutung sind, so kann
+die Vertragspartei dies der anderen Vertragspartei mitteilen und diese darum ersuchen, dass ihre Wettbewerbsbehörden geeignete Durchsetzungsmassnahmen ergreifen. Die notifizierende Vertragspartei macht in ihrer Notifikation ausreichende
+Angaben, damit die andere Vertragspartei das in der Notifikation angesprochene
+wettbewerbswidrige Verhalten feststellen kann; die notifizierende Vertragspartei
+bietet weitere Informationen und ihre Zusammenarbeit an, soweit sie dazu in der
+Lage ist. Die Vertragspartei, welche die Notifikation erhalten hat, beziehungsweise
+ihre zuständigen Wettbewerbsbehörden können die Wettbewerbsbehörden der
+notifizierenden Vertragspartei konsultieren und prüfen umfassend das Ersuchen der
+notifizierenden Vertragspartei, wenn sie darüber entscheiden, ob sie Durchset7
 
 0.730.0
 
 Energie
 
-renden Vertragspartei ihre Entscheidung beziehungsweise die Entscheidung ihrer
-zuständigen Wettbewerbsbehörden mit; sie kann, falls sie es wünscht, der notifizierenden Vertragspartei die Gründe für ihre Entscheidung angeben. Werden Durchsetzungsmassnahmen eingeleitet, so teilt die Vertragspartei, welche die Notifikation erhalten hat, der notifizierenden Vertragspartei das Ergebnis und, soweit möglich, wesentliche zwischenzeitliche Entwicklungen mit.
+zungsmassnahmen gegen das in der Notifikation behauptete wettbewerbswidrige
+Verhalten einleiten. Die Vertragspartei, welche die Notifikation erhalten hat, teilt der
+notifizierenden Vertragspartei ihre Entscheidung beziehungsweise die Entscheidung
+ihrer zuständigen Wettbewerbsbehörden mit; sie kann, falls sie es wünscht, der
+notifizierenden Vertragspartei die Gründe für ihre Entscheidung angeben. Werden
+Durchsetzungsmassnahmen eingeleitet, so teilt die Vertragspartei, welche die Notifikation erhalten hat, der notifizierenden Vertragspartei das Ergebnis und, soweit
+möglich, wesentliche zwischenzeitliche Entwicklungen mit.
 (6) Dieser Artikel verlangt von einer Vertragspartei nicht die Erteilung von Informationen, die ihren Gesetzen über die Preisgabe von Informationen, die Vertraulichkeit oder das Geschäftsgeheimnis entgegenstehen.
 (7) Die Verfahren nach Absatz 5 und Artikel 27 Absatz 1 sind im Rahmen dieses
 Vertrags das einzige Mittel zur Beilegung von Streitigkeiten, die bei der Durchführung oder Auslegung dieses Artikels entstehen können.
@@ -383,8 +398,6 @@ Nutzung von Energiebeförderungseinrichtungen Primärenergieträger und Energiee
 Gebiet liegt, sofern eine geltende internationale Übereinkunft nichts anderes bestimmt.
 (4) Kann der Transit von Primärenergieträgern und Energieerzeugnissen nicht zu
 marktüblichen Bedingungen mit Hilfe von Energiebeförderungseinrichtungen erreicht werden, so legen die Vertragsparteien der Schaffung neuer Kapazitäten keine
-Hindernisse in den Weg, sofern anwendbare Rechtsvorschriften, die mit Absatz 1
-vereinbar sind, nichts anderes bestimmen.
 
 8
 
@@ -392,6 +405,8 @@ Energiecharta – Vertrag
 
 0.730.0
 
+Hindernisse in den Weg, sofern anwendbare Rechtsvorschriften, die mit Absatz 1
+vereinbar sind, nichts anderes bestimmen.
 (5) Eine Vertragspartei, durch deren Gebiet Primärenergieträger und Energieerzeugnisse im Transit geleitet werden können, ist nicht verpflichtet,
 a)
 
@@ -400,8 +415,10 @@ den Bau oder die Änderung von Energiebeförderungseinrichtungen zu gestatten od
 b)
 
 einen neuen oder zusätzlichen Transit durch bestehende Energiebeförderungseinrichtungen zu gestatten,
-wenn sie den anderen beteiligten Vertragsparteien nachweist, dass dies die Sicherheit oder Effizienz ihrer Energienetze einschliesslich der Versorgungssicherheit gefährden würde.
-Vorbehaltlich der Absätze 6 und 7 sichern die Vertragsparteien den seit langem bestehenden Fluss von Primärenergieträgern und Energieerzeugnissen zu, von und
+wenn sie den anderen beteiligten Vertragsparteien nachweist, dass dies die Sicherheit oder Effizienz ihrer Energienetze einschliesslich der Versorgungssicherheit
+gefährden würde.
+Vorbehaltlich der Absätze 6 und 7 sichern die Vertragsparteien den seit langem
+bestehenden Fluss von Primärenergieträgern und Energieerzeugnissen zu, von und
 zwischen den Gebieten anderer Vertragsparteien.
 (6) Eine Vertragspartei, durch deren Gebiet der Transit von Primärenergieträgern
 und Energieerzeugnissen verläuft, darf im Fall einer Streitigkeit über eine Frage im
@@ -433,16 +450,15 @@ c)
 
 Der Schlichter bemüht sich um die Zustimmung der Streitparteien zu einer
 Streitbeilegung oder zu einem Verfahren, durch das die Streitbeilegung herbeigeführt wird. Ist es dem Schlichter innerhalb von 90 Tagen nach seiner
-Bestellung nicht gelungen, eine solche Zustimmung herbeizuführen, so
-empfiehlt er eine Beilegung der Streitigkeit oder ein Verfahren zur Beilegung der Streitigkeit und entscheidet über einstweilige Tarife und sonstige
-9
+Bestellung nicht gelungen, eine solche Zustimmung herbeizuführen, so emp9
 
 0.730.0
 
 Energie
 
-Bedingungen für den Transit, die von einem von ihm zu bestimmenden
-Zeitpunkt an einzuhalten sind, bis die Streitigkeit beigelegt ist.
+fiehlt er eine Beilegung der Streitigkeit oder ein Verfahren zur Beilegung der
+Streitigkeit und entscheidet über einstweilige Tarife und sonstige Bedingungen für den Transit, die von einem von ihm zu bestimmenden Zeitpunkt an
+einzuhalten sind, bis die Streitigkeit beigelegt ist.
 d)
 
 Die Vertragsparteien verpflichten sich zur Einhaltung und sorgen für die
@@ -453,8 +469,8 @@ bis zur Beilegung der Streitigkeit, falls dieser Zeitpunkt früher ist.
 e)
 
 Ungeachtet des Buchstabens b kann sich der Generalsekretär entschliessen,
-keinen Schlichter zu bestellen, wenn er der Auffassung ist, dass die Streitigkeit einen Transit betrifft, der bereits Gegenstand des unter den Buchstaben a bis d vorgesehenen Streitbeilegungsverfahrens ist oder war, das nicht
-zu einer Beilegung der Streitigkeit geführt hat.
+keinen Schlichter zu bestellen, wenn er der Auffassung ist, dass die Streitigkeit einen Transit betrifft, der bereits Gegenstand des unter den Buchstaben a
+bis d vorgesehenen Streitbeilegungsverfahrens ist oder war, das nicht zu einer Beilegung der Streitigkeit geführt hat.
 
 f)
 
@@ -465,7 +481,7 @@ des Vergleichsverfahrens und die Vergütung der Schlichter.
 Rohrleitungen bleiben durch diesen Artikel unberührt.
 (9) Dieser Artikel ist nicht so auszulegen, als verpflichte er eine Vertragspartei, die
 nicht über eine bestimmte Art von Energiebeförderungseinrichtungen für den Transit
-verfügt, aufgrund dieses Artikels Massnahmen in bezug auf diese Art der Einrichtung zu treffen. Diese Vertragspartei ist jedoch verpflichtet, Absatz 4 einzuhalten.
+verfügt, aufgrund dieses Artikels Massnahmen in Bezug auf diese Art der Einrichtung zu treffen. Diese Vertragspartei ist jedoch verpflichtet, Absatz 4 einzuhalten.
 (10) Im Sinne dieses Artikels
 a)
 
@@ -473,7 +489,9 @@ a)
 
 bedeutet «Transit»
 i) die Beförderung durch das Gebiet einer Vertragspartei oder zu oder aus
-Hafenanlagen in ihrem Gebiet zum Be- und Entladen von Primärenergieträgern und Energieerzeugnissen, die ihren Ursprung im Gebiet eines anderen Staates und ihre Bestimmung im Gebiet eines dritten Staates haben, solange entweder der andere Staat oder der dritte Staat Vertragspartei ist,
+Hafenanlagen in ihrem Gebiet zum Be- und Entladen von Primärenergieträgern und Energieerzeugnissen, die ihren Ursprung im Gebiet eines
+anderen Staates und ihre Bestimmung im Gebiet eines dritten Staates
+haben, solange entweder der andere Staat oder der dritte Staat Vertragspartei ist,
 ii) die Beförderung durch das Gebiet einer Vertragspartei von Primärenergieträgern und Energieerzeugnissen, die ihren Ursprung im Gebiet einer
 anderen Vertragspartei und ihre Bestimmung im Gebiet dieser anderen
 Vertragspartei haben, sofern die beiden beteiligten Vertragsparteien
@@ -491,8 +509,7 @@ Art. 8
 0.730.0
 
 bestehen «Energiebeförderungseinrichtungen» aus Gas-Hochdruckrohrleitungen, Hochspannungsnetzen und -leitungen, Rohölfernleitungen,
-Schlammkohle-Rohrleitungen, Rohrleitungen für Mineralölprodukte und
-anderen ortsfesten Einrichtungen speziell für den Umgang mit Primärenergieträgern und Energieerzeugnissen.
+Schlammkohle-Rohrleitungen, Rohrleitungen für Mineralölprodukte und anderen ortsfesten Einrichtungen speziell für den Umgang mit Primärenergieträgern und Energieerzeugnissen.
 Weitergabe von Technologie
 
 (1) Die Vertragsparteien kommen überein, den Zugang zu Energietechnologie und
@@ -516,7 +533,7 @@ nicht weniger günstig ist als diejenige, die sie unter vergleichbaren Umstände
 eigenen Gesellschaften und Staatsangehörigen oder Gesellschaften und Staatsangehörigen einer anderen Vertragspartei oder eines dritten Staates einräumt, je nachdem, welche die günstigste ist.
 (2) Eine Vertragspartei kann Programme für den Zugang zu öffentlichen Darlehen,
 Zuschüssen, Garantien oder Versicherungen zur Erleichterung des Aussenhandels
-oder der Auslandsinvestitionen verabschieden und beibehalten. Sie stellt diese Einrichtungen im Einklang mit den Zielen, Beschränkungen und Kriterien dieser Programme (einschliesslich Ziele, Beschränkungen oder Kriterien in bezug auf den Ort
+oder der Auslandsinvestitionen verabschieden und beibehalten. Sie stellt diese Einrichtungen im Einklang mit den Zielen, Beschränkungen und Kriterien dieser Programme (einschliesslich Ziele, Beschränkungen oder Kriterien in Bezug auf den Ort
 der Geschäftstätigkeit eines Antragstellers für die Inanspruchnahme einer solchen
 Einrichtung oder den Ort der Lieferung von Waren oder Dienstleistungen, die mit
 Hilfe einer solchen Einrichtung bereitgestellt werden) für Investitionen in die Wirtschaftstätigkeit im Energiebereich anderer Vertragsparteien oder für die Finanzie-
@@ -580,7 +597,7 @@ Energiecharta – Vertrag
 der Vornahme von Investitionen in ihrem Gebiet die in Absatz 3 beschriebene Behandlung zu gewähren. Dieser Zusatzvertrag liegt für die Staaten und Organisationen der regionalen Wirtschaftsintegration, die den vorliegenden Vertrag unterzeichnet haben oder ihm beigetreten sind, zur Unterzeichnung auf. Die Verhandlungen
 über den Zusatzvertrag beginnen spätestens am 1. Januar 1995 mit dem Ziel, ihn bis
 zum 1. Januar 1998 abzuschliessen.
-(5) Jede Vertragspartei ist in bezug auf die Vornahme von Investitionen in ihrem
+(5) Jede Vertragspartei ist in Bezug auf die Vornahme von Investitionen in ihrem
 Gebiet bestrebt,
 a)
 
@@ -591,19 +608,23 @@ b)
 die bestehenden Beschränkungen für Investoren anderer Vertragsparteien
 fortschreitend abzubauen.
 
-(6) a) Eine Vertragspartei kann in bezug auf die Vornahme von Investitionen in ihrem Gebiet jederzeit freiwillig gegenüber der Chartakonferenz über das Sekretariat ihre Absicht erklären, keine neuen Ausnahmen von der in Absatz 3
-beschriebenen Behandlung einzuführen.
+(6) a) Eine Vertragspartei kann in Bezug auf die Vornahme von Investitionen in
+ihrem Gebiet jederzeit freiwillig gegenüber der Chartakonferenz über das
+Sekretariat ihre Absicht erklären, keine neuen Ausnahmen von der in Absatz 3 beschriebenen Behandlung einzuführen.
 b)
 
 Eine Vertragspartei kann sich ferner jederzeit freiwillig dazu verpflichten,
-Investoren anderer Vertragsparteien in bezug auf die Vornahme von Investitionen in einigen oder allen Wirtschaftstätigkeiten im Energiebereich in ihrem Gebiet die in Absatz 3 beschriebene Behandlung zu gewähren. Derartige
+Investoren anderer Vertragsparteien in Bezug auf die Vornahme von Investitionen in einigen oder allen Wirtschaftstätigkeiten im Energiebereich in ihrem Gebiet die in Absatz 3 beschriebene Behandlung zu gewähren. Derartige
 Verpflichtungen werden dem Sekretariat notifiziert und in Anlage VC genannt; sie sind aufgrund dieses Vertrags bindend.
 
 (7) Jede Vertragspartei gewährt in ihrem Gebiet den Investitionen von Investoren
 anderer Vertragsparteien und deren damit zusammenhängenden Tätigkeiten einschliesslich Verwaltung, Aufrechterhaltung, Verwendung, Nutzung oder Veräusserung keine weniger günstige Behandlung, als sie Investitionen ihrer eigenen Investoren oder von Investoren einer anderen Vertragspartei oder eines dritten Staates und
 deren damit zusammenhängenden Tätigkeiten einschliesslich Verwaltung, Aufrechterhaltung, Verwendung, Nutzung oder Veräusserung gewährt, je nachdem, welche
 die günstigste ist.
-(8) Die Modalitäten der Anwendung des Absatzes 7 im Zusammenhang mit Programmen, in deren Rahmen eine Vertragspartei Zuschüsse oder sonstige Finanzierungshilfen für die Forschung und Entwicklung auf dem Gebiet der Energietechnologie gewährt oder Verträge schliesst, bleiben dem in Absatz 4 beschriebenen Zusatzvertrag vorbehalten. Jede Vertragspartei hält die Chartakonferenz über das Sekretariat über die Modalitäten, die sie auf die in diesem Absatz beschriebenen Programme anwendet, auf dem laufenden.
+(8) Die Modalitäten der Anwendung des Absatzes 7 im Zusammenhang mit Programmen, in deren Rahmen eine Vertragspartei Zuschüsse oder sonstige Finanzierungshilfen für die Forschung und Entwicklung auf dem Gebiet der Energietechnologie gewährt oder Verträge schliesst, bleiben dem in Absatz 4 beschriebenen
+Zusatzvertrag vorbehalten. Jede Vertragspartei hält die Chartakonferenz über das
+Sekretariat über die Modalitäten, die sie auf die in diesem Absatz beschriebenen
+Programme anwendet, auf dem Laufenden.
 
 13
 
@@ -611,9 +632,9 @@ die günstigste ist.
 
 Energie
 
-(9) Jeder Staat oder jede Organisation der regionalen Wirtschaftsintegration, die diesen Vertrag unterzeichnen oder ihm beitreten, übermitteln dem Sekretariat an dem
-Tag, an dem sie den Vertrag unterzeichnen oder ihre Beitrittsurkunde hinterlegen,
-einen Bericht, in dem alle Gesetze, sonstigen Rechtsvorschriften oder anderen
+(9) Jeder Staat oder jede Organisation der regionalen Wirtschaftsintegration, die
+diesen Vertrag unterzeichnen oder ihm beitreten, übermitteln dem Sekretariat an
+dem Tag, an dem sie den Vertrag unterzeichnen oder ihre Beitrittsurkunde hinterlegen, einen Bericht, in dem alle Gesetze, sonstigen Rechtsvorschriften oder anderen
 Massnahmen zusammengefasst sind, die sich auf folgendes beziehen:
 a)
 
@@ -625,20 +646,22 @@ die in Absatz 8 bezeichneten Programme.
 
 Eine Vertragspartei hält ihren Bericht auf aktuellem Stand, indem sie dem Sekretariat umgehend Änderungen mitteilt. Die Chartakonferenz überprüft diese Berichte in
 regelmässigen Abständen.
-Hinsichtlich des Buchstabens a kann der Bericht Teile des Energiebereichs bezeichnen, in denen eine Vertragspartei den Investoren anderer Vertragsparteien die in Absatz 3 beschriebene Behandlung gewährt.
+Hinsichtlich des Buchstabens a kann der Bericht Teile des Energiebereichs bezeichnen, in denen eine Vertragspartei den Investoren anderer Vertragsparteien die in
+Absatz 3 beschriebene Behandlung gewährt.
 Hinsichtlich des Buchstabens b kann die Überprüfung durch die Chartakonferenz
 auch den Auswirkungen dieser Programme auf Wettbewerb und Investitionen gelten.
-(10) Ungeachtet aller anderen Bestimmungen dieses Artikels findet die in den Absätzen 3 und 7 beschriebene Behandlung auf den Schutz des geistigen Eigentums
+(10) Ungeachtet aller anderen Bestimmungen dieses Artikels findet die in den
+Absätzen 3 und 7 beschriebene Behandlung auf den Schutz des geistigen Eigentums
 keine Anwendung; statt dessen wird die Behandlung angewandt, die in den entsprechenden Bestimmungen der anwendbaren internationalen Übereinkünfte zum Schutz
 der Rechte des geistigen Eigentums vorgeschrieben ist, deren Vertragsparteien die
 betreffenden Vertragsparteien des vorliegenden Vertrags sind.
-(11) Für die Zwecke des Artikels 26 gilt die Anwendung einer in Artikel 5 Absätze 1
-und 2 beschriebenen handelsbezogenen Investitionsmassnahme durch eine Vertragspartei auf die Investition eines Investors einer anderen Vertragspartei, die zum
+(11) Für die Zwecke des Artikels 26 gilt die Anwendung einer in Artikel 5 Absätze 1 und 2 beschriebenen handelsbezogenen Investitionsmassnahme durch eine Vertragspartei auf die Investition eines Investors einer anderen Vertragspartei, die zum
 Zeitpunkt einer solchen Anwendung besteht, vorbehaltlich des Artikels 5 Absätze 3
 und 4 als Verletzung einer Verpflichtung der erstgenannten Vertragspartei aus diesem Teil.
-(12) Jede Vertragspartei stellt sicher, dass ihr innerstaatliches Recht wirksame Mittel
-zur Geltendmachung von Ansprüchen und zur Durchsetzung von Rechten in bezug
-auf Investitionen, Investitionsvereinbarungen und Investitionsgenehmigungen bietet.
+(12) Jede Vertragspartei stellt sicher, dass ihr innerstaatliches Recht wirksame
+Mittel zur Geltendmachung von Ansprüchen und zur Durchsetzung von Rechten in
+Bezug auf Investitionen, Investitionsvereinbarungen und Investitionsgenehmigungen
+bietet.
 Art. 11
 
 Personal in Schlüsselpositionen
@@ -667,10 +690,14 @@ Art. 12
 
 Entschädigung für Verluste
 
-(1) Sofern nicht Artikel 13 Anwendung findet, wird einem Investor einer Vertragspartei, der in bezug auf eine Investition im Gebiet einer anderen Vertragspartei infolge von Krieg oder einer anderen bewaffneten Auseinandersetzung, nationalem
-Notstand, Unruhen oder einem ähnlichen Ereignis im Gebiet dieser anderen Vertragspartei Verluste erleidet, von dieser Vertragspartei bei der Rückerstattung, Abfindung, Entschädigung oder sonstigen Regelung die günstigste Behandlung gewährt, die diese Vertragspartei jedem anderen Investor, sei es ihrem eigenen Investor oder dem Investor einer anderen Vertragspartei oder sei es dem Investor eines
+(1) Sofern nicht Artikel 13 Anwendung findet, wird einem Investor einer Vertragspartei, der in Bezug auf eine Investition im Gebiet einer anderen Vertragspartei
+infolge von Krieg oder einer anderen bewaffneten Auseinandersetzung, nationalem
+Notstand, Unruhen oder einem ähnlichen Ereignis im Gebiet dieser anderen Vertragspartei Verluste erleidet, von dieser Vertragspartei bei der Rückerstattung,
+Abfindung, Entschädigung oder sonstigen Regelung die günstigste Behandlung
+gewährt, die diese Vertragspartei jedem anderen Investor, sei es ihrem eigenen Investor oder dem Investor einer anderen Vertragspartei oder sei es dem Investor eines
 dritten Staates zuteil werden lässt.
-(2) Unbeschadet des Absatzes 1 erhält der Investor einer Vertragspartei, der in einem in Absatz 1 genannten Fall im Gebiet einer anderen Vertragspartei wegen
+(2) Unbeschadet des Absatzes 1 erhält der Investor einer Vertragspartei, der in
+einem in Absatz 1 genannten Fall im Gebiet einer anderen Vertragspartei wegen
 a)
 
 vollständiger oder teilweiser Beschlagnahme seiner Investition durch die
@@ -704,7 +731,7 @@ mit einer umgehenden, wertentsprechenden und tatsächlich verwertbaren
 Entschädigung einhergehen.
 
 Die Höhe der Entschädigung muss dem angemessenen Marktwert der enteigneten
-Investition entsprechen, den sie unmittelbar vor dem sich auf den Wert der Investition auswirkenden Bekanntwerden der Enteignung oder bevorstehenden Enteignung
+Investition entsprechen, den sie unmittelbar vor dem sich auf den Wert der Investition auswirkenden Bekannt werden der Enteignung oder bevorstehenden Enteignung
 hatte (im folgenden als «Bewertungszeitpunkt» bezeichnet).
 
 15
@@ -718,7 +745,8 @@ umfasst auch Zinsen zu einem marktgerechten, handelsüblichen Zinssatz für die 
 vom Tag der Enteignung bis zum Tag der Zahlung.
 (2) Der betroffene Investor hat das Recht, nach den Gesetzen der die Enteignung
 vornehmenden Vertragspartei, seinen Fall, die Bewertung seiner Investition und die
-Entschädigungszahlung von einem Gericht oder einer anderen zuständigen und unabhängigen Behörde dieser Vertragspartei im Einklang mit den in Absatz 1 aufgestellten Grundsätzen umgehend überprüfen zu lassen.
+Entschädigungszahlung von einem Gericht oder einer anderen zuständigen und
+unabhängigen Behörde dieser Vertragspartei im Einklang mit den in Absatz 1 aufgestellten Grundsätzen umgehend überprüfen zu lassen.
 (3) Enteignung umfasst auch den Sachverhalt, in dem eine Vertragspartei die Vermögenswerte einer Gesellschaft oder eines Unternehmens in ihrem Gebiet enteignet,
 an denen ein Investor einer anderen Vertragspartei in Form einer Investition beteiligt
 ist, einschliesslich durch Anteilsrechte.
@@ -726,9 +754,9 @@ Art. 14
 
 Transfers im Zusammenhang mit Investitionen
 
-(1) Jede Vertragspartei gewährleistet in bezug auf Investitionen in ihrem Gebiet von
-Investoren einer anderen Vertragspartei die Freiheit des Transfers in ihr Gebiet und
-aus ihrem Gebiet einschliesslich des Transfers
+(1) Jede Vertragspartei gewährleistet in Bezug auf Investitionen in ihrem Gebiet
+von Investoren einer anderen Vertragspartei die Freiheit des Transfers in ihr Gebiet
+und aus ihrem Gebiet einschliesslich des Transfers
 a)
 
 des Gründungskapitals und jedes weiteren Kapitals zur Aufrechterhaltung
@@ -762,11 +790,10 @@ g)
 
 der Entschädigungszahlungen nach den Artikeln 12 und 13.
 
-(2) Transfers nach Absatz 1 erfolgen unverzüglich und (ausser im Falle eines Ertrags
-in Naturalien) in einer frei konvertierbaren Währung.
-(3) Transfers werden zu dem am Tag des Transfers am Markt geltenden Wechselkurs
-für Spotgeschäfte in der zu transferierenden Währung vorgenommen. In Ermangelung eines Devisenmarktes ist – je nachdem, was für den Investor günstiger ist – der
-letztgültige Kurs für in das Gastland gerichtete Direktinvestitionen oder der letztgültige Kurs für die Umrechnung von Devisen in Sonderziehungsrechte heranzuziehen.
+(2) Transfers nach Absatz 1 erfolgen unverzüglich und (ausser im Falle eines Ertrags in Naturalien) in einer frei konvertierbaren Währung.
+(3) Transfers werden zu dem am Tag des Transfers am Markt geltenden Wechselkurs für Spotgeschäfte in der zu transferierenden Währung vorgenommen. In Ermangelung eines Devisenmarktes ist – je nachdem, was für den Investor günstiger
+ist – der letztgültige Kurs für in das Gastland gerichtete Direktinvestitionen oder der
+letztgültige Kurs für die Umrechnung von Devisen in Sonderziehungsrechte heranzuziehen.
 (4) Ungeachtet der Absätze 1 bis 3 kann eine Vertragspartei die Rechte von Gläubigern schützen oder die Einhaltung der Gesetze über die Ausgabe, den Handel und
 den Verkehr mit Wertpapieren oder die Vollstreckung von Urteilen zivil-, verwal16
 
@@ -774,10 +801,11 @@ Energiecharta – Vertrag
 
 0.730.0
 
-tungs- und strafrechtlicher Verfahren gewährleisten, indem sie ihre Gesetze und sonstigen Rechtsvorschriften in gerechter und nichtdiskriminierender Weise nach Treu
-und Glauben anwendet.
-(5) Ungeachtet des Absatzes 2 können Vertragsparteien, die Staaten sind, welche die
-ehemalige Union der Sozialistischen Sowjetrepubliken bildeten, untereinander
+tungs- und strafrechtlicher Verfahren gewährleisten, indem sie ihre Gesetze und
+sonstigen Rechtsvorschriften in gerechter und nichtdiskriminierender Weise nach
+Treu und Glauben anwendet.
+(5) Ungeachtet des Absatzes 2 können Vertragsparteien, die Staaten sind, welche
+die ehemalige Union der Sozialistischen Sowjetrepubliken bildeten, untereinander
 Übereinkünfte schliessen, wonach Transfers von Zahlungen in ihren Währungen
 erfolgen, sofern diese Übereinkünfte Investitionen in ihren Gebieten von Investoren
 anderer Vertragsparteien nicht weniger günstig behandeln als entweder Investitionen
@@ -786,7 +814,9 @@ oder Investitionen von Investoren eines dritten Staates.
 (6) Ungeachtet des Absatzes 1 Buchstabe b kann eine Vertragspartei den Transfer
 eines Ertrags in Naturalien einschränken, falls es der Vertragspartei nach Artikel 29
 Absatz 2 Buchstabe a oder nach dem GATT und den dazugehörigen Rechtsinstrumenten unter Umständen erlaubt ist, die Ausfuhr oder den Exportverkauf des Erzeugnisses, das den Ertrag in Naturalien darstellt, zu beschränken; dies gilt jedoch
-mit der Massgabe, dass eine Vertragspartei Transfers von Erträgen in Naturalien gestattet, die in einer Investitionsvereinbarung, Investitionsgenehmigung oder sonstigen schriftlichen Vereinbarung zwischen der Vertragspartei und einem Investor einer anderen Vertragspartei beziehungsweise deren Investition genehmigt oder festgelegt sind.
+mit der Massgabe, dass eine Vertragspartei Transfers von Erträgen in Naturalien
+gestattet, die in einer Investitionsvereinbarung, Investitionsgenehmigung oder sonstigen schriftlichen Vereinbarung zwischen der Vertragspartei und einem Investor
+einer anderen Vertragspartei beziehungsweise deren Investition genehmigt oder festgelegt sind.
 Art. 15
 
 Übertragung von Rechten
@@ -797,7 +827,7 @@ Art. 15
 a)
 
 die Abtretung aller Rechte und Ansprüche an die entschädigende Partei in
-bezug auf eine solche Investition und
+Bezug auf eine solche Investition und
 
 b)
 
@@ -807,30 +837,28 @@ Ansprüche aufgrund der Übertragung durchzusetzen.
 (2) Die entschädigende Partei hat unter allen Umständen Anspruch auf
 a)
 
-dieselbe Behandlung in bezug auf die Rechte und Ansprüche, die sie aufgrund der Abtretung nach Absatz 1 erworben hat, und
+dieselbe Behandlung in Bezug auf die Rechte und Ansprüche, die sie aufgrund der Abtretung nach Absatz 1 erworben hat, und
 
 b)
 
 dieselben Zahlungen aufgrund solcher Rechte und Ansprüche,
 
-welche die entschädigte Partei aufgrund dieses Vertrags in bezug auf die betreffende
+welche die entschädigte Partei aufgrund dieses Vertrags in Bezug auf die betreffende
 Investition zu erhalten berechtigt war.
 (3) In einem Verfahren nach Artikel 26 darf eine Vertragspartei nicht als Einwand,
-als Gegenforderung, als Ausgleichsforderung oder mit irgendeiner anderen Begründung geltend machen, dass eine Abfindung oder eine sonstige Entschädigung für
-den gesamten behaupteten Schaden oder einen Teil davon im Zuge eines Versicherungs- oder Garantievertrags geleistet wurde oder geleistet werden wird.
-
+als Gegenforderung, als Ausgleichsforderung oder mit irgendeiner anderen Begründung geltend machen, dass eine Abfindung oder eine sonstige Entschädigung für den
+gesamten behaupteten Schaden oder einen Teil davon im Zuge eines Versicherungsoder Garantievertrags geleistet wurde oder geleistet werden wird.
 17
 
 0.730.0
-
 Art. 16
 
 Energie
 
 Beziehung zu anderen Übereinkünften
 
-Haben zwei oder mehr Vertragsparteien früher eine internationale Übereinkunft geschlossen oder schliessen sie später eine solche Übereinkunft, deren Bestimmungen
-die in Teil III oder V dieses Vertrags behandelten Angelegenheiten betreffen,
+Haben zwei oder mehr Vertragsparteien früher eine internationale Übereinkunft
+geschlossen oder schliessen sie später eine solche Übereinkunft, deren Bestimmungen die in Teil III oder V dieses Vertrags behandelten Angelegenheiten betreffen,
 1.
 
 so darf Teil III oder V dieses Vertrags nicht so ausgelegt werden, als weiche
@@ -852,8 +880,7 @@ Jede Vertragspartei behält sich das Recht vor, die Vorteile aus diesem Teil geg
 1.
 
 einer juristischen Person, wenn Staatsbürger oder Staatsangehörige eines
-dritten Staates Eigentümer dieser juristischen Person sind oder diese kontrollieren und wenn diese juristische Person keine nennenswerte Geschäftstätigkeit im Gebiet der Vertragspartei ausübt, in der sie gegründet
-wurde;
+dritten Staates Eigentümer dieser juristischen Person sind oder diese kontrollieren und wenn diese juristische Person keine nennenswerte Geschäftstätigkeit im Gebiet der Vertragspartei ausübt, in der sie gegründet wurde;
 
 2.
 
@@ -874,15 +901,14 @@ Art. 18
 Souveränität über Energievorkommen
 
 (1) Die Vertragsparteien erkennen die Souveränität des Staates und seine souveränen Rechte über die Energievorkommen an. Sie bekräftigen, dass diese in Übereinstimmung mit den Regeln des Völkerrechts und nach Massgabe dieser Regeln ausgeübt werden müssen.
-
+(2) Ungeachtet der Zielsetzung, den Zugang zu Energievorkommen und deren Aufsuchung und Erschliessung auf kommerzieller Grundlage zu fördern, lässt der Vertrag die in den Vertragsparteien für Energievorkommen geltende Eigentumsordnung
+unberührt.
 18
 
 Energiecharta – Vertrag
 
 0.730.0
 
-(2) Ungeachtet der Zielsetzung, den Zugang zu Energievorkommen und deren Aufsuchung und Erschliessung auf kommerzieller Grundlage zu fördern, lässt der Vertrag die in den Vertragsparteien für Energievorkommen geltende Eigentumsordnung
-unberührt.
 (3) Jeder Staat behält insbesondere weiterhin das Recht, über die geographischen
 Bereiche innerhalb seines Gebiets zu entscheiden, die für die Aufsuchung und Erschliessung seiner Energievorkommen sowie die Optimierung ihrer Rückgewinnung
 zur Verfügung gestellt werden, und wie und in welchem Tempo sie abgebaut oder
@@ -901,11 +927,14 @@ Umweltaspekte
 
 (1) Jede Vertragspartei ist in dem Bemühen um eine nachhaltige Entwicklung und
 unter Berücksichtigung ihrer Verpflichtungen aus internationalen Übereinkünften
-betreffend die Umwelt, deren Vertragspartei sie ist, bestrebt, schädliche Umweltauswirkungen, die innerhalb oder ausserhalb ihres Gebiets durch alle Vorgänge innerhalb des Energiekreislaufs in ihrem Gebiet entstehen, auf wirtschaftlich effiziente
-Weise auf ein Mindestmass zu beschränken und dabei die Sicherheit angemessen zu
-berücksichtigen. Dabei handeln die Vertragsparteien kostengünstig. In ihren politischen Ausrichtungen und ihren Handlungen ist jede Vertragspartei bestrebt, eine
-Schädigung der Umwelt durch Vorsorgemassnahmen zu verhüten oder auf ein Mindestmass zu beschränken. Die Vertragsparteien kommen überein, dass grundsätzlich
-der Verursacher die Kosten der Verschmutzung, einschliesslich der grenzüberschreitenden Verschmutzung, zu tragen hat, wobei das öffentliche Interesse gebührend berücksichtigt wird und Investitionen in den Energiekreislauf oder der internationale Handel nicht verzerrt werden dürfen. Die Vertragsparteien werden daher
+betreffend die Umwelt, deren Vertragspartei sie ist, bestrebt, schädliche Umweltauswirkungen, die innerhalb oder ausserhalb ihres Gebiets durch alle Vorgänge
+innerhalb des Energiekreislaufs in ihrem Gebiet entstehen, auf wirtschaftlich effiziente Weise auf ein Mindestmass zu beschränken und dabei die Sicherheit angemessen zu berücksichtigen. Dabei handeln die Vertragsparteien kostengünstig. In
+ihren politischen Ausrichtungen und ihren Handlungen ist jede Vertragspartei bestrebt, eine Schädigung der Umwelt durch Vorsorgemassnahmen zu verhüten oder
+auf ein Mindestmass zu beschränken. Die Vertragsparteien kommen überein, dass
+grundsätzlich der Verursacher die Kosten der Verschmutzung, einschliesslich der
+grenzüberschreitenden Verschmutzung, zu tragen hat, wobei das öffentliche Interesse gebührend berücksichtigt wird und Investitionen in den Energiekreislauf oder der
+internationale Handel nicht verzerrt werden dürfen. Die Vertragsparteien werden
+daher
 a)
 
 bei der Ausarbeitung und Umsetzung ihrer Energiepolitik Umweltüberlegungen berücksichtigen;
@@ -921,6 +950,7 @@ unter Berücksichtigung des Artikels 34 Absatz 4 die Zusammenarbeit bei der
 Verwirklichung der Umweltziele der Charta und die Zusammenarbeit auf
 dem Gebiet der internationalen Umweltnormen für den Energiekreislauf ermutigen und dabei die Unterschiede bei den nachteiligen Auswirkungen und
 den Kosten der Bekämpfung von Umweltbelastungen zwischen den Vertragsparteien in Betracht ziehen;
+
 19
 
 0.730.0
@@ -946,9 +976,9 @@ nachteiligen Umweltauswirkungen und die Kosten wecken, die mit den verschiedenen
 g)
 
 die Erforschung, Entwicklung und Anwendung energieeffizienter und umweltverträglicher Technologien, Methoden und Verfahren fördern, die
-schädliche Umweltauswirkungen in allen Aspekten des Energiekreislaufs auf
-wirtschaftlich wirksame Weise auf ein Mindestmass beschränken und dabei
-zusammenarbeiten;
+schädliche Umweltauswirkungen in allen Aspekten des Energiekreislaufs
+auf wirtschaftlich wirksame Weise auf ein Mindestmass beschränken und
+dabei zusammenarbeiten;
 
 h)
 
@@ -983,7 +1013,7 @@ bedeutet «Energiekreislauf» die gesamte Energiekette, einschliesslich der
 Tätigkeiten im Zusammenhang mit der Erkundung, Aufsuchung, Produktion,
 Umwandlung, Lagerung, Beförderung, Verteilung und des Verbrauchs der
 verschiedenen Energieformen, der Abfallbehandlung und -entsorgung sowie
-der Ausserbetriebnahme, Stillegung oder Beendigung dieser Tätigkeiten bei
+der Ausserbetriebnahme, Stilllegung oder Beendigung dieser Tätigkeiten bei
 gleichzeitiger Beschränkung der schädlichen Umweltauswirkungen auf ein
 Mindestmass;
 
@@ -1013,18 +1043,20 @@ Art. 20
 
 Transparenz
 
-(1) Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die sich auf den Handel mit Primärenergieträgern und Energieerzeugnissen beziehen, gehören in Übereinstimmung mit Artikel 29 Absatz 2 Buchstabe a zu den Massnahmen, die den Transparenzregeln des
-GATT und den in Frage kommenden dazugehörigen Rechtsinstrumenten unterliegen.
+(1) Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die sich auf den Handel mit Primärenergieträgern und Energieerzeugnissen beziehen, gehören in Übereinstimmung mit
+Artikel 29 Absatz 2 Buchstabe a zu den Massnahmen, die den Transparenzregeln
+des GATT und den in Frage kommenden dazugehörigen Rechtsinstrumenten unterliegen.
 (2) Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen allgemeiner Anwendung, die in einer Vertragspartei rechtswirksam geworden sind, und in Kraft befindliche Übereinkünfte zwischen Vertragsparteien, die sich auf andere unter diesen Vertrag fallende Angelegenheiten beziehen,
-werden ebenfalls umgehend veröffentlicht, so dass die Vertragsparteien und Investoren sich damit vertraut machen können. Dieser Absatz verlangt nicht von einer Vertragspartei, vertrauliche Informationen offenzulegen, welche die Durchsetzung ihrer
-Gesetze behindern, sonst gegen das öffentliche Interesse verstossen oder die berechtigten kommerziellen Interessen eines Investors beeinträchtigen würden.
+werden ebenfalls umgehend veröffentlicht, so dass die Vertragsparteien und Investoren sich damit vertraut machen können. Dieser Absatz verlangt nicht von einer Vertragspartei, vertrauliche Informationen offen zu legen, welche die Durchsetzung
+ihrer Gesetze behindern, sonst gegen das öffentliche Interesse verstossen oder die
+berechtigten kommerziellen Interessen eines Investors beeinträchtigen würden.
 (3) Jede Vertragspartei bestimmt eine oder mehrere Auskunftsstellen, an die Anfragen über die genannten Gesetze, sonstige Rechtsvorschriften, gerichtliche Entscheidungen und Verwaltungsverfügungen zu richten sind, und teilt diese Stellen umgehend dem Sekretariat mit, das auf Anfrage hierüber Auskunft erteilt.
 Art. 21
 
 Besteuerung
 
 (1) Sofern in diesem Artikel nichts anderes vorgesehen ist, begründet dieser Vertrag
-keine Rechte oder Verpflichtungen in bezug auf steuerliche Massnahmen der Vertragsparteien. Bei Widersprüchlichkeiten zwischen diesem Artikel und einer anderen
+keine Rechte oder Verpflichtungen in Bezug auf steuerliche Massnahmen der Vertragsparteien. Bei Widersprüchlichkeiten zwischen diesem Artikel und einer anderen
 Bestimmung des Vertrags ist dieser Artikel insoweit massgebend.
 
 21
@@ -1033,9 +1065,8 @@ Bestimmung des Vertrags ist dieser Artikel insoweit massgebend.
 
 Energie
 
-(2) Artikel 7 Absatz 3 findet auf steuerliche Massnahmen mit Ausnahme der Steuern
-vom Einkommen oder vom Vermögen Anwendung; diese Bestimmung gilt jedoch
-nicht für
+(2) Artikel 7 Absatz 3 findet auf steuerliche Massnahmen mit Ausnahme der Steuern vom Einkommen oder vom Vermögen Anwendung; diese Bestimmung gilt
+jedoch nicht für
 a)
 
 eine Vergünstigung, die von einer Vertragspartei aufgrund der steuerlichen
@@ -1050,7 +1081,7 @@ Gebiet oder schränkt die aufgrund des Artikels 7 Absatz 3 gewährten Vorteile w
 (3) Artikel 10 Absätze 2 und 7 finden auf steuerliche Massnahmen der Vertragsparteien Anwendung, mit Ausnahme der Steuern vom Einkommen oder vom Vermögen; diese Bestimmungen gelten jedoch nicht für
 a)
 
-die Auferlegung von Verpflichtungen zur Meistbegünstigung in bezug auf
+die Auferlegung von Verpflichtungen zur Meistbegünstigung in Bezug auf
 Vergünstigungen, die von einer Vertragspartei aufgrund der Steuerbestimmungen in einem in Absatz 7 Buchstabe a Ziffer ii beschriebenen Übereinkommen, Abkommen oder einer dort genannten Vereinbarung gewährt werden oder sich aus der Mitgliedschaft in einer Organisation der regionalen
 Wirtschaftsintegration ergeben, oder
 
@@ -1091,9 +1122,8 @@ müssen alle Schlussfolgerungen berücksichtigen, zu denen die zuständigen Steu
 sechs Monate zu der Frage gelangt sind, ob die Steuer diskriminierend
 ist. Die Gremien können auch Schlussfolgerungen in Betracht ziehen,
 zu denen die zuständigen Steuerbehörden nach Ablauf der sechs Monate gelangt sind.
-iv) Die Beteiligung der zuständigen Steuerbehörden über das Ende der
-unter Ziffer ii genannten sechs Monate hinaus darf unter keinen Umständen zu einer Verzögerung der Verfahren nach den Artikeln 26 und
-27 führen.
+iv) Die Beteiligung der zuständigen Steuerbehörden über das Ende der unter Ziffer ii genannten sechs Monate hinaus darf unter keinen Umständen zu einer Verzögerung der Verfahren nach den Artikeln 26 und 27
+führen.
 (6) Artikel 14 schränkt das Recht einer Vertragspartei, eine Steuer durch Abzug an
 der Quelle oder auf andere Weise aufzuerlegen oder einzuziehen, nicht ein.
 (7) Im Sinne dieses Artikels
@@ -1118,12 +1148,12 @@ für Steuern zuständigen Minister oder das betreffende Ministerium oder deren b
 
 d)
 
-Die Begriffe «Steuerbestimmungen» und «Steuern» beziehen Zölle nicht ein.
+Die Begriffe «Steuerbestimmungen» und «Steuern» beziehen Zölle nicht
+ein.
 
 23
 
 0.730.0
-
 Art. 22
 
 Energie
@@ -1140,9 +1170,11 @@ ihm verlangen, seine Tätigkeiten in ihrem Gebiet in einer Weise auszuüben, die
 den Verpflichtungen der Vertragspartei aus anderen Bestimmungen dieses Vertrags
 nicht im Einklang steht.
 (3) Jede Vertragspartei sorgt dafür, dass ein Rechtsträger, den sie gründet oder führt
-und dem sie ordnungsrechtliche, verwaltungsrechtliche oder sonstige staatliche Befugnisse überträgt, diese in einer Weise ausübt, die mit den Verpflichtungen der
+und dem sie ordnungsrechtliche, verwaltungsrechtliche oder sonstige staatliche
+Befugnisse überträgt, diese in einer Weise ausübt, die mit den Verpflichtungen der
 Vertragspartei aus diesem Vertrag im Einklang steht.
-(4) Eine Vertragspartei darf einen Rechtsträger, dem sie ausschliessliche oder besondere Vorrechte gewährt, nicht ermutigen oder von ihm verlangen, seine Tätigkeiten in ihrem Gebiet in einer Weise auszuüben, die mit den Verpflichtungen der
+(4) Eine Vertragspartei darf einen Rechtsträger, dem sie ausschliessliche oder
+besondere Vorrechte gewährt, nicht ermutigen oder von ihm verlangen, seine Tätigkeiten in ihrem Gebiet in einer Weise auszuüben, die mit den Verpflichtungen der
 Vertragspartei aus diesem Vertrag nicht im Einklang steht.
 (5) Im Sinne dieses Artikels umfasst «Rechtsträger» jedes Unternehmen, jede
 Agentur oder jede andere Organisation oder Einzelperson.
@@ -1151,12 +1183,14 @@ Art. 23
 Einhaltung durch regionale und örtliche Regierungs- und
 Verwaltungsstellen
 
-(1) Jede Vertragspartei trägt im Rahmen dieses Vertrags die volle Verantwortung für
-die Einhaltung sämtlicher Bestimmungen des Vertrags und trifft die ihr zur Verfügung stehenden angemessenen Massnahmen, um die Einhaltung dieser Bestimmungen durch die regionalen und örtlichen Regierungs- und Verwaltungsstellen in ihrem
-Gebiet sicherzustellen.
+(1) Jede Vertragspartei trägt im Rahmen dieses Vertrags die volle Verantwortung
+für die Einhaltung sämtlicher Bestimmungen des Vertrags und trifft die ihr zur
+Verfügung stehenden angemessenen Massnahmen, um die Einhaltung dieser Bestimmungen durch die regionalen und örtlichen Regierungs- und Verwaltungsstellen
+in ihrem Gebiet sicherzustellen.
 (2) Die Bestimmungen über die Streitbeilegung in den Teilen II, IV und V dieses
 Vertrags können für Massnahmen in Anspruch genommen werden, welche die Einhaltung des Vertrags durch eine Vertragspartei betreffen und von den regionalen
-oder örtlichen Regierungs- und Verwaltungsstellen im Gebiet der Vertragspartei getroffen werden.
+oder örtlichen Regierungs- und Verwaltungsstellen im Gebiet der Vertragspartei
+getroffen werden.
 Art. 24
 
 Ausnahmen
@@ -1169,7 +1203,7 @@ derjenigen in Absatz 1 und
 
 b)
 
-in bezug auf Ziffer i, derjenigen in Teil III dieses Vertrags
+in Bezug auf Ziffer i, derjenigen in Teil III dieses Vertrags
 hindern eine Vertragspartei nicht daran, eine Massnahme zu beschliessen
 oder durchzusetzen,
 
@@ -1191,13 +1225,12 @@ Anteil an der internationalen Versorgung mit solchen Primärenergieträgern und 
 B) dass jede derartige Massnahme, die mit diesem Vertrag nicht im
 Einklang steht, eingestellt wird, sobald die Voraussetzungen, die
 sie veranlasst haben, nicht mehr vorhanden sind, oder
-iii) die Investoren, die Ureinwohner oder sozial oder wirtschaftlich benachteiligte Einzelpersonen oder Gruppen sind, oder deren Investitionen begünstigen soll und dem Sekretariat als solche notifiziert wurden,
-wenn diese Massnahme
+iii) die Investoren, die Ureinwohner oder sozial oder wirtschaftlich benachteiligte Einzelpersonen oder Gruppen sind, oder deren Investitionen begünstigen soll und dem Sekretariat als solche notifiziert wurden, wenn
+diese Massnahme
 A) keine erhebliche Auswirkung auf die Wirtschaft der betreffenden
 Vertragspartei hat und
-B) keine Diskriminierung zwischen den Investoren einer anderen
-Vertragspartei und den Investoren der betreffenden Vertragspartei
-darstellt, die nicht zu den Personen zählen, für welche die Massnahme beabsichtigt ist;
+B) keine Diskriminierung zwischen den Investoren einer anderen Vertragspartei und den Investoren der betreffenden Vertragspartei darstellt, die nicht zu den Personen zählen, für welche die Massnahme
+beabsichtigt ist;
 allerdings darf eine solche Massnahme nicht eine verschleierte Beschränkung der Wirtschaftstätigkeit im Energiebereich oder eine willkürliche oder
 ungerechtfertigte Diskriminierung zwischen Vertragsparteien oder zwischen
 Investoren oder anderen Beteiligten von Vertragsparteien darstellen. Die
@@ -1262,7 +1295,8 @@ Diskriminierung zwischen oder unter den Vertragsparteien durch die Beseitigung
 vorhandener diskriminierender Massnahmen und/oder durch das Verbot neuer oder
 weiterer diskriminierender Massnahmen entweder bei Inkrafttreten der Übereinkunft
 oder innerhalb einer angemessenen Frist abgeschafft oder beseitigt sein muss.
-(3) Die Anwendung des GATT und der dazugehörigen Rechtsinstrumente nach Artikel 29 wird durch diesen Artikel nicht berührt.
+(3) Die Anwendung des GATT und der dazugehörigen Rechtsinstrumente nach
+Artikel 29 wird durch diesen Artikel nicht berührt.
 
 26
 
@@ -1304,7 +1338,6 @@ zu unterwerfen.
 b)
 
 i)
-
 ii)
 
 c)
@@ -1340,13 +1373,11 @@ Energie
 
 ii)
 
-(im folgenden als «ICSID-Übereinkommen» bezeichnet) errichtet
-wurde, falls sowohl die Vertragspartei des Investors als auch die an der
+(im folgenden als «ICSID-Übereinkommen» bezeichnet) errichtet wurde, falls sowohl die Vertragspartei des Investors als auch die an der
 Streitigkeit beteiligte Vertragspartei Vertragsparteien des ICSID-Übereinkommens sind, oder
 dem Internationalen Zentrum zur Beilegung von Investitionsstreitigkeiten, das im Rahmen des unter Buchstabe a Ziffer i genannten Übereinkommens nach den Regeln über die Zusatzeinrichtung für die Abwicklung von Klagen durch das Sekretariat des Zentrums (im folgenden
-als «Regeln für die Zusatzeinrichtung» bezeichnet) errichtet wurde, falls
-die Vertragspartei des Investors oder die an der Streitigkeit beteiligte
-Vertragspartei, aber nicht beide, Vertragspartei des ICSID-Übereinkommens ist,
+als «Regeln für die Zusatzeinrichtung» bezeichnet) errichtet wurde,
+falls die Vertragspartei des Investors oder die an der Streitigkeit beteiligte Vertragspartei, aber nicht beide, Vertragspartei des ICSIDÜbereinkommens ist,
 
 b)
 
@@ -1360,12 +1391,13 @@ c)
 einem Schiedsverfahren im Rahmen des Instituts für Schiedsverfahren der
 Stockholmer Handelskammer.
 
-(5) a) Die Zustimmung nach Absatz 3 zusammen mit der schriftlichen Zustimmung
-des Investors nach Absatz 4 wird so angesehen, als erfülle sie das Erfordernis
+(5) a) Die Zustimmung nach Absatz 3 zusammen mit der schriftlichen Zustimmung des Investors nach Absatz 4 wird so angesehen, als erfülle sie das Erfordernis
 i) der schriftlichen Zustimmung der Streitparteien im Sinne des Kapitels II des ICSID-Übereinkommens und im Sinne der Regeln für die
 Zusatzeinrichtung,
 ii) einer «schriftlichen Vereinbarung» im Sinne des Artikels II des am
-10. Juni 1958 in New York beschlossenen Übereinkommens der Vereinten Nationen über die Anerkennung und Vollstreckung ausländischer Schiedssprüche8 (im folgenden als «New-Yorker-Übereinkommen» bezeichnet) und
+10. Juni 1958 in New York beschlossenen Übereinkommens der Vereinten Nationen über die Anerkennung und Vollstreckung ausländischer
+Schiedssprüche8 (im Folgenden als «New-Yorker-Übereinkommen»
+bezeichnet) und
 iii) einer «schriftlichen Einverständniserklärung der Vertragsparteien» im
 Sinne des Artikels 1 der UNCITRAL-Schiedsordnung.
 b)
@@ -1388,10 +1420,9 @@ Energiecharta – Vertrag
 
 0.730.0
 
-schen ihm und der betreffenden Vertragspartei von Investoren einer anderen Vertragspartei kontrolliert wird, wird im Sinne des Artikels 25 Absatz 2 Buchstabe b
-des ICSID-Übereinkommens als «Staatsangehöriger einer anderen Vertragspartei»
-und im Sinne des Artikels 1 Absatz 6 der Regeln für die Zusatzeinrichtung als
-«Staatsangehöriger eines anderen Staates» behandelt.
+schen ihm und der betreffenden Vertragspartei von Investoren einer anderen Vertragspartei kontrolliert wird, wird im Sinne des Artikels 25 Absatz 2 Buchstabe b des
+ICSID-Übereinkommens als «Staatsangehöriger einer anderen Vertragspartei» und
+im Sinne des Artikels 1 Absatz 6 der Regeln für die Zusatzeinrichtung als «Staatsangehöriger eines anderen Staates» behandelt.
 (8) Schiedssprüche, die auch die Zuerkennung von Zinsen umfassen können, sind
 für die Streitparteien endgültig und verbindlich. Ein Schiedsspruch betreffend eine
 Massnahme einer regionalen oder örtlichen Regierungs- oder Verwaltungsstelle der
@@ -1417,9 +1448,9 @@ genannten Mitteilung der anderen Vertragspartei.
 
 b)
 
-Innerhalb von 60 Tagen nach Eingang der in Absatz 2 genannten schriftlichen Mitteilung bestellt die andere an der Streitigkeit beteiligte Vertragspartei ein Mitglied. Erfolgt die Bestellung nicht innerhalb der vorgeschriebenen Frist, so kann die Vertragspartei, die das Verfahren eingeleitet hat, innerhalb von 90 Tagen nach Eingang der in Absatz 2 genannten schriftlichen
-Mitteilung darum ersuchen, dass die Bestellung in Übereinstimmung mit
-Buchstabe d erfolgt.
+Innerhalb von 60 Tagen nach Eingang der in Absatz 2 genannten schriftlichen Mitteilung bestellt die andere an der Streitigkeit beteiligte Vertragspartei ein Mitglied. Erfolgt die Bestellung nicht innerhalb der vorgeschriebenen Frist, so kann die Vertragspartei, die das Verfahren eingeleitet hat,
+innerhalb von 90 Tagen nach Eingang der in Absatz 2 genannten schriftlichen Mitteilung darum ersuchen, dass die Bestellung in Übereinstimmung
+mit Buchstabe d erfolgt.
 
 c)
 
@@ -1450,8 +1481,8 @@ Die Bestellungen nach den Buchstaben a bis d erfolgen unter Berücksichtigung de
 f)
 
 Haben die Vertragsparteien keine anderslautende Vereinbarung getroffen, so
-gilt die Schiedsordnung der UNCITRAL, soweit die an der Streitigkeit beteiligten Vertragsparteien oder die Schiedsrichter nicht davon abweichen.
-Das Schiedsgericht entscheidet mit der Mehrheit seiner Mitglieder.
+gilt die Schiedsordnung der UNCITRAL, soweit die an der Streitigkeit beteiligten Vertragsparteien oder die Schiedsrichter nicht davon abweichen. Das
+Schiedsgericht entscheidet mit der Mehrheit seiner Mitglieder.
 
 g)
 
@@ -1505,14 +1536,14 @@ Art. 29
 
 Einstweilige Bestimmungen über handelsbezogene Angelegenheiten
 
-(1) Dieser Artikel findet auf den Handel mit Primärenergieträgern und Energieerzeugnissen Anwendung, solange eine Vertragspartei nicht Vertragspartei des GATT
-und der dazugehörigen Rechtsinstrumente ist.
+(1) Dieser Artikel findet auf den Handel mit Primärenergieträgern und Energieerzeugnissen Anwendung, solange eine Vertragspartei nicht Vertragspartei des
+GATT und der dazugehörigen Rechtsinstrumente ist.
 (2) a) Der Handel mit Primärenergieträgern und Energieerzeugnissen zwischen
 Vertragsparteien, von denen wenigstens eine nicht Vertragspartei des GATT
 oder eines in Frage kommenden dazugehörigen Rechtsinstruments ist, wird
 vorbehaltlich der Buchstaben b und c und der in Anlage G vorgesehenen
 Ausnahmen und Regeln durch die Bestimmungen des GATT 1947 und der
-dazugehörigen Rechtsinstrumente geregelt, wie sie am 1. März 1994 angewandt wurden und in bezug auf die Primärenergieträger und Energieerzeugnisse von den Vertragsparteien des GATT 1947 untereinander praktiziert
+dazugehörigen Rechtsinstrumente geregelt, wie sie am 1. März 1994 angewandt wurden und in Bezug auf die Primärenergieträger und Energieerzeugnisse von den Vertragsparteien des GATT 1947 untereinander praktiziert
 werden, als seien alle Vertragsparteien zugleich Vertragsparteien des GATT
 1947 und der dazugehörigen Rechtsinstrumente.
 b)
@@ -1527,11 +1558,12 @@ c)
 Für den Handel zwischen zwei Vertragsparteien des GATT findet Buchstabe a keine Anwendung, wenn eine der Vertragsparteien nicht Vertragspartei des GATT 1947 ist.
 
 (3) Jeder Unterzeichner dieses Vertrags und jeder Staat oder jede Organisation der
-regionalen Wirtschaftsintegration, die diesem Vertrag beitreten, überlassen dem Sekretariat bei der Unterzeichnung oder bei Hinterlegung ihrer Beitrittsurkunde eine
+regionalen Wirtschaftsintegration, die diesem Vertrag beitreten, überlassen dem
+Sekretariat bei der Unterzeichnung oder bei Hinterlegung ihrer Beitrittsurkunde eine
 Liste sämtlicher Zollsätze und sonstiger Abgaben, die bei der Einfuhr oder Ausfuhr
-auf Primärenergieträger und Energieerzeugnisse erhoben werden, und teilen die Höhe dieser Zollsätze und Abgaben mit, wie sie an dem Tag der Unterzeichnung oder
-der Hinterlegung gültig ist. Änderungen dieser Zollsätze oder sonstigen Abgaben
-werden dem Sekretariat notifiziert, das die Vertragsparteien davon unterrichtet.
+auf Primärenergieträger und Energieerzeugnisse erhoben werden, und teilen die
+Höhe dieser Zollsätze und Abgaben mit, wie sie an dem Tag der Unterzeichnung
+oder der Hinterlegung gültig ist. Änderungen dieser Zollsätze oder sonstigen Abgaben werden dem Sekretariat notifiziert, das die Vertragsparteien davon unterrichtet.
 (4) Jede Vertragspartei bemüht sich, Zollsätze oder sonstige Abgaben, die bei der
 Einfuhr oder Ausfuhr erhoben werden, nicht zu erhöhen
 a)
@@ -1543,7 +1575,6 @@ falls die Vertragspartei Vertragspartei des GATT ist;
 31
 
 0.730.0
-
 b)
 
 Energie
@@ -1570,9 +1601,11 @@ dieser Vertragsparteien in Betracht gezogen hat.
 (6) Die Unterzeichner verpflichten sich, spätestens am 1. Januar 1995 Verhandlungen aufzunehmen mit dem Ziel, angesichts der Entwicklungen im System des Welthandels bis zum 1. Januar 1998 einen Text zur Änderung dieses Vertrags zum Abschluss zu bringen, der nach Massgabe der darin festgelegten Bedingungen jede
 Vertragspartei verpflichtet, die Zölle oder Abgaben nicht über die in der Änderung
 vorgeschriebene Höhe hinaus zu erhöhen.
-(7) Anlage D gilt für Streitigkeiten über die Einhaltung von Bestimmungen, die nach
-diesem Artikel auf den Handel anwendbar sind, und – sofern nicht beide Vertragsparteien etwas anderes vereinbaren – für Streitigkeiten über die Einhaltung des Artikels 5 zwischen Vertragsparteien, von denen mindestens eine nicht Vertragspartei
-des GATT ist; Anlage D findet jedoch keine Anwendung auf eine Streitigkeit zwischen Vertragsparteien, die im wesentlichen im Rahmen einer Übereinkunft entsteht,
+(7) Anlage D gilt für Streitigkeiten über die Einhaltung von Bestimmungen, die
+nach diesem Artikel auf den Handel anwendbar sind, und – sofern nicht beide Vertragsparteien etwas anderes vereinbaren – für Streitigkeiten über die Einhaltung des
+Artikels 5 zwischen Vertragsparteien, von denen mindestens eine nicht Vertragspartei des GATT ist; Anlage D findet jedoch keine Anwendung auf eine Streitigkeit
+zwischen Vertragsparteien, die im wesentlichen im Rahmen einer Übereinkunft
+entsteht,
 a)
 
 welche in Übereinstimmung mit Absatz 2 Buchstabe b und Anlage TFU notifiziert worden ist und deren sonstige Erfordernisse erfüllt oder
@@ -1588,9 +1621,8 @@ Entwicklungen in den internationalen Handelsvereinbarungen
 Die Vertragsparteien verpflichten sich, im Licht der Ergebnisse der Uruguay-Runde
 über die multilateralen Handelsverhandlungen, die hauptsächlich in der am 15. April
 1994 in Marrakesch beschlossenen Schlussakte enthalten sind, spätestens am 1. Juli
-1995 oder bei Inkrafttreten dieses Vertrags, falls dieser Zeitpunkt später liegt,
-Überlegungen über angemessene Änderungen dieses Vertrags anzustellen mit dem
-Ziel, etwaige Änderungen durch die Chartakonferenz beschliessen zu lassen.
+1995 oder bei Inkrafttreten dieses Vertrags, falls dieser Zeitpunkt später liegt, Überlegungen über angemessene Änderungen dieses Vertrags anzustellen mit dem Ziel,
+etwaige Änderungen durch die Chartakonferenz beschliessen zu lassen.
 
 32
 
@@ -1637,7 +1669,6 @@ wird der Beschluss über diesen Antrag auf Änderung der Anlage T von der Charta
 a)
 
 die Durchführung einer in Anlage T aufgeführten Massnahme und ihre allgemeinen Fortschritte im Hinblick auf die vollständige Erfüllung ihrer Verpflichtungen;
-
 33
 
 0.730.0
@@ -1654,8 +1685,7 @@ c)
 
 das Bedürfnis einer technischen Hilfe, um den Abschluss der Etappen nach
 Anlage T, die für die vollständige Durchführung dieses Vertrags erforderlich
-sind, zu erleichtern, oder das unter Buchstabe b festgestellte Problem zu
-überwinden sowie andere notwendige marktorientierte Reformen und die
+sind, zu erleichtern, oder das unter Buchstabe b festgestellte Problem zu überwinden sowie andere notwendige marktorientierte Reformen und die
 Modernisierung ihres Energiebereichs zu fördern;
 
 d)
@@ -1699,27 +1729,28 @@ dann Vertragspartei eines Protokolls oder einer Erklärung werden, wenn sie glei
 Protokoll geltenden Schlussbestimmungen in dem betreffenden Protokoll festgelegt.
 (5) Ein Protokoll gilt nur für die Vertragsparteien, die zustimmen, durch das Protokoll gebunden zu sein; es lässt die Rechte und Pflichten der Vertragsparteien, die
 nicht Vertragsparteien des Protokolls sind, unberührt.
-
 34
 
 Energiecharta – Vertrag
 
 0.730.0
 
-(6) a) Ein Protokoll kann der Chartakonferenz und dem Sekretariat Aufgaben zuweisen; die Zuweisung darf jedoch nicht durch eine Änderung eines Protokolls erfolgen, sofern die Änderung nicht durch die Chartakonferenz gebilligt wurde; die Billigung durch die Chartakonferenz unterliegt nicht einer
+(6) a) Ein Protokoll kann der Chartakonferenz und dem Sekretariat Aufgaben
+zuweisen; die Zuweisung darf jedoch nicht durch eine Änderung eines Protokolls erfolgen, sofern die Änderung nicht durch die Chartakonferenz gebilligt wurde; die Billigung durch die Chartakonferenz unterliegt nicht einer
 nach Buchstabe b genehmigten Bestimmung des Protokolls.
 b)
 
 Art. 34
 
 Ein Protokoll, das von der Chartakonferenz zu fassende Beschlüsse vorsieht,
-kann vorbehaltlich des Buchstabens a in bezug auf diese Beschlüsse folgendes vorsehen:
+kann vorbehaltlich des Buchstabens a in Bezug auf diese Beschlüsse folgendes vorsehen:
 i) andere als in Artikel 36 enthaltene Abstimmungsvorschriften;
 ii) nur Vertragsparteien des Protokolls gelten als Vertragsparteien im Sinne des Artikels 36 oder sind aufgrund der im Protokoll vorgesehenen
 Regeln stimmberechtigt.
 Energiechartakonferenz
 
-(1) Die Vertragsparteien kommen regelmässig in einer Energiechartakonferenz zusammen (in diesem Vertrag als «Chartakonferenz» bezeichnet), zu der jede Vertragspartei einen Vertreter entsenden kann. Ordentliche Sitzungen werden in den
+(1) Die Vertragsparteien kommen regelmässig in einer Energiechartakonferenz
+zusammen (in diesem Vertrag als «Chartakonferenz» bezeichnet), zu der jede Vertragspartei einen Vertreter entsenden kann. Ordentliche Sitzungen werden in den
 von der Chartakonferenz festgelegten Abständen einberufen.
 (2) Ausserordentliche Sitzungen der Chartakonferenz können zu den von der Chartakonferenz bestimmten Zeiten oder auf schriftliches Ersuchen einer Vertragspartei
 einberufen werden; allerdings muss das Ersuchen innerhalb von sechs Wochen,
@@ -1746,8 +1777,8 @@ sie prüft und beschliesst die vom Sekretariat auszuführenden Arbeitsprogramme;
 
 e)
 
-sie prüft und genehmigt den Jahresabschluss und den jährlichen Haushalt
-des Sekretariats;
+sie prüft und genehmigt den Jahresabschluss und den jährlichen Haushalt des
+Sekretariats;
 
 f)
 
@@ -1825,9 +1856,10 @@ Energiecharta – Vertrag
 
 (3) Das Sekretariat ist bei der Wahrnehmung seiner Aufgaben der Chartakonferenz
 gegenüber verantwortlich und erstattet ihr Bericht.
-(4) Das Sekretariat gewährt der Chartakonferenz alle erforderliche Unterstützung bei
-der Erfüllung ihrer Pflichten und führt die Aufgaben aus, die ihm in diesem Vertrag
-oder den Protokollen beziehungsweise von der Chartakonferenz zugewiesen werden.
+(4) Das Sekretariat gewährt der Chartakonferenz alle erforderliche Unterstützung
+bei der Erfüllung ihrer Pflichten und führt die Aufgaben aus, die ihm in diesem
+Vertrag oder den Protokollen beziehungsweise von der Chartakonferenz zugewiesen
+werden.
 (5) Das Sekretariat kann die Verwaltungs- und Vertragsvereinbarungen treffen, die
 für eine reibungslose Erledigung seiner Aufgaben erforderlich sind.
 Art. 36
@@ -1835,7 +1867,8 @@ Art. 36
 Abstimmung
 
 (1) Für Beschlüsse der Chartakonferenz ist Einstimmigkeit der auf der Sitzung der
-Chartakonferenz anwesenden und abstimmenden Vertragsparteien in folgenden Angelegenheiten erforderlich:
+Chartakonferenz anwesenden und abstimmenden Vertragsparteien in folgenden
+Angelegenheiten erforderlich:
 a)
 
 Annahme von Änderungen dieses Vertrags, ausgenommen Änderungen der
@@ -1869,16 +1902,20 @@ in allen sonstigen Angelegenheiten, über die sie im Rahmen dieses Vertrags besc
 mit der qualifizierten Mehrheit der Vertragsparteien gefasst, deren berechnete Beiträge nach Anlage B zusammen mindestens drei Viertel der gesamten berechneten
 Beiträge ausmachen.
 (3) Beschlüsse über Angelegenheiten nach Artikel 34 Absatz 7 werden mit Dreiviertelmehrheit der Vertragsparteien gefasst.
-(4) Ausser in den in Absatz 1 Buchstaben a bis f sowie in den Absätzen 2 und 3 genannten Fällen und vorbehaltlich des Absatzes 6, werden die in diesem Vertrag vorgesehenen Beschlüsse mit Dreiviertelmehrheit der auf der Sitzung der Chartakonferenz, auf der die Angelegenheit zur Abstimmung kommt, anwesenden und abstimmenden Vertragsparteien gefasst.
-(5) Im Sinne dieses Artikels bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden und mit Ja oder Nein stimmenden Vertragsparteien; die
-Chartakonferenz kann allerdings eine Geschäftsordnung beschliessen, wonach die
-Vertragsparteien solche Beschlüsse auch auf dem Korrespondenzweg fassen können.
+(4) Ausser in den in Absatz 1 Buchstaben a bis f sowie in den Absätzen 2 und 3
+genannten Fällen und vorbehaltlich des Absatzes 6, werden die in diesem Vertrag
+vorgesehenen Beschlüsse mit Dreiviertelmehrheit der auf der Sitzung der Chartakonferenz, auf der die Angelegenheit zur Abstimmung kommt, anwesenden und
+abstimmenden Vertragsparteien gefasst.
+
 37
 
 0.730.0
 
 Energie
 
+(5) Im Sinne dieses Artikels bedeutet «anwesende und abstimmende Vertragsparteien» die anwesenden und mit Ja oder Nein stimmenden Vertragsparteien; die
+Chartakonferenz kann allerdings eine Geschäftsordnung beschliessen, wonach die
+Vertragsparteien solche Beschlüsse auch auf dem Korrespondenzweg fassen können.
 (6) Ausser in dem in Absatz 2 vorgesehenen Fall ist ein Beschluss im Sinne dieses
 Artikels nur gültig, wenn er von der einfachen Mehrheit der Vertragsparteien getragen wird.
 (7) Eine Organisation der regionalen Wirtschaftsintegration hat bei Abstimmungen
@@ -1902,7 +1939,8 @@ modifiziert werden.
 (4) Ein Protokoll sieht vor, dass die sich aus dem Protokoll ergebenden Kosten des
 Sekretariats von den Vertragsparteien des Protokolls getragen werden.
 (5) Die Chartakonferenz kann ausserdem freiwillige Beiträge von einer oder mehreren Vertragsparteien oder aus anderen Quellen annehmen. Kosten, die aus solchen
-Beiträgen gedeckt werden, gelten nicht als Kosten des Sekretariats im Sinne des Absatzes 3.
+Beiträgen gedeckt werden, gelten nicht als Kosten des Sekretariats im Sinne des
+Absatzes 3.
 
 Teil VIII
 Schlussbestimmungen
@@ -1912,42 +1950,44 @@ Unterzeichnung
 
 Dieser Vertrag liegt für Staaten und für Organisationen der regionalen Wirtschaftsintegration, welche die Charta unterzeichnet haben, vom 17. Dezember 1994 bis
 zum 16. Juni 1995 in Lissabon zur Unterzeichnung auf.
-Art. 39
-
-Ratifikation, Annahme oder Genehmigung
-
-Dieser Vertrag bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichner. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden
-beim Verwahrer hinterlegt.
 
 38
 
 Energiecharta – Vertrag
 
-Art. 40
+Art. 39
 
 0.730.0
+
+Ratifikation, Annahme oder Genehmigung
+
+Dieser Vertrag bedarf der Ratifikation, Annahme oder Genehmigung durch die
+Unterzeichner. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden
+beim Verwahrer hinterlegt.
+Art. 40
 
 Anwendung auf Gebiete
 
 (1) Ein Staat oder eine Organisation der regionalen Wirtschaftsintegration kann bei
 der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem
-Beitritt beim Verwahrer die Erklärung hinterlegen, dass der Vertrag für ihn beziehungsweise für sie in bezug auf alle Gebiete oder auf eines oder mehrere von ihnen
+Beitritt beim Verwahrer die Erklärung hinterlegen, dass der Vertrag für ihn beziehungsweise für sie in Bezug auf alle Gebiete oder auf eines oder mehrere von ihnen
 verbindlich ist, für deren internationale Beziehungen der Staat beziehungsweise die
 Organisation verantwortlich ist. Die Erklärung wird zu dem Zeitpunkt wirksam, zu
 dem der Vertrag für die betreffende Vertragspartei in Kraft tritt.
-(2) Jede Vertragspartei kann sich zu einem späteren Zeitpunkt durch eine beim Verwahrer hinterlegte Erklärung im Rahmen dieses Vertrags in bezug auf weitere in der
+(2) Jede Vertragspartei kann sich zu einem späteren Zeitpunkt durch eine beim Verwahrer hinterlegte Erklärung im Rahmen dieses Vertrags in Bezug auf weitere in der
 Erklärung genannte Gebiete binden. Der Vertrag tritt für ein solches Gebiet am
 neunzigsten Tag nach Eingang der Erklärung beim Verwahrer in Kraft.
-(3) Eine nach den Absätzen 1 und 2 abgegebene Erklärung in bezug auf ein in der
+(3) Eine nach den Absätzen 1 und 2 abgegebene Erklärung in Bezug auf ein in der
 Erklärung genanntes Gebiet kann durch eine Notifikation an den Verwahrer zurückgenommen werden. Die Rücknahme wird vorbehaltlich der Anwendbarkeit des Artikels 47 Absatz 3 nach Ablauf eines Jahres nach Eingang der Notifikation beim Verwahrer wirksam.
 (4) Der Begriff «Gebiet» in Artikel 1 Nummer 10 ist so auszulegen, dass er auch in
-bezug auf jede nach diesem Artikel hinterlegte Erklärung gilt.
+Bezug auf jede nach diesem Artikel hinterlegte Erklärung gilt.
 Art. 41
 
 Beitritt
 
 Dieser Vertrag steht für Staaten und für Organisationen der regionalen Wirtschaftsintegration, welche die Charta unterzeichnet haben, von dem Tag an, an dem die
-Unterzeichnung des Vertrags beendet ist, unter den von der Chartakonferenz zu genehmigenden Bedingungen zum Beitritt offen. Die Beitrittsurkunden werden beim
+Unterzeichnung des Vertrags beendet ist, unter den von der Chartakonferenz zu
+genehmigenden Bedingungen zum Beitritt offen. Die Beitrittsurkunden werden beim
 Verwahrer hinterlegt.
 Art. 42
 
@@ -1960,19 +2000,18 @@ dem sie zur Annahme durch die Chartakonferenz vorgeschlagen wird.
 sie allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung vor.
 (4) Die Ratifikations-, Annahme- oder Genehmigungsurkunden von Änderungen
 dieses Vertrags werden beim Verwahrer hinterlegt. Die Änderungen treten zwischen
+39
+
+0.730.0
+
+Energie
+
 den Vertragsparteien, die sie ratifiziert, angenommen oder genehmigt haben, am
 neunzigsten Tag nach dem Tag in Kraft, an dem die Ratifikations-, Annahme- oder
 Genehmigungsurkunden von mindestens drei Vierteln der Vertragsparteien beim
 Verwahrer hinterlegt worden sind. Danach treten die Änderungen für jede weitere
 Vertragspartei am neunzigsten Tag nach Hinterlegung ihrer Urkunde der Ratifikation, Annahme oder Genehmigung der Änderungen in Kraft.
-
-39
-
-0.730.0
-
 Art. 43
-
-Energie
 
 Assoziierungsabkommen
 
@@ -1994,33 +2033,35 @@ Organisation der regionalen Wirtschaftsintegration, welche die Charta bis zum
 diesen Vertrag nach Hinterlegung der dreissigsten Ratifikations-, Annahme- oder
 Genehmigungsurkunde ratifizieren, annehmen oder genehmigen, tritt der Vertrag am
 neunzigsten Tag nach Hinterlegung der Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde des Staates beziehungsweise der Organisationen der regionalen Wirtschaftsintegration in Kraft.
-(3) Im Sinne des Absatzes 1 zählt jede Urkunde, die von einer Organisation der regionalen Wirtschaftsintegration hinterlegt wird, nicht zusätzlich zu den von ihren
+(3) Im Sinne des Absatzes 1 zählt jede Urkunde, die von einer Organisation der
+regionalen Wirtschaftsintegration hinterlegt wird, nicht zusätzlich zu den von ihren
 Mitgliedstaaten hinterlegten Urkunden.
 Art. 45
 
 Vorläufige Anwendung
 
-(1) Jeder Unterzeichner ist damit einverstanden, diesen Vertrag bis zum Inkrafttreten
-für den Unterzeichner nach Art. 44 in dem Masse vorläufig anzuwenden, in dem die
-vorläufige Anwendung nicht mit seiner Verfassung und seinen Gesetzen und sonstigen Rechtsvorschriften unvereinbar ist.
+(1) Jeder Unterzeichner ist damit einverstanden, diesen Vertrag bis zum Inkrafttreten für den Unterzeichner nach Art. 44 in dem Masse vorläufig anzuwenden, in dem
+die vorläufige Anwendung nicht mit seiner Verfassung und seinen Gesetzen und
+sonstigen Rechtsvorschriften unvereinbar ist.
 (2) a) Ungeachtet des Absatzes 1 kann jeder Unterzeichner bei der Unterzeichnung
 gegenüber dem Verwahrer die Erklärung abgeben, dass er nicht in der Lage
 ist, der vorläufigen Anwendung zuzustimmen. Die in Absatz 1 enthaltene
-Verpflichtung gilt nicht für den Unterzeichner, der eine solche Erklärung
-abgibt. Er kann die Erklärung jederzeit durch schriftliche Notifikation an
-den Verwahrer zurücknehmen.
-b)
+Verpflichtung gilt nicht für den Unterzeichner, der eine solche Erklärung ab-
 
 40
+
+Energiecharta – Vertrag
+
+0.730.0
+
+gibt. Er kann die Erklärung jederzeit durch schriftliche Notifikation an den
+Verwahrer zurücknehmen.
+b)
 
 Weder ein Unterzeichner, der eine Erklärung nach Buchstabe a abgibt, noch
 die Investoren des Unterzeichners können die Vergünstigungen der vorläufigen Anwendung nach Absatz 1 in Anspruch nehmen.
 
-Energiecharta – Vertrag
-
 c)
-
-0.730.0
 
 Ungeachtet des Buchstabens a wendet ein Unterzeichner, der eine Erklärung
 nach Buchstabe a abgibt, bis zum Inkrafttreten des Vertrags für diesen Unterzeichner nach Artikel 44 den Teil VII vorläufig an, soweit die vorläufige
@@ -2033,7 +2074,7 @@ beim Verwahrer wirksam.
 b)
 
 Beendet ein Unterzeichner die vorläufige Anwendung nach Buchstabe a, so
-bleibt seine Verpflichtung aus Absatz 1, die Teile III und V in bezug auf Investitionen, die Investoren anderer Unterzeichner in seinem Gebiet während
+bleibt seine Verpflichtung aus Absatz 1, die Teile III und V in Bezug auf Investitionen, die Investoren anderer Unterzeichner in seinem Gebiet während
 der vorläufigen Anwendung des Vertrags vorgenommen haben, dennoch bestehen, und zwar für die Dauer von zwanzig Jahren nach dem Tag des Wirksamwerdens der Beendigung, sofern in Buchstabe c nichts anderes vorgesehen ist.
 
 c)
@@ -2053,19 +2094,18 @@ Anlage B durch die Unterzeichner enden mit dem Inkrafttreten dieses Vertrags.
 (7) Ein Staat oder eine Organisation der regionalen Wirtschaftsintegration, die diesem Vertrag nach Artikel 41 beitreten, bevor er in Kraft getreten ist, geniessen bis
 zum Inkrafttreten des Vertrags die Rechte eines Unterzeichners und übernehmen
 auch die Verpflichtungen eines Unterzeichners aufgrund dieses Artikels.
-Art. 46
-
-Vorbehalte
-
-Vorbehalte zu diesem Vertrag sind nicht zulässig.
 
 41
 
 0.730.0
-
-Art. 47
+Art. 46
 
 Energie
+
+Vorbehalte
+
+Vorbehalte zu diesem Vertrag sind nicht zulässig.
+Art. 47
 
 Rücktritt
 
@@ -2097,7 +2137,8 @@ Art. 50
 Verbindliche Wortlaute
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten diesen Vertrag in deutscher, englischer, französischer, italienischer, russischer und spanischer
-Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift unterschrieben, die bei der Regierung der Portugiesischen Republik hinterlegt wird.
+Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift
+unterschrieben, die bei der Regierung der Portugiesischen Republik hinterlegt wird.
 Geschehen zu Lissabon am 17. Dezember 1994.
 (Es folgen die Unterschriften)
 
@@ -2110,6 +2151,7 @@ Energiecharta – Vertrag
 1. Anlage EM
 
 Primärenergieträger und Energieerzeugnisse
+
 (nach Artikel 1 Nummer 4)
 Kernenergie
 
@@ -2118,8 +2160,10 @@ Kernenergie
 28.44
 
 Kohle, Erdgas,
+27.01
 Erdöl und Erdölerzeugnisse,
 elektrischer
+27.02
 Strom
 
 Uran- oder Thoriumerze und deren Konzentrate:
@@ -2129,9 +2173,12 @@ Uranerze und ihre Konzentrate
 Thoriumerze und ihre Konzentrate
 Radioaktive chemische Elemente und radioaktive
 Isotope (einschliesslich der spaltbaren und brütbaren
-chemischen Elemente oder Isotope) und ihre Verbindungen; Mischungen und Rückstände, die diese Erzeugnisse enthalten:
+chemischen Elemente oder Isotope) und ihre
+Verbindungen; Mischungen und Rückstände, die
+diese Erzeugnisse enthalten:
 28.44.10
-natürliches Uran und seine Verbindungen
+natürliches Uran und seine
+Verbindungen
 28.44.20
 an U235 angereichertes Uran und
 seine Verbindungen; Plutonium und
@@ -2148,14 +2195,8 @@ und Verbindungen als die der Unterposition 28.44.10, 28.44.20 oder
 verbrauchte (bestrahlte) Brennstoffelemente (Kartuschen) von Kernreaktoren
 28.45.10
 schweres Wasser (Deuteriumoxid)
-
-27.01
-
 Steinkohle, Steinkohlebriketts und ähnliche aus
 Steinkohle gewonnene feste Brennstoffe
-
-27.02
-
 Braunkohle, auch agglomeriert, ausgenommen Gagat
 (Jett)
 
@@ -2191,12 +2232,16 @@ Energie
 27.07
 
 Öle und andere Erzeugnisse der Destillation des
-Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen das Gewicht der aromatischen Bestandteile grösser ist als das Gewicht der nichtaromatischen Bestandteile (z. B. Benzol, Tulol, Xylol,
-Naphtalin, andere Mischungen aromatischer Kohlenwasserstoffe, Phenole, Kreosotöle und andere)
+Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen das Gewicht der aromatischen
+Bestandteile grösser ist als das Gewicht der nichtaromatischen Bestandteile (z. B. Benzol, Tulol,
+Xylol, Naphtalin, andere Mischungen aromatischer
+Kohlenwasserstoffe, Phenole, Kreosotöle und
+andere)
 
 27.08
 
-Pech und Pechkoks aus Steinkohlenteer oder anderen Mineralteeren
+Pech und Pechkoks aus Steinkohlenteer oder anderen
+Mineralteeren
 
 27.09
 
@@ -2204,7 +2249,8 @@ Erdöl und Öl aus bituminösen Mineralien, roh
 
 27.10
 
-Erdöl und Öl aus bituminösen Mineralien, ausgenommen rohe Öle
+Erdöl und Öl aus bituminösen Mineralien,
+ausgenommen rohe Öle
 
 27.11
 
@@ -2230,7 +2276,8 @@ Naturbitumen und Naturasphalt; bituminöse oder ölhaltige Schiefer und Sande; A
 
 27.15
 
-Bituminöse Mischungen auf der Grundlage von Naturasphalt oder Naturbitumen, Bitumen aus Erdöl,
+Bituminöse Mischungen auf der Grundlage von
+Naturasphalt oder Naturbitumen, Bitumen aus Erdöl,
 Mineralteer oder Mineralteerpech (z. B. Asphaltmastix, Verschnittbitumen)
 
 27.16
@@ -2239,7 +2286,8 @@ Elektrischer Strom
 
 44.01.10
 
-Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln und ähnlichen Formen
+Brennholz in Form von Rundlingen, Scheiten,
+Zweigen, Reisigbündeln und ähnlichen Formen
 
 44.02
 
@@ -2249,22 +2297,25 @@ Nüssen), auch zusammengepresst
 Energiecharta – Vertrag
 
 0.730.0
-
 2. Anlage NI
 
-Primärenergieträger und Energieerzeugnisse, die nicht unter
-den Begriff «Wirtschaftstätigkeit im Energiebereich» fallen
+Primärenergieträger und Energieerzeugnisse, die nicht unter den
+Begriff «Wirtschaftstätigkeit im Energiebereich» fallen
 (nach Artikel 1 Nummer 5)
-
 27.07
 
 Öle und andere Erzeugnisse der Destillation des
-Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen das Gewicht der aromatischen Bestandteile grösser ist als das Gewicht der nichtaromatischen Bestandteile (z.B. Benzol, Toluol, Xylol,
-Naphtalin, andere Mischungen aromatischer Kohlenwasserstoffe, Phenole, Kreosotöle und andere)
+Hochtemperatur-Steinkohlenteers; ähnliche
+Erzeugnisse, in denen das Gewicht der aromatischen
+Bestandteile grösser ist als das Gewicht der nichtaromatischen Bestandteile (z.B. Benzol, Toluol,
+Xylol, Naphtalin, andere Mischungen aromatischer
+Kohlenwasserstoffe, Phenole, Kreosotöle und
+andere)
 
 44.01.10
 
-Brennholz in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln und ähnlichen Formen
+Brennholz in Form von Rundlingen, Scheiten,
+Zweigen, Reisigbündeln und ähnlichen Formen
 
 44.02
 
@@ -2281,7 +2332,6 @@ Energie
 
 Notifikation und Übergangsbestimmungen (TRIMs)
 (nach Artikel 5 Absatz 4)
-
 (1) Jede Vertragspartei notifiziert dem Sekretariat alle handelsbezogenen Investitionsmassnahmen, die sie anwendet und die mit den Bestimmungen des Artikels 5
 nicht in Einklang stehen, binnen
 a)
@@ -2294,10 +2344,12 @@ b)
 12 Monate nach Inkrafttreten dieses Vertrages, wenn die Vertragspartei keine Vertragspartei des GATT ist.
 
 Handelsbezogene Investitionsmassnahmen mit allgemeinem oder besonderem Anwendungsbereich sind zusammen mit ihren Hauptmerkmalen zu notifizieren.
-(2) Im Falle von handelsbezogenen Investitionsmassnahmen, die nach Ermessen angewandt werden, ist jede besondere Anwendung zu notifizieren. Informationen, die
-berechtigte wirtschaftliche Interessen einzelner Unternehmen berühren, brauchen
-nicht offengelegt zu werden.
-(3) Jede Vertragspartei hebt alle nach Absatz 1 notifizierten handelsbezogenen Investitionsmassnahmen auf, und zwar binnen
+(2) Im Falle von handelsbezogenen Investitionsmassnahmen, die nach Ermessen
+angewandt werden, ist jede besondere Anwendung zu notifizieren. Informationen,
+die berechtigte wirtschaftliche Interessen einzelner Unternehmen berühren, brauchen
+nicht offen gelegt zu werden.
+(3) Jede Vertragspartei hebt alle nach Absatz 1 notifizierten handelsbezogenen
+Investitionsmassnahmen auf, und zwar binnen
 a)
 
 2 Jahren nach Inkrafttreten dieses Vertrags, wenn die Vertragspartei eine
@@ -2321,13 +2373,13 @@ b)
 wenn eine solche Anwendung notwendig ist, um eine Verzerrung der Wettbewerbsbedingungen zwischen der neuen Investition und den bestehenden
 Unternehmen zu vermeiden.
 
-Alle solchen für neue Investitionen geltenden handelsbezogenen Investitionsmassnahmen werden dem Sekretariat notifiziert. Die Bedingungen für solche handelsbezogenen Investitionsmassnahmen müssen in ihren Auswirkungen auf die Wettbe46
+Alle solchen für neue Investitionen geltenden handelsbezogenen Investitionsmassnahmen werden dem Sekretariat notifiziert. Die Bedingungen für solche handels46
 
 Energiecharta – Vertrag
 
 0.730.0
 
-werbsfähigkeit den für die bestehenden Unternehmen geltenden Bedingungen entsprechen und zur gleichen Zeit auslaufen.
+bezogenen Investitionsmassnahmen müssen in ihren Auswirkungen auf die Wettbewerbsfähigkeit den für die bestehenden Unternehmen geltenden Bedingungen entsprechen und zur gleichen Zeit auslaufen.
 (6) Tritt ein Staat oder eine Organisation der regionalen Wirtschaftsintegration diesem Vertrag nach dessen Inkrafttreten bei,
 a)
 
@@ -2351,17 +2403,13 @@ Energie
 Liste der Vertragsparteien, die bei einem Transit die
 Einbeziehung von mindestens 3 verschiedenen Gebieten fordern
 (nach Artikel 7 Absatz 10 Buchstabe a)
-
-1.
+1. Kanada und die Vereinigten Staaten von Amerika
 
 48
-
-Kanada und die Vereinigten Staaten von Amerika
 
 Energiecharta – Vertrag
 
 0.730.0
-
 5. Anlage VC
 
 Liste der Vertragsparteien, die freiwillig bindende
@@ -2380,109 +2428,36 @@ Liste der Vertragsparteien, die einem Investor nicht
 erlauben, dieselbe Streitigkeit später nach Artikel 26 erneut
 einem internationalen Schiedsgericht vorzulegen
 (nach Artikel 26 Absatz 3 Buchstabe b Ziffer i)
-
-1.
-
-Australien
-
-2.
-
-Aserbeidschan
-
-3.
-
-Bulgarien
-
-4.
-
-Kanada
-
-5.
-
-Kroatien
-
-6.
-
-Zypern
-
-7.
-
-Tschechische Republik
-
-8.
-
-Europäische Gemeinschaften
-
-9.
-
-Finnland
-
-10.
-
-Griechenland
-
-11.
-
-Ungarn
-
-12.
-
-Irland
-
-13.
-
-Italien
-
-14.
-
-Japan
-
-15.
-
-Kasachstan
-
-16.
-
-Norwegen
-
-17.
-
-Polen
-
-18.
-
-Portugal
-
-19.
-
-Rumänien
-
-20.
-
-Russische Föderation
-
-21.
-
-Slowenien
-
-22.
-
-Spanien
-
-23.
-
-Schweden
-
-24.
-
-Vereinigte Staaten von Amerika
+1. Australien
+2. Aserbeidschan
+3. Bulgarien
+4. Kanada
+5. Kroatien
+6. Zypern
+7. Tschechische Republik
+8. Europäische Gemeinschaften
+9. Finnland
+10. Griechenland
+11. Ungarn
+12. Irland
+13. Italien
+14. Japan
+15. Kasachstan
+16. Norwegen
+17. Polen
+18. Portugal
+19. Rumänien
+20. Russische Föderation
+21. Slowenien
+22. Spanien
+23. Schweden
+24. Vereinigte Staaten von Amerika
 
 50
 
 Energiecharta – Vertrag
 
 0.730.0
-
 7. Anlage IA
 
 Liste der Vertragsparteien, die einem Investor oder
@@ -2490,22 +2465,10 @@ einer Vertragspartei nicht erlauben, eine Streitigkeit über den
 letzten Satz des Artikels 10 Absatz 1 einem internationalen
 Schiedsgericht vorzulegen
 (nach Artikel 26 Absatz 3 Buchstabe c und Artikel 27 Absatz 2)
-
-1.
-
-Australien
-
-2.
-
-Kanada
-
-3.
-
-Ungarn
-
-4.
-
-Norwegen
+1. Australien
+2. Kanada
+3. Ungarn
+4. Norwegen
 
 51
 
@@ -2518,16 +2481,9 @@ Energie
 Besonderes Verfahren der Streitbeilegung für regionale und
 örtliche Regierungs- und Verwaltungsstellen
 (nach Artikel 27 Absatz 3 Buchstabe i)
-
 Teil I
-1.
-
-Kanada
-
-2.
-
-Australien
-
+1. Kanada
+2. Australien
 Teil II
 (1) Falls das Gericht in einem Schiedsspruch feststellt, dass eine Massnahme einer
 regionalen oder örtlichen Regierungs- oder Verwaltungsstelle einer Vertragspartei
@@ -2537,20 +2493,23 @@ stehende Abhilfemassnahmen, um die Einhaltung des Vertrags bezüglich der Massna
 (2) Die verantwortliche Partei notifiziert dem Sekretariat binnen 30 Tagen, nachdem
 der Schiedsspruch ergangen ist, in schriftlicher Form die von ihr beabsichtigten
 Schritte zur Einhaltung des Vertrags hinsichtlich der Massnahme. Das Sekretariat
-legt die Notifikation zum frühestmöglichen Zeitpunkt der Charta-Konferenz vor,
-und zwar spätestens auf der Tagung der Konferenz, die dem Eingang der Notifikation folgt. Ist es praktisch unmöglich, die Einhaltung des Vertrags sogleich zu gewährleisten, so wird der verantwortlichen Partei hierfür eine angemessene Frist eingeräumt. Die Frist wird von beiden Streitparteien vereinbart. Kommt eine solche
+legt die Notifikation zum frühestmöglichen Zeitpunkt der Charta-Konferenz vor, und
+zwar spätestens auf der Tagung der Konferenz, die dem Eingang der Notifikation
+folgt. Ist es praktisch unmöglich, die Einhaltung des Vertrags sogleich zu gewährleisten, so wird der verantwortlichen Partei hierfür eine angemessene Frist eingeräumt. Die Frist wird von beiden Streitparteien vereinbart. Kommt eine solche
 Vereinbarung nicht zustande, so schlägt die verantwortliche Partei der Charta-Konferenz eine geeignete Frist zur Genehmigung vor.
 (3) Kommt die verantwortliche Partei innerhalb der angemessenen Frist der Einhaltung des Vertrags hinsichtlich der Massnahme nicht nach, so bemüht sie sich auf
 Antrag der anderen an der Streitigkeit beteiligten Vertragspartei (im folgenden als
 «geschädigte Partei» bezeichnet) um eine Verständigung mit der geschädigten Partei
 über eine angemessene Entschädigung, um die Streitigkeit damit zur beiderseitigen
 Zufriedenheit beizulegen.
-(4) Ist binnen 20 Tagen nach Antragstellung seitens der geschädigten Partei eine angemessene Entschädigung nicht vereinbart worden, so kann die geschädigte Partei
+(4) Ist binnen 20 Tagen nach Antragstellung seitens der geschädigten Partei eine
+angemessene Entschädigung nicht vereinbart worden, so kann die geschädigte Partei
 mit Genehmigung der Charta-Konferenz gegenüber der verantwortlichen Partei den
 Teil ihrer Pflichten aus diesem Vertrag aussetzen, den sie mit den durch die in Frage
 stehende Massnahme versagten Pflichten für gleichwertig hält, und zwar so lange,
 bis die Vertragsparteien sich über eine Lösung ihrer Streitigkeit geeinigt haben oder
-bis die dem Vertrag zuwiderlaufende Massnahme mit dem Vertrag in Einklang gebracht worden ist.
+bis die dem Vertrag zuwiderlaufende Massnahme mit dem Vertrag in Einklang
+gebracht worden ist.
 
 52
 
@@ -2573,12 +2532,13 @@ Pflichten nach diesem Buchstaben zu beantragen, so gibt sie der ChartaKonferenz 
 
 (6) Auf schriftlichen Antrag der verantwortlichen Partei, der an die geschädigte
 Partei und an den Vorsitzenden des Schiedsgerichts, das den Schiedsspruch gefällt
-hat, gerichtet ist, entscheidet das Gericht darüber, ob das Mass der von der geschädigten Partei ausgesetzten Pflichten überhöht ist und wenn ja, um wieviel. Kann das
+hat, gerichtet ist, entscheidet das Gericht darüber, ob das Mass der von der geschädigten Partei ausgesetzten Pflichten überhöht ist und wenn ja, um wie viel. Kann das
 Gericht nicht erneut zusammengesetzt werden, so wird die Entscheidung von einem
 oder mehreren vom Generalsekretär benannten Schiedsrichtern getroffen. Entscheidungen nach diesem Absatz sind innerhalb von 60 Tagen nach Antragstellung an das
 Schiedsgericht oder nach Benennung durch den Generalsekretär abschliessend zu
 treffen. Bis zum Ergehen einer Entscheidung dürfen Pflichten nicht ausgesetzt werden; die Entscheidung ist endgültig und bindend.
-(7) Mit der Aussetzung der Erfüllung von Pflichten gegenüber einer verantwortlichen Partei bemüht sich die geschädigte Partei nach Kräften, die Rechte einer anderen Vertragspartei aus diesem Vertrag nicht zu beeinträchtigen.
+(7) Mit der Aussetzung der Erfüllung von Pflichten gegenüber einer verantwortlichen Partei bemüht sich die geschädigte Partei nach Kräften, die Rechte einer
+anderen Vertragspartei aus diesem Vertrag nicht zu beeinträchtigen.
 
 53
 
@@ -2653,17 +2613,18 @@ b)
 Dazugehörige Rechtsinstrumente
 i) Übereinkommen über technische Handelshemmnisse (Normenkodex)
 Präambel (Absätze eins, acht und neun)
-1.3
-Allgemeine Bestimmungen
-2.6.4
-Ausarbeitung, Annahme und Anwendung von technischen
-Vorschriften und Normen durch Stellen der Zentralregie-
 
 Energiecharta – Vertrag
 
 0.730.0
 
-rung
+1.3
+2.6.4
+
+Allgemeine Bestimmungen
+Ausarbeitung, Annahme und Anwendung von technischen
+Vorschriften und Normen durch Stellen der Zentralregierung
+10.6
 Informationen über technische Vorschriften, Normen und
 Kennzeichnungssysteme
 11.
@@ -2711,7 +2672,8 @@ Einzelstaatliche Rechtsvorschriften
 19.8
 Rücktritt
 19.9
-Nichtanwendung dieses Übereinkommens zwischen bestimmten Unterzeichnern
+Nichtanwendung dieses Übereinkommens zwischen
+bestimmten Unterzeichnern
 19.11
 Sekretariat
 19.12
@@ -2734,20 +2696,18 @@ Streitbeilegung
 Besondere und differenzierte Behandlung der Entwicklungsländer
 22.
 Annahme und Beitritt
-24.
-Inkrafttreten
-25.1
-Einzelstaatliche Rechtsvorschriften
-26.
-Überprüfung
-10.6
-
 55
 
 0.730.0
 
 Energie
 
+24.
+Inkrafttreten
+25.1
+Einzelstaatliche Rechtsvorschriften
+26.
+Überprüfung
 27.
 Änderungen
 28.
@@ -2771,7 +2731,7 @@ Automatische Einfuhrlizenz (Fussnote 2)
 Institutionen, Konsultationen und Streitbeilegung
 5.
 Schlussbestimmungen (ausgenommen Absatz 2)
-vi) Übereinkommen zur Durchführung des Artikels VI (Antidumping-Kodex)
+vi) Übereinkommen zur Durchführung des Artikels VI (AntidumpingKodex)
 13.
 Entwicklungsländer
 14.
@@ -2802,23 +2762,22 @@ Sämtliche Übereinkünfte, Abmachungen, Beschlüsse, Vereinbarungen oder
 andere gemeinsame Massnahmen aufgrund der Bestimmungen der Buchstaben a bis c.
 
 (2) Die Vertragsparteien wenden die Bestimmungen der «Erklärung über Handelsmassnahmen aus Zahlungsbilanzgründen» auf Massnahmen an, die von den Vertragsparteien ergriffen werden, die nicht Vertragsparteien des GATT sind, soweit
-dies im Zusammenhang mit den anderen Bestimmungen dieses Vertrages praktisch
-durchführbar ist.
-
 56
 
 Energiecharta – Vertrag
 
 0.730.0
 
+dies im Zusammenhang mit den anderen Bestimmungen dieses Vertrages praktisch
+durchführbar ist.
 (3) Bezüglich der Notifikation, die durch die Bestimmungen gefordert wird, welche
 nach Artikel 29 Absatz 2 Buchstabe a anwendbar werden, gilt folgendes:
 a)
 
 Vertragsparteien, die nicht Vertragsparteien des GATT oder eines dazugehörigen Rechtsinstruments sind, richten ihre Notifikationen an das Sekretariat.
 Das Sekretariat übermittelt allen Vertragsparteien Kopien der Notifikationen. Die an das Sekretariat gerichteten Notifikationen erfolgen in einer der
-verbindlichen Sprachen dieses Vertrags. Die Begleitdokumente brauchen
-nur in der Sprache der Vertragspartei vorgelegt zu werden;
+verbindlichen Sprachen dieses Vertrags. Die Begleitdokumente brauchen nur
+in der Sprache der Vertragspartei vorgelegt zu werden;
 
 b)
 
@@ -2826,9 +2785,8 @@ diese Erfordernisse gelten nicht für Vertragsparteien dieses Vertrages, die
 auch Vertragsparteien des GATT und der dazugehörigen Rechtsinstrumente
 sind, welche ihre eigenen Notifikationserfordernisse enthalten.
 
-(4) Der Handel mit Kernmaterial kann durch Übereinkünfte geregelt werden, auf die
-in Erklärungen zu diesem Absatz Bezug genommen wird, welche in der Schlussakte
-der Europäischen Energiechartakonferenz enthalten sind.
+(4) Der Handel mit Kernmaterial kann durch Übereinkünfte geregelt werden, auf
+die in Erklärungen zu diesem Absatz Bezug genommen wird, welche in der Schlussakte der Europäischen Energiechartakonferenz enthalten sind.
 
 57
 
@@ -2838,11 +2796,11 @@ Energie
 
 10. Anlage TFU
 
-Bestimmungen über Handelsübereinkünfte zwischen Staaten
-der früheren Union der Sozialistischen Sowjetrepubliken
+Bestimmungen über Handelsübereinkünfte zwischen Staaten der
+früheren Union der Sozialistischen Sowjetrepubliken
 (nach Artikel 29 Absatz 2 Buchstabe b)
-
-(1) Jede in Artikel 29 Absatz 2 Buchstabe b genannte Übereinkunft wird in schriftlicher Form dem Sekretariat notifiziert, und zwar von allen oder im Namen aller Vertragsparteien einer solchen Übereinkunft, die den vorliegenden Vertrag unterzeichnen oder ihm beitreten:
+(1) Jede in Artikel 29 Absatz 2 Buchstabe b genannte Übereinkunft wird in schriftlicher Form dem Sekretariat notifiziert, und zwar von allen oder im Namen aller
+Vertragsparteien einer solchen Übereinkunft, die den vorliegenden Vertrag unterzeichnen oder ihm beitreten:
 a)
 
 für eine Übereinkunft, die drei Monate nach dem Tag in Kraft ist, an dem die
@@ -2878,9 +2836,7 @@ solchen Übereinkunft unmöglich oder undurchführbar machen, der betreffenden B
 
 d)
 
-die speziellen Massnahmen, die von jeder Vertragspartei einer solchen
-Übereinkunft zu beschliessen sind, um den unter Buchstabe c genannten
-Umständen zu begegnen, und
+die speziellen Massnahmen, die von jeder Vertragspartei einer solchen Übereinkunft zu beschliessen sind, um den unter Buchstabe c genannten Umständen zu begegnen, und
 
 e)
 
@@ -2892,23 +2848,26 @@ Energiecharta – Vertrag
 0.730.0
 
 (3) Die Vertragsparteien einer nach Absatz 1 notifizierten Übereinkunft geben den
-interessierten Parteien hinreichend Gelegenheit zu Konsultationen mit ihnen über
-die betreffende Übereinkunft, und sie ziehen deren Stellungnahmen in Betracht. Auf
+interessierten Parteien hinreichend Gelegenheit zu Konsultationen mit ihnen über die
+betreffende Übereinkunft, und sie ziehen deren Stellungnahmen in Betracht. Auf
 Ersuchen einer der interessierten Parteien wird die Übereinkunft von der Chartakonferenz geprüft; diese kann Empfehlungen dazu beschliessen.
-(4) Die Chartakonferenz überprüft in regelmässigen Zeitabständen die Durchführung
-der nach Absatz 1 notifizierten Übereinkünfte und die Fortschritte, die im Hinblick
-auf die Beseitigung der darin enthaltenen Bestimmungen gemacht worden sind, welche mit den durch Artikel 29 Absatz 2 Buchstabe a anwendbar gemachten Bestimmungen des GATT und der dazugehörigen Rechtsinstrumente nicht übereinstimmen.
-Auf Ersuchen einer der interessierten Parteien kann die Chartakonferenz Empfehlungen zu einer solchen Übereinkunft beschliessen.
-(5) Eine in Artikel 29 Absatz 2 Buchstabe b beschriebene Übereinkunft kann im Fall
-ausserordentlicher Dringlichkeit ohne die in Absatz 1 Buchstabe b und in den Absätzen 2 und 3 vorgesehene Notifikation und Konsultation in Kraft gesetzt werden,
-vorausgesetzt, die Notifikation wird nachgeholt und die Gelegenheit zur Konsultation wird umgehend gegeben. In einem solchen Fall notifizieren die Vertragsparteien einer solchen Übereinkunft jedoch nach Absatz 2 Buchstabe a deren Wortlaut
-unmittelbar nach ihrem Inkrafttreten.
+(4) Die Chartakonferenz überprüft in regelmässigen Zeitabständen die Durchführung der nach Absatz 1 notifizierten Übereinkünfte und die Fortschritte, die im
+Hinblick auf die Beseitigung der darin enthaltenen Bestimmungen gemacht worden
+sind, welche mit den durch Artikel 29 Absatz 2 Buchstabe a anwendbar gemachten
+Bestimmungen des GATT und der dazugehörigen Rechtsinstrumente nicht übereinstimmen. Auf Ersuchen einer der interessierten Parteien kann die Chartakonferenz
+Empfehlungen zu einer solchen Übereinkunft beschliessen.
+(5) Eine in Artikel 29 Absatz 2 Buchstabe b beschriebene Übereinkunft kann im
+Fall ausserordentlicher Dringlichkeit ohne die in Absatz 1 Buchstabe b und in den
+Absätzen 2 und 3 vorgesehene Notifikation und Konsultation in Kraft gesetzt werden, vorausgesetzt, die Notifikation wird nachgeholt und die Gelegenheit zur Konsultation wird umgehend gegeben. In einem solchen Fall notifizieren die Vertragsparteien einer solchen Übereinkunft jedoch nach Absatz 2 Buchstabe a deren
+Wortlaut unmittelbar nach ihrem Inkrafttreten.
 (6) Vertragsparteien, die Vertragsparteien einer in Artikel 29 Absatz 2 Buchstabe b
 beschriebenen Übereinkunft sind oder werden, verpflichten sich, deren Nichtübereinstimmung mit den durch Artikel 29 Absatz 2 Buchstabe a anwendbar gemachten
-Bestimmungen des GATT und der dazugehörigen Rechtsinstrumente so weit zu begrenzen, wie notwendig ist, um den besonderen Umständen gerecht zu werden und
-die betreffende Übereinkunft so umzusetzen, dass von den Bestimmungen so wenig
-wie möglich abgewichen wird. Sie unternehmen alle Anstrengungen, im Licht der
-Stellungnahmen seitens der interessierten Parteien und der Empfehlungen der Chartakonferenz Abhilfe zu schaffen.
+Bestimmungen des GATT und der dazugehörigen Rechtsinstrumente so weit zu
+begrenzen, wie notwendig ist, um den besonderen Umständen gerecht zu werden
+und die betreffende Übereinkunft so umzusetzen, dass von den Bestimmungen so
+wenig wie möglich abgewichen wird. Sie unternehmen alle Anstrengungen, im Licht
+der Stellungnahmen seitens der interessierten Parteien und der Empfehlungen der
+Chartakonferenz Abhilfe zu schaffen.
 
 59
 
@@ -2921,9 +2880,8 @@ Energie
 Einstweilige Bestimmungen über die Beilegung
 von Handelsstreitigkeiten
 (nach Artikel 29 Absatz 7)
-
 (1) a) In ihren Beziehungen untereinander bemühen sich die Vertragsparteien nach
-Kräften, durch Zusammenarbeit und Konsultationen zu einer allseits zufriedenstellenden Lösung von Streitigkeiten über bestehende Massnahmen zu
+Kräften, durch Zusammenarbeit und Konsultationen zu einer allseits zufrieden stellenden Lösung von Streitigkeiten über bestehende Massnahmen zu
 gelangen, welche die Einhaltung der Bestimmungen über den Handel nach
 Artikel 5 oder 29 erheblich beeinträchtigen könnten.
 b)
@@ -2978,8 +2936,8 @@ schriftlichen Ersuchens einer Vertragspartei beim Sekretariat als eingesetzt.
 
 d)
 
-Ein Panel besteht aus drei Mitgliedern, die vom Generalsekretär aus der Liste nach Absatz 7 ausgewählt werden. Sofern die an der Streitigkeit beteiligten Vertragsparteien nichts anderes vereinbaren, dürfen die Panelmitglieder weder Bürger von Vertragsparteien, die Streitparteien sind oder ihr Interesse nach Buchstabe b notifiziert haben, noch Bürger von Mitgliedstaaten
-einer Organisation der regionalen Wirtschaftsintegration sein, die an der
+Ein Panel besteht aus drei Mitgliedern, die vom Generalsekretär aus der Liste nach Absatz 7 ausgewählt werden. Sofern die an der Streitigkeit beteiligten Vertragsparteien nichts anderes vereinbaren, dürfen die Panelmitglieder weder Bürger von Vertragsparteien, die Streitparteien sind oder ihr
+Interesse nach Buchstabe b notifiziert haben, noch Bürger von Mitgliedstaaten einer Organisation der regionalen Wirtschaftsintegration sein, die an der
 Streitigkeit beteiligt ist oder ihr Interesse nach Buchstabe b notifiziert hat.
 
 e)
@@ -3002,16 +2960,12 @@ Das Sekretariat unterrichtet alle Vertragsparteien umgehend von der Bildung
 eines Panels.
 
 (3) a) Die Chartakonferenz beschliesst die Geschäftsordnung für das Panelverfahren in Einklang mit dieser Anlage. Die Geschäftsordnung lehnt sich so eng
-wie möglich an diejenige des GATT und der dazugehörigen Rechtsinstrumente an. Ein Panel hat auch das Recht, zusätzliche Geschäftsordnungsbestimmungen zu beschliessen, soweit diese mit der von der Chartakonferenz
-beschlossenen Geschäftsordnung und mit dieser Anlage in Einklang stehen.
-In einem Verfahren vor einem Panel haben die an der Streitigkeit beteiligten
-Vertragsparteien und jede andere Vertragspartei, die ihr Interesse nach Absatz 2 Buchstabe b notifiziert hat, das Recht auf wenigstens eine Anhörung
-vor dem Panel und auf Vorlage einer schriftlichen Stellungnahme. An der
-Streitigkeit beteiligte Vertragsparteien haben auch das Recht, eine schriftliche Gegendarstellung vorzubringen. Ein Panel kann einem Ersuchen einer
-anderen Vertragspartei, die ihr Interesse nach Absatz 2 Buchstabe b notifiziert hat, auf Zugang zu den schriftlichen Stellungnahmen, die dem Panel
-vorgelegt worden sind, mit Zustimmung der Vertragspartei, die sie vorgelegt
-hat, stattgeben.
-
+wie möglich an diejenige des GATT und der dazugehörigen Rechtsinstrumente an. Ein Panel hat auch das Recht, zusätzliche Geschäftsordnungsbestimmungen zu beschliessen, soweit diese mit der von der Chartakonferenz beschlossenen Geschäftsordnung und mit dieser Anlage in Einklang stehen. In einem Verfahren vor einem Panel haben die an der Streitigkeit beteiligten Vertragsparteien und jede andere Vertragspartei, die ihr
+Interesse nach Absatz 2 Buchstabe b notifiziert hat, das Recht auf wenigstens eine Anhörung vor dem Panel und auf Vorlage einer schriftlichen Stellungnahme. An der Streitigkeit beteiligte Vertragsparteien haben auch das
+Recht, eine schriftliche Gegendarstellung vorzubringen. Ein Panel kann einem Ersuchen einer anderen Vertragspartei, die ihr Interesse nach Absatz 2
+Buchstabe b notifiziert hat, auf Zugang zu den schriftlichen Stellungnahmen,
+die dem Panel vorgelegt worden sind, mit Zustimmung der Vertragspartei,
+die sie vorgelegt hat, stattgeben.
 61
 
 0.730.0
@@ -3019,10 +2973,10 @@ hat, stattgeben.
 Energie
 
 Die Verfahren vor einem Panel sind vertraulich. Ein Panel nimmt eine objektive Bewertung der vorliegenden Angelegenheiten vor, einschliesslich des
-Sachverhalts der Streitigkeit und der Vereinbarkelt von Massnahmen mit
+Sachverhalts der Streitigkeit und der Vereinbarkeit von Massnahmen mit
 den nach Artikel 5 oder 29 auf den Handel anwendbaren Bestimmungen. Bei
 der Wahrnehmung seiner Aufgaben konsultiert ein Panel die an der Streitigkeit beteiligten Vertragsparteien und gibt ihnen ausreichende Gelegenheit,
-eine allseits zufriedenstellende Lösung herbeizuführen. Sofern von den an
+eine allseits zufrieden stellende Lösung herbeizuführen. Sofern von den an
 der Streitigkeit beteiligten Vertragsparteien nicht etwas anderes vereinbart
 wurde, stützt sich ein Panel in seiner Entscheidung auf die Argumente und
 Stellungnahmen der an der Streitigkeit beteiligten Vertragsparteien. Panels
@@ -3042,8 +2996,7 @@ b)
 Ein Panel stellt seine Zuständigkeit fest; seine Feststellung ist endgültig und
 bindend. Ein Einwand einer an der Streitigkeit beteiligten Vertragspartei, die
 Streitigkeit falle nicht unter die Zuständigkeit des Panels, wird vom Panel
-geprüft, das darüber befindet, ob es den Einwand als Vorfrage behandelt
-oder ob der Einwand Teil der Streitigkeit ist.
+geprüft, das darüber befindet, ob es den Einwand als Vorfrage behandelt oder ob der Einwand Teil der Streitigkeit ist.
 
 c)
 
@@ -3059,13 +3012,14 @@ schriftlichen Zwischenbericht aus, in dem sowohl die beschreibenden Teile
 als auch die vorgeschlagenen Feststellungen und Schlussfolgerungen des
 Panels enthalten sind. Innerhalb eines vom Panel festgelegten Zeitraums
 kann eine an der Streitigkeit beteiligte Vertragspartei das Panel schriftlich
-ersuchen, einzelne Punkte des Zwischenberichts zu überprüfen, bevor es ei62
+
+62
 
 Energiecharta – Vertrag
 
 0.730.0
 
-nen Schlussbericht vorlegt. Vor der Vorlage eines Schlussberichts kann das
+ersuchen, einzelne Punkte des Zwischenberichts zu überprüfen, bevor es einen Schlussbericht vorlegt. Vor der Vorlage eines Schlussberichts kann das
 Panel nach eigenem Ermessen mit den an der Streitigkeit beteiligten Vertragsparteien zusammenkommen, um die Fragen zu besprechen, die in dem
 Ersuchen aufgeworfen wurden.
 Der Schlussbericht umfasst die beschreibenden Teile (einschliesslich einer
@@ -3076,25 +3030,23 @@ bestimmten Fragen des Zwischenberichts zum Zeitpunkt von dessen Überprüfung vo
 Frage, die dem Panel vorgelegt wurde und zur Streitbeilegung notwendig ist,
 und führt die Gründe für die Schlussfolgerungen des Panels an.
 Das Panel leitet seinen Schlussbericht umgehend an das Sekretariat und die
-an der Streitigkeit beteiligten Vertragsparteien weiter. Zum frühestmöglichen Zeitpunkt verteilt das Sekretariat den Schlussbericht zusammen mit etwaigen schriftlichen Anmerkungen, die eine an der Streitigkeit beteiligte
+an der Streitigkeit beteiligten Vertragsparteien weiter. Zum frühestmöglichen Zeitpunkt verteilt das Sekretariat den Schlussbericht zusammen mit
+etwaigen schriftlichen Anmerkungen, die eine an der Streitigkeit beteiligte
 Vertragspartei ihm beizufügen wünscht, an alle Vertragsparteien.
 b)
 
 Gelangt ein Panel zu dem Schluss, dass eine Massnahme, die eine Vertragspartei einführt oder beibehält, einer Bestimmung des Artikels 5 oder 29 oder
 einer Bestimmung des GATT oder eines dazugehörigen Rechtsinstruments,
 die im Rahmen des Artikels 29 anwendbar ist, nicht entspricht, so kann das
-Panel in seinem Schlussbericht empfehlen, dass die Vertragspartei die
-Massnahme oder Verhaltensweise ändert oder aufgibt und so der betreffenden Bestimmung entspricht.
+Panel in seinem Schlussbericht empfehlen, dass die Vertragspartei die Massnahme oder Verhaltensweise ändert oder aufgibt und so der betreffenden Bestimmung entspricht.
 
 c)
 
 Panelberichte werden von der Chartakonferenz angenommen. Um der Chartakonferenz genügend Zeit zur Prüfung der Panelberichte zu geben, wird ein
-Bericht frühestens 30 Tage, nachdem das Sekretariat ihn allen Vertragsparteien übermittelt hat, durch die Chartakonferenz angenommen. Vertragsparteien, die Einwände gegen einen Bericht eines Panels haben, übermitteln ihre schriftliche Begründung mindestens 10 Tage vor dem Zeitpunkt, zu dem
-der Bericht zur Annahme durch die Chartakonferenz vorgesehen ist, an das
-Sekretariat, das sie umgehend an alle Vertragsparteien weiterleitet. Die an
-der Streitigkeit beteiligten Vertragsparteien sowie Vertragsparteien, die ihr
-Interesse nach Absatz 2 Buchstabe b notifiziert haben, haben das Recht, in
-vollem Umfang an der Prüfung des Berichts des Panels über die Streitigkeit
+Bericht frühestens 30 Tage, nachdem das Sekretariat ihn allen Vertragsparteien übermittelt hat, durch die Chartakonferenz angenommen. Vertragsparteien, die Einwände gegen einen Bericht eines Panels haben, übermitteln ihre
+schriftliche Begründung mindestens 10 Tage vor dem Zeitpunkt, zu dem der
+Bericht zur Annahme durch die Chartakonferenz vorgesehen ist, an das Sekretariat, das sie umgehend an alle Vertragsparteien weiterleitet. Die an der
+Streitigkeit beteiligten Vertragsparteien sowie Vertragsparteien, die ihr Interesse nach Absatz 2 Buchstabe b notifiziert haben, haben das Recht, in vollem Umfang an der Prüfung des Berichts des Panels über die Streitigkeit
 durch die Chartakonferenz teilzunehmen und ihre Auffassungen in vollem
 Umfang zu Protokoll zu geben.
 
@@ -3106,19 +3058,23 @@ Chartakonferenz angenommenen Schlussberichts umgehend entsprochen
 wird. Eine Vertragspartei, an die sich eine Entscheidung oder Empfehlung
 eines von der Chartakonferenz angenommenen Schlussberichts richtet, teilt
 der Chartakonferenz mit, wie sie dieser Entscheidung oder Empfehlung zu
-entsprechen gedenkt. Ist es der betreffenden Vertragspartei praktisch unmöglich, dem sofort nachzukommen, so erklärt sie der Chartakonferenz,
-weshalb sie dem nicht entsprechen kann, und erhält im Licht dieser Erklä63
+entsprechen gedenkt. Ist es der betreffenden Vertragspartei praktisch unmög-
+
+63
 
 0.730.0
 
 Energie
 
-rung eine angemessene Frist, um dem zu entsprechen. Das Ziel der Streitbeilegung ist die Änderung oder Beseitigung unvereinbarer Massnahmen.
+lich, dem sofort nachzukommen, so erklärt sie der Chartakonferenz, weshalb
+sie dem nicht entsprechen kann, und erhält im Licht dieser Erklärung eine
+angemessene Frist, um dem zu entsprechen. Das Ziel der Streitbeilegung ist
+die Änderung oder Beseitigung unvereinbarer Massnahmen.
 (5) a) Versäumt es eine Vertragspartei, der Entscheidung oder Empfehlung eines
 von der Chartakonferenz angenommenen Schlussberichts des Panels innerhalb einer angemessenen Frist zu entsprechen, so kann eine durch dieses
 Versäumnis geschädigte und an der Streitigkeit beteiligte Vertragspartei die
 säumige Vertragspartei schriftlich ersuchen, Verhandlungen aufzunehmen,
-um eine allseits zufriedenstellende Entschädigung zu vereinbaren. Auf ein
+um eine allseits zufrieden stellende Entschädigung zu vereinbaren. Auf ein
 solches Ersuchen hin nimmt die säumige Vertragspartei umgehend solche
 Verhandlungen auf.
 b)
@@ -3137,8 +3093,9 @@ den gegebenen Umständen für gleichwertig erachtet.
 d)
 
 Die Aussetzung der Erfüllung von Verpflichtungen ist zu befristen und nur
-so lange anzuwenden, bis die mit Artikel 5 oder 29 unvereinbare Massnahme aufgehoben wird oder bis eine allseits zufriedenstellende Lösung
-gefunden worden ist.
+so lange anzuwenden, bis die mit Artikel 5 oder 29 unvereinbare Massnahme
+aufgehoben wird oder bis eine allseits zufrieden stellende Lösung gefunden
+worden ist.
 
 (6) a) Bevor sie die Erfüllung solcher Verpflichtungen aussetzt, unterrichtet die
 geschädigte Vertragspartei die säumige Vertragspartei von Art und Umfang
@@ -3152,8 +3109,8 @@ b)
 Der Generalsekretär setzt nach Absatz 2 Buchstaben d bis f ein Schiedspanel
 ein, das, wenn praktisch möglich, dasselbe Panel ist, das die in Absatz 4
 Buchstabe d genannte Entscheidung oder Empfehlung abgegeben hat, und
-prüft, in welchem Umfang die geschädigte Vertragspartei die Aussetzung der
-Erfüllung von Verpflichtungen beabsichtigt. Sofern die Chartakonferenz
+prüft, in welchem Umfang die geschädigte Vertragspartei die Aussetzung
+der Erfüllung von Verpflichtungen beabsichtigt. Sofern die Chartakonferenz
 nicht etwas anderes beschliesst, wird die Verfahrensordnung für das PanelVerfahren nach Absatz 3 Buchstabe a beschlossen.
 
 Energiecharta – Vertrag
@@ -3191,15 +3148,17 @@ Kräften, den Handel anderer Vertragsparteien nicht zu beeinträchtigen.
 (7) Jede Vertragspartei kann zwei Personen bestimmen, die im Falle von Vertragsparteien, welche auch Vertragspartei des GATT sind, üblicherweise als Panelmitglieder für die Streitbeilegung im Rahmen des GATT benannt werden, sofern sie
 gewillt und fähig sind, als Panelmitglieder im Sinne dieser Anlage tätig zu sein. Der
 Generalsekretär kann ferner mit Zustimmung der Chartakonferenz höchstens zehn
-Personen benennen, die gewillt und fähig sind, als Panelmitglieder bei der Streitbeilegung nach den Absätzen 2 bis 4 tätig zu sein. Die Chartakonferenz kann darüber hinaus beschliessen, für dieselben Zwecke bis zu zwanzig Personen zu benennen, die auf Streitbeilegungslisten anderer internationaler Gremien stehen und gewillt und fähig sind, als Panelmitglieder tätig zu sein. Die Namen aller so benannten
-Personen ergeben die Streitbeilegungsliste. Die Personen werden allein auf der
-Grundlage der Objektivität, Zuverlässigkeit und des gesunden Urteilsvermögens benannt; sie sollen in Fragen des internationalen Handels und der Energiewirtschaft,
-insbesondere in den nach Artikel 29 anzuwendenden Bestimmungen möglichst umfassende Sachkenntnis haben. Bei der Wahrnehmung von Aufgaben im Rahmen dieser Anlage dürfen die zu benennenden Personen keiner Vertragspartei angehören
+Personen benennen, die gewillt und fähig sind, als Panelmitglieder bei der Streitbeilegung nach den Absätzen 2 bis 4 tätig zu sein. Die Chartakonferenz kann darüber hinaus beschliessen, für dieselben Zwecke bis zu zwanzig Personen zu benennen, die auf Streitbeilegungslisten anderer internationaler Gremien stehen und
+gewillt und fähig sind, als Panelmitglieder tätig zu sein. Die Namen aller so benannten Personen ergeben die Streitbeilegungsliste. Die Personen werden allein auf der
+Grundlage der Objektivität, Zuverlässigkeit und des gesunden Urteilsvermögens
+benannt; sie sollen in Fragen des internationalen Handels und der Energiewirtschaft,
+insbesondere in den nach Artikel 29 anzuwendenden Bestimmungen möglichst
+umfassende Sachkenntnis haben. Bei der Wahrnehmung von Aufgaben im Rahmen
+dieser Anlage dürfen die zu benennenden Personen keiner Vertragspartei angehören
 oder von ihr Weisungen entgegennehmen. Die zu benennenden Personen sind für
-eine erneuerbare Amtszeit von fünf Jahren und bis ihre Nachfolger benannt sind tätig. Eine benannte Person, deren Amtszeit abläuft, führt eine Aufgabe, für die sie im
-Rahmen dieser Anlage gewählt wurde, zu Ende. Im Falle des Todes, des Rücktritts
-oder der Unfähigkeit einer benannten Person hat je nachdem, wer die betreffende
-Person benannt hat, die Vertragspartei oder der Generalsekretär das Recht, für den
+eine erneuerbare Amtszeit von fünf Jahren und bis ihre Nachfolger benannt sind
+tätig. Eine benannte Person, deren Amtszeit abläuft, führt eine Aufgabe, für die sie
+im Rahmen dieser Anlage gewählt wurde, zu Ende. Im Falle des Todes, des Rücktritts oder der Unfähigkeit einer benannten Person hat je nachdem, wer die betreffende Person benannt hat, die Vertragspartei oder der Generalsekretär das Recht, für
 
 65
 
@@ -3207,8 +3166,8 @@ Person benannt hat, die Vertragspartei oder der Generalsekretär das Recht, für
 
 Energie
 
-Rest der Amtszeit eine andere Person zu benennen, wobei die Benennung durch den
-Generalsekretär der Genehmigung durch die Chartakonferenz bedarf.
+den Rest der Amtszeit eine andere Person zu benennen, wobei die Benennung durch
+den Generalsekretär der Genehmigung durch die Chartakonferenz bedarf.
 (8) Ungeachtet der in dieser Anlage enthaltenen Bestimmungen dieser Anlage sind
 die Vertragsparteien aufgefordert, einander während des gesamten Streitbeilegungsverfahrens zu konsultieren, um ihren Streit beizulegen.
 (9) Die Chartakonferenz kann für die Erledigung der in dieser Anlage dem Sekretariat und dem Generalsekretär übertragenen Aufgaben andere Gremien oder Foren
@@ -3219,17 +3178,17 @@ bestimmen oder benennen.
 Energiecharta – Vertrag
 
 0.730.0
-
 12. Anlage B
 
 Verteilungsschlüssel für die Chartakosten
 (nach Artikel 37 Absatz 3)
-
-(1) Die von den Vertragsparteien zu zahlenden Beiträge werden alljährlich vom Sekretariat festgestellt; dabei wird von ihren prozentualen Beiträgen ausgegangen, die
-nach dem letzten verfügbaren Schlüssel der Vereinten Nationen für die Beiträge zum
-ordentlichen Haushalt fällig sind. (Ergänzend werden Daten über theoretische Beiträge für Vertragsparteien, die nicht VN-Mitglieder sind, zugrundegelegt.)
+(1) Die von den Vertragsparteien zu zahlenden Beiträge werden alljährlich vom
+Sekretariat festgestellt; dabei wird von ihren prozentualen Beiträgen ausgegangen,
+die nach dem letzten verfügbaren Schlüssel der Vereinten Nationen für die Beiträge
+zum ordentlichen Haushalt fällig sind. (Ergänzend werden Daten über theoretische
+Beiträge für Vertragsparteien, die nicht VN-Mitglieder sind, zugrundegelegt.)
 (2) Die Beiträge werden nach Bedarf so angepasst, dass sichergestellt ist, dass die
-Gesamtsumme aller Beiträge der Vertragsparteien 100% beträgt.
+Gesamtsumme aller Beiträge der Vertragsparteien 100 % beträgt.
 
 67
 
@@ -3243,42 +3202,22 @@ Liste der Unterzeichner, welche die Verpflichtungen
 zur vorläufigen Anwendung aus Artikel 45 Absatz 3 Buchstabe b
 nicht annehmen
 (nach Artikel 45 Absatz 3 Buchstabe c)
-
-1.
-
-Tschechische Republik
-
-2.
-
-Deutschland
-
-3.
-
-Ungarn
-
-4.
-
-Litauen
-
-5.
-
-Polen
-
-6.
-
-Slowakische Republik
+1. Tschechische Republik
+2. Deutschland
+3. Ungarn
+4. Litauen
+5. Polen
+6. Slowakische Republik
 
 68
 
 Energiecharta – Vertrag
 
 0.730.0
-
 14. Anlage T
 
 Übergangsmassnahmen der Vertragsparteien
 (nach Artikel 32 Absatz 1)
-
 Liste der Vertragsparteien, die zu Übergangsregelungen berechtigt sind
 Albanien
 Armenien
@@ -3304,7 +3243,6 @@ Tadschikistan
 Turkmenistan
 Ukraine
 Usbekistan
-
 Es folgt die Liste der Abweichungen von den Übergangsmassnahmen nach Staaten9.
 
 9
@@ -3321,27 +3259,18 @@ Energie
 Beschlüsse
 zum Vertrag über die Energiecharta
 Die Europäische Energiechartakonferenz hat folgende Beschlüsse gefasst:
-1.
-
-Zum Vertrag als Ganzes
-
+1. Zum Vertrag als Ganzes
 Im Falle eines Konflikts zwischen dem Vertrag vom 9. Februar 1920 über Spitzbergen (Svalbard-Vertrag)10 und dem Vertrag über die Energiecharta geht der Vertrag über Spitzbergen – unbeschadet der Haltungen der Vertragsparteien hinsichtlich
 des Svalbard-Vertrags – im Umfang des Konflikts vor. Im Falle eines derartigen
 Konflikts oder einer Streitigkeit über das Vorliegen eines Konflikts oder über seinen
 Umfang finden Artikel 16 und Teil V des Vertrags über die Energiecharta keine
 Anwendung.
-2.
-
-Zu Artikel 10 Absatz 7
-
+2. Zu Artikel 10 Absatz 7
 Die Russische Föderation kann verlangen, dass Gesellschaften mit Auslandsbeteiligung für das Pachten föderationseigenen Vermögens die gesetzliche Genehmigung
 einholen; die Russische Föderation muss jedoch ohne Ausnahme sicherstellen, dass
 dieses Verfahren nicht derart angewandt wird, dass bei den Investitionen von Investoren anderer Vertragsparteien eine Diskriminierung entsteht.
-3.
-
-Zu Artikel 14
-
-(1) Der Ausdruck «Freiheit des Transfers» in Artikel 14 Absatz 1 hindert eine Vertragspartei (im folgenden als «einschränkende Partei» bezeichnet) nicht daran, Einschränkungen auf den Kapitalverkehr ihrer eigenen Investoren zu verhängen; allerdings
+3. Zu Artikel 14
+(1) Der Ausdruck «Freiheit des Transfers» in Artikel 14 Absatz 1 hindert eine Vertragspartei (im Folgenden als «einschränkende Partei» bezeichnet) nicht daran, Einschränkungen auf den Kapitalverkehr ihrer eigenen Investoren zu verhängen; allerdings
 a)
 
 dürfen derartige Einschränkungen nicht die nach Artikel 14 Absatz 1 den
@@ -3359,8 +3288,9 @@ Hinblick auf Transfers eine nicht weniger günstige Behandlung erfahren als
 Investitionen von Investoren einer anderen Vertragspartei oder eines dritten
 Staates, je nachdem, welche Behandlung die günstigste ist.
 
-(2) Dieser Beschluss bedarf fünf Jahre nach Inkrafttreten des Vertrags, spätestens jedoch zu dem in Artikel 32 Absatz 3 vorgesehenen Zeitpunkt, der Überprüfung durch
-die Chartakonferenz.
+(2) Dieser Beschluss bedarf fünf Jahre nach Inkrafttreten des Vertrags, spätestens
+jedoch zu dem in Artikel 32 Absatz 3 vorgesehenen Zeitpunkt, der Überprüfung
+durch die Chartakonferenz.
 (3) Keine Vertragspartei ist berechtigt, derartige Einschränkungen zu verhängen, es
 sei denn, die Vertragspartei ist ein Staat, der zu der ehemaligen Union der Sozialistischen Sowjetrepubliken gehörte, und sie hat spätestens bis zum 1. Juli 1995 dem
 10
@@ -3379,24 +3309,20 @@ Einschränkungen im Sinne dieses Beschlusses zu verhängen.
 Artikels 16 nicht die hierin festgelegten Rechte einer Vertragspartei, ihrer Investoren
 oder ihrer Investitionen oder die Pflichten einer Vertragspartei.
 (5) Im Sinne dieses Beschlusses sind «laufende Transaktionen» laufende Zahlungen
-im Zusammenhang mit der Verbringung von Gütern, Dienstleistungen oder Personen, wie sie üblicher internationaler Gepflogenheit ensprechen; ausgenommen sind
-Abmachungen, die faktisch eine Kombination aus einer laufenden Zahlung und einer Kapitaltransaktion darstellen, wie etwa Zahlungsaufschübe und Vorschusszahlungen, mit denen die einschlägigen Rechtsvorschriften der einschränkenden Partei
+im Zusammenhang mit der Verbringung von Gütern, Dienstleistungen oder Personen, wie sie üblicher internationaler Gepflogenheit entsprechen; ausgenommen sind
+Abmachungen, die faktisch eine Kombination aus einer laufenden Zahlung und einer
+Kapitaltransaktion darstellen, wie etwa Zahlungsaufschübe und Vorschusszahlungen, mit denen die einschlägigen Rechtsvorschriften der einschränkenden Partei
 umgangen werden sollen.
-4.
-
-Zu Artikel 14 Absatz 2
-
+4. Zu Artikel 14 Absatz 2
 Ungeachtet der Forderungen in Artikel 14 und seiner sonstigen internationalen Verpflichtungen bemüht sich Rumänien während des Übergangs seiner nationalen Währung zu voller Konvertierbarkeit um geeignete Massnahmen, um die Wirksamkeit
 seiner Verfahren zum Transfer von Investitionserträgen zu verbessern und in jedem
 Fall derartige Transfers in einer frei konvertierbaren Währung ohne Einschränkung
 oder mehr als sechsmonatige Verzögerung zu gewährleisten. Rumänien stellt sicher,
 dass Investitionen in seinem Gebiet von Investoren aller anderen Vertragsparteien
 hinsichtlich Transfers eine Behandlung erfahren, die nicht weniger günstig ist als
-diejenige, die es Investitionen von Investoren einer anderen Vertragspartei oder eines dritten Staates gewährt, je nachdem, welche Behandlung die günstigste ist.
-5.
-
-Zu Artikel 24 Absatz 4 Buchstabe a und Artikel 25
-
+diejenige, die es Investitionen von Investoren einer anderen Vertragspartei oder
+eines dritten Staates gewährt, je nachdem, welche Behandlung die günstigste ist.
+5. Zu Artikel 24 Absatz 4 Buchstabe a und Artikel 25
 Eine Investition eines Investors nach Artikel 1 Nummer 7 Buchstabe a Ziffer ii einer
 Vertragspartei, die nicht Vertragspartei einer EIA oder Mitglied einer Freihandelszone oder Zollunion ist, hat Anrecht auf die im Rahmen der EIA, Freihandelszone
 oder Zollunion gewährte Behandlung, sofern die Investition
@@ -3424,8 +3350,11 @@ I. Die abschliessende Plenarsitzung der Europäischen Energiechartakonferenz fan
 vom 16. bis 17. Dezember 1994 in Lissabon statt. Teilnehmer an der Konferenz waren die Vertreter der Republik Albanien, der Republik Armenien, Australiens, der
 Republik Österreich, der Aserbaidschanischen Republik, des Königreichs Belgien,
 der Republik Belarus, der Republik Bulgarien, Kanadas, der Republik Kroatien, der
-Republik Zypern, der Tschechischen Republik, des Königreichs Dänemark, der Republik Estland, der Europäischen Gemeinschaften, der Republik Finnland, der Französischen Republik, der Republik Georgien, der Bundesrepublik Deutschland, der
-Griechischen Republik, der Republik Ungarn, der Republik Island, Irlands, der Italienischen Republik, Japans, der Republik Kasachstan, der Kirgisischen Republik,
+Republik Zypern, der Tschechischen Republik, des Königreichs Dänemark, der
+Republik Estland, der Europäischen Gemeinschaften, der Republik Finnland, der
+Französischen Republik, der Republik Georgien, der Bundesrepublik Deutschland,
+der Griechischen Republik, der Republik Ungarn, der Republik Island, Irlands, der
+Italienischen Republik, Japans, der Republik Kasachstan, der Kirgisischen Republik,
 der Republik Lettland, des Fürstentums Liechtenstein, der Republik Litauen, des
 Grossherzogtums Luxemburg, der Republik Malta, der Republik Moldau, des Königreichs der Niederlande, des Königreichs Norwegen, der Republik Polen, der
 Portugiesischen Republik, Rumäniens, der Russischen Föderation, der Slowakischen
@@ -3439,12 +3368,15 @@ teil.
 Hintergrund
 II. Auf der Sitzung des Europäischen Rates im Juni 1990 in Dublin trug der Premierminister der Niederlande den Gedanken vor, die Wirtschaftsentwicklung in Osteuropa und der ehemaligen Union der Sozialistischen Sowjetrepubliken könnte sich
 durch Zusammenarbeit im Energiebereich katalysieren und beschleunigen lassen.
-Dieser Gedanke wurde vom Rat günstig aufgenommen, und die Kommission der Europäischen Gemeinschaften wurde aufgefordert zu untersuchen, wie eine solche Zusammenarbeit am besten zustande gebracht werden könne. Im Februar 1991 schlug
-die Kommission das Konzept einer Europäischen Energiecharta vor.
+Dieser Gedanke wurde vom Rat günstig aufgenommen, und die Kommission der
+Europäischen Gemeinschaften wurde aufgefordert zu untersuchen, wie eine solche
+Zusammenarbeit am besten zustande gebracht werden könne. Im Februar 1991
+schlug die Kommission das Konzept einer Europäischen Energiecharta vor.
 Nach einer Aussprache über den Vorschlag der Kommission im Rat der Europäischen Gemeinschaften luden die Europäischen Gemeinschaften die anderen Länder
 West- und Osteuropas, die Union der Sozialistischen Sowjetrepubliken und die
 nichteuropäischen Mitglieder der Organisation für wirtschaftliche Zusammenarbeit
-und Entwicklung ein, an einer für Juli 1991 in Brüssel anberaumten Konferenz teilzunehmen, auf der über die Europäische Energiecharta verhandelt werden solle. Eine Reihe weiterer Länder und internationaler Organisationen wurden eingeladen, als
+und Entwicklung ein, an einer für Juli 1991 in Brüssel anberaumten Konferenz teilzunehmen, auf der über die Europäische Energiecharta verhandelt werden solle. Eine
+Reihe weiterer Länder und internationaler Organisationen wurden eingeladen, als
 Beobachter an der Europäischen Energiechartakonferenz teilzunehmen.
 
 72
@@ -3454,7 +3386,9 @@ Energiecharta – Vertrag
 0.730.0
 
 Die Verhandlungen über die Europäische Energiecharta wurden 1991 abgeschlossen, und die Charta wurde mit der Unterzeichnung eines Abschlussdokuments am
-16./17. Dezember 1991 auf einer Konferenz in Den Haag beschlossen. Zu den (damaligen oder späteren) Unterzeichnern der Charta gehören alle in Abschnitt I aufgeführten Staaten und Organisationen mit Ausnahme der Beobachter.
+16./17. Dezember 1991 auf einer Konferenz in Den Haag beschlossen. Zu den
+(damaligen oder späteren) Unterzeichnern der Charta gehören alle in Abschnitt I
+aufgeführten Staaten und Organisationen mit Ausnahme der Beobachter.
 Die Unterzeichner der Europäischen Energiecharta verpflichteten sich,
 –
 
@@ -3480,9 +3414,7 @@ zum 16. Juni 1995 in Lissabon zur Unterzeichnung aufzulegen.
 Klarstellungen
 IV. Mit der Unterzeichnung der Schlussakte einigten sich die Vertreter darauf, die
 folgenden Klarstellungen zum Vertrag zu verabschieden:
-1.
-
-Zum Vertrag als Ganzes
+1. Zum Vertrag als Ganzes
 a)
 
 Die Vertreter unterstreichen, dass die Bestimmungen des Vertrags im Bewusstsein der besonderen Natur des Vertrags vereinbart wurden, der einen
@@ -3492,6 +3424,8 @@ können.
 73
 
 0.730.0
+
+Energie
 
 b)
 
@@ -3507,46 +3441,41 @@ Abweichungen von der Meistbegünstigungsbehandlung beziehen sich nicht
 auf Massnahmen, die sich gezielt auf einen Investor oder eine Gruppe von
 Investoren beziehen, sondern auf solche, die allgemein angewendet werden.
 
-2.
-
-3.
-
-Energie
-
-Zu Artikel 1 Nummer 5
+2. Zu Artikel 1 Nummer 5
 a)
 
-Es besteht Einvernehmen darüber, dass der Vertrag keine anderen Rechte
-auf Wirtschaftstätigkeiten verleiht als die auf Wirtschaftstätigkeiten im
-Energiebereich.
+Es besteht Einvernehmen darüber, dass der Vertrag keine anderen Rechte auf
+Wirtschaftstätigkeiten verleiht als die auf Wirtschaftstätigkeiten im Energiebereich.
 
 b)
 
 Folgende Tätigkeiten sind Beispiele für eine Wirtschaftstätigkeit im Energiebereich:
 i) Erkundung, Aufsuchung und Förderung beispielsweise von Öl, Gas,
 Kohle und Uran;
-ii) Bau und Betrieb von Energiegewinnungsanlagen einschliesslich solcher, die mit Windenergie und anderen erneuerbaren Energien betrieben werden;
+ii) Bau und Betrieb von Energiegewinnungsanlagen einschliesslich solcher, die mit Windenergie und anderen erneuerbaren Energien betrieben
+werden;
 iii) Beförderung über Land, Verteilung, Speicherung und Lieferung von
 Primärenergieträgern und Energieerzeugnissen, beispielsweise durch
 Übertragungs- und Verteilernetze und -fernleitungen oder über besondere Schienenwege, sowie Bau solcher Einrichtungen einschliesslich
 Verlegen von Öl-, Gas- und Schlammkohle-Rohrfernleitungen;
 iv) Beseitigung und Endlagerung von Abfällen aus energietechnischen Einrichtungen wie Kraftwerken, einschliesslich radioaktiver Abfälle aus
 Kernkraftwerken;
-v) Stillegung energietechnischer Einrichtungen einschliesslich Bohrplattformen, Ölraffinerien und Kraftwerken;
+v) Stilllegung energietechnischer Einrichtungen einschliesslich Bohrplattformen, Ölraffinerien und Kraftwerken;
 vi) Vermarktung und Verkauf von Primärenergieträgern und Energieerzeugnissen sowie Handel damit, beispielsweise Benzinverkauf an Endverbraucher;
 vii) Forschungs-, Beratungs-, Planungs-, Geschäftsführungs- und Entwicklungsarbeiten im Zusammenhang mit den genannten Tätigkeiten, einschliesslich solcher zur Verbesserung der Energieeffizienz.
 
-Zu Artikel 1 Nummer 6
-
+3. Zu Artikel 1 Nummer 6
 Um Klarheit darüber zu erlangen, ob eine im Gebiet einer Vertragspartei vorgenommene Investition unmittelbar oder mittelbar von einem Investor einer anderen
 Vertragspartei kontrolliert wird, bedeutet Kontrolle einer Investition die faktische
-Kontrolle, die nach Prüfung der tatsächlichen Umstände in jeder Situation festgestellt wird. Bei einer solchen Prüfung sind alle einschlägigen Faktoren zu berücksichtigen, darunter
+Kontrolle, die nach Prüfung der tatsächlichen Umstände in jeder Situation fest-
+
 74
 
 Energiecharta – Vertrag
 
 0.730.0
 
+gestellt wird. Bei einer solchen Prüfung sind alle einschlägigen Faktoren zu berücksichtigen, darunter
 a)
 
 die finanziellen Beteiligungen des Investors, einschliesslich seiner Eigentumsrechte an der Investition;
@@ -3561,31 +3490,21 @@ c)
 die Fähigkeit des Investors, wesentlichen Einfluss auf die Auswahl der Mitglieder des Verwaltungsgremiums (Vorstand beziehungsweise Verwaltungsrat) auszuüben.
 
 Bestehen Zweifel, ob ein Investor eine Investition unmittelbar oder mittelbar kontrolliert, so obliegt dem Investor, der sich auf eine solche Kontrolle beruft, die Beweispflicht für das Vorhandensein der Kontrolle.
-4.
-
-Zu Artikel 1 Nummer 8
-
-Im Einklang mit der australischen Politik der Auslandsinvestitionen gilt die Errichtung eines neuen Bergbau- oder Rohstoffverarbeitungsbetriebs in Australien mit einer Gesamtinvestition von 10 Mio. AUD oder mehr durch einen ausländischen Investor als Vornahme einer neuen Investition, auch wenn der betreffende Investor bereits ein ähnliches Unternehmen in Australien betreibt.
-5.
-
-Zu Artikel 1 Nummer 12
-
+4. Zu Artikel 1 Nummer 8
+Im Einklang mit der australischen Politik der Auslandsinvestitionen gilt die Errichtung eines neuen Bergbau- oder Rohstoffverarbeitungsbetriebs in Australien mit
+einer Gesamtinvestition von 10 Mio. AUD oder mehr durch einen ausländischen
+Investor als Vornahme einer neuen Investition, auch wenn der betreffende Investor
+bereits ein ähnliches Unternehmen in Australien betreibt.
+5. Zu Artikel 1 Nummer 12
 Die Vertreter erkennen an, dass ein angemessener und wirksamer Schutz der Rechte
 des geistigen Eigentums nach höchsten international anerkannten Normen notwendig ist.
-6.
-
-Zu Artikel 5 Absatz 1
-
+6. Zu Artikel 5 Absatz 1
 Die Zustimmung der Vertreter zu Artikel 5 ist nicht so auszulegen, als bedeute sie
 eine Stellungnahme zu der Frage, ob oder in welchem Umfang die Bestimmungen
 des Übereinkommens über handelsbezogene Investitionsmassnahmen, das der
 Schlussakte der Uruguay-Runde über multilaterale Handelsverhandlungen beigefügt
 ist, in die Artikel III und XI des GATT miteinbegriffen sind.
-7.
-
-8.
-
-Zu Artikel 6
+7. Zu Artikel 6
 a)
 
 Das in Artikel 6 Absatz 2 genannte einseitige und abgestimmte wettbewerbswidrige Verhalten ist von jeder Vertragspartei im Einklang mit ihren
@@ -3593,12 +3512,10 @@ Gesetzen festzulegen und kann rücksichtslosen Missbrauch umfassen.
 
 b)
 
-«Gesetze durchsetzen» umfasst Massnahmen aufgrund der Wettbewerbsgesetze einer Vertragspartei durch Untersuchungen, rechtliche Verfahren oder
-Verwaltungsmassnahmen sowie durch Entscheidungen oder neue Gesetze,
-mit denen eine Genehmigung erteilt oder verlängert wird.
+«Gesetze durchsetzen» umfasst Massnahmen aufgrund der Wettbewerbsgesetze einer Vertragspartei durch Untersuchungen, rechtliche Verfahren
+oder Verwaltungsmassnahmen sowie durch Entscheidungen oder neue Gesetze, mit denen eine Genehmigung erteilt oder verlängert wird.
 
-Zu Artikel 7 Absatz 4
-
+8. Zu Artikel 7 Absatz 4
 Die anwendbaren Rechtsvorschriften schliessen Bestimmungen über Umweltschutz,
 Bodennutzung, Sicherheit oder technische Normen ein.
 
@@ -3606,14 +3523,12 @@ Bodennutzung, Sicherheit oder technische Normen ein.
 
 0.730.0
 
-9.
-
 Energie
 
-Zu den Artikeln 9 und 10 sowie Teil V
-
+9. Zu den Artikeln 9 und 10 sowie Teil V
 Stehen Programme einer Vertragspartei für öffentliche Darlehen, Zuschüsse, Bürgschaften oder Versicherungen zur Erleichterung des Aussenhandels oder von Auslandsinvestitionen nicht mit Investitionen oder damit zusammenhängenden Tätigkeiten von Investoren anderer Vertragsparteien in ihrem Gebiet im Zusammenhang,
-so können sie von Einschränkungen abhängig gemacht werden, die sich auf die Beteiligung an ihnen beziehen.
+so können sie von Einschränkungen abhängig gemacht werden, die sich auf die
+Beteiligung an ihnen beziehen.
 10. Zu Artikel 10 Absatz 4
 Der Zusatzvertrag wird die Bedingungen festlegen, unter denen die in Artikel 10
 Absatz 3 beschriebene Behandlung anzuwenden ist. Die Bedingungen schliessen
@@ -3659,7 +3574,7 @@ tätig wird.
 
 b)
 
-Die Formulierung «wie sie am 1. März 1994 angewandt wurden und in bezug auf die Primärenergien und Energieerzeugnisse von den Vertragsparteien des GATT 1947 untereinander praktiziert werden» ist nicht für Fälle
+Die Formulierung «wie sie am 1. März 1994 angewandt wurden und in Bezug auf die Primärenergien und Energieerzeugnisse von den Vertragsparteien des GATT 1947 untereinander praktiziert werden» ist nicht für Fälle
 gedacht, in denen eine Vertragspartei des GATT sich auf Artikel XXXV des
 GATT berufen hat und damit die Anwendung des GATT gegenüber einer
 anderen Vertragspartei des GATT aussetzt, gleichwohl aber de facto einige
@@ -3674,8 +3589,7 @@ Titel III der Charta aufgeführt sind, ausgehandelt werden.
 a)
 
 Der vorläufige Generalsekretär sollte sich umgehend mit anderen internationalen Gremien in Verbindung setzen, um festzustellen, unter welchen Bedingungen diese bereit wären, aus dem Vertrag und der Charta entstehende
-Aufgaben zu übernehmen. Der vorläufige Generalsekretär könnte der vorläufigen Chartakonferenz auf der Sitzung, die nach Artikel 45 Absatz 4 spätestens 180 Tage nach dem Tag einzuberufen ist, an dem der Vertrag zur
-Unterzeichnung aufgelegt wird, Bericht erstatten.
+Aufgaben zu übernehmen. Der vorläufige Generalsekretär könnte der vorläufigen Chartakonferenz auf der Sitzung, die nach Artikel 45 Absatz 4 spätestens 180 Tage nach dem Tag einzuberufen ist, an dem der Vertrag zur Unterzeichnung aufgelegt wird, Bericht erstatten.
 
 b)
 
@@ -3697,10 +3611,8 @@ Energie
 22. Zu Anlage TFU Absatz 1
 a)
 
-Haben einige Vertragsparteien einer in Absatz 1 genannten Übereinkunft
-den Vertrag nicht innerhalb der für die Notifikation vorgeschriebenen Frist
-unterzeichnet oder sind sie ihm nicht entsprechend beigetreten, so können
-diejenigen Vertragsparteien der Übereinkunft, die den Vertrag unterzeichnet
+Haben einige Vertragsparteien einer in Absatz 1 genannten Übereinkunft den
+Vertrag nicht innerhalb der für die Notifikation vorgeschriebenen Frist unterzeichnet oder sind sie ihm nicht entsprechend beigetreten, so können diejenigen Vertragsparteien der Übereinkunft, die den Vertrag unterzeichnet
 haben oder ihm beigetreten sind, in ihrem Namen notifizieren.
 
 b)
@@ -3712,20 +3624,15 @@ Die Chartakonferenz könnte indessen für Zwecke der Anlage TFU klären,
 welche Arten von Übereinkünften nach Artikel 29 Absatz 2 Buchstabe b notifiziert werden müssen und welche nicht.
 
 Erklärungen
-V. Die Vertreter erklärten, dass Artikel 18 Absatz 2 nicht so auszulegen ist, als sei es
-erlaubt, die Anwendung der anderen Bestimmungen des Vertrags zu umgehen.
+V. Die Vertreter erklärten, dass Artikel 18 Absatz 2 nicht so auszulegen ist, als sei
+es erlaubt, die Anwendung der anderen Bestimmungen des Vertrags zu umgehen.
 VI. Die Vertreter nahmen von folgenden Erklärungen Kenntnis, die zum Vertrag
 abgegeben wurden:
-1.
-
-Zu Artikel 1 Nummer 6
+1. Zu Artikel 1 Nummer 6
 Die Russische Föderation wünscht, dass in den Verhandlungen über den in
-Artikel 10 Absatz 4 genannten Zusatzvertrag die Frage der Bedeutung nationaler Rechtsvorschriften in bezug auf die Kontrolle, wie in der Klarstellung
+Artikel 10 Absatz 4 genannten Zusatzvertrag die Frage der Bedeutung nationaler Rechtsvorschriften in Bezug auf die Kontrolle, wie in der Klarstellung
 zu Artikel 1 Absatz 6 ausgedrückt, erneut überdacht wird.
-
-2.
-
-Zu Artikel 5 und Artikel 10 Absatz 11
+2. Zu Artikel 5 und Artikel 10 Absatz 11
 Australien merkt an, dass Artikel 5 und Artikel 10 Absatz 11 seine Rechte
 und Pflichten aus dem GATT nicht beeinträchtigen; dazu gehören auch jene,
 wie sie in den Übereinkommen der Uruguay-Runde über handelsbezogene
@@ -3735,12 +3642,12 @@ ansieht.
 Australien merkt ferner an, dass es nicht angemessen wäre, wenn aufgrund
 des Vertrags geschaffene Streitbeilegungsorgane im Rahmen von Streitigkeiten zwischen Vertragsparteien des GATT oder zwischen einem Investor
 einer Vertragspartei des GATT und einer anderen Vertragspartei des GATT
-Auslegungen der Artikel III und XI des GATT vornehmen würden. Es ist der
-Ansicht, dass hinsichtlich der Anwendung des Artikels 10 Absatz 11 in einer
-Streitigkeit zwischen einem Investor und einer Vertragspartei des GATT die
-einzige nach Artikel 26 zu behandelnde Angelegenheit der Erlass von
-Schiedssprüchen in dem Fall ist, dass ein GATT-Schiedsgericht oder das
-WTO-Streitbeilegungsorgan zuerst entschieden hat, dass eine von der Ver-
+Auslegungen der Artikel III und XI des GATT vornehmen würden. Es ist
+der Ansicht, dass hinsichtlich der Anwendung des Artikels 10 Absatz 11 in
+einer Streitigkeit zwischen einem Investor und einer Vertragspartei des
+GATT die einzige nach Artikel 26 zu behandelnde Angelegenheit der Erlass
+von Schiedssprüchen in dem Fall ist, dass ein GATT-Schiedsgericht oder
+das WTO-Streitbeilegungsorgan zuerst entschieden hat, dass eine von der
 
 78
 
@@ -3748,20 +3655,13 @@ Energiecharta – Vertrag
 
 0.730.0
 
-tragspartei beibehaltene handelsbezogene Investitionsmassnahme mit ihren
-Pflichten aus dem GATT oder dem Übereinkommen über handelsbezogene
-Investitionsmassnahmen unvereinbar ist.
-3.
-
-Zu Artikel 7
+Vertragspartei beibehaltene handelsbezogene Investitionsmassnahme mit ihren Pflichten aus dem GATT oder dem Übereinkommen über handelsbezogene Investitionsmassnahmen unvereinbar ist.
+3. Zu Artikel 7
 Die Europäischen Gemeinschaften und ihre Mitgliedstaaten sowie Österreich, Norwegen, Schweden und Finnland erklären, dass die Bestimmungen
 des Artikels 7 den herkömmlichen Regeln des Völkerrechts betreffend die
 Hoheitsgewalt über unterseeische Kabel und Rohrleitungen oder, soweit solche Regeln nicht vorhanden sind, dem allgemeinen Völkerrecht unterliegen.
 Sie erklären ferner, dass Artikel 7 nicht die Auslegung des bestehenden Völkerrechts betreffend die Hoheitsgewalt über unterseeische Kabel und Rohrleitungen berühren soll und auch nicht so betrachtet werden kann.
-
-4.
-
-Zu Artikel 10
+4. Zu Artikel 10
 Kanada und die Vereinigten Staaten bekräftigen, dass sie Artikel 10 im Einklang mit folgenden Überlegungen anwenden werden:
 Für die Zwecke der Abschätzung der Behandlung, die Investoren anderer
 Vertragsparteien und ihren Investitionen gewährt werden muss, werden die
@@ -3773,29 +3673,31 @@ Der erste Faktor sind die politischen Ziele der Vertragsparteien auf verschieden
 unterschiedliche Behandlung ausländischer Investoren oder ihrer Investitionen rechtfertigen, um die Verschiedenartigkeit der betreffenden Umstände
 zwischen jenen Investoren und Investitionen und den inländischen Investoren und Investitionen deutlich zu machen. Zum Beispiel das Ziel der Sicherung der Integrität des Finanzsystems eines Landes würde vernünftige, besonnene Massnahmen gegenüber ausländischen Investoren oder Investitionen rechtfertigen, wo derartige Massnahmen unnötig wären, um dieselben
 Ziele zu erreichen, wenn es um heimische Investoren oder Investitionen
-geht. Die ausländischen Investoren oder ihre Investitionen befänden sich
-also nicht unter «ähnlichen Umständen» wie die inländischen. Somit bedeutete eine derartige Massnahme zwar unterschiedliche Behandlung, stünde
-aber doch Artikel 10 nicht entgegen.
+geht. Die ausländischen Investoren oder ihre Investitionen befänden sich also nicht unter «ähnlichen Umständen» wie die inländischen. Somit bedeutete
+eine derartige Massnahme zwar unterschiedliche Behandlung, stünde aber
+doch Artikel 10 nicht entgegen.
 Der zweite Faktor ist das Ausmass, in dem die Massnahme durch den Umstand begründet ist, dass der betreffende Investor oder seine Investition sich
 in ausländischem Eigentum befindet oder unter ausländischer Kontrolle
-steht. Eine Massnahme, die besonders auf Investoren zugeschnitten ist, weil
+
 79
 
 0.730.0
 
 Energie
 
+steht. Eine Massnahme, die besonders auf Investoren zugeschnitten ist, weil
 sie Ausländer sind, ohne ausreichendes Gegengewicht aus politischen Gründen im Sinne des vorstehenden Absatzes, verstösst gegen die Grundsätze des
 Artikels 10. Der ausländische Investor oder seine Investition befände sich
 «unter ähnlichen Umständen» wie die inländischen Investoren und ihre Investitionen, und die Massnahme stünde somit Artikel 10 entgegen.
-5.
-
-Zu Artikel 25
+5. Zu Artikel 25
 Die Europäischen Gemeinschaften und ihre Mitgliedstaaten erinnern daran,
 dass nach Artikel 58 des Vertrags zur Gründung der Europäischen Gemeinschaft
 a) die nach den Rechtsvorschriften eines Mitgliedstaats gegründeten Gesellschaften oder Firmen, die ihren satzungsmässigen Sitz, ihre Hauptverwaltung oder ihre Hauptniederlassung innerhalb der Gemeinschaft
 haben, entsprechend dem Dritten Teil Titel III Kapitel 2 des Vertrags
-zur Gründung der Europäischen Gemeinschaft hinsichtlich ihres Niederlassungsrechts den natürlichen Personen gleichstehen, die Angehörige von Mitgliedstaaten sind; Gesellschaften oder Firmen, die nur ihren satzungsmässigen Sitz in der Gemeinschaft haben, müssen zu diesem Zweck eine tatsächliche und dauerhafte Verbindung zu der Wirtschaft eines der Mitgliedstaaten aufweisen;
+zur Gründung der Europäischen Gemeinschaft hinsichtlich ihres Niederlassungsrechts den natürlichen Personen gleichstehen, die Angehörige von Mitgliedstaaten sind; Gesellschaften oder Firmen, die nur ihren
+satzungsmässigen Sitz in der Gemeinschaft haben, müssen zu diesem
+Zweck eine tatsächliche und dauerhafte Verbindung zu der Wirtschaft
+eines der Mitgliedstaaten aufweisen;
 b) als «Gesellschaften und Firmen» die Gesellschaften und Firmen des
 bürgerlichen Rechts und des Handelsrechts gelten, einschliesslich der
 Genossenschaften, und die sonstigen juristischen Personen des öffentlichen und privaten Rechts mit Ausnahme derjenigen, die keinen Erwerbszweck verfolgen.
@@ -3806,34 +3708,28 @@ Anwendung des Artikels 25 des Vertrags über die Energiecharta erlaubt nur
 die Abweichungen, die zur Wahrung der Vorzugsbehandlung als Ergebnis
 des weiteren Prozesses der Wirtschaftsintegration notwendig sind, welche
 sich aus den Verträgen über die Europäischen Gemeinschaften ergibt.
-
-6.
-
-Zu Artikel 40
+6. Zu Artikel 40
 Dänemark erinnert daran, dass die Europäische Energiecharta für Grönland
 und die Färöer so lange nicht gilt, bis eine diesbezügliche Erklärung seitens
 der örtlichen Regierungen Grönlands und der Färöer vorliegt.
 In dieser Hinsicht bestätigt Dänemark, dass Artikel 40 des Vertrags auf
 Grönland und die Färöer Anwendung findet.
 
-7.
-
-Zu Anlage G Absatz 4
-a)
-
 80
-
-Die Europäischen Gemeinschaften und die Russische Föderation erklären,
-dass der Handel mit Kernmaterial zwischen ihnen bis zum Abschluss einer
 
 Energiecharta – Vertrag
 
 0.730.0
 
+7. Zu Anlage G Absatz 4
+a)
+
+Die Europäischen Gemeinschaften und die Russische Föderation erklären,
+dass der Handel mit Kernmaterial zwischen ihnen bis zum Abschluss einer
 anderen Übereinkunft durch Artikel 22 des am 24. Juni 1994 in Korfu unterzeichneten Abkommens über Partnerschaft und Zusammenarbeit zur Gründung einer Partnerschaft zwischen den Europäischen Gemeinschaften und
 ihren Mitgliedstaaten einerseits und der Russischen Föderation andererseits,
-den ihm beigefügten Briefwechsel und die diesbezügliche gemeinsame Erklärung geregelt wird, und dass Streitigkeiten über diesen Handel den
-Verfahren des genannten Abkommens unterliegen.
+den ihm beigefügten Briefwechsel und die diesbezügliche gemeinsame Erklärung geregelt wird, und dass Streitigkeiten über diesen Handel den Verfahren des genannten Abkommens unterliegen.
+
 b)
 
 Die Europäischen Gemeinschaften und die Ukraine erklären, dass im Einklang mit dem am 14. Juni 1994 in Luxemburg unterzeichneten Partnerschafts- und Kooperationsabkommen und dem am gleichen Tag paraphierten
@@ -3864,20 +3760,18 @@ zwischen der Europäischen Atomgemeinschaft und Kirgisistan abzuschliessen ist, 
 Bis zum Inkrafttreten dieses spezifischen Abkommens gelten für den Handel
 mit Kernmaterial zwischen ihnen ausschliesslich die Bestimmungen des am
 18. Dezember 1989 in Brüssel unterzeichneten Abkommens zwischen der
-Europäischen Wirtschaftsgemeinschaft und der Europäischen Atomgemeinschaft und der Union der Sozialistischen Sowjetrepubliken über den Handel
-und die handelspolitische und wirtschaftliche Zusammenarbeit weiter.
-
-81
+Europäischen Wirtschaftsgemeinschaft und der Europäischen Atomgemein81
 
 0.730.0
 
-e)
-
 Energie
 
+schaft und der Union der Sozialistischen Sowjetrepubliken über den Handel
+und die handelspolitische und wirtschaftliche Zusammenarbeit weiter.
+e)
+
 Die Europäischen Gemeinschaften und Tadschikistan erklären, dass der
-Handel mit Kernmaterial zwischen ihnen ausschliesslich durch die Bestimmungen eines spezifischen Abkommens, das zwischen der Europäischen
-Atomgemeinschaft und Tadschikistan abzuschliessen ist, geregelt wird.
+Handel mit Kernmaterial zwischen ihnen ausschliesslich durch die Bestimmungen eines spezifischen Abkommens, das zwischen der Europäischen Atomgemeinschaft und Tadschikistan abzuschliessen ist, geregelt wird.
 Bis zum Inkrafttreten dieses spezifischen Abkommens gelten für den Handel
 mit Kernmaterial zwischen ihnen ausschliesslich die Bestimmungen des am
 18. Dezember 1989 in Brüssel unterzeichneten Abkommens zwischen der
@@ -3903,19 +3797,25 @@ Die Europäische Energiecharta
 VIII. Die vorläufige Chartakonferenz und die Chartakonferenz, die im Vertrag vorgesehen sind, sind künftig dafür verantwortlich, Beschlüsse über Anträge auf Unterzeichnung des Abschlussdokuments der Haager Konferenz über die Europäische
 Energiecharta und die damit verabschiedete Europäische Energiecharta zu fassen.
 
+82
+
+Energiecharta – Vertrag
+
+0.730.0
+
 Dokumentation
 IX. Die Verhandlungsprotokolle der Europäischen Energiechartakonferenz werden
 beim Sekretariat hinterlegt.
 Geschehen zu Lissabon am 17. Dezember 1994.
 (Es folgen die Unterschriften)
 
-82
+83
 
 0.730.0
 
-Energiecharta – Vertrag
+Energie
 
-Geltungsbereich des Vertrags am 30. April 2002
+Geltungsbereich am 18. September 200611
 Vertragsstaaten
 
 Ratifikation
@@ -3937,6 +3837,7 @@ Georgien
 Griechenland
 Irland
 Italien*
+Japan
 Kasachstan
 Kirgisistan
 Kroatien
@@ -3946,7 +3847,7 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
-Moldova
+Moldau
 Mongolei
 Niederlande
 Österreich
@@ -3960,10 +3861,6 @@ Slowenien
 Spanien
 Tadschikistan
 Tschechische Republik
-Türkei
-Turkmenistan
-Ukraine
-Ungarn
 
 12. Februar
 19. Januar
@@ -3981,6 +3878,7 @@ Ungarn
 4. September
 15. April
 16. Dezember
+23. Juli
 6. August
 7. Juli
 9. Dezember
@@ -4004,12 +3902,12 @@ Ungarn
 16. Dezember
 25. Juni
 17. Juni
-5. April
-17. Juli
-29. Oktober
-8. April
 
-In-Kraft-Treten
+11
+
+84
+
+Inkrafttreten
 
 1998
 1998
@@ -4027,6 +3925,7 @@ In-Kraft-Treten
 1997
 1999
 1997
+2002
 1996
 1997
 1997
@@ -4050,10 +3949,6 @@ In-Kraft-Treten
 1997
 1997
 1996
-2001
-1997
-1998
-1998
 
 13. Mai
 19. April
@@ -4071,6 +3966,7 @@ In-Kraft-Treten
 16. April
 14. Juli
 16. April
+21. Oktober
 16. April
 16. April
 16. April
@@ -4094,10 +3990,6 @@ In-Kraft-Treten
 16. April
 16. April
 16. April
-4. Juli
-16. April
-27. Januar
-7. Juli
 
 1998
 1998
@@ -4115,6 +4007,7 @@ In-Kraft-Treten
 1998
 1999
 1998
+2002
 1998
 1998
 1998
@@ -4138,27 +4031,33 @@ In-Kraft-Treten
 1998
 1998
 1998
-2001
-1998
-1999
-1998
-83
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.730.0
 
-Energie
+Energiecharta – Vertrag
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Türkei
+Turkmenistan
+Ukraine
+Ungarn
 Usbekistan
 Vereinigtes Königreich
 Insel Man
 Jersey
 Zypern
 
+5. April
+17. Juli
+29. Oktober
+8. April
 12. März
 16. Dezember
 16. Dezember
@@ -4167,20 +4066,32 @@ Zypern
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+2001
+1997
+1998
+1998
 1996
 1997
 1997
 1997
 1998
 
+4. Juli
+16. April
+27. Januar
+7. Juli
 16. April
 16. April
 16. April
 16. April
 16. April
 
+2001
+1998
+1999
+1998
 1998
 1998
 1998
@@ -4221,24 +4132,25 @@ muss vermieden werden, dass in derselben Sache zwei Entscheide gefällt werden:
 ein Schiedsspruch und ein Gerichtsurteil), und zweitens im Prinzip der «res judicata», welches die Parteien ebenfalls in ihren Beziehungen bindet, es sei denn, es
 werde von den normalen Rechtsmitteln innerhalb oder ausserhalb des Verfahrens
 Gebrauch gemacht.
-Polen
-Artikel 26, Absatz 3, Buchstabe (b) (ii) des Vertrags über die Energiecharta lautet
-folgendermassen:
-«Die Republik Polen hat beschlossen, Anhang ID des Vertrags beizutreten und
-somit nicht bedingungslos zu gestatten, dass Streitigkeiten zwischen einem ausländischen Anleger und der Republik Polen einem internationalen Schieds- oder Vergleichsgericht unterbreitet wird, falls dieser Streitfall bereits vor einen zuständigen
-84
 
-Energiecharta – Vertrag
+85
 
 0.730.0
 
-Gerichtshof oder ein Verwaltungsgericht in Polen gebracht wurde oder Gegenstand
+Energie
+
+Polen
+Artikel 26, Absatz 3, Buchstabe (b) (ii) des Vertrags über die Energiecharta lautet
+folgendermassen:
+«Die Republik Polen hat beschlossen, Anhang ID des Vertrags beizutreten und somit
+nicht bedingungslos zu gestatten, dass Streitigkeiten zwischen einem ausländischen
+Anleger und der Republik Polen einem internationalen Schieds- oder Vergleichsgericht unterbreitet wird, falls dieser Streitfall bereits vor einen zuständigen Gerichtshof oder ein Verwaltungsgericht in Polen gebracht wurde oder Gegenstand
 eines im voraus vereinbarten Schiedsverfahrens im Hinblick auf die Regelung des
 Streitfalls war.
 Die obige Stellungnahme beruht auf dem Grundsatz, dass zwei Urteile zur Beilegung ein und desselben Streitfalls zu vermeiden sind. Nach der polnischen Zivilprozessordnung (ZPO) schließt das Einreichen der Klage beim Gericht erster Instanz
 automatisch die Möglichkeit aus, im Rahmen eines anderen Verfahrens Rechtsschutz zu erwirken. Gemäß Artikel 203 ZPO kann die Klage ohne die Zustimmung
 der beklagten Partei noch vor Beginn der Verhandlung zurückgezogen werden, es
-sei denn, dieser Rückzug käme einer Verzichtserklärung in bezug auf die Klage
+sei denn, dieser Rückzug käme einer Verzichtserklärung in Bezug auf die Klage
 gleich. In diesem Falle ist der Rückzug der Klage noch bis zur Urteilsverkündung
 möglich. Artikel 711 ZPO besagt, dass ein vom Schiedsgericht erlassenes Urteil
 genau dieselbe Rechtskraft wie ein Gerichtsurteil besitzt, sobald das Gericht seine
@@ -4250,10 +4162,4 @@ Klageschrift einreicht, bevor sie zum Wesentlichen des Streitfalls kommt.
 Polen ist ferner Mitglied der New Yorker Übereinkunft über die Anerkennung und
 Vollstreckbarkeit ausländischer Schiedsgerichtsurteile vom 10. Juni 1958.»
 
-85
-
-0.730.0
-
 86
-
-Energie
