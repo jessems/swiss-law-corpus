@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Arrangement de Locarno du 8 octobre 1968 instituant une classification internationale pour les dessins et modèles industriels"
 lang: "fr"
-version: "2003-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20030806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20030806-fr-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20060919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19701
 Instrument de ratification déposé par la Suisse le 27 janvier 1971
 Entré en vigueur pour la Suisse le 27 avril 1971
 
-(Etat le 23 septembre 2003)
+(Etat le 14 novembre 2006)
 
 Art. 1
 
@@ -96,8 +96,7 @@ la majorité simple des pays représentés.
 2) Le Comité d’experts adopte, à la majorité simple des pays de l’Union particulière, la liste alphabétique et les notes explicatives.
 3) Des propositions de modifications ou compléments de la classification internationale peuvent être faites par l’Administration de tout pays de l’Union particulière
 ou par le Bureau international. Toute proposition émanant d’une Administration est
-communiquée par celle-ci au Bureau international. Les propositions des Administrations et du Bureau international sont transmises par ce dernier aux membres du Comité d’experts au plus tard deux mois avant la session de celui-ci au cours de
-laquelle ces propositions seront examinées.
+communiquée par celle-ci au Bureau international. Les propositions des Administrations et du Bureau international sont transmises par ce dernier aux membres du Comité d’experts au plus tard deux mois avant la session de celui-ci au cours de laquelle ces propositions seront examinées.
 
 2
 
@@ -169,9 +168,8 @@ vi) décide de l’établissement des textes officiels de la classification inte
 vii) crée, indépendamment du Comité d’experts institué par l’article 3, les
 autres comités d’experts et les groupes de travail qu’elle juge utiles à la
 réalisation des objectifs de l’Union particulière;
-viii) décide quels sont les pays non membres de l’Union particulière et
-quelles sont les organisations intergouvernementales et internationales
-non gouvernementales qui peuvent être admis à ses réunions en qualité
+viii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
+gouvernementales qui peuvent être admis à ses réunions en qualité
 d’observateurs;
 ix) adopte les modifications à apporter aux articles 5 à 8;
 x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
@@ -291,7 +289,6 @@ le 23 nov. 1981 (RO 1983 1092).
 5
 
 0.232.121.3
-
 Art. 7
 1) a)
 
@@ -547,7 +544,6 @@ Liste des classes et des sous-classes de la classification internationale
 
 Résolution
 Adoptée par la Conférence de Locarno le 7 octobre 1968
-
 1) Il est institué auprès du Bureau international un Comité provisoire d’experts. Ce
 Comité comprend un représentant de chacun des pays signataires de l’Arrangement
 de Locarno instituant une classification internationale pour les dessins et modèles
@@ -572,12 +568,12 @@ Les modifications de cette annexe ne sont plus publiées au RO. L’annexe ne fi
 conséquent plus dans le présent recueil. Pour tout renseignement sur la liste des classes et
 des sous-classes, s’adresser à l’Office fédéral de la propriété intellectuelle, 3003 Berne.
 
-0.232.121.3
-
 Classification internationale pour les dessins et modèles industriels –
 Arrangement de Locarno
 
-Champ d’application de l’arrangement le 6 août 2003
+0.232.121.3
+
+Champ d’application le 19 septembre 20069
 Etats parties
 
 Ratification
@@ -585,12 +581,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Allemagne
 Autriche
 Azerbaïdjan
 Bélarus
+Belgique
 Bosnie et Herzégovine
 Bulgarie
 Chine
@@ -619,17 +614,15 @@ Islande
 Italie
 Kazakhstan
 Kirghizistan
+Lettonie
 Macédoine
 Malawi
-Mexique
-Moldova
-Mongolie
-Norvège
 
 25 juillet
 22 juin
 14 juillet
 24 avril
+23 mars
 2 juin
 27 novembre
 17 juin
@@ -654,6 +647,7 @@ Norvège
 1990
 2003 A
 1998 A
+2004
 1993 S
 2000 A
 1996 A
@@ -678,6 +672,7 @@ Norvège
 26 septembre
 14 octobre
 24 juillet
+23 juin
 1er mars
 27 février
 19 septembre
@@ -702,6 +697,7 @@ Norvège
 1990
 2003
 1998
+2004
 1992
 2001
 1996
@@ -731,12 +727,9 @@ Norvège
 2 mai
 7 août
 10 septembre
+14 janvier
 23 juillet
 24 juillet
-26 octobre
-1er septembre
-16 mars
-27 janvier
 
 1975
 1999 A
@@ -747,12 +740,9 @@ Norvège
 1975
 2002 A
 1998 A
+2005 A
 1993 S
 1995 A
-2000 A
-1997 A
-2001 A
-1971
 
 13 septembre
 4 septembre
@@ -763,12 +753,9 @@ Norvège
 12 août
 7 novembre
 10 décembre
+14 avril
 8 septembre
 24 octobre
-26 janvier
-1er décembre
-16 juin
-27 avril
 
 1975
 1999
@@ -779,12 +766,16 @@ Norvège
 1975
 2002
 1998
+2005
 1991
 1995
-2001
-1997
-2001
-1971
+
+9
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 11
 
@@ -799,23 +790,33 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Mexique
+Moldova
+Mongolie
+Norvège
+Ouzbékistan
 Pays-Bas
 Aruba
 République tchèque
 Roumanie
 Royaume-Uni
-Russie
-Serbie-et-Monténégro
+Russie*
+Serbie
 Slovaquie
 Slovénie
 Suède
 Suisse
-Tadjikistan
+Tadjikistan*
 Trinité-et-Tobago
+Turkménistan
 Turquie
 Uruguay
-Yougoslavie
 
+26 octobre
+1er septembre
+16 mars
+27 janvier
+19 avril
 23 décembre
 8 novembre
 18 décembre
@@ -829,14 +830,21 @@ Yougoslavie
 27 janvier
 14 février
 20 décembre
+7 mars
 31 août
 19 octobre
-11 juillet
 
 *
 
+12
+
 Entrée en vigueur
 
+2000 A
+1997 A
+2001 A
+1971
+2006 A
 1976
 1986
 1992 S
@@ -850,10 +858,15 @@ Entrée en vigueur
 1971
 1994 S
 1995 A
+2006 A
 1998 A
 1999 A
-1973
 
+26 janvier
+1er décembre
+16 juin
+27 avril
+19 juillet
 30 mars
 8 novembre
 1er janvier
@@ -867,10 +880,15 @@ Entrée en vigueur
 27 avril
 21 décembre
 20 mars
+7 juin
 30 novembre
 19 janvier
-16 octobre
 
+2001
+1997
+2001
+1971
+2006
 1977
 1986
 1993
@@ -884,15 +902,12 @@ Entrée en vigueur
 1971
 1991
 1996
+2006
 1998
 2000
-1973
 
-Déclaration, voir ci-après.
-
-Déclaration
-Danemark
-L’instrument de ratification était accompagné de la déclaration suivante: ...jusqu’à
-nouvel ordre cet arrangement ne s’applique pas aux îles Féroé.
-
-12
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle: www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
