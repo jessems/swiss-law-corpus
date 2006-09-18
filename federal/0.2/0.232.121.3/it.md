@@ -4,8 +4,8 @@ sr: "0.232.121.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/378_378_378"
 title: "Accordo di Locarno dell'8 ottobre 1968 istitutivo di una classificazione internazionale per i disegni e modelli industriali"
 lang: "it"
-version: "2003-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20030806/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20030806-it-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/378_378_378/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-378_378_378-20060919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19702
 Istrumento di ratificazione depositato il 27 gennaio 1971
 Entrato in vigore per la Svizzera il 27 aprile 1971
 
-(Stato 23 settembre 2003)
+(Stato 14 novembre 2006)
 
 Art. 1
 
@@ -56,8 +56,7 @@ dell’Assemblea contemplata dall’articolo 5, a cura dell’Ufficio internazio
 RU 1971 378; FF 1970 I 722
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta. La traduzione italiana è stata allestita congiuntamente dalle
-Amministrazioni d’Italia e di Svizzera d’intesa con l’OMPI.
+presente Raccolta. La traduzione italiana è stata allestita congiuntamente dalle Amministrazioni d’Italia e di Svizzera d’intesa con l’OMPI.
 2
 RU 1971 377
 
@@ -203,8 +202,7 @@ Nonostante le disposizioni del comma b), qualora il numero dei paesi
 rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
 seguenti: L’Ufficio internazionale comunica dette risoluzioni ai paesi membri dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
-astensione. Se, allo scadere del termine, il numero dei paesi che hanno
-espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
+astensione. Se, allo scadere del termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
 risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
 maggioranza necessaria.
@@ -312,7 +310,6 @@ Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per là Svizzera d
 5
 
 0.232.121.3
-
 c)
 
 Proprietà industriale
@@ -431,7 +428,6 @@ una modificazione che accresca gli obblighi finanziari dei paesi dell’Unione p
 7
 
 0.232.121.3
-
 Art. 9
 
 Proprietà industriale
@@ -595,7 +591,7 @@ carico dei paesi che essi rappresentano.
 
 Proprietà industriale
 
-Campo di applicazione dell’accordo il 6 agosto 2003
+Campo d'applicazione il 19 settembre 200610
 Stati partecipanti
 
 Ratifica
@@ -604,94 +600,72 @@ Dichiarazione di
 successione (S)
 
 Austria
-22 giugno
 Azerbaigian
-14 luglio
 Belarus
-24 aprile
+Belgio
 Bosnia e Erzegovina
-2 giugno
 Bulgaria
-27 novembre
 Cina
-17 giugno
 Corea (Nord)
-6 marzo
 Croazia
-28 luglio
 Cuba
-9 luglio
-27 gennaio
 Danimarca*
 Estonia
-31 luglio
 Finlandia
-15 febbraio
 Francia
-11 agosto
 Guadalupa
-11 giugno
 Guayana francese
-11 giugno
 Isole Wallis e Futuna
-11 giugno
 Martinica
-11 giugno
 Nuova Caledonia
-11 giugno
 Polinesia francese
-11 giugno
 Riunione
-11 giugno
 St. Pierre e Miquelon
-11 giugno
 Territori Australi e Antartici
-11 giugno
 Francesi
 Germania
-25 luglio
 Grecia
-4 giugno
 Guinea
-5 agosto
 Irlanda
-9 luglio
 Islanda
-23 dicembre
 Italia
-2 maggio
 Kazakstan
-7 agosto
 Kirghizistan
-10 settembre
+Lettonia
 Macedonia
-23 luglio
 Malawi
-24 luglio
 Messico
-26 ottobre
 Moldova
-1° settembre
 Mongolia
-16 marzo
 Norvegia
+
+22 giugno
+14 luglio
+24 aprile
+23 marzo
+2 giugno
+27 novembre
+17 giugno
+6 marzo
+28 luglio
+9 luglio
 27 gennaio
-Paesi Bassi
-23 dicembre
-Aruba
-8 novembre
-Regno Unito
-21 luglio
-Repubblica Ceca
-18 dicembre
-
-12
-
-Entrata in vigore
+31 luglio
+15 febbraio
+11 agosto
+11 giugno
+11 giugno
+11 giugno
+11 giugno
+11 giugno
+11 giugno
+11 giugno
+11 giugno
 
 1990
 2003 A
 1998 A
+2004
 1993 S
 2000 A
 1996 A
@@ -714,6 +688,7 @@ Entrata in vigore
 26 settembre
 14 ottobre
 24 luglio
+23 giugno
 1° marzo
 27 febbraio
 19 settembre
@@ -736,6 +711,7 @@ Entrata in vigore
 1990
 2003
 1998
+2004
 1992
 2001
 1996
@@ -755,6 +731,23 @@ Entrata in vigore
 1975
 1975
 
+11 giugno
+25 luglio
+4 giugno
+5 agosto
+9 luglio
+23 dicembre
+2 maggio
+7 agosto
+10 settembre
+14 gennaio
+23 luglio
+24 luglio
+26 ottobre
+1° settembre
+16 marzo
+27 gennaio
+
 1975
 1990
 1999 A
@@ -764,16 +757,13 @@ Entrata in vigore
 1975
 2002 A
 1998 A
+2005 A
 1993 S
 1995 A
 2000 A
 1997 A
 2001 A
 1971
-1976
-1986
-2003 A
-1992 S
 
 13 settembre
 25 ottobre
@@ -784,16 +774,13 @@ Entrata in vigore
 12 agosto
 7 novembre
 10 dicembre
+14 aprile
 8 settembre
 24 ottobre
 26 gennaio
 1° dicembre
 16 giugno
 27 aprile
-30 marzo
-8 novembre
-21 ottobre
-1° gennaio
 
 1975
 1990
@@ -804,16 +791,22 @@ Entrata in vigore
 1975
 2002
 1998
+2005
 1991
 1995
 2001
 1997
 2001
 1971
-1977
-1986
-2003
-1993
+
+10
+
+12
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 Classificazione internazionale per i disegni o modelli industriali –
 Acc. di Locarno
@@ -825,20 +818,30 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paesi Bassi
+Aruba
+Regno Unito
+Repubblica Ceca
 Romania
 Russia*
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
-Tagikistan
+Tagikistan*
 Trinidad e Tobago
 Turchia
+Turkmenistan
 Ungheria
 Uruguay
+Uzbekistan
 
+23 dicembre
+8 novembre
+21 luglio
+18 dicembre
 31 marzo
 8 settembre
 14 giugno
@@ -850,8 +853,10 @@ Uruguay
 14 febbraio
 20 dicembre
 31 agosto
+7 marzo
 28 settembre
 19 ottobre
+19 aprile
 
 *
 
@@ -859,6 +864,10 @@ Uruguay
 
 Entrata in vigore
 
+1976
+1986
+2003 A
+1992 S
 1998 A
 1972
 2001 S
@@ -870,9 +879,15 @@ Entrata in vigore
 1994 S
 1995 A
 1998 A
+2006 A
 1973
 1999 A
+2006 A
 
+30 marzo
+8 novembre
+21 ottobre
+1° gennaio
 30 giugno
 15 dicembre
 27 aprile
@@ -884,9 +899,15 @@ Entrata in vigore
 21 dicembre
 20 marzo
 30 novembre
+7 giugno
 1° gennaio
 19 gennaio
+19 luglio
 
+1977
+1986
+2003
+1993
 1998
 1972
 1992
@@ -898,15 +919,16 @@ Entrata in vigore
 1991
 1996
 1998
+2006
 1974
 2000
+2006
 
-Dichiarazione vedi qui appresso
-
-Dichiarazione
-Danimarca
-Lo strumento di ratifica è stato accompagnato dalla seguente dichiarazione: … sino a
-nuova disposizione detto accordo non s’applica alle Isole Féroé.
+Riserve e dichiarazioni, vedi qui appresso.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi sipossono
+consultare sul sito internet della Organizzazione mondiale della proprietàintellettuale:
+www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 13
 
