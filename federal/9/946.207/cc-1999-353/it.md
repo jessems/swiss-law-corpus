@@ -4,42 +4,42 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordinanza del 23 giugno 1999 che istituisce provvedimenti nei confronti di determinate persone della ex Repubblica federale di Jugoslavia"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20030101-it-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20060919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
 che istituisce provvedimenti nei confronti
-della Repubblica federale di Jugoslavia
+di determinate persone della ex Repubblica federale
+di Jugoslavia1
 
 946.207
 
-del 23 giugno 19991 (Stato 10 dicembre 2002)
+del 23 giugno 19992 (Stato 19 settembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),3
+visto l’articolo 2 della legge federale del 22 marzo 20023 sull’applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb),4
 ordina:
-
-Art. 14
-Art. 25
-
+Art. 15
 Blocco degli averi e del traffico dei pagamenti
+
+Art. 26
 
 1 Gli averi appartenenti alle persone fisiche menzionate nell’allegato 2 sono bloccati:
 2 È vietato fornire o mettere direttamente o indirettamente a disposizione fondi alle
 
 persone di cui al capoverso 1.
-3 Il Segretariato di Stato dell’economia (Seco) può, per ragioni umanitarie, autoriz-
+3 Il Segretariato di Stato dell’economia (SECO) può, per ragioni umanitarie, autoriz-
 
 zare pagamenti di fondi rientranti nel campo d’applicazione dei capoversi 1 o 2.
-Art. 36
+Art. 37
 Art. 4
 
 Definizioni
 
 Ai sensi della presente ordinanza valgono le seguenti definizioni:
-a. e b. 7 ...
+a. e b. 8 ...
 c.
 
 averi, rispettivamente fondi o capitali: valori patrimoniali, compresi denaro
@@ -48,24 +48,24 @@ pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di
 debito, certificati azionari, obbligazioni, titoli di credito, opzioni,
 obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o
 plusvalori generati da valori patrimoniali; crediti, diritti a compensazione,
-garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico,
-contratti di assicurazione, documenti che attestino la detenzione di quote di
 
 RU 1999 2224
 1
-Entrata in vigore per decisione presidenziale del 15 luglio 1999.
+Nuovo testo giusta il n. I dell'O del 30 ago. 2006 (RU 2006 3727).
 2
-RS 946.231
+Entrata in vigore per Dec. presidenziale del 15 lug. 1999.
 3
+RS 946.231
+4
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3961).
-4
-Abrogato dal n. I dell’O del 19 dic. 2001 (RU 2002 238).
 5
-Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
+Abrogato dal n. I dell’O del 19 dic. 2001 (RU 2002 238).
 6
-Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2000 (RU 2001 110).
 7
+Abrogato dal n. I dell’O del 10 ott. 2000 (RU 2000 2589).
+8
 Abrogate dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
 1
@@ -74,6 +74,8 @@ Abrogate dal n. I dell’O del 27 nov. 2000 (RU 2001 110).
 
 Commercio con l’estero
 
+garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico,
+contratti di assicurazione, documenti che attestino la detenzione di quote di
 fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento
 delle esportazioni;
 d.
@@ -84,10 +86,10 @@ istituti finanziari;
 
 e.
 
-...8
+...9
 
-Art. 59
-Art. 610
+Art. 510
+Art. 611
 
 Dichiarazioni obbligatorie
 
@@ -96,18 +98,19 @@ Dichiarazioni obbligatorie
 persone fisiche e le persone giuridiche quali banche, istituti finanziari e
 compagnie di assicurazione che detengono o amministrano averi presumibilmente
 rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1
-devono dichiararli senza indugio al Seco.
-2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
-averi bloccati.
+devono dichiararli senza indugio al SECO.
 
-Art. 6a11
+2 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
+
+averi bloccati.
+Art. 6a12
 
 Controllo
 
-1 Il Seco effettua i controlli.
+1 Il SECO effettua i controlli.
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 
-Art. 712
+Art. 713
 
 Disposizioni penali
 
@@ -115,18 +118,18 @@ Disposizioni penali
 
 viola l’articolo 2 della presente ordinanza è punito conformemente
 all’articolo 9 della legge sugli embarghi.
-2 Chiunque
-
-viola l’articolo 6 della presente ordinanza è punito conformemente
+2 Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente
 all’articolo 10 della legge sugli embarghi.
-3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi
+
+sono perseguite e giudicate dal SECO; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
-8
 9
 10
 11
 12
+13
 
 2
 
@@ -141,30 +144,30 @@ Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
 946.207
 
-Art. 8–1013
+Art. 8 a 1014
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° luglio 199814 che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia è abrogata.
-Art. 11a15
+L’ordinanza del 1° luglio 199815 che istituisce provvedimenti nei confronti della Repubblica federale di Jugoslavia è abrogata.
+Art. 11a16
 Art. 12
 
-Entrata in vigore16
+Entrata in vigore17
 
 1 La presente ordinanza entra in vigore il 16 luglio 1999 alle ore dodici.
-2 ...17
+2 ...18
 
-13
 14
 15
 16
 17
+18
 
 Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3961).
 [RU 1998 1845 2696, 1999 1793]
-Introdotto dal n. I dell’O del 10 ott. 2000 (RU 2000 2589). Abrogato dal n. I dell’O del
-30 ott. 2002 (RU 2002 3961).
+Introdotto dal n. I dell’O del 10 ott. 2000 (RU 2000 2589). Abrogato dal n. I dell’O del 30
+ott. 2002 (RU 2002 3961).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3961).
 Abrogato dal n. I dell’O del 30 ott. 2002 (RU 2002 3961).
@@ -175,9 +178,9 @@ Abrogato dal n. I dell’O del 30 ott. 2002 (RU 2002 3961).
 
 Commercio con l’estero
 
-Allegato 118
+Allegato 119
 
-18
+19
 
 4
 
@@ -187,7 +190,7 @@ Abrogato dal n. II dell’O del 19 dic. 2001 (RU 2002 238).
 
 Provvedimenti nei confronti della Repubblica federale di Jugoslavia
 
-Allegato 219
+Allegato 220
 (art. 2 cpv. 1 e art. 6)
 Milosevic, Slobodan
 
@@ -254,7 +257,7 @@ internazionale per l’ex-Jugoslavia (IT-95-13a),
 nato nei pressi di Zabljak, Repubblica di Montenegro,
 il 13 giugno 1953
 
-19
+20
 
 Nuovo testo gusta il n. II dell’O del 19 dic. 2001 (RU 2002 238).
 
@@ -264,9 +267,9 @@ Nuovo testo gusta il n. II dell’O del 19 dic. 2001 (RU 2002 238).
 
 Commercio con l’estero
 
-Allegato 320
+Allegato 321
 
-20
+21
 
 6
 
