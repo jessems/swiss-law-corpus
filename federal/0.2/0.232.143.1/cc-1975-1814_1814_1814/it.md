@@ -4,8 +4,8 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Accordo di Strasburgo del 24 marzo 1971 sulla classificazione internazionale dei brevetti"
 lang: "it"
-version: "2003-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20030805/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20030805-it-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20060919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1972
 Entrato in vigore per la Svizzera il 7 ottobre 1975
 
-(Stato 23 settembre 2003)
+(Stato 14 novembre 2006)
 
 Le Parti Contraenti,
 Considerando che l’adozione, sul piano mondiale, di un sistema uniforme per la
@@ -68,7 +68,6 @@ RS 0.232.04
 1
 
 0.232.143.1
-
 Art. 1
 
 Proprietà industriale
@@ -96,8 +95,7 @@ Consiglio d’Europa il 1° settembre 1968;
 ii) delle modificazioni che son entrate in vigore in virtù dell’articolo 2.2)
 della Convenzione europea prima dell’entrata in vigore del presente
 accordo;
-iii) delle modificazioni apportate in seguito in virtù dell’articolo 5 e che
-entrano in vigore conformemente all’articolo 6.
+iii) delle modificazioni apportate in seguito in virtù dell’articolo 5 e che entrano in vigore conformemente all’articolo 6.
 
 b)
 
@@ -176,8 +174,7 @@ i)
 
 ciascun paese può dichiarare che si riserva di non far figurare i simboli dei
 gruppi o sottogruppi della classificazione nelle domande di cui all’alinea 3),
-unicamente messe a disposizione del pubblico per consultazione, né nelle
-relative comunicazioni;
+unicamente messe a disposizione del pubblico per consultazione, né nelle relative comunicazioni;
 
 ii)
 
@@ -197,7 +194,6 @@ presente articolo.
 3
 
 0.232.143.1
-
 Art. 5
 
 Proprietà industriale
@@ -251,14 +247,17 @@ invitate dal Comitato di esperti a formulare tali proposte. Le proposte sono com
 agli osservatori almeno due mesi prima della sessione del Comitato di esperti nella
 quale esse saranno esaminate.
 6) a)
+b)
 
 4
 
 Ciascun paese membro del Comitato di esperti dispone di un voto.
-
-b)
-
 Il Comitato di esperti decide con la maggioranza semplice.
+
+Classificazione internazionale dei brevetti –
+Acc. di Strasburgo
+
+0.232.143.1
 
 c)
 
@@ -266,15 +265,12 @@ Qualsiasi decisione che, a giudizio di un quinto dei paesi rappresentati e
 votanti, implica una trasformazione della struttura fondamentale della classificazione o comporta un importante lavoro di riclassificazione deve essere
 presa con la maggioranza dei tre quarti dei paesi rappresentati e votanti.
 
-Classificazione internazionale dei brevetti –
-Acc. di Strasburgo
-
 d)
-Art. 6
-
-0.232.143.1
 
 L’astensione non è considerata voto.
+
+Art. 6
+
 Notificazione, entrata in vigore e pubblicazione delle modificazioni e
 delle altre decisioni
 
@@ -320,8 +316,6 @@ iii) esamina e approva le relazioni e le attività del Direttore generale relati
 questioni che sono di competenza dell’Unione particolare;
 iv) stabilisce il programma, adotta il bilancio biennale14 dell’Unione particolare e ne approva i conti di chiusura;
 v) adotta il regolamento finanziario dell’Unione particolare;
-vi) decide che vengano redatti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese e da quelle indicate
-nell’articolo 3.2);
 
 14
 
@@ -334,8 +328,9 @@ Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera da
 
 Proprietà industriale
 
-vii) istituisce i comitati di esperti e i gruppi di lavoro che ritiene utili per
-realizzare gli scopi dell’Unione particolare;
+vi) decide che vengano redatti testi ufficiali della classificazione internazionale in lingue diverse dall’inglese e dal francese e da quelle indicate
+nell’articolo 3.2);
+vii) istituisce i comitati di esperti e i gruppi di lavoro che ritiene utili per realizzare gli scopi dell’Unione particolare;
 viii) decide, fatte salve le disposizioni dell’alinea 1) c), quali sono i paesi
 non membri dell’Unione particolare, le organizzazioni intergovernative
 e le organizzazioni internazionali non governative che possono essere
@@ -363,10 +358,8 @@ L’Assemblea può deliberare ancorché il quorum non sia raggiunto; tuttavia,
 le deliberazioni dell’Assemblea, eccettuate quelle concernenti la procedura,
 divengono esecutive solo quando siano soddisfatte le condizioni seguenti.
 L’Ufficio internazionale comunica dette deliberazioni ai paesi membri
-dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
-iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
-astensione. Se, allo scadere del termine, il numero dei paesi che hanno
-espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
+astensione. Se, allo scadere del termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
 deliberazioni divengono esecutive purché nel contempo sia stata raggiunta la
 maggioranza necessaria.
@@ -391,17 +384,6 @@ L’Assemblea si riunisce una volta ogni due anni15 in sessione ordinaria, su
 convocazione del Direttore generale e, salvo casi eccezionali, durante il
 medesimo periodo e nel medesimo luogo in cui si svolge l’Assemblea generale dell’Organizzazione.
 
-b)
-
-L’Assemblea è convocata in sessione straordinaria dal Direttore generale a
-richiesta di un quarto dei paesi membri.
-
-c)
-
-L’ordine del giorno di ogni sessione è predisposto dal Direttore generale.
-
-5) L’Assemblea adotta il suo regolamento interno.
-
 15
 
 6
@@ -412,9 +394,19 @@ Nuovo testo giusta gli emendamenti del 2 ott. 1979, in vigore per la Svizzera da
 Classificazione internazionale dei brevetti –
 Acc. di Strasburgo
 
-Art. 8
-
 0.232.143.1
+
+b)
+
+L’Assemblea è convocata in sessione straordinaria dal Direttore generale a
+richiesta di un quarto dei paesi membri.
+
+c)
+
+L’ordine del giorno di ogni sessione è predisposto dal Direttore generale.
+
+5) L’Assemblea adotta il suo regolamento interno.
+Art. 8
 
 Ufficio internazionale
 
@@ -475,6 +467,12 @@ dall’Organizzazione. Il contributo dell’Unione particolare a tali spese comu
 
 2) Il bilancio dell’Unione particolare è stabilito tenendo conto delle esigenze di
 coordinamento con i bilanci delle altre Unioni amministrate dall’Organizzazione.
+7
+
+0.232.143.1
+
+Proprietà industriale
+
 3) Il bilancio dell’Unione particolare è finanziato dalle seguenti entrate:
 i)
 
@@ -484,12 +482,6 @@ ii)
 
 le tasse e le somme dovute per i servizi resi dall’Ufficio internazionale in
 relazione all’Unione particolare;
-
-7
-
-0.232.143.1
-
-Proprietà industriale
 
 iii) i proventi della vendita di pubblicazioni dell’Ufficio internazionale, concernenti l’Unione particolare, e i diritti inerenti a queste pubblicazioni;
 iv) i doni, i lasciti e le sovvenzioni;
@@ -550,6 +542,13 @@ c)
 La proporzione e le modalità di versamento sono stabilite dall’Assemblea, su
 proposta del Direttore generale e dopo aver consultato il Comitato di coordinamento dell’Organizzazione.
 
+8
+
+Classificazione internazionale dei brevetti –
+Acc. di Strasburgo
+
+0.232.143.1
+
 7) a)
 
 L’accordo di sede concluso con il paese sul cui territorio ha sede l’Organizzazione deve prevedere che, ove il fondo di cassa si riveli insufficiente,
@@ -557,14 +556,7 @@ questo paese conceda delle anticipazioni. L’ammontare delle anticipazioni e
 le condizioni di concessione saranno oggetto, di volta in volta, di un accordo
 particolare tra questo paese e l’Organizzazione.
 
-8
-
-Classificazione internazionale dei brevetti –
-Acc. di Strasburgo
-
 b)
-
-0.232.143.1
 
 Il paese di cui al comma a) e l’Organizzazione hanno ciascuno la facoltà di
 denunciare l’impegno di concedere anticipazioni mediante notificazione
@@ -610,14 +602,11 @@ che hanno notificato di accettarla.
 
 c)
 
-Ogni modificazione accettata conformemente al comma a) vincola tutti i
-paesi che divengono membri dell’Unione particolare dopo la data alla quale
-la modificazione è entrata in vigore conformemente al comma a).
-
+Ogni modificazione accettata conformemente al comma a) vincola tutti i paesi che divengono membri dell’Unione particolare dopo la data alla quale la
+modificazione è entrata in vigore conformemente al comma a).
 9
 
 0.232.143.1
-
 Art. 12
 
 Proprietà industriale
@@ -649,8 +638,7 @@ Entrata in vigore dell’accordo
 
 Il presente accordo entra in vigore un anno dopo il deposito degli strumenti
 di ratifica o di adesione
-i) dei due terzi dei paesi che, il giorno in cui il presente accordo viene
-aperto alla firma, fanno parte della Convenzione europea, e
+i) dei due terzi dei paesi che, il giorno in cui il presente accordo viene aperto alla firma, fanno parte della Convenzione europea, e
 ii) di tre paesi facenti parte della Convenzione di Parigi per la protezione
 industriale ma non della Convenzione europea, uno di essi almeno
 dovendo essere un paese in cui, secondo le più recenti statistiche
@@ -662,10 +650,10 @@ b)
 
 Nei riguardi di qualsiasi paese che non sia uno di quelli per i quali l’accordo
 è entrato in vigore secondo il comma a), il presente accordo entra in vigore
-un anno dopo la data della notificazione, da parte del Direttore generale,
-della ratifica o dell’adesione di questo paese, salvo che una data posteriore
-non sia stata indicata nello strumento di ratifica o di adesione. In quest’ultimo caso, il presente accordo entra in vigore, nei riguardi di detto paese, alla
-data così indicata.
+un anno dopo la data della notificazione, da parte del Direttore generale, della ratifica o dell’adesione di questo paese, salvo che una data posteriore non
+sia stata indicata nello strumento di ratifica o di adesione. In quest’ultimo
+caso, il presente accordo entra in vigore, nei riguardi di detto paese, alla data
+così indicata.
 
 c)
 
@@ -749,7 +737,6 @@ le firme;
 11
 
 0.232.143.1
-
 ii)
 
 Proprietà industriale
@@ -791,7 +778,7 @@ Fatto a Strasburgo il 24 marzo 1971.
 Classificazione internazionale dei brevetti –
 Acc. di Strasburgo
 
-Campo di applicazione dell’accordo il 5 agosto 2003
+Campo d'applicazione il 19 settembre 200616
 Stati partecipanti
 
 Ratifica
@@ -799,17 +786,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Australia *
+Albania
+Armenia
+Australia*
 Austria
 Azerbaigian
 Belarus
-Belgio *
+Belgio*
 Brasile
 Bulgaria
 Canada
-Cina *
+Cina*
 Corea (Nord)
 Corea (Sud)
 Croazia
@@ -817,31 +804,29 @@ Cuba
 Danimarca
 Egitto
 Estonia
-Finlandia *
-Francia *
-Germania
+Finlandia*
+Francia*
+Germania*
 Giappone
 Grecia
-Guinea *
-Irlanda *
+Guinea*
+Irlanda*
 Israele
-Italia *
+Italia*
 Kazakstan
 Kirghizistan
-Lussemburgo *
+Lussemburgo*
 Macedonia
 Malawi
 Messico
 Moldova
-Monaco *
+Monaco*
 Mongolia
-Norvegia *
-Paesi Bassi
-Antille olandesi
-Aruba
-Polonia
-Portogallo
+Norvegia*
+Paesi Bassi*
 
+24 luglio
+6 dicembre
 7 novembre
 3 luglio
 14 luglio
@@ -878,8 +863,13 @@ Portogallo
 16 marzo
 30 gennaio
 13 settembre
-13 settembre
 
+16
+
+Entrata in vigore
+
+2006 A
+2004 A
 1974 A
 1974
 2003 A
@@ -916,14 +906,9 @@ Portogallo
 2001 A
 1973
 1974
-1974
 
-4 dicembre
-28 aprile
-
-1996 A
-1978 A
-
+24 luglio
+6 dicembre
 12 novembre
 7 ottobre
 14 ottobre
@@ -960,11 +945,9 @@ Portogallo
 16 marzo
 7 ottobre
 7 ottobre
-7 ottobre
-1° gennaio
-4 dicembre
-1° maggio
 
+2007
+2005
 1975
 1975
 2003
@@ -1001,10 +984,9 @@ Portogallo
 2002
 1975
 1975
-1975
-1986
-1997
-1979
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 13
 
@@ -1019,13 +1001,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Regno Unito *
+Entrata in vigore
+
+Antille olandesi
+Aruba
+Polonia
+Portogallo
+Regno Unito*
 Repubblica Ceca
 Romania
-Russia
+Russiaa
 Slovacchia
 Slovenia
-Spagna *
+Spagna*
 Stati Uniti
 Suriname
 Svezia
@@ -1033,9 +1021,16 @@ Svizzera
 Tagikistan
 Trinidad e Tobago
 Turchia
+Turkmenistan
 Uruguay
 Uzbekistan
 
+13 settembre
+
+1974
+
+4 dicembre
+28 aprile
 26 maggio
 18 dicembre
 31 marzo
@@ -1050,13 +1045,12 @@ Uzbekistan
 14 febbraio
 20 dicembre
 1° ottobre
+7 marzo
 19 ottobre
 12 ottobre
 
-14
-
-Entrata in vigore
-
+1996 A
+1978 A
 1972
 1992 S
 1998 A
@@ -1071,9 +1065,14 @@ Entrata in vigore
 1994 S
 1995 A
 1995 A
+2006 A
 1999 A
 2001 A
 
+7 ottobre
+1er janvier
+4 dicembre
+1° maggio
 7 ottobre
 1° gennaio
 31 marzo
@@ -1088,9 +1087,14 @@ Entrata in vigore
 25 dicembre
 20 dicembre
 1° ottobre
+7 marzo
 19 ottobre
 12 ottobre
 
+1975
+1986
+1997
+1979
 1975
 1993
 1999
@@ -1105,5 +1109,16 @@ Entrata in vigore
 1991
 1996
 1996
+2007
 2000
 2002
+
+* Riserve e dichiarazioni, vedi qui appresso.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito internet della Organizzazione mondiale della proprietà
+intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+a 30.09.1975: adesione dell'Unione Sovietica, proseguita dalla Federazione Russa, a partire
+dal 25 dic. 1991.
+
+14

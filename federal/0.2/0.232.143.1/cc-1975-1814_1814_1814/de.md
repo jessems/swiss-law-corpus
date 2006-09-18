@@ -4,12 +4,12 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Strassburger Abkommen vom 24. März 1971 über die internationale Klassifikation der Erfindungspatente"
 lang: "de"
-version: "2003-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20030805/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20030805-de-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20060919-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Amtlicher deutscher Text nach Art. 16 Abs.21
+Amtlicher deutscher Text nach Art. 16 Abs. 21
 
 0.232.143.1
 
@@ -21,17 +21,17 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1972
 In Kraft getreten für die Schweiz am 7. Oktober 1975
 
-(Stand am 23. September 2003)
+(Stand am 14. November 2006)
 
 Die Vertragsparteien,
 in der Erwägung, dass die weltweite Annahme einer einheitlichen Klassifikation für
 Patente, Erfinderscheine, Gebrauchsmuster und Gebrauchszertifikate im allgemeinen
-Interesse liegt und geeignet erscheint, eine engere internationale Zusammenarbeit
-auf dem Gebiet des gewerblichen Rechtsschutzes herzustellen und die Angleichung
-der nationalen Rechte auf diesem Gebiet zu fördern;
+Interesse liegt und geeignet erscheint, eine engere internationale Zusammenarbeit auf
+dem Gebiet des gewerblichen Rechtsschutzes herzustellen und die Angleichung der
+nationalen Rechte auf diesem Gebiet zu fördern;
 in Anerkennung der Bedeutung des Europäischen Übereinkommens vom
-19. Dezember 19543 über die Internationale Patentklassifikation, aufgrund dessen
-der Europarat die Internationale Klassifikation für Erfindungspatente erstellt hat;
+19. Dezember 19543 über die Internationale Patentklassifikation, aufgrund dessen der
+Europarat die Internationale Klassifikation für Erfindungspatente erstellt hat;
 im Hinblick auf den weltweiten Nutzen dieser Klassifikation und ihre Bedeutung für
 alle Vertragsländer der Pariser Verbandsübereinkunft zum Schutz des gewerblichen
 Eigentums4 ;
@@ -90,10 +90,10 @@ Begriffsbestimmung der Klassifikation
 1) a)
 
 Die Klassifikation besteht aus
-i) dem Text, der gemäss den Bestimmungen des Europäischen Übereinkommens über die Internationale Patentklassifikation vom 19. Dezember 195412 (im folgenden als «Europäisches Übereinkommen» bezeichnet) abgefasst und am 1. September 1968 in Kraft getreten sowie vom
-Generalsekretär des Europarats bekanntgemacht worden ist;
-ii) den Änderungen, die nach Artikel 2 Absatz 2 des Europäischen Übereinkommens vor Inkrafttreten dieses Abkommens in Kraft getreten
-sind;
+i) dem Text, der gemäss den Bestimmungen des Europäischen Übereinkommens über die Internationale Patentklassifikation vom 19. Dezember
+195412 (im folgenden als «Europäisches Übereinkommen» bezeichnet)
+abgefasst und am 1. September 1968 in Kraft getreten sowie vom Generalsekretär des Europarats bekannt gemacht worden ist;
+ii) den Änderungen, die nach Artikel 2 Absatz 2 des Europäischen Übereinkommens vor Inkrafttreten dieses Abkommens in Kraft getreten sind;
 iii) den Änderungen, die nach diesem Zeitpunkt gemäss Artikel 5 vorgenommen worden sind und nach Artikel 6 in Kraft treten.
 
 b)
@@ -105,14 +105,16 @@ Klassifikation enthaltenen Anmerkungen sind Bestandteil der Klassifikation.
 
 Der in Absatz 1) Buchstabe a) Ziffer i) bezeichnete Text ist in zwei Urschriften, jede in englischer und französischer Sprache, enthalten, von denen
 zum Zeitpunkt der Auflegung dieses Abkommens zur Unterzeichnung eine
-beim Generalsekretär des Europarats und die andere beim Generaldirektor
-der durch das Übereinkommen vom 14. Juli 196713 errichteten Weltorganisation für geistiges Eigentum (im folgenden als «Generaldirektor» und «Organisation» bezeichnet) hinterlegt ist.
+beim Generalsekretär des Europarats und die andere beim Generaldirektor der
+durch das Übereinkommen vom 14. Juli 196713 errichteten Weltorganisation
+für geistiges Eigentum (im folgenden als «Generaldirektor» und «Organisation» bezeichnet) hinterlegt ist.
 
 b)
 
 Die in Absatz 1) Buchstabe a) Ziffer ii) bezeichneten Änderungen werden in
 zwei Urschriften, jede in englischer und französischer Sprache, hinterlegt,
-und zwar eine beim Generalsekretär des Europarats und die andere beim Generaldirektor.
+und zwar eine beim Generalsekretär des Europarats und die andere beim
+Generaldirektor.
 
 c)
 
@@ -152,8 +154,10 @@ Anwendung der Klassifikation
 3) Die zuständigen Behörden der Länder des besonderen Verbands werden
 i)
 
-in den von ihnen erteilten Patenten, Erfinderscheinen, Gebrauchsmustern
-und Gebrauchszertifikaten sowie den entsprechenden von ihnen veröffentlichten oder auch nur zur öffentlichen Einsichtnahme ausgelegten Anmeldungen sowie
+in den von ihnen erteilten Patenten, Erfinderscheinen, Gebrauchsmustern und
+Gebrauchszertifikaten sowie den entsprechenden von ihnen veröffentlichten
+oder auch nur zur öffentlichen Einsichtnahme ausgelegten Anmeldungen
+sowie
 
 ii)
 
@@ -168,7 +172,8 @@ i)
 
 kann jedes Land erklären, dass es sich vorbehält, die Klassifikationssymbole
 der Gruppen oder Untergruppen in den in Absatz 3) genannten, nur zur
-öffentlichen Einsichtnahme ausgelegten Anmeldungen und in den darauf bezüglichen Bekanntmachungen nicht anzugeben;
+öffentlichen Einsichtnahme ausgelegten Anmeldungen und in den darauf
+bezüglichen Bekanntmachungen nicht anzugeben;
 
 ii)
 
@@ -176,7 +181,8 @@ kann jedes Land, das weder eine sofortige noch eine aufgeschobene Neuheitsprüfu
 Patenten oder anderen Schutzrechten keine Ermittlung des Standes der
 Technik vorgesehen ist, erklären, dass es sich vorbehält, die Klassifikationssymbole für die Gruppen und Untergruppen in den in Absatz 3) genannten
 Schriftstücken und Bekanntmachungen nicht anzugeben. Sind diese Bedingungen nur für bestimmte Arten von Schutzrechten oder nur für bestimmte
-Gebiete der Technik erfüllt, so kann das betreffende Land von dem Vorbehalt nur in diesem Umfang Gebrauch machen.
+Gebiete der Technik erfüllt, so kann das betreffende Land von dem Vorbehalt
+nur in diesem Umfang Gebrauch machen.
 
 3
 
@@ -213,21 +219,23 @@ i)
 
 ii)
 
-richtet an die Länder des besonderen Verbands Empfehlungen, um den Gebrauch der Klassifikation zu erleichtern und ihre einheitliche Anwendung zu
-fördern;
+richtet an die Länder des besonderen Verbands Empfehlungen, um den
+Gebrauch der Klassifikation zu erleichtern und ihre einheitliche Anwendung
+zu fördern;
 
 iii) gewährt zur Förderung der internationalen Zusammenarbeit seine Unterstützung bei der Umklassifizierung des Prüfstoffs, wobei er insbesondere den
 Bedürfnissen der Entwicklungsländer Rechnung trägt;
-iv) trifft alle sonstigen Massnahmen, die, ohne finanzielle Auswirkungen auf
-den Haushaltsplan des besonderen Verbands oder für die Organisation zu
-haben, zur Erleichterung der Anwendung der Klassifikation durch Entwicklungsländer beitragen;
+iv) trifft alle sonstigen Massnahmen, die, ohne finanzielle Auswirkungen auf den
+Haushaltsplan des besonderen Verbands oder für die Organisation zu haben,
+zur Erleichterung der Anwendung der Klassifikation durch Entwicklungsländer beitragen;
 v)
 
 ist berechtigt, Unterausschüsse und Arbeitsgruppen einzusetzen.
 
 4) Der Sachverständigenausschuss gibt sich eine Geschäftsordnung. Darin ist den in
 Absatz 2) Buchstabe a) bezeichneten zwischenstaatlichen Organisationen, die zur
-Weiterentwicklung der Klassifikation massgeblich beitragen können, die Möglichkeit einzuräumen, an den Sitzungen der Unterausschüsse und Arbeitsgruppen teilzunehmen.
+Weiterentwicklung der Klassifikation massgeblich beitragen können, die Möglichkeit
+einzuräumen, an den Sitzungen der Unterausschüsse und Arbeitsgruppen teilzunehmen.
 
 4
 
@@ -236,14 +244,13 @@ Internationale Klassifikation – Strassburger Abkommen
 0.232.143.1
 
 5) Vorschläge für die Änderung der Klassifikation können von der zuständigen
-Behörde jedes Landes des besonderen Verbands, vom Internationalen Büro, von
-jeder gemäss Absatz 2) Buchstabe a) im Sachverständigenausschuss vertretenen
-zwischenstaatlichen Organisation und von jeder sonstigen Organisation unterbreitet
+Behörde jedes Landes des besonderen Verbands, vom Internationalen Büro, von jeder
+gemäss Absatz 2) Buchstabe a) im Sachverständigenausschuss vertretenen zwischenstaatlichen Organisation und von jeder sonstigen Organisation unterbreitet
 werden, die vom Sachverständigenausschuss dazu aufgefordert worden ist. Die
-Vorschläge werden dem Internationalen Büro übermittelt, das sie den Mitgliedern
-des Sachverständigenaussehusses und den Beobachtern spätestens zwei Monate vor
-der Tagung des Sachverständigenausschusses, in deren Verlauf sie geprüft werden
-sollen, unterbreitet.
+Vorschläge werden dem Internationalen Büro übermittelt, das sie den Mitgliedern des
+Sachverständigenausschusses und den Beobachtern spätestens zwei Monate vor der
+Tagung des Sachverständigenausschusses, in deren Verlauf sie geprüft werden sollen,
+unterbreitet.
 6) a)
 
 Jedes Mitgliedland des Sachverständigenausschusses verfügt über eine
@@ -266,12 +273,12 @@ Stimmenthaltung gilt nicht als Stimmabgabe.
 
 Art. 6
 
-Notifikation, Inkrafttreten und Veröffentlichung von Änderungen
-und anderen Beschlüssen
+Notifikation, Inkrafttreten und Veröffentlichung von Änderungen und
+anderen Beschlüssen
 
 1) Das Internationale Büro notifiziert den zuständigen Behörden der Länder des
-besonderen Verbands alle Beschlüsse des Sachverständigenausschusses über Änderungen der Klassifikation sowie die Empfehlungen des Sachverständigenausschusses. Die Änderungen treten sechs Monate nach dem Zeitpunkt der Notifikation in
-Kraft.
+besonderen Verbands alle Beschlüsse des Sachverständigenausschusses über Änderungen der Klassifikation sowie die Empfehlungen des Sachverständigenausschusses.
+Die Änderungen treten sechs Monate nach dem Zeitpunkt der Notifikation in Kraft.
 2) Das Internationale Büro nimmt die in Kraft getretenen Änderungen in die Klassifikation auf. Die Änderungen werden in den Zeitschriften veröffentlicht, die von der
 in Artikel 7 erwähnten Versammlung bestimmt werden.
 Art. 7
@@ -285,19 +292,20 @@ besonderen Verbands zusammensetzt.
 
 b)
 
-Die Regierung jedes Landes des besonderen Verbands wird durch einen
-Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen unterstützt werden kann.
+Die Regierung jedes Landes des besonderen Verbands wird durch einen Delegierten vertreten, der von Stellvertretern, Beratern und Sachverständigen
+unterstützt werden kann.
 
 c)
 
 Jede in Artikel 5 Absatz 2) Buchstabe a) bezeichnete zwischenstaatliche Organisation kann sich in den Sitzungen der Versammlung und auf Beschluss
-der Versammlung in den Sitzungen der von ihr eingesetzten Ausschüsse
-oder Arbeitsgruppen durch einen Beobachter vertreten lassen.
+der Versammlung in den Sitzungen der von ihr eingesetzten Ausschüsse oder
+Arbeitsgruppen durch einen Beobachter vertreten lassen.
 
 d)
 
 Die Kosten jeder Delegation werden von der Regierung getragen, die sie
 entsandt hat.
+
 5
 
 0.232.143.1
@@ -318,7 +326,9 @@ vi) über die Herstellung amtlicher Texte der Klassifikation in anderen
 Sprachen als Englisch, Französisch und den in Artikel 3 Absatz 2) aufgeführten Sprachen entscheiden;
 vii) die Ausschüsse und Arbeitsgruppen bilden, die sie zur Verwirklichung
 der Ziele des besonderen Verbands für zweckdienlich hält;
-viii) vorbehaltlich des Absatzes 1) Buchstabe c) bestimmen, welche dem besonderen Verband nicht angehörenden Länder, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen und denen der von ihr eingesetzten Ausschüsse und
+viii) vorbehaltlich des Absatzes 1) Buchstabe c) bestimmen, welche dem
+besonderen Verband nicht angehörenden Länder, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen
+zu ihren Sitzungen und denen der von ihr eingesetzten Ausschüsse und
 Arbeitsgruppen als Beobachter zugelassen werden;
 ix) jede andere Handlung vornehmen, die zur Erreichung der Ziele des besonderen Verbands geeignet ist;
 x) alle anderen Aufgaben wahrnehmen, die sich aus diesem Abkommen
@@ -344,23 +354,23 @@ die Beschlussfähigkeit erforderliche Mindestzahl).
 
 c)
 
-Kommt dieses Quorum nicht zustande, so kann die Versammlung Beschlüsse fassen, die jedoch mit Ausnahme von Beschlüssen über ihr eigenes Verfahren nur dann wirksam werden, wenn die folgenden Bedingungen erfüllt
-sind: Das Internationale Büro teilt diese Beschlüsse den Mitgliedländern der
-Versammlung, die nicht vertreten waren, mit und lädt sie ein, ihre Stimme
-oder Stimmenthaltung innerhalb einer Frist von drei Monaten, vom
-Zeitpunkt der Mitteilung an gerechnet, schriftlich bekanntzugeben. Erreicht
-bei Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme
-oder Stimmenthaltung bekanntgegeben haben, die Zahl der Länder, die zur
+Kommt dieses Quorum nicht zustande, so kann die Versammlung Beschlüsse
+fassen, die jedoch mit Ausnahme von Beschlüssen über ihr eigenes Verfahren
+nur dann wirksam werden, wenn die folgenden Bedingungen erfüllt sind: Das
+Internationale Büro teilt diese Beschlüsse den Mitgliedländern der Versammlung, die nicht vertreten waren, mit und lädt sie ein, ihre Stimme oder
+Stimmenthaltung innerhalb einer Frist von drei Monaten, vom
+Zeitpunkt der Mitteilung an gerechnet, schriftlich bekannt zu geben. Erreicht
+bei Ablauf der Frist die Zahl der Länder, die auf diese Weise ihre Stimme oder
+Stimmenthaltung bekanntgegeben haben, die Zahl der Länder, die zur Errei-
 
-Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
-25. Febr. 1982 (AS 1983 1093).
+Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit 25.
+Febr. 1982 (AS 1983 1093).
 
 Internationale Klassifikation – Strassburger Abkommen
 
 0.232.143.1
 
-Erreichung des Quorums während der Tagung selbst fehlten, so werden die
-Beschlüsse wirksam, vorausgesetzt, dass zur gleichen Zeit die erforderliche
+chung des Quorums während der Tagung selbst fehlten, so werden die Beschlüsse wirksam, vorausgesetzt, dass zur gleichen Zeit die erforderliche
 Mehrheit erreicht bleibt.
 d)
 
@@ -376,8 +386,10 @@ Ein Delegierter kann nur ein Land vertreten und nur in dessen Namen abstimmen.
 
 4) a)
 
-Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
-zwei Jahre15 einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben Ort wie die Generalversammlung der Organisation.
+Die Versammlung tritt nach Einberufung durch den Generaldirektor alle zwei
+Jahre15 einmal zu einer ordentlichen Tagung zusammen, und zwar, abgesehen
+von aussergewöhnlichen Fällen, zu derselben Zeit und an demselben Ort wie
+die Generalversammlung der Organisation.
 
 b)
 
@@ -420,18 +432,17 @@ Revisionskonferenzen vor.
 
 b)
 
-Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen
-konsultieren.
+Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen
+zwischenstaatliche sowie internationale nichtstaatliche Organisationen konsultieren.
 
 15
 
-Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit
-25. Febr. 1982 (AS 1983 1093).
+Fassung dieser Worte gemäss Änderung vom 2. Okt. 1979, in Kraft für die Schweiz seit 25.
+Febr. 1982 (AS 1983 1093).
 
 7
 
 0.232.143.1
-
 c)
 
 Gewerblicher Rechtsschutz
@@ -457,8 +468,10 @@ Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
 c)
 
 Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht
-ausschliesslich dem besonderen Verband, sondern auch einem oder mehreren anderen von der Organisation verwalteten Verbänden zuzurechnen sind.
-Der Anteil des besonderen Verbands an diesen gemeinsamen Ausgaben entspricht dem Interesse, das der besondere Verband an ihnen hat.
+ausschliesslich dem besonderen Verband, sondern auch einem oder mehreren
+anderen von der Organisation verwalteten Verbänden zuzurechnen sind. Der
+Anteil des besonderen Verbands an diesen gemeinsamen Ausgaben entspricht
+dem Interesse, das der besondere Verband an ihnen hat.
 
 2) Der Haushaltsplan des besonderen Verbands wird unter Berücksichtigung der
 Notwendigkeit seiner Abstimmung mit den Haushaltsplänen der anderen von der
@@ -482,16 +495,17 @@ Mieten, Zinsen und andere verschiedene Einkünfte.
 4) a)
 
 Jedes Land des besonderen Verbands wird zur Bestimmung seines Beitrags
-im Sinne des Absatzes 3) Ziffer i) in die Klasse eingestuft, in die es im Pariser Verband zum Schutz des gewerblichen Eigentums eingestuft ist, und
-zahlt seinen Jahresbeitrag auf der Grundlage der für diese Klasse im Pariser
-Verband festgesetzten Zahl von Einheiten.
+im Sinne des Absatzes 3) Ziffer i) in die Klasse eingestuft, in die es im Pariser
+Verband zum Schutz des gewerblichen Eigentums eingestuft ist, und zahlt
+seinen Jahresbeitrag auf der Grundlage der für diese Klasse im Pariser Verband festgesetzten Zahl von Einheiten.
 
 b)
 
 Der Jahresbeitrag jedes Landes des besonderen Verbands besteht aus einem
 Betrag, der in demselben Verhältnis zu der Summe der Jahresbeiträge aller
 Länder zum Haushaltsplan des besonderen Verbands steht wie die Zahl der
-Einheiten der Klasse, in die das Land eingestuft ist, zur Summe der Einheiten aller Länder.
+Einheiten der Klasse, in die das Land eingestuft ist, zur Summe der Einheiten
+aller Länder.
 
 8
 
@@ -508,9 +522,11 @@ Internationale Klassifikation – Strassburger Abkommen
 
 0.232.143.1
 
-der rückständige Betrag die Summe der von ihm für die zwei vorhergehenden Jahre geschuldeten Beiträge erreicht oder übersteigt. Jedoch kann jedes
-dieser Organe einem solchen Land gestatten, das Stimmrecht in diesem
-Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände ist.
+der rückständige Betrag die Summe der von ihm für die zwei vorhergehenden
+Jahre geschuldeten Beiträge erreicht oder übersteigt. Jedoch kann jedes dieser
+Organe einem solchen Land gestatten, das Stimmrecht in diesem
+Organ weiter auszuüben, wenn und solange es überzeugt ist, dass der Zahlungsrückstand eine Folge aussergewöhnlicher und unabwendbarer Umstände
+ist.
 e)
 
 Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
@@ -520,8 +536,8 @@ Büros im Rahmen des besonderen Verbands wird vom Generaldirektor festgesetzt,
 der der Versammlung darüber berichtet.
 6) a)
 
-Der besondere Verband hat einen Betriebsmittelfonds, der durch eine einmalige Zahlung jedes Landes des besonderen Verbands gebildet wird. Reicht
-der Fonds nicht mehr aus, so beschliesst die Versammlung seine Erhöhung.
+Der besondere Verband hat einen Betriebsmittelfonds, der durch eine einmalige Zahlung jedes Landes des besonderen Verbands gebildet wird. Reicht der
+Fonds nicht mehr aus, so beschliesst die Versammlung seine Erhöhung.
 
 b)
 
@@ -535,11 +551,12 @@ Dieses Verhältnis und die Zahlungsbedingungen werden von der Versammlung auf Vo
 
 7) a)
 
-Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in
-dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses
-Land Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
-Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
-diesem Land und der Organisation.
+Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in dessen
+Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses Land
+Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die Höhe
+dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden,
+sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen diesem
+Land und der Organisation.
 
 b)
 
@@ -562,7 +579,6 @@ nach Massgabe des Artikels 11 geändert werden.
 9
 
 0.232.143.1
-
 Art. 11
 
 Gewerblicher Rechtsschutz
@@ -572,7 +588,8 @@ Gewerblicher Rechtsschutz
 1) Vorschläge für die Änderung der Artikel 7, 8 und 9 sowie dieses Artikels können
 von jedem Land des besonderen Verbands oder vom Generaldirektor unterbreitet
 werden. Diese Vorschläge werden vom Generaldirektor mindestens sechs Monate,
-bevor sie in der Versammlung beraten werden, den Ländern des besonderen Verbands mitgeteilt.
+bevor sie in der Versammlung beraten werden, den Ländern des besonderen Verbands
+mitgeteilt.
 2) Änderungen der in Absatz 1) bezeichneten Artikel werden von der Versammlung
 beschlossen. Der Beschluss erfordert drei Viertel der abgegebenen Stimmen; jede
 Änderung des Artikels 7 und dieses Absatzes erfordert jedoch vier Fünftel der abgegebenen Stimmen.
@@ -594,7 +611,8 @@ die Länder, die die Annahme dieser Änderung notifiziert haben.
 c)
 
 Jede in Übereinstimmung mit Buchstabe a) angenommene Änderung bindet
-alle Länder, die nach dem Zeitpunkt, in dem die Änderung in Übereinstimmung mit Buchstabe a) in Kraft getreten ist, Mitglieder des besonderen Verbands werden.
+alle Länder, die nach dem Zeitpunkt, in dem die Änderung in Übereinstimmung mit Buchstabe a) in Kraft getreten ist, Mitglieder des besonderen
+Verbands werden.
 
 Art. 12
 
@@ -645,15 +663,15 @@ b)
 
 Für jedes Land, für das dieses Abkommen nicht nach Buchstabe a) in Kraft
 getreten ist, tritt es ein Jahr nach dem Zeitpunkt der Notifizierung seiner
-Ratifikation oder seines Beitritts durch den Generaldirektor in Kraft, sofern
-in der Ratifikations- oder Beitrittsurkunde nicht ein späterer Zeitpunkt angegeben ist. In diesem Fall tritt das Abkommen für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
+Ratifikation oder seines Beitritts durch den Generaldirektor in Kraft, sofern in
+der Ratifikations- oder Beitrittsurkunde nicht ein späterer Zeitpunkt angegeben ist. In diesem Fall tritt das Abkommen für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
 
 c)
 
 Vertragsländer des Europäischen Übereinkommens, die dieses Abkommen
 ratifizieren oder ihm beitreten, müssen jenes Übereinkommen spätestens mit
-Wirkung von dem Tag an kündigen, an dem dieses Abkommen für sie in
-Kraft tritt.
+Wirkung von dem Tag an kündigen, an dem dieses Abkommen für sie in Kraft
+tritt.
 
 2) Die Ratifikation oder der Beitritt bewirkt von Rechts wegen die Annahme aller
 Bestimmungen und die Zulassung zu allen Vorteilen dieses Abkommens.
@@ -661,7 +679,8 @@ Art. 14
 
 Geltungsdauer des Abkommens
 
-Dieses Abkommen hat dieselbe Geltungsdauer wie die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums.
+Dieses Abkommen hat dieselbe Geltungsdauer wie die Pariser Verbandsübereinkunft
+zum Schutz des gewerblichen Eigentums.
 Art. 15
 
 Kündigung
@@ -677,7 +696,6 @@ des besonderen Verbands geworden ist.
 11
 
 0.232.143.1
-
 Art. 16
 
 Gewerblicher Rechtsschutz
@@ -706,8 +724,7 @@ kann.
 
 Der Generaldirektor übermittelt zwei von ihm beglaubigte Abschriften des
 unterzeichneten Textes dieses Abkommens den Regierungen der Länder, die
-es unterzeichnet haben, und der Regierung jedes anderen Landes, die es
-verlangt. Ausserdem übermittelt er eine von ihm beglaubigte Abschrift dem
+es unterzeichnet haben, und der Regierung jedes anderen Landes, die es verlangt. Ausserdem übermittelt er eine von ihm beglaubigte Abschrift dem
 Generalsekretär des Europarats.
 
 b)
@@ -719,8 +736,9 @@ des Europarats.
 
 c)
 
-Der Generaldirektor übersendet der Regierung eines jeden Landes, das dieses Abkommen unterzeichnet hat oder ihm beitritt, auf Verlangen eine von
-ihm beglaubigte Abschrift der Klassifikation in englischer oder französischer
+Der Generaldirektor übersendet der Regierung eines jeden Landes, das dieses
+Abkommen unterzeichnet hat oder ihm beitritt, auf Verlangen eine von ihm
+beglaubigte Abschrift der Klassifikation in englischer oder französischer
 Sprache.
 
 4) Der Generaldirektor lässt dieses Abkommen beim Sekretariat der Vereinten
@@ -756,8 +774,7 @@ Art. 17
 
 1) Während eines Zeitraums von zwei Jahren nach Inkrafttreten dieses Abkommens
 können Länder, die Vertragsparteien des Europäischen Übereinkommens, aber noch
-nicht Mitglieder des besonderen Verbands sind, auf Wunsch im Sachverständigenausschuss die gleichen Rechte ausüben, die sie als Mitglieder des besonderen
-Verbands hätten.
+nicht Mitglieder des besonderen Verbands sind, auf Wunsch im Sachverständigenausschuss die gleichen Rechte ausüben, die sie als Mitglieder des besonderen Verbands hätten.
 2) Während eines Zeitraums von drei Jahren nach Ablauf der in Absatz 1) vorgesehenen Frist können sich die dort bezeichneten Länder in den Sitzungen des Sachverständigenausschusses und auf Beschluss des Ausschusses in den Sitzungen der von
 ihm eingesetzten Unterausschüsse und Arbeitsgruppen durch Beobachter vertreten
 lassen. Während des gleichen Zeitraums können sie Änderungsvorschläge zu der
@@ -769,8 +786,8 @@ können sich die Länder, die Vertragsparteien des Europäischen Übereinkommens
 aber noch nicht Mitglieder des besonderen Verbands sind, in den Sitzungen der
 Versammlung und auf Beschluss der Versammlung in den Sitzungen der von ihr
 eingesetzten Ausschüsse und Arbeitsgruppen durch Beobachter vertreten lassen.
-Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
-dieses Abkommen unterschrieben.
+Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten dieses
+Abkommen unterschrieben.
 Geschehen zu Strassburg am 24. März 1971.
 (Es folgen die Unterschriften)
 
@@ -780,7 +797,7 @@ Geschehen zu Strassburg am 24. März 1971.
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich des Abkommens am 5. August 2003
+Geltungsbereich am 19. September 200616
 Vertragsstaaten
 
 Ratifikation
@@ -788,6 +805,8 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Ägypten
+Albanien
+Armenien
 Aserbaidschan
 Australien*
 Belarus
@@ -824,13 +843,10 @@ Niederlande
 Aruba
 Niederländische Antillen
 Norwegen*
-Österreich
-Polen
-Portugal
-Rumänien
-Russland
 
 8. Oktober
+24. Juli
+6. Dezember
 14. Juli
 7. November
 12. März
@@ -866,6 +882,8 @@ Russland
 13. September
 
 1974 B
+2006 B
+2004 B
 2003 B
 1974 B
 1998 B
@@ -902,25 +920,19 @@ Russland
 
 13. September
 30. Januar
-3. Juli
-4. Dezember
-28. April
-31. März
-30. September
 
 1974
 1973
-1974
-1996 B
-1978 B
-1998 B
-1975 B
+
+16
 
 14
 
-In-Kraft-Treten
+Inkrafttreten
 
 17. Oktober
+24. Juli
+6. Dezember
 14. Oktober
 12. November
 12. März
@@ -957,13 +969,10 @@ In-Kraft-Treten
 1. Januar
 7. Oktober
 7. Oktober
-7. Oktober
-4. Dezember
-1. Mai
-31. März
-3. Oktober
 
 1975
+2007
+2005
 2003
 1975
 1999
@@ -1000,11 +1009,9 @@ In-Kraft-Treten
 1986
 1975
 1975
-1975
-1997
-1979
-1999
-1976
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.232.143.1
 
@@ -1016,6 +1023,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Österreich
+Polen
+Portugal
+Rumänien
+Russland a
 Schweden
 Schweiz
 Slowakei
@@ -1026,11 +1038,17 @@ Tadschikistan
 Trinidad und Tobago
 Tschechische Republik
 Türkei
+Turkmenistan
 Uruguay
 Usbekistan
 Vereinigte Staaten
 Vereinigtes Königreich*
 
+3. Juli
+4. Dezember
+28. April
+31. März
+30. September
 17. Mai
 20. Dezember
 30. Dezember
@@ -1041,6 +1059,7 @@ Vereinigtes Königreich*
 20. Dezember
 18. Dezember
 1. Oktober
+7. März
 19. Oktober
 12. Oktober
 21. Dezember
@@ -1048,8 +1067,15 @@ Vereinigtes Königreich*
 
 *
 
-In-Kraft-Treten
+a
 
+Inkrafttreten
+
+1974
+1996 B
+1978 B
+1998 B
+1975 B
 1973
 1972
 1992 N
@@ -1060,11 +1086,17 @@ In-Kraft-Treten
 1995 B
 1992 N
 1995 B
+2006 B
 1999 B
 2001 B
 1973
 1972
 
+7. Oktober
+4. Dezember
+1. Mai
+31. März
+3. Oktober
 7. Oktober
 7. Oktober
 1. Januar
@@ -1075,11 +1107,17 @@ In-Kraft-Treten
 20. Dezember
 1. Januar
 1. Oktober
+7. März
 19. Oktober
 12. Oktober
 7. Oktober
 7. Oktober
 
+1975
+1997
+1979
+1999
+1976
 1975
 1975
 1993
@@ -1090,6 +1128,7 @@ In-Kraft-Treten
 1996
 1993
 1996
+2007
 2000
 2002
 1975
@@ -1099,6 +1138,8 @@ Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französ
 und englischen Texte können auf der Internet-Seite der OMPI
 www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+30. Sept. 1975: Beitritt der Sowjetunion, übernommen von der Russichen Föderation ab
+25. Dez. 1991.
 
 15
 
