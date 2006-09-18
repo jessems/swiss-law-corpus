@@ -4,25 +4,24 @@ sr: "0.311.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/200_220_214"
 title: "Convenzione internazionale del 12 settembre 1923 per la repressione della circolazione e del traffico delle pubblicazioni oscene (con Atto finale)"
 lang: "it"
-version: "2002-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20020514/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20020514-it-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20060919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.311.42
+
 Convenzione internazionale
 per la repressione della circolazione
 e del traffico delle pubblicazioni oscene
-
-0.311.42
-
 Conchiusa a Ginevra il 12 settembre 1923
 Approvata dall’Assemblea federale il 19 giugno 19252
 Istrumento di ratificazione depositato dalla Svizzera il 20 gennaio 1926
 Entrata in vigore per la Svizzera il 1° febbraio 1926
 
-(Stato 3 settembre 2002)
+(Stato 21 novembre 2006)
 
 L’Albania, la Germania, l’Austria, il Belgio, il Brasile, l’Impero Britannico (con
 l’Unione Sud-Africana, la Nuova Zelanda, l’India e lo Stato libero dell’Irlanda), la
@@ -34,14 +33,12 @@ animati dal comune desiderio di dare la maggior efficacia possibile alla repress
 della circolazione e del traffico delle pubblicazioni oscene,
 avendo accettato l’invito del Governo della Repubblica francese di prendere parte a
 una Conferenza convocata il 31 agosto 1923 a Ginevra, sotto gli auspici della Società delle Nazioni, per esaminare il disegno di Convenzione elaborato nel 1910 e le
-osservazioni fatte dai diversi Stati, nonchè per elaborare e firmare un testo definitivo
+osservazioni fatte dai diversi Stati, nonché per elaborare e firmare un testo definitivo
 di Convenzione,
 hanno nominato plenipotenziari a questo scopo:
 (Seguono i nomi dei plenipotenziari)
-i quali, comunicatisi i loro pieni poteri, trovati in buona e debita forma, e presa conoscenza dell’Atto finale della Conferenza e dell’Accordo del 4 maggio 19103, hanno stipulato la seguente Convenzione:
-Art. I
-Le Alte Parti contraenti convengono di prendere tutte le misure per scoprire, perseguire e punire chiunque si renda colpevole di uno degli atti enumerati qui sotto e di
-conseguenza risolvono che
+i quali, comunicatisi i loro pieni poteri, trovati in buona e debita forma, e presa conoscenza dell’Atto finale della Conferenza e dell’Accordo del 4 maggio 19103,
+hanno stipulato la seguente Convenzione:
 
 CS 12 9; FF 1924 III 1077 ediz. ted. 1103 ediz. franc.
 1
@@ -51,7 +48,7 @@ della presente Raccolta.
 RU 42 213. L’approvazione ha effetto dal 1° feb. 1926, data dell’entrata in vigore
 della LF del 30 set. 1925 concernente la repressione della tratta delle donne e dei fanciulli
 e la repressione della circolazione e del traffico delle pubblicazioni oscene [RU 42 9.
-RS 311.0 art. 398 cpv. 2 lett. m], sostituita ora dal CP (RS 311.0).
+CS 3 187 art. 398 cpv. 2 lett. m], sostituita ora dal CP (RS 311.0).
 3
 RS 0.311.41
 
@@ -61,6 +58,9 @@ RS 0.311.41
 
 Repressione di taluni reati
 
+Art. I
+Le Alte Parti contraenti convengono di prendere tutte le misure per scoprire, perseguire e punire chiunque si renda colpevole di uno degli atti enumerati qui sotto e di
+conseguenza risolvono che
 Dev’essere punito4 il fatto:
 1.
 
@@ -70,10 +70,9 @@ osceni, allo scopo di farne commercio o distribuzione, o di esporli pubblicament
 
 2.
 
-d’importare, di trasportare, di esportare o di far importare, trasportare o
-esportare, agli scopi di cui sopra, i suddetti scritti, disegni, incisioni, pitture,
-stampati, immagini, affissi, emblemi, fotografie, pellicole cinematografiche o
-altri oggetti osceni, o di metterli in qualsiasi modo in circolazione;
+d’importare, di trasportare, di esportare o di far importare, trasportare o esportare, agli scopi di cui sopra, i suddetti scritti, disegni, incisioni, pitture,
+stampati, immagini, affissi, emblemi, fotografie, pellicole cinematografiche
+o altri oggetti osceni, o di metterli in qualsiasi modo in circolazione;
 
 3.
 
@@ -90,12 +89,13 @@ emblemi, fotografie, pellicole cinematografiche o altri oggetti osceni.
 Art. II
 Gl’individui che avranno commesso una delle infrazioni previste all’articolo I saranno giudicati dai tribunali del paese contraente dove sarà stato perpetrato sia il
 reato, sia uno degli atti che sono elementi costitutivi del reato. Essi saranno pure
-giudicabili, quando la sua legislazione lo permetta5, dai tribunali del paese contraente di cui sono sudditi, se vi sono trovati, quand’anche gli elementi costitutivi
-del reato fossero stati perpetrati fuori del suo territorio.
+giudicabili, quando la sua legislazione lo permetta5, dai tribunali del paese contraente di cui sono sudditi, se vi sono trovati, quand’anche gli elementi costitutivi del
+reato fossero stati perpetrati fuori del suo territorio.
 Spetta però a ciascuna Parte contraente applicare la massima non bis in idem6 secondo le regole ammesse dalla sua legislazione.
 Art. III
 La trasmissione delle commissioni rogatorie relative alle infrazioni contemplate
 dalla presente Convenzione si farà:
+1.
 
 4
 5
@@ -103,26 +103,24 @@ dalla presente Convenzione si farà:
 
 2
 
-1.
-
 sia per comunicazione diretta tra le autorità giudiziarie;
 
+Vedi l’art. 197 CP (RS 311.0).
+Vedi l’art. 6 CP (RS 311.0).
+Per l’interpretazione di questa massima vedi il n. 3 delle dichiarazioni dell’Atto finale, qui
+di seguito.
+
+Repressione delle pubblicazioni oscene – Conv. del 1923
+
 2.
+
+0.311.42
 
 sia per il tramite dell’agente diplomatico o consolare del paese richiedente
 nel paese richiesto. Quest’agente manderà direttamente la commissione rogatoria all’autorità giudiziaria competente o a quella designata dal Governo
 del paese richiesto e riceverà direttamente da questa autorità i documenti accertanti l’esecuzione della commissione rogatoria.
-
-Vedi l’art. 197 CP (RS 311.0).
-Vedi l’art. 6 CP (RS 311.0).
-Per l’interpretazione di questa massima vedi il n. 3 delle dichiarazioni dell’Atto finale,
-qui di seguito.
-
-Repressione delle pubblicazioni oscene – Conv. del 1923
-
-0.311.42
-
 In questi due casi si manderà sempre, in pari tempo, copia della commissione rogatoria all’autorità superiore del paese richiesto;
+
 3.
 
 sia per via diplomatica.
@@ -152,15 +150,9 @@ immagini, affissi, emblemi, fotografie, pellicole cinematografiche o altri ogget
 osceni e di prevederne pure il sequestro, la confisca e la distruzione.7
 Art. VI
 Le Parti contraenti convengono che, in caso d’infrazione alle disposizioni dell’articolo I, commessa sul territorio di una di esse, quando vi sia ragione di credere che
-gli oggetti dell’infrazione sono stati fabbricati sul territorio o importati dal territorio
-d’un’altra Parte, l’autorità designata, in virtù dell’Accordo del 4 maggio 19108, denunzierà immediatamente i fatti all’autorità di quest’altra Parte e le fornirà in pari
-tempo delle informazioni complete, per permetterle di prendere le misure necessarie.
-
 7
-8
 
-Vedi gli art. 58 e 197 CP (RS 311.0).
-RS 0.311.41
+Vedi gli art. 69 e 197 CP (RS 311.0).
 
 3
 
@@ -168,6 +160,9 @@ RS 0.311.41
 
 Repressione di taluni reati
 
+gli oggetti dell’infrazione sono stati fabbricati sul territorio o importati dal territorio
+d’un’altra Parte, l’autorità designata, in virtù dell’Accordo del 4 maggio 19108, denunzierà immediatamente i fatti all’autorità di quest’altra Parte e le fornirà in pari
+tempo delle informazioni complete, per permetterle di prendere le misure necessarie.
 Art. VII
 La presente Convenzione, i cui testi francese e inglese faranno stato, porterà la data
 di questo giorno e sarà, fino al 31 marzo 1924, aperta alla firma di ogni Stato rappresentato alla Conferenza, di ogni Membro della Società delle Nazioni e di ogni
@@ -175,11 +170,14 @@ Stato a cui il Consiglio della Società delle Nazioni avrà, a questo scopo, com
 un esemplare della presente Convenzione.
 Art. VIII
 La presente Convenzione è soggetta a ratificazione. Gli atti di ratificazione saranno
-trasmessi al Segretario generale della Società delle Nazioni, che ne notificherà il deposito ai Membri della Società delle Nazioni firmatari della Convenzione, come pure agli altri Stati firmatari.
+trasmessi al Segretario generale della Società delle Nazioni, che ne notificherà il deposito ai Membri della Società delle Nazioni firmatari della Convenzione, come pure
+agli altri Stati firmatari.
 Il Segretario generale della Società delle Nazioni comunicherà immediatamente al
-Governo della Repubblica Francese copia certificata conforme di qualunque atto riferentesi alla presente Convenzione.
-In conformità alle disposizioni dell’articolo 18 del Patto della Società delle Nazioni9, il Segretario generale registrerà la presente Convenzione il giorno dell’entrata
-in vigore di quest’ultima.
+Governo della Repubblica Francese copia certificata conforme di qualunque atto
+riferentesi alla presente Convenzione.
+In conformità alle disposizioni dell’articolo 18 del Patto della Società delle Nazioni9,
+il Segretario generale registrerà la presente Convenzione il giorno dell’entrata in
+vigore di quest’ultima.
 Art. IX
 A contare dal 31 marzo 1924, ogni Stato rappresentato alla Conferenza e non firmatario della Convenzione, ogni Membro della Società delle Nazioni e ogni Stato al
 quale il Consiglio della Società delle Nazioni avrà, a questo scopo, comunicato un
@@ -189,27 +187,25 @@ della Società delle Nazioni firmatari della Convenzione, come pure agli altri S
 firmatari.
 Art. X
 La ratificazione della presente Convenzione come pure l’accessione ad essa implicheranno, di pieno diritto e senza notificazione speciale, l’adesione concomitante ed
-intiera all’Accordo del 4 maggio 191011, che entrerà in vigore lo stesso giorno che la
-Convenzione, nel complesso dello Stato o del Membro della Società delle Nazioni
-che ratifica o che accede.
-
+8
 9
 10
 
-11
-
 4
 
+RS 0.311.41
 [RU 36 631]
 Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni
 qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e
 segg. ediz. ted. 1181 1187 e segg. ediz. franc.).
-RS 0.311.41
 
 Repressione delle pubblicazioni oscene – Conv. del 1923
 
 0.311.42
 
+intiera all’Accordo del 4 maggio 191011, che entrerà in vigore lo stesso giorno che la
+Convenzione, nel complesso dello Stato o del Membro della Società delle Nazioni
+che ratifica o che accede.
 Non si derogherà tuttavia, con la disposizione precedente, all’articolo IV
 dell’Accordo succitato del 4 maggio 1910, che resta applicabile nel caso in cui uno
 Stato preferisse fare atto d’adesione solo al detto Accordo.
@@ -238,19 +234,15 @@ di cui si tratta; le disposizioni dell’articolo XII si applicheranno a questa 
 Art. XIV
 Il Segretario generale della Società delle Nazioni15 terrà un elenco speciale indicante
 quali Parti hanno firmato la Convenzione, quali l’hanno ratificata, quali vi hanno
-acceduto e quali l’hanno denunziata. Questo elenco potrà essere consultato in ogni
-tempo dai Membri della Società delle Nazioni o da qualsiasi altro Stato firmatario o
-accedente. Esso sarà pubblicato il più spesso possibile.
-
+11
 12
 13
 14
-15
 
+RS 0.311.41
 Vedi la nota all’art. IX.
 Vedi la nota all’art. IX.
 RS 0.311.41
-Vedi la nota all’art. IX.
 
 5
 
@@ -258,11 +250,14 @@ Vedi la nota all’art. IX.
 
 Repressione di taluni reati
 
+acceduto e quali l’hanno denunziata. Questo elenco potrà essere consultato in ogni
+tempo dai Membri della Società delle Nazioni o da qualsiasi altro Stato firmatario o
+accedente. Esso sarà pubblicato il più spesso possibile.
 Art. XV
 Tutte le controversie che potessero nascere tra le Parti contraenti circa
-l’interpretazione o l’applicazione della presente Convenzione saranno, in quanto
-non possano essere risolte con trattative dirette, rinviate per la decisione alla Corte
-permanente di Giustizia internazionale16. Se le Parti tra le quali nasce una controversia, o una di esse non avessero firmato o accettato il processo verbale di firma della
+l’interpretazione o l’applicazione della presente Convenzione saranno, in quanto non
+possano essere risolte con trattative dirette, rinviate per la decisione alla Corte permanente di Giustizia internazionale16. Se le Parti tra le quali nasce una controversia,
+o una di esse non avessero firmato o accettato il processo verbale di firma della
 Corte permanente di Giustizia internazionale17, la loro controversia sarà sottoposta a
 loro piacimento, sia alla Corte permanente di Giustizia internazionale18, sia a un arbitrato.
 Art. XVI
@@ -274,6 +269,7 @@ Fatto a Ginevra, il dodici settembre millenovecento ventitrè, in due esemplari 
 negli archivi del Governo della Repubblica francese.
 (Seguono le firme)
 
+15
 16
 
 17
@@ -284,12 +280,16 @@ negli archivi del Governo della Repubblica francese.
 
 6
 
-La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’ Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
-ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.193.50).
-La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’ Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
-ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.193.50).
-La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’ Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
-ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.193.50).
+Vedi la nota all’art. IX.
+La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’
+Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
+ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.120).
+La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’
+Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
+ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.120).
+La Corte permanente di Giustizia internazionale è stata sciolta con Risoluzione dell’
+Assemblea della Società delle Nazioni del 18 apr. 1946 (FF 1946 II 1227 ediz. ted. 1186
+ediz. franc.) e sostituita dalla Corte internazionale di Giustizia (RS 0.120).
 Vedi la nota all’art. IX.
 
 Repressione delle pubblicazioni oscene – Conv. del 1923
@@ -335,6 +335,7 @@ In conformità delle surriferite risoluzioni dell’Assemblea della Società del
 Parigi nel 1910, accompagnato da un questionario, era stato comunicato il
 1° novembre 1922 a tutti gli Stati. Le risposte a questo questionario sono state trasmesse dal Segretariato della Società delle Nazioni a tutti gli Stati, senza distinzione,
 e sottoposte alla Conferenza.
+
 20
 21
 
@@ -349,9 +350,9 @@ Repressione di taluni reati
 
 All’inizio de’ suoi lavori, la Conferenza ha risolto di prendere il disegno di Convenzione del 1910 come base di discussione e, dopo un esame approfondito di questo
 disegno e delle risposte date al questionario, come pure dei mutamenti sopravvenuti
-dopo il 1910 nella situazione internazionale, la Conferenza ha stimato,
-all’unanimità, che conveniva redigere una nuova Convenzione, che porta la data del
-12 settembre 1923 ed è seguita dal presente Atto finale.
+dopo il 1910 nella situazione internazionale, la Conferenza ha stimato, all’unanimità,
+che conveniva redigere una nuova Convenzione, che porta la data del 12 settembre
+1923 ed è seguita dal presente Atto finale.
 La Conferenza ha risolto d’incorporare in questo Atto le dichiarazioni, indicazioni e
 voti seguenti:
 1° Le preme anzi tutto rendere omaggio al Governo della Repubblica francese e
@@ -360,8 +361,7 @@ internazionale allo scopo di cercare i mezzi di combattere la circolazione e il
 traffico delle pubblicazioni oscene. Essa apprezza altamente il valore e
 l’importanza di questa felice iniziativa, senza la quale la questione non sarebbe giunta alla maturità ch’essa presenta ora e che ha permesso che si riuscisse con molto minor pena ad un accordo tra un gran numero di Stati.
 2° Dopo un esame attento della questione se fosse possibile inserire nella Convenzione una definizione della parola «osceno» che tutti gli Stati potessero
-accettare, la Conferenza è giunta a una conclusione negativa e ha riconosciuto, come la Conferenza del 1910, che conveniva riservare a ciascuno
-Stato la cura di dare a questa parola il significato che gli fosse parso esatto.
+accettare, la Conferenza è giunta a una conclusione negativa e ha riconosciuto, come la Conferenza del 1910, che conveniva riservare a ciascuno Stato la cura di dare a questa parola il significato che gli fosse parso esatto.
 3° La Conferenza ha stimato utile indicare che il principio giuridico non bis in
 idem, al quale allude l’articolo II paragrafo 2, della Convenzione, va inteso
 nel senso che è desiderabile che, salvo in casi eccezionali, l’individuo che
@@ -387,25 +387,27 @@ Repressione delle pubblicazioni oscene – Conv. del 1923
 
 0.311.42
 
-sità e le divergenze di vedute ch’essa era ancora suscettiva di sollevare,
-avrebbe richiesto un lunghissimo dibattito per il quale mancava il tempo.
+sità e le divergenze di vedute ch’essa era ancora suscettiva di sollevare, avrebbe richiesto un lunghissimo dibattito per il quale mancava il tempo.
 Ciò nondimeno, tutte le delegazioni tengono a dichiarare che riconoscono
 l’alto interesse di questa questione e la sua gravità dal punto di vista sociale
-e morale. È stato formulato l’augurio che venga un giorno in cui le circostanze permettano di esaminare la possibilità d’un accordo internazionale
-per la difesa comune degli Stati contro un flagello sociale che ha provocato,
-da parte della Conferenza del 1910, la dichiarazione seguente: «Tutti i delegati di tutti i paesi che partecipano alla Conferenza sono stati unanimi nel
-segnalare il pericolo che questa immonda propaganda fa correre alle nazioni
-inaridendo le fonti stesse della vita.» Tuttavia, i delegati della Gran Bretagna
-e dell’Australia hanno fatto delle riserve circa il voto relativo a questo accordo internazionale.
-Alcuni delegati hanno fatto osservare che, in quanto questa propaganda possa essere considerata come oscena in se stessa, si applicano i termini dell’articolo I.
+e morale. È stato formulato l’augurio che venga un giorno in cui le circostanze permettano di esaminare la possibilità d’un accordo internazionale per
+la difesa comune degli Stati contro un flagello sociale che ha provocato, da
+parte della Conferenza del 1910, la dichiarazione seguente: «Tutti i delegati
+di tutti i paesi che partecipano alla Conferenza sono stati unanimi nel segnalare il pericolo che questa immonda propaganda fa correre alle nazioni inaridendo le fonti stesse della vita.» Tuttavia, i delegati della Gran Bretagna e
+dell’Australia hanno fatto delle riserve circa il voto relativo a questo accordo
+internazionale.
+Alcuni delegati hanno fatto osservare che, in quanto questa propaganda possa essere considerata come oscena in se stessa, si applicano i termini
+dell’articolo I.
 6° La delegazione francese ha esposto che, siccome la legislazione francese distingue tra gli stampati e il libro, che non è compreso tra gli stampati ordinari ed è retto da un’altra legge che quella sugli oltraggi ai buoni costumi,
 essa era di conseguenza tenuta a formulare una riserva per quanto concerne
 gli stampati di cui all’articolo I della Convenzione.
-Essa ha pure dichiarato che doveva escludere dalle operazioni di cui all’articolo I capoverso 3, tutte quelle che, come lo scambio e il prestito, fossero compiute tra privati.
+Essa ha pure dichiarato che doveva escludere dalle operazioni di cui
+all’articolo I capoverso 3, tutte quelle che, come lo scambio e il prestito, fossero compiute tra privati.
 Il delegato belga fa osservare che, in virtù d’una regola costituzionale vigente in materia di delitti commessi per mezzo della stampa, quando l’autore
 è conosciuto e domiciliato nel Belgio, l’editore, lo stampatore o il distributore non può essere perseguito.
 Dal canto loro, i delegati della Svezia e della Danimarca, invocando le leggi
-sul commercio librario in vigore nei loro paesi, hanno fatto sapere che dovevano fare, essi pure, una riserva circa il termine «stampati» impiegato nell’articolo I.
+sul commercio librario in vigore nei loro paesi, hanno fatto sapere che dovevano fare, essi pure, una riserva circa il termine «stampati» impiegato
+nell’articolo I.
 7° Sono stati espressi dei desideri intesi a ottenere che le legislazioni dei diversi
 Stati contraenti siano, se occorre, modificate in modo tale che il libro osceno
 rientri negli stampati di cui all’articolo I della Convenzione e che tutti i fatti
@@ -422,11 +424,11 @@ convocare una conferenza incaricata di rivedere la Convenzione.
 
 Repressione di taluni reati
 
-9° In vista dell’applicazione dell’articolo XVI della Convenzione, la conferenza raccomanda che il Segretariato della Società delle Nazioni sia periodicamente incaricato di allestire un questionario sul commercio delle pubblicazioni oscene e di mandarlo a tutte le autorità designate dall’Accordo del 4
+9° In vista dell’applicazione dell’articolo XVI della Convenzione, la conferenza
+raccomanda che il Segretariato della Società delle Nazioni sia periodicamente incaricato di allestire un questionario sul commercio delle pubblicazioni oscene e di mandarlo a tutte le autorità designate dall’Accordo del 4
 maggio 191023. Per quanto concerne gli Stati che non hanno designato essi
 stessi delle autorità, il questionario sarà mandato direttamente ai loro Governi.
-Le informazioni previste dal questionario comprenderanno il numero dei
-reati perseguiti, la loro natura e il risultato degli atti processuali, la natura dei
+Le informazioni previste dal questionario comprenderanno il numero dei reati perseguiti, la loro natura e il risultato degli atti processuali, la natura dei
 reati segnalati alle autorità di altri Stati, come pure delle osservazioni generali sull’intensità e la natura del commercio contemplato.
 10° La redazione della nuova Convenzione si conforma ai precedenti più recenti
 in materia di Convenzioni internazionali generali elaborate da conferenze tenute sotto gli auspici della Società delle Nazioni.
@@ -470,14 +472,17 @@ Vedi la nota all’art. IX della convenzione.
 
 Repressione di taluni reati
 
-Campo d’applicazione della convenzione il 14 maggio 2002
+Campo d’applicazione il 19 settembre 200626
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
-Afganistan
+Entrata in vigore
+
+Afghanistan
 Albania
 Argentina
 Australia
@@ -489,6 +494,7 @@ Brasile
 Bulgaria
 Cambogia
 Canada
+Ceca, Repubblica
 Cina*
 Hong Kong
 Cipro
@@ -512,97 +518,77 @@ Iran
 Iraq
 Irlanda
 Italia
-Jugoslavia
 Lesotho
 Lettonia
-Lussemburgo*
-Madagascar
+Liberia
 
 10 maggio
-13 ottobre
-3 ottobre
-29 giugno
-29 giugno
-12 gennaio
-8 settembre
-31 luglio
-19 settembre
-1° luglio
-30 marzo
-23 maggio
-24 febbraio
-10 giugno
-16 maggio
-8 novembre
-31 maggio
-20 settembre
-29 ottobre
-2 luglio
-1° novembre
-29 giugno
-16 gennaio
-7 aprile
-30 luglio
-13 maggio
-11 maggio
-9 ottobre
-25 ottobre
-26 agosto
-11 dicembre
-28 settembre
-26 aprile
-15 settembre
-8 luglio
-12 marzo
-28 novembre
-7 ottobre
-10 agosto
-10 aprile
-
-12
-
-Entrata in vigore
-
 1937 A
+13 ottobre
 1924
+3 ottobre
 1936 A
+29 giugno
 1935 A
+29 giugno
 1935 A
+12 gennaio
 1925
-1998 S
+8 settembre 1998 S
+31 luglio
 1926
-1931
+19 settembre 1931
+1° luglio
 1924
+30 marzo
 1959 A
+23 maggio
 1924 A
+30 dicembre 1993 S
+24 febbraio
 1926
+10 giugno
 1997
+16 maggio
 1963 S
-1934
+8 novembre 1934
+31 maggio
 1962 S
-1934
+20 settembre 1934
+29 ottobre
 1924 A
+2 luglio
 1937
-1971 S
+1° novembre 1971 S
+29 giugno
 1925
+16 gennaio
 1940
+7 aprile
 1958 S
+30 luglio
 1964 S
+13 maggio
 1936
+11 maggio
 1959 A
+9 ottobre
 1929
+25 ottobre
 1933 A
+26 agosto
 1953
-1925
-1932
+11 dicembre 1925
+28 settembre 1932
+26 aprile
 1929 A
-1930
+15 settembre 1930
+8 luglio
 1924
-2001 S
-1975 S
+28 novembre 1975 S
+7 ottobre
 1925
-1927
-1963 A
+16 settembre 2005 A
 
 10 maggio
 13 ottobre
@@ -619,6 +605,7 @@ Entrata in vigore
 7 agosto
 30 marzo
 7 agosto
+1° gennaio
 24 febbraio
 1° luglio
 16 agosto
@@ -642,11 +629,9 @@ Entrata in vigore
 26 aprile
 15 settembre
 7 agosto
-27 aprile
 4 ottobre
 7 ottobre
-10 agosto
-10 aprile
+16 settembre
 
 1935
 1935
@@ -657,6 +642,7 @@ Entrata in vigore
 1924
 1959
 1924
+1993
 1926
 1997
 1960
@@ -680,11 +666,16 @@ Entrata in vigore
 1929
 1930
 1924
-1992
 1966
 1925
-1927
-1963
+2005
+
+26
+
+12
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.311.42
 
@@ -694,8 +685,13 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Lussemburgo*
+10 agosto
+Madagascar
+10 aprile
 Malawi
 22 luglio
 Malaysia
@@ -716,48 +712,41 @@ Norvegia
 8 maggio
 Nuova Zelanda
 11 dicembre
+Paesi Bassi
 Antille olandesi
 13 settembre
 Pakistan
 12 novembre
 Paraguay
 21 ottobre
-Perù
-15 settembre
 Polonia
 8 marzo
 Portogallo
 4 ottobre
-Regno Unito
+Regno Unito*
 11 dicembre
 Bermuda
 23 maggio
 Gibilterra
 3 novembre
-Honduras britannico
+Isole del Vento (Grenada, S. Vincenzo e Grenadine, Santa Lucia, Dominica)
 3 novembre
 Isole Falkland
 23 maggio
 Isole Sotto Vento
 3 novembre
-Isole del Vento (Grenada,
-S. Vincenzo e Grenadine,
-Santa Lucia, Dominica)
-3 novembre
-Sant'Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
+Sant’Elena e dipendenze (Ascension e Tristan da Cunha)
 23 maggio
-Repubblica Ceca
-30 dicembre
 Romania
 7 giugno
 Russia
 8 luglio
-Salomon, Isole
+Salomone, Isole
 3 settembre
 San Marino
 21 aprile
+Serbia
+12 marzo
 Sierra Leone
 13 marzo
 Slovacchia
@@ -772,15 +761,19 @@ Svizzera
 20 gennaio
 Tanzania
 28 novembre
-28 luglio
 Thailandia*
+28 luglio
 Trinidad e Tobago
 11 aprile
 Turchia
 12 settembre
+Ungheria
+12 febbraio
 
 Entrata in vigore
 
+1927
+1963 A
 1965 A
 1958 S
 1967 S
@@ -791,19 +784,9 @@ Entrata in vigore
 1961 S
 1929 A
 1925
-1927
-1947
-1933 A
-1924 A
-1927
-1927
-1925
-1927 A
-1926 A
-1926 A
-1927 A
-1926 A
 
+10 agosto
+10 aprile
 22 luglio
 31 agosto
 21 settembre
@@ -814,10 +797,9 @@ Entrata in vigore
 1° ottobre
 8 maggio
 11 dicembre
-13 settembre
-12 novembre
-21 ottobre
 
+1927
+1963
 1965
 1957
 1964
@@ -828,40 +810,52 @@ Entrata in vigore
 1960
 1929
 1925
+
 1927
 1947
-1933
+1933 A
+1927
+1927
+1925
+1927 A
+1926 A
 
+13 settembre
+12 novembre
+21 ottobre
 8 marzo
 4 ottobre
 11 dicembre
 23 maggio
 3 novembre
-3 novembre
-23 maggio
-3 novembre
 
+1927
+1947
+1933
 1927
 1927
 1925
 1927
 1926
+
+1926 A
+1927 A
+1926 A
+
+3 novembre
+23 maggio
+3 novembre
+
 1926
 1927
 1926
 
-1926 A
-
-3 novembre
-
-1926
-
 1927 A
-1993 S
 1926
 1935 A
 1981 S
 1926 A
+2001 S
 1962 S
 1993 S
 1924
@@ -872,13 +866,14 @@ Entrata in vigore
 1924
 1966 S
 1929
+1929
 
 23 maggio
-1° gennaio
 7 giugno
 8 luglio
 7 luglio
 21 aprile
+27 aprile
 27 aprile
 1° gennaio
 19 dicembre
@@ -889,13 +884,14 @@ Entrata in vigore
 7 agosto
 31 agosto
 12 settembre
+12 febbraio
 
 1927
-1993
 1926
 1935
 1978
 1926
+1992
 1961
 1993
 1924
@@ -906,7 +902,7 @@ Entrata in vigore
 1924
 1962
 1929
-
+1929
 13
 
 0.311.42
@@ -917,51 +913,29 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
-
-Ungheria
-Zambia
-Zimbabwe
-
-12 febbraio
-1° novembre
-1° dicembre
-
-*
+Dichiarazione di
+successione (S)
 
 Entrata in vigore
 
-1929
-1974 S
-1998 S
+Zambia
+Zimbabwe
 
-12 febbraio
+1° novembre 1974 S
+1° dicembre 1998 S
+
 24 ottobre
 18 aprile
 
-1929
+*
+
+14
+
 1964
 1980
 
-Riserve e dichiarazioni vedi qui appresso
-
-Riserve e dichiarazioni
-Belgio
-Vedere n. 6 dell’atto finale.
-Cina
-1. Conformemente all’articolo 3 della Convenzione, il Governo della Repubblica
-popolare di Cina designa il Registro della Corte suprema del Governo della Regione
-amministrativa speciale di Hong Kong in quanto autorità giudiziaria per la trasmissione delle rogatorie relative alle infrazioni di cui alla presente Convenzione.
-2. Il Governo della Repubblica popolare di Cina non sarà vincolato dalle disposizioni dell’articolo 15 della Convenzione.
-Francia
-Vedere n. 6 dell’atto finale.
-Lussemburgo
-Con la riserva che nell’applicare le disposizioni penali della convenzione, le autorità
-lussemburghesi non si dipartiranno dall’ultimo capoverso dell’articolo 24 della costituzione del Granducato, in cui è stabilito che l’editore, il tipografo o il diffusore
-non può essere perseguito se l’autore è conosciuto, se è lussemburghese e domiciliato nel Granducato.
-Thailandia
-Il Governo siamese si riserva il pieno diritto di obbligare gli stranieri soggiornanti
-nel Siam ad osservare le disposizioni della presente convenzione, giusta i principi
-che reggono l’applicazione agli stranieri della legislazione siamese.
-
-14
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
