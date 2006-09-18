@@ -4,65 +4,68 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Ordonnance du 23 juin 1999 instituant des mesures à l'encontre de certaines personnes originaires de l'ancienne République fédérale de Yougoslavie"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20030101-fr-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20060919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 instituant des mesures à l’encontre
-de la République fédérale de Yougoslavie
+de certaines personnes originaires
+de l'ancienne République fédérale de Yougoslavie1
 
 946.207
 
-du 23 juin 19991 (Etat le 10 décembre 2002)
+du 23 juin 19992 (Etat le 19 septembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
-internationales (loi sur les embargos)2,3
+internationales (loi sur les embargos)3,4
 arrête:
-
-Art. 14
-Art. 25
-
+Art. 15
 Gel des avoirs et trafic de fonds
+
+Art. 26
 
 1 Les avoirs des personnes physiques mentionnées à l’annexe 2 sont gelés.
 2 Il est interdit de fournir des fonds aux personnes physiques mentionnées à l’al. 1,
-ou d’en mettre, directement ou indirectement, à leur disposition.
-3 Le Secrétariat d’Etat à l’économie (seco) peut, pour des motifs humanitaires, autoriser le paiement d’avoirs visés par l’al. 1 ou 2.
 
-Art. 36
+ou d’en mettre, directement ou indirectement, à leur disposition.
+3 Le Secrétariat d’Etat à l’économie (SECO) peut, pour des motifs humanitaires,
+
+autoriser le paiement d’avoirs visés par l’al. 1 ou 2.
+Art. 37
 Art. 4
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
-a. et b. ...7
+a. et b. ...8
 c.
 
 avoirs: les biens en capital, y compris l’argent liquide, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et
-titres de dette, les certificats de titres, les obligations, les titres de créance,
-les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
-les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les con-
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créance, les
+options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
+ou autres revenus ou plus-values engendrés par des biens en capital; les cré-
 
 RO 1999 2224
 1
-Mise en vigueur par décision présidentielle du 15 juillet 1999
+Nouvelle teneur selon le ch. I de l'O du 30 août 2006 (RO 2006 3727).
 2
-RS 946.231
+Mise en vigueur par décision présidentielle du 15 juillet 1999
 3
+RS 946.231
+4
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3961).
-4
-Abrogé par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 5
-Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
+Abrogé par le ch. I de l’O du 19 déc. 2001 (RO 2002 238).
 6
-Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 7
+Abrogé par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589).
+8
 Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 1
@@ -71,20 +74,20 @@ Abrogées par le ch. I de l’O du 27 nov. 2000 (RO 2001 110).
 
 Commerce extérieur
 
-naissements, les contrats d’assurance, les documents de titrisation de parts à
+dits, les droits à des compensations, les cautions, les garanties d’exécution de
+contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à
 des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 d.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
-l’utilisation des avoirs, à l’exception des actions administratives normales
-effectuées par des instituts financiers;
+l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
 
 e.
 
-...8
+...9
 
-Art. 59
-Art. 610
+Art. 510
+Art. 611
 
 Déclarations obligatoires
 
@@ -92,18 +95,19 @@ Déclarations obligatoires
 
 institutions financières et les compagnies d’assurance qui détiennent ou gèrent des
 avoirs dont il y a lieu d’admettre qu’ils tombent sous le coup du gel des avoirs prévu
-à l’art. 2, al. 1, doivent les déclarer sans délai au seco.
+à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.
+
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, ainsi que l’objet et le
 
 montant des avoirs gelés.
-Art. 6a11
+Art. 6a12
 
 Contrôles
 
-1 Le seco procède aux contrôles.
+1 Le SECO procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
-Art. 712
+Art. 713
 
 Dispositions pénales
 
@@ -111,16 +115,20 @@ Dispositions pénales
 
 de la loi sur les embargos.
 2 Quiconque aura violé les dispositions de l’art. 6 sera puni conformément à l’art. 10
+
 de la loi sur les embargos.
-3 Le seco est chargé de la poursuite et du jugement des infractions au sens des art. 9
-et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+3 Le SECO est chargé de la poursuite et du jugement des infractions
+
+au sens des art.
+9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-8
 9
 10
 11
 12
+13
 
 2
 
@@ -132,35 +140,36 @@ Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3961).
 
-Mesures à l'encontre de la République fédérale de Yougoslavie
+Mesures à l'encontre de certaines personnes originaires
+de l'ancienne République fédérale de Yougoslavie
 
 946.207
 
-Art. 8 à 1013
+Art. 8 à 1014
 Art. 11
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 1er juillet 1998 instituant des mesures à l’encontre à l’encontre de
-la République fédérale de Yougoslavie14 est abrogée.
-Art. 11a15
+la République fédérale de Yougoslavie15 est abrogée.
+Art. 11a16
 Art. 12
 
-Entrée en vigueur16
+Entrée en vigueur17
 
 1 La présente ordonnance entre en vigueur le 16 juillet 1999, à 12 heures.
-2 ...17
+2 ...18
 
-13
 14
 15
 16
 17
+18
 
 Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3961).
 [RO 1998 1845 2696, 1999 1793]
-Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Abrogé par le ch. I de l’O
-du 30 oct. 2002 (RO 2002 3961).
+Introduit par le ch. I de l’O du 10 oct. 2000 (RO 2000 2589). Abrogé par le ch. I de l’O du
+30 oct. 2002 (RO 2002 3961).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3961).
 Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110). Abrogé par le ch. I de l’O du
@@ -172,9 +181,9 @@ Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2001 110). Abrogé par le ch
 
 Commerce extérieur
 
-Annexe 118
+Annexe 119
 
-18
+19
 
 4
 
@@ -182,9 +191,10 @@ Abrogée par le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
 946.207
 
-Mesures à l'encontre de la République fédérale de Yougoslavie
+Mesures à l'encontre de certaines personnes originaires
+de l'ancienne République fédérale de Yougoslavie
 
-Annexe 219
+Annexe 220
 (art. 2, al. 1, et art. 6)
 Milosevic, Slobodan
 
@@ -249,7 +259,7 @@ Mis en examen par le Tribunal pénal international
 pour l’ex-Yougoslavie (IT-95-13a), né près de Zabljak,
 République du Monténégro, le 13 juin 1953
 
-19
+20
 
 Nouvelle teneur selon le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
@@ -259,9 +269,9 @@ Nouvelle teneur selon le ch. II de l’O du 19 déc. 2001 (RO 2002 238).
 
 Commerce extérieur
 
-Annexe 320
+Annexe 321
 
-20
+21
 
 6
 

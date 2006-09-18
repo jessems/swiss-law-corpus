@@ -4,42 +4,41 @@ sr: "946.207"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/353"
 title: "Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20030101-de-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/353/20060919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-353-20060919-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über Massnahmen gegenüber
-der Bundesrepublik Jugoslawien
+über Massnahmen gegenüber bestimmten Personen
+aus der ehemaligen Bundesrepublik Jugoslawien1
 
 946.207
 
-vom 23. Juni 19991 (Stand am 10. Dezember 2002)
+vom 23. Juni 19992 (Stand am 19. September 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über die
-Durchsetzung von internationalen Sanktionen (Embargogesetz),3
+gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20023 über die Durchsetzung von internationalen Sanktionen (Embargogesetz),4
 verordnet:
-Art. 14
-Art. 25
-
+Art. 15
 Sperrung von Geldern und Zahlungsverkehr
 
+Art. 26
+
 1 Gesperrt sind Gelder der in Anhang 2 erwähnten natürlichen Personen.
-2 Es ist verboten, Personen nach Absatz 1 Gelder zu überweisen oder direkt oder in-
+2 Es ist verboten, Personen nach Absatz 1 Gelder zu überweisen oder direkt oder
 
-direkt zur Verfügung zu stellen.
-3 Das Staatssekretariat für Wirtschaft (seco) kann Zahlungen von Geldern, die unter
+indirekt zur Verfügung zu stellen.
+3 Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen von Geldern, die
 
-die Absätze 1 oder 2 fallen, zu humanitären Zwecken gestatten.
-Art. 36
+unter die Absätze 1 oder 2 fallen, zu humanitären Zwecken gestatten.
+Art. 37
 Art. 4
 
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
-a.-b. ...7
+a.-b. ...8
 c.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -52,19 +51,21 @@ Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 
 AS 1999 224
 1
-Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999
+Fassung gemäss Ziff. I der V vom 30. Aug. 2006 (AS 2006 3727).
 2
-SR 946.231
+Inkraftsetzung durch Präsidialbeschluss vom 15. Juli 1999.
 3
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-3961).
+SR 946.231
 4
-Aufgehoben durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 238).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3961).
 5
-Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
+Aufgehoben durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 238).
 6
-Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
+Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 7
+Fassung gemäss Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
+8
 Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 
 1
@@ -80,28 +81,29 @@ Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung ode
 
 e.
 
-...8
+...9
 
-Art. 59
-Art. 610
+Art. 510
+Art. 611
 
 Meldepflicht
 
 1 Natürliche
 
 und juristische Personen wie Banken, Finanzinstitute oder Versicherungen, welche Gelder halten oder verwalten, von denen auzunehmen ist, dass
-sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem seco unverzüglich melden.
-2 Die Meldungen haben die Namen der Begünstigten sowie Gegenstand und Höhe
-der gesperrten Gelder zu enthalten.
+sie unter die Sperre nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.
 
-Art. 6a11
+2 Die Meldungen haben die Namen der Begünstigten sowie Gegenstand und Höhe
+
+der gesperrten Gelder zu enthalten.
+Art. 6a12
 
 Kontrolle
 
-1 Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 
-Art. 712
+Art. 713
 
 Strafbestimmungen
 
@@ -111,59 +113,59 @@ gogesetzes bestraft.
 2 Wer gegen Artikel 6 dieser Verordnung verstösst, wird nach Artikel 10 des Em-
 
 bargogesetzes bestraft.
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 4 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-8
 9
 10
 11
 12
+13
 
 2
 
 Aufgehoben durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
 Aufgehoben durch Ziff. I der V vom 10. Okt. 2000 (AS 2000 2589).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2000 (AS 2001 110).
-Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-3961).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-3961).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3961).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3961).
 
 Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
 946.207
 
-Art. 8–1013
+Art. 8–1014
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Juli 199814 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
-Art. 11a15
+Die Verordnung vom 1. Juli 199815 über Massnahmen gegenüber der Bundesrepublik Jugoslawien wird aufgehoben.
+Art. 11a16
 Art. 12
 
-Inkrafttreten16
+Inkrafttreten17
 
 1 Diese Verordnung tritt am 16. Juli 1999 um 12 Uhr in Kraft.
-2 ...17
+2 ...18
 
-13
 14
 15
 16
 17
+18
 
 Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3961).
 [AS 1998 1845 2696, 1999 1793]
 Eingefügt durch Z. I der V vom 10. Okt. 2000 (AS 2000 2589). Aufgehoben durch Ziff. I
 der V vom 30. Okt. 2002 (AS 2002 3961).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-3961).
-Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Aufgehoben durch Ziff.
-I der V vom 30. Okt. 2002 (AS 2002 3961).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3961).
+Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2001 110). Aufgehoben durch
+Ziff. I der V vom 30. Okt. 2002 (AS 2002 3961).
 
 3
 
@@ -171,9 +173,9 @@ I der V vom 30. Okt. 2002 (AS 2002 3961).
 
 Ein- und Ausfuhr
 
-Anhang 118
+Anhang 119
 
-18
+19
 
 4
 
@@ -183,7 +185,7 @@ Aufgehoben durch Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
 
 Massnahmen gegenüber der Bundesrepublik Jugoslawien
 
-Anhang 219
+Anhang 220
 (Art. 2 Abs. 1 und Art. 6)
 Milosevic, Slobodan
 
@@ -251,7 +253,7 @@ für das ehemalige Jugoslawien unter Anklage gestellt
 (IT-95-13a), geboren 13. Juni 1953 in der Nähe
 von Zabljak, Republik Montenegro
 
-19
+20
 
 Fassung gemäss Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
 
@@ -261,9 +263,9 @@ Fassung gemäss Ziff. II der V vom 19. Dez. 2001 (AS 2002 238).
 
 Ein- und Ausfuhr
 
-Anhang 320
+Anhang 321
 
-20
+21
 
 6
 
