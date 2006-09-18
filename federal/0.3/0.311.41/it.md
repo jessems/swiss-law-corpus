@@ -4,25 +4,24 @@ sr: "0.311.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/225_223_285"
 title: "Accordo internazionale del 4 maggio 1910 per reprimere la diffusione delle pubblicazioni oscene"
 lang: "it"
-version: "2002-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20020411/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20020411-it-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20060919/it/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20060919-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.311.41
+
 Accordo internazionale
 per reprimere la diffusione
 delle pubblicazioni oscene
-
-0.311.41
-
 Conchiuso a Parigi il 4 maggio 1910
 Approvato dall’Assemblea federale il 28 giugno 1910
 Istrumento di ratificazione depositato dalla Svizzera il 15 marzo 1911
 Entrato in vigore per la Svizzera il 15 settembre 1911
 
-(Stato 3 settembre 2002)
+(Stato 14 novembre 2006)
 
 I Governi degli Stati qui appresso indicati, desiderosi a un modo di agevolare, nei
 limiti delle loro legislazioni rispettive, la comunicazione reciproca d’informazioni
@@ -40,7 +39,7 @@ costitutivi hanno un carattere internazionale;
 
 2°
 
-di fornire tutte le informazioni atte ad impedire l’importazione delle pubblicazioni od oggetti di cui al paragrafo precedente, nonchè di assicurarne o
+di fornire tutte le informazioni atte ad impedire l’importazione delle pubblicazioni od oggetti di cui al paragrafo precedente, nonché di assicurarne o
 sollecitarne il sequestro: il tutto entro i limiti della legislazione interna;
 
 3°
@@ -51,18 +50,13 @@ Stati, sulla materia che forma l’oggetto del presente Accordo.
 I Governi contraenti si notificheranno scambievolmente, per mezzo del Segretario
 generale dell’Organizzazione delle Nazioni Unite, l’autorità istituita o designata2 in
 conformità del presente articolo.3
-Art. 2
-L’autorità designata nell’articolo 1, avrà il diritto di corrispondere direttamente
-coll’autorità congenere istituita in ciascuno degli altri Stati contraenti.
 
 CS 12 3
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-L’Ufficio federale di polizia dirige gli uffici centrali incaricati dell’esecuzione del
-presente accordo (art. 9 cpv. 2 lett. d dell’O del 17 nov. 1999 sull’organizzazione del
-Dipartimento federale di giustizia e polizia – RS 172.213.1).
+L’Ufficio federale di polizia dirige gli uffici centrali incaricati dell’esecuzione del presente accordo (art. 9 cpv. 2 lett. d dell’O del 17 nov. 1999 sull’organizzazione del Dipartimento federale di giustizia e polizia – RS 172.213.1).
 3
 Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
 (RU 1950 I 250).
@@ -73,6 +67,9 @@ Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
 
 Repressione di taluni reati
 
+Art. 2
+L’autorità designata nell’articolo 1, avrà il diritto di corrispondere direttamente
+coll’autorità congenere istituita in ciascuno degli altri Stati contraenti.
 Art. 3
 L’autorità designata nell’articolo 1 dovrà, se la legislazione interna del suo paese
 non vi si oppone, comunicare alle autorità congeneri di tutti gli altri Stati contraenti
@@ -91,8 +88,6 @@ loro ad un tempo la data del deposito.5
 Dodici mesi dopo questa data, l’Accordo cesserà d’essere in vigore in tutto il territorio dello Stato che l’avrà denunziato.
 Art. 6
 Il presente Accordo sarà ratificato, e le ratificazioni saranno depositate in Parigi tosto che sei degli Stati contraenti saranno in grado di farlo.
-Di ogni deposito di ratificazioni sarà steso un processo verbale, una copia del quale,
-certificata conforme, sarà consegnata in via diplomatica a ciascuno degli Stati contraenti.
 
 4
 5
@@ -108,10 +103,13 @@ Repressione delle pubblicazioni oscene – Acc. del 1910
 
 0.311.41
 
+Di ogni deposito di ratificazioni sarà steso un processo verbale, una copia del quale,
+certificata conforme, sarà consegnata in via diplomatica a ciascuno degli Stati contraenti.
 Art. 7
 Se uno Stato contraente desidera che il presente Accordo sia messo in vigore in una
 o varie delle sue colonie, possedimenti o giurisdizioni consolari, esso notificherà
-questa sua intenzione per mezzo di un atto che sarà depositato nell’archivio dell’Organizzazione delle Nazioni Unite. Il Segretario generale dell’Organizzazione
+questa sua intenzione per mezzo di un atto che sarà depositato nell’archivio
+dell’Organizzazione delle Nazioni Unite. Il Segretario generale dell’Organizzazione
 delle Nazioni Unite trasmetterà una copia certificata conforme a ciascuno degli Stati
 contraenti e a tutti gli Stati Membri dell’Organizzazione delle Nazioni Unite e li avviserà al tempo stesso della data del deposito.6
 Dopo sei mesi da questa data l’Accordo entrerà in vigore nelle colonie, possedimenti
@@ -142,12 +140,13 @@ Nuovo testo giusta l’allegato al protocollo d’emendamento del 3 dic. 1948
 
 Repressione di taluni reati
 
-Campo d’applicazione dell’accordo il 11 aprile 2002
+Campo d’applicazione il 19 settembre 20068
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Afganistana
 Albania
@@ -161,8 +160,8 @@ Brasile
 Bulgaria
 Cambogiaa
 Canada
-Cina*
-Hong Kong
+Cina
+Hong Kongb
 Cipro
 Colombiaa
 Congo (Kinshasa)
@@ -179,7 +178,7 @@ Giamaicaa
 Giapponea
 Giordaniaa
 Greciaa
-Guatemaala
+Guatemalaa
 Haitia
 India
 Irana
@@ -187,10 +186,6 @@ Iraq
 Irlanda
 Islanda
 Italia
-Jugoslaviaa
-Lesotho
-Lettonia
-Lussemburgo
 
 10 maggio
 13 ottobre
@@ -230,10 +225,8 @@ Lussemburgo
 15 settembre
 26 luglio
 15 marzo
-12 dicembre
-28 novembre
-7 ottobre
-16 maggio
+
+8
 
 4
 
@@ -277,10 +270,6 @@ Entrata in vigore
 1930 A
 1912 A
 1911
-2001 S
-1975 S
-1925 A
-1911 A
 
 10 maggio
 13 ottobre
@@ -323,10 +312,6 @@ Entrata in vigore
 15 settembre
 26 gennaio
 15 settembre
-27 aprile
-4 ottobre
-7 ottobre
-16 novembre
 
 1912
 1935
@@ -363,10 +348,9 @@ Entrata in vigore
 1930
 1913
 1911
-1992
-1966
-1925
-1911
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.311.41
 
@@ -376,8 +360,17 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Lesotho
+28 novembre
+Lettonia
+7 ottobre
+Liberia
+16 settembre
+Lussemburgo
+16 maggio
 Madagascar
 10 aprile
 Malawi
@@ -386,30 +379,26 @@ Malaysia
 31 agosto
 Malta
 24 marzo
+Maurizio
 18 luglio
-Maurizioa
-9 gennaio
 Messicoa
+9 gennaio
 Monaco
 11 maggio
-13 maggio
 Myanmara
+13 maggio
 Nigeria
 26 giugno
 Norvegia
 3 gennaio
 Nuova Zelanda
 3 gennaio
+Paesi Bassi
 8 giugno
-Paesi Bassi*
-Aruba
+Antille olandesi
+18 novembre
+Arubac
 24 dicembre
-Curaçao
-18 novembre
-Indie olandesi
-18 novembre
-Suriname
-18 novembre
 Pakistan
 12 novembre
 21 ottobre
@@ -426,17 +415,15 @@ Bermuda
 3 gennaio
 Gibilterra
 3 gennaio
-Honduras britannico
-3 gennaio
 Isole Falkland
 3 gennaio
 Isole Sotto Vento
 3 gennaio
-Isole del Vento (Grenada, S.
-Vincenzo e Grenadine,
+Isole del Vento (Grenada,
+S. Vincenzo e Grenadine,
 Santa Lucia, Dominica)
 3 gennaio
-Sant'Elena
+Sant’Elena
 3 gennaio
 Repubblica Ceca
 30 dicembre
@@ -446,10 +433,10 @@ Russia
 15 dicembre
 Salomon, Isole
 3 settembre
-Samoa
-11 dicembre
 San Marino
 21 aprile
+Serbia
+12 marzo
 Sierra Leone
 13 marzo
 Slovacchia
@@ -462,11 +449,13 @@ Stati Uniti
 15 marzo
 Sudafrica
 8 novembre
-Svizzera
-15 marzo
 
 Entrata in vigore
 
+1975 S
+1925 A
+2005 A
+1911 A
 1963 A
 1965 A
 1957 S
@@ -479,10 +468,8 @@ Entrata in vigore
 1912 A
 1912 A
 1912
+1921
 1985
-1921
-1921
-1921
 1947 A
 1933 A
 1924 A
@@ -493,8 +480,11 @@ Entrata in vigore
 1913 A
 1913 A
 1913 A
-1913 A
 
+4 ottobre
+7 ottobre
+16 marzo
+16 novembre
 10 ottobre
 22 luglio
 31 agosto
@@ -507,13 +497,15 @@ Entrata in vigore
 3 luglio
 3 luglio
 8 dicembre
+18 maggio
 1° gennaio
-18 maggio
-18 maggio
-18 maggio
 12 novembre
 21 ottobre
 
+1966
+1925
+2006
+1911
 1963
 1965
 1957
@@ -526,17 +518,14 @@ Entrata in vigore
 1912
 1912
 1912
+1922
 1986
-1922
-1922
-1922
 1947
 1933
 
 19 luglio
 6 aprile
 15 settembre
-3 luglio
 3 luglio
 3 luglio
 3 luglio
@@ -549,7 +538,6 @@ Entrata in vigore
 1913
 1913
 1913
-1913
 
 1913 A
 1913
@@ -557,15 +545,14 @@ Entrata in vigore
 1926 A
 1911
 1981 S
-1925
 1926 A
+2001 S
 1962 S
 1993 S
 1911
 1913
 1911
 1911 A
-1911
 
 3 luglio
 3 luglio
@@ -573,15 +560,14 @@ Entrata in vigore
 7 giugno
 15 giugno
 7 luglio
-11 dicembre
 21 aprile
+27 aprile
 27 aprile
 1° gennaio
 15 settembre
 3 luglio
 15 settembre
 8 maggio
-15 settembre
 
 1913
 1913
@@ -589,15 +575,14 @@ Entrata in vigore
 1926
 1912
 1978
-1925
 1926
+1992
 1961
 1993
 1911
 1913
 1911
 1912
-1911
 5
 
 0.311.41
@@ -608,8 +593,10 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Svizzera
 Tanzania
 Thailandia
 Trinidad e Tobago
@@ -618,6 +605,7 @@ Ungheria
 Zambia
 Zimbabwe
 
+15 marzo
 28 novembre
 14 settembre
 11 aprile
@@ -626,8 +614,16 @@ Zimbabwe
 1° novembre
 1° dicembre
 
+a
+b
+
+c
+
+6
+
 Entrata in vigore
 
+1911
 1962 A
 1923 A
 1966 S
@@ -636,6 +632,7 @@ Entrata in vigore
 1974 S
 1998 S
 
+15 settembre
 28 novembre
 14 marzo
 31 agosto
@@ -644,6 +641,7 @@ Entrata in vigore
 24 ottobre
 18 aprile
 
+1911
 1962
 1924
 1962
@@ -652,20 +650,12 @@ Entrata in vigore
 1964
 1980
 
-a
-
-È parte del presente accordo in seguito all'adesione alla conv. del 12 set. 1923
+È parte del presente accordo in seguito all’adesione alla Conv. del 12 set. 1923
 (RS 0.311.42 art. X cpv. 1).
-* Riserve e dichiarazioni vedi qui appresso
-
-Riserve e dichiarazioni
-Cina
-Dal 3 luglio 1913 al 30 giugno 1997, l’accordo era applicabile a Hong Kong in base
-a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° luglio 1997,
-Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giugno 1997,
-l’accordo è applicabile anche alla RAS Hong Kong dal 1° luglio 1997.
-Paesi Bassi
-Il 1° gennaio 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha
-effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
-
-6
+Dal 3 lug. 1913 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Il 1° gen. 1986 l'isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
