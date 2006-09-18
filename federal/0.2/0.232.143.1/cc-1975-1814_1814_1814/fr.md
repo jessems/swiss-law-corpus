@@ -4,8 +4,8 @@ sr: "0.232.143.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814"
 title: "Arrangement de Strasbourg du 24 mars 1971 concernant la classification internationale des brevets"
 lang: "fr"
-version: "2003-08-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20030805/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20030805-fr-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1814_1814_1814/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-1814_1814_1814-20060919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19721
 Instrument de ratification déposé par la Suisse le 20 décembre 1972
 Entré en vigueur pour la Suisse le 7 octobre 1975
 
-(Etat le 23 septembre 2003)
+(Etat le 14 novembre 2006)
 
 Les Parties Contractantes,
 Considérant que l’adoption, sur le plan mondial, d’un système uniforme pour la classification des brevets, des certificats d’auteur d’invention, des modèles d’utilité et
@@ -61,7 +61,6 @@ RS 0.232.04
 1
 
 0.232.143.1
-
 Art. 1
 
 Propriété industrielle
@@ -439,7 +438,6 @@ le 25 fév. 1982 (RO 1983 1093).
 7
 
 0.232.143.1
-
 c)
 
 Propriété industrielle
@@ -749,7 +747,7 @@ Fait à Strasbourg, le 24 mars 1971.
 Classification internationale des brevets –
 Ar. de Strasbourg
 
-Champ d’application de l’arrangement le 5 août 2003
+Champ d’application le 19 septembre 200615
 Etats parties
 
 Ratification
@@ -757,7 +755,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
+Arménie
 Australie*
 Autriche
 Azerbaïdjan
@@ -792,13 +792,10 @@ Malawi
 Mexique
 Moldova
 Monaco*
-Mongolie
-Norvège*
-Ouzbékistan
-Pays-Bas
-Antilles néerlandaises
 
+24 juillet
 13 juillet
+6 décembre
 7 novembre
 3 juillet
 14 juillet
@@ -833,15 +830,14 @@ Antilles néerlandaises
 26 octobre
 1er septembre
 10 juin
-16 mars
-30 janvier
-12 octobre
-13 septembre
-13 septembre
+
+15
 
 Entrée en vigueur
 
+2006 A
 1973
+2004 A
 1974 A
 1974
 2003 A
@@ -876,13 +872,10 @@ Entrée en vigueur
 2000 A
 1997 A
 1975
-2001 A
-1973
-2001 A
-1974
-1974
 
+24 juillet
 7 octobre
+6 décembre
 12 novembre
 7 octobre
 14 octobre
@@ -917,13 +910,10 @@ Entrée en vigueur
 26 octobre
 1er septembre
 13 juin
-16 mars
-7 octobre
-12 octobre
-7 octobre
-7 octobre
 
+2007
 1975
+2005
 1975
 1975
 2003
@@ -958,25 +948,35 @@ Entrée en vigueur
 2001
 1998
 1976
-2002
-1975
-2002
-1975
-1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 13
 
 0.232.143.1
 
+Propriété industrielle
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Mongolie
+Norvège*
+Ouzbékistan
+Pays-Bas
+Antilles néerlandaises
 Aruba
 Pologne
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni*
-Russie
+Russiea
 Slovaquie
 Slovénie
 Suède
@@ -984,18 +984,21 @@ Suisse
 Suriname
 Tadjikistan
 Trinité-et-Tobago
+Turkménistan
 Turquie
 Uruguay
-*
 
-14
+16 mars
+30 janvier
+12 octobre
+13 septembre
+13 septembre
 
-Propriété industrielle
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+2001 A
+1973
+2001 A
+1974
+1974
 
 4 décembre
 28 avril
@@ -1010,10 +1013,9 @@ succession (S)
 16 novembre
 14 février
 20 décembre
+7 mars
 1er octobre
 19 octobre
-
-Entrée en vigueur
 
 1996 A
 1978 A
@@ -1028,9 +1030,23 @@ Entrée en vigueur
 1976 S
 1994 S
 1995 A
+2006 A
 1995 A
 1999 A
 
+*
+
+a
+
+14
+
+Entrée en vigueur
+
+16 mars
+7 octobre
+12 octobre
+7 octobre
+7 octobre
 1er janvier
 4 décembre
 1er mai
@@ -1045,9 +1061,15 @@ Entrée en vigueur
 25 novembre
 25 décembre
 20 décembre
+7 mars
 1er octobre
 19 octobre
 
+2002
+1975
+2002
+1975
+1975
 1986
 1997
 1979
@@ -1062,10 +1084,14 @@ Entrée en vigueur
 1975
 1991
 1996
+2007
 1996
 2000
 
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété
-intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la
+propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
+du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+30.09.1975: adhésion de l'Union soviétique, continuée par la Fédération de Russie, à
+compter du 25 déc. 1991.
