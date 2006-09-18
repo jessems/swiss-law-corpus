@@ -4,8 +4,8 @@ sr: "0.311.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/225_223_285"
 title: "Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes"
 lang: "fr"
-version: "2002-04-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20020411/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20020411-fr-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/225_223_285/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-225_223_285-20060919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,18 +22,18 @@ Approuvé par l’Assemblée fédérale le 28 juin 1910
 Instrument de ratification déposé par la Suisse le 15 mars 1911
 Entré en vigueur pour la Suisse le 15 septembre 1911
 
-(Etat le 3 septembre 2002)
+(Etat le 14 novembre 2006)
 
 Les Gouvernements des Puissances désignées ci-après, également désireux de faciliter, dans la mesure de leurs législations respectives, la communication mutuelle de
-renseignements en vue de la recherche et de la répression des délits relatifs aux Publications obscènes, ont résolu de conclure un Arrangement à cet effet et ont, en
-conséquence, désigné leurs Plénipotentiaires qui se sont réunis en Conférence, à Paris, du 18 avril au 4 mai 1910, et sont convenus des dispositions suivantes:
+renseignements en vue de la recherche et de la répression des délits relatifs aux
+Publications obscènes, ont résolu de conclure un Arrangement à cet effet et ont, en
+conséquence, désigné leurs Plénipotentiaires qui se sont réunis en Conférence, à
+Paris, du 18 avril au 4 mai 1910, et sont convenus des dispositions suivantes:
 Art. 1
 Chacun des Gouvernements contractants s’engage à établir ou à désigner une autorité chargée:
 1°
 
-De centraliser tous les renseignements pouvant faciliter la recherche et la répression des actes constituant des infractions à leur législation interne en
-matière d’écrits, dessins, images ou objets obscènes, et dont les éléments
-constitutifs ont un caractère international;
+De centraliser tous les renseignements pouvant faciliter la recherche et la répression des actes constituant des infractions à leur législation interne en matière d’écrits, dessins, images ou objets obscènes, et dont les éléments constitutifs ont un caractère international;
 
 2°
 
@@ -48,7 +48,8 @@ De communiquer les lois qui auraient déjà été rendues ou qui viendraient à
 l’être dans leurs Etats relativement à l’objet du présent Arrangement.
 
 Les Gouvernements contractants se feront connaître mutuellement, par l’entremise
-du Secrétaire général de l’Organisation des Nations Unies, l’autorité établie ou désignée1 conformément au présent article.2
+du Secrétaire général de l’Organisation des Nations Unies, l’autorité établie ou
+désignée1 conformément au présent article.2
 Art. 2
 L’autorité désignée à l’article 1er aura la faculté de correspondre directement avec le
 service similaire établi dans chacun des autres Etats contractants.
@@ -77,9 +78,11 @@ Les Etats non signataires sont admis à adhérer au présent Arrangement. Ils no
 l’Organisation des Nations Unies. Le Secrétaire général de l’Organisation des Nations Unies en enverra copie certifiée conforme à chacun des Etats contractants et à
 tous les Etats Membres de l’Organisation des Nations Unies et les avisera en même
 temps de la date du dépôt.
-Six mois après cette date, l’Arrangement entrera en vigueur dans l’ensemble du territoire de l’Etat adhérent, qui deviendra ainsi Etat contractant.
+Six mois après cette date, l’Arrangement entrera en vigueur dans l’ensemble du
+territoire de l’Etat adhérent, qui deviendra ainsi Etat contractant.
 Art. 5
-Le présent Arrangement entrera en vigueur six mois après la date du dépôt des ratifications.
+Le présent Arrangement entrera en vigueur six mois après la date du dépôt des
+ratifications.
 Dans le cas où l’un des Etats contractants le dénoncerait, cette dénonciation n’aurait
 effet qu’à l’égard de cet Etat.
 La dénonciation sera notifiée par un acte qui sera déposé dans les archives de
@@ -91,7 +94,8 @@ l’ensemble du territoire de l’Etat qui l’aura dénoncé.
 Art. 6
 Le présent Arrangement sera ratifié, et les ratifications en seront déposées à Paris
 dès que six des Etats contractants seront en mesure de le faire.
-Il sera dressé de tout dépôt de ratifications un procès-verbal, dont une copie, certifiée conforme, sera remise, par la voie diplomatique, à chacun des Etats contractants.
+Il sera dressé de tout dépôt de ratifications un procès-verbal, dont une copie, certifiée
+conforme, sera remise, par la voie diplomatique, à chacun des Etats contractants.
 Art. 7
 Si un Etat contractant désire la mise en vigueur du présent Arrangement dans une ou
 plusieurs de ses colonies, possessions ou circonscriptions consulaires judiciaires, il
@@ -111,7 +115,8 @@ Répression des publications obscènes – Ar. de 1910
 l’Organisation des Nations Unies. Le Secrétaire général de l’Organisation des Nations Unies en enverra copie certifiée conforme à chacun des Etats contractants et à
 tous les Etats Membres de l’Organisation des Nations Unies et les avisera en même
 temps de la date du dépôt.5
-Six mois après, cette date, l’Arrangement entrera en vigueur dans les colonies, possessions ou circonscriptions consulaires judiciaires visées dans l’acte de notification.
+Six mois après, cette date, l’Arrangement entrera en vigueur dans les colonies,
+possessions ou circonscriptions consulaires judiciaires visées dans l’acte de notification.
 La dénonciation de l’Arrangement par un des Etats contractants pour une ou plusieurs de ses colonies, possessions ou circonscriptions consulaires judiciaires,
 s’effectuera dans les formes et conditions déterminées au premier alinéa du présent
 article. Elle portera effet douze mois après la date du dépôt de l’acte de dénonciation
@@ -136,7 +141,7 @@ Nouvelle teneur selon l’annexe du prot. d’amendement du 3 déc. 1948 (RO 195
 
 Répression de certains délits
 
-Champ d’application de l’arrangement le 11 avril 2002
+Champ d’application le 19 septembre 20067
 Etats parties
 
 Ratification
@@ -159,7 +164,7 @@ Bulgarie
 Cambodgea
 Canada
 Chine*
-Hong Kong
+Hong Kongb
 Chypre
 Colombiea
 Congo (Kinshasa)
@@ -182,10 +187,6 @@ Irana
 Iraq
 Irlande
 Islande
-Italie
-Jamaïquea
-Japona
-Jordaniea
 
 10 mai
 8 novembre
@@ -225,10 +226,8 @@ Jordaniea
 26 avril
 15 septembre
 26 juillet
-15 mars
-30 juillet
-13 mai
-11 mai
+
+7
 
 4
 
@@ -272,10 +271,6 @@ Entrée en vigueur
 1929 A
 1930 A
 1912 A
-1911
-1964 S
-1936 A
-1959 A
 
 10 mai
 8 mai
@@ -320,10 +315,6 @@ Entrée en vigueur
 26 avril
 15 septembre
 26 janvier
-15 septembre
-6 août
-13 mai
-11 mai
 
 1912
 1935
@@ -358,10 +349,9 @@ Entrée en vigueur
 1929
 1930
 1913
-1911
-1962
-1936
-1959
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.311.41
 
@@ -374,10 +364,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
+15 mars
+Jamaïquea
+30 juillet
+Japona
+13 mai
+11 mai
+Jordaniea
 Lesotho
 28 novembre
 Lettonie
 7 octobre
+Libéria
+16 septembre
 Luxembourg
 16 mai
 Madagascar
@@ -388,14 +388,14 @@ Malawi
 22 juillet
 Malte
 24 mars
+Maurice
 18 juillet
-Mauricea
-9 janvier
 Mexiquea
+9 janvier
 Monaco
 11 mai
-13 mai
 Myanmara
+13 mai
 Nigéria
 26 juin
 Norvège
@@ -404,15 +404,13 @@ Nouvelle-Zélande
 3 janvier
 Pakistan
 12 novembre
-21 octobre
 Paraguaya
+21 octobre
 8 juin
 Pays-Bas*
-Aruba
+Arubac
 24 décembre
-Curaçao
-18 novembre
-Indes néerlandaises
+Antilles néerlandaises
 18 novembre
 Suriname
 18 novembre
@@ -430,15 +428,12 @@ Bermudes
 3 janvier
 Gibraltar
 3 janvier
-Honduras britannique
-3 janvier
 Iles Falkland
 3 janvier
 Iles Sous-le-Vent
 3 janvier
 Iles du Vent (Grenade, SaintVincent-et-les Grenadines,
-Sainte-Lucie, La
-Dominique)
+Sainte-Lucie, La Dominique)
 3 janvier
 Sainte-Hélène
 3 janvier
@@ -450,19 +445,18 @@ Saint-Marin
 21 avril
 Salomon, Iles
 3 septembre
-Samoa
-11 décembre
-Sierra Leone
-13 mars
-Slovaquie
-28 mai
-Sri Lanka
-3 janvier
+Serbie
+12 mars
 
 Entrée en vigueur
 
+1911
+1964 S
+1936 A
+1959 A
 1975 S
 1925 A
+2005 A
 1911 A
 1963 A
 1957 S
@@ -481,7 +475,6 @@ Entrée en vigueur
 1985
 1921
 1921
-1921
 1921 A
 1911
 1924 A
@@ -491,10 +484,14 @@ Entrée en vigueur
 1913 A
 1913 A
 1913 A
-1913 A
 
+15 septembre
+6 août
+13 mai
+11 mai
 4 octobre
 7 octobre
+16 mars
 16 novembre
 10 octobre
 31 août
@@ -513,12 +510,16 @@ Entrée en vigueur
 1er janvier
 18 mai
 18 mai
-18 mai
 19 juillet
 6 avril
 
+1911
+1962
+1936
+1959
 1966
 1925
+2006
 1911
 1963
 1957
@@ -537,7 +538,6 @@ Entrée en vigueur
 1986
 1922
 1922
-1922
 1921
 1912
 
@@ -547,11 +547,9 @@ Entrée en vigueur
 3 juillet
 3 juillet
 3 juillet
-3 juillet
 
 1926
 1911
-1913
 1913
 1913
 1913
@@ -563,10 +561,7 @@ Entrée en vigueur
 1993 S
 1926 A
 1981 S
-1925
-1962 S
-1993 S
-1913
+2001 S
 
 3 juillet
 3 juillet
@@ -574,10 +569,7 @@ Entrée en vigueur
 1er janvier
 21 avril
 7 juillet
-11 décembre
 27 avril
-1er janvier
-3 juillet
 
 1913
 1913
@@ -585,10 +577,7 @@ Entrée en vigueur
 1993
 1926
 1978
-1925
-1961
-1993
-1913
+1992
 5
 
 0.311.41
@@ -602,71 +591,79 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sierra Leone
+Slovaquie
+Sri Lanka
 Suisse
 Tanzanie
 Thaïlande
 Trinité-et-Tobago
 Turquiea
-Yougoslaviea
 Zambie
 Zimbabwe
 
+13 mars
+28 mai
+3 janvier
 15 mars
 28 novembre
 14 septembre
 11 avril
 12 septembre
-12 mars
 1er novembre
 1er décembre
 
+a
+
+b
+
+c
+
+6
+
 Entrée en vigueur
 
+1962 S
+1993 S
+1913
 1911
 1962 A
 1923 A
 1966 S
 1929
-2001 S
 1974 S
 1998 S
 
+27 avril
+1er janvier
+3 juillet
 15 septembre
 28 novembre
 14 mars
 31 août
 12 septembre
-27 avril
 24 octobre
 18 avril
 
+1961
+1993
+1913
 1911
 1962
 1924
 1962
 1929
-1992
 1964
 1980
-
-a
 
 Est partie au présent arrangement par la suite de son adhésion à la conv. du 12 sept. 1923
 pour la répression de la circulation et du trafic des publications obscènes (RS 0.311.42,
 art. X al. 1).
-* Déclarations, voir ci-après
-
-Déclarations
-Chine
-Du 3 juillet 1913 jusqu’au 30 juin 1997, l’arrangement était applicable à Hong Kong
-sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partie du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
-de la République populaire de Chine.En vertu de la déclaration chinoise du 10 juin
-1997, l’arrangement est également applicable à la RAS Hong Kong à partir du 1er
-juillet 1997.
-Pays bas
-Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement
-n’affecte que le fonctionnement des relations constitutionnelles internes au sein du
-Royaume.
-
-6
+Du 3 juillet 1913 jusqu’au 30 juin 1997, l’arrangement était applicable à Hong Kong sur la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partie du
+1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine.En vertu de la déclaration chinoise du 10 juin 1997,
+l’arrangement est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
+autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
+fonctionnement des relations constitutionnelles internes au sein du Royaume.
