@@ -4,8 +4,8 @@ sr: "0.311.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/200_220_214"
 title: "Convention internationale du 12 septembre 1923 pour la répression de la circulation et du trafic des publications obscènes (avec acte final)"
 lang: "fr"
-version: "2002-05-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20020514/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20020514-fr-pdf-a.pdf"
+version: "2006-09-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/200_220_214/20060919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-200_220_214-20060919-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,13 +22,13 @@ Approuvée par l’Assemblée fédérale le 19 juin 19251
 Instrument de ratification déposé par la Suisse le 20 janvier 1926
 Entrée en vigueur pour la Suisse le ler février 1926
 
-(Etat le 3 septembre 2002)
+(Etat le 21 novembre 2006)
 
 L’Albanie, l’Allemagne, l’Autriche, la Belgique, le Brésil, l’Empire Britannique
-(avec l’Union Sud-Africaine, la Nouvelle-Zélande, l’Inde et l’Etat libre d’Irlande),
-la Bulgarie, la Chine, la Colombie, Costa-Rica, Cuba, le Danemark, l’Espagne, la
+(avec l’Union Sud-Africaine, la Nouvelle-Zélande, l’Inde et l’Etat libre d’Irlande), la
+Bulgarie, la Chine, la Colombie, Costa-Rica, Cuba, le Danemark, l’Espagne, la
 Finlande, la France, la Grèce, Haïti, le Honduras, la Hongrie, l’Italie, le Japon, la
-Lettonie, la Lithuanie, Luxembourg, Monaco, le Panama, les Pays-Bas, la Perse, la
+Lettonie, la Lituanie, Luxembourg, Monaco, le Panama, les Pays-Bas, la Perse, la
 Pologne (avec Dantzig), le Portugal, la Roumanie, le Salvador, le Royaume des Serbes, Croates et Slovènes, le Siam, la Suisse, la Tchécoslovaquie, la Turquie et
 l’Uruguay:
 Egalement désireux de donner le plus d’efficacité possible à la répression de la circulation et du trafic des publications obscènes;
@@ -49,9 +49,9 @@ actes énumérés ci-dessous et, en conséquence, décident que
 RS 12 9; FF 1924 III 1103
 1
 RO 42 219. Cette approbation a pris effet le 1er fév. 1926, jour de l’entrée en vigueur de
-la LF du 30 sept. 1925 concernant la répression de la traite des femmes et des enfants et
-la répression de la circulation et du trafic des publications obscènes [RO 42 9. RS 311.0
-art. 398 al. 2 let. m], actuellement remplacée par le CP (RS 311.0).
+la LF du 30 sept. 1925 concernant la répression de la traite des femmes et des enfants et la
+répression de la circulation et du trafic des publications obscènes [RO 42 9. RS 3 193 art.
+398 al. 2 let. m], actuellement remplacée par le CP (RS 311.0).
 2
 RS 0.311.41
 
@@ -65,8 +65,7 @@ Doit être puni3 le fait:
 1.
 
 de fabriquer ou de détenir des écrits, dessins, gravures, peintures, imprimés,
-images, affiches, emblèmes, photographies, films cinématographiques ou
-autres objets obscènes, en vue d’en faire commerce ou distribution, ou de les
+images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes, en vue d’en faire commerce ou distribution, ou de les
 exposer publiquement;
 
 2.
@@ -84,9 +83,8 @@ publiquement ou de faire métier de les donner en location;
 4.
 
 d’annoncer ou de faire connaître par un moyen quelconque, en vue de favoriser la circulation ou le trafic à réprimer, qu’une personne se livre à l’un
-quelconque des actes punissables énumérés ci-dessus; d’annoncer ou de
-faire connaître comment et par qui lesdits écrits, dessins, gravures, peintures,
-imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes peuvent être procurés, soit directement,
+quelconque des actes punissables énumérés ci-dessus; d’annoncer ou de faire
+connaître comment et par qui lesdits écrits, dessins, gravures, peintures, imprimés, images, affiches, emblèmes, photographies, films cinématographiques ou autres objets obscènes peuvent être procurés, soit directement,
 soit indirectement.
 
 Art. II
@@ -163,7 +161,7 @@ de l’article I, commise sur le territoire de l’une d’elles, lorsqu’il y 
 que les objets de l’infraction ont été fabriqués sur le territoire ou importés du territoire d’une autre partie, l’autorité désignée, en vertu de l’Arrangement du 4 mai
 6
 
-Voir les art. 58 et 197 CP (RS 311.0).
+Voir les art. 69 et 197 CP (RS 311.0).
 
 3
 
@@ -191,7 +189,9 @@ Convention, tout Membre de la Société des Nations et tout Etat auquel le Conse
 la Société des Nations aura, à cet effet, communiqué un exemplaire, pourra adhérer à
 la présente Convention.
 Cette adhésion s’effectuera au moyen d’un instrument communiqué au Secrétaire
-général de la Société des Nations9, aux fins de dépôt dans les archives du Secrétariat. Le Secrétaire général notifiera ce dépôt immédiatement aux membres de la Société des Nations signataires de la Convention, ainsi qu’aux autres Etats signataires.
+général de la Société des Nations9, aux fins de dépôt dans les archives du Secrétariat.
+Le Secrétaire général notifiera ce dépôt immédiatement aux membres de la Société
+des Nations signataires de la Convention, ainsi qu’aux autres Etats signataires.
 Art. X
 La ratification de la présente Convention, ainsi que l’adhésion à cette Convention
 entraîneront, de plein droit et sans notification spéciale, adhésion concomitante et
@@ -214,8 +214,8 @@ Répression des publications obscènes – Conv. de 1923
 
 0.311.42
 
-la Convention elle-même, dans l’ensemble du territoire de l’Etat ou du Membre de
-la Société des Nations ratifiant ou adhérent.
+la Convention elle-même, dans l’ensemble du territoire de l’Etat ou du Membre de la
+Société des Nations ratifiant ou adhérent.
 Il n’est toutefois pas dérogé, par la disposition précédente, à l’article 4 de
 l’Arrangement précité du 4 mai 1910, qui demeure applicable au cas où un Etat
 préférerait faire acte d’adhésion à cet Arrangement seulement.
@@ -237,19 +237,14 @@ ou à son autorité, et peut, ultérieurement, adhérer séparément au nom de l
 par cette déclaration.
 La dénonciation pourra également s’effectuer séparément pour tout protectorat, colonie, possession d’outre-mer ou territoire soumis à sa souveraineté ou autorité; les
 dispositions de l’article XII s’appliqueront à cette dénonciation.
-Art. XIV
-Le Secrétaire général de la Société des Nations14 tiendra un recueil spécial indiquant
-quelles sont celles des Parties qui ont signé la Convention, qui l’ont ratifiée, qui y
-ont adhéré, ou qui l’ont dénoncée. Cette liste pourra être consultée en tout temps par
+
 11
 12
 13
-14
 
 Voir la note à l’art. IX.
 Voir la note à l’art. IX.
 RS 0.311.41
-Voir la note à l’art. IX.
 
 5
 
@@ -257,6 +252,10 @@ Voir la note à l’art. IX.
 
 Répression de certains délits
 
+Art. XIV
+Le Secrétaire général de la Société des Nations14 tiendra un recueil spécial indiquant
+quelles sont celles des Parties qui ont signé la Convention, qui l’ont ratifiée, qui y
+ont adhéré, ou qui l’ont dénoncée. Cette liste pourra être consultée en tout temps par
 les Membres de la Société des Nations ou autre Etat signataire ou adhérent. Elle sera
 publiée aussi souvent que possible.
 Art. XV
@@ -273,10 +272,11 @@ cet effet. Dans tous les cas, le Conseil examinera, à la fin de chaque période
 années, l’opportunité de cette convocation.
 En foi de quoi, les plénipotentiaires susnommés ont signé la présente Convention.
 Fait à Genève, le douze septembre mil neuf cent vingt-trois, en deux exemplaires
-originaux, dont l’un restera déposé aux archives de la Société des Nations18 et
-l’autre restera déposé dans les archives du Gouvernement de la République française.
+originaux, dont l’un restera déposé aux archives de la Société des Nations18 et l’autre
+restera déposé dans les archives du Gouvernement de la République française.
 (Suivent les signatures)
 
+14
 15
 
 16
@@ -287,15 +287,13 @@ l’autre restera déposé dans les archives du Gouvernement de la République f
 
 6
 
+Voir la note à l’art. IX.
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
-internationale de justice (RS 0.193.50).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
-internationale de justice (RS 0.193.50).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
 La Cour permanente de justice internationale a été dissoute par résolution de l’Assemblée
-de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour
-internationale de justice (RS 0.193.50).
+de la Société des Nations du 18 avril 1946 (FF 1946 II 1186) et remplacée par la Cour internationale de justice (RS 0.120).
 Voir la note à l’art. IX.
 
 Répression des publications obscènes – Conv. de 1923
@@ -358,17 +356,18 @@ Répression de certains délits
 
 Au début de ses travaux, la Conférence a décidé de prendre le projet de Convention
 de 1910 comme base de discussion et, après un examen approfondi de ce projet et
-des réponses au questionnaire, ainsi que des changements survenus depuis 1910
-dans la situation internationale, la Conférence a estimé, à l’unanimité, qu’il convenait de rédiger une nouvelle Convention qui porte la date du 12 septembre 1923 et
-qui est suivie du présent Acte final.
+des réponses au questionnaire, ainsi que des changements survenus depuis 1910 dans
+la situation internationale, la Conférence a estimé, à l’unanimité, qu’il convenait de
+rédiger une nouvelle Convention qui porte la date du 12 septembre 1923 et qui est
+suivie du présent Acte final.
 La Conférence a résolu d’incorporer dans cet Acte les déclarations, indications et
 vœux ci-après:
 1° Elle tient tout d’abord à rendre hommage au Gouvernement de la République
 française et à le remercier pour l’initiative qu’il a prise, en 1910, de réunir une
 Conférence internationale à l’effet de rechercher les moyens de combattre la circulation et le trafic des publications obscènes. Elle apprécie hautement la valeur et
 l’importance de cette heureuse initiative, sans laquelle la question n’eût pas atteint la
-maturité qu’elle offre actuellement et qui a permis d’aboutir avec beaucoup moins
-de peine à un accord entre un très grand nombre d’Etats.
+maturité qu’elle offre actuellement et qui a permis d’aboutir avec beaucoup moins de
+peine à un accord entre un très grand nombre d’Etats.
 2° près un examen attentif de la question de savoir s’il était possible d’insérer dans
 la Convention une définition du mot «obscène » qui fût acceptable par tous les Etats,
 la Conférence a abouti à une conclusion négative et reconnu, comme la Conférence
@@ -480,7 +479,7 @@ Voir la note à l’art. IX de la convention.
 
 Répression des publications obscènes – Conv. de 1923
 
-Champ d’application de la convention le 14 mai 2002
+Champ d’application le 19 septembre 200625
 Etats parties
 
 Ratification
@@ -526,10 +525,6 @@ Italie
 Jamaïque
 Japon
 Jordanie
-Lesotho
-Lettonie
-Luxembourg*
-Madagascar
 
 10 mai
 11 décembre
@@ -569,10 +564,8 @@ Madagascar
 30 juillet
 13 mai
 11 mai
-28 novembre
-7 octobre
-10 août
-10 avril
+
+25
 
 Entrée en vigueur
 
@@ -614,10 +607,6 @@ Entrée en vigueur
 1964 S
 1936
 1959 A
-1975 S
-1925
-1927
-1963 A
 
 10 mai
 11 décembre
@@ -661,10 +650,6 @@ Entrée en vigueur
 6 août
 13 mai
 11 mai
-4 octobre
-7 octobre
-10 août
-10 avril
 
 1935
 1935
@@ -700,10 +685,10 @@ Entrée en vigueur
 1962
 1936
 1959
-1966
-1925
-1927
-1963
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 11
 
 0.311.42
@@ -717,6 +702,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lesotho
+28 novembre
+Lettonie
+7 octobre
+Libéria
+16 septembre
+Luxembourg*
+10 août
+Madagascar
+10 avril
 Malaisie
 21 août
 Malawi
@@ -741,25 +736,22 @@ Pakistan
 12 novembre
 Paraguay
 21 octobre
+Pays-Bas
 Antilles néerlandaises
 13 septembre
 Pologne
 8 mars
 Portugal
 4 octobre
-Pérou
-15 septembre
 République tchèque
 30 décembre
 Roumanie
 7 juin
-Royaume-Uni
+Royaume-Uni*
 11 décembre
 Bermudes
 23 mai
 Gibraltar
-3 novembre
-Honduras britannique
 3 novembre
 Iles Falkland
 23 mai
@@ -777,6 +769,8 @@ Saint-Marin
 21 avril
 Salomon, Iles
 3 septembre
+Serbie
+12 mars
 Sierra Leone
 13 mars
 Slovaquie
@@ -787,17 +781,15 @@ Suisse
 20 janvier
 Tanzanie
 28 novembre
-28 juillet
-Thaïlande*
-Trinité-et-Tobago
-11 avril
-Turquie
-12 septembre
-
 12
 
 Entrée en vigueur
 
+1975 S
+1925
+2005 A
+1927
+1963 A
 1958 S
 1965 A
 1967 S
@@ -810,19 +802,12 @@ Entrée en vigueur
 1925
 1947
 1933 A
-1927
-1927
-1927
-1924 A
-1993 S
-1926
-1925
-1927 A
-1926 A
-1926 A
-1927 A
-1926 A
 
+4 octobre
+7 octobre
+16 septembre
+10 août
+10 avril
 31 août
 22 juillet
 21 septembre
@@ -835,10 +820,12 @@ Entrée en vigueur
 11 décembre
 12 novembre
 21 octobre
-13 septembre
-8 mars
-4 octobre
 
+1966
+1925
+2005
+1927
+1963
 1957
 1965
 1964
@@ -851,24 +838,36 @@ Entrée en vigueur
 1925
 1947
 1933
-1927
-1927
-1927
 
+1927
+1927
+1927
+1993 S
+1926
+1925
+1927 A
+1926 A
+1927 A
+1926 A
+
+13 septembre
+8 mars
+4 octobre
 1er janvier
 7 juin
 11 décembre
 23 mai
 3 novembre
-3 novembre
 23 mai
 3 novembre
 
+1927
+1927
+1927
 1993
 1926
 1925
 1927
-1926
 1926
 1927
 1926
@@ -883,40 +882,34 @@ Entrée en vigueur
 1935 A
 1926 A
 1981 S
+2001 S
 1962 S
 1993 S
 1958 A
 1926
 1962 A
-1924
-1966 S
-1929
 
 23 mai
 8 juillet
 21 avril
 7 juillet
 27 avril
+27 avril
 1er janvier
 15 avril
 1er février
 28 novembre
-7 août
-31 août
-12 septembre
 
 1927
 1935
 1926
 1978
+1992
 1961
 1993
 1958
 1926
 1962
-1924
-1962
-1929
 
 0.311.42
 
@@ -929,11 +922,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Yougoslavie
+Thaïlande*
+Trinité-et-Tobago
+Turquie
 Zambie
 Zimbabwe
 
-12 mars
+28 juillet
+11 avril
+12 septembre
 1er novembre
 1er décembre
 
@@ -941,41 +938,29 @@ Zimbabwe
 
 Entrée en vigueur
 
-2001 S
+1924
+1966 S
+1929
 1974 S
 1998 S
 
-27 avril
+7 août
+31 août
+12 septembre
 24 octobre
 18 avril
 
-1992
+1924
+1962
+1929
 1964
 1980
 
-Réserves et déclarations, voir ci-après.
-
-Réserves et déclarations
-Belgique
-Voir chiffre 6 de l’acte final.
-Chine
-1. Conformément à l’art. 3 de la convention internationale pour la répression de la
-circulation et du trafic des publications obscènes, le gouvernement de la République
-populaire de Chine désigne le Registre de la Cour suprême du Gouvernement de la
-Région administrative spéciale de Hong Kong en tant qu’autorité judiciaire pour la
-transmission des commissions rogatoires relatives aux infractions visées par la présente convention.
-2. Le Gouvernement de la République populaire de Chine ne sera pas lié par les
-dispositions de l’art. 15 de la convention.
-France
-Voir chiffre 6 de l’acte final.
-Luxembourg
-Avec la réserve que, dans l’application des dispositions pénales de la convention, les
-autorités luxembourgeoises respecteront l’alinéa final de l’article 24 de la constitution du Grand-Duché, qui prescrit que l’éditeur, l’imprimeur ou le distributeur ne
-peut être poursuivi si l’auteur est connu, s’il est Luxembourgeois et domicilié dans
-le Grand-Duché.
-Thaïlande
-Le gouvernement siamois se réserve entièrement le droit d’obliger les étrangers se
-trouvant au Siam à observer les dispositions de la présente convention, conformément aux principes qui régissent l’application de la législation siamoise aux étrangers.
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 13
 
