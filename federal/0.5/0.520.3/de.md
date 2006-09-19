@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Haager Abkommen vom 14. Mai 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20041102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20041102-de-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. März 19622
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 8. März 2005)
+(Stand am 28. November 2006)
 
 Die Hohen Vertragsparteien –
 In der Erkenntnis, dass das Kulturgut während der letzten bewaffneten Konflikte
@@ -243,7 +243,7 @@ Unverletzlichkeit von unter Sonderschutz stehendem Kulturgut nur in Ausnahmefäl
 solange diese Notwendigkeit fortbesteht. Das Vorliegen einer solchen Notwendigkeit darf nur durch den Kommandanten einer militärischen Formation festgestellt
 werden, die der Grösse nach einer Division oder einer höheren Einheit entspricht.
 Wenn immer die Umstände es erlauben, ist der Entschluss, die Unverletzlichkeit
-aufzuheben, der Gegenpartei angemessene Zeit vorher bekanntzugeben.
+aufzuheben, der Gegenpartei angemessene Zeit vorher bekannt zu geben.
 3. Die Partei, die die Unverletzlichkeit aufhebt, hat dies, sobald wie möglich, dem
 in den Ausführungsbestimmungen8 zu diesem Abkommen vorgesehenen Generalkommissär für Kulturgut unter Angabe der Gründe schriftlich mitzuteilen.
 
@@ -290,7 +290,7 @@ zugesichert worden ist.
 dieses Artikels, die das Kennzeichen führen, zu vermeiden.
 Art. 14
 
-Unverletzlichkeit in bezug auf Beschlagnahme, Wegnahme und
+Unverletzlichkeit in Bezug auf Beschlagnahme, Wegnahme und
 Ausübung des Prisenrechts
 
 1. Vor Beschlagnahme, Wegnahme und Ausübung des Prisenrechts sind geschützt:
@@ -502,7 +502,7 @@ Ausführungsbestimmungen15 in ihren Ländern zu sorgen. Insbesondere verpflichte
 sie sich, die Behandlung des Problems in die militärischen und, wenn möglich, in die
 zivilen Ausbildungspläne aufzunehmen, so dass die Gesamtheit der Bevölkerung
 und namentlich die Streitkräfte und das mit dem Schutz des Kulturguts betraute
-Personal seine Grundsätze kennenlernen.
+Personal seine Grundsätze kennen lernen.
 Art. 26
 
 Übersetzung und Berichte
@@ -701,7 +701,7 @@ Schutz von Kulturgut
 
 Wissenschaft und Kultur gemäss Absatz 1 Unterabsatz b dieses Artikels ihre Stellungnahme bekanntgegeben haben, für Annahme des Abänderungsvorschlags ohne
 Abhaltung einer Konferenz aus, so wird dieser Entscheid durch den Generaldirektor
-gemäss Artikel 38 bekanntgemacht. Die Abänderung tritt dann nach Ablauf von 90
+gemäss Artikel 38 bekannt gemacht. Die Abänderung tritt dann nach Ablauf von 90
 Tagen, vom Datum der Bekanntmachung an gerechnet, für alle Hohen Vertragsparteien in Kraft.
 4. Der Generaldirektor hat eine Konferenz der Hohen Vertragsparteien zur Erörterung des Abänderungsvorschlages einzuberufen, wenn mehr als ein Drittel der
 Hohen Vertragsparteien dies verlangt.
@@ -739,7 +739,7 @@ SR 0.120
 
 Haager Abkommen
 
-Geltungsbereich des Abkommens am 2. November 2004
+Geltungsbereich am 20. September 200622
 Vertragsstaaten
 
 Ratifikation
@@ -753,9 +753,11 @@ Argentinien
 Armenien
 Aserbaidschan
 Australien
+Bangladesch
 Barbados
 Belarus
 Belgien
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
@@ -763,7 +765,7 @@ Bulgarien
 Burkina Faso
 China
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -780,14 +782,9 @@ Griechenland
 Guatemala
 Guinea
 Heiliger Stuhl
+Honduras
 Indien
 Indonesien
-Irak
-Iran
-Israel
-Italien
-Jemen
-Jordanien
 
 17. August
 20. Dezember
@@ -796,9 +793,11 @@ Jordanien
 5. September
 20. September
 19. September
+23. Juni
 9. April
 7. Mai
 16. September
+17. November
 12. Juli
 3. Januar
 12. September
@@ -823,16 +822,13 @@ Jordanien
 2. Oktober
 20. September
 24. Februar
+25. Oktober
 16. Juni
 10. Januar
-21. Dezember
-22. Juni
-3. Oktober
-9. Mai
-6. Februar
-2. Oktober
 
-In-Kraft-Treten
+22
+
+Inkrafttreten
 
 1955
 1960 B
@@ -841,9 +837,11 @@ In-Kraft-Treten
 1993 N
 1993 B
 1984
+2006 B
 2002 B
 1957
 1960
+2004 B
 1993 N
 2002 B
 1958
@@ -868,14 +866,9 @@ In-Kraft-Treten
 1985 B
 1960 B
 1958 B
+2002 B
 1958
 1967
-1967
-1959
-1957
-1958
-1970 B
-1957
 
 7. August
 20. März
@@ -884,9 +877,11 @@ In-Kraft-Treten
 21. Dezember
 20. Dezember
 19. Dezember
+13. September
 9. Juli
 7. August
 16. Dezember
+17. Februar
 6. März
 3. April
 12. Dezember
@@ -911,14 +906,9 @@ In-Kraft-Treten
 2. Januar
 20. Dezember
 24. Mai
+25. Januar
 16. September
 10. April
-21. März
-22. September
-3. Januar
-9. August
-6. Mai
-2. Januar
 
 1956
 1961
@@ -927,9 +917,11 @@ In-Kraft-Treten
 1991
 1993
 1984
+2006
 2002
 1957
 1960
+2005
 1992
 2002
 1958
@@ -954,14 +946,13 @@ In-Kraft-Treten
 1986
 1960
 1958
+2003
 1958
 1967
-1968
-1959
-1958
-1958
-1970
-1958
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 15
 
 0.520.3
@@ -974,12 +965,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Irak
+Iran
+Israel
+Italien
+Jemen
+Jordanien
 Kambodscha
 Kamerun
 Kanada
 Kasachstan
 Katar
 Kirgisistan
+Kolumbien
 Kongo (Kinshasa)
 Kroatien
 Kuba
@@ -1009,22 +1007,22 @@ Oman
 Österreich
 Pakistan
 Panama
+Paraguay
 Peru
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
-San Marino
-Saudi-Arabien
-Schweden
 
+21. Dezember
+22. Juni
+3. Oktober
+9. Mai
+6. Februar
+2. Oktober
 4. April
 12. Oktober
 11. Dezember
 14. März
 31. Juli
 3. Juli
+18. Juni
 18. April
 1. Juli
 26. November
@@ -1054,26 +1052,26 @@ Schweden
 25. März
 27. März
 17. Juli
+9. November
 21. Juli
-6. August
-4. August
-28. Dezember
-21. März
-4. Januar
-9. Februar
-20. Januar
-22. Januar
 
 16
 
-In-Kraft-Treten
+Inkrafttreten
 
+1967
+1959
+1957
+1958
+1970 B
+1957
 1962
 1961 B
 1998 B
 1997 N
 1973 B
 1995 B
+1998 B
 1961 B
 1992 N
 1957
@@ -1103,22 +1101,22 @@ In-Kraft-Treten
 1964
 1959 B
 1962 B
+2004 B
 1989 B
-1956
-2000
-2000 B
-1958
-1957
-1956
-1971 B
-1985 B
 
+21. März
+22. September
+3. Januar
+9. August
+6. Mai
+2. Januar
 4. Juli
 12. Januar
 11. März
 21. Dezember
 31. Oktober
 3. Oktober
+18. September
 18. Juli
 8. Oktober
 26. Februar
@@ -1148,22 +1146,22 @@ In-Kraft-Treten
 25. Juni
 27. Juni
 17. Oktober
+9. Februar
 21. Oktober
-6. November
-4. November
-28. März
-21. Juni
-4. April
-7. August
-20. April
-22. April
 
+1968
+1959
+1958
+1958
+1970
+1958
 1962
 1962
 1999
 1991
 1973
 1995
+1998
 1961
 1991
 1958
@@ -1193,15 +1191,8 @@ In-Kraft-Treten
 1964
 1959
 1962
+2005
 1989
-1956
-2000
-2001
-1958
-1957
-1956
-1971
-1985
 
 0.520.3
 
@@ -1213,9 +1204,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+San Marino
+Saudi-Arabien
+Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Simbabwe
 Slowakei
@@ -1235,8 +1234,17 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Venezuela
 Zypern
 
+6. August
+4. August
+28. Dezember
+21. März
+4. Januar
+9. Februar
+20. Januar
+22. Januar
 15. Mai
 17. Juni
 11. September
@@ -1259,10 +1267,19 @@ Zypern
 17. Mai
 24. September
 21. Februar
+9. Mai
 9. September
 
-In-Kraft-Treten
+Inkrafttreten
 
+1956
+2000
+2000 B
+1958
+1957
+1956
+1971 B
+1985 B
 1962 B
 1987 B
 2001 N
@@ -1285,8 +1302,17 @@ In-Kraft-Treten
 1956
 1999
 1996 B
+2005 B
 1964 B
 
+6. November
+4. November
+28. März
+21. Juni
+4. April
+7. August
+20. April
+22. April
 15. August
 17. September
 27. April
@@ -1309,8 +1335,17 @@ In-Kraft-Treten
 17. August
 24. Dezember
 21. Mai
+9. August
 9. Dezember
 
+1956
+2000
+2001
+1958
+1957
+1956
+1971
+1985
 1962
 1987
 1992
@@ -1333,6 +1368,7 @@ In-Kraft-Treten
 1956
 1999
 1996
+2005
 1964
 
 17

@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convenzione dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20041102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20041102-it-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 15 marzo 19622
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrata in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 8 marzo 2005)
+(Stato 28 novembre 2006)
 
 Le Alte Parti contraenti,
 Riscontrato che i beni culturali hanno subito gravi danni nel corso degli ultimi
@@ -351,9 +351,9 @@ RS 0.520.31
 
 Convenzione dell’Aia
 
-0.520.3
-
 b.
+
+0.520.3
 
 le persone cui è commessa la vigilanza conformemente al Regolamento
 d’esecuzione;
@@ -433,7 +433,7 @@ nell’interesse dei beni culturali, specialmente in caso di disaccordo, tra le 
 conflitto, sull’applicazione o l’interpretazione delle disposizioni della presente
 Convenzione o del suo Regolamento d’esecuzione13.
 2. A questo fine, ognuna delle Potenze protettrici può, a invito di una Parte, del
-Direttore generale dell’Organizzazzione delle Nazioni Unite per l’educazione, la
+Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, ovvero spontaneamente, proporre alle Parti in conflitto
 un’adunanza dei loro rappresentanti e, in particolare, delle autorità incaricate della
 protezione dei beni culturali, all’occorrenza in un territorio neutro convenientemente
@@ -501,7 +501,7 @@ Adunanze
 
 1. Il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura può, con l’approvazione del Consiglio esecutivo, convocare delle
-adunanze di rappresentanti delle Alte Parti contraenti. Egli è tenuto a covocarle
+adunanze di rappresentanti delle Alte Parti contraenti. Egli è tenuto a convocarle
 quando siano domandate da almeno un quinto delle Alte Parti contraenti.
 2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
 3. L’adunanza può inoltre imprendere la revisione della Convenzione e del suo
@@ -649,8 +649,7 @@ Notificazioni
 
 Il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura informerà gli Stati menzionati negli articoli 30 e 32, e l’Organizzazione delle Nazioni Unite, del deposito di ogni strumento di ratificazione,
-adesione o accettazione menzionati negli articoli 31, 32 e 39, come pure delle
-notificazioni e disdette previste negli articoli 35, 37 e 39.
+adesione o accettazione menzionati negli articoli 31, 32 e 39, come pure delle notificazioni e disdette previste negli articoli 35, 37 e 39.
 Art. 39
 
 Revisione della Convenzione e del Regolamento d’esecuzione
@@ -726,7 +725,7 @@ RS 0.120
 
 Protezione dei beni culturali
 
-Campo di applicazione della convenzione il 2 novembre 2004
+Campo di applicazione il 20 settembre 200624
 Stati partecipanti
 
 Ratifica
@@ -741,9 +740,11 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bangladesh
 Barbados
 Belarus
 Belgio
+Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
@@ -752,14 +753,17 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
 Cina
 Cipro
+Colombia
 Congo (Kinshasa)
 Costa Rica
+Côte d'Ivoire
 Croazia
 Cuba
-Côte d'Ivoire
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -768,13 +772,6 @@ Estonia
 Finlandia
 Francia
 Gabon
-Georgia
-Germania
-Ghana
-Giordania
-Grecia
-Guatemala
-Guinea
 
 20 dicembre
 20 gennaio
@@ -783,9 +780,11 @@ Guinea
 19 settembre
 25 marzo
 20 settembre
+23 giugno
 9 aprile
 7 maggio
 16 settembre
+17 novembre
 12 luglio
 3 gennaio
 12 settembre
@@ -794,14 +793,17 @@ Guinea
 4 aprile
 12 ottobre
 11 dicembre
+26 marzo
 5 gennaio
 9 settembre
+18 giugno
 18 aprile
 3 giugno
+24 gennaio
 1° luglio
 26 novembre
-24 gennaio
 26 marzo
+5 gennaio
 2 ottobre
 17 agosto
 19 luglio
@@ -810,13 +812,8 @@ Guinea
 16 settembre
 7 giugno
 4 dicembre
-4 novembre
-11 agosto
-25 luglio
-2 ottobre
-9 febbraio
-2 ottobre
-20 settembre
+
+24
 
 14
 
@@ -829,9 +826,11 @@ Entrata in vigore
 1984
 1964
 1993 A
+2006 A
 2002 A
 1957
 1960
+2004 A
 1993 S
 2002 A
 1958
@@ -840,14 +839,17 @@ Entrata in vigore
 1962
 1961 A
 1998 A
+1993 S
 2000 A
 1964 A
+1998 A
 1961 A
 1998 A
+1980 A
 1992 S
 1957
-1980 A
 2003
+1960 A
 1956
 1955
 2001 A
@@ -856,13 +858,6 @@ Entrata in vigore
 1994 A
 1957
 1961 A
-1992 S
-1967
-1960 A
-1957
-1981
-1985 A
-1960 A
 
 20 marzo
 20 aprile
@@ -871,9 +866,11 @@ Entrata in vigore
 19 dicembre
 25 giugno
 20 dicembre
+13 settembre
 9 luglio
 7 agosto
 16 dicembre
+17 febbraio
 6 marzo
 3 aprile
 12 dicembre
@@ -882,14 +879,17 @@ Entrata in vigore
 4 luglio
 12 gennaio
 11 marzo
+1° gennaio
 5 aprile
 9 dicembre
+18 settembre
 18 luglio
 3 settembre
+24 aprile
 8 ottobre
 26 febbraio
-24 aprile
 26 giugno
+5 aprile
 2 gennaio
 7 agosto
 19 ottobre
@@ -898,13 +898,6 @@ Entrata in vigore
 16 dicembre
 7 settembre
 4 marzo
-21 dicembre
-11 novembre
-25 ottobre
-2 gennaio
-9 maggio
-2 gennaio
-20 dicembre
 
 1961
 1971
@@ -913,9 +906,11 @@ Entrata in vigore
 1984
 1964
 1993
+2006
 2002
 1957
 1960
+2005
 1992
 2002
 1958
@@ -924,14 +919,17 @@ Entrata in vigore
 1962
 1962
 1999
+1993
 2000
 1964
+1998
 1961
 1998
+1980
 1991
 1958
-1980
 2003
+1960
 1957
 1956
 2001
@@ -940,13 +938,9 @@ Entrata in vigore
 1994
 1957
 1962
-1991
-1967
-1960
-1958
-1981
-1986
-1960
+
+Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.520.3
 
@@ -959,7 +953,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Georgia
+Germania
+Ghana
+Giordania
+Grecia
+Guatemala
+Guinea
 Guinea equatoriale
+Honduras
 India
 Indonesia
 Iran
@@ -993,18 +995,18 @@ Oman
 Paesi Bassi
 Pakistan
 Panama
+Paraguay
 Perù
-Polonia
-Portogallo
-Qatar
-Repubblica Ceca
-Repubblica Dominicana
-Romania
-Ruanda
-Russia
-San Marino
 
+4 novembre
+11 agosto
+25 luglio
+2 ottobre
+9 febbraio
+2 ottobre
+20 settembre
 19 novembre
+25 ottobre
 16 giugno
 10 gennaio
 22 giugno
@@ -1038,20 +1040,20 @@ San Marino
 14 ottobre
 27 marzo
 17 luglio
+9 novembre
 21 luglio
-6 agosto
-4 agosto
-31 luglio
-26 marzo
-5 gennaio
-21 marzo
-28 dicembre
-4 gennaio
-9 febbraio
 
 Entrata in vigore
 
+1992 S
+1967
+1960 A
+1957
+1981
+1985 A
+1960 A
 2003 A
+2002 A
 1958
 1967
 1959
@@ -1085,18 +1087,18 @@ Entrata in vigore
 1958
 1959 A
 1962 A
+2004 A
 1989 A
-1956
-2000
-1973 A
-1993 S
-1960 A
-1958
-2000 A
-1957
-1956
 
+21 dicembre
+11 novembre
+25 ottobre
+2 gennaio
+9 maggio
+2 gennaio
+20 dicembre
 19 febbraio
+25 gennaio
 16 settembre
 10 aprile
 22 settembre
@@ -1130,18 +1132,18 @@ Entrata in vigore
 14 gennaio
 27 giugno
 17 ottobre
+9 febbraio
 21 ottobre
-6 novembre
-4 novembre
-31 ottobre
-1° gennaio
-5 aprile
-21 giugno
-28 marzo
-4 aprile
-7 agosto
 
+1991
+1967
+1960
+1958
+1981
+1986
+1960
 2004
+2003
 1958
 1967
 1959
@@ -1175,16 +1177,8 @@ Entrata in vigore
 1959
 1959
 1962
+2005
 1989
-1956
-2000
-1973
-1993
-1960
-1958
-2001
-1957
-1956
 15
 
 0.520.3
@@ -1198,10 +1192,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+Portogallo
+Qatar
+Romania
+Ruanda
+Russia
+San Marino
 Santa Sede
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Siria
 Slovacchia
 Slovenia
@@ -1220,9 +1221,17 @@ Ucraina
 Ungheria
 Uruguay
 Uzbekistan
-Yemen
+Venezuela
+Yemen (Aden)
 Zimbabwe
 
+6 agosto
+4 agosto
+31 luglio
+21 marzo
+28 dicembre
+4 gennaio
+9 febbraio
 24 febbraio
 8 ottobre
 17 giugno
@@ -1245,6 +1254,7 @@ Zimbabwe
 17 maggio
 24 settembre
 21 febbraio
+9 maggio
 6 febbraio
 9 giugno
 
@@ -1252,6 +1262,13 @@ Zimbabwe
 
 Entrata in vigore
 
+1956
+2000
+1973 A
+1958
+2000 A
+1957
+1956
 1958 A
 2003 A
 1987 A
@@ -1274,9 +1291,17 @@ Entrata in vigore
 1956
 1999
 1996 A
+2005 A
 1970 A
 1998 A
 
+6 novembre
+4 novembre
+31 ottobre
+21 giugno
+28 marzo
+4 aprile
+7 agosto
 24 maggio
 8 gennaio
 17 settembre
@@ -1299,9 +1324,17 @@ Entrata in vigore
 17 agosto
 24 dicembre
 21 maggio
+9 agosto
 6 maggio
 9 settembre
 
+1956
+2000
+1973
+1958
+2001
+1957
+1956
 1958
 2004
 1987
@@ -1324,5 +1357,6 @@ Entrata in vigore
 1956
 1999
 1996
+2005
 1970
 1998

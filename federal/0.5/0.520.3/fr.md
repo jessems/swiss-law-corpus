@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convention de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2004-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20041102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20041102-fr-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 15 mars 19621
 Instrument d’adhésion déposé par la Suisse le 15 mai 1962
 Entrée en vigueur pour la Suisse le 15 août 1962
 
-(Etat le 8 mars 2005)
+(Etat le 28 novembre 2006)
 
 Les Hautes Parties contractantes,
 Constatant que les biens culturels ont subi de graves dommages au cours des derniers conflits et qu’ils sont, par suite du développement de la technique de la guerre,
@@ -96,8 +96,7 @@ Art. 3
 Sauvegarde des biens culturels
 
 Les Hautes Parties contractantes s’engagent à préparer, dès le temps de paix, la
-sauvegarde des biens culturels situés sur leur propre territoire contre les effets
-prévisibles d’un conflit armé, en prenant les mesures qu’Elles estiment appropriées.
+sauvegarde des biens culturels situés sur leur propre territoire contre les effets prévisibles d’un conflit armé, en prenant les mesures qu’Elles estiment appropriées.
 Art. 4
 
 Respect des biens culturels
@@ -752,7 +751,7 @@ RS 0.120
 
 Convention de La Haye
 
-Champ d’application de la convention le 2 novembre 2004
+Champ d’application le 20 septembre 200622
 Etats parties
 
 Ratification
@@ -769,9 +768,11 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bangladesh
 Barbade
 Bélarus
 Belgique
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
@@ -782,6 +783,7 @@ Cameroun
 Canada
 Chine
 Chypre
+Colombie
 Congo (Kinshasa)
 Costa Rica
 Côte d’Ivoire
@@ -795,12 +797,6 @@ Erythrée
 Espagne
 Estonie
 Finlande
-France
-Gabon
-Géorgie
-Ghana
-Grèce
-Guatemala
 
 18 décembre
 20 décembre
@@ -811,9 +807,11 @@ Guatemala
 19 septembre
 25 mars
 20 septembre
+23 juin
 9 avril
 7 mai
 16 septembre
+17 novembre
 12 juillet
 3 janvier
 12 septembre
@@ -824,6 +822,7 @@ Guatemala
 11 décembre
 5 janvier
 9 septembre
+18 juin
 18 avril
 3 juin
 24 janvier
@@ -837,12 +836,8 @@ Guatemala
 7 juillet
 4 avril
 16 septembre
-7 juin
-4 décembre
-4 novembre
-25 juillet
-9 février
-2 octobre
+
+22
 
 Entrée en vigueur
 
@@ -855,9 +850,11 @@ Entrée en vigueur
 1984
 1964
 1993 A
+2006 A
 2002 A
 1957
 1960
+2004 A
 1993 S
 2002 A
 1958
@@ -868,6 +865,7 @@ Entrée en vigueur
 1998 A
 2000 A
 1964 A
+1998 A
 1961 A
 1998 A
 1980 A
@@ -881,12 +879,6 @@ Entrée en vigueur
 1960
 1995 A
 1994 A
-1957
-1961 A
-1992 S
-1960 A
-1981
-1985 A
 
 18 mars
 20 mars
@@ -897,9 +889,11 @@ Entrée en vigueur
 19 décembre
 25 juin
 20 décembre
+13 septembre
 9 juillet
 7 août
 16 décembre
+17 février
 6 mars
 3 avril
 12 décembre
@@ -910,6 +904,7 @@ Entrée en vigueur
 11 mars
 5 avril
 9 décembre
+18 septembre
 18 juillet
 3 septembre
 24 avril
@@ -923,12 +918,6 @@ Entrée en vigueur
 7 octobre
 4 juillet
 16 décembre
-7 septembre
-4 mars
-21 décembre
-25 octobre
-9 mai
-2 janvier
 
 2004
 1961
@@ -939,9 +928,11 @@ Entrée en vigueur
 1984
 1964
 1993
+2006
 2002
 1957
 1960
+2005
 1992
 2002
 1958
@@ -952,6 +943,7 @@ Entrée en vigueur
 1999
 2000
 1964
+1998
 1961
 1998
 1980
@@ -965,12 +957,10 @@ Entrée en vigueur
 1960
 1995
 1994
-1957
-1962
-1991
-1960
-1981
-1986
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 15
 
 0.520.3
@@ -984,8 +974,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+France
+Gabon
+Géorgie
+Ghana
+Grèce
+Guatemala
 Guinée
 Guinée équatoriale
+Honduras
 Hongrie
 Inde
 Indonésie
@@ -1021,16 +1018,16 @@ Oman
 Ouzbékistan
 Pakistan
 Panama
-Pays-Bas
-Pérou
-Pologne
-Portugal
-Qatar
-République dominicaine
-République tchèque
 
+7 juin
+4 décembre
+4 novembre
+25 juillet
+9 février
+2 octobre
 20 septembre
 19 novembre
+25 octobre
 17 mai
 16 juin
 10 janvier
@@ -1066,20 +1063,20 @@ République tchèque
 21 février
 27 mars
 17 juillet
-14 octobre
-21 juillet
-6 août
-4 août
-31 juillet
-5 janvier
-26 mars
 
 16
 
 Entrée en vigueur
 
+1957
+1961 A
+1992 S
+1960 A
+1981
+1985 A
 1960 A
 2003 A
+2002 A
 1956
 1958
 1967
@@ -1115,16 +1112,16 @@ Entrée en vigueur
 1996 A
 1959 A
 1962 A
-1958
-1989 A
-1956
-2000
-1973 A
-1960 A
-1993 S
 
+7 septembre
+4 mars
+21 décembre
+25 octobre
+9 mai
+2 janvier
 20 décembre
 19 février
+25 janvier
 17 août
 16 septembre
 10 avril
@@ -1160,16 +1157,16 @@ Entrée en vigueur
 21 mai
 27 juin
 17 octobre
-14 janvier
-21 octobre
-6 novembre
-4 novembre
-31 octobre
-5 avril
-1er janvier
 
+1957
+1962
+1991
+1960
+1981
+1986
 1960
 2004
+2003
 1956
 1958
 1967
@@ -1205,13 +1202,6 @@ Entrée en vigueur
 1996
 1959
 1962
-1959
-1989
-1956
-2000
-1973
-1960
-1993
 
 0.520.3
 
@@ -1224,13 +1214,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Paraguay
+Pays-Bas
+Pérou
+Pologne
+Portugal
+Qatar
+République dominicaine
+République tchèque
 Roumanie
 Russie
 Rwanda
 Saint-Marin
 Saint-Siège
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -1246,9 +1244,18 @@ Tunisie
 Turquie
 Ukraine
 Uruguay
+Venezuela
 Yémen
 Zimbabwe
 
+9 novembre
+14 octobre
+21 juillet
+6 août
+4 août
+31 juillet
+5 janvier
+26 mars
 21 mars
 4 janvier
 28 décembre
@@ -1271,11 +1278,20 @@ Zimbabwe
 15 décembre
 6 février
 24 septembre
+9 mai
 6 février
 9 juin
 
 Entrée en vigueur
 
+2004 A
+1958
+1989 A
+1956
+2000
+1973 A
+1960 A
+1993 S
 1958
 1957
 2000 A
@@ -1298,9 +1314,18 @@ Entrée en vigueur
 1965 A
 1957
 1999
+2005 A
 1970 A
 1998 A
 
+9 février
+14 janvier
+21 octobre
+6 novembre
+4 novembre
+31 octobre
+5 avril
+1er janvier
 21 juin
 4 avril
 28 mars
@@ -1323,9 +1348,18 @@ Entrée en vigueur
 15 mars
 6 mai
 24 décembre
+9 août
 6 mai
 9 septembre
 
+2005
+1959
+1989
+1956
+2000
+1973
+1960
+1993
 1958
 1957
 2001
@@ -1348,6 +1382,7 @@ Entrée en vigueur
 1966
 1957
 1999
+2005
 1970
 1998
 
