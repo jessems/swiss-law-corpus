@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Haager Protokoll vom 14. Mai 1954 über den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20041103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20041103-de-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20060920-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. März 19622
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 8. März 2005)
+(Stand am 28. November 2006)
 
 Die Hohen Vertragsparteien haben folgendes vereinbart:
 I
@@ -186,7 +186,7 @@ sowie den Vereinten Nationen übermittelt.
 
 Haager Protokoll
 
-Geltungsbereich des Protokolls am 3. November 2004
+Geltungsbereich am 20. September 20065
 Vertragsstaaten
 
 Ratifikation
@@ -197,6 +197,7 @@ Nachfolgeerklärung (N)
 Albanien
 Armenien
 Aserbaidschan
+Bangladesch
 Belarus
 Belgien
 Bosnien und Herzegowina
@@ -210,6 +211,7 @@ Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
+Estland
 Finnland
 Frankreich
 Gabun
@@ -230,15 +232,12 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kasachstan
-Kolumbien
-Kongo (Kinshasa)
-Kroatien
 
 17. August
 20. Dezember
 5. September
 20. September
+23. Juni
 7. Mai
 16. September
 12. Juli
@@ -252,6 +251,7 @@ Kroatien
 21. März
 8. Februar
 27. März
+17. Januar
 16. September
 7. Juni
 4. Dezember
@@ -272,17 +272,16 @@ Kroatien
 2. Oktober
 4. April
 12. Oktober
-14. März
-18. Juni
-18. April
-6. Juli
 
-In-Kraft-Treten
+5
+
+Inkrafttreten
 
 1955
 1960 B
 1993 N
 1993 B
+2006 B
 1957
 1960
 1993 N
@@ -296,6 +295,7 @@ In-Kraft-Treten
 2002 B
 1961
 2002
+2005 B
 1994 B
 1957
 1961 B
@@ -316,15 +316,12 @@ In-Kraft-Treten
 1957
 1962
 1961 B
-1997 N
-1998 B
-1961 B
-1992 N
 
 7. August
 20. März
 21. Dezember
 20. Dezember
+23. September
 7. August
 16. Dezember
 6. März
@@ -338,6 +335,7 @@ In-Kraft-Treten
 21. Juni
 8. Mai
 27. Juni
+17. April
 16. Dezember
 7. September
 4. März
@@ -358,15 +356,12 @@ In-Kraft-Treten
 2. Januar
 4. Juli
 12. Januar
-21. Dezember
-18. September
-18. Juli
-8. Oktober
 
 1956
 1961
 1991
 1993
+2006
 1957
 1960
 1992
@@ -380,6 +375,7 @@ In-Kraft-Treten
 2002
 1961
 2002
+2005
 1994
 1957
 1962
@@ -400,10 +396,9 @@ In-Kraft-Treten
 1958
 1962
 1962
-1991
-1998
-1961
-1991
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 5
 
@@ -417,6 +412,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kanada
+Kasachstan
+Kolumbien
+Kongo (Kinshasa)
+Kroatien
 Kuba
 Kuwait
 Lettland
@@ -442,26 +442,26 @@ Norwegen
 Österreich
 Pakistan
 Panama
+Paraguay
 Peru
 Polen
+Portugal
 Rumänien
 Russland
 San Marino
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
-Syrien
-Tadschikistan
-Thailand
-Tschechische Republik
-Tunesien
-Türkei
-Ukraine
 
+29. November
+14. März
+18. Juni
+18. April
+6. Juli
 26. November
 17. Februar
 19. Dezember
@@ -487,8 +487,10 @@ Ukraine
 25. März
 27. März
 8. März
+9. November
 21. Juli
 6. August
+18. Februar
 21. März
 4. Januar
 9. Februar
@@ -499,18 +501,16 @@ Ukraine
 31. März
 5. November
 26. Juni
-6. März
-28. August
-2. Mai
-26. März
-28. Januar
-15. Dezember
-6. Februar
 
 6
 
-In-Kraft-Treten
+Inkrafttreten
 
+2005 B
+1997 N
+1998 B
+1961 B
+1992 N
 1957
 1970 B
 2003 B
@@ -536,8 +536,10 @@ In-Kraft-Treten
 1964
 1959 B
 2001 B
+2004 B
 1989 B
 1956
+2005 B
 1958 B
 1957
 1956
@@ -548,14 +550,12 @@ In-Kraft-Treten
 1993 N
 1992 N
 1992
-1958
-1992 N
-1958 B
-1993 N
-1981 B
-1965 B
-1957
 
+28. Februar
+21. Dezember
+18. September
+18. Juli
+8. Oktober
 26. Februar
 17. Mai
 19. März
@@ -581,8 +581,10 @@ In-Kraft-Treten
 25. Juni
 27. Juni
 8. Juni
+9. Februar
 21. Oktober
 6. November
+18. Mai
 21. Juni
 4. April
 7. August
@@ -593,14 +595,12 @@ In-Kraft-Treten
 1. Januar
 25. Juni
 26. September
-6. Juni
-21. Dezember
-2. August
-1. Januar
-28. April
-15. März
-6. Mai
 
+2006
+1991
+1998
+1961
+1991
 1958
 1970
 2004
@@ -626,8 +626,10 @@ In-Kraft-Treten
 1964
 1959
 2001
+2005
 1989
 1956
+2005
 1958
 1957
 1956
@@ -638,13 +640,6 @@ In-Kraft-Treten
 1993
 1991
 1992
-1958
-1991
-1958
-1993
-1981
-1966
-1957
 
 0.520.32
 
@@ -656,24 +651,59 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Syrien
+Tadschikistan
+Thailand
+Tschechische Republik
+Tunesien
+Türkei
+Ukraine
 Ungarn
 Uruguay
 Zypern
 
+6. März
+28. August
+2. Mai
+26. März
+28. Januar
+15. Dezember
+6. Februar
 16. August
 24. September
 9. September
 
-In-Kraft-Treten
+Inkrafttreten
 
+1958
+1992 N
+1958 B
+1993 N
+1981 B
+1965 B
+1957
 1956 B
 1999
 1964 B
 
+6. Juni
+21. Dezember
+2. August
+1. Januar
+28. April
+15. März
+6. Mai
 16. November
 24. Dezember
 9. Dezember
 
+1958
+1991
+1958
+1993
+1981
+1966
+1957
 1956
 1999
 1964

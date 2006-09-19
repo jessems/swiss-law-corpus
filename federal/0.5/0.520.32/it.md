@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocollo dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20041103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20041103-it-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20060920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 marzo 19622
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrato in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 8 marzo 2005)
+(Stato 28 novembre 2006)
 
 Le Alte Parti contraenti hanno convenuto quanto segue:
 I
@@ -190,7 +190,7 @@ RS 0.120
 
 Protocollo dell’Aia
 
-Campo d'applicazione del protocollo il 3 novembre 2004
+Campo d’applicazione il 20 settembre 20066
 Stati partecipanti
 
 Ratifica
@@ -202,6 +202,7 @@ Albania
 Armenia
 Austria
 Azerbaigian
+Bangladesh
 Belarus
 Belgio
 Bosnia e Erzegovina
@@ -210,6 +211,7 @@ Bulgaria
 Burkina Faso
 Cambogia
 Camerun
+Canada
 Cina
 Cipro
 Colombia
@@ -221,6 +223,7 @@ Danimarca
 Ecuador
 Egitto
 El Salvador
+Estonia
 Finlandia
 Francia
 Gabon
@@ -232,18 +235,12 @@ Grecia
 Guatemala
 Guinea
 Honduras
-India
-Indonesia
-Iran
-Iraq
-Israele
-Italia
-Kazakstan
 
 20 dicembre
 5 settembre
 25 marzo
 20 settembre
+23 giugno
 7 maggio
 16 settembre
 12 luglio
@@ -252,6 +249,7 @@ Kazakstan
 4 febbraio
 4 aprile
 12 ottobre
+29 novembre
 5 gennaio
 9 settembre
 18 giugno
@@ -263,6 +261,7 @@ Kazakstan
 8 febbraio
 17 agosto
 27 marzo
+17 gennaio
 16 settembre
 7 giugno
 4 dicembre
@@ -274,13 +273,8 @@ Kazakstan
 19 maggio
 11 dicembre
 25 ottobre
-16 giugno
-26 luglio
-22 giugno
-21 dicembre
-1° aprile
-9 maggio
-14 marzo
+
+6
 
 Entrata in vigore
 
@@ -288,6 +282,7 @@ Entrata in vigore
 1993 S
 1964
 1993 A
+2006 A
 1957
 1960
 1993 S
@@ -296,6 +291,7 @@ Entrata in vigore
 1987 A
 1962
 1961 A
+2005 A
 2000 A
 1964 A
 1998 A
@@ -307,6 +303,7 @@ Entrata in vigore
 1961
 1955
 2002
+2005 A
 1994 A
 1957
 1961 A
@@ -318,18 +315,12 @@ Entrata in vigore
 1994 A
 1961 A
 2002 A
-1958
-1967
-1959
-1967
-1958 A
-1958
-1997 S
 
 20 marzo
 21 dicembre
 25 giugno
 20 dicembre
+23 settembre
 7 agosto
 16 dicembre
 6 marzo
@@ -338,6 +329,7 @@ Entrata in vigore
 4 maggio
 4 luglio
 12 gennaio
+28 febbraio
 5 aprile
 9 dicembre
 18 settembre
@@ -349,6 +341,7 @@ Entrata in vigore
 8 maggio
 7 agosto
 27 giugno
+17 aprile
 16 dicembre
 7 settembre
 4 marzo
@@ -360,18 +353,12 @@ Entrata in vigore
 19 agosto
 11 marzo
 25 gennaio
-16 settembre
-26 ottobre
-22 settembre
-21 marzo
-1° luglio
-9 agosto
-21 dicembre
 
 1961
 1991
 1964
 1993
+2006
 1957
 1960
 1992
@@ -380,6 +367,7 @@ Entrata in vigore
 1987
 1962
 1962
+2006
 2000
 1964
 1998
@@ -391,6 +379,7 @@ Entrata in vigore
 1961
 1956
 2002
+2005
 1994
 1957
 1962
@@ -402,13 +391,12 @@ Entrata in vigore
 1994
 1962
 2003
-1958
-1967
-1959
-1968
-1958
-1958
-1991
+
+Completa quelli in RU 1962 1074, 1971 1822, 1979 962, 1982 1319, 1985 1614,
+1987 1038, 1989 348 e 2005 1217.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.520.32
@@ -422,6 +410,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India
+Indonesia
+Iran
+Iraq
+Israele
+Italia
+Kazakstan
 Kuwait
 Lettonia
 Libano
@@ -445,8 +440,10 @@ Norvegia
 Paesi Bassi
 Pakistan
 Panama
+Paraguay
 Perù
 Polonia
+Portogallo
 Repubblica Ceca
 Repubblica Dominicana
 Romania
@@ -457,16 +454,14 @@ Senegal
 Serbia e Montenegro
 Siria
 Slovacchia
-Slovenia
-Spagna
-Svezia
-Svizzera
-Tagikistan
-Thailandia
-Tunisia
-Turchia
-Ucraina
 
+16 giugno
+26 luglio
+22 giugno
+21 dicembre
+1° aprile
+9 maggio
+14 marzo
 17 febbraio
 19 dicembre
 1° giugno
@@ -490,8 +485,10 @@ Ucraina
 14 ottobre
 27 marzo
 8 marzo
+9 novembre
 21 luglio
 6 agosto
+18 febbraio
 26 marzo
 21 marzo
 21 marzo
@@ -502,20 +499,18 @@ Ucraina
 11 settembre
 6 marzo
 31 marzo
-5 novembre
-26 giugno
-22 gennaio
-15 maggio
-28 agosto
-2 maggio
-28 gennaio
-15 dicembre
-6 febbraio
 
 6
 
 Entrata in vigore
 
+1958
+1967
+1959
+1967
+1958 A
+1958
+1997 S
 1970 A
 2003 A
 1960
@@ -539,8 +534,10 @@ Entrata in vigore
 1958
 1959 A
 2001 A
+2004 A
 1989 A
 1956
+2005 A
 1993 S
 2002 A
 1958 A
@@ -551,16 +548,14 @@ Entrata in vigore
 2001 S
 1958
 1993 S
-1992 S
-1992
-1985 A
-1962 A
-1992 S
-1958 A
-1981 A
-1965 A
-1957
 
+16 settembre
+26 ottobre
+22 settembre
+21 marzo
+1° luglio
+9 agosto
+21 dicembre
 17 maggio
 19 marzo
 1° settembre
@@ -584,8 +579,10 @@ Entrata in vigore
 14 gennaio
 27 giugno
 8 giugno
+9 febbraio
 21 ottobre
 6 novembre
+18 maggio
 1° gennaio
 21 giugno
 21 giugno
@@ -596,16 +593,14 @@ Entrata in vigore
 27 aprile
 6 giugno
 1° gennaio
-25 giugno
-26 settembre
-22 aprile
-15 agosto
-21 dicembre
-2 agosto
-28 aprile
-15 marzo
-6 maggio
 
+1958
+1967
+1959
+1968
+1958
+1958
+1991
 1970
 2004
 1960
@@ -629,8 +624,10 @@ Entrata in vigore
 1959
 1959
 2001
+2005
 1989
 1956
+2005
 1993
 2002
 1958
@@ -641,15 +638,6 @@ Entrata in vigore
 1992
 1958
 1993
-1991
-1992
-1985
-1962
-1991
-1958
-1981
-1966
-1957
 
 0.520.32
 
@@ -662,24 +650,69 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Slovenia
+Spagna
+Svezia
+Svizzera
+Tagikistan
+Thailandia
+Tunisia
+Turchia
+Ucraina
 Ungheria
 Uruguay
 Yemen
 
+5 novembre
+26 giugno
+22 gennaio
+15 maggio
+28 agosto
+2 maggio
+28 gennaio
+15 dicembre
+6 febbraio
 16 agosto
 24 settembre
 6 febbraio
 
 Entrata in vigore
 
+1992 S
+1992
+1985 A
+1962 A
+1992 S
+1958 A
+1981 A
+1965 A
+1957
 1956 A
 1999
 1970 A
 
+25 giugno
+26 settembre
+22 aprile
+15 agosto
+21 dicembre
+2 agosto
+28 aprile
+15 marzo
+6 maggio
 16 novembre
 24 dicembre
 6 maggio
 
+1991
+1992
+1985
+1962
+1991
+1958
+1981
+1966
+1957
 1956
 1999
 1970
