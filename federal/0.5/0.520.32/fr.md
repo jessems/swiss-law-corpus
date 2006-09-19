@@ -4,8 +4,8 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocole de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20041103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20041103-fr-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20060920-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 mars 19621
 Instrument d’adhésion déposé par la Suisse le 15 mai 1962
 Entré en vigueur pour la Suisse le 15 août 1962
 
-(Etat le 8 mars 2005)
+(Etat le 28 novembre 2006)
 
 Les Hautes Parties contractantes sont convenues de ce qui suit:
 I
@@ -187,7 +187,7 @@ aux paragraphes 6 et 8, ainsi qu’à l’Organisation des Nations Unies.
 
 Protocole de la Haye
 
-Champ d’application du protocole le 3 novembre 2004
+Champ d’application le 20 septembre 20064
 Etats parties
 
 Ratification
@@ -200,6 +200,7 @@ Allemagne
 Arménie
 Autriche
 Azerbaïdjan
+Bangladesh
 Bélarus
 Belgique
 Bosnie et Herzégovine
@@ -208,6 +209,7 @@ Bulgarie
 Burkina Faso
 Cambodge
 Cameroun
+Canada
 Chine
 Chypre
 Colombie
@@ -220,6 +222,7 @@ Egypte
 El Salvador
 Equateur
 Espagne
+Estonie
 Finlande
 France
 Gabon
@@ -230,18 +233,13 @@ Guatemala
 Guinée
 Honduras
 Hongrie
-Inde
-Indonésie
-Iran
-Iraq
-Israël
-Italie
 
 20 décembre
 11 août
 5 septembre
 25 mars
 20 septembre
+23 juin
 7 mai
 16 septembre
 12 juillet
@@ -250,6 +248,7 @@ Italie
 4 février
 4 avril
 12 octobre
+29 novembre
 5 janvier
 9 septembre
 18 juin
@@ -262,6 +261,7 @@ Italie
 27 mars
 8 février
 26 juin
+17 janvier
 16 septembre
 7 juin
 4 décembre
@@ -272,12 +272,8 @@ Italie
 11 décembre
 25 octobre
 16 août
-16 juin
-26 juillet
-22 juin
-21 décembre
-1er avril
-9 mai
+
+4
 
 Entrée en vigueur
 
@@ -286,6 +282,7 @@ Entrée en vigueur
 1993 S
 1964
 1993 A
+2006 A
 1957
 1960
 1993 S
@@ -294,6 +291,7 @@ Entrée en vigueur
 1987 A
 1962
 1961 A
+2005 A
 2000 A
 1964 A
 1998 A
@@ -306,6 +304,7 @@ Entrée en vigueur
 2002
 1961
 1992
+2005 A
 1994 A
 1957
 1961 A
@@ -316,18 +315,13 @@ Entrée en vigueur
 1961 A
 2002 A
 1956 A
-1958
-1967
-1959
-1967
-1958 A
-1958
 
 20 mars
 11 novembre
 21 décembre
 25 juin
 20 décembre
+23 septembre
 7 août
 16 décembre
 6 mars
@@ -336,6 +330,7 @@ Entrée en vigueur
 4 mai
 4 juillet
 12 janvier
+28 février
 5 avril
 9 décembre
 18 septembre
@@ -348,6 +343,7 @@ Entrée en vigueur
 27 juin
 8 mai
 26 septembre
+17 avril
 16 décembre
 7 septembre
 4 mars
@@ -358,18 +354,13 @@ Entrée en vigueur
 11 mars
 25 janvier
 16 novembre
-16 septembre
-26 octobre
-22 septembre
-21 mars
-1er juillet
-9 août
 
 1961
 1967
 1991
 1964
 1993
+2006
 1957
 1960
 1992
@@ -378,6 +369,7 @@ Entrée en vigueur
 1987
 1962
 1962
+2006
 2000
 1964
 1998
@@ -390,6 +382,7 @@ Entrée en vigueur
 2002
 1961
 1992
+2005
 1994
 1957
 1962
@@ -400,12 +393,10 @@ Entrée en vigueur
 1962
 2003
 1956
-1958
-1967
-1959
-1968
-1958
-1958
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
+
 5
 
 0.520.32
@@ -419,6 +410,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Inde
+Indonésie
+Iran
+Iraq
+Israël
+Italie
 Jordanie
 Kazakhstan
 Koweït
@@ -443,9 +440,11 @@ Nigéria
 Norvège
 Pakistan
 Panama
+Paraguay
 Pays-Bas
 Pérou
 Pologne
+Portugal
 République dominicaine
 République tchèque
 Roumanie
@@ -453,17 +452,15 @@ Russie
 Saint-Marin
 Saint-Siège
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Slovaquie
-Slovénie
-Suède
-Suisse
-Syrie
-Tadjikistan
-Thaïlande
-Tunisie
-Turquie
 
+16 juin
+26 juillet
+22 juin
+21 décembre
+1er avril
+9 mai
 2 octobre
 14 mars
 17 février
@@ -488,9 +485,11 @@ Turquie
 19 septembre
 27 mars
 8 mars
+9 novembre
 14 octobre
 21 juillet
 6 août
+18 février
 21 mars
 26 mars
 21 mars
@@ -500,19 +499,17 @@ Turquie
 17 juin
 11 septembre
 31 mars
-5 novembre
-22 janvier
-15 mai
-6 mars
-28 août
-2 mai
-28 janvier
-15 décembre
 
 6
 
 Entrée en vigueur
 
+1958
+1967
+1959
+1967
+1958 A
+1958
 1957
 1997 S
 1970 A
@@ -537,9 +534,11 @@ Entrée en vigueur
 1961
 1959 A
 2001 A
+2004 A
 1958
 1989 A
 1956
+2005 A
 2002 A
 1993 S
 1958 A
@@ -549,15 +548,13 @@ Entrée en vigueur
 1987 A
 2001 S
 1993 S
-1992 S
-1985 A
-1962 A
-1958
-1992 S
-1958 A
-1981 A
-1965 A
 
+16 septembre
+26 octobre
+22 septembre
+21 mars
+1er juillet
+9 août
 2 janvier
 21 décembre
 17 mai
@@ -582,9 +579,11 @@ Entrée en vigueur
 19 décembre
 27 juin
 8 juin
+9 février
 14 janvier
 21 octobre
 6 novembre
+18 mai
 21 juin
 1er janvier
 21 juin
@@ -594,15 +593,13 @@ Entrée en vigueur
 17 septembre
 27 avril
 1er janvier
-25 juin
-22 avril
-15 août
-6 juin
-21 décembre
-2 août
-28 avril
-15 mars
 
+1958
+1967
+1959
+1968
+1958
+1958
 1958
 1991
 1970
@@ -627,9 +624,11 @@ Entrée en vigueur
 1961
 1959
 2001
+2005
 1959
 1989
 1956
+2005
 2002
 1993
 1958
@@ -639,14 +638,6 @@ Entrée en vigueur
 1987
 1992
 1993
-1991
-1985
-1962
-1958
-1991
-1958
-1981
-1966
 
 0.520.32
 
@@ -659,24 +650,64 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Suède
+Suisse
+Syrie
+Tadjikistan
+Thaïlande
+Tunisie
+Turquie
 Ukraine
 Uruguay
 Yémen
 
+5 novembre
+22 janvier
+15 mai
+6 mars
+28 août
+2 mai
+28 janvier
+15 décembre
 6 février
 24 septembre
 6 février
 
 Entrée en vigueur
 
+1992 S
+1985 A
+1962 A
+1958
+1992 S
+1958 A
+1981 A
+1965 A
 1957
 1999
 1970 A
 
+25 juin
+22 avril
+15 août
+6 juin
+21 décembre
+2 août
+28 avril
+15 mars
 6 mai
 24 décembre
 6 mai
 
+1991
+1985
+1962
+1958
+1991
+1958
+1981
+1966
 1957
 1999
 1970
