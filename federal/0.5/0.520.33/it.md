@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-it-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 25 ottobre 2005)
+(Stato 20 febbraio 2007)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
@@ -1038,25 +1038,30 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d'applicazione il 6 settembre 2005
+Campo d'applicazione il 20 settembre 20065
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Argentina
+Armenia
 Austria*
 Azerbaigian*
 Belarus
+Brasile
 Bulgaria
+Canada
 Cipro
 Costa Rica
+Croazia
 Ecuador
 Egitto
 El Salvador
 Estonia
 Finlandia
 Gabon
+Grecia
 Guatemala
 Guinea equatoriale
 Honduras
@@ -1067,29 +1072,36 @@ Lussemburgo
 Macedonia
 Messico
 Nicaragua
+Nigeria
 Panama
 Paraguay
 Perù
 Qatar
-Serbia e Montenegro
+Romania
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svizzera
 
 7 gennaio
+18 maggio
 1° marzo
 17 aprile
 13 dicembre
+23 settembre
 14 giugno
+29 novembre
 16 maggio
 9 dicembre
+8 febbraio
 2 agosto
 3 agosto
 27 marzo
 17 gennaio
 27 agosto
 29 agosto
+20 aprile
 4 febbraio
 19 novembre
 26 gennaio
@@ -1100,35 +1112,42 @@ Svizzera
 19 aprile
 7 ottobre
 1° giugno
+21 ottobre
 8 marzo
 9 novembre
 24 maggio
 4 settembre
+7 agosto
 2 settembre
 11 febbraio
 13 aprile
 6 luglio
 9 luglio
 
-*
+5
 
 18
 
 Entrata in vigore
 
 2002 A
+2006
 2002
 2001 A
 2000
+2005 A
 2000
+2005 A
 2001
 2003 A
+2006
 2004
 2005
 2002 A
 2005
 2004
 2003 A
+2005
 2005 A
 2003 A
 2003 A
@@ -1139,10 +1158,12 @@ Entrata in vigore
 2002
 2003 A
 2001 A
+2005
 2001 A
 2004 A
 2005
 2000
+2006
 1999 A
 2004
 2004 A
@@ -1150,18 +1171,23 @@ Entrata in vigore
 2004
 
 9 marzo
+18 agosto
 9 marzo
 9 marzo
 9 marzo
+23 dicembre
+9 marzo
+28 febbraio
 9 marzo
 9 marzo
-9 marzo
+8 maggio
 2 novembre
 3 novembre
 9 marzo
 17 aprile
 27 novembre
 9 marzo
+20 luglio
 4 maggio
 9 marzo
 9 marzo
@@ -1172,10 +1198,12 @@ Entrata in vigore
 9 marzo
 9 marzo
 9 marzo
+21 gennaio
 9 marzo
 9 febbraio
 24 agosto
 9 marzo
+7 novembre
 9 marzo
 11 maggio
 13 luglio
@@ -1183,12 +1211,16 @@ Entrata in vigore
 9 ottobre
 
 2004
+2006
 2004
 2004
 2004
+2005
+2004
+2006
 2004
 2004
-2004
+2006
 2004
 2005
 2004
@@ -1196,27 +1228,69 @@ Entrata in vigore
 2004
 2004
 2005
-2004
-2004
 2005
 2004
 2004
 2005
 2004
 2004
+2005
 2004
+2004
+2004
+2006
 2004
 2005
 2005
 2004
+2006
 2004
 2004
 2004
 2004
 2004
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+
+0.520.33
+
+Secondo Prot. alla Conv. dell’Aia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Tagikistan
+Ungheria
+
+21 febbraio
+26 ottobre
+
+*
+
+Entrata in vigore
+
+2006 A
+2005
+
+21 maggio
+26 gennaio
+
+2006
+2006
+
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura (UNESCO): http://portal.unesco.org od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+19
+
+0.520.33
+
+20
+
+Protezione dei beni culturali

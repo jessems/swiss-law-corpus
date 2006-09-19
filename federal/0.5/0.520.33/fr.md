@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-fr-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 25 octobre 2005)
+(Etat le 20 février 2007)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -1047,25 +1047,23 @@ et dont des copies certifiées conformes seront remises à toutes les Hautes Par
 contractantes.
 (Suivent les signatures)
 
-18
-
-0.520.33
-
-Deuxième Prot. de la Conv. de la Haye
-
-Champ d’application le 6 septembre 2005
+Champ d'application le 20 septembre 20065
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Argentine
+Arménie
 Autriche*
 Azerbaïdjan*
 Bélarus
+Brésil
 Bulgarie
+Canada
 Chypre
 Costa Rica
+Croatie
 Egypte
 El Salvador
 Equateur
@@ -1073,32 +1071,27 @@ Espagne
 Estonie
 Finlande
 Gabon
+Grèce
 Guatemala
 Guinée équatoriale
 Honduras
+Hongrie
 Iran*
 Libye
 Lituanie
 Luxembourg
-Macédoine
-Mexique
-Nicaragua
-Panama
-Paraguay
-Pérou
-Qatar
-Serbie-et-Monténégro
-Slovaquie
-Slovénie
-Suisse
 
 7 janvier
+18 mai
 1er mars
 17 avril
 13 décembre
+23 septembre
 14 juin
+29 novembre
 16 mai
 9 décembre
+8 février
 3 août
 27 mars
 2 août
@@ -1106,36 +1099,33 @@ Suisse
 17 janvier
 27 août
 29 août
+20 avril
 4 février
 19 novembre
 26 janvier
+26 octobre
 24 mai
 20 juillet
 13 mars
 30 juin
-19 avril
-7 octobre
-1er juin
-8 mars
-9 novembre
-24 mai
-4 septembre
-2 septembre
-11 février
-13 avril
-9 juillet
 
-*
+5
+
+18
 
 Entrée en vigueur
 
 2002 A
+2006
 2002
 2001 A
 2000
+2005 A
 2000
+2005 A
 2001
 2003 A
+2006
 2005
 2002 A
 2004
@@ -1143,32 +1133,27 @@ Entrée en vigueur
 2005
 2004
 2003 A
+2005
 2005 A
 2003 A
 2003 A
+2005
 2005 A
 2001 A
 2002 A
 2005
-2002
-2003 A
-2001 A
-2001 A
-2004 A
-2005
-2000
-1999 A
-2004
-2004 A
-2004
 
 9 mars
+18 août
 9 mars
 9 mars
 9 mars
+23 décembre
+9 mars
+28 février
 9 mars
 9 mars
-9 mars
+8 mai
 3 novembre
 9 mars
 2 novembre
@@ -1176,63 +1161,141 @@ Entrée en vigueur
 17 avril
 27 novembre
 9 mars
+20 juillet
 4 mai
 9 mars
 9 mars
+26 janvier
 24 août
 9 mars
 9 mars
 30 septembre
+
+2004
+2006
+2004
+2004
+2004
+2005
+2004
+2006
+2004
+2004
+2006
+2005
+2004
+2004
+2004
+2005
+2004
+2004
+2005
+2005
+2004
+2004
+2006
+2005
+2004
+2004
+2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html.)
+
+0.520.33
+
+Deuxième Prot. de la Conv. de la Haye
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Macédoine
+Mexique
+Nicaragua
+Nigéria
+Panama
+Paraguay
+Pérou
+Qatar
+Roumanie
+Serbie
+Slovaquie
+Slovénie
+Suisse
+Tadjikistan
+
+19 avril
+7 octobre
+1er juin
+21 octobre
+8 mars
+9 novembre
+24 mai
+4 septembre
+7 août
+2 septembre
+11 février
+13 avril
+9 juillet
+21 février
+
+*
+
+Entrée en vigueur
+
+2002
+2003 A
+2001 A
+2005
+2001 A
+2004 A
+2005
+2000
+2006
+1999 A
+2004
+2004 A
+2004
+2006 A
+
 9 mars
 9 mars
 9 mars
+21 janvier
 9 mars
 9 février
 24 août
 9 mars
+7 novembre
 9 mars
 11 mai
 13 juillet
 9 octobre
+21 mai
 
 2004
 2004
 2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2005
-2004
-2004
-2004
+2006
 2004
 2005
 2005
 2004
+2006
 2004
 2004
 2004
 2004
+2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org ou
-obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org
+ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 19
 
