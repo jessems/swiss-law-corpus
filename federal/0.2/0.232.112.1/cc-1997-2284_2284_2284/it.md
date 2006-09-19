@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE)"
 lang: "it"
-version: "2003-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20031118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20031118-it-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20060920-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19961
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 2 marzo 2004)
+(Stato 14 novembre 2006)
 
 Elenco degli articoli
 Articolo 1:
@@ -156,8 +156,7 @@ marchi olfattivi.
 2) [Tipi di marchi]
 a)
 
-Il presente trattato è applicabile ai marchi relativi a prodotti (marchi di
-prodotti), o relativi a servizi (marchi di servizi), o sia a prodotti che a servizi.
+Il presente trattato è applicabile ai marchi relativi a prodotti (marchi di prodotti), o relativi a servizi (marchi di servizi), o sia a prodotti che a servizi.
 
 b)
 
@@ -175,7 +174,9 @@ una parte delle indicazioni o degli elementi seguenti:
 i) una richiesta di registrazione;
 ii) il nome e l’indirizzo del depositante;
 iii) il nome di uno Stato di cui il depositante è cittadino, se è cittadino di
-uno Stato, il nome dello Stato in cui il depositante è residente, se del caso, e il nome di uno Stato in cui il depositante ha, se del caso, uno stabilimento industriale o commerciale effettivo e serio;
+uno Stato, il nome dello Stato in cui il depositante è residente, se del
+caso, e il nome di uno Stato in cui il depositante ha, se del caso, uno
+stabilimento industriale o commerciale effettivo e serio;
 iv) se il depositante è una persona giuridica, la forma giuridica di tale persona giuridica e lo Stato e, se del caso, la divisione territoriale di questo
 Stato, la cui legislazione è servita di base alla costituzione di tale persona giuridica;
 v) se il depositante ha designato un rappresentante, il nome e l’indirizzo
@@ -435,8 +436,7 @@ Ogni domanda relativa a più prodotti o servizi (qui di seguito denominata
 «domanda iniziale») può,
 i) almeno fino alla decisione dell’ufficio circa la registrazione del marchio,
 ii) durante ogni procedura d’opposizione alla decisione dell’ufficio di registrare il marchio,
-iii) durante ogni procedura di ricorso contro la decisione relativa alla
-registrazione del marchio,
+iii) durante ogni procedura di ricorso contro la decisione relativa alla registrazione del marchio,
 essere divisa, dal depositante o dietro sua richiesta, in più domande (qui di
 seguito denominate «domande divisionali»), ripartendo i prodotti o i servizi
 della domanda iniziale tra le domande divisionali. Le domande divisionali
@@ -606,7 +606,8 @@ Cambiamento di titolare
 1) [Cambiamento di titolare della registrazione]
 a)
 
-In caso di cambiamento della persona del titolare, ogni Parte contraente accetta che la richiesta d’iscrizione del cambiamento da parte dell’ufficio nel
+In caso di cambiamento della persona del titolare, ogni Parte contraente
+accetta che la richiesta d’iscrizione del cambiamento da parte dell’ufficio nel
 suo registro dei marchi sia presentata in una comunicazione firmata dal titolare o dal suo rappresentante, o dalla persona che è diventata proprietaria
 (qui di seguito denominata «nuovo proprietario») o dal suo rappresentante,
 comunicazione nella quale sia indicato il numero della registrazione in questione e il cambiamento da iscrivere. Per quanto riguarda le condizioni relative alla presentazione della richiesta, nessuna Parte contraente rifiuta la
@@ -1167,8 +1168,8 @@ c)
 
 Se una dichiarazione fatta in virtù dei paragrafi 1) a 6), non è stata ritirata in
 virtù del paragrafo 7)c), o non ha perso la sua validità in virtù del comma a)
-o b), prima del 28 ottobre 2004, tale dichiarazione perde la sua validità il 28
-ottobre 2004.
+o b), prima del 28 ottobre 2004, tale dichiarazione perde la sua validità il
+28 ottobre 2004.
 
 9) [Condizioni e modalità per diventare Parte del trattato] Fino al 31 dicembre 1999,
 ogni Stato che alla data dell’adozione del presente trattato, è membro dell’Unione
@@ -1220,6 +1221,12 @@ Depositario
 Il Direttore generale è il depositario del presente trattato.
 (Seguono le firme)
 
+22
+
+Diritto dei marchi – Tratt.
+
+0.232.112.1
+
 Regolamento d’esecuzione
 Indice delle regole
 Regola 1: Espressioni abbreviate
@@ -1259,16 +1266,10 @@ Espressioni abbreviate
 1) [«Trattato»; articolo]
 a)
 
-22
-
 Nel presente regolamento d’esecuzione s’intende per «trattato» il Trattato sul
 diritto dei marchi.
 
-Diritto dei marchi – Tratt.
-
 b)
-
-0.232.112.1
 
 Nel presente regolamento d’esecuzione la parola «articolo» rinvia all’articolo indicato del trattato.
 
@@ -1283,13 +1284,21 @@ a)
 
 Se dev’essere indicato il nome di una persona, ogni Parte contraente può
 richiedere,
-i) nel caso di una persona fisica, che il nome da indicare sia il cognome o
+
+23
+
+0.232.112.1
+i)
+
+ii)
+b)
+
+Proprietà industriale
+
+nel caso di una persona fisica, che il nome da indicare sia il cognome o
 il nome principale e il nome o i nomi personali o i nomi secondari di
 tale persona, o che il nome da indicare sia, se questa persona lo preferisce, il nome o i nomi da essa usati abitualmente;
-ii) nel caso di una persona giuridica, che il nome da indicare sia la
-denominazione ufficiale completa di questa persona.
-
-b)
+nel caso di una persona giuridica, che il nome da indicare sia la denominazione ufficiale completa di questa persona.
 
 Se dev’essere indicato il nome di un rappresentante e se questo rappresentante è uno studio di avvocati o di consulenti in proprietà industriale, ogni Parte
 contraente accetta che sia indicato il nome che questo studio usa abitualmente.
@@ -1330,14 +1339,10 @@ Precisazioni relative alla domanda
 dichiarazione, nella quale è espresso il desiderio del depositante di registrare e
 pubblicare il marchio nei caratteri standard usati dall’ufficio della Parte contraente,
 l’ufficio registra e pubblica il marchio usando tali caratteri standard.
-23
-
-0.232.112.1
-
-Proprietà industriale
-
 2) [Numero di riproduzioni]
 a)
+
+24
 
 Se la domanda non contiene alcuna dichiarazione che indica che il depositante desidera rivendicare il colore quale elemento distintivo del marchio, la
 Parte contraente non può richiedere più
@@ -1345,10 +1350,17 @@ i) di cinque riproduzioni del marchio in bianco e nero, se secondo la legislazio
 contiene una dichiarazione che esprime il desiderio del depositante di
 registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio
 di tale Parte contraente;
-ii) di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
-tale Parte contraente.
+
+Diritto dei marchi – Tratt.
+
+ii)
 
 b)
+
+0.232.112.1
+
+di una riproduzione del marchio in bianco e nero, se la domanda contiene una dichiarazione che esprime il desiderio del depositante di registrare e pubblicare il marchio nei caratteri standard usati dall’ufficio di
+tale Parte contraente.
 
 Se la domanda contiene una dichiarazione che esprime il desiderio del depositante di rivendicare il colore quale elemento distintivo del marchio, una
 Parte contraente non può esigere più di cinque riproduzioni del marchio in
@@ -1390,13 +1402,6 @@ cifre nei caratteri e nelle cifre usati dall’ufficio.
 5) [Traduzione del marchio] Ai fini dell’articolo 3.1)a)xiv), se il marchio è composto, totalmente o in parte, da una o più parole in una lingua diversa da quella o da
 quelle accettate dall’ufficio, può essere richiesta una traduzione di questa o queste
 parole nella lingua o in una delle lingue accettate dall’ufficio.
-
-24
-
-Diritto dei marchi – Tratt.
-
-0.232.112.1
-
 6) [Termine per la presentazione di una prova relativa all’uso effettivo del marchio]
 Il termine di cui all’articolo 3.6) non può essere inferiore a sei mesi a decorrere dalla
 data di accettazione della domanda da parte dell’ufficio della Parte contraente presso
@@ -1404,7 +1409,13 @@ il quale essa è stata depositata. Il depositante o il titolare ha diritto a una
 questo termine, su riserva delle condizioni previste dalla legislazione di tale Parte
 contraente per periodi di almeno sei mesi ciascuno, fermo restando che la durata
 totale della proroga deve essere di almeno due anni e mezzo.
+
+25
+
+0.232.112.1
 Regola 4
+
+Proprietà industriale
 
 Precisazioni relative alla nomina di un rappresentante
 
@@ -1443,13 +1454,6 @@ se la Parte contraente è un’organizzazione intergovernativa menzionata
 all’articolo 19.1)ii);
 
 iii) un servizio postale ufficiale;
-
-25
-
-0.232.112.1
-
-Proprietà industriale
-
 iv) un servizio di recapito della posta indicato dalla Parte contraente diverso del
 servizio postale ufficiale;
 4) [Uso del telefax] Se una Parte contraente permette il deposito di una domanda
@@ -1457,7 +1461,14 @@ per telefax e la domanda è depositata per telefax, la data di ricevimento della
 può richiedere che l’originale di questa domanda pervenga all’ufficio entro un
 termine che non può essere inferiore a un mese, a decorrere dal giorno in cui tale
 ufficio ha ricevuto la comunicazione per telefax.
+
+26
+
+Diritto dei marchi – Tratt.
+
 Regola 6
+
+0.232.112.1
 
 Precisazioni relative alla firma
 
@@ -1494,13 +1505,6 @@ una copia della domanda, o
 iii) una riproduzione del marchio con l’indicazione della data in cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricevuto la
 domanda, e con un numero d’identificazione attribuito alla domanda dal
 depositante o dal suo rappresentante.
-
-26
-
-Diritto dei marchi – Tratt.
-
-0.232.112.1
-
 2) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere l’adempimento di condizioni differenti da quelle menzionate al paragrafo 1) per l’identificazione di una domanda, nel caso che questa non abbia ancora un numero o che il suo
 numero non sia ancora conosciuto dal depositante o dal suo rappresentante.
 Regola 8
@@ -1569,6 +1573,7 @@ Stabilimento (Stato):8
 5
 6
 7
+8
 
 28
 
@@ -1580,6 +1585,7 @@ I nomi da indicare alle lettere a) e b), sono sia i nomi completi del depositant
 usati abitualmente da quest’ultimo.
 I nomi da indicare alle lettere a) e b), sono sia i nomi completi del depositante che i nomi
 usati abitualmente da quest’ultimo.
+Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
 
 0.232.112.1
 
@@ -1647,7 +1653,6 @@ La procura non è necessaria.
 
 4.
 
-8
 9
 
 10
@@ -1655,7 +1660,6 @@ La procura non è necessaria.
 
 Domicilio eletto11
 
-Per «Stabilimento» s’intende uno stabilimento industriale o commerciale effettivo e serio.
 Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
 nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
 sottolineato su tale foglio.
@@ -2299,6 +2303,7 @@ Spazio riservato all’ufficio
 
 Numero di riferimento del titolare o del depositante:31___________________
 Numero di riferimento del rappresentante:32 ___________________________
+
 1.
 
 Richiesta d’iscrizione
@@ -2731,7 +2736,6 @@ Numero delle registrazioni:
 Numero delle domande:43
 
 2.3
-
 3.
 
 Barrare questa casella se lo spazio previsto al punto 2.1 o 2.2 non è
@@ -3041,11 +3045,18 @@ b) il nome(i) o il nome(i) secondario(i):52
 Se il cessionario è una persona giuridica, la denominazione ufficiale
 completa:
 
-5.3
-
-Indirizzo (compresi il codice d’avviamento postale e il Paese):
-
 49
+
+I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande alle quali si
+riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
+il presente documento.
+I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande alle quali si
+riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
+il presente documento.
+I nomi da indicare alle lettere a) e b) sono i nomi completi del cessionario o i nomi usati
+d’abitudine da quest’ultimo.
+I nomi da indicare alle lettere a) e b) sono i nomi completi del cessionario o i nomi usati
+d’abitudine da quest’ultimo.
 
 50
 
@@ -3054,24 +3065,17 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 
 50
 
-I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande alle quali si
-riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
-il presente documento.
-I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande alle quali si
-riferisce il presente documento o che sono iscritti nelle registrazioni alle quali si riferisce
-il presente documento.
-I nomi da indicare alle lettere a) e b) sono i nomi completi del cessionario o i nomi usati
-d’abitudine da quest’ultimo.
-I nomi da indicare alle lettere a) e b) sono i nomi completi del cessionario o i nomi usati
-d’abitudine da quest’ultimo.
-
 0.232.112.1
 
 Diritto dei marchi – Tratt.
 
 (Formulario n. 6, pag. 3)
+5.3
+
+Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
+
 5.4
 
 6.
@@ -3145,7 +3149,6 @@ Allegato del formulario n. 6
 Indicazioni ulteriori relative a un documento di cessione
 (rubrica 6)
 A. Cessione dell’avviamento o dell’impresa
-
 a)
 
 Barrare questa casella se la cessione è effettuata con l’impresa o con il
@@ -3559,9 +3562,12 @@ Non barrare che una delle caselle 6.1, 6.2 o 6.3.
 La lista dei prodotti o servizi per i quali viene richiesto il rinnovo dev’essere presentata
 nello stesso modo in cui figura nella registrazione (prodotti o servizi raggruppati secondo
 le classi della classificazione di Nizza, iniziando con l’indicazione del numero della classe
-corrispondente e presentati nell’ordine delle classi di tale classificazione, qualora appartengano a più di una classe).
+corrispondente e presentati nell’ordine delle classi di tale classificazione, qualora
+appartengano a più di una classe).
 I prodotti o servizi per i quali non è richiesto il rinnovo devono essere raggruppati, se
-appartengono a più classi della classificazione di Nizza, secondo le classi di tale classificazione, iniziando con l’indicazione del numero della classe corrispondente e devono essere presentati secondo l’ordine delle classi di detta classificazione.
+appartengono a più classi della classificazione di Nizza, secondo le classi di tale
+classificazione, iniziando con l’indicazione del numero della classe corrispondente e
+devono essere presentati secondo l’ordine delle classi di detta classificazione.
 
 0.232.112.1
 
@@ -3663,7 +3669,7 @@ Barrare questa casella se sono acclusi dei fogli supplementari e indicare il num
 
 Diritto dei marchi – Tratt.
 
-Campo di applicazione del trattato il 18 novembre 2003
+Campo d'applicazione il 20 settembre 200667
 Stati partecipanti
 
 Ratifica
@@ -3672,9 +3678,11 @@ Adesione (A)
 Australia
 Cipro
 Corea (Sud)
+Croazia
 Danimarca*
 Egitto
 Estonia
+Germania
 Giappone*
 Indonesia
 Irlanda
@@ -3685,12 +3693,13 @@ Liechtenstein
 Lituania
 Moldova
 Monaco
-Regno Unito*
+Paesi Bassi
+Regno Unito
 Isola di Man
 Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna*
@@ -3698,6 +3707,7 @@ Sri Lanka*
 Stati Uniti
 Svizzera
 Trinidad e Tobago
+Turchia
 Ucraina
 Ungheria
 Uzbekistan
@@ -3705,9 +3715,11 @@ Uzbekistan
 21 ottobre
 17 gennaio
 25 novembre
+4 aprile
 28 ottobre
 7 luglio
 7 ottobre
+16 luglio
 1° gennaio
 5 giugno
 13 luglio
@@ -3718,6 +3730,7 @@ Uzbekistan
 27 gennaio
 19 dicembre
 27 giugno
+19 settembre
 1° maggio
 1° maggio
 3 aprile
@@ -3731,20 +3744,23 @@ Uzbekistan
 12 maggio
 1° febbraio
 16 gennaio
+1° ottobre
 30 gennaio
 26 agosto
 4 giugno
 
-*
+67
 
 Entrata in vigore
 
 1997 A
 1997
 2002 A
+2006 A
 1997
 1999 A
 2002 A
+2004
 1997 A
 1997
 1999 A
@@ -3754,6 +3770,7 @@ Entrata in vigore
 1997
 1998
 1995
+1996
 1996
 1996
 1996
@@ -3768,6 +3785,7 @@ Entrata in vigore
 2000
 1997
 1998
+2004
 1996
 1998
 1998 A
@@ -3775,9 +3793,11 @@ Entrata in vigore
 21 gennaio
 17 aprile
 25 febbraio
+4 luglio
 28 gennaio
 7 ottobre
 7 gennaio
+16 ottobre
 1° aprile
 5 settembre
 13 ottobre
@@ -3788,6 +3808,26 @@ Entrata in vigore
 27 aprile
 1° agosto
 27 settembre
+
+1998
+1997
+2003
+2006
+1998
+1999
+2003
+2004
+1997
+1997
+1999
+2002
+2002
+1999
+1998
+1998
+1996
+1996
+
 1° agosto
 1° agosto
 1° agosto
@@ -3801,26 +3841,11 @@ Entrata in vigore
 12 agosto
 1° maggio
 16 aprile
+1° gennaio
 1° agosto
 26 novembre
 4 settembre
 
-1998
-1997
-2003
-1998
-1999
-2003
-1997
-1997
-1999
-2002
-2002
-1999
-1998
-1998
-1996
-1996
 1996
 1996
 1996
@@ -3834,20 +3859,33 @@ Entrata in vigore
 2000
 1997
 1998
+2005
 1996
 1998
 1998
 
-Riserve e dichiarazioni vedi qui appresso
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet della Organizzazione mondiale della proprietà
-intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 61
 
 0.232.112.1
 
+Stati partecipanti
+
+*
+
 62
 
 Proprietà industriale
+
+Ratifica
+Adesione (A)
+
+Entrata in vigore
+
+Riserve e dichiarazioni, vedi qui appresso.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito internet della Organizzazione mondiale della proprietà
+intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.

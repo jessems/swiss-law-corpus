@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Traité du 27 octobre 1994 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2003-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20031118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20031118-fr-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20060920-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,15 +19,15 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 2 mars 2004)
+(Etat le 14 novembre 2006)
 
 Liste des articles
-Article
-Article
-Article
-Article
-Article
-Article
+Art.
+Art.
+Art.
+Art.
+Art.
+Art.
 
 1
 2
@@ -36,25 +36,26 @@ Article
 5
 6
 
-Article 7
-Article 8
-Article 9
-Article 10
-Article 11
-Article 12
-Article 13
-Article 14
-Article 15
-Article 16
-Article 17
-Article 18
-Article 19
-Article 20
-Article 21
-Article 22
-Article 23
-Article 24
-Article 25
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 1
 
 Expressions abrégées
 Marques auxquelles le traité est applicable
@@ -82,9 +83,6 @@ Dispositions transitoires
 Dénonciation du traité
 Langues du traité; signature
 Dépositaire
-
-Art. 1
-
 Expressions abrégées
 
 Au sens du présent traité, et sauf lorsqu’un sens différent est expressément indiqué:
@@ -197,7 +195,7 @@ vii) lorsque le déposant souhaite bénéficier de la priorité d’une demande
 antérieure, une déclaration revendiquant la priorité de cette demande
 antérieure, accompagnée des indications et des justifications à l’appui
 de la déclaration de priorité qui peuvent être exigées conformément à
-l’article 4 de la Convention de Paris;
+l’art. 4 de la Convention de Paris;
 viii) lorsque le déposant souhaite bénéficier d’une protection résultant de la
 présentation de produits ou de services dans une exposition, une déclaration dans ce sens, accompagnée d’indications à l’appui de cette déclaration, conformément aux dispositions de la législation de la Partie
 contractante;
@@ -224,14 +222,12 @@ groupe de produits ou de services étant précédé du numéro de la classe
 de cette classification à laquelle il appartient et étant présenté dans
 l’ordre des classes de ladite classification;
 xvi) la signature de la personne visée à l’al. 4);
-xvii) une déclaration d’intention d’utiliser la marque, conformément aux
-dispositions de la législation de la Partie contractante.
+xvii) une déclaration d’intention d’utiliser la marque, conformément aux dispositions de la législation de la Partie contractante.
 b)
 
 Le déposant peut déposer, au lieu ou en plus de la déclaration d’intention
-d’utiliser la marque visée au sous-al. a)xvii), une déclaration d’usage effectif
-de la marque et la preuve correspondante, conformément aux dispositions de
-la législation de la Partie contractante.
+d’utiliser la marque visée au sous-alinéa a)xvii), une déclaration d’usage
+effectif de la marque et la preuve correspondante, conformément aux dispositions de la législation de la Partie contractante.
 
 c)
 
@@ -603,7 +599,8 @@ payée à l’office.
 
 e)
 
-Une seule requête suffit même lorsque le changement concerne plusieurs enregistrements, à condition que les numéros de tous les enregistrements en
+Une seule requête suffit même lorsque le changement concerne plusieurs
+enregistrements, à condition que les numéros de tous les enregistrements en
 question soient indiqués dans la requête.
 
 2) [Changement de nom ou d’adresse du déposant] L’al. 1) est applicable mutatis
@@ -823,7 +820,8 @@ payée à l’office.
 
 e)
 
-Une seule requête suffit même lorsque la rectification porte sur plusieurs enregistrements dont le titulaire est une même personne, à condition que
+Une seule requête suffit même lorsque la rectification porte sur plusieurs
+enregistrements dont le titulaire est une même personne, à condition que
 l’erreur et la rectification demandée soient les mêmes pour chaque enregistrement et que les numéros de tous les enregistrements en question soient
 indiqués dans la requête.
 
@@ -1129,10 +1127,10 @@ des produits ou des services qui appartiennent à une seule classe de la classif
 
 b)
 
-Tout Etat ou organisation intergouvernementale peut déclarer que, nonobstant l’article 6, lorsque des produits ou services appartenant à plusieurs classes de la classification de Nice ont été inclus dans une seule et même
-demande, cette demande aboutit à plusieurs enregistrements dans le registre
-des marques, étant entendu que chacun de ces enregistrements comporte un
-renvoi à tous les autres enregistrements résultant de ladite demande.
+Tout Etat ou organisation intergouvernementale peut déclarer que, nonobstant l’art. 6, lorsque des produits ou services appartenant à plusieurs classes
+de la classification de Nice ont été inclus dans une seule et même demande,
+cette demande aboutit à plusieurs enregistrements dans le registre des marques, étant entendu que chacun de ces enregistrements comporte un renvoi à
+tous les autres enregistrements résultant de ladite demande.
 
 c)
 
@@ -1511,7 +1509,8 @@ effet sur les conditions en question.
 le déposant se conforme à l’invitation visée à l’al. 1) et acquitte toute taxe spéciale
 exigée, la date de dépôt est la date à laquelle l’office a reçu toutes les indications et
 tous les éléments exigés qui sont mentionnés à l’art. 5.1)a) et à laquelle, lorsqu’il y a
-lieu, la taxe exigée qui est visée à l’art. 5.2)a) a été payée à l’office. Sinon, la demande est considérée comme n’ayant pas été déposée.
+lieu, la taxe exigée qui est visée à l’art. 5.2)a) a été payée à l’office. Sinon, la
+demande est considérée comme n’ayant pas été déposée.
 3) [Date de réception] Chaque Partie contractante est libre de déterminer les circonstances dans lesquelles la réception d’un document ou le paiement d’une taxe
 sont réputés constituer respectivement la réception du document par l’office ou le
 25
@@ -2607,9 +2606,6 @@ Adresse (y compris le code postal et le pays):
 Numéro(s) de téléphone:
 (avec l’indicatif de zone)
 
-Numéro(s) de télécopieur:
-(avec l’indicatif de zone)
-
 6.3
 
 Numéro d’ordre du pouvoir:37
@@ -2617,6 +2613,9 @@ Numéro d’ordre du pouvoir:37
 7.
 
 Domicile élu du titulaire ou du déposant
+
+Numéro(s) de télécopieur:
+(avec l’indicatif de zone)
 
 8.
 
@@ -3076,7 +3075,6 @@ Numéros des enregistrements:
 Numéros des demandes:49
 
 2.3
-
 3.
 3.1
 
@@ -3724,7 +3722,6 @@ Propriété industrielle
 
 (Formulaire no8, page 3)
 6.4
-
 7.
 
 Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
@@ -3827,15 +3824,17 @@ indiquer le nombre total de ces feuilles:
 
 Propriété industrielle
 
-Champ d’application du traité le 18 novembre 2003
+Champ d’application le 20 septembre 200668
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Allemagne
 Australie
 Chypre
 Corée (Sud)
+Croatie
 Danemark*
 Egypte
 Espagne*
@@ -3858,17 +3857,18 @@ Roumanie
 Royaume-Uni*
 Ile de Man
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Sri Lanka*
 Suisse
 Trinité-et-Tobago
-Ukraine
 
+16 juillet
 21 octobre
 17 janvier
 25 novembre
+4 avril
 28 octobre
 7 juillet
 17 décembre
@@ -3897,17 +3897,18 @@ Ukraine
 6 mars
 1er février
 16 janvier
-30 janvier
 
-*
+68
 
 64
 
 Entrée en vigueur
 
+2004
 1997 A
 1997
 2002 A
+2006 A
 1997
 1999 A
 1998
@@ -3936,11 +3937,12 @@ Entrée en vigueur
 1996 A
 1997
 1998
-1996
 
+16 octobre
 21 janvier
 17 avril
 25 février
+4 juillet
 28 janvier
 7 octobre
 17 mars
@@ -3969,11 +3971,12 @@ Entrée en vigueur
 1er août
 1er mai
 16 avril
-1er août
 
+2004
 1998
 1997
 2003
+2006
 1998
 1999
 1999
@@ -4002,10 +4005,48 @@ Entrée en vigueur
 1996
 1997
 1998
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+0.232.112.1
+
+Droit des marques - Traité
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Ukraine
+
+1er octobre
+30 janvier
+
+*
+
+Entrée en vigueur
+
+2004
 1996
 
-Réserves et déclarations, voir ci-après.
+1er janvier
+1er août
+
+2005
+1996
+
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
 la propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
 du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+65
+
+0.232.112.1
+
+66
+
+Propriété industrielle
