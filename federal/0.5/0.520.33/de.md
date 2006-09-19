@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2005-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20050906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20050906-de-pdf-a.pdf"
+version: "2006-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20060920-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 20043
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004
 In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 25. Oktober 2005)
+(Stand am 20. Februar 2007)
 
 Die Vertragsparteien,
 im Bewusstsein der Notwendigkeit, den Schutz von Kulturgut bei bewaffneten
@@ -1042,19 +1042,21 @@ UNESCO hinterlegt wird; beglaubigte Abschriften werden allen Hohen Vertragsparte
 
 Schutz von Kulturgut
 
-Geltungsbereich am 6. September 2005
+Geltungsbereich am 20. September 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan*
 Belarus
+Brasilien
 Bulgarien
 Costa Rica
 El Salvador
@@ -1062,35 +1064,42 @@ Ecuador
 Estland
 Finnland
 Gabun
+Griechenland
 Guatemala
 Honduras
 Iran*
+Kanada
 Katar
+Kroatien
 Libyen
 Litauen
 Luxemburg
 Mazedonien
 Mexiko
 Nicaragua
+Nigeria
 Österreich*
 Panama
 Paraguay
 Peru
+Rumänien
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
-Zypern
 
 3. August
 2005
 19. November 2003 B
 7. Januar
 2002 B
+18. Mai
+2006
 17. April
 2001 B
 13. Dezember 2000
+23. September 2005 B
 14. Juni
 2000
 9. Dezember 2003 B
@@ -1104,13 +1113,18 @@ Zypern
 2004
 29. August
 2003 B
+20. April
+2005
 4. Februar
 2005 B
 26. Januar
 2003 B
 24. Mai
 2005 B
+29. November 2005 B
 4. September 2000
+8. Februar
+2006
 20. Juli
 2001 B
 13. März
@@ -1123,6 +1137,8 @@ Zypern
 2003 B
 1. Juni
 2001 B
+21. Oktober
+2005
 1. März
 2002
 8. März
@@ -1130,6 +1146,8 @@ Zypern
 9. November 2004 B
 24. Mai
 2005
+7. August
+2006
 9. Juli
 2004
 2. September 1999 B
@@ -1139,18 +1157,19 @@ Zypern
 2004 B
 6. Juli
 2001
-16. Mai
-2001
 
 3. November 2005
 9. März
 2004
 9. März
 2004
+18. August
+2006
 9. März
 2004
 9. März
 2004
+23. Dezember 2005
 9. März
 2004
 9. März
@@ -1163,14 +1182,20 @@ Zypern
 27. November 2004
 9. März
 2004
+20. Juli
+2005
 4. Mai
 2005
 9. März
 2004
 24. August
 2005
+28. Februar
+2006
 9. März
 2004
+8. Mai
+2006
 9. März
 2004
 9. März
@@ -1182,6 +1207,8 @@ Zypern
 2004
 9. März
 2004
+21. Januar
+2006
 9. März
 2004
 9. März
@@ -1190,6 +1217,7 @@ Zypern
 2005
 24. August
 2005
+7. November 2006
 9. Oktober
 2004
 9. März
@@ -1200,12 +1228,46 @@ Zypern
 2004
 9. März
 2004
-9. März
-2004
+
+6
+
+20
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+0.520.33
+
+Zweites Protokoll zum Haager Abkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Tadschikistan
+Ungarn
+Zypern
+
+21. Februar
+26. Oktober
+16. Mai
 
 *
 
-20
+Inkrafttreten
+
+2006 B
+2005
+2001
+
+21. Mai
+26. Januar
+9. März
+
+2006
+2006
+2004
 
 Vorbehalte und Erklärungen siehe hiernach.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
@@ -1213,3 +1275,11 @@ und englischen Texte können auf der Internet-Seite der Organisation der Vereint
 Nationen für Bildung, Wissenschaft und Kultur: http://portal.unesco.org/en/ev.phpURL_ID=12025&URL_DO=DO_TOPIC&URL_SECTION=-471.html
 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
+
+21
+
+0.520.33
+
+22
+
+Schutz von Kulturgut
