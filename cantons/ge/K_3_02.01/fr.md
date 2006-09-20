@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/178718/fr"
+version: "2006-09-21"
+source: "https://www.lexfind.ch/tolv/178719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Chapitre I Autorisations de pratiquer des professions de la santé
 Art. 1 Professions de la santé
 En application de l'article 71 de la loi, sont soumis au présent règlement, en qualité de professionnels de la santé (toutes les professions s'entendent indifféremment au masculin ou au
 féminin) :
-a) les personnes qui exercent les professions médicales de médecins, médecins-dentistes, pharmaciens au sens de la loi fédérale concernant l'exercice des professions de
-médecin, de pharmacien et de vétérinaire dans la Confédération suisse, du 19 décembre 1877;
+a) les personnes qui exercent les professions médicales de médecins, médecins-dentistes, pharmaciens et vétérinaires au sens de la loi fédérale concernant l'exercice des
+professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse, du 19 décembre 1877;(1)
 b) les autres professionnels de la santé :
 – ambulanciers;
 – assistants dentaires;
@@ -101,8 +101,8 @@ Art. 7 Responsabilité civile
 2 La direction générale de la santé définit, par voie de directives, les modalités et la couverture minimale pour chaque profession.
 
 Chapitre II Locaux, inspection, information
-Art. 8 Locaux et équipements professionnels
 
+Art. 8 Locaux et équipements professionnels
 Les locaux où pratiquent les professionnels de la santé et les instruments dont ils se servent doivent répondre aux impératifs de l'hygiène ainsi qu'aux exigences de leur profession.
 Art. 9 Droit d'inspection
 Afin de s'assurer du respect de la législation en vigueur et dans leurs domaines de compétences, le médecin cantonal ou le pharmacien cantonal peuvent inspecter ou faire inspecter
@@ -184,6 +184,7 @@ Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l'engage notamment à consulter un médecin lorsqu'il a
 connaissance d'un état pathologique ou d'un usage abusif de médicaments.
 2 Lorsqu'il estime qu'un patient abuse d'un médicament pouvant engendrer les phénomènes de dépendance physique ou psychique, le pharmacien doit en informer le médecin traitant
+
 ou, à défaut, le médecin cantonal.
 
 Titre III Exercice des autres professions de la santé
@@ -265,6 +266,7 @@ Art. 39 Droits
 1 La profession d'assistant-pharmacien ne peut être exercée qu'à titre dépendant.
 2 Les assistants-pharmaciens ont le droit d'assister les pharmaciens dans toutes leurs activités sous l'entière responsabilité de ces derniers.
 3 Les assistants-pharmaciens porteurs du diplôme universitaire de pharmacien ou d'un titre jugé équivalent par la commission peuvent remplacer le pharmacien responsable; à ce titre,
+
 ils sont soumis à toutes les obligations imposées aux pharmaciens.
 
 Chapitre VIII Chiropraticiens
@@ -349,8 +351,8 @@ b) de contribuer à la prévention des maladies et à l'amélioration de la sant
 c) de participer à la réinsertion sociale des malades.
 2 Dans l'exécution des mesures diagnostiques et leur interprétation, ainsi que dans l'exécution des traitements médicaux, les infirmiers doivent se conformer aux directives et
 prescriptions du médecin traitant.
-3 Les infirmiers n'ont pas le droit de modifier de leur propre initiative le traitement des patients. Les cas d'extrême urgence et l'assistance à personne en danger sont réservés.
 
+3 Les infirmiers n'ont pas le droit de modifier de leur propre initiative le traitement des patients. Les cas d'extrême urgence et l'assistance à personne en danger sont réservés.
 Art. 56 Lieu de pratique
 Les infirmiers inscrits ont le droit de pratiquer leur profession, dans le cabinet d'un médecin, ou dans une institution de santé au sens de l'article 100 de la loi, ainsi qu'à titre indépendant.
 
@@ -436,8 +438,8 @@ f) en donnant au patient les moyens d'une prise en charge personnelle efficace.
 Chapitre XIX Préparateurs en pharmacie
 Art. 69 Titre
 L'exercice de la profession de préparateur en pharmacie est réservé aux titulaires du certificat cantonal de capacité de préparateur en pharmacie.
-Art. 70 Droits
 
+Art. 70 Droits
 1 Cette profession ne peut être exercée qu'à titre dépendant.
 2 Les préparateurs en pharmacie ont le droit d'assister les pharmaciens dans l'exécution des ordonnances, la préparation et la remise des médicaments sous l'entière responsabilité de
 ces derniers.
@@ -525,8 +527,8 @@ c) d'intervenir dans la prise en charge de patients, planifiée et réputée non
 4 Les techniciens ambulanciers inscrits sont formés aux mesures de suppléance des fonctions vitales et peuvent appliquer les mesures immédiates pour sauver des vies.
 Art. 81 Devoirs
 1 Les techniciens ambulanciers sont tenus de se renseigner systématiquement sur le problème principal du patient au moment de sa prise en charge et d'identifier les signes cliniques
-de péjoration du bénéficiaire au cours de son transport.
 
+de péjoration du bénéficiaire au cours de son transport.
 2 Lorsqu'ils déterminent la nécessité d'avoir recours au renfort d'ambulanciers diplômés et/ou d'un médecin, ils appellent la centrale 144 sans délai. Dès l'arrivée des renforts sur les
 lieux, ils se conforment à leurs instructions.
 
@@ -557,6 +559,25 @@ e) de proposer des consultations de conseil et de guidance familiale et parental
 2 Les thérapeutes en psychomotricité inscrits n'ont pas le droit de prescrire, d'administrer ou de remettre des médicaments.
 3 Dans l'exécution des traitements prescrits, les thérapeutes en psychomotricité se conforment aux directives et prescriptions du médecin traitant.
 
+Chapitre XXV(1)Vétérinaires
+Art. 85A(1) Titre
+L'exercice de la profession de vétérinaire est réservé aux titulaires du diplôme fédéral ou du diplôme reconnu en vertu du droit fédéral.
+Art. 85B(1) Droits
+Sous réserve des dispositions du présent règlement, seuls les vétérinaires inscrits ont le droit, pour les animaux :
+a) de traiter les maladies et les lésions;
+b) d'utiliser toutes les ressources diagnostiques et thérapeutiques;
+c) de prescrire tous médicaments;
+d) d'exécuter toute opération chirurgicale;
+e) de pratiquer l'obstétrique;
+f) de pratiquer la médecine préventive.
+Art. 85C(1) Devoirs
+Les vétérinaires sont tenus de signaler immédiatement au médecin cantonal tout cas de zoonose qu'ils constatent.
+Art. 85D(1) Institutions pour les soins à donner aux animaux
+1 Conformément à l'article 101 de la loi, aucune institution ayant pour objet le traitement des maladies et lésions des animaux ne peut être créée ou exploitée sans l'autorisation du
+département.
+2 L'établissement doit être placé sous la responsabilité d'un vétérinaire inscrit.
+3 Les dispositions figurant dans le règlement sur les institutions de santé, du 22 août 2006, sont applicables par analogie.
+
 Titre IV Dispositions finales et transitoires
 Art. 86 Clause abrogatoire
 Sont abrogés :
@@ -579,6 +600,8 @@ du règlement sur les institutions de santé, du 22 août 2006. A ce titre, ils 
 présent règlement.
 5 Les préparateurs en pharmacie peuvent remplacer le pharmacien responsable aux conditions prévues à l'article 109 du règlement sur les institutions de santé du 22 août 2006. A ce
 titre, ils sont soumis à toutes les obligations imposées aux pharmaciens.
+Art. 89(1) Durée de validité des articles 85A à 85D
+Les articles 85A à 85D ont effet jusqu'à l'entrée en vigueur de la loi régissant la profession de vétérinaire.
 
 RSG
 
@@ -588,10 +611,20 @@ K 3 02.01
 
 R sur les professions de la santé
 
-Modification : néant
-
 Date d'adoption
-22.08.2006
 
 Entrée en vigueur
+
+22.08.2006
+
 01.09.2006
+
+13.09.2006
+
+21.09.2006
+
+Modifications :
+1. n. : chap. XXV, 85A, 85B, 85C, 85D, 89;
+n.t. : 1/a
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
