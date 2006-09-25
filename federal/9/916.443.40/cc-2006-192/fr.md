@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Ordonnance de l'OVF (1/06) du 16 mars 2006 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique"
 lang: "fr"
-version: "2006-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060404-fr-pdf-a.pdf"
+version: "2006-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060926/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060926-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ pour lutter contre la peste aviaire classique
 
 916.443.40
 
-du 16 mars 2006 (Etat le 4 avril 2006)
+du 16 mars 2006 (Etat le 19 septembre 2006)
 
 L’Office vétérinaire fédéral,
 vu l’art. 24, al. 2 de la loi du 1er juillet 1966 sur les épizooties1,
@@ -85,9 +85,11 @@ c.
 
 au guano.
 
-3 Sont interdits l’importation et le transit des animaux et produits animaux suivants
+3 Sont interdits en outre l’importation et le transit des animaux et produits animaux
 
-en provenance de Croatie et de Bulgarie:
+suivants en provenance de Bulgarie et des régions de Croatie dans lesquelles les
+autorités compétentes ont ordonné des mesures de protection équivalentes à celles de
+la décision 2006/115/CE5 de la Commission européenne:6
 a.
 
 les volailles de rente;
@@ -121,7 +123,7 @@ Art. 3
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OVF (2/05) du 31 octobre 2005 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique5 est abrogée.
+L’ordonnance de l’OVF (2/05) du 31 octobre 2005 instituant des mesures temporaires à la frontière pour lutter contre la peste aviaire classique7 est abrogée.
 Art. 4
 
 Entrée en vigueur
@@ -129,9 +131,14 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 4 avril 2006.
 
 5
+6
+7
 
 2
 
+JO L 48 du 18.2.2006, p. 28
+Nouvelle teneur selon le ch. I de l'O de l'OVF du 22 août 2006, en vigueur depuis le
+26 sept. 2006 (RO 2006 3725).
 [RO 2005 4931, 2006 745]
 
 Mesures temporaires à la frontière pour lutter contre la peste aviaire classique
@@ -175,7 +182,7 @@ le guano.
 
 Agriculture
 
-Annexe 2
+Annexe 28
 (art. 1, al. 3)
 
 Pays en provenance desquels l’importation et le transit de tous
@@ -201,21 +208,26 @@ Inde
 Indonésie
 Iraq
 Iran
-Israël
 Jordanie
 Kazakhstan
 Laos
 Libéria
 Malaisie
 Mali
-Moldova
-Mongolie
+
+8
+
 4
+
+Mise à jour selon le ch. II de l'O de l'OVF du 22 août 2006, en vigueur depuis le
+26 sept. 2006 (RO 2006 3725).
 
 Mesures temporaires à la frontière pour lutter contre la peste aviaire classique
 
 916.443.40
 
+Moldova
+Mongolie
 Myanmar
 Niger
 Nigéria
