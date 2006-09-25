@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Verordnung des BVET (1/06) vom 16. März 2006 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest"
 lang: "de"
-version: "2006-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060404-de-pdf-a.pdf"
+version: "2006-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060926-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BVET (1/06)
 über vorübergehende Massnahmen an der Grenze
 zur Bekämpfung der Klassischen Geflügelpest
-vom 16. März 2006 (Stand am 4. April 2006)
+vom 16. März 2006 (Stand am 19. September 2006)
 
 Das Bundesamt für Veterinärwesen,
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -79,9 +79,11 @@ c.
 
 Guano.
 
-3 Aus Kroatien und Bulgarien ist zusätzlich die Ein- und Durchfuhr folgender Tiere
+3 Aus Bulgarien sowie aus den Gebieten Kroatiens, in denen die zuständigen Behör-
 
-und Tierprodukte verboten:
+den eine zur Entscheidung 2006/115/EG5 der Europäischen Kommission äquivalente
+Schutzmassnahme verfügt haben, ist zusätzlich die Ein- und Durchfuhr folgender
+Tiere und Tierprodukte verboten:6
 a.
 
 Nutzgeflügel;
@@ -114,7 +116,7 @@ Art. 3
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BVET (2/05) vom 31. Oktober 20055 über vorübergehende
+Die Verordnung des BVET (2/05) vom 31. Oktober 20057 über vorübergehende
 Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest wird
 aufgehoben.
 Art. 4
@@ -124,9 +126,14 @@ Inkrafttreten
 Diese Verordnung tritt am 4. April 2006 in Kraft.
 
 5
+6
+7
 
 2
 
+ABl. L 48 vom 18.2.2006, S. 28
+Fassung gemäss Ziff. I der V des BVET vom 22. Aug. 2006, in Kraft seit 26. Sept. 2006
+(AS 2006 3725).
 [AS 2005 4931, 2006 745]
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
@@ -170,7 +177,7 @@ Guano.
 
 Landwirtschaft
 
-Anhang 2
+Anhang 28
 (Art. 1 Abs. 3)
 
 Länder, aus denen die Ein- und Durchfuhr aller Tieren
@@ -194,7 +201,6 @@ Indien
 Indonesien
 Irak
 Iran
-Israel
 Jordanien
 Kambodscha
 Kamerun
@@ -203,15 +209,21 @@ Kasachstan
 Laos
 Liberia
 Malaysia
-Mali
-Moldau
+
+8
+
 4
+
+Bereinigt gemäss Ziff. II der V des BVET vom 22. Aug. 2006, in Kraft seit 26. Sept. 2006
+(AS 2006 3725).
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
 der Klassischen Geflügelpest
 
 916.443.40
 
+Mali
+Moldau
 Mongolei
 Myanmar
 Niger

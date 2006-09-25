@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/192"
 title: "Ordinanza dell'UFV (1/06) del 16 marzo 2006 concernente misure provvisorie al confine per la lotta contro la peste aviaria classica"
 lang: "it"
-version: "2006-04-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060404/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060404-it-pdf-a.pdf"
+version: "2006-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/192/20060926/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-192-20060926-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’UFV (1/06)
 concernente misure provvisorie al confine per la lotta
 contro la peste aviaria classica
-del 16 marzo 2006 (Stato 4 aprile 2006)
+del 16 marzo 2006 (Stato 19 settembre 2006)
 
 L’Ufficio federale di veterinaria,
 visto l’articolo 24 capoverso 2 della legge del 1° luglio 19661 sulle epizoozie;
@@ -64,7 +64,7 @@ RS 916.40
 2
 RS 916.443.11
 3
-RS 632.10, Allegati 1 e 2
+RS 632.10, All. 1 e 2
 4
 L’elenco dei Paesi è ottenibile al seguente indirizzo internet: www.bvet.admin.ch
 
@@ -80,9 +80,11 @@ c.
 
 guano.
 
-3 Per quanto riguarda la Croazia e la Bulgaria sono inoltre vietati l’importazione e il
+3 Per quanto riguarda la Bulgaria e le regioni della Croazia in cui le autorità compe-
 
-transito dei seguenti animali e prodotti animali:
+tenti hanno ordinato misure di protezione equivalenti a quelle della decisione
+2006/115/CE5 della Commissione, sono inoltre vietati l’importazione e il transito dei
+seguenti animali e prodotti animali:6
 a.
 
 pollame da reddito;
@@ -115,7 +117,7 @@ Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFV (2/05) del 31 ottobre 20055 concernente misure provvisorie al
+L’ordinanza dell’UFV (2/05) del 31 ottobre 20057 concernente misure provvisorie al
 confine per la lotta contro la peste aviaria è abrogata.
 Art. 4
 
@@ -124,9 +126,14 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 4 aprile 2006.
 
 5
+6
+7
 
 2
 
+GU L 48 del 18.2.2006, p. 28
+Nuovo testo giusta il n. I dell'O dell'UFV del 22 ago. 2006, in vigore dal 26 set. 2006
+(RU 2006 3725).
 [RU 2005 4931, 2006 745]
 
 916.443.40
@@ -168,7 +175,7 @@ guano.
 
 Agricoltura
 
-Allegato 2
+Allegato 28
 (art. 1 cpv. 3)
 
 Paesi in provenienza dai quali l’importazione e il transito
@@ -195,20 +202,24 @@ India
 Indonesia
 Iran
 Iraq
-Israele
 Kazakistan
 La parte settentrionale dell’isola di Cipro sulla quale il governo della Repubblica di
 Cipro non esercita un controllo effettivo
 Laos
 Liberia
 Malesia
-Mali
+8
+
 4
+
+Aggiornato dal n. II dell'O dell'UFV del 22 ago. 2006, in vigore dal 26 set. 2006
+(RU 2006 3725).
 
 Misure provvisorie al confine per la lotta contro la peste aviaria
 
 916.443.40
 
+Mali
 Moldavia
 Mongolia
 Myanmar
