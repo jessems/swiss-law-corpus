@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57502/fr"
+version: "2006-09-27"
+source: "https://www.lexfind.ch/tolv/57503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'autorisation d'exploitation
 et la surveillance des institutions
 
 Etat au
-24 mai 2006
+27 septembre 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -549,17 +549,22 @@ b) pour les
 personnes
 responsables
 
-Art. 36 1La personne responsable de la gestion de l'institution au sens de
+Art. 368) 1La personne responsable de la gestion de l'institution au sens de
 l’article 5, lettre a, du présent règlement doit:
-a) justifier d'un diplôme dans les domaines sanitaire ou social, d'un CFC ou
-diplôme de commerce, d'un diplôme en gestion ou d'un titre universitaire en
-gestion ou en sciences humaines;
+a) être au bénéfice d’un des titres suivants:
+– diplôme sanctionnant des formations aux professions sociales ou de la
+santé (niveau tertiaire);
+– diplôme en gestion (niveau tertiaire);
+– titre universitaire ou HES en sciences humaines ou autre titre jugé
+équivalent;
 b) justifier d'une expérience de direction ou de conduite du personnel de deux
 ans au moins;
-c) être en possession du certificat validé par la Conférence romande des
-affaires sanitaires et sociales (CRASS) à l'issue du cours romand de
-direction d'établissements médico-sociaux ou d'un autre titre jugé
-équivalent.
+c) être en possession:
+– d’un diplôme ou d’un certificat postgrade HES de direction d’institutions
+éducatives, sociales et médico-sociales, ou
+– du certificat validé par la Conférence romande des affaires sanitaires et
+sociales (CRASS) à l’issue du cours romand de direction
+d’établissements médico-sociaux ou d’un autre titre jugé équivalent.
 2
 
 La personne responsable doit justifier d'une activité de 80% au moins en
@@ -568,35 +573,41 @@ Changement de
 personne
 responsable
 
-Art. 37 1En dérogation à l'article 36, alinéa 1, du présent règlement, en cas
-de changement de personne responsable de l'institution, le département peut,
-à titre provisoire, reconnaître comme nouveau responsable une personne qui
-est admise au cours romand de direction d'établissements médico-sociaux.
+Art. 379) 1En dérogation à l’article 36, alinéa 1, du présent règlement, en cas
+de changement de personne responsable de l’institution, le département peut,
+à titre provisoire pour une durée de 5 ans au plus, non renouvelable,
+reconnaître comme nouveau responsable une personne qui est admise à la
+formation de direction d’institutions éducatives, sociales et médico-sociales.
 2
 
-En cas de non-obtention du certificat CRASS, l'autorisation provisoire devient
-caduque.
+En cas de non-obtention du diplôme ou du certificat postgrade HES de
+direction d’institutions éducatives, sociales et médico-sociales, l’autorisation
+provisoire devient caduque.
 Personnel
 
-Art. 38 1La dotation minimale en personnel doit être la suivante dans les
+Art. 3810) 1La dotation minimale en personnel doit être la suivante dans les
 homes et les homes médicalisés:
-a) personnel socio-hôtelier et d'administration, direction et personnel
-spécifiquement dévolu à l'animation compris: 0,30 poste par personne
-hébergée;
-b) cadres infirmiers: la dotation est à déterminer en fonction des besoins, de la
-taille et de l'organisation de l'institution. Ce personnel comprend
-notamment les infirmier-ère-s chef-fe-s et leurs adjoint-e-s;
-c) personnel soignant: 90% au moins de la dotation requise par la méthode
-PLAISIR. Ce personnel comprend notamment les infirmier-ère-s, infirmierère-s assistant-e-s et les aides soignant-e-s, certifié-e-s ou non, ainsi que
-dans le cas des homes médicalisés psychiatriques le personnel éducatif;
-d) infirmier-ère-s chef-fe-s d'unités de soins et adjoint-e-s (ICUS): la dotation
-est à déterminer en fonction des besoins, de la taille et de l'organisation de
+
+8)
+
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+10)
+Teneur selon A du 27 septembre 2006 (FO 2006 N° 74)
+9)
 
 8
 
 800.100.01
-l'institution. Le temps de travail de ce personnel est pris en compte à raison
-de 65% dans le cadre de la dotation soignante visée à la lettre c.
+a) personnel socio-hôtelier et d’administration, direction et personnel
+spécifiquement dévolu à l’animation compris: 0,25 poste par personne
+hébergée;
+b) personnel soignant: 90% au moins de la dotation requise, calculée selon la
+méthode PLAISIR. Ce personnel comprend les infirmières et infirmiers cheffe-s et leurs adjoint-e-s, les infirmiers et infirmières chef-fe-s d’unités de
+soins et leurs adjoint-e-s (ICUS), les infirmiers et infirmières assistant-e-s,
+les assistant-e-s en soins et santé communautaire (ASSC) et les aides
+soignant-e-s, certifié-e-s ou non. Il comprend également le personnel
+éducatif dans les homes médicalisés psychiatriques.
 2
 
 L'effectif en personnel soignant total selon l'alinéa 1, lettres b, c et d, doit
@@ -605,11 +616,10 @@ les infirmier-ère-s assistant-e-s certifié-e-s sont pris en compte dans le
 pourcentage exigé.
 3
 
-Dans les homes médicalisés, la dotation infirmière doit permettre, dans tous
-les cas, d'assurer durant les horaires des équipes de jour une présence
-constante de personnel diplômé. Le reste du temps doit être couvert par un
-piquet. La personne de piquet doit être atteignable en tout temps et en mesure
-d'intervenir dans les 30 minutes.
+Dans les homes médicalisés, une présence en personnel infirmier diplômé
+d’au moins 8 heures par jour doit être assurée entre 7h00 et 20h00. Le reste
+du temps doit être couvert par un piquet. La personne de piquet doit être
+atteignable en tout temps et en mesure d’intervenir dans les 30 minutes.
 4
 
 Une présence constante de personnel soignant 24 heures sur 24 et 7 jours
@@ -652,6 +662,9 @@ dimensions minimales de 1,10 x 2,10 m pour les homes médicalisés.
 L'ascenseur doit être pourvu de portes automatiques internes et externes;
 e) un système d'appel du personnel, fixe dans les chambres ou mobile pour
 chaque résidant-e, et installé dans tous les sanitaires de l'établissement;
+9
+
+800.100.01
 f) des moyens de séparation visant à préserver l'intimité des personnes
 hébergées dans les chambres à deux lits;
 g) des locaux communs en nombre adéquat et suffisamment diversifiés.
@@ -659,10 +672,6 @@ g) des locaux communs en nombre adéquat et suffisamment diversifiés.
 
 L'organisation des locaux et des circulations doit respecter les règles émises
 par les services compétents dans le domaine de l'hygiène.
-
-9
-
-800.100.01
 3
 
 Les barrières architecturales limitant les déplacements des personnes
@@ -712,17 +721,16 @@ b) soins psychiatriques;
 c) transition dans le domaine des soins physiques (centres de soins et de
 réadaptation - CSR);
 d) transition dans le domaine des soins psychiatriques;
-e) soins palliatifs.
-
-Service de garde
-ou de piquet
 
 10
 
+800.100.01
+e) soins palliatifs.
+Service de garde
+ou de piquet
+
 Art. 44 Dans le cadre de leurs activités telles que fixées dans l’autorisation
 d’exploitation, les hôpitaux et cliniques disposent d’un service médical de
-
-800.100.01
 garde ou de piquet 24 h sur 24, 7 jours sur 7. Le médecin de piquet doit être
 atteignable en tout temps et en mesure d'intervenir dans les 15 minutes.
 
@@ -786,15 +794,14 @@ que s'ils sont importants.
 
 Ne sont pas comprises dans la surface brute:
 
+11
+
+800.100.01
 a) les surfaces non chauffées (balcons, couloirs de liaison ou escaliers
 extérieurs, passages couverts, combles ou abris non utilisables ou
 difficilement accessibles, vides techniques);
 b) les surfaces qui ne sont pas directement liées à l'exploitation de l'institution,
 telles les logements du personnel, les garages pour véhicules.
-
-11
-
-800.100.01
 Barrières
 architecturales et
 circulations
@@ -849,6 +856,7 @@ doivent pas être inférieures aux normes suivantes:
 –
 –
 –
+2
 
 chambre à 1 lit .................................................................
 chambre à 2 lits ...............................................................
@@ -860,11 +868,13 @@ chambre à 4 lits ..............................................................
 26 m2
 33 m2
 
-2
-
 Chaque chambre doit disposer d’un lavabo et, par lit, d’une table de nuit et
 d’une armoire. Son agencement doit permettre de respecter l’intimité des
 personnes hospitalisées.
+
+12
+
+800.100.01
 3
 
 Dans les hôpitaux et les cliniques pour soins physiques ainsi que les CSR,
@@ -874,10 +884,6 @@ gaz médicaux.
 
 Les installations doivent correspondre aux normes de l'Association suisse
 pour la technique du soudage (ASS).
-
-12
-
-800.100.01
 5
 
 Les hôpitaux et les cliniques pour soins physiques doivent prévoir un dispositif
@@ -939,15 +945,16 @@ médicales
 Art. 59 1Les laboratoires d’analyses médicales sont des institutions
 parahospitalières qui fournissent des prestations au sens de l'article 58, alinéa
 2, lettres b à g. Ils se répartissent dans les catégories suivantes:
+
+13
+
+800.100.01
 a) les laboratoires de cabinets médicaux;
 b) les laboratoires de pharmacie d’officine;
 c) les laboratoires de groupe;
 d) les laboratoires d’hôpitaux;
 e) les laboratoires publics des fondations;
 f) les laboratoires privés.
-13
-
-800.100.01
 2
 
 Les laboratoires d’analyses médicales respectent les exigences du droit
@@ -1008,24 +1015,24 @@ d’hôpitaux.
 Laboratoires
 privés
 
+14
+
 Art. 63 Les laboratoires privés sont dirigés par un-e chef-fe de laboratoire
 titulaire d’un diplôme en médecine ou en pharmacie ou d’une formation
 universitaire en sciences naturelles reconnue par le département. Cette
 personne dispose en outre d'un titre FAMH ou d'une formation jugée
 équivalente dans le domaine des analyses médicales.
 
+800.100.01
 Section 3: Conditions particulières de l'autorisation pour les autres
 institutions parahospitalières
 Institut d'anatomie
 pathologique
 
-14
-
 Art. 64 L'institut d'anatomie pathologique est dirigé par un médecin titulaire
 d'un titre de spécialiste en pathologie. L'institut respecte le droit fédéral et les
 exigences d'assurance de qualité.
 
-800.100.01
 Instituts de
 radiologie
 
@@ -1039,7 +1046,7 @@ Voies de droit
 
 Art. 66 Sous réserve des dispositions particulières prévues par la loi de
 santé, la procédure et les voies de droit sont régies par loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 19798).
+la juridiction administratives (LPJA), du 27 juin 197911).
 
 Dispositions
 pénales et
@@ -1070,10 +1077,10 @@ Abrogation
 
 Art. 69 Sont abrogés dès l'entrée en vigueur du présent règlement:
 a) le règlement provisoire sur les hôpitaux, cliniques et établissements
-spécialisés dans le canton de Neuchâtel, du 3 juillet 19969);
+spécialisés dans le canton de Neuchâtel, du 3 juillet 199612);
 b) l'arrêté concernant la surveillance des structures d'hébergement et d'accueil
 de personnes adultes, âgées, handicapées ou dépendantes, du 10 janvier
-200010).
+200013).
 
 Entrée en vigueur
 et publication
@@ -1089,12 +1096,12 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+11)
 
 RSN 152.130
 FO 1996 N° 51
-10)
+13)
 FO 2000 N° 4
-9)
+12)
 
 15
