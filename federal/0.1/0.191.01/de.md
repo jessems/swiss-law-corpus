@@ -4,8 +4,8 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen"
 lang: "de"
-version: "2003-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20030314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20030314-de-pdf-a.pdf"
+version: "2006-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20060927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20060927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,19 @@ format: "pdf"
 0.191.01
 
 Wiener Übereinkommen
-Über diplomatische Beziehungen
+über diplomatische Beziehungen
 Abgeschlossen in Wien am 18. April 1961
 Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Oktober 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 5. August 2003)
+(Stand am 14. November 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
-eingedenk dessen, dass die Völker aller Staaten von alters her die besondere Stellung des diplomatischen Vertreters anerkannt haben,
+eingedenk dessen, dass die Völker aller Staaten von alters her die besondere Stellung
+des diplomatischen Vertreters anerkannt haben,
 in Anbetracht der in der Satzung der Vereinten Nationen3 verkündeten Ziele und
-Grundsätze in bezug auf die souveräne Gleichheit der Staaten, die Wahrung des
+Grundsätze in Bezug auf die souveräne Gleichheit der Staaten, die Wahrung des
 Weltfriedens und der internationalen Sicherheit und auf die Förderung freundschaftlicher Beziehungen zwischen den Nationen,
 überzeugt, dass ein internationales Übereinkommen über den diplomatischen Verkehr, diplomatische Vorrechte und Immunitäten geeignet ist, ungeachtet der unterschiedlichen Verfassungs- und Sozialordnungen der Nationen zur Entwicklung
 freundschaftlicher Beziehungen zwischen ihnen beizutragen,
@@ -35,7 +36,6 @@ Vertretungen von Staaten die wirksame Wahrnehmung ihrer Aufgaben zu gewährleist
 unter Bekräftigung des Grundsatzes, dass die Regeln des Völkergewohnheitsrechts
 auch weiterhin für alle Fragen gelten sollen, die nicht ausdrücklich in diesem Übereinkommen geregelt sind,
 haben folgendes vereinbart:
-
 Art. 1
 Im Sinne dieses Übereinkommens haben die nachstehenden Ausdrücke folgende
 Bedeutung:
@@ -161,7 +161,7 @@ Art. 8
 Angehörige des Entsendestaats sein.
 2. Angehörige des Empfangsstaats dürfen nur mit dessen Zustimmung zu Mitgliedern des diplomatischen Personals der Mission ernannt werden; die Zustimmung
 kann jederzeit widerrufen werden.
-3. Der Empfangsstaat kann sich das gleiche Recht in bezug auf Angehörige eines
+3. Der Empfangsstaat kann sich das gleiche Recht in Bezug auf Angehörige eines
 dritten Staates vorbehalten, die nicht gleichzeitig Angehörige des Entsendestaats
 sind.
 
@@ -179,7 +179,8 @@ Mission ihm nicht genehm ist. In diesen Fällen hat der Entsendestaat die betref
 Person entweder abzuberufen oder ihre Tätigkeit bei der Mission zu beenden. Eine
 Person kann als non grata oder nicht genehm erklärt werden, bevor sie im Hoheitsgebiet des Empfangsstaats eintrifft.
 2. Weigert sich der Entsendestaat oder unterlässt er es innerhalb einer angemessenen Frist, seinen Verpflichtungen auf Grund der Ziffer 1 nachzukommen, so kann
-der Empfangsstaat es ablehnen, die betreffende Person als Mitglied der Mission anzuerkennen.
+der Empfangsstaat es ablehnen, die betreffende Person als Mitglied der Mission
+anzuerkennen.
 Art. 10
 1. Dem Ministerium für Auswärtige Angelegenheiten oder einem anderen in gegenseitigem Einvernehmen bestimmten Ministerium des Empfangsstaats ist folgendes
 zu notifizieren:
@@ -203,9 +204,11 @@ d.
 die Anstellung und die Entlassung von im Empfangsstaat ansässigen Personen als Mitglied der Mission oder als private Hausangestellte mit Anspruch
 auf Vorrechte und Immunitäten.
 
-2. Die Ankunft und die endgültige Abreise sind nach Möglichkeit im voraus zu notifizieren.
+2. Die Ankunft und die endgültige Abreise sind nach Möglichkeit im Voraus zu
+notifizieren.
 Art. 11
-1. Ist keine ausdrückliche Vereinbarung über den Personalbestand der Mission getroffen worden, so kann der Empfangsstaat verlangen, dass dieser Bestand in den
+1. Ist keine ausdrückliche Vereinbarung über den Personalbestand der Mission
+getroffen worden, so kann der Empfangsstaat verlangen, dass dieser Bestand in den
 Grenzen gehalten wird, die er in Anbetracht der bei ihm vorliegenden Umstände und
 Verhältnisse sowie der Bedürfnisse der betreffenden Mission für angemessen und
 normal hält.
@@ -226,8 +229,7 @@ Praxis entweder sein Beglaubigungsschreiben überreicht hat oder aber dem Minist
 und diesem eine formgetreue Abschrift seines Beglaubigungsschreibens überreicht
 worden ist.
 2. Die Reihenfolge der Überreichung von Beglaubigungsschreiben oder von deren
-formgetreuen Abschriften richtet sich nach Tag und Zeit der Ankunft des
-Missionschefs.
+formgetreuen Abschriften richtet sich nach Tag und Zeit der Ankunft des Missionschefs.
 Art. 14
 1. Die Missionschefs sind in folgende drei Klassen eingeteilt:
 a.
@@ -267,23 +269,19 @@ Art. 18
 Das in einem Staat beim Empfang von Missionschefs zu befolgende Verfahren muss
 für jede Klasse einheitlich sein.
 Art. 19
-1. Ist der Posten des Missionschefs unbesetzt oder ist der Missionschef
-ausserstande, seine Aufgaben wahrzunehmen, so ist ein Geschäftsträger ad interim
-vorübergehend als Missionschef tätig. Den Namen des Geschäftsträgers ad interim
-notifiziert der Missionschef oder, wenn er dazu ausserstande ist, das Ministerium für
-Auswärtige Angelegenheiten des Entsendestaats dem Ministerium für Auswärtige
-Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten
-Ministerium des Empfangsstaats.
+1. Ist der Posten des Missionschefs unbesetzt oder ist der Missionschef ausserstande, seine Aufgaben wahrzunehmen, so ist ein Geschäftsträger ad interim vorübergehend als Missionschef tätig. Den Namen des Geschäftsträgers ad interim notifiziert
+der Missionschef oder, wenn er dazu ausserstande ist, das Ministerium für Auswärtige Angelegenheiten des Entsendestaats dem Ministerium für Auswärtige Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten Ministerium des Empfangsstaats.
 2. Ist kein Mitglied des diplomatischen Personals der Mission im Empfangsstaat
-anwesend, so kann der Entsendestaat mit Zustimmung des Empfangsstaats ein Mitglied des Verwaltungs- und technischen Personals mit der Leitung der laufenden
+anwesend, so kann der Entsendestaat mit Zustimmung des Empfangsstaats ein
+Mitglied des Verwaltungs- und technischen Personals mit der Leitung der laufenden
 Verwaltungsangelegenheiten der Mission beauftragen.
 Art. 20
 Die Mission und ihr Chef sind berechtigt, die Flagge und das Hoheitszeichen des
 Entsendestaats an den Räumlichkeiten der Mission einschliesslich der Residenz des
 Missionschefs und an dessen Beförderungsmitteln zu führen.
 Art. 21
-1. Der Empfangsstaat erleichtert nach Massgabe seiner Rechtsvorschriften dem Entsendestaat den Erwerb der für dessen Mission in seinem Hoheitsgebiet benötigten
-Räumlichkeiten oder hilft ihm, sich auf andere Weise Räumlichkeiten zu beschaffen.
+1. Der Empfangsstaat erleichtert nach Massgabe seiner Rechtsvorschriften dem
+Entsendestaat den Erwerb der für dessen Mission in seinem Hoheitsgebiet benötigten Räumlichkeiten oder hilft ihm, sich auf andere Weise Räumlichkeiten zu beschaffen.
 2. Erforderlichenfalls hilft der Empfangsstaat ferner den Missionen bei der Beschaffung geeigneten Wohnraums für ihre Mitglieder.
 Art. 22
 1. Die Räumlichkeiten der Mission sind unverletzlich. Vertreter des Empfangsstaats
@@ -291,19 +289,24 @@ dürfen sie nur mit Zustimmung des Missionschefs betreten.
 2. Der Empfangsstaat hat die besondere Pflicht, alle geeigneten Massnahmen zu
 treffen, um die Räumlichkeiten der Mission vor jedem Eindringen und jeder Beschädigung zu schützen und um zu verhindern, dass der Friede der Mission gestört
 oder ihre Würde beeinträchtigt wird.
-
 6
 
 Wiener Übereinkommen
 
 0.191.01
 
-3. Die Räumlichkeiten der Mission, ihre Einrichtung und die sonstigen darin befindlichen Gegenstände sowie die Beförderungsmittel der Mission geniessen Immunität von jeder Durchsuchung, Beschlagnahme, Pfändung oder Vollstreckung.
+3. Die Räumlichkeiten der Mission, ihre Einrichtung und die sonstigen darin befindlichen Gegenstände sowie die Beförderungsmittel der Mission geniessen Immunität
+von jeder Durchsuchung, Beschlagnahme, Pfändung oder Vollstreckung.
 Art. 23
 1. Der Entsendestaat und der Missionschef sind hinsichtlich der in ihrem Eigentum
-stehenden und der von ihnen gemieteten bzw. gepachteten Räumlichkeiten der Mission von allen staatlichen, regionalen und kommunalen Steuern oder sonstigen Abgaben befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen erhoben werden.
+stehenden und der von ihnen gemieteten bzw. gepachteten Räumlichkeiten der
+Mission von allen staatlichen, regionalen und kommunalen Steuern oder sonstigen
+Abgaben befreit, soweit diese nicht als Vergütung für bestimmte Dienstleistungen
+erhoben werden.
 2. Die in diesem Artikel vorgesehene Steuerbefreiung gilt nicht für Steuern und
-sonstige Abgaben, die nach den Rechtsvorschriften des Empfangsstaats von den Personen zu entrichten sind, die mit dem Entsendestaat oder dem Missionschef Verträge schliessen.
+sonstige Abgaben, die nach den Rechtsvorschriften des Empfangsstaats von den
+Personen zu entrichten sind, die mit dem Entsendestaat oder dem Missionschef
+Verträge schliessen.
 Art. 24
 Die Archive und Schriftstücke der Mission sind jederzeit unverletzlich, wo immer
 sie sich befinden.
@@ -312,7 +315,8 @@ Der Empfangsstaat gewährt der Mission jede Erleichterung zur Wahrnehmung ihrer
 Aufgaben.
 Art. 26
 Vorbehaltlich seiner Gesetze und anderen Rechtsvorschriften über Zonen, deren
-Betreten aus Gründen der nationalen Sicherheit verboten oder geregelt ist, gewährleistet der Empfangsstaat allen Mitgliedern der Mission volle Bewegungs- und Reisefreiheit in seinem Hoheitsgebiet.
+Betreten aus Gründen der nationalen Sicherheit verboten oder geregelt ist, gewährleistet der Empfangsstaat allen Mitgliedern der Mission volle Bewegungs- und
+Reisefreiheit in seinem Hoheitsgebiet.
 Art. 27
 1. Der Empfangsstaat gestattet und schützt den freien Verkehr der Mission für alle
 amtlichen Zwecke. Die Mission kann sich im Verkehr mit der Regierung, den anderen Missionen und den Konsulaten des Entsendestaats, wo immer sie sich befinden,
@@ -342,13 +346,16 @@ keine Anwendung mehr, sobald der Kurier das ihm anvertraute diplomatische Kurier
 7. Diplomatisches Kuriergepäck kann dem Kommandanten eines gewerblichen
 Luftfahrzeuges anvertraut werden, dessen Bestimmungsort ein zugelassener Einreiseflugplatz ist. Der Kommandant muss ein amtliches Schriftstück mit sich führen,
 aus dem die Anzahl der Gepäckstücke ersichtlich ist, die das diplomatische Kuriergepäck bilden; er gilt jedoch nicht als diplomatischer Kurier. Die Mission kann eines
-ihrer Mitglieder entsenden, um das diplomatische Kuriergepäck unmittelbar und ungehindert von dem Kommandanten des Luftfahrzeugs entgegenzunehmen.
+ihrer Mitglieder entsenden, um das diplomatische Kuriergepäck unmittelbar und
+ungehindert von dem Kommandanten des Luftfahrzeugs entgegenzunehmen.
 Art. 28
 Die Gebühren und Kosten, welche die Mission für Amtshandlungen erhebt, sind von
 allen Steuern und sonstigen Abgaben befreit.
 Art. 29
-Die Person des diplomatischen Vertreters ist unverletzlich. Er unterliegt keiner Festnahme oder Haft irgendwelcher Art. Der Empfangsstaat behandelt ihn mit gebührender Achtung und trifft alle geeigneten Massnahmen, um jeden Angriff auf seine
-Person, seine Freiheit oder seine Würde zu verhindern.
+Die Person des diplomatischen Vertreters ist unverletzlich. Er unterliegt keiner
+Festnahme oder Haft irgendwelcher Art. Der Empfangsstaat behandelt ihn mit
+gebührender Achtung und trifft alle geeigneten Massnahmen, um jeden Angriff auf
+seine Person, seine Freiheit oder seine Würde zu verhindern.
 Art. 30
 1. Die Privatwohnung des diplomatischen Vertreters geniesst dieselbe Unverletzlichkeit und denselben Schutz wie die Räumlichkeiten der Mission.
 2. Seine Papiere, seine Korrespondenz und - vorbehaltlich des Artikels 31 Ziffer 3 sein Vermögen ist ebenfalls unverletzlich.
@@ -359,7 +366,7 @@ a.
 
 8
 
-dingliche Klagen in bezug auf privates, im Hoheitsgebiet des Empfangsstaats gelegenes unbewegliches Vermögen, es sei denn, dass der diplomati-
+dingliche Klagen in Bezug auf privates, im Hoheitsgebiet des Empfangsstaats gelegenes unbewegliches Vermögen, es sei denn, dass der diplomati-
 
 Wiener Übereinkommen
 
@@ -387,11 +394,12 @@ oder nach Massgabe des Artikels 37 einer anderen Person zusteht, kann der Entsen
 2. Der Verzicht muss stets ausdrücklich erklärt werden.
 3. Strengt ein diplomatischer Vertreter oder eine Person, die nach Massgabe des
 Artikels 37 Immunität von der Gerichtsbarkeit geniesst, ein Gerichtsverfahren an, so
-können sie sich in bezug auf eine Widerklage, die mit der Hauptklage in unmittelbarem Zusammenhang steht, nicht auf die Immunität von der Gerichtsbarkeit berufen.
+können sie sich in Bezug auf eine Widerklage, die mit der Hauptklage in unmittelbarem Zusammenhang steht, nicht auf die Immunität von der Gerichtsbarkeit berufen.
 4. Der Verzicht auf die Immunität von der Gerichtsbarkeit in einem Zivil- oder
-Verwaltungsgerichtsverfahren gilt nicht als Verzicht auf die Immunität von der Urteilsvollstreckung; hierfür ist ein besonderer Verzicht erforderlich.
+Verwaltungsgerichtsverfahren gilt nicht als Verzicht auf die Immunität von der
+Urteilsvollstreckung; hierfür ist ein besonderer Verzicht erforderlich.
 Art. 33
-1. Vorbehaltlich der Ziffer 3 ist ein diplomatischer Vertreter in bezug auf seine
+1. Vorbehaltlich der Ziffer 3 ist ein diplomatischer Vertreter in Bezug auf seine
 Dienste für den Entsendestaat von den im Empfangsstaat geltenden Vorschriften
 über soziale Sicherheit befreit.
 2. Die in Ziffer 1 vorgesehene Befreiung gilt auch für private Hausangestellte, die
@@ -412,8 +420,9 @@ soziale Sicherheit unterstehen.
 
 Diplomatische Beziehungen
 
-3. Beschäftigt ein diplomatischer Vertreter Personen, auf welche die in Ziffer 2 vorgesehene Befreiung keine Anwendung findet, so hat er die Vorschriften über soziale
-Sicherheit zu beachten, die im Empfangsstaat für Arbeitgeber gelten.
+3. Beschäftigt ein diplomatischer Vertreter Personen, auf welche die in Ziffer 2
+vorgesehene Befreiung keine Anwendung findet, so hat er die Vorschriften über
+soziale Sicherheit zu beachten, die im Empfangsstaat für Arbeitgeber gelten.
 4. Die in den Ziffern 1 und 2 vorgesehene Befreiung schliesst die freiwillige Beteiligung an dem System der sozialen Sicherheit des Empfangsstaats nicht aus, sofern
 dieser eine solche Beteiligung zulässt.
 5. Dieser Artikel lässt bereits geschlossene zwei- oder mehrseitige Übereinkünfte
@@ -449,14 +458,16 @@ Dienstleistungen erhoben werden;
 
 f.
 
-Eintragungs-, Gerichts-, Beurkundungs-, Beglaubigungs- und Hypothekengebühren sowie Stempelabgaben in bezug auf unbewegliches Vermögen, jedoch vorbehaltlich des Artikels 23.
+Eintragungs-, Gerichts-, Beurkundungs-, Beglaubigungs- und Hypothekengebühren sowie Stempelabgaben in Bezug auf unbewegliches Vermögen,
+jedoch vorbehaltlich des Artikels 23.
 
 Art. 35
 Der Empfangsstaat befreit diplomatische Vertreter von allen persönlichen Dienstleistungen, von allen öffentlichen Dienstleistungen jeder Art und von militärischen
 Auflagen wie zum Beispiel Beschlagnahmen, Kontributionen und Einquartierungen.
 Art. 36
 1. Nach Massgabe seiner geltenden Gesetze und anderen Rechtsvorschriften gestattet der Empfangsstaat die Einfuhr der nachstehend genannten Gegenstände und
-befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
+befreit sie von allen Zöllen, Steuern und ähnlichen Abgaben mit Ausnahme von
+Gebühren für Einlagerung, Beförderung und ähnliche Dienstleistungen:
 a.
 
 10
@@ -475,29 +486,31 @@ oder eines zu seinem Haushalt gehörenden Familienmitglieds, einschliesslich der
 2. Der diplomatische Vertreter geniesst Befreiung von der Kontrolle seines persönlichen Gepäcks, sofern nicht triftige Gründe für die Vermutung vorliegen, dass es
 Gegenstände enthält, für weiche die in Ziffer 1 erwähnten Befreiungen nicht gelten
 oder deren Ein- oder Ausfuhr nach dem Recht des Empfangsstaats verboten oder
-durch Quarantänevorschriften geregelt ist. In solchen Fällen darf die Kontrolle nur
-in Anwesenheit des diplomatischen Vertreters oder seines ermächtigten Vertreters
+durch Quarantänevorschriften geregelt ist. In solchen Fällen darf die Kontrolle nur in
+Anwesenheit des diplomatischen Vertreters oder seines ermächtigten Vertreters
 stattfinden.
 Art. 37
 1. Die zum Haushalt eines diplomatischen Vertreters gehörenden Familienmitglieder geniessen, wenn sie nicht Angehörige des Empfangsstaats sind, die in den Artikeln 29 bis 36 bezeichneten Vorrechte und Immunitäten.
 2. Mitglieder des Verwaltungs- und technischen Personals der Mission und die zu
 ihrem Haushalt gehörenden Familienmitglieder geniessen, wenn sie weder Angehörige des Empfangsstaats noch in demselben ständig ansässig sind, die in den Artikeln 29 bis 35 bezeichneten Vorrechte und Immunitäten; jedoch sind ihre nicht in
-Ausübung ihrer dienstlichen Tätigkeit vorgenommenen Handlungen von der in Artikel 31 Ziffer 1 bezeichneten Immunität von der Zivil- und Verwaltungsgerichtsbarkeit des Empfangsstaats ausgeschlossen. Sie geniessen ferner die in Artikel 36 Ziffer
-1 bezeichneten Vorrechte in bezug auf Gegenstände, die anlässlich ihrer Ersteinrichtung eingeführt werden.
+Ausübung ihrer dienstlichen Tätigkeit vorgenommenen Handlungen von der in
+Artikel 31 Ziffer 1 bezeichneten Immunität von der Zivil- und Verwaltungsgerichtsbarkeit des Empfangsstaats ausgeschlossen. Sie geniessen ferner die in Artikel 36
+Ziffer 1 bezeichneten Vorrechte in Bezug auf Gegenstände, die anlässlich ihrer
+Ersteinrichtung eingeführt werden.
 3. Mitglieder des dienstlichen Hauspersonals der Mission, die weder Angehörige
 des Empfangsstaats noch in demselben ständig ansässig sind, geniessen Immunität
-in bezug auf ihre in Ausübung ihrer dienstlichen Tätigkeit vorgenommenen Handlungen, Befreiung von Steuern und sonstigen Abgaben auf ihre Dienstbezüge sowie
+in Bezug auf ihre in Ausübung ihrer dienstlichen Tätigkeit vorgenommenen Handlungen, Befreiung von Steuern und sonstigen Abgaben auf ihre Dienstbezüge sowie
 die in Artikel 33 vorgesehene Befreiung.
 4. Private Hausangestellte von Mitgliedern der Mission geniessen, wenn sie weder
 Angehörige des Empfangsstaats noch in demselben ständig ansässig sind, Befreiung
-von Steuern und sonstigen Abgaben auf die Bezüge, die sie auf Grund ihres Arbeitsverhältnisses erhalten. Im übrigen stehen ihnen Vorrechte und Immunitäten nur in
+von Steuern und sonstigen Abgaben auf die Bezüge, die sie auf Grund ihres Arbeitsverhältnisses erhalten. Im Übrigen stehen ihnen Vorrechte und Immunitäten nur in
 dem vom Empfangsstaat zugelassenen Umfang zu. Der Empfangsstaat darf jedoch
 seine Hoheitsgewalt über diese Personen nur so ausüben, dass er die Mission bei der
 Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
 Art. 38
 1. Soweit der Empfangsstaat nicht zusätzliche Vorrechte und Immunitäten gewährt,
 geniesst ein diplomatischer Vertreter, der Angehöriger dieses Staates oder in demselben ständig ansässig ist, Immunität von der Gerichtsbarkeit und Unverletzlichkeit
-lediglich in bezug auf seine in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Amtshandlungen.
+lediglich in Bezug auf seine in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Amtshandlungen.
 
 11
 
@@ -512,12 +525,13 @@ zu. Der Empfangsstaat darf jedoch seine Hoheitsgewalt über diese Personen nur s
 ausüben, dass er die Mission bei der Wahrnehmung ihrer Aufgaben nicht ungebührlich behindert.
 Art. 39
 1. Die Vorrechte und Immunitäten stehen den Berechtigten von dem Zeitpunkt an
-zu, in dem sie in das Hoheitsgebiet des Empfangsstaats einreisen, um dort ihren Posten anzutreten, oder, wenn sie sich bereits in diesem Hoheitsgebiet befinden, von
+zu, in dem sie in das Hoheitsgebiet des Empfangsstaats einreisen, um dort ihren
+Posten anzutreten, oder, wenn sie sich bereits in diesem Hoheitsgebiet befinden, von
 dem Zeitpunkt an, in dem ihre Ernennung dem Ministerium für Auswärtige Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten Ministerium notifiziert wird.
 2. Die Vorrechte und Immunitäten einer Person, deren dienstliche Tätigkeit beendet
 ist, werden normalerweise im Zeitpunkt der Ausreise oder aber des Ablaufs einer
 hierfür gewährten angemessenen Frist hinfällig; bis zu diesem Zeitpunkt bleiben sie
-bestehen, und zwar auch im Fall eines bewaffneten Konflikts. In bezug auf die von
+bestehen, und zwar auch im Fall eines bewaffneten Konflikts. In Bezug auf die von
 der betreffenden Person in Ausübung ihrer dienstlichen Tätigkeit als Mitglied der
 Mission vorgenommenen Handlungen bleibt jedoch die Immunität auch weiterhin
 bestehen.
@@ -533,7 +547,8 @@ Art. 40
 1. Reist ein diplomatischer Vertreter, um sein Amt anzutreten oder um auf seinen
 Posten oder in seinen Heimatstaat zurückzukehren, durch das Hoheitsgebiet eines
 dritten Staates, oder befindet er sich im Hoheitsgebiet dieses Staates, der erforderlichenfalls seinen Pass mit einem Sichtvermerk versehen hat, so gewährt ihm dieser
-Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige des diplomatischen Vertreters, denen Vorrechte und Immunitäten zustehen, ihn begleiten
+Staat Unverletzlichkeit und alle sonstigen für seine sichere Durchreise oder Rückkehr erforderlichen Immunitäten. Das gleiche gilt, wenn Familienangehörige des
+diplomatischen Vertreters, denen Vorrechte und Immunitäten zustehen, ihn begleiten
 oder wenn sie getrennt von ihm reisen, um sich zu ihm zu begeben oder in ihren
 Heimatstaat zurückzukehren.
 
@@ -544,18 +559,19 @@ Wiener Übereinkommen
 0.191.01
 
 2. Unter den Voraussetzungen der Ziffer 1 dürfen dritte Staaten auch die Reise von
-Mitgliedern des Verwaltungs- und technischen Personals und des dienstlichen
-Hauspersonals einer Mission sowie ihrer Familienangehörigen durch ihr Hoheitsgebiet nicht behindern.
-3. Dritte Staaten gewähren in bezug auf die amtliche Korrespondenz und sonstige
+Mitgliedern des Verwaltungs- und technischen Personals und des dienstlichen Hauspersonals einer Mission sowie ihrer Familienangehörigen durch ihr Hoheitsgebiet
+nicht behindern.
+3. Dritte Staaten gewähren in Bezug auf die amtliche Korrespondenz und sonstige
 amtliche Mitteilungen im Durchgangsverkehr, einschliesslich verschlüsselter Nachrichten, die gleiche Freiheit und den gleichen Schutz wie der Empfangsstaat. Diplomatischen Kurieren, deren Pass erforderlichenfalls mit einem Sichtvermerk versehen
 wurde, und dem diplomatischen Kuriergepäck im Durchgangsverkehr gewähren sie
 die gleiche Unverletzlichkeit und den gleichen Schutz, die der Empfangsstaat zu
 gewähren verpflichtet ist.
-4. Die Verpflichtungen dritter Staaten auf Grund der Ziffern 1, 2 und 3 gelten gegenüber den in jenen Ziffern bezeichneten Personen sowie in bezug auf amtliche
+4. Die Verpflichtungen dritter Staaten auf Grund der Ziffern 1, 2 und 3 gelten
+gegenüber den in jenen Ziffern bezeichneten Personen sowie in Bezug auf amtliche
 Mitteilungen und das diplomatische Kuriergepäck auch dann, wenn diese sich infolge höherer Gewalt im Hoheitsgebiet des dritten Staates befinden.
 Art. 41
-1. Alle Personen, die Vorrechte und Immunitäten geniessen, sind unbeschadet derselben verpflichtet, die Gesetze und anderen Rechtsvorschriften des Empfangsstaats
-zu beachten. Sie sind ferner verpflichtet, sich nicht in dessen innere Angelegenheiten einzumischen.
+1. Alle Personen, die Vorrechte und Immunitäten geniessen, sind unbeschadet
+derselben verpflichtet, die Gesetze und anderen Rechtsvorschriften des Empfangsstaats zu beachten. Sie sind ferner verpflichtet, sich nicht in dessen innere Angelegenheiten einzumischen.
 2. Alle Amtsgeschäfte mit dem Empfangsstaat, mit deren Wahrnehmung der Entsendestaat die Mission beauftragt, sind mit dem Ministerium für Auswärtige Angelegenheiten oder dem anderen in gegenseitigem Einvernehmen bestimmten Ministerium des Empfangsstaats zu führen oder über diese zu leiten.
 3. Die Räumlichkeiten der Mission dürfen nicht in einer Weise benutzt werden, die
 unvereinbar ist mit den Aufgaben der Mission, wie sie in diesem Übereinkommen,
@@ -627,20 +643,17 @@ günstigere Behandlung gewähren als es nach diesem Übereinkommen erforderlich 
 
 Art. 48
 Dieses Übereinkommen liegt für alle Mitgliedstaaten der Vereinten Nationen oder
-ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen Gerichtshofs4 und für jeden anderen Staat, den die Generalversammlung der Vereinten
-4
+ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen
 
 14
-
-SR 0.193.501
 
 Wiener Übereinkommen
 
 0.191.01
 
-Nationen einlädt, Vertragspartei des Übereinkommens zu werden, wie folgt zur Unterzeichnung auf: bis zum 31. Oktober 1961 im österreichischen Bundesministerium
-für Auswärtige Angelegenheiten und danach bis zum 31. März 1962 am Sitz der
-Vereinten Nationen in New York.
+Gerichtshofs4 und für jeden anderen Staat, den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei des Übereinkommens zu werden, wie folgt zur
+Unterzeichnung auf: bis zum 31. Oktober 1961 im österreichischen Bundesministerium für Auswärtige Angelegenheiten und danach bis zum 31. März 1962 am Sitz
+der Vereinten Nationen in New York.
 Art. 49
 Dieses Übereinkommen bedarf der Ratifizierung. Die Ratifikationsurkunden sind
 beim Generalsekretär der Vereinten Nationen zu hinterlegen.
@@ -648,7 +661,8 @@ Art. 50
 Dieses Übereinkommen liegt zum Beitritt für jeden Staat auf, der einer der in Artikel
 48 bezeichneten vier Kategorien angehört. Die Beitrittsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
 Art. 51
-1. Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der zweiundzwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der Vereinten Nationen in Kraft.
+1. Dieses Übereinkommen tritt am dreissigsten Tag nach Hinterlegung der zweiundzwanzigsten Ratifikations- oder Beitrittsurkunde beim Generalsekretär der
+Vereinten Nationen in Kraft.
 2. Für jeden Staat, der nach Hinterlegung der zweiundzwanzigsten Ratifikationsoder Beitrittsurkunde das Übereinkommen ratifiziert oder ihm beitritt, tritt es am
 dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 52
@@ -656,8 +670,7 @@ Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die einer
 Artikel 48 bezeichneten vier Kategorien angehören,
 a.
 
-die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der
-Ratitikations- oder Beitrittsurkunden gemäss den Artikeln 48, 49 und 50;
+die Unterzeichnungen dieses Übereinkommens und die Hinterlegung der Ratifikations- oder Beitrittsurkunden gemäss den Artikeln 48, 49 und 50;
 
 b.
 
@@ -666,19 +679,25 @@ den Tag, an dem dieses Übereinkommen gemäss Artikel 5 1 in Kraft tritt.
 Art. 53
 Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
 Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen Staaten,
-die einer der in Artikel 48 bezeichneten vier Kategorien angehören, beglaubigte Abschriften.
-Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
-befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
-Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
+die einer der in Artikel 48 bezeichneten vier Kategorien angehören, beglaubigte
+Abschriften.
+
+4
+
+SR 0.193.501
+
 15
 
 0.191.01
 
 Diplomatische Beziehungen
 
+Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
+befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
+Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Übereinkommens am 14. März 2003
+Geltungsbereich am 27. September 20065
 Vertragsstaaten
 
 Ratifikation
@@ -698,10 +717,10 @@ Aserbaidschan
 Äthiopien
 Australien**
 Bahamas**
-Bahrain*
+Bahrain* **
 Bangladesch
 Barbados
-Belarus*
+Belarus* **
 Belgien**
 Belize
 Benin
@@ -714,15 +733,6 @@ Bulgarien* **
 Burkina Faso
 Burundi
 Chile
-China*
-China (Taiwan)
-Costa Rica
-Côte d'Ivoire
-Dänemark**
-Deutschland**
-Dominica
-Dominikanische Republik
-Dschibuti
 
 6. Oktober
 9. Juni
@@ -753,19 +763,12 @@ Dschibuti
 4. Mai
 1. Mai
 9. Januar
-25. November
-19. Dezember
-9. November
-1. Oktober
-2. Oktober
-11. November
-24. November
-14. Januar
-2. November
+
+5
 
 16
 
-In-Kraft-Treten
+Inkrafttreten
 
 1965 B
 1964 B
@@ -796,15 +799,6 @@ In-Kraft-Treten
 1987 B
 1968 B
 1968
-1975 B
-1969
-1964
-1962 B
-1968
-1964
-1987 N
-1964
-1978 B
 
 5. November
 9. Juli
@@ -835,15 +829,9 @@ In-Kraft-Treten
 3. Juni
 31. Mai
 8. Februar
-25. Dezember
-18. Januar
-9. Dezember
-24. April
-1. November
-11. Dezember
-3. November
-24. April
-2. Dezember
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 1965
 1964
@@ -874,15 +862,6 @@ In-Kraft-Treten
 1987
 1968
 1968
-1975
-1970
-1964
-1964
-1968
-1964
-1978
-1964
-1978
 
 0.191.01
 
@@ -894,6 +873,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+China*
+China (Taiwan)
+Costa Rica
+Côte d’Ivoire
+Dänemark**
+Deutschland* **
+Dominica
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -929,16 +917,16 @@ Kambodscha*
 Kamerun
 Kanada**
 Kap Verde
-Kasachstan
-Katar*
-Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
 
+25. November
+19. Dezember
+9. November
+1. Oktober
+2. Oktober
+11. November
+24. November
+14. Januar
+2. November
 21. September
 9. Dezember
 14. Januar
@@ -974,18 +962,18 @@ Korea (Nord-)
 4. März
 26. Mai
 30. Juli
-5. Januar
-6. Juni
-1. Juli
-7. Oktober
-2. April
-5. April
-11. März
-19. Juli
-29. Oktober
 
-In-Kraft-Treten
+Inkrafttreten
 
+1975 B
+1969
+1964
+1962 B
+1968
+1964
+1987 N
+1964
+1978 B
 1964
 1965 B
 1997 B
@@ -1021,16 +1009,16 @@ In-Kraft-Treten
 1977 B
 1966
 1979 B
-1994 B
-1986 B
-1965 B
-1994 B
-1982 N
-1973
-1963 B
-1965
-1980 B
 
+25. Dezember
+18. Januar
+9. Dezember
+24. April
+1. November
+11. Dezember
+3. November
+24. April
+2. Dezember
 21. Oktober
 8. Januar
 13. Februar
@@ -1066,16 +1054,16 @@ In-Kraft-Treten
 3. April
 25. Juni
 29. August
-4. Februar
-6. Juli
-31. Juli
-6. November
-12. Juli
-5. Mai
-24. April
-18. August
-28. November
 
+1975
+1970
+1964
+1964
+1968
+1964
+1978
+1964
+1978
 1964
 1966
 1997
@@ -1111,16 +1099,6 @@ In-Kraft-Treten
 1977
 1966
 1979
-1994
-1986
-1965
-1994
-1979
-1973
-1964
-1965
-1980
-
 17
 
 0.191.01
@@ -1133,6 +1111,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kasachstan
+Katar*
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1159,25 +1147,25 @@ Mazedonien
 Mexiko
 Mikronesien
 Moldau
-Mongolei**
+Monaco
+Mongolei* **
 Mosambik
 Myanmar
 Namibia
 Nauru
 Nepal*
 Neuseeland**
-Nicaragua
-Niederlande* **
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Panama
-Papua-Neuguinea
 
+5. Januar
+6. Juni
+1. Juli
+7. Oktober
+2. April
+5. April
+27. September
+11. März
+19. Juli
+29. Oktober
 28. Dezember
 12. Oktober
 26. September
@@ -1204,6 +1192,7 @@ Papua-Neuguinea
 16. Juni
 29. April
 26. Januar
+4. Oktober
 5. Januar
 18. November
 7. März
@@ -1211,22 +1200,21 @@ Papua-Neuguinea
 5. Mai
 28. September
 23. September
-31. Oktober
-7. September
-7. September
-5. Dezember
-19. Juni
-24. Oktober
-31. Mai
-28. April
-29. März
-4. Dezember
-4. Dezember
 
 18
 
-In-Kraft-Treten
+Inkrafttreten
 
+1994 B
+1986 B
+1965 B
+1994 B
+1982 N
+1973
+2004 B
+1963 B
+1965
+1980 B
 1970
 1992 N
 1963
@@ -1253,6 +1241,7 @@ In-Kraft-Treten
 1965
 1991 B
 1993 B
+2005 B
 1967 B
 1981 B
 1980 B
@@ -1260,18 +1249,17 @@ In-Kraft-Treten
 1978 N
 1965 B
 1970
-1975 B
-1984 B
-1984 B
-1962 B
-1967
-1967
-1974 B
-1966
-1962
-1963
-1975 N
 
+4. Februar
+6. Juli
+31. Juli
+6. November
+12. Juli
+5. Mai
+27. Oktober
+24. April
+18. August
+28. November
 27. Januar
 8. Oktober
 24. April
@@ -1298,6 +1286,7 @@ In-Kraft-Treten
 16. Juli
 29. Mai
 25. Februar
+3. November
 4. Februar
 18. Dezember
 6. April
@@ -1305,18 +1294,17 @@ In-Kraft-Treten
 31. Januar
 28. Oktober
 23. Oktober
-30. November
-7. Oktober
-7. Oktober
-24. April
-19. Juli
-23. November
-30. Juni
-28. Mai
-24. April
-24. April
-16. September
 
+1994
+1986
+1965
+1994
+1979
+1973
+2004
+1964
+1965
+1980
 1971
 1991
 1964
@@ -1343,6 +1331,7 @@ In-Kraft-Treten
 1965
 1991
 1993
+2005
 1967
 1981
 1980
@@ -1350,17 +1339,6 @@ In-Kraft-Treten
 1978
 1965
 1970
-1975
-1984
-1984
-1964
-1967
-1967
-1974
-1966
-1964
-1964
-1975
 
 0.191.01
 
@@ -1372,22 +1350,42 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Nicaragua
+31. Oktober
+Niederlande* **
+7. September
+Niger
+5. Dezember
+Nigeria
+19. Juni
+Norwegen
+24. Oktober
+Oman
+31. Mai
+Österreich
+28. April
+Pakistan
+29. März
+Panama
+4. Dezember
+Papua-Neuguinea
+4. Dezember
 Paraguay
 23. Dezember
 Peru
 18. Dezember
 Philippinen
 15. November
-19. April
 Polen**
+19. April
 Portugal
 11. September
 Ruanda
 15. April
 Rumänien
 15. November
+Russland**
 25. März
-Russland* **
 Sambia
 16. Juni
 Samoa
@@ -1396,15 +1394,15 @@ San Marino
 8. September
 São Tomé und Príncipe
 3. Mai
-10. Februar
 Saudi-Arabien*
+10. Februar
 Schweden
 21. März
 Schweiz
 30. Oktober
 Senegal
 12. Oktober
-Serbien und Montenegro
+Serbien
 12. März
 Seychellen
 29. Mai
@@ -1412,6 +1410,8 @@ Sierra Leone
 13. August
 Simbabwe
 13. Mai
+Singapur
+1. April
 Slowakei
 28. Mai
 Slowenien
@@ -1427,41 +1427,29 @@ St. Lucia
 St. Vincent und die Grenadinen 27. April
 Südafrika
 21. August
-13. April
 Sudan*
+13. April
 Suriname
 28. Oktober
 Swasiland
 25. April
-4. August
 Syrien*
+4. August
 Tadschikistan
 6. Mai
-5. November
-Tansania**
-23. Januar
-Thailand**
-Togo
-27. November
-31. Januar
-Tonga**
-Trinidad und Tobago
-19. Oktober
-Tschad
-3. November
-Tschechische Republik
-22. Februar
-Tunesien
-24. Januar
-Türkei
-6. März
-Turkmenistan
-25. September
-Tuvalu
-15. September
 
-In-Kraft-Treten
+Inkrafttreten
 
+1975 B
+1984 B
+1962 B
+1967
+1967
+1974 B
+1966
+1962
+1963
+1975 N
 1969 B
 1968 B
 1965
@@ -1482,6 +1470,7 @@ In-Kraft-Treten
 1979 B
 1962 B
 1991 B
+2005 B
 1993 N
 1992 N
 1968 B
@@ -1495,18 +1484,17 @@ In-Kraft-Treten
 1969 B
 1978 B
 1996 B
-1962
-1985
-1970 B
-1973 N
-1965 B
-1977 B
-1993 N
-1968 B
-1985 B
-1996 B
-1982 N
 
+30. November
+7. Oktober
+24. April
+19. Juli
+23. November
+30. Juni
+28. Mai
+24. April
+24. April
+16. September
 22. Januar
 17. Januar
 15. Dezember
@@ -1527,6 +1515,7 @@ In-Kraft-Treten
 28. Juni
 24. April
 12. Juni
+1. Mai
 1. Januar
 25. Juni
 28. April
@@ -1540,18 +1529,17 @@ In-Kraft-Treten
 25. Mai
 3. September
 5. Juni
-24. April
-22. Februar
-27. Dezember
-4. Juni
-18. November
-3. Dezember
-1. Januar
-23. Februar
-5. April
-25. Oktober
-23. Oktober
 
+1975
+1984
+1964
+1967
+1967
+1974
+1966
+1964
+1964
+1975
 1970
 1969
 1965
@@ -1572,6 +1560,7 @@ In-Kraft-Treten
 1979
 1964
 1991
+2005
 1993
 1991
 1968
@@ -1585,18 +1574,6 @@ In-Kraft-Treten
 1969
 1978
 1996
-1964
-1985
-1970
-1970
-1965
-1977
-1993
-1968
-1985
-1996
-1978
-
 19
 
 0.191.01
@@ -1609,6 +1586,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Tansania**
+Thailand**
+Timor-Leste
+Togo
+Tonga**
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
 Uganda
 Ukraine* **
 Ungarn**
@@ -1622,6 +1611,18 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+5. November
+23. Januar
+30. Januar
+27. November
+31. Januar
+19. Oktober
+3. November
+22. Februar
+24. Januar
+6. März
+25. September
+15. September
 15. April
 12. Juni
 24. September
@@ -1635,10 +1636,23 @@ Zypern
 19. März
 10. September
 
-*
+* Vorbehalte und Erklärungen.
+** Einwendungen.
 
-In-Kraft-Treten
+Inkrafttreten
 
+1962
+1985
+2004 B
+1970 B
+1973 N
+1965 B
+1977 B
+1993 N
+1968 B
+1985 B
+1996 B
+1982 N
 1965 B
 1964
 1965
@@ -1652,6 +1666,18 @@ In-Kraft-Treten
 1973
 1968 B
 
+24. April
+22. Februar
+29. Februar
+27. Dezember
+4. Juni
+18. November
+3. Dezember
+1. Januar
+23. Februar
+5. April
+25. Oktober
+23. Oktober
 15. Mai
 12. Juli
 24. Oktober
@@ -1665,6 +1691,18 @@ In-Kraft-Treten
 18. April
 10. Oktober
 
+1964
+1985
+2004
+1970
+1970
+1965
+1977
+1993
+1968
+1985
+1996
+1978
 1965
 1964
 1965
@@ -1678,497 +1716,8 @@ In-Kraft-Treten
 1973
 1968
 
-Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-** Einwendungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Ägypten
-Artikel 3 7 Ziffer 2 findet keine Anwendung.
-Bahrain
-In bezug auf Artikel 2 7 Ziffer 3 betreffend das « diplomatische Kuriergepäck» behält sich die Regierung des Staates Bahrain das Recht vor, das diplomatische Kuriergepäck zu öffnen, wenn ernstliche Gründe zu der Annahme bestehen, dass es
-Gegenstände enthält, deren Einfuhr oder Ausfuhr gesetzlich verboten ist.
-Belarus
-Betrifft Artikel 11 Ziffer 1: Entsprechend dem Grundsatz der Gleichberechtigung
-der Staaten ist Belarus der Ansicht, dass jede Meinungsverschiedenheit über die
-Personalstärke einer diplomatischen Vertretung durch Vereinbarung zwischen dem
-Entsendestaat und dem Empfangsstaat zu regeln ist.
-Botsuana
-Artikel 37 sollte nur auf Grund des Gegenrechts Anwendung finden.
-Bulgarien
-Der von diesem Staat gemachte Vorbehalt entspricht demjenigen von Belarus.
-China
-Die Regierung der Volksrepublik China macht Vorbehalte zu den Bestimmungen
-über die Nuntien und Vertreter des Heiligen Stuhls in den Artikeln 14 und 16.
 20
-
-Wiener Übereinkommen
-
-0.191.01
-
-Frankreich
-Die Regierung der französischen Republik ist der Ansicht, dass Artikel 38 Ziffer 1
-in dem Sinne auszulegen ist, dass dem diplomatischen Vertreter, welcher die Staatszugehörigkeit des Staates besitzt, in welchem er akkreditiert ist, oder der in diesem
-Staat seinen ständigen Wohnsitz hat, eine auf die in Ausübung seiner dienstlichen
-Tätigkeit beschränkte Immunität der Gerichtsbarkeit und Unverletzlichkeit gewährt
-werden soll.
-Die französische Regierung erklärt ausserdem, dass die Bestimmungen der geltenden zweiseitigen Verträge zwischen Frankreich und fremden Staaten durch dieses
-Übereinkommen nicht berührt werden.
-Irak
-Unter dem Vorbehalt, dass Artikel 37 Ziffer 2 auf Grund der Gegenseitigkeit angewendet wird.
-Japan
-Es versteht sich, dass die in Artikel 34 Buchstabe a bezeichneten Steuern die von
-besonderen Stellen auf Grund der japanischen Rechtsvorschriften eingezogenen
-Steuern einschliessen, sofern sie normalerweise im Preis von Waren oder Dienstleistungen enthalten sind. Beispielsweise überträgt das Reisesteuergesetz den Eisenbahn-, Schiffahrts- und Luftverkehrsgesellschaften die besondere Aufgabe, die Reisesteuer einzuziehen. Benutzer von Schienen-, Wasser- und Luftfahrzeugen, welche
-gesetzlich verpflichtet sind, die Steuer für ihre Reisen innerhalb Japans zu zahlen,
-müssen normalerweise Fahr- und Flugscheine zu einem Preis kaufen, in dem die
-Steuer enthalten ist, ohne dass ihnen der auf die Steuer entfallende Betrag eigens
-mitgeteilt wird. Demgemäss gelten die von besonderen Stellen eingezogenen Steuern, wie zum Beispiel die Reisesteuer, als normalerweise im Preis von Waren oder
-Dienstleistungen enthaltene indirekte Steuern im Sinne des Artikels 34 Buchstabe a.
-Jemen
-1. Die Jemenitische Arabische Republik ist berechtigt, die von den diplomatischen
-Missionen und ihren Mitgliedern eingeführten Nahrungsmittel zu inspizieren, um
-sich zu versichern, dass sie mit den quantitativen und qualitativen Angaben der den
-Zollbehörden und dem Protokolidienst des Aussenministeriums unterbreiteten Liste,
-im Hinblick auf die Befreiung von den Zöllen auf diesen Einfuhren gemäss Artikel
-36 des Übereinkommens, übereinstimmen.
-2. Wenn ernstliche und haltbare Gründe zu der Annahme bestehen, dass das diplomatische Kuriergepäck andere als die in Artikel 27 Ziffer 4 des Übereinkommens
-genannten Gegenstände oder Lebensmittel enthält, behält sich die Jemenitische Arabische Republik das Recht vor, die Öffnung des Gepäcks in Anwesenheit eines Vertreters der betroffenen diplomatischen Mission zu verlangen; im Falle der Weigerung von seiten der Mission wird das Gepäck an den Absender zurückgeschickt.
-3. Die Jemenitische Arabische Republik erklärt Vorbehalte in bezug auf Artikel 37
-Ziffer 2 des Übereinkommens bezüglich der Vorrechte und Immunitäten der Mit-
-
-21
-
-0.191.01
-
-Diplomatische Beziehungen
-
-glieder des Verwaltungs- und technischen Personals und hält sich nur aufgrund der
-Gegenseitigkeit gebunden, diese Vorschriften anzuwenden.
-Kambodscha
-Die in Artikel 37 Ziffer 2 des Übereinkommens vorgesehenen diplomatischen Immunitäten und Vorrechte, die Gewohnheitsrecht und Staatenpraxis den Missionschefs und den Mitgliedern des diplomatischen Personals der Mission zuerkennen
-und zugestehen, können von der Regierung des Königreichs Kambodscha anderen
-Gruppen des Personals der Mission, einschliesslich ihres Verwaltungs- und technischen Personals, nicht zuerkannt werden.
-Katar
-Artikel 27 Ziffer 3. Die Regierung des Staates Katar behält sich das Recht vor, das
-diplomatische Kuriergepäck in den beiden folgenden Fällen zu öffnen:
-1.
-
-Wenn mit dem diplomatischen Kuriergepäck, auf frischer Tat betroffen, zu
-unerlaubten und mit den Zielen der entsprechenden Vorschrift bezüglich
-Immunität unvereinbaren Zwecken aus der Tatsache folgend Missbrauch in
-Verletzung der durch das Übereinkommen auferlegten Verpflichtungen sowie des Völkerrechts und der Übung betrieben wird, dass das diplomatische
-Kuriergepäck andere Gegenstände als die in Ziffer 4 des erwähnten Artikels
-genannten diplomatischen Schriftstücke oder für den amtlichen Gebrauch
-bestimmten Gegenstände enthält.
-In einem solchen Fall wird eine Notifizierung gleichzeitig an das Aussenministerium und die interessierte Mission gemacht. Das Kuriergepäck wird nur
-mit Zustimmung des Aussenministeriums geöffnet.
-Die eingeschmuggelten Gegenstände werden in Anwesenheit eines Vertreters des Ministeriums und der Mission beschlagnahmt.
-
-2.
-
-Wenn ernstliche Gründe oder starke Vermutungen zu der Annahme bestehen, dass solche Verletzungen begangen worden sind.
-In einem solchen Fall wird das diplomatische Kuriergepäck nur mit Zustimmung des Aussenministeriums und in Anwesenheit eines Mitgliedes der interessierten Mission geöffnet. Wenn die Bewilligung zur Öffnung des diplomatischen Kuriergepäcks nicht erteilt wird, wird das Gepäck an seinen
-Herkunftsort zurückgeschickt.
-
-Artikel 37 Ziffer 2. Der Staat Katar ist durch Artikel 37 Ziffer 2 nicht gebunden.
-Kuwait
-In Fällen, in denen nach Ansicht des Staates Kuwait Grund zu der Annahme besteht,
-dass eine Kuriersendung Gegenstände enthält, die nach Artikel 27 Ziffer 4 des Übereinkommens nicht als Kuriersendung versandt werden dürfen, betrachtet der Staat
-Kuwait sich als berechtigt, die Öffnung der Kuriersendung in Anwesenheit eines
-Vertreters der betreffenden diplomatischen Mission zu verlangen. Lehnen die Behörden des Absendestaates dieses Verlangen ab, so wird die Kuriersendung an ihren
-Ursprungsort zurückgesandt.
-
-22
-
-Wiener Übereinkommen
-
-0.191.01
-
-Libyen
-Libyen ist durch Artikel 37 Ziffer 3 des Übereinkommens nur auf der Grundlage der
-Gegenseitigkeit gebunden.
-Falls die Behörden Libyens ernstliche Gründe zu der Annahme haben, dass ein diplomatisches Kuriergepäck Gegenstände enthält, die nach Artikel 27 Ziffer 4 des
-Übereinkommens nicht in diplomatischem Kuriergepäck versandt werden dürfen,
-behält sich Libyen das Recht vor, die Öffnung des Kuriergepäcks in Anwesenheit
-eines amtlichen Vertreters der betreffenden diplomatischen Mission zu verlangen.
-Lehnen die Behörden des Entsendestaats dieses Verlangen ab, so wird das diplomatische Kuriergepäck an seinen Ursprungsort zurückgesandt.
-Malta
-Die Regierung von Malta erklärt, dass Artikel 37 Ziffer 2 auf Grund der Gegenseitigkeit angewendet wird.
-Marokko
-Das Königreich Marokko tritt dem Übereinkommen bei, unter dem Vorbehalt, dass
-Artikel 3 7 Ziffer 2 keine Anwendung findet.
-Nepal
-Betrifft Artikel 8 Ziffer 3: Für die Ernennung eines Angehörigen eines dritten Staates, der nicht gleichzeitig Angehöriger des Entsendestaates ist, zum diplomatischen
-Personal einer Mission in Nepal, ist die vorherige Zustimmung der Königlich Nepalesischen Regierung erforderlich.
-Niederlande
-1. Bei seinem Beitritt zum Wiener Übereinkommen über diplomatische Beziehungen erklärt das Königreich der Niederlande, dass es die Worte «erwerben nicht lediglich Kraft der Rechtsvorschriften des Empfangsstaates dessen Staatsangehörigkeit» im Artikel II des Fakultativprotokolls5 über den Erwerb der Staatsangehörigkeit so auslegt, dass der Erwerb der Staatsangehörigkeit durch Abstammung nicht
-mit dem Erwerb der Staatsangehörigkeit lediglich Kraft der Rechtsvorschriften des
-Empfangsstaates gleichzusetzen ist.
-2. Das Übereinkommen gilt für das Königreich in Europa und die Niederländischen
-Antillen.
-Das Übereinkommen gilt für Aruba.
-Russland
-Der von diesem Staat geltend gemachte Vorbehalt ist gleichlautend wie derjenige
-von Belarus.
-
-5
-
-SR 0.191.021
-
-23
-
-0.191.01
-
-Diplomatische Beziehungen
-
-Saudi-Arabien
-Wenn die Behörden des Königreiches Saudi-Arabien den Verdacht hegen, dass das
-diplomatische Kuriergepäck oder jedes auf diesem Wege versandte Paket Gegenstände enthält, die nicht als Kuriersendung versandt werden dürfen, können sie die
-Öffnung der Kuriersendung in ihrer Anwesenheit und deren eines durch die betreffende diplomatische Mission ernannten Vertreters verlangen. Bei Ablehnung wird
-das Kuriergepäck zurückgesandt.
-Sudan
-Die in Artikel 37 Absatz 2 des Wiener Übereinkommens von 1961 über diplomatische Beziehungen vorgesehenen diplomatischen Vorrechte und Immunitäten, die
-Gewohnheitsrecht und Staatenpraxis den Missionschefs und den Mitgliedern des diplomatischen Personals der Mission zuerkennen und zugestehen, werden von der
-Regierung der Demokratischen Republik Sudan anderen Gruppen des Personals der
-Mission nur auf Grund der Gegenseitigkeit gewährt.
-Die Regierung der Demokratischen Republik Sudan behält sich das Recht vor, Artikel 38 in dem Sinn auszulegen, dass dem diplomatischen Vertreter, welcher die sudanesische Staatsangehörigkeit besitzt oder der im Sudan ständig ansässig ist, weder
-Immunität von der Gerichtsbarkeit noch Unverletzlichkeit zu gewähren sind, sogar
-wenn die bestrittenen Handlungen offizielle Handlungen sind, die von dem betreffenden diplomatischen Vertreter in Ausübung seiner dienstlichen Tätigkeit vorgenommen wurden.
-Syrien
-Die in Artikel 36 Ziffer 1 vorgesehenen Befreiungen gelten für das Verwaltungsund technische Personal der Missionen nur während der ersten sechs Monate nach
-der Ankunft in Syrien.
-Ukraine
-Der von diesem Staat geltend gemachte Vorbehalt ist gleichlautend wie derjenige
-von Belarus.
-Venezuela
-1. Gemäss Artikel 2 der Gesetzesverordnung vom 23. Mai 1876 untersagt Venezuela die Wahrnehmung diplomatischer und konsularischer Aufgaben durch ein und
-dieselbe Person. Es kann daher Artikel 3 Ziffer 2 des obenerwähnten Übereinkommens nicht annehmen. 2. Nach dem geltenden venezolanischen Recht können Vorrechte und Immunitäten nicht auf das Verwaltungs- und technische Personal oder
-das dienstliche Hauspersonal ausgedehnt werden; aus diesem Grund nimmt Venezuela Artikel 37 Ziffern 2, 3 und 4 des gleichen Übereinkommens nicht an. 3. Nach
-der Verfassung von Venezuela sind alle venezolanischen Staatsangehörigen vor dem
-Gesetz gleich, und niemand darf Sondervorrechte geniessen. Venezuela macht daher
-zu Artikel 38 des Übereinkommens einen ausdrücklichen Vorbehalt.
-
-24
-
-Wiener Übereinkommen
-
-0.191.01
-
-Vietnam
-Die Massgabe der nach Artikel 37 Absatz 2 des Übereinkommens den Mitgliedern
-des Verwaltungs- und technischen Personals und ihren Familienmitgliedern gewährten Vorrechte und Immunitäten sollte von den betreffenden Staaten genau vereinbart werden.
-
-Einwendungen
-Australien
-Die australische Regierung betrachtet die Erklärungen von Belarus, der Ukraine,
-Russlands und der Mongolischen Volksrepublik zu Artikel 11 Absatz 1 nicht als
-Änderung von Rechten oder Pflichten auf Grund dieses Absatzes.
-Die australische Regierung erklärt, dass sie den Vorbehalt Ägyptens und Kampucheas zu Artikel 37 Absatz 2 des Übereinkommens nicht als rechtsgültig betrachtet.
-Die australische Regierung erklärt, dass sie die Vorbehalte Marokkos zu Artikel 37
-Absatz 2 des Wiener Übereinkommens über diplomatische Beziehungen nicht als
-rechtsgültig betrachtet.
-Die australische Regierung betrachtet die Vorbehalte des Staates Katar und der Jemenitischen Arabischen Republik zu Artikel 27 des Übereinkommens bezüglich des
-diplomatischen Kuriergepäcks nicht als rechtsgültig.
-Bahamas
-Gleiche Einwendungen wie Grossbritannien.
-Belarus
-1. Die Regierung von Belarus erkennt die von der katarischen Regierung hinsichtlich von Artikel 27 Absatz 3 und Artikel 37 Absatz 2 des Übereinkommens angebrachten Vorbehalte nicht an. Die Regierung von Belarus hält diese Vorbehalte in
-dem Mass für unerlaubt, als sie mit den Zielen des Übereinkommens unvereinbar
-sind.
-2. Die Regierung von Belarus betrachtet die von der jemenitischen Regierung zu
-den Artikeln 27, 36 und 37 des Übereinkommens angebrachten Vorbehalte in dem
-Mass für unerlaubt, als sie mit den Zielen des Übereinkommens unvereinbar sind.
-Belgien
-Die belgische Regierung betrachtet die Erklärung von Belarus, der Mongolischen
-Volksrepublik, der Ukraine und Russlands zu Artikel 11 Absatz 1 als unvereinbar
-mit Buchstaben und Geist des Übereinkommens; nach Auffassung der belgischen
-Regierung bewirkt sie keine Änderung der Rechte oder Pflichten aufgrund jenes Absatzes.
-Die Regierung des Königreichs Belgien erhebt Einspruch gegen die Vorbehalte
-Bahrains zu Artikel 27 Absatz 3 und Ägyptens, Kampucheas und Marokkos zu Arti25
-
-0.191.01
-
-Diplomatische Beziehungen
-
-kel 3 7 Absatz 2. Die belgische Regierung ist jedoch der Auffassung, dass das Übereinkommen zwischen ihr und den genannten Staaten in Kraft bleibt, abgesehen von
-den Bestimmungen, die jeweils Gegenstand dieser Vorbehalte sind.
-Bulgarien
-Die Regierung der Volksrepublik Bulgarien kann den Vorbehalt der bahrainischen
-Regierung zu Artikel 27 Absatz 3 des Wiener Übereinkommens über diplomatische
-Beziehungen nicht als wirksam ansehen.
-Die bulgarische Regierung betrachtet sich durch den Vorbehalt Libyens in bezug auf
-die Anwendung des Artikels 27 Absatz 3 des Wiener Übereinkommens über diplomatische Beziehungen nicht als gebunden.
-Die Regierung der Volksrepublik Bulgarien betrachtet sich durch den von der Regierung des Königreichs Saudi-Arabien beim Beitritt zu dem Wiener Übereinkommen über diplomatische Beziehungen angebrachten Vorbehalt über die Immunität
-des diplomatischen Kuriergepäcks und das Recht der zuständigen Behörden des Königreichs Saudi-Arabien, die Öffnung des diplomatischen Kuriergepäcks und bei
-Weigerung der betreffenden diplomatischen Mission seine Zurücksendung zu verlangen, nicht als gebunden.
-Die Regierung der Volksrepublik Bulgarien vertritt die Auffassung, dass der Vorbehalt gegen Artikel 27 Absatz 4 des Übereinkommens von 1961 über diplomatische
-Beziehungen verstösst.
-Dänemark
-Nach Auffassung der Regierung von Dänemark bewirkt die Erklärung der Volksrepublik Bulgarien, von Belarus, der Mongolischen Volksrepublik, der Ukraine und
-Russlands zu Artikel 11 Absatz 1 des Wiener Übereinkommens über diplomatische
-Beziehungen keine Änderung der sich aus dem genannten Absatz ergebenden
-Rechte oder Pflichten. Ferner ist nach Auffassung der Regierung von Dänemark der
-Vorbehalt Ägyptens, Kampucheas und Marokkos zu Artikel 37 Absatz 2 nicht gültig. Die vorliegende Erklärung ist jedoch nicht so anzusehen, als schliesse sie das
-Inkrafttreten des Übereinkommens zwischen Dänemark und den genannten Staaten
-aus.
-Deutschland
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt Russlands,
-von Belarus und der Ukraine zu Artikel 11 des Übereinkommens als mit Inhalt und
-Sinn des Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet die Vorbehalte Ägyptens
-und Kampucheas zu Artikel 37 Absatz 2 des Wiener Übereinkommens über diplomatische Beziehungen vom 18. April 1961 als mit Inhalt und Sinn des genannten
-Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt der Mongolischen Volksrepublik zu Artikel 11 des Wiener Übereinkommens über diplomatische Beziehungen vom 18. April 1961 als mit dem Inhalt und Sinn des Übereinkommens unvereinbar.
-26
-
-Wiener Übereinkommen
-
-0.191.01
-
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt der Volksrepublik Bulgarien zu Artikel 11 Absatz 1 des Wiener Übereinkommens vom 18.
-April 1961 über diplomatische Beziehungen als mit dem Inhalt und Sinn des Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet den vom Königreich Marokko am 19. Juni 1968 zu Artikel 37 Absatz 2 des Wiener Übereinkommens über
-diplomatische Beziehungen vom 18. April 1961 angemeldeten Vorbehalt als mit Inhalt und Sinn des Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt der bahrainischen Regierung zu Artikel 27 Absatz 3 des Wiener Übereinkommens vom 18.
-April 1961 über diplomatische Beziehungen als mit Ziel und Zweck des Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt Libyens
-zu Artikel 27 des Wiener Übereinkommens vom 18. April 1961 über diplomatische
-Beziehungen nicht als rechtsgültig. Diese Erklärung ist nicht so auszulegen, als verhindere sie das Inkrafttreten des Übereinkommens zwischen der Bundesrepublik
-Deutschland und Libyen.
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt der Syrischen Arabischen Republik zu Artikel 36 Absatz 1 des Wiener Übereinkommens
-vom 18. April 1961 über diplomatische Beziehungen nicht als rechtsgültig. Diese
-Erklärung ist nicht so auszulegen, als verhindere sie das Inkrafttreten des Übereinkommens zwischen der Bundesrepublik Deutschland und der Syrischen Arabischen
-Republik.
-Die Regierung der Bundesrepublik Deutschland betrachtet die Erklärung der Sozialistischen Republik Vietnam zu Artikel 37 Absatz 2 des Wiener Übereinkommens
-vom 18. April 1961 über diplomatische Beziehungen als mit Ziel und Zweck des
-Übereinkommens unvereinbar.
-Die Regierung der Bundesrepublik Deutschland betrachtet den Vorbehalt des Königreichs Saudi-Arabien zu Artikel 27 des Wiener Übereinkommens vom 18. April
-1961 über diplomatische Beziehungen nicht als rechtsgültig. Diese Erklärung ist
-nicht so auszulegen, als verhindere sie das Inkrafttreten des Übereinkommens zwischen der Bundesrepublik Deutschland und dem Königreich Saudi-Arabien.
-Die Regierung der Bundesrepublik Deutschland betrachtet die Vorbehalte der Demokratischen Republik Sudan zu den Artikeln 37 Absatz 2 und 38 des Wiener
-Übereinkommens über diplomatische Beziehungen vom 18. April 1961 als mit Ziel
-und Zweck des Übereinkommens unvereinbar. Diese Erklärung ist nicht so auszulegen, als verhindere sie das Inkrafttreten des Übereinkommens zwischen der Bundesrepublik Deutschland und der Demokratischen Republik Sudan.
-Die Regierung der Bundesrepublik Deutschland lehnt die Vorbehalte der Jemenitischen Arabischen Republik und des Staates Katar zu den Artikeln 27 Absatz 3 und
-37 Absatz 2 des Übereinkommens als mit dessen Ziel und Zweck unvereinbar ab.
-
-27
-
-0.191.01
-
-Diplomatische Beziehungen
-
-Frankreich
-Die Regierung der Französischen Republik ist nicht der Ansicht, dass die von der
-Volksrepublik Bulgarien, der Mongolischen Volksrepublik, von Belarus, der Ukraine und Russland abgegebenen Erklärungen zu Artikel 11. Absatz 1 Rechte oder
-Pflichten aufgrund jenes Absatzes ändern.
-Die Regierung der Französischen Republik betrachtet den Vorbehalt des Staates
-Kuwait zu Artikel 27 Absatz 4 nicht als rechtswirksam.
-Die Regierung der Französischen Republik betrachtet die Vorbehalte der Regierung
-Kampucheas, der Regierung des Königreichs Marokko und der Regierung Ägyptens
-zu Artikel 37 Absatz 2 nicht als rechtswirksam.
-Die Regierung der Französischen Republik betrachtet den Vorbehalt der Regierung
-der Jemenitischen Arabischen Republik, welche die Bitte um Öffnung und die
-Rücksendung von diplomatischem Kuriergepäck an seinen Absender erlauben soll,
-nicht als rechtswirksam. Die Regierung der Französischen Republik betrachtet diesen, wie auch jeden analogen Vorbehalt, als mit dem Inhalt und Sinn des Übereinkommens unvereinbar.
-Diese Erklärungen gelten nicht als Hindernis für das Inkrafttreten des Übereinkommens zwischen der Französischen Republik und den genannten Staaten.
-Griechenland
-Die griechische Regierung kann den Vorbehalt Bulgariens, der Mongolei, von Belarus, der Ukraine und Russlands zu Artikel 11 Absatz 1 des Übereinkommens sowie
-den Vorbehalt Kampucheas, Marokkos und Ägyptens zu Artikel 37 Absatz 2 des
-Übereinkommens nicht annehmen.
-Haiti
-Die haitianische Regierung vertritt die Auffassung, dass der Vorbehalt der Regierung von Bahrain hinsichtlich der Unverletzlichkeit der diplomatischen Korrespondenz die Wirksamkeit des Übereinkommens zunichte machen kann, ist es doch eines
-der Hauptziele des Übereinkommens, gewissen Praktiken, welche die Wahrnehmung
-der den Diplomaten übertragenen Aufgaben behindern, ein Ende zu bereiten.
-Irland
-Die Regierung Irlands erhebt Einspruch gegen die Vorbehalte der Regierung der
-Volksrepublik China zu den Bestimmungen der Artikel 14 und 16 des Wiener Übereinkommens über diplomatische Beziehungen betreffend Nuntien und den Vertreter
-des Heiligen Stuhls. Die Regierung Irlands betrachtet die Vorbehalte nicht als Änderung von Rechten und Pflichten aus diesen Artikeln.
-Diese Erklärung ist nicht so anzusehen, als verhindere sie das Inkrafttreten des
-Übereinkommens zwischen Irland und der Volksrepublik China.
-Japan
-Bezüglich der Ziffern 3 und 4 von Artikel 27 des Übereinkommens ist die japanische Regierung der Ansicht, dass der Schutz der diplomatischen Schriftstücke mit-
-
-28
-
-Wiener Übereinkommen
-
-0.191.01
-
-tels des diplomatischen Kuriergepäcks ein wichtiges Element im Rahmen des Übereinkommens darstellt und dass jeder Vorbehalt, der darauf abzielt, einem Empfangsstaat zu ermöglichen, diplomatisches Kuriergepäck ohne die Zustimmung des Entsendestaates zu öffnen, mit dem Zweck und Ziel des Übereinkommens unvereinbar
-ist.
-Folglich betrachtet die japanische Regierung die Vorbehalte Bahrains vom 2. November 1971 und Katars vom 6. Juni 1986 zu Artikel 27 des Übereinkommens nicht
-als rechtsgültig. Die japanische Regierung legt im übrigen Wert darauf, zu erklären,
-dass diese Position auch für alle Vorbehalte gilt, welche andere Staaten mit demselben Ziel anbringen könnten.
-Kanada
-Die Regierung Kanadas betrachtet die Erklärung von Belarus, der Ukraine und
-Russlands zu Artikel 11 Absatz 1 nicht als Änderung von Rechten oder Pflichten auf
-Grund dieses Absatzes.
-Die Regierung Kanadas betrachtet die Vorbehalte Ägyptens, Kampucheas und Marokkos zu Artikel 3 7 Absatz 2 des Übereinkommens nicht als rechtsgültig.
-Die Regierung Kanadas betrachtet die Erklärungen der Mongolei und Bulgariens zu
-Artikel 11 Absatz 1 des Übereinkommens nicht als eine Änderung der Rechte und
-Pflichten aus dem genannten Absatz.
-Die Regierung Kanadas gibt ferner zu Protokoll, dass sie die Vorbehalte der Regierung von Bahrain zu Artikel 27 Absatz 3 des Übereinkommens und die Vorbehalte
-des Staates Kuwait und der Regierung Libyens zu Artikel 27 Absatz 4 nicht als
-rechtsgültig betrachtet.
-Luxemburg
-Bezugnehmend auf den Vorbehalt und auf die Erklärung, die bei der Ratifikation
-des Übereinkommens durch die Regierungen Russlands, von Belarus und der Ukraine angebracht worden sind, bedauert die luxemburgische Regierung, diesen Vorbehalt und diese Erklärung nicht annehmen zu können, welche darauf abzielen, die
-Wirkung gewisser Bestimmungen des Wiener Übereinkommens abzuändern.
-Malta
-Die maltesische Regierung erklärt, dass nach ihrer Auffassung die Erklärung von
-Belarus, der Ukraine und Russland zu Artikel 11 Absatz 1 die Rechte und Pflichten
-nicht ändert, die sich aus dem genannten Absatz ergeben.
-Neuseeland
-Die Regierung von Neuseeland ist nicht der Ansicht, dass die von der Volksrepublik
-Bulgarien, von Belarus, der Mongolischen Volksrepublik, der Ukraine und Russland
-abgegebenen Erklärungen zu Artikel 11 Absatz 1 des Wiener Übereinkommens über
-diplomatische Beziehungen irgendwelche Rechte oder Pflichten aufgrund jenes Absatzes ändern. Ferner nimmt die Regierung von Neuseeland den von Kampuchea,
-Marokko und Ägypten gemachten Vorbehalt zu Artikel 37 Absatz 2 des Übereinkommens nicht an.
-29
-
-0.191.01
-
-Diplomatische Beziehungen
-
-Mongolei
-Der Vorbehalt der Regierung von Bahrain zu Artikel 27 Absatz 3 des Wiener Übereinkommens über diplomatische Beziehungen ist mit dem eigentlichen Zweck und
-Ziel des Übereinkommens unvereinbar. Die Regierung der Mongolischen Volksrepublik betrachtet sich daher durch den genannten Vorbehalt nicht als gebunden.
-Niederlande
-1. Das Königreich der Niederlande akzeptiert die Erklärungen der Volksrepublik
-Bulgarien, der Mongolischen Volksrepublik, der Ukraine, von Russland und Belarus
-zu Artikel 11 Absatz 1 des Übereinkommens nicht. Das Königreich der Niederlande
-ist der Auffassung, dass diese Bestimmung in den Beziehungen zwischen ihm und
-den genannten Staaten aufgrund des Völkergewohnheitsrechts weitergilt.
-2. Das Königreich der Niederlande akzeptiert die Erklärung des Staates Bahrain zu
-Artikel 27 Absatz 3 des Obereinkommens nicht. Es ist der Auffassung, dass diese
-Bestimmung in den Beziehungen zwischen ihm und dem Staat Bahrain aufgrund des
-Völkergewohnheitsrechts weitergilt. Trotzdem ist das Königreich der Niederlande
-bereit, folgende Abmachung auf der Grundlage der Gegenseitigkeit zu treffen: wenn
-die Behörden des Empfangsstaates ernsthafte Gründe für die Annahme haben, dass
-das diplomatische Gepäck einen Gegenstand enthält, der, in Anwendung von Artikel
-27 Absatz 4 des Übereinkommens, nicht im diplomatischen Gepäck verschickt werden darf, können sie die Öffnung des Gepäcks im Beisein des Vertreters der betreffenden diplomatischen Mission verlangen. Wenn die Behörden des Entsendestaates
-einer solchen Aufforderung nicht Folge leisten, wird das diplomatische Gepäck an
-seinen Herkunftsort zurückgeschickt.
-3. Das Königreich der Niederlande akzeptiert die Erklärungen der Arabischen Republik Ägypten, des Demokratischen Kampuchea, der Republik Malta und des Königreichs Marokko zu Artikel 37 Absatz 2 des Übereinkommens nicht. Es ist der
-Auffassung, dass die entsprechenden Bestimmungen in den Beziehungen zwischen
-ihm und den genannten Staaten aufgrund der Völkergewohnheitsrechts weitergehen.
-4. Das Königreich der Niederlande akzeptiert den Vorbehalt der Jemenitischen
-Arabischen Republik zu Artikel 37 Ziffer 2 des Übereinkommens nicht. Es ist der
-Auffassung, dass diese Bestimmung in den Beziehungen zwischen dem Königreich
-der Niederlande und der Jemenitischen Arabischen Republik aufgrund des Völkergewohnheitsrechts weitergilt.
-5. Das Königreich der Niederlande akzeptiert die beiden Vorbehalte des Staates
-Katar zu Artikel 27 Ziffer 3 des Übereinkommens nicht. Es ist der Auffassung, dass
-diese Bestimmung in den Beziehungen zwischen dem Königreich der Niederlande
-und dem Staat Katar aufgrund des Völkergewohnheitsrechts weitergilt. Trotzdem ist
-das Königreich der Niederlande bereit, folgende Abmachung auf der Grundlage der
-Gegenseitigkeit zu treffen: wenn die Behörden des Empfangsstaates ernsthafte
-Gründe für die Annahme haben, dass das diplomatische Gepäck Gegenstände enthält, die, in Anwendung von Artikel 27 Ziffer 4 des Übereinkommens, nicht im diplomatischen Gepäck verschickt werden dürfen, können sie die Öffnung des Gepäcks im Beisein des Vertreters der betreffenden diplomatischen Mission verlangen.
-
-30
-
-Wiener Übereinkommen
-
-0.191.01
-
-Wenn die Behörden des Entsendestaates einer solchen Aufforderung nicht Folge leisten, wird das diplomatische Gepäck an seinen Herkunftsort zurückgeschickt.
-Des weiteren akzeptiert das Königreich der Niederlande den Vorbehalt des Staates
-Katar zu Artikel 37 Ziffer 2 des Übereinkommens nicht. Es ist der Auffassung, dass
-diese Bestimmung in den Beziehungen zwischen dem Königreich der Niederlande
-und dem Staat Katar aufgrund des Völkergewohnheitsrechts weitergilt.
-Polen
-Der Vorbehalt der Regierung von Bahrain zu Artikel 27 Absatz 3 des am 18. April
-1961 zu Wien beschlossenen Wiener Übereinkommens über diplomatische Beziehungen ist mit Ziel und Zweck des Übereinkommens nicht vereinbar. Er steht in
-Widerspruch zu den Grundprinzipien des diplomatischen Völkerrechts. Die Volksrepublik Polen erkennt daher diesen Vorbehalt nicht als gültig an.
-Die Grundsätze der Unverletzlichkeit diplomatischer Kurierbeutel und der Freiheit
-des Verkehrs sind im Völkerrecht allgemein anerkannt und können nicht durch einseitigen Vorbehalt geändert werden. Dieser Einspruch verhindert nicht das Inkrafttreten des Übereinkommens zwischen der Volksrepublik Polen und Libyen.
-Russland
-Der Vorbehalt Bahrains zu Artikel 27 Absatz 3 widerspricht dem in der internationalen Praxis anerkannten Grundsatz der Unverletzlichkeit des diplomatischen Kuriergepäcks und ist daher unannehmbar.
-Die Regierung Russlands betrachtet sich durch den Vorbehalt Libyens zu Artikel 27
-des Wiener Übereinkommens von 1961 über diplomatische Beziehungen nicht als
-gebunden.
-Die Regierung Russlands erkennt den von der Regierung des Königreichs Saudi-Arabien anlässlich des Beitritts zum Wiener Übereinkommen von 1961 über diplomatische Beziehungen angebrachten Vorbehalt nicht an, da er im Widerspruch zu
-einer der wichtigsten Bestimmungen des Übereinkommens steht, die folgendermassen lautet: «Das diplomatische Kuriergepäck darf weder geöffnet noch zurückgehalten werden».
-Die russische Regierung erkennt die von der katarischen Regierung hinsichtlich von
-Artikel 27 Absatz 3 und Artikel 37 Absatz 2 des Übereinkommens, angebrachten
-Vorbehalte nicht an. Die russische Regierung hält diese Vorbehalte in dem Mass für
-unerlaubt, als sie mit den Zielen des Übereinkommens unvereinbar sind.
-Die russische Regierung betrachtet die von der jemenitischen Regierung zu den Artikeln 27, 36 und 37 des Übereinkommens angebrachten Vorbehalte in dem Mass
-für unerlaubt, als sie mit den Zielen des Übereinkommens unvereinbar sind.
-Tansania
-Tansania hat den von der russischen Regierung zu Artikel 11 Absatz 1 des Übereinkommens erklärten Vorbehalt förmlich zurückgewiesen.
-
-31
-
-0.191.01
-
-Diplomatische Beziehungen
-
-Thailand
-1. Nach Auffassung der Regierung des Königreichs Thailand bewirken die Erklärungen von Belarus, der Volksrepublik Bulgarien, der Mongolischen Volksrepublik,
-der Ukraine und Russland zu Artikel 11 Absatz 1 des Übereinkommens keine Änderung irgendeines sich aus dem genannten Absatz ergebenden Rechtes oder einer
-Pflicht.
-2. Die Regierung des Königreichs Thailand betrachtet den Vorbehalt des Staates
-Bahrain zu Artikel 27 Absatz 3 des Übereinkommens nicht als rechtsgültig.
-3. Die Regierung des Königreichs Thailand betrachtet die Vorbehalte und Erklärungen zu Artikel 37 Absatz 2, welche die Arabische Republik Ägypten, das Demokratische Kampuchea und das Königreich Marokko vorgebracht haben, nicht als
-rechtsgültig.
-Die obigen Einwendungen werden jedoch nicht als Hindernis für das Inkrafttreten
-des Übereinkommens zwischen Thailand und den genannten Staaten betrachtet.
-Tonga
-Die tongaische Regierung hat mitgeteilt, dass sie die vom Vereinigten Königreich
-abgegebenen Erklärungen bezüglich der von Ägypten, Belarus, der Ukraine, Russland, der Mongolei, Bulgarien, Kampuchea und Marokko gemachten Vorbehalte
-und eingebrachten Erklärungen als für sich verbindlich betrachte.
-Ukraine
-1. Der Vorbehalt der Regierung von Bahrain zu dem o. g. Übereinkommen widerspricht dem in der internationalen Praxis allgemein anerkannten Grundsatz der Unverletzlichkeit des diplomatischen Kuriergepäcks und ist daher für die Ukraine unannehmbar.
-2. Die ukrainische Regierung erkennt die von der katarischen Regierung hinsichtlich von Artikel 27 Absatz 3 und Artikel 37 Absatz 2 des Übereinkommens angebrachten Vorbehalte nicht an. Die ukrainische Regierung hält diese Vorbehalte in
-dem Mass für unerlaubt, als sie mit den Zielen des Übereinkommens unvereinbar
-sind.
-Ungarn
-Der Vorbehalt der Regierung von Bahrain zu Artikel 27 Absatz 3 des Wiener Übereinkommens von 1961 über diplomatische Beziehungen widerspricht dem Grundsatz der Unverletzlichkeit des diplomatischen Kuriergepäcks, der in der internationalen Praxis allgemein anerkannt ist, und ist mit den Zielen des Übereinkommens
-unvereinbar.
-Die Ungarische Volksrepublik erkennt daher diesen Vorbehalt nicht als rechtsgültig
-an.
-Vereinigtes Königreich
-Die Regierung des Vereinigten Königreichs betrachtet den von Ägypten abgegebenen Vorbehalt zu Artikel 37 Absatz 2 des Wiener Übereinkommens über diplomati-
-
-32
-
-Wiener Übereinkommen
-
-0.191.01
-
-sche Beziehungen nicht als gültig. Ferner ist die Regierung des Vereinigten Königreichs nicht der Ansicht, dass die von Belarus, der Ukraine und von Russland abgegebene Erklärung zu Artikel 11 Absatz 1 des Übereinkommens irgendwelche Rechte
-und Verpflichtungen auf Grund des betreffenden Absatzes ändert.
-Die Regierung des Vereinigten Königreichs betrachtet die Erklärung der Regierung
-der Mongolischen Volksrepublik zu Artikel 11 Absatz 1 des Übereinkommens nicht
-als Änderung von Rechten und Pflichten auf Grund dieses Absatzes.
-Die Regierung des Vereinigten Königreichs betrachtet die Erklärung der bulgarischen Regierung zu Artikel 11 Absatz 1 des Übereinkommens nicht als Änderung
-von Rechten und Pflichten auf Grund dieses Absatzes.
-Die Regierung des Vereinigten Königreichs betrachtet den Vorbehalt der Regierung
-Kampucheas zu Artikel 37 Absatz 2 des Übereinkommens als unwirksam.
-Die Regierung des Vereinigten Königreichs betrachtet den Vorbehalt des Königreichs von Marokko zu Artikel 3 7 Absatz 2 des Übereinkommens als unwirksam.
-Die Regierung des Vereinigten Königreichs wünscht zu Protokoll zu geben, dass sie
-den Vorbehalt der Regierung von Bahrain zu Artikel 27 Absatz 3 des Wiener Übereinkommens über diplomatische Beziehungen als unwirksam betrachtet.
-Die Regierung des Vereinigten Königreichs wünscht zu Protokoll zu geben, dass sie
-die Vorbehalte der Regierung von Katar zu den Artikeln 27 Absatz 3 und 37 Absatz
-2 des Übereinkommens als unwirksam betrachtet.
-Vereinigte Staaten
-1. Die Regierung der Vereinigten Staaten von Amerika erhebt Anspruch gegen den
-Vorbehalt Bahrains zu Artikel 27 Absatz 3, den Vorbehalt Kuwaits zu Artikel 27
-Absatz 4 sowie den Vorbehalt Ägyptens, Kampucheas und Marokkos zu Artikel 37
-Absatz 2. Die Regierung der Vereinigten Staaten vertritt jedoch die Auffassung, dass
-das Übereinkommen mit Ausnahme der Bestimmungen, auf die sich die Vorbehalte
-jeweils beziehen, zwischen den Vereinigten Staaten von Amerika und den genannten
-Staaten weiterhin in Kraft ist.
-2. Der Regierung der Vereinigten Staaten von Amerika liegt daran, ihren Einspruch
-gegen die zum Übereinkommen von der Arabischen Jemenitischen Republik zu Artikel 27 Absatz 4 und vom Staat Katar zu den Artikeln 27 Absatz 3 und 37 Absatz 2
-angebrachten Vorbehalte bekanntzumachen.
-Die Regierung der Vereinigten Staaten ist jedoch der Ansicht, dass das Übereinkommen zwischen ihr und den oben genannten Staaten, mit Ausnahme der Bestimmungen, auf die sich die Vorbehalte jeweils beziehen, weiterhin in Kraft ist.
-
-33
-
-0.191.01
-
-34
-
-Diplomatische Beziehungen

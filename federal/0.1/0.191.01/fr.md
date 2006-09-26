@@ -4,27 +4,27 @@ sr: "0.191.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/435_431_431"
 title: "Convention de Vienne du 18 avril 1961 sur les relations diplomatiques"
 lang: "fr"
-version: "2003-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20030314/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20030314-fr-pdf-a.pdf"
+version: "2006-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/435_431_431/20060927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1964-435_431_431-20060927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
-Convention de Vienne
-sur les relations diplomatiques
-
 0.191.01
 
+Convention de Vienne
+sur les relations diplomatiques
 Conclue à Vienne le 18 avril 1961
 Approuvée par l’Assemblée fédérale le 21 juin 19631
 Instrument de ratification déposé par la Suisse le 30 octobre 1963
 Entrée en vigueur pour la Suisse le 24 avril 1964
 
-(Etat le 5 août 2003)
+(Etat le 14 novembre 2006)
 
 Les Etats Parties à la présente Convention,
-Rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent le statut des agents diplomatiques,
+Rappelant que, depuis une époque reculée, les peuples de tous les pays reconnaissent
+le statut des agents diplomatiques,
 Conscients des buts et des principes de la Charte des Nations Unies2 concernant
 l’égalité souveraine des Etats, le maintien de la paix et de la sécurité internationales
 et de développement de relations amicales entre les nations,
@@ -36,7 +36,6 @@ individus mais d’assurer l’accomplissement efficace des fonctions des missio
 Affirmant que les règles du droit international coutumier doivent continuer à régir
 les questions qui n’ont pas été expressément réglées dans les dispositions de la présente Convention,
 Sont convenus de ce qui suit:
-
 Art. 1
 Aux fins de la présente Convention, les expressions suivantes s’entendent comme il
 est précisé ci-dessous:
@@ -56,11 +55,6 @@ L’expression « membres du personnel de la mission» s’entend des membres
 du personnel diplomatique, du personnel administratif et technique et du
 personnel de service de la mission;
 
-d.
-
-L’expression « membres du personnel diplomatique» s’entend des membres
-du personnel de la mission qui ont la qualité de diplomates;
-
 RO 1964 431; FF 1963 I 245
 1
 RO 1964 429
@@ -72,6 +66,11 @@ RS 0.120
 0.191.01
 
 Relations diplomatiques
+
+d.
+
+L’expression « membres du personnel diplomatique» s’entend des membres
+du personnel de la mission qui ont la qualité de diplomates;
 
 e.
 
@@ -262,9 +261,7 @@ Dans chaque Etat, la procédure à suivre pour la réception des chefs de missio
 Art. 19
 1. Si le poste de chef de la mission est vacant, ou si le chef de la mission est empêché d’exercer ses fonctions, un chargé d’affaires ad interim agit à titre provisoire
 comme chef de la mission. Le nom du chargé d’affaires ad interim sera notifié soit
-par le chef de la mission, soit, au cas où celui-ci est empêché de le faire, par le Mi-
-
-5
+par le chef de la mission, soit, au cas où celui-ci est empêché de le faire, par le Mi5
 
 0.191.01
 
@@ -315,8 +312,8 @@ L’Etat accréditaire accorde toutes facilités pour l’accomplissement des fo
 la mission.
 Art. 26
 Sous réserve de ses lois et règlements relatifs aux zones dont l’accès est interdit ou
-réglementé pour des raisons de sécurité nationale, l’Etat accréditaire assure à tous
-les membres de la mission la liberté de déplacement et de circulation sur son territoire.
+réglementé pour des raisons de sécurité nationale, l’Etat accréditaire assure à tous les
+membres de la mission la liberté de déplacement et de circulation sur son territoire.
 Art. 27
 1. L’Etat accréditaire permet et protège la libre communication de la mission pour
 toutes fins officielles. En communiquant avec le gouvernement ainsi qu’avec les autres missions et consulats de l’Etat accréditant, où qu’ils se trouvent, la mission peut
@@ -436,14 +433,15 @@ c.
 
 Des droits de succession perçus par l’Etat accréditaire, sous réserve des dispositions du paragraphe 4 de l’article 39;
 
-d.
-
-Des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat accréditaire et des impôts sur le capital prélevés sur les investissements effectués dans des entreprises commerciales situées dans l’Etat accréditaire;
 9
 
 0.191.01
 
 Relations diplomatiques
+
+d.
+
+Des impôts et taxes sur les revenus privés qui ont leur source dans l’Etat accréditaire et des impôts sur le capital prélevés sur les investissements effectués dans des entreprises commerciales situées dans l’Etat accréditaire;
 
 e.
 
@@ -467,8 +465,7 @@ Les objets destinés à l’usage officiel de la mission;
 
 b.
 
-Les objets destinés à l’usage personnel de l’agent diplomatique ou des membres de sa famille qui font partie de son ménage, y compris les effets destinés
-à son installation.
+Les objets destinés à l’usage personnel de l’agent diplomatique ou des membres de sa famille qui font partie de son ménage, y compris les effets destinés à son installation.
 
 2. L’agent diplomatique est exempté de l’inspection de son bagage personnel, à
 moins qu’il n’existe des motifs sérieux de croire qu’il contient des objets ne bénéficiant pas des exemptions mentionnées au paragraphe 1 du présent article, ou des
@@ -486,9 +483,6 @@ résidence permanente, des privilèges et immunités mentionnés dans les articl
 35, sauf que l’immunité de la juridiction civile et administrative de l’Etat accréditaire mentionnée au paragraphe 1 de l’article 31 ne s’applique pas aux actes accomplis en dehors de l’exercice de leurs fonctions.
 Ils bénéficient aussi des privilèges mentionnés au paragraphe 1 de l’article 36 pour
 ce qui est des objets importés lors de leur première installation.
-3. Les membres du personnel de service de la mission qui ne sont pas ressortissants
-de l’Etat accréditaire ou n’y ont pas leur résidence permanente bénéficient de
-l’immunité; pour les actes accomplis dans l’exercice de leurs fonctions, et de
 
 10
 
@@ -496,12 +490,16 @@ Conv. de Vienne
 
 0.191.01
 
+3. Les membres du personnel de service de la mission qui ne sont pas ressortissants
+de l’Etat accréditaire ou n’y ont pas leur résidence permanente bénéficient de
+l’immunité; pour les actes accomplis dans l’exercice de leurs fonctions, et de
 l’exemption des impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services, ainsi que de l’exemption prévue à l’article 33.
 4. Les domestiques privés des membres de la mission qui ne sont pas ressortissants
 de l’Etat accréditaire ou n’y ont pas leur résidence permanente sont exemptés des
-impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services. A tous autres égards, ils ne bénéficient des privilèges et immunités que dans la mesure admise
-par l’Etat accréditaire. Toutefois, l’Etat accréditaire doit exercer sa juridiction sur
-ces personnes de façon à ne pas entraver d’une manière excessive l’accomplissement
+impôts et taxes sur les salaires qu’ils reçoivent du fait de leurs services. A tous autres
+égards, ils ne bénéficient des privilèges et immunités que dans la mesure admise par
+l’Etat accréditaire. Toutefois, l’Etat accréditaire doit exercer sa juridiction sur ces
+personnes de façon à ne pas entraver d’une manière excessive l’accomplissement
 des fonctions de la mission.
 Art. 38
 1. A moins que des privilèges et immunités supplémentaires n’aient été accordés par
@@ -519,7 +517,8 @@ trouve déjà sur ce territoire, dès que sa nomination a été notifiée au Min
 Affaires étrangères ou à tel autre ministère dont il aura été convenu.
 2. Lorsque les fonctions d’une personne bénéficiant des privilèges et immunités
 prennent fin, ces privilèges et immunités cessent normalement au moment où cette
-personne quitte le pays, ou à l’expiration d’un délai raisonnable qui lui aura été accordé à cette fin, mais ils subsistent jusqu’à ce moment, même en cas de conflit armé. Toutefois, l’immunité subsiste en ce qui concerne les actes accomplis par cette
+personne quitte le pays, ou à l’expiration d’un délai raisonnable qui lui aura été accordé à cette fin, mais ils subsistent jusqu’à ce moment, même en cas de conflit
+armé. Toutefois, l’immunité subsiste en ce qui concerne les actes accomplis par cette
 personne dans l’exercice de ses fonctions comme membre de la mission.
 3. En cas de décès d’un membre de la mission, les membres de sa famille continuent
 de jouir des privilèges et immunités dont ils bénéficient, jusqu’à l’expiration d’un
@@ -529,29 +528,28 @@ accréditaire ou n’y a pas sa résidence permanente ou d’un membre de sa fam
 fait partie de son ménage, l’Etat accréditaire permet le retrait des biens meubles du
 défunt, à l’exception de ceux qui auront été acquis dans le pays et qui font l’objet
 d’une prohibition d’exportation au moment de son décès. Il ne sera pas prélevé de
-droits de succession sur les biens meubles dont la présence dans l’Etat accréditaire
-était due uniquement à la présence dans cet Etat du défunt en tant que membre de la
-mission ou membre de la famille d’un membre de la mission.
 11
 
 0.191.01
 
 Relations diplomatiques
 
+droits de succession sur les biens meubles dont la présence dans l’Etat accréditaire
+était due uniquement à la présence dans cet Etat du défunt en tant que membre de la
+mission ou membre de la famille d’un membre de la mission.
 Art. 40
-1. Si l’agent diplomatique traverse le territoire ou se trouve sur le territoire d’un
-Etat tiers, qui lui a accordé un visa de passeport au cas où ce visa est requis, pour
-aller assumer ses fonctions ou rejoindre son poste, ou pour rentrer dans son pays,
-l’Etat tiers lui accordera l’inviolabilité et toutes autres immunités nécessaires pour
-permettre son passage ou son retour. Il fera de même pour les membres de sa famille
-bénéficiant des privilèges et immunités qui accompagnent l’agent diplomatique ou
-qui voyagent séparément pour le rejoindre ou pour rentrer dans leur pays.
+1. Si l’agent diplomatique traverse le territoire ou se trouve sur le territoire d’un Etat
+tiers, qui lui a accordé un visa de passeport au cas où ce visa est requis, pour aller
+assumer ses fonctions ou rejoindre son poste, ou pour rentrer dans son pays, l’Etat
+tiers lui accordera l’inviolabilité et toutes autres immunités nécessaires pour permettre son passage ou son retour. Il fera de même pour les membres de sa famille bénéficiant des privilèges et immunités qui accompagnent l’agent diplomatique ou qui
+voyagent séparément pour le rejoindre ou pour rentrer dans leur pays.
 2. Dans des conditions similaires à celles qui sont prévues au paragraphe 1 du présent article, les Etats tiers ne doivent pas entraver le passage sur leur territoire des
 membres du personnel administratif et technique ou de service de la mission et des
 membres de leur famille.
 3. Les Etats tiers accordent à la correspondance et aux autres communications officielles en transit, y compris les messages en code ou en chiffre, la même liberté et
 protection que l’Etat accréditaire. Ils accordent aux courriers diplomatiques, auxquels un visa de passeport a été accordé si ce visa était requis, et aux valises diplomatiques en transit la même inviolabilité et la même protection que l’Etat accréditaire est tenu de leur accorder.
-4. Les obligations des Etats tiers en vertu des paragraphes 1, 2 et 3 du présent article s’appliquent également aux personnes respectivement mentionnées dans ces paragraphes, ainsi qu’aux communications officielles et aux valises diplomatiques
+4. Les obligations des Etats tiers en vertu des paragraphes 1, 2 et 3 du présent article
+s’appliquent également aux personnes respectivement mentionnées dans ces paragraphes, ainsi qu’aux communications officielles et aux valises diplomatiques
 lorsque leur présence sur le territoire de l’Etat tiers est due à la force majeure.
 Art. 41
 1. Sans préjudice de leurs privilèges et immunités, toutes les personnes qui bénéficient de ces privilèges et immunités ont le devoir de respecter les lois et règlements
@@ -560,15 +558,17 @@ affaires intérieures de cet Etat.
 2. Toutes les affaires officielles traitées avec l’Etat accréditaire, confiées à la mission par l’Etat accréditant, doivent être traitées avec le Ministère des Affaires étrangères de l’Etat accréditaire ou par son intermédiaire, ou avec tel autre ministère dont
 il aura été convenu.
 3. Les locaux de la mission ne seront pas utilisés d’une manière incompatible avec
-les fonctions de la mission telles qu’elles sont énoncées dans la présente Convention, ou dans d’autres règles du droit international général, ou dans les accords particuliers en vigueur entre l’Etat accréditant et l’Etat accréditaire.
-Art. 42
-L’agent diplomatique n’exercera pas dans l’Etat accréditaire une activité professionnelle ou commerciale en vue d’un gain personnel.
+les fonctions de la mission telles qu’elles sont énoncées dans la présente Convention,
+ou dans d’autres règles du droit international général, ou dans les accords particuliers en vigueur entre l’Etat accréditant et l’Etat accréditaire.
 
 12
 
 Conv. de Vienne
 
 0.191.01
+
+Art. 42
+L’agent diplomatique n’exercera pas dans l’Etat accréditaire une activité professionnelle ou commerciale en vue d’un gain personnel.
 
 Art. 43
 Les fonctions d’un agent diplomatique prennent fin notamment:
@@ -612,18 +612,20 @@ des intérêts de l’Etat tiers et de ses ressortissants.
 Art. 47
 1. En appliquant les dispositions de la présente Convention, l’Etat accréditaire ne
 fera pas de discrimination entre les Etats.
-2. Toutefois, ne seront pas considérés comme discriminatoires:
-a
-
-Le fait pour l’Etat accréditaire d’appliquer restrictivement l’une des dispositions de la présente Convention parce qu’elle est ainsi appliquée à sa mission dans l’Etat accréditant;
 
 13
 
 0.191.01
 
-b.
-
 Relations diplomatiques
+
+2. Toutefois, ne seront pas considérés comme discriminatoires:
+a
+
+Le fait pour l’Etat accréditaire d’appliquer restrictivement l’une des dispositions de la présente Convention parce qu’elle est ainsi appliquée à sa mission
+dans l’Etat accréditant;
+
+b.
 
 Le fait pour des Etats de se faire mutuellement bénéficier, par coutume ou
 par voie d’accord, d’un traitement plus favorable que ne le requièrent les
@@ -647,30 +649,30 @@ déposés auprès du Secrétaire général de l’Organisation des Nations Unies
 Art. 51
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingtdeuxième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
+du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera
+en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 Art. 52
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
 appartenant à l’une des quatre catégories mentionnées à l’article 48:
+a.
 
 3
 
 14
 
-a.
-
 Les signatures apposées à la présente Convention et le dépôt des instruments
 de ratification ou d’adhésion, conformément aux articles 48, 49 et 50
-
-b.
-
-La date à laquelle la présente Convention entrera en vigueur, conformément
-à l'art. 51.
-
 RS 0.193.501
 
 Conv. de Vienne
 
+b.
+
 0.191.01
+
+La date à laquelle la présente Convention entrera en vigueur, conformément
+à l’art. 51.
 
 Art. 53
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol,
@@ -687,18 +689,19 @@ Fait à Vienne, le dix-huit avril mil neuf cent soixante et un.
 
 Relations diplomatiques
 
-Champ d’application de l’accord le 14 mars 2003
+Champ d’application le 27 septembre 20064
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
 Albanie
 Algérie
-Allemagne **
+Allemagne* **
 Andorre
 Angola
 Arabie Saoudite*
@@ -708,10 +711,10 @@ Australie**
 Autriche
 Azerbaïdjan
 Bahamas**
-Bahreïn*
+Bahreïn* **
 Bangladesh
 Barbade
-Bélarus*
+Bélarus* **
 Belgique**
 Belize
 Bénin
@@ -732,9 +735,6 @@ Chine*
 Chine (Taiwan)
 Chypre
 Colombie
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
 
 6 octobre
 21 août
@@ -774,9 +774,8 @@ Corée (Nord)
 19 décembre
 10 septembre
 5 avril
-11 mars
-19 juillet
-29 octobre
+
+4
 
 16
 
@@ -820,9 +819,6 @@ Entrée en vigueur
 1969
 1968 A
 1973
-1963 A
-1965
-1980 A
 
 5 novembre
 20 septembre
@@ -862,9 +858,9 @@ Entrée en vigueur
 18 janvier
 10 octobre
 5 mai
-24 avril
-18 août
-28 novembre
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 1965
 1989
@@ -904,9 +900,6 @@ Entrée en vigueur
 1970
 1968
 1973
-1964
-1965
-1980
 
 0.191.01
 
@@ -916,11 +909,16 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark**
@@ -958,11 +956,11 @@ Iraq*
 Irlande**
 Islande
 Israël
-Italie
-Jamaïque
-Japon* **
-Jordanie
 
+27 septembre
+11 mars
+19 juillet
+29 octobre
 28 décembre
 9 novembre
 1er octobre
@@ -1003,13 +1001,13 @@ Jordanie
 10 mai
 18 mai
 11 août
-25 juin
-5 juin
-8 juin
-29 juillet
 
 Entrée en vigueur
 
+2004 A
+1963 A
+1965
+1980 A
 1970
 1964
 1962 A
@@ -1050,11 +1048,11 @@ Entrée en vigueur
 1967
 1971 A
 1970
-1969
-1963 A
-1964
-1971 A
 
+27 octobre
+24 avril
+18 août
+28 novembre
 27 janvier
 9 décembre
 24 avril
@@ -1095,11 +1093,11 @@ Entrée en vigueur
 9 juin
 17 juin
 10 septembre
-25 juillet
-24 avril
-8 juillet
-28 août
 
+2004
+1964
+1965
+1980
 1971
 1964
 1964
@@ -1140,10 +1138,6 @@ Entrée en vigueur
 1967
 1971
 1970
-1969
-1964
-1964
-1971
 17
 
 0.191.01
@@ -1154,8 +1148,13 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Italie
+Jamaïque
+Japon* **
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1183,7 +1182,8 @@ Mauritanie
 Mexique
 Micronésie
 Moldova
-Mongolie**
+Monaco
+Mongolie* **
 Mozambique
 Myanmar
 Namibie
@@ -1195,12 +1195,11 @@ Nigéria
 Norvège
 Nouvelle-Zélande**
 Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Panama
-Papouasie-Nouvelle-Guinée
 
+25 juin
+5 juin
+8 juin
+29 juillet
 5 janvier
 1er juillet
 7 octobre
@@ -1228,6 +1227,7 @@ Papouasie-Nouvelle-Guinée
 16 juin
 29 avril
 26 janvier
+4 octobre
 5 janvier
 18 novembre
 7 mars
@@ -1240,16 +1240,15 @@ Papouasie-Nouvelle-Guinée
 24 octobre
 23 septembre
 31 mai
-15 avril
-2 mars
-29 mars
-4 décembre
-4 décembre
 
 18
 
 Entrée en vigueur
 
+1969
+1963 A
+1964
+1971 A
 1994 A
 1965 A
 1994 A
@@ -1277,6 +1276,7 @@ Entrée en vigueur
 1965
 1991 A
 1993 A
+2005 A
 1967 A
 1981 A
 1980 A
@@ -1289,12 +1289,11 @@ Entrée en vigueur
 1967
 1970
 1974 A
-1965 A
-1992 A
-1962
-1963
-1975 S
 
+25 juillet
+24 avril
+8 juillet
+28 août
 4 février
 31 juillet
 6 novembre
@@ -1322,6 +1321,7 @@ Entrée en vigueur
 16 juillet
 29 mai
 25 février
+3 novembre
 4 février
 18 décembre
 6 avril
@@ -1334,12 +1334,11 @@ Entrée en vigueur
 23 novembre
 23 octobre
 30 juin
-15 mai
-1er avril
-24 avril
-24 avril
-16 septembre
 
+1969
+1964
+1964
+1971
 1994
 1965
 1994
@@ -1367,6 +1366,7 @@ Entrée en vigueur
 1965
 1991
 1993
+2005
 1967
 1981
 1980
@@ -1379,11 +1379,6 @@ Entrée en vigueur
 1967
 1970
 1974
-1965
-1992
-1964
-1964
-1975
 
 0.191.01
 
@@ -1393,76 +1388,105 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
+
+Ouganda
+15 avril
+Ouzbékistan
+2 mars
+Pakistan
+29 mars
+Panama
+4 décembre
+Papouasie-Nouvelle-Guinée
+4 décembre
+Paraguay
+23 décembre
+Pays-Bas* **
+7 septembre
+Pérou
+18 décembre
+Philippines
+15 novembre
+Pologne**
+19 avril
+Portugal
+11 septembre
+Qatar*
+6 juin
+République centrafricaine
+19 mars
+République dominicaine
+14 janvier
+République tchèque
+22 février
+Roumanie
+15 novembre
+1er septembre
+Royaume-Uni**
+Russie**
+25 mars
+Rwanda
+15 avril
+Sainte-Lucie
+27 août
+Saint-Marin
+8 septembre
+Saint-Siège
+17 avril
+Saint-Vincent-et-les Grenadines 27 avril
+Samoa
+26 octobre
+Sao Tomé-et-Principe
+3 mai
+Sénégal
+12 octobre
+Serbie
+12 mars
+Seychelles
+29 mai
+Sierra Leone
+13 août
+Singapour
+1er avril
+Slovaquie
+28 mai
+Slovénie
+6 juillet
+Somalie
+29 mars
+Soudan*
+13 avril
+Sri Lanka
+2 juin
+Suède
+21 mars
+Suisse
+30 octobre
+Suriname
+28 octobre
+Swaziland
+25 avril
+Syrie*
+4 août
+Tadjikistan
+6 mai
+Tanzanie**
+5 novembre
+Tchad
+3 novembre
+Thaïlande**
+23 janvier
 
 Entrée en vigueur
 
-Paraguay
-Pays-Bas* **
-Antilles néerlandaises
-Pérou
-Philippines
-Pologne**
-Portugal
-Qatar*
-République centrafricaine
-République dominicaine
-République tchèque
-Roumanie
-Royaume-Uni**
-Russie* **
-Rwanda
-Sainte-Lucie
-Saint-Marin
-Saint-Siège
-Saint-Vincent-et-les
-Grenadines
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
-Soudan*
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie**
-Tchad
-Thaïlande**
-Togo
-Tonga**
-Trinité-et-Tobago
-Tunisie
-
-23 décembre
-7 septembre
-7 septembre
-18 décembre
-15 novembre
-19 avril
-11 septembre
-6 juin
-19 mars
-14 janvier
-22 février
-15 novembre
-1er septembre
-25 mars
-15 avril
-27 août
-8 septembre
-17 avril
-
+1965 A
+1992 A
+1962
+1963
+1975 S
 1969 A
-1984 A
 1984 A
 1968 A
 1965
@@ -1479,9 +1503,35 @@ Tunisie
 1986 S
 1965
 1964
+1999 S
+1987 A
+1983 A
+1972
+2001 S
+1979 A
+1962 A
+2005 A
+1993 S
+1992 S
+1968 A
+1981 A
+1978
+1967
+1963
+1992 A
+1969 A
+1978 A
+1996 A
+1962
+1977 A
+1985
 
+15 mai
+1er avril
+24 avril
+24 avril
+16 septembre
 22 janvier
-7 octobre
 7 octobre
 17 janvier
 15 décembre
@@ -1498,9 +1548,35 @@ Tunisie
 22 février
 8 octobre
 17 mai
+27 octobre
+25 novembre
+2 juin
+11 novembre
+27 avril
+28 juin
+24 avril
+1er mai
+1er janvier
+25 juin
+28 avril
+13 mai
+2 juillet
+20 avril
+24 avril
+27 novembre
+25 mai
+3 septembre
+5 juin
+24 avril
+3 décembre
+22 février
 
+1965
+1992
+1964
+1964
+1975
 1970
-1984
 1984
 1969
 1965
@@ -1517,85 +1593,6 @@ Tunisie
 1978
 1965
 1964
-
-27 avril
-26 octobre
-3 mai
-12 octobre
-12 mars
-29 mai
-13 août
-28 mai
-6 juillet
-29 mars
-13 avril
-2 juin
-21 mars
-30 octobre
-28 octobre
-25 avril
-4 août
-6 mai
-5 novembre
-3 novembre
-23 janvier
-27 novembre
-31 janvier
-19 octobre
-24 janvier
-
-1999 S
-1987 A
-1983 A
-1972
-2001 S
-1979 A
-1962 A
-1993 S
-1992 S
-1968 A
-1981 A
-1978
-1967
-1963
-1992 A
-1969 A
-1978 A
-1996 A
-1962
-1977 A
-1985
-1970 A
-1973 S
-1965 A
-1968 A
-
-27 octobre
-25 novembre
-2 juin
-11 novembre
-27 avril
-28 juin
-24 avril
-1er janvier
-25 juin
-28 avril
-13 mai
-2 juillet
-20 avril
-24 avril
-27 novembre
-25 mai
-3 septembre
-5 juin
-24 avril
-3 décembre
-22 février
-27 décembre
-4 juin
-18 novembre
-23 février
-
 1979
 1987
 1983
@@ -1603,6 +1600,7 @@ Tunisie
 1992
 1979
 1964
+2005
 1993
 1991
 1968
@@ -1617,10 +1615,6 @@ Tunisie
 1964
 1977
 1985
-1970
-1970
-1965
-1968
 19
 
 0.191.01
@@ -1631,8 +1625,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Timor-Leste
+Togo
+Tonga**
+Trinité-et-Tobago
+Tunisie
 Turkménistan
 Turquie
 Tuvalu
@@ -1644,6 +1644,11 @@ Yémen
 Zambie
 Zimbabwe
 
+30 janvier
+27 novembre
+31 janvier
+19 octobre
+24 janvier
 25 septembre
 6 mars
 15 septembre
@@ -1656,9 +1661,17 @@ Zimbabwe
 13 mai
 
 *
+**
+
+20
 
 Entrée en vigueur
 
+2004 A
+1970 A
+1973 S
+1965 A
+1968 A
 1996 A
 1985 A
 1982 S
@@ -1670,6 +1683,11 @@ Entrée en vigueur
 1975 S
 1991 A
 
+29 février
+27 décembre
+4 juin
+18 novembre
+23 février
 25 octobre
 5 avril
 23 octobre
@@ -1681,6 +1699,11 @@ Entrée en vigueur
 24 octobre
 12 juin
 
+2004
+1970
+1970
+1965
+1968
 1996
 1985
 1978
@@ -1692,527 +1715,9 @@ Entrée en vigueur
 1964
 1991
 
-Réserves et déclarations, voir ci-après.
-
-** Objections, voir ci-après.
-
-Réserves et déclarations
-Arabie saoudite
-Si les autorités du Royaume d’Arabie saoudite soupçonnent que la valise diplomatique ou tout paquet expédié par ce moyen contient des articles qui ne doivent pas être
-envoyés par la valise, elles peuvent demander l’ouverture du paquet en leur présence
-et en la présence d’un représentant désigné par la mission diplomatique intéressée.
-En cas de refus, la valise ou le paquet sera retourné.
-Bahreïn
-En ce qui concerne le paragraphe 3 de l’article 27 portant sur la «valise diplomatique», le Gouvernement de l’Etat de Bahreïn se réserve le droit d’ouvrir la valise diplomatique s’il a des raisons sérieuses de croire qu’elle contient des articles dont
-l’importation ou l’exportation est interdite par la loi.
-Bélarus
-Concerne paragraphe 1 de l’article 11 : Partant du principe de l’égalité de droits des
-Etats, la République de Bélarus considère qu’en cas de divergences de vues sur la
-question de l’effectif d’une mission diplomatique, cette question doit être réglée
-d’un commun accord par l’Etat accréditant et l’Etat accréditaire.
-Botswana
-L’article 37 de la Convention ne devrait être appliqué que sur la base de la réciprocité.
-Bulgarie
-Même réserve que celle faite par Bélarus.
-20
-
-Conv. de Vienne
-
-0.191.01
-
-Cambodge
-Les immunités et privilèges diplomatiques prévus au paragraphe 2 de l’article 37 de
-la convention précitée, reconnus et admis tant par le droit coutumier que par la pratique des Etats en faveur des chefs de mission et des membres du personnel diplomatique de la mission, ne sauraient être reconnus par le Gouvernement royal du
-Cambodge au bénéfice d’autres catégories de personnel de la mission, y compris son
-personnel administratif et technique.
-Chine
-Le Gouvernement de la République populaire de Chine formule des réserves au sujet
-des dispositions relatives aux nonces et aux représentants du Saint-Siège figurant
-aux articles 14 et 16.
-Egypte
-Le paragraphe 2 de l’article 37 n’est pas applicable.
-France
-Le Gouvernement de la République française estime que l’article 38, paragraphe 1,
-doit être interprété comme n’accordant à l’agent diplomatique qui a la nationalité de
-l’Etat accréditaire ou y a sa résidence permanente qu’une immunité de juridiction et
-une inviolabilité, toutes deux limitées aux actes officiels accomplis par cet agent diplomatique dans l’exercice de ses fonctions.
-Le Gouvernement de la République française déclare en outre que les dispositions
-des accords bilatéraux en vigueur entre la France et les Etats étrangers ne sont pas
-affectées par les dispositions de la présente Convention.
-Iraq
-Sous réserve que le paragraphe 2 de l’article 37 soit appliqué sur une base de réciprocité.
-Japon
-Il est entendu que les impôts visés à l’article 34, alinéa a, comprennent les impôts
-recouvrés par des percepteurs spéciaux en vertu des lois et règlements du Japon,
-sous réserve que ces impôts soient normalement incorporés dans le prix des marchandises ou des services. C’est ainsi que, dans le cas de l’impôt sur les voyages, les
-compagnies de chemins de fer, de navigation et d’aviation sont considérées comme
-percepteurs spéciaux de l’impôt prévu par la loi relative à l’impôt sur les voyages.
-Les voyageurs empruntant le train, le bateau ou l’avion qui sont légalement tenus
-d’acquitter l’impôt sur les voyages à l’intérieur du Japon doivent normalement
-acheter leurs billets à un prix comprenant l’impôt sans être expressément informés
-du montant de celui-ci. En conséquence, les impôts recouvrés par des percepteurs
-spéciaux, comme l’impôt sur les voyages, doivent être considérés comme des impôts
-indirects normalement incorporés dans le prix des marchandises ou des services, au
-sens de l’article 34, alinéa a.
-
-21
-
-0.191.01
-
-Relations diplomatiques
-
-Koweït
-Si l’Etat du Koweït a des raisons de croire que la valise diplomatique contient un
-objet qui ne doit pas être expédié par ce moyen aux termes du paragraphe 4 de
-l’article 27 de la Convention, il considérera qu’il a le droit de demander que la valise
-diplomatique soit ouverte en présence d’un représentant de la mission diplomatique
-intéressée. Si les autorités du pays expéditeur ne font pas droit à cette demande, la
-valise diplomatique sera retournée à son lieu d’origine.
-Libye
-La Libye ne sera pas liée par le paragraphe 3 de l’article 37 de la Convention, si ce
-n’est à titre de réciprocité.
-Au cas où les autorités de la Libye auraient des raisons sérieuses de soupçonner
-qu’une valise diplomatique contient des objets qui, en vertu du paragraphe 4 de
-l’article 27 de ladite Convention, ne doivent pas être expédiés par valise diplomatique, la Libye se réserve le droit de demander l’ouverture de ladite valise en présence
-d’un représentant officiel de la mission diplomatique intéressée. Si les services de
-l’Etat expéditeur n’accèdent pas à cette demande, la valise diplomatique sera renvoyée au lieu d’expédition.
-Malte
-Le Gouvernement de Malte déclare que le paragraphe 2 de l’article 37 doit être appliqué sur la base de la réciprocité.
-Maroc
-Le Royaume du Maroc adhère à la convention sous réserve que le paragraphe, 2 de
-l’article 37 ne s’applique pas.
-Népal
-Concerne le paragraphe 3 de l’article 8: Le consentement préalable du Gouvernement de Sa Majesté le roi du Népal sera exigé en ce qui concerne la nomination de
-tout ressortissant d’un Etat tiers qui ne serait pas également ressortissant de l’Etat
-accréditant. comme membre du personnel diplomatique de toute mission au Népal.
-Pays-Bas
-1. A l’occasion de son adhésion à la Convention de Vienne sur les relations diplomatiques, le Royaume des Pays-Bas déclare qu’il interprète les mots « n’acquièrent
-pas la nationalité de cet Etat par le seul effet de sa légalisation » figurant à l’article Il
-du Protocole de signature facultative concernant l’acquisition de la nationalité
-comme signifiant que l’acquisition de la nationalité par filiation n’est pas assimilée à
-l’acquisition de la nationalité par le seul effet de la législation de l’Etat accréditaire.
-2. La convention est applicable au Royaume en Europe, aux Antilles néerlandaises
-et à Aruba.
-
-22
-
-Conv. de Vienne
-
-0.191.01
-
-Qatar
-Article 27, paragraphe 3. Le Gouvernement de l’Etat du Qatar se réserve le droit
-d’ouvrir une valise diplomatique dans les deux cas suivants:
-1.
-
-Lorsqu’il y a abus, constaté en flagrant délit, de la valise diplomatique à des
-fins illicites et incompatibles avec les objectifs de la règle correspondante en
-matière d’immunité, du fait que la valise diplomatique contient d’autres articles que les documents diplomatiques ou les objets à usage officiel visés au
-paragraphe 4 dudit article, en violation des obligations imposées par la convention ainsi que par le droit international et la coutume.
-Dans un tel cas, notification sera donnée à la fois au ministère des affaires
-étrangères et à la mission intéressée. La valise diplomatique ne sera ouverte
-qu’avec l’accord du ministère des affaires étrangères.
-Les articles introduits en contrebande seront saisis en présence d’un représentant du ministère et de la mission.
-
-2.
-
-Lorsqu’il existe de solides indications ou de fortes présomptions que de telles violations ont été commises.
-En pareil cas, la valise diplomatique ne sera ouverte qu’avec l’accord du ministère des affaires étrangères et en présence d’un membre de la mission intéressée. Si l’autorisation d’ouvrir la valise diplomatique n’est pas accordée,
-la valise sera réexpédiée à son lieu d’origine.
-
-Article 37, paragraphe 2. L’Etat du Qatar n’est pas lié par l’article 37, paragraphe 2.
-Russie
-Même réserve que celle de Bélarus.
-Soudan
-Les immunités et privilèges diplomatiques prévus à l’article 37, paragraphe 2, de la
-Convention de Vienne de 1961 sur les relations diplomatiques, reconnus et admis en
-droit coutumier et dans la pratique des Etats au bénéfice des chefs de mission et des
-membres du personnel diplomatique de la mission, ne peuvent être accordés par le
-gouvernement de la République démocratique du Soudan aux autres catégories de
-personnel de la mission que sur la base de la réciprocité.
-Le Gouvernement de la république démocratique du Soudan se réserve le droit
-d’interpréter l’article 38 comme n’accordant à un agent diplomatique qui est ressortissant soudanais ou résident permanent du Soudan aucune immunité de juridiction
-ni inviolabilité, même si les actes contestés sont des actes officiels accomplis par ledit agent diplomatique dans l’exercice de ses fonctions.
-Syrie
-Les exemptions prévues au paragraphe premier de l’article 36 ne s’appliquent, pour
-les membres des services administratifs et techniques des missions, que pendant les
-six premiers mois suivant leur arrivée en Syrie.
-
-23
-
-0.191.01
-
-Relations diplomatiques
-
-Ukraine
-Même réserve que celle de Bélarus.
-Venezuela
-1. Conformément à l’article 2 du décret-loi du 23 mai 1876, le Venezuela n’admet
-pas qu’une même personne exerce à la fois des fonctions diplomatiques et consulaires; par conséquent, il ne peut accepter le paragraphe 2 de l’article 3 de la convention précitée. 2. La législation vénézuélienne en vigueur n’admet pas l’octroi de privilèges et immunités au personnel technique et administratif ni au personnel de service; par conséquent, le Venezuela ne peut accepter les dispositions des paragraphes
-2, 3 et 4 de l’article 37 de ladite convention. 3. D’après la constitution du Venezuela, tous les nationaux sont égaux devant la loi et aucun d’eux ne peut jouir de privilèges spéciaux; par conséquent, le Venezuela fait une réserve formelle au sujet de
-l’article 38 de la convention.
-Viêt-Nam
-L’étendue des privilèges et immunités accordés aux membres du personnel administratif et technique et aux membres de leurs familles conformément à l’article 37, paragraphe 2, de la Convention devrait être convenue en détail par les Etats concernés.
-Yémen
-1. La République arabe du Yémen a le droit d’inspecter les denrées alimentaires
-importées par les missions diplomatiques et leurs membres pour s’assurer qu’elles
-sont conformes aux spécifications quantitatives et qualitatives de la liste soumise
-aux autorités douanières et au Service du Protocole du Ministère des affaires étrangères en vue de l’exemption des droits de douane sur ces importations, conformément aux dispositions de l’article 36 de la convention.
-2. S’il existe des motifs sérieux et solides de croire que la valise diplomatique contient des objets ou denrées autres que ceux mentionnés au paragraphe 4 de l’article
-27 de la convention, la République arabe du Yémen se réserve le droit de demander
-que la valise soit ouverte, et ce en présence d’un représentant de la mission diplomatique concernée; en cas de refus de la part de la mission, la valise est retournée à
-l’expéditeur.
-3. La République arabe du Yémen exprime des réserves au sujet des dispositions du
-paragraphe 2 de l’article 37 de la convention relatives aux privilèges et immunités
-des membres du personnel administratif et technique et ne s’estime tenue d’appliquer ces dispositions que sur la base de la réciprocité.
-
-24
-
-Conv. de Vienne
-
-0.191.01
-
-Objections
-Allemagne
-Le Gouvernement de la République fédérale d'Allemagne juge incompatible avec la
-lettre et l’esprit de la Convention la réserve faite par la Russie, la République de
-Bélarus et la République d'Ukraine au sujet de l’article 11 de la Convention.
-Le Gouvernement de la République fédérale d’Allemagne considère les réserves
-faites par l’Egypte et le Kampuchéa à l’égard de l’article 37, paragraphe 2, de la
-Convention de Vienne sur les relations diplomatiques, en date du 18 avril 1961,
-comme incompatibles avec la lettre et l’esprit de la Convention.
-Le Gouvernement de la République fédérale d’Allemagne considère la réserve faite
-par la République populaire mongole à l’égard de l’article 11 de la Convention de
-Vienne sur les relations diplomatiques, en date du 18 avril 1961, comme incompatible avec la lettre et l’esprit de la Convention.
-Le Gouvernement de la République fédérale d’Allemagne considère que la réserve
-que la République populaire de Bulgarie a faite à l’égard de l’article 11, paragraphe
-1, de la Convention de Vienne sur les relations diplomatiques, en date du 18 avril
-196 1, est incompatible avec la lettre et avec l’esprit de la Convention.
-Le Gouvernement de la République fédérale d’Allemagne considère que la réserve
-que le Royaume du Maroc a faite le 19 juin 1968 à l’égard de l’article 37, paragraphe 2, de la Convention de Vienne sur les relations diplomatiques, en date du 18
-avril 196 1, est incompatible avec la lettre et avec l’esprit de la Convention.
-Le Gouvernement de la République fédérale d’Allemagne considère la réserve du
-Gouvernement bahreïnite à l’égard de l’article 27, paragraphe 3, de la Convention
-de Vienne du 18 avril 1961 sur les relations diplomatiques comme étant incompatible avec l’objet et le but de cette convention.
-Le Gouvernement de la République fédérale d’Allemagne ne considère pas comme
-valable la réserve faite par la Libye à l’article 27 de la Convention de Vienne sur les
-relations diplomatiques en date du 18 avril 196 1. La présente déclaration ne sera
-pas considérée comme faisant obstacle à l’entrée en vigueur de la Convention entre
-la République fédérale d’Allemagne et la Libye.
-Le Gouvernement de la République fédérale d’Allemagne ne reconnaît pas comme
-valable la réserve à l’article 36, paragraphe 1, de la Convention de Vienne sur les
-relations diplomatiques en date du 18 avril 1961, formulée par la République arabe
-syrienne. La présente déclaration ne saurait être interprétée comme empêchant
-l’entrée en vigueur de ladite Convention entre la République fédérale d’Allemagne
-et la République arabe syrienne.
-Le Gouvernement de la République fédérale d’Allemagne considère la déclaration
-faite par la République socialiste du Vietnam relative à l’article 37, paragraphe 2, de
-la Convention de Vienne sur les relations diplomatiques du 18 avril 1961 comme incompatible avec l’objet et le but de cette Convention.
-Le Gouvernement de la République fédérale d’Allemagne ne considère pas comme
-valide la réserve à l’article 27 de la Convention de Vienne sur les relations diplomatiques en date du 18 avril 1961, formulée par le Royaume d’Arabie saoudite. La pré25
-
-0.191.01
-
-Relations diplomatiques
-
-sente déclaration ne sera pas interprétée comme empêchant l’entrée en vigueur de
-ladite Convention entre la République fédérale d’Allemagne et le Royaume d’Arabie
-saoudite.
-Le Gouvernement de la République fédérale d’Allemagne considère les réserves
-formulées par le Gouvernement de la République démocratique du Soudan à l’article
-37, paragraphe 2, et à l’article 38 de la Convention de Vienne sur les relations diplomatiques en date du 18 avril 1961 comme incompatibles avec l’objet et le but de
-la Convention. La présente déclaration ne sera pas interprétée comme empêchant
-l’entrée en vigueur de ladite Convention entre la République fédérale d’Allemagne
-et la République démocratique du Soudan.
-Le Gouvernement de la République fédérale d’Allemagne rejette, comme étant incompatibles avec l’objet et le but de la convention, les réserves faites par la République arabe du Yémen et l’Etat du Qatar à l’égard de l’article 27, paragraphe 3, et
-de l’article 37, paragraphe 2, de la convention.
-Australie
-Le Gouvernement australien ne considère pas que les déclarations faites par la République de Bélarus, la République d’Ukraine, la Russie et la République populaire
-mongole au sujet de l’article 11, paragraphe 1, modifient en quoi que ce soit les
-droits et obligations découlant de ce paragraphe.
-Le Gouvernement australien déclare qu’il ne reconnaît pas comme valable la réserve
-à l’article 37, paragraphe 2, de la Convention formulée par l’Egypte et le Kampuchéa.
-Le Gouvernement australien déclare qu’il ne reconnaît pas comme valides les réserves à l’article 37, paragraphe 2, de la Convention de Vienne sur les relations diplomatiques formulées par le Maroc.
-L’Australie ne considère pas comme valides les réserves, faites par l’Etat du Qatar et
-la République arabe du Yémen au sujet des dispositions de l’article 27 de la convention concernant le traitement de la valise diplomatique.
-Bahamas
-Mêmes objections que le Royaume-Uni.
-Bélarus
-Le Gouvernement bélarussien ne reconnaît pas comme valables les réserves formulées par le Gouvernement qatarien sur le paragraphe 3 de l’article 27 et le paragraphe 2 de l’article 37 de la convention. Le Gouvernement bélarussien juge ces réserves illégales dans la mesure où elles sont contraires aux buts de la Convention.
-Le Gouvernement bélarussien considère comme illicites les réserves formulées par le
-Gouvernement yéménite sur les Articles 27, 36 et 37 de la convention dans la mesure où ces réserves sont contraires aux buts de la convention.
-
-26
-
-Conv. de Vienne
-
-0.191.01
-
-Belgique
-Le Gouvernement belge considère la déclaration de la République de Bélarus, de la
-République populaire mongole, de la République d’Ukraine et de la Russie relative
-à l’article 11, paragraphe 1, comme incompatible avec la lettre et l’esprit de la Convention et comme ne modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement du Royaume de Belgique fait objection. aux réserves formulées en
-ce qui concerne l’article 27, paragraphe 3, par Bahreïn, l’article 37, paragraphe 2,
-par l’Egypte, le Kampuchéa et le Maroc. Le Gouvernement belge considère toutefois
-que la Convention reste en vigueur entre lui-même et les Etats susmentionnés, respectivement, sauf à l’égard des dispositions qui font dans chaque cas l’objet desdites
-réserves.
-Bulgarie
-Le Gouvernement de la République populaire de Bulgarie ne saurait reconnaître la
-validité de la réserve formulée par le Gouvernement bahreïnite au sujet de l’article
-27, paragraphe 3, de la Convention de Vienne sur les relations diplomatiques.
-Le Gouvernement bulgare ne se considère pas lié par la réserve faite par la Libye
-concernant l’application de l’article 27, paragraphe 3, de la Convention de Vienne
-sur les relations diplomatiques.
-Le Gouvernement de la République populaire de Bulgarie ne se considère pas lié par
-la réserve faite par le Gouvernement du Royaume d’Arabie saoudite dans son instrument d’adhésion à la Convention de Vienne sur les relations diplomatiques en ce
-qui concerne l’immunité de la valise diplomatique et le droit qu’auraient les autorités compétentes du Royaume d’Arabie saoudite d’exiger l’ouverture de la valise diplomatique et, en cas de refus de la part de la mission diplomatique concernée,
-d’ordonner le renvoi de ladite valise.
-De l’avis du Gouvernement de la République populaire de Bulgarie, cette réserve
-constitue une violation de l’article 27, paragraphe 4, de la Convention de Vienne sur
-les relations diplomatiques de 196 1.
-Canada
-Le Gouvernement canadien ne considère pas la déclaration de la République de Bélarus, de la République d’Ukraine et de la Russie relative à l’article 11, paragraphe
-1, comme modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement canadien ne considère pas comme valides les réserves à l’article
-37, paragraphe 2, de la Convention qui ont été formulées par l’Egypte, le Kampuchéa et le Maroc.
-Le Gouvernement canadien ne considère pas les déclarations concernant l’article 11,
-paragraphe 1, de la Convention faites par la Mongolie et la Bulgarie comme modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement canadien souhaite également qu’il soit pris acte de ce qu’il ne
-considère pas comme valides les réserves à l’article 27, paragraphe 3, de la Conven-
-
-27
-
-0.191.01
-
-Relations diplomatiques
-
-tion formulées par le Gouvernement de Bahreïn et les réserves à l’article 27, paragraphe 4, formulées par l’Etat du Koweït et le Gouvernement libyen.
-Danemark
-Le Gouvernement danois ne considère pas les déclarations faites par la République
-populaire de Bulgarie, la République de Bélarus, la République populaire mongole,
-la République d’Ukraine et la Russie relatives à l’article 11, paragraphe 1, de la
-Convention de Vienne sur les relations diplomatiques comme modifiant aucun droit
-ni aucune obligation découlant de ce paragraphe. En outre, le Gouvernement danois
-ne reconnaît pas comme valide la réserve à l’article 37, paragraphe 2, formulée par
-l’Egypte, le Kampuchéa et le Maroc. Cette déclaration ne sera pas considérée
-comme faisant obstacle à l’entrée en vigueur de la Convention entre le Danemark et
-les pays mentionnés.
-Etats-Unis
-Le Gouvernement des Etats-Unis fait objection aux réserves formulées en ce qui
-concerne l’article 27, paragraphe 3 par Bahreïn, l’article 27, paragraphe 4 par le
-Koweït, l’article 37, paragraphe 2 par l’Egypte, le Kampuchéa et le Maroc, respectivement. Le Gouvernement des Etats-Unis considère toutefois que la Convention
-reste en vigueur entre lui-même et les Etats susmentionnés, respectivement, sauf à
-l’égard des dispositions qui font dans chaque cas l’objet desdites réserves.
-Le Gouvernement des Etats-Unis d’Amérique tient à faire connaître ses objections
-aux réserves relatives à la convention faites à l’égard de l’article 27, paragraphe 4,
-par la République arabe du Yémen et à l’égard de l’article 27, paragraphe 3, et de
-l’article 37, paragraphe 2, par l’Etat du Qatar.
-Le Gouvernement des Etats-Unis considère cependant que la convention reste en vigueur entre lui et les Etats mentionnés ci-dessus, sauf en ce qui concerne les dispositions visées dans chaque cas par les réserves.
-France
-Le Gouvernement de la République française ne considère pas les déclarations de la
-République populaire de Bulgarie, de la République populaire mongole, de la République de Bélarus, de la République d’Ukraine et de la Russie relatives à l’article 11,
-paragraphe 1, comme modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement de la République française ne considère pas comme valide la réserve faite à l’article 27, paragraphe 4, par l’Etat du Koweït.
-Le Gouvernement de la République française ne considère pas comme valides les réserves faites à l’article 37, paragraphe 2, par le Gouvernement du Kampuchéa, le
-Gouvernement du Royaume du Maroc et le Gouvernement de l’Egypte.
-Le Gouvernement de la République française déclare qu’il ne reconnaît pas comme
-valide la réserve du Gouvernement de la République arabe du Yémen visant à permettre la demande d’ouverture et le renvoi à son expéditeur d’une valise diplomatique. Le Gouvernement de la République française considère en effet que cette ré-
-
-28
-
-Conv. de Vienne
-
-0.191.01
-
-serve, comme toute réserve analogue, est incompatible avec l’objet et le but de la
-convention.
-Aucune des présentes déclarations ne sera considérée comme faisant obstacle à
-l’entrée en vigueur de la Convention entre la République française et les Etats mentionnés.
-Grèce
-Le Gouvernement grec ne peut pas accepter la réserve formulée par la Bulgarie, la
-Mongolie, la République de Bélarus, la République d’Ukraine et la Russie en ce qui
-concerne l’article 11, paragraphe 1, de la Convention ainsi que la réserve formulée
-par le Kampuchéa, le Maroc et l’Egypte concernant l’article 37, paragraphe 2, de la
-Convention.
-Haïti
-Le Gouvernement haïtien estime que les réserves formulées par le Gouvernement
-bahreïnite et portant sur l’inviolabilité de la correspondance diplomatique risquent
-de rendre inopérante la Convention dont l’un des objectifs essentiels est précisément
-de mettre un terme à certaines pratiques nuisibles à l’exercice des fonctions assignées aux agents diplomatiques.
-Hongrie
-La réserve du Gouvernement bahreïnite à l’article 27, paragraphe 3, de la Convention de Vienne sur les relations diplomatiques de 1961 est contraire au principe de
-l’inviolabilité de la valise diplomatique, qui est généralement admis dans la pratique
-internationale et est incompatible avec les objectifs de la Convention.
-En conséquence, la République populaire hongroise considère que cette réserve
-n’est pas valable.
-Irlande
-Le Gouvernement irlandais n’accepte pas les réserves faites par le Gouvernement de
-la République populaire de Chine en ce qui concerne les dispositions relatives aux
-nonces et au représentant du Saint-Siège figurant aux Articles 14 et 16 de la Convention de Vienne sur les relations diplomatiques. Le Gouvernement irlandais considère que ces réserves ne modifient aucunement les droits ou obligations conférés
-par ces Articles.
-La présente déclaration ne doit pas être considérée comme empêchant l’entrée en vigueur de la Convention entre l’Irlande et la République populaire de Chine.
-Japon
-En ce qui concerne les paragraphes 3 et 4 de l’article 27 de la convention, le Gouvernement du Japon croit que la protection de la correspondance diplomatique au
-moyen de valises diplomatiques constitue un élément important de la convention et
-que toute réserve visant à permettre à un Etat accréditaire d’ouvrir des valises diplomatiques sans le consentement de l’Etat accréditant est incompatible avec l’objet
-et le but de la convention.
-
-29
-
-0.191.01
-
-Relations diplomatiques
-
-Par conséquent, le Gouvernement du Japon ne considère pas comme valables les réserves concernant l’article 27 de la convention faite par le Gouvernement de Bahreïn
-et le Gouvernement du Qatar les 2 novembre 1971 et 6 juin 1986 respectivement. Le
-Gouvernement du Japon tient aussi à déclarer que cette position vaut également pour
-toutes réserves que d’autres pays pourraient faire à l’avenir à la même fin.
-Luxembourg
-Se référant à la réserve et à la déclaration faites au moment de la ratification de la
-Convention par les Gouvernements de la Russie, de la République de Bélarus et de
-la République d’Ukraine, le Gouvernement luxembourgeois regrette de ne pouvoir
-accepter cette réserve ni cette déclaration qui tendent à modifier l’effet de certaines
-dispositions de la Convention de Vienne.
-Malte
-Le Gouvernement de Malte déclare qu’il ne considère pas que la déclaration faite
-par la République de Bélarus, la République d’Ukraine et la Russie au sujet de
-l’article 11, paragraphe 1, modifie en quoi que ce soit les droits et obligations découlant de ce paragraphe.
-Mongolie
-La réserve faite par le Gouvernement bahreïnite en ce qui concerne l'Article 27, paragraphe 3, de la Convention de Vienne sur les relations diplomatiques est incompatible avec l’objet et le but même de la Convention. Le Gouvernement de la République populaire mongole ne s’estime donc pas lié par la réserve susmentionnée.
-Nouvelle-Zélande
-Le Gouvernement néo-zélandais ne considère pas les déclarations faites par la République populaire de Bulgarie, la République de Bélarus, la République populaire
-mongole, la République d’Ukraine et la Russie relatives à l’article 11, paragraphe 1,
-de la Convention de Vienne sur les relations diplomatiques comme modifiant aucun
-droit ni aucune obligation découlant de ce paragraphe. En outre, le Gouvernement
-néo-zélandais n’accepte pas la réserve à l’article 37, paragraphe 2, formulée par le
-Kampuchéa, le Maroc et l’Egypte.
-Pays-Bas
-1. Le Royaume des Pays-Bas n’accepte pas les déclarations faites par la République
-populaire de Bulgarie, la République populaire mongole, la République d’Ukraine,
-la Russie et la République de Bélarus concernant l’article 11, paragraphe 1, de la
-convention. Le Royaume des Pays-Bas est d’avis que cette disposition reste en vigueur dans les relations entre lui-même et lesdits Etats en vertu du droit international
-coutumier.
-2. Le Royaume des Pays-Bas n’accepte pas la déclaration faite par l’Etat de Bahreïn
-en ce qui concerne l’article 27, paragraphe 3, de la convention. Il est d’avis que cette
-disposition reste en vigueur dans les relations entre lui-même et l’Etat de Bahreïn en
-vertu du droit international coutumier. Le Royaume des Pays-Bas est néanmoins
-disposé à accepter l’arrangement ci-après sur la base de la réciprocité: si les autorités
-30
-
-Conv. de Vienne
-
-0.191.01
-
-de l’Etat accréditaire ont des raisons sérieuses de croire que la valise diplomatique
-contient un objet qui, en application de l’article 27, paragraphe 4, de la convention,
-ne doit pas être expédié par la valise diplomatique, elles peuvent demander que la
-valise soit ouverte en présence du représentant de la mission diplomatique intéressée. Si les autorités de l’Etat accréditant refusent de donner suite à une telle demande, la valise diplomatique sera renvoyée à son lieu d’origine.
-3. Le Royaume des Pays-Bas n’accepte pas les déclarations faites par la République
-arabe d’Egypte, le Kampuchéa démocratique, la République de Malte et le Royaume
-du Maroc concernant l’article 37, paragraphe 2, de la convention. Il est d’avis que
-les dispositions correspondantes restent en vigueur dans les relations entre lui-même
-et lesdits Etats en vertu du droit international coutumier.
-4. Le Royaume des Pays-Bas n’accepte pas la réserve faite par la République arabe
-du Yémen au sujet du paragraphe 2 de l’article 37 de la convention. Il considère que
-cette disposition reste en vigueur dans les relations entre le Royaume des Pays-Bas
-et la République arabe du Yémen, conformément au droit international coutumier.
-5. Le Royaume des Pays-Bas n’accepte pas les deux réserves faites par le Qatar au
-sujet du paragraphe 3 de l’article 27 de la convention. Il estime que cette disposition
-reste en vigueur dans les relations entre le Royaume des Pays-Bas et le Qatar conformément au droit international coutumier. Le Royaume des Pays-Bas est néanmoins disposé à accepter l’arrangement ci-après, sur la base de la réciprocité: si les
-autorités de l’Etat accréditaire ont des motifs sérieux de penser que la valise diplomatique contient des objets qui, en vertu du paragraphe 4 de l’article 27 de la Convention, ne devraient pas être transportés par la valise, elles peuvent demander que
-celle-ci soit ouverte en présence du représentant de la mission diplomatique concernée. Si les autorités de l’Etat accréditant refusent de faire droit à cette demande, la
-valise diplomatique peut être renvoyée à son point d’origine.
-6. De plus, le Royaume des Pays-Bas n’accepte pas la réserve faite par le Qatar au
-sujet du paragraphe 2 de l’article 37 de la convention. Il considère que cette disposition reste en vigueur dans les relations entre le Royaume des Pays-Bas et le Qatar,
-conformément au droit international coutumier.
-Pologne
-La réserve faite par le Gouvernement bahreïnite à l’article 27, paragraphe 3, de la
-Convention de Vienne sur les relations diplomatiques, en date à Vienne du 18 avril
-196 1, est incompatible avec l’objet et le but de cette convention. Elle est contraire
-aux principes fondamentaux du droit diplomatique international. C’est pourquoi la
-République populaire de Pologne ne reconnaît pas cette réserve comme valide.
-Le principe de l’inviolabilité de la valise diplomatique et de la liberté de communication est universellement reconnu en droit international et ne peut être modifié par
-une réserve unilatérale. Cette objection n’empêche pas l’entrée en vigueur de la
-Convention en ce qui concerne les relations entre la République populaire de Pologne et la Libye.
-
-31
-
-0.191.01
-
-Relations diplomatiques
-
-Royaume-Uni
-Le Gouvernement du Royaume-Uni ne considère pas comme valable la réserve à
-l’article 37, paragraphe 2, de la Convention de Vienne sur les relations diplomatiques formulée par l’Egypte. En outre, le Gouvernement du Royaume-Uni considère
-que la déclaration faite par la République de Bélarus, la République d’Ukraine et la
-Russie au sujet de l’article 11, paragraphe 1, de la Convention ne modifie en rien les
-droits et obligations découlant de ce paragraphe.
-Le Gouvernement du Royaume-Uni ne considère pas la déclaration du Gouvernement de la République populaire mongole relative à l’article 11, paragraphe 1, de la
-Convention comme modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement du Royaume-Uni ne considère pas la déclaration du Gouvernement bulgare relative à l’article 11, paragraphe 1, de la Convention comme modifiant aucun droit ni aucune obligation découlant de ce paragraphe.
-Le Gouvernement du Royaume-Uni a déclaré qu’il ne considérait pas comme valide
-la réserve faite par le Gouvernement du Kampuchéa à l’article 37, paragraphe 2, de
-la Convention.
-Le Gouvernement du Royaume-Uni ne considère pas comme valide la réserve faite
-par le Gouvernement du Royaume du Maroc à l’article 37, paragraphe 2, de la Convention.
-Le Gouvernement du Royaume-Uni tient à faire savoir qu’il ne considère pas
-comme valable la réserve à l’article 27, paragraphe 3, de la Convention de Vienne
-sur les relations diplomatiques, faite par le Gouvernement bahreinite.
-Le Gouvernement du Royaume-Uni tient à faire savoir qu’il ne considère pas valables les réserves faites par le Gouvernement de l’Etat du Qatar à l’article 27, paragraphe 3, et à l’article 37, paragraphe 2, de la convention.
-Russie
-La réserve formulée par Bahreïn à l’égard de l’article 27, paragraphe 3, est contraire
-au principe de l’inviolabilité de la valise diplomatique, qui est reconnu dans la pratique internationale; cette réserve est par conséquent inacceptable.
-Le Gouvernement russe considère qu’il n’est pas tenu par la réserve faite par la Libye au sujet de l’article 27 de la Convention de Vienne sur les relations diplomatiques de 1961.
-Le Gouvernement russe considère comme nulle et non avenue la réserve faite par le
-Gouvernement du Royaume d'Arabie saoudite lors de son adhésion à la Convention
-de Vienne sur les relations diplomatiques de 1961, car cette réserve va à l’encontre
-de l’une des dispositions essentielles de ladite Convention, à savoir que « la valise
-diplomatique ne doit être ni ouverte ni retenue ».
-Le Gouvernement russe ne reconnaît pas comme valables les réserves formulées par
-le Gouvernement qatarien à l’égard de l’article 27, paragraphe 3, et de l’article 37,
-paragraphe 2, de la convention. Le Gouvernement russe juge ces réserves illicites
-dans la mesure où elles sont contraires aux buts de la convention.
-
-32
-
-Conv. de Vienne
-
-0.191.01
-
-Le Gouvernement russe considère comme illicites les réserves formulées par le Gouvernement yéménite sur les Articles 27, 36 et 37 de la convention dans la mesure où
-ces réserves sont contraires aux buts de la convention.
-Tanzanie
-La Tanzanie a rejeté formellement la réserve à l’article 11, paragraphe 1, de la Convention faite par le Gouvernement russe.
-Thaïlande
-1. Le Gouvernement du Royaume de Thaïlande ne considère pas les déclarations
-faites par la République de Bélarus, la République populaire de Bulgarie, la République populaire de Mongolie, la République d’Ukraine et la Russie à l’article 11,
-paragraphe 1, de la convention comme modifiant un droit ou une obligation quelconques découlant dudit paragraphe.
-2. Le Gouvernement du Royaume de Thaïlande ne reconnaît pas comme valide la
-réserve à l’article 27, paragraphe 3, de la convention formulée par l’Etat de Bahreïn.
-3. Le Gouvernement du Royaume de Thaïlande ne reconnaît pas comme valides les
-réserves et les déclarations à l’article 37, paragraphe 2, de la convention formulées
-par la République arabe d’Egypte, le Kampuchéa démocratique et le Royaume du
-Maroc.
-Les objections ci-dessus ne seront cependant pas considérées comme empêchant
-l’entrée en vigueur de la convention entre la Thaïlande et les pays susmentionnés.
-Tonga
-Le Gouvernement de Tonga a déclaré qu’il adoptait les objections formulées par le
-Royaume-Uni se rapportant aux réserves et aux déclarations faites par l’Egypte, la
-République de Bélarus, la République d’Ukraine, la Russie, la Mongolie, la Bulgarie, le Kampuchéa et le Maroc.
-Ukraine
-La réserve du Gouvernement bahreïnite à la Convention susmentionnée est contraire
-au principe de l’inviolabilité de la valise diplomatique, qui est généralement admis
-dans la pratique internationale, et elle est donc inacceptable par la République
-d’Ukraine.
-Le Gouvernement ukrainien ne reconnaît pas comme valables les réserves formulées
-par le Gouvernement qatarien sur l’article 27, paragraphe 3, et l’article 37, paragraphe 2, de la convention. Le Gouvernement ukrainien juge ces réserves illégales dans
-la mesure où elles sont contraires aux buts de la convention.
-
-33
-
-0.191.01
-
-34
-
-Relations diplomatiques
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
