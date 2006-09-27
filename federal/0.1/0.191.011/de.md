@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Fakultativprotokoll vom 18. April 1961 zum Wiener Übereinkommen über diplomatische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2003-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20030314/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20030314-de-pdf-a.pdf"
+version: "2006-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20060928/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20060928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,25 +22,32 @@ Von der Bundesversammlung genehmigt am 21. Juni 19632
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 1963
 In Kraft getreten für die Schweiz am 24. April 1964
 
-(Stand am 12. August 2003)
+(Stand am 14. November 2006)
 
-Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über diplomatische Beziehungen3, im folgenden als «Übereinkommen» bezeichnet, das von
-der vom 2. März bis zum 14. April 1961 in Wien abgehaltenen Konferenz der Vereinten Nationen angenommen wurde,
+Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über diplomatische Beziehungen3, im folgenden als «Übereinkommen» bezeichnet, das von der
+vom 2. März bis zum 14. April 1961 in Wien abgehaltenen Konferenz der Vereinten
+Nationen angenommen wurde,
 von dem Wunsch geleitet, zur Regelung aller sie betreffenden Streitigkeiten über die
-Auslegung oder Anwendung des Übereinkommens die obligatorische Gerichtsbarkeit des Internationalen Gerichtshofs in Anspruch zu nehmen, sofern die Parteien
-sich nicht innerhalb einer angemessenen Frist über eine andere Form der Beilegung
+Auslegung oder Anwendung des Übereinkommens die obligatorische Gerichtsbarkeit
+des Internationalen Gerichtshofs in Anspruch zu nehmen, sofern die Parteien sich
+nicht innerhalb einer angemessenen Frist über eine andere Form der Beilegung
 geeinigt haben,
 sind wie folgt übereingekommen:
-
 Art. I
-Streitigkeiten über die Auslegung oder Anwendung des Übereinkommens unterliegen der obligatorischen Gerichtsbarkeit des Internationalen Gerichtshofs und können diesem daher durch Klage einer Streitpartei unterbreitet werden, die Vertragspartei dieses Protokolls ist.
+Streitigkeiten über die Auslegung oder Anwendung des Übereinkommens unterliegen
+der obligatorischen Gerichtsbarkeit des Internationalen Gerichtshofs und können
+diesem daher durch Klage einer Streitpartei unterbreitet werden, die Vertragspartei
+dieses Protokolls ist.
 Art. II
-Binnen zwei Monaten, nachdem eine Partei der anderen notifiziert hat, dass nach
-ihrer Auffassung eine Streitigkeit vorliegt, können die Parteien übereinkommen, diese nicht dem Internationalen Gerichtshof, sondern einem Schiedsgericht zu unterbreiten. Nach Ablauf der genannten Frist kann jede Partei die Streitigkeit im Klagewege dem Gerichtshof unterbreiten.
+Binnen zwei Monaten, nachdem eine Partei der anderen notifiziert hat, dass nach ihrer
+Auffassung eine Streitigkeit vorliegt, können die Parteien übereinkommen, diese
+nicht dem Internationalen Gerichtshof, sondern einem Schiedsgericht zu unterbreiten.
+Nach Ablauf der genannten Frist kann jede Partei die Streitigkeit im Klagewege dem
+Gerichtshof unterbreiten.
 
 AS 1964 451; BBl 1963 I 241
 1
-Der Originaltext fiindet sich unter der gleichen Nummer in der französischen Ausgabe
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
 AS 1964 433
@@ -54,8 +61,8 @@ SR 0.191.01
 Diplomatische Beziehungen
 
 Art. III
-1. Innerhalb derselben Frist von zwei Monaten können die Parteien vereinbaren,
-vor Anrufung des Internationalen Gerichtshofs ein Vergleichsverfahren einzuleiten.
+1. Innerhalb derselben Frist von zwei Monaten können die Parteien vereinbaren, vor
+Anrufung des Internationalen Gerichtshofs ein Vergleichsverfahren einzuleiten.
 2. Die Vergleichskommission hat binnen fünf Monaten nach ihrer Einsetzung ihre
 Empfehlungen abzugeben. Nehmen die Streitparteien diese Empfehlungen nicht
 binnen zwei Monaten nach ihrer Abgabe an, so kann jede Partei die Streitigkeit im
@@ -75,10 +82,11 @@ Dieses Protokoll bedarf der Ratifizierung. Die Ratifikationsurkunden sind beim
 Generalsekretär der Vereinten Nationen zu hinterlegen.
 Art. VII
 Dieses Protokoll liegt zum Beitritt für alle Staaten auf, die Vertragsparteien des
-Übereinkommens werden. Die Beitrittsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
+Übereinkommens werden. Die Beitrittsurkunden sind beim Generalsekretär der
+Vereinten Nationen zu hinterlegen.
 Art. VIII
 1. Dieses Protokoll tritt an demselben Tag wie das Übereinkommen oder aber am
-dreissigsten Tag nach dem Zeitpunkt in Kraft, an dem die zweite Ratifikationsoder
+dreissigsten Tag nach dem Zeitpunkt in Kraft, an dem die zweite Ratifikations- oder
 Beitrittsurkunde zu dem Protokoll beim Generalsekretär der Vereinten Nationen
 hinterlegt worden ist, je nachdem, welcher Tag später liegt.
 2. Für jeden Staat, der dieses Protokoll nach seinem gemäss Ziffer 1 erfolgten
@@ -105,7 +113,8 @@ c.
 den Tag, an dem dieses Protokoll gemäss Artikel VIII in Kraft tritt.
 
 Art. X
-Die Urschrift dieses Protokolls, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel V
+Die Urschrift dieses Protokolls, dessen chinesischer, englischer, französischer,
+russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel V
 bezeichneten Staaten beglaubigte Abschriften.
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Protokoll unterschrieben.
@@ -118,7 +127,7 @@ Geschehen zu Wien am achtzehnten April neunzehnhunderteinundsechzig.
 
 Diplomatische Beziehungen
 
-Geltungsbereich des Protokolls am am 14. März 2003
+Geltungsbereich am 28. September 20064
 Vertragsstaaten
 
 Ratifikation
@@ -135,6 +144,7 @@ Costa Rica
 Deutschland
 Dominikanische Republik
 Dänemark
+Dominica
 Ecuador
 Estland
 Fidschi
@@ -154,6 +164,7 @@ Kongo (Brazzaville)
 Korea (Süd-)
 Kuwait
 Laos
+Liberia
 Liechtenstein
 Luxemburg
 Madagaskar
@@ -162,11 +173,6 @@ Malaysia
 Malta
 Mauritius
 Mazedonien*
-Nepal
-Neuseeland
-Nicaragua
-Niederlande*
-Niederländische Antillen
 
 26. Januar
 17. März
@@ -178,6 +184,7 @@ Niederländische Antillen
 11. November
 13. Februar
 2. Oktober
+24. März
 21. September
 21. Oktober
 21. Juni
@@ -197,6 +204,7 @@ Niederländische Antillen
 25. Januar
 21. Februar
 3. Dezember
+16. September
 8. Mai
 17. August
 31. Juli
@@ -205,15 +213,12 @@ Niederländische Antillen
 7. März
 18. Juli
 18. August
-28. September
-23. September
-9. Januar
-7. September
-7. September
 
 4
 
-In-Kraft-Treten
+4
+
+Inkrafttreten
 
 1968 B
 1977 B
@@ -225,6 +230,7 @@ In-Kraft-Treten
 1964
 1964
 1968
+2006 B
 1964
 1991 B
 1971 B
@@ -244,6 +250,7 @@ In-Kraft-Treten
 1977
 1991 B
 1962 B
+2005 B
 1964
 1966
 1963 B
@@ -252,11 +259,6 @@ In-Kraft-Treten
 1967
 1969 N
 1993 N
-1965 B
-1970
-1990 B
-1984 B
-1984 N
 
 25. Februar
 16. April
@@ -268,6 +270,7 @@ In-Kraft-Treten
 11. Dezember
 24. April
 1. November
+23. April
 21. Oktober
 20. November
 21. Juli
@@ -287,6 +290,7 @@ In-Kraft-Treten
 24. Februar
 23. März
 24. April
+16. Oktober
 7. Juni
 16. September
 24. April
@@ -295,11 +299,6 @@ In-Kraft-Treten
 1. Oktober
 12. März
 8. September
-28. Oktober
-23. Oktober
-8. Februar
-7. Oktober
-7. Oktober
 
 1968
 1977
@@ -311,6 +310,7 @@ In-Kraft-Treten
 1964
 1964
 1968
+2006
 1964
 1991
 1971
@@ -330,6 +330,7 @@ In-Kraft-Treten
 1977
 1991
 1964
+2005
 1964
 1966
 1964
@@ -338,11 +339,9 @@ In-Kraft-Treten
 1964
 1968
 1991
-1965
-1970
-1990
-1984
-1984
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.191.011
 
@@ -354,6 +353,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Nepal
+Neuseeland
+Nicaragua
+Niederlande*
+Niederländische Antillen
 Niger
 Norwegen
 Oman
@@ -364,7 +368,7 @@ Paraguay
 Philippinen
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Seychellen
 Slowakei
 Slowenien
@@ -372,9 +376,15 @@ Sri Lanka
 Surinam
 Tansania
 Ungarn
+Vereinigtes Königreich
 Vereinigte Staaten
 Zentralafrikanische Republik
 
+28. September
+23. September
+9. Januar
+7. September
+7. September
 26. April
 24. Oktober
 31. Mai
@@ -393,13 +403,19 @@ Zentralafrikanische Republik
 28. Oktober
 5. November
 8. Dezember
+01. September
 13. November
 19. März
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+1965 B
+1970
+1990 B
+1984 B
+1984 N
 1966 B
 1967
 1974 B
@@ -418,9 +434,15 @@ In-Kraft-Treten
 1992 B
 1962
 1989 B
+1964
 1972
 1973
 
+28. Oktober
+23. Oktober
+8. Februar
+7. Oktober
+7. Oktober
 26. Mai
 23. November
 30. Juni
@@ -439,9 +461,15 @@ In-Kraft-Treten
 27. November
 24. April
 7. Januar
+01. Oktober
 13. Dezember
 18. April
 
+1965
+1970
+1990
+1984
+1984
 1966
 1967
 1974
@@ -460,18 +488,14 @@ In-Kraft-Treten
 1992
 1964
 1990
+1964
 1972
 1973
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Mazedonien
-Die Regierung erklärt, dass sie dieses Protokoll auch auf Streitigkeiten anwenden
-wird, die sich aus der Anwendung des Fakultativprotokolls ergeben.
-Niederlande
-Das Protokoll gilt für das Königreich in Europa, die Niederländischen Antillen und
-Aruba.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und
+englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 5
 
