@@ -4,8 +4,8 @@ sr: "0.191.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/451_447_447"
 title: "Protocollo di firma facoltativa del 18 aprile 1961 alla Convenzione di Vienna sulle relazioni diplomatiche, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2003-03-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20030314/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20030314-it-pdf-a.pdf"
+version: "2006-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/451_447_447/20060928/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-451_447_447-20060928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,13 @@ Approvato dall’Assemblea federale il 21 giugno 19632
 Istrumento di ratificazione depositato dalla Svizzera il 22 novembre 1963
 Entrato in vigore per la Svizzera il 24 aprile 1964
 
-(Stato 12 agosto 2003)
+(Stato 14 novembre 2006)
 
 Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 diplomatiche3, chiamata appresso «Convenzione», approvata dalla Conferenza delle
 Nazioni Unite tenuta a Vienna dal 2 marzo al 14 aprile 1961,
 desiderosi di fare capo, per quanto li concerne, alla giurisdizione della Corte internazionale di Giustizia per la soluzione di ogni controversia concernente l’interpretazione o l’applicazione della Convenzione, qualora le Parti non abbiano accettato di comune accordo, entro un termine ragionevole, un altro modo di regolamento,
 hanno convenuto:
-
 Art. I
 Le controversie concernenti l’interpretazione o l’applicazione della Convenzione
 sono obbligatoriamente di competenza della Corte internazionale di Giustizia, la
@@ -43,7 +42,8 @@ sottoporre la controversia alla Corte.
 
 RU 1964 447; FF 1963 1241 ediz. ted. 245 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1964 429
 3
@@ -80,7 +80,8 @@ Art. VII
 Il presente Protocollo rimarrà aperto all’adesione di tutti gli Stati che diverranno
 Parti alla Convenzione. Gli strumenti d’adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. VIII
-1. Il presente Protocollo entrerà in vigore lo stesso giorno della Convenzione oppure il trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
+1. Il presente Protocollo entrerà in vigore lo stesso giorno della Convenzione oppure
+il trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
 dell’Organizzazione delle Nazioni Unite, se questo giorno cade più tardi.
 2. Per ogni Stato che avrà ratificato il presente Protocollo o vi avrà aderito dopo
 che sia entrato in vigore conformemente al capoverso 1, esso entrerà in vigore il
@@ -123,12 +124,13 @@ Fatto a Vienna, il diciotto aprile millenovecentosessantuno.
 
 Relazioni diplomatiche
 
-Campo di applicazione del protocollo il 14 marzo 2003
+Campo d'applicazione il 28 settembre 20064
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Australia
 Austria
@@ -142,6 +144,7 @@ Congo (Brazzaville)
 Corea (Sud)
 Costa Rica
 Danimarca
+Dominica
 Ecuador
 Estonia
 Figi
@@ -160,6 +163,7 @@ Italia
 Kenya
 Kuwait
 Laos
+Liberia
 Liechtenstein
 Lussemburgo
 Macedonia*
@@ -167,10 +171,6 @@ Madagascar
 Malawi
 Malaysia
 Malta
-Maurizio
-Nepal
-Nicaragua
-Niger
 
 26 gennaio
 28 aprile
@@ -184,6 +184,7 @@ Niger
 25 gennaio
 9 novembre
 2 ottobre
+24 marzo
 21 settembre
 21 ottobre
 21 giugno
@@ -202,6 +203,7 @@ Niger
 1° luglio
 21 febbraio
 3 dicembre
+16 settembre
 8 maggio
 17 agosto
 18 agosto
@@ -209,10 +211,8 @@ Niger
 29 aprile
 9 novembre
 7 marzo
-18 luglio
-28 settembre
-9 gennaio
-26 aprile
+
+4
 
 4
 
@@ -230,6 +230,7 @@ Entrata in vigore
 1977
 1964 A
 1968
+2006 A
 1964
 1991 A
 1971 A
@@ -248,6 +249,7 @@ Entrata in vigore
 1965 A
 1991 A
 1962 A
+2005 A
 1964
 1966
 1993 S
@@ -255,94 +257,78 @@ Entrata in vigore
 1980 A
 1965 A
 1967
-1969 S
-1965 A
-1990 A
-1966 A
 
 25 febbraio
+1968
 28 maggio
+1966
 16 aprile
+1977
 1° giugno
+1968
 6 marzo
-11 maggio
-6 luglio
-30 settembre
-18 agosto
-24 febbraio
-9 dicembre
-1° novembre
-21 ottobre
-20 novembre
-21 luglio
-15 dicembre
-8 gennaio
-30 gennaio
-2 maggio
-11 dicembre
-8 luglio
-9 febbraio
-14 novembre
-5 marzo
-24 aprile
-17 giugno
-25 luglio
-31 luglio
-23 marzo
-24 aprile
-7 giugno
-16 settembre
-8 settembre
-24 aprile
-29 maggio
-9 dicembre
-1° ottobre
-12 marzo
-28 ottobre
-8 febbraio
-26 maggio
-
-1968
-1966
-1977
-1968
 1992
+11 maggio
 1969
+6 luglio
 1989
+30 settembre 1965
+18 agosto
 1965
-1965
+24 febbraio
 1977
+9 dicembre 1964
+1° novembre 1968
+23 aprile
+2006
+21 ottobre
 1964
-1968
-1964
-1991
+20 novembre 1991
+21 luglio
 1971
-1965
+15 dicembre 1965
+8 gennaio
 1970
+30 gennaio
 1971
+2 maggio
 1964
+11 dicembre 1964
+8 luglio
 1964
-1964
+9 febbraio
 1968
+14 novembre 1965
+5 marzo
 1965
-1965
+24 aprile
 1964
+17 giugno
 1971
+25 luglio
 1969
+31 luglio
 1965
+23 marzo
 1991
+24 aprile
 1964
+16 ottobre
+2005
+7 giugno
 1964
-1966
-1991
+16 settembre 1966
+8 settembre 1991
+24 aprile
 1964
+29 maggio
 1980
-1965
+9 dicembre 1965
+1° ottobre
 1964
-1968
-1965
-1990
-1966
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.191.011
 
@@ -352,20 +338,26 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
+Maurizio
+Nepal
+Nicaragua
+Niger
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi*
+Paesi Bassi
 Antille olandesi
 Pakistan
 Panama
 Paraguay
+Regno Unito
 Rep. Centrafricana
 Repubblica Dominicana
 Seicelle
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Sri Lanka
@@ -376,6 +368,10 @@ Svizzera
 Tanzania
 Ungheria
 
+18 luglio
+28 settembre
+9 gennaio
+26 aprile
 24 ottobre
 23 settembre
 31 maggio
@@ -384,6 +380,7 @@ Ungheria
 29 marzo
 4 dicembre
 23 dicembre
+1° settembre
 19 marzo
 13 febbraio
 29 maggio
@@ -402,6 +399,10 @@ Ungheria
 
 Entrata in vigore
 
+1969 S
+1965 A
+1990 A
+1966 A
 1967
 1970
 1974 A
@@ -410,6 +411,7 @@ Entrata in vigore
 1976 A
 1963 A
 1969 A
+1964
 1973
 1964
 1979 A
@@ -424,6 +426,10 @@ Entrata in vigore
 1962
 1989 A
 
+12 marzo
+28 ottobre
+8 febbraio
+26 maggio
 23 novembre
 23 ottobre
 30 giugno
@@ -432,6 +438,7 @@ Entrata in vigore
 28 aprile
 24 aprile
 22 gennaio
+1° ottobre
 18 aprile
 24 aprile
 28 giugno
@@ -446,6 +453,10 @@ Entrata in vigore
 24 aprile
 7 gennaio
 
+1968
+1965
+1990
+1966
 1967
 1970
 1974
@@ -454,6 +465,7 @@ Entrata in vigore
 1976
 1964
 1970
+1964
 1973
 1964
 1979
@@ -468,15 +480,10 @@ Entrata in vigore
 1964
 1990
 
-Dichiarazioni vedi qui appresso
-
-Dichiarazioni
-Macedonia
-Articolo IV
-Il Governo della Macedonia dichiara che applicherà le disposizioni del presente
-Protocollo anche alle controversie risultanti dall’applicazione del Protocollo stesso.
-Paesi Bassi
-Il Protocollo s’applica al Regno in Europa, alle Antille olandesi e ad Aruba.
+Riserve e dichiarazioni, vedi qui appresso.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 
 5
 
