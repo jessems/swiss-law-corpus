@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2006-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060523/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060523-fr-pdf-a.pdf"
+version: "2006-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 23 mai 2006)
+du 2 octobre 2000 (Etat le 10 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -90,10 +90,10 @@ sont gelés.
 2 Il est interdit de fournir des fonds aux personnes physiques et morales aux groupes
 
 ou aux entités cités à l’annexe 2 ou de mettre à leur disposition, directement ou indirectement, des fonds ou des ressources économiques.
-3 Le Secrétariat d’Etat à l’économie (seco) peut exempter les paiements liés à des
+3 Le Secrétariat d’Etat à l’économie (SECO) peut exempter les paiements liés à des
 
 projets en faveur de la démocratisation ou à des activités humanitaires des interdictions prescrites aux al. 1 et 2.
-4 Le seco peut, après avoir consulté les offices compétents du Département fédéral
+4 Le SECO peut, après avoir consulté les offices compétents du Département fédéral
 
 des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le
 déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou
@@ -104,10 +104,10 @@ Déclaration obligatoire
 
 1 Quiconque détient ou gère des avoirs dont il faut admettre qu’ils tombent sous le
 
-coup du gel des avoirs défini à l’art. 3, al. 1, doit les déclarer sans délai au seco.
+coup du gel des avoirs défini à l’art. 3, al. 1, doit les déclarer sans délai au SECO.
 2 Les personnes ou les institutions qui ont connaissance de ressources économiques
 
-dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 3, al. 1, doivent les déclarer sans délai au seco.14
+dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 3, al. 1, doivent les déclarer sans délai au SECO.14
 3 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.15
@@ -152,7 +152,7 @@ Art. 4b19
 
 Mise en œuvre du gel des ressources économiques
 
-Sur instruction du seco, les autorités compétentes prennent les mesures nécessaires
+Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires
 pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre
 foncier ou saisie ou la mise sous scellé des biens de luxe.
 Art. 5
@@ -186,7 +186,7 @@ Art. 5a23
 
 Contrôles
 
-1 Le seco procède aux contrôles.
+1 Le SECO procède aux contrôles.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 
 19
@@ -217,10 +217,10 @@ l’art. 9 de la loi sur les embargos.
 2 Quiconque aura violé les dispositions de l’art. 4 sera puni conformément à l’art. 10
 
 de la loi sur les embargos.
-3 Le seco est chargé de la poursuite et du jugement des infractions
+3 Le SECO est chargé de la poursuite et du jugement des infractions
 
-au sens des art. 9
-et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
+au sens des art.
+9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 
 4 Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
@@ -284,12 +284,12 @@ de leur statut politique ou juridique.
 6
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 16 janv. 2006 (RO 2006 119).
-Voir aussi les modifications du 3 fév. 2006 au RO 2006 375 et du 16 mai 2006
-au RO 2006 1995.
+Voir aussi les modifications du 3 fév. 2006 (RO 2006 375), du 16 mai 2006
+(RO 2006 1995) et du 28 sept. 2006 (RO 2006 4107).
 Une mise à jour de l’annexe 2 est publiée au RO tous les six mois.
 Le texte complet de l’annexe 2, dans sa dernière version mise à jour, ainsi que ses
 modifications subséquentes peuvent être obtenus auprès du Secrétariat d’Etat à
-l’économie (seco), Secteur Politique de contrôle à l’exportation et sanctions,
+l’économie (SECO), Secteur Politique de contrôle à l’exportation et sanctions,
 Effingerstrasse 27, 3003 Berne. L’annexe 2 et ses modifications peuvent également
 être consultées à l’adresse Internet qui suit: http://www.seco.admin.ch, accessible par:
 Politique économique extérieure, Sanctions/Embargos, Sanctions de la Suisse.
