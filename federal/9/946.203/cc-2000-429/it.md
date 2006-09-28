@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2006-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060523-it-pdf-a.pdf"
+version: "2006-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060929/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 23 maggio 2006)
+del 2 ottobre 2000 (Stato 10 ottobre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -86,12 +86,12 @@ sono bloccati.
 
 zazioni menzionati nell’allegato 2 o mettere, direttamente o indirettamente, fondi o
 risorse economiche a loro disposizione.
-3 Il Segretariato di Stato dell’economia (Seco) può esentare i pagamenti per progetti
+3 Il Segretariato di Stato dell’economia (SECO) può esentare i pagamenti per proget-
 
-di democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
+ti di democratizzazione o attività umanitarie dai divieti di cui ai capoversi 1 e 2.
 4 D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del
 
-Dipartimento delle finanze, il Seco può eccezionalmente autorizzare prelievi da
+Dipartimento delle finanze, il SECO può eccezionalmente autorizzare prelievi da
 conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione
 delle risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.
 Art. 4
@@ -101,10 +101,10 @@ Dichiarazione obbligatoria
 1 Le persone e le istituzioni che detengono o gestiscono averi che si deve presumere
 
 siano soggetti al blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza
-indugio al Seco.
+indugio al SECO.
 2 Le persone e le istituzioni che sono a conoscenza di risorse economiche presumi-
 
-bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio al Seco.14
+bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio al SECO.14
 3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
 averi e delle risorse economiche bloccati.15
@@ -149,9 +149,9 @@ Art. 4b19
 
 Esecuzione del blocco delle risorse economiche
 
-Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari al
-blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un
-divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
+Su indicazione del SECO, le autorità competenti adottano i provvedimenti necessari
+al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
+un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di
 lusso.
 Art. 5
 
@@ -201,7 +201,7 @@ Commercio con l’estero
 
 Controllo
 
-1 Il Seco effettua i controlli.
+1 Il SECO effettua i controlli.
 2 Il controllo al confine compete all’Amministrazione federale delle dogane.
 
 Art. 624
@@ -216,7 +216,7 @@ mente all’articolo 9 della legge sugli embarghi.
 viola l’articolo 4 della presente ordinanza è punito conformemente
 all’articolo 10 della legge sugli embarghi.
 
-3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dal Seco; esso può ordinare sequestri o confische.
+3 Le infrazioni punibili conformemente agli articoli 9 e 10 della legge sugli embarghi sono perseguite e giudicate dal SECO; esso può ordinare sequestri o confische.
 4 Sono fatti salvi gli articoli 11 e 14 capoverso 2 della legge sugli embarghi.
 
 Art. 7 a 1025
@@ -284,10 +284,11 @@ politico o giuridico.
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 16 gen. 2006 (RU 2006 119). Vedi anche le
-mod. del 3 feb. 2006 in RU 2006 375 e del 16 mag. 2006 in RU 2006 1995. Un testo
-aggiornato dell’all. 2 é pubblicato nella RU ogni sei mesi.
+mod. del 3 feb. 2006 (RU 2006 375), del 16 mag. 2006 (RU 2006 1995) e del 28 set. 2006
+(RU 2006 4107).
+Un testo aggiornato dell’all. 2 é pubblicato nella RU ogni sei mesi.
 Il testo completo dell’all. 2 nella sua ultima versione aggiornata e le modifiche
-successive possono essere ottenuti presso il Segretariato di Stato dell’economia (seco),
+successive possono essere ottenuti presso il Segretariato di Stato dell’economia (SECO),
 Settore Politica dei controlli all’esportazione e sanzioni, Effingerstrasse 27, 3003 Berna.
 L’all. 2 e le sue modifiche possono essere consultati anche all’indirizzo Internet:
 http://www.seco.admin.ch, accessibile tramite: Politica economica esterna,
