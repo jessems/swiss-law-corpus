@@ -1,245 +1,154 @@
 ---
 jurisdiction: "VD"
 number: "171.05.1"
-title: "ARRÊTÉ fixant le nombre de députés au Grand Conseil à élire dans chaque arrondissement jusqu'au prochain recensement fédéral"
+title: "ARRÊTÉ fixant le nombre de mandats de député attribués aux arrondissements et aux sous-arrondissements pour la législature 2007 - 2012"
 lang: "fr"
-version: "1997-11-01"
-source: "https://www.lexfind.ch/tolv/127895/fr"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/127917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22812"
 format: "pdf"
 ---
 
-171.05.1
+Adopté le 06.09.2006, entrée en vigueur le 01.10.2006 - Etat au 01.10.2006 (en vigueur)
+
 ARRÊTÉ
-fixant le nombre de députés au Grand Conseil à élire dans
-chaque arrondissement jusqu'au prochain recensement
-fédéral
-(ADGC)
-du 20 août 1997 (état: 01.04.2004)
+fixant le nombre de mandats de député attribués aux arrondissements et aux
+sous-arrondissements pour la législature 2007 - 2012
+(ANMD)
+
+171.05.1
+
+du 6 septembre 2006
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 33 de la Constitution vaudoise du 1er mars 1885 A
-vu les articles 44 à 46 de la loi du 16 mai 1989 sur l'exercice des droits politiques
-(LEDP) B
-vu le recensement fédéral de la population 1990
-vu le préavis du Département de l'intérieur et de la santé publique C
-arrête
+Vu :
+- les articles 92 et 93 de la Constitution du Canton de Vaud du 14 avril 2003 A
+- la loi du 30 mai 2006 sur le découpage territorial (LDecTer) B
+- les articles 45, 46 et 46a de la loi du 16 mai 1989 sur l'exercice des droits politiques (LEDP) C
+- la statistique cantonale de la population au 31 décembre 2005
+- la proposition du Département des institutions et des relations extérieures
 
 Art. 1
 1
 
-Compte tenu du nouvel article 33 de la Constitution A accepté en votation populaire le 8 juin 1997 et des modifications apportées le 12 mars 1997 à la loi du 16
-mai 1989 sur l'exercice des droits politiques (LEDP) B, le nombre de députés au
-Grand Conseil à élire dans chaque arrondissement jusqu'au prochain recensement
-fédéral est fixé comme suit:
-
+Les 150 mandats de député à pourvoir lors de l'élection du Grand Conseil du 11 mars 2007 sont répartis entre les
+nouveaux arrondissements et sous-arrondissements électoraux comme suit :
 Arrondissements
-
+Sous-arrondissements
 Population
-1990
-
-Nombre de députés
-
-1.
-
-AIGLE
-
-32 516
-
-10
-
-2.
-
-AUBONNE
-
-10 198
-
-3
-
-171.05.1
-
-A. nombre de députés au Grand Conseil
-
-Arrondissements
-
-Population
-1990
-
-Nombre de députés
-
-3.
-
-AVENCHES
-
-5 792
-
-3
-
-4.
-
-COSSONAY
-
-17 666
-
-5
-
-5.
-
-ECHALLENS
-
-16 936
-
-5
-
-6.
-
-GRANDSON
-
-11 244
-
-3
-
-7.
-
-LAUSANNE
-
-128 112
-
-37
-
-8.
-
-PULLY
-
-25 888
-
+Nombre de
+au 31.12.2005
+mandats
+1. AIGLE
+36'217
 8
-
-9.
-
-ROMANEL
-
-46 176
-
-13
-
-10.
-
-LA VALLÉE
-
-6 155
-
-3
-
-11.
-
-LAVAUX
-
-21 130
-
-6
-
-12.
-
-MORGES
-
-63 916
-
-19
-
-13.
-
-MOUDON
-
-11 899
-
-4
-
-14.
-
-NYON
-
-50 690
-
+2. BROYE-VULLY
+32'884
+8
+3. GROS-DE-VAUD
+33'677
+8
+4. JURA-NORD
+La Vallée
+6'171
+2
+VAUDOIS
+Yverdon
+68'378
 15
-
-15.
-
-ORBE
-
-18 177
-
+Sous-total
+74'549
+17
+5. LAUSANNE
+Lausanne-Ville
+117'152
+27
+Romanel
+20'617
 5
-
-16.
-
-ORON
-
-8 621
-
-3
-
-17.
-
-PAYERNE
-
-13 638
-
-4
-
-18.
-
-PAYS-D'ENHAUT
-
-4 416
-
-3
-
-19.
-
-ROLLE
-
-9 812
-
-3
-
-20.
-
-VEVEY
-
-66 403
-
-19
-
-21.
-
-YVERDON
-
-32 431
-
-9
-
-601 816
-
-180
-
+Sous-total
+137'769
+32
+6. LAVAUX-ORON
+52'987
+12
+7. MORGES
+67'404
+16
+8. NYON
+77'985
+18
+9. OUEST
+62'972
+14
+LAUSANNOIS
+10. RIVIERA-PAYS-D'ENHAUT
+Pays-d'Enhaut
+4'493
+2
+Vevey
+69'854
+15
+Sous-total
+74'347
+17
+CANTON
+650'791
+150
 Art. 2
 1
 
-Le Département de l'intérieur et de la santé publique A est chargé de l'exécution
-du présent arrêté qui entrera en vigueur le 1er novembre 1997.
-
-2
-
-Il sera imprimé, publié et envoyé aux préfets pour être transmis par eux aux municipalités et aux bureaux d'arrondissements.
-
-Parlement
-
-171.05.1
-
+L'arrrêté du 20 août 1997 fixant le nombre de députés au Grand Conseil à élire dans chaque arrondissement jusqu'au
+prochain recensement fédéral est abrogé.
 Art. 3
 1
 
-L'arrêté du 17 juillet 1992 fixant le nombre de députés au Grand Conseil à élire
-dans chaque arrondissement jusqu'au prochain recensement fédéral est abrogé.
+Le Département des institutions et des relations extérieures est chargé de l'exécution du présent arrêté qui entre en vigueur
+le 1er octobre 2006.
+2
+
+Il sera imrpimé, publié et envoyé aux préfets pour être transmis par eux aux municipalités, aux bureaux d'arrondissement
+et de sous-arrondissement.
+
+Tableau des modifications ( ANMD )
+
+171.05.1
+
+en vigueur
+Etat au 01.10.2006
+
+Arrêté fixant le nombre de mandats de député attribués aux
+arrondissements et aux sous-arrondissements pour la législature
+2007 - 2012 (ANMD)
+du 06.09.2006
+
+(RA/FAO 15.09.2006)
+
+ev le 01.10.2006
+
+(RA/FAO 15.09.2006)
+
+Tableau des commentaires (ANMD)
+
+171.05.1
+
+en vigueur
+
+lien vers acte en vigueur
+
+Arrêté fixant le nombre de mandats de député attribués aux arrondissements et
+aux sous-arrondissements pour la législature 2007 - 2012 (ANMD)
+du 06.09.2006
+Préambule
+Comm. A :
+
+Actuellement Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+
+Comm. B :
+
+Loi du 30.05.2006 sur le découpage territorial ( RSV 132.15)
+
+Comm. C :
+
+Loi du 16.05.1989 sur l'exercice des droits politiques ( RSV 160.01)
