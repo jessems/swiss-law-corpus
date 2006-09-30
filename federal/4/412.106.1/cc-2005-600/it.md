@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordinanza del 14 settembre 2005 sull'Istituto universitario federale per la formazione professionale (Ordinanza IUFFP)"
 lang: "it"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20050930/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20050930-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
