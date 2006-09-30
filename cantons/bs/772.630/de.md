@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.630"
 title: "Verordnung betreffend Fernwärmetarife"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/12149/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/12151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3063"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ der Netzbelastung der angeschlossenen Apparate richtet.
 
 1.2.1.
 
-Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 7,95 Rp./kWh
+Einheitspreis . . . . . . . . . . . . . . . . . . . . . . . . . 8,35 Rp./kWh
 
 1.2.2.
 
@@ -62,10 +62,11 @@ Zusätzlich sind Akontozahlungen zu leisten.
 SG 772.300.
 § 1: Ziff. 1.2, 1.3.1 und 1.3.2 in der Fassung des RRB vom 13. 2. 1996 (wirksam
 seit 1. 1. 1996, publiziert am 24. 2. 1996). Abschn. II enthält folgende Übergangsbestimmung: Für die Aufteilung des Verbrauchs vor und nach dem Zeitpunkt der Tarifänderung wird ein gleichmässiger Verbrauch vorausgesetzt.
-Ziff. 1.2.1 in der Fassung des RRB vom 20. 12. 2005 (wirksam seit 1. 1. 2006).
+Ziff. 1.2.1 in der Fassung des RRB vom 17. 10. 2006 (wirksam seit 1. 10. 2006,
+publiziert am 21. 10. 2006).
 
 1
-1. 1. 2006 72
+1. 10. 2006 74
 
 772.630
 
