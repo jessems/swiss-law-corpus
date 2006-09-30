@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.210"
 title: "Ordnung für das Bachelorstudium Rechtswissenschaft der Juristischen Fakultät der Universität Basel"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/11329/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/11331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2957"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Juristische Fakultät: Bachelorordnung
 Ordnung für das Bachelorstudium Rechtswissenschaft
 der Juristischen Fakultät der Universität Basel
 Vom 7. April 2004
-Vom Universitätsrat genehmigt am 25. Mai 2004.
+Vom Universitätsrat genehmigt am 25. Mai 2004
 Die Juristische Fakultät der Universität Basel, gestützt auf § 15 lit. d
 des Universitätsstatuts vom 6. März 19961), beschliesst:
 
@@ -45,15 +45,16 @@ beantragen.
 Das Rektorat eröffnet den Studienanwärterinnen und Studienanwärtern den Entscheid über die Zulassung oder Nichtzulassung durch
 Verfügung.
 Studienbeginn
-§ 4. Das Bachelorstudium Rechtswissenschaft beginnt grundsätzlich
-im Wintersemester. Die Prüfungsdelegierte oder der Prüfungsdelegierte kann aus triftigen Gründen Ausnahmen bewilligen.
-
+§ 4.2) Das Bachelorstudium Rechtswissenschaft beginnt grundsätzlich im Wintersemester. Das Studiendekanat kann aus triftigen Gründen Ausnahmen bewilligen.
 1)
+2)
 
 SG 440.110.
+§ 4 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10.
+2006).
 
 1
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.210
 
@@ -110,7 +111,8 @@ Zeitpunkt
 zweiten Studiensemesters in der gleichen Prüfungssession statt. Die
 Studierenden sind automatisch angemeldet.
 2
-Die Prüfungsdelegierte oder der Prüfungsdelegierte kann aus triftigen Gründen die Ablegung der Klausuren nach drei Semestern bewilligen.
+Das Studiendekanat kann aus triftigen Gründen die Ablegung der
+Klausuren nach drei Semestern bewilligen.3)
 Wiederholung
 § 11. Die Wiederholung ungenügender Klausuren ist einmal möglich.
 2
@@ -118,17 +120,25 @@ Wiederholungsprüfungen im Modul Rechtsgeschichte werden
 mündlich abgelegt. Sie dauern als Einzelprüfungen 20 Minuten, als
 Zweierprüfungen 30 Minuten.
 3
-Die Wiederholung erfolgt jeweils nach einem weiteren Semester. Die
-Prüfungsdelegierte oder der Prüfungsdelegierte kann aus triftigen
-Gründen die Frist zur Ablegung der Wiederholungsprüfung um ein Semester erstrecken.
+Die Wiederholung erfolgt jeweils nach einem weiteren Semester.
+Das Studiendekanat kann aus triftigen Gründen die Frist zur Ablegung
+der Wiederholungsprüfung um ein Semester erstrecken.4)
 Abschluss des Grundstudiums
 § 12. Das Grundstudium ist erfolgreich abgeschlossen, wenn die Kreditpunkte aus den Modulen gemäss § 8 erworben sind.
 2
 Studierende, welche das Grundstudium nicht erfolgreich abgeschlossen haben, sind vom Weiterstudium in Rechtswissenschaft an der Universität Basel ausgeschlossen. Die Dekanin oder der Dekan teilt dies
 durch Verfügung mit.
 
+3)
+
+§ 10 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+4)
+§ 11 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+
 3
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.210
 
@@ -182,7 +192,7 @@ durch Verfügung eröffnet.
 
 b. vorlesungsprüfungen
 Die einzelnen Prüfungen
-§ 17.2) Zu den Vorlesungen und zugehörigen Übungen im
+§ 17.5) Zu den Vorlesungen und zugehörigen Übungen im
 a) Obligationenrecht Besonderer Teil,
 abis) Erbrecht, Familienrecht oder Sachenrecht,
 b) Strafrecht Besonderer Teil,
@@ -193,7 +203,7 @@ f) Grundlagen des Rechts,
 ist je eine Vorlesungsprüfung abzulegen.
 Zulassung und Zeitpunkt
 § 18. Vorlesungsprüfungen werden nach Besuch der entsprechenden
-Lehrveranstaltungen abgelegt. Die Studierenden wählen im übrigen
+Lehrveranstaltungen abgelegt. Die Studierenden wählen im Übrigen
 die Prüfungssession frei.
 2
 Die Vorlesungsprüfungen gemäss § 17 lit. a–c müssen vor den Fachprüfungen, die Vorlesungsprüfungen gemäss § 17 lit. d–f spätestens mit
@@ -205,20 +215,20 @@ als Einzelprüfungen 15 Minuten, als Zweierprüfungen 20 Minuten.
 Die Wegleitung kann schriftliche Prüfungen zulassen. Sie regelt die
 Einzelheiten.
 
-2)
+5)
 
-§ 17: lit a in der Fassung des Fakultätsbeschlusses vom 16. 12. 2004 (wirksam
-seit 1. 10. 2005); lit. abis) eingefügt durch denselben Fakultätsbeschluss.
+§ 17: lit. a in der Fassung des Fakultätsbeschlusses vom 16. 12. 2004 (wirksam
+seit 1. 10. 2005); lit. abis eingefügt durch denselben Beschluss.
 
 5
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.210
 
 Fakultäten
 
 Wiederholung
-§ 20. Eine ungenügende Vorlesungsprüfung kann zweimal wiederholt werden. § 223) Abs. 2 bleibt vorbehalten. Die Wiederholung genügender Prüfungen ist ausgeschlossen.
+§ 20. Eine ungenügende Vorlesungsprüfung kann zweimal wiederholt werden. § 226) Abs. 2 bleibt vorbehalten. Die Wiederholung genügender Prüfungen ist ausgeschlossen.
 2
 Erzielt eine Studentin oder ein Student in mehreren Vorlesungsprüfungen desselben Moduls ungenügende Noten, wird die zuletzt erzielte
 Note für das Bestehen und das Prädikat des Bachelor gewertet.
@@ -251,7 +261,7 @@ werden.
 Wer eine Fachprüfung wiederholt, kann auf Antrag ungenügende
 Vorlesungsprüfungen in der gleichen Session noch einmal ablegen.
 
-3)
+6)
 
 6
 
@@ -297,7 +307,7 @@ d) 4,4 bis 4,7 befriedigende Leistung («bene»),
 e) 4,0 bis 4,3 genügende Leistung («rite»).
 
 7
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.210
 
@@ -352,19 +362,14 @@ Anmeldung
 § 33. Ausser für die Prüfungen des Grundstudiums müssen sich die
 Studierenden für alle Prüfungen anmelden. Ein Rückzug der Anmeldung ist nicht möglich. § 35 bleibt vorbehalten.
 Verlängerung der Prüfungsdauer
-§ 34. Die Prüfungsdelegierte oder der Prüfungsdelegierte kann bei
-Vorliegen triftiger Gründe, insbesondere bei Fremdsprachigkeit oder
-Behinderung, die Dauer mündlicher und schriftlicher Prüfungen im
-Einzelfall auf Gesuch hin angemessen verlängern.
+§ 34.7) Das Studiendekanat kann bei Vorliegen triftiger Gründe, insbesondere bei Fremdsprachigkeit oder Behinderung, die Dauer mündlicher und schriftlicher Prüfungen im Einzelfall auf Gesuch hin angemessen verlängern.
 Verschiebung, Verhinderung und Fernbleiben
-§ 35. Ein Gesuch um Verschiebung von Leistungsüberprüfungen
+§ 35.8) Ein Gesuch um Verschiebung von Leistungsüberprüfungen
 oder Abgabeterminen ist unter Geltendmachung triftiger Gründe
-schriftlich beim Prüfungssekretariat einzureichen. Wird das Gesuch
-aus gesundheitlichen Gründen gestellt, ist dem Prüfungssekretariat ein
-ärztliches Zeugnis vorzulegen.
+schriftlich beim Studiendekanat einzureichen. Wird das Gesuch aus gesundheitlichen Gründen gestellt, ist dem Studiendekanat ein ärztliches
+Zeugnis vorzulegen.
 2
-Die Prüfungsdelegierte oder der Prüfungsdelegierte entscheidet
-über das Gesuch.
+Das Studiendekanat entscheidet über das Gesuch.
 3
 Bleibt eine Studentin oder ein Student ohne triftige Gründe einer
 Prüfung fern, gilt diese Prüfung als nicht bestanden und wird mit der
@@ -373,11 +378,21 @@ Unlauteres Prüfungsverhalten
 § 36. Falls eine Studentin oder ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1,0 bewertet.
 2
 Wer als schriftliche Arbeit ein Plagiat einreicht, insbesondere die Arbeiten Dritter verwertet und sich als Autorin oder Autor ausgibt, kann
-von der Prüfungskommission vom Studium der Rechtswissenschaft an
-der Universität Basel ausgeschlossen werden.
+von der Curriculums- und Prüfungskommission vom Studium der
+Rechtswissenschaft an der Universität Basel ausgeschlossen werden.9)
+
+7)
+
+§ 34 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10.
+2006).
+§ 35 Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10. 2006).
+9)
+§ 36 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+8)
 
 9
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.210
 
@@ -389,9 +404,10 @@ auswärtigen Studien- und Prüfungsleistungen. Dabei beachtet sie die
 Gleichwertigkeit und die diesbezügliche Vereinbarung zwischen den
 schweizerischen Rechtsfakultäten.
 2
-Über die Anrechnung von Kreditpunkten und Noten, welche in
+Über die Anrechnung von Kreditpunkten oder Noten, welche in
 einem anderen Studiengang oder an einer anderen Universität oder
-Hochschule erworben wurden, entscheidet die oder der Prüfungsdelegierte. Eine Anrechnung für Fachprüfungen ist nicht möglich.
+Hochschule erworben wurden, entscheidet das Studiendekanat. Eine
+Anrechnung für Fachprüfungen ist nicht möglich.10)
 3
 Die Anrechnung von Noten sowie von Kreditpunkten wird durch
 Verfügung eröffnet.
@@ -403,14 +419,11 @@ einem gleichwertigen Ausweis abgenommen.
 2
 Die Fakultät kann andere Dozentinnen und Dozenten zur Abnahme
 von Prüfungen ermächtigen.
-Prüfungskommission und Prüfungsdelegierte
-§ 39. Die Fakultät wählt eine Prüfungskommission sowie eine Prüfungsdelegierte oder einen Prüfungsdelegierten. Die Wegleitung regelt
-die Einzelheiten.
-Curriculumskommission
-§ 40. Die Curriculumskommission veröffentlicht jeweils bis spätestens im Januar einen Plan der Lehrveranstaltungen für das im Herbst
-beginnende akademische Jahr.
-2
-Der Fakultätsausschuss amtet als Curriculumskommission.
+Curriculums- und Prüfungskommission, Studiendekanin oder Studiendekan11)
+§ 39.11) Die Fakultät wählt eine Curriculums- und Prüfungskommission sowie eine Studiendekanin oder einen Studiendekan. Die Wegleitung regelt die Einzelheiten.
+Curriculums- und Prüfungskommission12)
+§ 40.12) Die Curriculums- und Prüfungskommission veröffentlicht jeweils spätestens im Januar einen Plan der Lehrveranstaltungen für das
+im Herbst beginnende akademische Jahr.
 
 III. Rechtsmittel
 § 41. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
@@ -418,8 +431,15 @@ der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
 zu eröffnen. Sie können gemäss § 27 des Universitätsgesetzes bei der
 vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
-IV. Härtefälle
-§ 42. In Härtefällen kann die Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
+10)
+
+§ 37 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+§§ 39 und 40 jeweils samt Titel in der Fassung des Fakultätsbeschlusses vom
+27. 4. 2006 (wirksam seit 1. 10. 2006).
+12)
+§ 40 samt Titel: Siehe Fussnote 11.
+11)
 
 10
 
@@ -427,9 +447,12 @@ Juristische Fakultät: Bachelorordnung
 
 446.210
 
+IV. Härtefälle
+§ 42.13) In Härtefällen kann die Curriculums- und Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
+
 Vierter Abschnitt: Übergangs- und Schlussbestimmungen
 Geltung und Übergangsbestimmungen
-§ 43. Diese Ordnung gilt für alle Studierenden, welche ihr Bachelorstudium in Rechtswissenschaft an der Universität Basel im Wintersemester 2004/2005 oder später beginnen.
+§ 43.14) Diese Ordnung gilt für alle Studierenden, welche ihr Bachelorstudium in Rechtswissenschaft an der Universität Basel im Wintersemester 2004/2005 oder später beginnen.
 2
 Studierende, die ihr Rechtsstudium an der Universität Basel vor dem
 1. Oktober 2004 begonnen haben, beenden ihr Studium nach der Studien- und Prüfungsordnung der Juristischen Fakultät der Universität
@@ -437,27 +460,34 @@ Basel vom 5. November 1998. Für sie führt die Fakultät noch während
 sechs Jahren Lizentiatsprüfungen nach dieser Ordnung durch. In begründeten Fällen kann die Prüfungskommission die Frist zur Ablegung
 der Lizentiatsprüfung um höchstens ein Jahr erstrecken.
 3
-Studierende, welche im Wintersemester 2003/2004 ihr Rechtsstudium in Basel begonnen haben, können ihr Studium nach der vorliegenden Ordnung fortsetzen. Sie müssen bis zum 1. November 2004
-beim oder bei der Prüfungsdelegierten eine entsprechende Erklärung
-abgeben.
-4
-Für Studierende, welche im Wintersemester 2004/2005 ihr Rechtsstudium in Basel begonnen haben oder ihr Studium gemäss Abs. 3 nach
-der vorliegenden Ordnung fortsetzen, gilt § 17 in der Fassung vom
-7. April 2004.4)
+Für Studierende, welche im Wintersemester 2004/2005 ihr Rechtsstudium in Basel begonnen haben oder ihr Studium nach der vorliegenden
+Ordnung fortsetzen, gilt § 17 in der Fassung vom 7. April 2004.
 Wirksamkeit und Änderung anderer Erlasse
 § 44. Diese Ordnung ist zu publizieren; sie wird am 1. Oktober 2004
 wirksam.
 2
 Auf den gleichen Zeitpunkt wird die Studien- und Prüfungsordnung
 der Juristischen Fakultät der Universität Basel vom 5. November 1998
-wie folgt geändert:5)
+wie folgt geändert:15)
+3
+Die Studiendekanin oder der Studiendekan, das Studiendekanat
+sowie die Curriculums- und Prüfungskommission ersetzen die in den
+Studien- und Prüfungsordnungen vom 23. Mai 1991 und 5. November
+1998 vorgesehenen entsprechenden Organe und nehmen deren Aufgaben wahr.16)
 
-4)
+13)
 
-§ 43 Abs 4 beigefügt durch Fakultätsbeschluss vom 16. 12. 2004 (wirksam seit
-1. 10. 2005).
-5)
-§ 44: Die Änderung wird hier nicht abgedruckt.
+§ 42 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
+§ 43 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006); Abs. 4 (beigefügt durch Fakultätsbeschluss vom 16. 12. 2004)
+aufgehoben durch denselben Beschluss.
+15)
+§ 44 Abs. 2: Die Änderung wird hier nicht abgedruckt.
+16)
+§ 44 Abs. 3 beigefügt durch Fakultätsbeschluss vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
+14)
 
 11
-1. 10. 2005 71
+1. 10. 2006 74
