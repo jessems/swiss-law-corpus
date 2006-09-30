@@ -3,111 +3,103 @@ jurisdiction: "VD"
 number: "814.11.2"
 title: "ARRÊTÉ fixant le taux de la subvention cantonale pour les installations de compostage des déchets et les centres de ramassage des déchets recyclables"
 lang: "fr"
-version: "1991-05-17"
-source: "https://www.lexfind.ch/tolv/116440/fr"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/183823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21251"
 format: "pdf"
 ---
 
-814.11.2
+Entrée en vigueur dès le 01.10.2006 (Actuelle)
+Document généré le : 22.02.2020
+
 ARRÊTÉ
-fixant le taux de la subvention cantonale pour les installations de compostage des déchets et les centres de ramassage des déchets recyclables
+814.11.2
+fixant le taux de la subvention cantonale pour les installations
+de compostage des déchets et les centres de ramassage des
+déchets recyclables
 (ASIC)
-du 17 mai 1991 (état: 01.04.2004)
-
+du 20 septembre 2006
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+vu la loi sur la gestion des déchets [A]
+vu le préavis du Département de la sécurité et de l'environnement
 
-vu l'article 26, alinéa 3, de la loi du 13 décembre 1989 sur la gestion des déchets A
-vu le préavis du Département des travaux publics, de l'aménagement et des
-transports B
 arrête
+[A] Loi du 05.09.2006 sur la gestion des déchets ( BLV 814.11)
+
+1
 
 Art. 1
-1
+1 Le taux de la subvention est fixé par le barème ci-après, en fonction de la classification des
 
-Le taux de la subvention est déterminé au moyen du barème ci-après sur la base
-de la situation financière de la commune. Dans le cas de réalisation d'un ouvrage
-par plusieurs communes, le taux de subvention est calculé en prenant la moyenne
-pondérée en fonction de la population des taux des communes concernées.
-
-Taux en % de la subvention cantonale
-Classe de la commune
-
-Taux en %
-
-1
-
-14
-
-2
-
-15
-
-3
-
-16
-
-4
-
-18
-
-5
-
-19
-
-814.11.2
-
-A. compostage et centres de ramassage des déchets
-
-Taux en % de la subvention cantonale
-6
-
-20
-
-7
-
-21
-
-8
-
-22
-
-9
-
-24
+communes selon leur capacité financière prévue par l'article 2, alinéa 1, chiffre 2 de la loi sur les
+péréquations intercommunales [B] .
+Barème de la subvention
+cantonale
+Classe de la commune Taux en %
+0à7
 
 10
 
-26
-
-11
-
-28
+8 à 10
 
 12
 
-30
+11 à 13
 
-13
+14
+
+14
+
+16
+
+15
+
+18
+
+16
+
+20
+
+17
+
+22
+
+18
+
+24
+
+19
+
+28
+
+20
 
 32
 
-Art. 2
-1
+2 En cas de réalisation d'un ouvrage par plusieurs communes, le taux de la subvention est calculé en
 
-La situation financière de la commune est déterminée suivant la classification établie par le Département de l'intérieur et de la santé publique A.
+établissant la moyenne pondérée en fonction de la population des taux des communes concernées.
+[B] Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+
+Art. 2
+1 La capacité financière de la commune est déterminée par la classification établie par le Département
+
+en charge des relations avec les communes [C] , telle qu'elle ressort de la dernière publication disponible
+au moment de l'octroi de la subvention. Seuls les chiffres entiers sont pris en compte.
+[C] Voir arrêté du 05.03.2003 fixant pour 2004-2005 les critères de classification des communes
+
+selon leur capacité financière
 
 Art. 3
-1
-Le taux de la subvention ne peut être inférieur au minimum requis par l'ordonnance fédérale générale sur la protection des eaux du 19 juin 1972 A.
+1 L'arrêté du 17 mai 1991 fixant le taux de la subvention cantonale pour les installations de
+
+compostage des déchets et les centres de ramassage des déchets recyclables est abrogé.
+
+2
 
 Art. 4
-1
+1 Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent arrêté qui
 
-L'arrêté du 7 mars 1975 fixant le taux de la subvention cantonale pour les installations de traitement ou d'élimination des déchets et résidus est abrogé.
-Art. 5
+entre en vigueur le 1er octobre 2006.
 
-1
-
-Le Département des travaux publics, de l'aménagement et des transports A est
-chargé de l'exécution du présent arrêté qui entre immédiatement en vigueur.
+3
