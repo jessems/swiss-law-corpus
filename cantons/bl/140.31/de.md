@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.31"
 title: "Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/12908/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/12910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3188"
 format: "pdf"
 ---
@@ -16,11 +16,7 @@ format: "pdf"
 Verordnung
 über das Mitberichtsverfahren und das
 Vernehmlassungsverfahren
-
-b.
-
 Vom 16. Mai 2006
-c.
 GS 35.0929
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
@@ -50,43 +46,54 @@ Mitberichtsverfahren
 §2
 Geltungsbereich
 Mitberichte sind einzuholen:
-a. für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung, Gesetze, Dekrete, Verordnungen):
+a.
+für alle Entwürfe zu Erlassen aller Rechtsetzungsstufen (Verfassung,
+Gesetze, Dekrete, Verordnungen):
 - beim Rechtsdienst des Regierungsrates (rechtliche Prüfung) und
 - bei der Landeskanzlei (gesetzestechnische und redaktionelle Prüfung)
+
+1
+
+1
+2
+
+GS 29.276, SGS 100
+GS 34.1111, SGS 140.32
+
+78 - 1.1.2007
 
 140.31
 
 2
 
-d.
-e.
-
-f.
-
-g.
-
-h.
-
 Auf die rechtliche Prüfung kann bei unproblematischen Erlassen und Erlassänderungen verzichtet werden.
+b.
 für Entwürfe öffentlichrechtlicher Verträge (Staatsverträge, Verwaltungsvereinbarungen und verwaltungsrechtliche Verträge):
 - beim Rechtsdienst des Regierungsrates
 Für verwaltungsrechtliche Standardverträge ist nur vor dem erstmaligen
 Abschluss oder bei wesentlichen Abweichungen ein Mitbericht einzuholen.
+c.
 für besonders wichtige oder umstrittene Rechtsfragen in den übrigen Geschäften:
 - beim Rechtsdienst des Regierungsrates
+d.
 für alle Entwürfe zu Vorlagen an den Landrat:
 - bei der Landeskanzlei (formelle Überprüfung)
+e.
 für alle Geschäfte mit einmaligen oder wiederkehrenden finanziellen Auswirkungen:
 - bei der Finanz- und Kirchendirektion
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen
-in Personalangelegenheiten:
+f.
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen in Personalangelegenheiten:
 - bei der Finanz- und Kirchendirektion
-für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen
-im EDV-Bereich:
+g.
+für Geschäfte mit grundsätzlicher Bedeutung oder erheblichen Auswirkungen im EDV-Bereich:
 - bei der Finanz- und Kirchendirektion
+bis 1
+g
+für Geschäfte mit grundsätzlicher Bedeutung für oder erheblichen Auswirkungen auf die kleinen und mittleren Unternehmen (KMU)
+- bei der Volkswirtschafts- und Sanitätsdirektion
+h.
 für Geschäfte, die den Aufgabenbereich von anderen Direktionen berühren:
 - bei den betroffenen Direktionen
-
 2
 
 Weitere Geschäfte können von der Landeskanzlei im Einzelfall nach Rücksprache mit der Antrag stellenden Direktion dem Mitberichtsverfahren unterstellt
@@ -97,57 +104,34 @@ betroffenen Direktionen verzichtet werden, wenn sich diese bereits im Rahmen
 des Vernehmlassungsverfahrens gemäss den Bestimmungen des Verwaltungsverfahrensrechtes geäussert haben.
 4
 Vorbehalten bleibt die Anordnung des Mitberichtsverfahrens durch den Regierungsrat bei der Behandlung eines Geschäfts.
-
-1
-
-1
-2
-
-GS 29.276, SGS 100
-GS 34.1111, SGS 140.32
-
-77 - 1.9.2006
-
 §3
 Durchführung des Mitberichtsverfahrens
 Verantwortlich für die Durchführung des Verfahrens ist die Antrag stellende
+
+1
+
+1
+
+Ergänzung vom 26. September 2006 (GS 35.1000), in Kraft seit 1. Oktober 2006.
+
+78 - 1.1.2007
+
+3
+
+140.31
+
 Direktion. Sie holt die Mitberichte bei den Stellen gemäss § 2 Absatz 1 ein.
 2
 Der Mitberichtsvorlage sind Erläuterungen beizulegen, die eine fundierte Beurteilung des Vorhabens ermöglichen; sie enthalten insbesondere einen kurzen
 Überblick über die Ziele, die Grundzüge und die finanziellen Auswirkungen des
 Vorhabens.
-
-1
-
-77 - 1.9.2006
-
-140.31
-
-4
-
+3
 Der Mitbericht ist in der Regel innert 14 Tagen der Antrag stellenden Direktion
 zu erstatten. Bei umfangreichen oder komplexen Geschäften setzt die Antrag
 stellende Direktion eine angemessen verlängerte Frist an.
 4
 Der Mitbericht kann auch im Vernehmlassungsverfahren abschliessend erfolgen, wenn der Vernehmlassungsentwurf Zustimmung findet und nicht verändert
 wird oder wenn er im Sinne des Mitberichts verändert wird.
-
-1
-
-3
-3
-
-140.31
-
-Ein Vernehmlassungsverfahren gemäss § 34 Absatz 2 der Kantonsverfassung
-wird durchgeführt zu:
-a. Verfassungsänderungen,
-b. Gesetzen,
-c. Staatsverträgen mit verfassungsänderndem oder gesetzeswesentlichem
-Inhalt.
-
-2
-
 §4
 Erstattung des Mitberichts
 1
@@ -182,6 +166,27 @@ Sie weist Anträge, bei denen das Mitberichtsverfahren gemäss § 2 Absatz 1
 nicht durchgeführt worden ist, unter Mitteilung an die Antrag stellende Direktion
 direkt an die betreffende Stelle zum Mitbericht.
 
+140.31
+
+4
+
+C.
+
+Vernehmlassungsverfahren
+
+§7
+Geltungsbereich
+Ein Vernehmlassungsverfahren gemäss § 34 Absatz 2 der Kantonsverfassung
+wird durchgeführt zu:
+a. Verfassungsänderungen,
+b. Gesetzen,
+c. Staatsverträgen mit verfassungsänderndem oder gesetzeswesentlichem
+Inhalt.
+
+1
+
+2
+
 Der Regierungsrat kann zu weiteren Vorlagen ein Vernehmlassungsverfahren
 durchführen lassen.
 
@@ -204,7 +209,6 @@ Anhörung anordnen.
 
 §9
 Auswertung des Vernehmlassungsverfahrens
-1
 Die zuständige Direktion oder die Landeskanzlei wertet die eingegangenen
 Stellungnahmen aus und bereinigt die Vorlage.
 2
@@ -213,6 +217,10 @@ worden sind und welche nicht.
 
 1
 
+1
+
+78 - 1.1.2007
+
 D.
 
 Schlussbestimmungen
@@ -220,38 +228,29 @@ Schlussbestimmungen
 § 10
 Änderung bisherigen Rechts
 Die Verordnung vom 15. Juli 2003 1 über die Anhörung der Gemeinden wird wie
-folgt geändert: ...2
-§ 11
-
-C.
-§7
-
-Aufhebung bisherigen Rechts
-
-Vernehmlassungsverfahren
-Geltungsbereich
-
-77 - 1.9.2006
 
 1
-2
 
 GS 34.1111, SGS 140.32
-GS 35.932
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 140.31
 
 5
+folgt geändert: ...1
 
-Die Verordnung vom 15. August 1995 1 über das Mitberichtsverfahren wird aufgehoben.
+§ 11
+Aufhebung bisherigen Rechts
+Die Verordnung vom 15. August 1995 2 über das Mitberichtsverfahren wird aufgehoben.
 § 12
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
 1
+2
 
+GS 35.932
 GS 32.235, SGS 140.31
 
-77 - 1.9.2006
+78 - 1.1.2007
