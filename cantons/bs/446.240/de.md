@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.240"
 title: "Ordnung für das Masterstudium Rechtswissenschaft an der Juristischen Fakultät der Universität Basel"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/14222/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/14226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3423"
 format: "pdf"
 ---
@@ -48,9 +48,7 @@ Vorbehalt zum Masterstudium zuzulassen, dass sie die Lehrveranstaltungen und Kre
 SG 440.110.
 
 1
-1. 10. 2005
-
-71
+1. 10. 2006 74
 
 446.240
 
@@ -102,7 +100,6 @@ Jur. Fakultät: MasterstudienO
 446.240
 
 4
-
 Die Wegleitung zum Masterstudium Rechtswissenschaft regelt die
 Einzelheiten, nennt die einzelnen juristischen Module und legt deren
 Zuordnung zu den einzelnen Studienrichtungen fest.
@@ -116,9 +113,8 @@ Kreditpunkte werden für genügende Leistungen erworben. Für die
 gleiche Studienleistung können Kreditpunkte im gesamten Bachelorund Masterstudium nur einmal erworben werden.
 3
 Ein Modul umfasst 8 Kreditpunkte. Die Fakultätsversammlung kann
-auf Antrag der Curriculumskommission Abweichungen beschliessen.
-Die Abweichungen werden in der Wegleitung zum Masterstudium
-Rechtswissenschaft aufgeführt.
+auf Antrag der Curriculums- und Prüfungskommission Abweichungen
+beschliessen. Die Abweichungen werden in der Wegleitung zum Masterstudium Rechtswissenschaft aufgeführt.2)
 4
 Die Fakultät gibt die Anzahl der Kreditpunkte für jede Lehrveranstaltung im Vorlesungsverzeichnis bekannt.
 Erforderliche Kreditpunkte
@@ -140,18 +136,21 @@ Studienrichtung setzt überdies voraus, dass mindestens 32 KP aus mindestens 4 j
 3
 Bei Änderung der Studienrichtung fallen bei der Berechnung des
 Masterprädikats die Noten der vorher absolvierten genügenden Leistungen weg, soweit diese nicht auch in der neu gewählten Studienrichtung wählbar sind.
-4
-Einzelheiten hierzu regelt die Wegleitung zum Masterstudium
-Rechtswissenschaft.
+2)
+
+§ 8 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
 
 3
-1. 10. 2005
-
-71
+1. 10. 2006 74
 
 446.240
 
 Fakultäten
+
+4
+Einzelheiten hierzu regelt die Wegleitung zum Masterstudium
+Rechtswissenschaft.
 
 Erwerb der Kreditpunkte
 § 10. Die Kreditpunkte werden durch folgende Leistungsüberprüfungen erworben:
@@ -182,56 +181,61 @@ im Falle eines Wechsels der Studienrichtung gemäss § 9 Abs. 3 nicht
 mehr möglich.
 Zulassung und Zeitpunkt
 § 14. Prüfungen gemäss § 10 lit. a und b werden in der Regel nach Besuch der entsprechenden Lehrveranstaltungen abgelegt.
-Prüfungssessionen
-§ 15. Pro Jahr finden für Prüfungen gemäss § 10 lit. a und b grundsätzlich zwei Prüfungssessionen statt. Einzelheiten regelt die Wegleitung
-zum Masterstudium Rechtswissenschaft.
+
 4
 
 Jur. Fakultät: MasterstudienO
 
 446.240
 
+Prüfungssessionen
+§ 15. Pro Jahr finden für Prüfungen gemäss § 10 lit. a und b grundsätzlich zwei Prüfungssessionen statt. Einzelheiten regelt die Wegleitung
+zum Masterstudium Rechtswissenschaft.
 Prüfungsbeisitz bei mündlichen Prüfungen
-§ 16. Mündliche Prüfungen gemäss § 10 lit. b finden im Beisein einer
-fachkundigen Person statt, die aus einer von der Curriculumskommission genehmigten Liste bestimmt wird.
+§ 16.3) Mündliche Prüfungen gemäss § 10 lit. b finden im Beisein einer
+fachkundigen Person statt, die aus einer von der Curriculums- und Prüfungskommission genehmigten Liste bestimmt wird.
 Anmeldung
 § 17. Die Studierenden müssen sich für Prüfungen gemäss § 10 lit. a
 und b anmelden. Ein Rückzug der Anmeldung ist nicht möglich. § 19
 bleibt vorbehalten.
 Verlängerung der Prüfungsdauer und Änderung des Prüfungsmodus
-§ 18. Die oder der Prüfungsdelegierte kann bei Vorliegen triftiger
-Gründe, insbesondere bei Fremdsprachigkeit oder Behinderung, die
-Dauer mündlicher und schriftlicher Prüfungen gemäss § 10 lit. a und b
-im Einzelfall auf Gesuch hin angemessen verlängern.
+§ 18.4) Das Studiendekanat kann bei Vorliegen triftiger Gründe, insbesondere bei Fremdsprachigkeit oder Behinderung, die Dauer mündlicher und schriftlicher Prüfungen gemäss § 10 lit. a und b im Einzelfall
+auf Gesuch hin angemessen verlängern.
 2
 Bei Vorliegen besonderer Umstände, insbesondere bei Behinderung,
-kann die oder der Prüfungsdelegierte auch den Prüfungsmodus gemäss
-§ 10 ändern.
+kann das Studiendekanat auch den Prüfungsmodus gemäss § 10
+ändern.
 Verschiebung, Verhinderung und Fernbleiben
-§ 19. Ein Gesuch um Verschiebung von Prüfungen gemäss § 10 lit. a
-und b ist unter Geltendmachung triftiger Gründe schriftlich beim Prüfungssekretariat einzureichen. Wird das Gesuch aus gesundheitlichen
-Gründen gestellt, ist dem Prüfungssekretariat ein ärztliches Zeugnis
-vorzulegen.
+§ 19.5) Ein Gesuch um Verschiebung von Prüfungen gemäss § 10 lit. a
+und b ist unter Geltendmachung triftiger Gründe schriftlich beim Studiendekanat einzureichen. Wird das Gesuch aus gesundheitlichen
+Gründen gestellt, ist dem Studiendekanat ein ärztliches Zeugnis vorzulegen.
 2
-Die oder der Prüfungsdelegierte entscheidet über das Gesuch.
+Das Studiendekanat entscheidet über das Gesuch.
 3
 Bleibt eine Studentin oder ein Student ohne triftige Gründe einer
 Prüfung gemäss § 10 lit. a und b fern, gilt diese Prüfung als nicht bestanden und wird mit der Note 1.0 bewertet.
-Eröffnung und Einsichtsrecht
-§ 20. Die Ergebnisse der Prüfungen gemäss § 10 lit. a und b werden
-den Kandidierenden in einer Verfügung eröffnet.
-2
-Auf Verlangen wird Einsicht in die eigenen schriftlichen Arbeiten gewährt.
+
+3)
+
+§§ 16 und 18 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+§ 18: Siehe Fussnote 3.
+5)
+§ 19 Abs. 1 und 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10. 2006).
+4)
 
 5
-1. 10. 2005
-
-71
+1. 10. 2006 74
 
 446.240
 
 Fakultäten
 
+Eröffnung und Einsichtsrecht
+§ 20. Die Ergebnisse der Prüfungen gemäss § 10 lit. a und b werden
+den Kandidierenden in einer Verfügung eröffnet.
+2
+Auf Verlangen wird Einsicht in die eigenen schriftlichen Arbeiten gewährt.
 C. Andere Formen der Leistungsüberprüfung
 § 21. Andere Formen der Leistungsüberprüfungen erfolgen insbesondere durch:
 a) Referate
@@ -262,7 +266,7 @@ Abs. 2 endgültig vom Studium ausgeschlossen.
 4
 Wer eine Masterarbeit ausserhalb einer Seminarveranstaltung verfasst, hat ein Kolloquium im Gebiet der Masterarbeit von 15 Minuten
 zu bestehen. Die Bestimmung über die mündlichen Prüfungen gemäss
-§ 10 lit. b sind auf das Kolloquium entsprechend anwendbar.
+§ 10 lit. b ist auf das Kolloquium entsprechend anwendbar.
 5
 Die Masterarbeit wird durch einen Prüfungsberechtigten gemäss § 31
 benotet. Die Note wird bei der Berechnung des Masterprädikats mit
@@ -271,18 +275,18 @@ berücksichtigt und im Masterzeugnis unter Angabe des Titels der Arbeit ausgewie
 Die Teilnahme an einem Moot-Court kann, die Gleichwertigkeit vorausgesetzt, als Masterarbeit anerkannt werden.
 7
 Einzelheiten regelt die Wegleitung zum Masterstudium Rechtswissenschaft.
-E. Ausserfakultärer Wahlbereich
-§ 23. Die Leistungsüberprüfungen im ausserfakultären Wahlbereich
-erfolgen nach Massgabe der entsprechenden Studienordnungen.
-2
-Die im ausserfakultären Wahlbereich erzielten Noten zählen bei der
-Berechnung des Prädikats nicht, werden jedoch im Zeugnis ausgewiesen.
 6
 
 Jur. Fakultät: MasterstudienO
 
 446.240
 
+E. Ausserfakultärer Wahlbereich
+§ 23. Die Leistungsüberprüfungen im ausserfakultären Wahlbereich
+erfolgen nach Massgabe der entsprechenden Studienordnungen.
+2
+Die im ausserfakultären Wahlbereich erzielten Noten zählen bei der
+Berechnung des Prädikats nicht, werden jedoch im Zeugnis ausgewiesen.
 F. Gemeinsame Bestimmungen
 Bewertung
 § 24. Die Leistungen der Studierenden werden benotet.
@@ -310,32 +314,28 @@ Sprache durchgeführt.
 2
 Die Prüfungsberechtigten können eine andere Sprache zulassen.
 Einzelheiten regelt die Wegleitung zum Masterstudium Rechtswissenschaft.
-Unlauteres Prüfungsverhalten
-§ 27. Falls eine Studentin oder ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1.0 bewertet.
-2
-Unerlaubte Hilfsmittel sind zuhanden der Prüfungskommission zu
-beschlagnahmen.
-3
-Wer als schriftliche Arbeit eine eigene, schon einmal bewertete Arbeit noch einmal einreicht oder ein Plagiat einreicht, d.h. die Arbeiten
-Dritter verwertet und sich als Autorin oder Autor ausgibt, kann von der
-Prüfungskommission vom Studium der Rechtswissenschaft an der Universität Basel ausgeschlossen werden. Der Ausschluss wird vom Dekan
-oder von der Dekanin durch Verfügung eröffnet.
 
 7
-1. 10. 2005
-
-71
+1. 10. 2006 74
 
 446.240
 
 Fakultäten
 
+Unlauteres Prüfungsverhalten
+§ 27.6) Falls eine Studentin oder ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden und wird mit der Note 1.0 bewertet.
+2
+Unerlaubte Hilfsmittel sind zuhanden der Curriculums- und Prüfungskommission zu beschlagnahmen.
+3
+Wer als schriftliche Arbeit eine eigene, schon einmal bewertete Arbeit noch einmal einreicht oder ein Plagiat einreicht, d. h. die Arbeiten
+Dritter verwertet und sich als Autorin oder Autor ausgibt, kann von der
+Curriculums- und Prüfungskommission vom Studium der Rechtswissenschaft an der Universität Basel ausgeschlossen werden. Der Ausschluss wird vom Dekan oder der Dekanin durch Verfügung eröffnet.
 Anrechnung von Studien- und Prüfungsleistungen
 § 28. Die Fakultät regelt in der Wegleitung die Anrechnung von auswärtigen Studien- und Prüfungsleistungen, wobei maximal 45 an anderen juristischen Fakultäten erworbene Kreditpunkte angerechnet werden können. Dabei beachtet sie die Gleichwertigkeit und die diesbezügliche Vereinbarung zwischen den schweizerischen Rechtsfakultäten.
 2
-Über die Anrechnung von Kreditpunkten und Noten, welche in
+Über die Anrechnung von Kreditpunkten oder Noten, welche in
 einem anderen Studiengang oder an einer anderen Universität oder
-Hochschule erworben wurden, entscheidet die Prüfungskommission.
+Hochschule erworben wurden, entscheidet das Studiendekanat.7)
 3
 Für den Erwerb eines mit einer anderen Universität gemeinsam vergebenen Mastertitels sind die in der jeweiligen Vereinbarung niedergelegten Regelungen anwendbar.
 4
@@ -351,6 +351,21 @@ Angabe des Prädikats und gegebenenfalls der Studienrichtung ausgestellt.
 Studierende, die das Masterstudium aufgrund der Regelungen in den
 §§ 9 und 22 nicht erfolgreich abgeschlossen haben, werden vom Studium der Rechtswissenschaft an der Universität Basel ausgeschlossen.
 Dies wird vom Dekan oder von der Dekanin durch Verfügung eröffnet.
+
+6)
+
+7)
+
+8
+
+§ 27 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit 1. 10. 2006).
+§ 28 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam
+seit 1. 10. 2006).
+
+Jur. Fakultät: MasterstudienO
+
+446.240
+
 Prädikat
 § 30. Der auf Zehntelnoten gerundete Notendurchschnitt der Leistungsüberprüfungen und der Masterarbeit bestimmt das Prädikat.
 2
@@ -361,34 +376,41 @@ c) 4.8 bis 5.1 gute Leistung («cum laude»),
 d) 4.4 bis 4.7 befriedigende Leistung («bene»),
 e) 4.0 bis 4.3 genügende Leistung («rite»).
 
-8
-
-Jur. Fakultät: MasterstudienO
-
-446.240
-
 Fünfter Abschnitt: Zuständigkeiten und Rechtsmittel
 Berechtigte für die Abnahme von Leistungsüberprüfungen
 § 31. Leistungsüberprüfungen werden durch Inhaberinnen oder Inhaber von Professuren oder durch Dozierende mit Habilitation oder
 einem gleichwertigen Ausweis abgenommen.
 2
 Die Fakultät kann andere Dozierende zur Abnahme von Leistungsüberprüfungen ermächtigen.
-Prüfungskommission und Prüfungsdelegierte
-§ 32. Die Fakultät wählt eine Prüfungskommission sowie eine Prüfungsdelegierte oder einen Prüfungsdelegierten. Einzelheiten regelt
-die Wegleitung zum Masterstudium Rechtswissenschaft.
-Curriculumskommission
-§ 33. Die Curriculumskommission veröffentlicht jeweils bis spätestens im Januar einen Plan der Lehrveranstaltungen für die nach dem
-Herbst folgenden drei Semester.
-2
-Der Fakultätsausschuss amtet als Curriculumskommission.
-
+Curriculums- und Prüfungskommission, Studiendekanin oder Studiendekan8)
+§ 32.8) Die Fakultät wählt eine Curriculums- und Prüfungskommission sowie eine Studiendekanin oder einen Studiendekan. Einzelheiten
+regelt die Wegleitung zum Masterstudium Rechtswissenschaft.
+Curriculums- und Prüfungskommission9)
+§ 33.9) Die Curriculums- und Prüfungskommission veröffentlicht jeweils bis spätestens im Januar einen Plan der Lehrveranstaltungen für
+die nach dem Herbst folgenden drei Semester.
 Rechtsmittel
 § 34. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
 der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
 zu eröffnen. Sie können gemäss § 27 des Universitätsgesetzes bei der
 vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+
+8)
+
+9)
+
+§§ 32 und 33 jeweils samt Titel in der Fassung des Fakultätsbeschlusses vom
+27. 4. 2006 (wirksam seit 1. 10. 2006).
+§ 33 samt Titel: Siehe Fussnote 8.
+
+9
+1. 10. 2006 74
+
+446.240
+
+Fakultäten
+
 Härtefälle
-§ 35. In Härtefällen kann die Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
+§ 35.10) In Härtefällen kann die Curriculums- und Prüfungskommission begründete Ausnahmen von einzelnen Regelungen dieser Ordnung gewähren.
 
 Sechster Abschnitt: Übergangs- und Schlussbestimmungen
 Geltung und Übergangsbestimmungen
@@ -397,7 +419,9 @@ Wirksamkeit
 § 37. Diese Ordnung ist zu publizieren. Sie wird am 1. Oktober 2005
 wirksam.
 
-9
-1. 10. 2005
+10)
 
-71
+10
+
+§ 35 in der Fassung des Fakultätsbeschlusses vom 27. 4. 2006 (wirksam seit
+1. 10. 2006).
