@@ -1,0 +1,53 @@
+---
+jurisdiction: "FR"
+number: "951.21"
+title: "Verordnung über die provisorische Liste der regionalen touristischen Entwicklungsschwerpunkte"
+lang: "fr"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/29808/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6236"
+format: "pdf"
+---
+
+951.21
+Ordonnance
+du 2 octobre 2006
+
+fixant la liste transitoire des pôles touristiques régionaux
+
+Le Conseil d’Etat du canton de Fribourg
+Vu l’article 75 de la loi du 13 octobre 2005 sur le tourisme (LT) ;
+Considérant :
+A teneur de l’article 75 LT, dans l’attente des plans directeurs des régions
+et de la détermination des pôles touristiques régionaux qu’ils pourront
+définir, le Conseil d’Etat arrête une liste transitoire des localités
+d’importance régionale pouvant servir de référence pour la reconnaissance
+officielle des sociétés de développement et pour l’octroi d’aides du Fonds
+d’équipement touristique en mode ordinaire, la validité de cette liste et des
+effets qui lui sont attachés échéant au plus tard cinq ans après l’entrée en
+vigueur de la loi sur le tourisme, soit le 31 décembre 2010. Il y a lieu de
+relever, par ailleurs, que la liste des pôles touristiques régionaux s'ajoute à
+celle des pôles touristiques cantonaux définis par le plan directeur cantonal
+d'aménagement du territoire.
+Les préfets concernés ont été consultés par l’Union fribourgeoise du
+tourisme, qui a émis son préavis.
+Sur la proposition de la Direction de l’économie et de l’emploi,
+
+Arrête :
+Art. 1
+La liste transitoire des pôles touristiques régionaux est la suivante :
+– Düdingen / Tafers
+– Jaun
+– La Roche / Pont-la-Ville
+– Bas-Vully / Haut-Vully
+– Kerzers
+– Cheyres / Châbles
+– Delley-Portalban / Gletterens
+1
+
+951.21
+Art. 2
+Cette ordonnance entre en vigueur avec effet rétroactif au 1er octobre 2006
+et expire le 31 décembre 2010.
+
+2
