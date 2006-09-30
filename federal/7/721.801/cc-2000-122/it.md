@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/122"
 title: "Ordinanza del 2 febbraio 2000 sull'utilizzazione delle forze idriche (OUFI)"
 short: "OUFI"
 lang: "it"
-version: "2000-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20000301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-122-20000301-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/122/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-122-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sull’utilizzazione delle forze idriche
 721.801
 
 (OUFI)
-del 2 febbraio 2000 (Stato 28 marzo 2000)
+del 2 febbraio 2000 (Stato 12 settembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 72 della legge federale del 22 dicembre 19161 sull’utilizzazione delle
 forze idriche (LUFI),
 ordina:
-
 Art. 1
 
 Competenze
@@ -42,7 +41,7 @@ nei rapporti internazionali, provvede affinché ogni modifica dell’aliquota
 massima del canone annuo sia oggetto di un accordo internazionale (art. 49
 cpv. 1 LUFI).
 
-2 L’Ufficio federale delle acque e della geologia (Ufficio):
+2 L’Ufficio federale dell’energia (Ufficio):2
 
 a.
 
@@ -51,12 +50,11 @@ LUFI);
 
 b.
 
-approva l’esecuzione di costruzioni sulle sezioni dei corsi d’acqua navigabili
-o che ci si propone di rendere navigabili (art. 24 LUFI);
+...3
 
 c.
 
-dirige la procedura relativa alle concessioni federali (art. 62a-62k LUFI);
+dirige la procedura relativa alle concessioni federali (art. 62a–62k LUFI);
 
 d.
 
@@ -71,13 +69,17 @@ della Confederazione
 1 L’Ufficio verifica entro un mese se i documenti allegati alla domanda sono com-
 
 pleti e, se necessario, li fa completare.
-2 Se i documenti allegati alla domanda sono completi, l’Ufficio li espone pubblica-
-
-mente per consultazione entro un mese. Le opposizioni devono essere trattate, nell’ambito di negoziati, entro sei mesi dalla scadenza del termine di opposizione.
-
 RU 2000 732
 1
 RS 721.80
+2
+Nuovo testo giusta il n. II dell’O del 23 ago. 2006 sulla modifica di ordinanze in
+relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia,
+in vigore dal 1° ott. 2006 (RU 2006 3585).
+3
+Abrogata dal n. II dell’O del 23 ago. 2006 sulla modifica di ordinanze in
+relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia,
+con effetto dal 1° ott. 2006 (RU 2006 3585).
 
 1
 
@@ -85,8 +87,15 @@ RS 721.80
 
 Lavori pubblici
 
-3 Il Dipartimento decide entro quattro mesi dalla conclusione della procedura
+2 Se i documenti allegati alla domanda sono completi, l’Ufficio li espone pubblica-
+
+mente per consultazione entro un mese. Le opposizioni devono essere trattate,
+nell’ambito di negoziati, entro sei mesi dalla scadenza del termine di opposizione.
+3 Il
+
+Dipartimento decide entro quattro mesi dalla conclusione della procedura
 d’istruzione sul progetto di utilizzazione delle forze idriche.
+
 4 Questi termini possono essere prorogati dall’Ufficio per ragioni di coordinamento
 
 con la procedura di uno Stato vicino interessato o per altre ragioni importanti.
@@ -102,18 +111,19 @@ concessione sono eseguiti senza subire modifiche.
 2 I Cantoni possono dichiarare applicabile il diritto cantonale sull’espropriazione in
 
 caso di costruzione di centrali idroelettriche di una potenza inferiore a 300 kW; sono
-fatti salvi gli articoli 10, 18 e 46 della legge federale del 20 giugno 19302 sull’espropriazione.
+fatti salvi gli articoli 10, 18 e 46 della legge federale del 20 giugno 19304
+sull’espropriazione.
 Art. 4
 
 Disposizioni finali
 
-1 Il regolamento del 26 dicembre 19173 concernente l’applicazione limitata della
+1 Il regolamento del 26 dicembre 19175 concernente l’applicazione limitata della
 
 legge federale sull’utilizzazione delle forze idriche ai piccoli impianti è abrogato.
 2 La presente ordinanza entra in vigore il 1° marzo 2000.
 
-2
-3
+4
+5
 
 2
 
