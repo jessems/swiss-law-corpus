@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Verordnung vom 15. Oktober 2003 über die elektronische Kriegführung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20031101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20031101-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.292
 
 (VEKF)
-vom 15. Oktober 2003 (Stand am 11. November 2003)
+vom 15. Oktober 2003 (Stand am 19. September 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 99 Absatz 3 des Militärgesetzes vom 3. Februar 19951 (MG)
@@ -118,32 +118,36 @@ e.
 können Machbarkeitsstudien für neue Funkaufklärungsaufträge durchführt
 werden.
 
-Art. 5
+Art. 53
 
 Einschränkungen und Nebenprodukte
 
 1 Die Funkaufklärungsaufträge beziehen sich ausschliesslich auf Funkaufklärungs-
 
-objekte im Ausland und dürfen keine inländischen Kommunikationsteilnehmer zum
-Gegenstand haben.
-2 Die EKF löscht grundsätzlich alle unabsichtlich erfassten und erkannten Informati-
+objekte im Ausland. Personen in der Schweiz dürfen nicht Gegenstand von Funkaufklärungsaufträgen sein.
+2 Die
 
-onen über inländische Kommunikationsteilnehmer. Sie kann solche Informationen
-jedoch bearbeiten und an den betreffenden Auftraggeber weiterleiten, soweit sie der
-Erfüllung des Auftrages dienen. Die EKF und die Auftraggeber regeln gestützt auf
-ihre spezifischen Rechtsgrundlagen in Rahmenvereinbarungen die Bearbeitung und
-die Weiterleitung solcher Informationen.
-3 Die EKF leitet an das Bundesamt für Polizei Nebenprodukte nach Artikel 99
+EKF löscht unabsichtlich erfasste Informationen über Personen in der
+Schweiz, die sich aus Kommunikationen mit solchen Personen ergeben. Sie kann
+solche Nebenprodukte aber an die Auftraggeber weiterleiten, soweit die Informationen der Erfüllung des Auftrags dienen. Vor der Weiterleitung anonymisiert sie die
+Informationen, wenn die Erfüllung des Auftrags dadurch nicht beeinträchtigt wird.
 
-Absatz 2bis Militärgesetz weiter. Sie vereinbart die Weiterleitung mit den berechtigten Empfängern.
+3
 
 2
 
+Fassung gemäss Ziff. I der V vom 11. Aug. 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3719).
+
 Elektronische Kriegführung
 
-Art. 6
-
 510.292
+
+3 Die Weiterleitung von Nebenprodukten nach Absatz 2 wird in den Rahmenverein-
+
+barungen geregelt. Nebenprodukte nach Artikel 99 Absatz 2bis MG leitet die EKF an
+das Bundesamt für Polizei weiter. Sie vereinbart die Weiterleitung mit den berechtigten Empfängern.
+Art. 6
 
 Datenbearbeitung
 
@@ -157,9 +161,10 @@ aus der Funkaufklärungstätigkeit, die der Identifikation von
 Funkaufklärungsobjekten dienen, dürfen nach Bedarf bei der EKF gespeichert
 bleiben.
 
-3 Die EKF informiert den Eidgenössischen Datenschutzbeauftragten in allgemeiner
+3 Die EKF informiert den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
-Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten, werden dem Schweizerischen Bundesarchiv angeboten.
+tragten4 in allgemeiner Form über die Datensammlungen. Nicht mehr ständig benötigte technische Grundlagen und technische Daten, inklusive Verbindungsdaten,
+werden dem Schweizerischen Bundesarchiv angeboten.
 4 Die
 
 Anmeldung von Datensammlungen von Funkaufklärungsresultaten, das
@@ -178,7 +183,8 @@ elektromagnetischer Ausstrahlungen von Telekommunikationssystemen im In- und
 Ausland erfasst und an die Auftraggeber weitergeleitet.
 2 Für
 
-die Funkaufklärung werden die notwendigen technischen Grundlagen beschafft und die notwendigen Messungen und Versuche durchgeführt.
+die Funkaufklärung werden die notwendigen technischen Grundlagen
+beschafft und die notwendigen Messungen und Versuche durchgeführt.
 
 3 Der Chef der Armee bestimmt die Zuständigkeiten bei der Ausbildung für die
 
@@ -193,7 +199,17 @@ Nachrichtenverbund den Auftrag des Schweizer Einsatzverbandes vor Ort sowie das
 Mandat der internationalen Mission. Die Funkaufklärung richtet sich nach Vereinbarungen mit den beteiligten Staaten.
 2 Die zuständigen Fachstellen des Bundes unterstützen den Einsatz.
 
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+3
+
+510.292
 Art. 9
+
+Organisation und Verwaltung
 
 Funkaufklärung bei Einsätzen zur Existenzsicherung
 
@@ -202,12 +218,7 @@ Funkaufklärung bei Einsätzen zur Existenzsicherung
 jeweiligen Nachrichtenverbundes oder anderer berechtigter Auftraggeber.
 2 Sie wird im Rahmen der Bewilligung des Einsatzes geregelt.
 
-3
-
-510.292
 Art. 10
-
-Organisation und Verwaltung
 
 Elektronische Störung
 
@@ -227,7 +238,7 @@ Nutzung der Einrichtungen der EKF zu technischen Zwecken
 Art. 11
 1 Das Bundesamt für Kommunikation kann beim VBS zu Planungszwecken und im
 
-Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19973 den Einsatz von
+Rahmen der Aufsicht über die Frequenznutzung zur Kontrolle des Frequenzspektrums nach Artikel 26 des Fernmeldegesetzes vom 30. April 19975 den Einsatz von
 Funkaufklärungsmitteln beantragen.
 2 Die EKF kann im Rahmen ihrer technischen und personellen Möglichkeiten Auf-
 
@@ -245,13 +256,7 @@ Klassifizierung und Weitergabe der Funkaufklärungsresultate
 Aufklärungsverfahren.
 2 Der Auftraggeber entscheidet über die Weitergabe an berechtigte Stellen.
 
-Art. 13
-
-Personen-, Informations- und Objektschutz
-
-Die EKF trifft für die Sicherstellung des Personen-, Informations- und Objektschutzes in ihren Tätigkeitsbereichen Schutz- und Sicherheitsmassnahmen.
-
-3
+5
 
 4
 
@@ -259,17 +264,24 @@ SR 784.10
 
 Elektronische Kriegführung
 
+Art. 13
+
 510.292
+
+Personen-, Informations- und Objektschutz
+
+Die EKF trifft für die Sicherstellung des Personen-, Informations- und Objektschutzes in ihren Tätigkeitsbereichen Schutz- und Sicherheitsmassnahmen.
 
 6. Abschnitt: Kontrolle der ständigen Funkaufklärung
 Art. 14
 
 Selbstkontrolle
 
-1 Die Auftraggeber stellen die Rechtmässigkeit und Verhältnismässigkeit aller erteil-
+1 Die
 
-ter Funkaufklärungsaufträge sicher. Sie legen Form und Erteilung des Auftrages
-fest.
+Auftraggeber stellen die Rechtmässigkeit und Verhältnismässigkeit aller
+erteilten Funkaufklärungsaufträge sicher. Sie legen Form und Erteilung des Auftrages fest.
+
 2 Auftraggeber und EKF schaffen die technischen und organisatorischen Vorausset-
 
 zungen für die Kontrollen in ihren Bereichen.
@@ -280,7 +292,7 @@ Unabhängige Kontrollinstanz
 1 Die Unabhängige Kontrollinstanz (UKI) ist eine unabhängige, verwaltungsinterne,
 
 interdepartementale Kontrollinstanz. Sie überprüft die Funkaufklärungsaufträge auf
-Rechtmässigkeit und Verhältnismässigkeit. Sie berücksichtigt dabei die Prioriäten,
+Rechtmässigkeit und Verhältnismässigkeit. Sie berücksichtigt dabei die Prioritäten,
 die durch die Nachrichtenbedürfnisse der politischen Instanzen vorgegeben sind.
 2 Die UKI überprüft:
 
@@ -318,11 +330,17 @@ Resultate abgeben.
 geber und die EKF geltenden Regeln sicher.
 Art. 16
 
-Melde- und Auskunftpflicht
+Melde- und Auskunftspflicht
 
 1 Die Auftraggeber melden der UKI die Erteilung jedes Funkaufklärungsauftrages
 
 sowie dessen Einstellung. Die Auftragsdurchführung durch die EKF beginnt unabhängig von der Aufnahme der Prüfung durch die UKI.
+5
+
+510.292
+
+Organisation und Verwaltung
+
 2 Die UKI erhält vor Ort nach Rücksprache mit dem Auftraggeber oder der EKF alle
 
 Informationen und direkten Auskünfte betreffend die ständige Funkaufklärung. Sie
@@ -330,12 +348,7 @@ erhält zudem Zutritt zu den Anlagen und Räumlichkeiten, welche für die ständ
 Funkaufklärung benötigt werden.
 3 Einstellungsanträge und -entscheide werden dem Chef VBS zur Kenntnis gebracht.
 
-5
-
-510.292
 Art. 17
-
-Organisation und Verwaltung
 
 Zusammenarbeit mit departementsinternen Kontrollorganen
 
@@ -355,7 +368,7 @@ gen Fachkompetenzen im Grundrechtsschutz, in der Funkaufklärung oder der Teleko
 2 Die Mitglieder der UKI nehmen ihre Aufgabe weisungsungebunden und persönlich
 
 wahr. Sie müssen vor Amtsantritt eine erweiterte Sicherheitsprüfung mit Befragung
-nach der Verordnung vom 19. Dezember 20014 über die Personensicherheitsprüfung
+nach der Verordnung vom 19. Dezember 20016 über die Personensicherheitsprüfung
 ablegen.
 3 Der Chef VBS beantragt dem SiA nach Anhörung der zuständigen Departemente
 
@@ -366,12 +379,22 @@ Art. 19
 Die Vergütung der Leistungen der EKF zugunsten von Dienststellen ausserhalb des
 VBS kann nach Massgabe der Finanzhaushaltsgesetzgebung erfolgen.
 
+6
+
+6
+
+SR 120.4
+
+Elektronische Kriegführung
+
+510.292
+
 8. Abschnitt: Schlussbestimmungen
 Art. 20
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 20015 über Massnahmen zur Wahrung der inneren
+Die Verordnung vom 27. Juni 20017 über Massnahmen zur Wahrung der inneren
 Sicherheit wird wie folgt geändert:
 Art. 9a
 ...
@@ -380,17 +403,17 @@ Art. 21
 Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2003 in Kraft.
-4
-5
 
-6
+7
 
-SR 120.4
 SR 120.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-Elektronische Kriegführung
+7
 
 510.292
+
+Organisation und Verwaltung
+
 Anhang
 (Art. 4 Bst. d)
 
@@ -417,10 +440,4 @@ aus der Bearbeitung eines Auftrags im Rahmen der Funkaufklärung.
 3. Verbindungsdaten enthalten Informationen zu den Kommunikationsumständen
 und nicht zum Kommunikationsinhalt.
 
-7
-
-510.292
-
 8
-
-Organisation und Verwaltung

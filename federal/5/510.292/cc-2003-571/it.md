@@ -5,31 +5,30 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/571"
 title: "Ordinanza del 15 ottobre 2003 concernente la guerra elettronica (OGEL)"
 short: "OGEL"
 lang: "it"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20031101-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/571/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-571-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-concernente la condotta della guerra elettronica
+concernente la guerra elettronica
 
 510.292
 
-(OCGE)
-del 15 ottobre 2003 (Stato 11 novembre 2003)
+(OGEL)1
+del 15 ottobre 2003 (Stato 19 settembre 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19951 (LM);
+visto l’articolo 99 capoverso 3 della legge militare del 3 febbraio 19952 (LM);
 visto l’articolo 13 in relazione con gli articoli 14 e 30 della legge federale del
-21 marzo 19972 sulle misure per la salvaguardia della sicurezza interna (LMSI),
+21 marzo 19973 sulle misure per la salvaguardia della sicurezza interna (LMSI),
 ordina:
 
 Sezione 1: Oggetto
 Art. 1
-1 La condotta della guerra elettronica comprende l’esplorazione radio permanente
-
-eseguita dai servizi competenti del Dipartimento della difesa, della protezione della
-popolazione e dello sport (DDPS) e la condotta della guerra elettronica dell’esercito.
+1 La guerra elettronica4 comprende l’esplorazione radio permanente eseguita dai
+servizi competenti del Dipartimento della difesa, della protezione della popolazione
+e dello sport (DDPS) e la guerra elettronica dell’esercito.
 2 La presente ordinanza disciplina:
 
 a.
@@ -39,14 +38,35 @@ condotta in materia di politica di sicurezza;
 
 b.
 
-l’utilizzazione di mezzi della condotta della guerra elettronica per gli impieghi dell’esercito;
+l’utilizzazione di mezzi della guerra elettronica per gli impieghi dell’esercito;
 
 c.
 
 la collaborazione tra gli organi della Confederazione e dei Cantoni in quanto
-mandanti e la CGE nonché l’esercito. Per «CGE» si intendono la Divisione
-della guerra elettronica e gli altri servizi del DDPS incaricati della condotta
-della guerra elettronica.
+mandanti e la GE5 nonché l’esercito. Per «GE» si intendono la Divisione
+della guerra elettronica e gli altri servizi del DDPS incaricati della guerra
+elettronica.
+
+RU 2003 3971
+1
+Nuovo testo giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3719).
+2
+RS 510.10
+3
+RS 120
+4
+Nuova espr. giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3719). Di detta modifica é stato tenuto conto in tutto il presente testo.
+5
+Nuova espr. giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3719). Di detta modifica é stato tenuto conto in tutto il presente testo.
+
+1
+
+510.292
+
+Organizzazione e amministrazione
 
 Sezione 2: Esplorazione radio permanente
 Art. 2
@@ -59,19 +79,6 @@ mandati provenienti da mandanti autorizzati.
 2 I mandati di esplorazione radio possono essere assegnati ed elaborati soltanto al
 
 fine di acquisire informazioni rilevanti in materia di politica di sicurezza.
-
-RU 2003 3971
-1
-RS 510.10
-2
-RS 120
-
-1
-
-510.292
-
-Organizzazione e amministrazione
-
 3 Il
 
 capo del DDPS stabilisce i mandanti autorizzati ad assegnare mandati
@@ -81,17 +88,19 @@ Art. 3
 
 Collaborazione
 
-1 La collaborazione tra i mandanti e la CGE persegue l’obiettivo di un impiego
+1 La
 
+collaborazione tra i mandanti e la GE persegue l’obiettivo di un impiego
 dell’esplorazione radio efficiente dal punto di vista tecnico, organizzativo e
 dell’esercizio nonché conforme al diritto ed efficace.
-2 La collaborazione tra i mandanti e la CGE è disciplinata mediante convenzioni
+
+2 La collaborazione tra i mandanti e la GE è disciplinata mediante convenzioni
 
 quadro scritte.
-3 Per i singoli mandati di esplorazione radio, il mandante conclude con la CGE una
+3 Per i singoli mandati di esplorazione radio, il mandante conclude con la GE una
 
 convenzione scritta sulle prestazioni.
-4 I contatti in materia di servizi d’informazione tra la CGE e i servizi specializzati
+4 I contatti in materia di servizi d’informazione tra la GE e i servizi specializzati
 
 esteri avvengono per il tramite del Servizio informazioni strategico.
 Art. 4
@@ -99,6 +108,9 @@ Art. 4
 Compiti
 
 L’esplorazione radio permanente:
+
+2
+
 a.
 
 acquisisce informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento di emissioni elettromagnetiche di sistemi di telecomunicazione all’estero e le trasmette ai mandanti;
@@ -121,70 +133,74 @@ e.
 
 può eseguire studi di fattibilità per nuovi mandati di esplorazione radio.
 
-Art. 5
+Guerra elettronica
+
+Art. 56
+
+510.292
 
 Limitazioni e sottoprodotti
 
 1 I mandati di esplorazione radio si riferiscono esclusivamente a oggetti dell’esplora-
 
-zione radio all’estero e non possono comprendere utenti svizzeri.
-2 Per principio, la CGE cancella tutte le informazioni rilevate involontariamente e
+zione radio all’estero. Le persone che si trovano in Svizzera non possono essere
+oggetto di mandati di esplorazione radio.
+2 La
 
-riconosciute come concernenti utenti svizzeri. Essa può però elaborare e trasmettere
-al mandante interessato tali informazioni nella misura in cui sono importanti per
-l’esecuzione del mandato. Fondandosi sulle loro basi legali specifiche, la CGE e i
-mandanti disciplinano mediante convenzioni quadro l’elaborazione e la trasmissione
-di siffatte informazioni.
-3 La CGE trasmette all’Ufficio federale di polizia i sottoprodotti conformemente
-
-all’articolo 99 capoverso 2bis LM. Essa disciplina tale trasmissione d’intesa con i
-destinatari autorizzati.
-
-2
-
-Condotta della guerra elettronica
-
+GE cancella le informazioni rilevate involontariamente su persone che si
+trovano in Svizzera, risultanti da comunicazioni con tali persone. Può però trasmettere al mandante tali sottoprodotti, sempre che le informazioni siano importanti per
+l’esecuzione del mandato. Essa rende anonime le informazioni prima della trasmissione, se l’esecuzione del mandato non ne è pregiudicata.
 Art. 6
-
-510.292
 
 Elaborazione dei dati
 
 1 Tutti i risultati dell’esplorazione radio derivanti dall’esecuzione di un mandato
 
 sono trasmessi al mandante. I risultati dell’esplorazione radio possono rimanere
-memorizzati presso la CGE al massimo per la durata di validità del mandato.
+memorizzati presso la GE al massimo per la durata di validità del mandato.
 2 I dati di collegamento provenienti dall’attività di esplorazione radio utili all’iden-
 
 tificazione degli oggetti dell’esplorazione radio possono, se necessario, rimanere
-memorizzati presso la CGE.
-3 La CGE informa, in forma generale, l’incaricato federale della protezione dei dati
+memorizzati presso la GE.
+3 La GE informa, in forma generale, l’Incaricato federale della protezione dei dati e
 
-sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati
-tecnici, inclusi i dati di collegamento, sono messi a disposizione dell’Archivio
-federale.
+della trasparenza7 sulle collezioni di dati. Le basi tecniche non più utilizzate permanentemente e i dati tecnici, inclusi i dati di collegamento, sono messi a disposizione
+dell’Archivio federale.
 4 La notifica delle collezioni di dati concernenti i risultati dell’esplorazione radio, il
 
 diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili ai singoli mandanti.
 
-Sezione 3: Condotta della guerra elettronica dell’esercito
+Sezione 3: Guerra elettronica dell’esercito
 Art. 7
 
 Compiti
 
-1 Nell’ambito
+1 Nell’ambito della guerra elettronica dell’esercito, l’esplorazione radio acquisisce
 
-della condotta della guerra elettronica dell’esercito, l’esplorazione
-radio acquisisce informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento di emissioni elettromagnetiche di sistemi di telecomunicazione in
-Svizzera e all’estero e le trasmette ai mandanti.
-
+informazioni mediante il rilevamento, la sintetizzazione, la selezione e il trattamento
+di emissioni elettromagnetiche di sistemi di telecomunicazione in Svizzera e
+all’estero e le trasmette ai mandanti.
 2 Essa acquisisce le basi tecniche necessarie ed effettua le misurazioni e le prove
 
 necessarie.
-3 Il capo dell’esercito disciplina le competenze per l’istruzione in materia di condotta
+3 Il capo dell’esercito disciplina le competenze per l’istruzione in materia di guerra
 
-della guerra elettronica.
+elettronica.
+
+6
+7
+
+Nuovo testo giusta il n. I dell'O dell'11 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3719).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+
+3
+
+510.292
 Art. 8
+
+Organizzazione e amministrazione
 
 Esplorazione radio in occasione di impieghi per il promovimento
 della pace
@@ -209,12 +225,7 @@ altri mandanti autorizzati.
 
 2 Essa è disciplinata nel quadro dell’autorizzazione dell’impiego.
 
-3
-
-510.292
 Art. 10
-
-Organizzazione e amministrazione
 
 Disturbo elettronico
 
@@ -230,24 +241,34 @@ alle pertinenti condizioni nell’ambito dei servizi di promovimento della pace.
 zioni mediante disturbo elettronico nell’ambito degli impieghi per la salvaguardia
 delle condizioni d’esistenza.
 
-Sezione 4: Utilizzo dell’infrastruttura della CGE per scopi tecnici
+Sezione 4: Utilizzo dell’infrastruttura della GE per scopi tecnici
 Art. 11
 1 Ai fini della pianificazione e nell’ambito della vigilanza sull’utilizzazione delle
 
 frequenze, l’Ufficio federale delle comunicazioni può chiedere al DDPS l’impiego
-di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 19973 sulle telecomunicazioni.
+di mezzi d’esplorazione radio per il controllo dello spettro delle frequenze conformemente all’articolo 26 della legge del 30 aprile 19978 sulle telecomunicazioni.
 2 Nell’ambito delle sue possibilità tecniche e della sua disponibilità di personale, la
 
-CGE può accettare mandati per l’assistenza tecnica ad altre autorità della Confederazione e dei Cantoni. La sorveglianza delle frequenze civili è svolta d’intesa con
+GE può accettare mandati per l’assistenza tecnica ad altre autorità della Confederazione e dei Cantoni. La sorveglianza delle frequenze civili è svolta d’intesa con
 l’Ufficio federale delle comunicazioni. Gli impieghi e l’utilizzazione dei risultati
 dell’esplorazione radio si fondano sulle basi legali del mandante.
+
+8
+
+4
+
+RS 784.10
+
+Guerra elettronica
+
+510.292
 
 Sezione 5: Sicurezza
 Art. 12
 
 Classificazione e trasmissione dei risultati dell’esplorazione radio
 
-1 La CGE classifica i risultati dell’esplorazione radio per proteggere le procedure
+1 La GE classifica i risultati dell’esplorazione radio per proteggere le procedure
 
 d’esplorazione utilizzate.
 2 Il mandante decide in merito alla trasmissione ulteriore a organi autorizzati.
@@ -256,18 +277,8 @@ Art. 13
 
 Protezione delle persone, delle informazioni e delle opere
 
-La CGE adotta misure di protezione e di sicurezza per garantire la protezione delle
+La GE adotta misure di protezione e di sicurezza per garantire la protezione delle
 persone, delle informazioni e delle opere nei suoi settori d’attività.
-
-3
-
-4
-
-RS 784.10
-
-Condotta della guerra elettronica
-
-510.292
 
 Sezione 6: Controllo dell’esplorazione radio permanente
 Art. 14
@@ -277,7 +288,7 @@ Autocontrollo
 1 I mandanti garantiscono la legalità e la proporzionalità di tutti i mandati di esplo-
 
 razione radio assegnati. Essi disciplinano la forma e l’assegnazione del mandato.
-2 I mandanti e la CGE creano le premesse tecniche e organizzative per i controlli nei
+2 I mandanti e la GE creano le premesse tecniche e organizzative per i controlli nei
 
 loro settori.
 Art. 15
@@ -306,7 +317,7 @@ l’acquisizione dei risultati delle esplorazioni radio nonché la loro trasmiss
 
 a.
 
-trasmettere raccomandazioni scritte al mandante e alla CGE;
+trasmettere raccomandazioni scritte al mandante e alla GE;
 
 b.
 
@@ -319,26 +330,27 @@ Giunta del Consiglio federale in materia di sicurezza.
 5 L’ICI
 
 garantisce la protezione delle informazioni ricevute conformemente alle
-norme in vigore per i mandanti e la CGE.
+norme in vigore per i mandanti e la GE.
+5
+
+510.292
 Art. 16
+
+Organizzazione e amministrazione
 
 Obbligo di notifica e di informazione
 
 1 I mandanti notificano all’ICI l’assegnazione e la sospensione di ogni mandato di
 
-esplorazione radio. La CGE inizia l’esecuzione dei mandati indipendentemente
+esplorazione radio. La GE inizia l’esecuzione dei mandati indipendentemente
 dall’avvio dell’esame da parte dell’ICI.
-2 Previa consultazione del mandante o della CGE, l’ICI riceve sul posto tutte le
-informazioni dirette concernenti l’esplorazione radio permanente. Inoltre ottiene
+2 Previa consultazione del mandante o della GE, l’ICI riceve sul posto tutte le infor-
+
+mazioni dirette concernenti l’esplorazione radio permanente. Inoltre ottiene
 l’accesso alle installazioni e ai locali utilizzati per l’esplorazione radio permanente.
 3 Le richieste e le decisioni di sospensione sono rese note al capo del DDPS.
 
-5
-
-510.292
 Art. 17
-
-Organizzazione e amministrazione
 
 Collaborazione con organi di controllo interni ai dipartimenti
 
@@ -359,7 +371,7 @@ maggioranza dei membri e non ne assume la presidenza.
 2 I membri dell’ICI eseguono il loro compito personalmente e non sono vincolati da
 
 istruzioni. Prima dell’entrata in carica, sono sottoposti a un controllo di sicurezza
-ampliato con audizione, conformemente all’ordinanza del 19 dicembre 20014 sui
+ampliato con audizione, conformemente all’ordinanza del 19 dicembre 20019 sui
 controlli di sicurezza relativi alle persone.
 3 Previa consultazione dei dipartimenti competenti, il capo del DDPS sottopone alla
 
@@ -369,36 +381,37 @@ membri dell’ICI per un periodo di quattro anni.
 
 Sezione 7: Costi
 Art. 19
-La compensazione delle prestazioni della CGE a favore di terzi può avvenire
+La compensazione delle prestazioni della GE a favore di terzi può avvenire
 conformemente alla legislazione sulle finanze della Confederazione.
+
+9
+
+6
+
+RS 120.4
+
+Guerra elettronica
+
+510.292
 
 Sezione 8: Disposizioni finali
 Art. 20
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 giugno 20015 sulle misure per la salvaguardia della sicurezza
+L’ordinanza del 27 giugno 200110 sulle misure per la salvaguardia della sicurezza
 interna è modificata come segue:
 Art. 9a
 ...
-
-4
-5
-
-6
-
-RS 120.4
-RS 120.2. La modificazione qui appresso é stata inserita nell'O menzionata.
-
-Condotta della guerra elettronica
-
 Art. 21
-
-510.292
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2003.
+
+10
+
+RS 120.2. La modifica qui appresso é inserita nell’O menzionata.
 
 7
 
@@ -410,9 +423,7 @@ Allegato
 (art. 4 lett. d)
 
 Oggetti e risultati dell’esplorazione radio, dati di collegamento
-1.
-
-Oggetti dell’esplorazione radio sono:
+1. Oggetti dell’esplorazione radio sono:
 a.
 
 i collegamenti radio;
