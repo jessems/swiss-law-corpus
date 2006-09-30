@@ -1,0 +1,198 @@
+---
+jurisdiction: "SO"
+number: "125.414"
+title: "Reglement über die Geschäftsführung und Organisation des Richteramtes Olten-Gösgen"
+lang: "de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/80825/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/16361"
+format: "pdf"
+---
+
+125.414
+Reglement über die Geschäftsführung
+und Organisation des Richteramtes
+Olten-Gösgen
+Vom 29. August 2006 (Stand 1. Oktober 2006)
+
+Die Geschäftsleitung des Richteramts Olten-Gösgen
+gestützt auf § 60sexies des Gesetzes über die Gerichtsorganisation vom
+13. März 19771)
+beschliesst:
+
+1. Geltungsbereich
+§ 1
+Zweck
+1
+Dieses Reglement regelt die Organisation, die Geschäftsführung und die
+Verwaltung des Richteramtes Olten-Gösgen.
+
+2. Aufbauorganisation
+§ 2
+Abteilungen
+1
+Das Richteramt besteht aus einer Zivil- und einer Strafabteilung, deren
+Zuständigkeit sich nach dem Gesetz über die Gerichtsorganisation vom
+13. März 19772) richtet.
+2
+Die Kanzlei besorgt die administrative Geschäftsverwaltung der Abteilung.
+§ 3
+
+Geschäftsleitung
+1. Allgemeines
+1
+Die Geschäftsleitung besteht aus den Amtsgerichtspräsidenten oder den
+Amtsgerichtspräsidentinnen und den Amtsgerichtsschreibern oder den
+Amtsgerichtsschreiberinnen. Im Verhinderungsfall werden die Amtsgerichtsschreiber oder die Amtsgerichtsschreiberinnen von ihren Stellvertretern oder Stellvertreterinnen vertreten.
+2
+Sie wird vom geschäftsleitenden Amtsgerichtspräsidenten oder von der
+geschäftsleitenden Amtsgerichtspräsidentin zu regelmässigen Sitzungen
+oder ausserordentlicherweise auf Antrag eines Geschäftsleitungsmitgliedes
+einberufen.
+
+1)
+2)
+
+BGS 125.12.
+BGS 125.12.
+
+GS 101, 139
+
+1
+
+125.414
+Sie ist beschlussfähig, wenn mindestens drei Mitglieder anwesend und
+beide Abteilungen vertreten sind. Ein Beschluss wird mit einfachem Mehr
+der anwesenden Geschäftsleitungsmitglieder getroffen. Bei Stimmengleichheit kommt dem geschäftsleitenden Amtsgerichtspräsidenten oder
+der geschäftsleitenden Amtsgerichtspräsidentin der Stichentscheid zu. Zur
+Beschlussfassung über die einheitliche Rechtsprechung des Richteramtes ist
+grundsätzlich die Anwesenheit aller Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen erforderlich.
+4
+Zirkulationsbeschlüsse sind in Ausnahmefällen zulässig, wenn kein Geschäftsleitungsmitglied eine Sitzung verlangt.
+3
+
+§ 4
+2. Aufgaben
+1
+Die Geschäftsleitung:
+a)
+erlässt das Geschäftsreglement und allfällige weitere Reglemente;
+b)
+wählt in ordentlicher Besetzung den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin und dessen oder deren Stellvertreter;
+c)
+regelt die generelle Prozesszuweisung an die Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen;
+d)
+legt die Aufbau- und Ablauforganisation der Kanzleien fest;
+e)
+ist für eine einheitliche Rechtsprechung des Richteramtes besorgt;
+f)
+teilt die abteilungsübergreifenden Aufgaben den Verantwortlichen
+zu;
+g)
+schlägt die Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen
+und deren Stellvertreter zur Wahl vor;
+h)
+berät und unterstützt den geschäftsleitenden Amtsgerichtspräsidenten oder die geschäftsleitende Amtsgerichtspräsidentin in dessen
+oder deren Aufgabenbereich.
+§ 5
+
+Geschäftsleitender Amtsgerichtspräsident oder geschäftsleitende
+Amtsgerichtspräsidentin
+1
+Der geschäftsleitende Amtsgerichtspräsident oder die geschäftsleitende
+Amtsgerichtspräsidentin:
+a)
+leitet die Verwaltung des Richteramtes und erfüllt die ihm oder ihr
+vom Gesetz und durch dieses Reglement übertragenen Aufgaben;
+b)
+vertritt das Richteramt gegen aussen und gegenüber der Gerichtsverwaltung;
+c)
+präsidiert die Geschäftsleitung;
+d)
+ist Amtsvorsteher oder Amtsvorsteherin im Sinne der Personalgesetzgebung;
+e)
+ist Vorgesetzter oder Vorgesetzte der Amtsgerichtsschreiber oder
+Amtsgerichtsschreiberinnen;
+f)
+ist Informationsstelle im Sinne des Informations- und Datenschutzgesetzes vom 21. Februar 20011) und stellt die Information gegenüber der Gerichtsverwaltungskommission und gegen innen sicher;
+
+1)
+
+2
+
+BGS 114.1.
+
+125.414
+g)
+
+h)
+i)
+j)
+
+stellt der Gerichtsverwaltungskommission sämtliche Anträge, insbesondere betreffend Voranschlag, Auslösung von Voranschlagskrediten, Rechnung, Anstellung von Mitarbeitern oder Mitarbeiterinnen
+und Aushilfen sowie Kündigung von Mitarbeitern;
+stellt die Erfüllung der abteilungsübergreifenden Aufgaben sicher;
+kann Aufgaben an die Mitglieder der Geschäftsleitung delegieren;
+entscheidet alle Angelegenheiten, soweit sie nicht im Zuständigkeitsbereich anderer Gremien oder von Einzelpersonen liegen.
+
+§ 6
+Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen
+1
+Den Amtsgerichtspräsidenten oder Amtsgerichtspräsidentinnen kommen
+die Aufgaben und Kompetenzen gemäss Gesetz und diesem Reglement zu.
+2
+Sie sind im einzelnen Prozess gegenüber dem zuständigen Amtsgerichtsschreiber oder der zuständigen Amtsgerichtsschreiberin und dessen oder
+deren Unterstellten weisungsbefugt.
+§ 7
+Amtsgerichtsschreiber oder Amtsgerichtsschreiberinnen
+1
+Jeder Abteilung steht ein Amtsgerichtsschreiber oder eine Amtsgerichtsschreiberin vor. Er oder sie wird vertreten durch den Amtsgerichtsschreiber-Stellvertreter oder die Amtsgerichtsschreiber-Stellvertreterin. Der
+Amtsgerichtsschreiber oder die Amtsgerichtsschreiberin
+a)
+leitet die ihm oder ihr zugeteilte Abteilung;
+b)
+ist verantwortlich für den administrativen Geschäftsgang seiner oder
+ihrer Abteilung;
+c)
+ist Vorgesetzter oder Vorgesetzte der Gerichtsschreiber oder Gerichtsschreiberinnen und des Kanzleipersonals seiner oder ihrer Abteilung;
+d)
+ist zuständig für die Personalauswahl seiner oder ihrer Abteilung
+und unterbreitet dem geschäftsleitenden Amtsgerichtspräsidenten
+oder der geschäftsleitenden Amtsgerichtspräsidentin seinen oder ihren Wahlvorschlag;
+e)
+ist zuständig für die weiteren, ihm oder ihr durch die Gesetzgebung,
+seinem oder ihrem oder seiner oder ihrer Vorgesetzten und durch
+die Geschäftsleitung übertragenen Aufgaben.
+
+3. Finanzkompetenzen
+§ 8
+1
+Über Auslagen im Prozess wie Zeugengelder, Expertisen oder Übersetzungshonorare entscheidet der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin bzw. dessen oder deren Stellvertretung.
+2
+Für alle übrigen Ausgaben des Richteramtes ist der geschäftsleitende
+Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin
+zuständig, soweit das übergeordnete Recht die Zuständigkeit nicht anderweitig regelt.
+
+3
+
+125.414
+4. Information
+§ 9
+1
+Der oder die im Prozess zuständige Amtsgerichtspräsident oder Amtsgerichtspräsidentin entscheidet über die Information der Medien.
+2
+Über allgemeine Medieninformationen entscheidet der geschäftsleitende
+Amtsgerichtspräsident oder die geschäftsleitende Amtsgerichtspräsidentin.
+3
+Im übrigen gilt § 5 Buchstabe f.
+
+5. Inkrafttreten
+§ 10
+1
+Dieses Reglement wurde von der Gerichtsverwaltungskommission am
+29. August 2006 definitiv genehmigt und tritt am 1. Oktober 2006 in Kraft.
+Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
+Die Einspruchsfrist ist am 30. November 2006 unbenutzt abgelaufen.
+Publiziert im Amtsblatt vom 8. Dezember 2006.
+
+4
