@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "313.111"
 title: "Reglement über die kaufmännische Berufsmaturität"
 lang: "de"
-version: "2003-12-01"
-source: "https://www.lexfind.ch/tolv/66325/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/66327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12878"
 format: "pdf"
 ---
@@ -126,7 +126,7 @@ Prüfungsnote Mathematik;
 Mittelwert aus den Prüfungsnoten Französisch und Englisch.
 
 3 Die Aufnahmeprüfung ist bestanden, wenn ein Mittelwert von mindestens 4.0 erreicht wird und nicht mehr als eine
-Positionsnote unter 4.0 liegt. Vorbehalten bleibt die prüfungsfreie Aufnahme.
+Positionsnote unter 4.0 liegt. 5
 4 Das Rektorat entscheidet über Gesuche um Aufnahme in ein höheres Semester.
 
 § 7
@@ -140,14 +140,19 @@ Gebühren
 
 Gleichzeitig mit der Anmeldung zur Aufnahmeprüfung ist die von der Bildungsdirektion festgesetzte Gebühr zu
 entrichten.
+Prüfungsfreie Aufnahme 5
+
+§ 8a
+
+Der prüfungsfreie Übertritt in die Berufsmaturitätsschule richtet sich nach dem Reglement betreffend die prüfungsfreie
+Aufnahme in die Berufsmaturitätsschule 6 .
 IV.
 § 9
 
 ZEUGNIS UND PROMOTION
 Leistungsbeurteilung
 
-1 Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
-
+Leistungsbeurteilungen sind in den folgenden ganzen und in den dazwischenliegenden halben Noten auszudrücken:
 6 = sehr gut
 
 3 = ungenügend
@@ -198,7 +203,6 @@ BERUFSMATURITÄT
 Berufsmaturitätsprüfung
 
 1 Die Berufsmaturitätsprüfung findet am Ende der Ausbildung statt. Höchstens drei Prüfungsfächer können frühestens
-
 am Ende des vierten Semesters abgeschlossen werden.
 2 Die Berufsmaturitätsprüfungen sind nicht öffentlich. Jederzeit Zutritt zu den Prüfungen haben die Mitglieder der
 Berufsbildungskommission, das Rektorat sowie die zuständigen Vertreterinnen und Vertreter des Bundes oder der
@@ -276,11 +280,11 @@ Maturitätsprüfung.
 Wiederholung der Berufsmaturitätsprüfung
 
 1 Wer die Berufsmaturitätsprüfung nicht bestanden hat, kann sie einmal wiederholen.
+
 2 Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen befindet die
 Berufsbildungskommission.
 3 Zu wiederholen sind bei der Berufsmaturitätsprüfung alle Prüfungen jener Fächer, in denen beim ersten Mal eine
 Note unter 4.0 erzielt worden ist.
-
 4 Im Fall einer schulischen Repetition werden an der zweiten Prüfung die Erfahrungsnoten aus dem neuen
 Unterrichtsbesuch berücksichtigt.
 5 Bei ungenügenden Fachnoten in nicht geprüften Fächern ist eine mündliche oder schriftliche Prüfung abzulegen.
@@ -337,3 +341,12 @@ SR 412.103.1
 4
 
 A 2001, 1421
+
+5
+
+Fassung gemäss Beschluss der Berufsbildungskommission vom 9. Juni 2006, A 2006, 1508; in Kraft seit 1. Oktober
+2006
+
+6
+
+NG 311.111.1
