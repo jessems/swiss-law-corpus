@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060801-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 15. August 2006)
+vom 20. September 1999 (Stand am 17. Oktober 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -165,8 +165,9 @@ des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
 (AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75),
 vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom
 31. März 2006 (AS 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006
-(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859)
-und vom 31. Juli 2006 (AS 2006 3245).
+(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859),
+vom 31. Juli 2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923) sowie vom
+28. Sept. 2006 (AS 2006 4129).
 SR 632.10 Anhang
 
 631.146.31
@@ -321,7 +322,7 @@ Spirituosen
 zur Herstellung von
 Spirituosen
 
-2.—
+1.—
 
 zur Herstellung von
 Spirituosen
@@ -413,7 +414,7 @@ Fr. je 100 kg
 brutto
 
 3.—
-2.—
+1.—
 
 20.—
 
@@ -864,7 +865,7 @@ Futtermittelanfall
 
 4.—
 10.—
-18.––
+16.20
 10.—
 10.—
 10.—
@@ -1825,16 +1826,16 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-31.58
+21.58
 
 zur Raffinierung
 
-44.88
+36.08
 
 zu technischen
 Zwecken
 
-7.—
+5.63
 
 als Nährstoff für
 Bakterien bei der
@@ -1843,7 +1844,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-1.––
+––.80
 
 zur industriellen
 Weiterverarbeitung
@@ -2443,6 +2444,7 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
+
 5402.
 
 Cordura, texturierte Garne aus
@@ -2456,7 +2458,7 @@ Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleic
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
 5404.
-Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
+Monofile (Elastomerfäden) aus Polyu10 00 rethan, roh, gebleicht oder weiss mattiert
 5404.
 Synthetische Monofile in Längen von
 10 00 höchstens 1,5 m, auch in Bündeln mit
@@ -2586,8 +2588,8 @@ Gewebe aus Filamentgarnen aus
 91 00
 92 00
 5408.
-Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Erzeug31 00 nissen der Nr. 5405, roh, gebleicht oder
-weiss mattiert
+Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh, gebleicht
+oder weiss mattiert
 5512.
 Gewebe aus synthetischen Kurzfasern,
 11 00 roh, gebleicht oder gefärbt
@@ -2663,11 +2665,12 @@ Kardentücher, mit Kautschuk oder
 oder Auflage
 6210.
 Bekleidung aus Vliesstoff aus
-10 00 Polypropylen, für den Einmalgebrauch
+10 00 Polypropylen oder Polyethylen,
+für den Einmalgebrauch
 6307.
 Andere konfektionierte Waren aus
-90 99 Vliesstoff aus Polypropylen, für den
-Einmalgebrauch
+90 99 Vliesstoff aus Polypropylen oder
+Polyethylen, für den Einmalgebrauch
 6309.
 Altwaren aus Spinnstoffen, mit
 00 00 beträchtlichen Gebrauchsspuren, lose
@@ -2715,6 +2718,9 @@ Kratzengarnituren
 
 zur Verwendung in
 Spitälern und Kliniken
+
+40.––
+
 zur Verwendung in
 Spitälern und Kliniken
 
@@ -2735,8 +2741,6 @@ Filtern
 48.—
 
 zum Shreddern
-
-40.––
 
 27.—
 frei
