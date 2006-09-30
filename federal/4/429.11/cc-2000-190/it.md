@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/190"
 title: "Ordinanza del 23 febbraio 2000 sulla meteorologia e la climatologia (OMet)"
 short: "OMet"
 lang: "it"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/190/20000401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-190-20000401-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/190/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-190-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla meteorologia e la climatologia
 429.11
 
 (OMet)
-del 23 febbraio 2000 (Stato 9 maggio 2000)
+del 23 febbraio 2000 (Stato 12 settembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 della legge federale del 18 giugno 19991 sulla meteorologia e la
@@ -31,22 +31,19 @@ Organi esecutivi
 1 Purché la legislazione non disponga altrimenti, l’esecuzione compete all’Ufficio
 
 federale di meteorologia e climatologia (MeteoSvizzera), di seguito Ufficio federale.
-2 Nell’adempimento dei suoi compiti, l’Ufficio federale collabora in particolare con
+2 Nell’adempimento dei suoi compiti, l’Ufficio federale collabora in particolare con i
 
-i seguenti servizi federali ed organi incaricati di compiti della Confederazione:
+seguenti servizi federali ed organi incaricati di compiti della Confederazione:
 a.
 
 con i Politecnici federali (PF) e gli istituti di ricerca annessi nel campo della
 ricerca e dello sviluppo;
 
-b.
-
-con l’Ufficio federale dell’ambiente, delle foreste e del paesaggio (UFAFP)
-nei settori della politica sul clima e della protezione ambientale;
-
+b.2 con l’Ufficio federale dell’ambiente (UFAM) nei settori della politica sul
+clima, della protezione ambientale e dell’idrologia;
 c.
 
-con l’Ufficio federale delle acque e della geologia nel settore dell’idrologia;
+...3
 
 d.
 
@@ -63,30 +60,36 @@ con la Centrale nazionale d’allarme nel settore dell’Organizzazione di inter
 
 g.
 
-con l’Istituto svizzero per lo studio della neve e delle valanghe, di Davos,
-nel suo campo d’attività;
+con l’Istituto svizzero per lo studio della neve e delle valanghe, di Davos, nel
+suo campo d’attività;
 
 h.
 
 con l’Ufficio federale dell’agricoltura nel suo campo d’attività.
 
+RU 2000 1163
+1
+RS 429.1
+2
+Nuovo testo giusta il n. I dell’O del 23 ago. 2006 sulla modifica di ordinanze in
+relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia, in vigore
+dal 1° ott. 2006 (RU 2006 3585).
+3
+Abrogata dal n. I dell’O del 23 ago. 2006 sulla modifica di ordinanze in
+relazione con lo scioglimento dell’Ufficio federale delle acque e della geologia,
+con effetto dal 1° ott. 2006 (RU 2006 3585).
+
+1
+
+429.11
 Art. 2
+
+Scienza e ricerca
 
 Collaborazione internazionale
 
 Il direttore dell’Ufficio federale stipula autonomamente accordi internazionali con
 disposizioni esclusivamente tecniche.
-
-RU 2000 1163
-1
-RS 429.1
-
-1
-
-429.11
-
-Scienza e ricerca
-
 Art. 3
 
 Prestazioni
@@ -150,7 +153,13 @@ Indicazione della fonte
 l’indicazione della fonte.
 2 L’Ufficio federale può prevedere eccezioni.
 
+2
+
+Meteorologia e climatologia - O
+
 Art. 7
+
+429.11
 
 Commissione federale di meteorologia
 
@@ -160,15 +169,9 @@ rale, del Dipartimento e dell’Ufficio federale nelle questioni specialistiche.
 2 La Commissione è composta da sette a nove membri ed è istituita dal Consiglio
 
 federale.
-2
-
-Meteorologia e climatologia - O
-
-429.11
-
 3 Il Dipartimento emana il regolamento interno sulla base dell’ordinanza del 3 giu-
 
-gno 19962 sulle commissioni.
+gno 19964 sulle commissioni.
 
 Sezione 2: Emolumenti
 Art. 8
@@ -222,12 +225,7 @@ Calcolo degli emolumenti straordinari
 
 rio di lavoro, l’Ufficio federale può riscuotere un supplemento fino al 50 per cento
 degli emolumenti ordinari.
-2 Per prestazioni destinate a fini commerciali possono essere riscossi supplementi
-
-fino al 400 per cento degli emolumenti ordinari, conformemente all’intensità
-d’utilizzo e agli usi internazionali.
-
-2
+4
 
 RS 172.31
 
@@ -235,9 +233,13 @@ RS 172.31
 
 429.11
 
-Art. 12
-
 Scienza e ricerca
+
+2 Per prestazioni destinate a fini commerciali possono essere riscossi supplementi
+fino al 400 per cento degli emolumenti ordinari, conformemente all’intensità
+d’utilizzo e agli usi internazionali.
+
+Art. 12
 
 Riduzione e condono degli emolumenti
 
@@ -260,9 +262,9 @@ d.
 per Cantoni e Comuni, se le prestazioni sono impiegate per l’adempimento
 di compiti pubblici.
 
-2 La riduzione o il condono dell’emolumento può essere soggetto a condizioni, se-
+2 La riduzione o il condono dell’emolumento può essere soggetto a condizioni,
 
-gnatamente in relazione all’uso previsto della prestazione.
+segnatamente in relazione all’uso previsto della prestazione.
 Art. 13
 
 Spese
@@ -270,7 +272,8 @@ Spese
 Per spese si intendono i costi che si aggiungono alle singole prestazioni, segnatamente:
 a.
 
-i costi per i supporti d’informazioni come stampati, registrazioni audio e video, supporti di dati;
+i costi per i supporti d’informazioni come stampati, registrazioni audio e
+video, supporti di dati;
 
 b.
 
@@ -301,7 +304,8 @@ Art. 15
 
 Anticipo
 
-L’Ufficio federale può, in casi giustificati e segnatamente in caso di domicilio all’estero o di pagamento arretrato, esigere dagli assoggettati un anticipo.
+L’Ufficio federale può, in casi giustificati e segnatamente in caso di domicilio
+all’estero o di pagamento arretrato, esigere dagli assoggettati un anticipo.
 Art. 16
 
 Decisione sugli emolumenti
@@ -310,17 +314,18 @@ Decisione sugli emolumenti
 
 subito dopo la fornitura della prestazione.
 2 Per le prestazioni fornite in abbonamento gli emolumenti sono riscossi in anticipo.
-3 Contro la decisione sugli emolumenti è ammissibile il ricorso al Dipartimento en-
 
-tro 30 giorni dalla notificazione. Sono applicabili le disposizioni della procedura
-amministrativa federale.
 4
 
 Meteorologia e climatologia - O
 
-Art. 17
-
 429.11
+
+3 Contro la decisione sugli emolumenti è ammissibile il ricorso al Dipartimento
+
+entro 30 giorni dalla notificazione. Sono applicabili le disposizioni della procedura
+amministrativa federale.
+Art. 17
 
 Esigibilità
 
@@ -342,6 +347,7 @@ Prescrizione
 
 1 Il credito d’emolumento si prescrive in cinque anni dalla scadenza.
 2 La prescrizione è interrotta da qualsiasi atto amministrativo con il quale il credito è
+
 fatto valere nei confronti dell’assoggettato.
 
 Sezione 3: Disposizioni finali
@@ -349,7 +355,7 @@ Art. 19
 
 Modifica del diritto vigente
 
-L’ordinanza del 25 novembre 19983 sull’organizzazione del Governo e dell’Amministrazione è modificata come segue:
+L’ordinanza del 25 novembre 19985 sull’organizzazione del Governo e dell’Amministrazione è modificata come segue:
 Allegato
 Elenco delle unità amministrative dell’Amministrazione federale
 Dipartimento federale dell’interno
@@ -360,33 +366,33 @@ Art. 20
 Diritto previgente: abrogazione
 
 Sono abrogati:
+
+5
+6
+7
+
 a.
 
-il regolamento del 7 luglio 19714 dell’Istituto svizzero di meteorologia;
+il regolamento del 7 luglio 19716 dell’Istituto svizzero di meteorologia;
 
 b.
 
-l’ordinanza del 19 giugno 19955 sugli emolumenti dell’Istituto svizzero di
+l’ordinanza del 19 giugno 19957 sugli emolumenti dell’Istituto svizzero di
 meteorologia.
 
-Art. 21
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° aprile 2000.
-
-3
-4
-5
-
-RS 172.010.1. La modificazione qui appresso è inserita nell'O menzionata.
+RS 172.010.1. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1971 1055, 1986 888]
 [RU 1995 3192]
 
 5
 
 429.11
-
-6
+Art. 21
 
 Scienza e ricerca
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° aprile 2000.
+
+6
