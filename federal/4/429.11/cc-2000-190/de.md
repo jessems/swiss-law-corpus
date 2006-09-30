@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/190"
 title: "Verordnung vom 23. Februar 2000 über die Meteorologie und Klimatologie (MetV)"
 short: "MetV"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/190/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-190-20000401-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/190/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-190-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 429.11
 
 (MetV)
-vom 23. Februar 2000 (Stand am 9. Mai 2000)
+vom 23. Februar 2000 (Stand am 12. September 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 des Bundesgesetzes vom 18. Juni 19991 über die Meteorologie
@@ -28,27 +28,23 @@ Art. 1
 
 Vollziehende Bundesbehörden
 
-1
+1 Soweit die Gesetzgebung nichts anderes vorsieht, obliegt der Vollzug dem Bun-
 
-Soweit die Gesetzgebung nichts anderes vorsieht, obliegt der Vollzug dem Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz), nachfolgend Bundesamt genannt.
+desamt für Meteorologie und Klimatologie (MeteoSchweiz), nachfolgend Bundesamt genannt.
+2 Das Bundesamt arbeitet bei der Erfüllung seiner Aufgaben insbesondere mit fol-
 
-2
-
-Das Bundesamt arbeitet bei der Erfüllung seiner Aufgaben insbesondere mit folgenden Bundesstellen und Organen, die mit Bundesaufgaben betraut sind, zusammen:
+genden Bundesstellen und Organen, die mit Bundesaufgaben betraut sind, zusammen:
 a.
 
 mit den Eidgenössischen Technischen Hochschulen (ETH) und mit den mit
 den ETH verbundenen Forschungsanstalten im Bereich von Forschung und
 Entwicklung;
 
-b.
-
-mit dem Bundesamt für Umwelt, Wald und Landschaft (BUWAL) in den
-Bereichen der Klimapolitik und des Umweltschutzes;
-
+b.2 mit dem Bundesamt für Umwelt (BAFU) in den Bereichen der Klimapolitik,
+des Umweltschutzes und der Hydrologie;
 c.
 
-mit dem Bundesamt für Wasser und Geologie im Bereich der Hydrologie;
+...3
 
 d.
 
@@ -63,6 +59,24 @@ f.
 
 mit der Nationalen Alarmzentrale im Bereich der Einsatzorganisation Radioaktivität des Bundes;
 
+AS 2000 1163
+1
+SR 429.1
+2
+Fassung gemäss Ziff. I der V vom 23. Aug. 2006 über die Änderung von Verordnungen
+im Zusammenhang mit der Auflösung des Bundesamtes für Wasser und Geologie,
+in Kraft seit 1. Okt. 2006 (AS 2006 3585).
+3
+Aufgehoben durch Ziff. I der V vom 23. Aug. 2006 über die Änderung von Verordnungen
+im Zusammenhang mit der Auflösung des Bundesamtes für Wasser und Geologie,
+mit Wirkung seit 1. Okt. 2006 (AS 2006 3585).
+
+1
+
+429.11
+
+Wissenschaft und Forschung
+
 g.
 
 mit dem Eidgenössischen Institut für Schnee- und Lawinenforschung,
@@ -72,18 +86,7 @@ h.
 
 mit dem Bundesamt für Landwirtschaft in dessen Tätigkeitsbereich.
 
-AS 2000 1163
-SR 429.1
-
-1
-
-1
-
-429.11
-
 Art. 2
-
-Wissenschaft und Forschung
 
 Internationale Zusammenarbeit
 
@@ -93,11 +96,12 @@ Art. 3
 
 Dienstleistungen
 
-1 Die Dienstleistungen des Bundesamtes werden in ein Grundangebot von Dienstlei-
+1 Die Dienstleistungen des Bundesamtes werden in ein Grundangebot von Dienst-
 
-stungen und in erweiterte Dienstleistungen unterteilt.
-2 Die Dienstleistungen des Grundangebotes werden im Leistungsauftrag des Bundesrates umschrieben. Sie umfassen insbesondere:
+leistungen und in erweiterte Dienstleistungen unterteilt.
+2 Die Dienstleistungen des Grundangebotes werden im Leistungsauftrag des Bun-
 
+desrates umschrieben. Sie umfassen insbesondere:
 a.
 
 Bereitstellung nationaler und internationaler Wetter- und Klimadaten;
@@ -122,10 +126,11 @@ Dienstleistungen für Verteidigung und Bevölkerungsschutz.
 
 desamtes, die nicht zum Grundangebot zählen und die der Deckung besonderer
 Kundenwünsche dienen.
-4 Meteorologische und klimatologische Dienstleistungen anderer Bundesstellen
+4 Meteorologische
+
+und klimatologische Dienstleistungen anderer Bundesstellen
 richten sich nach dem Bundesgesetz und dieser Verordnung, soweit die besondere
 Gesetzgebung nichts anderes vorsieht.
-
 Art. 4
 
 Nutzung
@@ -141,7 +146,14 @@ Berechnungsgrundlage der erweiterten Dienstleistungen
 
 Das Bundesamt verwendet zur Kalkulation der eigenen erweiterten Dienstleistungen
 dieselben Ansätze, wie sie privaten Anbietern von meteorologischen und klimatologischen Dienstleistungen in Rechnung stellt.
+
+2
+
+Meteorologie und Klimatologie -V
+
 Art. 6
+
+429.11
 
 Quellenangabe
 
@@ -150,24 +162,18 @@ Quellenangabe
 wiedergegeben werden.
 2 Das Bundesamt kann Ausnahmen vorsehen.
 
-2
-
-Meteorologie und Klimatologie -V
-
 Art. 7
-
-429.11
 
 Eidgenössische Meteorologische Kommission
 
-1 Die
+1 Die Eidgenössische Meteorologische Kommission berät den Bundesrat, das Depar-
 
-Eidgenössische Meteorologische Kommission berät den Bundesrat, das
-Departement und das Bundesamt in fachlichen Fragen.
-
+tement und das Bundesamt in fachlichen Fragen.
 2 Sie besteht aus sieben bis neun Mitgliedern und wird vom Bundesrat eingesetzt.
-3 Das Departement erlässt auf der Grundlage der Kommissionsverordnung vom
-3. Juni 19962 das Geschäftsreglement.
+3 Das
+
+Departement erlässt auf der Grundlage der Kommissionsverordnung vom
+3. Juni 19964 das Geschäftsreglement.
 
 2. Abschnitt: Gebühren
 Art. 8
@@ -182,6 +188,7 @@ Einzelheiten für die ausserordentliche Gebührenbemessung (Art. 11) sowie Gebü
 
 Gebühren für internationale Daten werden nach den Bestimmungen der
 zuständigen internationalen Organe bemessen.
+
 4 Meteorologische
 
 und klimatologische Dienstleistungen anderer Bundesstellen
@@ -198,6 +205,9 @@ Gebührenbemessung nach Aufwand
 
 Dienstleistungen des Grundangebots, für die kein Tarif festgesetzt ist, werden
 berechnet nach:
+
+4
+
 a.
 
 den direkten und indirekten Personalkosten;
@@ -214,7 +224,14 @@ d.
 
 den Infrastrukturkosten.
 
+SR 172.31
+
+3
+
+429.11
 Art. 11
+
+Wissenschaft und Forschung
 
 Ausserordentliche Gebührenbemessung
 
@@ -222,17 +239,6 @@ Ausserordentliche Gebührenbemessung
 
 Arbeitszeit verrichtet werden, kann das Bundesamt Zuschläge bis zu 50 Prozent
 erheben.
-
-2
-
-SR 172.31
-
-3
-
-429.11
-
-Wissenschaft und Forschung
-
 2 Für Dienstleistungen, die gewerblich genutzt werden sollen, können nach Mass-
 
 gabe der Nutzungsintensität und der internationalen Gepflogenheiten Zuschläge bis
@@ -267,8 +273,7 @@ Art. 13
 
 Auslagen
 
-Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich
-anfallen. Dazu gehören namentlich:
+Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen. Dazu gehören namentlich:
 a.
 
 Kosten für Informationsträger wie Drucksachen, Bildträger, Tonträger,
@@ -302,27 +307,25 @@ Voranschlag
 Das Bundesamt unterrichtet bei aufwändigen Dienstleistungen sowie bei grösseren
 Dienstleistungen, die nach Aufwand berechnet werden, die Gebührenpflichtigen
 über die voraussichtlichen Gebühren und Auslagen.
-Art. 15
-
-Vorschuss
-
-Das Bundesamt kann von den Gebührenpflichtigen in begründeten Fällen, namentlich bei Wohnsitz im Ausland oder bei Zahlungsrückstand, einen Vorschuss verlangen.
 
 4
 
 Meteorologie und Klimatologie -V
 
-Art. 16
+Art. 15
 
 429.11
 
+Vorschuss
+
+Das Bundesamt kann von den Gebührenpflichtigen in begründeten Fällen, namentlich bei Wohnsitz im Ausland oder bei Zahlungsrückstand, einen Vorschuss verlangen.
+Art. 16
+
 Gebührenverfügung
 
-1 Das Bundesamt verfügt die Gebühr und die Höhe der Auslagen in der
+1 Das Bundesamt verfügt die Gebühr und die Höhe der Auslagen in der Regel unmit-
 
-Regel
-
-unmittelbar nachdem es die Dienstleistung erbracht hat.
+telbar nachdem es die Dienstleistung erbracht hat.
 2 Für Dienstleistungen im Abonnement erhebt es die Gebühr im Voraus.
 3 Gegen die Gebührenverfügung kann innerhalb von 30 Tagen nach Eingang beim
 
@@ -357,46 +360,47 @@ Art. 19
 
 Änderung bisherigen Rechts
 
-Die Regierungs- und Verwaltungsorganisationsverordnung vom 25. November
-19983 wird wie folgt geändert:
+Die Regierungs- und Verwaltungsorganisationsverordnung vom
+25. November 19985 wird wie folgt geändert:
 Anhang
 Eidgenössisches Departement des Inneren
 1. Verwaltungseinheiten der zentralen Bundesverwaltung:
 ...
+
+5
+
+SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+5
+
+429.11
 Art. 20
+
+Wissenschaft und Forschung
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
 
-3
-4
-
-Das Reglement vom 7. Juli 19714 für die Schweizerische Meteorologische
+Das Reglement vom 7. Juli 19716 für die Schweizerische Meteorologische
 Zentralanstalt;
-
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[AS 1971 1055, 1986 888]
-
-5
-
-429.11
 
 b.
 
+Die Verordnung vom 19. Juni 19957 über die Gebühren der Schweizerischen
+Meteorologischen Anstalt.
+
 Art. 21
 
-Wissenschaft und Forschung
-
-Die Verordnung vom 19. Juni 19955 über die Gebühren der Schweizerischen
-Meteorologischen Anstalt.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2000 in Kraft.
 
-5
+6
+7
 
 6
 
+[AS 1971 1055, 1986 888]
 [AS 1995 3192]
