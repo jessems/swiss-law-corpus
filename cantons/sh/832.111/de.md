@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/71162/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/71164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -68,12 +68,22 @@ Departement des Innern zu.
 Aufgaben der Gemeinden
 1 Aufgabe der Gemeinde ist:
 
-a) die Prüfung des Versicherungsobligatoriums;
-b) die Zuweisung von Personen, welche der Versicherungspflicht nicht nachkommen, zu einem Versicherer;
-c) ... 23)
-d) die Mitwirkung bei der Überprüfung unvollständiger Anträge auf Prämienverbilligung; 22)
-e) die Mitwirkung bei der Information der Bezugsberechtigten und der Bevölkerung.
-f) die Prüfung der Verlustscheine für nicht bezahlte Prämien bei Zahlungen im Sinne von § 19bis dieser Verordnung. 13)
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+
+die Prüfung des Versicherungsobligatoriums;
+die Zuweisung von Personen, welche der Versicherungspflicht nicht nachkommen, zu einem Versicherer;
+... 23)
+die Mitwirkung bei der Überprüfung unvollständiger Anträge auf Prämienverbilligung; 22)
+die Mitwirkung bei der Information der Bezugsberechtigten und der Bevölkerung.
+die Prüfung der Verlustscheine für nicht bezahlte Prämien bei Zahlungen im Sinne von § 19bis dieser Verordnung. 13)
+die Entgegennahme von Meldungen über den Leistungsaufschub im Sinne von Art. 64a Abs. 2 des Bundesgesetzes über die
+Krankenversicherung vom 18. März 1994 (KVG). 25)
 2 Die Gemeinde meldet der AHV-Ausgleichskasse die Stellen, denen die Aufgaben gemäss Abs. 1 übertragen werden.
 § 4
 Ausstand von Leistungserbringern
@@ -219,10 +229,10 @@ Verfahren gemäss § 19 vor. Die Ansprüche werden gegenseitig verrechnet. ... 8
 
 § 19bis 9)
 Nicht bezahlte Prämien
-1 Übernimmt die Gemeinde bei zahlungsunfähigen Personen die Nachzahlung offener Forderungen der Krankenversicherer, um ein Ruhen der
+1 Übernimmt die Gemeinde bei zahlungsunfähigen Personen die Nachzahlung offener Forderungen, um ein Ruhen der Leistungspflicht des
 
-Leistungspflicht des Versicherers im Sinne von Art. 90 der Verordnung des Bundes über die Krankenversicherung vom 27. Januar 1995 (KVV)
-zu vermeiden, so werden ihr die effektiv angefallenen Kosten, soweit sie die Richtprämien des Auszahlungsjahres nicht übersteigen, erstattet. 21)
+Versicherers im Sinne von Art. 64a Abs. 2 KVG zu vermeiden, so werden ihr die effektiv angefallenen Kosten, soweit sie die Richtprämien des
+Auszahlungsjahres nicht übersteigen, erstattet, wenn ein Verlustschein vorliegt. 26)
 2 Wurden für die gleiche Person für die gleiche Zeit bereits Prämienverbilligungsbeiträge ausbezahlt, so werden diese durch die AHV-
 
 Ausgleichskasse zurückgefordert.
@@ -230,6 +240,8 @@ Ausgleichskasse zurückgefordert.
 
 Geltendmachung des Anspruchs sowie die zweckmässige Verwendung der Beiträge sicherzustellen. Sie kann dazu eine Drittauszahlung gemäss
 § 18 des Dekrets ohne schriftliche Zustimmung der anspruchsberechtigten Person beantragen.
+4 Die Gemeinden haben der AHV-Ausgleichskasse Personen mit Leistungsaufschub im Sinne von Art. 64a KVG quartalsweise zu melden. 25)
+
 § 20
 Ergänzungsleistungen
 1 An Personen, die Ergänzungsleistungen beziehen, werden keine Antragsformulare verschickt. Die AHV-Ausgleichskasse orientiert die
@@ -287,8 +299,8 @@ Asylsuchende, vorläufig Aufgenommene
 
 Das kantonale Sozialamt unterstützt die AHV-Ausgleichskasse mit den nötigen Angaben betreffend die asylsuchenden und vorläufig
 aufgenommenen Personen, deren Krankenversicherung durch den Bund gewährleistet wird (§ 9 Abs. 4 des Dekretes).
-§ 24
 
+§ 24
 Anhang
 
 Der massgebliche Anteil der anrechenbaren Prämien am anrechenbaren Einkommen gemäss § 10 des Dekrets, die Richtprämien gemäss § 11 des
@@ -428,11 +440,13 @@ Januar 1997 (Amtsblatt 1997, S. 137).
 Januar 2003 (Amtsblatt 2002, S. 2067).
 20) Eingefügt durch RRB vom 20. Dezember 2002, in Kraft getreten am 1. Januar
 2003 (Amtsblatt 2002, S. 2067).
-21) Fassung gemäss RRB vom 6. Januar 2004, in Kraft getreten am 1. Januar
-2004 (Amtsblatt 2004, S. 25).
 22) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2005, S. 117).
 23) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2005, S. 117).
 24) Fassung gemäss RRB vom 15. November 2005, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1566).
+25) Eingefügt durch RRB vom 3. Oktober 2006, in Kraft getreten am 1. Oktober
+2006 (Amtsblatt 2006, S. 1359).
+26) Fassung gemäss RRB vom 3. Oktober 2006, in Kraft getreten am 1. Oktober
+2006 (Amtsblatt 2006, S. 1359).
