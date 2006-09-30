@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060801-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 15 août 2006)
+du 20 septembre 1999 (Etat le 17 octobre 2006)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -171,7 +171,8 @@ le ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF 
 du 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
 (RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257),
 du 19 avril 2006 (RO 2006 1431), du 31 mai 2006 (RO 2006 2405), du 14 juin 2006
-(RO 2006 2407), du 30 juin 2006 (RO 2006 2859) et du 31 juillet 2006 (RO 2006 3245).
+(RO 2006 2407), du 30 juin 2006 (RO 2006 2859), du 31 juillet 2006 (RO 2006 3245),
+du 12 sept. 2006 (RO 2006 3923) et du 28 sept. 2006 (RO 2006 4129).
 RS 632.10 annexe
 
 631.146.31
@@ -324,7 +325,7 @@ de spiritueux
 pour la fabrication
 de spiritueux
 
-2.—
+1.—
 
 pour la fabrication
 de spiritueux
@@ -370,7 +371,7 @@ Oranges amères, non enveloppées, en
 Cerises
 20 10
 20 11
-0809
+0809.
 Prunes
 40 12
 40 13
@@ -424,7 +425,7 @@ brut
 
 2.—
 3.—
-2.—
+1.—
 
 3.—
 
@@ -793,6 +794,9 @@ corn flakes
 10.—
 
 pour usages techniques
+
+1.—
+
 pour l’alimentation
 humaine
 
@@ -807,7 +811,7 @@ humaine
 
 10.—
 4.50
-1.—
+
 110.—
 
 7
@@ -908,7 +912,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-18.—
+16.20
 
 10.—
 10.—
@@ -1319,7 +1323,7 @@ Huile de palme et ses fractions,
 90 19
 90 98
 90 99
-1511
+1511.
 Fractions de l’huile de palme, même
 90 18 raffinées, non chimiquement
 90 19 modifiées, ayant un point de fusion situé
@@ -1507,8 +1511,8 @@ plusieurs des étapes
 suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 Fractions des huiles de palmiste ou de
-pour raffinage subsébabassu, même raffinées, non chimique- quent puis fabrication de
-ment modifiées, ayant un point de fusion graisses et huiles
+pour raffinage subsébabassu, même raffinées, non chimique- quent puis fabrication
+ment modifiées, ayant un point de fusion de graisses et huiles
 situé au-dessus de celui des huiles de
 alimentaires
 palmiste ou de babassu
@@ -1789,13 +1793,13 @@ leurs esters et d’acide
 gluconique
 pour le raffinage
 
-31.58
+21.58
 
-44.88
+36.08
 
 pour usages techniques
 
-7.—
+5.63
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -1817,7 +1821,7 @@ pour la mise en œuvre
 10 10 excédant 50 kg
 industrielle
 
-1.––
+––.80
 
 8
 
@@ -1974,7 +1978,6 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
-
 2102.
 
 2103.
@@ -2253,7 +2256,6 @@ Thermo-Mecanical Pulp)
 4810.
 Carton en cellulose, en rouleaux, d’un
 13 10 poids au m2 excédant 150 g
-
 4810.
 
 4810.
@@ -2629,11 +2631,12 @@ Etoffes pour cardes, avec intercalation
 matières similaires
 6210.
 Vêtements en nontissés de
-10 00 polypropylène, à usage unique
-6307
-Autres articles confectionnés
-90 99 en nontissés de polypropylène,
+10 00 polypropylène ou de polyéthylène,
 à usage unique
+6307.
+Autres articles confectionnés
+90 99 en nontissés de polypropylène ou de
+polyéthylène, à usage unique
 6309.
 Articles de friperie en matières textiles,
 00 00 portant des traces appréciables d’usage
@@ -2667,6 +2670,9 @@ garnitures de cardes
 
 pour utilisation dans les
 hôpitaux et cliniques
+
+40.––
+
 pour utilisation dans les
 hôpitaux et cliniques
 
@@ -2685,8 +2691,6 @@ roulettes
 
 5. —
 
-40.––
-
 23
 
 631.146.31
@@ -2697,7 +2701,7 @@ Bases de la perception des droits
 
 Désignation de la marchandise
 
-7019
+7019.
 
 Sacs-filtres en nontissé de polyester avec
 90 90 couches intermédiaires en fibres de verre
