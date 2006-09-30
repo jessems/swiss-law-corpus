@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Verordnung der EBK vom 24. Januar 2001 über die Anlagefonds (AFV-EBK)"
 short: "AFV-EBK"
 lang: "de"
-version: "2005-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20051231/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20051231-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der EBK
 951.311.1
 
 (AFV-EBK)
-vom 24. Januar 2001 (Stand am 29. November 2005)
+vom 24. Januar 2001 (Stand am 26. September 2006)
 
 Die Eidgenössische Bankenkommission (EBK),
 gestützt auf die Artikel 43 Absatz 2 und 53 Absatz 4 des Bundesgesetzes
@@ -395,12 +395,9 @@ b.
 für Verpflichtungen über ein Jahr ein langfristiges Rating von mindestens
 «A-», «A3» oder gleichwertig.
 
-2 Verfügt eine Gegenpartei oder ein Garant über Ratings mehrerer von der EBK an-
-
-erkannter Rating-Agenturen, so ist das tiefste Rating massgebend.
-3 Sinkt das Rating einer Gegenpartei oder eines Garanten unter das geforderte Min-
-
-destrating, so sind die noch offenen Positionen unter Wahrung der Interessen der
+2 Verfügt eine Gegenpartei oder ein Garant über Ratings mehrerer von der EBK
+anerkannter Rating-Agenturen, so ist das tiefste Rating massgebend.
+3 Sinkt das Rating einer Gegenpartei oder eines Garanten unter das geforderte Mindestrating, so sind die noch offenen Positionen unter Wahrung der Interessen der
 Anleger innerhalb einer angemessenen Frist glattzustellen.
 4 Die Anforderungen nach Absatz 1 gelten nicht für die Depotbank des Anlagefonds.
 
@@ -551,7 +548,8 @@ flüssige Mittel im Sinn von Artikel 32 der AFV;
 
 b.
 
-Forderungswertpapiere und –rechte, deren Restlaufzeit höchstens zwölf Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen gemäss Artikel 7 Absatz 1 erfüllt;
+Forderungswertpapiere und –rechte, deren Restlaufzeit höchstens zwölf Monate beträgt und deren Emittent oder Garant die Bonitätsanforderungen
+gemäss Artikel 7 Absatz 1 erfüllt;
 
 c.
 
@@ -598,7 +596,8 @@ pieren und –rechten, Aktienindizes und Aktienbaskets sind gedeckt, wenn der Ve
 a.
 
 bei gekauften Call-Optionen dem Produkt aus der Anzahl Kontrakte, dem
-Multiplikator, dem Ausübungspreis und dem Delta. Wird das Delta nicht berechnet, so ist ein Delta von eins einzusetzen;
+Multiplikator, dem Ausübungspreis und dem Delta. Wird das Delta nicht
+berechnet, so ist ein Delta von eins einzusetzen;
 
 b.
 
@@ -644,15 +643,12 @@ Währung muss gemäss Artikel 9 Absatz 2 gedeckt sein.27
 2 In der Währung der engagementerhöhenden Seite müssen gemäss Fondsreglement
 
 Anlagen oder das Halten flüssiger Mittel nach Artikel 32 der AFV zulässig sein.
-3 Transaktionen über eine Drittwährung sind nur zulässig, wenn:
 
-a.
 24
 25
 26
 27
 
-ausschliesslich symmetrische Derivate eingesetzt werden;
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -667,6 +663,12 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 951.311.1
 
 Kredit
+
+3 Transaktionen über eine Drittwährung sind nur zulässig, wenn:
+
+a.
+
+ausschliesslich symmetrische Derivate eingesetzt werden;
 
 b.
 
@@ -694,9 +696,9 @@ Art. 13
 
 Kombinationen
 
-1 Die Fondsleitung darf eine Kombination einsetzen, wenn deren Einzelteile die Be-
+1 Die Fondsleitung darf eine Kombination einsetzen, wenn deren Einzelteile die
 
-stimmungen dieser Verordnung erfüllen.
+Bestimmungen dieser Verordnung erfüllen.
 2 Liegt das Delta einer Kombination über das gesamte Preis-Spektrum der Basis-
 
 werte immer zwischen minus eins und null, so kann von Absatz 1 wie folgt abgewichen werden:
@@ -724,21 +726,21 @@ werden.
 
 3 Liegt das Delta einer Kombination über das gesamte Preis-Spektrum der Basiswerte immer zwischen null und eins, so kann von Absatz 1 wie folgt abgewichen
 werden:
-
-a.
-
 28
 
 10
 
-Engagementreduzierende Derivatpositionen einer Kombination müssen nicht
-durch Basiswerte gedeckt sein.
 Eingefügt durch Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 
 Anlagefonds - V der EBK
 
 951.311.1
+
+a.
+
+Engagementreduzierende Derivatpositionen einer Kombination müssen nicht
+durch Basiswerte gedeckt sein.
 
 b.
 
@@ -764,7 +766,8 @@ Exotische Derivate
 
 a.
 
-das minimale und maximale Delta über das gesamte Preis-Spektrum der Basiswerte berechnen kann; und
+das minimale und maximale Delta über das gesamte Preis-Spektrum der
+Basiswerte berechnen kann; und
 
 b.
 
@@ -799,18 +802,17 @@ Art. 15
 
 Warrants, Options- und Wandelanleihen, strukturierte Produkte
 
-1 Warrants sind als Derivat gemäss den Bestimmungen dieser Verordnung zu be-
+1 Warrants
 
-handeln.
+sind als Derivat gemäss den Bestimmungen dieser Verordnung zu
+
+behandeln.
 2 Bei einer Optionsanleihe ist die zugehörige Option (Warrant) als Derivat gemäss
 
 den Bestimmungen dieser Verordnung zu behandeln.
 3 Wird bei einer Wandelanleihe anlässlich der Wandlung eine Nachschusszahlung
 
 fällig, so muss diese durch geldnahe Mittel gedeckt sein.29
-4 Strukturierte Produkte sind als Kombination oder exotisches Derivat gemäss den
-
-Bestimmungen dieser Verordnung zu behandeln.
 
 29
 
@@ -820,9 +822,13 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 11
 
 951.311.1
-Art. 16
 
 Kredit
+
+4 Strukturierte Produkte sind als Kombination oder exotisches Derivat gemäss den
+
+Bestimmungen dieser Verordnung zu behandeln.
+Art. 16
 
 Allgemeine Anrechnungsvorschriften
 
@@ -833,10 +839,7 @@ a.
 
 die Anlagen im Sinn von Artikel 31 der AFV;
 
-b.30
-
-die flüssigen Mittel im Sinn von Artikel 32 der AFV;
-
+b.30 die flüssigen Mittel im Sinn von Artikel 32 der AFV;
 c.
 
 die Derivate;
@@ -849,9 +852,11 @@ des Fondsvermögens überschritten, so ist Artikel 29 Absatz 2 der AFV anwendbar
 
 des Fondsvermögens unterschritten, so ist Artikel 29 Absatz 2 der AFV sinngemäss
 anwendbar.
-4 Wird eine Anlagebeschränkung durch die Veränderung des Deltas über- oder un-
+4 Wird
 
-terschritten, so ist innerhalb eines Bankwerktags der ordnungsgemässe Zustand wieder herzustellen.
+eine Anlagebeschränkung durch die Veränderung des Deltas über- oder
+unterschritten, so ist innerhalb eines Bankwerktags der ordnungsgemässe Zustand
+wieder herzustellen.
 Art. 17
 
 Anrechnung von Derivaten
@@ -880,16 +885,6 @@ d.
 
 verkaufte Call-Optionen sind nicht einzubeziehen;
 
-e.
-
-gekaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte, dem
-Kontraktwert und dem Delta (negativ). Wird das Delta nicht berechnet, so
-sind sie nicht einzubeziehen;
-
-f.
-
-verkaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte und dem
-Kontraktwert.
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -902,6 +897,17 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 Anlagefonds - V der EBK
 
 951.311.1
+
+e.
+
+gekaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte, dem
+Kontraktwert und dem Delta (negativ). Wird das Delta nicht berechnet, so
+sind sie nicht einzubeziehen;
+
+f.
+
+verkaufte Put-Optionen mit dem Produkt aus der Anzahl Kontrakte und dem
+Kontraktwert.
 
 2 Derivate sind bei der Einhaltung der reglementarischen Minimallimiten wie folgt
 
@@ -949,17 +955,6 @@ eine Vereinbarung (Nettingvertrag) besteht, welche die Voraussetzungen von Artik
 12f der Bankenverordnung vom 17. Mai 197236 erfüllt.
 3 ...37
 
-Art. 19
-
-Glattstellung
-
-1 Sind bei einer engagementerhöhenden und einer engagementreduzierenden Deri-
-
-vatposition die Menge und die Kontraktspezifikationen identisch, besteht für diese
-Derivatpositionen keine Deckungspflicht nach den Artikeln 9 und 11 und sie müssen
-nicht in die gesetzlichen und reglementarischen Anlagebeschränkungen einbezogen
-werden.
-2 Für die Gegenparteien dieser Derivate bleiben die Artikel 16 - 18 anwendbar.
 34
 35
 36
@@ -976,9 +971,21 @@ Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
 13
 
 951.311.1
-Art. 2038
+Art. 19
 
 Kredit
+
+Glattstellung
+
+1 Sind bei einer engagementerhöhenden und einer engagementreduzierenden Deri-
+
+vatposition die Menge und die Kontraktspezifikationen identisch, besteht für diese
+Derivatpositionen keine Deckungspflicht nach den Artikeln 9 und 11 und sie müssen
+nicht in die gesetzlichen und reglementarischen Anlagebeschränkungen einbezogen
+werden.
+2 Für die Gegenparteien dieser Derivate bleiben die Artikel 16 - 18 anwendbar.
+
+Art. 2038
 
 Bewertung
 
@@ -1007,16 +1014,12 @@ Art. 22
 
 Grundsätze
 
-1 Die Fondsleitung kann Effekten im eigenen Namen und auf eigene Rechnung ei-
+1 Die Fondsleitung kann Effekten im eigenen Namen und auf eigene Rechnung
 
-nem Borger ausleihen («Principal») oder einen Vermittler damit beauftragen, die Effekten entweder treuhänderisch in indirekter Stellvertretung («Agent») oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses Abschnitts
-einem Borger zur Verfügung zu stellen.
-2 Die Fondsleitung schliesst mit jedem Borger bzw. mit jedem Vermittler einen stan-
-
-dardisierten Rahmenvertrag über die Effektenleihe ab.
-3 Die Fondsleitung regelt die Effektenleihe in einer internen Richtlinie. Diese ist
-
-mindestens einmal jährlich zu aktualisieren.
+einem Borger ausleihen («Principal») oder einen Vermittler damit beauftragen, die
+Effekten entweder treuhänderisch in indirekter Stellvertretung («Agent») oder in
+direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses
+Abschnitts einem Borger zur Verfügung zu stellen.
 
 38
 39
@@ -1030,9 +1033,15 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 
 Anlagefonds - V der EBK
 
-Art. 23
-
 951.311.1
+
+2 Die Fondsleitung schliesst mit jedem Borger bzw. mit jedem Vermittler einen stan-
+
+dardisierten Rahmenvertrag über die Effektenleihe ab.
+3 Die Fondsleitung regelt die Effektenleihe in einer internen Richtlinie. Diese ist
+
+mindestens einmal jährlich zu aktualisieren.
+Art. 23
 
 Zulässige Borger und Vermittler
 
@@ -1051,9 +1060,9 @@ Art. 24
 
 Ausleihfähige Effekten
 
-1 Die Fondsleitung darf sämtliche Arten von Effekten im Sinn von Artikel 32 Absatz
+1 Die Fondsleitung darf sämtliche Arten von Effekten im Sinn von Artikel 32 Ab-
 
-1 des Gesetzes ausleihen.
+satz 1 des Gesetzes ausleihen.
 2 Sie
 
 darf Effekten, welche als Basiswerte im Zusammenhang mit derivativen
@@ -1078,9 +1087,6 @@ Bestand einer Art (Valorennummer) nicht mehr als 50 Prozent ausleihen. Die effek
 
 dass diese noch am gleichen oder am nächsten Bankwerktag wieder rechtlich über
 die ausgeliehenen Effekten verfügen kann, so darf der gesamte ausleihfähige
-Bestand einer Art (Valorennummer) ausgeliehen werden. Die effektive Dauer der
-Effektenleihe ist in diesem Fall unbeschränkt.
-
 40
 41
 
@@ -1092,9 +1098,12 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 15
 
 951.311.1
-Art. 27
 
 Kredit
+
+Bestand einer Art (Valorennummer) ausgeliehen werden. Die effektive Dauer der
+Effektenleihe ist in diesem Fall unbeschränkt.
+Art. 27
 
 Mindestinhalt des standardisierten Rahmenvertrags
 
@@ -1162,6 +1171,13 @@ fest oder variabel verzinsliche Effekten, welche ein langfristiges aktuelles
 Rating einer von der EBK anerkannten Rating-Agentur von mindestens
 «A-», «A3» oder gleichwertig aufweisen;
 
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
+
+Anlagefonds - V der EBK
+
+951.311.1
+
 d.
 
 unwiderrufliche Akkreditive (Letters of Credit) von Drittbanken, welche ein
@@ -1171,15 +1187,9 @@ e.
 
 Aktien, die an einer Börse oder an einem anderen geregelten, dem Publikum
 offen stehenden Markt der Schweiz, eines Mitgliedstaates der Europäischen
-Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
-(AS 2005 1449).
-
-Anlagefonds - V der EBK
-
-951.311.1
-
 Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Vereinigten Staaten von Amerika (USA) gehandelt
 werden und die von Gesellschaften begeben wurden, die in einem repräsentativen Index für hochkapitalisierte Werte vertreten sind.
+
 2 Verfügen ein Emittent bzw. die zur Sicherheit übertragenen Effekten, ein Garant
 
 oder eine Drittbank über Ratings mehrerer von der EBK anerkannter RatingAgenturen, so ist das tiefste Rating massgebend.43
@@ -1221,11 +1231,6 @@ b.
 Sie rechnet mindestens monatlich über die anfallenden Kommissionserträge
 ab.
 
-c.
-
-Sie sorgt für eine sichere und vertragskonforme Abwicklung der Effektenleihe und überwacht namentlich die Einhaltung der Anforderungen an die
-Sicherheiten.
-
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -1236,8 +1241,12 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 17
 
 951.311.1
+c.
 
 Kredit
+
+Sie sorgt für eine sichere und vertragskonforme Abwicklung der Effektenleihe und überwacht namentlich die Einhaltung der Anforderungen an die
+Sicherheiten.
 
 d.46 Sie besorgt auch während der Dauer der Leihgeschäfte die ihr gemäss
 Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den ausgeliehenen Effekten, soweit diese
@@ -1289,9 +1298,6 @@ Grundsätze
 
 Fondsleitung kann Pensionsgeschäfte im eigenen Namen und auf eigene
 Rechnung mit einer Gegenpartei abschliessen («Principal») oder einen Vermittler
-damit beauftragen, entweder treuhänderisch in indirekter Stellvertretung («Agent»)
-oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses
-Abschnitts Pensionsgeschäfte mit einer Gegenpartei zu tätigen.
 
 46
 47
@@ -1307,6 +1313,9 @@ Anlagefonds - V der EBK
 
 951.311.1
 
+damit beauftragen, entweder treuhänderisch in indirekter Stellvertretung («Agent»)
+oder in direkter Stellvertretung («Finder») unter Beachtung der Vorschriften dieses
+Abschnitts Pensionsgeschäfte mit einer Gegenpartei zu tätigen.
 2 Die Fondsleitung schliesst mit jeder Gegenpartei bzw. mit jedem Vermittler einen
 
 standardisierten Rahmenvertrag über das Pensionsgeschäft ab.
@@ -1346,9 +1355,12 @@ Art. 35
 
 Zulässigkeit von Reverse Repos
 
-1 Eine Fondsleitung darf im Rahmen von Reverse Repos nur folgende Effekten er-
+1 Eine Fondsleitung darf im Rahmen von Reverse Repos nur folgende Effekten
 
-werben:
+erwerben:
+
+48
+
 a.
 
 fest oder variabel verzinsliche Effekten von Bund, Kantonen und Gemeinden;
@@ -1359,16 +1371,6 @@ fest oder variabel verzinsliche Effekten, welche ein langfristiges aktuelles
 Rating einer von der EBK anerkannten Rating-Agentur von mindestens
 «A-», «A3» oder gleichwertig aufweisen.
 
-2 Verfügen ein Emittent bzw. die erworbenen Effekten oder ein Garant über Ratings
-
-mehrerer von der EBK anerkannter Rating-Agenturen, so ist das tiefste Rating
-massgebend.49
-
-48
-49
-
-Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
-(AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 
@@ -1378,6 +1380,10 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 
 Kredit
 
+2 Verfügen ein Emittent bzw. die erworbenen Effekten oder ein Garant über Ratings
+
+mehrerer von der EBK anerkannter Rating-Agenturen, so ist das tiefste Rating
+massgebend.49
 3 Sinkt dieses Rating unter das geforderte Mindestrating, so ist das Reverse Repo
 
 unter Wahrung der Interessen der Anleger innerhalb einer angemessenen Frist zu
@@ -1393,7 +1399,8 @@ Art. 36
 Kündigungstermine und -fristen
 
 Das Einzelgeschäft wie auch der standardisierte Rahmenvertrag des Pensionsgeschäfts müssen jederzeit gekündigt werden können. Wird die Einhaltung einer
-Kündigungsfrist vereinbart, so darf deren Dauer höchstens zehn Bankwerktage betragen.
+Kündigungsfrist vereinbart, so darf deren Dauer höchstens zehn Bankwerktage
+betragen.
 Art. 3752
 
 Umfang und Dauer des Repos
@@ -1415,10 +1422,7 @@ Sicherstellung der geld- und titelmässigen Forderungen
 
 ten sind die Forderungen und Verpflichtungen unter Berücksichtigung der Marchzinsen sowie der anfallenden, dem Pensionsgeber zustehenden Erträge täglich zum
 aktuellen Marktkurs zu bewerten und die Differenz täglich auszugleichen (mark-tomarket).
-2 Der Ausgleich hat in Geld oder in Effekten zu erfolgen. Die Effekten müssen be-
-
-züglich Art und Güte denjenigen vergleichbar sein, die im Pensionsgeschäft verwendet werden.
-
+49
 50
 51
 52
@@ -1431,12 +1435,17 @@ Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
 Anlagefonds - V der EBK
 
-Art. 39
-
 951.311.1
+
+2 Der Ausgleich hat in Geld oder in Effekten zu erfolgen. Die Effekten müssen
+
+bezüglich Art und Güte denjenigen vergleichbar sein, die im Pensionsgeschäft verwendet werden.
+Art. 39
 
 Mindestinhalt des standardisierten Rahmenvertrags
 
@@ -1474,6 +1483,9 @@ Art. 40
 Besondere Pflichten der Depotbank
 
 Der Depotbank obliegen im Zusammenhang mit der Abwicklung des Pensionsgeschäfts folgende besondere Pflichten:
+
+53
+
 a.
 
 Sie sorgt für eine sichere und vertragskonforme Abwicklung des Pensionsgeschäfts.
@@ -1482,24 +1494,19 @@ b.
 
 Sie sorgt für den täglichen Ausgleich in Geld oder Effekten der Wertveränderungen der im Pensionsgeschäft verwendeten Effekten (mark-to-market).
 
-c.54 Sie besorgt auch während der Dauer des Pensionsgeschäfts die ihr gemäss
-Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten
-Effekten, soweit diese nicht gemäss Rahmenvertrag abgetreten wurden.
-
-53
-54
-
-Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
-(AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 
 21
 
 951.311.1
-Art. 41
 
 Kredit
+
+c.54 Sie besorgt auch während der Dauer des Pensionsgeschäfts die ihr gemäss
+Depotreglement obliegenden Verwaltungshandlungen und die Geltendmachung sämtlicher Rechte auf den im Pensionsgeschäft verwendeten
+Effekten, soweit diese nicht gemäss Rahmenvertrag abgetreten wurden.
+Art. 41
 
 Kreditaufnahme mittels Repos
 
@@ -1508,7 +1515,8 @@ Kreditaufnahme mittels Repos
 von Artikel 34 Absatz 2 der AFV.
 2 Die geldmässigen Verpflichtungen aus Repos haben zusammen mit den allfälligen
 
-anderen aufgenommenen Krediten den gesetzlichen und reglementarischen Beschränkungen der Kreditaufnahme zu entsprechen.
+anderen aufgenommenen Krediten den gesetzlichen und reglementarischen
+Beschränkungen der Kreditaufnahme zu entsprechen.
 3 Verwendet die Fondsleitung die beim Abschluss eines Repos erhaltenen Mittel für
 
 die Übernahme von Effekten gleicher Art, Güte, Bonität und Laufzeit in Verbindung
@@ -1517,19 +1525,19 @@ Art. 42
 
 Abgrenzung von Reverse Repos zur Kreditgewährung
 
-1 Der Abschluss von Reverse Repos gilt nicht als Kreditgewährung im Sinn von Ar-
+1 Der Abschluss von Reverse Repos gilt nicht als Kreditgewährung im Sinn von
 
-tikel 34 Absatz 1 der AFV.
-2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Re-
+Artikel 34 Absatz 1 der AFV.
+2 Die geldmässigen Forderungen im Zusammenhang mit dem Abschluss von Rever-
 
-verse Repos gelten als flüssige Mittel im Sinn von Artikel 32 der AFV.
+se Repos gelten als flüssige Mittel im Sinn von Artikel 32 der AFV.
 Art. 43
 
 Anrechnung an Anlagebeschränkungen
 
-1 Durch Repos verkaufte Effekten sind bei der Einhaltung der gesetzlichen und re-
+1 Durch Repos verkaufte Effekten sind bei der Einhaltung der gesetzlichen und
 
-glementarischen Anlagebeschränkungen weiterhin zu berücksichtigen.
+reglementarischen Anlagebeschränkungen weiterhin zu berücksichtigen.
 2 Durch Reverse Repos erworbene geldmässige Forderungen sind bei der Einhaltung
 
 der gesetzlichen und reglementarischen Anlagebeschränkungen zu berücksichtigen.
@@ -1542,26 +1550,34 @@ Inventar, Vermögens- und Erfolgsrechnung
 des Fondsvermögens zu belassen und weiterhin in die Vermögensrechnung einzubeziehen.
 2 Geldmässige Verpflichtungen aus Repos sind in der Vermögensrechnung unter
 
-«Verbindlichkeiten aus Pensionsgeschäften» auszuweisen zum Wert, der diesen unter der Annahme einer linearen Wertentwicklung im Berechnungszeitpunkt zukommt.
+«Verbindlichkeiten aus Pensionsgeschäften» auszuweisen zum Wert, der diesen
+unter der Annahme einer linearen Wertentwicklung im Berechnungszeitpunkt
+zukommt.
 3 Bei Repos ist der Repo-Zins in der Erfolgsrechnung unter «Passivzinsen» auszu-
 
 weisen.
 4 Durch Reverse Repos gekaufte Effekten sind weder ins Inventar des Fondsvermö-
 
 gens noch in die Vermögensrechnung einzubeziehen.
-5 Geldmässige Forderungen aus Reverse Repos sind in der Vermögensrechnung un-
-
-ter «Forderungen aus Pensionsgeschäften» auszuweisen zum Wert, der diesen unter
-der Annahme einer linearen Wertentwicklung im Berechnungszeitpunkt zukommt.
-6 Bei Reverse Repos ist der Repo-Zins in der Erfolgsrechnung unter «Erträge der
-
-Reverse Repos» auszuweisen.
+54
 
 22
+
+Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
+(AS 2005 1449).
 
 Anlagefonds - V der EBK
 
 951.311.1
+
+5 Geldmässige Forderungen aus Reverse Repos sind in der Vermögensrechnung
+
+unter «Forderungen aus Pensionsgeschäften» auszuweisen zum Wert, der diesen
+unter der Annahme einer linearen Wertentwicklung im Berechnungszeitpunkt
+zukommt.
+6 Bei Reverse Repos ist der Repo-Zins in der Erfolgsrechnung unter «Erträge der
+
+Reverse Repos» auszuweisen.
 
 2. Kapitel: Übrige Fonds
 Art. 45
@@ -1599,12 +1615,6 @@ tenleihe und Pensionsgeschäfte gebundene Basiswerte erkennbar sind.
 6 Aktiven und Passiven bzw. Aufwand- und Ertragspositionen dürfen vorbehältlich
 
 besonderer Bestimmungen nicht miteinander verrechnet werden.
-Art. 47
-
-Mindestgliederung der Kontenpläne
-
-Die Fondsleitung ist im Rahmen der Bestimmungen von Artikel 46 in der Gestaltung der Kontenpläne frei. Die Kontenpläne haben jedoch mindestens die Konten
-nach den Artikeln 48 - 50 zu umfassen.
 
 55
 
@@ -1614,9 +1624,15 @@ Fassung gemäss Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez.
 23
 
 951.311.1
-Art. 48
+Art. 47
 
 Kredit
+
+Mindestgliederung der Kontenpläne
+
+Die Fondsleitung ist im Rahmen der Bestimmungen von Artikel 46 in der Gestaltung der Kontenpläne frei. Die Kontenpläne haben jedoch mindestens die Konten
+nach den Artikeln 48–50 zu umfassen.
+Art. 48
 
 Effektenfonds
 
@@ -1680,12 +1696,6 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 5. Aufwand
 5.1
 5.2
-5.3
-5.4
-5.5
-5.6
-5.7
-
 56
 57
 58
@@ -1694,12 +1704,6 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 
 Passivzinsen
 Revisionsaufwand
-Reglementarische Vergütungen an die Fondsleitung
-Reglementarische Vergütungen an die Depotbank
-Sonstige Aufwendungen
-Ausrichtung laufender Erträge bei der Rücknahme von Anteilen
-Realisierte Kapitalgewinne und -verluste (Sollsaldo)
-
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -1709,9 +1713,21 @@ Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
 
 Anlagefonds - V der EBK
 
-Art. 49
+5.3
+5.4
+5.5
+5.6
+5.7
 
 951.311.1
+
+Reglementarische Vergütungen an die Fondsleitung
+Reglementarische Vergütungen an die Depotbank
+Sonstige Aufwendungen
+Ausrichtung laufender Erträge bei der Rücknahme von Anteilen
+Realisierte Kapitalgewinne und -verluste (Sollsaldo)
+
+Art. 49
 
 Übrige Fonds
 
@@ -1783,6 +1799,12 @@ Sonstige Erträge
 Einkauf in laufende Erträge bei der Ausgabe von Anteilen
 Realisierte Kapitalgewinne und -verluste (Habensaldo)
 
+25
+
+951.311.1
+
+Kredit
+
 4. Aufwand
 4.1
 4.2
@@ -1790,16 +1812,6 @@ Realisierte Kapitalgewinne und -verluste (Habensaldo)
 4.4
 4.5
 4.6
-
-Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
-Sonstige Passivzinsen
-Unterhalt und Reparaturen
-Sonstiger Liegenschaftsaufwand
-Steuern und Abgaben
-Verwaltungsaufwand
-25
-
-951.311.1
 4.7
 4.8
 4.9
@@ -1809,8 +1821,12 @@ Verwaltungsaufwand
 4.13
 4.14
 
-Kredit
-
+Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
+Sonstige Passivzinsen
+Unterhalt und Reparaturen
+Sonstiger Liegenschaftsaufwand
+Steuern und Abgaben
+Verwaltungsaufwand
 Schätzungs- und Revisionsaufwand
 Abschreibungen auf Grundstücken
 Rückstellungen für künftige Reparaturen
@@ -1840,9 +1856,10 @@ die Anlagen zum Gestehungspreis (inkl. Nebenkosten) einzusetzen sind.
 
 Preis, als es dem Buchwert der Gesellschaftsaktiven entspricht, so brauchen diese in
 der Buchhaltung der Gesellschaft nicht aufgewertet zu werden.
-3 Aufwertungen der Anlagen zu Gunsten und Abschreibungen zu Lasten der Er-
+3 Aufwertungen
 
-folgsrechnung sind nicht zulässig. Ausgenommen sind:
+der Anlagen zu Gunsten und Abschreibungen zu Lasten der
+Erfolgsrechnung sind nicht zulässig. Ausgenommen sind:
 a.
 
 die Aufwertung von Gratisaktien bis höchstens zum Verkehrswert am Ende
@@ -1868,6 +1885,8 @@ tionen) fortlaufend in einem Journal auf. Dabei erfasst sie folgende Angaben:
 
 26
 
+Anlagefonds - V der EBK
+
 a.
 
 das Datum der Ausgabe bzw. der Rücknahme;
@@ -1875,6 +1894,8 @@ das Datum der Ausgabe bzw. der Rücknahme;
 b.
 
 die Anzahl der ausgegebenen bzw. der zurückgenommen Anteile;
+
+951.311.1
 
 c.
 
@@ -1892,8 +1913,6 @@ f.
 
 der Inventarwert des Anteils;
 
-Anlagefonds - V der EBK
-
 g.
 
 die Nettoauszahlung an den Anleger; und
@@ -1901,8 +1920,6 @@ die Nettoauszahlung an den Anleger; und
 h.
 
 der dem Anlagefonds belastete Betrag.
-
-951.311.1
 
 2 Lauten die Anteile auf den Namen, so ist zusätzlich die Identität des Anlegers im
 
@@ -1945,6 +1962,13 @@ Art. 56
 Effektenfonds
 
 Die Vermögens- und Erfolgsrechnung für Effektenfonds weist folgende Mindestgliederung auf:
+
+27
+
+951.311.1
+
+Kredit
+
 1. Vermögensrechnung
 1.1
 1.1.1
@@ -1958,21 +1982,8 @@ Zeitguthaben
 Geldmarktinstrumente
 Forderungen aus Pensionsgeschäften
 
-27
-
-951.311.1
-
 1.459
 1.4.1
-1.4.2
-1.4.3
-1.560
-1.661
-1.7
-1.8
-1.9
-
-Kredit
 
 Effekten (inkl. ausgeliehene und pensionierte Effekten), aufgeteilt in:
 Obligationen, Wandelobligationen, Optionsanleihen und sonstige
@@ -1984,8 +1995,16 @@ Andere Anlagen
 Derivative Finanzinstrumente
 Sonstige Vermögenswerte
 Gesamtfondsvermögen
-abzüglich:
 
+1.4.2
+1.4.3
+1.560
+1.661
+1.7
+1.8
+1.9
+
+abzüglich:
 1.10
 1.11
 1.12
@@ -2005,7 +2024,12 @@ Inventarwert pro Anteil
 2.4
 2.5
 2.6
-2.7
+
+59
+60
+61
+
+28
 
 Angaben über das Volumen der am Bilanzstichtag offenen Kontrakte in
 derivativen Finanzinstrumenten, aufgeteilt nach Geschäftsarten
@@ -2018,21 +2042,7 @@ Angaben über die Belastung des Fondsvermögens am Bilanzstichtag inkl.
 Margendepots für Kontrakte in derivativen Finanzinstrumenten (Art. 35
 AFV)
 Angaben über Art und Umfang der am Bilanzstichtag ausgeliehenen Effekten und die Höhe der durch die Effektenleihe im Rechnungsjahr vereinnahmten Kommissionen
-Angaben über Art und Umfang der am Bilanzstichtag in Pension gegebenen Effekten
 
-3. Erfolgsrechnung
-3.1
-3.2
-3.3
-59
-60
-61
-
-28
-
-Erträge der Bankguthaben
-Erträge der Geldmarktinstrumente
-Erträge der Reverse Repos
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -2042,7 +2052,18 @@ Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
 
 Anlagefonds - V der EBK
 
+2.7
+
 951.311.1
+
+Angaben über Art und Umfang der am Bilanzstichtag in Pension gegebenen Effekten
+
+3. Erfolgsrechnung
+3.1
+3.2
+3.3
+3.462
+3.4.1
 
 3.4.3
 3.563
@@ -2051,6 +2072,9 @@ Anlagefonds - V der EBK
 3.8
 3.9
 
+Erträge der Bankguthaben
+Erträge der Geldmarktinstrumente
+Erträge der Reverse Repos
 Erträge der Effekten, aufgeteilt in:
 Obligationen, Wandelobligationen, Optionsanleihen und sonstige
 Forderungswertpapiere und -rechte
@@ -2088,8 +2112,6 @@ Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und -verluste
 Gesamterfolg
 
-3.462
-3.4.1
 3.4.2
 
 Art. 57
@@ -2099,22 +2121,11 @@ Art. 57
 Die Mindestgliederungsvorschriften der Vermögens- und Erfolgsrechnung (inkl.
 Ausserbilanzgeschäfte) für Effektenfonds (Artikel 56) gelten für Übrige Fonds analog. Sie beziehen zusätzlich in ihre Vermögens- und Erfolgsrechnung die für Übrige
 Fonds zulässigen Anlagen (Art. 43 AFV) ein.
-Art. 58
 
-Immobilienfonds
-
-Die Vermögens- und Erfolgsrechnung für Immobilienfonds weist folgende Mindestgliederung auf:
-1. Vermögensrechnung
-1.1
-1.2
-1.3
 62
 63
 64
 
-Kasse, Post- und Bankguthaben auf Sicht (einschliesslich Treuhandanlagen bei Drittbanken)
-Bankguthaben auf Zeit (einschliesslich Treuhandanlagen bei Drittbanken)
-Kurzfristige festverzinsliche Effekten
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
 (AS 2005 1449).
 Fassung gemäss Ziff. I der V der EBK vom 24. Nov. 2004, in Kraft seit 1. April 2005
@@ -2125,6 +2136,17 @@ Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
 29
 
 951.311.1
+Art. 58
+
+Kredit
+
+Immobilienfonds
+
+Die Vermögens- und Erfolgsrechnung für Immobilienfonds weist folgende Mindestgliederung auf:
+1. Vermögensrechnung
+1.1
+1.2
+1.3
 1.4
 1.4.1
 1.4.2
@@ -2132,6 +2154,9 @@ Aufgehoben durch Ziff. I der V der EBK vom 24. Nov. 2004, mit Wirkung seit
 1.5
 1.6
 
+Kasse, Post- und Bankguthaben auf Sicht (einschliesslich Treuhandanlagen bei Drittbanken)
+Bankguthaben auf Zeit (einschliesslich Treuhandanlagen bei Drittbanken)
+Kurzfristige festverzinsliche Effekten
 Grundstücke, aufgeteilt in:
 Bauland (inkl. Abbruchobjekte)
 Angefangene Bauten (inkl. Land)
@@ -2159,8 +2184,6 @@ Geschätzte Liquidationssteuern
 Nettofondsvermögen
 Anzahl Anteile im Umlauf
 Inventarwert pro Anteil
-
-Kredit
 
 2. Weitere Informationen
 2.1
@@ -2195,15 +2218,6 @@ Total Erträge
 3.11.1
 3.11.2
 3.12
-3.13
-3.14
-3.15
-3.16
-3.17
-3.18
-3.19
-3.20
-3.21
 
 abzüglich:
 Hypothekarzinsen (inkl. Zinsen hypothekarisch gesicherter Darlehen)
@@ -2213,6 +2227,26 @@ Liegenschaftenverwaltung, aufgeteilt in:
 Liegenschaftsaufwand
 Verwaltungsaufwand
 Schätzungs- und Revisionsaufwand
+
+30
+
+Anlagefonds - V der EBK
+
+3.13
+3.14
+3.15
+3.16
+3.17
+3.18
+3.19
+3.20
+3.21
+3.22
+3.23
+3.24
+
+951.311.1
+
 Abschreibungen auf Grundstücken
 Rückstellungen für künftige Reparaturen
 Reglementarische Vergütungen an die Fondsleitung
@@ -2222,17 +2256,6 @@ Ausrichtung laufender Erträge bei der Rücknahme von Anteilen
 Anteile der Minderheitsaktionäre an Immobiliengesellschaften
 Nettoertrag
 Realisierte Kapitalgewinne und –verluste
-
-30
-
-Anlagefonds - V der EBK
-
-3.22
-3.23
-3.24
-
-951.311.1
-
 Realisierter Erfolg
 Nicht realisierte Kapitalgewinne und –verluste
 Gesamterfolg
@@ -2275,7 +2298,22 @@ die Umschlagshäufigkeit des Portfolios (PTR67).
 
 von Effektenfonds mit mehreren Anteilsklassen für jede Anteilsklasse einzeln offen
 zu legen.
+
+65
+66
+67
+
+Eingefügt durch Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez. 2005
+(AS 2005 5217).
+für Total Expense Ratio.
+für Portfolio Turnover Rate.
+
+31
+
+951.311.1
 Art. 59b
+
+Kredit
 
 Effektenfonds mit mehreren Segmenten bzw. mehreren
 Anteilsklassen
@@ -2288,22 +2326,7 @@ jedes Segment einzeln offen zu legen.
 
 oder Segmente von Effektenfonds mit mehreren Anteilsklassen
 veröffentlichen im gleichen vereinfachten Prospekt die Angaben sämtlicher Anteilsklassen.
-
-65
-66
-67
-
-Eingefügt durch Ziff. I der V der EBK vom 27. Sept. 2005, in Kraft seit 31. Dez. 2005
-(AS 2005 5217).
-für Total Expense Ratio
-für Portfolio Turnover Rate
-
-31
-
-951.311.1
 Art. 59c
-
-Kredit
 
 Änderungen
 
@@ -2352,6 +2375,10 @@ b.
 der Gegenwert der neu ausgegebenen Anteile dem Anlagefonds zugeflossen
 ist;
 
+Anlagefonds - V der EBK
+
+951.311.1
+
 c.
 
 die Bewertung des Fondsvermögens, die Berechnung des Inventarwerts und
@@ -2374,20 +2401,18 @@ g.
 
 die unbelehnten Schuldbriefe unbelastet von der Depotbank aufbewahrt werden.
 
-Anlagefonds - V der EBK
+3 Ergibt
 
-951.311.1
+die Zwischenrevision uneingeschränkte Ordnungsmässigkeit, so ist das
+Ergebnis in den Revisionsbericht über die Fondsleitung und die Anlagefonds zu
+übernehmen. Andernfalls benachrichtigt die Revisionsstelle unverzüglich die Aufsichtsbehörde und reicht ihr innert 30 Tagen einen Bericht über die Zwischenrevision ein.
 
-3 Ergibt die Zwischenrevision uneingeschränkte Ordnungsmässigkeit, so ist das Er-
+4 Die Revisionsstelle kann bei Verstössen oder Missständen von nur geringfügiger
 
-gebnis in den Revisionsbericht über die Fondsleitung und die Anlagefonds zu übernehmen. Andernfalls benachrichtigt die Revisionsstelle unverzüglich die Aufsichtsbehörde und reicht ihr innert 30 Tagen einen Bericht über die Zwischenrevision ein.
-Die Revisionsstelle kann bei Verstössen oder Missständen von nur geringfügiger
-Bedeutung, welche das Fondsvermögen in keiner Weise gefährden, anstelle der sofortigen Benachrichtigung der Aufsichtsbehörde der Fondsleitung eine angemessene
-Frist zur Herstellung des ordnungsgemässen Zustands ansetzen. Wird die Frist nicht
-eingehalten, so benachrichtigt die Revisionsstelle die Aufsichtsbehörde. Die Bereinigung solcher geringfügiger Verstösse oder Missstände ist im Revisionsbericht aufzuführen.
-
-4
-
+Bedeutung, welche das Fondsvermögen in keiner Weise gefährden, anstelle der
+sofortigen Benachrichtigung der Aufsichtsbehörde der Fondsleitung eine angemessene Frist zur Herstellung des ordnungsgemässen Zustands ansetzen. Wird die Frist
+nicht eingehalten, so benachrichtigt die Revisionsstelle die Aufsichtsbehörde. Die
+Bereinigung solcher geringfügiger Verstösse oder Missstände ist im Revisionsbericht aufzuführen.
 Art. 62
 
 Revision bei der Depotbank
@@ -2426,9 +2451,18 @@ e.
 die Zweckmässigkeit der Organisation des Zahlungsverkehrs (Art. 19 Abs. 3
 AFG; Art. 20 AFV);
 
+SR 952.02
+
+33
+
+951.311.1
+
+Kredit
+
 f.
 
-die Zweckmässigkeit der Organisation der Depotbank hinsichtlich der Effektenleihe und des Pensionsgeschäfts und der Erfüllung der diesbezüglich übernommenen Pflichten (Art. 34 AFG; Art. 33 AFV; Art. 21 ff. AFV-EBK);
+die Zweckmässigkeit der Organisation der Depotbank hinsichtlich der Effektenleihe und des Pensionsgeschäfts und der Erfüllung der diesbezüglich
+übernommenen Pflichten (Art. 34 AFG; Art. 33 AFV; Art. 21 ff. AFVEBK);
 
 g.
 
@@ -2441,14 +2475,6 @@ h.
 
 die Ordnungsmässigkeit der Ausgabe und Rücknahme der Fondsanteile
 (Art. 19 Abs. 3 AFG);
-
-SR 952.02
-
-33
-
-951.311.1
-
-Kredit
 
 i.69 die Ordnungsmässigkeit der Anteil- und Anteilscheinkontrolle (Art. 53
 AFV-EBK);
@@ -2477,8 +2503,9 @@ und der Revisionsstelle der Depotbank
 
 trolle, Verletzungen des Gesetzes, der Verordnungen oder des Fondsreglements
 durch die Depotbank, die Fondsleitung oder deren Beauftragte fest oder erhält sie
-Anhaltspunkte dafür, dass die Organe der Fondsleitung, deren Beauftragte oder nahestehende Personen ihre Pflichten, namentlich die Treuepflicht, verletzt haben, so
-benachrichtigt sie unverzüglich die Revisionsstelle der Fondsleitung.
+Anhaltspunkte dafür, dass die Organe der Fondsleitung, deren Beauftragte oder
+nahestehende Personen ihre Pflichten, namentlich die Treuepflicht, verletzt haben,
+so benachrichtigt sie unverzüglich die Revisionsstelle der Fondsleitung.
 2 Die Revisionsstelle der Depotbank stellt der Revisionsstelle der Fondsleitung jähr-
 
 lich einen auf den Abschlusstag der Anlagefonds bezogenen Bericht über die Ergebnisse der vorgenommenen Prüfungen zu; sie hat allfällige Beanstandungen und Vorbehalte in den Revisionsbericht über die Bankenrevision aufzunehmen.
@@ -2507,10 +2534,9 @@ Art. 64
 
 Verfahrensvorschriften
 
-1 Die Revisionsstelle erstattet die Revisionsberichte innert sieben Monaten nach Ab-
+1 Die Revisionsstelle erstattet die Revisionsberichte innert sieben Monaten nach
 
-schluss des Rechnungsjahres. Die Aufsichtsbehörde kann aus besonderen Gründen
-diese Frist verkürzen oder erstrecken.
+Abschluss des Rechnungsjahres. Die Aufsichtsbehörde kann aus besonderen Gründen diese Frist verkürzen oder erstrecken.
 2 Die Revisionsstelle sowie der leitende Revisor unterzeichnen die Revisionsberichte
 rechtsverbindlich.
 3 Die Revisionsstelle stellt die Revisionsberichte direkt dem Präsidenten des Ver-
@@ -2567,11 +2593,11 @@ Grundsätze
 
 zelnen Positionen der Vermögensrechnung, der Bilanz, der Erfolgsrechnung und der
 weiteren Informationen sowie zu den entsprechenden Zusammenhängen.
-2 Sie äussert sich bei Effektenfonds und Übrigen Fonds über die angewandten Be-
+2 Sie
 
-wertungsmethoden, insbesondere in Bezug auf diejenigen Anlagen und derivativen
-Finanzinstrumente, welche nur beschränkt marktgängig sind oder deren Bewertung
-erschwert ist.
+äussert sich bei Effektenfonds und Übrigen Fonds über die angewandten
+Bewertungsmethoden, insbesondere in Bezug auf diejenigen Anlagen und derivativen Finanzinstrumente, welche nur beschränkt marktgängig sind oder deren Bewertung erschwert ist.
+
 3 Sie äussert sich bei Immobilienfonds über die Prüfung und die Konsolidierung der
 
 einzelnen Immobiliengesellschaften, die Angemessenheit der geschätzten Liquidationssteuern sowie eingehend über die Vertretbarkeit der angewandten Schätzungsmethoden, der Kapitalisierungssätze und der Schätzwerte.
@@ -2641,7 +2667,8 @@ Art. 50 und 51 AFV);
 
 g.
 
-die Einhaltung der Anforderungen an die Verkehrswertschätzung von Immobilienwerten, namentlich hinsichtlich:
+die Einhaltung der Anforderungen an die Verkehrswertschätzung von
+Immobilienwerten, namentlich hinsichtlich:
 1. des Erwerbs über bzw. des Verkaufs unter dem Schätzwert (Art. 39
 Abs. 2 AFG),
 2. der Abweichungen der Schätzwerte der Fondsleitung von denjenigen
@@ -2660,8 +2687,8 @@ und 41 AFG; Art. 25 und 26 AFV);
 
 j.
 
-die Rechtmässigkeit der Vergütungen an Fondsleitung und Depotbank (Art.
-14 AFG);
+die Rechtmässigkeit der Vergütungen an Fondsleitung und Depotbank
+(Art. 14 AFG);
 
 k.
 
@@ -2813,7 +2840,7 @@ i.
 
 die Einhaltung des Verbots der Anlage der vorgeschriebenen eigenen Mittel
 in von der Fondsleitung selber ausgegebenen Anteilen und der Ausleihe der
-eigenen Mittel an ihre Aktionäre und diesen nahestehende natürliche und juristische Personen (Art. 13 Abs. 2 AFG);
+eigenen Mittel an ihre Aktionäre und diesen nahe stehende natürliche und juristische Personen (Art. 13 Abs. 2 AFG);
 
 j.
 
@@ -2914,7 +2941,7 @@ Anlagefonds - V der EBK
 951.311.1
 
 Absatz 1 Buchstabe a ist anzugeben, wenn diese erstmals im ausführlichen Prospekt
-veröffentlicht wird, spätestens jedoch bis 31. Dezember 2006.
+veröffentlicht wird.76
 2 Effektenfonds, deren Gesuche um Genehmigung bei Inkrafttreten dieser Änderun-
 
 gen hängig sind, reichen der Aufsichtsbehörde unverzüglich nach deren Inkrafttreten
@@ -2924,6 +2951,11 @@ Art. 72
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2001 in Kraft.
+
+76
+
+Fassung gemäss Ziff. I der V der EBK vom 23. Aug. 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3867).
 
 41
 
