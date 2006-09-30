@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.111"
 title: "Verordnung über den Vollzug der Berufsbildungsgesetzgebung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/1134/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/1135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/385"
 format: "pdf"
 ---
@@ -333,13 +333,11 @@ Die Lehrabschlussprüfungen stehen unter der Leitung des Amtes für Leitung
 Berufsbildung.
 § 27
 Das Amt für Berufsbildung kann Fachkommissionen mit der Durchfüh- Durchführung der
-in
 rung von Prüfungen beauftragen. Es legt deren Aufgaben fest und wählt Prüfungen
-gewerblichdie Mitglieder und den Präsidenten. In der Fachkommission vertreten sind industriellen
-in der Regel die Lehrbetriebe, die Arbeitnehmer und das Amt für Berufs- Berufen
 a) Durch das Amt
+die Mitglieder und den Präsidenten. In der Fachkommission vertreten sind für
+in der Regel die Lehrbetriebe, die Arbeitnehmer und das Amt für Berufs- Berufsbildung 1)
 bildung.
-für Berufsbildung
 
 § 28
 Das Amt für Berufsbildung kann einer Organisation die Durchführung b) Durch
@@ -357,12 +355,18 @@ Die Experten haben über ihre Tätigkeit Stillschweigen zu wahren.
 In Zusammenarbeit mit den Prüfungsgremien ordnet das Amt für
 Berufsbildung die Durchführung von kantonalen Instruktionskursen für
 Prüfungsexperten an.
-§ 30
+§ 30 2)
 1
-Für Teile von Prüfungen ernennt das Amt für Berufsbildung Prüfungs- Prüfungsleiter
-leiter.
+Für Teile von Prüfungen in gewerblich-industriellen Berufen ernennt das Prüfungsleiter
+Amt für Berufsbildung Prüfungsleitende.
 2
-Die Prüfungsleiter sind berechtigt, den Experten verbindliche Weisungen über die Abnahme der Prüfung und die Korrektur der Prüfungsarbeiten zu erteilen.
+Für die Prüfungen in den kaufmännischen Berufen ernennt die Handelsschule KV Aarau zusammen mit der Handelsschule KV Zofingen, das
+Berufsbildungszentrum Fricktal zusammen mit dem Berufs- und Weiter1) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Oktober 2006
+
+(AGS 2006 S. 51).
+2) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Oktober 2006
+
+(AGS 2006 S. 51).
 
 7
 
@@ -370,14 +374,23 @@ Die Prüfungsleiter sind berechtigt, den Experten verbindliche Weisungen über d
 
 V Berufsbildung
 
-§ 31
-Durchführung der 1 Der Schweizerische Kaufmännische Verband führt im Gebiet des KanPrüfungen in den
-tons Aargau die Lehrabschlussprüfungen in den Berufen des Handels und
-kaufmännischen
-des Verkaufs durch.
-und Verkaufsberufen
-2
-Die Prüfungskreise und -termine werden nach Anhören der Prüfungsträger durch das Amt für Berufsbildung festgelegt.
+bildungszentrum
+Brugg
+Berufsschule
+Wirtschaft
+(KV),
+das
+Berufsbildungszentrum Freiamt zusammen mit dem KV LenzburgReinach Business School sowie die Wirtschaftsschule KV Baden-Zurzach
+je eine prüfungsleitende Person.
+3
+Für die Prüfungen im Detailhandel ernennt die Handelsschule KV Aarau
+sowie die Wirtschaftsschule KV Baden-Zurzach je eine prüfungsleitende
+Person.
+4
+Prüfungsleitende sind berechtigt, den Experten verbindliche Weisungen
+über die Abnahme der Prüfung und die Korrektur der Prüfungsarbeiten zu
+erteilen.
+§ 31 1)
 
 Prüfungslokale
 
@@ -390,7 +403,7 @@ Prüfungspflicht
 
 Notengebung
 
-An den Prüfungen haben teilzunehmen: 1)
+An den Prüfungen haben teilzunehmen: 2)
 a) Lehrlinge in gewerblich-industriellen Berufen
 – im Sommer, wenn die Lehre zwischen dem 1. Juni und dem
 30. November endet,
@@ -408,16 +421,12 @@ Die Notengebung erfolgt durch zwei Experten.
 2
 Im Zweifelsfall setzen die Leiter der Fachkommissionen oder die Prüfungsleiter nach Rücksprache mit den Experten die Noten fest.
 
-§ 35 2)
-Fähigkeitszeugnis 1 Die Abteilung Berufsbildung und Mittelschule stellt die Fähigkeitszeugnisse für gewerblich-industrielle Berufe den Lehrbetrieben zu. Sie kann
-die Zustellung der Fähigkeitszeugnisse auf Gesuch hin auch dem zuständigen Amt für Berufsbildung eines anderen Kantons oder im Einverständ-
+1) Aufgehoben durch Verordnung vom 5. Juli 2006, in Kraft seit 1. Oktober 2006
 
-1) Fassung gemäss Verordnung vom 28. November 1988, in Kraft seit 1. Januar
+(AGS 2006 S. 51).
+2) Fassung gemäss Verordnung vom 28. November 1988, in Kraft seit 1. Januar
 
 1993 (AGS Bd. 12 S. 715).
-2) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
-
-(AGS Bd. 12 S. 201).
 
 8
 
@@ -425,11 +434,17 @@ V Berufsbildung
 
 422.111
 
-nis der Mehrheit der Lehrbetriebe den entsprechenden Berufsverbänden
-übertragen. 1)
+§ 35 1)
+1
+Die Abteilung Berufsbildung und Mittelschule stellt die Fähigkeitszeug- Fähigkeitszeugnis
+nisse aus.
 2
-Die Kreiskommissionen stellen das Fähigkeitszeugnis für die ihnen
-zugeteilten Berufe aus.
+Die Abteilung Berufsbildung und Mittelschule stellt die Fähigkeitszeugnisse für gewerblich-industrielle Berufe den Lehrbetrieben zu. Sie kann
+die Zustellung der Fähigkeitszeugnisse auf Gesuch hin auch dem zuständigen Amt für Berufsbildung eines anderen Kantons oder im Einverständnis der Mehrheit der Lehrbetriebe den entsprechenden Berufsverbänden
+übertragen.
+3
+Die Berufsfachschulen händigen die Fähigkeitszeugnisse für die Berufe
+im kaufmännischen Gewerbe und für die Verkaufsberufe aus.
 § 36
 Gegen den Entscheid über das Nichtbestehen der Prüfung kann innert 20 Beschwerderecht
 Tagen seit der Eröffnung beim Regierungsrat Beschwerde geführt werden.
@@ -449,31 +464,31 @@ c) Richtplan für die Zuteilung von Berufsgruppen an die Berufsschulen,
 d) Änderungen der Verordnung zur Berufsbildung,
 e) 3) weitere Fragen, die ihr vom Departement Bildung, Kultur und Sport
 unterbreitet.
-§ 38 4)
-Die Amtsdauer des Schulvorstandes der Berufsschulen endet jeweils am Amtsdauer des
-Schulvorstandes
-31. Juli des auf die Wahlen des Grossen Rates folgenden Jahres.
 
-1) Fassung gemäss Verordnung vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
+1) Fassung gemäss Verordnung vom 5. Juli 2006, in Kraft seit 1. Oktober 2006
 
-(AGS 2004 S. 279).
+(AGS 2006 S. 51).
 gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 408).
 3) Fassung gemäss Ziff. 59 der Verordnung 1 über die Umsetzung der
 Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS
 2005 S. 408).
-4) Fassung gemäss Verordnung vom 27. März 2002, in Kraft seit 1. Mai 2002
-(AGS 2002 S. 127).
 2) Fassung
 
 9
 
 422.111
 
+Amtsdauer des
+Schulvorstandes
+
 V Berufsbildung
 
-§§ 39 und 39a 1)
+§ 38 1)
+Die Amtsdauer des Schulvorstandes der Berufsschulen endet jeweils am
+31. Juli des auf die Wahlen des Grossen Rates folgenden Jahres.
+§§ 39 und 39a 2)
 
 D. Kantonsbeiträge
 I. Beiträge an Bauten der Berufsbildung
@@ -512,18 +527,16 @@ insbesondere die Bundesbeiträge, sowie Entschädigungsansprüche abgezogen.
 Anrechenbar sind:
 a) die ausgewiesenen Landerwerbskosten, zuzüglich der Zinsen auf der
 Basis des Hypothekarzinsfusses der Aargauischen Kantonalbank vom
-Zeitpunkt der Zahlung bis zum Baubeginn, höchstens jedoch der
-Verkehrswert,
-b) der Verkehrswert, abzüglich 20 % für Grundstücke, die sich seit
-mehr als 10 Jahren vor Baubeginn im Besitze der Bauherrschaft
-befinden,
 1
 
-1) Aufgehoben
+1) Fassung gemäss Verordnung vom 27. März 2002, in Kraft seit 1. Mai 2002
 
+(AGS 2002 S. 127).
 durch Verordnung über die Anstellung und Löhne der
 Lehrpersonen (VALL) vom 13. Oktober 2004, in Kraft seit 1. Januar 2005
 (AGS 2004 S. 261).
+
+2) Aufgehoben
 
 10
 
@@ -531,9 +544,12 @@ V Berufsbildung
 
 422.111
 
-c)
-
-die erforderlichen Erschliessungskosten. Der Regierungsrat entscheidet im Einzelfall, wie weit Kosten für die Erschliessung ausserhalb des Baugrundstückes anerkannt werden.
+Zeitpunkt der Zahlung bis zum Baubeginn, höchstens jedoch der
+Verkehrswert,
+b) der Verkehrswert, abzüglich 20 % für Grundstücke, die sich seit
+mehr als 10 Jahren vor Baubeginn im Besitze der Bauherrschaft
+befinden,
+c) die erforderlichen Erschliessungskosten. Der Regierungsrat entscheidet im Einzelfall, wie weit Kosten für die Erschliessung ausserhalb des Baugrundstückes anerkannt werden.
 2
 Nicht anrechenbar sind die Kosten für jenen Teil der Grundstücke, der
 für die Bauten und Anlagen der Berufsbildung nicht erforderlich ist.
@@ -573,9 +589,6 @@ a) Allgemeines
 Bei zweckfremder Beanspruchung von Gebäude- und Anlageteilen
 sowie Einrichtungen ist eine angemessene Miete zu verrechnen. Der
 Kanton hat Anspruch auf einen Anteil entsprechend seinem Baubeitrag.
-3
-Nicht als Zweckentfremdung gilt die Benützung für Bildungszwecke
-und kulturelle Anlässe ausserhalb der Unterrichtszeit.
 
 1) Fassung gemäss Verordnung vom 9. Februar 1987, in Kraft seit 1. Mai 1987
 
@@ -585,11 +598,15 @@ und kulturelle Anlässe ausserhalb der Unterrichtszeit.
 
 422.111
 
+V Berufsbildung
+
+Nicht als Zweckentfremdung gilt die Benützung für Bildungszwecke
+und kulturelle Anlässe ausserhalb der Unterrichtszeit.
+3
+
 b) Erlös
 
 Beitragsverfahren
-
-V Berufsbildung
 
 § 45
 1
