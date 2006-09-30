@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/24749/fr"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/24751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
@@ -149,7 +149,6 @@ Organisation
 
 défaut, le ou la secrétaire communal-e assume cette fonction.
 2 Le conseil communal est responsable de la tenue du registre électoral. Il
-
 peut émettre les directives nécessaires.
 SECTION 2
 Bureau électoral communal
@@ -265,9 +264,7 @@ Jours et heures du scrutin
 
 du corps électoral.
 2 Le scrutin est ouvert le dimanche, au moins de 11 à 12 heures.
-3 Le
-
-conseil communal a la possibilité d’ouvrir le scrutin également le
+3 Le conseil communal a la possibilité d’ouvrir le scrutin également le
 vendredi et/ou le samedi.
 4 Au sens de la présente loi, le jour du scrutin est le dimanche.
 
@@ -304,10 +301,14 @@ vote.
 troublent les opérations du scrutin et à celles qui contrôlent les votants et
 votantes ou cherchent à les influencer.
 Art. 17
+
 Vote au local de vote
+
 1 La personne exerçant son droit de vote au local de vote s’y présente
+
 personnellement, avec son matériel.
 2 Après avoir été enregistrée et sitôt le sceau communal apposé sur son
+
 matériel de vote, elle remet son certificat de capacité civique à un
 scrutateur ou une scrutatrice qui proclame son nom.
 3 La personne exerçant son droit de vote dépose elle-même dans l’urne
@@ -326,7 +327,6 @@ Droits politiques – L
 
 d’enveloppe-réponse, sous peine de nullité de son vote.
 3 L’enveloppe-réponse fermée, contenant l’enveloppe de vote dans laquelle
-
 se trouve uniquement le bulletin de vote ou la liste électorale, doit être :
 a) soit postée de manière à parvenir au bureau électoral avant la clôture
 du scrutin. Les frais de port sont en principe à la charge de la personne
@@ -741,7 +741,6 @@ Formation des listes électorales
 
 ou les groupes d’électeurs et électrices.
 2 Chaque liste doit porter en tête une dénomination propre.
-
 Art. 52
 Signataires des listes électorales
 1 Chaque liste doit être appuyée par des personnes jouissant de l’exercice
@@ -763,6 +762,7 @@ Art. 53
 Candidature
 personnes candidates font acte de candidature en apposant leur
 signature sur la liste.
+
 1 Les
 
 17
@@ -875,8 +875,11 @@ leurs droits politiques dans le cercle. Il désigne en outre le ou la secrétair
 3 Pour le surplus, les règles relatives au bureau électoral communal sont
 applicables par analogie.
 Art. 60
+
 Validation des élections et publication des résultats
+
 1 Le Grand Conseil, sur message du Conseil d’Etat, valide les élections des
+
 membres du Grand Conseil et du Conseil d’Etat ainsi que des préfets.
 2 Les élections communales ne font pas l’objet d’une procédure de
 validation.
@@ -1010,7 +1013,7 @@ Vote
 1 La personne exerçant son droit de vote peut le faire en se servant soit
 
 d’une liste en blanc, soit d’une liste imprimée.
-Si elle utilise une liste en blanc, elle doit la remplir de sa main,
+2 Si elle utilise une liste en blanc, elle doit la remplir de sa main,
 entièrement ou partiellement. Elle peut reproduire la dénomination d’une
 liste et son numéro d’ordre.
 3 Si elle utilise une liste imprimée, elle peut y biffer des noms ou la
@@ -1024,8 +1027,6 @@ dénomination.
 la même liste. La répétition du nom est censée non écrite.
 6 Si la dénomination de la liste et le numéro d’ordre ne concordent pas, la
 dénomination est déterminante.
-2
-
 Art. 69
 Nombre de suffrages
 1 La personne exerçant son droit de vote dispose d’autant de suffrages qu’il
@@ -1151,7 +1152,8 @@ des viennent-ensuite de la liste concernée est proclamée élue :
 a) par le préfet, dans le cas de l’élection au Grand Conseil ;
 b) par le conseil communal, dans le cas des élections au conseil
 communal et au conseil général.
-2 Si elle décline son élection, le siège est attribué à la personne suivante.
+2 Elle peut décliner son élection dans les trois jours à compter de la
+proclamation ; dans ce cas, le siège est attribué à la personne suivante.
 Lors d’une vacance ultérieure, son nom est à nouveau pris en
 considération.
 3 En cas d’égalité de suffrages entre plusieurs viennent-ensuite, l’article 76
@@ -1167,20 +1169,20 @@ a) En général
 1 L’organisation d’une élection complémentaire a lieu selon les
 dispositions régissant les élections générales, sous réserve des dispositions
 du présent article et de l’article 80.
-2 L’élection complémentaire doit avoir lieu, en principe, au plus tard huit
-semaines après la vacance d’un siège ou la proclamation des personnes
-élues lorsque des sièges restent non pourvus (art. 76 al. 5, 78 et 82 al. 5).
+
 26
 
 Droits politiques – L
 
 115.1
 
-3 Il n’y a pas d’élection complémentaire en cas de vacance au cours des six
+2 L’élection complémentaire doit avoir lieu, en principe, au plus tard huit
 
+semaines après la vacance d’un siège ou la proclamation des personnes
+élues lorsque des sièges restent non pourvus (art. 76 al. 5, 78 et 82 al. 5).
+3 Il n’y a pas d’élection complémentaire en cas de vacance au cours des six
 mois précédant les élections générales.
 4 Si une demande d’application du mode de scrutin proportionnel a été
-
 déposée pour l’élection générale du conseil communal, l’élection
 complémentaire doit avoir lieu selon le même mode de scrutin.
 5 Les personnes qui obtiennent le plus de suffrages sont élues, à
@@ -1212,9 +1214,6 @@ scrutin, à 12 heures au plus tard, si elles acceptent leur élection Tout défa
 de réponse est considéré comme un refus de l’élection.
 3 Est compétent pour informer les personnes de l’obtention de suffrages et
 enregistrer leur détermination :
-a) le préfet, dans le cas de l’élection au Grand Conseil ;
-b) le secrétariat communal, dans le cas des élections au conseil communal
-et au conseil général.
 1
 
 27
@@ -1223,8 +1222,10 @@ Droits politiques – L
 
 115.1
 
+a) le préfet, dans le cas de l’élection au Grand Conseil ;
+b) le secrétariat communal, dans le cas des élections au conseil communal
+et au conseil général.
 4 Le bureau électoral raye des listes le nom des personnes qui refusent
-
 l’élection ainsi que celui des personnes inéligibles.
 Art. 82
 Personnes élues et viennent-ensuite
@@ -1253,18 +1254,19 @@ conformément aux dispositions de la présente loi.
 2 L’élection des membres du conseil communal a lieu selon le mode de
 scrutin majoritaire, à moins qu’une demande d’application du mode de
 scrutin proportionnel ne soit déposée.
-Art. 84
-Dépôt des listes électorales
-1 Les listes des personnes candidates doivent être déposées au plus tard le
-lundi de la sixième semaine précédant le jour de l’élection, jusqu’à 12
-heures.
-2 Les listes doivent être déposées :
+
 28
 
 Droits politiques – L
 
 115.1
 
+Art. 84
+Dépôt des listes électorales
+1 Les listes des personnes candidates doivent être déposées au plus tard le
+lundi de la sixième semaine précédant le jour de l’élection, jusqu’à 12
+heures.
+2 Les listes doivent être déposées :
 a) à la Chancellerie d’Etat, dans le cas des élections au Conseil des Etats
 et au Conseil d’Etat ;
 b) à la préfecture, dans le cas de l’élection à la fonction de préfet ;
@@ -1296,11 +1298,6 @@ Vote
 d’une liste en blanc, soit d’une liste imprimée.
 2 Si elle utilise une liste en blanc, elle doit la remplir de sa main,
 entièrement ou partiellement.
-3 Si elle utilise une liste imprimée, elle peut la modifier de sa main en
-biffant le nom de certaines personnes ou en y inscrivant celui d’autres
-personnes.
-4 Il est interdit de porter le nom d’une même personne plus d’une fois sur
-la même liste. La répétition du nom est censée non écrite.
 
 29
 
@@ -1308,6 +1305,12 @@ Droits politiques – L
 
 115.1
 
+3 Si elle utilise une liste imprimée, elle peut la modifier de sa main en
+
+biffant le nom de certaines personnes ou en y inscrivant celui d’autres
+personnes.
+4 Il est interdit de porter le nom d’une même personne plus d’une fois sur
+la même liste. La répétition du nom est censée non écrite.
 Art. 87
 Nombre de suffrages
 1 La personne exerçant son droit de vote dispose d’autant de suffrages qu’il
@@ -1326,8 +1329,9 @@ résultats du dépouillement à la Chancellerie d’Etat, pour récapitulation.
 
 Art. 89
 Désignation des personnes élues au premier tour de scrutin
-1 Au premier tour de scrutin, sont élues les personnes qui ont obtenu plus
-de la moitié des suffrages valablement exprimés (majorité absolue).
+1 Au premier tour de scrutin, sont élues les personnes qui ont obtenu la
+majorité absolue des bulletins valables, les abstentions et les bulletins
+blancs n’étant pas comptés.
 2 Si le premier tour de scrutin donne la majorité absolue à plus de
 personnes qu’il n’y a de sièges à pourvoir, celles qui ont obtenu le plus de
 suffrages sont élues, à concurrence du nombre de sièges disponibles.
@@ -1343,11 +1347,6 @@ procédé à un second tour de scrutin qui a lieu, en principe, vingt et un
 jours après le premier.
 2 Peuvent participer au second tour de scrutin les personnes non élues au
 premier tour, à concurrence du double des sièges qui restent à pourvoir. Si
-les candidatures dépassent ce nombre, celles qui ont obtenu le moins de
-suffrages sont éliminées.
-3 Toutefois, les personnes à égalité de suffrages pour prendre rang au
-second tour de scrutin sont toutes admises, même si le nombre du double
-des sièges qui restent à pourvoir est ainsi dépassé.
 
 30
 
@@ -1355,6 +1354,14 @@ Droits politiques – L
 
 115.1
 
+les candidatures dépassent ce nombre, celles qui ont obtenu le moins de
+suffrages sont éliminées.
+3 Toutefois, les personnes à égalité de suffrages pour prendre rang au
+second tour de scrutin sont toutes admises, même si le nombre du double
+des sièges qui restent à pourvoir est ainsi dépassé.
+4 En outre, seules peuvent participer au second tour de scrutin les
+personnes qui ont obtenu au premier tour un nombre de suffrages supérieur
+à 5 % du nombre de bulletins valables.
 Art. 91
 b) Retraits de candidatures et remplacement
 1 Les personnes prenant rang pour le second tour de scrutin peuvent se
@@ -1369,6 +1376,9 @@ au plus tard le vendredi de la troisième semaine précédant le jour de
 l’élection, jusqu’à 12 heures, présenter des candidatures de remplacement.
 Les personnes qui ont signé la liste déposée pour le premier tour mais dont
 la signature ne peut plus être obtenue peuvent être remplacées.
+2bis Il ne peut être présenté de candidature de remplacement pour les
+personnes non élues qui n’ont pas obtenu le nombre de suffrages prévu à
+l’article 90 al. 4.
 3 Les opérations de mise au point des candidatures de remplacement
 doivent être communiquées au plus tard le vendredi de la troisième
 semaine précédant le jour de l’élection, jusqu’à 18 heures. A défaut, la
@@ -1380,6 +1390,13 @@ de suffrages (majorité relative).
 2 En cas d’égalité de suffrages, le chancelier ou la chancelière d’Etat ou,
 dans le cas de l’élection au conseil communal, le préfet procède à un tirage
 au sort en présence des personnes intéressées.
+
+31
+
+Droits politiques – L
+
+115.1
+
 Art. 93
 Election complémentaire
 1 En cas de vacance d’un siège en cours de législature, il est procédé à une
@@ -1390,13 +1407,6 @@ huit semaines après la survenance de la vacance.
 mois précédant les élections générales.
 4 La date de l’élection est fixée respectivement par le Conseil d’Etat et par
 le conseil communal.
-
-31
-
-Droits politiques – L
-
-115.1
-
 Art. 94
 
 Proclamation des personnes élues, assermentation et entrée en
@@ -1428,7 +1438,15 @@ b) Second tour de scrutin
 
 ou inférieur à celui des sièges qui restent à pourvoir, toutes les personnes
 candidates sont proclamées élues, sans scrutin.
+
+32
+
+Droits politiques – L
+
+115.1
+
 2 S’il reste des sièges à pourvoir, la convocation du corps électoral est
+
 maintenue, mais pour un second tour de scrutin qui a lieu selon les règles
 de l’élection sans dépôt de listes.
 Art. 97
@@ -1440,15 +1458,7 @@ scrutin.
 2 Si tous les sièges sont pourvus, l’arrêté de convocation du corps électoral
 pour le cercle ou la commune concernés est rapporté par l’autorité
 compétente.
-32
-
-Droits politiques – L
-
-115.1
-
-3 Si,
-
-après la proclamation des personnes élues tacitement, il reste des
+3 Si, après la proclamation des personnes élues tacitement, il reste des
 sièges vacants, la convocation du corps électoral du cercle ou de la
 commune concernés est maintenue, et le scrutin a lieu selon les règles de
 l’élection sans dépôt de listes.
@@ -1476,7 +1486,14 @@ elles acceptent leur élection. Tout défaut de réponse est considéré comme
 un refus de l’élection.
 4 Le bureau électoral raye des listes le nom des personnes qui refusent
 l’élection ainsi que celui des personnes inéligibles.
+33
+
+Droits politiques – L
+
+115.1
+
 5 S’il y a plus de personnes ayant obtenu la majorité absolue et acceptant
+
 leur élection qu’il n’y a de personnes à élire, celles qui ont obtenu le moins
 de suffrages ne sont pas prises en considération, jusqu’à concurrence du
 nombre de sièges à pourvoir. En cas d’égalité de suffrages, il est procédé à
@@ -1484,13 +1501,6 @@ un tirage au sort en présence des personnes intéressées :
 a) par le chancelier ou la chancelière d’Etat, dans le cas des élections au
 Conseil des Etats, au Conseil d’Etat et à la fonction de préfet ;
 b) par le préfet, dans le cas de l’élection au conseil communal.
-
-33
-
-Droits politiques – L
-
-115.1
-
 Art. 100
 
 Second tour de scrutin
@@ -1519,9 +1529,6 @@ maintenue pour un second tour de scrutin qui a lieu sans dépôt de listes.
 Art. 101 b) Désignation des personnes élues
 1 Au second tour de scrutin, sont proclamées élues les personnes qui ont
 obtenu le plus de suffrages (majorité relative).
-2 En cas d’égalité de suffrages, le chancelier ou la chancelière d’Etat ou,
-dans le cas de l’élection au conseil communal, le préfet procède à un tirage
-au sort en présence des personnes intéressées.
 
 34
 
@@ -1529,6 +1536,10 @@ Droits politiques – L
 
 115.1
 
+2 En cas d’égalité de suffrages, le chancelier ou la chancelière d’Etat ou,
+
+dans le cas de l’élection au conseil communal, le préfet procède à un tirage
+au sort en présence des personnes intéressées.
 TITRE IV
 Exercice des droits populaires
 CHAPITRE PREMIER
@@ -1558,20 +1569,20 @@ dépenses des derniers comptes arrêtés par le Grand Conseil, demandée
 par au moins 6000 personnes habiles à voter en matière cantonale ou
 par un quart des membres du Grand Conseil (referendum financier
 facultatif).
-Art. 103 Révision de la Constitution décrétée par le Grand Conseil
-1 Lorsque le Grand Conseil décrète la révision totale de la Constitution
-cantonale, la consultation populaire a lieu dans l’année à compter de la
-date d’adoption du décret décidant de la révision. Pour le surplus, les
-règles relatives à l’initiative populaire demandant la révision totale de la
-Constitution sont applicables par analogie.
+
 35
 
 Droits politiques – L
 
 115.1
 
+Art. 103 Révision de la Constitution décrétée par le Grand Conseil
+1 Lorsque le Grand Conseil décrète la révision totale de la Constitution
+cantonale, la consultation populaire a lieu dans l’année à compter de la
+date d’adoption du décret décidant de la révision. Pour le surplus, les
+règles relatives à l’initiative populaire demandant la révision totale de la
+Constitution sont applicables par analogie.
 2 Lorsque le Grand Conseil décrète la révision partielle de la Constitution
-
 cantonale, la consultation populaire a lieu dans les cent huitante jours à
 compter de la date d’adoption du décret soumettant le projet au peuple.
 Art. 104
@@ -1610,18 +1621,17 @@ indications ayant trait aux personnes et à l’objet de la récolte de signatur
 a) le nom et le prénom de la personne signataire ;
 b) sa date de naissance (jour, mois, année) ;
 c) son adresse précise ;
-d) sa signature.
-3 Les indications ayant trait à l’objet de la récolte de signatures
-comprennent :
-a) le nom de la commune dans laquelle sont domiciliés les signataires ;
-b) le texte de l’initiative ou de la demande de referendum ;
-
 36
 
 Droits politiques – L
 
 115.1
 
+d) sa signature.
+3 Les indications ayant trait à l’objet de la récolte de signatures
+comprennent :
+a) le nom de la commune dans laquelle sont domiciliés les signataires ;
+b) le texte de l’initiative ou de la demande de referendum ;
 c) la date à compter de laquelle commence à courir le délai pour la récolte
 des signatures et celle de son expiration ;
 d) le texte de l’article 105 al. 1 et 3 ;
@@ -1657,21 +1667,28 @@ b) Attestation
 
 liste de signatures, que les signataires sont habiles à voter et qu’ils ont leur
 domicile politique dans la commune.
-2 Elle mentionne les personnes qui ne remplissent pas les conditions
-précitées et biffe les signatures multiples d’une personne en faveur du
-même objet.
-3 L’attestation doit être datée, indiquer le nombre de signatures valables
-pour l’objet concerné et porter la signature de la personne responsable du
-registre électoral. Elle ne peut faire l’objet d’aucun émolument.
+
 37
 
 Droits politiques – L
 
 115.1
 
-Art. 110 Dénombrement des signatures
+2
+
+Elle mentionne les personnes qui ne remplissent pas les conditions
+précitées et biffe les signatures multiples d’une personne en faveur du
+même objet.
+3 L’attestation doit être datée, indiquer le nombre de signatures valables
+pour l’objet concerné et porter la signature de la personne responsable du
+registre électoral. Elle ne peut faire l’objet d’aucun émolument.
+Art. 110
+
+Dénombrement des signatures
+
 1 La Chancellerie d’Etat arrête le nombre de signatures valables.
 2 Sont nulles et n’entrent pas en ligne de compte dans le dénombrement des
+
 signatures valables :
 a) les signatures figurant sur une liste non conforme à l’article 106 ;
 b) les signatures qui n’ont pas été attestées par la personne responsable du
@@ -1698,8 +1715,6 @@ administratif, des signatures déclarées nulles (art. 156) est réservée.
 2 Lorsqu’une initiative ou une demande de referendum n’a pas abouti en
 raison de la nullité d’une ou plusieurs signatures, la Chancellerie d’Etat
 mentionne ce fait dans la Feuille officielle.
-3 En outre, la Chancellerie d’Etat informe la ou les personnes dont la
-signature a été déclarée nulle et leur indique les voies de droit.
 
 38
 
@@ -1707,13 +1722,22 @@ Droits politiques – L
 
 115.1
 
+3 En
+
+outre, la Chancellerie d’Etat informe la ou les personnes dont la
+signature a été déclarée nulle et leur indique les voies de droit.
+
 CHAPITRE 3
 Mise en œuvre des droits populaires en matière cantonale
 SECTION 1
 Initiatives constitutionnelle et législative
 1. Dispositions communes
-Art. 112 Dépôt de la demande d’initiative
+Art. 112
+
+Dépôt de la demande d’initiative
+
 1 La demande d’initiative populaire est déposée à la Chancellerie d’Etat,
+
 munie de la signature d’au moins cent personnes ayant l’exercice des droits
 politiques.
 2 Elle indique, en français et en allemand, le titre et le texte de l’initiative
@@ -1738,26 +1762,23 @@ au contrôle préliminaire du titre et du texte de l’initiative ainsi que des
 listes de signatures.
 2 Au besoin, l’initiative est corrigée, en collaboration avec le comité
 d’initiative. En cas de désaccord, le Conseil d’Etat statue.
-Art. 115 Publication et délai de récolte des signatures
-1 La Chancellerie d’Etat publie dans la Feuille officielle, au plus tard vingt
-et un jours après le dépôt de la demande :
-a) le texte de l’initiative ;
+
 39
 
 Droits politiques – L
 
 115.1
 
+Art. 115 Publication et délai de récolte des signatures
+1 La Chancellerie d’Etat publie dans la Feuille officielle, au plus tard vingt
+et un jours après le dépôt de la demande :
+a) le texte de l’initiative ;
 b) les dates de départ et d’expiration du délai prévu pour la récolte des
 signatures.
 2 Les signatures doivent être recueillies dans un délai de nonante jours dès
 la publication dans la Feuille officielle du texte de l’initiative.
-Art. 116
-
-Transmission au Grand Conseil
-
+Art. 116 Transmission au Grand Conseil
 1 Lorsque l’initiative a abouti, le Conseil d’Etat, dans les trois mois suivant
-
 la publication dans la Feuille officielle de la décision sur l’aboutissement
 de l’initiative, transmet au Grand Conseil, en session ordinaire, le résultat
 du dénombrement des signatures et le texte de l’initiative.
@@ -1780,6 +1801,13 @@ retirée.
 2 Une initiative à laquelle le Grand Conseil ne s’est pas rallié peut être
 retirée au plus tard dans les trente jours dès la publication dans la Feuille
 officielle du décret soumettant l’initiative au peuple.
+
+40
+
+Droits politiques – L
+
+115.1
+
 2. Initiative constitutionnelle
 Art. 119
 
@@ -1789,12 +1817,6 @@ a) Principe
 peuple est consulté dans le délai d’une année dès la date d’adoption par le
 Grand Conseil du décret constatant la validité de l’initiative.
 2 La consultation populaire porte sur les points suivants :
-40
-
-Droits politiques – L
-
-115.1
-
 a) le principe de la révision totale de la Constitution ;
 b) la question de savoir si la révision doit être conduite par une
 Constituante ou par le Grand Conseil ; pour y répondre, les personnes
@@ -1821,14 +1843,6 @@ Art. 121 c) Grand Conseil
 1 Lorsque le Grand Conseil a été chargé de conduire la révision de la
 Constitution, il dispose, pour ce faire, d’un délai de cinq ans dès la
 votation populaire lui confiant ce mandat.
-2 Si le texte adopté par le Grand Conseil est rejeté par le peuple, un
-nouveau projet est élaboré, qui doit être mis en votation populaire dans le
-délai de trois ans dès le rejet du premier projet.
-Art. 122 d) Vote sur des variantes
-1 Le projet de nouvelle Constitution peut être mis en votation avec des
-variantes sur trois objets au plus.
-2 Pour chaque objet, il ne peut y avoir qu’une alternative.
-3 Chaque variante est mise au vote séparément.
 
 41
 
@@ -1836,9 +1850,18 @@ Droits politiques – L
 
 115.1
 
-4 Lorsqu’une
+2 Si
 
-variante a été acceptée par le peuple et que le projet l’a
+le texte adopté par le Grand Conseil est rejeté par le peuple, un
+nouveau projet est élaboré, qui doit être mis en votation populaire dans le
+délai de trois ans dès le rejet du premier projet.
+
+Art. 122 d) Vote sur des variantes
+1 Le projet de nouvelle Constitution peut être mis en votation avec des
+variantes sur trois objets au plus.
+2 Pour chaque objet, il ne peut y avoir qu’une alternative.
+3 Chaque variante est mise au vote séparément.
+4 Lorsqu’une variante a été acceptée par le peuple et que le projet l’a
 également été, la variante est insérée dans le projet.
 Art. 123
 
@@ -1847,12 +1870,8 @@ a) Objet de l’initiative et unité de la matière
 1 L’initiative ne peut comprendre qu’un objet déterminé précisément.
 2 L’unité de la matière est respectée s’il existe un rapport intrinsèque entre
 les divers points d’une initiative.
-Art. 124
-
-b) Initiative formulée en termes généraux
-
+Art. 124 b) Initiative formulée en termes généraux
 1 Lorsque le Grand Conseil se rallie à une initiative formulée en termes
-
 généraux, il élabore un texte dans le délai d’un an dès la date d’adoption
 du décret constatant sa validité. Le projet est soumis au peuple dans le
 délai de cent huitante jours dès son adoption par le Grand Conseil.
@@ -1870,7 +1889,15 @@ date d’adoption du décret constatant sa validité.
 2 Lorsque le Grand Conseil ne se rallie pas à l’initiative et qu’il n’élabore
 pas de contre-projet, la votation a lieu dans le délai de cent huitante jours
 dès la date d’adoption du décret constatant la validité de l’initiative.
+
+42
+
+Droits politiques – L
+
+115.1
+
 3 Lorsque le Grand Conseil ne se rallie pas à l’initiative, il peut également,
+
 dans le délai d’un an dès la date d’adoption du décret constatant sa
 validité, élaborer un contre-projet.
 4 Si un contre-projet a été élaboré, la votation a lieu dans le délai de cent
@@ -1879,12 +1906,6 @@ huitante jours dès son adoption par le Grand Conseil.
 peut déclarer sans réserve :
 a) s’il accepte l’initiative populaire ;
 b) s’il accepte le contre-projet élaboré par le Grand Conseil ;
-42
-
-Droits politiques – L
-
-115.1
-
 c) lequel des deux textes, en cas d’acceptation et de l’initiative et du
 contre-projet, doit entrer en vigueur.
 6 Les personnes qui votent doivent répondre aux deux premières questions
@@ -1916,7 +1937,15 @@ celle-ci devient une loi soumise à referendum.
 2 Lorsque le Grand Conseil ne se rallie pas à l’initiative et qu’il n’élabore
 pas de contre-projet, la votation a lieu dans le délai de cent huitante jours
 dès la date d’adoption du décret constatant la validité de l’initiative.
+
+43
+
+Droits politiques – L
+
+115.1
+
 3 Lorsque le Grand Conseil ne se rallie pas à l’initiative, il peut également,
+
 dans le délai de deux ans dès la date d’adoption du décret constatant sa
 validité, élaborer un contre-projet.
 4 Si un contre-projet a été élaboré, la votation a lieu dans le délai de cent
@@ -1927,14 +1956,7 @@ a) s’il accepte l’initiative populaire ;
 b) s’il accepte le contre-projet élaboré par le Grand Conseil ;
 c) lequel des deux textes, en cas d’acceptation et de l’initiative et du
 contre-projet, doit entrer en vigueur.
-43
-
-Droits politiques – L
-
-115.1
-
 6 Les personnes qui votent doivent répondre aux deux premières questions
-
 par « oui » ou par « non ». Pour répondre à la troisième question, elles
 doivent cocher une des deux propositions.
 7 Lorsque l’initiative et le contre-projet sont acceptés, c’est le résultat
@@ -1957,6 +1979,12 @@ moins que la loi ou le décret ne soit soumis au referendum financier.
 Art. 130 Annonce et dépôt de la demande de referendum
 1 La demande de referendum doit être annoncée dans les trente jours dès la
 publication de la loi ou du décret. L’annonce est faite par une déclaration
+44
+
+Droits politiques – L
+
+115.1
+
 écrite déposée à la Chancellerie d’Etat et accompagnée de la signature de
 cinquante personnes ayant l’exercice des droits politiques en matière
 cantonale.
@@ -1966,13 +1994,6 @@ contesté. Les signatures accompagnant l’annonce de la demande sont
 prises en compte.
 3 Des signatures dirigées contre le même objet, mais déposées séparément,
 sont attribuées à la même demande ou à la même annonce.
-
-44
-
-Droits politiques – L
-
-115.1
-
 Art. 131 Promulgation de la loi ou du décret
 Si aucune demande de referendum n’a été annoncée dans le délai imparti
 de trente jours ou si la demande de referendum n’a pas abouti, le Conseil
@@ -1994,6 +2015,13 @@ les trois mois, un rapport sur le résultat de la votation populaire organisée 
 la suite du referendum.
 2 Si le délai de trois mois prévu pour la présentation du rapport ne peut être
 respecté, celle-là est reportée à la session ordinaire suivante.
+
+45
+
+Droits politiques – L
+
+115.1
+
 2. Referendum parlementaire facultatif
 Art. 135 Demande de referendum et promulgation de la loi ou du décret
 1 La demande de referendum émanant d’un quart des membres du Grand
@@ -2003,15 +2031,12 @@ dès la publication de la loi ou du décret.
 3 La Chancellerie d’Etat publie dans la Feuille officielle le résultat du
 dénombrement des signatures valables et la constatation de l’aboutissement
 ou non de la demande de referendum.
+Art. 136
 
-45
+Votation populaire et conséquences du vote
 
-Droits politiques – L
-
-115.1
-
-Art. 136 Votation populaire et conséquences du vote
 1 Lorsque la demande de referendum a été valablement déposée, le Conseil
+
 d’Etat soumet la loi ou le décret à consultation populaire.
 2 La votation doit avoir lieu au plus tard dans le délai de cent huitante jours
 dès la publication dans la Feuille officielle de la demande de referendum.
@@ -2035,7 +2060,16 @@ a) Dépôt de la demande
 1 Dans les communes disposant d’un conseil général, la demande
 d’initiative est déposée au secrétariat communal, munie de la signature de
 vingt personnes habiles à voter en matière communale.
-2 La demande d’initiative indique le nom des personnes chargées des
+
+46
+
+Droits politiques – L
+
+115.1
+
+2 La
+
+demande d’initiative indique le nom des personnes chargées des
 rapports avec l’autorité et habilitées à retirer l’initiative (comité
 d’initiative).
 3 Dès réception de la demande d’initiative, le conseil communal procède au
@@ -2046,12 +2080,6 @@ d’initiative. En cas de désaccord, le préfet statue.
 Art. 139 b) Publication et délai de récolte des signatures
 1 Le conseil communal publie dans la Feuille officielle, au plus tard trente
 jours après le dépôt de la demande :
-46
-
-Droits politiques – L
-
-115.1
-
 a) le texte de l’initiative ;
 b) les dates de départ et d’expiration du délai prévu pour la récolte des
 signatures ;
@@ -2060,12 +2088,8 @@ communes, fixé sur la base de celui des personnes inscrites au registre
 électoral lors du dernier scrutin.
 2 Les signatures doivent être recueillies dans un délai de nonante jours dès
 la publication dans la Feuille officielle du texte de l’initiative.
-Art. 140
-
-c) Vérification et dénombrement des signatures
-
+Art. 140 c) Vérification et dénombrement des signatures
 1 Lorsque les listes de signatures ont été déposées, le secrétariat communal,
-
 dans un délai de vingt jours, vérifie et dénombre les signatures, puis le
 conseil communal publie dans la Feuille officielle sa décision sur
 l’aboutissement ou non de l’initiative.
@@ -2074,16 +2098,20 @@ plusieurs signatures, le conseil communal mentionne ce fait et en informe
 la ou les personnes dont la signature a été déclarée nulle. La validation, par
 voie de recours au Tribunal administratif, des signatures déclarées nulles
 (art. 156) est réservée.
-Art. 141
-
-d) Examen de l’initiative par le conseil général
-
+Art. 141 d) Examen de l’initiative par le conseil général
 1 Lorsque l’initiative a abouti, le conseil communal transmet au conseil
-
 général le résultat du dénombrement des signatures et le texte de
 l’initiative.
 2 Le conseil général statue sur la validité de l’initiative.
+
+47
+
+Droits politiques – L
+
+115.1
+
 3 Lorsque l’initiative porte sur un règlement de portée générale, les articles
+
 126 et 127, relatifs à l’initiative législative en matière cantonale, sont
 applicables par analogie.
 4 L’article 118, relatif au retrait des initiatives en matière cantonale, est
@@ -2092,13 +2120,6 @@ Art. 142 e) Votation
 La votation populaire doit avoir lieu au plus tard dans le délai de cent
 huitante jours dès la décision du conseil général soumettant l’initiative à la
 population.
-
-47
-
-Droits politiques – L
-
-115.1
-
 Art. 143
 
 Referendum
@@ -2124,6 +2145,13 @@ dès la publication de la décision constatant l’aboutissement de la demande
 de referendum.
 3 Le conseil communal publie le résultat de la votation dans la Feuille
 officielle.
+
+48
+
+Droits politiques – L
+
+115.1
+
 TITRE V
 Voies de droit et dispositions pénales
 CHAPITRE PREMIER
@@ -2133,12 +2161,6 @@ Votations et élections fédérales
 Art. 145
 Les recours en matière de votations et d’élections fédérales sont régis par
 le droit fédéral.
-48
-
-Droits politiques – L
-
-115.1
-
 SECTION 2
 Contestations contre le registre électoral et la composition du bureau
 électoral
@@ -2155,19 +2177,21 @@ que si elle est domiciliée dans la commune concernée.
 3 La personne dont l’inscription ou la radiation est contestée par la
 réclamation d’autrui en est immédiatement informée. Un bref délai lui est
 fixé pour se déterminer.
-Art. 147
-
-b) Autorité compétente et délai
-
+Art. 147 b) Autorité compétente et délai
 1 La réclamation est adressée au conseil communal, qui procède sans délai
-
 aux mesures d’instruction nécessaires.
 2 Le conseil communal n’est tenu de statuer sur une réclamation avant le
-
 scrutin visé que si elle lui parvient cinq jours auparavant.
 3 Dans les cas où il n’est pas tenu de statuer avant le scrutin, le conseil
 communal décide du sort de la contestation dans un délai de trente jours.
+49
+
+Droits politiques – L
+
+115.1
+
 4 La décision sur réclamation est immédiatement notifiée aux personnes
+
 intéressées.
 Art. 148 c) Recours
 personnes intéressées peuvent recourir auprès du préfet contre la
@@ -2182,14 +2206,7 @@ Art. 149 Contestations contre la composition du bureau électoral
 1 Toute personne ayant l’exercice des droits politiques ainsi que tout parti
 ou groupe d’électeurs et électrices organisé corporativement peut contester
 la composition d’un bureau électoral.
-49
-
-Droits politiques – L
-
-115.1
-
 2 Est compétent pour statuer :
-
 a) le préfet, dans le cas de la contestation contre un bureau électoral
 communal ;
 b) le Conseil d’Etat, dans le cas de la contestation contre un bureau
@@ -2213,6 +2230,12 @@ par :
 a) le Conseil d’Etat, dans le cas des votations et élections cantonales, sauf
 s’il est lui-même mis en cause ; dans ce cas, le recours est traité par le
 Tribunal administratif ;
+50
+
+Droits politiques – L
+
+115.1
+
 b) le préfet, dans le cas des votations et élections communales.
 3 Sont des actes préparatoires toutes les opérations et les mesures
 d’organisation effectuées par les autorités avant le scrutin.
@@ -2230,15 +2253,7 @@ b) Qualité pour recourir
 
 ou groupe d’électeurs et électrices organisé corporativement a qualité pour
 recourir.
-
-50
-
-Droits politiques – L
-
-115.1
-
 2 Le recours doit être interjeté dans le délai de dix jours dès la publication
-
 des résultats dans la Feuille officielle ou, dans le cas des votations et
 élections communales, dès l’affichage des résultats au pilier public.
 3 Le recours contre les actes préparatoires doit être interjeté dans le délai de
@@ -2261,6 +2276,13 @@ commune concernée et au Conseil d’Etat, dans le délai de dix jours dès le
 prononcé du dispositif.
 4 L’autorité compétente ordonne, au besoin, les mesures commandées par
 le sort réservé au recours.
+
+51
+
+Droits politiques – L
+
+115.1
+
 SECTION 4
 Contestations en matière de droits populaires
 Art. 155
@@ -2272,13 +2294,6 @@ Les décisions constatant le non-aboutissement, en raison d’un dépôt tardif,
 d’une initiative ou d’une demande de referendum, en matière cantonale ou
 communale, sont sujettes à recours au Tribunal administratif, dans le délai
 de dix jours dès la publication de ce fait dans la Feuille officielle.
-
-51
-
-Droits politiques – L
-
-115.1
-
 Art. 156 b) Validation de signatures déclarées nulles
 Lorsqu’une initiative ou une demande de referendum, en matière cantonale
 ou communale, n’a pas abouti en raison de la nullité d’une ou plusieurs
@@ -2302,6 +2317,13 @@ ou quitte son poste ;
 b) la personne qui trouble les opérations du scrutin ;
 c) la personne qui, dans le local de vote ou à ses accès immédiats, cherche
 à influencer le vote d’autrui.
+
+52
+
+Droits politiques – L
+
+115.1
+
 Art. 159 Obligation de dénoncer
 1 Les membres des autorités cantonales et communales, des administrations
 cantonale et communales et des bureaux électoraux sont tenus de dénoncer
@@ -2312,12 +2334,6 @@ prévues par le code de procédure pénale en cas d’insoumission.
 Art. 160 Procédure
 La poursuite et le jugement des infractions ont lieu conformément au code
 de procédure pénale.
-52
-
-Droits politiques – L
-
-115.1
-
 TITRE VI
 Dispositions transitoires et finales
 Art. 161 Dispositions d’exécution
@@ -2341,6 +2357,13 @@ Modifications
 a) Loi sur les communes
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit :
+
+53
+
+Droits politiques – L
+
+115.1
+
 ...
 Art. 166 b) Loi sur les agglomérations
 La loi du 19 septembre 1995 sur les agglomérations (RSF 140.2) est
@@ -2350,13 +2373,6 @@ Art. 167 c) Loi sur les préfets
 La loi du 20 novembre 1975 sur les préfets (RSF 122.3.1) est modifiée
 comme il suit :
 ...
-
-53
-
-Droits politiques – L
-
-115.1
-
 Art. 168 d) Loi sur le statut du personnel de l’Etat
 La loi du 22 mai 1975 sur le statut du personnel de l’Etat (RSF 122.70.1)
 est modifiée comme il suit :
