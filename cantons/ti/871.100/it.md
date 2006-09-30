@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "871.100"
 title: "Legge sull’assistenza sociale"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/107797/it"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/107803/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20378"
 format: "pdf"
 ---
@@ -156,6 +156,8 @@ maggiorenne non economicamente indipendente; eccezioni transitorie a questo comp
 essere concesse in casi di rigore, segnatamente se la sostanza computabile nel reddito fosse
 difficilmente liquidabile;
 3. vengono interamente computati i redditi dei minorenni facenti parte dell’unità di riferimento.
+4. non vengono computate le entrate e le parti di sostanza, mobiliare e immobiliare, alle quali il
+richiedente ha rinunciato.27)
 b) Spesa vincolata:
 1. non vengono computati rendite e oneri permanenti (art. 8 cpv. 1 lett. c) Laps);
 2. non vengono computati gli alimenti di cui all’art. 8 cpv. 1 lett. d) Laps;
@@ -163,23 +165,26 @@ b) Spesa vincolata:
 4. le spese e gli interessi passivi sui debiti privati vengono riconosciuti solo ﬁno all’importo
 complessivo dei redditi della sostanza contemplati dagli art. 19 e 20 della LT (deroga all’art. 8, cpv.
 2, lett. a) Laps).
-c) Assistenza indispensabile27)
+c) Spesa per l’alloggio
+Per il calcolo della spesa per l’alloggio viene considerato l’aﬃtto maggiorato delle spese accessorie
+effettive fino al massimale previsto dall’art. 9 Laps.28)
+c) Assistenza indispensabile29)
 1
-Art. 2328)
+Art. 2330)
 Le prestazioni assistenziali strettamente indispensabili non possono essere riﬁutate, anche se
 l’interessato sia personalmente colpevole del suo stato.
 2
 L’importo delle prestazioni ordinarie e di quelle speciali, stabilito secondo gli art. 18 e 20, può però essere
 ridotto, tenuto conto delle direttive in merito della Conferenza svizzera delle istituzioni dell’azione sociale.
-d) Forma delle prestazioni 29)
-Art. 2430) Le prestazioni assistenziali sono in danaro o in natura.
-e) Modo di pagamento31)
-Art. 2532)
+d) Forma delle prestazioni 31)
+Art. 2432) Le prestazioni assistenziali sono in danaro o in natura.
+e) Modo di pagamento33)
+Art. 2534)
 I pagamenti delle prestazioni in danaro sono di regola eﬀettuati dall’Autorità competente
 direttamente all’assistito o al suo rappresentante legale.
-f) Revisione33)
+f) Revisione35)
 1
-Art. 2634)
+Art. 2636)
 Possono essere modiﬁcati in ogni tempo la natura e la forma delle prestazioni o decise misure
 particolari di vigilanza, quando l’assistito si dimostra incapace di utilizzare le prestazioni assegnategli in
 modo conforme alla loro finalità.
@@ -187,9 +192,9 @@ modo conforme alla loro finalità.
 Riservate le norme degli art. 23 e 36, le prestazioni assistenziali possono essere ridotte o soppresse se
 l’assistito fa un uso improprio delle prestazioni assegnategli o riﬁuta delle misure che favorirebbero la sua
 autonomia.
-C. Anticipo alimenti35)
+C. Anticipo alimenti37)
 1
-Art. 2736)
+Art. 2738)
 Lo Stato garantisce, nei limiti delle disposizioni stabilite dal regolamento d’applicazione,
 l’anticipo e l’incasso degli alimenti per figli minorenni, quando l’obbligato non provveda al pagamento.
 2
@@ -198,12 +203,12 @@ soggetto all’obbligo di rimborso da parte del beneﬁciario; lo Stato è surro
 confronti dell’obbligato al pagamento.
 3
 L’anticipo è sospeso quando i genitori tornano a convivere.
-Art. 28-31 …37)
-CAPITOLO II A38)
+Art. 28-31 …39)
+
+CAPITOLO II A40)
 Inserimento sociale e professionale
 Contratto di inserimento
-Art. 31a39) 1Beneﬁciari di prestazioni assistenziali hanno diritto alle misure di inserimento sociale e
-
+Art. 31a41) 1Beneﬁciari di prestazioni assistenziali hanno diritto alle misure di inserimento sociale e
 professionale decise dallo Stato.
 2Se è fatto uso di tale diritto entro tre mesi dalla concessione della prestazione assistenziale, è sottoscritto
 con i beneficiari un contratto di inserimento che contiene:
@@ -217,7 +222,7 @@ d) lo scadenzario delle modalità e delle attività per la realizzazione del pro
 Consiglio di Stato, se sono date le condizioni, può esigere che venga sottoscritto il contratto di inserimento.
 In caso di rifiuto fa stato l’art. 31 d cpv. 5.
 Oggetto del contratto
-Art. 31b40) Il progetto di inserimento, definito con i beneficiari, può concretarsi nei seguenti modi:
+Art. 31b42) Il progetto di inserimento, definito con i beneficiari, può concretarsi nei seguenti modi:
 a) attività d’utilità pubblica in un’amministrazione o in un ente senza scopo di lucro;
 b)
 attività o stages d’inserimento professionale deﬁniti tramite accordi con aziende e associazioni
@@ -227,11 +232,11 @@ d) azioni destinate a favorire il ricupero di una capacità lavorativa;
 e) azioni destinate a favorire il ricupero o lo sviluppo dell’autonomia sociale.
 Collaborazione
 1Il contratto di inserimento sociale professionale è sottoscritto con l’unità amministrativa
-Art. 31c41)
+Art. 31c43)
 designata.
 2Per l’esecuzione del contratto essa si avvale della collaborazione dei servizi pubblici e privati interessati.
 Condizioni
-Art. 31d42) 1Unitamente alla domanda di prestazioni assistenziali l’interessato sottoscrive un impegno a
+Art. 31d44) 1Unitamente alla domanda di prestazioni assistenziali l’interessato sottoscrive un impegno a
 partecipare alle attività di inserimento deﬁnite con lui conformemente a quanto previsto agli articoli 31a e
 31b.
 2La prestazione assistenziale iniziale è attribuita per la durata di tre mesi. La durata è prolungata da tre
@@ -241,62 +246,61 @@ può essere rinnovata per una durata corrispondente.
 4Se il contratto non è rispettato, le parti, di comune accordo, possono procedere alla sua revisione.
 5
 Se l’inosservanza è imputabile al beneﬁciario, l’ammontare della prestazione può essere ridotto o il
-versamento sospeso, nei limiti dell’art. 23. 43)
+versamento sospeso, nei limiti dell’art. 23. 45)
 6La prestazione può essere ristabilita con la conclusione di un nuovo contratto.
 
 Esclusione di prestazioni particolari
-Art. 31e44) Determinati contributi e rimunerazioni derivati da attività professionali o stages formativi, iniziati
+Art. 31e46) Determinati contributi e rimunerazioni derivati da attività professionali o stages formativi, iniziati
 con il versamento della prestazione assistenziale, possono essere esclusi completamente o in parte dal
 calcolo della prestazione, secondo modalità definite per regolamento.
 Prescrizione
-Art. 31f45)
+Art. 31f47)
 L’azione del beneﬁciario per il pagamento delle prestazioni si prescrive dopo due anni dalla
 data di sottoscrizione del contratto.
 Organizzazione di attività d'inserimento
-Art. 31g46) 1Allo scopo di favorire l'inserimento sociale e professionale, lo Stato organizza e promuove
+Art. 31g48) 1Allo scopo di favorire l'inserimento sociale e professionale, lo Stato organizza e promuove
 programmi di occupazione e di formazione, stages e altre azioni.
 2Esso può chiedere la collaborazione degli enti pubblici, in particolare dei Comuni, e di organizzazioni
 private. Ne assicura il coordinamento.
 Incentivo all'assunzione
-Art. 31h47) 1Lo Stato, tramite un aiuto ﬁnanziario, incentiva l'assunzione di beneﬁciari di prestazioni
+
+Art. 31h49) 1Lo Stato, tramite un aiuto ﬁnanziario, incentiva l'assunzione di beneﬁciari di prestazioni
 assistenziali da parte di enti e associazioni che svolgono attività di pubblica utilità senza scopo di lucro.
 2L'aiuto ﬁnanziario corrisponde al 100% degli oneri sociali (AVS/AI/IPG/AD/LPP) a carico del datore di
 lavoro relativi alle persone assunte conformemente al cpv. 1, per la durata eﬀettiva del rapporto di lavoro
 ma al massimo per 24 mesi.
-
 3L'aiuto ﬁnanziario non è riconosciuto agli enti e alle associazioni che hanno operato licenziamenti o
-
 soppresso posti di lavoro per motivi economici dopo il 31 dicembre 1996. Le eccezioni sono disciplinate dal
 regolamento.
 Assunzione di beneficiari problematici
 1Lo Stato può pure versare sussidi alle aziende che assumono beneﬁciari di prestazioni
-Art. 31i48)
+Art. 31i50)
 assistenziali e il cui collocamento è problematico.
 2Il sussidio ammonta ad un massimo del 30% del salario d'uso per una durata di 12 mesi.
 3Il sussidio non è riconosciuto per i periodi in cui l'azienda è al beneficio dell'orario ridotto.
 4Il sussidio non è riconosciuto alle aziende che hanno operato licenziamenti per motivi economici dopo il 31
 dicembre 1996. Le eccezioni sono stabilite dal regolamento.
 Coordinamento
-Art. 31l49) 1Le modalità d'applicazione degli art. 31g, 31h, e 31i sono coordinate con le disposizioni
+Art. 31l51) 1Le modalità d'applicazione degli art. 31g, 31h, e 31i sono coordinate con le disposizioni
 previste per le analoghe misure della L-rilocc.
 2Il Consiglio di Stato informa annualmente, nell'ambito dei consuntivi, sull'applicazione dei nuovi dispositivi
 di inserimento.
-CAPITOLO III50)
+CAPITOLO III52)
 Finanziamento, rimborso e regresso
 Finanziamento
 1
-Art. 3251)
+Art. 3253)
 Le spese derivanti dall’applicazione di questa legge sono a carico dello Stato.
 2
 Il Comune di domicilio del beneﬁciario delle prestazioni di cui agli art. 18 e 20 partecipa alle relative spese
 e agli eventuali ricuperi nella misura del 20%.
 Art. 32a
 
-...52)
+...54)
 
 Obbligo di rimborso
 a) In generale
-Art. 3353) Le prestazioni assistenziali corrisposte a maggiorenni vanno rimborsate:
+Art. 3355) Le prestazioni assistenziali corrisposte a maggiorenni vanno rimborsate:
 a)
 quando vengono eﬀettuati dei versamenti a titolo di anticipo su prestazioni assicurative non ancora
 corrisposte, al momento in cui tali prestazioni saranno esigibili. L’autorità può parimenti esigere che le
@@ -306,34 +310,34 @@ c) in caso di eredità lasciata dal beneficiario deceduto.
 b) …
 Art. 34
 
-…54)
+…56)
 
 c) Esclusione
-Art. 3555) 1Non vi è obbligo di rimborso:
+Art. 3557) 1Non vi è obbligo di rimborso:
 a) per il beneficiario di prestazioni assistenziali da lui ottenute prima dell’età di 18 anni compiuti;
-b) …56)
+b) …58)
 c) per le prestazioni assistenziali ottenute nel quadro dell’inserimento sociale e professionale previsto dal
 Capitolo IIa.
 2In caso di esecuzione parziale del contratto di inserimento di cui all’art. 31b, l’unità amministrativa
 designata può chiedere il rimborso corrispondente della prestazione assistenziale ottenuta.
 Il regolamento stabilisce condizioni e modalità.
-d) Prestazioni ottenute indebitamente 57)
-Art. 3658) Le prestazioni indebitamente percepite vanno restituite alle condizioni di cui all’art. 26 Laps.
+d) Prestazioni ottenute indebitamente 59)
+Art. 3660) Le prestazioni indebitamente percepite vanno restituite alle condizioni di cui all’art. 26 Laps.
 Regresso
 1. Verso il coniuge
+
 Art. 37
 Le prestazioni assistenziali assegnate a uno dei coniugi devono essere rimborsate allo Stato
 dall’altro, nella misura o alle condizioni alle quali lo stesso vi era obbligato secondo il Codice civile.
 2. Verso altri parenti
 a) In generale
-
 Art. 38
 I parenti obbligati all’assistenza secondo l’art. 328 del Codice civile devono rimborsare allo Stato
 le prestazioni assistenziali nella misura e alle condizioni alle quali possono esservi tenuti a norma dell’art.
 329 del Codice medesimo.
 b) Protezione della maternità, dell’infanzia,
 della fanciullezza e dell’adolescenza
-1 59)
+1 61)
 Art. 39
 …
 2Il diritto di regresso per le spese anticipate al minorenne di età inferiore ai 16 anni può essere fatto valere
@@ -344,16 +348,16 @@ L’erede, il legatario o il donatario che proﬁttano dell’eredità, rispetti
 donazione, sono tenuti a rimborsare allo Stato le prestazioni assistenziali concesse al “de cuius”,
 rispettivamente al donatore.
 Disposizioni procedurali per il rimborso e il regresso
-a) Procedura60)
+a) Procedura62)
 1
-Art. 4161)
+Art. 4163)
 Il diritto di rimborso viene fatto valere mediante decisione nei confronti del beneﬁciario della
 prestazione assistenziale.
 2
 Il diritto di regresso viene esercitato mediante azione civile davanti al giudice ordinario secondo la
 procedura prevista dal Codice civile svizzero.
 b) Prescrizione
-Art. 4262)
+Art. 4264)
 Il diritto di rimborso e l’azione di regresso si prescrivono dopo un anno dal giorno in cui
 l’Autorità cantonale ha avuto conoscenza dei diritti dello Stato e, in ogni caso, dopo cinque anni dal giorno
 in cui la prestazione assistenziale è stata corrisposta.
@@ -378,12 +382,12 @@ Art. 46
 Il Consiglio di Stato esercita la vigilanza superiore nel campo dell’assistenza sociale.
 Art. 47
 
-…63)
+…65)
 
 Dipartimento: Compiti
 a) In generale
 1
-Art. 4864)
+Art. 4866)
 Il Dipartimento designato dal Consiglio di Stato (qui abbreviato: Dipartimento) è l’Autorità
 cantonale competente in materia di assistenza sociale.
 2
@@ -392,8 +396,11 @@ a) stabilisce la soglia d’intervento di cui all’art. 19;
 b)
 decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure sulle
 relative modificazioni;
-c) vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
+
+c)
 d)
+
+vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
 emana le decisioni di rimborso e promuove le azioni di regresso, rappresenta lo Stato nelle relative
 cause giudiziarie in materia di assistenza, ed è l’Autorità competente a stare in giudizio, secondo
 l’articolo 329 del Codice civile, contro i parenti tenuti a obblighi assistenziali.
@@ -412,15 +419,15 @@ Art. 50
 I conﬂitti di competenza tra i Dipartimenti sono decisi dal Consiglio di Stato, d’uﬃcio o a seguito
 di reclamo della parte interessata.
 Ruolo del Comune
-1. In generale65)
-Art. 5166) Il Comune partecipa alla politica del sostegno sociale e dell’inserimento assumendo compiti di:
+1. In generale67)
+Art. 5168) Il Comune partecipa alla politica del sostegno sociale e dell’inserimento assumendo compiti di:
 a) informazione e consulenza;
 b) aiuti puntuali; ai sensi dell’art. 53, cpv. 2;
 c) spese di sepoltura;
 d) inserimento.
 2. In particolare
-a) Informazione e consulenza67)
-Art. 5268) Il Comune:
+a) Informazione e consulenza69)
+Art. 5270) Il Comune:
 a) informa il cittadino sulle prestazioni assistenziali e sulle altre prestazioni sociali prioritarie erogate dal
 Cantone sulla base della Laps, e sulle condizioni per accedervi;
 b) mette a disposizione del richiedente la documentazione e i moduli utili per l’inoltro delle domande di
@@ -435,23 +442,23 @@ e)
 può assumere, d’intesa con i servizi cantonali preposti, il compito di erogare al beneﬁciario la
 prestazione assistenziale assegnata dal Cantone, ricevendone poi il rimborso integrale.
 f) formula all’attenzione del Cantone un preavviso, di principio vincolante, relativamente alle prestazioni di
-cui agli art. 18 e 20.69)
-b) Aiuti puntuali70)
+cui agli art. 18 e 20.71)
+b) Aiuti puntuali72)
 1
-Art. 5371)
+Art. 5373)
 Il Comune informa il cittadino che richiede prestazioni puntuali sulle organizzazioni private che
 gli possono offrire il sostegno necessario, e lo aiuta ad inoltrare la relativa richiesta.
 2
 Il Comune può assumere in proprio la responsabilità e l’onere ﬁnanziario di richieste puntuali di sostegno
 sociale presentate da suoi cittadini in situazione momentanea di bisogno.
-c) Spese di sepoltura72)
-Art. 5473)
+c) Spese di sepoltura74)
+Art. 5475)
 Il Comune provvede alle spese di sepoltura di suoi cittadini non beneﬁciari di prestazioni
 assistenziali cantonali, deceduti senza lasciare risorse suﬃcienti a coprire tali spese. È riservato il regresso
 su parenti tenuti all’obbligo di assistenza secondo l’art. 328 del CCS.
-d) Inserimento74)
+d) Inserimento76)
 1
-Art. 5575)
+Art. 5577)
 Il Comune si adopera per oﬀrire ai suoi cittadini beneﬁciari di prestazioni assistenziali cantonali
 contratti di inserimento sociale e professionale ai sensi del Capitolo IIa della presente legge nella sua
 amministrazione, nei suoi istituti o nelle sue aziende, o in aziende e istituti consortili.
@@ -459,10 +466,10 @@ amministrazione, nei suoi istituti o nelle sue aziende, o in aziende e istituti 
 Nel caso di contratti di inserimento professionale che si svolgono nell’amministrazione o nelle aziende del
 Comune, esso assume le corrispondenti spese organizzative e di inquadramento, come pure una quota del
 costo del lavoro (salario sociale corrisposto al beneﬁciario e relativi oneri sociali) pari, al minimo, agli oneri
-sociali a carico del datore di lavoro.
-Art. 56-57 …76)
-Ripartizione dei compiti
 
+sociali a carico del datore di lavoro.
+Art. 56-57 …78)
+Ripartizione dei compiti
 Art. 58
 Il regolamento d’applicazione della legge precisa l’organizzazione, segnatamente la ripartizione
 dei compiti tra gli organi del Dipartimento.
@@ -470,7 +477,7 @@ CAPITOLO V
 Procedura
 Domanda
 1
-Art. 5977)
+Art. 5979)
 La domanda di prestazioni assistenziali inoltrata da una persona domiciliata nel cantone deve
 essere presentata secondo la procedura coordinata di applicazione della Laps.
 2
@@ -481,7 +488,7 @@ II richiedente può farsi rappresentare da una persona di fiducia.
 
 Esame e decisione
 1
-Art. 6078)
+Art. 6080)
 Il Dipartimento decide sulle domande di prestazioni assistenziali.
 2
 Per le domande di prestazioni di cui agli art. 18 e 20 il Dipartimento decide in base ad un preavviso del
@@ -489,33 +496,36 @@ Comune di domicilio del beneficiario che ha, di principio, carattere vincolante.
 3
 La decisione motivata in forma scritta e con l’indicazione dei rimedi giuridici è notiﬁcata al richiedente o al
 suo rappresentante legale.
-Decorrenza79)
+Decorrenza81)
 1
-Art. 6180)
-Il diritto al pagamento delle prestazioni assistenziali e dell’anticipo alimenti decorre dal primo
-giorno del mese in cui è depositata la domanda.
+Art. 6182)
+Il diritto al pagamento delle prestazioni assistenziali decorre dal primo giorno del mese
+successivo il deposito della domanda.
 2
 L’autorità competente può tuttavia, per un periodo limitato, eﬀettuare versamenti retroattivi di prestazioni
 assistenziali speciali e di prestazioni assistenziali ordinarie se le circostanze o il particolare stato di bisogno
 del richiedente lo giustificano.
+3
+Il diritto al pagamento dell’anticipo alimenti decorre dal primo giorno del mese in cui è depositata la
+domanda.
 Art. 62
 
-…81)
+…83)
 
 Anticipi
 1In casi urgenti o di particolare bisogno dell’interessato gli organi dell’assistenza sociale, previa
 Art. 63
 sommaria indagine, possono assegnare anticipi o altre prestazioni, impregiudicata la decisione sulla
 domanda.
-2 82)
+2 84)
 …
 Art. 64
 
-…83)
+…85)
 
-Rimedi di diritto84)
+Rimedi di diritto86)
 1
-Art. 6585)
+Art. 6587)
 Contro la decisione concernente l’erogazione, il rimborso e la restituzione di prestazioni
 assistenziali sono dati i rimedi di diritti di cui all’art. 33 Laps.
 2
@@ -531,6 +541,7 @@ a) In generale
 1Il richiedente, rispettivamente l’assistito, è tenuto a dare agli organi dell’assistenza sociale ogni
 Art. 67
 informazione utile sulle sue condizioni personali e ﬁnanziarie; esso deve produrre, a richiesta, ogni
+
 documento e permettere ai rappresentanti degli organi dell’assistenza l’accesso alla sua abitazione.
 2A richiesta, l’interessato deve svincolare ogni Autorità, ente privato o pubblico e ogni terzo in genere dal
 segreto d’ufficio, rispettivamente dal segreto professionale.
@@ -538,14 +549,13 @@ b) In particolare
 1L’assistito è tenuto a segnalare immediatamente agli organi dell’assistenza sociale ogni
 Art. 68
 cambiamento intervenuto nelle sue condizioni personali o ﬁnanziarie tale da implicare la modiﬁcazione, la
-
 riduzione o la soppressione delle prestazioni assistenziali.
 2L’assistito è tenuto a segnalare tempestivamente agli organi dell’assistenza sociale l’eventuale suo
 cambiamento di domicilio, come pure l’eventuale sua intenzione di soggiorni prolungati fuori del luogo di
 domicilio.
 Art. 69
 
-…86)
+…88)
 
 Norme di applicazione
 Art. 70
@@ -559,18 +569,18 @@ e dell’adolescenza
 Art. 71
 L’art. 11 della legge per la protezione della maternità, dell’infanzia, della fanciullezza e
 dell’adolescenza del 15 gennaio 1963 è abrogato e sostituito dal seguente:
-Art. 1187)
+Art. 1189)
 b) Legge sull’assicurazione obbligatoria e facoltativa contro le
 malattie
 Art. 72
 L’art. 49 della legge sull’assicurazione obbligatoria e facoltativa contro le malattie del 7 novembre
 1962 è abrogato e sostituito dal seguente:
-Art. 4988)
+Art. 4990)
 c) Legge sulle collette e sul fondo cantonale di beneficienza
-Art. 7389)
+Art. 7391)
 Il titolo della legge sulle collette e sul fondo cantonale di beneﬁcienza dell’8 ottobre 1952 è
 modificato come segue:
-Art. 6 terzo capoverso90)
+Art. 6 terzo capoverso92)
 Norme abrogative
 Art. 74
 Sono abrogati:
@@ -596,18 +606,18 @@ c) Domande e ricorsi
 1Le norme di questa legge si applicano a tutte le domande di assistenza presentate dopo la sua
 Art. 77
 entrata in vigore; le domande presentate in antecedenza sono disciplinate dalle norme della legge anteriore
+
 salvo che la presente sia più favorevole agli interessati.
 2I ricorsi pendenti in materia d’assistenza sono istruiti e decisi conformemente alla legge sin qui in vigore e
 dall’Autorità ﬁnora competente; i ricorsi presentati contro decisioni del Dipartimento, prese prima dell’entrata
 in vigore di questa legge, sono soggetti alle norme applicabili al momento della decisione.
 3Le domande di sussidio al fondo cantonale di beneﬁcenza non ancora decise all’entrata in vigore di questa
 legge sono trattate come domande d’assistenza.
-
 Pubblicazione ed entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Art. 78
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore. 91)
+2Il Consiglio di Stato fissa la data dell’entrata in vigore. 93)
 
 N:B: Norma transitoria
 - BU 1997, 251.
@@ -719,11 +729,12 @@ Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; preced
 1979, 233.
 27)
 
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Cifra introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
 
 28)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU
-1979, 233.
+
+Lett. introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
+
 29)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -736,37 +747,36 @@ Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; preced
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 32)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; introdotto dalla L
-3.10.1994 - BU 1995, 165.
+Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU
+1979, 233.
 33)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 34)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU
-1979, 233.
+Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; introdotto dalla L
+3.10.1994 - BU 1995, 165.
 35)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 36)
+Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU
+1979, 233.
+37)
+
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+
+38)
 Art. introdotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione:
 BU 1985, 7.
-37)
+39)
 
 Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
-38)
-
-Capitolo introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
-
-39)
-
-Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
-
 40)
 
-Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
+Capitolo introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 41)
 
@@ -778,7 +788,7 @@ Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 43)
 
-Cpv. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 44)
 
@@ -786,15 +796,15 @@ Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 45)
 
-Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
+Cpv. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 46)
 
-Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
+Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 47)
 
-Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
+Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 
 48)
 
@@ -806,54 +816,54 @@ Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 
 50)
 
-Norma transitoria: in vigore dal 1.1.1996 - BU 1997, 251; testo completo nota a fine legge.
+Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 
 51)
+
+Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
+
+52)
+
+Norma transitoria: in vigore dal 1.1.1996 - BU 1997, 251; testo completo nota a fine legge.
+
+53)
 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modiﬁca:
 BU 2003, 39.
-52)
+54)
 Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; precedenti modiﬁche:
 BU 1981, 35; BU 1997, 459.
-53)
+55)
 Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modiﬁca:
 BU 1997, 250.
-54)
+56)
 
 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
-55)
+57)
 Art. modiﬁcato dalla L 14.4.1997; in vigore dal 1.1.1996 - BU 1997, 250; precedente modiﬁca:
 BU 1995, 165.
-56)
+58)
 
 Lett. abrogata dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457.
 
-57)
+59)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
-58)
-
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-
-59)
-Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modiﬁca:
-BU 1997, 250.
 60)
 
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 61)
-
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-
+Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modiﬁca:
+BU 1997, 250.
 62)
 
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 63)
 
-Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 64)
 
@@ -861,7 +871,7 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 65)
 
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 66)
 
@@ -877,15 +887,15 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 69)
 
-Lett. introdotta dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69.
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 70)
 
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 71)
 
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Lett. introdotta dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69.
 
 72)
 
@@ -900,59 +910,56 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 75)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modiﬁca:
-BU 2000, 385.
-76)
-
-Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-
-77)
 
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
-78)
-
-Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modiﬁca:
-
-BU 2003, 39.
-79)
+76)
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
-80)
+77)
+Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modiﬁca:
+BU 2000, 385.
+78)
+
+Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+
+79)
 
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
+80)
+Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modiﬁca:
+BU 2003, 39.
 81)
 
-Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 82)
-
-Cpv. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-
+Art. modiﬁcato dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386; precedente modiﬁca:
+BU 2003, 39.
 83)
 
 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 84)
 
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Cpv. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 85)
-Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; introdotto dalla L
-2.5.1995 - BU 1995, 165.
-86)
 
 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
+86)
+
+Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+
 87)
-
-Le modifiche qui appresse sono inserite nella L menzionata.
-
+Art. modiﬁcato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; introdotto dalla L
+2.5.1995 - BU 1995, 165.
 88)
 
-Le modifiche qui appresse sono inserite nella L menzionata.
+Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 
 89)
 
@@ -963,5 +970,13 @@ Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
 
 91)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+92)
+
+Le modifiche qui appresse sono inserite nella L menzionata.
+
+93)
 
 Entrata in vigore: 1° gennaio 1972 - BU 1971, 443.
