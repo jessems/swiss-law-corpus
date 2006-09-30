@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20060701-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 11. Juli 2006)
+vom 31. August 1983 (Stand am 3. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -3510,7 +3510,7 @@ Arbeitslosenversicherung
 Art. 95
 
 Auszahlung der Leistungen und Vorschuss
-(Art. 19 ATSG, 59c Abs.1 und 68 AVIG)240
+(Art. 19 ATSG, 59c Abs. 1 und 68 AVIG)240
 
 1 Für die Frist zur Einreichung des Gesuches um einen Pendlerkostenbeitrag oder
 
@@ -3967,7 +3967,7 @@ Art. 106278
 
 Eingefügt durch Ziff. I der V vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 3591).
-Siehe auch Art. 131a hiernach
+Siehe auch Art. 131a hiernach.
 SR 952.0
 Fassung gemäss Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132).
@@ -5128,7 +5128,6 @@ jedoch bis zum 31. Dezember 1997.
 
 AVIG in der Fassung der Änderung vom 23. Juni 1995355 tritt nach Massgabe von
 Absatz 1 der vorliegenden Übergangsbestimmung in Kraft.
-
 349
 350
 351
@@ -5185,13 +5184,14 @@ Region MS 103
 30. September 2006
 
 Kanton Waadt
+Region MS 084
 
 50 Jahre und älter
 
 120
 
-1. Juli 2006 –
-30. September 2006
+1. Oktober 2006–
+31. März 2007
 
 356
 
@@ -5199,4 +5199,5 @@ Kanton Waadt
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch
 Ziff. II der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. II der V vom
-16. Juni 2006 (AS 2006 2489).
+16. Juni 2006 (AS 2006 2489). Bereinigt gemäss Ziff. I der V vom 13. Sept. 2006
+(2006 3945).
