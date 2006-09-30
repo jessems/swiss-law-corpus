@@ -4,8 +4,8 @@ sr: "412.106.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/600"
 title: "Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP)"
 lang: "fr"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20050930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20050930-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/600/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-600-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
