@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la faculté des sciences"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/54507/fr"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/54509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juin
 
 Règlement
 d’études et d’examens de la faculté des sciences
+
+Etat au
+er
+1 octobre 2006
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -129,7 +133,7 @@ Bachelor of science
 Bachelor of
 science
 
-Art. 5 1La filière du Bachelor of science doit permettre à toute personne
+Art. 55) 1La filière du Bachelor of science doit permettre à toute personne
 candidate d'acquérir une solide formation de base dans une ou plusieurs
 discipline/s en sciences. En outre, le bachelor est la condition d'accès à la
 filière du master.
@@ -145,14 +149,16 @@ e) Bachelor of science, orientation informatique;
 f) Bachelor of science, orientation physique;
 g) Bachelor of science, orientation micro et nanosciences;
 h) Bachelor of science, orientation pluridisciplinaire:
-– voie généraliste;
-– voie sciences de la nature;
-– voie chimie et physique;
+– voie sciences de la nature
+5)
+
 2
 
+Teneur selon A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005
+
 416.320
-– voie sciences et sport;
-– voie ethnologie et biologie;
+– voie sciences et sport
+– voie ethnologie et biologie
 – voie sciences et branche hors faculté à choix.
 Conditions
 d'admission
@@ -715,11 +721,11 @@ deux ans à partir de son immatriculation. La validité de ces crédits est soum
 aux règles du chapitre 4 du présent règlement.
 Directeur de thèse
 
-Art. 37 Le directeur de thèse doit être choisi parmi les professeurs ordinaires,
-les professeurs extraordinaires, les professeurs associés ou les directeurs de
-recherches de la faculté. Le Conseil de faculté, sur préavis du décanat, peut
-autoriser une personne n’appartenant pas à l’une de ces catégories à
-fonctionner comme codirecteur de thèse.
+Art. 376) Le directeur de thèse doit être choisi parmi les professeurs
+ordinaires, les professeurs extraordinaires, les professeurs assistants ou les
+directeurs de recherche de la faculté. Le décanat peut autoriser une personne
+n'appartenant pas à l'une de ces catégories à fonctionner comme directeur ou
+co-directeur de thèse.
 
 Langue de la
 thèse
@@ -732,7 +738,7 @@ Remise du
 manuscrit et jury
 de thèse
 
-Art. 39 1Le candidat doit remettre au directeur de thèse un manuscrit
+Art. 397) 1Le candidat doit remettre au directeur de thèse un manuscrit
 résumant les résultats de ses travaux de recherche. Ce manuscrit peut
 comprendre des publications faites ou en cours.
 2
@@ -742,14 +748,20 @@ l'achèvement du travail et propose le jury de thèse. La composition du jury es
 arrêtée par le décanat.
 3
 
-Le jury de thèse comprend quatre membres au moins, dont le directeur de
-thèse, un membre du corps professoral de la faculté, un membre du corps
-professoral d’une haute école universitaire suisse et un expert externe titulaire
-d’un doctorat.
+Le jury de thèse est composé de trois membres au moins, tous titulaires d'un
+doctorat. Le directeur et, le cas échéant, le codirecteur de thèse en font partie.
+
+6)
+7)
 
 10
 
+Teneur selon et A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+Teneur selon A du 25 avril 2006 (FO 2006 N° 70) avec effet au 1er octobre 2006
+
 416.320
+Le jury de thèse doit comprendre au moins deux membres internes à
+l'Université de Neuchâtel et un expert externe à l'Université de Neuchâtel.
 4
 
 Lorsque le jury de thèse a été désigné, le candidat remet son curriculum vitae
@@ -779,6 +791,7 @@ publique
 
 membres du jury au moins. Elle a lieu en dehors des sessions d’examens. Le
 doyen peut accorder des dérogations.
+
 2
 
 Avec l'approbation du décanat, le doyen peut dispenser un expert externe à
@@ -824,12 +837,11 @@ dispositions en vigueur édictées par le service des bibliothèques.
 
 L'impression peut être effectuée in extenso sur support papier, numérique,
 électronique ou sous forme d'un ou de plusieurs articles. Ces articles doivent
-représenter l'essentiel du travail de thèse. Le directeur de thèse est
-responsable du choix des articles.
-
 11
 
 416.320
+représenter l'essentiel du travail de thèse. Le directeur de thèse est
+responsable du choix des articles.
 3
 
 Les tirés à part sont réunis dans un dossier qui porte le titre, le nom de
@@ -931,7 +943,7 @@ loi sur l'Université, du 5 novembre 2002.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), est applicable.
+19798), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -981,7 +993,7 @@ Les étudiants ayant basculé dans le système de Bologne et ayant réussi tous
 les examens de leur 3e année en juin 2004 ou ultérieurement se verront
 attribuer des titres de bachelor. Les étudiants étant plus avancés dans leur
 cursus se verront attribuer uniquement des masters à la fin de leurs études.
-5)
+8)
 
 RSN 152.130
 
@@ -994,6 +1006,18 @@ Les étudiants ayant demandé de poursuivre leurs études selon leur ancien
 plan d’études, conformément à l’alinéa 3, ne sont pas soumis au présent
 règlement; le règlement auquel ils étaient soumis avant l’entrée en vigueur du
 présent règlement leur reste applicable dans sa totalité.
+Disposition
+transitoire
+concernant la
+modification du
+14 juin 2005
+
+Art. 53a9) La modification du règlement d’études et d’examens de la faculté
+des sciences, du 22 juin 2004, entre en vigueur pour l’année académique
+2005-2006. Le Bachelor of science, orientation pluridisciplinaire, voie
+généraliste et voie chimie et physique, continueront à être délivrés aux
+étudiants qui avaient choisi cette orientation avant le 1er octobre 2005.
+
 Date de
 démarrage des
 différentes filières
@@ -1035,4 +1059,8 @@ La filière suivante démarre en octobre 2006:
 Sanctionné par arrêté du chef du Département de l'instruction publique et des
 affaires culturelles, du 29 septembre 2004.
 
+9)
+
 14
+
+Introduit par A du 14 juin 2005 (FO 2007 N° 3) avec effet au 1er octobre 2005
