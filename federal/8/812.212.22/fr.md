@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20050601-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,15 @@ de l’Institut suisse des produits thérapeutiques
 sur les exigences relatives à l’autorisation de mise
 sur le marché des médicaments
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
-du 9 novembre 2001 (Etat le 17 mai 2005)
+du 9 novembre 2001 (Etat le 12 septembre 2006)
 
 L’Institut suisse des produits thérapeutiques (institut),
-vu les art. 11, al. 3, 17, al. 2, 60 et 82, al. 2, de la loi du 15 décembre 2000
-sur les produits thérapeutiques (LPTh)1,
-vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce2,
+vu les art. 11, al. 3, 17, al. 2, et 60 de la loi du 15 décembre 2000 sur les produits
+thérapeutiques (LPTh)1,
+vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
+suisse des produits thérapeutiques2,
+vu la loi fédérale du 6 octobre 1995 sur les entraves techniques
+au commerce3,4
 arrête:
 
 Section 1
@@ -32,15 +35,42 @@ Art. 1
 
 Objet
 
-La présente ordonnance règle les exigences relatives à l’autorisation de mise sur le
+1 La présente ordonnance règle les exigences relatives à l’autorisation de mise sur le
+
 marché des médicaments prêts à l’emploi, à leur étiquetage et à leur information,
 ainsi qu’à la libération officielle des lots.
+2 Sont réservées les dispositions particulières s’appliquant aux médicaments com-
+
+plémentaires et phytothérapeutiques en vertu de l’ordonnance de l’Institut suisse des
+produits thérapeutiques du 22 juin 2006 sur l’autorisation des médicaments complémentaires et des phytomédicaments (OAMédcophy)5.6
 Art. 2
 
 Conditions générales
 
 La demande d’autorisation de mise sur le marché doit comprendre une documentation complète, reflétant l’état des connaissances techniques et scientifiques et prouvant la qualité, la sécurité et l’efficacité du médicament. Font également partie de la
 documentation complète:
+RO 2001 3437
+1
+RS 812.21
+2
+RS 812.216
+3
+RS 946.51
+4
+Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+5
+RS 812.212.24
+6
+Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
+(RO 2006 3587).
+
+1
+
+812.212.22
+
+Substances thérapeutiques
+
 a.
 
 les données et documents administratifs généraux (y compris les projets de
@@ -51,18 +81,6 @@ b.
 
 les récapitulations des documentations requises aux art. 3 à 6 ou aux art. 7 à
 11 pour les médicaments à usage vétérinaire.
-
-RO 2001 3437
-1
-RS 812.21
-2
-RS 946.51
-
-1
-
-812.212.22
-
-Substances thérapeutiques
 
 Section 2
 Exigences concernant la documentation requise pour l’autorisation de
@@ -129,6 +147,10 @@ ont été organisées et réalisées de manière conforme à l’état des conna
 2 Elle comprendra en particulier les données et documents relatifs aux aspects sui-
 
 vants:
+2
+
+Exigences relatives aux médicaments
+
 a.
 
 pharmacodynamique;
@@ -145,15 +167,11 @@ d.
 
 écotoxicité.
 
+812.212.22
+
 3 L’institut peut exiger des documents et des renseignements complémentaires.
 
-2
-
-Exigences relatives aux médicaments
-
 Art. 5
-
-812.212.22
 
 Documentation sur les essais cliniques
 
@@ -167,7 +185,8 @@ bonnes pratiques des essais cliniques;
 
 b.
 
-l’effet prophylactique ou thérapeutique, la tolérance clinique, le mode d’activité ainsi que les effets indésirables des médicaments à usage humain.
+l’effet prophylactique ou thérapeutique, la tolérance clinique, le mode
+d’activité ainsi que les effets indésirables des médicaments à usage humain.
 
 2 Elle comprendra les données et documents relatifs aux aspects suivants:
 
@@ -213,6 +232,12 @@ la preuve que tous les principes actifs contenus dans l’association sont médi
 
 2 L’institut peut exiger des documents et des renseignements complémentaires.
 
+3
+
+812.212.22
+
+Substances thérapeutiques
+
 Section 3
 Exigences concernant la documentation requise pour l’autorisation de
 mise sur le marché des médicaments à usage vétérinaire
@@ -232,11 +257,6 @@ composition qualitative et quantitative de tous les composants;
 b.
 
 procédé de fabrication;
-3
-
-812.212.22
-
-Substances thérapeutiques
 
 c.
 
@@ -285,6 +305,8 @@ usage vétérinaire.
 
 3 La documentation sur l’innocuité comprendra en particulier les données et documents relatifs aux aspects suivants:
 
+4
+
 a.
 
 pharmacologie;
@@ -293,6 +315,8 @@ b.
 
 toxicologie;
 
+Exigences relatives aux médicaments
+
 c.
 
 immunotoxicité;
@@ -300,6 +324,8 @@ immunotoxicité;
 d.
 
 observations sur l’homme.
+
+812.212.22
 
 4 L’institut peut exiger des documents et des renseignements complémentaires.
 
@@ -313,14 +339,9 @@ sur des animaux de rente
 doivent en outre permettre d’apprécier les aspects suivants:
 a.
 
-4
-
 les effets potentiellement nuisibles pour l’homme, inhérents aux résidus du
-principe actif dans les denrées alimentaires provenant d’animaux traités, ainsi que les inconvénients inhérents à ces résidus dans la fabrication industrielle des denrées alimentaires;
-
-Exigences relatives aux médicaments
-
-812.212.22
+principe actif dans les denrées alimentaires provenant d’animaux traités,
+ainsi que les inconvénients inhérents à ces résidus dans la fabrication industrielle des denrées alimentaires;
 
 b.
 
@@ -364,13 +385,28 @@ des substances-mères ou de leurs métabolites.
 
 une documentation qui rende compte des études sur l’innocuité, l’efficacité et la
 durée d’immunité du vaccin chez l’animal auquel il est destiné.
-Art. 10
+Art. 107
 
 Concentrations maximales et délais d’attente
 
-Pour les denrées alimentaires d’origine animale, il convient de spécifier les concentrations maximales fixées dans l’ordonnance du 26 juin 1995 sur les substances
-étrangères et les composants3. Sur la base de ces concentrations maximales et de la
-documentation détaillée aux art. 8 et 9, on proposera des délais d’attente.
+Pour les médicaments destinés aux animaux de rente, il convient de démontrer que
+ceux-ci ne contiennent que des principes actifs pour lesquels la législation sur les
+denrées alimentaires prévoit des concentrations maximales ou qui sont mentionnés
+dans les listes a et b de l’annexe 2 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV)8. Sur la base des concentrations maximales ou des
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+RS 812.212.27
+
+5
+
+812.212.22
+
+Substances thérapeutiques
+
+restrictions mentionnées dans la liste b de l’annexe 2 OMédV, ainsi que de la documentation détaillée aux art. 8 et 9, on proposera des délais d’attente.
 Art. 11
 
 Documentation sur les études précliniques et les essais cliniques
@@ -387,8 +423,6 @@ la tolérance.
 
 2 La documentation sur les essais cliniques doit permettre de démontrer:
 
-3
-
 a.
 
 que les essais cliniques ont été pratiqués sur toutes les espèces animales à
@@ -398,14 +432,6 @@ b.
 
 que les études sur les animaux ont été effectuées dans le respect des prescriptions et des recommandations visant à garantir à la fois la protection des
 animaux utilisés et l’obtention de résultats irréprochables;
-
-RS 817.021.23
-
-5
-
-812.212.22
-
-Substances thérapeutiques
 
 c.
 
@@ -435,9 +461,28 @@ Art. 12
 Textes et données devant figurer sur les récipients et le matériel
 d’emballage
 
-1 Les textes et données définis à l’annexe 1 doivent figurer sur les récipients et le
+1 Les textes et les données définis à l’annexe 1 doivent figurer sur les récipients et le
 
-matériel d’emballage.
+matériel d’emballage.9
+1bis On tiendra compte, pour les médicaments de la médecine complémentaire sans
+indication qui sont autorisés au sens des chap. 2 et 3 OAMédcophy10, des dispositions d’étiquetage spéciales mentionnées aux annexes 1a et 1b.11
+
+9
+10
+11
+
+6
+
+Nouvelle teneur selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+RS 812.212.24
+Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
+(RO 2006 3587).
+
+Exigences relatives aux médicaments
+
+812.212.22
+
 2 Les médicaments à usage humain contenant de l’alcool sont soumis aux exigences
 
 particulières définies à l’annexe 2.
@@ -472,12 +517,6 @@ l’annexe 5, en fonction des catégories de médicaments.
 2 Il peut, sur autorisation de l’institut, renoncer à joindre une notice d’emballage au
 
 sens de l’al. 1 lorsqu’il s’agit de formes galéniques exclusivement destinées à être
-6
-
-Exigences relatives aux médicaments
-
-812.212.22
-
 administrées par le médecin ou le dentiste (p. ex. injections, perfusions). La notice
 d’emballage sera alors remplacée par l’information destinée aux professionnelle au
 sens de l’art. 13.
@@ -502,7 +541,13 @@ Dérogations
 
 En cas d’exception justifiée, l’institut peut fixer des exigences spéciales concernant
 l’information sur le médicament.
+
+7
+
+812.212.22
 Art. 17
+
+Substances thérapeutiques
 
 Transmission des textes à l’institut
 
@@ -538,13 +583,7 @@ la sécurité des médicaments l’exige.
 3 L’institut décide si un médicament est soumis à la libération officielle des lots au
 
 moment de l’octroi de l’autorisation de mise sur le marché.
-
-7
-
-812.212.22
 Art. 19
-
-Substances thérapeutiques
 
 Demande
 
@@ -580,35 +619,27 @@ lots libérés par l’institut.
 3 Par ailleurs, il doit annoncer chaque année à l’institut la quantité de médicaments
 
 immunologiques à usage humain distribués par ses soins en Suisse.
+8
 
-Section 5a4 Modifications au sens des art. 10 à 12 OMéd
+Exigences relatives aux médicaments
+
+812.212.22
+
+Section 5a12 Modifications au sens des art. 10 à 12 OMéd
 Art. 22a
 Les modifications soumises à approbation au sens de l’art. 10, al. 3, de l’ordonnance
-du 17 octobre 2001 sur les médicaments (Oméd)5, les modifications soumises à
+du 17 octobre 2001 sur les médicaments (Oméd)13, les modifications soumises à
 l’obligation d’annoncer au sens de l’art. 11, al. 3, Oméd, ainsi que les modifications
 essentielles nécessitant une nouvelle procédure d’autorisation, sont précisées aux
 annexes 7 à 9.
 
-4
-5
-
-8
-
-Introduite par le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
-1er nov. 2002 (RO 2002 3660).
-RS 812.212.21
-
-Exigences relatives aux médicaments
-
 Section 6
 
-Disposition transitoire et dispositions finales6
+Disposition transitoire et dispositions finales14
 
 Art. 23
 
 Inspections
-
-812.212.22
 
 1 L’institut peut en tout temps effectuer des inspections axées sur le produit, s’il le
 
@@ -616,8 +647,8 @@ juge nécessaire.
 2 Les inspections à l’étranger et les attributions des inspecteurs sont définies aux
 
 art. 42, al. 2 et 3, et 43 de l’ordonnance du 17 octobre 2001 sur les autorisations dans
-le domaine des médicaments7.
-Art. 23a8
+le domaine des médicaments15.
+Art. 23a16
 
 Disposition transitoire
 
@@ -627,8 +658,15 @@ autorisation initiale pour un médicament enregistré auprès de l’Office inte
 de contrôle des médicaments ou auprès de l’Office fédéral de la santé publique, doit,
 avant l’échéance de l’enregistrement, avancer les preuves que son médicament
 répond non seulement aux conditions de prolongation au sens de l’art. 9, al. 2, de
-l’Oméd9, mais aussi aux nouvelles conditions instaurées par la LPTh et les ordonnances d’application afférentes.
+l’Oméd17, mais aussi aux nouvelles conditions instaurées par la LPTh et les ordonnances d’application afférentes.
 2 L’institut perçoit les émoluments suivants pour les médicaments à usage humain:
+
+12
+13
+14
+15
+16
+17
 
 a.
 
@@ -651,6 +689,20 @@ e.
 800 francs pour l’examen de l’information professionnelle de préparations
 originales.
 
+Introduite par le ch. I de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
+1er nov. 2002 (RO 2002 3660).
+RS 812.212.21
+Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+RS 812.212.1
+Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
+RS 812.212.21
+
+9
+
+812.212.22
+
+Substances thérapeutiques
+
 3 L’institut perçoit les émoluments suivants pour les médicaments à usage vétéri-
 
 naire:
@@ -671,29 +723,28 @@ d.
 400 francs pour l’examen de l’information professionnelle de préparations
 originales.
 
+4 Les nouvelles exigences relatives aux textes à apposer sur les récipients et le maté-
+
+riel d’emballage,ainsi qu’à l’information professionnelle et l’information destinée
+aux patients, doivent être appliquées dans un délai d’un an à compter de la date
+d’entrée en vigueur de la modification du 22 juin 2006.18
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002
 
-6
-7
-8
-9
+18
 
-Nouvelle teneur selon le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
-RS 812.212.1
-Introduit par le ch. I de l’O de l’institut du 3 juin 2002 (RO 2002 2502).
-RS 812.212.21
+10
 
-9
+Introduit par le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le 1er oct. 2006
+(RO 2006 3587).
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
-
-Annexe 1
+Annexe 119
 (art. 12, al. 1)
 
 Textes et données devant figurer sur les récipients et
@@ -707,9 +758,11 @@ Exigences générales
 pommade et comprimés, conditionnement sous bande, etc.) doivent figurer:
 a.
 
-la désignation, le cas échéant avec indication du dosage; l’indication quantitative du contenu de chaque conditionnement; pour les médicaments à
-usage vétérinaire, l’espèce animale à traiter ou l’indication «ad us. vet.» à
-titre distinctif par rapport aux médicaments à usage humain;
+la désignation, le cas échéant avec indication du dosage; la forme galénique
+et l’indication quantitative du contenu de chaque conditionnement; pour les
+médicaments à usage vétérinaire, l’espèce animale à traiter ou l’indication
+«ad us. vet.» à titre distinctif par rapport aux médicaments à usage humain,
+ainsi que, le cas échéant, le délai d’attente;
 
 b.
 
@@ -718,7 +771,8 @@ peut exiger qu’une substance soit déclarée sous une désignation donnée;
 
 c.
 
-le titulaire de l’autorisation;
+le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
+du commerce);
 
 d.
 
@@ -731,50 +785,71 @@ mises en garde, délai de carence, etc.);
 
 f.
 
-la date de péremption en clair et, en cas de besoin, le délai d’utilisation après
-la première ouverture du récipient ainsi que les indications de conservation;
+la date de péremption en clair, les indications de conservation (instructions
+de stockage) et, en cas de besoin, le délai d’utilisation après la première
+ouverture du récipient;
 
 g.
 
-l’estampille.
+le numéro d’autorisation;
+
+h.
+
+la mise en garde à propos des enfants et la mention invitant à observer les
+instructions de la notice jointe à l’emballage.
 
 2 Sur autorisation de l’institut, on peut exceptionnellement renoncer aux informa-
 
-tions exigées sous let. b, c, e, f et g lorsque toutes les indications précitées ne peuvent pas être mentionnées pour des motifs d’ordre technique (p. ex. s’il s’agit de
-petites ampoules).
+tions exigées sous let. b, c, e, f, g et h lorsque toutes les indications précitées ne
+peuvent pas être mentionnées pour des motifs d’ordre technique (p. ex. s’il s’agit de
+petites ampoules); cette règle s’applique également à l’indication du délai d’attente
+selon let. a.
 3 Si le médicament est mis sur le marché avec un emballage extérieur (p. ex. carton-
 
 nage), celui-ci sera muni des informations exigées à l’al. 1; dans ce cas, il est possible de renoncer à indiquer le numéro d’autorisation sur le récipient.
+
+19
+
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+
+11
+
+812.212.22
+
+Substances thérapeutiques
+
+4 Toute autre indication ou illustration n’est autorisée qu’à condition qu’elle soit en
+
+rapport direct avec l’utilisation du médicament, qu’elle soit essentielle pour la santé
+du patient et qu’elle ne soit pas en contradiction avec les dispositions fixées dans les
+annexes 4, 5.1, 5.2, 5.3 et 6 qui suivent.
 
 2
 
 Exigences particulières
 
-1 Lorsque le fabricant et le titulaire de l’autorisation ne sont pas les mêmes person-
+1 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
 
-nes, il est indispensable d’indiquer le nom du titulaire de l’autorisation en précisant
-son statut (p. ex. «titulaire de l’autorisation:», «distribué par:», «distribution:»).
-2 Lorsque le fabricant et le titulaire de l’autorisation sont identiques, on peut renon-
-
-cer à l’indication supplémentaire «fabrication» ou «distribution».
-
-10
-
-Exigences relatives aux médicaments
-
-812.212.22
-
+risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
+nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
+tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
+les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
+plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
+2 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
+l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
+désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
+par:» ou «fabrication et distribution:»).
 3 Lorsque les informations devant figurer sur les récipients destinés à être remis au
 
-consommateur ne peuvent pas être mentionnées in extenso pour des motifs d’ordre
-technique, il y a lieu de prévoir un emballage extérieur (p. ex. cartonnage) muni des
-informations exigées au ch. 1, al. 1.
+patient ne peuvent pas figurer in extenso pour des motifs d’ordre technique, il y a
+lieu de prévoir un emballage extérieur (p. ex. cartonnage) muni de toutes les informations exigées au ch. 1, al. 1.
 4 Ne sont pas admises les étiquettes facilement détachables ou les étiquettes perfo-
 
 rées dont la partie détachable comporte des informations exigées au ch. 1, al. 1.
-5 Les emballages dont le contenu est destiné à plusieurs consommateurs doivent être
+5 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
 
-subdivisés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux et aux pharmacies privées à usage vétérinaire. Les emballages individuels doivent répondre aux exigences stipulées aux ch. 1 et 2, al. 4. Les
+divisés en emballages individuels. Font exception les emballages destinés exclusivement aux hôpitaux et aux pharmacies privées à usage vétérinaire. Les emballages individuels doivent répondre aux exigences stipulées aux ch. 1 et 2, al. 4. Les
 médicaments à usage vétérinaire dont la plus petite unité de conditionnement autorisée est trop grande pour le traitement d’un seul animal doivent répondre aux exigences stipulées aux ch. 1, let. a, c, e et f, et 2, al. 4.
 
 3
@@ -786,13 +861,315 @@ Etiquetage de la catégorie de remise
 ou, à défaut, sur le récipient.
 2 La catégorie de remise doit figurer sur chaque emballage individuel.
 
-11
+12
+
+Exigences relatives aux médicaments
+
+812.212.22
+Annexe 1a20
+(art. 12, al. 1bis)
+
+Textes et données devant figurer sur les récipients
+et le matériel d’emballage des médicaments homéopathiques
+et anthroposophiques sans indication
+1
+
+Exigences
+
+1 Sur le récipient destiné à être remis (boîte, flacon, ampoule, tube pour pommade,
+
+etc.) et sur le matériel d’emballage (cartonnage, etc.) doivent figurer:
+
+20
+21
+
+a.
+
+la désignation, pour laquelle on respectera les critères suivants:
+1. pour les unitaires, on utilisera exclusivement le nom usuel du principe
+actif dans le secteur concerné (nomenclature selon les publications
+homéopathiques ou anthroposophiques spécialisées reconnues avec, en
+cas de divergence, mention entre parenthèses de la désignation selon la
+HAB, la Ph. F. ou la pharmacopée) et la dilution correspondante,
+2. pour les complexes, on utilisera exclusivement le nom usuel dans le
+secteur concerné d’au moins un composant principal, suivi d’un complément tel que «comp.» ou «complexe»; il est interdit d’utiliser une
+désignation identique à celle d’un autre complexe de même thérapeutique (homéopathie ou médecine anthroposophique) mais de composition différente,
+3. pour les sels de Schüssler (sels biochimiques), on utilisera exclusivement le nom latin de la matière première, y compris le numéro du sel
+concerné selon la liste des sels de Schüssler (liste SC, annexe 5 OAMédcophy21) pouvant faire l’objet d’une annonce, et la dilution correspondante;
+
+b.
+
+la mention «médicament homéopathique» ou «médicament homéopathiquespagyrique/spagyrique», «médicament anthroposophique» ou «médicament
+basé sur les connaissances anthroposophiques», «sel biochimique», «sel biochimique selon le Dr Schüssler» ou «sel minéral biochimique du Dr Schüssler», ou encore «préparation à base de Fleurs de Bach»;
+
+c.
+
+la forme galénique et la quantité contenue dans l’emballage unitaire;
+
+d.
+
+l’espèce animale cible ou la mention «ad us. vet.» pour les médicaments
+vétérinaires, afin de les distinguer des médicaments à usage humain, ainsi
+que, le cas échéant, le délai d’attente;
+
+e.
+
+la composition du médicament: déclaration aussi bien qualitative que quantitative de tous les composants actifs; la concentration des principes actifs
+homéopathiques doit être exprimée par la dilution correspondante (ou comIntroduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+RS 812.212.24
+
+13
 
 812.212.22
 
 Substances thérapeutiques
 
-Annexe 2
+me teinture-mère) et il faut indiquer les quantités de chaque dilution finale
+présente dans le produit fini; il convient en outre de mentionner systématiquement la pharmacopée de référence, le procédé de fabrication suivi et, le
+cas échéant, une spécification plus détaillée de la matière première (p. ex.
+partie de la plante) en complément (p. ex. Aralia racemosa e radice 3CH
+Ph. F, Anthoxantum odoratum e planta tota D4 HAB 3a); si, pour les unitaires, ces données sont déjà contenues dans le nom de la préparation, il n’est
+pas nécessaire de les rappeler dans la rubrique «Composition»; si le composant actif repose sur une monographie de substance de la HAB ou de la
+Ph. F., il suffit de préciser le nom de la Pharmacopée; pour les médicaments
+homéopathiques-spagyriques ou spagyriques, il faut indiquer en plus le procédé de fabrication spagyrique selon la HAB ou selon un procédé de fabrication reconnu par l’institut (p. ex. spagyrique selon Zimpel, spagyrique selon
+Krauss, spagyrique selon Pekana); la déclaration des excipients selon
+l’annexe 3 OEMéd ou comme déclaration complète de tous les excipients,
+compte tenu des dispositions mentionnées à l’annexe 3 OEMéd; pour les
+médicaments contenant de l’alcool et administrés par voie orale, il y a lieu
+de respecter les dispositions fixées dans l’annexe 2, ch. 2 OEMéd;
+f.
+
+le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
+du commerce);
+
+g.
+
+le signe distinctif de chaque lot de fabrication (numéro de lot);
+
+h.
+
+le texte obligatoire: «destiné à la thérapie individuelle, application et posologie selon instructions du spécialiste conseil», à titre facultatif;
+
+i.
+
+les informations médicales indispensables à une utilisation correcte (p. ex.
+«destiné à l’usage externe», «à avaler», «pour injection s.c.»);
+
+j.
+
+les substances figurant dans la liste des substances homéopathiques et
+anthroposophiques susceptibles d’être annoncées (liste SHA, annexe 4 OAMédcophy) ainsi que toute autre limitation d’emploi connue ou mise en
+garde éventuelle; à l’exclusion de données sur le champ d’application ou les
+posologies recommandées;
+
+k.
+
+la date de péremption en clair, les indications de conservation (instructions
+de stockage) et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
+
+l.
+
+le numéro d’autorisation.
+
+2 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
+
+risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
+nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
+tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
+les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
+plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
+
+14
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
+l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
+désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
+par:» ou «fabrication et distribution:»).
+4 Lorsque les informations devant figurer sur le récipient destiné à être remis au
+
+patient et telles que mentionnées dans l’al. 1 ne peuvent pas figurer in extenso pour
+des motifs d’ordre technique, il est possible de renoncer aux indications énoncées
+aux let. c à e, h à j et l, dans ce cas, il convient toutefois d’indiquer toutes les informations selon let. a à l sur un emballage extérieur (p. ex. un cartonnage).
+5 Si toutes les informations telles que mentionnées aux let. a à l peuvent figurer sur
+
+les récipients destinés à être remis, il est possible de renoncer à un emballage extérieur.
+6 Les étiquettes faciles à enlever, ou perforées de telle sorte que des parties d’infor-
+
+mations exigées à l’al. 1 peuvent s’en détacher, sont interdites.
+7 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
+
+divisés en emballages individuels. Sont exceptés les emballages conçus exclusivement pour une livraison aux hôpitaux. Les emballages individuels doivent satisfaire
+aux exigences des al. 1 à 6.
+8 Si plusieurs médicaments homéopathiques ou anthroposophiques destinés à une
+
+thérapie individuelle sans indication sont autorisés et emballés ensemble en vue de
+leur remise (p. ex. comme pharmacie homéopathique de voyage), l’emballage
+secondaire ne doit comporter aucune mention pouvant fournir une indication ou un
+champ d’application. La mention doit alors contenir les données telles que fixées à
+l’al. 1, let. b, et l’étiquetage de tous les médicaments répondre aux exigences posées
+aux al. 1, let. a, d à g, i à l, 2, 3 et 6. Si l’indication mentionnée à l’al. 1, let. h, ne
+peut pas être apposée sur tous les médicaments contenus dans l’emballage, elle doit
+alors figurer de manière permanente sur l’emballage secondaire (p. ex. sur l’étui).
+
+2
+
+Etiquetage de la catégorie de remise
+
+1 La catégorie de remise attribuée par l’institut doit dûment figurer sur l’emballage
+
+extérieur ou, à défaut, sur le récipient.
+2 La catégorie de remise doit figurer sur chaque emballage individuel.
+
+15
+
+812.212.22
+
+Substances thérapeutiques
+
+Annexe 1b22
+(art. 12, al. 1bis)
+
+Textes et données devant figurer sur les récipients
+et le matériel d’emballage des médicaments asiatiques
+sans indication
+1
+
+Exigences
+
+1 Sur le récipient destiné à être remis (boîte, flacon, sachet, etc.) et sur le matériel
+
+d’emballage (cartonnage, etc.) doivent figurer:
+
+22
+23
+
+16
+
+a.
+
+la désignation, pour laquelle on respectera les critères suivants:
+1. pour les préparations contenant un seul principe actif, le nom de la préparation devra correspondre à sa désignation pharmaceutique et au nom
+usuel dans le domaine concerné du principe actif (p. ex. nom en pinyin
+pour les médicaments chinois),
+2. pour les associations fixes de médicaments, on utilisera le nom usuel
+employé dans les publications spécialisées et dans les ouvrages standard tels que cités dans l’annexe 3 OAMédcophy23 (p. ex. «Chai Ling
+Tang»),
+3. aucune indication sur un champ d’application possible;
+
+b.
+
+le texte obligatoire: «Médicament issu de la médecine traditionnelle chinoise
+(ou ‹tibétaine› ou ‹ayurvédique›)»;
+
+c.
+
+l’espèce animale cible ou la mention «ad us. vet.» pour les médicaments
+vétérinaires, afin de les distinguer des médicaments à usage humain, ainsi
+que, le cas échéant, le délai d’attente;
+
+d.
+
+la composition du médicament: déclaration aussi bien qualitative que quantitative de tous les principes actifs (déclaration complète) en utilisant la désignation pharmaceutique, complétée, le cas échéant, par le nom en pinyin; la
+déclaration des excipients doit être conforme aux règles posées dans
+l’annexe 3 OEMéd ou prendre la forme d’une déclaration complète compte
+tenu de l’annexe 3 OEMéd; concernant les médicaments contenant de
+l’alcool et conçus pour une administration par voie orale, ils convient de respecter les dispositions fixées à l’annexe 2, ch. 2, OEMéd; s’il s’agit de préparations, l’indication du rapport drogue-extrait natif (DER) est recommandée;
+
+e.
+
+la forme galénique et la quantité contenue dans l’emballage unitaire;
+
+f.
+
+le titulaire de l’autorisation (raison sociale et siège selon l’extrait du registre
+du commerce);
+Introduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+RS 812.212.24
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+g.
+
+le signe distinctif de chaque lot de fabrication (numéro de lot);
+
+h.
+
+les informations médicales indispensables à l’utilisation, limitées toutefois
+aux restrictions d’emploi et aux mises en garde nécessaires (p. ex. «destiné à
+l’usage externe»); la mention éventuelle d’une dose maximale si elle figure
+dans la liste des substances asiatiques traditionnelles documentées comme
+telles ou si elle s’avère nécessaire pour des raisons de sécurité; si aucune
+dose maximale n’est requise, le texte obligatoire: «destiné à la thérapie individuelle, application et posologie selon instructions du spécialiste conseil», à
+titre facultatif;
+
+i.
+
+la date de péremption en clair, les indications de conservation (instructions
+de stockage) et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
+
+j.
+
+le numéro d’autorisation.
+
+2 Le titulaire de l’autorisation doit être désigné par la mention «titulaire de l’auto-
+
+risation:», «distribué par:» ou «distribution:». La mention supplémentaire du fabricant n’est pas obligatoire. Toutefois, si le titulaire de l’autorisation souhaite que le
+nom du fabricant soit mentionné, il convient alors de le désigner clairement comme
+tel («fabricant:», «fabriqué par:» ou «fabrication:»). Si une entreprise exécute toutes
+les étapes de la fabrication (y compris les contrôles de qualité), elle peut être mentionnée comme fabricant. Si les différentes étapes de la fabrication sont réalisées par
+plusieurs entreprises, seule l’entreprise qui établit le certificat de lot peut être mentionnée comme fabricant.
+3 Si le titulaire de l’autorisation et le fabricant sont identiques, et si le titulaire de
+l’autorisation souhaite mentionner le nom du fabricant, ce dernier doit alors être
+désigné comme tel («titulaire de l’autorisation et fabricant:», «fabriqué et distribué
+par:» ou «fabrication et distribution:»).
+4 Lorsque les informations devant figurer sur le récipient destiné à être remis et telles
+
+que mentionnées à l’al. 1 ne peuvent pas figurer in extenso par manque de place, il
+est exceptionnellement possible de renoncer aux indications énoncées aux let. b, d,
+e, h et j; dans ce cas, il convient toutefois d’indiquer toutes les informations selon
+let. a à j sur un emballage extérieur.
+5 Si toutes les informations telles que mentionnées aux let. a à j peuvent figurer dans
+
+une police de caractères aisément lisible sur le récipient destiné à être remis, il est
+alors possible de renoncer à un emballage extérieur.
+6 Les étiquettes faciles à enlever, ou perforées de telle sorte que des parties d’infor-
+
+mations exigées à l’al. 1 peuvent s’en détacher, sont interdites.
+7 Les emballages dont le contenu est destiné à plusieurs patients doivent être sub-
+
+divisés en emballages individuels. Sont exceptés les emballages conçus exclusivement pour une livraison aux hôpitaux. Les emballages individuels doivent satisfaire
+aux exigences des al. 1 à 6.
+
+17
+
+812.212.22
+
+2
+
+Substances thérapeutiques
+
+Etiquetage de la catégorie de remise
+
+1 La catégorie de remise attribuée par l’institut doit dûment figurer sur l’emballage
+
+extérieur ou, à défaut, sur le récipient.
+2 La catégorie de remise doit figurer sur chaque emballage individuel.
+
+18
+
+812.212.22
+
+Exigences relatives aux médicaments
+
+Annexe 224
 (art. 12, al. 2)
 
 Exigences particulières concernant la teneur en alcool,
@@ -863,8 +1240,16 @@ posologie: en ml.
 2 Préparations conditionnées en flacons compte-gouttes ou en flacons à pipette gra-
 
 duée:
+24
 
-12
+Mise à jour selon le ch. I de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+
+19
+
+812.212.22
+
+Substances thérapeutiques
 
 a.
 
@@ -874,18 +1259,15 @@ b.
 
 contenu du flacon: maximum 200 ml;
 
-Exigences relatives aux médicaments
-
-812.212.22
-
 c.
 
 présentation: flacons compte-gouttes ou flacons à pipette graduée.
 
 d.
 
-étiquetage obligatoire: la mention «Contient ... % vol. d’alcool. Ne doit pas
-être utilisé chez l’enfant et l’adolescent» doit figurer en caractères bien lisibles sur l’emballage, le récipient et la notice d’emballage.
+étiquetage obligatoire: la mention «Contient ... % vol. d’alcool doit figurer
+en caractères bien lisibles sur l’emballage, le récipient et la notice
+d’emballage.
 
 e.
 
@@ -938,6 +1320,9 @@ Par ailleurs, les mises en garde suivantes doivent être apposées:
 1 Pour les préparations dont la dose simple maximale contient, selon la posologie,
 
 entre 0,5 et 3,0 g d’éthanol:
+
+20
+
 a.
 
 sur l’emballage extérieur et le récipient: «observer les instructions de la
@@ -950,14 +1335,13 @@ une dose d’alcool pouvant aller jusqu’à... g (pour les enfants, jusqu’à.
 sera absorbée à chaque administration. Un risque d’atteinte à la santé existe
 notamment chez les sujets hépatiques, alcooliques, épileptiques ou atteints
 de traumatismes crâniens, ainsi que chez les femmes enceintes ou en période
-d’allaitement de même que chez les enfants lorsque la dose spéciale pour
-enfants est dépassée. L’effet d’autres médicaments peut être diminué ou renforcé.»;
-13
+
+Exigences relatives aux médicaments
 
 812.212.22
 
-Substances thérapeutiques
-
+d’allaitement de même que chez les enfants lorsque la dose spéciale pour
+enfants est dépassée. L’effet d’autres médicaments peut être diminué ou renforcé.»;
 c.
 
 s’il n’y a pas de notice d’emballage, les mises en garde figurant sous let. b
@@ -977,15 +1361,13 @@ plus que 3,0 g d’éthanol:
 
 a.
 
-sur l’emballage extérieur et le récipient: «observer les instructions de la
-notice jointe à l’emballage»;
+sur l’emballage extérieur et le récipient: «observer les instructions de la notice jointe à l’emballage»;
 
 b.
 
 sur la notice jointe à l’emballage sous la rubrique «Précautions»: «Ce médicament contient ... % vol. d’alcool. En observant la posologie recommandée,
 une dose d’alcool pouvant aller jusqu’à ... g sera absorbée à chaque administration. N’utiliser qu’avec prudence. Ce médicament ne doit pas être utilisé chez les sujets hépatiques, alcooliques, épileptiques ou atteints de traumatismes crâniens, ainsi que chez les femmes enceintes ou en période
-d’allaitement et chez les enfants. L’effet d’autres médicaments peut être
-diminué ou renforcé. Les réflexes peuvent être réduits, notamment chez les
+d’allaitement et chez les enfants. L’effet d’autres médicaments peut être diminué ou renforcé. Les réflexes peuvent être réduits, notamment chez les
 conducteurs et les machinistes.»;
 
 c.
@@ -1012,20 +1394,26 @@ Déclaration de la composition
 
 La teneur en alcool doit figurer dans la déclaration de la composition; elle sera indiquée en g ou mg par rapport au contenu total du récipient.
 
+21
+
+812.212.22
+
 32
+
+Substances thérapeutiques
 
 Remarque dans l’information professionnelle
 
 Pour les préparations parentérales, la quantité d’alcool administrée par dose sera
 indiquée en g sous la rubrique «Remarques particulières».
 
-14
+22
 
 812.212.22
 
 Exigences relatives aux médicaments
 
-Annexe 3
+Annexe 325
 (art. 12, al. 3)
 
 Exigences relatives à la déclaration des excipients
@@ -1034,9 +1422,9 @@ sur l’emballage et la notice d’emballage
 
 Déclaration obligatoire
 
-1 Seront déclarés sur le récipient, l’emballage extérieur et l’information sur le médi-
+1 Doivent être déclarés sur le récipient, l’emballage extérieur et l’information sur le
+médicament:
 
-cament:
 a.
 
 tous les conservateurs («conserv.:»);
@@ -1053,25 +1441,19 @@ les colorants («color.:») selon let. C du tableau;
 
 b.
 
-les arômes, édulcorants et exhausteurs de goût selon let. D du tableau;
+les arômes, les édulcorants et les exhausteurs de goût selon let. D du tableau;
 
 c.
 
 les autres excipients selon let. E du tableau.
 
-3 Lorsque ces indications ne peuvent pas figurer pour des motifs d’ordre technique
+3 Lorsque ces indications ne peuvent pas être mentionnées pour des motifs d’ordre
 
-(p. ex. s’il s’agit de petites ampoules), l’institut peut accorder des exceptions.
-Etendue et mode de déclaration des excipients dans les médicaments
+technique (p. ex. s’il s’agit de petites ampoules), l’institut peut accorder des exceptions.
 Groupes
 d’excipients
 
 Désignations Groupes de médicaments
-génériques
-Parenteralia
-ophtalmiques et médicaments Peroralia
-appliqués sur la peau et les
-muqueuses
 
 A conser- conserv.:
 vateurs
@@ -1083,11 +1465,14 @@ D arômes,
 édulcorants et
 exhausteurs de
 goût
-E autres
-excipients
-1
-2
-3
+
+25
+
+Parenteralia
+
+Ophtalmiques et médicaments Peroralia
+appliqués sur la peau et les
+muqueuses
 
 étendue
 
@@ -1125,14 +1510,14 @@ tous1
 
 qualitatif
 
-–
-–
-
-–
+tous
 –
 
-qualitatif
+quantitatif
+–
+
 tous2
+qualitatif
 selon ch. 22, qualitatif
 autres: globalement
 «arômes»
@@ -1144,128 +1529,216 @@ autres:
 globalement
 «arômes»
 
+Nouvelle teneur selon le ch. II al. 2 de l’O de l’institut du 22 juin 2006, en vigueur depuis
+le 1er oct. 2006 (RO 2006 3587).
+
+23
+
+812.212.22
+
+Groupes
+d’excipients
+
+Désignations Groupes de médicaments
+Parenteralia
+
+E autres
+excipients
+1
+2
+3
+
+Substances thérapeutiques
+
+étendue
+
+mode
+
+étendue
+
+mode
+
+étendue
+
+mode
+
 tous3
 
 qualitatif
 
 ch. 23
 
-–
-
 qualitatif
 
 –
 
-à l’exception de l’acide ascorbique et des tocophérols ainsi que de leurs dérivés.
-d’après les listes de colorants de la Pharmacopée.
+–
+
+à l’exception de l’acide ascorbique et des tocophérols, ainsi que de leurs dérivés.
+d’après chap. 17.4 Colorants pour médicaments de la Pharmacopoea Helvetica.
 les faibles quantités d’acides ou de bases servant à l’ajustement du pH des solutions
 injectables ne seront pas déclarées.
 
-15
+2
+21
+
+Excipients à déclarer
+Colorants
+
+N° E
+
+Synonyme usuel
+
+E 102
+E 104
+E 110
+E 120
+
+tartrazine
+jaune de quinoléine
+jaune orangé S
+acide carminique, cochenille,
+carmin
+azorubine
+amarante
+ponceau 4R
+érythrosine
+rouge allura AC
+bleu patenté V
+indigotine, carmin d’indigo
+bleu brillant FCF
+complexes cuivre-chlorophylles
+
+E 122
+E 123
+E 124
+E 127
+E 129
+E 131
+E 132
+E 133
+E 141 (i)
+
+E 141 (ii)
+E 142
+E 150 a
+E 150 b
+E 150 c
+E 150 d
+
+24
+
+Ophtalmiques et médicaments Peroralia
+appliqués sur la peau et les
+muqueuses
+
+EINECS
+
+217-699-5
+305-897-5
+220-491-7
+carmines: 215-724-4
+acide carminique: 215-023-3
+222-657-4
+213-022-2
+220-036-2
+240-474-8
+247-368-0
+222-573-8
+212-728-8
+223-339-8
+chlorophylle au cuivre a:
+239-830-5
+chlorophylle au cuivre b:
+246-020-5
+complexes cuivre-chlorophyllines –
+vert acide brillant BS, vert S
+221-409-2
+caramel
+232-435-9
+caramel ordinaire
+caramel de sulfite caustique
+caramel ammoniacal
+caramel au sulfite d’ammonium
+
+Classe
+
+monoasoïque
+quinophtalone
+monoasoïque
+anthraquinone
+monoasoïque
+monoasoïque
+monoasoïque
+xanthène
+monoasoïque
+triarylméthane
+indigoïde
+triarylméthane
+porphyrine
+
+porphyrine
+triarylméthane
+–
 
 812.212.22
 
-2
+Exigences relatives aux médicaments
 
-Substances thérapeutiques
+N° E
 
-Excipients à déclarer dans les médicaments
-à usage humain
-Colorants
+Synonyme usuel
 
-21
-E 104
+EINECS
 
-– jaune de quinoléine
-
-E 110
-
-– jaune orangé S
-
-E 120
-
-– acide carminique, cochenille
-
-E 122
-
-– azorubine
-
-E 123
-
-– amarante
-
-E 124
-
-– ponceau 4R, rouge cochenille A
-
-E 127
-
-– érythrosine
-
-E 129
-
-– rouge allura AC
-
-E 131
-
-– bleu patenté V
-
-E 132
-
-– indigotine, carmin d’indigo
-
-E 133
-
-– bleu brillant FCF
-
-E 141
-
-– complexes cuivre-chlorophylles et cuivre-chlorophyllines
-
-E 142
-
-– vert acide brillant BS
-
-E 150
-
-– caramel
+Classe
 
 E 151
+E 160 b
 
-– noir brillant BN
+noir brillant BN
+bixine, norbixine, annatto
 
-E 160b – bixine, norbixine
+219-746-5
+annatto: 215-735-4
+bixine: 230-248-7
+
+bisazo
+caroténoïde
+
+Numéro E: Numéro attribué par l’Union européenne (ou les Communautés européennes)
+EINECS: Inventaire européen des produits chimiques commercialisés
 
 22
 
 Arômes, édulcorants et exhausteurs de goût
 –
 
-Aspartamum
+Aspartame
 
 –
 
-Bergamottae aetheroleum
+Essence de bergamote
 
 –
 
-Cyclamas (pour l’acide et tous les sels)
+Cyclamate (acide et tous les sels)
 
 –
 
-Ethylvanillinum
+Ethylvanilline
 
 –
 
-Glutamas (pour l’acide et tous les sels)
+Glutamate (acide et tous les sels)
 
 –
 
-Saccharinum (pour l’acide et tous les sels)
+Saccharine (acide et tous les sels)
 
 –
 
-Vanillinum
+Vanilline
 
 23
 
@@ -1273,94 +1746,27 @@ A déclarer dans les ophtalmiques et les médicaments
 appliqués sur la peau et les muqueuses
 –
 
-16
-
-Adeps lanae (aussi pour: Lanolin USP, Lanolin oil, Lanolin wax CRFA,
-Lanolinum Ph. Helv. VII, Lanolinum DAB 6)
-
-Exigences relatives aux médicaments
+Graisse de laine et dérivés (lanoline et dérivés)
 
 –
 
-Adeps lanae acetylatus (Acetylated Lanolin CTFA)
+Laurylsulfate (tous les sels)
 
 –
 
-Adeps lanae hydrogenatus (Hydrogenated Lanolin CTFA)
+Macrogols de poids moléculaire jusqu’à 900
 
 –
 
-Adeps lanae hydroxylatus (Hydroxylated Lanolin CTFA)
+Propylèneglycol
 
-–
-
-Alcoholes adipis lanae (Lanolin alcohols NF)
-
-–
-
-Lauraminopropionas (pour tous les sels)
-
-–
-
-Laurisulfas (pour tous les sels)
-
-–
-
-Macrogolum 150
-
-–
-
-Macrogolum 200
-
-–
-
-Macrogolum 300
-
-–
-
-Macrogolum 400
-
-–
-
-Macrogolum 450
-
-–
-
-Macrogolum 500
-
-–
-
-Macrogolum 550
-
-–
-
-Macrogolum 600
-
-–
-
-Macrogolum 700
-
-–
-
-Macrogolum 800
-
-–
-
-Macrogolum 900
-
-–
-
-Propylenglycolum
-
-812.212.22
-
-17
+25
 
 812.212.22
 
 Substances thérapeutiques
 
-Annexe 4
+Annexe 426
 (art. 13)
 
 Exigences relatives à l’information destinée aux professionnels
@@ -1377,9 +1783,18 @@ références.
 3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de
 
 rédiger un texte commun pour autant que la clarté de l’information soit garantie.
-4
+4 Si, en application de l’art. 14, al. 2, l’information destinée aux patients est rempla-
 
-Si, en application de l’art. 14, al. 2, l’information destinée aux patients est remplacée par l’information professionnelle, celle-ci doit être soumise à l’institut en français et en allemand. La police de caractère ne doit pas être inférieure à 7 points.
+cée par l’information professionnelle, celle-ci doit être rédigée en français et en
+allemand. La police de caractère ne doit pas être inférieure à 7 points.
+5 En cas de demande d’un deuxième requérant an sens de l’art. 12 LPTh, le texte
+
+figurant sous les rubriques 4 à 15 doit être identique à celui de la préparation originale; l’institut peut toutefois accorder des dérogations dans des cas dûment motivés.
+6 Les données explicatives des rubriques mentionnées au ch. 3 ne sont autorisées
+
+qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être
+essentielles pour la santé du patient et de ne pas être en contradiction avec les autres
+informations.
 
 2
 
@@ -1389,7 +1804,18 @@ Dans la mesure où l’institut ne publie pas lui-même l’information professi
 incombe au requérant d’en assurer la publication et de le confirmer à l’institut avec
 mention du lieu et de la date.
 
+26
+
+26
+
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+
+Exigences relatives aux médicaments
+
 3
+
+812.212.22
 
 Exigences
 
@@ -1422,16 +1848,6 @@ Posologie/mode d’emploi
 6.
 
 Contre-indications (contre-indications absolues)
-
-18
-
-Exigences relatives aux médicaments
-
-812.212.22
-
-Ordre
-Rubrique/titre/contenu
-d’énumération
 
 7.
 
@@ -1477,6 +1893,16 @@ Pharmacocinétique
 
 Données précliniques
 
+27
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Rubrique/titre/contenu
+d’énumération
+
 16.
 
 Remarques particulières
@@ -1488,7 +1914,7 @@ Remarques particulières
 
 17.
 
-Estampille
+Numéro d’autorisation (délivré par Swissmedic)
 
 18.
 
@@ -1496,19 +1922,20 @@ Présentation (avec mention de la catégorie de remise)
 
 19.
 
-Titulaire de l’autorisation (mention du fabricant facultative)
+Titulaire de l’autorisation (raison sociale et siège selon extrait du registre
+du commerce)
 
 20.
 
 Mise à jour de l’information
 
-19
+28
 
 812.212.22
 
-Substances thérapeutiques
+Exigences relatives aux médicaments
 
-Annexe 5.1
+Annexe 5.127
 (art. 14)
 
 Exigences relatives à l’information destinée aux patients
@@ -1520,16 +1947,302 @@ Remarques générales
 1 Les projets de textes seront rédigés avec un interligne de 1,5 et seront soumis à
 
 l’institut dans l’une des trois langues officielles.
+2 L’information destinée aux patients doit être rédigée dans les trois langues officiel-
+
+les. La police de caractères ne doit pas être inférieure à 8 points.
+3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de
+
+rédiger un texte commun pour autant que la clarté des informations soit garantie
+pour les patients.
+4 L’ordre d’énumération des rubriques 1 et 2 peut être inversé sur demande.
+5 La rubrique 14 peut également être ajoutée à la suite des versions dans les trois
+
+langues de l’information destinée aux patients.
+6 En cas de demande d’un deuxième requérant an sens de l’art. 12 LPTh, le texte
+
+figurant sous les rubriques 3 à 9 doit être identique à celui de la préparation originale; l’institut peut toutefois accorder des dérogations dans des cas dûment motivés.
+7 Les données explicatives des rubriques mentionnées au ch. 3 ne sont autorisées
+
+qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être
+essentielles pour la santé du patient et de ne pas être en contradiction avec les autres
+informations.
+
 2
 
-Les impressions originales de l’information destinée aux patients doivent être
-soumises à l’institut dans les trois langues officielles. La police de caractère ne doit
-pas être inférieure à 8 points.
+Publication
 
-3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de ré-
+Dans la mesure où l’institut ne publie pas lui-même l’information destinée aux
+patients, il incombe au requérant d’en assurer la publication et de le confirmer à
+l’institut avec mention du lieu et de la date.
 
-diger un texte commun pour autant que la clarté des informations soit garantie pour
-les patients.
+27
+
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+
+29
+
+812.212.22
+
+3
+
+Substances thérapeutiques
+
+Exigences
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+1.
+
+«Information destinée aux patients»
+Médicaments soumis à ordonnance:
+«Lisez attentivement cette notice d’emballage avant de prendre ou
+d’utiliser ce médicament.
+Ce médicament vous a été remis personnellement sur ordonnance
+médicale. Ne le remettez donc pas à d’autres personnes, même si elles
+semblent présenter les mêmes symptômes que vous. En effet,
+ce médicament pourrait nuire à leur santé.
+Conservez cette notice d’emballage pour pouvoir la relire plus tard si
+nécessaire.»
+Médicaments non soumis à ordonnance:
+«Lisez attentivement cette notice d’emballage. Vous y trouverez tous
+les renseignements importants concernant ce médicament.
+Ce médicament vous a été prescrit par votre médecin ou vous a été remis
+sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer
+le meilleur bénéfice, veuillez l’utiliser conformément à la notice
+d’emballage ou, le cas échéant, aux indications de votre médecin ou
+de votre pharmacien (ou de votre droguiste*).
+Conservez cette notice d’emballage pour pouvoir la relire plus tard si
+nécessaire.»
+* uniquement pour les préparations de la catégorie de remise D
+
+2.
+
+… (Nom de la préparation)
+
+3.
+
+«Qu’est-ce que le … et quand doit-il être utilisé?»
+Médicaments soumis à ordonnance:
+«Selon prescription du médecin.»
+
+4.
+
+«De quoi faut-il tenir compte en dehors du traitement?»
+Mise en garde pour les diabétiques pour autant que la teneur en sucre
+par dose simple l’exige: «… équivalents pain/équivalents farineux»
+
+5.
+
+«Quand … ne doit-il pas être pris/utilisé?»
+Si aucune contre-indication n’est connue, introduire la formule
+suivante:
+«Aucune limitation d’emploi n’est connue à ce jour.»
+
+30
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+6.
+
+«Quelles sont les précautions à observer lors de la prise/
+de l’utilisation de …?»
+Médicaments contenant de l’alcool: remarques selon annexe 2, ch. 22.
+Le cas échéant:
+«Ce médicament peut affecter les réactions, l’aptitude à conduire et
+la capacité à utiliser des outils ou des machines!»
+Médicaments contenant un colorant azoïque1:
+«Les patients hypersensibles aux colorants azoïques, à l’acide acétylsalicylique, aux antirhumatismaux et aux analgésiques (inhibiteurs des
+prostaglandines) ne doivent pas utiliser …»
+1 Cette mention peut en principe être supprimée pour les produits
+dermatologiques
+
+Si aucune précaution n’est requise:
+«Si le médicament est utilisé conformément à l’usage auquel il est
+destiné, aucune précaution particulière n’est requise.»
+«Veuillez informer votre médecin ou votre pharmacien
+(ou votre droguiste*) si
+– vous souffrez d’une autre maladie
+– vous êtes allergique
+– vous prenez déjà d’autres médicaments (même en automédication!)/
+2 vous prenez ou utilisez déjà d’autres médicaments en usage
+externe!»
+* seulement pour les préparations de la catégorie de remise D
+2 pour les préparations à usage externe et dans des cas spécifiques
+
+7.
+
+«… peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
+Le cas échéant:
+«Sur la base des expériences faites à ce jour, aucun risque pour l’enfant
+n’est connu si le médicament est utilisé conformément à l’usage auquel
+il est destiné. Toutefois, aucune étude scientifique systématique n’a été
+effectuée. Par mesure de précaution, vous devriez renoncer si possible à
+prendre des médicaments durant la grossesse et l’allaitement,
+ou demander l’avis du médecin ou du pharmacien (ou du droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+8.
+
+«Comment utiliser …?»
+Médicaments soumis à ordonnance:
+«Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous
+à votre médecin ou à votre pharmacien si vous estimez que l’efficacité
+du médicament est trop faible ou au contraire trop forte.»
+
+31
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+Médicaments non soumis à ordonnance:
+«Veuillez vous conformer au dosage figurant sur la notice d’emballage
+ou prescrit par votre médecin. Si vous estimez que l’efficacité du
+médicament est trop faible ou au contraire trop forte, veuillez vous
+adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+9.
+
+«Quels effets secondaires … peut-il provoquer?»
+«Si vous remarquez des effets secondaires qui ne sont pas mentionnés
+dans cette notice, veuillez en informer votre médecin ou votre
+pharmacien (ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+Médicaments contenant un colorant azoïque1:
+«Peut déclencher des réactions d’hypersensibilité au niveau des organes
+cutanés et des organes respiratoires, en particulier chez les patients
+souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à
+l’acide acétylsalicylique ou à d’autres antirhumatismaux et
+analgésiques.»
+1 Cette mention peut en principe être supprimée pour les produits
+dermatologiques
+
+Si aucun effet secondaire n’est connu:
+«Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage
+conforme à celui auquel le médicament est destiné.»
+«Si vous remarquez toutefois des effets secondaires, veuillez en informer
+votre médecin ou votre pharmacien (ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+10.
+
+«A quoi faut-il encore faire attention?»
+«Ce médicament ne doit pas être utilisé au-delà de la date figurant après
+la mention ‹EXP› sur le récipient.»1
+1 Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à …» figure
+
+sur le récipient
+
+Instructions de stockage. Mise en garde à propos des enfants.
+«Pour de plus amples renseignements, consultez votre médecin ou votre
+pharmacien (ou votre droguiste*), 2 qui disposent d’une information
+détaillée destinée aux professionnels.»
+* seulement pour les préparations de la catégorie de remise D
+2 sauf pour les préparations n’ayant que l’information destinée aux patients
+
+Médicaments contenant de l’alcool: remarques selon annexe 2, ch. 23
+
+32
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+11.
+
+«Que contient …?»
+Principes actifs (désignation abrégée dans les trois langues officielles,
+forme galénique et quantité de principe actif par unité.)
+Excipients (excipients soumis à la déclaration obligatoire, classés en
+rubriques faciles à comprendre avec mention des numéros E.)
+Médicaments contenant de l’alcool: remarques selon annexe 2, ch. 21,
+al. 1, let. f, 2, let. e, et 3, let. e
+
+12.
+
+«Numéro d’autorisation»
+Numéro d’autorisation (délivré par Swissmedic)
+
+13.
+
+«Où obtenez-vous …? Quels sont les emballages à disposition
+sur le marché?»
+– «En pharmacie, seulement sur ordonnance médicale non
+renouvelable.»
+– «En pharmacie, sur ordonnance médicale.»
+– «En pharmacie, sans ordonnance médicale.»
+– «En pharmacie et en droguerie, sans ordonnance médicale.»
+
+14.
+
+«Titulaire de l’autorisation»
+(raison sociale et siège selon extrait du registre du commerce)
+Cette mention peut également figurer à la suite de l’information destinée
+aux patients dans les trois langues
+
+15.
+
+«Fabricant» (mention facultative)
+
+16.
+
+«Cette notice d’emballage a été vérifiée pour la dernière fois en …
+(mois/année) par l’autorité de contrôle des médicaments
+(Swissmedic).»
+
+33
+
+812.212.22
+
+Substances thérapeutiques
+
+Annexe 5.228
+(art. 14)
+
+Exigences relatives à l’information destinée aux patients
+pour les médicaments homéopathiques et anthroposophiques
+1
+
+Remarques générales
+
+1 Les projets de textes seront rédigés avec un interligne de 1,5 et seront soumis à
+
+l’institut dans l’une des trois langues officielles.
+2 L’information destinée aux patients doit être rédigée dans les trois langues officiel-
+
+les. La police de caractères ne doit pas être inférieure à 8 points.
+3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de
+
+rédiger des textes communs pour autant que la clarté des informations soit garantie
+pour les patients.
+4 L’ordre d’énumération des rubriques 1 et 2a à 2b peut être inversé sur demande.
+5 La rubrique 14 peut également être ajoutée à la suite des versions dans les trois
+
+langues de l’information destinée aux patients.
+6 Les données explicatives des rubriques mentionnées au ch. 3 ne sont autorisées
+
+qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être
+essentielles pour la santé du patient et de ne pas être en contradiction avec les autres
+informations.
 
 2
 
@@ -1551,16 +2264,15 @@ d’énumération
 
 «Information destinée aux patients»
 Médicaments soumis à ordonnance:
-«Lisez attentivement la notice d’emballage avant de prendre ou d’utiliser
-le médicament.
-Ce médicament vous a été remis sur ordonnance médicale. Ne le
-remettez donc pas à d’autres personnes, même si elles semblent
-présenter les mêmes symptômes que vous. En effet, ce médicament
-pourrait nuire à leur santé.
-Conservez cette notice d’emballage pour pouvoir la relire plus tard si
-nécessaire.»
+«Lisez attentivement cette notice d’emballage avant de prendre ou
+d’utiliser ce médicament.
 
-20
+28
+
+34
+
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 
 Exigences relatives aux médicaments
 
@@ -1570,340 +2282,103 @@ Ordre
 Titre/texte obligatoire
 d’énumération
 
+Ce médicament vous a été remis personnellement sur ordonnance
+médicale. Ne le remettez donc pas à d’autres personnes, même si elles
+semblent présenter les mêmes symptômes que vous. En effet,
+ce médicament pourrait nuire à leur santé.
+Conservez cette notice d’emballage pour pouvoir la relire plus tard si
+nécessaire.»
 Médicaments non soumis à ordonnance:
-«Lisez attentivement la notice d’emballage. Vous y trouverez tous les
+«Lisez attentivement cette notice d’emballage. Vous y trouverez tous les
 renseignements importants concernant le médicament.
 Ce médicament vous a été prescrit par votre médecin ou vous a été remis
-sans ordonnance par le pharmacien ou le droguiste. Pour en tirer le
-meilleur bénéfice, veuillez l’utiliser conformément à la notice
-d’emballage ou, le cas échéant, aux indications du médecin ou du
-pharmacien.
+sans ordonnance par votre pharmacien (ou votre droguiste*). Pour en
+tirer le meilleur bénéfice, veuillez l’utiliser conformément à la notice
+d’emballage ou, le cas échéant, aux indications de votre médecin ou
+de votre pharmacien (ou de votre droguiste*).
 Conservez cette notice d’emballage pour pouvoir la relire plus tard si
 nécessaire.»
-3.
-
-«Qu’est-ce que le ... et quand est-il utilisé?»
-Médicaments soumis à ordonnance:
-«Sur prescription du médecin»
-
-4.
-
-«De quoi faut-il tenir compte en dehors du traitement?»
-
-5.
-
-«Quand ... ne doit-il pas être utilisé?»
-– Si aucune contre-indication n’est connue:
-«Aucune limitation d’emploi n’est connue à ce jour.»
-– Médicaments contenant de l’alcool: Remarques selon annexe 2,
-ch. 22 et 23
-
-6.
-
-«Quelles sont les précautions à observer lors de la prise/utilisation
-de ...?»
-– Le cas échéant:
-«Ce médicament peut affecter les réactions, l’aptitude à la conduite et
-l’aptitude à utiliser des outils ou des machines!»
-– Médicaments contenant un colorant azoïque:
-«Les patients hypersensibles aux colorants azoïques, à l’acide acétylsalicylique ainsi qu’aux antirhumatismaux et aux analgésiques
-(inhibiteurs des prostaglandines) ne doivent pas utiliser ...» Cette
-mention peut en principe être supprimée pour les produits
-dermatologiques.
-– Si aucune précaution n’est requise:
-«Si le médicament est utilisé conformément à l’usage auquel il est
-destiné, aucune précaution particulière n’est requise.»
-
-21
-
-812.212.22
-
-Substances thérapeutiques
-
-Ordre
-Titre/texte obligatoire
-d’énumération
-
-– «Veuillez informer votre médecin, votre pharmacien [ou votre
-droguiste*] si
-– vous souffrez d’une autre maladie,
-– vous êtes allergique,
-– vous prenez déjà d’autres médicaments en usage interne ou externe
-(même en automédication)!»
 * seulement pour les préparations de la catégorie de remise D
-
-7.
-
-«... peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
-– Le cas échéant:
-«Sur la base des expériences faites à ce jour, aucun risque pour
-l’enfant n’est connu si le médicament est utilisé conformément à
-l’usage auquel il est destiné. Toutefois, aucune étude scientifique
-systématique n’a été effectuée. Par mesure de précaution,
-vous devriez renoncer si possible à prendre des médicaments durant la
-grossesse et l’allaitement, ou demander l’avis du médecin ou du
-pharmacien.»
-
-8.
-
-«Comment utiliser ...?»
-Médicaments soumis à ordonnance:
-«Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous
-à votre médecin ou à votre pharmacien si vous estimez que l’efficacité
-du médicament est trop faible ou au contraire trop forte.»
-Médicaments non soumis à ordonnance:
-«Veuillez vous conformer au dosage figurant sur la notice d’emballage
-ou prescrit par votre médecin. Si vous estimez que l’efficacité du
-médicament est trop faible ou au contraire trop forte, veuillez vous
-adresser à votre médecin, à votre pharmacien [ou à votre droguiste*].»
-* seulement pour les préparations de la catégorie de remise D
-
-9.
-
-«Quels effets secondaires ... peut-il provoquer?»
-– «La prise ou l’utilisation de ... peut provoquer les effets secondaires
-suivants: ...»
-– «Si vous remarquez d’autres effets secondaires, veuillez en informer
-votre médecin ou votre pharmacien.»
-– Si aucun effet secondaire n’est connu:
-«Aucun effet secondaire n’a été constaté à ce jour.»
-
-22
-
-Exigences relatives aux médicaments
-
-812.212.22
-
-Ordre
-Titre/texte obligatoire
-d’énumération
-
-– Médicaments contenant un colorant azoïque:
-«Peut déclencher des réactions d’hypersensibilité au niveau des
-organes cutanés et des organes respiratoires, en particulier chez les
-patients souffrant d’asthme, d’urticaire (chronique) ou
-d’hypersensibilité à l’acide acétylsalicylique ou à d’autres antirhumatismaux et analgésiques.» Cette mention peut en principe être
-supprimée pour les produits dermatologiques.
-10.
-
-«A quoi faut-il encore faire attention?»
-– «Le médicament ne doit pas être utilisé au-delà de la date figurant
-après la mention «EXP» sur le récipient.» Cette remarque peut être
-supprimée lorsque la mention «à utiliser jusqu’à ...» figure sur le
-récipient.
-– «Pour de plus amples renseignements, consultez votre médecin, votre
-pharmacien [ou votre droguiste*], qui disposent d’une information
-détaillée destinée aux professionnels.»1
-* seulement pour les préparations de la catégorie de remise D
-1 sauf pour les préparations n’ayant que l’information destinée aux patients.
-
-11.
-
-«Que contient ...?»
-– Principes actifs (désignation abrégée dans les trois langues officielles,
-forme galénique et quantité de principe actif par unité.)
-– Excipients (excipients soumis à la déclaration obligatoire, classés en
-rubriques faciles à comprendre, avec mention des numéros E.)
-
-12.
-
-(Estampille)
-
-13.
-
-«Où obtenez-vous ...? Quels sont les emballages à disposition sur le
-marché?»
-– «En pharmacie, seulement sur ordonnance médicale non
-renouvelable.»
-– «En pharmacie, sur ordonnance médicale.»
-– «En pharmacie, sans ordonnance médicale.»
-– «En pharmacie et en droguerie, sans ordonnance médicale.»
-
-14.
-
-(Titulaire de l’autorisation)
-
-15.
-
-(Fabricant) mention facultative
-
-16.
-
-«Cette notice d’emballage a été contrôlée par l’autorité de contrôle
-des médicaments le ... (mois/année).»
-
-23
-
-812.212.22
-
-Substances thérapeutiques
-
-Annexe 5.2
-(art. 14)
-
-Exigences relatives à l’information destinée aux patients
-pour les médicaments homéopathiques et anthroposophiques
-1
-
-Remarques générales
-
-1 Les projets de textes seront rédigés avec un interligne de 1,5 et seront soumis à
-
-l’institut dans l’une des trois langues officielles.
-2
-
-Les impressions originales de l’information destinée aux patients doivent être
-soumises à l’institut dans les trois langues officielles. La police de caractère ne doit
-pas être inférieure à 8 points.
-
-3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de
-
-rédiger un texte commun pour autant que la clarté des informations soit garantie
-pour les patients.
-
-2
-
-Publication
-
-Dans la mesure où l’institut ne publie pas lui-même l’information destinée aux patients, il incombe au requérant d’en assurer la publication et de le confirmer à
-l’institut avec mention du lieu et de la date.
-
-3
-
-Exigences
-
-Ordre
-Titre/texte obligatoire
-d’énumération
-
-1.
-
-«Information destinée aux patients»
-«Lisez attentivement la notice d’emballage. Vous y trouverez tous les
-renseignements importants concernant le médicament.
-Ce médicament vous a été prescrit par votre médecin ou vous a été remis
-sans ordonnance par le pharmacien ou le droguiste. Pour en tirer le
-meilleur bénéfice, veuillez l’utiliser conformément à la notice
-d’emballage ou, le cas échéant, aux indications du médecin ou du
-pharmacien.
-Conservez cette notice d’emballage pour pouvoir la relire plus tard si
-nécessaire.»
-
-24
-
-Exigences relatives aux médicaments
-
-812.212.22
-
-Ordre
-Titre/texte obligatoire
-d’énumération
 
 2a.
 
-... (Nom de la préparation)
+… (Nom de la préparation), forme galénique
 
 2b.
 
-«Médicament homéopathique
-(médicament homéopathique-spagyrique)»
-ou «Médicament anthroposophique»
+«Médicament homéopathique (médicament homéopathiquespagyrique)» ou
+«Médicament anthroposophique» ou
+«Médicament basé sur les connaissances anthroposophiques»
+La mention au 2b est facultative si elle figure déjà au 2a
 
 3.
 
-«Qu’est-ce que le ... et quand est-il utilisé?»
+«Quand … est-il utilisé?»
 Médicaments soumis à ordonnance:
-– «Selon la conception homéopathique, ... peut être utilisé sur ordonnance médicale en cas de ...»
-– «Selon la conception anthroposophique de l’homme et de la nature, ...
-peut être utilisé sur ordonnance médicale en cas de ...»
+«Selon la conception homéopathique, … peut être utilisé sur prescription
+de votre médecin en cas de …»
+«Selon la conception anthroposophique de l’homme et de la nature, …
+peut être utilisé sur prescription de votre médecin en cas de …»
 Médicaments non soumis à ordonnance:
-– «Selon la conception homéopathique, ... peut être utilisé en cas de ...»
-– «Selon la conception anthroposophique de l’homme et de la nature, ...
-peut être utilisé en cas de ...»
+«Selon la conception homéopathique, … peut être utilisé en cas de …»
+«Selon la conception anthroposophique de l’homme et de la nature, …
+peut être utilisé en cas de …»
+Médicaments autorisés en vertu de l’art. 17, al. 2, de l’ordonnance sur
+l’autorisation des médicaments complémentaires et des phytomédicaments (OAMédcophy):
 
+35
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+«Selon la conception homéopathique (selon la conception anthroposophique de l’homme et de la nature), … est utilisé de manière
+individuelle, c’est-à-dire adaptée aux besoins de chaque patient. Toute
+indication sur les maladies ou les troubles pouvant justifier l’utilisation
+de ce médicament est donc impossible.»
 4.
 
 «De quoi faut-il tenir compte en dehors du traitement?»
 «Si votre médecin vous a prescrit d’autres médicaments, demandez à
-votre médecin ou à votre pharmacien si ... peut être pris simultanément.»
+votre médecin ou à votre pharmacien si … peut être pris/utilisé
+simultanément.»
+Mise en garde pour les diabétiques pour autant que la teneur en sucre
+par dose simple l’exige: «… équivalents pain/équivalents farineux»
 
 5./6.
 
-«Quand ... ne doit-il pas être utilisé ou seulement avec précaution?»
-– Si des contre-indications ou des précautions sont connues:
-«… ne doit pas être utilisé en cas de ...»
-– Médicaments homéopathiques ou anthroposophiques contenant de
-l’alcool: Remarques selon annexe 2, ch. 22 et 23
-– Si aucune contre-indication ou précaution n’est connue:
+«Quand … ne doit-il pas être pris/utilisé ou seulement
+avec précaution?»
+Médicaments homéopathiques ou anthroposophiques contenant de
+l’alcool: remarques selon annexe 2, ch. 22
+Le cas échéant:
+«Ce médicament peut affecter les réactions, l’aptitude à conduire et
+la capacité à utiliser des outils ou des machines!»
+Médicaments contenant un colorant azoïque1:
+«Les patients hypersensibles aux colorants azoïques, à l’acide acétylsalicylique, aux antirhumatismaux et aux analgésiques (inhibiteurs des
+prostaglandines) ne doivent pas utiliser …»
+1 Cette mention peut généralement être supprimée pour les produits
+dermatologiques
+
+Si aucune contre-indication ou précaution n’est connue:
 «Aucune limitation d’emploi n’est connue à ce jour. Si le médicament
 est utilisé conformément à l’usage auquel il est destiné, aucune
 précaution particulière n’est requise.»
-«Veuillez informer votre médecin, votre pharmacien [ou votre
-droguiste*] si
-– vous souffrez d’une autre maladie,
-– vous êtes allergique,
-– vous prenez déjà d’autres médicaments en usage interne ou externe
-(même en automédication)!»
+«Veuillez informer votre médecin ou votre pharmacien
+(ou votre droguiste*) si
+– vous souffrez d’une autre maladie
+– vous êtes allergique
+– vous prenez déjà d’autres médicaments (même en automédication!)/
+2 vous prenez ou utilisez déjà d’autres médicaments en usage
+externe!»
 * seulement pour les préparations de la catégorie de remise D
+2 pour les préparations à usage externe et dans des cas spécifiques
 
-25
-
-812.212.22
-
-Substances thérapeutiques
-
-Ordre
-Titre/texte obligatoire
-d’énumération
-
-7.
-
-«... peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
-– «Sur la base des expériences faites à ce jour, aucun risque pour
-l’enfant n’est connu si le médicament est utilisé conformément à
-l’usage auquel il est destiné. Toutefois, aucune étude scientifique
-systématique n’a été effectuée. Par mesure de précaution, vous
-devriez renoncer si possible à prendre des médicaments durant la
-grossesse et l’allaitement, ou demander l’avis du médecin ou du
-pharmacien.»
-– Dans certains cas, l’institut se réserve la possibilité d’exiger des
-remarques plus restrictives.
-
-8.
-
-«Comment utiliser ...?»
-– «Sauf prescription contraire du médecin ... Adressez-vous à votre
-médecin ou à votre pharmacien si vous estimez que l’efficacité du
-médicament est trop faible ou au contraire trop forte.»
-– Préparations injectables soumises à ordonnance et administrées
-directement par le médecin:
-«Posologie/mode d’emploi: ...»
-
-9.
-
-«Quels effets secondaires ... peut-il provoquer?»
-– «La prise ou l’utilisation de ... peut provoquer les effets secondaires
-suivants: ...»
-– Si aucun effet secondaire n’est connu:
-«L’emploi approprié du médicament n’a donné lieu à aucun effet
-secondaire attesté à ce jour.»
-– «Si vous remarquez d’autres effets secondaires, veuillez en informer
-votre médecin ou votre pharmacien.»
-– Médicaments homéopathiques:
-«La prise de médicaments homéopathiques peut aggraver passagèrement les troubles (aggravation initiale). Si cette aggravation persiste,
-cessez le traitement avec... et informez-en votre médecin, votre
-pharmacien (ou votre droguiste*).
-* seulement pour les préparations de la catégorie de remise D
-
-10.
-
-«A quoi faut-il encore faire attention?»
-– «Le médicament ne doit pas être utilisé au-delà de la date figurant
-après la mention «EXP» sur le récipient.» Cette remarque peut être
-supprimée lorsque la mention «à utiliser jusqu’à ...» figure sur le
-récipient.
-
-26
+36
 
 Exigences relatives aux médicaments
 
@@ -1913,28 +2388,130 @@ Ordre
 Titre/texte obligatoire
 d’énumération
 
+7.
+
+«… peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
+Le cas échéant:
+«Sur la base des expériences faites à ce jour, aucun risque pour l’enfant
+n’est connu si ce médicament est utilisé conformément à l’usage auquel
+il est destiné. Toutefois, aucune étude scientifique systématique n’a été
+effectuée. Par mesure de précaution, vous devriez renoncer si possible à
+prendre des médicaments durant la grossesse et l’allaitement, ou
+demander l’avis de votre médecin ou de votre pharmacien (ou de votre
+droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+Sous réserve d’indications plus strictes dans certains cas, p. ex. pour les
+médicaments contenant de l’alcool
+8.
+
+«Comment utiliser …?»
+Médicaments soumis à ordonnance:
+«Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous
+à votre médecin ou à votre pharmacien si vous estimez que l’efficacité
+du médicament est trop faible ou au contraire trop forte.»
+Préparations injectables soumises à ordonnance et administrées
+directement par le médecin:
+«Posologie/mode d’emploi: …»
+Médicaments non soumis à ordonnance:
+«Veuillez vous conformer au dosage figurant sur la notice d’emballage
+ou prescrit par votre médecin. Si vous estimez que l’efficacité du
+médicament est trop faible ou au contraire trop forte, veuillez vous
+adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+9.
+
+«Quels effets secondaires … peut-il provoquer?»
+«Si vous remarquez des effets secondaires qui ne sont pas mentionnés
+dans cette notice, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+Médicaments homéopathiques:
+«La prise de médicaments homéopathiques peut aggraver passagèrement
+les troubles (aggravation initiale). Si cette aggravation persiste, cessez le
+traitement avec … et informez-en votre médecin ou votre pharmacien
+(ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+37
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+Médicaments contenant un colorant azoïque1:
+«Peut déclencher des réactions d’hypersensibilité au niveau des organes
+cutanés et des organes respiratoires, en particulier chez les patients
+souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à
+l’acide acétylsalicylique ou à d’autres antirhumatismaux et
+analgésiques.»
+1 Cette mention peut généralement être supprimée pour les produits
+dermatologiques
+
+Si aucun effet secondaire n’est connu, introduire la formule suivante:
+«Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage
+conforme à celui auquel le médicament est destiné.»
+«Si vous remarquez toutefois des effets secondaires, veuillez en informer
+votre médecin ou votre pharmacien (ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+10.
+
+«A quoi faut-il encore faire attention?»
+«Ce médicament ne doit pas être utilisé au-delà de la date figurant après
+la mention ‹EXP› sur le récipient.»1
+1 Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à …» figure
+sur le récipient
+
+Instructions de stockage. Mise en garde à propos des enfants.
+«Pour de plus amples renseignements, consultez votre médecin ou votre
+pharmacien (ou votre droguiste*),2 qui disposent d’une information
+détaillée destinée aux professionnels.»
+* seulement pour les préparations de la catégorie de remise D
+2 sauf pour les préparations n’ayant que l’information destinée aux patients
+
+Médicaments homéopathiques ou anthroposophiques contenant de
+l’alcool: remarques selon annexe 2, ch. 23
 11.
 
-«Que contient ...?»
-– Désignation des composants actifs dans les trois langues officielles.
-(Dans des cas justifiés, la désignation latine peut être utilisée. Forme
-galénique et composition par unité.)
-– Le cas échéant:
-«Cette préparation contient en outre des excipients.» (Mention de tous
-les excipients soumis à la déclaration obligatoire, classés en
-rubriques faciles à comprendre, avec mention des numéros E, p. ex.
-agents conservateurs.)
-– Mise en garde pour les diabétiques, pour autant que la teneur en
-sucre par dose simple l’exige: ... unités-pain/équivalents farineux
+«Que contient …?»
+Désignation des composants actifs dans les trois langues officielles.
+Déclaration en latin moderne possible dans les cas dûment justifiés.
+Forme galénique et quantité de principe actif par unité.
+Le cas échéant:
+«Cette préparation contient en outre des excipients.»
+(Mention de tous les excipients soumis à la déclaration obligatoire,
+classés en rubriques faciles à comprendre avec mention des numéros E
+et autres excipients que ceux qui sont prévus dans la HAB ou dans la
+pharmacopée)
 
+38
+
+Exigences relatives aux médicaments
+
+812.212.22
+
+Ordre
+Titre/texte obligatoire
+d’énumération
+
+Médicaments homéopathiques et anthroposophiques contenant de
+l’alcool: remarques selon annexe 2, ch. 21, al. 1, let. f, 2, let. e, et 3,
+let. e
 12.
 
-(Estampille)
+«Numéro d’autorisation»
+Numéro d’autorisation (délivré par Swissmedic)
 
 13.
 
-«Où obtenez-vous ...? Quels sont les emballages à disposition sur le
-marché?»
+«Où obtenez-vous …? Quels sont les emballages à disposition
+sur le marché?»
 – «En pharmacie, seulement sur ordonnance médicale non
 renouvelable.»
 – «En pharmacie, sur ordonnance médicale.»
@@ -1943,24 +2520,28 @@ renouvelable.»
 
 14.
 
-(Titulaire de l’autorisation)
+«Titulaire de l’autorisation»
+(raison sociale et siège selon extrait du registre du commerce)
+Cette mention peut également figurer à la suite de l’information destinée
+aux patients dans les trois langues
 
 15.
 
-(Fabricant) mention facultative
+«Fabricant» (mention facultative)
 
 16.
 
-«Cette notice d’emballage a été contrôlée par l’autorité de contrôle
-des médicaments le ... (mois/année).»
+«Cette notice d’emballage a été vérifiée pour la dernière fois en …
+(mois/année) par l’autorité de contrôle des médicaments
+(Swissmedic).»
 
-27
+39
 
 812.212.22
 
 Substances thérapeutiques
 
-Annexe 5.3
+Annexe 5.329
 (art. 14)
 
 Exigences relatives à l’information destinée aux patients
@@ -1972,16 +2553,22 @@ Remarques générales
 1 Les projets de textes seront rédigés avec un interligne de 1,5 et seront soumis à
 
 l’institut dans l’une des trois langues officielles.
-2
+2 L’information destinée aux patients doit être rédigée dans les trois langues officiel-
 
-Les impressions originales de l’information destinée aux patients doivent être
-soumises à l’institut dans les trois langues officielles. La police de caractère ne doit
-pas être inférieure à 8 points.
-
+les. La police de caractères ne doit pas être inférieure à 8 points.
 3 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de
 
-rédiger un texte commun pour autant que la clarté des informations soit garantie
+rédiger des textes communs pour autant que la clarté des informations soit garantie
 pour les patients.
+4 L’ordre d’énumération des rubriques 1 et 2a à 2b peut être inversé sur demande.
+5 La rubrique 14 peut également être ajoutée à la suite des versions dans les trois
+
+langues de l’information destinée aux patients.
+6 Les données explicatives des rubriques mentionnées au ch. 4 ne sont autorisées
+
+qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être
+essentielles pour la santé du patient et de ne pas être en contradiction avec les autres
+informations.
 
 2
 
@@ -1999,7 +2586,12 @@ Dans la mesure où l’institut ne publie pas lui-même l’information destiné
 patients, il incombe au requérant d’en assurer la publication et de le confirmer à
 l’institut avec mention du lieu et de la date.
 
-28
+29
+
+40
+
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 
 Exigences relatives aux médicaments
 
@@ -2017,50 +2609,50 @@ d’énumération
 
 «Information destinée aux patients»
 Médicaments soumis à ordonnance:
-«Lisez attentivement la notice d’emballage avant de prendre ou d’utiliser
-le médicament.
-Conservez cette notice d’emballage pour pouvoir la relire plus tard si
-nécessaire. Ce médicament vous a été remis sur ordonnance médicale.
-Ne le remettez donc pas à d’autres personnes, même si elles semblent
-présenter les mêmes symptômes que vous. En effet, ce médicament
-pourrait nuire à leur santé.»
+«Lisez attentivement cette notice d’emballage avant de prendre ou
+d’utiliser ce médicament.
+Ce médicament vous a été remis personnellement sur ordonnance
+médicale. Ne le remettez donc pas à d’autres personnes, même si elles
+semblent présenter les mêmes symptômes que vous. En effet,
+ce médicament pourrait nuire à leur santé.
+Conservez cette notice d’emballage pour pouvoir la relire plus tard
+si nécessaire.»
 Médicaments non soumis à ordonnance:
-«Lisez attentivement la notice d’emballage. Vous y trouverez tous les
-renseignements importants concernant le médicament.
+«Lisez attentivement cette notice d’emballage. Vous y trouverez des
+renseignements importants concernant ce médicament.
 Ce médicament vous a été prescrit par votre médecin ou vous a été remis
-sans ordonnance par le pharmacien ou le droguiste. Pour en tirer le
-meilleur bénéfice, veuillez l’utiliser conformément à la notice
-d’emballage ou, le cas échéant, aux indications du médecin ou du
-pharmacien.
+sans ordonnance par votre pharmacien ou votre droguiste. Pour en tirer
+le meilleur bénéfice, veuillez l’utiliser conformément à la notice
+d’emballage ou, le cas échéant, aux indications de votre médecin ou de
+votre pharmacien (ou de votre droguiste*).
 Conservez cette notice d’emballage pour pouvoir la relire plus tard si
 nécessaire.»
+* seulement pour les préparations de la catégorie de remise D
 
 2a.
 
-... (Nom de la préparation)
+… (nom de la préparation), forme galénique
 
 2b.
 
 «Médicament phytothérapeutique»
+La mention au 2b est facultative si elle figure déjà au 2a
 
 3.
 
-«Qu’est-ce que le ... et quand est-il utilisé?»
-Si des propriétés pharmacologiques doivent être énumérées et qu’il
-n’existe aucune preuve d’efficacité cliniquement contrôlée:
-– «Selon la tradition, des propriétés (par ex. diurétiques) sont attribuées
+«Qu’est-ce que le … et quand est-il utilisé?»
+Si des propriétés pharmacologiques doivent être énumérées et s’il
+n’existe aucune preuve cliniquement contrôlée de l’efficacité:
+– «Selon la tradition, des propriétés (p. ex. diurétiques) sont attribuées
 (aux plantes contenues dans …).»
-– «(La préparation XY) ... est utilisée en cas de ...»
-S’il existe une preuve d’efficacité cliniquement contrôlée, les propriétés
-des plantes ou de la préparation peuvent être mentionnées comme suit:
-– «(Les plantes contenues) agissent en cas de ...»
-– «(La préparation XY) agit en cas de ...»
+– «(La préparation XY) … est utilisée en cas de …»
+S’il existe une preuve cliniquement contrôlée de l’efficacité,
+les propriétés des plantes ou de la préparation peuvent être mentionnées
+comme suit:
+– «(Les plantes contenues dans …) agissent en cas de …»
+«(La préparation XY) agit en cas de …»
 
-4.
-
-«De quoi faut-il tenir compte en dehors du traitement?»
-
-29
+41
 
 812.212.22
 
@@ -2070,49 +2662,54 @@ Ordre
 Titre/texte obligatoire
 d’énumération
 
+Médicaments soumis à ordonnance:
+«Sur prescription du médecin.»
+4.
+
+«De quoi faut-il tenir compte en dehors du traitement?»
+Mise en garde pour les diabétiques pour autant que la teneur en sucre
+par dose simple l’exige: «… équivalents pain/équivalents farineux»
+
 5./6.
 
-«Quand ... ne doit-il pas être utilisé ou seulement avec précaution?»
-– Si aucune contre-indication ou précaution n’est connue:
+«Quand … ne doit-il pas être pris/utilisé ou seulement avec
+précaution?»
+Phytomédicaments contenant de l’alcool: remarques selon annexe 2,
+ch. 22
+Le cas échéant:
+«Ce médicament peut affecter les réactions, l’aptitude à conduire et la
+capacité à utiliser des outils ou des machines!»
+Médicaments contenant un colorant azoïque1:
+«Les patients hypersensibles aux colorants azoïques, à l’acide acétylsalicylique,aux antirhumatismaux et aux analgésiques (inhibiteurs des
+prostaglandines) ne doivent pas utiliser …»
+1 Cette mention peut généralement être supprimée pour les produits
+dermatologiques
+
+Si aucune contre-indication ou précaution n’est connue:
 «Aucune limitation d’emploi n’est connue à ce jour. Si le médicament
 est utilisé conformément à l’usage auquel il est destiné, aucune
 précaution particulière n’est requise.»
-– «Veuillez informer votre médecin, votre pharmacien [ou votre
-droguiste*] si
-vous souffrez d’une autre maladie,
-vous êtes allergique,
-vous prenez déjà d’autres médicaments en usage interne ou externe
-(même en automédication)!»
+«Veuillez informer votre médecin ou votre pharmacien (ou votre
+droguiste*) si
+– vous souffrez d’une autre maladie
+– vous êtes allergique
+– vous prenez déjà d’autres médicaments (même en automédication!)/
+2 vous prenez ou utilisez déjà d’autres médicaments en usage
+externe!»
 * seulement pour les préparations de la catégorie de remise D
+2 pour les préparations à usage externe et dans des cas spécifiques
 
-– Médicaments phytothérapeutiques contenant de l’alcool: Remarques
-selon annexe 2, ch. 22 et 23
 7.
 
-«... peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
-– «Sur la base des expériences faites à ce jour, aucun risque pour
-l’enfant n’est connu si le médicament est utilisé conformément à
-l’usage auquel il est destiné. Toutefois, aucune étude scientifique
-systématique n’a été effectuée. Par mesure de précaution,
-vous devriez renoncer si possible à prendre des médicaments durant la
-grossesse et l’allaitement, ou demander l’avis du médecin ou du
-pharmacien.»
-– Médicaments phytothérapeutiques contenant de l’alcool: Remarques
-selon annexe 2, ch. 22
-– Dans certains cas, l’institut se réserve la possibilité d’exiger des
-remarques plus restrictives.
+«… peut-il être pris/utilisé pendant la grossesse ou l’allaitement?»
+Le cas échéant:
+«Sur la base des expériences faites à ce jour, aucun risque pour l’enfant
+n’est connu si ce médicament est utilisé conformément à l’usage auquel
+il est destiné. Toutefois, aucune étude scientifique systématique n’a été
+effectuée. Par mesure de précaution, vous devriez renoncer si possible à
+prendre des médicaments durant la grossesse et l’allaitement,
 
-8.
-
-«Comment utiliser ...?»
-– «Veuillez vous conformer au dosage figurant sur la notice
-d’emballage ou prescrit par votre médecin. Si vous estimez que
-l’efficacité du médicament est trop faible ou au contraire trop forte,
-veuillez vous adresser à votre médecin, à votre pharmacien [ou à votre
-droguiste*).»
-* seulement pour les préparations de la catégorie de remise D
-
-30
+42
 
 Exigences relatives aux médicaments
 
@@ -2122,61 +2719,109 @@ Ordre
 Titre/texte obligatoire
 d’énumération
 
+ou demander l’avis de votre médecin ou de votre pharmacien (ou de
+votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+Sous réserve d’indications plus strictes dans certains cas, p. ex. pour les
+médicaments contenant de l’alcool
+8.
+
+«Comment utiliser …?»
+Médicaments soumis à ordonnance:
+«Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous
+à votre médecin ou à votre pharmacien si vous estimez que l’efficacité
+du médicament est trop faible ou au contraire trop forte.»
+Médicaments non soumis à ordonnance:
+«Veuillez vous conformer au dosage figurant sur la notice d’emballage
+ou prescrit par votre médecin. Si vous estimez que l’efficacité du
+médicament est trop faible ou au contraire trop forte, veuillez vous
+adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
 9.
 
-«Quels effets secondaires ... peut-il provoquer?»
-– «La prise ou l’utilisation de ... peut provoquer les effets secondaires
-suivants: ...»
-– «Si vous remarquez d’autres effets secondaires, veuillez en informer
-votre médecin ou votre pharmacien.»
-– Si aucun effet secondaire n’est connu:
-«L’emploi approprié du médicament n’a donné lieu à aucun effet
-secondaire attesté à ce jour.»
+«Quels effets secondaires … peut-il provoquer?»
+«Si vous remarquez des effets secondaires qui ne sont pas mentionnés
+dans cette notice, veuillez en informer votre médecin ou votre
+pharmacien.»
+Médicaments contenant un colorant azoïque1:
+«Peut déclencher des réactions d’hypersensibilité au niveau des organes
+cutanés et des organes respiratoires, en particulier chez les patients
+souffrant d’asthme, d’urticaire (chronique) ou d’hypersensibilité à
+l’acide acétylsalicylique ou à d’autres antirhumatismaux et
+analgésiques.»
+1 Cette mention peut généralement être supprimée pour les produits
+dermatologiques
+
+Si aucun effet secondaire n’est connu:
+«Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage
+conforme à celui auquel le médicament est destiné.»
+«Si vous remarquez toutefois des effets secondaires, veuillez en informer
+votre médecin ou votre pharmacien (ou votre droguiste*).»
+* seulement pour les préparations de la catégorie de remise D
+
+43
+
+812.212.22
+
+Substances thérapeutiques
+
+Ordre
+Titre/texte obligatoire
+d’énumération
 
 10.
 
 «A quoi faut-il encore faire attention?»
-– «Le médicament ne doit pas être utilisé au-delà de la date figurant
-après la mention «EXP» sur le récipient.» Cette remarque peut être
-supprimée lorsque la mention «à utiliser jusqu’à ...» figure sur le
-récipient.
-– «Pour de plus amples renseignements, consultez votre médecin, votre
-pharmacien [ou votre droguiste*], qui disposent d’une information
-détaillée destinée aux professionnels.»1
-* seulement pour les préparations de la catégorie de remise D
-1 sauf pour les préparations n’ayant que l’information destinée aux patients.
+«Ce médicament ne doit pas être utilisé au-delà de la date figurant après
+la mention ‹EXP› sur le récipient.»1
+1 Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à …» figure
+sur le récipient.
 
+Instructions de stockage. Mise en garde à propos des enfants
+«Pour de plus amples renseignements, consultez votre médecin ou votre
+pharmacien (ou votre droguiste*),2 qui disposent d’une information
+détaillée destinée aux professionnels.»
+* seulement pour les préparations de la catégorie de remise D
+2 sauf pour les préparations n’ayant que l’information destinée aux patients
+
+Phytomédicaments contenant de l’alcool: remarques selon annexe 2,
+ch. 23
 11.
 
-«Que contient ...?»
-– Désignation des composants phytothérapeutiques actifs dans les trois
+«Que contient …?»
+Désignation des composants phytothérapeutiques actifs dans les trois
 langues officielles. Forme galénique et quantité de principe actif par
-unité. Dans des cas justifiés, la désignation latine peut être utilisée.
-– Le cas échéant:
-«Cette préparation contient en outre des excipients.» (Mention de tous
-les excipients soumis à la déclaration obligatoire, classés en
-rubriques faciles à comprendre, avec mention des numéros E.)
-– Mise en garde pour les diabétiques, pour autant que la teneur en
-sucre par dose simple l’exige: ... unités-pain/équivalents farineux
+unité. Déclaration en latin moderne possible sur demande et dans les
+cas dûment justifiés.
+Le cas échéant:
+«Cette préparation contient en outre des excipients.»
+(Mention de tous les excipients soumis à la déclaration obligatoire,
+classés en rubriques faciles à comprendre avec mention des numéros E)
+Phytomédicaments contenant de l’alcool: remarques selon annexe 2,
+ch. 21, al. 1, let. f, 2, let. e, et 3, let. e
 
 12.
 
-(Estampille)
+«Numéro d’autorisation»
+Numéro d’autorisation (délivré par Swissmedic)
 
 13.
 
-«Où obtenez-vous ...? Quels sont les emballages à disposition sur le
-marché?»
+«Où obtenez-vous …? Quels sont les emballages à disposition
+sur le marché?»
 – «En pharmacie, seulement sur ordonnance médicale non
 renouvelable.»
 – «En pharmacie, sur ordonnance médicale.»
 – «En pharmacie, sans ordonnance médicale.»
 – «En pharmacie et en droguerie, sans ordonnance médicale.»
-31
+
+44
+
+Exigences relatives aux médicaments
 
 812.212.22
-
-Substances thérapeutiques
 
 Ordre
 Titre/texte obligatoire
@@ -2184,23 +2829,144 @@ d’énumération
 
 14.
 
-(Titulaire de l’autorisation)
+«Titulaire de l’autorisation»
+(raison sociale et siège selon extrait du registre du commerce)
+Cette mention peut également figurer à la suite de l’information destinée
+aux patients dans les trois langues
 
 15.
 
-(Fabricant) mention facultative
+«Fabricant» (mention facultative)
 
 16.
 
-«Cette notice d’emballage a été contrôlée par l’autorité de contrôle
-des médicaments le ... (mois/année).»
+«Cette notice d’emballage a été vérifiée pour la dernière fois en …
+(mois/année) par l’autorité de contrôle des médicaments
+(Swissmedic).»
 
-32
+45
+
+812.212.22
+
+Substances thérapeutiques
+
+Annexe 5.430
+(art. 14)
+
+Exigences relatives à l’information destinée aux patients pour
+les médicaments asiatiques sans indication
+1
+
+Remarques générales
+
+L’information destinée aux patients des médicaments asiatiques sans indication qui
+sont déclarés conformément à l’art. 27 OAMédcophy31 doit être rédigée selon le
+texte obligatoire mentionné au ch. 2, disponible dans les trois langues officielles et
+soit jointe à l’emballage dans les trois langues, soit remise au patient dans la langue
+requise par la personne habilitée à le faire. La police de caractères de l’information
+destinée aux patients ne doit pas être inférieure à 8 points.
+
+2
+
+Exigences
+
+Contenu du texte obligatoire:
+Information destinée aux patients
+Médicament issu de la médecine traditionnelle chinoise (ou tibétaine ou ayurvédique), à utiliser selon les principes thérapeutiques de la médecine chinoise (ou tibétaine ou ayurvédique); son emploi et sa sécurité reposent exclusivement sur
+l’expérience traditionnelle et n’ont fait l’objet d’aucun contrôle étatique. Le médicament doit donc être utilisé uniquement sur prescription ou recommandation d’un
+professionnel spécialement formé à la médecine chinoise [ou tibétaine ou ayurvédique].
+Quand ce médicament doit-il être utilisé?
+Ce médicament vous a été remis sur prescription ou recommandation de votre
+médecin ou de votre thérapeute spécialement formé à la médecine chinoise [ou
+tibétaine ou ayurvédique]. Veillez à l’utiliser en respectant scrupuleusement les
+indications fournies par le spécialiste (médecin, thérapeute, pharmacien ou droguiste) qui vous l’a prescrit ou remis.
+De quoi faut-il tenir compte lors de son utilisation?
+Des interactions avec d’autres médicaments ne peuvent être exclues. Veuillez donc
+informer le spécialiste qui vous suit ou qui vous a remis le médicament si vous
+prenez ou utilisez d’autres médicaments, que ce soit sur ordonnance ou en automédication, ou si vous souffrez d’une autre maladie ou d’une allergie.
+
+30
+31
+
+46
+
+Introduite par le ch. II al. 1 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
+RS 812.212.24
 
 Exigences relatives aux médicaments
 
 812.212.22
-Annexe 6
+
+Quand ce médicament ne doit-il pas être utilisé ou seulement avec précaution?
+Chez les enfants, l’utilisation de ce médicament exige une posologie individuelle
+spécialement adaptée, définie par un médecin ou un thérapeute expérimenté et
+spécialisé à la fois dans la médecine chinoise [ou tibétaine ou ayurvédique] et en
+pédiatrie, qui tiendra compte de l’efficacité du médicament, mais aussi de l’âge et du
+poids de l’enfant. En outre, dans la mesure où l’organisme des enfants est sensible à
+l’administration de médicaments et où des modifications – notamment dans le sens
+d’une aggravation de la maladie – peuvent intervenir rapidement, le médecin ou le
+thérapeute devra soumettre l’enfant à une surveillance constante pendant toute la
+durée du traitement, afin de pouvoir intervenir rapidement au besoin.
+Des effets indésirables relativement bénins chez les adultes, tels que vomissements
+ou diarrhée, peuvent avoir des conséquences graves chez les enfants et doivent donc
+être immédiatement signalés à votre médecin ou thérapeute.
+En cas d’apparition de nouveaux symptômes ou d’aggravation subite de la maladie,
+informez sans attendre votre médecin ou votre thérapeute.
+Si vous souffrez d’allergies, n’utilisez ce médicament qu’après en avoir parlé avec
+votre médecin ou votre thérapeute. En cas de problème hépatique ou rénal, il est
+conseillé de ne prendre ce médicament que sous surveillance médicale. Avant toute
+opération, informez votre médecin que vous prenez actuellement un médicament
+issu de la médecine chinoise [ou tibétaine ou ayurvédique].
+Ce médicament peut-il être utilisé pendant la grossesse ou l’allaitement?
+Par mesure de précaution, vous devriez renoncer si possible à prendre des médicaments durant la grossesse et l’allaitement. Aucune étude scientifique systématique
+n’a en effet été réalisée à ce jour pour démontrer l’innocuité des médicaments issus
+de la médecine traditionnelle asiatique (chinoise, tibétaine ou ayurvédique) pendant
+la grossesse ou l’allaitement. De la même manière, si vous êtes enceinte, informezen votre médecin ou votre thérapeute, qui adaptera votre traitement en conséquence.
+En effet, certaines plantes ne doivent être ni prescrites ni recommandées pendant
+cette période.
+Comment utiliser ce médicament?
+La posologie fixée spécialement pour vous par votre médecin ou votre thérapeute est
+mentionnée séparément sur les textes d’emballage de ce médicament. Respectez
+scrupuleusement la posologie prescrite ou recommandée et informez votre médecin
+ou votre thérapeute si vous estimez que l’efficacité du médicament est trop faible ou
+au contraire trop forte.
+Conformez-vous aux indications fournies par votre médecin ou votre thérapeute en
+ce qui concerne l’utilisation des différentes préparations.
+Quels sont les effets secondaires possibles de ce médicament?
+L’utilisation de médicaments, même issus de la médecine chinoise [ou tibétaine ou
+ayurvédique], peut entraîner des effets secondaires. A ce jour, en cas d’usage
+conforme à celui auquel ils sont destinés, on a pu constater que certains médicaments avaient les effets secondaires suivants: nausée, perte d’appétit, lourdeurs
+47
+
+812.212.22
+
+Substances thérapeutiques
+
+d’estomac, renvois, constipation ou diarrhée, allergies, éruptions cutanées et maux
+de tête. L’utilisation correcte du médicament et le respect des mesures de précaution
+requises permettent cependant généralement d’éviter tout effet secondaire grave.
+Veillez à signaler tout effet secondaire que vous pourriez constater au spécialiste qui
+vous suit ou qui vous a remis le médicament.
+A quoi faut-il encore faire attention?
+Pour autant que votre médecin ou votre thérapeute n’en ait pas décidé autrement, ce
+médicament est destiné à une utilisation immédiate et ne doit donc pas être conservé
+en vue d’un traitement ultérieur. Tous les médicaments, y compris les granulés et les
+plantes, doivent être entreposés dans un endroit sec et à l’abri de la lumière, à température ambiante (15 à 25 °C) et hors de portée des enfants.
+Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention
+«EXP» sur le récipient. [Cette mention est supprimée lorsque l’indication «à utiliser
+jusqu’à» figure sur tous les récipients].
+Pour de plus amples renseignements, consultez le spécialiste qui vous suit ou qui
+vous a remis le médicament.
+Titulaire de l’autorisation
+[raison sociale et siège du titulaire de l’autorisation]
+
+48
+
+Exigences relatives aux médicaments
+
+812.212.22
+Annexe 632
 (art. 15)
 
 Exigences relatives à l’information sur les médicaments
@@ -2209,14 +2975,13 @@ Exigences relatives à l’information sur les médicaments
 
 Remarques préalables
 
-1
+1 Les projets de textes seront soumis à l’institut dans l’une des trois langues offi-
 
-Les projets de textes seront soumis à l’institut dans l’une des trois langues officielles. Les demandes de modification doivent être mises en évidence et référencées.
+cielles. Les demandes de modification doivent être mises en évidence et référencées.
 Lorsqu’un médicament présente plusieurs formes galéniques, il est possible de rédiger un texte commun pour autant que la clarté de l’information soit garantie.
+2 Les
 
-2
-
-Les impressions originales des notices d’emballage doivent être soumises à
+impressions originales des notices d’emballage doivent être soumises à
 l’institut dans les langues suivantes:
 a.
 
@@ -2260,15 +3025,12 @@ Composition:
 – excipients
 – forme galénique
 
-4.
+32
 
-Propriétés/effets
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 
-5.
-
-Pharmacocinétique
-
-33
+49
 
 812.212.22
 
@@ -2277,6 +3039,14 @@ Substances thérapeutiques
 Ordre
 Rubrique/titre/contenu
 d’énumération
+
+4.
+
+Propriétés/effets
+
+5.
+
+Pharmacocinétique
 
 6.
 
@@ -2313,27 +3083,32 @@ Remarques particulières
 
 Estampille
 
+13a.
+
+Code ATCvet
+
 14.
 
 Présentation
 
 15.
 
-Titulaire de l’autorisation (mention du fabricant facultative)
+Titulaire de l’autorisation (raison sociale et siège selon extrait du registre
+du commerce)
 
 16.
 
 Mise à jour de l’information
 
-34
+50
 
 Exigences relatives aux médicaments
 
 812.212.22
-Annexe 710
+Annexe 733
 (art. 22a)
 
-Modifications soumises à approbation selon l’art. 10 OMéd11
+Modifications soumises à approbation selon l’art. 10 OMéd34
 1
 
 Définitions
@@ -2371,35 +3146,35 @@ toute modification de l’information professionnelle ou de l’information dest
 
 toute modification de l’information professionnelle ou de l’information destinée aux patients ayant trait à la sécurité du médicament;
 
-4.
-
-toute modification d’une indication ou adjonction de données;
-
-5.
-
-toute modification d’une posologie ou adjonction de données;
-
+4. et 5 ...
 6.
 
 tout changement relatif aux espèces animales à traiter ou adjonction de données;
 
 7.
 
-toute modification du délai d’attente.
+toute modification du délai d’attente;
+
+8.
+
+toute prolongation de la protection complémentaire du premier requérant de
+3 à 5 ans.
 
 2 Il est admis de déposer une demande groupée pour les modifications visées aux
 
 points 1, 2 et 3; toutefois, les demandes collectives pour les modifications visées aux
 points 2 et 3 ne sont admises que si elles portent sur des textes communs.
 
-10
-11
+33
 
-Introduite par le ch. II de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
-1er nov. 2002 (RO 2002 3660).
+34
+
+Introduite par le ch. II de l’O de l’institut du 12 sept. 2002 (RO 2002 3660). Mise à jour
+selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 RS 812.212.21
 
-35
+51
 
 812.212.22
 
@@ -2455,24 +3230,28 @@ exclusivement à l’étranger à la mise sur le marché en Suisse;
 
 9.
 
-tout transfert de l’autorisation et tout changement de raison sociale ou de
-domicile du titulaire de l’autorisation.
+tout transfert de l’autorisation et tout changement de raison sociale, de siège
+ou de domicile du titulaire de l’autorisation;
 
+10. toute modification du matériel d’emballage, pour autant qu’il ne s’agisse pas
+d’une modification soumise à l’obligation d’annoncer selon l’annexe 8;
+11. toute adaptation de la catégorie de remise d’un médicament à la liste des
+substances.
 2 Les demandes groupées sont admises; dans le cas des modifications visées aux
 
 points 1 et 2, les demandes collectives ne sont admises que si elles portent sur des
 textes communs.
 
-36
+52
 
 Exigences relatives aux médicaments
 
 812.212.22
-Annexe 812
+Annexe 835
 (art. 22a)
 
 Modifications soumises à l’obligation d’annoncer
-selon l’art. 11 OMéd13
+selon l’art. 11 OMéd36
 1
 
 Définitions
@@ -2498,9 +3277,9 @@ Modifications soumises à l’obligation d’annoncer
 suivantes:
 Modification concernant les exigences réglementaires
 
-12
+35
 
-13
+36
 
 1.
 
@@ -2535,7 +3314,7 @@ teneur selon le ch. I de l’O de l’institut du 31 mars 2005, en vigueur depui
 1er juin 2005 (RO 2005 2129).
 RS 812.212.21
 
-37
+53
 
 812.212.22
 
@@ -2589,7 +3368,7 @@ l’exception de modifications de la dernière étape de fabrication; l’al. 5 
 réservé,
 19. modification de la taille des lots d’un principe actif ou d’un produit intermédiaire nécessaire à la fabrication d’un principe actif; l’al. 5 reste réservé,
 
-38
+54
 
 Exigences relatives aux médicaments
 
@@ -2618,12 +3397,12 @@ de synthèse,
 30. modification mineure intervenant dans la fabrication d’excipients qui ne correspondent à aucune pharmacopée et qui ont été décrits dans la documentation originale,
 Modification de la Pharmacopée
 31. modification de principes actifs de manière à se conformer à la Pharmacopée
-européenne, à la Pharmacopée helvétique ou à une autre pharmacopée
-reconnue, en cas d’utilisation de nouveaux principes actifs ou d’actualisations,
+européenne, à la Pharmacopée helvétique ou à une autre pharmacopée reconnue, en cas d’utilisation de nouveaux principes actifs ou d’actualisations,
 32. modification d’excipients de manière à se conformer à la Pharmacopée
 européenne, à la Pharmacopée helvétique ou à une autre pharmacopée
 reconnue en cas d’utilisation de nouveaux excipients,
-39
+
+55
 
 812.212.22
 
@@ -2661,7 +3440,7 @@ médicament qui ne compte pas parmi les composants de l’emballage primaire (à
 Modification d’un médicament vétérinaire
 47. modification des spécifications d’un dispositif de mesure ou d’administration d’un médicament vétérinaire,
 
-40
+56
 
 Exigences relatives aux médicaments
 
@@ -2689,22 +3468,23 @@ sérums, allergènes, produits sanguins, produits à base de plasma, les médica
 immunologiques, les médicaments produits par génie génétique, hybridomes et
 anticorps monoclonaux ainsi que les médicaments destinés à des thérapies innovatrices fondées sur les méthodes de transfert de gènes (médicaments de thérapie génique).
 
-41
+57
 
 812.212.22
 
 Substances thérapeutiques
 
-Annexe 914
+Annexe 937
 (art. 22a)
 
-Modifications essentielles selon l’art. 12 OMéd15
+Modifications essentielles selon l’art. 12 OMéd38
 Sont réputées modifications essentielles nécessitant une nouvelle procédure d’autorisation du médicament:
 
-14
-15
+37
 
-42
+38
+
+58
 
 1.
 
@@ -2726,6 +3506,15 @@ toute modification des dosages ou adjonction de données;
 
 toute modification du mode d’administration ou adjonction de données.
 
-Introduite par le ch. II de l’O de l’institut du 12 sept. 2002, en vigueur depuis le
-1er nov. 2002 (RO 2002 3660).
+6.
+
+toute modification et toute adjonction d’une indication;
+
+7.
+
+toute modification et toute adjonction d’une recommandation posologique.
+
+Introduite par le ch. II de l’O de l’institut du 12 sept. 2002 (RO 2002 3660).
+Mise à jour selon le ch. II al. 3 de l’O de l’institut du 22 juin 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3587).
 RS 812.212.21
