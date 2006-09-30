@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20060701-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 11 juillet 2006)
+du 31 août 1983 (Etat le 3 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1939,7 +1939,7 @@ d’indemnisation. Le délai-cadre n’est pas prolongé.
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon
 le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l'O du 5 juillet 2006 (RO 2006 2741).
+Nouvelle teneur selon le ch. I de l’O du 5 juillet 2006 (RO 2006 2741).
 Abrogé par le ch. I de l’O du 16 juin 2006 (RO 2006 2489).
 Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1828).
@@ -5319,13 +5319,14 @@ région MS 103
 30 septembre 2006
 
 Canton de Vaud
+région MS 084
 
 50 ans et plus
 
 120
 
 1er juillet 2006 au
-30 septembre 2006
+31 mars 2007
 
 364
 
@@ -5333,4 +5334,5 @@ Canton de Vaud
 
 Anciennement appendice. Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071).
 Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
-ch. II de l’O du 16 juin 2006 (RO 2006 2489).
+ch. II de l’O du 16 juin 2006 (RO 2006 2489). Mise à jour selon le ch. I de l'O du
+13 sept. 2006 (RO 2006 3945).

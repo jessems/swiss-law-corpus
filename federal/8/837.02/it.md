@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20060701-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 11 luglio 2006)
+del 31 agosto 1983 (Stato 3 ottobre 2006)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -5099,14 +5099,15 @@ regione MS 103
 1° luglio 2006 –
 30 settembre 2006
 
-Cantone di Vaud
+Cantone di Vaud,
+Regione MS 084
 
 50 anni e oltre
 
 120
 
-1° luglio 2006 –
-30 settembre 2006
+1° ottobre 2006–
+31 marzo 2007
 
 358
 
@@ -5114,4 +5115,4 @@ Cantone di Vaud
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I dell’O del
 15 nov. 2000 (RU 2000 3097). Nuovo testo giusta il n. II dell’O del 16 giu. 2006
-(RU 2006 2489).
+(RU 2006 2489). Aggiornato dal n. I dell’O del 13 set. 2006 (RU 2006 3945).
