@@ -1,563 +1,789 @@
 ---
 jurisdiction: "BS"
 number: "446.370"
-title: "Ordnung für das Bachelorstudium in Exercise and Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel"
+title: "Ordnung für das Bachelorstudium «Sports Sciences» (Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2003-06-15"
-source: "https://www.lexfind.ch/tolv/14364/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/14366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3442"
 format: "pdf"
 ---
 
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
+Medizinische Fakultät: Bachelor «Sports Sciences»
 
 446.370
 
-Ordnung für das Bachelorstudium
-in Exercise and Sports Sciences
-(Sport und Sportwissenschaften)
-an der Medizinischen Fakultät der Universität Basel
-Vom 21. Februar 2002
-Vom Universitätsrat genehmigt am 7. März 2002
+Ordnung für das Bachelorstudium «Sports Sciences»
+(Sportwissenschaften) an der Medizinischen Fakultät der
+Universität Basel
+Vom 30. Januar 2006
+Vom Universitätsrat genehmigt am 30. März 2006
 Die Medizinische Fakultät der Universität Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 15 lit. d
-des Universitätsstatuts vom 6. März 19961) folgende Studienordnung2).
+des Universitätsstatuts vom 6. März 19961), folgende Studienordnung.
 
-i. allgemeine bestimmungen
+I. Allgemeine Bestimmungen
 Zweck und Geltungsbereich
-§ 1. Diese Ordnung regelt das Bachelorstudium in Exercise and
-Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen
-Fakultät (im folgenden: Fakultät) der Universität Basel.
+§ 1. Diese Ordnung regelt das Bachelorstudium «Sports Sciences»
+(Sportwissenschaften) an der Medizinischen Fakultät (im Folgenden:
+Fakultät) der Universität Basel.
 2
-Sie gilt für alle Studierenden, die an der Universität Basel Sport und
-Sportwissenschaften im Bachelorstudium studieren.
+Sie gilt für alle Studierenden, die an der Universität Basel im Bachelorstudium «Sportwissenschaften» studieren.
 Verliehene Grade
 § 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium den
-Grad eines «Bachelor of Science in Exercise and Sports Sciences»
-(Sport und Sportwissenschaften) mit der Vertiefungsrichtung «Major
-in Physical Education (Sportlehrer bzw. Sportlehrerin)» oder «Major in
-Exercise and Health Sciences (Sport in Prävention und Rehabilitation)» oder mit einem Minor in einer frei wählbaren Zweitdisziplin.
-Wird zusätzlich zum bestandenen Bachelorstudium eine weitere Vertiefungsrichtung des Angebots in Exercise and Sports Sciences (Sport
-und Sportwissenschaften) bestanden, wird diese Vertiefungsrichtung
-(Major) im Bachelorgrad zusätzlich ausgewiesen.3)
+Grad eines Bachelor of Science (B Sc). Dem verliehenen Grad folgt
+a) bei Wahl des Studiengangs die Bezeichnung «in Exercise and
+Health Sciences» (Sport in Prävention und Rehabilitation),
+b) bei Wahl von zwei Studienfächern die Bezeichnung «in Sports
+Science» (Sportwissenschaft) sowie die Bezeichnung des gewählten ausserfakultären Studienfachs.
 2
-Einzelheiten des Studiums sind in der Wegleitung für das Studium in
-Sport und Sportwissenschaften an der Universität Basel (im folgenden:
-Wegleitung) geregelt. Sie wird vom Institut Sport und Sportwissenschaften (ISSW) erlassen und von der Fakultät genehmigt.
-
+Einzelheiten des Studiengangs und des Studienfachs sind in der
+«Wegleitung Sportwissenschaften an der Universität Basel» (im Folgenden: Wegleitung) geregelt. Sie wird vom Institut für Sport und
+Sportwissenschaften (ISSW) erlassen und von der Fakultät genehmigt.
+Zulassung zum Studium
+§ 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
+Studium sind grundsätzlich in der Studierenden-Ordnung der Universität Basel vom 18. Mai 2005 und in der Verordnung über die Zulassungsbeschränkung zum Bachelorstudium in Sport und Sportwissenschaften an der Medizinischen Fakultät der Universität Basel vom
+18. Mai 2004 geregelt.
+2
+Studierende, die an einer anderen Universität oder Hochschule vom
+Studium «Sportwissenschaften» oder einem vergleichbaren Studiengang ausgeschlossen wurden, sind vom Bachelorstudium «Sportwissenschaften» an der Universität Basel ausgeschlossen.
 1)
 
 SG 440.110.
-Diese O wird nach Erlass der Richtlinien der SUK zur Umsetzung der Bologna-Deklaration an den Schweizer Universitäten entsprechend angepasst.
-3)
-§ 2 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam seit
-15. 6. 2003).
-2)
 
 1
-1. 5. 2006 73
+1. 10. 2006 74
 
 446.370
 
 Fakultäten
 
-Zulassung zum Studium
-§ 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
-Studium sind in der Studierenden-Ordnung der Universität Basel geregelt.
-2
-Studierende, die an einer anderen Universität oder Hochschule vom
-Studium in Sport und Sportwissenschaften oder einem vergleichbaren
-Studiengang ausgeschlossen worden sind, sind vom Bachelorstudium
-in Sport und Sportwissenschaften an der Universität Basel in der Regel
-ausgeschlossen.
 3
+
 Das Rektorat eröffnet den Studienanwärterinnen und Studienanwärtern den Entscheid über die Zulassung oder Nichtzulassung mittels
 Verfügung.
-Unterrichtssprache
-§ 4. Die Unterrichtssprache ist in der Regel deutsch. Einzelne Veranstaltungen können in englischer Sprache gehalten werden.
+
 Studienbeginn
-§ 5. Der Beginn des Bachelorstudiums ist nur im Wintersemester
-möglich.
+§ 4. Der Beginn des Bachelorstudiums «Sportwissenschaften» ist nur
+im Herbstsemester möglich.
+Unterrichtssprache
+§ 5. Die Unterrichtssprache ist in der Regel deutsch. Einzelne Lehrveranstaltungen können in englischer Sprache gehalten werden.
 
-ii. studium
-Gliederung des Bachelorstudiums
-§ 6. Das Bachelorstudium gliedert sich in zwei Teile:
-a) das Grundstudium mit 60 Kreditpunkten und einer Regelstudienzeit von einem Jahr und
-b) das Aufbaustudium mit 120 Kreditpunkten und einer Regelstudienzeit von zwei Jahren.
+II. Studium
+Studienmodell
+§ 6. Das Bachelorstudium «Sportwissenschaften» besteht aus dem
+Studiengang «Sport in Prävention und Rehabilitation» und einem komplementären Bereich oder gliedert sich in das Studienfach «Sportwissenschaft», ein ausserfakultäres Studienfach und einen komplementären Bereich.
 2
-Das Bachelorstudium wird mit einer der zwei folgenden Vertiefungsrichtungen oder mit einem Minor in einer frei wählbaren Zweitdisziplin abgeschlossen:
-a) Major in Physical Education (Sportlehrer bzw. Sportlehrerin)
-b) Major in Exercise and Health Sciences (Sport in Prävention und
-Rehabilitation)
-c) Minor in einer frei wählbaren Zweitdisziplin
+Im Bachelorstudium mit zwei Studienfächern ist das ausserfakultäre
+Studienfach aus den an der Universität Basel angebotenen Studienfächern im Umfang von jeweils 75 Kreditpunkten (im Folgenden: KP)
+frei wählbar2).
 3
+Im Bachelorstudium mit zwei Studienfächern kann auf Gesuch an
+die Unterrichtskommission des ISSW auch ein Studienfach studiert
+werden, das nicht gemäss Abs. 2 angeboten wird. Zusammen mit dem
+Gesuch muss ein Learning Agreement vorgelegt werden. Aus diesem
+gehen der curriculare Aufbau des Studienfachs, die zu erwerbenden
+KP, die damit verbundenen Leistungsüberprüfungen und -bewertungen sowie die Berechnung der Abschlussnote des Studienfachs hervor.
+4
+Der komplementäre Bereich besteht aus Lehrveranstaltungen und
+Modulen, welche aus dem Lehrangebot aller Fakultäten der Universität Basel frei wählbar sind und den Studierenden die Möglichkeit bieten, sich fachübergreifendes Wissen anzueignen, spezifische Kompetenzen zu erwerben und das eigene fachliche Studium zu vertiefen.
+5
+Wird im Bachelorstudium mit zwei Studienfächern als Studienziel
+das Höhere Lehramt (HLA) angestrebt, muss an Stelle des komplementären Bereichs das Modul Berufswissenschaft und Fachdidaktik
+absolviert werden. Näheres zu den Voraussetzungen und zum Aufbau
+dieses Moduls regelt die Wegleitung.
+
+2)
+
+2
+
+Eine Liste der angebotenen Studienfächer findet sich in den §§ 6 und 7 der Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Bachelorstudium vom 2. Dezember 2004 (SG 446.520).
+
+Medizinische Fakultät: Bachelor «Sports Sciences»
+
+446.370
+
+Umfang und Aufbau
+§ 7. Das Bachelorstudium «Sportwissenschaften» umfasst Leistungen im Umfang von 180 KP. Dies entspricht einer Regelstudiendauer
+von drei Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+2
+Das Bachelorstudium «Sportwissenschaften» im Studiengang «Sport
+in Prävention und Rehabilitation» gliedert sich in:
+a) Module des Studiengangs im Umfang von 150 KP und
+b) den komplementären Bereich im Umfang von 30 KP.
+3
+Das Bachelorstudium «Sportwissenschaften» mit Studienfächern
+gliedert sich in:
+a) Module des Studienfachs «Sportwissenschaft» im Umfang von
+75 KP
+b) das ausserfakultäre Studienfach im Umfang von 75 KP und
+c) den komplementären Bereich im Umfang von 30 KP.
+4
+Das Studium ist in Module gegliedert. Ein Modul versteht sich als
+Zusammenfassung einer oder mehrerer Lehrveranstaltungen, deren
+innere Kohärenz sich aus den Studienzielen ergibt. Die Studienziele
+werden in der Wegleitung definiert.
+5
 Die Berechnung der Kreditpunkte richtet sich nach dem European
-Credit Transfer System ECTS. Die Anzahl Kreditpunkte (KP) pro
-Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
-4
-Die Curriculumskommission Sport und Sportwissenschaften (im folgenden Curriculumskommission) genehmigt jedes Semester die Anzahl der in den Lehrveranstaltungen erwerbbaren Kreditpunkte für das
-Bachelorstudium Sport und Sportwissenschaften.
-
+Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
+(KP) entspricht einem Lernaufwand von 30 Stunden einer bzw. eines
+durchschnittlichen Studierenden.
+6
+Die Unterrichtskommission des ISSW (im Folgenden Unterrichtskommission) genehmigt jedes Semester die Anzahl der in den Lehrveranstaltungen erwerbbaren Kreditpunkte für das Bachelorstudium
+«Sportwissenschaften».
+7
+Die Lehrveranstaltungen mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis bekannt gegeben.
+Bestehen des Bachelorstudiums «Sportwissenschaften»
+§ 8. Das Bachelorstudium «Sportwissenschaften» ist bestanden,
+wenn:
+a) im Studiengang «Sport in Prävention und Rehabilitation» 150 KP
+gemäss § 11 erworben sind,
+oder
+b) im Studienfach «Sportwissenschaft» 75 KP gemäss § 13 und im
+ausserfakultären Studienfach 75 KP gemäss den Vorgaben der jeweiligen Studienordnung bzw. des Learning Agreements erworben
+sind,
+sowie
+c) 30 KP im komplementären Bereich bzw. aus dem Modul Berufswissenschaft und Fachdidaktik gemäss § 6 Abs. 5 erworben sind.
 2
-
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
-
-446.370
-
-II.I. Grundstudium
-II.I.I. Major Physical Education (Sportlehrer bzw. Sportlehrerin) sowie
-Major Exercise and Health Sciences (Sport in Prävention und Rehabilitation)
-Aufbau des Grundstudiums
-§ 7.4) Das Grundstudium umfasst Pflichtlehrveranstaltungen in folgenden Modulen:
-a) Medizinisch-trainingswissenschaftliches Modul I
-b) Berufswissenschaftlich-fachdidaktisches Modul I
-c) Modul Sportpraktische Fähigkeiten und Fertigkeiten I
-d) Modul Sportmanagement I
-e) Modul Wissenschaftliches Arbeiten I
-2
-Die Lehrveranstaltungen der Module mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
-Bestehen des Grundstudiums
-§ 8.5) Das Grundstudium ist bestanden, wenn folgende Kreditpunkte
-(KP) erworben sind:
-a) 16 KP aus dem medizinisch-trainingswissenschaftlichen Modul I
-b) 8 KP aus dem berufswissenschaftlich-fachdidaktischen Modul I
-c) 22 KP aus dem Modul Sportpraktische Fähigkeiten und Fertigkeiten I
-d) 8 KP aus dem Modul Sportmanagement I
-e) 6 KP aus dem Modul Wissenschaftliches Arbeiten I
-2
-Einzelheiten hierzu sind in der Wegleitung ausgeführt.
-3
-Werden innerhalb der Module a) und c) je höchstens 4 KP durch
-Nichtbestehen der Leistungsüberprüfungen (ungenügende Note/fail)
-nicht erworben, so werden die Kreditpunkte dieser Lehrveranstaltungen dennoch gutgeschrieben.
-4
-Das Grundstudium soll innert einem Jahr abgeschlossen werden.
-Falls Kreditpunkte fehlen, kann das Aufbaustudium unter dem Vorbehalt begonnen werden, dass die fehlenden Kreditpunkte innerhalb
-eines Jahres nachgeholt werden.
-5
-Studierenden, welche das Grundstudium nicht bestanden oder die
-fehlenden Kreditpunkte vorbehältlich Abs. 3 nicht nachgeholt haben,
-wird der Ausschluss vom Weiterstudium in Sport und Sportwissenschaften vom Dekan/bzw. der Dekanin mittels Verfügung mitgeteilt.
-
-4)
-
-§ 7 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam seit
-15. 6. 2003).
-5)
-§ 8 Abs. 1 und 3 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam seit 15. 6. 2003).
+Studierenden, welche den Studiengang «Sport in Prävention und Rehabilitation» bzw. das Studienfach «Sportwissenschaft» nicht bestanden haben, wird der Ausschluss vom Bachelorstudium «Sportwissenschaften» von der Dekanin bzw. dem Dekan mittels Verfügung mitgeteilt.
 
 3
-1. 5. 2006 73
+1. 10. 2006 74
 
 446.370
 
 Fakultäten
 
-II.I.II. Minor in einer frei wählbaren Zweitdisziplin
-Aufbau des Grundstudiums
-§ 9.6) Das Grundstudium umfasst Pflichtlehrveranstaltungen in folgenden Modulen:
-a) Medizinisch-trainingswissenschaftliches Modul I
-b) Berufswissenschaftlich-fachdidaktisches Modul I
-c) Modul Sportpraktische Fähigkeiten und Fertigkeiten I
-sowie Module und/oder Lehrveranstaltungen in einer frei wählbaren
-Zweitdisziplin ausserhalb von Sport und Sportwissenschaften.
-Bestehen des Grundstudiums
-§ 10.7) Das Grundstudium ist bestanden, wenn folgende Kreditpunkte (KP) erworben sind:
-a) 16 KP aus dem medizinisch-trainingswissenschaftlichen Modul I
-b) 8 KP aus dem berufswissenschaftlich-fachdidaktischen Modul I
-c) 14 KP aus dem Modul Sportpraktische Fähigkeiten und Fertigkeiten I
-Der Erwerb der 22 KP aus den Modulen und/oder Lehrveranstaltungen der frei gewählten Zweitdisziplin sind nicht Voraussetzung für das
-Bestehen des Grundstudiums. Sie müssen jedoch im Laufe des Bachelorstudiums erworben werden.
-2
-Einzelheiten zu den Modulen a) bis c) sind in der Wegleitung ausgeführt.
 3
-Die Leistungsüberprüfung der Module und/oder Lehrveranstaltungen in der frei gewählten Zweitdisziplin erfolgt nach Massgabe der entsprechenden Studienordnung.
+
+Studierende, welche das ausserfakultäre Studienfach gemäss der jeweiligen Studienordnung nicht bestanden haben, werden auf Antrag
+der anbietenden Fakultät von der entsprechenden Studienrichtung ausgeschlossen. Der Ausschluss wird ihnen von der Dekanin bzw. dem
+Dekan der Medizinischen Fakultät mittels Verfügung mitgeteilt.
+Bachelornote
+§ 9. Beim Bachelorstudium «Sportwissenschaften» im Studiengang
+«Sport in Prävention und Rehabilitation» entspricht die Bachelornote
+der Abschlussnote des Studiengangs gemäss § 12.
+2
+Beim Bachelorstudium «Sportwissenschaften» im Studienfach
+«Sportwissenschaft» und einem ausserfakultären Studienfach setzt sich
+die Bachelornote folgendermassen zusammen:
+a) aus der Abschlussnote des Studienfachs «Sportwissenschaft» gemäss § 14 (50%)
+b) aus der Abschlussnote des ausserfakultären Studienfachs gemäss
+den Vorgaben der jeweiligen Studienordnung bzw. des Learning
+Agreements (50%).
+Bachelorurkunde und -zeugnis
+§ 10. Wer das Bachelorstudium «Sportwissenschaften» gemäss § 8
+bestanden hat, erhält eine von der Dekanin bzw. dem Dekan der Medizinischen Fakultät unterzeichnete Urkunde, aus welcher der studierte
+Studiengang «Exercise and Health Sciences» (Sport in Prävention und
+Rehabilitation) bzw. das studierte Studienfach «Sports Science»
+(Sportwissenschaft) und das studierte ausserfakultäre Studienfach
+sowie die Bachelorabschlussnote hervorgehen. Die Urkunde wird mit
+dem Siegel der Fakultät versehen. Damit wird der Grad eines Bachelor
+of Science (B Sc) verliehen.
+2
+Die erbrachten Studienleistungen werden in einem Zeugnis aufgeführt, in welchem die besuchten Module und Lehrveranstaltungen
+sowie die dafür erworbenen Kreditpunkte und Noten ausgewiesen
+sind.
+
+ii.i. studiengang «exercise and health sciences»
+(sport in prävention und rehabilitation)
+Gliederung und Bestehen des Studiengangs
+§ 11. Der Studiengang «Sport in Prävention und Rehabilitation» umfasst Lehrveranstaltungen in den folgenden Modulen. Die bei den jeweiligen Modulen angegebenen Kreditpunkte sind Minimalanforderungen für das Bestehen des Studiengangs.
+
 4
-Werden innerhalb des Moduls a) höchstens 4 KP und des Moduls c)
-höchstens 3 KP durch Nichtbestehen der Leistungsüberprüfungen (ungenügende Note / fail) nicht erworben, so werden die Kreditpunkte dieser Lehrveranstaltungen dennoch gutgeschrieben.
-5
-Das Grundstudium soll innert einem Jahr abgeschlossen werden.
-Falls Kreditpunkte aus den Modulen a) bis c) fehlen, kann das Aufbaustudium unter dem Vorbehalt begonnen werden, die fehlenden Kreditpunkte innerhalb eines Jahres nachzuholen.
-6
-Studierenden, welche das Grundstudium nicht bestanden oder die
-fehlenden Kreditpunkte vorbehältlich Abs. 4 nicht nachgeholt haben,
-wird der Ausschluss vom Weiterstudium in Sport und Sportwissenschaften vom Dekan/bzw. der Dekanin mittels Verfügung mitgeteilt.
 
-6)
-
-§ 9 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam seit 15. 6.
-2003).
-7)
-§ 10 Abs. 1–5 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam
-seit 15. 6. 2003).
-
-4
-
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
+Medizinische Fakultät: Bachelor «Sports Sciences»
 
 446.370
 
-II.II. Aufbaustudium
-II.II.I. Major Physical Education (Sportlehrer bzw. Sportlehrerin)
-Aufbau des Aufbaustudiums
-§ 11.8) Das Aufbaustudium umfasst Pflichtlehrveranstaltungen in folgenden Modulen:
-a) Sportpädagogisch-sozialwissenschaftliches Modul
-b) Medizinisch-trainingswissenschaftliches Modul II
-c) Modul Sportmanagement II
-d) Berufswissenschaftlich-fachdidaktisches Modul II
-e) Modul Sportpraktische Fähigkeiten und Fertigkeiten II
+a) Modul Medizinisch-biologische Grundlagen: 24 KP
+b) Modul Trainingswissenschaft: 28 KP
+c) Modul Prävention und Rehabilitation: 17 KP
+d) Modul Sportpädagogik und Sozialwissenschaften: 16 KP
+e) Modul Wissenschaftliches Arbeiten: 10 KP
+f) Modul Sportmanagement: 8 KP
+g) Modul Sportpraxis – Einzelsportarten: 10 KP
+h) Modul Sportpraxis – Ballsportarten: 6 KP
+i) Modul Sportpraxis – Outdoor: 12 KP
+j) Modul Sportpraxis – Spiel und Gestaltung: 3 KP
+k) Modul Sportpraxis – Eissport: 2 KP
+l) Modul Sportpraxis – Angewandte Bewegungslehre: 2 KP
+m) Modul Sportpraxis und Sporttheorie – Schwerpunkte: 12 KP
 2
-Die Lehrveranstaltungen der Module mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
-Bestehen des Aufbaustudiums
-§ 12.9) Das Aufbaustudium ist bestanden, wenn folgende Kreditpunkte erworben sind:
-a) 24 KP aus dem sportpädagogisch-sozialwissenschaftlichen Modul
-b) 30 KP aus dem medizinisch-trainingswissenschaftlichen Modul II
-c) 7 KP aus dem Modul Sportmanagement II
-d) 14 KP aus dem berufswissenschaftlich-fachdidaktischen Modul II
-e) 45 KP aus dem Modul Sportpraktische Fähigkeiten und Fertigkeiten II
-2
-Einzelheiten hierzu sind in der Wegleitung ausgeführt.
+Näheres zum Aufbau der Module regelt die Wegleitung.
 3
-Werden innerhalb des Moduls a) höchstens 4 KP, des Moduls b)
-höchstens 8 KP, der Module c) und d) je höchstens 2KP und des
-Moduls e) höchstens 8 KP durch Nichtbestehen der Leistungsüberprüfungen (ungenügende Note / fail) nicht erworben, so werden die Kreditpunkte dieser Lehrveranstaltungen dennoch gutgeschrieben.
-4
-Für die Module a) bis e) wird je eine ungerundete Modulnote bestimmt. Die Modulnoten errechnen sich aus dem Durchschnitt aller benoteten Studienleistungen innerhalb des jeweiligen Moduls.
-5
-Die Bachelornote errechnet sich aus dem Durchschnitt der ungerundeten Modulnoten, die hierzu wie folgt gewichtet werden:
-Modul a): 20%
-Modul b): 25%
-Modul c): 5%
-Modul d): 10%
-Modul e): 40%
-6
-Für das Bestehen des Aufbaustudiums müssen zudem folgende Ausweise vorgelegt werden:
+Für das Bestehen des Studiengangs «Sport in Prävention und Rehabilitation» müssen zudem folgende Ausweise vorgelegt werden:
 a) der Samariterausweis
-b) das Lebensretterbrevet 1 der Schweizerischen Lebensretter-Gesellschaft (SLRG).
-8)
+b) das Lebensretterbrevet 1 der Schweizerischen LebensretterGesellschaft (SLRG).
+Abschlussnote des Studiengangs
+§ 12. Die Abschlussnote für den Studiengang «Sport in Prävention
+und Rehabilitation» setzt sich zusammen aus dem Durchschnitt sämtlicher Noten der Module a) bis f) «70%» und dem Durchschnitt sämtlicher Noten der Module g) bis m) «30%».
 
-§ 11 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam
-seit 15. 6. 2003).
-9)
-§ 12 Abs. 1 und 5 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam seit 15. 6. 2003).
+ii.ii. studienfach «sports science» (sportwissenschaft)
+Gliederung und Bestehen des Studienfachs
+§ 13. Das Studienfach «Sportwissenschaft» umfasst Lehrveranstaltungen in den folgenden Modulen. Die bei den jeweiligen Modulen angegebenen Kreditpunkte sind Minimalanforderungen für das Bestehen
+des Studienfachs.
+a) Modul Medizinisch-biologische Grundlagen: 20 KP
+b) Modul Trainingswissenschaft: 8 KP
+c) Modul Sportpädagogik und Sozialwissenschaften: 8 KP
+d) Modul Wissenschaftliches Arbeiten: 4 KP
+e) Modul Sportpraxis – Einzelsportarten: 10 KP
+f) Modul Sportpraxis – Ballsportarten: 6 KP
+g) Modul Sportpraxis – Outdoor: 12 KP
+h) Modul Sportpraxis – Spiel und Gestaltung: 3 KP
+i) Modul Sportpraxis – Eissport: 2 KP
+j) Modul Sportpraxis – Angewandte Bewegungslehre: 2 KP
 
 5
-1. 5. 2006 73
+1. 10. 2006 74
 
 446.370
 
 Fakultäten
 
-7
-
-Studierenden, welche das Aufbaustudium bestanden haben, wird der
-Grad eines «Bachelor of Science in Exercise and Sports Sciences (Sport
-und Sportwissenschaften), Major in Physical Education (Sportlehrer
-bzw. Sportlehrerin)» verliehen und ein entsprechendes Zeugnis ausgestellt. Es enthält Angaben über die erworbenen Kreditpunkte und die
-benoteten Studienleistungen.
-8
-Studierenden, welche das Aufbaustudium nicht bestanden haben,
-wird der Ausschluss vom Weiterstudium in Sport und Sportwissenschaften vom Dekan bzw. der Dekanin mittels Verfügung mitgeteilt.
-II.II.II. Major Exercise and Health Sciences (Sport in Prävention und
-Rehabilitation)
-Aufbau des Aufbaustudiums
-§ 13.10) Das Aufbaustudium umfasst Pflichtlehrveranstaltungen in
-folgenden Modulen:
-a) Modul Sport in Prävention und Rehabilitation
-b) Sportpädagogisch-sozialwissenschaftliches Modul
-c) Medizinisch-trainingswissenschaftliches Modul II
-d) Modul Sportmanagement II
-e) Modul Sportpraktische Fähigkeiten und Fertigkeiten II
-f) Modul Wissenschaftliches Arbeiten II
 2
-Die Lehrveranstaltungen der Module mit Angabe der damit erwerbbaren Kreditpunkte werden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
-Bestehen des Aufbaustudiums
-§ 14.11) Das Aufbaustudium ist bestanden, wenn folgende Kreditpunkte erworben sind:
-a) 29 KP aus dem Modul Sport in Prävention und Rehabilitation
-b) 20 KP aus dem sportpädagogisch-sozialwissenschaftlichen Modul
-c) 24 KP aus dem medizinisch-trainingswissenschaftlichen Modul II
-d) 7 KP aus dem Modul Sportmanagement II
-e) 38 KP aus dem Modul Sportpraktische Fähigkeiten und Fertigkeiten II
-f) 2 KP aus dem Modul Wissenschaftliches Arbeiten II
-2
-Einzelheiten hierzu sind in der Wegleitung ausgeführt.
-3
-Werden innerhalb des Moduls a) höchstens 6 KP, des Moduls b)
-höchstens 4 KP, des Moduls c) höchstens 4 KP und des Moduls e) höchstens 8 KP durch Nichtbestehen der Leistungsüberprüfungen (ungenügende Note / fail) nicht erworben, so werden die Kreditpunkte dieser
-Lehrveranstaltungen dennoch gutgeschrieben.
-4
-Für die Module a) bis f) wird je eine ungerundete Modulnote bestimmt. Die Modulnoten errechnen sich aus dem Durchschnitt aller benoteten Studienleistungen innerhalb des jeweiligen Moduls.
-10)
 
-§ 13 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam
-seit 15. 6. 2003).
-11)
-§ 14 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam
-seit 15. 6. 2003).
-
-6
-
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
-
-446.370
-
-5
-
-Die Bachelornote errechnet sich aus dem Durchschnitt der ungerundeten Modulnoten, die hierzu wie folgt gewichtet werden:
-Modul a): 25%
-Modul b): 15%
-Modul c): 20%
-Modul d): 5%
-Modul e): 30%
-Modul f): 5%
-6
-Für das Bestehen des Aufbaustudiums müssen zudem folgende Ausweise vorgelegt werden:
+Näheres zum Aufbau der Module regelt die Wegleitung.
+Für das Bestehen des Studienfachs «Sportwissenschaft» müssen
+zudem folgende Ausweise vorgelegt werden:
 a) der Samariterausweis
-b) das Lebensretterbrevet 1 der Schweizerischen Lebensretter-Gesellschaft (SLRG).
-7
-Studierenden, welche das Aufbaustudium bestanden haben, wird der
-Grad eines «Bachelor of Science in Exercise and Sports Sciences (Sport
-und Sportwissenschaften), Major in Exercise in Health Sciences (Sport
-in Prävention und Rehabilitation)» verliehen und ein entsprechendes
-Zeugnis ausgestellt. Es enthält Angaben über die erworbenen Kreditpunkte und die benoteten Studienleistungen.
-8
-Studierenden, welche das Aufbaustudium nicht bestanden haben,
-wird der Ausschluss vom Weiterstudium in Sport und Sportwissenschaften vom Dekan/der Dekanin mittels Verfügung mitgeteilt.
-II.II.III. Minor in einer frei wählbaren Zweitdisziplin
-Aufbau des Aufbaustudiums
-§ 15.12) Das Aufbaustudium umfasst Pflichtlehrveranstaltungen in
-folgenden Modulen
-a) Sportpädagogisch-sozialwissenschaftliches Modul
-b) Medizinisch-trainingswissenschaftliches Modul II
-c) Berufswissenschaftlich-fachdidaktisches Modul II
-d) Modul Sportpraktische Fähigkeiten und Fertigkeiten II
-sowie Module und/oder Lehrveranstaltungen in einer frei wählbaren
-Zweitdisziplin ausserhalb von Sport und Sportwissenschaften.
-2
-Die Lehrveranstaltungen der Module mit Angabe der erwerbbaren
-Kreditpunkte werden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
+b) das Lebensretterbrevet 1 der Schweizerischen LebensretterGesellschaft (SLRG).
 
-12)
-
-§ 15 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003 (wirksam
-seit 15. 6. 2003).
-
-7
-1. 5. 2006 73
-
-446.370
-
-Fakultäten
-
-Bestehen des Aufbaustudiums
-§ 16.13) Das Aufbaustudium ist bestanden, wenn folgende Kreditpunkte erworben sind:
-a) 16 KP aus dem sportpädagogisch-sozialwissenschaftlichen Modul
-b) 20 KP aus dem medizinisch-trainingswissenschaftlichen Modul II
-c) 4 KP aus dem berufswissenschaftlich-fachdidaktischen Modul II
-d) 22 KP aus dem Modul Sportpraktische Fähigkeiten und Fertigkeiten II
-e) 58 KP aus Modulen und/oder Lehrveranstaltungen der frei gewählten Zweitdisziplin ausserhalb von Sport und Sportwissenschaften, zuzüglich der maximal 22 KP aus der Zweitdisziplin, welche während dem Grundstudium nicht erworben worden sind.
-2
-Einzelheiten zu den Modulen a) bis d) sind in der Wegleitung ausgeführt.
 3
-Die Leistungsüberprüfung der im Rahmen von Modul e) wählbaren
-Module und/oder Lehrveranstaltungen in einer frei wählbaren Zweitdisziplin bzw. in frei wählbaren Modulen und/oder Lehrveranstaltungen ausserhalb der Sport und Sportwissenschaften erfolgt nach Massgabe der entsprechenden Studienordnung bzw. Studienordnungen.
-4
-Werden innerhalb der Module b) und d) je höchstens 4 KP durch
-Nichtbestehen der Leistungsüberprüfungen (ungenügende Note / fail)
-nicht erworben, so werden die Kreditpunkte dieser Lehrveranstaltungen dennoch gutgeschrieben.
-5
-Für die Module a) bis d) wird je eine ungerundete Modulnote bestimmt. Die Modulnoten errechnen sich aus dem Durchschnitt aller benoteten Studienleistungen innerhalb des jeweiligen Moduls. Die Bewertung der Studienleistungen des Moduls e) erfolgt nach Massgabe
-der entsprechenden Studienordnung bzw. Studienordnungen.
-6
-Die Bachelornote errechnet sich aus dem Durchschnitt der ungerundeten Modulnoten der Module a) bis d), die hierzu wie folgt gewichtet
-werden:
-Modul a): 25%
-Modul b): 30%
-Modul c): 10%
-Modul d): 35%
-Die Studienleistungen des frei gewählten Zweitdisziplin werden separat ausgewiesen.
-7
-Für das Bestehen des Aufbaustudiums müssen zudem folgende Ausweise vorgelegt werden:
-a) der Samariterausweis
-b) das Lebensretterbrevet 1 der Schweizerischen Lebensretter-Gesellschaft (SLRG).
 
-13)
+Abschlussnote des Studienfachs
+§ 14. Die Abschlussnote für das Studienfach «Sportwissenschaft»
+setzt sich zusammen aus dem Durchschnitt sämtlicher Noten der
+Module a) bis d) «50%», und dem Durchschnitt sämtlicher Noten der
+Module e) bis j) «50%».
 
-8
-
-§ 16 Abs. 1 und 6 in der Fassung des Fakultätsbeschlusses vom 21. 2. 2003
-(wirksam seit 15. 6. 2003).
-
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
-
-446.370
-
-8
-
-Studierenden, welche das Aufbaustudium bestanden haben, wird der
-Grad eines «Bachelor of Science in Exercise and Sports Sciences (Sport
-und Sportwissenschaften)» mit zusätzlicher Bezeichnung des Minors in
-der frei gewählten Zweitdisziplin ausserhalb von Sport und Sportwissenschaften verliehen und ein entsprechendes Zeugnis ausgestellt. Es
-enthält Angaben über erworbene Kreditpunkte und über benotete Studienleistungen.
-9
-Studierenden, welche das Aufbaustudium (Teil Sport und Sportwissenschaften) nicht bestanden haben, wird der Ausschluss vom Weiterstudium in Sport und Sportwissenschaften vom Dekan bzw. der Dekanin mittels Verfügung mitgeteilt.
-
-iii. leistungsüberprüfungen
+III. Leistungsüberprüfungen
 Erwerb von Kreditpunkten
-§ 17. Kreditpunkte werden durch genügende studentische Leistungen erworben. Sie werden insbesondere vergeben für:
-a) benotete oder nicht benotete, mündliche, schriftliche oder praktische Leistungsüberprüfungen
-b) Referate
-c) erteilte Lehrveranstaltungen als Tutoren bzw. Tutorinnen
-d) Unterrichtspraktika mit anschliessender Prüfungslektion
+§ 15. Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
+einmal Kreditpunke vergeben werden. Kreditpunkte werden vergeben
+für:
+a) Schriftliche und mündliche Prüfung
+b) Sportpraktische Prüfung
+c) Schriftlicher und mündlicher Leistungsnachweis
+d) Sportpraktischer Leistungsnachweis
+e) Seminar- und Projektarbeit
+f) Schriftlicher Bericht
+g) Lehrprüfung
+h) Tutorielle Tätigkeit
 2
-Die Form und Dauer der Leistungsüberprüfung der jeweiligen Lehrveranstaltungen sind in der Wegleitung aufgeführt.
+Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den jeweiligen Lehrveranstaltungsformen und den damit verbundenen Erwerb von Kreditpunkten ist im Anhang 1 aufgeführt.
+3
+Studentische Leistungen, welche gemäss dem Curriculum in ausseruniversitären Bildungsinstitutionen erbracht werden müssen und nicht
+gemäss Abs. 1 lit. a bis h überprüft werden, werden nach Vorschrift der
+jeweiligen Bildungsinstitution überprüft. Für genügend bewertete studentische Leistungen werden am ISSW Kreditpunkte erworben oder
+auf Basis eines Learning Contracts angerechnet.
 Leistungsbewertung
-§ 18. Studentische Leistungen werden entweder mit bestanden/nicht
+§ 16. Studentische Leistungen werden entweder mit bestanden/nicht
 bestanden («pass»/«fail») oder mit einer Note bewertet.
 2
-Die Wegleitung bestimmt, welche Lehrveranstaltungen mit bestanden/nicht bestanden («pass»/«fail») oder mit einer Note bewertet werden.
+Die Notenskala reicht von 6 bis 1, wobei 4 genügend ist.
 3
-Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden, wobei halbe Noten zulässig sind und sämtliche Noten unter 4 als
-ungenügend gelten:
-6 = sehr gut
-5 = gut
-4 = genügend
-3 = ungenügend
-2 = schlecht
-1 = sehr schlecht
-Prüfungsstoff
-§ 19. Der Prüfungsstoff wird vom Dozenten bzw. der Dozentin in Absprache mit der Unterrichtskommission des ISSW (im folgenden Unterrichtskommission) bestimmt. Er wird jeweils in den entsprechenden
-Lehrveranstaltungen bekanntgegeben.
+Die Benotung erfolgt in ganzen oder halben Noten. Notendurchschnitte gemäss §§ 12 und 14 werden mathematisch auf Hundertstel gerundet, Abschlussnoten auf Zehntel.
 
-9
-1. 5. 2006 73
+6
+
+Medizinische Fakultät: Bachelor «Sports Sciences»
+
+446.370
+
+4
+
+Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden:
+6
+hervorragend
+5,5 sehr gut
+5
+gut
+4,5 befriedigend
+4
+genügend
+< 4 ungenügend
+Schriftliche und mündliche Prüfung
+§ 17. Die Leistungsüberprüfung zu einer oder zwei aufeinander aufbauenden Vorlesungen, theoretischen und sportpraktischen Seminaren erfolgt durch eine schriftliche oder eine mündliche Prüfung.
+2
+Schriftliche oder mündliche Prüfungen finden bei Überprüfung von
+einsemestrigen Lehrveranstaltungen semesterweise, bei Überprüfung
+von zweisemestrigen Lehrveranstaltungen studienjahrweise statt, in
+der Regel während der Vorlesungszeit oder in der nachfolgenden vorlesungsfreien Zeit. Die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
+3
+Schriftliche oder mündliche Prüfungen werden von den für die Lehrveranstaltung zuständigen Dozierenden durchgeführt und benotet.
+Mündliche Prüfungen dauern zwischen 15 und 30 Minuten. Schriftliche
+Prüfungen dauern zwischen 60 und 240 Minuten. Näheres regelt die
+Wegleitung.
+4
+Nicht bestandene schriftliche oder mündliche Prüfungen können in
+der Regel einmal, teilweise auch zweimal wiederholt werden. Die Wiederholungen finden in der Regel jeweils am nächsten regulären Prüfungstermin statt. Näheres hierzu regelt die Wegleitung.
+5
+Das zweimalige bzw. dreimalige Nichtbestehen führt zum Ausschluss
+vom Bachelorstudium «Sportwissenschaften».
+Sportpraktische Prüfung
+§ 18. Die Leistungsüberprüfung in sportpraktischen Lehrveranstaltungen erfolgt durch eine sportpraktische Prüfung, insbesondere in
+Form von methodischen, technischen, taktischen und/oder leistungsbezogenen Demonstrationen. Die Leistungsüberprüfung kann durch
+schriftliche oder mündliche Leistungsnachweise ergänzt werden.
+2
+Sportpraktische Prüfungen finden jährlich, in der Regel am Ende der
+Vorlesungszeit statt. Die Anmeldung erfolgt mit dem Belegen der
+Lehrveranstaltung.
+3
+Sportpraktische Prüfungen werden von den für die Lehrveranstaltung zuständigen Dozierenden durchgeführt und benotet.
+4
+Der praktische Leistungsnachweis der sportpraktischen Prüfungen
+findet in Gegenwart einer Fachexpertin bzw. eines Fachexperten statt,
+sofern die Leistungsüberprüfung nicht durch mindestens zwei Dozierende abgenommen wird.
+
+7
+1. 10. 2006 74
 
 446.370
 
 Fakultäten
 
-Zeitpunkt und Wiederholung der Leistungsüberprüfung
-§ 20. Die Leistungsüberprüfungen erfolgen semester- oder studienjahresweise in der Regel während der Vorlesungszeit oder in der nachfolgenden vorlesungsfreien Zeit.
+5
+
+Nicht bestandene sportpraktische Prüfungen können einmal wiederholt werden. Die Wiederholung findet in Absprache mit der bzw. dem
+zuständigen Dozierenden und der Zustimmung der Unterrichtskommission spätestens am nächsten regulären Prüfungstermin statt.
+6
+Das wiederholte Nichtbestehen führt zum Ausschluss vom Bachelorstudium «Sportwissenschaften», sofern die Mindestanzahl der für das
+Bestehen des Moduls notwendigen Kreditpunkte nicht durch andere
+Lehrangebote des Moduls oder Ersatzlehrangebote erworben werden
+kann. Näheres regelt die Wegleitung.
+Schriftlicher und mündlicher Leistungsnachweis
+§ 19. Die Leistungsüberprüfung in sportpraktischen Lehrveranstaltungen kann durch schriftliche oder mündliche Leistungsnachweise,
+insbesondere in Form von Referaten, Essays oder schriftlichen Tests ergänzt werden.
 2
-Eine nicht bestandene Leistungsüberprüfung kann einmal wiederholt werden.
+Der schriftliche und mündliche Leistungsnachweis wird durch die
+bzw. den für die Lehrveranstaltung zuständigen Dozierenden mit
+«pass»/«fail» bewertet. Für das Bestehen der Lehrveranstaltung muss
+der Leistungsnachweis mit «pass» bewertet werden. Ein nicht bestandener Leistungsnachweis kann beliebig oft innerhalb eines Jahres wiederholt werden. Die Wiederholung findet in Absprache mit der bzw.
+dem zuständigen Dozierenden, jedoch spätestens am nächsten regulären Prüfungstermin statt.
+Sportpraktischer Leistungsnachweis
+§ 20. Die Leistungsüberprüfung in sportpraktischen Basisveranstaltungen erfolgt lehrveranstaltungsbegleitend durch sportpraktische
+Leistungsnachweise, insbesondere in Form von methodischen, technischen und/oder taktischen Demonstrationen.
+2
+Die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
 3
-Die Termine für Wiederholungsprüfungen werden von der Unterrichtskommission festgesetzt.
-Prüfende
-§ 21. Leistungsüberprüfungen werden durch folgenden Personen
-einzeln oder in Kombination abgenommen:
-a) Professorinnen, Professoren und Lehrbeauftragte des Instituts für
-Sport und Sportwissenschaft
-b) Professorinnen, Professoren und Lehrbeauftragte anderer Fachbereiche
-c) Personen, die von der Unterrichtskommission ad personam dafür
-bestimmt werden
+Die Bewertung erfolgt mit bestanden/nicht bestanden («pass»/«fail»)
+durch die für die Lehrveranstaltung zuständigen Dozierenden.
+4
+Bei Nichtbestehen muss die Leistungsüberprüfung in Rücksprache
+mit der bzw. dem zuständigen Dozierenden innerhalb eines Jahres wiederholt werden. Nicht bestandene Leistungsüberprüfungen können
+beliebig oft wiederholt werden.
+Seminar- und Projektarbeit
+§ 21. In Seminaren kann die Leistungsüberprüfung neben der schriftlichen oder mündlichen Prüfung gemäss § 17 durch eine Seminar- oder
+Projektarbeit erfolgen.
 2
-Mündliche und praktische, benotete Leistungsüberprüfungen, finden in Gegenwart einer fachlich qualifizierten Beisitzerin bzw. eines
-fachlich qualifizierten Beisitzers statt, sofern die Leistungsüberprüfung
-nicht durch mindestens zwei der oben genannten Personen abgenommen wird.
+Die Seminar- bzw. Projektarbeit wird durch die für die Lehrveranstaltung zuständigen Dozierenden gestellt und benotet. Sie darf maximal ein Drittel der Gesamtbewertung der Lehrveranstaltung betragen.
+3
+Eine nicht bestandene Seminar- bzw. Projektarbeit, die zum Nichtbestehen der Lehrveranstaltung führt, kann einmal mit einem neuen
+Thema wiederholt werden.
+
+8
+
+Medizinische Fakultät: Bachelor «Sports Sciences»
+
+446.370
+
+4
+
+Das wiederholte Nichtbestehen der Seminar- bzw. Projektarbeit
+führt zum Ausschluss vom Bachelorstudium «Sportwissenschaften»,
+sofern dadurch die Lehrveranstaltung wiederholt nicht bestanden
+wird.
+Schriftlicher Bericht
+§ 22. In den Veranstaltungen «Didaktische Tage» erfolgt die Leistungsüberprüfung durch schriftliche Berichte, insbesondere durch
+einen Hospitations- oder Portfoliobericht. In Seminaren mit Hospitationen und Schulpraktika kann die Leistungsüberprüfung ebenfalls
+durch einen schriftlichen Bericht ergänzt werden.
+2
+Die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
+3
+Die schriftlichen Berichte werden auf Basis einer eigenverantwortlich organisierten oder einer organisierten und betreuten Hospitation
+zu Handen der bzw. des für die Lehrveranstaltung zuständigen Dozierenden erstellt und von diesen mit «pass»/«fail» bewertet. Für das Bestehen der Lehrveranstaltung muss der schriftliche Bericht mit «pass»
+bewertet werden. Bei einem nicht bestandenen schriftlichen Bericht
+kann die bzw. der für die Lehrveranstaltung zuständige Dozierende allfällige Auflagen zur Überarbeitung erteilen, welche innerhalb eines
+Jahres erfüllt werden müssen.
+Lehrprüfung
+§ 23. Die Leistungsüberprüfung zu Schulpraktika erfolgt durch eine
+Lehrprüfung. Sie setzt sich aus der schriftlichen Vorbereitung sowie der
+praktischen Durchführung einer Unterrichtslektion zusammen und
+wird von den zuständigen Dozierenden gemäss den am ISSW gültigen
+Standards benotet.
+2
+Schulpraktika umfassen mehrere zu erteilende Unterrichtslektionen
+und finden in staatlichen Institutionen statt. In Rücksprache mit den
+Praktikumsbetreuenden legen die verantwortlichen Dozierenden Art
+und Inhalt der Schulpraktika fest.
+3
+Die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
+4
+Eine nicht bestandene Lehrprüfung kann innerhalb eines Jahres einmal wiederholt werden. Das wiederholte Nichtbestehen einer Lehrprüfung führt zum Ausschluss vom Modul Berufswissenschaft und Fachdidaktik.
+Tutorielle Tätigkeit
+§ 24. Für eine Tätigkeit im tutoriellen Bereich können auf Basis eines
+zwischen Dozierendem und Studierendem und von der Unterrichtskommission vorgängig genehmigten Learning Contracts maximal 6 KP
+angerechnet werden.
+2
+Der Entscheid über die Anrechnung erfolgt durch die Unterrichtskommission. Sofern die Wegleitung nichts anderes vorsieht, erfolgt die
+Anrechnung an den komplementären Bereich.
+
+9
+1. 10. 2006 74
+
+446.370
+
+Fakultäten
+
+Hilfsmittel für Leistungsüberprüfungen
+§ 25. Wenn für Leistungsüberprüfungen Hilfsmittel vorgesehen sind,
+müssen diese von den jeweiligen Prüfenden vor der Leistungsüberprüfung angegeben werden.
+2
+Sind aus medizinischen Gründen besondere Hilfsmittel erforderlich,
+müssen diese angegeben werden. Näheres regelt die Wegleitung.
 Einsichtsrecht
-§ 22. Nach Abschluss der Prüfungen wird der Kandidatin bzw. dem
-Kandidaten auf Verlangen Einsicht in die schriftlichen Prüfungsarbeiten gewährt.
+§ 26. Nach Abschluss der Leistungsüberprüfungen wird der Kandidatin bzw. dem Kandidaten auf Verlangen Einsicht in die schriftlichen
+Prüfungsunterlagen gewährt. Näheres regelt die Wegleitung.
 Verschiebung, Verhinderung und Fernbleiben
-§ 23. Studierende müssen sich für die Prüfungen anmelden. Ein Antrag auf Verschiebung von Prüfungen oder Abgabeterminen ist beim
-Vorliegen triftiger Gründe schriftlich bis spätestens zwei Wochen vor
-dem jeweiligen Prüfungs- bzw. Abgabetermin bei der Unterrichtskommission einzureichen.
+§ 27. Studierende melden sich zu Prüfungen gemäss den §§ 17 bis 23
+an. Ein Antrag auf Verschiebung von Prüfungen oder Abgabeterminen
+ist bei Vorliegen triftiger Gründe schriftlich bis spätestens zwei Wochen
+vor dem jeweiligen Prüfungs- bzw. Abgabetermin bei der Unterrichtskommission einzureichen.
 2
-Bei Verhinderung aus gesundheitlichen Gründen ist der Unterrichtskommission ein ärztliches Zeugnis vorzulegen.
+Bei Verhinderung aus gesundheitlichen Gründen ist der Unterrichtskommission ein ärztliches Zeugnis vorzulegen. Näheres regelt die Wegleitung.
 3
-Die Unterrichtskommission legt in Rücksprache mit der bzw. dem
-für das Fach verantwortlichen Lehrbeauftragten möglichst bald, spätestens zum nächsten offiziellen Prüfungstermin einen Termin und gegebenenfalls neue Modalitäten für die Nachprüfung fest.
+Die Unterrichtskommission legt in Rücksprache mit den verantwortlichen Dozierenden möglichst bald, spätestens zum nächsten offiziellen
+Prüfungszeitraum einen Termin und gegebenenfalls neue Modalitäten
+für die Nachprüfung fest.
 4
 Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung als
-nicht bestanden (fail) bzw. wird mit der Note 1 bewertet.
+nicht bestanden («fail») bzw. wird mit der Note 1,0 bewertet.
+Unlauteres Prüfungsverhalten
+§ 28. Falls eine Studentin bzw. ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden («fail») bzw. wird mit der Note 1,0
+bewertet.
+2
+Bei Einreichen eines Plagiats, insbesondere bei unbefugter Verwertung unter Anmassung der Autorenschaft, gilt die betreffende Prüfung
+als nicht bestanden («fail») bzw. wird mit der Note 1,0 bewertet. Die
+Unterrichtskommission kann einen Ausschluss vom Studium in «Sportwissenschaften» beschliessen. Der Ausschluss wird von der Fakultät
+verfügt.
 
 10
 
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
+Medizinische Fakultät: Bachelor «Sports Sciences»
 
 446.370
 
-Unlauteres Prüfungsverhalten
-§ 24. Falls eine Studentin bzw. ein Student eine Prüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, gilt die betreffende Prüfung als nicht bestanden (fail) bzw. wird mit der Note 1.0 bewertet.
-2
-Das Einreichen eines Plagiats, insbesondere die unbefugte Verwertung unter Anmassung der Autorenschaft, führt zum Nichtbestehen
-der betreffenden schriftlichen Arbeit.
 Anrechnung von Studien- und Prüfungsleistungen
-§ 25. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang oder an einer
-anderen Hochschule erbracht wurden bzw. werden, sowie über die Anrechnung von Kreditpunkten, welche in einem anderen Studiengang
-oder an einer anderen Hochschule erworben wurden bzw. werden, entscheidet die Unterrichtskommission.
+§ 29. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen sowie von Kreditpunkten, welche in einem anderen
+Studienfach oder Studiengang oder an einer anderen Hochschule erbracht wurden bzw. werden, entscheidet die Unterrichtskommission
+unter Berücksichtigung übergeordneter Bestimmungen. Die Anrechnung an ausserfakultäre Studienfächer ist in der jeweiligen Studienordnung geregelt.
 2
 Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
 Anrechnungsverfügung ergeht von der Fakultät auf Antrag der Unterrichtskommission.
 
-iv. zuständigkeiten
-Unterrichtskommission des Instituts
-für Sport und Sportwissenschaften
-§ 26. Die Unterrichtskommission des Instituts für Sport und Sportwissenschaften wird von der Curriculumskommission eingesetzt und
-besteht aus der Vorsteherin oder dem Vorsteher des ISSW, deren Stellvertreterin bzw. dessen Stellvertreter, zwei Lehrbeauftragten sowie
-einem Vertreter resp. einer Vertreterin der Studierenden des ISSW der
-Universität Basel.
+IV. Zuständigkeiten
+Unterrichtskommission des Instituts für Sport und Sportwissenschaften
+§ 30. Die Fakultät wählt eine Unterrichtskommission. Die Einzelheiten sind im Reglement der Unterrichtskommission festgelegt.
 2
-Die Unterrichtskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr und erarbeitet in Rücksprache mit der Curriculumskommission zuhanden des Instituts Sport und Sportwissenschaften die Wegleitungen.
+Die Unterrichtskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, insbesondere ist sie für die Konzeption und
+Durchführung der Studiengänge und Studienfächer verantwortlich. Sie
+genehmigt semesterweise das Lehrangebot der Studiengänge bzw. der
+Studienfächer und beschliesst die Modalitäten der Leistungsüberpüfungen. Sie entscheidet in allen Fragen der Prüfungen, für welche diese
+Ordnung keine Bestimmungen enthält, sowie über die Anrechnung
+von vergleichbaren Studienleistungen, welche in einem anderen Studienfach oder Studiengang bzw. an einer anderen Hochschule erworben wurden bzw. werden, unter Berücksichtigung übergeordneter Bestimmungen. Darüber hinaus ist sie für alle Belange der Studiengänge
+und Studienfächer zuständig, die nicht in den Kompetenzbereich eines
+übergeordneten Gremiums fallen.
+Härtefälle
+§ 31. In Härtefällen kann die Dekanin bzw. der Dekan der Medizinischen Fakultät begründete Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, soweit diese grundsätzlich in die Kompetenz der Fakultät fallen.
 
 11
-1. 5. 2006 73
+1. 10. 2006 74
 
 446.370
 
 Fakultäten
 
-Curriculumskommission Sport und Sportwissenschaften
-§ 27. Die Curriculumskommission besteht aus 8 Mitgliedern.
-Ex officio Mitglieder sind 1 von der Dekanin bzw. dem Dekan ernannte Vertretung des Dekanats, der Vorsteher bzw. die Vorsteherin
-des ISSW, der stellvertretende Vorsteher bzw. die stellvertretende Vorsteherin des ISSW. Die übrigen Mitglieder werden von der Fakultätsversammlung mit folgendem Schlüssel gewählt: 1 Mitglied des Lehrkörpers des ISSW, 2 Mitglieder des Lehrkörpers des Studiengangs
-Humanmedizin der Medizinischen Fakultät, 1 Studierende bzw. 1 Studierender des ISSW sowie 1 Mitglied der Philosophisch-Historischen
-Fakultät. Die Vorschlagsrechte sind in den Kommissionsrichtlinien
-Curriculumskommission Sport und Sportwissenschaften vom 15. Januar 2001 geregelt.
-4
-Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Curriculumskommission das Recht auf Einsicht in die Prüfungsunterlagen sowie
-auf Einsitz bei der Abnahme von Leistungsüberprüfungen.
+Zuständigkeiten bei ausserfakultären Studienfächern
+§ 32. Die anbietenden Fakultäten sind für die Konzeption und
+Durchführung ihres jeweiligen Studienfaches verantwortlich, insbesondere für das Curriculum, das Lehrangebot und die Modalitäten der
+Leistungsüberprüfung. Sie beantragen der Medizinischen Fakultät
+bzw. der Unterrichtskommission des ISSW die Zulassung, den Ausschluss, die Anrechnung von Studien- und Prüfungsleistungen sowie
+die Gewährung von Ausnahmeregelungen in Zusammenhang mit
+Härtefällen.
 2
+Die Gremien und deren Zuständigkeiten für die Studienangebote
+«Sportwissenschaften» sowie für die ausserfakultären Studienfächer
+sind in der Tabelle im Anhang 2 aufgeführt.
 
-Härtefälle
-§ 28. In Härtefällen kann die Dekanin bzw. der Dekan begründete
-Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren, soweit diese grundsätzlich in die Kompetenz der Fakultät fallen.
-
-v. rechtsmittel
+V. Rechtsmittel
 Verfügungen und Rekurse
-§ 29. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
+§ 33. Verfügungen gemäss dieser Ordnung sind den Betroffenen von
 der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
-versehen, mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes
+versehen mitzuteilen. Sie können gemäss § 27 des Universitätsgesetzes
 bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
+
+VI. Übergangs- und Schlussbestimmungen
+Übergangsbestimmungen
+§ 34. Diese Ordnung gilt für Studierende, die ihr Studium im Wintersemester 2006/2007 oder später beginnen.
+2
+Studierende, die gemäss der Ordnung für das Bachelorstudium in
+Exercise and Sports Sciences (Sport und Sportwissenschaften) an der
+Medizinischen Fakultät der Universität Basel vom 21. Februar 2002
+studieren, beenden ihr Studium gemäss der alten Ordnung bis 2010.
+Wirksamkeit
+§ 35. Diese Studienordnung ist zu publizieren. Sie wird am 1. Oktober 2006 wirksam.
+2
+Sie ersetzt die Ordnung für das Bachelorstudium in Exercise and
+Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen
+Fakultät der Universität Basel vom 21. Februar 2002.
 
 12
 
-Medizinische Fakultät: Bachelor in Exercise/Sports Sciences
+KP (Richtwerte)
+
+2–8
+2–9
+2–9
+1–4
+1–4
+1–4
+1–4
+1–4
+1–4
+1–4
+1–6
+
+Lehr- und Lernformen
+
+Vorlesung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Seminar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Seminar mit Hospitation . . . . . . . . . . . . . . . . . . . .
+Sportpraktisches Seminar . . . . . . . . . . . . . . . . . . .
+Sportpraktische Basisveranstaltung . . . . . . . . . . . .
+Sportpraktische Vertiefungsveranstaltung . . . . . . .
+Sportpraktische Monoveranstaltung . . . . . . . . . . .
+Sportpraktische Spezialveranstaltung . . . . . . . . . .
+Schulpraktikum . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Didaktische Tage . . . . . . . . . . . . . . . . . . . . . . . . . .
+Tutorielle Tätigkeit . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Learning Contract (LC)
+LC
+
+§ 17 Schriftliche und mündliche
+Prüfung
+×
+×
+×
+
+×
+
+×
+×
+×
+×
+×
+×
+×
+
+§ 19 Schriftlicher und mündlicher
+Leistungsnachweis
+
+1. 10. 2006 74
+×
+×
+×
+
+§ 18 Sportpraktische Prüfung
+
+Form der Leistungsüberprüfung
+
+§ 20 Sportpraktischer
+Leistungsnachweis
+×
+
+§ 21 Seminar- und Projektarbeit
+×
+
+§ 22 Schriftlicher Bericht
+×
+
+×
+×
+
+×
+
+§ 23 Lehrprüfung
+
+Anhang 1: Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie damit verbundener
+Erwerb von Kreditpunkten
+
+Medizinische Fakultät: Bachelor «Sports Sciences»
 
 446.370
 
-vi. übergangs- und schlussbestimmungen
-Übergangsbestimmungen
-§ 30. Studierende, die ihr Studium vor dem Wintersemester 2002/
-2003 begonnen haben, können ihr Studium gemäss dem «Reglement
-betreffend Diplomprüfungen für die Eidgenössischen Turn- und Sportlehrerdiplome I und II an der Universität Basel» vom 9. Dezember
-1991 beenden. Die letzten Diplomprüfungen gemäss diesem Reglement finden im Jahre 2007 statt.
-2
-Studierende, die gemäss dem «Reglement betreffend Diplomprüfungen für die Eidgenössischen Turn- und Sportlehrerdiplome I und II an
-der Universität Basel» vom 9. Dezember 1991 studieren und ihr Studium per Sommersemester 2003 abschliessen, können unter Anrechnung von maximal 121 KP in das Bachelorstudium in «Exercise and
-Sports Sciences» (Sport und Sportwissenschaften) an der Universität
-Basel eintreten. Studierende, die ihr Studium gemäss oben genanntem
-Reglement per Sommersemester 2003 noch nicht abgeschlossen haben,
-können auf Antrag und unter Anrechnung der bereits erbrachten Studienleistungen in das Bachelorstudium in «Exercise and Sports
-Sciences» (Sport und Sportwissenschaften) übertreten. Sie geniessen
-dabei jedoch keine Vorrechte.14)
-Inkrafttreten
-§ 31. Diese Studienordnung ist zu publizieren. Sie wird sofort wirksam.15)
-
-14)
-
-§ 30 Abs. 2 beigefügt durch Fakultätsbeschluss vom 21. 2. 2003 (wirksam seit
-15. 6. 2003).
-15)
-Wirksam seit 16. 6. 2002.
-
 13
-1. 5. 2006 73
+
+14
+
+8.
+
+,66:
+
+-
+
+-
+
+hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVIUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
+%HDQWUDJXQJGHV$XVVFKOXVVHVYRQGHUHQWVSUHFKHQGHQ6WXGLHQULFKWXQJIU
+DXVVHUIDNXOWlUH6WXGLHQIlFKHUEHLGHU0HGL]LQLVFKHQ)DNXOWlW
+(QWVFKHLGEHU$XVVFKOXVVYRQGHUHQWVSUHFKHQGHQ6WXGLHQULFKWXQJIU,66:
+6WXGLHQIlFKHUXQG6WXGLHQJlQJH
+
+8.
+
+,66:
+
+0HGL]LQLVFKH
+)DNXOWlW
+
+3.
+
+$QELHWHU)DNXOWlW
+
+hEHUSUIXQJXQG(QWVFKHLGEHU$QUHFKQXQJVP|JOLFKNHLWHQIUDXVVHUIDNXOWlUH
+6WXGLHQIlFKHU
+%HDQWUDJXQJGHU$QUHFKQXQJEHLGHU0HGL]LQLVFKHQ)DNXOWlW
+
+-
+
+(UVWHOOXQJGHU$QUHFKQXQJVYHUIJXQJHQXQG,QIRUPDWLRQGHU6WXGLHUHQGHQ
+
+hEHUSUIXQJXQG(QWVFKHLGEHU$QUHFKQXQJVP|JOLFKNHLWHQIU,66:6WXGLHQIlFKHUE]Z
+6WXGLHQJlQJHVRZLHIUNRPSOHPHQWlUHQ%HUHLFK
+- %HDQWUDJXQJGHU$QUHFKQXQJEHLGHU0HGL]LQLVFKHQ)DNXOWlW
+
+-
+
+-
+
+-
+
+0HGL]LQLVFKH
+- $XVVFKOXVVYHUIJXQJHQ ,66:DXVVHUIDNXOWlU XQG,QIRUPDWLRQGHU6WXGLHUHQGHQ
+)DNXOWlW
+- ,QIRUPDWLRQGHV5HNWRUDWHV
+$QUHFKQXQJYRQ6WXGLHQXQG3UIXQJVOHLVWXQJHQ
+
+3.
+
+$QELHWHU)DNXOWlW
+
+$XVVFKOXVVYRP6WXGLXP:HLWHUVWXGLXP
+
+Anhang 2: Übersicht über die Gremien und Zuständigkeiten für die fakultären Studienfächer und Studiengänge sowie für die ausserfakultären Studienfächer
+
+446.370
+Fakultäten
+
+1. 10. 2006 74
+
+3.
+
+8.
+
+,66:
+
+.RQ]HSWLRQXQG'XUFKIKUXQJGHU,66:6WXGLHQIlFKHUXQG6WXGLHQJlQJH
+9HUDQWZRUWXQJIUDOOH)UDJHQGHU/HLVWXQJVEHUSUIXQJVRZLHIUGLH2UJDQLVDWLRQXQGGHQ
+NRUUHNWHQ$EODXIGHU/HLVWXQJVEHUSUIXQJHQEHL,66:6WXGLHQIlFKHUQXQG
+6WXGLHQJlQJHQ
+VHPHVWHUZHLVH*HQHKPLJXQJGHV/HKUDQJHERWHVLQNO.3GHU,66:6WXGLHQIlFKHUXQG
+6WXGLHQJlQJH
+
+-
+
+hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVEHL,66:6WXGLHQIlFKHUQXQG6WXGLHQJlQJHQ
+(UPLWWOXQJGHU$EVFKOXVVQRWHIU,66:6WXGLHQIlFKHUXQG6WXGLHQJlQJH
+(UVWHOOXQJXQG9HUOHLKXQJGHV=HXJQLVVHV
+
+- hEHUSUIXQJGHV6WXGLHQIRUWVFKULWWVEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
+- (UPLWWOXQJGHU$EVFKOXVVQRWHEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
+
+-
+
+-
+
+VHPHVWHUZHLVH*HQHKPLJXQJGHV/HKUDQJHERWHVLQNO.3EHLDXVVHUIDNXOWlUHQ
+6WXGLHQIlFKHUQ
+
+-
+
+3.
+
+8.
+
+.RQ]HSWLRQXQG'XUFKIKUXQJGHUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
+9HUDQWZRUWXQJIUDOOH)UDJHQGHU/HLVWXQJVEHUSUIXQJVRZLHIUGLH2UJDQLVDWLRQXQGGHQ
+NRUUHNWHQ$EODXIGHU/HLVWXQJVEHUSUIXQJHQEHLDXVVHUIDNXOWlUHQ6WXGLHQIlFKHUQ
+
+-
+
+8.
+
+$QELHWHU)DNXOWlW
+
+=HXJQLV
+
+,66:
+
+$QELHWHU)DNXOWlW
+
+/HKUDQJHERWXQG/HLVWXQJVEHUSUIXQJHQ
+
+Medizinische Fakultät: Bachelor «Sports Sciences»
+
+446.370
+
+15
+
+16
+
+0HGL]LQLVFKH
+)DNXOWlW
+
+-
+
+-
+
+-
+
+$QELHWHU)DNXOWlW
+
+-
+
+-
+
+8.
+
+0HGL]LQLVFKH
+)DNXOWlW
++lUWHIlOOH
+
+,66:
+
+8UNXQGH
+
+*HZlKUXQJYRQ$XVQDKPHUHJHOXQJHQLQEHJUQGHWHQ)lOOHQGXUFK'HNDQLQGHU
+0HGL]LQLVFKHQ)DNXOWlW ,66:DXVVHUIDNXOWlU 
+
+3UIXQJYRQ$XVQDKPHUHJHOXQJHQLQEHJUQGHWHQ)lOOHQIUDXVVHUIDNXOWlUH6WXGLHQIlFKHU
+GXUFK'HNDQLQE]Z6WXGLHQGHNDQLQ
+$QWUDJVWHOOXQJDQ6WXGLHQGHNDQLQGHU0HGL]LQLVFKHQ)DNXOWlW
+
+9HUOHLKXQJGHU8UNXQGHGXUFK'HNDQLQGHU0HGL]LQLVFKHQ)DNXOWlW
+
+(UVWHOOXQJGHU8UNXQGH
+
+446.370
+Fakultäten
