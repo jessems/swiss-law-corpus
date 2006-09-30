@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/77151/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/77152/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -575,81 +575,100 @@ Gemeinden, Ärzten, Apothekern und gemeinnützigen Organisationen
 Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den
 gemeinnützigen Organisationen entstehen.
 3 Die Teilnahme an öffentlichen Impfungen ist freiwillig.
+Werbung für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen
+Art. 52bis.56
+
+1 Werbung für Tabakerzeugnisse und für Raucherwaren mit
+
+Tabakersatzstoffen ist verboten:
+a) auf öffentlichem Grund;
+b) auf privatem, von öffentlichem Grund her einsehbarem Grund;
+c) in und an öffentlichen Gebäuden von Kanton und Gemeinden;
+d) in und an Sportstätten.
+
+Abgabe von Tabakerzeugnissen und Raucherwaren mit Tabakersatzstoff
+Art. 52ter.57
+1
+Es ist verboten, Tabakerzeugnisse und Raucherwaren mit
+Tabakersatzstoffen abzugeben:
+a) an Personen unter 16 Jahren;
+b) durch Automaten, die Personen unter 16 Jahren zugänglich sind.
 
 4. Vorkehren gegen Gesundheitsschädigungen
-Vorschriften der Regierung56
-
+Vorschriften der Regierung58
 Art. 53.
-1 Die Regierung 57 erlässt durch Verordnung die zur Verhütung von
+1
+Die Regierung 59 erlässt durch Verordnung die zur Verhütung von
 Gesundheitsschädigungen erforderlichen gesundheitspolizeilichen
 Vorschriften, insbesondere über:
 a) Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
 b) die Ausübung von Gewerben.
 Örtliche Vorkehren
 Art. 54.
-1
-Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
+1 Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
 notwendigen Vorkehren gegen Gesundheitsschädigungen.
 
-5. Heilmittelkontrolle 58
+5. Heilmittelkontrolle 60
 Interkantonale Vereinbarungen
-Art. 54bis.59
+Art. 54bis.61
 1 Der Staat kann interkantonalen Vereinbarungen über die Heilmittelkontrolle
 beitreten.
 
 IV. Schlussbestimmungen
 Strafbestimmungen
-Art. 55.
-1 Mit Haft oder Busse wird bestraft:
+Art. 55.62
+1
+Mit Haft oder Busse wird bestraft:
 a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen
 anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
 b) wer sich dafür empfiehlt;
 c) wer dabei Hilfe leistet;
 d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
-oder der gestützt darauf erlassenen Verordnung zuwiderhandelt.
+oder der gestützt darauf erlassenen Verordnung zuwiderhandelt;
+e) wer vorsätzlich oder fahrlässig Tabakerzeugnisse und Raucherwaren mit
+Tabakersatzstoffen an Personen unter 16 Jahren verkauft.
 Beschlagnahme
 Art. 56.
-1
-Das zuständige Departement60 kann bei Gefahr für die öffentliche
+1 Das zuständige Departement63 kann bei Gefahr für die öffentliche
 Gesundheit beschlagnahmen:
 a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder
 gedient haben;
 b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen
 Abgabe bestimmt sind.
-2 Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer
+2
+Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer
 dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die
 Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der
 Kosten.
 3
-Die Gesetzgebung über die Strafrechtspflege 61 bleibt vorbehalten.
+Die Gesetzgebung über die Strafrechtspflege 64 bleibt vorbehalten.
 Aufhebung bisherigen Rechts
 Art. 57.
 1 Es werden aufgehoben:
-a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 62;
+a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 65;
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27.
-Dezember 192663;
-c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 64;
+Dezember 192666;
+c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886 67;
+
 d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
-Mai 194565.
+Mai 194568.
+
 Änderung bisherigen Rechts
 a) Erziehungsgesetz
-Art. 58. 66
+Art. 58. 69
 1
 
 b) Gesetz über die Staatsbeiträge an die Gemeindekrankenhäuser
 Art. 59.
 Das Gesetz über die Staatsbeiträge an die Gemeindekrankenhäuser vom 16.
-April 196767 wird wie folgt geändert:
+April 196770 wird wie folgt geändert:
 
 Im Titel sowie in Art. 1 Abs. 1 und 2, in Art. 2 erstem Satz und
 lit. b, in Art. 12 Abs. 2 und in Art. 14 lit. c werden die Worte
 «Gemeindekrankenhaus» und «Krankenhaus» unter Anpassung
 an den Text durch «Gemeindespital» und «Spital» ersetzt.
 Art. 14 lit. a und d (neu).
-
-1
-
-Die Gemeinden, die Beiträge aufgrund dieses Gesetzes
+1 Die Gemeinden, die Beiträge aufgrund dieses Gesetzes
 beziehen, sind verpflichtet:
 a)eine Spitalkommission von fünf bis elf Mitgliedern
 einzusetzen, in welcher der Staat mit zwei bis drei
@@ -657,10 +676,9 @@ Mitgliedern vertreten ist;
 b)für das Spitalpersonal die für das Staatspersonal geltenden
 Besoldungsansätze anzuwenden und die Personalvorsorge
 angemessen zu regeln.
-
 c) Gesetz über die Verwaltungsrechtspflege
 Art. 60.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 68 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 71 wird wie
 folgt geändert:
 
 Art. 59 Abs. 1 lit. c Ziff. 14bis.
@@ -668,7 +686,7 @@ Art. 59 Abs. 1 lit. c Ziff. 14bis.
 anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde
 an das Bundesgericht offensteht, kann beim Verwaltungsgericht
 Beschwerde erhoben werden gegen:
-c) Verfügungen und Entscheide der Regierung 69 in folgenden
+c) Verfügungen und Entscheide der Regierung 72 in folgenden
 Angelegenheiten:
 14bis.Verwertung und Vernichtung von im
 Verwaltungsverfahren beschlagnahmten Geräten,
@@ -676,12 +694,14 @@ Einrichtungen und Stoffen;
 Übergangsbestimmungen
 a) Privatapotheken
 Art. 61.
-1 Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
+1
+Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
 Art. 45 dieses Gesetzes weiterführen wollen, haben innert sechs Monaten
 nach Vollzugsbeginn dieses Gesetzes um die Bewilligung nachzusuchen.
 b) andere Berufe der Gesundheitspflege sowie private Einrichtungen
 Art. 62.
-1 Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine
+1
+Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine
 Bewilligung nachzusuchen, wer:
 a) einen anderen Beruf der Gesundheitspflege ausgeübt hat und ihn gemäss
 Art. 46 dieses Gesetzes weiterhin ausüben will;
@@ -689,16 +709,17 @@ b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses
 Gesetzes weiterhin betreiben will.
 Vereinbarungen und Verträge
 Art. 63.
-1 Die Regierung 70 kann im Rahmen ihrer Vollzugskompetenz mit anderen
+1 Die Regierung 73 kann im Rahmen ihrer Vollzugskompetenz mit anderen
 Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen
 Verträge abschliessen.
 Vollzugsbeginn
 Art. 64.
-1 Die Regierung 71 bestimmt den Vollzugsbeginn dieses Gesetzes.
+1 Die Regierung 74 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Schlussbestimmungen des II. NG vom 2. Juni 199172
+Schlussbestimmungen des II. NG vom 2. Juni 199175
+
 II.
-Das Gesetz über die Krankenversicherung vom 16. Oktober 1966 73 wird wie
+Das Gesetz über die Krankenversicherung vom 16. Oktober 1966 76 wird wie
 folgt geändert:
 
 Art. 41 Randtitel. Beiträge an Krankenkassen zur Ermässigung
@@ -713,27 +734,27 @@ Beiträge an die Leistungen zur spitalexternen Pflege erkrankter
 Mitglieder.
 2 Die spitalexterne Pflege umfasst:
 a)Gemeindekrankenpflege;
-
 b)Hauspflege und Haushilfe.
+3
 Mitglieder, die nicht im Kanton St.Gallen wohnhaft sind,
 fallen für die Beitragsgewährung ausser Betracht.
-3
-
 b) Leistungen der Krankenkassen
 
 Art. 44ter (neu).
-1 Die Regierung 74 setzt durch Verordnung Mindestleistungen
+1
+Die Regierung 77 setzt durch Verordnung Mindestleistungen
 und anrechenbare Höchstleistungen der Krankenkasse fest.
 c) Beitragshöhe
 
 Art. 44quater (neu).
-1 Der Beitrag beträgt 50 Prozent der anrechenbaren
+1
+Der Beitrag beträgt 50 Prozent der anrechenbaren
 Aufwendungen.
 
-Schlussbestimmungen des IV. Nachtragsgesetzes vom 18. Juni 199875
+Schlussbestimmungen des IV. Nachtragsgesetzes vom 18. Juni 199878
 II.
 Das Gesetz über die Staatsbeiträge an die Gemeindespitäler vom 16. April
-196776 wird wie folgt geändert:
+196779 wird wie folgt geändert:
 
 Art. 1 Abs. 2.
 1 An Neu- und Erweiterungsbauten und an deren Betrieb werden
@@ -749,7 +770,8 @@ c)Kosten des künstlerischen Schmuckes;
 d)Kosten, die offensichtlich auf unsorgfältige Projektierung
 oder Mängel in der Bauleitung zurückgehen.
 Art. 10 Abs. 2 lit. b.
-1 Nicht anrechenbar sind:
+1
+Nicht anrechenbar sind:
 b)Ausgaben, die zur Erfüllung des kantonalen
 Leistungsauftrages nicht notwendig sind, sowie
 unzweckmässige Ausgaben.
@@ -761,6 +783,7 @@ Staatsbeiträge an die Gemeindespitäler vom 16. April 1967 wird
 
 1 nGS 15-33. Vom Grossen Rat erlassen am 9. Mai 1979; nach unbenützter
 Referendumsfrist rechtsgültig geworden am 28. Juni 1979; in Vollzug ab 1.
+
 Juli 1980. Geändert durch Ziff. 4 des GRB über die Übernahme des
 Gemeindespitals Flawil durch den Staat vom 20. Juni 1986, nGS 21-128 (sGS
 321.24); Ziff. 4 des GRB über die Übernahme des Gemeindespitals
@@ -778,8 +801,8 @@ vom 9. Juni 1996, nGS 31-79 (sGS 315.1); IV. NG vom 18. Juni 1998, nGS
 (sGS 151.2); Art. 20 des G über die Spitalverbunde vom 21. Juni 2002, nGS
 37-84 (sGS 320.2); Art. 19 des Bevölkerungsschutzgesetzes vom 29. Juni
 2004, nGS 39-117 (sGS 421.1); Abschnitt I der V über die Änderung des
-Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5 (sGS 311.110).
-
+Gesundheitsgesetzes vom 6. Dezember 2005, nGS 41-5 (sGS 311.110); V.
+Nachtrag vom 1. August 2006, nGS 41-51.
 2 ABl 1978, 747.
 3 sGS 111.1.
 4 Gesundheit, SR 81.
@@ -833,31 +856,56 @@ Krankenversicherung.
 51 Geändert durch NG zum GG.
 52 Fassung gemäss IV. NG.
 53 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-54 Fassung gemäss IV. NG.
-55 Geändert durch Suchtgesetz.
-56 Fassung gemäss IV. NG.
-57 Fassung gemäss IV. NG.
-58 Eingefügt durch NG.
-59 Eingefügt durch NG.
-60 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-61 sGS 962.
-62 bGS 2, 3 (sGS 311.1).
-63 bGS 2, 14 (sGS 311.11).
-64 bGS 2, 55 (sGS 313.3).
-65 bGS 2, 15 (sGS 311.15).
-66 Überholt durch Art. 139 lit. a VSG, sGS 213.1.
-67 sGS 323.11.
-68 sGS 951.1.
-69 Fassung gemäss IV. NG.
-70 Fassung gemäss IV. NG.
-71 Fassung gemäss IV. NG.
-72 nGS 26-126.
 
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
 73
 74
 75
 76
+77
+78
+79
 
+Fassung gemäss IV. NG.
+Geändert durch Suchtgesetz.
+Eingefügt durch V. Nachtrag.
+Eingefügt durch V. Nachtrag.
+Fassung gemäss IV. NG.
+Fassung gemäss IV. NG.
+Eingefügt durch NG.
+Eingefügt durch NG.
+Fassung gemäss V. Nachtrag.
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+sGS 962.
+bGS 2, 3 (sGS 311.1).
+bGS 2, 14 (sGS 311.11).
+bGS 2, 55 (sGS 313.3).
+bGS 2, 15 (sGS 311.15).
+Überholt durch Art. 139 lit. a VSG, sGS 213.1.
+sGS 323.11.
+sGS 951.1.
+Fassung gemäss IV. NG.
+Fassung gemäss IV. NG.
+Fassung gemäss IV. NG.
+nGS 26-126.
 sGS 331.11.
 Fassung gemäss IV. NG.
 nGS 33-68.
