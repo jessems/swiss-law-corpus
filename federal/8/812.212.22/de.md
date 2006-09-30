@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20050601-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-517-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,12 +18,15 @@ von Arzneimitteln
 812.212.22
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
-vom 9. November 2001 (Stand am 17. Mai 2005)
+vom 9. November 2001 (Stand am 12. September 2006)
 
 Das Schweizerische Heilmittelinstitut (Institut),
-gestützt auf die Artikel 11 Absatz 3, 17 Absatz 2, 60 und 82 Absatz 2 des Heilmittelgesetzes vom 15. Dezember 20001 (HMG)
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19952
-über die technischen Handelshemmnisse,
+gestützt auf die Artikel 11 Absatz 3, 17 Absatz 2 und 60 des Heilmittelgesetzes
+vom 15. Dezember 20001 (HMG),
+auf Artikel 6 der Organisationsverordnung vom 28. September 20012
+für das Schweizerische Heilmittelinstitut
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19953
+über die technischen Handelshemmnisse,4
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -31,7 +34,14 @@ Art. 1
 
 Gegenstand
 
-Diese Verordnung regelt die Anforderungen an die Zulassung eines verwendungsfertigen Arzneimittels, an dessen Kennzeichnung und an die Arzneimittelinformation sowie die behördliche Chargenfreigabe.
+1 Diese Verordnung regelt die Anforderungen an die Zulassung eines verwendungs-
+
+fertigen Arzneimittels, an dessen Kennzeichnung und an die Arzneimittelinformation sowie die behördliche Chargenfreigabe.
+2 Vorbehalten bleiben die besonderen Bestimmungen für die Komplementär- und
+
+Phytoarzneimittel gemäss der Verordnung des Schweizerischen Heilmittelinstituts
+vom 22. Juni 20065 über die Zulassung von Komplementär- und Phytoarzneimitteln
+(KPAV).6
 Art. 2
 
 Allgemeine Voraussetzungen
@@ -40,6 +50,28 @@ Das Zulassungsgesuch muss eine vollständige Dokumentation enthalten, die dem
 aktuellen Stand von Wissenschaft und Technik entspricht und Qualität, Sicherheit
 und Wirksamkeit des Arzneimittels belegt. Zu der vollständigen Dokumentation
 gehören auch:
+AS 2001 3437
+1
+SR 812.21
+2
+SR 812.216
+3
+SR 946.51
+4
+Fassung gemäss Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
+5
+SR 812.212.24
+6
+Eingefügt durch Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
+
+1
+
+812.212.22
+
+Heilmittel
+
 a.
 
 allgemeine administrative Angaben und Unterlagen (inklusive Text- und
@@ -49,18 +81,6 @@ b.
 
 Zusammenfassungen der Dokumentationen nach den Artikeln 3–6 oder nach
 den Artikeln 7–11 für Tierarzneimittel.
-
-AS 2001 3437
-1
-SR 812.21
-2
-SR 946.51
-
-1
-
-812.212.22
-
-Heilmittel
 
 2. Abschnitt:
 Anforderungen an die Dokumentationen für die Zulassung eines
@@ -111,6 +131,8 @@ Prüfungen
 
 1 Die Dokumentation über die pharmakologischen und die toxikologischen Prüfungen muss belegen, dass die Untersuchungen am Tier, oder, wo sinnvoll, an validierten Alternativmodellen:
 
+2
+
 a.
 
 im Rahmen der Vorschriften und Empfehlungen durchgeführt worden sind,
@@ -119,6 +141,10 @@ die für den Schutz der verwendeten Tiere und zur Gewährleistung einwandfreier 
 b.
 
 nach dem aktuellen Stand der Wissenschaft geplant und durchgeführt worden sind.
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
 
 2 Sie muss insbesondere Angaben und Unterlagen enthalten über:
 
@@ -140,13 +166,7 @@ die Ökotoxizität.
 
 3 Das Institut kann zusätzliche Unterlagen und Auskünfte verlangen.
 
-2
-
-Arzneimittel-Zulassungsverordnung
-
 Art. 5
-
-812.212.22
 
 Dokumentation über die klinischen Prüfungen
 
@@ -205,6 +225,12 @@ gerechtfertigt sind.
 
 2 Das Institut kann zusätzliche Unterlagen und Auskünfte verlangen.
 
+3
+
+812.212.22
+
+Heilmittel
+
 3. Abschnitt:
 Anforderungen an die Dokumentationen für die Zulassung eines
 Arzneimittels der Veterinärmedizin (Tierarzneimittel)
@@ -224,11 +250,6 @@ die qualitative und quantitative Zusammensetzung aller Bestandteile;
 b.
 
 die Herstellungsverfahren;
-3
-
-812.212.22
-
-Heilmittel
 
 c.
 
@@ -276,6 +297,9 @@ die Risiken, die sich für den Menschen durch den Umgang mit dem Tierarzneimitte
 3 Die Dokumentation über die Unbedenklichkeit muss insbesondere Angaben und
 
 Unterlagen enthalten über:
+
+4
+
 a.
 
 die Pharmakologie;
@@ -284,6 +308,8 @@ b.
 
 die Toxikologie;
 
+Arzneimittel-Zulassungsverordnung
+
 c.
 
 die Immunotoxizität;
@@ -291,6 +317,8 @@ die Immunotoxizität;
 d.
 
 die Beobachtungen am Menschen.
+
+812.212.22
 
 4 Das Institut kann zusätzliche Auskünfte und Unterlagen verlangen.
 
@@ -304,14 +332,8 @@ Zusätzliche Dokumentation über die Unbedenklichkeit und
 eingereichten Unterlagen zusätzlich folgende Aspekte beurteilen lassen:
 a.
 
-4
-
 die potenziellen schädlichen Auswirkungen von Rückständen des Wirkstoffes in Lebensmitteln aus behandelten Tieren auf den Menschen und die
 Schwierigkeiten, die diese Rückstände bei der industriellen Lebensmittelherstellung mit sich bringen können;
-
-Arzneimittel-Zulassungsverordnung
-
-812.212.22
 
 b.
 
@@ -357,13 +379,27 @@ Muttersubstanz oder als deren Metaboliten.
 immunologische Tierarzneimittel ist zusätzlich eine Dokumentation über
 Untersuchungen über die Unschädlichkeit, Wirksamkeit und Immunitätsdauer des
 Impfstoffs im Zieltier vorzulegen.
-Art. 10
+Art. 107
 
 Angabe von Höchstkonzentrationen und Vorschlag der Absetzfristen
 
-Für Lebensmittel tierischer Herkunft sind die in der Fremd- und Inhaltsstoffverordnung vom 26. Juni 19953 festgelegten Höchstkonzentrationen anzugeben. Gestützt
-auf die Höchstkonzentrationen und auf die in den Artikeln 8 und 9 aufgeführten
-Unterlagen sind Absetzfristen vorzuschlagen.
+Bei Arzneimitteln für Nutztiere ist zu belegen, dass sie ausschliesslich Wirkstoffe
+enthalten, für die in der Lebensmittelgesetzgebung Höchstkonzentrationen vorgesehen sind oder die in den Listen a und b von Anhang 2 der Tierarzneimittelverordnung vom 18. August 20048 (TAMV) aufgeführt sind. Gestützt auf die Höchstkonzentrationen oder die in der Liste b des Anhangs 2 der TAMV aufgeführten
+7
+8
+
+Fassung gemäss Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
+SR 812.212.27
+
+5
+
+812.212.22
+
+Heilmittel
+
+Einschränkungen sowie auf die in den Artikeln 8 und 9 aufgeführten Unterlagen
+sind Absetzfristen vorzuschlagen.
 Art. 11
 
 Dokumentation über die vorklinischen und die klinischen Prüfungen
@@ -380,8 +416,6 @@ die Verträglichkeit.
 
 2 Die Dokumentation über die klinischen Prüfungen muss belegen:
 
-3
-
 a.
 
 dass die klinischen Versuche an allen Zieltierarten durchgeführt worden
@@ -392,14 +426,6 @@ b.
 dass die Untersuchungen am Tier im Rahmen der Vorschriften und Empfehlungen durchgeführt worden sind, die zum Schutz der verwendeten Tiere
 und zur Gewährung einwandfreier Untersuchungsergebnisse massgebend
 sind;
-
-SR 817.021.23
-
-5
-
-812.212.22
-
-Heilmittel
 
 c.
 
@@ -430,7 +456,25 @@ Angaben und Texte auf Behälter und Packungsmaterial
 1 Auf
 
 dem für die Abgabe bestimmten Behälter und Packungsmaterial sind die
-Angaben und Texte nach Anhang 1 anzugeben.
+Angaben und Texte nach Anhang 1 anzugeben.9
+
+1bis Bei komplementärmedizinischen Arzneimitteln ohne Indikation, die gemäss
+KPAV10, 2. und 3. Kapitel, zugelassen werden, sind die speziellen Kennzeichnungsvorschriften gemäss den Anhängen 1a und 1b zu beachten.11
+9
+10
+11
+
+6
+
+Fassung gemäss Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
+SR 812.212.24
+Eingefügt durch Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
 
 2 Für alkoholhaltige Humanarzneimittel gelten die besonderen Anforderungen nach
 
@@ -461,13 +505,6 @@ arzneimittels eine Patienteninformation als Packungsbeilage beifügen. Sie muss 
 Patienteninformation auch den zur Verschreibung, Abgabe oder Anwendung von
 Humanarzneimitteln berechtigten Personen zur Verfügung stellen. Die Patienteninformation muss je nach Arzneimittelkategorie den Anforderungen nach Anhang 5
 entsprechen.
-
-6
-
-Arzneimittel-Zulassungsverordnung
-
-812.212.22
-
 2 Mit Bewilligung des Instituts kann bei Arzneiformen, die ausschliesslich von Ärzt-
 
 innen und Ärzten bzw. von Zahnärztinnen und Zahnärzten angewendet werden
@@ -495,7 +532,13 @@ Ausnahmen
 
 Das Institut kann in begründeten Ausnahmefällen spezielle Anforderungen für die
 Arzneimittelinformation festlegen.
+
+7
+
+812.212.22
 Art. 17
+
+Heilmittel
 
 Übermittlung der Texte an das Institut
 
@@ -527,13 +570,7 @@ wenn dies zur Gewährleistung der Arzneimittelsicherheit notwendig ist.
 
 Institut verfügt bei der Erteilung der Zulassung, ob ein Arzneimittel der
 behördlichen Chargenfreigabe untersteht oder nicht.
-
-7
-
-812.212.22
 Art. 19
-
-Heilmittel
 
 Gesuch
 
@@ -566,29 +603,23 @@ Institut für den Vertrieb freigegebene Charge aus dem Handel zurückgezogen wir
 2 Sie muss dem Institut auch den Rückruf einer von einer ausländischen Behörde
 
 freigegebenen Charge melden.
-3 Sie muss dem Institut überdies jährlich die in der Schweiz vertriebene Menge von
-
-immunologischen Arzneimitteln für die Verwendung am Menschen melden.
-
-5a. Abschnitt:4 Änderungen nach den Artikeln 10–12 VAM
-Art. 22a
-Die Umschreibung der genehmigungspflichtigen Änderungen nach Artikel 10
-Absatz 3 Arzneimittelverordnung vom 17. Oktober 20015 (VAM), der meldepflichtigen Änderungen nach Artikel 11 Absatz 3 VAM sowie der wesentlichen Änderungen, die eine Neuzulassung erfordern, erfolgt in den Anhängen 7–9.
-
-4
-5
 
 8
-
-Eingefügt durch Ziff. I der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
-(AS 2002 3660).
-SR 812.212.21
 
 Arzneimittel-Zulassungsverordnung
 
 812.212.22
 
-6. Abschnitt: Übergangs- und Schlussbestimmungen6
+3 Sie muss dem Institut überdies jährlich die in der Schweiz vertriebene Menge von
+
+immunologischen Arzneimitteln für die Verwendung am Menschen melden.
+
+5a. Abschnitt:12 Änderungen nach den Artikeln 10–12 VAM
+Art. 22a
+Die Umschreibung der genehmigungspflichtigen Änderungen nach Artikel 10
+Absatz 3 Arzneimittelverordnung vom 17. Oktober 200113 (VAM), der meldepflichtigen Änderungen nach Artikel 11 Absatz 3 VAM sowie der wesentlichen Änderungen, die eine Neuzulassung erfordern, erfolgt in den Anhängen 7–9.
+
+6. Abschnitt: Übergangs- und Schlussbestimmungen14
 Art. 23
 
 Inspektionen
@@ -599,8 +630,8 @@ dies für erforderlich erachtet.
 2 Die Durchführung von Inspektionen im Ausland und die Befugnisse der Inspekto-
 
 rinnen und Inspektoren richten sich nach den Artikeln 42 Absätze 2 und 3 und 43
-der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 20017.
-Art. 23a8
+der Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200115.
+Art. 23a16
 
 Übergangsbestimmung
 
@@ -608,17 +639,22 @@ Art. 23a8
 
 neimittel, das bei der Interkantonalen Kontrollstelle für Heilmittel oder dem Bundesamt für Gesundheit registriert wurde, um die erstmalige Zulassung durch das
 Institut ersucht, muss vor Ablauf der Registrierung zusätzlich zu den Angaben und
-Belegen für eine Verlängerung nach Artikel 9 Absatz 2 der VAM9 für diejenigen
+Belegen für eine Verlängerung nach Artikel 9 Absatz 2 der VAM17 für diejenigen
 Anforderungen Angaben und Belege einreichen, welche durch das HMG und die
 darauf gestützten Ausführungsbestimmungen neu eingeführt wurden.
 2 Das Institut erhebt bei Humanarzneimitteln folgende Gebühren:
 
-3
+12
+13
+14
+15
+16
+17
 
 a.
 
-500 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
-2 der VAM;
+500 Franken für die Prüfung der Angaben und Belege nach Artikel 9
+Absatz 2 der VAM;
 
 b.
 
@@ -627,6 +663,22 @@ b.
 c.
 
 300 Franken für die Prüfung der Patienteninformation;
+
+Eingefügt durch Ziff. I der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
+(AS 2002 3660).
+SR 812.212.21
+Fassung gemäss Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
+SR 812.212.1
+Eingefügt durch Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
+SR 812.212.21
+
+9
+
+812.212.22
+
+3
+
+Heilmittel
 
 d.
 
@@ -639,8 +691,8 @@ e.
 Das Institut erhebt bei Tierarzneimitteln folgende Gebühren:
 a.
 
-250 Franken für die Prüfung der Angaben und Belege nach Artikel 9 Absatz
-2 der VAM;
+250 Franken für die Prüfung der Angaben und Belege nach Artikel 9
+Absatz 2 der VAM;
 
 b.
 
@@ -654,29 +706,27 @@ d.
 
 400 Franken für die Prüfung der Fachinformation von Originalpräparaten.
 
+4 Die neuen Anforderungen an die Texte auf Behälter und Packungsmaterial sowie
+
+an die Fach- und Patienteninformationen sind innert eines Jahres nach dem Inkrafttreten der Änderung vom 22. Juni 2006 vorzunehmen.18
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-6
-7
-8
-9
+18
 
-Fassung gemäss Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
-SR 812.212.1
-Eingefügt durch Ziff. I der V des Instituts vom 3. Juni 2002 (AS 2002 2502).
-SR 812.212.21
+10
 
-9
+Eingefügt durch Ziff. I der V des Instituts vom 22. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 3587).
 
 812.212.22
 
-Heilmittel
+Arzneimittel-Zulassungsverordnung
 
-Anhang 1
+Anhang 119
 (Art. 12 Abs. 1)
 
 Angaben und Texte auf Behälter und Packungsmaterial
@@ -689,9 +739,9 @@ Allgemeine Anforderungen
 Salbentube, Tablettenröhrchen, Streifen- und Durchdrückpackung usw.) sind folgende Angaben anzubringen:
 a.
 
-die Bezeichnung, nötigenfalls mit Angabe der Dosierung; Mengenangabe
-des Inhalts der Einzelpackung; bei Tierarzneimitteln die Zieltierart oder die
-Angabe «ad us. vet.» als Abgrenzung zu den Humanarzneimitteln;
+die Bezeichnung, nötigenfalls mit Angabe der Dosierung; Darreichungsform
+und Mengenangabe des Inhalts der Einzelpackung; bei Tierarzneimitteln die
+Zieltierart oder die Angabe «ad us. vet.» als Abgrenzung zu den Humanarzneimitteln, sowie gegebenenfalls die Absetzfrist;
 
 b.
 
@@ -700,7 +750,7 @@ ein Stoff in einer bestimmten Bezeichnung deklariert wird;
 
 c.
 
-die Zulassungsinhaberin;
+Zulassungsinhaberin (Firma und Sitz gemäss Handelsregisterauszug);
 
 d.
 
@@ -712,51 +762,71 @@ medizinisch unerlässliche Angaben für die Anwendung (Gebrauchsanweisung, Warnh
 
 f.
 
-das offene Verfalldatum und, soweit nötig, die Aufbrauchsfrist nach
-Anbruch der Packung sowie Anweisungen für die Aufbewahrung;
+das offene Verfalldatum, die Anweisungen für die Aufbewahrung (Lagerungshinweis) und, soweit nötig, die Aufbrauchsfrist nach Anbruch der
+Packung;
 
 g.
 
-der Zulassungsvermerk.
+die Zulassungsnummer;
 
-2 Mit Ermächtigung des Instituts kann auf die Angaben gemäss Buchstaben b, c, e, f
+h.
 
-und g ausnahmsweise verzichtet werden, wenn es sich erweist, dass das Anbringen
-aller Angaben aus technischen Gründen nicht möglich ist (z. B. auf kleinen Ampullen).
-3 Besteht eine äussere Packung (z. B. Faltschachtel), so sind darauf, unabhängig vom
+der Kinderwarnhinweis sowie der Hinweis, die Packungsbeilage zu beachten.
+
+2 Mit Ermächtigung des Instituts kann auf die Angaben gemäss Buchstaben b, c, e, f,
+
+g und h ausnahmsweise verzichtet werden, wenn es sich erweist, dass das Anbringen
+aller Angaben aus technischen Gründen nicht möglich ist (z.B. auf kleinen Ampullen); dies gilt auch für die Angabe der Absetzfrist gemäss Buchstabe a.
+3 Besteht eine äussere Packung (z.B. Faltschachtel), so sind darauf, unabhängig vom
 
 Behälter, alle Angaben nach Absatz 1 anzubringen. In diesen Fällen kann auf die
-Angabe des Zulassungsvermerks auf dem Behälter verzichtet werden.
+Angabe der Zulassungsnummer auf dem Behälter verzichtet werden.
+4 Weitere Angaben oder Abbildungen sind nur zulässig, soweit sie mit der Anwen-
 
-2
+dung des Arzneimittels in direktem Zusammenhang stehen, für die gesundheitliche
+Aufklärung wichtig sind und den Angaben von Anhang 4, 5.1, 5.2, 5.3 und 6 nicht
+widersprechen.
 
-Besondere Anforderungen
+19
 
-1 Sind Hersteller- und Zulassungsinhaberin nicht identisch, so ist auf jeden Fall die
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
 
-Zulassungsinhaberin anzugeben und zusätzlich als solche zu bezeichnen (z. B.
-«Zulassungsinhaberin:», «Vertrieb durch:», «Vertrieb:»).
-2 Sind Herstellerfirma und Zulassungsinhaberin identisch, so kann auf einen zusätz-
-
-lichen Hinweis «Herstellung» bzw. «Vertrieb» verzichtet werden.
-3 Falls die Angaben auf dem für die Abgabe an die Konsumentinnen und Konsu-
-
-menten bestimmten Behälter aus technischen Gründen nicht vollständig angebracht
-werden können, muss eine äussere Packung (z. B. Faltschachtel) mit allen Angaben
-nach Ziffer 1 Absatz 1 a–g vorhanden sein.
-10
-
-Arzneimittel-Zulassungsverordnung
+11
 
 812.212.22
 
+2
+
+Heilmittel
+
+Besondere Anforderungen
+
+1 Die Zulassungsinhaberin ist zu bezeichnen mit «Zulassungsinhaberin:» oder «Ver-
+
+trieb durch:» oder «Vertrieb:». Die zusätzliche Angabe der Herstellerin ist fakultativ. Wird die Angabe der Herstellerin von der Zulassungsinhaberin gewünscht, so ist
+die Herstellerin klar als solche zu bezeichnen («Herstellerin:» oder «Herstellung
+durch:» oder «Herstellung:»). Wenn alle Herstellungsschritte (inkl. Qualitätskontrollen) von derselben Firma ausgeführt werden, kann diese als Herstellerin aufgeführt
+werden. Finden die Herstellungsschritte durch verschiedene Firmen statt, so darf nur
+diejenige Firma als Herstellerin angegeben werden, welche das Chargenzertifikat
+ausstellt.
+2 Sind Zulassungsinhaberin und Herstellerin identisch und wird die Angabe der
+
+Herstellerin von der Zulassungsinhaberin gewünscht, so ist sie entsprechend zu
+bezeichnen («Zulassungsinhaberin und Herstellerin:» oder «Vertrieb und Herstellung durch:» oder «Vertrieb und Herstellung:»).
+3 Falls die Angaben auf dem für die Abgabe an die Patientinnen und Patienten
+
+bestimmten Behälter aus technischen Gründen nicht vollständig angebracht werden
+können, muss eine äussere Packung (z.B. Faltschachtel) mit allen Angaben nach
+Ziffer 1 Absatz 1 vorhanden sein.
 4 Leicht abnehmbar angebrachte oder perforierte Etiketten, bei denen Teile der nach
 
 Ziffer 1 Absatz 1 verlangten Angaben abgetrennt werden können, sind nicht zulässig.
-5 Packungen, die eine für die Abgabe an mehrere Konsumentinnen und Konsumen-
+5 Packungen,
 
-ten bestimmte Menge von Arzneimitteln enthalten, müssen aus Teilpackungen
-bestehen. Ausgenommen von dieser Bestimmung sind Packungen, welche zur ausschliesslichen Lieferung an Spitäler und tierärztliche Privatapotheken bestimmt sind.
+die eine für die Abgabe an mehrere Patientinnen und Patienten
+bestimmte Menge von Arzneimitteln enthalten, müssen aus Teilpackungen bestehen.
+Ausgenommen von dieser Bestimmung sind Packungen, welche zur ausschliesslichen Lieferung an Spitäler und tierärztliche Privatapotheken bestimmt sind.
 Die Teilpackungen müssen den Anforderungen nach den Ziffern 1 und 2 Absatz 4
 entsprechen. Tierarzneimittel, die für die Behandlung eines einzelnen Tieres in keiner kleineren zugelassenen Einheit vorhanden sind, müssen die Anforderungen nach
 den Ziffern 1 Buchstaben a, c, e und f und 2 Absatz 4 erfüllen.
@@ -773,11 +843,333 @@ anzubringen.
 
 werden.
 
-11
+12
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+Anhang 1a20
+(Art. 12 Abs. 1bis)
+
+Angaben und Texte auf Behälter und Packungsmaterial
+von homöopathischen und anthroposophischen Arzneimitteln
+ohne Indikation
+1
+
+Anforderungen
+
+1 Auf dem für die Abgabe bestimmten Behälter (Dose, Flasche, Ampulle, Salben-
+
+tube usw.) und auf den Packungsmaterialien (Faltschachteln usw.) sind folgende
+Angaben anzubringen:
+
+20
+21
+
+a.
+
+die Bezeichnung, die folgenden Kriterien zu entsprechen hat:
+1. bei Einzelmitteln sind ausschliesslich der im betreffenden Fachgebiet
+gebräuchliche Name des Wirkstoffes (Nomenklatur gemäss anerkannter
+homöopathischer oder anthroposophischer Fachliteratur; in Klammern
+kann, falls diese nicht identisch ist, die Angabe der Bezeichnung
+gemäss HAB, Ph. F oder Pharmakopöe folgen) sowie die jeweilige
+Potenz anzugeben,
+2. bei Komplexmitteln ist ausschliesslich der im betreffenden Fachgebiet
+gebräuchliche Name mindestens eines Hauptbestandteils, ergänzt um
+einen entsprechenden Zusatz wie «comp» oder «Komplex» zu verwenden; eine Namensgleichheit mit anderen Komplexmitteln derselben
+Therapierichtung (Homöopathie bzw. anthroposophische Medizin) mit
+nicht identischer Zusammensetzung ist nicht zulässig,
+3. bei Schüsslersalzen sind ausschliesslich die lateinische Bezeichnung
+des Ausgangsstoffes inkl. der entsprechenden Salz-Nummer gemäss der
+Liste der meldefähigen Schüsslersalze (Liste SC, Anhang 5 der
+KPAV21) zu verwenden sowie die jeweilige Potenz anzugeben;
+
+b.
+
+der dem Arzneimittel entsprechende Zusatz «homöopathisches» oder
+«homöopathisch-spagyrisches oder spagyrisches Arzneimittel» bzw. «anthroposophisches Arzneimittel» oder «Arzneimittel auf Grundlage anthroposophischer Erkenntnis» bzw. «Biochemie» oder «Funktionsmittel nach
+Dr. Schüssler» oder «Biochemische Mineralstoffe Dr. Schüssler»;
+
+c.
+
+die Darreichungsform und die Mengenangabe des Inhalts der Einzelpackung;
+
+d.
+
+bei Tierarzneimitteln die Zieltierart oder die Angabe «ad us. vet.» als
+Abgrenzung zu den Humanarzneimitteln, sowie gegebenenfalls die Absetzfrist;
+
+Eingefügt durch Ziff. II Abs. 1 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+SR 812.212.24
+
+13
 
 812.212.22
 
 Heilmittel
+
+e.
+
+die Zusammensetzung des Arzneimittels: Deklaration sämtlicher wirksamer
+Bestandteile sowohl qualitativ als auch quantitativ; die Konzentration der
+homöopathischen Wirkstoffe ist mit der entsprechenden Potenz (bzw. als
+Urtinktur) zu bezeichnen, und die Mengenangaben haben sich auf die im
+Fertigprodukt enthaltenen Mengen der jeweiligen Endpotenzen zu beziehen;
+ausserdem ist jeweils die Angabe des zu Grunde liegenden Arzneibuches
+sowie die angewandte Herstellungsvorschrift und gegebenenfalls eine nähere
+Spezifikation des Ausgangsmaterials (z.B. Pflanzenteil) ergänzend aufzuführen (z.B. Aralia racemosa e radice 3CH Ph. F, Anthoxantum odoratum e
+planta tota D4 HAB 3a); falls bei Einzelmitteln diese Angaben bereits in der
+Präparatebezeichnung enthalten sind, ist ein erneutes Aufführen in der Rubrik «Zusammensetzung» nicht erforderlich; falls dem wirksamen Bestandteil
+eine Stoffmonographie des HAB oder der Ph. F zu Grunde liegt, genügt die
+Angabe des Arzneibuches; bei homöopathisch-spagyrischen oder spagyrischen Arzneimitteln ist zusätzlich die spagyrische Herstellungsart nach HAB
+oder einer vom Institut anerkannten Herstellungsvorschrift anzugeben (z.B.
+spag. Zimpel, spag. Krauss, spag. Pekana); die Deklaration der Hilfsstoffe
+gemäss Anhang 3 der AMZV oder als Volldeklaration aller Hilfsstoffe unter
+Berücksichtigung der Bestimmungen gemäss Anhang 3 der AMZV; für
+alkoholhaltige Arzneimittel, die peroral verabreicht werden, sind die Bestimmungen des Anhangs 2 Ziffer 2 der AMZV einzuhalten;
+
+f.
+
+die Zulassungsinhaberin (Firma und Sitz gemäss Handelsregisterauszug);
+
+g.
+
+das Kennzeichen für jede Herstellungsserie (Chargennummer);
+
+h.
+
+fakultativ der Fixtext: «Zur Individualtherapie, Anwendung und Dosierung
+gemäss Vorgabe der beratenden Fachperson»;
+
+i.
+
+medizinisch unerlässliche Angaben für die korrekte Anwendung (z.B. «nur
+zum äusserlichen Gebrauch», «zum Einnehmen», «zur s.c. Injektion»);
+
+j.
+
+die in der Liste der meldefähigen homöopathischen und anthroposophischen
+Stoffe (Liste HAS, Anhang 4 der KPAV) für den jeweiligen Stoff aufgeführten, sowie evt. weitere bekannte Anwendungseinschränkungen und Warnhinweise; unter Ausschluss von Angaben zum Anwendungsgebiet oder
+Dosierungsempfehlungen;
+
+k.
+
+das offene Verfalldatum, die Anweisung für die Aufbewahrung (Lagerungshinweis) und, soweit nötig, die Aufbrauchsfrist nach Anbruch der Packung
+sowie Anweisungen für die Aufbewahrung und
+
+l.
+
+die Zulassungsnummer.
+
+2 Die Zulassungsinhaberin ist zu bezeichnen mit «Zulassungsinhaberin:» oder «Ver-
+
+trieb durch:» oder «Vertrieb:». Die zusätzliche Angabe der Herstellerin ist fakultativ. Wird die Angabe der Herstellerin von der Zulassungsinhaberin gewünscht, so ist
+die Herstellerin klar als solche zu bezeichnen («Herstellerin:» oder «Herstellung
+durch:» oder «Herstellung:»). Wenn alle Herstellungsschritte (inkl. Qualitätskontrollen) von derselben Firma ausgeführt werden, kann diese als Herstellerin aufgeführt
+werden. Finden die Herstellungsschritte durch verschiedene Firmen statt, so darf nur
+
+14
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+diejenige Firma als Herstellerin angegeben werden, welche das Chargenzertifikat
+ausstellt.
+3 Sind Zulassungsinhaberin und Herstellerin identisch und wird die Angabe der
+
+Herstellerin von der Zulassungsinhaberin gewünscht, so ist sie entsprechend zu
+bezeichnen («Zulassungsinhaberin und Herstellerin:» oder «Vertrieb und Herstellung durch:» oder «Vertrieb und Herstellung:»).
+4 Falls die in Absatz 1 aufgelisteten Angaben aus technischen Gründen nicht voll-
+
+ständig auf dem für die Abgabe bestimmten Behälter angebracht werden können,
+kann auf die Angaben nach den Buchstaben c–e, h–j und l verzichtet werden, wobei
+in diesem Fall die vollständigen Angaben nach den Buchstaben a-l auf einer äusseren Packung (z.B. Faltschachtel) angebracht werden müssen.
+5 Falls alle Angaben nach den Buchstaben a–l auf dem für die Abgabe bestimmten
+
+Behälter aufgeführt werden können, kann auf eine äussere Verpackung verzichtet
+werden.
+6 Leicht abnehmbar angebrachte oder perforierte Etiketten, bei denen Teile der nach
+
+Absatz 1 verlangten Angaben abgetrennt werden können, sind nicht zulässig.
+7 Packungen,
+
+die eine für die Abgabe an mehrere Patientinnen und Patienten
+bestimmte Menge von Arzneimitteln enthalten, müssen aus Teilpackungen bestehen.
+Ausgenommen von dieser Bestimmung sind Packungen, welche zur ausschliesslichen Lieferung an Spitäler bestimmt sind. Die Teilpackungen müssen den Anforderungen nach den Absätzen 1–6 entsprechen.
+
+8 Werden
+
+mehrere als homöopathische resp. anthroposophische Arzneimittel zur
+Individualtherapie ohne Indikation zugelassene Arzneimittel zur Abgabe zusammen
+verpackt (z.B. als homöopathische Reiseapotheke), darf diese Sekundärverpackung
+keine Bezeichnung enthalten, welche einen Hinweis auf eine Indikation oder ein
+Anwendungsgebiet geben kann. Die Bezeichnung muss die Angaben nach Absatz 1
+Buchstabe b enthalten und die Kennzeichnung aller enthaltenen Arzneimittel muss
+den Anforderungen nach den Absätzen 1 Buchstaben a, d–g, i–l, 2, 3 und 6 entsprechen. Kann die Angabe nach Absatz 1 Buchstabe h nicht auf jedem einzelnen
+enthaltenen Arzneimittel angebracht werden, ist sie dauerhaft auf der Sekundärverpackung (z.B. dem Etui) anzubringen.
+
+2
+
+Kennzeichnung der Abgabekategorie
+
+1 Zur Kenntlichmachung der vom Institut verfügten Abgabekategorie ist auf der
+
+äusseren Packung, bei deren Fehlen auf dem Behälter, ein entsprechender Vermerk
+anzubringen.
+2 Die Kennzeichnung der Abgabekategorie muss auf jeder Teilpackung angebracht
+
+werden.
+
+15
+
+812.212.22
+
+Heilmittel
+
+Anhang 1b22
+(Art. 12 Abs. 1bis)
+
+Angaben und Texte auf Behälter und Packungsmaterial
+von asiatischen Arzneimitteln ohne Indikation
+1
+
+Anforderungen
+
+1 Auf dem für die Abgabe bestimmten Behälter (Dose, Flasche, Sachet usw.) und auf
+
+dem Packungsmaterial (Faltschachteln usw.) sind folgende Angaben anzubringen:
+
+22
+23
+
+16
+
+a.
+
+die Bezeichnung, die folgenden Kriterien zu entsprechen hat:
+1. bei Monopräparaten entspricht der Präparatenamen der pharmazeutischen Bezeichnung und dem im betreffenden Fachgebiet gebräuchlichen Namen des Wirkstoffes (z.B. Pin Yin Name bei chinesischen
+Arzneimitteln),
+2. bei fixen Arzneimittelkombinationen ist die in der Fachliteratur und den
+im Anhang 3 der KPAV23 aufgeführten Standardwerken (z.B. «Chai
+Ling Tang») gebräuchliche Bezeichnung zu verwenden,
+3. keine Hinweise auf ein mögliches Anwendungsgebiet;
+
+b.
+
+der Fixtext: «Traditionelles chinesisches (bzw. ‹tibetisches› oder ‹ayurvedisches›) Arzneimittel»;
+
+c.
+
+bei Tierarzneimitteln die Zieltierart oder die Angabe «ad us. vet.» als
+Abgrenzung zu den Humanarzneimitteln, sowie gegebenenfalls die Absetzfrist;
+
+d.
+
+die Zusammensetzung des Arzneimittels: Deklaration sämtlicher Wirkstoffe
+sowohl qualitativ als auch quantitativ (Volldeklaration) unter Verwendung
+der pharmazeutischen Bezeichnung, gegebenenfalls ergänzt durch die Pin
+Yin Bezeichnung; die Deklaration der Hilfsstoffe hat gemäss Anhang 3 der
+AMZV oder als Volldeklaration unter Berücksichtigung des Anhangs 3 der
+AMZV zu erfolgen; für alkoholhaltige Arzneimittel, die peroral verabreicht
+werden, sind die Bestimmungen des Anhangs 2 Ziffer 2 der AMZV einzuhalten; für Zubereitungen wird die Angabe des Droge-Extrakt-Verhältnisses
+(DEV) empfohlen;
+
+e.
+
+die Darreichungsform und die Mengenangabe des Inhalts der Einzelpackung;
+
+f.
+
+die Zulassungsinhaberin (Firma und Sitz gemäss Handelsregisterauszug);
+
+g.
+
+das Kennzeichen für jede Herstellungsserie (Chargennummer);
+
+h.
+
+die medizinisch unerlässlichen Angaben für die Anwendung, beschränkt auf
+notwendige Anwendungseinschränkungen und Warnhinweise (z.B. «nur
+
+Eingefügt durch Ziff. II Abs. 1 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+SR 812.212.24
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+zum äusserlichen Gebrauch»); Angabe einer Maximaldosierung, falls dies in
+der Liste der dokumentierten traditionellen asiatischen Stoffe aufgeführt
+resp. aus Sicherheitsgründen erforderlich ist; wenn keine Maximaldosierung
+erforderlich ist, fakultativ der Fixtext: «Zur Individualtherapie, Anwendung
+und Dosierung gemäss Vorgabe der beratenden Fachperson»;
+i.
+
+das offene Verfalldatum, die Anweisungen für die Aufbewahrung (Lagerungshinweis) und, soweit nötig, die Aufbrauchfrist nach Anbruch der
+Packung sowie Anweisungen für die Aufbewahrung und
+
+j.
+
+die Zulassungsnummer.
+
+2 Die Zulassungsinhaberin ist zu bezeichnen mit «Zulassungsinhaberin:» oder «Ver-
+
+trieb durch:» oder «Vertrieb:». Die zusätzliche Angabe der Herstellerin ist fakultativ. Wird die Angabe der Herstellerin von der Zulassungsinhaberin gewünscht, so ist
+die Herstellerin klar als solche zu bezeichnen («Herstellerin:» oder «Herstellung
+durch:» oder «Herstellung:»). Wenn alle Herstellungsschritte (inkl. Qualitätskontrollen) von derselben Firma ausgeführt werden, kann diese als Herstellerin aufgeführt
+werden. Finden die Herstellungsschritte durch verschiedene Firmen statt, so darf nur
+diejenige Firma als Herstellerin angegeben werden, welche das Chargenzertifikat
+ausstellt.
+3 Sind Zulassungsinhaberin und Herstellerin identisch und wird die Angabe der
+
+Herstellerin von der Zulassungsinhaberin gewünscht, so ist sie entsprechend zu
+bezeichnen («Zulassungsinhaberin und Herstellerin:» oder «Vertrieb und Herstellung durch:» oder «Vertrieb und Herstellung:»).
+4 Falls die in Absatz 1 aufgelisteten Angaben aus Platzgründen nicht auf dem für die
+
+Abgabe bestimmten Behälter angebracht werden können, kann ausnahmsweise auf
+die Angaben gemäss den Buchstaben b, d, e, h und j verzichtet werden, wobei in
+diesem Fall die vollständigen Angaben gemäss Buchstaben a–j auf einer äusseren
+Packung angebracht werden müssen.
+5 Falls alle Angaben gemäss den Buchstaben a–j in gut leserlicher Schriftgrösse auf
+
+dem für die Abgabe bestimmten Behälter aufgeführt werden können, kann auf eine
+äussere Packung verzichtet werden.
+6 Leicht abnehmbar angebrachte oder perforierte Etiketten, bei denen Teile der nach
+
+Absatz 1 verlangten Angaben abgetrennt werden können, sind nicht zulässig.
+7 Packungen,
+
+die eine für die Abgabe an mehrere Patientinnen und Patienten
+bestimmte Menge von Arzneimitteln enthalten, müssen aus Teilpackungen bestehen.
+Ausgenommen von dieser Bestimmung sind Packungen, welche zur ausschliesslichen Lieferung an Spitäler bestimmt sind. Die Teilpackungen müssen den Anforderungen nach den Absätzen 1–6 entsprechen.
+
+17
+
+812.212.22
+
+2
+
+Heilmittel
+
+Kennzeichnung der Abgabekategorie
+
+1 Zur Kenntlichmachung der vom Institut verfügten Abgabekategorie ist auf der
+
+äusseren Packung, bei deren Fehlen auf dem Behälter, ein entsprechender Vermerk
+anzubringen.
+2 Die Kennzeichnung der Abgabekategorie muss auf jeder Teilpackung angebracht
+
+werden.
+
+18
+
+812.212.22
+
+Arzneimittel-Zulassungsverordnung
 
 Anhang 2
 (Art. 12 Abs. 2)
@@ -849,9 +1241,6 @@ Dosierungsangabe: in ml.
 die in Tropfflaschen oder Flaschen mit Masspipetten konfektioniert
 
 sind:
-
-12
-
 a.
 
 Alkoholgehalt: beschränkt auf das im Einzelfall galenisch notwendige Minimum.
@@ -860,9 +1249,11 @@ b.
 
 Flaschengrösse: maximal 200 ml.
 
-Arzneimittel-Zulassungsverordnung
+19
 
 812.212.22
+
+Heilmittel
 
 c.
 
@@ -922,6 +1313,9 @@ Zusätzlich sind folgende Warnhinweise anzubringen:
 1 Bei Präparaten, die in der maximalen Einzelgabe nach der empfohlenen Dosierung
 
 über 0,5 bis 3,0 g Ethanol enthalten:
+
+20
+
 a.
 
 Auf Aussenpackung und Behälter: «Packungsbeilage beachten».
@@ -939,12 +1333,12 @@ anderer Arzneimittel kann verstärkt oder beeinträchtigt werden».
 c.
 
 Falls keine Packungsbeilage vorliegt, ist der Warnhinweis gemäss Buchstabe b auf dem Behälter anzubringen.
-13
 
-812.212.22
+Arzneimittel-Zulassungsverordnung
+
 d.
 
-Heilmittel
+812.212.22
 
 Wo zusätzlich eine Arzneimittel-Fachinformation besteht, ist in der Rubrik
 «sonstige Hinweise» die pro Dosis eingenommene Menge Alkohol in g
@@ -999,13 +1393,13 @@ Hinweis in der Arzneimittel-Fachinformation
 Bei Parenteralia ist in der Arzneimittel-Fachinformation in der Rubrik «sonstige
 Hinweise» die pro Dosis applizierte Menge Alkohol in g anzugeben.
 
-14
+21
 
 812.212.22
 
-Arzneimittel-Zulassungsverordnung
+Heilmittel
 
-Anhang 3
+Anhang 324
 (Art. 12 Abs. 3)
 
 Anforderungen an die Deklaration von pharmazeutischen
@@ -1040,21 +1434,31 @@ c.
 
 die übrigen Hilfsstoffe nach Buchstabe E der Tabelle.
 
-3 Ist das Anbringen dieser Angaben aus technischen Gründen nicht möglich (z. B.
+3 Ist das Anbringen dieser Angaben aus technischen Gründen nicht möglich (z.B. auf
 
-auf kleinen Ampullen), so kann das Institut Ausnahmen gewähren.
-Umfang und Art der Deklaration von pharmazeutischen Hilfsstoffen
-in Arzneimitteln
+kleinen Ampullen), so kann das Institut Ausnahmen gewähren.
+
+24
+
+22
+
+Fassung gemäss Ziff. II Abs. 2 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+812.212.22
+
+Arzneimittel-Zulassungsverordnung
+
+Bezeichnungen
+
 Hilfsstoffgruppen
-
-Gattungsbezeichnungen
 
 Arzneimittelgruppen
 Parenteralia
 
 kutan, auf Schleimhäuten Peroralia
-oder am Auge angewandte
-Arzneimittel
+oder am Auge
+angewandte Arzneimittel
 
 Umfang
 
@@ -1069,20 +1473,43 @@ B Antioxidanzien Antiox.:
 
 alle
 
-C Farbstoffe
-
-–
-
 quanti- alle
 tativ
-quanti- alle1
-tativ
-–
-alle2
-
-Color.:
 
 alle
+
+C Farbstoffe
+
+alle
+
+quanti- alle1
+qualita- alle1
+qualitatativ
+tiv
+tiv
+qualita- Ziffer 21
+qualitaquanti- alle2
+tiv
+tiv
+tativ
+–
+nach
+qualita- nach
+qualitaZiffer 22, tiv
+Ziffer 22, tiv
+übrige:
+übrige:
+pauschal
+pauschal
+«Aromatica»
+«Aromatica»
+qualita- Ziffer 23
+qualita- –
+–
+tiv
+tiv
+
+Color.:
 
 D Aromatica,
 Süssstoffe und
@@ -1103,232 +1530,208 @@ Art
 
 Umfang
 
+qualita- alle
+tiv
+
 Art
 
-qualita- alle
 qualitativ
-tiv
-qualita- alle1
-qualitativ
-tiv
-qualita- Ziffer 21
-qualitativ
-tiv
-–
-nach
-qualita- nach
-qualitaZiffer 22, tiv
-Ziffer 22, tiv
-übrige: pauübrige: pauschal «Aroschal «Aromatica»
-matica»
-qualita- Ziffer 23
-qualita- –
-–
-tiv
-tiv
 
 Ausgenommen Ascorbinsäure und Tocopherole sowie deren Derivate.
-Gemäss Färbemittel-Listen der Pharmakopöe.
+Gemäss Kap. 17.4 Farbmittel für Arzneimittel, Pharmacopoea Helvetica.
 Geringe Mengen von Säuren oder Basen zur Einstellung des pH-Wertes von Injektionslösungen sind nicht deklarationspflichtig.
-
-15
-
-812.212.22
 
 2
 21
 
-Heilmittel
-
 Deklarationspflichtige Hilfsstoffe
 Farbstoffe
 
+E-Nr.
+
+gebräuchliche Synonyme
+
+EINECS
+
+Klasse
+
+E 102
 E 104
-
-– Chinolingelb
-
 E 110
-
-– Gelborange S
-
 E 120
 
-– Carminsäure, Cochenille
+Tartrazin
+Chinolingelb
+Gelborange S
+Carminsäure, Cochenille,
+Karmin
+Azorubin
+Amaranth
+Ponceau 4R
+Erythrosin
+Allurarot AC
+Patentblau V
+Indigotin, Indigocarmin
+Brillantblau FCF
+Kupferhaltige Komplexe
+der Chlorophylle
+
+217-699-5
+305-897-5
+220-491-7
+Karmine: 215-724-4
+Karminsäure: 215-023-3
+222-657-4
+213-022-2
+220-036-2
+240-474-8
+247-368-0
+222-573-8
+212-728-8
+223-339-8
+Kupferchlorophyll a:
+239-830-5
+Kupferchlorophyll b:
+246-020-5
+
+Monoazo
+Chinophthalon
+Monoazo
+Anthrachinon
 
 E 122
-
-– Azorubin
-
 E 123
-
-– Amaranth
-
 E 124
-
-– Ponceau 4R
-
 E 127
-
-– Erythrosin
-
 E 129
-
-– Allurarot AC
-
 E 131
-
-– Patentblau V
-
 E 132
-
-– Indigotin, Indigocarmin
-
 E 133
+E 141 (i)
 
-– Brillantblau FCF
-
-E 141
-
-– Kupferkomplexe der Chlorophylle und der Chlorophylline
-
-E 142
-
-– Brillantsäuregrün BS
-
-E 150
-
-– Caramel
-
-E 151
-
-– Brillantschwarz BN
-
-E 160b – Bixin, Norvixin
-
-22
-
-16
-
-Aromatica, Süssstoffe und Geschmacksverstärker
-–
-
-Aspartamum
-
-–
-
-Bergamottae aetheroleum
-
-–
-
-Cyclamas (für die Säure und alle Salze)
-
-–
-
-Ethylvanillinum
-
-–
-
-Glutamas (für die Säure und alle Salze)
-
-–
-
-Saccharinum (für die Säure und alle Salze)
-
-–
-
-Vanillinum
-
-Arzneimittel-Zulassungsverordnung
+Monoazo
+Monoazo
+Monoazo
+Xanthen
+Monoazo
+Triarylmethan
+Indigoid
+Triarylmethan
+Porphyrin
 
 23
 
 812.212.22
 
-Deklarationspflichtig in kutan, auf Schleimhäuten und
-am Auge angewandten Arzneimitteln
-–
-
-Adeps lanae (auch für: Lanolin USP, Lanolin oil, Lanolin wax CRFA, Lanolinum Ph. Helv. VII, Lanolinum DAB 6)
-
-–
-
-Adeps lanae acetylatus (Acetylated Lanolin CTFA)
-
-–
-
-Adeps Lanae hydrogenatus (Hydrogenated Lanolin CTFA)
-
-–
-
-Adeps lanae hydroxylatus (Hydroxylated Lanolin CTFA)
-
-–
-
-Alcoholes adipis lanae (Lanolin alcohols NF)
-
-–
-
-Lauraminopropionas (für alle Salze)
-
-–
-
-Laurisulfas (für alle Salze)
-
-–
-
-Macrogolum 150
-
-–
-
-Macrogolum 200
-
-–
-
-Macrogolum 300
-
-–
-
-Macrogolum 400
-
-–
-
-Macrogolum 450
-
-–
-
-Macrogolum 500
-
-–
-
-Macrogolum 550
-
-–
-
-Macrogolum 600
-
-–
-
-Macrogolum 700
-
-–
-
-Macrogolum 800
-
-–
-
-Macrogolum 900
-
-–
-
-Propylenglycolum
-
-17
-
-812.212.22
-
 Heilmittel
 
-Anhang 4
+E-Nr.
+
+gebräuchliche Synonyme
+
+EINECS
+
+Klasse
+
+E 141 (ii)
+
+Kupferhaltige Komplexe
+der Chlorophylline
+Brillantsäuregrün BS, Grün S
+Zuckercouleur
+Einfaches Zuckercouleur
+Sulfitlaugen-Zuckercouleur
+Ammoniak-Zuckercouleur
+Ammonsulfit-Zuckercouleur
+Brillantschwarz BN
+Bixin, Norbixin, Annato
+
+–
+
+Porphyrin
+
+221-409-2
+232-435-9
+
+Triarylmethan
+–
+
+219-746-5
+Annatto: 215-735-4
+Bixin: 230-248-7
+
+Bisazo
+Carotinoid
+
+E 142
+E 150 a
+E 150 b
+E 150 c
+E 150 d
+E 151
+E 160 b
+
+E-Nummer: Nummer der Europäischen Union bew. der Europäischen Gemeinschaften
+EINECS:
+European Inventory of Existing Commercial Chemical Substances
+
+22
+
+Aromatica, Süssstoffe und Geschmacksverstärker
+–
+
+Aspartam
+
+–
+
+Bergamottöl
+
+–
+
+Cyclamate (Säure und alle Salze)
+
+–
+
+Ethylvanillin
+
+–
+
+Glutamate (Säure und alle Salze)
+
+–
+
+Saccharine (Säure und alle Salze)
+
+–
+
+Vanillin
+
+23
+
+24
+
+Deklarationspflichtig in kutan, auf Schleimhäuten
+und am Auge angewandten Arzneimitteln
+–
+
+Wollwachs und Wollwachsderivate (Lanolin und Lanolinderivate)
+
+–
+
+Laurylsulfate (alle Salze)
+
+–
+
+Macrogole mit Molekularmasse bis 900
+
+–
+
+Propylenglycol
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+Anhang 425
 (Art. 13)
 
 Anforderungen an die Information für die Medizinalpersonen
@@ -1348,9 +1751,18 @@ Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information
 gewährleistet ist.
 4 Wird der Packung in Anwendung von Artikel 14 Absatz 2 anstelle der Arzneimit-
 
-tel-Patienteninformation eine Fachinformation beigelegt, so muss diese dem Institut
-in deutscher und französischer Sprache eingereicht werden. Die Schriftgrösse darf
-nicht kleiner sein als 7-Punkt.
+tel-Patienteninformation eine Fachinformation beigelegt, so muss diese in deutscher
+und französischer Sprache abgefasst sein. Die Schriftgrösse darf nicht kleiner sein
+als 7-Punkt.
+5 Für Zweitanmeldungen nach Artikel 12 HMG muss der Text der Rubriken 4–15
+
+mit demjenigen des Originalpräparats identisch sein. In begründeten Fällen kann das
+Institut Abweichungen bewilligen.
+6 Erläuternde Angaben zu den unter Ziffer 3 genannten Rubriken sind nur zulässig,
+
+soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen,
+für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht
+widersprechen.
 
 2
 
@@ -1359,7 +1771,18 @@ Veröffentlichung
 Sofern das Institut die Fachinformation nicht selbst publiziert, hat die Gesuchstellerin dem Institut die durch sie veranlasste Veröffentlichung unter Angabe von Quelle
 und Datum zu bestätigen.
 
+25
+
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+25
+
+812.212.22
+
 3
+
+Heilmittel
 
 Anforderungen
 
@@ -1392,16 +1815,6 @@ Dosierung/Anwendung
 6.
 
 Kontraindikationen (absolute Kontraindikationen)
-
-18
-
-Arzneimittel-Zulassungsverordnung
-
-812.212.22
-
-Reihenfolge
-
-Rubrik/Titel/Inhalt
 
 7.
 
@@ -1456,29 +1869,37 @@ Sonstige Hinweise
 – Besondere Lagerungshinweise
 – Hinweise für die Handhabung
 
+26
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+Reihenfolge
+
+Rubrik/Titel/Inhalt
+
 17.
 
-Zulassungsvermerk
+Zulassungsnummer (Swissmedic)
 
 18.
-
-Packungen (mit Angabe der Abgabekategorie)
-
 19.
 
-Zulassungsinhaberin (Herstellerin fakultativ)
+Packungen (mit Angabe der Abgabekategorie)
+Zulassungsinhaberin (Firma und Sitz gemäss Handelsregisterauszug)
 
 20.
 
 Stand der Information
 
-19
+27
 
 812.212.22
 
 Heilmittel
 
-Anhang 5.1
+Anhang 5.126
 (Art. 14)
 
 Anforderungen an die Arzneimittelinformation
@@ -1490,14 +1911,26 @@ Allgemeine Hinweise
 1 Die Textentwürfe müssen unter Einhaltung eines 1,5-Zeilenabstands erstellt und
 
 dem Institut in einer der drei Amtssprachen eingereicht werden.
-2 Die Originaldrucke der Patienteninformation müssen dem Institut in allen drei
+2 Die Patienteninformation ist in den drei Amtssprachen abzufassen. Die Schrift-
 
-Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als
-8-Punkt.
+grösse darf nicht kleiner sein als 8-Punkt.
 3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, können
 
 Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information für
 die Patientin oder den Patienten gewährleistet ist.
+4 Die Reihenfolge der Rubriken 1 und 2 kann auf Antrag hin ausgetauscht werden.
+5 Die Rubrik 14 kann auch im Anschluss an alle drei Sprachversionen der Patienten-
+
+information aufgeführt werden.
+6 Für Zweitanmeldungen nach Artikel 12 HMG muss der Text der Rubriken 3–9 mit
+
+demjenigen des Originalpräparats identisch sein. In begründeten Fällen kann das
+Institut Abweichungen bewilligen.
+7 Erläuternde Angaben zu den unter Ziffer 3 genannten Rubriken sind nur zulässig,
+
+soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen,
+für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht
+widersprechen.
 
 2
 
@@ -1506,13 +1939,24 @@ Veröffentlichung
 Sofern das Institut die Patienteninformation nicht selbst publiziert, hat die Gesuchstellerin dem Institut die durch sie veranlasste Veröffentlichung der Texte unter
 Angabe von Quelle und Datum zu bestätigen.
 
+26
+
+28
+
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+Arzneimittel-Zulassungsverordnung
+
 3
+
+812.212.22
 
 Anforderungen
 
 Reihenfolge
 
-Titel / Fixtext
+Titel/Fixtext
 
 1.
 
@@ -1521,70 +1965,52 @@ Für verschreibungspflichtige Arzneimittel:
 «Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel
 einnehmen bzw. anwenden.
 Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie
-sollten es nicht an andere Personen weitergeben. Auch wenn diese die
+dürfen es nicht an andere Personen weitergeben. Auch wenn diese die
 gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden.
 Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
 nochmals lesen.»
-
-20
-
-Arzneimittel-Zulassungsverordnung
-
-Reihenfolge
-
-812.212.22
-
-Titel / Fixtext
-
 Für nicht verschreibungspflichtige Arzneimittel:
 «Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
 Informationen.
 Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder
-Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das
+Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche
+Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das
 Arzneimittel gemäss Packungsbeilage beziehungsweise nach Anweisung
-des Arztes oder des Apothekers bzw. der Ärztin oder der Apothekerin
-an, um den grössten Nutzen zu haben.
+des Arztes, Apothekers (oder Drogisten*) bzw. der Ärztin, Apothekerin
+(oder Drogistin*) an, um den grössten Nutzen zu haben.
 Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
 nochmals lesen.»
+* nur bei Präparaten der Abgabekategorie D
+
 2.
 
-... (Name des Präparates)
+… (Name des Präparates)
 
 3.
 
-«Was ist ... und wann wird es angewendet?»
+«Was ist … und wann wird es angewendet?»
 Bei verschreibungspflichtigen Arzneimitteln:
 «Auf Verschreibung des Arztes oder der Ärztin»
 
 4.
 
 «Was sollte dazu beachtet werden?»
+Hinweis für Diabetiker, falls der Zuckergehalt pro Einzeldosis dies
+erfordert: «… Broteinheiten/Brotwert»
 
 5.
 
-«Wann darf ... nicht angewendet werden?»
+«Wann darf … nicht eingenommen/ angewendet werden?»
 Falls keine Kontraindikationen bekannt sind, ist folgende Formulierung
 zu wählen:
 «Bis heute sind keine Anwendungseinschränkungen bekannt.»
-Bei alkoholhaltigen Arzneimitteln: Hinweise nach Anhang 2, Ziffer 22
-und 23
 
 6.
 
-«Wann ist bei der Einnahme/Anwendung von ... Vorsicht
+«Wann ist bei der Einnahme/Anwendung von … Vorsicht
 geboten?»
-Falls zutreffend:
-«Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit
-und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen,
-beeinträchtigen!»
-Bei Arzneimitteln, die einen Azofarbstoff enthalten:
-«Patientinnen und Patienten, die auf Azofarbstoffe, Acetylsalicylsäure
-sowie Rheuma- und Schmerzmittel (Prostaglandinhemmer) überempfindlich reagieren, sollen ... nicht anwenden.» Dieser Hinweis kann
-bei Dermatika in der Regel entfallen.
-Falls keine Vorsichtsmassnahmen erforderlich sind, ist folgende
-Formulierung zu wählen:
-«Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen zu befolgen.»
-21
+Bei alkoholhaltigen Arzneimitteln: Hinweise nach Anhang 2 Ziffer 22
+29
 
 812.212.22
 
@@ -1592,55 +2018,50 @@ Reihenfolge
 
 Heilmittel
 
-Titel / Fixtext
+Titel/Fixtext
 
+Falls zutreffend:
+«Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit
+und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen,
+beeinträchtigen!»
+Bei Arzneimitteln, die einen Azofarbstoff enthalten1:
+«Patientinnen und Patienten, die auf Azofarbstoffe, Acetylsalicylsäure
+sowie Rheuma- und Schmerzmittel (Prostaglandinhemmer) überempfindlich reagieren, sollen … nicht anwenden.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
+Falls keine Vorsichtsmassnahmen erforderlich sind, ist folgende
+Formulierung zu wählen:
+«Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen zu befolgen.»
 «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre
 Ärztin oder Apothekerin (Drogistin*), wenn Sie
 – an andern Krankheiten leiden,
 – Allergien haben oder
+– andere Arzneimittel (auch selbst gekaufte!) einnehmen/2 einnehmen
+oder äusserlich anwenden!»
 * nur bei Präparaten der Abgabekategorie D
+2 bei Externa und in spezifischen Fällen
 
-– andere Arzneimittel (auch selbstgekaufte!) einnehmen oder äusserlich
-anwenden (Externa)!»
 7.
 
-«Darf ... während einer Schwangerschaft oder in der Stillzeit
+«Darf … während einer Schwangerschaft oder in der Stillzeit
 eingenommen/angewendet werden?»
 Falls zutreffend:
-«Auf Grund der bisherigen Erfahrungen ist bei bestimmungsgemässer
+«Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer
 Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
-auf Arzneimittel verzichten oder den Arzt oder den Apotheker bzw. die
-Ärztin oder die Apothekerin um Rat fragen.»
+auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*)
+bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.»
+* nur bei Präparaten der Abgabekategorie D
 
 8.
 
-«Wie verwenden Sie...?»
+«Wie verwenden Sie …?»
 Bei verschreibungspflichtigen Arzneimitteln:
 «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie
 glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen
 Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder
 Apothekerin.»
-Bei nicht verschreibungspflichtigen Arzneimitteln:
-«Halten Sie sich an die in der Packungsbeilage angegebene oder vom
-Arzt oder der Ärztin verschriebene Dosierung. Wenn Sie glauben, das
-Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem
-Arzt, Apotheker oder Drogisten* bzw. mit Ihrer Ärztin, Apothekerin
-oder Drogistin*.»
-* nur bei Präparaten der Abgabekategorie D
 
-9.
-
-«Welche Nebenwirkungen kann ... haben?»
-«Folgende Nebenwirkungen können bei der Einnahme oder Anwendung
-von ... auftreten: ...»
-«Wenn Sie Nebenwirkungen bemerken, die hier nicht beschrieben sind,
-sollten Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder Apothekerin
-informieren.»
-Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
-wählen:
-«Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
-
-22
+30
 
 Arzneimittel-Zulassungsverordnung
 
@@ -1648,68 +2069,111 @@ Reihenfolge
 
 812.212.22
 
-Titel / Fixtext
+Titel/Fixtext
 
-Bei Arzneimitteln, die einen Azofarbstoff enthalten:
+Bei nicht verschreibungspflichtigen Arzneimitteln:
+«Halten Sie sich an die in der Packungsbeilage angegebene oder vom
+Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben,
+das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit
+Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,
+Apothekerin (oder Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
+
+9.
+
+«Welche Nebenwirkungen kann … haben?»
+«Wenn Sie Nebenwirkungen bemerken, die hier nicht beschrieben sind,
+sollten Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin,
+Apothekerin (oder Drogistin*) informieren.»
+* nur bei Präparaten der Abgabekategorie D
+
+Bei Arzneimitteln, die einen Azofarbstoff enthalten1:
 «Kann Überempfindlichkeitsreaktionen der Haut- und Atmungsorgane
 auslösen, insbesondere bei Patientinnen oder Patienten mit Asthma,
 Nesselfieber (chronischer Urtikaria) oder mit Überempfindlichkeit auf
-Acetylsalicylsäure und andere Rheuma- und Schmerzmittel.» Dieser
-Hinweis kann bei Dermatika in der Regel entfallen.
+Acetylsalicylsäure und andere Rheuma- und Schmerzmittel.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
+Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
+wählen:
+«Für … sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
+«Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren
+Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder
+Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
+
 10.
 
 «Was ist ferner zu beachten?»
 «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP›
-bezeichneten Datum verwendet werden.» Dieser Hinweis kann entfallen,
-wenn auf dem Behälter der Vermerk «verwendbar bis ...» aufgedruckt
-ist.
+bezeichneten Datum verwendet werden.»1
+1 Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «verwendbar bis
+
+…» aufgedruckt ist.
+
+Lagerungshinweis. Kinderwarnung.
 «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*)
-bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). Diese Personen
-verfügen die ausführliche Fachinformation verfügt.»1
-* nur bei Präparaten der Verkaufskategorie D
-1 Dieser Hinweis entfällt bei Präparaten, die nur eine Patienteninformation haben.
+bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). 2 Diese Personen
+verfügen über die ausführliche Fachinformation.»
+* nur bei Präparaten der Abgabekategorie D
+2 Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine
+Patienteninformation haben.
 
-11.
-
-«Was ist in ... enthalten?»
-Wirkstoffe (Kurzbezeichnung in den drei Amtssprachen. Galenische
-Form und Wirkstoffmenge pro Einheit.)
-Hilfsstoffe (Deklarationspflichtige Hilfsstoffe in allgemein
-verständlichen Rubriken inkl. E-Nummer.)
-
-12.
-
-(Zulassungsvermerk)
-
-13.
-
-«Wo erhalten Sie ...? Welche Packungen sind erhältlich?»
-«In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen
-Bezug berechtigt;»
-– «In Apotheken nur gegen ärztliche Verschreibung;»
-– «In Apotheken ohne ärztliche Verschreibung;»
-– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.»
-
-14.
-
-(Zulassungsinhaberin)
-
-15.
-
-(Herstellerin) fakultativ
-
-16.
-
-«Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
-die Arzneimittelbehörde geprüft.»
-
-23
+Bei alkoholhaltigen Arzneimitteln: Hinweise nach Anhang 2 Ziffer 23
+31
 
 812.212.22
 
 Heilmittel
 
-Anhang 5.2
+Reihenfolge
+
+Titel/Fixtext
+
+11.
+
+«Was ist in … enthalten?»
+Wirkstoffe (Kurzbezeichnung in den drei Amtssprachen. Galenische
+Form und Wirkstoff mit Mengenangabe pro Einheit.)
+Hilfsstoffe (Deklarationspflichtige Hilfsstoffe in allgemein verständlichen Rubriken inkl. E-Nummer.)
+Bei alkoholhaltigen Arzneimitteln: Hinweis nach Anhang 2 Ziffer 21
+Absatz 1 Buchstabe f, Absatz 2 Buchstabe e und Absatz 3 Buchstabe e
+
+12.
+
+«Zulassungsnummer»
+Zulassungsnummer (Swissmedic)
+
+13.
+
+«Wo erhalten Sie …? Welche Packungen sind erhältlich?»
+– «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»
+– «In Apotheken nur gegen ärztliche Verschreibung.»
+– «In Apotheken ohne ärztliche Verschreibung.»
+– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.»
+
+14.
+
+«Zulassungsinhaberin»
+(Firma und Sitz gemäss Handelsregisterauszug)
+Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt
+werden
+
+15.
+
+«Herstellerin» (fakultativ)
+
+16.
+
+«Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch
+die Arzneimittelbehörde (Swissmedic) geprüft.»
+
+32
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+Anhang 5.227
 (Art. 14)
 
 Anforderungen an die Patienteninformation
@@ -1721,14 +2185,24 @@ Allgemeine Hinweise
 1 Die Textentwürfe müssen unter Einhaltung eines 1,5-Zeilenabstands erstellt und
 
 dem Institut in einer der drei Amtssprachen eingereicht werden.
-2 Die Originaldrucke der Patienteninformation müssen dem Institut in allen drei
+2 Die Patienteninformation ist in den drei Amtssprachen abzufassen. Die Schrift-
 
-Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als
-8-Punkt.
-3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, sind
+grösse darf nicht kleiner sein als 8-Punkt.
+3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, können
 
-Sammeltexte erwünscht, sofern die eindeutige Zuordnung der Information für die
-Patientin oder den Patienten gewährleistet ist.
+Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information für
+die Patientin oder den Patienten gewährleistet ist.
+4 Die Reihenfolge der Rubriken 1 und 2a–2b kann auf Antrag hin ausgetauscht
+
+werden.
+5 Die Rubrik 14 kann auch im Anschluss an die drei Sprachversionen der Patienten-
+
+information aufgeführt werden.
+6 Erläuternde Angaben zu den unter Ziffer 3 genannten Rubriken sind nur zulässig,
+
+soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen,
+für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht
+widersprechen.
 
 2
 
@@ -1743,194 +2217,286 @@ Anforderungen
 
 Reihenfolge
 
-Titel / Fixtext
+Titel/Fixtext
 
 1.
 
 «Information für Patientinnen und Patienten»
-«Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
-Informationen.
-Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt
-verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in
-der Apotheke oder Drogerie bezogen. Wenden Sie das Arzneimittel
-gemäss Packungsbeilage beziehungsweise nach Anweisung des Arztes
-oder des Apothekers bzw. der Ärztin oder der Apothekerin, um den
-grössten Nutzen zu haben.
-Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
-nochmals lesen.»
+Für verschreibungspflichtige Arzneimittel:
+«Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel
+einnehmen bzw. anwenden.
 
-24
+27
 
-Arzneimittel-Zulassungsverordnung
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+33
 
 812.212.22
 
 Reihenfolge
 
-Titel / Fixtext
+Heilmittel
+
+Titel/Fixtext
+
+Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie
+dürfen es nicht an andere Personen weitergeben. Auch wenn diese die
+gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden.
+Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
+nochmals lesen.»
+Für nicht verschreibungspflichtige Arzneimittel:
+«Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
+Informationen.
+Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder
+Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche
+Verschreibung in der Apotheke (oder Drogerie*) bezogen. Wenden Sie
+das Arzneimittel gemäss Packungsbeilage beziehungsweise nach
+Anweisung des Arztes, des Apothekers (oder Drogisten*) bzw. der
+Ärztin, der Apothekerin (oder Drogistin*) an, um den grössten Nutzen
+zu haben.
+Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
+nochmals lesen.»
+* nur bei Präparaten der Abgabekategorie D
 
 2a.
 
-... (Name des Präparates)
+… (Name des Präparates), galenische Form
 
 2b.
 
 «Homöopathisches Arzneimittel (Homöopathisch-spagyrisches
 Arzneimittel)» oder
+«Anthroposophisches Arzneimittel» oder
 «Arzneimittel auf Grundlage anthroposophischer Erkenntnis»
+Erwähnung von 2b fakultativ, wenn gleichzeitig Bestandteil von 2a
 
 3.
 
-«Was ist ... und wann wird es angewendet?»
+«Wann wird … angewendet?»
 Für verschreibungspflichtige Arzneimittel:
-«Gemäss homöopathischem Arzneimittelbild kann ... auf Verschreibung
-Ihres Arztes oder Ihrer Ärztin bei ... angewendet werden.»
-«Gemäss der anthroposophischen Menschen- und Naturkenntnis kann ...
-auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für ...
+«Gemäss homöopathischem Arzneimittelbild kann … auf Verschreibung
+Ihres Arztes oder Ihrer Ärztin bei … angewendet werden.»
+«Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann
+… auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für …
 angewendet werden.»
 Für nicht verschreibungspflichtige Arzneimittel:
-«Gemäss homöopathischem Arzneimittelbild kann ... bei ... angewendet
-werden.»
+«Gemäss homöopathischem Arzneimittelbild kann … bei …
+angewendet werden.»
 «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann
-... bei/zur/für ... angewendet werden.»
+… bei/zur/für … angewendet werden.»
 
-4.
-
-«Was sollte dazu beachtet werden?»
-«Wenn Ihnen Ihr Arzt oder Ihre Ärztin andere Arzneimittel verschrieben
-hat, fragen Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder
-Apothekerin, ob ... gleichzeitig eingenommen werden darf.»
-
-5./6.
-
-«Wann darf ... nicht oder nur mit Vorsicht angewendet werden?»
-Falls Kontraindikationen oder Vorsichtsmassnahmen bekannt sind:
-«... darf nicht angewendet werden bei ...»
-Bei alkoholhaltigen homöopathischen oder anthroposophischen
-Arzneimitteln: Hinweise nach Anhang 2, Ziffern 22 und 23
-Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden
-sind:
-«Bis heute sind keine Anwendungseinschränkungen bekannt.
-Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.»
-«Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre
-Ärztin, Apothekerin (oder Drogistin*), wenn Sie
-– an andern Krankheiten leiden,
-– Allergien haben oder
-– andere Arzneimittele (auch selbstgekaufte!) einnehmen oder äusserlich anwenden (bei Externa)!»
-* nur bei Präparaten der Abgabekategorie D
-
-25
-
-812.212.22
-
-Heilmittel
-
-Reihenfolge
-
-Titel / Fixtext
-
-7.
-
-«Darf ... während einer Schwangerschaft oder in der Stillzeit
-eingenommen/angewendet werden?»
-«Auf Grund der bisherigen Erfahrungen ist bei bestimmungsgemässer
-Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
-auf Arzneimittel verzichten oder den Arzt oder den Apotheker bzw. die
-Ärztin oder die Apothekerin um Rat fragen.»
-Vorbehalten bleiben in Einzelfällen strengere Hinweise
-
-8.
-
-«Wie verwenden Sie...?»
-«Falls vom Arzt oder der Ärztin nicht anders verschrieben ... Wenn Sie
-glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen
-Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder
-Apothekerin.»
-Bei verschreibungspflichtigen Injektionspräparaten, die vom Arzt oder
-der Ärztin direkt angewendet werden:
-«Dosierung/Anwendung: ...»
-
-9.
-
-«Welche Nebenwirkungen kann ... haben?»
-«Folgende Nebenwirkungen können bei der Einnahme oder Anwendung
-von ... auftreten: ...»
-Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
-wählen:
-«Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
-«Wenn Sie Nebenwirkungen bemerken, die hier nicht beschrieben sind,
-sollten Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder Apothekerin
-informieren.»
-Für homöopathische Arzneimittel:
-«Bei Einnahme von homöopathischen Arzneimitteln können sich die
-Beschwerden vorübergehend verschlimmern (Erstverschlimmerung).
-Bei andauernder Verschlechterung setzen Sie ... ab und informieren Sie
-Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin
-(oder Drogistin*).
-* nur bei Präparaten der Abgabekategorie D
-
-26
+34
 
 Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-Titel / Fixtext
+812.212.22
+
+Titel/Fixtext
+
+Für nach Art. 17 Abs. 2 KPAV zugelassene Arzneimittel:
+Gemäss homöopathischem Arzneimittelbild (gemäss der anthroposophischen Menschen- und Naturerkenntnis) wird individuell, d.h., auf
+die Bedürfnisse des jeweiligen Patienten bzw. der jeweiligen Patientin
+abgestimmt, angewendet. Eine Angabe, bei welchen Krankheiten und
+Beschwerden das vorliegende Arzneimittel angewendet werden kann, ist
+daher nicht möglich.
+4.
+
+«Was sollte dazu beachtet werden?»
+«Wenn Ihnen Ihr Arzt oder Ihre Ärztin andere Arzneimittel verschrieben
+hat, fragen Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder
+Apothekerin, ob … gleichzeitig eingenommen/angewendet werden
+darf.»
+Hinweis für Diabetiker, falls der Zuckergehalt pro Einzeldosis dies
+erfordert: «… Broteinheiten/Brotwert»
+
+5./6.
+
+«Wann darf … nicht oder nur mit Vorsicht eingenommen/
+angewendet werden?»
+Bei alkoholhaltigen homöopathischen oder anthroposophischen Arzneimitteln: Hinweise nach Anhang 2 Ziffer 22
+Falls zutreffend:
+«Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit
+und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!»
+Bei Arzneimitteln, die einen Azofarbstoff enthalten1:
+«Patientinnen und Patienten, die auf Azofarbstoffe, Acetylsalicylsäure
+sowie Rheuma- und Schmerzmittel (Prostaglandinhemmer) überempfindlich reagieren, sollen … nicht anwenden.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
+Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden
+sind:
+«Bis heute sind keine Anwendungseinschränkungen bekannt. Bei
+bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.»
+«Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre
+Ärztin, Apothekerin (oder Drogistin*), wenn Sie
+– an andern Krankheiten leiden,
+– Allergien haben oder
+– andere Arzneimittel (auch selbst gekaufte!) einnehmen/2 einnehmen
+oder äusserlich anwenden!»
+* nur bei Präparaten der Abgabekategorie D
+
+35
+
+812.212.22
+
+Reihenfolge
+
+Heilmittel
+
+Titel/Fixtext
+2 bei Externa und in spezifischen Fällen
+
+7.
+
+«Darf … während einer Schwangerschaft oder in der Stillzeit
+eingenommen/angewendet werden?»
+Falls zutreffend:
+«Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer
+Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
+auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*)
+bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.»
+* nur bei Präparaten der Abgabekategorie D
+
+Vorbehalten bleiben in Einzelfällen, z.B. alkoholhaltige Arzneimittel,
+strengere Hinweise
+8.
+
+«Wie verwenden Sie …?»
+Bei verschreibungspflichtigen Arzneimitteln:
+«Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie
+glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie
+mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder Apothekerin.»
+Bei verschreibungspflichtigen Injektionspräparaten, die vom Arzt oder
+der Ärztin direkt angewendet werden:
+«Dosierung/Anwendung: …»
+Bei nicht verschreibungspflichtigen Arzneimitteln:
+«Halten Sie sich an die in der Packungsbeilage angegebene oder vom
+Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben,
+das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit
+Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,
+Apothekerin (oder Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
+
+9.
+
+«Welche Nebenwirkungen kann … haben?»
+«Wenn Sie Nebenwirkungen bemerken, die hier nicht beschrieben sind,
+sollten Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin,
+Apothekerin (oder Drogistin*) informieren.»
+* nur bei Präparaten der Abgabekategorie D
+
+Für homöopathische Arzneimittel:
+«Bei Einnahme von homöopathischen Arzneimitteln können sich die
+Beschwerden vorübergehend verschlimmern (Erstverschlimmerung).
+36
+
+Arzneimittel-Zulassungsverordnung
+
+Reihenfolge
+
+812.212.22
+
+Titel/Fixtext
+
+Bei andauernder Verschlechterung setzen Sie … ab und informieren Sie
+Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin
+(oder Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
+
+Bei Arzneimitteln die einen Azofarbstoff enthalten1:
+«Kann Überempfindlichkeitsreaktionen der Haut- und Atmungsorgane
+auslösen, insbesondere bei Patientinnen oder Patienten mit Asthma,
+Nesselfieber (chronischer Urtikaria) oder mit Überempfindlichkeit auf
+Acetylsalicylsäure und andere Rheuma- und Schmerzmittel.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
+Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
+wählen:
+«Für … sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
+«Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren
+Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin
+(oder Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
 
 10.
 
 «Was ist ferner zu beachten?»
+«Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP›
+bezeichneten Datum verwendet werden.»1
+1 Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «verwendbar bis
+…» aufgedruckt ist.
+
+Lagerungshinweis. Kinderwarnung.
+«Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*)
+bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). 2 Diese Personen
+verfügen über die ausführliche Fachinformation.»
+* nur bei Präparaten der Abgabekategorie D
+2 Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine
+Patienteninformation haben.
+
+Bei alkoholhaltigen homöopathischen oder anthroposophischen Arzneimitteln: Hinweise nach Anhang 2 Ziffer 23
+11.
+
+«Was ist in … enthalten?»
+Bezeichnung der wirksamen Bestandteile in den drei Amtssprachen.
+In begründeten Fällen kann die neulateinische Deklaration verwendet
+werden. Galenische Form und Wirkstoff mit Mengenangabe pro Einheit.
+
+37
 
 812.212.22
 
-«Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP›
-bezeichneten Datum verwendet werden.» Dieser Hinweis kann entfallen,
-wenn auf dem Behälter der Vermerk «verwendbar bis ...» aufgedruckt
-ist.
-11.
+Reihenfolge
 
-«Was ist in ... enthalten?»
-Bezeichnung der wirksamen Bestandteile in den drei Amtssprachen.
-In begründeten Ausnahmefällen kann die lateinische Bezeichnung
-verwendet werden. Galenische Form und Zusammensetzung pro Einheit.
+Heilmittel
+
+Titel/Fixtext
+
 Falls zutreffend:
 «Dieses Präparat enthält zusätzlich Hilfsstoffe.»
 (Deklarationspflichtige Hilfsstoffe in allgemein verständlichen Rubriken
-inkl. E-Nummern)
-
+inkl. E-Nummern sowie andere als die im HAB/in der Pharmakopöe
+vorgesehene Hilfsstoffe)
+Bei alkoholhaltigen homöopathischen und anthroposophischen Arzneimitteln: Hinweis nach Anhang 2 Ziffer 21 Absatz 1 Buchstabe f, Absatz 2
+Buchstabe e und Absatz 3 Buchstabe e
 12.
 
-(Zulassungsvermerk)
+«Zulassungsnummer»
+Zulassungsnummer (Swissmedic)
 
 13.
 
-«Wo erhalten Sie ...? Welche Packungen sind erhältlich?»
-«In Apotheken gegen ärztliche Verschreibung, das nur zum einmaligen
-Bezug berechtigt.»
+«Wo erhalten Sie …? Welche Packungen sind erhältlich?»
+– «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»
 – «In Apotheken nur gegen ärztliche Verschreibung.»
 – «In Apotheken ohne ärztliche Verschreibung.»
 – «In Apotheken und Drogerien, ohne ärztliche Verschreibung.»
 
 14.
 
-(Zulassungsinhaberin)
+«Zulassungsinhaberin»
+(Firma und Sitz gemäss Handelsregisterauszug)
+Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt
+werden.
 
 15.
 
-(Herstellerin) fakultativ
+«Herstellerin» (fakultativ)
 
 16.
 
-«Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
-die Arzneimittelbehörde geprüft.»
+«Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch
+die Arzneimittelbehörde (Swissmedic) geprüft.»
 
-27
+38
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
-
-Anhang 5.3
+Anhang 5.328
 (Art. 14)
 
 Anforderungen an die Patienteninformation
@@ -1942,14 +2508,24 @@ Allgemeine Hinweise
 1 Die Textentwürfe müssen unter Einhaltung eines 1,5-Zeilenabstands erstellt und
 
 dem Institut in einer der drei Amtssprachen eingereicht werden.
-2 Die Originaldrucke der Patienteninformation müssen dem Institut in allen drei
+2 Die Patienteninformation ist in den drei Amtssprachen abzufassen. Die Schrift-
 
-Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als
-8-Punkt.
-3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, sind
+grösse darf nicht kleiner sein als 8-Punkt.
+3 Für Arzneimittel, die in mehreren Darreichungsformen abgegeben werden, können
 
-Sammeltexte erwünscht, sofern die eindeutige Zuordnung der Information für die
-Patientin oder den Patienten gewährleistet ist.
+Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information für
+die Patientin oder den Patienten gewährleistet ist.
+4 Die Reihenfolge der Rubriken 1 und 2a–2b kann auf Antrag hin ausgetauscht
+
+werden.
+5 Die Rubrik 14 kann auch im Anschluss an die drei Sprachversionen der Patienten-
+
+information aufgeführt werden.
+6 Erläuternde Angaben zu den unter Ziffer 4 genannten Rubriken sind nur zulässig,
+
+soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen,
+für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht
+widersprechen.
 
 2
 
@@ -1966,13 +2542,24 @@ Veröffentlichung
 Sofern das Institut die Patienteninformation nicht selbst publiziert, hat die Gesuchstellerin dem Institut die durch sie veranlasste Veröffentlichung der Texte unter
 Angabe von Quelle und Datum zu bestätigen.
 
+28
+
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+39
+
+812.212.22
+
 4
+
+Heilmittel
 
 Anforderungen
 
 Reihenfolge
 
-Titel / Fixtext
+Titel/Fixtext
 
 1.
 
@@ -1980,73 +2567,103 @@ Titel / Fixtext
 Für verschreibungspflichtige Arzneimittel:
 «Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel
 einnehmen bzw. anwenden.
+Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie
+dürfen es nicht an andere Personen weitergeben. Auch wenn diese die
+gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden.
 Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
-nochmals lesen. Dieses Arzneimittel ist Ihnen persönlich verschrieben
-worden, und Sie sollten es nicht an andere Personen weitergeben. Auch
-wenn diese die gleichen Krankheitssymptome haben wie Sie, könnte
-ihnen das Arzneimittel schaden.»
+nochmals lesen.»
+Für nicht verschreibungspflichtige Arzneimittel:
+«Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
+Informationen.
+Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder
+Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche
+Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das
+Arzneimittel gemäss Packungsbeilage beziehungsweise nach Anweisung
+des Arztes, Apothekers (oder Drogisten*) bzw. der Ärztin, Apothekerin
+(oder Drogistin*) an, um den grössten Nutzen zu haben.
+Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
+nochmals lesen.»
+* nur bei Präparaten der Abgabekategorie D
 
-28
+2a.
+
+… (Name des Präparates), galenische Form
+
+2b.
+
+«Pflanzliches Arzneimittel»
+Erwähnung von 2b fakultativ, wenn gleichzeitig Bestandteil von 2a
+
+3.
+
+«Was ist … und wann wird es angewendet?»
+Wenn pharmakologische Eigenschaften aufgezählt werden sollen und
+kein klinisch kontrollierter Wirksamkeitsnachweis besteht:
+– «(den enthaltenen Pflanzen) werden traditionsgemäss … (z.B. harntreibende) Eigenschaften zugeschrieben.»
+– «(Name des Präparates) … wird verwendet bei …»
+Wenn ein klinisch kontrollierter Wirksamkeitsnachweis besteht, können
+die Eigenschaften der Pflanzen resp. des Präparates in folgender Weise
+erwähnt werden:
+– «(die enthaltenen Pflanzen) wirken bei …»
+«(Präparat XY) wirkt bei …»
+Bei verschreibungspflichtigen Arzneimitteln:
+«Auf Verschreibung des Arztes oder der Ärztin.»
+
+40
 
 Arzneimittel-Zulassungsverordnung
 
 Reihenfolge
 
-812.212.22
-
-Titel / Fixtext
-
-Für nicht verschreibungspflichtige Arzneimittel:
-«Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige
-Informationen.
-Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder
-Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das
-Arzneimittel gemäss Packungsbeilage beziehungsweise nach Anweisung
-des Arztes oder Apothekers bzw. der Ärztin oder Apothekerin an, um
-den grössten Nutzen zu haben.
-Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später
-nochmals lesen.»
-2a.
-
-... (Name des Präparates)
-
-2b.
-
-«Pflanzliches Arzneimittel»
-
-3.
-
-«Was ist ... und wann wird es angewendet?»
-Wenn pharmakologische Eigenschaften aufgezählt werden sollen und
-kein klinisch kontrollierter Wirksamkeitsnachweis besteht:
-– «(den enthaltenen Pflanzen) werden traditionsgemäss ... (z.B. harntreibende) Eigenschaften zugeschrieben.»
-– «(Name des Präparates) ... wird verwendet bei ...»
-Wenn ein klinisch kontrollierter Wirksamkeitsnachweis besteht, können
-die Eigenschaften der Pflanzen resp. des Präparates in folgender Weise
-erwähnt werden:
-– «(die enthaltenen Pflanzen) wirken bei ...»
-– «(Präparat XY) wirkt bei ...»
+Titel/Fixtext
 
 4.
 
 «Was sollte dazu beachtet werden?»
 
+812.212.22
+
+Hinweis für Diabetiker, falls der Zuckergehalt pro Einzeldosis dies
+erfordert: «… Broteinheiten/Brotwert»
 5./6.
 
-«Wann darf ... nicht oder nur mit Vorsicht angewendet werden?»
+«Wann darf … nicht oder nur mit Vorsicht eingenommen/
+angewendet werden?»
+Bei alkoholhaltigen pflanzlichen Arzneimitteln:
+Hinweise nach Anhang 2, Ziffer 22
+Falls zutreffend:
+«Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit
+und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!»
+Bei Arzneimitteln, die einen Azofarbstoff enthalten1:
+«Patientinnen und Patienten, die auf Azofarbstoffe, Acetylsalicylsäure
+sowie Rheuma- und Schmerzmittel (Prostaglandinhemmer) überempfindlich reagieren, sollen … nicht anwenden.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
 Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden
 sind:
-«Bis heute sind keine Anwendungseinschränkungen bekannt.
-Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.»
+«Bis heute sind keine Anwendungseinschränkungen bekannt. Bei
+bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.»
 «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre
 Ärztin, Apothekerin (oder Drogistin*), wenn Sie
 – an andern Krankheiten leiden,
 – Allergien haben oder
-– andere Arzneimittel (auch selbstgekaufte!) einnehmen oder äusserlich
-anwenden (bei Externa)!»
+– andere Arzneimittel (auch selbst gekaufte!) einnehmen/2 einnehmen
+oder äusserlich anwenden!»
+* nur bei Präparaten der Abgabekategorie D
+2 bei Externa und in spezifischen Fällen
+
+7.
+
+«Darf … während einer Schwangerschaft oder in der Stillzeit
+eingenommen/angewendet werden?»
+Falls zutreffend:
+«Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer
+Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
+auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*)
+bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.»
 * nur bei Präparaten der Abgabekategorie D
 
-29
+41
 
 812.212.22
 
@@ -2054,52 +2671,56 @@ Reihenfolge
 
 Heilmittel
 
-Titel / Fixtext
+Titel/Fixtext
 
-Bei alkoholhaltigen pflanzlichen Arzneimitteln:
-Hinweise nach Anhang 2, Ziffern 22 und 23
-7.
-
-«Darf ... während einer Schwangerschaft oder in der Stillzeit
-eingenommen/angewendet werden?»
-«Auf Grund der bisherigen Erfahrungen ist bei bestimmungsgemässer
-Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst
-auf Arzneimittel verzichten oder den Arzt oder den Apotheker bzw. die
-Ärztin oder die Apothekerin um Rat fragen.»
-Bei alkoholhaltigen Arzneimitteln: Hinweise nach Anhang 2, Ziffer 22
-Vorbehalten bleiben in Einzelfällen strengere Hinweise
-
+Vorbehalten bleiben in Einzelfällen, z.B. alkoholhaltige Arzneimittel,
+strengere Hinweise
 8.
 
-«Wie verwenden Sie...?»
+«Wie verwenden Sie …?»
+Bei verschreibungspflichtigen Arzneimitteln:
+«Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie
+glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen
+Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder
+Apothekerin.»
+Bei nicht verschreibungspflichtigen Arzneimitteln:
 «Halten Sie sich an die in der Packungsbeilage angegebene oder vom
-Arzt verschriebene Dosierung.Wenn Sie glauben, das Arzneimittel wirke
-zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker
-(oder Drogisten*) bzw. mit Ihrer Ärztin, Apothekerin (oder
-Drogistin*).»
+Arzt bzw. von der Ärztin verschriebene Dosierung. Wenn Sie glauben,
+das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit
+Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,
+Apothekerin (oder Drogistin*).»
 * nur bei Präparaten der Abgabekategorie D
 
 9.
 
-«Welche Nebenwirkungen kann ... haben?»
-«Folgende Nebenwirkungen können bei der Einnahme oder Anwendung
-von ... auftreten: ...»
+«Welche Nebenwirkungen kann … haben?»
 «Wenn Sie Nebenwirkungen bemerken, die hier nicht beschrieben sind,
 sollten Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder Apothekerin
 informieren.»
+Bei Arzneimitteln, die einen Azofarbstoff enthalten1:
+«Kann Überempfindlichkeitsreaktionen der Haut- und Atmungsorgane
+auslösen, insbesondere bei Patientinnen oder Patienten mit Asthma,
+Nesselfieber (chronischer Urtikaria) oder mit Überempfindlichkeit auf
+Acetylsalicylsäure und andere Rheuma- und Schmerzmittel.»
+1 Dieser Hinweis kann bei Dermatika in der Regel entfallen.
+
 Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu
 wählen:
-«Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
+«Für … sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.»
+«Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren
+Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder
+Drogistin*).»
+* nur bei Präparaten der Abgabekategorie D
 
 10.
 
 «Was ist ferner zu beachten?»
 «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP›
-bezeichneten Datum verwendet werden.» Dieser Hinweis kann entfallen,
-wenn auf dem Behälter der Vermerk «verwendbar bis ...» aufgedruckt
-ist.
+bezeichneten Datum verwendet werden.»1
+1 Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «verwendbar bis
+…» aufgedruckt ist.
 
-30
+42
 
 Arzneimittel-Zulassungsverordnung
 
@@ -2107,58 +2728,187 @@ Reihenfolge
 
 812.212.22
 
-Titel / Fixtext
+Titel/Fixtext
 
+Lagerungshinweis. Kinderwarnung.
 «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*)
-bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). Diese Personen
-verfügen über die ausführliche Fachinformation.»1
+bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). 2Diese Personen
+verfügen über die ausführliche Fachinformation.»
 * nur bei Präparaten der Abgabekategorie D
-1 Dieser Hinweis entfällt bei Präparaten, die nur eine Patienteninformation haben
+2 Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine
+Patienteninformation haben.
 
+Bei alkoholhaltigen pflanzlichen Arzneimitteln: Hinweise nach Anhang ,
+Ziffer 23
 11.
 
-«Was ist in ... enthalten?»
-Bezeichnung der pflanzlichen wirksamen Bestandteile in den drei Amtssprachen. Galenische Form und Wirkstoffmenge pro Einheit.
-Die lateinische Form kann auf Antrag in Ausnahmefällen verwendet
-werden.
+«Was ist in … enthalten?»
+Bezeichnung der pflanzlichen wirksamen Bestandteile in den drei Amtssprachen. Galenische Form und Wirkstoff mit Mengenangabe pro Einheit. Die neulateinische Deklaration kann auf Antrag in begründeten
+Fällen verwendet werden.
 Falls zutreffend:
 «Dieses Präparat enthält zusätzlich Hilfsstoffe.»
 (Deklarationspflichtige Hilfsstoffe in allgemein verständlichen Rubriken
 inkl. E-Nummern)
+Bei alkoholhaltigen pflanzlichen Arzneimitteln: Hinweis nach Anhang 2
+Ziffer 21 Absatz 1 Buchstabe f, Absatz 2 Buchstabe e und Absatz 3
+Buchstabe e
 
 12.
 
-(Zulassungsvermerk)
+«Zulassungsnummer»
+Zulassungsnummer (Swissmedic)
 
 13.
 
-«Wo erhalten Sie ...? Welche Packungen sind erhältlich?»
-«In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen
-Bezug berechtigt.»
+«Wo erhalten Sie …? Welche Packungen sind erhältlich?»
+– «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»
 – «In Apotheken nur gegen ärztliche Verschreibung.»
 – «In Apotheken ohne ärztliche Verschreibung.»
 – «In Apotheken und Drogerien, ohne ärztliche Verschreibung.»
 
 14.
 
-(Zulassungsinhaberin)
+«Zulassungsinhaberin»
+(Firma und Sitz gemäss Handelsregisterauszug)
+Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt
+werden
 
 15.
 
-(Herstellerin) fakultativ
+«Herstellerin» (fakultativ)
 
 16.
 
-«Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch
-die Arzneimittelbehörde geprüft.»
-
-31
+«Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch
+die Arzneimittelbehörde (Swissmedic) geprüft.»
+43
 
 812.212.22
 
 Heilmittel
 
-Anhang 6
+Anhang 5.429
+(Art. 14)
+
+Anforderungen an die Patienteninformation für Arzneimittel
+der asiatischen Medizin ohne Indikation
+1
+
+Allgemeine Hinweise
+
+Als Patienteninformation für asiatische Arzneimittel ohne Indikation, welche
+gestützt auf Artikel 27 KPAV30 gemeldet werden, muss der unter Ziffer 2 aufgeführte Fixtext erstellt werden, in den drei Amtssprachen verfügbar sein und entweder der Packung dreisprachig beiliegen oder dem Patienten bzw. der Patientin von
+der abgabeberechtigten Person in der jeweils benötigten Sprache ausgehändigt
+werden. Die Schriftgrösse der Patienteninformation darf nicht kleiner sein als
+8-Punkt.
+
+2
+
+Anforderungen
+
+Inhalt des Fixtextes:
+Information für Patientinnen und Patienten
+Traditionelles chinesisches [bzw. tibetisches oder ayurvedisches] Arzneimittel zur
+Anwendung nach den Therapieprinzipien der chinesischen [bzw. tibetischen oder
+ayurvedischen] Medizin. Anwendung und Sicherheit beruhen ausschliesslich auf
+traditioneller Erfahrung und wurden nicht behördlich geprüft. Das Arzneimittel soll
+daher nur auf Verschreibung oder Empfehlung einer speziell in der chinesischen
+[bzw. tibetischen oder ayurvedischen] Medizin ausgebildeten Fachperson verwendet
+werden.
+Wann wird dieses Arzneimittel angewendet?
+Sie haben dieses Arzneimittel auf Verschreibung oder Empfehlung Ihres in der
+chinesischen [bzw. tibetisches oder ayurvedisches] Medizin ausgebildeten Arztes
+oder Therapeuten bzw. Ärztin oder Therapeutin erhalten. Wenden Sie das Arzneimittel genau nach den Anweisungen der für die Verschreibung resp. die Abgabe
+verantwortlichen Fachperson (Arzt, Therapeut, Apotheker oder Drogist bzw. Ärztin,
+Therapeutin, Apothekerin oder Drogistin) an.
+Was sollte bei der Anwendung beachtet werden?
+Wechselwirkungen mit anderen Arzneimitteln können vorkommen. Informieren Sie
+daher die Sie behandelnde bzw. das Arzneimittel abgebende Fachperson, wenn Sie
+ausser diesem Arzneimittel noch andere verschreibungspflichtige oder selbst
+29
+30
+
+44
+
+Eingefügt durch Ziff. II Abs. 1 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+SR 812.212.24
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+
+gekaufte Arzneimittel einnehmen oder anwenden und auch wenn Sie an anderen
+Krankheiten oder Allergien leiden.
+Wann darf dieses Arzneimittel nicht oder nur mit Vorsicht angewendet
+werden?
+Für die Anwendung bei Kindern muss die Dosierung individuell von einem sowohl
+in der chinesischen [bzw. tibetisches oder ayurvedisches] Medizin wie auch in der
+Behandlung von Kindern erfahrenen Arzt oder Therapeuten bzw. Ärztin oder Therapeutin festgelegt werden. Hierbei werden die Wirkstärke des Arzneimittels und auch
+das Alter und Gewicht des Kindes berücksichtigt. Da der kindliche Organismus
+empfindlich auf die Verabreichung von Arzneimittel reagiert und Veränderungen,
+insbesondere auch Verschlimmerungen des Krankheitszustandes, rasch auftreten
+können, muss die Therapie während der gesamten Dauer vom verantwortlichen Arzt
+oder Therapeuten bzw. der verantwortlichen Ärztin oder Therapeutin überwacht
+werden, um ein rechtzeitiges Eingreifen zu ermöglichen.
+Bei Erwachsenen wenig gravierende unerwünschte Wirkungen wie z.B. Erbrechen
+oder Durchfall können bei Kindern schwerwiegende Konsequenzen haben und sind
+daher sofort dem behandelnden Arzt oder Therapeuten bzw. der Ärztin oder Therapeutin zu melden.
+Bei neu auftretenden Symptomen oder plötzlicher Verschlimmerung der aktuellen
+Symptome informieren Sie unverzüglich Ihren Arzt oder Therapeuten bzw. Ihre
+Ärztin oder Therapeutin.
+Falls Sie unter bekannten Allergien leiden, sollten Sie dieses Arzneimittel nur nach
+Rücksprache mit Ihrem Arzt oder Therapeuten bzw. Ihre Ärztin oder Therapeutin
+verwenden. Bei Leber- oder Nierenproblemen ist die Einnahme dieses Arzneimittels
+nur unter ärztlicher Kontrolle zu empfehlen. Vor einer Operation informieren Sie
+Ihren Arzt bzw. Ihre Ärztin, dass Sie zur Zeit chinesische [bzw. tibetisches oder
+ayurvedisches] Arzneimittel einnehmen.
+Darf dieses Arzneimittel während der Schwangerschaft oder in der Stillzeit
+angewendet werden?
+Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst auf
+Arzneimittel verzichten. Systematische wissenschaftliche Untersuchungen zum
+Nachweis der Unbedenklichkeit der traditionellen asiatischen (chinesischen, tibetischen oder ayurvedischen) Arzneimittel in der Schwangerschaft und Stillzeit wurden
+bisher nicht durchgeführt. Informieren Sie Ihren Arzt oder Therapeuten bzw. Ihre
+Ärztin oder Therapeutin wenn Sie schwanger sind, damit Ihnen Kräuter, die in
+dieser Zeit nicht angewendet werden dürfen, nicht verschrieben oder empfohlen
+werden.
+Wie verwenden Sie dieses Arzneimittel?
+Die Dosierung, welche Ihr Arzt oder Therapeut bzw. Ihre Ärztin oder Therapeutin
+für Sie festgelegt hat, ist auf den Packungstexten des Arzneimittels separat aufgeführt. Halten Sie sich an die verschriebene bzw. empfohlene Dosierung und informieren Sie den Arzt oder Therapeuten bzw. die Ärztin oder Therapeutin wenn Sie
+glauben, das Arzneimittel wirke zu stark oder zu schwach.
+45
+
+812.212.22
+
+Heilmittel
+
+Halten Sie sich für die Anwendung der einzelnen Zubereitungen an die von Ihrem
+Arzt oder Therapeuten bzw. Ihrer Ärztin oder Therapeutin angegebenen Anweisungen.
+Welche Nebenwirkungen kann dieses Arzneimittel haben?
+Auch bei der Anwendung chinesischer [bzw. tibetischer oder ayurvedischer] Arzneimittel können Nebenwirkungen auftreten. Bei bestimmungsgemässer Anwendung
+sind bisher bei einzelnen Mitteln u.a. Übelkeit, Appetitlosigkeit, Schweregefühl im
+Magen, Aufstossen, Verstopfung oder Durchfall, Allergien, Hautausschläge und
+Kopfschmerzen beobachtet worden. Schwerwiegende Nebenwirkungen sind bei
+korrekter Anwendung meistens vermeidbar, sofern die beschriebenen Vorsichtsmassnahmen eingehalten werden. Es ist wichtig, dass Sie aufgetretene Nebenwirkungen der Sie behandelnden oder das Arzneimittel abgebenden Fachperson
+melden.
+Was ist ferner zu beachten?
+Sofern von Ihrem Arzt oder Therapeuten bzw. Ihre Ärztin oder Therapeutin nicht
+anders festgelegt, ist dieses Arzneimittel zur sofortigen Anwendung bestimmt und
+sollte nicht für spätere Erkrankungen aufgehoben werden. Alle Arzneimittel, also
+auch Granulate und Kräuter, sollten trocken, vor Licht geschützt, bei Raumtemperatur (15–25 °C) und für Kinder unzugänglich aufbewahrt werden.
+Das Arzneimittel darf nur bis zu dem auf dem Behälter mit «EXP» bezeichneten
+Datum verwendet werden. [Dieser Hinweis entfällt, wenn auf allen Behältern der
+Vermerk «verwendbar bis» aufgedruckt ist].
+Für weitere Auskünfte wenden Sie sich an die Sie behandelnde bzw. das Arzneimittel abgebende Fachperson.
+Zulassungsinhaberin
+[Firma und Sitz der Zulassungsinhaberin]
+
+46
+
+Arzneimittel-Zulassungsverordnung
+
+812.212.22
+Anhang 631
 (Art. 15)
 
 Anforderungen an die Arzneimittelinformation
@@ -2221,6 +2971,21 @@ Zusammensetzung:
 
 Eigenschaften / Wirkungen
 
+31
+
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
+
+47
+
+812.212.22
+
+Heilmittel
+
+Reihenfolge
+
+Rubrik/Titel/Inhalt
+
 5.
 
 Pharmakokinetik
@@ -2229,14 +2994,6 @@ Pharmakokinetik
 
 Indikationen
 
-32
-
-Arzneimittel-Zulassungsverordnung
-
-Reihenfolge
-
-Rubrik/Titel/Inhalt
-
 7.
 
 Dosierung / Anwendung
@@ -2244,12 +3001,10 @@ Dosierung / Anwendung
 8.
 
 Anwendungseinschränkungen
-
-812.212.22
-
 Gliederung in:
 a. Kontraindikationen
 b. Vorsichtsmassnahmen
+
 9.
 
 Unerwünschte Wirkungen
@@ -2270,28 +3025,31 @@ Sonstige Hinweise
 
 Zulassungsvermerk
 
+13a.
+
+ATCvet Code
+
 14.
 
 Packungen
 
 15.
 
-Zulassungsinhaberin (Herstellerin fakultativ)
+Zulassungsinhaberin (Firma und Sitz gemäss Handelsregisterauszug)
 
 16.
 
 Stand der Information
 
-33
+48
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
-
-Anhang 710
+Anhang 732
 (Art. 22a)
 
-Genehmigungspflichtige Änderungen nach Artikel 10 VAM11
+Genehmigungspflichtige Änderungen nach Artikel 10 VAM33
 1
 
 Begriffe
@@ -2329,40 +3087,39 @@ von Dokumentation,
 
 sicherheitsrelevante Änderungen der Arzneimittelfach- oder Patienteninformation,
 
-4.
-
-die Änderung oder Ergänzung einer Indikation,
-
-5.
-
-die Änderung oder Ergänzung einer Dosierungsempfehlung,
-
+4. und 5. ...
 6.
 
 die Änderung oder Ergänzung einer Zieltierart,
 
 7.
 
-die Änderung einer Absetzfrist.
+die Änderung einer Absetzfrist,
+
+8.
+
+Verlängerung des ergänzenden Erstanmelderschutzes von 3 auf 5 Jahre.
 
 2 Sammelgesuche sind zulässig für Änderungen nach den Ziffern 1, 2 und 3, für die
 
 beiden letzteren jedoch nur, wenn es sich um Sammeltexte handelt.
 
-10
-11
+32
 
-34
+33
 
-Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
-(AS 2002 3660).
+Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002 (AS 2002 3660).
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
 SR 812.212.21
 
-Arzneimittel-Zulassungsverordnung
+49
+
+812.212.22
 
 3
 
-812.212.22
+Heilmittel
 
 Genehmigungspflichtige Änderungen ohne
 wissenschaftliche Begutachtung
@@ -2409,22 +3166,25 @@ Ausland. Neu zusätzlich auch für den Vertrieb in der Schweiz,
 
 9.
 
-Übertragung der Zulassung, Änderung des Namens oder Domizils der Zulassungsinhaberin.
+Übertragung der Zulassung, Änderung des Namens, Sitzes oder Domizils
+der Zulassungsinhaberin,
 
+10. Änderung des Packmaterials, sofern es sich nicht um eine meldepflichtige
+Änderung nach Anhang 8 handelt,
+11. Anpassung der Abgabekategorie eines Arzneimittels an die Stoffliste.
 2 Sammelgesuche sind zulässig, für die ersten beiden Ziffern, jedoch nur, wenn es
 
 sich um Sammeltexte handelt.
 
-35
+50
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
-
-Anhang 812
+Anhang 834
 (Art. 22a)
 
-Meldepflichtige Änderungen nach Artikel 11 VAM13
+Meldepflichtige Änderungen nach Artikel 11 VAM35
 1
 
 Begriffe
@@ -2447,11 +3207,9 @@ Meldepflichtige Änderungen
 
 Regulatorische Änderungen
 
-12
+34
 
-13
-
-36
+35
 
 1.
 
@@ -2482,21 +3240,23 @@ mit identischem Text,
 
 Anpassung der Arzneimittelfach- und Patienteninformation eines Co-Marketing-Arzneimittels an sein Basispräparat mit identischem Text,
 
-7.
-
-Streichung, Aufnahme oder Änderung der Bezeichnung der Auslieferfirma
-auf den Packungselementen,
-
 Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002 (AS 2002 3660). Fassung
 gemäss Ziff. I der V des Instituts vom 31. März 2005, in Kraft seit 1. Juni 2005
 (AS 2005 2129).
 SR 812.212.21
 
-Arzneimittel-Zulassungsverordnung
-
-8.
+51
 
 812.212.22
+
+Heilmittel
+
+7.
+
+Streichung, Aufnahme oder Änderung der Bezeichnung der Auslieferfirma
+auf den Packungselementen,
+
+8.
 
 Änderung des ATC-Codes,
 
@@ -2530,12 +3290,11 @@ die Spezifikationen eines Ausgangsstoffs oder eines Zwischenprodukts zur
 Herstellung eines Wirkstoffs. Vorbehalten bleibt Absatz 5,
 21. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
 die Spezifikationen eines Wirkstoffs. Bei Aufnahme einer zusätzlichen Prüfung bleibt Absatz 5 vorbehalten,
+52
 
-37
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
 
 22. geringfügige Änderung des Prüfverfahrens für einen Wirkstoff oder eines
 genehmigten Prüfverfahrens für einen Ausgangsstoff, ein Zwischenprodukt
@@ -2557,19 +3316,18 @@ einem TSE-Risikomaterial auf ein pflanzliches oder synthetisches Material,
 30. geringfügige Änderung in der Herstellung von Hilfsstoffen, die nicht einem
 Arzneibuch entsprechen und die in den Originalunterlagen beschrieben wurden,
 Änderung Pharmakopöe
-31. Änderung bei Wirkstoffen zur Erzielung der Übereinstimmung mit der Pharmacopoea Europaea, der Pharmacopoea Helvetica oder einem anderen
-anerkannten Arzneibuch bei neu aufgenommenen Wirkstoffen oder Aktualisierungen,
+31. Änderung bei Wirkstoffen zur Erzielung der Übereinstimmung mit der Pharmacopoea Europaea, der Pharmacopoea Helvetica oder einem anderen anerkannten Arzneibuch bei neu aufgenommenen Wirkstoffen oder Aktualisierungen,
 32. Änderung bei Hilfsstoffen zur Erzielung der Übereinstimmung mit der Pharmacopoea Europaea, der Pharmacopoea Helvetica oder einem anderen anerkannten Arzneibuch bei neu aufgenommenen Hilfsstoffen,
 Änderung verwendungsfertiger Arzneimittel
 33. Einengung der Spezifikationen oder Aufnahme einer zusätzlichen Prüfung in
 die Spezifikationen der Primärverpackung eines Arzneimittels,
 34. Änderung des Prüfverfahrens für die Primärverpackung,
 
-38
-
-Arzneimittel-Zulassungsverordnung
+53
 
 812.212.22
+
+Heilmittel
 
 35. Änderung an einem Bestandteil des Verpackungsmaterials, der nicht mit
 dem Arzneimittel in Berührung kommt (etwa die Farbe des Flip-offVerschlusses, der Farbringcode auf Ampullen, eine Änderung des Nadelschutzes [anderer Kunststoff]),
@@ -2598,11 +3356,11 @@ Bestandteil der Primärverpackung ist (Spacer für Dosierinhalatoren ausgeschlos
 47. Änderung der Spezifikationen für eine Mess- oder Verabreichungsvorrichtung für Tierarzneimittel,
 48. Änderung des Prüfverfahrens für eine Mess- oder Verabreichungsvorrichtung für Tierarzneimittel.
 
-39
+54
+
+Arzneimittel-Zulassungsverordnung
 
 812.212.22
-
-Heilmittel
 
 2 Wird eine meldepflichtige Änderung eingereicht, die als direkte Folge weitere
 
@@ -2619,19 +3377,23 @@ den Packungselementen aufgeführt ist.
 Produkte aus Blut und Blutplasma, immunologische Arzneimittel sowie Arzneimittel, die mit Hilfe rekombinanter Technologie, Hybridomen und monoklonalen Antikörpern hergestellt werden, sowie Arzneimittel für neuartige Therapien, basierend
 auf Methoden des Gentransfers (Gentherapeutika), ausgenommen.
 
-40
-
-Arzneimittel-Zulassungsverordnung
+55
 
 812.212.22
-Anhang 914
+
+Heilmittel
+
+Anhang 936
 (Art. 22a)
 
-Wesentliche Änderungen nach Artikel 12 VAM15
+Wesentliche Änderungen nach Artikel 12 VAM37
 Als wesentliche Änderungen, welche die Durchführung eines neuen Zulassungsverfahrens des Arzneimittels erfordern, gelten:
 
-14
-15
+36
+
+37
+
+56
 
 1.
 
@@ -2651,16 +3413,17 @@ die Änderung oder Ergänzung von Dosierungen (= Dosierungsstärken),
 
 5.
 
-die Änderung oder Ergänzung eines Applikationsweges.
+die Änderung oder Ergänzung eines Applikationsweges,
 
-Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002, in Kraft seit 1. Nov. 2002
-(AS 2002 3660).
+6.
+
+die Änderung und Ergänzung einer Indikation,
+
+7.
+
+die Änderung und Ergänzung einer Dosierungsempfehlung.
+
+Eingefügt durch Ziff. II der V des Instituts vom 12. Sept. 2002 (AS 2002 3660).
+Bereinigt gemäss Ziff. II Abs. 3 der V des Instituts vom 22. Juni 2006, in Kraft seit
+1. Okt. 2006 (AS 2006 3587).
 SR 812.212.21
-
-41
-
-812.212.22
-
-42
-
-Heilmittel
