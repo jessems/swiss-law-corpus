@@ -3,194 +3,173 @@ jurisdiction: "LU"
 number: "539e"
 title: "Rahmenreglement für die Institute der Universität Luzern"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/52718/de"
+version: "2006-10-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539e/versions/2319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9905"
-format: "pdf"
+format: "lexwork"
 ---
 
-Rahmenreglement
-für die Institute der Universität Luzern
-vom 9. April 2003 *
+539e
+
+Rahmenreglement<br>für die Institute der Universität Luzern
+
+vom 09.04.2003 (Stand 01.10.2006)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1e des Universitätsgesetzes vom 17. Januar 2000 1 ,
+
+gestützt auf § 16 Absatz 1e des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### § 1 Gegenstand und Geltungsbereich
 
-Vorliegendes Rahmenreglement stellt Mindestvorschriften für die inhaltliche und formale Gestaltung der
-einzelnen Institutsreglemente im Sinne von § 21 des Universitätsstatuts 2 auf.
-§2
+<sup>1</sup> Vorliegendes Rahmenreglement stellt Mindestvorschriften für die inhaltliche und formale Gestaltung der einzelnen Institutsreglemente im Sinne von § 21 des Universitätsstatuts[^2] auf.
 
-Begriffe
+###### § 2 Begriffe
 
-Als Institute im Sinne dieses Reglements gelten
-a.
+<sup>1</sup> Als Institute im Sinne dieses Reglements gelten
 
-ausschliesslich von der Universität getragene Institute ohne Drittbeteiligung,
+- a. ausschliesslich von der Universität getragene Institute ohne Drittbeteiligung,
+- b. Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen.
 
-b. Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen.
+# 2 Gründung und Organisation neuer Institute
 
-II. Gründung und Organisation neuer Institute
-§3
+###### § 3 Gründung
 
-Gründung
+<sup>1</sup> Die Gründung neuer Institute erfolgt gemäss § 16 Universitätsgesetz[^3] durch den Universitätsrat.
 
-1
+<sup>2</sup> … \*
 
-Die Gründung neuer Institute erfolgt gemäss § 16 Universitätsgesetz 3 durch den Universitätsrat.
+###### § 4 Organisationsform
 
-2
+<sup>1</sup> Die Institute sind gemäss § 12 Universitätsgesetz öffentlich-rechtlich und als Organisationseinheiten der Universität zu organisieren.
 
-Der Senat genehmigt deren Reglemente zuhanden des Universitätsrats.
+###### § 5 Zuordnung
 
-§4
+<sup>1</sup> Die Institute sind einer oder mehreren Fakultäten zuzuordnen.
 
-Organisationsform
+<sup>2</sup> Im Falle der Zuordnung zu mehreren Fakultäten wird das Institut einer dieser Fakultäten administrativ unterstellt.
 
-Die Institute sind gemäss § 12 Universitätsgesetz öffentlich-rechtlich und als Organisationseinheiten der
-Universität zu organisieren.
-§5
-1
+###### § 5a \* Geschäftsleitender Ausschuss
 
-Zuordnung
+<sup>1</sup> Jedes Institut verfügt über einen Geschäftsleitenden Ausschuss. Dieser besteht aus
 
-Die Institute sind einer oder mehreren Fakultäten zuzuordnen.
+- a. dem Präsidenten oder der Präsidentin,
+- b. den Mitgliedern der Institutsleitung, wobei das geschäftsführende Mitglied das Stimmrecht und allfällige weitere Mitglieder beratende Stimme haben,
+- c. einem oder zwei Vertretern oder Vertreterinnen der Dozentenschaft,
+- d. einem oder zwei weiteren fachkundigen Mitgliedern.
 
-Im Falle der Zuordnung zu mehreren Fakultäten wird das Institut einer dieser Fakultäten administrativ
-unterstellt.
-2
+<sup>2</sup> Die Fakultätsversammlung wählt den Präsidenten oder die Präsidentin und die übrigen Mitglieder des Geschäftsleitenden Ausschusses mit Ausnahme der Mitglieder der Institutsleitung. Sie achtet darauf, dass die Mitglieder der Universität Luzern über die Mehrheit der Stimmen verfügen. Die Wahl bedarf der Genehmigung durch den Rektor oder die Rektorin.
 
-§6
+<sup>3</sup> Der Geschäftsleitende Ausschuss
 
-Institutsleitung
+- a. erlässt das Institutsreglement; dieses unterliegt der Genehmigung durch den Rektor oder die Rektorin,
+- b. bestimmt auf Antrag der Institutsleitung Arbeitsprogramm und Arbeitsplan des Instituts und überwacht die gesamte Tätigkeit sowie die Geschäftsführung des Instituts,
+- c. genehmigt Budget, Jahresrechnung und Jahresbericht,
+- d. wählt die Mitglieder der Institutsleitung.
 
-Jedes Institut verfügt über eine Institutsleitung, die aus einem oder einer oder mehreren Direktoren oder
-Direktorinnen beziehungsweise Institutsleitern oder Institutsleiterinnen besteht und deren Wahl der
-Genehmigung durch den Dekan oder die Dekanin der betreffenden Fakultät bedarf.
-1
+###### § 6 Institutsleitung \*
 
-Die Institutsleitung konstituiert sich selbst. Sie kann für die administrative Leitung einen oder mehrere
-Geschäftsführer oder Geschäftsführerinnen bestellen, die nicht der Institutsleitung angehören müssen.
-2
+<sup>1</sup> Jedes Institut verfügt über eine Institutsleitung, die aus einem Direktor oder einer Direktorin oder mehreren Direktoren oder Direktorinnen beziehungsweise Institutsleitern oder Institutsleiterinnen besteht. \*
 
-3
+<sup>2</sup> Die Institutsleitung konstituiert sich selbst. Sie kann für die administrative Leitung einen oder mehrere Geschäftsführer oder Geschäftsführerinnen bestellen, die nicht der Institutsleitung angehören müssen.
 
-Die Wahl und Organisation der Institutsleitung ist im Institutsreglement zu regeln.
+<sup>3</sup> Die Organisation der Institutsleitung ist im Institutsreglement zu regeln. \*
 
-Die wissenschaftliche Leitung des Instituts hat ein ordentlicher oder ausserordentlicher Professor oder eine
-ordentliche oder ausserordentliche Professorin der Universität Luzern inne. Zur Förderung des
-wissenschaftlichen Nachwuchses können Mitglieder des akademischen Mittelbaus an der wissenschaftlichen
-Leitung beteiligt werden.
-4
+<sup>4</sup> Die wissenschaftliche Leitung des Instituts hat ein ordentlicher oder ausserordentlicher Professor oder eine ordentliche oder ausserordentliche Professorin der Universität Luzern inne. Zur Förderung des wissenschaftlichen Nachwuchses können Mitglieder des akademischen Mittelbaus an der wissenschaftlichen Leitung beteiligt werden.
 
-§7
+###### § 7 Institutsrat
 
-Institutsrat
+<sup>1</sup> Bei erheblicher finanzieller Mitbeteiligung von Dritten am Institut kann ein Institutsrat bestellt werden.
 
-1
+<sup>2</sup> Die Schaffung weiterer Organe, wie namentlich einer Fördergesellschaft oder eines Vereins, ist möglich.
 
-Bei erheblicher finanzieller Mitbeteiligung von Dritten am Institut kann ein Institutsrat bestellt werden.
+<sup>3</sup> In jedem Falle ist dem bestimmenden Einfluss der Universität im Institutsrat Beachtung zu schenken.
 
-2
+###### § 8 Institutsreglemente
 
-Die Schaffung weiterer Organe, wie namentlich einer Fördergesellschaft oder eines Vereins, ist möglich.
+<sup>1</sup> Die einzelnen Institutsreglemente ordnen insbesondere die Aufgaben, die Zweckbestimmung, die Organisation, das Personal sowie die Finanzen des Instituts und seiner Organe.
 
-3
+# 3 Aussenbeziehungen der Institute
 
-In jedem Falle ist dem bestimmenden Einfluss der Universität im Institutsrat Beachtung zu schenken.
+###### § 9 Auftritt nach aussen
 
-§8
+<sup>1</sup> Die Institute werden durch ihre Institutsleitung und – nach Massgabe der im Reglement oder durch Beschluss der Institutsleitung geregelten Geschäftsführungsbefugnis – durch die geschäftsführenden Personen nach aussen vertreten.
 
-Institutsreglemente
+<sup>2</sup> Institute ohne Drittbeteiligung treten unter Nennung der Universität und der Fakultät auf und verwenden zusätzlich zum Logo der Universität gegebenenfalls ein Institutslogo.
 
-Die einzelnen Institutsreglemente ordnen insbesondere die Aufgaben, die Zweckbestimmung, die
-Organisation, das Personal sowie die Finanzen des Instituts und seiner Organe.
+<sup>3</sup> Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen agieren lediglich auf akademischer Stufe und im universitären Bereich unter Nennung der Universität und der Fakultät.
 
-III. Aussenbeziehungen der Institute
-§9
+###### § 10 Eingehen von Verpflichtungen und Haftung
 
-Auftritt nach aussen
+<sup>1</sup> Die Institutsleitung geht im Rahmen des Budgets Verpflichtungen ein.
 
-Die Institute werden durch ihre Institutsleitung und – nach Massgabe der im Reglement oder durch
-Beschluss der Institutsleitung geregelten Geschäftsführungsbefugnis – durch die geschäftsführenden
-Personen nach aussen vertreten.
-1
+<sup>2</sup> Für längerfristige Verpflichtungen ist der Rektor oder die Rektorin beziehungsweise der Universitätsrat zuständig.
 
-Institute ohne Drittbeteiligung treten unter Nennung der Universität und der Fakultät auf und verwenden
-zusätzlich zum Logo der Universität gegebenenfalls ein Institutslogo.
-2
+# 4 Finanzen und Personal
 
-Institute mit struktureller Beteiligung dritter, nicht akademischer Organisationen agieren lediglich auf
-akademischer Stufe und im universitären Bereich unter Nennung der Universität und der Fakultät.
-3
+###### § 11 Finanzen
 
-§ 10
-1
+<sup>1</sup> Die finanzielle Führung der Institute erfolgt gemäss den Grundsätzen des Rechnungswesens der Universität. Insbesondere werden Aufwand und Ertrag der Institute in der Rechnungslegung der Universität dargestellt.
 
-Eingehen von Verpflichtungen und Haftung
+<sup>2</sup> Die Institute werden als Kostenstellen gemäss den Grundsätzen der Vollkostenrechnung geführt.
 
-Die Institutsleitung geht im Rahmen des Budgets Verpflichtungen ein.
+<sup>3</sup> Der Abschluss von Drittmittelverträgen durch die Institute ist erwünscht und erfolgt nach vorgängiger Absprache mit dem Rektor oder der Rektorin. Er oder sie verfügt über ein Einspracherecht ab Fr. 50 000.–.
 
-Für längerfristige Verpflichtungen ist der Rektor oder die Rektorin beziehungsweise der Universitätsrat
-zuständig.
-2
+###### § 12 Personal
 
-IV. Finanzen und Personal
-§ 11
+<sup>1</sup> Die Anstellung des Personals wird auf der Grundlage des Personalrechts des Kantons beziehungsweise der Universität vorgenommen.
 
-Finanzen
+<sup>2</sup> Die Mitglieder der Institutsleitung und der Geschäftsführung können an allfälligen Entschädigungen für Dienstleistungen, die sie selber erbracht haben, beteiligt werden. Der Geschäftsleitende Ausschuss bestimmt den Beteiligungssatz; dieser darf 70 Prozent nicht übersteigen. Die Bestimmungen über Nebentätigkeiten bleiben vorbehalten. \*
 
-Die finanzielle Führung der Institute erfolgt gemäss den Grundsätzen des Rechnungswesens der Universität.
-Insbesondere werden Aufwand und Ertrag der Institute in der Rechnungslegung der Universität dargestellt.
-1
+<sup>3</sup> Die Institute können Personal auch auf der Grundlage von Drittmittelverträgen anstellen. \*
 
-2
+# 5 Anpassung bestehender Institute und Institutsreglemente
 
-Die Institute werden als Kostenstellen gemäss den Grundsätzen der Vollkostenrechnung geführt.
+###### § 13 Bestehende Institute
 
-Der Abschluss von Drittmittelverträgen durch die Institute ist erwünscht und erfolgt nach vorgängiger
-Absprache mit dem Rektor oder der Rektorin. Er oder sie verfügt über ein Einspracherecht ab Fr. 50000.–.
-3
+<sup>1</sup> Bereits vor Inkrafttreten dieses Reglements bestehende Institute und die entsprechenden Institutsreglemente sind den vorliegenden Bestimmungen innert drei Jahren anzupassen.
 
-§ 12
+<sup>2</sup> Dieser Grundsatz gilt insbesondere für die mit der Universität vertraglich verbundenen Institute.
 
-Personal
+<sup>3</sup> Ausnahmen bedürfen der Genehmigung durch den Rektor oder die Rektorin.
 
-Die Anstellung des Personals wird auf der Grundlage des Personalrechts des Kantons beziehungsweise der
-Universität vorgenommen.
+###### § 14 Inkrafttreten
 
-V. Anpassung bestehender Institute und Institutsreglemente
-§ 13
+<sup>1</sup> Das Reglement tritt am 1. Juli 2003 in Kraft. Es ist zu veröffentlichen.
 
-Bestehende Institute
+G 2003 95
 
-Bereits vor Inkrafttreten dieses Reglements bestehende Institute und die entsprechenden Institutsreglemente
-sind den vorliegenden Bestimmungen innert drei Jahren anzupassen.
-1
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 09.04.2003 | 01.07.2003 | Erstfassung | G 2003 95 |
+| § 3 Abs. 2 | 20.09.2006 | 01.10.2006 | aufgehoben | G 2006 409 |
+| § 5a | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
+| § 6 | 20.09.2006 | 01.10.2006 | Titel geändert | G 2006 409 |
+| § 6 Abs. 1 | 20.09.2006 | 01.10.2006 | geändert | G 2006 409 |
+| § 6 Abs. 3 | 20.09.2006 | 01.10.2006 | geändert | G 2006 409 |
+| § 12 Abs. 2 | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
+| § 12 Abs. 3 | 20.09.2006 | 01.10.2006 | eingefügt | G 2006 409 |
 
-Dieser Grundsatz gilt insbesondere für die mit der Universität vertraglich verbundenen Institute.
+# Änderungstabelle - nach Beschlussdatum
 
-3
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 09.04.2003 | 01.07.2003 | Erlass | Erstfassung | G 2003 95 |
+| 20.09.2006 | 01.10.2006 | § 3 Abs. 2 | aufgehoben | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 5a | eingefügt | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 6 | Titel geändert | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 6 Abs. 1 | geändert | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 6 Abs. 3 | geändert | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 12 Abs. 2 | eingefügt | G 2006 409 |
+| 20.09.2006 | 01.10.2006 | § 12 Abs. 3 | eingefügt | G 2006 409 |
 
-Ausnahmen bedürfen der Genehmigung durch den Rektor oder die Rektorin.
-
-§ 14
-
-Inkrafttreten
-
-Das Reglement tritt am 1. Juli 2003 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 9. April 2003
-
-Im Namen des Universitätsrates
-Der Präsident: Dr. Ulrich Fässler
-Der Rektor: Prof. Dr. Markus Ries
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 539c
+[^3]: SRL Nr. 539. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
