@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244"
 title: "Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG)"
 short: "VEAGOG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20060101-de-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3244_3244_3244/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3244_3244_3244-20061001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Obst und Gartenbauerzeugnissen
 916.121.10
 
 (VEAGOG)
-vom 7. Dezember 1998 (Stand am 13. Dezember 2005)
+vom 7. Dezember 1998 (Stand am 27. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 21 Absätze 2 und 4, 177, 180 Absatz 3, 181 Absatz 3
@@ -249,29 +249,32 @@ c.
 
 für die Zuteilung einer Mindestmenge an Erstgesuchsteller.
 
-Art. 11
+Art. 1115
 
 Zuteilung der Zollkontingentsanteile
 
-Das Bundsamt teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
+Das Bundesamt teilt die Zollkontingentsanteile nach folgenden Kriterien zu:
 
 14
+15
 
 4
 
 a.
 
-35 Prozent entsprechend den Einfuhren zum KZA und AKZA in den drei
-vorhergegangenen Jahren;
+35 Prozent entsprechend den Einfuhren zum KZA und AKZA während dreier Jahre bis zum 30. September vor Beginn der Kontingentsperiode;
 
 b.
 
 65 Prozent nach Massgabe der mittels Beleg nachgewiesenen oder auf
-Grund eines Verarbeitungsauftrags in den drei vorhergehenden Jahren getätigten Inlandübernahmen von frischem, zur Verarbeitung bestimmtem
-Schweizer Gemüse.
+Grund eines Verarbeitungsauftrags während dreier Jahre bis zum 30. September vor Beginn der Kontingentsperiode getätigten Inlandübernahmen von
+frischem, zur Verarbeitung bestimmtem Schweizer Gemüse. Das Bundesamt
+legt die Frist fest, innerhalb derer die Inlandübernahmen mitzuteilen sind.
 
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 936).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 2527).
 
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
@@ -285,16 +288,16 @@ Zollkontingent
 1 Die Kontingentsperiode dauert jeweils vom 1. Mai bis zum 25. Oktober.
 1bis Für die zeitliche Aufteilung (Art. 13) und die Zuteilung (Art. 14) werden das
 Zollkontingent Nummer 13 und das Zollkontingent Nummer 105 nach Anhang 2 der
-Freihandelsverordnung vom 8. März 200215 zusammengezählt (aggregierte Zollkontingentsmenge).16
+Freihandelsverordnung vom 8. März 200216 zusammengezählt (aggregierte Zollkontingentsmenge).17
 2 Frische Schnittblumen können zum KZA eingeführt werden, sofern das Bundesamt
 
 Zollkontingentsteilmengen für die Einfuhr freigibt.
 3 Je nach Marktbedarf und Schweizer Angebot kann das Bundesamt das Zollkontin-
 
 gent Nummer 13 erhöhen.
-4 ...17
+4 ...18
 
-Art. 1318
+Art. 1319
 
 Zeitliche Aufteilung des Zollkontingentes
 
@@ -307,20 +310,20 @@ Zuteilung der Zollkontingentsanteile
 1 Das Bundesamt teilt die aggregierte Zollkontingentsmenge den Zollkontingent-
 
 anteilsberechtigten nach Massgabe ihrer Einfuhren zum KZA und zum AKZA
-während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.19
+während der nach Artikel 13 festgelegten Perioden des Vorjahres zu.20
 2 Die Zuteilung erfolgt jeweils im April. Betragen die Zollkontingentsanteile eines
 
 Berechtigten insgesamt weniger als 3000 Kilogramm brutto, so kann er sie während
 der Periode vom 1. Mai bis zum 25. Oktober frei ausnützen.
-3 ...20
+3 ...21
 4 Die Verteilung der zusätzlichen Mengen nach Artikel 12 Absatz 3 erfolgt:
 
-15
 16
 17
 18
 19
 20
+21
 
 a.
 
@@ -350,11 +353,11 @@ Aufgehoben durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Nov. 2004
 
 Landwirtschaft
 
-beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.21
+beziehen; die Kaufverträge müssen innerhalb der vom Bundesamt festgelegten Frist bei diesem eintreffen.22
 5 Ist die Summe der nach Absatz 1 und Absatz 4 Buchstabe b zugeteilten Kontin-
 
 gentsanteile zuzüglich 200 Tonnen brutto kleiner als die durchschnittliche Importmenge zum KZA und AKZA der drei vorangehenden Kontingentsperioden, wird die
-Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.22
+Differenz durch Erhöhung der in Absatz 4 Buchstabe a festgesetzten Menge ausgeglichen. Diese zusätzliche Menge wird durch Versteigerung zugeteilt.23
 
 4. Abschnitt: Mostobst und Obsterzeugnisse
 Art. 15
@@ -378,8 +381,8 @@ Nummer 20 und 21
 1 Die Zollkontingente Nummer 20 und 21 werden vom Bundesamt versteigert.
 2 Die Zollkontingentsanteile am Zollkontingent Nummer 20 werden im Laufe des
 
-zweiten Semesters zugeteilt.23
-Art. 1724
+zweiten Semesters zugeteilt.24
+Art. 1725
 
 Zuteilung der Zollkontingentsanteile am Zollkontingent Nummer 31
 
@@ -390,10 +393,10 @@ nach Massgabe der Inlandleistung im Exportbereich zugeteilt.
 
 stellern zugeteilt, die vorgängig und auf eigene Rechnung die verlangten Ausgleichsexporte getätigt haben.
 
-21
 22
 23
 24
+25
 
 6
 
@@ -412,13 +415,13 @@ Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 916.121.10
 
 5. Abschnitt: Obstgehölze
-Art. 1825
-Art. 18a26
+Art. 1826
+Art. 18a27
 
 Freigabe des Zollkontingents Obstgehölze
 
 Das Zollkontingent Nummer 104 (Obstgehölze) nach Anhang 2 der Verordnung
-vom 8. März 200227 über die Zollansätze für Waren im Verkehr mit der EFTA und
+vom 8. März 200228 über die Zollansätze für Waren im Verkehr mit der EFTA und
 den EG wird in folgenden Teilmengen für die Einfuhr freigegeben:
 Zollkontingentsteilmenge
 
@@ -447,23 +450,24 @@ Art. 19
 Bundesamt für Landwirtschaft
 
 Das Bundesamt legt die Daten nach Artikel 4 Absatz 1 Buchstabe b, Artikel 6
-Absatz 1 Buchstabe a und Artikel 14 Absatz 4 und die Zollkontingentsteilmengen
-nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.28 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen wird in der Amtlichen
-Sammlung des Bundesrechts nicht veröffentlicht; auf die erfolgten Änderungen wird
-in der Amtlichen Sammlung monatlich hingewiesen. Der vollständige Text der
-Verordnungsänderungen kann beim Bundesamt eingesehen oder bezogen werden.
+Absatz 1 Buchstabe a, Artikel 11 Buchstaben b und Artikel 14 Absatz 4 sowie die
+Zollkontingentsteilmengen nach Artikel 5 Absätze 1 und 3 Buchstabe b und Artikel 12 Absatz 3 in einer Verordnung fest.29 Es veröffentlicht den Inhalt dieser Verordnung und deren Änderungen in den Zollämtern. Es kann sie zusätzlich auf elektronischem Weg veröffentlichen. Der Text der jeweiligen Verordnungsänderungen
+wird in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht; auf die
+erfolgten Änderungen wird in der Amtlichen Sammlung monatlich hingewiesen. Der
+vollständige Text der Verordnungsänderungen kann beim Bundesamt eingesehen
+oder bezogen werden.
 
-25
 26
 27
 28
+29
 
 Aufgehoben durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2509).
 Eingefügt durch Ziff. I der V vom 8. März 2002 (AS 2002 936). Fassung gemäss Ziff. I
 der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5551).
 SR 632.421.0
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001, in Kraft seit 1. März 2001
-(AS 2001 330).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 2527).
 
 7
 
@@ -476,7 +480,7 @@ Konformitätskontrollstelle
 
 1 Das Bundesamt beauftragt eine private Organisation mit der Kontrolle der Kon-
 
-formität mit den Normen der Europäischen Gemeinschaft.29
+formität mit den Normen der Europäischen Gemeinschaft.30
 2 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf ein Mandat für die Durchführung
@@ -496,7 +500,7 @@ Art. 21
 
 Datenerhebung
 
-Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199830 verantwortlich.
+Die Kantone sind für die Erhebung der Daten nach Artikel 28 der Agrareinfuhrverordnung vom 7. Dezember 199831 verantwortlich.
 Art. 22
 
 Koordinationsstellen
@@ -506,16 +510,16 @@ Koordinationsstellen
 tone nach Artikel 21 beauftragen und ihnen weitere Aufgaben zuteilen.
 2 Es kann die Koordinationsstellen mit der Erhebung der Daten nach Artikel 28 der
 
-Agrareinfuhrverordnung vom 7. Dezember 199831 beauftragen.
+Agrareinfuhrverordnung vom 7. Dezember 199832 beauftragen.
 3 Der Leistungsauftrag wird mittels Vertrag für einen Zeitraum von höchstens vier
 
 Jahren erteilt. Es besteht kein Rechtsanspruch auf den Abschluss eines Leistungsauftrages.
 4 Das Bundesamt kann dafür Entschädigungen leisten.
 5 Es beaufsichtigt die Stellen nach Absatz 1.
 
-29
 30
 31
+32
 
 8
 
@@ -546,7 +550,7 @@ auf die zuviel eingeführte Ware den AKZA zu entrichten.
 
 Namen des GEB-Inhabers, der die Waren eingeführt hat, nicht angeben will oder
 kann, muss er sie nach Absatz 1 Buchstabe a selbst vom Markt fernhalten oder nach
-Buchstaben b den entsprechenden AKZA entrichten.32
+Buchstaben b den entsprechenden AKZA entrichten.33
 
 4. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -554,7 +558,7 @@ Art. 24
 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2533
+Art. 2534
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -565,8 +569,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-32
 33
+34
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4907).
@@ -579,7 +583,7 @@ Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Nov. 2004 (AS 2004 3443).
 
 Landwirtschaft
 
-Anhang 134
+Anhang 135
 (Art. 1 und 2)
 Marktordnung
 Tarifnummer
@@ -608,7 +612,7 @@ Schnittblumen
 0603.1059
 0603.1061
 0603.1069
-34
+35
 
 10
 
@@ -1059,7 +1063,7 @@ weder genannt noch inbegriffen:
 Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen
 
 916.121.10
-Anhang 235
+Anhang 236
 (Art. 1 und 9)
 
 Marktordnung
@@ -1121,7 +1125,7 @@ für Kopfkohl, Rosenkohl, Bleichsellerie und Spinat
 Zuletzt geändert durch die Verordnung Nr. 386/2005
 (ABl. L 62 09.03.05 S. 3)
 
-35
+36
 
 Fassung gemäss Ziff. I der V des BLW vom 12. Okt. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5203).
