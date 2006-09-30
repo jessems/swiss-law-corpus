@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860"
 title: "Loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux)"
 short: "LEaux"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20050901-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1860_1860_1860-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des eaux
 814.20
 
 (LEaux)
-du 24 janvier 1991 (Etat le 23 août 2005)
+du 24 janvier 1991 (Etat le 26 septembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 24bis de la constitution1;2
@@ -396,8 +396,8 @@ bilan des engrais.
 dinage selon l’état de la technique et d’une manière compatible avec l’environnement.
 3 L’exploitation doit disposer d’installations permettant d’entreposer ces engrais pen-
 
-dant trois mois au moins. L’autorité cantonale peut prescrire une capacité d’entreposage supérieure pour les exploitations situées en région de montagne ou soumises à
-des conditions climatiques défavorables ou à des conditions particulières quant à la
+dant trois mois au moins. L’autorité cantonale peut prescrire une capacité d’entreposage supérieure pour les exploitations situées en région de montagne ou soumises
+à des conditions climatiques défavorables ou à des conditions particulières quant à la
 production végétale. Elle peut autoriser une capacité inférieure pour les étables qui
 ne sont occupées que passagèrement par le bétail.
 4 L’exploitation doit disposer, en propre, en fermage ou par contrat, d’une surface
@@ -1183,10 +1183,9 @@ Compétence exécutive de la Confédération
 
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la protection des eaux. Avant de rendre sa décision, elle consulte les cantons
-concernés. L’Office fédéral de l’environnement, des forêts et du paysage (office)13 et
-les autres services fédéraux concernés collaborent à l’exécution conformément aux
-art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
-et de l’administration14.
+concernés. L’Office fédéral de l’environnement13 (office) et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la
+loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration14.
 2 Si la procédure définie à l’al. 1 n’est pas adaptée à certaines tâches, le Conseil
 
 fédéral en réglemente l’exécution par les services fédéraux concernés.
@@ -1224,7 +1223,6 @@ de la présente loi et informent le public sur la protection des eaux et sur l�
 12
 
 13
-
 14
 
 16
@@ -1234,9 +1232,8 @@ Abrogé par l’art. 12 ch. 3 de la loi du 18 mars 2005 sur la consultation, ave
 Nouvelle teneur selon le ch I 15 de la LF du 18 juin 1999 sur la coordination et
 la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071 3124; FF 1998 2221).
-Nouvelle expression selon le ch. 5 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91). Il a été tenu compte de cette
-modification dans tout le présent texte.
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
+du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 172.010
 
 Protection des eaux – LF
@@ -1490,15 +1487,46 @@ déchets spéciaux si ces installations et équipements sont d’intérêt natio
 capacité financière des indemnités pour la mise en place d’installations et d’équipements servant au traitement et à la valorisation des déchets urbains, si la décision de
 première instance relative à la réalisation de l’installation est prise avant le 1er novembre 1997. Pour les régions qui ne disposent pas encore des capacités d’élimination suffisantes, le Conseil fédéral peut, si les circonstances l’exigent, proroger ce
 délai jusqu’au 31 octobre 1999.
+2bis Le droit aux indemnités fédérales au sens de l’al. 2 demeure aux conditions
+suivantes:
+
+19
+20
+
+20
+
+a.
+
+la décision de première instance relative à la réalisation d’une installation a
+été prise dans le respect du délai prorogé;
+
+b.
+
+une nouvelle installation doit être autorisée pour des raisons techniques non
+imputables au canton;
+
+c.
+
+la décision de première instance relative à la réalisation de la nouvelle installation est délivrée avant le 1er novembre 2005;
+
+d.
+
+la construction débute avant le 1er novembre 2006.20
+
+Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
+(RO 1997 2243 2248; FF 1996 IV 1213).
+Introduit par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er oct. 2006
+(RO 2006 3859 3860; FF 2003 7321 7341).
+
+Protection des eaux – LF
+
+814.20
+
 3 Dans la limite des crédits accordés, la Confédération peut allouer aux cantons des
 
 indemnités pour la planification intercantonale de la gestion des déchets si la
 demande est déposée avant le 1er novembre 2002.
 4 Les indemnités se montent à:
-
-19
-
-20
 
 a.
 
@@ -1509,14 +1537,7 @@ b.
 
 35 % des coûts imputables pour les planifications prévues à l’al. 3.
 
-Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
-
-Protection des eaux – LF
-
-Art. 62a20
-
-814.20
+Art. 62a21
 
 Mesures prises par l’agriculture
 
@@ -1543,20 +1564,39 @@ ces mesures ne sont pas supportables du point de vue économique.
 imputables.
 3 Si la Confédération octroie, pour les mêmes mesures prises sur la même surface,
 
-des contributions en vertu de la loi du 29 avril 1998 sur l’agriculture21 ou de la loi
-fédérale du 1er juillet 196622 sur la protection de la nature et du paysage, celles-ci
+des contributions en vertu de la loi du 29 avril 1998 sur l’agriculture22 ou de la loi
+fédérale du 1er juillet 196623 sur la protection de la nature et du paysage, celles-ci
 sont déduites des coûts imputables.
 4 L’Office fédéral de l’agriculture assure globalement l’indemnisation des cantons
 
 pour chaque secteur dans lequel les mesures doivent être prises. Il consulte l’office
 pour juger si les mesures prévues garantissent une protection des eaux adéquate. Les
 cantons allouent les indemnités aux ayants droit.
-Art. 6323
+Art. 6324
 
 Conditions générales d’octroi des indemnités
 
 Les indemnités ne sont versées que si les mesures envisagées reposent sur une planification adéquate, assurent une protection efficace des eaux, sont conformes à l’état
 de la technique et sont économiques.
+
+21
+22
+23
+24
+
+Introduit par le ch. 6 de l’annexe à la loi du 29 avril 1998 sur l’agriculture, en vigueur
+depuis le 1er janv. 1999 (RS 910.1).
+RS 910.1
+RS 451
+Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
+(RO 1997 2243 2248; FF 1996 IV 1213).
+
+21
+
+814.20
+
+Protection de l'équilibre écologique
+
 Art. 64
 
 Etudes de base, formation et information
@@ -1575,38 +1615,19 @@ les nappes souterraines importantes qui sont exploitables.
 2 Elle peut allouer des aides financières pour la formation de personnel spécialisé et
 
 pour l’information de la population.
-
-20
-21
-22
-23
-
-Introduit par le ch. 6 de l’annexe à la loi du 29 avril 1998 sur l’agriculture, en vigueur
-depuis le 1er janv. 1999 (RS 910.1).
-RS 910.1
-RS 451
-Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997
-(RO 1997 2243 2248; FF 1996 IV 1213).
-
-21
-
-814.20
-
-Protection de l'équilibre écologique
-
 3 Elle peut soutenir par des indemnités et par ses propres travaux l’établissement des
 
 inventaires cantonaux des installations pour l’approvisionnement en eau ainsi que
 des nappes souterraines, pour autant qu’ils soient dressés selon ses directives.
-4 Les prestations de la Confédération ne peuvent dépasser 40 % des coûts.24
+4 Les prestations de la Confédération ne peuvent dépasser 40 % des coûts.25
 
-Art. 64a25
+Art. 64a26
 
 Garantie contre les risques
 
 La Confédération peut accorder une garantie contre les risques relatifs aux installations et équipements qui recourent à des techniques nouvelles prometteuses. Cette
 garantie ne dépassera pas 60 % des coûts imputables.
-Art. 6526
+Art. 6527
 
 Financement
 
@@ -1615,7 +1636,7 @@ Financement
 indemnités et des aides financières qui peuvent être allouées durant l’exercice.
 2 Elle accorde par un arrêté fédéral simple, pour une durée de quatre ans, les crédits
 
-destinés au paiement des indemnités qui ont été octroyées à titre provisoire en application des dispositions de l’art. 13, al. 6, de la loi du 5 octobre 199027 sur les subventions.
+destinés au paiement des indemnités qui ont été octroyées à titre provisoire en application des dispositions de l’art. 13, al. 6, de la loi du 5 octobre 199028 sur les subventions.
 3 Elle vote un crédit d’engagement pluriannuel jusqu’à concurrence duquel la Confé-
 
 dération peut accorder une garantie conformément à l’art. 64a.
@@ -1630,22 +1651,10 @@ lorsqu’une installation ou un équipement est détourné de son affectation pr
 
 compter du jour où il a pris naissance.
 
-Chapitre 528 Procédure
-Art. 6729
-
-Voies de droit
-
-1 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
-
-procédure administrative30 et l’organisation judiciaire du 16 décembre 194331.
-24
 25
 26
 27
 28
-29
-30
-31
 
 22
 
@@ -1656,16 +1665,19 @@ Introduit par le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 199
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1997, en vigueur depuis le 1 nov. 1997
 (RO 1997 2243 2248; FF 1996 IV 1213).
 RS 616.1
-Anciennement chap. 4.
-Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RS 814.91).
-RS 172.021
-RS 173.110
 
 Protection des eaux – LF
 
 814.20
 
+Chapitre 529 Procédure
+Art. 6730
+
+Voies de droit
+
+1 La procédure de recours est régie par la loi fédérale du 20 décembre 1968 sur la
+
+procédure administrative31 et l’organisation judiciaire du 16 décembre 194332.
 2 Un recours peut être formé devant la commission de recours DETEC contre les
 
 décisions prises en application de la présente loi par l’office ou par des tiers assumant des tâches d’exécution de l’office. Si les décisions concernent des substances
@@ -1675,7 +1687,7 @@ matière de produits chimiques.
 4 Les autorités de recours de première instance consultent l’office avant de rendre
 
 leur décision.
-Art. 67a32
+Art. 67a33
 
 Droit de recours des autorités
 
@@ -1697,7 +1709,16 @@ Expropriation
 exercer le droit d’expropriation ou le conférer à des tiers.
 2 Dans leurs prescriptions d’exécution, les cantons peuvent déclarer la loi fédérale du
 
-20 juin 1930 sur l’expropriation33 applicable. Ils prévoient que:
+20 juin 1930 sur l’expropriation34 applicable. Ils prévoient que:
+
+29
+30
+31
+32
+33
+
+34
+
 a.
 
 le gouvernement cantonal statue sur les oppositions non réglées;
@@ -1706,25 +1727,15 @@ b.
 
 le président de la Commission fédérale d’estimation peut autoriser l’application de la procédure sommaire lorsqu’il est possible de déterminer exactement les personnes touchées par l’expropriation.
 
-3 La législation fédérale sur l’expropriation est applicable aux ouvrages qui se situent
-
-sur le territoire de plusieurs cantons.34 Le Département fédéral de l’environnement,
-des transports, de l’énergie et de la communication35 statue sur les expropriations.
-
-32
-
-33
-34
-35
-
+Anciennement chap. 4.
+Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
+en vigueur depuis le 1er janv. 2004 (RS 814.91).
+RS 172.021
+RS 173.110
 Introduit par le ch. I 15 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
 RS 711
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 23
 
@@ -1732,9 +1743,14 @@ La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 
 
 Protection de l'équilibre écologique
 
+3 La législation fédérale sur l’expropriation est applicable aux ouvrages qui se situent
+
+sur le territoire de plusieurs cantons.35 Le Département fédéral de l’environnement,
+des transports, de l’énergie et de la communication36 statue sur les expropriations.
+
 Titre 4
 
-...36
+...37
 
 Art. 69
 
@@ -1790,11 +1806,16 @@ fouilles préliminaires à cette fin (art. 44).
 2 Si l’auteur a agi par négligence, la peine sera l’emprisonnement pour six mois au
 
 plus ou l’amende.
-
+35
 36
+37
 
 24
 
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Abrogé par le ch. 2 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
 FF 1993 II 1337).
 
@@ -1825,14 +1846,14 @@ Art. 72
 
 Application du code pénal suisse
 
-Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse37, seule cette dernière
+Lorsqu’une infraction à la présente loi tombe simultanément sous le coup des dispositions pénales de celle-ci et de l’art. 234 du code pénal suisse38, seule cette dernière
 disposition est applicable. Pour le reste, les dispositions pénales de la présente loi
 s’appliquent concurremment avec celles du code pénal suisse.
 Art. 73
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif38
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif39
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 
 Titre 6
@@ -1845,12 +1866,12 @@ Art. 74
 
 Abrogation de la loi sur la protection des eaux
 
-La loi fédérale du 8 octobre 197139 sur la protection des eaux contre la pollution (loi
+La loi fédérale du 8 octobre 197140 sur la protection des eaux contre la pollution (loi
 sur la protection des eaux) est abrogée.
 
-37
 38
 39
+40
 
 RS 311.0
 RS 313.0
@@ -1866,35 +1887,35 @@ Protection de l'équilibre écologique
 
 Modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 197340 sur la pêche est modifiée comme il suit:
+1. La loi fédérale du 14 décembre 197341 sur la pêche est modifiée comme il suit:
 Art. 24
 ...
 Art. 48
 ...
-2. La loi fédérale du 1er juillet 196641 sur la protection de la nature et
+2. La loi fédérale du 1er juillet 196642 sur la protection de la nature et
 du paysage est modifiée comme il suit:
 Art. 21, al. 2
 ...
 Art. 22, al. 2
 ...
-3. La loi fédérale du 22 juin 187742 sur la police des eaux est modifiée
+3. La loi fédérale du 22 juin 187743 sur la police des eaux est modifiée
 comme il suit:
-Art. 5, al. 1, 1bis, 2bis, 2ter, 2quater 43
+Art. 5, al. 1, 1bis, 2bis, 2ter, 2quater 44
 ...
-4. La loi fédérale du 7 octobre 198344 sur la protection de l’environnement
+4. La loi fédérale du 7 octobre 198345 sur la protection de l’environnement
 est modifiée comme il suit:
-Art. 30, al 5.45
+Art. 30, al 5.46
 ...
-Art. 32, al. 4, let. h46
+Art. 32, al. 4, let. h47
 ...
 
-40
 41
 42
 43
 44
 45
 46
+47
 
 26
 
@@ -1911,10 +1932,10 @@ Protection des eaux – LF
 814.20
 
 5. La loi fédérale sur l’amélioration de l’agriculture et le maintien
-de la population paysanne (loi sur l’agriculture)47 est modifiée comme il suit:
+de la population paysanne (loi sur l’agriculture)48 est modifiée comme il suit:
 Art. 19g
 ...
-6. La loi fédérale du 22 décembre 191648 sur l’utilisation
+6. La loi fédérale du 22 décembre 191649 sur l’utilisation
 des forces hydrauliques (LFH) est modifiée comme il suit:
 Art. 22, al. 3 à 5
 ...
@@ -1947,9 +1968,9 @@ doivent être adaptées aux surfaces utiles déterminantes en fonction de l’ur
 situation. Ils veillent à ce que les adaptations nécessaires soient réalisées dans un
 délai de cinq ans à compter de l’entrée en vigueur de la présente loi.
 
-47
-
 48
+
+49
 
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1465 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676
@@ -1989,7 +2010,7 @@ droits d’utilisation existants soient atteints d’une manière qui justifiera
 
 de cours d’eau qui traversent des paysages ou des biotopes répertoriés dans un inventaire national ou cantonal ou que des intérêts publics prépondérants l’exigent. La
 procédure de constat, et le cas échéant, la détermination du montant de l’indemnité
-sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation49.
+sont régis par la loi fédérale du 20 juin 1930 sur l’expropriation50.
 Art. 81
 
 Délais d’assainissement
@@ -1997,7 +2018,7 @@ Délais d’assainissement
 1 L’autorité fixe dans chaque cas et selon l’urgence de la situation les délais à respec-
 
 ter pour les mesures d’assainissement.
-2 Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.50
+2 Elle veille à ce que l’assainissement soit terminé à fin 2012 au plus tard.51
 
 Art. 82
 
@@ -2029,8 +2050,8 @@ leur examen dans un rapport. Celui-ci indiquera si possible l’ordre dans leque
 opérations doivent se dérouler.
 3 Les cantons présentent à la Confédération l’inventaire et le rapport dans un délai de
 respectivement deux et cinq ans, à compter de l’entrée en vigueur de la présente loi.
-49
 50
+51
 
 28
 
@@ -2058,7 +2079,7 @@ lieu à une indemnisation lorsque la concession a été octroyée après le 1er 
 
 torité ordonnera les mesures à prendre en vertu de la présente loi. La procédure de
 constat et, le cas échéant, la détermination du montant de l’indemnité sont régies par
-la loi fédérale du 20 juin 1930 sur l’expropriation51.
+la loi fédérale du 20 juin 1930 sur l’expropriation52.
 3 Les mesures prévues à l’al. 2 doivent avoir été arrêtées avant le début des travaux
 
 de construction des installations destinées au prélèvement.
@@ -2073,7 +2094,7 @@ Art. 84
 truction a commencé avant l’entrée en vigueur de la présente loi sont traitées selon
 l’ancien droit. L’indemnité est calculée d’après la capacité financière du canton au
 moment où elle est allouée.
-2 ...52
+2 ...53
 
 Chapitre 3
 
@@ -2083,11 +2104,11 @@ Art. 85
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er novembre 199253
+Date de l’entrée en vigueur: 1er novembre 199254
 
-51
 52
 53
+54
 
 RS 711
 Abrogé par le ch. I de la LF du 20 juin 1997 (RO 1997 2243; FF 1996 IV 1213).
@@ -2099,25 +2120,25 @@ ACF du 5 oct. 1992 (RO 1992 1886; FF 1992 V 443)
 
 Protection de l'équilibre écologique
 
-Dispositions finales de la modification du 20 juin 199754
+Dispositions finales de la modification du 20 juin 199755
 1 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, let. a, b, c, e et f,
 
-de la loi sur la protection des eaux dans sa version du 24 janvier 199155 sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1er janvier
+de la loi sur la protection des eaux dans sa version du 24 janvier 199156 sont appréciées en fonction de ces dispositions si elles ont été présentées avant le 1er janvier
 1995. Toutefois, la condition selon laquelle la réalisation doit avoir commencé dans
 les cinq ans qui suivent l’entrée en vigueur de la loi est remplacée par la condition
 selon laquelle la décision de première instance relative à la réalisation de l’installation doit avoir été prise avant le 1er novembre 1997.
 2 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 1, let. c, de la loi sur
 
-la protection des eaux dans sa version du 18 mars 199456 sont appréciées en fonction
+la protection des eaux dans sa version du 18 mars 199457 sont appréciées en fonction
 de ces dispositions si elles sont présentées avant le 1er novembre 2002 et que les
 mesures sont prises et font l’objet d’un décompte de subventions avant cette date.
 3 Les demandes d’indemnités déposées en vertu de l’art. 61, al. 2, de la loi sur la
 protection des eaux dans sa version du 18 mars 1994 avant l’entrée en vigueur de la
 présente modification sont appréciées en fonction du nouveau droit.
 
-54
 55
 56
+57
 
 30
 
