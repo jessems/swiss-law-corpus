@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700"
 title: "Polizeigesetz"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/15469/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/15472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3636"
 format: "pdf"
 ---
@@ -113,7 +113,7 @@ Sie steht im Dienste der Bevölkerung und der Behörden.
 
 In der Volksabstimmung vom 2. März 1997 angenommen.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1
 
@@ -184,7 +184,7 @@ Die Polizei besteht aus:
 
 1
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 700
 Polizeibeamten und Polizeibeamtinnen;
@@ -335,7 +335,7 @@ Polizeibeamtinnen und Polizeibeamte in Zivil legitimieren sich vor jeder Amtshan
 
 1
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 II.
 
@@ -451,7 +451,7 @@ Sind Unmündige oder mit vormundschaftlichen Massnahmen belastete Perso-
 
 1
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1
 2
@@ -562,7 +562,7 @@ der sichergestellt werden darf.
 Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 700
 
@@ -619,7 +619,7 @@ Sache an die berechtigte Person herauszugeben.
 Erheben mehrere Personen Anspruch auf die herauszugebende Sache oder ist
 die Berechtigung sonst zweifelhaft, gewährt die Polizei den Ansprecherinnen und
 Ansprechern eine Frist zur Erwirkung eines richterlichen Entscheids auf Herausgabe.
-77 - 1.9.2006
+78 - 1.1.2007
 
 700
 
@@ -751,7 +751,7 @@ a. sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich ange
 
 Fassung vom 22. Februar 2001 (GS 34.211), in Kraft seit 1. April 2002.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 2
 
@@ -789,13 +789,7 @@ Ergänzung vom 20. Oktober 2005 (GS 35.885), in Kraft seit 1. Juli 2006.
 
 700
 
-15
-
-700
-
 16
-
-2
 
 Die Beschwerde ist beim Bezirksgerichtspräsidium einzureichen, in dessen
 Bezirk die mit der Wegweisung und dem Betretungsverbot belegte Wohnung
@@ -817,18 +811,48 @@ Arbeitstagen seit deren Eingang. Der Entscheid ist endgültig.
 7
 Die Bestimmungen des Gesetzes über die Verfassungs- und Verwaltungsprozessordnung1 gelten sinngemäss.
 
+G.
+
+15
+2
+
+Bearbeiten von Personendaten
+
+Präventiver Bundesstaatsschutz
+
+§ 46
+Aufträge
+Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes
+richtet sich nach dem Bundesrecht.
+2
+Die Polizei darf ausschliesslich aufgrund schriftlich erteilter Aufträge der zuständigen Bundesbehörden tätig werden.
+
+1
+
 § 47
 Geschäftskontrolle und Oberaufsicht
 Die Polizei führt eine Geschäftskontrolle über die eingegangenen und erledigten
 Aufträge.
 2
 Die Geschäftsprüfungskommission des Landrats überprüft die Geschäftskontrolle im Rahmen der parlamentarischen Oberaufsicht und des Bundesrechts.
-
-F.
+1
 
 H.
+F.
 
-Bearbeiten von Personendaten
+700
+
+Rechte und Pflichten Privater
+
+§ 48
+Bewilligungspflicht für Dienstleistungen im Sicherheitsbereich
+Die Führung eines Gewerbes mit folgenden Tätigkeiten bedarf einer Bewilligung
+der Polizei:
+a. der bewaffnete Schutz von Personen;
+b. die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
+c. die Tätigkeit als Privatdetektivin oder als Privatdetektiv.
+
+1
 
 § 43
 Grundsatz
@@ -846,52 +870,7 @@ Erfüllung der polizeilichen Aufgaben durch die Auskunftserteilung oder Einsicht
 
 1
 
-§ 45
-Aufbewahrung
-1
-Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von
-Personendaten bei der Polizei.
 2
-Endarchivierte Personendaten der Polizei dürfen vom Staatsarchiv während
-einer Dauer von 50 Jahren, berechnet ab dem Datum des jüngsten Dokuments
-eines Dossiers oder Geschäfts, weder anderen Behörden noch Privaten bekanntgegeben oder sonstwie zugänglich gemacht werden.
-1
-2
-
-GS 31.847, SGS 271
-GS 30.625, SGS 162
-
-77 - 1.9.2006
-
-G.
-
-Präventiver Bundesstaatsschutz
-
-§ 46
-Aufträge
-Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes
-richtet sich nach dem Bundesrecht.
-2
-Die Polizei darf ausschliesslich aufgrund schriftlich erteilter Aufträge der zuständigen Bundesbehörden tätig werden.
-
-1
-
-1
-
-Rechte und Pflichten Privater
-
-§ 48
-Bewilligungspflicht für Dienstleistungen im Sicherheitsbereich
-Die Führung eines Gewerbes mit folgenden Tätigkeiten bedarf einer Bewilligung
-der Polizei:
-a. der bewaffnete Schutz von Personen;
-b. die Bewachung von Grundstücken, Gebäuden, gefährlichen Gütern, Werttransporten und dergleichen;
-c. die Tätigkeit als Privatdetektivin oder als Privatdetektiv.
-
-1
-
-2
-
 Die unselbständige Tätigkeit als Privatdetektivin oder Privatdetektiv sowie zum
 Schutz von Personen bedarf einer Bewilligung der Polizei.
 3
@@ -899,6 +878,7 @@ Die Bewilligung verleiht keine hoheitlichen Befugnisse.
 4
 Für die Bewilligungserteilung wird eine Gebühr erhoben. Die Höhe der Gebühr
 richtet sich nach dem Aufwand für die Bearbeitung des Bewilligungsgesuchs.
+
 § 49
 Voraussetzungen der Bewilligungserteilung
 Die Bewilligung wird Schweizerinnen und Schweizern und ausländischen
@@ -910,42 +890,41 @@ Gleichwertige auswärtige Bewilligungen werden auf Gesuch hin anerkannt.
 Bei juristischen Personen ist eine verantwortliche Person in leitender Stellung
 zu bezeichnen, welche die Voraussetzungen der Bewilligung erfüllt.
 
+§ 45
+Aufbewahrung
 1
+Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von
+Personendaten bei der Polizei.
+2
+...3
+
+1
+
+1
+2
+3
+
+§ 50
+
+GS 31.847, SGS 271
+GS 30.625, SGS 162
+Aufgehoben am 11. Mai 2006 (GS 35.948), mit Wirkung ab 1. Oktober 2006.
+
+78 - 1.1.2007
+
+Zusammenarbeit mit der Polizei
 
 700
 
 17
-
-700
-
-18
-
-§ 50
-Zusammenarbeit mit der Polizei
 1
+
 Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
 a. der Polizei Auskunft über getroffene und geplante Massnahmen zu erteilen;
 b. alles zu unterlassen, was die Erfüllung der Aufgaben der Polizei erschweren
 oder beeinträchtigen und zu Verwechslungen mit Polizeiorganen führen
 könnte.
-
-richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die
-Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
-5
-Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
-
 2
-
-§ 54
-Schadenersatz bei Hilfeleistung Dritter
-1
-Der Kanton ersetzt Personen, die den Polizeiorganen bei der Erfüllung ihrer
-Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung
-erlitten haben.
-2
-Der Kanton nimmt auf Dritte, die für den Schaden haften, Rückgriff.
-3
-Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
 
 Die Polizei kann die Weiterführung der bewilligten Tätigkeit verbieten, wenn die
 öffentliche Sicherheit und Ordnung dies erfordern.
@@ -973,6 +952,47 @@ Aufgaben bieten.
 4
 § 50 gilt sinngemäss.
 
+700
+
+18
+
+Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
+Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
+
+5
+
+K.
+
+Schadenersatz, Kostenersatz
+
+§ 54
+Schadenersatz bei Hilfeleistung Dritter
+1
+Der Kanton ersetzt Personen, die den Polizeiorganen bei der Erfüllung ihrer
+Aufgaben Hilfe geleistet haben, den Schaden, den sie bei der Hilfeleistung
+erlitten haben.
+2
+Der Kanton nimmt auf Dritte, die für den Schaden haften, Rückgriff.
+3
+Keinen Schadenersatz erhalten jene Personen, die den Weisungen der Polizeiorgane zuwider gehandelt haben.
+§ 55
+Kostenersatz
+Die Einsätze der Polizei sind grundsätzlich unentgeltlich.
+2
+Kostenersatz für Einsätze der Polizei kann verlangt werden, wenn dieses oder
+ein anderes Gesetz es ausdrücklich vorsehen.
+3
+Kostenersatz wird insbesondere verlangt:
+a. vom Veranstalter oder von der Veranstalterin von Anlässen, die einen aufwendigen Polizeieinsatz erforderlich machen. Bei Veranstaltungen, die ganz
+oder teilweise einem ideellen Zweck dienen, werden keine oder reduzierte
+Kosten erhoben;
+b. vom Verursacher oder von der Verursacherin ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz entstehen, namentlich wenn er
+vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn er in überwiegend privatem Interesse erfolgt ist.
+
+1
+
+4
+
 I.
 
 Vollzugshilfe
@@ -989,28 +1009,9 @@ In dringenden Fällen kann das Gesuch mündlich gestellt werden. Es ist unverzü
 Die Staatsanwaltschaft und die Statthalterämter können die polizeiliche Vollzugshilfe ohne schriftliches Gesuch beanspruchen.
 4
 Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll,
-77 - 1.9.2006
+richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die
+78 - 1.1.2007
 
-K.
-
-Schadenersatz, Kostenersatz
-
-§ 55
-Kostenersatz
-Die Einsätze der Polizei sind grundsätzlich unentgeltlich.
-2
-Kostenersatz für Einsätze der Polizei kann verlangt werden, wenn dieses oder
-ein anderes Gesetz es ausdrücklich vorsehen.
-3
-Kostenersatz wird insbesondere verlangt:
-a. vom Veranstalter oder von der Veranstalterin von Anlässen, die einen aufwendigen Polizeieinsatz erforderlich machen. Bei Veranstaltungen, die ganz
-oder teilweise einem ideellen Zweck dienen, werden keine oder reduzierte
-Kosten erhoben;
-b. vom Verursacher oder von der Verursacherin ausserordentlicher Aufwendungen, die bei einem anderen Polizeieinsatz entstehen, namentlich wenn er
-vorsätzlich oder grobfahrlässig verursacht worden ist oder wenn er in überwiegend privatem Interesse erfolgt ist.
-1
-
-4
 Die Polizei legt den Kostenersatz fest, soweit nicht im Strafverfahren über die
 Kosten entschieden wird.
 
@@ -1024,6 +1025,7 @@ L.
 Verwaltung der Gemeinden (Gemeindegesetz)
 Das Gesetz vom 28. Mai 19701 über die Organisation und die Verwaltung der
 Gemeinden) wird wie folgt geändert: ...2
+
 1
 2
 
@@ -1050,4 +1052,4 @@ GS 18.609, SGS 251
 GS 32.793
 Vom Regierungsrat am 18. März 1997 auf den 1. Januar 1998 in Kraft gesetzt.
 
-77 - 1.9.2006
+78 - 1.1.2007
