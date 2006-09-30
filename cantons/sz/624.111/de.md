@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Weisungen über die Aufnahme in die Maturitäts- und Handelsmittelschulen"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/85426/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/85427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf"
 ---
@@ -31,9 +31,9 @@ Die Weisungen verzichten auf eine Verwendung der weiblichen Begriffsbezeichnunge
 
 Geltungsbereich
 
-Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen Maturitätsschulen, soweit sie vom Kanton anerkannt sind, als auch für die Handelsmittelschulen im Kanton Schwyz, nicht aber für die Diplommittelschulen und
-auch nicht für die Seminare zur Ausbildung von Lehrpersonen. Der im Folgenden verwendete Begriff "Mittelschulen" bezieht sich somit ausschliesslich auf
-die beiden oben erwähnten Mittelschultypen.
+Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen
+Maturitätsschulen, soweit sie vom Kanton anerkannt sind, als auch für die Handelsmittelschulen im Kanton Schwyz, nicht aber für die Fachmittelschulen. Der
+im Folgenden verwendete Begriff "Mittelschulen" bezieht sich somit ausschliesslich auf die beiden oben erwähnten Mittelschultypen.
 §2
 
 Zweck
@@ -57,18 +57,21 @@ Der Übertritt in die Mittelschulen erfolgt gemäss § 3 Abs. 2 der Verordnung
 über die Mittelschulen vom 9. Mai 1973 aus der Sekundarstufe I.
 2
 Der Eintritt setzt den Besuch von zwei Schuljahren auf der Sekundarstufe I
-(Sekundarschule bzw. Stammklasse A) oder eine gleichwertige Ausbildung voraus.
+(Sekundarschule bzw. Stammklasse A) oder eine gleichwertige Ausbildung
+voraus.
 §4
+
+5
 
 Aufnahmeverfahren
 
 1
 
-Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das
-Verfahren besteht im wesentlichen aus einer Beurteilung der abgebenden Stufe
-sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
+Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen.
+Das Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden
+Stufe sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
 
-SRSZ 31.1.2003
+SRSZ 1.2.2007
 
 1
 
@@ -76,14 +79,17 @@ SRSZ 31.1.2003
 2
 
 Mit dem Aufnahmeverfahren wird festgestellt, ob der Bewerber die Voraussetzungen für den Besuch der Mittelschule mitbringt.
+3
+Der Bewerber hat mit der Anmeldung ein Bewerbungsschreiben einzureichen,
+aus dem seine Motivation für den Besuch einer Mittelschule hervorgeht. Dieses
+Schreiben hat keinen direkten Einfluss auf die Aufnahme. Es dient als Gesprächsgrundlage der persönlichen Evaluation nach dem ersten Ausbildungsjahr.
 §5
 
 Prüfungstermine, Gebühren
 
 1
 
-An jeder Mittelschule findet mindestens einmal im Jahr eine Aufnahmeprüfung
-statt.
+An jeder Mittelschule findet mindestens einmal im Jahr eine Aufnahmeprüfung statt.
 2
 Die schriftliche Prüfung gemäss § 9 Abs. 1 lit. b findet an allen Mittelschulen
 am gleichen Tag statt.
@@ -110,75 +116,65 @@ Ausschluss der Öffentlichkeit
 Die Aufnahmeprüfungen sind nicht öffentlich.
 §8
 
+6
+
 Aufnahmekompetenz
 
-Für die kantonalen Mittelschulen liegt der Entscheid über die Aufnahme von
-Schülern bei den Schulräten, bei den privaten bei der Schulleitung.
+Die Schulleitung entscheidet über die Aufnahme. Vorbehalten bleiben Aufnahmeentscheide im Sinne von § 12 Abs. 2, welche bei den kantonalen Schulen
+bei den Schulräten liegen.
 
 II. Aufnahme in die Eintrittsklassen
 §9
 1
 
-5
+7
 
 Ermittlung der Teilpunktzahlen
 
 Im Aufnahmeverfahren sind aus folgenden zwei Bereichen Teilpunktzahlen zu
 ermitteln:
-a) Beurteilung abgebende Stufe:
-- Fachleistung
-Jeweils der Durchschnitt der folgenden Fächer:
-Deutsch
-1 Note
-Mathematik
-1 Note
-Fremdsprachen-Durchschnitt (Französisch
-und Englisch)
-1 Note
 
 2
 
 624.111
+a)
+
+Beurteilung abgebende Stufe:
+Jeweils der Durchschnitt der folgenden Fächer:
+− Deutsch
+− Mathematik
+− Fremdsprachen-Durchschnitt (Französisch
+und Englisch)
+
+1 Note
+1 Note
+1 Note
+
 (Massgebend ist das letzte vor der Aufnahmeprüfung
 ausgestellte Zeugnis im betreffenden Fach. Der Durchschnitt wird auf zwei Dezimalen ausgerechnet. Bei Noten
-der kooperativen Orientierungsschulen aus Niveau-Fächern B
-wird je 1 Punkt in Abzug gebracht.)
-- Arbeits- und Sozialverhalten
-(Die Beurteilungsmethode liegt im Verantwortungsbereich
-des Lehrerteams der Abgeberschule; die Schlussbeurteilung
-erfolgt in einem Kurzbericht und einer entsprechenden
-Empfehlungsnote.)
-Teilpunktzahl max. 24
-Aufnahmeprüfung:
-- Deutsch (schriftlich)
-- Mathematik (schriftlich)
-- Fremdsprachen: Französisch und Englisch
+der kooperativen Sekundarstufe I aus Niveau-Fächern B wird je
+1 Punkt in Abzug gebracht.)
+Teilpunktzahl max. 18.
+b) Aufnahmeprüfung:
+− Deutsch (schriftlich)
+− Mathematik (schriftlich)
+− Fremdsprachen: Französisch und Englisch
+
+1 Note
+1 Note
+1 Note
+
 (Die eine Fremdsprache wird schriftlich, die andere mündlich
 geprüft; die genaue Festlegung der Prüfungsart erfolgt jeweils
 im September durch das Erziehungsdepartement.)
-- Prüfungsgespräch
-(Das Prüfungsgespräch erstreckt sich über den Inhalt einer
-mit der Anmeldung einzureichenden Wahlarbeit, die als
-solche nicht benotet wird. Das Prüfungsgespräch gibt
-Aufschluss über die Fähigkeiten des Schülers, ein selbst
-gewähltes Thema darzustellen.)
-Teilpunktzahl max. 24.
+Teilpunktzahl max. 18.
 2
-Die Gesamtpunktzahl beträgt max. 48.
 
-1 Note
-
-b)
+Die Gesamtpunktzahl beträgt max. 36.
 
 § 10
 
-6
-
-1 Note
-1 Note
-1 Note
-
-1 Note
+8
 
 Prüfungsausschuss
 
@@ -192,35 +188,36 @@ des Erziehungsrates durch das Erziehungsdepartement bestimmt.
 Der Prüfungsausschuss setzt sich aus Fachvertretern zusammen, wobei Fachlehrpersonen der Prüfungsfächer von Abgeber- und Abnehmerschulen zu gleichen Teilen vertreten sind.
 § 11
 
+9
+
 Zulassungsbedingungen
 
-Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 18 Punkten
-bei der Beurteilung der abgebenden Stufe erforderlich.
+Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 13.5 Punkten bei der abgebenden Stufe erforderlich.
 § 12
-1
 
 Aufnahme
 
-Wer mindestens 36 Punkte erreicht, wird definitiv aufgenommen.
+1
 
-SRSZ 31.1.2003
+Wer mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
+Bei einer Abweichung von höchstens 0.5 Punkten nach unten und beim Vorliegen einer positiven Empfehlung der Abgeberschule kann die Aufnahmeinstanz auf Antrag der Schulleitung einen Kandidaten zulassen, um besonderen
+Umständen Rechnung zu tragen.
+
+2
+
+SRSZ 1.2.2007
 
 3
 
 624.111
-2
-
-Bei geringer Abweichung der Noten nach unten kann die Aufnahmeinstanz auf
-Antrag der Schulleitung einen Kandidaten zulassen, um besonderen Umständen
-Rechnung zu tragen.
 § 13
 
 Übertritt von privatem Untergymnasium
 
 Die Aufnahme von Schülern aus der 2. Klasse eines privaten Untergymnasiums
 in den Maturitätslehrgang an der gleichen Schule wird durch die entsprechende
-private Mittelschule separat geregelt. Die Anforderungen müssen denjenigen des
-Aufnahmeverfahrens gemäss § 9 entsprechen.
+private Mittelschule separat geregelt. Die Anforderungen müssen denjenigen
+des Aufnahmeverfahrens gemäss § 9 entsprechen.
 § 14
 
 Anerkennung
@@ -234,6 +231,7 @@ Promotionsbestimmungen
 Alle aufgenommenen Schüler unterliegen nach der definitiven Aufnahme den
 Weisungen über die Notengebung und die Promotion an den Maturitätsschulen
 im Kanton Schwyz vom 24. September 1997.
+
 III. Übertritt und Wiedereintritt
 § 16
 
@@ -252,6 +250,7 @@ Wiedereintritt
 Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem
 Wiedereintritt eine Aufnahmeprüfung bestehen, wenn der Unterbruch mehr als
 ein Jahr gedauert hat.
+
 IV. Schlussbestimmungen
 § 18
 1
@@ -262,7 +261,6 @@ Entscheide, die aufgrund dieser Weisungen gefällt werden, können nach den
 Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 31 Abs. 3 der Verordnung über die Mittelschulen).
 2
 Die Bewerber sind mit der Mitteilung über den Prüfungsausgang auf die Beschwerdemöglichkeit aufmerksam zu machen.
-
 4
 
 624.111
@@ -273,10 +271,10 @@ Inkrafttreten
 1
 
 Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März
-7
+10
 1990 werden aufgehoben.
 2
-8
+11
 Diese Weisungen treten am 1. Oktober 1997 in Kraft und finden erstmals
 Anwendung für die Eintritte ins Schuljahr 1998/99.
 3
@@ -284,24 +282,35 @@ Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 1
 
-Abl 1997 1641 mit Änderungen vom 16. Mai 2001 (Abl 2001 1012) und 4. September 2002
-(Abl 2002 1524).
+GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20263) und vom 11. September 2006 (GS 21-89).
 2
 SRSZ 623.110.
 3
-Fassung vom 4. September 2002.
 4
-Fassung vom 4. September 2002.
 5
-Abs. 1 in der Fassung vom 4. September 2002.
 6
-Abs. 1 in der Fassung vom 4. September 2002.
 7
-GS 18-45.
 8
-Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), und vom 4. September
-2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung die Eintritte ins Schuljahr 2003/2004 in Kraft gesetzt.
+9
 
-SRSZ 31.1.2003
+Fassung vom 11. September 2006.
+Fassung vom 4. September 2002.
+Abs. 3 neu eingefügt am 11. September 2006.
+Fassung vom 11. September 2006.
+Fassung vom 11. September 2006.
+Abs. 1 in der Fassung vom 4. September 2002.
+Fassung vom 11. September 2006.
+
+10
+
+GS 18-45.
+
+11
+
+Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002
+am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr
+2003/2004 und vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694) in Kraft gesetzt.
+
+SRSZ 1.2.2007
 
 5
