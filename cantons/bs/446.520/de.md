@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.520"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Bachelorstudium"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/14350/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/14353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3440"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Studienfächer bzw. des Studiengangs.
 Voraussetzungen für die Zulassung zum Studium
 § 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind in der Studierenden-Ordnung der Universität Basel vom
-27. Oktober 1999 geregelt.
+18. Mai 2005 geregelt.2)
 2
 Studierende, die an anderen Universitäten oder Hochschulen vom
 Studium in einem Studienfach bzw. einem Studiengang ausgeschlossen
@@ -54,11 +54,14 @@ mitgeteilt. Die Zulassungsverfügung wird aufgrund der allgemeinen
 universitären Zulassungsbestimmungen vom Rektorat erlassen.
 
 1)
+2)
 
 SG 440.110.
+§ 3 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
 
 1
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.520
 
@@ -95,9 +98,9 @@ Philosophisch-Historische Fakultät: BachelorO
 446.520
 
 Studienfächer und Studiengänge
-§ 6. Die Fakultät bietet folgende Studienfächer an:
+§ 6. Die Fakultät bietet folgende Studienfächer an:3)
 a) Altertumswissenschaft – Ancient World
-b) Deutsche Philologie – German Philology
+b) Deutsche Philologie – German Language and Literature
 c) Englisch – English
 d) Ethnologie – Social Anthropology
 e) Französische Sprach- und Literaturwissenschaft –
@@ -126,22 +129,35 @@ Ausserfakultäre Studienfächer an der Universität Basel
 mit der anbietenden Fakultät jeweils eine Studienordnung. Diese regelt
 über den modularen Aufbau des Studiums hinaus die Leistungsüberprüfung, die Anrechnungsmodalitäten sowie die Zuständigkeiten.
 2
-Ausserfakultäre Studienfächer sind:
+Ausserfakultäre Studienfächer sind:4)
 a) Geographie
 b) Wirtschaftswissenschaft
 c) Rechtswissenschaft
 d) Theologie
 e) Informatik
 f) Religionswissenschaft
-3
-Das Studienfach Geographie kann mit einem zweiten ausserfakultären Studienfach kombiniert werden.
+g) Mathematik
+h) Physik
+i) Biologie
+j) Chemie
+3)
+
+4)
+
+§ 6 Abs. 1 lit. b in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
+§ 7 Abs. 2 lit. g–j beigefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006).
 
 3
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.520
 
 Fakultäten
+
+3
+
+Das Studienfach Geographie kann mit einem zweiten ausserfakultären Studienfach kombiniert werden.
 
 Studienfächer an anderen Universitäten
 § 8. Im Rahmen eines Bachelorstudiums an der Philosophisch-Historischen Fakultät der Universität Basel kann ein Studienfach, das an der
@@ -154,8 +170,7 @@ die zu erwerbenden Kreditpunkte, die damit verbundenen Leistungsüberprüfungen 
 3
 Die Bewilligung erfolgt durch die Fakultät unter Vorbehalt der Zustimmung der anderen Universität.
 Studienbeginn
-§ 9. Der Studienbeginn ist im Winter- wie im Sommersemester möglich. Die Studienordnungen können davon abweichende Regelungen
-festhalten.
+§ 9.5) Der Studienbeginn ist nur im Wintersemester möglich. Die Studienordnungen können davon abweichende Regelungen festhalten.
 
 iii. studium
 Umfang und Aufbau
@@ -172,6 +187,18 @@ Studiengänge definiert.
 Die Berechnung der Kreditpunkte richtet sich nach dem European
 Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
+
+5)
+
+4
+
+§ 9 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10.
+2006).
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 Gliederung
 § 11. Das Bachelorstudium mit Studienfächern gliedert sich in:
 a) zwei Studienfächer im Umfang von 75 KP und
@@ -184,26 +211,21 @@ b) einen komplementären Bereich im Umfang von 30 KP.
 Sofern ein Studienfach eine Schwerpunktbildung vorsieht, umfasst
 ein Schwerpunkt zwischen einem und zwei Drittel des Umfangs des
 Studienfachs.
-
 4
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
-4
-
-Die Zuordnung von Kreditpunkten richtet sich nach folgendem Muster:
-a) Vorlesung: 2 KP
-b) Vorlesung mit Kolloquium: 3 KP
+Die Zuordnung von Kreditpunkten richtet sich nach folgendem Muster:6)
+a) Vorlesung: 1–2 KP
+b) Vorlesung mit Übung/Kolloquium: 3–4 KP
 c) Proseminar und Seminar: 3 KP
 d) Proseminararbeit: 3 KP
 e) Seminararbeit: 5 KP
 f) Übung: 3 KP
-g) Tutorat: 2 KP
-h) Sprach- und Lektürekurs: 3–5 KP
-i) Bachelorprüfung: je 5 KP für das Studium mit Studienfächern bzw.
-10 KP für das Studium eines Studiengangs
+g) Kolloquium: 3 KP
+h) Arbeitsgemeinschaft: 3 KP
+i) Tutorat: 2 KP
+j) Kurs mit Prüfung: 3–5 KP
+k) Kurs: 3–5 KP
+l) Bachelorprüfung: je 5 KP für das Studium mit Studienfächern bzw.
+zweimal 5 KP für das Studium eines Studiengangs
 5
 Die fakultäre Prüfungskommission genehmigt jedes Semester die
 Anzahl der im fakultären Lehrangebot erwerbbaren Kreditpunkte.
@@ -220,6 +242,20 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 8
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission bis zu insgesamt 6 KP anrechnen.
+
+6)
+
+§ 11: Abs. 4 lit. a, b, g, h und i in der Fassung des Fakultätsbeschlusses vom 16. 2.
+2006 (wirksam seit 1. 10. 2006); Abs. 4 lit. j, k und l beigefügt durch denselben
+Beschluss.
+
+5
+1. 10. 2006 74
+
+446.520
+
+Fakultäten
+
 Bestehen des Bachelorstudiums
 § 12. Das Bachelorstudium ist bestanden, wenn:
 a) in zwei Studienfächern je 75 KP gemäss den Vorgaben der jeweiligen Studienordnungen erworben sind, wobei in jedem Studienfach mindestens eine benotete Seminararbeit im Umfang von 5 KP
@@ -231,16 +267,9 @@ Seminararbeiten im Umfang von je 5 KP geschrieben und zwei Bachelorprüfungen im
 sowie
 c) 30 KP im komplementären Bereich erworben sind.
 
-5
-1. 10. 2005 71
-
-446.520
-
-Fakultäten
-
 iv. leistungsüberprüfungen
 Erwerb von Kreditpunkten
-§ 13. Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
+§ 13.7) Kreditpunkte werden durch als genügend bewertete studentische Leistungen erworben, wobei für die gleiche Studienleistung nur
 einmal Kreditpunkte vergeben werden. Kreditpunkte werden vergeben für:
 a) Modulprüfungen
 b) mündliche und schriftliche Leistungsnachweise in einzelnen Lehrveranstaltungen
@@ -250,12 +279,23 @@ e) Praktikumsberichte
 f) Tutorielle Tätigkeit und Tätigkeit in der studentischen Selbstverwaltung
 g) Bachelorprüfungen
 2
+Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehrveranstaltungsformen und dem damit verbundenen
+Erwerb von Kreditpunkten ist im Anhang aufgeführt.
+3
 Die Wegleitungen zu den Studienordnungen regeln, welche Arten
 der Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
-3
-Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehrveranstaltungsformen und dem damit verbundenen
-Erwerb von Kreditpunkten ist im Anhang aufgeführt.
+
+7)
+
+6
+
+§ 13 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
+
+Philosophisch-Historische Fakultät: BachelorO
+
+446.520
+
 Leistungsbewertung
 § 14. Studentische Leistungen werden durch die Dozierenden nach
 dem Prinzip «bestanden» / «nicht bestanden» (pass/fail) oder mit einer
@@ -274,15 +314,8 @@ Zur Festlegung der Noten ist folgender Notenschlüssel zu verwenden:
 4,5 befriedigend
 4 genügend
 3,5–1 ungenügend
-
-6
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Modulprüfungen
-§ 15. Modulprüfungen überprüfen Module als Ganzes.
+§ 15.8) Modulprüfungen überprüfen Module als Ganzes.
 Modulprüfungen finden halbjährlich oder jährlich statt und erfordern eine Anmeldung.
 3
 Die Aufsicht über die Modulprüfungen obliegt der fachverantwortlichen Unterrichtskommission.
@@ -297,16 +330,33 @@ Eine schriftliche Modulprüfung erfolgt durch eine zweistündige
 Klausur oder eine schriftliche Arbeit (Seminararbeit, freie schriftliche
 Arbeit, Essays).
 7
+Modulprüfungen zum Nachweis von Sprachfertigkeiten umfassen
+sowohl schriftliche als auch mündliche Leistungen. Dauer, Umfang,
+Inhalt und Durchführung dieser Modulprüfungen orientieren sich an
+den Standards für den Erwerb international anerkannter Sprachfertigkeitszertifikate. Die Modalitäten sind in der Wegleitung des jeweiligen
+Studienfaches bzw. Studiengangs festgelegt.
+8
 Eine nicht bestandene Modulprüfung kann zweimal wiederholt werden. Das dreimalige Nichtbestehen einer Modulprüfung führt zum
 Ausschluss vom Bachelorstudium im jeweiligen Studienfach bzw. Studiengang.
-8
+9
 Der Ausschluss wird durch die Fakultät verfügt.
 2
 
+8)
+
+§ 15: Abs. 7 eingefügt durch Fakultätsbeschluss vom 16. 2. 2006 (wirksam seit
+1. 10. 2006); dadurch wurden die bisherigen Abs. 7 und 8 zu Abs. 8 und 9.
+
+7
+1. 10. 2006 74
+
+446.520
+
+Fakultäten
+
 Mündliche und schriftliche Leistungsnachweise in einzelnen
 Lehrveranstaltungen
-§ 16. Leistungsüberprüfungen in Lehrveranstaltungen wie Vorlesungen oder Sprachkursen erfolgen durch mündliche oder schriftliche
-Leistungsnachweise, sofern sie nicht im Rahmen einer Modulprüfung
+§ 16.9) Leistungsüberprüfungen in Lehrveranstaltungen wie Vorlesungen oder Kursen erfolgen durch mündliche oder schriftliche Leistungsnachweise, sofern sie nicht im Rahmen einer Modulprüfung
 durchgeführt werden.
 2
 Mündliche bzw. schriftliche Leistungsnachweise finden semesterweise statt; die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
@@ -318,24 +368,39 @@ Schriftliche Leistungsnachweise werden von den für die Lehrveranstaltung zustä
 5
 Nicht bestandene Leistungsüberprüfungen können einmal innerhalb
 eines halben Jahres wiederholt werden.
+6
+Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden»/«nicht bestanden»
+(pass/fail) oder mit Note.
+Referate, Essays, Übungsaufgaben und aktive Beteiligung
+§ 17.10) Leistungsüberprüfungen in interaktiven Lehrveranstaltungen
+wie Proseminaren, Seminaren, Übungen, Kolloquien, Arbeitsgemeinschaften, Kursen, geleiteten Praktika, Exkursionen, Tutoraten, Mitarbeit an Forschungsprojekten oder begleitetem Selbststudium erfolgen
+durch aktive Beteiligung, insbesondere in Form von Referaten, Essays
+oder Übungsaufgaben, sofern sie nicht im Rahmen einer Modulprüfung durchgeführt werden.
+2
+Leistungsüberprüfungen in interaktiven Lehrveranstaltungen finden
+semesterweise statt; die Anmeldung erfolgt mit dem Belegen der Lehrveranstaltung.
+3
+Nicht bestandene Leistungsüberprüfungen können nicht wiederholt
+werden.
+4
+Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden»/«nicht bestanden»
+(pass/fail).
 
-7
-1. 10. 2005 71
+9)
+
+10)
+
+8
+
+§ 16: Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006); Abs. 6 beigefügt durch denselben Beschluss.
+§ 17 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
+
+Philosophisch-Historische Fakultät: BachelorO
 
 446.520
 
-Fakultäten
-
-Referate, Essays, Übungsaufgaben und aktive Beteiligung
-§ 17. Leistungsüberprüfungen in interaktiven Lehrveranstaltungen
-wie Proseminaren, Seminaren, Übungen, Kolloquien, Lektürekursen,
-Exkursionen, Tutoraten, Mitarbeit an Forschungsprojekten oder begleitetem Selbststudium erfolgen durch aktive Beteiligung, insbesondere in Form von Referaten, Essays oder Übungsaufgaben, sofern sie
-nicht im Rahmen einer Modulprüfung durchgeführt werden.
-2
-Leistungsüberprüfungen in interaktiven Lehrveranstaltungen finden
-semesterweise statt.
-3
-Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden.
 Proseminar- und Seminararbeiten
 § 18. Interaktive Lehrveranstaltungen wie Proseminare, Seminare,
 Übungen, Kolloquien, Exkursionen und begleitetes Selbststudium
@@ -351,7 +416,8 @@ eine Überarbeitung.
 Eine nicht angenommene schriftliche Arbeit kann einmal mit einem
 neuen Thema neu verfasst werden.
 Praktikumsberichte
-§ 19. Die Leistungsüberprüfung von Praktika erfolgt durch Praktikumsberichte.
+§ 19. Die Leistungsüberprüfung von individuellen Praktika erfolgt
+durch Praktikumsberichte.11)
 2
 Praktika dauern mehrere Wochen bis zu sechs Monaten und finden
 in staatlichen oder privaten Institutionen statt. Nach Rücksprache mit
@@ -366,26 +432,33 @@ Tutorielle Tätigkeit und Tätigkeit in der studentischen Selbstverwaltung
 6 KP im komplementären Bereich angerechnet werden.
 2
 Der Entscheid über die Anrechnung erfolgt durch die fakultäre Prüfungskommission.
-
-8
-
-Philosophisch-Historische Fakultät: BachelorO
-
-446.520
-
 Bachelorprüfungen
 § 21. In jedem der beiden Studienfächer findet eine schriftliche Bachelorprüfung bzw. im Studiengang zwei schriftliche Bachelorprüfungen statt.
 2
 Die Bachelorprüfungen dauern in jedem Studienfach vier, in einem
 Studiengang zweimal vier Stunden und finden im Rahmen derselben
 Prüfungssession statt.
+
+11)
+
+§ 19 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006).
+
+9
+1. 10. 2006 74
+
+446.520
+
+Fakultäten
+
 3
+
 Studierende müssen sich für die Bachelorprüfungen anmelden. Die
 Fakultät regelt die Anmeldung zu den Bachelorprüfungen, Prüfungsabläufe und Termine in einem Reglement.
 4
 Zu den Bachelorprüfungen wird zugelassen, wer im Semester der
 Anmeldung mindestens 60 KP in jedem Studienfach bzw. 120 KP im
-Studiengang erworben und die für die Gesamtnote zählenden Seminararbeiten eingereicht hat.
+Studiengang erworben und die für die Gesamtnote zählenden, bewerteten Seminararbeiten nachweisen kann.12)
 5
 Als Prüfende fungieren die Dozierenden des betreffenden Studienfachs bzw. Studiengangs, die über eine Habilitation oder eine vergleichbare Qualifikation verfügen. Über Ausnahmen entscheidet die Prüfungskommission.
 6
@@ -403,9 +476,9 @@ a) die Noten der in den jeweiligen Studienordnungen vorgeschriebenen Seminararbe
 b) die Noten der Bachelorprüfungen in jedem der beiden Studienfächer (je 25%).
 2
 Beim Bachelorstudium eines Studiengangs wird die Abschlussnote
-folgendermassen ermittelt:
-a) die Noten der in der jeweiligen Studienordnung vorgeschriebenen
-Seminararbeiten (je 25%),
+folgendermassen ermittelt:13)
+a) der Durchschnitt der Noten der in der jeweiligen Studienordnung
+vorgeschriebenen Seminararbeiten (50%),
 b) die Noten der beiden Bachelorprüfungen (je 25%).
 Prädikat
 § 23. Für ein bestandenes Bachelorstudium werden folgende Prädikate vergeben:
@@ -415,12 +488,19 @@ magna cum laude (5)
 cum laude (4,5)
 rite (4)
 
-9
-1. 10. 2005 71
+12)
+
+13)
+
+10
+
+§ 21 Abs. 4 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006).
+§ 22 Abs. 2 lit. a in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit 1. 10. 2006).
+
+Philosophisch-Historische Fakultät: BachelorO
 
 446.520
-
-Fakultäten
 
 Bachelorurkunde und -zeugnis
 § 24. Wer das Bachelorstudium gemäss § 12 bestanden hat, erhält
@@ -455,20 +535,25 @@ Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungssekretariat ein 
 legt möglichst bald einen Termin für die Nachprüfung fest.
 3
 Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung als
-nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet.
+«nicht bestanden» (fail) bzw. wird mit der Note 1,0 bewertet.14)
+14)
 
-10
+§ 27 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam
+seit 1. 10. 2006).
 
-Philosophisch-Historische Fakultät: BachelorO
+11
+1. 10. 2006 74
 
 446.520
 
+Fakultäten
+
 Unlauteres Prüfungsverhalten
-§ 28. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
-bei schriftlichen Arbeiten insbesondere durch die unbefugte Verwertung unter Anmassung der Autorenschaft, gilt die betreffende Prüfung
-als nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im jeweiligen
-Studienfach bzw. Studiengang beschliessen. Der Ausschluss wird von
-der Fakultät verfügt.
+§ 28.15) Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht, bei schriftlichen Arbeiten insbesondere durch die unbefugte
+Verwertung unter Anmassung der Autorenschaft, gilt die betreffende
+Prüfung als «nicht bestanden» (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im
+jeweiligen Studienfach bzw. Studiengang beschliessen. Der Ausschluss
+wird von der Fakultät verfügt.
 Anrechnung von Studien- und Prüfungsleistungen
 § 29. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen sowie von Kreditpunkten, welche in einem anderen
 Studienfach oder Studiengang bzw. an einer anderen Hochschule erworben wurden bzw. werden, entscheidet die Prüfungskommission
@@ -495,12 +580,16 @@ eine Vertretung der Assistierenden sowie eine Vertretung der Studierenden. Bei U
 Vertreterinnen bzw. Vertreter der Gruppierung I, soweit sie sich einig
 sind, nicht überstimmt werden.
 
-11
-1. 10. 2005 71
+15)
+
+12
+
+§ 28 in der Fassung des Fakultätsbeschlusses vom 16. 2. 2006 (wirksam seit
+1. 10. 2006).
+
+Philosophisch-Historische Fakultät: BachelorO
 
 446.520
-
-Fakultäten
 
 2
 
@@ -532,11 +621,12 @@ Härtefälle
 § 33. In Härtefällen kann die Dekanin bzw. der Dekan begründete
 Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren.
 
-12
-
-Philosophisch-Historische Fakultät: BachelorO
+13
+1. 10. 2006 74
 
 446.520
+
+Fakultäten
 
 vi. rechtsmittel
 Verfügungen und Rekurse
@@ -568,12 +658,11 @@ werden auf ihre Äquivalenz überprüft. Über die Anerkennung und
 Anrechnung entscheidet die Prüfungskommission; bei der Anrechnung an ein Studienfach bzw. einen Studiengang entscheidet sie auf
 Antrag der Unterrichtskommission. Die Anrechnung an ausserfakultäre Studienfächer erfolgt nach Massgabe der jeweiligen Studienordnung.
 
-13
-1. 10. 2005 71
+14
 
 446.520
 
-Fakultäten
+Philosophisch-Historische Fakultät: BachelorO
 
 Inkrafttreten
 § 36. Diese Ordnung ist im Kantonsblatt zu publizieren. Sie wird am
@@ -582,45 +671,62 @@ Inkrafttreten
 Sie ersetzt die Ordnung der Philosophisch-Historischen Fakultät für
 das Lizentiatsexamen (lic. phil.) vom 9. Februar 1995. Die Ordnung der
 Philosophisch-Historischen Fakultät der Universität Basel über die Ergänzungsprüfung in Latein vom 3. November 1989 wird auf den gleichen Zeitpunkt aufgehoben.
-
 Anhang:
 Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu
 den Lehrveranstaltungsformen und den damit verbundenen Erwerb
 von Kreditpunkten:
 
-§21 Bachelorprüfung
+§ 21 Bachelorprüfung
 
-§20 tutorielle Tätigkeit /
+§ 20 tutorielle Tätigkeit /
 Selbstverwaltung
 
-§19 Praktikumsberichte
+§ 19 Praktikumsberichte
 
-§18 schriftl. Arbeiten
+§ 18 Proseminar- und
+Seminararbeiten
 
-§17 Referate, Essays +
+§ 17 Referate, Essays +
 aktive Beteiligung
 
-§16 mündl./schriftl.
+§ 16 mündl./schriftl.
 Leistungsnachweise
+
+§ 15 Modulprüfungen
+
+Lehrveranstaltungsform
+
+KP (Richtwerte)
+
+Form der Leistungsüberprüfung
 
 x
 
 Modul
+
+x
+
 Vorlesung
 
-2
+1-2
 
-Vorlesung mit Kolloquium
+Vorlesung mit Übung / Kolloquium
 
-3
+3-4
+
+x
 
 Proseminar
 
 3
 
+x
+
 Seminar
 
 3
+
+x
 
 Proseminararbeit
 
@@ -634,32 +740,45 @@ Seminararbeit
 
 3
 
+x
+
+Kolloquium
+
+3
+
+x
+
+Arbeitsgemeinschaft
+
+3
+
+x
+
 Tutorat
 
 2
 
-Sprachkurs
+Kurs mit Prüfung
 
 3-5
 
-Lektürekurs
+Kurs
 
 3-5
+
+x
+x
+
+x
+x
+x
 
 Exkursion
-Mitarbeit an Forschungsprojekt
 
 x
-x
-x
-x
-x
-x
-x
-x
-x
-x
-x
+
+Mitarbeit an Forschungsprojekt
+
 x
 x
 
@@ -672,15 +791,8 @@ Bachelorprüfung
 
 5/10
 
-14
-
-§15 Modulprüfungen
-
-Lehrveranstaltungsform
-
-KP (Richtwerte)
-
-Form der Leistungsüberprüfung
-
 x
 x
+
+15
+1. 10. 2006 74
