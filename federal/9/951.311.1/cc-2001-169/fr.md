@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/169"
 title: "Ordonnance de la CFB du 24 janvier 2001 sur les fonds de placement (OFP-CFB)"
 short: "OFP-CFB"
 lang: "fr"
-version: "2005-12-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20051231/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20051231-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/169/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-169-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur les fonds de placement
 951.311.1
 
 (OFP–CFB)
-du 24 janvier 2001 (Etat le 29 novembre 2005)
+du 24 janvier 2001 (Etat le 26 septembre 2006)
 
 La Commission fédérale des banques (CFB),
-vu les art. 43, al. 2, et 53, al. 4, de la loi fédérale du 18 mars 1994 sur les fonds de
-placement (LFP)1 (loi),
+vu les art. 43, al. 2, et 53, al. 4, de la loi fédérale du 18 mars 1994 sur les fonds
+de placement (LFP)1 (loi),
 vu l’art. 62, al. 1, de l’ordonnance du 19 octobre 1994 sur les fonds de placement
 (OFP)2,
 arrête:
@@ -48,7 +48,9 @@ a.4 dérivé au sens strict:
 – les options call ou put sur une action, sur un panier d’actions, sur
 un indice d’actions, sur un future sur actions ou un indice
 d’actions, sur un swap sur actions, sur une obligation, sur un taux
-d’intérêt, sur un indice obligataire ou de taux d’intérêt, sur un future ou un swap sur taux d’intérêt, sur taux de change, sur un future ou un swap sur devises, sur un Credit Default Swap,
+d’intérêt, sur un indice obligataire ou de taux d’intérêt, sur un
+future ou un swap sur taux d’intérêt, sur taux de change, sur un
+future ou un swap sur devises, sur un Credit Default Swap,
 – les swaps sur actions, sur taux d’intérêt ou sur devises ainsi que les
 Credit Default Swaps ou les Total Return Swaps,
 
@@ -74,7 +76,8 @@ Crédit
 
 2.
 
-les forwards ou les futures sur une action, sur un panier ou un indice d’actions, sur une obligation, sur un indice obligataire ou de
+les forwards ou les futures sur une action, sur un panier ou un
+indice d’actions, sur une obligation, sur un indice obligataire ou de
 taux d’intérêt, ou sur une devise,
 – les forwards rate agreements (opérations à terme sur taux d’intérêt).
 Le dérivé au sens strict peut être:
@@ -113,10 +116,12 @@ dérivé symétrique: un dérivé dont les potentiels de profit et de perte sont
 identiques (p. ex. future).
 
 h.8 dérivé asymétrique: un dérivé dont les potentiels de profit et de perte ne sont
-pas identiques (p. ex. option ou Credit Default Swap). Si l’asymétrie est positive, le potentiel de profit est plus grand que le risque de perte (p. ex. option call ou put achetée ou acheteur de protection d’un Credit Default Swap);
-si l’asymétrie est négative, c’est le risque de perte qui est plus grand (p. ex.
-option call ou put vendue ou vendeur de protection d’un Credit Default
-Swap).
+pas identiques (p. ex. option ou Credit Default Swap). Si l’asymétrie est
+positive, le potentiel de profit est plus grand que le risque de perte (p. ex.
+option call ou put achetée ou acheteur de protection d’un Credit Default
+Swap); si l’asymétrie est négative, c’est le risque de perte qui est plus grand
+(p. ex. option call ou put vendue ou vendeur de protection d’un Credit
+Default Swap).
 5
 6
 7
@@ -144,7 +149,10 @@ fluctuations de cours ne sont compensées qu’à la liquidation ou à l’éch�
 
 j.
 
-future: une opération à terme standardisée, négociée en bourse ou sur un autre marché réglementé, ouvert au public, dont la valeur de marché est déterminée et dont les fluctuations de valeur sont compensées chaque jour (markto-market).
+future: une opération à terme standardisée, négociée en bourse ou sur un
+autre marché réglementé, ouvert au public, dont la valeur de marché est
+déterminée et dont les fluctuations de valeur sont compensées chaque jour
+(mark-to-market).
 
 k.10 swap: une convention sur l’échange de paiements à certaines dates futures
 ou lors d’un événement de crédit. Le montant de chaque paiement est soit
@@ -158,12 +166,7 @@ lbis.11 dérivé sur crédit: une convention par laquelle une partie (acheteur d
 m. valeur du contrat: elle correspond:
 1. pour un swap, au produit de la valeur nominale du sous-jacent et du
 multiplicateur,
-2. pour tous les autres dérivés, au produit de la valeur vénale du sous-jacent et du multiplicateur.
-
-9
-10
-11
-
+2. pour tous les autres dérivés, au produit de la valeur vénale du sousjacent et du multiplicateur.
 n.
 
 multiplicateur: le nombre d’unités du sous-jacent contenues dans un contrat
@@ -186,7 +189,20 @@ l’augmentation de 1 % du rendement à l’échéance, ou inversement (sensitiv
 
 r.
 
-OTC (over-the-counter): la conclusion d’opérations hors bourse ou en dehors d’un autre marché réglementé, ouvert au public.
+OTC (over-the-counter): la conclusion d’opérations hors bourse ou en
+dehors d’un autre marché réglementé, ouvert au public.
+
+Art. 2
+
+Principes
+
+1 L’utilisation de dérivés n’est admise qu’aux fins d’une gestion efficace de la for-
+
+tune du fonds.12
+9
+10
+11
+12
 
 Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
 1er avril 2005 (RO 2005 1449).
@@ -194,19 +210,15 @@ Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur de
 1er avril 2005 (RO 2005 1449).
 Introduite par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
 1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
 
 3
 
 951.311.1
-Art. 2
 
 Crédit
 
-Principes
-
-1 L’utilisation de dérivés n’est admise qu’aux fins d’une gestion efficace de la for-
-
-tune du fonds.12
 2 L’utilisation de dérivés n’est permise que si:
 
 a.
@@ -240,7 +252,8 @@ fonctionnement des dérivés utilisés; et
 
 c.
 
-s’ils disposent de moyens techniques qui garantissent un fonctionnement régulier.
+s’ils disposent de moyens techniques qui garantissent un fonctionnement
+régulier.
 
 2 La direction règle l’utilisation des dérivés dans une directive interne. Cette direc-
 
@@ -249,7 +262,6 @@ tive doit être actualisée au moins une fois par année.
 
 l’activité de la direction l’exigent:
 
-12
 13
 
 4
@@ -269,15 +281,6 @@ management des risques:
 2. les compétences et les limites,
 3. la procédure d’évaluation et les simulations de crise;
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
-
 c.
 
 politique de risques:
@@ -287,11 +290,21 @@ politique de risques:
 4. les différences entre la durée et/ou la monnaie des moyens proches des
 liquidités, d’une part, et des dérivés utilisés, d’autre part, au sens de
 l’art. 10, al. 3,
-5. la gestion de la duration modifiée et du risque de décalage non parallèle
-de la courbe de rendement,
-6. les exigences quant à la corrélation pour l’utilisation de produits sur indices ou sur paniers et de dérivés sur taux d’intérêt;
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
 
+Fonds de placement - O de la CFB
+
+5.
+6.
 d.
+
+951.311.1
+
+la gestion de la duration modifiée et du risque de décalage non parallèle
+de la courbe de rendement,
+les exigences quant à la corrélation pour l’utilisation de produits sur
+indices ou sur paniers et de dérivés sur taux d’intérêt;
 
 exécution et évaluation:
 1. la documentation des opérations,
@@ -327,18 +340,7 @@ réglementé, ouvert au public.
 2 Les opérations OTC sont admises si les conditions énoncées aux art. 6 et 7 sont
 
 remplies.
-
-14
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-5
-
-951.311.1
 Art. 615
-
-Crédit
 
 Opérations OTC
 
@@ -349,7 +351,21 @@ répondant aux standards internationaux applicables.
 
 a.
 
+14
+15
+
 être une banque ou un institut financier spécialisés dans ce genre d’opérations et soumis à une surveillance;
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+5
+
+951.311.1
+
+Crédit
 
 b.
 
@@ -368,7 +384,8 @@ temps et à la valeur vénale.
 a.
 
 que le prix puisse être vérifié en tout temps au moyen de modèles
-d’évaluation appropriés et reconnus dans la pratique, et sur la base de la valeur vénale des sous-jacents;
+d’évaluation appropriés et reconnus dans la pratique, et sur la base de la
+valeur vénale des sous-jacents;
 
 b.
 
@@ -400,15 +417,27 @@ d’au moins «A-», «A3» ou équivalente.
 2 Lorsqu’une contrepartie ou un garant dispose de notations de plusieurs agences de
 
 notation reconnues par la CFB, la notation la plus basse est déterminante.
-3 Lorsque la notation d’une contrepartie ou d’un garant tombe en dessous de la no-
+3 Lorsque la notation d’une contrepartie ou d’un garant tombe en dessous de la
 
-tation minimale requise, les positions ouvertes doivent être dénouées dans un délai
-raisonnable en tenant compte des intérêts des investisseurs.
+notation minimale requise, les positions ouvertes doivent être dénouées dans un
+délai raisonnable en tenant compte des intérêts des investisseurs.
 4 Les exigences prescrites à l’al. 1 ne sont pas applicables à la banque dépositaire du
 
 fonds.
+Art. 8
 
-15
+Positions sur dérivés réduisant l’engagement
+
+1 Les positions sur dérivés réduisant l’engagement ne peuvent être utilisées que si:
+
+a.
+
+les engagements contractés sont couverts en permanence par les sousjacents; et
+
+b.16 la direction peut disposer en tout temps et sans restrictions de ces sousjacents. Ceux-ci ne doivent pas faire l’objet d’une opération de prêt de
+valeurs mobilières ou de mise ou de prise en pension, sauf s’il s’agit d’un
+dérivé sur un taux de change ou une devise.
+16
 
 6
 
@@ -417,19 +446,8 @@ Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur de
 
 Fonds de placement - O de la CFB
 
-Art. 8
-
 951.311.1
 
-Positions sur dérivés réduisant l’engagement
-
-1 Les positions sur dérivés réduisant l’engagement ne peuvent être utilisées que si:
-
-a.
-
-les engagements contractés sont couverts en permanence par les sous-jacents; et
-
-b.16 la direction peut disposer en tout temps et sans restrictions de ces sousjacents. Ceux-ci ne doivent pas faire l’objet d’une opération de prêt de valeurs mobilières ou de mise ou de prise en pension, sauf s’il s’agit d’un dérivé sur un taux de change ou une devise.
 1bis Les sous-jacents peuvent être utilisés simultanément comme couverture pour
 
 plusieurs positions sur dérivés réduisant l’engagement, si celles-ci comportent un
@@ -444,7 +462,7 @@ l’indice ou du panier et celle des sous-jacents qui servent de couverture.18
 conclues que si:
 a.
 
-une étroite corrélation entre la solvabilité et la durée existe entre les sous-jacents du dérivé sur taux d’intérêt et le portefeuille d’obligations qui sert de
+une étroite corrélation entre la solvabilité et la durée existe entre les sousjacents du dérivé sur taux d’intérêt et le portefeuille d’obligations qui sert de
 couverture;
 
 b.
@@ -468,17 +486,32 @@ valeurs suivantes:
 a.19 pour les options call, les futures et les forwards vendus ou les swaps, au produit du nombre de contrats et du multiplicateur;
 b.
 
-16
-17
-18
-19
-
 pour les options put achetées, au produit du nombre de contrats, du multiplicateur et du montant du delta. Si le delta n’est pas calculé, un delta de un
 doit être appliqué.
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
+2 Les positions sur dérivés sur des indices d’actions, des paniers d’actions, taux de
+
+change et des devises réduisant l’engagement sont couvertes si la valeur vénale des
+sous-jacents correspond aux valeurs suivantes:
+
+17
+18
+19
+20
+
+a.
+
+pour les options call, les futures et les forwards vendus ou les swaps, au produit du nombre de contrats et de la valeur du contrat;
+
+b.
+
+pour les options put achetées, au produit du nombre de contrats, de la valeur
+du contrat et du delta. Si le delta n’est pas calculé, un delta de un doit être
+appliqué.20
+
 Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
 1er avril 2005 (RO 2005 1449).
 Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
 1er avril 2005 (RO 2005 1449).
@@ -490,20 +523,6 @@ Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur de
 951.311.1
 
 Crédit
-
-2 Les positions sur dérivés sur des indices d’actions, des paniers d’actions, taux de
-
-change et des devises réduisant l’engagement sont couvertes si la valeur vénale des
-sous-jacents correspond aux valeurs suivantes:
-a.
-
-pour les options call, les futures et les forwards vendus ou les swaps, au produit du nombre de contrats et de la valeur du contrat;
-
-b.
-
-pour les options put achetées, au produit du nombre de contrats, de la valeur
-du contrat et du delta. Si le delta n’est pas calculé, un delta de un doit être
-appliqué.20
 
 3 Pour la couverture des positions sur dérivés sur taux d’intérêt ou sur dérivés de
 crédit réduisant l’engagement, les dispositions des al. 1 ou 2 sont applicables par
@@ -543,11 +562,6 @@ proches des liquidités.
 
 2 Par moyens proches des liquidités, on entend:
 
-20
-21
-
-8
-
 a.
 
 les liquidités au sens de l’art. 32 de l’OFP;
@@ -567,15 +581,6 @@ d.
 les limites de crédit octroyées au fonds de placement mais non utilisées, dans
 le cadre des limites légales et réglementaires maximales.
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
-
 3 Si la durée et/ou la monnaie des moyens proches des liquidités et celle(s) des posi-
 
 tions sur dérivés augmentant l’engagement diffèrent, les risques qui en découlent
@@ -586,7 +591,25 @@ doivent être pris en considération.
 couverture pour plusieurs positions sur dérivés augmentant l’engagement si celles-ci
 comportent un risque de marché ou de crédit et qu’elles se rapportent aux mêmes
 sous-jacents.23
+
+21
+22
+23
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
+(RO 2005 1449).
+Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
 Art. 11
+
+951.311.1
 
 Couverture des positions sur dérivés augmentant l’engagement
 
@@ -619,12 +642,6 @@ analogie.25
 3 Les positions sur dérivés sur taux d’intérêt augmentant l’engagement ne doivent
 
 pas être entièrement couvertes par des moyens proches des liquidités si:
-
-22
-23
-24
-25
-
 a.
 
 elles sont conclues dans le but d’augmenter la duration modifiée d’un portefeuille d’obligations d’un fonds de placement;
@@ -634,21 +651,7 @@ b.
 la duration modifiée tant du portefeuille d’obligations que des dérivés sur
 taux d’intérêt utilisés peut être déterminée de manière exacte; et
 
-Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
-(RO 2005 1449).
-Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-9
-
-951.311.1
 c.
-
-Crédit
 
 la duration modifiée du portefeuille d’obligations, y compris les dérivés sur
 taux d’intérêt utilisés, ne dépasse jamais 8 %. Le règlement du fonds peut
@@ -665,6 +668,26 @@ Les placements ou les liquidités au sens de l’art. 32 de l’OFP doivent êtr
 selon le règlement du fonds dans la monnaie du côté augmentant l’engagement.
 
 2
+
+24
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+9
+
+951.311.1
+
+Crédit
 
 3 Les transactions sur une autre monnaie ne sont autorisées que si:
 
@@ -707,25 +730,8 @@ conditions de la présente ordonnance.
 tail de prix des sous-jacents, il peut être dérogé à l’al. 1 comme suit:
 a.
 
-26
-27
-28
-
-10
-
-Des positions sur dérivés réduisant l’engagement de la combinaison, seul celui ayant le prix d’exercice le plus bas doit être couvert par des sous-jacents.
-Dans ce cas, un delta de un doit être appliqué.
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
+Des positions sur dérivés réduisant l’engagement de la combinaison, seul
+celui ayant le prix d’exercice le plus bas doit être couvert par des sousjacents. Dans ce cas, un delta de un doit être appliqué.
 
 b.
 
@@ -748,7 +754,18 @@ compte avec ce produit, multiplié par moins un, dans les limites réglementaire
 prix des sous-jacents, il peut être dérogé à l’al. 1 comme suit:
 a.
 
+28
+
+10
+
 Les positions sur dérivés réduisant l’engagement d’une combinaison ne doivent pas être couvertes par des sous-jacents.
+
+Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
 
 b.
 
@@ -775,7 +792,7 @@ Dérivés exotiques
 
 a.
 
-peut calculer le delta minimal et maximal de l’éventail de prix des sous-jacents; et
+peut calculer le delta minimal et maximal de l’éventail de prix des sousjacents; et
 
 b.
 
@@ -792,40 +809,46 @@ b.
 
 pris en compte dans les limites légales et réglementaires maximales prescrites à l’art. 17, al. 1.
 
-3 Lorsque le delta minimal est négatif, le dérivé exotique, pondéré avec le delta mi-
+3 Lorsque le delta minimal est négatif, le dérivé exotique, pondéré avec le delta
 
-nimal, doit être:
+minimal, doit être:
 a.
 
 couvert en permanence par des sous-jacents correspondants; et
 
 b.
 
-pris en compte dans les limites réglementaires minimales prescrites à l’art.
-17, al. 2.
+pris en compte dans les limites réglementaires minimales prescrites à
+l’art. 17, al. 2.
 
-11
-
-951.311.1
 Art. 15
-
-Crédit
 
 Warrants, emprunts à option et emprunts convertibles, produits
 structurés
 
 1 Les warrants sont traités comme des dérivés selon les dispositions de la présente
 ordonnance.
-2 Pour un prêt à option, l’option correspondante (warrant) est traitée comme un dé-
+2 Pour un prêt à option, l’option correspondante (warrant) est traitée comme un
 
-rivé selon les dispositions de la présente ordonnance.
+dérivé selon les dispositions de la présente ordonnance.
 3 Lorsqu’un versement supplémentaire est exigible pour un emprunt convertible lors
 
 de la conversion, il doit être couvert par des moyens proches des liquidités.29
 4 Les produits structurés sont traités comme des combinaisons ou des dérivés exoti-
 
 ques selon les dispositions de la présente ordonnance.
+
+29
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+11
+
+951.311.1
 Art. 16
+
+Crédit
 
 Prescriptions générales en matière d’imputation
 
@@ -836,12 +859,18 @@ a.
 
 les placements au sens de l’art. 31 de l’OFP;
 
-b.30 les liquidités au sens de l’art. 32 OFP;
+b.30
+
+les liquidités au sens de l’art. 32 OFP;
+
 c.
 
 les dérivés;
 
-d.31 les créances contre des parties à des opérations OTC.
+d.31
+
+les créances contre des parties à des opérations OTC.
+
 2 Lorsqu’une limitation de placement est dépassée vers le haut en raison de fluctua-
 
 tions du marché ou de changements dans la fortune du fonds, l’art. 29, al. 2, de
@@ -862,28 +891,19 @@ Prise en compte des dérivés
 
 les prescrites, notamment dans le respect des prescriptions de répartition des risques,
 comme suit:
+a.32 pour les futures et les forwards achetés ou les swaps (côté augmentant
+l’engagement), à concurrence du produit du nombre de contrats et de la
+valeur du contrat;
+b.33 pour les futures et les forwards vendus ou les swaps (côté réduisant l’engagement), à concurrence du produit du nombre de contrats (négatif) et de la
+valeur du contrat;
 
-29
 30
 31
+32
+33
 
 12
 
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
-
-a.32 pour les futures et les forwards achetés ou les swaps (côté augmentant
-l’engagement), à concurrence du produit du nombre de contrats et de la valeur du contrat;
-b.33 pour les futures et les forwards vendus ou les swaps (côté réduisant l’engagement), à concurrence du produit du nombre de contrats (négatif) et de la
-valeur du contrat;
 c.
 
 pour les options call achetées, à concurrence du produit du nombre de contrats, de la valeur du contrat et du delta. Si le delta n’est pas calculé, un delta
@@ -896,8 +916,20 @@ les options call vendues ne doivent pas être imputées;
 e.
 
 pour les options put achetées, à concurrence du produit du nombre de contrats, de la valeur du contrat et du delta (négatif). Si le delta n’est pas calculé, elles ne doivent pas être imputées;
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
 
 f.
+
+951.311.1
 
 pour les options put vendues, à concurrence du produit du nombre de contrats et de la valeur du contrat.
 
@@ -905,7 +937,8 @@ pour les options put vendues, à concurrence du produit du nombre de contrats et
 
 tes, comme suit:
 a.34 pour les futures et les forwards achetés ou les swaps (côté augmentant
-l’engagement), à concurrence du produit du nombre de contrats et de la valeur du contrat;
+l’engagement), à concurrence du produit du nombre de contrats et de la
+valeur du contrat;
 b.35 pour les futures et les forwards vendus ou les swaps (côté réduisant l’engagement), à concurrence du produit du nombre de contrats (négatif) et de la
 valeur du contrat;
 c.
@@ -929,26 +962,7 @@ les options put vendues ne doivent pas être imputées.
 
 couverture avec des positions sur dérivés réduisant l’engagement, temporairement et
 en tenant compte des intérêts des investisseurs.
-32
-33
-34
-35
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-13
-
-951.311.1
 Art. 18
-
-Crédit
 
 Imputation de créances contre des contreparties
 
@@ -960,9 +974,27 @@ lées sur la base des valeurs actuelles de remplacement.
 avec la même contrepartie peuvent être compensées si une convention (contrat de
 netting) qui remplit les conditions énoncées à l’art. 12f de l’ordonnance du 17 mai
 1972 sur les banques36 a été conclue avec cette contrepartie.
-3 ... 37
+3 ...37
 
+34
+35
+36
+37
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+RS 952.02
+Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
+(RO 2005 1449).
+
+13
+
+951.311.1
 Art. 19
+
+Crédit
 
 Compensation
 
@@ -989,20 +1021,6 @@ modèles d’évaluation appropriés et reconnus dans la pratique sur la base de
 vénales des sous-jacents. Les évaluations doivent être documentées et pouvoir être
 vérifiées en tout temps.
 
-36
-37
-38
-
-14
-
-RS 952.02
-Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
-(RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
 Section 2
 
 Prêt de valeurs mobilières («securities lending»)
@@ -1010,8 +1028,6 @@ Prêt de valeurs mobilières («securities lending»)
 Art. 2139
 
 Définition
-
-951.311.1
 
 Au sens de la présente section, on entend par prêt de valeurs mobilières un acte
 juridique semblable au prêt de consommation par lequel la direction s’engage
@@ -1028,6 +1044,21 @@ et pour son propre compte («principal») ou donner le mandat à un intermédiai
 mettre les valeurs mobilières à la disposition d’un emprunteur, soit fiduciairement en
 tant que représentant indirect («agent»), soit en tant que représentant direct («finder»), en tenant compte des prescriptions de la présente section.
 2 La direction conclut avec chaque emprunteur ou chaque intermédiaire un contrattype de prêt de valeurs mobilières.
+
+38
+39
+
+14
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
+
 3 La direction règle le prêt de valeurs mobilières dans une directive interne. Cette
 
 directive doit être actualisée au moins une fois par année.
@@ -1046,18 +1077,7 @@ valeurs mobilières.
 ticipe pas au prêt de valeurs mobilières ni en tant qu’emprunteur ni en tant qu’intermédiaire. La banque dépositaire ne peut refuser son accord que s’il n’est pas assuré
 qu’elle puisse remplir ses obligations légales et contractuelles de traitement, de
 garde, d’information et de contrôle.
-
-39
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-15
-
-951.311.1
 Art. 24
-
-Crédit
 
 Valeurs mobilières pouvant faire l’objet d’un prêt
 
@@ -1089,7 +1109,20 @@ cas, la durée effective du prêt de valeurs mobilières est limitée à 30 jour
 disposer à nouveau juridiquement, le même jour ouvrable bancaire ou le jour ouvrable bancaire suivant, des valeurs mobilières prêtées, la totalité de chaque genre
 (numéro de valeur) peut faire l’objet d’un prêt. La durée effective du prêt de valeurs
 mobilières est, dans ce cas, illimitée.
+40
+41
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+15
+
+951.311.1
 Art. 27
+
+Crédit
 
 Contenu minimal du contrat-type
 
@@ -1100,12 +1133,6 @@ principe être prêtées ainsi que les valeurs mobilières exclues du prêt.
 3 La direction convient, dans le contrat-type, avec l’emprunteur ou avec l’intermé-
 
 diaire:
-
-40
-41
-
-16
-
 a.
 
 que celui-ci met en gage ou transfère en propriété en faveur de la direction
@@ -1119,15 +1146,6 @@ valeur vénale des valeurs mobilières prêtées;
 c.
 
 que les sûretés doivent remplir les conditions citées à l’art. 28;
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
 
 d.
 
@@ -1154,6 +1172,10 @@ Sûretés
 
 1 Seuls les actifs suivants sont admis comme sûretés:
 
+42
+
+16
+
 a.
 
 des liquidités;
@@ -1178,8 +1200,15 @@ e.
 les actions négociées en bourse ou sur un autre marché réglementé, ouvert au
 public, en Suisse, dans un Etat membre de l’Union européenne ou de
 l’Espace économique européen, ou aux Etats-Unis (USA), et émises par des
-sociétés participant à un indice représentatif de valeurs de haute capitalisation.
 
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
+
+sociétés participant à un indice représentatif de valeurs de haute capitalisation.
 2 Lorsqu’un émetteur ou les valeurs mobilières transférées en tant que garantie, un
 
 garant ou une banque tierce est noté par plusieurs agences de notation reconnues par
@@ -1188,24 +1217,6 @@ la CFB, la notation la plus basse est déterminante.43
 
 velles sûretés doivent être fournies qui remplissent les exigences prescrites, à moins
 que l’opération visée ne soit dissoute immédiatement.44
-
-42
-43
-44
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-17
-
-951.311.1
-
-Crédit
-
 4 Les actions ne peuvent être prises en compte en tant que sûretés que si elles peu-
 
 vent être évaluées chaque jour et être facilement négociées. Elles ne peuvent être
@@ -1237,13 +1248,34 @@ elle calcule au moins une fois par mois les commissions venant à échéance;
 
 c.
 
-elle veille à un déroulement sûr et contractuellement correct du prêt de valeurs mobilières et surveille notamment le respect des exigences concernant
-les sûretés;
+elle veille à un déroulement sûr et contractuellement correct du prêt de
+valeurs mobilières et surveille notamment le respect des exigences concernant les sûretés;
 
 d.46 elle accomplit même pendant la durée du prêt de valeurs mobilières les actes
 d’administration qui lui incombent selon le règlement de dépôt et fait valoir
-tous les droits afférents aux valeurs mobilières prêtées dans la mesure où elles n’ont pas été cédées dans le cadre du contrat-type.
+tous les droits afférents aux valeurs mobilières prêtées dans la mesure où
+elles n’ont pas été cédées dans le cadre du contrat-type.
+
+43
+44
+45
+46
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+17
+
+951.311.1
 Art. 30
+
+Crédit
 
 Inventaire et compte de fortune, prise en compte dans les limitations
 de placement
@@ -1254,20 +1286,6 @@ taire de la fortune du fonds et prises en compte dans le compte de fortune.
 2 Les valeurs mobilières prêtées sont prises en compte dans les limitations de place-
 
 ment légales et réglementaires prescrites.
-
-45
-46
-
-18
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
-951.311.1
 
 Section 3
 Mise et prise en pension de valeurs mobilières («Repo, Reverse Repo»)
@@ -1285,7 +1303,8 @@ Repurchase Agreement en tant qu’opération de contrepartie.
 b.47 repo: l’acte juridique qui désigne la vente de valeurs mobilières par le prêteur de valeurs mobilières à l’emprunteur, liée à un rachat simultané d’autant
 de valeurs mobilières du même genre (numéro de valeur) et de même qualité, à une date future déterminée ou non. L’emprunteur de valeurs mobilières
 doit remettre au prêteur les revenus venant à échéance durant les mises et
-prises en pension de valeurs mobilières. Le risque de cours des valeurs mobilières est assumé par le prêteur.
+prises en pension de valeurs mobilières. Le risque de cours des valeurs
+mobilières est assumé par le prêteur.
 c.
 
 reverse repo: l’opération repo du point de vue de la contrepartie (emprunteur
@@ -1313,7 +1332,18 @@ type de mise et prise en pension de valeurs mobilières.
 3 La direction règle les mises et prises en pension dans une directive interne. Cette
 
 directive doit être actualisée au moins une fois par année.
+47
+
+18
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
 Art. 33
+
+951.311.1
 
 Contreparties et intermédiaires autorisés
 
@@ -1323,17 +1353,6 @@ direction n’effectue des mises et prises en pension de valeurs mobilières
 qu’avec des contreparties ou des intermédiaires de premier ordre spécialisés dans ce
 genre d’opérations, tels que des banques, des brokers et des assurances ainsi que des
 organismes de clearing de valeurs mobilières reconnus, qui garantissent une exécution irréprochable des mises et prises en pension.
-
-47
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-19
-
-951.311.1
-
-Crédit
 
 2 La direction doit obtenir l’accord de la banque dépositaire lorsque celle-ci ne par-
 
@@ -1358,9 +1377,9 @@ Art. 35
 
 Valeurs mobilières pouvant faire l’objet de Reverse repos
 
-1 La direction ne peut acquérir, dans le cadre de Reverse repos, que les valeurs mo-
+1 La direction ne peut acquérir, dans le cadre de Reverse repos, que les valeurs
 
-bilières suivantes:
+mobilières suivantes:
 a.
 
 les valeurs mobilières à revenu fixe ou variable de la Confédération, des cantons et des communes;
@@ -1375,45 +1394,45 @@ agence de notation reconnue par la CFB.
 
 plusieurs agences de notation reconnues par la CFB, la notation la plus basse est
 déterminante.49
-3 Lorsque cette notation tombe en dessous de la notation minimale requise, le Re-
+3 Lorsque
 
-verse repo doit être dénoncé dans un délai raisonnable en tenant compte des intérêts
-des investisseurs.50
+cette notation tombe en dessous de la notation minimale requise, le
+Reverse repo doit être dénoncé dans un délai raisonnable en tenant compte des
+intérêts des investisseurs.50
+
 4 Des Reverse repos ne peuvent être conclus que pour détenir des liquidités adéqua-
 
 tes dans le fonds.
+48
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+19
+
+951.311.1
+
+Crédit
+
 5 La
 
 direction ne peut ni prêter ou vendre, ni utiliser en tant que couverture
 d’obligations résultant d’instruments financiers dérivés, les valeurs mobilières
 acquises au moyen d’un Reverse repo.51
 
-48
-49
-50
-51
-
-20
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
 Art. 36
-
-951.311.1
 
 Conditions et délais de dénonciation
 
 L’opération individuelle de même que le contrat-type de mise et prise en pension de
-valeurs mobilières doivent pouvoir être dénoncés en tout temps. Si un délai de dénonciation a été convenu, sa durée ne doit pas excéder dix jours ouvrables bancaires.
+valeurs mobilières doivent pouvoir être dénoncés en tout temps. Si un délai de
+dénonciation a été convenu, sa durée ne doit pas excéder dix jours ouvrables bancaires.
 Art. 3752
 
 Volume et durée du repo
@@ -1433,47 +1452,50 @@ Art. 38
 Garantie des créances monétaires et des créances en valeurs
 mobilières
 
-1 Pour garantir les créances monétaires et les créances en valeurs mobilières des mi-
+1 Pour garantir les créances monétaires et les créances en valeurs mobilières des
 
-ses et prises en pension de valeurs mobilières, les créances et les obligations doivent
-être évaluées chaque jour au cours actuel du marché et la différence compensée chaque jour (mark-to-market), en tenant compte des intérêts courus ainsi que des revenus venant à échéance revenant au prêteur de valeurs mobilières.
-2 La compensation doit être effectuée en espèces ou en valeurs mobilières. Les va-
+mises et prises en pension de valeurs mobilières, les créances et les obligations
+doivent être évaluées chaque jour au cours actuel du marché et la différence compensée chaque jour (mark-to-market), en tenant compte des intérêts courus ainsi que
+des revenus venant à échéance revenant au prêteur de valeurs mobilières.
+2 La compensation doit être effectuée en espèces ou en valeurs mobilières. Les
 
-leurs mobilières doivent être comparables, en catégorie et en qualité, à celles utilisées pour la mise ou la prise en pension.
+valeurs mobilières doivent être comparables, en catégorie et en qualité, à celles utilisées pour la mise ou la prise en pension.
 Art. 39
 
 Contenu minimal du contrat-type
 
 1 Le contrat-type doit correspondre aux standards internationaux applicables.
-2 Il doit mentionner les fonds de placement pouvant en principe faire l’objet de mi-
+2 Il doit mentionner les fonds de placement pouvant en principe faire l’objet de
 
-ses et prises en pension ainsi que les valeurs mobilières exclues des mises et prises
-en pension.
+mises et prises en pension ainsi que les valeurs mobilières exclues des mises et
+prises en pension.
+
+51
+52
+
+20
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
+
 3 La direction convient, dans le contrat-type, avec la contrepartie ou avec l’intermé-
 
 diaire que:
 a.
 
-52
-
 l’emprunteur de valeurs mobilières répond envers le prêteur:
 1. du paiement ponctuel et intégral des revenus venant à échéance durant
 la période de la mise ou prise en pension et des prestations de compensation à fournir au sens de l’art. 38,
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-21
-
-951.311.1
-
-Crédit
-
-2.
-
-de l’exercice d’autres droits, tels que les droits de conversion et de
+2. de l’exercice d’autres droits, tels que les droits de conversion et de
 souscription, et
 3.53 de la restitution, conformément au contrat, d’autant de valeurs mobilières du même genre (numéro de valeur) et de même qualité;
+
 b.
 
 le prêteur de valeurs mobilières répond envers l’emprunteur:
@@ -1501,7 +1523,8 @@ prise en pension;
 
 b.
 
-elle veille à la compensation quotidienne en espèces ou en valeurs mobilières des modifications de valeur des valeurs mobilières faisant l’objet de mises ou prises en pension (mark-to-market);
+elle veille à la compensation quotidienne en espèces ou en valeurs mobilières des modifications de valeur des valeurs mobilières faisant l’objet de
+mises ou prises en pension (mark-to-market);
 
 c.54 elle accomplit même pendant la durée de la mise ou de la prise en pension
 les actes d’administration qui lui incombent selon le règlement de dépôt et
@@ -1515,6 +1538,21 @@ Prise de crédit au moyen de repos
 1 La conclusion de repos est considérée, pour les fonds de placement, comme une
 
 prise de crédit au sens de l’art. 34, al. 2, de l’OFP.
+
+53
+54
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+21
+
+951.311.1
+
+Crédit
+
 2 Les engagements en espèces contractés par des repos ainsi que les éventuels autres
 
 crédits doivent correspondre aux limitations légales et réglementaires en matière de
@@ -1524,21 +1562,7 @@ crédit.
 quisition de valeurs mobilières de même catégorie, qualité, solvabilité de l’émetteur
 et durée en relation avec la conclusion d’un Reverse repo, ces sommes ne sont pas
 considérées comme une prise de crédit.
-53
-54
-
-22
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-Fonds de placement - O de la CFB
-
 Art. 42
-
-951.311.1
 
 Délimitation des Reverse repos par rapport à un octroi de crédit
 
@@ -1576,7 +1600,8 @@ linéaire de leur valeur.
 résultats.
 4 Les valeurs mobilières acquises par l’intermédiaire d’un Reverse repo ne doivent
 
-pas être reportées dans l’inventaire de la fortune du fonds, ni dans le compte de résultats.
+pas être reportées dans l’inventaire de la fortune du fonds, ni dans le compte de
+résultats.
 5 Les créances financières résultant de Reverse repos sont portées dans le compte de
 
 fortune sous «Créances résultant de mises et prises en pension» à leur valeur calculée au moment de l’évaluation, en tenant compte d’un développement linéaire de
@@ -1585,11 +1610,11 @@ leur valeur.
 
 dans le compte de résultats.
 
-23
+22
+
+Fonds de placement - O de la CFB
 
 951.311.1
-
-Crédit
 
 Chapitre 2
 
@@ -1648,16 +1673,15 @@ postes prévus aux art. 48 à 50.
 
 55
 
-24
-
-Nouvelle teneur selon le ch. I de l'O de la CFB du 27 sept. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la CFB du 27 sept. 2005, en vigueur depuis le
 31 déc. 2005 (RO 2005 5217).
 
-Fonds de placement - O de la CFB
-
-Art. 48
+23
 
 951.311.1
+Art. 48
+
+Crédit
 
 Fonds en valeurs mobilières
 
@@ -1670,7 +1694,9 @@ Instruments du marché monétaire
 Créances résultant de mises et prises en pension
 1.356
 
-1.4
+1.3.2
+1.3.3
+1.457
 1.5
 1.6
 1.7
@@ -1681,11 +1707,7 @@ Obligations, obligations convertibles, emprunts à option et autres papiersvaleu
 Actions et autres papiers-valeurs et droits-valeurs de participation
 Parts d’autres fonds de placement
 Autres placement
-... 58
-Valeurs mobilières (y compris les valeurs mobilières prêtées ainsi que les
-mises et prises en pension)
-Autres papiers-valeurs et droits-valeurs
-Autres droits assimilables aux valeurs mobilières
+...58
 Instruments financiers dérivés
 Gains et pertes de capital réalisés, accumulés (solde débiteur).
 
@@ -1716,35 +1738,6 @@ Opérations hors bilan
 4.2
 4.3
 4.4
-
-Revenus
-Rendements des placements
-Autres revenus
-Participation des souscripteurs aux revenus courus
-Gains et pertes de capital réalisés (solde créancier).
-
-1.3.1
-1.3.2
-1.3.3
-1.457
-1.5
-1.3
-
-56
-57
-58
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
-(RO 2005 1449).
-
-25
-
-951.311.1
-
 5.
 5.1
 5.2
@@ -1753,10 +1746,12 @@ Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril
 5.5
 5.6
 5.7
-Art. 49
 
-Crédit
-
+Revenus
+Rendements des placements
+Autres revenus
+Participation des souscripteurs aux revenus courus
+Gains et pertes de capital réalisés (solde créancier).
 Charges
 Intérêts passifs
 Frais de révision
@@ -1765,6 +1760,28 @@ Rémunérations réglementaires versées à la banque dépositaire
 Autres charges
 Participation des porteurs de parts sortants aux revenus courus
 Gains et pertes de capital réalisés (solde débiteur).
+
+1.3.1
+
+56
+57
+58
+
+24
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
+(RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+Art. 49
+
+951.311.1
+
 Autres fonds de placement
 
 Les exigences relatives à la structure minimale des plans comptables des fonds en
@@ -1827,6 +1844,8 @@ Report de bénéfice.
 3.4
 3.5
 3.6
+3.7
+3.8
 
 Revenus
 Produits des valeurs mobilières à court terme servant un intérêt fixe
@@ -1835,16 +1854,6 @@ Intérêts intercalaires portés à l’actif
 Produits des participations
 Intérêts sur les avances aux sociétés immobilières
 Autres revenus
-
-26
-
-Fonds de placement - O de la CFB
-
-951.311.1
-
-3.7
-3.8
-
 Participation des souscripteurs aux revenus courus
 Gains et pertes de capital réalisés (solde créancier).
 
@@ -1858,20 +1867,15 @@ Autres intérêts passifs
 Entretien et réparations
 Autres frais d’immeubles
 Impôts et taxes
-Frais d’administration
-Frais d’évaluation et de révision
-Amortissements des immeubles
-Provisions pour réparations futures
-Rémunérations réglementaires versées à la direction
-Rémunérations réglementaires versées à la banque dépositaire
-Autres charges
-Participation des porteurs de parts sortants aux revenus courus
-Gains et pertes de capital réalisés (solde débiteur).
 
 4.2
 4.3
 4.4
 4.5
+
+25
+
+951.311.1
 4.6
 4.7
 4.8
@@ -1881,6 +1885,18 @@ Gains et pertes de capital réalisés (solde débiteur).
 4.12
 4.13
 4.14
+
+Crédit
+
+Frais d’administration
+Frais d’évaluation et de révision
+Amortissements des immeubles
+Provisions pour réparations futures
+Rémunérations réglementaires versées à la direction
+Rémunérations réglementaires versées à la banque dépositaire
+Autres charges
+Participation des porteurs de parts sortants aux revenus courus
+Gains et pertes de capital réalisés (solde débiteur).
 
 2 Les plans comptables des sociétés immobilières doivent être tenus de manière à
 
@@ -1896,11 +1912,10 @@ Art. 52
 
 Comptes de placement
 
-1 La direction tient pour chaque genre de placement un compte particulier dans le-
+1 La direction tient pour chaque genre de placement un compte particulier dans
 
-quel les placements sont inscrits au prix de revient (y compris les frais accessoires).
+lequel les placements sont inscrits au prix de revient (y compris les frais accessoires).
 2 Si elle acquiert des actions d’une société immobilière à un prix supérieur à celui
-
 qui correspond à la valeur comptable des actifs de ladite société, il n’y a pas lieu de
 procéder, dans les livres de la société, à une revalorisation des actifs.
 3 La revalorisation des placements au profit du compte de résultats et leur amortis-
@@ -1920,18 +1935,16 @@ c.
 
 les immeubles, y compris les accessoires, qui font l’objet des amortissements commandés par les circonstances.
 
-27
-
-951.311.1
 Art. 53
-
-Crédit
 
 Contrôle des parts et des certificats de parts
 
 1 La banque dépositaire enregistre les émissions et les rachats de parts (y compris les
 
 fractions) au fur et à mesure dans un journal. Elle y inscrit:
+
+26
+
 a.
 
 la date de l’émission, respectivement du rachat;
@@ -1947,6 +1960,8 @@ le paiement brut du souscripteur;
 d.
 
 les frais et les rémunérations par émission, respectivement par rachat;
+
+Fonds de placement - O de la CFB
 
 e.
 
@@ -1964,6 +1979,8 @@ h.
 
 le montant à la charge du fonds.
 
+951.311.1
+
 2 Si les parts sont nominatives, l’identité de l’investisseur doit être enregistrée dans
 
 le journal.
@@ -1980,14 +1997,16 @@ droits, au cours de l’exercice, au compte «gains et pertes de capital réalis
 compte de résultats.
 2 Elle débite de ce compte les charges qui sont en rapport direct avec la vente (com-
 
-missions de vente versées à des intermédiaires, commissions réglementaires à la direction, courtages, taxes, etc.).
+missions de vente versées à des intermédiaires, commissions réglementaires à la
+direction, courtages, taxes, etc.).
 3 Elle transfère, avant la clôture, le solde du compte sur le compte du bilan «gains et
 
 pertes de capital réalisés, accumulés».
 4 Si elle effectue des répartitions de bénéfice par prélèvement sur le compte du bilan
 
 «gains et pertes de capital réalisés, accumulés», le compte relatif à l’utilisation du
-résultat (art. 70 OFP) devra mentionner dans quelle mesure les gains de capital répartis proviennent d’exercices précédents.
+résultat (art. 70 OFP) devra mentionner dans quelle mesure les gains de capital
+répartis proviennent d’exercices précédents.
 
 Chapitre 2
 
@@ -2000,14 +2019,7 @@ Structure minimale du compte de fortune et du compte de résultats
 La direction publie, dans les rapports annuels et semestriels, le compte de fortune
 évalué à la valeur vénale et le compte de résultats du fonds qui doivent contenir au
 moins les postes cités aux art. 56 à 58.
-
-28
-
-Fonds de placement - O de la CFB
-
 Art. 56
-
-951.311.1
 
 Fonds en valeurs mobilières
 
@@ -2019,14 +2031,22 @@ comprennent au moins les postes suivants:
 1.1.2
 1.2
 1.3
+
+Compte de fortune
+Avoirs en banques (y compris les placements fiduciaires auprès de
+banques tierces), groupés en
+Avoirs à vue
+Avoirs à terme
+Instruments du marché monétaire
+Créances résultant des mises et prises en pension
+27
+
+951.311.1
 1.459
 1.4.1
 1.4.2
 1.4.3
 1.560
-1.6
-1.4
-1.5
 1.6
 1.7
 1.8
@@ -2039,18 +2059,23 @@ comprennent au moins les postes suivants:
 2.
 2.1
 2.2
-
+2.3
+2.4
+2.5
+2.6
+2.7
+3.
+3.1
+3.2
+3.3
 59
 60
 61
 
-Compte de fortune
-Avoirs en banques (y compris les placements fiduciaires auprès de
-banques tierces), groupés en
-Avoirs à vue
-Avoirs à terme
-Instruments du marché monétaire
-Créances résultant des mises et prises en pension
+28
+
+Crédit
+
 Valeurs mobilières (y compris les valeurs mobilières prêtées ainsi que les
 mises en pension) groupés en:
 Obligations, obligations convertibles, emprunts à option et autres papiersvaleurs et droits-valeurs de créance
@@ -2058,10 +2083,6 @@ Actions et autres papiers-valeurs et droits-valeurs de participation
 Parts d’autres fonds de placement
 Autres placements
 ... 61
-Valeurs mobilières (y compris les valeurs mobilières prêtées ainsi que les
-mises et prises en pension)
-Autres papiers-valeurs et droits-valeurs
-Autres droits assimilables aux valeurs mobilières
 Instruments financiers dérivés
 Autres actifs
 Fortune totale du fonds
@@ -2078,21 +2099,6 @@ transactions
 Indications sur le genre et le volume des moyens proches des liquidités
 (art. 10, al. 2) liés à des opérations sur instruments financiers dérivés,
 ouvertes à la date du bilan
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
-(RO 2005 1449).
-
-29
-
-951.311.1
-2.3
-
-Crédit
-
 Indications sur le genre et le volume des sous-jacents liés à des
 opérations sur instruments financiers dérivés, ouvertes à la date du bilan
 Indications sur la somme des crédits contractés, à la date du bilan (art. 34
@@ -2105,71 +2111,10 @@ date du bilan, et le montant des commissions encaissées par le prêteur
 durant l’exercice.
 Indications sur le genre et le volume des valeurs mobilières mises et
 prises en pension à la date du bilan.
-
-2.4
-2.5
-2.6
-2.7
-3.
-3.1
-3.2
-3.3
-
 Compte de résultats
 Produits des avoirs en banque
 Produits des instruments du marché monétaire
 Produits des Reverse repos
-
-3.462
-3.4.1
-
-Produits des valeurs mobilières, groupés en:
-Obligations, obligations convertibles, emprunts à option et autres papiersvaleurs et droits-valeurs de créance
-Actions et autres papiers-valeurs et droits-valeurs de participation,
-y compris les produits des actions gratuites
-Parts d’autres fonds de placement
-Produits des autres placements
-... 64
-Produits des valeurs mobilières, groupés en:
-Obligations, obligations convertibles, emprunts à option
-Actions et autres titres de participation, y compris les produits des actions
-gratuites
-Parts d’autres fonds de placement
-Produits des autres papiers-valeurs et droits-valeurs
-Produits des autres droits assimilables aux valeurs mobilières
-Autres revenus
-Participation des souscripteurs aux revenus courus
-Total des revenus
-dont à déduire:
-Intérêts passifs
-Frais de révision
-Rémunérations réglementaires versées à la direction
-Rémunérations réglementaires versées à la banque dépositaire
-Autres charges
-
-3.4.2
-3.4.3
-3.563
-3.6
-3.4
-3.4.1
-3.4.2
-3.4.3
-3.5
-3.6
-3.7
-3.8
-3.9
-3.10
-3.11
-3.12
-3.13
-3.14
-62
-63
-64
-
-30
 
 Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
 1er avril 2005 (RO 2005 1449).
@@ -2180,6 +2125,20 @@ Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril
 
 Fonds de placement - O de la CFB
 
+3.462
+3.4.1
+3.4.2
+3.4.3
+3.563
+3.6
+3.7
+3.8
+3.9
+3.10
+3.11
+3.12
+3.13
+3.14
 3.15
 3.16
 3.17
@@ -2190,6 +2149,22 @@ Art. 57
 
 951.311.1
 
+Produits des valeurs mobilières, groupés en:
+Obligations, obligations convertibles, emprunts à option et autres papiersvaleurs et droits-valeurs de créance
+Actions et autres papiers-valeurs et droits-valeurs de participation,
+y compris les produits des actions gratuites
+Parts d’autres fonds de placement
+Produits des autres placements
+...64
+Autres revenus
+Participation des souscripteurs aux revenus courus
+Total des revenus
+dont à déduire:
+Intérêts passifs
+Frais de révision
+Rémunérations réglementaires versées à la direction
+Rémunérations réglementaires versées à la banque dépositaire
+Autres charges
 Participation des porteurs de parts sortants aux revenus courus
 Résultat net
 Gains et pertes de capital réalisés
@@ -2212,14 +2187,34 @@ au moins les postes suivants:
 1.
 1.1
 
+Compte de fortune
+Caisse, avoirs postaux et bancaires à vue (y compris les placements
+fiduciaires auprès de banques tierces)
+
+62
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Abrogé par le ch. I de l’O de la CFB du 24 nov. 2004, avec effet au 1er avril 2005
+(RO 2005 1449).
+
+63
+64
+
+29
+
+951.311.1
+1.2
+
+Crédit
+
 1.10
 1.11
 1.12
 1.13
 
-Compte de fortune
-Caisse, avoirs postaux et bancaires à vue (y compris les placements
-fiduciaires auprès de banques tierces)
 Avoirs en banque à terme (y compris les placements fiduciaires auprès de
 banques tierces)
 Valeurs mobilières à court terme servant un intérêt fixe
@@ -2251,24 +2246,6 @@ Montant du compte d’amortissement des immeubles (art. 50, ch. 2.4)
 Montant des provisions pour réparations futures (art. 50, ch. 2.5)
 Nombre de parts présentées au rachat pour la fin de l’exercice suivant
 
-1.2
-1.3
-1.4
-1.4.1
-1.4.2
-1.4.3
-1.5
-1.6
-1.7
-1.7.1
-1.7.2
-1.8
-1.9
-
-31
-
-951.311.1
-
 3.
 3.1
 3.2
@@ -2277,8 +2254,6 @@ Nombre de parts présentées au rachat pour la fin de l’exercice suivant
 3.5
 3.6
 3.7
-
-Crédit
 
 Compte de résultats
 Produits des avoirs postaux et bancaires
@@ -2302,13 +2277,19 @@ Provisions pour réparations futures
 Rémunérations réglementaires à la direction
 Rémunérations réglementaires à la banque dépositaire
 Autres charges
-Participation des porteurs de parts sortants aux revenus courus
-Part des actionnaires minoritaires aux sociétés immobilières
-Résultat net
-Gains et pertes de capital réalisés
-Résultat réalisé
-Gains et pertes de capital non réalisés
-Résultat total
+
+1.3
+1.4
+1.4.1
+1.4.2
+1.4.3
+1.5
+1.6
+1.7
+1.7.1
+1.7.2
+1.8
+1.9
 
 3.8
 3.9
@@ -2322,6 +2303,10 @@ Résultat total
 3.15
 3.16
 3.17
+30
+
+Fonds de placement - O de la CFB
+
 3.18
 3.19
 3.20
@@ -2329,6 +2314,17 @@ Résultat total
 3.22
 3.23
 3.24
+
+951.311.1
+
+Participation des porteurs de parts sortants aux revenus courus
+Part des actionnaires minoritaires aux sociétés immobilières
+Résultat net
+Gains et pertes de capital réalisés
+Résultat réalisé
+Gains et pertes de capital non réalisés
+Résultat total
+
 Art. 59
 
 Utilisation du résultat
@@ -2341,22 +2337,13 @@ Art. 59a
 
 Contenu
 
-1 Le prospectus simplifié pour fonds en valeurs mobilières contient en sus des in-
+1 Le
 
-formations selon l’annexe II de l’OFP les indications suivantes:
+prospectus simplifié pour fonds en valeurs mobilières contient en sus des
+informations selon l’annexe II de l’OFP les indications suivantes:
 a.
 
-65
-
-32
-
 l’utilisation escomptée des commissions de gestion, ventilée selon les éléments direction, gestion de fortune (Asset Management) et distribution;
-Introduit par le ch. I de l'O de la CFB du 27 sept. 2005, en vigueur depuis le 31 déc. 2005
-(RO 2005 5217).
-
-Fonds de placement - O de la CFB
-
-951.311.1
 
 b.
 
@@ -2389,7 +2376,21 @@ pour chaque segment.
 classes de parts publient dans le même prospectus simplifié les indications relatives
 à toutes les classes de parts.
 
+65
+66
+67
+
+Introduit par le ch. I de l’O de la CFB du 27 sept. 2005, en vigueur depuis le 31 déc. 2005
+(RO 2005 5217).
+pour Total Expense Ratio
+pour Portfolio Turnover Rate
+
+31
+
+951.311.1
 Art. 59c
+
+Crédit
 
 Modifications
 
@@ -2417,19 +2418,6 @@ il en avertit immédiatement l’autorité de surveillance.
 nement en danger la fortune du fonds, il peut au lieu d’avertir immédiatement
 l’autorité de surveillance, fixer un délai raisonnable à la direction pour régulariser la
 situation. Si ce délai n’est pas respecté, l’organe de révision avertit l’autorité de surveillance. La régularisation de la situation à la suite de telles infractions ou irrégularités de moindre importance doit être mentionnée dans le rapport de révision.
-
-66
-67
-
-pour Total Expense Ratio
-pour Portfolio Turnover Rate
-
-33
-
-951.311.1
-
-Crédit
-
 4 Si la direction est également contrôlée par un organe de révision interne, ce dernier
 
 remet ses rapports à l’organe de révision externe. Les doubles contrôles sont à éviter
@@ -2438,10 +2426,12 @@ Art. 61
 
 Révision intermédiaire
 
-1 L’organe de révision effectue, sans avertissement, au moins une révision intermé-
+1 L’organe de révision effectue, sans avertissement, au moins une révision inter-
 
-diaire par année.
+médiaire par année.
 2 Il examine en particulier:
+
+32
 
 a.
 
@@ -2476,6 +2466,10 @@ g.
 si les cédules hypothécaires non gagées sont conservées sous dépôt libre par
 la banque dépositaire.
 
+Fonds de placement - O de la CFB
+
+951.311.1
+
 3 Lorsqu’il ressort de la révision intermédiaire que la situation est régulière, ce point
 
 doit être mentionné dans le rapport de révision de la direction et du fonds. Dans le
@@ -2497,13 +2491,10 @@ banque dépositaire effectue ses tâches conformément à la loi, aux ordonnance
 qu’au règlement du fonds.
 2 Dans le rapport de révision, l’organe de révision de la banque dépositaire se pro-
 
-nonce sur le respect des conditions d’autorisation d’exercer en tant que banque dépositaire, en particulier sur:
+nonce sur le respect des conditions d’autorisation d’exercer en tant que banque
+dépositaire, en particulier sur:
 
-34
-
-Fonds de placement - O de la CFB
-
-951.311.1
+68
 
 a.
 
@@ -2548,6 +2539,14 @@ h.
 
 l’émission et le rachat corrects des parts du fonds (art. 19, al. 3, LFP);
 
+RS 952.02
+
+33
+
+951.311.1
+
+Crédit
+
 i.69 le contrôle correct des parts et des certificats de parts (art. 53 OFP-CFB);
 j.
 
@@ -2561,7 +2560,8 @@ LFP);
 
 l.
 
-l’ampleur et l’exécution correcte des opérations fiduciaires de la banque dépositaire pour le compte et aux risques du fonds;
+l’ampleur et l’exécution correcte des opérations fiduciaires de la banque
+dépositaire pour le compte et aux risques du fonds;
 
 m. l’adéquation de la protection de la fortune du fonds contre le risque
 d’imputation avec des créances contre la banque dépositaire (art. 20, al. 1,
@@ -2575,20 +2575,7 @@ et l’organe de révision de la banque dépositaire
 
 nisation ou le contrôle, des violations de la loi, des ordonnances ou du règlement par
 la banque dépositaire ou par la direction ou par leurs mandataires, ou qui découvre
-des indices permettant de supposer que les organes de la direction, de ses mandatai68
-69
-
-RS 952.02
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-35
-
-951.311.1
-
-Crédit
-
-res ou des personnes les touchant de près, ont violé leurs devoirs, notamment celui
+des indices permettant de supposer que les organes de la direction, de ses mandataires ou des personnes les touchant de près, ont violé leurs devoirs, notamment celui
 de loyauté, en informe immédiatement l’organe de révision de la direction.
 2 L’organe de révision de la banque dépositaire remet chaque année à l’organe de
 
@@ -2615,6 +2602,18 @@ Procédure
 
 la date de clôture de l’année comptable. L’autorité de surveillance peut, pour des
 raisons particulières, raccourcir ou prolonger ce délai.
+
+69
+
+34
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
+
 2 L’organe de révision ainsi que le réviseur responsable apposent au bas des rapports
 
 de révision leur signature, qui les lie juridiquement.
@@ -2642,13 +2641,6 @@ tiennent les constatations essentielles faites à l’attention des divers desti
 2 Les rapports de révision commencent par un résumé des résultats de la révision
 
 intermédiaire et de la révision relative à la clôture annuelle concernant:
-
-36
-
-Fonds de placement - O de la CFB
-
-951.311.1
-
 a.
 
 les irrégularités et les réserves avec indication des passages correspondants
@@ -2664,7 +2656,8 @@ les irrégularités, les réserves et les délais prescrits de l’année préc�
 
 3 L’organe de révision indique dans son rapport de révision s’il a obtenu sans diffi-
 
-culté les informations et pièces qu’il a demandées à la direction, à la banque dépositaire, ainsi qu’aux sociétés immobilières faisant partie du fonds de placement immobilier.
+culté les informations et pièces qu’il a demandées à la direction, à la banque dépositaire, ainsi qu’aux sociétés immobilières faisant partie du fonds de placement
+immobilier.
 
 Section 2
 
@@ -2682,9 +2675,17 @@ informations supplémentaires, ainsi que leurs corrélations.
 
 placement», sur les méthodes d’évaluation appliquées, en particulier en ce qui concerne les placements et les instruments financiers dérivés qui ne bénéficient que
 d’un accès limité au marché ou dont l’évaluation est rendue difficile.
+
+35
+
+951.311.1
+
+Crédit
+
 3 Il se prononce, pour les fonds de placement immobiliers, sur le contrôle et la con-
 
-solidation des diverses sociétés immobilières, l’adéquation de l’estimation des impôts de liquidation ainsi qu’en détail sur la plausibilité du choix des méthodes
+solidation des diverses sociétés immobilières, l’adéquation de l’estimation des
+impôts de liquidation ainsi qu’en détail sur la plausibilité du choix des méthodes
 d’estimation utilisées, des taux de capitalisation ainsi que des valeurs d’estimation.
 4 Il commente chaque segment séparément.
 
@@ -2696,6 +2697,9 @@ Indications de conformité
 
 sous la forme d’un tableau synoptique avec les appréciations «oui», «non» ou «n/a»
 (non applicable) sur les points ci-après inhérents aux fonds de placement:
+
+36
+
 a.
 
 le respect du devoir de loyauté (art. 12 et 20 LFP; art. 14 et 51 OFP);
@@ -2711,16 +2715,7 @@ OFP; art. 21 ss OFP-CFB),
 let. e, LFP; art. 33 OFP; art. 31 ss OFP-CFB),
 4. l’interdiction des ventes à découvert (art. 34, al. 2, let. b, LFP),
 5. le recours à des crédits (art. 34, al. 2, let. c, LFP; art. 34 OFP),
-
-37
-
-951.311.1
-
-Crédit
-
-6.
-
-la mise en gage de la fortune du fonds (art. 34, al. 2, let. d, LFP; art. 35
+6. la mise en gage de la fortune du fonds (art. 34, al. 2, let. d, LFP; art. 35
 OFP),
 7. l’admissibilité des techniques et des instruments de placement (art. 34,
 al. 2, let. e, LFP; art. 36 OFP; art. 1 ss OFP-CFB),
@@ -2733,8 +2728,6 @@ l’indication du risque particulier dans la publicité (art. 35 LFP; art. 42,
 LFP; art. 46 à 48 OFP),
 11. la conclusion d’opérations sur instruments financiers dérivés (art. 5 à
 7);
-
-38
 
 c.
 
@@ -2751,13 +2744,18 @@ e.
 le respect des exigences relatives aux qualifications professionnelles de la
 direction et de ses mandataires en ce qui concerne les «autres fonds présentant un risque particulier» (art. 35, al. 4, LFP; art. 44 OFP);
 
+Fonds de placement - O de la CFB
+
+951.311.1
+
 f.
 
 le respect des exigences en ce qui concerne les experts chargés des estimations (art. 39 LFP; art. 50 et 51 OFP);
 
 g.
 
-le respect des exigences relatives à l’estimation de la valeur vénale des valeurs immobilières, notamment en ce qui concerne:
+le respect des exigences relatives à l’estimation de la valeur vénale des
+valeurs immobilières, notamment en ce qui concerne:
 1. les achats conclus au-dessus et les ventes effectuées au-dessous de la
 valeur estimée par les experts (art. 39, al. 2, LFP),
 2. les divergences dans les valeurs d’estimation de la direction par rapport
@@ -2780,7 +2778,8 @@ la légalité des rémunérations en faveur de la direction et de la banque dép
 
 k.
 
-la mention des taux de commission effectifs dans les rapports annuel et semestriel, si le règlement prévoit un taux maximum;
+la mention des taux de commission effectifs dans les rapports annuel et
+semestriel, si le règlement prévoit un taux maximum;
 
 l.
 
@@ -2788,15 +2787,14 @@ l’exécution des publications exigées lors de la modification du règlement d
 fonds ou du changement de direction de fonds ou de banque dépositaire
 (art. 8, 15 et 21 LFP; art. 8, 18 et 21 OFP);
 
-Fonds de placement - O de la CFB
-
-951.311.1
-
 m. la tenue correcte de la comptabilité, notamment en ce qui concerne:
 1. l’alignement du plan comptable sur le rapport annuel (art 46, al. 1),
 2. l’existence des valeurs inscrites dans le compte de fortune du fonds de
 placement,
 3. la propriété de ces valeurs par la direction;
+
+70
+
 n.
 
 l’intégralité et l’exactitude:
@@ -2811,7 +2809,8 @@ LFP; art. 67 ss OFP);
 
 p.
 
-le rapport abrégé sans réserve de l’organe de révision relatif au rapport annuel (art. 48, al. 1, let. h, LFP; art. 76 OFP);
+le rapport abrégé sans réserve de l’organe de révision relatif au rapport
+annuel (art. 48, al. 1, let. h, LFP; art. 76 OFP);
 
 q.
 
@@ -2821,6 +2820,15 @@ r.
 
 la garantie attestée par la signature des membres du conseil d’administration
 de la direction qu’ils ont pris acte du rapport de révision de l’année précédente.
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+37
+
+951.311.1
+
+Crédit
 
 2 L’organe de révision apporte des indications supplémentaires ou des remarques
 
@@ -2841,9 +2849,6 @@ tiels relatifs aux postes du bilan, du compte de résultats, de l’annexe ainsi
 corrélations.
 2 Il se prononce en outre sur:
 
-70
-71
-
 a.
 
 la limitation imposée à la direction de s’occuper exclusivement d’activités
@@ -2856,25 +2861,10 @@ l’organisation appropriée et adéquate, notamment en ce qui concerne:
 2.71 la gestion des risques, le système de contrôle interne (SCI) et le compliance (art. 12, al. 2, OFP) de même que la révision interne si elle
 existe,
 3. la séparation des fonctions,
-
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-39
-
-951.311.1
-
-Crédit
-
-4.
-
-la délégation de décisions relatives aux placements et d’autres activités
+4. la délégation de décisions relatives aux placements et d’autres activités
 à des tiers ainsi que l’instruction, la surveillance et le contrôle des mandataires (art. 11, al. 2, LFP),
-la collaboration entre la direction, ses mandataires et la banque dépositaire (art. 9, 11, 17 et 19 LFP);
+5. la collaboration entre la direction, ses mandataires et la banque dépositaire (art. 9, 11, 17 et 19 LFP);
 
-5.
 c.
 
 le respect des circulaires de l’autorité de surveillance;
@@ -2897,7 +2887,9 @@ sous la forme d’un tableau synoptique avec les appréciations «oui», «non»
 (non applicable) sur les obligations ci-après à remplir par les directions de fonds de
 placement:
 
-40
+71
+
+38
 
 a.
 
@@ -2910,6 +2902,13 @@ l’administration principale en Suisse (art. 9, al. 1, LFP; art. 9 OFP);
 c.
 
 la division du capital-actions en actions nominatives (art. 9, al. 3, LFP);
+
+Nouvelle teneur selon le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+
+Fonds de placement - O de la CFB
+
+951.311.1
 
 d.
 
@@ -2948,7 +2947,8 @@ OFP);
 
 k.
 
-si les directives internes selon les art. 3, al. 2, 22, al. 3 et 32, al. 3, sont appropriées;
+si les directives internes selon les art. 3, al. 2, 22, al. 3 et 32, al. 3, sont
+appropriées;
 
 l.
 
@@ -2957,10 +2957,6 @@ le respect des conditions relatives à la collaboration avec les distributeurs
 1. l’existence d’une autorisation de l’autorité de surveillance octroyée aux
 distributeurs (art. 22, al. 1, LFP),
 2. la conclusion de contrats de distribution écrits (art. 22, al. 1, OFP);
-
-Fonds de placement - O de la CFB
-
-951.311.1
 
 m. la remise du rapport de l’organe de révision relatif aux comptes annuels de la
 direction, sans réserves (art. 729 CO72);
@@ -2987,7 +2983,18 @@ Art. 70
 Abrogation du droit en vigueur
 
 L’ordonnance de la CFB du 27 octobre 1994 sur les fonds de placement73 est abrogée.
+72
+73
+
+RS 220
+[RO 1994 3125, 1996 711]
+
+39
+
+951.311.1
 Art. 71
+
+Crédit
 
 Dispositions transitoires
 
@@ -3013,22 +3020,7 @@ des fonds en valeurs mobilières existants, adaptés aux prescriptions modifiée
 2 Les directions publient les prospectus des fonds en valeurs mobilières existants
 
 adaptés aux prescriptions modifiées au moment de l’entrée en vigueur des modifications de règlement selon l’al. 1 et les soumettent à l’autorité de surveillance.
-
-72
-73
-74
-
-RS 220
-[RO 1994 3125, 1996 711]
-Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
-1er avril 2005 (RO 2005 1449).
-
-41
-
-951.311.1
 Art. 71b75
-
-Crédit
 
 Dispositions transitoires relatives à la modification
 du 27 septembre 2005
@@ -3037,8 +3029,7 @@ du 27 septembre 2005
 
 vés avant ou après le 1er août 2004, remettent jusqu’au 31 décembre 2005, pour la
 première fois, un prospectus simplifié à l’autorité de surveillance. Les informations
-prévues à l’art. 59a, al. 1, let. a, sont reproduites dans le prospectus simplifié lorsqu’elles sont publiées pour la première fois dans le prospectus complet, mais au plus
-tard le 31 décembre 2006.
+prévues à l’art. 59a, al. 1, let. a, sont reproduites dans le prospectus simplifié lorsqu’elles sont publiées pour la première fois dans le prospectus complet.76
 2 Les fonds en valeurs mobilières dont la requête en autorisation est pendante lors de
 
 l’entrée en vigueur de la modification remettent sans délai à l’autorité de surveillance un prospectus simplifié après l’entrée en vigueur.
@@ -3048,9 +3039,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2001.
 
+74
 75
+76
 
-42
+40
 
-Introduit par le ch. I de l'O de la CFB du 27 sept. 2005, en vigueur depuis le 31 déc. 2005
+Introduit par le ch. I de l’O de la CFB du 24 nov. 2004, en vigueur depuis le
+1er avril 2005 (RO 2005 1449).
+Introduit par le ch. I de l’O de la CFB du 27 sept. 2005, en vigueur depuis le 31 déc. 2005
 (RO 2005 5217).
+Nouvelle teneur selon le ch. I de l’O de la CFB du 23 août 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3867).
