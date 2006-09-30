@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.111"
 title: "Weisungen über die Aufnahme in die Maturitäts- und Handelsmittelschulen"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/85426/de"
+version: "2006-10-01"
+source: "https://www.lexfind.ch/tolv/85427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17369"
 format: "pdf-layout"
 ---
@@ -27,7 +27,7 @@ Die Weisungen verzichten auf eine Verwendung der weiblichen Begriffsbezeichnunge
 
 ###### § 1[^3] Geltungsbereich
 
-Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen Maturitätsschulen, soweit sie vom Kanton anerkannt sind, als auch für die Handelsmittelschulen im Kanton Schwyz, nicht aber für die Diplommittelschulen und auch nicht für die Seminare zur Ausbildung von Lehrpersonen. Der im Folgenden verwendete Begriff "Mittelschulen" bezieht sich somit ausschliesslich auf die beiden oben erwähnten Mittelschultypen.
+Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen Maturitätsschulen, soweit sie vom Kanton anerkannt sind, als auch für die Handelsmittelschulen im Kanton Schwyz, nicht aber für die Fachmittelschulen. Der im Folgenden verwendete Begriff "Mittelschulen" bezieht sich somit ausschliesslich auf die beiden oben erwähnten Mittelschultypen.
 
 ###### § 2 Zweck
 
@@ -41,11 +41,13 @@ Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen Maturi
 
 <sup>2</sup> Der Eintritt setzt den Besuch von zwei Schuljahren auf der Sekundarstufe I (Sekundarschule bzw. Stammklasse A) oder eine gleichwertige Ausbildung voraus.
 
-###### § 4 Aufnahmeverfahren
+###### § 4[^5] Aufnahmeverfahren
 
-<sup>1</sup> Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das Verfahren besteht im wesentlichen aus einer Beurteilung der abgebenden Stufe sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
+<sup>1</sup> Sämtliche Bewerber haben sich einem Aufnahmeverfahren zu unterziehen. Das Verfahren besteht im Wesentlichen aus einer Beurteilung der abgebenden Stufe sowie einer Aufnahmeprüfung. Es ist in § 9 detailliert geregelt.
 
 <sup>2</sup> Mit dem Aufnahmeverfahren wird festgestellt, ob der Bewerber die Voraussetzungen für den Besuch der Mittelschule mitbringt.
+
+<sup>3</sup> Der Bewerber hat mit der Anmeldung ein Bewerbungsschreiben einzureichen, aus dem seine Motivation für den Besuch einer Mittelschule hervorgeht. Dieses Schreiben hat keinen direkten Einfluss auf die Aufnahme. Es dient als Gesprächsgrundlage der persönlichen Evaluation nach dem ersten Ausbildungsjahr.
 
 ###### § 5 Prüfungstermine, Gebühren
 
@@ -65,61 +67,55 @@ Die Weisungen gelten sowohl für die staatlichen und privaten gymnasialen Maturi
 
 Die Aufnahmeprüfungen sind nicht öffentlich.
 
-###### § 8 Aufnahmekompetenz
+###### § 8[^6] Aufnahmekompetenz
 
-Für die kantonalen Mittelschulen liegt der Entscheid über die Aufnahme von Schülern bei den Schulräten, bei den privaten bei der Schulleitung.
+Die Schulleitung entscheidet über die Aufnahme. Vorbehalten bleiben Aufnahmeentscheide im Sinne von § 12 Abs. 2, welche bei den kantonalen Schulen bei den Schulräten liegen.
 
 # II. Aufnahme in die Eintrittsklassen
 
-###### § 9[^5] Ermittlung der Teilpunktzahlen
+###### § 9[^7] Ermittlung der Teilpunktzahlen
 
 <sup>1</sup> Im Aufnahmeverfahren sind aus folgenden zwei Bereichen Teilpunktzahlen zu ermitteln:
 
-- a) Beurteilung abgebende Stufe:
-  - - Fachleistung Jeweils der Durchschnitt der folgenden Fächer:
+- a) Beurteilung abgebende Stufe: Jeweils der Durchschnitt der folgenden Fächer:
 
-| Deutsch | 1 Note |
+| − Deutsch | Note 1 |
 |---|---|
-| Mathematik | 1 Note |
-| Fremdsprachen-Durchschnitt (Französisch und Englisch) | 1 Note |
+| − Mathematik | Note 1 |
+| − Fremdsprachen-Durchschnitt (Französisch und Englisch) | 1 Note |
 
-(Massgebend ist das letzte vor der Aufnahmeprüfung ausgestellte Zeugnis im betreffenden Fach. Der Durchschnitt wird auf zwei Dezimalen ausgerechnet. Bei Noten der kooperativen Orientierungsschulen aus Niveau-Fächern B wird je 1 Punkt in Abzug gebracht.)
+(Massgebend ist das letzte vor der Aufnahmeprüfung ausgestellte Zeugnis im betreffenden Fach. Der Durchschnitt wird auf zwei Dezimalen ausgerechnet. Bei Noten der kooperativen Sekundarstufe I aus Niveau-Fächern B wird je 1 Punkt in Abzug gebracht.)
 
-| - | Arbeits- und Sozialverhalten (Die Beurteilungsmethode liegt im Verantwortungsbereich des Lehrerteams der Abgeberschule; die Schlussbeurteilung erfolgt in einem Kurzbericht und einer entsprechenden Empfehlungsnote.) | 1 Note |
-|---|---|---|
-
-Teilpunktzahl max. 24
+Teilpunktzahl max. 18.
 
 - b) Aufnahmeprüfung:
 
-| - Deutsch (schriftlich) | 1 Note |
-|---|---|
-| - Mathematik (schriftlich) | 1 Note |
-| - Fremdsprachen: Französisch und Englisch (Die eine Fremdsprache wird schriftlich, die andere mündlich geprüft; die genaue Festlegung der Prüfungsart erfolgt jeweils im September durch das Erziehungsdepartement.) | 1 Note |
+| − | Deutsch (schriftlich) | 1 Note |
+|---|---|---|
+| − | Mathematik (schriftlich) | 1 Note |
+| − | Fremdsprachen: Französisch und Englisch | 1 Note |
 
-| - Prüfungsgespräch (Das Prüfungsgespräch erstreckt sich über den Inhalt einer mit der Anmeldung einzureichenden Wahlarbeit, die als solche nicht benotet wird. Das Prüfungsgespräch gibt | 1 Note |
-|---|---|
-| Aufschluss über die Fähigkeiten des Schülers, ein selbst gewähltes Thema darzustellen.) |  |
+(Die eine Fremdsprache wird schriftlich, die andere mündlich geprüft; die genaue Festlegung der Prüfungsart erfolgt jeweils im September durch das Erziehungsdepartement.)
 
-Teilpunktzahl max. 24.
+Teilpunktzahl max. 18.
 
-<sup>2</sup> Die Gesamtpunktzahl beträgt max. 48.
+<sup>2</sup> Die Gesamtpunktzahl beträgt max. 36.
 
-###### § 10[^6] Prüfungsausschuss
+###### § 10[^8] Prüfungsausschuss
 
 <sup>1</sup> Die Planung, Aufgabenstellung, Zeitvorgaben und Formulierung der Beurteilungskriterien der schriftlichen und mündlichen Prüfungen gemäss § 9 Abs. 1 lit. b obliegen einem kantonalen Prüfungsausschuss. Dieser wird, unter Berücksichtigung der in Abs. 2 definierten Rahmenvorgaben im Auftrag des Erziehungsrates durch das Erziehungsdepartement bestimmt.
 
 <sup>2</sup> Der Prüfungsausschuss setzt sich aus Fachvertretern zusammen, wobei Fachlehrpersonen der Prüfungsfächer von Abgeber- und Abnehmerschulen zu gleichen Teilen vertreten sind.
 
-###### § 11 Zulassungsbedingungen
+###### § 11[^9] Zulassungsbedingungen
 
-Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 18 Punkten bei der Beurteilung der abgebenden Stufe erforderlich.
+Für die Zulassung zum Prüfungsteil ist eine Minimalpunktzahl von 13.5 Punkten bei der abgebenden Stufe erforderlich.
 
 ###### § 12 Aufnahme
 
-<sup>1</sup> Wer mindestens 36 Punkte erreicht, wird definitiv aufgenommen.
+<sup>1</sup> Wer mindestens 27 Punkte erreicht, wird definitiv aufgenommen.
 
-<sup>2</sup> Bei geringer Abweichung der Noten nach unten kann die Aufnahmeinstanz auf Antrag der Schulleitung einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
+<sup>2</sup> Bei einer Abweichung von höchstens 0.5 Punkten nach unten und beim Vorliegen einer positiven Empfehlung der Abgeberschule kann die Aufnahmeinstanz auf Antrag der Schulleitung einen Kandidaten zulassen, um besonderen Umständen Rechnung zu tragen.
 
 ###### § 13 Übertritt von privatem Untergymnasium
 
@@ -155,17 +151,20 @@ Schüler, die den Maturitätslehrgang unterbrochen haben, müssen bei ihrem Wied
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März 1990[^7] werden aufgehoben.
+<sup>1</sup> Die erlassenen Weisungen über die Aufnahme in die Gymnasien vom 20. März 1990[^10] werden aufgehoben.
 
-<sup>2</sup> Diese Weisungen treten am 1. Oktober 1997 in Kraft[^8] und finden erstmals Anwendung für die Eintritte ins Schuljahr 1998/99.
+<sup>2</sup> Diese Weisungen treten am 1. Oktober 1997 in Kraft[^11] und finden erstmals Anwendung für die Eintritte ins Schuljahr 1998/99.
 
 <sup>3</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: Abl 1997 1641 mit Änderungen vom 16. Mai 2001 (Abl 2001 1012) und 4. September 2002 (Abl 2002 1524).
+[^1]: GS 19-219 mit Änderungen vom 16. Mai 2001 (GS 20-105), vom 4. September 2002 (GS 20-263) und vom 11. September 2006 (GS 21-89).
 [^2]: SRSZ 623.110.
-[^3]: Fassung vom 4. September 2002.
+[^3]: Fassung vom 11. September 2006.
 [^4]: Fassung vom 4. September 2002.
-[^5]: Abs. 1 in der Fassung vom 4. September 2002.
-[^6]: Abs. 1 in der Fassung vom 4. September 2002.
-[^7]: GS 18-45.
-[^8]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), und vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung die Eintritte ins Schuljahr 2003/2004 in Kraft gesetzt.
+[^5]: Abs. 3 neu eingefügt am 11. September 2006.
+[^6]: Fassung vom 11. September 2006.
+[^7]: Fassung vom 11. September 2006.
+[^8]: Abs. 1 in der Fassung vom 4. September 2002.
+[^9]: Fassung vom 11. September 2006.
+[^10]: GS 18-45.
+[^11]: Änderung vom 16. Mai 2001 am 1. August 2001 (Abl 2001 1012), vom 4. September 2002 am 1. Oktober 2002 (Abl 2002 1526) mit erstmaliger Anwendung für die Eintritte ins Schuljahr 2003/2004 und vom 11. September 2006 am 1. Oktober 2006 (Abl 2006 1694) in Kraft gesetzt.
