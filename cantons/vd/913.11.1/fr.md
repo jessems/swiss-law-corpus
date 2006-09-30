@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "913.11.1"
 title: "RÈGLEMENT d'application de la loi du 29 novembre 1961 sur les améliorations foncières"
 lang: "fr"
-version: "1999-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/23850dc7-c02e-48f2-b333-b078f47a9a5b/html"
+version: "2006-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/26a31713-a07f-4ca0-b2c1-465644c4d69b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22710"
 format: "portal-html"
 ---
@@ -33,48 +33,48 @@ arrête
 
 ###### Art. 2 Haute surveillance[^2]
 
-<sup>1</sup> Le Service des améliorations foncières (SAF) exerce la haute surveillance des opérations d'améliorations foncières et édicte, après consultation de la commission des directives relatives aux entreprises d'améliorations foncières, les instructions et normes nécessaires.
+<sup>1</sup> Le service en charge des améliorations foncières (ci-après : le service) exerce la haute surveillance des opérations d'améliorations foncières et édicte, après consultation de la commission des directives relatives aux entreprises d'améliorations foncières, les instructions et normes nécessaires.
 
 ## Section I Opérations classiques d'améliorations foncières
 
 ###### Art. 2a Etude préliminaire[^3] – a) Cahier des charges
 
-<sup>1</sup> L'étude préliminaire est réalisée sur la base d'un cahier des charges soumis à l'approbation du SAF. La question de la mise à disposition des terrains nécessaires aux mesures de compensation écologique, à la création de réseaux de biotopes ou à la remise à ciel ouvert de cours d'eau fait partie de cette étude.
+<sup>1</sup> L'étude préliminaire est réalisée sur la base d'un cahier des charges soumis à l'approbation du service. La question de la mise à disposition des terrains nécessaires aux mesures de compensation écologique, à la création de réseaux de biotopes ou à la remise à ciel ouvert de cours d'eau fait partie de cette étude.
 
 ###### Art. 2b b) Réunion des organismes intéressés[^4]
 
-<sup>1</sup> Le SAF juge de l'opportunité de convoquer les organismes pouvant avoir un intérêt à faire valoir dans le projet (municipalités, services de l'Etat, entreprises et services publics et autres associations habilitées à se prononcer). Lors de cette réunion, chaque intéressé communique les renseignements nécessaires à la poursuite de l'étude et indique les contraintes à prendre en compte.
+<sup>1</sup> Le service juge de l'opportunité de convoquer les organismes pouvant avoir un intérêt à faire valoir dans le projet (municipalités, services de l'Etat, entreprises et services publics et autres associations habilitées à se prononcer). Lors de cette réunion, chaque intéressé communique les renseignements nécessaires à la poursuite de l'étude et indique les contraintes à prendre en compte.
 
 ###### Art. 2c c) Consultation publique[^5]
 
-<sup>1</sup> La consultation publique est organisée par le SAF. Le résultat de cette consultation sert de base au préavis que le SAF élabore à l'intention des initiateurs.
+<sup>1</sup> La consultation publique est organisée par le service. Le résultat de cette consultation sert de base au préavis que le service élabore à l'intention des initiateurs.
 
 ###### Art. 3 Signature de la commission de classification[^6]
 
-<sup>1</sup> Le président, à défaut le vice-président, et le secrétaire engagent la commission de classification (c.cl.) par leur signature collective.
+<sup>1</sup> Le président, à défaut le vice-président, et le secrétaire engagent la commission de classification par leur signature collective.
 
 ###### Art. 4 Organisation des enquêtes[^7]
 
-<sup>1</sup> Les enquêtes incombant aux syndicats d'améliorations foncières en vertu de l'article 63 LAF[^1] sont organisées par le SAF après examen des dossiers.
+<sup>1</sup> Les enquêtes incombant aux syndicats d'améliorations foncières en vertu de l'article 63 LAF[^1] sont organisées par le service après examen des dossiers.
 
-<sup>2</sup> La mise à l'enquête de l'avant-projet des travaux est précédée d'une consultation des services de l'Etat, organisée par le SAF
+<sup>2</sup> La mise à l'enquête de l'avant-projet des travaux est précédée d'une consultation des services de l'Etat, organisée par le service.
 
 ###### Art. 5 Liquidation d'enquête[^8]
 
 <sup>1</sup> La liquidation des réclamations se fait :
 
-- par retrait écrit (en principe sur la feuille d'enquête), avec signature de l'intéressé et de la c.cl.. Si une modification est admise et que d'autres propriétaires sont concernés, leur signature est nécessaire;
-- par décision de la c.cl. indiquant notamment le délai et l'autorité de recours; une copie de la décision doit être annexée à la feuille d'enquête.
+- par retrait écrit (en principe sur la feuille d'enquête), avec signature de l'intéressé et de la commission de classification. Si une modification est admise et que d'autres propriétaires sont concernés, leur signature est nécessaire;
+- par décision de la commission de classification indiquant notamment le délai et l'autorité de recours, une copie de la décision doit être annexée à la feuille d'enquête.
 
-<sup>2</sup> Lorsqu'une réclamation est fondée sur une loi spéciale et qu'une entente ne peut être trouvée, la c.cl. demande au(x) service(s) intéressé(s) de formuler un avis ou de prendre une décision sur les questions de leur compétence.
+<sup>2</sup> Lorsqu'une réclamation est fondée sur une loi spéciale et qu'une entente ne peut être trouvée, la commission de classification demande au(x) service(s) intéressé(s) de formuler un avis ou de prendre une décision sur les questions de leur compétence.
 
-<sup>3</sup> La c.cl. examine si elle peut prendre en compte l'avis émis par le(s) service(s) et rend au réclamant une décision motivée, indiquant les voie et délai de recours.
+<sup>3</sup> La commission de classification examine si elle peut prendre en compte l'avis émis par le(s) service(s) et rend au réclamant une décision motivée, indiquant les voie et délai de recours.
 
-<sup>4</sup> Le service qui rend une décision l'assortit de l'indication de la voie et du délai de recours et mentionne quelles sont les instances auxquelles cette décision doit être notifiée. Cette décision est transmise à la c.cl. qui, sur cette base, statue sur la réclamation en mentionnant les modalités de recours figurant dans la décision du service. Elle procède aux notifications en respectant les indications du service et de l'article 101, alinéa 4, LAF[^1] .
+<sup>4</sup> Le service qui rend une décision l'assortit de l'indication de la voie et du délai de recours et mentionne quelles sont les instances auxquelles cette décision doit être notifiée. Cette décision est transmise à la commission de classification qui, sur cette base, statue sur la réclamation en mentionnant les modalités de recours figurant dans la décision du service. Elle procède aux notifications en respectant les indications du service et de l'article 101, alinéa 4 LAF[^1] .
 
 <sup>5</sup> Lorsqu'une modification est apportée au projet des travaux (avant-projet ou projet d'exécution), l'accord des services concernés doit être obtenu.
 
-<sup>6</sup> Par ailleurs, si une modification implique des charges financières, le comité de direction, le SAF et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
+<sup>6</sup> Par ailleurs, si une modification implique des charges financières, le comité de direction, le service et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
 
 <sup>7</sup> Sont réservées les dispositions de l'article 5 LAF, alinéas 3 et 4 et de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^9] .
 
@@ -86,19 +86,19 @@ arrête
 
 ###### Art. 7 Consultation des services de l'Etat[^10]
 
-<sup>1</sup> Les services interviennent lors de la consultation sur l'avant-projet. Les services ne sont admis à intervenir à l'occasion des enquêtes sur des objets soumis à leur consultation que s'ils agissent en qualité de représentants de l'Etat de Vaud, propriétaire de biens-fonds.
+<sup>1</sup> Les services interviennent lors de la consultation sur l'avant-projet. Les services ne sont admis à intervenir à l'occasion des enquêtes sur des objets soumis à leur consultation que s'ils agissent en qualité de représentants de l'Etat de Vaud, propriétaire d'immeubles.
 
 <sup>2</sup> Les services qui seront appelés à délivrer ultérieurement une autorisation spéciale émettent un préavis liant.
 
-<sup>3</sup> La consultation a une durée de 30 jours. L'intervention se fait par écrit; elle doit être motivée. Le SAF transmet les interventions à la c.cl. qui tente de régler les divergences éventuelles entre les services et le syndicat ou entre les services eux-mêmes.
+<sup>3</sup> La consultation a une durée de 30 jours. L'intervention se fait par écrit ; elle doit être motivée. Le service transmet les interventions à la commission de classification qui tente de régler les divergences éventuelles entre les services et le syndicat ou entre les services eux-mêmes.
 
-<sup>4</sup> A défaut d'entente, le service se détermine formellement en émettant un avis ou en rendant une décision. Dans le premier cas, la c.cl. cherche à intégrer l'avis du service à son projet. Elle communique ses conclusions au service, par écrit et en les motivant. Dans le second cas, le service notifie sa décision, qui fait l'objet d'une annonce dans la Feuille des avis officiels. La publication tient lieu, pour les tiers, de notification de la décision qui peut être consultée au SAF pendant le délai de recours. Le recours éventuel contre la décision d'un service doit être liquidé avant l'enquête.
+<sup>4</sup> A défaut d'entente, le service se détermine formellement en émettant un avis ou en rendant une décision. Dans le premier cas, la commission de classification cherche à intégrer l'avis du service à son projet. Elle communique ses conclusions au service, par écrit et en les motivant. Dans le second cas, le service notifie sa décision, qui fait l'objet d'une annonce dans la Feuille des avis officiels. La publication tient lieu, pour les tiers, de notification de la décision qui peut être consultée au service pendant le délai de recours. Le recours éventuel contre la décision d'un service doit être liquidé avant l'enquête.
 
 <sup>5</sup> Lorsque, dans ce cadre, une modification est apportée à l'avant-projet des travaux, l'accord des autres services concernés doit être obtenu.
 
 <sup>6</sup> Sont réservées les dispositions de l'article 17 du règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement[^9] .
 
-<sup>7</sup> Avant la mise à l'enquête du projet d'exécution, la c.cl prend contact avec les services directement intéressés par les modifications intervenues depuis la consultation de l'avant-projet des travaux et avec ceux qui ont demandé à être consultés sur le dossier d'exécution. La c.cl joint au dossier d'enquête les préavis desdits services.
+<sup>7</sup> Avant la mise à l'enquête du projet d'exécution, la commission de classification prend contact avec les services directement intéressés par les modifications intervenues depuis la consultation de l'avant-projet des travaux et avec ceux qui ont demandé à être consultés sur le dossier d'exécution. La commission de classification joint au dossier d'enquête les préavis desdits services.
 
 ###### Art. 8 Mutations de la propriété
 
@@ -119,7 +119,7 @@ arrête
 
 <sup>2</sup> L'acte de vente peut être accompagné d'un plan figurant le nouvel état projeté dont une copie est remise à l'ingénieur géomètre du syndicat.
 
-<sup>3</sup> Pour les mutations qui n'ont pas pu être introduites dans le dossier d'enquête du nouvel état, la c.cl. attribue un nouvel état à prendre sur celui du vendeur. Elle communique sa décision aux intéressés (en indiquant notamment le délai et l'autorité de recours), en principe après information préalable et en précisant que la décision ne porte que sur la répartition du nouvel état du vendeur entre les deux parties.
+<sup>3</sup> Pour les mutations qui n'ont pas pu être introduites dans le dossier d'enquête du nouvel état, la commission de classification attribue un nouvel état à prendre sur celui du vendeur. Elle communique sa décision aux intéressés (en indiquant notamment le délai et l'autorité de recours), en principe après information préalable et en précisant que la décision ne porte que sur la répartition du nouvel état du vendeur entre les deux parties.
 
 <sup>4</sup> Toutefois, dans les deux cas suivants, une communication aux intéressés n'est pas nécessaire:
 
@@ -138,7 +138,7 @@ arrête
 
 ###### Art. 11a Avance de frais relative aux études préliminaires[^13]
 
-<sup>1</sup> Sous réserve de l'alinéa 2, le montant maximal de l'avance est de 1 franc par m² de terrains compris à l'intérieur du périmètre provisoire des études préliminaires délimité initialement par l'autorité compétente.
+<sup>1</sup> Sous réserve de l'alinéa 2, le montant maximal de l'avance est de 1 franc par m² de surfaces comprises à l'intérieur du périmètre provisoire des études préliminaires délimité initialement par l'autorité compétente.
 
 <sup>2</sup> Compte tenu de la complexité du cas, l'autorité compétente peut dépasser le montant prévu à l'alinéa 1 jusqu'à concurrence de 2 francs par m².
 
@@ -152,13 +152,13 @@ arrête
 
 ###### Art. 11c Dossier pour l'examen des services de l'Etat[^15]
 
-<sup>1</sup> Le projet est remis en quatre exemplaires au SAF en vue de la procédure d'examen prévue à l'art. 85f LAF[^1] .
+<sup>1</sup> Le projet est remis en quatre exemplaires au service en vue de la procédure d'examen prévue à l'article 85f LAF[^1] .
 
 ###### Art. 11d Constitution d'un syndicat par la commune[^16]
 
-<sup>1</sup> Avant d'ordonner un syndicat d'améliorations foncières en application de l'article 85k LAF[^1] , la municipalité requiert le préavis du SAF.
+<sup>1</sup> Avant d'ordonner un syndicat d'améliorations foncières en application de l'article 85k LAF[^1] , la municipalité requiert le préavis du service.
 
-<sup>2</sup> Elle communique sa décision au SAF chargé de procéder à toutes les opérations nécessaires à la constitution et au suivi de l'entreprise jusqu'à sa dissolution.
+<sup>2</sup> Elle communique sa décision au service chargé de procéder à toutes les opérations nécessaires à la constitution et au suivi de l'entreprise jusqu'à sa dissolution.
 
 ###### Art. 11e Règles générales d'application[^17]
 
@@ -166,9 +166,9 @@ arrête
 
 # Chapitre II Création du syndicat
 
-###### Art. 12 Liste des propriétaires pour la double majorité (syndicat volontaire)[^18]
+###### Art. 12 Liste des propriétaires pour la majorité (syndicat volontaire)[^18]
 
-<sup>1</sup> La liste, par chapitre cadastral, des propriétaires dont les parcelles sont comprises dans le périmètre provisoire de l'entreprise projetée est établie sur les formules délivrées par le SAF. Elle est dressée, à la demande des initiateurs, par un ingénieur géomètre ou par le conservateur du registre foncier.
+<sup>1</sup> La liste, par chapitre cadastral, des propriétaires dont les immeubles sont compris dans le périmètre provisoire de l'entreprise projetée est établie sur les formules délivrées par le service. Elle est dressée, à la demande des initiateurs, par un ingénieur géomètre breveté ou par le conservateur du registre foncier.
 
 <sup>2</sup> Cette liste est nécessaire pour les deux procédures de l'article 22 LAF[^1] .
 
@@ -176,9 +176,9 @@ arrête
 
 <sup>1</sup> Le dossier de la constitution comprend les pièces suivantes :
 
-- le résultat de l'étude préliminaire accompagné des remarques formulées lors de la consultation publique et du préavis du SAF;
-- la liste de la majorité des propriétaires attestée par celui qui l'a dressée; ou, dans les syndicats ordonnés par le Département des infrastructures ou une commune, la liste des propriétaires par chapitre cadastral et l'avis publié dans la Feuille des avis officiels;
-- les statuts adoptés en assemblée générale constitutive, signés par le président et le secrétaire de cette assemblée;
+- le résultat de l'étude préliminaire accompagné des remarques formulées lors de la consultation publique et du préavis du service ;
+- la liste de la majorité des propriétaires attestée par celui qui l'a dressée ; ou, dans les syndicats ordonnés par le département en charge des améliorations foncières ou une commune, la liste des propriétaires par chapitre cadastral et l'avis publié dans la Feuille des avis officiels ;
+- les statuts adoptés en assemblée générale constitutive, signés par le président et le secrétaire de cette assemblée ;
 - le procès-verbal de l'assemblée générale constitutive, signé par le président et le secrétaire de cette assemblée.
 
 ###### Art. 14 Périmètre général
@@ -195,7 +195,7 @@ arrête
 
 <sup>4</sup> Les statuts du syndicat mentionnent la division du périmètre en secteurs; chaque secteur a sa propre assemblée générale qui est habilitée, en ce qui concerne les questions touchant directement son secteur, à prendre des décisions en application de la loi et des statuts.
 
-<sup>5</sup> Seuls l'élection du comité de direction, de la commission de gestion, de la c.cl., la désignation du ou des techniciens, ainsi que les problèmes d'intérêts communs à tous les secteurs sont de la compétence exclusive de l'assemblée générale plénière.
+<sup>5</sup> Seuls l'élection du comité de direction, de la commission de gestion, de la commission de classification, la désignation du ou des techniciens, ainsi que les problèmes d'intérêts communs à tous les secteurs sont de la compétence exclusive de l'assemblée générale plénière.
 
 ###### Art. 16 Secteurs forestiers[^21]
 
@@ -205,7 +205,7 @@ arrête
 
 ###### Art. 17 Sous-périmètres (remaniement parcellaire)[^22]
 
-<sup>1</sup> Le périmètre général ou le secteur sont subdivisés en sous-périmètres, de manière à respecter les règles d'attribution des terres prévues à l'article 55 LAF[^1] .
+<sup>1</sup> Le périmètre général ou le secteur sont subdivisés en sous-périmètres, de manière à respecter les règles d'attribution des immeubles prévues à l'article 55 LAF[^1] .
 
 ###### Art. 18 Inscription de la mention «améliorations foncières»
 
@@ -219,9 +219,9 @@ arrête
 
 ###### Art. 20 Modifications ultérieures du périmètre[^23]
 
-<sup>1</sup> Si la c.cl. se propose de modifier ultérieurement le périmètre, elle doit obtenir la majorité des propriétaires attestée, pour chaque extension et chaque diminution, à moins qu'il ne s'agisse de petites modifications.
+<sup>1</sup> Si la commission de classification se propose de modifier ultérieurement le périmètre, elle doit obtenir la majorité des propriétaires attestée, pour chaque extension et chaque diminution, à moins qu'il ne s'agisse de petites modifications.
 
-<sup>2</sup> Dans les syndicats obligatoires, les modifications sont possibles sans l'obtention de la majorité des propriétaires, mais sont subordonnées à la ratification du Département des infrastructures ou de la commune dans les cas d'application de l'art. 85k, al. 1 LAF.
+<sup>2</sup> Dans les syndicats obligatoires, les modifications sont possibles sans l'obtention de la majorité des propriétaires, mais sont subordonnées à la ratification du département en charge des améliorations foncières ou de la commune dans les cas d'application de l'article 85k, alinéa 1 LAF[^1] .
 
 <sup>3</sup> Toutes les modifications de périmètre sont mises à l'enquête.
 
@@ -248,15 +248,15 @@ arrête
 
 # Chapitre IV Remaniement parcellaire
 
-## Section I Estimation des terres et calcul des valeurs foncières de l'ancien état[^29]
+## Section I Estimation des immeubles et calcul des valeurs foncières de l'ancien état[^29]
 
 ###### Art. 24 Estimation[^30]
 
-<sup>1</sup> La c.cl. procède à l'estimation des terres et des valeurs passagères. Elle taxe également le domaine public qui passera au domaine privé dans le nouvel état. Dans les sous-périmètres forestiers, l'estimation du sol et des bois sur pied est faite en collaboration avec un ingénieur forestier.
+<sup>1</sup> La commission de classification procède à l'estimation des immeubles et des valeurs passagères. Elle taxe également le domaine public qui passera au domaine privé dans le nouvel état. Dans les sous-périmètres forestiers, l'estimation des immeubles et des bois sur pied est faite en collaboration avec un ingénieur forestier.
 
 ###### Art. 25 Prise de possession anticipée[^31]
 
-<sup>1</sup> Lorsque l'entreprise de grands travaux demande la prise de possession anticipée, une enquête sur l'estimation des terres est organisée au préalable; elle porte sur l'ensemble du périmètre et vaut également enquête sur les taxes types.
+<sup>1</sup> Lorsque l'entreprise de grands travaux demande la prise de possession anticipée, une enquête sur l'estimation des immeubles est organisée au préalable; elle porte sur l'ensemble du périmètre et vaut également enquête sur les taxes-types.
 
 ###### Art. 26 Calcul des valeurs foncières de l'ancien état[^32]
 
@@ -264,7 +264,7 @@ arrête
 
 ###### Art. 27 Emprise des ouvrages collectifs[^33]
 
-<sup>1</sup> La valeur de l'emprise nécessaire aux ouvrages du syndicat est prélevée sur la valeur des parcelles, selon la quote-part fixée pour chaque parcelle.
+<sup>1</sup> La valeur de l'emprise nécessaire aux ouvrages du syndicat est prélevée sur la valeur des immeubles, selon la quote-part fixée pour chaque immeuble.
 
 <sup>2</sup> Les terrains de l'entreprise de grands travaux nécessaires à la réalisation de l'ouvrage ne participent pas à l'emprise des ouvrages collectifs à la charge du syndicat.
 
@@ -274,15 +274,15 @@ arrête
 
 ###### Art. 29 Prétention[^34]
 
-<sup>1</sup> La prétention du propriétaire est constituée par le total des valeurs nettes de ses parcelles, indiquées également par sous-périmètre.
+<sup>1</sup> La prétention du propriétaire est constituée par le total des valeurs nettes de ses immeubles, indiqués également par sous-périmètre.
 
-<sup>2</sup> La valeur nette des parcelles est obtenue en soustrayant la valeur d'emprise de la valeur foncière de l'ancien état.
+<sup>2</sup> La valeur nette des immeubles est obtenue en soustrayant la valeur d'emprise de la valeur foncière de l'ancien état.
 
-## Section II Répartition des terres[^35]
+## Section II Répartition des immeubles[^35]
 
 ###### Art. 30 Limites du nouveau domaine public[^36]
 
-<sup>1</sup> Le projet du nouvel état ne peut tenir compte d'un nouveau domaine public hors gabarit «améliorations foncières» que si les questions suivantes sont résolues dans un délai imparti par la c.cl.:
+<sup>1</sup> Le projet du nouvel état ne peut tenir compte d'un nouveau domaine public hors gabarit "améliorations foncières" que si les questions suivantes sont résolues dans un délai imparti par la commission de classification :
 
 - l'emprise nécessaire est obtenue conformément aux dispositions de l'article 28;
 - les participations respectives aux frais d'étude et de réalisation sont définies ainsi que le programme d'exécution.
@@ -295,43 +295,38 @@ arrête
 
 ###### Art. 32 Voeux des propriétaires[^37]
 
-<sup>1</sup> Avant l'¿tude de la répartition des terres, la c.cl. demande aux propriétaires quels sont leurs voeux pour l'attribution des nouvelles parcelles.
+<sup>1</sup> Avant l'étude de la répartition des immeubles, la commission de classification demande aux propriétaires quels sont leurs voeux pour l'attribution des nouveaux immeubles.
 
-###### Art. 33 Adaptation des sous-périmètres[^38]
+###### Art. 33[^38]
 
 <sup>1</sup> Pour l'enquête sur le nouvel état, les sous-périmètres définis antérieurement doivent être mis à jour en fonction des modifications apportées au plan des zones ou au cadastre viticole.
 
-<sup>2</sup> Si les modifications entrent en vigueur avant l'enquête sur le nouvel état, l'estimation des terres et le compte de l'ancien état sont basés sur la situation nouvelle.
+<sup>2</sup> Si les modifications entrent en vigueur avant l'enquête sur le nouvel état, l'estimation des immeubles et le compte de l'ancien état sont basés sur la situation nouvelle.
 
-<sup>3</sup> Si l'entrée en vigueur des modifications est subordonnée à la mise en culture des nouvelles parcelles ou au transfert de propriété, les sous-périmètres sont modifiés pour l'enquête sur le nouvel état et les terrains qui changent de sous-périmètres font l'objet d'une double estimation.
+<sup>3</sup> Si l'entrée en vigueur des modifications est subordonnée à la mise en culture des nouveaux immeubles ou au transfert de propriété, les sous-périmètres sont modifiés pour l'enquête sur le nouvel état et les immeubles qui changent de sous-périmètre font l'objet d'une double estimation.
 
-<sup>4</sup> Les boisements et déboisements sont traités par analogie au paragraphe précédent. En bordure des terrains destinés au boisement, la taxe du sol agricole est diminuée dans la même proportion que le long des forêts existantes; les boisements compensatoires peuvent ainsi se faire jusqu'à 50 centimètres des limites, sans restriction de hauteur. Les dispositions particulières pour les boisements en bordure du domaine public restent réservées.
+<sup>4</sup> Les boisements et déboisements sont traités par analogie au paragraphe précédent. En bordure des immeubles destinés au boisement, la taxe du sol agricole est diminuée dans la même proportion que le long des forêts existantes; les boisements compensatoires peuvent ainsi se faire jusqu'à 50 centimètres des limites, sans restriction de hauteur. Les dispositions particulières pour les boisements en bordure du domaine public restent réservées.
 
 <sup>5</sup> Lorsqu'une plus-value ou moins-value considérable résulte de l'adaptation des sous-périmètres, les prétentions de tous les propriétaires sont modifiées de manière à répartir la plus-value ou moins-value proportionnellement aux prétentions.
 
 ###### Art. 34 Suppression de chapitres cadastraux[^39]
 
-<sup>1</sup> La suppression de chapitres cadastraux est possible dans les cas suivants:Propriétaires inconnus d'un chapitre peu important
+<sup>1</sup> La suppression de chapitres cadastraux est possible dans les cas suivants :
 
-Lorsque la valeur des parcelles ne dépasse pas Fr. 5 000.-, y compris les valeurs passagères, et que la c.cl. constate qu'un propriétaire demeure inconnu malgré les recherches effectuées, elle ne fait pas d'attribution dans le nouvel état. La prétention correspondante est attribuée à la commune territoriale qui en est redevable pendant 10 ans.
-
-Copropriétés peu importantes
-
-Lorsque la valeur des parcelles, y compris les valeurs passagères, ne dépasse pas Fr. 5 000.-, et que tous les copropriétaires en font la demande par écrit, la c.cl. attribue à chacun sa part de prétention ou une soulte en argent s'il n'est pas propriétaire dans le périmètre. Les copropriétaires inconnus sont traités selon lettre a).
-
-Propriétés communes
-
-S'il s'agit de parcelles non construites, la c.cl. attribue à chacun sa part de prétention (ou une soulte en argent s'il n'est pas propriétaire dans le périmètre pour autant que celle-ci ne dépasse pas Fr. 5 000.-) lorsque tous les indivis en font la demande par écrit. Les indivis inconnus sont traités, par analogie, selon lettre a).
-
-Cession d'un chapitre peu important au syndicat
-
-Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse pas Fr. 1 000.- et que le ou les propriétaire(s) font la demande de cession, la c.cl. ne fait pas d'attribution dans le nouvel état.
+- a. Propriétaires inconnus d'un chapitre peu important
+- b. Lorsque la valeur des immeubles ne dépasse pas Fr. 5'000.-, y compris les valeurs passagères et que la commission de classification constate qu'un propriétaire demeure inconnu malgré les recherches effectuées, elle ne fait pas d'attribution dans le nouvel état. La prétention correspondante est attribuée à la commune territoriale qui en est redevable pendant 10 ans.
+- c. Copropriétés peu importantes
+- d. Lorsque la valeur des immeubles, y compris les valeurs passagères, ne dépasse pas Fr. 5'000.-, et que tous les copropriétaires en font la demande par écrit, la commission de classification attribue à chacun sa part de prétention ou une soulte en argent s'il n'est pas propriétaire dans le périmètre. Les copropriétaires inconnus sont traités selon la lettre a).
+- e. Propriétés communes
+- f. S'il s'agit d'immeubles non construits, la commission de classification attribue à chacun sa part de prétention (ou une soulte en argent s'il n'est pas propriétaire dans le périmètre pour autant que celle-ci ne dépasse pas Fr. 5'000.-) lorsque tous les indivis en font la demande par écrit. Les indivis inconnus sont traités, par analogie, selon la lettre a).
+- g. Cession d'un chapitre peu important au syndicat
+- h. Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse pas Fr. 1'000.- et que le ou les propriétaire(s) font la demande de cession, la commission de classification ne fait pas d'attribution dans le nouvel état.
 
 <sup>2</sup> La valeur de la prétention est versée dans le cadre du paiement des soultes.
 
 ###### Art. 35 Attribution[^40]
 
-<sup>1</sup> Le périmètre dans lequel la c.cl. attribue le nouvel état doit correspondre exactement au périmètre du syndicat ou du secteur intéressé.
+<sup>1</sup> Le périmètre dans lequel la commisiion de classification attribue le nouvel état doit correspondre exactement au périmètre du syndicat ou du secteur intéressé.
 
 ###### Art. 36 Protection des sources[^41]
 
@@ -351,13 +346,13 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 38 Compte de l'ancien état[^42]
 
-<sup>1</sup> Le compte de l'ancien état est établi par chapitre cadastral. Pour les parcelles propriété de l'Etat, le compte est établi par service. Les chapitres cadastraux de l'ancien état doivent correspondre à ceux inscrits au registre foncier, sous réserve des surfaces et de l'application des dispositions prévues aux articles 11 et 34.
+<sup>1</sup> Le compte de l'ancien état est établi par chapitre cadastral. Pour les immeubles propriété de l'Etat, le compte est établi par service. Les chapitres cadastraux de l'ancien état doivent correspondre à ceux inscrits au registre foncier, sous réserve des surfaces et de l'application des dispositions prévues aux articles 11 et 34.
 
 <sup>2</sup> Toute diminution du domaine public cantonal est subordonnée à l'accord exprès du service gérant.
 
 <sup>3</sup> La prétention correspondant au domaine public communal qui passera au domaine privé est attribuée au syndicat; en revanche, celle qui correspond au domaine public cantonal est attribuée à l'Etat.
 
-<sup>4</sup> En dérogation à ce qui précède, la valeur du domaine public cantonal et communal supprimé à cause de grands travaux est attribuée à l'entreprise de grands travaux pour autant qu'elle prenne en charge les ouvrages de remplacement (terrain inclus). Les plus-values apportées aux terrains par l'entreprise de grands travaux (défrichements, remblayages, défonçages et mises en état de cultures d'anciens chemins, etc.) sont ajoutées à sa prétention.
+<sup>4</sup> En dérogation à ce qui précède, la valeur du domaine public cantonal et communal supprimé à cause de grands travaux est attribuée à l'entreprise de grands travaux pour autant qu'elle prenne en charge les ouvrages de remplacement (terrain inclus). Les plus-values apportées aux immeubles par l'entreprise de grands travaux (défrichements, remblayages, défonçages et mises en état de cultures d'anciens chemins, etc.) sont ajoutés à sa prétention.
 
 ###### Art. 39 Parcelles riveraines du domaine public
 
@@ -365,7 +360,7 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 40 Compte du nouvel état et tableau comparatif[^43]
 
-<sup>1</sup> Les chapitres cadastraux du nouvel état doivent correspondre exactement à ceux inscrits au registre foncier, sous réserve de la création d'un chapitre «syndicat» et de la suppression de chapitres (voir article 34). Pour les parcelles propriété de l'Etat, le compte est établi par service.
+<sup>1</sup> Les chapitres cadastraux du nouvel état doivent correspondre exactement à ceux inscrits au registre foncier, sous réserve de la création de chapitre en copropriété, de la création d'un chapitre "Syndicat" et de la suppression de chapitres (voir art. 34). Pour les immeubles propriété de l'Etat, le compte est établi par service.
 
 ###### Art. 41 Contribution de plus-value spéciale
 
@@ -377,17 +372,17 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ## Section IV Entrée en vigueur du nouvel état
 
-###### Art. 43 Mise en culture des nouvelles parcelles (secteur agricole ou viticole)[^44]
+###### Art. 43 Mise en culture des nouveaux immeubles (secteur agricole ou viticole)[^44]
 
-<sup>1</sup> La mise en culture des nouvelles parcelles est autorisée par le Département des infrastructures aux conditions prévues par l'article 67 LAF.
+<sup>1</sup> La mise en culture des nouveaux immeubles est autorisée par le département en charge des améliorations foncières aux conditions prévues par l'article 67 LAF[^1] .
 
-###### Art. 44 Mise en exploitation des nouvelles parcelles (secteur forestier)[^45]
+###### Art. 44 Mise en exploitation des nouveaux immeubles (secteur forestier)[^45]
 
-<sup>1</sup> La c.cl. notifie la date de mise en exploitation des forêts aux conditions prévues par l'article 80 LAF[^1] .
+<sup>1</sup> La commission de classification notifie la date de mise en exploitation des forêts aux conditions prévues par l'article 80 LAF[^1] .
 
 ###### Art. 45 Transfert de propriété des autres droits[^46]
 
-<sup>1</sup> Le Département des infrastructures arrête la date de ce transfert. Lorsqu'il est fait application des dispositions de la LAF relatives aux terrains à bâtir, la date du transfert coïncide avec l'inscription du nouvel état au registre foncier.
+<sup>1</sup> Le département en charge des améliorations foncières arrête la date de ce transfert. Lorsqu'il est fait application des dispositions de la LAF[^1] relatives aux terrains à bâtir, la date du transfert coïncide avec l'inscription du nouvel état au registre foncier.
 
 <sup>2</sup> Dès la date du transfert, les anciens documents du registre foncier sont caducs; ils sont remplacés par les documents du remaniement parcellaire jusqu'à l'inscription du nouvel état.
 
@@ -395,7 +390,7 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 46 Tableau des soultes[^47]
 
-<sup>1</sup> L'ingénieur géomètre établit, pour l'ensemble de l'entreprise ou par secteur, un tableau des soultes qui indique la soulte totale par propriétaire. Ce tableau est ensuite complété par l'inscription «Titre exécutoire pour le paiement des soultes», avec la date du transfert. Il est signé par la c.cl.
+<sup>1</sup> L'ingénieur géomètre établit, pour l'ensemble de l'entreprise ou par secteur, un tableau des soultes qui indique la soulte totale par propriétaire. Ce tableau est ensuite complété par l'inscription "Titre exécutoire pour le paiement des soultes", avec la date du transfert. Il est signé par la commission de classification.
 
 <sup>2</sup> Les soultes supérieures à Fr. 5'000.- ne doivent être payées qu'après consultation du conservateur du registre foncier quant aux droits des créanciers.
 
@@ -433,13 +428,13 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 52 Périmètre de plus-value[^49]
 
-<sup>1</sup> Si la c.cl. entend faire application de l'article 37 LAF[^1] , le périmètre de plus-value doit être mis à l'enquête avant le début des travaux.
+<sup>1</sup> Si la commission de classification entend faire application de l'article 37 LAF[^1] , le périmètre de plus-value doit être mis à l'enquête avant le début des travaux.
 
 ###### Art. 53 Exécution du projet et modifications en cours d'exécution[^50]
 
 <sup>1</sup> Les travaux doivent être exécutés conformément aux documents d'enquête.
 
-<sup>2</sup> Toutefois, si une modification doit être apportée au moment de la réalisation, la c.cl. doit en être informée et l'accord des services de l'Etat intéressés (art. 7) doit être obtenu. Lorsqu'une modification implique des charges financières, le comité de direction, le SAF et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
+<sup>2</sup> Toutefois, si une modification doit être apportée au moment de la réalisation, commission de classification doit en être informée et l'accord des services de l'Etat intéressés (art. 7) doit être obtenu. Lorsqu'une modification implique des charges financières, le comité de direction, le service et, le cas échéant, l'entreprise de grands travaux doivent être consultés.
 
 <sup>3</sup> Les modifications comprenant - en cas de changements importants aux limites - un tableau des surfaces et valeurs avant et après l'opération sont soumises à tous les propriétaires concernés. Faute d'accord écrit, le dossier doit être mis à l'enquête.
 
@@ -451,7 +446,7 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 54 Modifications des limites et des servitudes résultant de l'exécution des travaux[^51]
 
-<sup>1</sup> Les modifications de surfaces, qui peuvent notamment provenir des changements aux limites ou aux servitudes suite à l'exécution des travaux, font l'objet d'un tableau des soultes complémentaires établi par la commission de classification. Les soultes sont calculées à la valeur moyenne de la parcelle ou à la valeur d'estimation d'enquête et basées sur la différence entre la nouvelle et l'ancienne surface, la nouvelle pouvant être issue de la mensuration combinée aux travaux géométriques de remaniement parcellaire. La c.cl. envoie ce tableau à chaque propriétaire concerné en les invitant par avis recommandé à faire part d'éventuelles observations dans les 30 jours.
+<sup>1</sup> Les modifications de surfaces, qui peuvent notamment provenir des changements aux limites ou aux servitudes suite à l'exécution des travaux, font l'objet d'un tableau des soultes complémentaires établi par la commission de classification. Les soultes sont calculées à la valeur moyenne de l'immeuble ou à la valeur d'estimation d'enquête et basées sur la différence entre la nouvelle et l'ancienne surface, la nouvelle pouvant être issue de la mensuration combinée aux travaux géométriques de remaniement parcellaire. La commission de classification envoie ce tableau à chaque propriétaire concerné en les invitant par lettre signature à faire part d'éventuelles observations dans les 30 jours.
 
 <sup>2</sup> Elle convoque les propriétaires qui ont formulé une observation, celle-ci devant être liquidée conformément à l'article 5.
 
@@ -461,9 +456,9 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 56 Dossier pour le registre foncier suite aux modifications de limites[^52]
 
-<sup>1</sup> Le dossier pour le registre foncier, établi par la c.cl., accompagne le dossier des documents cadastraux finals, sauf si une situation exceptionnelle a justifié une livraison antérieure.
+<sup>1</sup> Le dossier pour le registre foncier, établi par la commission de classification, accompagne le dossier des documents cadastraux finals, sauf si une situation exceptionnelle a justifiée une livraison antérieure.
 
-<sup>2</sup> Dès que le dossier est déposé au registre foncier, la c.cl. remet au caissier du syndicat le tableau des soultes complémentaires qui correspond à l'opération, avec ordre de paiement et d'encaissement.
+<sup>2</sup> Dès que le dossier est déposé au registre foncier, la commission de classification remet au caissier du syndicat le tableau des soultes complémentaires qui correspond à l'opération, avec ordre de paiement et d'encaissement.
 
 <sup>3</sup> Les soultes sont exigibles le jour du dépôt au registre foncier.
 
@@ -473,7 +468,7 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 58 Moins-values[^53]
 
-<sup>1</sup> Les indemnités relatives aux moins-values doivent être fixées par la c.cl. lorsque les travaux sont terminés. Elles sont mises à l'enquête au plus tard avec la répartition des frais.
+<sup>1</sup> Les indemnités relatives aux moins values doivent être fixées par la commission de classification lorsque les travaux sont terminés. Elles sont mises à l'enquête au plus tard avec la répartition des frais.
 
 <sup>2</sup> La procédure d'améliorations foncières n'est pas applicable aux demandes d'indemnités fondées sur un prétendu excès dans les rapports de voisinage.
 
@@ -487,7 +482,7 @@ Lorsque la valeur d'un chapitre, y compris les valeurs passagères, ne dépasse 
 
 ###### Art. 61 Disposition d'exécution[^54]
 
-<sup>1</sup> Le Département des infrastructures est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+<sup>1</sup> Le département en charge des améliorations foncières est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 [^1]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
 [^2]: Historique: Modif. 4 du 09.08.2006 (Modification Art. 2; entrée en vigueur au 01.10.2006)
