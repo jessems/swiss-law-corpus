@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordinanza dell'UFAG del 12 gennaio 2000 concernente la determinazione di periodi e termini nonché la liberazione di quantitativi parziali dei contingenti doganali per l'importazione di verdura e frutta fresche nonché di fiori recisi freschi (Ordinanza sulla liberazione secondo l'OIEVFF)"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20041101-it-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20061001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ nonché la liberazione di quantitativi parziali
 dei contingenti doganali per l’importazione
 di verdura e frutta fresche nonché di fiori recisi freschi
 (Ordinanza sulla liberazione secondo l’OIEVFF)
-del 12 gennaio 2000 (Stato 26 ottobre 2004)
+del 12 gennaio 2000 (Stato 22 agosto 2006)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 19 dell’ordinanza del 7 dicembre 19981 concernente l’importazione e
@@ -50,12 +50,6 @@ capoversi 1 e 3 lettera b OIEVFF è fissata nell’allegato 2.
 
 capoverso 3 e la chiave di riparto secondo l’articolo 14 capoverso 4 OIEVFF sono
 fissate nell’allegato 3.3
-Art. 4
-
-Termini per la notifica delle prestazioni all’interno del Paese
-
-L’avente diritto notifica la sua prestazione all’interno del Paese secondo l’articolo 6
-capoverso 1 lettera a OIEVFF entro i seguenti termini:
 
 RU 2000 394
 1
@@ -69,17 +63,30 @@ Introdotto dal n. I dell’O dell’UFAG del 22 gen. 2001, in vigore dal 1° mar
 1
 
 916.121.100
+Art. 44
 
 Agricoltura
 
-a.4 pomodori, cetrioli, piante di cipolle e cicoria Witloof ritirati nel periodo dal
-1° gennaio al 31 dicembre: entro il 31 gennaio del periodo di contingente;
+Termini per la notifica delle prestazioni all’interno del Paese
+e dei ritiri indigeni
+
+La persona avente diritto notifica:
+a.
+
+la sua prestazione all’interno del Paese secondo l’articolo 6 capoverso 1 lettera a OIEVFF entro i termini seguenti:
+1. pomodori, cetrioli, cipolline da semina e cicoria Witloof ritirati nel
+periodo dal 1° gennaio al 31 dicembre: entro il 31 gennaio del periodo
+di contingentamento;
+2. mele ritirate nel periodo dal 1° settembre al 31 agosto: entro il
+31 dicembre precedente l’inizio del periodo di contingentamento;
+
 b.
+
+i suoi ritiri indigeni di verdure indigene fresche secondo l’articolo 11 capoverso 1 lettera b OIEVFF: entro il 15 ottobre precedente l’inizio del periodo
+di contingentamento.
 
 Art. 55
 
-mele ritirate nel periodo dal 1° settembre al 31 agosto: entro il 31 dicembre
-precedente l’inizio del periodo di contingente.
 Termine per l’inoltro di contratti di compra-vendita
 
 I contratti di compra-vendita secondo l’articolo 14 capoverso 4 lettera b OIEVFF
@@ -102,7 +109,8 @@ La presente ordinanza entra in vigore il 1° marzo 2000.
 
 2
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 12 ott. 2004 (RU 2004 4393).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 ago. 2006, in vigore dal 1° ott. 2006
+(RU 2006 3313).
 Nuovo testo giusta il n. I dell’O dell’UFAG del 12 ott. 2004 (RU 2004 4393).
 [RU 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667,
 2000 185. RU 2000 394 art. 6].
@@ -199,9 +207,9 @@ parziali dei contingenti doganali
 
 7
 
-Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono
-pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto
-presso l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
+Conformemente all’art. 19 OIEVFF le modifiche del presente all. non sono pubblicate
+nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
 
 3
 
@@ -410,23 +418,23 @@ Allegato 28
 
 6
 
-Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono
-pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto
-presso l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
+Conformemente all’art. 19 OIEVFF le modifiche del presente all. non sono pubblicate
+nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione importazioni e esportazioni, 3003 Berna.
 
 Ordinanza sulla liberazione secondo l’OIEVFF
 
 916.121.100
-Allegato 3910
+Allegato 3 9 10
 (art. 3 cpv. 2)
 
 9
 
 10
 
-Conformemente all’art. 19 OIEVFF le modifiche del presente allegato non sono
-pubblicate nella RU. Il testo completo delle modifiche può essere consultato o ottenuto
-presso l’UFAG, Sezione Importazioni e esportazioni, 3003 Berna.
+Conformemente all’art. 19 OIEVFF le modifiche del presente all. non sono pubblicate
+nella RU. Il testo completo delle modifiche può essere consultato o ottenuto presso
+l’UFAG, Sezione Importazioni e esportazioni, 3003 Berna.
 Introdotto dal n. II dell’O dell’UFAG del 22 gen. 2001, in vigore dal 1° mar. 2001
 (RU 2001 452).
 

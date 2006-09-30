@@ -4,8 +4,8 @@ sr: "916.121.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/82"
 title: "Ordonnance de l'OFAG du 12 janvier 2000 sur la fixation des périodes et des délais ainsi que sur l'autorisation de parties de contingent tarifaire de légumes frais, de fruits frais et de fleurs coupées fraîches (Ordonnance sur l'autorisation des importations relative à l'OIELFP)"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20041101-fr-pdf-a.pdf"
+version: "2006-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/82/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-82-20061001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la fixation des périodes et des délais ainsi que
 sur l’autorisation de parties de contingent tarifaire
 de légumes frais, de fruits frais et de fleurs coupées fraîches
 (Ordonnance sur l’autorisation des importations relative à l’OIELFP)
-du 12 janvier 2000 (Etat le 26 octobre 2004)
+du 12 janvier 2000 (Etat le 22 août 2006)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 19 de l’ordonnance du 7 décembre 1998 sur l’importation et l’exportation
@@ -59,24 +59,31 @@ Introduit par le ch. I de l’O de l’OFAG du 22 janv. 2001, en vigueur depuis 
 1
 
 916.121.100
-Art. 4
+Art. 44
 
 Agriculture
 
-Délais de communication des prestations fournies en faveur
+Délais de communication de la prestation fournie en faveur
 de la production suisse
 
-L’ayant droit communique sa prestation en faveur de la production suisse aux termes
-de l’art. 6, al. 1, let. a, OIELFP, dans les délais suivants:
-a.4 jusqu’au 31 janvier de la période contingentaire pour les tomates, les
-concombres, les oignons à planter et la chicorée Witloof pris en charge entre
-le 1er janvier et le 31 décembre;
+L’ayant droit communique:
+a.
+
+sa prestation en faveur de la production suisse aux termes de l’art. 6, al. 1,
+let. a, OIELFP, dans les délais suivants:
+1. au plus tard le 31 janvier de la période contingentaire pour les tomates,
+les concombres, les oignons à planter et la chicorée Witloof pris en
+charge entre le 1er janvier et le 31 décembre,
+2. au plus tard le 31 décembre précédant la période contingentaire pour les
+pommes prises en charge entre le 1er septembre et le 31 août;
+
 b.
+
+sa prise en charge, en faveur de la production suisse, de légumes frais suisses
+aux termes de l’art. 11, al. 1, let. b, OIELFP au plus tard le 15 octobre précédant la période contingentaire.
 
 Art. 55
 
-jusqu’au 31 décembre précédant la période contingentaire pour les pommes
-prises en charge entre le 1er septembre et le 31 août.
 Délai d’envoi des contrats d’achat
 
 Les contrats d’achat visés à l’art. 14, al. 4, let. b, OIELFP doivent être envoyés
@@ -100,8 +107,9 @@ La présente ordonnance entre en vigueur le 1er mars 2000.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O de l'OFAG du 12 oct. 2004 (RO 2004 4393).
-Nouvelle teneur selon le ch. I de l'O de l'OFAG du 12 oct. 2004 (RO 2004 4393).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 2 août 2006, en vigueur depuis le
+1er oct. 2006 (RO 2006 3313).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 12 oct. 2004 (RO 2004 4393).
 [RO 1998 3260, 1999 780 1346 1455 1456 1818 2083 2191 2621 2720 3046 3667,
 2000 185. RO 2000 394 art. 6]
 
@@ -153,6 +161,7 @@ sans autorisation de parties de contingent tarifaire
 0704.9064
 0704.9064
 0704.9071
+0704.9071
 
 01.05.–10.06.
 25.09.–20.10.
@@ -191,6 +200,7 @@ sans autorisation de parties de contingent tarifaire
 01.01.–01.03.
 10.04.–31.12.
 15.03.–27.03.
+26.11.–15.12.
 
 7
 
@@ -210,7 +220,6 @@ Numéros du tarif
 Période réservée à l’importation au taux du contingent
 sans autorisation de parties de contingent tarifaire
 
-0704.9071
 0704.9081
 0704.9081
 0705.1118
@@ -255,8 +264,8 @@ sans autorisation de parties de contingent tarifaire
 0707.0021
 0707.0031
 0707.0041
+0708.1011
 
-26.11.–15.12.
 01.01.–10.05.
 25.05.–31.12.
 01.03.–14.04.
@@ -301,6 +310,7 @@ sans autorisation de parties de contingent tarifaire
 21.09.–20.10.
 15.04.–20.10.
 15.04.–20.10.
+20.05.–31.05.
 
 4
 
@@ -311,7 +321,6 @@ Numéros du tarif
 Période réservée à l’importation au taux du contingent
 sans autorisation de parties de contingent tarifaire
 
-0708.1011
 0708.1011
 0708.1021
 0708.1021
@@ -351,7 +360,6 @@ sans autorisation de parties de contingent tarifaire
 0709.9061
 0709.9061
 
-20.05.–31.05.
 14.07.–15.08.
 20.05.–14.06.
 12.07.–15.08.
