@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Europäisches Übereinkommen vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen den Mitgliedstaaten des Europarates (mit Anlage)"
 lang: "de"
-version: "1999-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/19990825/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-19990825-de-pdf-a.pdf"
+version: "2006-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20061002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20061002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 1. Januar 1967
 
-(Stand am 6. Juli 2004)
+(Stand am 20. Februar 2007)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarates,
 in dem Wunsch, den Personenverkehr zwischen ihren Staaten zu erleichtern,
@@ -295,7 +295,7 @@ Gültiger oder seit weniger als fünf Jahren abgelaufener
 Schweizerpass;
 gültige schweizerische Identitätskarte, ausgestellt durch eine
 Kantons- oder Gemeindebehörde;
-für Kinder unter fünfzehn Jahren, die weder Pass noch Identitätskarte besitzen: Kinderausweis, ausgstellt durch eine Kantonsbehörde.
+für Kinder unter fünfzehn Jahren, die weder Pass noch Identitätskarte besitzen: Kinderausweis, ausgestellt durch eine Kantonsbehörde.
 
 Slowenien16
 
@@ -308,8 +308,7 @@ Spanien17
 Gültiger oder seit weniger als fünf Jahren abgelaufener Reisepass;
 gültige Identitätskarte;
 für Jugendliche unter 18 Jahren die gültige Identitätskarte mit
-beilgelegter Bewlligung der Person, welche die elterliche Gewalt
-wahrnimmt, wobei diese Bewilligung vor einem Zentralkommissariat der Polizei, einem Untersuchungsrichter, einem
+beilgelegter Bewilligung der Person, welche die elterliche Gewalt wahrnimmt, wobei diese Bewilligung vor einem Zentralkommissariat der Polizei, einem Untersuchungsrichter, einem
 Notar, einem Bürgermeister oder dem Kommandanten eines
 Postens der Zivilgarde abgegeben worden sein muss.
 
@@ -335,7 +334,7 @@ AS 1981 499
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Geltungsbereich des Übereinkommens am 1. Mai 2003
+Geltungsbereich des Übereinkommens am 2. Oktober 200619
 Vertragsstaaten
 
 Ratifikation
@@ -346,18 +345,19 @@ Ratifikationsvorbehalt
 Belgien* **
 Deutschland* **
 Frankreich* **
-Griechenland**
+Griechenland* **
 Italien*
 Liechtenstein*
 Luxemburg* **
-Malta
+Malta*
 Niederlande* **
 Österreich* **
 Portugal*
-Schweiz**
+Schweiz* **
 Slowenien*
 Spanien* **
 Türkei*
+Ukraine*
 
 13. Dezember
 30. Mai
@@ -374,11 +374,9 @@ Türkei*
 11. Dezember
 18. Mai
 25. Mai
+21. Juni
 
-*
-**
-
-In-Kraft-Treten
+Inkrafttreten
 
 1957 U
 1958
@@ -395,6 +393,7 @@ In-Kraft-Treten
 2001
 1982
 1961 U
+2006
 
 1. Januar
 1. Juni
@@ -411,6 +410,7 @@ In-Kraft-Treten
 1. Januar
 1. Juni
 1. Juni
+1. Juli
 
 1958
 1958
@@ -427,6 +427,10 @@ In-Kraft-Treten
 2002
 1982
 1961
+2006
+
+*
+**
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
@@ -437,7 +441,29 @@ Vorbehalte, Erklärungen und Einwendungen gibt die Internetseite des Europarates
 Eidgenössisches Departement für auswärtige Angelegenheiten, 3003 Bern
 (DV-STAATSVERTRAEGE@eda.admin.ch), Auskunft.
 
-Einwendung gemäss Artikel 11
+19
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+
+8
+
+Personenverkehr
+
+0.142.103
+
+Vorbehalte und Erklärungen
+Schweiz20
+Die Schweiz und die Ukraine sind Vertragsparteien des Europäischen Übereinkommens vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen
+den Mitgliedstaaten des Europarates. Gestützt auf Artikel 7 dieses Übereinkommens
+hat die Schweiz beschlossen, die Anwendung dieses Übereinkommens, mit Ausnahme der Bestimmungen des Artikels 5, gegenüber der Ukraine mit sofortiger
+Wirkung vorübergehend einzustellen.
+Die Anwendung dieses Übereinkommens gegenüber der Ukraine ist unvereinbar mit
+der Verordnung (EG) Nr. 539/2001, deren Anhang I festlegt, dass die Ukraine zu
+den Staaten gehört, deren Angehörige beim Überschreiten der Aussengrenzen der
+Mitgliedstaaten im Besitz eines Visums sein müssen.
+
+Einwendung gemäss Artikel 1121
 Schweiz
 Partielle Einwendung vom 19. Dezember 2001
 Mit Notifikation vom 26. Oktober 2001 über die Änderung der Anlage hat das
@@ -445,9 +471,6 @@ Sekretariat den Vertragsstaaten dieses Übereinkommens im Rahmen einer Verbalnot
 21. September 2001 eine Erklärung überreicht.
 Gestützt auf Artikel 11 des Übereinkommens und innerhalb der in dieser Bestimmung vorgesehenen zweimonatigen Frist billigen die schweizerischen Behörden die
 Ausweitung des Geltungsbereichs dieses Übereinkommens auf die folgenden niederländischen Ausweise:
-
-8
-
 –
 
 nationaler Pass;
@@ -455,8 +478,6 @@ nationaler Pass;
 –
 
 niederländische Identitätskarte;
-
-Personenverkehr
 
 –
 
@@ -478,11 +499,21 @@ Laissez-passer;
 
 behelfsmässiger Pass.
 
-0.142.103
-
 Dagegen können die schweizerischen Behörden nicht akzeptieren, dass der Reiseausweis für Flüchtlinge und der Pass für ausländische Personen, die in der zitierten
 Erklärung gleichfalls erwähnt werden, in diesem Übereinkommen geregelt werden.
 In der Tat sind die im Übereinkommen vorgesehenen Erleichterungen für die Einreise in das Hoheitsgebiet der anderen Partei nicht anwendbar, sofern die Inhaberinnen
+20
+21
+
+AS 2007 421
+AS 2004 3215
+
+9
+
+0.142.103
+
+Freundschaft. Niederlassung und Aufenthalt
+
 und Inhaber dieser Dokumente nicht das Bürgerrecht der einen oder der anderen
 Vertragspartei besitzen (vgl. Art. 1 Absatz 1 der Vereinbarung).
 Übrigens präzisiert das Übereinkommen in Artikel 5 wie folgt: «Jede Vertragspartei
@@ -495,10 +526,4 @@ Deshalb macht die Schweiz eine Einwendung gegen die vorgesehene Änderung der
 Anlage, soweit sich diese auf den Reiseausweis für Flüchtlinge und den Pass für
 ausländische Personen bezieht.
 
-9
-
-0.142.103
-
 10
-
-Freundschaft. Niederlassung und Aufenthalt
