@@ -4,8 +4,8 @@ sr: "0.142.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/845_886_880"
 title: "Accord européen du 13 décembre 1957 sur le régime de la circulation des personnes entre les pays membres du Conseil de l'Europe (avec annexe)"
 lang: "fr"
-version: "1999-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/19990825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-19990825-fr-pdf-a.pdf"
+version: "2006-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/845_886_880/20061002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1967-845_886_880-20061002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ Texte original
 0.142.103
 
 Accord européen
-sur le régime de la circulation des personnes entre
-les pays membres du Conseil de l’Europe
+sur le régime de la circulation des personnes
+entre les pays membres du Conseil de l’Europe
 Conclu à Paris le 13 décembre 1957
 Approuvé par l’Assemblée fédérale le 27 septembre 19661
 Instrument de ratification déposé par la Suisse le 20 décembre 1966
 Entré en vigueur pour la Suisse le 1er janvier 1967
 
-(Etat le 6 juillet 2004)
+(Etat le 20 février 2007)
 
 Les gouvernements signataires, Membres du Conseil de l’Europe, Désireux de faciliter les déplacements des personnes entre leurs pays,
 Sont convenus de ce qui suit:
@@ -346,28 +346,30 @@ RO 1981 499
 
 Amitié. Etablissement et séjour
 
-Champ d’application de l’accord le 1er mai 2003
+Champ d'application le 2 octobre 200619
 Etats parties
 
 Ratification
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
 Allemagne* **
 Autriche* **
 Belgique* **
 Espagne* **
 France* **
-Grèce**
+Grèce* **
 Italie*
 Liechtenstein*
 Luxembourg* **
-Malte
+Malte*
 Pays-Bas* **
 Portugal*
 Slovénie*
-Suisse**
+Suisse* **
 Turquie*
+Ukraine*
 
 30 mai
 30 mai
@@ -384,6 +386,7 @@ Turquie*
 11 décembre
 20 décembre
 25 mai
+21 juin
 
 Entrée en vigueur
 
@@ -402,6 +405,7 @@ Entrée en vigueur
 2001
 1966
 1961 Si
+2006
 
 1er juin
 1er juin
@@ -418,6 +422,7 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er juin
+1er juillet
 
 1958
 1958
@@ -434,27 +439,45 @@ Entrée en vigueur
 2002
 1967
 1961
+2006
 
-* Réserves et déclarations, voir ci-après.
-** Objections, voir ci-après
+* Réserves et déclarations.
+** Objections.
 
-Les réserves, déclarations et objections, à l’exception de l'objection de la Suisse, ne sont pas
-publiées dans le présent recueil. Elles peuvent être consultées sur le site internet du Conseil
-de l’Europe (http://conventions.coe.int) ou auprès de la Section des traités internationaux,
-Direction du droit international public, Département fédéral des affaires étrangères,
-3003 Berne (DV-STAATSVERTRAEGE@eda.admin.ch).
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+Réserves et déclarations
+Suisse20
+La Suisse et l’Ukraine sont Parties à l’Accord européen du 13 décembre 1957 sur le
+régime de la circulation des personnes entre les pays membres du Conseil de l’Europe. Conformément à l’art. 7 de cet Accord, la Suisse a décidé la suspension temporaire avec effet immédiat de son application à l’égard de l’Ukraine, sauf en ce qui
+concerne les dispostions de l’art. 5.
+L’application de cet Accord à l’égard de l’Ukraine est imcompatible avec le Règlement CE no 539/2001 dont l’annexe I dispose que l’Ukraine figure parmi les Etats
+dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières
+extérieures des Etats membres.
+19
+20
+
+8
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 2007 421
+
+Circulation des personnes
+
+0.142.103
 
 Objection relative à l’art. 11
-Suisse
+Suisse21
 Objection partielle du 19 décembre 2001
 Par notification de modification d’annexe, datée du 26 octobre 2001, le Secrétariat a
 transmis aux Etats parties à l’accord une déclaration contenue dans une note verbale,
 datée du 21 septembre 2001, du Ministère des Affaires étrangères des Pays-Bas.
 En vertu de l’art. 11 de l’accord, et dans le délai de deux mois prévu par cette disposition, les autorités suisses approuvent l’inclusion, dans le champ d’application de ce
 traité, des documents néerlandais suivants:
-
-8
-
 –
 
 passeport national;
@@ -471,8 +494,6 @@ passeport d’affaires;
 
 passeport diplomatique;
 
-Circulation des personnes
-
 –
 
 passeport de service;
@@ -484,8 +505,6 @@ laissez-passer;
 –
 
 passeport provisoire.
-
-0.142.103
 
 En revanche, les autorités suisses ne peuvent pas accepter que le passeport de réfugié
 et le passeport pour étrangers, également mentionnés dans la déclaration précitée,
@@ -502,6 +521,10 @@ formalité.
 En conséquence, la Suisse fait objection à la modification envisagée de l’annexe,
 dans la mesure où elle se rapporte au passeport de réfugié et au passeport pour
 étrangers.
+
+21
+
+RO 2004 3215
 
 9
 
