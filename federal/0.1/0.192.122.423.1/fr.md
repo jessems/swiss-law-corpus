@@ -4,8 +4,8 @@ sr: "0.192.122.423.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/181_181_181"
 title: "Échange de lettres des 18 juin/5 juillet 1973 entre la Suisse et la France sur l'application de la Convention franco-suisse du 13 septembre 1965 relative à l'extension en territoire français du domaine de l'Organisation européenne pour la recherche nucléaire (avec annexe)"
 lang: "fr"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20041101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20041101-fr-pdf-a.pdf"
+version: "2006-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20061002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20061002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ du 13 septembre 1965 relative à l’extension en territoire français
 du domaine de l’Organisation européenne pour la recherche nucléaire
 Entré en vigueur le 5 juillet 1973
 
-(Etat le 16 mai 2006)
+(Etat le 2 octobre 2006)
 
 Texte original
 Département politique fédéral
@@ -86,24 +86,22 @@ domaine de l’Organisation depuis le territoire français. Le passage
 unique et la porte se substituent à l’entrée visée à l’art. VI de la
 Convention; sous réserve des dérogations prévues à cet article, les
 dispositions ci-après s’appliquent à leur utilisation;
-b) le passage unique est destiné uniquement à permettre, à l’intérieur
+b)3 le passage unique est destiné uniquement à permettre, à l’intérieur
 du domaine de l’Organisation, les mouvements de personnes et de
 biens nécessaires au fonctionnement de celle-ci; la porte est uniquement destinée à permettre l’accès au domaine de l’Organisation
 et sa sortie aux fonctionnaires de l’Organisation à des périodes
-précises de la journée;
+précises de la journée; en outre, à titre provisoire et jusqu’à
+l’achèvement complet, d’une part, des travaux de réfection (piste
+2
+3
 
 2
 
-2
-
-Nouvelle teneur selon l'Echange de lettres des 26 oct./1er nov. 2004 (RO 2006 1845).
+Nouvelle teneur selon l’Echange de lettres des 26 oct./1er nov. 2004 (RO 2006 1845).
+Nouvelle teneur selon l’Echange de lettres des 19 sept./2 oct. 2006 (RO 2007 3731).
 
 Extension en territoire français
 du domaine du CERN – Echange de lettres
-
-0.192.122.423.1
-
-c)
 
 3.
 
@@ -111,13 +109,20 @@ c)
 
 5.
 
-3
 4
-
 5
-6
 
-les conditions d’utilisation de ce passage et de cette porte sont déterminées par des arrangements passés, d’une part, entre les autorités françaises et suisses et, d’autre part, entre lesdites autorités
+6
+7
+
+0.192.122.423.1
+
+et tunnel) entrepris à l’aéroport international de Genève et, d’autre
+part, de la construction de la ligne de tramway reliant les communes de Genève et Meyrin, le personnel scientifique et technique de
+l’Organisation, ainsi que le personnel des entreprises intervenant
+sur le domaine de l’Organisation pourront également emprunter la
+porte dans les mêmes conditions que les fonctionnaires de l’Organisation.
+c) les conditions d’utilisation de ce passage et de cette porte sont déterminées par des arrangements passés, d’une part, entre les autorités françaises et suisses et, d’autre part, entre lesdites autorités
 et l’Organisation conformément aux accords conclus entre chacun
 des deux Etats et l’Organisation;
 d) les autorités françaises et suisses compétentes exerceront un
@@ -125,10 +130,10 @@ contrôle sur ledit passage et ladite porte suivant des modalités arrêtées en
 statut de celle-ci, tel qu’il est défini par la Convention et les Accords visés au par. 5 ci-dessous; ces contrôles sont organisés
 conformément à la Convention franco-suisse du 28 septembre
 1960 relative aux bureaux à contrôles nationaux juxtaposés et aux
-contrôles en cours de route3.
+contrôles en cours de route4.
 En application de l’Art. VIII de la Convention, le Gouvernement de la
 République française et le Conseil fédéral de la Confédération suisse
-conviennent de s’informer réciproquement de toute modification apportée à l’étendue du domaine de l’Organisation afin que la carte4 mentionnée à l’Art. VIII, al. 5, de la Convention puisse être régulièrement
+conviennent de s’informer réciproquement de toute modification apportée à l’étendue du domaine de l’Organisation afin que la carte5 mentionnée à l’Art. VIII, al. 5, de la Convention puisse être régulièrement
 mise à jour.
 En vue de l’application de l’Art. IX de la Convention, le Gouvernement
 de la République française remet au Conseil fédéral de la Confédération
@@ -138,15 +143,10 @@ de tout autre acte à venir réglant la mise à disposition de terrains par
 l’Etat français à l’Organisation.
 En vue de l’application de la Convention:
 a) la Convention pour l’établissement d’une Organisation européenne
-pour la recherche nucléaire, en date du 1er juillet 19535, s’entend
+pour la recherche nucléaire, en date du 1er juillet 19536, s’entend
 telle qu’elle a été modifiée le 17 janvier 1971;
 b) l’Accord entre le Conseil fédéral de la Confédération suisse et
-l’Organisation en date du 11 juin 19556 détermine le statut juridique de celle-ci en Suisse;
-c) l’Accord entre le Gouvernement de la République française et
-l’Organisation relatif au statut juridique de ladite Organisation sur
-le territoire français en date du 13 septembre 1965 s’entend tel
-qu’il a été révisé par l’Accord du 16 juin 1972 entre les mêmes
-parties.
+l’Organisation en date du 11 juin 19557 détermine le statut juridique de celle-ci en Suisse;
 
 RS 0.631.252.934.95
 La carte du site du CERN n’est pas publiée au RO.
@@ -160,6 +160,14 @@ RS 0.192.122.42
 0.192.122.423.1
 
 Organisations internationales
+
+c)
+
+l’Accord entre le Gouvernement de la République française et
+l’Organisation relatif au statut juridique de ladite Organisation sur
+le territoire français en date du 13 septembre 1965 s’entend tel
+qu’il a été révisé par l’Accord du 16 juin 1972 entre les mêmes
+parties.
 
 II.
 Toute ouverture de voie sur les terrains autres que ceux mis à la disposition

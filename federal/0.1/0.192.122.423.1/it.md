@@ -4,8 +4,8 @@ sr: "0.192.122.423.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/181_181_181"
 title: "Scambio di lettere del 18 giugno/5 luglio 1973 tra la Svizzera e la Francia per l'applicazione delle Convenzione franco-svizzera del 13 settembre 1965 concernente l'estensione su territorio francese degli impianti dell'Organizzazione europea per le ricerche nucleari (con all.)"
 lang: "it"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20041101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20041101-it-pdf-a.pdf"
+version: "2006-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20061002/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20061002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ su territorio francese degli impianti dell’Organizzazione
 europea per le ricerche nucleari
 Entrato in vigore il 5 luglio 1973
 
-(Stato 16 maggio 2006)
+(Stato 2 ottobre 2006)
 
 Traduzione1
 Dipartimento politico federale
@@ -85,23 +85,19 @@ Saint-Genis-Pouilly (Francia), conformemente alla cartina allegata,
 per consentire ai funzionari dell’Organizzazione di accedere direttamente, per i tragitti di andata e ritorno al luogo di lavoro, al fondo dell’Organizzazione dal territorio francese. Il passaggio unico e
 la porta sostituiscono l’entrata, di cui nell’articolo VI della Convenzione: fatte salve le deroghe previste in detto articolo, alla loro
 utilizzazione si applicano i disposti che seguono;
-b) il passaggio è destinato unicamente a consentire, all’interno del
+b)4 il passaggio è destinato unicamente a consentire, all’interno del
 fondo dell’Organizzazione, gli spostamenti delle persone e dei beni necessari al funzionamento della medesima; la porta è destinata
 unicamente a consentire l’accesso al fondo dell’Organizzazione e
-l’uscita dallo stesso ai funzionari dell’Organizzazione in orari precisi della giornata;
-
-3
+l’uscita dallo stesso ai funzionari dell’Organizzazione in orari precisi della giornata; inoltre, a titolo provvisorio e fino alla conclu3
+4
 
 2
 
-Nuovo testo giusta il Scambio di lettere del 26 ott./1° nov. 2004 (RU 2006 1845).
+Nuovo testo giusta lo Scambio di lettere del 26 ott./1° nov. 2004 (RU 2006 1845).
+Nuovo testo giusta lo Scambio di lettere del 19 set./2 ott. 2006 (RU 2007 3731).
 
 Estensione su territorio francese degli impianti del CERN –
 Scambio di lettere
-
-0.192.122.423.1
-
-c)
 
 3.
 
@@ -109,38 +105,40 @@ c)
 
 5.
 
-4
 5
-
 6
-7
 
-le condizioni d’impiego del passaggio e della porta sono definite
+7
+8
+
+0.192.122.423.1
+
+sione completa dei lavori di ristrutturazione (pista e galleria) intrapresi all’aeroporto internazionale di Ginevra e di costruzione della
+linea tramviaria che collegherà i Comuni di Ginevra e Meyrin, anche il personale scientifico e tecnico dell’Organizzazione, nonché
+il personale delle imprese che intervengono sul fondo della medesima potranno usufruire della porta alle stesse condizioni dei funzionari dell’Organizzazione;
+c) le condizioni d’impiego del passaggio e della porta sono definite
 da accordi stipulati, da un lato, tra le autorità francesi e svizzere e,
 dall’altro, tra le dette autorità e l’Organizzazione, giusta gli accordi
 conclusi tra ciascuno dei due Stati e l’Organizzazione stessa;
 d) le competenti autorità francesi e svizzere esercitano la loro vigilanza sul passaggio e sulla porta secondo le modalità tra esse stabilite, in accordo con l’Organizzazione, e tenuto conto dello statuto
 della medesima, definito dalla Convenzione e dagli Accordi elencati nel paragrafo 5 qui sotto; i controlli vanno organizzati giusta la
-Convenzione franco-svizzera del 28 settembre 19604 concernente
+Convenzione franco-svizzera del 28 settembre 19605 concernente
 gli uffici a controlli nazionali abbinati e i controlli in corso di
 viaggio.
 In applicazione dell’Articolo VII della Convenzione, il Governo della
 Repubblica francese ed il Consiglio federale svizzero stabiliscono
 d’informarsi reciprocamente di ogni modifica apportata al perimetro del
-fondo dell’Organizzazione, affinché la pianta5, di cui in Articolo VIII
+fondo dell’Organizzazione, affinché la pianta6, di cui in Articolo VIII
 capoverso 5 della Convenzione, possa essere regolarmente aggiornata.
 Ai fini dell’applicazione dell’Articolo IX della Convenzione, il Governo della Repubblica francese consegna al Consiglio federale svizzero
 copia certificata del testo dei 9 dicembre 1972 modificante il contratto
-del 13 settembre 1965, del contratto del 9 dicembre 1972 e di qualunque atto negoziale mediante il quale venisse disciplinata la messa a
-disposizione di aree da parte dello Stato francese in favore dell’Organizzazione.
+del 13 settembre 1965, del contratto del 9 dicembre 1972 e di qualunque atto negoziale mediante il quale venisse disciplinata la messa a disposizione di aree da parte dello Stato francese in favore dell’Organizzazione.
 In vista dell’applicazione della Convenzione:
 a) la Convenzione istitutiva di un’Organizzazione europea per le
-ricerche nucleari, del 1° luglio 19536, è intesa nel testo modificato
+ricerche nucleari, del 1° luglio 19537, è intesa nel testo modificato
 il 17 gennaio 1971;
 b) l’Accordo tra il Consiglio federale svizzero e l’Organizzazione,
-dell’11 giugno 19557 determina lo statuto giuridico della medesima in Svizzera;
-c) l’Accordo tra il Governo della Repubblica francese e l’Organizzazione, concernente lo statuto giuridico della medesima su territorio francese, del 13 settembre 1965, è assunto nel testo riveduto
-dall’Accordo del 16 giugno 1972 stipulato tra le stesse Parti.
+dell’11 giugno 19558 determina lo statuto giuridico della medesima in Svizzera;
 
 RS 0.631.252.934.95
 La carta del sito del CERN non è pubblicata nella RU. Può essere ottenuta presso la
@@ -154,6 +152,11 @@ RS 0.192.122.42
 0.192.122.423.1
 
 Organizzazioni internazionali
+
+c)
+
+l’Accordo tra il Governo della Repubblica francese e l’Organizzazione, concernente lo statuto giuridico della medesima su territorio francese, del 13 settembre 1965, è assunto nel testo riveduto
+dall’Accordo del 16 giugno 1972 stipulato tra le stesse Parti.
 
 II.
 Qualunque passaggio aperto su terreni diversi da quelli messi a disposizione
