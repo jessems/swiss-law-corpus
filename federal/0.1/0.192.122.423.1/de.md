@@ -4,8 +4,8 @@ sr: "0.192.122.423.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/181_181_181"
 title: "Briefwechsel vom 18. Juni/5. Juli 1973 zwischen der Schweiz und Frankreich über die Anwendung des schweizerisch-französischen Abkommens vom 13. September 1965 betreffend die Ausdehnung des Geländes der Europäischen Organisation für Kernphysikalische Forschung auf französisches Hoheitsgebiet (mit Beilage)"
 lang: "de"
-version: "2004-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20041101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20041101-de-pdf-a.pdf"
+version: "2006-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/181_181_181/20061002/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-181_181_181-20061002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ der Europäischen Organisation für Kernphysikalische Forschung
 auf französisches Hoheitsgebiet
 In Kraft getreten am 5. Juli 1973
 
-(Stand am 16. Mai 2006)
+(Stand am 2. Oktober 2006)
 
 Übersetzung1
 Eidgenössisches Politisches Departement
@@ -104,18 +104,20 @@ Ausdehnung des Geländes des CERN auf französisches Hoheitsgebiet
 
 3.
 
-4.
-
 4
 5
+6
 
 0.192.122.423.1
 
 die Benutzung dieser Durchgänge durch die folgenden Bestimmungen geregelt.
-b) Der einzige Durchgang wird nur geschaffen, um Innern des Geländes der Organisation den für das Funktionieren der Organisation
-erforderlichen Verkehr von Personen und Gütern zu ermöglichen;
-das Tor wird nur geschaffen, um den Beamten der Organisation zu
-genau bestimmten Tageszeiten den Zugang zum Gelände der Organisation zu ermöglichen.
+b)4 Der einzige Durchgang wird nur geschaffen, um im Innern des Geländes der Organisation den für das Funktionieren der Organisation erforderlichen Verkehr von Personen und Gütern zu ermöglichen; das Tor wird nur geschaffen, um den Beamten der
+Organisation zu genau bestimmten Tageszeiten den Zugang zum
+Gelände der Organisation zu ermöglichen; auch das wissenschaftliche und technische Personal der Organisation sowie die Angestellten der Unternehmen, die auf dem Gelände der Organisation
+arbeiten, dürfen das Tor zu denselben Bedingungen wie die Beamten der Organisation provisorisch benutzen, bis einerseits die Erneuerungsarbeiten (Piste und Tunnel) im internationalen Flughafen
+Genf und andererseits die Arbeiten für den Bau der Strassenbahn
+zwischen den Gemeinden Genf und Meyrin vollständig beendet
+sind.
 c) Die Bedingungen zur Benutzung des Durchgangs und des Tors
 werden durch Vereinbarungen geregelt, einerseits zwischen den
 französischen und schweizerischen Behörden und andererseits, in
@@ -125,18 +127,15 @@ d) Die zuständigen französischen und schweizerischen Behörden
 kontrollieren den Durchgang und das Tor gemäss den Ausführungsbestimmungen, die nach Absprache mit der Organisation unter Berücksichtigung ihrer rechtlichen Stellung gemäss Abkommen
 und den unter Ziffer 5 erwähnten Verträgen vereinbart werden; die
 Kontrollen werden gemäss dem Abkommen vom 28. September
-19604 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung
+19605 zwischen der Schweiz und Frankreich über die nebeneinander liegenden Grenzabfertigungsstellen und die Grenzabfertigung
 während der Fahrt organisiert.
 In Anwendung von Artikel VIII des Abkommens vereinbaren die
 Regierung der Französischen Republik und der Bundesrat der Schweizerischen Eidgenossenschaft, sich gegenseitig über jede Veränderung
 zu unterrichten, die an der Ausdehnung des Geländes der Organisation
-vorgenommen wird, so dass die in Artikel VIII Absatz 5 des Abkommens erwähnte Karte5 regelmässig auf den neuesten Stand gebracht
+vorgenommen wird, so dass die in Artikel VIII Absatz 5 des Abkommens erwähnte Karte6 regelmässig auf den neuesten Stand gebracht
 werden kann.
-Im Hinblick auf die Anwendung von Artikel IX des Abkommens, übergibt die Regierung der Französischen Republik dem Bundesrat der
-Schweizerischen Eidgenossenschaft eine beglaubigte Kopie des Vertragszusatzes vom 9. Dezember 1972 zum Pachtvertrag vom 13. September 1965 sowie vom Pachtvertrag vom 9. Dezember 1972 und von
-jedem zukünftigen Rechtsakt, der die Zurverfügungstellung von
-Grundstücken an die Organisation durch den französischen Staat regelt.
 
+Fassung gemäss Briefwechsel vom 19. Sept./2. Okt. 2006 (AS 2007 3731).
 SR 0.631.252.934.95
 Die Karte des CERN-Geländes wird in der AS nicht veröffentlicht. Sie kann bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
@@ -145,16 +144,22 @@ Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
 3
 
 0.192.122.423.1
+4.
+
 5.
 
 Internationale Organisationen
 
+Im Hinblick auf die Anwendung von Artikel IX des Abkommens, übergibt die Regierung der Französischen Republik dem Bundesrat der
+Schweizerischen Eidgenossenschaft eine beglaubigte Kopie des Vertragszusatzes vom 9. Dezember 1972 zum Pachtvertrag vom 13. September 1965 sowie vom Pachtvertrag vom 9. Dezember 1972 und von
+jedem zukünftigen Rechtsakt, der die Zurverfügungstellung von
+Grundstücken an die Organisation durch den französischen Staat regelt.
 Im Hinblick auf die Anwendung des Abkommens:
-a) versteht sich das Übereinkommen vom 1. Juli 19536 zur Errichtung
+a) versteht sich das Übereinkommen vom 1. Juli 19537 zur Errichtung
 einer Europäischen Organisation für Kernforschung so, wie es am
 17. Januar 1971 abgeändert worden ist;
 b) legt das Abkommen zwischen dem Bundesrat der Schweizerischen
-Eidgenossenschaft und der Europäischen Organisation für Kernphysikalische Forschung vom 11. Juni 19557 das rechtliche Statut
+Eidgenossenschaft und der Europäischen Organisation für Kernphysikalische Forschung vom 11. Juni 19558 das rechtliche Statut
 dieser Organisation in der Schweiz fest;
 c) versteht sich das Abkommen zwischen der Regierung der Französischen Republik und der Organisation betreffend das rechtliche
 Statut dieser Organisation auf französischem Territorium vom
@@ -170,15 +175,9 @@ gemäss Pachtvertrag vom 13. September 1965, geändert durch den Vertragszusatz 
 und schweizerischen Grundstücke miteinander zu verbinden, wird Gegenstand einer vorherigen Vereinbarung zwischen den französischen und
 schweizerischen Behörden bilden.
 Diese Bestimmung bezieht sich weder auf die wissenschaftlichen und technischen Einrichtungen noch auf die technischen Tunnels.
-III.
-Gegebenenfalls werden die Bestimmungen dieses Briefwechsels auf Begehren der einen oder anderen Partei geändert werden können.
-Ich wäre Ihnen verbunden, wenn Sie mir zur Kenntnis bringen könnten, ob
-der Bundesrat der Schweizerischen Eidgenossenschaft diesen Vorschlägen
-zustimmt. In diesem Fall bilden dieser Brief und Ihre Antwort einen
-Bestandteil des Abkommens, und die Bestimmungen des genannten Briefwechsels treten mit dem Datum Ihrer Annahmeerklärung in Kraft.»
 
-6
 7
+8
 
 4
 
@@ -190,6 +189,12 @@ Ausdehnung des Geländes des CERN auf französisches Hoheitsgebiet
 
 0.192.122.423.1
 
+III.
+Gegebenenfalls werden die Bestimmungen dieses Briefwechsels auf Begehren der einen oder anderen Partei geändert werden können.
+Ich wäre Ihnen verbunden, wenn Sie mir zur Kenntnis bringen könnten, ob
+der Bundesrat der Schweizerischen Eidgenossenschaft diesen Vorschlägen
+zustimmt. In diesem Fall bilden dieser Brief und Ihre Antwort einen
+Bestandteil des Abkommens, und die Bestimmungen des genannten Briefwechsels treten mit dem Datum Ihrer Annahmeerklärung in Kraft.»
 Ich habe die Ehre, Ihnen zur Kenntnis zu bringen, dass der Bundesrat der Schweizerischen Eidgenossenschaft diesen Vorschlägen zustimmt. Ihr Brief vom 18. Juni
 1973 sowie dieses Antwortschreiben sind demgemäss Bestandteil des Abkommens,
 und die Bestimmungen des genannten Briefwechsels treten mit dem heutigen Tag in
