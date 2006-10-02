@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2004-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20040714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20040714-fr-pdf-a.pdf"
+version: "2006-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20061003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20061003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,32 +21,32 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 14 septembre 2004)
+(Etat le 15 avril 2007)
 
 Liste des articles du Protocole
-Article 1
-Article 2
-Article 3
-Article 3bis
-Article 3ter
-Article 4
-Article 4bis
-Article 5
-Article 5bis
-Article 5ter
-Article 6
-Article 7
-Article 8
-Article 9
-Article 9bis
-Article 9ter
-Article 9quater
-Article 9quinquies
-Article 9sexies
-Article 10
-Article 11
-Article 12
-Article 13
+Art. 1
+Art. 2
+Art. 3
+Art. 3bis
+Art. 3ter
+Art. 4
+Art. 4bis
+Art. 5
+Art. 5bis
+Art. 5ter
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 9bis
+Art. 9ter
+Art. 9quater
+Art. 9quinquies
+Art. 9sexies
+Art. 10
+Art. 11
+Art. 12
+Art. 13
 
 Appartenance à l’Union de Madrid
 Obtention de la protection par l’enregistrement international
@@ -89,9 +89,9 @@ Art. 1 al. 1 let. a de l’AF du 1er oct. 1996 (RO 1997 2283).
 
 Propriété industrielle
 
-Article 14
-Article 15
-Article 16
+Art. 14
+Art. 15
+Art. 16
 Art. 1
 
 Modalités pour devenir partie au Protocole; entrée en vigueur
@@ -100,8 +100,11 @@ Signature; langues; fonctions de dépositaire
 Appartenance à l’Union de Madrid
 
 Les Etats parties au présent Protocole (dénommés ci-après «les Etats contractants»),
-même s’ils ne sont pas parties à l’Arrangement de Madrid concernant l’enregistrement international des marques2 révisé à Stockholm en 1967 et modifié en 1979 (ciaprès dénommé «l’Arrangement de Madrid (Stockholm)»), et les organisations visées à l’article 14.1)b) qui sont parties au présent Protocole (dénommées ci-après
-«les organisations contractantes») sont membres de la même Union dont sont membres les pays qui sont parties à l’Arrangement de Madrid (Stockholm). Dans le présent Protocole, l’expression «parties contractantes» désigne aussi bien les Etats contractants que les organisations contractantes.
+même s’ils ne sont pas parties à l’Arrangement de Madrid concernant l’enregistrement international des marques2 révisé à Stockholm en 1967 et modifié en 1979 (ciaprès dénommé «l’Arrangement de Madrid (Stockholm)»), et les organisations
+visées à l’art. 14.1)b) qui sont parties au présent Protocole (dénommées ci-après «les
+organisations contractantes») sont membres de la même Union dont sont membres
+les pays qui sont parties à l’Arrangement de Madrid (Stockholm). Dans le présent
+Protocole, l’expression «parties contractantes» désigne aussi bien les Etats contractants que les organisations contractantes.
 Art. 2
 
 Obtention de la protection par l’enregistrement international
@@ -117,7 +120,8 @@ que,
 i)
 
 lorsque la demande de base a été déposée auprès de l’Office d’un Etat
-contractant ou lorsque l’enregistrement de base a été effectué par un tel Office, la personne qui est le déposant de cette demande ou le titulaire de cet
+contractant ou lorsque l’enregistrement de base a été effectué par un tel
+Office, la personne qui est le déposant de cette demande ou le titulaire de cet
 enregistrement soit un ressortissant de cet Etat contractant ou soit domiciliée, ou ait un établissement industriel ou commercial effectif et sérieux,
 dans ledit Etat contractant;
 
@@ -128,8 +132,9 @@ Office, la personne qui est le déposant de cette demande ou le titulaire de cet
 enregistrement soit le ressortissant d’un Etat membre de cette organisation
 contractante ou soit domiciliée, ou ait un établissement industriel ou commercial effectif et sérieux, sur le territoire de ladite organisation contractante.
 
-2) La demande d’enregistrement international (dénommée ci-après «la demande internationale») doit être déposée auprès du Bureau international par l’intermédiaire de
-2
+2) La demande d’enregistrement international (dénommée ci-après «la demande
+internationale») doit être déposée auprès du Bureau international par l’intermédiaire
+de l’Office auprès duquel la demande de base a été déposée ou par lequel l’en2
 
 2
 
@@ -139,7 +144,8 @@ Enregistrement international des marques - Protocole
 
 0.232.112.4
 
-l’Office auprès duquel la demande de base a été déposée ou par lequel l’enregistrement de base a été effectué (ci-après dénommé «l’Office d’origine»), selon le cas.
+registrement de base a été effectué (ci-après dénommé «l’Office d’origine»), selon le
+cas.
 3) Dans le présent Protocole, le terme «Office» ou «Office d’une partie contractante» désigne l’office qui est chargé, pour le compte d’une partie contractante, de
 l’enregistrement des marques, et le terme «marques» désigne aussi bien les marques
 de produits que les marques de services.
@@ -159,8 +165,7 @@ dans le cas d’une demande de base, la date et le numéro de cette demande,
 
 ii)
 
-dans le cas d’un enregistrement de base, la date et le numéro de cet enregistrement ainsi que la date et le numéro de la demande dont est issu
-l’enregistrement de base.
+dans le cas d’un enregistrement de base, la date et le numéro de cet enregistrement ainsi que la date et le numéro de la demande dont est issu l’enregistrement de base.
 
 L’Office d’origine indiquera également la date de la demande internationale.
 2) Le déposant devra indiquer les produits et les services pour lesquels la protection
@@ -192,18 +197,19 @@ RS 0.232.112.9
 
 Propriété industrielle
 
-4) Le Bureau international enregistrera immédiatement les marques déposées conformément à l’article 2. L’enregistrement international portera la date à laquelle la
-demande internationale a été reçue par l’Office d’origine pourvu que la demande internationale ait été reçue par le Bureau international dans le délai de deux mois à
+4) Le Bureau international enregistrera immédiatement les marques déposées conformément à l’art. 2. L’enregistrement international portera la date à laquelle la
+demande internationale a été reçue par l’Office d’origine pourvu que la demande
+internationale ait été reçue par le Bureau international dans le délai de deux mois à
 compter de cette date. Si la demande internationale n’a pas été reçue dans ce délai,
 l’enregistrement international portera la date à laquelle ladite demande internationale
 a été reçue par le Bureau international. Le Bureau international notifiera sans retard
 l’enregistrement international aux Offices intéressés. Les marques enregistrées dans
-le registre international seront publiées dans une gazette périodique éditée par le Bureau international, sur la base des indications contenues dans la demande internationale.
+le registre international seront publiées dans une gazette périodique éditée par le
+Bureau international, sur la base des indications contenues dans la demande internationale.
 5) En vue de la publicité à donner aux marques enregistrées dans le registre international, chaque Office recevra du Bureau international un nombre d’exemplaires
-gratuits et un nombre d’exemplaires à prix réduit de ladite gazette dans les conditions fixées par l’Assemblée visée à l’article 10 (ci-après dénommée
-«l’Assemblée»). Cette publicité sera considérée comme suffisante aux fins de toutes
-les parties contractantes, et aucune autre ne pourra être exigée du titulaire de
-l’enregistrement international.
+gratuits et un nombre d’exemplaires à prix réduit de ladite gazette dans les conditions fixées par l’Assemblée visée à l’art. 10 (ci-après dénommée «l’Assemblée»).
+Cette publicité sera considérée comme suffisante aux fins de toutes les parties contractantes, et aucune autre ne pourra être exigée du titulaire de l’enregistrement
+international.
 Art. 3bis
 
 Effet territorial
@@ -217,7 +223,8 @@ Art. 3ter
 Requête en «extension territoriale»
 
 1) Toute requête en extension à une partie contractante de la protection résultant de
-l’enregistrement international devra faire l’objet d’une mention spéciale dans la demande internationale.
+l’enregistrement international devra faire l’objet d’une mention spéciale dans la
+demande internationale.
 2) Une requête en extension territoriale peut aussi être faite postérieurement à l’enregistrement international. Une telle requête devra être présentée sur le formulaire
 prescrit par le règlement d’exécution. Elle sera immédiatement inscrite par le Bureau
 international, qui notifiera sans retard cette inscription à l’Office ou aux Offices intéressés. Cette inscription sera publiée dans la gazette périodique du Bureau international. Cette extension territoriale produira ses effets à partir de la date à laquelle elle
@@ -230,58 +237,66 @@ Art. 4
 
 Effets de l’enregistrement international
 A partir de la date de l’enregistrement ou de l’inscription effectué selon les
-dispositions des articles 3 et 3ter, la protection de la marque dans chacune des
+dispositions des art. 3 et 3ter, la protection de la marque dans chacune des
 parties contractantes intéressées sera la même que si cette marque avait été
 déposée directement auprès de l’Office de cette partie contractante. Si aucun
-refus n’a été notifié au Bureau international conformément à l’article 5.1) et
+refus n’a été notifié au Bureau international conformément à l’art. 5.1) et 2)
 
 Enregistrement international des marques - Protocole
 
 0.232.112.4
 
-2) ou si un refus notifié conformément audit article a été retiré ultérieurement, la protection de la marque dans la partie contractante intéressée sera, à
-partir de ladite date, la même que si cette marque avait été enregistrée par
-l’Office de cette partie contractante.
+ou si un refus notifié conformément audit article a été retiré ultérieurement,
+la protection de la marque dans la partie contractante intéressée sera, à partir
+de ladite date, la même que si cette marque avait été enregistrée par l’Office
+de cette partie contractante.
 b)
 
-L’indication des classes de produits et de services prévue à l’article 3 ne lie
-pas les parties contractantes quant à l’appréciation de l’étendue de la protection de la marque.
+L’indication des classes de produits et de services prévue à l’art. 3 ne lie pas
+les parties contractantes quant à l’appréciation de l’étendue de la protection
+de la marque.
 
-2) Tout enregistrement international jouira du droit de priorité établi par l’article 4
-de la Convention de Paris pour la protection de la propriété industrielle5, sans qu’il
-soit nécessaire d’accomplir les formalités prévues à la lettre D dudit article.
+2) Tout enregistrement international jouira du droit de priorité établi par l’art. 4 de
+la Convention de Paris pour la protection de la propriété industrielle5, sans qu’il soit
+nécessaire d’accomplir les formalités prévues à la let. D dudit article.
 Art. 4bis
 
-Remplacement d’un enregistrement national ou régional par un enregistrement international
+Remplacement d’un enregistrement national ou régional par
+un enregistrement international
 
-1) Lorsqu’une marque qui est l’objet d’un enregistrement national ou régional auprès de l’Office d’une partie contractante est également l’objet d’un enregistrement
-international et que les deux enregistrements sont inscrits au nom de la même personne, l’enregistrement international est considéré comme remplaçant l’enregistrement national ou régional, sans préjudice des droits acquis par le fait de ce dernier,
-sous réserve que
+1) Lorsqu’une marque qui est l’objet d’un enregistrement national ou régional
+auprès de l’Office d’une partie contractante est également l’objet d’un enregistrement international et que les deux enregistrements sont inscrits au nom de la même
+personne, l’enregistrement international est considéré comme remplaçant l’enregistrement national ou régional, sans préjudice des droits acquis par le fait de ce
+dernier, sous réserve que
 i)
 
-la protection résultant de l’enregistrement international s’étende à ladite partie contractante selon l’article 3ter. 1) ou 2),
+la protection résultant de l’enregistrement international s’étende à ladite partie contractante selon l’art. 3ter. 1) ou 2),
 
 ii)
 
-tous les produits et services énumérés dans l’enregistrement national ou régional soient également énumérés dans l’enregistrement international à
+tous les produits et services énumérés dans l’enregistrement national ou
+régional soient également énumérés dans l’enregistrement international à
 l’égard de ladite partie contractante,
 
 iii) l’extension susvisée prenne effet après la date de l’enregistrement national
 ou régional.
-2) L’Office visé à l’alinéa 1) est, sur demande, tenu de prendre note, dans son registre, de l’enregistrement international.
+2) L’Office visé à l’al. 1) est, sur demande, tenu de prendre note, dans son registre,
+de l’enregistrement international.
 Art. 5
 
-Refus et invalidation des effets de l’enregistrement international à
-l’égard de certaines parties contractantes
+Refus et invalidation des effets de l’enregistrement international
+à l’égard de certaines parties contractantes
 
 1) Lorsque la législation applicable l’y autorise, l’Office d’une partie contractante
-auquel le Bureau international a notifié une extension à cette partie contractante, selon l’article 3ter.1) ou 2), de la protection résultant d’un enregistrement international
+auquel le Bureau international a notifié une extension à cette partie contractante,
+selon l’art. 3ter.1) ou 2), de la protection résultant d’un enregistrement international
 aura la faculté de déclarer dans une notification de refus que la protection ne peut
 pas être accordée dans ladite partie contractante à la marque qui fait l’objet de cette
 extension. Un tel refus ne pourra être fondé que sur les motifs qui s’appliqueraient,
 en vertu de la Convention de Paris pour la protection de la propriété industrielle6,
 dans le cas d’une marque déposée directement auprès de l’Office qui notifie le refus.
-Toutefois, la protection ne pourra être refusée, même partiellement, pour le seul mo5
+Toutefois, la protection ne pourra être refusée, même partiellement, pour le seul
+5
 6
 
 RS 0.232.04
@@ -293,13 +308,14 @@ RS 0.232.04
 
 Propriété industrielle
 
-tif que la législation applicable n’autoriserait l’enregistrement que dans un nombre
-limité de classe ou pour un nombre limité de produits ou de services.
+motif que la législation applicable n’autoriserait l’enregistrement que dans un nombre limité de classe ou pour un nombre limité de produits ou de services.
 2) a)
 
-Tout Office qui voudra exercer cette faculté devra notifier son refus au Bureau international, avec l’indication de tous les motifs, dans le délai prévu
+Tout Office qui voudra exercer cette faculté devra notifier son refus au
+Bureau international, avec l’indication de tous les motifs, dans le délai prévu
 par la loi applicable à cet Office et au plus tard, sous réserve des sous-alinéas
-b) et c), avant l’expiration d’une année à compter de la date à laquelle la notification de l’extension visée à l’alinéa 1) a été envoyée à cet Office par le
+b) et c), avant l’expiration d’une année à compter de la date à laquelle la
+notification de l’extension visée à l’al. 1) a été envoyée à cet Office par le
 Bureau international.
 
 b)
@@ -315,40 +331,46 @@ après l’expiration du délai de 18 mois. Un tel Office peut, à l’égard d�
 l’expiration du délai de 18 mois, mais seulement si
 i) il a, avant l’expiration du délai de 18 mois, informé le Bureau international de la possibilité que des oppositions soient déposées après
 l’expiration du délai de 18 mois, et que
-ii) la notification du refus fondé sur une opposition est effectuée dans un
-délai maximum de sept mois à compter de la date à laquelle commence
-à courir le délai d’opposition; si le délai d’opposition expire avant les
-sept mois, la notification doit être effectuée dans un délai d’un mois à
-compter de l’expiration dudit délai d’opposition.
+ii)7 la notification du refus fondé sur une opposition est effectuée dans un
+délai d’un mois à compter de l’expiration du délai d’opposition et, en
+tout cas, pas plus tard que sept mois à compter de la date à laquelle
+commence à courir le délai d’opposition.
 
 d)
 
-Toute déclaration selon les sous-alinéas b) ou c) peut être faite dans les instruments visés à l’article 14.2), et la date à laquelle la déclaration prendra effet sera la même que la date d’entrée en vigueur du présent Protocole à
-l’égard de l’Etat ou de l’organisation intergouvernementale qui a fait la déclaration. Une telle déclaration peut également être faite ultérieurement, auquel cas la déclaration prendra effet trois mois après sa réception par le Directeur général de l’organisation (ci-après dénommé «le Directeur général»),
-ou à toute date ultérieure indiquée dans la déclaration, à l’égard des enregistrements internationaux dont la date est la même que celle à laquelle la déclaration prend effet ou est postérieure à cette date.
+Toute déclaration selon les sous-alinéas b) ou c) peut être faite dans les instruments visés à l’art. 14.2), et la date à laquelle la déclaration prendra effet
+sera la même que la date d’entrée en vigueur du présent Protocole à l’égard
+de l’Etat ou de l’organisation intergouvernementale qui a fait la déclaration.
+Une telle déclaration peut également être faite ultérieurement, auquel cas la
+déclaration prendra effet trois mois après sa réception par le Directeur général de l’organisation (ci-après dénommé «le Directeur général»), ou à toute
+date ultérieure indiquée dans la déclaration, à l’égard des enregistrements
+internationaux dont la date est la même que celle à laquelle la déclaration
+prend effet ou est postérieure à cette date.
 
-e)
-
-A l’expiration d’une période de dix ans à compter de l’entrée en vigueur du
-présent Protocole, l’Assemblée procédera à une vérification du fonctionnement du système établi par les sous-alinéas a) à d). Après cela, les dispositions desdits sous-alinéas pourront être modifiées par une décision unanime
-de l’Assemblée.
-
-3) Le Bureau international transmettra sans retard au titulaire de l’enregistrement
-international un des exemplaires de la notification de refus. Ledit titulaire aura les
-mêmes moyens de recours que si la marque avait été directement déposée par lui
-auprès de l’Office qui a notifié son refus. Lorsque le Bureau international aura reçu
+7
 
 6
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006
+(RO 2007 2867).
 
 Enregistrement international des marques - Protocole
 
 0.232.112.4
 
-une information selon l’alinéa 2)c)i), il transmettra sans retard ladite information au
+e)8 A l’expiration d’une période de dix ans à compter de l’entrée en vigueur du
+présent Protocole, l’Assemblée procédera à une vérification du fonctionnement du système établi par les sous-alinéas a) à d). Après cela, les dispositions desdits sous-alinéas pourront être modifiées par une décision unanime
+de l’Assemblée9.
+3) Le Bureau international transmettra sans retard au titulaire de l’enregistrement
+international un des exemplaires de la notification de refus. Ledit titulaire aura les
+mêmes moyens de recours que si la marque avait été directement déposée par lui
+auprès de l’Office qui a notifié son refus. Lorsque le Bureau international aura reçu
+une information selon l’al. 2)c)i), il transmettra sans retard ladite information au
 titulaire de l’enregistrement international.
 4) Les motifs de refus d’une marque seront communiqués par le Bureau international aux intéressés qui lui en feront la demande.
-5) Tout Office qui n’a pas notifié au Bureau international, à l’égard d’un enregistrement international donné, un refus provisoire ou définitif, conformément aux alinéas
-1) et 2), perdra, à l’égard de cet enregistrement international, le bénéfice de la faculté prévue à l’alinéa 1).
+5) Tout Office qui n’a pas notifié au Bureau international, à l’égard d’un enregistrement international donné, un refus provisoire ou définitif, conformément aux al. 1)
+et 2), perdra, à l’égard de cet enregistrement international, le bénéfice de la faculté
+prévue à l’al. 1).
 6) L’invalidation, par les autorités compétentes d’une partie contractante, des effets,
 sur le territoire de cette partie contractante, d’un enregistrement international ne
 pourra être prononcée sans que le titulaire de cet enregistrement international ait été
@@ -362,8 +384,26 @@ la marque
 Les pièces justificatives de la légitimité d’usage de certains éléments contenus dans
 les marques, tels que armoiries, écussons, portraits, distinctions honorifiques, titres,
 noms commerciaux ou noms de personnes autres que celui du déposant, ou autres
-inscriptions analogues, qui pourraient être réclamées par les Offices des parties contractantes, seront dispensées de toute légalisation, ainsi que de toute certification autre que celle de l’Office d’origine.
+inscriptions analogues, qui pourraient être réclamées par les Offices des parties contractantes, seront dispensées de toute légalisation, ainsi que de toute certification
+autre que celle de l’Office d’origine.
+
+8
+9
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006
+(RO 2007 2867).
+Déclaration interprétative adoptée par l’Assemblée de l’Union de Madrid:
+«L’art. 5.2)e) du Protocole est compris comme permettant à l’Assemblée de maintenir
+à l’examen le fonctionnement du système institué par les sous-al. a) à d), étant entendu
+que toute modification desdites dispositions nécessitera une décision unanime de
+l’Assemblée.».
+
+7
+
+0.232.112.4
 Art. 5ter
+
+Propriété industrielle
 
 Copie des mentions figurant au registre international; recherches
 d’antériorité; extraits du registre international
@@ -381,15 +421,10 @@ Durée de validité de l’enregistrement international; dépendance et
 indépendance de l’enregistrement international
 
 1) L’enregistrement d’une marque au Bureau international est effectué pour dix ans,
-avec possibilité de renouvellement dans les conditions fixées à l’article 7.
-2) A l’expiration d’un délai de cinq ans à compter de la date de l’enregistrement international, celui-ci devient indépendant de la demande de base ou de l’enregistrement qui en est issu, ou de l’enregistrement de base, selon le cas, sous réserve des
+avec possibilité de renouvellement dans les conditions fixées à l’art. 7.
+2) A l’expiration d’un délai de cinq ans à compter de la date de l’enregistrement
+international, celui-ci devient indépendant de la demande de base ou de l’enregistrement qui en est issu, ou de l’enregistrement de base, selon le cas, sous réserve des
 dispositions suivantes.
-7
-
-0.232.112.4
-
-Propriété industrielle
-
 3) La protection résultant de l’enregistrement international, ayant ou non fait l’objet
 d’une transmission, ne pourra plus être invoquée si, avant l’expiration de cinq ans à
 compter de la date de l’enregistrement international, la demande de base ou l’enregistrement qui en est issu, ou l’enregistrement de base, selon le cas, a fait l’objet
@@ -403,8 +438,9 @@ un recours contre une décision refusant les effets de la demande de base,
 
 ii)
 
-une action visant au retrait de la demande de base ou à la révocation, à la radiation ou à l’invalidation de l’enregistrement qui est issu de la demande de
-base, ou de l’enregistrement de base, ou
+une action visant au retrait de la demande de base ou à la révocation, à la
+radiation ou à l’invalidation de l’enregistrement qui est issu de la demande
+de base, ou de l’enregistrement de base, ou
 
 iii) une opposition à la demande de base
 aboutit, après l’expiration de la période de cinq ans, à une décision finale de rejet, de
@@ -416,7 +452,14 @@ est retirée, ou si l’enregistrement qui est issu de la demande de base, ou l�
 ans, à condition que, lors du retrait ou de la renonciation, ladite demande ou ledit
 enregistrement fasse l’objet d’une procédure visée au point i), ii) ou iii) et que cette
 procédure ait commencé avant l’expiration de ladite période.
-4) L’Office d’origine notifiera au Bureau international, comme prescrit dans le règlement d’exécution, les faits et les décisions pertinents en vertu de l’alinéa 3), et le
+8
+
+Enregistrement international des marques - Protocole
+
+0.232.112.4
+
+4) L’Office d’origine notifiera au Bureau international, comme prescrit dans le
+règlement d’exécution, les faits et les décisions pertinents en vertu de l’al. 3), et le
 Bureau international informera les parties intéressées et procédera à toute publication correspondante, comme prescrit dans le règlement d’exécution. L’Office d’origine demandera, le cas échéant, au Bureau international de radier, dans la mesure
 applicable, l’enregistrement international, et le Bureau international donnera suite à
 sa demande.
@@ -426,17 +469,11 @@ Renouvellement de l’enregistrement international
 
 1) Tout enregistrement international peut être renouvelé pour une période de dix ans
 à compter de l’expiration de la période précédente, par le simple paiement de
-l’émolument de base et, sous réserve de l’article 8.7), des émoluments supplémentaires et des compléments d’émoluments prévus à l’article 8.2).
+l’émolument de base et, sous réserve de l’art. 8.7), des émoluments supplémentaires
+et des compléments d’émoluments prévus à l’art. 8.2).
 2) Le renouvellement ne pourra apporter aucune modification à l’enregistrement
 international en son dernier état.
 3) Six mois avant l’expiration du terme de protection, le Bureau international rappellera au titulaire de l’enregistrement international et, le cas échéant, à son mandataire, par l’envoi d’un avis officieux, la date exacte de cette expiration.
-
-8
-
-Enregistrement international des marques - Protocole
-
-0.232.112.4
-
 4) Moyennant le versement d’une surtaxe fixée par le règlement d’exécution, un
 délai de grâce de six mois sera accordé pour le renouvellement de l’enregistrement
 international.
@@ -449,7 +486,7 @@ international
 une taxe qu’il réclamera au déposant ou au titulaire de l’enregistrement international
 à l’occasion du dépôt de la demande internationale ou à l’occasion du renouvellement de l’enregistrement international.
 2) L’enregistrement d’une marque au Bureau international sera soumis au règlement
-préalable d’un émolument international qui comprendra, sous réserve des dispositions de l’alinéa 7)a),
+préalable d’un émolument international qui comprendra, sous réserve des dispositions de l’al. 7)a),
 i)
 
 un émolument de base;
@@ -459,66 +496,79 @@ ii)
 un émolument supplémentaire pour toute classe de la classification internationale en sus de la troisième dans laquelle seront rangés les produits ou services auxquels s’applique la marque;
 
 iii) un complément d’émolument pour toute demande d’extension de protection
-conformément à l’article 3ter.
-3) Toutefois, l’émolument supplémentaire spécifié à l’alinéa 2)ii) pourra être réglé
-dans un délai fixé par le règlement d’exécution, si le nombre des classes de produits
-ou services a été fixé ou contesté par le Bureau international et sans qu’il soit porté
+conformément à l’art. 3ter.
+3) Toutefois, l’émolument supplémentaire spécifié à l’al. 2)ii) pourra être réglé dans
+un délai fixé par le règlement d’exécution, si le nombre des classes de produits ou
+services a été fixé ou contesté par le Bureau international et sans qu’il soit porté
 préjudice à la date de l’enregistrement international. Si, à l’expiration dudit délai,
-l’émolument supplémentaire n’a pas été payé ou si la liste des produits ou services
-n’a pas été réduite par le déposant dans la mesure nécessaire, la demande internationale sera considérée comme abandonnée.
-4) Le produit annuel des diverses recettes de l’enregistrement international, à l’exception des recettes provenant des émoluments visés à l’alinéa 2)ii) et iii), sera réparti à parts égales entre les parties contractantes par les soins du Bureau international, après déduction des frais et charges nécessités par l’exécution du présent Protocole.
-5) Les sommes provenant des émoluments supplémentaires visés à l’alinéa 2)ii) seront réparties, à l’expiration de chaque année, entre les parties contractantes intéressées proportionnellement au nombre de marques pour lesquelles la protection aura
-été demandée dans chacune d’elles durant l’année écoulée, ce nombre étant affecté,
-en ce qui concerne les parties contractantes qui procèdent à un examen, d’un coefficient qui sera déterminé par le règlement d’exécution.
-6) Les sommes provenant des compléments d’émoluments visés à l’alinéa 2)iii) seront réparties selon les mêmes règles que celles qui sont prévues à l’alinéa 5).
-7) a)
 
-Toute partie contractante peut déclarer que, à l’égard de chaque enregistrement international dans lequel elle est mentionnée selon l’article 3ter, ainsi
-qu’à l’égard du renouvellement d’un tel enregistrement international, elle
-veut recevoir, au lieu d’une part du revenu provenant des émoluments sup9
+9
 
 0.232.112.4
 
 Propriété industrielle
 
-plémentaires et des compléments d’émoluments, une taxe (ci-après dénommée «la taxe individuelle») dont le montant est indiqué dans la déclaration,
+l’émolument supplémentaire n’a pas été payé ou si la liste des produits ou services
+n’a pas été réduite par le déposant dans la mesure nécessaire, la demande internationale sera considérée comme abandonnée.
+4) Le produit annuel des diverses recettes de l’enregistrement international, à l’exception des recettes provenant des émoluments visés à l’al. 2)ii) et iii), sera réparti à
+parts égales entre les parties contractantes par les soins du Bureau international,
+après déduction des frais et charges nécessités par l’exécution du présent Protocole.
+5) Les sommes provenant des émoluments supplémentaires visés à l’al. 2)ii) seront
+réparties, à l’expiration de chaque année, entre les parties contractantes intéressées
+proportionnellement au nombre de marques pour lesquelles la protection aura été
+demandée dans chacune d’elles durant l’année écoulée, ce nombre étant affecté, en
+ce qui concerne les parties contractantes qui procèdent à un examen, d’un coefficient
+qui sera déterminé par le règlement d’exécution.
+6) Les sommes provenant des compléments d’émoluments visés à l’al. 2)iii) seront
+réparties selon les mêmes règles que celles qui sont prévues à l’al. 5).
+7) a)
+
+Toute partie contractante peut déclarer que, à l’égard de chaque enregistrement international dans lequel elle est mentionnée selon l’art. 3ter, ainsi qu’à
+l’égard du renouvellement d’un tel enregistrement international, elle veut
+recevoir, au lieu d’une part du revenu provenant des émoluments supplémentaires et des compléments d’émoluments, une taxe (ci-après dénommée «la taxe individuelle») dont le montant est indiqué dans la déclaration,
 et qui peut être modifié dans des déclarations ultérieures, mais qui ne peut
 pas être supérieur à un montant équivalant au montant, après déduction des
 économies résultant de la procédure internationale, que l’Office de ladite
 partie contractante aurait le droit de recevoir d’un déposant pour un enregistrement de dix ans, ou du titulaire d’un enregistrement pour un renouvellement de dix ans de cet enregistrement, de la marque dans le registre dudit
 Office. Lorsqu’une telle taxe individuelle doit être payée,
-i) aucun émolument supplémentaire visé à l’alinéa 2)ii) ne sera dû si uniquement des parties contractantes qui ont fait une déclaration selon le
-présent sous-alinéa sont mentionnées selon l’article 3ter, et
-ii) aucun complément d’émolument visé à l’alinéa 2)iii) ne sera dû à
-l’égard de toute partie contractante qui a fait une déclaration selon le
-présent sous-alinéa.
+i) aucun émolument supplémentaire visé à l’al. 2)ii) ne sera dû si uniquement des parties contractantes qui ont fait une déclaration selon le
+présent sous-alinéa sont mentionnées selon l’art. 3ter, et
+ii) aucun complément d’émolument visé à l’al. 2)iii) ne sera dû à l’égard
+de toute partie contractante qui a fait une déclaration selon le présent
+sous-alinéa.
+
 b)
 
 Toute déclaration selon le sous-alinéa a) peut être faite dans les instruments
-visés à l’article 14.2), et la date à laquelle la déclaration prendra effet sera la
+visés à l’art. 14.2), et la date à laquelle la déclaration prendra effet sera la
 même que la date d’entrée en vigueur du présent Protocole à l’égard de
 l’Etat ou de l’organisation intergouvernementale qui a fait la déclaration.
 Une telle déclaration peut également être faite ultérieurement, auquel cas la
-déclaration prendra effet trois mois après sa réception par le Directeur général, ou à toute date ultérieure indiquée dans la déclaration, à l’égard des enregistrements internationaux dont la date est la même que celle à laquelle la
-déclaration prend effet ou est postérieure à cette date.
+déclaration prendra effet trois mois après sa réception par le Directeur général, ou à toute date ultérieure indiquée dans la déclaration, à l’égard des
+enregistrements internationaux dont la date est la même que celle à laquelle
+la déclaration prend effet ou est postérieure à cette date.
+
+10
+
+Enregistrement international des marques - Protocole
 
 Art. 9
 
-Inscription d’un changement de titulaire de l’enregistrement international
+0.232.112.4
 
-A la requête de la personne au nom de laquelle est inscrit l’enregistrement international, ou à la requête d’un Office intéressé faite d’office ou sur demande d’une personne intéressée, le Bureau international inscrit au registre international tout changement de titulaire de cet enregistrement, à l’égard de l’ensemble ou de certaines des
-parties contractantes sur le territoire desquelles ledit enregistrement a effet et à
-l’égard de tout ou partie des produits et des services énumérés dans l’enregistrement,
-sous réserve que le nouveau titulaire soit une personne qui, selon l’article 2.1), est
-habilitée à déposer des demandes internationales.
+Inscription d’un changement de titulaire de l’enregistrement
+international
+
+A la requête de la personne au nom de laquelle est inscrit l’enregistrement international, ou à la requête d’un Office intéressé faite d’office ou sur demande d’une
+personne intéressée, le Bureau international inscrit au registre international tout
+changement de titulaire de cet enregistrement, à l’égard de l’ensemble ou de certaines des parties contractantes sur le territoire desquelles ledit enregistrement a effet et
+à l’égard de tout ou partie des produits et des services énumérés dans l’enregistrement, sous réserve que le nouveau titulaire soit une personne qui, selon
+l’art. 2.1), est habilitée à déposer des demandes internationales.
 Art. 9bis
 
 Certaines inscriptions concernant un enregistrement international
 
 Le Bureau international inscrira au registre international
-
-10
-
 i)
 
 toute modification concernant le nom ou l’adresse du titulaire de
@@ -529,24 +579,21 @@ ii)
 la constitution d’un mandataire du titulaire de l’enregistrement international
 et toute autre donnée pertinente concernant un tel mandataire,
 
-Enregistrement international des marques - Protocole
-
-0.232.112.4
-
 iii) toute limitation, à l’égard de l’ensemble ou de certaines des parties contractantes, des produits et des services énumérés dans l’enregistrement international,
 iv) toute renonciation, radiation ou invalidation de l’enregistrement international
 à l’égard de l’ensemble ou de certaines des parties contractantes,
 v)
 
 toute autre donnée pertinente, identifiée dans le règlement d’exécution,
-concernant les droits sur une marque qui fait l’objet d’un enregistrement international.
+concernant les droits sur une marque qui fait l’objet d’un enregistrement
+international.
 
 Art. 9ter
 
 Taxes pour certaines inscriptions
 
-Toute inscription faite selon l’article 9 ou selon l’article 9bis peut donner lieu au
-paiement d’une taxe.
+Toute inscription faite selon l’art. 9 ou selon l’art. 9bis peut donner lieu au paiement
+d’une taxe.
 Art. 9quater
 
 Office commun de plusieurs Etat contractants
@@ -561,20 +608,25 @@ ii)
 
 que l’ensemble de leurs territoires respectifs devra être considéré comme un
 seul Etat pour l’application de tout ou partie des dispositions qui précèdent le
-présent article ainsi que des dispositions des articles 9quinquies et 9sexies.
+présent article ainsi que des dispositions des art. 9quinquies et 9sexies.
 
 2) Cette notification ne prendra effet que trois mois après la date de la communication qui en sera faite par le Directeur général aux autres parties contractantes.
-Art. 9quinquies
 
-Transformation d’un enregistrement international en demandes
+11
+
+0.232.112.4
+
+Propriété industrielle
+
+Art. 9quinquies Transformation d’un enregistrement international en demandes
 nationales ou régionales
-
 Lorsque, au cas où l’enregistrement international est radié à la requête de l’Office
-d’origine en vertu de l’article 6.4), à l’égard de tout ou partie des produits et des services énumérés dans ledit enregistrement, la personne qui était le titulaire de l’enregistrement international dépose une demande d’enregistrement de la même marque
+d’origine en vertu de l’art. 6.4), à l’égard de tout ou partie des produits et des services énumérés dans ledit enregistrement, la personne qui était le titulaire de l’enregistrement international dépose une demande d’enregistrement de la même marque
 auprès de l’Office de l’une des parties contractantes sur le territoire desquelles l’enregistrement international avait effet, cette demande sera traitée comme si elle avait
-été déposée à la date de l’enregistrement international selon l’article 3.4) ou à la date
-d’inscription de l’extension territoriale selon l’article 3ter.2) et, si l’enregistrement international bénéficiait d’une priorité, ladite demande bénéficiera de la même priorité,
-sous réserve
+été déposée à la date de l’enregistrement international selon l’art. 3.4) ou à la date
+d’inscription de l’extension territoriale selon l’art. 3ter.2) et, si l’enregistrement
+international bénéficiait d’une priorité, ladite demande bénéficiera de la même
+priorité, sous réserve
 i)
 
 que ladite demande soit déposée dans les trois mois à compter de la date à
@@ -585,25 +637,22 @@ ii)
 que les produits et services énumérés dans la demande soient couverts en fait
 par la liste des produits et des services figurant dans l’enregistrement international à l’égard de la partie contractante intéressée, et
 
-iii) que ladite demande soit conforme à toutes les exigences de la législation applicable, y compris celles qui ont trait aux taxes.
-11
-
-0.232.112.4
+iii) que ladite demande soit conforme à toutes les exigences de la législation
+applicable, y compris celles qui ont trait aux taxes.
 Art. 9sexies
-
-Propriété industrielle
 
 Sauvegarde de l’Arrangement de Madrid (Stockholm)
 
 1) Lorsque, en ce qui concerne une demande internationale donnée ou un enregistrement international donné, l’Office d’origine est l’Office d’un Etat qui est partie à
 la fois au présent Protocole et à l’Arrangement de Madrid (Stockholm), les dispositions du présent Protocole n’ont pas d’effet sur le territoire de tout autre Etat qui est
 également partie à la fois au présent Protocole et à l’Arrangement de Madrid (Stockholm).
-2) L’Assemblée peut, à la majorité des trois quarts, abroger l’alinéa 1), ou restreindre la portée de l’alinéa 1), après l’expiration d’un délai de dix ans à compter de
-l’entrée en vigueur du présent Protocole, mais pas avant l’expiration d’un délai de
-cinq ans à compter de la date à laquelle la majorité des pays parties à l’Arrangement
-de Madrid (Stockholm) sont devenus parties au présent Protocole. Seuls les Etats qui
-sont parties audit Arrangement et au présent Protocole auront le droit de prendre part
-au vote de l’Assemblée.
+2) L’Assemblée peut, à la majorité des trois quarts, abroger l’al. 1), ou restreindre la
+portée de l’al. 1), après l’expiration d’un délai de dix ans à compter de l’entrée en
+vigueur du présent Protocole, mais pas avant l’expiration d’un délai de cinq ans à
+compter de la date à laquelle la majorité des pays parties à l’Arrangement de Madrid
+(Stockholm) sont devenus parties au présent Protocole. Seuls les Etats qui sont
+parties audit Arrangement et au présent Protocole auront le droit de prendre part au
+vote de l’Assemblée.
 Art. 10
 
 Assemblée
@@ -617,10 +666,17 @@ b)
 
 Chaque partie contractante est représentée dans cette Assemblée par un délégué, qui peut être assisté de suppléants, de conseillers et d’experts.
 
+12
+
+Enregistrement international des marques - Protocole
+
 c)
 
+0.232.112.4
+
 Les dépenses de chaque délégation sont supportées par la partie contractante
-qui l’a désignée, à l’exception des frais de voyage et des indemnités de séjour pour un délégué de chaque partie contractante qui sont à la charge de
+qui l’a désignée, à l’exception des frais de voyage et des indemnités de
+séjour pour un délégué de chaque partie contractante qui sont à la charge de
 l’Union.
 
 2) L’Assemblée, outre les fonctions qui lui incombent en vertu de l’Arrangement de
@@ -641,21 +697,14 @@ iv) s’acquitte de toutes autres fonctions qu’implique le présent Protocole.
 3) a)
 
 Chaque partie contractante dispose d’une voix dans l’Assemblée. Sur les
-questions qui concernent uniquement les pays qui sont parties à
-l’Arrangement de Madrid (Stockholm), les parties contractantes qui ne sont
-pas parties audit Arrangement n’ont pas le droit de vote, tandis que, sur les
-questions qui concernent uniquement les parties contractantes, seules ces
-dernières ont le droit de vote.
+questions qui concernent uniquement les pays qui sont parties à l’Arrangement de Madrid (Stockholm), les parties contractantes qui ne sont pas parties
+audit Arrangement n’ont pas le droit de vote, tandis que, sur les questions
+qui concernent uniquement les parties contractantes, seules ces dernières ont
+le droit de vote.
 
 b)
 
 La moitié des membres de l’Assemblée qui ont le droit de vote sur une question donnée constitue le quorum aux fins du vote sur cette question.
-
-12
-
-Enregistrement international des marques - Protocole
-
-0.232.112.4
 
 c)
 
@@ -673,13 +722,19 @@ faisait défaut pour que le quorum fût atteint lors de la session, lesdites dé
 
 d)
 
-Sous réserve des dispositions des articles 5.2)e), 9sexies.2), 12 et 13.2), les décisions de l’Assemblée sont prises à la majorité des deux tiers des votes exprimés.
+Sous réserve des dispositions des art. 5.2)e), 9sexies.2), 12 et 13.2), les décisions de l’Assemblée sont prises à la majorité des deux tiers des votes
+exprimés.
 
 e)
 
 L’abstention n’est pas considérée comme un vote.
 
+13
+
+0.232.112.4
 f)
+
+Propriété industrielle
 
 Un délégué ne peut représenter qu’un seul membre de l’Assemblée et ne
 peut voter qu’au nom de celui-ci.
@@ -710,34 +765,40 @@ Le Directeur général et les personnes désignées par lui prennent part, sans
 droit de vote, aux délibérations dans lesdites conférences de révision.
 
 3) Le Bureau international exécute toutes autres tâches concernant le présent Protocole qui lui sont attribuées.
-
-13
-
-0.232.112.4
 Art. 12
-
-Propriété industrielle
 
 Finances
 
 En ce qui concerne les parties contractantes, les finances de l’Union sont régies par
-les mêmes dispositions que celles qui figurent à l’article 12 de l’Arrangement de
+les mêmes dispositions que celles qui figurent à l’art. 12 de l’Arrangement de
 Madrid (Stockholm), étant entendu que tout renvoi à l’article 8 dudit Arrangement
-est considéré comme un renvoi à l’article 8 du présent Protocole. En outre, aux fins
-de l’article 12.6)b) dudit Arrangement, les organisations contractantes sont, sous réserve d’une décision unanime contraire de l’Assemblée, considérées comme appartenant à la classe de contribution I (un) selon la Convention de Paris pour la protection
-de la propriété industrielle7.
+est considéré comme un renvoi à l’art. 8 du présent Protocole. En outre, aux fins de
+l’art. 12.6)b) dudit Arrangement, les organisations contractantes sont, sous réserve
+d’une décision unanime contraire de l’Assemblée, considérées comme appartenant à
+la classe de contribution I (un) selon la Convention de Paris pour la protection de la
+propriété industrielle10.
 Art. 13
 
 Modification de certains articles du Protocole
 
-1) Des propositions de modification des articles 10, 11, 12 et du présent article peuvent être présentées par toute partie contractante ou par le Directeur général. Ces
-propositions sont communiquées par ce dernier aux parties contractantes six mois au
-moins avant d’être soumises à l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+1) Des propositions de modification des art. 10, 11, 12 et du présent article peuvent
+être présentées par toute partie contractante ou par le Directeur général. Ces propositions sont communiquées par ce dernier aux parties contractantes six mois au moins
+avant d’être soumises à l’examen de l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
 de l’article 10 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuée
+10
+
+14
+
+RS 0.232.04
+
+Enregistrement international des marques - Protocole
+
+0.232.112.4
+
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
 quarts des Etats et des organisations intergouvernementales qui étaient membres de
 l’Assemblée au moment où la modification a été adoptée et qui avaient le droit de
@@ -751,7 +812,7 @@ Modalités pour devenir partie au Protocole; entrée en vigueur
 1) a)
 
 Tout Etat partie à la Convention de Paris pour la protection de la propriété
-industrielle8 peut devenir partie au présent Protocole.
+industrielle11 peut devenir partie au présent Protocole.
 
 b)
 
@@ -759,40 +820,41 @@ En outre, toute organisation intergouvernementale peut également devenir
 partie au présent Protocole lorsque les conditions suivantes sont remplies:
 i) au moins un des Etats membres de cette organisation est partie à la
 Convention de Paris pour la protection de la propriété industrielle;
-ii) ladite organisation possède un Office régional aux fins de l’enregistrement de marques ayant effet sur le territoire de l’organisation, sous réserve qu’un tel Office ne fasse pas l’objet d’une notification en vertu de
-l’article 9quater.
+ii) ladite organisation possède un Office régional aux fins de l’enregistrement de marques ayant effet sur le territoire de l’organisation, sous
+réserve qu’un tel Office ne fasse pas l’objet d’une notification en vertu
+de l’art. 9quater.
 
-7
-8
-
-14
-
-RS 0.232.04
-RS 0.232.04
-
-Enregistrement international des marques - Protocole
-
-0.232.112.4
-
-2) Tout Etat ou organisation visé à l’alinéa 1) peut signer le présent Protocole. Tout
-Etat ou organisation visé à l’alinéa 1) peut, s’il a signé le présent Protocole, déposer
-un instrument de ratification, d’acceptation ou d’approbation du présent Protocole
-ou, s’il n’a pas signé le présent Protocole, déposer un instrument d’adhésion au présent Protocole.
-3) Les instruments visés à l’alinéa 2) sont déposés auprès du Directeur général.
+2) Tout Etat ou organisation visé à l’al. 1) peut signer le présent Protocole. Tout
+Etat ou organisation visé à l’al. 1) peut, s’il a signé le présent Protocole, déposer un
+instrument de ratification, d’acceptation ou d’approbation du présent Protocole ou,
+s’il n’a pas signé le présent Protocole, déposer un instrument d’adhésion au présent
+Protocole.
+3) Les instruments visés à l’al. 2) sont déposés auprès du Directeur général.
 4) a)
 
-Le présent Protocole entre en vigueur trois mois après le dépôt de quatre instruments de ratification, d’acceptation, d’approbation ou d’adhésion, sous réserve qu’au moins un des ces instruments ait été déposé par un pays partie à
-l’Arrangement de Madrid (Stockholm) et qu’au moins un autre de ces instruments ait été déposé par un Etat non partie à l’Arrangement de Madrid
-(Stockholm) ou par une des organisations visées à l’alinéa 1)b).
+Le présent Protocole entre en vigueur trois mois après le dépôt de quatre instruments de ratification, d’acceptation, d’approbation ou d’adhésion, sous
+réserve qu’au moins un des ces instruments ait été déposé par un pays partie
+à l’Arrangement de Madrid (Stockholm) et qu’au moins un autre de ces instruments ait été déposé par un Etat non partie à l’Arrangement de Madrid
+(Stockholm) ou par une des organisations visées à l’al. 1)b).
 
 b)
 
-A l’égard de tout autre Etat ou organisation visé à l’alinéa 1), le présent Protocole entre en vigueur trois mois après la date à laquelle sa ratification, son
+A l’égard de tout autre Etat ou organisation visé à l’al. 1), le présent Protocole entre en vigueur trois mois après la date à laquelle sa ratification, son
 acceptation, son approbation ou son adhésion a été notifiée par le Directeur
 général.
 
-5) Tout Etat ou organisation visé à l’alinéa 1) peut, lors du dépôt de son instrument
-de ratification, d’acceptation ou d’approbation du présent Protocole, ou de son instrument d’adhésion audit Protocole, déclarer que la protection résultant d’un enregistrement international effectué en vertu du présent Protocole avant la date d’entrée
+11
+
+RS 0.232.04
+
+15
+
+0.232.112.4
+
+Propriété industrielle
+
+5) Tout Etat ou organisation visé à l’al. 1) peut, lors du dépôt de son instrument de
+ratification, d’acceptation ou d’approbation du présent Protocole, ou de son instrument d’adhésion audit Protocole, déclarer que la protection résultant d’un enregistrement international effectué en vertu du présent Protocole avant la date d’entrée
 en vigueur dudit Protocole à son égard ne peut faire l’objet d’une extension à son
 égard.
 Art. 15
@@ -814,29 +876,29 @@ dans l’Etat ou l’organisation intergouvernementale qui dénonce le présent
 Protocole, à la date à laquelle la dénonciation devient effective, le titulaire
 dudit enregistrement peut déposer, auprès de l’Office dudit Etat ou de ladite
 organisation, une demande d’enregistrement de la même marque, qui sera
-traitée comme si elle avait été déposée à la date de l’enregistrement international selon l’article 3.4) ou à la date d’inscription de l’extension territoriale
-selon l’article 3ter.2) et qui, si l’enregistrement bénéficiait de la priorité, bénéficiera de la même priorité, sous réserve
-
-15
-
-0.232.112.4
-
-Propriété industrielle
-
-i)
-
-que ladite demande soit déposée dans les deux ans à compter de la date
+traitée comme si elle avait été déposée à la date de l’enregistrement international selon l’art. 3.4) ou à la date d’inscription de l’extension territoriale
+selon l’art. 3ter.2) et qui, si l’enregistrement bénéficiait de la priorité, bénéficiera de la même priorité, sous réserve
+i) que ladite demande soit déposée dans les deux ans à compter de la date
 à laquelle la dénonciation est devenue effective,
 ii) que les produits et services énumérés dans la demande soient couverts
 en fait par la liste des produits et des services figurant dans l’enregistrement international à l’égard de l’Etat ou de l’organisation intergouvernementale qui a dénoncé le présent Protocole, et
 iii) que ladite demande soit conforme à toutes les exigences de la législation applicable, y compris celles qui ont trait aux taxes.
+
 b)
+
+Les dispositions du sous-alinéa a) s’appliquent aussi à l’égard de toute marque qui fait l’objet d’un enregistrement international ayant effet, dans des
+parties contractantes autres que l’Etat ou l’organisation intergouvernementale qui dénonce le présent Protocole, à la date à laquelle la dénonciation
+devient effective, et dont le titulaire, en raison de la dénonciation, n’est plus
+habilité à déposer des demandes internationales selon l’art. 2.1).
+
+16
+
+Enregistrement international des marques - Protocole
 
 Art. 16
 
-Les dispositions du sous-alinéa a) s’appliquent aussi à l’égard de toute marque qui fait l’objet d’un enregistrement international ayant effet, dans des
-parties contractantes autres que l’Etat ou l’organisation intergouvernementale qui dénonce le présent Protocole, à la date à laquelle la dénonciation devient effective, et dont le titulaire, en raison de la dénonciation, n’est plus
-habilité à déposer des demandes internationales selon l’article 2.1).
+0.232.112.4
+
 Signature; langues; fonctions de dépositaire
 
 1) a)
@@ -865,17 +927,19 @@ l’entrée en vigueur du présent Protocole et de toute modification de celui-c
 notification de dénonciation et toute déclaration prévue dans le présent Protocole.
 (Suivent les signatures)
 
-16
+17
 
 0.232.112.4
 
-Enregistrement international des marques - Protocole
+Propriété industrielle
 
-Champ d’application du protocole le 14 juillet 2004
+Champ d’application le 15 avril 200712
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Albanie
 Allemagne
@@ -883,9 +947,12 @@ Antigua-et-Barbuda
 Arménie*
 Australie*
 Autriche
+Azerbaïdjan
+Bahreïn
 Bélarus*
 Belgique*
 Bhoutan
+Botswana
 Bulgarie*
 Chine*
 Chypre
@@ -914,213 +981,182 @@ Lesotho
 Lettonie
 Liechtenstein
 Lituanie*
-Luxembourg*
-Macédoine
-Maroc
-Moldova*
-Monaco
-Mongolie
 
 30 avril
-20 décembre
-17 décembre
+2003 A
+20 décembre 1995
+17 décembre 1999 A
 19 juillet
+2000 A
 11 avril
+2001 A
 13 janvier
-18 octobre
-22 décembre
-4 mai
-2 juillet
-1er septembre
-4 août
-1er juillet
-3 juillet
-10 janvier
-23 octobre
-26 septembre
-10 novembre
-17 avril
-18 août
-2 août
-29 décembre
-7 août
-20 mai
-10 mai
-3 juillet
-25 septembre
-19 juillet
+1999
 15 janvier
-17 janvier
-14 décembre
-26 mars
-17 mars
-12 novembre
-5 octobre
-17 décembre
-15 août
-1er janvier
-30 mai
-8 juillet
-1er septembre
-27 juin
-16 mars
-
-Entrée en vigueur
-
-2003 A
-1995
-1999 A
+2007 A
+15 septembre 2005 A
+18 octobre
+2001 A
+22 décembre 1997
+4 mai
 2000 A
+5 septembre 2006 A
+2 juillet
 2001 A
-1999
-2001 A
-1997
-2000 A
-2001 A
-1995 A
+1er septembre 1995 A
+4 août
 2003 A
+1er juillet
 2004 A
+3 juillet
 1996
+10 janvier
 2003 A
+23 octobre
 2003 A
-1995 A
-1995
+26 septembre 1995 A
+10 novembre 1995
+17 avril
 1991
+18 août
 1998 A
+2 août
 2003 A
-1995
+29 décembre 1995
+7 août
 1997
+20 mai
 1998 A
+10 mai
 2000 A
+3 juillet
 1997
-2003 A
+25 septembre 2003 A
+19 juillet
 2001
+15 janvier
 1997 A
+17 janvier
 2000
-1999 A
+14 décembre 1999 A
+26 mars
 1998 A
+17 mars
 2004 A
-1998 A
+12 novembre 1998 A
+5 octobre
 1999 A
-1997
+17 décembre 1997
+15 août
 1997 A
-1998
-2002 A
-1999
-1997 A
-1996
-2001
 
 30 juillet
+2003
 20 mars
+1996
 17 mars
+2000
 19 octobre
+2000
 11 juillet
+2001
 13 avril
-18 janvier
-1er avril
-4 août
-2 octobre
-1er décembre
-4 novembre
-1er octobre
-3 octobre
-10 avril
-23 janvier
-26 décembre
-13 février
-1er décembre
-18 novembre
-2 novembre
-1er avril
-7 novembre
-20 août
-10 août
-3 octobre
-25 décembre
-19 octobre
+1999
 15 avril
-17 avril
-14 mars
-26 juin
-17 juin
-12 février
-5 janvier
-17 mars
-15 novembre
+2007
+15 décembre 2005
+18 janvier
+2002
 1er avril
-30 août
-8 octobre
-1er décembre
-27 septembre
-16 juin
+1998
+4 août
+2000
+5 décembre 2006
+2 octobre
+2001
+1er décembre 1995
+4 novembre 2003
+1er octobre 2004
+3 octobre
+1996
+10 avril
+2003
+23 janvier
+2004
+26 décembre 1995
+13 février
+1996
+1er décembre 1995
+18 novembre 1998
+2 novembre 2003
+1er avril
+1996
+7 novembre 1997
+20 août
+1998
+10 août
+2000
+3 octobre
+1997
+25 décembre 2003
+19 octobre
+2001
+15 avril
+1997
+17 avril
+2000
+14 mars
+2000
+26 juin
+1998
+17 juin
+2004
+12 février
+1999
+5 janvier
+2000
+17 mars
+1998
+15 novembre 1997
 
-2003
-1996
-2000
-2000
-2001
-1999
-2002
-1998
-2000
-2001
-1995
-2003
-2004
-1996
-2003
-2004
-1995
-1996
-1995
-1998
-2003
-1996
-1997
-1998
-2000
-1997
-2003
-2001
-1997
-2000
-2000
-1998
-2004
-1999
-2000
-1998
-1997
-1998
-2002
-1999
-1997
-1996
-2001
-17
+12
+
+18
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+Enregistrement international des marques - Protocole
 
 0.232.112.4
-
-Propriété industrielle
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Luxembourg*
+Macédoine
+Maroc
+Moldova*
+Monaco
+Mongolie
+Monténégro
 Mozambique
 Namibie*
 Norvège*
+Ouzbékistan*
 Pays-Bas*
 Pologne*
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni*
-Ile de Man
+Ile de Man*
 Russie
-Serbie-et-Monténégro
+Serbie
 Sierra Leone
 Singapour*
 Slovaquie*
@@ -1132,134 +1168,142 @@ Syrie
 Turkménistan*
 Turquie*
 Ukraine*
+Vietnam*
+Zambie
 
+1er janvier
+1998
+30 mai
+2002 A
+8 juillet
+1999
+1er septembre 1997 A
+27 juin
+1996
+16 mars
+2001
+17 janvier
+1997
 7 juillet
+1998 A
 31 mars
-29 décembre
-28 novembre
-4 décembre
-20 décembre
+2004 A
+29 décembre 1995 A
+27 septembre 2006 A
+28 novembre 1997
+4 décembre 1996 A
+20 décembre 1996
 25 juin
+1996 A
 28 avril
+1998
 6 avril
+1995
 6 avril
+1995
 10 mars
-17 novembre
-28 septembre
+1997
+17 novembre 1997
+28 septembre 1999 A
 31 juillet
+2000 A
 13 juin
-12 décembre
-30 décembre
+1997 A
+12 décembre 1997 A
+30 décembre 1994
 1er février
-14 septembre
+1997
+14 septembre 1998 A
 5 mai
+2004 A
 28 juin
-1er octobre
-29 septembre
+1999 A
+1er octobre 1998 A
+29 septembre 2000 A
+11 avril
+2006 A
+15 août
+2001 A
+
+1er avril
+1998
+30 août
+2002
+8 octobre
+1999
+1er décembre 1997
+27 septembre 1996
+16 juin
+2001
+3 juin
+2006
+7 octobre
+1998
+30 juin
+2004
+29 mars
+1996
+27 décembre 2006
+1er avril
+1998
+4 mars
+1997
+20 mars
+1997
+25 septembre 1996
+28 juillet
+1998
+1er décembre 1995
+1er décembre 1995
+10 juin
+1997
+17 février
+1998
+28 décembre 1999
+31 octobre
+2000
+13 septembre 1997
+12 mars
+1998
+1er décembre 1995
+1er mai
+1997
+14 décembre 1998
+5 août
+2004
+28 septembre 1999
+1er janvier
+1999
+29 décembre 2000
+11 juillet
+2006
+15 novembre 2001
 
 *
 
-18
-
-Entrée en vigueur
-
-1998 A
-2004 A
-1995 A
-1997
-1996 A
-1996
-1996 A
-1998
-1995
-1995
-1997
-1997
-1999 A
-2000 A
-1997 A
-1997 A
-1994
-1997
-1998 A
-2004 A
-1999 A
-1998 A
-2000 A
-
-7 octobre
-30 juin
-29 mars
-1er avril
-4 mars
-20 mars
-25 septembre
-28 juillet
-1er décembre
-1er décembre
-10 juin
-17 février
-28 décembre
-31 octobre
-13 septembre
-12 mars
-1er décembre
-1er mai
-14 décembre
-5 août
-28 septembre
-1er janvier
-29 décembre
-
-1998
-2004
-1996
-1998
-1997
-1997
-1996
-1998
-1995
-1995
-1997
-1998
-1999
-2000
-1997
-1998
-1995
-1997
-1998
-2004
-1999
-1999
-2000
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de
-l’Organisation mondiale de la propriété intellectuelle: www.ompi.org/treaties/index-fr.html
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles des la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de l’Organisation mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-Enregistrement international des marques - Protocole
-
-0.232.112.4
-
-Réserves et déclarations
-Suisse
-Conformément à l'article 5.2)d) du protocole de Madrid (1989), la Suisse a déclaré
-que selon l'article 5.2)b) dudit protocole, le délai d'un an prévu à l'article 5.2)a) du
-protocole pour l'exercice du droit de notifier un refus de protection est remplacé par
-18 mois.
-Conformément à l'article 8.7)a) du protocole de Madrid (1989), la Suisse a également déclaré que, à l'égard de chaque enregistrement international dans lequel elle
-est mentionnée selon l'article 3ter dudit protocole, ainsi qu'à l'égard du renouvellement d'un tel enregistrement international, elle veut recevoir, au lieu d'une part du
-revenu provenant des émoluments supplémentaires et des compléments d'émoluments, une taxe individuelle.
 
 19
 
 0.232.112.4
 
-20
-
 Propriété industrielle
+
+Réserves et déclarations
+Suisse
+Conformément à l’art. 5.2)d) du protocole de Madrid (1989), la Suisse a déclaré que
+selon l’art. 5.2)b) dudit protocole, le délai d’un an prévu à l’art. 5.2)a) du protocole
+pour l’exercice du droit de notifier un refus de protection est remplacé par 18 mois.
+Conformément à l’art. 8.7)a) du protocole de Madrid (1989), la Suisse a également
+déclaré que, à l’égard de chaque enregistrement international dans lequel elle est
+mentionnée selon l’art. 3ter dudit protocole, ainsi qu’à l’égard du renouvellement
+d’un tel enregistrement international, elle veut recevoir, au lieu d’une part du revenu
+provenant des émoluments supplémentaires et des compléments d’émoluments, une
+taxe individuelle.
+
+20
