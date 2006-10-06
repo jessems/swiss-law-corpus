@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)"
 short: "EpG"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20050801-de-pdf-a.pdf"
+version: "2006-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20061007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20061007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101
 
 (Epidemiengesetz)
-vom 18. Dezember 1970 (Stand am 7. Juni 2005)
+vom 18. Dezember 1970 (Stand am 17. Oktober 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 118 Absatz 2, 119, 120 und 123 der
@@ -39,7 +39,7 @@ privaten gemeinnützigen Organisationen übertragen.
 
 13. Juni 19284 betreffend Massnahmen gegen die Tuberkulose wird
 ergänzend angewendet.
-3 Bund und Kantone treffen im weiteren die nötigen Massnahmen, um
+3 Bund und Kantone treffen im Weiteren die nötigen Massnahmen, um
 
 den Menschen vor Erregern zu schützen.5
 4 Soweit
@@ -171,38 +171,34 @@ zusammen mit den Kantonen die Anerkennungsberechtigung.16
 3 Es kann einzelne Laboratorien als nationale Zentren für besondere
 
 Aufgaben bezeichnen.
-Art. 6
-Vorräte an immunbiologischen
-Produkten
+Art. 617
+Versorgung
+mit Heilmitteln
 
-Der Bundesrat trifft Vorkehren, damit für die zivile Bevölkerung
-genügend Vorräte der wichtigsten immunbiologischen Erzeugnisse
-vorhanden sind.
+Der Bundesrat sorgt für die hinreichende Versorgung der Bevölkerung
+mit den wichtigsten zur Bekämpfung übertragbarer Krankheiten
+geeigneten Heilmitteln, soweit er sie nicht durch Massnahmen nach
+dem Landesversorgungsgesetz vom 8. Oktober 198218 sicherstellen
+kann.
+Art. 7
 
 Internationaler
 Verkehr
 
 1 Der Bundesrat trifft Massnahmen, um zu verhüten, dass übertragbare
 
-Art. 7
 Krankheiten aus dem Ausland eingeschleppt werden.
 2 Er kann die Kantone beauftragen, einzelne Massnahmen durchzufüh-
 
 ren.
-Art. 8
-Leichentransporte
-a. im Inland
 
 14
 
 15
 
 16
-
-1 Der Bundesrat erlässt die nötigen Vorschriften über den Transport
-
-und die Beisetzung von Leichen von Personen, die im Zeitpunkt ihres
-Todes als ansteckungsgefährlich zu betrachten sind.
+17
+18
 
 Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
 Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6 des
@@ -212,17 +208,28 @@ Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6
 Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
 Fassung gemäss Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (SR 812.21).
+Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
+Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+SR 531
 
 3
 
 818.101
 
-b. international
-
 Krankheitsbekämpfung
+
+Art. 8
+Leichentransporte
+a. im Inland
+
+1 Der Bundesrat erlässt die nötigen Vorschriften über den Transport
+
+b. international
 
 2 Er
 
+und die Beisetzung von Leichen von Personen, die im Zeitpunkt ihres
+Todes als ansteckungsgefährlich zu betrachten sind.
 regelt den Leichentransport vom Ausland in oder durch die
 Schweiz und von der Schweiz nach dem Ausland. Der Bundesrat wird
 ermächtigt, darüber Staatsverträge endgültig abzuschliessen.
@@ -270,21 +277,22 @@ Mikrobiologische und serologische Untersuchungen
 logische Untersuchungen durchführen lassen können.
 2 Sie
 
-können bestimmen, dass diese Untersuchungen unentgeltlich
-
 sind.
-Art. 14
-Absonderungsund Pflegeeinrichtungen
 
 4
 
-Die Kantone sorgen für geeignete Absonderungs- und Pflegeeinrichtungen.
+können bestimmen, dass diese Untersuchungen unentgeltlich
 
 818.101
 
 Epidemiengesetz
 
+Art. 14
+Absonderungsund Pflegeeinrichtungen
+
+Die Kantone sorgen für geeignete Absonderungs- und Pflegeeinrichtungen.
 Art. 15
+
 Ärztliche Überwachung
 
 1 Personen, die eine übertragbare Krankheit weiterverbreiten können,
@@ -336,6 +344,13 @@ scheidung verdächtige Person als nicht ansteckend, so kann der Kanton die Koste
 und für die keine Versicherung leistungspflichtig ist, haben für die
 Kosten selbst aufzukommen, soweit nicht die Kantone etwas anderes
 bestimmen.
+
+5
+
+818.101
+
+Krankheitsbekämpfung
+
 Art. 19
 Bestimmte
 Tätigkeiten
@@ -346,12 +361,6 @@ oder Berufe
 Berufe ausüben, in regelmässigen Abständen den Nachweis verlangen,
 dass sie keine Krankheitserreger ausscheiden. Sie können, wenn
 besondere Umstände es rechtfertigen, jederzeit eine ärztliche Untersuchung dieser Personen anordnen.
-5
-
-818.101
-
-Krankheitsbekämpfung
-
 2 Die Kantone können den in Artikel 15 Absatz 2 genannten Personen
 
 verbieten, bestimmte Tätigkeiten oder Berufe auszuüben. Von einem
@@ -406,7 +415,15 @@ Impfungen
 
 Art. 23
 gegen übertragbare Krankheiten, die für die Bevölkerung eine erhebliche Gefahr bedeuten, zu sorgen. Der Bundesrat bezeichnet diese
-Krankheiten. Es steht den Kantonen frei, der Bevölkerung im Einvernehmen mit dem Bundesamt für Gesundheitswesen die kostenlose
+Krankheiten. Es steht den Kantonen frei, der Bevölkerung im Ein-
+
+6
+
+818.101
+
+Epidemiengesetz
+
+vernehmen mit dem Bundesamt für Gesundheitswesen die kostenlose
 Impfung gegen weitere Krankheiten anzubieten.
 2 Die Kantone bestimmen, ob diese Impfungen freiwillig oder obliga-
 
@@ -415,12 +432,6 @@ torisch sind.
 
 Impfungen Entschädigungen für den Schaden aus Impffolgen, soweit
 er nicht anderweitig gedeckt wird. Die Ersatzpflicht entfällt ganz oder
-6
-
-818.101
-
-Epidemiengesetz
-
 teilweise, wenn der Geimpfte den Schaden durch grobes Selbstverschulden herbeigeführt oder vergrössert hat.
 Art. 24
 Desinfektion,
@@ -441,12 +452,15 @@ Die Kantone berichten dem Bundesrat alljährlich über den Vollzug
 des Gesetzes und die dabei gemachten Beobachtungen.
 
 IV. Massnahmen der Ärzte, Spitäler und Laboratorien
-Art. 2717
+Art. 2719
 Meldepflicht
 
 1 Zur Bekämpfung übertragbarer Krankheiten des Menschen legt der
 
 Bundesrat folgende Meldepflichten fest:
+
+19
+
 a.
 
 Ärzte, Spitäler sowie andere öffentliche oder private Institutionen des Gesundheitswesens melden der zuständigen kantonalen Behörde übertragbare Krankheiten mit den Angaben, die
@@ -459,16 +473,6 @@ dem Bundesamt für Gesundheit alle infektiologischen Befunde
 mit den Angaben, die notwendig sind, um die infizierten oder
 erkrankten Personen zu identifizieren.
 
-2 Das Bundesamt für Gesundheit ist im Rahmen von Absatz 1 befugt,
-
-Personendaten den mit der Behandlung übertragbarer Krankheiten
-beauftragten Ärzten, den Kantonsärzten und anderen mit Gesundheitsaufgaben beauftragten Behörden sowie in- und ausländischen Institutionen des Gesundheitswesens bekannt zu geben.
-3 Es trifft die technischen und organisatorischen Massnahmen, welche
-
-für den Schutz und die Sicherheit der Daten bei der Bearbeitung, insbesondere der Übermittlung nötig sind.
-
-17
-
 Fassung gemäss Ziff. III 2 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
@@ -479,6 +483,13 @@ Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kra
 
 Krankheitsbekämpfung
 
+2 Das Bundesamt für Gesundheit ist im Rahmen von Absatz 1 befugt,
+
+Personendaten den mit der Behandlung übertragbarer Krankheiten
+beauftragten Ärzten, den Kantonsärzten und anderen mit Gesundheitsaufgaben beauftragten Behörden sowie in- und ausländischen Institutionen des Gesundheitswesens bekannt zu geben.
+3 Es trifft die technischen und organisatorischen Massnahmen, welche
+
+für den Schutz und die Sicherheit der Daten bei der Bearbeitung, insbesondere der Übermittlung nötig sind.
 Art. 28
 Behandlung,
 weitere Massnahmen
@@ -496,13 +507,13 @@ Erachtet er behördliche Massnahmen als notwendig, so meldet er dies
 dem zuständigen Amtsarzt.
 
 V. Sorgfaltspflicht, Bewilligungspflicht, amtliche Kontrolle
-Art. 2918
+Art. 2920
 Sorgfaltspflicht
 
 Wer mit Erregern oder ihren Stoffwechselprodukten umgeht, muss
 alle Massnahmen treffen, damit keine Schäden an Menschen oder
 Tieren entstehen.
-Art. 29a19
+Art. 29a21
 
 1 Wer Erreger im Versuch freisetzen oder in Verkehr bringen will,
 Absichtliche
@@ -518,16 +529,24 @@ Bundesrat kann für bestimmte Erreger Ausnahmen von der
 Bewilligungspflicht vorsehen, wenn nach dem Stand der Wissenschaft
 oder der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen
 ist.
-Art. 29b20
 
-Information der
-Abnehmer
-
-18
-19
 20
+21
 
 8
+
+Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155 1174; BBl 1993 II 1445).
+Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155 1174; BBl 1993 II 1445).
+
+818.101
+
+Epidemiengesetz
+
+Art. 29b22
+Information der
+Abnehmer
 
 1 Wer Erreger in Verkehr bringt, muss den Abnehmer:
 
@@ -540,20 +559,9 @@ b.
 so anweisen, dass dieser beim vorschriftsgemässen Umgang
 mit den Erregern den Menschen nicht gefährden kann.
 
-Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
-Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
-Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+2 ...23
 
-818.101
-
-Epidemiengesetz
-
-2 ...21
-
-Art. 29c22
+Art. 29c24
 Einschliessungsmassnahmen
 
 1 Wer mit Erregern umgeht, die er weder im Versuch freisetzen, noch
@@ -567,7 +575,7 @@ de- oder Bewilligungspflicht ein.
 bestimmte Erreger kann der Bundesrat Ausnahmen von der
 Melde- oder Bewilligungspflicht vorsehen, wenn nach dem Stand der
 Wissenschaft oder der Erfahrung eine Gefährdung der Gesundheit ausgeschlossen ist.
-Art. 29d23
+Art. 29d25
 
 Weitere Vorschriften des
 Bundesrates
@@ -578,6 +586,11 @@ Bundesrat kann weitere Vorschriften über den Umgang mit
 Erregern erlassen.
 
 2 Er kann insbesondere:
+
+22
+23
+24
+25
 
 a.
 
@@ -597,32 +610,14 @@ d.
 
 vorschreiben, dass Erreger gekennzeichnet werden müssen.
 
-Art. 29e24
-Fachkommission
-für biologische
-Sicherheit
-
-21
-22
-23
-24
-
-25
-
-Die Eidgenössische Fachkommission für biologische Sicherheit nach dem
-Gentechnikgesetz vom 21. März 200325 berät den Bundesrat beim Erlass
-von Vorschriften und die Behörden beim Vollzug des Epidemiengesetzes.
-
+Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155 1174; BBl 1993 II 1445).
 Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003, mit
 Wirkung seit 1. Jan. 2004 (SR 814.91).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
 (AS 1997 1155 1174; BBl 1993 II 1445).
-Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155 1174;
-BBl 1993 II 1445). Fassung gemäss Anhang Ziff. 7 des Gentechnikgesetzes vom
-21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91).
-SR 814.91
 
 9
 
@@ -630,18 +625,149 @@ SR 814.91
 
 Krankheitsbekämpfung
 
-Art. 3026
-Art. 30a27
-Art. 3128
+Art. 29e26
+Fachkommission
+für biologische
+Sicherheit
+
+Die Eidgenössische Fachkommission für biologische Sicherheit nach dem
+Gentechnikgesetz vom 21. März 200327 berät den Bundesrat beim Erlass
+von Vorschriften und die Behörden beim Vollzug des Epidemiengesetzes.
+Art. 3028
+Art. 30a29
+Art. 3130
 
 VI. Finanzielle Leistungen des Bundes
 Art. 32
 Bundesbeiträge
 
-1 ...29
+1 ...31
 2 Der Bund gewährt Beiträge an die als nationale Zentren bezeichne-
 
 ten Laboratorien (Art. 5 Abs. 3) für die Ausgaben, die ihnen im Rahmen ihrer Sonderaufgaben erwachsen.
+Art. 32a32
+Kosten
+der Versorgung
+mit Heilmitteln
+
+1 Der
+
+Bund trägt die Kosten für die hinreichende Versorgung der
+Bevölkerung mit Heilmitteln nach Artikel 6.
+
+2 Die Übernahme der Kosten der Heilmittel richtet sich im Falle der
+
+Abgabe nach den Voraussetzungen:
+a.
+
+26
+
+27
+28
+29
+
+30
+31
+32
+33
+
+10
+
+des Bundesgesetzes vom 18. März 199433 über die Krankenversicherung;
+
+Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155 1174;
+BBl 1993 II 1445). Fassung gemäss Anhang Ziff. 7 des Gentechnikgesetzes vom
+21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91).
+SR 814.91
+Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
+(SR 812.21).
+Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
+Blutprodukten und Transplantaten (SR 818.111). Aufgehoben durch Anhang Ziff. II 6 des
+Heilmittelgesetzes vom 15. Dez. 2000 (SR 812.21).
+Aufgehoben durch Anhang Ziff. II 3 des Chemikaliengesetzes vom 15. Dez. 2000,
+in Kraft seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
+Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 über die Aufhebung von
+Bagatellsubventionen im Gesundheitswesen (AS 1985 1992; BBl 1981 III 737).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
+Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+SR 832.10
+
+818.101
+
+Epidemiengesetz
+
+b.
+
+des Bundesgesetzes vom 20. März 198134 über die Unfallversicherung;
+
+c.
+
+des Bundesgesetzes vom 19. Juni 199235 über die Militärversicherung.
+
+3 Sind die Voraussetzungen nach Absatz 2 nicht erfüllt, übernimmt der
+
+Bund die Kosten der Heilmittel.
+Art. 32b36
+Förderung
+der Herstellung
+von Heilmitteln
+
+1 Der Bund kann die Herstellung von Heilmitteln nach Artikel 6 in der
+
+Schweiz mit Finanzhilfen fördern, wenn die hinreichende Versorgung
+der Bevölkerung im Fall von ausserordentlichen Umständen nicht
+anders gewährleistet werden kann.
+2 Er kann die Finanzhilfen im Rahmen der bewilligten Kredite in Form
+
+von Grundbeiträgen, Investitionsbeiträgen und projektgebundenen
+Beiträgen leisten.
+3 Er kann die Beiträge ausrichten, wenn der Hersteller:
+
+a.
+
+nachweislich über das Wissen und die Fähigkeit zur Entwicklung oder Produktion solcher Heilmittel verfügt;
+
+b.
+
+sich zur Produktion solcher Heilmittel in der Schweiz verpflichtet; und
+
+c.
+
+dem Bund die vorrangige Belieferung mit solchen Heilmitteln
+im Fall von ausserordentlichen Umständen zusichert.
+
+Art. 32c37
+Schadensdeckung
+
+1 Der Bund kann sich verpflichten, dem Hersteller eines Heilmittels
+
+nach Artikel 6 den Schaden zu decken, für den dieser als Folge einer
+vom Bund empfohlenen oder angeordneten Verwendung einstehen
+muss, wenn die hinreichende Versorgung der Bevölkerung im Fall von
+ausserordentlichen Umständen nicht anders gewährleistet werden
+kann.
+2 Der Umfang und die Modalitäten der Schadensdeckung werden in
+
+einer Vereinbarung zwischen dem Bund und dem Hersteller festgelegt.
+
+34
+35
+36
+37
+
+SR 832.20
+SR 833.1
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
+Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
+Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+
+11
+
+818.101
+
+Krankheitsbekämpfung
+
 Art. 33
 Kosten
 zu Lasten
@@ -665,40 +791,19 @@ nössische Departement des Innern, gegen kantonale Erlasse und gegen
 Verfügungen der letzten kantonalen Instanz finden die allgemeinen
 Bestimmungen über die Bundesverwaltungsrechtspflege Anwendung.
 
-26
-27
-
-28
-29
-
-10
-
-Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
-(SR 812.21).
-Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Aufgehoben durch Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000 (SR 812.21).
-Aufgehoben durch Anhang Ziff. II 3 des Chemikaliengesetzes vom 15. Dez. 2000,
-in Kraft seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
-Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 über die Aufhebung von
-Bagatellsubventionen im Gesundheitswesen (AS 1985 1992; BBl 1981 III 737).
-
-818.101
-
-Epidemiengesetz
-
 VIII. Strafbestimmungen
 Art. 35
 Widerhandlungen
 
-30
-31
-32
-33
+38
+
+12
+
+SR 311.0
 
 1 Sofern keine schwerere strafbare Handlung nach dem Schweizeri-
 
-schen Strafgesetzbuch30 vorliegt, wird mit Gefängnis oder Busse
+schen Strafgesetzbuch38 vorliegt, wird mit Gefängnis oder Busse
 bestraft, wer vorsätzlich oder fahrlässig:
 a.
 
@@ -736,39 +841,29 @@ h.
 
 Erreger in Verkehr bringt, ohne den Abnehmer so zu informieren und anzuweisen, dass dieser beim Umgang mit den Erregern den Menschen nicht gefährdet (Art. 29b Abs. 1);
 
+818.101
+
+Epidemiengesetz
+
 i.
 
-...31
+...39
 
 k.
 
-...32
+...40
 
 l.
 
 Mittel und Apparate ohne Bewilligung als Desinfektions- oder
 Entwesungsmittel zur Bekämpfung übertragbarer Krankheiten
-bezeichnet oder anpreist (Art. 31).33
-
-SR 311.0
-Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
-mit Wirkung seit 1. Jan. 2004 (SR 814.91).
-Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
-(SR 812.21).
-Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
-
-11
-
-818.101
-
-Krankheitsbekämpfung
+bezeichnet oder anpreist (Art. 31).41
 
 2 Mit Haft oder Busse wird bestraft, wer vorsätzlich oder fahrlässig
 
 den Bestimmungen der Artikel 5 Absätze 1bis und 1ter, 7 Absatz 1, 10,
 11, 21 Absätze 1 und 2, 23 Absatz 2, 24, 27, 28, 29 und 29d oder den
-auf diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.34
+auf diese Bestimmungen abgestützten und mit entsprechender Strafdrohung versehenen Massnahmen oder Ausführungserlassen zuwiderhandelt.42
 3 Die Strafverfolgung ist Sache der Kantone.
 
 Art. 36
@@ -785,36 +880,43 @@ Art. 37
 Änderung
 des Tuberkulosegesetzes
 
-Das Bundesgesetz vom 13. Juni 192835 betreffend Massnahmen gegen
+Das Bundesgesetz vom 13. Juni 192843 betreffend Massnahmen gegen
 die Tuberkulose wird wie folgt geändert:
 Art. 2–5
 Aufgehoben
 Art. 8
 Aufgehoben
-Art. 13
-Aufgehoben
-Art. 14 Abs. 1 Bst. a36
-Aufgehoben
-Art. 16
-...
 
-34
+39
+40
+41
+42
 
-35
-36
+43
 
-12
-
+Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
+mit Wirkung seit 1. Jan. 2004 (SR 814.91).
+Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
+(SR 812.21).
+Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
+(AS 1997 1155 1174; BBl 1993 II 1445).
 Aufgehoben durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
 Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6 des
 Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
 SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-Art. 14 hat heute eine neue Fassung.
 
-Epidemiengesetz
+13
 
 818.101
 
+Krankheitsbekämpfung
+
+Art. 13
+Aufgehoben
+Art. 14 Abs. 1 Bst. a
+Aufgehoben
+Art. 16
+...
 Art. 17
 ...
 Art. 20
@@ -827,8 +929,8 @@ Ausführungsbestimmungen
 nach Anhören der Kantone und der zuständigen Fachkreise.
 2 Die Kantone erlassen die Ausführungsbestimmungen für ihr Gebiet;
 
-...37.
-Art. 38a38
+...44.
+Art. 38a45
 Art. 39
 Inkrafttreten,
 Aufhebung bisherigen Rechts
@@ -840,15 +942,17 @@ Gesetzes.
 
 2 Auf diesen Zeitpunkt werden die mit dem Gesetz in Widerspruch
 
-stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188639 betreffend Massnahmen
+stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188646 betreffend Massnahmen
 gegen gemeingefährliche Epidemien, aufgehoben.
-Datum des Inkrafttretens: 1. Juli 197440
+Datum des Inkrafttretens: 1. Juli 197447
 
-37
-38
+44
+45
 
-39
-40
+46
+47
+
+14
 
 Zweiter Halbsatz aufgehoben durch Ziff. II 405 des BG vom 15. Dez. 1989 über die
 Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
@@ -856,12 +960,4 @@ Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
 Blutprodukten und Transplantaten (SR 818.111). Aufgehoben durch Anhang Ziff. II 6 des
 Heilmittelgesetzes vom 15. Dez. 2000 (SR 812.21).
 [BS 4 345; AS 1959 931 Art. 11 Bst. a]
-Abs. 2 des BRB vom 17. Juni 1974 (AS 1974 1080)
-
-13
-
-818.101
-
-14
-
-Krankheitsbekämpfung
+Abs. 2 des BRB vom 17. Juni 1974 (AS 1974 1080).

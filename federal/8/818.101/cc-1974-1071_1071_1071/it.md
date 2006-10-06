@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie)"
 short: "LEp"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20050801-it-pdf-a.pdf"
+version: "2006-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20061007/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20061007-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’uomo
 818.101
 
 (Legge sulle epidemie)
-del 18 dicembre 1970 (Stato 7 giugno 2005)
+del 18 dicembre 1970 (Stato 17 ottobre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 118 capoverso 2, 119, 120 e 123
@@ -159,27 +159,21 @@ permane giustificato.16
 3 Esso può designare singoli laboratori come centri nazionali per com-
 
 piti particolari.
-Art. 6
-Scorte di
-prodotti immunobiologici
-
-Il Consiglio federale adotta provvedimenti allo scopo di assicurare, per
-la popolazione civile, una sufficiente disponibilità dei prodotti immunobiologici più importanti.
-
-Traffico
-internazionale
-
-1 Il Consiglio federale prende i necessari provvedimenti per prevenire
-
-Art. 7
+Art. 617
+Approvvigionamento con agenti
+terapeutici
 
 14
 
 15
 
 16
+17
+18
 
-l’introduzione dall’estero di malattie trasmissibili.
+Il Consiglio federale provvede all’approvvigionamento sufficiente della
+popolazione con gli agenti terapeutici più importanti per lottare contro
+le malattie trasmissibili, sempre che non lo possa garantire con i provvedimenti previsti nella legge dell’8 ottobre 198218 sull’approvvigionamento del Paese.
 
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
@@ -191,6 +185,9 @@ derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 d
 terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RS 812.21).
+Nuovo testo giusta il n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione
+con agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
+RS 531
 
 3
 
@@ -198,6 +195,13 @@ in vigore dal 1° gen. 2002 (RS 812.21).
 
 Lotta contro le malattie
 
+Art. 7
+Traffico
+internazionale
+
+1 Il Consiglio federale prende i necessari provvedimenti per prevenire
+
+l’introduzione dall’estero di malattie trasmissibili.
 2 Esso può incaricare i Cantoni dell’esecuzione di singoli provvedi-
 
 menti.
@@ -247,11 +251,18 @@ specializzato
 
 1 Ogni Cantone deve affidare la direzione dei provvedimenti contro le
 
-malattie trasmissibili a un medico idoneo (medico cantonale). A quest’ultimo devono essere dati la formazione speciale e il perfezionamento
-necessari alla sua attività.
+malattie trasmissibili a un medico idoneo (medico cantonale).
+A quest’ultimo devono essere dati la formazione speciale e il perfezionamento necessari alla sua attività.
 2 I Cantoni possono convenire di assumere in comune personale spe-
 
 cializzato.
+
+4
+
+818.101
+
+Epidemie – LF
+
 Art. 13
 Analisi microbiologiche
 e sierologiche
@@ -260,12 +271,6 @@ e sierologiche
 
 eseguire le analisi microbiologiche e sierologiche.
 2 Essi possono stabilire la gratuità di dette analisi.
-
-4
-
-818.101
-
-Epidemie – LF
 
 Art. 14
 Istallazioni
@@ -323,9 +328,6 @@ Art. 18
 sospetto o un escretore sospetto non sia contagioso, il Cantone può
 assumersi le spese cagionate dai provvedimenti ordinati secondo gli
 articoli 15, 16 e 17.
-2 Le altre persone, sottoposte a detti provvedimenti e non assicurate,
-
-devono assumersi le spese, sempreché i Cantoni non decidano diversamente.
 
 5
 
@@ -333,6 +335,9 @@ devono assumersi le spese, sempreché i Cantoni non decidano diversamente.
 
 Lotta contro le malattie
 
+2 Le altre persone, sottoposte a detti provvedimenti e non assicurate,
+
+devono assumersi le spese, sempreché i Cantoni non decidano diversamente.
 Art. 19
 Determinate
 attività
@@ -397,18 +402,18 @@ Art. 23
 le malattie trasmissibili che presentano un pericolo considerevole per la
 popolazione. Il Consiglio federale designa tali malattie. I Cantoni sono
 liberi di offrire alla popolazione, d’intesa con l’Ufficio federale, la vaccinazione gratuita contro altre malattie.
-2 I Cantoni stabiliscono se le vaccinazioni debbano essere facoltative od
-
-obbligatorie.
-3 Nel caso di lesioni postvaccinali, insorte in seguito a vaccinazioni
-
-ordinate o raccomandate dall’autorità, i Cantoni accordano un’inden6
+6
 
 818.101
 
 Epidemie – LF
 
-nità, sempreché il rischio non sia altrimenti coperto. L’obbligo di risarcimento cessa interamente o parzialmente, se la persona vaccinata ha
+2 I Cantoni stabiliscono se le vaccinazioni debbano essere facoltative od
+
+obbligatorie.
+3 Nel caso di lesioni postvaccinali, insorte in seguito a vaccinazioni
+
+ordinate o raccomandate dall’autorità, i Cantoni accordano un’indennità, sempreché il rischio non sia altrimenti coperto. L’obbligo di risarcimento cessa interamente o parzialmente, se la persona vaccinata ha
 provocato o aumentato il danno mediante colpa grave.
 Art. 24
 Disinfezione,
@@ -430,7 +435,7 @@ I Cantoni presentano ogni anno al Consiglio federale un rapporto su
 l’esecuzione della legge e le osservazioni fatte.
 
 IV. Provvedimenti dei medici, degli ospedali e dei laboratori
-Art. 2717
+Art. 2719
 Obbligo
 di dichiarare
 
@@ -455,10 +460,7 @@ persone contagiate o malate.
 
 capoverso 1, a comunicare dati personali ai medici incaricati di curare
 malattie trasmissibili, ai medici cantonali e ad altre autorità incaricate di
-svolgere compiti sanitari, nonché a istituzioni svizzere ed estere del
-settore sanitario.
-
-17
+19
 
 Nuovo testo giusta il n. III 2 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
@@ -470,6 +472,8 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 
 Lotta contro le malattie
 
+svolgere compiti sanitari, nonché a istituzioni svizzere ed estere del
+settore sanitario.
 3 Prende i provvedimenti tecnici e organizzativi necessari per garantire
 
 la protezione e la sicurezza dei dati nel trattamento e in particolare nella
@@ -489,14 +493,14 @@ il medico ufficiale competente.
 
 V. Precauzioni obbligatorie, autorizzazione
 e controllo ufficiale
-Art. 2918
+Art. 2920
 Precauzioni
 obbligatorie
 
 Chi utilizza agenti patogeni o loro prodotti metabolici deve prendere i
 provvedimenti atti ad escludere qualsiasi tipo di danno all’uomo o agli
 animali.
-Art. 29a19
+Art. 29a21
 
 Liberazione o
 messa in
@@ -515,8 +519,8 @@ liberazione a titolo sperimentale.
 deroghe all’obbligo dell’autorizzazione se, in base alle conoscenze
 scientifiche o all’esperienza, sia esclusa una minaccia per la salute.
 
-18
-19
+20
+21
 
 8
 
@@ -529,7 +533,7 @@ Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug.
 
 Epidemie – LF
 
-Art. 29b20
+Art. 29b22
 Informazione
 dell’acquirente
 
@@ -545,33 +549,35 @@ comunicare all’acquirente le indicazioni idonee a garantire che
 un’utilizzazione conforme alle prescrizioni non possa mettere in
 pericolo l’uomo.
 
-2 ...21
+2 ...23
 
-Art. 29c22
+Art. 29c24
 Misure di
 confinamento
 
-1 Chi utilizza agenti patogeni che non ha diritto né di immettere nel-
+1 Chi
 
-l’ambiente a titolo sperimentale, né di mettere in commercio (art. 29a),
-deve adottare tutte le necessarie misure di confinamento, tenuto conto
-della pericolosità di questi agenti patogeni.
+utilizza agenti patogeni che non ha diritto né di immettere
+nell’ambiente a titolo sperimentale, né di mettere in commercio (art.
+29a), deve adottare tutte le necessarie misure di confinamento, tenuto
+conto della pericolosità di questi agenti patogeni.
+
 2 Il Consiglio federale subordina a notifica o autorizzazione l’utilizza-
 
 zione di questi agenti patogeni.
 3 Per determinati agenti patogeni, il Consiglio federale può prevedere
 
 deroghe all’obbligo di notifica o di autorizzazione se, in base alle conoscenze scientifiche o all’esperienza, sono esclusi pericoli per la salute.
-Art. 29d23
+Art. 29d25
 Ulteriori
 prescrizioni del
 Consiglio
 federale
 
-20
-21
 22
 23
+24
+25
 
 1 Il Consiglio federale può emanare ulteriori prescrizioni sull’utilizza-
 
@@ -610,47 +616,54 @@ Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug.
 
 Lotta contro le malattie
 
-Art. 29e24
+Art. 29e26
 Commissione di
 esperti per la
 sicurezza
 biologica
 
 La Commissione federale di esperti per la sicurezza biologica secondo
-la legge federale del 21 marzo 200325 sull’ingegneria genetica presta
+la legge federale del 21 marzo 200327 sull’ingegneria genetica presta
 consulenza al Consiglio federale per l’emanazione di prescrizioni e alle
 autorità per l’esecuzione della presente legge.
-Art. 3026
-Art. 30a27
-Art. 3128
+Art. 3028
+Art. 30a29
+Art. 3130
 
 VI. Prestazioni finanziarie della Confederazione
 Art. 32
 Sussidi federali
 
-1 ...29
+1 ...31
 2 La Confederazione accorda sussidi ai laboratori designati come centri
 
 nazionali (art. 5 cpv. 3) per le spese che devono sopportare nell’ambito
 dei loro compiti particolari.
-Art. 33
-Spese addossate
-alla
-Confederazione
+Art. 32a32
+1 La Confederazione assume le spese dell’approvvigionamento sufficienSpese per
+l’approvvigiote della popolazione con agenti terapeutici secondo l’articolo 6.
+namento con
+agenti terapeutici
+2 L’assunzione delle spese per gli agenti terapeutici in caso di distribu-
 
-24
+zione alla popolazione si conforma alle condizioni previste:
+a.
 
-25
 26
-27
 
+27
 28
 29
 
+30
+31
+32
+33
+
 10
 
-La Confederazione assume le spese relative alla visita, alla sorveglianza, all’isolamento, alla vaccinazione e alla cura dei viaggiatori nel
-traffico internazionale, qualora tali misure siano ordinate dai suoi organi.
+nella legge federale del 18 marzo 199433 sull’assicurazione
+malattie;
 
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155 1176; FF 1993 II 1213).
 Nuovo testo giusta in n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
@@ -665,10 +678,90 @@ Abrogato dal n. II 3 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, c
 1° ago. 2005 (RS 813.1; RU 2005 2293).
 Abrogato dal n. I 2 della LF del 5 ott. 1984 che abolisce i sussidi di poco conto in materia di
 sanità (RU 1985 1992; FF 1981 III 677).
+Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
+RS 832.10
 
 818.101
 
 Epidemie – LF
+
+b.
+
+nella legge federale del 20 marzo 198134 sull’assicurazione contro gli infortuni;
+
+c.
+
+nella legge federale del 19 giugno 199235 sull’assicurazione militare.
+
+3 Se le condizioni di cui al capoverso 2 non sono soddisfatte, le spese per
+
+gli agenti terapeutici sono a carico della Confederazione.
+Art. 32b36
+Promozione
+della fabbricazione di agenti
+terapeutici
+
+1 Se, in circostanze straordinarie, l’approvvigionamento sufficiente della
+
+popolazione non può essere garantito altrimenti, la Confederazione può
+promuovere con aiuti finanziari la fabbricazione in Svizzera di agenti
+terapeutici secondo l’articolo 6.
+2 Nei limiti dei crediti stanziati, la Confederazione può concedere gli
+
+aiuti finanziari sotto forma di contributi di base, contributi agli investimenti e contributi vincolati a progetti.
+3 Essa può versare i contributi se il fabbricante:
+
+a.
+
+dispone di provate conoscenze e capacità in materia di sviluppo
+o produzione di siffatti agenti terapeutici;
+
+b.
+
+si impegna a produrre siffatti agenti terapeutici in Svizzera; e
+
+c.
+
+garantisce alla Confederazione la fornitura prioritaria di siffatti
+agenti terapeutici in caso di circostanze straordinarie.
+
+Art. 32c37
+Copertura dei
+danni
+
+1 La Confederazione può impegnarsi a coprire il danno che il fabbrican-
+
+te di un agente terapeutico secondo l’articolo 6 subisce in seguito a un
+impiego da essa raccomandato o disposto se, in circostanze straordinarie, l’approvvigionamento sufficiente della popolazione non può essere
+garantito altrimenti.
+2 L’entità e le modalità della copertura del danno sono stabilite in un accordo tra la Confederazione e il fabbricante.
+
+Art. 33
+Spese addossate
+alla
+Confederazione
+
+34
+35
+36
+37
+
+La Confederazione assume le spese relative alla visita, alla sorveglianza, all’isolamento, alla vaccinazione e alla cura dei viaggiatori nel
+traffico internazionale, qualora tali misure siano ordinate dai suoi organi.
+
+RS 832.20
+RS 833.1
+Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
+Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
+
+11
+
+818.101
+
+Lotta contro le malattie
 
 VII. Giurisdizione amministrativa
 Art. 34
@@ -713,7 +806,8 @@ l’esercizio di determinate attività o professioni (art. 19);
 
 f.
 
-omette di prendere le necessarie misure di confinamento nell’utilizzazione di agenti patogeni (art. 29c cpv. 1);
+omette di prendere le necessarie misure di confinamento
+nell’utilizzazione di agenti patogeni (art. 29c cpv. 1);
 
 g.
 
@@ -725,33 +819,33 @@ mette in commercio agenti patogeni senza comunicare all’acquirente le informaz
 utilizzandoli, non metta in pericolo l’ambiente o indirettamente
 l’uomo (art. 29b cpv. 1);
 
-i.30 ...
-k.31 ...
+i.38 ...
+k.39 ...
 
-30
-31
+38
+39
+
+12
 
 Abrogata dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
 1° gen. 2004 (RS 814.91).
 Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
 
-11
-
 818.101
 
-Lotta contro le malattie
+Epidemie – LF
 
 l.
 
 senza autorizzazione, designa o offre come mezzi di disinfezione o disinfestazione nella lotta contro le malattie trasmissibili
-prodotti e apparecchi (art. 31).32
+prodotti e apparecchi (art. 31).40
 
 2 È punito con l’arresto o con la multa chiunque, intenzionalmente o per
 
 negligenza, contravviene alle disposizioni degli articoli 5 capoversi 1bis
 e 1ter, 7 capoverso 1, 10, 11, 21 capoversi 1 e 2, 23 capoverso 2, 24, 27,
 28, 29 e 29d o a provvedimenti e a disposizioni di esecuzione emanati
-in virtù degli stessi sotto comminatoria della pena prevista.33
+in virtù degli stessi sotto comminatoria della pena prevista.41
 3 Il perseguimento penale spetta ai Cantoni.
 
 Art. 36
@@ -771,7 +865,7 @@ Modificazione
 della legge sulla
 tubercolosi
 
-La legge federale del 13 giugno 192834 per la lotta contro la tubercolosi
+La legge federale del 13 giugno 192842 per la lotta contro la tubercolosi
 (detta qui di seguito «legge sulla tubercolosi») è modificata come segue:
 Art. 2 a 5
 Abrogati
@@ -779,28 +873,26 @@ Art. 8
 Abrogato
 Art. 13
 Abrogato
-Art. 14 cpv. 1 lett. a35
+Art. 14 cpv. 1 lett. a
 Abrogata
 
-32
-33
+40
+41
 
-34
-35
-
-12
+42
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
 (RU 1997 1155 1176; FF 1993 II 1213).
 Abrogato dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
 derivati e degli espianti (RS 818.111). Nuovo testo giusta il n. II 6 dell’all. alla LF del
 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
-RS 818.102. Le modificazioni qui appresso sono inserite nella L menzionata.
-L’art. 14 ha ora un nuovo testo.
+RS 818.102. Le modifiche qui appresso sono inserite nella L menzionata.
 
-Epidemie – LF
+13
 
 818.101
+
+Lotta contro le malattie
 
 Art. 16
 ...
@@ -817,8 +909,8 @@ d’esecuzione
 dopo aver sentito i Cantoni e le cerchie specializzate competenti.
 2 I Cantoni emanano le disposizioni d’esecuzione per il loro territorio:
 
-...36
-Art. 38a37
+...43
+Art. 38a44
 Art. 39
 Entrata in vigore, 1 Il Consiglio federale stabilisce la data dell’entrata in vigore della preabrogazione del
 sente legge.
@@ -826,14 +918,16 @@ diritto anteriore
 2 Alla stessa data sono abrogate le disposizioni federali e cantonali con-
 
 trarie alla presente legge e segnatamente la legge federale del 2 luglio
-188638 sulle misure da prendersi contro le epidemie di pericolo generale.
-Data dell’entrata in vigore: 1° luglio 197439
+188645 sulle misure da prendersi contro le epidemie di pericolo generale.
+Data dell’entrata in vigore: 1° luglio 197446
 
-36
-37
+43
+44
 
-38
-39
+45
+46
+
+14
 
 Per. 2 abrogato dal n. II 405 della LF del 15 dic. 1989 concernente l’approvazione di atti
 legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
@@ -843,11 +937,3 @@ derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 d
 (RS 812.21).
 [CS 4 349; RU 1959 953 art. 11 lett. a]
 Cpv. 2 del DCF del 17 giu. 1974 (RU 1974 1081).
-
-13
-
-818.101
-
-14
-
-Lotta contro le malattie
