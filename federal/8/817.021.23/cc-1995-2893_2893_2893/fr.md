@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordonnance du DFI du 26 juin 1995 sur les substances étrangères et les composants dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC)"
 short: "OSEC"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20060101-fr-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20061010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20061010-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ dans les denrées alimentaires1
 
 (Ordonnance sur les substances étrangères
 et les composants, OSEC)
-du 26 juin 1995 (Etat le 27 décembre 2005)
+du 26 juin 1995 (Etat le 10 octobre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 14, 16, al. 2, et 48, al. 1, let. e, de l’ordonnance du 23 novembre 2005
@@ -49,9 +49,6 @@ valeur intrinsèque.
 4 La valeur limite est la concentration maximale au-delà de laquelle la denrée ali-
 
 mentaire est jugée impropre à l’alimentation humaine.
-5 Lorsque les circonstances le justifient, une valeur de tolérance et une valeur limite
-
-sont établies pour une même substance.
 
 RO 1995 2893
 1
@@ -60,7 +57,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 27 mars 2002, en vigueur depui
 2
 RS 817.02
 3
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
 1er janv. 2006 (RO 2005 5749).
 
 1
@@ -69,6 +66,9 @@ Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis 
 
 Denrées alimentaires et divers objets usuels
 
+5 Lorsque les circonstances le justifient, une valeur de tolérance et une valeur limite
+
+sont établies pour une même substance.
 6 Les valeurs de tolérance et les valeurs limites sont fixées dans les listes annexées à
 
 la présente ordonnance.
@@ -121,25 +121,25 @@ Adaptation des listes; directives aux autorités cantonales d’exécution
 
 des connaissances scientifiques et techniques et des législations des principaux
 partenaires commerciaux de la Suisse.
+
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 nov. 2005, en vigueur depuis le
+1er janv. 2006 (RO 2005 5749).
+
+Ordonnance sur les substances étrangères et les composants
+
+817.021.23
+
 2 Si les listes annexées à la présente ordonnance ne sont plus adaptées aux derniers
 
 développements et connaissances et que des mesures d’urgence pour la protection de
 la santé s’imposent, l’office peut donner des directives provisoires aux autorités
 cantonales d’exécution jusqu’à la modification des listes annexées. Ces instructions
 doivent être publiées dans la Feuille officielle suisse du commerce.
-
-4
-
-2
-
-Nouvelle teneur selon le ch. I de l'O du DFI du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5749).
-
-Ordonnance sur les substances étrangères et les composants
-
 Art. 6
-
-817.021.23
 
 Abrogation du droit en vigueur
 
@@ -191,8 +191,7 @@ Explications
 Les concentrations maximales sont fixées, sauf indication contraire dans la
 liste, pour la denrée à l’état frais ou non travaillée.
 Pour les denrées sèches, lorsqu’elles ne sont pas expressément déclarées
-comme telles, les concentrations maximales se rapportent aux denrées
-reconstituées.
+comme telles, les concentrations maximales se rapportent aux denrées reconstituées.
 Les concentrations maximales s’appliquent aux parties du produit indiquées
 ci-après:
 agrumes, épices, graines de cacao,
@@ -228,7 +227,8 @@ produit entier sans fane ni
 (éventuellement) terre
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5749).
+1er janv. 2006 (RO 2005 5749). Mise à jour selon le ch. I de l'O de l’OFSP du
+29 sept. 2006 (RO 2006 4099).
 
 Ordonnance sur les substances étrangères et les composants
 
@@ -24043,8 +24043,6 @@ Substance active
 Domai- Denrées alimentaires
 ne d’application
 
-3
-
 Tulathromycine
 
 C
@@ -24120,6 +24118,10 @@ Tr
 Tr
 Ho
 
+4
+
+3
+
 lait
 viandes
 viande musculaire de
@@ -24164,14 +24166,6 @@ de malachite
 0.01
 0.002
 
-137
-
-817.021.23
-
-4
-
-Denrées alimentaires et divers objets usuels
-
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour d’autres substances étrangères ou
 composants
@@ -24195,8 +24189,13 @@ prorata de sa présence dans le produit.
 On entend par «fruits» les espèces végétales non travaillées définies à l’art. 2
 de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
 leurs dérivés.
+137
+
+817.021.23
 
 4.4
+
+Denrées alimentaires et divers objets usuels
 
 On entend par «légumes» les plantes et parties de plantes définies à l’art. 5
 de l’ordonnance du DFI du 23 novembre 2005 sur les fruits, les légumes et
@@ -24235,6 +24234,15 @@ Acétate de méthyle
 Acide agarique
 Acide agarique
 
+1
+100
+100
+20
+
+autres; provenant d’arômes
+
+Acide érucique
+
 mélasse
 boissons alcooliques
 denrées alimentaires
@@ -24245,10 +24253,6 @@ alimentaires
 graisses et huiles
 comestibles
 margarines
-
-1
-100
-100
 
 vert, torréfié ou extrait;
 exprimé sur la matière
@@ -24265,59 +24269,27 @@ sucre de mélasse
 provenant d’arômes
 provenant d’arômes
 
-20
-
-autres; provenant d’arômes
-
-Acide agarique
-Acide érucique
-Acide érucique
-
-138
-
-50000
-50000
-
-4
-
-5
-
-exprimé sur la teneur totale
-en acides gras
-exprimé sur la teneur totale
-en acides gras
-
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-4
-
-Remarques
-
 Acide érucique
 
 minarines
 
 50000
 
+Acide agarique
+Acide érucique
+
+4
+
+50000
+
 exprimé sur la teneur totale
 en acides gras
+exprimé sur la teneur totale
+en acides gras
+exprimé sur la teneur totale
+en acides gras
+
+50000
 
 Acide
 eau potable
@@ -24345,6 +24317,15 @@ Acides, volatils
 Agents tensio-actifs
 Alcools supérieurs
 
+1400
+1200
+1000
+1000
+0.1
+5000
+
+138
+
 vins de fruits
 vin
 cidres
@@ -24352,12 +24333,39 @@ cidres dilués
 eau potable
 boissons spiritueuses
 
-1400
-1200
-1000
-1000
-0.1
-5000
+5
+
+calculé en acide acétique
+exprimé sur l’alcool pur;
+calculé en acide acétique
+en mg/l
+calculé en acide acétique
+calculé en acide acétique
+calculé en acide acétique
+calculé en acide acétique
+total
+somme sans propanol en
+mg/l, exprimé sur l’alcool
+pur
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 Aloïne
 Aloïne
@@ -24419,88 +24427,14 @@ thé
 
 Benzo[a]pyrène
 
-produits à base de
-poisson
-
 0.005
 
-Azarone, betaAzarone, beta-
-
-5
-
-50
-0.1
-
-calculé en acide acétique
-exprimé sur l’alcool pur;
-calculé en acide acétique
-en mg/l
-calculé en acide acétique
-calculé en acide acétique
-calculé en acide acétique
-calculé en acide acétique
-total
-somme sans propanol en
-mg/l, exprimé sur l’alcool
-pur
-provenant d’arômes
-autres; provenant d’arômes
-
-1
-
-eau potable de type réduit;
-calculé en NH4+
-sauf eau potable de type
-réduit; calculé en NH4+
-provenant d’arômes
-
-1
-0.1
-
-provenant d’arômes
-autres; provenant d’arômes
-
-fumé; exprimé sur la
-matière sèche
-séchés; exprimé sur la
-matière sèche
-exprimé sur la matière
-sèche
-exprimé sur la matière
-sèche
-sauf thé fumé; exprimé sur
-la matière sèche
-fumés
-
-139
-
-817.021.23
-
-Denrées alimentaires et divers objets usuels
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Benzo[a]pyrène
-
-0.002
-
 Benzo[a]pyrène
 Benzo[a]pyrène
 Benzo[a]pyrène
 
+produits à base de
+poisson
 graisses et huiles
 comestibles
 margarines
@@ -24539,6 +24473,89 @@ Benzo[a]pyrène
 préparations à base de
 céréales et autres
 aliments pour bébés
+
+Azarone, betaAzarone, beta-
+
+Benzo[a]pyrène
+
+4
+
+5
+Remarques
+
+50
+0.1
+
+provenant d’arômes
+autres; provenant d’arômes
+
+1
+
+eau potable de type réduit;
+calculé en NH4+
+sauf eau potable de type
+réduit; calculé en NH4+
+provenant d’arômes
+
+1
+0.1
+
+provenant d’arômes
+autres; provenant d’arômes
+
+fumé; exprimé sur la
+matière sèche
+séchés; exprimé sur la
+matière sèche
+exprimé sur la matière
+sèche
+exprimé sur la matière
+sèche
+sauf thé fumé; exprimé sur
+la matière sèche
+fumés
+
+0.002
+0.002
+0.002
+0.001
+
+provenant de
+l’environnement
+provenant de
+l’environnement
+fumé
+provenant de
+l’environnement
+provenant de
+l’environnement
+provenant de
+l’environnement
+0.001
+
+139
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Benzo[a]pyrène
+
 préparations pour
 nourrissons et
 préparations de suite
@@ -24546,7 +24563,6 @@ produits à base de
 viande
 produits céréaliers
 
-Benzo[a]pyrène
 Benzo[a]pyrène
 Benzo[a]pyrène
 Benzo[a]pyrène
@@ -24564,26 +24580,9 @@ Biphényles polychlorés viandes
 
 4
 
-0.002
-0.002
-0.001
-
 Remarques
 
-provenant de
-l’environnement
-provenant de
-l’environnement
-fumé
-provenant de
-l’environnement
-provenant de
-l’environnement
-provenant de
-l’environnement
 0.001
-0.001
-
 0.001
 
 fumés
@@ -24616,13 +24615,32 @@ Biphényles polychlorés lait et produits laitiers
 Biphényles polychlorés oeufs
 Biphényles polychlorés denrées alimentaires
 végétales
+Biphényles polychlorés préparations à base de
+céréales et autres
+aliments pour bébés
+Biphényles polychlorés préparations pour
+nourrissons et
+préparations de suite
+Bromate
+eau potable
 
 0.2
 0.1
 
-140
+eau potable
+vin
+toutes denrées
+alimentaires
 
-5
+1
+1
+
+Butanol-2
+
+toutes denrées
+alimentaires
+
+1
 
 provenant d’arômes
 autres; provenant d’arômes
@@ -24633,6 +24651,39 @@ la matière grasse
 exprimé sur la matière
 grasse
 entiers
+
+0.03
+
+exprimé sur la préparation
+telle que consommée
+
+0.01
+
+exprimé sur la préparation
+telle que consommée
+
+0.01
+
+Bromodichlorométhane
+Bromure ionique
+Butanol-1
+
+140
+
+5
+
+provenant du traitement de
+l’eau potable
+0.015
+
+sauf spiritueux; provenant
+de l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
+sauf spiritueux; provenant
+de l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
 
 817.021.23
 
@@ -24653,29 +24704,6 @@ tolérance limite
 mg/kg
 mg/kg
 
-Biphényles polychlorés préparations à base de
-céréales et autres
-aliments pour bébés
-Biphényles polychlorés préparations pour
-nourrissons et
-préparations de suite
-Bromate
-eau potable
-eau potable
-vin
-toutes denrées
-alimentaires
-
-1
-1
-
-Butanol-2
-
-toutes denrées
-alimentaires
-
-1
-
 Carbamate d’éthyle
 
 boissons spiritueuses
@@ -24695,14 +24723,103 @@ eau potable
 0.1
 0.2
 
+Chloro-3-propanediol- condiments liquides
+1,2
+Composés polaires
+graisses et huiles
+comestibles à friture
 Coumarine
 Coumarine
 Coumarine
 Coumarine
+
+4
+
+1
+
+270000
+
 Cyanure d’hydrogène
 Cyanure d’hydrogène
 Cyanure d’hydrogène
+
+boissons alcooliques
+
+1
+
 Cyanure d’hydrogène
+
+toutes denrées
+alimentaires
+eau potable
+toutes denrées
+alimentaires
+
+1
+
+Cyanure d’hydrogène
+
+Cyanure d’hydrogène
+Cyclohexane
+
+Dibromo-chlorométhane
+Dichlorobenzène, 1,4Dichloroéthane, 1,2Dichloroéthylène, 1,1Dichloroéthylène, 1,2-
+
+100
+100
+50
+50
+5
+
+méthode selon le Manuel
+suisse des denrées
+alimentaires, chapitre 7
+provenant d’arômes
+provenant d’arômes
+provenant d’arômes
+autres; provenant d’arômes
+exprimé sur l’alcool pur;
+total en HCN en mg/l
+exprimé sur l’alcool pur;
+total en HCN en mg/l
+provenant d’arômes
+provenant d’arômes
+conserves; provenant
+d’arômes
+1 mg/kg par % en volume
+d’alcool, provenant
+d’arômes
+autres; provenant d’arômes
+
+0.05
+1
+
+eau potable
+miel
+eau potable
+eau potable
+eau potable
+
+en mg/l; n’est pas
+applicable aux spiritueux
+produits avant 2003 (date
+de distillation)
+provenant du traitement de
+l’eau potable
+
+0.2
+
+50
+10
+10
+2
+
+Cyanure d’hydrogène
+
+Remarques
+
+provenant du traitement de
+l’eau potable
 
 gomme à mâcher
 boissons alcooliques
@@ -24717,86 +24834,22 @@ massepain, ses
 succédanés ou produits
 similaires
 nougat
+fruits à noyau
+
+Cyanure d’hydrogène
 
 5
-Remarques
 
+provenant de l’obtention
+d’arômes à partir de
+sources naturelles
+d’arômes
+0.1
+
+0.01
+0.003
 0.03
-
-exprimé sur la préparation
-telle que consommée
-
-0.01
-
-exprimé sur la préparation
-telle que consommée
-
-0.01
-
-Bromodichlorométhane
-Bromure ionique
-Butanol-1
-
-Chloro-3-propanediol- condiments liquides
-1,2
-Composés polaires
-graisses et huiles
-comestibles à friture
-
-4
-
-provenant du traitement de
-l’eau potable
-0.015
-
-1
-
-sauf spiritueux; provenant
-de l’obtention d’arômes à
-partir de sources naturelles
-d’arômes
-sauf spiritueux; provenant
-de l’obtention d’arômes à
-partir de sources naturelles
-d’arômes
-en mg/l; n’est pas
-applicable aux spiritueux
-produits avant 2003 (date
-de distillation)
-provenant du traitement de
-l’eau potable
-provenant du traitement de
-l’eau potable
-
-0.2
-270000
-50
-10
-10
-2
-100
-
-méthode selon le Manuel
-suisse des denrées
-alimentaires, chapitre 7
-provenant d’arômes
-provenant d’arômes
-provenant d’arômes
-autres; provenant d’arômes
-
-50
-
-exprimé sur l’alcool pur;
-total en HCN en mg/l
-exprimé sur l’alcool pur;
-total en HCN en mg/l
-provenant d’arômes
-
-50
-
-provenant d’arômes
-
-100
+0.05
 
 141
 
@@ -24819,57 +24872,11 @@ tolérance limite
 mg/kg
 mg/kg
 
-Cyanure d’hydrogène
+Dichloropropanol-2, 1,3Dichlorométhane
 
-fruits à noyau
-
-5
-
-Cyanure d’hydrogène
-
-boissons alcooliques
-
-1
-
-Cyanure d’hydrogène
-
-toutes denrées
-alimentaires
-eau potable
-toutes denrées
-alimentaires
-
-1
-
-Cyanure d’hydrogène
-Cyclohexane
-
-5
-Remarques
-
-conserves; provenant
-d’arômes
-1 mg/kg par % en volume
-d’alcool, provenant
-d’arômes
-autres; provenant d’arômes
-
-0.05
-1
-
-Dibromo-chlorométhane
-Dichlorobenzène, 1,4Dichloroéthane, 1,2Dichloroéthylène, 1,1Dichloroéthylène, 1,2Dichloropropanol-2, 1,3-
-
-eau potable
-miel
-eau potable
-eau potable
-eau potable
 condiments liquides
 
-0.01
-
-Dichlorométhane
+0.05
 
 thé
 
@@ -24903,64 +24910,6 @@ alimentaires
 0.05
 2
 
-142
-
-4
-
-provenant de l’obtention
-d’arômes à partir de
-sources naturelles
-d’arômes
-0.1
-
-0.003
-0.03
-0.05
-0.05
-
-vert ou extrait; exprimé sur
-la matière sèche; provenant
-de l’extraction de la
-caféine, des substances
-irritantes ou amères
-vert, torréfié ou extrait;
-exprimé sur la matière
-sèche; provenant de
-l’extraction de la caféine,
-des substances irritantes ou
-amères
-0.02
-autres; provenant de
-l’obtention d’arômes à
-partir de sources naturelles
-d’arômes
-
-provenant de l’obtention
-d’arômes à partir de
-sources naturelles
-d’arômes
-
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
-
 Ethylméthylcétone
 
 café
@@ -24996,6 +24945,46 @@ alimentaires
 
 1
 
+Fluorure
+Fluorure
+
+eau potable
+vin
+
+1.5
+1
+
+142
+
+4
+
+5
+Remarques
+
+vert ou extrait; exprimé sur
+la matière sèche; provenant
+de l’extraction de la
+caféine, des substances
+irritantes ou amères
+vert, torréfié ou extrait;
+exprimé sur la matière
+sèche; provenant de
+l’extraction de la caféine,
+des substances irritantes ou
+amères
+0.02
+
+5
+
+autres; provenant de
+l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
+
+provenant de l’obtention
+d’arômes à partir de
+sources naturelles
+d’arômes
 vert, torréfié ou extrait;
 exprimé sur la matière
 sèche; provenant de
@@ -25017,18 +25006,33 @@ autres; provenant de l’obtention d’arômes à partir
 de sources naturelles
 d’arômes
 
-Fluorure
-Fluorure
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 Graines de mauvaises
 herbes
 Hexane
 
-eau potable
-vin
 céréales
 
-1.5
-1
 1000
 
 Hexane
@@ -25042,11 +25046,48 @@ germes de céréales,
 5
 dégraissés
 
+en grains; échantillon de
+1 kg
+dégraissés; évalué en
+fonction de la présentation
+du produit; solvant
+d’extraction
+exprimé sur la denrée telle
+que vendue; solvant
+d’extraction
+
 Hexane
+
+4
+
+produits à base de soja 30
 
 5
 
-produits à base de soja 30
+solvant d’extraction,
+fractionnement de la
+matière grasse
+solvant d’extraction,
+fractionnement de la
+matière grasse
+solvant d’extraction,
+fractionnement de la
+matière grasse
+solvant d’extraction,
+fractionnement de la
+matière grasse
+solvant d’extraction,
+fractionnement de la
+matière grasse
+autres; provenant de
+l’obtention d’arômes à
+partir de sources naturelles
+d’arômes
+les poissons qui ont subi
+un traitement de
+maturation enzymatique
+dans la saumure; p. ex.
+conserves d’anchois
 
 Hexane
 
@@ -25073,60 +25114,6 @@ minarines
 
 1
 
-4
-
-5
-
-en grains; échantillon de
-1 kg
-dégraissés; évalué en
-fonction de la présentation
-du produit; solvant
-d’extraction
-exprimé sur la denrée telle
-que vendue; solvant
-d’extraction
-solvant d’extraction,
-fractionnement de la
-matière grasse
-solvant d’extraction,
-fractionnement de la
-matière grasse
-solvant d’extraction,
-fractionnement de la
-matière grasse
-solvant d’extraction,
-fractionnement de la
-matière grasse
-solvant d’extraction,
-fractionnement de la
-matière grasse
-
-143
-
-817.021.23
-
-Denrées alimentaires et divers objets usuels
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-4
-
-Remarques
-
 Hexane
 
 toutes denrées
@@ -25141,16 +25128,6 @@ poissons
 200
 
 500
-
-autres; provenant de
-l’obtention d’arômes à
-partir de sources naturelles
-d’arômes
-les poissons qui ont subi
-un traitement de
-maturation enzymatique
-dans la saumure; p. ex.
-conserves d’anchois
 
 Histamine
 Histamine
@@ -25186,6 +25163,43 @@ eau potable
 
 0.0002
 
+somme de benzo[a]pyrène,
+fluoranthène,
+benzo[b]fluoranthène,
+benzo[k]fluoranthène,
+benzo[ghi]perylène,
+indéno[1,2,3-cd]pyrène
+
+fermentée; exprimé sur un
+teneur d’azote de 20g/L
+
+0.005
+
+143
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+4
+
+Remarques
+
 Hydrocarbures
 halogénés, volatils
 
@@ -25208,12 +25222,6 @@ eau potable
 
 0.008
 
-somme de benzo[a]pyrène,
-fluoranthène,
-benzo[b]fluoranthène,
-benzo[k]fluoranthène,
-benzo[ghi]perylène,
-indéno[1,2,3-cd]pyrène
 sauf eau potable; somme,
 à l’exception du dichlorométhane; provenant de
 l’environnement
@@ -25240,11 +25248,6 @@ eau potable
 
 0.02
 
-fermentée; exprimé sur un
-teneur d’azote de 20g/L
-
-0.005
-
 Méthanol
 
 boissons alcooliques
@@ -25268,48 +25271,6 @@ eau-de-vie d’arbouses
 12000
 
 20000
-
-144
-
-5
-
-10
-1
-0.1
-
-provenant d’arômes
-provenant d’arômes
-autres; provenant d’arômes
-
-20000
-
-autres; exprimé sur l’alcool
-pur; mg/l
-exprimé sur l’alcool pur;
-mg/l
-exprimé sur l’alcool pur;
-mg/l
-
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
 
 Méthanol
 
@@ -25379,10 +25340,35 @@ Méthanol
 
 eau-de-vie de vin
 
+20000
+
+Méthanol
+Méthanol
+Méthanol
+Méthanol
+
+144
+
 2000
+
+5
+
+10
+1
+0.1
+
+provenant d’arômes
+provenant d’arômes
+autres; provenant d’arômes
 
 20000
 
+autres; exprimé sur l’alcool
+pur; mg/l
+exprimé sur l’alcool pur;
+mg/l
+exprimé sur l’alcool pur;
+mg/l
 exprimé sur l’alcool pur;
 mg/l
 autre; exprimé sur l’alcool
@@ -25405,6 +25391,27 @@ exprimé sur l’alcool pur;
 mg/l
 exprimé sur l’alcool pur;
 mg/l
+
+20000
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
 Méthanol
 Méthanol
@@ -25462,61 +25469,6 @@ choux
 2000
 1500
 
-Méthanol
-Méthanol
-Méthanol
-Méthanol
-
-3000
-
-2500
-
-4
-
-20000
-
-5
-
-denrée telle que vendue
-autre; denrée telle que
-vendue
-crues ou cuites, denrée
-telle que vendue
-denrée fraîche, crue,
-denrée telle que vendue
-Brassica pekinensis,
-denrée telle que vendue
-denrée telle que vendue
-
-sans feuille externe,
-numéro du tarif 0705
-1111; denrée telle que
-vendue
-conserves ou congelés
-sauf choux-raves; denrée
-telle que vendue
-
-145
-
-817.021.23
-
-Denrées alimentaires et divers objets usuels
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
 Nitrate
 
 préparations à base de
@@ -25555,11 +25507,39 @@ nourrissons
 10
 0.1
 
-40
+Nitrosamines volatiles bières
+Ozone
+eau potable
+
+4
 
 5
 Remarques
 
+denrée telle que vendue
+autre; denrée telle que
+vendue
+crues ou cuites, denrée
+telle que vendue
+denrée fraîche, crue,
+denrée telle que vendue
+Brassica pekinensis,
+denrée telle que vendue
+denrée telle que vendue
+
+3000
+
+2500
+
+40
+
+sans feuille externe,
+numéro du tarif 0705
+1111; denrée telle que
+vendue
+conserves ou congelés
+sauf choux-raves; denrée
+telle que vendue
 produit prêt à la
 consommation (sans les
 nitrates contenus dans
@@ -25582,13 +25562,33 @@ consommation (sans les
 nitrites contenus dans l’eau
 potable)
 0.0005 somme
+0.05
 
-Nitrosamines volatiles bières
-Ozone
-eau potable
+145
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+Remarques
+
 peroxyde d’hydrogène collagène
 
-0.05
 10
 
 peroxyde d’hydrogène gélatine
@@ -25618,14 +25618,6 @@ eau potable
 0.005
 0.01
 
-eau potable
-
-1
-
-146
-
-4
-
 calculé en H2O2, méthode
 Pharmacopée européenne,
 gélatine
@@ -25644,30 +25636,10 @@ produits de dégradation et
 de réaction pertinents
 par substance
 calculé en phénol
-uniquement dans l’eau
-potable chaude; calculé en
-phosphore
 
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
+eau potable
 
 1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Remarques
 
 Propanol-1
 
@@ -25716,6 +25688,27 @@ articles de confiserie
 100
 25
 
+toutes denrées
+alimentaires
+
+5
+
+Quassine
+Quassine
+Quassine
+
+146
+
+4
+
+50
+10
+
+5
+
+uniquement dans l’eau
+potable chaude; calculé en
+phosphore
 sauf spiritueux; provenant
 de l’obtention d’arômes
 à partir de sources
@@ -25733,36 +25726,34 @@ provenant d’arômes
 autres; provenant d’arômes
 autres; provenant d’arômes
 autres; provenant d’arômes
-
-5
-15
-
 provenant d’arômes
-
-5
-
+sous forme de pastilles;
 provenant d’arômes
+autres; provenant d’arômes
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
 
 2
 
-provenant d’arômes
+3
 
-1
+Substance
 
-autres; provenant d’arômes
+Denrées alimentaires
 
-1
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
 
-provenant d’arômes
-
-0.1
-
-autres; provenant d’arômes
+Safrol et isosafrol
 
 Silicates
 
-toutes denrées
-alimentaires
 denrées alimentaires
 contenant du macis ou
 de la noix muscade
@@ -25782,67 +25773,14 @@ alimentaires
 eau potable
 10
 
-provenant d’arômes
-sous forme de pastilles;
-provenant d’arômes
-autres; provenant d’arômes
-
 Silicates
 Sitostérols
 
 eau potable
 beurre
 
-Quassine
-Quassine
-Quassine
-Safrol et isosafrol
-Safrol et isosafrol
-Safrol et isosafrol
-Safrol et isosafrol
-Santonine
-Santonine
-
-4
-
-50
-10
-
 5
 600
-
-5
-
-ajoutés, pendant 3 mois au
-maximum, pour la formation d’une couche protectrice; calculé en silicium
-ajoutés; calculé en silicium
-pour usage artisanal ou
-industriel
-
-147
-
-817.021.23
-
-Denrées alimentaires et divers objets usuels
-
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-4
-
-Remarques
 
 Stigmastadiène-3,5
 
@@ -25858,13 +25796,6 @@ Sulfure
 eau potable
 
 1
-
-portant l’inscription
-«raffinée avec
-ménagement»; ou teneur
-correspondant à 0.1 % du
-sitostérol libre
-exprimé en UT/F 90°
 
 vin
 eau potable
@@ -25895,15 +25826,54 @@ eau potable
 toutes denrées
 alimentaires
 
-Tétrahydrocannabinol,
-Delta 9Tétrahydrocannabinol,
-Delta 9Tétrahydrocannabinol,
-Delta 9-
+Safrol et isosafrol
+Safrol et isosafrol
+Safrol et isosafrol
+Santonine
+Santonine
 
-huile de graines de
-chanvre
-graines de chanvre
+Tétrahydrocannabinol, huile de graines de
+Delta 9chanvre
 
+4
+
+5
+Remarques
+
+15
+
+provenant d’arômes
+
+5
+
+provenant d’arômes
+
+2
+
+provenant d’arômes
+
+1
+
+autres; provenant d’arômes
+
+1
+
+provenant d’arômes
+
+0.1
+
+autres; provenant d’arômes
+ajoutés, pendant 3 mois au
+maximum, pour la formation d’une couche protectrice; calculé en silicium
+ajoutés; calculé en silicium
+pour usage artisanal ou
+industriel
+portant l’inscription
+«raffinée avec
+ménagement»; ou teneur
+correspondant à 0.1 % du
+sitostérol libre
+exprimé en UT/F 90°
 calculé en K2SO4
 non décelable
 organoleptiquement
@@ -25911,9 +25881,9 @@ exprimé sur la matière
 grasse
 exprimé sur la matière
 grasse
+
 0.04
 0.002
-
 0.02
 
 provenant de l’obtention
@@ -25921,10 +25891,36 @@ d’arômes à partir de
 sources naturelles
 d’arômes
 50
-20
 
-articles de boulangerie,
-articles de biscuiterie et
+147
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
+1
+
+2
+
+3
+
+Substance
+
+Denrées alimentaires
+
+Valeur de Valeur
+tolérance limite
+mg/kg
+mg/kg
+
+4
+
+5
+Remarques
+
+Tétrahydrocannabinol, graines de chanvre
+Delta 9Tétrahydrocannabinol, articles de boulangerie,
+Delta 9articles de biscuiterie et
 de biscotterie
 Tétrahydrocannabinol, boissons spiritueuses
 Delta 9Tétrahydrocannabinol, pâtes
@@ -25935,22 +25931,66 @@ Delta 9Tétrahydrocannabinol, boissons sans alcool
 Delta 9Tétrahydrocannabinol, plantes et fruits à
 Delta 9infusion
 
-5
+20
 
 Thuyone (alpha et beta) Absinthe
+Thuyone (alpha et beta) amers (boissons
+spiritueuses)
+Thuyone (alpha et beta) denrées alimentaires
+contenant des
+préparations à base de
+sauge
+Thuyone (alpha et beta) boissons alcooliques
+titrant plus de 25 %
+d’alcool en volume
+Thuyone (alpha et beta) boissons alcooliques
+titrant jusqu’à 25 %
+d’alcool en volume
+Thuyone (alpha et beta) toutes denrées
+alimentaires
+Tribromométhane
+eau potable
+Trichloréthylène
+eau potable
+Trichloro-1,1,1-éthane eau potable
+Trichlorométhane
+eau potable
 
 35
+35
+
+provenant d’arômes
+
+25
+
+provenant d’arômes
+
+10
+
+provenant d’arômes
+
+5
+
+provenant d’arômes
+
+0.5
+
+autres; provenant d’arômes
 
 148
 
 5
-
 5
 5
 2
 0.2
 0.2
 0.2
+
+0.1
+0.07
+2
+0.04
 
 exprimé sur la matière
 sèche
@@ -25976,80 +26016,7 @@ et maintenir pendant
 
 Ordonnance sur les substances étrangères et les composants
 
-1
-
-2
-
-3
-
-Substance
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolérance limite
-mg/kg
-mg/kg
-
-Thuyone (alpha et beta) amers (boissons
-spiritueuses)
-Thuyone (alpha et beta) denrées alimentaires
-contenant des
-préparations à base de
-sauge
-Thuyone (alpha et beta) boissons alcooliques
-titrant plus de 25 %
-d’alcool en volume
-Thuyone (alpha et beta) boissons alcooliques
-titrant jusqu’à 25 %
-d’alcool en volume
-Thuyone (alpha et beta) toutes denrées
-alimentaires
-Tribromométhane
-eau potable
-Trichloréthylène
-eau potable
-Trichloro-1,1,1-éthane eau potable
-Trichlorométhane
-eau potable
-
-4
-
 5
-Remarques
-
-35
-
-provenant d’arômes
-
-25
-
-provenant d’arômes
-
-10
-
-provenant d’arômes
-
-5
-
-provenant d’arômes
-
-0.5
-
-autres; provenant d’arômes
-
-0.1
-0.07
-2
-0.04
-
-149
-
-817.021.23
-
-5
-
-Denrées alimentaires et divers objets usuels
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour les toxines microbiennes
@@ -26087,6 +26054,8 @@ non décelable
 3
 
 4
+
+5
 
 Substance
 
@@ -26162,10 +26131,6 @@ MY
 
 0.01
 
-150
-
-5
-
 6
 Remarques
 
@@ -26189,9 +26154,11 @@ que consommée
 0.02
 autres
 
+149
+
 817.021.23
 
-Ordonnance sur les substances étrangères et les composants
+Denrées alimentaires et divers objets usuels
 
 1
 
@@ -26246,9 +26213,7 @@ MB
 0.004
 
 mollusques bivalves
-1
 
-6
 Remarques
 
 autres
@@ -26360,11 +26325,22 @@ jus de raisins
 moût de raisin
 vin
 
+150
+
+1
+
+6
+
 500
 
 200
 
 1
+
+0.003
+0.002
+0.002
+0.002
 
 destinées à la
 meunerie;
@@ -26388,16 +26364,9 @@ sultanines, autres
 raisins secs
 autres
 
-0.003
-0.002
-0.002
-0.002
-
-151
-
 817.021.23
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -26467,7 +26436,7 @@ Toxines botuliniques
 BT
 Yessotoxines
 
-152
+6
 
 MB
 
@@ -26517,12 +26486,6 @@ nd; méthode la
 plus sensible
 en équivalent deyessotoxine
 
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
-
-6
-
 Liste des concentrations maximales
 (valeurs de tolérance, valeurs limites) pour les radionucléides
 
@@ -26541,11 +26504,16 @@ chacun des constituants au prorata de sa présence dans le produit.
 Les valeurs limites sont applicables aux groupes de nucléides respectifs. A
 l’intérieur d’un groupe, elles sont applicables à la somme des activités.
 
+151
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
 6.3
 
 Les valeurs limites sont applicables aux radionucléides d’origine naturelle.
-Elles ne sont toutefois pas applicables aux nucléides naturels régulés
-homéostatiquement, tel le potassium-40, car la dose est indépendante de
+Elles ne sont toutefois pas applicables aux nucléides naturels régulés homéostatiquement, tel le potassium-40, car la dose est indépendante de
 l’activité incorporée.
 
 6.4
@@ -26594,6 +26562,8 @@ denrées alimentaires liquides
 champignons sauvages
 gibier
 préparations pour nourrissons
+denrées alimentaires de moindre
+importance
 
 200
 
@@ -26612,12 +26582,36 @@ préparations pour nourrissons
 600
 600
 10
+0.1
 
 1250
 1000
 1250
 1250
 400
+800
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+toutes denrées alimentaires
+
+0.1
+
+80
+
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+denrées alimentaires liquides
+
+0.1
+
+20
 
 Carbone-14
 Carbone-14
@@ -26627,16 +26621,34 @@ Isotopes de césium
 Isotopes de césium
 Isotopes de césium
 Isotopes de césium
+Isotopes de
+plutonium et
+éléments de
+transplutonium
+
+152
 
 autres
 
 autres
 
-153
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+autres;
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
+émettant des
+particules
+alpha, notamment Pu-239
+et Am-241
 
 817.021.23
 
-Denrées alimentaires et divers objets usuels
+Ordonnance sur les substances étrangères et les composants
 
 1
 
@@ -26663,40 +26675,6 @@ limite
 Bq/kg
 
 Remarques
-
-Isotopes de
-plutonium et
-éléments de
-transplutonium
-
-denrées alimentaires de moindre
-importance
-
-0.1
-
-800
-
-Isotopes de
-plutonium et
-éléments de
-transplutonium
-
-toutes denrées alimentaires
-
-0.1
-
-80
-
-Isotopes de
-plutonium et
-éléments de
-transplutonium
-
-denrées alimentaires liquides
-
-0.1
-
-20
 
 Isotopes de
 plutonium et
@@ -26777,19 +26755,6 @@ préparations pour nourrissons
 particules
 alpha, notamment Pu-239
 et Am-241
-autres;
-émettant des
-particules
-alpha, notamment Pu-239
-et Am-241
-émettant des
-particules
-alpha, notamment Pu-239
-et Am-241
-émettant des
-particules
-alpha, notamment Pu-239
-et Am-241
 notamment
 Sr-90
 autres; notamment Sr-90
@@ -26812,112 +26777,46 @@ Groupe I
 Ra-224, Th-228,
 U-234, U-235,
 U-238
-
-denrées alimentaires de moindre
-importance
-
-154
-
-500
-
-817.021.23
-
-Ordonnance sur les substances étrangères et les composants
-
-1
-
-2
-
-3
-
-4
-
-5
-
-Radionucléide
-ou groupe de
-radionucléides
-
-Denrées alimentaires
-
-Valeur de
-tolérance
-Bq/kg
-
-Valeur
-limite
-Bq/kg
-
-Remarques
-
-50
-
-autres
-
-Radionucléides des toutes denrées alimentaires
+Radionucléides des
 séries de l’uranium
 et du thorium
 Groupe I
 Ra-224, Th-228,
 U-234, U-235,
 U-238
-Radionucléides des denrées alimentaires liquides
+Radionucléides des
 séries de l’uranium
 et du thorium
 Groupe I
 Ra-224, Th-228,
 U-234, U-235,
 U-238
-Radionucléides des préparations pour nourrissons
+Radionucléides des
 séries de l’uranium
 et du thorium
 Groupe I
 Ra-224, Th-228, U234, U-235, U-238
-Radionucléides des animaux marins
-séries de l’uranium
-et du thorium
-Groupe II
-Pb-210, Po-210,
-Ra-226, Ra-228,
-Th-230, Th-232,
-Pa-231
-Radionucléides des denrées alimentaires de moindre
-séries de l’uranium importance
-et du thorium
-Groupe II
-Pb-210, Po-210,
-Ra-226, Ra-228,
-Th-230, Th-232,
-Pa-231
-Radionucléides des toutes denrées alimentaires
-séries de l’uranium
-et du thorium
-Groupe II
-Pb-210, Po-210, Ra226, Ra-228, Th230, Th-232, Pa-231
-Radionucléides des denrées alimentaires liquides
-séries de l’uranium
-et du thorium
-Groupe II
-Pb-210, Po-210,
-Ra-226, Ra-228,
-Th-230, Th-232,
-Pa-231
 
-10
+denrées alimentaires de moindre
+importance
 
-10
+500
 
-150
+toutes denrées alimentaires
 
 50
 
-5
+denrées alimentaires liquides
+
+10
+
+préparations pour nourrissons
+
+10
 
 autres
 
-1
-
-155
+153
 
 817.021.23
 
@@ -26949,7 +26848,36 @@ Bq/kg
 
 Remarques
 
-Radionucléides des
+Radionucléides des animaux marins
+séries de l’uranium
+et du thorium
+Groupe II
+Pb-210, Po-210,
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
+Radionucléides des denrées alimentaires de moindre
+séries de l’uranium importance
+et du thorium
+Groupe II
+Pb-210, Po-210,
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
+Radionucléides des toutes denrées alimentaires
+séries de l’uranium
+et du thorium
+Groupe II
+Pb-210, Po-210, Ra226, Ra-228, Th230, Th-232, Pa-231
+Radionucléides des denrées alimentaires liquides
+séries de l’uranium
+et du thorium
+Groupe II
+Pb-210, Po-210,
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
+Radionucléides des préparations pour nourrissons
 séries de l’uranium
 et du thorium
 Groupe II
@@ -26958,27 +26886,40 @@ Ra-226, Ra-228,
 Th-230, Th-232,
 Pa-231
 Tous les autres
+denrées alimentaires de moindre
+nucléides artificiels importance
+Tous les autres
+toutes denrées alimentaires
 nucléides artificiels
 Tous les autres
+denrées alimentaires liquides
 nucléides artificiels
 Tous les autres
-nucléides artificiels
-Tous les autres
-nucléides artificiels
-Tritium
-
 préparations pour nourrissons
-
+nucléides artificiels
 Tritium
-Tritium
+denrées alimentaires de moindre
+importance
 
-156
+154
+
+150
+
+50
+
+Ra-226 et
+Ra-228 ne
+s’appliquent
+pas aux noix
+du Brésil
+
+5
+
+autres
 
 1
 
-denrées alimentaires de moindre
-importance
-toutes denrées alimentaires
+1
 
 10
 
@@ -26988,26 +26929,55 @@ toutes denrées alimentaires
 
 1250
 
-denrées alimentaires liquides
-
 10
 
 1000
-
-préparations pour nourrissons
 
 10
 
 400
 
-denrées alimentaires de moindre
-importance
-toutes denrées alimentaires
-préparations pour nourrissons
-
 1000
 
 100000
+
+autres
+
+817.021.23
+
+Ordonnance sur les substances étrangères et les composants
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Radionucléide
+ou groupe de
+radionucléides
+
+Denrées alimentaires
+
+Valeur de
+tolérance
+Bq/kg
+
+Valeur
+limite
+Bq/kg
+
+Remarques
+
+Tritium
+Tritium
+
+toutes denrées alimentaires
+préparations pour nourrissons
 
 1000
 1000
@@ -27017,13 +26987,7 @@ préparations pour nourrissons
 
 autres
 
-autres
-
-Ordonnance sur les substances étrangères et les composants
-
 7
-
-817.021.23
 
 Liste des concentrations maximales (valeurs de tolérance,
 valeurs limites) pour les dioxines et les PCB de type dioxine
@@ -27061,6 +27025,12 @@ Les denrées alimentaires qui dépassent la concentration maximale ne doivent
 pas être mélangées avec d’autres aliments ou utilisées pour la fabrication
 d’autres denrées alimentaires.
 
+155
+
+817.021.23
+
+Denrées alimentaires et divers objets usuels
+
 Concentrations maximales pour les dibenzo-p-dioxines polychlorées (PCDD) et les
 dibenzofurannes polychlorés (PCDF)
 1
@@ -27094,45 +27064,6 @@ viande de gibier d’élevage
 
 2
 
-4
-Remarques
-
-sauf abats comestibles; ne s’applique pas aux
-denrées alimentaires contenant moins de 1 %
-de graisses; exprimé sur la matière grasse
-sauf abats comestibles; ne s’applique pas aux
-denrées alimentaires contenant moins de 1 %
-de graisses; exprimé sur la matière grasse
-sauf abats comestibles; ne s’applique pas aux
-denrées alimentaires contenant moins de 1 %
-de graisses; exprimé sur la matière grasse
-sauf abats comestibles; ne s’applique pas aux
-denrées alimentaires contenant moins de 1 %
-de graisses; exprimé sur la matière grasse
-
-157
-
-817.021.23
-
-Denrées alimentaires et divers objets usuels
-
-1
-
-2
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolerance limite
-pg/g
-pg/g
-OMS98- OMS98TEQ
-TEQ
-
-3
-
-Remarques
-
 viande de porc
 
 1
@@ -27157,6 +27088,41 @@ foie de porc
 
 6
 
+chair musculaire de poisson
+crustacés
+
+4
+4
+
+mollusques
+invertébrés aquatiques
+
+4
+4
+
+produits de la pêche
+lait
+
+4
+3
+
+156
+
+4
+Remarques
+
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
+sauf abats comestibles; ne s’applique pas aux
+denrées alimentaires contenant moins de 1 %
+de graisses; exprimé sur la matière grasse
 sauf abats comestibles; ne s’applique pas aux
 denrées alimentaires contenant moins de 1 %
 de graisses; exprimé sur la matière grasse
@@ -27185,35 +27151,22 @@ exprimé sur le poids frais
 ne s’applique pas aux denrées alimentaires
 contenant moins de 1 % de graisses; exprimé
 sur la matière grasse
-ne s’applique pas aux denrées alimentaires
-contenant moins de 1 % de graisses; exprimé
-sur la matière grasse
-ne s’applique pas aux denrées alimentaires
-contenant moins de 1 % de graisses; exprimé
-sur la matière grasse
-ne s’applique pas aux denrées alimentaires
-contenant moins de 1 % de graisses; exprimé
-sur la matière grasse
-ne s’applique pas aux denrées alimentaires
-contenant moins de 1 % de graisses; exprimé
-sur la matière grasse
 
-chair musculaire de poisson
-crustacés
+Ordonnance sur les substances étrangères et les composants
 
-4
-4
+1
 
-mollusques
-invertébrés aquatiques
+2
 
-4
-4
+Denrées alimentaires
 
-produits de la pêche
-lait
+Valeur de Valeur
+tolerance limite
+pg/g
+pg/g
+OMS98- OMS98TEQ
+TEQ
 
-4
 3
 
 lait de brebis
@@ -27233,55 +27186,45 @@ graisses de ruminants
 graisses de volailles
 graisses de gibier d’élevage
 graisses de porcs
-
-158
-
-3
-3
-2
-2
-1
-
-4
-
-Ordonnance sur les substances étrangères et les composants
-
-1
-
-2
-
-Denrées alimentaires
-
-Valeur de Valeur
-tolerance limite
-pg/g
-pg/g
-OMS98- OMS98TEQ
-TEQ
-
-3
-
-Remarques
-
 graisses animales
 huiles et graisses végétales
 huile de poisson destinée à
 l’alimentation humaine
 
+3
+
+817.021.23
+
+4
+Remarques
+
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+ne s’applique pas aux denrées alimentaires
+contenant moins de 1 % de graisses; exprimé
+sur la matière grasse
+
+3
+2
+2
+1
 1
 0.75
 2
 
 mixtes
 
-817.021.23
-
-4
-
-159
+157
 
 817.021.23
 
-160
+158
 
 Denrées alimentaires et divers objets usuels
