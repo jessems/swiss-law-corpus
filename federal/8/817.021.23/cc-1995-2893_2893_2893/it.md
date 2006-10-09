@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Ordinanza del DFI del 26 giugno 1995 sulle sostanze estranee e sui componenti presenti negli alimenti (Ordinanza sulle sostanze estranee e sui componenti, OSoE)"
 short: "OSoE"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20060101-it-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20061010/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20061010-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ presenti negli alimenti1
 817.021.23
 
 (Ordinanza sulle sostanze estranee e sui componenti, OSoE)
-del 26 giugno 1995 (Stato 27 dicembre 2005)
+del 26 giugno 1995 (Stato 10 ottobre 2006)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 14, 16 capoverso 2 e 48 capoverso 1 lettera e dell’ordinanza del
@@ -57,7 +57,7 @@ Nuovo testo giusta il n. I dell’O del DFI del 27 mar. 2002, in vigore dal 1° 
 2
 RS 817.02
 3
-Nuovo testo giusta il n. I dell'O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
+Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5749).
 
 1
@@ -133,7 +133,7 @@ a.
 
 l’ordinanza del 27 febbraio 19865 sulle sostanze estranee e sui componenti;
 
-Nuovo testo giusta il n. I dell'O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
+Nuovo testo giusta il n. I dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5749).
 [RU 1986 647, 1987 1288, 1988 1235 1302, 1989 1197, 1990 1094, 1991 1878,
 1994 2051 art. 2]
@@ -233,17 +233,18 @@ prodotto intero, previa rimozione della
 pellicola facilmente staccabile e dei
 detriti terrosi eventuali
 
-funghi
-
-prodotto intero, previa rimozione dei
-detriti terrosi e del biotopo
-
-Nuovo testo giusta il n. II dell'O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5749).
+Nuovo testo giusta il n. II dell’O del DFI del 23 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5749). Aggiornato giusta il n. I dell'O dell'UFSP del 29 set. 2006
+(RU 2006 4099).
 
 Sostanze estranee e componenti presenti negli alimenti
 
+funghi
+
 817.021.23
+
+prodotto intero, previa rimozione dei
+detriti terrosi e del biotopo
 
 1.2
 
@@ -301,8 +302,6 @@ A = Acaricida
 F = Fungicida
 H = Erbicida
 I = Insetticida
-N = Nematicida
-R = Regolatore di crescita delle piante
 
 8
 
@@ -312,6 +311,8 @@ RS 817.022
 
 817.021.23
 
+N =
+R =
 V =
 P =
 B =
@@ -320,6 +321,8 @@ S =
 
 Derrate alimentari e oggetti d'uso
 
+Nematicida
+Regolatore di crescita delle piante
 Protettivo di scorte
 Feromone
 Disinfettante per semenza
@@ -414,11 +417,7 @@ Acetamiprid
 Acetamiprid
 Acetamiprid
 Acetamiprid
-Acetamiprid
-Acetamiprid
 
-I
-I
 I
 I
 I
@@ -448,8 +447,6 @@ frutta a granelli
 piselli
 porri
 cipolle
-frutta a nocciolo
-patate
 
 0,5
 0,05
@@ -464,8 +461,6 @@ patate
 0,1
 0,1
 0,1
-0,05
-0,05
 0,05
 
 6
@@ -488,8 +483,6 @@ eccetto verdura a
 radici e a tubero
 
 eccetto uva
-
-eccetto ciliege
 
 817.021.23
 
@@ -515,17 +508,30 @@ mg/kg
 
 5
 
+6
+Osservazioni
+
+Acetamiprid
+Acetamiprid
 Acetocloro
 Acibenzolar-S-metile
 
+I
+I
 H
 F
 
+frutta a nocciolo
+patate
 mais
 pomodori
 
+0,05
+0,05
 0,02
 1
+
+eccetto ciliege
 
 Acibenzolar-S-metile
 
@@ -642,16 +648,12 @@ Aclonifen
 Aclonifen
 Aclonifen
 Alaclor
-Alaclor
-Alanicarbe
 
 H
 H
 H
 H
 H
-H
-I
 
 pere Williams da
 distillare
@@ -660,11 +662,6 @@ patate
 piselli
 semi di girasole
 cavoli
-mais
-uva
-
-6
-Osservazioni
 
 acido libero
 compreso
@@ -703,8 +700,6 @@ acidi gibberellici
 0,05
 0,02
 0,02
-0,02
-v. metomil
 
 7
 
@@ -721,13 +716,24 @@ Sostanza attiva
 Campo Derrate alimentari
 d’applicazione
 
+Valore di Valore
+tolleranza limite
+mg/kg
+mg/kg
+
+Alaclor
+Alanicarbe
 Aldicarb
 
+H
+I
 I/N
 
+mais
+uva
 patate
 
-0,5
+0,02
 
 Aldicarb
 
@@ -863,16 +869,14 @@ semi di cotone
 
 5
 
-Valore di Valore
-tolleranza limite
-mg/kg
-mg/kg
+0,5
 
 0,05
 
 6
 Osservazioni
 
+v. metomil
 solfossido e solfone
 compresi
 solfossido e solfone
@@ -27278,7 +27282,9 @@ significato
 del torio
 Gruppo II
 Pb-210, Po-210,
-Ra-226, Ra-228, Th230, Th-232, Pa-231
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
 Radionuclidi della derrate alimentari in generale
 serie dell’uranio e
 del torio
@@ -27313,7 +27319,15 @@ artificiali
 
 50
 
+Ra–226 e
+Ra-228 non si
+applicano alle
+noci del
+Brasile
+
 5
+
+altre
 
 1
 
@@ -27322,8 +27336,6 @@ artificiali
 10
 
 12500
-
-altre
 
 817.021.23
 
