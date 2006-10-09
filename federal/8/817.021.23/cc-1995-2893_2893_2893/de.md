@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV)"
 short: "FIV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20060101-de-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20061010/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20061010-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.021.23
 
 (Fremd- und Inhaltsstoffverordnung, FIV)
-vom 26. Juni 1995 (Stand am 27. Dezember 2005)
+vom 26. Juni 1995 (Stand am 10. Oktober 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 14, 16 Absatz 2 und 48 Absatz 1 Buchstabe e der
@@ -122,42 +122,44 @@ Schweiz an.
 oder Entwicklungen nicht mehr und sind sofortige Massnahmen zum Schutz der
 Gesundheit erforderlich, so kann das Bundesamt den kantonalen Vollzugsbehörden
 bis zur Änderung der Listen befristete Weisungen erteilen. Diese sind im Schweizerischen Handelsamtsblatt zu publizieren.
+
+4
+5
+
+2
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5749).
+
+Fremd- und Inhaltsstoffverordnung
+
 Art. 6
+
+817.021.23
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 a.
 
-4
-5
-6
-
-2
-
 die Fremd- und Inhaltsstoffverordnung vom 27. Februar 19866;
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Fassung gemäss Ziff. I der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5749).
-[AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878, 1994
-2051 Art. 2]
-
-Fremd- und Inhaltsstoffverordnung
 
 b.
 
+die Liste vom 1. Juli 19817 der zulässigen Lösungsmittel für die Entcoffeinierung von Kaffee.
+
 Art. 7
 
-817.021.23
-
-die Liste vom 1. Juli 19817 der zulässigen Lösungsmittel für die Entcoffeinierung von Kaffee.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
+6
 7
 
+[AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878,
+1994 2051 Art. 2]
 [AS 1981 969]
 
 3
@@ -234,7 +236,8 @@ des Krauts und anhaftender Erde
 (falls vorhanden)
 
 Fassung gemäss Ziff. II der V des EDI vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5749).
+(AS 2005 5749). Bereinigt gemäss Ziff. I der V des BAG vom 29. Sept. 2006
+(AS 2006 4099).
 
 Fremd- und Inhaltsstoffverordnung
 
@@ -27865,7 +27868,9 @@ Bedeutung
 Thoriumreihe
 Gruppe II
 Pb-210, Po-210,
-Ra-226, Ra-228, Th230, Th-232, Pa-231
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
 Radionuklide der
 Lebensmittel allgemein
 Uran- und
@@ -27892,6 +27897,11 @@ Lebensmittel von geringer
 Bedeutung
 Strontiumisotope
 Lebensmittel allgemein
+Strontiumisotope
+
+158
+
+flüssige Lebensmittel
 
 10
 
@@ -27899,7 +27909,14 @@ Lebensmittel allgemein
 
 50
 
+Ra-226 und
+Ra-228 gelten
+nicht für
+Paranüsse
+
 5
+
+übrige
 
 1
 
@@ -27913,31 +27930,13 @@ Lebensmittel allgemein
 
 750
 
-Strontiumisotope
-
-flüssige Lebensmittel
-
 1
 
 125
 
-Strontiumisotope
-
-Säuglingsanfangsnahrung
-
-1
-
-75
-
-158
-
-übrige
-
 insbesondere
 Sr-90
 übrige;
-insbesondere
-Sr-90
 insbesondere
 Sr-90
 insbesondere
@@ -27969,6 +27968,17 @@ Grenzwert
 Bq/kg
 
 Bemerkungen
+
+Strontiumisotope
+
+Säuglingsanfangsnahrung
+
+1
+
+75
+
+insbesondere
+Sr-90
 
 Tritium
 
