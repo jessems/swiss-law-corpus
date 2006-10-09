@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/123822/it"
+version: "2006-10-10"
+source: "https://www.lexfind.ch/tolv/123824/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -49,14 +49,11 @@ DE conc. l’accordo sottoscritto tra l’Istituto Radiologico Collegiata, Belli
 assicuratori malattia (FTAM), Bellinzona - 18 dicembre 2001 (BU 2002, 53).
 DE conc. la convenzione sottoscritta tra il NL Neolab SA, Novazzano e la Federazione ticinese degli
 assicuratori malattia (FTAM), Bellinzona - 22 gennaio 2002 (BU 2002, 72).
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Santa Croce, Orselina e santésuisse Ticino, Bellinzona
-- 23 aprile 2002 (BU 2002, 135).
 DE conc. l’accordo tariﬀale sottoscritto tra la Fondazione San Donato, Intragna e santésuisse Ticino,
 Bellinzona - 23 aprile 2002 (BU 2002, 138).
-
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica San Rocco, Lugano e santésuisse Ticino, Bellinzona 25 giugno 2002 (BU 2002, 250).
 DE conc. la convenzione sottoscritta tra la Conferenza cantonale dei servizi di assistenza e cura a domicilio
 (CCSACD) e santésuisse Ticino, Bellinzona - 25 giugno 2002 (BU 2002, 251).
+
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica al Parco SA, Lugano e santésuisse Ticino, Bellinzona 18 luglio 2002 (BU 2002, 319).
 DE conc. la tariﬀa provvisionale LAMal applicabile nell’assicurazione obbligatoria delle cure medicosanitarie (assicurazione di base) per degenze presso l’Ars Medica Clinic, Gravesano e la Clinica Sant’Anna,
 Sorengo - 23 luglio 2002 (BU 2002, 325).
@@ -86,15 +83,11 @@ DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica psichi
 e santésuisse Ticino, Bellinzona - 9 dicembre 2003 (BU 2004, 85).
 DE conc. l’accordo cantonale di adesione alla Convenzione quarto TarMed tra l’Ordine dei Medici del
 Cantone Ticino (OMCT), Rivera e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 2003, 469).
-DE conc. l’accordo cantonale di adesione al TarMed tra l’Ente ospedaliero cantonale (EOC), Bellinzona e
-santésuisse Ticino, Bellinzona, e relativa adesione dell’Organizzazione sociopsichiatrica cantonale (OSC),
-Mendrisio - 23 dicembre 2003 (BU 2003, 498); modifica: 3 febbraio 2004 (BU 2004, 52 e 73).
 DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso le cliniche private facenti
 parte dell’Associazione cliniche private ticinesi (ACPT) - 23 dicembre 2003 (BU 2004, 2); modiﬁca: 3
 febbraio 2004 (BU 2004, 51).
 DE conc. l’accordo tariﬀale sottoscritto tra la Conferenza cantonale dei servizi di assistenza e cura a
 domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 2004, 87).
-
 DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso il Cardiocentro Ticino
 (CCT) - 26 maggio 2004 (BU 2004, 237).
 DE conc. la convenzione sottoscritta tra il LAS Laboratorio di analisi speciali chimico-cliniche SA,
@@ -102,6 +95,7 @@ Breganzona e santésuisse Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 265).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone anziane Santa
 Lucia, Arzo e santésuisse Ticino, Bellinzona - 26 maggio 2004 (BU 2004, 283).
 DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
+
 relativi allegati, sottoscritti tra il Consorzio Casa per persone anziane di Riviera, Claro e santésuisse Ticino,
 Bellinzona - 6 luglio 2004 (BU 2004, 337).
 DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti degli appartamenti protetti, e i relativi
@@ -117,8 +111,6 @@ DE conc. la convenzione e i relativi allegati sottoscritti tra la Humaine Clinic
 santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 87).
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Fondazione Giorgio Varini, Orselina e santésuisse
 Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 94).
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Santa Croce, Orselina e santésuisse Ticino, Bellinzona
-- 11 gennaio 2005 (BU 2005, 95).
 DE conc. le convenzioni per la retribuzione delle prestazioni ambulatoriali eseguite presso gli istituti di cura
 privati ad eccezione di quanto previsto nell’accordo cantonale TarMed, sottoscritte tra gli istituti e
 santésuisse Ticino, Bellinzona - 11 gennaio 2005 (BU 2005, 97).
@@ -134,16 +126,8 @@ santésuisse Ticino, Belinzona - 5 luglio 2005 (BU 2005, 286).
 DE conc. la convenzione per la retribuzione delle prestazioni ambulatoriali eseguite presso gli istituti
 dell’Ente ospedaliero cantonale (EOC) ad eccezione di quanto previsto nell’accordo cantonale TarMed,
 sottoscritta tra l’EOC e santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 291).
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Luganese, sede di Moncucco, Lugano e santésuisse
-Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 295).
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Luganese SA, sede di San Rocco, Lugano e
-santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 299).
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Viarnetto SA, Pregassona e santésuisse Ticino,
 Bellinzona - 5 luglio 2005 (BU 2005, 300).
-
-DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Sant’Anna, Sorengo e santésuisse Ticino, Bellinzona 5 luglio 2005 (BU 2005, 302).
-DE conc. l’accordo tariﬀale sottoscritto tra la Ars Medica Clinic, Gravesano e santésuisse Ticino, Bellinzona
-- 5 luglio 2005 (BU 2005, 307).
 DE conc. gli accordi tariﬀali sottoscritti tra gli istituti medicalizzati per persone anziane e santésuisse Ticino,
 Bellinzona, per gli anni 2005 e 2006 - 5 luglio 2005 (BU 2005, 311).
 DE conc. la convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e santésuisse per il sistema di
@@ -156,11 +140,26 @@ DE conc. la convenzione e i relativi allegati per la retribuzione delle prestazi
 abitativo ricreativo e di lavoro (CARL) dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 30
 maggio 2006 (BU 2006, 241).
 DE conc. l’accordo addizionale sottoscritto tra l’Associazione Valmaggese Casa anziani, Centro
-sociosanitario di Vallemaggia, Cevio e santésuisse, per il reparto denominato ad alto contenuto sanitario 30 maggio 2006 (BU 2006, 245).
+sociosanitario di Vallemaggia, Cevio e santésuisse, per il reparto denominato ad alto contenuto sanitario -
+
+30 maggio 2006 (BU 2006, 245).
 DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
 relativi allegati, sottoscritti tra la Casa per anziani Greina, Bellinzona e santésuisse - 30 maggio 2006 (BU
 2006, 248).
 DE conc. l’accordo addizionale sottoscritto tra il Consorzio Casa per persone anziane Santa Lucia, Arzo e
 santésuisse, per il reparto denominato ad alto contenuto sanitario - 30 maggio 2006 (BU 2006, 253).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Santa Croce, Orselina e santésuisse 11 luglio 2006 (BU 2006, 347).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Ars Medic Clinic, Gravesano e santésuisse - 11
+luglio 2006 (BU 2006, 361).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di Moncucco,
+Lugano e santésuisse - 11 luglio 2006 (BU 2006, 369).
+DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Luganese SA, sede di San Rocco,
+Lugano e santésuisse - 11 luglio 2006 (BU 2006, 377).
+DE conc. l’accordo sul valore del punto TarMed tra gli istituti dell’Ente ospedaliero cantonale (EOC),
+Bellinzona, l’Organizzazione sociopsichiatrica cantonale (OSC), Mendrisio e santésuisse - 22 agosto 2006
+(BU 2006, 408).
+DE conc. la modiﬁca dell’Allegato 2 alla convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e
+santésuisse, per il sistema di fatturazione secondo APDRG e per le tariﬀe di riabilitazione - 10 ottobre 2006
+(BU 2006, 484).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
 della legislazione e delle pari opportunità a Bellinzona - tel. 091/814.30.10.
