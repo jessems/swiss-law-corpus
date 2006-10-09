@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Convention du 22 juillet 1964 relative à l'élaboration d'une Pharmacopée européenne"
 lang: "fr"
-version: "2003-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20030919/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20030919-fr-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20061010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20061010-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19641
 Instrument de ratification déposé par la Suisse le 6 octobre 1965
 Entrée en vigueur pour la Suisse le 8 mai 19742
 
-(Etat le 3 février 2004)
+(Etat le 31 octobre 2006)
 
 Les Gouvernements du Royaume de Belgique, de la République Française, de la République Fédérale d’Allemagne, de la République Italienne, du Grand-Duché
 de Luxembourg, du Royaume des Pays-Bas, de la Confédération Suisse et du
@@ -60,7 +60,7 @@ La Suisse n’est pas partie à ce traité.
 
 0.812.21
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Convaincus qu’il est souhaitable et nécessaire d’harmoniser les spécifications des
 substances médicamenteuses qui, en tant que telles ou sous forme de préparations
@@ -160,7 +160,7 @@ Nouvelle teneur selon l’art. 2 du Prot. du 16 nov. 1989, en vigueur depuis le 
 0.812.21
 Art. 78
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 Décisions de la Commission
 
@@ -257,7 +257,7 @@ Anciennement par. 3.
 
 0.812.21
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
 3. Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce
 qui concerne tout territoire désigné dans cette déclaration, aux conditions prévues
@@ -318,9 +318,9 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 0.812.21
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire
 
-Champ d’application de la convention le 19 septembre 2003
+Champ d’application le 10 octobre 200613
 Etats parties
 
 Ratification
@@ -330,6 +330,7 @@ Allemagne
 Autriche
 Belgique
 Bosnie et Herzégovine
+Bulgarie
 Chypre
 Communauté européenne
 (CE/UE/CEE)
@@ -345,47 +346,53 @@ Irlande
 Islande
 Italie
 Lettonie
+Lituanie
 Luxembourg
 Macédoine
+Malte
+Monténégro
 Norvège
 Pays-Bas
 Antilles néerlandaises
 Arubaa
 Suriname
+Pologne
 Portugal
 République tchèque
 Roumanie
 Royaume-Uni
 Ile de Man
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Suède
-Suisse
-Turquie
 
 20 décembre
 11 juillet
 26 juin
 29 décembre
+22 septembre
 7 décembre
 
 1973
 1978 A
 1969
 1994 A
+2004 A
 1976 A
 
 8 mai
 12 octobre
 8 mai
 30 mars
+23 décembre
 8 mars
 
 1974
 1978
 1974
 1995
+2004
 1977
 
 21 juin
@@ -401,13 +408,17 @@ Turquie
 10 juin
 7 février
 6 mars
+6 août
 25 mai
 30 mars
+4 octobre
+28 février
 21 août
 3 février
 3 février
 24 décembre
 3 février
+20 septembre
 21 avril
 19 mars
 23 juin
@@ -417,8 +428,6 @@ Turquie
 3 novembre
 7 janvier
 6 février
-6 octobre
-22 novembre
 
 1994 A
 1994 A
@@ -433,13 +442,17 @@ Turquie
 1975 A
 1974
 2002 A
+2004 A
 1967
 1994 A
+2004 A
+2001 A
 1975 A
 1967
 1967
 1985
 1967
+2006 A
 1989 A
 1998 A
 2003 A
@@ -449,8 +462,6 @@ Turquie
 1995 A
 1993 A
 1975 A
-1965
-1993 A
 
 22 septembre
 15 décembre
@@ -465,13 +476,17 @@ Turquie
 11 septembre
 8 mai
 7 juin
+7 novembre
 8 mai
 1er juillet
+5 janvier
+6 juin
 22 novembre
 8 mai
 8 mai
 1er janvier
 8 mai
+21 décembre
 22 juillet
 20 juin
 24 septembre
@@ -481,8 +496,6 @@ Turquie
 4 février
 8 avril
 7 mai
-8 mai
-23 février
 
 1994
 1994
@@ -497,13 +510,17 @@ Turquie
 1975
 1974
 2002
+2004
 1974
 1994
+2005
+2006
 1975
 1974
 1974
 1986
 1974
+2006
 1989
 1998
 2003
@@ -513,24 +530,49 @@ Turquie
 1996
 1993
 1975
-1974
-1994
 
-*
-a
+13
 
 8
 
 Entrée en vigueur
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+0.812.21
+
+Elaboration d’une Pharmacopée européenne
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Suisse
+Turquie
+
+6 octobre
+22 novembre
+
+*
+a
+
+Entrée en vigueur
+
+1965
+1993 A
+
+8 mai
+23 février
+
+1974
+1994
+
 Déclaration, voir ci-après.
 Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
 autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
 fonctionnement des relations constitutionnelles internes au sein du Royaume.
-
-Elaboration d’une Pharmacopée européenne
-
-0.812.21
 
 Déclaration
 Danemark
@@ -543,4 +585,4 @@ s’appliquera pas aux îles Féroé.
 
 10
 
-Substances thérapeutiques
+Substances thérapeutiques. Matériel médical et de laboratoire

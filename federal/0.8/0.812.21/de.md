@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Übereinkommen vom 22. Juli 1964 über die Ausarbeitung einer Europäischen Pharmakopöe"
 lang: "de"
-version: "2003-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20030919/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20030919-de-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20061010/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20061010-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19642
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Oktober 1965
 In Kraft getreten für die Schweiz am 8. Mai 19743
 
-(Stand am 3. Februar 2004)
+(Stand am 31. Oktober 2006)
 
 Die Regierungen des Königreichs Belgien, der Französischen Republik,
 der Bundesrepublik Deutschland, der Italienischen Republik, des Grossherzogtums
@@ -319,7 +319,6 @@ Ausarbeitung einer Europäischen Pharmakopöe – Übereink.
 0.812.21
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-
 Geschehen zu Strassburg, am 22. Juli 1964, in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer einzigen Urschrift, die
 im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates
@@ -333,7 +332,7 @@ beglaubigte Abschriften.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich des Übereinkommens am 19. September 2003
+Geltungsbereich am 10. Oktober 200614
 Vertragsstaaten
 
 Ratifikation
@@ -341,6 +340,7 @@ Beitritt (B)
 
 Belgien
 Bosnien und Herzegowina
+Bulgarien
 Dänemark*
 Deutschland
 Estland
@@ -354,18 +354,22 @@ Island
 Italien
 Kroatien
 Lettland
+Litauen
 Luxemburg
+Malta
 Mazedonien
-Niederlande*
-Aruba
+Montenegro
+Niederlande
+Arubaa
 Niederländische Antillen
 Norwegen
 Österreich
+Polen
 Portugal
 Rumänien
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
@@ -374,28 +378,31 @@ Türkei
 Ungarn
 Vereinigtes Königreich
 Insel Man
-Zypern
 
 26. Juni
 29. Dezember
+22. September
 18. April
 20. Dezember
 16. Januar
 
 1969
 1994 B
+2004 B
 1975 B
 1973
 2002 B
 
 8. Mai
 30. März
+23. Dezember
 19. Juli
 8. Mai
 17. April
 
 1974
 1995
+2004
 1975
 1974
 2002
@@ -409,13 +416,17 @@ Zypern
 7. Februar
 14. September
 6. März
+6. August
 25. Mai
+4. Oktober
 30. März
+28. Februar
 3. Februar
 24. Dezember
 3. Februar
 21. August
 11. Juli
+20. September
 21. April
 23. Juni
 6. Februar
@@ -429,7 +440,6 @@ Zypern
 9. Juni
 4. Dezember
 30. Juni
-7. Dezember
 
 1994 B
 1982 B
@@ -440,13 +450,17 @@ Zypern
 1974
 1994 B
 2002 B
+2004 B
 1967
+2004 B
 1994 B
+2001 B
 1967
 1985
 1967
 1975 B
 1978 B
+2006 B
 1989 B
 2003 B
 1975 B
@@ -460,7 +474,6 @@ Zypern
 1999 B
 1970
 1978
-1976 B
 
 22. September
 4. September
@@ -471,13 +484,17 @@ Zypern
 8. Mai
 15. Dezember
 7. Juni
+7. November
 8. Mai
+5. Januar
 1. Juli
+6. Juni
 8. Mai
 1. Januar
 8. Mai
 22. November
 12. Oktober
+21. Dezember
 22. Juli
 24. September
 7. Mai
@@ -491,7 +508,6 @@ Zypern
 10. September
 8. Mai
 3. Juli
-8. März
 
 1994
 1982
@@ -502,13 +518,17 @@ Zypern
 1974
 1994
 2002
+2004
 1974
+2005
 1994
+2006
 1974
 1986
 1974
 1975
 1978
+2006
 1989
 2003
 1975
@@ -522,28 +542,49 @@ Zypern
 1999
 1974
 1978
-1977
 
-*
+14
 
 8
 
-Erklärungen siehe hiernach.
+Inkrafttreten
 
-In-Kraft-Treten
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+0.812.21
 
 Ausarbeitung einer Europäischen Pharmakopöe – Übereink.
 
-0.812.21
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+7. Dezember
+
+*
+a
+
+Inkrafttreten
+
+1976 B
+
+8. März
+
+1977
+
+Erklärungen siehe hiernach.
+Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
+die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
+nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
 
 Erklärungen
 Dänemark
 Die dänische Regierung erklärt, dass das Übereinkommen bis zu einem späteren
 Beschluss nicht für die Färöer-Inseln gilt.
-Niederlande
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese
-Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb
-des Königreichs der Niederlande.
 
 9
 

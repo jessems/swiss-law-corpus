@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Convenzione del 22 luglio 1964 concernente l'elaborazione d'una Farmacopea europea"
 lang: "it"
-version: "2003-09-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20030919/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20030919-it-pdf-a.pdf"
+version: "2006-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20061010/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20061010-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 dicembre 19642
 Ratificata dalla Svizzera con strumento depositato il 6 ottobre 1965
 Entrata in vigore per la Svizzera l’8 maggio 19743
 
-(Stato 3 febbraio 2004)
+(Stato 31 ottobre 2006)
 
 I Governi del Regno del Belgio, della Repubblica Francese, della Repubblica Federale di Germania, della Repubblica Italiana, del Gran Ducato del Lussemburgo, del
 Regno dei Paesi Bassi, della Confederazione Svizzera, del Regno Unito di Gran
@@ -161,7 +161,7 @@ tre quarti dei votanti. Per queste decisioni, a partire dall’entrata in vigore
 8
 9
 
-Nuova espressione giusta l’art. 1o del prot. del 16 nov. 1989, in vigore per la Svizzera dal
+Nuova espressione giusta l’art. 1 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
 1o nov. 1992 (RU 1993 1046).
 Nuovo testo giusta l’art. 2 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
 1o nov. 1992 (RU 1993 1046).
@@ -266,11 +266,7 @@ concerne ogni territorio menzionatovi, osservando le condizioni stabilite
 nell’articolo 14.
 4.12 I paragrafi 1, 2 e 3 si applicheranno mutatis mutandis alla Comunità economica
 europea.
-Art. 14
 
-Durata
-
-1. La presente convenzione resterà in vigore per tempo illimitato.
 11
 12
 
@@ -282,9 +278,13 @@ Introdotto dall art. 6 del prot. 16 nov. 1989, in vigore per la Svizzera dal 1o 
 5
 
 0.812.21
+Art. 14
 
 Sostanze terapeutiche
 
+Durata
+
+1. La presente convenzione resterà in vigore per tempo illimitato.
 2. Ogni Parte però, in quanto la concerne, potrà disdirla mediante notificazione al
 Segretario generale del Consiglio d’Europa.
 3. La disdetta diverrà effettiva sei mesi dopo la consegna della notificazione al
@@ -325,7 +325,7 @@ d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà copi
 
 L’elaborazione d’una Farmacopea europea – Conv.
 
-Campo d'applicazione della convenzione il 19 settembre 2003
+Campo d'applicazione il 10 ottobre 200613
 Stati partecipanti
 
 Ratifica
@@ -334,9 +334,9 @@ Adesione (A)
 Austria
 Belgio
 Bosnia e Erzegovina
+Bulgaria
 Cipro
-Comunità europea
-(CE/UE/CEE)
+Comunità europea (CE/UE/CEE)
 Croazia
 Danimarca*
 Estonia
@@ -348,47 +348,33 @@ Irlanda
 Islanda
 Italia
 Lettonia
+Lituania
 Lussemburgo
 Macedonia
+Malta
+Montenegro
 Norvegia
 Paesi Bassi
 Antille olandesi
 Arubaa
-Suriname
+Polonia
 Portogallo
 Regno Unito
 Isola di Man
 Repubblica Ceca
 Romania
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
 Svizzera
-Turchia
-Ungheria
 
 11 luglio
 26 giugno
 29 dicembre
+22 settembre
 7 dicembre
-
-1978 A
-1969
-1994 A
-1976 A
-
-12 ottobre
-8 maggio
-30 marzo
-8 marzo
-
-1978
-1974
-1995
-1977
-
 21 giugno
 14 settembre
 18 aprile
@@ -401,13 +387,16 @@ Ungheria
 10 giugno
 7 febbraio
 6 marzo
+6 agosto
 25 maggio
 30 marzo
+4 ottobre
+28 febbraio
 21 agosto
 3 febbraio
 3 febbraio
 24 dicembre
-3 febbraio
+20 settembre
 21 aprile
 4 dicembre
 30 giugno
@@ -419,9 +408,16 @@ Ungheria
 7 maggio
 6 febbraio
 6 ottobre
-22 novembre
-9 giugno
 
+13
+
+Entrata in vigore
+
+1978 A
+1969
+1994 A
+2004 A
+1976 A
 1994 A
 1994 A
 1975 A
@@ -434,13 +430,16 @@ Ungheria
 1975 A
 1974
 2002 A
+2004 A
 1967
 1994 A
+2004 A
+2001 A
 1975 A
 1967
 1967
 1985
-1967
+2006 A
 1989 A
 1970
 1978
@@ -452,9 +451,12 @@ Ungheria
 1987 A
 1975 A
 1965
-1993 A
-1999 A
 
+12 ottobre
+8 maggio
+30 marzo
+23 dicembre
+8 marzo
 22 settembre
 15 dicembre
 19 luglio
@@ -467,13 +469,16 @@ Ungheria
 11 settembre
 8 maggio
 7 giugno
+7 novembre
 8 maggio
 1° luglio
+5 gennaio
+6 giugno
 22 novembre
 8 maggio
 8 maggio
 1° gennaio
-8 maggio
+21 dicembre
 22 luglio
 8 maggio
 3 luglio
@@ -485,9 +490,12 @@ Ungheria
 8 agosto
 7 maggio
 8 maggio
-23 febbraio
-10 settembre
 
+1978
+1974
+1995
+2004
+1977
 1994
 1994
 1975
@@ -500,13 +508,16 @@ Ungheria
 1975
 1974
 2002
+2004
 1974
 1994
+2005
+2006
 1975
 1974
 1974
 1986
-1974
+2006
 1989
 1974
 1978
@@ -518,25 +529,45 @@ Ungheria
 1987
 1975
 1974
-1994
-1999
 
-*
-
-a
-
-Entrata in vigore
-
-Dichiarazione, vedi qui appresso
-Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 7
 
 0.812.21
 
 Sostanze terapeutiche
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Turchia
+Ungheria
+
+22 novembre
+9 settembre
+
+*
+a
+
+Entrata in vigore
+
+1993 A
+1999 A
+
+23 febbraio
+10 settembre
+
+1994
+1999
+
+Dichiarazione, vedi qui appresso.
+Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
+l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
+unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 Dichiarazione
 Danimarca
