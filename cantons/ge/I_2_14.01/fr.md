@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177095/fr"
+version: "2006-10-12"
+source: "https://www.lexfind.ch/tolv/177096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -30,35 +30,33 @@ Le présent règlement arrête les dispositions d'application du concordat et de
 Art. 2 Département
 1 Le département des institutions (2) (ci-après : le département) est chargé de l'application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
-a) nommer les membres de la commission d'examen pour les entreprises de sécurité (art. 8, al. 2, du concordat);
-b) nommer les membres de la commission d'examen pour les tests d'aptitude des conducteurs de chiens (art. 10A, al. 2 et 3, du concordat); (1)
-c) prendre les mesures administratives (art. 13 du concordat) et infliger les amendes administratives (art. 4 de la loi);
-d) communiquer les décisions de retrait d'autorisation aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (1)
-Art. 3 Service des autorisations et patentes
-Le service des autorisations et patentes (ci-après : le service) est compétent pour :
-a) délivrer les autorisations d'exploiter et les autorisations d'engager du personnel (art. 8 et 9 du concordat); (1)
-b) organiser les examens portant sur la connaissance de la profession d'agent de sécurité et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2 du
+a) délivrer les autorisations d'exploiter et les autorisations d'engager du personnel (art. 8 et 9 du concordat);
+b) nommer les membres de la commission d'examens pour les entreprises de sécurité (art. 8, al. 2, du concordat);
+c) nommer les membres de la commission d'examens pour les tests d'aptitude des conducteurs de chiens (art. 10A, al. 2 et 3, du concordat);
+d) prendre les mesures administratives (art. 13 du concordat) et infliger les amendes administratives (art. 4 de la loi);
+e) communiquer les décisions de refus et de retraits d'autorisations aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (3)
+Art. 3 (3)
+Art. 4 (3) Police cantonale
+La police cantonale, soit pour elle, le service des armes, explosifs et autorisations, est compétente pour :
+a) donner son préavis au département sur les demandes d'autorisations d'exploiter et les demandes d'autorisation d'engager du personnel (art. 8 et 9 du concordat);
+b) organiser les examens portant sur la connaissance de la profession d'agent de sécurité et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2, du
 concordat);
-c) recevoir les communications des entreprises de sécurité sur toute modification de l'état de leur personnel, sur tout fait pouvant justifier le retrait d'une autorisation et sur
+c) assurer le secrétariat de la commission d'examen pour les entreprises de sécurité visée à l'article 5 du présent règlement;
+d) délivrer les autorisations d'exercer (art. 10, al. 1, du concordat);
+e) reconnaître les autorisations ou certificats de capacité délivrés par les cantons non concordataires (art. 10, al. 3, du concordat);
+f) délivrer les autorisations de conducteur de chiens (art. 10A, al. 1, du concordat);
+g) organiser les tests d'aptitude pour les conducteurs de chiens, conformément aux directives de la commission concordataire (art. 10A, al. 2 et 3, du concordat);
+h) reconnaître les attestations d'aptitude ou autorisations déjà délivrées aux maîtres-chiens (art. 10A, al. 4, du concordat);
+i) recevoir les communications des entreprises de sécurité sur toute modification de l'état de leur personnel, sur tout fait pouvant justifier le retrait d'une autorisation, et sur
 l'exploitation d'une succursale (art. 11 du concordat);
-d) assurer le secrétariat de la commission d'examen pour les entreprises de sécurité, visée à l'article 5 du présent règlement;
-e) communiquer les décisions de refus d'autorisation aux autorités compétentes des autres cantons concordataires (art. 14, al. 1 bis, du concordat). (1)
-Art. 4 (1) Police cantonale
-La police cantonale, soit pour elle, le commissariat de police, est compétente pour :
-a) donner son préavis au service sur les demandes d'autorisation d'exploiter et les demandes d'autorisation d'engager du personnel;
-b) délivrer les autorisations d'exercer (art. 10, al. 1, du concordat);
-c) reconnaître les autorisations ou certificats de capacité délivrés par les cantons non concordataires (art. 10, al. 3, du concordat);
-d) délivrer les autorisations de conducteur de chiens (art. 10A, al. 1, du concordat);
-e) organiser les tests d'aptitude pour les conducteurs de chiens, conformément aux directives de la commission concordataire (art. 10A, al. 2 et 3, du concordat);
-f) reconnaître les attestations d'aptitude ou autorisations déjà délivrées aux maîtres-chiens (art. 10A, al. 4, du concordat);
-g) recevoir des autorités judiciaires des cantons concordataires les décisions et jugements pénaux rendus ainsi que toute information sur la procédure pénale en cours
-concernant les personnes soumises au concordat (art. 11B, al. 1, du concordat);
-h) délivrer les autorisations limitées dans le temps lorsqu'il s'agit d'une manifestation déterminée (art. 12, al. 2, du concordat);
-i) recevoir des autorités compétentes d'autres cantons concordataires et communiquer à celles-ci tout fait pouvant entraîner le refus ou le retrait de l'autorisation ainsi que toute
+j) recevoir des autorités judiciaires des cantons concordataires les décisions et jugement pénaux rendus, ainsi que toute information sur la procédure pénale en cours concernant
+les personnes soumises au concordat (art. 11B, al. 1, du concordat);
+k) délivrer les autorisations limitées dans le temps, lorsqu'il s'agit d'une manifestation déterminée (art. 12, al. 2, du concordat);
+l) recevoir des autorités compétentes d'autres cantons concordataires et communiquer à celles-ci tout fait pouvant entraîner le refus ou le retrait de l'autorisation ainsi que toute
 autre décision prise à l'encontre d'une personne soumise au concordat (art. 14, al. 1, du concordat);
-j) approuver le matériel et les uniformes utilisés par les agents de sécurité (art. 18 à 20 du concordat);
-k) contrôler régulièrement l'activité des entreprises de sécurité et des agents de sécurité ainsi que les centrales d'alarme, notamment le respect des dispositions concernant la
-légitimation, la publicité, le port d'arme et l'utilisation des chiens.
+m) approuver le matériel et les uniformes utilisés par les agents de sécurité (art. 18 à 20 du concordat);
+n) contrôler régulièrement l'activité des entreprises de sécurité et des agents de sécurité, ainsi que les centrales d'alarme, notamment le respect des dispositions concernant la
+légitimation, la publicité, le port d'armes et l'utilisation des chiens.
 Art. 5 Commission d'examen pour les entreprises de sécurité
 1 La commission d'examen pour les entreprises de sécurité (ci-après : la commission d'examen) est composée de deux membres titulaires et de deux membres suppléants, nommés
 pour une période de quatre ans.
@@ -71,10 +69,10 @@ Chapitre II
 Art. 6 (1)
 
 Chapitre III Procédure d'autorisation
-Art. 7 (1) Requêtes
-Les demandes d'autorisations d'exploiter (art. 8 du concordat), d'engager du personnel (art. 9 du concordat), d'exercer (art. 10 du concordat) et d'utiliser un chien (art. 10A du
-concordat), ainsi que les demandes d'autorisation limitées dans le temps (art. 12, al. 2, du concordat) doivent être adressées à l'autorité compétente désignée aux articles 3 et 4 du
-présent règlement, au moyen de la formule prévue à cet effet et accompagnées des pièces indiquées.
+Art. 7 (3) Requêtes
+Les demandes d'autorisation d'exploiter (art. 8 du concordat), d'engager du personnel (art. 9 du concordat), d'exercer (art. 10 du concordat) et d'utiliser un chien (art. 10A du
+concordat), ainsi que les demandes d'autorisation limitées dans le temps (art. 12, al. 2, du concordat) doivent être adressées au service des armes, explosifs et autorisations, au moyen
+de la formule prévue à cet effet et accompagnées des pièces indiquées.
 Art. 8 (1)
 Art. 9 (1)
 Art. 10 Examen pour les chefs d'entreprises et de succursales
@@ -85,10 +83,10 @@ Art. 10 Examen pour les chefs d'entreprises et de succursales
 l'établissement arbitraire d'un fait étant assimilé à une violation du droit.
 Art. 11(1)
 Art. 12 Traitement des données concernant les personnes soumises au concordat
-1 Le service tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d'une autorisation délivrée par le canton.
+1 Le service des armes, explosifs et autorisations tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d'une autorisation délivrée par le canton. (3)
 2 Il communique régulièrement aux autorités compétentes des cantons concordataires l'état des personnes soumises au concordat et autorisées dans le canton.
 Art. 13 Emoluments
-1 Le service et le commissariat de police sont habilités à percevoir, dans les limites de leurs compétences, les émoluments suivants : (1)
+1 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments suivants : (3)
 a)
 
 octroi et renouvellement d'une autorisation d'exploiter
@@ -147,7 +145,7 @@ duplicata d'une carte de légitimation
 
 100 F
 
-2 Le service et le commissariat de police sont habilités à percevoir les émoluments prévus à l'alinéa 1 dès le dépôt de la requête et à différer l'examen de celle-ci en cas de nonpaiement.
+2 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments prévus à l'alinéa 1 dès le dépôt de la requête et à différer l'examen de celle-ci en cas de nonpaiement.(3)
 3 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
 
 Chapitre IV Dispositions finales
@@ -177,11 +175,16 @@ Entrée en vigueur
 01.09.2004
 
 30.05.2006
+04.10.2006
 
 30.05.2006
+12.10.2006
 
 Modifications :
 1. n. : 2/2d, 3/e;
 n.t. : 1°-3°cons., 2/2b, 3/a, 4, 7, 13/1;
 a. : 6, 8-9, 11
-2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
+3. n.t. : 2/2, 4, 7, 12/1, 13/1-2; a. : 3
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
