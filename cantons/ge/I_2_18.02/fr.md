@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170937/fr"
+version: "2006-10-12"
+source: "https://www.lexfind.ch/tolv/170938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ Art. 2 Département
 1 Le département des institutions (1) (ci-après : le département) est chargé de l'application du droit fédéral et cantonal en matière d'armes, d'accessoires d'armes et de munitions.
 2 Il peut organiser les examens pour la patente de commerce d'armes et ceux pour le permis de port d'arme ou les organiser en commun avec d'autres cantons. Le département
 désigne les experts officiels compétents pour l'organisation de ces examens.
-3 Il est chargé de statuer, par l'intermédiaire de son service des autorisations et patentes, en matière de patente de commerce d'armes.
+3 Il est chargé de statuer en matière de patentes de commerce d'armes. (2)
 4 Il exerce ses tâches par l'intermédiaire de la police cantonale.
 Art. 3 Police cantonale
 1 La police cantonale est, sauf disposition contraire du présent règlement, l'autorité cantonale compétente au sens de la législation fédérale sur les armes, les accessoires d'armes et
@@ -78,8 +78,13 @@ Entrée en vigueur
 01.01.1999
 
 30.05.2006
+04.10.2006
 
 30.05.2006
+12.10.2006
 
-Modification :
-1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
+2. n.t. : 2/3
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
