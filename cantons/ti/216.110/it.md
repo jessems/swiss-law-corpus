@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "216.110"
 title: "Regolamento concernente la legge sul registro fondiario"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/108692/it"
+version: "2006-10-13"
+source: "https://www.lexfind.ch/tolv/108709/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20459"
 format: "pdf"
 ---
+
+4.1.3.1.1: R concernente la legge sul registro fondiario - 1° aprile 1998
 
 4.1.3.1.1
 Regolamento
@@ -23,7 +25,8 @@ Autorità competente (art. 5 LRF)
 1
 Art. 1
 La Divisione della giustizia è l’autorità di vigilanza sul registro fondiario a norma dell’art. 953 del
-Codice civile svizzero (CCS).1)
+[1]
+Codice civile svizzero (CCS).
 2La stessa emana le direttive per l’esecuzione del presente regolamento.
 TITOLO II
 Organizzazione dell’ufficio del registro fondiario
@@ -64,35 +67,21 @@ Art. 8
 L’uﬃciale del registro fondiario deve apporre quotidianamente la propria ﬁrma nel libro giornale
 dopo l’ultima richiesta d’iscrizione presentata.
 Registro mutazioni e servitù: contenuto (art. 11 LRF)
+
 Art. 9
 Il registro delle mutazioni e servitù contiene:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-l)
-m)
-n)
-
-l’indicazione del Comune;
-il numero del documento giustificativo;
-la data d’inoltro della richiesta;
-la natura dell’atto;
-la descrizione del fondo;
-il cognome, il nome, la data di nascita, il domicilio del proprietario precedente;
-il cognome, il nome, la data di nascita, il domicilio del proprietario attuale;
-le servitù e gli oneri fondiari con l’indicazione del fondo serviente, del fondo dominante e delle parti;
-la descrizione succinta della servitù o dell’onere fondiario;
-le annotazioni;
-le menzioni;
-le osservazioni.
-
+a) l’indicazione del Comune;
+b) il numero del documento giustificativo;
+c) la data d’inoltro della richiesta;
+d) la natura dell’atto;
+e) la descrizione del fondo;
+f) il cognome, il nome, la data di nascita, il domicilio del proprietario precedente;
+g) il cognome, il nome, la data di nascita, il domicilio del proprietario attuale;
+h) le servitù e gli oneri fondiari con l’indicazione del fondo serviente, del fondo dominante e delle parti;
+i) la descrizione succinta della servitù o dell’onere fondiario;
+l) le annotazioni;
+m) le menzioni;
+n) le osservazioni.
 Registro pegni immobiliari: contenuto (art. 11 LRF)
 Art. 10
 Il registro dei pegni immobiliari contiene:
@@ -145,6 +134,7 @@ d) iscrizioni particolari
 Art. 15
 2Le società in nome collettivo e in accomandita sono rubricate sotto la denominazione "ditta" come pure
 sotto il cognome dei componenti.
+
 3Le società anonime, le società in accomandita per azioni, e le società cooperative sono rubricate sotto la
 
 denominazione "Società".
@@ -181,19 +171,14 @@ Art. 20
 Alla richiesta di rilascio di estratti dei registri mutazioni e servitù, pegni e pignoramenti immobiliari
 volta a certiﬁcare le iscrizioni riguardanti i proprietari precedenti, deve essere allegato l’estratto delle volture
 dal 1897 innanzi, compilato dall’incaricato comunale per la tenuta del catastrino censuario.
-Estratti censuari per la tenuta del registro fondiario
-(art. 20 LRF)
+Estratti per la tenuta del
+registro fondiario provvisorio
+[2]
+(estratto censuario) (art. 20 LRF)
+[3]
 Art. 21
-La forma e il contenuto dell’estratto, citato dall’articolo 20 cpv. 2 della Legge sul registro
-fondiario, sono quelle prescritte dalle norme sulla misurazione catastale.
-Lo stesso viene di regola rilasciato:
-a) dal geometra revisore per i Comuni dotati di una misurazione ufficiale;
-b)
-dal geometra operatore (progettista) o, se del caso, dal geometra della misurazione, nel periodo
-transitorio tra l’approvazione in prima istanza del nuovo riparto dei fondi di un raggruppamento e
-l’entrata in vigore della rispettiva misurazione ufficiale;
-c) dal segretario comunale per i comuni sprovvisti di mappe censuarie o dotati di vecchie misurazioni o
-misurazioni aerofotogrammetriche.
+La forma e il contenuto dell’estratto e la competenza per il suo rilascio sono quelli prescritti
+dalle norme sulla misurazione ufficiale.
 TITOLO IV
 Registro fondiario prodefinitivo e definitivo
 CAPITOLO I
@@ -209,11 +194,11 @@ Art. 23
 a) dal piano geometrico risultante dalle misurazioni provvisorie;
 b) dal libro mastro (registro dei fogli indicativi);
 c) dai seguenti registri ausiliari:
-
 1. registro dei proprietari,
 2. registro dei creditori;
 d) dal libro giornale.
 2La forma e la tenuta dei registri è regolata dal diritto federale.
+
 Menzione (art. 24 LRF)
 Art. 24
 Per ogni fondo intavolato viene iscritta nel registro fondiario la menzione “delimitazione
@@ -241,7 +226,8 @@ Art. 28
 2
 Laddove si applichi o possa essere applicato il diritto estero (art. 86 segg. legge federale sul diritto
 internazionale privato), l’uﬃciale dei registri esamina i documenti rilasciati dalle autorità estere ai ﬁni delle
-iscrizioni.2)
+[4]
+iscrizioni.
 Espropriazione per causa di pubblica utilità
 Art. 29
 In caso di espropriazione l’espropriante provvede, a proprie spese, a richiedere tutte le iscrizioni
@@ -271,12 +257,13 @@ richiesta di iscrizione, debitamente ﬁrmato dal geometra revisore, dalle parti
 di rilascio che non potrà essere superiore ad un mese.
 3L’uﬃciale del registro fondiario ritorna al geometra revisore una copia del documento munita
 dell’attestazione di avvenuta iscrizione nel registro fondiario.
-
 Classificazione e conservazione (art. 11 LRF)
 1Tutti i documenti giustiﬁcativi (richieste di iscrizione e documenti annessi) vanno muniti del
 Art. 33
 numero d’ordine corrispondente a quello dell’iscrizione nel libro giornale.
+
 2Gli stessi devono essere conservati in ordine cronologico e rilegati in appositi volumi.
+
 Attestato di iscrizione
 Art. 34
 Eseguita l’iscrizione, l’uﬃciale del registro fondiario rilascia, a richiesta degli istanti, una copia dei
@@ -331,11 +318,11 @@ Art. 41
 Comune ed al geometra revisore od assuntore tutte le mutazioni di proprietà avvenute nel mese
 precedente, nonché le servitù da rappresentare sui piani catastali.
 2Al geometra revisore o assuntore sono pure da comunicare le modiﬁcazioni e le cancellazioni dei diritti per
-
 sè stanti e permanenti di superficie e quelle riguardanti le proprietà per piani.
 CAPITOLO V
 Diritti di pegno immobiliare in caso di raggruppamento
 terreni o ricomposizione particellare
+
 Procedura (art. 6 LRF)
 Art. 42
 Il trasferimento dei diritti di pegno immobiliare, a norma dell’articolo 802 CCS, avviene secondo
@@ -393,13 +380,13 @@ misurazione uﬃciale, la documentazione e l’iscrizione dei rapporti giuridici
 essere iscritti, sono soggette a regole temporarie speciali fino all’entrata in vigore della nuova misurazione.
 Primo periodo di raggruppamento:
 a) durata
-
 Art. 49
 Il primo periodo del raggruppamento terreni inizia con l’approvazione deﬁnitiva del progetto di
 massima e termina con il decreto di immissione in possesso provvisorio dei nuovi fondi.
 b) compiti dell’ufficiale dei registri
 Art. 50
 Durante questo periodo l’uﬃciale del registro fondiario deve trasmettere l’elenco mensile delle
+
 mutazioni, servitù, oneri fondiari, annotazioni e menzioni anche al geometra assuntore.
 Menzione nel registro fondiario
 1Approvato in via deﬁnitiva il progetto di massima del raggruppamento terreni, la Sezione
@@ -446,24 +433,24 @@ Art. 56
 Salvo espressa richiesta degli interessati all’uﬃciale del registro fondiario, il trasferimento degli
 altri diritti reali limitati iscritti nel registro fondiario provvisorio avviene solo in sede di introduzione del
 registro fondiario definitivo.
-Raggruppamento terreni e registro fondiario deﬁnitivo o
-prodefinitivo
+Raggruppamento terreni e
+registro fondiario definitivo o prodefinitivo
 Art. 57
 Quando il raggruppamento terreni viene eseguito dopo l’entrata in vigore del registro fondiario
 deﬁnitivo o prodeﬁnitivo, con l’inizio del secondo periodo le richieste di iscrizione nel registro fondiario
 devono riferirsi sia alle risultanze del registro stesso sia ai dati provvisori di nuovo riparto fondi desunti da
 un estratto rilasciato dal geometra assuntore, unitamente alla copia del piano di nuovo riparto.
-Adeguamento registro fondiario deﬁnitivo o prodeﬁnitivo al
-nuovo riparto fondi:
+Adeguamento registro fondiario
+definitivo o prodefinitivo al nuovo riparto fondi:
 a) trasmissione degli atti di raggruppamento
 1Ove il nuovo riparto dei fondi venga eseguito dopo l’entrata in vigore del registro fondiario
 Art. 58
 deﬁnitivo o prodeﬁnitivo, la Sezione boniﬁche fondiarie e catasto, prima dell’approvazione deﬁnitiva del
-
 nuovo riparto dei fondi, trasmette all’ufficiale del registro fondiario i documenti di cui all’articolo 54.
 2Il piano geometrico del nuovo riparto dei fondi, riservato quanto previsto dall’art. 5 LRPT, deve essere
 aggiornato alla data di entrata in vigore del trasferimento dei diritti reali limitati.
 b) trasferimento dei diritti reali limitati
+
 1L’ufficiale del registro fondiario esegue il trasferimento dei diritti reali limitati.
 Art. 59
 2Contestualmente è data notiﬁcazione agli interessati dell’avvenuto trasferimento dei diritti reali limitati,
@@ -475,6 +462,7 @@ Le decisioni possono essere impugnate, mediante azione da proporre davanti al Pr
 dall’intimazione.
 4Ultimata la procedura, impregiudicato l’esito delle contestazioni, l’adeguamento del registro fondiario entra
 in vigore contemporaneamente all’approvazione definitiva del nuovo riparto fondi.
+
 Esenzione tasse
 Art. 60
 Tutte le modiﬁcazioni del registro fondiario previste agli articoli precedenti sono esenti da tasse e
@@ -482,8 +470,8 @@ diritti di bollo.
 TITOLO VII
 Nuova misurazione ufficiale eseguita dopo l’entrata in vigore del registro fondiario
 definitivo o registro fondiario prodefinitivo
-Adeguamento del registro fondiario deﬁnitivo e prodeﬁnitivo
-(art. 7 LRF)
+Adeguamento del registro fondiario
+definitivo e prodefinitivo (art. 7 LRF)
 1In caso di nuova misurazione uﬃciale eseguita dopo l’entrata in vigore del registro fondiario
 Art. 61
 definitivo o prodefinitivo, l’ufficiale del registro fondiario adegua i registri sulla base dei nuovi dati catastali.
@@ -521,13 +509,11 @@ a)
 nel registro fondiario provvisorio previo accertamento delle iscrizioni, annotazioni, menzioni, servitù,
 oneri fondiari, pegni e pignoramenti immobiliari esistenti sui fondi trasferiti da un Comune all’altro e loro
 sistemazione sulle nuove particelle;
-
-b)
-
-nel registro fondiario deﬁnitivo o prodeﬁnitivo, previa sistemazione di tutte le iscrizioni ﬁguranti nei fogli
+b) nel registro fondiario deﬁnitivo o prodeﬁnitivo, previa sistemazione di tutte le iscrizioni ﬁguranti nei fogli
 modificati.
 2Le relative iscrizioni sono esenti da tasse.
 3Le spese del geometra sono a carico dei Comuni interessati.
+
 Fusione o separazione di Comuni (art. 7 LRF)
 1Nel caso di fusione o di separazione di Comuni, il registro fondiario viene aggiornato a norma
 Art. 67
@@ -564,7 +550,8 @@ informazione fondiaria del Cantone Ticino) approvato dall’autorità federale c
 2Per la tenuta del registro automatizzato valgono le disposizioni di cui agli articoli 111 e seguenti del RRF.
 3
 Le quote relative a comproprietà di coniugi, di posti di parcheggio, di strade, di piazzali e simili non sono
-intavolate nel registro fondiario come fondi.3)
+[5]
+intavolate nel registro fondiario come fondi.
 Istruzioni particolari sulla tenuta
 Art. 73
 L’autorità di vigilanza sul registro fondiario redige le istruzioni relative alle tecniche di iscrizione
@@ -581,24 +568,25 @@ I geometri revisori hanno diritto all’accesso diretto ai dati informatizzati d
 limiti previsti dall’articolo 111m cpv. 1 del RRF.
 2
 La Divisione della giustizia, sentito il preavviso tecnico del Centro sistemi informativi, autorizza l’accesso ai
-dati alle persone e alle autorità menzionate dal diritto federale.4)
+[6]
+dati alle persone e alle autorità menzionate dal diritto federale.
 3
 L’autorità di vigilanza sul registro fondiario emana le disposizioni per l’accesso ai dati.
-Richiesta di iscrizione a RF inoltrate per il tramite del sistema
-informatico
+Richiesta di iscrizione a RF inoltrate per il
+tramite del sistema informatico
 1Le richieste di iscrizione possono essere inoltrate dall’istante mediante invio diretto dei dati nel
 Art. 76
-
 sistema informatico cantonale del registro fondiario.
 2E’ competenza dell’autorità di vigilanza sul registro fondiario emanare speciali direttive sul contenuto e la
 forma delle richieste nonché sulle modalità di immissione.
 3L’iscrizione nel giornale della richiesta inoltrata per mezzo del sistema informatico cantonale (in linea) ha
+
 luogo soltanto al momento in cui è pervenuta all’Uﬃcio dei registri un’istanza scritta, datata e ﬁrmata dal
 richiedente contenente l’esatta riproduzione dei dati introdotti.
 4I dati introdotti nel sistema informatico cantonale del registro fondiario non ancora iscritti nel libro giornale
 sono accessibili per consultazione unicamente all’autore della richiesta.
-Aggiornamento dello stato descrittivo dei fondi (variazione di
-colture) e relativi valori di stima
+Aggiornamento dello stato descrittivo dei
+fondi (variazione di colture) e relativi valori di stima
 1I geometri revisori e l’Uﬃcio cantonale di stima aggiornano direttamente i dati di loro
 Art. 77
 competenza contenuti nel registro fondiario informatizzato.
@@ -650,11 +638,11 @@ creditore, del debitore e dell’importo.
 2Gli interessati sono invitati a voler notiﬁcare all’uﬃciale del registro fondiario, entro il termine di tre mesi
 dalla pubblicazione della grida, lo stato attuale delle ipoteche presentando la prova dell’esistenza del
 rapporto di debito e un’istanza di subingresso di creditore.
-
 b) cancellazioni a istanza di parte
 Art. 86
 Le ipoteche divenute senza oggetto per l’estinzione dei crediti o dei diritti garantiti devono essere
 cancellate su istanza degli interessati da presentare al competente ufficio dei registri.
+
 c) comunicazioni all’ufficio del
 registro fondiario federale
 Art. 87
@@ -664,8 +652,10 @@ d) mancata notificazione
 Art. 88
 Nel caso in cui non sia pervenuta nessuna notiﬁcazione, le rispettive iscrizioni non sono trascritte
 nel nuovo registro.
-Formulario dei diritti reali trascritti d’ufficio 5)
-Art. 896)
+[7]
+Formulario dei diritti reali trascritti d’ufficio
+[8]
+Art. 89
 L’Uﬃcio del registro fondiario federale provvede alla compilazione di un formulario “dei diritti
 reali” in cui sono riportati d’ufficio i seguenti dati:
 a) l’intestazione del fondo deducibile dagli atti della misurazione in vigore;
@@ -679,8 +669,8 @@ c)
 i diritti reali limitati iscritti nel registro fondiario provvisorio preventivamente epurati, quelli costituiti
 durante la procedura di raggruppamento dei terreni, quelli accertati durante l’esecuzione della
 misurazione ufficiale come pure quelli preesistenti notificati.
-Menzione per i fondi posti tra giurisdizioni o comprensori
-diversi
+Menzione per i fondi posti tra
+giurisdizioni o comprensori diversi
 Art. 90
 Nel caso in cui un fondo risulti situato tra giurisdizioni diverse o di comprensori di un Comune
 retti da forme diverse di registro fondiario, l’Uﬃcio del registro fondiario federale iscrive d’uﬃcio un richiamo
@@ -691,28 +681,34 @@ limitati trascritti d’ufficio
 1
 Art. 91
 L’Uﬃcio del registro fondiario federale pubblica sul Foglio uﬃciale un bando, della durata
-minima di un mese, per la verifica dei diritti reali limitati trascritti d’ufficio.7)
+[9]
+minima di un mese, per la verifica dei diritti reali limitati trascritti d’ufficio.
 2La pubblicazione deve essere ripetuta 15 giorni prima della scadenza del bando medesimo.
 3Un estratto del Foglio uﬃciale viene inviato, a cura dell’Uﬃcio del registro fondiario federale, al Municipio
 dei Comuni interessati e dei Comuni conﬁnanti che ne curano l’aﬃssione agli albi comunali nonché a tutti i
 proprietari, ai titolari di diritti personali e ai creditori ipotecari.
-b) per la notiﬁca dei diritti reali limitati preesistenti non iscritti
-a registro fondiario provvisorio
+b) per la notifica dei diritti reali limitati preesistenti
+non iscritti a registro fondiario provvisorio
 Art. 92
 Gli interessati sono diﬃdati a voler notiﬁcare davanti all’Uﬃcio del registro fondiario federale,
 entro il termine del bando, i diritti reali limitati - attivi e passivi - preesistenti all’entrata in vigore del CCS
 (1.1.1912) e produrre i relativi documenti giustificativi.
 Verifica dei diritti reali limitati trascritti d’ufficio
+[10]
 1
-Art. 938)
-I formulari dei diritti reali sono trasmessi per conoscenza ai proprietari e ai titolari di diritti reali
-limitati.
+Art. 93
+I formulari dei diritti reali sono trasmessi per conoscenza ai proprietari e ai titolari di diritti
+reali limitati.
 2
 Nel periodo del bando gli interessati possono esaminare, presso l’Uﬃcio del registro fondiario federale, i
 documenti di impianto esposti.
-Dati non contestati9)
-Art. 9410) In assenza di specifiche contestazioni le risultanze del bando si hanno per accettate.
-Convocazione dei proprietari e dei titolari di diritti reali limitati
+[11]
+Dati non contestati
+[12]
+Art. 94
+In assenza di specifiche contestazioni le risultanze del bando si hanno per accettate.
+Convocazione dei proprietari e dei titolari
+di diritti reali limitati
 Art. 95
 Per casi particolari, l’Uﬃcio del registro fondiario federale può convocare i proprietari e i titolari di
 diritti reali limitati.
@@ -744,8 +740,9 @@ I diritti che, a norma del CCS, non possono più essere costituiti vengono ricon
 nuovo in quanto anteriori al 1° gennaio 1912. Essi potranno solo essere menzionati. L’Uﬃcio del registro
 fondiario federale cercherà in via conciliativa di modificare tali diritti secondo le forme del CCS.
 Contestazioni
-1
-Art. 10111) Le contestazioni circa l’esattezza del contenuto dei formulari dei diritti reali limitati devono
+[13] 1
+Art. 101
+Le contestazioni circa l’esattezza del contenuto dei formulari dei diritti reali limitati devono
 essere, di regola, formulate presso l’Uﬃcio del registro fondiario federale preposto o comunque presentate
 per iscritto, entro il termine del bando.
 2
@@ -754,8 +751,9 @@ fondiario federale, entro 15 giorni dall’intimazione.
 3
 Le contestazioni devono essere motivate.
 Procedura di conciliazione
+[14]
 1
-Art. 10212)
+Art. 102
 L’Uﬃcio del registro fondiario federale esamina le contestazioni e può eventualmente
 convocare le parti per un tentativo di conciliazione.
 2
@@ -804,8 +802,8 @@ c) il piano di assegnazione delle parti comuni;
 d) la numerazione di ogni unità di piano partendo dal piano inferiore;
 e) una "legenda" indicante la natura e il numero dei locali.
 2Per il disegno dei singoli appartamenti, piani o locali è sufficiente un chiaro piano architettonico.
-Iscrizione della PPP a costruzione terminata: conferma
-ufficiale (art. 47 LRF)
+Iscrizione della PPP a costruzione
+terminata: conferma ufficiale (art. 47 LRF)
 1Se, ricevuta un’istanza d’iscrizione della PPP a costruzione terminata, l’uﬃciale del registro
 Art. 109
 fondiario giudica necessaria la conferma uﬃciale, egli assegna all’interessato o agli interessati un termine di
@@ -877,8 +875,7 @@ e relativi CPC).
 2E’ esclusa la competenza del Giudice di pace.
 Epurazione del registro fondiario definitivo
 o prodefinitivo (art. 7 LRF)
-Art. 116
-Per l’adeguamento della proprietà per piani originaria, l’autorità di vigilanza sul registro fondiario
+Art. 116 Per l’adeguamento della proprietà per piani originaria, l’autorità di vigilanza sul registro fondiario
 può ordinare in ogni tempo l’epurazione del registro fondiario definitivo o prodefinitivo per uno o più Comuni.
 Piani di ripartizione
 1L’Uﬃcio del registro fondiario federale, al quale compete l’esecuzione dell’epurazione, fa
@@ -972,65 +969,45 @@ del 9 luglio 1935, è modificato come segue:
 TITOLO
 Regolamento della legge sulle misurazioni catastali, del 9 luglio 1935.
 Entrata in vigore
-Art. 13113) Il presente regolamento, ottenuta la necessaria approvazione dell’autorità federale, viene
+[15]
+Art. 131
+Il presente regolamento, ottenuta la necessaria approvazione dell’autorità federale, viene
 pubblicato sul Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra
-immediatamente in vigore.14)
+[16]
+immediatamente in vigore.
 
 Pubblicato nel BU 1998, 165.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
 
 Cpv. modificato dal R 20.12.2005; in vigore dal 1.1.2006 - BU 2005, 453.
-
-2)
-
+Nota marginale modificata dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
+Art. modificato dal R 10.10.2006; in vigore dal 13.10.2006 - BU 2006, 428.
 Cpv. modificato dal R 25.8.1999; in vigore dal 27.8.1999 - BU 1999, 214.
-
-3)
-
 Cpv. introdotto dal R 25.8.1999; in vigore dal 27.8.1999 - BU 1999, 214.
-
-4)
-
 Cpv. modificato dal R 5.7.2005; in vigore dal 8.7.2005 - BU 2005, 216.
-
-5)
-
 Nota marginale modificata dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-6)
-
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-7)
-
 Cpv. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-8)
-
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-9)
-
 Nota marginale modificata dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-10)
-
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-11)
-
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-12)
-
 Art. modificato dal R 14.6.2000; in vigore dal 1.1.2001 - BU 2000, 311.
-
-13)
-
 Approvazione federale: 2 giugno 1998 - BU 1998, 181.
-
-14)
-
 Entrata in vigore: 5 giugno 1998 - BU 1998, 181.
