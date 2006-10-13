@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/110706/de"
+version: "2006-10-14"
+source: "https://www.lexfind.ch/tolv/110708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "pdf"
 ---
@@ -29,19 +29,22 @@ Die Prüfungskommission, bestehend aus der Schulkommission sowie einer Vertretun
 2
 Die Prüfungskommission hat insbesondere folgende Aufgaben:
 a) Bestimmung der Expertinnen und Experten für die Prüfungsabnahme,
-b) Entscheid über das Bestehen der Prüfung (§ 12),
-c) Entscheid über Sanktionen bei Unregelmässigkeiten (§ 2),
-d) Entscheid über Einsprachen (§ 18).
+b) Entscheid über Gesuche betreffend Prüfungserleichterungen wegen einer
+Behinderung3),
+c) Entscheid über das Bestehen der Prüfung (§ 12),
+d) Entscheid über Sanktionen bei Unregelmässigkeiten (§ 2),
+e) Entscheid über Einsprachen (§ 18).
 3
 In dringenden Einzelfällen bestimmt die Direktion für Bildung und Kultur die Expertinnen und Experten.
+BGS 412.11
+BGS 414.22
+3)
+Fassung gemäss Änderung vom 27. Sept. 2006 (GS 28, 803); in Kraft am 14. Okt. 2006
 1)
 2)
 
-BGS 412.11
-BGS 414.22
-
 1
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
 
 414.191
 §2
@@ -49,23 +52,24 @@ Durchführung
 1
 Die Prüfungen werden von der Fachmittelschule durchgeführt.
 2
-Die Fachlehrpersonen bezeichnen die zulässigen Hilfsmittel.
+Die Schulleitung leitet die Prüfungsnotenkonferenz mit jenen Lehrpersonen, welche die Prüfungen abgenommen und in den für die Abschlussprüfungen relevanten Fächern den abschliessenden Unterricht erteilt haben.
+Sie erlässt zudem eine Wegleitung1).
 3
+Die Fachlehrpersonen bezeichnen die zulässigen Hilfsmittel.
+4
 Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und
 mit Zustimmung der Aufsichtsperson verlassen werden.
-4
+5
 Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede
 andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die
 Verweigerung oder die Ungültigerklärung des Fachmittelschulausweises zur
 Folge haben. Die Prüfungskommission entscheidet auf Antrag der Schulleitung, ob und gegebenenfalls wann die Prüfung wiederholt werden kann.
-5
-Über jeden Vorfall ist von der Aufsichtsperson ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
 6
+Über jeden Vorfall ist von der Aufsichtsperson ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
+7
 Die Kandidatinnen und Kandidaten sind vor der ersten Prüfung auf diese Bestimmungen aufmerksam zu machen.
-
 2. Abschnitt
 Fachmittelschulausweis
-
 §3
 Organisation
 1
@@ -73,11 +77,9 @@ Die Abschlussprüfungen finden grundsätzlich am Ende der dritten Klasse statt. 
 2
 Einzelne Prüfungsfächer können früher abgeschlossen werden. Die Prüfungskommission legt die vorgängig abzuschliessenden Prüfungsfächer fest.
 3
-Zu den Abschlussprüfungen werden Lernende zugelassen, die in der
-3. Klasse mindestens 90% aller Jahreslektionen besucht haben.
+…2)
 4
-Über Ausnahmen entscheidet die Schulkommission auf Antrag der
-Schulleitung.
+…2)
 §4
 Zuständigkeit für die Abnahme
 1
@@ -85,7 +87,13 @@ Die Prüfungen werden von Fachlehrpersonen und Expertinnen bzw.
 Experten abgenommen.
 2
 Sie setzen gemeinsam die Prüfungsnote.
+1)
+2)
+
 2
+
+Fassung gemäss Änderung vom 27. Sept. 2006 (GS 28, 803); in Kraft am 14. Okt. 2006
+Aufgehoben durch Änderung vom 27. Sept. 2006
 
 414.191
 §5
@@ -103,6 +111,7 @@ Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung
 Es sind die Fachkenntnisse und die Selbständigkeit im Denken zu prüfen.
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen dem Lehrplan und werden von den Fachlehrpersonen festgelegt.
+
 §7
 Noten
 1
@@ -110,8 +119,7 @@ Die Fachnoten in Fächern mit abschliessender Prüfung entsprechen dem
 arithmetischen Mittel aus der Erfahrungsnote und der Prüfungsnote und werden auf eine Dezimalstelle gerundet.
 2
 Die Erfahrungsnote entspricht in der Regel dem arithmetischen Mittel
-der beiden Semesternoten des letzten Jahres, in welchem das jeweilige Fach
-unterrichtet wurde. Die Erfahrungsnote wird auf eine Dezimalstelle gerundet.
+der Einzelwertungen des letzten Jahres, in welchem das jeweilige Fach unterrichtet wurde. Die Erfahrungsnote wird auf eine Dezimalstelle gerundet1).
 3
 Prüfungsergebnisse sind ausschliesslich mit ganzen oder halben Noten
 zu bewerten. Bei Prüfungsfächern, welche schriftlich und mündlich bzw.
@@ -123,14 +131,19 @@ schriftlichen Prüfungsnote vorzunehmen.
 In den prüfungsfreien Fächern ist die Erfahrungsnote zugleich die Abschlussnote.
 5
 Das arithmetische Mittel aller Fachnoten gilt als Gesamtnote. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
+
+1)
+
+Fassung gemäss Änderung vom 27. Sept. 2006 (GS 28, 803); in Kraft am 14. Okt. 2006
+
+3
+2. A. – 1. 1. 2007 – 0
+
+414.191
 §8
 Massgebende Fächer
 1
 Der Abschluss mit Fachmittelschulausweis umfasst mindestens 11 Noten, nämlich in
-3
-1. 8. 2006 - 32
-
-414.191
 a) Deutsch/Philosophie
 b) und c) zwei Fremdsprachen aus Englisch, Französisch, Italienisch
 d) Mathematik
@@ -144,6 +157,7 @@ k) einer selbständigen Arbeit
 Die berufsfeldbezogenen Fächer sind:
 im Berufsfeld Gesundheit und Soziales: berufsfeldbezogene Naturwissenschaften und Sozialwissenschaften
 im Berufsfeld Pädagogik: Musische Aktivitäten und Sozialwissenschaften
+
 §9
 Prüfungsfächer und Form der Prüfung
 1
@@ -166,14 +180,14 @@ werden.
 Die Prüfung wird in Deutsch und einer Fremdsprache schriftlich und
 mündlich, in Mathematik schriftlich, in den übrigen Fächern schriftlich oder
 mündlich oder praktisch durchgeführt.
+4
+
+414.191
 § 10
 Selbstständige Arbeit
 1
 Im Rahmen der selbständigen Arbeit sollen die Lernenden nachweisen,
-dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus den Lernberei4
-
-414.191
-chen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
+dass sie fähig sind, eine anspruchsvolle Aufgabenstellung aus den Lernbereichen der Allgemeinbildung oder aus dem berufsfeldbezogenen Bereich selbständig zu lösen und zu präsentieren.
 2
 Die Schule erlässt dazu eine Wegleitung.
 3
@@ -194,6 +208,7 @@ Antrag der Schulleitung von der Prüfungskommission gefällt.
 2
 Sind die Bedingungen für das Erteilen des Fachmittelschulausweises
 nicht erfüllt, so ist dies der Kandidatin bzw. dem Kandidaten mit kurzer Begründung und mit Rechtsmittelbelehrung schriftlich mitzuteilen.
+
 § 13
 Wiederholung der Abschlussprüfung
 1
@@ -205,15 +220,15 @@ Sommerferien, entscheidet die Schülerin bzw. der Schüler über eine allfällig
 3
 Bei der zweiten Prüfung sind die Kandidatinnen und Kandidaten von jenen Fächern befreit, in denen sie bei der ersten Prüfung mindestens die Note
 5 erreicht haben.
+5
+2. A. – 1. 1. 2007 – 0
+
+414.191
 § 14
 Besondere Fälle
 Ist die Ermittlung der Abschlussnoten nach den Bestimmungen des Paragraphen 11 nicht möglich, so entscheidet die Schulleitung nach Rücksprache
 mit den betreffenden Fachlehrpersonen und Expertinnen bzw. Experten, wie
 die Abschlussnoten zu ermitteln sind.
-5
-1. 8. 2006 - 32
-
-414.191
 § 15
 Fachmittelschulausweis
 1
@@ -241,35 +256,31 @@ Abschluss mit Berufsmaturität
 Lernende mit Berufsfeld Gesundheit und Soziales können an der Fachmittelschule schulbegleitend die Berufsmaturität erwerben.
 2
 Der Abschluss mit Berufsmaturität richtet sich nach der eidg. Verordnung über die Berufsmaturität1) und nach den Ausführungsbestimmungen 3
-zum Einführungsgesetz Berufsbildung2). Die Funktion der Prüfungsleitung
-wird von der Schulkommission wahrgenommen.
-3
-Voraussetzung für das Erlangen der Berufsmaturität Gesundheit und
-Soziales ist der Fachmittelschulabschluss im Berufsfeld Gesundheit und
 1)
-2)
 
 6
 
 SR 412.103.1
-BGS 413.113
 
 414.191
-Soziales, der dem allgemein bildenden Teil der Berufsmaturität entspricht,
+zum Einführungsgesetz Berufsbildung1). Die in den Ausführungsbestimmungen erwähnten Aufgaben werden an der Fachmittelschule von der Prüfungskommission, der Schulleitung, den Fachlehrpersonen sowie den Expertinnen
+und Experten wahrgenommen2).
+3
+Voraussetzung für das Erlangen der Berufsmaturität Gesundheit und
+Soziales ist der Fachmittelschulabschluss im Berufsfeld Gesundheit und Soziales, der dem allgemein bildenden Teil der Berufsmaturität entspricht,
 sowie ein eidgenössisches Fähigkeitszeugnis im Gesundheits- oder Sozialbereich.
 4
 In der Ausbildungszeit ist die praktische Ausbildung mit eingeschlossen.
-
 5. Abschnitt
 Schlussbestimmungen
 § 18
 Rechtsmittel
 1
 Gegen einzelne Bewertungen bei den Abschlussprüfungen kann gemäss
-§ 84 Bst. c des Schulgesetzes1) innert 20 Tagen seit der Mitteilung bei der Prüfungskommission Einsprache erhoben werden.
+§ 84 Bst. c des Schulgesetzes3) innert 20 Tagen seit der Mitteilung bei der Prüfungskommission Einsprache erhoben werden.
 2
 Gegen Einspracheentscheide der Prüfungskommission kann gemäss
-§ 85 Abs. 1 Bst. c des Schulgesetzes1) innert 20 Tagen seit der Mitteilung
+§ 85 Abs. 1 Bst. c des Schulgesetzes3) innert 20 Tagen seit der Mitteilung
 Verwaltungsbeschwerde beim Regierungsrat erhoben werden.
 § 19
 Übergangsbestimmung
@@ -284,13 +295,15 @@ Dieses Reglement gilt erstmals für die Schülerinnen und Schüler, die im
 Sommer 2007 die Abschlussprüfung absolvieren.
 2
 Das Reglement über die Diplomprüfungen an der Diplommittelschule
-vom 5. Juni 20022) wird auf den 31. Juli 2006 aufgehoben.
-
+vom 5. Juni 20024) wird auf den 31. Juli 2006 aufgehoben.
+BGS 413.113
+Fassung gemäss Änderung vom 27. Sept. 2006 (GS 28, 803); in Kraft am 14. Okt. 2006
+3)
+BGS 412.11
+4)
+GS 27, 473
 1)
 2)
 
-BGS 412.11
-GS 27, 473
-
 7
-1. 8. 2006 - 32
+2. A. – 1. 1. 2007 – 0
