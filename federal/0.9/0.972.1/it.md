@@ -4,13 +4,14 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera)"
 lang: "it"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20060510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20060510-it-pdf-a.pdf"
+version: "2006-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20061014/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20061014-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.972.1
 Traduzione1
+
+0.972.1
 
 Accordo istitutivo
 della Banca europea per la ricostruzione
@@ -20,7 +21,7 @@ Approvato dall’Assemblea federale il 14 dicembre 19902
 Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991
 Entrato in vigore per la Svizzera il 29 marzo 1991
 
-(Stato 22 agosto 2006)
+(Stato 14 ottobre 2006)
 
 Le Parti contraenti,
 impegnate ad osservare i principi fondamentali della democrazia multipartitica, della
@@ -55,13 +56,16 @@ Cooperazione economica e tecnica
 
 Capitolo 1
 Fine, funzioni e membri
-Art. 1
+Art. 13
 
 Fine
 
 Volendo contribuire al progresso economico e alla ricostruzione dei Paesi dell’Europa Centrale e Orientale impegnati ad applicare i principi della democrazia multipartitica, del pluralismo e dell’economia di mercato, fine della Banca è quello di
 accelerare la transizione verso un’economia aperta e di mercato e di promuovere
-l’iniziativa privata e imprenditoriale in tali Paesi.
+l’iniziativa privata e imprenditoriale in tali Paesi. Alle stesse condizioni la Banca
+può perseguire il suo fine anche in Mongolia. Di conseguenza ogni riferimento
+contenuto nel presente Accordo e nei suoi allegati ai «Paesi dell’Europa Centrale e
+Orientale», a uno o più «Paesi beneficiari» o ai «Paesi membri beneficiari» si applica anche alla Mongolia.
 Art. 2
 
 Funzioni
@@ -97,15 +101,20 @@ vi) sostenendo progetti sani ed economicamente fattibili che interessino più di
 un Paese membro beneficiario;
 vii) promuovendo, in tutte le sue attività, uno sviluppo sostenibile e sano dal
 punto di vista ambientale; e
-viii) assumendo ogni altra iniziativa e fornendo ogni altro servizio che possa agevolare tali funzioni.
-(2) Nell’adempimento di tali funzioni, la Banca deve operare in stretta cooperazione
-con tutti i suoi membri e, nei modi che ritenga opportuni nell’ambito delle modalità
+3
+
 2
+
+Aggiornato dall’emendamento del 30 gen. 2004, in vigore per la Svizzera dal 14 ott. 2006
+(RU 2012 477).
 
 Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
 
+viii) assumendo ogni altra iniziativa e fornendo ogni altro servizio che possa agevolare tali funzioni.
+(2) Nell’adempimento di tali funzioni, la Banca deve operare in stretta cooperazione
+con tutti i suoi membri e, nei modi che ritenga opportuni nell’ambito delle modalità
 fissate dal presente Statuto, con il Fondo Monetario Internazionale, la Banca Internazionale per la Ricostruzione e lo Sviluppo, la Società Finanziaria Internazionale,
 l’Agenzia Multilaterale per la Garanzia agli Investimenti, e l’Organizzazione per la
 Cooperazione Economica e lo Sviluppo; deve altresì cooperare con le Nazioni Unite
@@ -150,14 +159,15 @@ Sottoscrizione delle azioni
 
 (1) Ogni membro deve sottoscrivere le azioni del capitale della Banca, fatto salvo il
 soddisfacimento delle proprie prescrizioni di legge. Ogni sottoscrizione al capitale
-autorizzato iniziale riguarda le azioni versate e le azioni non versate nella proporzione di tre (3) a sette (7). Il numero iniziale delle azioni disponibili per la sottoscrizione da parte dei Firmatari del presente Statuto che diventano membri conformemente
-all’articolo 61 del presente Statuto, è quello indicato nell’allegato A. Nessun membro può avere una sottoscrizione iniziale minore di cento (100) azioni.
+
 3
 
 0.972.1
 
 Cooperazione economica e tecnica
 
+autorizzato iniziale riguarda le azioni versate e le azioni non versate nella proporzione di tre (3) a sette (7). Il numero iniziale delle azioni disponibili per la sottoscrizione da parte dei Firmatari del presente Statuto che diventano membri conformemente
+all’articolo 61 del presente Statuto, è quello indicato nell’allegato A. Nessun membro può avere una sottoscrizione iniziale minore di cento (100) azioni.
 (2) Il Consiglio dei Governatori stabilisce il numero iniziale delle azioni che deve
 essere sottoscritto da parte dei Paesi ammessi come membri conformemente al
 paragrafo 2 dell’articolo 3 del presente Statuto; non può tuttavia essere autorizzata
@@ -195,17 +205,16 @@ Pagamento delle sottoscrizioni
 da ogni Firmatario del presente Statuto, divenuto membro conformemente all’articolo 61 del presente Statuto, deve essere effettuato in cinque (5) rate, pari, ognuna,
 al venti (20) per cento del totale. La prima rata deve essere pagata da ogni membro
 entro sessanta (60) giorni dalla data di entrata in vigore del presente Statuto o dalla
-data di deposito dell’atto di ratifica, accettazione o approvazione conformemente
-all’articolo 61, se quest’ultima è successiva alla data dell’entrata in vigore. Le rimanenti quattro (4) rate divengono esigibili in successione, ciascuna ad un anno dalla
-data in cui è divenuta esigibile la rata precedente; alla stessa data ogni rata deve
-essere pagata, subordinatamente alle richieste legislative di ogni membro.
-
 4
 
 Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
 
+data di deposito dell’atto di ratifica, accettazione o approvazione conformemente
+all’articolo 61, se quest’ultima è successiva alla data dell’entrata in vigore. Le rimanenti quattro (4) rate divengono esigibili in successione, ciascuna ad un anno dalla
+data in cui è divenuta esigibile la rata precedente; alla stessa data ogni rata deve
+essere pagata, subordinatamente alle richieste legislative di ogni membro.
 (2) Il cinquanta (50) per cento del pagamento di ogni rata, ai sensi del paragrafo 1
 del presente articolo, o da parte di un membro ammesso conformemente al paragrafo
 2 dell’articolo 3 del presente Statuto, può essere effettuato con promissory-notes o
@@ -236,6 +245,13 @@ giapponesi in contanti, in promissory-notes o in altre obbligazioni.
 (8) Ai fini del presente articolo, per pagamento, o denominazione in ECU si intende
 anche il pagamento o la denominazione in una qualsiasi divisa pienamente convertibile purché, alla data di pagamento o incasso, sia pari al valore dell’obbligazione in
 ECU considerata.
+
+5
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 Art. 7
 
 Risorse del capitale ordinario
@@ -247,12 +263,7 @@ i)
 il capitale autorizzato della banca, comprensivo delle azioni versate e di
 quelle non versate, sottoscritto ai sensi dell’articolo 5 del presente Statuto;
 
-5
-
-0.972.1
 ii)
-
-Cooperazione economica e tecnica
 
 la raccolta di fondi effettuata dalla Banca in virtù dei poteri a lei conferiti nel
 sottoparagrafo i) dell’articolo 20 del presente Statuto, cui è applicabile
@@ -290,28 +301,25 @@ al Consiglio dei Governatori. Qualsiasi decisione su tali questioni è presa dal
 rappresentano i tre quarti del potere di voto totale dei membri.
 (4) i)
 
+6
+
 Ogni potenziale Paese beneficiario può chiedere che, la Banca limiti
 l’accesso alle risorse a determinati fini per un periodo di tre (3) anni a partire
 dall’entrata in vigore del presente Statuto. Tale richiesta farà immediatamente parte integrante del presente Statuto.
 
+Banca europea per la ricostruzione e lo sviluppo
+
 ii)
+
+0.972.1
 
 Durante tale periodo:
 a) la Banca fornirà a tale Paese, e alle imprese nel suo territorio, su loro
 richiesta, assistenza tecnica ed altri tipi di assistenza finalizzati a finanziare il settore privato, facilitare il passaggio delle imprese statali alla
 proprietà e al controllo privato, ed assistere le imprese che operano in
 modo concorrenziale e si avviano ad operare secondo i principi
-
-6
-
-Banca europea per la ricostruzione e lo sviluppo
-
-b)
-
-0.972.1
-
 dell’economia di mercato, nei limiti delle percentuali stabilite nel paragrafo 3 dell’articolo Il del presente Statuto;
-l’importo globale di ogni tipo di assistenza fornita non potrà superare
+b) l’importo globale di ogni tipo di assistenza fornita non potrà superare
 l’ammontare totale pagato in contanti e promissory-notes da parte di
 quel Paese per le sue azioni.
 
@@ -350,18 +358,19 @@ Art. 11
 Metodi di operazione
 
 (1) Per assicurare il raggiungimento del fine e l’adempimento delle funzioni specificate negli articoli 1 e 2 del presente Statuto la Banca opera nei seguenti modi:
+
+7
+
+0.972.1
+
+Cooperazione economica e tecnica
+
 i) effettuando, anche insieme ad istituzioni multilaterali, banche commerciali e
 altre fonti finanziarie interessate, prestiti ad imprese private, ad imprese statali concorrenziali e avviate ad operare secondo i principi dell’economia di
 mercato, e ad imprese statali per facilitarne il passaggio alla proprietà e al
 controllo privato; in particolare per facilitare o aumentare la partecipazione
 di capitali privati e/o esteri in tali imprese;
-
-7
-
-0.972.1
 ii)
-
-Cooperazione economica e tecnica
 
 a)
 b)
@@ -411,6 +420,12 @@ nonché le percentuali dei prestiti della Banca a favore delle imprese private,
 di quelle statali avviate ad operare secondo i principi dell’economia di mercato o in via di privatizzazione, per le infrastrutture, per l’assistenza tecnica
 e per altri fini.
 
+8
+
+Banca europea per la ricostruzione e lo sviluppo
+
+0.972.1
+
 (3) i)
 
 Il settore statale non può ricevere più del quaranta (40) per cento del totale
@@ -420,13 +435,7 @@ limite percentuale è applicato inizialmente su un periodo complessivo di due
 (2) anni, a partire dalla data di inizio delle operazioni della Banca e così di
 seguito per ogni successivo anno finanziario.
 
-8
-
-Banca europea per la ricostruzione e lo sviluppo
-
 ii)
-
-0.972.1
 
 Del totale degli impegni della Banca per prestiti, garanzie ed investimenti
 azionari a favore di un singolo Paese, il settore statale non può ricevere più
@@ -461,7 +470,13 @@ momento, superare il totale del capitale sottoscritto e versato, delle eccedenze
 riserva generale.
 (4) La Banca non può emettere garanzie per crediti alle esportazioni né effettuare
 attività di assicurazione.
+
+9
+
+0.972.1
 Art. 13
+
+Cooperazione economica e tecnica
 
 Principi operativi
 
@@ -472,16 +487,9 @@ la Banca applica sani principi di gestione bancaria a tutte le sue operazioni;
 
 ii)
 
-le operazioni della Banca sono destinate al finanziamento di specifici progetti, tanto individuali che inseriti nel contesto di specifici programmi di inve-
-
-9
-
-0.972.1
-
-Cooperazione economica e tecnica
-
-stimento, e all’assistenza tecnica, in modo da perseguire il fine e adempiere
+le operazioni della Banca sono destinate al finanziamento di specifici progetti, tanto individuali che inseriti nel contesto di specifici programmi di investimento, e all’assistenza tecnica, in modo da perseguire il fine e adempiere
 alle funzioni specificate negli articoli 1 e 2 del presente Statuto;
+
 iii) la Banca non può finanziare alcuna impresa nel territorio di un Paese che sia
 contrario a tale finanziamento;
 iv) la Banca farà in modo che nessun Paese benefici di un ammontare sproporzionato di risorse;
@@ -516,18 +524,18 @@ appropriati, deve condizionare i suoi prestiti ed altre operazioni all’effettu
 xiii) la Banca adotta le misure necessarie ad assicurare che ogni prestito effettuato
 o garantito dalla Banca, o in cui vi è una sua partecipazione, e ogni investimento azionario sia utilizzato solo per i fini per i quali è stato effettuato e
 prestando la dovuta attenzione alle considerazioni di economia e di efficienza.
+10
+
+Banca europea per la ricostruzione e lo sviluppo
+
 Art. 14
+
+0.972.1
 
 Modalità e condizioni per i prestiti e le garanzie
 
 (1) In caso di prestiti effettuati o garantiti dalla Banca, o in cui vi è una sua partecipazione, il contratto fissa le modalità e le condizioni per il prestito o la garanzia, ivi
 comprese quelle riguardanti il rimborso del capitale, il pagamento degli interessi e
-10
-
-Banca europea per la ricostruzione e lo sviluppo
-
-0.972.1
-
 delle altre competenze, le spese, le scadenze e le date del rimborso del prestito o
 della garanzia. Nel fissare modalità e condizioni, la Banca deve tenere pienamente
 conto della necessità di proteggere il proprio reddito.
@@ -562,20 +570,19 @@ Banca di cui all’articolo 17 del presente Statuto. La riserva speciale è mant
 liquida, nelle forme stabilite dalla Banca.
 (2) Qualora il Consiglio di Amministrazione stabilisca che l’ammontare della riserva speciale è adeguato, lo stesso può decidere che la totalità o una parte della commissione o delle competenze di cui sopra vada da quel momento in poi ad accrescere
 il reddito della Banca.
+
+11
+
+0.972.1
 Art. 17
+
+Cooperazione economica e tecnica
 
 Metodi per far fronte alle passività della banca
 
 (1) Per quanto riguarda le operazioni ordinarie della Banca, in caso di mancati o
 ritardati pagamenti su prestiti effettuati o garantiti dalla Banca, o in cui vi è una sua
 partecipazione, e in caso di perdite in operazioni di underwriting e in investimenti
-
-11
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 azionari, la Banca prenderà le decisioni che riterrà opportuno. La Banca manterrà
 adeguate riserve a fronte di possibili perdite.
 (2) Le perdite, derivanti dalle operazioni ordinarie della Banca sono imputate:
@@ -1529,7 +1536,7 @@ Cooperazione economica e tecnica
 Allegato A
 
 Sottoscrizioni iniziali al capitale autorizzato
-per i futuri membri3 che possono diventare tali in conformità
+per i futuri membri4 che possono diventare tali in conformità
 con l’articolo 61
 Azioni
 
@@ -1624,7 +1631,7 @@ Svezia
 Svizzera
 Turchia
 
-3
+4
 
 30
 
@@ -2098,7 +2105,7 @@ Victor V. Gerashchenko
 
 Banca europea per la ricostruzione e lo sviluppo
 
-Campo d'applicazione il 10 maggio 20064
+Campo d'applicazione il 10 maggio 20065
 Stati partecipanti
 
 Ratifica
@@ -2109,7 +2116,6 @@ Belgio*
 Bulgaria
 Canada*
 Cipro
-Comunità europea (CE/UE/CEE)
 Corea (Sud)
 Danimarca
 Egitto
@@ -2147,7 +2153,6 @@ Svizzera*
 2 novembre
 25 febbraio
 3 dicembre
-25 novembre
 14 gennaio
 21 marzo
 12 aprile
@@ -2179,7 +2184,7 @@ Svizzera*
 17 gennaio
 29 marzo
 
-4
+5
 
 Entrata in vigore
 
@@ -2188,7 +2193,6 @@ Entrata in vigore
 1991
 1990
 1991
-1990
 1990
 1991
 1991
@@ -2224,7 +2228,6 @@ Entrata in vigore
 28 marzo
 28 marzo
 11 aprile
-28 marzo
 28 marzo
 28 marzo
 28 marzo
@@ -2287,7 +2290,6 @@ Entrata in vigore
 1991
 1991
 1991
-1991
 1994
 1991
 1991
@@ -2298,7 +2300,7 @@ Entrata in vigore
 1991
 
 Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+(www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 41
 
@@ -2312,9 +2314,11 @@ Ratifica
 
 Turchia
 Ungheria
+Unione europea
 
 29 marzo
 5 dicembre
+25 novembre
 
 *
 
@@ -2322,10 +2326,13 @@ Entrata in vigore
 
 1991
 1990
+1990
 
 29 marzo
 28 marzo
+28 marzo
 
+1991
 1991
 1991
 

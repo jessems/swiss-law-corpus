@@ -4,14 +4,14 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accord du 29 mai 1990 portant création de la Banque européenne pour la reconstruction et le développement (avec annexes et lettre)"
 lang: "fr"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20060510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20060510-fr-pdf-a.pdf"
+version: "2006-10-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20061014/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20061014-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.972.1
-
 Texte original
+
+0.972.1
 
 Accord
 portant création de la Banque européenne
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 19901
 Instrument de ratification déposé par la Suisse le 29 mars 1991
 Entré en vigueur pour la Suisse le 29 mars 1991
 
-(Etat le 22 août 2006)
+(Etat le 14 octobre 2006)
 
 Les Parties contractantes,
 Attachées aux principes fondamentaux de la démocratie pluraliste, de l’état de droit,
@@ -35,19 +35,11 @@ Considérant l’importance d’une coopération étroite et coordonnée pour pr
 l’essor économique des pays d’Europe centrale et orientale, aider leurs économies à
 devenir plus compétitives au plan international, les assister dans leur reconstruction
 et leur développement et réduire ainsi, le cas échéant, les risques associés au financement de leurs économies;
-Convaincues que l’établissement d’une institution financière multilatérale européenne dans son essence et largement internationale par sa composition aiderait à
-servir ces objectifs et constituerait en Europe une structure nouvelle et unique de
-coopération;
+Convaincues que l’établissement d’une institution financière multilatérale européenne dans son essence et largement internationale par sa composition aiderait à servir
+ces objectifs et constituerait en Europe une structure nouvelle et unique de coopération;
 Sont convenues d’instituer la Banque européenne pour la reconstruction et le développement (dénommée ci-après la «Banque») qui fonctionnera conformément aux
 dispositions suivantes:
 
-Chapitre I
-Objet, fonctions, membres
-Art. 1
-
-Objet
-
-L’objet de la Banque, est, en, contribuant au progrès et à la reconstruction économiques des pays d’Europe centrale et orientale qui s’engagent à respecter et mettent en
 RO 1991 1525; FF 1990 III 741
 1
 RO 1991 1524
@@ -58,9 +50,20 @@ RO 1991 1524
 
 Coopération économique et technique
 
-pratique les principes de la démocratie pluraliste, du pluralisme, et de l’économie de
-marché, de favoriser la transition de leurs économies vers des économies de marché,
-et d’y promouvoir l’initiative privée et l’esprit d’entreprise.
+Chapitre I
+Objet, fonctions, membres
+Art. 12
+
+Objet
+
+L’objet de la Banque est, en contribuant au progrès et à la reconstruction économique des pays d’Europe centrale et orientale qui s’engagent à respecter et mettre en
+pratique les principes de la démocratie pluraliste, du pluralisme et de l’économie de
+marché, de favoriser la transition de leurs économies vers des économies de marché
+et d’y promouvoir l’initiative privée et l’esprit d’entreprise. L’objet de la Banque
+peut également être mis en œuvre en Mongolie sous les mêmes conditions. En
+conséquence, toute référence dans le présent Accord et dans ses annexes aux «pays
+d’Europe centrale et orientale», à un ou plusieurs «pays bénéficiaires» ou aux «pays
+membres bénéficiaires» s’applique également à la Mongolie.
 Art. 2
 
 Fonctions
@@ -72,6 +75,11 @@ membres bénéficiaires à mettre en œuvre des réformes économiques, structur
 sectorielles, y compris celles visant au démantèlement des monopoles, à la décentralisation et à la privatisation, propres à aider leurs économies à devenir pleinement
 intégrées à l’économie internationale; pour ce faire, la Banque prend des mesures
 destinées à:
+
+2
+
+2
+
 (i)
 
 promouvoir, par l’intermédiaire d’investisseurs privés et d’autres investisseurs intéressés, l’établissement, l’amélioration et le développement des
@@ -104,6 +112,13 @@ stimuler et encourager le développement des marchés de capitaux;
 
 apporter un soutien aux projets fiables et économiquement viables intéressant plusieurs pays membres bénéficiaires;
 
+Mis à jour selon la mod. du 30 janv. 2004, en vigueur pour la Suisse depuis le
+14 oct. 2006 (RO 2012 477).
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 (vii) promouvoir dans le cadre de l’ensemble de ses activités un développement
 sain et durable du point de vue de l’environnement; et
 (viii) entreprendre toutes autres activités et fournir tous autres services destinés à
@@ -114,12 +129,6 @@ appropriée dans le respect des dispositions du présent Accord, avec le Fonds m
 investissements et l’Organisation de coopération et de développement économiques;
 elle coopère avec l’Organisation des Nations Unies, ses Institutions spécialisées et
 tout autre organisme connexe, ainsi qu’avec toute entité, publique ou privée, qui
-2
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
-
 serait concernée par le développement économique et l’investissement dans les pays
 d’Europe centrale et orientale.
 Art. 3
@@ -158,6 +167,13 @@ divise en un million (1 000 000) d’actions d’une valeur au pair de dix mille
 2. Le capital social initial se compose d’actions libérées et d’actions sujettes à appel.
 La valeur totale initiale des actions libérées entièrement s’élève à trois milliards
 (3 000 000 000) d’écus.
+
+3
+
+0.972.1
+
+Coopération économique et technique
+
 3. Le capital social autorisé peut être augmenté, à tout moment et dans les conditions qui paraissent les plus appropriées, par un vote à la majorité des deux tiers au
 moins du nombre des gouverneurs, représentant au moins les trois quarts du nombre
 total des voix attribuées aux membres.
@@ -169,13 +185,6 @@ Souscription des actions
 souscrit des parts du capital de la Banque. Chaque souscription au capital social
 initial autorisé se fait dans la proportion de trois (3) pour sept (7) pour les actions
 libérées et les actions sujettes à appel. Le nombre initial d’actions auxquelles peuvent souscrire les signataires du présent Accord qui deviennent membres conformément à l’art. 61 du présent Accord est le nombre prévu à l’Annexe A. Aucun membre n’effectue de souscription initiale inférieure à cent (100) actions.
-
-3
-
-0.972.1
-
-Coopération économique et technique
-
 2. Le nombre initial d’actions à souscrire par les pays admis à devenir membres
 conformément au par. 2 de l’art. 3 du présent Accord est déterminé par le Conseil
 des gouverneurs, étant entendu, cependant, qu’une telle souscription ne peut avoir
@@ -205,6 +214,13 @@ dans des circonstances particulières, d’une souscription selon d’autres mod
 6. Les parts ne doivent être ni données en nantissement, ni grevées de charges de
 quelque manière que ce soit, ni cédées, sauf à la Banque dans les conditions prévues
 par le chap. VII du présent Accord.
+
+4
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 7. La responsabilité encourue par les membres au titre des actions est limitée à la
 partie non versée de leur prix d’émission. Aucun membre ne peut, du fait de sa
 qualité de membre, être tenu pour responsable des obligations contractées par la
@@ -219,13 +235,7 @@ du présent Accord s’effectue en cinq (5) versements représentant vingt (20) 
 chacun. Le premier versement est effectué par chaque membre dans un délai de
 soixante (60) jours, soit après la date d’entrée en vigueur du présent Accord, soit
 après la date du dépôt de son instrument de ratification, d’acceptation, ou d’approbation conformément aux dispositions de l’art. 61, si celui-ci intervient après la date
-d’entrée en vigueur. Les quatre (4) versements suivants viennent à échéance succes4
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
-
-sivement le dernier jour de la période d’un an qui suit immédiatement l’échéance
+d’entrée en vigueur. Les quatre (4) versements suivants viennent à échéance successivement le dernier jour de la période d’un an qui suit immédiatement l’échéance
 précédente et sont effectués sous réserve des dispositions législatives propres à
 chaque membre.
 2. Cinquante (50) % du paiement de chaque versement dû au titre du par. 1 du
@@ -252,6 +262,12 @@ effectués, étant entendu que, jusqu’à ce que la Banque prenne cette décisi
 paiement du premier versement visé au paragraphe 1 du présent article se fait auprès
 de la Banque Européenne d’Investissement, en sa qualité de mandataire (trustee) de
 la Banque.
+5
+
+0.972.1
+
+Coopération économique et technique
+
 7. Pour les souscriptions autres que celles visées aux par. 1, 2 et 3 du présent article,
 les paiements effectués par un membre au titre de sa souscription des parts libérées
 du capital social autorisé de la Banque le seront en écus, en dollars des Etats-Unis ou
@@ -266,12 +282,7 @@ Ressources ordinaires en capital
 
 Aux fins du présent Accord, le terme «ressources ordinaires en capital» de la Banque
 inclut:
-5
-
-0.972.1
 (i)
-
-Coopération économique et technique
 
 le capital social autorisé de la Banque, souscrit en application de l’art. 5 du
 présent Accord, et composé d’actions à libérer et d’actions sujettes à appel;
@@ -301,6 +312,13 @@ Accord.
 la promotion de l’initiative privée et de l’esprit d’entreprise et appliquent, grâce à
 des mesures concrètes ou autres moyens, les principes énoncés à l’art. 1 du présent
 Accord.
+
+6
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 3. Au cas où un membre mettrait en œuvre une politique incompatible avec l’art. 1
 du présent Accord, ou dans des circonstances exceptionnelles, le Conseil
 d’administration examine si l’accès d’un membre aux ressources de la Banque doit
@@ -309,17 +327,11 @@ des gouverneurs. Toute décision en la matière est prise par le Conseil des gou
 trois quarts du total des voix attribuées aux membres.
 4. (i)
 
-6
-
 Tout pays bénéficiaire potentiel peut demander que la Banque lui permette
 l’accès à ses ressources à des fins limitées et sur une période de trois (3) ans
 à compter de la date d’entrée en vigueur du présent Accord. Toute demande
 de cette nature est jointe en tant que partie intégrante du présent Accord dès
 qu’elle a été présentée.
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
 
 (ii) Au cours de cette période:
 (a) la Banque fournit audit pays et aux entreprises situées sur son territoire,
@@ -352,7 +364,15 @@ sont, à tout moment et à tous égards, détenues, utilisées, engagées, inves
 autrement employées de manière totalement séparée. Les états financiers de la
 Banque font apparaître les réserves de la Banque ainsi que ses opérations ordinaires
 et, de manière séparée, ses opérations spéciales.
-2. Les ressources ordinaires en capital de la Banque ne peuvent en aucun cas supporter ou servir à apurer les pertes ou les obligations découlant d’opérations spéciales ou d’autres activités pour lesquelles des ressources des Fonds Spéciaux ont été à
+2. Les ressources ordinaires en capital de la Banque ne peuvent en aucun cas supporter ou servir à apurer les pertes ou les obligations découlant d’opérations spécia-
+
+7
+
+0.972.1
+
+Coopération économique et technique
+
+les ou d’autres activités pour lesquelles des ressources des Fonds Spéciaux ont été à
 l’origine utilisées ou engagées.
 3. Les dépenses directement liées aux opérations ordinaires sont imputées sur les
 ressources ordinaires en capital. Les dépenses directement liées aux opérations
@@ -366,13 +386,7 @@ Méthodes de fonctionnement
 1. Dans la poursuite de ses objectifs et l’exercice de sa mission tels qu’ils sont
 définis aux art. 1 et 2 du présent Accord, la Banque effectue ses opérations de l’une
 quelconque ou de toutes les manières suivantes:
-
-7
-
-0.972.1
 (i)
-
-Coopération économique et technique
 
 soit en accordant des prêts en faveur d’entreprises du secteur privé, de toute
 entreprise d’Etat fonctionnant de manière concurrentielle et se préparant à
@@ -385,7 +399,9 @@ participation des capitaux privés et/ou étrangers dans ces entreprises;
 (ii) (a) en prenant des participations dans des entreprises du secteur privé;
 (b) en prenant des participations dans toute entreprise d’Etat fonctionnant
 de manière concurrentielle et se préparant à opérer selon les règles de
-l’économie de marché et en prenant des participations dans toute entreprise d’Etat en vue de favoriser sa transition vers la propriété et le contrôle privés, le but étant notamment de faciliter ou de renforcer la participation des capitaux privés et/ou étrangers dans ces entreprises;
+l’économie de marché et en prenant des participations dans toute entreprise d’Etat en vue de favoriser sa transition vers la propriété et le
+contrôle privés, le but étant notamment de faciliter ou de renforcer la
+participation des capitaux privés et/ou étrangers dans ces entreprises;
 (c) en garantissant, lorsque d’autres moyens de financement ne sont pas
 adéquats, l’émission de titres par des entreprises du secteur privé et des
 entreprises d’Etat telles que celles visées à l’al. (b) ci-dessus aux fins
@@ -402,13 +418,17 @@ technique pour la reconstruction et le développement des infrastructures, y
 compris les programmes liés à la protection de l’environnement, nécessaires
 au développement du secteur privé et à la transition vers une économie de
 marché.
+8
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 Aux fins du présent paragraphe, une entreprise d’Etat n’est pas considérée comme
 fonctionnant de manière concurrentielle si elle n’est pas gérée de façon autonome
 dans un environnement de marché concurrentiel et si elle n’est pas soumise aux lois
 régissant la faillite.
 2. (i)
-
-8
 
 Le Conseil d’administration procède à un examen au moins annuel des
 opérations et de la stratégie de la Banque en matière de prêts dans chaque
@@ -416,10 +436,6 @@ pays bénéficiaire pour s’assurer que l’objet et la mission de la Banque te
 qu’ils sont définis aux art. 1 et 2 du présent Accord sont pleinement remplis.
 Toute décision résultant de cet examen est prise à la majorité des deux tiers
 au moins des administrateurs, représentant au moins les trois quarts du nombre total des voix attribuées aux membres.
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
 
 (ii) Cet examen comprend, entre autres, l’analyse des progrès réalisés par chaque pays bénéficaire en matière de décentralisation, de démantèlement des
 monopoles et de privatisation de son économie; il tient compte également de
@@ -448,9 +464,16 @@ b) ne sont pas considérés comme concours au secteur d’Etat les prêts et
 garanties accordés à des entreprises d’Etat ou les prises de participation
 effectuées au sein de telles entreprises qui mettent en œuvre un programme les privatisant ou faisant passer leur direction sous propriété et
 contrôle privés;
-c) ne sont pas considérés comme concours au secteur d’Etat les prêts consentis à des intermédiaires financiers qui les utilisent pour financer des
-opérations du secteur privé.
+c) ne sont pas considérés comme concours au secteur d’Etat les prêts
+consentis à des intermédiaires financiers qui les utilisent pour financer
+des opérations du secteur privé.
+
+9
+
+0.972.1
 Art. 12
+
+Coopération économique et technique
 
 Limitation des opérations ordinaires
 
@@ -464,13 +487,6 @@ le pourcentage du capital social de l’entreprise concernée que le Conseil d�
 participation le contrôle de l’entreprise concernée; elle n’exerce pas un tel contrôle
 et n’assume pas de responsabilité directe dans la gestion des entreprises dans lesquelles elle a investi, sauf en cas de défaut ou de menace de défaut pesant sur ses
 investissements, ou en cas d’insolvabilité effective ou potentielle de l’entreprise
-
-9
-
-0.972.1
-
-Coopération économique et technique
-
 auprès de laquelle elle a fait ces investissements, ou dans d’autres situations qui, du
 point de vue de la Banque, menacent lesdits investissements, la Banque peut prendre
 toute initiative ou exercer tout droit qu’elle juge nécessaire auxquels cas pour protéger ses intérêts.
@@ -483,6 +499,9 @@ Art. 13
 Principes des opérations
 
 Les opérations de la Banque sont menées selon les principes suivants:
+
+10
+
 (i)
 
 la Banque applique les principes d’une saine gestion bancaire dans toutes
@@ -517,8 +536,12 @@ avant qu’un prêt ou une garantie ne soit accordé, ou qu’une prise de parti
 adéquate et le président de la Banque doit avoir présenté au Conseil
 d’administration un rapport écrit concernant la proposition, ainsi que ses
 recommandations, établies sur la base d’une étude réalisée par les services
-de la Banque;
 
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
+de la Banque;
 (vii) la Banque n’accorde aucun financement ni aucune facilité lorsque le
 demandeur peut obtenir ailleurs des financements ou facilités suffisants,
 selon des conditions et modalités que la Banque juge raisonnables;
@@ -528,15 +551,9 @@ cas échéant, du garant, de faire face à leurs engagements dans le cadre du
 contrat de financement;
 (ix)
 
-10
-
 lorsque la Banque accorde un prêt direct, elle n’autorise l’emprunteur à
 prélever les fonds que pour couvrir les frais au fur et à mesure qu’ils sont
 engagés;
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
 
 (x)
 
@@ -573,19 +590,20 @@ charges, les échéances et les dates de paiement. En arrêtant ces conditions e
 2. Dans le cas où le bénéficiaire de prêts ou de garanties de prêts n’est pas un membre mais une entreprise d’Etat, la Banque peut, lorsque cela lui apparaît souhaitable,
 en gardant à l’esprit des approches différentes selon qu’il s’agit d’entreprises publiques ou d’Etat évoluant vers un système de propriété et de contrôle privés, exiger du
 membre ou des membres sur le territoire duquel ou desquels le projet doit être réalisé, ou d’un organisme public ou de toute émanation de ce membre ou ces membres
+
+11
+
+0.972.1
+
+Coopération économique et technique
+
 agréés par la Banque, qu’ils garantissent, conformément au contrat de prêt, le remboursement du principal, le paiement des intérêts et autres charges et commissions
 liés au prêt. Le Conseil d’administration procède à un examen annuel de la stratégie
 de la Banque en ce domaine, en prenant dûment en compte sa solvabilité.
 3. Le contrat de prêt ou de garantie indique expressément la ou les monnaies, ou
 l’écu, dans lesquels tous les paiements dus à la Banque au titre de ce prêt ou de cette
 garantie seront effectués.
-
-11
-
-0.972.1
 Art. 15
-
-Coopération économique et technique
 
 Commission et redevances
 
@@ -624,17 +642,17 @@ en premier lieu, sur les provisions visées au par. 1 du présent article;
 (ii) en deuxième lieu, sur son revenu net;
 (iii) en troisième lieu, sur la réserve spéciale prévue à l’art. 16 du présent Accord;
 (iv) en quatrième lieu, sur la réserve générale sur les excédents;
-(v) en cinquième lieu, sur le capital d’actions libérées net d’obligations; et
-(vi) en dernier lieu, sur un montant approprié au capital souscrit en actions
-sujettes à appel mais non encore appelées et dont l’appel est effectué conformément aux dispositions des par. 4 et 5 de l’art. 6 du présent Accord.
 
 12
 
 Banque européenne pour la reconstruction et le développement
 
-Art. 18
-
 0.972.1
+
+(v) en cinquième lieu, sur le capital d’actions libérées net d’obligations; et
+(vi) en dernier lieu, sur un montant approprié au capital souscrit en actions
+sujettes à appel mais non encore appelées et dont l’appel est effectué conformément aux dispositions des par. 4 et 5 de l’art. 6 du présent Accord.
+Art. 18
 
 Fonds spéciaux
 
@@ -679,17 +697,15 @@ a) avant de mettre ses obligations en vente sur le territoire d’un pays, elle
 ait obtenu l’assentiment dudit pays; et
 b) lorsque ses obligations doivent être libellées dans la monnaie d’un
 membre, elle ait obtenu l’assentiment de celui-ci;
-
-(ii) placer ou mettre en dépôt les fonds dont elle n’a pas besoin pour ses opérations;
-(iii) acheter et vendre, sur le marché secondaire, les titres qu’elle a émis ou
-garantis ou dans lesquels elle a placé des fonds;
-
 13
 
 0.972.1
 
 Coopération économique et technique
 
+(ii) placer ou mettre en dépôt les fonds dont elle n’a pas besoin pour ses opérations;
+(iii) acheter et vendre, sur le marché secondaire, les titres qu’elle a émis ou
+garantis ou dans lesquels elle a placé des fonds;
 (iv) garantir les titres dans lesquels elle a fait des placements, pour en faciliter la
 vente;
 (v) souscrire ferme ou participer à la souscription ferme de titres émis par toute
@@ -725,14 +741,15 @@ Accord;
 (iv) des monnaies que la Banque reçoit en paiement du principal, des intérêts,
 des dividendes et autres charges, perçus au titre des prêts, ou investissements
 ou du produit de la cession de ces investissements, effectués au moyen des
-ressources visées aux al. (i), (ii) et (iii) du présent paragraphe, ainsi qu’en
-paiement de commissions, de redevances ou d’autres charges.
 
 14
 
 Banque européenne pour la reconstruction et le développement
 
 0.972.1
+
+ressources visées aux al. (i), (ii) et (iii) du présent paragraphe, ainsi qu’en
+paiement de commissions, de redevances ou d’autres charges.
 
 Chapitre VI
 Organisation et gestion
@@ -791,6 +808,13 @@ les émoluments et les autres clauses du contrat qui lie le président à la
 Banque;
 (viii) d’approuver, après examen du rapport de vérification des comptes, le bilan
 général et le compte des pertes et profits de la Banque;
+
+15
+
+0.972.1
+
+Coopération économique et technique
+
 (ix)
 
 de déterminer le montant des réserves, l’affectation et la répartition des
@@ -799,12 +823,6 @@ bénéfices nets de la Banque;
 (x)
 
 de modifier le présent Accord;
-
-15
-
-0.972.1
-
-Coopération économique et technique
 
 (xi)
 
@@ -851,19 +869,20 @@ d’investissement et
 
 (ii) Douze (12) sont élus par les gouverneurs représentant d’autres membres, et
 dont:
-a) quatre (4) sont élus par les gouverneurs représentant les pays énumérés
-à l’annexe A dans la catégorie pays d’Europe centrale et orientale et qui
-peuvent bénéficier de l’assistance de la Banque;
 
 16
 
 Banque européenne pour la reconstruction et le développement
 
+a)
 b)
 c)
 
 0.972.1
 
+quatre (4) sont élus par les gouverneurs représentant les pays énumérés
+à l’annexe A dans la catégorie pays d’Europe centrale et orientale et qui
+peuvent bénéficier de l’assistance de la Banque;
 quatre (4) sont élus par les gouverneurs représentant les pays énumérés
 à l’Annexe A du présent Accord dans la catégorie autres pays européens;
 quatre (4) sont élus par les gouverneurs représentant les pays énumérés
@@ -901,19 +920,18 @@ mandat, un successeur peut de la même manière être choisi pour la durée dudi
 mandat restant à courir par un vote des gouverneurs qui ont élu l’ancien administrateur; l’élection doit se faire à la majorité des voix exprimées par ces gouverneurs.
 Pendant la vacance du poste, le suppléant de l’ancien administrateur exerce les
 pouvoirs de ce dernier, sauf celui de nommer un suppléant.
+
+17
+
+0.972.1
 Art. 27
+
+Coopération économique et technique
 
 Conseil d’administration: Pouvoirs
 
 Sans préjudice des pouvoirs que l’art. 24 du présent Accord confère au Conseil des
 gouverneurs, le Conseil d’administration assure la direction des opérations générales
-
-17
-
-0.972.1
-
-Coopération économique et technique
-
 de la Banque; à cette fin, il exerce, outre les compétences qui lui sont expressément
 attribuées par le présent Accord, tous les pouvoirs qui lui sont délégués par le
 Conseil des gouverneurs, et en particulier:
@@ -958,16 +976,16 @@ majorité des voix attribuées aux membres prenant part au vote.
 3. Lors d’un vote au Conseil d’administration, chaque administrateur dispose du
 nombre de voix attribuées aux gouverneurs qui l’ont élu et des voix dont dispose
 tout gouverneur lui ayant confié ses voix, conformément aux dispositions de la
-Section D de l’annexe B. Un administrateur représentant plus d’un membre ne doit
-pas nécessairement émettre en bloc les voix des membres qu’il représente. Sauf
-disposition contraire du présent Accord, et hormis le cas des décisions de politique
-générale qui sont prises à la majorité d’au moins deux tiers des voix attribuées aux
 18
 
 Banque européenne pour la reconstruction et le développement
 
 0.972.1
 
+Section D de l’annexe B. Un administrateur représentant plus d’un membre ne doit
+pas nécessairement émettre en bloc les voix des membres qu’il représente. Sauf
+disposition contraire du présent Accord, et hormis le cas des décisions de politique
+générale qui sont prises à la majorité d’au moins deux tiers des voix attribuées aux
 membres prenant part au vote, toutes les questions dont le Conseil d’administration
 est appelé à connaître sont tranchées à la majorité des voix attribuées aux membres
 prenant part au vote.
@@ -1005,16 +1023,17 @@ Vice-président(s)
 1. Le Conseil d’administration nomme un ou plusieurs vice-présidents sur recommandation du président. Le Conseil d’administration détermine la durée du mandat
 du ou des vice-présidents, les pouvoirs qu’ils détiennent, et les fonctions d’administration de la Banque dont ils s’acquittent. En cas d’absence ou d’incapacité du
 président, un vice-président exerce l’autorité et accomplit les fonctions du président.
-2. Un vice-président peut participer aux réunions du Conseil d’administration mais
-ne prend pas part au vote lors de ces réunions sauf s’il remplace le président, auquel
-cas il peut voter et sa voix est alors prépondérante.
 
 19
 
 0.972.1
-Art. 32
 
 Coopération économique et technique
+
+2. Un vice-président peut participer aux réunions du Conseil d’administration mais
+ne prend pas part au vote lors de ces réunions sauf s’il remplace le président, auquel
+cas il peut voter et sa voix est alors prépondérante.
+Art. 32
 
 Caractère international de la Banque
 
@@ -1057,21 +1076,20 @@ résultats de ses opérations. Les comptes financiers sont tenus en écus.
 l’environnement et peut publier d’autres rapports si elle le juge souhaitable pour
 favoriser la réalisation de son objet.
 3. Des exemplaires de tous les rapports, relevés et publications effectués en application du présent article sont adressés aux membres.
-Art. 36
-
-Affectation et répartition du revenu net
-
-1. Le Conseil des gouverneurs déterminé au moins chaque année la partie du revenu
-net de la Banque qui, après déduction des fonds à verser aux réserves ou, si nécessaire, des pertes éventuelles en application du par. 1 de l’art. 17 du présent Accord,
 
 20
 
 Banque européenne pour la reconstruction et le développement
 
+Art. 36
+
 0.972.1
 
-est affectée aux excédents, à d’autres emplois ou, s’il en existe, distribuée. Toute
-décision sur l’affectation du revenu net de la Banque à d’autres emplois est prise à la
+Affectation et répartition du revenu net
+
+1. Le Conseil des gouverneurs déterminé au moins chaque année la partie du revenu
+net de la Banque qui, après déduction des fonds à verser aux réserves ou, si nécessaire, des pertes éventuelles en application du par. 1 de l’art. 17 du présent Accord, est
+affectée aux excédents, à d’autres emplois ou, s’il en existe, distribuée. Toute décision sur l’affectation du revenu net de la Banque à d’autres emplois est prise à la
 majorité d’au moins deux tiers des gouverneurs, représentant au moins deux tiers du
 nombre total des voix attribuées aux membres. Aucune distribution ni aucune affectation n’est faite avant que la réserve générale n’atteigne dix (10) pour cent au moins
 du capital social autorisé.
@@ -1108,18 +1126,18 @@ même majorité de lui rendre sa qualité de membre.
 2. Un membre frappé de suspension ne peut exercer aucun des droits conférés par le
 présent Accord, exception faite du droit de retrait; il reste néanmoins soumis à toutes
 ses obligations de membre.
+
+21
+
+0.972.1
 Art. 39
+
+Coopération économique et technique
 
 Apurement des comptes des anciens membres de la Banque
 
 1. Après la date à laquelle un membre perd sa qualité de membre, il reste tenu par
-ses obligations directes ainsi que par ses engagements conditionnels envers la Ban21
-
-0.972.1
-
-Coopération économique et technique
-
-que aussi longtemps que subsiste un encours des prêts et des garanties consentis ou
+ses obligations directes ainsi que par ses engagements conditionnels envers la Banque aussi longtemps que subsiste un encours des prêts et des garanties consentis ou
 des prises de participation réalisées avant qu’il ait cessé d’être membre; cependant,
 ce membre cesse d’être responsable des prêts et garanties et des prises de participation consentis et réalisés ultérieurement par la Banque, et de participer, soit aux
 revenus, soit aux dépenses de la Banque.
@@ -1157,15 +1175,14 @@ tenu de rembourser, sur demande, le montant à concurrence duquel le prix de
 rachat de ses actions aurait été réduit s’il avait été tenu compte de ces pertes
 au moment de la fixation du prix de rachat. En outre, l’ancien membre reste
 soumis à tout appel de souscriptions non libérées, au titre du par. 4 de l’art. 6
-du présent Accord, dans la mesure où il y aurait été tenu si la réduction de
-capital était survenue et l’appel fait au jour de la fixation du prix de rachat.
-
 22
 
 Banque européenne pour la reconstruction et le développement
 
 0.972.1
 
+du présent Accord, dans la mesure où il y aurait été tenu si la réduction de
+capital était survenue et l’appel fait au jour de la fixation du prix de rachat.
 4. Si la Banque met fin à ses opérations, conformément à l’art. 41 du présent
 Accord, dans les six (6) mois suivant la date à laquelle un membre perd cette qualité,
 tous les droits de cet ancien membre sont déterminés conformément aux dispositions
@@ -1213,15 +1230,14 @@ avant:
 que toutes les obligations envers les créanciers aient été liquidées ou aient
 fait l’objet de mesures appropriées; et
 
-(ii) que le Conseil des gouverneurs ait pris la décision de procéder à une distribution, par un vote des deux tiers au moins des gouverneurs représentant au
-moins trois quarts du nombre total des voix attribuées aux membres.
-
 23
 
 0.972.1
 
 Coopération économique et technique
 
+(ii) que le Conseil des gouverneurs ait pris la décision de procéder à une distribution, par un vote des deux tiers au moins des gouverneurs représentant au
+moins trois quarts du nombre total des voix attribuées aux membres.
 2. Toute distribution des avoirs entre les membres est proportionnelle à la part de
 capital social détenu par chaque membre, et elle est effectuée aux dates et dans les
 conditions que la Banque trouve justes et équitables. Les parts d’avoirs distribuées
@@ -1264,21 +1280,21 @@ membres, ou détenant d’eux des créances. Les biens et avoirs de la Banque, o
 qu’ils soient situés et quel qu’en soit le détenteur, sont exemptés de toute forme de
 saisie, ou mesures d’exécution aussi longtemps qu’un arrêt définitif n’a pas été
 rendu contre la Banque.
+
+24
+
+Banque européenne pour la reconstruction et le développement
+
 Art. 47
+
+0.972.1
 
 Insaisissabilité des avoirs
 
 Les biens et avoirs de la Banque, où qu’ils se trouvent et quel qu’en soit le détenteur,
 sont exemptés de perquisition, réquisition, confiscation, expropriation ou de toute
 autre forme de saisie ou de mainmise, de la part du pouvoir exécutif ou législatif.
-
-24
-
-Banque européenne pour la reconstruction et le développement
-
 Art. 48
-
-0.972.1
 
 Inviolabilité des archives
 
@@ -1325,17 +1341,17 @@ réglementation des changes, que celles qui sont accordées par les membres
 aux représentants, fonctionnaires et employés de rang analogue des autres
 membres; et
 
-(ii) bénéficient, du point de vue des facilités de déplacement, du même traitement que celui qui est accordé par les membres aux représentants fonctionnaires et employés de rang analogue des autres membres.
-2. Les conjoints et les personnes à charge des administrateurs, des administrateurs-suppléants, des fonctionnaires, des employés et des experts de la Banque, qui
-sont résidents dans le pays où est établi le siège de la Banque, peuvent exercer un
-emploi dans ce pays. Les conjoints et les personnes à charge des administrateurs, des
-administrateurs-suppléants, des fonctionnaires, des employés et des experts de la
 25
 
 0.972.1
 
 Coopération économique et technique
 
+(ii) bénéficient, du point de vue des facilités de déplacement, du même traitement que celui qui est accordé par les membres aux représentants fonctionnaires et employés de rang analogue des autres membres.
+2. Les conjoints et les personnes à charge des administrateurs, des administrateurs-suppléants, des fonctionnaires, des employés et des experts de la Banque, qui
+sont résidents dans le pays où est établi le siège de la Banque, peuvent exercer un
+emploi dans ce pays. Les conjoints et les personnes à charge des administrateurs, des
+administrateurs-suppléants, des fonctionnaires, des employés et des experts de la
 Banque, qui sont résidents dans le pays où est établie une agence ou une succursale
 de la Banque, peuvent exercer, dans la mesure du possible et conformément aux lois
 du pays, un emploi dans ce pays. De façon à mettre en œuvre les dispositions du
@@ -1371,6 +1387,13 @@ laquelle cet impôt est appliqué, ces traitements et émoluments sont exemptés
 impôt national sur le revenu. Toutefois, les membres peuvent prendre en compte les
 traitements et émoluments ainsi exemptés pour le calcul du montant de l’impôt sur
 les revenus provenant d’autres sources.
+
+26
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 7. Nonobstant les dispositions du paragraphe 6 du présent article, un membre peut,
 lors du dépôt de son instrument de ratification, d’acceptation, ou d’approbation,
 déclarer se réserver pour lui-même, ses subdivisions politiques ou ses collectivités
@@ -1379,12 +1402,6 @@ ses citoyens ou à ses ressortissants. La Banque est exemptée de toute obligati
 payer, de retenir ou de collecter de tels impôts. La Banque n’effectue aucun remboursement pour de tels impôts.
 8. Le par. 6 du présent article ne s’applique pas aux pensions et rentes versées par la
 Banque.
-26
-
-Banque européenne pour la reconstruction et le développement
-
-0.972.1
-
 9. Aucun impôt de quelque nature que ce soit n’est perçu sur les obligations ou
 valeurs émises par la Banque ni sur les dividendes et intérêts correspondants, quel
 que soit le détenteur de ces titres:
@@ -1425,6 +1442,12 @@ peut être levé sans porter atteinte aux intérêts de la Banque. Dans des circ
 semblables et dans les mêmes conditions, le Conseil d’administration a le droit et le
 devoir de lever toute immunité, tout privilège ou toute exemption accordé au président et à chaque vice-président.
 
+27
+
+0.972.1
+
+Coopération économique et technique
+
 Chapitre IX
 Amendements, interprétation, arbitrage
 Art. 56
@@ -1435,12 +1458,6 @@ Amendements
 membre, d’un gouverneur ou du Conseil d’administration, est communiquée au
 Président du Conseil des gouverneurs qui en saisit ledit Conseil. Si l’amendement
 proposé est approuvé par le Conseil, la Banque demande par un des quelconques
-27
-
-0.972.1
-
-Coopération économique et technique
-
 moyens rapides de communication, à tous les membres, s’ils acceptent cette proposition d’amendement. Quand les trois quarts au moins des membres (comprenant au
 moins deux pays d’Europe centrale et orientale énumérés à l’annexe A), disposant
 des quatre cinquièmes au moins du nombre total des voix attribuées aux membres
@@ -1476,20 +1493,20 @@ Banque, est soumise au Conseil d’administration pour décision. Si la question
 affecte particulièrement un membre qui n’est pas représenté par un administrateur de
 sa nationalité, ce membre a en pareil cas le droit de se faire représenter directement à
 la réunion du Conseil d’administration qui examine cette question. Son représentant
+
+28
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 ne dispose toutefois d’aucun droit de vote. Ce droit de représentation fait l’objet
 d’un règlement pris par le Conseil des gouverneurs.
 2. Dans toute affaire où le Conseil d’administration a pris une décision au titre du
 paragraphe 1 du présent article, tout membre peut demander que la question soit
 portée devant le Conseil des gouverneurs dont la décision est sans appel. En attendant que le Conseil des gouverneurs ait statué, la Banque peut, dans la mesure où
 elle l’estime nécessaire, agir sur la base de la décision du Conseil d’administration.
-
-28
-
-Banque européenne pour la reconstruction et le développement
-
 Art. 58
-
-0.972.1
 
 Arbitrage
 
@@ -1529,18 +1546,17 @@ Ratification, acceptation ou approbation
 
 1. Le présent Accord est soumis à la ratification, à l’acceptation ou à l’approbation
 des signataires. Les instruments de ratification, d’acceptation ou d’approbation sont,
-sous réserve des dispositions du par. 2 du présent article, déposés auprès du dépositaire le 31 mars 1991 au plus tard. Le dépositaire informe dûment les autres signataires du dépôt de chaque instrument et de la date de ce dépôt.
-2. Tout signataire peut devenir partie au présent Accord en déposant un instrument
-de ratification, d’acceptation ou d’approbation dans un délai d’un an après la date de
-son entrée en vigueur ou, si besoin est, jusqu’à une date ultérieure arrêtée par une
-majorité des gouverneurs, représentant la majorité du nombre total des voix attribuées aux membres.
-
-29
+sous réserve des dispositions du par. 2 du présent article, déposés auprès du déposi29
 
 0.972.1
 
 Coopération économique et technique
 
+taire le 31 mars 1991 au plus tard. Le dépositaire informe dûment les autres signataires du dépôt de chaque instrument et de la date de ce dépôt.
+2. Tout signataire peut devenir partie au présent Accord en déposant un instrument
+de ratification, d’acceptation ou d’approbation dans un délai d’un an après la date de
+son entrée en vigueur ou, si besoin est, jusqu’à une date ultérieure arrêtée par une
+majorité des gouverneurs, représentant la majorité du nombre total des voix attribuées aux membres.
 3. Un signataire qui dépose un des instruments visés au par. 1 du présent article
 avant la date d’entrée en vigueur du présent Accord devient membre de la Banque à
 cette date. Tout autre signataire qui se conforme aux dispositions du paragraphe
@@ -1578,22 +1594,29 @@ commencera ses opérations; et
 (iv) prend toutes autres dispositions utiles pour préparer le commencement des
 opérations de la Banque.
 3. La Banque notifie aux membres la date à laquelle elle commencera ses opérations.
+
+30
+
+Banque européenne pour la reconstruction et le développement
+
+0.972.1
+
 Fait à Paris, le 29 mai 1990, en un seul exemplaire original, dont les versions en
 langues anglaise, française, allemande et russe font également foi, et déposé dans les
 archives du dépositaire qui en transmet des copies certifiées conformes à tous les
 membres potentiels énumérés à l’annexe A du présent Accord.
 Suivent les signatures
 
-30
+31
 
 0.972.1
 
-Banque européenne pour la reconstruction et le développement
+Coopération économique et technique
 
 Annexe A
 
 Souscriptions initiales au capital social autorisé pour
-les membres potentiels2 susceptibles de devenir membres
+les membres potentiels3 susceptibles de devenir membres
 conformément aux dispositions de l’art. 61
 Nombre
 d’actions
@@ -1689,17 +1712,17 @@ Suède
 Suisse
 Turquie
 
-2
+3
+
+32
 
 Les membres potentiels sont classés dans les catégories visées ci-dessus exclusivement
 aux fins du présent Accord. Dans les autres dispositions du présent Accord, les pays
 bénéficiaires figurent sous le nom de pays d’Europe centrale et orientale.
 
-31
-
 0.972.1
 
-Coopération économique et technique
+Banque européenne pour la reconstruction et le développement
 
 Nombre
 d’actions
@@ -1779,11 +1802,12 @@ D – Pays non européens
 
 Total
 
-32
-
-Banque européenne pour la reconstruction et le développement
+33
 
 0.972.1
+
+Coopération économique et technique
+
 Annexe B
 
 Section A
@@ -1831,11 +1855,11 @@ total obtenu par une personne à plus de 4,5 % est réputé donner toutes ses vo
 ladite personne, même si le total des voix obtenues par celle-ci dépasse ainsi 5,5 %
 et ne peut plus participer à un autre scrutin.
 
-33
+34
+
+Banque européenne pour la reconstruction et le développement
 
 0.972.1
-
-Coopération économique et technique
 
 8. Sous réserve de l’application du par. 10 de la présente Section, si, après le second
 tour, il n’y a pas encore 11 élus, il est procédé, suivant les mêmes principes et procédures définis dans la présente Section, à des scrutins supplémentaires jusqu’à ce
@@ -1874,11 +1898,11 @@ qui recueillent le plus grand nombre de voix sont élues administrateurs; toutef
 une personne ayant recueilli moins de 12 % de l’ensemble des voix susceptibles
 d’être exprimées (voix inscrites) au titre de la Section B (i) ne peut pas être réputée
 élue.
-34
-
-Banque européenne pour la reconstruction et le développement
+35
 
 0.972.1
+
+Coopération économique et technique
 
 5. Sous réserve de l’application du par. 10 de la présente Section, si 4 personnes ne
 sont pas élues au premier tour, il est procédé à un second tour dans lequel, sauf s’il
@@ -1920,11 +1944,11 @@ signataire ou le groupe de signataires devient membre. Cet administrateur est r�
 avoir été élu par le Conseil des gouverneurs lors de la séance inaugurale, conformément au par. 3 de l’art. 26 du présent Accord, s’il est élu pendant la période au cours
 de laquelle le premier Conseil d’administration exerce ses fonctions.
 
-35
+36
+
+Banque européenne pour la reconstruction et le développement
 
 0.972.1
-
-Coopération économique et technique
 
 Section B (ii)
 Election des administrateurs par les gouverneurs représentant les pays
@@ -1973,11 +1997,11 @@ qu’il y ait 4 élus, sous réserve qu’à tout moment après l’élection de
 quatrième peut être élue à la majorité simple des voix restantes, par dérogation aux
 dispositions du paragraphe 4.
 
-36
-
-Banque européenne pour la reconstruction et le développement
+37
 
 0.972.1
+
+Coopération économique et technique
 
 9. Dans le cas d’une augmentation ou d’une réduction du nombre des administrateurs à élire par les gouverneurs de la Section B (ii), les pourcentages minimum et
 maximum définis aux par. 4, 5, 6 et 7 de la présente Section sont ajustés en conséquence par le Conseil des gouverneurs.
@@ -2011,6 +2035,9 @@ d’être exprimées (voix inscrites) au titre de la Section B (iii) ne peut pas
 sont pas élues au premier tour, il est procédé à un second tour dans lequel, sauf s’il
 n’y avait plus de 4 candidats, la personne qui a obtenu le plus petit nombre de voix
 au premier tour ne peut participer au scrutin et seuls votent:
+
+38
+
 a)
 
 les gouverneurs qui ont voté au premier tour pour une personne non élue et
@@ -2021,11 +2048,9 @@ les gouverneurs dont les voix données à une personne élue sont réputées, au
 termes des par. 6 et 7 de la présente Section, avoir porté le nombre des voix
 recueillies par cette personne au-dessus de 9 % des voix inscrites.
 
-37
+Banque européenne pour la reconstruction et le développement
 
 0.972.1
-
-Coopération économique et technique
 
 6. Pour déterminer si les voix émises par un gouverneur sont réputées avoir porté le
 total obtenu par une personne donnée à plus de 9 % des voix inscrites, les 9 % sont
@@ -2061,11 +2086,11 @@ Accord, d’augmenter ou de réduire le nombre des administrateurs, ou de modifi
 composition du Conseil d’administration, afin de prendre en considération les changements intervenus dans le nombre de membres de la Banque, le Conseil des gouverneurs devra préalablement examiner s’il est nécessaire d’amender la présente
 annexe, et dans l’affirmative, il peut procéder aux amendements qu’il juge nécessaire dans le cadre de ladite décision.
 
-38
-
-Banque européenne pour la reconstruction et le développement
+39
 
 0.972.1
+
+Coopération économique et technique
 
 Section D
 Vote par procuration
@@ -2078,11 +2103,11 @@ Une décision prise par un gouverneur qui ne participe pas au scrutin lors de
 l’élection d’un administrateur, n’affecte en rien le calcul des voix inscrites effectué
 conformément aux sections A, B (i), B (ii), ou B (iii) de la présente annexe.
 
-39
+40
+
+Banque européenne pour la reconstruction et le développement
 
 0.972.1
-
-Coopération économique et technique
 
 Au président de la conférence
 établissant la Banque Européenne
@@ -2124,11 +2149,11 @@ caractère multilatéral de la Banque, ne choisira à aucun moment de procéder 
 emprunts dont le montant empêcherait le maintien de la nécessaire diversité des
 opérations de la Banque ou qui dépasserait les limites prudentes de son encours.
 
-40
-
-Banque européenne pour la reconstruction et le développement
+41
 
 0.972.1
+
+Coopération économique et technique
 
 Je vous prie de croire, M. le Président, à l’assurance de ma plus haute considération.
 
@@ -2137,21 +2162,21 @@ Président du Conseil d’administration
 de la Banque d’Etat d’URSS
 Victor V. Gerashchenko
 
-41
+42
 
 0.972.1
 
-Coopération économique et technique
+Banque européenne pour la reconstruction et le développement
 
-Champ d'application le 10 mai 20063
+Champ d'application le 10 mai 20064
 Etats parties
 
 Ratification
 
 Allemagne
 13 février
-27 mars
 Australie*
+27 mars
 Autriche
 23 janvier
 Banque européenne d'investissement
@@ -2165,9 +2190,6 @@ Canada*
 25 février
 Chypre
 3 décembre
-Communauté européenne
-(CE/UE/CEE)
-25 novembre
 Corée (Sud)
 14 janvier
 Danemark
@@ -2222,10 +2244,12 @@ Russie
 29 mars
 Serbie
 29 mars
+Suède*
+17 janvier
+Suisse*
+29 mars
 
-3
-
-42
+4
 
 Entrée en vigueur
 
@@ -2245,20 +2269,6 @@ Entrée en vigueur
 1991
 1990
 1991
-1990
-
-28 mars
-11 avril
-28 mars
-28 mars
-28 mars
-
-1991
-1991
-1991
-1991
-1991
-
 1990
 1991
 1991
@@ -2287,7 +2297,13 @@ Entrée en vigueur
 1990
 1991
 1991
+1991
+1991
 
+28 mars
+11 avril
+28 mars
+28 mars
 28 mars
 28 mars
 28 mars
@@ -2316,7 +2332,13 @@ Entrée en vigueur
 28 mars
 29 mars
 29 mars
+28 mars
+29 mars
 
+1991
+1991
+1991
+1991
 1991
 1991
 1991
@@ -2345,39 +2367,38 @@ Entrée en vigueur
 1991
 1991
 1991
+1991
+1991
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(www.dfae.admin.ch/traites).
+
+43
 
 0.972.1
 
-Banque européenne pour la reconstruction et le développement
+Coopération économique et technique
 
 Etats parties
 
 Ratification
 
-Suède*
-Suisse*
 Turquie
+Union européenne
 
-17 janvier
 29 mars
-29 mars
+25 novembre
 
 *
 
 Entrée en vigueur
 
 1991
-1991
-1991
+1990
 
+29 mars
 28 mars
-29 mars
-29 mars
 
-1991
 1991
 1991
 
@@ -2392,10 +2413,4 @@ Conformément à l’art. 53, par. 7, de l’accord, la Suisse se réserve le dr
 les traitements et émoluments versés par la Banque à ses ressortissants qui résident
 de manière permanente sur son territoire.
 
-43
-
-0.972.1
-
 44
-
-Coopération économique et technique
