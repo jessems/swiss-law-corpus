@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061001-de-pdf-a.pdf"
+version: "2006-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061016/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061016-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 3. Oktober 2006)
+vom 7. Dezember 1998 (Stand am 24. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5228,7 +5228,7 @@ Zusammenhang mit Abkommen vom 26. Okt. 2004 zwischen der Schweiz und der EG
 Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
 weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
 (AS 2006 867), Ziff. I der V des BLW vom 25. Juli 2006 (AS 2006 3311) sowie Ziff. I
-der V des EVD vom 10. Aug. 2006 (AS 2006 3435).
+der V des EVD vom 16. Okt. 2006 (AS 2006 4187).
 
 41
 
@@ -6059,8 +6059,8 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
-Kartoffelprodukte
+7. Marktordnung Kartoffeln, inklusive Saatkartoffeln,
+sowie Kartoffelprodukte
 Nummer des
 Zollkontingentes
 
@@ -6090,18 +6090,18 @@ Kartoffeln, inklusive Saatkartoffeln
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 42
 43
 44
+45
 
-Vorübergehende Erhöhung
-des Zollkontingentes für 200642
-Vorübergehende Erhöhung
-des Zollkontingentes für 200643
-Vorübergehende Erhöhung
-des Zollkontingentes für 200644
+Vorübergehende Erhöhung des Zollkontingentes für 200642
+Vorübergehende Erhöhung des Zollkontingentes für 200643
+Vorübergehende Erhöhung des Zollkontingentes für 200644
+Vorübergehende Erhöhung des Zollkontingentes für 200645
 Kartoffelprodukte
 
 0701.1010
@@ -6118,6 +6118,10 @@ Kartoffelprodukte
 
 12 500
 
+0701.9010
+
+21’900
+
 0710.1010
 9021
 0712.9021
@@ -6133,7 +6137,6 @@ Kartoffelprodukte
 2005.2021
 2022
 2092
-2093
 
 4 000
 
@@ -6142,6 +6145,7 @@ Kartoffelprodukte
 gültig ab 8. März 2006
 gültig ab 15. Mai 2006
 gültig ab 11. August 2006
+gültig ab 16. Oktober 2006
 
 49
 
@@ -6168,6 +6172,7 @@ Zollkontingentes
 
 [1]
 
+2093
 9021
 9051
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
@@ -6232,7 +6237,6 @@ Zollkontingentes
 9011
 9018
 9020
-9021
 
 166 076
 [2]
@@ -6256,6 +6260,7 @@ Zollkontingentes
 
 [1]
 
+9021
 9030
 9031
 9040
@@ -6309,7 +6314,6 @@ Zollkontingentes
 1020
 1021
 1030
-1031
 
 51
 
@@ -6332,6 +6336,7 @@ Zollkontingentes
 
 [1]
 
+1031
 9011
 9018
 9021
@@ -6386,7 +6391,6 @@ ex
 6011
 6012
 6090
-7010
 
 52
 
@@ -6409,6 +6413,7 @@ Zollkontingentes
 
 [1]
 
+7010
 7011
 7090
 9011
@@ -6605,7 +6610,6 @@ Erzeugnisse aus Kernobst
 9031
 9041
 9051
-9071
 
 244
 
@@ -6634,6 +6638,7 @@ Zollkontingentes
 
 [1]
 
+9071
 9081
 2202. 9021
 9051
@@ -6858,7 +6863,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 545
+Anhang 546
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -6897,7 +6902,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-45
+46
 
 58
 
@@ -6932,7 +6937,7 @@ in Kraft seit 1. März 2002 (SR 631.251.1).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 646
+Anhang 647
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -6968,7 +6973,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-46
+47
 
 insgesamt 0,5 kg
 
@@ -6994,7 +6999,7 @@ in Kraft seit 1. März 2002 (SR 631.251.1).
 
 Landwirtschaft
 
-Anhang 747
+Anhang 748
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze
@@ -7071,7 +7076,7 @@ mit Einheitsdokument
 
 Die Gebühr wird je einzelne verzollte Warenpartie erhoben.
 
-47
+48
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005 (AS 2005 5539). Bereinigt
 gemäss Anhang Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum
@@ -7083,7 +7088,7 @@ Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 848
+Anhang 849
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -7094,7 +7099,7 @@ Tarifnummer
 0105. 1200
 0105. 9200
 
-48
+49
 
 Warenbezeichnung
 
