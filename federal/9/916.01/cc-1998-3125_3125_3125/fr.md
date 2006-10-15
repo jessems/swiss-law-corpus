@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061001-fr-pdf-a.pdf"
+version: "2006-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061016-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 3 octobre 2006)
+du 7 décembre 1998 (Etat le 24 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -774,7 +774,7 @@ modification du tarif des douanes annexé à la loi sur le tarif des douanes ain
 d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE
 sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du 23 nov.
 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. I de l’O du
-DFE du 14 sept. 2006 (RO 2006 3863) et le ch. I de l'O de l'OFAG du 22 sept. 2006
+DFE du 14 sept. 2006 (RO 2006 3863) et le ch. I de l’O de l’OFAG du 22 sept. 2006
 (RO 2006 3947).
 
 916.01
@@ -5369,7 +5369,7 @@ al. 1 de l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O d
 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en
 relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867), le ch. I
 de l’O de l’OFAG du 25 juillet 2006 (RO 2006 3311) et le ch. I de l’O du DFE du
-10 août 2006 (RO 2006 3435).
+16 oct. 2006 (RO 2006 4187).
 
 41
 
@@ -6242,17 +6242,21 @@ Augmentation temporaire du contingent tarifaire
 pour 200644
 Augmentation temporaire du contingent tarifaire
 pour 200645
+Augmentation temporaire du contingent tarifaire
+pour 200646
 Produits à base de pommes de terre
 
 14.1
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 43
 44
 45
+46
 
 0701. 1010
 9010
@@ -6267,6 +6271,10 @@ Produits à base de pommes de terre
 0701. 9010
 
 12 500
+
+0701. 9010
+
+21 900
 
 0710. 1010
 9021
@@ -6291,6 +6299,7 @@ Produits à base de pommes de terre
 valable à partir du 8 mars 2006
 valable à partir du 15 mai 2006
 valable à partir du 11 août 2006
+valable à partir du 16 oct. 2006
 
 49
 
@@ -7022,7 +7031,7 @@ Caséine
 
 Agriculture
 
-Annexe 546
+Annexe 547
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -7064,7 +7073,7 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-46
+47
 
 58
 
@@ -7097,7 +7106,7 @@ en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Importations agricoles
 
-Annexe 647
+Annexe 648
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -7133,7 +7142,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-47
+48
 
 au total
 
@@ -7173,7 +7182,7 @@ voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Agriculture
 
-Annexe 748
+Annexe 749
 (art. 29)
 
 Tarif des émoluments
@@ -7262,7 +7271,7 @@ document unique
 
 L’émolument est perçu sur chaque lot de marchandises dédouané
 
-48
+49
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5539).
 Mise à jour selon le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la
@@ -7274,7 +7283,7 @@ dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 8
 Importations agricoles
 
 916.01
-Annexe 849
+Annexe 850
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -7285,7 +7294,7 @@ Numéro du tarif
 0105. 1200
 0105. 9200
 
-49
+50
 
 Désignation de la marchandise
 
