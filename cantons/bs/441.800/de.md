@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.800"
 title: "Studierenden-Ordnung der Universität Basel"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/10002/de"
+version: "2006-10-22"
+source: "https://www.lexfind.ch/tolv/10008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2761"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ die arbeitsrechtlichen Bestimmungen und Vereinbarungen vorbehalten.
 SG 440.110.
 
 1
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -133,7 +133,7 @@ der Universität in geeigneter Form mitgeteilt.
 Die Studierenden erhalten regelmässig eine Datenabschrift über bestandene bzw. nicht bestandene Leistungsüberprüfungen und den aktuellen Stand der erworbenen Kreditpunkte.
 
 3
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -216,7 +216,7 @@ Die Gaststudierenden haben im übrigen die Rechte und Pflichten der
 Studierenden.
 
 5
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -266,8 +266,8 @@ Kreditpunkte können nur von Immatrikulierten erworben werden.
 Zuständigkeit
 § 19. Die Immatrikulation erfolgt durch das Rektorat.
 Anmeldung zum Studium
-§ 20. In jedem Semester findet eine Immatrikulation statt. Der Anmeldetermin für das Sommersemester ist der 31. Januar und für das
-Wintersemester der 1. Juli. Vorbehalten bleiben frühere Anmeldefristen für Studiengänge mit Zulassungsbeschränkungen.
+§ 20. In jedem Semester findet eine Immatrikulation statt. Der Anmeldetermin für das Frühjahrsemester ist der 30. November und für
+das Herbstsemester der 30. April. Vorbehalten bleiben frühere Anmeldefristen für Studiengänge mit Zulassungsbeschränkungen.3)
 2
 Die Studierenden müssen die Unterlagen für die Anmeldung und die
 Immatrikulation vollständig und wahrheitsgetreu ausfüllen sowie die
@@ -294,14 +294,16 @@ Hochschulen bedarf der Bewilligung des Rektorats.
 Ist für einen bestimmten Studiengang der gleichzeitige Besuch mehrerer Hochschulen unerlässlich, so soll die Immatrikulation da vorgenommen werden, wo der Abschluss erworben wird.
 4
 Studierende können sich in begründeten Fällen in mehreren Studiengängen einschreiben.
-
 2)
 
 Vorbehalten bleiben die für die Universitäten verbindlichen Bestimmungen
 der Schweizerischen Universitätskonferenz (SUK).
+3)
+§ 20 Abs. 1 in der Fassung der Regenz vom 14. 6. 2006 (wirksam seit 22. 10.
+2006).
 
 7
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -384,7 +386,7 @@ nach § 7 dieser Ordnung.
 Die Studierenden erhalten eine Abgangsbestätigung.
 
 9
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -477,7 +479,7 @@ Grundsatz
 schweizerischen Zivilgesetzbuches.
 
 11
-1. 10. 2005 71
+1. 1. 2007 75
 
 441.800
 
@@ -559,4 +561,4 @@ Sie ersetzt die Studierenden-Ordnung der Universität Basel vom
 27. Oktober 1999.
 
 13
-1. 10. 2005 71
+1. 1. 2007 75
