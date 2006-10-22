@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2003-11-24"
-source: "https://www.lexfind.ch/tolv/187623/de"
+version: "2006-10-23"
+source: "https://www.lexfind.ch/tolv/187622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 481
 
-Verordnung
-über den Natur- und Heimatschutz
+Verordnung über den Natur- und Heimatschutz (VNH)
 vom 13. März 19891
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 26 Abs. 1 des Baugesetzes vom 28. April 1985 und Art. 24 der Kantonsverfassung vom 24. Wintermonat 1872 sowie in Vollziehung der Bundesgesetzgebung über den Natur- und Heimatschutz,
+gestützt auf die Bundesgesetzgebung über den Natur- und Heimatschutz und
+Art. 26 Abs. 1 des Baugesetzes vom 28. April 1985 (BauG) ,2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 Art. 1
 Diese Verordnung bezweckt den Schutz der einheimischen Tier- und Pflanzenwelt
@@ -28,7 +30,7 @@ sowie der Natur- und Kulturdenkmäler.
 
 Zweck
 
-Art. 2
+Art. 23
 1
 
 Die Erhaltung von Landschaft, Natur, Ufer und Ortsbild werden in erster Linie durch
@@ -40,29 +42,31 @@ Schutzmassnahmen
 2
 
 Naturschutzgebiete und Einzelobjekte können auch durch Vereinbarung mit dem
-Grundeigentümer geschützt werden.
+Grundeigentümer* geschützt werden.
 3
 
 Anordnungen sind so zu treffen, dass die Rechte des Eigentümers oder Bewirtschafters nicht mehr als notwendig beschränkt werden.
 4
 
-Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenenfalls auf Antrag der zuständigen Behörde entsprechend ihrer Schutzwürdigkeit
-in solche von regionaler oder von lokaler Bedeutung eingeteilt. Bewertungskriterien
-sind unter anderen: Seltenheit, Gefährdung, Eigenart, wissenschaftlicher oder pädagogischer Wert, Lage und Verteilung.
+Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenenfalls auf Antrag der zuständigen Behörde entsprechend ihrer Schutzwürdigkeit in solche von regionaler oder von lokaler Bedeutung eingeteilt. Bewertungskriterien sind unter anderen: Seltenheit, Gefährdung, Eigenart, wissenschaftlicher oder
+pädagogischer Wert, Lage und Verteilung.
 Art. 3
 1
 
 Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte des
 Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen übernehmen
 die Beratung und stellen geeignete Unterlagen zur Verfügung.
-1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001 und 24. November
-2003.
+1 Mit Revisionen vom 18. Juni 1990, 11. September 2000, 19. November 2001, 24. November 2003
+und 23. Oktober 2006.
+2 Titel ergänzt und Ingress abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abs. 2 mit Fussnote ergänzt durch GrRB vom 23. Oktober 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Aufgaben von
 Kanton und
 Bezirken
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
@@ -86,12 +90,12 @@ Art. 5
 Schutzziel
 
 Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und der dieses prägenden Elemente.
-Art. 6
 
 Rechtswirkung
 
 1
 
+Art. 6
 Die Landschaftsschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG). Die
 grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone.
 2
@@ -100,7 +104,7 @@ Nicht zulässig sind Materialentnahmestellen wie Kies- und Sandgruben, Steinbrü
 Terrainveränderungen.
 3
 
-Zulässige Bauten, Anlagen und landschaftsverändernde Massnahmen haben erhöhten Anforderungen in bezug auf Gestaltung, Farbgebung und Einpassung ins
+Zulässige Bauten, Anlagen und landschaftsverändernde Massnahmen haben erhöhten Anforderungen in Bezug auf Gestaltung, Farbgebung und Einpassung ins
 Landschaftsbild zu genügen, Verkleidung der Fassaden, die Bedachung, die Fenstereinteilung und die Umgebungsgestaltung sind nach der herkömmlichen Bauart zu
 richten. Das Landschaftsbild prägende Hecken und Baumgruppen sind zu erhalten.
 III. Ortsbildschutzzonen
@@ -109,7 +113,7 @@ Begriff
 
 Besonders schöne und historisch bedeutsame Gebäude, Freiräume, Gebäudegruppen, Strassenzüge, Siedlungsteile oder Siedlungen werden Ortsbildschutzzonen
 zugewiesen.
-Art. 8
+Art. 81
 
 Rechtswirkung
 
@@ -122,22 +126,24 @@ Die Ortsbildschutzzone ist eine überlagernde Zone (Art. 15 Abs. 2 BauG).
 Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und
 Schutzbereichen mit abgestuften Schutzbestimmungen, welche in einem Reglement
 aufzuführen sind, festgelegt werden.
+1 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 481
 
 3
 
-Einzelverfügungen sind gestützt auf Art. 26 BauG als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
+Einzelverfügungen sind gestützt auf Art. 26 Abs. 2 BauG als öffentlich-rechtliche
+Eigentumsbeschränkungen im Grundbuch anzumerken.
 IV. Naturschutzzonen
-Art. 9
+Art. 91
 1
 
-Naturkundlich wertvolle Gebiete oder solche, die einen Lebensraum für seltene oder
-vom Aussterben bedrohte Pflanzen oder Tiere darstellen, sind durch den Erlass von
-Naturschutzzonen zu schützen. Solchen Zonen werden insbesondere Feuchtgebiete, Trockenstandorte und Magerwiesen zugeschieden.
+Naturkundlich wertvolle Gebiete oder solche, die einen Lebensraum für seltene
+oder vom Aussterben bedrohte Pflanzen oder Tiere darstellen, sind durch den Erlass von Naturschutzzonen zu schützen. Solchen Zonen werden insbesondere
+Feuchtgebiete, Trockenstandorte und Magerwiesen zugeschieden.
 
 Begriffe
 
@@ -146,9 +152,7 @@ Begriffe
 Als Feuchtgebiete werden Lebensräume bezeichnet, die sich durch einen mehr
 oder weniger grossen Wassergehalt auszeichnen. Dazu gehören im Rahmen dieser
 Verordnung namentlich:
-a) Moore, d.h. zumeist sumpfige, vegetationsbedeckte Flächen auf Torfboden
-(Hochmoore sind dem Einflussbereich des Grundwassers entzogene, nur durch
-Niederschläge bewässerte und deshalb nährstoffarme Moore).
+a) Moore, d.h. zumeist sumpfige, vegetationsbedeckte Flächen auf Torfboden;
 b) Streuewiesen, d.h. feuchte, ungedüngte Flächen, deren Ertrag in der Regel als
 Streue genutzt wird.
 3
@@ -158,7 +162,7 @@ Als Trockenstandorte und Riedwiesen gelten trockene, ungedüngte, einmal gemäht
 
 Magerwiesen sind artenreiche, jährlich nicht mehr als zweimal geschnittene und
 nicht oder nur wenig gedüngte Wiesen.
-Art. 101
+Art. 102
 1
 
 In Naturschutzzonen sind Nutzungen und Massnahmen, die den Lebensraum der
@@ -179,18 +183,16 @@ bisherigen Umfange gestattet.
 
 Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschafliche Nutzung der Naturschutzzone dies unbedingt erfordert und die Baute
 oder Anlage nicht ausserhalb der Schutzzone erstellt werden kann.
-1 Abgeändert durch GrRB vom 18. Juni 1990.
+
+1 Abs. 2 lit. a abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abgeändert und bisheriger Abs. 4 aufgehoben durch GrRB vom 18. Juni 1990.
 
 Rechtswirkung
 im Allgemeinen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
-
-4
-
-...1
 
 4
 
@@ -201,12 +203,12 @@ Feuchtgebiete
 In Feuchtgebieten (Mooren, Streuewiesen) ist untersagt:
 a) das Neuanlegen und Erweitern von Drainagen und Entwässerungen;
 b) das Ausbringen von natürlichen oder künstlichen Düngemitteln.
-Art. 12
 
 Düngevorschriften für Trockengebiete und Magerwiesen
 
 1
 
+Art. 12
 Auf Trockenstandorten und Riedwiesen ist das Ausbringen von Düngemitteln untersagt.
 2
 
@@ -218,8 +220,8 @@ Allgemeine Bewirtschaftungsvorschriften
 Die Gebiete in den Naturschutzzonen müssen in der Regel mit Ausnahme der nicht
 bewirtschafteten Flächen und der Weiden einmal pro Jahr gemäht werden. In
 Feuchtgebieten (Mooren, Streuewiesen) und an Trockenstandorten und Riedwiesen
-darf kein weiterer Schnitt vorgenommen werden, in Magerwiesen darf im selben Jahr
-höchstens noch ein zweiter Schnitt erfolgen.
+darf kein weiterer Schnitt vorgenommen werden, in Magerwiesen darf im selben
+Jahr höchstens noch ein zweiter Schnitt erfolgen.
 Art. 14
 
 Weitere Bewirtschaftungsbeschränkungen
@@ -237,24 +239,24 @@ Die Ufer aller Wasserflächen und Wasserläufe sind in ihrem natürlichen Bestan
 erhalten und schonend zu bewirtschaften. Vorbehalten bleiben notwendige Vorkehren gemäss der Bundesgesetzgebung über die Wasserbaupolizei.
 2
 
-AIs Ufer gilt bei Fliessgewässern ein Landstreifen von 2m Breite, gemessen ab der
-Uferkrone, bei Seen ein solcher von 20m Breite, gemessen ab der höchsten Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
+AIs Ufer gilt bei Fliessgewässern ein Landstreifen von 2 m Breite, gemessen ab der
+Uferkrone, bei Seen ein solcher von 20 m Breite, gemessen ab der höchsten Wassergrenze. Von jedermann begehbare Fussweganlagen sind zulässig.
+Art. 161
+Bewirtschaftung
 
-1 Aufgehoben durch GrRB vom 18. Juni 1990
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-5
-
-481
-
-Art. 16
 1
 
 Das Ausbringen von oder Einwirken mit natürlichen oder künstlichen Düngemitteln
-oder Giftstoffen auf die Ufer offener Gewässer ist gemäss der eidg. Stoffverordnung
-untersagt.
+oder Giftstoffen auf die Ufer offener Gewässer ist gemäss der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen,
+Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung,
+ChemRRV) vom 18. Mai 2005 untersagt.
 
-Bewirtschaftung
+1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+5
+
+481
 
 2
 
@@ -282,47 +284,48 @@ Schutzgebiete
 2
 
 Die Schutzgebiete sind kenntlich zu machen.
-Art. 20
+Art. 201
 
-Die Wiederansiedlung lokal ausgestorbener Arten kann durch die Standeskommission bewilligt werden, falls sie von Fachleuten durchgeführt wird. Vorbehalten bleibt
-die Bundesgesetzgebung über das Wiederansiedeln von Pflanzen und Tieren.
+Die Wiederansiedlung lokal ausgestorbener Arten kann durch die Standeskommission bewilligt werden, falls sie von Fachleuten durchgeführt wird.
 
 Wiederansiedlung
 
-Art. 211
+Art. 212
 1
 
 Die Standeskommission erlässt als Anhang zu dieser Verordnung Listen vollständig
 oder teilweise geschützter Pflanzen und Tiere.
+
+Artenverzeichnisse
+
 2
 
 Die geschützten Arten sind der Bevölkerung und den Touristen in geeigneter Weise
 bekanntzumachen.
-3
+Art. 22
+1
 
-Der bundesrechtliche Artenschutz bleibt vorbehalten.
+Das Ausgraben sowie das mutwillige Zerstören wildwachsender geschützter Alpen–, Moor- und Wasserpflanzen sowie Pilzen, wie auch deren Sammeln durch
+organisierte Veranstaltungen sowie das gewerbliche Sammeln ist im ganzen Kantonsgebiet untersagt.
+2
 
-1 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001.
+Die Standeskommission kann für wissenschaftliche sowie für Lehr- und Heilzwecke
+befristete Ausnahmen bewilligen. Diese sind nach Gebiet, Zeit und Menge zu be-
 
-Artenverzeichnisse
+1 Bisheriger zweiter Satz aufgehoben durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 1) durch GrRB vom 19. November 2001. Bisheriger Abs. 3 aufgehoben durch
+GrRB vom 23. Oktober 2006.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Pflanzen- und
+Pilzschutz
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
 6
 
-Art. 22
-Pflanzen- und
-Pilzschutz
-
-1
-
-Das Ausgraben sowie das mutwillige Zerstören wildwachsender geschützter Alpen–, Moor- und Wasserpflanzen sowie Pilzen, wie auch deren Sammeln durch organisierte Veranstaltungen sowie das gewerbliche Sammeln ist im ganzen Kantonsgebiet untersagt.
-2
-
-Die Standeskommission kann für wissenschaftliche sowie für Lehr- und Heilzwecke befristete Ausnahmen bewilligen. Diese sind nach Gebiet, Zeit und Menge zu
-begrenzen und dürfen nur erteilt werden, wenn der Fortbestand der Art in der betreffenden Gegend gesichert bleibt.
+grenzen und dürfen nur erteilt werden, wenn der Fortbestand der Art in der betreffenden Gegend gesichert bleibt.
 3
 
 Die Bewilligung kann unter denselben Voraussetzungen auch für geschützte Pflanzen oder Pilze gemäss der Bundesgesetzgebung erteilt werden.
@@ -332,21 +335,17 @@ Die persönliche Bewilligung ist mitzuführen und auf Verlangen zusammen mit dem
 Sammelgut den Aufsichtsorganen vorzuweisen.
 5
 
-Exkursionen von Botanischen und Pilzvereinen sowie Schulen gelten dann nicht als
-organisierte Veranstaltungen im Sinne von Abs. 1 dieses Artikels, wenn die gesammelten Pflanzen oder Pilze nur der Ausbildung oder Forschung dienen.
-Art. 23
+Exkursionen von Botanischen- und Pilzvereinen sowie Schulen gelten dann nicht
+als organisierte Veranstaltungen im Sinne von Abs. 1 dieses Artikels, wenn die gesammelten Pflanzen oder Pilze nur der Ausbildung oder Forschung dienen.
+Art. 231
+1
+
 Pflücken von
 geschützten
 Pflanzen und
 Pilzen
 
-1
-
 Das Ausgraben, Pflücken oder Mitführen der in der «Liste der vollständig geschützten Pflanzen» (Anhang) aufgeführten Arten ist im ganzen Kantonsgebiet untersagt.
-2
-
-In bezug auf die «Liste der teilweise geschützten Pflanzen» (Anhang) ist das sorgfältige Pflücken von bis zu 3 Blühtrieben, Fruchttrieben oder Zweigen gestattet, sofern die Art am betreffenden Standort nicht gefährdet wird.
-Art. 24
 
 Pflücken von
 ungeschützten
@@ -354,12 +353,17 @@ Pflanzen
 
 1
 
+2
+
+In Bezug auf die «Liste der teilweise geschützten Pflanzen» (Anhang) ist das sorgfältige Pflücken von bis zu drei Blütentrieben, Fruchttrieben oder Zweigen gestattet,
+sofern die Art am betreffenden Standort nicht gefährdet wird.
+Art. 24
 Ausserhalb von Natur- und Artenschutzgebieten dürfen von ungeschützten Pflanzen in vernünftigem Mass Sträusse gepflückt sowie Früchte oder Pflanzenteile zum
 Genuss oder zu Heilzwecken gesammelt werden.
 2
 
 Das Pflücken von Beeren ist auch in Pflanzenschutzgebieten gestattet.
-Art. 251
+Art. 252
 
 Spezieller Pilzschutz
 
@@ -378,28 +382,29 @@ Es dürfen nur ausgewachsene Pilze gepflückt werden.
 4
 
 Pilze sind schonend von Hand zu pflücken.
-
-1 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-7
-
-481
-
 Art. 26
-1
-
-Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten festlegen,
-in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
 
 Schonzeiten für
 Pilze
 
+1
+
+Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten festlegen,
+in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
 2
 
 Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch in
 Schonzeiten gestattet.
-Art. 27
+
+1 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch GrRB vom 19. November 2001.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+7
+
+481
+
+Art. 271
 1
 
 Das Töten, Fangen, Mitführen oder Halten von im «Verzeichnis der geschützten
@@ -410,8 +415,8 @@ Tierschutz
 
 2
 
-Lehrern an öffentlichen Schulen, Fachstudenten der Biologie, öffentlichen Naturmuseen sowie zu wissenschaftlichen Zwecken kann der Fang und die vorübergehende
-Haltung einzelner geschützter Tiere und die Entnahme kleiner Mengen von Amphibienlaich innerhalb des Kantons von der kantonalen Fachstelle unter folgenden Bedingungen gestattet werden:
+Lehrern an öffentlichen Schulen, Fachstudenten der Biologie, öffentlichen Naturmuseen sowie zu wissenschaftlichen Zwecken kann der Fang und die vorübergehende Haltung einzelner geschützter Tiere und die Entnahme kleiner Mengen von
+Amphibienlaich innerhalb des Kantons von der kantonalen Fachstelle unter folgenden Bedingungen gestattet werden:
 a) Der Bestand der Tierart darf am Fangort nicht gefährdet werden;
 b) Die Haltung muss sachgerecht erfolgen; eine Überprüfung bleibt vorbehalten.
 3
@@ -424,8 +429,8 @@ Die Bewilligung ist beim Fang mitzuführen und auf Verlangen zusammen mit dem
 Sammelgut den Aufsichtsorganen vorzuweisen.
 5
 
-Die kantonale Polizeidirektion kann eine solche Bewilligung unter den in Abs. 2 dieses Artikels genannten Voraussetzungen auch für Fische und Krebse ausstellen;
-vorbehalten bleiben Bestimmungen der kantonalen Fischerei- und Jagdgesetzgebung.
+Das Bau- und Umweltdepartement kann eine solche Bewilligung unter den in Abs.
+2 dieses Artikels genannten Voraussetzungen auch für Fische und Krebse ausstellen; vorbehalten bleiben Bestimmungen der kantonalen Fischerei- und Jagdgesetzgebung.
 Art. 28
 Widerrechtlich gesammelte Pflanzen, Pilze sowie widerrechtlich gefangene Tiere
 können von den Aufsichtsorganen beschlagnahmt werden.
@@ -437,25 +442,27 @@ Art. 29
 Schützenswerte Objekte sind insbesondere:
 a) Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder, Quellen, Wasserfälle,
 Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke, Fundstellen von Mineralien, Weiher;
+b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen
+Wert sind.
 
 Schutzziele und
 Begriffe
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Art. 30
+1
+
+Das Schutzregister enthält für jedes geschützte Objekt mindestens eine knappe
+Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
+1 Abs. 5 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Schutzregister
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
 8
 
-b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen
-Wert sind.
-Art. 30
-Schutzregister
-
-1
-
-Das Schutzregister enthält für jedes geschützte Objekt mindestens eine knappe
-Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
 2
 
 Die im Schutzregister aufgeführten Einzelobjekte sind im Zonen- oder im Ortsbildschutzplan zu bezeichnen.
@@ -492,25 +499,18 @@ Art. 33
 bei Kulturobjekten
 
 An Kulturobjekten sind innere und äussere bauliche Änderungen, umfassende oder
-teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig. Bei archäologischen Schutzobjekten ist zudem jede Veränderung am Objekt sowie jeder Eingriff in das schutzwürdige Gelände
-bewilligungspflichtig.
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-9
-
-481
-
+teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig. Bei archäologischen Schutzobjekten ist
+zudem jede Veränderung am Objekt sowie jeder Eingriff in das schutzwürdige Gelände bewilligungspflichtig.
 VIII. Zuständigkeit und Verfahren
 
-Art. 34
+Art. 341
+Schutzzonen und
+-register
+
 1
 
 Natur-, Landschafts- und Ortsbildschutzzonen sowie Objektschutzregister werden
-von den Bezirken nach dem Verfahren gemäss Art. 30 des Baugesetzes erlassen.
-
-Schutzzonen
-und -register
-
+von den Bezirken nach dem Verfahren gemäss Art. 29 ff. BauG erlassen.
 2
 
 Schutzzonen und -register bedürfen zu ihrer Rechtskraft der Genehmigung durch
@@ -519,52 +519,51 @@ die Standeskommission.
 
 Aufsichtsorgane für geschützte Gebiete, Objekte und Arten sind die jeweiligen Polizei-, Forst-, Jagd- und Fischereiaufsichtsorgane. Die Standeskommission kann im
 Einvernehmen mit den Bezirken freiwillige Naturschutzaufseher einsetzen. Aufsichtsorgane müssen sich bei der Vornahme einer Amtshandlung ausweisen.
+1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+9
+
+481
+
 Art. 35
 Vereinbarungen mit Grundeigentümern werden vom Bezirksrat oder von der Feuerschaukommission getroffen bzw. erlassen.
 
 Vereinbarungen
 
-Art. 36
+Art. 361
 1
 
-Das Baubewilligungsverfahren richtet sich grundsätzlich nach Art. 65 ff. des Baugesetzes.
-
-Baubewilligungen
+Das Baubewilligungsverfahren richtet sich grundsätzlich nach Art. 65 ff. BauG.
 
 2
 
-Im Feuerschaukreis verfügt die Feuerschaukommission Auflagen und Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können, nur nach
-Rücksprache mit der Bezirksbehörde der gelegenen Sache.
+Im Feuerschaukreis Appenzell verfügt die Feuerschaukommission Auflagen und
+Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können, nur
+nach Rücksprache mit der Bezirksbehörde der gelegenen Sache.
+
+Baubewilligungen
+
 3
 
 Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten
 können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen,
 die in Struktur und Farbe verbindlich sind.
-Art. 371
+Art. 372
 Art. 38
 Die Standeskommission wählt eine Denkmalpflegekommission von mindestens drei
 Mitgliedern und bestimmt deren Aufgabenbereiche.
 
 Denkmalpflegekommission
 
-Art. 392
+Art. 393
 Die kantonale Fachstelle für Landschafts- und Naturschutz ist das Oberforstamt,
 diejenige für Heimatschutz sowie Denkmalpflege das Kulturamt.
-1 Aufgehoben durch GrRB vom 24. November 2003.
-2 Geändert durch GrRB vom 11. September 2000.
 
 Fachstellen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-481
-
-10
-
 IX. Beiträge der öffentlichen Hand
 Art. 40
-Grundsatz
-
 1
 
 An die Pflege von Flächen in Naturschutzzonen und an die Renovation von registrierten Kulturobjekten leisten der Kanton und die Bezirke angemessene Beiträge.
@@ -572,6 +571,19 @@ An die Pflege von Flächen in Naturschutzzonen und an die Renovation von registr
 
 Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern damit erhebliche
 Kosten verbunden sind.
+
+1 Abs. 1 abgeändert und Abs. 2 ergänzt durch GrRB vom 23. Oktober 2006.
+2 Aufgehoben durch GrRB vom 24. November 2003.
+3 Geändert durch GrRB vom 11. September 2000.
+
+Grundsatz
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+481
+
+10
+
 Art. 411
 Beiträge an Naturschutzzonen
 
@@ -587,56 +599,50 @@ der Futterfläche zuzurechnenden Riedwiesen und Trockenstandorte;
 d) Fr. 600.— je ha für Feuchtgebiete, Trockenstandorte und Riedwiesen.
 2
 
-Bei weiteren Bewirtschaftungsauflagen gemäss Art. 14 kann ein Entschädigungszuschlag bis 20 Prozent je ha gewährt werden.
+Bei weiteren Bewirtschaftungsauflagen gemäss Art. 14 dieser Verordnung kann ein
+Entschädigungszuschlag bis 20 Prozent je ha gewährt werden.
 3
 
-Allfällige Abgeltungen für Objekte von nationaler, regionaler und lokaler Bedeutung
-gemäss Art. 25 und 26 der eidgenössischen Verordnung über Bewirtschaftungsbeiträge an die Landwirtschaft für erschwerte Produktionsbedingungen und ökologische
-Leistungen vom 20. Dezember 1989 werden zusätzlich zu den Beiträgen gemäss
-Art. 41 Abs. 1 ausgerichtet.
-4
-
-Die Aufwendungen des Kantons und der Bezirke werden gemäss Art. 1 Abs. 2 der
-Verordnung über die Aufteilung der Treibstoffzollanteile gedeckt.
-Art. 41bis 2
+Die Aufwendungen des Kantons und der Bezirke werden gemäss Art. 25 der Strassenverordnung vom 30. November 1998 (StrV) gedeckt.
+Art. 41bis2
 Auszahlungsvoraussetzungen
 
-Die Beitragszahlungen gemäss Art. 41 erfolgen:
-a) Wenn der Bezirk die Einhaltung der geltenden Schutzvorschriften überprüft hat
-und deren Einhaltung feststeht.
-b) Wenn der zwischen den Vertragsparteien vereinbarte Pachtzins den amtlich
-berechneten Höchstpachtzins nicht übersteigt.
+Die Beitragszahlungen gemäss Art. 41 dieser Verordnung erfolgen, wenn:
+a) der Bezirk die Einhaltung der geltenden Schutzvorschriften überprüft hat und
+deren Einhaltung feststeht;
+b) der zwischen den Vertragsparteien vereinbarte Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt.
+Art. 423
 
-1 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
-abgeändert (Abs. 4) durch GrRB vom 11. September 2000.
-2 Eingefügt durch GrRB vom 11. September 2000.
+Beiträge an Kulturobjekte
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-11
-
-481
-
-Art. 42
 1
 
 Der Kanton und der Bezirk der gelegenen Sache übernehmen je zur Hälfte den zur
 Auslösung von Bundesbeiträgen gemäss dem Bundesgesetz über den Natur- und
-Heimatschutz oder gemäss der Verordnung über die Förderung der Denkmalpflege
-erforderlichen Kantonsbeitrag.
-
-Beiträge an Kulturobjekte
-
+Heimatschutz vom 1. Juli 1966 (NHG) erforderlichen Kantonsbeitrag.
 2
 
 Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches den
 Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
+
+1 Ergänzt und abgeändert durch GrRB vom 18. Juni 1990 (Abs. 3 und 4). Ergänzt (Abs. 1 lit. b) und
+abgeändert (Abs. 4) durch GrRB vom 11. September 2000. Abs. 2 ergänzt, bisheriger Abs. 3 aufgehoben und bisheriger Abs. 4 wird abgeändert neuer Abs. 3 durch GrRB vom 23. Oktober 2006.
+2 Eingefügt durch GrRB vom 11. September 2000. Abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+11
+
+481
+
 Art. 43
 1
 
 Beiträge im Sinne von Art. 40 Abs. 2 dieser Verordnung können insbesondere an
 folgende Massnahmen gesprochen werden:
-a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert sind;
+a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert
+sind;
 b) Schutz und Pflege von registrierten Naturobjekten.
 
 Beiträge an andere Massnahmen
@@ -645,12 +651,13 @@ Beiträge an andere Massnahmen
 
 Die Beiträge betragen
 a) bis zu 80 Prozent der Mehrkosten im Vergleich zur herkömmlichen Bauweise
-bei Beiträgen im Sinne von Abs. 1 dieses Artikels.
+bei Beiträgen im Sinne von Abs. 1 dieses Artikels;
 b) bis zu 20 Prozent der Gesamtkosten in den übrigen Fällen.
 3
 
-Bei der Beitragsbemessung ist die finanzielle Leistungsfähigkeit des Empfängers zu
-berücksichtigen. Der Kanton und der Bezirk der gelegenen Sache tragen die Beiträge je zur Hälfte.
+Bei der Beitragsbemessung ist die finanzielle Leistungsfähigkeit des Empfängers
+zu berücksichtigen. Der Kanton und der Bezirk der gelegenen Sache tragen die
+Beiträge je zur Hälfte.
 4
 
 Beitragsgesuche sind frühzeitig vor Inangriffnahme der Arbeiten, in Fällen, wo eine
@@ -658,36 +665,41 @@ Baubewilligung erforderlich ist, spätestens mit der Einreichung des Baugesuches
 den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der
 Standeskommission weiter.
 X. Schluss- und Übergangsbestimmungen
-Art. 44
+Art. 441
 Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch
-nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 64 des Baugesetzes Ausnahmen von den Bestimmungen
-dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
+nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 64 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
 
 Ausnahmen
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Art. 452
+1
+
+Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 79 BauG mit
+Busse bestraft.
+2
+
+Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten Sache
+deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist. Die Kosten
+trägt der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die
+Wiederherstellungskosten.
+3
+
+Für die Rechtsmittel gilt Art. 78 BauG sinngemäss.
+
+1 Abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abs. 1 und 3 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Widerhandlungen
+und
+Rechtsmittel
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
 12
 
-Art. 45
-Widerhandlungen und
-Rechtsmittel
-
-1
-
-Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 79 des Baugesetzes mit Haft oder Busse bestraft.
-2
-
-Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten Sache
-deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist. Die Kosten trägt
-der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die Wiederherstellungskosten.
-3
-
-Für die Rechtsmittel gelten die Art. 77 und 78 des Baugesetzes sinngemäss.
-Art. 46
-
+Art. 461
 Übergangsbestimmungen
 
 1
@@ -698,24 +710,21 @@ der Standeskommissionsbeschluss betreffend die vorläufige Errichtung von Naturs
 
 Bis rechtskräftige Schutzmassnahmen im Sinne dieser Verordnung vorliegen oder
 wenn bestehende überarbeitet werden, können Planungszonen erlassen werden.
-Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 43 des Baugesetzes.
+Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 43 BauG.
 3
 
 Die Schutzzonen und die registrierten Einzelobjekte können in einem separaten
 Schutzzonenplan dargestellt werden.
-Art. 47
-Aufhebung bisherigen Rechts
-
-Alle dieser Verordnung widersprechenden Erlasse werden aufgehoben, insbesondere:
-a) die Verordnung über den Heimatschutz vom 27. November 1944;
-b) die Verordnung betreffend den Schutz der Pilze vom 19. März 1979.
+Art. 472
 Art. 48
-
 Inkrafttreten
 
 Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+1 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+2 Aufgehoben durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
@@ -790,15 +799,19 @@ Pinguicula
 Lilium bulbiferum
 17 Fingerhut, grosser (gelber)
 Digitalis grandiflora
+18 Frühlingsanemone, Pelzanemone
+Pulsatilla vernalis
+19 Hauswurz, spinnwebige
+Sempervivum arachnoideum
+20 Hirschzungen-Farn*
+Phyllitis scolopendrium
+21 Knabenkräuter, Orchideen, alle Arten*
+Orchidaceae
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
-18 Frühlingsanemone, Pelzanemone
-19 Hauswurz, spinnwebige
-20 Hirschzungen-Farn*
-21 Knabenkräuter, Orchideen, alle Arten*
 22 Leberbalsam
 23 Leimkraut, stengelloses
 24 Lungenenzian
@@ -825,10 +838,6 @@ Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
 
 14
 
-Pulsatilla vernalis
-Sempervivum arachnoideum
-Phyllitis scolopendrium
-Orchidaceae
 Erinus alpinus
 Silene acaulis
 Gentiana Pneumo-nanthe
@@ -876,7 +885,7 @@ Caltha palustris
 Trollius europaeus
 Eriophorum vaginatum
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 15
 
 481
@@ -1025,7 +1034,7 @@ Beschlagnahmung
 7
 7
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 481
 
