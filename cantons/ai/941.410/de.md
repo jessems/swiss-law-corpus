@@ -1,140 +1,123 @@
 ---
 jurisdiction: "AI"
 number: "941.410"
-title: "Verordnung betreffend explosionsgefährliche Stoffe"
+title: "Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 lang: "de"
-version: "1981-11-23"
-source: "https://www.lexfind.ch/tolv/187680/de"
+version: "2006-10-23"
+source: "https://ai.clex.ch/api/de/texts_of_law/941.410/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1273"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 13. Nachtrag – Januar 1982
-1
+941.410
 
-548
+Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe \*
 
-Verordnung
-betreffend explosionsgefährliche Stoffe
-vom 23. November 1981
+(EV SprstG)
 
-Der Grosse Rat des Kantons Appenzell I. Rh.,
-in Ausführung des Bundesgesetzes über explosionsgefährliche Stoffe vom 25. März
-1977 (SSG) sowie der dazugehörenden bundesrätlichen Verordnung vom 26. März
-1980 (SSV),
+vom 23.11.1981 (Stand 23.10.2006)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 42 Abs. 2 und 3 des Bundesgesetzes über explosionsgefährliche Stoffe vom 25. März 1977 (Sprengstoffgesetz, SprstG) sowie Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
 
-I. Zuständigkeit
-Art. 1
-Die Polizeidirektion ist zuständig für:
-a) Die Verkaufsbewilligung für Sprengmittel und pyrotechnische Gegenstände,
-ausgenommen Feuerwerk (Art. 10 SSG, Art. 17 und 18 SSV);
-b) administrative Massnahmen gegen Verkäufer von Sprengmitteln und pyrotechnischen Gegenständen, ausgenommen Feuerwerk (Art. 35 SSG);
-c) den Entzug von Sprengausweisen (Art. 30 Abs. 3 SSV).
+# I. Zuständigkeit
 
-Polizeidirektion
+###### Art. 1 \* Justiz-, Polizei- und Militärdepartement
 
-Art. 2
-Die Kantonspolizei besorgt unter Aufsicht der Polizeidirektion alle Vollzugsaufgaben, die nicht einer andern Behörde zugewiesen sind. Sie ist insbesondere zuständig für:
-a) die Verkaufsbewilligung für Feuerwerk (Art. 7 lit. b und Art. 10 SSG);
-b) die Verkaufsbewilligung für loses Schiesspulver (Art. 13 Abs. 4 SSV);
-c) die Ausstellung von Erwerbsscheinen für Sprengmittel und pyrotechnische Gegenstände (Art. 12 SSG, Art. 20 und 21 SSV);
-d) die Zuverlässigkeitsbescheinigung zur Zulassung zu Sprengkursen und prüfungen (Art. 29 Abs. 2 SSV);
-e) die Überwachung des Verkehrs mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 32 ff. SSV);
-f) administrative Massnahmen (Art. 35 SSG).
+<sup>1</sup> Die Justiz- Polizei- und Militärdepartement (nachfolgend Departement genannt) ist zuständig für:
 
-Kantonspolizei
+- a) Die Verkaufsbewilligung für Sprengmittel und pyrotechnische Gegenstände, ausgenommen Feuerwerk (Art. 4–7 und Art. 10 SprstG);
+- b) administrative Massnahmen gegen Verkäufer von Sprengmitteln und pyrotechnischen Gegenständen, ausgenommen Feuerwerk (Art. 35 SprstG);
+- c) den Entzug von Sprengausweisen (Art. 60 Verordnung über explosionsgefährliche Stoffe vom 27. November 2000 (Sprengstoffverordnung, SprstV).
 
-Art. 3
-Der Standeskommission obliegt die Erteilung von Ausnahmebewilligungen für die
-Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche
-Bräuche (Art. 15 Abs. 5 SSG).
+###### Art. 2 \* Kantonspolizei
 
-Standeskommission
+<sup>1</sup> Die Kantonspolizei besorgt unter Aufsicht des Departementes alle Vollzugsaufgaben, die nicht einer andern Behörde zugewiesen sind. Sie ist insbesondere zuständig für:
 
-Gesetzessammlung Appenzell I. Rh. – 13. Nachtrag – Januar 1982
+- a) die Verkaufsbewilligung für Feuerwerk (Art. 7 lit. b und Art. 10 SprstG);
+- b) die Verkaufsbewilligung für Schiesspulver (Art. 7a und 10 SprstG );
+- c) die Ausstellung von Erwerbsscheinen für Sprengmittel und pyrotechnische Gegenstände (Art. 12 SprstG, Art. 45 und 47 SprstV);
+- e) die Überwachung des Verkehrs mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 28 SprstG );
+- f) administrative Verfügungen (Art. 35 SprstG ).
 
-548
+###### Art. 3 \* Standeskommission
 
-2
+<sup>1</sup> Der Standeskommission obliegt die Erteilung von Ausnahmebewilligungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche Bräuche (Art. 15 Abs. 5 SprstG).
 
-Art. 4
-Arbeitsinspektorat
+###### Art. 4 Arbeitsinspektorat \*
 
-Das kantonale Arbeitsinspektorat ist zuständig für den Vollzug der Massnahmen
-zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen
-(Art. 23 und 34 SSG).
-II. Verfahren
-Art. 5
+<sup>1</sup> Das kantonale Arbeitsinspektorat ist zuständig für den Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 SprstG).
 
-Verkaufsbewilligung
+# II. Verfahren
 
-1
+###### Art. 5 \* Verkaufsbewilligung
 
-Gesuche um Bewilligungen zum Verkauf von Sprengmitteln und pyrotechnischen
-Gegenständen sind bei der Bewilligungsinstanz einzureichen.
+<sup>1</sup> Gesuche um Bewilligungen zum Verkauf von Sprengmitteln und pyrotechnischen Gegenständen sowie Schiesspulver sind bei der Bewilligungsinstanz einzureichen.
 
-2
+###### Art. 6 Ausnahmebewilligungen
 
-Vor Erteilung der Verkaufsbewilligung für loses Schiesspulver holt die Bewilligungsinstanz die Zustimmung der Eidgenössischen Kriegsmaterialverwaltung ein.
-Art. 6
-Ausnahmebewilligungen
+<sup>1</sup> Gesuche um Ausnahmebewilligungen für die Verwendung von Schiesspulver für historische Anlässe und Bräuche sind 14 Tage vor dem Anlass bei der Ratskanzlei einzureichen.
 
-1
+<sup>2</sup> Der Gesuchsteller[^1] hat Gewähr für eine fachgemässe Verwendung von Schiesspulver zu bieten sowie den Nachweis einer genügenden Unfallversicherung für alle Beteiligten und einer Haftpflichtversicherung für Drittschäden zu erbringen.
 
-Gesuche um Ausnahmebewilligungen für die Verwendung von Schiesspulver für
-historische Anlässe und Bräuche sind 14 Tage vor dem Anlass bei der Ratskanzlei
-einzureichen.
-2
+###### Art. 7 \* Sprengausweise
 
-Der Gesuchsteller hat Gewähr für eine fachgemässe Verwendung von Schiesspulver zu bieten sowie den Nachweis einer genügenden Unfallversicherung für alle
-Beteiligten und einer Haftpflichtversicherung für Drittschäden zu erbringen.
-Art. 7
-Sprengausweise
+<sup>1</sup> Der Kanton anerkennt Sprengausweise, welche an Prüfungen erworben werden, die geeignete Organisationen der Wirtschaft durchführen. Soweit für die Durchführung der Prüfungen nicht geeignete Organisationen der Wirtschaft herangezogen werden können, organisiert diese das Departement (Art. 14 SprstG).
 
-Der Kanton anerkennt Sprengausweise, welche an Prüfungen erworben werden,
-die geeignete Organisationen der Wirtschaft durchführen. Soweit für die Durchführung der Prüfungen nicht geeignete Organisationen der Wirtschaft herangezogen
-werden können, organisiert diese die Polizeidirektion.
-Art. 8
+###### Art. 8 \* Gebühren
 
-Gebühren
+<sup>1</sup> Die Standeskommission legt die Gebühren im Rahmen des Bundesrechts fest (Art. 113 ff. SprstV).
 
-Die Standeskommission legt die Gebühren im Rahmen des Bundesrechts fest
-(Art. 35 SSV).
-III. Schlussbestimmungen
-Art. 9
+# III. Schlussbestimmung
 
-Rechtsmittel
+###### Art. 9 \* …
 
-1
+###### Art. 10 \* …
 
-Gegen Verfügungen der Kantonspolizei kann innert 20 Tagen an die Polizeidirektion schriftlich und begründet Beschwerde geführt werden.
-2
+###### Art. 11 \* Inkrafttreten
 
-Gegen Verfügungen und Entscheide der Polizeidirektion kann innert 20 Tagen an
-die Standeskommission schriftlich und begründet Rekurs erhoben werden.
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat und unter dem Vorbehalt der Genehmigung durch den Bundesrat[^2] in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – 13. Nachtrag – Januar 1982
-3
+cGS -
 
-548
+# Änderungstabelle – Nach Beschluss
 
-Art. 10
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 23.11.1981 | 23.11.1981 | Erlass | Erstfassung | - |
+| 23.10.2006 | 23.10.2006 | Erlasstitel | geändert | - |
+| 23.10.2006 | 23.10.2006 | Ingress | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 1 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 4 | Titel geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 5 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 7 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 8 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 9 | aufgehoben | - |
+| 23.10.2006 | 23.10.2006 | Art. 10 | aufgehoben | - |
+| 23.10.2006 | 23.10.2006 | Art. 11 | geändert | - |
 
-Widerhandlungen gegen diese Verordnung oder Verfügungen, die sich auf diese
-Verordnung stützen, werden, sofern nicht die Strafbestimmungen des Bundes zur
-Anwendung kommen, mit Haft oder Busse bestraft.
+# Änderungstabelle – Nach Artikel
 
-Strafverfolgung
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 23.11.1981 | 23.11.1981 | Erstfassung | - |
+| Erlasstitel | 23.10.2006 | 23.10.2006 | geändert | - |
+| Ingress | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 4 | 23.10.2006 | 23.10.2006 | Titel geändert | - |
+| Art. 5 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 7 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 8 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
+| Art. 10 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
+| Art. 11 | 23.10.2006 | 23.10.2006 | geändert | - |
 
-2
-
-Die Strafverfolgung von Widerhandlungen gegen das Bundesgesetz über explosionsgefährliche Stoffe sowie gegen die eidgenössischen und kantonalen Ausführungsvorschriften richtet sich, sofern nicht Bundesrecht zur Anwendung kommt,
-nach den Bestimmungen der kantonalen Strafprozessordnung.
-Art. 11
-Diese Verordnung tritt nach Annahme durch den Grossen Rat und unter dem Vorbehalt der Genehmigung durch den Bundesrat in Kraft; sie ersetzt diejenige vom
-16. März 1981.
-Vom Bundesrat genehmigt am 12. Februar 1982.
-
-Inkrafttreten
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Bundesrat genehmigt am 12. Februar 1982.
