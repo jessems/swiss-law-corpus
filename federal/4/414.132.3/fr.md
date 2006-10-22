@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20050101-fr-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20061023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20061023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 12 octobre 2004)
+du 14 juin 2004 (Etat le 22 août 2006)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -47,9 +47,9 @@ Art. 3
 
 Titres
 
-1 L’EPFL décerne les titres suivants dans ses domaines d’études (sections ou spécia-
+1 L’EPFL décerne les titres suivants dans ses domaines d’études (sections ou domai-
 
-lisations):
+nes):3
 a.
 
 le bachelor;
@@ -63,12 +63,14 @@ le master.
 sont signés par le président de l’EPFL, par le vice-président pour les affaires académiques à l’EPFL et par le directeur de section. Ils sont accompagnés du «diploma
 supplement» décrivant le niveau, le contexte, le contenu et le statut des études
 accomplies avec succès. Les titres mentionnent le domaine d’études et, pour le
-
 RO 2004 4335
 1
 RS 414.110.37
 2
 RS 414.110.422.3
+3
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 12 juin 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
 1
 
@@ -104,7 +106,7 @@ ment au système européen de transfert et d’accumulation de crédits d’étu
 atteindre l’objectif de formation.
 2 Les crédits ECTS sont acquis de façon cumulative selon les conditions définies par
 
-l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL3. Les règlements
+l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL4. Les règlements
 d’application du contrôle des études visés à l’art. 6, al. 1, de ladite ordonnance définissent le nombre de crédits attribué à chaque branche d’études.
 
 3 Les plans d’études visés à l’art. 6, al. 2, de l’ordonnance sur le contrôle des études
@@ -117,23 +119,25 @@ Nombre de crédits ECTS requis
 
 1 A réussi le bachelor l’étudiant qui a acquis 180 crédits ECTS conformément à
 
-l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL4 et aux règlements
+l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL5 et aux règlements
 d’application visés à l’art. 6, al. 1, de ladite ordonnance.
 
 2 A réussi le master l’étudiant qui a acquis, en sus du bachelor, 60 crédits ECTS,
 
-respectivement 90 crédits ECTS pour les sections Architecture, Génie civil, Sciences
-et ingénierie de l’environnement et Systèmes de communication, et réussi le projet
-de master représentant 30 crédits, conformément à l’ordonnance sur le contrôle des
-études à l’EPFL et aux règlements d’application.
-
-3
+respectivement 90 crédits ECTS pour les sections qui les requièrent conformément à
+l’annexe I, et réussi le projet de master représentant 30 crédits, conformément à
+l’ordonnance du 14 juin 2004 sur le contrôle des études à l’EPFL et aux règlements
+d’application.6
 4
+5
+6
 
 2
 
 RS 414.132.2
 RS 414.132.2
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 12 juin 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
 Ordonnance sur la formation à l'EPFL
 
@@ -315,31 +319,25 @@ l’al. 2.
 
 Haute école
 
-Annexe I
+Annexe I7
 (art. 3, al. 5)
 
 Titres et désignations professionnelles
 Bachelor et master
 
-Sections / Spécialisations
+Sections / Domaines
 
 Désignation professionnelle
 accompagnant le master
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Génie civil
-Civil Engineering
+Bachelor of Science BSc Génie civil
+* Master of Science MSc Civil Engineering
 
 Ingénieur civil
 (ing. civ. dipl. EPF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Sciences et ingénierie de
-l’environnement
+Bachelor of Science BSc Sciences et ingénierie
+* Master of Science MSc de l’environnement
 Environmental Sciences
 and Engineering
 
@@ -375,14 +373,12 @@ Engineering
 Ingénieur électricien
 (ing. él. dipl. EPF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Systèmes de communication
+Bachelor of Science BSc Systèmes de
+* Master of Science MSc communication
 Communication Systems
 
-Ingénieur en systèmes de
-communication
+Ingénieur en systèmes
+de communication
 (ing. sys. com. dipl. EPF)
 
 Bachelor of Science BSc
@@ -391,7 +387,7 @@ Master of Science MSc
 Physique
 Physics
 
-Selon le choix du titulaire:
+Selon le choix du titulaire
 Physicien (phys. dipl. EPF)
 ou
 Ingénieur physicien
@@ -402,22 +398,31 @@ Bachelor of Science BSc
 Chimie et génie chimique
 Chemistry and Chemical
 Engineering
-Chimie moléculaire et bio- Chimiste (chim. dipl. EPF)
-logique
+Chimie moléculaire et
+biologique
 Molecular and Biological
 Chemistry
+
+Master of Science MSc
+
+Master of Science MSc
+
+7
+
+6
+
+Chimiste
+(chim. dipl. EPF)
+
 Ingénieur chimiste
 Génie chimique et
+biochimique
 (ing. chim. dipl. EPF)
-biologique
 Chemical and Biochemical
 Engineering
 
-Master of Science MSc
-
-Master of Science MSc
-
-6
+Nouvelle teneur selon le ch. II de l’O de la Direction de l’EPFL du 12 juin 2006,
+en vigueur depuis le 23 oct. 2006 (RO 2006 3307).
 
 414.132.3
 
@@ -425,7 +430,7 @@ Ordonnance sur la formation à l'EPFL
 
 Bachelor et master
 
-Sections / Spécialisations
+Sections / Domaines
 
 Bachelor of Science BSc
 
@@ -436,8 +441,8 @@ Mathematics
 Ingénierie mathématique
 Mathematical Sciences
 
-Mathématicien (math. dipl.
-EPF)
+Mathématicien
+(math. dipl. EPF)
 Ingénieur mathématicien
 (ing. math. dipl. EPF)
 
@@ -453,17 +458,23 @@ Ingénieur informaticien
 Bachelor of Science BSc
 Master of Science MSc
 
-Science et génie des maté- Ingénieur en science des
+Science et génie
+des matériaux
+Materials Science and
+Engineering
+
+Ingénieur en science des
 matériaux
-riaux
-Materials Science and En- (ing. sc. mat. dipl. EPF)
-gineering
+(ing. sc. mat. dipl. EPF)
 
 Bachelor of Arts BA
-Master of Arts MA
+* Master of Arts MA
 
 Architecture
 Architecture
+
+Architecte
+(arch. dipl. EPF)
 
 Master of Science MSc
 Master of Science MSc
@@ -471,37 +482,46 @@ Master of Science MSc
 Désignation professionnelle
 accompagnant le master
 
-Architecte
-(arch. dipl. EPF)
-
 Bachelor of Science BSc Sciences et technologies
 * Master of Science MSc du vivant
+Life Sciences and
+Technology
+Sciences et technologies
+du vivant
 Life Sciences and
 Technology
 
 Ingénieur en sciences et
 technologies du vivant
-(ing. sc. viv. dipl. EPF)
+(ing. sc. technol. viv. dipl.
+EPF)
 
-* Master of Science MSc Génie biomédical
-Biomedical Engineering
+* Master of Science MSc Bioingénierie et
 
-Ingénieur biomédical
-(ing. biomed. dipl. EPF)
+Ingénieur en bioingénierie et
+biotechnologie
+(ing. bioing. & biotech. dipl.
+EPF)
 
-** Master of Science MSc Management de la technologie et entrepreneuriat
+** Master of Science MSc Management de la tech-
+
+Ingénieur en management
+de la technologie et entrepreneuriat
+(ing. manag. techn. entrepr.
+dipl. EPF)
+
+biotechnologie
+Bioengineering and
+Biotechnology
+nologie et entrepreneuriat
 Management of
 Technology and
 Entrepreneurship
 
-Ingénieur en management de
-la technologie et entrepreneuriat (ing. manag. techn.
-entrepr. dipl. EPF)
-
 *
 **
 
-à partir de 2006
+master à 120 crédits ECTS (cycle master à 90 crédits)
 ce master n’est ouvert qu’aux titulaires d’un MSc ou d’un MA en architecture
 
 7
@@ -517,12 +537,12 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 8 mai 1995 concernant l’admission
-à l’Ecole polytechnique fédérale de Lausanne5
+à l’Ecole polytechnique fédérale de Lausanne8
 Aux art. 9, al. 1, 3 et 4, 10, al. 2, 16, al. 2, et. 26, al. 1, l’expression «vice-président
 pour la formation» est remplacée par «...».
 
 2. Ordonnance du 26 janvier 1998 sur le doctorat délivré
-par l’Ecole polytechnique fédérale de Lausanne6
+par l’Ecole polytechnique fédérale de Lausanne9
 A l’art. 4, al. 1, let. a, le terme «diplôme» est remplacé par «...».
 A l’art. 4, al. 1, let. c, le terme «diplôme EPF» est remplacé par «...».
 A l’art. 6, al. 1, le terme «diplôme EPF» est remplacé par «...».
@@ -531,20 +551,19 @@ Aux art. 1, al. 2, 5, al. 2, 6, al. 2, 3 et 4, 8, al. 2, 10, al. 1 et 2, 12, al.
 est remplacée par «...».
 
 3. Ordonnance du 13 décembre 1999 sur la postformation
-à l’Ecole polytechnique fédérale de Lausanne7
+à l’Ecole polytechnique fédérale de Lausanne10
 A l’art. 4, al. 1 et 2, l’expression «vice-président pour la formation» est remplacée
 par «...».
 A l’art.7, al. 1, le terme «diplôme EPF» est remplacé par «...».
 
-5
-6
-7
+8
+9
+10
 
 8
 
-RS 414.110.422.3. La modification mentionnée ci-dessous est insérée dans ladite
+RS 414.110.422.3. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 RS 414.133.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
-RS 414.134.2. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+[RO 2001 1499, 2002 2764. RO 2005 4229 art. 19 ch. 1]
