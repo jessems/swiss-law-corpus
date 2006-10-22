@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "923.010"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187727/de"
+version: "2006-10-23"
+source: "https://www.lexfind.ch/tolv/187726/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/863"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 686
 
 Fischereiverordnung (FischV)
 vom 28. Oktober 19961
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und Art. 7
 des Fischereigesetzes vom 28. April 1996 (FischG),2
 beschliesst:
+
 l. Allgemeine Bestimmungen
 Art. 13
 1
@@ -44,32 +46,46 @@ Art. 24
 Die Standeskommission erlässt Ausführungsbestimmungen und allgemeine Anordnungen. Sie übt die Oberaufsicht über die Fischerei aus. Insbesondere ist sie zuständig für:
 a) die Wahl des kantonalen Fischereiverwalters;
 b) die Wahl der freiwilligen kantonalen Fischereiaufseher;
-c) den Erlass eines Bestimmungen über den Fischereifonds;
-d) den Abschluss interkantonaler Vereinbarungen über die Fischerei in den Grenzgewässern;
-e) die Einführung des Pachtsystems für die Grenzgewässer;
-1 Mit Revisionen vom 13. September 1999, 25. Juni 2001 und 25. Oktober 2004.
+c) die Wahl der Fischereiprüfungskommission;
+d) den Erlass eines Bestimmungen über den Fischereifonds;
+
+1 Mit Revisionen vom 13. September 1999, 25. Juni 2001, 25. Oktober 2004 und 23. Oktober 2006.
 2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
 3 Geändert (Abs. 3) durch GrRB vom 13. September 1999 (Inkrafttreten: 1. Januar 2000).
-4 Abgeändert (Abs. 1 lit. c und Abs. 2 lit. a) durch GrRB vom 25. Oktober 2004.
+4 Abgeändert (Abs. 1 lit. c und Abs. 2 lit. a) durch GrRB vom 25. Oktober 2004. Abs. 1 lit. c, e und ii
+eingefügt, bisherige lit. c - g in lit. d, f und k abgeändert sowie Abs. 2 lit. c angefügt durch GrRB vom
+23. Oktober 2006.
 
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 686
 
+e)
+f)
+g)
+h)
+i)
+k)
+
 2
 
-f)
-
+den Erlass eines Reglements über den Erwerb des kantonalen Fähigkeitsausweises;
+den Abschluss interkantonaler Vereinbarungen über die Fischerei in den
+Grenzgewässern;
+die Einführung des Pachtsystems für die Grenzgewässer;
 den Erlass von zusätzlichen Bestimmungen und Schutzvorschriften über die
 Fischerei in dringenden Fällen;
-g) den Erlass der jährlichen Fischereivorschriften.
+die Bezeichnung von Schongewässern und Fliegenstrecken;
+den Erlass der jährlichen Fischereivorschriften.
+
 2
 
 Das Departement ist zuständig für:
 a) den Erlass von Bestimmungen über die Fischereiaufsicht;
-b) den administrativen Entzug der Fischereiberechtigung.
+b) den administrativen Entzug der Fischereiberechtigung;
+c) die Erteilung von Betriebsbewilligungen für Fischzuchtanlagen.
 3
 
 Die Fischereiverwaltung ist zuständig für:
@@ -103,6 +119,12 @@ Fischereikontrollen
 
 Jeder Fischer hat während der Ausübung der Fischerei das Patent sowie die Fangstatistik auf sich zu tragen und sich auf Verlangen den Fischereiaufsichtsorganen
 entsprechend auszuweisen.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+3
+
+686
+
 2
 
 Jeder Fischer hat sich den Kontrollmassnahmen der Organe der Fischereiaufsicht
@@ -112,12 +134,6 @@ zu unterziehen.
 Die Organe der Fischereiaufsicht haben sich auszuweisen. Sie sind berechtigt,
 Behälter, Taschen, Geräte, Motorfahrzeuge usw. der Fischer zu kontrollieren sowie
 widerrechtlich verwendete Fischereigerätschaften zu beschlagnahmen.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
-
-686
-
 Art. 51
 Aufsichtsorgane und Inhaber von Fischereipatenten sind verpflichtet, Übertretungen
 der Fischereibestimmungen sofort bei der Fischereiverwaltung anzuzeigen.
@@ -138,9 +154,9 @@ Das Fischerpatent berechtigt die betreffende Person zur Ausübung der Fischerei 
 den dafür zugelassenen Gewässern. Das Patent ist nicht übertragbar.
 Art. 72
 Es werden folgende Fischereipatente erteilt:
-a) Saisonpatent für Erwachsene;
-b) Wochenpatent für Erwachsene;
-c) Tagespatent Bergseen (Seealpsee, Sämtisersee, Fälensee) für Erwachsene.
+a) Saisonpatent;
+b) Wochenpatent;
+c) Tagespatent Bergseen (Seealpsee, Sämtisersee, Fälensee).
 
 Patentarten
 
@@ -156,41 +172,54 @@ Die Patente können nur auf den Namen einer bestimmten, natürlichen Person laut
 2
 
 Personen im Sinne von Abs. 1 dieses Artikels müssen das 18. Altersjahr vollendet
-haben.
-3
-
-Saisonpatente werden nur an Kantonseinwohner abgegeben, die wenigstens drei
-Monate vor dessen Erwerb den Wohnsitz im Kanton Appenzell I. Rh. begründet haben.
-4
-
-Ausserkantonale Fischer werden nur im Rahmen der Patentlösungen von 1968
-zugelassen; wer das Patent im Jahre 1968 nicht löste, aber nachweisbar während
-fünf Jahren vorher gelöst hatte, wird zum Bezug des Patentes zugelassen.
-5
-
-An Ausländer werden Saisonpatente nur abgegeben, wenn diese zusätzlich zu den
-übrigen persönlichen Voraussetzungen die Niederlassungsbewilligung besitzen.
-
+haben und im Besitz eines Fähigkeitsausweises eines Kantons oder des Schweizerischen Sportfischerbrevets oder eines gleichwertigen ausländischen Ausweises
+sein. Hievon ausgenommen sind Personen, die zwischen dem 1. Januar 2001 und
+dem 31. Dezember 2006 mindestens ein Patent erworben haben.
 1 Abgeändert durch GrRB vom 13. September 1999 (Inkrafttreten 1. Januar 2000).
-2 Abgeändert (lit. c) durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 5) durch GrRB vom 25. Oktober 2004.
+2 Abgeändert (lit. c) durch GrRB vom 25. Oktober 2004. Abgeändert durch GrRB vom 23. Oktober
+2006.
+3 Abgeändert (Abs. 5) durch GrRB vom 25. Oktober 2004. Abs. 2 abgeändert, Abs. 3 und 4 eingefügt
+und bisherige Abs. 3 - 5 werden Abs. 5 - 7 durch GrRB vom 23. Oktober 2006.
 
 Persönliche Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 686
 
 4
 
+3
+
+Jugendliche sind zum Bezug eines Patentes berechtigt, wenn sie das 12. Altersjahr
+vollendet haben oder während des Bezugsjahres vollenden und den kantonalen
+Fähigkeitsausweis besitzen. Für den Bezug von Wochen- und Tagespatenten wird
+neben dem kantonalen Fähigkeitsausweis auch der Besitz des Schweizer Sportfischerbrevets anerkannt.
+4
+
+Jugendlichen Patentinhabern ist das Fischen nur in Begleitung eines volljährigen
+Patentinhabers gestattet. Jugendliche Inhaber eines Saisonpatents dürfen ab dem
+vollendeten 15. Altersjahr das Fischen ohne Begleitung ausüben.
+5
+
+Saisonpatente werden nur an Kantonseinwohner abgegeben, die wenigstens drei
+Monate vor dessen Erwerb den Wohnsitz im Kanton Appenzell I.Rh. begründet haben.
+6
+
+Ausserkantonale Fischer werden nur im Rahmen der Patentlösungen von 1968
+zugelassen; wer das Saisonpatent im Jahre 1968 nicht löste, aber nachweisbar
+während fünf Jahren vorher gelöst hatte, wird zum Bezug des Saisonpatents zugelassen.
+7
+
+An Ausländer werden Saisonpatente nur abgegeben, wenn diese zusätzlich zu den
+übrigen persönlichen Voraussetzungen die Niederlassungsbewilligung "C" besitzen.
 Art. 10
 Verweigerung
 und Entzug des
 Patentes
 
 Die Verweigerung und der Entzug der Patente liegt in der Kompetenz des Departementes und ist gegeben bzw. anzuordnen:
-a) wenn die Voraussetzungen der Patenterteilungen nicht erfüllt bzw. dahingefallen
-sind;
+a) wenn die Voraussetzungen der Patenterteilungen nicht erfüllt bzw. dahingefallen sind;
 b) bei fischereistrafrechtlichem Rückfall innerhalb von fünf Jahren oder bei gravierenden Übertretungen der Fischereivorschriften;
 c) wenn Pflichten, die durch diese Verordnung auferlegt sind, trotz Mahnung nicht
 erfüllt werden;
@@ -204,30 +233,34 @@ Fangstatistik
 Sämtliche Patentinhaber sind zur Führung einer Fangstatistik verpflichtet. Die erforderlichen Formulare werden zusammen mit dem Fischereipatent abgegeben.
 2
 
-Jeder gefangene Fisch ist nach dem Fang wahrheitsgetreu und unauslöschbar mit
-Kugelschreiber, Filzstift etc. in die Fischfangstatistik einzutragen. Es ist das Datum,
-die Uhrzeit, die Strecke (Code), die Fischart und die gemessene Länge einzusetzen.
-Für jeden Fisch ist eine neue Zeile zu verwenden.
-3
-
 Das Fischereipatent und die Fischfangstatistik sind innerhalb einer Woche nach
 Beendigung der Fischereiberechtigung der Fischereiverwaltung abzugeben oder
 dieser mit eingeschriebener Post zuzustellen.
-4
+3
 
 Patentinhaber, die den Vorschriften dieses Artikels nicht nachkommen, werden für
 die Dauer von zwei Jahren von der Erteilung jedes Patentes ausgeschlossen.
-IV. Fanggeräte und Fangmethoden
-Art. 122
-Fangarten
+1 Geändert (Abs. 3) durch GrRB vom 13. September 1999 (Inkrafttreten: 1. Januar 2000). Abgeändert
+(Abs. 4) durch GrRB vom 25. Oktober 2004. Abs. 2 aufgehoben durch GrRB vom 23. Oktober 2006.
 
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+5
+
+686
+
+IV. Fanggeräte und Fangmethoden
+Art. 121
 1
 
 Das Fischereipatent berechtigt den Inhaber, mit einer Angelrute zu fischen. Diese
 ist dauernd zu überwachen.
+
+Fangarten
+
 2
 
-Jugendliche bis zum vollendeten 18. Altersjahr dürfen unter Aufsicht des Patentinhabers mit dessen Angelrute den Fischfang ausüben.
+Personen, welche nicht über ein eigenes Patent verfügen, dürfen unter Aufsicht
+eines volljährigen Patentinhabers mit dessen Angelrute den Fischfang ausüben.
 3
 
 Das Fischen von Booten oder Flossen aus ist verboten.
@@ -235,17 +268,8 @@ Das Fischen von Booten oder Flossen aus ist verboten.
 4
 
 Das Fischen in den Bergseen ist nur vom Ufer aus gestattet.
+Art. 132
 
-1 Geändert (Abs. 3) durch GrRB vom 13. September 1999 (Inkrafttreten: 1. Januar 2000). Abgeändert
-(Abs. 4) durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-5
-
-686
-
-Art. 131
 1
 
 Das Fischen ist zwischen 5.30 Uhr und 22.00 Uhr gestattet.
@@ -261,7 +285,7 @@ festgelegt.
 
 Für die Wochen- und Tagespatente beginnt die Fischereisaison frühestens am
 1. Mai und endet spätestens am 15. September.
-Art. 142
+Art. 143
 1
 
 Die Netzfischerei ist verboten.
@@ -269,14 +293,8 @@ Die Netzfischerei ist verboten.
 2
 
 In den Fliessgewässern und in den Bergseen ist das Verwenden und Mitführen von
-lebenden Köderfischen verboten; tote oder künstliche Köder sind nur im Rahmen der
-Bundesvorschriften erlaubt. Mit Ausnahme der künstlichen Fliege ist das Fischen mit
-Widerhaken verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen
-Angeln gleichgestellt.
-
-Fanggeräte,
-Köder
-
+lebenden Köderfischen verboten; tote oder künstliche Köder sind nur im Rahmen
+der Bundesvorschriften erlaubt. Mit Ausnahme der künstlichen Fliege ist das Fischen mit Widerhaken verboten. Ganz angedrückte Widerhaken sind den widerhakenlosen Angeln gleichgestellt.
 3
 
 In den Fliessgewässern sind nur einfache Angeln oder höchstens zwei künstliche
@@ -293,34 +311,39 @@ gefischt werden.
 Die Zuflüsse in die Bergseen sowie der Abfluss des Seealpsees vom Überlauf beim
 Berggasthaus Seealpsee bis zum Wasserfall oberhalb des Chobels gelten als
 Fliessgewässer.
-V. Schutzvorschriften
-Art. 15
-1
+1 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004. Abs. 2 abgeändert durch GrRB vom 23.
+Oktober 2006.
+2 Abgeändert (Abs. 2) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
+3 Abgeändert (Abs. 2 und 3) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
 
-Elritzen dürfen für das Fischen im betreffenden Bergsee mittels Flasche, Reusen
-oder Feumer gefangen werden. Nicht benutzte Elritzen sind wieder in den betreffenden Bergsee zurückzuversetzen.
+Fanggeräte,
+Köder
 
-Elritzen
-
-2
-
-Das Mitnehmen von lebenden oder toten Elritzen ist verboten.
-Art. 16
-
-Groppen und Krebse dürfen weder gefangen noch als Köder verwendet werden.
-1 Abgeändert (Abs. 2) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
-2 Abgeändert (Abs. 2 und 3) durch GrRB vom 25. Juni 2001 (Inkrafttreten: 1. Januar 2002).
-
-Groppen /
-Krebse
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 686
 
 6
 
+V. Schutzvorschriften
+Art. 15
+Elritzen
+
+1
+
+Elritzen dürfen für das Fischen im betreffenden Bergsee mittels Flasche, Reusen
+oder Feumer gefangen werden. Nicht benutzte Elritzen sind wieder in den betreffenden Bergsee zurückzuversetzen.
+2
+
+Das Mitnehmen von lebenden oder toten Elritzen ist verboten.
+Art. 16
+
+Groppen /
+Krebse
+
+Groppen und Krebse dürfen weder gefangen noch als Köder verwendet werden.
 Art. 17
+
 Beeinträchtigung
 des Uferbegehungsrechts
 
@@ -355,14 +378,20 @@ Art. 21
 Angelplatz
 
 Der Angelplatz ist so zu wählen, dass Fische im Sinne von Art. 20 dieser Verordnung unter Einhaltung der dort stipulierten Sorgfaltspflicht wieder ins Wasser zurückversetzt werden können.
-Art. 22
 
 Schonzeiten
 
 1
 
+Art. 22
 Die Zeit vom 1. November bis 1. März gilt in allen Gewässern des Kantons als
 Schonzeit.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+7
+
+686
+
 2
 
 An den Fliessgewässern gilt jeweils der Mittwoch als kantonaler Schontag.
@@ -375,48 +404,66 @@ An den Fliessgewässern gilt jeweils der Mittwoch als kantonaler Schontag.
 Der Mittwoch fällt als kantonaler Schontag jeweils in denjenigen Wochen aus, in
 denen ein Feiertag auf einen Werktag fällt.
 Art. 231
+In den Schongewässern ist der Fischfang verboten.
+
 Schongewässer
 
-Als Schongewässer, in denen jeder Fischfang verboten ist gelten:
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
+Art. 23a2
+1
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-7
+Errichtung und Betrieb von Fischzuchtanlagen sind bewilligungspflichtig. Die Bewilligung ist zu befristen und kann mit Auflagen versehen werden.
 
-686
+Fischzuchtanlagen
 
-a) Die Schwarz bis zur Einmündung in den Wissbach mit sämtlichen Nebengewässern;
-b) Der Mühlelibach im Unterrain bis zur Einmündung in die Sitter;
-c) Das Rosenbächli bis zur Einmündung in den Kaubach.
-VI. Spezielle Gewässer
+2
 
-Art. 241
-Als Fliegenstrecken gelten:
-a) Der Schwendebach unterhalb des Wasserfalles beim Chobel hinter Wasserauen bis zur Brücke in Schwende (Strasse zur Kirche);
-b) Die Sitter entlang der Liegenschaft Stoos in Unterschlatt, von der Insel unterhalb
-der Berket bis zur nächsten Rechtskurve der Sitter (Einmündung des Bächleins
-von Enggenhütten her, Beginn der Liegenschaft Unterstein).
+Die Anlagen können jederzeit kontrolliert werden.
+2
+
+Die Anlagen können jederzeit kontrolliert werden.VI. Spezielle Gewässer
+
+Art. 243
+In den ausgeschiedenen Fliegenstrecken darf nur mit der Fliege gefischt werden.
 
 Fliegenstrecken
 
 VII. Gebühren
-Art. 25
+Art. 254
 Die jährlichen Patentgebühren werden von der Standeskommission festgelegt und
 liegen im Rahmen von:
-a) Fr. 250.— bis Fr. 350.— für das Saisonpatent für Einheimische;
-b) Fr. 500.— bis Fr. 700.— für das Saisonpatent für Ausserkantonale im Sinne
-von Art. 9 Abs. 4 dieser Verordnung;
-c) Fr. 75.— bis Fr. 150.— für das Wochenpatent;
-d) Fr. 25.— bis Fr. 40.— für das Tagespatent Bergseen.
+a)
+b)
+c)
+d)
 
 Patentgebühren
 
+Fr. 100.— bis Fr. 400.— für das Saisonpatent für Einheimische;
+Fr. 500.— bis Fr. 700.— für das Saisonpatent für Ausserkantonale im Sinne
+von Art. 9 Abs. 6 dieser Verordnung;
+Fr. 20.— bis Fr. 150.— für das Wochenpatent;
+Fr. 10.— bis Fr. 40.—
+für das Tagespatent Bergseen.
 Art. 26
+
 Nebst der Patenttaxe wird zusätzlich eine Kanzleigebühr erhoben.
+1 Abgeändert durch GrRB vom 25. Oktober 2004. Neue Fassung durch GrRB vom 23. Oktober 2006.
+2 Eingefügt durch GrRB vom 23. Oktober 2006.
+3 Abgeändert (lit. b) durch GrRB vom 25. Oktober 2004. Neue Fassung durch GrRB vom 23. Oktober
+2006.
+4 Abgeändert durch GrRB vom 23. Oktober 2006.
 
 Zuschläge
 
-Art. 272
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+686
+
+8
+
+Art. 271
+Fischereifonds
+
 1
 
 Die Hälfte des Erlöses der Fischereipatente sowie allfällige weitere Einnahmen wie
@@ -426,18 +473,6 @@ der Bezeichnung Fischereifonds.
 
 Die Aufwendungen der zuständigen Fischereiorgane zu Gunsten Dritter sind nach
 dem Verursacherprinzip weiterzuverrechnen. Diese Einnahmen fallen in den Fischereifonds.
-
-1 Abgeändert (lit. b) durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
-
-Fischereifonds
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-686
-
-8
-
 3
 
 Der Fischereifonds dient ausschliesslich der Fischerei. Das Departement bestimmt
@@ -462,7 +497,7 @@ Ausgleichsbeitrag in sinngemässer Anwendung von Art. 15 des Bundesgesetzes
 4
 
 Private Zuchtanstalten sowie gemeinnützige Bestrebungen zur Hebung des Fischbestandes in öffentlichen Gewässern können vom Staat unterstützt werden.
-Art. 29
+Art. 292
 Fischbesatz
 
 1
@@ -472,28 +507,32 @@ Bundesgesetzes über die Fischerei obliegt der kantonalen Fischereiverwaltung. S
 ist befugt, geeignetes Hilfspersonal beizuziehen.
 2
 
-Jegliches Besatzmaterial darf nur mit Bewilligung der kantonalen Fischereiverwaltung in öffentliche Gewässer eingesetzt werden.
+Jegliches Besatzmaterial darf nur mit Bewilligung der kantonalen Fischereiverwaltung in öffentliche Gewässer eingesetzt werden. Es dürfen nur gesunde Fische eingesetzt werden.
 3
 
 Die kantonale Fischereiverwaltung kann Bestimmungen über die fischereiliche Bewirtschaftung von öffentlichen Gewässern erlassen.
+
+1 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
+2 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+9
+
+686
+
 IX. Haftpflicht
 Art. 30
-Schäden an Beständen
-
 1
 
 Die Haftung für Schäden an Fischen, Krebsen und Fischnährtieren infolge Gewässerverschmutzung richtet sich nach Art. 15 des Bundesgesetzes über die Fischerei.
+
+Schäden an Beständen
+
 2
 
 Wer in anderer Weise, sei es mit Absicht, sei es aus Fahrlässigkeit, widerrechtlich
 der Fischerei Schaden verursacht, ist gemäss Art. 15 des Bundesgesetzes über die
 Fischerei zum Ersatz verpflichtet.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-9
-
-686
-
 Art. 31
 Wer den Bestand an Fischen, Krebsen und Fischnährtieren gefährdet, hat gemäss
 Art. 15 des Bundesgesetzes über die Fischerei die durch die getroffenen Massnahmen verursachten Kosten zu tragen.
@@ -503,6 +542,7 @@ Beständen
 
 X. Beschwerde- und Rekursrecht
 Art. 321
+
 XI. Ausführungs- und Schlussbestimmungen
 Art. 33
 Die Standeskommission sowie das Departement erlassen die zu dieser Verordnung
