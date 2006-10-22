@@ -1,91 +1,70 @@
 ---
 jurisdiction: "AI"
 number: "942.010"
-title: "Verordnung betreffend die Preiskontrolle und die Bekanntgabe von Preisen"
+title: "Verordnung über die Bekanntgabe von Preisen"
 lang: "de"
-version: "1981-06-15"
-source: "https://www.lexfind.ch/tolv/187664/de"
+version: "2006-10-23"
+source: "https://www.lexfind.ch/tolv/187663/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1233"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 12. Nachtrag – Juni 1981
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 524
 
 Verordnung
-betreffend die Preiskontrolle und die Bekanntgabe
-von Preisen
-vom 15. Juni 1981
+über die Bekanntgabe von Preisen
+vom 15. Juni 19811
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-in Ausführung von Art. 15 Abs. 1 und 16 Abs. 2 des Bundesgesetzes über geschützte Warenpreise und die Preisausgleichskasse für Eier und Eierprodukte vom
-21. Dezember 1960, Art 9. Abs. 3 der Allgemeinen Verordnung über geschützte
-Warenpreise vom 11. April 1961 sowie Art. 22 der Eidgenössischen Verordnung
-über die Bekanntgabe von Preisen vom 11. Dezember 1978,
+gestützt auf Art. 22 der Eidgenössischen Verordnung über die Bekanntgabe von
+Preisen vom 11. Dezember 1978 (Preisbekanntgabeverordnung, PBV),2
 beschliesst:
-Art. 1
-Der Vollzug der Vorschriften über die Preiskontrolle und die Bekanntgabe von Preisen obliegt der Polizeidirektion, soweit nicht durch eidgenössisches Recht ein anderes Organ als zuständig erklärt wird.
+Art. 13
+Der Vollzug der Vorschriften über die Bekanntgabe von Preisen obliegt dem Justiz-,
+Polizei- und Militärdepartement (nachfolgend Departement genannt).
 
 Vollzug
 
-Art. 2
+Art. 24
 1
 
-Die Bezirke nehmen die notwendige Kontrolle der Preise sowie die Überwachung
-der vorschriftsgemässen Bekanntgabe von Preisen im Detailverkauf, bei Dienstleistungen und in der Werbung sowie die Einhaltung der Bestimmungen betreffend
-irreführende Preisbekanntgabe vor.
+Die Bezirke nehmen grundsätzlich die notwendige Kontrolle der vorschriftsgemässen Bekanntgabe von Preisen im Sinne der Preisbekanntgabeverordnung vor.
 
 Kontrolle
 
 2
 
-Auf Antrag eines Bezirkes kann die Polizeidirektion diese Aufgaben an die Kantonspolizei delegieren.
-
+Auf Antrag eines Bezirkes kann das Departement diese Aufgaben an die Kantonspolizei delegieren.
 3
 
 Die Überwachung der vorschriftsgemässen Bekanntgabe von Grundpreisen messbarer Waren obliegt dem kantonalen Eichamt.
+Art. 35
+Jedermann ist verpflichtet, den mit dem Vollzug der Vorschriften über die Bekanntgabe von Preisen betrauten Amtspersonen wahrheitsgetreu Auskunft zu erteilen,
+entsprechende Dokumente vorzulegen und Zutritt zu Geschäfts- und Lagerräumen
+zu gestatten.
 
-4
-
-Verfügungen gemäss Abs. 2 und Abs. 3 sind von der Polizeidirektion zu erlassen.
-Art. 3
-
-1
-
-Jedermann ist verpflichtet, den mit dem Vollzug der Preiskontrolle und der Vorschriften über die Bekanntgabe von Preisen betrauten Amtspersonen wahrheitsgetreu Auskunft zu erteilen, entsprechende Dokumente vorzulegen und Zutritt zu Geschäfts- und Lagerräumen zu gestatten.
-
-2
-
-Vorbehalten bleiben die gesetzlich zulässigen Verweigerungsgründe.
+1 Mit Revision vom 23. Oktober 2006.
+2 Titel und Ingress abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abgeändert durch GrRB vom 23. Oktober 2006.
+4 Abs. 1 und 2 abgeändert und bisheriger Abs. 4 aufgehoben durch GrRB vom 23. Oktober 2006.
+5 Bisheriger ABs. 1 abgeändert und Absatzzahl 1 und Abs. 2 aufgehoben durch GrRB vom 23. Oktober
+2006.
 
 Auskunftspflicht
 
-Gesetzessammlung Appenzell I. Rh. – 12. Nachtrag – Juni 1981
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 524
 
 2
 
-Art. 4
-Strafbestimmungen
-
-1
-
-Widerhandlungen gegen die Vorschriften über die Preiskontrolle und die Bekanntgabe von Preisen oder Verfügungen, die sich auf diese Vorschriften stützen, werden, sofern nicht die Strafbestimmungen des Bundes zur Anwendung kommen, mit
-Haft oder Busse bestraft.
-2
-
-Die Strafverfolgung richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
-Art. 5
-
-Rechtsmittel
-
-Gegen Verfügungen der Bezirke und der Polizeidirektion kann innert 10 Tagen
-schriftlich und begründet bei der Standeskommission Rekurs erhoben werden.
+Art. 4 - Art. 51
 Art. 6
-
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+
+1 Aufgehoben durch GrRB vom 23. Oktober 2006.
