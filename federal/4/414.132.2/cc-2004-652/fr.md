@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Ordonnance du 14 juin 2004 sur le contrôle des études menant au bachelor et au master à l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur le contrôle des études à l'EPFL)"
 lang: "fr"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20050901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20050901-fr-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20061023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20061023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le contrôle des études menant au bachelor
 et au master à l’Ecole polytechnique fédérale de Lausanne
 (Ordonnance sur le contrôle des études à l’EPFL)
-du 14 juin 2004 (Etat le 30 août 2005)
+du 14 juin 2004 (Etat le 17 octobre 2006)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -69,8 +69,8 @@ RO 2004 4323
 1
 RS 414.110.37
 2
-Nouvelle teneur selon l'art. 19 ch. 2 de l'O de la direction de l'EPFL du 27 juin 2005 sur la
-formation continue à l'EPFL, en vigueur depuis le 1er sept. 2005 (RS 414.134.2).
+Nouvelle teneur selon l’art. 19 ch. 2 de l’O de la direction de l’EPFL du 27 juin 2005 sur
+la formation continue à l’EPFL, en vigueur depuis le 1er sept. 2005 (RS 414.134.2).
 
 1
 
@@ -125,19 +125,25 @@ contrôle ponctuel ou continu, ou à la fois ponctuel et continu.
 
 Section 3
 Dispositions communes aux études de bachelor et de master
-Art. 6
+Art. 63
 
-Règlements d’application du contrôle des études et plans d’études
+Plans d’études et règlements d’application du contrôle des études
 
-1 Les règlements d’application édictés par la direction de l’EPFL définissent pour
-
-chaque section:
+Les plans d’études et les règlements d’application édictés par la direction de l’EPFL
+définissent pour chaque section:
+a.
+3
 
 2
 
-a.
-
 les branches de semestre et les branches d’examen;
+
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+
+Ordonnance sur le contrôle des études à l'EPFL
+
+414.132.2
 
 b.
 
@@ -147,10 +153,6 @@ c.
 
 la nature du contrôle des branches d’examen (écrit, oral ou présentation d’un
 projet);
-
-Ordonnance sur le contrôle des études à l'EPFL
-
-414.132.2
 
 d.
 
@@ -180,9 +182,6 @@ j.
 
 les régimes transitoires applicables aux modifications des plans et règlements d’études.
 
-2 Ils sont accompagnés du plan d’études de l’année académique édicté par la direc-
-
-tion de l’EPFL.
 Art. 7
 
 Livrets des cours
@@ -190,8 +189,7 @@ Livrets des cours
 Les livrets des cours publiés par les sections indiquent:
 a.
 
-les objectifs de formation de la section aux niveaux du bachelor et du
-master;
+les objectifs de formation de la section aux niveaux du bachelor et du master;
 
 b.
 
@@ -225,17 +223,17 @@ Art. 9
 
 Sessions d’examens, inscription, régime applicable
 
-1 L’EPFL organise trois sessions d’examens par année académique: au printemps, en
+1 L’EPFL organise deux sessions d’examens par année académique: en hiver et en
 
-été et en automne. Ces sessions ont lieu en général en dehors des périodes de cours.
+été. Ces sessions ont lieu à l’issue des périodes de cours semestrielles.4
 2 Le service académique organise les examens. Il fixe les dates des sessions, les mo-
 
 dalités d’inscription et les horaires, qu’il porte à la connaissance des intéressés.
 3 Il communique la période d’inscription aux examens.
-4 Les inscriptions aux diverses épreuves d’une session deviennent définitives dix
+4
 
-jours avant le début de ladite session; dès lors qu’elles sont définitives, l’étudiant ne
-peut plus les modifier.
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
 
 3
 
@@ -243,6 +241,10 @@ peut plus les modifier.
 
 Haute école
 
+4 Les inscriptions aux diverses épreuves d’une session deviennent définitives dix
+
+jours avant le début de ladite session; dès lors qu’elles sont définitives, l’étudiant ne
+peut plus les modifier.
 5 Seuls les résultats des épreuves auxquelles l’étudiant était inscrit définitivement
 sont valables.
 6 En cas de modification du plan d’études et du règlement d’application, l’étudiant
@@ -298,6 +300,10 @@ ment, l’enseignant:
 
 4
 
+Ordonnance sur le contrôle des études à l'EPFL
+
+414.132.2
+
 a.
 
 donne aux sections les informations nécessaires sur ses matières d’enseignement pour qu’elles soient publiées dans le livret des cours;
@@ -305,10 +311,6 @@ donne aux sections les informations nécessaires sur ses matières d’enseignem
 b.
 
 informe le cas échéant les étudiants du contenu des matières et du déroulement des interrogations;
-
-Ordonnance sur le contrôle des études à l'EPFL
-
-414.132.2
 
 c.
 
@@ -351,7 +353,7 @@ Consultation des épreuves
 de l’enseignant dans les six mois qui suivent l’examen.
 2 La consultation des épreuves est réglée à l’art. 26 de la loi fédérale du 20 décembre
 
-1968 sur la procédure administrative3.
+1968 sur la procédure administrative5.
 Art. 16
 
 Commissions d’examen
@@ -363,7 +365,17 @@ mestre. L’évaluation se fait alors sur la base d’une présentation orale pa
 
 assistants et les chargés de cours qui ont participé à l’enseignement, ainsi que
 d’autres professeurs.
+
+5
+
+RS 172.021
+
+5
+
+414.132.2
 Art. 17
+
+Haute école
 
 Conférence des notes
 
@@ -373,16 +385,7 @@ doyen de la formation menant au bachelor et au master, qui la préside, du direc
 de section et du chef du service académique. Le vice-président pour les affaires académiques en est un invité permanent. Les membres de la conférence des notes peuvent se faire représenter par leur suppléant.
 2 Elle statue sur les cas limites.
 
-3
-
-RS 172.021
-
-5
-
-414.132.2
 Art. 18
-
-Haute école
 
 Fraude
 
@@ -392,7 +395,7 @@ pour autrui une évaluation non méritée.
 2 En cas de fraude, de participation à la fraude ou de tentative de fraude, le vice-
 
 président pour les affaires académiques peut décider que la branche concernée est
-non acquise et notée NA. Au surplus, l’ordonnance du 17 septembre 1986 sur la discipline à l’Ecole polytechnique fédérale de Lausanne4 s’applique.
+non acquise et notée NA. Au surplus, l’ordonnance du 17 septembre 1986 sur la discipline à l’Ecole polytechnique fédérale de Lausanne6 s’applique.
 Art. 19
 
 Notification des résultats et communications générales
@@ -415,33 +418,18 @@ Demande de nouvelle appréciation et recours administratif
 1 La décision rendue par le vice-président pour les affaires académiques en vertu de
 
 la présente ordonnance ou de l’ordonnance du 14 juin 2004 sur la formation à
-l’EPFL5 peut faire l’objet d’une demande de nouvelle appréciation dans les dix jours
+l’EPFL7 peut faire l’objet d’une demande de nouvelle appréciation dans les dix jours
 qui suivent sa notification. L’art. 63, al. 1, 3 et 4, de la loi fédérale du 20 décembre
-1968 sur la procédure administrative6 est applicable par analogie à la demande de
+1968 sur la procédure administrative8 est applicable par analogie à la demande de
 nouvelle appréciation.
 2 Elle peut également faire l’objet d’un recours administratif auprès de la commis-
 
 sion de recours interne des EPF dans les 30 jours qui suivent sa notification.
 3 Les délais prévus aux al. 1 et 2 courent simultanément.
 
-Chapitre 2
-
-Examen du cycle propédeutique
-
-Art. 21
-
-Sessions d’examens
-
-1 Deux sessions ordinaires, en été et en automne, sont prévues pour l’examen propé-
-
-deutique. L’étudiant choisit la session à laquelle il désire présenter chaque branche
-d’examen; il doit toutefois avoir présenté l’ensemble des branches d’examen à
-l’issue de la session d’automne.
-2 Le fait de ne pas terminer l’examen propédeutique équivaut à un échec.
-
-4
-5
 6
+7
+8
 
 6
 
@@ -451,8 +439,20 @@ RS 172.021
 
 Ordonnance sur le contrôle des études à l'EPFL
 
+Chapitre 2
+
+Examen du cycle propédeutique
+
+Art. 21
+
+Examen9
+
 414.132.2
 
+1 ...10
+2 Le fait de ne pas avoir présenté toutes les branches à l’issue de l’année propédeu-
+
+tique équivaut à un échec, sous réserve de l’al. 3.11
 3 Lorsque l’étudiant fait valoir un motif valable d’interruption de la session au sens
 
 de l’art. 10, le vice-président pour les affaires académiques peut l’autoriser à se présenter à une session extraordinaire organisée au printemps.
@@ -484,17 +484,36 @@ Répétition
 
 1 Si un étudiant a échoué à l’examen propédeutique, il peut le présenter une seconde
 
-fois pendant les sessions ordinaires de l’année qui suit l’échec.
+fois aux sessions ordinaires correspondantes de l’année qui suit l’échec.12
 2 Un échec, au niveau du cycle propédeutique, subi dans une EPF ou dans une autre
 
 haute école, suisse ou étrangère, pour un même domaine d’études, équivaut à un
 échec à l’examen propédeutique à l’EPFL.
+
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+
+7
+
+414.132.2
+
+Haute école
+
 3 Une moyenne suffisante dans le bloc des branches d’examen ou dans celui des
 
 branches de semestre reste acquise en cas de répétition.
-4 Lorsque, dans les branches de semestre, la moyenne est inférieure à 4, l’étudiant
-
-est tenu de suivre à nouveau les branches de semestre en répétant l’année.
+4 ...13
 5 Tout bloc devant être répété doit l’être dans son intégralité.
 
 Chapitre 3
@@ -513,12 +532,7 @@ ou supérieure à 4.
 
 lesquelles les notes sont inférieures à 4 peuvent être représentées conformément à
 l’art. 30.
-7
-
-414.132.2
 Art. 26
-
-Haute école
 
 Blocs et groupes de branches
 
@@ -543,12 +557,19 @@ Préalables
 Les préalables sont les branches pour lesquelles les crédits doivent être obtenus pour
 pouvoir suivre d’autres matières. Ils sont définis dans les règlements d’application
 du contrôle des études ou dans les livrets des cours.
-Art. 28
 
-Sessions d’examens
+13
 
-Les règlements d’application du contrôle des études fixent les sessions ordinaires
-pendant lesquelles les branches d’examen peuvent être présentées.
+8
+
+Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+23 oct. 2006 (RO 2006 4125).
+
+Ordonnance sur le contrôle des études à l'EPFL
+
+414.132.2
+
+Art. 2814
 Art. 29
 
 Conditions de réussite
@@ -563,25 +584,16 @@ mément à la présente ordonnance et au règlement d’application de la sectio
 4 L’étudiant qui n’a pas acquis les crédits requis dans le délai fixé à l’al. 3, soit dans
 
 les délais fixés aux art. 6, al. 2, 7, al. 3, 8, al. 3, 9, al. 2, et 10, al. 2, de l’ordonnance
-du 14 juin 2004 sur la formation à l’EPFL7, a définitivement échoué au cycle, respectivement au bachelor ou au master.
+du 14 juin 2004 sur la formation à l’EPFL15, a définitivement échoué au cycle,
+respectivement au bachelor ou au master.
 Art. 30
 
 Répétition
 
-1 Une branche ne peut être répétée qu’une fois, l’année suivante, pendant une ses-
+1 Une branche ne peut être répétée qu’une fois, l’année suivante, pendant la session
 
-sion ordinaire. Au surplus, une session de rattrapage peut être accordée en vertu de
-l’art. 31.
-7
-
-8
-
-RS 414.132.3
-
-Ordonnance sur le contrôle des études à l'EPFL
-
-414.132.2
-
+ordinaire correspondante.16 Au surplus, une session de rattrapage peut être accordée
+en vertu de l’art. 31.
 2 Si l’étudiant a déjà subi un échec dans une ou plusieurs branches analogues dans
 
 une autre haute école, suisse ou étrangère, le vice-président pour les affaires académiques peut limiter l’examen de cette branche à une tentative.
@@ -592,10 +604,9 @@ Art. 31
 
 Rattrapage
 
-1 L’étudiant qui a échoué à l’examen dans deux branches au plus, représentant au
+1 L’étudiant qui a échoué à l’examen dans deux branches au plus peut participer à
 
-maximum 10 crédits ECTS, peut participer à une session de rattrapage, organisée
-par le directeur de la section concernée:
+une session de rattrapage, organisée par le directeur de la section concernée:17
 a.
 
 à la fin du cycle bachelor, s’il n’a pas obtenu 120 crédits;
@@ -613,6 +624,24 @@ s’il n’a pas obtenu les 30 crédits dans les études prévues à l’art. 6,
 3 La conférence des notes fixe, sur proposition du directeur de section, les branches
 
 pouvant faire l’objet d’un rattrapage.
+14
+15
+16
+17
+
+Abrogé par le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, avec effet au
+23 oct. 2006 (RO 2006 4125).
+RS 414.132.3
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+
+9
+
+414.132.2
+
+Haute école
 
 Chapitre 4
 
@@ -644,17 +673,13 @@ Condition de réussite
 
 Le projet de master est réputé réussi lorsque l’étudiant a, d’une part, déposé son
 projet dans le délai imparti et, d’autre part, obtenu à l’examen une note égale ou supérieure à 4.
-
-9
-
-414.132.2
 Art. 34
-
-Haute école
 
 Répétition
 
-1 En cas d’échec, un nouveau projet de master peut être présenté.
+1 En cas d’échec, un nouveau projet de master peut être présenté dans un délai d'un
+
+an.18
 2 Un second échec est éliminatoire.
 
 Art. 35
@@ -673,6 +698,15 @@ nombre de crédits correspondants.
 
 cycle master et pour moitié de la note du projet de master.
 
+18
+
+10
+
+Nouvelle teneur selon le ch. I de l'O de la direction de l'EPFL du 22 mai 2006, en vigueur
+depuis le 23 oct. 2006 (RO 2006 4125).
+
+Ordonnance sur le contrôle des études à l'EPFL
+
 Chapitre 5
 
 Dispositions finales
@@ -681,7 +715,9 @@ Art. 36
 
 Abrogation du droit en vigueur
 
-L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne8 est abrogée.
+414.132.2
+
+L’ordonnance générale du 10 août 1999 sur le contrôle des études à l’Ecole polytechnique fédérale de Lausanne19 est abrogée.
 Art. 37
 
 Dispositions transitoires
@@ -706,8 +742,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 18 octobre 2004.
 
-8
-
-10
+19
 
 [RO 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3237]
+
+11
+
+414.132.2
+
+12
+
+Haute école
