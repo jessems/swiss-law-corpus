@@ -4,33 +4,34 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Ordinanza dell' 8 maggio 1995 sull'ammissione al Politecnico federale di Losanna"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20050901-it-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-449-20061023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.110.422.3
 Ordinanza
 sull’ammissione al Politecnico federale di Losanna
-dell’8 maggio 1995 (Stato 30 agosto 2005)
+dell’8 maggio 1995 (Stato 19 dicembre 2006)
 
 La Direzione del Politecnico federale di Losanna (PFL),
-visto l’articolo 28 capoverso 4 lettera a della legge del 4 ottobre 19911 sui PF,
+visto l’articolo 3 capoverso 1 lettera b dell’ordinanza PFZ-PFL del
+13 novembre 20031,2
 ordina:
 
 Capitolo 1: Ammissioni
 Sezione 1:
-Ammissione senza esame alla formazione che porta al bachelor2
+Ammissione senza esame alla formazione che porta al bachelor3
 Art. 1
 
 Certificati di maturità
 
 I candidati titolari dei certificati di maturità o diplomi elencati qui di seguito sono
-ammessi senza prove d’esame al primo semestre, in tutte le sezioni del PFL:3
-a.4 certificati di maturità (del tipo A, B, C, D, E e senza tipo), ai sensi
-dell’ordinanza del 22 maggio 1968 concernente il riconoscimento degli attestati di maturità5 e dell’ordinanza del 15 febbraio 1995 concernente il riconoscimento degli attestati liceali di maturità del 1995 (ORM), rilasciati dalla
+ammessi senza prove d’esame al primo semestre, in tutte le sezioni del PFL:4
+a.5 certificati di maturità (del tipo A, B, C, D, E e senza tipo), ai sensi
+dell’ordinanza del 22 maggio 1968 concernente il riconoscimento degli attestati di maturità6 e dell’ordinanza del 15 febbraio 1995 concernente il riconoscimento degli attestati liceali di maturità del 1995 (ORM), rilasciati dalla
 Commissione federale di maturità;
-b.6 certificati di maturità (del tipo A, B, C, D, E e senza tipo), ai sensi
+b.7 certificati di maturità (del tipo A, B, C, D, E e senza tipo), ai sensi
 dell’ordinanza sulla maturità del 1968 e dell’ordinanza sulla maturità del
 1995, di scuole medie pubbliche o private riconosciute dal Cantone, rilasciati
 da un’autorità cantonale e riconosciuti dalla Confederazione;
@@ -38,25 +39,26 @@ c.
 
 certificati di maturità non riconosciuti dalla Confederazione rilasciati da
 scuole medie svizzere, se la procedura di riconoscimento ai sensi dell’ordinanza del 1995 era in vigore al momento dell’esame e se un professore del
-PFL, dopo aver valutato l’esame, raccomanda l’ammissione del candidato
-senza esame;
 
 RU 1999 2859
 1
-RS 414.110
+RS 414.110.37
 2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal
+23 ott. 2006 (RU 2006 5335).
+3
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
-3
+4
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2000, in vigore dal
 1° ott. 2000 (RU 2000 2855).
-4
+5
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
-5
+6
 [RU 1968 713, 1972 2680, 1973 92, 1974 196 art. 24 cpv. 2, 1982 2273, 1986 944 1964.
 RU 1995 1001 art. 24]
-6
+7
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 
@@ -66,6 +68,8 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 
 Scuola universitaria
 
+PFL, dopo aver valutato l’esame, raccomanda l’ammissione del candidato
+senza esame;
 d.
 
 certificati di scuole medie del Liechtenstein, quando la Commissione federale di maturità ritiene che la formazione e l’esame finale soddisfano i requisiti dell’O concernente il riconoscimento degli attestati liceali di maturità del
@@ -75,14 +79,14 @@ e.
 
 diplomi di una scuola tecnica superiore (STS) riconosciuta dalla Confederazione;
 
-f.7
+f.8
 
 diplomi di una Scuola universitaria professionale (SUP) riconosciuta dalla
 Confederazione;
 
-g.8 diplomi equivalenti rilasciati da una scuola media superiore straniera, quando il candidato ha superato l’esame previsto dall’ordinanza del 18 dicembre
-19729 concernente il riconoscimento degli attestati di maturità esteri conseguiti da Svizzeri;
-h.10 diplomi equivalenti rilasciati da una scuola media superiore straniera se corrispondono ad una maturità federale e se le condizioni di cui nell’articolo 2
+g.9 diplomi equivalenti rilasciati da una scuola media superiore straniera, quando il candidato ha superato l’esame previsto dall’ordinanza del 18 dicembre
+197210 concernente il riconoscimento degli attestati di maturità esteri conseguiti da Svizzeri;
+h.11 diplomi equivalenti rilasciati da una scuola media superiore straniera se corrispondono ad una maturità federale e se le condizioni di cui nell’articolo 2
 sono adempiute.
 Art. 2
 
@@ -91,13 +95,13 @@ nei Paesi membri dell’UE e dell’AELS
 
 Fatto salvo l’articolo 16 capoverso 3, i certificati di maturità rilasciati nei Paesi
 membri dell’Unione europea (UE) e dell’Associazione europea di libero scambio
-(AELS) danno diritto all’ammissione senza esame, se:11
+(AELS) danno diritto all’ammissione senza esame, se:12
 
-7
 8
 9
 10
 11
+12
 
 2
 
@@ -134,7 +138,7 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 
 Ammissione al PFL
 
-Art. 312
+Art. 313
 
 414.110.422.3
 
@@ -143,7 +147,7 @@ Diplomi universitari
 I titolari di un diploma di bachelor, di un diploma di master o di un altro diploma
 rilasciato da una scuola universitaria svizzera o estera paragonabile al PFL sono
 ammessi senza esame al primo semestre della formazione che porta al bachelor.
-Art. 413
+Art. 414
 
 Validità dell’esame di ammissione del PFZ
 
@@ -157,27 +161,29 @@ Certificati di maturità o di studio
 
 Sono ammessi al primo semestre in tutte le sezioni del PFL dopo aver superato un
 esame di ammissione ridotto coloro che:
-a.14 sono titolari di un certificato di maturità rilasciato da un Cantone o dal Liechtenstein o di un diploma di insegnante non corrispondenti a quelli di cui
+a.15 sono titolari di un certificato di maturità rilasciato da un Cantone o dal Liechtenstein o di un diploma di insegnante non corrispondenti a quelli di cui
 all’articolo 1;
-b.15 sono titolari di un diploma di cultura generale;
-c.16 sono titolari di un certificato di maturità straniero che non permette l’ammissione senza esame in virtù dell’articolo 1, ma che permette di accedere in
+b.16 sono titolari di un diploma di cultura generale;
+c.17 sono titolari di un certificato di maturità straniero che non permette l’ammissione senza esame in virtù dell’articolo 1, ma che permette di accedere in
 maniera generale agli studi universitari del Paese che l’ha rilasciato. Può
 essere richiesta l’esibizione di un attestato ufficiale.
 Art. 6
 
 Discipline dell’esame di ammissione ridotto
 
-1 Il decano delle risorse accademiche determina le discipline dell’esame di ammis-
+1 Il delegato alla formazione18 determina le discipline dell’esame di ammissione
 
-sione ridotto secondo i casi. Tiene conto della formazione acquisita, delle conoscenze linguistiche dei candidati e dei requisiti specifici per gli studi che si vogliono
-intraprendere. L’esame d’ammissione ridotto si svolge in francese.17
+ridotto secondo i casi. Tiene conto della formazione acquisita, delle conoscenze
+linguistiche dei candidati e dei requisiti specifici per gli studi che si vogliono intraprendere. L’esame d’ammissione ridotto si svolge in francese.19
 
-12
 13
 14
 15
 16
 17
+18
+
+19
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
@@ -188,6 +194,9 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 Introdotta dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
+Nuova epsr. giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal
+23 ott. 2006 (RU 2006 5335). Di detta modifica é stato tenuto conto in tutto il presente
+testo.
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 
@@ -199,11 +208,11 @@ Scuola universitaria
 
 2 Per i candidati titolari di uno dei certificati o diplomi menzionati nell’articolo 5
 lettere a–c sono prese in considerazione le discipline matematiche o di scienze
-naturali secondo l’articolo 8 capoverso 1.18
+naturali secondo l’articolo 8 capoverso 1.20
 3 L’articolo 8 capoverso 3 si applica per analogia.
 
 Sezione 3: Ammissione dopo esame completo
-Art. 719
+Art. 721
 
 Principio
 
@@ -216,7 +225,7 @@ Discipline e materie d’esame, valutazione dei voti
 1 L’esame di ammissione completo verte sulle undici discipline seguenti:
 coefficienti
 
-a.20 Gruppo 1:
+a.22 Gruppo 1:
 1. matematica (scritto)
 2. matematica (orale)
 3. opzione tecnica
@@ -247,13 +256,13 @@ spagnolo (scritto e orale)
 
 2 Nel caso in cui un candidato può provare di avere conoscenze che corrispondono al
 
-livello di una maturità federale in alcune delle discipline di cui sopra, il decano delle
-risorse accademiche può dispensarlo dagli esami corrispondenti.21
+livello di una maturità federale in alcune delle discipline di cui sopra, il delegato alla
+formazione può dispensarlo dagli esami corrispondenti.23
 
-18
-19
 20
 21
+22
+23
 
 4
 
@@ -273,22 +282,22 @@ Ammissione al PFL
 3 La
 
 materia degli esami deve soddisfare gli scopi menzionati nell’appendice
-all’ordinanza sugli esami federali di maturità del 17 dicembre 197322.
+all’ordinanza sugli esami federali di maturità del 17 dicembre 197324.
 
 4 L’opzione tecnica deve essere scelta in base al programma dei corsi emanato ogni
 
-anno dal PFL.23
+anno dal PFL.25
 
 Sezione 4:
 Ammissione a un semestre superiore della formazione che porta al
-bachelor o della formazione che porta al master24
+bachelor o della formazione che porta al master26
 Art. 9
 
 Passaggio di sezione o di PF
 
 1 Il passaggio da una sezione del PFL a un semestre superiore di un’altra sezione è
 
-permesso solo all’inizio del semestre. Spetta al vicepresidente per gli affari accademici25 prendere una decisione in merito dopo aver consultato i due direttori interessati.26
+permesso solo all’inizio del semestre. Spetta al vicepresidente per gli affari accademici27 prendere una decisione in merito dopo aver consultato i due direttori interessati.28
 2 Coloro che soddisfano le condizioni per il passaggio ad un semestre superiore al
 
 PFZ possono passare al semestre superiore corrispondente al PFL.
@@ -296,13 +305,13 @@ PFZ possono passare al semestre superiore corrispondente al PFL.
 
 principio esclusi dai PF. L’autorizzazione a passare a un’altra sezione può essere
 concessa in via eccezionale dal vicepresidente per gli affari accademici se la maggior parte delle discipline d’esame della sezione frequentata fino a quel momento è
-diversa dalle discipline della nuova sezione.27
+diversa dalle discipline della nuova sezione.29
 4 È possibile passare una sola volta ad un’altra sezione dopo un abbandono o dopo
 
 un primo tentativo non riuscito di superare gli esami. Il vicepresidente per gli affari
 accademici decide, dopo aver consultato i direttori delle due sezioni interessate, in
-quale semestre lo studente è autorizzato a riprendere la sua formazione.28
-Art. 1029
+quale semestre lo studente è autorizzato a riprendere la sua formazione.30
+Art. 1031
 
 Ammissione di studenti provenienti da altre scuole universitarie
 
@@ -310,17 +319,18 @@ Ammissione di studenti provenienti da altre scuole universitarie
 
 PFL devono fornire la prova:
 
-22
-23
 24
 25
-
 26
 27
+
 28
 29
+30
+31
 
-RS 413.12
+[RU 1974 196 1018, 1982 2274, 1986 949, 1990 691. RU 1999 1414 art. 30]. Vedi ora l'O
+del 7 dic. 1998 sull’esame svizzero di maturità (RS 413.12).
 Introdotto dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
@@ -359,7 +369,7 @@ che sono autorizzati a proseguire i loro studi nella scuola da cui provengono.
 
 della sezione, esigere da questi studenti che sostengano un esame di equivalenza o
 che acquisiscano crediti supplementari entro il termine stabilito.
-Art. 1130
+Art. 1132
 
 Ammissione alla formazione che porta al master
 
@@ -383,63 +393,63 @@ tardi alla fine del primo anno della formazione che porta al master.
 5 L’ammissione dei titolari di un diploma di bachelor rilasciato da una scuola univer-
 
 sitaria con cui il PFL ha stipulato un accordo è disciplinata in tale accordo.
-Art. 1231
+Art. 1233
 
 Sezione 5:
 Ammissione d’uditori, ammissione alla formazione continua, alla
-formazione approfondita e al dottorato32
+formazione approfondita e al dottorato34
 Art. 13
 
 Ammissione d’uditori
 
-1 Il decano delle risorse accademiche può ammettere quali uditori persone che desi-
+1 Il delegato alla formazione può ammettere quali uditori persone che desiderano
 
-derano seguire alcuni insegnamenti senza voler ottenere un titolo accademico.33
-30
-31
+seguire alcuni insegnamenti senza voler ottenere un titolo accademico.35
 32
+33
+34
 
 6
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003, in vigore dal
 1° lug. 2004 (RU 2003 3233).
 Abrogato dal n. I dell’O della Direzione del PFL del 23 giu. 2003 (RU 2003 3233).
-Nuovo testo giusta l'art. 19 n. 3 dell'O della direzione del PFL del 27 giu. 2005 sulla
+Nuovo testo giusta l’art. 19 n. 3 dell’O della direzione del PFL del 27 giu. 2005 sulla
 formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
 
 Ammissione al PFL
 
 414.110.422.3
 
-2 Il decano delle risorse accademiche può escludere gli uditori da alcuni insegna-
+2 Il delegato alla formazione può escludere gli uditori da alcuni insegnamenti o
 
-menti o ammetterveli solo se provano di possedere conoscenze sufficienti o se i
-locali e le attrezzature a disposizione e le condizioni d’inquadramento lo consentono.
-Deve indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.34
+ammetterveli solo se provano di possedere conoscenze sufficienti o se i locali e le
+attrezzature a disposizione e le condizioni d’inquadramento lo consentono. Deve
+indicare le restrizioni per l’ammissione nelle pubblicazioni ufficiali.36
 3 Se non sono stati posti limiti all’ammissione, gli uditori sono considerati come
 ammessi dopo aver pagato le tasse d’uditore.
 
-Art. 1435
-L’ordinanza sulla formazione continua al PFL del 27 giugno 200536 e l’ordinanza
-del 26 gennaio 199837 sul dottorato conferito dal Politecnico federale di Losanna
+Art. 1437
+L’ordinanza sulla formazione continua al PFL del 27 giugno 200538 e l’ordinanza
+del 26 gennaio 199839 sul dottorato conferito dal Politecnico federale di Losanna
 fissano le condizioni di ammissione alla formazione continua, alla formazione
 approfondita e al dottorato.
 
 Capitolo secondo: Procedura di ammissione e competenze
 Sezione 1: Disposizioni generali
-Art. 1538
+Art. 1540
 
 Periodo di ammissione
 
 Gli studi che si concludono con il diploma di bachelor o il diploma di master possono essere cominciati solo all’inizio di un semestre. L’ammissione al primo semestre
 è possibile solo in autunno.
-Art. 1639
+Art. 1641
 
 Decisioni relative all’ammissione
 
-1 Il decano delle risorse accademiche prende le decisioni nel quadro degli articoli 1–
+1 Il delegato alla formazione prende le decisioni nel quadro degli articoli 1–13 in
 
-13 in base ai documenti presentati, in particolare per quanto riguarda:
+base ai documenti presentati, in particolare per quanto riguarda:
 a.
 
 l’ammissione dei candidati quali studenti al primo semestre, ivi compreso
@@ -453,13 +463,13 @@ l’ammissione di uditori a insegnamenti per i quali non vige il libero accesso.
 
 articoli 1–13 in base ai documenti presentati, in particolare per quanto riguarda:
 a.
-33
-34
 35
 36
 37
 38
 39
+40
+41
 
 l’ammissione di studenti a semestri superiori, ivi compreso l’obbligo di
 sostenere esami d’ammissione e la scelta delle discipline d’esame;
@@ -467,7 +477,7 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
-Nuovo testo giusta l'art. 19 n.3 dell'O della direzione del PFL del 27 giu. 2005 sulla
+Nuovo testo giusta l’art. 19 n.3 dell’O della direzione del PFL del 27 giu. 2005 sulla
 formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
 RS 414.134.2
 RS 414.133.2
@@ -488,18 +498,19 @@ degli esami anteriori.
 
 3 Per quanto riguarda l’ammissione dei candidati stranieri non residenti, titolari di un
 
-certificato di maturità straniero, il decano delle risorse accademiche decide inoltre in
-funzione della capacità d’accoglienza determinata in particolare dal personale insegnante e dai posti di studio a disposizione.
+certificato di maturità straniero, il delegato alla formazione decide inoltre in funzione della capacità d’accoglienza determinata in particolare dal personale insegnante e
+dai posti di studio a disposizione.
 
 Sezione 2: Disposizioni relative agli esami d’ammissione
 Art. 17
 
 Momento di sostenere l’esame d’ammissione ridotto
 
-1 Il decano delle risorse accademiche può esigere che il candidato passi l’esame
+1 Il
 
+delegato alla formazione può esigere che il candidato passi l’esame
 d’ammissione ridotto prima dell’inizio degli studi, dopo aver seguito un corso di
-preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.40
+preparazione organizzato dal PFL o al più tardi alla fine del primo anno di studi.42
 2 I candidati che devono passare l’esame nel corso del primo anno di studi, prima di
 
 tale esame hanno gli stessi diritti ed obblighi degli studenti.
@@ -507,39 +518,41 @@ Art. 18
 
 Iscrizione e ritiro dell’iscrizione
 
-1 Il decano delle risorse accademiche fissa le date e i termini d’iscrizione. Organizza
+1 Il delegato alla formazione fissa le date e i termini d’iscrizione. Organizza gli
 
-gli esami d’ammissione in collaborazione con il direttore del corso di matematica
+esami d’ammissione in collaborazione con il direttore del corso di matematica
 speciale e la Commissione d’ammissione. Gli esami d’ammissione che vertono sulle
-discipline del gruppo 1 si svolgono in estate o in autunno; gli esami d’ammissione
-completi e quelli che vertono sulle discipline del gruppo 2 si svolgono in autunno.41
-2 L’iscrizione può essere ritirata entro i termini fissati dal decano delle risorse acca-
+discipline del gruppo 1 si svolgono dopo la fine dei semestri; gli esami
+d’ammissione che vertono sulle discipline del gruppo 2 si svolgono una volta
+all’anno.43 44
+2 L’iscrizione può essere ritirata entro i termini fissati dal delegato alla formazione.
 
-demiche. In tal caso le tasse d’esame versate sono rimborsate.42
+In tal caso le tasse d’esame versate sono rimborsate.45
 3 Un ritiro tardivo dell’iscrizione non dà diritto al rimborso delle tasse d’esame ed
 
 equivale a un insuccesso quando il candidato non può provare che non ha potuto
 rispettare il termine a causa di una malattia confermata da un certificato medico o di
 motivi impellenti.
-Art. 1943
+Art. 1946
 
 Svolgimento degli esami
 
-1 I candidati sono giudicati da esaminatori designati dal decano delle risorse acca-
+1 I candidati sono giudicati da esaminatori designati dal delegato alla formazione.
 
-demiche.
-2 Ad ogni prova orale, l’esaminatore è assistito da un esperto che deve valutare
-
-anche i lavori scritti. L’esperto è designato dal decano delle risorse accademiche.
-40
-41
 42
 43
+
+44
+45
+46
 
 8
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
+Nuovo testo de per. giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006,
+in vigore dal 23 ott. 2006 (RU 2006 5335). Vedi anche la disp. fin. della modifica del 22
+mag. 2006 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
@@ -549,20 +562,21 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 
 Ammissione al PFL
 
-Art. 20
-
 414.110.422.3
+
+2 Ad ogni prova orale, l’esaminatore è assistito da un esperto che deve valutare
+
+anche i lavori scritti. L’esperto è designato dal delegato alla formazione.
+Art. 20
 
 Strumenti di lavoro
 
 1 Gli strumenti di lavoro autorizzati per le diverse materie d’esame quali testi, tabel-
 
 le, calcolatrici, ecc. sono indicati per iscritto ai candidati.
-2 Il
+2 Il delegato alla formazione può escludere dall’esame i candidati che utilizzano
 
-decano delle risorse accademiche può escludere dall’esame i candidati che
-utilizzano strumenti di lavoro non autorizzati; in questo caso l’esame risulta non
-superato.44
+strumenti di lavoro non autorizzati; in questo caso l’esame risulta non superato.47
 Art. 21
 
 Assenza, abbandono e interruzione dell’esame
@@ -577,8 +591,12 @@ di ripetizione
 
 1 I lavori sono valutati con voti da 1 a 6; la media richiesta è 4. I voti possono essere
 
-espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.45
-2 ...46
+espressi solo in punti interi o mezzi punti. Lo zero è riservato al caso in cui lo studente non si presenta senza un motivo valido alla prova a cui si è iscritto o si presenta alla prova, ma consegna un foglio bianco.48
+2 L’esame d’ammissione è superato se la media ponderata sia dei voti ottenuti in
+
+tutte le discipline di cui all’articolo 8 capoverso 1 lettere a e b, sia dei voti ottenuti
+nelle discipline del gruppo 1 di cui all’articolo 8 capoverso 1 lettera a non è inferiore
+a 4,0.49
 3 Se in caso di insuccesso al primo tentativo, la media di tutti i voti ottenuti in uno
 
 dei gruppi di materie di cui all’articolo 8 capoverso 1 raggiunge la media richiesta,
@@ -594,51 +612,52 @@ ha più la possibilità di ripeterlo.
 
 anno di studi sono ammessi al secondo anno di studi solo se superano l’esame di
 ammissione.
-Art. 24
 
-Decisione relativa al risultato dell’esame, notifica
-
-1 Il risultato dell’esame d’ammissione di ogni candidato è determinato dalla com-
-
-missione d’ammissione di comune accordo con gli esperti.
-2 In base al rapporto della Commissione d’ammissione, il decano delle risorse acca-
-
-demiche comunica ai candidati mediante decisione se hanno superato l’esame o
-no.47
-44
-45
-46
+47
+48
+49
 
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 Abrogato dal n. I dell’O della Direzione del PFL del 1° mar. 2002 (RU 2002 1763).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 22 mag. 2006, in vigore dal
+23 ott. 2006 (RU 2006 5335).
 
 9
 
 414.110.422.3
-Art. 25
+Art. 24
 
 Scuola universitaria
+
+Decisione relativa al risultato dell’esame, notifica
+
+1 Il risultato dell’esame d’ammissione di ogni candidato è determinato dalla com-
+
+missione d’ammissione di comune accordo con gli esperti.
+2 In base al rapporto della Commissione d’ammissione, il delegato alla formazione
+
+comunica ai candidati mediante decisione se hanno superato l’esame o no.50
+Art. 25
 
 Relazione tra il corso di matematica speciale (CMS) e gli esami
 di ammissione
 
 1 I candidati che devono presentarsi a un esame d’ammissione per poter accedere al
 primo semestre della formazione che porta al bachelor possono essere ammessi al
-CMS.48 Il decano delle risorse accademiche si riserva il diritto di fare una selezione
-in funzione del numero di posti disponibili, in base ai certificati presentati o alle
-prove precedenti l’entrata al CMS.49
+CMS.51 Il delegato alla formazione si riserva il diritto di fare una selezione in funzione del numero di posti disponibili, in base ai certificati presentati o alle prove
+precedenti l’entrata al CMS.52
 2 I titolari di certificati di maturità stranieri ai sensi dell’articolo 5 lettera c che hanno
 
 superato l’esame annuale di CMS sono dispensati dagli esami di ammissione nelle
-materie matematiche e di scienze naturali.50
+materie matematiche e di scienze naturali.53
 3 I titolari di altri certificati di maturità e i candidati che non posseggono un diploma
 
 di scuola media devono passare un esame d’ammissione nelle materie matematiche e
 di scienze naturali richieste, anche se hanno superato l’esame finale del CMS.
-Art. 2651
+Art. 2654
 
 Commissione d’ammissione
 
@@ -656,19 +675,13 @@ Tasse d’esame
 1 Coloro
 
 che si iscrivono a un esame di ammissione devono pagare una tassa
-d’esame menzionata nell’ordinanza del 31 maggio 199552 sulle tasse riscosse nel
+d’esame menzionata nell’ordinanza del 31 maggio 199555 sulle tasse riscosse nel
 settore dei PF.
-2 Le tasse per gli esami di ammissione a un semestre superiore sono fissate in appli-
-
-cazione del capoverso 1 lettere b e c di detta ordinanza.
-3 Il candidato che si ripresenta a un esame paga di nuovo la tassa corrispondente.
-
-47
-48
-49
 50
 51
 52
+53
+54
 
 10
 
@@ -682,28 +695,30 @@ Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
-RS 414.131.7
 
 Ammissione al PFL
 
 414.110.422.3
 
-4 Il decano delle risorse accademiche può, dietro domanda motivata, esentare dal
+2 Le tasse per gli esami di ammissione a un semestre superiore sono fissate in appli-
 
-pagamento di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa
-di studio.53
+cazione del capoverso 1 lettere b e c di detta ordinanza.
+3 Il candidato che si ripresenta a un esame paga di nuovo la tassa corrispondente.
+4 Il delegato alla formazione può, dietro domanda motivata, esentare dal pagamento
+
+di tale tassa i candidati bisognosi e quelli che studiano grazie a una borsa di studio.56
 Art. 28
 
 Emolumento d’ammissione
 
 1 Coloro che sono ammessi come studenti al PFL sono tenuti a pagare un emolu-
 
-mento d’ammissione conformemente all’ordinanza del 31 maggio 199554 sulle tasse
+mento d’ammissione conformemente all’ordinanza del 31 maggio 199557 sulle tasse
 riscosse nel settore dei PF. L’emolumento non è versato in caso di passaggio da un
 PF all’altro.
 2 Non si accordano esenzioni dal pagamento dell’emolumento.
 
-Art. 28a55
+Art. 28a58
 
 Disposizioni transitorie
 
@@ -723,15 +738,22 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-53
-54
-55
+Disposizione transitoria della modifica del 22 maggio 200659
+Nell’inverno 2007 non si tengono esami d’ammissione.
 
+55
+56
+57
+58
+59
+
+RS 414.131.7
 Nuovo testo giusta il n. I dell’O della Direzione del PFL del 1° mar. 2002
 (RU 2002 1763).
 RS 414.131.7
 Introdotto dal n. I dell’O della Direzione del PFL del 23 giu. 2003
 (RU 2003 3233).
+RU 2006 5335
 
 11
 
