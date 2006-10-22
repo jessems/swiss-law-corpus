@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordinanza del Consiglio dei PF del 31 maggio 1995 sulle tasse riscosse nel settore dei Politecnici federali (Ordinanza sulle tasse nel settore dei PF)"
 lang: "it"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20040901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20040901-it-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20061023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nel settore dei Politecnici federali
 414.131.7
 
 (Ordinanza sulle tasse nel settore dei PF)
-del 31 maggio 1995 (Stato 3 agosto 2004)
+del 31 maggio 1995 (Stato 25 luglio 2006)
 
 Il Consiglio dei Politecnici federali,
 visto l’articolo 36 della legge federale del 4 ottobre 19911 sui PF;
@@ -432,7 +432,8 @@ Art. 21
 
 Competenza
 
-Il Consiglio dei PF decide, su proposta delle direzioni degli istituti, sul genere e sull’ammontare dei contributi.
+Il Consiglio dei PF decide, su proposta delle direzioni degli istituti, sul genere e
+sull’ammontare dei contributi.
 Art. 22
 
 Ammontare dei contributi
@@ -455,12 +456,13 @@ Competenza e disposizioni applicabili
 loro settore.
 2 Salvo che le disposizioni della presente sezione dispongano altrimenti, è applica-
 
-bile l’ordinanza del 20 maggio 19923 concernente l’assegnazione di posteggi nell’amministrazione federale (detta qui di seguito: ordinanza).
+bile l’ordinanza del 20 maggio 19923 concernente l’assegnazione di posteggi
+nell’amministrazione federale (detta qui di seguito: ordinanza).
 Art. 24
 
 Criteri di assegnazione
 
-1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza si applicano per
+1 I criteri di assegnazione previsti dall’articolo 3 dell’ordinanza4 si applicano per
 
 analogia. L’articolo 3 capoverso 3 lettera a è applicabile anche alle persone menomate fisicamente appartenenti agli istituti ma ad essi non vincolate da un rapporto di
 servizio, in particolare agli studenti.
@@ -478,7 +480,7 @@ Deroghe alla tariffa delle tasse
 1 Gli istituti possono, in casi debitamente giustificati e tenendo in particolare conto
 
 delle condizioni locali e d’esercizio e della configurazione degli edifici, derogare
-alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza.
+alle tariffe delle tasse menzionate nell’articolo 5 capoverso 2 dell’ordinanza5.
 2 I criteri determinanti per tali deroghe sono, in particolare:
 
 a.
@@ -493,7 +495,11 @@ gli studi siano ripartiti in due o più luoghi.
 3 In occasione di manifestazioni, le aree di posteggio possono essere date in locazione contro pagamento di una tassa.
 
 3
+4
+5
 
+RS 172.058.41
+RS 172.058.41
 RS 172.058.41
 
 7
@@ -515,12 +521,12 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 12 settembre 19844 sulle tasse d’iscrizione degli uditori e
+l’ordinanza del 12 settembre 19846 sulle tasse d’iscrizione degli uditori e
 degli altri utenti dei Politecnici federali;
 
 b.
 
-l’ordinanza transitoria del 31 marzo 19935 sulla tassa d’iscrizione ai Politecnici federali.
+l’ordinanza transitoria del 31 marzo 19937 sulla tassa d’iscrizione ai Politecnici federali.
 
 Art. 28
 
@@ -535,8 +541,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-4
-5
+6
+7
 
 8
 
@@ -547,7 +553,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 
 Tasse riscosse nel settore dei Politecnici federali
 
-Allegato 16
+Allegato 18
 (art. 2 cpv. 1 e 3; art. 10 cpv. 1)
 
 Tasse di utilizzazione e d’amministrazione
@@ -628,7 +634,7 @@ Corso di postformazione
 – tassa d’iscrizione
 – contributo alle spese
 
-6
+8
 
 1160
 1160
@@ -754,18 +760,18 @@ postformazione
 
 Tasse riscosse nel settore dei Politecnici federali
 
-Allegato 27
+Allegato 29
 (art. 22)
 
-Contributi per prestazioni di servizi di organizzazioni che
-raggruppano persone appartenenti al PF di Zurigo
+Contributi per prestazioni di servizi di organizzazioni
+che raggruppano persone appartenenti al PF di Zurigo
 1. Contributi obbligatori per semestre (franchi)
 Akademischer Sportverband Zürich (ASVZ)
 – Studenti e studenti in congedo
 – Dottorandi e studenti della postformazione
 
-18
-18
+25
+25
 
 Verband der Studierenden an der ETH (VSETH)
 (prestazioni generali)
@@ -789,10 +795,11 @@ Fondo di solidarietà con gli studenti stranieri
 
 5
 
-7
+9
 
 Nuovo testo giusta n. I dell’O del Consiglio dei PF del 1° lug. 2004, in vigore dal
-1° set. 2004 (RU 2004 3557).
+1° set. 2004 (RU 2004 3557). Aggiornato dal n. I dell’O del Consiglio dei PF del
+23 mag. 2006, in vigore dal 23 ott. 2006 (RU 2006 2939).
 
 11
 
