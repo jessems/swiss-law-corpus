@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Verordnung des ETH-Rates vom 31. Mai 1995 über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich)"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20040901-de-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20061023/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20061023-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Eidgenössischen Technischen Hochschulen
 414.131.7
 
 (Gebührenverordnung ETH-Bereich)
-vom 31. Mai 1995 (Stand am 3. August 2004)
+vom 31. Mai 1995 (Stand am 25. Juli 2006)
 
 Der Rat der Eidgenössischen Technischen Hochschulen,
 gestützt auf Artikel 36 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -463,12 +463,10 @@ Art. 24
 
 Zuteilungskriterien
 
-1 Die
+1 Die Zuteilungskriterien nach Artikel 3 der Parkverordnung4 gelten sinngemäss.
 
-Zuteilungskriterien nach Artikel 3 der Parkverordnung gelten sinngemäss.
 Artikel 3 Absatz 3 Buchstabe a gilt auch für körperbehinderte Anstaltsangehörige
 ohne Dienstverhältnis, namentlich Studierende.
-
 2 Bei der Zuteilung an übrige Bedienstete nach Artikel 3 Absatz 3 Buchstabe d der
 
 Parkverordnung kann entsprechend den örtlichen und betrieblichen Gegebenheiten
@@ -483,7 +481,7 @@ Abweichungen bei den Gebührenansätzen
 1 Die Anstalten können in begründeten Fällen, namentlich mit Rücksicht auf ört-
 
 liche, betriebliche und bauliche Gegebenheiten, von den in Artikel 5 Absatz 2 der
-Parkverordnung genannten Ansätzen abweichen.
+Parkverordnung5 genannten Ansätzen abweichen.
 2 Massgebende Kriterien für solche Abweichungen sind insbesondere:
 
 a.
@@ -502,7 +500,11 @@ besonderen Veranstaltungen können Parkflächen gegen Gebühr vermietet
 werden.
 
 3
+4
+5
 
+SR 172.058.41
+SR 172.058.41
 SR 172.058.41
 
 7
@@ -524,12 +526,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 12. September 19844 über die Schulgelder der Hörer
+die Verordnung vom 12. September 19846 über die Schulgelder der Hörer
 und übrigen Benützer der Eidgenössischen Technischen Hochschulen;
 
 b.
 
-die Übergangsverordnung vom 31. März 19935 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
+die Übergangsverordnung vom 31. März 19937 über das Schulgeld der Eidgenössischen Technischen Hochschulen.
 
 Art. 28
 
@@ -543,8 +545,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-4
-5
+6
+7
 
 8
 
@@ -555,7 +557,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
 Gebührenverordnung ETH-Bereich
 
-Anhang 16
+Anhang 18
 (Art. 2 Abs. 1 und 3, Art. 10 Abs. 1)
 
 Benutzungs- und Verwaltungsgebühren
@@ -631,7 +633,7 @@ Nachdiplomkurs
 – Schulgeld
 – Kostenbeitrag
 
-6
+8
 
 1160
 1160
@@ -744,8 +746,8 @@ Weitere Gebühren
 (exkl. Wechsel in die Abt. für Betriebsund Produktionswissenschaften der ETHZ)
 – Nichtbeachten einer vorgeschriebenen Frist
 – Ersatz der Legitimationskarte
-– Ersatz des Studienbeleges, des Einschreibebogens, des
-Personalien-Datenblattes
+– Ersatz des Studienbeleges, des Einschreibebogens,
+des Personalien-Datenblattes
 
 10
 
@@ -775,7 +777,7 @@ Zulassung zum Nachdiplomstudium
 
 Hochschule
 
-Anhang 27
+Anhang 29
 (Art. 22)
 
 Beiträge für Dienstleistungen von Organisationen
@@ -785,8 +787,8 @@ Akademischer Sportverband Zürich (ASVZ)
 – Studierende und beurlaubte Studierende
 – Doktorierende und Nachdiplomstudierende
 
-18
-18
+25
+25
 
 Verband der Studierenden an der ETH (VSETH)
 (für allgemeine Dienstleistungen)
@@ -810,9 +812,10 @@ Solidaritätsfonds für ausländische Studierende
 
 5
 
-7
+9
 
 12
 
-Fassung gemäss Ziff. I der V des ETH-Rates vom 1. Juli 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 3557).
+Fassung gemäss Ziff. I der V des ETH-Rates vom 1. Juli 2004 (AS 2004 3557).
+Bereinigt gemäss Ziff. I der V des ETH-Rates vom 23. Mai 2006, in Kraft seit
+23. Okt. 2006 (AS 2006 2939)

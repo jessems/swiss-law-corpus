@@ -4,8 +4,8 @@ sr: "414.131.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853"
 title: "Ordonnance du Conseil des EPF du 31 mai 1995 sur les taxes perçues dans le domaine des Écoles polytechniques fédérales (Ordonnance sur les taxes du domaine des EPF)"
 lang: "fr"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20040901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20040901-fr-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3853_3853_3853/20061023/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3853_3853_3853-20061023-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Ecoles polytechniques fédérales
 414.131.7
 
 (Ordonnance sur les taxes du domaine des EPF)
-du 31 mai 1995 (Etat le 3 août 2004)
+du 31 mai 1995 (Etat le 25 juillet 2006)
 
 Le Conseil des Ecoles polytechniques fédérales,
 vu l’art. 36 de la loi du 4 octobre 1991 sur les EPF1;
@@ -130,7 +130,8 @@ finance de cours correspondant au double de la finance de cours semestrielle pou
 les études de diplôme.
 2 Les personnes participant à des cours postgrades versent pour l’ensemble du cours
 
-une finance de cours égale à la finance de cours semestrielle pour les études de diplôme.
+une finance de cours égale à la finance de cours semestrielle pour les études de
+diplôme.
 3 Pour les personnes ne suivant qu’une partie d’un cycle postgrade ou d’un cours
 
 postgrade, une taxe d’auditeur est perçue.
@@ -479,7 +480,7 @@ Art. 24
 
 Critères d’attribution
 
-1 Les critères d’attribution prévus à l’art. 3 de l’ordonnance s’appliquent par analo-
+1 Les critères d’attribution prévus à l’art. 3 de l’ordonnance4 s’appliquent par analo-
 
 gie. L’art. 3, al. 3, let. a, s’applique aussi aux personnes handicapées relevant des
 établissements qui n’y sont pas liées par des rapports de service, notamment aux
@@ -497,7 +498,7 @@ Dérogations au barème des taxes
 1 Les établissements peuvent, dans des cas dûment justifiés, et compte tenu notam-
 
 ment des conditions locales, des circonstances particulières et de la configuration des
-bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance.
+bâtiments, déroger au barème mentionné à l’art. 5, al. 2, de l’ordonnance5.
 2 Les critères déterminants à cet égard sont notamment les suivants:
 
 a.
@@ -515,7 +516,11 @@ lieu de travail ou d’études à un autre.
 en location contre paiement des taxes.
 
 3
+4
+5
 
+RS 172.058.41
+RS 172.058.41
 RS 172.058.41
 
 7
@@ -541,12 +546,12 @@ Sont abrogées:
 a.
 
 l’ordonnance du 12 septembre 1984 sur les taxes d’inscription des auditeurs
-et des autres utilisateurs des Ecoles polytechniques fédérales4;
+et des autres utilisateurs des Ecoles polytechniques fédérales6;
 
 b.
 
 l’ordonnance transitoire du 31 mars 1993 sur la taxe d’inscription aux Ecoles
-polytechniques fédérales5.
+polytechniques fédérales7.
 
 Art. 28
 
@@ -560,8 +565,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-4
-5
+6
+7
 
 8
 
@@ -572,7 +577,7 @@ La présente ordonnance entre en vigueur le 1er octobre 1995.
 
 Taxes du domaine des EPF
 
-Annexe 16
+Annexe 18
 (art. 2, al. 1 et 3, 10, al. 1)
 
 Taxes d’utilisation et d’administration
@@ -660,7 +665,7 @@ Cours postgrade
 580
 variable selon le cours
 
-6
+8
 
 Mise à jour selon le ch. I de l’O du Conseil des EPF du 12 mai 2004, en vigueur depuis le
 1er sept. 2004 (RO 2004 3423).
@@ -785,18 +790,19 @@ admission à un cycle postgrade
 
 Taxes du domaine des EPF
 
-Annexe 27
+Annexe 29
 (art. 22)
 
-Cotisations pour prestations de service fournies par des
-organisations regroupant des personnes relevant de l’EPF Zurich
+Cotisations pour prestations de service fournies
+par des organisations regroupant des personnes
+relevant de l’EPF Zurich
 1. Cotisations obligatoires par semestre (en francs)
 Akademischer Sportverband Zürich (ASVZ)
 – étudiants et étudiants en congé
 – candidats au doctorat et étudiants postgrades
 
-18
-18
+25
+25
 
 Verband der Studierenden an der ETH (VSETH)
 (prestations générales)
@@ -820,10 +826,11 @@ Fonds de solidarité avec les étudiants étrangers
 
 5
 
-7
+9
 
-Nouvelle teneur selon le ch. I de l’O du CEPF du 1er juillet 2004, en vigueur depuis le
-1er sept. 2004 (RO 2004 3557).
+Nouvelle teneur selon le ch. I de l’O du CEPF du 1er juillet 2004 (RO 2004 3557).
+Mise à jour selon le ch. I de l’O du CEPF du 23 mai 2006, en vigueur depuis le
+23 oct. 2006 (RO 2006 2939).
 
 11
 
