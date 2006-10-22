@@ -3,24 +3,27 @@ jurisdiction: "AI"
 number: "415.010"
 title: "Sportverordnung"
 lang: "de"
-version: "2000-06-19"
-source: "https://www.lexfind.ch/tolv/187635/de"
+version: "2006-10-23"
+source: "https://www.lexfind.ch/tolv/187634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1398"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 51. Nachtrag – Dezember 2001
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 492
 
 Sportverordnung
 (SportV)
-vom 19. Juni 2000
+vom 19. Juni 20001
+
 Der Grosse Rat des Kantons Appenzell I.Rh.,
-gestützt auf Art. 27 der Kantonsverfassung vom 24. Wintermonat 1872 und in Anwendung von Art. 10 des Sportgesetzes vom 30. April 2000,
+gestützt auf Art. 10 des Sportgesetzes vom 30. April 2000 (SportG),2
 beschliesst:
+
 A. Sportförderung
+
 Art. 1
 Der freiwillige Sportunterricht soll möglichst viele Menschen zu sportlicher Betätigung anregen, Freude am Sporttreiben wecken, in selbstgewählten Sportarten anleiten, ausbilden, erziehen und langfristig motivieren.
 
@@ -35,34 +38,30 @@ ausgeschlossenen Sportarten werden vom Kanton weder gefördert noch unterstützt
 Kantonaler
 Jugendsport
 
-Art. 3
-1
+Art. 33
+Das Erziehungsdepartement (nachfolgend Departement genannt) sorgt für die
+Durchführung von Anlässen und Veranstaltungen im Rahmen von J + S; es organisiert und unterstützt die Aus- und Fortbildung der Leiter* in Zusammenarbeit mit den
+zuständigen Bundesstellen, Verbänden und Vereinen.
 
-Die Bundesinstitution Jugend + Sport (J+S) gestaltet und fördert jugendgerechten
-Sport, ermöglicht Jugendlichen Sport ganzheitlich zu erleben und mitzugestalten. Er
-unterstützt unter pädagogischen, sozialen und gesundheitlichen Gesichtspunkten
-die Entwicklung und Entfaltung junger Menschen.
+Aufgaben des
+Erziehungsdepartements
 
-Jugend + Sport
-
-2
-
-Das Erziehungsdepartement sorgt für die Durchführung von Anlässen und Veranstaltungen im Rahmen von Jugend + Sport, organisiert und unterstützt die Aus- und
-Fortbildung der Leiter* in Zusammenarbeit mit den zuständigen Bundesstellen, Verbänden und Vereinen.
 Art. 4
 1
 
 Der Kanton fördert im Erwachsenen- und Seniorensport vor allem die Aus- und
-Fortbildung der Leiter. Eine Zusammenarbeit mit Verbänden, Vereinen und speziellen
-Organisationen soll angestrebt werden.
+Fortbildung der Leiter. Eine Zusammenarbeit mit Verbänden, Vereinen und speziellen Organisationen soll angestrebt werden.
 
-* Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
+1 Mit Revision vom 23. Oktober 2006.
+2 Ingress abgeändert durch GrRB vom 23. Oktober 2006.
+3 Marginalie abgeändert, bisheriger Abs. 1 und Absatzzahl 2 aufgehoben und bisheriger Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Sport für
 Erwachsene und
 Senioren
 
-Gesetzessammlung Appenzell I. Rh. – 51. Nachtrag – Dezember 2001
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 492
 
@@ -81,16 +80,18 @@ Sporttätigkeiten
 
 Der freiwillige Sportunterricht erfolgt in Form von aufgeteilten Sportkursen, Sportlagern, kantonalen Anlässen sowie Anlässen mit innovativem Charakter zur Einführung und zum Kennenlernen neuer Sportformen und Sportarten.
 B. Anerkennung, Betreuung und Aufsicht
-Art. 6
 
+Art. 6
 Leiteranerkennung
 
-Sporttätigkeit und Sportangebote stehen unter der Leitung von kantonal anerkannten
-Leitern. Die Standeskommission legt die Voraussetzungen für die kantonale Anerkennung fest.
+Sporttätigkeit und Sportangebote stehen unter der Leitung von kantonal anerkannten Leitern. Die Standeskommission legt die Voraussetzungen für die kantonale
+Anerkennung fest.
 Art. 7
 
-Betreuung und
+Betreuung
 Aufsicht
+
+und
 
 1
 
@@ -106,11 +107,11 @@ Das kantonale Sportamt ernennt Betreuer und regelt deren Einsatz.
 4
 
 Die Aufsicht über die Leiter dient:
-
 a) der ordnungsgemässen Vorbereitung und Durchführung der Kurse;
 b) der Beachtung und Einhaltung der Sicherheits- und Fachbestimmungen des
 jeweiligen Sportfaches.
 C. Leistungen des Kantons
+
 Art. 8
 Sportmaterial
 
@@ -126,16 +127,16 @@ Der Kanton stellt dieses Material den genannten Organisationen zur Verfügung.
 Materialbeschaffungen von Verbänden, Vereinen und Organisationen können vom
 Kanton unterstützt werden.
 
-Gesetzessammlung Appenzell I. Rh. – 51. Nachtrag – Dezember 2001
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 492
 
-Art. 9
+Art. 91
 1
 
 An Sportanlagen bzw. Teile von Sportanlagen, die schulischen Zwecken dienen,
-leistet der Kanton Beiträge nach den Bestimmungen des Schulrechts.
+leistet der Kanton Beiträge nach den Bestimmungen der Schulgesetzgebung.
 
 Beiträge an
 Sportanlagen
@@ -143,7 +144,8 @@ Sportanlagen
 2
 
 An Sportanlagen bzw. Teile von Sportanlagen, die nicht schulischen Zwecken dienen, kann der Kanton Beiträge leisten, wenn diese Anlagen oder Anlagenteile ein
-wesentliches öffentliches Bedürfnis abdecken und der Öffentlichkeit zugänglich sind.
+wesentliches öffentliches Bedürfnis abdecken und der Öffentlichkeit zugänglich
+sind.
 Art. 10
 Der Kanton unterstützt in Zusammenarbeit mit den zuständigen Bundesstellen die
 Aus- und Fortbildung der Leiter.
@@ -171,20 +173,22 @@ sind.
 4
 
 Die Entschädigungsansätze legt die Standeskommission fest.
-Art. 12
+Art. 122
 
 1
 
 Die Entschädigung an Betreuer sowie Leiter richtet sich
-a) für Jugend + Sport nach den von den zuständigen Bundesinstitutionen festgelegten Entschädigungsansätzen;
+a) für J + S nach den von den zuständigen Bundesinstitutionen festgelegten Entschädigungsansätzen;
 b) für den kantonalen Jugendsport nach den von der Standeskommission festgesetzten Entschädigungsansätzen.
 
 Entschädigungen
 
 2
 
-An Leiter im Erwachsenen- und Seniorensport werden keine Entschädigungen ausgerichtet.
+An Leiter im Erwachsenen- und Seniorensport werden keine Entschädigungen
+ausgerichtet.
 D. Organisation
+
 Art. 13
 1
 
@@ -196,22 +200,24 @@ Sie wählt insbesondere eine das Departement beratende Kommission, in welcher
 namentlich Vertreter der Dachorganisation appenzellischer Sportvereine und des
 Schulsportes vertreten sein sollen.
 
+1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abs. 1 lit. a abgeändert durch GrRB vom 23. Oktober 2006.
+
 Festlegung
 
-Gesetzessammlung Appenzell I. Rh. – 51. Nachtrag – Dezember 2001
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 492
 
 4
 
-E. Schlussbestimmungen
-Art. 14
-Aufhebung
-alten Rechts
+E. Schlussbestimmung1
 
-Mit Inkrafttreten dieser Verordnung wird die Verordnung über den kantonalen Jugendsport vom 19. Oktober 1992 aufgehoben.
+Art. 142
 Art. 15
-
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
+
+1 Titel abgeändert durch GrRB vom 23. Oktober 2006.
+2 Aufgehoben durch GrRB vom 23. Oktober 2006.
