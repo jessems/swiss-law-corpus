@@ -3,22 +3,24 @@ jurisdiction: "AI"
 number: "412.010"
 title: "Gymnasialverordnung"
 lang: "de"
-version: "2004-06-21"
-source: "https://www.lexfind.ch/tolv/187581/de"
+version: "2006-10-23"
+source: "https://www.lexfind.ch/tolv/187580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1071"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 460
 
-Gymnasialverordnung (GymVO)
+Gymnasialverordnung (GymV)
 vom 30. November 19981
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 78 Abs. 1 des Schulgesetzes vom 25. April 2004,2
+gestützt auf Art. 78 Abs. 1 des Schulgesetzes vom 25. April 2004 (SchG),2
 beschliesst:
+
 I. Allgemeine Bestimmungen
 
 Art. 1
@@ -35,11 +37,11 @@ Träger
 
 II. Behörden und ihre Zuständigkeit
 
-Art. 3
-1
-
-Die Standeskommission wählt den Rektor sowie den Prorektor auf eine Dauer von
+Art. 33
+Die Standeskommission wählt den Rektor* sowie den Prorektor auf eine Dauer von
 zwei Jahren.
+
+1
 
 Die Standeskommission
 
@@ -59,22 +61,25 @@ Art. 4
 1
 
 Die Landesschulkommission ist die Aufsichtsbehörde des Gymnasiums in schulischen Belangen.
-2
 
-Sie schlägt der Standeskommission die Wahl des Rektors und des Prorektors vor;
-für den übrigen Lehrkörper ist sie Anstellungsbehörde.
-
-1 Mit Revision vom 21. Juni 2004.
-2 Ingress abgeändert durch GrRB vom 21. Juni 2004.
+1 Mit Revisionen vom 21. Juni 2004 und 23. Oktober 2006.
+2 Ingress abgeändert durch GrRB vom 21. Juni 2004. Titel und Ingress abgeändert durch GrRB vom
+23. Oktober 2006.
+3 Abs. 1 mit Fussnote ergänzt durch GrRB vom 23. Oktober 2006.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Die Landesschulkommission
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 460
 
 2
 
+2
+
+Sie schlägt der Standeskommission die Wahl des Rektors und des Prorektors vor;
+für den übrigen Lehrkörper ist sie Anstellungsbehörde.
 3
 
 Sie erlässt die erforderlichen Reglemente, sofern nicht eine andere Instanz zuständig ist.
@@ -94,7 +99,7 @@ Es stellt das Verwaltungspersonal des Gymnasiums an, soweit es diese Befugnis
 nicht der Schulleitung delegiert hat.
 III. Schulleitung
 
-Art. 6
+Art. 61
 Die Schulleitung
 
 1
@@ -108,14 +113,14 @@ und gegenüber den Behörden; gegenüber der Lehrerschaft vertritt sie den Arbei
 3
 
 Sie hat folgende Befugnisse:
-a. Erstellung des Jahres- und des Semesterprogrammes,
-b. Zuweisung der Stunden an die Lehrer,
-c. Erstellung von Budget und Rechnung zuhanden des Departements,
-d. Zeitlich begrenzte Anstellung von Aushilfslehrpersonal im Rahmen des Stellenplanes,
-e. Anstellung von Verwaltungspersonal gemäss Art. 5 Abs. 2,
-f. Erlass schulinterner Reglemente und
-g. Disziplinarwesen gegenüber Schülern.
-Art. 7
+a) Erstellung des Jahres- und des Semesterprogrammes;
+b) Zuweisung der Stunden an die Lehrer;
+c) Erstellung von Budget und Rechnung zuhanden des Departements;
+d) Zeitlich begrenzte Anstellung von Aushilfslehrpersonal im Rahmen des Stellenplanes;
+e) Anstellung von Verwaltungspersonal gemäss Art. 5 Abs. 2 dieser Verordnung;
+f) Erlass schulinterner Reglemente;
+g) Disziplinarwesen gegenüber Schülern.
+Art. 72
 Der Rektor
 
 1
@@ -123,34 +128,38 @@ Der Rektor
 Dem Rektor obliegt die Leitung der Schule, soweit sie nicht der Schulleitung ausdrücklich übertragen ist.
 2
 
-Der Rektor kann die Ausübung eigener Kompetenzen dem Prorektor oder dem
-Verwalter übertragen.
-Art. 8
-Die Rektoratskommission
+Er kann die Ausübung eigener Kompetenzen dem Prorektor oder dem Verwalter
+übertragen.
 
-1
+1 Abs. 1 lit. e ergänzt und lit. f abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
 
-Die Schulleitung bildet zusammen mit vier weiteren von der Lehrerschaft gewählten
-Lehrern die Rektoratskommission.
-2
-
-Sie berät den Rektor und die Schulleitung in allen Belangen des Gymnasiums.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 460
 
-3
-
-Sie tritt unter dem Vorsitz des Rektors monatlich einmal zusammen, oder wenn ein
-Mitglied der Rektoratskommission dies verlangt.
-IV. Lehrer
-
-Art. 9
+Art. 81
 1
 
-Lehrer in den Fächern: Neue Sprachen, alte Sprachen, Geschichte, Mathematik,
+Die Schulleitung bildet zusammen mit vier weiteren von der Lehrerschaft gewählten
+Lehrern die Rektoratskommission.
+
+Die Rektoratskommission
+
+2
+
+Sie berät den Rektor und die Schulleitung in allen Belangen des Gymnasiums.
+
+3
+
+Sie tritt unter dem Vorsitz des Rektors monatlich sowie auf Verlangen eines Mitglieds der Rektoratskommission zusammen.
+IV. Lehrer
+
+Art. 92
+1
+
+Lehrer in den Fächern: neue Sprachen, alte Sprachen, Geschichte, Mathematik,
 Physik, Chemie, Biologie, Geografie, Wirtschaft, Informatik, Philosophie, Religion,
 können angestellt werden, wenn sie einen akademischen Grad im entsprechenden
 Fachbereich erworben haben.
@@ -163,8 +172,7 @@ Lehrer in musischen oder turnerischen Fächern können angestellt werden, wenn
 sie eine Universitäts- oder Fachhochschulausbildung im entsprechenden Fach abgeschlossen haben.
 3
 
-Es ist eine Zusatzausbildung als Mittelschullehrer erforderlich.
-
+Für die Anstellung im Sinne von Art. 1 und 2 dieses Artikels ist eine Zusatzausbildung als Mittelschullehrer erforderlich.
 4
 
 Für den Unterricht am Untergymnasium wird das Sekundarlehrerdiplom der entsprechenden Fachrichtung anerkannt.
@@ -178,34 +186,46 @@ angestellt.
 
 Stellvertretungen
 
-Art. 11
+Art. 113
 1
 
 Die Lehrer fördern die Schüler in schulischer und persönlicher Hinsicht.
 
 2
 
-Sie arbeiten mit den übrigen Mitgliedern des Lehrkörpers und den Eltern zusammen
-und tragen zu einem guten Schulklima bei.
-
-Aufgaben der
-Lehrer
-
+Sie arbeiten mit den übrigen Mitgliedern des Lehrkörpers und den Inhabern der
+elterlichen Sorge zusammen und tragen zu einem guten Schulklima bei.
 3
 
 Sie erteilen die aufgrund des Anstellungsvertrages von der Schulleitung zugewiesenen Stunden nach den Vorschriften dieser Verordnung, des Lehrplanes und den
 einschlägigen Weisungen.
+
+1 Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
+2 Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
+3 Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+
+Aufgaben der
+Lehrer
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+460
+
+4
+
 Art. 12
+Lehrpensum
+
 1
 
 Die Standeskommission legt die Stundenzahlen für ein Vollpensum der Lehrer fest.
 
-Lehrpensum
-
 2
 
 Sie regelt die Stundenentlastung.
-Art. 13
+Art. 131
+
+Klassenlehrer
 
 1
 
@@ -214,30 +234,23 @@ Für jede Klasse wird durch den Rektor ein Klassenlehrer bestimmt.
 2
 
 Die Aufgaben des Klassenlehrers werden durch ein Reglement der Schulleitung
-geregelt.
-
-Klassenlehrer
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-460
-
-4
-
+festgelegt.
 3
 
 Die persönliche Betreuung der Schüler obliegt in erster Linie dem Klassenlehrer.
 
 4
 
-Dieser stellt in geeigneter Form den Kontakt zu den Eltern sicher, welchen das
-Recht auf Schulbesuch zusteht.
+Dieser stellt in geeigneter Form den Kontakt zu den Inhabern der elterlichen Sorge
+sicher, welchen das Recht auf Schulbesuch zusteht.
 Art. 14
 Nebenaufgaben
 
 1
 
-Das Departement erlässt allgemeine Weisungen über die vom Lehrpersonal im Interesse des Schulbetriebes zu übernehmenden Nebenaufgaben und regelt die Entschädigungen.
+Das Departement erlässt allgemeine Weisungen über die vom Lehrpersonal im
+Interesse des Schulbetriebes zu übernehmenden Nebenaufgaben und regelt die
+Entschädigungen.
 2
 
 Die Nebenaufgaben werden vom Rektor zugeteilt.
@@ -263,35 +276,38 @@ Die Lehrer haben das Recht und die Pflicht sich fortzubilden.
 2
 
 Die Landesschulkommission erlässt entsprechende Weisungen.
-Art. 17
+Art. 172
 
 Lehrerkonferenz
 
 1
 
-Jene Lehrkräfte, die über längere Zeit, aber mindestens seit drei Jahren, ein Pensum von über 6 Lektionen oder in einem Jahr ein Pensum von über 15 Lektionen
-versehen, bilden die Lehrerkonferenz, welche mindestens einmal pro Semester vom
-Rektor einberufen und von ihm geleitet wird. Die übrigen Lehrer sind ohne Stimmrecht teilnahmeberechtigt. Die Einberufung kann von fünf stimmberechtigten Lehrern
-verlangt werden.
+Lehrkräfte, die über längere Zeit, aber mindestens seit drei Jahren, ein Pensum von
+über sechs Lektionen oder in einem Jahr ein Pensum von über 15 Lektionen versehen, bilden die Lehrerkonferenz, welche mindestens einmal pro Semester vom Rektor einberufen und von ihm geleitet wird. Die übrigen Lehrer sind ohne Stimmrecht
+teilnahmeberechtigt. Die Einberufung kann auch von fünf stimmberechtigten Lehrern verlangt werden.
 2
 
-Die Lehrerkonferenz nimmt Stellung zu Schulangelegenheiten, lässt sich zu Lehrplänen, zu Reglementen und zur Schulordnung vernehmen und wählt vier Vertreter
-in die Rektoratskommission.
-3
+Die Lehrerkonferenz nimmt Stellung zu Schulangelegenheiten, zu Lehrplänen, zu
+Reglementen und zur Schulordnung und wählt vier Vertreter in die Rektoratskommission.
 
-Jene Lehrkräfte, die in der Lehrerkonferenz ohne Stimmrecht sind, wählen zwei
-Vertreter in die Lehrerkonferenz; das gleiche Recht steht der Schülerschaft zu.
-V. Schüler
+1 Abs. 2 und 4 abgeändert r
+2 Abgeändert durch GrRB vom 23. Oktober 2006.
 
-Art. 18
-Aufnahme
-
-Die Landesschulkommission erläßt Bestimmungen über die Aufnahme der Schüler.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 5
 
 460
+
+3
+
+Lehrkräfte, die in der Lehrerkonferenz ohne Stimmrecht sind, wählen zwei stimmberechtigte Vertreter in die Lehrerkonferenz; das gleiche Recht steht der Schülerschaft
+zu.
+V. Schüler
+
+Art. 18
+Die Landesschulkommission erlässt Bestimmungen über die Aufnahme der Schüler.
+
+Aufnahme
 
 Art. 191
 1
@@ -303,13 +319,12 @@ Schulbesuch
 
 2
 
-Die Landesschulkommission erläßt Bestimmungen betreffend Absenzen, Dispensationen und Urlaub.
+Die Landesschulkommission erlässt Bestimmungen betreffend Absenzen, Dispensationen und Urlaub.
 3
 
 Der vorzeitige Austritt aus dem Gymnasium ist nach Absolvierung der Schulpflicht
-(Art. 19 Abs. 1 SchulG) möglich und bedarf der schriftlichen Erklärung des Inhabers
-der elterlichen Gewalt oder des volljährigen Schülers; in diesem Falle wird eine
-Bestätigung über den Schulbesuch ausgestellt.
+(Art. 19 Abs. 1 SchG) möglich und bedarf der schriftlichen Erklärung des Inhabers
+der elterlichen Sorge oder des mündigen Schülers; in diesem Falle wird eine Bestätigung über den Schulbesuch ausgestellt.
 Art. 20
 1
 
@@ -335,31 +350,34 @@ Art. 21
 1
 
 Disziplinarfehler sind:
-a. Vernachlässigung von Schülerpflichten;
-b. Verletzung der Schulordnung und der Reglemente;
-c. Verhalten in Schule und Öffentlichkeit, das mit der Zugehörigkeit zum Gymnasium nicht vereinbar ist.
+a) Vernachlässigung von Schülerpflichten;
+b) Verletzung der Schulordnung und der Reglemente;
+c) Verhalten in Schule und Öffentlichkeit, das mit der Zugehörigkeit zum Gymnasium nicht vereinbar ist.
 2
 
 Disziplinarstrafen sind:
-a. der Verweis;
-b. die Busse bis zu einem Betrag von Fr. 500.—;
-c. der Arbeitseinsatz;
-d. die befristete Androhung der Wegweisung von der Schule;
-e. die Wegweisung von der Schule.
-3
-
-Disziplinarstrafen werden von der Schulleitung ausgesprochen.
-
-1 Abgeändert (Abs. 3) durch GrRB vom 21. Juni 2004.
+a) der Verweis;
+b) die Busse bis zu einem Betrag von Fr. 500.—;
+c) der Arbeitseinsatz;
+1 Abgeändert (Abs. 3) durch GrRB vom 21. Juni 2004. Abs. 3 abgeändert durch GrRB vom 23. Oktober 2006.
 
 Disziplinarordnung
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 460
 
+d)
+e)
+
 6
 
+die befristete Androhung der Wegweisung von der Schule;
+die Wegweisung von der Schule.
+
+3
+
+Disziplinarstrafen werden von der Schulleitung ausgesprochen.
 VI. Schule
 
 Art. 22
@@ -375,10 +393,6 @@ Ausbildung
 
 1
 
-Schulzeit
-
-1
-
 Die gymnasiale Ausbildung dauert sechs Jahre und führt zur Maturitätsprüfung.
 
 2
@@ -387,16 +401,21 @@ Sie besteht aus dem Untergymnasium, welches das 7. und 8. Schuljahr umfasst,
 und dem Gymnasium, welches an das Untergymnasium oder die 2. Sekundarklasse
 anschliesst und vier Jahre dauert.
 Art. 24
+
+Schulzeit
+
+1
+
 Das Schuljahr umfasst zwei Semester mit zusammen 39-40 Schulwochen.
 
 2
 
-Schuljahresbeginn, Ferien und Anzahl der wöchentlichen Schultage werden von der
-Landesschulkommission festgelegt.
+Schuljahresbeginn, Ferien und Anzahl der wöchentlichen Schultage werden von
+der Landesschulkommission festgelegt.
 3
 
 Die Festsetzung einzelner schulfreier Tage ist Sache des Rektors.
-Art. 25
+Art. 251
 
 Lehrpläne
 
@@ -410,7 +429,7 @@ Sie werden auf Antrag des Rektors von der Landesschulkommission erlassen.
 3
 
 Sie sind so zu fassen, dass für die Schüler der Zugang zur Maturitätsprüfung im
-Rahmen der MAV gewährleistet ist.
+Rahmen der Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen vom 15. Februar 1995 (Maturitäts-Anerkennungsverordnung, MAV) gewährleistet ist.
 4
 
 Lehrziele und Lehrinhalte des Religionsunterrichtes werden von den zuständigen
@@ -421,23 +440,24 @@ Schulversuche
 Abweichungen vom Lehrplan können von der Landesschulkommission im Sinne von
 zeitlich befristeten Schulversuchen bewilligt werden, wenn sie das Erreichen der
 Lehrziele nicht gefährden.
-Art. 27
 
-Stundenpläne
+1 Abs. 3 ergänzt durch GrRB vom 23. Oktober 2006.
 
-1
-
-Die Stundenpläne werden vor Beginn des Schuljahres durch den Rektor erstellt.
-
-2
-
-Von den Stundenplänen abweichende Lektionengestaltungen sind nur in begründeten Einzelfällen und mit Bewilligung des Rektors erlaubt.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 7
 
 460
 
+Art. 27
+1
+
+Die Stundenpläne werden vor Beginn des Schuljahres durch den Rektor erstellt.
+
+Stundenpläne
+
+2
+
+Von den Stundenplänen abweichende Lektionengestaltungen sind nur in begründeten Einzelfällen und mit Bewilligung des Rektors erlaubt.
 Art. 281
 1
 
@@ -449,16 +469,16 @@ Schulmaterial
 
 2
 
-Während der Dauer der Schulpflicht im Sinne von Art. 19 Abs. 1 SchulG gehen
+Während der Dauer der Schulpflicht im Sinne von Art. 19 Abs. 1 SchG gehen
 Lehrmittel und Schulmaterial zulasten des Staates, nachher zulasten der Schüler.
-Art. 29
+Art. 292
 1
 
 Die Landesschulkommission regelt die Notengebung in den Zeugnissen sowie die
 Promotion.
 2
 
-Sie regelt ausserdem die Maturitätsprüfungen im Rahmen der eidg. Maturitätsanerkennungsverordnung.
+Sie regelt ausserdem die Maturitätsprüfungen im Rahmen der MaturitätsAnerkennungsverordnung.
 
 Notengebung,
 Promotion und
@@ -481,39 +501,38 @@ Art. 32
 1
 
 Der Kanton ermöglicht den Schülern die Inanspruchnahme der akademischen Berufsberatung.
+2
+
+Die Landesschulkommission regelt das Nähere.
+
+1 Abgeändert (Abs. 2) durch GrRB vom 21. Juni 2004 und 23. Oktober 2006.
+2 ABs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
 
 Akademische
 Berufsberatung
 
-2
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
-Die Landesschulkommission regelt das Nähere.
+460
+
+8
+
 VIII. Nutzungen der Räumlichkeiten
 
-Art. 33
+Art. 331
+Grundsatz
+
 1
 
 Die Räumlichkeiten des Gymnasiums sind der Nutzung durch die Schule, durch
 das Departement und gegebenenfalls durch ein Internat oder Tagesinternat vorbehalten.
 2
 
-Das Departement legt die Raumnutzung gemäss Abs. 1 fest.
+Das Departement legt die Raumnutzung gemäss Abs. 1 dieses Artikels fest.
 
 3
 
-Innerhalb dieser Schranken regelt der Rektor die Raumzuteilung für die Bedürfnisse
-der Schule.
-
-1 Abgeändert (Abs. 2) durch GrRB vom 21. Juni 2004.
-
-Grundsatz
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-460
-
-8
-
+Innerhalb dieser Schranken regelt der Rektor die Raumzuteilung für die Bedürfnisse der Schule.
 4
 
 Andere, längerdauernde und schulfremde Nutzungen der Räumlichkeiten des
@@ -521,8 +540,7 @@ Gymnasiums bedürfen der Bewilligung durch die Standeskommission.
 Art. 34
 Internat
 
-Der Kanton kann ein Internat führen oder Räumlichkeiten einer privaten Trägerschaft
-vermieten, damit diese auf ihre eigene Rechnung ein Internat führt.
+Der Kanton kann ein Internat führen oder Räumlichkeiten einer privaten Trägerschaft vermieten, damit diese auf ihre eigene Rechnung ein Internat führt.
 Art. 35
 
 Tagesinternat
@@ -563,6 +581,13 @@ Das Departement legt das Schulgeld fest.
 2
 
 Das Schulgeld für ausserkantonale Schüler ist grundsätzlich kostendeckend anzusetzen.
+1 Abs. 2 ergänzt durch GrRB vom 23. Oktober 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+9
+
+460
+
 3
 
 Vorbehalten bleiben vertragliche Vereinbarungen mit anderen Kantonen.
@@ -572,28 +597,15 @@ Vorbehalten bleiben vertragliche Vereinbarungen mit anderen Kantonen.
 Das Departement legt fest, welche weiteren Leistungen im schulischen und ausserschulischen Bereich von den Schülern zu tragen sind und bestimmt die Ansätze.
 X. Rechtsschutz
 
-Art. 38
-Beschwerde
+Art. 381
 
-1
-
-Verfügungen der Schulleitung, des Rektors sowie anderer Schulinstanzen können
-innert 30 Tagen schriftlich mit Beschwerde bei der Landesschulkommission angefochten werden.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-9
-
-460
-
-2
-
-Diese entscheidet endgültig; vorbehalten bleibt der Weiterzug von Beschwerdeentscheiden der Landesschulkommission in Disziplinarsachen an das Verwaltungsgericht.
 XI. Schlussbestimmungen
 
-Art. 391
+Art. 392
 Art. 40
 Diese Verordnung tritt am 1. August 1999 in Kraft.
 
-1 Aufgehoben durch GrRB vom 21. Juni 2004.
+1 Aufgehoben durch GrRB vom 23. Oktober 2006.
+2 Aufgehoben durch GrRB vom 21. Juni 2004.
 
 Inkrafttreten
