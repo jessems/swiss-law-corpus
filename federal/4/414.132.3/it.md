@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20050101-it-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20061023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 12 ottobre 2004)
+del 14 giugno 2004 (Stato 22 agosto 2006)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -43,7 +43,7 @@ Art. 3
 
 Titoli
 
-1 Nei suoi campi di studio (sezioni o specializzazioni) il PFL rilascia i titoli seguenti:
+1 Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:3
 
 a.
 
@@ -60,15 +60,15 @@ di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specific
 livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo.
 Nei titoli è indicato il campo di studio e, per il master, la designazione professionale
 del titolare come pure un eventuale indirizzo particolare.
-3 Il titolo di bachelor è volto ad agevolare l’ammissione agli studi di master presso
-un’altra scuola universitaria. Il titolo è conferito agli studenti che lasciano il PFL
-prima di aver conseguito il master.
 
 RU 2004 4335
 1
 RS 414.110.37
 2
 RS 414.110.422.3
+3
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
+23 ott. 2006 (RU 2006 3307).
 
 1
 
@@ -76,6 +76,9 @@ RS 414.110.422.3
 
 Scuola universitaria
 
+3 Il titolo di bachelor è volto ad agevolare l’ammissione agli studi di master presso
+un’altra scuola universitaria. Il titolo è conferito agli studenti che lasciano il PFL
+prima di aver conseguito il master.
 4 I titolari di un diploma del PFL (art. 15 cpv. 1) sono autorizzati a qualificarsi come
 titolari di un master del PFL (allegato I).
 5 I titoli e le designazioni corrispondenti dei diversi campi di studio sono elencati
@@ -97,34 +100,37 @@ sistema europeo di accumulazione e trasferimento dei crediti (European Credit
 Transfer System, ECTS). Il numero di crediti ECTS per le singole materie è definito
 in funzione del carico di lavoro richiesto per conseguire l’obiettivo formativo.
 2 I crediti ECTS sono acquisiti in modo cumulativo secondo le condizioni definite
-nell’ordinanza del 14 giugno 20043 sulla verifica degli studi al PFL. Nei regolamenti
+nell’ordinanza del 14 giugno 20044 sulla verifica degli studi al PFL. Nei regolamenti
 di applicazione di cui all’articolo 6 capoverso 1 della suddetta ordinanza è specificato
 il numero di crediti ECTS previsto per le singole discipline.
-3 I piani di studio di cui all’articolo 6 capoverso 2 dell’ordinanza sulla verifica degli
-studi al PFL sono concepiti in modo da consentire l’acquisizione di 60 crediti ECTS
-durante un anno accademico.
+3 I piani di studio di cui all’articolo 6 capoverso 2 dell’ordinanza del 14 giugno 2004
 
+sulla verifica degli studi al PFL sono concepiti in modo da consentire l’acquisizione di
+60 crediti ECTS durante un anno accademico.
 Art. 5
 
 Crediti ECTS richiesti
 
 1 Conseguono il bachelor gli studenti che hanno acquisito 180 crediti ECTS in
 
-conformità all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione di cui all’articolo 6 capoverso 1 della suddetta ordinanza4.
-1 Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 o 90
+conformità all’ordinanza del 14 giugno 20045 sulla verifica degli studi al PFL e ai
+regolamenti di applicazione di cui all’articolo 6 capoverso 1 della suddetta ordinanza.
+2 Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 o, nelle
 
-crediti ECTS nelle sezioni «Architettura», «Genio civile», «Scienze e ingegneria
-dell’ambiente» e «Sistemi di comunicazione» e portato a termine con successo il
-progetto di master equivalente a 30 crediti ECTS, in conformità all’ordinanza sulla
-verifica degli studi al PFL e ai regolamenti di applicazione.
+sezioni in cui sono richiesti secondo l’allegato I, 90 crediti ECTS e portato a termine
+con successo il progetto di master equivalente a 30 crediti ECTS, in conformità
+all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione.6
 
-3
 4
+5
+6
 
 2
 
 RS 414.132.2
 RS 414.132.2
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
+23 ott. 2006 (RU 2006 3307).
 
 O sulla formazione al PFL
 
@@ -290,31 +296,25 @@ Entrata in vigore
 
 Scuola universitaria
 
-Allegato I
+Allegato I7
 (art. 3 cpv. 5)
 
 Titoli e designazioni professionali
 Bachelor e master
 
-Sezione / specializzazione
+Sezione / Campo
 
 Designazione professionale
 del titolare del master
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Ingegneria civile
-Civil Engineering
+Bachelor of Science BSc Ingegneria civile
+* Master of Science MSc Civil Engineering
 
 Ingegnere civile
 (ing. civ. dipl. PF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Scienze e ingegneria
-ambientali
+Bachelor of Science BSc Scienze e ingegneria
+* Master of Science MSc ambientali
 Environmental Sciences
 and Engineering
 
@@ -342,20 +342,17 @@ Ingegnere in microtecnica
 Bachelor of Science BSc
 Master of Science MSc
 
-Elettrotecnica
+Ingegneria elettrica e
+elettronica
 Electrical and Electronic
 Engineering
 
-Ingegnere elettrotecnico
+Ingegnere elettronico
 (ing. el. dipl. PF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Sistemi di comunicazione Ingegnere in sistemi di
-Communication Systems comunicazione (ing. sist.
-com. dipl. PF)
-
+Bachelor of Science BSc Sistemi di comunicazione Ingegnere in sistemi di
+* Master of Science MSc Communication Systems comunicazione
+(ing. sist. com. dipl. PF)
 Bachelor of Science BSc
 Master of Science MSc
 
@@ -364,8 +361,10 @@ Physics
 
 Bachelor of Science BSc
 
-Chimica
-Chemistry
+Chimica e ingegneria
+chimica
+Chemistry and Chemical
+Engineering
 Chimico (chim. dipl. PF)
 Chimica molecolare e
 biologica
@@ -374,28 +373,45 @@ Chemistry
 
 Master of Science MSc
 
+Master of Science MSc
+
+7
+
+6
+
 Fisico (fis. dipl. PF) o a scelta
 del titolare ingegnere fisico
 (ing. fis. dipl. PF)
 
-Master of Science MSc
-
-Ingegnere chimico (ing. chim.
+Ingegnere chimico
 Ingegneria chimica e
+(ing. chim. dipl. PF)
 biochimica
-dipl. PF)
 Chemical and
 Biochemical Engineering
+
+Nuovo testo giusta il n. II dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal
+23 ott. 2006 (RU 2006 3307).
+
+414.132.3
+
+O sulla formazione al PFL
+
+Bachelor e master
+
+Sezione / Campo
 
 Bachelor of Science BSc
 
 Matematica
 Mathematics
+Matematica
+Mathematics
 
 Master of Science MSc
 
-Matematica
-Mathematics
+Designazione professionale
+del titolare del master
 
 Matematico (mat. dipl. PF)
 
@@ -404,21 +420,8 @@ Master of Science MSc
 Ingegneria matematica
 Mathematical Sciences
 
-Ingegnere matematico (ing.
-mat. dipl. PF)
-
-6
-
-414.132.3
-
-O sulla formazione al PFL
-
-Bachelor e master
-
-Sezione / specializzazione
-
-Designazione professionale
-del titolare del master
+Ingegnere matematico
+(ing. mat. dipl. PF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -429,6 +432,9 @@ Computer Science
 Ingegnere informatico
 (ing. inf. dipl. PF)
 
+Bachelor of Science BSc
+Master of Science MSc
+
 Scienza e ingegneria
 dei materiali
 Materials Science and
@@ -438,42 +444,47 @@ Ingegnere in scienza dei
 materiali
 (ing. sc. mat. dipl. PF)
 
+Bachelor of Arts BA
+* Master of Arts MA
+
 Architettura
 Architecture
 
 Architetto
 (arch. dipl. PF)
 
-Bachelor of Science BSc
-Master of Science MSc
-
-Bachelor of Arts BA
-Master of Arts MA
-
-Bachelor of Science BSc Bioscienza e
-* Master of Science MSc biotecnologia
+Bachelor of Science BSc Scienze e
+* Master of Science MSc tecnologie della vita
 Life Sciences and
 Technology
 
-Ingegnere in bioscienza e
+Ingegnere in scienze e
+tecnologie della vita
+(ing. sc. e tecn. della vita
+dipl. PF)
+
+* Master of Science MSc Bioingegneria e
 biotecnologia
-(ing. biotec. dipl. PF)
+Bioengineering and
+Biotechnology
 
-* Master of Science MSc Ingegneria biomedica
-Biomedical Engineering
-
-Ingegnere in biomedicina
-(ing. biomed. dipl. PF)
+Ingegnere in bioingegneria e
+biotecnologia
+(ing. bioing. e biotecn.
+dipl. PF)
 
 ** Master of Science MSc Gestione della tecnologia Ingegnere in gestione della
-e imprenditoria
 tecnologia e imprenditoria
-(ing. gest. tec. imp. dipl. PF)
+e imprenditoria
+(ing. gest. tecn. imp. dipl. PF)
+Management of
+Technology and
+Entrepreneurship
 *
 **
 
-dal 2006
-studio riservato esclusivamente ai titolari di un MSc o di un MA in architettura
+per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
+studio riservato ai titolari di un MSc o di un MA in architettura
 
 7
 
@@ -487,13 +498,13 @@ Allegato II
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
 
-1. Ordinanza dell’8 maggio 19955 sull’ammissione al Politecnico
+1. Ordinanza dell’8 maggio 19958 sull’ammissione al Politecnico
 federale di Losanna
 Sostituzione di un’espressione
 Negli articoli 9 capoversi 1, 3 e 4, 10 capoverso 2, 16 capoverso 2 e 26 capoverso 1
 l’espressione «vicepresidente della formazione» è sostituita con «...».
 
-2. Ordinanza del 26 gennaio 19986 sul dottorato conferito
+2. Ordinanza del 26 gennaio 19989 sul dottorato conferito
 dal Politecnico federale di Losanna
 Sostituzione di espressioni
 Nell’articolo 4 capoverso 1 lettera a l’espressione «diploma» è sostituita con «...».
@@ -507,19 +518,19 @@ e 18 capoverso 3 l’espressione «vicepresidente dell’insegnamento» è sosti
 Nell’articolo 14 il termine «vicepresidente e direttore della formazione» è sostituito
 con «...».
 
-3. Ordinanza del 13 dicembre 19997 sulla postformazione
+3. Ordinanza del 13 dicembre 199910 sulla postformazione
 presso il Politecnico federale di Losanna
 Sostituzione di un’espressione
 Nell’articolo 4 capoversi 1 e 2 l’espressione «vicepresidente dell’insegnamento» è
 sostituita con «...».
 Nell’articolo 7 capoverso 1 l’espressione «diploma PF» è sostituita con «...».
 
-5
-6
-7
+8
+9
+10
 
 8
 
-RS 414.110.422.3. La modificazione qui appresso é stata inserita nell’O menzionata.
-RS 414.133.2. Le modificazioni qui appresso sono state inserite nell’O menzionata.
-RS 414.134.2. Le modificazioni qui appresso sono state inserite nell’O menzionata.
+RS 414.110.422.3. La modifica qui appresso é inserita nell’O menzionata.
+RS 414.133.2. Le modifiche qui appresso sono inserite nell’O menzionata.
+RS 414.134.2. Le modifiche qui appresso sono inserite nell’O menzionata.
