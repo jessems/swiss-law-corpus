@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/652"
 title: "Ordinanza del 14 giugno 2004 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL)"
 lang: "it"
-version: "2005-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20050901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20050901-it-pdf-a.pdf"
+version: "2006-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/652/20061023/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-652-20061023-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sulla verifica degli studi che portano al bachelor e al master
 presso il Politecnico federale di Losanna
 (Ordinanza sulla verifica degli studi al PFL)
-del 14 giugno 2004 (Stato 30 agosto 2005)
+del 14 giugno 2004 (Stato 17 ottobre 2006)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031 sui
@@ -63,7 +63,7 @@ RU 2004 4323
 1
 RS 414.110.37
 2
-Nuovo testo giusta l'art. 19 n. 2 dell'O della direzione del PFL del 27 giu. 2005 sulla
+Nuovo testo giusta l’art. 19 n. 2 dell’O della direzione del PFL del 27 giu. 2005 sulla
 formazione continua al PFL, in vigore dal 1° set. 2005 (RS 414.134.2).
 
 1
@@ -116,19 +116,25 @@ Un esame è composto di diverse prove vertenti su materie che sono oggetto di un
 verifica puntuale o continua oppure di una verifica sia puntuale che continua.
 
 Sezione 3: Disposizioni comuni per gli studi di bachelor e master
-Art. 6
+Art. 63
 
-Regolamenti di applicazione della verifica degli studi e piani di studio
+Piani di studio e regolamenti di applicazione della verifica
+degli studi
 
-1 Nei regolamenti di applicazione emanati dalla direzione del PFL sono definiti per
-
-ogni sezione:
+Nei piani di studio e nei regolamenti di applicazione emanati dalla direzione del PFL
+sono definiti per ogni sezione:
+a.
+3
 
 2
 
-a.
-
 le discipline di semestre e le discipline d’esame;
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+
+O sulla verifica degli studi al PFL
+
+414.132.2
 
 b.
 
@@ -138,10 +144,6 @@ c.
 
 la natura della verifica delle discipline d’esame (esame scritto, esame orale o
 presentazione di un progetto);
-
-O sulla verifica degli studi al PFL
-
-414.132.2
 
 d.
 
@@ -172,9 +174,6 @@ j.
 i regimi transitori applicabili in caso di modifica dei piani e dei regolamenti di
 studio.
 
-2 I regolamenti di applicazione sono accompagnati dal piano di studio dell’anno
-
-accademico, emanato dalla direzione del PFL.
 Art. 7
 
 Libretti dei corsi
@@ -217,16 +216,18 @@ Art. 9
 
 Sessioni d’esame, iscrizione, regime applicabile
 
-1 Il PFL organizza tre sessioni d’esame durante ogni anno accademico: in primavera,
+1 Il PFL organizza due sessioni d’esame durante ogni anno accademico: in inverno e
 
-in estate e in autunno. Di norma, le sessioni hanno luogo fuori dal periodo dei corsi.
+in estate. Le sessioni hanno luogo al termine del periodo dei corsi semestrali.4
 2 Il servizio accademico organizza gli esami. Fissa le date delle sessioni, le modalità
 
 d’iscrizione, l’orario degli esami e informa gli interessati.
 3 Il servizio accademico comunica il termine per l’iscrizione agli esami.
-4 Le iscrizioni alle singole prove di una sessione diventano definitive dieci giorni
-prima dell’inizio degli esami; dopo questo termine non possono più essere modificate
-dagli studenti.
+
+4
+
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
 
 3
 
@@ -234,6 +235,9 @@ dagli studenti.
 
 Scuola universitaria
 
+4 Le iscrizioni alle singole prove di una sessione diventano definitive dieci giorni
+prima dell’inizio degli esami; dopo questo termine non possono più essere modificate
+dagli studenti.
 5 Sono validi soltanto i risultati conseguiti nelle prove alle quali gli studenti erano
 iscritti definitivamente.
 6 In caso di modifica del piano di studio e del regolamento di applicazione, gli studenti
@@ -283,24 +287,23 @@ dimento, il direttore di sezione designa un sostituto.
 2 Se i regolamenti di applicazione della verifica degli studi non dispongono altrimenti,
 
 gli insegnanti:
+a.
 
 4
 
-a.
-
 forniscono alle sezioni le informazioni necessarie sulle loro materie d’insegnamento per la pubblicazione nel libretto dei corsi;
 
+O sulla verifica degli studi al PFL
+
 b.
+
+414.132.2
 
 informano, se del caso, gli studenti sul contenuto delle materie e sullo svolgimento delle interrogazioni;
 
 c.
 
 procedono all’interrogazione;
-
-O sulla verifica degli studi al PFL
-
-414.132.2
 
 d.
 
@@ -338,7 +341,7 @@ Esame delle prove
 l’insegnante le proprie prove per un periodo di sei mesi.
 2 La verifica delle prove è retta dall’articolo 26 della legge federale del 20 dicem-
 
-bre 19683 sulla procedura amministrativa.
+bre 19685 sulla procedura amministrativa.
 Art. 16
 
 Commissioni d’esame
@@ -360,27 +363,26 @@ presiede, il direttore di sezione e il responsabile del servizio accademico. Il 
 membri della conferenza possono farsi sostituire dai loro supplenti.
 2 La conferenza statuisce sui casi limite.
 
-Art. 18
-
-Frode
-
-1 Per frode si intende qualsiasi imbroglio volto ad ottenere per se stessi o per altri una
-
-valutazione non meritata.
-3
+5
 
 RS 172.021
 
 5
 
 414.132.2
+Art. 18
 
 Scuola universitaria
 
+Frode
+
+1 Per frode si intende qualsiasi imbroglio volto ad ottenere per se stessi o per altri una
+
+valutazione non meritata.
 2 In caso di frode, di concorso in frode o di tentativo di frode il vicepresidente per gli
 
 affari accademici può decretare che la disciplina non è stata superata e attribuire il
-voto NA. Si applica inoltre l’ordinanza del 17 settembre 19864 sulla disciplina nel
+voto NA. Si applica inoltre l’ordinanza del 17 settembre 19866 sulla disciplina nel
 Politecnico federale di Losanna.
 Art. 19
 
@@ -402,9 +404,9 @@ Domanda di rivalutazione e ricorso amministrativo
 
 1 Le decisioni prese dal vicepresidente per gli affari accademici in virtù della presente
 
-ordinanza o dell’ordinanza del 14 giugno 2004 5 sulla formazione al PFL possono
+ordinanza o dell’ordinanza del 14 giugno 2004 7 sulla formazione al PFL possono
 essere oggetto di una domanda di rivalutazione entro dieci giorni dalla notifica.
-L’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 19686 sulla
+L’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 19688 sulla
 procedura amministrativa si applica per analogia in caso di domanda di rivalutazione.
 2 Contro le decisioni può inoltre essere interposto ricorso amministrativo presso la
 
@@ -414,34 +416,41 @@ Commissione di ricorso dei PF entro 30 giorni dalla notifica.
 Capitolo 2: Esami del ciclo propedeutico
 Art. 21
 
-Sessioni d’esame
+Esame9
 
-1 Per l’esame propedeutico sono previste due sessioni ordinarie, una in estate e una in
+1 ... 10
+2 Non aver presentato tutte le discipline al termine dell’anno propedeutico equivale a
 
-autunno. Gli studenti scelgono la sessione nella quale desiderano presentare le singole
-discipline d’esame; tutte le discipline d’esame devono essere presentate entro la fine
-della sessione autunnale.
-2 Non portare a termine l’esame propedeutico equivale a una bocciatura.
-3 Il vicepresidente per gli affari accademici può autorizzare gli studenti che adducono
-
-motivi giustificati per l’interruzione della sessione ai sensi dell’articolo 10 a presentarsi a una sessione straordinaria organizzata in primavera.
-4 I voti delle discipline per cui è già stato sostenuto l’esame sono considerati acquisiti
-
-se il vicepresidente per gli affari accademici reputa giustificata l’interruzione.
-4
-5
+una bocciatura, fatto salvo il capoverso 3.11
 6
+7
+8
+9
+10
+11
 
 6
 
 RS 414.138.2
 RS 414.132.3
 RS 172.021
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+Abrogato dal n. I dell'O della direzione del PFL del 22 mag. 2006, con effetto dal 23 ott.
+2006 (RU 2006 4125).
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
 
 O sulla verifica degli studi al PFL
 
 414.132.2
 
+3 Il vicepresidente per gli affari accademici può autorizzare gli studenti che adducono
+
+motivi giustificati per l’interruzione della sessione ai sensi dell’articolo 10 a presentarsi a una sessione straordinaria organizzata in primavera.
+4 I voti delle discipline per cui è già stato sostenuto l’esame sono considerati acquisiti
+
+se il vicepresidente per gli affari accademici reputa giustificata l’interruzione.
 5 Gli
 
 studenti autorizzati a presentarsi alla sessione primaverile possono, previa
@@ -467,7 +476,7 @@ Ripetizione
 
 1 Gli studenti che non superano l’esame propedeutico possono ripeterlo una seconda
 
-volta durante le sessioni d’esame ordinarie dell’anno successivo.
+volta durante le sessioni d’esame ordinarie corrispondenti dell’anno successivo.12
 2 Il non superamento dell’esame propedeutico sostenuto nello stesso campo di studio
 
 presso un PF o presso un’altra scuola universitaria in Svizzera o all’estero equivale al
@@ -475,9 +484,7 @@ non superamento dell’esame propedeutico presso il PFL.
 3 Una media sufficiente conseguita nel blocco delle discipline d’esame o nel blocco
 
 delle discipline di semestre resta acquisita in caso di ripetizione.
-4 Gli studenti devono ripetere l’anno e seguire nuovamente le discipline di semestre in
-
-cui hanno conseguito una media inferiore a 4.
+4 ... 13
 5 Se non è stato superato un blocco, devono essere ripetute tutte le discipline.
 
 Capitolo 3: Esami del ciclo bachelor e del ciclo master
@@ -488,6 +495,21 @@ Crediti ECTS
 1 I crediti ECTS sono assegnati se il voto conseguito nella disciplina o se la media
 
 conseguita nel blocco di discipline a cui appartiene è pari o superiore a 4.
+
+12
+13
+
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+Abrogato dal n. I dell'O della direzione del PFL del 22 mag. 2006, con effetto dal 23 ott.
+2006 (RU 2006 4125).
+
+7
+
+414.132.2
+
+Scuola universitaria
+
 2 Se non sono soddisfatte le condizioni per il superamento possono essere ripresen-
 
 tate, ai sensi dell’articolo 30, soltanto le discipline valutate con un voto inferiore a 4.
@@ -500,13 +522,6 @@ Blocchi e gruppi di discipline
 assegnati se la media dei voti ponderati ottenuti nelle discipline che lo compongono è
 pari o superiore a 4.
 2 Una disciplina può far parte di un unico blocco.
-
-7
-
-414.132.2
-
-Scuola universitaria
-
 3 La media del 4 deve essere conseguita in ogni blocco. Non è ammessa la compensazione tra le medie ottenute nei diversi blocchi.
 4 Un gruppo comprende più discipline. Per ogni gruppo devono essere accumulati i
 
@@ -524,12 +539,7 @@ Discipline preliminari
 Sono dette preliminari le discipline per le quali è necessario acquisire crediti ECTS
 per seguire altre materie. Le discipline preliminari sono definite nei regolamenti di
 applicazione della verifica degli studi o nei libretti dei corsi.
-Art. 28
-
-Sessioni d’esame
-
-Nei regolamenti di applicazione della verifica degli studi sono fissate le sessioni
-ordinarie durante le quali è possibile presentare le discipline d’esame.
+Art. 2814
 Art. 29
 
 Condizioni per il superamento dei cicli bachelor e master
@@ -543,31 +553,34 @@ formità alla presente ordinanza e al regolamento di applicazione della sezione 
 3 Nel ciclo bachelor devono essere acquisiti almeno 60 crediti ECTS in due anni.
 4 Gli studenti che non acquisiscono i crediti ECTS richiesti entro il termine fissato al
 
-capoverso 3 o nei termini fissati agli articoli 6 capoverso 2, 7 capoverso 3, 8 capoverso 3, 9 capoverso 2 e 10 capoverso 2 dell’ordinanza del 14 giugno 2004 7 sulla
+capoverso 3 o nei termini fissati agli articoli 6 capoverso 2, 7 capoverso 3, 8 capoverso 3, 9 capoverso 2 e 10 capoverso 2 dell’ordinanza del 14 giugno 200415 sulla
 formazione al PFL sono definitivamente esclusi dal ciclo bachelor o master.
-Art. 30
 
-Ripetizione
-
-1 Una disciplina può essere ripetuta una sola volta, durante una sessione ordinaria
-
-dell’anno successivo. Inoltre può essere accordata una sessione di recupero ai sensi
-dell’articolo 31.
-2 Agli studenti che non hanno superato una o più discipline analoghe presso un’altra
-
-scuola universitaria in Svizzera o all’estero il vicepresidente per gli affari accademici
-può accordare un solo tentativo d’esame in questa o queste discipline.
-
-7
+14
+15
 
 8
 
+Abrogato dal n. I dell'O della direzione del PFL del 22 mag. 2006, con effetto dal 23 ott.
+2006 (RU 2006 4125).
 RS 414.132.3
 
 O sulla verifica degli studi al PFL
 
+Art. 30
+
 414.132.2
 
+Ripetizione
+
+1 Una disciplina può essere ripetuta una sola volta, durante la sessione ordinaria
+
+corrispondente dell’anno successivo.16Inoltre può essere accordata una sessione di
+recupero ai sensi dell’articolo 31.
+2 Agli studenti che non hanno superato una o più discipline analoghe presso un’altra
+
+scuola universitaria in Svizzera o all’estero il vicepresidente per gli affari accademici
+può accordare un solo tentativo d’esame in questa o queste discipline.
 3 Gli studenti che non superano due volte gli esami in una disciplina opzionale pos-
 
 sono presentarne una nuova.
@@ -575,10 +588,9 @@ Art. 31
 
 Recupero
 
-1 Gli studenti che non hanno superato due discipline al massimo, per le quali sono
+1 Gli studenti che non hanno superato due discipline al massimo possono partecipare a
 
-previsti al massimo 10 crediti ECTS, possono partecipare ad una sessione di recupero
-organizzata dal direttore della sezione interessata:
+una sessione di recupero organizzata dal direttore della sezione interessata:17
 a.
 
 alla fine del ciclo bachelor se non hanno ottenuto 120 crediti ECTS;
@@ -614,7 +626,20 @@ sezione.
 4 Se ritiene insufficiente la redazione del progetto, l’insegnante può esigere dallo
 
 studente che lo rielabori entro due settimane dall’interrogazione orale.
+16
+17
+
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+
+9
+
+414.132.2
 Art. 33
+
+Scuola universitaria
 
 Condizioni per il superamento del progetto di master
 
@@ -624,15 +649,12 @@ Art. 34
 
 Ripetizione
 
-1 In caso di non superamento, può essere presentato un nuovo progetto di master.
+1 In caso di non superamento può essere presentato un nuovo progetto di master entro
+
+un anno.18
 2 Una seconda bocciatura comporta l’esclusione definitiva.
 
-9
-
-414.132.2
 Art. 35
-
-Scuola universitaria
 
 Medie finali
 
@@ -653,7 +675,7 @@ Art. 36
 
 Abrogazione del diritto vigente
 
-L’ordinanza generale del 10 agosto 1999 8 sul riscontro degli studi al Politecnico
+L’ordinanza generale del 10 agosto 1999 19 sul riscontro degli studi al Politecnico
 federale di Losanna è abrogata.
 Art. 37
 
@@ -672,14 +694,30 @@ di ammissione al ciclo master ed è assimilata al conseguimento del bachelor.
 4 Se le circostanze lo esigono, il presidente del PFL può disporre un regime transitorio
 
 applicabile ad un caso particolare.
+
+18
+19
+
+10
+
+Nuovo testo giusta il n. I dell'O della direzione del PFL del 22 mag. 2006, in vigore dal 23
+ott. 2006 (RU 2006 4125).
+[RU 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3237]
+
+O sulla verifica degli studi al PFL
+
 Art. 38
+
+414.132.2
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 18 ottobre 2004.
 
-8
+11
 
-10
+414.132.2
 
-[RU 1999 2023, 2000 2857, 2001 2408, 2002 310 2759 3628, 2003 3237]
+12
+
+Scuola universitaria
