@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "834.350"
 title: "Regolamento di applicazione dell’Ordinanza contro l’inquinamento atmosferico"
 lang: "it"
-version: "2006-06-09"
-source: "https://www.lexfind.ch/tolv/124888/it"
+version: "2006-10-27"
+source: "https://www.lexfind.ch/tolv/124889/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22407"
 format: "pdf"
 ---
@@ -156,16 +156,16 @@ Titolo IV
 Fuochi all’aperto
 Divieto di fuochi all’aperto
 1
-Art. 10
-L’accensione di fuochi all’aperto e l’incenerimento di scarti vegetali, riﬁuti combustibili o residui
-di qualsiasi genere, sono vietati al di sotto della quota di 600 mslm.
+Art. 104)
+L’accensione di fuochi all’aperto e l’incenerimento di riﬁuti naturali secchi provenienti da
+boschi, campi, giardini e orti sono vietati al di sotto della quota di 600 m/slm.
 2
-Previa comunicazione al Municipio, al di sopra della quota di 600 mslm i riﬁuti naturali secchi prodotti sul
-posto e provenienti da boschi, campi, giardini e orti possono essere inceneriti all’aperto solo se generano
-poco fumo. Tale facoltà è esclusa nelle zone edificabili.
+Previa comunicazione al Municipio, al di sopra della quota di 600 m/slm i riﬁuti naturali secchi prodotti sul
+posto possono essere inceneriti all’aperto solo se generano poco fumo. Tale facoltà è esclusa nelle zone
+edificabili.
 3
 Il Municipio, su domanda, può concedere deroghe ai divieti stabiliti ai capoversi 1 e 2 per esigenze di
-natura sanitaria, ecologica o agricola.
+natura fitosanitaria o ecologica.
 4
 Il divieto di cui ai cpv. 1 e 2 non si applica ai fuochi all’aperto accesi con combustibile idoneo e destinati
 alla cottura di cibi, al riscaldamento delle persone, a scopi ricreativi o commemorativi, ad esercitazioni o ad
@@ -182,8 +182,8 @@ la multa ﬁno al massimo di fr. 20'000.--. La procedura è regolata dagli art. 
 comunale.
 Entrata in vigore
 Art. 12
-Ottenuta l’approvazione federale, 4)il presente regolamento è pubblicato nel Bollettino uﬃciale
-delle leggi e degli atti esecutivi ed entra in vigore5)contemporaneamente alla Legge cantonale di
+Ottenuta l’approvazione federale, 5)il presente regolamento è pubblicato nel Bollettino uﬃciale
+delle leggi e degli atti esecutivi ed entra in vigore6)contemporaneamente alla Legge cantonale di
 applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
 
 Pubblicato nel BU 2005, 347.
@@ -203,8 +203,12 @@ Art. introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
 
 4)
 
-Approvazione federale 28 settembre 2005 - BU 2005, 349.
+Art. modificato dal R 24.10.2006; in vigore dal 27.10.2006 - BU 2006, 460.
 
 5)
+
+Approvazione federale 28 settembre 2005 - BU 2005, 349.
+
+6)
 
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
