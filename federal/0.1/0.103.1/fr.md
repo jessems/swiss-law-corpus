@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels"
 lang: "fr"
-version: "2006-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-fr-pdf-a.pdf"
+version: "2006-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 21 février 2006)
+(Etat le 20 février 2007)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -483,9 +483,9 @@ la conférence sous les auspices de l’Organisation des Nations Unies. Tout ame
 
 RS 0.193.501
 
-Droits économiques, sociaux et culturels
-
 0.103.1
+
+Droits économiques, sociaux et culturels
 
 ment adopté par la majorité des Etats présents et votants à la conférence est soumis
 pour approbation à l’Assemblée générale des Nations Unies.
@@ -517,13 +517,7 @@ Art. 31
 certifiée conforme du présent Pacte à tous les Etats visés à l’art. 26.
 (Suivent les signatures)
 
-11
-
-0.103.1
-
-Droits de l’homme et libertés fondamentales
-
-Champ d’application le 13 janvier 20065
+Champ d’application le 27 octobre 20065
 Etats parties
 
 Ratification
@@ -538,6 +532,59 @@ Allemagne**
 Angola
 Argentine
 Arménie
+
+24 janvier
+4 octobre
+12 septembre
+17 décembre
+10 janvier
+8 août
+13 septembre
+
+5
+
+Entrée en vigueur
+
+1983 A
+1991 A
+1989
+1973
+1992 A
+1986
+1993 A
+
+24 avril
+4 janvier
+12 décembre
+3 janvier
+10 avril
+8 novembre
+13 décembre
+
+1983
+1992
+1989
+1976
+1992
+1986
+1993
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+
+11
+
+0.103.1
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
 Australie
 Autriche**
 Azerbaïdjan
@@ -569,13 +616,6 @@ Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 
-24 janvier
-4 octobre
-12 septembre
-17 décembre
-10 janvier
-8 août
-13 septembre
 10 décembre
 10 septembre
 13 août
@@ -607,19 +647,6 @@ Côte d’Ivoire
 29 novembre
 26 mars
 
-5
-
-12
-
-Entrée en vigueur
-
-1983 A
-1991 A
-1989
-1973
-1992 A
-1986
-1993 A
 1975
 1978
 1992 A
@@ -651,13 +678,6 @@ Entrée en vigueur
 1968
 1992 A
 
-24 avril
-4 janvier
-12 décembre
-3 janvier
-10 avril
-8 novembre
-13 décembre
 10 mars
 10 décembre
 13 novembre
@@ -689,13 +709,6 @@ Entrée en vigueur
 3 janvier
 26 juin
 
-1983
-1992
-1989
-1976
-1992
-1986
-1993
 1976
 1978
 1992
@@ -727,20 +740,6 @@ Entrée en vigueur
 1976
 1992
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-0.103.1
-
-Droits économiques, sociaux et culturels
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
 Croatie
 Danemark* **
 Djibouti
@@ -753,6 +752,76 @@ Espagne
 Estonie
 Ethiopie
 Finlande*
+
+12 octobre
+6 janvier
+5 novembre
+17 juin
+14 janvier
+30 novembre
+6 mars
+17 avril
+27 avril
+21 octobre
+11 juin
+19 août
+
+1992 S
+1972
+2002 A
+1993 A
+1982
+1979
+1969
+2001 A
+1977
+1991 A
+1993 A
+1975
+
+8 octobre
+3 janvier
+5 février
+17 septembre
+14 avril
+29 février
+3 janvier
+17 juillet
+27 juillet
+21 janvier
+11 septembre
+3 janvier
+
+1991
+1976
+2003
+1993
+1982
+1980
+1976
+2001
+1977
+1992
+1993
+1976
+
+12
+
+Entrée en vigueur
+
+0.103.1
+
+Droits économiques, sociaux et culturels
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
 France* **
 Gabon
 Gambie
@@ -768,6 +837,7 @@ Guyana
 Honduras
 Hongrie*
 Inde*
+Indonésie*
 Iran
 Iraq*
 Irlande*
@@ -777,25 +847,12 @@ Italie**
 Jamaïque
 Japon*
 Jordanie
+Kazakhstan
 Kenya*
 Kirghizistan
 Koweït*
 Lesotho
-Lettonie**
-Liban
 
-12 octobre
-6 janvier
-5 novembre
-17 juin
-14 janvier
-30 novembre
-6 mars
-17 avril
-27 avril
-21 octobre
-11 juin
-19 août
 4 novembre
 21 janvier
 29 décembre
@@ -811,6 +868,7 @@ Liban
 17 février
 17 janvier
 10 avril
+23 février
 24 juin
 25 janvier
 8 décembre
@@ -820,27 +878,12 @@ Liban
 3 octobre
 21 juin
 28 mai
+24 janvier
 1er mai
 7 octobre
 21 mai
 9 septembre
-14 avril
-3 novembre
 
-Entrée en vigueur
-
-1992 S
-1972
-2002 A
-1993 A
-1982
-1979
-1969
-2001 A
-1977
-1991 A
-1993 A
-1975
 1980 A
 1983 A
 1978 A
@@ -856,6 +899,7 @@ Entrée en vigueur
 1981
 1974
 1979 A
+2006 A
 1975
 1971
 1989
@@ -865,25 +909,12 @@ Entrée en vigueur
 1975
 1979
 1975
+2006
 1972 A
 1994 A
 1996 A
 1992 A
-1992 A
-1972 A
 
-8 octobre
-3 janvier
-5 février
-17 septembre
-14 avril
-29 février
-3 janvier
-17 juillet
-27 juillet
-21 janvier
-11 septembre
-3 janvier
 4 février
 21 avril
 29 mars
@@ -899,6 +930,7 @@ Entrée en vigueur
 17 mai
 3 janvier
 10 juillet
+23 mai
 3 janvier
 3 janvier
 8 mars
@@ -908,25 +940,12 @@ Entrée en vigueur
 3 janvier
 21 septembre
 3 janvier
+24 avril
 3 janvier
 7 janvier
 21 août
 9 décembre
-14 juillet
-3 janvier
 
-1991
-1976
-2003
-1993
-1982
-1980
-1976
-2001
-1977
-1992
-1993
-1976
 1981
 1983
 1979
@@ -942,6 +961,7 @@ Entrée en vigueur
 1981
 1976
 1979
+2006
 1976
 1976
 1990
@@ -951,13 +971,76 @@ Entrée en vigueur
 1976
 1979
 1976
+2006
 1976
 1995
 1996
 1992
+
+Lettonie**
+Liban
+Libéria
+Libye*
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar*
+Malawi
+Maldives
+Mali
+
+14 avril
+3 novembre
+22 septembre
+15 mai
+10 décembre
+20 novembre
+18 août
+18 janvier
+22 septembre
+22 décembre
+19 septembre
+16 juillet
+
+1992 A
+1972 A
+2004
+1970 A
+1998 A
+1991 A
+1983
+1994 S
+1971
+1993 A
+2006 A
+1974 A
+
+14 juillet
+3 janvier
+22 décembre
+3 janvier
+10 mars
+20 février
+18 novembre
+17 septembre
+3 janvier
+22 mars
+19 décembre
+3 janvier
+
 1992
 1976
-
+2004
+1976
+1999
+1992
+1983
+1991
+1976
+1994
+2006
+1976
 13
 
 0.103.1
@@ -971,15 +1054,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Libéria
-Libye*
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar*
-Malawi
-Mali
 Malte*
 Maroc
 Maurice
@@ -988,6 +1062,7 @@ Mexique*
 Moldova
 Monaco*
 Mongolie*
+Monténégro
 Namibie
 Népal
 Nicaragua
@@ -1001,6 +1076,7 @@ Panama
 Paraguay
 Pays-Bas* **
 Antilles néerlandaises
+Aruba
 Pérou
 Philippines
 Pologne
@@ -1009,20 +1085,7 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie*
-Royaume-Uni* **
-Bermudes
-Gibraltar
-Guernesey
 
-22 septembre
-15 mai
-10 décembre
-20 novembre
-18 août
-18 janvier
-22 septembre
-22 décembre
-16 juillet
 13 septembre
 3 mai
 12 décembre
@@ -1031,6 +1094,7 @@ Guernesey
 26 janvier
 28 août
 18 novembre
+23 octobre
 28 novembre
 14 mai
 12 mars
@@ -1044,6 +1108,7 @@ Guernesey
 10 juin
 11 décembre
 11 décembre
+30 décembre
 28 avril
 7 juin
 18 mars
@@ -1052,24 +1117,7 @@ Guernesey
 4 janvier
 22 février
 9 décembre
-20 mai
-20 mai
-20 mai
-20 mai
 
-14
-
-Entrée en vigueur
-
-2004
-1970 A
-1998 A
-1991 A
-1983
-1994 S
-1971
-1993 A
-1974 A
 1990
 1979
 1973 A
@@ -1078,6 +1126,7 @@ Entrée en vigueur
 1993 A
 1997
 1974
+2006 S
 1994 A
 1991 A
 1980 A
@@ -1091,6 +1140,7 @@ Entrée en vigueur
 1992 A
 1978
 1978
+1985
 1978
 1974
 1977
@@ -1099,20 +1149,7 @@ Entrée en vigueur
 1978 A
 1993 S
 1974
-1976
-1976
-1976
-1976
 
-22 décembre
-3 janvier
-10 mars
-20 février
-18 novembre
-17 septembre
-3 janvier
-22 mars
-3 janvier
 13 décembre
 3 août
 3 janvier
@@ -1121,6 +1158,7 @@ Entrée en vigueur
 26 avril
 28 novembre
 3 janvier
+3 juin
 28 février
 14 août
 12 juin
@@ -1134,6 +1172,7 @@ Entrée en vigueur
 10 septembre
 11 mars
 11 mars
+1er janvier
 28 juillet
 3 janvier
 18 juin
@@ -1142,20 +1181,7 @@ Entrée en vigueur
 4 avril
 1er janvier
 3 janvier
-20 août
-20 août
-20 août
-20 août
 
-2004
-1976
-1999
-1992
-1983
-1991
-1976
-1994
-1976
 1990
 1979
 1976
@@ -1164,6 +1190,7 @@ Entrée en vigueur
 1993
 1997
 1976
+2006
 1995
 1991
 1980
@@ -1177,6 +1204,7 @@ Entrée en vigueur
 1992
 1979
 1979
+1986
 1978
 1976
 1977
@@ -1185,10 +1213,75 @@ Entrée en vigueur
 1978
 1993
 1976
+
+Royaume-Uni* **
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques*
+Jersey
+
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+20 mai
+
 1976
 1976
 1976
 1976
+1976
+1976
+1976
+
+20 août
+20 août
+20 août
+20 août
+20 août
+20 août
+20 août
+
+1976
+1976
+1976
+1976
+1976
+1976
+1976
+
+20 mai
+20 mai
+20 mai
+20 mai
+
+1976
+1976
+1976
+1976
+
+20 août
+20 août
+20 août
+20 août
+
+1976
+1976
+1976
+1976
+
+14
+
+Entrée en vigueur
 
 0.103.1
 
@@ -1203,136 +1296,74 @@ succession (S)
 
 Entrée en vigueur
 
-Ile de Man
-Iles Cayman
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
-Iles Turques et Caïques
-Iles Vierges britanniques*
-Jersey
 Montserrat
+20 mai
 Sainte-Hélène et
-dépendances (Ascension
-et Tristan da Cunha)
+dépendances (Ascension et
+Tristan da Cunha)
+20 mai
 Russie
-Rwanda*
-Saint-Marin
-Saint-Vincent-et-les
-Grenadines
-Salomon, Iles
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Slovaquie
-Slovénie
-Somalie
-Soudan
-Sri Lanka
-Suède**
-Suisse
-Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande*
-Timor-Leste
-Togo
-Trinité-et-Tobago*
-Tunisie
-Turkménistan
-Turquie*
-
-20 mai
-20 mai
-20 mai
-
-1976
-1976
-1976
-
-20 août
-20 août
-20 août
-
-1976
-1976
-1976
-
-20 mai
-20 mai
-20 mai
-20 mai
-20 mai
-
-1976
-1976
-1976
-1976
-1976
-
-20 août
-20 août
-20 août
-20 août
-20 août
-
-1976
-1976
-1976
-1976
-1976
-
-20 mai
 16 octobre
+Rwanda*
 16 avril
+Saint-Marin
 18 octobre
+Saint-Vincent-et-les Grenadines 9 novembre
+Salomon, Iles
+17 mars
+Sénégal
+13 février
+Serbie
+12 mars
+Seychelles
+5 mai
+Sierra Leone
+23 août
+Slovaquie
+28 mai
+Slovénie
+6 juillet
+Somalie
+24 janvier
+Soudan
+18 mars
+Sri Lanka
+11 juin
+Suède**
+6 décembre
+Suisse
+18 juin
+Suriname
+28 décembre
+Swaziland
+26 mars
+Syrie*
+21 avril
+Tadjikistan
+4 janvier
+Tanzanie
+11 juin
+Tchad
+9 juin
+Thaïlande*
+5 septembre
+Timor-Leste
+16 avril
+Togo
+24 mai
+Trinité-et-Tobago*
+8 décembre
+
+1976
+
+20 août
+
+1976
 
 1976
 1973
 1975 A
 1985 A
-
-20 août
-3 janvier
-3 janvier
-18 janvier
-
-1976
-1976
-1976
-1986
-
-9 novembre
-17 mars
-13 février
-12 mars
-5 mai
-23 août
-28 mai
-6 juillet
-24 janvier
-18 mars
-11 juin
-6 décembre
-18 juin
-28 décembre
-26 mars
-21 avril
-4 janvier
-11 juin
-9 juin
-5 septembre
-16 avril
-24 mai
-8 décembre
-18 mars
-1er mai
-23 septembre
-
 1981 A
 1982 S
 1978
@@ -1356,10 +1387,11 @@ Turquie*
 2003 A
 1984 A
 1978 A
-1969
-1997 A
-2003
 
+20 août
+3 janvier
+3 janvier
+18 janvier
 9 février
 7 juillet
 13 mai
@@ -1383,10 +1415,11 @@ Turquie*
 16 juillet
 24 août
 8 mars
-3 janvier
-1er août
-23 décembre
 
+1976
+1976
+1976
+1986
 1982
 1978
 1978
@@ -1410,23 +1443,10 @@ Turquie*
 2003
 1984
 1979
-1976
-1997
-2003
 
-15
-
-0.103.1
-
-Droits de l’homme et libertés fondamentales
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Tunisie
+Turkménistan
+Turquie*
 Ukraine*
 Uruguay
 Venezuela
@@ -1435,21 +1455,9 @@ Yémen*
 Zambie*
 Zimbabwe
 
-12 novembre
-1er avril
-10 mai
-24 septembre
-9 février
-10 avril
-13 mai
-
-*
-**
-
-16
-
-Entrée en vigueur
-
+1969
+1997 A
+2003
 1973
 1970
 1978
@@ -1459,6 +1467,9 @@ Entrée en vigueur
 1991 A
 
 3 janvier
+1er août
+23 décembre
+3 janvier
 3 janvier
 10 août
 24 décembre
@@ -1467,6 +1478,9 @@ Entrée en vigueur
 13 août
 
 1976
+1997
+2003
+1976
 1976
 1978
 1982
@@ -1474,7 +1488,40 @@ Entrée en vigueur
 1984
 1991
 
+*
+
+18 mars
+1er mai
+23 septembre
+12 novembre
+1er avril
+10 mai
+24 septembre
+9 février
+10 avril
+13 mai
+
 Réserves et déclarations.
+
+15
+
+0.103.1
+
+Etats parties
+
+**
+
+16
+
+Droits de l’homme et libertés fondamentales
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:

@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2006-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-it-pdf-a.pdf"
+version: "2006-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 21 febbraio 2006)
+(Stato 20 febbraio 2007)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni Unite3,
@@ -527,7 +527,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 13 gennaio 20066
+Campo d’applicazione il 27 ottobre 20066
 Stati partecipanti
 
 Ratifica
@@ -561,6 +561,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina*
@@ -571,7 +572,6 @@ Colombia
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
 
 24 gennaio
 1983 A
@@ -614,6 +614,8 @@ Corea (Sud)
 1976 A
 6 agosto
 1993 A
+22 febbraio
+1993 S
 9 giugno
 1995 A
 10 febbraio
@@ -631,8 +633,6 @@ Corea (Sud)
 1983 A
 1° novembre 1976 A
 14 settembre 1981 A
-10 aprile
-1990 A
 
 24 aprile
 4 gennaio
@@ -658,6 +658,7 @@ Corea (Sud)
 27 settembre
 19 agosto
 6 novembre
+1° gennaio
 9 settembre
 3 gennaio
 27 giugno
@@ -668,7 +669,6 @@ Corea (Sud)
 5 gennaio
 1° febbraio
 14 dicembre
-10 luglio
 
 6
 
@@ -698,6 +698,7 @@ Corea (Sud)
 1984
 1976
 1993
+1993
 1995
 1976
 2001
@@ -708,10 +709,9 @@ Corea (Sud)
 1984
 1977
 1981
-1990
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.103.1
 
@@ -724,11 +724,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Danimarca* **
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto*
 El Salvador
@@ -756,21 +758,21 @@ Guinea-Bissau
 Guyana
 Honduras
 India*
+Indonesia*
 Iran
 Iraq*
 Irlanda*
 Islanda
 Israele
 Italia**
-Kenya*
-Kirghizistan
-Kuwait*
 
+10 aprile
 29 novembre
 26 marzo
 12 ottobre
 6 gennaio
 17 giugno
+4 gennaio
 6 marzo
 14 gennaio
 30 novembre
@@ -798,23 +800,23 @@ Kuwait*
 15 febbraio
 17 febbraio
 10 aprile
+23 febbraio
 24 giugno
 25 gennaio
 8 dicembre
 22 agosto
 3 ottobre
 15 settembre
-1° maggio
-7 ottobre
-21 maggio
 
 Entrata in vigore
 
+1990 A
 1968
 1992 A
 1992 S
 1972
 1993 A
+1978 A
 1969
 1982
 1979
@@ -842,21 +844,21 @@ Entrata in vigore
 1977
 1981
 1979 A
+2006 A
 1975
 1971
 1989
 1979
 1991
 1978
-1972 A
-1994 A
-1996 A
 
+10 luglio
 3 gennaio
 26 giugno
 8 ottobre
 3 gennaio
 17 settembre
+4 aprile
 3 gennaio
 14 aprile
 29 febbraio
@@ -884,21 +886,21 @@ Entrata in vigore
 15 maggio
 17 maggio
 10 luglio
+23 maggio
 3 gennaio
 3 gennaio
 8 marzo
 22 novembre
 3 gennaio
 15 dicembre
-3 gennaio
-7 gennaio
-21 agosto
 
+1990
 1976
 1992
 1991
 1976
 1993
+1978
 1976
 1982
 1980
@@ -926,15 +928,13 @@ Entrata in vigore
 1977
 1981
 1979
+2006
 1976
 1976
 1990
 1979
 1992
 1978
-1976
-1995
-1996
 
 13
 
@@ -949,6 +949,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakistan
+Kenya*
+Kirghizistan
+Kuwait*
 Lesotho
 Lettonia**
 Libano
@@ -960,6 +964,7 @@ Lussemburgo
 Macedonia
 Madagascar*
 Malawi
+Maldive
 Mali
 Malta*
 Marocco
@@ -969,6 +974,7 @@ Messico*
 Moldova
 Monaco*
 Mongolia*
+Montenegro
 Namibia
 Nepal
 Nicaragua
@@ -978,19 +984,17 @@ Norvegia* **
 Nuova Zelanda*
 Paesi Bassi* **
 Antille olandesi
+Aruba
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo**
-Regno Unito* **
-Bermuda
-Gibilterra
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)
-Guernesey
-Isola di Man
 
+24 gennaio
+1° maggio
+7 ottobre
+21 maggio
 9 settembre
 14 aprile
 3 novembre
@@ -1002,6 +1006,7 @@ Isola di Man
 18 gennaio
 22 settembre
 22 dicembre
+19 settembre
 16 luglio
 13 settembre
 3 maggio
@@ -1011,6 +1016,7 @@ Isola di Man
 26 gennaio
 28 agosto
 18 novembre
+23 ottobre
 28 novembre
 14 maggio
 12 marzo
@@ -1020,15 +1026,21 @@ Isola di Man
 28 dicembre
 11 dicembre
 11 dicembre
+30 dicembre
 8 marzo
 10 giugno
 28 aprile
 18 marzo
 31 luglio
-20 maggio
-20 maggio
-20 maggio
 
+14
+
+Entrata in vigore
+
+2006
+1972 A
+1994 A
+1996 A
 1992 A
 1992 A
 1972 A
@@ -1040,6 +1052,7 @@ Isola di Man
 1994 S
 1971
 1993 A
+2006 A
 1974 A
 1990
 1979
@@ -1049,6 +1062,7 @@ Isola di Man
 1993 A
 1997
 1974
+2006 S
 1994 A
 1991 A
 1980 A
@@ -1058,15 +1072,17 @@ Isola di Man
 1978
 1978
 1978
+1985
 1977
 1992 A
 1978
 1977
 1978
-1976
-1976
-1976
 
+24 aprile
+3 gennaio
+7 gennaio
+21 agosto
 9 dicembre
 14 luglio
 3 gennaio
@@ -1078,6 +1094,7 @@ Isola di Man
 17 settembre
 3 gennaio
 22 marzo
+19 dicembre
 3 gennaio
 13 dicembre
 3 agosto
@@ -1087,6 +1104,7 @@ Isola di Man
 26 aprile
 28 novembre
 3 gennaio
+3 giugno
 28 febbraio
 14 agosto
 12 giugno
@@ -1096,15 +1114,17 @@ Isola di Man
 28 marzo
 11 marzo
 11 marzo
+1° gennaio
 8 giugno
 10 settembre
 28 luglio
 18 giugno
 31 ottobre
-20 agosto
-20 agosto
-20 agosto
 
+2006
+1976
+1995
+1996
 1992
 1992
 1976
@@ -1116,6 +1136,7 @@ Isola di Man
 1991
 1976
 1994
+2006
 1976
 1990
 1979
@@ -1125,6 +1146,7 @@ Isola di Man
 1993
 1997
 1976
+2006
 1995
 1991
 1980
@@ -1134,34 +1156,12 @@ Isola di Man
 1979
 1979
 1979
+1986
 1977
 1992
 1978
 1977
 1978
-1976
-1976
-1976
-
-20 maggio
-20 maggio
-20 maggio
-
-1976
-1976
-1976
-
-20 agosto
-20 agosto
-20 agosto
-
-1976
-1976
-1976
-
-14
-
-Entrata in vigore
 
 0.103.1
 
@@ -1174,6 +1174,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito* **
+20 maggio
+Bermuda
+20 maggio
+Gibilterra
+20 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
+20 maggio
+Guernesey
+20 maggio
+Isola di Man
+20 maggio
 Isole Caimane
 20 maggio
 Isole Falkland
@@ -1186,18 +1199,14 @@ Jersey
 20 maggio
 Montserrat
 20 maggio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-20 maggio
+Sant’Elena e dipendenze (Ascen20 maggio
+sion e Tristan da Cunha)
 Rep. Centrafricana
 8 maggio
-Repubblica Ceca
-22 febbraio
-Repubblica Dominicana
-4 gennaio
 Romania*
 9 dicembre
-16 aprile
 Ruanda*
+16 aprile
 Russia
 16 ottobre
 Saint Vincent e Grenadine
@@ -1210,7 +1219,7 @@ Seicelle
 5 maggio
 Senegal
 13 febbraio
-Serbia e Montenegro
+Serbia
 12 marzo
 Sierra Leone
 23 agosto
@@ -1244,22 +1253,27 @@ Thailandia*
 5 settembre
 Timor-Leste
 16 aprile
-Togo
-24 maggio
-Trinidad e Tobago*
-8 dicembre
-Tunisia
-18 marzo
-Turchia*
-23 settembre
-Turkmenistan
-1° maggio
 
 Entrata in vigore
 
 1976
 1976
 1976
+
+20 agosto
+20 agosto
+20 agosto
+
+1976
+1976
+1976
+
+1976
+1976
+1976
+1976
+1976
+1976
 1976
 1976
 1976
@@ -1270,7 +1284,13 @@ Entrata in vigore
 20 agosto
 20 agosto
 20 agosto
+20 agosto
+20 agosto
+20 agosto
 
+1976
+1976
+1976
 1976
 1976
 1976
@@ -1280,8 +1300,6 @@ Entrata in vigore
 
 1976
 1981 A
-1993 S
-1978 A
 1974
 1975 A
 1973
@@ -1307,16 +1325,9 @@ Entrata in vigore
 1976 A
 1999 A
 2003 A
-1984 A
-1978 A
-1969
-2003
-1997 A
 
 20 agosto
 8 agosto
-1° gennaio
-4 aprile
 3 gennaio
 3 gennaio
 3 gennaio
@@ -1342,16 +1353,9 @@ Entrata in vigore
 11 settembre
 5 dicembre
 16 luglio
-24 agosto
-8 marzo
-3 gennaio
-23 dicembre
-1° agosto
 
 1976
 1981
-1993
-1978
 1976
 1976
 1976
@@ -1377,11 +1381,6 @@ Entrata in vigore
 1976
 1999
 2003
-1984
-1979
-1976
-2003
-1997
 
 15
 
@@ -1396,6 +1395,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Togo
+Trinidad e Tobago*
+Tunisia
+Turchia*
+Turkmenistan
 Ucraina*
 Uganda
 Ungheria*
@@ -1407,6 +1411,11 @@ Yemen*
 Zambia*
 Zimbabwe
 
+24 maggio
+8 dicembre
+18 marzo
+23 settembre
+1° maggio
 12 novembre
 21 gennaio
 17 gennaio
@@ -1425,6 +1434,11 @@ Zimbabwe
 
 Entrata in vigore
 
+1984 A
+1978 A
+1969
+2003
+1997 A
 1973
 1987 A
 1974
@@ -1436,6 +1450,11 @@ Entrata in vigore
 1984 A
 1991 A
 
+24 agosto
+8 marzo
+3 gennaio
+23 dicembre
+1° agosto
 3 gennaio
 21 aprile
 3 gennaio
@@ -1447,6 +1466,11 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+1984
+1979
+1976
+2003
+1997
 1976
 1987
 1976
@@ -1461,6 +1485,6 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Obiezioni.
 Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. I testi francese e
-inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
+inglese si possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.

@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2006-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20060113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20060113-de-pdf-a.pdf"
+version: "2006-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20061027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20061027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 21. Februar 2006)
+(Stand am 20. Februar 2007)
 
 Die Vertragsstaaten dieses Paktes
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -489,7 +489,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 13. Januar 20066
+Geltungsbereich am 27. Oktober 20066
 Vertragsstaaten
 
 Ratifikation
@@ -676,7 +676,7 @@ Finnland**
 12
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.103.1
 
@@ -704,6 +704,7 @@ Guinea-Bissau
 Guyana
 Honduras
 Indien*
+Indonesien*
 Irak*
 Iran
 Irland*
@@ -718,6 +719,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Kenia*
 Kirgisistan
 Kolumbien
@@ -732,8 +734,6 @@ Lettland**
 Libanon
 Liberia
 Libyen*
-Liechtenstein
-Litauen
 
 4. November 1980 B
 21. Januar
@@ -757,6 +757,8 @@ Litauen
 1981
 10. April
 1979 B
+23. Februar
+2006 B
 25. Januar
 1971
 24. Juni
@@ -783,6 +785,8 @@ Litauen
 1976 B
 6. August
 1993 B
+24. Januar
+2006
 1. Mai
 1972 B
 7. Oktober
@@ -806,8 +810,6 @@ Litauen
 22. September 2004
 15. Mai
 1970 B
-10. Dezember 1998 B
-20. November 1991 B
 
 4. Februar
 1981
@@ -833,6 +835,8 @@ Litauen
 1981
 10. Juli
 1979
+23. Mai
+2006
 3. Januar
 1976
 3. Januar
@@ -856,6 +860,8 @@ Litauen
 19. August
 1976
 6. November 1993
+24. April
+2006
 3. Januar
 1976
 7. Januar
@@ -881,10 +887,6 @@ Litauen
 22. Dezember 2004
 3. Januar
 1976
-10. März
-1999
-20. Februar
-1992
 
 13
 
@@ -901,9 +903,12 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar*
 Malawi
+Malediven
 Mali
 Malta*
 Marokko
@@ -914,11 +919,13 @@ Mexiko*
 Moldau
 Monaco*
 Mongolei*
+Montenegro
 Namibia
 Nepal
-Neuseeland* a
+Neuseeland*
 Nicaragua
 Niederlande* **
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -929,26 +936,24 @@ Paraguay
 Peru
 Philippinen
 Polen
-Portugal* **
+Portugal**
 Ruanda*
 Rumänien*
 Russland
 Salomoninseln
 Sambia*
 San Marino
-Schweden**
+Schweden* **
 Schweiz
 Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Simbabwe
-Slowakei
 
+10. Dezember 1998 B
+20. November 1991 B
 18. August
 1983
 22. September 1971
 22. Dezember 1993 B
+19. September 2006 B
 16. Juli
 1974 B
 13. September 1990
@@ -965,6 +970,8 @@ Slowakei
 28. August
 1997
 18. November 1974
+23. Oktober
+2006 N
 28. November 1994 B
 14. Mai
 1991 B
@@ -972,6 +979,7 @@ Slowakei
 12. März
 1980 B
 11. Dezember 1978
+30. Dezember 1985
 11. Dezember 1978
 7. März
 1986 B
@@ -1007,22 +1015,17 @@ Slowakei
 1992 B
 13. Februar
 1978
-12. März
-2001 N
-5. Mai
-1992 B
-23. August
-1996 B
-13. Mai
-1991 B
-28. Mai
-1993 N
 
+10. März
+1999
+20. Februar
+1992
 18. November 1983
 3. Januar
 1976
 22. März
 1994
+19. Dezember 2006
 3. Januar
 1976
 13. Dezember 1990
@@ -1040,6 +1043,8 @@ Slowakei
 28. November 1997
 3. Januar
 1976
+3. Juni
+2006
 28. Februar
 1995
 14. August
@@ -1050,6 +1055,8 @@ Slowakei
 1980
 11. März
 1979
+1. Januar
+1986
 11. März
 1979
 7. Juni
@@ -1087,15 +1094,6 @@ Slowakei
 18. September 1992
 13. Mai
 1978
-27. April
-1992
-5. August
-1992
-23. November 1996
-13. August
-1991
-1. Januar
-1993
 
 14
 
@@ -1110,124 +1108,137 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Slowenien
-6. Juli
-1992 N
-Somalia
-24. Januar
-1990 B
-Spanien**
-27. April
-1977
-Sri Lanka
-11. Juni
-1980 B
-St. Vincent und die Grenadinen
-9. November 1981 B
-Sudan
-18. März
-1986 B
-Suriname
-28. Dezember 1976 B
-Swasiland
-26. März
-2004 B
-Syrien*
-21. April
-1969 B
-Tadschikistan
-4. Januar
-1999 B
-Tansania
-11. Juni
-1976 B
-Thailand*
-5. September 1999 B
-Timor-Leste
-16. April
-2003 B
-Togo
-24. Mai
-1984 B
-Trinidad und Tobago*
-8. Dezember 1978 B
-Tschad
-9. Juni
-1995 B
-Tschechische Republik
-22. Februar
-1993 N
-Tunesien
-18. März
-1969
-Türkei*
-23. September 2003
-Turkmenistan
-1. Mai
-1997 B
-Uganda
-21. Januar
-1987 B
-Ukraine*
-12. November 1973
-Ungarn*
-17. Januar
-1974
-Uruguay
-1. April
-1970
-Usbekistan
-28. September 1995 B
-Venezuela
-10. Mai
-1978
-Vereinigtes Königreich* **
-20. Mai
-1976
-Bermudas
-20. Mai
-1976
-Britische Jungferninseln*
-20. Mai
-1976
-Falklandinseln
-20. Mai
-1976
-Gibraltar
-20. Mai
-1976
-Guernsey
-20. Mai
-1976
-Insel Man
-20. Mai
-1976
-Jersey
-20. Mai
-1976
-Kaimaninseln
-20. Mai
-1976
-Montserrat
-20. Mai
-1976
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-20. Mai
-1976
-St. Helena und Nebengebiete (Ascension und Tristan da Cunha) 20. Mai
-1976
-Turks- und Caicosinseln
-20. Mai
-1976
-Vietnam*
-24. September 1982 B
-Zentralafrikanische Republik
-8. Mai
-1981 B
-
 Inkrafttreten
 
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Somalia
+Spanien**
+Sri Lanka
+St. Vincent und die Grenadinen
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
+Timor-Leste
+Togo
+Trinidad und Tobago*
+Tschad
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Uganda
+Ukraine*
+Ungarn*
+Uruguay
+Usbekistan
+Venezuela
+Vereinigtes Königreich* **
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey*
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+
+12. März
+2001 N
+5. Mai
+1992 B
+23. August
+1996 B
+13. Mai
+1991 B
+28. Mai
+1993 N
+6. Juli
+1992 N
+24. Januar
+1990 B
+27. April
+1977
+11. Juni
+1980 B
+9. November 1981 B
+18. März
+1986 B
+28. Dezember 1976 B
+26. März
+2004 B
+21. April
+1969 B
+4. Januar
+1999 B
+11. Juni
+1976 B
+5. September 1999 B
+16. April
+2003 B
+24. Mai
+1984 B
+8. Dezember 1978 B
+9. Juni
+1995 B
+22. Februar
+1993 N
+18. März
+1969
+23. September 2003
+1. Mai
+1997 B
+21. Januar
+1987 B
+12. November 1973
+17. Januar
+1974
+1. April
+1970
+28. September 1995 B
+10. Mai
+1978
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+20. Mai
+1976
+
+27. April
+1992
+5. August
+1992
+23. November 1996
+13. August
+1991
+1. Januar
+1993
 25. Juni
 1991
 24. April
@@ -1294,9 +1305,45 @@ Inkrafttreten
 1976
 20. August
 1976
+
+20. Mai
+
 20. August
 
 1976
+
+1976
+
+15
+
+0.103.1
+
+Vertragsstaaten
+
+Menschenrechte und Grundfreiheiten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+St. Helena und Nebengebiete (Ascension und Tristan da Cunha) 20. Mai
+1976
+Turks- und Caicosinseln
+20. Mai
+1976
+Vietnam*
+24. September 1982 B
+Zentralafrikanische Republik
+8. Mai
+1981 B
+Zypern**
+2. April
+1969
+* Vorbehalte und Erklärungen.
+** Einwendungen.
+
+Inkrafttreten
 
 20. August
 1976
@@ -1305,33 +1352,7 @@ Inkrafttreten
 24. Dezember 1982
 8. August
 1981
-
-15
-
-0.103.1
-
-Menschenrechte und Grundfreiheiten
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Zypern**
-
-2. April
-
-* Vorbehalte und Erklärungen
-** Einwendungen
-
-Inkrafttreten
-
-1969
-
 3. Januar
-
 1976
 
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
