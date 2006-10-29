@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.10"
 title: "Loi sur l'aide aux institutions de santé"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/59018/fr"
+version: "2006-10-30"
+source: "https://www.lexfind.ch/tolv/59020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11177"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur l'aide aux institutions de santé (LAIS)
 
 Etat au
-er
-1 janvier 2005
+30 octobre 2006
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -31,12 +30,13 @@ Dispositions générales
 But
 a) en général
 
-Article premier L'aide aux institutions de santé (ci-après: l'aide) est destinée
-à soutenir financièrement et techniquement, dans l'accomplissement des
-tâches qui leur sont dévolues selon la planification, les services de prévention,
-de conseil, d'aide et de soins à domicile, les autres services extrahospitaliers,
-les hôpitaux, les institutions parahospitalières, les autres institutions et les
-établissements de formation, au sens de la loi de santé, du 6 février 19951).
+Article premier1) L'aide aux institutions de santé (ci-après: l'aide) est
+destinée à soutenir financièrement et techniquement, dans l'accomplissement
+des tâches qui leur sont dévolues selon la planification, les services de
+prévention, de conseil, l'établissement de maintien à domicile, les autres
+services extrahospitaliers, les hôpitaux, les institutions parahospitalières, les
+autres institutions et les établissements de formation, au sens de la loi de
+santé, du 6 février 19952).
 
 b) cas particulier
 
@@ -67,19 +67,21 @@ Bénéficiaires
 Art. 5 Le Conseil d'Etat désigne, parmi les institutions d'utilité publique et les
 établissements de formation, ceux qui bénéficient de l'aide.
 
+FO 1996 No 26
+1)
+Teneur selon L du 6 septembre 2006 (FO 2006 N° 69)
+2)
+RSN 800.1
+
+1
+
+802.10
 CHAPITRE 2
 Subsides d'exploitation
 Principe
 
 Art. 6 1Des subsides d'exploitation sont accordés aux institutions d'utilité
 publique qui satisfont aux exigences de la loi de santé et dont les recettes,
-FO 1996 No 26
-1)
-RSN 800.1
-
-1
-
-802.10
 sans la participation des pouvoirs publics, ne couvrent pas entièrement les
 charges d'exploitation.
 2
@@ -143,6 +145,10 @@ financier facultatif ou obligatoire.
 
 Les plans et devis des projets faisant l'objet d'une demande de subvention
 doivent être au préalable soumis au Conseil d'Etat.
+
+2
+
+802.10
 Réserves
 
 Art. 13 1L'octroi des subventions peut être subordonné à certaines conditions
@@ -152,9 +158,6 @@ ou obligations particulières.
 Les montants versés en application d'autres législations sont déduits des
 subventions accordées en vertu de la présente loi.
 
-2
-
-802.10
 CHAPITRE 4
 Conventions tarifaires
 Participation de
@@ -169,7 +172,7 @@ CHAPITRE 5
 Dispositions financières
 Principe
 
-Art. 152) 1Les subsides d'exploitation (indemnités) accordés aux institutions
+Art. 153) 1Les subsides d'exploitation (indemnités) accordés aux institutions
 d'utilité publique en application des articles 6 à 8 de la présente loi sont à la
 charge de l'Etat.
 2
@@ -180,7 +183,7 @@ de la présente loi sont également à la charge de l'Etat.
 Subsides
 d'exploitation
 
-Art. 163) 1Les subsides d'exploitation (indemnités) dont le paiement incombe
+Art. 164) 1Les subsides d'exploitation (indemnités) dont le paiement incombe
 à l'Etat sont couverts par des crédits portés au budget de fonctionnement de
 l'Etat.
 2
@@ -188,7 +191,7 @@ l'Etat.
 Ils sont payés au cours de l'exercice qui suit celui auquel ils se rapportent.
 
 Subventions de
-construction4)
+construction5)
 
 Art. 17 Les subventions de construction accordées aux établissements de
 formation sont couvertes par des crédits d'engagement.
@@ -196,9 +199,9 @@ formation sont couvertes par des crédits d'engagement.
 Part des
 communes
 
-Art. 185)
-Art. 196)
-Art. 207)
+Art. 186)
+Art. 197)
+Art. 208)
 
 CHAPITRE 6
 Dispositions transitoires et finales
@@ -207,12 +210,6 @@ transitoire
 
 Art. 21 En 1996 et 1997, les subsides d'exploitation mentionnés à l'article 15,
 alinéa 1, lettre b, seront supportés à raison de:
-– 65% par l'Etat;
-– 35% par l'ensemble des communes.
-
-Abrogation du droit Art. 22
-antérieur
-2)
 3)
 4)
 5)
@@ -220,19 +217,23 @@ antérieur
 7)
 8)
 
-La loi sur l'aide hospitalière, du 22 novembre 19678), est abrogée.
-
 Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 Teneur selon L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 Abrogé par L du 1er septembre 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 Abrogé par L du 21 mars 2000 (RSN 631.0) avec effet au 1er janvier 2001
-RLN III 869
 
 3
 
 802.10
+– 65% par l'Etat;
+– 35% par l'ensemble des communes.
+Abrogation du droit Art. 22
+antérieur
+
+La loi sur l'aide hospitalière, du 22 novembre 19679), est abrogée.
+
 Référendum
 
 Art. 23 La présente loi est soumise au référendum facultatif.
@@ -248,4 +249,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 29 mai 1996.
 L'entrée en vigueur est fixée avec effet au 1er juin 1996.
 
+9)
+
 4
+
+RLN III 869
