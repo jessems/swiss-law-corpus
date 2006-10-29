@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.11"
 title: "Décret portant sur les établissements scolaires de la formation professionnelle"
 lang: "fr"
-version: "2005-08-15"
-source: "https://www.lexfind.ch/tolv/54417/fr"
+version: "2006-10-30"
+source: "https://www.lexfind.ch/tolv/54420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10229"
 format: "pdf"
 ---
@@ -18,19 +18,31 @@ Décret
 portant sur les établissements scolaires
 de la formation professionnelle
 
+Etat au
+30 octobre 2006
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 15 décembre 2004,
 décrète:
 
-Article premier Les établissements scolaires de la formation professionnelle
-sont les suivants:
+Article premier1) Les
+établissements
+professionnelle sont les suivants:
+
+scolaires
+
+de
+
+la
+
+formation
+
 a) le Centre cantonal de formation professionnelle des métiers du bâtiment
 (CPMB);
 b) le Centre cantonal professionnel du Littoral neuchâtelois (CPLN);
 c) l'Ecole supérieure de commerce du Lycée Jean-Piaget (LJP);
 d) le Centre interrégional de formation des Montagnes neuchâteloises
-(CIFOM);
-e) le Centre Pierre-Coullery (CPC).
+(CIFOM).
 Art. 2 1Le Grand Conseil est compétent pour créer de nouveaux
 établissements scolaires au sens de l'article premier ou d'en supprimer.
 2
@@ -65,5 +77,7 @@ Décret promulgué par le Conseil d'Etat le 27 avril 2005.
 L'entrée en vigueur est fixée avec effet au 15 août 2005.
 
 FO 2005 No 19
+1)
+Teneur selon D du 6 septembre 2006 (FO 2006 N° 69)
 
 1
