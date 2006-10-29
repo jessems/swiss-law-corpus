@@ -4,8 +4,8 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV)"
 lang: "de"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20040501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20040501-de-pdf-a.pdf"
+version: "2006-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20061030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,17 @@ Verordnung des EJPD
 
 941.213
 
-vom 16. April 2004 (Stand am 27. April 2004)
+vom 16. April 2004 (Stand am 24. Oktober 2006)
 
 Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über das
-Messwesen
-und die Artikel 5, 7–9 und 27 der Eichverordnung vom 17. Dezember 19842
+gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über
+das Messwesen
+und die Artikel 5 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung
+vom 15. Februar 20062,
 sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19953 über
 die technischen Handelshemmnisse
-und des Abkommens vom 21. Juni 19994 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige
-Anerkennung von Konformitätsbewertungen,
+und des Abkommens vom 21. Juni 19994 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung
+von Konformitätsbewertungen,5
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -49,7 +49,7 @@ b.
 
 Bestimmung der Masse beim Wägen von Patienten und Patientinnen im
 Rahmen der ärztlichen Überwachung, Untersuchung und Behandlung, bei
-der Herstellung von Heilmitteln in Apotheken auf Grund ärztlicher Verschreibung und bei Analysen in medizinischen und pharmazeutischen Laboratorien;
+der Herstellung von Heilmitteln in Apotheken auf Grund ärztlicher Ver-
 
 AS 2004 2093
 1
@@ -60,15 +60,19 @@ SR 941.210
 SR 946.51
 4
 SR 0.946.526.81
+5
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 1
 
 941.213
+
+Handel
+
+schreibung und bei Analysen in medizinischen und pharmazeutischen Laboratorien;
 c.
 
 Art. 3
-
-Handel
 
 Bestimmung des Preises entsprechend der Masse für den Verkauf in offenen
 Verkaufsstellen und bei der Herstellung von Fertigpackungen.
@@ -115,7 +119,7 @@ Tonne
 Metrisches Karat
 Art. 5
 
-(µg)
+(μg)
 (mg)
 (g)
 (kg)
@@ -168,8 +172,8 @@ nach Anhang 1 Ziffer 2
 dürfen nur für das Wägen von mineralischen Baustoffen, Abfällen, Abbruchmaterial
 und Kehricht verwendet werden.
 2 In anderen Fällen dürfen Waagen der Genauigkeitsklasse
-nur mit Bewilligung des Bundesamts für Metrologie und Akkreditierung (Bundesamt) verwendet
-werden. Das Bundesamt kann die Bewilligung namentlich im Bereich der Verkehrsüberwachung oder im Handel mit billigen Massengütern erteilen.
+nur mit Bewilligung des Bundesamts für Metrologie (Bundesamt) verwendet werden. Das Bundesamt kann die Bewilligung namentlich im Bereich der Verkehrsüberwachung oder im
+Handel mit billigen Massengütern erteilen.6
 
 2. Abschnitt: Inverkehrbringen
 Art. 7
@@ -193,7 +197,8 @@ Konformitätsbewertungsverfahren
 
 1 Die Konformität der nichtselbsttätigen Waagen mit den grundlegenden Anforde-
 
-rungen wird nach Wahl des Gesuchstellers nach einem der beiden folgenden Verfahren bewertet und bescheinigt:
+rungen wird nach Wahl die Gesuchstellerin in nach einem der beiden folgenden
+Verfahren bewertet und bescheinigt:7
 a.
 
 Bauartprüfung nach Anhang 3 Ziffer 1, in Verbindung mit der Konformitätserklärung gestützt auf die Qualitätssicherung der Produktion nach Anhang 3
@@ -215,6 +220,11 @@ Konformitätsbewertungsstellen
 
 Stellen, welche die Konformitätsbewertungsverfahren nach Artikel 8 durchführen,
 müssen nachweisen, dass sie die Kriterien nach Anhang 4 erfüllen.
+6
+7
+
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 3
 
@@ -235,11 +245,8 @@ durchgeführt worden sind.
 Englisch abgefasst sein.
 3 Sie muss mindestens folgende Angaben enthalten:
 
-a.
-
-Name und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Vertreters, welcher die Konformitätserklärung ausstellt und Name und
+a.8 Name und Adresse der Herstellerin oder ihrer in der Schweiz niedergelassenen Vertreterin, welche die Konformitätserklärung ausstellt, und Name und
 Funktion der Person, welche die Konformitätserklärung unterzeichnet;
-
 b.
 
 die Bezeichnung der Waage (Name, Typ oder Modell, Nummer des Bauartzulassungszertifikats);
@@ -280,6 +287,8 @@ Englisch abgefasst sein. Sie können in einer anderen Sprache abgefasst sein, so
 die zu ihrer Beurteilung erforderlichen Auskünfte in einer schweizerischen Amtssprache oder in Englisch erteilt werden.
 3 Sie müssen mindestens Folgendes enthalten:
 
+8
+
 4
 
 a.
@@ -294,6 +303,8 @@ den grundlegenden Anforderungen gewährleisten;
 c.
 
 die für das jeweilige Konformitätsbewertungsverfahren notwendige Dokumentation.
+
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 Nichtselbsttätige Waagen
 
@@ -331,39 +342,44 @@ Kennzeichnung von zusätzlichen Einrichtungen
 Sind an einer nichtselbsttätigen Waage zusätzliche Einrichtungen angebracht oder ist
 die Waage an Einrichtungen angeschlossen, die keinem Konformitätsbewertungsverfahren nach Artikel 8 unterzogen wurden, so muss jede dieser Einrichtungen mit dem Symbol nach Anhang 5 Ziffer 2 versehen sein.
 
-3. Abschnitt: Pflichten des Verwenders
+3. Abschnitt:9 Pflichten der Verwenderin
 Art. 15
 
 Waagen für die Verwendung nach Art. 2 Bst. a und c
 
-1 Der Verwender ist dafür verantwortlich, dass die von ihm verwendete Waage den
+1 Die Verwenderin ist dafür verantwortlich, dass die von ihr verwendete Waage den
 
 rechtlichen Anforderungen entspricht.
-2 Er muss der zuständigen kantonalen Vollzugsbehörde jede Inbetriebnahme einer
+2 Sie muss der zuständigen kantonalen Vollzugsbehörde jede Inbetriebnahme einer
 
-Waage melden und ihr jederzeit Auskunft über die von ihm verwendeten Waagen
+Waage melden und ihr jederzeit Auskunft über die von ihr verwendeten Waagen
 geben können.
-3 Er ist dafür verantwortlich, dass die Nacheichung fristgemäss durchgeführt wird.
+3 Sie ist dafür verantwortlich, dass die Nacheichung fristgemäss durchgeführt wird.
 
 Art. 16
 
 Waagen für die Verwendung nach Art. 2 Bst. b
 
-1 Der Verwender ist dafür verantwortlich, dass die von ihm verwendete Waage den
+1 Die Verwenderin ist dafür verantwortlich, dass die von ihr verwendete Waage den
 
 rechtlichen Anforderungen entspricht.
-2 Er muss der zuständigen Vollzugsbehörde jederzeit Auskunft über die von ihm
+2 Sie muss der zuständigen Vollzugsbehörde jederzeit Auskunft über die von ihr
 
 verwendeten Waagen geben können.
-3 Er muss dafür sorgen, dass die von ihm verwendeten Waagen vorschriftsgemäss in
 
-Stand gehalten werden.
+9
+
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 5
 
 941.213
 
 Handel
+
+3 Sie muss dafür sorgen, dass die von ihr verwendeten Waagen vorschriftsgemäss in
+
+Stand gehalten werden.
 
 4. Abschnitt: Kontrollen der Waagen nach dem Inverkehrbringen
 Art. 17
@@ -379,16 +395,23 @@ zuständigen Vollzugsorgane, ob die in Verkehr gebrachten oder in Betrieb genomm
 3 Die Kontrollen erfolgen in Form von Stichproben oder auf Grund begründeter
 
 Hinweise, dass eine Waage den Vorschriften nicht entspricht.
-4 Die Kontrollen können beim Verwender, Hersteller oder Importeur stattfinden.
+4 Die Kontrollen können bei der Verwenderin, Herstellerin oder Importeurin statt-
 
+finden.10
 Art. 18
 
 Nacheichung, Gültigkeit der Eichung
 
 1 Nichtselbsttätige Waagen, welche für die Zwecke von Artikel 2 Buchstaben a und
 
-c verwendet werden, müssen periodisch nachgeeicht werden.
+c verwendet werden, müssen nach Anhang 7 Ziffer 1 der Messmittelverordnung
+vom 15. Februar 2006 periodisch nachgeeicht werden.11
 2 Die Nacheichung der nichtselbsttätigen Waagen hat zu erfolgen:
+
+10
+11
+
+6
 
 a.
 
@@ -412,6 +435,10 @@ c.
 alle drei Jahre für:
 1. Laufgewichtswaagen über 5 t,
 2. selbsteinspielende und halbselbsteinspielende Waagen, die in landwirtschaftlichen Betrieben verwendet werden;
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+
+Nichtselbsttätige Waagen
 
 d.
 
@@ -421,18 +448,13 @@ e.
 
 alle zwei Jahre für die übrigen Waagen.
 
+941.213
+
 3 Die Eichung der Waagen gilt nur für Wägungen innerhalb des Wägebereichs.
 4 Einrichtungen nach Artikel 7 Absatz 3 unterstehen der Nacheichung nicht, sofern
 
 sie mit dem Symbol nach Anhang 5 Ziffer 2 gekennzeichnet sind.
-
-6
-
-Nichtselbsttätige Waagen
-
 Art. 19
-
-941.213
 
 Nachschau
 
@@ -484,17 +506,6 @@ Massnahmen, um den rechtmässigen Zustand wieder herzustellen.
 Nachschau heraus, dass eine Waage nicht den Vorschriften entspricht, so werden die
 Verstösse gemäss den Strafbestimmungen der Artikel 21–24 des Bundesgesetzes
 vom 9. Juni 1977 über das Messwesen, der Artikel 23–30 des Bundesgesetzes vom
-6. Oktober 1995 über die technischen Handelshemmnisse und von Artikel 248 des
-Strafgesetzbuches5 sanktioniert.
-Art. 21
-
-Kontrollgebühr
-
-Wird im Rahmen der nachträglichen Kontrolle (Marktüberwachung) oder der Nachschau ein Verstoss gegen die Vorschriften dieser Verordnung aufgedeckt, so erhebt
-
-5
-
-SR 311.0
 
 7
 
@@ -502,7 +513,14 @@ SR 311.0
 
 Handel
 
-die Kontrollbehörde eine Gebühr nach Zeitaufwand nach der EichgebührenVerordnung vom 30. Oktober 19856.
+6. Oktober 1995 über die technischen Handelshemmnisse und von Artikel 248 des
+Strafgesetzbuches12 sanktioniert.
+Art. 2113
+
+Kontrollgebühr
+
+Wird im Rahmen der nachträglichen Kontrolle (Marktüberwachung) oder der Nachschau ein Verstoss gegen die Vorschriften dieser Verordnung aufgedeckt, so erhebt
+die Kontrollbehörde eine Gebühr nach Zeitaufwand nach der Eichgebührenverordnung vom 23. November 200514.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 22
@@ -511,9 +529,9 @@ Art. 22
 
 1 Nichtselbsttätige Waagen, die gemäss der Wiegegeräteverordnung vom 15. August
 
-19867 zugelassen wurden, können noch während fünf Jahren nach dem Inkrafttreten
-dieser Verordnung in Verkehr gebracht und der Ersteichung nach Artikel 17 der
-Eichverordnung vom 17. Dezember 1984 unterzogen werden.
+198615 zugelassen wurden, können noch bis zum 30. April 2009 in Verkehr gebracht
+und der Ersteichung nach Anhang 5 Ziffer 2 der Messmittelverordnung vom
+15. Februar 2006 unterzogen werden.16
 2 Nichtselbsttätige Waagen, die nach Absatz 1 erstgeeicht wurden und nichtselbsttä-
 
 tige Waagen, die vor dem Inkrafttreten dieser Verordnung geeicht wurden, dürfen
@@ -524,23 +542,29 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2004 in Kraft.
 
-6
-7
+12
+13
+14
+15
+16
 
 8
 
+SR 311.0
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 SR 941.298.1
-SR 941.221.1
+[AS 1986 2013, 2002 2136, 2004 2119. AS 2006 1545 Art. 11]
+Fassung gemäss Ziff. I der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 941.213
 
 Nichtselbsttätige Waagen
 
-Anhang 1
+Anhang 117
 (Art. 6 und 7 Abs. 1)
 
 Grundlegende Anforderungen an nichtselbsttätige Waagen
-Die Terminologie ist die der Internationalen Organisation für gesetzliches Messwesen (OIML8).
+Die Terminologie ist die der Internationalen Organisation für gesetzliches Messwesen (OIML18).
 
 Vorbemerkung
 Für Waagen, die mehrere Anzeige- oder Druckeinrichtungen enthalten oder an
@@ -570,12 +594,15 @@ Feinwaagen
 Präzisionswaagen
 Handelswaagen
 Grobwaagen
-Die Klassen sind in Tabelle 1 definiert.
-8
 
+17
+18
+
+Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 OIML: Organisation Internationale de Métrologie Légale, Paris.
 Vocabulaire international des termes de métrologie légale (VIML), Ausgabe 2000.
-Auskunft über OIML-Dokumente erteilt das Bundesamt für Metrologie und Akkreditierung (metas), Lindenweg 50, 3003 Bern-Wabern.
+Auskunft über OIML-Dokumente erteilt das Bundesamt für Metrologie (METAS),
+Lindenweg 50, 3003 Bern-Wabern.
 
 9
 
@@ -583,6 +610,7 @@ Auskunft über OIML-Dokumente erteilt das Bundesamt für Metrologie und Akkredit
 
 Handel
 
+Die Klassen sind in Tabelle 1 definiert.
 Genauigkeitsklassen
 Tabelle 1
 Klasse
@@ -707,13 +735,13 @@ Mehrteilungswaagen dürfen keine Hilfsanzeigeeinrichtung haben.
 3.3.2
 
 Jeder Teilwägebereich i von Mehrteilungswaagen ist definiert durch:
+–
+–
+–
+
 seinen Eichwert ei:
 seine Höchstlast Maxi:
 seine Mindestlast Mini:
-
-–
-–
-–
 
 e(i+1) > ei
 Maxr = Max
@@ -878,13 +906,12 @@ Waagen der Klassen II, III und IIII müssen gegen die bei normaler Verwendung vo
 
 7.2
 
-Die Waagen müssen in dem vom Hersteller angegebenen Temperaturbereich
-die messtechnischen Anforderungen erfüllen. Dieser Bereich muss eine
-Temperaturdifferenz umfassen von mindestens:
+Die Waagen müssen in dem von der Herstellerin angegebenen Temperaturbereich die messtechnischen Anforderungen erfüllen. Dieser Bereich muss
+eine Temperaturdifferenz umfassen von mindestens:
 5 °C für eine Waage der Klasse I;
 15 °C für eine Waage der Klasse II;
 30 °C für eine Waage der Klasse III oder IIII.
-Sind keine Angaben des Herstellers vorhanden, ist der massgebende Temperaturbereich –10 °C bis +40 °C.
+Sind keine Angaben der Herstellerin vorhanden, ist der massgebende Temperaturbereich –10 °C bis +40 °C.
 
 7.3
 
@@ -984,8 +1011,8 @@ normalen Verwendungsbedingungen leicht ablesbar sein.
 9.2
 
 Die Bezeichnungen und Symbole der in Artikel 4 genannten Einheiten
-müssen den Vorschriften der Einheitenverordnung vom 23. November 19949
-genügen.
+müssen den Vorschriften der Einheitenverordnung vom 23. November
+199419 genügen.
 
 9.3
 
@@ -1029,21 +1056,19 @@ Waagen können eine oder mehrere Taraeinrichtungen sowie eine Taraeingabeeinrich
 Die Taraeingabeeinrichtung muss die fehlerfreie Berechnung des Nettowerts
 gewährleisten.
 
-9
+14
+19
 
 14
 
+Zusatzbestimmungen für Waagen mit einer Höchstlast bis zu 100 kg
 SR 941.202
 
 Nichtselbsttätige Waagen
 
 941.213
 
-14
-
-Zusatzbestimmungen für Waagen mit einer Höchstlast bis zu 100 kg
 für offene Verkaufsstellen
-
 14.1
 
 Waagen für offene Verkaufsstellen müssen dem Kunden oder der Kundin
@@ -1105,10 +1130,10 @@ Anhang 2
 (Art. 7 Abs. 2)
 
 Harmonisierte Normen für nichtselbsttätige Waagen
-Europäische Norm EN 45501:199210
+Europäische Norm EN 45501:199220
 Metrologische Aspekte nichtselbsttätiger Waagen
 
-10
+20
 
 16
 
@@ -1117,13 +1142,13 @@ Die in diesem Anhang aufgeführten Normen können bei der Schweizerischen Normen
 Nichtselbsttätige Waagen
 
 941.213
-Anhang 3
+Anhang 321
 (Art. 8)
 
 Konformitätsbewertungsverfahren für nichtselbsttätige Waagen
 1
 
-Bauartprüfung
+Bauartprüfung (Modul B)
 
 1.1
 
@@ -1133,16 +1158,16 @@ entspricht.
 
 1.2
 
-Das Gesuch um Bauartprüfung darf vom Hersteller oder seinem in der
+Das Gesuch um Bauartprüfung darf von der Herstellerin oder ihrer in der
 Schweiz ansässigen Bevollmächtigten nur bei einer einzigen Konformitätsbewertungsstelle eingereicht werden.
 Das Gesuch muss enthalten:
-– Name und Adresse des Gesuchstellers und, sofern das Gesuch von
-einem Bevollmächtigen gestellt wird, dessen Name und Adresse,
+– Name und Adresse der Gesuchstellerin und, sofern das Gesuch von
+einer Bevollmächtigen gestellt wird, dessen Name und Adresse,
 – eine schriftliche Erklärung, dass das Gesuch nicht bei einer anderen
 Konformitätsbewertungsstelle eingereicht wurde,
 – die technischen Bauunterlagen nach Ziffer 6.
-Der Gesuchsteller stellt der Konformitätsbewertungsstelle ein Baumuster zur
-Verfügung.
+Die Gesuchstellerin stellt der Konformitätsbewertungsstelle ein Baumuster
+zur Verfügung.
 
 1.3
 
@@ -1154,24 +1179,29 @@ nimmt Einsicht in die technischen Bauunterlagen und prüft, ob das Baumuster in 
 
 1.3.2
 
-vereinbart mit dem Gesuchsteller den Ort, wo die Prüfungen und/oder Versuche durchgeführt werden sollen;
+vereinbart mit der Gesuchstellerin den Ort, wo die Prüfungen und/oder
+Versuche durchgeführt werden sollen;
 
 1.3.3
 
 führt die sachdienlichen Prüfungen und/oder Versuche durch oder lässt diese
-durchführen, um festzustellen, ob die von dem Hersteller gewählten Lösungen dort den grundlegenden Anforderungen entsprechen, wo die Normen
+durchführen, um festzustellen, ob die von der Herstellerin gewählten Lösungen dort den grundlegenden Anforderungen entsprechen, wo die Normen
 gemäss Artikel 7 Absatz 2 nicht angewendet wurden;
 
 1.3.4
 
 führt die sachdienlichen Prüfungen und/oder Versuche durch oder lässt diese
 durchführen, um festzustellen, ob die Normen nach Artikel 7 Absatz 2 dort,
-wo der Hersteller sich für die Anwendung derselben entschieden hat, tatsächlich und unter Gewährleistung der Übereinstimmung mit den grundlegenden Anforderungen angewendet wurden.
+wo die Herstellerin sich für die Anwendung derselben entschieden hat, tatsächlich und unter Gewährleistung der Übereinstimmung mit den grundlegenden Anforderungen angewendet wurden.
 
 1.4
 
 Entspricht das Baumuster den Bestimmungen dieser Verordnung, so stellt
-die Konformitätsbewertungsstelle dem Gesuchsteller das Bauartzulassungszertifikat aus. Dieses Zertifikat enthält das Endergebnis der Prüfung, gegebenenfalls die Voraussetzungen für ihre Gültigkeit, die erforderlichen Angaben zur Identifizierung der zugelassenen Waagen und erforderlichenfalls
+die Konformitätsbewertungsstelle der Gesuchstellerin das Bauartzulassungszertifikat aus. Dieses Zertifikat enthält das Endergebnis der Prüfung, gegebenenfalls die Voraussetzungen für ihre Gültigkeit, die erforderlichen Anga-
+
+21
+
+Bereinigt gemäss Ziff. II 1 und 2 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
 
 17
 
@@ -1179,7 +1209,7 @@ die Konformitätsbewertungsstelle dem Gesuchsteller das Bauartzulassungszertifik
 
 Handel
 
-eine Beschreibung ihrer Funktionsweise. Die relevanten technischen Unterlagen wie Zeichnungen und Schemata sind dem Zertifikat beizufügen.
+ben zur Identifizierung der zugelassenen Waagen und erforderlichenfalls eine Beschreibung ihrer Funktionsweise. Die relevanten technischen Unterlagen wie Zeichnungen und Schemata sind dem Zertifikat beizufügen.
 Das Zertifikat gilt für zehn Jahre ab dem Datum seiner Ausstellung; weitere
 Verlängerungen um jeweils zehn Jahre sind möglich.
 Bei grundlegenden Änderungen der Konstruktion einer der Waagen, wie auf
@@ -1203,7 +1233,7 @@ Die anderen Konformitätsbewertungsstellen können eine Kopie der Zertifikate un
 
 1.7
 
-Der Gesuchsteller informiert die Konformitätsbewertungsstelle, die das
+Die Gesuchstellerin informiert die Konformitätsbewertungsstelle, die das
 Bauartzulassungszertifikat ausgestellt hat, über alle Änderungen am zugelassenen Baumuster.
 Änderungen am zugelassenen Baumuster bedürfen einer Zusatzgenehmigung durch die Konformitätsbewertungsstelle, sofern sich diese Änderungen
 auf die Übereinstimmung mit den grundlegenden Anforderungen dieser Verordnung oder die vorgeschriebenen Bedingungen für die Verwendung der
@@ -1213,13 +1243,13 @@ zum ursprünglichen Bauartzulassungszertifikat ausgestellt.
 2
 
 Konformitätserklärung gestützt auf die Qualitätssicherung
-für die Produktion
+für die Produktion (Modul D)
 
 2.1
 
-Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion ist das Verfahren, mit dem der Hersteller erklärt, dass die betreffenden Waagen gegebenenfalls mit dem Baumuster der Waage, wie es im Bauartzulassungszertifikat nach Ziffer 1 beschrieben ist, übereinstimmen und
+Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion ist das Verfahren, mit der die Herstellerin erklärt, dass die betreffenden Waagen gegebenenfalls mit dem Baumuster der Waage, wie es im Bauartzulassungszertifikat nach Ziffer 1 beschrieben ist, übereinstimmen und
 den für sie geltenden Anforderungen dieser Verordnung entsprechen.
-Der Hersteller oder sein Bevollmächtigter bringt an jeder Waage das Konformitätskennzeichen sowie die in Anhang 5 vorgesehenen Aufschriften an
+Die Herstellerin oder ihre Bevollmächtigte bringt an jeder Waage das Konformitätskennzeichen sowie die in Anhang 5 vorgesehenen Aufschriften an
 und stellt eine schriftliche Konformitätserklärung aus.
 
 18
@@ -1232,7 +1262,7 @@ Das Konformitätskennzeichen ist durch die Kennnummer der für die Überwachung 
 ergänzen.
 2.2
 
-Der Hersteller hat in angemessener Weise ein Qualitätssicherungssystem
+Die Herstellerin hat in angemessener Weise ein Qualitätssicherungssystem
 nach Ziffer 2.3 einzuführen und unterliegt der Überwachung nach Ziffer 2.4.
 
 2.3
@@ -1241,14 +1271,14 @@ Qualitätssicherungssystem
 
 2.3.1
 
-Der Hersteller reicht bei einer Konformitätsbewertungsstelle ein Gesuch um
-Anerkennung seines Qualitätssicherungssystems ein.
+Die Herstellerin reicht bei einer Konformitätsbewertungsstelle ein Gesuch
+um Anerkennung seines Qualitätssicherungssystems ein.
 Das Gesuch muss enthalten:
 – die Zusicherung, die sich aus der Anerkennung ergebenden Auflagen
 einzuhalten.
 – die Zusicherung, das Qualitätssicherungssystem im Hinblick auf seine
 kontinuierliche Eignung und Wirksamkeit weiterzuentwickeln.
-Der Hersteller stellt der Konformitätsbewertungsstelle alle notwendigen
+Die Herstellerin stellt der Konformitätsbewertungsstelle alle notwendigen
 Informationen, insbesondere die Dokumentation über das Qualitätssicherungssystem und die technischen Bauunterlagen der Waage zur Verfügung.
 
 2.3.2
@@ -1256,7 +1286,7 @@ Informationen, insbesondere die Dokumentation über das Qualitätssicherungssyst
 Mit dem Qualitätssicherungssystem muss sichergestellt werden, dass die
 Waagen mit dem Baumuster, wie es im Bauartzulassungszertifikat beschrieben ist, übereinstimmen und den für sie geltenden Anforderungen dieser
 Verordnung entsprechen.
-Alle Elemente, Anforderungen und Bestimmungen, die der Hersteller
+Alle Elemente, Anforderungen und Bestimmungen, die die Herstellerin
 zugrunde gelegt hat, werden systematisch in Form von schriftlichen Ausführungen über Konzepte, Verfahren und Anweisungen festgehalten. Diese
 Dokumentation über das Qualitätssicherungssystem muss ein angemessenes
 Verständnis der die Qualitätssicherung betreffenden Programme, Pläne,
@@ -1282,13 +1312,12 @@ Anforderungen erfüllt sind.
 
 Handel
 
-Die Konformitätsbewertungsstelle teilt ihre Entscheidung dem Hersteller mit
-und informiert die übrigen Konformitätsbewertungsstellen. Die Mitteilung
-an den Hersteller enthält das Endergebnis der Prüfung und im Falle der
-Ablehnung eine Begründung der Entscheidung.
+Die Konformitätsbewertungsstelle teilt ihre Entscheidung der Herstellerin
+mit und informiert die übrigen Konformitätsbewertungsstellen. Die Mitteilung an die Herstellerin enthält das Endergebnis der Prüfung und im Falle
+der Ablehnung eine Begründung der Entscheidung.
 2.3.4
 
-Der Hersteller oder sein Bevollmächtigter informiert die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem anerkannt hat, über jede
+Die Herstellerin oder ihre Bevollmächtigte informiert die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem anerkannt hat, über jede
 Aktualisierung des Qualitätssicherungssystems im Zusammenhang mit
 Änderungen beispielsweise durch neue Technologien und neue Qualitätskonzepte.
 
@@ -1302,41 +1331,39 @@ Eine Konformitätsbewertungsstelle, die die Anerkennung eines Qualitätssicherun
 
 2.4.1
 
-Die Überwachung stellt sicher, dass der Hersteller seinen Verpflichtungen
+Die Überwachung stellt sicher, dass die Herstellerin seinen Verpflichtungen
 aus dem anerkannten Qualitätssicherungssystem ordnungsgemäss nachkommt.
 
 2.4.2
 
-Der Hersteller muss einer Konformitätsbewertungsstelle zu Inspektionszwecken den Zutritt zu Fertigungs-, Inspektions-, Prüfungs- und Lagerräumen ermöglichen. Er muss der Konformitätsbewertungsstelle alle erforderlichen Informationen zur Verfügung stellen, insbesondere
+Die Herstellerin muss einer Konformitätsbewertungsstelle zu Inspektionszwecken den Zutritt zu Fertigungs-, Inspektions-, Prüfungs- und Lagerräumen ermöglichen. Er muss der Konformitätsbewertungsstelle alle erforderlichen Informationen zur Verfügung stellen, insbesondere
 – die Dokumentation über das Qualitätssicherungssystem,
 – die technischen Bauunterlagen nach Ziffer 6,
 – die Aufzeichnung über die Qualitätssicherung, wie beispielsweise
 Inspektionsberichte, Test- und Kalibrierdaten, Berichte über die Qualifikation des betreffenden Personals.
 Die Konformitätsbewertungsstelle führt regelmässig Audits durch, um sich
-zu vergewissern, dass der Hersteller das Qualitätssicherungssystem fortführt
-und anwendet; sie fertigt für den Hersteller einen Auditbericht an.
+zu vergewissern, dass die Herstellerin das Qualitätssicherungssystem fortführt und anwendet; sie fertigt für die Herstellerin einen Auditbericht an.
 Ferner kann die Konformitätsbewertungsstelle auch ohne Voranmeldung
-Inspektionen beim Hersteller vornehmen. Bei diesen Inspektionen kann sie
-Voll- oder Teilaudits vornehmen. Sie fertigt für den Hersteller einen Inspektionsbericht und gegebenenfalls einen Auditbericht an.
+Inspektionen bei der Herstellerin vornehmen. Bei diesen Inspektionen kann
+sie Voll- oder Teilaudits vornehmen. Sie fertigt für die Herstellerin einen Inspektionsbericht und gegebenenfalls einen Auditbericht an.
 
 2.4.3
 
-Die Konformitätsbewertungsstelle kontrolliert, ob der Hersteller das genehmigte Qualitätssicherungssystem weiterentwickelt und anwendet.
+Die Konformitätsbewertungsstelle kontrolliert, ob die Herstellerin das genehmigte Qualitätssicherungssystem weiterentwickelt und anwendet.
 
 3
 
-Prüfung der Produkte
+Prüfung der Produkte (Modul F)
 
 3.1
 
-Die Prüfung der Produkte ist das Verfahren, mit dem der Hersteller oder sein
-in der Schweiz ansässiger Bevollmächtigter gewährleistet und erklärt, dass
-die nach Ziffer 3.3 geprüften Waagen gegebenenfalls der im Bauartzulassungszertifikat beschriebenen Bauart entsprechen und die für sie geltenden
-Anforderungen dieser Verordnung erfüllen.
+Die Prüfung der Produkte ist das Verfahren, mit dem die Herstellerin oder
+ihre in der Schweiz ansässige Bevollmächtigte gewährleistet und erklärt,
+dass die nach Ziffer 3.3 geprüften Waagen gegebenenfalls der im Bauartzulassungszertifikat beschriebenen Bauart entsprechen und die für sie geltenden Anforderungen dieser Verordnung erfüllen.
 
 3.2
 
-Der Hersteller oder sein in der Schweiz ansässiger Bevollmächtigter trifft
+Die Herstellerin oder ihre in der Schweiz ansässige Bevollmächtigte trifft
 alle erforderlichen Massnahmen, damit der Fertigungsprozess gegebenen-
 
 20
@@ -1345,9 +1372,9 @@ Nichtselbsttätige Waagen
 
 941.213
 
-falls die Übereinstimmung der Waagen mit der im Bauartzulassungszertifikat beschriebenen Bauart und mit den jeweiligen Anforderungen dieser Verordnung gewährleistet. Der Hersteller oder sein in der Schweiz ansässiger
-Bevollmächtigter bringt an jeder Waage das Konformitätskennzeichen an
-und stellt die schriftliche Konformitätserklärung aus.
+falls die Übereinstimmung der Waagen mit der im Bauartzulassungszertifikat beschriebenen Bauart und mit den jeweiligen Anforderungen dieser Verordnung gewährleistet. Die Herstellerin oder ihre in der Schweiz ansässige
+Bevollmächtigte bringt an jeder Waage das Konformitätskennzeichen an und
+stellt die schriftliche Konformitätserklärung aus.
 3.3
 
 Die Konformitätsbewertungsstelle nimmt die entsprechenden Prüfungen und
@@ -1377,18 +1404,20 @@ die vorgenommenen Prüfungen aus.
 
 3.5.3
 
-Der Hersteller oder sein Bevollmächtigter muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
+Die Herstellerin oder ihre Bevollmächtigte muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
 
 4
 
-Einzelprüfung
+Einzelprüfung (Modul G)
 
 4.1
 
-Die Einzelprüfung ist das Verfahren, mit dem der Hersteller oder sein in der
-Schweiz ansässiger Bevollmächtigter sicherstellt und erklärt, dass die betreffende Waage, die im Allgemeinen für eine bestimmte Anwendung konstruiert ist und für welche die Bescheinigung nach Ziffer 4.2 ausgestellt
-wurde, die Anforderungen dieser Verordnung erfüllt. Der Hersteller oder
-sein Bevollmächtigter bringt die Konformitätskennzeichen an der Waage an
+Die Einzelprüfung ist das Verfahren, mit dem die Herstellerin oder ihre in
+der Schweiz ansässige Bevollmächtigte sicherstellt und erklärt, dass die
+betreffende Waage, die im Allgemeinen für eine bestimmte Anwendung
+konstruiert ist und für welche die Bescheinigung nach Ziffer 4.2 ausgestellt
+wurde, die Anforderungen dieser Verordnung erfüllt. Die Herstellerin oder
+ihre Bevollmächtigte bringt die Konformitätskennzeichen an der Waage an
 und stellt eine schriftliche Konformitätserklärung aus.
 
 4.2
@@ -1414,7 +1443,7 @@ prüfen und die Konstruktion, Fertigung- und Funktionsweise der Waage zu
 erklären. Die Unterlagen sind der Konformitätsbewertungsstelle zur Verfügung zu stellen.
 4.4
 
-Der Hersteller oder sein Bevollmächtigter muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
+Die Herstellerin oder ihre Bevollmächtigte muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
 
 5
 
@@ -1424,7 +1453,7 @@ Gemeinsame Bestimmungen
 
 Die Konformitätserklärung gestützt auf die Qualitätssicherung für die Produktion, die Prüfung der Produkte und die Einzelprüfung müssen in der
 Regel am Verwendungsort der Waage durchgeführt werden. Sie können im
-Betrieb des Herstellers oder an einem anderen Ort durchgeführt werden,
+Betrieb der Herstellerin oder an einem anderen Ort durchgeführt werden,
 wenn die Beförderung der Waage zum Verwendungsort nicht ihre Zerlegung
 und die Inbetriebnahme am Verwendungsort keinen erneuten Zusammenbau
 oder sonstige technische Arbeiten erfordern, durch die die Anzeigegenauigkeit der Waage beeinträchtigt werden kann, und wenn die Erdbeschleunigung am Verwendungsort berücksichtigt wird oder wenn die Anzeigegenauigkeit der Waage nicht durch Änderungen der Erdbeschleunigung beeinflusst wird.
@@ -1438,7 +1467,7 @@ Hoheitsgebiet Gravitationszonen festgelegt, darf der Ausdruck «am Verwendungsor
 
 5.3.1
 
-Wählt ein Hersteller die Durchführung in zwei Stufen und werden diese
+Wählt eine Herstellerin die Durchführung in zwei Stufen und werden diese
 zwei Stufen durch verschiedene Stellen durchgeführt, muss die Waage, die
 die erste Stufe durchlaufen hat, die Kennnummer derjenigen Konformitätsbewertungsstelle tragen, die an der ersten Stufe beteiligt war.
 
@@ -1449,14 +1478,14 @@ Waage eine schriftliche Bescheinigung aus mit den für die Identifizierung
 der Waage notwendigen Angaben und einer Spezifizierung der durchgeführten Prüfungen und Versuche.
 Die Partei, welche die zweite Stufe des Verfahrens durchführt, nimmt die
 Prüfungen und Versuche vor, die noch nicht durchgeführt worden sind.
-Der Hersteller oder sein Bevollmächtigter muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
+Die Herstellerin oder ihre Bevollmächtigte muss auf Verlangen die Konformitätsbescheinigungen der Konformitätsbewertungsstelle vorlegen können.
 
 5.3.3
 
 22
 
-Der Hersteller, der in der ersten Stufe die Konformitätserklärung gestützt auf
-die Qualitätssicherung für die Produktion gewählt hat, darf für die zweite
+Die Herstellerin, die in der ersten Stufe die Konformitätserklärung gestützt
+auf die Qualitätssicherung für die Produktion gewählt hat, darf für die zweite
 Stufe entweder dasselbe Verfahren benutzen oder die Prüfung der Produkte
 wählen.
 
@@ -1541,7 +1570,7 @@ Die Einhaltung der Anforderungen nach den Ziffern 1 und 2 wird durch die zustän
 
 Nichtselbsttätige Waagen
 
-Anhang 5
+Anhang 522
 (Art. 13, Abs. 1)
 
 Konformitätskennzeichen und zusätzliche erforderliche
@@ -1557,7 +1586,7 @@ CH
 b.
 c.
 
-1.2
+22
 
 Das Symbol muss eine Mindesthöhe von 5 mm aufweisen.
 – Die Kennnummer(n) der Konformitätsbewertungsstelle(n), die die
@@ -1568,7 +1597,7 @@ Eine grüne, quadratische Marke mit einer Kantenlänge von mindestens
 (Metrologie-Kennzeichen).
 Nachstehende Aufschriften:
 – gegebenenfalls Nummer des Zertifikats über die Bauartzulassung;
-– Fabrikmarke oder Name des Herstellers;
+– Fabrikmarke oder Name der Herstellerin;
 – Genauigkeitsklasse, die in einem Oval oder zwischen zwei durch
 Halbkreise miteinander verbundenen horizontalen Linien anzugeben ist;
 – Höchstlast in der Form: Max …;
@@ -1588,15 +1617,20 @@ Form: dT = …;
 … °C / … °C;
 – gegebenenfalls Verhältnis zwischen Gewichtsschale und Lastträger.
 
-An den Waagen sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so
+Bereinigt gemäss Ziff. II 1 der V des EJPD vom 2. Okt 2006 (AS 2006 4189).
+
 25
 
 941.213
 
 Handel
 
+1.2
+
+An den Waagen sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so
 beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
 lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften bei normaler Gebrauchslage der Waage sichtbar sind. Das Kennzeichen und die Aufschriften sind einander deutlich zugeordnet an der Waage anzubringen.
+
 1.3
 
 Wird ein Kennzeichnungsschild verwendet, so muss es gesichert werden

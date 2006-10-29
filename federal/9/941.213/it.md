@@ -4,26 +4,26 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Ordinanza del DFGP del 16 aprile 2004 sugli strumenti per pesare a funzionamento non automatico (OSPNA)"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20040501-it-pdf-a.pdf"
+version: "2006-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20061030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.213
 Ordinanza del DFGP
 sugli strumenti per pesare a funzionamento non automatico
-del 16 aprile 2004 (Stato 27 aprile 2004)
+del 16 aprile 2004 (Stato 24 ottobre 2006)
 
 Il Dipartimento federale di giustizia e polizia,
 visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771 sulla
 metrologia;
-visti gli articoli 5, 7–9 e 27 dell’ordinanza del 17 dicembre 19842 sulla
-qualificazione degli strumenti di misura;
+visti gli articoli 5 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del
+15 febbraio 20062 sugli strumenti di misurazione;
 in applicazione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici al
 commercio;
 in applicazione dell’Accordo del 21 giugno 19994 tra la Confederazione Svizzera e
 la Comunità europea sul reciproco riconoscimento in materia di valutazione della
-conformità,
+conformità,5
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -61,6 +61,8 @@ RS 941.210
 RS 946.51
 4
 RS 0.946.526.81
+5
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
 
 1
 
@@ -98,8 +100,8 @@ due indicazioni consecutive per un’indicazione numerica;
 d.
 
 divisione di verifica (e): valore, espresso in unità di massa, utilizzato per la
-classificazione degli strumenti per pesare e per la definizione dei limiti di
-tolleranza;
+classificazione degli strumenti per pesare e per la definizione degli errori
+massimi tollerati6;
 
 e.
 
@@ -120,7 +122,7 @@ tonnellata
 carato metrico
 Art. 5
 
-(µg)
+(μg)
 (mg)
 (g)
 (kg)
@@ -132,6 +134,11 @@ Condizioni di riferimento, pesi campione
 
 della conformità o di una verificazione successiva, le condizioni di riferimento sono
 date dai seguenti valori:
+
+6
+
+2
+
 a.
 
 temperatura
@@ -150,18 +157,18 @@ massa volumetrica dell’aria
 
 1,2 kg/m3.
 
-2 I pesi campioni o i carichi utilizzati per la verificazione non devono essere affetti
-
-da un errore superiore a un terzo del limite di tolleranza dello strumento per pesare
-da verificare.
-
-2
+Nuova espressione giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
 
 Strumenti per pesare a funzionamento non automatico
 
-Art. 6
-
 941.213
+
+2 I pesi campioni o i carichi utilizzati per la verificazione non devono essere affetti
+
+da un errore superiore a un terzo dell'errore massimo tollerato7 dello strumento per
+pesare da verificare.
+Art. 6
 
 Strumenti per pesare della classe di precisione
 
@@ -171,9 +178,10 @@ secondo l’allegato 1 numero 2 possono essere utilizzati soltanto per pesare
 materiali minerali da costruzione, rifiuti, materiali di demolizione e immondizie.
 2 Negli altri casi, gli strumenti per pesare della classe di precisione
 possono
-essere utilizzati soltanto con l’autorizzazione dell’Ufficio federale di metrologia e
-d’accreditamento (Ufficio federale). L’Ufficio federale può accordare l’autorizzazione segnatamente nell’ambito della sorveglianza del traffico o del commercio di
-merci a buon mercato di grande consumo.
+essere utilizzati soltanto con l’autorizzazione dell’Ufficio federale di metrologia
+(Ufficio federale). L’Ufficio federale può accordare l’autorizzazione segnatamente
+nell’ambito della sorveglianza del traffico o del commercio di merci a buon mercato
+di grande consumo.8
 
 Sezione 2: Immissione sul mercato
 Art. 7
@@ -213,6 +221,18 @@ la verifica dell’esemplare unico secondo l’allegato 3 numero 4.
 
 strumenti per pesare a funzionamento non automatico che non contengono dispositivi elettronici e il cui dispositivo di misurazione del carico non utilizza molle per
 controbilanciare il carico è sufficiente la dichiarazione di conformità al tipo basata
+7
+8
+
+Nuova espr. giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+
+3
+
+941.213
+
+Commercio
+
 sulla garanzia della qualità della produzione secondo l’allegato 3 numero 2 o la
 verifica del prodotto secondo l’allegato 3 numero 3.
 Art. 9
@@ -221,12 +241,7 @@ Organismi di valutazione della conformità
 
 Gli organismi che espletano le procedure di valutazione della conformità di cui
 all’articolo 8 devono dimostrare di adempire i criteri definiti nell’allegato 4.
-3
-
-941.213
 Art. 10
-
-Commercio
 
 Dichiarazione di conformità
 
@@ -289,6 +304,10 @@ ufficiali della Svizzera o in inglese.
 
 4
 
+Strumenti per pesare a funzionamento non automatico
+
+941.213
+
 a.
 
 la descrizione generale dello strumento per pesare;
@@ -302,11 +321,7 @@ c.
 
 i documenti necessari alla relativa procedura di valutazione della conformità.
 
-Strumenti per pesare a funzionamento non automatico
-
 Art. 12
-
-941.213
 
 Obbligo di annunciare e di informare
 
@@ -357,7 +372,12 @@ per pesare di cui si serve.
 servizio di uno strumento per pesare ed essere in grado di informare in ogni momento tale autorità sugli strumenti per pesare di cui si serve.
 3 È responsabile dell’esecuzione tempestiva della verificazione successiva.
 
+5
+
+941.213
 Art. 16
+
+Commercio
 
 Strumenti per pesare utilizzati per gli scopi di cui all’articolo 2
 lettera b
@@ -365,13 +385,6 @@ lettera b
 1 L’utilizzatore è responsabile della conformità alle esigenze legali dello strumento
 
 per pesare di cui si serve.
-
-5
-
-941.213
-
-Commercio
-
 2 Deve essere in grado di informare in ogni momento la competente autorità canto-
 
 nale d’esecuzione sugli strumenti per pesare di cui si serve.
@@ -408,10 +421,12 @@ Verificazione successiva, durata di validità della verificazione
 
 1 Gli strumenti per pesare a funzionamento non automatico che sono utilizzati per gli
 
-scopi di cui all’articolo 2 lettere a e c sono sottoposti periodicamente alla verificazione successiva.
+scopi di cui all’articolo 2 lettere a e c sono sottoposti periodicamente alla verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza del 15 febbraio 2006 sugli strumenti di misurazione.9
 2 La verificazione successiva degli strumenti per pesare a funzionamento non auto-
 
 matico deve aver luogo:
+
+9
 
 6
 
@@ -427,21 +442,26 @@ b.
 ogni anno per:
 1. gli strumenti per pesare che servono al controllo dei preimballaggi nelle
 stazioni di riempimento e di confezione;
-2. i pesaassi utilizzati dalla polizia per i controlli stradali;
-3. gli strumenti stazionari per pesare utilizzati per la presa in consegna del
-latte;
-4. gli strumenti per pesare utilizzati in zone umide delle aziende (mattatoi,
-aziende chimiche);
-5. gli strumenti per pesare a equilibrio automatico o semiautomatico
-utilizzati nei mercati pubblici;
+2. i pesa-assi utilizzati dalla polizia per i controlli stradali;
+
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
 
 Strumenti per pesare a funzionamento non automatico
 
+3.
+4.
+5.
 6.
 7.
 
 941.213
 
+gli strumenti stazionari per pesare utilizzati per la presa in consegna del
+latte;
+gli strumenti per pesare utilizzati in zone umide delle aziende (mattatoi,
+aziende chimiche);
+gli strumenti per pesare a equilibrio automatico o semiautomatico
+utilizzati nei mercati pubblici;
 gli strumenti per pesare permanentemente sottocarico montati su un
 veicolo;
 gli strumenti per pesare montati su un carrello elevatore a mano o su un
@@ -502,6 +522,12 @@ ordinare il ritiro, la confisca o il sequestro oppure pubblicare i provvedimenti
 preso.
 2 L’Ufficio federale informa:
 
+7
+
+941.213
+
+Commercio
+
 a.
 
 le autorità e gli organi d’esecuzione competenti sui provvedimenti presi a
@@ -513,11 +539,6 @@ gli organi competenti dei principali partner commerciali della Svizzera sui
 provvedimenti che concernono l’ulteriore offerta, l’immissione sul mercato,
 la messa in servizio di strumenti per pesare o il ritiro di quelli immessi sul
 mercato o messi in servizio.
-7
-
-941.213
-
-Commercio
 
 3 Se nell’ambito di un’ispezione generale si constata che uno strumento per pesare o
 la sua utilizzazione non sono conformi alle prescrizioni, il competente organo
@@ -528,15 +549,15 @@ legale.
 generale si constata che uno strumento per pesare non è conforme alle prescrizioni,
 le infrazioni sono punite secondo le disposizioni penali previste agli articoli 21–24
 della legge federale del 9 giugno 1977 sulla metrologia, agli articoli 23–30 della
-legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e all’articolo 248 del Codice penale5.
-Art. 21
+legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e all’articolo 248 del Codice penale10.
+Art. 2111
 
 Tasse per il controllo
 
 Se nell’ambito del controllo successivo (sorveglianza del mercato) o dell’ispezione
 generale constata un’infrazione alle prescrizioni della presente ordinanza, l’autorità
 di controllo riscuote una tassa calcolata in base al tempo impiegato, conformemente
-all’ordinanza del 30 ottobre 19856 sulle tasse di verificazione.
+all’ordinanza del 23 novembre 200512 sulle tasse di verificazione.
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -545,33 +566,45 @@ Disposizioni transitorie
 
 1 Gli strumenti per pesare a funzionamento non automatico che sono stati ammessi
 
-secondo l’ordinanza del 15 agosto 19867 sugli strumenti per pesare possono ancora
-essere immessi sul mercato e presentati per la prima verificazione secondo l’articolo 17 dell’ordinanza del 17 dicembre 1984 sulle verificazioni per una durata di
-cinque anni a decorrere dalla data d’entrata in vigore della presente ordinanza.
+secondo l’ordinanza del DFGP del 15 agosto 198613 sugli strumenti per pesare
+possono ancora essere immessi sul mercato e presentati alla verificazione iniziale
+secondo l’allegato 5 numero 2 dell’ordinanza 15 febbraio 2006 sugli strumenti di
+misurazione fino al 30 aprile 2009.14
 2 Gli strumenti per pesare a funzionamento non automatico, che sono stati oggetto
 
 della verificazione iniziale secondo il capoverso 1 e quelli che sono già stati oggetto
 di verificazioni prima dell’entrata in vigore della presente ordinanza, possono
 ulteriormente essere presentati alla verificazione successiva.
+
+7
+11
+12
+13
+14
+
+8
+
+RS 311.0
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+RS 941.298.1
+[RU 1986 2013, 2002 2136, 2004 2119. RU 2005 5145 art. 11]
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+
+Strumenti per pesare a funzionamento non automatico
+
 Art. 23
+
+941.213
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-7
-6
-7
-
-8
-
-RS 311.0
-RS 941.298.1
-RS 941.221.1
+9
 
 941.213
 
-Strumenti per pesare a funzionamento non automatico
+Commercio
 
 Allegato 1
 (art. 6 e 7 cpv. 1)
@@ -579,7 +612,7 @@ Allegato 1
 Esigenze fondamentali per gli strumenti per pesare a
 funzionamento non automatico
 La terminologia utilizzata è quella adottata dall’Organizzazione internazionale di
-metrologia legale (OIML8).
+metrologia legale (OIML15).
 
 Osservazione preliminare
 Per gli strumenti per pesare, che comprendono o sono collegati a più dispositivi di
@@ -614,18 +647,18 @@ fine
 media
 ordinaria
 Le caratteristiche di queste classi sono indicate nella tabella 1.
-8
+15
+
+10
 
 OIML: Organisation Internationale de Métrologie Légale, Paris.
 Vocabulaire international des termes de métrologie légale (VIML), edizione 2000.
 Si possono ottenere informazioni sulle Raccomandazioni OIML presso l’Ufficio federale
-di metrologia e di accreditamento (metas), Lindenweg 50, 3003 Berna-Wabern.
-
-9
+di metrologia e di accreditamento (METAS), Lindenweg 50, 3003 Berna-Wabern.
 
 941.213
 
-Commercio
+Strumenti per pesare a funzionamento non automatico
 
 Classi di precisione
 Tabella 1
@@ -733,13 +766,14 @@ Strumenti per pesare con più campi di pesatura
 Ogni singolo campo di pesatura è classificato in base al numero 3.1. Se i
 campi di pesatura rientrano in classi di precisione differenti, lo strumento per
 
-10
+11
 
 941.213
 
-Strumenti per pesare a funzionamento non automatico
+Commercio
 
-pesare deve soddisfare le prescrizioni più severe.. I campi di pesatura devono essere indicati sullo strumento per pesare.
+pesare deve soddisfare le prescrizioni più severe. I campi di pesatura devono
+essere indicati sullo strumento per pesare.
 3.3
 
 Strumenti per pesare con più scale di divisione
@@ -790,8 +824,6 @@ i = 1,2, … r;
 i = numero del campo di pesatura parziale;
 r = numero totale dei campi di pesatura parziale.
 Classe
-
-Divisione di verifica (e)
 
 Portata minima
 (Min)
@@ -849,14 +881,16 @@ IIII
 
 *
 
+12
+
+Divisione di verifica (e)
+
 Per i = r, i valori sono quelli della corrispondente colonna della tabella 1
 sostituendo e con er
 
-11
-
 941.213
 
-Commercio
+Strumenti per pesare a funzionamento non automatico
 
 4
 
@@ -864,9 +898,8 @@ Precisione
 
 4.1
 
-Nell’applicazione delle procedure di cui all’articolo 8, l’errore dell’indicazione non deve superare i limiti di tolleranza specificati nella tabella 3. In
-caso d’indicazione digitale, l’errore dell’indicazione deve essere corretto per
-arrotondamento superiore o inferiore.
+Nell’applicazione delle procedure di cui all’articolo 8, l’errore dell’indicazione non deve superare gli errori massimi tollerati specificati nella tabella
+3. In caso d’indicazione digitale, l’errore dell’indicazione deve essere corretto per arrotondamento superiore o inferiore.
 
 4.2
 
@@ -877,11 +910,12 @@ tutti i carichi possibili, esclusi i valori di tara prefissati.
 
 Per strumenti in servizio gli errori massimi tollerabili sono pari al doppio
 degli errori massimi tollerabili di cui al numero 4.1.
-Limiti di tolleranza
+Errori massimi tollerati
 Tabella 3
-Limiti di
+Errori
 ± 0,5 e
-tolleranza
+massimi
+tollerati
 per carico m
 in classe:
 
@@ -943,14 +977,12 @@ essere almeno pari a:
 30 °C per uno strumento per pesare della classe III o IIII.
 In mancanza di precisazioni al riguardo da parte del fabbricante l’intervallo
 di temperatura è da –10 °C a +40 °C.
-
-12
-
-Strumenti per pesare a funzionamento non automatico
-
-7.3
+13
 
 941.213
+7.3
+
+Commercio
 
 Gli strumenti per pesare alimentati a corrente elettrica di rete devono soddisfare le esigenze metrologiche in condizioni di alimentazione entro i limiti di
 normale fluttuazione.
@@ -1009,11 +1041,12 @@ All’individuazione autonoma di un errore significativo di durabilità, gli
 strumenti per pesare elettronici devono produrre un segnale visivo o sonoro
 che deve continuare finché l’utilizzatore prende i provvedimenti necessari o
 finché il difetto scompare.
-13
+
+14
+
+Strumenti per pesare a funzionamento non automatico
 
 941.213
-
-Commercio
 
 8.4
 
@@ -1046,7 +1079,7 @@ consentire una facile lettura dell’indicazione in normali condizioni di utiliz
 9.2
 
 I nomi e i simboli delle unità di cui all’articolo 4 devono essere conformi
-alle disposizioni dell’ordinanza del 23 novembre 19949 sulle unità.
+alle disposizioni dell’ordinanza del 23 novembre 199416 sulle unità.
 
 9.3
 
@@ -1084,17 +1117,16 @@ Gli strumenti per pesare possono essere muniti di dispositivi di azzeramento.
 Il funzionamento di questi dispositivi deve produrre un azzeramento preciso
 e non deve causare risultati incorretti della misurazione.
 
-9
-
-14
+16
 
 RS 941.202
 
-Strumenti per pesare a funzionamento non automatico
-
-13
+15
 
 941.213
+13
+
+Commercio
 
 Dispositivi di tara e di prefissazione della tara
 Gli strumenti per pesare possono essere muniti di uno o più dispositivi di
@@ -1165,37 +1197,38 @@ degli strumenti per pesare indicatori di prezzo per la vendita diretta al
 pubblico, se ed in quanto applicabili allo strumento in questione. La stampa
 al di sotto della portata minima non deve essere possibile.
 
-15
+16
 
 941.213
 
-Commercio
+Strumenti per pesare a funzionamento non automatico
 
 Allegato 2
 (art. 7 cpv. 2)
 
 Norme armonizzate per strumenti per pesare
 a funzionamento non automatico
-Norma europea EN 45501:199210
+Norma europea EN 45501:199217
 Aspetti metrologici di strumenti per pesare a funzionamento non automatico
 
-10
-
-16
+17
 
 Le norme menzionate possono essere ottenute preso l’Associazione svizzera di normalizzazione SNV, Bürglistrasse 29, 8400 Winterthur.
 
-Strumenti per pesare a funzionamento non automatico
+17
 
 941.213
-Allegato 3
+
+Commercio
+
+Allegato 318
 (art. 8)
 
 Procedure di valutazione della conformità degli strumenti per
 pesare a funzionamento non automatico
 1
 
-Esame del tipo
+Esame del tipo (Modulo B)
 
 1.1
 
@@ -1249,14 +1282,19 @@ l’organismo di valutazione della conformità rilascia al richiedente un certif
 dell’esame, le eventuali condizioni di validità del certificato stesso, i dati
 necessari per l’identificazione dello strumento per pesare approvato e, se
 necessario, una descrizione del suo funzionamento. Devono essere allegati al
-certificato di approvazione del tipo tutti gli elementi tecnici pertinenti, quali
-ad esempio disegni e schemi.
-17
+
+18
+
+18
+
+Aggiornato dal n. II 2 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+
+Strumenti per pesare a funzionamento non automatico
 
 941.213
 
-Commercio
-
+certificato di approvazione del tipo tutti gli elementi tecnici pertinenti, quali
+ad esempio disegni e schemi.
 Il periodo di validità del certificato di approvazione del tipo è di dieci anni a
 decorrere dalla data del rilascio e può essere rinnovato per periodi successivi
 di dieci anni ciascuno.
@@ -1296,7 +1334,7 @@ rilasciata sotto forma di supplemento al certificato originario di approvazione 
 2
 
 Dichiarazione di conformità basata sulla garanzia della qualità
-della produzione
+della produzione (Modulo D)
 
 2.1
 
@@ -1304,16 +1342,16 @@ La dichiarazione di conformità basata sulla garanzia della qualità della
 produzione è la procedura con la quale il fabbricante dichiara che gli strumenti per pesare in questione sono conformi all’esemplare tipo descritto nel
 certificato di approvazione del tipo ai sensi del numero 1, sempre che vi sia
 stato un tale esame, e che soddisfano le disposizioni della presente ordinanza.
-Il fabbricante, o il suo mandatario, appone su ogni strumento per pesare il
-marchio di conformità nonché le iscrizioni previste all’allegato 5 e redige
-una dichiarazione scritta di conformità.
 
-18
-
-Strumenti per pesare a funzionamento non automatico
+19
 
 941.213
 
+Commercio
+
+Il fabbricante, o il suo mandatario, appone su ogni strumento per pesare il
+marchio di conformità nonché le iscrizioni previste all’allegato 5 e redige
+una dichiarazione scritta di conformità.
 Il marchio di conformità è accompagnato dal numero d’identificazione
 dell’organismo di valutazione della conformità responsabile della sorveglianza ai sensi del numero 2.4.
 2.2
@@ -1357,17 +1395,17 @@ prodotto nonché dell’efficacia del sistema di garanzia della qualità.
 
 2.3.3
 
+20
+
 L’organismo di valutazione di conformità esamina e valuta il sistema di
 garanzia della qualità al fine di determinare se adempie le esigenze di cui al
-numero 2.3.2. Presume conformi alle suddette esigenze i sistemi di garanzia
-della qualità nei quali sono state applicate le corrispondenti norme armonizzate.
 
-19
+Strumenti per pesare a funzionamento non automatico
 
 941.213
 
-Commercio
-
+numero 2.3.2. Presume conformi alle suddette esigenze i sistemi di garanzia
+della qualità nei quali sono state applicate le corrispondenti norme armonizzate.
 L’organismo di valutazione della conformità notifica la propria decisione al
 fabbricante e informa in merito gli altri organismi di valutazione della
 conformità. La notifica al fabbricante deve contenere le conclusioni
@@ -1417,20 +1455,19 @@ continui a sviluppare il sistema di garanzia della qualità approvato e lo mante
 
 3
 
-Verifica del prodotto
+Verifica del prodotto (Modulo F)
 
 3.1
 
 La verifica del prodotto costituisce la procedura con la quale il fabbricante, o
-il suo mandatario domiciliato in Svizzera, garantisce e dichiara che gli strumenti per pesare esaminati secondo il numero 3.3 sono conformi all’esemplare tipo descritto nel certificato di approvazione del tipo, sempre che vi sia
-stato un tale esame, e che soddisfano le esigenze della presente ordinanza.
-
-20
-
-Strumenti per pesare a funzionamento non automatico
+il suo mandatario domiciliato in Svizzera, garantisce e dichiara che gli strumenti per pesare esaminati secondo il numero 3.3 sono conformi all’esem21
 
 941.213
 
+Commercio
+
+plare tipo descritto nel certificato di approvazione del tipo, sempre che vi sia
+stato un tale esame, e che soddisfano le esigenze della presente ordinanza.
 3.2
 
 Il fabbricante, o il suo mandatario domiciliato in Svizzera, prende tutte le
@@ -1478,7 +1515,7 @@ conformità.
 
 4
 
-Verifica dell’esemplare unico
+Verifica dell’esemplare unico (Modulo G)
 
 4.1
 
@@ -1494,17 +1531,18 @@ pesare e redige una dichiarazione scritta di conformità.
 L’organismo di valutazione della conformità esamina lo strumento per
 pesare e lo sottopone alle prove definite nelle norme di cui all’articolo
 7 capoverso 2, o a prove equivalenti, per verificarne la conformità alle
-sigenze della presente ordinanza.
+esigenze della presente ordinanza.
+
+22
+
+Strumenti per pesare a funzionamento non automatico
+
+941.213
+
 L’organismo di valutazione della conformità appone o fa apporre il proprio
 numero di identificazione sullo strumento per pesare di cui ha accertato la
 conformità alle esigenze e rilascia un attestato scritto di conformità relativo
 alle prove effettuate.
-21
-
-941.213
-
-Commercio
-
 4.3
 
 La documentazione tecnica ai sensi del numero 6 serve a valutare la conformità dello strumento per pesare alle esigenze della presente ordinanza e a
@@ -1558,15 +1596,15 @@ La parte che ha espletato la prima fase della procedura rilascia, per ciascuno
 strumento per pesare, un attestato scritto di conformità contenente i dati
 necessari all’identificazione dello strumento per pesare e la specificazione
 degli esami e delle prove che sono stati effettuati.
-La parte incaricata della seconda fase della procedura effettua gli esami e le
-prove non ancora eseguiti.
 
-22
-
-Strumenti per pesare a funzionamento non automatico
+23
 
 941.213
 
+Commercio
+
+La parte incaricata della seconda fase della procedura effettua gli esami e le
+prove non ancora eseguiti.
 Il fabbricante, o il suo mandatario, deve essere in grado di presentare, se
 richiesto, gli attestati di conformità di entrambi gli organismi di valutazione
 della conformità.
@@ -1609,11 +1647,11 @@ esigenze fondamentali qualora le norme di cui all’articolo 7 capoverso
 prove per strumenti per pesare contenenti elementi identici a quelli del
 progetto.
 
-23
+24
 
 941.213
 
-Commercio
+Strumenti per pesare a funzionamento non automatico
 
 Allegato 4
 (art. 9)
@@ -1654,11 +1692,12 @@ non sia coperta da un’autorità statale.
 Il rispetto dei criteri di cui ai numeri 1 e 2 è verificato periodicamente dall’autorità
 di designazione.
 
-24
-
-Strumenti per pesare a funzionamento non automatico
+25
 
 941.213
+
+Commercio
+
 Allegato 5
 (art. 13 cpv. 1)
 
@@ -1676,6 +1715,8 @@ b.
 c.
 
 1.2
+
+26
 
 L’altezza del simbolo non può essere inferiore a 5 mm.
 – Il(i) numero(i) d’identificazione dello(degli) organismo(i) di valutazione della conformità che ha (hanno) effettuato le operazioni di
@@ -1709,11 +1750,10 @@ forma: … °C / … °C;
 Gli strumenti per pesare devono essere muniti del marchio di conformità e
 delle iscrizioni. Il marchio di conformità e le iscrizioni devono essere chiaramente visibili quando lo strumento per pesare è installato nella sua regolare posizione di funzionamento. Il marchio e le iscrizioni sono apposti sullo
 strumento per pesare in modo che siano ben leggibili.
-25
+
+Strumenti per pesare a funzionamento non automatico
 
 941.213
-
-Commercio
 
 1.3
 
@@ -1755,4 +1795,10 @@ Il simbolo per la marcatura dei dispositivi addizionali previsto all’articolo 
 rosso quadrato di almeno 25 mm di lato, il tutto sbarrato dalle due diagonali
 del quadrato.
 
-26
+27
+
+941.213
+
+28
+
+Commercio
