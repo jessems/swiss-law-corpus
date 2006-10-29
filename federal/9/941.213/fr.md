@@ -4,8 +4,8 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Ordonnance du DFJP du 16 avril 2004 sur les instruments de pesage à fonctionnement non automatique (OIPNA)"
 lang: "fr"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20040501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20040501-fr-pdf-a.pdf"
+version: "2006-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20061030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,16 @@ non automatique
 
 941.213
 
-du 16 avril 2004 (Etat le 27 avril 2004)
+du 16 avril 2004 (Etat le 24 octobre 2006)
 
 Le Département fédéral de justice et police,
 vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, 7 à 9 et 27 de l’ordonnance du 17 décembre 1984 sur les vérifications2,
+vu les art. 5, al. 2, 24, al. 3, et 33 de l’ordonnance du 15 février 2006 sur
+les instruments de mesure2,
 vu la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce3,
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité4,
+vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
+européenne relatif à la reconnaissance mutuelle en matière d’évaluation
+de la conformité4,5
 arrête:
 
 Section 1
@@ -47,18 +50,6 @@ l’établissement d’expertises judiciaires, lors de l’application des presc
 taxe, d’une prime, d’une peine, d’une rémunération, d’une indemnité ou
 d’une redevance de type similaire;
 
-b.
-
-la détermination de la masse lors du pesage de patients pour des raisons de
-surveillance, de diagnostic et de traitements médicaux, lors de la préparation
-de médicaments sur ordonnance en pharmacie et lors des analyses effectuées
-dans les laboratoires médicaux et pharmaceutiques;
-
-c.
-
-la détermination du prix en fonction de la masse pour la vente directe au
-public et la confection de préemballages.
-
 RO 2004 2093
 1
 RS 941.20
@@ -68,13 +59,27 @@ RS 941.210
 RS 946.51
 4
 RS 0.946.526.81
+5
+Nouvelle teneur selon le ch. I de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
 
 1
 
 941.213
-Art. 3
 
 Commerce
+
+b.
+
+la détermination de la masse lors du pesage de patients pour des raisons de
+surveillance, de diagnostic et de traitements médicaux, lors de la préparation
+de médicaments sur ordonnance en pharmacie et lors des analyses effectuées
+dans les laboratoires médicaux et pharmaceutiques;
+
+c.
+
+la détermination du prix en fonction de la masse pour la vente directe au public et la confection de préemballages.
+
+Art. 3
 
 Définitions
 
@@ -87,8 +92,7 @@ la masse;
 
 b.
 
-instrument de pesage à fonctionnement non automatique: instrument de
-pesage nécessitant l’intervention d’un opérateur au cours de la pesée;
+instrument de pesage à fonctionnement non automatique: instrument de pesage nécessitant l’intervention d’un opérateur au cours de la pesée;
 
 c.
 
@@ -98,7 +102,7 @@ les valeurs correspondant à deux indications consécutives (pour une indication
 d.
 
 échelon de vérification (e): valeur exprimée en unités de masse, utilisée pour
-la classification des instruments de pesage à fonctionnement non automatique et pour la définition des limites d’erreurs;
+la classification des instruments de pesage à fonctionnement non automatique et pour la définition des erreurs maximales tolérées6;
 
 e.
 
@@ -118,7 +122,7 @@ tonne
 carat métrique
 Art. 5
 
-(µg)
+(μg)
 (mg)
 (g)
 (kg)
@@ -129,6 +133,17 @@ Conditions de référence, poids étalons
 1 Pour la détermination de résultats de mesure lors de l’évaluation de la conformité
 
 ou de la vérification ultérieure, les valeurs suivantes sont réputées conditions de référence:
+
+6
+
+2
+
+Nouvelle expression selon le ch. II 1 de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+
+941.213
+
+Instruments de pesage à fonctionnement non automatique
+
 a.
 
 température
@@ -148,17 +163,10 @@ masse volumique de l’air
 1,2 kg/m3.
 
 2 Les poids étalons et les pièces de charge utilisés pour la vérification ne doivent pas
-
-être entachés d’une erreur supérieure à un tiers de la limite d’erreur tolérée de
+être entachés d’une erreur supérieure à un tiers de l’erreur maximale7 tolérée de
 l’instrument de pesage à vérifier applicable pour la charge en question.
 
-2
-
-Instruments de pesage à fonctionnement non automatique
-
 Art. 6
-
-941.213
 
 Instruments de pesage de la classe d’exactitude
 
@@ -167,10 +175,9 @@ Instruments de pesage de la classe d’exactitude
 conformément à l’annexe 1, ch. 2, ne peuvent être utilisés que pour peser des minéraux propres à la construction, des déchets, du matériel de démolition et des ordures.
 2 Dans les autres cas, les instruments de pesage de la classe d’exactitude
 ne
-peuvent être utilisés qu’avec l’autorisation de l’Office fédéral de métrologie et
-d’accréditation (office fédéral). L’office fédéral peut accorder des exceptions
-notamment dans le domaine des contrôles routiers ou dans le commerce des biens à
-bon marché.
+peuvent être utilisés qu’avec l’autorisation de l’Office fédéral de métrologie (office
+fédéral). L’office fédéral peut accorder des exceptions, notamment dans le domaine
+des contrôles routiers ou dans le commerce des biens à bon marché. 8
 
 Section 2
 
@@ -198,6 +205,10 @@ Procédures d’évaluation de la conformité
 
 exigences essentielles est évaluée et attestée, au choix du requérant, par l’une des
 procédures mentionnées ci-dessous:
+
+7
+8
+
 a.
 
 l’examen de type conformément à l’annexe 3, ch. 1, suivi soit de la déclaration de conformité au type sur la base de l’assurance de la qualité de la production visée à l’annexe 3, ch. 2, soit de la vérification visée à l’annexe 3,
@@ -207,11 +218,18 @@ b.
 
 la vérification à l’unité conformément à l’annexe 3, ch. 4.
 
+Nouvelle expression selon le ch. II 1 de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+Nouvelle teneur selon le ch. I de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+
+3
+
+941.213
+
+Commerce
+
 2 Lors du choix de la procédure conformément à l’al. 1, let. a, les instruments de pe-
 
-sage à fonctionnement non automatique qui ne possèdent pas de dispositifs
-électroniques et dont le dispositif mesureur de charge n’utilise pas de ressort pour
-équilibrer la charge nécessitent uniquement soit la procédure de la déclaration de
+sage à fonctionnement non automatique qui ne possèdent pas de dispositifs électroniques et dont le dispositif mesureur de charge n’utilise pas de ressort pour équilibrer la charge nécessitent uniquement soit la procédure de la déclaration de
 conformité au type sur la base de l’assurance de la qualité de la production visée à
 l’annexe 3, ch. 2, soit la vérification visée à l’annexe 3, ch. 3.
 Art. 9
@@ -220,12 +238,7 @@ Organismes d’évaluation de la conformité
 
 Les organismes qui exécutent les procédures d’évaluation de la conformité visées à
 l’art. 8 doivent prouver qu’ils satisfont aux critères fixés à l’annexe 4.
-3
-
-941.213
 Art. 10
-
-Commerce
 
 Déclaration de conformité
 
@@ -275,17 +288,21 @@ Dossier technique
 
 1 La personne responsable de la mise sur le marché doit pouvoir présenter dans un
 
-délai raisonnable, pendant dix ans à partir de la fabrication de l’instrument de
-pesage, une documentation technique suffisante pour prouver la satisfaction aux exigences essentielles. Lorsque l’instrument est fabriqué en série, le délai court à partir
+délai raisonnable, pendant dix ans à partir de la fabrication de l’instrument de pesage, une documentation technique suffisante pour prouver la satisfaction aux exigences essentielles. Lorsque l’instrument est fabriqué en série, le délai court à partir
 de la date de fabrication du dernier exemplaire.
+
+4
+
+Instruments de pesage à fonctionnement non automatique
+
+941.213
+
 2 La documentation technique doit être formulée dans une des langues officielles de
 
 la Suisse ou en anglais. Elle peut être formulée dans une autre langue dans la mesure
 où les renseignements nécessaires à l’évaluation sont donnés dans une des langues
 officielles de la Suisse ou en anglais.
 3 Elle doit comprendre au moins:
-
-4
 
 a.
 
@@ -300,11 +317,7 @@ c.
 
 les documents nécessaires à la procédure concernée d’évaluation de la conformité.
 
-Instruments de pesage à fonctionnement non automatique
-
 Art. 12
-
-941.213
 
 Obligation d’annoncer et d’informer
 
@@ -339,6 +352,12 @@ connecté à des dispositifs qui n’ont pas fait l’objet d’une évaluation 
 conformément à l’art. 8, chacun de ces dispositifs doit porter le symbole fixé à
 l’annexe 5, ch. 2.
 
+5
+
+941.213
+
+Commerce
+
 Section 3
 
 Obligations de l’utilisateur
@@ -369,11 +388,6 @@ instruments de pesage qu’il utilise.
 3 Il doit veiller à ce que la maintenance des instruments de pesage qu’il utilise soit
 
 réalisée conformément aux prescriptions.
-5
-
-941.213
-
-Commerce
 
 Section 4
 Contrôles des instruments de pesage après leur mise sur le marché
@@ -397,15 +411,25 @@ Art. 18
 
 Vérification ultérieure, durée de validité de la vérification
 
-1 Les instruments de pesage à fonctionnement non automatique utilisés au sens de
+1 Les instruments de pesage à fonctionnement non automatique utilisés aux fins
 
-l’art. 2, let. a et c sont soumis périodiquement à une vérification ultérieure.
-2 La vérification ultérieure des instruments de pesage à fonctionnement non automa-
+visées à l’art. 2, let. a et c sont soumis périodiquement à une vérification ultérieure
+selon l’annexe 7, ch. 1, de l’ordonnance du 15 février 2006 sur les instruments de
+mesure. 9
 
-tique doit avoir lieu:
+9
 
 6
 
+Nouvelle teneur selon le ch. I de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+
+Instruments de pesage à fonctionnement non automatique
+
+941.213
+
+2 La vérification ultérieure des instruments de pesage à fonctionnement non automa-
+
+tique doit avoir lieu:
 a.
 
 tous les six mois pour les instruments de pesage destinés à imprimer la quantité, le prix unitaire et le prix de vente sur les préemballages aléatoires, à
@@ -432,10 +456,6 @@ tous les trois ans pour:
 1. les instruments de pesage à poids curseur d’une portée supérieure à 5 t;
 2. les instruments de pesage à équilibre automatique ou semi-automatique
 dans les exploitations agricoles;
-
-Instruments de pesage à fonctionnement non automatique
-
-941.213
 
 d.
 
@@ -471,7 +491,12 @@ c.
 
 la vérification ultérieure a été effectuée dans les délais.
 
+7
+
+941.213
 Art. 20
+
+Commerce
 
 Mesures administratives
 
@@ -502,22 +527,27 @@ prend les mesures appropriées pour restaurer la conformité à la loi.
 
 vèlent qu’un instrument de pesage ne répond pas aux prescriptions légales, les infractions sont sanctionnées selon les dispositions pénales prévues aux art. 21 à 24 de
 la loi fédérale du 9 juin 1977 sur la métrologie, aux art. 23 à 30 de la loi fédérale du
+6 octobre 1995 sur les entraves techniques au commerce et à l’art. 248 du code pénal10.
+Art. 2111
 
-7
-
-941.213
-
-Commerce
-
-6 octobre 1995 sur les entraves techniques au commerce et à l’art. 248 du code pénal5.
-Art. 21
-
-Émolument de contrôle
+Emolument de contrôle
 
 Si le contrôle ultérieur (surveillance du marché) ou l’inspection générale révèlent
 que les prescriptions de la présente ordonnance ont été enfreintes, l’autorité de
 contrôle perçoit un émolument calculé d’après la durée du travail, conformément à
-l’ordonnance du 30 octobre 1985 sur les émoluments de vérification6.
+l’ordonnance du 23 novembre 2005 sur les émoluments de vérification12.
+
+10
+11
+12
+
+8
+
+RS 311.0
+Nouvelle teneur selon le ch. I de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+RS 941.298.1
+
+Instruments de pesage à fonctionnement non automatique
 
 Section 5
 
@@ -527,12 +557,14 @@ Art. 22
 
 Dispositions transitoires
 
+941.213
+
 1 Les instruments de pesage à fonctionnement non automatique qui ont été approu-
 
 vés conformément à l’ordonnance du DFJP du 15 août 1986 sur les instruments de
-pesage7 peuvent encore être mis sur le marché et présentés à la vérification initiale
-conformément à l’art. 17 de l’ordonnance du 17 décembre 1984 sur les vérifications
-pendant cinq ans après l’entrée en vigueur de la présente ordonnance.
+pesage13 peuvent encore être mis sur le marché et présentés à la vérification initiale
+définie à l’annexe 5, ch. 2, de l’ordonnance du 15 février 2006 sur les instruments de
+mesure jusqu’au 30 avril 2009.14
 2 Les instruments de pesage à fonctionnement non automatique visés à l’al. 1 ayant
 
 subi la vérification initiale et les instruments de pesage à fonctionnement non automatique qui ont été vérifiés avant l’entrée en vigueur de la présente ordonnance peuvent continuer à être présentés à la vérification ultérieure.
@@ -542,26 +574,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-7
-6
-7
+13
+14
 
-8
+[RO 1986 2013, 2002 2136, 2004 2119. RO 2006 1545 art. 11]
+Nouvelle teneur selon le ch. I de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
 
-RS 311.0
-RS 941.298.1
-RS 941.221.1
+9
 
 941.213
 
-Instruments de pesage à fonctionnement non automatique
+Commerce
 
-Annexe 1
+Annexe 115
 (art. 6 et 7, al. 1)
 
 Exigences essentielles pour les instruments de pesage
 à fonctionnement non automatique
-La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML8).
+La terminologie utilisée est celle de l’Organisation internationale de métrologie légale (OIML16).
 
 Remarque préliminaire
 Pour les instruments de pesage qui comportent ou qui sont connectés à plus d’un
@@ -590,20 +620,23 @@ spéciale
 fine
 moyenne
 ordinaire
-Les spécifications de ces classes figurent au tableau 1.
-8
 
+15
+16
+
+10
+
+Mise à jour selon le ch. II 1 de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
 OIML: Organisation Internationale de Métrologie Légale, Paris.
 Vocabulaire international des termes de métrologie légale (VIML), édition 2000.
-Des renseignements sur les documents de l’OIML peuvent être obtenus auprès de l’Office
-fédéral de métrologie et d’accréditation (metas), Lindenweg 50, 3003 Berne-Wabern.
-
-9
+Des renseignements sur les documents de l’OIML peuvent être obtenus auprès
+de l’Office fédéral de métrologie (METAS), Lindenweg 50, 3003 Berne-Wabern.
 
 941.213
 
-Commerce
+Instruments de pesage à fonctionnement non automatique
 
+Les spécifications de ces classes figurent au tableau 1.
 Classes d’exactitude
 Tableau 1
 Classe
@@ -693,9 +726,11 @@ Font exception les instruments de la classe I avec d < 10–4 g, pour lesquels
 e = 10–3 g.
 
 3
-3.1
 
 Classification
+
+3.1
+
 Instruments à une seule étendue de pesage
 Les instruments équipés d’un dispositif indicateur auxiliaire doivent appartenir aux classes I ou II. Pour ces instruments, les limites minimales de portée pour ces deux classes sont tirées du tableau 1 par remplacement dans la
 colonne 3 de l’échelon de vérification (e) par l’échelon réel (d).
@@ -707,12 +742,11 @@ Si d < 10–4 g, la portée maximale de la classe I peut être inférieure à
 Instruments à étendues de pesage multiples
 Chaque étendue de pesage est classée conformément au ch. 3.1. Si les étendues de pesage se situent dans différentes classes de précision, l’instrument
 devra répondre aux prescriptions les plus sévères. Les étendues de pesage
-
-10
+11
 
 941.213
 
-Instruments de pesage à fonctionnement non automatique
+Commerce
 
 multiples sont autorisées, pourvu qu’elles soient clairement indiquées sur
 l’instrument.
@@ -821,14 +855,14 @@ IIII
 
 *
 
+12
+
 Pour i = r on applique la colonne correspondante du tableau 1, e étant remplacé
 par er
 
-11
-
 941.213
 
-Commerce
+Instruments de pesage à fonctionnement non automatique
 
 4
 
@@ -837,24 +871,24 @@ Exactitude
 4.1
 
 Dans l’application des procédures prévues à l’art. 8, l’erreur d’indication ne
-doit pas dépasser l’erreur d’indication maximale tolérée, comme indiqué au
-tableau 3. En cas d’indication numérique, l’erreur doit être corrigée de
-l’erreur d’arrondissage.
+doit pas dépasser l’erreur maximale tolérée, comme indiqué au tableau 3. En
+cas d’indication numérique, l’erreur doit être corrigée de l’erreur
+d’arrondissage.
 
 4.2
 
-Les limites d’erreur tolérées s’appliquent à la valeur nette et à la valeur de
+Les erreurs maximales tolérées s’appliquent à la valeur nette et à la valeur de
 tare pour toutes les charges possibles, excepté les valeurs de tare prédéterminées.
 
 4.3
 
-Les limites d’erreur tolérées en service sont le double des limites d’erreur
+Les erreurs maximales tolérées en service sont le double des limites d’erreur
 tolérées fixées au ch. 4.1.
-Limites d’erreur tolérées
+Erreurs maximales tolérées
 Tableau 3
-Limites
+Erreurs
 ± 0,5 e
-d’erreur
+maximales
 tolérées pour
 charge m
 en classe:
@@ -914,11 +948,11 @@ l’intervalle de température spécifié par le fabricant. La valeur de cet int
 15 °C pour un instrument de classe II;
 30 °C pour un instrument de classe III ou IIII.
 
-12
-
-Instruments de pesage à fonctionnement non automatique
+13
 
 941.213
+
+Commerce
 
 En l’absence de spécification du fabricant, l’intervalle de température applicable est celui de –10 °C à +40 °C.
 7.3
@@ -972,17 +1006,17 @@ Les dispositifs électroniques numériques doivent toujours exercer un contrôle
 En cas de détection automatique d’une erreur de durabilité significative, les
 instruments électroniques doivent émettre un signal visuel ou sonore qui
 persiste jusqu’à ce que l’utilisateur prenne des mesures correctives ou jusqu’à disparition de l’erreur.
-13
+
+14
+
+Instruments de pesage à fonctionnement non automatique
 
 941.213
-
-Commerce
 
 8.4
 
 Des équipements extérieurs ne peuvent être connectés à un instrument de
-pesage électronique que par le biais d’une interface appropriée. Cela ne
-devra pas influer négativement sur les qualités métrologiques de l’instrument.
+pesage électronique que par le biais d’une interface appropriée. Cela ne devra pas influer négativement sur les qualités métrologiques de l’instrument.
 
 8.5
 
@@ -1003,14 +1037,13 @@ Indication des résultats de pesée et des autres valeurs de poids
 9.1
 
 L’indication des résultats de pesée et des autres valeurs de poids devra être
-précise, non ambiguë et non susceptible d’induire en erreur; le dispositif
-indicateur devra permettre une lecture facile de l’indication en conditions
+précise, non ambiguë et non susceptible d’induire en erreur; le dispositif indicateur devra permettre une lecture facile de l’indication en conditions
 normales d’utilisation.
 
 9.2
 
 Les noms et les symboles des unités visées à l’art. 4 doivent être conformes
-aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités9.
+aux prescriptions de l’ordonnance du 23 novembre 1994 sur les unités17.
 
 9.3
 
@@ -1044,24 +1077,21 @@ Mise à zéro
 Les instruments peuvent être équipés de dispositifs de mise à zéro. Le fonctionnement de ces dispositifs doit permettre une mise à zéro précise, et ne
 doit pas être la cause de résultats de mesure incorrects.
 
-9
+13
+17
 
-14
-
+Dispositifs de tare et dispositifs de prédétermination de la tare
 RS 941.202
 
-Instruments de pesage à fonctionnement non automatique
-
-13
+15
 
 941.213
 
-Dispositifs de tare et dispositifs de prédétermination de la tare
+Commerce
+
 Les instruments peuvent avoir un ou plusieurs dispositifs de tare et un dispositif de prédétermination de la tare. L’utilisation des dispositifs de tare doit
 permettre une mise à zéro précise et garantir des pesées nettes correctes.
-L’utilisation du dispositif de prédétermination de la tare doit garantir la
-détermination correcte de la valeur nette calculée.
-
+L’utilisation du dispositif de prédétermination de la tare doit garantir la détermination correcte de la valeur nette calculée.
 14
 
 Prescriptions additionnelles applicables aux instruments pour la vente
@@ -1126,37 +1156,39 @@ instruments indiquant le prix pour vente directe au public, dans la mesure où
 elles s’appliquent à l’instrument en question. L’impression de l’étiquette de
 prix doit être impossible en dessous d’une portée minimale.
 
-15
+16
 
 941.213
 
-Commerce
+Instruments de pesage à fonctionnement non automatique
 
 Annexe 2
 (art. 7, al. 2)
 
 Normes harmonisées pour instruments de pesage
 à fonctionnement non automatique
-Norme européenne EN 45501:199210
+Norme européenne EN 45501:199218
 Aspects métrologiques des instruments de pesage à fonctionnement non automatique
 
-10
+18
 
-16
+Les normes mentionnées peuvent être obtenues auprès de l’Association suisse
+de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
 
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (ASN), Bürglistrasse 29, 8400 Winterthur.
-
-Instruments de pesage à fonctionnement non automatique
+17
 
 941.213
-Annexe 3
+
+Commerce
+
+Annexe 319
 (art. 8)
 
 Procédures d’évaluation de la conformité pour instruments
 de pesage à fonctionnement non automatique
 1
 
-Examen de type
+Examen de type (Module B)
 
 1.1
 
@@ -1205,15 +1237,19 @@ Lorsque le type satisfait aux dispositions de la présente ordonnance,
 l’organisme d’évaluation de la conformité délivre au demandeur un certificat
 d’approbation de type. Ce certificat contient les conclusions de l’examen, les
 conditions (le cas échéant) de sa validité, les données nécessaires à l’identification de l’instrument approuvé et, si nécessaire, une description de son
-fonctionnement. Tous les éléments techniques pertinents, tels que dessins et
-schémas, sont à annexer au certificat d’approbation de type.
 
-17
+19
+
+18
+
+Mise à jour selon le ch. II 2 de l'O du DFJP du 2 oct. 2006 (RO 2006 4189).
+
+Instruments de pesage à fonctionnement non automatique
 
 941.213
 
-Commerce
-
+fonctionnement. Tous les éléments techniques pertinents, tels que dessins et
+schémas, sont à annexer au certificat d’approbation de type.
 Le certificat a une validité de dix ans à compter de la date de sa délivrance et
 peut être renouvelé pour de nouvelles périodes de dix ans.
 En cas de changements fondamentaux dans la conception de l’instrument,
@@ -1252,7 +1288,7 @@ d’approbation de type.
 2
 
 Déclaration de conformité au type sur la base de l’assurance
-de la qualité de la production
+de la qualité de la production (Module D)
 
 2.1
 
@@ -1260,19 +1296,18 @@ La déclaration de conformité au type sur la base de l’assurance de la qualit
 de la production est la procédure par laquelle le fabricant qui satisfait aux
 obligations du ch. 2.2 déclare que les instruments sont, le cas échéant, conformes au type décrit dans le certificat d’approbation de type et satisfont aux
 exigences de la présente ordonnance qui s’y appliquent.
-Le fabricant ou son mandataire appose sur chaque instrument la marque de
-conformité et les inscriptions prévues à l’annexe 5 et établit une déclaration
-écrite de conformité.
 
-18
-
-Instruments de pesage à fonctionnement non automatique
+19
 
 941.213
 
+Commerce
+
+Le fabricant ou son mandataire appose sur chaque instrument la marque de
+conformité et les inscriptions prévues à l’annexe 5 et établit une déclaration
+écrite de conformité.
 La marque de conformité est suivie du numéro d’identification de
-l’organisme d’évaluation de la conformité responsable de la surveillance
-visée au ch. 2.4.
+l’organisme d’évaluation de la conformité responsable de la surveillance visée au ch. 2.4.
 2.2
 
 Le fabricant doit avoir mis en œuvre de manière appropriée un système de
@@ -1289,9 +1324,8 @@ Le fabricant introduit une demande d’approbation de son système d’assurance
 La demande comprend:
 – l’engagement de respecter les obligations découlant du système d’assurance de la qualité approuvé,
 – l’engagement de maintenir le système d’assurance de la qualité approuvé en vue d’assurer en permanence son adéquation et son efficacité.
-Le fabricant met à la disposition de l’organisme d’évaluation de la conformité toutes les informations nécessaires, en particulier la documentation
-relative au système d’assurance de la qualité et celle relative à la conception
-de l’instrument de pesage.
+Le fabricant met à la disposition de l’organisme d’évaluation de la conformité toutes les informations nécessaires, en particulier la documentation relative au système d’assurance de la qualité et celle relative à la conception de
+l’instrument de pesage.
 
 2.3.2
 
@@ -1311,22 +1345,22 @@ fabrication, ainsi que de leur fréquence,
 pour le produit et le fonctionnement efficace du système d’assurance de
 la qualité.
 
+20
+
+Instruments de pesage à fonctionnement non automatique
+
 2.3.3
+
+941.213
 
 L’organisme d’évaluation de la conformité examine et évalue le système
 d’assurance de la qualité pour déterminer s’il satisfait aux exigences visées
 au ch. 2.3.2. Il présume la conformité à ces exigences lorsque le système met
 en œuvre la norme harmonisée correspondante.
-
-19
-
-941.213
-
-Commerce
-
 L’organisme d’évaluation de la conformité notifie sa décision au fabricant et
 en informe les autres organismes d’évaluation de la conformité. La notification au fabricant comprend les conclusions de l’examen et, en cas de refus,
 la justification de la décision.
+
 2.3.4
 
 Le fabricant ou son représentant autorisé tient l’organisme d’évaluation de la
@@ -1367,7 +1401,7 @@ L’organisme d’évaluation de la conformité s’assure que le fabricant main
 
 3
 
-Vérification du produit
+Vérification du produit (Module F)
 
 3.1
 
@@ -1375,22 +1409,19 @@ La vérification du produit est la procédure par laquelle le fabricant ou son
 mandataire établi en Suisse assure et déclare que les instruments qui ont été
 soumis aux dispositions du ch. 3.3 sont conformes, le cas échéant, au type
 décrit dans le certificat d’examen de type et remplissent les exigences applicables de la présente ordonnance.
+21
+
+941.213
+
+Commerce
 
 3.2
 
 Le fabricant prend toutes les mesures nécessaires pour que le procédé de
-fabrication assure la conformité des instruments, le cas échéant, au type
-décrit dans le certificat d’approbation de type et aux exigences applicables
-de la présente ordonnance. Le fabricant ou son mandataire établi en Suisse
+fabrication assure la conformité des instruments, le cas échéant, au type décrit dans le certificat d’approbation de type et aux exigences applicables de
+la présente ordonnance. Le fabricant ou son mandataire établi en Suisse appose la marque de conformité sur chaque instrument de pesage et établit une
+déclaration écrite de conformité.
 
-20
-
-Instruments de pesage à fonctionnement non automatique
-
-941.213
-
-appose la marque de conformité sur chaque instrument de pesage et établit
-une déclaration écrite de conformité.
 3.3
 
 L’organisme d’évaluation de la conformité effectue les examens et les essais
@@ -1399,9 +1430,7 @@ comme spécifié au ch. 3.5.
 
 3.4
 
-Pour les instruments de pesage non soumis à approbation de type, la documentation relative à la conception de l’instrument visée au ch. 6 doit être
-accessible à l’organisme d’évaluation de la conformité si celui-ci la
-demande.
+Pour les instruments de pesage non soumis à approbation de type, la documentation relative à la conception de l’instrument visée au ch. 6 doit être accessible à l’organisme d’évaluation de la conformité si celui-ci la demande.
 
 3.5
 
@@ -1426,31 +1455,30 @@ les attestations de conformité de l’organisme d’évaluation de la conformit
 
 4
 
-Vérification à l’unité
+Vérification à l’unité (Module G)
 
 4.1
 
 La vérification à l’unité est la procédure par laquelle le fabricant ou son
 mandataire établi en Suisse assure et déclare que l’instrument de pesage, en
 général conçu pour une application spécifique et qui a obtenu l’attestation
-visée au ch. 4.2, est conforme aux exigences applicables de la présente
-ordonnance. Le fabricant ou son mandataire établi en Suisse appose la marque de conformité sur l’instrument de pesage et établit une déclaration écrite
-de conformité.
+visée au ch. 4.2, est conforme aux exigences applicables de la présente ordonnance. Le fabricant ou son mandataire établi en Suisse appose la marque
+de conformité sur l’instrument de pesage et établit une déclaration écrite de
+conformité.
 
 4.2
 
 L’organisme d’évaluation de la conformité examine l’instrument de pesage
-et effectue les essais appropriés, définis dans la ou les normes applicables
-visées à l’art. 7, al. 2, ou des essais équivalents en vue de la vérification de
-sa conformité aux exigences applicables de la présente ordonnance.
+et effectue les essais appropriés, définis dans la ou les normes applicables visées à l’art. 7, al. 2, ou des essais équivalents en vue de la vérification de sa
+conformité aux exigences applicables de la présente ordonnance.
 L’organisme d’évaluation de la conformité appose ou fait apposer son numéro d’identification sur l’instrument de pesage dont la conformité aux exigences a été constatée et établit une attestation écrite de conformité relative
 aux essais effectués.
 
-21
+22
+
+Instruments de pesage à fonctionnement non automatique
 
 941.213
-
-Commerce
 
 4.3
 
@@ -1506,16 +1534,14 @@ les attestations de conformité de l’organisme d’évaluation de la conformit
 
 5.3.3
 
-22
-
 Le fabricant qui a choisi la déclaration de conformité au type sur la base de
 l’assurance de la qualité de la production à la première étape peut, pour la
-deuxième étape, soit utiliser la même procédure, soit décider d’utiliser la
-vérification.
-
-Instruments de pesage à fonctionnement non automatique
+deuxième étape, soit utiliser la même procédure, soit décider d’utiliser la vérification.
+23
 
 941.213
+
+Commerce
 
 5.3.4
 
@@ -1552,12 +1578,11 @@ pas été appliquées;
 – les certificats d’approbation de type et les résultats d’essais correspondants concernant des instruments contenant des éléments identiques à
 ceux du projet.
 
-23
+24
+
+Instruments de pesage à fonctionnement non automatique
 
 941.213
-
-Commerce
-
 Annexe 4
 (art. 9)
 
@@ -1587,16 +1612,16 @@ les évaluations de la conformité (secret professionnel).
 5
 
 Les organismes doivent souscrire une assurance de responsabilité civile si
-leur responsabilité civile n’est pas couverte par l’État en vertu de la loi
-nationale.
+leur responsabilité civile n’est pas couverte par l’État en vertu de la loi nationale.
 
 L’autorité de désignation procède à une vérification périodique des conditions indiquées aux ch. 1 et 2.
 
-24
-
-Instruments de pesage à fonctionnement non automatique
+25
 
 941.213
+
+Commerce
+
 Annexe 5
 (art. 13, al. 1)
 
@@ -1614,7 +1639,7 @@ CH
 b.
 c.
 
-1.2
+26
 
 La hauteur du symbole ne peut pas être inférieure à 5 mm.
 – Le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué la surveillance, la vérification ou la vérification à l’unité.
@@ -1644,16 +1669,17 @@ Lim …;
 – le cas échéant, les limites particulières de température sous la forme: … °C / … °C;
 – le cas échéant, le rapport entre récepteur de poids et de charge.
 
-Les instruments doivent être pourvus d’aménagements permettant l’apposition de la marque de conformité et des inscriptions. Ceux-ci doivent être
-tels qu’il soit impossible de les enlever sans les endommager et doivent être
-visibles lorsque l’instrument se trouve en position de fonctionnement nor25
+Instruments de pesage à fonctionnement non automatique
 
 941.213
 
-Commerce
+1.2
 
-mal. La marque et les inscriptions indiquées ci-dessus doivent être apposées
+Les instruments doivent être pourvus d’aménagements permettant l’apposition de la marque de conformité et des inscriptions. Ceux-ci doivent être
+tels qu’il soit impossible de les enlever sans les endommager et doivent être
+visibles lorsque l’instrument se trouve en position de fonctionnement normal. La marque et les inscriptions indiquées ci-dessus doivent être apposées
 ensemble sur l’instrument de manière distincte.
+
 1.3
 
 Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à
@@ -1681,9 +1707,8 @@ Les marques ne doivent pas être enlevées lors des vérifications ultérieures.
 1.7
 
 Il est interdit d’apposer sur les instruments de pesage des marquages susceptibles de tromper les tiers sur la signification et le graphisme de la marque de
-conformité. Toute autre marque peut être apposée sur les instruments de
-pesage à condition de ne pas réduire la visibilité et la lisibilité de la marque
-de conformité.
+conformité. Toute autre marque peut être apposée sur les instruments de pesage à condition de ne pas réduire la visibilité et la lisibilité de la marque de
+conformité.
 
 2
 
@@ -1694,4 +1719,10 @@ Le symbole pour le marquage de dispositifs complémentaires conformément
 un fond carré rouge d’au moins 25 mm de côté, le tout barré par les deux
 diagonales du carré.
 
-26
+27
+
+941.213
+
+28
+
+Commerce
