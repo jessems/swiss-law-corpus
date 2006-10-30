@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20060118-de-pdf-a.pdf"
+version: "2006-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20061031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20061031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 21. Februar 2006)
+(Stand am 20. Februar 2007)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -289,7 +289,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 18. Januar 20068
+Geltungsbereich am 3. Februar 20078
 Vertragsstaaten
 
 Ratifikation
@@ -302,8 +302,10 @@ Andorra*
 Argentinien*
 Armenien*
 Aserbaidschan*
+Australien*
 Bahrain*
 Bangladesch*
+Belarus*
 Belgien* a
 Belize*
 Benin*
@@ -335,8 +337,6 @@ Israel*
 Italien*
 Jamaika*
 Japan*
-Kambodscha*
-Kanada*
 
 24. September 2003 B
 30. April
@@ -345,8 +345,11 @@ Kanada*
 30. September 2005
 3. Juli
 2002
+26. September 2006
 21. September 2004 B
 6. September 2000
+25. Januar
+2006 B
 6. Mai
 2002
 1. Dezember 2003
@@ -403,10 +406,6 @@ Kanada*
 2002
 2. August
 2004
-16. Juli
-2004
-7. Juli
-2000
 
 24. Oktober
 2003
@@ -418,10 +417,14 @@ Kanada*
 2005
 3. August
 2002
+26. Oktober
+2006
 21. Oktober
 2004
 12. Februar
 2002
+25. Februar
+2006
 6. Juni
 2002
 1. Januar
@@ -474,17 +477,13 @@ Kanada*
 9. Juni
 2002
 2. September 2004
-16. August
-2004
-12. Februar
-2002
 
 8
 
 8
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.107.1
 
@@ -498,6 +497,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kambodscha*
+Kanada*
 Kap Verde*
 Kasachstan*
 Katar*
@@ -508,6 +509,7 @@ Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
 Kuwait*
+Laos*
 Lesotho*
 Lettland*
 Libyen*
@@ -526,6 +528,7 @@ Monaco*
 Mongolei*
 Mosambik*
 Namibia*
+Nepal*
 Neuseeland* b
 Nicaragua*
 Norwegen* **
@@ -538,11 +541,11 @@ Philippinen*
 Polen* **
 Portugal*
 Ruanda*
-Rumänien*
-Schweden* **
-Schweiz*
-Senegal*
 
+16. Juli
+2004
+7. Juli
+2000
 10. Mai
 2002 B
 10. April
@@ -561,10 +564,10 @@ Senegal*
 2002
 26. August
 2004 B
+20. September 2006 B
 24. September 2003
 19. Dezember 2005
-29. Oktober
-2004 B
+29. Oktober 2004 B
 4. Februar
 2005
 20. Februar
@@ -586,12 +589,12 @@ Senegal*
 7. April
 2004
 13. November 2001
-6. Oktober
-2004
-19. Oktober
-2004 B
+6. Oktober 2004
+19. Oktober 2004 B
 16. April
 2002
+3. Januar
+2007
 12. November 2001
 17. März
 2005 B
@@ -612,14 +615,11 @@ Senegal*
 2003
 23. April
 2002 B
-10. November 2001
-20. Februar
-2003
-26. Juni
-2002
-3. März
-2004
 
+16. August
+2004
+12. Februar
+2002
 10. Juni
 2002
 10. Mai
@@ -638,6 +638,8 @@ Senegal*
 13. Juni
 2002
 26. September 2004
+20. Oktober
+2006
 24. Oktober
 2003
 19. Januar
@@ -670,6 +672,8 @@ Senegal*
 19. November 2004
 16. Mai
 2002
+3. Februar
+2007
 12. Februar
 2002
 17. April
@@ -692,14 +696,6 @@ Senegal*
 19. September 2003
 23. Mai
 2002
-12. Februar
-2002
-20. März
-2003
-26. Juli
-2002
-3. April
-2004
 9
 
 0.107.1
@@ -713,8 +709,13 @@ Beitritt (B)
 
 Inkrafttreten
 
-Serbien und Montenegro*
+Rumänien*
+Schweden* **
+Schweiz*
+Senegal*
+Serbien*
 Sierra Leone*
+Slowakei*
 Slowenien*
 Spanien* **
 Sri Lanka*
@@ -722,6 +723,7 @@ Sudan*
 Syrien*
 Tadschikistan*
 Tansania*
+Thailand*
 Timor-Leste*
 Togo*
 Tschad*
@@ -737,21 +739,31 @@ Vereinigte Staaten*
 Vereinigtes Königreich* **
 Vietnam*
 
+10. November 2001
+20. Februar
+2003
+26. Juni
+2002
+3. März
+2004
 31. Januar
 2003
 15. Mai
 2002
+7. Juli
+2006
 23. September 2004
 8. März
 2002
 8. September 2000
 26. Juli
 2005
-17. Oktober
-2003 B
+17. Oktober 2003 B
 5. August
 2002 B
 11. November 2004 B
+27. Februar
+2006 B
 2. August
 2004 B
 28. November 2005
@@ -775,10 +787,20 @@ Vietnam*
 2003
 20. Dezember 2001
 
+12. Februar
+2002
+20. März
+2003
+26. Juli
+2002
+3. April
+2004
 28. Februar
 2003
 5. Juni
 2002
+7. August
+2006
 23. Oktober
 2004
 8. April
@@ -790,6 +812,8 @@ Vietnam*
 17. November 2003
 5. September 2002
 11. Dezember 2004
+27. März
+2006
 2. September 2004
 28. Dezember 2005
 28. September 2002
@@ -826,6 +850,13 @@ a Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 b Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung
 beim Depositar eine diesbezügliche Erklärung hinterlegt hat.
 
+10
+
+Beteiligung von Kindern an bewaffneten Konflikten.
+Fakultativprot. zum Übereink. über die Rechte des Kindes
+
+0.107.1
+
 Vorbehalte und Erklärungen
 Schweiz9
 Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
@@ -835,6 +866,12 @@ sieht dieses Alter vor.
 
 9
 
-10
-
 Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
+
+11
+
+0.107.1
+
+12
+
+Menschenrechte und Grundfreiheiten
