@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20060118-it-pdf-a.pdf"
+version: "2006-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20061031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20061031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 12 giugno 20022
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
 Entrato in vigore per la Svizzera il 26 luglio 2002
 
-(Stato 21 febbraio 2006)
+(Stato 20 febbraio 2007)
 
 Gli Stati parte al presente Protocollo,
 incoraggiati dal grande sostegno raccolto dalla Convenzione sui diritti del fanciullo3,
@@ -104,7 +104,7 @@ hanno convenuto quanto segue:
 2
 
 RS 0.822.728.2
-FF 2001 1086
+RS 0.120
 
 Partecipazione di fanciulli a conflitti armati Prot. facoltativo alla Conv. sui diritti del fanciullo
 
@@ -270,7 +270,7 @@ gli Stati che hanno firmato la Convenzione.
 
 Partecipazione di fanciulli a conflitti armati Prot. facoltativo alla Conv. sui diritti del fanciullo
 
-Campo d'applicazione il 18 gennaio 20067
+Campo d’applicazione il 3 febbraio 20077
 Stati partecipanti
 
 Ratifica
@@ -280,10 +280,12 @@ Afghanistan*
 Andorra*
 Argentina*
 Armenia*
+Australia*
 Austria*
 Azerbaigian*
 Bahrein*
 Bangladesh*
+Belarus*
 Belgio* a
 Belize*
 Benin*
@@ -295,6 +297,7 @@ Bulgaria*
 Cambogia*
 Canada*
 Capo Verde*
+Ceca Repubblica *
 Ciad*
 Cile*
 Colombia*
@@ -309,21 +312,20 @@ Dominica*
 Ecuador*
 El Salvador*
 Eritrea*
-Filippine
+Filippine*
 Finlandia* **
 Francia*
-Germania* **
-Giamaica*
-Giappone*
 
 24 settembre
 30 aprile
 10 settembre
 30 settembre
+26 settembre
 1° febbraio
 3 luglio
 21 settembre
 6 settembre
+25 gennaio
 6 maggio
 1 dicembre
 31 gennaio
@@ -335,6 +337,7 @@ Giappone*
 16 luglio
 7 luglio
 10 maggio
+30 novembre
 28 agosto
 31 luglio
 25 maggio
@@ -352,9 +355,6 @@ Giappone*
 26 agosto
 10 aprile
 5 febbraio
-13 dicembre
-9 maggio
-2 agosto
 
 7
 
@@ -364,10 +364,12 @@ Entrata in vigore
 2001
 2002
 2005
+2006
 2002
 2002
 2004 A
 2000
+2006 A
 2002
 2003
 2005
@@ -379,6 +381,7 @@ Entrata in vigore
 2004
 2000
 2002 A
+2001
 2002
 2003
 2005
@@ -396,18 +399,17 @@ Entrata in vigore
 2003
 2002
 2003
-2004
-2002
-2004
 
 24 ottobre
 12 febbraio
 10 ottobre
 30 ottobre
+26 ottobre
 12 febbraio
 3 agosto
 21 ottobre
 12 febbraio
+25 febbraio
 6 giugno
 1 gennaio
 28 febbraio
@@ -419,6 +421,7 @@ Entrata in vigore
 16 agosto
 12 febbraio
 10 giugno
+12 febbraio
 28 settembre
 31 agosto
 25 giugno
@@ -436,18 +439,17 @@ Entrata in vigore
 26 settembre
 10 maggio
 5 marzo
-13 gennaio
-9 giugno
-2 settembre
 
 2003
 2002
 2002
 2005
+2006
 2002
 2002
 2004
 2002
+2006
 2002
 2004
 2005
@@ -460,28 +462,26 @@ Entrata in vigore
 2002
 2002
 2002
-2003
-2005
-2002
-2004
-2003
-2002
-2002
-2004
-2004
-2002
-2004
-2002
-2005
-2003
 2002
 2003
 2005
 2002
 2004
+2003
+2002
+2002
+2004
+2004
+2002
+2004
+2002
+2005
+2003
+2002
+2003
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -494,6 +494,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Germania* **
+Giamaica*
+Giappone*
 Grecia*
 Guatemala*
 Honduras*
@@ -506,6 +509,7 @@ Kazakistan*
 Kenya*
 Kirghizistan*
 Kuwait*
+Laos*
 Lesotho*
 Lettonia*
 Libia*
@@ -524,6 +528,7 @@ Monaco*
 Mongolia*
 Mozambico*
 Namibia*
+Nepal
 Nicaragua*
 Norvegia* **
 Nuova Zelanda* b
@@ -534,12 +539,10 @@ Perù*
 Polonia* **
 Portogallo*
 Qatar*
-Regno Unito* **
-Repubblica Ceca*
-Romania*
-Ruanda*
-Santa Sede*
 
+13 dicembre
+9 maggio
+2 agosto
 22 ottobre
 9 maggio
 14 agosto
@@ -552,6 +555,7 @@ Santa Sede*
 28 gennaio
 13 agosto
 26 agosto
+20 settembre
 24 settembre
 19 dicembre
 29 ottobre
@@ -570,6 +574,7 @@ Santa Sede*
 6 ottobre
 19 ottobre
 16 aprile
+3 gennaio
 17 marzo
 23 settembre
 12 novembre
@@ -580,16 +585,14 @@ Santa Sede*
 7 aprile
 19 agosto
 25 luglio
-24 giugno
-30 novembre
-10 novembre
-23 aprile
-24 ottobre
 
 8
 
 Entrata in vigore
 
+2004
+2002
+2004
 2003
 2002
 2002 A
@@ -602,6 +605,7 @@ Entrata in vigore
 2002
 2003 A
 2004 A
+2006 A
 2003
 2005
 2004 A
@@ -620,6 +624,7 @@ Entrata in vigore
 2004
 2004 A
 2002
+2007
 2005 A
 2003
 2001
@@ -630,12 +635,10 @@ Entrata in vigore
 2005
 2003
 2002 A
-2003
-2001
-2001
-2002 A
-2001
 
+13 gennaio
+9 giugno
+2 settembre
 22 novembre
 9 giugno
 14 settembre
@@ -648,6 +651,7 @@ Entrata in vigore
 12 febbraio
 13 settembre
 26 settembre
+20 ottobre
 24 ottobre
 19 gennaio
 28 novembre
@@ -666,6 +670,7 @@ Entrata in vigore
 6 novembre
 19 novembre
 16 maggio
+3 febbraio
 17 aprile
 23 ottobre
 12 febbraio
@@ -676,12 +681,10 @@ Entrata in vigore
 7 maggio
 19 settembre
 25 agosto
-24 luglio
-12 febbraio
-12 febbraio
-23 maggio
-12 febbraio
 
+2005
+2002
+2004
 2003
 2002
 2002
@@ -694,6 +697,7 @@ Entrata in vigore
 2002
 2003
 2004
+2006
 2003
 2006
 2004
@@ -712,6 +716,7 @@ Entrata in vigore
 2004
 2004
 2002
+2007
 2005
 2003
 2002
@@ -721,11 +726,6 @@ Entrata in vigore
 2002
 2005
 2003
-2002
-2003
-2002
-2002
-2002
 2002
 
 0.107.1
@@ -737,10 +737,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito* **
+Romania*
+Ruanda*
+Santa Sede*
 Senegal*
-Serbia e Montenegro*
+Serbia*
 Sierra Leone*
 Siria*
+Slovacchia*
 Slovenia*
 Spagna* **
 Sri Lanka*
@@ -750,6 +755,7 @@ Svezia* **
 Svizzera*
 Tagikistan*
 Tanzania*
+Thailandia*
 Timor-Leste*
 Togo*
 Tunisia*
@@ -761,10 +767,15 @@ Uruguay*
 Venezuela*
 Vietnam*
 
+24 giugno
+10 novembre
+23 aprile
+24 ottobre
 3 marzo
 31 gennaio
 15 maggio
 17 ottobre
+7 luglio
 23 settembre
 8 marzo
 8 settembre
@@ -774,6 +785,7 @@ Vietnam*
 26 giugno
 5 agosto
 11 novembre
+27 febbraio
 2 agosto
 28 novembre
 2 gennaio
@@ -793,10 +805,15 @@ b
 
 Entrata in vigore
 
+2003
+2001
+2002 A
+2001
 2004
 2003
 2002
 2003 A
+2006
 2004
 2002
 2000
@@ -806,6 +823,7 @@ Entrata in vigore
 2002
 2002 A
 2004 A
+2006 A
 2004 A
 2005
 2003
@@ -817,10 +835,15 @@ Entrata in vigore
 2003
 2001
 
+24 luglio
+12 febbraio
+23 maggio
+12 febbraio
 3 aprile
 28 febbraio
 5 giugno
 17 novembre
+7 agosto
 23 ottobre
 8 aprile
 12 febbraio
@@ -830,6 +853,7 @@ Entrata in vigore
 26 luglio
 5 settembre
 11 dicembre
+27 marzo
 2 settembre
 28 dicembre
 2 febbraio
@@ -841,10 +865,15 @@ Entrata in vigore
 23 ottobre
 12 febbraio
 
+2003
+2002
+2002
+2002
 2004
 2003
 2002
 2003
+2006
 2004
 2002
 2002
@@ -854,6 +883,7 @@ Entrata in vigore
 2002
 2002
 2004
+2006
 2004
 2005
 2003
@@ -867,29 +897,29 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet
+Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
+Berna.
 La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese,
 fiamminga e germanofona.
 La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il
 Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il depositario.
+
+9
+
+0.107.1
+
+Diritto dell’uomo e libertà fondamentali
 
 Riserve e dichiarazioni
 Svizzera8
 Il Governo svizzero dichiara in accordo con l’articolo 3 paragrafo 2 del Protocollo
 facoltativo che l’età minima per l’arruolamento di volontari nelle forze armate
 nazionali è di 18 anni. Tale età è prevista dall’ordinamento giuridico svizzero.
+
 8
-
-Art. 1 cpv. 3 del DF del 12 giug. 2002 (RU 2002 3578).
-
-9
-
-0.107.1
 
 10
 
-Diritto dell’uomo e libertà fondamentali
+Art. 1 cpv. 3 del DF del 12 giug. 2002 (RU 2002 3578).

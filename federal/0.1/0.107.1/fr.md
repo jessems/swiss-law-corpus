@@ -4,14 +4,15 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20060118-fr-pdf-a.pdf"
+version: "2006-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20061031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20061031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
 0.107.1
+
 Protocole facultatif
 à la Convention relative aux droits de l’enfant,
 concernant l’implication d’enfants dans les conflits armés
@@ -20,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 12 juin 20021
 Instrument de ratification déposé par la Suisse le 26 juin 2002
 Entré en vigueur pour la Suisse le 26 juillet 2002
 
-(Etat le 21 février 2006)
+(Etat le 20 février 2007)
 
 Les Etats Parties au présent Protocole,
 encouragés par l’appui considérable recueilli par la Convention relative aux droits de
@@ -47,7 +48,7 @@ applicable,
 
 RO 2002 3579; FF 2001 5977
 1
-Art. 1 al. 1 de l'AF du 12 juin 2002 (RO 2002 3578)
+Art. 1 al. 1 de l’AF du 12 juin 2002 (RO 2002 3578)
 2
 RS 0.107
 3
@@ -263,7 +264,7 @@ tous les Etats qui ont signé la Convention.
 
 Implication d'enfants dans les conflits armés Prot. facultatif à la conv. relative aux droits de l'enfant
 
-Champ d’application le 18 janvier 20066
+Champ d'application le 3 février 20076
 Etats parties
 
 Ratification
@@ -273,11 +274,13 @@ Afghanistan*
 Allemagne* **
 Andorre*
 Argentine*
-Arménie
+Arménie*
+Australie*
 Autriche*
 Azerbaïdjan*
 Bahreïn*
 Bangladesh*
+Bélarus*
 Belgique* a
 Belize*
 Bénin*
@@ -291,8 +294,8 @@ Canada*
 Cap-Vert*
 Chili*
 Colombie*
-Congo (Kinshasa) *
-Corée (Sud) *
+Congo (Kinshasa)*
+Corée (Sud)*
 Costa Rica*
 Croatie*
 Danemark*
@@ -306,18 +309,18 @@ Espagne* **
 Etats-Unis*
 Finlande* **
 France*
-Grèce*
-Guatemala*
 
 24 septembre
 13 décembre
 30 avril
 10 septembre
 30 septembre
+26 septembre
 1er février
 3 juillet
 21 septembre
 6 septembre
+25 janvier
 6 mai
 1er décembre
 31 janvier
@@ -346,8 +349,6 @@ Guatemala*
 23 décembre
 10 avril
 5 février
-22 octobre
-9 mai
 
 6
 
@@ -358,10 +359,12 @@ Entrée en vigueur
 2001
 2002
 2005
+2006
 2002
 2002
 2004 A
 2000
+2006 A
 2002
 2003
 2005
@@ -390,18 +393,18 @@ Entrée en vigueur
 2002
 2002
 2003
-2003
-2002
 
 24 octobre
 13 janvier
 12 février
 10 octobre
 30 octobre
+26 octobre
 12 février
 3 août
 21 octobre
 12 février
+25 février
 6 juin
 1er janvier
 28 février
@@ -430,51 +433,49 @@ Entrée en vigueur
 23 janvier
 10 mai
 5 mars
-22 novembre
-9 juin
 
 2003
 2005
 2002
 2002
 2005
+2006
 2002
 2002
+2004
+2002
+2006
+2002
+2004
+2005
+2005
+2003
+2004
+2004
+2002
+2004
+2002
+2002
+2003
+2005
+2002
+2004
+2003
+2002
+2002
+2004
 2004
 2002
 2002
 2004
 2005
-2005
-2003
-2004
-2004
-2002
-2004
-2002
-2002
-2003
-2005
-2002
-2004
-2003
-2002
-2002
-2004
-2004
-2002
-2002
-2004
-2005
 2002
 2003
 2002
 2003
-2003
-2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
 
 7
 
@@ -487,6 +488,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Grèce*
+Guatemala*
 Honduras*
 Inde*
 Irlande*
@@ -499,6 +502,7 @@ Kazakhstan*
 Kenya*
 Kirghizistan*
 Koweït*
+Laos*
 Lesotho*
 Lettonie*
 Libye*
@@ -517,6 +521,7 @@ Monaco*
 Mongolie*
 Mozambique*
 Namibie*
+Népal*
 Nicaragua*
 Norvège* **
 Nouvelle-Zélande* b
@@ -528,11 +533,9 @@ Pérou*
 Philippines*
 Pologne* **
 Portugal*
-Qatar*
-République tchèque*
-Roumanie*
-Royaume-Uni* **
 
+22 octobre
+9 mai
 14 août
 30 novembre
 18 novembre
@@ -545,6 +548,7 @@ Royaume-Uni* **
 28 janvier
 13 août
 26 août
+20 septembre
 24 septembre
 19 décembre
 29 octobre
@@ -563,6 +567,7 @@ Royaume-Uni* **
 6 octobre
 19 octobre
 16 avril
+3 janvier
 17 mars
 23 septembre
 12 novembre
@@ -574,15 +579,13 @@ Royaume-Uni* **
 26 août
 7 avril
 19 août
-25 juillet
-30 novembre
-10 novembre
-24 juin
 
 8
 
 Entrée en vigueur
 
+2003
+2002
 2002 A
 2005
 2002
@@ -595,6 +598,7 @@ Entrée en vigueur
 2002
 2003 A
 2004 A
+2006 A
 2003
 2005
 2004 A
@@ -613,6 +617,7 @@ Entrée en vigueur
 2004
 2004 A
 2002
+2007
 2005 A
 2003
 2001
@@ -624,11 +629,9 @@ Entrée en vigueur
 2003
 2005
 2003
-2002 A
-2001
-2001
-2003
 
+22 novembre
+9 juin
 14 septembre
 30 décembre
 18 décembre
@@ -641,6 +644,7 @@ Entrée en vigueur
 12 février
 13 septembre
 26 septembre
+20 octobre
 24 octobre
 19 janvier
 28 novembre
@@ -659,6 +663,7 @@ Entrée en vigueur
 6 novembre
 19 novembre
 16 mai
+3 février
 17 avril
 23 octobre
 12 février
@@ -670,11 +675,9 @@ Entrée en vigueur
 26 septembre
 7 mai
 19 septembre
-25 août
-12 février
-12 février
-24 juillet
 
+2003
+2002
 2002
 2005
 2002
@@ -687,6 +690,7 @@ Entrée en vigueur
 2002
 2003
 2004
+2006
 2003
 2006
 2004
@@ -705,6 +709,7 @@ Entrée en vigueur
 2004
 2004
 2002
+2007
 2005
 2003
 2002
@@ -716,10 +721,6 @@ Entrée en vigueur
 2003
 2005
 2003
-2002
-2002
-2002
-2003
 
 0.107.1
 
@@ -730,11 +731,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Qatar*
+République tchèque*
+Roumanie*
+Royaume-Uni* **
 Rwanda*
 Saint-Siège*
 Sénégal*
-Serbie-et-Monténégro*
+Serbie*
 Sierra Leone*
+Slovaquie*
 Slovénie*
 Soudan*
 Sri Lanka*
@@ -744,6 +750,7 @@ Syrie*
 Tadjikistan*
 Tanzanie*
 Tchad*
+Thaïlande*
 Timor-Leste*
 Togo*
 Tunisie*
@@ -754,11 +761,16 @@ Uruguay*
 Venezuela*
 Vietnam*
 
+25 juillet
+30 novembre
+10 novembre
+24 juin
 23 avril
 24 octobre
 3 mars
 31 janvier
 15 mai
+7 juillet
 23 septembre
 26 juillet
 8 septembre
@@ -768,6 +780,7 @@ Vietnam*
 5 août
 11 novembre
 28 août
+27 février
 2 août
 28 novembre
 2 janvier
@@ -782,9 +795,14 @@ Entrée en vigueur
 
 2002 A
 2001
+2001
+2003
+2002 A
+2001
 2004
 2003
 2002
+2006
 2004
 2005
 2000
@@ -794,6 +812,7 @@ Entrée en vigueur
 2002 A
 2004 A
 2002
+2006 A
 2004 A
 2005
 2003
@@ -804,11 +823,16 @@ Entrée en vigueur
 2003
 2001
 
+25 août
+12 février
+12 février
+24 juillet
 23 mai
 12 février
 3 avril
 28 février
 5 juin
+7 août
 23 octobre
 26 août
 12 février
@@ -818,6 +842,7 @@ Entrée en vigueur
 5 septembre
 11 décembre
 28 septembre
+27 mars
 2 septembre
 28 décembre
 2 février
@@ -830,9 +855,14 @@ Entrée en vigueur
 
 2002
 2002
+2002
+2003
+2002
+2002
 2004
 2003
 2002
+2006
 2004
 2005
 2002
@@ -842,6 +872,7 @@ Entrée en vigueur
 2002
 2004
 2002
+2006
 2004
 2005
 2003
@@ -854,7 +885,7 @@ Entrée en vigueur
 
 * Réserves et déclarations.
 ** Objections.
-Les réserves, déclarations et objections, à l'exception de celles de la Suisse, ne sont pas
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
 site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
@@ -862,8 +893,14 @@ a
 Cette signature est effectuée pour le Royaume de Belgique; elle engage également la
 Communauté française, la Communauté flamande et la Communauté germanophone.
 b
-La présente acceptation ne s'appliquera aux Tokélaou que lorsque le Gouvernement
+La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire.
+
+9
+
+0.107.1
+
+Droits de l'homme et libertés fondamentales
 
 Réserves et déclarations
 Suisse7
@@ -872,12 +909,6 @@ que l’âge minimum pour l’engagement des volontaires dans ses forces armées
 
 7
 
-Art. 1 al. 3 de l'AF du 12 juin 2002 (RO 2002 3578)
-
-9
-
-0.107.1
-
 10
 
-Droits de l'homme et libertés fondamentales
+Art. 1 al. 3 de l’AF du 12 juin 2002 (RO 2002 3578)
