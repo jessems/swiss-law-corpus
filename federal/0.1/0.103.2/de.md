@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20050617-de-pdf-a.pdf"
+version: "2006-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20061031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20061031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 5. Juli 2005)
+(Stand am 20. Februar 2007)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -36,7 +36,8 @@ seine wirtschaftlichen, sozialen und kulturellen Rechte geniessen kann,
 in der Erwägung, dass die Charta der Vereinten Nationen die Staaten verpflichtet,
 die allgemeine und wirksame Achtung der Rechte und Freiheiten des Menschen zu
 fördern,
-im Hinblick darauf, dass der einzelne gegenüber seinen Mitmenschen und der Gemeinschaft, der er angehört, Pflichten hat und gehalten ist, für die Förderung und
+im Hinblick darauf, dass der einzelne gegenüber seinen Mitmenschen und der
+Gemeinschaft, der er angehört, Pflichten hat und gehalten ist, für die Förderung und
 Achtung der in diesem Pakt anerkannten Rechte einzutreten,
 vereinbaren folgende Artikel:
 
@@ -59,9 +60,9 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
-(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der internationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen Wohles
-sowie aus dem Völkerrecht erwachsen. In keinem Fall darf ein Volk seiner eigenen
-Existenzmittel beraubt werden.
+(2) Alle Völker können für ihre eigenen Zwecke frei über ihre natürlichen Reichtümer und Mittel verfügen, unbeschadet aller Verpflichtungen, die aus der internationalen wirtschaftlichen Zusammenarbeit auf der Grundlage des gegenseitigen
+Wohles sowie aus dem Völkerrecht erwachsen. In keinem Fall darf ein Volk seiner
+eigenen Existenzmittel beraubt werden.
 (3) Die Vertragsstaaten, einschliesslich der Staaten, die für die Verwaltung von
 Gebieten ohne Selbstregierung und von Treuhandgebieten verantwortlich sind,
 haben entsprechend den Bestimmungen der Charta der Vereinten Nationen die
@@ -109,8 +110,8 @@ Bürgerliche und politische Rechte
 
 Art. 4
 (1) Im Falle eines öffentlichen Notstandes, der das Leben der Nation bedroht und
-der amtlich verkündet ist, können die Vertragsstaaten Massnahmen ergreifen,
-die ihre Verpflichtungen aus diesem Pakt in dem Umfang, den die Lage unbedingt
+der amtlich verkündet ist, können die Vertragsstaaten Massnahmen ergreifen, die
+ihre Verpflichtungen aus diesem Pakt in dem Umfang, den die Lage unbedingt
 erfordert, ausser Kraft setzen, vorausgesetzt, dass diese Massnahmen ihren sonstigen
 völkerrechtlichen Verpflichtungen nicht zuwiderlaufen und keine Diskriminierung
 allein wegen der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der Religion
@@ -141,25 +142,27 @@ die zur Zeit der Begehung der Tat in Kraft waren und die den Bestimmungen dieses
 Paktes und der Konvention über die Verhütung und Bestrafung des Völkermordes
 nicht widersprechen. Diese Strafe darf nur auf Grund eines von einem zuständigen
 Gericht erlassenen rechtskräftigen Urteils vollstreckt werden.
-(3) Erfüllt die Tötung den Tatbestand des Völkermordes, so ermächtigt dieser
-Artikel die Vertragsstaaten nicht, sich in irgendeiner Weise einer Verpflichtung zu
+
 3
 
 0.103.2
 
 Menschenrechte und Grundfreiheiten
 
+(3) Erfüllt die Tötung den Tatbestand des Völkermordes, so ermächtigt dieser
+Artikel die Vertragsstaaten nicht, sich in irgendeiner Weise einer Verpflichtung zu
 entziehen, die sich nach den Bestimmungen der Konvention über die Verhütung und
 Bestrafung des Völkermordes übernommen haben.
 (4) Jeder zum Tode Verurteilte hat das Recht, um Begnadigung oder Umwandlung
 der Strafe zu bitten. Amnestie, Begnadigung oder Umwandlung der Todesstrafe
 kann in allen Fällen gewährt werden.
-(5) Die Todesstrafe darf für strafbare Handlungen, die von Jugendlichen unter 18
-Jahren begangen worden sind, nicht verhängt und an schwangeren Frauen nicht
+(5) Die Todesstrafe darf für strafbare Handlungen, die von Jugendlichen unter
+18 Jahren begangen worden sind, nicht verhängt und an schwangeren Frauen nicht
 vollstreckt werden.
 (6) Keine Bestimmung dieses Artikels darf herangezogen werden, um die Abschaffung der Todesstrafe durch einen Vertragsstaat zu verzögern oder zu verhindern.
 Art. 7
-Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden. Insbesondere darf niemand ohne seine
+Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender
+Behandlung oder Strafe unterworfen werden. Insbesondere darf niemand ohne seine
 freiwillige Zustimmung medizinischen oder wissenschaftlichen Versuchen unterworfen werden.
 Art. 8
 (1) Niemand darf in Sklaverei gehalten werden; Sklaverei und Sklavenhandel in
@@ -264,8 +267,8 @@ des Gerichts unbedingt erforderlich ist – unter besonderen Umständen, in dene
 Öffentlichkeit des Verfahrens die Interessen der Gerechtigkeit beeinträchtigen
 würde, können Presse und Öffentlichkeit während der ganzen oder eines Teils der
 Verhandlung ausgeschlossen werden; jedes Urteil in einer Straf- oder Zivilsache ist
-jedoch öffentlich zu verkünden, sofern nicht die Interessen Jugendlicher dem entgegenstehen oder das Verfahren Ehestreitigkeiten oder die Vormundschaft über Kinder
-betrifft.
+jedoch öffentlich zu verkünden, sofern nicht die Interessen Jugendlicher dem entgegenstehen oder das Verfahren Ehestreitigkeiten oder die Vormundschaft über
+Kinder betrifft.
 (2) Jeder wegen einer strafbaren Handlung Angeklagte hat Anspruch darauf, bis zu
 dem im gesetzlichen Verfahren erbrachten Nachweis seiner Schuld als unschuldig zu
 gelten.
@@ -288,7 +291,7 @@ er muss hinreichend Zeit und Gelegenheit zur Vorbereitung seiner Verteidigung un
 
 c)
 
-es muss ohne unangemessene Verzögerung ein Urteil gegen ihn ergehen-;
+es muss ohne unangemessene Verzögerung ein Urteil gegen ihn ergehen;
 
 d)
 
@@ -312,7 +315,8 @@ er die Verhandlungssprache des Gerichts nicht versteht oder spricht;
 
 g)
 
-er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen oder sich schuldig zu bekennen.
+er darf nicht gezwungen werden, gegen sich selbst als Zeuge auszusagen
+oder sich schuldig zu bekennen.
 
 (4) Gegen Jugendliche ist das Verfahren in einer Weise zu führen, die ihrem Alter
 entspricht und ihre Wiedereingliederung in die Gesellschaft fördert.
@@ -397,8 +401,11 @@ Diskriminierung, Feindseligkeit oder Gewalt aufgestachelt wird, wird durch Geset
 verboten.
 Art. 21
 Das Recht, sich friedlich zu versammeln, wird anerkannt. Die Ausübung dieses
-Rechts darf keinen anderen als den gesetzlich vorgesehenen Einschränkungen unterworfen werden, die in einer demokratischen Gesellschaft im Interesse der nationalen oder der öffentlichen Sicherheit, der öffentlichen Ordnung (ordre public), zum
-Schutz der Volksgesundheit, der öffentlichen Sittlichkeit oder zum Schutz der Rechte und Freiheiten anderer notwendig sind.
+Rechts darf keinen anderen als den gesetzlich vorgesehenen Einschränkungen
+unterworfen werden, die in einer demokratischen Gesellschaft im Interesse der
+nationalen oder der öffentlichen Sicherheit, der öffentlichen Ordnung (ordre public),
+zum Schutz der Volksgesundheit, der öffentlichen Sittlichkeit oder zum Schutz der
+Rechte und Freiheiten anderer notwendig sind.
 Art. 22
 (1) Jedermann hat das Recht, sich frei mit anderen zusammenzuschliessen sowie
 zum Schutz seiner Interessen Gewerkschaften zu bilden und ihnen beizutreten.
@@ -416,8 +423,6 @@ Schutz durch Gesellschaft und Staat.
 eine Familie zu gründen, wird anerkannt.
 (3) Eine Ehe darf nur im freien und vollen Einverständnis der künftigen Ehegatten
 geschlossen werden.
-(4) Die Vertragsstaaten werden durch geeignete Massnahmen sicherstellen, dass die
-Ehegatten gleiche Rechte und Pflichten bei der Eheschliessung, während der Ehe
 
 4
 
@@ -429,6 +434,8 @@ SR 0.822.719.7
 
 Menschenrechte und Grundfreiheiten
 
+(4) Die Vertragsstaaten werden durch geeignete Massnahmen sicherstellen, dass die
+Ehegatten gleiche Rechte und Pflichten bei der Eheschliessung, während der Ehe
 und bei Auflösung der Ehe haben. Für den nötigen Schutz der Kinder im Falle einer
 Auflösung der Ehe ist Sorge zu tragen.
 Art. 24
@@ -458,9 +465,10 @@ unter allgemeinen Gesichtspunkten der Gleichheit zu öffentlichen Ämtern
 seines Landes Zugang zu haben.
 
 Art. 26
-Alle Menschen sind vor dem Gesetz gleich und haben ohne Diskriminierung Anspruch auf gleichen Schutz durch das Gesetz. In dieser Hinsicht hat das Gesetz jede
-Diskriminierung zu verbieten und allen Menschen gegen jede Diskriminierung, wie
-insbesondere wegen der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der
+Alle Menschen sind vor dem Gesetz gleich und haben ohne Diskriminierung
+Anspruch auf gleichen Schutz durch das Gesetz. In dieser Hinsicht hat das Gesetz
+jede Diskriminierung zu verbieten und allen Menschen gegen jede Diskriminierung,
+wie insbesondere wegen der Rasse, der Hautfarbe, des Geschlechts, der Sprache, der
 Religion, der politischen oder sonstigen Anschauung, der nationalen oder sozialen
 Herkunft, des Vermögens, der Geburt oder des sonstigen Status, gleichen und wirksamen Schutz zu gewährleisten.
 Art. 27
@@ -481,7 +489,8 @@ bezeichnet) errichtet. Er besteht aus achtzehn Mitgliedern und nimmt die nachste
 (2) Der Ausschuss setzt sich aus Staatsangehörigen der Vertragsstaaten zusammen,
 die Persönlichkeiten von hohem sittlichen Ansehen und anerkannter Sachkenntnis
 auf dem Gebiet der Menschenrechte sind, wobei die Zweckmässigkeit der Beteiligung von Personen mit juristischer Erfahrung zu berücksichtigen ist.
-(3) Die Mitglieder des Ausschusses werden in ihrer persönlichen Eigenschaft gewählt und sind in dieser Eigenschaft tätig.
+(3) Die Mitglieder des Ausschusses werden in ihrer persönlichen Eigenschaft
+gewählt und sind in dieser Eigenschaft tätig.
 Art. 29
 (1) Die Mitglieder des Ausschusses werden in geheimer Wahl aus einer Liste von
 Personen gewählt, die die in Artikel 28 vorgeschriebenen Anforderungen erfüllen
@@ -621,18 +630,21 @@ abgegeben hat. Auf Mitteilungen, die auf Grund dieses Artikels eingehen, ist fol
 
 a)
 
-Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Paktes nicht durchführt, so kann er den anderen Staat
+Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die
+Bestimmungen dieses Paktes nicht durchführt, so kann er den anderen Staat
 durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat, der die
 Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung
 oder sonstige Stellungnahme zukommen zu lassen, die, soweit es möglich
-und angebracht ist, einen Hinweis auf die in der Sache durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
+und angebracht ist, einen Hinweis auf die in der Sache durchgeführten,
+anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren und
 Rechtsbehelfe enthalten soll.
 
 b)
 
-Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das Recht,
-die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem anderen
-Staat eine entsprechende Mitteilung macht.
+Wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden
+beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das
+Recht, die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem
+anderen Staat eine entsprechende Mitteilung macht.
 
 c)
 
@@ -683,7 +695,8 @@ In jedem Falle wird der Bericht den beteiligten Vertragsstaaten übermittelt.
 Erklärungen nach Absatz 1 abgegeben haben. Diese Erklärungen werden von den
 Vertragsstaaten beim Generalsekretär der Vereinten Nationen hinterlegt, der den
 anderen Vertragsstaaten Abschriften davon übermittelt. Eine Erklärung kann jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen
-werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die Gegenstand einer auf Grund dieses Artikels bereits vorgenommenen Mitteilung ist;
+werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die
+Gegenstand einer auf Grund dieses Artikels bereits vorgenommenen Mitteilung ist;
 nach Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär wird keine weitere Mitteilung eines Vertragsstaates entgegengenommen, es
 sei denn, dass der betroffene Vertragsstaat eine neue Erklärung abgegeben hat.
 Art. 42
@@ -703,17 +716,15 @@ eine gütliche Regelung der Sache herbeizuführen.
 b)
 
 Die Kommission besteht aus fünf mit Einverständnis der beteiligten Vertragsstaaten ernannten Personen. Können sich die beteiligten Vertragsstaaten
-nicht innerhalb von drei Monaten über die vollständige oder teilweise Zusammensetzung der Kommission einigen, so wählt der Ausschuss aus seiner
-Mitte die Kommissionsmitglieder, über die keine Einigung erzielt worden
-ist, in geheimer Abstimmung mit einer Mehrheit von zwei Dritteln seiner
-Mitglieder.
+nicht innerhalb von drei Monaten über die vollständige oder teilweise
+Zusammensetzung der Kommission einigen, so wählt der Ausschuss aus seiner Mitte die Kommissionsmitglieder, über die keine Einigung erzielt worden ist, in geheimer Abstimmung mit einer Mehrheit von zwei Dritteln seiner Mitglieder.
 
 (2) Die Mitglieder der Kommission sind in ihrer persönlichen Eigenschaft tätig. Sie
 dürfen nicht Staatsangehörige der beteiligten Vertragsstaaten, eines Nichtvertragsstaates oder eines Vertragsstaates sein, der eine Erklärung gemäss Artikel 41 nicht
 abgegeben hat.
 (3) Die Kommission wählt ihren Vorsitzenden und gibt sich eine Geschäftsordnung.
-(4) Die Sitzungen der Kommission finden in der Regel am Sitz der Vereinten Nationen oder beim Büro der Vereinten Nationen in Genf statt. Sie können jedoch auch
-an jedem anderen geeigneten Ort stattfinden, den die Kommission im Benehmen mit
+(4) Die Sitzungen der Kommission finden in der Regel am Sitz der Vereinten Nationen oder beim Büro der Vereinten Nationen in Genf statt. Sie können jedoch auch an
+jedem anderen geeigneten Ort stattfinden, den die Kommission im Benehmen mit
 dem Generalsekretär der Vereinten Nationen und den beteiligten Vertragsstaaten
 bestimmt.
 (5) Das in Artikel 36 vorgesehene Sekretariat steht auch den auf Grund dieses
@@ -739,7 +750,8 @@ c)
 
 wenn eine Regelung im Sinne von Buchstabe b nicht erzielt worden ist,
 nimmt die Kommission in ihren Bericht ihre Feststellungen zu allen für den
-Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
+Streit zwischen den beteiligten Vertragsstaaten erheblichen Sachfragen
+sowie ihre Ansichten über Möglichkeiten einer gütlichen Regelung auf. Der
 Bericht enthält auch die schriftlichen Stellungnahmen der beteiligten Vertragsstaaten und ein Protokoll über ihre mündlichen Stellungnahmen;
 
 Bürgerliche und politische Rechte
@@ -774,9 +786,8 @@ Der Ausschuss legt der Generalversammlung der Vereinten Nationen auf dem Wege
 Teil V
 Art. 46
 Keine Bestimmung dieses Paktes ist so auszulegen, dass sie die Bestimmungen der
-Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten
-Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten
-Fragen geregelt sind.
+Charta der Vereinten Nationen und der Satzungen der Sonderorganisationen
+beschränkt, in denen die jeweiligen Aufgaben der verschiedenen Organe der Vereinten Nationen und der Sonderorganisationen hinsichtlich der in diesem Pakt behandelten Fragen geregelt sind.
 
 17
 
@@ -849,7 +860,6 @@ spanischer Wortlaut gleichermassen verbindlich ist, wird im Archiv der Vereinten
 Nationen hinterlegt.
 (2) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 48
 bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
-
 (Es folgen die Unterschriften)
 
 19
@@ -858,7 +868,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 17. Juni 2005
+Geltungsbereich am 22. Dezember 20066
 Vertragsstaaten
 
 Ratifikation
@@ -866,12 +876,13 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
-Ägypten
+Ägypten*
 Albanien
 Algerien*
+Andorra
 Angola
 Äquatorialguinea
 Argentinien*
@@ -879,6 +890,7 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien*
+Bahrain
 Bangladesch*
 Barbados*
 Belarus*
@@ -894,6 +906,7 @@ Burkina Faso
 Burundi
 Chile*
 China
+Hongkong
 Macau*
 Costa Rica
 Côte d’Ivoire
@@ -904,10 +917,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador
-Eritrea
-Estland
-Finnland* **
-Frankreich* **
 
 24. Januar
 1983 B
@@ -915,6 +924,7 @@ Frankreich* **
 1982
 4. Oktober 1991 B
 12. September 1989
+22. September 2006
 10. Januar
 1992 B
 25. September 1987 B
@@ -928,6 +938,7 @@ Frankreich* **
 1993 B
 13. August
 1980
+20. September 2006 B
 6. September 2000 B
 5. Januar
 1973 B
@@ -959,6 +970,7 @@ Frankreich* **
 4. Januar
 1992
 12. Dezember 1989
+22. Dezember 2006
 10. April
 1992
 25. Dezember 1987
@@ -967,6 +979,7 @@ Frankreich* **
 13. November 1992
 11. September 1993
 13. November 1980
+20. Dezember 2006
 6. Dezember 2000
 23. März
 1976
@@ -992,6 +1005,8 @@ Frankreich* **
 23. März
 1976
 
+20. Juni
+1997
 3. Dezember 1999
 29. November 1968
 26. März
@@ -1007,14 +1022,9 @@ Frankreich* **
 6. März
 1969
 30. November 1979
-22. Januar
-2002 B
-21. Oktober
-1991 B
-19. August
-1975
-4. November 1980 B
 
+1. Juli
+1997
 20. Dezember 1999
 23. März
 1976
@@ -1033,16 +1043,13 @@ Frankreich* **
 1976
 29. Februar
 1980
-22. April
-2002
-21. Januar
-1992
-23. März
-1976
-4. Februar
-1981
+
+6
 
 20
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.103.2
 
@@ -1055,8 +1062,12 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Eritrea
+Estland
+Finnland* **
+Frankreich* **
 Gabun
 Gambia*
 Georgien
@@ -1064,14 +1075,15 @@ Ghana*
 Grenada
 Griechenland**
 Guatemala
-Guinea
+Guinea*
 Guyana*
 Haiti
 Honduras
 Indien*
+Indonesien*
 Irak
 Iran
-Irland**
+Irland* **
 Island*
 Israel*
 Italien* **
@@ -1083,6 +1095,7 @@ Kambodscha
 Kamerun
 Kanada*
 Kap Verde
+Kasachstan
 Kenia
 Kirgisistan
 Kolumbien
@@ -1093,13 +1106,15 @@ Korea (Süd-)*
 Kroatien*
 Kuwait*
 Lesotho
-Lettland
+Lettland**
 Libanon
-Liberia
-Libyen
-Liechtenstein*
-Litauen
 
+22. Januar
+2002 B
+21. Oktober 1991 B
+19. August
+1975
+4. November 1980 B
 21. Januar
 1983 B
 22. März
@@ -1122,6 +1137,8 @@ Litauen
 1997
 10. April
 1979 B
+23. Februar
+2006 B
 25. Januar
 1971
 24. Juni
@@ -1129,11 +1146,9 @@ Litauen
 8. Dezember 1989
 22. August
 1979
-3. Oktober
-1991
+3. Oktober 1991
 15. September 1978
-3. Oktober
-1975
+3. Oktober 1975
 21. Juni
 1979
 9. Februar
@@ -1148,32 +1163,33 @@ Litauen
 1976 B
 6. August
 1993 B
+24. Januar
+2006
 1. Mai
 1972 B
-7. Oktober
-1994 B
-29. Oktober
-1969
-5. Oktober
-1983 B
+7. Oktober 1994 B
+29. Oktober 1969
+5. Oktober 1983 B
 1. November 1976 B
 14. September 1981 B
 10. April
 1990 B
-12. Oktober
-1992 N
+12. Oktober 1992 N
 21. Mai
 1996 B
 9. September 1992 B
 14. April
 1992 B
 3. November 1972 B
-22. September 2004
-15. Mai
-1970 B
-10. Dezember 1998 B
-20. November 1991 B
 
+22. April
+2002
+21. Januar
+1992
+23. März
+1976
+4. Februar
+1981
 21. April
 1983
 22. Juni
@@ -1195,6 +1211,8 @@ Litauen
 25. November 1997
 10. Juli
 1979
+23. Mai
+2006
 23. März
 1976
 23. März
@@ -1218,6 +1236,8 @@ Litauen
 19. August
 1976
 6. November 1993
+24. April
+2006
 23. März
 1976
 7. Januar
@@ -1231,8 +1251,7 @@ Litauen
 14. Dezember 1981
 10. Juli
 1990
-8. Oktober
-1991
+8. Oktober 1991
 21. August
 1996
 9. Dezember 1992
@@ -1240,14 +1259,6 @@ Litauen
 1992
 23. März
 1976
-22. Dezember 2004
-23. März
-1976
-10. März
-1999
-20. Februar
-1992
-
 21
 
 0.103.2
@@ -1261,11 +1272,16 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Liberia
+Libyen
+Liechtenstein*
+Litauen
 Luxemburg*
 Madagaskar
 Malawi
+Malediven*
 Mali
 Malta*
 Marokko
@@ -1275,13 +1291,15 @@ Mazedonien
 Mexiko*
 Moldau
 Monaco*
-Mongolei
+Mongolei*
+Montenegro
 Mosambik
 Namibia
 Nepal
 Neuseeland*
 Nicaragua
 Niederlande* **
+Aruba
 Niederländische Antillen* **
 Niger
 Nigeria
@@ -1291,7 +1309,7 @@ Panama
 Paraguay
 Peru*
 Philippinen*
-Polen*
+Polen* **
 Portugal* **
 Ruanda
 Rumänien*
@@ -1300,17 +1318,18 @@ St. Vincent und die Grenadinen
 Sambia
 San Marino
 Schweden* **
-Schweiz*
-Senegal*
-Serbien und Montenegro
-Seychellen
-Sierra Leone
 
+22. September 2004
+15. Mai
+1970 B
+10. Dezember 1998 B
+20. November 1991 B
 18. August
 1983
 21. Juni
 1971
 22. Dezember 1993 B
+19. September 2006 B
 16. Juli
 1974 B
 13. September 1990 B
@@ -1327,6 +1346,7 @@ Sierra Leone
 28. August
 1997
 18. November 1974
+23. Oktober 2006 N
 21. Juli
 1993 B
 28. November 1994 B
@@ -1336,6 +1356,7 @@ Sierra Leone
 12. März
 1980 B
 11. Dezember 1978
+30. Dezember 1985
 11. Dezember 1978
 7. März
 1986 B
@@ -1349,8 +1370,7 @@ Sierra Leone
 1992 B
 28. April
 1978
-23. Oktober
-1986
+23. Oktober 1986
 18. März
 1977
 15. Juni
@@ -1358,30 +1378,26 @@ Sierra Leone
 16. April
 1975 B
 9. Dezember 1974
-16. Oktober
-1973
+16. Oktober 1973
 9. November 1981 B
 10. April
 1984 B
-18. Oktober
-1985 B
+18. Oktober 1985 B
 6. Dezember 1971
-18. Juni
-1992 B
-13. Februar
-1978
-2. Juni
-1971
-5. Mai
-1992 B
-23. August
-1996 B
 
+22. Dezember 2004
+23. März
+1976
+10. März
+1999
+20. Februar
+1992
 18. November 1983
 23. März
 1976
 22. März
 1994
+19. Dezember 2006
 23. März
 1976
 13. Dezember 1990
@@ -1399,8 +1415,9 @@ Sierra Leone
 28. November 1997
 23. März
 1976
-21. Oktober
-1993
+3. Juni
+2006
+21. Oktober 1993
 28. Februar
 1995
 14. August
@@ -1411,12 +1428,13 @@ Sierra Leone
 1980
 11. März
 1979
+1. Januar
+1986
 11. März
 1979
 7. Juni
 1986
-29. Oktober
-1993
+29. Oktober 1993
 23. März
 1976
 10. Dezember 1978
@@ -1444,14 +1462,6 @@ Sierra Leone
 1986
 23. März
 1976
-18. September 1992
-13. Mai
-1978
-23. März
-1976
-5. August
-1992
-23. November 1996
 
 22
 
@@ -1466,127 +1476,142 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Inkrafttreten
+
+Schweiz*
+Senegal*
+Serbien
+Seychellen
+Sierra Leone
 Simbabwe*
+Slowakei* **
+Slowenien*
+Somalia
+Spanien* **
+Sri Lanka*
+Sudan
+Südafrika*
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
+Timor-Leste
+Togo
+Trinidad und Tobago*
+Tschad
+Tschechische Republik* **
+Tunesien*
+Turkmenistan
+Türkei*
+Uganda
+Ukraine*
+Ungarn*
+Uruguay
+Usbekistan
+Venezuela*
+Vereinigte Staaten*
+Vereinigtes Königreich* **
+Bermudas*
+Britische Jungferninseln*
+Falklandinseln*
+Gibraltar*
+Guernsey*
+Insel Man*
+Jersey*
+Kaimaninseln*
+Montserrat*
+
+18. Juni
+1992 B
+13. Februar
+1978
+12. März
+2001
+5. Mai
+1992 B
+23. August
+1996 B
 13. Mai
 1991 B
-Slowakei* **
 28. Mai
 1993 N
-Slowenien*
 6. Juli
 1992 N
-Somalia
 24. Januar
 1990 B
-Spanien* **
 27. April
 1977
-Sri Lanka*
 11. Juni
 1980 B
-Sudan
 18. März
 1986 B
-Südafrika*
 10. Dezember 1998
-Suriname
 28. Dezember 1976 B
-Swasiland
 26. März
 2004 B
-Syrien
 21. April
 1969 B
-Tadschikistan
 4. Januar
 1999 B
-Tansania
 11. Juni
 1976 B
-Thailand*
-29. Oktober
-1996 B
-Timor-Leste
+29. Oktober 1996 B
 18. September 2003 B
-Togo
 24. Mai
 1984 B
-Trinidad und Tobago*
 21. Dezember 1978 B
-Tschad
 9. Juni
 1995 B
-Tschechische Republik* **
 22. Februar
 1993 N
-Tunesien*
 18. März
 1969
-Turkmenistan
 1. Mai
 1997 B
-Türkei*
 23. September 2003
-Uganda
 21. Juni
 1995 B
-Ukraine*
 12. November 1973
-Ungarn*
 17. Januar
 1974
-Uruguay
 1. April
 1970
-Usbekistan
 28. September 1995 B
-Venezuela*
 10. Mai
 1978
-Vereinigte Staaten*
 8. Juni
 1992
-Vereinigtes Königreich* **
 20. Mai
 1976
-Bermudas*
 20. Mai
 1976
-Britische Jungferninseln*
 20. Mai
 1976
-Falklandinseln*
 20. Mai
 1976
-Gibraltar*
 20. Mai
 1976
-Guernsey*
 20. Mai
 1976
-Insel Man*
 20. Mai
 1976
-Jersey*
 20. Mai
 1976
-Kaimaninseln*
 20. Mai
 1976
-Montserrat*
-20. Mai
-1976
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)*
-20. Mai
-1976
-St. Helena und Nebengebiete (Ascension und Tristan da
-Cunha)*
 20. Mai
 1976
 
-In-Kraft-Treten
-
+18. September 1992
+13. Mai
+1978
+27. April
+1992
+5. August
+1992
+23. November 1996
 13. August
 1991
 1. Januar
@@ -1657,33 +1682,39 @@ In-Kraft-Treten
 1976
 20. August
 1976
-20. August
-
-1976
-
-20. August
-
-1976
 23
 
 0.103.2
 
-Menschenrechte und Grundfreiheiten
-
 Vertragsstaaten
+
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)*
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)*
+Turks- und Caicosinseln*
+Vietnam*
+Zentralafrikanische Republik
+Zypern**
+*
+**
+
+Menschenrechte und Grundfreiheiten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+20. Mai
 
-Turks- und Caicosinseln*
-Vietnam*
-Zentralafrikanische Republik
-Zypern**
+Inkrafttreten
 
+1976
+
+20. Mai
+1976
 20. Mai
 1976
 24. September 1982 B
@@ -1693,16 +1724,17 @@ Zypern**
 1969
 
 20. August
-24. Dezember
-8. August
-23. März
-
-*
-**
 
 1976
-1982
+
+20. August
+1976
+20. August
+1976
+24. Dezember 1982
+8. August
 1981
+23. März
 1976
 
 Vorbehalte und Erklärungen.
@@ -1716,11 +1748,20 @@ Erklärung betreffend Anerkennung der Zuständigkeit
 des Ausschusses für Menschenrechte auf Grund des Artikels 41
 Schweiz
 Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von fünf
-Jahren (ab dem 15. Juni 2005)6 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
+Jahren (ab dem 15. Juni 2005)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
 Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
+7
+
+24
+
+AS 2005 2615
+
+Bürgerliche und politische Rechte
+
+0.103.2
 
 Andere Vorbehalte und Erklärungen
-Schweiz7
+Schweiz8
 Artikel 10 Absatz 2 Buchstabe b:
 Die Trennung zwischen jugendlichen Beschuldigten und Erwachsenen wird nicht
 ausnahmslos gewährleistet.
@@ -1730,18 +1771,6 @@ dem Vorbehalt der Bundesgesetzgebung über die Ausländer, wonach Aufenthaltsund
 Artikel 14 Absatz 1:
 Der Grundsatz der Öffentlichkeit der Verhandlungen ist nicht anwendbar auf Verfahren, die sich auf Streitigkeiten über zivilrechtliche Rechte und Pflichten oder auf
 die Stichhaltigkeit einer strafrechtlichen Anklage beziehen und die nach kantonalen
-6
-7
-
-24
-
-AS 2005 2615
-Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
-
-Bürgerliche und politische Rechte
-
-0.103.2
-
 Gesetzen vor einer Verwaltungsbehörde stattfinden. Der Grundsatz der Öffentlichkeit der Urteilsverkündung ist anwendbar unter Vorbehalt der Bestimmungen der
 kantonalen Gesetze über den Zivil- und Strafprozess, die vorsehen, dass das Urteil
 nicht an einer öffentlichen Verhandlung eröffnet, sondern den Parteien schriftlich
@@ -1752,7 +1781,7 @@ Prüfung der Akte oder Entscheidungen der öffentlichen Gewalt über solche Rech
 oder Pflichten stattfindet. Unter dem Begriff «letztinstanzliche richterliche Prüfung»
 ist eine auf die Rechtsanwendung beschränkte richterliche Prüfung, die kassatorischer Natur ist, zu verstehen.
 Artikel 14 Absatz 3 Buchstaben d und f:
-...8
+...9
 Artikel 14 Absatz 5:
 Vorbehalten bleibt die Bundesgesetzgebung über die Organisation der Rechtspflege
 im Gebiete des Strafrechts, wenn sie im Fall der erstinstanzlichen Beurteilung durch
@@ -1760,6 +1789,19 @@ das höchste Gericht eine Ausnahme vom Recht vorsieht, einen Schuldspruch oder
 eine Verurteilung von einer höheren Instanz überprüfen zu lassen.
 Artikel 20:
 Die Schweiz behält sich vor, keine neuen Vorkehren zum Verbot der Kriegspropaganda zu ergreifen, wie es von Artikel 20 Paragraph 1 vorgeschrieben ist.
+
+8
+9
+
+Art. 1 Abs. 1 des BB vom 13. Dez. 1991 (AS 1993 747).
+AS 2003 4080, 2004 1375
+
+25
+
+0.103.2
+
+Menschenrechte und Grundfreiheiten
+
 Artikel 25 Buchstabe b:
 Die Bestimmungen des kantonalen und kommunalen Rechts, welche vorsehen oder
 zulassen, dass Wahlen an Versammlungen nicht geheim durchgeführt werden,
@@ -1768,14 +1810,4 @@ Artikel 26:
 Die Gleichheit aller Menschen vor dem Gesetz und ihr Anspruch ohne Diskriminierung auf gleichen Schutz durch das Gesetz werden nur in Verbindung mit anderen in
 diesem Pakt enthaltenen Rechten gewährleistet.
 
-8
-
-AS 2003 4080, 2004 1375
-
-25
-
-0.103.2
-
 26
-
-Menschenrechte und Grundfreiheiten

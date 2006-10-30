@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20050617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20050617-it-pdf-a.pdf"
+version: "2006-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20061031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20061031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 5 luglio 2005)
+(Stato 20 febbraio 2007)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -33,8 +33,7 @@ l’ideale dell’essere umano libero, che goda delle libertà civili e politich
 libertà dal timore e dalla miseria, può essere conseguito soltanto se vengono create
 condizioni le quali permettano ad ognuno di godere dei propri diritti civili e politici,
 nonché dei propri diritti economici, sociali e culturali;
-considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di
-promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
+considerato che lo Statuto delle Nazioni Unite impone agli Stati l’obbligo di promuovere il rispetto e l’osservanza universale dei diritti e delle libertà dell’uomo;
 considerato infine che l’individuo, in quanto ha dei doveri verso gli altri e verso la
 collettività alla quale appartiene, è tenuto a sforzarsi di promuovere e di rispettare i
 diritti riconosciuti nel presente Patto;
@@ -222,8 +221,8 @@ Art. 10
 col rispetto della dignità inerente alla persona umana.
 2. a)
 
-gli imputati, salvo circostanze eccezionali, devono essere separati dai
-condannati e sottoposti a un trattamento diverso, consono alla loro condizione di persone non condannate;
+gli imputati, salvo circostanze eccezionali, devono essere separati dai condannati e sottoposti a un trattamento diverso, consono alla loro condizione di
+persone non condannate;
 
 b)
 
@@ -346,8 +345,7 @@ Ogni individuo ha diritto al riconoscimento in qualsiasi luogo della sua persona
 giuridica.
 Art. 17
 1. Nessuno può essere sottoposto ad interferenze arbitrarie o illegittime nella sua
-vita privata, nella sua famiglia, nella sua casa o nella sua corrispondenza, né a
-illegittime offese al suo onore e alla sua reputazione.
+vita privata, nella sua famiglia, nella sua casa o nella sua corrispondenza, né a illegittime offese al suo onore e alla sua reputazione.
 2. Ogni individuo ha diritto ad essere tutelato dalla legge contro tali interferenze od
 offese.
 
@@ -378,7 +376,8 @@ libertà di cercare, ricevere e diffondere informazioni e idee di ogni genere, s
 riguardo a frontiere, oralmente, per iscritto, attraverso la stampa, in forma artistica o
 attraverso qualsiasi altro mezzo di sua scelta.
 3. L’esercizio delle libertà previste al paragrafo 2 del presente articolo comporta
-doveri e responsabilità speciali. Esso può essere pertanto sottoposto a talune restrizioni che però devono essere espressamente stabilite dalla legge ed essere necessarie:
+doveri e responsabilità speciali. Esso può essere pertanto sottoposto a talune restrizioni che però devono essere espressamente stabilite dalla legge ed essere
+necessarie:
 a)
 
 al rispetto dei diritti o della reputazione altrui;
@@ -393,9 +392,8 @@ Art. 20
 2. Qualsiasi appello all’odio nazionale, razziale o religioso che costituisce incitamento alla discriminazione, all’ostilità o alla violenza deve essere vietato dalla
 legge.
 Art. 21
-È riconosciuto il diritto di riunione pacifica. L’esercizio di tale diritto non può
-formare oggetto di restrizioni tranne quelle imposte in conformità alla legge e che
-siano necessarie in una società democratica, nell’interesse della sicurezza nazionale,
+È riconosciuto il diritto di riunione pacifica. L’esercizio di tale diritto non può formare oggetto di restrizioni tranne quelle imposte in conformità alla legge e che siano
+necessarie in una società democratica, nell’interesse della sicurezza nazionale, della
 
 8
 
@@ -403,8 +401,7 @@ Diritti civili e politici
 
 0.103.2
 
-della sicurezza pubblica, dell’ordine pubblico o per tutelare la sanità o la morale
-pubbliche, o gli altri diritti e libertà.
+sicurezza pubblica, dell’ordine pubblico o per tutelare la sanità o la morale pubbliche, o gli altri diritti e libertà.
 Art. 22
 1. Ogni individuo ha diritto alla libertà di associazione, che include il diritto di
 costituire dei sindacati e di aderirvi per la tutela dei propri interessi.
@@ -621,8 +618,7 @@ circa qualsiasi osservazione fatta ai sensi del paragrafo 4 del presente articol
 Art. 41
 1. Ogni Stato parte del presente Patto può dichiarare in qualsiasi momento, in base
 al presente articolo, di riconoscere la competenza del Comitato a ricevere ed esaminare comunicazioni, nelle quali uno Stato parte pretenda che un altro Stato parte non
-adempie agli obblighi derivanti dal presente Patto. Le comunicazioni di cui al
-presente articolo possono essere ricevute ed esaminate soltanto se provenienti da uno
+adempie agli obblighi derivanti dal presente Patto. Le comunicazioni di cui al presente articolo possono essere ricevute ed esaminate soltanto se provenienti da uno
 Stato parte che abbia dichiarato di riconoscere, per quanto lo concerne, la competen13
 
 0.103.2
@@ -652,7 +648,8 @@ c)
 
 il Comitato può entrare nel merito di una questione ad esso deferita soltanto
 dopo avere accertato che tutti i ricorsi interni disponibili siano stati esperiti
-ed esauriti in conformità ai principi di diritto internazionale generalmente riconosciuti. Questa norma non si applica se la trattazione dei ricorsi subisce
+ed esauriti in conformità ai principi di diritto internazionale generalmente
+riconosciuti. Questa norma non si applica se la trattazione dei ricorsi subisce
 ingiustificati ritardi;
 
 d)
@@ -709,12 +706,10 @@ Art. 42
 1. a)
 
 Se una questione deferita al Comitato in conformità all’articolo 41 non viene
-risolta in modo soddisfacente per gli Stati parte interessati, il Comitato,
-previo consenso degli Stati parti interessati, può designare una Commissione
-di conciliazione ad hoc (indicata da qui innanzi come «la Commissione»).
-La Commissione mette i suoi buoni uffici a disposizione degli Stati parti
-interessati, allo scopo di giungere ad una soluzione amichevole della
-questione, basata sul rispetto del presente Patto;
+risolta in modo soddisfacente per gli Stati parte interessati, il Comitato, previo consenso degli Stati parti interessati, può designare una Commissione di
+conciliazione ad hoc (indicata da qui innanzi come «la Commissione»). La
+Commissione mette i suoi buoni uffici a disposizione degli Stati parti interessati, allo scopo di giungere ad una soluzione amichevole della questione,
+basata sul rispetto del presente Patto;
 
 b)
 
@@ -765,8 +760,8 @@ c)
 
 se non si è giunti ad una soluzione ai sensi della lettera b), la Commissione
 espone nel suo rapporto i propri accertamenti su tutti i punti di fatto relativi
-alla questione dibattuta fra gli Stati parti interessati, nonché le proprie considerazioni circa la possibilità di una soluzione amichevole dell’affare. Il
-rapporto comprende pure le osservazioni scritte e un verbale delle osservazioni orali presentate dagli Stati parte interessati;
+alla questione dibattuta fra gli Stati parti interessati, nonché le proprie considerazioni circa la possibilità di una soluzione amichevole dell’affare. Il rapporto comprende pure le osservazioni scritte e un verbale delle osservazioni
+orali presentate dagli Stati parte interessati;
 
 d)
 
@@ -879,8 +874,7 @@ delle firme apposte al presente Patto e degli strumenti di ratifica e di adesion
 b)
 
 della data in cui il presente Patto entrerà in vigore, in conformità all’articolo
-49, e della data in cui entreranno in vigore gli emendamenti ai sensi
-dell’articolo 51.
+49, e della data in cui entreranno in vigore gli emendamenti ai sensi dell’articolo 51.
 
 Diritti civili e politici
 
@@ -889,8 +883,7 @@ Diritti civili e politici
 Art. 53
 1. Il presente Patto, di cui i testi cinesi, francese, inglese, russo e spagnolo, fanno
 egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
-2. Il Segretario generale delle Nazioni Unite trasmetterà copie autenticate del
-presente Patto a tutti gli Stati indicati all’articolo 48.
+2. Il Segretario generale delle Nazioni Unite trasmetterà copie autenticate del presente Patto a tutti gli Stati indicati all’articolo 48.
 (Seguono le firme)
 
 19
@@ -899,7 +892,7 @@ presente Patto a tutti gli Stati indicati all’articolo 48.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 17 giugno 2005
+Campo d'applicazione il 22 dicembre 20066
 Stati partecipanti
 
 Ratifica
@@ -910,17 +903,19 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
+Andorra
 Angola
 Argentina*
 Armenia
 Australia*
 Austria* **
 Azerbaigian
+Bahrein
 Bangladesh*
 Barbados*
 Belarus*
-Belize*
 Belgio* **
+Belize*
 Benin
 Bolivia
 Bosnia e Erzegovina*
@@ -933,34 +928,34 @@ Cambogia
 Camerun
 Canada*
 Capo Verde
+Ceca, Repubblica* **
 Ciad
 Cile*
 Cina
+Hong Kong
 Macao*
 Cipro**
 Colombia
 Congo (Brazzaville)*
 Congo (Kinshasa)
-Corea (Nord)*
-Corea (Sud)*
-Costa Rica
-Côte d'Ivoire
-Croazia*
+Corea (Nord)
 
 24 gennaio
 4 ottobre
 12 settembre
+22 settembre
 10 gennaio
 8 agosto
 23 giugno
 13 agosto
 10 settembre
 13 agosto
+20 settembre
 6 settembre
 5 gennaio
 12 novembre
-10 giugno
 21 aprile
+10 giugno
 12 marzo
 12 agosto
 1° settembre
@@ -973,23 +968,32 @@ Croazia*
 27 giugno
 19 maggio
 6 agosto
+22 febbraio
 9 giugno
 10 febbraio
+
+6
+
+20
+
+Entrata in vigore
 
 1983 A
 1991 A
 1989
+2006
 1992 A
 1986
 1993 A
 1980
 1978
 1992 A
+2006 A
 2000 A
 1973 A
 1973
-1996 A
 1983
+1996 A
 1992 A
 1982 A
 1993 S
@@ -1002,100 +1006,104 @@ Croazia*
 1984 A
 1976 A
 1993 A
+1993 S
 1995 A
 1972
 
 24 aprile
-1983
 4 gennaio
-1992
-12 dicembre 1989
+12 dicembre
+22 dicembre
 10 aprile
-1992
-8 novembre 1986
-23 settembre 1993
-13 novembre 1980
-10 dicembre 1978
-13 novembre 1992
-6 dicembre 2000
+8 novembre
+23 settembre
+13 novembre
+10 dicembre
+13 novembre
+20 dicembre
+6 dicembre
 23 marzo
-1976
 23 marzo
-1976
-10 settembre 1996
 21 luglio
-1983
+10 settembre
 12 giugno
-1992
-12 novembre 1982
+12 novembre
 6 marzo
-1992
-8 dicembre 2000
+8 dicembre
 24 aprile
-1992
 23 marzo
-1976
 4 aprile
-1999
 9 agosto
-1990
 26 agosto
-1992
-27 settembre 1984
+27 settembre
 19 agosto
-1976
-6 novembre 1993
-9 settembre 1995
+6 novembre
+1° gennaio
+9 settembre
 23 marzo
+
+1983
+1992
+1989
+2006
+1992
+1986
+1993
+1980
+1978
+1992
+2006
+2000
+1976
+1976
+1983
+1996
+1992
+1982
+1992
+2000
+1992
+1976
+1999
+1990
+1992
+1984
+1976
+1993
+1993
+1995
 1976
 
-3 dicembre
+20 giugno
+1997
+3 dicembre 1999
 2 aprile
+1969
 29 ottobre
+1969
 5 ottobre
-1° novembre
-14 settembre
-10 aprile
-29 novembre
-26 marzo
-12 ottobre
-
-1999
-1969
-1969
 1983 A
-1976 A
-1981 A
-1990 A
-1968
-1992 A
-1992 S
+1° novembre 1976 A
+14 settembre 1981 A
 
+1° luglio
 20 dicembre
 23 marzo
 23 marzo
 5 gennaio
 1° febbraio
 14 dicembre
-10 luglio
-23 marzo
-26 giugno
-8 ottobre
 
-20
-
-Entrata in vigore
-
+1997
 1999
 1976
 1976
 1984
 1977
 1981
-1990
-1976
-1992
-1991
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.103.2
 
@@ -1108,10 +1116,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)*
+Costa Rica
+Côte d'Ivoire
+Croazia*
 Danimarca* **
 Dominica
+Dominicana, Repubblica
 Ecuador*
-Egitto
+Egitto*
 El Salvador
 Eritrea
 Estonia
@@ -1131,28 +1144,30 @@ Giordania
 Grecia**
 Grenada
 Guatemala
-Guinea
+Guinea*
 Guinea equatoriale
 Guyana*
 Haiti
 Honduras
 India*
+Indonesia*
 Iran
 Iraq
 Irlanda* **
 Islanda*
 Israele*
 Italia* **
+Kazakstan
 Kenya
 Kirghizistan
-Kuwait*
-Lesotho
-Lettonia
-Libano
-Liberia
 
+10 aprile
+29 novembre
+26 marzo
+12 ottobre
 6 gennaio
 17 giugno
+4 gennaio
 6 marzo
 14 gennaio
 30 novembre
@@ -1180,24 +1195,26 @@ Liberia
 6 febbraio
 25 agosto
 10 aprile
+23 febbraio
 24 giugno
 25 gennaio
 8 dicembre
 22 agosto
 3 ottobre
 15 settembre
+24 gennaio
 1° maggio
 7 ottobre
-21 maggio
-9 settembre
-14 aprile
-3 novembre
-22 setembre
 
 Entrata in vigore
 
+1990 A
+1968
+1992 A
+1992 S
 1972
 1993 A
+1978 A
 1969
 1982
 1979
@@ -1225,94 +1242,106 @@ Entrata in vigore
 1991 A
 1997
 1979 A
+2006 A
 1975
 1971
 1989
 1979
 1991
 1978
+2006
 1972 A
 1994 A
-1996 A
-1992 A
-1992 A
-1972 A
-2004
 
-23 marzo
-1976
-17 settembre 1993
-23 marzo
-1976
-14 aprile
-1982
-29 febbraio
-1980
-22 aprile
-2002
-21 gennaio
-1992
-11 settembre 1993
-23 gennaio
-1987
-23 marzo
-1976
-4 febbraio
-1981
-21 aprile
-1983
-22 giugno
-1979
-3 agosto
-1994
-23 marzo
-1976
-7 dicembre 2000
-23 marzo
-1976
-21 settembre 1979
-5 febbraio
-2003
-23 marzo
-1976
-5 agosto
-1997
-6 dicembre 1991
-5 agosto
-1992
-24 aprile
-1978
-25 dicembre 1987
-15 maggio
-1977
-6 maggio
-1991
-25 novembre 1997
 10 luglio
-1979
 23 marzo
-1976
+26 giugno
+8 ottobre
 23 marzo
-1976
+17 settembre
+4 aprile
+23 marzo
+14 aprile
+29 febbraio
+22 aprile
+21 gennaio
+11 settembre
+23 gennaio
+23 marzo
+4 febbraio
+21 aprile
+22 giugno
+3 agosto
+23 marzo
+7 dicembre
+23 marzo
+21 settembre
+5 febbraio
+23 marzo
+5 agosto
+6 dicembre
+5 agosto
+24 aprile
+25 dicembre
+15 maggio
+6 maggio
+25 novembre
+10 luglio
+23 maggio
+23 marzo
+23 marzo
 8 marzo
-1990
-22 novembre 1979
+22 novembre
 3 gennaio
-1992
-15 dicembre 1978
+15 dicembre
+24 aprile
 23 marzo
-1976
 7 gennaio
-1995
-21 agosto
-1996
-9 dicembre 1992
-14 luglio
-1992
-23 marzo
-1976
-22 dicembre 2004
 
+1990
+1976
+1992
+1991
+1976
+1993
+1978
+1976
+1982
+1980
+2002
+1992
+1993
+1987
+1976
+1981
+1983
+1979
+1994
+1976
+2000
+1976
+1979
+2003
+1976
+1997
+1991
+1992
+1978
+1987
+1977
+1991
+1997
+1979
+2006
+1976
+1976
+1990
+1979
+1992
+1978
+2006
+1976
+1995
 21
 
 0.103.2
@@ -1326,6 +1355,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait*
+Lesotho
+Lettonia**
+Libano
+Liberia
 Libia
 Liechtenstein*
 Lituania
@@ -1333,6 +1367,7 @@ Lussemburgo*
 Macedonia
 Madagascar
 Malawi
+Maldive*
 Mali
 Malta*
 Marocco
@@ -1342,33 +1377,34 @@ Messico*
 Moldova
 Monaco*
 Mongolia
+Montenegro
 Mozambico
 Namibia
 Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia* **0
+Norvegia* **
 Nuova Zelanda*
 Paesi Bassi* **
 Antille olandesi* **
+Aruba
 Panama
 Paraguay
 Perù*
-Polonia*
+Polonia* **
 Portogallo* **
 Regno Unito* **
 Bermuda*
 Gibilterra*
-Guernesey*
-Isola di Man*
-Isole Caimane*
-Isole Falkland*
-Isole Turche e Caicos*
-Isole Vergini britanniche*
-Jersey*
-Montserrat*
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)*
 
+21 maggio
+9 settembre
+14 aprile
+3 novembre
+22 settembre
 15 maggio
 10 dicembre
 20 novembre
@@ -1376,6 +1412,7 @@ Montserrat*
 18 gennaio
 21 giugno
 22 dicembre
+19 settembre
 16 luglio
 13 settembre
 3 maggio
@@ -1385,6 +1422,7 @@ Montserrat*
 26 gennaio
 28 agosto
 18 novembre
+23 ottobre
 21 luglio
 28 novembre
 14 maggio
@@ -1395,6 +1433,7 @@ Montserrat*
 28 dicembre
 11 dicembre
 11 dicembre
+30 dicembre
 8 marzo
 10 giugno
 28 aprile
@@ -1403,19 +1442,12 @@ Montserrat*
 20 maggio
 20 maggio
 20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
-20 maggio
 
-22
-
-Entrata in vigore
-
+1996 A
+1992 A
+1992 A
+1972 A
+2004
 1970 A
 1998 A
 1991 A
@@ -1423,6 +1455,7 @@ Entrata in vigore
 1994 S
 1971
 1993 A
+2006 A
 1974 A
 1990 A
 1979
@@ -1432,6 +1465,7 @@ Entrata in vigore
 1993 A
 1997
 1974
+2006 S
 1993 A
 1994 A
 1991 A
@@ -1442,6 +1476,7 @@ Entrata in vigore
 1978
 1978
 1978
+1985
 1977
 1992 A
 1978
@@ -1450,93 +1485,104 @@ Entrata in vigore
 1976
 1976
 1976
+
+21 agosto
+9 dicembre
+14 luglio
+23 marzo
+22 dicembre
+23 marzo
+10 marzo
+20 febbraio
+18 novembre
+17 settembre
+23 marzo
+22 marzo
+19 dicembre
+23 marzo
+13 dicembre
+3 agosto
+17 febbraio
+23 marzo
+23 giugno
+26 aprile
+28 novembre
+23 marzo
+3 giugno
+21 ottobre
+28 febbraio
+14 agosto
+12 giugno
+7 giugno
+29 ottobre
+23 marzo
+28 marzo
+11 marzo
+11 marzo
+1° gennaio
+8 giugno
+10 settembre
+28 luglio
+18 giugno
+15 settembre
+20 agosto
+20 agosto
+20 agosto
+
+1996
+1992
+1992
 1976
+2004
 1976
+1999
+1992
+1983
+1991
 1976
+1994
+2006
 1976
+1990
+1979
+2005
 1976
+1981
+1993
+1997
+1976
+2006
+1993
+1995
+1991
+1980
+1986
+1993
+1976
+1979
+1979
+1979
+1986
+1977
+1992
+1978
+1977
+1978
 1976
 1976
 1976
 
-23 marzo
+20 maggio
+
 1976
-10 marzo
-1999
-20 febbraio
-1992
-18 novembre 1983
-17 settembre 1991
-23 marzo
-1976
-22 marzo
-1994
-23 marzo
-1976
-13 dicembre 1990
-3 agosto
-1979
-17 febbraio
-2005
-23 marzo
-1976
-23 giugno
-1981
-26 aprile
-1993
-28 novembre 1997
-23 marzo
-1976
-21 ottobre
-1993
-28 febbraio
-1995
-14 agosto
-1991
-12 giugno
-1980
-7 giugno
-1986
-29 ottobre
-1993
-23 marzo
-1976
-28 marzo
-1979
-11 marzo
-1979
-11 marzo
-1979
-8 giugno
-1977
-10 settembre 1992
-28 luglio
-1978
-18 giugno
-1977
-15 settembre 1978
+
 20 agosto
+
 1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
-20 agosto
-1976
+
+22
+
+Entrata in vigore
 
 0.103.2
 
@@ -1549,23 +1595,32 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guernesey*
+20 maggio
+Isola di Man*
+20 maggio
+Isole Caimane*
+20 maggio
+20 maggio
+Isole Falkland*
+Isole Turche e Caicos*
+20 maggio
+Isole Vergini britanniche*
+20 maggio
+20 maggio
+Jersey*
+Montserrat*
+20 maggio
 Sant'Elena e dipendenze (Ascension e Tristan da Cunha)*
 20 maggio
-gruppo Pitcairn (Ducie, Oeno,
-Henderson e Pitcairn)*
-20 maggio
-Repubblica Centrafricana
+Rep. Centrafricana
 8 maggio
-Repubblica Ceca* **
-22 febbraio
-Repubblica Dominicana
-4 gennaio
-Romania
+Romania*
 9 dicembre
 Ruanda
 16 aprile
-Russia*
 16 ottobre
+Russia*
 Saint Vincent e Grenadine
 9 novembre
 San Marino
@@ -1574,22 +1629,22 @@ Seicelle
 5 maggio
 Senegal*
 13 febbraio
-Serbia e Montenegro
+Serbia
 12 marzo
 Sierra Leone
 23 agosto
-Siria
+Siria*
 21 aprile
-Slovacchia* **
 28 maggio
-6 luglio
+Slovacchia* **
 Slovenia*
+6 luglio
 Somalia
 24 gennaio
 Spagna* **
 27 aprile
+Sri Lanka*
 11 giugno
-Srilanka*
 Stati Uniti*
 8 giugno
 Sudafrica*
@@ -1618,31 +1673,46 @@ Trinidad e Tobago*
 21 dicembre
 Tunisia*
 18 marzo
-23 settembre
 Turchia*
+23 settembre
 Turkmenistan
 1° maggio
 Ucraina*
 12 novembre
 Uganda
 21 giugno
-Ungheria*
-17 gennaio
-Uruguay
-1° aprile
 
 Entrata in vigore
 
 1976
+1976
+1976
+1976
+1976
+1976
+1976
+1976
 
 20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
+20 agosto
 
+1976
+1976
+1976
+1976
+1976
+1976
+1976
 1976
 
 1976
 1981 A
-1993 S
-1978 A
 1974
 1975 A
 1973
@@ -1676,13 +1746,9 @@ Entrata in vigore
 1997 A
 1973
 1995 A
-1974
-1970
 
 20 agosto
 8 agosto
-1° gennaio
-4 aprile
 23 marzo
 23 marzo
 23 marzo
@@ -1716,13 +1782,9 @@ Entrata in vigore
 1° agosto
 23 marzo
 21 settembre
-23 marzo
-23 marzo
 
 1976
 1981
-1993
-1978
 1976
 1976
 1976
@@ -1756,9 +1818,6 @@ Entrata in vigore
 1997
 1976
 1995
-1976
-1976
-
 23
 
 0.103.2
@@ -1772,13 +1831,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria*
+Uruguay
 Uzbekistan
 Venezuela*
-Vietnam
+Vietnam*
 Yemen*
 Zambia
 Zimbabwe*
 
+17 gennaio
+1° aprile
 28 settembre
 10 maggio
 24 settembre
@@ -1791,6 +1854,8 @@ Zimbabwe*
 
 Entrata in vigore
 
+1974
+1970
 1995 A
 1978
 1982 A
@@ -1798,6 +1863,8 @@ Entrata in vigore
 1984 A
 1991 A
 
+23 marzo
+23 marzo
 28 dicembre
 10 agosto
 24 dicembre
@@ -1805,6 +1872,8 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+1976
+1976
 1995
 1978
 1982
@@ -1812,23 +1881,24 @@ Entrata in vigore
 1984
 1991
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si potevano consultare sul Sito Internet della
-Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere alla Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Obiezione.
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, ad eccezione di quelle
+della Svizzera. I testi francese e inglese si possono consultare sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
 Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
 Svizzera
 La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una durata di
-cinque anni (a decorrere dal 15 giugno 2005)6, la competenza del Comitato dei diritti
+cinque anni (a decorrere dal 15 giugno 2005)7, la competenza del Comitato dei diritti
 dell’uomo di accogliere e esaminare comunicazioni nelle quali uno Stato parte
 afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Patto.
 
 Altre riserve e dichiarazioni
-Svizzera 7
+Svizzera 8
 Articolo 10 paragrafo 2 lettera b
 La separazione tra minorenni e adulti non è garantita senza eccezioni.
 Articolo 12 paragrafo 1
@@ -1836,11 +1906,9 @@ Il diritto di circolare e di scegliere liberamente la propria residenza è appli
 riserva delle disposizioni della legislazione federale sugli stranieri, secondo cui i
 permessi di soggiorno e di domicilio sono validi soltanto per il Cantone che li ha
 concessi.
-Articolo 14 paragrafo 1
-Il principio della pubblicità delle udienze non si applica ai procedimenti vertenti su
-una contestazione relativa a diritti e obblighi di carattere civile o alla fondatezza di
-6
+
 7
+8
 
 24
 
@@ -1851,6 +1919,9 @@ Diritti civili e politici
 
 0.103.2
 
+Articolo 14 paragrafo 1
+Il principio della pubblicità delle udienze non si applica ai procedimenti vertenti su
+una contestazione relativa a diritti e obblighi di carattere civile o alla fondatezza di
 un’accusa in materia penale e che, in conformità delle leggi cantonali, si svolgono
 dinanzi ad una autorità amministrativa. Il principio della pubblicità della pronuncia
 della sentenza sarà applicato senza pregiudizio delle disposizioni delle leggi cantonali di procedura civile e penale che prevedano che la sentenza non venga resa in
@@ -1861,7 +1932,7 @@ giudiziario finale degli atti e delle decisioni della pubblica autorità che rig
 detti obblighi e diritti. Per «controllo giudiziario finale» è da intendersi un controllo
 giudiziario limitato all’applicazione della legge, alla stregua di un controllo cassatorio.
 Articolo 14 paragrafo 3 lettere d e f
-...8
+...9
 Articolo 14 paragrafo 5
 12 riservata la legislazione federale in materia di organizzazione giudiziaria sul
 piano penale, che prevede un’eccezione al diritto di fare esaminare da una giurisdizione superiore la dichiarazione di colpevolezza o di condanna, quando l’interessato sia stato giudicato in prima istanza dalla più alta giurisdizione.
@@ -1875,7 +1946,7 @@ Articolo 26
 L’uguaglianza di tutte le persone davanti alla legge ed il loro diritto, senza discriminazione, ad una eguale protezione da parte della stessa saranno garantiti soltanto in
 relazione ad altri diritti contenuti nel presente Patto.
 
-8
+9
 
 RU 2003 4080, 2004 1375
 
