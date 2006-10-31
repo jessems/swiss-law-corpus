@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/98575/fr"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/98577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Règlement
 fixant les taxes de police des étrangers et leur mode
 de répartition entre l’Etat et les communes
 du 18 décembre 2002
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers;
 vu l’accord du 21 juin 1999 entre la Communauté européenne et ses Etats
@@ -98,27 +98,30 @@ Art. 6
 Taxes revenant aux communes
 La taxe suivante revient aux communes:
 Annonce d’arrivée
-Art. 7
+Art. 71
 
 25 francs
 
-Taxes pour les décisions relevant du Service de l’industrie, du
+Taxes pour les décisions préalables du Service de l’industrie, du
 commerce et du travail
-1. Autorisation de séjour CE/AELE pour activité indépendante
-350 francs
-2. Autorisation de séjour CE/AELE pour activité dépendante
-250 francs
-3. Autorisation de courte durée CE/AELE contingentée
+Durant la phase transitoire, les taxes suivantes sont perçues:
+1. autorisation de séjour CE/AELE
+300 francs
+2. autorisation de séjour CE/AELE pour activité indépendante
+300 francs
+3. autorisation de séjour de courte durée CE/AELE contingentée 100 francs
+4. autorisation de séjour de courte durée CE/AELE
+non contingentée
 50 francs
-4. Autorisation de courte durée CE/AELE non contingentée
-30 francs
+1
 
 142.104
--35. Autorisation frontalière
-6. Autorisation de remplacement
-
+-35. autorisation frontalière
 50 francs
-30 francs
+6. abrogé
+2
+La taxe est due par l’employeur dès la notification de la décision préalable
+positive. Elle revient à l’Etat.
 
 II. Taxes pour les étrangers auxquels ne s’applique pas l’accord
 sur la libre circulation des personnes
@@ -171,7 +174,6 @@ du livret pour étranger
 domicile
 8. Changement d’employeur ou de lieu de travail pour les
 frontaliers
-9. Changement d’adresse à l’étranger pour les frontaliers
 
 65 francs
 65 francs
@@ -182,10 +184,11 @@ frontaliers
 65 francs
 25 francs
 65 francs
-25 francs
 
 142.104
--410. Prolongation de l’admission provisoire
+-49. Changement d’adresse à l’étranger pour les frontaliers
+25 francs
+10. Prolongation de l’admission provisoire
 65 francs
 11. Modification ou remplacement d’un livret pour étrangers
 des personnes admises provisoirement
@@ -209,26 +212,28 @@ entrée
 25 francs
 3. Visa d’une déclaration de garantie, en plus des frais
 10 francs
-Art. 11
+Art. 111
 
 Décisions relevant du Service de l’industrie, du commerce et du
 travail
-1. Autorisation de séjour et travail soumise à contingentement
-350 francs
-2. Autorisation de courte durée soumise à contingentement
+1
+Les taxes suivantes sont perçues:
+1. autorisation de séjour et de travail soumise à contingentement 400 francs
+2. autorisation de courte durée soumise à contingentement
+200 francs
+3. autorisation de courte durée non contingentée
 60 francs
-3. Autorisation de courte durée non contingentée
-40 francs
-4. Autorisation frontalière
-40 francs
-5. Autorisation de changement d’employeur
-30 francs
-6. Autorisation de remplacement
-30 francs
-7. Prolongation d’autorisation
-30 francs
-8. Autorisation selon l’art. 13 lit. c OLE ou 20 al. 3 OLE
-50 francs
+4. autorisation frontalière
+60 francs
+5. autorisation de changement d’employeur
+60 francs
+6. abrogé
+7. prolongation d’autorisation
+60 francs
+8. abrogé
+2
+La taxe est due par l’employeur dès la notification de la décision préalable
+positive. Elle revient à l’Etat.
 Art. 12
 Autres répartitions
 Les taxes suivantes sont perçues par l’Etat ou les communes:
@@ -247,16 +252,33 @@ Dispositions finales
 1
 Toutes les dispositions contraires au présent règlement, en particulier l’arrêté
 fixant les taxes de police des étrangers du 29 mai 2002 et le règlement
-d’exécution fixant le mode de répartition des taxes perçues en matière de police des étrangers du 10 octobre 1967, sont abrogées.
+d’exécution fixant le mode de répartition des taxes perçues en matière de po-
+
+142.104
+-5lice des étrangers du 10 octobre 1967, sont abrogées.
 2
 Le département de l’économie, des institutions et de la sécurité est chargé de
 son application.
-
-142.104
--53
-
+3
 Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le
 1er janvier 2003.
 Ainsi arrêté en séance du Conseil d’Etat à Sion, le 18 décembre 2002.
 Le président du Conseil d’Etat: Thomas Burgener
 Le chancelier d’Etat: Henri v. Roten
+Intitulé et modifications
+R fixant les taxes de police des étrangers et leur
+mode de répartition entre l’Etat et les communes du 18 décembre 2002
+1
+Modification du 6 décembre 2006: n.t.: art. 7, 11
+a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+
+Publication
+
+Entrée
+en vigueur
+
+RO/VS 2002, 220
+BO No 52/2006
+
+1.1.2003
+1.11.2006

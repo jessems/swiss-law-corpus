@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "142.104"
 title: "Reglement über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/98575/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/98577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19312"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Reglement
 über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus zwischen Kanton und Gemeinden
 vom 18. Dezember 2002
-
+______________________________________________________________
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz vom 26. März 1931 über Aufenthalt und
 Niederlassung der Ausländer;
@@ -50,8 +50,8 @@ Art. 4
 Dem Kanton zukommende Gebühren
 1. Verlängerung der Frist, während der die Niederlassungsbewilligung bei Auslandabwesenheit bestehen bleibt
 Fr. 65.-2. Erteilung eines Passierscheines
-Fr. 50.-3. Gesuch um Ausstellung eines Auszuges aus dem Strafregis- Fr. 25.-ter
-2
+Fr. 50.-3. Gesuch um Ausstellung eines Auszuges aus dem Strafregister
+Fr. 25.-2
 Für ledige Kinder unter 18 Jahren beläuft sich die unter Ziffer 1 aufgeführte
 Gebühr auf 30 Franken und die unter Ziffer 3 aufgeführte Gebühr auf 12.50
 Franken.
@@ -81,31 +81,26 @@ Art. 6
 Den Gemeinden zukommenden Gebühren
 Folgende Gebühr fällt den Gemeinden zu:
 Anmeldung
-Art. 7
-1.
-2.
+Art. 71
 
 Fr. 25.--
 
-Gebühren für Entscheide durch die Dienststelle für Industrie,
-Gewerbe und Arbeit
-Aufenthaltsbewilligung EG/EFTA für eine selbständige Erwerbstätigkeit
-Fr. 350.-Aufenthaltsbewilligung EG/EFTA für eine unselbständige
-Erwerbstätigkeit
-Fr. 250.--
+Gebühren für Vorentscheide zu Bewilligungen durch die
+Dienststelle für Industrie, Handel und Arbeit
+1
+Während der Übergangsphase werden folgende Gebühren erhoben:
+1. Aufenthaltsbewilligung EG/EFTA
+Fr. 300.-2. Aufenthaltsbewilligung EG/EFTA für eine selbständige Erwerbstätigkeit
+Fr. 300.--
 
 142.104
--33.
-4.
-5.
-6.
-
-Kurzfristige Aufenthaltsbewilligung EG/EFTA (kontingentiert)
-Kurzfristige Aufenthaltsbewilligung EG/EFTA (nicht kontingentiert)
-Grenzgängerbewilligung
-Ersatzbewilligung
-
-Fr. 50.-Fr. 30.-Fr. 50.-Fr. 30.--
+-33. kontingentierte Kurzaufenthaltsbewilligung EG/EFTA
+Fr. 100.-4. nicht kontingentierte Kurzaufenthaltsbewilligung EG/EFTA
+Fr. 50.-5. Grenzgängerbewilligung
+Fr. 50.-6. aufgehoben
+2
+Der Arbeitgeber schuldet die Gebühr bei Erhalt des positiven Vorentscheids.
+Die Gebühr kommt dem Kanton zu.
 
 II. Gebühren für Ausländer, die nicht den Bestimmungen des
 FZA unterstellt sind
@@ -135,8 +130,8 @@ Grenzgängerbewilligung sowie deren Verlängerung
 Fr. 65.-2. Arbeitsbewilligung für Kantons-, Arbeitsplatz- oder Berufswechsel
 Fr. 65.-3. Zustimmung
 Fr. 65.-4. Niederlassungsbewilligung
-Fr. 65.-5. Verlängerung der Kontrollfrist der Niederlassungsbewilli- Fr. 65.-gung
-6. Änderung der Bewilligung (bei Änderung des Zivilstandesmit Namensänderung, Gemeindewechsel, Kantonswechsel,
+Fr. 65.-5. Verlängerung der Kontrollfrist der Niederlassungsbewilligung
+Fr. 65.-6. Änderung der Bewilligung (bei Änderung des Zivilstandesmit Namensänderung, Gemeindewechsel, Kantonswechsel,
 Änderung des Aufenthaltszwecks oder des Statuts) oder
 Ersatz des Ausländerausweises
 Fr. 65.-7. Adresswechsel in der gleichen Gemeinde
@@ -166,21 +161,27 @@ Aufenthaltsbewilligung
 
 Fr. 20.-Fr. 25.-Fr. 10.--
 
-Art. 11 Entscheide der Dienststelle für Industrie, Gewerbe und Arbeit
-1. Arbeits- und Aufenthaltsbewilligung (kontingentiert)
-Fr. 350.-2. Kurzfristige Bewilligung (kontingentiert)
-Fr. 60.-3. Kurzfristige Bewilligung (nicht kontingentiert)
-Fr. 40.-4. Grenzgängerbewilligung
-Fr. 40.-5. Bewilligung für Arbeitgeberwechsel
-Fr. 30.-6. Ersatzbewilligung
-Fr. 30.-7. Verlängerung der Bewilligung
-Fr. 30.-8. Bewilligung nach Art. 13, Buchst. c BVO oder Art. 20, Abs.
-3 BVO
-Fr. 50.-Art. 12
+Art. 11
+
+Gebühren für Vorentscheide zu Bewilligungen durch die Dienststelle für Industrie, Handel und Arbeit
+1
+Folgende Gebühren werden erhoben:
+1. Jahresaufenthaltsbewilligung
+Fr. 400.-2. kontingentierte Kurzaufenthaltsbewilligung
+Fr. 200.-3. nicht kontingentierte Kurzaufenthaltsbewilligung
+Fr. 60.-4. Grenzgängerbewilligung
+Fr. 60.-5. Bewilligung für Arbeitgeberwechsel
+Fr. 60.-6. aufgehoben
+7. Verlängerung der Bewilligung
+Fr. 60.-8. aufgehoben
+2
+Der Arbeitgeber schuldet die Gebühr bei Erhalt des positiven Vorentscheids.
+Die Gebühr kommt dem Kanton zu.
+Art. 12
 Andere Verteilung
 Folgende Gebühren können sowohl vom Kanton wie auch von den Gemeinden erhoben werden:
-1. Ausstellung einer Wohnsitz- oder Niederlassungsbestäti- Fr. 10.-gung
-2. Visieren amtlicher Urkunden, Adressennachforschungen
+1. Ausstellung einer Wohnsitz- oder Niederlassungsbestätigung
+Fr. 10.-2. Visieren amtlicher Urkunden, Adressennachforschungen
 usw. nebst Kosten
 Fr. 10.-Art. 13
 Verweis
@@ -203,3 +204,24 @@ tritt am 1. Januar 2003 in Kraft.
 So beschlossen im Staatsrat zu Sitten den 18. Dezember 2002.
 Der Präsident des Staatsrates: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+
+Publikation
+
+In Kraft
+
+R über die Festsetzung der fremdenpolizeilichen Gebühren und den Verteilungsmodus
+zwischen Kanton und Gemeinden vom 18.
+Dezember 2002
+1
+Änderung vom 6. Dezember 2006: n.W.: Art. 7,
+11
+a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
+
+GS/VS 2002, 188
+
+1.1.2003
+
+Abl. Nr. 52/2006
+
+1.11.2006
