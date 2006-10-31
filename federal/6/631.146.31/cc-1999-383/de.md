@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061001-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 17. Oktober 2006)
+vom 20. September 1999 (Stand am 21. November 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -154,20 +154,20 @@ brutto
 
 Fassung gemäss Ziff. I der V des EFD vom 22. Dez. 2003 (AS 2004 81). Bereinigt durch
 Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 2004
-1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom
-30. Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004
-(AS 2004 4349), vom 28. Okt. 2004 (AS 2004 4563), vom 30. Nov. 2004 (AS 2004
-4969), vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom
-28. Febr. 2005 (AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005
-(AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
-des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
-28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005
-(AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75),
-vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom
-31. März 2006 (AS 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006
-(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859),
-vom 31. Juli 2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923) sowie vom
-28. Sept. 2006 (AS 2006 4129).
+1841), vom 30. April 2004 (AS 2004 2351), vom 28. Mai 2004 (AS 2004 2965), vom 30.
+Juni 2004 (AS 2004 3381), vom 30. Aug. 2004 (AS 2004 4127), vom 30. Sept. 2004 (AS
+2004 4349), vom 28. Okt. 2004 (AS 2004 4563), vom 30. Nov. 2004 (AS 2004 4969),
+vom 20. Jan. 2005 (AS 2005 501), vom 28. Jan. 2005 (AS 2005 727), vom 28. Febr. 2005
+(AS 2005 1247), vom 6. April 2005 (AS 2005 1827), vom 29. April 2005 (AS 2005
+2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V des EFD
+vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom 28. Sept.
+2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005 (AS 2005
+5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75), vom 16.
+Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom 31. März 2006 (AS
+2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006 (AS 2006 2405),
+vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859), vom 31. Juli
+2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923), vom 28. Sept. 2006 (AS 2006
+4129) und vom 31. Okt. 2006 (AS 2006 4543).
 SR 632.10 Anhang
 
 631.146.31
@@ -350,7 +350,7 @@ zum Aufblähen und
 Rösten
 zur Herstellung von
 Bulgur, Couscous
-oder vorgekochten
+oder vorgekochtem
 Hartweizen
 
 11.—
@@ -508,7 +508,7 @@ zur Herstellung von
 Malzextrakten für
 Nahrungsmittel
 zur Herstellung von
-Pop-Corn
+Popcorn
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
@@ -708,7 +708,7 @@ Futtermittelanfall
 zu technischen
 Zwecken
 – anders bearbeitete Körner
-(z.B.geschält, gerollt, geschnitten
+(z.B. geschält, gerollt, geschnitten
 oder geschrotet)
 22 20 – – von Hafer
 zur menschlichen
@@ -744,7 +744,7 @@ brutto
 10.—
 
 10.—
-13.80
+12.60
 —.60
 
 10.—
@@ -865,7 +865,7 @@ Futtermittelanfall
 
 4.—
 10.—
-16.20
+14.40
 10.—
 10.—
 10.—
@@ -991,8 +991,8 @@ Viskose
 
 1.—
 
-6.50
-7.60
+3.85
+4.95
 1.85
 
 1.70
