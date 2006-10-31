@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20041001-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Lärmschutz-Verordnung
 814.41
 
 (LSV)
-vom 15. Dezember 1986 (Stand am 5. Oktober 2004)
+vom 15. Dezember 1986 (Stand am 12. September 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 12 Absatz 2, 13 Absatz 1, 16 Absatz 2, 19, 21
@@ -99,17 +99,15 @@ militärische Schiess- und Übungsplätze.
 2 Als neue ortsfeste Anlagen gelten auch ortsfeste Anlagen und Bauten, deren Zweck
 
 vollständig geändert wird.
-
 3 Emissionsbegrenzungen sind technische, bauliche, betriebliche, verkehrslenkende,
 
 -beschränkende oder -beruhigende Massnahmen an Anlagen sowie bauliche Massnahmen auf dem Ausbreitungsweg der Emissionen. Sie sind geeignet, die Erzeugung
 oder Ausbreitung des Aussenlärms zu verhindern oder zu verringern.
-
 4 Sanierungen sind Emissionsbegrenzungen für bestehende ortsfeste Anlagen.
-5 Belastungsgrenzwerte sind Immissionsgrenzwerte, Planungswerte und Alarmwer-
+5 Belastungsgrenzwerte
 
-te. Sie werden nach der Lärmart, der Tageszeit und der Lärmempfindlichkeit der zu
-schützenden Gebäude und Gebiete festgelegt.
+sind Immissionsgrenzwerte, Planungswerte und Alarmwerte. Sie werden nach der Lärmart, der Tageszeit und der Lärmempfindlichkeit der
+zu schützenden Gebäude und Gebiete festgelegt.
 
 6 Lärmempfindliche Räume sind:
 
@@ -129,11 +127,9 @@ Art. 3
 1 Die Lärmemissionen von Motor-, Luft-, Wasser- und Schienenfahrzeugen müssen
 
 so weit begrenzt werden, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
-
 2 Für die Emissionsbegrenzungen gelten die Gesetzgebungen über den Strassenver-
 
 kehr, die Zivilluftfahrt, die Binnenschifffahrt und die Eisenbahnen, wenn ein Fahrzeug einer dieser Gesetzgebungen untersteht.
-
 3 Für die Emissionsbegrenzungen bei den übrigen Fahrzeugen gelten die Vorschrif-
 
 ten über bewegliche Geräte und Maschinen.
@@ -166,29 +162,31 @@ gestört wird.
 2 Die Vollzugsbehörden ordnen betriebliche oder bauliche Massnahmen oder Mass-
 
 nahmen für den fachgerechten Unterhalt an.
-
 3 Lassen sich erheblich störende Lärmimmissionen, die beim Betrieb oder Einsatz
+
 militärischer Geräte, Maschinen und Waffen verursacht werden, nicht vermeiden, so
 gewährt die Vollzugsbehörde Erleichterungen.
 4 Die Emissionen von Geräten und Maschinen, die dem Betrieb einer ortsfesten
+
 Anlage dienen, werden nach den Vorschriften über ortsfeste Anlagen begrenzt.
+Art. 53
 
-Art. 5
+Konformitätsbewertung und Kennzeichnung von Geräten
+und Maschinen
 
-Typenprüfung und Kennzeichnung von Rasenmähern
-und Baumaschinen
+1 Geräte und Maschinen, die zur Verwendung im Freien vorgesehen sind, dürfen nur
 
-1 Motorbetriebene
+nach einer Konformitätsbewertung und Kennzeichnung in Verkehr gebracht werden.
+2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-Rasenmäher und Baumaschinen dürfen nur nach bestandener
-Typenprüfung und entsprechender Kennzeichnung in Verkehr gebracht werden.
-2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommuni-
+tion legt fest:
 
-kation3 legt fest:
+3
+
 a.
 
-die Arten motorbetriebener Rasenmäher und Baumaschinen, die der Pflicht
-zur Typenprüfung und Kennzeichnung unterliegen;
+die Arten von Geräten und Maschinen, die der Konformitätsbewertung und
+Kennzeichnung unterliegen;
 
 b.
 
@@ -197,33 +195,22 @@ Kennzeichnung unter Berücksichtigung international anerkannter Normen;
 
 c.
 
-die Unterlagen, die der Gesuchsteller für die Typenprüfung einreichen muss;
+die Unterlagen, die für die Konformitätsbewertung eingereicht werden müssen;
 
 d.
 
-die zu verwendenden Prüf-, Mess- und Berechnungsverfahren;
+die massgebenden Prüf-, Mess- und Berechnungsverfahren;
 
 e.
 
-die Kontrollaufgaben eidgenössischer und kantonaler Behörden;
+die nachträgliche Kontrolle;
 
 f.
 
 die Anerkennung ausländischer Prüfergebnisse und Kennzeichnungen.
 
-3 Prüfstelle ist die Eidgenössische Materialprüfungs- und Versuchsanstalt für Indus-
-
-trie, Bauwesen und Gewerbe in Dübendorf (EMPA).
-4 Zulassungsstelle ist das Bundesamt für Umwelt, Wald und Landschaft4.
-
-3
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-Ausdruck gemäss Ziff. I der V vom 27. Juni 1995, in Kraft seit 1. Aug. 1995
-(AS 1995 3694). Diese Änderung ist im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 
 3
 
@@ -234,8 +221,8 @@ Schutz des ökologischen Gleichgewichts
 
 Baulärm-Richtlinien
 
-Das Bundesamt für Umwelt, Wald und Landschaft erlässt Richtlinien über bauliche
-und betriebliche Massnahmen zur Begrenzung des Baulärms.
+Das Bundesamt für Umwelt4 erlässt Richtlinien über bauliche und betriebliche
+Massnahmen zur Begrenzung des Baulärms.
 
 3. Kapitel: Neue und geänderte ortsfeste Anlagen
 Art. 7
@@ -254,7 +241,9 @@ b.
 
 dass die von der Anlage allein erzeugten Lärmimmissionen die Planungswerte nicht überschreiten.
 
-2 Die Vollzugsbehörde gewährt Erleichterungen, soweit die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für die Anlage führen würde
+2 Die
+
+Vollzugsbehörde gewährt Erleichterungen, soweit die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für die Anlage führen würde
 und ein überwiegendes öffentliches, namentlich auch raumplanerisches Interesse an
 der Anlage besteht. Die Immissionsgrenzwerte dürfen jedoch nicht überschritten
 werden.5
@@ -271,17 +260,22 @@ nach den Anordnungen der Vollzugsbehörde so weit begrenzt werden, als dies tech
 
 ten Anlage mindestens so weit begrenzt werden, dass die Immissionsgrenzwerte
 nicht überschritten werden.
-
 3 Als wesentliche Änderungen ortsfester Anlagen gelten Umbauten, Erweiterungen
+
 und vom Inhaber der Anlage verursachte Änderungen des Betriebs, wenn zu erwarten ist, dass die Anlage selbst oder die Mehrbeanspruchung bestehender Verkehrsanlagen wahrnehmbar stärkere Lärmimmissionen erzeugen. Der Wiederaufbau von
 Anlagen gilt in jedem Fall als wesentliche Änderung.
 4 Wird eine neue ortsfeste Anlage geändert, so gilt Artikel 7.6
+
+4
 
 5
 6
 
 4
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997
 (AS 1997 1588).
 Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997
@@ -362,16 +356,18 @@ d.
 
 allfällige Gebühren.
 
+3 Muss der Gebäudeeigentümer Schallschutzmassnahmen nach Artikel 10 Absatz 2
+
+treffen, so trägt der Inhaber der Anlage die ausgewiesenen ortsüblichen Kosten,
 5
 
 814.41
 
 Schutz des ökologischen Gleichgewichts
 
-3 Muss der Gebäudeeigentümer Schallschutzmassnahmen nach Artikel 10 Absatz 2
-treffen, so trägt der Inhaber der Anlage die ausgewiesenen ortsüblichen Kosten,
 soweit sie die nach Absatz 2 nicht übersteigen. Die übrigen Kosten trägt der Gebäudeeigentümer.
 4 Müssen Emissionsbegrenzungen oder Schallschutzmassnahmen wegen des Lärms
+
 mehrerer Anlagen getroffen werden, so werden die Kosten entsprechend den Anteilen der Anlagen an den Lärmimmissionen aufgeteilt.
 5 Die Kosten für den Unterhalt und die Erneuerung der Schallschutzmassnahmen
 
@@ -453,7 +449,6 @@ Schallschutzmassnahmen an bestehenden Gebäuden
 
 ten Erleichterungen die Alarmwerte nicht eingehalten werden, so verpflichtet die
 Vollzugsbehörde die Eigentümer der lärmbelasteten bestehenden Gebäude, die Fenster lärmempfindlicher Räume nach Anhang 1 gegen Schall zu dämmen.
-
 2 Die Gebäudeeigentümer können mit Zustimmung der Vollzugsbehörde am Gebäu-
 
 de andere bauliche Schallschutzmassnahmen treffen, wenn diese den Lärm im
@@ -480,6 +475,7 @@ Kosten
 
 1 Der Inhaber der Anlage trägt die Kosten für die Sanierung seiner Anlage.
 2 Der Inhaber einer öffentlichen oder konzessionierten Anlage trägt überdies die
+
 Kosten nach Artikel 11 für die Schallschutzmassnahmen an bestehenden Gebäuden,
 wenn er sich nicht nach Artikel 20 Absatz 2 des Gesetzes von der Übernahme der
 Kosten befreien kann.
@@ -494,17 +490,15 @@ trägt der Gebäudeeigentümer.
 7
 
 814.41
+Art. 17
 
 Schutz des ökologischen Gleichgewichts
-
-Art. 17
 
 Fristen
 
 1 Die Vollzugsbehörde setzt die Fristen für Sanierungen und Schallschutzmassnah-
 
 men nach deren Dringlichkeit fest.
-
 2 Für die Beurteilung der Dringlichkeit sind massgebend:
 
 a.
@@ -535,9 +529,13 @@ bei Hauptstrassen nach Artikel 12 des Bundesgesetzes vom 22. März 19857
 über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG) und
 für übrige Strassen bis zum 31. März 2018.8
 
-5 Für die Durchführung von Sanierungen und Schallschutzmassnahmen bei Eisenbahnanlagen gelten die Fristen des Bundesgesetzes vom 24. März 20009 über die
-Lärmsanierung der Eisenbahnen.10
+5 Für die Durchführung von Sanierungen und Schallschutzmassnahmen bei Eisen-
 
+bahnanlagen gelten die Fristen des Bundesgesetzes vom 24. März 20009 über die
+Lärmsanierung der Eisenbahnen.10
+6 Bei Schiessanlagen, die aufgrund der Änderung vom 23. August 2006 von An-
+
+hang 7 sanierungspflichtig werden, müssen die Sanierungen und Schallschutzmassnahmen bis zum 1. November 2016 durchgeführt sein.11
 Art. 18
 
 Kontrollen
@@ -545,22 +543,12 @@ Kontrollen
 Die Vollzugsbehörde kontrolliert spätestens ein Jahr nach der Durchführung der
 Sanierungen und Schallschutzmassnahmen, ob diese den angeordneten Massnahmen
 entsprechen. In Zweifelsfällen prüft sie die Wirksamkeit der Massnahmen.
-Art. 1911
-Art. 2012
-
-Periodische Erhebungen
-
-1 Das Bundesamt für Umwelt, Wald und Landschaft führt bei den Vollzugsbehörden
-
-periodisch Erhebungen über den Stand der Sanierungen und Schallschutzmassnahmen durch, namentlich bei Strassen, Eisenbahnanlagen, Flugplätzen, Schiessanlagen
-sowie militärischen Schiess- und Übungsplätzen.
 
 7
 8
 9
 10
 11
-12
 
 8
 
@@ -570,15 +558,21 @@ Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 SR 742.144
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
-Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
+Eingefügt durch Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 
 Lärmschutz-Verordnung
 
 814.41
 
+Art. 1912
+Art. 2013
+
+Periodische Erhebungen
+
+1 Das Bundesamt für Umwelt führt bei den Vollzugsbehörden periodisch Erhebun-
+
+gen über den Stand der Sanierungen und Schallschutzmassnahmen durch, namentlich bei Strassen, Eisenbahnanlagen, Flugplätzen, Schiessanlagen sowie militärischen Schiess- und Übungsplätzen.
 2 Alle zwei Jahre verlangt es von den Kantonen:
 
 a.
@@ -616,6 +610,20 @@ Beitragsberechtigung
 
 Schallschutzmassnahmen an bestehenden Gebäuden.
 
+12
+13
+
+Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004
+(AS 2004 4167).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
+
+9
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
 2 Der Bund gewährt die Beiträge nur für Sanierungs- und Schallschutzmassnahmen:
 
 a.
@@ -624,37 +632,21 @@ die in den geprüften Sanierungsprojekten (Art. 24a) enthalten sind; und
 
 b.
 
-für die der Strasseneigentümer die Kosten übernehmen muss.13
+für die der Strasseneigentümer die Kosten übernehmen muss.14
 
-Art. 2214
+Art. 2215
 
 Beitragssätze
 
 1 Die Beitragssätze für Sanierungen und Schallschutzmassnahmen bemessen sich:
 
-13
-14
-15
-
 a.
 
-bei Nationalstrassen: nach den Artikeln 7 und 10 des MinVG15;
+bei Nationalstrassen: nach den Artikeln 7 und 10 des MinVG16;
 
 b.
 
 bei Hauptstrassen: nach Artikel 13 MinVG.
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 und für Abs. 2
-in Kraft seit 1. Jan. 2004 (AS 2004 4167).
-SR 725.116.2
-
-9
-
-814.41
-
-Schutz des ökologischen Gleichgewichts
 
 2 Die
 
@@ -669,23 +661,32 @@ Anrechenbare Kosten
 1 Bei Sanierungen sind die Kosten anrechenbar, die damit in direktem Zusammen-
 
 hang stehen, einschliesslich der Kosten für die Ermittlung der Lärmimmissionen.
-
 2 Entschädigungen
 
 an Behörden und Kommissionen sowie die Kosten für die
 Beschaffung und die Verzinsung von Baukrediten sind bei Sanierungen nicht anrechenbar. Die Kosten für den baulichen und betrieblichen Unterhalt und die Erneuerung von Sanierungen sind nur bei Nationalstrassen anrechenbar.
+
 3 Bei Schallschutzmassnahmen sind die Kosten anrechenbar, die der Strasseneigen-
 
 tümer nach Artikel 16 Absätze 2 und 3 tragen muss.
-Art. 2416
+Art. 2417
 
 Mehrjahrespläne
 
 1 Die Kantone erstellen auf Grund der Lärmbelastungskataster (Art. 37) jedes Jahr
 
 Pläne über die in den folgenden Jahren zur Ausführung vorgesehenen Massnahmen
-bei den Nationalstrassen, den Hauptstrassen nach Artikel 12 MinVG17 und den
+bei den Nationalstrassen, den Hauptstrassen nach Artikel 12 MinVG18 und den
 übrigen Strassen (Mehrjahrespläne). Diese Pläne enthalten:
+
+14
+15
+16
+17
+18
+
+10
+
 a.
 
 die Bezeichnung der sanierungsbedürftigen Strassen oder Strassenabschnitte;
@@ -693,6 +694,19 @@ die Bezeichnung der sanierungsbedürftigen Strassen oder Strassenabschnitte;
 b.
 
 die bei diesen Strassen vorgesehenen Sanierungs- und Schallschutzmassnahmen;
+
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 und für Abs. 2
+in Kraft seit 1. Jan. 2004 (AS 2004 4167).
+SR 725.116.2
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
+SR 725.116.2
+
+Lärmschutz-Verordnung
+
+814.41
 
 c.
 
@@ -709,30 +723,13 @@ e.
 gegebenenfalls Angaben über die mögliche Integration von PhotovoltaikAnlagen in Lärmschutzwände.
 
 2 Die Kantone reichen dem Bundesamt für Strassen die Mehrjahrespläne auf dessen
-Aufforderung ein; die Pläne sind in doppelter Ausführung einzureichen.
 
-Art. 24a18
+Aufforderung ein; die Pläne sind in doppelter Ausführung einzureichen.
+Art. 24a19
 
 Sanierungsprojekte
 
 1 Die Kantone erarbeiten auf Grund der Mehrjahrespläne Sanierungsprojekte.
-
-16
-17
-18
-
-10
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-SR 725.116.2
-Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-
-Lärmschutz-Verordnung
-
-814.41
-
 2 Die Sanierungsprojekte enthalten:
 
 a.
@@ -768,7 +765,7 @@ h.
 
 die Kostenvoranschläge für die anrechenbaren Kosten.
 
-Art. 24b19
+Art. 24b20
 
 Prüfung der Sanierungsprojekte
 
@@ -776,37 +773,19 @@ Prüfung der Sanierungsprojekte
 
 Kanton reicht die Projekte zur Sanierung von Strassen nach Artikel 17
 Absatz 4 Buchstabe b vor der Einleitung des kantonalen Bewilligungsverfahrens im
-Doppel dem Bundesamt für Umwelt, Wald und Landschaft ein. Dieses prüft die
-Sanierungsprojekte zusammen mit den interessierten Bundesstellen, namentlich dem
-Bundesamt für Strassen und dem Bundesamt für Kultur.
-2 Das Bundesamt für Umwelt, Wald und Landschaft teilt dem Kanton innert drei
+Doppel dem Bundesamt für Umwelt ein. Dieses prüft die Sanierungsprojekte zusammen mit den interessierten Bundesstellen, namentlich dem Bundesamt für Strassen und dem Bundesamt für Kultur.
 
-Monaten mit, welche Projektbestandteile vom Bund finanziert werden können. Es
-weist die Projekte zur Überarbeitung zurück, wenn sie den Vorschriften dieser
-Verordnung nicht entsprechen.
-3 Bei Nationalstrassen gelangt das Verfahren für Ausführungsprojekte nach Arti-
+2 Das Bundesamt für Umwelt teilt dem Kanton innert drei Monaten mit, welche
 
-kel 13 der Verordnung vom 18. Dezember 199520 über die Nationalstrassen zur
-Anwendung.
-Art. 2521
-
-Mittelzuteilung
-
-Das Bundesamt für Strassen legt mit Zustimmung des Bundesamtes für Umwelt,
-Wald und Landschaft die Bundesmittel fest, welche die einzelnen Kantone für
-Sanierungs- und Schallschutzmassnahmen einsetzen können. Massgebend sind die
-Kosten der Massnahmen, die in den geprüften Sanierungsprojekten vorgesehen sind,
-sowie die Mittel, die nach Voranschlag und Finanzplan des Bundes zur Verfügung
-stehen.
+Projektbestandteile vom Bund finanziert werden können. Es weist die Projekte zur
+Überarbeitung zurück, wenn sie den Vorschriften dieser Verordnung nicht entsprechen.
 
 19
 20
-21
 
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
-SR 725.111
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 
 11
@@ -815,7 +794,19 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 
 Schutz des ökologischen Gleichgewichts
 
-Art. 2622
+3 Bei Nationalstrassen gelangt das Verfahren für Ausführungsprojekte nach Arti-
+
+kel 13 der Verordnung vom 18. Dezember 199521 über die Nationalstrassen zur
+Anwendung.
+Art. 2522
+
+Mittelzuteilung
+
+Das Bundesamt für Strassen legt mit Zustimmung des Bundesamtes für Umwelt die
+Bundesmittel fest, welche die einzelnen Kantone für Sanierungs- und Schallschutzmassnahmen einsetzen können. Massgebend sind die Kosten der Massnahmen, die
+in den geprüften Sanierungsprojekten vorgesehen sind, sowie die Mittel, die nach
+Voranschlag und Finanzplan des Bundes zur Verfügung stehen.
+Art. 2623
 
 Beitragszusicherung
 
@@ -839,10 +830,9 @@ für die der Kreditbeschluss der zuständigen Behörde vorliegt.
 Zusicherung noch nicht ausgeführten Projekte oder Projektteile. Der Kanton kann
 das Projekt oder die noch nicht ausgeführten Teile dem Bundesamt für Strassen
 erneut einreichen.
-
 3 Die Beitragszusicherung für Hauptstrassen richtet sich nach der Verordnung vom
 
-8. April 198723 über die Hauptstrassen.
+8. April 198724 über die Hauptstrassen.
 Art. 27
 
 Kostenüberschreitungen
@@ -858,16 +848,26 @@ Abrechnung und Auszahlung der Beiträge
 prüft die Unterlagen und zahlt die Beiträge den Kantonen aus. In begründeten Fällen
 können Abschlagszahlungen bis zu 80 Prozent der aufgelaufenen Kosten gewährt
 werden.
-
 2 Beiträge werden ausbezahlt für innerhalb der Sanierungsfristen ausgeführte Projek-
 
 te oder Projektteile. Beiträge werden auch ausbezahlt, wenn:
-
+21
 22
 23
 24
 
 12
+
+SR 725.111
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
+SR 725.116.23
+
+Lärmschutz-Verordnung
+
+814.41
 
 a.
 
@@ -877,17 +877,7 @@ das Sanierungsprojekt vorlag; und
 b.
 
 auf Grund eines Rechtsmittelverfahrens die Durchführung der Sanierung
-innert der Sanierungsfrist nach Artikel 17 Absatz 4 Buchstabe b nicht möglich war.24
-
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-SR 725.116.23
-Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
-(AS 2004 4167).
-
-Lärmschutz-Verordnung
-
-814.41
+innert der Sanierungsfrist nach Artikel 17 Absatz 4 Buchstabe b nicht möglich war.25
 
 5. Kapitel:
 Anforderungen an Bauzonen und Baubewilligungen
@@ -901,7 +891,7 @@ Lärmschutzbedürfnis
 
 baubare Zonen mit erhöhtem Lärmschutzbedürfnis dürfen nur in Gebieten ausgeschieden werden, in denen die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese Werte durch planerische, gestalterische oder bauliche
 Massnahmen eingehalten werden können.
-2 ...25
+2 ...26
 
 Art. 30
 
@@ -928,17 +918,16 @@ abgewandten Seite des Gebäudes; oder
 b.
 
 durch bauliche oder gestalterische Massnahmen, die das Gebäude gegen
-Lärm abschirmen.26
+Lärm abschirmen.27
 
 2 Können die Immissionsgrenzwerte durch Massnahmen nach Absatz 1 nicht einge-
 
-halten werden, so darf die Baubewilligung nur erteilt werden, wenn an der Errichtung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde
-zustimmt.
-3 Die Grundeigentümer tragen die Kosten für die Massnahmen.
-
-25
+halten werden, so darf die Baubewilligung nur erteilt werden, wenn an der Errich25
 26
+27
 
+Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
+(AS 2004 4167).
 Aufgehoben durch Ziff. I der V vom 16. Juni 1997 (AS 1997 1588).
 Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997
 (AS 1997 1588).
@@ -948,6 +937,10 @@ Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997
 814.41
 
 Schutz des ökologischen Gleichgewichts
+
+tung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde
+zustimmt.
+3 Die Grundeigentümer tragen die Kosten für die Massnahmen.
 
 6. Kapitel: Schallschutz an neuen Gebäuden
 Art. 32
@@ -961,9 +954,9 @@ haustechnischen Anlagen den anerkannten Regeln der Baukunde entspricht. Als
 solche gelten beim Lärm der zivilen Flugplätze mit Verkehr von Grossflugzeugen
 insbesondere die erhöhten Anforderungen und beim Lärm der übrigen ortsfesten
 Anlagen insbesondere die Mindestanforderungen nach der SIA-Norm 181 des
-Schweizerischen Ingenieur- und Architekten-Vereins.27
-
+Schweizerischen Ingenieur- und Architekten-Vereins.28
 2 Sind zwar die Immissionsgrenzwerte überschritten, jedoch die Voraussetzungen
+
 nach Artikel 31 Absatz 2 für die Erteilung der Baubewilligung erfüllt, so verschärft
 die Vollzugsbehörde die Anforderungen an die Schalldämmung der Aussenbauteile
 angemessen.
@@ -979,11 +972,9 @@ Aussen- und Trennbauteile, haustechnische Anlagen
 1 Aussenbauteile grenzen einen Raum gegen aussen ab (z. B. Fenster, Aussentüren,
 
 Aussenwände, Dächer).
-
 2 Trennbauteile grenzen Räume verschiedener Nutzungseinheiten wie z. B. Wohnun-
 
 gen gegeneinander ab (z.B. Innenwände, Decken, Türen).
-
 3 Haustechnische Anlagen sind mit einem Gebäude fest verbundene Anlagen wie
 
 Heizungs-, Lüftungs-, Versorgungs- und Entsorgungsanlagen, Aufzüge oder Waschmaschinen.
@@ -992,6 +983,10 @@ Art. 34
 Baugesuch
 
 1 Der Bauherr muss im Baugesuch angeben:
+
+28
+
+14
 
 a.
 
@@ -1006,21 +1001,16 @@ c.
 
 die Aussenbauteile und Trennbauteile lärmempfindlicher Räume.
 
-2 Bei Bauvorhaben in Gebieten, in denen die Immissionsgrenzwerte überschritten
-
-sind, kann die Vollzugsbehörde Angaben über die Schalldämmung der Aussenbauteile verlangen.
-
-27
-
-14
-
 Fassung des Satzes gemäss Ziff. I der V vom 12. April 2000 (AS 2000 1388).
 
 Lärmschutz-Verordnung
 
-Art. 35
-
 814.41
+
+2 Bei Bauvorhaben in Gebieten, in denen die Immissionsgrenzwerte überschritten
+
+sind, kann die Vollzugsbehörde Angaben über die Schalldämmung der Aussenbauteile verlangen.
+Art. 35
 
 Kontrollen
 
@@ -1030,9 +1020,9 @@ die Prüfung vornehmen.
 
 7. Kapitel:
 Ermittlung, Beurteilung und Kontrolle der Aussenlärmimmissionen
-ortsfester Anlagen28
+ortsfester Anlagen29
 1. Abschnitt: Ermittlung
-Art. 3629
+Art. 3630
 
 Ermittlungspflicht
 
@@ -1040,9 +1030,8 @@ Ermittlungspflicht
 
 ordnet deren Ermittlung an, wenn sie Grund zur Annahme hat, dass die massgebenden Belastungsgrenzwerte überschritten sind oder ihre Überschreitung zu erwarten
 ist.
-2 Sie
+2 Sie berücksichtigt dabei die Zu- oder Abnahme der Lärmimmissionen, die zu
 
-berücksichtigt dabei die Zu- oder Abnahme der Lärmimmissionen, die zu
 erwarten ist wegen:
 a.
 
@@ -1056,33 +1045,21 @@ der Errichtung, der Änderung oder dem Abbruch anderer Bauten, wenn die
 Projekte im Zeitpunkt der Ermittlung bereits öffentlich aufgelegt sind.
 
 3 Für die Ermittlung der Lärmimmissionen bei bestehenden Eisenbahnanlagen, für
-die das Bundesgesetz vom 24. März 200030 über die Lärmsanierung der Eisenbahnen gilt, berücksichtigt die Behörde auch den Emissionsplan nach diesem Gesetz.
 
-Art. 3731
+die das Bundesgesetz vom 24. März 200031 über die Lärmsanierung der Eisenbahnen gilt, berücksichtigt die Behörde auch den Emissionsplan nach diesem Gesetz.
+Art. 3732
 
 Lärmbelastungskataster
 
 1 Bei Strassen, Eisenbahnanlagen und Flugplätzen hält die Vollzugsbehörde die nach
 
 Artikel 36 ermittelten Lärmimmissionen in je einem Kataster fest (Lärmbelastungskataster).
-2 Die Lärmbelastungskataster geben an:
 
-a.
-
-28
 29
 30
 31
+32
 
-die ermittelte Lärmbelastung;
-
-b.
-
-die angewendeten Berechnungsverfahren;
-
-c.
-
-die Eingabedaten für die Lärmberechnung;
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
@@ -1096,6 +1073,20 @@ Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 814.41
 
 Schutz des ökologischen Gleichgewichts
+
+2 Die Lärmbelastungskataster geben an:
+
+a.
+
+die ermittelte Lärmbelastung;
+
+b.
+
+die angewendeten Berechnungsverfahren;
+
+c.
+
+die Eingabedaten für die Lärmberechnung;
 
 d.
 
@@ -1115,16 +1106,16 @@ die Anzahl Personen, die von über den massgebenden Belastungsgrenzwerten liegen
 
 3 Die Vollzugsbehörde sorgt für die Überprüfung und Berichtigung der Kataster.
 4 Sie reicht die Lärmbelastungskataster auf Aufforderung hin dem Bundesamt für
-Umwelt, Wald und Landschaft ein. Dieses kann Empfehlungen für eine vergleichbare Erfassung und Darstellung der Daten erlassen.
+
+Umwelt ein. Dieses kann Empfehlungen für eine vergleichbare Erfassung und Darstellung der Daten erlassen.
 5 Für die Ermittlung der Lärmimmissionen, die der Flughafen Basel-Mülhausen auf
 
 dem Gebiet der Schweiz erzeugt, sorgt das Bundesamt für Zivilluftfahrt.
-
 6 Jede Person kann die Lärmbelastungskataster so weit einsehen, als nicht das Fabri-
 
 kations- und Geschäftsgeheimnis und keine anderen überwiegenden Interessen
 entgegenstehen.
-Art. 37a32
+Art. 37a33
 
 Festlegen der Lärmimmissionen und Kontrolle
 
@@ -1135,27 +1126,20 @@ Sanierung einer Anlage die zulässigen Lärmimmissionen fest.
 
 Entscheid festgehaltenen Immissionen auf Dauer wesentlich abweichen, so trifft die
 Vollzugsbehörde die notwendigen Massnahmen.
-3 Das Bundesamt für Umwelt, Wald und Landschaft kann Empfehlungen für eine
+3 Das Bundesamt für Umwelt kann Empfehlungen für eine vergleichbare Erfassung
 
-vergleichbare Erfassung und Darstellung der in diesen Entscheiden festgehaltenen
-Lärmimmissionen erlassen.
+und Darstellung der in diesen Entscheiden festgehaltenen Lärmimmissionen erlassen.
 Art. 38
 
 Art der Ermittlung
 
 1 Die Lärmimmissionen werden als Beurteilungspegel Lr oder als Maximalpegel
 
-Lmax anhand von Berechnungen oder Messungen ermittelt.33
-
+Lmax anhand von Berechnungen oder Messungen ermittelt.34
 2 Fluglärmimmissionen werden grundsätzlich durch Berechnungen ermittelt. Die
 
 Berechnungen sind nach dem anerkannten Stand der Technik durchzuführen. Das
-Bundesamt für Umwelt, Wald und Landschaft empfiehlt geeignete Berechnungsverfahren.34
-
-3 Die Anforderungen an die Berechnungsverfahren und Messgeräte richten sich nach
-Anhang 2.35
-
-32
+Bundesamt für Umwelt empfiehlt geeignete Berechnungsverfahren.35
 33
 34
 35
@@ -1167,13 +1151,15 @@ der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
 Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167 4313).
 Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1388).
-Ursprünglich Abs. 2.
 
 Lärmschutz-Verordnung
 
-Art. 39
-
 814.41
+
+3 Die Anforderungen an die Berechnungsverfahren und Messgeräte richten sich nach
+
+Anhang 2.36
+Art. 39
 
 Ort der Ermittlung
 
@@ -1182,9 +1168,10 @@ Ort der Ermittlung
 mempfindlicher Räume ermittelt. Fluglärmimmissionen können auch in der Nähe
 der Gebäude ermittelt werden.
 2 Im nicht überbauten Gebiet von Zonen mit erhöhtem Lärmschutzbedürfnis werden
-die Lärmimmissionen 1,5 m über dem Boden ermittelt.
 
+die Lärmimmissionen 1,5 m über dem Boden ermittelt.
 3 In noch nicht überbauten Bauzonen werden die Lärmimmissionen dort ermittelt,
+
 wo nach dem Bau- und Planungsrecht Gebäude mit lärmempfindlichen Räumen
 erstellt werden dürfen.
 
@@ -1196,15 +1183,14 @@ Belastungsgrenzwerte
 1 Die Vollzugsbehörde beurteilt die ermittelten Aussenlärmimmissionen ortsfester
 
 Anlagen anhand der Belastungsgrenzwerte nach den Anhängen 3 ff.
-
 2 Die Belastungsgrenzwerte sind auch überschritten, wenn die Summe gleichartiger
 
 Lärmimmissionen, die von mehreren Anlagen erzeugt werden, sie überschreitet.
 Dies gilt nicht für die Planungswerte bei neuen ortsfesten Anlagen (Art. 7 Abs. 1).
+3 Fehlen Belastungsgrenzwerte, so beurteilt die Vollzugsbehörde die Lärmimmissio-
 
-3 Fehlen Belastungsgrenzwerte, so beurteilt die Vollzugsbehörde die Lärmimmissionen nach Artikel 15 des Gesetzes. Sie berücksichtigt auch die Artikel 19 und 23 des
+nen nach Artikel 15 des Gesetzes. Sie berücksichtigt auch die Artikel 19 und 23 des
 Gesetzes.
-
 Art. 41
 
 Geltung der Belastungsgrenzwerte
@@ -1231,11 +1217,9 @@ Besondere Belastungsgrenzwerte bei Betriebsräumen
 
 keitsstufen I, II oder III liegen, gelten um 5 dB(A) höhere Planungswerte und
 Immissionsgrenzwerte.
+36
 
-2 Absatz 1 gilt nicht für Räume in Schulen, Anstalten und Heimen. Für Räume in
-
-Gasthäusern gilt er nur, soweit sie auch bei geschlossenen Fenstern ausreichend
-belüftet werden können.
+Ursprünglich Abs. 2.
 
 17
 
@@ -1243,21 +1227,25 @@ belüftet werden können.
 
 Schutz des ökologischen Gleichgewichts
 
+2 Absatz 1 gilt nicht für Räume in Schulen, Anstalten und Heimen. Für Räume in
+
+Gasthäusern gilt er nur, soweit sie auch bei geschlossenen Fenstern ausreichend
+belüftet werden können.
 Art. 43
 
 Empfindlichkeitsstufen
 
 1 In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni
 
-197936 gelten folgende Empfindlichkeitsstufen:
+197937 gelten folgende Empfindlichkeitsstufen:
 a.
 
 die Empfindlichkeitsstufe I in Zonen mit einem erhöhten Lärmschutzbedürfnis, namentlich in Erholungszonen;
 
 b.
 
-die Empfindlichkeitsstufe II in Zonen, in denen keine störenden Betriebe zugelassen sind, namentlich in Wohnzonen sowie Zonen für öffentliche Bauten
-und Anlagen;
+die Empfindlichkeitsstufe II in Zonen, in denen keine störenden Betriebe
+zugelassen sind, namentlich in Wohnzonen sowie Zonen für öffentliche Bauten und Anlagen;
 
 c.
 
@@ -1284,23 +1272,20 @@ den Baureglementen oder Nutzungsplänen der Gemeinden zugeordnet werden.
 
 zungszonen oder bei der Änderung der Baureglemente, spätestens jedoch zehn Jahre
 nach Inkrafttreten dieser Verordnung zugeordnet.
-3 Bis zur Zuordnung bestimmen die Kantone die Empfindlichkeitsstufen im Einzelfall nach Artikel 43.
-4 ...37
+3 Bis zur Zuordnung bestimmen die Kantone die Empfindlichkeitsstufen im Einzel-
+
+fall nach Artikel 43.
+4 ...38
 
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
-Art. 4538
+Art. 4539
 1 Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem
 
 Bund überträgt.
-
-2 Wenden
-
-Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes für
-
-36
 37
 38
+39
 
 18
 
@@ -1313,11 +1298,15 @@ Lärmschutz-Verordnung
 
 814.41
 
-Umwelt, Wald und Landschaft sowie der Kantone gilt Artikel 41 Absätze 2 und 4
-des Gesetzes; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
-3 Für den Vollzug der Vorschriften über Emissionsbegrenzungen (Art. 4, 7–9 und
-12), Sanierungen (Art. 13, 14, 16-18 und 20) sowie über die Ermittlung und Beurteilung von Lärmimmissionen (Art. 36, 37 und 40) sorgt:
+2 Wenden
 
+Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des Bundesamtes für
+Umwelt sowie der Kantone gilt Artikel 41 Absätze 2 und 4 des Gesetzes; gesetzliche
+Geheimhaltungspflichten bleiben vorbehalten.
+
+3 Für den Vollzug der Vorschriften über Emissionsbegrenzungen (Art. 4, 7–9 und
+
+12), Sanierungen (Art. 13, 14, 16-18 und 20) sowie über die Ermittlung und Beurteilung von Lärmimmissionen (Art. 36, 37 und 40) sorgt:
 a.
 
 das Bundesamt für Verkehr, soweit die Vorschriften Eisenbahnanlagen
@@ -1331,47 +1320,43 @@ betreffen;
 c.
 
 das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und
-Sport, soweit die Vorschriften Anlagen der Landesverteidigung betreffen.
+Sport40, soweit die Vorschriften Anlagen der Landesverteidigung betreffen.
 
 4 Sind
 
 für das Anordnen von Emissionsbegrenzungen und Sanierungen Bundesbehörden, für das Anordnen von Schallschutzmassnahmen jedoch kantonale Behörden zuständig, so stimmen beide Behörden die Massnahmen aufeinander ab.
-Art. 4639
+Art. 4641
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 47
+Art. 4742
 
 Ortsfeste Anlagen und Gebäude
 
 1 Ortsfeste Anlagen gelten als neue ortsfeste Anlagen, wenn der Entscheid, der den
 
-Beginn der Bauarbeiten gestattet, bei Inkrafttreten dieser Verordnung noch nicht
-rechtskräftig ist.
+Beginn der Bauarbeiten gestattet, bei Inkrafttreten des Gesetzes noch nicht rechtskräftig ist.
 2 Für ortsfeste Anlagen, die geändert werden sollen, gelten die Artikel 8–12 nur,
 
-wenn der Entscheid, der die Änderung gestattet, bei Inkrafttreten dieser Verordnung
-noch nicht rechtskräftig ist.
-3 Gebäude gelten als neue Gebäude, wenn die Baubewilligung bei Inkrafttreten die-
+wenn der Entscheid, der die Änderung gestattet, bei Inkrafttreten des Gesetzes noch
+nicht rechtskräftig ist.
+3 Gebäude gelten als neue Gebäude, wenn die Baubewilligung bei Inkrafttreten des
 
-ser Verordnung noch nicht rechtskräftig ist.
+Gesetzes noch nicht rechtskräftig ist.
+4 Für Gebäude, die geändert werden sollen, gelten die Artikel 31 und 32 Absatz 3
 
-4 Für Gebäude, die geändert werden sollen, gelten die Artikel 3 und 32 Absatz 3 nur,
+nur, wenn die Baubewilligung bei Inkrafttreten des Gesetzes noch nicht rechtskräftig
+ist.
 
-wenn die Baubewilligung bei Inkrafttreten dieser Verordnung noch nicht rechtskräftig ist.
-Art. 48
+40
+41
+42
 
-Fristen
-
-Die folgenden Fristen beginnen erst mit dem Inkrafttreten der entsprechenden Belastungsgrenzwerte zu laufen:
-a.
-
-39
-
-Fristen für die Durchführung der Sanierungen und Schallschutzmassnahmen
-(Art. 17) gegen den Lärm der Landesflughäfen, der Militärflugplätze sowie
-der militärischen Schiess- und Übungsplätze;
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Aufgehoben durch Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination
 und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 
 19
 
@@ -1379,88 +1364,116 @@ und Vereinfachung von Entscheidverfahren (AS 2000 703).
 
 Schutz des ökologischen Gleichgewichts
 
+Art. 48
+
+Fristen
+
+Die folgenden Fristen beginnen erst mit dem Inkrafttreten der entsprechenden Belastungsgrenzwerte zu laufen:
+a.
+
+Fristen für die Durchführung der Sanierungen und Schallschutzmassnahmen
+(Art. 17) gegen den Lärm der Landesflughäfen, der Militärflugplätze sowie
+der militärischen Schiess- und Übungsplätze;
+
 b.
 
-Fristen für die Information des Bundesamtes für Umwelt, Wald und Landschaft (Art. 20) über den Stand der Sanierungen und Schallschutzmassnahmen bei Landesflughäfen, Militärflugplätzen sowie bei militärischen
-Schiess- und Übungsplätzen;
+Fristen für die Information des Bundesamtes für Umwelt (Art. 20) über den
+Stand der Sanierungen und Schallschutzmassnahmen bei Landesflughäfen,
+Militärflugplätzen sowie bei militärischen Schiess- und Übungsplätzen;
 
 c.
 
-...40
+...43
 
-Art. 48a41
+Art. 48a44
 
 Sanierungen und Schallschutzmassnahmen bei Strassen
 
 1 Strassensanierungsprogramme und Mehrjahrespläne, die bis zum Inkrafttreten der
 
-Änderung vom 1. September 2004 beim Bundesamt für Umwelt, Wald und Landschaft und beim Bundesamt für Strassen zur Prüfung eingereicht wurden, werden auf
-Grund der bisherigen Bestimmungen beurteilt.
+Änderung vom 1. September 2004 beim Bundesamt für Umwelt und beim Bundesamt für Strassen zur Prüfung eingereicht wurden, werden auf Grund der bisherigen
+Bestimmungen beurteilt.
 2 Für bis zum 31. Dezember 2003 zur Beitragszusicherung eingereichte Projekte
 
 betragen die Beitragssätze für Sanierungen und Schallschutzmassnahmen bei übrigen Strassen je nach Finanzkraft der Kantone 40–60 Prozent der anrechenbaren
 Kosten. Belasten die Massnahmen den Strasseneigentümer besonders stark, so wird
 der ermittelte Beitragssatz je nach der Belastung um höchstens 10 Prozent der anrechenbaren Kosten erhöht.
-Art. 49
+Art. 4945
 
-Typenprüfung und Kennzeichnung von Rasenmähern und
-Baumaschinen
+Konformitätsbewertung und Kennzeichnung von Geräten
+und Maschinen
 
-Motorbetriebene Rasenmäher und Baumaschinen dürfen bis zum Erlass der Vorschriften des Eidgenössischen Departements für Umwelt, Verkehr, Energie und
-Kommunikation (Art. 5) ohne Typenprüfung und Kennzeichnung nach dieser Verordnung in Verkehr gesetzt werden.
+Geräte und Maschinen dürfen bis zum Erlass der Vorschriften des Eidgenössischen
+Departements für Umwelt, Verkehr, Energie und Kommunikation (Art. 5) ohne
+Konformitätsbewertung und Kennzeichnung nach dieser Verordnung in Verkehr
+gebracht werden.
 
 3. Abschnitt: Inkrafttreten
 Art. 50
 Diese Verordnung tritt am 1. April 1987 in Kraft.
 
-40
-41
+43
+44
+45
 
 20
 
 Aufgehoben durch Ziff. I der V vom 12. April 2000 (AS 2000 1388).
 Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004
 (AS 2004 4167).
+Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 
 814.41
 
 Lärmschutz-Verordnung
 
-Anhang 1
+Anhang 146
 (Art. 10 Abs. 1 und 15 Abs. 1)
 
 Anforderungen an die Schalldämmung von Fenstern
-1 Das bewertete Bau-Schalldämmass R’w der Fenster und zugehöriger Bauteile wie
+1 Das
 
-Rollladenkästen usw. muss in Abhängigkeit des ermittelten Beurteilungspegels Lr
-mindestens folgende Werte aufweisen:
+bewertete Bau-Schalldämm-Mass mit am Bau gemessenem SpektrumAnpassungswert R’w + (C oder Ctr) der Fenster einschliesslich der zugehörigen
+Bauteile wie Rollladenkästen und Schalldämmlüfter muss in Abhängigkeit des
+massgebenden Beurteilungspegels Lr mindestens folgende Werte aufweisen:
 Lr in dB(A)
 
-R’w in dB
+R’w + (C oder Ctr) in dB
 
 Tag
 
 Nacht
 
-bis 65
-65–75
+bis und mit 75
 über 75
 
-bis 60
-60–70
+bis und mit 70
 über 70
 
-30
-35
-40
+32
+38
 
-2 Bei besonders grossen Fenstern verschärft die Vollzugsbehörde die Anforderungen
+2 R’w beträgt mindestens 35 dB und höchstens 41 dB.
+3 Bei besonders grossen Fenstern verschärft die Vollzugsbehörde die Anforderungen
 
-nach Absatz 1 angemessen.
+nach den Absätzen 1 und 2 angemessen.
+4 Das bewertete Bau-Schalldämm-Mass R’w und der Spektrum-Anpassungswert C
 
-3 Das bewertete Bau-Schalldämmass R’w wird nach den anerkannten Regeln ermit-
+oder Ctr werden nach den anerkannten Regeln ermittelt. Als solche gelten insbesondere die Normen der Internationalen Normenorganisation ISO 140 und ISO 717.
+5 Der Spektrum-Anpassungswert Ctr gilt bei überwiegend tieffrequentem Lärm,
+insbesondere von Strassen mit einer Höchstgeschwindigkeit bis 80 km/h und von
+Flugplätzen. Der Spektrum-Anpassungswert C gilt bei überwiegend hochfrequentem
+Lärm, insbesondere von Strassen mit einer Höchstgeschwindigkeit über 80 km/h und
+von Eisenbahnen.
+6 Die Vollzugsbehörde kann den Einbau von Schalldämmlüftern für Schlafräume
 
-telt. Als solche gelten insbesondere die Normen der Internationalen Normenorganisation ISO 140 und ISO 717.
+anordnen.
+
+46
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 
 21
 
@@ -1468,117 +1481,91 @@ telt. Als solche gelten insbesondere die Normen der Internationalen Normenorgani
 
 Schutz des ökologischen Gleichgewichts
 
-Anhang 242
-(Art. 38 Abs. 243)
+Anhang 247
+(Art. 38 Abs. 3)
 
 Anforderungen an Berechnungsverfahren und Messgeräte
 1
+1
 
 Berechnungsverfahren
-
-1 Die Verfahren zur Berechnung der Lärmimmissionen müssen berücksichtigen:
-
-a
+Die Verfahren zur Berechnung der Lärmimmissionen müssen berücksichtigen:
+a.
 
 die Emissionen der Lärmquellen der Anlage;
 
-b
+b.
 
 die Abstände des Immissionsorts von den Lärmquellen der Anlage oder von
-den Flugwegen (Abstands- und Luftdämpfung) ;
+den Flugwegen (Abstands- und Luftdämpfung);
 
-c
+c.
 
 die Auswirkungen des Bodens auf die Schallausbreitung (Bodeneffekte);
 
-d
+d.
 
-die Auswirkungen von Bauten und natürlichen Hindernissen auf die Schallausbreitung (Hindernisdämpfung und Reflexionen).
+die Auswirkungen von Bauten und natürlichen Hindernissen auf die
+Schallausbreitung (Hindernisdämpfung und Reflexionen).
 
-2 Für die Berechnung des Strassenverkehrslärms muss die Lärmquelle 80 cm über
+2 Das Bundesamt für Umwelt (BAFU) empfiehlt den Vollzugsbehörden entspre-
 
-der Fahrbahn angenommen werden.
-
-3 Für die Berechnung des Eisenbahnlärms, der durch den Fahrbetrieb erzeugt wird,
-
-muss die Lärmquelle 50 cm über der Oberkante der Schienen angenommen werden.
-
-4 Für die Berechnung des Schiesslärms müssen der Mündungs- und der Geschoss-
-
-knall berücksichtigt werden.
+chend dem Stand der Technik geeignete Berechnungsverfahren.
 
 2
 
 Messgeräte
 
-1 Für die Messung der Lärmimmissionen (Art. 36 ff.) müssen Mess- und Kalibrier-
+1 Für die Messung der Lärmimmissionen (Art. 36 ff.) müssen Mess- und Kalibriergeräte verwendet werden, die vom Bundesamt für Metrologie (METAS) nach
+Anhang 5 Ziffer 1 der Messmittelverordnung vom 15. Februar 200648 zugelassen
+und durch eine von diesem Amt anerkannte Stelle geeicht sind.
+2 Messgeräte werden zugelassen, wenn:
 
-geräte verwendet werden, die vom Bundesamt für Metrologie und Akkreditierung44
-nach den Artikeln 21 und 23 der Eichverordnung vom 17. Dezember 198445 beglaubigt sind.
-
-2 Messgeräte werden beglaubigt, wenn sie:
-
-42
-43
-44
-
-45
+47
+48
+49
 
 22
 
 a.
 
-die Messung des A-bewerteten Schallpegels LA ermöglichen;
+sie die Messung des A-bewerteten Schallpegels LA ermöglichen;
 
 b.
 
-die direkte oder indirekte Bestimmung des Mittelungspegels Leq ermöglichen;
-
-Bereinigt gemäss Ziff. I der V vom 27. Juni 1995 (AS 1995 3694) und Ziff. II der V vom
-1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-Heute: Abs. 3.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-SR 941.210
-
-Lärmschutz-Verordnung
+sie die direkte oder indirekte Bestimmung des Mittelungspegels Leq ermöglichen;
 
 c.
 
+deren Aufbau und messtechnische Eigenschaften dem Stand der Technik
+entsprechen, wie er insbesondere in den Empfehlungen der Internationalen
+Elektrotechnischen Kommission (IEC)49 für Geräte der Klasse 1 zum Ausdruck kommt.
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
+SR 941.210
+IEC 61672-1:2002 für Schallpegelmesser.
+IEC 1260:1995 für Oktav- und Terzfilter.
+IEC 60942:2003 für Schall-Kalibratoren.
+Bezugsquellen: Schweizerische Normen-Vereinigung (SNV) Bürglistrasse 29,
+8400 Winterthur oder electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf.
+
+Lärmschutz-Verordnung
+
 814.41
 
-den anerkannten Regeln der Gerätetechnik entsprechen; als solche gelten
-insbesondere die Empfehlungen der Internationalen Elektrotechnischen
-Kommission (IEC)46 für Geräte der Klasse 1 und 2.
+3 Kalibriergeräte werden zugelassen, wenn deren Aufbau und messtechnische Eigen-
 
-3 Kalibriergeräte werden beglaubigt, wenn sie den anerkannten Regeln der Geräte-
+schaften dem Stand der Technik, insbesondere den Empfehlungen der IEC, entsprechen.
+4
 
-technik entsprechen; als solche gelten insbesondere die Empfehlungen der IEC.
-4 Mess- und Kalibriergeräte müssen:
+Mess- und Kalibriergeräte müssen vor ihrer ersten Inbetriebnahme und danach
+mindestens alle zwei Jahre durch das METAS oder eine von diesem Amt anerkannte
+Stelle geeicht werden.
 
-a.
+5
 
-vor ihrer Inbetriebnahme und danach mindestens alle vier Jahre vom Bundesamt für Metrologie und Akkreditierung geeicht werden;
-
-b.
-
-alle zwei Jahre vom Bundesamt für Metrologie und Akkreditierung oder von
-einer von diesem Amt anerkannten Stelle auf ihre Funktionstüchtigkeit überprüft werden.
-
-5 Messgeräte müssen vor jeder Messreihe kalibriert werden.
-
-46
-
-IEC-Norm Nr. 651 für Schallpegelmesser
-IEC-Norm Nr. 804 für integrierende Schallpegelmesser
-IEC-Norm Nr. 225 für Oktav- und Terzfilter
-IEC-Norm Nr. 942 Schall-Kalibratoren
-Bezugsquellen:
-Schweizerische Normen-Vereinigung (SNV)
-Bürglistrasse 29, 8400 Winterthur
-oder
-Schweizerischer Elektrotechnischer Verein (SEV)
-Luppmenstrasse 1, 8320 Fehraltdorf.
+Messgeräte müssen vor jeder Messreihe kalibriert werden.
 
 23
 
@@ -1668,11 +1655,13 @@ Lr in dB(A)
 Ermittlung des Beurteilungspegels
 Grundsätze
 
-1 Der Beurteilungspegel Lr für Strassenverkehrslärm wird aus den Teilbeurteilungspegeln des Motorfahrzeuglärms (Lr1) und des Bahnlärms (Lr2) wie folgt berechnet:
+1 Der Beurteilungspegel Lr für Strassenverkehrslärm wird aus den Teilbeurteilungs-
 
+pegeln des Motorfahrzeuglärms (Lr1) und des Bahnlärms (Lr2) wie folgt berechnet:
 Lr = 10 ⋅ log (100,1 Lr1 +100,1 Lr2)
-2 Der Teilbeurteilungspegel Lr1 ist die Summe des von Motorfahrzeugen verursachten A-bewerteten Mittelungspegels Leq,m und der Pegelkorrektur K1:
+2 Der Teilbeurteilungspegel Lr1 ist die Summe des von Motorfahrzeugen verursach-
 
+ten A-bewerteten Mittelungspegels Leq,m und der Pegelkorrektur K1:
 Lr1 = Leq,m + K1
 3 Der
 
@@ -1697,19 +1686,15 @@ Durchschnittlicher Tages- und Nachtverkehr
 1 Der durchschnittliche Tages- und Nachtverkehr ist der stündliche Verkehr von 06
 
 bis 22 Uhr und von 22 bis 06 Uhr im Jahresmittel.
-
 2 Der stündliche Motorfahrzeugverkehr tags (Nt) bzw. nachts (Nn) wird in je zwei
 
 Teilverkehrsmengen Nt1 und Nt2 bzw. Nn1 und Nn2 aufgeteilt.
-
 3 Die Teilverkehrsmengen Nt1 und Nn1 des Motorfahrzeugverkehrs umfassen Per-
 
 sonenwagen, Lieferwagen, Kleinbusse, Motorfahrräder und Trolleybusse.
-
 4 Die Teilverkehrsmengen Nt2 und Nn2 des Motorfahrzeugverkehrs umfassen Last-
 
 wagen, Sattelschlepper, Gesellschaftswagen, Motorräder und Traktoren.
-
 5 Der Bahnverkehr umfasst alle Fahrten der regelmässig oder nach Bedarf verkeh-
 
 renden Züge, einschliesslich der Dienstfahrten.
@@ -1731,9 +1716,7 @@ b.
 bei Strassen, die neu erstellt oder geändert werden, anhand von Prognosen
 über die Entwicklung des Verkehrs.
 
-2 Fehlen ausreichende Daten aus Verkehrszählungen oder liegen keine Detailprogno-
-
-sen vor, so werden die Verkehrsmengen Nt, Nn, Nt1, Nt2, Nn1 und Nn2 anhand des
+2 Fehlen ausreichende Daten aus Verkehrszählungen oder liegen keine Detailprognosen vor, so werden die Verkehrsmengen Nt, Nn, Nt1, Nt2, Nn1 und Nn2 anhand des
 durchschnittlichen täglichen Verkehrs (DTV; Fahrzeuge je 24 Std.) wie folgt
 berechnet:
 
@@ -1838,6 +1821,7 @@ Schmalspurbahnen.
 
 Lärm, den Bahnen auf Strassen erzeugen, ist dem Strassenverkehrslärm
 gleichgestellt (Anh. 3 Ziff. 1).
+
 3 Der Lärm von Standseilbahnen sowie von Eisenbahnwerkstätten, Energieanlagen
 
 und ähnlichen Bahnbetriebsanlagen ist dem Lärm von Industrie- und Gewerbeanlagen gleichgestellt (Anh. 6 Ziff. 1).
@@ -1913,17 +1897,16 @@ Ermittlung des Beurteilungspegels
 Grundsätze
 
 1 Der Beurteilungspegel Lr für Eisenbahnlärm wird aus den Teilbeurteilungspegeln
-für Fahrlärm (Lr1) und Rangierlärm (Lr2) wie folgt berechnet:
 
+für Fahrlärm (Lr1) und Rangierlärm (Lr2) wie folgt berechnet:
 Lr = 10 ⋅ log (100,1 ⋅ Lr1 + 100,1 ⋅ Lr2)
 2 Der Teilbeurteilungspegel Lr1 ist die Summe des vom Fahrbetrieb verursachten
 
 A-bewerteten Mittelungspegels Leq,f und der Pegelkorrektur K1:
 Lr1 = Leq,f + K1
-
 3 Der Teilbeurteilungspegel Lr2 ist die Summe des vom Rangierbetrieb verursachten
-A-bewerteten Mittelungspegels Leq,r und der Pegelkorrektur K2:
 
+A-bewerteten Mittelungspegels Leq,r und der Pegelkorrektur K2:
 Lr2 = Leq,r + K2
 
 27
@@ -1941,12 +1924,14 @@ und Nachtbetrieb ermittelt.
 Durchschnittlicher Tages- und Nachtbetrieb
 
 1 Der durchschnittliche Tages- und Nachtbetrieb ist der Fahr- bzw. Rangierbetrieb
+
 von 06 bis 22 Uhr und von 22 bis 06 Uhr im Jahresmittel.
-2 Der Fahrbetrieb umfasst alle Fahrten der regelmässig oder nach Bedarf verkehrenden Züge, einschliesslich der Dienstfahrten.
+2 Der Fahrbetrieb umfasst alle Fahrten der regelmässig oder nach Bedarf verkehren-
+
+den Züge, einschliesslich der Dienstfahrten.
 3 Der Rangierbetrieb umfasst alle Rangierbewegungen und Betriebsabläufe, welche
 
 der Zerlegung und Zusammenstellung von Zügen dienen.
-
 4 Der Fahrbetrieb und der Rangierbetrieb werden wie folgt ermittelt:
 
 a.
@@ -2020,7 +2005,7 @@ häufig
 
 Lärmschutz-Verordnung
 
-Anhang 547
+Anhang 550
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm von zivilen Flugplätzen
@@ -2031,18 +2016,16 @@ Geltungsbereich und Begriffe
 1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Lärm des Verkehrs auf zivi-
 
 len Flugplätzen.
-
 2 Als zivile Flugplätze gelten die Landesflughäfen Basel, Genf und Zürich, die übri-
 
 gen konzessionierten Flugplätze und die Flugfelder.
-
 3 Als Kleinluftfahrzeuge gelten Luftfahrzeuge mit einem höchstzulässigen Abflug-
 
 gewicht von 8618 kg oder weniger.
-
 4 Als
 
 Grossflugzeuge gelten Luftfahrzeuge mit einem höchstzulässigen Abfluggewicht von mehr als 8618 kg.
+
 5 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebs-
 
 anlagen auf zivilen Flugplätzen wird dem Lärm von Industrie- und Gewerbeanlagen
@@ -2063,7 +2046,7 @@ II
 III
 IV
 
-47
+50
 
 Planungswert
 
@@ -2249,13 +2232,10 @@ Grundsätze
 31
 
 1 Der Beurteilungspegel Lrk für den Lärm des Verkehrs von Kleinluftfahrzeugen ist
-
 die Summe des A-bewerteten Mittelungspegels Leqk und der Pegelkorrektur K:
 
 Lrk = Leqk + K
-2 Der Mittelungspegel Leqk wird für die durchschnittliche Zahl der stündlichen Flug-
-
-bewegungen (Flugbewegungszahl n) für einen Tag mit durchschnittlichem Spitzenbetrieb ermittelt.
+2 Der Mittelungspegel Leqk wird für die durchschnittliche Zahl der stündlichen Flugbewegungen (Flugbewegungszahl n) für einen Tag mit durchschnittlichem Spitzenbetrieb ermittelt.
 3 Als Flugbewegung zählt jede Landung und jeder Abflug von Kleinluftfahrzeugen.
 
 Durchstartmanöver zählen als zwei Flugbewegungen.
@@ -2294,7 +2274,6 @@ Flugbewegungszahl n bei neuen zivilen Flugplätzen
 1 Bei zivilen Flugplätzen, die neu erstellt oder geändert werden, wird die Flugbewe-
 
 gungszahl n anhand von Prognosen über die Verkehrsentwicklung ermittelt.
-
 2 Sind keine Detailprognosen möglich, so wird n anhand der prognostizierten jähr-
 
 lichen Flugbewegungszahl N wie folgt berechnet:
@@ -2325,14 +2304,12 @@ Nachtstunde (23–24 Uhr) und die letzte Nachtstunde (05–06 Uhr) berechnet.
 2 Der Beurteilungspegel für den Tag Lrt für den Lärm des Gesamtverkehrs auf zivi-
 
 len Flugplätzen, auf denen Grossflugzeuge verkehren, wird aus den Beurteilungspegeln für Kleinluftfahrzeuge Lrk und Grossflugzeuge Lrg wie folgt berechnet:
+
 Lrt = 10 · log (10 0,1 · Lrk + 10 0,1 · Lrg)
-
-3 Der Beurteilungspegel für den Tag Lrg für den Lärm des Verkehrs von Grossflug-
-
-zeugen ist die Summe des A-bewerteten Mittelungspegels Leqg, der durch den
+3 Der Beurteilungspegel für den Tag Lrg für den Lärm des Verkehrs von Grossflugzeugen ist die Summe des A-bewerteten Mittelungspegels Leqg, der durch den
 Betrieb von Flugzeugen in der Zeit von 06–22 Uhr im Jahresmittel verursacht wird:
-Lrg = Leqg
 
+Lrg = Leqg
 4 Der Beurteilungspegel Lrn für den Lärm des Verkehrs von Grossflugzeugen für
 
 die erste, zweite und letzte Nachtstunde ist der A-bewertete Mittelungspegel Leqn ,
@@ -2352,6 +2329,7 @@ Massgeblicher Flugbetrieb
 
 1 Die Mittelungspegel Leqg und Leqn werden anhand der Betriebsdaten ermittelt.
 2 Bei zivilen Flugplätzen, die neu erstellt oder geändert werden, wird der Flugbetrieb
+
 anhand von Prognosen über die Flugverkehrsentwicklung bestimmt.
 3 Flüge nach der zweiten (23–24 Uhr) und vor der letzten Nachtstunde (05–06 Uhr)
 
@@ -2500,10 +2478,8 @@ Lärmschutz-Verordnung
 2 Der Teilbeurteilungspegel Lr,i wird für die durchschnittliche tägliche Dauer der
 
 Lärmphase i wie folgt berechnet:
-
 Lr,i = Leq,i + K1,i + K2,i + K3,i + 10 ⋅ log (ti/to)
 Dabei bedeuten:
-
 Leq,i
 K1,i
 K2,i
@@ -2530,7 +2506,6 @@ Durchschnittliche tägliche Dauer der Lärmphasen
 
 Dauer (Ti) und der Anzahl der jährlichen Betriebstage (B) wie folgt berechnet:
 ti = Ti/B
-
 2 Für neue oder geänderte Anlagen wird die durchschnittliche tägliche Dauer der
 
 Lärmphase i anhand von Prognosen über den zu erwartenden Betrieb bestimmt.
@@ -2601,7 +2576,6 @@ bei stark hörbarem Tongehalt
 Schutz des ökologischen Gleichgewichts
 
 3 Die Pegelkorrektur K3 berücksichtigt die Hörbarkeit des Impulsgehalts des Lärms
-
 am Immissionsort und beträgt:
 
 36
@@ -2634,7 +2608,7 @@ bei stark hörbarem Impulsgehalt
 
 Lärmschutz-Verordnung
 
-Anhang 748
+Anhang 751
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für den Lärm von Schiessanlagen
@@ -2644,16 +2618,46 @@ Geltungsbereich
 
 1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Lärm von Schiessanlagen,
 
-in denen ausschliesslich mit Hand- oder Faustfeuerwaffen auf feste oder bewegliche
-Ziele geschossen wird. Ausgenommen sind Anlagen auf dem Gelände oder in unmittelbarer Nähe fest eingerichteter militärischer Schiess- und Übungsplätze.
+in denen ausschliesslich mit Hand- oder Faustfeuerwaffen auf feste oder bewegte
+Ziele geschossen wird.
+2 Die auf den Schiessanlagen eingesetzten Hand- oder Faustfeuerwaffen werden
 
-2 Die Belastungsgrenzwerte nach Ziffer 2 gelten nicht für den Lärm von Schiessen
+folgenden Waffenkategorien zugeordnet:
+a.
 
-mit Kleinkalibermunition.
+Sturmgewehre und Handfeuerwaffen vergleichbaren Kalibers;
 
-3 Schiessanlagen gelten als öffentliche Anlagen, wenn sie für Schiessübungen nach
+b.
 
-den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199549 benötigt werden.
+Faustfeuerwaffen mit Zentralfeuerpatronen, namentlich Ordonnanzpistolen;
+
+c.
+
+Faustfeuerwaffen mit Randfeuerpatronen;
+
+d.
+
+Handfeuerwaffen mit Randfeuerpatronen;
+
+e.
+
+Jagdgewehre mit Kugelpatronen;
+
+f.
+
+Schrotflinten;
+
+g.
+
+weitere Feuerwaffen.
+
+3 Die Belastungsgrenzwerte nach Ziffer 2 gelten nicht für militärische Schiessen auf
+
+fest eingerichteten militärischen Schiess- und Übungsplätzen.
+4 Die Schiessanlagen gelten als öffentlich, soweit auf diesen Schiessübungen nach
+
+den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 199552 durchgeführt
+werden.
 
 2
 
@@ -2666,6 +2670,9 @@ I
 II
 III
 IV
+
+51
+52
 
 Planungswert
 
@@ -2694,29 +2701,8 @@ Lr in dB(A)
 75
 80
 
-Für Lärm von Anlagen, mit einer Pegelkorrektur K < –15 gelten keine Alarmwerte.
-Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15.
-
-3
-31
-
-Ermittlung des Beurteilungspegels
-Grundsätze
-
-1 Der Beurteilungspegel Lr für den Lärm von Schiessanlagen ist die Summe des
-
-energetisch gemittelten Einzelschusspegels L und der Pegelkorrektur K:
-Lr = L + K
-
-2 Messungen zur Ermittlung des Einzelschusspegels müssen mit der Geräteeinstel-
-
-lung FAST vorgenommen werden.
-
-48
-49
-
-Bereinigt gemäss Ziff. II der V vom 24. Jan. 1996 (AS 1996 759) und Ziff. I der V vom
-16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
+Fassung gemäss Ziff. II Abs. 1 der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 3693).
 SR 510.10
 
 37
@@ -2725,56 +2711,112 @@ SR 510.10
 
 Schutz des ökologischen Gleichgewichts
 
-3 Wird auf einer Schiessanlage auf verschiedene Schussdistanzen geschossen, so ist
+Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 4, bei welchen die
+Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine
+Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15.
+Die ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
 
-sowohl der Einzelschusspegel als auch die Pegelkorrektur für jede Schussdistanz
-getrennt zu bestimmen. Aus den so ermittelten Einzelschusspegeln Li und Pegelkorrekturen Ki wird der Beurteilungspegel Lr wie folgt berechnet:
-Lr = 10 ⋅ log Σ 100,1 ⋅ (Li+Ki)
+3
+31
+
+Ermittlung des Beurteilungspegels
+Grundsätze
+
+1 Der Beurteilungspegel Lr für den Lärm von Schiessanlagen ist die energetische
+
+Summe der Teilbeurteilungspegel Lri der Waffenkategorien:
+
+Lr = 10 ⋅ log
+
+∑10
+
+0.1⋅ Lri
+
 i
 
+2 Der Teilbeurteilungspegel Lri ist die Summe des mittleren Einzelschusspegels Li
+
+einer Waffenkategorie und der Pegelkorrektur Ki:
+Lri = Li + Ki
+3 Der mittlere Einzelschusspegel Li ist das über die Schusszahlen gewichtete energetische Mittel der energetisch gemittelten Einzelschusspegel Lj eines Waffen- bzw.
+Munitionstyps:
+
+Li = 10 ⋅ log
+
+∑ Mi ⋅ 10
+Mj
+
+0.1⋅ Lj
+
+j
+
+4 Der energetisch gemittelte Einzelschusspegel Lj ist anhand von Messungen des
+A-bewerteten Maximalpegels mit der Zeitkonstanten FAST zu ermitteln.
+
+Dabei bedeutet:
+Mj
+
+die Anzahl jährlicher Schüsse im Durchschnitt von drei Jahren, welche mit
+einem Waffen- bzw. einem Munitionstyp einer Waffenkategorie abgegeben werden;
+
+Mi
+
+die Anzahl jährlicher Schüsse im Durchschnitt von drei Jahren, welche mit
+einer Waffenkategorie abgegeben werden.
+
 32
+321
 
 Pegelkorrektur
+Berechnung
 
-1 Die Pegelkorrektur K berechnet sich wie folgt:
+1 Die Pegelkorrektur Ki berechnet sich wie folgt:
 
-K = 10 ⋅ log (Dw + 3 ⋅ Ds) + 3 ⋅ log M – 44
+Ki = 10 ⋅ log (Dwi + 3 ⋅ Dsi) + 3 ⋅ log Mi – 44
 Dabei bedeutet:
-
-Dw
-
-die Anzahl jährlicher Schiesshalbtage an Werktagen im Durchschnitt von
-drei Jahren;
-
-Ds
-
-die Anzahl jährlicher Schiesshalbtage an Sonntagen im Durchschnitt von
-drei Jahren;
-
-M
-
-die Anzahl jährlicher Schüsse im Durchschnitt von drei Jahren.
-
-2 Jedes Schiessen vormittags oder nachmittags, das länger als zwei Stunden dauert,
-
-zählt als Schiesshalbtag. Dauert es zwei Stunden oder weniger lang, so zählt es als
-halber Schiesshalbtag.
-
-3 Bei der Erhebung der Schiesshalbtage und der Anzahl Schüsse werden alle Schies-
-
-sen berücksichtigt, die innerhalb von drei Jahren regelmässig stattfinden. Unregelmässige, ausserordentliche militärische Schiessen werden nicht berücksichtigt.
-
-4 Für neue oder geänderte Anlagen werden die Schiesshalbtage und die Anzahl
-
-Schüsse anhand von Prognosen über den zu erwartenden Betrieb bestimmt.
+Dwi
 
 38
 
-814.41
+die Anzahl jährlicher Schiesshalbtage an Werktagen im Durchschnitt von
+drei Jahren pro Waffenkategorie;
 
 Lärmschutz-Verordnung
 
-Anhang 850
+Dsi
+
+814.41
+
+die Anzahl jährlicher Schiesshalbtage an Sonn- und allgemeinen Feiertagen im Durchschnitt von drei Jahren pro Waffenkategorie.
+
+2 Bei der Erhebung der Schiesshalbtage und der Anzahl Schüsse werden alle Schiessen berücksichtigt, die innerhalb von drei Jahren regelmässig stattfinden.
+
+322
+
+Ermittlung der Schiesshalbtage
+
+1 Jedes Schiessen vormittags oder nachmittags, das länger als zwei Stunden dauert,
+zählt als Schiesshalbtag. Dauert es zwei Stunden oder weniger lang, so zählt es als
+halber Schiesshalbtag.
+2 Für neue oder geänderte Anlagen werden die Schiesshalbtage anhand von Prognosen über den zu erwartenden Betrieb bestimmt. Bei bestehenden Schiessanlagen sind
+die Schiesshalbtage aus Zählungen zu ermitteln.
+
+323
+
+Ermittlung der Schusszahlen
+
+1 Bei bestehenden Schiessanlagen sind die Schusszahlen Mi pro Waffenkategorie
+aus Erhebungen über den Schiessbetrieb zu ermitteln.
+2 Fehlen bei bestehenden Schiessanlagen ausreichende Erhebungen oder werden
+Schiessanlagen neu erstellt oder geändert, wird die Schusszahl M anhand von Prognosen über die künftige Nutzung bestimmt.
+
+39
+
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang 853
 (Art. 40 Abs. 1)
 
 Belastungsgrenzwerte für Lärm von Militärflugplätzen
@@ -2783,18 +2825,11 @@ Belastungsgrenzwerte für Lärm von Militärflugplätzen
 Geltungsbereich
 
 1 Die Belastungsgrenzwerte nach Ziffer 2 gelten für den Lärm des Verkehrs auf
-
 Militärflugplätzen.
-
-2 Als
-
-Militärflugplätze gelten auch zivile Regionalflughäfen und Flugfelder, die
+2 Als Militärflugplätze gelten auch zivile Regionalflughäfen und Flugfelder, die
 militärisch genutzt werden.
-
 3 Helikopter sind den Flugzeugen mit Propellerantrieb gleichgestellt.
-4 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebs-
-
-anlagen auf Militärflugplätzen wird dem Lärm von Industrie- und Gewerbeanlagen
+4 Der Lärm von Reparaturwerkstätten, Unterhaltsbetrieben und ähnlichen Betriebsanlagen auf Militärflugplätzen wird dem Lärm von Industrie- und Gewerbeanlagen
 gleichgestellt (Anh. 6 Ziff. 1).
 
 2
@@ -2842,65 +2877,31 @@ IV
 
 Belastungsgrenzwerte in Lrz
 
-Zusätzlich zu den Belastungsgrenzwerten in Lr gelten für den Lärm des zivilen Verkehrs auf Militärflugplätzen die Belastungsgrenzwerte in Lr nach Anhang 5, im Folgenden Lrz genannt:
+Zusätzlich zu den Belastungsgrenzwerten in Lr gelten für den Lärm des zivilen
+Verkehrs auf Militärflugplätzen die Belastungsgrenzwerte in Lr nach Anhang 5, im
+Folgenden Lrz genannt.
 
-50
+53
+
+40
 
 Eingefügt durch Ziff. II der V vom 27. Juni 1995 (AS 1995 3694). Bereinigt gemäss
-Ziff. II Abs. 2 der V vom 12. April 2000 (AS 2000 1388).
+Ziff. II Abs. 2 der V vom 12. April 2000 (AS 2000 1388) und der V vom 23. Aug. 2006,
+in Kraft seit 1. Nov. 2006 (AS 2006 3693).
 
-39
-
-814.41
-
-Schutz des ökologischen Gleichgewichts
-
-Empfindlichkeitsstufe
-(Art. 43)
-
-Planungswert
-
-Immissionsgrenzwert
-
-Alarmwert
-
-Lrz in dB (A)
-
-Lrz in dB (A)
-
-Lrz in dB (A)
-
-I
-II
-III
-IV
-
-50
-55
-60
-65
-
-55
-60
-65
-70
-
-65
-70
-70
-75
+Lärmschutz-Verordnung
 
 3
 31
 
+814.41
+
 Ermittlung des Beurteilungspegels
 Grundsätze
 
-1 Der Beurteilungspegel Lr für den Lärm von Militärflugplätzen wird aus den Beur-
+1 Der Beurteilungspegel Lr für den Lärm von Militärflugplätzen wird aus den Beurteilungspegeln für Militärfluglärm Lrm und Zivilfluglärm Lrz wie folgt berechnet:
 
-teilungspegeln für Militärfluglärm Lrm und Zivilfluglärm Lrz wie folgt berechnet:
 Lr = 10 · log (100,1 · Lrm + 100,1 · Lrz)
-
 2 Der Beurteilungspegel Lrz wird wie der entsprechende Lr von zivilen Flugplätzen
 
 nach Anhang 5 Ziffern 3 und 4 ermittelt.
@@ -2915,28 +2916,20 @@ Lrm = 10 · log (100,1 · Lrj + 100,1 · Lrp)
 Leqj, der durch den Betrieb von Flugzeugen mit Strahlantrieb verursacht wird, und
 den Pegelkorrekturen K0 und K1:
 Lrj = Leqj + K0 + K1
-5 Der Teilbeurteilungspegel Lrp ist die Summe des A-bewerteten Mittelungspegels
 
+5 Der Teilbeurteilungspegel Lrp ist die Summe des A-bewerteten Mittelungspegels
 Leqp, der durch den Betrieb von Flugzeugen mit Propellerantrieb verursacht wird,
 und den Pegelkorrekturen K0 und K2:
+
 Lrp = Leqp + K0 + K2
 6 Die Mittelungspegel Leqj und Leqp werden für die durchschnittliche Zahl der
 
 stündlichen Flugbewegungen getrennt nach Flugzeugen mit Strahl- und mit Propellerantrieb (Flugbewegungszahlen nj und np) für einen Tag mit durchschnittlichem
 Betrieb ermittelt.
-
-7 Als
-
-Flugbewegung zählt jeder Abflug und jede Landung von Flugzeugen mit
+7 Als Flugbewegung zählt jeder Abflug und jede Landung von Flugzeugen mit
 Strahl- und mit Propellerantrieb. Durchstartmanöver zählen als zwei Flugbewegungen.
 
-40
-
-Lärmschutz-Verordnung
-
 32
-
-814.41
 
 Flugbewegungszahlen nj und np bei Militärflugplätzen
 
@@ -2958,9 +2951,13 @@ aus Mj und Mp werden durch Mittelung über 130 Tage und zwölf Tagesstunden die 
 nj = Mj/(12 · 130)
 np = Mp/(12 · 130)
 
-2 Bei Militärflugplätzen, die neu erstellt oder geändert werden, werden die Flug-
+41
 
-bewegungszahlen nj und np anhand von Prognosen über die Verkehrsentwicklung
+814.41
+
+Schutz des ökologischen Gleichgewichts
+
+2 Bei Militärflugplätzen, die neu erstellt oder geändert werden, werden die Flugbewegungszahlen nj und np anhand von Prognosen über die Verkehrsentwicklung
 ermittelt.
 
 33
@@ -2968,22 +2965,13 @@ ermittelt.
 Pegelkorrekturen
 
 1 Die Pegelkorrektur K0 beträgt –8.
-2 Die Pegelkorrektur K1 wird anhand der jährlichen Flugbewegungszahl von Flug-
+2 Die Pegelkorrektur K1 wird anhand der jährlichen Flugbewegungszahl von Flugzeugen mit Strahlantrieb Nj wie folgt berechnet:
 
-zeugen mit Strahlantrieb Nj wie folgt berechnet:
 K1 = 0 für Nj < 15 000
 K1 = 10 · log (Nj/15 000) für Nj ≥ 15 000
+3 Die Pegelkorrektur K2 wird anhand der jährlichen Flugbewegungszahl von Flugzeugen mit Propellerantrieb Np wie folgt berechnet:
 
-3 Die Pegelkorrektur K2 wird anhand der jährlichen Flugbewegungszahl von Flug-
-
-zeugen mit Propellerantrieb Np wie folgt berechnet:
 K2 = 0 für Np < 15 000
 K2 = 10 · log (Np/15 000) für Np ≥ 15 000
 
-41
-
-814.41
-
 42
-
-Schutz des ökologischen Gleichgewichts
