@@ -3,36 +3,35 @@ jurisdiction: "SZ"
 number: "620.110"
 title: "Kantonsratsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/85709/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/85711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17422"
 format: "pdf"
 ---
 
 620.110
-Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über
-1
-die Anerkennung von Ausbildungsabschlüssen
-(Vom 7. September 1994)
+Kantonsratsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen 1
+(Vom 29. Juni 2006)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 42 der Kantonsverfassung, nach Einsicht in Bericht und Vorlage
-des Regierungsrates,
+gestützt auf die §§ 42 und 40 Bst. e der Kantonsverfassung,2 nach Einsicht in
+Bericht und Vorlage des Regierungsrates sowie in den Text der geänderten Vereinbarung,
 
 beschliesst:
-1. Der Kanton Schwyz tritt der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen bei, wie sie von den Konferenzen der kantonalen Erziehungs- und Fürsorgedirektoren sowie der Sanitätsdirektorenkonferenz
-am 18. Februar 1993 beschlossen wurde.
+1. Der Kanton Schwyz tritt der geänderten Interkantonalen Vereinbarung über
+die Anerkennung von Ausbildungsabschlüssen bei, wie sie von der Gesundheitsdirektorenkonferenz am 19. Mai 2005 sowie von der Erziehungsdirektorenkonferenz am 16. Juni 2005 beschlossen wurde.
 2. Der Regierungsrat wird mit dem Vollzug beauftragt.
 3. Dieser Beschluss wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
-Kantonsverfassung unterstellt.
-Er wird mit dem Vereinbarungstext im Amtsblatt veröffentlicht und nach Inkraft2
-treten in die Gesetzsammlung aufgenommen.
+Kantonsverfassung unterstellt. Er wird mit dem Vereinbarungstext im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.3
+
 1
+
+SRSZ 620.110.
+SRSZ 100.000
+3
+1. November 2006 (Abl 2006 1902)
 2
 
-GS 18-492.
-In Kraft gesetzt am 1. Januar 1995 (Abl 1995 92).
-
-SRSZ 31.1.2000
+SRSZ 1.1.2015
 
 1
