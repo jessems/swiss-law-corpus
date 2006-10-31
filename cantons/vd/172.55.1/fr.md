@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/103639/fr"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/103641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 RÈGLEMENT
 fixant les émoluments en matière administrative
 (RE-Adm)
-du 8 janvier 2001 (état: 01.07.2006)
+du 8 janvier 2001 (état: 01.11.2006)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
@@ -769,7 +769,7 @@ Chapitre III
 
 Département des institutions et des relations extérieures
 
-Art. 3 1, 2, 10
+Art. 3 1, 2, 10, 20
 1
 
 Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
@@ -1047,14 +1047,26 @@ Fr. 25.-
 à Fr. 50.-
 
 172.55.1
+B.
 
 R. émoluments en matière administrative
 
+Décisions, déclarations et autorisations délivrées par le département
+
+34. Décision statuant sur les plans d'aménagement du
+territoire et sur les autres documents de référence
+d'aménagement du territoire
+Notification des décisions communales statuant
+sur les oppositions dirigées contre les décisions
+du législatif communal selon les frais effectifs
+
 Chapitre IV
+
+Fr. 250.- à Fr. 1500.-
 
 Département de la santé et de l'action sociale
 
-Art. 4 18
+Art. 4 18, 22
 1
 
 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
@@ -1133,6 +1145,14 @@ podologue
 
 Fr. 160.-
 
+Administration : procédure et émoluments
+
+2.
+
+3.
+
+172.55.1
+
 j)
 
 psychothérapeute non médecin
@@ -1166,14 +1186,6 @@ o)
 thérapeute de la psychomotricité
 
 Fr. 160.-
-
-Administration : procédure et émoluments
-
-2.
-
-3.
-
-172.55.1
 
 p)
 
@@ -1241,12 +1253,14 @@ nouvelle pharmacie (pour 10 ans)
 
 Fr. 700.-
 
+172.55.1
+
+R. émoluments en matière administrative
+
 e)
 
 pharmacie, renouvellement ou changement
 de pharmacien responsable (pour 10 ans)
-
-Fr. 345.-
 
 f)
 
@@ -1273,10 +1287,6 @@ droguerie (pour 10 ans)
 
 Fr. 500.-
 
-172.55.1
-
-R. émoluments en matière administrative
-
 j)
 
 droguerie, renouvellement pour 10 ans ou
@@ -1302,6 +1312,8 @@ ans)
 
 4.
 
+Fr. 345.-
+
 Fr. 125.- à Fr. 2000.-
 
 n)
@@ -1312,13 +1324,9 @@ Fr. 345.-
 
 o)
 
-établissement de convalescence et de cure
-de repos et pension pour personnes âgées
-(autorisation nominative pour une durée de
-5 ans)
+home non médicalisé (autorisation nominative pour une durée de 5 ans)
 
-Fr. 20.- par
-lit
+Fr. 100.par lit
 
 Dépôts de médicaments
 - changement de dépositaire ou de déposant
@@ -1357,6 +1365,12 @@ c)
 
 Autorisation d'exploiter une entreprise de pompes funèbres (pour 10 ans)
 
+Fr. 565.- à Fr. 3900.-
+
+172.55.1
+
+Administration : procédure et émoluments
+
 8.
 
 Autorisation d'exhumer
@@ -1373,8 +1387,6 @@ Fr. 40.-
 10. Déplacement du personnel (en relation avec le
 chiffre 9)
 
-Fr. 565.- à Fr. 3900.-
-
 1 journée
 
 Fr. 170.-
@@ -1382,10 +1394,6 @@ Fr. 170.-
 ½ journée
 
 Fr. 100.-
-
-172.55.1
-
-Administration : procédure et émoluments
 
 ¼ journée
 
@@ -1401,7 +1409,7 @@ Fr. 565.Fr. 200.- à Fr. 1000.-
 
 Département de l'économie
 
-Art. 5 4, 14, 20
+Art. 5 4, 14, 21
 1
 
 Le Département de l'économie perçoit les émoluments suivants :
@@ -1466,12 +1474,15 @@ sous pression
 7.
 
 Permis de travail continu, de nuit et du dimanche
+a) 7 jours
 
 Fr. 350.-
 
-a) 7 jours
-
 Fr. 40.-
+
+172.55.1
+
+R. émoluments en matière administrative
 
 b) d'une durée maximale de 3 mois
 
@@ -1493,10 +1504,6 @@ la tenue du livret de travail des chauffeurs (par
 chauffeur)
 
 Fr. 40.-
-
-172.55.1
-
-R. émoluments en matière administrative
 
 10.
 
@@ -1599,6 +1606,10 @@ Décision négative
 
 Fr. 80.-
 
+172.55.1
+
+Administration : procédure et émoluments
+
 23a Sommation en cas de non-respect des prescriptions du droit des étrangers
 
 Fr. 250.-
@@ -1620,10 +1631,6 @@ Autorisation pour un médecin-vétérinaire de
 s'adjoindre un assistant
 
 Fr. 150.-
-
-172.55.1
-
-Administration : procédure et émoluments
 
 26.
 
@@ -1676,6 +1683,8 @@ Fr. 150.-
 
 Autorisation pour mise de bétail
 
+Fr. 50.-
+
 32.
 
 Autorisation de commerce et de détention professionnelle d'animaux exotiques ou sauvages
@@ -1711,6 +1720,10 @@ b) Idem, mais autorisation valable une année
 Fr. 100.- à
 
 Fr. 500.-
+
+172.55.1
+
+R. émoluments en matière administrative
 
 35.
 
@@ -1749,15 +1762,6 @@ Fr. 600.-
 
 c) Contrôle des conditions d'exploitation d'un
 abattoir, en cas de non-conformité
-
-Fr. 50.-
-
-Fr. 250.-
-
-172.55.1
-
-R. émoluments en matière administrative
-
 38.
 
 Envoi particulier de documentation
@@ -1783,8 +1787,9 @@ Fr. 100.-
 41.
 
 42.
+2
 
-Fr. 20.-
+Fr. 250.Fr. 20.-
 
 Fr. 50.-
 
@@ -1819,17 +1824,19 @@ Fr. 40.-
 
 Fr. 240.-
 
-2
-
 Pour toute demande relative à l'octroi d'autorisations visant à l'engagement de
 main-d'oeuvre étrangère un émolument allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service
 compétent se heurte à des difficultés particulières.
+
+172.55.1
+
+Administration : procédure et émoluments
 
 Chapitre VI
 
 Département des infrastructures
 
-Art. 6 12, 17
+Art. 6 12, 17, 20
 1
 
 Le Département des infrastructures perçoit les émoluments suivants :
@@ -1838,8 +1845,6 @@ Le Département des infrastructures perçoit les émoluments suivants :
 
 Autorisation d'utilisation à bien plaire du domaine public
 a)
-
-2.
 
 Etablissement du dossier
 
@@ -1852,17 +1857,13 @@ Fr. 60.-
 
 Fr. 30'000.-
 
+2.
+
 Transfert d'une autorisation à bien plaire
 
 à
 
 Fr. 250.-
-
-Fr. 60.-
-
-172.55.1
-
-Administration : procédure et émoluments
 
 3.
 
@@ -1909,16 +1910,16 @@ Permis de fouilles
 
 a)
 
+Permis pour conduites d'eau, de gaz,
+d'égouts et diverses
+
+Fr. 60.-
+
 à
 
 Fr. 150.-
 
-fixe de Fr. 210.-
-
-Permis pour conduites d'eau, de gaz,
-d'égouts et diverses
-
-fixe de Fr. 210.-
+fixe de Fr. 210.fixe de Fr. 210.-
 
 b) par m :
 - en longueur
@@ -1933,6 +1934,11 @@ réduction de 50 % sur 9b pour les communes
 ou sociétés justifiant d'une participation communale d'au moins 50 % et exonération totale
 pour les conduites d'électricité destinées à
 l'éclairage public
+
+172.55.1
+
+R. émoluments en matière administrative
+
 10. Idem en pousse-tube (exonéré de la taxe au
 m²)
 11. Permis de dépôt
@@ -1956,19 +1962,15 @@ c)
 dès 1,50 m du bord de la chaussée par m²
 et par semaine
 
+Fr. 2.-
+
 12. Concession pour le passage de lignes aériennes sur le domaine public (à l'exception des lignes de l'administration des téléphones) par
 poteau
 Fr. 80.-
 
-Fr. 2.-
-
 à
 
 Fr. 600.-
-
-172.55.1
-
-R. émoluments en matière administrative
 
 13. Autorisation pour certains véhicules de circuler en dérogation aux prescriptions de la signalisation routière
 Fr. 30.-
@@ -2014,10 +2016,15 @@ Fr. 2500.-
 
 Fr. 120.- par heure et fraction d'heure
 
-18. Autorisation de morcellement du sol ou de
-modification de l'affectation du sol
+18. Autorisation de morcellement du sol
 
 Fr. 200.- à
+
+Fr. 1400.-
+
+172.55.1
+
+Administration : procédure et émoluments
 
 19. Examen préalable de projet d'aménagements
 sur routes cantonales et sur routes communales pour des bénéficiaires privés
@@ -2025,11 +2032,9 @@ sur routes cantonales et sur routes communales pour des bénéficiaires privés
 Fr. 160.- à Fr. 3'000.- (selon le temps consacré et la
 complexité du dossier)
 
-Fr. 1400.-
-
 20. Mise à l'enquête publique des projets sur rou- Fr. 500.- à Fr. 20'000.- (setes cantonales, hors traversée de localité, pour lon le temps consacré et la
-complexité du dossier
 des bénéficiaires privés
+complexité du dossier
 
 Chapitre VII
 
@@ -2039,10 +2044,6 @@ Art. 7 3, 7, 11
 1
 
 Le Département des finances perçoit les émoluments suivants :
-
-172.55.1
-
-Administration : procédure et émoluments
 
 1. Recours en matière d'estimation fiscale des immeubles
 
@@ -2099,6 +2100,14 @@ Fr. 300.- à
 
 Fr. 3000.-
 
+8. En matière de surveillance des fondations:
+a) Emolument annuel de surveillance (en
+fonction de la fortune)
+
+172.55.1
+
+R. émoluments en matière administrative
+
 c) Examen de règlement, de modification de
 règlement, de contrats et de plans de répartition
 
@@ -2136,15 +2145,7 @@ Fr. 50.-
 
 Fr. 500.-
 
-8. En matière de surveillance des fondations:
-a) Emolument annuel de surveillance (en
-fonction de la fortune)
-
 Mesures propres à éliminer les insuffisances constatées
-
-172.55.1
-
-R. émoluments en matière administrative
 
 h) Frais de rappel et de sommation
 
@@ -2176,11 +2177,15 @@ d'Etat il est mis à la charge du recourant débouté un
 émolument de
 2
 
+L'article 13 ci-dessous est réservé.
+
 Fr. 100.- à
 
 Fr. 2750.-
 
-L'article 13 ci-dessous est réservé.
+172.55.1
+
+Administration : procédure et émoluments
 
 Chapitre IX
 
@@ -2194,8 +2199,6 @@ ou de préavis en relation avec la construction, la démolition, la reconstructi
 transformation ou le changement de destination
 d'un bâtiment, d'un terrain, d'une installation ou
 d'un équipement
-...
-...
 
 Fr. 120.- à
 
@@ -2204,10 +2207,8 @@ Fr.10000.-
 (selon le temps consacré
 et la complexité du dossier)
 
-172.55.1
-
-Administration : procédure et émoluments
-
+...
+...
 Frais de gestion du dossier et de publication par la
 Centrale des autorisations en matière d'autorisations
 de construire (CAMAC) en relation avec la construction, la démolition, la reconstruction, l'agrandissement, la transformation ou le changement de
@@ -2222,12 +2223,41 @@ Art. 11
 
 Il peut être perçu pour toute autre décision, autorisation, déclaration ou attestation non spécialement
 prévue dans le présent règlement, un émolument de Fr. 20.- à
+2
 
 Fr. 1860.-
 
-2
 Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés
 spéciaux.
+
+172.55.1
+
+R. émoluments en matière administrative
+
+Art. 11a 20
+1
+
+Décisions de suspension de travaux, de remise en
+état et toutes autres décisions, prestations, expertises
+liées à une construction illicite hors de la zone à bâtir
+ainsi que les frais de gestion du dossier
+Ces émoluments sont perçus par le Département des
+institutions et des relations extérieures
+
+Fr. 500.- à
+
+Fr. 10000.-
+
+Art. 11b 20
+1
+
+Examen des plans d'aménagement du territoire et
+autres documents de référence d'aménagement du
+territoire, y compris frais de gestion du dossier
+Ces émoluments sont perçus par le Département des
+institutions et des relations extérieures
+
+Fr. 250.- à Fr. 5000.-
 
 Art. 12
 1
@@ -2249,12 +2279,13 @@ Outre les émoluments ci-dessus, les différents frais spéciaux, notamment de r
 Art. 14
 
 1
+
 Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais spéciaux et débours, qui peuvent être perçus
 en application du présent règlement.
 
-172.55.1
+Administration : procédure et émoluments
 
-R. émoluments en matière administrative
+172.55.1
 
 Art. 15
 1
