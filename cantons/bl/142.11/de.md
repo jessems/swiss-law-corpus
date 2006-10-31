@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2006-04-01"
-source: "https://www.lexfind.ch/tolv/12816/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/12818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ GS 28.448, SGS 140.1
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 142.11
 
@@ -213,7 +213,7 @@ Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006
 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Fassung vom 30. Oktober 2001 (GS 34.313), in Kraft seit 1. Januar 2002.
 
-77 - 1.9.2006
+78 - 1.1.2007
 
 1
 2
@@ -272,24 +272,6 @@ a. Natürliche Personen 1:
 1. Selbständigerwerbende I,
 2. Selbständigerwerbende II,
 
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Ergänzung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
-GS 29.748, SGS 142.53
-Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
-
-77 - 1.9.2006
-
 142.11
 
 6
@@ -319,21 +301,41 @@ f.
 2
 
 Der Steuerverwaltung ist als Stabsstelle ein Rechtsdienst zugeordnet.
+Die Steuerverwaltung führt für das Kantonale Sozialamt die Bewirtschaftung der
+Verlustscheine durch. Dieses stellt jener alle dafür notwendigen Unterlagen zur
+Verfügung.1
 
-§ 10 1
+3
+
+§ 10 2
 Personalamt
-Das Personalamt ist wie folgt gegliedert:2
+Das Personalamt ist wie folgt gegliedert:3
 a. Personalentwicklung und Lehrlingswesen
 b. Lohnwesen, Anwendung und Controlling
 c. Personalrecht
 d. Administration: Insertionen und Kurswesen
 e. Geschützte Arbeitsplätze und Rechnungswesen
-f.3 Lohnbüro
-§ 114
+f.4 Lohnbüro
+§ 115
 § 12
-Statistisches Amt
-Organisation und Aufgaben des Statistischen Amtes sind in der Dienstordnung
-vom 12. Oktober 1999 5 des Statistischen Amtes geregelt.
+
+1
+2
+3
+4
+5
+6
+7
+
+Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+Ergänzung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
+GS 29.748, SGS 142.53
+Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+Fassung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
+
+78 - 1.1.2007
 
 1
 2
@@ -341,17 +343,21 @@ vom 12. Oktober 1999 5 des Statistischen Amtes geregelt.
 4
 5
 
+Statistisches Amt
+
+Ergänzung vom 26. September 2006 (GS 35.999), in Kraft seit 1. November 2006.
 Fassung vom 20. August 2002 (GS 34.587), in Kraft seit 1. Oktober 2002.
 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Ergänzung vom 11. April 2006 (GS 35.920), rückwirkend in Kraft seit 1. April 2006.
 Aufgehoben am 20. August 2002 (GS 34.587), mit Wirkung ab 1. Oktober 2002.
-GS 33.787, SGS 142.12
 
 142.11
 
 7
 
-§ 13 1
+Organisation und Aufgaben des Statistischen Amtes sind in der Dienstordnung
+vom 12. Oktober 1999 1 des Statistischen Amtes geregelt.
+§ 13 2
 Kantonales Sozialamt
 Das Kantonale Sozialamt ist in folgende Abteilungen gegliedert:
 a. Unterstützungen;
@@ -366,11 +372,11 @@ Schlussbestimmungen
 
 § 14
 Änderung bisherigen Rechts
-Die Verordnung vom 17. Januar 1989 2 über die verfahrensleitenden Instanzen im
-Beschwerdeverfahren wird wie folgt geändert: ...3
+Die Verordnung vom 17. Januar 1989 3 über die verfahrensleitenden Instanzen im
+Beschwerdeverfahren wird wie folgt geändert: ...4
 § 15
 Aufhebung bisherigen Rechts
-Die Dienstordnung vom 23. Oktober 1984 4 der Finanz- und Kirchendirektion wird
+Die Dienstordnung vom 23. Oktober 1984 5 der Finanz- und Kirchendirektion wird
 aufgehoben.
 § 16
 Inkrafttreten
@@ -380,10 +386,12 @@ Dieses Dienstordnung tritt am 1. Januar 2000 in Kraft.
 2
 3
 4
+5
 
+GS 33.787, SGS 142.12
 Fassung vom 25. September 2001 (GS 34.271), in Kraft seit 1. Januar 2002.
 GS 30.6, SGS 175.15
 GS 33.1001
 GS 28.718, SGS 142.11
 
-77 - 1.9.2006
+78 - 1.1.2007
