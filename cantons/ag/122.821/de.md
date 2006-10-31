@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.821"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2599/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/2600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/855"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ Personenverkehr (VBFP)
 Vom 20. März 2002
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf das Abkommen zwischen der Europäischen Gemeinschaft
-und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (Freizügigkeitsabkommen,
-FZA) vom 21. Juni 1999 1), die Verordnung über die Einführung des
-freien Personenverkehrs (VEP) vom 23. Mai 2001 2), Art. 25 Abs. 3 des
-Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer
-(ANAG) vom 26. März 1931 3), § 91 Abs. 2 der Kantonsverfassung sowie
-in Vollziehung des Einführungsgesetzes zum Ausländerrecht (EGAR)
-vom 14. Januar 1997 4),
+gestützt auf das Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit vom 21. Juni 1999 1), die
+Verordnung über die schrittweise Einführung des freien Personenverkehrs
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft und deren Mitgliedstaaten sowie unter den Mitgliedstaaten
+der Europäischen Freihandelsassoziation (Verordnung über die Einführung des freien Personenverkehrs, VEP) vom 22. Mai 2002 2), Art. 25
+Abs. 3 des Bundesgesetzes über Aufenthalt und Niederlassung der Ausländer (ANAG) vom 26. März 1931 3), § 91 Abs. 2 der Kantonsverfassung
+sowie in Vollziehung des Einführungsgesetzes zum Ausländerrecht
+(EGAR) vom 14. Januar 1997 4), 5)
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -32,10 +32,13 @@ A. Allgemeine Bestimmungen
 Der Geltungsbereich dieser Verordnung bestimmt sich nach Art. 2 und 3 Geltungsbereich
 VEP.
 
-1) BBl 1999 S. 7027
+1) SR 0.142.112.681
 2) SR 142.203
 3) SR 142.20
 4) SAR 122.500
+5) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
+
+2006 (AGS 2006 S. 67).
 
 1
 
@@ -210,33 +213,31 @@ Ausländern angeordneten Massnahmen, namentlich Erziehungsmassnahmen, fürsorger
 C. Gebühren
 § 11
 1
-Während zwei Jahren ab Inkrafttreten des FZA werden arbeitsmarktliche Arbeitsmarktliche
+Die nachfolgenden Gebühren gelten für Verfahren des freien Perso- Arbeitsmarktliche
 Gebühren und
-Gebühren erhoben.
+nenverkehrs, welche eine arbeitsmarktliche Prüfung erfordern. 4)
 Sanktionen 3)
 2
-Zusätzlich zu allfälligen Gebühren gemäss der Bundesgesetzgebung zum
-freien Personenverkehr werden für die arbeitsmarktliche Begutachtung
-und Bearbeitung pro zugeteilte Bewilligungseinheit folgende Gebühren
-erhoben:
-a) Aufenthaltsbewilligungen/Kurzaufenthaltsbewilligungen
-Fr. 150.–
+Zusätzlich zu allfälligen fremdenpolizeilichen Gebühren werden für die
+arbeitsmarktliche Begutachtung und Bearbeitung pro zugeteilte Bewilligungseinheit folgende Gebühren erhoben 5):
+a) Aufenthaltsbewilligungen
+1. Jahresaufenthalterbewilligung
+Fr. 500.–
+2. Kurzaufenthalterbewilligung
+Fr. 250.–
 b) von den Höchstzahlen ausgenommene Bewilligungen
 gemäss Art. 13 der bundesrätlichen Verordnung über
 die Begrenzung der Zahl der Ausländer (BVO) vom
-6. Oktober 1986 4)
-Fr. 60.–
-c) Bewilligungen für Dienstleistungen gemäss Art. 14 VEP
-Fr. 60.–
+6. Oktober 1986 6)
+Fr. 250.–
+c) Aufgehoben.
 d) Grenzgängerbewilligungen
-Fr. 80.–
-3
-Für besonders aufwändige Gesuche kann die Gebühr angemessen erhöht
-werden.
-3bis
-Für Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
-der normalen Arbeitszeit verrichtet werden, werden Zuschläge bis 50 %
-der ordentlichen Gebühren verrechnet. 5)
+1. erstmalige, unbefristet
+Fr. 500.–
+2. erstmalige, befristet bis 364 Tage
+Fr. 250.–
+3. Stellenwechsel
+Fr. 100.–
 
 1) SR 311.0
 2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
@@ -245,10 +246,13 @@ der ordentlichen Gebühren verrechnet. 5)
 3) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
 
 2005 S. 140).
-4) SR 823.21
-5) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+4) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
 
-(AGS 2005 S. 140).
+2006 (AGS 2006 S. 67).
+5) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
+
+2006 (AGS 2006 S. 67).
+6) SR 823.21
 
 5
 
@@ -256,6 +260,21 @@ der ordentlichen Gebühren verrechnet. 5)
 
 VV BG freier Personenverkehr
 
+e) 1) Bewilligungen bei bereits bestehender Aufenthaltsberechtigung
+1. erstmalige Aufnahme einer unselbständigen
+Erwerbstätigkeit
+Fr. 100.–
+2. erstmalige Aufnahme einer selbständigen
+Erwerbstätigkeit
+Fr. 250.–
+3
+Für besonders aufwändige Gesuche kann die Gebühr angemessen erhöht
+werden.
+3bis
+Für Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
+der normalen Arbeitszeit verrichtet werden, werden Zuschläge bis 50 %
+der ordentlichen Gebühren verrechnet. 2)
+4
 In Härtefällen oder bei Rückzug des Gesuchs kann die Gebühr herabgesetzt oder erlassen werden.
 5
 Öffentlichen oder karitativen Institutionen können die Gebühren ganz
@@ -277,47 +296,19 @@ Das MKA verfügt bei Verstössen gegen die Meldepflicht gemäss Artikel
 6 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen
 für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und
 flankierende Massnahmen (Bundesgesetz über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer) vom 8. Oktober 1999 1)
-Sanktionen gemäss Art. 9 Abs. 2 Bst. a des Gesetzes. 2)
-4
+entsandten Arbeitnehmerinnen und Arbeitnehmer) vom 8. Oktober 1999 3)
+Sanktionen gemäss Art. 9 Abs. 2 Bst. a des Gesetzes. 4)
 
-Gebühren und
-Auslagen des
-Kantons 3)
+1) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 1. November
 
-§ 12
-Das Migrationsamt bezieht sämtliche gemäss der Bundesgesetzgebung
-zum freien Personenverkehr und dem kantonalen Recht festgesetzten
-Höchstgebühren sowie folgende Gebühren für 4)
-a) 5) die Ausweisungsverfügung bis
-Fr. 600.–
-Fr. 400.–
-b) 6) die Androhung oder Suspendierung der Ausweisung bis
-c) 7) die Aufhebung der Ausweisung bis
-Fr. 400.–
-d) 1) die Androhung einer Wegweisung oder Verwarnung bis
-Fr. 400.–
-1
-
-1) SR 823.20
+2006 (AGS 2006 S. 67).
 2) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
 
 (AGS 2005 S. 140).
-3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+3) SR 823.20
+4) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
 
-2003 S. 162).
-4) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
-
-2005 S. 140).
-5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
-
-2003 S. 162).
-6) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
-
-2003 S. 162).
-7) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
-
-2003 S. 162).
+(AGS 2005 S. 140).
 
 6
 
@@ -325,19 +316,32 @@ VV BG freier Personenverkehr
 
 122.821
 
-e)
-f)
-
-schriftliche Auskünfte über Adressen bis
+§ 12
+1
+Das Migrationsamt bezieht sämtliche gemäss der Bundesgesetzgebung Gebühren und
+des
+zum freien Personenverkehr und dem kantonalen Recht festgesetzten Auslagen
+Kantons 1)
+2)
+Höchstgebühren sowie folgende Gebühren für
+a) 3) die Ausweisungsverfügung bis
+Fr. 600.–
+b) 4) die Androhung oder Suspendierung der Ausweisung bis
+Fr. 400.–
+c) 5) die Aufhebung der Ausweisung bis
+Fr. 400.–
+d) 6) die Androhung einer Wegweisung oder Verwarnung bis
+Fr. 400.–
+e) schriftliche Auskünfte über Adressen bis
 Fr. 16.–
-Dienstleistungen, die auf Ersuchen hin dringlich oder
+f) Dienstleistungen, die auf Ersuchen hin dringlich oder
 ausserhalb der normalen Arbeitszeit verrichtet werden:
 Zuschläge bis 50 % der Gebühr
 g)
 Mehraufwand, der durch falsche Angaben, namentlich
 durch Verwendung gefälschter Dokumente, entsteht:
 eine Gebühr bis zur Höhe dieses Mehraufwandes
-h) 2) Bestätigungen und Garantieerklärungen
+h) 7) Bestätigungen und Garantieerklärungen
 Fr. 40.–
 2
 Für ablehnende Verfügungen können Gebühren in der Höhe des effektiv
@@ -349,36 +353,32 @@ Das Migrationsamt kann einer Ausländerin oder einem Ausländer die
 Gebühren herabsetzen oder erlassen, wenn ihr oder ihm die nötigen Mittel
 fehlen. Die Arbeitgeberin oder der Arbeitgeber schuldet jedoch die vollen
 Gebühren für den Stellenantritt und den Stellenwechsel ihrer oder seiner
-ausländischen Arbeitnehmerinnen und -nehmer, ausser bei Beschäftigungsprogrammen im Rahmen des Asylgesetzes. 3)
+ausländischen Arbeitnehmerinnen und -nehmer, ausser bei Beschäftigungsprogrammen im Rahmen des Asylgesetzes. 8)
 4
 Personen, die für eine Ausländerin oder einen Ausländer ein Gesuch
 eingereicht haben, haften mit ihr oder ihm solidarisch für die Bezahlung
-der Gebühren. Eine Gebühr muss bezahlen, wer eine Dienstleistung der
-zuständigen Behörde veranlasst. Auslagen werden gesondert berechnet.
-5
-Gebühren und Auslagen werden bar bezahlt, per Rechnung oder Nachnahme eingefordert. In begründeten Fällen (z.B. Wohnsitz im Ausland;
-Zahlungsrückstände) kann ein angemessener Vorschuss verlangt werden.
-Der erhobene Vorschuss wird mit der nach Abs. 1 lit. g zu beziehenden
-Gebühr verrechnet.
-6
-Als Auslagen, die von der oder dem Gebührenpflichtigen zu zahlen sind,
-gelten auch sämtliche Kosten, die durch entscheidwesentliche und zeitaufwändige Amtshandlungen im fremdenpolizeilichen Verfahren verursacht werden. 4)
-7
-Das Migrationsamt bezieht folgende pauschalisierten Auslagen für 5)
-
 1) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
 2003 S. 162).
-2) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+2) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
 
-(AGS 2005 S. 140).
+2005 S. 140).
 3) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
 2003 S. 162).
-4) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+4) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
 2003 S. 162).
-5) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+5) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+6) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
+7) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+8) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
 2003 S. 162).
 
@@ -388,9 +388,19 @@ Das Migrationsamt bezieht folgende pauschalisierten Auslagen für 5)
 
 VV BG freier Personenverkehr
 
-a)
-
-zeitaufwändige Abklärungen im In- und Ausland, sofern
+der Gebühren. Eine Gebühr muss bezahlen, wer eine Dienstleistung der
+zuständigen Behörde veranlasst. Auslagen werden gesondert berechnet.
+5
+Gebühren und Auslagen werden bar bezahlt, per Rechnung oder Nachnahme eingefordert. In begründeten Fällen (z.B. Wohnsitz im Ausland;
+Zahlungsrückstände) kann ein angemessener Vorschuss verlangt werden.
+Der erhobene Vorschuss wird mit der nach Abs. 1 lit. g zu beziehenden
+Gebühr verrechnet.
+6
+Als Auslagen, die von der oder dem Gebührenpflichtigen zu zahlen sind,
+gelten auch sämtliche Kosten, die durch entscheidwesentliche und zeitaufwändige Amtshandlungen im fremdenpolizeilichen Verfahren verursacht werden. 1)
+7
+Das Migrationsamt bezieht folgende pauschalisierten Auslagen für 2)
+a) zeitaufwändige Abklärungen im In- und Ausland, sofern
 die schweizerische Vertretung keinen Kostenvorschuss
 erhebt oder keine detaillierte Rechnung stellt, bis
 Fr. 600.–
@@ -401,7 +411,7 @@ Das Migrationsamt bezieht für Schulungen, Beratungen, Besprechungen
 und andere Dienstleistungen zugunsten Dritter pauschal Fr. 120.– pro
 Stunde und pro Person für Vorbereitung, Durchführung und Anfahrtsweg.
 Öffentlichen oder karitativen Institutionen kann die Gebühr ganz oder
-teilweise erlassen werden. 1)
+teilweise erlassen werden. 3)
 
 Gebühren der
 Gemeinden
@@ -411,37 +421,24 @@ der Gemeinden
 
 § 13
 Die Gemeinde kann eine Gebühr für die Eintragung einer Zivilstandsänderung erheben, soweit sie eine solche auch bei einer Schweizer Bürgerin oder einem Schweizer Bürger erhebt.
-§ 14 2)
+§ 14 4)
 1
 Von den kantonalen Aufenthalts- und Niederlassungsgebühren gemäss
 der Bundesgesetzgebung zum freien Personenverkehr fallen der Aufenthaltsgemeinde der Ausländerin oder des Ausländers abzüglich Fr. 20.–
 (inkl. Bundesgebühren für Datenbearbeitungen im Zentralen Ausländerregister [ZAR-Gebühren], Ausweisherstellungs- und Versandkosten)
 33 1/3 % zu.
-2
-Die Erhebung zusätzlicher kommunaler Gebühren gemäss Dekret über
-Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 3) bleibt im Rahmen des Bundesrechts vorbehalten.
-
-D. Schlussbestimmungen
-
-Änderung
-geltenden Rechts
-
-§ 15
-1
-Die Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und
-Niederlassung der Ausländer (VANAG) vom 29. Dezember 1966 4) wird
-wie folgt geändert:
-1) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
-(AGS 2005 S. 140).
-2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+1) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
 2003 S. 162).
-3) SAR 661.710
-4) AGS Bd. 6 S. 557; Bd. 7 S. 444, 801; Bd. 8 S. 475; Bd. 9 S. 280; Bd. 10 S. 128;
+2) Eingefügt durch Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 
-Bd. 11 S. 57; Bd. 12 S. 243, 535; 1995 S. 66; 1996 S. 28, 111; 1997 S. 166
-(SAR 122.311)
+2003 S. 162).
+3) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 140).
+4) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
+
+2003 S. 162).
 
 8
 
@@ -449,15 +446,25 @@ VV BG freier Personenverkehr
 
 122.821
 
+2
+Die Erhebung zusätzlicher kommunaler Gebühren gemäss Dekret über
+Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 1) bleibt im Rahmen des Bundesrechts vorbehalten.
+
+D. Schlussbestimmungen
+§ 15
+1
+Die Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und Änderung
+Niederlassung der Ausländer (VANAG) vom 29. Dezember 1966 2) wird geltenden Rechts
+wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 Die Verordnung über die Begrenzung der Zahl der erwerbstätigen und
-über die Meldung wegziehender Ausländer vom 27. August 1973 1) wird
+über die Meldung wegziehender Ausländer vom 27. August 1973 3) wird
 wie folgt geändert:
 2
 
 Text im betreffenden Erlass eingefügt.
 Die Verordnung über den Vollzug der Bundesvorschriften über die
-Begrenzung der Zahl der Ausländer (VBVO) vom 22. Juni 1987 2) wird
+Begrenzung der Zahl der Ausländer (VBVO) vom 22. Juni 1987 4) wird
 wie folgt geändert:
 3
 
@@ -466,14 +473,24 @@ Text im betreffenden Erlass eingefügt.
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Publikation;
 gleichzeitig mit dem FZA bzw. mit dem Abkommen zur Änderung des Inkrafttreten
 Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation
-vom 21. Juni 2001 3) in Kraft.
+vom 21. Juni 2001 5) in Kraft.
+
+1) SAR 661.710
+2) AGS Bd. 6 S. 557; Bd. 7 S. 444, 801; Bd. 8 S. 475; Bd. 9 S. 280; Bd. 10 S. 128;
+
+Bd. 11 S. 57; Bd. 12 S. 243, 535; 1995 S. 66; 1996 S. 28, 111; 1997 S. 166
+(SAR 122.311)
+3) AGS Bd. 8 S. 589, 716; Bd. 10 S. 354; Bd. 12 S. 236; 1997 S. 170 (SAR
+122.361)
+4) AGS Bd. 12 S. 231; 1996 S. 376; 1997 S. 172 (SAR 122.363)
+5) SR 0.632.31
+
+9
+
+122.821
+
+VV BG freier Personenverkehr
 
 Inkrafttreten: 1. Juni 2002
 
-1) AGS Bd. 8 S. 589, 716; Bd. 10 S. 354; Bd. 12 S. 236; 1997 S. 170 (SAR
-
-122.361)
-2) AGS Bd. 12 S. 231; 1996 S. 376; 1997 S. 172 (SAR 122.363)
-3) SR 0.632.31
-
-9
+10
