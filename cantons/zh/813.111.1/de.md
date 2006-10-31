@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.111.1"
 title: "Verordnung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Spitäler"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128275/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/128279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22877"
 format: "pdf"
 ---
@@ -24,12 +24,12 @@ verfügt:
 I. Allgemeine Bestimmungen
 § 1.6 Diese Verordnung regelt den Vollzug der Verordnung über Geltungsbereich
 Leistungen und Gebühren der kantonalen Spitäler (Taxordnung)2.
-§ 2.6 Als stationäre Behandlung gelten Aufenthalte im Spital von Begriffe
-mindestens 24 Stunden zur Untersuchung, Behandlung und Pflege.
-Aufenthalte im Spital von weniger als 24 Stunden, bei denen während
-einer Nacht ein Bett belegt wird, sowie Aufenthalte im Spital bei Überweisung in ein anderes Spital und bei Todesfällen gelten ebenfalls als
-stationäre Behandlung.
-Alle übrigen Behandlungen gelten als ambulante Behandlungen.
+§ 2.6 1 Als stationäre Behandlung gelten Aufenthalte im Spital Begriffe
+von mindestens 24 Stunden zur Untersuchung, Behandlung und
+Pflege. Aufenthalte im Spital von weniger als 24 Stunden, bei denen
+während einer Nacht ein Bett belegt wird, sowie Aufenthalte im Spital
+bei Überweisung in ein anderes Spital und bei Todesfällen gelten ebenfalls als stationäre Behandlung.
+2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
 § 3. Bei allen Patientinnen und Patienten werden folgende Son- Sonderleistungen
 derleistungen zusätzlich verrechnet:
 1. Prothesen, soweit es sich nicht um Implantate
@@ -49,7 +49,7 @@ gewünschte Arzneimittel, die nicht im
 3. Fremdtransport
 Rechnungsbetrag
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 1
 
@@ -66,29 +66,30 @@ abgegolten
 6. Blutalkoholuntersuchungen
 08.00–18.00 Uhr
 18.00–08.00 Uhr
-7.6 Bereitstellung eines Geburtsscheins
+6
+7. Bereitstellung eines Geburtsscheins
 
 8. Zeugnisse zuhanden des Arbeitgebers
 9. Zeugnisse und Gutachten, soweit nicht in
 Pauschale enthalten
 
 10. Persönliche Sonderleistungen wie
-a) Kosten für Radio- und Fernsehmiete,
+a. Kosten für Radio- und Fernsehmiete,
 Telekommunikationsdienstleistungen,
 Aufbewahrung von Wertgegenständen
-b) Todesfallkosten
-c) Reparaturen von persönlichen Gegenständen,
+b. Todesfallkosten
+c. Reparaturen von persönlichen Gegenständen,
 Kleiderunterhalt usw.
-d) Reinigung der persönlichen Wäsche
-e) Leistungen der Verwaltung und des
+d. Reinigung der persönlichen Wäsche
+e. Leistungen der Verwaltung und des
 Sozialdienstes wie Abklärung der
 Garantieverhältnisse, Übersetzungen,
 Ermitteln von Nachbetreuungsplätzen usw.
-f)6 Instandstellung von Einrichtungen, die die
+f.6 Instandstellung von Einrichtungen, die die
 Patientin oder der Patient beschädigt hat
-g) Begleitung der Patientin oder des Patienten
+g. Begleitung der Patientin oder des Patienten
 an den Wohnort, zu Ämtern oder dergleichen
-h) sonstige Leistungen
+h. sonstige Leistungen
 2
 
 Die vom Spital
@@ -159,19 +160,19 @@ II. Allgemeine Bestimmungen für ambulante Behandlungen
 § 8. Das Spital verrechnet Leistungen der Kategorie ambulant Ambulant Basis
 Basis nach § 10 der Taxordnung2. Zusätzlich werden Sonderleistungen
 gemäss § 3 dieser Verordnung6 verrechnet.
-§ 9. Für Leistungen der Kategorie ambulant Privat gemäss § 11 Ambulant
+§ 9. 1 Für Leistungen der Kategorie ambulant Privat gemäss § 11 Ambulant
 Privat
 der Taxordnung2 erhebt das Spital folgende prozentuale Zuschläge:
-a) für zürcherische Patientinnen und Patienten
+a. für zürcherische Patientinnen und Patienten
 20%
-b) für schweizerische Patientinnen und Patienten
+b. für schweizerische Patientinnen und Patienten
 40%
-c) für ausländische Patientinnen und Patienten
+c. für ausländische Patientinnen und Patienten
 80%
-Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
+2 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
 nach § 16 der Taxordnung2.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 3
 
@@ -186,10 +187,10 @@ Behandlung
 
 § 10. Das Spital erhebt für stationäre Patientinnen und Patienten
 in der Regel:
-a) Grundtaxen (§ 13 Taxordnung2),
-b) Zusatztaxen und Taxen für weitere Leistungen (§§ 14 und 15 Taxordnung2),
-c) Ärztliche Zusatzhonorare (§ 16 Taxordnung2),
-d) Taxen für Sonderleistungen (§ 17 Taxordnung2) gemäss § 3 dieser
+a. Grundtaxen (§ 13 Taxordnung2),
+b. Zusatztaxen und Taxen für weitere Leistungen (§§ 14 und 15 Taxordnung2),
+c. Ärztliche Zusatzhonorare (§ 16 Taxordnung2),
+d. Taxen für Sonderleistungen (§ 17 Taxordnung2) gemäss § 3 dieser
 Verordnung6.
 
 Zusätzlich
@@ -207,13 +208,13 @@ dass die Vollkosten gedeckt sind.
 Interne
 Verlegung
 
-§ 12. Pauschalen mit Fallbezug werden je Patientin oder Patient
+§ 12. 1 Pauschalen mit Fallbezug werden je Patientin oder Patient
 und Spitalaufenthalt nur einmal erhoben. Bei internen Verlegungen
 von Patientinnen und Patienten ist die Pauschale mit Fallbezug von
 derjenigen Fachabteilung zu verrechnen, auf der die Patientin oder der
 Patient am längsten liegt. Bei gleicher Aufenthaltsdauer kommt die
 höhere fallbezogene Pauschale zur Anwendung.
-Die tagesbezogenen Pauschalen werden nach den Ansätzen der
+2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
 jeweiligen Fachabteilung verrechnet; am Verlegungstag wird der Ansatz der Abteilung mit der höheren Pauschale angewendet.
 
 Externe
@@ -230,9 +231,9 @@ Vollzug der Taxordnung der kantonalen Spitäler
 
 IV. Besondere Bestimmungen für das Universitätsspital Zürich
 A. Ambulante Fallpauschalen
-§ 14. In der Kategorie ambulant Basis werden für folgende Ein- Ambulante
+§ 14. 1 In der Kategorie ambulant Basis werden für folgende Ein- Ambulante
 Fallpauschalen
-griffe nachstehende Fallpauschalen verrechnet (in Fr.):
+griffe nachstehende Fallpauschalen verrechnet (in Fr.):8
 für ästhetische
 Face Lift partiell
 4 100 Chirurgie
@@ -242,7 +243,9 @@ Ohrenanlegeplastik (beidseits)
 2 700
 Blepharoplastik
 2 000
-Für die Kombination mehrerer Eingriffe oder für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten
+Laparoskopische Sterilisation
+1 900
+2 Für die Kombination mehrerer Eingriffe oder für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten
 umfasst, kann das Spital die Fallpauschalen angemessen ermässigen.
 Dies gilt auch für die Kombination einer Nichtpflichtleistung mit einer
 Pflichtleistung. Die Ermässigung ist so anzusetzen, dass mindestens die
@@ -251,24 +254,30 @@ Vollkosten gedeckt sind.5
 B. Grundtaxe stationär
 § 15. Die Grundtaxe bemisst sich
 Bemessung der
-a) für zürcherische Patientinnen und Patienten bei Pflichtleistungen Grundtaxe
+a. für zürcherische Patientinnen und Patienten bei Pflichtleistungen Grundtaxe
 der obligatorischen Krankenpflegeversicherung nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
-b) für Patientinnen und Patienten der obligatorischen Unfall-, Militärund Invalidenversicherungen nach den vertraglich vereinbarten
+b. für Patientinnen und Patienten der obligatorischen Unfall-, Militärund Invalidenversicherungen nach den vertraglich vereinbarten
 oder behördlich festgesetzten Tarifen,
-c) für andere Patientinnen oder Patienten sowie für andere Garanten,
+c. für andere Patientinnen oder Patienten sowie für andere Garanten,
 soweit keine anderen Regelungen bestehen, nach §§ 16–21 dieser
 Verordnung6.
+a.
+b.
+c.
+d.
+e.
+
 § 16. Die Grundtaxe setzt sich zusammen aus
 Elemente der
 Grundtaxe
-a) Teilpauschale mit Fallbezug,
-b) Teilpauschale mit Tagesbezug,
-c) Zuschlag für Intensivpflege-, Verbrennungs- und Sterilpflegestation,
-d) Implantatspauschale,
-e) Arzneimittel, Röntgenkontrastmittel und Radionuklide über
+Teilpauschale mit Fallbezug,
+Teilpauschale mit Tagesbezug,
+Zuschlag für Intensivpflege-, Verbrennungs- und Sterilpflegestation,
+Implantatspauschale,
+Arzneimittel, Röntgenkontrastmittel und Radionuklide über
 Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 5
 
@@ -276,7 +285,7 @@ Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
 
 Vollzug der Taxordnung der kantonalen Spitäler
 
-§ 17. Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
+§ 17.8 Die Teilpauschale mit Fallbezug beträgt (in Fr. pro Fall):
 
 Teilpauschale
 mit Fallbezug
@@ -293,7 +302,7 @@ Patienten
 05 Gynäkologie
 06 Herzchirurgie
 07 Kieferchirurgie
-08 Neurochirurgie
+08 Neurochirugie
 09 Neonatologie
 10 Neurologie
 11 Neuroradiologie
@@ -311,28 +320,28 @@ Patienten
 
 6
 
-4 910
-4 992
-7 042
-4 169
-4 784
-15 486
-5 916
-9 038
-8 400
-4 715
-7 042
-7 042
-4 425
+5 075
+7 111
+5 183
+5 454
+5 445
+14 975
+6 317
+13 400
+10 393
+6 888
+6 923
+6 923
+6 820
 –
-7 042
-1 977
-3 679
-6 034
-6 752
-4 681
-6 034
-7 042
+6 923
+3 169
+3 490
+8 736
+7 967
+8 214
+8 736
+5 183
 
 Schweizerische
 Patientinnen
@@ -344,57 +353,57 @@ Patientinnen
 und
 Patienten
 
-6 493
-6 908
-10 565
-6 525
-6 865
-19 385
-6 054
-12 163
-10 599
-7 651
-10 565
-10 565
-6 600
+5 749
+8 015
+5 899
+6 319
+6 264
+17 417
+7 224
+15 493
+11 921
+7 793
+7 868
+7 868
+7 843
 –
-10 565
-4 421
-5 032
-10 760
-10 785
-7 171
-10 760
-10 565
+7 868
+3 546
+3 982
+10 144
+8 915
+9 554
+10 144
+5 899
 
-6 818
-7 253
-11 093
-6 852
-7 208
-20 354
-6 357
-12 771
-11 129
-8 034
-11 093
-11 093
-6 930
+6 324
+8 817
+6 489
+6 951
+6 890
+19 159
+7 947
+17 043
+13 113
+8 572
+8 655
+8 655
+8 628
 –
-11 093
-4 643
-5 283
-11 298
-11 324
-7 530
-11 298
-11 093
+8 655
+3 900
+4 380
+11 158
+9 807
+10 509
+11 158
+6 489
 
 813.111.1
 
 Vollzug der Taxordnung der kantonalen Spitäler
 
-§ 18. Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag):
+§ 18.8 Die Teilpauschale mit Tagesbezug beträgt (in Fr. pro Tag): Teilpauschale
 Zürcherische
 Patientinnen
 und
@@ -407,7 +416,7 @@ Patienten
 05 Gynäkologie
 06 Herzchirurgie
 07 Kieferchirurgie
-08 Neurochirurgie
+08 Neurochirugie
 09 Neonatologie
 10 Neurologie
 11 Neuroradiologie
@@ -423,31 +432,28 @@ Patienten
 21 Thoraxchirurgie
 22 Onkologie
 
+615
+513
+1 077
 765
-515
-1 063
-731
-1 105
-1 031
-1 163
-955
-934
-452
-1 063
-1 063
-757
-661
-1 063
-282
-763
-851
-714
-808
-851
-1 063
-
-Teilpauschale
-mit Tagesbezug
+972
+1 426
+1 315
+1 313
+1 142
+565
+1 338
+1 338
+835
+843
+1 338
+409
+571
+791
+968
+1 107
+791
+1 077
 
 Schweizerische
 Patientinnen
@@ -459,63 +465,65 @@ Patientinnen
 und
 Patienten
 
-1 012
-713
-1 595
-1 144
-1 585
-1 290
-1 190
-1 286
-1 179
-733
-1 595
-1 595
-1 128
-723
-1 595
-630
-1 043
-1 519
-1 140
-1 238
-1 519
-1 595
+696
+578
+1 227
+886
+1 118
+1 659
+1 504
+1 503
+1 310
+640
+1 520
+1 520
+960
+962
+1 520
+458
+652
+919
+1 083
+1 288
+919
+1 227
 
-1 063
-748
-1 674
-1 202
-1 664
-1 355
-1 250
+766
+636
 1 350
-1 237
-769
-1 674
-1 674
-1 185
-759
-1 674
-662
-1 096
-1 594
-1 197
-1 299
-1 594
-1 674
+974
+1 230
+1 825
+1 654
+1 653
+1 441
+703
+1 672
+1 672
+1 056
+1 058
+1 672
+503
+717
+1 010
+1 191
+1 417
+1 010
+1 350
 
-§ 19. Für Aufenthalte auf der Intensivpflege-, Verbrennungs- oder Zuschlag
+mit Tagesbezug
+
+§ 19.8 Für Aufenthalte auf der Intensivpflege-, Verbrennungs- oder Zuschlag
 Sterilpflegestation werden folgende Zuschläge erhoben (in Fr. pro Tag): Intensivpflege-,
 Verbrennungs-,
 Patientinnen und Patienten auf der Intensivpflegestation*
-3 775 SterilpflegePatientinnen und Patienten auf der Verbrennungsstation*
-6 760 station
+3 317 SterilpflegePatientinnen und Patienten auf der Verbrennungsstation*
+6 500 station
 Patientinnen und Patienten auf der Sterilpflegestation
-1 912
+1 935
 * Die auftraggebenden Kantone oder weitere Taxgaranten sind periodisch (mindestens alle vier Wochen) um Erneuerung der Kostengutsprache anzugehen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 7
 
@@ -524,7 +532,8 @@ Implantatspauschalen
 
 Vollzug der Taxordnung der kantonalen Spitäler
 
-§ 20.6 Für Implantate werden folgende Pauschalen erhoben (in Fr.):
+§ 20.6 1 Für Implantate werden folgende Pauschalen erhoben (in
+Fr.):
 Implantierbare Cardioverter-Defibrillator (ICD)
 53 900
 (einschliesslich Elektroden)
@@ -598,21 +607,23 @@ Vollzug der Taxordnung der kantonalen Spitäler
 
 813.111.1
 
-Guglielmi Coil (Neuroradiologische Coils)
-Keratinozyten (Zuchthaut)
-Brustimplantat
-
 (in Fr.)
+Guglielmi Coil (Neuroradiologische Coils)
 1 300
+Keratinozyten (Zuchthaut)
 300
+Brustimplantat
 800
-
-§ 21. In Abweichung von der Tarifierung gemäss §§ 16–20 dieser Sonderregelung
-Verordnung werden gestützt auf § 12 Abs. 4 Taxordnung2 verrechnet:6 Grundtaxe
-a) Transplantationen, soweit es sich nicht um Pflichtleistungen der
+2 Für Implantate, die keiner Pauschale nach Abs. 1 zugehören,
+jedoch einem der aufgeführten Implantate in Art oder Verwendungszweck entsprechen, kann das Spital eine Pauschale festlegen. Die
+Pauschale ist so anzusetzen, dass sie in angemessenem Verhältnis zu
+der entsprechenden Implantatspauschale nach Abs. 1 steht und mindestens die Vollkosten deckt.7
+§ 21. 1 In Abweichung von der Tarifierung gemäss §§ 16–20 dieser Sonderregelung
+Verordnung werden gestützt auf § 12 Abs. 4 Taxordnung2 verrechnet: Grundtaxe
+a. Transplantationen, soweit es sich nicht um Pflichtleistungen der
 Krankenversicherungsgesetzgebung des Bundes handelt, zu den
 Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über Transplantationen,
-b)6 folgende Eingriffe mit nachstehenden Fallpreispauschalen (in Fr.):
+b.8 folgende Eingriffe mit nachstehenden Fallpreispauschalen (in Fr.):
 Face Lift partiell
 4 100
 Rhinoplastik (einfach)
@@ -623,11 +634,13 @@ Blepharoplastik
 2 000
 Mammareduktionsplastik (beidseits)
 8 400
-Mammaaugmentationsplastik*
+Mammaaugmentationsplastik, Mammadeformität*
 5 600
+Mammaimplantatewechsel*
+4 000
 Abdominoplastik
 8 400
-Face Lift total
+Face Lift Total
 9 000
 Rhinoplastik
 7 100
@@ -641,13 +654,17 @@ Oberarmlift (beidseits)
 5 300
 Oberschenkellift (beidseitig)
 9 000
+Narbenkorrektur klein
+2 900
+Narbenkorrektur mittel
+4 400
+Narbenkorrektur gross
+5 800
+Laparoskopische Sterilisation
+1 900
 * Implantate werden separat gemäss § 20 verrechnet.
 
-Für die Kombination mehrerer Eingriffe oder für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, kann das Spital die Fallpauschalen angemessen ermässigen. Dies gilt auch für die Kombination einer Nichtpflichtleistung
-mit einer Pflichtleistung. Die Ermässigung ist so anzusetzen, dass
-mindestens die Vollkosten gedeckt sind.
-
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 9
 
@@ -655,22 +672,18 @@ mindestens die Vollkosten gedeckt sind.
 
 Vollzug der Taxordnung der kantonalen Spitäler
 
+2 Für die Kombination mehrerer Eingriffe oder für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten
+umfasst, kann das Spital die Fallpauschalen angemessen ermässigen.
+Dies gilt auch für die Kombination einer Nichtpflichtleistung mit einer
+Pflichtleistung. Die Ermässigung ist so anzusetzen, dass mindestens die
+Vollkosten gedeckt sind.
+
 C. Zusatztaxe stationär
-Elemente der
-Zusatztaxe
-
-§ 22. Die Zusatztaxe setzt sich zusammen aus
-a) Teilpauschale mit Fallbezug,
-b) Teilpauschale mit Tagesbezug.
+§ 22.9
+§ 23.8 Die Zusatztaxen betragen (in Fr. pro Tag):
 
 Zusatztaxe
 
-§ 23.6 Die Zusatztaxen betragen (in Fr.):
-
-Teilpauschale mit Fallbezug:
-Halbprivatabteilung
-Privatabteilung
-Teilpauschale mit Tagesbezug:
 Halbprivatabteilung
 Privatabteilung
 
@@ -689,48 +702,44 @@ Patientinnen
 und
 Patienten
 
-1 493
-2 642
+516
+901
 
-1 493
-2 642
+516
+901
 
-1 568
-2 774
-
-321
-548
-
-321
-548
-
-337
-576
+541
+946
 
 IVa. Besondere Bestimmungen für das Kantonsspital Winterthur5
 A. Grundtaxe stationär5
 Bemessung der
 Grundtaxe
 
-§ 23 a.5 Die Grundtaxe bemisst sich
-a) für zürcherische Patientinnen und Patienten bei Pflichtleistungen
-der obligatorischen Krankenpflegeversicherung nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
-b) für Patientinnen und Patienten der obligatorischen Unfall-, Militär- und Invalidenversicherungen nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
-c) für andere Patientinnen oder Patienten sowie für andere Garanten,
-soweit keine anderen Regelungen bestehen, nach §§ 23 b–23 f dieser Verordnung.
-
 Elemente der
 Grundtaxe
 
-§ 23 b.5 Die Grundtaxe setzt sich zusammen aus
-a) Teilpauschale mit Fallbezug,
-b) Teilpauschale mit Tagesbezug,
-c) Zuschlag für Intensivpflegestation,
-d) Implantatspauschale,
-e) Arzneimittel, Röntgenkontrastmittel und Radionuklide über Fr. 1000
-pro Abgabeeinheit zum Publikumspreis.
+§ 23 a.5 Die Grundtaxe bemisst sich
+a. für zürcherische Patientinnen und Patienten bei Pflichtleistungen
+der obligatorischen Krankenpflegeversicherung nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
+b. für Patientinnen und Patienten der obligatorischen Unfall-, Militär- und Invalidenversicherungen nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
+c. für andere Patientinnen oder Patienten sowie für andere Garanten,
+soweit keine anderen Regelungen bestehen, nach §§ 23 b–23 f dieser Verordnung.
+a.
+b.
+c.
+d.
+e.
 
 10
+
+§ 23 b.5 Die Grundtaxe setzt sich zusammen aus
+Teilpauschale mit Fallbezug,
+Teilpauschale mit Tagesbezug,
+Zuschlag für Intensivpflegestation,
+Implantatspauschale,
+Arzneimittel, Röntgenkontrastmittel und Radionuklide über Fr. 1000
+pro Abgabeeinheit zum Publikumspreis.
 
 813.111.1
 
@@ -857,7 +866,7 @@ Aortenstent, alle nicht thorakalen Typen, pro Stück
 Aortenstent, thorakal, pro Stück
 14 800
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 11
 
@@ -905,8 +914,8 @@ Elemente der
 Zusatztaxe
 
 § 23 g.5 Die Zusatztaxe setzt sich zusammen aus
-a) Teilpauschale mit Fallbezug,
-b) Teilpauschale mit Tagesbezug.
+a. Teilpauschale mit Fallbezug,
+b. Teilpauschale mit Tagesbezug.
 § 23 h.5
 
 Zusatztaxe
@@ -963,33 +972,30 @@ V. Besondere Bestimmungen für die Psychiatrischen Kliniken
 A. Grundtaxe stationär
 § 24. Die Grundtaxe bemisst sich
 Bemessung der
-a) für zürcherische Patientinnen und Patienten bei Pflichtleistungen Grundtaxe
+a. für zürcherische Patientinnen und Patienten bei Pflichtleistungen Grundtaxe
 der obligatorischen Krankenpflegeversicherung nach den vertraglich vereinbarten oder behördlich festgesetzten Tarifen,
-b) für Patientinnen und Patienten der obligatorischen Unfall-, Militärund Invalidenversicherungen nach den vertraglich vereinbarten
+b. für Patientinnen und Patienten der obligatorischen Unfall-, Militärund Invalidenversicherungen nach den vertraglich vereinbarten
 oder behördlich festgesetzten Tarifen,
-c) für andere Patientinnen oder Patienten sowie für andere Garanten,
+c. für andere Patientinnen oder Patienten sowie für andere Garanten,
 soweit keine anderen Regelungen bestehen, nach §§ 25–29 dieser
 Verordnung6.
-§ 25. Stationäre Patientinnen und Patienten werden wie folgt Begriffe
+§ 25.8 Stationäre Patientinnen und Patienten werden wie folgt Begriffe
 unterschieden:
-a) Als Akutpatientinnen und -patienten gelten Patientinnen und
-Patienten vom 1. bis zum 60. Aufenthaltstag, sowie ab dem 61. Aufenthaltstag jeweils für weitere 60 Tage, sofern auf Grund einer ärztlichen Prüfung ein Akutstatus vorliegt,
-b) Als Langzeitpatientinnen und -patienten gelten Patientinnen und
-Patienten, die nicht unter lit. a oder c fallen,
-c) Als psychiatrische Pflegepatientinnen und -patienten gelten Patientinnen und Patienten, die auf Grund einer ärztlichen Abklärung
-nur noch punktuell medizinisch-psychiatrischer Behandlung bedürfen und sich 30 Tage nach dieser Abklärung weiter in der
-psychiatrischen Einrichtung aufhalten.
-§ 26. Die Grundtaxe für Akut- und Langzeitpatientinnen und Elemente
+a. Als Akutpatientinnen und -patienten gelten Patientinnen und
+Patienten, die nicht unter lit. b fallen.
+b. Als psychiatrische Pflegepatientinnen und -patienten gelten Patientinnen und Patienten, die aufgrund einer ärztlichen Abklärung nur
+noch punktuell medizinisch-psychiatrischer Behandlung bedürfen
+und sich 30 Tage nach dieser Abklärung weiter in der psychiatrischen Einrichtung aufhalten.
+§ 26.8 Die Grundtaxe für Akutpatientinnen und -patienten setzt Elemente
 Grundtaxe
--patienten setzt sich zusammen aus
-Akut- und
-a) Tagespauschale,
-Langzeitpatientinnen
-b) Zuschlag für 1:1-Betreuung,
-und -patienten
-c) Arzneimittel über Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
+sich zusammen aus
+Akutpatientina. Tagespauschale,
+nen und
+-patienten
+b. Zuschlag für 1:1-Betreuung,
+c. Arzneimittel über Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 13
 
@@ -997,7 +1003,7 @@ c) Arzneimittel über Fr. 1000 pro Abgabeeinheit zum Publikumspreis.
 
 Vollzug der Taxordnung der kantonalen Spitäler
 
-§ 27. Die Tagespauschale beträgt (in Fr. pro Tag):
+§ 27.8 Die Tagespauschale beträgt (in Fr. pro Tag):
 
 Tagespauschale
 
@@ -1016,46 +1022,47 @@ Patientinnen
 und
 Patienten
 
-638
-446
-
-790
-467
-
-830
-490
-
-1 118
-645
-
-1 261
-735
-
-1 324
-772
-
-611
-446
-
-633
-467
-
-665
-490
-
 Psychiatrische
 Universitätsklinik Zürich
-Akuttaxe
-Langzeittaxe
-Kinder- und
-Jugendpsychiatrischer Dienst
-Akuttaxe
-Langzeittaxe
+1.–60. Aufenthaltstag
+ab 61. Aufenthaltstag
+
+728
+502
+
+794
+550
+
+854
+591
+
+Kinder- und Jugendpsychiatrischer Dienst
+1.–60. Aufenthaltstag
+ab 61. Aufenthaltstag
+
+1 110
+779
+
+1 241
+870
+
+1 339
+939
+
+642
+444
+
+666
+453
+
+708
+482
+
 Psychiatriezentrum Rheinau
 Integrierte Psychiatrie Winterthur
 Psychiatrie-Zentrum Hard Embrach
-Akuttaxe
-Langzeittaxe
+1.–60. Aufenthaltstag
+ab 61. Aufenthaltstag
 Zuschlag
 1:1-Betreuung
 
@@ -1121,18 +1128,18 @@ nen und Ärzte
 net.
 
 D. Besondere Patientengruppen
-§ 32. Für Personen, die von einer Behörde (Strafuntersuchungs-, Taxen für von
+§ 32. 1 Für Personen, die von einer Behörde (Strafuntersuchungs-, Taxen für von
 Strafvollzugs- und andere Behörde, Gerichte usw.) in die forensische einer Behörde
 Abteilung des Psychiatriezentrums Rheinau eingewiesen werden, wird eingewiesene
 Personen
 je Person und Tag für die Sicherheitsabteilung eine Taxe von Fr. 1242
 und für den Massnahmenvollzug von Fr. 639 verrechnet.
-Patientinnen oder Patienten, die von einer Behörde (Strafuntersuchungs-, Strafvollzugs- und andere Behörde, Gerichte usw.) in eine
+2 Patientinnen oder Patienten, die von einer Behörde (Strafuntersuchungs-, Strafvollzugs- und andere Behörde, Gerichte usw.) in eine
 andere psychiatrische Klinik eingewiesen werden, oder sich in einer
 anderen psychiatrischen Klinik im Massnahmenvollzug befinden, werden die Taxen für schweizerische Patientinnen und Patienten verrechnet. Für zürcherische Patientinnen und Patienten gelten die mit der
 Direktion der Justiz und des Innern vereinbarten Taxen.
 
-1. 1. 06 - 51
+1. 1. 07 - 55
 
 15
 
@@ -1140,22 +1147,16 @@ Direktion der Justiz und des Innern vereinbarten Taxen.
 Tagesund Nachtpatientinnen
 und -patienten
 
+Ferienpatienten
+
 Vollzug der Taxordnung der kantonalen Spitäler
 
-§ 33. Patientinnen oder Patienten, die sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten, wird pro Aufenthaltstag bzw. pro Übernachtung eine Pauschale verrechnet. Die Pauschale beträgt (in Fr.):
+§ 33.8 Patientinnen oder Patienten, die sich regelmässig nur tagsüber oder während der Nacht im Spital aufhalten, wird pro Aufenthaltstag bzw. pro Übernachtung eine Pauschale verrechnet. Die
+Pauschale beträgt (in Fr.):
 Zürcherische
 Patientinnen
 und
 Patienten
-
-Psychiatrische
-Universitätsklinik Zürich
-Kinder- und
-Jugendpsychiatrischer Dienst
-Psychiatriezentrum Rheinau
-Integrierte Psychiatrie Winterthur
-Psychiatrie-Zentrum Hard Embrach
-Ferienpatienten
 
 Schweizerische
 Patientinnen
@@ -1167,23 +1168,46 @@ Patientinnen
 und
 Patienten
 
-317
+Psychiatrische
+Universitätsklinik Zürich
+Tagesklinik ganzer Tag
+Tagesklinik halber Tag
+Nachtklinik
 
-343
+456
+238
+348
 
-360
+495
+270
+395
 
-317
+545
+298
+435
 
-343
+Kinder- und Jugendpsychiatrischer Dienst
 
-360
+665
 
-317
+700
 
-343
+770
 
-360
+Psychiatriezentrum Rheinau
+Integrierte Psychiatrie Winterthur
+Psychiatrie-Zentrum Hard Embrach
+Tagesklinik ganzer Tag
+Tagesklinik halber Tag
+
+456
+238
+
+495
+270
+
+545
+298
 
 § 34. Die Taxen für Personen, die sich während der Ferien der sie
 sonst betreuenden Personen im Spital aufhalten, betragen pro Tag
@@ -1193,24 +1217,38 @@ VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 § 35. Mit Inkrafttreten dieser Verordnung6 werden folgende Erlasse aufgehoben:
-a) Verfügung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Krankenhäuser vom 30. November 1994,
-b) Verfügung der Gesundheitsdirektion über die ab 1. Januar 1996
+a. Verfügung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Krankenhäuser vom 30. November 1994,
+b. Verfügung der Gesundheitsdirektion über die ab 1. Januar 1996
 geltenden Taxen in den kantonalen Krankenhäusern vom 30. November 1995.
 
-Inkrafttreten
+16
+
+Vollzug der Taxordnung der kantonalen Spitäler
+
+813.111.1
 
 § 36. Diese Verordnung6 tritt auf den 1. Januar 2005 in Kraft.
+
+Inkrafttreten
 
 1
 
 OS 59, 413.
-813.111.
+LS 813.111.
 3 SR 172.042.110.
 4 SR 832.10.
-5 Eingefügt durch Verfügung der Gesundheitsdirektion vom 30. November 2005
-(OS 60, 501). In Kraft seit 1. Januar 2006.
-6 Fassung gemäss Verfügung der Gesundheitsdirektion vom 30. November 2005
-(OS 60, 501). In Kraft seit 1. Januar 2006.
+5 Eingefügt durch V der Gesundheitsdirektion vom 30. November 2005 (OS 60,
+501). In Kraft seit 1. Januar 2006.
+6 Fassung gemäss V der Gesundheitsdirektion vom 30. November 2005 (OS 60,
+501). In Kraft seit 1. Januar 2006.
+7 Eingefügt durch V der Gesundheitsdirektion vom 3. Oktober 2006 (OS 61,
+365). In Kraft seit 1. November 2006.
+8 Fassung gemäss V der Gesundheitsdirektion vom 3. Oktober 2006 (OS 61,
+365). In Kraft seit 1. November 2006.
+9 Aufgehoben durch V der Gesundheitsdirektion vom 3. Oktober 2006 (OS 61,
+365). In Kraft seit 1. November 2006.
 2
 
-16
+1. 1. 07 - 55
+
+17
