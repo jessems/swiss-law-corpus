@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061016/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061016-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 24. Oktober 2006)
+vom 7. Dezember 1998 (Stand am 31. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -381,15 +381,15 @@ Zollkontingente 119–123 nach Anhang 2 der Verordnung vom 8. März 200220 über
 die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen
 Gemeinschaft, zum Nullzoll ist erst zulässig, wenn der gesamte Zuschlagspreis
 bezahlt worden ist.21
-3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 60 Tage nach Rechtskraft
+3 Die Zahlungsfrist beträgt, vorbehältlich von Absatz 2, 90 Tage nach dem Ausstell-
 
-des Zuschlags.
+datum der Verfügung.22
 4 Die Einfuhr zum Kontingentszollansatz (KZA) oder zum Nullzoll ist auch zulässig,
 
-wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199022 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.23
+wenn dem Bundesamt vor der Einfuhr eine Bankgarantie oder andere, nach Artikel 43 der Finanzhaushaltverordnung vom 11. Juni 199023 gestattete Garantie zugestellt worden ist. Die Sicherstellung muss dem Zuschlagspreis entsprechen.24
 5 Ausnahmen sind in den marktordnungsspezifischen Produkteverordnungen gere-
 
-gelt.24
+gelt.25
 Art. 20
 
 Veröffentlichung der Zuteilung
@@ -400,15 +400,18 @@ veröffentlicht.
 20
 21
 22
-
 23
+
 24
+25
 
 6
 
 SR 632.110.411
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5397).
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. November 2006
+(AS 2006 2507).
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15. AS 2006 1295 Art. 76]
@@ -433,7 +436,7 @@ Die Ausnahmen von der direkten Übernahme beim Produzenten sind in den Produktev
 3 Die Erfüllung der Qualitätsanforderungen wird vermutet, wenn die landwirtschaft-
 
 lichen Erzeugnisse den Qualitätskriterien der vom Bundesamt mit der Überwachung
-beauftragten Firmen oder Organisationen entsprechen.
+beauftragten Firmen oder Organisationen entspricht.
 4 Ein inländisches landwirtschaftliches Erzeugnis kann insgesamt nur einmal Gegen-
 
 stand einer Inlandleistung bilden.
@@ -444,7 +447,7 @@ im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits
 ausgenützt ist.
 
-3a. Abschnitt:25
+3a. Abschnitt:26
 Zuteilung entsprechend der Reihenfolge des Einganges
 der Bewilligungsgesuche
 Art. 21a
@@ -455,7 +458,7 @@ Einreichung der Gesuche
 
 Gesuche bei der Bewilligungsstelle zugeteilt, können die Gesuche erst ab dem ersten
 Werktag im Dezember vor Beginn der Kontingentsperiode bei der Bewilligungsstelle eingereicht werden.
-2 Am selben Tag eingereichte Gesuche gelten als gleichzeitig eingereicht.26
+2 Am selben Tag eingereichte Gesuche gelten als gleichzeitig eingereicht.27
 
 Art. 21b
 
@@ -464,8 +467,8 @@ Zuteilung am Tag der Ausschöpfung
 Am Tag der Ausschöpfung des Zollkontingents wird die Restmenge proportional auf
 die an diesem Tag eingegangenen Gesuche zugeteilt.
 
-25
 26
+27
 
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5397).
@@ -493,7 +496,7 @@ tätigen.
 4. Kapitel:
 Ausnahmen von der Einfuhrbewilligungspflicht, Einfuhrtoleranzen
 1. Abschnitt: Landwirtschaftliche Erzeugnisse ohne Zollkontingent
-Art. 2327
+Art. 2328
 
 Sendungen
 
@@ -501,7 +504,7 @@ Bei landwirtschaftlichen Erzeugnissen ohne Zollkontingent können Mengen bis zu
 20 kg brutto oder 20 l ohne GEB eingeführt werden. Die Ausnahme gilt nicht für
 Sendungen von landwirtschaftlichen Erzeugnissen der Zolltarifnummer ex
 1209.9100.
-Art. 2428
+Art. 2429
 
 Reisendenverkehr
 
@@ -517,8 +520,8 @@ Sendungen
 
 serhalb des Zollkontingents in Mengen bis 20 kg brutto oder 20 Liter ohne GEB eingeführt werden.
 
-27
 28
+29
 
 8
 
@@ -543,7 +546,7 @@ b.
 ohne Anrechnung an die zu verteilende Zollkontingentsmenge zum KZA
 zulassen.
 
-Art. 2629
+Art. 2630
 
 Reisendenverkehr
 
@@ -561,9 +564,9 @@ KZA zugelassen.
 
 2 Artikel
 
-5 der Reisendenverkehrsverordnung vom 30. Januar 200230 ist nicht
+5 der Reisendenverkehrsverordnung vom 30. Januar 200231 ist nicht
 anwendbar auf Mengen, die zum Ausserkontingentszollansatz zollpflichtig sind.
-Art. 2731
+Art. 2732
 
 Änderung der Anhänge
 
@@ -585,9 +588,9 @@ sowie Zentralstellen zur Erhebung und Meldung von Daten über die Marktlage beig
 
 chen und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
 
-29
 30
 31
+32
 
 Fassung gemäss Anhang 2 Ziff. 2 der V vom 30. Jan. 2002 über den Reisendenverkehr,
 in Kraft seit 1. März 2002 (SR 631.251.1).
@@ -602,7 +605,7 @@ Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
 Landwirtschaft
 
 2. Abschnitt: Gebühren
-Art. 2932
+Art. 2933
 
 Gebührenpflicht und Gebührensätze
 
@@ -614,9 +617,9 @@ Art. 30
 Allgemeine Bestimmungen
 
 Die allgemeinen Bestimmungen der Gebührenverordnung BLW vom 7. Dezember
-199833 gelten sinngemäss.
-Art. 3134
-Art. 3235
+199834 gelten sinngemäss.
+Art. 3135
+Art. 3236
 
 3. Abschnitt: Schutzmassnahmen
 Art. 33
@@ -638,10 +641,10 @@ fehlenden statistischen Grundlagen pro Tarifnummer können Daten von landwirtsch
 
 Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
 
-32
 33
 34
 35
+36
 
 10
 
@@ -669,16 +672,16 @@ beauftragt sind.
 
 stellt dem Bundesamt die Daten über die eingeführten Mengen landwirtschaftlicher
 Erzeugnisse zur Verfügung.
-Art. 3536
-Art. 35a37
+Art. 3537
+Art. 35a38
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-36
 37
+38
 
 Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
 (AS 2003 5397).
@@ -691,7 +694,7 @@ durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Okt. 2004 (AS 2004 30
 
 Landwirtschaft
 
-Anhang 138
+Anhang 139
 (Art. 5)
 
 Verzeichnis der anwendbaren Zollansätze bei der Einfuhr
@@ -720,7 +723,7 @@ je Stück:
 Vom Generaltarif abweichende Zollansätze sind kursiv
 und fett gedruckt
 
-38
+39
 
 Fassung gemäss Ziff. II der V vom 17. Nov. 1999 (AS 1999 3628). Bereinigt gemäss
 Ziff. I der V vom 13. Dez. 1999 (AS 1999 3622), Ziff. II Abs. 1 der V des BLW vom
@@ -734,7 +737,7 @@ Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anh
 zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539),
 Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. I der V des EVD vom 14. Sept. 2006
-(AS 2006 3863) sowie Ziff. I der V des BLW vom 22. Sept. 2006 (AS 2006 3947).
+(AS 2006 3863) und Ziff. I der V des BLW vom 23. Okt. 2006 (AS 2006 4229).
 
 12
 
@@ -1886,17 +1889,17 @@ Tarif-Nr. Zollansatz
 
 16.00
 15.00
-17.00 *
+15.00 *
 4.85
-17.00 *
+15.00 *
 0.35
-1.60 *
-16.00 *
+1.40 *
+14.00 *
 4.85
-16.00 *
+14.00 *
 0.35
-1.60 *
-17.00 *
+1.40 *
+15.00 *
 4.85
 9.00
 9.00
@@ -1908,7 +1911,7 @@ Tarif-Nr. Zollansatz
 0.95
 51.00
 0.95
-1.50
+1.00 *
 45.90
 7.00
 14.00
@@ -1960,31 +1963,31 @@ Tarif-Nr. Zollansatz
 1102.9042
 
 14.00
-17.00 *
-1.70 *
-17.00 *
+15.00 *
+1.50 *
+15.00 *
 4.85
-16.00 *
+14.00 *
 1.25
-1.60 *
-16.00 *
+1.40 *
+14.00 *
 4.85
-16.00 *
+14.00 *
 0.35
-1.70 *
+1.50 *
 19.00
-8.75 *
-6.25 *
+7.00 *
+5.00 *
 7.00
 14.00
-18.00 *
-18.00 *
-24.00
-9.00 *
-18.00 *
-1.10
-49.00
 16.00 *
+16.00 *
+24.00
+7.50 *
+15.00 *
+0.70 *
+49.00
+15.00 *
 0.95
 3.35
 0.40
@@ -2035,39 +2038,39 @@ Tarif-Nr. Zollansatz
 1103.1111
 
 0.00
-16.00 *
+15.00 *
 1.25
-1.70 *
-16.00 *
+1.50 *
+14.00 *
 4.85
-16.00 *
+14.00 *
 1.25
-1.60 *
-16.00 *
+1.40 *
+14.00 *
 4.85
-16.00 *
+14.00 *
 0.35
 18.00
 12.00
 12.00
 14.00
 1.00
-1.80 *
-1.80 *
+1.60 *
+1.60 *
 2.40
-0.55 *
-2.70 *
+0.45 *
+2.25 *
 45.90
 0.85
-1.60 *
+1.50 *
 8.00
 7.00
 0.95
 3.00
 0.50
 2.20
-24.00 *
-19.00 *
+22.00 *
+18.00 *
 4.85
 
 Tarif-Nr. Zollansatz
@@ -2110,30 +2113,30 @@ Tarif-Nr. Zollansatz
 1103.1112
 
 15.00
-16.00 *
-17.00 *
+15.00 *
+15.00 *
 0.35
-1.60 *
-16.00 *
+1.40 *
+14.00 *
 4.85
-16.00 *
+14.00 *
 1.25
-1.60 *
-16.00 *
+1.40 *
+14.00 *
 4.85
-17.00 *
+15.00 *
 16.00
-8.75 *
-6.25 *
+7.00 *
+5.00 *
 14.00
 11.90
 46.00
 61.00
 56.50
-4.15 *
+3.45 *
 48.00
-6.00
 4.00 *
+3.75 *
 0.95
 3.35
 0.95
@@ -2141,9 +2144,9 @@ Tarif-Nr. Zollansatz
 0.10
 62.00
 0.95
-21.00 *
+19.00 *
 11.00
-24.00 *
+22.00 *
 
 916.01
 
@@ -2221,9 +2224,9 @@ Tarif-Nr. Zollansatz
 10.35
 42.85
 10.35
-19.00 *
-16.00
-18.00
+17.00 *
+11.00 *
+13.00 *
 0.00
 0.00
 5.00
@@ -2235,15 +2238,15 @@ Tarif-Nr. Zollansatz
 14.00
 0.10
 50.70
-8.00
-0.10 *
-60.80 *
-8.00
-0.10 *
-60.80 *
 2.00 *
-0.10 *
-66.45 *
+0.10
+60.80
+2.00 *
+0.10
+60.80
+2.00
+0.10
+66.45
 8.00
 1.15
 29.00
@@ -2326,14 +2329,14 @@ Tarif-Nr. Zollansatz
 1502.0011
 1504.1091
 
-24.00 *
+22.00 *
 31.00
 12.00
-24.00 *
-33.00
-24.00 *
-37.00
 22.00 *
+33.00
+22.00 *
+37.00
+21.00 *
 8.00
 33.00
 96.65
@@ -2344,7 +2347,7 @@ Tarif-Nr. Zollansatz
 10.35
 10.35
 10.35
-16.00
+13.00 *
 0.10
 0.10
 0.10
@@ -2352,15 +2355,15 @@ Tarif-Nr. Zollansatz
 0.10
 0.10
 43.45
-0.10 *
-0.10 *
-53.60 *
-0.10 *
-0.10 *
-53.60 *
-0.10 *
-0.10 *
-59.10 *
+0.10
+0.10
+53.60
+0.10
+0.10
+53.60
+0.10
+0.10
+59.10
 1.25
 1.25
 21.80
@@ -2456,8 +2459,8 @@ Tarif-Nr. Zollansatz
 31.00
 14.00
 19.00
-17.00
-19.00
+12.00 *
+14.00 *
 0.00
 3.00
 5.00
@@ -2469,15 +2472,15 @@ Tarif-Nr. Zollansatz
 83.95
 8.00
 0.10
-53.60 *
+53.60
+2.00 *
+0.10
+53.60
+2.00 *
+0.10
+59.10
 8.00
-0.10 *
-53.60 *
-8.00
-0.10 *
-59.10 *
-8.00 *
-0.10 *
+0.10
 62.20
 5.00
 0.10
@@ -2491,7 +2494,7 @@ Tarif-Nr. Zollansatz
 12.00
 0.10
 72.80
-18.00
+15.00 *
 1.20
 0.00
 17.00
@@ -2560,17 +2563,17 @@ Tarif-Nr. Zollansatz
 1502.0019
 1504.3010
 
-22.00 *
-20.00
+21.00 *
+18.00 *
 33.00
 31.00
-23.00
-27.00 *
-23.00
-23.00 *
-27.00 *
+21.00 *
+24.00 *
+21.00 *
+21.00 *
+24.00 *
 74.10
-29.00 *
+27.00 *
 16.00
 0.00
 0.00
@@ -2579,22 +2582,22 @@ Tarif-Nr. Zollansatz
 6.35
 10.35
 24.70
-1.60
+1.30 *
 44.35
 0.10
 0.10
 78.15
 0.10
 0.10
-46.35 *
-0.10 *
-0.10 *
-46.35 *
-0.10 *
-0.10 *
-50.25 *
-0.10 *
-0.10 *
+46.35
+0.10
+0.10
+46.35
+0.10
+0.10
+50.25
+0.10
+0.10
 55.05
 0.10
 0.10
@@ -2608,7 +2611,7 @@ Tarif-Nr. Zollansatz
 0.10
 0.10
 65.55
-18.00
+15.00 *
 22.00
 8.00
 0.00
@@ -2657,27 +2660,27 @@ Tarif-Nr. Zollansatz
 31.00
 0.00
 19.00
-3.00 *
+3.00
 0.00
 15.00
 0.00
 0.00
 0.00
 0.00
-20.00 *
+18.00 *
 15.00
 0.00
 0.00
 0.00
 0.00
 15.00
-17.00 *
+17.00
+8.00 *
 10.00 *
-12.00 *
 15.00
 8.00
-18.00 *
-18.00 *
+16.00 *
+16.00 *
 17.00
 
 Tarif-Nr. Zollansatz
@@ -2722,7 +2725,7 @@ Tarif-Nr. Zollansatz
 0.00
 0.00
 9.00
-2.00
+0.00 *
 0.00
 0.00
 17.00
@@ -2730,7 +2733,7 @@ Tarif-Nr. Zollansatz
 15.00
 0.00
 10.00
-12.00 *
+11.00 *
 16.00
 13.00
 0.00
@@ -2785,14 +2788,14 @@ Tarif-Nr. Zollansatz
 27.00
 17.00
 15.00
-11.00 *
+11.00
 1.00
-12.00 *
+11.00 *
 2.00
-10.00 *
+10.00
 172.00
 22.00
-16.00 *
+16.00
 
 Tarif-Nr. Zollansatz
 [1]
@@ -2826,7 +2829,7 @@ Tarif-Nr. Zollansatz
 12.00
 9.00
 0.00
-16.00 *
+16.00
 2.00
 27.00
 15.00
@@ -2841,12 +2844,12 @@ Tarif-Nr. Zollansatz
 27.00
 17.00
 0.00
-14.00 *
+12.00 *
 8.00
 8.00
 7.00
 10.00
-18.00 *
+16.00 *
 28.00
 
 [1] Neu festgelegte Zollansätze sind mit einem «*» gekennzeichnet
@@ -3371,6 +3374,11 @@ brutto
 1099
 2092
 2093
+
+168.00
+178.20
+168.00
+
 2097
 2098
 1063
@@ -3391,12 +3399,10 @@ brutto
 9091
 9099
 
+178.20
+
 Ergänzender Text
 
-168.00
-178.20
-168.00
-178.20
 156.40
 164.60
 136.40
@@ -3718,7 +3724,7 @@ bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten (SR 632.111.722.1)
 
 Landwirtschaft
 
-Anhang 239
+Anhang 240
 (Art. 6)
 
 Schwellenpreise je Produktegruppe
@@ -3782,7 +3788,7 @@ Kartoffelprotein, zu Futterzwecken
 2304.0010
 3505.1010
 
-39
+40
 
 32
 
@@ -3832,14 +3838,14 @@ und 1703.9091
 Fassung gemäss Ziff. I 2 der V vom 10. Nov. 2004 (AS 2004 5473). Bereinigt durch
 Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang
 zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
-26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche
+26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche
 Verarbeitungserzeugnisse (AS 2005 503) und Ziff. II Abs. 1 der V vom 9. Juni 2006
 (AS 2006 2507).
 
 Agrareinfuhrverordnung
 
 916.01
-Anhang 340
+Anhang 341
 (Art. 7)
 
 Importrichtwerte für Futtermittel
@@ -3858,7 +3864,7 @@ Zolltarifnummer
 
 0802.
 
-40
+41
 
 Warenbezeichnung
 
@@ -5131,7 +5137,7 @@ Importrichtwerte plus/minus 3 Franken je 100 Kilogramm.
 
 Agrareinfuhrverordnung
 
-Anhang 441
+Anhang 442
 (Art. 10)
 
 Verzeichnis der anwendbaren Zollkontingente
@@ -5207,7 +5213,7 @@ Tiere der Rindergattung
 1010
 9091
 
-41
+42
 
 1 200
 
@@ -5538,7 +5544,7 @@ davon Rindfleisch der unter 05.711,
 des GATT im Sinne einer Mindestmenge siehe dazu Beilage 19 zum
 Genfer Protokoll (1979),
 SR 0.632.231.53
-davon so genanntes US-Style-Beef:
+davon sogenanntes US-Style-Beef:
 0201. 2091
 3091
 0202. 2091
@@ -5710,7 +5716,7 @@ Zollkontingentes
 [1]
 
 vom Schwein, inkl. Pâté, Fleischgranulat zur Suppenherstellung und
-Schlachtschweine (Freizonen)
+Schlachschweine (Freizonen)
 
 3511
 3591
@@ -5784,6 +5790,8 @@ Verschiedene Milchprodukte
 2911
 0403. 1091
 9041
+9051
+9091
 
 46
 
@@ -5829,8 +5837,6 @@ Zollkontingentes
 (Tonnen)
 [1]
 
-9051
-9091
 0404. 9081
 0405. 2010
 07.4
@@ -5909,6 +5915,8 @@ ex
 3090
 4010
 4021
+4029
+4081
 
 10
 2 624
@@ -5943,8 +5951,6 @@ Zollkontingentes
 (Tonnen)
 [1]
 
-4029
-4081
 4089
 9011
 9019
@@ -5958,9 +5964,8 @@ Zollkontingentes
 9099
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-[2] ohne 0401.1090, 2090; 0402.2119, 2919; 0403.1010 (siehe das BG vom 13. Dez. 1974
-über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten SR 632.111.72, besser bekannt als "Schoggigesetz"); 0403.1099, 9049, 9059, 9099;
-0404.9081; 0405.1019, 1099, 2091/2099, 9090.
+[2] ohne 0401.1090, 2090; 0402.2119, 2919; 0403.1010 (Schoggigesetz); 0403.1099, 9049,
+9059, 9099; 0404.9081; 0405.1019, 1099, 2091/2099, 9090.
 [3] in Milchäquivalenten: 22 560 Tonnen
 [4] Import aufgrund eines Übernahmeschlüssels
 [5] in Milchäquivalenten: 1000 Tonnen
@@ -6004,6 +6009,25 @@ Nahrungsmittelindustrie
 33 735
 16 428
 17 307
+
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+Tarifnummer(n)
+
+Umfang des
+Zollkontingentes
+(Tonnen brutto)
+
+[1]
+
+[1]
+
+[1]
+
+[1]
 
 10
 
@@ -6093,15 +6117,15 @@ Kartoffeln, inklusive Saatkartoffeln
 14.1.4
 14.2
 
-42
 43
 44
 45
+46
 
-Vorübergehende Erhöhung des Zollkontingentes für 200642
 Vorübergehende Erhöhung des Zollkontingentes für 200643
 Vorübergehende Erhöhung des Zollkontingentes für 200644
 Vorübergehende Erhöhung des Zollkontingentes für 200645
+Vorübergehende Erhöhung des Zollkontingentes für 200646
 Kartoffelprodukte
 
 0701.1010
@@ -6136,7 +6160,6 @@ Kartoffelprodukte
 9051
 2005.2021
 2022
-2092
 
 4 000
 
@@ -6172,6 +6195,7 @@ Zollkontingentes
 
 [1]
 
+2092
 2093
 9021
 9051
@@ -6236,7 +6260,6 @@ Zollkontingentes
 2011
 9011
 9018
-9020
 
 166 076
 [2]
@@ -6260,6 +6283,7 @@ Zollkontingentes
 
 [1]
 
+9020
 9021
 9030
 9031
@@ -6313,7 +6337,6 @@ Zollkontingentes
 1011
 1020
 1021
-1030
 
 51
 
@@ -6336,6 +6359,7 @@ Zollkontingentes
 
 [1]
 
+1030
 1031
 9011
 9018
@@ -6390,7 +6414,6 @@ ex
 4091
 6011
 6012
-6090
 
 52
 
@@ -6413,6 +6436,7 @@ Zollkontingentes
 
 [1]
 
+6090
 7010
 7011
 7090
@@ -6610,6 +6634,7 @@ Erzeugnisse aus Kernobst
 9031
 9041
 9051
+9071
 
 244
 
@@ -6638,7 +6663,6 @@ Zollkontingentes
 
 [1]
 
-9071
 9081
 2202. 9021
 9051
@@ -6863,7 +6887,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 546
+Anhang 547
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -6902,7 +6926,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-46
+47
 
 58
 
@@ -6937,7 +6961,7 @@ in Kraft seit 1. März 2002 (SR 631.251.1).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 647
+Anhang 648
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -6973,7 +6997,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-47
+48
 
 insgesamt 0,5 kg
 
@@ -6999,7 +7023,7 @@ in Kraft seit 1. März 2002 (SR 631.251.1).
 
 Landwirtschaft
 
-Anhang 748
+Anhang 749
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze
@@ -7076,7 +7100,7 @@ mit Einheitsdokument
 
 Die Gebühr wird je einzelne verzollte Warenpartie erhoben.
 
-48
+49
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005 (AS 2005 5539). Bereinigt
 gemäss Anhang Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum
@@ -7088,7 +7112,7 @@ Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 849
+Anhang 850
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -7099,7 +7123,7 @@ Tarifnummer
 0105. 1200
 0105. 9200
 
-49
+50
 
 Warenbezeichnung
 
