@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV)"
 short: "TGV"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20051001-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Strassenfahrzeugen
 741.511
 
 (TGV)
-vom 19. Juni 1995 (Stand am 23. August 2005)
+vom 19. Juni 1995 (Stand am 9. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12, 103, 104d Absatz 5 und 106 des
@@ -37,8 +37,7 @@ stehende Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsge
 die für technische Prüfungen oder zu amtlichen Fahrzeug- und Verkehrskontrollen
 verwendet werden, gelten die Verordnung vom 17. Dezember 19843 über die Qualifizierung von Messmitteln (Eichverordnung) und die Verordnung vom 20. Oktober
 19934 über Abgasmessgeräte für Verbrennungsmotoren (VAMV). Das Bundesamt
-für Metrologie und Akkreditierung5 ist die Genehmigungs- und Prüfstelle für diese
-Messgeräte.
+für Metrologie5 ist die Genehmigungs- und Prüfstelle für diese Messgeräte.
 Art. 2
 
 Begriffe
@@ -53,13 +52,15 @@ SR 741.01
 Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Febr. 2005
 (AS 2004 5069).
 3
-SR 941.210
+[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1.
+AS 2006 1453 Art. 36]. Siehe heute die Messmittelverordnung vom 15. Febr. 2006
+(SR 941.210).
 4
-SR 941.242
+[AS 1993 2985, 1998 1796 Art. 1 Ziff. 23. AS 2006 1599 Art. 12]. Siehe heute die V vom
+19. März 2006 (SR 941.242).
 5
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 6
 Fassung gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
@@ -208,8 +209,7 @@ Fahrgestelle
 1 Inhaber oder Inhaberin der Typengenehmigung ist, wer die Typengenehmigung
 
 erlangt oder wer nachweist (beispielsweise mit einer EG-Übereinstimmungsbescheinigung), dass die Fahrzeuge oder Fahrgestelle, die er oder sie in Verkehr bringen
-will, mit dem genehmigten Typ übereinstimmen, und sich beim Bundesamt
-registrieren lässt.
+will, mit dem genehmigten Typ übereinstimmen, und sich beim Bundesamt registrieren lässt.
 2 Eine Typengenehmigung wird nur an Personen mit Wohn- oder Geschäftssitz in
 
 der Schweiz erteilt.
@@ -287,7 +287,7 @@ an Behörden gestatten, sofern ausreichende Gründe vorliegen.
 bekannt.
 5 Es kann auf Gesuch hin die auf der Typengenehmigung aufgeführten Daten auch
 
-anderen Stellen bekanntgeben, sofern diese ein berechtigtes Interesse nachweisen.
+anderen Stellen bekannt geben, sofern diese ein berechtigtes Interesse nachweisen.
 Art. 12
 
 Änderungen in der Serie
@@ -569,7 +569,7 @@ Rückruf-, Kontroll- und Instandstellungsaktionen
 
 oder die Inhaberin der Typengenehmigung alle von ihm oder ihr in Verkehr
 gebrachten oder zum Verkauf bereitgestellten Gegenstände des gleichen Typs
-zurückrufen, kontrollieren und instandstellen.
+zurückrufen, kontrollieren und instand stellen.
 2 Der Inhaber oder die Inhaberin der Typengenehmigung hat die Rückruf-, Kontroll-
 
 und Instandstellungsaktion in höchstens zwölf Monaten seit der Anordnung durchzuführen. Das Bundesamt ist laufend über den Stand der Arbeiten zu informieren.
@@ -611,8 +611,7 @@ Entzug der Typengenehmigung
 wenn:
 a.
 
-die verlangten Nachweise, Informationen oder Gegenstände nicht innert
-angemessener Frist zur Verfügung gestellt werden; oder
+die verlangten Nachweise, Informationen oder Gegenstände nicht innert angemessener Frist zur Verfügung gestellt werden; oder
 
 b.
 
@@ -648,22 +647,23 @@ Verkaufsverbot von Gegenständen
 
 Schutzvorrichtungen mit ausländischen Konformitätszeichen nicht auf den Markt
 gebracht werden dürfen, wenn:
-a.
 
 39
 
 10
 
-die verlangten Nachweise, Informationen oder Gegenstände nicht innert
-angemessener Frist zur Verfügung gestellt werden; oder
-
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2501).
 
 Typengenehmigung von Strassenfahrzeugen
 
-b.
-
 741.511
+
+a.
+
+die verlangten Nachweise, Informationen oder Gegenstände nicht innert
+angemessener Frist zur Verfügung gestellt werden; oder
+
+b.
 
 der Gegenstand nicht dem genehmigten Typ oder nicht den Vorschriften entspricht und die in Verkehr gebrachten und die zum Verkauf bereitstehenden
 Gegenstände des gleichen Typs innert der angesetzten Frist nicht zurückgerufen, kontrolliert und instand gestellt werden.
@@ -710,24 +710,23 @@ Gebührenzuschlag
 Das Bundesamt kann Zuschläge bis zu 50 Prozent auf der Gebühr nach Anhang 3
 erheben, namentlich wenn:
 a.41 Amtshandlungen auf begründetes Ersuchen des Antragstellers oder der
-Antragstellerin ausnahmsweise priotitär behandelt werden;
-b.
+Antragstellerin ausnahmsweise prioritär behandelt werden;
 40
 41
-42
-
-...42
 
 Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3310).
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
 
 11
 
 741.511
 
 Strassenverkehr
+
+b.
+
+...42
 
 c.
 
@@ -777,11 +776,8 @@ a.
 
 die Amtshandlung in seinem Interesse liegt;
 
-b.44
-
-eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
+b.44 eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers
 oder der Gesuchstellerin vorgenommen werden muss.
-
 Art. 40
 
 Verfügung
@@ -803,7 +799,21 @@ im Falle der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
 
 2 Die Zahlungsfrist beträgt 30 Tage ab Eintritt der Fälligkeit.
 
+42
+43
+44
+
+12
+
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
+
+Typengenehmigung von Strassenfahrzeugen
+
 Art. 42
+
+741.511
 
 Verjährung
 
@@ -811,18 +821,6 @@ Verjährung
 2 Die Verjährung wird durch jede Verwaltungshandlung unterbrochen, mit der die
 
 Gebührenforderung bei der gebührenpflichtigen Person geltend gemacht wird.
-
-43
-44
-
-12
-
-Aufgehoben durch Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-Fassung gemäss Ziff. I der V vom 6. Sept. 2000 (AS 2000 2291).
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
 
 5. Kapitel: Rechtsschutz und Strafbestimmungen
 Art. 43
@@ -866,13 +864,6 @@ Aufhebung bisherigen Rechts
 
 Die Artikel 98–104 der Verordnung vom 27. Oktober 197646 über die Zulassung von
 Personen und Fahrzeugen zum Strassenverkehr (VZV) werden aufgehoben.
-Art. 47
-
-Übergangsbestimmungen
-
-Wer vor dem Inkrafttreten dieser Verordnung Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen vollständig zur Typengenehmigung angemeldet hat, untersteht dem bisherigen Recht. Das
-Verfahren der Typengenehmigung mit und ohne technische Prüfung nach dieser
-Verordnung kann jedoch bereits ab dem 1. Juli 1995 angewendet werden.
 
 45
 46
@@ -883,9 +874,16 @@ SR 741.51
 13
 
 741.511
-Art. 48
+Art. 47
 
 Strassenverkehr
+
+Übergangsbestimmungen
+
+Wer vor dem Inkrafttreten dieser Verordnung Fahrzeuge, Fahrgestelle, Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände oder Schutzvorrichtungen vollständig zur Typengenehmigung angemeldet hat, untersteht dem bisherigen Recht. Das
+Verfahren der Typengenehmigung mit und ohne technische Prüfung nach dieser
+Verordnung kann jedoch bereits ab dem 1. Juli 1995 angewendet werden.
+Art. 48
 
 Inkrafttreten
 
@@ -944,9 +942,9 @@ Lichter
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 2. Sept. 1998 (AS 1998 2501), Ziff. II Abs. 2
 der V vom 6. Sept. 2000 (AS 2000 2291), Ziff. I der V vom 3. Juli 2002 (AS 2002 3309),
-Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310) und Art. 29 Abs. 2 Ziff. 5 der V vom
-29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse, in Kraft seit
-1. Jan. 2003 (SR 741.621).
+Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310), Art. 29 Abs. 2 Ziff. 5 der V vom 29.
+Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621) sowie
+Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1681).
 [AS 1994 2211, 1996 158, 1997 2779 Ziff. II 29, 1998 1796 Art. 1 Ziff. 1. AS 2004 945
 Art. 89]. Heute: die V vom 11. Febr. 2004 (SR 510.710).
 
@@ -970,25 +968,27 @@ Signalvorrichtungen
 2.3
 
 Weitere Fahrzeugsysteme, Fahrzeugteile, Ausrüstungsgegenstände sowie
-Schutzvorrichtungen für Fahrzeugbenützer
-– Fahrtschreiber nach Artikel 100 und Restwegschreiber nach Artikel 101
-VTS;
+Schutzvorrichtungen für Fahrzeugbenützer:
+– Druckerpapier zum digitalen Fahrtschreiber;
 – Einlageblätter für Fahrtschreiber;
-– Sicherheitsgurten von Motorwagen;
-– Verankerungen für Sicherheitsgurten;
-– Schutzhelme für Motorrad- und Motorfahrradfahrer;
-– Vorgeschriebene Feuerlöscher;
-– obligatorische Geschwindigkeitsbegrenzer;
 – Ersatzschalldämpfer (Austauschschalldämpfer), die nicht bereits mit
 dem Fahrzeug typengenehmigt sind;
 – Ersatzkatalysatoren (Austauschkatalysatoren), die nicht bereits mit dem
 Fahrzeug typengenehmigt sind;
+– Fahrtschreiber nach Artikel 100 und Restwegschreiber nach Artikel 101
+VTS;
+– Fahrtschreiberkarten zum digitalen Fahrtschreiber;
+– Funkfernbedienungen;
 – Gasbehälter inkl. Ventilen, Sicherheitseinrichtungen und Befestigungen
 für den Fahrzeugbetrieb;
-– Sicherheitskabinen, Sicherheitsrahmen und Sicherheitsbügel (Umsturzvorrichtungen) an landwirtschaftlichen Motorfahrzeugen;
 – Gleitschutzvorrichtungen, die als Schneeketten anerkannt sind;
 – Kindersitze und Kinderrückhaltevorrichtungen;
-– Funkfernbedienungen.
+– obligatorische Geschwindigkeitsbegrenzer;
+– Schutzhelme für Motorrad- und Motorfahrradfahrer;
+– Sicherheitsgurten von Motorwagen;
+– Sicherheitskabinen, Sicherheitsrahmen und Sicherheitsbügel (Umsturzvorrichtungen) an landwirtschaftlichen Motorfahrzeugen;
+– Verankerungen für Sicherheitsgurten;
+– Vorgeschriebene Feuerlöscher.
 
 49
 
@@ -1050,7 +1050,8 @@ Vorgeschriebene Feuerlöscher
 50
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 6. Sept. 2000 (AS 2000 2291). Bereinigt
-gemäss Ziff. II der V vom 21. Aug. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3310).
+gemäss Ziff. II der V vom 21. Aug. 2002 (AS 2002 3310) sowie Ziff. I der V vom
+29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1681).
 
 17
 
@@ -1081,58 +1082,31 @@ Zukunftstrasse 44
 
 Funkfernbedienungen
 
-Bundesamt für Metrologie und
-Akkreditierung (metas)
+Bundesamt für Metrologie
+(METAS)
 Lindenweg 50
 3084 Wabern
 
 Lichter, Rückstrahler und Signalvorrichtungen
 sowie Geschwindigkeitsbegrenzer, Fahrtschreiber, Restwegschreiber und
 Funktionsprüfungen von Einlageblättern für
-Fahrtschreiber
+Fahrtschreiber und von Fahrtschreiberkarten
+und Druckerpapier zum digitalen Fahrtschreiber
 
-Eidgenössische Materialprüfungsund Forschungsanstalt (EMPA)
-Überlandstrasse 129
-8600 Dübendorf
-
-Abgas-, Verbrauchs-, Leistungs- und Rauchprüfungen
-
-Eidgenössische Materialprüfungsund Forschungsanstalt (EMPA)
-Lerchenfeldstrasse 5
-9014 St.Gallen
-
-Papiertechnische Prüfung von Einlageblättern
-für Fahrtschreiber, statische Prüfung von
-Sicherheitsgurten sowie Prüfung von Schutzhelmen für Motorrad- und Motorfahrradfahrer
-
-Gasbehälter inkl. Ventilen, SicherheitseinrichEidgenössisches Gefahrenguttungen und Befestigungen für den Fahrzeuginspektorat (EGI) oder
-Verein für technische Inspektionen betrieb
+Gasbehälter inkl. Ventilen, SicherheitsEidgenössisches Gefahrenguteinrichtungen und Befestigungen für den Fahrinspektorat (EGI) oder
+Verein für technische Inspektionen zeugbetrieb
 (SVTI)
 Richtistrasse 15
 8304 Wallisellen
 Berner Fachhochschule,
 Hochschule für Technik
-und Architektur Biel
-(Berner FHS, HTA Biel)
-Abgasprüfstelle
+und Informatik Biel
+Automobiltechnische Abteilung
+Abgasprüfstelle (AFHB)
 Gwerdtstrasse 5
 2560 Nidau
 
-51
-
-18
-
-SR 741.41
-
 Motorleistungsmessungen, Abgas- und Rauchprüfungen
-
-Typengenehmigung von Strassenfahrzeugen
-
-741.511
-
-Prüfstellen
-
-Zuständig für:
 
 ECO SWISS
 Geschäftsstelle und Inspektorat
@@ -1150,6 +1124,18 @@ Landtechnik Tänikon (FAT)
 Sicherheitskabinen, Sicherheitsbügel, Sicherheitsrahmen (Umsturzvorrichtungen) sowie für
 Leistungs- und Rauchprüfungen für landwirtschaftliche Motorfahrzeuge
 
+51
+
+18
+
+SR 741.41
+
+Typengenehmigung von Strassenfahrzeugen
+
+Prüfstellen
+
+Zuständig für:
+
 Vereinigung kantonaler
 Feuerversicherungen (VKF)
 Bundesgasse 20
@@ -1157,8 +1143,10 @@ Bundesgasse 20
 
 Vorgeschriebene Feuerlöscher
 
-Notbestecke für Fahrzeuge, die in Tanks
+741.511
+
 Verein zur Förderung der
+Notbestecke für Fahrzeuge, die in Tanks
 Wasser- und Lufthygiene (VFWL) gefährliche Flüssigkeiten transportieren
 Spanweidstrasse 3
 8006 Zürich
@@ -1180,12 +1168,19 @@ St. Alban-Rheinweg 222
 
 Gasinstallation an Fahrzeugen mit Flüssiggasantrieb (LPG) mit Ausnahme des Gasbehälters, seiner Ventile und Sicherheitseinrichtungen sowie Befestigungselemente
 
-Schweizerischer
-Elektrotechnischer Verein (SEV)
-Luppmenstrasse 1
+Electrosuisse (ehem. Schweizerischer Elektrotechnischer Verein,
+SEV) Luppmenstrasse 1
 8320 Fehraltorf
 
-Elektrotechnische Prüfung von Elektro-, Solarund Hybridfahrzeugen usw.
+Elektrotechnische Prüfung von Elektro-,
+Solar- und Hybridfahrzeugen usw.
+
+Montena emc sa
+Rte Montena 75
+1728 Rossens
+
+Elektrotechnische Prüfung von Elektro-,
+Solar- und Hybridfahrzeugen usw.
 
 Quinel
 Feldstrasse 6
@@ -1514,7 +1509,7 @@ In besonderen Fällen weitere Unterlagen
 2
 
 Weitere Angaben für Personenwagen, Gesellschaftswagen,
-Transport-motorwagen
+Transportmotorwagen
 
 2.1
 

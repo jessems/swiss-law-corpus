@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20051001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20051001-fr-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20061101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 23 août 2005)
+du 19 juin 1995 (Etat le 9 mai 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
@@ -35,13 +35,13 @@ Objet et champ d’application
 
 châssis, systèmes et composants de véhicules, objets d’équipement et dispositifs de
 protection pour les utilisateurs de véhicules, qui sont soumis à la LCR.
-2 L’ordonnance du 17 décembre 19843 sur la qualification des instruments de mesure
+2 L’ordonnance du 17 décembre 1984 sur la qualification des instruments de mesure
 
-(ordonnance sur les vérifications) et l’ordonnance du 20 octobre 19934 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion (OAGE) sont
+(ordonnance sur les vérifications)3 et l’ordonnance du 20 octobre 1993 sur les appareils mesureurs des gaz d’échappement des moteurs à combustion (OAGE)4 sont
 applicables pour les appareils de mesure de la vitesse, du poids, de la lumière, du
 niveau sonore, de la fumée et des gaz d’échappement utilisés à des fins d’expertises
-techniques ou de contrôles officiels. L’Office fédéral de métrologie et d’accréditation (metas)5 est l’organe chargé de la réception et de l’expertise de ces appareils
-de mesure.
+techniques ou de contrôles officiels. L’Office fédéral de métrologie5 est l’organe
+chargé de la réception et de l’expertise de ces appareils de mesure.
 Art. 2
 
 Définitions
@@ -57,13 +57,15 @@ RS 741.01
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
 (RO 2004 5069).
 3
-RS 941.210
+[RO 1985 56, 1996 987 art. 20 al. 2, 1997 2761 ch. II let. b, 1999 133 ch. III 1.
+RO 2006 1453 art. 36]. Voir actuellement l’O du 15 fév. 2006 sur les instruments
+de mesure (RS 941.210).
 4
-RS 941.242
+[RO 1993 2985, 1998 1796 art. 1 ch. 23. RO 2006 1599 art. 12]. Voir actuellement l’O
+du 19 mars 2006 (RS 941.242).
 5
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 6
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2501).
 
@@ -194,7 +196,7 @@ Abrogé par le ch. I de l’O du 10 juin 2005, avec effet au 1er oct. 2005 (RO 2
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4193).
 O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules
-routiers (OETV) (RS 741.41)
+routiers (OETV) (RS 741.41).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4193).
 
@@ -665,13 +667,6 @@ Art. 3240
 Champ d’application
 
 L’office fédéral perçoit des émoluments pour ses actes, conformément à l’annexe 3.
-Art. 33
-
-Assujettissement
-
-1 Toute personne qui sollicite un acte au sens de l’annexe 3 est tenu de payer un
-
-émolument. Les débours seront calculés séparément.
 
 39
 40
@@ -683,8 +678,15 @@ Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
 
 Réception par type des véhicules routiers
 
+Art. 33
+
 741.511
 
+Assujettissement
+
+1 Toute personne qui sollicite un acte au sens de l’annexe 3 est tenu de payer un
+
+émolument. Les débours seront calculés séparément.
 2 Si plusieurs personnes sont assujetties à un émolument, elles en répondent solidai-
 
 rement.
@@ -746,6 +748,17 @@ c.
 
 les frais pour des imprimés;
 
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3310).
+Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+
+11
+
+741.511
+
+Circulation routière
+
 d.
 
 les frais de déplacement et de transport;
@@ -758,17 +771,7 @@ f.
 
 les frais de dédouanement.
 
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-Abrogée par le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-11
-
-741.511
 Art. 39
-
-Circulation routière
 
 Réduction ou remise de l’émolument
 
@@ -828,15 +831,19 @@ Dispositions pénales
 
 Sera punie des arrêts ou de l’amende, pour autant qu’aucune autre disposition pénale
 plus sévère ne soit applicable, toute personne qui
+a.
 
 44
 
 12
 
-a.
-
 fournit des indications erronées ou incomplètes dans le cadre de la procédure
 de réception par type;
+Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
+
+Réception par type des véhicules routiers
+
+741.511
 
 b.
 
@@ -847,9 +854,6 @@ c.
 
 met sur le marché plus de véhicules ou de châssis que le nombre fixé à
 l’art. 4, al. 1 à 3.
-Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000 (RO 2000 2291).
-
-Réception par type des véhicules routiers
 
 Chapitre 6
 
@@ -858,8 +862,6 @@ Dispositions finales
 Art. 45
 
 Exécution
-
-741.511
 
 1 L’office fédéral peut édicter des directives et des instructions pour régler les moda-
 
@@ -871,8 +873,7 @@ Art. 46
 
 Abrogation du droit en vigueur
 
-Les art. 98 à 104 de l’ordonnance du 27 octobre 197646 réglant l’admission des
-personnes et des véhicules à la circulation routière (OAC) sont abrogés.
+Les art. 98 à 104 de l’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules à la circulation routière (OAC)46 sont abrogés.
 Art. 47
 
 Dispositions transitoires
@@ -921,7 +922,7 @@ les systèmes desdits véhicules.
 
 Font exception:
 – les trolleybus;
-– les véhicules militaires selon l’ordonnance du 17 août 199448 sur la circulation militaire (OCM);
+– les véhicules militaires selon l’ordonnance du 17 août 1994 sur la circulation militaire (OCM)48;
 – les véhicules des personnes qui bénéficient de privilèges et d’immunités
 diplomatiques;
 – les remorques agricoles;
@@ -955,11 +956,12 @@ de modifier l’effet de la lumière;
 
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
 l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juillet 2002, en vigueur depuis le
-1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310) et
+1er avril 2003 (RO 2002 3309), le ch. II de l’O du 21 août 2002 (RO 2002 3310),
 l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002 relative au transport des marchandises
-dangereuses par route (SDR), en vigueur depuis le 1er janv. 2003 (RS 741.621).
+dangereuses par route (SDR) (RS 741.621) et le ch. I de l’O du 29 mars 2006, en vigueur
+depuis le 1er nov. 2006 (RO 2006 1681).
 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1. RO 2004 945
-art. 89]. Voir actuellement l’O du 11 fév. 1004 (RS 510.710).
+art. 89]. Voir actuellement l’O du 11 fév. 2004 (RS 510.710).
 
 Réception par type des véhicules routiers
 
@@ -979,26 +981,27 @@ Dispositifs de signalisation:
 2.3
 
 Autres objets d’équipement et composants de véhicules, objets d’équipement
-et dispositifs de protection pour les utilisateurs d’un véhicule
-– les tachygraphes selon l’art. 100 et les enregistreurs de fin de parcours,
-selon l’art. 101 OETV;
-– les disques d’enregistrement pour tachygraphes;
-– les ceintures de sécurité pour voitures automobiles;
-– les points d’ancrage des ceintures de sécurité;
-– les casques pour motocyclistes et cyclomotoristes;
-– les extincteurs prescrits;
-– ...
-– les limiteurs de vitesse obligatoires;
-– les silencieux d’échappement de rechange (silencieux d’échappement
-de remplacement) qui n’ont pas déjà été réceptionnés avec le véhicule;
-– les catalyseurs de rechange (catalyseurs d’échange standard) qui n’ont
-pas déjà été réceptionnés avec le véhicule;
-– les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les
-fixations pour le fonctionnement du véhicule;
+et dispositifs de protection pour les utilisateurs d’un véhicule:
 – les cabines de sécurité, les cadres de sécurité et les arceaux de sécurité
 (dispositifs anti-renversement des véhicules automobiles agricoles);
+– les cartes d’enregistrement propres au tachygraphe numérique;
+– les casques pour motocyclistes et cyclomotoristes;
+– les catalyseurs de rechange (catalyseurs d’échange standard) qui n’ont
+pas déjà été réceptionnés avec le véhicule;
+– les ceintures de sécurité pour voitures automobiles;
 – les dispositifs antidérapants reconnus comme chaînes à neige;
+– les disques d’enregistrement pour tachygraphes;
+– les extincteurs prescrits;
+– les limiteurs de vitesse obligatoires;
+– le papier d’imprimante du tachygraphe numérique;
+– les points d’ancrage des ceintures de sécurité;
+– les récipients à gaz, soupapes comprises, les dispositifs de sécurité et les
+fixations pour le fonctionnement du véhicule;
 – les sièges d’enfants et les dispositifs de retenue pour enfants;
+– les silencieux d’échappement de rechange (silencieux d’échappement
+de remplacement) qui n’ont pas déjà été réceptionnés avec le véhicule;
+– les tachygraphes selon l’art. 100 et les enregistreurs de fin de parcours
+selon l’art. 101 OETV;
 – les télécommandes.
 
 49
@@ -1071,8 +1074,8 @@ les extincteurs prescrits
 16
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 6 sept. 2000 (RO 2000 2291).
-Mise à jour selon le ch. II de l’O du 21 août 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3310).
+Mise à jour selon le ch. II de l’O du 21 août 2002 (RO 2002 3310) et le ch. I de l’O du
+29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1681).
 
 741.511
 
@@ -1086,57 +1089,35 @@ Compétents pour:
 Dynamic Test Center (DTC)
 2537 Vauffelin
 
-Véhicules, châssis, systèmes et composants
-de véhicules, objets d’équipement et
-dispositifs de protection pour les utilisateurs
-d’un véhicule, selon l’annexe 1, pour autant
-qu’ils ne soient pas expertisés par un autre
-organe mentionné ci-après, de même pour les
-expertises selon l’art. 41, al. 4 et 5, OETV51
+Véhicules, châssis, systèmes et composants de
+véhicules, objets d’équipement et dispositifs de
+protection pour les utilisateurs d’un véhicule,
+selon l’annexe 1, pour autant qu’ils ne soient
+pas expertisés par un autre organe mentionné
+ci-après, et les expertises selon l’art. 41,
+al. 4 et 5, OETV51
 
-Office fédéral de la
-communication (OFCOM)
+Office fédéral de la communication Télécommandes radio-électriques
+(OFCOM)
 Rue de l’Avenir 44
 2501 Bienne
-
-Télécommandes radio-électriques
-
-Office fédéral de métrologie et
-d’accréditation (metas)
+Office fédéral de métrologie
+(METAS)
 Lindenweg 50
 3084 Wabern
 
 Feux, catadioptres et dispositifs de
-signalisation ainsi que limiteurs de vitesse,
-tachygraphes, enregistreurs de fin de
-parcours et contrôles de fonctionnement des
-disques d’enregistrement pour tachygraphes
-
-Laboratoire fédéral
-d’essai des matériaux
-et de recherches (EMPA)
-Überlandstrasse 129
-8600 Dübendorf
-
-Expertise des gaz d’échappement, de la
-consommation de carburant, de la puissance
-des moteurs et des émissions de fumées
-
-Laboratoire fédéral
-d’essai des matériaux
-et de recherches (EMPA)
-Lerchenfeldstrasse 5
-9014 Saint-Gall
-
-Expertise technique de la composition du
-papier des disques d’enregistrement pour
-tachygraphes, tests statiques des ceintures de
-sécurité et tests des casques pour motocyclistes et cyclomotoristes
+signalisation, ainsi que limiteurs de vitesse,
+tachygraphes, enregistreurs de fin de parcours,
+contrôles de fonctionnement des disques
+d’enregistrement pour tachygraphes et des
+cartes de contrôle, et papier d’imprimante du
+tachygraphe numérique
 
 Inspection fédérale des matières
-dangereuses (EGI) ou
-association suisse d’Inspection
-technique (ASIT)
+dangereuses (EGI) ou Association
+suisse d’Inspection technique
+(ASIT)
 Richtistrasse 15
 8304 Wallisellen
 
@@ -1144,7 +1125,26 @@ Récipients à gaz, soupapes comprises,
 dispositifs de sécurité et fixations pour le
 fonctionnement du véhicule
 
+Haute école spécialisée bernoise, Mesures de la puissance des moteurs, expertise
+des émissions de gaz d’échappement et de
+Haute école Technique et
+fumées
+Informatique, Bienne
+Section Technique automobile
+Laboratoire de gaz d’échappement
+Gwerdtstrasse 5
+2560 Nidau
+ECO SWISS
+Service administratif et
+d’inspection
+Spanweidstrasse 3
+8006 Zurich
+
 51
+
+Equipements de secours pour les véhicules
+transportant des liquides dangereux dans des
+citernes
 
 RS 741.41
 
@@ -1158,40 +1158,26 @@ Organes d’expertise
 
 Compétents pour:
 
-Haute Ecole Spécialisée Bernoise
-(HES Bernoise)
-Ecole d’Ingénieurs de Bienne
-(EI Bienne)
-Organe d’expertise des émissions
-de gaz d’échappement
-Gwerdtstrasse 5
-2560 Nidau
-
-Mesurages de la puissance des moteurs,
-expertise des émissions de gaz
-d’échappement et de fumées
-
 Station fédérale de recherche en
-économie et technologie agricole
+économie et technologie agricoles
 de Tänikon (FAT)
 8356 Tänikon
 
-Cabines de sécurité, arceaux de sécurité,
-cadres de sécurité (dispositifs antirenversement) et expertises de la puissance
-des moteurs et des émissions de fumées pour
-véhicules automobiles agricoles
+Cabines de sécurité, arceaux de sécurité, cadres
+de sécurité (dispositifs anti-renversement) et
+expertises de la puissance des moteurs et des
+émissions de fumées pour véhicules automobiles agricoles
 
-Association des
-établissements cantonaux
-d’assurance incendie (AEAI)
+Association des établissements
+cantonaux d’assurance incendie
+(AEIA)
 Bundesgasse 20
-3011 Berne
+3001 Berne
 
-les extincteurs prescrits
+Les extincteurs prescrits
 
-ECO SWISS
-Service administratif
-et d’inspection
+Association pour la sauvegarde
+de l’hygiène de l’air (ASHEA)
 Spanweidstrasse 3
 8006 Zurich
 
@@ -1200,33 +1186,41 @@ transportant des liquides dangereux dans des
 citernes
 
 Société suisse de l’industrie du gaz
-et des eaux (SSIGE) ou
-Inspection Technique de
-l’Industrie Gazière Suisse (ITIGS)
+et des eaux (SSIGE) ou Inspection
+Technique de l’Industrie gazière
+Suisse (ITIGS)
 Grütlistrasse 44
 8002 Zurich
 
 Installation de gaz sur les véhicules
-fonctionnant au gaz naturel (GN),
-à l’exception du récipient à gaz, de ses
-soupapes et des dispositifs de sécurité, ainsi
-que des éléments de fixation
+fonctionnant au gaz naturel (GN), à l’exception
+du récipient à gaz, de ses soupapes et des
+dispositifs de sécurité, ainsi que des éléments
+de fixation
 
-Association suisse pour la
-technique du soudage (ASS)
+Association suisse pour
+la technique du soudage (ASS)
 St. Alban-Rheinweg 222
 4052 Bâle
 
 Installation de gaz sur les véhicules
-fonctionnant au gaz de pétrole liquéfié
-(GPL), à l’exception du récipient à gaz,
-de ses soupapes et des dispositifs de sécurité,
-ainsi que des éléments de fixation
+fonctionnant au gaz de pétrole liquéfié (GPL),
+à l’exception du récipient à gaz, de ses
+soupapes et des dispositifs de sécurité, ainsi
+que des éléments de fixation
 
-Association suisse des électriciens
-(ASE)
+Electrosuisse (anciennement,
+Association suisse
+des électriciens, ASE)
 Luppmenstrasse 1
 8320 Fehraltorf
+
+Expertise électrotechnique des véhicules
+électriques, solaires, hybrides, etc.
+
+Montena emc sa
+Rte de Montena 75
+1728 Rossens
 
 Expertise électrotechnique des véhicules
 électriques, solaires, hybrides, etc.
@@ -1676,8 +1670,7 @@ alésage, course, compression, nature du carburant, suralimentation, etc.
 
 3.4
 
-Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de
-mesure
+Diagramme de la courbe de puissance du moteur et de la courbe caractéristique du couple avec désignation du type de moteur et de la norme de mesure
 Cyclomoteurs avec le diagramme de la courbe de puissance nette du moteur
 établi par l’EMPA, à Dübendorf
 
