@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/91"
 title: "Ordinanza del 19 dicembre 2001 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20051001-it-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/91/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-91-20061101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 19 dicembre 2001 (Stato 27 settembre 2005)
+del 19 dicembre 2001 (Stato 24 ottobre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19, 21 e 30 della legge federale del 21 marzo 19971 sulle misure per
@@ -30,7 +30,9 @@ Oggetto
 
 La presente ordinanza disciplina i controlli di sicurezza:
 a.2 degli impiegati delle unità amministrative dell’Amministrazione federale
-conformemente all’articolo 6 dell’ordinanza del 25 novembre 19983 sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei Servizi del Parlamento;
+conformemente all’articolo 6 dell’ordinanza del 25 novembre 19983
+sull’organizzazione del Governo e dell’Amministrazione (OLOGA) e dei
+Servizi del Parlamento;
 b.
 
 dei militari;
@@ -109,37 +111,43 @@ per costituire o modificare il pertinente rapporto di lavoro rende attenta la pe
 interessata al fatto che, in caso di risposta affermativa per quanto concerne il posto,
 essa è soggetta al controllo di sicurezza ed eventualmente, conformemente
 all’articolo 2, a controlli di sicurezza periodici.
-Art. 5
+Art. 55
 
-Militari
+Militari e persone assegnate all’esercito
 
-Nei confronti dei militari è eseguito un controllo di sicurezza se, in ragione della
-loro funzione, hanno accesso a informazioni, materiali o impianti classificati.
+Nei confronti di militari e di persone assegnate all’esercito è eseguito un controllo di
+sicurezza se, in ragione della loro funzione, hanno accesso a informazioni, materiali
+o impianti classificati.
+
+4
+5
+
+2
+
+RS 172.220.111.3
+Nuovo testo giusta l’art. 13 dell’O del 29 set. 2006 sul Servizio della Croce Rossa,
+in vigore dal 1° nov. 2006 (RS 513.52).
+
+Controlli di sicurezza relativi alle persone
+
 Art. 6
+
+120.4
 
 Terzi
 
 Nei confronti di terzi è eseguito un controllo di sicurezza se:
 a.
 
-4
-
-2
-
 nell’ambito di un contratto o come dipendenti di un’impresa o di un’organizzazione impegnata contrattualmente, collaborano a progetti classificati
 nell’ambito della sicurezza interna o esterna e hanno quindi accesso a informazioni, materiali o impianti classificati;
 
-RS 172.220.111.3
-
-Controlli di sicurezza relativi alle persone
-
 b.
+
+sono soggetti al controllo in virtù di convenzioni internazionali sulla protezione delle informazioni.
 
 Art. 7
 
-120.4
-
-sono soggetti al controllo in virtù di convenzioni internazionali sulla protezione delle informazioni.
 Impiegati dei Cantoni
 
 Nei confronti di impiegati dei Cantoni è eseguito un controllo di sicurezza su richiesta dell’autorità cantonale competente se la persona interessata assume una funzione
@@ -180,7 +188,12 @@ c.
 
 controllo di sicurezza ampliato con audizione.
 
+3
+
+120.4
 Art. 10
+
+Sicurezza della Confederazione
 
 Controllo di sicurezza di base
 
@@ -197,12 +210,6 @@ militari e terzi che hanno accesso a informazioni classificate CONFIDENZIALE;
 c.
 
 militari conformemente all’articolo 5 previsti per un perfezionamento a sottufficiale o a sottufficiale superiore dell’esercito svizzero;
-
-3
-
-120.4
-
-Sicurezza della Confederazione
 
 d.
 
@@ -222,6 +229,8 @@ Art. 11
 Controllo di sicurezza ampliato
 
 1 È eseguito un controllo di sicurezza ampliato nei confronti di:
+
+4
 
 a.
 
@@ -263,7 +272,11 @@ i.
 
 militari conformemente all’articolo 5 previsti per un perfezionamento a ufficiale dell’esercito svizzero;
 
-j.5
+Controlli di sicurezza relativi alle persone
+
+j.6
+
+120.4
 
 militari conformemente all’articolo 5 previsti per una funzione di condotta o
 di stato maggiore nell’esercito svizzero a partire dal livello di capitano oppure come ufficiali specialisti, aiutanti sottufficiali, aiutanti di stato maggiore,
@@ -278,17 +291,7 @@ base a tali dati.
 LMSI e per tale ragione il servizio specializzato intende emanare una decisione
 negativa o una decisione vincolata, esso avvia un controllo di sicurezza ampliato con
 audizione conformemente all’articolo 12.
-5
-
-4
-
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
-
-Controlli di sicurezza relativi alle persone
-
 Art. 12
-
-120.4
 
 Controllo di sicurezza ampliato con audizione
 
@@ -327,20 +330,26 @@ L’autorità competente per l’avvio di un controllo di sicurezza (autorità r
 è:
 a.
 
+6
+
 per gli impiegati dell’Amministrazione federale: l’autorità competente per
 preparare l’assunzione o per l’attribuzione dei compiti;
 
-b.6 per i militari: lo Stato maggiore di condotta dell’esercito (SMCOEs) in seno
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+
+5
+
+120.4
+
+Sicurezza della Confederazione
+
+b.7 per i militari: lo Stato maggiore di condotta dell’esercito (SMCOEs) in seno
 all’Aggruppamento Difesa del DDPS o i comandanti di Grandi Unità, stati
 maggiori di comando, corpi di truppa, centri di competenza, settori «Istruzione e supporto», servizi di perfezionamento della truppa e servizi d’istruzione di base nonché i comandanti/i capi del quartiere generale dell’esercito
 e degli stati maggiori del Consiglio federale per il tramite dello SMCOEs.
-
-6
-7
-
 c.
 
-... 7
+...8
 
 d.
 
@@ -350,15 +359,7 @@ e.
 
 per gli impiegati dei Cantoni: l’autorità competente designata dal Cantone.
 
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
-Abrogata dal n. I dell’O del 7 set. 2005 (RU 2005 4571).
-
-5
-
-120.4
 Art. 14
-
-Sicurezza della Confederazione
 
 Utilizzazione dei moduli relativi ai controlli di sicurezza
 
@@ -400,6 +401,19 @@ ognuna delle persone da interrogare.
 3 L’autorizzazione per la raccolta dei dati è valevole sei mesi e può essere revocata
 
 in qualsiasi momento per scritto dalla persona interessata.
+
+7
+8
+
+6
+
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+Abrogata dal n. I dell’O del 7 set. 2005 (RU 2005 4571).
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
 4 Se la raccolta dei dati non può essere conclusa entro sei mesi, il servizio specializ-
 
 zato chiede alla persona interessata una proroga di sei mesi del termine per la raccolta dei dati.
@@ -414,14 +428,7 @@ compiti o il mandato, l’autorità richiedente ne informa per scritto il serviz
 2 Il servizio specializzato interrompe il controllo di sicurezza e distrugge la docu-
 
 mentazione esistente nonché i dati registrati elettronicamente.
-
-6
-
-Controlli di sicurezza relativi alle persone
-
 Art. 17
-
-120.4
 
 Raccolta dei dati
 
@@ -430,21 +437,21 @@ Raccolta dei dati
 so mediante una procedura di richiamo, nella misura stabilita dalle pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
 a.
 
-al casellario giudiziale informatizzato (VOSTRA)8;
+al casellario giudiziale informatizzato (VOSTRA)9;
 
 b.
 
-al sistema informatizzato di ricerca (RIPOL)9;
+al sistema informatizzato di ricerca (RIPOL)10;
 
 c.
 
 al sistema per il trattamento dei dati relativi alla protezione dello Stato
-(ISIS)10;
+(ISIS)11;
 
 d.
 
 al sistema informatizzato di gestione e indice informatizzato delle persone e
-dei fascicoli (IPAS)11.
+dei fascicoli (IPAS)12.
 
 2 Per rilevare ulteriori dati ai quali non ha il diritto di accedere direttamente, il servizio specializzato può farne richiesta per il tramite degli organi di sicurezza della
 Confederazione oppure alle pertinenti autorità cantonali.
@@ -463,29 +470,10 @@ eseguire anche la consultazione automatizzata dei pertinenti registri e delle pe
 sentanze svizzere all’estero ad accedere a SIBAD per consultare i dati di base delle
 persone controllate, per registrare e inizializzare elettronicamente dati destinati al
 controllo di sicurezza nonché per ricevere le decisioni del servizio specializzato. Le
-autorità richiedenti hanno accesso unicamente ai dati di base delle persone controllate del proprio settore. La consultazione di valutazioni negative o di valutazioni
-vincolate è riservata esclusivamente al servizio specializzato.
-4 Il servizio specializzato può trasmettere le sue decisioni alle autorità di cui al
-
-capoverso 3 per via elettronica.
-Art. 19
-
-Ripetizione del controllo di sicurezza
-
-1 Il controllo di sicurezza è ripetuto al più tardi dopo cinque anni:
-
-8
 9
 10
 11
-
-a.
-
-nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a–e;
-
-b.
-
-nei confronti delle persone di cui all’articolo 12 capoverso 1 lettere a e b.
+12
 
 Cfr. RS 331
 Cfr. RS 172.213.61
@@ -497,6 +485,25 @@ Cfr. RS 361.2
 120.4
 
 Sicurezza della Confederazione
+
+autorità richiedenti hanno accesso unicamente ai dati di base delle persone controllate del proprio settore. La consultazione di valutazioni negative o di valutazioni
+vincolate è riservata esclusivamente al servizio specializzato.
+4 Il servizio specializzato può trasmettere le sue decisioni alle autorità di cui al
+
+capoverso 3 per via elettronica.
+Art. 19
+
+Ripetizione del controllo di sicurezza
+
+1 Il controllo di sicurezza è ripetuto al più tardi dopo cinque anni:
+
+a.
+
+nei confronti delle persone di cui all’articolo 11 capoverso 1 lettere a–e;
+
+b.
+
+nei confronti delle persone di cui all’articolo 12 capoverso 1 lettere a e b.
 
 2 La Cancelleria federale e i singoli dipartimenti designano nel proprio elenco detta-
 
@@ -533,15 +540,17 @@ degli accertamenti.
 2 La persona interessata può visionare in ogni momento il fascicolo relativo al con-
 
 trollo presso il servizio specializzato; sono fatti salvi l’articolo 9 della legge federale
-del 19 giugno 199212 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
-legge federale del 20 dicembre 196813 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
-persona interessata.
-3 La persona interessata può chiedere al servizio specializzato di procedere:
-
-12
-13
 
 8
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+del 19 giugno 199213 sulla protezione dei dati (LPD) nonché gli articoli 27 e 28 della
+legge federale del 20 dicembre 196814 sulla procedura amministrativa (PA). La decisione sui rischi può essere basata unicamente su dati che sono stati resi noti alla
+persona interessata.
+3 La persona interessata può chiedere al servizio specializzato di procedere:
 
 a.
 
@@ -556,14 +565,8 @@ sospetti);
 c.
 
 all’apposizione di una menzione che ne rilevi il carattere contestato.
-RS 235.1
-RS 172.021
-
-Controlli di sicurezza relativi alle persone
 
 Art. 21
-
-120.4
 
 Decisione
 
@@ -611,25 +614,12 @@ Sono competenti per l’assunzione o per l’attribuzione della funzione o dei n
 compiti le autorità seguenti (istanze decisionali):
 a.
 
-per gli impiegati dell’Amministrazione federale: l’autorità incaricata dell’assunzione o dell’attribuzione dei compiti;
-
-b.
-
-per i militari nei confronti dei quali il servizio specializzato ha emesso una
-decisione sui rischi positiva: l’organo incaricato dell’amministrazione o del
-controllo di corpo;
-
-c.14 per i militari nei confronti dei quali il servizio specializzato ha emesso una
-decisione sui rischi negativa, una decisione sui rischi vincolata o una decisione d’accertamento:
-1. per i membri degli stati maggiori del Consiglio federale e del quartiere
-generale dell’esercito: il capo dell’esercito,
-2. per i militari di altri stati maggiori o altre unità e dei settori «Istruzione
-e supporto»: lo SMCOEs, se necessario d’intesa con i comandanti delle
-Forze terrestri o delle Forze aeree nonché con i capi della Base logistica
-
+13
 14
 
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+per gli impiegati dell’Amministrazione federale: l’autorità incaricata dell’assunzione o dell’attribuzione dei compiti;
+RS 235.1
+RS 172.021
 
 9
 
@@ -637,6 +627,19 @@ Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
 
 Sicurezza della Confederazione
 
+b.
+
+per i militari nei confronti dei quali il servizio specializzato ha emesso una
+decisione sui rischi positiva: l’organo incaricato dell’amministrazione o del
+controllo di corpo;
+
+c.15 per i militari nei confronti dei quali il servizio specializzato ha emesso una
+decisione sui rischi negativa, una decisione sui rischi vincolata o una decisione d’accertamento:
+1. per i membri degli stati maggiori del Consiglio federale e del quartiere
+generale dell’esercito: il capo dell’esercito,
+2. per i militari di altri stati maggiori o altre unità e dei settori «Istruzione
+e supporto»: lo SMCOEs, se necessario d’intesa con i comandanti delle
+Forze terrestri o delle Forze aeree nonché con i capi della Base logistica
 dell’esercito, dell’Istruzione superiore dei quadri dell’esercito o della
 Base d’aiuto alla condotta;
 d.
@@ -678,6 +681,16 @@ decisionale e, nel caso di terzi, anche l’impresa o l’organizzazione
 possono, con il consenso scritto della persona interessata, consultarne il fascicolo.
 Possono avere un colloquio con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
 
+15
+
+10
+
+Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4571).
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
 Capitolo 4: Trattamento, utilizzazione e conservazione dei dati
 Art. 25
 
@@ -697,13 +710,6 @@ Utilizzazione dei dati
 
 diversi da quello definito nell’articolo 17; è fatta salva l’utilizzazione nell’ambito di
 un procedimento penale federale contro la persona interessata.
-
-10
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 2 Su comunicazione scritta dell’autorità richiedente, il servizio specializzato trasmet-
 
 te all’Archivio federale i fascicoli relativi ai controlli di sicurezza concernenti persone la cui candidatura non è stata ritenuta. I fascicoli che l’Archivio federale ha
@@ -729,7 +735,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 gennaio 199915 sui controlli di sicurezza relativi alle persone è
+L’ordinanza del 20 gennaio 199916 sui controlli di sicurezza relativi alle persone è
 abrogata.
 Art. 29
 
@@ -739,6 +745,16 @@ Disposizioni transitorie
 
 stato effettuato un nuovo controllo di sicurezza conformemente alle procedure della
 presente ordinanza.
+16
+
+[RU 1999 655]
+
+11
+
+120.4
+
+Sicurezza della Confederazione
+
 2 Le persone che, in seno all’Amministrazione federale o all’esercito, esercitano una
 
 funzione che secondo il diritto anteriore non era soggetta al controllo di sicurezza,
@@ -750,16 +766,7 @@ ordinanza.
 4 Le procedure di controllo avviate prima del 31 dicembre 2001 sono rette dal diritto
 previgente.
 
-15
-
-[RU 1999 655]
-
-11
-
-120.4
 Art. 30
-
-Sicurezza della Confederazione
 
 Entrata in vigore
 
@@ -771,11 +778,11 @@ La presente ordinanza entra in vigore il 1º gennaio 2002.
 
 Controlli di sicurezza relativi alle persone
 
-Allegato 116
+Allegato 117
 (art. 2 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
-il controllo di sicurezza relativo alle persone17
+il controllo di sicurezza relativo alle persone18
 (Stato: aprile 2005)
 
 1. Funzioni generali integrate nei Dipartimenti
@@ -796,8 +803,8 @@ Membri di stati maggiori per le situazioni straordinarie
 Direttori degli aggruppamenti e degli Uffici nonché loro supplenti, con le eccezioni
 seguenti:
 
-16
 17
+18
 
 –
 
@@ -836,6 +843,10 @@ periodicità con la quale dette funzioni sono sottoposte al controllo.
 
 120.4
 
+19
+20
+21
+
 14
 
 Sicurezza della Confederazione
@@ -856,7 +867,7 @@ gli istituti e le aziende indipendenti seguenti:
 
 –
 
-Ufficio federale di metrologia e d’accreditamento
+Ufficio federale di metrologia19
 
 –
 
@@ -896,7 +907,7 @@ Ufficio federale dei trasporti
 
 –
 
-Ufficio federale delle acque e della geologia
+...20
 
 –
 
@@ -908,11 +919,19 @@ Ufficio federale delle comunicazioni
 
 –
 
-Ufficio federale dell’ambiente, delle foreste e del paesaggio
+Ufficio federale dell’ambiente21
 
 –
 
 Ufficio federale dello sviluppo territoriale
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata abrogata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 
 Controlli di sicurezza relativi alle persone
 
@@ -935,7 +954,6 @@ Membri dei servizi diplomatici e dei servizi
 consolari
 Collaboratori dei servizi generali conformemente
 alla descrizione del posto
-
 Dipartimento federale dell’interno
 Unità organizzative
 
@@ -973,22 +991,21 @@ del Dipartimento
 – Ispettorato e compiti speciali
 
 – Risorse
-
-15
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità organizzative
-
-Funzioni
-
 Centro del servizio informatico
 
 Capo CSI e capo supplente
 Capo stato maggiore della pianificazione,
 del controlling e della gestione della qualità
+15
+
+120.4
+
+Unità organizzative
+
+Sicurezza della Confederazione
+
+Funzioni
+
 Controllore
 Responsabile per la gestione della qualità
 Incaricato per la sicurezza informatica
@@ -997,7 +1014,6 @@ Capidivisione e sost
 Capisezione e sost
 Collaboratori tecnici di tutte le sezioni dello stato
 maggiore del personale
-
 Ufficio federale di polizia
 Tutte le unità organizzative
 
@@ -1043,6 +1059,9 @@ Capodivisione principale PGF e sost
 Capo dello Stato maggiore
 Assistenti
 Relatori specializzati
+Traduttori
+Interpreti
+Verbalisti
 
 16
 
@@ -1054,9 +1073,6 @@ Unità organizzative
 
 Funzioni
 
-Traduttori
-Interpreti
-Verbalisti
 Capidivisione
 Capi dei commissariati e sost
 Ufficiali inquirenti
@@ -1101,27 +1117,25 @@ federale di situazione, Uffici centrali, Controlli
 di sicurezza relativi alle persone
 Collaboratori scientifici, tecnici, giuridici e
 di polizia
-
-17
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità organizzative
-
-Funzioni
-
 Servizi
 
 Capodivisione Servizi e sost
 Assistenti
 Capisezione e sost
+17
+
+120.4
+
+Unità organizzative
+
+Sicurezza della Confederazione
+
+Funzioni
+
 Capiservizio e sost
 Responsabili dei servizi e sost
 Collaboratori scientifici, tecnici, giuridici e di
 polizia
-
 Supporto
 
 Capodivisione Supporto e sost
@@ -1815,7 +1829,7 @@ Capocomparto
 Giardinieri di piante da vaso
 Giardinieri paesaggisti
 Fioristi
-Capcomparto
+Capocomparto
 Responsabili per i ricevimenti ufficiali
 Collaboratori immobili di rappresentanza
 Portinai immobili di rappresentanza
@@ -1974,8 +1988,7 @@ nucleare e Servizio di assistenza Energia nucleare
 Quadri della Divisione principale per la sicurezza
 degli impianti nucleari (DSN)
 
-Ufficio federale dell’ambiente,
-delle foreste e del paesaggio
+Ufficio federale dell’ambiente
 Sezione Paesaggio e infrastrutture Caposezione e collaboratori scientifici
 Sezione Sicurezza degli impianti Caposezione e collaboratori scientifici
 Sezione Radiazioni non ionizzanti Caposezione e collaboratori scientifici
@@ -2014,7 +2027,7 @@ informazioni classificate o a zone militari vietate.
 
 Sicurezza della Confederazione
 
-Allegato 218
+Allegato 222
 (art. 2 cpv. 2)
 
 Funzioni dell’esercito per le quali è necessario il controllo
@@ -2070,7 +2083,7 @@ Gr art fort
 
 Tutte
 
-18
+22
 
 30
 
@@ -2224,12 +2237,12 @@ loro funzione, hanno accesso a informazioni, materiali o impianti classificati
 OCSP: art. 11 lett. i e j
 c. Cdt, sost cdt, capo impg, aiut e uff info di tutti i livelli nonché uff SMG
 Tutte (conformemente al pertinente articolo)
-OCSP: art. 10 lett. b e d, 11 lett. b - h
+OCSP: art. 10 lett. b e d, 11 lett. b–h
 d. Titolari di una funzione non figuranti nell’elenco
 Titolari di una funzione non figuranti in questo elenco e che ciononostante sono
 soggetti al controllo sulla base degli articoli 10 o 11 OCSP (conformemente al
 pertinente articolo)
-OCSP: art. 10 lett. b e d, 11 lett. b - h
+OCSP: art. 10 lett. b e d, 11 lett. b–h
 
 33
 
