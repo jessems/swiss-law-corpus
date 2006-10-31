@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-fr-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20061101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 23 mai 2006)
+du 6 octobre 1986 (Etat le 31 octobre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931
@@ -1532,11 +1532,11 @@ a.118 décisions imputables sur les nombres maximums du canton touchant les auto
 
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
 RS 142.513
-Nouvelle teneur selon le ch. 12 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-Nouvelle teneur selon le ch. 12 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
@@ -1884,38 +1884,38 @@ a.
 
 Nombre maximum pour les cantons: 2000
 Zurich
-352
+402
 Berne
-236
+252
 Lucerne
-101
+88
 Uri
-12
+8
 Schwyz
-36
+28
 Obwald
-12
+7
 Nidwald
-10
+9
 Glaris
-18
+10
 Zoug
-30
+36
 Fribourg
-63
+52
 Soleure
-60
+59
 Bâle-Ville
-77
+84
 Bâle-Campagne
-64
+63
 
 b.
 
 Schaffhouse
 Appenzell Rh.-Ext.
 Appenzell Rh.-Int.
-Saint-Gall
+St-Gall
 Grisons
 Argovie
 Thurgovie
@@ -1926,37 +1926,33 @@ Neuchâtel
 Genève
 Jura
 
-25
-22
-6
-106
-69
-123
-59
-76
-165
-75
-60
-124
 19
+11
+3
+121
+51
+136
+52
+91
+158
+65
+45
+133
+17
 
 Nombre maximum pour la Confédération: 2000
 
-2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
+2 Les nombres maximums sont valables du 1er novembre 2006 au 31 octobre 2007.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 20 octobre 2004151 de l’ordonnance du Conseil fédéral pourront être
+modification du 26 octobre 2005 de l’ordonnance du Conseil fédéral151 pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
-4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
-
-Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
-soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
 150
 151
 
-Nouvelle teneur selon le ch. II de l’O du 26 oct. 2005 (RO 2005 4841).
-RO 2004 4389
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4225).
+RO 2005 4841
 
 27
 
@@ -1964,47 +1960,47 @@ RO 2004 4389
 
 Marché du travail et possibilités de travail
 
-Appendice 2152
+Annexe 2152
 (art. 20 et 21)
-1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé
+1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé à
 
-à 5000 au total:
+7000 au total:
 a.
 
-Nombre maximum pour les cantons: 2500
+Nombre maximum pour les cantons: 3500
 Zurich
-235
+706
 Berne
-294
+441
 Lucerne
-120
+154
 Uri
-27
+13
 Schwyz
-51
+50
 Obwald
-37
+13
 Nidwald
-20
+16
 Glaris
-18
+17
 Zoug
-24
+64
 Fribourg
-69
+90
 Soleure
-35
+104
 Bâle-Ville
-37
+146
 Bâle-Campagne
-38
+110
 
 b.
 
 Schaffhouse
 Appenzell Rh.-Ext.
 Appenzell Rh.-Int.
-Saint-Gall
+St-Gall
 Grisons
 Argovie
 Thurgovie
@@ -2015,39 +2011,35 @@ Neuchâtel
 Genève
 Jura
 
-12
-17
-10
-108
-402
-85
-55
-140
-218
-277
 33
-120
-18
+20
+6
+213
+89
+237
+90
+159
+276
+113
+78
+232
+30
 
-Nombre maximum pour la Confédération: 2500
+Nombre maximum pour la Confédération: 3500
 
-2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
+2 Les nombres maximums sont valables du 1er novembre 2006 au 31 octobre 2007.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 20 octobre 2004153 de l’ordonnance du Conseil fédéral pourront être
+modification du 26 octobre 2005 de l’ordonnance du Conseil fédéral153 pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
-4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
-
-Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
-soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
 152
 153
 
 28
 
-Nouvelle teneur selon le ch. II de l’O du 26 oct. 2005 (RO 2005 4841).
-RO 2004 4389
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4225).
+RO 2005 4841
 
 Limitation du nombre des étrangers
 
