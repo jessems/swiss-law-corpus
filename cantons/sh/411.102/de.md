@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.102"
 title: "Verordnung des Erziehungsrates über Zeugnisse und Beförderung der Schülerinnen und Schüler an den Primar- und den Orientierungsschulen"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/73081/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/73082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14458"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ den Kindergärtner und den schulärztlichen Dienst vor dem Unterrichtsbeginn der
 keinen öffentlichen Kindergarten besucht oder halten die Erziehungsberechtigten trotz fehlender Zustimmung der Kindergärtnerin bzw. des
 Kindergärtners oder des schulärztlichen Dienstes an ihrem Gesuch fest, darf ein vorzeitiger Schuleintritt nur bewilligt werden, wenn die
 Schulreife durch den kantonalen schulpsychologischen Dienst festgestellt worden ist. Der vorzeitige Schuleintritt erfolgt in jedem Fall
-provisorisch. Die Probezeit beträgt 11 Wochen. Erfüllt das Kind danach analog von § 13 die Bedingungen nicht oder erweist es sich als sozial
-oder in anderer Beziehung noch nicht schulreif, so hat es die Primarschule zu verlassen und muss wieder den Kindergarten besuchen.
+provisorisch. Die Probezeit beträgt 12 Wochen. Erfüllt das Kind danach analog von § 13 die Bedingungen nicht oder erweist es sich als sozial
+oder in anderer Beziehung noch nicht schulreif, so hat es die Primarschule zu verlassen und muss wieder den Kindergarten besuchen. 5)
 3 Die Schulbehörde kann, auf begründetes Gesuch der Erziehungsberechtigten, den Beginn der Schulpflicht um ein Jahr aufschieben. Nach
 
 Eintritt in die Schule ist, auf begründeten Antrag der Lehrperson oder der Erziehungsberechtigten, bis zum Ende des ersten Schulquartals ein
@@ -171,10 +171,10 @@ Erziehungsberechtigten mit den erforderlichen Berichten bei der Schulbehörde ei
 Bericht des Klassenlehrers bzw. der Klassenlehrerin, des Schularztes oder der Schulärztin und eines Psychologen oder einer Psychologin.
 Stammt der Bericht des Psychologen bzw. der Psychologin nicht vom kantonalen schulpsychologischen Dienst, so ist von diesem eine
 Stellungnahme einzuholen.
-3 Das Überspringen einer Klasse erfolgt in jedem Fall provisorisch. Die Probezeit beträgt 11 Wochen. Erfüllt der Schüler bzw. die Schülerin
+3 Das Überspringen einer Klasse erfolgt in jedem Fall provisorisch. Die Probezeit beträgt 12 Wochen. Erfüllt der Schüler bzw. die Schülerin
 
 danach analog von § 13 oder § 14 Abs. 2 die Bedingungen nicht oder erweist er bzw. sie sich als sozial oder in anderer Beziehung den
-Anforderungen der neuen Klasse nicht gewachsen, so wird er bzw. sie in die vorangehende Klasse zurückversetzt.
+Anforderungen der neuen Klasse nicht gewachsen, so wird er bzw. sie in die vorangehende Klasse zurückversetzt. 5)
 § 17
 Freiwillige Repetition
 
@@ -289,8 +289,7 @@ g) Erziehungsberechtigte.
 Spezialfälle
 1 Ergebnisse von Zuweisungsverfahren aus öffentlichen Schulen anderer Kantone werden für alle Klassen der Orientierungsschule anerkannt.
 2 Zuweisungsempfehlungen für die Sekundarschule betreffend Schüler oder Schülerinnen aus Privatschulen oder aus dem Ausland werden durch
-
-die Übertrittskommission geprüft. In jedem Fall ist eine Probezeit von 11 Wochen zu bestehen.
+die Übertrittskommission geprüft. In jedem Fall ist eine Probezeit von 12 Wochen zu bestehen. 5)
 3 Bei der Beurteilung von Schülern oder Schülerinnen, die im Verlaufe der 5. und 6. Primarklasse einen Klassen- oder Schulwechsel vollzogen
 
 haben, sind beim Zuweisungsentscheid nach Möglichkeit die ehemaligen Klassenlehrer bzw. -lehrerinnen anzuhören.
@@ -446,3 +445,5 @@ Amtsblatt 2003, S. 745
 Oktober 2004 (Amtsblatt 2004, S. 1387).
 4) Fassung gemäss ERB vom 31. Mai 2006, in Kraft getreten am 1. August 2006
 (Amtsblatt 2006, S. 751).
+5) Fassung gemäss ERB vom 25. Oktober 2006, in Kraft getreten am 1.
+November 2006 (Amtsblatt 2006, S. 1489).
