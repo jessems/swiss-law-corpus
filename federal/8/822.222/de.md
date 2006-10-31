@@ -5,21 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)"
 short: "ARV 2"
 lang: "de"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20000101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20000101-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 822.222
 Verordnung
 über die Arbeits- und Ruhezeit der berufsmässigen Führer
-von leichten Personentransportfahrzeugen und schweren
-Personenwagen
+von leichten Personentransportfahrzeugen und
+schweren Personenwagen
 (ARV 2)1
-vom 6. Mai 1981 (Stand am 8. Februar 2000)
+vom 6. Mai 1981 (Stand am 9. Mai 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes2 (SVG),
+gestützt auf die Artikel 56 und 103 des Strassenverkehrsgesetzes vom
+19. Dezember 19582,
 verordnet:
 
 1. Abschnitt: Gegenstand und Begriffe
@@ -28,7 +29,8 @@ Art. 13
 Gegenstand
 
 Diese Verordnung regelt die Arbeits-, Lenk- und Ruhezeit der nicht der Chauffeurverordnung vom 19. Juni 19954 (ARV 1) unterstellten berufsmässigen Führer von
-Motorfahrzeugen zum Personentransport sowie ihre Kontrolle und die Pflichten ihrer Arbeitgeber.
+Motorfahrzeugen zum Personentransport sowie ihre Kontrolle und die Pflichten
+ihrer Arbeitgeber.
 Art. 2
 
 Begriffe
@@ -37,43 +39,37 @@ Begriffe
 
 a.
 
-SVG für das Strassenverkehrsgesetz5 ;
+SVG für das Strassenverkehrsgesetz vom 19. Dezember 1958;
 
-b.6
-
-VTS für die Verordnung vom 19. Juni 19957 über die technischen
-Anforderungen an Strassenfahrzeuge;
-
+b.5 VTS für die Verordnung vom 19. Juni 19956 über die technischen Anforderungen an Strassenfahrzeuge;
 c.
 
-VVV für die Verkehrsversicherungsverordnung vom 20. November 1959 8;
+VVV für die Verkehrsversicherungsverordnung vom 20. November 19597;
 
 d.
 
-VZV für die Verordnung vom 27. Oktober 19769 über die Zulassung von
+VZV für die Verordnung vom 27. Oktober 19768 über die Zulassung von
 Personen und Fahrzeugen zum Strassenverkehr;
 
 AS 1981 480
 1
-Fassung des Tit. gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS
-1998 1188).
+Fassung des Tit. gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 2
 SR 741.01
 3
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 4
 SR 822.221
 5
-SR 741.01
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
 6
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
-7
 SR 741.41
-8
+7
 SR 741.31
-9
+8
 SR 741.51
 
 1
@@ -84,17 +80,16 @@ Arbeitnehmerschutz
 
 e.
 
-UVEK10 für das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation11;
+UVEK9 für das Eidgenössische Departement für Umwelt, Verkehr, Energie
+und Kommunikation10;
 
 f.
 
-Bundesamt für das Bundesamt für Strassen12.
+Bundesamt für das Bundesamt für Strassen11.
 
 2 In dieser Verordnung werden folgende Begriffe verwendet:
 
-a.13 als Führer gilt, wer, sei es auch nur für kurze Zeit, ein Fahrzeug nach
-Artikel 3 Absatz 1 lenkt;
+a.12 als Führer gilt, wer, sei es auch nur für kurze Zeit, ein Fahrzeug nach Artikel 3 Absatz 1 lenkt;
 b.
 
 als selbständigerwerbender Führer gilt, wer in keinerlei Anstellungs- oder
@@ -107,34 +102,24 @@ absteigender Linie und deren Ehegatten sowie seine Stiefkinder;
 
 c.
 
-als Arbeitnehmer gilt, wer nicht selbständigerwerbender Führer ist,
-insbesondere
-wer
-Fahrzeuge
-in
-einem
-Anstellungsoder
-Unterstellungsverhältnis führt;
+als Arbeitnehmer gilt, wer nicht selbständigerwerbender Führer ist, insbesondere wer Fahrzeuge in einem Anstellungs- oder Unterstellungsverhältnis führt;
 
 d.
 
 als Arbeitgeber gilt, wer als Betriebsinhaber oder Vorgesetzter gegenüber
 dem Führer weisungsberechtigt ist;
 
-e.14 als Arbeitszeit gilt die Zeit, während der sich der Arbeitnehmer zur
-Verfügung des Arbeitgebers halten muss; sie umfasst auch die blosse
-Präsenzzeit und die Arbeitspausen von weniger als einer Viertelstunde; zur
-Arbeitszeit zählt ferner die Dauer jeder Erwerbstätigkeit bei einem andern
-Arbeitgeber;
-f.15 als Lenkzeit gilt die Zeit, während der der Führer ein Fahrzeug nach
-Artikel 3 Absatz 1 lenkt;
+e.13 als Arbeitszeit gilt die Zeit, während der sich der Arbeitnehmer zur Verfügung des Arbeitgebers halten muss; sie umfasst auch die blosse Präsenzzeit
+und die Arbeitspausen von weniger als einer Viertelstunde; zur Arbeitszeit
+zählt ferner die Dauer jeder Erwerbstätigkeit bei einem andern Arbeitgeber;
+f.14 als Lenkzeit gilt die Zeit, während der der Führer ein Fahrzeug nach Artikel 3 Absatz 1 lenkt;
 
+9
 10
 11
 12
 13
 14
-15
 
 2
 
@@ -149,18 +134,18 @@ als Vollzugsbehörde gilt die Behörde, die nach kantonalem Recht für die
 Kontrolle auf der Strasse und in den Betrieben zuständig ist (Art. 31 Abs. 1).
 Für die Kontrollaufgaben der Zollorgane gilt Artikel 136 VZV.
 
-Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS
-1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS
-1998 1796).
-Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998 (AS
-1998 1796).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
+Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 1796).
+Ausdruck gemäss Art. 1 Ziff. 22 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 1796).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
 
 Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
 Personentransportfahrzeugen und schweren Personenwagen
@@ -172,74 +157,72 @@ Art. 3
 
 Grundsatz
 
-1
+1 Die Verordnung gilt für die Führer von leichten Motorwagen (Art. 10 Abs. 2 VTS),
 
-Die Verordnung gilt für die Führer von leichten Motorwagen (Art. 10 Abs. 2
-VTS), schweren Personenwagen (Art. 11 Abs. 2 Bst. b VTS) und von Leicht-,
-Klein- und dreirädrigen Motorfahrzeugen (Art. 15 VTS), die für berufsmässige Personentransporte verwendet werden.16
+schweren Personenwagen (Art. 11 Abs. 2 Bst. b VTS), Gesellschaftswagen mit nicht
+mehr als 16 Sitzplätzen ausser dem Führersitz (Art. 11 Abs. 2 Bst. d VTS in Verbindung mit Art. 4 Abs. 2bis ARV 115) und von Leicht-, Klein- und dreirädrigen Motorfahrzeugen (Art. 15 VTS), die für berufsmässige Personentransporte verwendet
+werden.16
+1bis Als berufsmässig gelten Fahrten, die regelmässig von einem Führer oder mit
+einem Fahrzeug durchgeführt werden und mit denen ein wirtschaftlicher Erfolg
+erzielt werden soll. Regelmässig sind Fahrten, wenn sie in Zeitabständen von weniger als 16 Tagen mindestens zweimal durchgeführt werden. Der wirtschaftliche
+Erfolg gilt als gegeben, wenn für die Fahrt ein Fahrpreis zu entrichten ist, der die
+Fahrzeugkosten und den Auslagenersatz des Fahrzeugführers übersteigt.17
+1ter Den berufsmässigen Personentransporten gleichgestellt sind Personentransporte
 
-1bis
-Als berufsmässig gelten Fahrten, die regelmässig von einem Führer oder mit einem Fahrzeug durchgeführt werden und mit denen ein wirtschaftlicher Erfolg erzielt
-werden soll. Regelmässig sind Fahrten, wenn sie in Zeitabständen von weniger als
-16 Tagen mindestens zweimal durchgeführt werden. Der wirtschaftliche Erfolg gilt
-als gegeben, wenn für die Fahrt ein Fahrpreis zu entrichten ist, der die Fahrzeugkosten und den Auslagenersatz des Fahrzeugführers übersteigt.17
-1ter
-
-Den berufsmässigen Personentransporten gleichgestellt sind Personentransporte
 mit Mietfahrzeugen samt Chauffeur.18
+2 Lenkt ein Führer im Ausland ein in der Schweiz immatrikuliertes Fahrzeug, das
 
-2
-
-Lenkt ein Führer im Ausland ein in der Schweiz immatrikuliertes Fahrzeug, das
 ausser dem Führersitz für eine Platzzahl von höchstens acht Personen zum Verkehr
 zugelassen ist, so gilt diese Verordnung, sofern die von der Schweiz ratifizierten
 Übereinkommen nicht strengere Vorschriften vorsehen. Für Führer von Fahrzeugen
 mit mehr als acht Plätzen ausser dem Führersitz gilt die ARV 1.19
-
 3 Führer, die im Ausland immatrikulierte Fahrzeuge in der Schweiz lenken (Führer
 
-ausländischer Fahrzeuge), müssen die Artikel 7–11 und 24 einhalten; vorbehalten
-bleiben internationale Übereinkommen, welche die Schweiz ratifiziert hat. ...20
-4 Für
+ausländischer Fahrzeuge), müssen die Artikel 7–11 einhalten; vorbehalten bleiben
+internationale Übereinkommen, welche die Schweiz ratifiziert hat.20
+4 Für den Arbeitgeber gilt diese Verordnung nur, soweit sie ihm ausdrücklich Pflich-
 
-den Arbeitgeber gilt diese Verordnung nur, soweit sie ihm ausdrücklich
-Pflichten auferlegt.
+ten auferlegt.
 Art. 4
 
 Ausnahmen
 
-1
+1 Die Verordnung gilt nicht für Führer, die berufsmässige Personentransporte durch-
 
-Die Verordnung gilt nicht für Führer, die berufsmässige Personentransporte
-durchführen:
-a.
+führen:
 
+15
 16
 17
 18
 19
 20
 
-mit Fahrzeugen, die zum Kranken- und Verwundetentransport eingerichtet
-und mit den besonderen Warnvorrichtungen (Art. 82 Abs. 2 und 110 Abs. 3
-Bst. a VTS) ausgerüstet sind;
-
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Letzter Satz aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
+SR 822.221
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1701).
+Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+Eingefügt durch Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1701).
 
 3
 
 822.222
-b.
 
 Arbeitnehmerschutz
+
+a.
+
+mit Fahrzeugen, die zum Kranken- und Verwundetentransport eingerichtet
+und mit den besonderen Warnvorrichtungen (Art. 82 Abs. 2 und 110 Abs. 3
+Bst. a VTS) ausgerüstet sind;
+
+b.
 
 mit Fahrzeugen mit einer bauartbedingten Höchstgeschwindigkeit von nicht
 mehr als 30 km/h;
@@ -252,17 +235,15 @@ d.
 
 bei denen der Fahrpreis in anderen Leistungen eingerechnet ist und die Fahrstrecke nicht mehr als 50 km beträgt.21
 
-2 ... 22
-3
+2 ...22
+3 Wird mit einem Fahrzeug nach Artikel 3 Absatz 1 eine Privatfahrt ausgeführt, so
 
-Wird mit einem Fahrzeug nach Artikel 3 Absatz 1 eine Privatfahrt ausgeführt, so
-gelten nur die Artikel 15, 16 und 23. 23
-
+gelten nur die Artikel 15, 16 und 23.23
 4 Die Verordnung gilt nicht für Führer, die der Bundesgesetzgebung über die Arbeit
 
 in Unternehmen des öffentlichen Verkehrs24 unterstehen und nur Transporte ausführen, die von dieser Gesetzgebung erfasst werden. Gilt diese nur für einen Teil ihrer
-Tätigkeit, so darf die gesamte berufliche Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten. Die Kontrollmittel (Art. 14) sind für die gesamte
-berufliche Tätigkeit zu verwenden.
+Tätigkeit, so darf die gesamte berufliche Tätigkeit die in dieser Verordnung festgelegten Grenzen nicht überschreiten. Die Kontrollmittel (Art. 14) sind für die
+gesamte berufliche Tätigkeit zu verwenden.
 
 3. Abschnitt: Arbeitszeit, Lenkzeit, Ruhezeit
 Art. 5
@@ -273,9 +254,8 @@ Wöchentliche Höchstarbeitszeit
 
 Taxibetrieben 53 Stunden.
 2 ...25
-3 Ist
+3 Ist die Arbeitszeit geschichtet, so müssen die Schichten spätestens nach sechs
 
-die Arbeitszeit geschichtet, so müssen die Schichten spätestens nach sechs
 Wochen wechseln, ausser wenn der Arbeitnehmer einer anderen Regelung ausdrücklich zustimmt.
 Art. 6
 
@@ -283,13 +263,9 @@ Art. 6
 
 1 Die wöchentliche Höchstarbeitszeit (Art. 5 Abs. 1 und 2) darf durch Überzeitarbeit
 
-um 4 Stunden überschritten werden. Bei vorübergehenden, ausserordentlichen Betriebsbedürfnissen (z.B. saisonale Schwankungen) sind je Woche 2 weitere Überstunden zulässig. In einem Kalenderjahr dürfen jedoch insgesamt höchstens 208
-Überstunden geleistet werden.
-2 Wurden in einer Woche mehr als 4 Überstunden geleistet, so meldet der Arbeitge-
-
-ber dies der Vollzugsbehörde vierteljährlich, und zwar innerhalb von 14 Tagen nach
-Quartalsende.
-
+um 4 Stunden überschritten werden. Bei vorübergehenden, ausserordentlichen
+Betriebsbedürfnissen (z. B. saisonale Schwankungen) sind je Woche 2 weitere Überstunden zulässig. In einem Kalenderjahr dürfen jedoch insgesamt höchstens
+208 Überstunden geleistet werden.
 21
 22
 23
@@ -298,11 +274,11 @@ Quartalsende.
 
 4
 
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 Aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 SR 822.21/.211
 Aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
 
@@ -311,42 +287,49 @@ Personentransportfahrzeugen und schweren Personenwagen
 
 822.222
 
-3 Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht26 oder
+2 Wurden in einer Woche mehr als 4 Überstunden geleistet, so meldet der Arbeit-
 
+geber dies der Vollzugsbehörde vierteljährlich, und zwar innerhalb von 14 Tagen
+nach Quartalsende.
+3 Die Überzeitarbeit kann durch einen Lohnzuschlag nach Obligationenrecht26 oder
 durch Freizeit von mindestens gleicher Dauer ausgeglichen werden. Ein solcher
 Ausgleich ist innert dreier Monate vorzunehmen, sofern Arbeitgeber und Arbeitnehmer nicht einen längeren Zeitraum vereinbaren; dieser Zeitraum darf in keinem
 Fall länger als zwölf Monate sein.
+
 Art. 7
 
 Tägliche und wöchentliche Höchstlenkzeit
 
-1 Die Lenkzeit zwischen zwei aufeinanderfolgenden täglichen Ruhezeiten (Art. 9)
+1 Die Lenkzeit zwischen zwei aufeinander folgenden täglichen Ruhezeiten (Art. 9)
 
-darf 9 Stunden nicht überschreiten. ... 27
+darf 9 Stunden nicht überschreiten. ...27
 2 Die Lenkzeit innerhalb einer Woche darf höchstens 45 Stunden betragen.
-3 Die
+3 Die tägliche und die wöchentliche Höchstlenkzeit darf auch bei Überzeitarbeit
 
-tägliche und die wöchentliche Höchstlenkzeit darf auch bei Überzeitarbeit
 (Art. 6) nicht überschritten werden.
 Art. 828
 
 Pausen
 
-1
+1 Der Führer hat nach einer Lenkzeit von 4½ Stunden eine Pause von mindestens
 
-Der Führer hat nach einer Lenkzeit von 4½ Stunden eine Pause von mindestens
 45 Minuten einzulegen, sofern er nicht direkt anschliessend eine tägliche Ruhezeit
 oder einen wöchentlichen Ruhetag beginnt. Legt der Führer die Pause vor Ablauf
-von 4½ Stunden Lenkzeit ein, genügen eine Pause von 30 Minuten oder zwei Pausen von je 20 Minuten. Während der Pausen darf der Führer kein Fahrzeug lenken.
+von 4½ Stunden Lenkzeit ein, genügen eine Pause von 30 Minuten oder zwei Pausen
+von je 20 Minuten. Während der Pausen darf der Führer kein Fahrzeug lenken.
+2 Der
 
-2
-
-Der Arbeitnehmer hat spätestens nach einer Arbeitszeit von 5½ Stunden eine Arbeitspause einzulegen, sofern er nicht direkt anschliessend eine tägliche oder wöchentliche Ruhezeit beginnt. Während der Arbeitspausen darf der Arbeitnehmer
+Arbeitnehmer hat spätestens nach einer Arbeitszeit von 5½ Stunden eine
+Arbeitspause einzulegen, sofern er nicht direkt anschliessend eine tägliche oder
+wöchentliche Ruhezeit beginnt. Während der Arbeitspausen darf der Arbeitnehmer
 keine berufliche Tätigkeit ausüben.
 
-3
+3 Arbeitspausen sind wie folgt einzulegen:
 
-Arbeitspausen sind wie folgt einzulegen:
+26
+27
+28
+
 a.
 
 bei einer täglichen Arbeitszeit bis zu 7 Stunden: eine Pause von mindestens
@@ -361,40 +344,33 @@ eine Pause von mindestens 30 Minuten oder zwei Pausen von je mindestens
 c.
 
 bei einer täglichen Arbeitszeit über 9 Stunden: eine Pause von mindestens
-einer Stunde oder zwei Pausen von mindestens je 30 Minuten oder drei
-Pausen von mindestens je 20 Minuten.
-
-4
-
-Der Arbeitnehmer muss die Pausen nach Absatz 3 so verteilen, dass zwischen zwei
-Arbeitspausen oder zwischen einer Arbeitspause und einer täglichen oder wöchentlichen Ruhezeit nicht mehr als 5½ Stunden Arbeitszeit fallen.
-
-26
-27
-28
+einer Stunde oder zwei Pausen von mindestens je 30 Minuten oder drei Pausen von mindestens je 20 Minuten.
 
 SR 220
 Letzter Satz aufgehoben durch Ziff. I der V vom 25. März 1998 (AS 1998 1188).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 
 5
 
 822.222
-Art. 9
 
 Arbeitnehmerschutz
 
+4 Der Arbeitnehmer muss die Pausen nach Absatz 3 so verteilen, dass zwischen zwei
+
+Arbeitspausen oder zwischen einer Arbeitspause und einer täglichen oder wöchentlichen Ruhezeit nicht mehr als 5½ Stunden Arbeitszeit fallen.
+Art. 9
+
 Tägliche Ruhezeit
 
-1 Der Führer muss zu jedem Zeitpunkt seiner beruflichen Tätigkeit 11 der vorange-
+1 Der Führer muss zu jedem Zeitpunkt seiner beruflichen Tätigkeit 11 der voran-
 
-gangenen 24 Stunden als zusammenhängende Ruhezeit verbracht haben. Diese darf
-dreimal je Woche bis auf 9 Stunden verkürzt werden.29
-2
-Der Führer darf innerhalb von 24 Stunden die tägliche Ruhezeit in höchstens drei
+gegangenen 24 Stunden als zusammenhängende Ruhezeit verbracht haben. Diese
+darf dreimal je Woche bis auf 9 Stunden verkürzt werden.29
+2 Der Führer darf innerhalb von 24 Stunden die tägliche Ruhezeit in höchstens drei
+
 Teile unterteilen, sofern:
-
 a.
 
 einer der Zeitabschnitte mindestens 8 Stunden beträgt;
@@ -405,7 +381,7 @@ kein Zeitabschnitt weniger als 1 Stunde beträgt; und
 
 c.
 
-die Ruhezeit insgesamt mindestens 12 Stunden beträgt. 30
+die Ruhezeit insgesamt mindestens 12 Stunden beträgt.30
 
 3 Während der täglichen Ruhezeit darf keine berufliche Tätigkeit ausgeübt werden.
 
@@ -422,18 +398,14 @@ Absatz 2, auf einen Sonntag oder Feiertag fallen; er soll am Wohnort zugebracht
 werden können.
 2 Dem Arbeitnehmer, der zu Sonntagsarbeiten herangezogen werden muss, sind im
 
-Jahr wenigstens 20 Ruhetage an einem Sonntag oder einem Feiertag zu gewähren. 32
-Die 24stündige Ersatzruhe für Sonntagsarbeit ist an einem der sechs Werktage zu
+Jahr wenigstens 20 Ruhetage an einem Sonntag oder einem Feiertag zu gewähren.32
+Die 24-stündige Ersatzruhe für Sonntagsarbeit ist an einem der sechs Werktage zu
 gewähren, die dem betreffenden Sonntag unmittelbar vorausgehen oder folgen; sie
 darf nicht nach 06.00 Uhr beginnen und nicht vor 20.00 Uhr enden. Zwischen zwei
 Ruhetagen dürfen höchstens zwölf Arbeitstage liegen.
-3 Der Ruhetag gilt als an einem Sonntag oder Feiertag bezogen, wenn von den zu-
+3 Der Ruhetag gilt als an einem Sonntag oder Feiertag bezogen, wenn von den
 
-sammenhängenden 24 Stunden mindestens 18 auf den Sonntag oder Feiertag fallen.
-4 Der selbständigerwerbende Führer hat innert zweier Wochen zwei Ruhetage von
-
-mindestens je 24 zusammenhängenden Stunden einzuhalten. Zwischen zwei Ruhetagen dürfen höchstens zwölf Tage mit beruflicher Tätigkeit liegen.
-5 Am Ruhetag (Abs. 1 und 4) darf keine berufliche Tätigkeit ausgeübt werden.
+zusammenhängenden 24 Stunden mindestens 18 auf den Sonntag oder Feiertag fallen.
 
 29
 30
@@ -442,40 +414,47 @@ mindestens je 24 zusammenhängenden Stunden einzuhalten. Zwischen zwei Ruhetagen
 
 6
 
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
+Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998
+(AS 1998 1188).
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
 
 Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
 Personentransportfahrzeugen und schweren Personenwagen
 
-Art. 12
-
 822.222
+
+4 Der selbständigerwerbende Führer hat innert zweier Wochen zwei Ruhetage von
+
+mindestens je 24 zusammenhängenden Stunden einzuhalten. Zwischen zwei Ruhetagen dürfen höchstens zwölf Tage mit beruflicher Tätigkeit liegen.
+5 Am Ruhetag (Abs. 1 und 4) darf keine berufliche Tätigkeit ausgeübt werden.
+
+Art. 12
 
 Wöchentlicher freier Halbtag
 
-1 Der Arbeitnehmer, dessen Arbeitszeit auf mehr als fünf Vormittage und Nachmitta-
+1 Der Arbeitnehmer, dessen Arbeitszeit auf mehr als fünf Vormittage und Nachmit-
 
-ge der Woche verteilt ist, hat neben dem wöchentlichen Ruhetag Anrecht auf
-einen freien Halbtag in der Woche.
+tage der Woche verteilt ist, hat neben dem wöchentlichen Ruhetag Anrecht auf einen
+freien Halbtag in der Woche.
 2 Der Arbeitnehmer kann im Einverständnis mit dem Arbeitgeber die wöchentlichen
 
-freien Halbtage von höchstens vier aufeinanderfolgenden Wochen innert dieser Zeitspanne zusammenhängend beziehen, wenn die Verschiebung der freien Halbtage zu
-keiner Überschreitung der nach Artikel 5 und 6 zulässigen Beanspruchung führt.
+freien Halbtage von höchstens vier aufeinander folgenden Wochen innert dieser
+Zeitspanne zusammenhängend beziehen, wenn die Verschiebung der freien Halbtage
+zu keiner Überschreitung der nach Artikel 5 und 6 zulässigen Beanspruchung führt.
 3 Der wöchentliche freie Halbtag besteht aus 5 zusammenhängenden Stunden zwi-
 
-schen 07.00 und 18.00 Uhr. Werden zwei freie Halbtage zusammengelegt, so umfasst der freie Tag die ganze Zeit von 07.00 bis 18.00 Uhr; dabei muss die tägliche
-Ruhezeit (Art. 9) unmittelbar vorangehen oder folgen.
+schen 07.00 und 18.00 Uhr. Werden zwei freie Halbtage zusammengelegt, so
+umfasst der freie Tag die ganze Zeit von 07.00 bis 18.00 Uhr; dabei muss die tägliche Ruhezeit (Art. 9) unmittelbar vorangehen oder folgen.
 Art. 13
 
 Verbot der Abgeltung
 
-Die tägliche Ruhezeit (Art. 9), der wöchentliche Ruhetag (Art. 11) und der wöchentliche freie Halbtag (Art. 12) dürfen nicht durch Geld oder andere Vergünstigungen abgegolten werden, ausser wenn das Arbeitsverhältnis beendet wird.
+Die tägliche Ruhezeit (Art. 9), der wöchentliche Ruhetag (Art. 11) und der wöchentliche freie Halbtag (Art. 12) dürfen nicht durch Geld oder andere Vergünstigungen
+abgegolten werden, ausser wenn das Arbeitsverhältnis beendet wird.
 
 4. Abschnitt: Kontrollbestimmungen
 Art. 14
@@ -506,20 +485,19 @@ Bedienung des Fahrtschreibers
 
 Fahrtschreiber während seiner beruflichen Tätigkeit ständig in Betrieb halten und so
 bedienen, dass die Lenkzeit, die übrige Arbeitszeit und die Pausen richtig aufgezeichnet werden und für jeden einzelnen Führer zweifelsfrei ersichtlich sind.
-2 Werden mit dem Fahrzeug Privatfahrten ausgeführt, so ist der Fahrtschreiber stän-
-
-dig in Betrieb zu halten; dabei ist die Pausenstellung (Stellung «0» oder «Stuhl») zu
-wählen.33
-33
-
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
 
 7
 
 822.222
 
 Arbeitnehmerschutz
+
+2 Werden
+
+mit dem Fahrzeug Privatfahrten ausgeführt, so ist der Fahrtschreiber
+ständig in Betrieb zu halten; dabei ist die Pausenstellung (Stellung «0» oder «Stuhl»)
+zu wählen. Lässt die Pausenstellung keine eindeutige Unterscheidung zwischen
+privaten und berufsmässigen Fahrten zu, so führt der Führer eine fortlaufende Kontrolle über die von ihm getätigten Privatfahrten.33
 
 3 Der Führer muss den Fahrtschreiber auf Verlangen der Vollzugsbehörde öffnen
 
@@ -531,7 +509,8 @@ Einlageblätter des Fahrtschreibers
 1 Auf dem Fahrzeug sind genügend leere, zum Fahrtschreiber passende Einlageblät-
 
 ter bzw. Wochenbündel mitzuführen; war der Vortag ein Arbeitstag, so ist auch das
-beschriebene Einlageblatt dieses Tages oder eine Kopie davon mitzuführen. Es dürfen nur typengeprüfte Einlageblätter verwendet werden, die für das betreffende Gerät zugelassen sind. Der Führer hat die Blätter sorgfältig aufzubewahren.
+beschriebene Einlageblatt dieses Tages oder eine Kopie davon mitzuführen. Es dürfen nur typengeprüfte Einlageblätter verwendet werden, die für das betreffende
+Gerät zugelassen sind. Der Führer hat die Blätter sorgfältig aufzubewahren.
 2 Für jedes Fahrzeug ist je Tag nur ein Einlageblatt zu verwenden; jedes Einlageblatt
 
 darf nur einmal benützt werden. Leisten mehr als zwei Führer ihre gesamte Tagesarbeit auf dem gleichen, mit einem Eintage-Fahrtschreiber ausgerüsteten Fahrzeug
@@ -546,17 +525,31 @@ Führers in lesbarer Schrift vermerken, ferner Datum, Kontrollschildnummer des
 Fahrzeugs und Kilometerstand vor Beginn der Fahrt. Spätestens bei Arbeitsende ist
 der neue Kilometerstand und das Total der gefahrenen Kilometer zu vermerken; die
 Namen der Führer sind zu berichtigen, wenn Änderungen eingetreten sind.
-4 Beim Wochen-Fahrtschreiber ist das vollständige Wochenbündel
+4 Beim Wochen-Fahrtschreiber ist das vollständige Wochenbündel vor der Über-
 
-vor der Übernahme des Fahrzeugs am ersten Arbeitstag der Woche einzulegen; das erste Blatt
+nahme des Fahrzeugs am ersten Arbeitstag der Woche einzulegen; das erste Blatt
 muss nach Absatz 3 beschriftet sein. Am Ende der laufenden Woche nimmt der Führer das vollständige Bündel aus dem Fahrtschreiber heraus und trägt auf dem ersten
-Blatt des Bündels den neuen Kilometerstand und das Total der gefahrenen Kilometer ein. Gleichzeitig trägt er die Namen auf den übrigen Blättern ein.
+Blatt des Bündels den neuen Kilometerstand und das Total der gefahrenen Kilometer
+ein. Gleichzeitig trägt er die Namen auf den übrigen Blättern ein.
+5 Spezielle Einzel-Einlageblätter dürfen in dafür geeigneten Wochen-Fahrtschreibern
 
-5 Spezielle
+verwendet werden; sie sind nach Absatz 3 zu beschriften. Die Vollzugsbehörde kann
+jedoch im Einzelfall vorschreiben, dass Wochenbündel verwendet werden, sofern
+der Gebrauch einzelner Einlageblätter zu einer unzulänglichen Kontrolle führt. Eine
+solche Verfügung ist dem Betroffenen schriftlich mitzuteilen und zu begründen; dem
+Bundesamt ist eine Kopie zuzustellen.
 
-Einzel-Einlageblätter dürfen in dafür geeigneten Wochen-Fahrtschreibern verwendet werden; sie sind nach Absatz 3 zu beschriften. Die Vollzugsbehörde
-kann jedoch im Einzelfall vorschreiben, dass Wochenbündel verwendet werden, sofern der Gebrauch einzelner Einlageblätter zu einer unzulänglichen Kontrolle führt.
-Eine solche Verfügung ist dem Betroffenen schriftlich mitzuteilen und zu begründen; dem Bundesamt ist eine Kopie zuzustellen.
+33
+
+8
+
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1701).
+
+Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
+Personentransportfahrzeugen und schweren Personenwagen
+
+822.222
 
 6 Wird das Fahrzeug am gleichen Tag von mehr als zwei Führern gelenkt, müssen
 
@@ -566,21 +559,15 @@ sie können ihren Namen mit der zutreffenden Angabe «1» bzw. «2» auch im nic
 grafierten Feld des Einlageblattes eintragen.
 6bis Ist das Fahrzeug mit einem Fahrtschreiber nach Artikel 100 Absatz 2 VTS oder
 einem vom Bundesamt als gleichwertig anerkannten Fahrtschreiber (Art. 222 Abs. 9
-Bst. c VTS) ausgerüstet, so gelten die Bedienungsvorschriften von Artikel 14
-
-8
-
-Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
-Personentransportfahrzeugen und schweren Personenwagen
-
-822.222
-
-ARV 1.34 In diesem Fall gelten ausserdem die Regeln für die Benutzung des Arbeitsbuches nach Artikel 15 ARV 1.35
+Bst. c VTS) ausgerüstet, so gelten an Stelle von Artikel 15 Absätze 1 und 3 sowie
+Artikel 16 die Bedienungsvorschriften der Artikel 14–14d ARV 134. In diesem Fall
+gelten ausserdem die Regeln für die Benutzung des Arbeitsbuches nach Artikel 15
+ARV 1.35
 7 Freiwillige
 
-Vermerke auf den Einlageblättern dürfen die Auswertung nicht er-
+Vermerke auf den Einlageblättern dürfen die Auswertung nicht
 
-schweren.
+erschweren.
 8 Die gebrauchten Einlageblätter und Wochenbündel sind dem Arbeitgeber späte-
 
 stens am ersten Arbeitstag der folgenden Woche abzugeben, bei Fahrten im Ausland
@@ -597,7 +584,8 @@ Vollzugsbehörde auf Verlangen vorweisen und es in leserlicher und unverwischbar
 
 für die Kontrolle erforderlichen Angaben über seine Arbeits-, Lenk- und Ruhezeit
 von Hand einträgt. Das Bundesamt bestimmt den Inhalt, die Anordnung und die
-Grösse des Arbeitsbuches näher. Die Eidgenössische Drucksachen- und Materialzentrale gibt es heraus und stellt es den Kantonen zum Selbstkostenpreis zur Verfügung.
+Grösse des Arbeitsbuches näher. Das Bundesamt für Bauten und Logistik36 gibt es
+heraus und stellt es den Kantonen zum Selbstkostenpreis zur Verfügung.
 3 Der Führer darf gleichzeitig nur ein Arbeitsbuch benützen, auch wenn er bei mehr
 
 als einem Arbeitgeber beschäftigt ist. Das Arbeitsbuch ist persönlich und nicht übertragbar.
@@ -605,25 +593,15 @@ als einem Arbeitgeber beschäftigt ist. Das Arbeitsbuch ist persönlich und nich
 
 unerwartet ein solches Fahrzeug führen, ohne im Besitz eines Arbeitsbuches zu sein,
 hat er dies der Vollzugsbehörde unverzüglich zu melden und das Arbeitsbuch nachträglich auszufüllen.
-5 Arbeitgeber und selbständigerwerbende Führer haben die Arbeitsbücher bei der
-
-Vollzugsbehörde zu beziehen. Der Arbeitgeber hat dem Führer das Arbeitsbuch unentgeltlich abzugeben, mit der Weisung, es vorschriftsgemäss auszufüllen und während der Fahrt immer mitzuführen.
-Art. 18
-
-Führung des Arbeitsbuches
-
-1 Der Führer muss das Titelblatt des Arbeitsbuches sofort nach Erhalt beschriften.
-2 Der Arbeitnehmer trägt jeden Tag die folgenden Angaben in die Rubriken des Wo-
-
-chenblattes ein:
 
 34
 35
+36
 
-Fassung gemäss Ziff. I der V vom 25. März 1998, in Kraft seit 1. Mai 1998 (AS 1998
-1188).
-Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
+SR 822.221
+Eingefügt durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028). Fassung gemäss Ziff. I
+der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1701).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 
 9
 
@@ -631,6 +609,19 @@ Eingefügt durch Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS
 
 Arbeitnehmerschutz
 
+5 Arbeitgeber und selbständigerwerbende Führer haben die Arbeitsbücher bei der
+
+Vollzugsbehörde zu beziehen. Der Arbeitgeber hat dem Führer das Arbeitsbuch
+unentgeltlich abzugeben, mit der Weisung, es vorschriftsgemäss auszufüllen und
+während der Fahrt immer mitzuführen.
+Art. 18
+
+Führung des Arbeitsbuches
+
+1 Der Führer muss das Titelblatt des Arbeitsbuches sofort nach Erhalt beschriften.
+2 Der Arbeitnehmer trägt jeden Tag die folgenden Angaben in die Rubriken des
+
+Wochenblattes ein:
 a.
 
 bei Arbeitsbeginn: die zusammenhängende Ruhezeit vor Arbeitsbeginn und
@@ -668,10 +659,12 @@ b.
 das Fahrzeug am betreffenden Tag bereits von zwei Führern gelenkt worden
 ist.
 
-5 Der Arbeitnehmer, der das Tagesblatt führen muss, trägt jeden Tag bei Arbeitsbe-
+5 Der Arbeitnehmer, der das Tagesblatt führen muss, trägt jeden Tag bei Arbeits-
 
-ginn das Datum, die Kontrollschildnummer und den Kilometerstand des Fahrzeugs
-sowie die zusammenhängende Ruhezeit vor Arbeitsbeginn ein. Die grafischen Eintragungen sind laufend vorzunehmen, und zwar bei Arbeitsbeginn, bei jedem Wechsel der Tätigkeit (Lenkzeit, übrige Arbeitszeit, Pausen und Ruhezeit) sowie bei Arbeitsende. Pausen von weniger als 15 Minuten müssen nicht eingetragen werden.
+beginn das Datum, die Kontrollschildnummer und den Kilometerstand des Fahrzeugs sowie die zusammenhängende Ruhezeit vor Arbeitsbeginn ein. Die grafischen
+Eintragungen sind laufend vorzunehmen, und zwar bei Arbeitsbeginn, bei jedem
+Wechsel der Tätigkeit (Lenkzeit, übrige Arbeitszeit, Pausen und Ruhezeit) sowie bei
+Arbeitsende. Pausen von weniger als 15 Minuten müssen nicht eingetragen werden.
 Nach Arbeitsende trägt er die Gesamtdauer jeder Tätigkeitsgruppe und den neuen
 Kilometerstand ein und unterschreibt das Blatt.
 6 Der selbständigerwerbende Führer, der das Tagesblatt führen muss, trägt jeden Tag
@@ -683,21 +676,8 @@ der beruflichen Tätigkeit trägt er die Gesamtdauer der Lenkzeit und den neuen 
 7 Spätestens am ersten Arbeitstag der folgenden Woche, bei Fahrten im Ausland
 
 nach der Rückkehr in die Schweiz, muss der Führer die vollständig ausgefüllten
-Wochen- und Tagesblätter des Arbeitsbuches (perforierte Originale), allfällige betriebsinterne Tagesrapporte und Kontrollkarten (Art. 19 Abs. 1 und 25 Abs. 4) dem
-Arbeitgeber abgeben.
-8 Das Arbeitsbuch ist dem Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt
+Wochen- und Tagesblätter des Arbeitsbuches (perforierte Originale), allfällige
 
-sind oder wenn das Arbeitsverhältnis beendigt wird.
-9 Im übrigen ist die «Anleitung zur Führung des Arbeitsbuches» des Bundesamtes zu
-
-beachten, die zusammen mit dem Arbeitsbuch abgegeben wird.
-Art. 19
-
-Befreiung von der Führung des Arbeitsbuches
-
-1 Die Vollzugsbehörde kann Führer, welche die geleistete Arbeitszeit sowie die nach
-
-Artikel 18 Absätze 2 und 3 erforderlichen Angaben täglich in betriebsinterne Tagesrapporte eintragen, vom Ausfüllen der Wochenblätter des Arbeitsbuches befreien;
 10
 
 Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
@@ -705,23 +685,41 @@ Personentransportfahrzeugen und schweren Personenwagen
 
 822.222
 
-die Befreiungsverfügung enthält den Hinweis, dass in den Fällen von Artikel 18 Absatz 4 das Tagesblatt auszufüllen ist. Die Befreiungsverfügung wird auf den Namen
-des Führers ausgestellt und auf zwei Jahre befristet; sie kann verlängert werden,
-wenn die betriebsinternen Tagesrapporte eine einwandfreie Kontrolle gewährleisten.
-2 Der Führer muss die Befreiungsverfügung nach Absatz 1 zusammen mit dem Ar-
+betriebsinterne Tagesrapporte und Kontrollkarten (Art. 19 Abs. 1 und 25 Abs. 4)
+dem Arbeitgeber abgeben.
+8 Das Arbeitsbuch ist dem Arbeitgeber zurückzugeben, wenn alle Blätter ausgefüllt
 
-beitsbuch mitführen, ebenso die betriebsinternen Tagesrapporte der laufenden Woche oder Doppel davon.
-3 Die Vollzugsbehörde kann einen Führer, dessen berufliche Tätigkeit sich nach ei-
+sind oder wenn das Arbeitsverhältnis beendigt wird.
+9 Im Übrigen ist die «Anleitung zur Führung des Arbeitsbuches» des Bundesamtes
 
-nem täglich gleichbleibenden Stundenplan richtet, der Verletzungen dieser Verordnung ausschliesst, vom Ausfüllen der Tages- und Wochenblätter des Arbeitsbuches
-befreien; die Befreiungsverfügung enthält den Hinweis, dass das Tagesblatt auszufüllen ist, wenn der Fahrtschreiber nicht funktioniert (Art. 18 Abs. 4 Bst. a). Vor der
-Befreiung prüft die Vollzugsbehörde anhand der Fahrtschreiber-Einlageblätter, ob
-der vom Gesuchsteller angegebene Stundenplan eingehalten worden ist. Die Befreiungsverfügung enthält den Stundenplan, wird auf den Namen des Führers ausgestellt
-und auf ein Jahr befristet; sie darf nicht erneuert werden, wenn während der abgelaufenen Befreiungsperiode mehr als 20 Fahrten ausserhalb des Stundenplanes
-durchgeführt worden sind.
-4 Der Führer muss die Befreiungsverfügung nach Absatz 3 zusammen mit dem Ar-
+zu beachten, die zusammen mit dem Arbeitsbuch abgegeben wird.
+Art. 19
 
-beitsbuch mitführen.
+Befreiung von der Führung des Arbeitsbuches
+
+1 Die Vollzugsbehörde kann Führer, welche die geleistete Arbeitszeit sowie die nach
+
+Artikel 18 Absätze 2 und 3 erforderlichen Angaben täglich in betriebsinterne Tagesrapporte eintragen, vom Ausfüllen der Wochenblätter des Arbeitsbuches befreien;
+die Befreiungsverfügung enthält den Hinweis, dass in den Fällen von Artikel 18
+Absatz 4 das Tagesblatt auszufüllen ist. Die Befreiungsverfügung wird auf den
+Namen des Führers ausgestellt und auf zwei Jahre befristet; sie kann verlängert
+werden, wenn die betriebsinternen Tagesrapporte eine einwandfreie Kontrolle
+gewährleisten.
+2 Der Führer muss die Befreiungsverfügung nach Absatz 1 zusammen mit dem
+
+Arbeitsbuch mitführen, ebenso die betriebsinternen Tagesrapporte der laufenden
+Woche oder Doppel davon.
+3 Die Vollzugsbehörde kann einen Führer, dessen berufliche Tätigkeit sich nach
+
+einem täglich gleich bleibenden Stundenplan richtet, der Verletzungen dieser Verordnung ausschliesst, vom Ausfüllen der Tages- und Wochenblätter des Arbeitsbuches befreien; die Befreiungsverfügung enthält den Hinweis, dass das Tagesblatt
+auszufüllen ist, wenn der Fahrtschreiber nicht funktioniert (Art. 18 Abs. 4 Bst. a).
+Vor der Befreiung prüft die Vollzugsbehörde anhand der Fahrtschreiber-Einlageblätter, ob der vom Gesuchsteller angegebene Stundenplan eingehalten worden ist.
+Die Befreiungsverfügung enthält den Stundenplan, wird auf den Namen des Führers
+ausgestellt und auf ein Jahr befristet; sie darf nicht erneuert werden, wenn während
+der abgelaufenen Befreiungsperiode mehr als 20 Fahrten ausserhalb des Stundenplanes durchgeführt worden sind.
+4 Der Führer muss die Befreiungsverfügung nach Absatz 3 zusammen mit dem
+
+Arbeitsbuch mitführen.
 5 Das Bundesamt kann Weisungen erlassen über die Bewilligung betriebsinterner
 
 Tagesrapporte und Stundenpläne nach den Absätzen 1 und 3.
@@ -735,6 +733,13 @@ Notfälle
 1 Der Führer darf in Notfällen, wie bei höherer Gewalt oder zur Hilfeleistung, von
 
 den Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–12) soweit abweichen, als die Notsituation es tatsächlich erfordert und es mit der Verkehrssicherheit
+
+11
+
+822.222
+
+Arbeitnehmerschutz
+
 vereinbar ist. Grund und Umfang der Abweichung sind im Arbeitsbuch sowie in der
 Aufstellung über die Arbeits-, Lenk- und Ruhezeit (Art. 21) einzutragen.
 2 Abweichungen wegen Notfällen muss der Führer möglichst bald, spätestens aber
@@ -744,20 +749,15 @@ Art. 21
 
 Aufstellung über die Arbeits-, Lenk- und Ruhezeit
 
-1 Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Einla-
+1 Der Arbeitgeber überwacht laufend anhand der verfügbaren Unterlagen, wie Ein-
 
-geblätter und Wochenbündel des Fahrtschreibers, Wochen- und Tagesblätter der Arbeitsbücher, allfällige betriebsinterne Tagesrapporte und Kontrollkarten (Art. 19
+lageblätter und Wochenbündel des Fahrtschreibers, Wochen- und Tagesblätter der
+Arbeitsbücher, allfällige betriebsinterne Tagesrapporte und Kontrollkarten (Art. 19
 Abs. 1, Art. 25 Abs. 4), ob die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit
 (Art. 5–12) eingehalten worden sind. Er hält dazu für jeden Führer folgende Angaben in einer Aufstellung fest:
 a.
 
 die Dauer der täglichen Lenkzeit;
-
-11
-
-822.222
-
-Arbeitnehmerschutz
 
 b.
 
@@ -780,12 +780,12 @@ allfällige Beanspruchungen bei andern Arbeitgebern.
 
 fung der Fahrtschreiber-Aufzeichnungen offensichtlich weniger als 7 Stunden betragen hat, ist in der Aufstellung kein Eintrag der Lenkzeit erforderlich; es genügt,
 diese bei der Ermittlung der täglichen Arbeitszeit (Abs. 1 Bst. b) einzubeziehen.
-3 Für selbständigerwerbende Führer genügt in der Aufstellung die Angabe der tägli-
+3 Für selbständigerwerbende Führer genügt in der Aufstellung die Angabe der täg-
 
-chen Lenkzeit und des wöchentlichen Ruhetages; Absatz 2 gilt sinngemäss.
-4 Für Führer, die nach Artikel 19 Absatz 3 von der Führung des Arbeitsbuches be-
+lichen Lenkzeit und des wöchentlichen Ruhetages; Absatz 2 gilt sinngemäss.
+4 Für Führer, die nach Artikel 19 Absatz 3 von der Führung des Arbeitsbuches
 
-freit sind, genügt ein Doppel der Befreiungsverfügung als Aufstellung. Die Dauer
+befreit sind, genügt ein Doppel der Befreiungsverfügung als Aufstellung. Die Dauer
 einer allfälligen Überschreitung der wöchentlichen Arbeitszeit, die in der Verfügung
 angegeben ist, muss jedoch schriftlich festgehalten werden.
 5 Am Ende der Woche muss die Aufstellung nach den Absätzen 1 und 3 für die vor-
@@ -806,6 +806,13 @@ Der Führer muss dem Arbeitgeber rechtzeitig melden, wenn dies nicht möglich is
 
 Arbeits-, Lenk- und Ruhezeit (Art. 5–12) einhält, die Kontrollmittel (Art. 15–19)
 vorschriftsgemäss führt und ihm rechtzeitig abgibt.
+12
+
+Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
+Personentransportfahrzeugen und schweren Personenwagen
+
+822.222
+
 3 Der Arbeitgeber muss dem Führer das Arbeitsbuch sowie die für den Fahrtschrei-
 
 ber erforderlichen Schlüssel und Einlageblätter zur Verfügung stellen. Der Führer
@@ -824,14 +831,6 @@ für die Anwendung der Verordnung und für die Kontrolle erforderlich sind.
 2 Arbeitgeber und selbständigerwerbende Führer müssen der Vollzugsbehörde den
 
 Zutritt zum Betrieb und die nötigen Abklärungen gestatten.
-
-12
-
-Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
-Personentransportfahrzeugen und schweren Personenwagen
-
-822.222
-
 3 Arbeitgeber und selbständigerwerbende Führer müssen am Geschäftssitz während
 
 zweier Jahre aufbewahren:
@@ -845,13 +844,14 @@ die Einlageblätter und Wochenbündel des Fahrtschreibers (Art. 16);
 
 c.
 
-die Wochen- und Tagesblätter des Arbeitsbuches und die ausgefüllten Arbeitsbücher (Art. 18);
+die Wochen- und Tagesblätter des Arbeitsbuches und die ausgefüllten
+Arbeitsbücher (Art. 18);
 
 d.
 
-allfällige betriebsinterne Tagesrapporte (Art. 19 Abs. 1), Kontrollkarten (Art.
-25 Abs. 4), Bewilligungen (Art. 16 Abs. 2) und Befreiungsverfügungen (Art.
-19 Abs. 1 und 3).
+allfällige betriebsinterne Tagesrapporte (Art. 19 Abs. 1), Kontrollkarten
+(Art. 25 Abs. 4), Bewilligungen (Art. 16 Abs. 2) und Befreiungsverfügungen
+(Art. 19 Abs. 1 und 3).
 
 4 Zweigniederlassungen, die Fahrzeuge selbständig einsetzen, bewahren diese Doku-
 
@@ -859,7 +859,7 @@ mente an ihrem Sitz auf.
 5 Die Dokumente sind der Vollzugsbehörde auf Verlangen vorzuweisen oder einzu-
 
 senden.
-Art. 2436
+Art. 2437
 
 5. Abschnitt: Sonderbestimmungen
 Art. 25
@@ -870,24 +870,13 @@ Taxiführer
 
 kel 5, 6, 8, 9, 11, 12, 17, 18 und 21 andere Bestimmungen erlassen und diese auch
 für selbständigerwerbende Taxiführer anwendbar erklären. Sie können diese Zuständigkeit an die Gemeinden delegieren.
-2 Die kantonalen oder kommunalen Bestimmungen müssen dem Bund zur Genehmi-
-
-gung unterbreitet werden.37 Die Genehmigung darf nur erteilt werden, wenn die Beanspruchung der Taxiführer aufgrund solcher Bestimmungen gesamthaft nicht
-grösser ist als bei Einhaltung der in dieser Verordnung festgelegten Höchstgrenzen
-und wenn die vorgesehene Kontrolle wirksam ist.
-3 Die Kantone überwachen den Vollzug der kommunalen Bestimmungen.
-4 Die
-
-Kantone können anordnen, dass die Taxiführer anstelle des Arbeitsbuches
-(Art. 17 und 18) Kontrollkarten führen, die von aussen sichtbar an der Windschutzscheibe der Fahrzeuge anzubringen sind. Die Kontrollkarten müssen die wesentlichen Angaben des Arbeitsbuches enthalten und bedürfen der Genehmigung des
-Bundesamtes.
-
-36
+2 ...38
 37
+38
 
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
-Fassung gemäss Anhang Ziff. 13 der V vom 30. Jan. 1991 über die Genehmigung
-kantonaler Erlasse durch den Bund (SR 172.068).
+Aufgehoben durch Ziff. I der V vom 29. März 2006, mit Wirkung seit 1. Nov. 2006
+(AS 2006 1701).
 
 13
 
@@ -895,14 +884,19 @@ kantonaler Erlasse durch den Bund (SR 172.068).
 
 Arbeitnehmerschutz
 
-Art. 2638
+3 Die Kantone überwachen den Vollzug der kommunalen Bestimmungen.
+4 Die Kantone können anordnen, dass die Taxiführer anstelle des Arbeitsbuches
+
+(Art. 17 und 18) Kontrollkarten führen, die von aussen sichtbar an der Windschutzscheibe der Fahrzeuge anzubringen sind. Die Kontrollkarten müssen die wesentlichen Angaben des Arbeitsbuches enthalten und bedürfen der Genehmigung des
+Bundesamtes.
+Art. 2639
 Art. 27
 
 Führer im Nebenberuf
 
-1 Die Bestimmungen für Arbeitnehmer gelten sinngemäss für Führer, deren berufli-
+1 Die Bestimmungen für Arbeitnehmer gelten sinngemäss für Führer, deren beruf-
 
-che Tätigkeit nur teilweise dieser Verordnung untersteht (Führer im Nebenberuf).
+liche Tätigkeit nur teilweise dieser Verordnung untersteht (Führer im Nebenberuf).
 2 Der Arbeitgeber, der Führer im Nebenberuf einsetzt, muss sich vergewissern, dass
 
 ihre gesamte berufliche Tätigkeit im Haupt- und Nebenberuf die in der Verordnung
@@ -922,7 +916,12 @@ Strafbestimmungen
 1 Wer die Bestimmungen über die Arbeits-, Lenk- und Ruhezeit (Art. 5–13) verletzt,
 
 wird mit Haft oder mit Busse bestraft.
-2 Wer die Kontrollbestimmungen (Art. 15–23) verletzt, insbesondere wer: 39
+2 Wer die Kontrollbestimmungen (Art. 15–23) verletzt, insbesondere wer:40
+
+39
+40
+
+14
 
 a.
 
@@ -939,34 +938,24 @@ der Aufstellung über die Arbeit, Lenk- und Ruhezeit, im Arbeitsbuch oder
 im Verzeichnis der Führer, wahrheitswidrige oder unvollständige Angaben
 macht oder ihre Lesbarkeit erschwert,
 
-d.
-
-die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
-Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen
-Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt,
-wird mit Haft oder mit Busse bestraft.
-
-3 Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten
-
-oder anzuwendenden Vorschriften verletzt, wird mit Haft oder mit Busse bestraft.40
-
-38
-39
-40
-
-14
-
 Aufgehoben durch Ziff. I der V vom 19. Juni 1995 (AS 1995 4028).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
-Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995 (AS 1995
-4028).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
 
 Arbeits- und Ruhezeit der berufsmässigen Führer von leichten
 Personentransportfahrzeugen und schweren Personenwagen
 
+d.
+
 822.222
 
+die Vollzugsbehörde in ihrer Kontrolltätigkeit behindert, den Zutritt zum
+Betrieb, die Herausgabe der Kontrolldokumente oder die notwendigen Auskünfte verweigert oder ihr wahrheitswidrige Angaben erteilt,
+wird mit Haft oder mit Busse bestraft.
+
+3 Wer die nach den Sonderbestimmungen (Art. 25 und 27) bestehenden Pflichten
+
+oder anzuwendenden Vorschriften verletzt, wird mit Haft oder mit Busse bestraft.41
 4 Der Arbeitgeber, der eine nach dieser Verordnung strafbare Handlung eines Füh-
 
 rers veranlasst oder nicht nach seinen Möglichkeiten verhindert hat, untersteht der
@@ -992,9 +981,9 @@ Art. 31
 
 Aufgaben der Kantone
 
-1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug zu-
+1 Die Kantone vollziehen diese Verordnung. Sie bezeichnen die für den Vollzug
 
-ständigen Behörden und erstatten dem Bundesamt alle zwei Jahre Bericht.
+zuständigen Behörden und erstatten dem Bundesamt alle zwei Jahre Bericht.
 2 Die Vollzugsbehörde führt auf der Strasse und in den Betrieben Kontrollen durch.
 3 Die
 
@@ -1007,22 +996,11 @@ Immatrikulationskanton die zur Betriebskontrolle zuständige Behörde.
 
 Geschäftssitz oder eine Zweigniederlassung haben und Fahrzeuge nach Artikel 3
 einsetzen. Sie führt eine Liste der jedem Betrieb abgegebenen Arbeitsbücher.
-5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verord-
 
-nung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen. Trifft sie auf Anzeige hin keine oder ungenügende Vorkehren, so kann die übergeordnete Behörde und nötigenfalls das Bundesamt angerufen werden.
-Art. 3241
-
-Aufgaben des Bundes
-
-1 Das Bundesamt übt die Oberaufsicht über den Vollzug der Verordnung durch die
-
-Kantone aus; es kann den Vollzugsbehörden im Einzelfall Weisungen erteilen und
-aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
 41
 
-Fassung gemäss Anhang Ziff. 13 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
-172.217.1).
+Fassung gemäss Ziff. I der V vom 19. Juni 1995, in Kraft seit 1. Okt. 1995
+(AS 1995 4028).
 
 15
 
@@ -1030,15 +1008,25 @@ Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (SR
 
 Arbeitnehmerschutz
 
-2 Das
+5 Die Vollzugsbehörde ist verpflichtet, Anzeigen wegen Nichtbefolgung der Verord-
 
-UVEK kann generelle Weisungen für den Vollzug dieser Verordnung
-erlassen.
+nung zu prüfen und, falls sie begründet sind, die notwendigen Massnahmen zu treffen. Trifft sie auf Anzeige hin keine oder ungenügende Vorkehren, so kann die übergeordnete Behörde und nötigenfalls das Bundesamt angerufen werden.
+Art. 3242
+
+Aufgaben des Bundes
+
+1 Das Bundesamt übt die Oberaufsicht über den Vollzug der Verordnung durch die
+
+Kantone aus; es kann den Vollzugsbehörden im Einzelfall Weisungen erteilen und
+aus zwingenden Gründen Abweichungen von einzelnen Bestimmungen gestatten.
+2 Das UVEK kann generelle Weisungen für den Vollzug dieser Verordnung erlas-
+
+sen.
 Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Januar 196642 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
+Die Verordnung vom 18. Januar 196643 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer wird aufgehoben.
 Art. 34
 
 Inkrafttreten
@@ -1047,6 +1035,11 @@ Diese Verordnung tritt am 1. September 1981 in Kraft.
 
 42
 
+43
+
 16
 
+Fassung gemäss Anhang Ziff. 13 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(SR 172.217.1).
 [AS 1966 39, 1969 793 Art. 36 Ziff. 2, 1973 948, 1975 375]
