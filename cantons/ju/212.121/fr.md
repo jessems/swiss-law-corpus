@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "212.121"
 title: "Décret sur le service de l'état civil"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/46831/fr"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/46833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8803"
 format: "pdf"
 ---
@@ -27,13 +27,14 @@ Principe
 
 Article premier L'activité liée à l'état civil est une tâche relevant du Canton.
 
-Arrondissements
+Arrondissement
 
-Art. 2 1 Le territoire cantonal est divisé en trois arrondissements de l'état civil.
+Art. 2 1 Le territoire cantonal forme un seul et unique arrondissement de l'état
+civil.9)
 2
 
-Chaque district forme un arrondissement.
-
+Pour la préparation du mariage, l'officier de l'état civil se déplace, sur
+demande, à Porrentruy ou à Saignelégier.9)
 3
 
 Pour la célébration du mariage, l'officier de l'état civil se déplace dans la
@@ -42,25 +43,29 @@ par le Service de l'état civil et des habitants.
 Office de l'état
 civil
 
-Art. 3 1 Chaque arrondissement est pourvu d'un office de l'état civil.
+Art. 39) 1 L'arrondissement est pourvu d'un office de l'état civil.
 2
 
-Les offices sont rattachés administrativement au Service de l'état civil et des
-habitants.
-SECTION 2 : Office de l'état civil
-Personnel
+L'office de l'état civil a son siège à Delémont.
 
-Art. 4 Chaque office de l'état civil est doté du personnel nécessaire à
-l'exécution des tâches qui lui incombent.
+Il est rattaché administrativement au Service de l'état civil et des habitants.
 
-Chef de l'office,
-suppléant
-
-Art. 5 Le Gouvernement désigne parmi les officiers de l'état civil le chef de
-l'office ainsi qu'un suppléant.
 1
 
 212.121
+
+SECTION 2 : Office de l'état civil
+Personnel
+
+Art. 49) L'office de l'état civil est doté du personnel nécessaire à l'exécution
+des tâches qui lui incombent.
+
+Chef de l'office,
+remplaçant
+
+Art. 59) Le Gouvernement désigne parmi les officiers de l'état civil le chef de
+l'office et son remplaçant.
+
 Statut
 
 Art. 6 1 Les officiers de l'état civil et les autres employés de l'office ont le
@@ -70,6 +75,7 @@ statut de fonctionnaires.
 Leurs rapports de service sont régis par la loi sur le statut des magistrats,
 fonctionnaires et employés de la République et Canton du Jura4), sous
 réserve de la législation fédérale.
+
 Eligibilité
 
 Art. 7 Tout citoyen suisse qui a l'exercice des droits civils peut être nommé
@@ -79,9 +85,9 @@ fédérale.
 Formation et
 examen
 
-Art. 8 1 L'officier de l'état civil est nommé sous réserve de la réussite, dans
-l'année qui suit sa nomination, d'un examen portant sur les connaissances
-professionnelles nécessaires à l'exercice de ses fonctions.
+Art. 8 1 L'officier de l'état civil est nommé sous réserve de la réussite, au plus
+tard trois ans après sa nomination, de l'examen en vue de l'obtention du
+certificat fédéral d'officier de l'état civil.9)
 2
 
 Le Service de l'état civil et des habitants organise les cours de formation et
@@ -90,14 +96,25 @@ Tâches des
 officiers de l'état
 civil
 
-Art. 9 Les officiers de l'état civil tiennent les registres prévus par le droit
-fédéral, reçoivent les déclarations relatives à l'état civil, établissent les
+Art. 99) 1 Les officiers de l'état civil enregistrent les données relatives à l'état
+civil dans la banque de données centrale Infostar, selon le droit fédéral. Ils
+reçoivent les déclarations relatives à l'état civil, établissent les
 communications et délivrent les extraits, dirigent la procédure préparatoire du
 mariage et célèbrent les mariages.
+2
+
+Lorsque les faits à enregistrer ou une procédure de mariage ont un lien avec
+un Etat étranger, les actes produits sont soumis à l'examen de l'autorité
+cantonale de surveillance.
 
 Langue officielle
 
-Art. 10 1 Les registres sont tenus en langue française.
+Art. 10 1 La langue officielle de l'état civil cantonal est le français.9)
+
+2
+
+212.121
+
 2
 
 Sur requête préalable, les extraits et les communications adressés aux
@@ -122,9 +139,7 @@ surveillance.
 3
 
 Le Gouvernement est l'autorité compétente en matière disciplinaire.
-2
 
-212.121
 Service de l'état
 civil et des
 habitants
@@ -150,8 +165,12 @@ prononce les peines prévues par la législation fédérale, à l'exception de l
 révocation;
 b) il soumet au Tribunal cantonal les propositions de révocation d'officiers de
 l'état civil.
-SECTION 4 : Procédure préparatoire et célébration du mariage
 
+3
+
+212.121
+
+SECTION 4 : Procédure préparatoire et célébration du mariage
 Compétence
 
 Art. 16 Les officiers de l'état civil sont seuls compétents pour exécuter la
@@ -177,10 +196,6 @@ Poursuite pénale
 Art. 19 La violation de l'obligation de déclarer (art. 40 CC) est poursuivie
 pénalement conformément aux dispositions du Code de procédure pénale5).
 
-3
-
-212.121
-
 Dispositions
 complémentaires
 
@@ -202,6 +217,11 @@ Art. 22 1 Le décret du 25 avril 1985 sur le service de l'état civil est abrog�
 
 Il demeure applicable aux officiers de l'état civil mis au bénéfice d'une
 autorisation selon l'article 21.
+
+4
+
+212.121
+
 Modification
 
 Art. 23 Le décret d'organisation du Gouvernement et de l'administration
@@ -224,26 +244,25 @@ Le vice-chancelier : Jean-Claude Montavon
 
 Approuvé par le Département fédéral de justice et police le 29 janvier 2003
 
-4
-
-212.121
-
 1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
 
 RS 210
 RS 211.112.1
-3)
 RSJU 211.1
-4)
 RSJU 173.11
-5)
 RSJU 321.1
-6)
 RSJU 172.111
-7)
 Texte inséré dans ledit décret
-8) er
-1 janvier 2003
-2)
+1er janvier 2003
+Nouvelle teneur selon le ch. l du décret du 20 septembre 2006, en vigueur depuis le
+1er novembre 2006
 
 5
