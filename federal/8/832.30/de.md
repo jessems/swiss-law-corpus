@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968"
 title: "Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV)"
 short: "VUV"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20030101-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1968_1968_1968/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1968_1968_1968-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ und Berufskrankheiten
 832.30
 
 (Verordnung über die Unfallverhütung [VUV])
-vom 19. Dezember 1983 (Stand am 24. Dezember 2002)
+vom 19. Dezember 1983 (Stand am 24. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001 über den
 Allgemeinen Teil des Sozialversicherungsrechts (ATSG),
-die Artikel 81–88 des Bundesgesetzes vom 20. März 19812 über die Unfallversicherung (Gesetz/UVG)
+die Artikel 81–88 des Bundesgesetzes vom 20. März 19812 über die
+Unfallversicherung (Gesetz/UVG)
 sowie auf Artikel 40 des Arbeitsgesetzes vom 13. März 19643 (ArG),4
 verordnet:
 
@@ -38,8 +39,9 @@ Grundsatz
 
 Schweiz Arbeitnehmer beschäftigen.5
 2 Ein Betrieb im Sinne dieser Verordnung liegt vor, wenn ein Arbeitgeber dauernd
-oder vorübergehend einen oder mehrere Arbeitnehmer beschäftigt, unabhängig davon, ob feste Einrichtungen oder Anlagen vorhanden sind.
 
+oder vorübergehend einen oder mehrere Arbeitnehmer beschäftigt, unabhängig
+davon, ob feste Einrichtungen oder Anlagen vorhanden sind.
 Art. 2
 
 Ausnahmen
@@ -90,12 +92,12 @@ c.
 
 Kernanlagen hinsichtlich der nuklearen Sicherheit, der Sicherung und des
 technischen Strahlenschutzes sowie – hinsichtlich des technischen Strahlenschutzes – Betriebe, für die nach der Verordnung vom 30. Juni 19767 über
-den Strahlenschutz das Bundesamt für Gesundheit8 als Kontrollinstanz vorgesehen ist;
+den Strahlenschutz das Bundesamt für Gesundheit (Bundesamt) als Kontrollinstanz vorgesehen ist;
 
 d.
 
 Betriebe, die Anlagen im Sinne des Rohrleitungsgesetzes vom 4. Oktober
-19639 erstellen oder benützen, hinsichtlich der Sicherheit der Rohrleitungsanlagen.
+19638 erstellen oder benützen, hinsichtlich der Sicherheit der Rohrleitungsanlagen.
 
 3 Hingegen gelten die Vorschriften über die Arbeitssicherheit für:
 
@@ -104,7 +106,6 @@ Betriebe, die Anlagen im Sinne des Rohrleitungsgesetzes vom 4. Oktober
 
 8
 9
-10
 
 2
 
@@ -115,7 +116,7 @@ und Geräte der Armee, die in Friedenszeiten von Arbeitnehmern der Regiebetriebe
 
 b.
 
-... 10
+...9
 
 c.
 
@@ -130,9 +131,8 @@ Bereitstellung, den Einsatz und die Instandhaltung der notwendigen Hilfsmittel, 
 
 Aufgehoben durch Ziff. II der V vom 6. Nov. 2002 (AS 2002 4228).
 [AS 1976 1573, 1979 256, 1981 537, 1983 1964, 1984 876, 1987 652 Art. 21 Ziff. 4,
-1988 1561, 1991 1459 Art. 22 Ziff. 2. AS 1994 1947 Art. 140 Abs. 1 Ziff. 1]. Siehe
-heute die Strahlenschutzverordnung vom 22. Juni 1994 (SR 814.501).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+1988 1561, 1991 1459 Art. 22 Ziff. 2. AS 1994 1947 Art. 140 Abs. 1 Ziff. 1]. Siehe heute
+die Strahlenschutzverordnung vom 22. Juni 1994 (SR 814.501).
 SR 746.1
 Aufgehoben durch Ziff. II der V vom 6. Nov. 2002 (AS 2002 4228).
 
@@ -154,90 +154,86 @@ Schutzmassnahmen treffen, die den Vorschriften dieser Verordnung und den für se
 
 richtungen in ihrer Wirksamkeit nicht beeinträchtigt werden.
 3 Werden Bauten, Gebäudeteile, Arbeitsmittel (Maschinen, Apparate, Werkzeuge
+
 oder Anlagen, die bei der Arbeit benutzt werden) oder Arbeitsverfahren geändert
 oder im Betrieb neue Stoffe verwendet, so muss der Arbeitgeber die Schutzmassnahmen und Schutzeinrichtungen den neuen Verhältnissen anpassen. Vorbehalten
-bleibt das Plangenehmigungs- und Betriebsbewilligungsverfahren nach den Artikeln 7 und 8 des ArG.11
-
+bleibt das Plangenehmigungs- und Betriebsbewilligungsverfahren nach den Artikeln 7 und 8 des ArG.10
 Art. 4
 
 Vorübergehende Einstellung der Arbeit
 
 Ist die Sicherheit der Arbeitnehmer auf andere Weise nicht mehr gewährleistet, so
-muss der Arbeitgeber die Arbeit in den betreffenden Gebäuden oder Räumen oder
-an den betreffenden Arbeitsstätten oder Betriebseinrichtungen bis zur Behebung des
+muss der Arbeitgeber die Arbeit in den betreffenden Gebäuden oder Räumen oder an
+den betreffenden Arbeitsstätten oder Betriebseinrichtungen bis zur Behebung des
 Schadens oder des Mangels einstellen lassen, es sei denn, dass dadurch die Gefahr
 erhöht würde.
-Art. 512
+Art. 511
 
 Persönliche Schutzausrüstungen
 
 Können Unfall- und Gesundheitsgefahren durch technische oder organisatorische
-Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der Arbeitgeber den Arbeitnehmern zumutbare persönliche Schutzausrüstungen (PSA), wie
-Schutzhelme, Haarnetze, Schutzbrillen, Schutzschilde, Gehörschutzmittel, Atemschutzgeräte, Schutzschuhe, Schutzhandschuhe, Schutzkleidung, Schutzgeräte gegen
-Absturz und Ertrinken, Hautschutzmittel sowie nötigenfalls auch besondere Wäschestücke zur Verfügung stellen. Er muss dafür sorgen, dass diese jederzeit bestimmungsgemäss verwendet werden können.
+Massnahmen nicht oder nicht vollständig ausgeschlossen werden, so muss der
+Arbeitgeber den Arbeitnehmern zumutbare persönliche Schutzausrüstungen (PSA),
+wie Schutzhelme, Haarnetze, Schutzbrillen, Schutzschilde, Gehörschutzmittel,
+Atemschutzgeräte, Schutzschuhe, Schutzhandschuhe, Schutzkleidung, Schutzgeräte
+gegen Absturz und Ertrinken, Hautschutzmittel sowie nötigenfalls auch besondere
+Wäschestücke zur Verfügung stellen. Er muss dafür sorgen, dass diese jederzeit
+bestimmungsgemäss verwendet werden können.
 
+10
 11
-12
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 3
 
 832.30
-
-Art. 613
+Art. 612
 
 Verhütung von Unfällen und Berufskrankheiten
 
 Information und Anleitung der Arbeitnehmer
 
-1
+1 Der Arbeitgeber sorgt dafür, dass alle in seinem Betrieb beschäftigten Arbeitneh-
 
-Der Arbeitgeber sorgt dafür, dass alle in seinem Betrieb beschäftigten Arbeitnehmer, einschliesslich der dort tätigen Arbeitnehmer eines anderen Betriebes, über die
+mer, einschliesslich der dort tätigen Arbeitnehmer eines anderen Betriebes, über die
 bei ihren Tätigkeiten auftretenden Gefahren informiert und über die Massnahmen zu
 deren Verhütung angeleitet werden. Diese Information und Anleitung haben im
 Zeitpunkt des Stellenantritts und bei jeder wesentlichen Änderung der Arbeitsbedingungen zu erfolgen und sind nötigenfalls zu wiederholen.
-
-2
-
-Die Arbeitnehmer sind über die Aufgaben und die Funktion der in ihrem Betrieb
+2 Die Arbeitnehmer sind über die Aufgaben und die Funktion der in ihrem Betrieb
 tätigen Spezialisten der Arbeitssicherheit zu informieren.
+3 Der Arbeitgeber sorgt dafür, dass die Arbeitnehmer die Massnahmen der Arbeits-
 
-3
+sicherheit einhalten.
+4 Die Information und die Anleitung müssen während der Arbeitszeit erfolgen und
 
-Der Arbeitgeber sorgt dafür, dass die Arbeitnehmer die Massnahmen der Arbeitssicherheit einhalten.
-
-4
-
-Die Information und die Anleitung müssen während der Arbeitszeit erfolgen und
 dürfen nicht zu Lasten der Arbeitnehmer gehen.
-Art. 6a14
+Art. 6a13
 
 Mitspracherechte
 
-1
+1 Den Arbeitnehmern oder deren Vertretung im Betrieb steht in allen Fragen der
 
-Den Arbeitnehmern oder deren Vertretung im Betrieb steht in allen Fragen der
 Arbeitssicherheit ein Mitspracherecht zu.
+2 Das Mitspracherecht umfasst den Anspruch auf frühzeitige und umfassende Anhö-
 
-2
-
-Das Mitspracherecht umfasst den Anspruch auf frühzeitige und umfassende Anhörung sowie das Recht, Vorschläge zu unterbreiten, bevor der Arbeitgeber einen Entscheid trifft. Der Arbeitgeber begründet seinen Entscheid, wenn er den Einwänden
+rung sowie das Recht, Vorschläge zu unterbreiten, bevor der Arbeitgeber einen Entscheid trifft. Der Arbeitgeber begründet seinen Entscheid, wenn er den Einwänden
 und Vorschlägen der Arbeitnehmer oder deren Vertretung im Betrieb nicht oder nur
 teilweise Rechnung trägt.
 Art. 7
 
 Übertragung von Aufgaben an Arbeitnehmer
 
-1 Hat der Arbeitgeber einen Arbeitnehmer mit bestimmten Aufgaben der Arbeitssi-
+1 Hat der Arbeitgeber einen Arbeitnehmer mit bestimmten Aufgaben der Arbeits-
 
-cherheit betraut, so muss er ihn in zweckmässiger Weise aus- und weiterbilden und
+sicherheit betraut, so muss er ihn in zweckmässiger Weise aus- und weiterbilden und
 ihm klare Weisungen und Kompetenzen erteilen. Die für die Aus- oder Weiterbildung benötigte Zeit gilt in der Regel als Arbeitszeit.
-2 Die Übertragung solcher Aufgaben an einen Arbeitnehmer entbindet den Arbeitgeber nicht von seinen Verpflichtungen für die Arbeitssicherheit.
+2 Die Übertragung solcher Aufgaben an einen Arbeitnehmer entbindet den Arbeit-
 
+geber nicht von seinen Verpflichtungen für die Arbeitssicherheit.
 Art. 8
 
 Vorkehren bei Arbeiten mit besonderen Gefahren
@@ -248,15 +244,15 @@ tragen, die dafür entsprechend ausgebildet sind. Wird eine gefährliche Arbeit 
 einem Arbeitnehmer allein ausgeführt, so muss ihn der Arbeitgeber überwachen
 lassen.
 
+12
 13
-14
 
 4
 
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
 
 832.30
 
@@ -265,27 +261,25 @@ Verordnung
 2 Bei Arbeiten mit besonderen Gefahren müssen die Zahl der Arbeitnehmer sowie
 
 die Anzahl oder die Menge der gefahrbringenden Einrichtungen, Arbeitsmittel und
-Stoffe auf das Nötige beschränkt sein.15
-Art. 916
+Stoffe auf das Nötige beschränkt sein.14
+Art. 915
 
 Zusammenwirken mehrerer Betriebe
 
-1
+1 Sind an einem Arbeitsplatz Arbeitnehmer mehrerer Betriebe tätig, so haben deren
 
-Sind an einem Arbeitsplatz Arbeitnehmer mehrerer Betriebe tätig, so haben deren
 Arbeitgeber die zur Wahrung der Arbeitssicherheit erforderlichen Absprachen zu
 treffen und die notwendigen Massnahmen anzuordnen. Sie haben sich gegenseitig
 und ihre jeweiligen Arbeitnehmer über die Gefahren und die Massnahmen zu deren
 Behebung zu informieren.
-2
+2 Der Arbeitgeber muss einen Dritten auf die Anforderungen der Arbeitssicherheit in
 
-Der Arbeitgeber muss einen Dritten auf die Anforderungen der Arbeitssicherheit in
 seinem Betrieb ausdrücklich aufmerksam machen, wenn er ihm den Auftrag erteilt,
 für seinen Betrieb:
-a.17 Arbeitsmittel sowie Gebäude und andere Konstruktionen zu planen, herzustellen, zu ändern oder in Stand zu halten;
+a.16 Arbeitsmittel sowie Gebäude und andere Konstruktionen zu planen, herzustellen, zu ändern oder in Stand zu halten;
 b.
 
-Arbeitsmittel18 oder gesundheitsgefährdende Stoffe zu liefern;
+Arbeitsmittel17 oder gesundheitsgefährdende Stoffe zu liefern;
 
 c.
 
@@ -296,33 +290,34 @@ Art. 10
 Temporärarbeit
 
 Der Arbeitgeber, der in seinem Betrieb Arbeitskräfte beschäftigt, die er von einem
-anderen Arbeitgeber ausleiht, hat hinsichtlich der Arbeitssicherheit gegenüber diesen die gleichen Pflichten wie gegenüber den eigenen Arbeitnehmern.
+anderen Arbeitgeber ausleiht, hat hinsichtlich der Arbeitssicherheit gegenüber diesen
+die gleichen Pflichten wie gegenüber den eigenen Arbeitnehmern.
 
 2. Abschnitt: Pflichten des Arbeitnehmers
 Art. 11
-1 Der Arbeitnehmer muss die Weisungen des Arbeitgebers in bezug auf die Arbeits-
+1 Der Arbeitnehmer muss die Weisungen des Arbeitgebers in Bezug auf die Arbeits-
 
-sicherheit befolgen und die allgemein anerkannten Sicherheitsregeln berücksichtigen. Er muss insbesondere die PSA benützen und darf die Wirksamkeit der Schutzeinrichtungen nicht beeinträchtigen.19
+sicherheit befolgen und die allgemein anerkannten Sicherheitsregeln berücksichtigen. Er muss insbesondere die PSA benützen und darf die Wirksamkeit der Schutzeinrichtungen nicht beeinträchtigen.18
 2 Stellt ein Arbeitnehmer Mängel fest, welche die Arbeitssicherheit beeinträchtigen,
 
 so muss er sie sogleich beseitigen. Ist er dazu nicht befugt oder nicht in der Lage, so
 muss er den Mangel unverzüglich dem Arbeitgeber melden.
+14
 15
 16
 17
 18
-19
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Ausdruck gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393). Diese Änd. ist im gesamten Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Ausdruck gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393). Diese Änd. ist im gesamten Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 5
 
@@ -331,18 +326,19 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS
 Verhütung von Unfällen und Berufskrankheiten
 
 3 Der Arbeitnehmer darf sich nicht in einen Zustand versetzen, in dem er sich selbst
-oder andere Arbeitnehmer gefährdet. Dies gilt insbesondere für den Genuss von Alkohol oder anderen berauschenden Mitteln.
 
-2a. Kapitel:20
+oder andere Arbeitnehmer gefährdet. Dies gilt insbesondere für den Genuss von
+Alkohol oder anderen berauschenden Mitteln.
+
+2a. Kapitel:19
 Beizug von Arbeitsärzten und anderen Spezialisten
 der Arbeitssicherheit
 Art. 11a
 
 Beizugspflicht des Arbeitgebers
 
-1 Der
+1 Der Arbeitgeber muss nach Absatz 2 Arbeitsärzte und andere Spezialisten der
 
-Arbeitgeber muss nach Absatz 2 Arbeitsärzte und andere Spezialisten der
 Arbeitssicherheit (Spezialisten der Arbeitssicherheit) beiziehen, wenn es zum Schutz
 der Gesundheit der Arbeitnehmer und für ihre Sicherheit erforderlich ist.
 2 Die Beizugspflicht richtet sich namentlich nach:
@@ -361,54 +357,59 @@ dem für die Gewährleistung der Arbeitssicherheit im Betrieb erforderlichen
 Fachwissen.
 
 3 Der Beizug von Spezialisten der Arbeitssicherheit entbindet den Arbeitgeber nicht
-von seiner Verantwortung für die Arbeitssicherheit.
 
-Art. 11b21 Richtlinien über die Beizugspflicht
-1 Die Koordinationskommission nach Artikel 85 Absatz 2 des Gesetzes (Koordinationskommission) erlässt Richtlinien zu Artikel 11a Absätze 1 und 2.22
+von seiner Verantwortung für die Arbeitssicherheit.
+Art. 11b20
+
+Richtlinien über die Beizugspflicht
+
+1 Die Koordinationskommission nach Artikel 85 Absatz 2 des Gesetzes (Koordina-
+
+tionskommission) erlässt Richtlinien zu Artikel 11a Absätze 1 und 2.21
 2 Werden vom Arbeitgeber die Richtlinien befolgt, so wird vermutet, dass er seiner
 
 Verpflichtung zum Beizug von Spezialisten der Arbeitssicherheit nachgekommen
 ist.
-3 Der Arbeitgeber kann auf andere Weise der Verpflichtung zum Beizug von Spezialisten der Arbeitssicherheit nachkommen, als dies die Richtlinien vorsehen, wenn
+3 Der Arbeitgeber kann auf andere Weise der Verpflichtung zum Beizug von Spe-
+
+zialisten der Arbeitssicherheit nachkommen, als dies die Richtlinien vorsehen, wenn
 er nachweist, dass der Schutz der Gesundheit der Arbeitnehmer und ihre Sicherheit
 gewährleistet ist.
-
 Art. 11c
 
 Verfügung über die Beizugspflicht
 
-1 Kommt ein Arbeitgeber seiner Beizugspflicht nicht
+1 Kommt ein Arbeitgeber seiner Beizugspflicht nicht nach, kann das zuständige
 
-nach, kann das zuständige
 Durchführungsorgan nach den Artikeln 47–51 über die Beizugspflicht eine Verfügung nach Artikel 64 erlassen.
+19
 20
 21
-22
 
 6
 
 Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
 Siehe die SchlB Änd. vom 1. Juni 1993 am Ende der vorliegenden V.
-Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997
-(SR 822.116).
+Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
+und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997 (SR 822.116).
 
 832.30
 
 Verordnung
 
-2 Ist für die Verhütung von Berufsunfällen nicht dasselbe Durchführungsorgan zu-
+2 Ist
 
-ständig wie für die Verhütung von Berufskrankheiten, so setzen sich die beiden
+für die Verhütung von Berufsunfällen nicht dasselbe Durchführungsorgan
+zuständig wie für die Verhütung von Berufskrankheiten, so setzen sich die beiden
 Durchführungsorgane über den Erlass der Verfügung ins Einvernehmen.
-Art. 11d23
+Art. 11d22
 
 Eignung der Spezialisten der Arbeitssicherheit
 
 1 Als
 
 Spezialisten der Arbeitssicherheit gelten Arbeitsärzte, Arbeitshygieniker,
-Sicherheitsingenieure und Sicherheitsfachleute, welche die Anforderungen der Verordnung vom 25. November 199624 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit erfüllen.
+Sicherheitsingenieure und Sicherheitsfachleute, welche die Anforderungen der Verordnung vom 25. November 199623 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit erfüllen.
 2 Der Nachweis einer ausreichenden Ausbildung gilt als erbracht, wenn der Arbeit-
 
 geber oder die betroffene Person Ausweise vorlegen kann über eine Grundausbildung und eine Weiterbildung, welche der in Absatz 1 erwähnten Verordnung entsprechen.
@@ -416,33 +417,36 @@ geber oder die betroffene Person Ausweise vorlegen kann über eine Grundausbildu
 
 betroffene Person nachweisen, dass die erworbene Ausbildung gleichwertig ist. Inund ausländische Grundausbildungen und Weiterbildungen gelten als gleichwertig,
 wenn ihr Niveau mindestens die Anforderungen der in Absatz 1 erwähnten Verordnung erfüllt.
-4 Die Durchführungsorgane überprüfen die Eignung der Spezialisten der Arbeitssi-
+4 Die Durchführungsorgane überprüfen die Eignung der Spezialisten der Arbeits-
 
-cherheit.
-Art. 11dbis 25 Verfügung über die Eignung der Spezialisten der Arbeitssicherheit
-1 Vor Erlass einer Verfügung müssen die Durchführungsorgane das Bundesamt für
+sicherheit.
+Art. 11dbis 24
 
-Sozialversicherung (Bundesamt) und das Staatssekretariat für Wirtschaft (seco)26
-anhören.
-2 Die Verfügungen sind neben dem Arbeitgeber auch der betroffenen Person zu eröffnen und dem Bundesamt mitzuteilen. Die betroffene Person kann die gleichen
+Verfügung über die Eignung der Spezialisten der Arbeitssicherheit
+
+1 Vor Erlass einer Verfügung müssen die Durchführungsorgane das und das Staats-
+
+sekretariat für Wirtschaft (SECO)25 anhören.
+2 Die Verfügungen sind neben dem Arbeitgeber auch der betroffenen Person zu
+
+eröffnen und dem Bundesamt26 mitzuteilen. Die betroffene Person kann die gleichen
 Rechtsmittel ergreifen wie der Arbeitgeber.
 
+22
 23
-
 24
 25
-
 26
 
-Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997
-(SR 822.116).
+Fassung gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
+und Spezialisten der Arbeitssicherheit in Kraft seit 1. Jan. 1997 (SR 822.116).
 SR 822.116
-Eingefügt durch Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
-Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997
-(SR 822.116).
-Ausdruck gemäss Art. 22 Abs. 1 Ziff. 15 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
-1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Eingefügt durch Anhang 5 der V vom 25. Nov. 1996 über die Eignung der Spezialistinnen
+und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997 (SR 822.116).
+Ausdruck gemäss Art. 22 Abs. 1 Ziff. 15 der V vom 17. Nov. 1999, in Kraft seit
+1. Juli 1999 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 7
 
@@ -461,7 +465,7 @@ Arbeitnehmer oder ihrer Vertretung im Betrieb sowie der zuständigen Vorgesetzte
 b.
 
 sie beraten und orientieren den Arbeitgeber in Fragen der Arbeitssicherheit,
-insbesondere in bezug auf:
+insbesondere in Bezug auf:
 1. die Massnahmen zur Behebung von Mängeln und zur Verminderung
 von Risiken,
 2.28 die Beschaffung von neuen Einrichtungen und Arbeitsmitteln sowie die
@@ -477,13 +481,12 @@ der Bergung und der Brandbekämpfung;
 c.31 sie stehen den Arbeitnehmern oder ihrer Vertretung im Betrieb für Fragen
 der Sicherheit und Gesundheit am Arbeitsplatz zur Verfügung und beraten
 sie.
-2 Die Arbeitsärzte nehmen die ärztlichen Untersuchungen vor, die zur Erfüllung ih-
+2 Die Arbeitsärzte nehmen die ärztlichen Untersuchungen vor, die zur Erfüllung
 
-rer Aufgaben erforderlich sind. Zudem können sie im Auftrag der Schweizerischen
+ihrer Aufgaben erforderlich sind. Zudem können sie im Auftrag der Schweizerischen
 Unfallversicherungsanstalt (SUVA) die arbeitsmedizinischen Vorsorgeuntersuchungen nach den Artikeln 71–77 übernehmen.
-3
+3 Der Arbeitgeber stimmt die Aufgabenbereiche der verschiedenen Spezialisten der
 
-Der Arbeitgeber stimmt die Aufgabenbereiche der verschiedenen Spezialisten der
 Arbeitssicherheit in seinem Betrieb aufeinander ab und hält ihre Aufgaben und
 Kompetenzen nach Gewährung der Mitspracherechte im Sinne von Artikel 6a
 schriftlich fest.32
@@ -497,18 +500,18 @@ schriftlich fest.32
 
 8
 
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
 
 832.30
 
@@ -521,24 +524,26 @@ Stellung der Spezialisten der Arbeitssicherheit im Betrieb
 1 Der Arbeitgeber muss die Voraussetzungen dafür schaffen, dass die Spezialisten
 
 der Arbeitssicherheit ihre Aufgaben erfüllen können. Die Spezialisten der Arbeitssicherheit müssen den Arbeitgeber über ihre Tätigkeiten orientieren und ihn über
-Kontakte zu den Durchführungsorganen auf dem laufenden halten.
+Kontakte zu den Durchführungsorganen auf dem Laufenden halten.
 2 Den
 
 Spezialisten der Arbeitssicherheit muss die zur Erfüllung ihrer Aufgaben
 nötige Unabhängigkeit eingeräumt werden. Aus der Erfüllung ihrer Aufgaben dürfen
 ihnen keine Nachteile erwachsen.
 
-3 Die Spezialisten der Arbeitssicherheit müssen direkten Zugang zu den Arbeitnehmern und den Arbeitsplätzen haben und in die für die Ausübung ihrer Tätigkeit erforderlichen Unterlagen des Arbeitgebers Einsicht nehmen können. Vor Entscheiden, welche die Arbeitssicherheit betreffen, namentlich vor Planungsentscheiden,
-muss der Arbeitgeber die Spezialisten beiziehen.
+3 Die Spezialisten der Arbeitssicherheit müssen direkten Zugang zu den Arbeitneh-
 
+mern und den Arbeitsplätzen haben und in die für die Ausübung ihrer Tätigkeit
+erforderlichen Unterlagen des Arbeitgebers Einsicht nehmen können. Vor Entscheiden, welche die Arbeitssicherheit betreffen, namentlich vor Planungsentscheiden,
+muss der Arbeitgeber die Spezialisten beiziehen.
 Art. 11g
 
 Stellung der Spezialisten der Arbeitssicherheit gegenüber
 den Durchführungsorganen
 
-1 Die Spezialisten der Arbeitssicherheit müssen dem zuständigen Durchführungsor-
+1 Die Spezialisten der Arbeitssicherheit müssen dem zuständigen Durchführungs-
 
-gan auf Verlangen über ihre Tätigkeit Auskunft erteilen und ihre Unterlagen zur
+organ auf Verlangen über ihre Tätigkeit Auskunft erteilen und ihre Unterlagen zur
 Einsicht vorlegen. Der Arbeitgeber ist darüber zu informieren.
 2 Die Spezialisten der Arbeitssicherheit können sich vom zuständigen Durchfüh-
 
@@ -554,7 +559,8 @@ Art. 12
 
 Belastbarkeit
 
-Gebäude und andere Konstruktionen müssen so gestaltet sein, dass sie bei ihrer bestimmungsgemässen Benutzung den auftretenden Belastungen und Beanspruchungen standhalten. Die Tragfähigkeit ist wenn nötig gut sichtbar anzuschreiben.
+Gebäude und andere Konstruktionen müssen so gestaltet sein, dass sie bei ihrer
+bestimmungsgemässen Benutzung den auftretenden Belastungen und Beanspruchungen standhalten. Die Tragfähigkeit ist wenn nötig gut sichtbar anzuschreiben.
 Art. 13
 
 Gestaltung und Reinigung
@@ -563,13 +569,11 @@ Gestaltung und Reinigung
 
 heitsgefährdende sowie brand- oder explosionsgefährliche Stoffe nicht in Mengen
 festsetzen oder ablagern können, die das Leben oder die Gesundheit der Arbeitnehmer gefährden.
-2 Lässt sich dies nicht vermeiden, müssen sie so gestaltet sein, dass sie leicht gerei-
+2 Lässt sich dies nicht vermeiden, müssen sie so gestaltet sein, dass sie leicht gereinigt werden können. Sie sind in regelmässigen Zeitabständen zu reinigen.
 
-nigt werden können. Sie sind in regelmässigen Zeitabständen zu reinigen.
 9
 
 832.30
-
 Art. 14
 
 Verhütung von Unfällen und Berufskrankheiten
@@ -605,12 +609,13 @@ Art. 17
 
 Dächer
 
-1 Dächer, die aus betrieblichen Gründen oft betreten werden müssen, sind so zu ge-
+1 Dächer, die aus betrieblichen Gründen oft betreten werden müssen, sind so zu
 
-stalten, dass sie von den Arbeitnehmern sicher begangen werden können.
-2 Bevor andere Dächer betreten werden, sind Massnahmen zu treffen, die den Ab-
+gestalten, dass sie von den Arbeitnehmern sicher begangen werden können.
+2 Bevor
 
-sturz von Arbeitnehmern verhindern.
+andere Dächer betreten werden, sind Massnahmen zu treffen, die den
+Absturz von Arbeitnehmern verhindern.
 Art. 18
 
 Ortsfeste Leitern
@@ -630,8 +635,7 @@ nötig bezeichnet sein, dass sie gefahrlos benützt werden können.
 
 2 Gebäude- und Anlageteile, die nicht ebenerdig liegen, müssen über Treppen oder
 
-Rampenauffahrten zugänglich sein. Für wenig begangene Gebäude- oder Anlageteile
-oder bei geringen Höhenunterschieden sind ortsfeste Leitern zulässig.
+Rampenauffahrten zugänglich sein. Für wenig begangene Gebäude- oder Anlageteile oder bei geringen Höhenunterschieden sind ortsfeste Leitern zulässig.
 
 10
 
@@ -643,37 +647,39 @@ Verordnung
 
 vollumfänglich eingehalten werden, so sind gleichwertige Sicherheitsvorkehren zu
 treffen.33
-Art. 20
+Art. 2034
 
-Fluchtwege und Notausgänge
+Fluchtwege
 
 1 Arbeitsplätze, Räume, Gebäude und Betriebsgelände müssen bei Gefahr jederzeit
 
 rasch und sicher verlassen werden können. Verkehrswege, die bei Gefahr als
-Fluchtwege dienen, sind frei zu halten. Fluchtwege sind zweckmässig zu kennzeichnen.
-2 Flügeltüren in Fluchtwegen müssen sich in der Regel in Richtung der Flucht öff-
+Fluchtwege dienen, sind zweckmässig zu kennzeichnen und stets frei zu halten.
+2 Als Fluchtweg gilt der kürzeste Weg, der Personen zur Verfügung steht, um von
 
-nen lassen. Andere Türen und Tore sind in der Regel nur zulässig, wenn wenigstens
-noch eine zweckmässig angeordnete Flügeltüre vorhanden ist.
-3 Zahl, Gestaltung und Anordnung der Ausgänge und Treppenhäuser müssen sich
+einer beliebigen Stelle in Bauten und Anlagen ins Freie an einen sicheren Ort zu
+gelangen.
+3 Türen in Fluchtwegen müssen jederzeit als solche erkannt, in Fluchtrichtung ohne
 
-nach der Ausdehnung und der Art der Benützung der Gebäude oder Gebäudeteile,
-der Zahl der Geschosse, der Gefahr des Betriebes und der Zahl der Arbeitnehmer
-richten.
-4 Treppenhäuser sind in der Regel in feuerbeständiger Bauweise zu erstellen. Türen
-zu betriebszugehörigen Treppenhäusern sind wenn nötig als Brandschutztüren auszuführen.
+Hilfsmittel rasch geöffnet und sicher benützt werden können.
+4 Zahl, Breite, Gestaltung und Anordnung der Ausgänge, Treppenanlagen und Kor-
 
+ridore müssen sich nach der Ausdehnung und dem Nutzungszweck der Gebäude
+oder Gebäudeteile, der Zahl der Geschosse, der Gefahr des Betriebes und der Zahl
+der Personen richten.
 Art. 21
 
 Abschrankungen und Geländer
 
 1 Tiefliegende Fenster, Wand- und Bodenöffnungen, nicht umwandete Treppen und
 
-Podeste, Galerien, Brücken, Laufstege, Plattformen, hochliegende Arbeitsplätze, offene Kanäle, Behälter und dergleichen sind gegen den Absturz von Personen, Gegenständen, Fahrzeugen und Material durch Abschrankungen oder Geländer zu
+Podeste, Galerien, Brücken, Laufstege, Plattformen, hochliegende Arbeitsplätze,
+offene Kanäle, Behälter und dergleichen sind gegen den Absturz von Personen,
+Gegenständen, Fahrzeugen und Material durch Abschrankungen oder Geländer zu
 sichern.
 2 Auf Abschrankungen oder Geländer kann verzichtet oder ihre Höhe verringert
-werden, wenn dies für die Durchführung von Transporten oder für Produktionsvorgänge unerlässlich ist und eine gleichwertige Ersatzlösung getroffen wird.
 
+werden, wenn dies für die Durchführung von Transporten oder für Produktionsvorgänge unerlässlich ist und eine gleichwertige Ersatzlösung getroffen wird.
 Art. 22
 
 Laderampen und Rampenauffahrten
@@ -691,9 +697,12 @@ Gleise
 gewährleistet ist.
 
 33
+34
 
-Fassung gemäss Art. 55 der Bauarbeitenverordnung vom 29. März 2000, in Kraft seit 1.
-Juli 2000 (SR 832.311.141).
+Fassung gemäss Art. 55 der Bauarbeitenverordnung vom 29. März 2000, in Kraft seit
+1. Juli 2000 [AS 2000 1403].
+Fassung gemäss Ziff. I der V vom 29. Sept. 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 4185).
 
 11
 
@@ -705,8 +714,8 @@ Verhütung von Unfällen und Berufskrankheiten
 
 men auf Baustellen, sind bodeneben zu verlegen. Sie sind so anzulegen, dass Arbeitnehmer Fahrzeugen ausweichen können.
 
-2. Abschnitt: Arbeitsmittel34
-Art. 2435
+2. Abschnitt: Arbeitsmittel35
+Art. 2436
 
 Grundsatz
 
@@ -714,12 +723,15 @@ Grundsatz
 
 den, die bei ihrer bestimmungsgemässen Verwendung und bei Beachtung der gebotenen Sorgfalt die Sicherheit und die Gesundheit der Arbeitnehmer nicht gefährden.
 2 Die Anforderung nach Absatz 1 gilt insbesondere als erfüllt, wenn der Arbeitgeber
+
 Arbeitsmittel einsetzt, welche die Bestimmungen der entsprechenden Erlasse für das
 Inverkehrbringen einhalten.
-3 Arbeitsmittel, für die keine solchen Erlasse bestehen, müssen mindestens die Anforderungen nach den Artikeln 25–32 und 34 Absatz 2 erfüllen. Das selbe gilt für
-Arbeitsmittel, die vor dem 31. Dezember 1996 erstmals eingesetzt worden sind
-(Art. 18 Abs. 1 der Verordnung vom 12. Juni 199536 über die Sicherheit von technischen Einrichtungen und Geräten).
+3 Arbeitsmittel,
 
+für die keine solchen Erlasse bestehen, müssen mindestens die
+Anforderungen nach den Artikeln 25–32 und 34 Absatz 2 erfüllen. Dasselbe gilt für
+Arbeitsmittel, die vor dem 31. Dezember 1996 erstmals eingesetzt worden sind
+(Art. 18 Abs. 1 der Verordnung vom 12. Juni 199537 über die Sicherheit von technischen Einrichtungen und Geräten).
 Art. 25
 
 Belastbarkeit
@@ -735,57 +747,61 @@ Gestaltung und Reinigung
 
 brand- oder explosionsgefährliche Stoffe nicht in Mengen festsetzen oder ablagern
 können, die das Leben oder die Gesundheit der Arbeitnehmer gefährden.
-2 Lässt sich dies nicht vermeiden, müssen sie so gestaltet sein, dass sie leicht gerei-
+2 Lässt sich dies nicht vermeiden, müssen sie so gestaltet sein, dass sie leicht gereinigt werden können. Sie sind in regelmässigen Zeitabständen zu reinigen.
 
-nigt werden können. Sie sind in regelmässigen Zeitabständen zu reinigen.
-Art. 2737
+Art. 2738
 
 Zugänglichkeit
 
-Arbeitsmittel müssen für den Normalbetrieb, den Sonderbetrieb (Art. 43) und die Instandhaltung gefahrlos zugänglich sein, oder es müssen die notwendigen Schutzmassnahmen getroffen werden. Dabei sind die Anforderungen an den Gesundheits34
-35
-
+Arbeitsmittel müssen für den Normalbetrieb, den Sonderbetrieb (Art. 43) und die
+Instandhaltung gefahrlos zugänglich sein, oder es müssen die notwendigen Schutzmassnahmen getroffen werden. Dabei sind die Anforderungen an den Gesundheits35
 36
-
 37
+38
 
 12
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 SR 819.11
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 832.30
 
 Verordnung
 
-schutz nach der Verordnung 3 vom 18. August 199338 zum Arbeitsgesetz (ArGV 3),
+schutz nach der Verordnung 3 vom 18. August 199339 zum Arbeitsgesetz (ArGV 3),
 namentlich bezüglich Ergonomie, zu erfüllen.
-Art. 2839
+Art. 2840
 
 Schutzeinrichtungen und Schutzmassnahmen
 
-1 Arbeitsmittel, die beim Verwenden eine Gefährdung der Arbeitnehmer durch be-
+1 Arbeitsmittel,
 
-wegte Teile darstellen, sind mit entsprechenden Schutzeinrichtungen auszurüsten,
+die beim Verwenden eine Gefährdung der Arbeitnehmer durch
+bewegte Teile darstellen, sind mit entsprechenden Schutzeinrichtungen auszurüsten,
 die verhindern, dass in den Gefahrenbereich bewegter Teile getreten oder gegriffen
 werden kann.
-2 Ist es bei der vorgesehenen Arbeitsweise notwendig, mit den Händen in den Be-
 
-reich bewegter Bearbeitungswerkzeuge zu greifen, so sind die Arbeitsmittel mit geeigneten Schutzeinrichtungen auszurüsten und Schutzmassnahmen zu treffen, damit
-man nicht ungewollt in den Gefahrenbereich gelangt.
+2 Ist
+
+es bei der vorgesehenen Arbeitsweise notwendig, mit den Händen in den
+Bereich bewegter Bearbeitungswerkzeuge zu greifen, so sind die Arbeitsmittel mit
+geeigneten Schutzeinrichtungen auszurüsten und Schutzmassnahmen zu treffen,
+damit man nicht ungewollt in den Gefahrenbereich gelangt.
+
 3 Arbeitsmittel, die beim unabsichtlichen Berühren von heissen oder sehr kalten
+
 Teilen oder durch heraus geschleuderte oder herunterfallende Gegenstände oder
 austretende Stoffe oder Gase eine Gefährdung der Arbeitnehmer darstellen, sind mit
 Schutzeinrichtungen auszurüsten oder es sind geeignete Schutzmassnahmen zu treffen.
 4 Arbeitsmittel, die mit einer Schutzeinrichtung ausgerüstet sind, dürfen nur dann
+
 verwendet werden, wenn sich die Schutzeinrichtung in Schutzstellung befindet oder
 im Sonderbetrieb der Schutz auf andere Weise gewährleistet wird.
-
 Art. 29
 
 Zündquellen
@@ -793,30 +809,33 @@ Zündquellen
 1 Arbeitsmittel in brand- oder explosionsgefährdeten Bereichen müssen so gestaltet
 
 sein und so verwendet werden, dass sie keine Zündquellen darstellen und dass sich
-keine Stoffe entzünden oder zersetzen können.40
+keine Stoffe entzünden oder zersetzen können.41
 2 Gegen elektrostatische Aufladungen sind die notwendigen Sicherheitsmassnahmen
 
 zu treffen.
-Art. 3041
+Art. 3042
 
 Steuer- und Schalteinrichtungen
 
-1 Arbeitsmittel und wenn nötig auch ihre Funktionseinheiten müssen mit Einrich-
+1 Arbeitsmittel
 
-tungen ausgerüstet sein, mit denen sie von jeder Energiequelle abgetrennt oder abgeschaltet werden können. Dabei müssen allenfalls noch vorhandene gefährliche Energien abgebaut werden können. Die Einrichtungen müssen sich gegen Wiedereinschalten sichern lassen, wenn sich daraus eine Gefährdung für Arbeitnehmer ergibt.
+und wenn nötig auch ihre Funktionseinheiten müssen mit Einrichtungen ausgerüstet sein, mit denen sie von jeder Energiequelle abgetrennt oder
+abgeschaltet werden können. Dabei müssen allenfalls noch vorhandene gefährliche
+Energien abgebaut werden können. Die Einrichtungen müssen sich gegen Wiedereinschalten sichern lassen, wenn sich daraus eine Gefährdung für Arbeitnehmer
+ergibt.
 
-38
 39
 40
 41
+42
 
 SR 822.113
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 13
 
@@ -824,7 +843,11 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS
 
 Verhütung von Unfällen und Berufskrankheiten
 
-2 Schalteinrichtungen für den Betrieb von Arbeitsmitteln, die Einfluss auf die Sicherheit haben, müssen ihre Funktion zuverlässig erfüllen, deutlich sichtbar angebracht, eindeutig identifizierbar und entsprechend gekennzeichnet sein.
+2 Schalteinrichtungen
+
+für den Betrieb von Arbeitsmitteln, die Einfluss auf die
+Sicherheit haben, müssen ihre Funktion zuverlässig erfüllen, deutlich sichtbar angebracht, eindeutig identifizierbar und entsprechend gekennzeichnet sein.
+
 3 Die Einschaltvorgänge bei Arbeitsmitteln dürfen nur durch absichtliches Betätigen
 
 der für das Einschalten vorgesehenen Betätigungssysteme ausgelöst werden können.
@@ -838,7 +861,8 @@ Behälter und Leitungen
 1 Behälter, Gefässe, Silos und Rohrleitungen müssen über die notwendigen Absperr-
 
 und Schutzvorrichtungen verfügen. Diese müssen übersichtlich angeordnet sein. Bei
-Füllungs-, Entleerungs-, Reinigungs- oder Instandhaltungsarbeiten müssen die notwendigen Schutzmassnahmen getroffen werden.42
+Füllungs-, Entleerungs-, Reinigungs- oder Instandhaltungsarbeiten müssen die
+notwendigen Schutzmassnahmen getroffen werden.43
 2 Behälter, Gefässe und Rohrleitungen sind klar und dauerhaft zu kennzeichnen,
 
 wenn deren Inhalt, Temperatur oder Druck sowie Verwechslungsmöglichkeiten für
@@ -858,8 +882,9 @@ vermieden werden. Im Aufstellungsraum ist für ausreichende Luftzufuhr zu sorgen
 2 Werden Brennstoffe verwendet, die Explosionen verursachen können, so sind aus-
 
 serhalb des Arbeits- und Verkehrsbereiches Einrichtungen zum Druckausgleich,
-insbesondere Explosionsklappen, anzubringen. Ihre Wirksamkeit darf nicht beeinträchtigt werden. Können aus technischen Gründen solche Einrichtungen nicht angebracht werden, so müssen andere Sicherheitsmassnahmen getroffen werden.
-Art. 32a43
+insbesondere Explosionsklappen, anzubringen. Ihre Wirksamkeit darf nicht beeinträchtigt werden. Können aus technischen Gründen solche Einrichtungen nicht
+angebracht werden, so müssen andere Sicherheitsmassnahmen getroffen werden.
+Art. 32a44
 
 Verwendung von Arbeitsmitteln
 
@@ -867,24 +892,24 @@ Verwendung von Arbeitsmitteln
 
 sie nur für Arbeiten und an Orten eingesetzt werden, wofür sie geeignet sind. Vorgaben des Herstellers über die Verwendung des Arbeitsmittels sind zu berücksichtigen.
 
-42
 43
+44
 
 14
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 832.30
 
 Verordnung
 
 2 Arbeitsmittel müssen so aufgestellt und in die Arbeitsumgebung integriert werden,
-
 dass die Sicherheit und die Gesundheit der Arbeitnehmer gewährleistet sind. Dabei
-sind die Anforderungen an den Gesundheitsschutz nach ArGV 344, namentlich bezüglich Ergonomie, zu erfüllen.
+sind die Anforderungen an den Gesundheitsschutz nach ArGV 345, namentlich
+bezüglich Ergonomie, zu erfüllen.
 3 Arbeitsmittel, die an verschiedenen Orten zum Einsatz gelangen, sind nach jeder
 
 Montage darauf hin zu überprüfen, ob sie korrekt montiert sind, einwandfrei funktionieren und bestimmungsgemäss verwendet werden können. Die Überprüfung ist
@@ -892,7 +917,7 @@ zu dokumentieren.
 4 Werden Arbeitsmittel wesentlich geändert oder für andere als vom Hersteller vorgesehene Zwecke oder in nicht bestimmungsgemässer Art verwendet, so müssen die
 neu auftretenden Risiken so reduziert werden, dass die Sicherheit und die Gesundheit der Arbeitnehmer gewährleistet sind.
 
-Art. 32b45
+Art. 32b46
 
 Instandhaltung von Arbeitsmitteln
 
@@ -902,15 +927,16 @@ halten. Dabei ist dem jeweiligen Einsatzzweck und Einsatzort Rechnung zu tragen.
 Die Instandhaltung ist zu dokumentieren.
 2 Arbeitsmittel, die schädigenden Einflüssen wie Hitze, Kälte und korrosiven Gasen
 
-und Stoffen ausgesetzt sind, müssen nach einem zum voraus festgelegten Plan regelmässig überprüft werden. Eine Überprüfung ist auch vorzunehmen, wenn aussergewöhnliche Ereignisse stattgefunden haben, welche die Sicherheit des Arbeitsmittels beeinträchtigen könnten. Die Überprüfung ist zu dokumentieren.
+und Stoffen ausgesetzt sind, müssen nach einem zum voraus festgelegten Plan
+regelmässig überprüft werden. Eine Überprüfung ist auch vorzunehmen, wenn aussergewöhnliche Ereignisse stattgefunden haben, welche die Sicherheit des Arbeitsmittels beeinträchtigen könnten. Die Überprüfung ist zu dokumentieren.
 
 3. Abschnitt: Arbeitsumgebung
 Art. 33
 
 Lüftung
 
-Die Zusammensetzung der Luft am Arbeitsplatz darf die Gesundheit der Arbeitnehmer nicht gefährden. Andernfalls ist für natürliche oder künstliche Lüftung am Arbeitsplatz zu sorgen; nötigenfalls müssen weitere technische Massnahmen ergriffen
-werden.
+Die Zusammensetzung der Luft am Arbeitsplatz darf die Gesundheit der Arbeitnehmer nicht gefährden. Andernfalls ist für natürliche oder künstliche Lüftung am
+Arbeitsplatz zu sorgen; nötigenfalls müssen weitere technische Massnahmen ergriffen werden.
 Art. 34
 
 Lärm und Vibrationen
@@ -920,17 +946,17 @@ Lärm und Vibrationen
 Sicherheit nicht durch Lärm oder Vibrationen beeinträchtigt wird.
 2 Arbeitsmittel müssen so gestaltet sein, dass die Gesundheit oder die Sicherheit
 
-nicht durch Lärm oder Vibrationen beeinträchtigt wird.46
+nicht durch Lärm oder Vibrationen beeinträchtigt wird.47
 
-44
 45
 46
+47
 
 SR 822.113
-Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 15
 
@@ -938,18 +964,17 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS
 
 Verhütung von Unfällen und Berufskrankheiten
 
-3 Arbeitsabläufe und Produktionsverfahren müssen so gestaltet und
+3 Arbeitsabläufe und Produktionsverfahren müssen so gestaltet und durchgeführt
 
-durchgeführt
 werden, dass die Gesundheit oder die Sicherheit nicht durch Lärm oder Vibrationen
 beeinträchtigt wird.
 Art. 35
 
 Beleuchtung
 
-1 Die Arbeitsplätze, Räumlichkeiten und Verkehrswege innerhalb und ausserhalb
+1 Die Arbeitsplätze, Räumlichkeiten und Verkehrswege innerhalb und ausserhalb der
 
-der Gebäude müssen so beleuchtet sein, dass Sicherheit und Gesundheit der Arbeitnehmer gewährleistet sind.
+Gebäude müssen so beleuchtet sein, dass Sicherheit und Gesundheit der Arbeitnehmer gewährleistet sind.
 2 Erfordert es die Sicherheit, so muss eine netzunabhängige Notbeleuchtung vorhan-
 
 den sein.
@@ -957,36 +982,45 @@ Art. 36
 
 Explosions- und Brandgefahr
 
-1 In Betrieben oder Betriebsteilen mit Explosions- oder Brandgefahr müssen die er-
+1 In Betrieben oder Betriebsteilen mit Explosions- oder Brandgefahr müssen die
 
-forderlichen Massnahmen getroffen werden, damit die Arbeitnehmer vor diesen Gefahren geschützt sind.
+erforderlichen Massnahmen getroffen werden, damit die Arbeitnehmer vor diesen
+Gefahren geschützt sind.
 2 In Bereichen mit besonderer Brand- oder Explosionsgefahr ist der Umgang mit
+
 Zündquellen verboten. An allen Zugängen müssen gut sichtbare Anschläge auf die
 Gefahr hinweisen und das Rauchen verbieten. Kann der Umgang mit Zündquellen
 vorübergehend nicht vermieden werden, so müssen alle Massnahmen getroffen werden, um Explosionen oder Brände zu verhüten.
-3 Durch geeignete Massnahmen ist dafür zu sorgen, dass Zündquellen nicht in Be-
+3 Durch geeignete Massnahmen ist dafür zu sorgen, dass Zündquellen nicht in Berei-
 
-reiche mit besonderer Brand- oder Explosionsgefahr geraten und sich dort auswirken
+che mit besonderer Brand- oder Explosionsgefahr geraten und sich dort auswirken
 können.
 Art. 37
 
 Instandhaltung und Abfallbeseitigung
 
-1 Arbeitsplätze, Verkehrswege und Nebenräumlichkeiten sind in einem sauberen Zu-
+1 Arbeitsplätze,
 
-stand zu halten, dass Leben und Gesundheit der Arbeitnehmer nicht gefährdet werden.
-2 Bei Instandhaltungs- und Reinigungsarbeiten sind alle erforderlichen Schutzmassnahmen zu treffen. Die für Instandhaltung und Reinigung erforderlichen Einrichtungen, Apparate, Geräte und Mittel müssen zur Verfügung stehen.47
-3 Abfälle sind auf angemessene Weise zu entfernen und so zu lagern oder zu beseitigen, dass für die Arbeitnehmer keine Gefahren entstehen.
+Verkehrswege und Nebenräumlichkeiten sind in einem sauberen
+Zustand zu halten, dass Leben und Gesundheit der Arbeitnehmer nicht gefährdet
+werden.
+
+2 Bei Instandhaltungs- und Reinigungsarbeiten sind alle erforderlichen Schutzmass-
+
+nahmen zu treffen. Die für Instandhaltung und Reinigung erforderlichen Einrichtungen, Apparate, Geräte und Mittel müssen zur Verfügung stehen.48
+3 Abfälle sind auf angemessene Weise zu entfernen und so zu lagern oder zu beseiti-
+
+gen, dass für die Arbeitnehmer keine Gefahren entstehen.
 4 Kanalisationen und ähnliche Anlagen dürfen nur begangen werden, wenn die nöti-
 
 gen Schutzmassnahmen getroffen sind.
 
-47
+48
 
 16
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 832.30
 
@@ -995,22 +1029,24 @@ Verordnung
 4. Abschnitt: Arbeitsorganisation
 Art. 38
 
-Arbeitskleidung, PSA48
+Arbeitskleidung, PSA49
 
 1 Bei jeder Arbeit sind die hiefür geeigneten Arbeitskleider zu tragen. Arbeitskleider,
-
 die so beschmutzt oder beschädigt sind, dass sie für ihren Träger oder für andere
 Arbeitnehmer eine Gefahr darstellen, müssen gereinigt und wieder instandgestellt
 werden.
-2 Arbeitskleider und PSA, an denen gesundheitsgefährdende Stoffe haften, sind ge-
+2 Arbeitskleider
 
-trennt von den übrigen Kleidern und PSA aufzubewahren.49
+und PSA, an denen gesundheitsgefährdende Stoffe haften, sind
+getrennt von den übrigen Kleidern und PSA aufzubewahren.50
+
 Art. 39
 
 Zutrittsverbot
 
-Das Betreten einer Arbeitsstätte muss für Unbefugte verboten oder besonderen Bedingungen unterstellt werden, wenn dadurch eine Gefahr für die dort beschäftigten
-oder hinzutretenden Arbeitnehmer entsteht. Bei dauernder Gefahr sind die Zutrittsregeln bei den Zutrittsstellen anzuschlagen.
+Das Betreten einer Arbeitsstätte muss für Unbefugte verboten oder besonderen
+Bedingungen unterstellt werden, wenn dadurch eine Gefahr für die dort beschäftigten oder hinzutretenden Arbeitnehmer entsteht. Bei dauernder Gefahr sind die
+Zutrittsregeln bei den Zutrittsstellen anzuschlagen.
 Art. 40
 
 Brandbekämpfung
@@ -1041,19 +1077,18 @@ Personentransport
 Arbeitsmittel, die ausschliesslich für den Warentransport bestimmt sind, dürfen nicht
 zum Transport von Arbeitnehmern benützt werden. Sie sind wenn nötig entsprechend zu kennzeichnen.
 
-48
 49
+50
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 17
 
 832.30
-
-Art. 4350
+Art. 4351
 
 Verhütung von Unfällen und Berufskrankheiten
 
@@ -1070,14 +1105,15 @@ Umgang mit gesundheitsgefährdenden Stoffen
 viert, gehandhabt oder gelagert, so müssen diejenigen Schutzmassnahmen getroffen
 werden, die aufgrund der Eigenschaften dieser Stoffe notwendig sind. Treten derartige Stoffe im Verlauf von Arbeitsprozessen auf, so sind ebenfalls die erforderlichen
 Sicherheitsmassnahmen zu treffen.
-2 Wenn es die Sicherheit erfordert, müssen die Arbeitnehmer sich waschen oder an-
+2 Wenn es die Sicherheit erfordert, müssen die Arbeitnehmer sich waschen oder
 
-dere Reinigungsmassnahmen treffen, namentlich vor Arbeitspausen und nach Beendigung der Arbeit. In solchen Fällen gilt die für Reinigungsmassnahmen verwendete
-Zeit als Arbeitszeit.
-3 Konsumgüter, wie Nahrungsmittel, Getränke und Raucherwaren, dürfen mit ge-
+andere Reinigungsmassnahmen treffen, namentlich vor Arbeitspausen und nach
+Beendigung der Arbeit. In solchen Fällen gilt die für Reinigungsmassnahmen verwendete Zeit als Arbeitszeit.
+3 Konsumgüter,
 
-sundheitsgefährdenden Stoffen nicht in Kontakt kommen.
-Art. 4551
+wie Nahrungsmittel, Getränke und Raucherwaren, dürfen mit
+gesundheitsgefährdenden Stoffen nicht in Kontakt kommen.
+Art. 4552
 
 Schutz gegen gesundheitsgefährdende Strahlen
 
@@ -1100,16 +1136,15 @@ Kantonale Durchführungsorgane des ArG
 Die kantonalen Durchführungsorgane des ArG beaufsichtigen die Anwendung der
 Vorschriften über die Arbeitssicherheit in den Betrieben sowie für Arbeitsmittel,
 sofern dafür nicht ein anderes Durchführungsorgan zuständig ist. Die Zuständigkeit
-
-50
 51
+52
 
 18
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 832.30
 
@@ -1123,15 +1158,16 @@ Eidgenössische Durchführungsorgane des ArG
 
 1 Die eidgenössischen Durchführungsorgane des ArG wirken in Betrieben, die sie im
 
-Rahmen der Oberaufsicht über den Vollzug des ArG besuchen, bei der Aufsicht
-über die Anwendung der Vorschriften über die Verhütung von Berufsunfällen im
-Zuständigkeitsbereich der SUVA52 nach Artikel 49 mit. Die Koordinationskommission entscheidet auf gemeinsamen Antrag der SUVA und des seco über die Einzelheiten dieser Mitwirkung, insbesondere über die Zuständigkeit zum Erlass von
-Verfügungen.53
+Rahmen der Oberaufsicht über den Vollzug des ArG besuchen, bei der Aufsicht über
+die Anwendung der Vorschriften über die Verhütung von Berufsunfällen im Zuständigkeitsbereich der SUVA53 nach Artikel 49 mit. Die Koordinationskommission
+entscheidet auf gemeinsamen Antrag der SUVA und des SECO über die Einzelheiten dieser Mitwirkung, insbesondere über die Zuständigkeit zum Erlass von
+Verfügungen.54
 2 Die eidgenössischen Durchführungsorgane des ArG sorgen für die einheitliche
 
-Anwendung der Vorschriften über die Arbeitssicherheit durch die kantonalen Organe sowie für die Koordination dieser Tätigkeit mit dem Vollzug der Vorschriften
-des ArG über die Gesundheitsvorsorge und Plangenehmigung. Hält sich ein kantonales Organ nicht an die Vorschriften, so wird es vom seco auf die Rechtslage aufmerksam gemacht und zu deren Beachtung angehalten. Dieses kann dem kantonalen
-Organ nötigenfalls Weisungen erteilen. Bei anhaltender oder wiederholter Nichtbeachtung von Vorschriften ist die Koordinationskommission in Kenntnis zu setzen.54
+Anwendung der Vorschriften über die Arbeitssicherheit durch die kantonalen Organe sowie für die Koordination dieser Tätigkeit mit dem Vollzug der Vorschriften des
+ArG über die Gesundheitsvorsorge und Plangenehmigung. Hält sich ein kantonales
+Organ nicht an die Vorschriften, so wird es vom SECO auf die Rechtslage aufmerksam gemacht und zu deren Beachtung angehalten. Dieses kann dem kantonalen
+Organ nötigenfalls Weisungen erteilen. Bei anhaltender oder wiederholter Nichtbeachtung von Vorschriften ist die Koordinationskommission in Kenntnis zu setzen.55
 3 Die eidgenössischen Durchführungsorgane des ArG beaufsichtigen die Anwen-
 
 dung der Vorschriften über die Verhütung von Berufsunfällen in den Verwaltungen,
@@ -1144,26 +1180,47 @@ a. Verhütung von Berufsunfällen
 1 Die SUVA beaufsichtigt die Anwendung der Vorschriften über die Verhütung von
 
 Berufsunfällen in folgenden Betrieben:
-1. Betriebe, die Explosivstoffe herstellen oder verarbeiten;
-2. Betriebe, die Lösungsmittel in grossen Mengen verwenden;
-3. Betriebe, die Tankrevisionen ausführen;
-4. Betriebe der chemischen Industrie;
-5. Betriebe, die Kunststoffprodukte herstellen;
-6. Betriebe der Maschinen-, Metall- und Uhrenindustrie, ohne Autogaragen,
-mechanische Werkstätten und Betriebe der Fein- und Kleinmechanik;
-7. Betriebe, die Papier herstellen;
-8. Gerbereien, Lederwaren- und Schuhfabriken;
-52
-53
 
+53
 54
+
+55
+
+1.
+
+Betriebe, die Explosivstoffe herstellen oder verarbeiten;
+
+2.
+
+Betriebe, die Lösungsmittel in grossen Mengen verwenden;
+
+3.
+
+Betriebe, die Tankrevisionen ausführen;
+
+4.
+
+Betriebe der chemischen Industrie;
+
+5.
+
+Betriebe, die Kunststoffprodukte herstellen;
+
+6.
+
+Betriebe der Maschinen-, Metall- und Uhrenindustrie, ohne Autogaragen,
+mechanische Werkstätten und Betriebe der Fein- und Kleinmechanik;
+
+7.
+
+Betriebe, die Papier herstellen;
 
 Bezeichnung gemäss Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
 Fassung des Satzes gemäss Anhang 5 der V vom 25. Nov. 1996 über die Eignung der
 Spezialistinnen und Spezialisten der Arbeitssicherheit, in Kraft seit 1. Jan. 1997
 (SR 822.116).
-Fassung gemäss Ziff. II 2 der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002
-1347).
+Fassung gemäss Ziff. II 2 der V vom 24. April 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1347).
 
 19
 
@@ -1171,7 +1228,14 @@ Fassung gemäss Ziff. II 2 der V vom 24. April 2002, in Kraft seit 1. Juni 2002 
 
 Verhütung von Unfällen und Berufskrankheiten
 
-9. Druckereien;
+8.
+
+Gerbereien, Lederwaren- und Schuhfabriken;
+
+9.
+
+Druckereien;
+
 10. forstwirtschaftliche Betriebe;
 11. Betriebe des Baugewerbes und Arbeiten anderer Betriebe auf deren Baustellen;
 12. Betriebe, die Gestein und andere Materialien über oder unter Tag gewinnen,
@@ -1181,54 +1245,79 @@ be- oder verarbeiten;
 15. Betriebe, die Gips, Kalk, Kunststein oder Zement herstellen;
 16. Betriebe, die gefährliche Abfälle, Sonderabfälle und Industrieabfälle verwerten, unschädlich machen oder beseitigen;
 17. Militärische Regiebetriebe;
-18.55 Transportunternehmungen, welche dem Arbeitszeitgesetz vom 8. Oktober
-197156 unterstehen;
+18.56 Transportunternehmungen, welche dem Arbeitszeitgesetz vom 8. Oktober
+197157 unterstehen;
 19. Hilfs- und Nebenbetriebe. der Luftfahrtbetriebe (Art. 2 Abs. 3 Bst. c);
 20. Betriebe, die asbesthaltige Produkte herstellen;
 21. Kernanlagen und andere Betriebe, in denen radioaktive Stoffe gehandhabt
-oder ionisierende Strahlen erzeugt werden; vorbehalten bleibt Artikel 2 Absatz 2 Buchstabe c;
+oder ionisierende Strahlen erzeugt werden; vorbehalten bleibt Artikel 2
+Absatz 2 Buchstabe c;
 22. Betriebe der Textilindustrie;
 23. Betriebe, die Elektrizität oder Gas erzeugen oder verteilen;
 24. Betriebe, die Wasser aufbereiten oder verteilen;
 25. Betriebe der Holzindustrie.
-2 Die SUVA beaufsichtigt ferner die Anwendung der Vorschriften über die Verhü-
+2 Die SUVA beaufsichtigt ferner die Anwendung der Vorschriften über die Ver-
 
-tung von Berufsunfällen für folgende Arbeitsmittel: 57
+hütung von Berufsunfällen für folgende Arbeitsmittel: 58
+
+56
+57
+58
+
+20
+
 1.
 
 automatische oder zentral gesteuerte Produktionseinrichtungen wie Fertigungsgsgruppen, Verpackungs- und Abfüllstrassen;
 
-2. kombinierte Transportsysteme, die namentlich aus Band- und Kettenförderern, Becherwerken, Hänge- und Rollenbahnen, Dreh-, Verschiebe- und
+2.
+
+kombinierte Transportsysteme, die namentlich aus Band- und Kettenförderern, Becherwerken, Hänge- und Rollenbahnen, Dreh-, Verschiebe- und
 Kippvorrichtungen, Spezialwarenaufzügen, Hebebühnen oder Stapelkranen
 bestehen;
-3. Laufkrane, Portalkrane, Drehkrane und Autokrane;
 
-55
-56
-57
+3.
 
-20
+Laufkrane, Portalkrane, Drehkrane und Autokrane;
 
-Fassung gemäss Ziff. II der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-4228).
+Fassung gemäss Ziff. II der V vom 6. Nov. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 4228).
 SR 822.21
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 832.30
 
 Verordnung
 
-4. Aussen- und Innenbefahreinrichtungen mit freihängenden Arbeitskörben
+4.
+
+Aussen- und Innenbefahreinrichtungen mit freihängenden Arbeitskörben
 oder -sitzen zur Ausführung von Reinigungs-, Verputz- oder anderen Arbeiten;
-5. Hubarbeitsbühnen mit heb- und schwenkbaren Arbeitsplattformen oder
+
+5.
+
+Hubarbeitsbühnen mit heb- und schwenkbaren Arbeitsplattformen oder
 Arbeitssitzen zur Ausführung von Arbeiten;
-6. Hochregallager mit Regalförderzeugen zur Lagerung von Einheitsladungen
+
+6.
+
+Hochregallager mit Regalförderzeugen zur Lagerung von Einheitsladungen
 (Gebinde, palettiertes Gut) in Gestellen;
-7. mechanische Einrichtungen zum Parkieren von Strassenfahrzeugen;
-8. Werkseilbahnen;
-9. technische Anlagen der Armee, die in Friedenszeiten von Arbeitnehmern der
+
+7.
+
+mechanische Einrichtungen zum Parkieren von Strassenfahrzeugen;
+
+8.
+
+Werkseilbahnen;
+
+9.
+
+technische Anlagen der Armee, die in Friedenszeiten von Arbeitnehmern der
 Regiebetriebe instandgehalten oder betrieben werden;
+
 10. Flugsicherungsanlagen (Art. 2 Abs. 3 Bst. d).
 3 Die SUVA beaufsichtigt in allen Betrieben die Anwendung der Vorschriften über
 
@@ -1247,9 +1336,10 @@ Berufskrankheiten in allen Betrieben.
 
 der SUVA und der interessierten Organisationen eine Meldepflicht für besonders
 gesundheitsgefährdende Arbeiten einführen.
-3 Die SUVA kann Richtlinien über maximale Arbeitsplatz-Konzentrationen gesundheitsgefährdender Stoffe sowie über Grenzwerte für physikalische Einwirkungen
-erlassen.
+3 Die SUVA kann Richtlinien über maximale Arbeitsplatz-Konzentrationen gesund-
 
+heitsgefährdender Stoffe sowie über Grenzwerte für physikalische Einwirkungen
+erlassen.
 Art. 51
 
 Fachorganisationen
@@ -1265,14 +1355,16 @@ Koordination der Durchführungsbereiche
 
 Um die Zuständigkeitsbereiche der Durchführungsorgane aufeinander abzustimmen,
 kann die Koordinationskommission insbesondere:
-a.
 
-die Aufgaben der Durchführungsorgane näher abgrenzen;
 21
 
 832.30
 
 Verhütung von Unfällen und Berufskrankheiten
+
+a.
+
+die Aufgaben der Durchführungsorgane näher abgrenzen;
 
 b.
 
@@ -1282,7 +1374,7 @@ c.
 
 die eidgenössischen Durchführungsorgane des ArG oder die SUVA mit Aufgaben betrauen, die ein kantonales Durchführungsorgan mangels personeller, fachlicher oder sachlicher Mittel nicht erfüllen kann, dies bis das kantonale Organ über die erforderlichen Mittel verfügt.
 
-Art. 52a58
+Art. 52a59
 
 Richtlinien der Koordinationskommission
 
@@ -1291,12 +1383,13 @@ Richtlinien der Koordinationskommission
 sachgerechten Anwendung der Vorschriften über die Arbeitssicherheit Richtlinien
 aufstellen. Sie berücksichtigt dabei das entsprechende internationale Recht.
 2 Befolgt der Arbeitgeber solche Richtlinien, so wird vermutet, dass er diejenigen
+
 Vorschriften über die Arbeitssicherheit erfüllt, welche durch die Richtlinien konkretisiert werden.
 3 Der Arbeitgeber kann die Vorschriften über die Arbeitssicherheit auf andere Weise
 
 erfüllen, als dies die Richtlinien vorsehen, wenn er nachweist, dass die Sicherheit
 der Arbeitnehmer gleichermassen gewährleistet ist.
-Art. 5359
+Art. 5360
 
 Zuständigkeiten der Koordinationskommission
 
@@ -1313,36 +1406,36 @@ der Arbeitssicherheit in bestimmten Betriebs- oder Berufsgruppen (Sicherheitspro
 
 c.
 
-die Information und Instruktion der Arbeitgeber und Arbeitnehmer im Betrieb sowie die Information der Durchführungsorgane und die Aus- und
+die Information und Instruktion der Arbeitgeber und Arbeitnehmer im
+Betrieb sowie die Information der Durchführungsorgane und die Aus- und
 Weiterbildung ihrer Mitarbeiter fördern;
 
-d.60 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der SUVA fallende Betriebe, Einrichtungen, Arbeitsmittel und
+d.61 die Durchführungsorgane des ArG beauftragen, bestimmte in den Zuständigkeitsbereich der SUVA fallende Betriebe, Einrichtungen, Arbeitsmittel und
 Bauarbeiten sowie bestimmte gesundheitsgefährdende Arbeiten zu melden;
+e.
 
-58
 59
 60
+61
 
 22
 
-e.
-
 die Koordination der Anwendung dieser Verordnung mit derjenigen anderer
 Gesetzgebungen fördern;
+
+Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
+
+832.30
+
+Verordnung
 
 f.
 
 die Weiter- und Fortbildung der Spezialisten der Arbeitssicherheit im Rahmen der Vorschriften des Bundesrates mit anderen Institutionen organisieren
 und koordinieren.
-
-Eingefügt durch Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
-Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-
-832.30
-
-Verordnung
 
 Art. 54
 
@@ -1353,10 +1446,12 @@ Art. 55
 
 Organisation
 
-1 Die Koordinationskommission gibt sich ein Geschäftsreglement, das sie dem De-
+1 Die
 
-partement zur Genehmigung unterbreitet. Sie kann nach Bedarf Fachkommissionen
-zur Vorbereitung besonderer Fragen einsetzen sowie Experten und Vertreter interessierter Organisationen beiziehen.
+Koordinationskommission gibt sich ein Geschäftsreglement, das sie dem
+Departement zur Genehmigung unterbreitet. Sie kann nach Bedarf Fachkommissionen zur Vorbereitung besonderer Fragen einsetzen sowie Experten und Vertreter
+interessierter Organisationen beiziehen.
+
 2 Die SUVA führt das Sekretariat der Koordinationskommission.
 
 Art. 56
@@ -1373,7 +1468,7 @@ Anhören der interessierten Organisationen
 
 Vor wichtigen Beschlüssen muss die Koordinationskommission die interessierten
 Organisationen anhören. Als wichtige Beschlüsse gelten insbesondere:
-a.61 der Erlass von Richtlinien;
+a.62 der Erlass von Richtlinien;
 b.
 
 das Aufstellen von Sicherheitsprogrammen;
@@ -1399,12 +1494,7 @@ Berichterstattung
 1 Die Durchführungsorgane erstatten der Koordinationskommission jährlich Bericht
 
 über ihre Tätigkeit auf dem Gebiete der Arbeitssicherheit.
-2 Die Koordinationskommission legt dem Bundesrat jährlich bis spätestens Ende Juli
-
-einen Bericht über ihre Tätigkeit im Vorjahr zur Genehmigung vor. Der genehmigte
-Bericht wird der Öffentlichkeit zugänglich gemacht.
-
-61
+62
 
 Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
 
@@ -1414,9 +1504,15 @@ Fassung gemäss Ziff. I der V vom 5. Mai 1999 (AS 1999 1752).
 
 Verhütung von Unfällen und Berufskrankheiten
 
+2 Die Koordinationskommission legt dem Bundesrat jährlich bis spätestens Ende Juli
+
+einen Bericht über ihre Tätigkeit im Vorjahr zur Genehmigung vor. Der genehmigte
+Bericht wird der Öffentlichkeit zugänglich gemacht.
+
 2. Kapitel: Verhütung von Nichtberufsunfällen
 Art. 59
 1 Die SUVA und die anderen Versicherer betreiben eine privatrechtlich organisierte
+
 Beratungsstelle für Unfallverhütung (BfU) mit gesamtschweizerischem Tätigkeitsbereich.
 2 Die BfU fördert die Verhütung von Nichtberufsunfällen, namentlich von Unfällen
 
@@ -1434,7 +1530,8 @@ Beratung anderer sich mit der Verhütung von Nichtberufsunfällen befassenden Or
 zung zusammen und koordiniert gleichartige Bestrebungen.
 4 Die BfU unterbreitet dem Bundesrat jährlich bis spätestens Ende Juli einen Bericht
 
-über ihre zu Lasten des Prämienzuschlages für die Verhütung von Nichtberufsunfällen (Art. 88 Abs. 2 UVG) fallende Tätigkeit im Vorjahr. Der Bericht wird der Öffentlichkeit zugänglich gemacht.
+über ihre zu Lasten des Prämienzuschlages für die Verhütung von Nichtberufsunfällen (Art. 88 Abs. 2 UVG) fallende Tätigkeit im Vorjahr. Der Bericht wird der
+Öffentlichkeit zugänglich gemacht.
 
 Dritter Titel: Vollzug der Vorschriften über die Arbeitssicherheit
 1. Kapitel: Kontrolle, Anordnungen und Vollstreckung
@@ -1443,13 +1540,12 @@ Art. 60
 
 Beratung
 
-1
+1 Die Durchführungsorgane informieren die Arbeitgeber und die Arbeitnehmer oder
 
-Die Durchführungsorgane informieren die Arbeitgeber und die Arbeitnehmer oder
-deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.62
+deren Vertretung im Betrieb in zweckmässiger Weise über ihre Pflichten und Möglichkeiten zur Wahrung der Arbeitssicherheit.63
+2 Der Arbeitgeber ist berechtigt, hinsichtlich der von ihm zu treffenden Sicherheits-
 
-2 Der Arbeitgeber ist berechtigt, hinsichtlich der von ihm zu treffenden Sicherheitsmassnahmen den Rat des zuständigen Durchführungsorgans einzuholen.
-
+massnahmen den Rat des zuständigen Durchführungsorgans einzuholen.
 Art. 61
 
 Betriebsbesuche und Befragungen
@@ -1457,22 +1553,21 @@ Betriebsbesuche und Befragungen
 1 Betriebsbesuche können mit oder ohne vorherige Anmeldung vorgenommen wer-
 
 den. Zu diesem Zweck hat der Arbeitgeber den zuständigen Durchführungsorganen
-den Zutritt zu allen Arbeitsräumen und Arbeitsplätzen des Betriebes sowie die Vornahme von Feststellungen und die Entnahme von Proben während und, in dringenden Fällen, auch ausserhalb der Arbeitszeit zu gestatten.
-
-62
+den Zutritt zu allen Arbeitsräumen und Arbeitsplätzen des Betriebes sowie die Vor63
 
 24
 
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
 
 832.30
 
 Verordnung
 
-1bis Die Arbeitnehmer oder ihre Vertretung im Betrieb sind auf ihren Wunsch in ge-
-
-eigneter Form zu Betriebsbesuchen und Abklärungen der Durchführungsorgane beizuziehen.63
+nahme von Feststellungen und die Entnahme von Proben während und, in dringenden Fällen, auch ausserhalb der Arbeitszeit zu gestatten.
+1bis Die Arbeitnehmer oder ihre Vertretung im Betrieb sind auf ihren Wunsch in
+geeigneter Form zu Betriebsbesuchen und Abklärungen der Durchführungsorgane
+beizuziehen.64
 2 Die Durchführungsorgane können den Arbeitgeber und, auch ohne Anwesenheit
 
 von Drittpersonen, die im Betrieb beschäftigten Arbeitnehmer über die Anwendung
@@ -1488,14 +1583,15 @@ Art. 62
 
 Ermahnung des Arbeitgebers
 
-1 Stellt sich aufgrund eines Betriebsbesuches heraus, dass Vorschriften über die Ar-
+1 Stellt sich aufgrund eines Betriebsbesuches heraus, dass Vorschriften über die
 
-beitssicherheit verletzt sind, so macht das zuständige Durchführungsorgan den Arbeitgeber darauf aufmerksam und setzt ihm eine angemessene Frist zur Einhaltung
-der Vorschrift. Diese Ermahnung ist dem Arbeitgeber schriftlich zu bestätigen.
+Arbeitssicherheit verletzt sind, so macht das zuständige Durchführungsorgan den
+Arbeitgeber darauf aufmerksam und setzt ihm eine angemessene Frist zur Einhaltung der Vorschrift. Diese Ermahnung ist dem Arbeitgeber schriftlich zu bestätigen.
 2 In dringenden Fällen verzichtet das Durchführungsorgan auf die Ermahnung und
 
 erlässt eine Verfügung nach Artikel 64. Sind vorsorgliche Massnahmen zu treffen,
-so ist die für die Rechtshilfe zuständige kantonale Behörde (Art. 86 UVG) zu benachrichtigen.
+so ist die für die Rechtshilfe zuständige kantonale Behörde (Art. 86 UVG) zu
+benachrichtigen.
 Art. 63
 
 Anzeigen
@@ -1504,34 +1600,34 @@ Das zuständige Durchführungsorgan ist verpflichtet, Anzeigen wegen Nichtbefolg
 sind, nach den Artikeln 62 sowie 64–69 zu verfahren.
 
 2. Abschnitt: Anordnungen
-Art. 6464
+Art. 6465
 
 Verfügung
 
-1
+1 Wird einer Ermahnung keine Folge geleistet, so ordnet das zuständige Durchfüh-
 
-Wird einer Ermahnung keine Folge geleistet, so ordnet das zuständige Durchführungsorgan, nach Anhörung des Arbeitgebers und der unmittelbar betroffenen Arbeitnehmer, die erforderlichen Massnahmen durch Verfügung an und setzt dem Arbeitgeber eine angemessene Frist zum Vollzug der Massnahmen.
+rungsorgan, nach Anhörung des Arbeitgebers und der unmittelbar betroffenen
 
-2
-
-Der Arbeitgeber hat die Arbeitnehmer oder ihre Vertretung im Betrieb über die
-Anordnungen der Durchführungsorgane zu informieren.
-
-63
 64
+65
 
-Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
+Eingefügt durch Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
 
 25
 
 832.30
 
-Art. 65
-
 Verhütung von Unfällen und Berufskrankheiten
+
+Arbeitnehmer, die erforderlichen Massnahmen durch Verfügung an und setzt dem
+Arbeitgeber eine angemessene Frist zum Vollzug der Massnahmen.
+2 Der Arbeitgeber hat die Arbeitnehmer oder ihre Vertretung im Betrieb über die
+
+Anordnungen der Durchführungsorgane zu informieren.
+Art. 65
 
 Vollzugsmeldung des Arbeitgebers
 
@@ -1540,7 +1636,8 @@ Vollzugsmeldung des Arbeitgebers
 Durchführungsorgan spätestens mit Ablauf der dafür angesetzten Frist zu melden.
 2 Kann er die Frist nicht einhalten, so hat er vor Ablauf derselben ein begründetes
 
-Verlängerungsgesuch zu stellen und die betroffenen Arbeitnehmer darüber zu informieren.
+Verlängerungsgesuch zu stellen und die betroffenen Arbeitnehmer darüber zu
+informieren.
 
 3. Abschnitt: Vollstreckung
 Art. 66
@@ -1551,14 +1648,15 @@ Prämienerhöhung
 
 er auf andere Weise Vorschriften über die Arbeitssicherheit zuwider, so kann sein
 Betrieb in eine höhere Stufe des Prämientarifs versetzt werden (Prämienerhöhung).
-In dringenden Fällen werden die erforderlichen Zwangsmassnahmen (Art. 67) getroffen.
+In dringenden Fällen werden die erforderlichen Zwangsmassnahmen (Art. 67)
+getroffen.
 2 Die
 
 Prämienerhöhung wird nach Artikel 113 Absatz 2 der Verordnung vom
-20. Dezember 198265 über die Unfallversicherung festgesetzt und, unter Angabe von
-Beginn und Dauer, vom zuständigen Durchführungsorgan angeordnet. Sie muss
-vom Versicherer unverzüglich verfügt werden. Der Versicherer übermittelt dem
-Durchführungsorgan eine Kopie seiner Verfügung.
+20. Dezember 198266 über die Unfallversicherung festgesetzt und, unter Angabe von
+Beginn und Dauer, vom zuständigen Durchführungsorgan angeordnet. Sie muss vom
+Versicherer unverzüglich verfügt werden. Der Versicherer übermittelt dem Durchführungsorgan eine Kopie seiner Verfügung.
+
 3 Findet während der Dauer der Prämienerhöhung ein Wechsel des Versicherers
 
 statt, so hat der neue Versicherer die Mehrprämie zu erheben. Er muss sich vor der
@@ -1570,16 +1668,13 @@ Zwangsmassnahmen
 1 Leistet ein Arbeitgeber einer vollstreckbaren Verfügung keine Folge, so kann das
 
 zuständige Durchführungsorgan, wenn nötig unter Beizug der kantonalen Behörde
-(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196866 über das Verwaltungsverfahren ergreifen.
+(Art. 68), allenfalls neben einer Prämienerhöhung die zur Herbeiführung des rechtmässigen Zustandes erforderlichen Massnahmen nach Artikel 41 des Bundesgesetzes vom 20. Dezember 196867 über das Verwaltungsverfahren ergreifen.
 2 Werden Leben oder Gesundheit von Arbeitnehmern unmittelbar schwer gefährdet,
 
 so ersucht das zuständige Durchführungsorgan die kantonale Behörde (Art. 68), die
 in Artikel 86 Absatz 2 des Gesetzes vorgesehenen vorsorglichen Massnahmen zu
-treffen. Die kantonale Behörde benachrichtigt das zuständige Durchführungsorgan
-über die getroffenen Massnahmen.
-
-65
 66
+67
 
 26
 
@@ -1590,6 +1685,8 @@ SR 172.021
 
 Verordnung
 
+treffen. Die kantonale Behörde benachrichtigt das zuständige Durchführungsorgan
+über die getroffenen Massnahmen.
 Art. 68
 
 Kantonale Behörde
@@ -1610,20 +1707,19 @@ b.
 die Durchführung der Vorschrift zu einer unverhältnismässigen Härte führen
 würde und die Abweichung mit dem Schutz der Arbeitnehmer vereinbar ist.
 
-2
+2 Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern
 
-Bevor der Arbeitgeber den Antrag stellt, muss er den betroffenen Arbeitnehmern
-oder deren Vertretung im Betrieb die Mitspracherechte im Sinne von Artikel 6a gewähren. Er muss das Ergebnis dieser Mitsprache im Antrag festhalten.67
-
+oder deren Vertretung im Betrieb die Mitspracherechte im Sinne von Artikel 6a
+gewähren. Er muss das Ergebnis dieser Mitsprache im Antrag festhalten.68
 3 Der Entscheid über den Antrag wird dem Arbeitgeber durch Verfügung eröffnet.
 
-Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehmern in geeigneter Weise bekanntzugeben.
+Der Arbeitgeber hat eine erteilte Ausnahmebewilligung den betroffenen Arbeitnehmern in geeigneter Weise bekannt zu geben.
 4 Ist ein kantonales Durchführungsorgan des ArG zur Bewilligung zuständig, so holt
 
 es vorher den Bericht des eidgenössischen Durchführungsorgans und durch dessen
 Vermittlung den Mitbericht der SUVA ein.
 
-3. Kapitel:68 Datenbank der Koordinationskommission
+3. Kapitel:69 Datenbank der Koordinationskommission
 Art. 69a
 1 Die Arbeitssicherheits-Vollzugsdatenbank der Koordinationskommission wird von
 
@@ -1632,13 +1728,21 @@ der SUVA betrieben.
 
 Vollzug der Vorschriften über die Arbeitssicherheit und die Sicherheit technischer
 Einrichtungen und Geräte mittels Abrufverfahren auf diese Datenbank zugreifen:
-
-67
-68
-
 a.
+68
+69
 
 die SUVA;
+Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2374).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2917).
+
+27
+
+832.30
+
+Verhütung von Unfällen und Berufskrankheiten
 
 b.
 
@@ -1648,16 +1752,6 @@ c.
 
 die Fachorganisationen, wenn sie der Vertrag mit der SUVA nach Artikel 51
 zum Zugriff berechtigt.
-Fassung gemäss Ziff. I der V vom 6. Okt. 1997, in Kraft seit 1. Jan. 1998 (AS 1997
-2374).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000
-2917).
-
-27
-
-832.30
-
-Verhütung von Unfällen und Berufskrankheiten
 
 Vierter Titel: Arbeitsmedizinische Vorsorge
 1. Kapitel: Unterstellung
@@ -1679,12 +1773,12 @@ bestimmten Betriebskategorien oder bei bestimmten Arbeitsarten sowie von besonde
 2. Kapitel: Vorsorgeuntersuchungen
 Art. 71
 
-Im allgemeinen
+Im Allgemeinen
 
 1 Der Arbeitgeber muss dafür sorgen, dass die den Vorschriften über die arbeitsme-
 
-dizinische Vorsorge unterstehenden Arbeitnehmer durch arbeitsmedizinische Vorsorgeuntersuchungen überwacht werden. Eine arbeitsmedizinische Vorsorgeuntersuchung ist der SUVA zudem bei jedem Verdacht einer vermehrten Gefährdung eines
-Arbeitnehmers zu beantragen.
+dizinische Vorsorge unterstehenden Arbeitnehmer durch arbeitsmedizinische Vorsorgeuntersuchungen überwacht werden. Eine arbeitsmedizinische Vorsorgeuntersuchung ist der SUVA zudem bei jedem Verdacht einer vermehrten Gefährdung
+eines Arbeitnehmers zu beantragen.
 2 Die SUVA bestimmt die Art der Untersuchungen und überwacht ihre Durchfüh-
 
 rung.
@@ -1693,8 +1787,10 @@ rung.
 fachlich geeignet ist, sie durchzuführen. Die SUVA kann Untersuchungen auch
 selbst durchführen oder durchführen lassen.
 4 Nach jeder Vorsorgeuntersuchung sendet der untersuchende Arzt den verlangten
+
 Befund mit seinem Antrag zur Frage der Eignung des Arbeitnehmers (Art. 78) an die
-SUVA. Bestehen Gründe dafür, dass der Arbeitnehmer die gefährdende Arbeit sofort aufgeben muss, teilt dies der Arzt der SUVA unverzüglich mit.
+SUVA. Bestehen Gründe dafür, dass der Arbeitnehmer die gefährdende Arbeit
+sofort aufgeben muss, teilt dies der Arzt der SUVA unverzüglich mit.
 
 28
 
@@ -1708,7 +1804,7 @@ Eintrittsuntersuchungen
 
 1 Der Arbeitgeber muss neu eintretende Arbeitnehmer, die den Vorschriften über die
 
-arbeitsmedizinische Vorsorge unterstehen, spätestens 30 Tage nach Arbeitsaufnahme der SUVA melden. Diese prüft, ob ein Entscheid über die Eignung des Arbeitnehmers (Art. 78) in bezug auf die aufzunehmende Beschäftigung besteht und teilt
+arbeitsmedizinische Vorsorge unterstehen, spätestens 30 Tage nach Arbeitsaufnahme der SUVA melden. Diese prüft, ob ein Entscheid über die Eignung des Arbeitnehmers (Art. 78) in Bezug auf die aufzunehmende Beschäftigung besteht und teilt
 dem Arbeitgeber mit, ob eine Eintrittsuntersuchung erforderlich ist. Die SUVA kann
 Ausnahmen von der Meldepflicht bewilligen.
 2 Den Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen unter-
@@ -1717,13 +1813,14 @@ stehende Arbeitnehmer, über deren Eignung kein Entscheid vorliegt, müssen spä
 3 Arbeitnehmer, die für Arbeiten unter Druckluft, wie Caisson- oder Taucherarbei-
 
 ten, vorgesehen sind, müssen sofort gemeldet werden. Die Eintrittsuntersuchung
-muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei der gefährdenden Arbeit beschäftigt werden, bevor die SUVA zu seiner Eignung Stellung bezogen hat.
+muss vor der Arbeitsaufnahme erfolgen. Der Arbeitnehmer darf nicht bei der gefährdenden Arbeit beschäftigt werden, bevor die SUVA zu seiner Eignung Stellung
+bezogen hat.
 4 Die SUVA kann auch bei anderen Tätigkeiten und Expositionen die Eintrittsunter-
 
 suchungen vor der Arbeitsaufnahme durchführen lassen oder selbst durchführen,
 wenn bereits kurzdauernde Einsätze zu einer Gefährdung der Arbeitnehmer führen
 können oder der Eignungsentscheid für die weitere Ausbildung der Arbeitnehmer
-bedeutsam ist.69
+bedeutsam ist.70
 Art. 73
 
 Kontrolluntersuchungen
@@ -1749,23 +1846,22 @@ Entschädigung
 Die SUVA vergütet dem Arbeitnehmer die durch arbeitsmedizinische Vorsorgeuntersuchungen entstehenden notwendigen Reise-, Unterkunfts- und Verpflegungskosten sowie, im Rahmen des versicherten Höchstverdienstes (Art. 15 UVG), den
 Lohnausfall.
 
-69
+70
 
 Eingefügt durch Ziff. I der V vom 1. Juni 1993 (AS 1993 1895).
 
 29
 
 832.30
-
 Art. 76
 
 Verhütung von Unfällen und Berufskrankheiten
 
 Kontrollbüchlein
 
-1 Die SUVA kann bei besonderer Gefährdung von Arbeitnehmern, die den Vorschr-
+1 Die SUVA kann bei besonderer Gefährdung von Arbeitnehmern, die den Vor-
 
-iften über die arbeitsmedizinischen Vorsorgeuntersuchungen unterstehen, persönliche Kontrollbüchlein einführen.
+schriften über die arbeitsmedizinischen Vorsorgeuntersuchungen unterstehen, persönliche Kontrollbüchlein einführen.
 2 Der Arbeitgeber muss im Kontrollbüchlein die Art der Gefährdung und die Dauer,
 
 während welcher der Arbeitnehmer ihr ausgesetzt war, angeben. Die Entscheide
@@ -1781,9 +1877,10 @@ Nichterfüllung der Untersuchungspflicht
 
 durchgeführt, so darf der Arbeitnehmer bei der gefährdenden Arbeit nicht beschäftigt oder weiterbeschäftigt werden, solange die Untersuchung nicht nachgeholt worden ist und die SUVA zur Eignungsfrage (Art. 78) nicht Stellung genommen hat.
 2 Entzieht sich der Arbeitnehmer einer Vorsorgeuntersuchung und erwirbt er in der
+
 Folge eine damit zusammenhängende Berufskrankheit, verschlimmert sich diese
 oder erleidet er wegen der in seiner Person liegenden Gefährdung einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG gekürzt
-oder verweigert.70
+oder verweigert.71
 
 3. Kapitel: Ausschluss gefährdeter Arbeitnehmer
 Art. 78
@@ -1792,17 +1889,15 @@ Entscheid über die Eignung eines Arbeitnehmers
 
 1 Die SUVA kann durch Verfügung einen Arbeitnehmer, der den Vorschriften über
 
-die arbeitsmedizinische Vorsorge untersteht, von der gefährdenden Arbeit
-ausschliessen (Nichteignung) oder seine Beschäftigung bei dieser Arbeit unter bestimmten Bedingungen zulassen (bedingte Eignung). Der Arbeitgeber erhält eine
-Kopie der Verfügung. Ist der Arbeitnehmer imstande, die Arbeit ohne Bedingungen
-zu verrichten (Eignung), so teilt es die SUVA dem Arbeitnehmer und dem Arbeitgeber mit.
+die arbeitsmedizinische Vorsorge untersteht, von der gefährdenden Arbeit ausschliessen (Nichteignung) oder seine Beschäftigung bei dieser Arbeit unter bestimmten Bedingungen zulassen (bedingte Eignung). Der Arbeitgeber erhält eine Kopie
+der Verfügung. Ist der Arbeitnehmer imstande, die Arbeit ohne Bedingungen zu verrichten (Eignung), so teilt es die SUVA dem Arbeitnehmer und dem Arbeitgeber
+mit.
 2 Die Nichteignung kann nur dann verfügt werden, wenn der Arbeitnehmer bei der
 
 weiteren Ausübung seiner bisherigen Tätigkeit einer erheblichen Gefährdung ausgesetzt ist. Sie kann befristet oder dauernd sein. Die Verfügung muss auf die Beratungs- und Entschädigungsmöglichkeiten (Art. 82, 83 und 86) verweisen.
-3 ...71
-
-70
+3 ...72
 71
+72
 
 30
 
@@ -1834,32 +1929,33 @@ Gültigkeit endet jedoch vorzeitig, wenn die Eignung in der Zwischenzeit durch
 Krankheitserscheinungen oder einen Unfall in Frage gestellt wird. In diesem Falle
 muss der Arbeitgeber die SUVA orientieren.
 2 Lautet die Verfügung auf bedingte Eignung, so hat der Arbeitnehmer die ihm zum
-
 Schutz seiner Gesundheit auferlegten Verpflichtungen einzuhalten.
-3 Lautet eine Verfügung auf befristete oder dauernde Nichteignung, so darf der Ar-
+3 Lautet eine Verfügung auf befristete oder dauernde Nichteignung, so darf der
 
-beitnehmer die gefährdende Arbeit nicht oder nicht vor Ablauf der angesetzten Frist
-aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss er sie auf den
-von der SUVA festgesetzten Zeitpunkt verlassen.
+Arbeitnehmer die gefährdende Arbeit nicht oder nicht vor Ablauf der angesetzten
+Frist aufnehmen. Ist er bereits mit einer solchen Arbeit beschäftigt, so muss er sie
+auf den von der SUVA festgesetzten Zeitpunkt verlassen.
 4 Der Arbeitgeber ist für den Vollzug der Verfügung mitverantwortlich.
 
-Art. 8172
+Art. 8173
 
 Nichtbefolgung einer Verfügung
 
 Beachtet der Arbeitnehmer eine Verfügung über die Eignung nicht und erwirbt oder
-verschlimmert er dadurch die damit zusammenhängende Berufskrankheit oder erleidet er aus diesem Grunde wegen der in seiner Person liegenden Gefährdung einen
-Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1 ATSG
-gekürzt oder verweigert.
+verschlimmert er dadurch die damit zusammenhängende Berufskrankheit oder
+erleidet er aus diesem Grunde wegen der in seiner Person liegenden Gefährdung
+einen Berufsunfall, so werden ihm die Geldleistungen nach Artikel 21 Absatz 1
+ATSG gekürzt oder verweigert.
 
 4. Kapitel: Ansprüche des Arbeitnehmers
 1. Abschnitt: Persönliche Beratung
 Art. 82
 Der von einer Arbeit befristet oder dauernd ausgeschlossene Arbeitnehmer kann von
-der SUVA persönliche Beratung beanspruchen. Die SUVA hat ihn über die praktische Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen bekanntzugeben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes wenden
-kann.
+der SUVA persönliche Beratung beanspruchen. Die SUVA hat ihn über die praktische Tragweite des Ausschlusses umfassend zu informieren und ihm die Stellen
+bekannt zu geben, an die er sich bei der Suche eines geeigneten Arbeitsplatzes
+wenden kann.
 
-72
+73
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
@@ -1870,11 +1966,11 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 
 Verhütung von Unfällen und Berufskrankheiten
 
-Art. 82a73
+Art. 82a74
 
 Gebühren
 
-Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198274 über
+Die Regelung gemäss Artikel 72a der Verordnung vom 20. Dezember 198275 über
 die Unfallversicherung gilt sinngemäss.
 
 2. Abschnitt: Übergangstaggeld
@@ -1900,8 +1996,8 @@ Art. 85
 
 Auszahlung
 
-1 Das Übergangstaggeld wird monatlich im nachhinein ausbezahlt.
-2 ...75
+1 Das Übergangstaggeld wird monatlich im Nachhinein ausbezahlt.
+2 ...76
 
 3. Abschnitt: Übergangsentschädigung
 Art. 86
@@ -1912,9 +2008,9 @@ Anspruch
 
 nur als bedingt geeignet erklärt worden ist, erhält vom Versicherer eine Übergangsentschädigung, wenn er:
 
-73
 74
 75
+76
 
 32
 
@@ -1928,7 +2024,6 @@ b.
 
 in einem Zeitraum von zwei Jahren unmittelbar vor Erlass der Verfügung
 oder vor einem medizinisch notwendigen und tatsächlich vollzogenen
-Wechsel der Beschäftigung bei einem der Versicherung unterstellten Arbeitgeber mindestens 300 Tage lang die gefährdende Arbeit ausgeübt hat;
 
 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
@@ -1939,6 +2034,7 @@ Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
 
 Verordnung
 
+Wechsel der Beschäftigung bei einem der Versicherung unterstellten Arbeitgeber mindestens 300 Tage lang die gefährdende Arbeit ausgeübt hat;
 c.
 
 innert zweier Jahre, nachdem die Verfügung in Rechtskraft erwachsen oder
@@ -1951,9 +2047,10 @@ ein entsprechendes Gesuch stellt.
 von zwei Jahren wegen Krankheit, Mutterschaft, Unfall, Militärdienst oder Arbeitslosigkeit die gefährdende Arbeit während mehr als einem Monat nicht ausüben, so
 wird die Frist um die Dauer der Verhinderung verlängert.
 3 Hat der Arbeitnehmer die gefährdende Arbeit einzig deshalb nicht während der in
-Absatz 1 Buchstabe b festgesetzten Dauer von 300 Tagen verrichtet, weil dies angesichts der Art dieser Arbeit praktisch ausgeschlossen war, so hat er trotzdem Anspruch auf die Übergangsentschädigung, wenn er die Arbeit regelmässig ausgeübt
-hat.
 
+Absatz 1 Buchstabe b festgesetzten Dauer von 300 Tagen verrichtet, weil dies angesichts der Art dieser Arbeit praktisch ausgeschlossen war, so hat er trotzdem
+Anspruch auf die Übergangsentschädigung, wenn er die Arbeit regelmässig ausgeübt
+hat.
 Art. 87
 
 Höhe und Dauer
@@ -1964,15 +2061,16 @@ nehmer wegen des befristeten oder dauernden Ausschlusses von der ihn gefährdend
 erleidet. Als Lohn gilt der versicherte Verdienst nach Artikel 15 des Gesetzes.
 2 Erhält ein Arbeitnehmer, dem eine Übergangsentschädigung zugesprochen wurde,
 
-später Taggelder oder eine Rente für die Folgen eines Berufsunfalls oder einer Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhängt, so
-kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
+später Taggelder oder eine Rente für die Folgen eines Berufsunfalls oder einer
+Berufskrankheit, die mit der in der Verfügung bezeichneten Arbeit zusammenhängt,
+so kann die Übergangsentschädigung an diese Leistungen ganz oder teilweise angerechnet werden.
 3 Die Übergangsentschädigung wird während höchstens vier Jahren ausgerichtet.
 
-Art. 8876
+Art. 8877
 
 Auszahlung
 
-Die Übergangsentschädigung wird monatlich im voraus entrichtet.
+Die Übergangsentschädigung wird monatlich im Voraus entrichtet.
 
 4. Abschnitt:
 Kürzung des Übergangstaggeldes oder der Übergangsentschädigung
@@ -1980,15 +2078,12 @@ Art. 89
 1 Trifft das Übergangstaggeld oder die Übergangsentschädigung mit anderen Sozial-
 
 versicherungsleistungen zusammen, so wird es oder sie nach Artikel 69 ATSG
-gekürzt.77
+gekürzt.78
 
-76
 77
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001 (AS 2001
-1393).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002
-3921).
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1393).
 
 33
 
@@ -1998,7 +2093,7 @@ Verhütung von Unfällen und Berufskrankheiten
 
 2 Die Übergangsentschädigung wird nach Artikel 21 Absätze 1 und 4 ATSG gekürzt
 
-oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:78
+oder verweigert, wenn der Berechtigte seine Stellung auf dem Arbeitsmarkt verschlechtert hat, indem er:79
 a.
 
 die Vorschriften über die arbeitsmedizinischen Vorsorgeuntersuchungen
@@ -2024,14 +2119,10 @@ Art. 91
 Durch den Prämienzuschlag gedeckte Kosten
 
 Folgende Kosten werden aus dem Prämienzuschlag für die Verhütung von Berufsunfällen und Berufskrankheiten (Art. 87 UVG) gedeckt:
-
-78
-
-34
-
 a.
 
-die Kosten der Durchführungsorgane des ArG für ihre nach dieser Verordnung ausgeübte Aufsicht über die Anwendung der Vorschriften über die Arbeitssicherheit in den Betrieben, ausgenommen die Kosten des Plangenehmigungs- und Betriebsbewilligungsverfahrens (Art. 7 und 8 ArG);
+die Kosten der Durchführungsorgane des ArG für ihre nach dieser Verordnung ausgeübte Aufsicht über die Anwendung der Vorschriften über die
+Arbeitssicherheit in den Betrieben, ausgenommen die Kosten des Plangenehmigungs- und Betriebsbewilligungsverfahrens (Art. 7 und 8 ArG);
 
 b.
 
@@ -2053,6 +2144,14 @@ e.
 
 die Kosten der Versicherer für die Erfüllung besonderer Aufträge der Koordinationskommission;
 
+f.80 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 19. März 197681 über die Sicherheit von technischen Einrichtungen und Geräten im Bereich der Arbeitssicherheit.
+78
+79
+
+34
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3921).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3921).
 
@@ -2060,7 +2159,6 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 
 Verordnung
 
-f.79 die Kosten der Durchführungsorgane für die Vollzugsaufgaben des Bundesgesetzes vom 19. März 197680 über die Sicherheit von technischen Einrichtungen und Geräten im Bereich der Arbeitssicherheit.
 Art. 92
 
 Verwendung des Prämienzuschlages
@@ -2083,10 +2181,11 @@ dieser festgesetzten Zeitpunkt die im nächsten Jahr zu erwartenden Nettoprämie
 3 Gestützt auf die nach den Absätzen 1 und 2 eingereichten Angaben erstellt die
 
 Koordinationskommission ihren Voranschlag.
-4 Der Voranschlag der Koordinationskommission bildet die Grundlage für den Um-
+4 Der
 
-fang und die Ausrichtung der Vergütungen an die Durchführungsorgane sowie für
-den Antrag an den Bundesrat zur Änderung des Prämienzuschlages.
+Voranschlag der Koordinationskommission bildet die Grundlage für den
+Umfang und die Ausrichtung der Vergütungen an die Durchführungsorgane sowie
+für den Antrag an den Bundesrat zur Änderung des Prämienzuschlages.
 Art. 94
 
 Festsetzung des Prämienzuschlages
@@ -2097,9 +2196,11 @@ Art. 95
 
 Überweisung des Prämienzuschlages
 
-1 Die Versicherer überweisen der SUVA die eingegangenen Prämienzuschläge je-
+1 Die
 
-weils auf das Ende des der Zahlung folgenden Vierteljahres.
+Versicherer überweisen der SUVA die eingegangenen Prämienzuschläge
+jeweils auf das Ende des der Zahlung folgenden Vierteljahres.
+
 2 Die Versicherer müssen die Erhebung und Überweisung des Prämienzuschlages
 
 alljährlich durch eine externe Revisionsstelle prüfen lassen. Der Bericht dieser Stelle
@@ -2112,11 +2213,15 @@ Vergütung an die Durchführungsorgane
 1 Die Durchführungsorgane unterbreiten der Koordinationskommission vierteljähr-
 
 lich eine Abrechnung mit Belegen über ihre Aufwendungen.
-79
-80
+2 Geben die Abrechnungen zu keinen Beanstandungen Anlass, so werden die Vergü-
 
-Eingefügt durch Ziff. II 1 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002
-853).
+tungen nach der Vergütungsordnung (Art. 54) den betreffenden Durchführungsorganen ausgerichtet.
+
+80
+81
+
+Eingefügt durch Ziff. II 1 der V vom 27. März 2002, in Kraft seit 1. Mai 2002
+(AS 2002 853).
 SR 819.1
 
 35
@@ -2125,10 +2230,9 @@ SR 819.1
 
 Verhütung von Unfällen und Berufskrankheiten
 
-2 Geben die Abrechnungen zu keinen Beanstandungen Anlass, so werden die Vergütungen nach der Vergütungsordnung (Art. 54) den betreffenden Durchführungsorganen ausgerichtet.
 3 Die Koordinationskommission kann die Abrechnungen der Durchführungsorgane
-revidieren oder durch eine Revisionsstelle revidieren lassen.
 
+revidieren oder durch eine Revisionsstelle revidieren lassen.
 Art. 97
 
 Befreiung vom Prämienzuschlag
@@ -2147,8 +2251,8 @@ UVG) ist so zu bemessen, dass daraus mindestens die jährlichen Beiträge der si
 der obligatorischen Unfallversicherung beteiligenden Versicherer für die BfU
 (Art. 59) bestritten werden können.
 2 Die SUVA und die anderen Versicherer unterbreiten dem Bundesrat ihren Antrag
-zur Festsetzung des Prämienzuschlages. Der Bundesrat hört die interessierten Organisationen an.
 
+zur Festsetzung des Prämienzuschlages. Der Bundesrat hört die interessierten Organisationen an.
 Art. 99
 
 Festsetzung des Prämienzuschlages
@@ -2176,22 +2280,23 @@ Erhebung von ausserordentlichen statistischen Daten zur Verhütung von
 Nichtberufsunfällen für die BfU.
 
 2 Die Versicherer rechnen über die Verwendung des Prämienzuschlages gesondert
-
 ab.
 
+...82
+Art. 10183
+82
+83
+
 36
+
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
+Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
 
 832.30
 
 Verordnung
 
-...81
-Art. 10182
-
-...
-Art. 102–10383
-
-Siebenter Titel: Schlussbestimmungen
+Art. 102–10384
 Art. 104
 
 Vorbehalt des Polizeirechts
@@ -2204,42 +2309,53 @@ Art. 105
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-81
-82
-83
-84
-85
-86
-87
-
 a.
 
-die Verordnung vom 23. Dezember 196084 über die Verhütung von Berufskrankheiten;
+die Verordnung vom 23. Dezember 196085 über die Verhütung von Berufskrankheiten;
 
 b.
 
-die Verordnung vom 8. Mai 196885 über die Koordination der Durchführung
+die Verordnung vom 8. Mai 196886 über die Koordination der Durchführung
 des Kranken- und Unfallversicherungsgesetzes und des Arbeitsgesetzes auf
 dem Gebiete der Verhütung von Unfällen und Berufskrankheiten;
 
 c.
 
-die Verfügung vom 9. Februar 197086 des Eidgenössischen Departementes
+die Verfügung vom 9. Februar 197087 des Eidgenössischen Departementes
 des Innern über die Durchführung der Unfallverhütung in der Landwirtschaft;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196587 betreffend Zusammensetzung und Entschädigung der gemäss
+die Verfügung des Eidgenössischen Departementes des Innern vom 14. Januar 196588 betreffend Zusammensetzung und Entschädigung der gemäss
 Artikel 22 der Verordnung II vom 3. Dezember 1917 über die Unfallversicherung zu bestellenden technischen Kommission.
 
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2917).
+Art. 106
+
+Änderung bisherigen Rechts
+
+1. Die Verordnung vom 14. November 197989 über die Mitteilung kantonaler Strafentscheide wird wie folgt geändert:
+Art. 4 Ziff. 19bis
+...
+2. Die Verordnung vom 26. Januar 197290 über die Arbeit in Unternehmen
+des öffentlichen Verkehrs wird wie folgt geändert:
+Art. 24 Abs. 1 Bst. a und b
+...
+
+84
+85
+86
+87
+88
+89
+90
+
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
 [AS 1960 1660]
 [AS 1968 617]
 [AS 1970 283]
 [AS 1965 81]
+[AS 1979 1953, 1980 1031, 1981 572 Art. 72 Ziff. 1. AS 1984 1350 Art. 6 Abs. 1]
+SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
 37
 
@@ -2247,82 +2363,40 @@ Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3921).
 
 Verhütung von Unfällen und Berufskrankheiten
 
-Art. 106
-
-Änderung bisherigen Rechts
-
-1 Die Verordnung vom 14. November 197988 über die Mitteilung kantonaler Straf-
-
-entscheide wird wie folgt geändert:
-Art. 4 Ziff. 19bis
-...
-2 Die Verordnung vom 26. Januar 197289 über die Arbeit in Unternehmen des öf-
-
-fentlichen Verkehrs wird wie folgt geändert:
-Art. 24 Abs. 1 Bst. a und b
-...
 Art. 107
 
 Weitergeltung von Erlassen
 
 Folgende Erlasse bleiben vorläufig in Kraft:
-
-88
-89
-90
-91
-92
-
-93
-94
-95
-
-38
-
 a.
 
-die Verordnung III vom 26. März 196990 zum Bundesgesetz über die Arbeit
+die Verordnung III vom 26. März 196991 zum Bundesgesetz über die Arbeit
 in Industrie, Gewerbe und Handel (Gesundheitsvorsorge und Unfallverhütung in industriellen Betrieben), für das Plangenehmigungs- und Betriebsbewilligungsverfahren sowie für die allgemeine Gesundheitsvorsorge;
 
 b.
 
-die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten91, die gestützt auf das Bundesgesetz vom 13. Juni 191192 über die Kranken- und Unfallversicherung erlassen worden sind;
+die Verordnungen über die Verhütung von Unfällen und Berufskrankheiten92, die gestützt auf das Bundesgesetz vom 13. Juni 191193 über die Kranken- und Unfallversicherung erlassen worden sind;
 
 c.
 
-die Verordnung vom 12. Mai 197193 über Unfallverhütungsmassnahmen bei
+die Verordnung vom 12. Mai 197194 über Unfallverhütungsmassnahmen bei
 landwirtschaftlichen Neu- und Umbauten;
 
 d.
 
-die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196094 über die technischen Massnahmen zur Verhütung von Berufskrankheiten, die durch chemische Stoffe verursacht werden;
+die Verfügung des Eidgenössischen Departementes des Innern vom 26. Dezember 196095 über die technischen Massnahmen zur Verhütung von
+Berufskrankheiten, die durch chemische Stoffe verursacht werden;
 
 e.
 
 die Verfügung I des Eidgenössischen Volkswirtschaftsdepartementes vom
-8. September 194895 über die technischen Massnahmen zur Verhütung und
+8. September 194896 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge;
-
-[AS 1979 1953, 1980 1031, 1981 572 Art. 72 Ziff. 1. AS 1984 1350 Art. 6 Abs. 1]
-SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-[AS 1969 561]
-SR 832.311.11/.16, 832.311.19, 832.312.11, 832.312.12/.314.12
-[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2, 1977 2249 Ziff.
-I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990
-1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350, 1995 511. AS 1995 1328
-Anhang Ziff. 1]
-SR 832.311.142
-SR 832.321.11
-SR 832.323.111
-
-832.30
-
-Verordnung
 
 f.
 
 die Verfügung II des Eidgenössischen Volkswirtschaftsdepartementes vom
-10. Oktober 195196 über die technischen Massnahmen zur Verhütung und
+10. Oktober 195197 über die technischen Massnahmen zur Verhütung und
 Bekämpfung der Quarzstaublunge.
 
 Art. 108
@@ -2333,12 +2407,42 @@ Art. 108
 
 schen Weisungen sowie die rechtskräftigen Verfügungen über die Unterstellung von
 Betrieben unter die Vorschriften über die medizinischen Vorbeugungsmassnahmen
-der Verordnung vom 23. Dezember 196097 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
+der Verordnung vom 23. Dezember 196098 über die Verhütung von Berufskrankheiten behalten ihre Gültigkeit. Das gleiche gilt für die Entscheide über Eignung oder
 Nichteignung.
 2 Bestehende Gebäude und andere Konstruktionen sowie bestehende technische Ein-
 
-richtungen und Geräte, die den Anforderungen dieser Verordnung nicht entsprechen, dürfen nur dann weiter benützt werden, wenn die Sicherheit der Arbeitnehmer
-durch andere ebenso wirksame Massnahmen gewährleistet wird, dies jedoch spätestens bis 31. Dezember 1987.
+richtungen und Geräte, die den Anforderungen dieser Verordnung nicht entsprechen,
+dürfen nur dann weiter benützt werden, wenn die Sicherheit der Arbeitnehmer durch
+91
+92
+93
+
+94
+95
+96
+97
+98
+
+38
+
+[AS 1969 561. AS 1993 2553 Art. 41 Abs. 1]
+SR 832.311.12, 832.311.16, 832.312.11, 832.312.13, 832.312.16/.314.12
+[BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
+1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
+Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37 2350,
+1995 511. AS 1995 1328 Anhang Ziff. 1]
+[AS 1971 749. AS 2005 4289 Art. 85 Bst. g]
+SR 832.321.11
+[AS 1948 970. AS 2005 4289 Art. 85 Bst. e]
+SR 832.323.112
+[AS 1960 1660]
+
+832.30
+
+Verordnung
+
+andere ebenso wirksame Massnahmen gewährleistet wird, dies jedoch spätestens bis
+31. Dezember 1987.
 3 Die in Artikel 86 Absatz 1 Buchstabe b (Anspruch auf Übergangsentschädigung)
 
 festgesetzte Frist von zwei Jahren gilt auch dann, wenn der Arbeitnehmer die zur
@@ -2350,17 +2454,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-Schlussbestimmung der Änderung vom 1. Juni 199398
+Schlussbestimmung der Änderung vom 1. Juni 199399
 Die Koordinationskommission berichtet innerhalb eines Jahres nach Inkrafttreten
-dieser Änderung dem Eidgenössischen Departement des Innern über die Erarbeitung
-der Richtlinien nach Artikel 11b.
+dieser Änderung dem Departement über die Erarbeitung der Richtlinien nach Artikel
+11b.
 
-96
-97
-98
+99
 
-SR 832.323.112
-[AS 1960 1660]
 AS 1993 1895
 
 39
