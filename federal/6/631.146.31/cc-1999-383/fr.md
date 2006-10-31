@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061001-fr-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 17 octobre 2006)
+du 20 septembre 1999 (Etat le 21 novembre 2006)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -172,7 +172,8 @@ du 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
 (RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257),
 du 19 avril 2006 (RO 2006 1431), du 31 mai 2006 (RO 2006 2405), du 14 juin 2006
 (RO 2006 2407), du 30 juin 2006 (RO 2006 2859), du 31 juillet 2006 (RO 2006 3245),
-du 12 sept. 2006 (RO 2006 3923) et du 28 sept. 2006 (RO 2006 4129).
+du 12 sept. 2006 (RO 2006 3923), du 28 sept. 2006 (RO 2006 4129) et du 31 oct. 2006
+(RO 2006 4543).
 RS 632.10 annexe
 
 631.146.31
@@ -805,7 +806,7 @@ humaine
 10.—
 10.—
 
-13.80
+12.60
 
 —.60
 
@@ -912,7 +913,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-16.20
+14.40
 
 10.—
 10.—
@@ -926,7 +927,7 @@ l’affouragement
 
 1.50
 10.—
-6.50
+3.85
 
 631.146.31
 
@@ -950,7 +951,7 @@ pour la fabrication
 d’extraits de malt pour
 denrées alimentaires
 
-7.60
+4.95
 
 pour la fabrication de
 dextrine et de glucose
