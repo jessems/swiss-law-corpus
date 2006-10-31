@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/181054/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/181057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Willi Haag
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Pflegeheim-Versorgungsgebiet
-Name des Heimes
+Name des Heims
 
 Ort
 
@@ -109,11 +109,37 @@ Alters- und Pflegeheim Marienheim St.Gallen
 
 108
 
+1
+Wahlkreis St.Gallen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 GHG Marthaheim
 
 St.Gallen
 
 39
+
+alle
+Pflegestufen
 
 Altersheim Rotmonten
 
@@ -121,40 +147,11 @@ St.Gallen
 
 51
 
-1 Wahlkreis St.Gallen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Verein Altersheime Sömmerli
 
 St.Gallen
 
 130
-
-alle
-Pflegestufen
 
 Kursana Residenz
 
@@ -168,17 +165,17 @@ St.Gallen
 
 14
 
-Wienerberg Wohn- und Pflegehaus St.Gallen
-
-63
-
-Alters- und Pflegeheim
-Notkerianum
-Evang. Pflegeheim Heiligkreuz
+Wienerberg Wohn- und Pflegehaus
 
 St.Gallen
 
+63
+
+Alters- und Pflegeheim Notkerianum St.Gallen
+
 80
+
+Evang. Pflegeheim Heiligkreuz
 
 St.Gallen
 
@@ -242,6 +239,12 @@ Bernhardzell
 
 46
 
+Tagesheim Notker-Stübli
+
+St.Gallen
+
+5
+
 alle
 Pflegestufen
 alle
@@ -272,13 +275,21 @@ alle
 Pflegestufen
 alle
 Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
+«la vita» Seniorenzentrum Goldach Goldach
+
+68
 
 2
 Wahlkreis Rorschach
-«la vita» Seniorenzentrum Goldach Goldach
-Pflegeheim der Region Rorschach
 
-68
+Pflegeheim der Region Rorschach
 
 Rorschacherberg 104
 
@@ -354,6 +365,13 @@ Alters- und Pflegeheim Hof Haslach Au
 
 60
 
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 Alters- und Pflegeheim Städtli
 
 Berneck
@@ -362,28 +380,16 @@ Berneck
 
 Alterswohn- und Pflegeheim
 Verahus
-Alters- und Pflegeheim Rheinauen
 
 Balgach
 
 52
 
+Alters- und Pflegeheim Rheinauen
+
 Diepoldsau
 
 37
-
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
 
 Altersheim Augiessen
 
@@ -392,12 +398,11 @@ Widnau
 46
 
 Altersheim Geserhus RebsteinMarbach
+Alterswohnsitz Salvia
 
 Rebstein
 
 48
-
-Alterswohnsitz Salvia
 
 Rebstein
 
@@ -536,24 +541,12 @@ Knoblisbühl
 
 15
 
-Alters- und Pflegeheim Aeschen
-
-Amden
-
-22
-
-Alters- und Pflegeheim Pelikan
-
-Weesen
-
-43
-
-Alters- und Pflegeheim St.Josef
-
-Weesen
-
-13
-
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 alle
 Pflegestufen
 alle
@@ -590,6 +583,10 @@ Pflegestufen
 
 5
 Wahlkreis Sarganserland
+
+6
+Wahlkreis See-Gaster
+
 alle
 Pflegestufen
 alle
@@ -611,14 +608,23 @@ Pflegestufen
 alle
 Pflegestufen
 
-6
-Wahlkreis See-Gaster
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+Alters- und Pflegeheim Aeschen
+
+Amden
+
+22
+
+Alters- und Pflegeheim Pelikan
+
+Weesen
+
+43
+
+Alters- und Pflegeheim St.Josef
+
+Weesen
+
+13
 
 Alters- und Pflegeheim Eichen
 
@@ -626,13 +632,11 @@ Schänis
 
 31
 
-Alters- und Pflegezentrum
-Kreuzstift
-Altersheim Tschächli
-
-Schänis
+Alters- und Pflegezentrum Kreuzstift Schänis
 
 69
+
+Altersheim Tschächli
 
 Benken
 
@@ -698,7 +702,7 @@ Alters- und Pflegeheim Bühl
 
 Jona
 
-62
+70
 
 Verein Pflegewohnungen
 Rapperswil-Jona Porthof
@@ -766,6 +770,12 @@ alle
 Pflegestufen
 alle
 Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 7
 Wahlkreis Toggenburg
@@ -781,47 +791,43 @@ Unterwasser
 
 10
 
+Wohn- und Pflegeheim Heimetli
+
 NesslauKrummenau
-Alters- und Pflegeheim Churfirsten NesslauKrummenau
-Wohnheim Speer
+NesslauKrummenau
 Ebnat-Kappel
 
 24
-
-Alters- und Pflegeheim EbnatKappel
-Alters- und Pflegeheim Risi
-
-Ebnat-Kappel
-
-96
 
 Wattwil
 
 91
 
-Alters- und Pflegeheim Gärtli AG
-
 Wattwil
 
 19
 
-Wohn- und Pflegeheim
-Kronenwiese
-Pflegeheim Loreto
-
-Wattwil
+Wohn- und Pflegeheim Kronenwiese Wattwil
 
 21
 
-Lichtensteig
+Pflegeheim Loreto
 
 16
 
-Dorfplatz Pflege und Kur für
-Betagte
+Alters- und Pflegeheim Churfirsten
+Alters- und Pflegeheim EbnatKappel
+Alters- und Pflegeheim Risi
+Alters- und Pflegeheim Gärtli AG
+
+Lichtensteig
+
+59
+117
+
+Dorfplatz Pflege und Kur für Betagte Oberhelfenschwil 31
 Alters- und Pflegeheim
 
-Oberhelfenschwil 31
 Brunnadern
 
 64
@@ -838,11 +844,38 @@ Mosnang
 
 26
 
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
 Sonnegrund, Haus für Betagte
 
 Kirchberg
 
-72
+80
 
 Residenz Rosenau
 
@@ -850,65 +883,16 @@ Kirchberg
 
 71
 
-Wohn- und Pflegeheim Heimetli
-
-59
-21
-
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-
 Alters- und Pflegeheim Mogelsberg Mogelsberg
 
 38
 
 alle
 Pflegestufen
-
 alle
 Pflegestufen
 alle
 Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen7
 
 8
 Wahlkreis Wil
@@ -990,13 +974,7 @@ Züberwangen
 
 20
 
-Genossenschaft Heimpflege
-Vorderau
 Sonnental Pflegeheim AG
-
-Züberwangen
-
-7
 
 Oberbüren
 
@@ -1015,17 +993,34 @@ Pflegestufen
 alle
 Pflegestufen
 alle
+Pflegestufen11
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
 Pflegestufen
 alle
 Pflegestufen
 
 1 Im Amtsblatt veröffentlicht am 29. August 2005, ABl 2005, 1695; in
-Vollzug ab 1. September 2005.
+Vollzug ab 1. September 2005. Geändert durch Nachtrag vom 3. Oktober
+2006, nGS 42-15.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
+7 Fassung gemäss Nachtrag
+8 Fassung gemäss Nachtrag
+9 Fassung gemäss Nachtrag.
+10 Fassung gemäss Nachtrag.
+11 Die in Anhang 4 des Vertrages zwischen dem Verband St.Gallischer
 Betagten- und Pflegeheime VBP und santésuisse St.Gallen-Thurgau-Glarus
 festgelegten Zulassungsbedingungen für Institutionen sind einzuhalten.
