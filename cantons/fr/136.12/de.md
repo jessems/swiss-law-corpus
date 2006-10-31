@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "136.12"
 title: "Tarif über die Entschädigungen der Rechtsbeistände bei der unentgeltlichen Rechtspflege in Zivil- und Strafsachen und bei der Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/27791/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/27793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5953"
 format: "pdf"
 ---
@@ -31,9 +31,11 @@ Art. 1
 Strafsachen wird auf Grund des Arbeitsaufwands sowie des Umfangs und
 des Schwierigkeitsgrads der Angelegenheit festgesetzt.
 2 Wird die Entschädigung auf Grund einer detaillierten Kostenliste
-festgesetzt, so beträgt der Stundenansatz 150 Franken.
+festgesetzt, so beträgt der Stundenansatz 170 Franken.
 Art. 2
-1 Die für die Führung des Prozesses notwendigen Auslagen werden zu
+1 Die
+
+für die Führung des Prozesses notwendigen Auslagen werden zu
 ihrem vollen Preis entschädigt; die folgenden Bestimmungen bleiben
 vorbehalten.
 2 Für einzelne Fotokopien beträgt die Entschädigung 30 Rappen. Mussten

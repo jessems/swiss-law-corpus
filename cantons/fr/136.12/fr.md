@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "136.12"
 title: "Tarif über die Entschädigungen der Rechtsbeistände bei der unentgeltlichen Rechtspflege in Zivil- und Strafsachen und bei der Hilfe an Opfer von Straftaten"
 lang: "fr"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/27791/fr"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/27793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5953"
 format: "pdf"
 ---
@@ -31,7 +31,7 @@ Art. 1
 pénale est fixée compte tenu du travail requis, de l’importance et de la
 difficulté de l’affaire.
 2 En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
-horaire est de 150 francs.
+horaire est de 170 francs.
 Art. 2
 1 Les débours nécessaires à la conduite du procès sont remboursés au prix
 coûtant, sous réserve de ce qui suit.
