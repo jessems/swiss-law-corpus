@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 23. Mai 2006)
+vom 6. Oktober 1986 (Stand am 31. Oktober 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -177,8 +177,7 @@ ausgestellten Ausweis besitzt.
 
 e.
 
-Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz
-haben;
+Beamte ausländischer Verwaltungen, die ihren Dienstort in der Schweiz haben;
 
 f.
 
@@ -535,8 +534,7 @@ Arbeitsmarkt und Arbeitsbeschaffung
 
 b.
 
-Ausländer, die in der Schweiz invalid geworden sind und ihre bisherige
-Tätigkeit nicht weiterführen können;
+Ausländer, die in der Schweiz invalid geworden sind und ihre bisherige Tätigkeit nicht weiterführen können;
 
 c.
 
@@ -547,15 +545,13 @@ oder bildenden Kunst,
 2. Zirkus- und Variétéartisten;
 3. ...36
 
-d.37 Ausländer, die innerhalb eines Kalenderjahres insgesamt längstens vier
-Monate in der Schweiz erwerbstätig sind, sofern:
+d.37 Ausländer, die innerhalb eines Kalenderjahres insgesamt längstens vier Monate in der Schweiz erwerbstätig sind, sofern:
 1. Dauer und Zweck des Aufenthaltes zum vornherein feststehen,
 2.38 sie nicht einen andern solchen Ausländer im gleichen Betrieb ersetzen
 (Rotation),
 3.–4. ...39
 5.40 die Zahl dieser kurzfristig beschäftigten Ausländer nur in begründeten
-Ausnahmefällen einen Viertel des gesamten Personalbestandes im
-Betrieb überschreitet;
+Ausnahmefällen einen Viertel des gesamten Personalbestandes im Betrieb überschreitet;
 
 35
 36
@@ -629,8 +625,8 @@ eine fremdenpolizeiliche Bewilligung erforderlich ist:45
 1. Angehörige diplomatischer und ständiger Missionen und konsularischer
 Posten, die einen vom Eidgenössischen Departement für auswärtige
 Angelegenheiten ausgestellten Ausweis besitzen,
-2. Beamte internationaler Organisationen mit Sitz in der Schweiz, die
-einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen,
+2. Beamte internationaler Organisationen mit Sitz in der Schweiz, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten
+ausgestellten Ausweis besitzen,
 3. andere bei diesen Organisationen tätige Personen, die einen vom Eidgenössischen Departement für auswärtige Angelegenheiten ausgestellten Ausweis besitzen.
 4. ...46
 
@@ -956,8 +952,7 @@ a.
 
 b.83
 
-Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit
-erteilt worden ist;
+Jahresaufenthalter, denen die Bewilligung für eine bestimmte Tätigkeit erteilt worden ist;
 
 c.
 
@@ -1008,11 +1003,9 @@ Stelle nach den Vorschriften des Bundes nichts entgegensteht.86
 
 4bis Hat der Grenzgänger seit fünf Jahren eine Erwerbstätigkeit ausgeübt, so darf der
 Stellen-, Berufs- und Kantonswechsel nur verweigert werden, wenn schwere Störungen des Arbeitsmarktes dies erfordern.87
-4ter Dem
+4ter Dem Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen Ar-
 
-Grenzgänger wird der Kantonswechsel bewilligt, wenn er am neuen
-Arbeitsplatz für den gleichen Arbeitgeber tätig bleibt.88
-
+beitsplatz für den gleichen Arbeitgeber tätig bleibt.88
 5 Stagiaires kann der Stellen- oder Kantonswechsel bewilligt werden, wenn Gründe
 
 der sprachlichen und beruflichen Weiterbildung es erfordern.
@@ -1122,8 +1115,7 @@ der Gesuchsteller die notwendigen finanziellen Mittel hat; und
 
 f.
 
-die Wiederausreise nach Beendigung des Studienaufenthalts gesichert
-erscheint.
+die Wiederausreise nach Beendigung des Studienaufenthalts gesichert erscheint.
 
 Art. 3392
 
@@ -1279,8 +1271,7 @@ Vorentscheid zu Bewilligungen
 
 erteilt, die ihn zu einer Erwerbstätigkeit berechtigt, verfügt die Arbeitsmarktbehörde,
 ob die Voraussetzungen zur Ausübung einer Erwerbstätigkeit (Art. 6–11) erfüllt
-sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und
-Arbeitsmarktlage es gestattet, dass:
+sind. Ausserdem entscheidet sie je nach dem Gesuch, ob die Wirtschafts- und Arbeitsmarktlage es gestattet, dass:
 a.
 
 ein Ausländer angestellt wird;
@@ -1774,31 +1765,31 @@ a.
 
 Höchstzahlen für die Kantone: 2000
 Zürich
-352
+402
 Bern
-236
+252
 Luzern
-101
+88
 Uri
-12
+8
 Schwyz
-36
+28
 Obwalden
-12
+7
 Nidwalden
-10
+9
 Glarus
-18
+10
 Zug
-30
+36
 Freiburg
-63
+52
 Solothurn
-60
+59
 Basel-Stadt
-77
+84
 Basel-Landschaft
-64
+63
 
 b.
 
@@ -1816,38 +1807,34 @@ Neuenburg
 Genf
 Jura
 
-25
-22
-6
-106
-69
-123
-59
-76
-165
-75
-60
-124
 19
+11
+3
+121
+51
+136
+52
+91
+158
+65
+45
+133
+17
 
 Höchstzahl für den Bund: 2000
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
-3 Die durch die Änderung vom 20. Oktober 2004141 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2006 bis 31. Oktober 2007.
+3 Die durch die Änderung vom 26. Oktober 2005141 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
-4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
-
-Ungarn, Zypern, der Slowakischen und der Tschechischen Republik gelten die
-besonderen Höchstzahlen von Artikel 58 Absatz 3.
 
 140
 141
 
 26
 
-Fassung gemäss Ziff. II der V vom 26. Okt. 2005 (AS 2005 4841).
-AS 2004 4389
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006 (AS 2006 4225).
+AS 2005 4841
 
 823.21
 
@@ -1857,36 +1844,36 @@ Anhang 2142
 (Art. 20 und 21)
 1 Die Höchstzahlen der Bewilligungen für Kurzaufenthalter werden insgesamt auf
 
-5000 festgesetzt:
+7000 festgesetzt:
 a.
 
-Höchstzahlen für die Kantone: 2500
+Höchstzahlen für die Kantone: 3500
 Zürich
-235
+706
 Bern
-294
+441
 Luzern
-120
+154
 Uri
-27
+13
 Schwyz
-51
+50
 Obwalden
-37
+13
 Nidwalden
-20
+16
 Glarus
-18
+17
 Zug
-24
+64
 Freiburg
-69
+90
 Solothurn
-35
+104
 Basel-Stadt
-37
+146
 Basel-Landschaft
-38
+110
 
 b.
 
@@ -1904,36 +1891,32 @@ Neuenburg
 Genf
 Jura
 
-12
-17
-10
-108
-402
-85
-55
-140
-218
-277
 33
-120
-18
+20
+6
+213
+89
+237
+90
+159
+276
+113
+78
+232
+30
 
-Höchstzahl für den Bund: 2500
+Höchstzahl für den Bund: 3500
 
-2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
-3 Die durch die Änderung vom 20. Oktober 2004143 der Verordnung des Bundesrates
+2 Die Höchstzahlen gelten für die Zeit vom 1. November 2006 bis 31. Oktober 2007.
+3 Die durch die Änderung vom 26. Oktober 2005143 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
-4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
-
-Ungarn, Zypern, der Slowakischen und der Tschechischen Republik gelten die
-besonderen Höchstzahlen von Artikel 58 Absatz 3.
 
 142
 143
 
-Fassung gemäss Ziff. II der V vom 26. Okt. 2005 (AS 2005 4841).
-AS 2004 4389
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006 (AS 2006 4225).
+AS 2005 4841
 
 27
 
