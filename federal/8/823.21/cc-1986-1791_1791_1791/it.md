@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-it-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20061101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 23 maggio 2006)
+del 6 ottobre 1986 (Stato 31 ottobre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -1454,11 +1454,11 @@ dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
 RU 1987 518
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
 RS 142.513
-Nuovo testo giusta il n. 12 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+Nuovo testo giusta il n. 12 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 114 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
-115 Nuovo testo giusta il n. 12 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+115 Nuovo testo giusta il n. 12 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema
 d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 116 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 
@@ -1649,12 +1649,6 @@ Abrogazione e modificazioni
 
 1 Sono abrogati:
 
-135
-136
-137
-138
-139
-
 1.
 
 L’ordinanza del 26 ottobre 1983136 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
@@ -1674,11 +1668,20 @@ L’ordinanza del Dipartimento federale di giustizia e polizia del 26 ottobre
 L’ordinanza del Dipartimento federale di giustizia e polizia del 21 marzo
 1949139 concernente il cambiamento di posto dei lavoratori stranieri;
 
+5.140 Il decreto del Consiglio federale del 17 maggio 1949141 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
+135
+136
+137
+138
+139
+140
+
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 [RU 1983 1446, 1985 1590, 1986 4 n. I 7]
 [RU 1983 1463]
 [RU 1983 1438, 1984 1192]
 [RU 1972 204, 1986 4 n. I 4]
+Introdotto dal n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 
 23
 
@@ -1686,7 +1689,6 @@ Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 
 Mercato del lavoro e occasioni di lavoro
 
-5.140 Il decreto del Consiglio federale del 17 maggio 1949141 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
 2 L’ordinanza d’esecuzione del 1° marzo 1949142 della LDDS è modificata come
 
 segue:
@@ -1715,16 +1717,18 @@ regolamentazioni bilaterali.
 libera circolazione delle persone e fino all’entrata in vigore dello stesso, ma al massimo fino al 31 ottobre 2006, per il rilascio di permessi di breve durata giusta
 l’articolo 20 a cittadini di Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica ceca, Repubblica slovacca, Slovenia e Ungheria può essere derogato ai presupposti di cui all’articolo 8 capoverso 3, purché in singoli settori sussista un dimostrato
 fabbisogno di manodopera. In questi casi non è applicabile l’esclusione dal contingente giusta l’articolo 13 lettera d.147
-140
+3 Per i cittadini degli Stati menzionati al capoverso 2 vigono speciali contingenti
+
+massimi a disposizione della Confederazione:
+
 141
 142
 143
 144
 145
 
-Introdotto dal n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 [RU 1949 458]
-RS 142.201. Le modificazioni qui appresso sono inserite nell’O menzionata.
+RS 142.201. Le modifiche qui appresso sono inserite nell’O menzionata.
 Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 Abrogato dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
@@ -1739,9 +1743,6 @@ dell’O del 26 ott. 2005 (RU 2005 4841).
 
 Limitazione dell'effettivo degli stranieri – O
 
-3 Per i cittadini degli Stati menzionati al capoverso 2 vigono speciali contingenti
-
-massimi a disposizione della Confederazione:
 a.
 
 permessi annuali iniziali (art. 15):
@@ -1779,80 +1780,76 @@ a.
 
 Contingente a disposizione dei Cantoni: 2000
 Zurigo
-352
+402
 Sciaffusa
 Berna
-236
+252
 Appenzello Esterno
 Lucerna
-101
+88
 Appenzello Interno
 Uri
-12
+8
 San Gallo
 Svitto
-36
+28
 Grigioni
 Obvaldo
-12
+7
 Argovia
 Nidvaldo
-10
+9
 Turgovia
 Glarona
-18
+10
 Ticino
 Zugo
-30
+36
 Vaud
 Friborgo
-63
+52
 Vallese
 Soletta
-60
+59
 Neuchâtel
 Basilea Città
-77
+84
 Ginevra
 Basilea Campagna
-64
+63
 Giura
 
 b.
 
-25
-22
-6
-106
-69
-123
-59
-76
-165
-75
-60
-124
 19
+11
+3
+121
+51
+136
+52
+91
+158
+65
+45
+133
+17
 
 Contingente a disposizione della Confederazione: 2000
 
-2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
-3 I contingenti liberati in virtù della modifica del 20 ottobre 2004150 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2006 al 31 ottobre 2007.
+3 I contingenti liberati in virtù della modifica del 26 ottobre 2005150 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
-4 Per i cittadini di Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica
-
-ceca, Repubblica slovacca, Slovenia e Ungheria vigono i contingenti speciali di cui
-all’articolo 58 capoverso 3.
 
 149
 150
 
 26
 
-Nuovo testo giusta il n. II dell’O del 26 ott. 2005 (RU 2005 4841).
-RU 2004 4389
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4225).
+RU 2005 4841
 
 823.21
 
@@ -1860,85 +1857,81 @@ Limitazione dell'effettivo degli stranieri – O
 
 Allegato 2151
 (art. 20 e 21)
-1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessiva-
+1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessivamen-
 
-mente a 5000:
+te a 7000:
 a.
 
-Contingente a disposizione dei Cantoni: 2500
+Contingente a disposizione dei Cantoni: 3500
 Zurigo
-235
+706
 Sciaffusa
 Berna
-294
+441
 Appenzello Esterno
 Lucerna
-120
+154
 Appenzello Interno
 Uri
-27
+13
 San Gallo
 Svitto
-51
+50
 Grigioni
 Obvaldo
-37
+13
 Argovia
 Nidvaldo
-20
+16
 Turgovia
 Glarona
-18
+17
 Ticino
 Zugo
-24
+64
 Vaud
 Friborgo
-69
+90
 Vallese
 Soletta
-35
+104
 Neuchâtel
 Basilea Città
-37
+146
 Ginevra
 Basilea Campagna
-38
+110
 Giura
 
 b.
 
-12
-17
-10
-108
-402
-85
-55
-140
-218
-277
 33
-120
-18
+20
+6
+213
+89
+237
+90
+159
+276
+113
+78
+232
+30
 
-Contingente a disposizione della Confederazione: 2500
+Contingente a disposizione della Confederazione: 3500
 
-2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
-3 I contingenti liberati in virtù della modifica del 20 ottobre 2004152 dell’ordinanza
+2 I contingenti sono validi dal 1° novembre 2006 al 31 ottobre 2007.
+3 I contingenti liberati in virtù della modifica del 26 ottobre 2005152 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
-4 Per i cittadini di Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica
-
-ceca, Repubblica slovacca, Slovenia e Ungheria vigono i contingenti speciali di cui
-all’articolo 58 capoverso 3.
 
 151
 152
 
-Nuovo testo giusta il n. II dell’O del 26 ott. 2005 (RU 2005 4841).
-RU 2004 4389
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4225).
+RU 2005 4841
 
 27
 
