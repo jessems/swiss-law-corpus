@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordonnance du 23 août 2000 sur le registre des autorisations de conduire"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20050201-fr-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20061101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le registre des autorisations de conduire1
 
 741.53
 
-du 23 août 2000 (Etat le 21 décembre 2004)
+du 23 août 2000 (Etat le 9 mai 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 104c de la loi fédérale du 19 décembre 1958 sur la circulation routière2,
@@ -27,23 +27,22 @@ Objet
 
 1 L’Office fédéral des routes (office fédéral) gère un registre automatisé des autori-
 
-sations de conduire (FABER), en collaboration avec les cantons et la Principauté de
-Liechtenstein.
+sations de conduire (FABER) en collaboration avec les cantons.6
 2 FABER sert à délivrer les permis d’élève conducteur, de conduire et de moniteur
 
 de conduite, à contrôler les autorisations civiles et militaires de conduire ainsi qu’à
 établir la statistique des autorisations de conduire.
-Art. 26
+Art. 27
 Art. 3
 
-Contenu de FABER7
+Contenu de FABER8
 
-Les données suivantes sont saisies dans FABER:8
+Les données suivantes sont saisies dans FABER:9
 a.
 
 Données servant à l’identification principale
-1. le numéro d’identification personnel attribué par le système (NIP),
-2.9 l’identification cantonale ou liechtensteinoise d’enregistrement;
+1. le numéro d’identification personnel (NIP) attribué par le système,
+2.10 l’identification d’enregistrement;
 
 RO 2000 2300
 1
@@ -60,27 +59,30 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
 6
-Abrogé par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 7
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+Abrogé par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316).
 8
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
 9
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
+10
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 
 1
 
 741.53
 
-10
 11
 12
 13
 14
 15
+16
 
 2
 
@@ -97,10 +99,10 @@ Données relatives à la personne
 6. la langue dans laquelle le permis a été produit,
 7. le lieu d’origine/lieu de naissance,
 8. la nationalité,
-9.10 la photo passeport digitalisée,
-10.11 la date de saisie de la photo passeport digitalisée,
-11.12 la signature digitalisée,
-12.13 la date de saisie de la signature digitalisée;
+9.11 la photo passeport digitalisée,
+10.12 la date de saisie de la photo passeport digitalisée,
+11.13 la signature digitalisée,
+12.14 la date de saisie de la signature digitalisée;
 
 c.
 
@@ -112,7 +114,7 @@ Adresse du lieu de domicile
 d.
 
 Informations de contrôle
-1.14 la date de la première saisie dans FABER,
+1.15 la date de la première saisie dans FABER,
 2. la date de la dernière mutation;
 
 e.
@@ -124,7 +126,7 @@ Données relatives au permis
 4. le numéro de l’ébauche de carte, sur le permis de conduire sous forme
 de carte de crédit (spécimen),
 5. la date de délivrance,
-6.15 l’autorité de délivrance (canton ou Principauté du Liechtenstein),
+6.16 l’autorité de délivrance (canton),
 7. la date d’échéance,
 8. les données complémentaires,
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -137,8 +139,8 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 (RO 2002 3316).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 
 Registre des autorisations de conduire
 
@@ -146,11 +148,10 @@ Registre des autorisations de conduire
 
 9. la date du dernier examen médical,
 10. la date du prochain examen médical,
-11.16 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par les autorités suisses ou liechtensteinoises,
-12.17 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par des autorités étrangères à l’encontre
-de personnes qui, domiciliées en Suisse ou dans la Principauté de
-Liechtenstein, possèdent un permis étranger d’élève conducteur ou de
-conduire;
+11.17 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par des autorités suisses,
+12.18 les actuels retraits de permis, refus, interdictions de faire usage et interdictions de circuler prononcés par des autorités étrangères à l’encontre
+de personnes qui, domiciliées en Suisse, possèdent un permis étranger
+d’élève conducteur ou de conduire;
 f.
 
 Données relatives à la catégorie
@@ -159,43 +160,45 @@ Données relatives à la catégorie
 3. le lieu de l’examen (canton ou Etat),
 4. la date d’échéance,
 5. les restrictions,
-6.18 les actuels retraits, refus et interdictions de faire usage de certaines
-catégories décidés par les autorités suisses ou liechtensteinoises,
-7.19 les actuels retraits, refus et interdictions de faire usage de certaines
-catégories prononcés par des autorités étrangères à l’encontre de personnes qui, domiciliées en Suisse et dans la Principauté de Liechtenstein, possèdent un permis étranger d’élève conducteur ou de conduire.
+6.19 les actuels retraits, refus et interdictions de faire usage de certaines
+catégories prononcés par des autorités suisses,
+7.20 les actuels retraits, refus et interdictions de faire usage de certaines
+catégories prononcés par des autorités étrangères à l’encontre de personnes qui, domiciliées en Suisse, possèdent un permis étranger d’élève
+conducteur ou de conduire.
 
 Art. 4
 
 Autorités participant à la gestion de FABER et compétences
 
-1 Les autorités
+1 Les autorités cantonales compétentes en matière de délivrance des permis d’élève
 
-cantonales ou liechtensteinoises compétentes en matière de délivrance des permis d’élève conducteur, de conduire et de moniteur de conduite saisissent les données visées à l’art. 3 et effectuent toutes les mutations dans leur système de données puis les transmettent à FABER.20
+conducteur, de conduire et de moniteur de conduite saisissent les données visées à
+l’art. 3 et effectuent toutes les mutations dans leur système de données puis les
+transmettent à FABER.21
+1bis Les polices de la circulation suisses ainsi que les organes douaniers chargés de
+tâches dans ce domaine inscrivent immédiatement dans FABER tout retrait du
+permis de conduire et toute interdiction de circuler prononcée sur place (art. 3, let. e,
+ch. 11 et 12, et f, ch. 6 et 7).22
 
-1bis Les polices de la circulation suisses et liechtensteinoises ainsi que les organes
-douaniers chargés de tâches dans ce domaine inscrivent immédiatement dans
-FABER tout retrait de permis de conduire et toute interdiction de circuler prononcée
-sur place (art. 3, let. e, ch. 11 et 12, f, ch. 6 et 7).21
-
-16
 17
 18
 19
 20
 21
+22
 
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
+Introduit par le ch. I de l’O du 3 juillet 2002 (RO 2002 3316). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
 
 3
 
@@ -204,8 +207,8 @@ Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avri
 Circulation routière
 
 1ter L’inscription apportée selon l’al. 1bis s’efface automatiquement après dix jours si
-l’autorité compétente en matière de retrait n’a pas procédé à une mutation.22
-2 L’Office de la circulation routière et de la navigation de l’armée23 traite les données relatives aux autorisations de conduire militaires.
+l’autorité compétente en matière de retrait n’a pas procédé à une mutation.23
+2 L’Office de la circulation routière et de la navigation de l’armée24 traite les données relatives aux autorisations de conduire militaires.
 3 L’office fédéral contrôle si les données introduites et les mutations effectuées sont
 
 complètes et plausibles.
@@ -219,27 +222,26 @@ Autorisation d’accès et procédure d’appel
 
 1 Seuls sont habilités à consulter les données complètes l’office fédéral, l’Office de
 
-la circulation routière et de la navigation de l’armée, les autorités cantonales et
-liechtensteinoises compétentes en matière de délivrance et de retrait des permis
-d’élève conducteur, de conduire et de moniteur de conduite ainsi que, dans le cadre
-des procédures visant à évaluer les infractions commises en matière de circulation
-routière, les autorités chargées des poursuites pénales et les autorités judiciaires
-pénales de Suisse et de la Principauté de Liechtenstein, et ce, d’après:24
+la circulation routière et de la navigation de l’armée, les autorités cantonales compétentes en matière de délivrance et de retrait des permis d’élève conducteur, de
+conduire et de moniteur de conduite et en matière de saisie et de mutation des données des cartes de conducteur selon l’art. 3, al. 2, de l’ordonnance du 29 mars 2006
+sur le registre des cartes de tachygraphe (ORCT)25 ainsi que, dans le cadre des
+procédures visant à évaluer les infractions commises en matière de circulation routière, les autorités chargées des poursuites pénales et les autorités judiciaires pénales
+de Suisse, et ce, d’après:
 
-22
 23
 24
 25
+26
 
 4
 
 a.
 
-le numéro d’identification personnel (NIP);
+le NIP;
 
-b.25
+b.
 
-l’identification cantonale ou liechtensteinoise d’enregistrement;
+l’identification d’enregistrement;
 
 c.
 
@@ -271,16 +273,14 @@ le nom, le(s) prénom(s) et la date de naissance;
 
 j.
 
-le nom et le domicile.
+le nom et le domicile.26
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Nouvelle expression selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+Nouvelle expression selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3375).
+RS 822.223
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 
 Registre des autorisations de conduire
 
@@ -290,15 +290,23 @@ Registre des autorisations de conduire
 
 critères d’interrogation, aux données nécessaires au contrôle des autorisations de
 conduire. Les données relatives aux contrôles médicaux (art. 3, let. e, ch. 9 et 10)
-n’en font pas partie.26
-Art. 5a27
+n’en font pas partie.27
+Art. 5a28
 
 Reprise de données de FABER dans d’autres registres automatisés
 
-Les corps de police de Suisse et de la Principauté de Liechtenstein ainsi que les
-organes douaniers chargés des tâches de police routière peuvent reprendre des données de FABER dans leurs propres systèmes de données, dans la mesure où ils en
-garantissent la protection et la sécurité et les utilisent exclusivement en vue de dresser des rapports ou des procès-verbaux dans le cadre d’une recherche de personnes
-ou de véhicules ou d’une poursuite pénale.
+1 Les corps de police de Suisse ainsi que les organes douaniers chargés des tâches de
+
+police routière peuvent reprendre des données de FABER dans leurs propres systèmes de données, dans la mesure où ils en garantissent la protection et la sécurité et
+les utilisent exclusivement en vue de dresser des rapports ou des procès-verbaux
+dans le cadre d’une recherche de personnes ou de véhicules ou d’une poursuite
+pénale.
+2 Les autorités cantonales compétentes en matière de contrôle, de saisie et de muta-
+
+tion des données de la carte de conducteur du tachygraphe numérique peuvent copier
+des données de FABER dans le registre des cartes de tachygraphe (RCT), ajuster des
+données ou se référer à des données de FABER. Les dispositions de l’ORCT29
+s’appliquent en outre à la sécurité et à la protection des données.
 Art. 6
 
 Droit de la personne concernée à obtenir des renseignements
@@ -316,19 +324,22 @@ identité et présenter une demande écrite.
 les renseignements dans les 30 jours à compter de la réception de la demande.
 3 Les personnes visées à l’al. 1 peuvent exiger que les données erronées les concer-
 
-nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.28
+nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.30
 4 L’office fédéral transmet à l’autorité qui a procédé à la dernière mutation dans
 
-FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.29
+FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.31
 
-26
 27
 28
 29
+30
+31
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375).
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+RS 822.223
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
@@ -337,14 +348,16 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 5
 
 741.53
-Art. 730
+Art. 732
 
 Circulation routière
 
 Changement de domicile
 
-Lorsqu’une personne transfère son domicile dans un autre canton ou dans la Principauté de Liechtenstein, le nouveau canton de domicile ou la Principauté de Liechtenstein rectifie l’adresse dans FABER. L’ancien canton de domicile ou la Principauté de Liechtenstein reçoit un avis de mutation.
-Art. 831
+Lorsqu’une personne transfère son domicile dans un autre canton, le nouveau canton
+de domicile rectifie l’adresse dans FABER. L’ancien canton de domicile reçoit un
+avis de mutation.
+Art. 833
 
 Elimination de données; archivage
 
@@ -352,7 +365,7 @@ Elimination de données; archivage
 
 annonce le décès d’une personne, les données y relatives sont éliminées de FABER
 par l’autorité cantonale compétente en matière de délivrance des permis d’élève
-conducteur, de conduire et de moniteur de conduite.
+conducteur, de conduire et de moniteur de conduite.34
 2 L’office fédéral veille à ce que les données éliminées demeurent disponibles hors
 
 ligne pendant cinq ans.
@@ -363,7 +376,7 @@ Sécurité des données et journalisation
 1 Afin de garantir la sécurité des données, les autorités ayant accès à FABER sont
 
 tenus d’observer les dispositions de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données32 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale33.
+fédérale sur la protection des données35 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale36.
 2 Dans le cadre du traitement des données, le système journalise lui-même les utilisateurs qui sont à l’origine de l’état actuel des données et quand l’opération a été
 effectuée.
 
@@ -385,24 +398,27 @@ par le service de l’administration qui introduit les données dans le système
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
 gestion des autorisations d’accès.
 
-30
-31
 32
 33
+34
+35
+36
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1685).
 RS 235.11
 [RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
 (RS 172.010.58).
 
 Registre des autorisations de conduire
 
-Art. 11a34
+Art. 11a37
 
 741.53
 
@@ -410,15 +426,15 @@ Statistiques des autorisations de conduire
 
 L’office fédéral publie chaque année des statistiques concernant les autorisations de
 conduire.
-Art. 11b35
+Art. 11b38
 
 Communication de données à des fins de statistiques
 ou de recherche
 
 La communication, à des fins de statistiques ou de recherche, de données enregistrées dans FABER est soumise aux dispositions de la LPD, de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données36 et de la loi
-fédérale du 9 octobre 1992 sur la statistique fédérale37.
-Art. 11c38
+14 juin 1993 relative à la loi fédérale sur la protection des données39 et de la loi
+fédérale du 9 octobre 1992 sur la statistique fédérale40.
+Art. 11c41
 
 Communication de données à des autorités étrangères
 
@@ -430,11 +446,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2000.
 
-34
-35
-36
 37
 38
+39
+40
+41
 
 Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
 (RO 2002 3316).
