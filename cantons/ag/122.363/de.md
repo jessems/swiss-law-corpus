@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.363"
 title: "Verordnung über den Vollzug der Bundesvorschriften über die Begrenzung der Zahl der Ausländer"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/579/de"
+version: "2006-11-01"
+source: "https://www.lexfind.ch/tolv/580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/128"
 format: "pdf"
 ---
@@ -234,44 +234,50 @@ auszuführen, hat dafür zu sorgen, dass die betreffenden Ausländer die
 dazu erforderlichen fremdenpolizeilichen Bewilligungen erhalten.
 § 10
 1
-Zusätzlich zu allfälligen fremdenpolizeilichen Gebühren werden für die Gebühren
-arbeitsmarktliche Begutachtung und Bearbeitung folgende Gebühren
-erhoben: 1)
-a) 2) Jahresaufenthalter, pro zugeteilte Bewilligungseinheit
+Zusätzlich zu allfälligen fremdenpolizeilichen Gebühren werden für die Arbeitsmarktliche
+und
+arbeitsmarktliche Begutachtung und Bearbeitung pro zugeteilte Gebühren
+Sanktionen 1)
+Bewilligungseinheit folgende Gebühren erhoben 2):
+a) 3) Jahresaufenthalter, pro zugeteilte Bewilligungseinheit
 Fr. 500.–
-b) 3) Kurzaufenthalter, pro zugeteilte Bewilligungseinheit
+b) 4) Kurzaufenthalter, pro zugeteilte Bewilligungseinheit
 Fr. 250.–
-c) 4) Gemäss Art. 13 BVO von Höchstzahlen
+c) 5) Gemäss Art. 13 BVO von Höchstzahlen
 ausgenommene Bewilligungen
 Fr. 250.–
-d) 5)
-e) Grenzgänger
-– erstmalige Bewilligung, pro Gesuch
-Fr. 80.–
-– ... 6)
-f) 7)
+d) 6)
+e) 7) Grenzgängerbewilligungen
+1. erstmalige, unbefristet
+Fr. 500.–
+2. erstmalige, befristet bis 364 Tage
+Fr. 250.–
+3. Stellenwechsel
+Fr. 100.–
+f) 1)
 
-1) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+1) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
 
-2005 S. 138).
-2) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+2006 (AGS 2006 S. 65).
+2) Fassung des Einleitungssatzes gemäss Änderung vom 13. September 2006, in
 
-2005 S. 138).
+Kraft seit 1. November 2006 (AGS 2006 S. 65).
 3) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
 
 2005 S. 138).
 4) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
 
 2005 S. 138).
-5) Aufgehoben
+5) Fassung gemäss Änderung vom 23. März 2005, in Kraft seit 1. Mai 2005 (AGS
+
+2005 S. 138).
+6) Aufgehoben
 
 durch § 15 Abs. 3 der Vollziehungsverordnung zur
 Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002,
 in Kraft seit 1. Juni 2002 (AGS 2002 S. 124).
-6) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-(AGS 2005 S. 138).
-7) Aufgehoben durch § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetzgebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
-Juni 2002 (AGS 2002 S. 124).
+7) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
+2006 (AGS 2006 S. 65).
 
 5
 
@@ -279,62 +285,60 @@ Juni 2002 (AGS 2002 S. 124).
 
 Begrenzung der Zahl der Ausländer (VBVO)
 
-g) 1) Androhung oder Anordnung einer Sanktion gemäss
+g) 2) Androhung oder Anordnung einer Sanktion gemäss
 Art. 55 BVO, je nach Aufwand, maximal
 Fr. 600.–
+h) 3) Bewilligungen für vorläufig aufgenommene Personen
+gemäss Art. 7 Abs. 3 BVO
+1. erstmaliger Stellenantritt/Stellenwechsel bei
+unselbständiger Erwerbstätigkeit
+Fr. 100.–
+2. erstmalige Aufnahme einer selbständigen
+Erwerbstätigkeit
+Fr. 250.–
+i) 4) Bewilligungen bei bereits bestehender Aufenthaltsberechtigung
+1. erstmaliger Stellenantritt/Stellenwechsel bei
+unselbständiger Erwerbstätigkeit
+Fr. 100.–
+2. erstmalige Aufnahme einer selbständigen
+Erwerbstätigkeit
+Fr. 250.–
 2
-... 2)
+... 5)
 3
-... 3)
+... 6)
 4
 Für besonders aufwendige Gesuche kann die Gebühr angemessen erhöht
 werden.
 4bis
 Für Dienstleistungen, die auf Ersuchen hin dringlich oder ausserhalb
 der normalen Arbeitszeit verrichtet werden, werden Zuschläge bis 50 %
-der ordentlichen Gebühren verrechnet. 4)
+der ordentlichen Gebühren verrechnet. 7)
 5
 In Härtefällen oder bei Rückzug eines Gesuches kann die Gebühr
 herabgesetzt oder erlassen werden.
 6
 Öffentlichen oder karitativen Institutionen des Gesundheits-, Erziehungs- und Anstaltswesens können die Gebühren ganz oder teilweise
-erlassen werden. 5)
-7
-Die Gebühren sind von der gesuchstellenden arbeit- oder auftraggebenden Person zu bezahlen. Hat diese ihren Sitz im Ausland, so hat die
-schweizerische auftraggebende Person die Gebühr zu bezahlen. 6)
-8
-Für ablehnende Entscheide können Gebühren in der Höhe des effektiv
-verursachten Aufwands erhoben werden, wobei der Stundenansatz maximal Fr. 120.– beträgt. Die Höchstgebühren nach Absatz 1 dürfen in der
-Regel nicht überschritten werden. 7)
+erlassen werden. 8)
 
-Übergangsbestimmung
+1) Aufgehoben durch § 15 Abs. 3 der Vollziehungsverordnung zur Bundesgesetz-
 
-§ 11
-Früher erteilte Bewilligungen, die auf Grund dieser Verordnung nicht
-mehr erteilt werden könnten, bleiben gültig und können verlängert werden, sofern die Bestimmungen der BVO oder anderer Rechtserlasse dies
-nicht ausschliessen.
-
-1) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
-
+gebung zum freien Personenverkehr (VBFP) vom 20. März 2002, in Kraft seit 1.
+Juni 2002 (AGS 2002 S. 124).
+2) Fassung gemäss Verordnung vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AGS
 2003 S. 155).
-2) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
+3) Fassung gemäss Änderung vom 13. September 2006, in Kraft seit 1. November
+2006 (AGS 2006 S. 65).
+4) Eingefügt durch Änderung vom 13. September 2006, in Kraft seit 1. November
+2006 (AGS 2006 S. 65).
+5) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
 (AGS 2005 S. 138).
-3) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
+6) Aufgehoben durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
 (AGS 2005 S. 138).
-4) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
+7) Eingefügt durch Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
 (AGS 2005 S. 138).
-5) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. August 1997
-
+8) Fassung gemäss Verordnung vom 18. Juni 1997, in Kraft seit 1. August 1997
 (AGS 1997 S. 172).
-6) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
-(AGS 2005 S. 138).
-7) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
-
-(AGS 2005 S. 138).
 
 6
 
@@ -342,21 +346,39 @@ Begrenzung der Zahl der Ausländer (VBVO)
 
 122.363
 
+Die Gebühren sind von der gesuchstellenden arbeit- oder auftraggebenden Person zu bezahlen. Hat diese ihren Sitz im Ausland, so hat die
+schweizerische auftraggebende Person die Gebühr zu bezahlen. 1)
+8
+Für ablehnende Entscheide können Gebühren in der Höhe des effektiv
+verursachten Aufwands erhoben werden, wobei der Stundenansatz maximal Fr. 120.– beträgt. Die Höchstgebühren nach Absatz 1 dürfen in der
+Regel nicht überschritten werden. 2)
+7
+
+§ 11
+Früher erteilte Bewilligungen, die auf Grund dieser Verordnung nicht Übergangsmehr erteilt werden könnten, bleiben gültig und können verlängert wer- bestimmung
+den, sofern die Bestimmungen der BVO oder anderer Rechtserlasse dies
+nicht ausschliessen.
 § 12
 Aufhebung
 Es sind aufgehoben:
 geltenden Rechts
 a) §§ 1–4 der Verordnung über die Begrenzung der Zahl der erwerbstätigen und über die Meldung wegziehender Ausländer vom 27.
-August 1973/5. August 1974/23. Februar 1981 1),
+August 1973/5. August 1974/23. Februar 1981 3),
 b) § 1 Abs. 3, § 2 Abs. 1 letzter Satz und § 3 Ziff. 4 der Verordnung
 über die Regelung des kleinen Grenzverkehrs im Abschnitt des Kantons Aargau vom 27. August 1970/8. Januar 1973/13. Juni 1983/24.
-Juni 1985 2).
+Juni 1985 4).
 § 13
 Diese Verordnung tritt acht Tage nach der Veröffentlichung in der Inkrafttreten
 Gesetzessammlung in Kraft.
 Veröffentlichung: 8. August 1987
 
-1) SAR 122.361
-2) SAR 121.731
+1) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+2) Fassung gemäss Verordnung vom 23. März 2005, in Kraft seit 1. Mai 2005
+
+(AGS 2005 S. 138).
+3) SAR 122.361
+4) SAR 121.731
 
 7
