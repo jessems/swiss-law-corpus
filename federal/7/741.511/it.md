@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20051001-it-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20061101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 23 agosto 2005)
+del 19 giugno 1995 (Stato 9 maggio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -39,7 +39,7 @@ rico, usati per gli esami tecnici o i controlli ufficiali dei veicoli e del traf
 applicano l’ordinanza del 17 dicembre 19843 sulla qualificazione degli strumenti di
 misura (O sulle verificazioni) e l’ordinanza del 20 ottobre 19934 sugli strumenti di
 misura dei gas di scarico dei motori a combustione (OSGS). L’Ufficio federale di
-metrologia e accreditamento5 è il servizio d’approvazione e d’esame di questi strumenti di misura.
+metrologia5 è il servizio d’approvazione e d’esame di questi strumenti di misura.
 Art. 2
 
 Definizioni
@@ -55,13 +55,15 @@ RS 741.01
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
 (RU 2004 5069).
 3
-RS 941.210
+[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1.
+RU 2006 1453 art. 36]. Vedi ora l’O del 15 feb. 2006 sugli strumenti di misurazione
+(RS 941.210).
 4
-RS 941.242
+[RU 1993 2985, 1998 1796 art. 1 n. 23. RU 2006 1599 art. 12]. Vedi ora l’O del
+19 mar. 2006 (RS 941.242).
 5
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto
-conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 6
 Nuovo testo giusta il n. I dell’O del 2 set. 1998 (RU 1998 2501).
 
@@ -161,7 +163,8 @@ della stessa versione da essi prodotti.14
 4 I veicoli e telai esonerati dall’approvazione del tipo soggiacciono all’esame singolo15 del servizio cantonale competente per l’ammissione.
 5 Le parti staccate di veicoli, gli accessori d’equipaggiamento e i dispositivi di prote-
 
-zione muniti di un contrassegno di conformità CE, ECE o OCSE sono esonerati dall’approvazione svizzera del tipo.
+zione muniti di un contrassegno di conformità CE, ECE o OCSE sono esonerati
+dall’approvazione svizzera del tipo.
 6 Le parti staccate di veicoli, gli accessori d’equipaggiamento e i dispositivi di pro-
 
 tezione muniti di altri contrassegni di conformità stranieri o internazionali sono esonerati dall’approvazione del tipo, nella misura in cui i contrassegni di conformità
@@ -193,13 +196,13 @@ Svizzera.
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4193).
-Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2501). Abrogato dal n. I dell’O del 10
-giu. 2005, con effetto dal 1° ott. 2005 (RU 2005 4193).
+Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2501). Abrogato dal n. I dell’O del
+10 giu. 2005, con effetto dal 1° ott. 2005 (RU 2005 4193).
 Abrogato dal n. I dell’O del 10 giu. 2005, con effetto dal 1° ott. 2005 (RU 2005 4193).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4193).
-Ordinanza del 19 giugno 1995 sulle esigenze tecniche poste ai veicoli stradali (OETV),
-RS 741.41.
+O del 19 giu. 1995 concernente le esigente tecniche per i veicoli stradali, OETV
+(RS 741.41).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4193).
 Nuovo testo giusta il n. I dell’O del 6 set. 2000 (RU 2000 2291).
@@ -600,8 +603,9 @@ adeguato; oppure
 b.
 
 l’oggetto non corrisponde al tipo approvato o alle prescrizioni e entro il termine fissato non è presentata richiesta di modificazione dell’approvazione o
-dei documenti e giustificativi esibiti secondo l’articolo 12 né sono stati richiamati, controllati e riassettati gli oggetti messi in circolazione o pronti alla
-vendita.
+dei documenti e giustificativi esibiti secondo l’articolo 12 né sono stati
+richiamati, controllati e riassettati gli oggetti messi in circolazione o pronti
+alla vendita.
 
 2 In casi gravi l’Ufficio federale può revocare l’approvazione senza fissare un ter-
 
@@ -930,17 +934,16 @@ Fanno eccezione:
 47
 
 48
-49
 
 14
 
-Aggiornata giusta il n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), il n. II cpv. 2
-dell’O del 6 set. 2000 (RU 2000 2291), il n. I dell’O del 3 lug. 2002, in vigore dal
-1° apr. 2003 (RU 2002 3309), il n. II dell’O del 21 ago. 2002 (RU 2002 3310) e l’art. 29
-cpv. 2 n. 5 dell’O del 29 nov. 2002 concernente il trasporto di merci su strada, in vigore
-dal 1° gen. 2003 (RS 741.621).
-RS 510.710
-RS 741.41
+Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
+del 6 set. 2000 (RU 2000 2291), dal n. I dell’O del 3 lug. 2002 (RU 2002 3309), dal n. II
+dell’O del 21 ago. 2002 (RU 2002 3310), dall’art. 29 cpv. 2 n. 5 dell’O del 29 nov. 2002
+concernente il trasporto di merci su strada (RS 741.621) e dal n. I dell’O del
+29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1681).
+[RU 1994 2211, 1995 4425, 1996 158, 1997 2779, 1998 1796 e 2004 945 art. 89].
+Vedi ora l’O dell’11 feb. 2004 sulla circolazione stradale militare (RS 510.710).
 
 Approvazione del tipo di veicoli stradali
 
@@ -955,26 +958,32 @@ Dispositivi di segnalazione
 
 2.3
 
-Altri sistemi di veicolo, parti staccate di veicolo, accessori d’equipaggiamento nonché dispositivi di protezione per gli utenti dei veicoli
+Altri sistemi di veicolo, parti staccate di veicolo, accessori d’equipaggiamento nonché dispositivi di protezione per gli utenti dei veicoli:
+– carta da stampa per l’odocronografo digitale;
+– dischi per odocronografi;
+– silenziatori di ricambio (silenziatori intercambiabili), che non sono già
+stati approvati con il tipo di veicolo;
+– catalizzatori di ricambio (catalizzatori intercambiabili), che non sono
+già stati approvati con il tipo di veicolo;
 – odocronografi giusta l’articolo 100 e registratori di fine percorso giusta
 l’articolo 101 OETV;
-– dischi per odocronografi;
-– cinture di sicurezza degli autoveicoli;
-– ancoraggi per le cinture di sicurezza;
-– caschi di protezione per conducenti di motoveicoli e ciclomotori;
-– estintori prescritti;
-– limitatori di velocità obbligatori;
-– silenziatori di ricambio (silenziatori intercambiabili) che non sono già
-stati approvati con il tipo di veicolo;
-– catalizzatori di ricambio (catalizzatori intercambiabili) che non sono già
-stati approvati con il tipo di veicolo;
-– serbatoi del gas incluse valvole, dispositivi di sicurezza e ancoraggi per
+– carte per odocronografi digitali;
+– radiotelecomandi;
+– serbatoi del gas, incluse valvole, dispositivi di sicurezza e ancoraggi per
 il funzionamento del veicolo;
-– cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
-antiribaltamento) su veicoli a motore agricoli;
 – dispositivi antisdrucciolevoli riconosciuti come catene per la neve;
 – seggiolini per fanciulli e dispositivi di sicurezza per fanciulli;
-– radiotelecomandi
+– limitatori di velocità obbligatori;
+– caschi di protezione per conducenti di motoveicoli e ciclomotori;
+– cinture di sicurezza degli autoveicoli;
+– cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
+antiribaltamento) su veicoli a motore agricoli;
+– ancoraggi per le cinture di sicurezza;
+– estintori prescritti.
+
+49
+
+RS 741.41
 
 15
 
@@ -985,7 +994,7 @@ Circolazione stradale
 Appendice 250
 (art. 5, 18 e 21)
 
-Servizi dell’approvazione
+1. Servizi dell’approvazione
 Servizi dell’approvazione
 
 Competente per:
@@ -1042,17 +1051,18 @@ estintori prescritti
 
 16
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 6 set. 2000 (RU 2000 2291) e il n. II dell’O
-del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3310).
-
-Approvazione del tipo di veicoli stradali
+Nuovo testo giusta il n. II cpv. 1 dell’O del 6 set. 2000 (RU 2000 2291). Aggiornato dal
+n. II dell’O del 21 ago. 2002 (RU 2002 3310) e dal n. I dell’O del 29 mar. 2006, in vigore
+dal 1° nov. 2006 (RU 2006 1681).
 
 741.511
 
-2. Servizi degli esami
-Servizio degli esami
+Approvazione del tipo di veicoli stradali
 
-Competente per:
+2. Servizi degli esami
+Servizi degli esami
+
+Competenti per:
 
 Dynamic Test Center (DTC)
 2537 Vauffelin
@@ -1074,45 +1084,45 @@ Zukunftstrasse 44
 Radiotelecomandi
 
 Ufficio federale di metrologia
-e accreditamento (metas)
+(METAS)
 Lindenweg 50
 3084 Wabern
 
-Luci, catarifrangenti, dispositivi di segnalazione
-nonché limitatori di velocità, odocronografi,
-registratori di fine percorso e controlli di
-funzionamento dei dischi di registrazione per
-odocronografi
+Luci, catarifrangenti, dispositivi di
+segnalazione nonché limitatori di velocità,
+odocronografi, registratori di fine percorso e
+controlli di funzionamento di dischi per
+odocronografi e carte e carta da stampa per gli
+odocronografi digitali
 
-Laboratorio federale di prova
-dei materiali e di ricerca
-(EMPA)
-Ueberlandstrasse 129
-8600 Dübendorf
-
-Esami dei gas di scarico, consumo di carburante,
-potenza dei motori ed emissioni di fumo
-
-Laboratorio federale di prova
-dei materiali e di ricerca
-(EMPA) Lerchenfeldstrasse 5
-9014 San Gallo
-
-Esami tecnici della composizione della carta dei
-dischi per odocronografi, esame statico delle
-cinture di sicurezza nonché esame dei caschi per
-motociclisti e ciclomotoristi
-
-Eidgenössisches
-Gefahrengutinspektorat (EGI)
-oppure Verein für technische
+Eidgenössisches Gefahrengutinspektorat (EGI) oppure
+Verein für technische
 Inspektionen (SVTI)
 Richtistrasse 15
 8304 Wallisellen
 
-Contenitori del gas incluse valvole, dispositivi di
-sicurezza e ancoraggi per il funzionamento del
-veicolo
+Contenitori del gas, incluse valvole, dispositivi
+di sicurezza e ancoraggi per il funzionamento
+del veicolo
+
+Berner Fachhochschule,
+Hochschule für Technik
+und Informatik Bienne
+Automobiltechnische Abteilung
+Abgasprüfstelle (AFHB)
+Gwerdtstrasse 5
+2560 Nidau
+
+Misurazione della potenza dei motori, esame
+delle emissioni dei gas di scarico e del fumo
+
+ECO SWISS
+Geschäftsstelle und Inspektorat
+Spanweidstrasse 3
+8006 Zurigo
+
+Attrezzi di fortuna per veicoli che trasportano
+liquidi pericolosi in cisterne
 
 51
 
@@ -1124,25 +1134,20 @@ RS 741.41
 
 Circolazione stradale
 
-Servizio degli esami
+Servizi degli esami
 
-Competente per:
+Competenti per:
 
-Berner Fachhochschule,
-Hochschule für Technik und
-Architektur Bienne (FHS Bern,
-HTA Bienne)
-Servizio di controllo dei gas
-di scarico
-Gwerdtstrasse 5
-2560 Nidau
 Stazione federale di ricerche in
 economia e tecnologia agricola
-(FAT)
+Tänikon (FAT)
 8356 Tänikon
 
-Misurazione della potenza dei motori; esame
-delle emissioni dei gas di scarico e del fumo
+Cabine di protezione, archetti di protezione,
+telai di protezione (dispositivi di protezione in
+caso di ribaltamento) nonché esami di potenza
+dei motori e delle emissioni di fumo per veicoli
+a motore agricoli
 
 Associazione degli istituti
 cantonali d’assicurazione
@@ -1150,63 +1155,55 @@ contro gli incendi
 Bundesgasse 20
 3001 Berna
 
-estintori prescritti
+Estintori prescritti
 
-ECOSWISS
-Geschäftsstelle und
-Inspektorat
+Verein zur Förderung der
+Wasser- und Lufthygiene
+(VFWL)
 Spanweidstrasse 3
 8006 Zurigo
 
 Attrezzi di fortuna per veicoli che trasportano
 liquidi pericolosi in cisterne
 
-Schweizerischer Verein des
-Gas- und Wasserfaches
+Schweizerischer Verein
+des Gas- und Wasserfaches
 (SVGW)
-oppure Technisches
-Inspektorat des
-Schweizerischen Gasfaches
+oppure Technisches Inspektorat
+schweizerischer Gaswerke
 (TISG)
 Grütlistrasse 44
 8002 Zurigo
 
-Installazione del gas di veicoli con trazione a gas
-naturale, eccettuati il serbatoio del gas, le sue
-valvole e dispositivi di sicurezza nonché gli
-elementi di ancoraggio
+Installazione del gas in veicoli con trazione a
+gas naturale, eccettuati il serbatoio del gas, le
+sue valvole e i dispositivi di sicurezza nonché
+gli elementi di ancoraggio
 
-Associazione svizzera per la
-tecnica della saldatura (ASTS)
-St. Alban- Rheinweg 222
+Associazione svizzera per
+la tecnica della saldatura (ASTS)
+St. Alban-Rheinweg 222
 4052 Basilea
 
-Installazione del gas di veicoli con trazione a gas
-liquido, eccettuati il serbatoio del gas, le sue
-valvole e dispositivi di sicurezza nonché gli
+Installazione del gas di veicoli con trazione a
+gas liquido, eccettuati il serbatoio del gas, le
+sue valvole e dispositivi di sicurezza nonché gli
 elementi di ancoraggio
 
-Associazione svizzera
-degli elettrotecnici (ASE)
-Luppmentrasse 1
+Electrosuisse (ex Associazione
+svizzera degli elettrotecnici (ASE)
+Luppmenstrasse 1
 8320 Fehraltorf
 
 Esame elettrotecnico di veicoli elettrici,
 a energia solare, ibridi, ecc.
 
-18
+Montena emc sa
+Rte Montena 75
+1728 Rossens
 
-Cabine di protezione, archetti di protezione, telai
-di protezione (dispositivi di protezione in caso di
-ribaltamento) nonché esami di potenza dei
-motori e delle emissioni di fumo per veicoli a
-motore agricoli
-
-Approvazione del tipo di veicoli stradali
-
-Servizio degli esami
-
-Competente per:
+Esame elettrotecnico di veicoli elettrici,
+a energia solare, ibridi, ecc.
 
 Quinel
 Feldstrasse 6
@@ -1215,13 +1212,11 @@ Feldstrasse 6
 Esame elettrotecnico di veicoli elettrici,
 a energia solare, ibridi, ecc.
 
-741.511
-
-19
+18
 
 741.511
 
-Circolazione stradale
+Approvazione del tipo di veicoli stradali
 
 Appendice 352
 (art. 32)
@@ -1318,15 +1313,13 @@ Approvazioni del tipo con validità internazionale
 
 52
 
-20
-
 Aggiornata giusta il n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), il n. II cpv. 2
 dell’O del 6 set. 2000 (RU 2000 2291), il n. II dell’O del 21 ago. 2002 (RU 2002 3310) e
 dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4193).
 
-741.511
+19
 
-Approvazione del tipo di veicoli stradali
+741.511
 
 4.3
 
@@ -1335,11 +1328,13 @@ Abrogato
 5
 
 Emolumenti in funzione del tempo impiegato
+
+Circolazione stradale
+
 Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora di lavoro impiegata. Esso
 dipende dal volume e dalla difficoltà del lavoro e si applica alle
 prestazioni che non corrispondono al volume ordinario
 dell’esame.
-
 6
 
 ...
@@ -1391,16 +1386,16 @@ all’autorità cantonale, per anno (compr. 6 up-date)
 
 Elaborazioni speciali su liste o supporti di dati
 
+20
+
 120.–– a 600.––
 150.––
 Secondo il volume
 del lavoro
 
-21
-
 741.511
 
-Circolazione stradale
+Approvazione del tipo di veicoli stradali
 
 Appendice 453
 (art. 16 e 18)
@@ -1471,21 +1466,21 @@ Designazione tecnica
 57
 58
 
-22
-
 Aggiornata giusta il n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), il n. II cpv. 2
 dell’O del 6 set. 2000 (RU 2000 2291) e il n. II dell’O del 21 ago. 2002, in vigore dal
 1° gen. 2003 (RU 2002 3310).
 Il modulo può essere ottenuto presso l’Ufficio federale delle strade, 3003 Berna.
-Ordinanza del 21 agosto 2002 sulla manutenzione e il controllo successivo degli autoveicoli per quanto concerne le emissioni dei gas di scarico e di fumo (RS 741.437).
+O del 21 ago. 2002 sulla manutenzione e il controllo successivo degli autoveicoli per quanto concerne le emissioni dei gas di scarico e di fumo (RS 741.437).
 Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (RS 741.11).
 RS 741.41
 Il modulo può essere richiesto all’Ufficio federale delle strade, Settore approvazione del
 tipo, 3003 Berna.
 
-Approvazione del tipo di veicoli stradali
+21
 
 741.511
+
+Circolazione stradale
 
 1.4
 
@@ -1588,11 +1583,11 @@ Attestazione di un esame del livello sonoro, giusta l’appendice 6 OETV
 
 Attestazione di un esame dei gas di scarico, giusta l’appendice 5 OETV
 
-23
+22
+
+Approvazione del tipo di veicoli stradali
 
 741.511
-
-Circolazione stradale
 
 2.12
 
@@ -1680,11 +1675,11 @@ Garanzia per il peso totale autorizzato del convoglio o per il peso rimorchiabil
 
 Dati che permettono di decodificare la designazione del tipo nonché il numero del telaio e l’identificazione del motore
 
-24
-
-Approvazione del tipo di veicoli stradali
+23
 
 741.511
+
+Circolazione stradale
 
 4.3
 
@@ -1777,11 +1772,11 @@ Rappresentazione grafica o descrizione del molleggiamento
 Attestazione di un esame dei gas di scarico dei motori di lavoro giusta
 l’allegato 5 OETV
 
-25
+24
+
+Approvazione del tipo di veicoli stradali
 
 741.511
-
-Circolazione stradale
 
 6
 
@@ -1822,21 +1817,16 @@ C. Documenti supplementari
 Il servizio incaricato dell’approvazione può richiedere dati e documenti complementari se è necessario per il chiarimento o il rilascio dell’approvazione svizzera del
 tipo.
 
-26
-
-Approvazione del tipo di veicoli stradali
+25
 
 741.511
+
+Circolazione stradale
+
 Appendice 559
 
 59
 
+26
+
 Abrogata dal n. II cpv. 3 dell’O del 6 set. 2000 (RU 2000 2291).
-
-27
-
-741.511
-
-28
-
-Circolazione stradale
