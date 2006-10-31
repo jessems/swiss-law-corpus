@@ -4,8 +4,8 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Ordonnance du 19 juin 1995 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU)"
 lang: "fr"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20031001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20031001-fr-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20061101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,28 +16,27 @@ des routes
 741.091
 
 (Ordonnance sur les émoluments de l’OFROU)1
-du 19 juin 1995 (Etat le 23 septembre 2003)
+du 19 juin 1995 (Etat le 9 mai 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 4 de la loi fédérale du 4 octobre 19742
-instituant des mesures destinées à améliorer les finances fédérales,
+vu l’art. 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées
+à améliorer les finances fédérales2,
 arrête:
-
 Art. 1
 
 Champ d’application
 
 1 La présente ordonnance régit les émoluments requis pour les prestations de service
 
-et les décisions de l’Office fédéral des routes (office fédéral).3
+et les décisions de l’Office fédéral des routes (office fédéral, OFROU).3
 2 Des émoluments sont perçus pour:
 
 a.4 les décisions rendues par l’office fédéral;
 b.
 
 l’établissement d’attestations de conformité selon l’Accord du 1er septembre
-19705 relatif aux transports internationaux de denrées périssables et aux
-engins spéciaux à utiliser pour ces transports (ATP);
+1970 relatif aux transports internationaux de denrées périssables et aux
+engins spéciaux à utiliser pour ces transports (ATP)5;
 
 c.
 
@@ -47,18 +46,13 @@ d.
 
 des expertises;
 
-e.6 les renseignements fournis par le Contrôle fédéral des véhicules.
-Art. 2
+e.6 les renseignements fournis par le Contrôle fédéral des véhicules;
+f.7
 
-Exceptions
-
-1 Les émoluments pour la procédure de réception par type des véhicules sont régis
-
-par l’art. 32 et l’annexe 3 de l’ordonnance du 19 juin 19957 sur la réception par type
-des véhicules routiers.
-2 Les prix de vente des imprimés sont régis par l’ordonnance du 21 décembre 19948
-
-sur les émoluments de l’OCFIM.
+la délivrance de cartes de tachygraphe propres au tachygraphe numérique
+selon les art. 13a, al. 1, et 24, al. 3, de l’ordonnance du 19 juin 1995 sur la
+durée du travail et du repos des conducteurs professionnels de véhicules
+automobiles (OTR 1)8.
 
 RO 1995 3991
 1
@@ -75,17 +69,28 @@ consulté à l’Office fédéral des routes.
 6
 Introduite par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
 7
-RS 741.511
+Introduite par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1673).
 8
-RS 172.041.11
+RS 822.221
 
 1
 
 741.091
-
-Art. 3
+Art. 2
 
 Circulation routière
+
+Exceptions
+
+1 Les émoluments pour la procédure de réception par type des véhicules sont régis
+
+par l’art. 32 et l’annexe 3 de l’ordonnance du 19 juin 1995 sur la réception par type
+des véhicules routiers9.
+2 Les prix de vente des imprimés sont régis par l’ordonnance du 21 décembre 1994
+
+sur les émoluments de l’OCFIM10.
+Art. 3
 
 Assujettissement
 
@@ -107,10 +112,10 @@ Art. 5
 Calcul des émoluments
 
 1 Les émoluments sont calculés en fonction du temps consacré.
-2 Les émoluments perçus pour les prestations de service et les décisions visées à
-l’art. 1, al. 2, let. a, b et e, ainsi que pour l’interrogation de la banque de données
-«DIRR» du service de documentation, sont fixés conformément à l’annexe.9
+2 Les émoluments perçus pour les prestations et les décisions visées à l’art. 1, al. 2,
 
+let. a, b, e et f, ainsi que pour l’interrogation de la banque de données «DIRR» du
+service de documentation, sont fixés conformément à l’annexe.11
 Art. 6
 
 Emoluments en fonction du temps consacré
@@ -128,18 +133,28 @@ Supplément d’émolument
 Lorsque la prestation ou la décision demandée est urgente ou qu’elle est fournie ou
 arrêtée en dehors des heures normales de travail, l’émolument peut être majoré de
 50 % au plus.
-Art. 8
-
-Réduction ou remise d’émolument
-
-L’office fédéral10 peut, pour des raisons importantes, réduire ou remettre un émolument calculé en fonction du temps consacré ou selon le ch. 5 de l’annexe,
-notamment lorsque:
 
 9
 10
+11
 
 2
 
+RS 741.511
+[RO 1995 153. RO 2005 5433 art. 8 al. 1 let. a]. Voir actuellement l’O du 23 nov. 2005
+sur les émoluments des publications (RS 172.041.11).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1673).
+
+Emoluments de l’OFROU
+
+Art. 8
+
+741.091
+
+Réduction ou remise d’émolument
+
+L’office fédéral12 peut, pour des raisons importantes, réduire ou remettre un émolument calculé en fonction du temps consacré ou selon le ch. 5 de l’annexe, notamment lorsque:
 a.
 
 l’assujetti est dans le besoin;
@@ -152,20 +167,13 @@ utile pour l’exécution de ses travaux;
 c.
 
 la prestation est fournie essentiellement dans l’intérêt public;
-Nouvelle teneur selon le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
-Nouvelle expression selon l’art. 1 ch. 3 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
-
-Emoluments de l’OFROU
 
 d.
 
+des personnes ou des institutions privées fournissent leurs prestations gratuitement à l’office fédéral.
+
 Art. 9
 
-741.091
-
-des personnes ou des institutions privées fournissent leurs prestations gratuitement à l’office fédéral.
 Débours
 
 1 Sont réputés débours les frais supplémentaires afférents à des prestations ou déci-
@@ -210,9 +218,23 @@ Décision d’émolument et voies de droit
 1 L’office fédéral prend en principe la décision d’émolument sitôt la prestation four-
 
 nie.
-2 La décision d’émolument peut être déférée dans les 30 jours au Département fédéral de l’environnement, des transports, de l’énergie et de la communication11. Les
-dispositions de la procédure administrative fédérale sont applicables.
 
+12
+
+Nouvelle expression selon l’art. 1 ch. 3 de l’O du 22 juin 1998, en vigueur depuis le
+1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+3
+
+741.091
+
+Circulation routière
+
+2 La décision d’émolument peut être déférée dans les 30 jours au Département fédé-
+
+ral de l’environnement, des transports, de l’énergie et de la communication13. Les
+dispositions de la procédure administrative fédérale sont applicables.
 Art. 13
 
 Echéance et délai de paiement
@@ -228,39 +250,32 @@ b.
 si la décision est attaquée, dès l’entrée en force de la décision sur recours.
 
 2 Le délai de paiement est de 30 jours à compter de l’échéance. L’art. 14, al. 3, est
+
 réservé.
-
-11
-
-Nouvelle expression selon l’art. 1er ch. 3 de l’O du 22 juin 1998, en vigueur depuis
-le 1er janv. 1998 (RO 1998 1796).
-
-3
-
-741.091
-
 Art. 14
-
-Circulation routière
 
 Encaissement
 
 1 L’office fédéral fixe le mode de paiement.
 2 L’émolument pour une autorisation spéciale mentionnée aux ch. 1 à 4 de l’annexe
+
 peut être perçu d’avance. Dans ce cas, l’autorisation spéciale ne sera pas délivrée
 aussi longtemps que l’émolument n’aura pas été payé. Aucun remboursement ne
 sera effectué si l’autorisation spéciale n’a pas été utilisée.
 3 Les émoluments selon le ch. 1 et le ch. 2 de l’annexe doivent être payés au bureau
-de douane, lors de l’entrée en Suisse, sous réserve du al. 2.
-4 L’émolument prévu au ch. 7 de l’annexe peut être exigé à l’avance ou contre remboursement.12
 
+de douane, lors de l’entrée en Suisse, sous réserve du al. 2.
+4 Les émoluments selon les ch. 7 et 8 de l’annexe peuvent être exigés à l’avance ou
+
+contre remboursement.14
 Art. 15
 
 Prescription
 
 1 La créance d’émoluments se prescrit par cinq ans.
-2 La prescription est interrompue par tout acte de procédure par lequel l’office fédéral fait valoir sa créance à l’égard de l’assujetti.
+2 La prescription est interrompue par tout acte de procédure par lequel l’office fédé-
 
+ral fait valoir sa créance à l’égard de l’assujetti.
 Art. 16
 
 Disposition transitoire
@@ -273,24 +288,29 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-12
+13
+14
 
 4
 
-Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369).
+Nouvelle expression selon l’art. 1 ch. 3 de l’O du 22 juin 1998, en vigueur depuis
+le 1er janv. 1998 (RO 1998 1796).
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3369). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1673).
 
 741.091
 
 Emoluments de l’OFROU
 
-Annexe13
-(art. 5, al. 2, 6, 8 et 14, al. 2 et 3)
+Annexe15
+(art. 5, al. 2, art. 8 et 14, al. 2 et 3)
 
 Emoluments pour des prestations et des autorisations spéciales
 1
 
-Octroi ou refus d’autorisations pour des véhicules en circulation internationale, dont les dimensions et le poids ne répondent pas aux prescriptions (art. 78, al. 2, 79, al. 3 et 80, al. 4, de l’ordonnance du
-13 nov. 196214 sur les règles de la circulation routière, OCR)
+Octroi ou refus d’autorisations pour des véhicules en circulation internationale, dont les dimensions et le poids ne répondent pas aux
+prescriptions (art. 78, al. 2, 79, al. 3 et 80, al. 4, de l’O du 13 nov. 1962
+sur les règles de la circulation routière, OCR16)
 
 1.1
 
@@ -321,8 +341,9 @@ plus de 4 m
 
 1.1.4
 
-pour des dépassements cumulatifs du poids ou des dimensions, lorsqu’une ou plusieurs limites mentionnées sous le
-ch. 1.1.3 sont dépassées
+pour des dépassements cumulatifs du poids ou des
+dimensions, lorsqu’une ou plusieurs limites mentionnées sous
+le ch. 1.1.3 sont dépassées
 
 200.––
 
@@ -352,27 +373,21 @@ Autorisation pour deux parcours au plus (aller et retour)
 
 Octroi ou refus d’autorisations selon l’ordonnance du
 29 novembre 2002 relative au transport des marchandises
-dangereuses par route (SDR)15
+dangereuses par route (SDR)17
 
-3.1
-
-Pour des dérogations dans un cas particulier (art. 5, al. 2,
-SDR)
-
-13
-
-14
 15
+
+16
+17
 
 400.––
 
 60.––
 
-100.––
-
 Mise à jour selon l’art. 29 al. 2 ch. 3 de l’O du 29 nov. 2002 relative au transport des
-marchandises dangereuses par route (SDR) (RS 741.621) et le ch. II de l’O du
-3 sept. 2003 (RO 2003 3369).
+marchandises dangereuses par route (SDR) (RS 741.621), le ch. II des O du
+3 sept. 2003 (RO 2003 3369) et du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1673).
 RS 741.11
 RS 741.621
 
@@ -384,6 +399,11 @@ Circulation routière
 
 Francs
 
+3.1
+
+Pour des dérogations dans un cas particulier (art. 5, al. 2,
+SDR)
+
 4
 
 Octroi ou refus d’attestations de conformité ATP
@@ -391,8 +411,6 @@ Octroi ou refus d’attestations de conformité ATP
 4.1
 
 Par attestation de conformité
-
-100.––
 
 5
 
@@ -416,22 +434,22 @@ Internationale de Recherche Routière (DIRR)
 
 Contrôle fédéral des véhicules
 
-Francs
-
 7.1
 
 Indications concernant le détenteur dans la procédure de
 l’amende d’ordre, par adresse
 Examen du contrôle d’immatriculation
 
-–.50
-
 7.2
 
+100.––
+
+100.––
 5000.––
 
 150.––
 
+–.50
 en fonction
 du temps
 consacré
@@ -513,7 +531,16 @@ Historique de véhicules en leasing à code bloqué
 
 Rappel de véhicules pour raisons de sécurité
 
+6
+
+18.—
 2500.—
+
+Emoluments de l’OFROU
+
+741.091
+
+Francs
 
 7.15
 
@@ -521,14 +548,6 @@ Rappel de véhicules pour raisons de sécurité
 genre de véhicule (GDV), sur papier ou disquette
 
 100.—
-
-6
-
-18.—
-
-Emoluments de l’OFROU
-
-741.091
 
 7.16
 
@@ -543,6 +562,34 @@ disquette)
 disquette, cassette, bande)
 
 2100.—
+
+8
+
+Délivrance des cartes de tachygraphe
+
+8.1
+
+Carte de conducteur (part de l’OFROU)
+
+8.2
+
+Carte d’atelier (part de l’OFROU)
+
+70.—
+
+8.3
+
+Carte d’entreprise (part de l’OFROU)
+
+65.—
+
+8.4
+
+Carte de contrôle (part de l’OFROU)
+
+65.—
+
+65.—
 
 7
 

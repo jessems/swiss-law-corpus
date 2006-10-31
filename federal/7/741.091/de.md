@@ -4,8 +4,8 @@ sr: "741.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991"
 title: "Verordnung vom 19. Juni 1995 über Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA)"
 lang: "de"
-version: "2003-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20031001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20031001-de-pdf-a.pdf"
+version: "2006-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3991_3991_3991/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3991_3991_3991-20061101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,20 +15,19 @@ Verordnung
 741.091
 
 (Gebührenverordnung ASTRA)1
-vom 19. Juni 1995 (Stand am 23. September 2003)
+vom 19. Juni 1995 (Stand am 9. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 des Bundesgesetzes vom 4. Oktober 19742
 über Massnahmen zur Verbesserung des Bundeshaushaltes,
 verordnet:
-
 Art. 1
 
 Geltungsbereich
 
 1 Diese Verordnung regelt die Gebühren für Dienstleistungen und Verfügungen des
 
-Bundesamtes für Strassen (Bundesamt).3
+Bundesamtes für Strassen (Bundesamt, ASTRA).3
 2 Gebühren werden erhoben für:
 
 a.4 Verfügungen des Bundesamtes;
@@ -47,18 +46,12 @@ d.
 
 Gutachten;
 
-e.6 Auskünfte der Eidgenössischen Fahrzeugkontrolle.
-Art. 2
+e.6 Auskünfte der Eidgenössischen Fahrzeugkontrolle;
+f.7
 
-Ausnahmen vom Geltungsbereich
-
-1 Die Gebühren für das Typengenehmigungsverfahren für Fahrzeuge richten sich
-
-nach Artikel 32 und dem Anhang 3 der Verordnung vom 19. Juni 19957 über die
-Typengenehmigung von Strassenfahrzeugen.
-2 Die Verkaufspreise für Drucksachen richten sich nach der Gebührenverordnung
-
-EDMZ vom 21. Dezember 19948.
+die Herausgabe der Fahrtschreiberkarten zum digitalen Fahrtschreiber nach
+den Artikeln 13a Absatz 1 und 24 Absatz 3 der Verordnung vom 19. Juni
+1995 8 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (ARV 1).
 
 AS 1995 3991
 1
@@ -75,23 +68,34 @@ E/ECE/TRANS/563 Rev. 1 kann beim Bundesamt für Strassen eingesehen werden.
 6
 Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3369).
 7
-SR 741.511
+Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1673).
 8
-SR 172.041.11
+SR 822.221
 
 1
 
 741.091
-
-Art. 3
+Art. 2
 
 Strassenverkehr
 
+Ausnahmen vom Geltungsbereich
+
+1 Die Gebühren für das Typengenehmigungsverfahren für Fahrzeuge richten sich
+
+nach Artikel 32 und dem Anhang 3 der Verordnung vom 19. Juni 19959 über die
+Typengenehmigung von Strassenfahrzeugen.
+2 Die Verkaufspreise für Drucksachen richten sich nach der Gebührenverordnung
+
+EDMZ vom 21. Dezember 199410.
+Art. 3
+
 Gebührenpflicht
 
-1 Eine Gebühr muss bezahlen, wer eine Dienstleistung oder Verfügung nach Arti-
+1 Eine Gebühr muss bezahlen, wer eine Dienstleistung oder Verfügung nach Artikel 1
 
-kel 1 veranlasst. Auslagen werden gesondert berechnet.
+veranlasst. Auslagen werden gesondert berechnet.
 2 Sind für eine Dienstleistung oder Verfügung mehrere Personen gebührenpflichtig,
 
 so haften sie solidarisch.
@@ -99,17 +103,18 @@ Art. 4
 
 Gebührenfreiheit
 
-Behörden und Institutionen des Bundes und – im Falle des Gegenrechts – der Kantone müssen keine Gebühr bezahlen, wenn sie die Dienstleistung oder Verfügung für
-sich selbst in Anspruch nehmen.
+Behörden und Institutionen des Bundes und – im Falle des Gegenrechts – der Kantone
+müssen keine Gebühr bezahlen, wenn sie die Dienstleistung oder Verfügung für sich
+selbst in Anspruch nehmen.
 Art. 5
 
 Gebührenbemessung
 
 1 Die Gebühren werden nach Aufwand bemessen.
-2 Für Dienstleistungen und Verfügungen nach Artikel 1 Absatz 2 Buchstaben a, b
+2 Für Dienstleistungen und Verfügungen nach Artikel 1 Absatz 2 Buchstaben a, b, e
 
-und e sowie die Abfrage der Datenbank «DIRR» der Dokumentationsstelle werden
-die Gebühren nach dem Anhang festgelegt.9
+und f sowie die Abfrage der Datenbank «DIRR» der Dokumentationsstelle werden die
+Gebühren nach dem Anhang festgelegt.11
 Art. 6
 
 Gebühren nach Aufwand
@@ -123,20 +128,31 @@ Art. 7
 
 Gebührenzuschlag
 
-Für Dienstleistungen oder Verfügungen, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit erbracht oder erlassen werden, können Zuschläge bis
-zu 50 Prozent der Gebühr erhoben werden.
-Art. 8
-
-Gebührenermässigung oder Gebührenerlass
-
-Das Bundesamt10 kann eine Gebühr nach Aufwand oder nach Ziffer 5 des Anhangs
-aus wichtigen Gründen ermässigen oder erlassen, namentlich wenn:
+Für Dienstleistungen oder Verfügungen, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit erbracht oder erlassen werden, können Zuschläge bis zu
+50 Prozent der Gebühr erhoben werden.
 
 9
 10
+11
 
 2
 
+SR 741.511
+[AS 1995 153. AS 2005 5433 Art. 8 Abs. 1 Bst. a]. Siehe heute die Gebührenverordnung
+Publikationen vom 23. Nov. 2005 (SR 172.041.11).
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1673).
+
+Gebührenverordnung ASTRA
+
+Art. 8
+
+741.091
+
+Gebührenermässigung oder Gebührenerlass
+
+Das Bundesamt12 kann eine Gebühr nach Aufwand oder nach Ziffer 5 des Anhangs
+aus wichtigen Gründen ermässigen oder erlassen, namentlich wenn:
 a.
 
 die gebührenpflichtige Person wenig bemittelt ist;
@@ -155,21 +171,13 @@ d.
 Personen oder private Institutionen ihre Dienstleistungen dem Bundesamt
 gegenüber unentgeltlich erbringen.
 
-Fassung gemäss Ziff. I der V vom 3. Sept. 2003 (AS 2003 3369).
-Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
-
-Gebührenverordnung ASTRA
-
 Art. 9
-
-741.091
 
 Auslagen
 
-1 Als Auslagen gelten die Kosten, die für einzelne Dienstleistungen oder Verfügun-
+1 Als Auslagen gelten die Kosten, die für einzelne Dienstleistungen oder Verfügungen
 
-gen zusätzlich anfallen, namentlich:
+zusätzlich anfallen, namentlich:
 a.
 
 Kosten, die für die Beschaffung der notwendigen Informationen, insbesondere von Unterlagen, verursacht werden;
@@ -192,7 +200,8 @@ Art. 10
 
 Voranschlag
 
-Das Bundesamt unterrichtet bei aufwendigen Dienstleistungen die gebührenpflichtige Person vorgängig über die voraussichtlichen Gebühren.
+Das Bundesamt unterrichtet bei aufwendigen Dienstleistungen die gebührenpflichtige
+Person vorgängig über die voraussichtlichen Gebühren.
 Art. 11
 
 Vorschuss
@@ -208,10 +217,22 @@ Gebührenverfügung; Rechtsmittel
 Bundesamt verfügt die Gebühr in der Regel unmittelbar nachdem es die
 Dienstleistung ausgeführt hat.
 
-2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde an das Eidgenös-
+12
 
-sische Departement für Umwelt, Verkehr, Energie und Kommunikation11 erhoben
-werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind anwendbar.
+Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
+(AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+3
+
+741.091
+
+Strassenverkehr
+
+2 Gegen die Gebührenverfügung kann innert 30 Tagen Beschwerde an das Eid-
+
+genössische Departement für Umwelt, Verkehr, Energie und Kommunikation 13
+erhoben werden. Die Bestimmungen der Bundesverwaltungsrechtspflege sind
+anwendbar.
 Art. 13
 
 Fälligkeit und Zahlungsfrist
@@ -226,23 +247,10 @@ b.
 
 im Falle der Anfechtung mit der Rechtskraft des Beschwerdeentscheides.
 
-2 Die
+2 Die Zahlungsfrist beträgt 30 Tage vom Eintritt der Fälligkeit an. Artikel 14 Absatz 3
 
-Zahlungsfrist beträgt 30 Tage vom Eintritt der Fälligkeit an. Artikel 14
-Absatz 3 bleibt vorbehalten.
-
-11
-
-Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
-(AS 1998 1796).
-
-3
-
-741.091
-
+bleibt vorbehalten.
 Art. 14
-
-Strassenverkehr
 
 Inkasso
 
@@ -255,9 +263,9 @@ Rückvergütung, wenn die Ausnahmebewilligung nicht benützt wird.
 3 Die Gebühren nach den Ziffern 1 und 2 des Anhangs sind unter Vorbehalt von
 
 Absatz 2 bei der Einfahrt in die Schweiz dem Zollamt zu bezahlen.
-4 Die Gebühr nach Ziffer 7 des Anhangs kann zum Voraus oder per Nachnahme ver-
+4 Die Gebühren nach den Ziffern 7 und 8 des Anhangs können zum Voraus oder per
 
-langt werden.12
+Nachnahme verlangt werden.14
 Art. 15
 
 Verjährung
@@ -277,18 +285,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-12
+13
+14
 
 4
 
-Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3369).
+Ausdruck gemäss Art. 1 Ziff. 3 der V vom 22. Juni 1998 (AS 1998 1796).
+Eingefügt durch Ziff. I der V vom 3. Sept. 2003 (AS 2003 3369). Fassung gemäss Ziff. I der
+V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1673).
 
 741.091
 
 Gebührenverordnung ASTRA
 
-Anhang13
-(Art. 5 Abs. 2; 8 und 14 Abs. 2 und 3)
+Anhang15
+(Art. 5 Abs. 2, Art. 8 und 14 Abs. 2 und 3)
 
 Gebühren für besondere Dienstleistungen und Bewilligungen
 Franken
@@ -298,7 +309,7 @@ Franken
 Erteilung oder Verweigerung von Bewilligungen für
 Übermasse und Übergewichte im grenzüberschreitenden
 Verkehr (Art. 78 Abs. 2, 79 Abs. 3 und 80 Abs. 4 der
-Verkehrsregelnverordnung vom 13. Nov. 196214, VRV)
+Verkehrsregelnverordnung vom 13. Nov. 196216, VRV)
 
 1.1
 
@@ -306,10 +317,10 @@ Für eine Einfahrt ins Landesinnere mit einem Ausnahmefahrzeug oder mit unteilba
 
 1.1.1
 
-Bis zu einem Betriebsgewicht von 40 t oder einer Breite
-von 3 m oder einer Länge von 30 m
+Bis zu einem Betriebsgewicht von 40 t oder einer Breite von
+3 m oder einer Länge von 30 m
 
-80
+80.––
 
 1.1.2
 
@@ -317,14 +328,14 @@ Bei Mass- oder Gewichtsüberschreitungen in mehrfacher
 Hinsicht, jedoch innerhalb der in Ziffer 1.1.1 erwähnten
 Grenzen
 
-120
+120.––
 
 1.1.3
 
 Über 40 t Betriebsgewicht oder 3 m Breite oder 30 m
 Länge oder 4 m Höhe
 
-160
+160.––
 
 1.1.4
 
@@ -332,14 +343,16 @@ Bei Mass- oder Gewichtsüberschreitungen in mehrfacher
 Hinsicht, sobald mindestens eine der in Ziffer 1.1.3
 erwähnten Grenzen überschritten wird
 
-200
+200.––
 
 1.2
 
 Die Ansätze nach Ziffer 1.1 gelten sinngemäss für
-Bewilligungen bei einer Einfahrt ins grenznahe schweizerische Gebiet mit einem Ausnahmefahrzeug oder mit unteilbarem Ladegut, wenn die Länge 30 m, die Breite 3 m oder
-das Betriebsgewicht 40 t oder 44 t im kombinierten
-Verkehr übersteigt.
+Bewilligungen bei einer Einfahrt ins grenznahe
+schweizerische Gebiet mit einem Ausnahmefahrzeug oder
+mit unteilbarem Ladegut, wenn die Länge 30 m,
+die Breite 3 m oder das Betriebsgewicht 40 t oder 44 t im
+kombinierten Verkehr übersteigt.
 
 1.3
 
@@ -347,9 +360,8 @@ Dauerbewilligung für Überlänge
 
 2
 
-Erteilung oder Verweigerung von Bewilligungen für
-Sonntags- und Nachtfahrten im grenzüberschreitenden
-Verkehr (Art. 92 Abs. 2 VRV)
+Erteilung oder Verweigerung von Bewilligungen für Sonntags- und Nachtfahrten im grenzüberschreitenden Verkehr
+(Art. 92 Abs. 2 VRV)
 
 2.1
 
@@ -359,27 +371,27 @@ Rückfahrt)
 3
 
 Erteilung und Verweigerung von Bewilligungen nach der
-Verordnung vom 29. November 200215 über die
+Verordnung vom 29. November 200217 über die
 Beförderung gefährlicher Güter auf der Strasse (SDR)
 
 3.1
 
 Für Ausnahmen in besonderen Fällen (Art. 5 Abs. 2)
 
-13
-
-14
 15
 
-400
+16
+17
 
-60
+400.––
 
-100
+60.––
 
-Bereinigt durch Art. 29 Abs. 2 Ziff. 3 der V vom 29. Nov. 2002 über die Beförderung
-gefährlicher Güter auf der Strasse (SR 741.621) und Ziff. II der V vom 3. Sept. 2003
-(AS 2003 3369).
+100.––
+
+Bereinigt gemäss Art. 29 Abs. 2 Ziff. 3 der V vom 29. Nov. 2002 über die Beförderung
+gefährlicher Güter auf der Strasse (SR 741.621), Ziff. II der V vom 3. Sept. 2003
+(AS 2003 3369) und 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1673).
 SR 741.11
 SR 741.621
 
@@ -403,12 +415,14 @@ Pro Bescheinigung
 
 Weitere Bewilligungen und Verfügungen
 
-100
-
 5.1
 
 Übrige Verfügungen nach Bedeutung der Sache und
 Umfang
+
+100.––
+bis
+5000.––
 
 6
 
@@ -432,110 +446,147 @@ pro Adressangabe
 
 Abklärung Immatrikulationsüberprüfung
 
-Nach
-Aufwand
-(Art. 6)
-
 7.3
 
 Datenauszug für die Wiederimmatrikulation von
 Fahrzeugen ab MOFIS
 
-18
+18.––
 
 7.4
 
 Datenauszug für die Wiederimmatrikulation von
 Fahrzeugen ab Mikro-Film
 
-28
+28.––
 
 7.5
 
 Geschichte von Fahrzeugen
 
-23
+23.––
 
 7.6
 
 Halter-Auskunft an Banken
 
-18
+18.––
 
 7.7
 
 Auskunft an Versicherungsexperten (FAX-Formular)
 
-10
+10.––
 
 7.8
 
 Fahrzeuggeschichte an Versicherungsexperten
 (FAX-Formular)
 
-20
+20.––
 
 7.9
 
 Sperrung/Löschung von Leasing-Fahrzeugen
 
-2
+2.––
 
 7.10
 
 Meldung von Mutationen über gesperrte/geleaste
 Fahrzeuge
 
-8
+8.––
 
-bis 5000
-
-150
+150.––
 
 –.50
+Nach
+Aufwand
+(Art. 6)
 
 7.11
 
 Auszug M0 16/17 über gesperrte geleaste Fahrzeuge
 
-8
+8.––
 
 7.12
 
 Halter-Auskunft über gesperrte geleaste Fahrzeuge
 
-18
+18.––
 
 7.13
 
 Fahrzeuggeschichte über gesperrte geleaste Fahrzeuge
 
-18
-
 7.14
 
 Fahrzeugrückruf aus Sicherheitsgründen
-
-2500
 
 7.15
 
 Auswertung über eine KAFO/FARTA (Papier, Diskette)
 
-100
+100.––
 
 7.16
 
 Auswertung über mehrere KAFO/FARTA
 (Papier, Diskette)
 
-425
+425.––
 
 7.17
 
 Auswertung MOFI N60 auf Datenträger
 (CD-Rom, Diskette, Kassette, Band)
 
-2100
+2100.––
 
 6
+
+18.––
+2500.––
+
+Gebührenverordnung ASTRA
+
+741.091
+Franken
+
+8
+
+Herausgabe der Fahrtschreiberkarten
+
+8.1
+
+Fahrerkarte (Anteil des ASTRA)
+
+65.––
+
+8.2
+
+Werkstattkarte (Anteil des ASTRA)
+
+70.––
+
+8.3
+
+Unternehmenskarte (Anteil des ASTRA)
+
+65.––
+
+8.4
+
+Kontrollkarte (Anteil des ASTRA)
+
+65.––
+
+7
+
+741.091
+
+8
+
+Strassenverkehr
