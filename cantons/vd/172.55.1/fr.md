@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/49fb806f-990d-4366-a0d9-7f22b7b7bba5/html"
+version: "2006-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fc4fee1a-6c12-42ad-8550-7e40ab7498fe/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -257,8 +257,8 @@ arrête
 |  | b) | autorisation pour un médecin, un médecin-dentiste de se faire remplacer |  |  |  | Fr. 50.- |
 |  | c) | autorisation pour un pharmacien de se faire remplacer par un pharmacien assistant |  |  |  | Fr. 50.- |
 | 3. | Autorisation d'exploitation |  |  |  |  |  |
-|  | a) | établissement sanitaire (autorisation nominative pour une durée de 5 ans; lorsqu'il a des lits Fr. 20.- par lit dans les limites suivantes) |  | Fr. 125.- | à | Fr. 2000.- |
-|  | b) | établissements apparentés aux établissements sanitaires (autorisation nominative pour une durée de 5 ans; lorsqu'il y a des lits, Fr. 20.- par lit dans limites suivantes) |  | Fr. 125.- | à | Fr. 2000.- |
+|  | a) | établissement sanitaire (autorisation nominative pour une durée de 5 ans ; lorsqu'il a des lits Fr. 20.- par lit dans les limites suivantes) |  | Fr. 125.- | à | Fr. 2000.- |
+|  | b) | établissements apparentés aux établissements sanitaires (autorisation nominative pour une durée de 5 ans ; lorsqu'il y a des lits, Fr. 20.- par lit dans limites suivantes) |  | Fr. 125.- | à | Fr. 2000.- |
 |  | c) | préparation, détention, commerce de stupéfiants et/ou de précurseur (pour 5 ans) |  | Fr. 250.- | à | Fr. 1200.- |
 |  | d) | nouvelle pharmacie (pour 10 ans) |  |  |  | Fr. 700.- |
 |  | e) | pharmacie, renouvellement ou changement de pharmacien responsable (pour 10 ans) |  |  |  | Fr. 345.- |
@@ -271,7 +271,7 @@ arrête
 |  | l) | commerce d'optique, renouvellement pour 10 ans ou changement d'opticien responsable |  |  |  | Fr. 160.- |
 |  | m) | organisation de soins à domicile (pour 5 ans) |  | Fr. 125.- | à | Fr. 2000.- |
 |  | n) | organisation d'ergothérapie (pour 10 ans) |  |  |  | Fr. 345.- |
-|  | o) | établissement de convalescence et de cure de repos et pension pour personnes âgées (autorisation nominative pour une durée de 5 ans) |  |  |  | Fr. 20.- par lit |
+|  | o) | home non médicalisé (autorisation nominative pour une durée de 5 ans) |  |  |  | Fr. 100.- par lit |
 | 4. | Dépôts de médicaments |  |  |  |  |  |
 |  | - changement de dépositaire ou de déposant |  |  |  |  | Fr. 50.- |
 | 5. | Autorisation pour un médecin de dispenser des médicaments |  |  |  |  | Fr. 70.- |
