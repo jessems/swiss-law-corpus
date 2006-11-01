@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2006-01-19"
-source: "https://www.lexfind.ch/tolv/9812/de"
+version: "2006-11-02"
+source: "https://www.lexfind.ch/tolv/9818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2736"
 format: "pdf"
 ---
@@ -105,7 +105,7 @@ Schulgebet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 21
 
 1
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -270,7 +270,7 @@ Einführungs- und Übergangsbestimmungen . . . . . . . . . . . . . . . . . . . .
 42
 
 3
-1. 10. 2006 74
+1. 1. 2007 75
 
 Schulgesetz
 
@@ -327,7 +327,7 @@ Diese Übergangsregelung bezieht sich auf folgende Bestimmungen des Schulgesetze
 3 und 7.
 
 5
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -420,7 +420,7 @@ Abs. 1 geändert durch GRB vom 20. 10. 1004 (wirksam seit 5. 12. 2004; Ratschlag
 § 9: Siehe Fussnote 6. Verweise in Abs. 2 geändert durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 
 7
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -495,6 +495,7 @@ sind endgültig.
 
 § 16 samt Titel aufgehoben durch GRB vom 20. 10. 2004 (wirksam seit 5. 12.
 2004; Ratschlag Nr. 9354).
+17)
 Abschnittstitel C (ursprünglich Titel A, geändert durch GRB vom 20. 10. 2004,
 wirksam seit 5. 12. 2004, Ratschlag Nr. 9354) in der Fassung des GRB vom
 18. 2. 1988 (wirksam seit 1. 8. 1994).
@@ -507,10 +508,9 @@ Abs. 2 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
 1994).
 20)
 § 19 in der Fassung des GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004; Ratschlag Nr. 9354).
-17)
 
 9
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -522,7 +522,7 @@ Regel 25 nicht übersteigen.
 Wird in einer Klasse der Primarschule nicht abteilungsweise unterrichtet, so soll die Schülerzahl in der Regel 20 nicht übersteigen.
 § 21.22) Die wöchentliche Unterrichtszeit der Primarschüler und
 -schülerinnen beträgt 20–28 Stunden.
-§ 22. Die Unterrichtsfächer der Primarschule sind: Sprache, Lesen,
+§ 22. Die Unterrichtsfächer der Primarschule sind: Sprachen, Lesen,
 Rechnen, Heimatkunde, Schreiben, Zeichnen, Singen, Turnen, Handarbeit. Ferner werden fakultative Musikkurse durchgeführt.23)
 D. Kleinklassen (KKL)24)
 § 23.24) Für Schüler und Schülerinnen, die heilpädagogische Förderung benötigen, werden Kleinklassen vom Vorschulbereich bis zum
@@ -542,8 +542,9 @@ Abs. 3 aufgehoben durch den gleichen GRB; Abs. 2 in der Fassung des G vom
 § 21 in der Fassung des GRB vom 18. 2. 1988 (wirksam seit 1. 8. 1994).
 23)
 § 22: Vorausgehender Satz beigefügt durch GRB vom 16. 10. 1985 (wirksam
-seit 1. 12. 1985); Abs. 2 aufgehoben durch GRB vom 18. 2. 1988 (wirksam seit
-1. 8. 1994).
+seit 1. 12. 1985) und geändert durch GRB vom 13. 9. 2006 (wirksam seit 2. 11.
+2006; Ratschlag Nr. 06.1093.01); Abs. 2 aufgehoben durch GRB vom 18. 2.
+1988 (wirksam seit 1. 8. 1994).
 24)
 Abschnittstitel D (ursprünglich Titel B, geändert durch GRB vom 20. 10. 2004,
 wirksam seit 5. 12. 2004, Ratschlag Nr. 9354) sowie §§ 23–25 in der Fassung des
@@ -610,7 +611,7 @@ Ratschlag Nr. 9374, ist Bestandteil des Erlasses.)
 Abschn. F (§§ 31–33): Siehe Fussnote 28.
 
 11
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -720,7 +721,7 @@ Jetzt: Pädagogisches Institut Basel-Stadt.
 34)
 
 13
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -760,6 +761,7 @@ Basel-Stadt und letztinstanzliche Entscheide der Behörden der Landgemeinden in 
 
 Titel: Siehe Fussnote 36.
 Titel: Siehe Fussnote 36.
+40)
 § 55 in der Fassung des GRB vom 20. 10. 2004 (wirksam seit 5. 12. 2004; Ratschlag Nr. 9354).
 41)
 § 56: Abs. 1 in der Fassung des G betreffend Einführung eines obligatorischen
@@ -771,7 +773,6 @@ durch denselben GRB.
 § 56 Abs. 2: Umbenennung «Schulärztlicher Dienst» in «Kinder- und Jugendgesundheitsdienst (KID)» durch RRB vom 20. 12. 2005 (wirksam seit 19. 1.
 2006).
 39)
-40)
 
 14
 
@@ -814,7 +815,7 @@ Ratschlag Nr. 9354).
 seit 1. 8. 1994).
 
 15
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -905,7 +906,7 @@ Schuljahr
 1978.
 
 17
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -996,7 +997,7 @@ Ratschlag Nr. 9375, Kommissionsbericht Nr. 9410); dadurch wurde der bisherige Ab
 51)
 
 19
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1077,7 +1078,7 @@ alle öffentlichen und privaten Schulen liegen dem Erziehungsdepartement ob.
 § 77a eingefügt durch G vom 15. 3. 1934.
 
 21
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1186,7 +1187,7 @@ c) Die verschiedenen politischen Parteien sind angemessen zu berücksichtigen.
 § 84: Siehe Fussnote 61.
 
 23
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1278,7 +1279,7 @@ seit 1. 1. 1993).
 66)
 
 25
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1388,7 +1389,7 @@ von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 2000,
 71)
 
 27
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1482,7 +1483,7 @@ durch § 51 Abs. 3 des HPSA-BB vom 25. 2. 2003 (wirksam seit 1. 1. 2004,
 SG 428.700).
 
 29
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1580,7 +1581,7 @@ der Fassung von § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit
 90)
 
 31
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1681,7 +1682,7 @@ vom 17. 11. 1999 (wirksam seit 1. 7. 2000, SG 162.100).
 96)
 
 33
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1776,7 +1777,7 @@ An den ordentlichen Sitzungstagen der Schulsynode wird kein Schulunterricht erte
 Zur Abhaltung ausserordentlicher Versammlungen kann der Schulunterricht nur mit Einwilligung des Vorstehers des Erziehungsdepartements eingestellt werden.
 
 35
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1873,7 +1874,7 @@ durch § 44 lit. l des Personalgesetzes vom 17. 11. 1999 (wirksam seit 1. 7. 200
 SG 162.100).
 
 37
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -1963,7 +1964,7 @@ dasselbe G; Abs. 7 aufgehoben durch § 37 Ziff. 11 des Lohngesetzes vom
 12. 11. 1970.
 
 39
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
@@ -2040,7 +2041,7 @@ die Krankenversicherung vom 15. 11. 1989 (wirksam seit 1. 1. 1991).
 § 148 samt Titel: Siehe Fussnote 105.
 
 41
-1. 10. 2006 74
+1. 1. 2007 75
 
 410.100
 
