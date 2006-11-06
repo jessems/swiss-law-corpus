@@ -1,29 +1,62 @@
 ---
 jurisdiction: "LU"
 number: "11"
-title: "Grossratsbeschluss über die Verteilung der Grossratsmandate auf die sechs Grossratswahlkreise"
+title: "Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise"
 lang: "de"
-version: "2002-09-09"
-source: "https://www.lexfind.ch/tolv/56922/de"
+version: "2006-11-07"
+source: "https://www.lexfind.ch/tolv/56927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10778"
 format: "pdf"
 ---
 
+SRL-Nummer
+
+11
+
+Titel
+
+Grossratsbeschluss über die Verteilung der Grossratsmandate auf die sechs
+Grossratswahlkreise
+
+Abkürzung
+Datum
+
+7. November 2006
+
+Inkrafttreten
+
+12. November 2006
+
+Fundstelle
+
+K 2006 2674 und G 2006 329
+
+Änderungen
+Rechtstext
+
+HTML
+
+PDF (82KB)
+
+SRL Nr. 11
 Grossratsbeschluss
-über die Verteilung der Grossratsmandate auf die sechs Grossratswahlkreise
-vom 9. September 2002*
+über die Verteilung der Grossratsmandate
+auf die sechs Grossratswahlkreise
+vom 7. November 2006*
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf § 45 Absatz 3 der Staatsverfassung vom 29. Januar 187 5 1 ,
-nach Einsicht in die Botschaft des Regierungsrates vom 21. Juni 200 2 2 ,
-
+gestützt auf § 45 Absatz 3 der Staatsverfassung vom 29. Januar 18751,
+nach Einsicht in die Botschaft des Regierungsrates vom 4. Juli 20062,
 beschliesst:
-1. Die 120 Grossratssitze werden für die Grossratswahlen von 2003 wie folgt auf die sechs
-Grossratswahlkreise verteilt:
 
+1. Die 120 Grossratssitze werden für die Grossratswahlen von 2007 wie folgt auf die
+sechs Grossratswahlkreise verteilt:
 Wahlkreis
 
 schweizerische
+
+Sitzzahl
+
 Wohnbevölkerung
 
 Luzern-Stadt
@@ -33,15 +66,19 @@ Sursee
 Willisau
 Entlebuch
 
-46 063
-85 155
-50 265
-56 113
-41 432
-17 657
-296 685
+46 781
+86 535
+51 276
+58 084
+41 459
+17 445
+301 580
 
-Sitzzahl
+* K 2006 2674 und G 2006 329
+1
+SRL Nr. 1
+2
+Erscheint in den Verhandlungen des Grossen Rates 2006.
 
 19
 34
@@ -51,12 +88,19 @@ Sitzzahl
 7
 120
 
-2. Der Grossratsbeschluss über die Verteilung der Grossratsmandate auf die sechs Grossratswahlkreise vom
-19. Oktober 1998 3 wird aufgehoben.
+2
+
+Nr. 11
+
+2. Der Grossratsbeschluss über die Verteilung der Grossratsmandate auf die sechs
+Grossratswahlkreise vom 9. September 20023 wird aufgehoben.
 3. Dieser Grossratsbeschluss tritt sofort in Kraft. Er ist zu veröffentlichen.
 
-Luzern, 9. September 2002
-
+Luzern, 7. November 2006
 Im Namen des Grossen Rates
-Die Präsidentin: Yvonne Schärli-Gerig
+Der Präsident: Guido Müller
 Der Staatsschreiber: Viktor Baumeler
+
+3
+
+G 2002 225 (SRL Nr. 11)
