@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Convenzione del 20 giugno 1956 sull'esazione delle prestazioni alimentari all'estero"
 lang: "it"
-version: "2003-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20031212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20031212-it-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 17 dicembre 19752
 Istrumento d’adesione depositato dalla Svizzera il 5 ottobre 1977
 Entrata in vigore per la Svizzera il 4 novembre 1977
 
-(Stato 18 maggio 2004)
+(Stato 3 gennaio 2007)
 
 Preambolo
 Considerata l’urgenza di risolvere il problema umanitario delle persone nel bisogno
@@ -394,13 +394,15 @@ farà tenere copie certificate conformi a tutti gli Stati menzionati nell’arti
 
 Procedura civile
 
-Campo d'applicazione della convenzione il 12 dicembre 2003
+Campo d’applicazione l’8 novembre 20064
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Algeria*
 Argentina*
@@ -414,6 +416,7 @@ Bosnia e Erzegovina
 Brasile
 Burkina Faso
 Capo Verde
+Ceca, Repubblica**
 Cile
 Cina (Taiwan)
 Cipro
@@ -424,7 +427,7 @@ Ecuador
 Estonia
 Filippine
 Finlandia
-Francia
+Francia*
 Guadalupa
 Guayana francese
 Martinica
@@ -440,97 +443,74 @@ Irlanda
 Israele*
 Italia
 Kazakstan
-Lussemburgo
-Macedonia
-Marocco
 
-10 settembre
-29 novembre
+10 settembre 1969 A
+29 novembre 1972 A
 12 febbraio
+1985 A
 12 febbraio
+1985 A
 16 luglio
-18 giugno
-14 novembre
-1° luglio
-1° settembre
-14 novembre
-27 agosto
-13 settembre
-9 gennaio
-25 giugno
-8 maggio
-10 novembre
-20 settembre
-22 giugno
-4 giugno
-8 gennaio
-21 marzo
-13 settembre
-24 giugno
-24 giugno
-24 giugno
-24 giugno
-24 giugno
-24 giugno
-24 giugno
-24 giugno
-20 luglio
-1° novembre
-25 aprile
-12 febbraio
-26 ottobre
-4 aprile
-28 luglio
-28 marzo
-1° novembre
-10 marzo
-18 marzo
-
-8
-
-Entrata in vigore
-
-1969 A
-1972 A
-1985 A
-1985 A
 1969
+18 giugno
 1970 A
-1996 A
+14 novembre 1996 A
+1° luglio
 1966 A
-1993 S
-1960
+1° settembre 1993 S
+14 novembre 1960
+27 agosto
 1962 A
-1985 A
+13 settembre 1985 A
+30 settembre 1993 S
+9 gennaio
 1961 A
+25 giugno
 1957
+8 maggio
 1986 A
-1999
-1993 S
+10 novembre 1999
+20 settembre 1993 S
+22 giugno
 1959
+4 giugno
 1974
+8 gennaio
 1997 A
+21 marzo
 1968
-1962 A
+13 settembre 1962 A
+24 giugno
 1960
+24 giugno
 1960 A
+24 giugno
 1960 A
+24 giugno
 1960 A
+24 giugno
 1960 A
+24 giugno
 1960 A
+24 giugno
 1960 A
+24 giugno
 1960 A
+20 luglio
 1959
-1965
+1° novembre 1965
+25 aprile
 1957
+12 febbraio
 1958
+26 ottobre
 1995 A
+4 aprile
 1957
+28 luglio
 1958
+28 marzo
 2000 A
-1971 A
-1994 S
-1957 A
 
 10 ottobre
 29 dicembre
@@ -544,6 +524,7 @@ Entrata in vigore
 14 dicembre
 26 settembre
 13 ottobre
+1° gennaio
 8 febbraio
 25 luglio
 7 giugno
@@ -570,9 +551,13 @@ Entrata in vigore
 25 maggio
 27 agosto
 27 aprile
-1° dicembre
-17 settembre
-25 maggio
+
+4
+
+8
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 1969
 1972
@@ -586,6 +571,7 @@ Entrata in vigore
 1960
 1962
 1985
+1993
 1961
 1957
 1986
@@ -612,9 +598,6 @@ Entrata in vigore
 1957
 1958
 2000
-1971
-1991
-1957
 
 0.274.15
 
@@ -627,12 +610,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Kirghizistan
+Liberia
+Lussemburgo
+Macedonia
+Marocco
 Messico
+Moldova*
 Monaco
+Montenegro
 Niger
 Norvegia
-Nuova Zelanda*
+Nuova Zelandaa
 Paesi Bassi*
+Antille olandesi*
 Pakistan
 Polonia**
 Portogallo
@@ -640,10 +633,10 @@ Regno Unito* **
 Isola di Man
 Jersey
 Rep. Centrafricana
-Repubblica Ceca**
 Romania
 Santa Sede
-Serbia e Montenegro
+Seicelle*
+Serbia
 Slovacchia**
 Slovenia
 Spagna
@@ -653,78 +646,93 @@ Svezia*
 Svizzera
 Tunisia*
 Turchia
+Ucraina
 Ungheria
 Uruguay
 
+27 maggio
+2004 A
+16 settembre 2005 A
+1° novembre 1971 A
+10 marzo
+1994 S
+18 marzo
+1957 A
 23 luglio
-28 giugno
-15 febbraio
-25 ottobre
-26 febbraio
-31 luglio
-14 luglio
-13 ottobre
-25 gennaio
-13 marzo
-29 novembre
-30 luglio
-15 ottobre
-30 settembre
-10 aprile
-5 ottobre
-12 marzo
-28 maggio
-6 luglio
-6 ottobre
-7 agosto
-12 ottobre
-1° ottobre
-5 ottobre
-16 ottobre
-2 giugno
-23 luglio
-18 settembre
-
-*
-**
-
-Entrata in vigore
-
 1992
+24 luglio
+2006 A
+28 giugno
 1961
+23 ottobre
+2006 S
+15 febbraio
 1965 A
+25 ottobre
 1957 A
+26 febbraio
 1986 A
+31 luglio
 1962
+12 agosto
+1969
+14 luglio
 1959 A
+13 ottobre
 1960 A
+25 gennaio
 1965 A
+13 marzo
 1975 A
-1984 A
+29 novembre 1984 A
+30 luglio
 2003
+15 ottobre
 1962 A
-1993 S
+10 aprile
 1991 A
+5 ottobre
 1964
+1° novembre 2004 A
+12 marzo
 2001 S
+28 maggio
 1993 S
+6 luglio
 1992 S
+6 ottobre
 1966 A
+7 agosto
 1958
+12 ottobre
 1979 A
+1° ottobre
 1958
+5 ottobre
 1977 A
+16 ottobre
 1968 A
+2 giugno
 1971 A
+19 settembre 2006 A
+23 luglio
 1957 A
-1995 A
+18 settembre 1995 A
 
+26 giugno
+16 ottobre
+1° dicembre
+17 settembre
+25 maggio
 22 agosto
+23 agosto
 28 luglio
+3 giugno
 17 marzo
 24 novembre
 28 marzo
 30 agosto
+12 agosto
 13 agosto
 12 novembre
 24 febbraio
@@ -732,9 +740,9 @@ Entrata in vigore
 1° dicembre
 30 luglio
 14 novembre
-1° gennaio
 10 maggio
 4 novembre
+1° dicembre
 27 aprile
 1° gennaio
 25 giugno
@@ -745,15 +753,29 @@ Entrata in vigore
 4 novembre
 15 novembre
 2 luglio
+19 ottobre
 22 agosto
 18 ottobre
 
+*
+**
+
+a
+
+2004
+2005
+1971
+1991
+1957
 1992
+2006
 1961
+2006
 1965
 1957
 1986
 1962
+1969
 1959
 1960
 1965
@@ -761,9 +783,9 @@ Entrata in vigore
 1984
 2003
 1962
-1993
 1991
 1964
+2004
 1992
 1993
 1991
@@ -774,15 +796,16 @@ Entrata in vigore
 1977
 1968
 1971
+2006
 1957
 1995
 
-Riserve e dichiarazioni
-Obiezioni
-Le Riserve, dichiarazioni e le obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul Sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/ od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
+La convenzione non è applicabile alle isole Cook, Nioué e Tokelau
 
 9
 

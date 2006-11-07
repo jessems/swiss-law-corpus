@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Übereinkommen vom 20. Juni 1956 über die Geltendmachung von Unterhaltsansprüchen im Ausland"
 lang: "de"
-version: "2003-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20031212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20031212-de-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 19752
 Schweizerische Beitrittsurkunde hinterlegt am 5. Oktober 1977
 In Kraft getreten für die Schweiz am 4. November 1977
 
-(Stand am 18. Mai 2004)
+(Stand am 3. Januar 2007)
 
 Präambel
 In Anbetracht der Dringlichkeit einer Lösung des humanitären Problems, das sich
@@ -39,7 +39,7 @@ Gegenstand des Übereinkommens
 bezeichnet –, die sich im Gebiet eines Vertragsstaates befindet, die Geltendmachung
 von Unterhaltsansprüchen zu erleichtern, die sie gegen eine andere Person – nachfolgend als Schuldner bezeichnet –, zu besitzen behauptet, die der Gerichtsbarkeit
 eines anderen Vertragsstaates untersteht. Dieser Zweck wird mit Hilfe von Stellen
-verwirklicht, die im folgenden als Übermittlungs- und Empfangsstellen bezeichnet
+verwirklicht, die im Folgenden als Übermittlungs- und Empfangsstellen bezeichnet
 werden.
 2. Die in diesem Übereinkommen vorgesehenen Rechtswege ergänzen alle anderen
 nach innerstaatlichem oder internationalem Recht bestehenden Rechtswege, ersetzen
@@ -249,7 +249,7 @@ c)
 
 Ein Bundesstaat, der Vertragspartner dieses Übereinkommens ist, gibt auf
 das ihm vom Generalsekretär übermittelte Ersuchen jedes anderen Vertragsstaates eine Darstellung über die im Bund und seinen Gliedstaaten geltenden
-gesetzlichen Bestimmungen und der Praxis in bezug auf irgend eine Bestimmung des Übereinkommens; darin wird dargelegt, inwieweit diese Bestimmung durch einen gesetzgeberischen Akt oder eine andere Massnahme
+gesetzlichen Bestimmungen und der Praxis in Bezug auf irgend eine Bestimmung des Übereinkommens; darin wird dargelegt, inwieweit diese Bestimmung durch einen gesetzgeberischen Akt oder eine andere Massnahme
 wirksam geworden ist.
 
 Art. 12
@@ -299,8 +299,10 @@ Art. 16
 
 Prüfung von Streitigkeiten
 
-Entsteht zwischen Vertragsstaaten über die Auslegung oder Anwendung des Übereinkommens eine Streitigkeit und wurde die Streitigkeit nicht auf andere Weise beigelegt, so ist sie dem Internationalen Gerichtshof zu unterbreiten. Die Streitigkeit ist
-entweder durch Bekanntgabe einer dahingehenden Vereinbarung oder durch einseitigen Antrag einer am Streit beteiligten Partei beim Gerichtshof anhängig zu
+Entsteht zwischen Vertragsstaaten über die Auslegung oder Anwendung des Übereinkommens eine Streitigkeit und wurde die Streitigkeit nicht auf andere Weise
+beigelegt, so ist sie dem Internationalen Gerichtshof zu unterbreiten. Die Streitigkeit
+ist entweder durch Bekanntgabe einer dahingehenden Vereinbarung oder durch
+einseitigen Antrag einer am Streit beteiligten Partei beim Gerichtshof anhängig zu
 machen.
 Art. 17
 
@@ -390,7 +392,7 @@ wird beim Generalsekretär hinterlegt; dieser übermittelt allen in Artikel 13 e
 
 Zivilrechtspflege
 
-Geltungsbereich des Übereinkommens am 12. Dezember 2003
+Geltungsbereich am 8. November 20064
 Vertragsstaaten
 
 Ratifikation
@@ -431,13 +433,11 @@ Israel*
 Italien
 Kap Verde
 Kasachstan
+Kirgisistan
 Kolumbien
 Kroatien
+Liberia
 Luxemburg
-Marokko
-Mazedonien
-Mexiko
-Monaco
 
 10. September
 29. November
@@ -473,13 +473,13 @@ Monaco
 28. Juli
 13. September
 28. März
+27. Mai
 10. November
 20. September
+16. September
 1. November
-18. März
-10. März
-23. Juli
-28. Juni
+
+4
 
 8
 
@@ -519,13 +519,11 @@ In-Kraft-Treten
 1958
 1985 B
 2000 B
+2004 B
 1999
 1993 N
+2005 B
 1971 B
-1957 B
-1994 N
-1992
-1961
 
 10. Oktober
 29. Dezember
@@ -561,13 +559,14 @@ In-Kraft-Treten
 27. August
 13. Oktober
 27. April
+26. Juni
 10. Dezember
 8. Oktober
+16. Oktober
 1. Dezember
-25. Mai
-17. September
-22. August
-28. Juli
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 1969
 1972
@@ -603,13 +602,11 @@ In-Kraft-Treten
 1958
 1985
 2000
+2004
 1999
 1991
+2005
 1971
-1957
-1991
-1992
-1961
 
 0.274.15
 
@@ -621,8 +618,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Neuseeland*
+Marokko
+Mazedonien
+Mexiko
+Moldau*
+Monaco
+Montenegro
+Neuseelanda
 Niederlande*
+Niederländische Antillen*
 Niger
 Norwegen
 Österreich
@@ -633,7 +637,8 @@ Portugal
 Rumänien
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
+Seychellen*
 Slowakei**
 Slowenien
 Spanien
@@ -642,6 +647,7 @@ Suriname
 Tschechische Republik**
 Tunesien*
 Türkei
+Ukraine
 Ungarn
 Uruguay
 Vereinigtes Königreich* **
@@ -650,8 +656,15 @@ Jersey
 Zentralafrikanische Republik
 Zypern
 
+18. März
+10. März
+23. Juli
+24. Juli
+28. Juni
+23. Oktober
 26. Februar
 31. Juli
+12. August
 15. Februar
 25. Oktober
 16. Juli
@@ -663,6 +676,7 @@ Zypern
 1. Oktober
 5. Oktober
 12. März
+1. November
 28. Mai
 6. Juli
 6. Oktober
@@ -671,6 +685,7 @@ Zypern
 30. September
 16. Oktober
 2. Juni
+19. September
 23. Juli
 18. September
 13. März
@@ -682,10 +697,19 @@ Zypern
 *
 **
 
+a
+
 In-Kraft-Treten
 
+1957 B
+1994 N
+1992
+2006 B
+1961
+2006 N
 1986 B
 1962
+1969
 1965 B
 1957 B
 1969
@@ -697,6 +721,7 @@ In-Kraft-Treten
 1958
 1977 B
 2001 N
+2004 B
 1993 N
 1992 N
 1966 B
@@ -705,6 +730,7 @@ In-Kraft-Treten
 1993 N
 1968 B
 1971 B
+2006 B
 1957 B
 1995 B
 1975 B
@@ -713,8 +739,15 @@ In-Kraft-Treten
 1962 B
 1986 B
 
+25. Mai
+17. September
+22. August
+23. August
+28. Juli
+3. Juni
 28. März
 30. August
+12. August
 17. März
 24. November
 15. August
@@ -726,6 +759,7 @@ In-Kraft-Treten
 31. Oktober
 4. November
 27. April
+1. Dezember
 1. Januar
 25. Juni
 5. November
@@ -734,6 +768,7 @@ In-Kraft-Treten
 1. Januar
 15. November
 2. Juli
+19. Oktober
 22. August
 18. Oktober
 12. April
@@ -742,8 +777,15 @@ In-Kraft-Treten
 14. November
 7. Juni
 
+1957
+1991
+1992
+2006
+1961
+2006
 1986
 1962
+1969
 1965
 1957
 1969
@@ -755,6 +797,7 @@ In-Kraft-Treten
 1958
 1977
 1992
+2004
 1993
 1991
 1966
@@ -763,6 +806,7 @@ In-Kraft-Treten
 1993
 1968
 1971
+2006
 1957
 1995
 1975
@@ -777,6 +821,7 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. ist nicht anwendbar auf die Cookinseln, Niue und Tokelau.
 
 9
 
