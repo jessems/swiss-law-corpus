@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2004-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20040608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20040608-it-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 marzo 19652
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 24 agosto 2004)
+(Stato 3 gennaio 2007)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -275,7 +275,7 @@ e.
 le disdette e le notificazioni, di cui all’articolo XIII.
 
 Art. XVI
-1. La presente Convenzione, i cui testi inglese, cinese, spagnuolo, francese e russo
+1. La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo
 fanno parimente fede, sarà depositata nell’archivio dell’Organizzazione delle Nazioni Unite.
 2. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà agli
 Stati, di cui all’articolo VIII, una copia, certificata conforme, della presente Convenzione.
@@ -288,7 +288,7 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 Esecuzione delle sentenze artibrali estere –
 Conv. di Nuova York
 
-Campo di applicazione della convenzione l'8 giugno 2004
+Campo d’applicazione l’8 novembre 20067
 Stati partecipanti
 
 Ratifica
@@ -296,13 +296,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Afghanistan*
 Albania
 Algeria*
 Antigua e Barbuda*
 Arabia Saudita*
 Argentina*
 Armenia*
-Australia*
+Australia
 Austria
 Azerbaigian
 Bahrein*
@@ -310,7 +311,6 @@ Bangladesh
 Barbados*
 Belarus*
 Belgio*
-Belize*
 Benin
 Bolivia
 Bosnia e Erzegovina*
@@ -322,21 +322,20 @@ Burkina Faso
 Cambogia
 Camerun
 Canada*
+Ceca, Repubblica*
 Cile
-Cina
-Hong Konga
+Cina*
+Hong Kong
+Macao
 Cipro*
 Colombia
 Corea (Sud)*
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba*
-Côte d'Ivoire
-Danimarca
-Groenlandia
-Isole Faeröer
-Dominica
 
+30 novembre
 27 giugno
 7 febbraio
 2 febbraio
@@ -351,7 +350,6 @@ Dominica
 16 marzo
 15 novembre
 18 agosto
-26 novembre
 16 maggio
 28 aprile
 1° settembre
@@ -363,23 +361,24 @@ Dominica
 5 gennaio
 19 febbraio
 12 maggio
+30 settembre
 4 settembre
 22 gennaio
 6 giugno
+19 luglio
 29 dicembre
 25 settembre
 8 febbraio
 26 ottobre
+1° febbraio
 26 luglio
 30 dicembre
-1° febbraio
-22 dicembre
-12 novembre
-12 novembre
-28 ottobre
+
+7
 
 Entrata in vigore
 
+2004 A
 2001 A
 1989 A
 1989 A
@@ -394,7 +393,6 @@ Entrata in vigore
 1993 A
 1960
 1975
-1980 A
 1974 A
 1995 A
 1993 S
@@ -406,21 +404,20 @@ Entrata in vigore
 1960 A
 1988 A
 1986 A
+1993 S
 1975 A
 1987 A
 1997
+2005
 1980 A
 1979 A
 1973 A
 1987
+1991 A
 1993 S
 1974 A
-1991 A
-1972 A
-1975 A
-1975 A
-1988 A
 
+28 febbraio
 25 settembre
 8 maggio
 3 maggio
@@ -435,7 +432,6 @@ Entrata in vigore
 14 giugno
 13 febbraio
 16 novembre
-24 febbraio
 14 agosto
 27 luglio
 6 marzo
@@ -447,21 +443,20 @@ Entrata in vigore
 4 aprile
 19 maggio
 10 agosto
+1° gennaio
 3 dicembre
 22 aprile
 1° luglio
+19 luglio
 29 marzo
 24 dicembre
 9 maggio
 24 gennaio
+2 maggio
 8 ottobre
 30 marzo
-2 maggio
-22 marzo
-10 febbraio
-10 febbraio
-26 gennaio
 
+2005
 2001
 1989
 1989
@@ -476,7 +471,6 @@ Entrata in vigore
 1993
 1961
 1975
-1981
 1974
 1995
 1992
@@ -488,20 +482,22 @@ Entrata in vigore
 1960
 1988
 1986
+1993
 1975
 1987
 1997
+2005
 1981
 1979
 1973
 1988
 1991
-1975
 1991
-1973
-1976
-1976
-1989
+1975
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 7
 
 0.277.12
@@ -515,17 +511,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarca*
+Groenlandia
+Isole Faeröer
+Dominica
+Dominicana, Repubblica
 Ecuador*
 Egitto
 El Salvador
+Emirati Arabi Uniti
 Estonia
 Filippine*
 Finlandia
 Francia*
-Tutti i territori della
-Repubblica francese
+Tutti i territori della Repubblica
+francese
 Georgia
-Germania
+Germania* **
 Ghana
 Giamaica*
 Giappone*
@@ -551,42 +553,60 @@ Laos
 Lesotho
 Lettonia
 Libano*
+Liberia
 Lituania*
-Lussemburgo*
-Macedonia
-Madagascar*
-Malaysia*
-Mali
-Malta*
-Marocco*
 
+22 dicembre
+12 novembre
+12 novembre
+28 ottobre
+11 aprile
 3 gennaio
 9 marzo
 26 febbraio
+21 agosto
 30 agosto
 6 luglio
 19 gennaio
 26 giugno
 
+1972 A
+1975 A
+1975 A
+1988 A
+2002 A
 1962
 1959 A
 1998
+2006 A
 1993 A
 1967
 1962
 1959
 
+22 marzo
+10 febbraio
+10 febbraio
+26 gennaio
+10 luglio
 3 aprile
 7 giugno
 27 maggio
+19 novembre
 28 novembre
 4 ottobre
 19 aprile
 24 settembre
 
+1973
+1976
+1976
+1989
+2002
 1962
 1959
 1998
+2006
 1993
 1967
 1962
@@ -620,14 +640,8 @@ Marocco*
 13 giugno
 14 aprile
 11 agosto
+16 settembre
 14 marzo
-9 settembre
-10 marzo
-16 luglio
-5 novembre
-8 settembre
-22 giugno
-12 febbraio
 
 1959
 1994 A
@@ -657,14 +671,8 @@ Marocco*
 1989 A
 1992 A
 1998 A
+2005 A
 1995 A
-1983
-1994 S
-1962 A
-1985 A
-1994 A
-2000 A
-1959 A
 
 24 settembre
 31 agosto
@@ -694,14 +702,8 @@ Marocco*
 11 settembre
 13 luglio
 9 novembre
+15 dicembre
 12 giugno
-8 dicembre
-17 settembre
-14 ottobre
-3 febbraio
-7 dicembre
-20 settembre
-7 giugno
 
 1959
 1994
@@ -731,14 +733,8 @@ Marocco*
 1989
 1992
 1998
+2005
 1995
-1983
-1991
-1962
-1986
-1994
-2000
-1959
 
 8
 
@@ -756,12 +752,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lussemburgo*
+Macedonia
+Madagascar*
+Malaysia*
+Mali
+Malta*
+Marocco*
 Mauritania
 Maurizio*
 Messico
 Moldova*
 Monaco*
 Mongolia*
+Montenegro*
 Mozambico*
 Nepal*
 Nicaragua
@@ -773,6 +777,7 @@ Oman
 Paesi Bassi*
 Antille olandesi
 Suriname
+Pakistan*
 Panama
 Paraguay
 Perù
@@ -783,29 +788,28 @@ Regno Unito*
 Bermuda*
 Gibilterra*
 Guernesey*
-Honduras britannico*
 Isola di Man*
 Isole Caimane*
 Jersey
 Rep. Centrafricana*
-Repubblica Ceca*
-Repubblica Dominicana
 Romania*
 Russia*
 Saint Vincent e Grenadine*
-San Marino
-Santa Sede*
-Senegal
-Serbia e Montenegro*
-Singapore*
-Siria
 
+9 settembre
+10 marzo
+16 luglio
+5 novembre
+8 settembre
+22 giugno
+12 febbraio
 30 gennaio
 19 giugno
 14 aprile
 18 settembre
 2 giugno
 24 ottobre
+23 ottobre
 11 giugno
 4 marzo
 24 settembre
@@ -817,6 +821,7 @@ Siria
 24 aprile
 24 aprile
 24 aprile
+14 luglio
 10 ottobre
 8 ottobre
 7 luglio
@@ -827,31 +832,30 @@ Siria
 14 novembre
 24 settembre
 19 aprile
-26 novembre
 22 febbraio
 26 novembre
 28 maggio
 15 ottobre
-30 settembre
-11 aprile
 13 settembre
 24 agosto
 12 settembre
-17 maggio
-14 maggio
-17 ottobre
-12 marzo
-21 agosto
-9 marzo
 
 Entrata in vigore
 
+1983
+1994 S
+1962 A
+1985 A
+1994 A
+2000 A
+1959 A
 1997 A
 1996 A
 1971 A
 1998 A
 1982
 1994 A
+2006 S
 1998 A
 1998 A
 2003 A
@@ -863,6 +867,7 @@ Entrata in vigore
 1964
 1964
 1964
+2005
 1984 A
 1997 A
 1988 A
@@ -873,29 +878,28 @@ Entrata in vigore
 1979 A
 1975 A
 1985 A
-1980 S
 1979 A
 1980 A
 2002
 1962 A
-1993 S
-2002 A
 1961 A
 1960
 2000 A
-1979 A
-1975 A
-1994 A
-2001 S
-1986 A
-1959 A
 
+8 dicembre
+17 settembre
+14 ottobre
+3 febbraio
+7 dicembre
+20 settembre
+7 giugno
 30 aprile
 17 settembre
 13 luglio
 17 dicembre
 31 agosto
 22 gennaio
+3 giugno
 9 settembre
 2 giugno
 23 dicembre
@@ -907,6 +911,7 @@ Entrata in vigore
 23 luglio
 23 giugno
 23 luglio
+12 ottobre
 8 gennaio
 6 gennaio
 5 ottobre
@@ -917,29 +922,28 @@ Entrata in vigore
 12 febbraio
 23 dicembre
 18 luglio
-24 febbraio
 23 maggio
 24 febbraio
 28 maggio
 13 gennaio
-1° gennaio
-10 luglio
 12 dicembre
 22 novembre
 11 dicembre
-15 agosto
-12 agosto
-15 gennaio
-27 aprile
-19 novembre
-7 giugno
 
+1983
+1991
+1962
+1986
+1994
+2000
+1959
 1997
 1996
 1971
 1998
 1982
 1995
+2006
 1998
 1998
 2003
@@ -951,6 +955,7 @@ Entrata in vigore
 1964
 1964
 1964
+2005
 1985
 1998
 1988
@@ -961,22 +966,13 @@ Entrata in vigore
 1980
 1975
 1985
-1981
 1979
 1981
 2002
 1963
-1993
-2002
 1961
 1960
 2000
-1979
-1975
-1995
-1992
-1986
-1959
 9
 
 0.277.12
@@ -990,7 +986,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Slovacchia*
+San Marino
+17 maggio
+Santa Sede*
+14 maggio
+Senegal
+17 ottobre
+Serbia*
+12 marzo
+Singapore*
+21 agosto
+Siria
+9 marzo
+Slovacchia
 28 maggio
 Slovenia*
 6 luglio
@@ -1001,7 +1009,8 @@ Sri Lanka
 Stati Uniti*
 30 settembre
 Tutti i territori di cui gli Stati
-Uniti garantiscono le relazioni internazionali
+Uniti garantiscono le relazioni
+internazionali
 3 novembre
 Sudafrica
 3 maggio
@@ -1023,8 +1032,8 @@ Ucraina*
 10 ottobre
 Uganda*
 12 febbraio
-5 marzo
 Ungheria*
+5 marzo
 Uruguay
 30 marzo
 Uzbekistan
@@ -1040,24 +1049,40 @@ Zimbabwe
 *
 **
 
-a
-
 10
 
 Entrata in vigore
 
+1979 A
+1975 A
+1994 A
+2001 S
+1986 A
+1959 A
 1993 S
 1992 S
 1977 A
 1962
 1970 A
 
+15 agosto
+12 agosto
+15 gennaio
+27 aprile
+19 novembre
+7 giugno
 1° gennaio
 25 giugno
 10 agosto
 8 luglio
 29 dicembre
 
+1979
+1975
+1995
+1992
+1986
+1959
 1993
 1991
 1977
@@ -1121,13 +1146,10 @@ Entrata in vigore
 2002
 1994
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obbiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU. I testi francese e
-inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
-Unite: http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione
-d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1° lug. 1997.
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione di
+quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
