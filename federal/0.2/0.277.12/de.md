@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2004-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20040608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20040608-de-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 24. August 2004)
+(Stand am 3. Januar 2007)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -289,15 +289,14 @@ Vereinten Nationen hinterlegt.
 Anerkennung und Vollstreckung ausländischer Schiedssprüche –
 Übereinkommen von New York
 
-Geltungsbereich des Übereinkommens am 8. Juni 2004
+Geltungsbereich am 8. November 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Afghanistan*
 Ägypten
 Albanien
 Algerien*
@@ -305,13 +304,12 @@ Antigua und Barbuda*
 Argentinien*
 Armenien*
 Aserbaidschan
-Australien*
+Australien
 Bahrain*
 Bangladesch
 Barbados*
 Belarus*
 Belgien*
-Belize*
 Benin
 Bolivien
 Bosnien und Herzegowina*
@@ -322,24 +320,22 @@ Bulgarien*
 Burkina Faso
 Chile
 China*
-Hongkonga
+Hongkong
+Macau
 Costa Rica
 Côte d’Ivoire
-Dänemark
+Dänemark*
 Färöer
 Grönland
-Deutschland
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador
 Estland
-Finnland
-Frankreich*
-Alle Hoheitsgebiete der
-Französischen Republik
 
+30. November
 9. März
 27. Juni
 7. Februar
@@ -353,7 +349,6 @@ Französischen Republik
 16. März
 15. November
 18. August
-26. November
 16. Mai
 28. April
 1. September
@@ -365,6 +360,7 @@ Französischen Republik
 4. September
 22. Januar
 6. Juni
+19. Juli
 26. Oktober
 1. Februar
 22. Dezember
@@ -377,9 +373,12 @@ Französischen Republik
 3. Januar
 26. Februar
 30. August
-19. Januar
-26. Juni
 
+6
+
+Inkrafttreten
+
+2004 B
 1959 B
 2001 B
 1989 B
@@ -393,7 +392,6 @@ Französischen Republik
 1993 B
 1960
 1975
-1980 B
 1974 B
 1995 B
 1993 N
@@ -405,6 +403,7 @@ Französischen Republik
 1975 B
 1987 B
 1997
+2005
 1987
 1991 B
 1972 B
@@ -417,9 +416,8 @@ Französischen Republik
 1962
 1998
 1993 B
-1962
-1959
 
+28. Februar
 7. Juni
 25. September
 8. Mai
@@ -433,7 +431,6 @@ Französischen Republik
 14. Juni
 13. Februar
 16. November
-24. Februar
 14. August
 27. Juli
 6. März
@@ -445,6 +442,7 @@ Französischen Republik
 3. Dezember
 22. April
 1. Juli
+19. Juli
 24. Januar
 2. Mai
 22. März
@@ -457,9 +455,8 @@ Französischen Republik
 3. April
 27. Mai
 28. November
-19. April
-24. September
 
+2005
 1959
 2001
 1989
@@ -473,7 +470,6 @@ Französischen Republik
 1993
 1961
 1975
-1981
 1974
 1995
 1992
@@ -485,6 +481,7 @@ Französischen Republik
 1975
 1987
 1997
+2005
 1988
 1991
 1973
@@ -497,16 +494,10 @@ Französischen Republik
 1962
 1998
 1993
-1962
-1959
 
-26. Juni
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
-1959
-
-24. September
-
-1959
 7
 
 0.277.12
@@ -519,6 +510,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Finnland
+Frankreich*
+Alle Hoheitsgebiete der
+Französischen Republik
 Georgien
 Ghana
 Griechenland*
@@ -553,17 +548,26 @@ Laos
 Lesotho
 Lettland
 Libanon*
+Liberia
 Litauen*
 Luxemburg*
 Madagaskar*
 Malaysia*
 Mali
-Malta*
-Marokko*
-Mauretanien
-Mauritius*
-Mazedonien
 
+19. Januar
+26. Juni
+
+1962
+1959
+
+19. April
+24. September
+
+1962
+1959
+
+26. Juni
 2. Juni
 9. April
 16. Juli
@@ -598,21 +602,14 @@ Mazedonien
 13. Juni
 14. April
 11. August
+16. September
 14. März
 9. September
 16. Juli
 5. November
 8. September
-22. Juni
-12. Februar
-30. Januar
-19. Juni
-10. März
 
-8
-
-In-Kraft-Treten
-
+1959
 1994 B
 1968 B
 1962 B
@@ -647,17 +644,14 @@ In-Kraft-Treten
 1989 B
 1992 B
 1998 B
+2005 B
 1995 B
 1983
 1962 B
 1985 B
 1994 B
-2000 B
-1959 B
-1997 B
-1996 B
-1994 N
 
+24. September
 31. August
 8. Juli
 14. Oktober
@@ -692,17 +686,14 @@ In-Kraft-Treten
 11. September
 13. Juli
 9. November
+15. Dezember
 12. Juni
 8. Dezember
 14. Oktober
 3. Februar
 7. Dezember
-20. September
-7. Juni
-30. April
-17. September
-17. September
 
+1959
 1994
 1968
 1962
@@ -737,16 +728,16 @@ In-Kraft-Treten
 1989
 1992
 1998
+2005
 1995
 1983
 1962
 1986
 1994
-2000
-1959
-1997
-1996
-1991
+
+8
+
+Inkrafttreten
 
 0.277.12
 
@@ -759,12 +750,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-In-Kraft-Treten
-
+Malta*
+Marokko*
+Mauretanien
+Mauritius*
+Mazedonien
 Mexiko
 Moldau*
 Monaco*
 Mongolei*
+Montenegro*
 Mosambik*
 Nepal*
 Neuseeland*
@@ -777,6 +772,7 @@ Nigeria*
 Norwegen*
 Oman
 Österreich
+Pakistan*
 Panama
 Paraguay
 Peru
@@ -791,24 +787,23 @@ Saudi-Arabien*
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro*
+Serbien*
 Simbabwe
 Singapur*
-Slowakei*
+Slowakei
 Slowenien*
 Spanien
-Sri Lanka
-St. Vincent und die
-Grenadinen*
-Südafrika
-Syrien
-Tansania*
-Thailand
 
+22. Juni
+12. Februar
+30. Januar
+19. Juni
+10. März
 14. April
 18. September
 2. Juni
 24. Oktober
+23. Oktober
 11. Juni
 4. März
 6. Januar
@@ -821,6 +816,7 @@ Thailand
 14. März
 25. Februar
 2. Mai
+14. Juli
 10. Oktober
 8. Oktober
 7. Juli
@@ -841,12 +837,19 @@ Thailand
 28. Mai
 6. Juli
 12. Mai
-9. April
 
+Inkrafttreten
+
+2000 B
+1959 B
+1997 B
+1996 B
+1994 N
 1971 B
 1998 B
 1982
 1994 B
+2006 N
 1998 B
 1998 B
 1983 B
@@ -859,6 +862,7 @@ Thailand
 1961 B
 1999 B
 1961 B
+2005
 1984 B
 1997 B
 1988 B
@@ -879,12 +883,17 @@ Thailand
 1993 N
 1992 N
 1977 B
-1962
 
+20. September
+7. Juni
+30. April
+17. September
+17. September
 13. Juli
 17. Dezember
 31. August
 22. Januar
+3. Juni
 9. September
 2. Juni
 6. April
@@ -897,6 +906,7 @@ Thailand
 12. Juni
 26. Mai
 31. Juli
+12. Oktober
 8. Januar
 6. Januar
 5. Oktober
@@ -917,12 +927,17 @@ Thailand
 1. Januar
 25. Juni
 10. August
-8. Juli
 
+2000
+1959
+1997
+1996
+1991
 1971
 1998
 1982
 1995
+2006
 1998
 1998
 1983
@@ -935,6 +950,7 @@ Thailand
 1961
 1999
 1961
+2005
 1985
 1998
 1988
@@ -955,6 +971,57 @@ Thailand
 1993
 1991
 1977
+9
+
+0.277.12
+
+Zivilrechtspflege
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Sri Lanka
+St. Vincent und die
+Grenadinen*
+Südafrika
+Syrien
+Tansania*
+Thailand
+Trinidad und Tobago*
+Tschechische Republik*
+Tunesien*
+Türkei*
+Uganda*
+Ukraine*
+Ungarn*
+Uruguay
+Usbekistan
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Alle Gebiete, deren internationale Beziehungen von
+den Vereinigten Staaten
+wahrgenommen werden
+Vereinigtes Königreich*
+Bermudas*
+Gibraltar*
+Guernsey*
+Insel Man*
+Jersey
+Kaimaninseln*
+Vietnam*
+Zentralafrikanische Republik*
+Zypern*
+
+9. April
+
+1962
+
+8. Juli
+
 1962
 
 12. September
@@ -962,89 +1029,24 @@ Thailand
 9. März
 13. Oktober
 21. Dezember
+14. Februar
+30. September
+17. Juli
+2. Juli
+12. Februar
+10. Oktober
+5. März
+30. März
+7. Februar
+8. Februar
+21. August
+30. September
 
 2000 B
 1976 B
 1959 B
 1964 B
 1959 B
-
-11. Dezember
-1. August
-7. Juni
-11. Januar
-20. März
-
-2000
-1976
-1959
-1965
-1960
-9
-
-0.277.12
-
-Vertragsstaaten
-
-Zivilrechtspflege
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Trinidad und Tobago*
-14. Februar
-Tschechische Republik*
-30. September
-17. Juli
-Tunesien*
-Türkei*
-2. Juli
-Uganda*
-12. Februar
-10. Oktober
-Ukraine*
-Ungarn*
-5. März
-Uruguay
-30. März
-Usbekistan
-7. Februar
-Venezuela*
-8. Februar
-Vereinigte Staaten*
-30. September
-Alle Gebiete, deren internationale Beziehungen von
-den Vereinigten Staaten
-wahrgenommen werden
-3. November
-Vereinigtes Königreich*
-24. September
-Bermudas*
-14. November
-24. September
-Gibraltar*
-Guernsey*
-19. April
-Insel Man*
-22. Februar
-Jersey
-28. Mai
-26. November
-Kaimaninseln*
-Vietnam*
-12. September
-Zentralafrikanische Republik* 15. Oktober
-Zypern*
-29. Dezember
-*
-
-a
-
-10
-
-In-Kraft-Treten
-
 1966 B
 1993 N
 1967 B
@@ -1055,8 +1057,14 @@ In-Kraft-Treten
 1983 B
 1996 B
 1995 B
+2006 B
 1970 B
 
+11. Dezember
+1. August
+7. Juni
+11. Januar
+20. März
 15. Mai
 1. Januar
 15. Oktober
@@ -1067,8 +1075,14 @@ In-Kraft-Treten
 28. Juni
 7. Mai
 9. Mai
+19. November
 29. Dezember
 
+2000
+1976
+1959
+1965
+1960
 1966
 1993
 1967
@@ -1079,7 +1093,20 @@ In-Kraft-Treten
 1983
 1996
 1995
+2006
 1970
+
+3. November
+24. September
+14. November
+24. September
+19. April
+22. Februar
+28. Mai
+26. November
+12. September
+15. Oktober
+29. Dezember
 
 1970 B
 1975 B
@@ -1117,12 +1144,14 @@ In-Kraft-Treten
 1963
 1981
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit
-dem 1. Juli 1997 auch in der SAR Hongkong anwendbar
+*
+
+10
+
+Inkrafttreten
+
+Vorbehalte und Erklärungen
+Einwendungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der
+Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.

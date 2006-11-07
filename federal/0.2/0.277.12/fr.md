@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2004-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20040608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20040608-fr-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20061108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 24 août 2004)
+(Etat le 3 janvier 2007)
 
 Art. I
 1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
@@ -41,7 +41,7 @@ droit déterminé, contractuel ou non contractuel, portant sur une question susc
 d’être réglée par voie d’arbitrage.
 2. On entend par «convention écrite» une clause compromissoire insérée dans un
 contrat, ou un compromis, signés par les parties ou contenus dans un échange de lettres ou de télégrammes.
-3. Le tribunal d’un Etat contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
+
 RO 1965 799 ; FF 1964 II 625
 1
 RO 1965 797
@@ -52,6 +52,7 @@ RO 1965 797
 
 Procédure civile
 
+3. Le tribunal d’un Etat contractant, saisi d’un litige sur une question au sujet de laquelle les parties ont conclu une convention au sens du présent article, renverra les
 parties à l’arbitrage, à la demande de l’une d’elles, à moins qu’il ne constate que ladite convention est caduque, inopérante ou non susceptible d’être appliquée.
 Art. III
 Chacun des Etats contractants reconnaîtra l’autorité d’une sentence arbitrale et accordera l’exécution de cette sentence conformément aux règles de procédure suivies
@@ -100,14 +101,15 @@ lui a été impossible, pour une autre raison, de faire valoir ses moyens; ou
 c.
 
 Que la sentence porte sur un différend non visé dans le compromis ou n’entrant pas dans les prévisions de la clause compromissoire, ou qu’elle contient
-des décisions qui dépassent les termes du compromis ou de la clause compromissoire; toutefois, si les dispositions de la sentence qui ont trait à des
-questions soumises à l’arbitrage peuvent être dissociées de celles qui ont
+des décisions qui dépassent les termes du compromis ou de la clause com-
 
 Reconnaissance et exécution des sentences arbitrales
 étrangères – Conv. de New York
 
 0.277.12
 
+promissoire; toutefois, si les dispositions de la sentence qui ont trait à des
+questions soumises à l’arbitrage peuvent être dissociées de celles qui ont
 trait à des questions non soumises à l’arbitrage, les premières pourront être
 reconnues et exécutées; ou
 d.
@@ -149,9 +151,7 @@ sentence est invoquée.
 2. Le Protocole de Genève de 19232 relatif aux clauses d’arbitrage et la Convention
 de Genève de 19273 pour l’exécution des sentences arbitrales étrangères cesseront de
 produire leurs effets entre les Etats contractants du jour, et dans la mesure, où ceuxci deviendront liés par la présente Convention.
-Art. VIII
-1. La présente Convention est ouverte jusqu’au 31 décembre 1958 à la signature de
-tout Etat Membre des Nations Unies, ainsi que de tout autre Etat qui est, ou deviendra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
+
 2
 3
 
@@ -164,6 +164,9 @@ RS 0.277.111
 
 Procédure civile
 
+Art. VIII
+1. La présente Convention est ouverte jusqu’au 31 décembre 1958 à la signature de
+tout Etat Membre des Nations Unies, ainsi que de tout autre Etat qui est, ou deviendra par la suite, membre d’une ou plusieurs institutions spécialisées des Nations
 Unies ou partie au Statut de la Cour internationale de Justice4, ou qui aura été invité
 par l’Assemblée générale des Nations Unies.
 2. La présente Convention doit être ratifiée et les instruments de ratification déposés
@@ -203,16 +206,17 @@ b.
 
 En ce qui concerne les articles de la présente Convention qui relèvent de la
 compétence législative de chacun des Etats ou provinces constituants, qui ne
-sont pas, en vertu du système constitutionnel de la fédération, tenus de prendre des mesures législatives, le gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance des autorités compétentes des Etats ou provinces constituants;
+sont pas, en vertu du système constitutionnel de la fédération, tenus de pren-
 
 RS 0.193.501
 
 Reconnaissance et exécution des sentences arbitrales
 étrangères – Conv. de New York
 
-c.
-
 0.277.12
+
+dre des mesures législatives, le gouvernement fédéral portera le plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance des autorités compétentes des Etats ou provinces constituants;
+c.
 
 Un Etat fédératif partie à la présente Convention communiquera, à la demande de tout autre Etat contractant qui lui aura été transmise par l’intermédiaire du Secrétaire général de l’Organisation des Nations Unies, un exposé
 de la législation et des pratiques en vigueur dans la fédération et ses unités
@@ -245,6 +249,11 @@ visés à l’article VIII:
 a.
 
 Les signatures et ratifications visées à l’article VIII;
+5
+
+0.277.12
+
+Procédure civile
 
 b.
 
@@ -253,12 +262,6 @@ Les adhésions visées à l’article IX;
 c.
 
 Les déclarations et notifications visées aux articles premier, X et XI;
-
-5
-
-0.277.12
-
-Procédure civile
 
 d.
 
@@ -276,12 +279,12 @@ russe font également foi, sera déposée dans les archives de l’Organisation 
 
 6
 
-0.277.12
-
 Reconnaissance et exécution des sentences arbitrales
 étrangères – Conv. de New York
 
-Champ d’application de l’accord le 8 juin 2004
+0.277.12
+
+Champ d’application le 8 novembre 20065
 Etats parties
 
 Ratification
@@ -289,23 +292,25 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Afghanistan*
 Afrique du Sud
 Albanie
 Algérie*
-Allemagne
+Allemagne* **
 Antigua-et-Barbuda*
 Arabie Saoudite*
 Argentine*
 Arménie*
-Australie*
+Australie
 Autriche
 Azerbaïdjan
 Bahreïn*
 Bangladesh
 Barbade*
-Belgique*
 Bélarus*
-Belize*
+Belgique*
 Bénin
 Bolivie
 Bosnie et Herzégovine*
@@ -318,96 +323,83 @@ Cambodge
 Cameroun
 Canada*
 Chili
-Chine
+Chine*
 Hong Kong
+Macao
 Chypre*
 Colombie
 Corée (Sud)*
 Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba*
+Côte d’Ivoire
 
+30 novembre 2004 A
 3 mai
-27 juin
-7 février
-30 juin
-2 février
-19 avril
-14 mars
-29 décembre
-26 mars
-2 mai
-29 février
-6 avril
-6 mai
-16 mars
-18 août
-15 novembre
-26 novembre
-16 mai
-28 avril
-1er septembre
-20 décembre
-7 juin
-25 juillet
-10 octobre
-23 mars
-5 janvier
-19 février
-12 mai
-4 septembre
-22 janvier
-6 juin
-29 décembre
-25 septembre
-8 février
-26 octobre
-1er février
-26 juillet
-30 décembre
-
-Entrée en vigueur
-
 1976 A
+27 juin
 2001 A
+7 février
 1989 A
+30 juin
 1961
+2 février
 1989 A
+19 avril
 1994 A
+14 mars
 1989
-1997 A
+29 décembre 1997 A
+26 mars
 1975 A
+2 mai
 1961 A
+29 février
 2000 A
+6 avril
 1988 A
+6 mai
 1992 A
+16 mars
 1993 A
+15 novembre 1960
+18 août
 1975
-1960
-1980 A
+16 mai
 1974 A
+28 avril
 1995 A
-1993 S
-1971 A
+1er septembre 1993 S
+20 décembre 1971 A
+7 juin
 2002 A
+25 juillet
 1996 A
+10 octobre
 1961
+23 mars
 1987 A
+5 janvier
 1960 A
+19 février
 1988 A
+12 mai
 1986 A
-1975 A
+4 septembre 1975 A
+22 janvier
 1987 A
+6 juin
 1997
-1980 A
-1979 A
+19 juillet
+2005
+29 décembre 1980 A
+25 septembre 1979 A
+8 février
 1973 A
+26 octobre
 1987
+1er février
 1991 A
-1993 S
-1974 A
 
+28 février
 1er août
 25 septembre
 8 mai
@@ -422,9 +414,8 @@ Entrée en vigueur
 5 juillet
 4 août
 14 juin
-16 novembre
 13 février
-24 février
+16 novembre
 14 août
 27 juillet
 6 mars
@@ -439,14 +430,16 @@ Entrée en vigueur
 3 décembre
 22 avril
 1er juillet
+19 juillet
 29 mars
 24 décembre
 9 mai
 24 janvier
 2 mai
-8 octobre
-30 mars
 
+5
+
+2005
 1976
 2001
 1989
@@ -461,9 +454,8 @@ Entrée en vigueur
 1988
 1992
 1993
-1975
 1961
-1981
+1975
 1974
 1995
 1992
@@ -478,84 +470,117 @@ Entrée en vigueur
 1975
 1987
 1997
+2005
 1981
 1979
 1973
 1988
 1991
-1991
-1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 7
 
 0.277.12
 
-Procédure civile
-
 Etats parties
+
+Procédure civile
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Danemark
+Croatie
+26 juillet
+Cuba*
+30 décembre
+Danemark*
+22 décembre
 Groenland
+12 novembre
 Iles Féroé
+12 novembre
 Djibouti
+14 juin
 Dominique
+28 octobre
 Egypte
+9 mars
 El Salvador
+26 février
+Emirats arabes unis
+21 août
 Equateur*
+3 janvier
 Espagne
+12 mai
 Estonie
+30 août
 Etats-Unis*
-Tous les territoires dont les
-Etats-Unis assument les
-relations internationales
+30 septembre
+Tous les territoires dont les EtatsUnis assument les relations internationales
+3 novembre
 Finlande
+19 janvier
+26 juin
 France*
-Tous les territoires de la
-République française
+Tous les territoires de la Républi26 juin
+que française
 Géorgie
+2 juin
 Ghana
+9 avril
 Grèce*
+16 juillet
 Guatemala*
+21 mars
 Guinée
+23 janvier
 Haïti
+5 décembre
 Honduras
+3 octobre
 Hongrie*
+5 mars
 Inde*
+13 juillet
 Indonésie*
+7 octobre
 Iran*
+15 octobre
 Irlande*
+12 mai
 Islande
+24 janvier
 Israël
+5 janvier
 Italie
+31 janvier
+10 juillet
 Jamaïque*
 Japon*
+20 juin
 Jordanie*
+15 novembre
 Kazakhstan
+20 novembre
 Kenya*
+10 février
 Kirghizistan
+18 décembre
 Koweït*
+28 avril
 Laos
-Lesotho
-Lettonie
-Liban*
+17 juin
+8
 
-22 décembre
-12 novembre
-12 novembre
-14 juin
-28 octobre
-9 mars
-26 février
-3 janvier
-12 mai
-30 août
-30 septembre
+Entrée en vigueur
 
+1993 S
+1974 A
 1972 A
 1975 A
 1975 A
@@ -563,11 +588,14 @@ Liban*
 1988 A
 1959 A
 1998
+2006 A
 1962
 1977 A
 1993 A
 1970 A
 
+8 octobre
+30 mars
 22 mars
 10 février
 10 février
@@ -575,11 +603,14 @@ Liban*
 26 janvier
 7 juin
 27 mai
+19 novembre
 3 avril
 10 août
 28 novembre
 29 décembre
 
+1991
+1975
 1973
 1976
 1976
@@ -587,54 +618,21 @@ Liban*
 1989
 1959
 1998
+2006
 1962
 1977
 1993
 1970
-
-3 novembre
-19 janvier
-26 juin
 
 1970 A
 1962
 1959
 
 1er février
-19 avril
-24 septembre
-
 1971
+19 avril
 1962
-1959
-
-26 juin
-2 juin
-9 avril
-16 juillet
-21 mars
-23 janvier
-5 décembre
-3 octobre
-5 mars
-13 juillet
-7 octobre
-15 octobre
-12 mai
-24 janvier
-5 janvier
-31 janvier
-10 juillet
-20 juin
-15 novembre
-20 novembre
-10 février
-18 décembre
-28 avril
-17 juin
-13 juin
-14 avril
-11 août
+24 septembre 1959
 
 1959
 1994 A
@@ -659,9 +657,6 @@ Liban*
 1989 A
 1996 A
 1978 A
-1998 A
-1989 A
-1992 A
 1998 A
 
 24 septembre
@@ -688,9 +683,6 @@ Liban*
 18 mars
 27 juillet
 15 septembre
-11 septembre
-13 juillet
-9 novembre
 
 1959
 1994
@@ -716,13 +708,6 @@ Liban*
 1997
 1978
 1998
-1989
-1992
-1998
-
-8
-
-Entrée en vigueur
 
 0.277.12
 
@@ -736,6 +721,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lesotho
+Lettonie
+Liban*
+Libéria
 Lituanie*
 Luxembourg*
 Macédoine
@@ -750,6 +739,7 @@ Mexique
 Moldova*
 Monaco*
 Mongolie*
+Monténégro*
 Mozambique*
 Népal*
 Nicaragua
@@ -760,6 +750,7 @@ Nouvelle-Zélande*
 Oman
 Ouganda*
 Ouzbékistan
+Pakistan*
 Panama
 Paraguay
 Pays-Bas*
@@ -772,14 +763,12 @@ Portugal*
 Qatar
 République centrafricaine*
 République dominicaine
-République tchèque*
-Roumanie*
-Royaume-Uni*
-Bermudes*
-Gibraltar*
-Guernesey*
-Honduras britannique*
+République tchèque
 
+13 juin
+14 avril
+11 août
+16 septembre
 14 mars
 9 septembre
 10 mars
@@ -794,6 +783,7 @@ Honduras britannique*
 18 septembre
 2 juin
 24 octobre
+23 octobre
 11 juin
 4 mars
 24 septembre
@@ -804,6 +794,7 @@ Honduras britannique*
 25 février
 12 février
 7 février
+14 juillet
 10 octobre
 8 octobre
 24 avril
@@ -817,15 +808,13 @@ Honduras britannique*
 15 octobre
 11 avril
 30 septembre
-13 septembre
-24 septembre
-14 novembre
-24 septembre
-19 avril
-26 novembre
 
 Entrée en vigueur
 
+1989 A
+1992 A
+1998 A
+2005 A
 1995 A
 1983
 1994 S
@@ -840,6 +829,7 @@ Entrée en vigueur
 1998 A
 1982
 1994 A
+2006 S
 1998 A
 1998 A
 2003 A
@@ -850,6 +840,7 @@ Entrée en vigueur
 1999 A
 1992 A
 1996 A
+2005
 1984 A
 1997 A
 1964
@@ -863,13 +854,11 @@ Entrée en vigueur
 1962 A
 2002 A
 1993 S
-1961 A
-1975 A
-1979 A
-1975 A
-1985 A
-1980 S
 
+11 septembre
+13 juillet
+9 novembre
+15 décembre
 12 juin
 8 décembre
 17 septembre
@@ -884,6 +873,7 @@ Entrée en vigueur
 17 décembre
 31 août
 22 janvier
+3 juin
 9 septembre
 2 juin
 23 décembre
@@ -894,6 +884,7 @@ Entrée en vigueur
 26 mai
 12 mai
 7 mai
+12 octobre
 8 janvier
 6 janvier
 23 juillet
@@ -907,13 +898,11 @@ Entrée en vigueur
 13 janvier
 10 juillet
 1er janvier
-12 décembre
-23 décembre
-12 février
-23 décembre
-18 juillet
-24 février
 
+1989
+1992
+1998
+2005
 1995
 1983
 1991
@@ -928,6 +917,7 @@ Entrée en vigueur
 1998
 1982
 1995
+2006
 1998
 1998
 2003
@@ -938,6 +928,7 @@ Entrée en vigueur
 1999
 1992
 1996
+2005
 1985
 1998
 1964
@@ -951,12 +942,6 @@ Entrée en vigueur
 1963
 2002
 1993
-1961
-1975
-1980
-1975
-1985
-1981
 9
 
 0.277.12
@@ -970,18 +955,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Ile de Man*
-Iles Cayman*
+Roumanie*
+Royaume-Uni*
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
 Jersey
 Russie*
 Saint-Marin
 Saint-Siège*
-Saint-Vincent-et-les
-Grenadines*
+Saint-Vincent-et-les Grenadines*
 Sénégal
-Serbie-et-Monténégro*
+Serbie*
 Singapour*
-Slovaquie*
+Slovaquie
 Slovénie*
 Sri Lanka
 Suède
@@ -999,34 +988,17 @@ Vietnam*
 Zambie
 Zimbabwe
 
+13 septembre
+24 septembre
+14 novembre
+24 septembre
+19 avril
 22 février
 26 novembre
 28 mai
 24 août
 17 mai
 14 mai
-
-1979 A
-1980 A
-2002
-1960
-1979 A
-1975 A
-
-23 mai
-24 février
-28 mai
-22 novembre
-15 août
-12 août
-
-1979
-1981
-2002
-1960
-1979
-1975
-
 12 septembre
 17 octobre
 12 mars
@@ -1049,6 +1021,24 @@ Zimbabwe
 14 mars
 29 septembre
 
+*
+**
+
+10
+
+Entrée en vigueur
+
+1961 A
+1975 A
+1979 A
+1975 A
+1985 A
+1979 A
+1980 A
+2002
+1960
+1979 A
+1975 A
 2000 A
 1994 A
 2001 S
@@ -1071,6 +1061,17 @@ Zimbabwe
 2002 A
 1994 A
 
+12 décembre
+23 décembre
+12 février
+23 décembre
+18 juillet
+23 mai
+24 février
+28 mai
+22 novembre
+15 août
+12 août
 11 décembre
 15 janvier
 27 avril
@@ -1093,6 +1094,17 @@ Zimbabwe
 12 juin
 28 décembre
 
+1961
+1975
+1980
+1975
+1985
+1979
+1981
+2002
+1960
+1979
+1975
 2000
 1995
 1992
@@ -1115,21 +1127,9 @@ Zimbabwe
 2002
 1994
 
-*
-
-a
-
-10
-
-Entrée en vigueur
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Jusqu’au au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
-d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet
-1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la
-Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
