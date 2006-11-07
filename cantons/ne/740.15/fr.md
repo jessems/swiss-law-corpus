@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.15"
 title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/55823/fr"
+version: "2006-11-08"
+source: "https://www.lexfind.ch/tolv/55826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10516"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Arrêté
 concernant les émoluments de décisions perçus
 par les autorités compétentes en matière d'énergie (AMOL)
+
+Etat au
+8 novembre 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981), et son ordonnance
@@ -55,7 +58,7 @@ de
 
 500.–
 
-c) stations d'épuration
+c) stations d'épuration .........................................
 (art. 35 LCEn)
 
 de
@@ -63,6 +66,9 @@ de
 300.– à
 
 2000.–
+
+d) raccordement des producteurs indépendants .
+(art. 7 LEne; art. 2 à 6 OEne; art. 33 LCEn)
 
 de
 
@@ -101,9 +107,6 @@ a) installations productrices d'électricité
 alimentées aux combustibles fossiles .............
 (art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
 
-d) raccordement des producteurs indépendants
-(art. 7 LEne; art. 2 à 6 OEne; art. 33 LCEn)
-
 FO 2002 No 97
 1)
 RS 730.0
@@ -126,7 +129,7 @@ de
 
 300.–
 
-i) part maximale d'énergies non renouvelables
+i) part maximale d'énergies non renouvelables .
 (art. 38 LCEn; art. 18 à 21 RELCEn)
 
 de
@@ -188,13 +191,14 @@ Dérogations aux exigences concernant:
 n) décompte individuel des frais de chauffage et
 d'eau chaude ..................................................
 (art. 41 LCEn; art. 31 à 33 RELCEn)
-o) exemplarité des bâtiments publics
+o) exemplarité des bâtiments publics ..................
 (art. 4 et 5 LCEn; art. 34 à 38 RELCEn)
-Evaluation de
+Calcul de
 l'émolument
 
-Art. 2 L'autorité compétente fixe l'émolument à raison de sa mise à
-contribution, de l'importance du dossier et de ses difficultés.
+Art. 25) L’émolument est calculé selon le temps consacré, au 80% du tarif
+“honoraires des bureaux d’études” prévu par le service des ponts et chaussées
+pour l’année en cours.
 
 Réduction et
 exonération
@@ -216,12 +220,29 @@ Débiteur
 
 Art. 5 L'émolument est dû par le destinataire de la décision.
 
+Expertises
+
+Art. 5a6) Lorsque l’autorité compétente est sollicitée pour une expertise
+énergétique, elle peut facturer ses prestations selon la méthode prévue à
+l’article 2.
+
 Abrogation
 
 Art. 6 L'arrêté concernant les émoluments de décisions perçus par les
-autorités compétentes en matière d'énergie, du 14 avril 19995), est abrogé dès
+autorités compétentes en matière d'énergie, du 14 avril 19997), est abrogé dès
 l'entrée en vigueur du présent arrêté.
 
+5)
+6)
+7)
+
+2
+
+Teneur selon A du 8 novembre 2006 (FO 2006 N° 86)
+Introduit par A du 8 novembre 2006 (FO 2006 N° 86)
+FO 1999 N° 30
+
+740.15
 Exécution, entrée
 en vigueur et
 promulgation
@@ -233,8 +254,4 @@ du présent arrêté qui entre en vigueur le 1er janvier 2003.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-5)
-
-2
-
-FO 1999 N° 30
+3
