@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2006-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-fr-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 29 août 2006)
+(Etat le 3 janvier 2007)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -1617,7 +1617,7 @@ international. Procédure de consentement préalable
 
 0.916.21
 
-Champ d’application le 30 novembre 20054
+Champ d’application le 8 novembre 20064
 Etats parties
 
 Ratification
@@ -1640,28 +1640,28 @@ Burkina Faso
 Burundi
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chine
 Macao
 Chypre
 Communauté européenne
 (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Côte d’Ivoire
 Danemarka
 Djibouti
+Dominique
 El Salvador
 Emirats arabes unis
 Equateur
 Erythrée
 Espagne
+Estonie*
 Ethiopie
-Finlande
-France
-Gabon
-Gambie
 
 4 septembre
 11 janvier
@@ -1680,6 +1680,7 @@ Gambie
 23 septembre
 20 mai
 26 août
+1er mars
 20 janvier
 22 mars
 22 mars
@@ -1703,6 +1704,7 @@ Gambie
 2004 A
 2002
 2002 A
+2006 A
 2005
 2005
 2005
@@ -1726,6 +1728,7 @@ Gambie
 22 décembre
 24 février
 24 février
+30 mai
 20 avril
 20 juin
 20 juin
@@ -1749,78 +1752,75 @@ Gambie
 2004
 2004
 2004
+2006
 2005
 2005
 2005
 2005
 2004
 
+13 juillet
 23 mars
 6 février
 11 août
 20 janvier
 15 janvier
 10 novembre
+30 décembre
 8 septembre
 10 septembre
 4 mai
 10 mars
 2 mars
+13 juin
 9 janvier
-4 juin
-17 février
-18 décembre
-26 février
 
+2006
 2005
 2004 A
 2003
 2004
 2004
 2004 A
+2005 A
 1999
 2002 A
 2004
 2005 A
 2004
+2006 A
 2003 A
-2004
-2004
-2003 A
-2002 A
 
+11 octobre
 21 juin
 6 mai
 24 février
 19 avril
 14 avril
 8 février
+30 mars
 24 février
 24 février
 2 août
 8 juin
 31 mai
-24 février
-2 septembre
-17 mai
-17 mars
+11 septembre
 24 février
 
+2006
 2005
 2004
 2004
 2004
 2004
 2005
+2006
 2004
 2004
 2004
 2005
 2004
-2004
-2004
-2004
-2004
+2006
 2004
 
 4
@@ -1841,6 +1841,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Finlande
+France
+Gabon
+Gambie
 Ghana
 Grèce
 Guinée
@@ -1856,6 +1860,7 @@ Japon
 Jordanie
 Kenya
 Kirghizistan
+Koweït
 Lettonie
 Libéria
 Libye
@@ -1865,6 +1870,7 @@ Luxembourg
 Madagascar
 Malaisie
 Mali
+Maldives
 Marshall, Iles
 Maurice
 Mauritanie
@@ -1872,6 +1878,7 @@ Mexique
 Moldova*
 Mongolie
 Namibie
+Niger
 Nigéria
 Norvège*
 Nouvelle-Zélandeb
@@ -1879,14 +1886,11 @@ Oman
 Pakistan
 Panama
 Paraguay
-Pays-Basc
-Pérou
-Pologne
-Portugal
-Qatar
-République tchèque
-Roumanie
 
+4 juin
+17 février
+18 décembre
+26 février
 30 mai
 23 décembre
 7 septembre
@@ -1902,6 +1906,7 @@ Roumanie
 22 juillet
 3 février
 25 mai
+12 mai
 23 avril
 22 septembre
 9 juillet
@@ -1911,6 +1916,7 @@ Roumanie
 22 septembre
 4 septembre
 5 juin
+17 octobre
 27 janvier
 5 août
 22 juillet
@@ -1918,6 +1924,7 @@ Roumanie
 27 janvier
 8 mars
 24 juin
+16 février
 28 juin
 25 octobre
 23 septembre
@@ -1925,18 +1932,15 @@ Roumanie
 14 juillet
 18 août
 18 août
-20 avril
-14 septembre
-14 septembre
-16 février
-10 décembre
-12 juin
-2 septembre
 
 32
 
 Entrée en vigueur
 
+2004
+2004
+2003 A
+2002 A
 2003
 2003
 2000 A
@@ -1952,6 +1956,7 @@ Entrée en vigueur
 2002 A
 2005
 2000
+2006
 2003 A
 2004 A
 2002 A
@@ -1961,6 +1966,7 @@ Entrée en vigueur
 2004
 2002 A
 2003
+2006 A
 2003 A
 2005 A
 2005
@@ -1968,6 +1974,7 @@ Entrée en vigueur
 2005 A
 2001
 2005
+2006 A
 2001 A
 2001
 2003
@@ -1975,14 +1982,11 @@ Entrée en vigueur
 2005
 2000
 2003
-2000
-2005
-2005 A
-2005
-2004 A
-2000
-2003 A
 
+2 septembre
+17 mai
+17 mars
+24 février
 24 février
 22 mars
 24 février
@@ -1998,6 +2002,7 @@ Entrée en vigueur
 24 février
 4 mai
 24 février
+10 août
 24 février
 21 décembre
 24 février
@@ -2007,6 +2012,7 @@ Entrée en vigueur
 21 décembre
 24 février
 24 février
+15 janvier
 24 février
 3 novembre
 20 octobre
@@ -2014,18 +2020,12 @@ Entrée en vigueur
 27 avril
 24 février
 22 septembre
+17 mai
 24 février
 24 février
 24 février
 24 février
 12 octobre
-24 février
-24 février
-24 février
-13 décembre
-13 décembre
-17 mai
-10 mars
 24 février
 24 février
 
@@ -2035,28 +2035,10 @@ Entrée en vigueur
 2004
 2004
 2004
-2005
-2004
-2005
 2004
 2004
 2004
 2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2005
-2005
 2005
 2004
 2005
@@ -2066,11 +2048,29 @@ Entrée en vigueur
 2004
 2005
 2004
+2006
 2004
 2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2007
+2004
 2005
 2005
 2005
+2005
+2004
+2005
+2006
+2004
+2004
+2004
+2004
 2005
 2004
 2004
@@ -2083,6 +2083,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Basc
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République dominicaine
+République tchèque
+Roumanie
 Royaume-Uni
 Rwanda
 Samoa
@@ -2090,6 +2099,7 @@ Sénégal
 Singapour
 Slovénie
 Soudan
+Sri Lanka
 Suède
 Suisse
 Suriname
@@ -2101,7 +2111,17 @@ Togo
 Ukraine
 Uruguay
 Venezuela
+Yémen
 
+20 avril
+14 septembre
+31 juillet
+14 septembre
+16 février
+10 décembre
+24 mars
+12 juin
+2 septembre
 17 juin
 7 janvier
 30 mai
@@ -2109,6 +2129,7 @@ Venezuela
 24 mai
 17 novembre
 17 février
+19 janvier
 10 octobre
 10 janvier
 30 mai
@@ -2120,6 +2141,7 @@ Venezuela
 6 décembre
 4 mars
 19 avril
+4 février
 
 *
 
@@ -2131,6 +2153,15 @@ c
 
 Entrée en vigueur
 
+2000
+2005
+2006
+2005 A
+2005
+2004 A
+2006 A
+2000
+2003 A
 2004
 2004
 2002 A
@@ -2138,6 +2169,7 @@ Entrée en vigueur
 2005 A
 1999
 2005 A
+2006 A
 2003
 2002
 2000 A
@@ -2149,7 +2181,17 @@ Entrée en vigueur
 2002 A
 2003
 2005 A
+2006 A
 
+24 février
+13 décembre
+29 octobre
+13 décembre
+17 mai
+10 mars
+22 juin
+24 février
+24 février
 15 septembre
 6 avril
 24 février
@@ -2157,6 +2199,7 @@ Entrée en vigueur
 22 août
 24 février
 18 mai
+19 avril
 24 février
 24 février
 24 février
@@ -2168,18 +2211,15 @@ Entrée en vigueur
 24 février
 24 février
 18 juillet
+5 mai
 
 2004
-2004
-2004
-2004
 2005
-2004
+2006
 2005
-2004
-2004
-2004
-2004
+2005
+2005
+2006
 2004
 2004
 2004
@@ -2187,6 +2227,21 @@ Entrée en vigueur
 2004
 2004
 2005
+2004
+2005
+2006
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et

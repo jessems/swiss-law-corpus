@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2006-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-it-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 29 agosto 2006)
+(Stato 3 gennaio 2007)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -1225,7 +1225,7 @@ Allegato III3
 
 3
 
-Non viene pubblicato nella RS (RU 2006 3451). Vedi all. 2 dell'O PIC (OPICChim) del
+Non viene pubblicato nella RS (RU 2006 3451). Vedi all. 2 dell’O PIC (OPICChim) del
 10 nov. 2004 (RS 814.82).
 
 21
@@ -1453,7 +1453,7 @@ un nuovo termine di due mesi.
 4
 
 Introdotto dalla Dec. n. RC-1/11 della Conferenza delle Parti del 24 set. 2004, in vigore
-per la Svizzera dall'11 gen. 2006 (RU 2006 3445).
+per la Svizzera dall’11 gen. 2006 (RU 2006 3445).
 
 25
 
@@ -1588,7 +1588,7 @@ ne fornisce un estratto finale alle Parti.
 
 Agricoltura
 
-Campo d’applicazione il 30 novembre 20055
+Campo d’applicazione l’8 novembre 20065
 Stati partecipanti
 
 Ratifica
@@ -1609,31 +1609,31 @@ Burkina Faso
 Burundi
 Camerun
 Canada
+Capo Verde
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Macao
 Cipro
 Comunità europea (CE/UE/CEE)*
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Côte d’Ivoire
 Danimarcaa
+Dominica
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
 Eritrea
+Estonia*
 Etiopia
+Filippine
 Finlandia
 Francia
-Gabon
-Gambia
-Germania
-Ghana
-Giamaica
-Giappone
-Gibuti
 
 7 settembre
 11 giugno
@@ -1650,31 +1650,31 @@ Gibuti
 23 settembre
 20 maggio
 26 agosto
+1° marzo
+12 giugno
 10 marzo
 20 gennaio
 22 marzo
 22 marzo
 17 dicembre
 20 dicembre
+13 luglio
 23 marzo
 6 febbraio
 11 agosto
 20 gennaio
 15 gennaio
+30 dicembre
+24 marzo
 4 maggio
 8 settembre
 10 settembre
 10 marzo
+13 giugno
 9 gennaio
+31 luglio
 4 giugno
 17 febbraio
-18 dicembre
-26 febbraio
-11 gennaio
-30 maggio
-20 agosto
-15 giugno
-10 novembre
 
 5
 
@@ -1697,31 +1697,31 @@ Entrata in vigore
 2004 A
 2002
 2002 A
+2006 A
+2000
 2004
 2005
 2005
 2005
 2004
 2002
+2006
 2005
 2004 A
 2003
 2004
 2004
+2005 A
+2006 A
 2004
 1999
 2002 A
 2005 A
+2006 A
 2003 A
+2006
 2004
 2004
-2003 A
-2002 A
-2001
-2003
-2002 A
-2004
-2004 A
 
 24 febbraio
 9 settembre
@@ -1738,34 +1738,34 @@ Entrata in vigore
 22 dicembre
 24 febbraio
 24 febbraio
+30 maggio
+24 febbraio
 8 giugno
 20 aprile
 20 giugno
 20 giugno
 17 marzo
 24 febbraio
+11 ottobre
 21 giugno
 6 maggio
 24 febbraio
 19 aprile
 14 aprile
+30 marzo
+22 giugno
 2 agosto
 24 febbraio
 24 febbraio
 8 giugno
+11 settembre
 24 febbraio
+29 ottobre
 2 settembre
 17 maggio
-17 marzo
-24 febbraio
-24 febbraio
-24 febbraio
-24 febbraio
-13 settembre
-8 febbraio
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet
-del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 2004
 2004
@@ -1782,31 +1782,31 @@ del DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 2004
 2004
 2004
+2006
+2004
 2004
 2005
 2005
 2005
 2005
 2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2004
+2006
 2005
 2004
 2004
 2004
 2004
-2004
-2004
+2006
+2006
 2004
 2004
 2004
 2005
+2006
+2004
+2006
+2004
+2004
 
 0.916.21
 
@@ -1817,6 +1817,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Gabon
+Gambia
+Germania
+Ghana
+Giamaica
+Giappone
+Gibuti
 Giordania
 Grecia
 Guinea
@@ -1829,6 +1836,7 @@ Isole Marshall
 Italia
 Kenya
 Kirghizistan
+Kuwait
 Lettonia
 Liberia
 Libia
@@ -1837,6 +1845,7 @@ Lituania
 Lussemburgo
 Madagascar
 Malaysia
+Maldive
 Mali
 Mauritania
 Maurizio
@@ -1844,25 +1853,23 @@ Messico
 Moldova*
 Mongolia
 Namibia
+Niger
 Nigeria
 Norvegia*
 Nuova Zelandab
 Oman
-Paesi Bassi
 Paesi Bassic
 Pakistan
 Panama
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Repubblica Ceca
-Romania
-Ruanda
-Samoa
 
+18 dicembre
+26 febbraio
+11 gennaio
+30 maggio
+20 agosto
+15 giugno
+10 novembre
 22 luglio
 23 dicembre
 7 settembre
@@ -1875,6 +1882,7 @@ Samoa
 27 agosto
 3 febbraio
 25 maggio
+12 maggio
 23 aprile
 22 settembre
 9 luglio
@@ -1883,6 +1891,7 @@ Samoa
 28 agosto
 22 settembre
 4 settembre
+17 ottobre
 5 giugno
 22 luglio
 5 agosto
@@ -1890,27 +1899,25 @@ Samoa
 27 gennaio
 8 marzo
 24 giugno
+16 febbraio
 28 giugno
 25 ottobre
 23 settembre
 31 gennaio
 20 aprile
-20 aprile
 14 luglio
 18 agosto
 18 agosto
-14 settembre
-14 settembre
-16 febbraio
-10 dicembre
-17 giugno
-12 giugno
-2 settembre
-7 gennaio
-30 maggio
 
 Entrata in vigore
 
+2003 A
+2002 A
+2001
+2003
+2002 A
+2004
+2004 A
 2002 A
 2003
 2000 A
@@ -1923,6 +1930,7 @@ Entrata in vigore
 2002
 2005
 2000
+2006
 2003 A
 2004 A
 2002 A
@@ -1931,6 +1939,7 @@ Entrata in vigore
 2002
 2004
 2002 A
+2006 A
 2003
 2005
 2005 A
@@ -1938,25 +1947,23 @@ Entrata in vigore
 2005 A
 2001
 2005
+2006 A
 2001 A
 2001
 2003
 2000 A
 2000
-2000
 2005
 2000
 2003
-2005
-2005 A
-2005
-2004 A
-2004
-2000
-2003 A
-2004
-2002 A
 
+17 marzo
+24 febbraio
+24 febbraio
+24 febbraio
+24 febbraio
+13 settembre
+8 febbraio
 24 febbraio
 22 marzo
 24 febbraio
@@ -1969,6 +1976,7 @@ Entrata in vigore
 24 febbraio
 4 maggio
 24 febbraio
+10 agosto
 24 febbraio
 21 dicembre
 24 febbraio
@@ -1977,6 +1985,7 @@ Entrata in vigore
 24 febbraio
 21 dicembre
 24 febbraio
+15 gennaio
 24 febbraio
 20 ottobre
 3 novembre
@@ -1984,7 +1993,7 @@ Entrata in vigore
 27 aprile
 24 febbraio
 22 settembre
-24 febbraio
+17 maggio
 24 febbraio
 24 febbraio
 24 febbraio
@@ -1993,20 +2002,18 @@ Entrata in vigore
 12 ottobre
 24 febbraio
 24 febbraio
-13 dicembre
-13 dicembre
-17 maggio
-10 marzo
-15 settembre
-24 febbraio
-24 febbraio
-6 aprile
-24 febbraio
 
 2004
 2004
 2004
 2004
+2004
+2004
+2005
+2004
+2004
+2004
+2004
 2005
 2004
 2005
@@ -2015,6 +2022,7 @@ Entrata in vigore
 2004
 2005
 2004
+2006
 2004
 2004
 2004
@@ -2023,29 +2031,21 @@ Entrata in vigore
 2004
 2004
 2004
-2004
-2005
-2005
-2005
-2005
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
+2007
 2004
 2005
 2005
 2005
 2005
 2004
+2005
+2006
 2004
 2004
+2004
+2004
+2004
+2005
 2004
 2004
 31
@@ -2059,11 +2059,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Samoa
 Senegal
 Singapore
 Siria*
 Slovenia
 Spagna
+Sri Lanka
 Sudafrica
 Sudan
 Suriname
@@ -2076,12 +2085,22 @@ Ucraina
 Ungheria
 Uruguay
 Venezuela
+Yemen
 
+14 settembre
+14 settembre
+16 febbraio
+10 dicembre
+17 giugno
+2 settembre
+7 gennaio
+30 maggio
 20 luglio
 24 maggio
 24 settembre
 17 novembre
 2 marzo
+19 gennaio
 4 settembre
 17 febbraio
 30 maggio
@@ -2094,23 +2113,32 @@ Venezuela
 31 ottobre
 4 marzo
 19 aprile
+4 febbraio
 
-*
 *
 
 a
 b
-b
+c
 
 32
 
 Entrata in vigore
 
+2005
+2005 A
+2005
+2004 A
+2004
+2003 A
+2004
+2002 A
 2001
 2005 A
 2003
 1999
 2004
+2006 A
 2002 A
 2005 A
 2000 A
@@ -2123,12 +2151,22 @@ Entrata in vigore
 2000
 2003
 2005 A
+2006 A
 
+13 dicembre
+13 dicembre
+17 maggio
+10 marzo
+15 settembre
+24 febbraio
+6 aprile
+24 febbraio
 24 febbraio
 22 agosto
 24 febbraio
 24 febbraio
 31 maggio
+19 aprile
 24 febbraio
 18 maggio
 24 febbraio
@@ -2141,30 +2179,42 @@ Entrata in vigore
 24 febbraio
 24 febbraio
 18 luglio
+5 maggio
 
-2004
 2005
-2004
-2004
-2004
-2004
 2005
-2004
-2004
-2004
-2004
+2005
+2005
 2004
 2004
 2004
 2004
 2004
 2005
+2004
+2004
+2004
+2006
+2004
+2005
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2004
+2005
+2006
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
+Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 Esclusione territoriale nei confronti delle Isole Feroë e della Groenlandia.
 Esclusione territoriale; la presente ratifica non include le Isole Tokelau fintanto che il
 Governo della Nuova Zelanda non avrà depositato una dichiarazione a tale effetto.
