@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2006-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20060111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20060111-de-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20061108/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20061108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 29. August 2006)
+(Stand am 3. Januar 2007)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -64,9 +64,8 @@ Transitverkehr,
 in der Erkenntnis, dass in allen Ländern eine gute Praxis des ChemikalienManagements gefördert werden sollte, wobei unter anderem die im Internationalen
 Verhaltenskodex und im Ethikkodex des UNEP betreffend den internationalen
 Handel mit Chemikalien (UNEP Code of Ethics on the International Trade in Chemicals) festgelegten freiwilligen Normen zu berücksichtigen sind,
-in dem Wunsch sicherzustellen, dass im Einklang mit den Grundsätzen der geänderten Londoner Leitlinien und dem Internationalen Verhaltenskodex aus ihren
-Hoheitsgebieten ausgeführte gefährliche Chemikalien so verpackt und gekennzeichnet werden, dass ein ausreichender Schutz der menschlichen Gesundheit und der
-Umwelt gewährleistet ist,
+in dem Wunsch sicherzustellen, dass im Einklang mit den Grundsätzen der geänderten Londoner Leitlinien und dem Internationalen Verhaltenskodex aus ihren Hoheitsgebieten ausgeführte gefährliche Chemikalien so verpackt und gekennzeichnet
+werden, dass ein ausreichender Schutz der menschlichen Gesundheit und der Umwelt gewährleistet ist,
 in der Erkenntnis, dass sich Handels- und Umweltpolitik mit dem Ziel wechselseitig
 unterstützen sollten, nachhaltige Entwicklung zu verwirklichen,
 unter nachdrücklichem Hinweis darauf, dass dieses Übereinkommen nicht so auszulegen ist, als beinhalte es in irgendeiner Weise eine Änderung der Rechte und Pflichten einer Vertragspartei aus geltenden völkerrechtlichen Übereinkünften zu Chemikalien im internationalen Handel oder zum Umweltschutz,
@@ -81,9 +80,8 @@ Art. 1
 
 Ziel
 
-Ziel dieses Übereinkommens ist es, die gemeinsame Verantwortung und gemeinschaftliche Bemühungen der Vertragsparteien im internationalen Handel mit
-bestimmten gefährlichen Chemikalien zu fördern, um die menschliche Gesundheit
-und die Umwelt vor möglichem Schaden zu bewahren und durch Erleichterung des
+Ziel dieses Übereinkommens ist es, die gemeinsame Verantwortung und gemeinschaftliche Bemühungen der Vertragsparteien im internationalen Handel mit bestimmten gefährlichen Chemikalien zu fördern, um die menschliche Gesundheit und
+die Umwelt vor möglichem Schaden zu bewahren und durch Erleichterung des
 Austauschs von Informationen über die Merkmale dieser Chemikalien, durch Schaffung eines innerstaatlichen Entscheidungsprozesses für ihre Ein- und Ausfuhr und
 durch Weitergabe dieser Entscheidungen an die Vertragsparteien zu ihrer umweltverträglichen Verwendung beizutragen.
 Art. 2
@@ -103,8 +101,7 @@ Rotterdamer Übereinkommen
 
 0.916.21
 
-Pflanzenschutz- und Schädlingsbekämpfungsmittel (einschliesslich sehr
-gefährlicher Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen) und Industriechemikalien;
+Pflanzenschutz- und Schädlingsbekämpfungsmittel (einschliesslich sehr gefährlicher Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierungen) und Industriechemikalien;
 b.
 
 bedeutet «verbotene Chemikalien» Chemikalien, deren Verwendung –
@@ -117,12 +114,11 @@ weiteren Berücksichtigung im innerstaatlichen Zulassungsverfahren ausgenommen w
 
 c.
 
-bedeutet «strengen Beschränkungen unterliegende Chemikalien» Chemikalien, deren Verwendung innerhalb einer oder mehrerer Kategorien für
-praktisch alle Zwecke aus Gesundheits- oder Umweltschutzgründen durch
-unmittelbar geltende Rechtsvorschriften verboten, für bestimmte Verwendungen jedoch zugelassen ist. Darin eingeschlossen sind Chemikalien, für
-deren Verwendung für praktisch alle Zwecke die Zulassung verweigert worden ist oder die von der Industrie entweder im Inland vom Markt genommen
-oder von einer weiteren Berücksichtigung im innerstaatlichen Zulassungsverfahren ausgenommen worden sind, wobei klar erkenntlich sein muss,
-dass diese Massnahmen aus Gesundheits- oder Umweltschutzgründen ergriffen worden sind;
+bedeutet «strengen Beschränkungen unterliegende Chemikalien» Chemikalien, deren Verwendung innerhalb einer oder mehrerer Kategorien für praktisch alle Zwecke aus Gesundheits- oder Umweltschutzgründen durch unmittelbar geltende Rechtsvorschriften verboten, für bestimmte
+Verwendungen jedoch zugelassen ist. Darin eingeschlossen sind Chemikalien, für deren Verwendung für praktisch alle Zwecke die Zulassung verweigert worden ist oder die von der Industrie entweder im Inland vom Markt
+genommen oder von einer weiteren Berücksichtigung im innerstaatlichen
+Zulassungsverfahren ausgenommen worden sind, wobei klar erkenntlich
+sein muss, dass diese Massnahmen aus Gesundheits- oder Umweltschutzgründen ergriffen worden sind;
 
 d.
 
@@ -148,9 +144,7 @@ Wirtschaftsintegration, der/die zugestimmt hat, durch dieses Übereinkommen gebu
 h.
 
 bedeutet «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, der ihre
-Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen
-geregelten Angelegenheiten übertragen haben und die nach ihren eigenen
-Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
+Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen geregelten Angelegenheiten übertragen haben und die nach ihren eigenen Verfahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
 
 3
 
@@ -161,8 +155,7 @@ Art. 3
 
 Landwirtschaft
 
-bedeutet «Chemikalienprüfungsausschuss» das in Artikel 18 Absatz 6
-bezeichnete Nebenorgan.
+bedeutet «Chemikalienprüfungsausschuss» das in Artikel 18 Absatz 6 bezeichnete Nebenorgan.
 Geltungsbereich des Übereinkommens
 
 1 Dieses Übereinkommen findet Anwendung auf
@@ -351,8 +344,7 @@ Chemikalien im freiwilligen Verfahren der vorherigen Zustimmung
 nach Inkenntnissetzung
 
 Bei allen vor der ersten Tagung der Konferenz der Vertragsparteien in das freiwillige Verfahren der vorherigen Zustimmung nach Inkenntnissetzung einbezogenen
-Chemikalien – ausgenommen solche, die in Anlage III aufgenommen sind –
-beschliesst die Konferenz der Vertragsparteien auf dieser Tagung ihre Aufnahme in
+Chemikalien – ausgenommen solche, die in Anlage III aufgenommen sind – beschliesst die Konferenz der Vertragsparteien auf dieser Tagung ihre Aufnahme in
 Anlage III, sofern sie zu der Überzeugung gelangt ist, dass sämtliche Anforderungen
 für die Aufnahme in diese Anlage erfüllt worden sind.
 Art. 9
@@ -373,8 +365,8 @@ für die Streichung aus Anlage III zu empfehlen, arbeitet er einen geänderten E
 eines Dokuments zur Unterstützung des Entscheidungsprozesses aus.
 3 Eine Empfehlung nach Absatz 2 wird der Konferenz der Vertragsparteien zusam-
 
-men mit dem geänderten Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses zugeleitet. Die Konferenz der Vertragsparteien entscheidet
-darüber, ob die Chemikalie aus Anlage III gestrichen und der geänderte Entwurf
+men mit dem geänderten Entwurf des Dokuments zur Unterstützung des Entscheidungsprozesses zugeleitet. Die Konferenz der Vertragsparteien entscheidet darüber,
+ob die Chemikalie aus Anlage III gestrichen und der geänderte Entwurf
 des Dokuments zur Unterstützung des Entscheidungsprozesses genehmigt werden
 soll.
 4 Ist eine Entscheidung über die Streichung einer Chemikalie aus Anlage III getroffen und das dazugehörige geänderte Dokument zur Unterstützung des Entscheidungsprozesses von der Konferenz der Vertragsparteien genehmigt worden, gibt das
@@ -391,9 +383,9 @@ eine frühzeitige Entscheidung über die Einfuhr von in Anlage III aufgenommenen
 Chemikalien zu gewährleisten.
 2 Jede Vertragspartei übermittelt dem Sekretariat so bald wie möglich, jedoch spä-
 
-testens neun Monate nach Absendung des in Artikel 7 Absatz 3 bezeichneten
-Dokuments zur Unterstützung des Entscheidungsprozesses, eine Antwort im Hinblick auf die künftige Einfuhr der betreffenden Chemikalie. Ändert eine Vertragspartei diese Antwort, so legt sie dem Sekretariat die geänderte Antwort unverzüglich
-vor.
+testens neun Monate nach Absendung des in Artikel 7 Absatz 3 bezeichneten Dokuments zur Unterstützung des Entscheidungsprozesses, eine Antwort im Hinblick
+auf die künftige Einfuhr der betreffenden Chemikalie. Ändert eine Vertragspartei
+diese Antwort, so legt sie dem Sekretariat die geänderte Antwort unverzüglich vor.
 
 7
 
@@ -443,9 +435,9 @@ auf Grund der geänderten Londoner Leitlinien oder des Internationalen Verhalten
 
 mit ihren Rechts- bzw. Verwaltungsvorschriften den Betroffenen innerhalb ihres
 Hoheitsbereichs zur Verfügung.
-9 Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11
+9 Eine Vertragspartei, die auf Grund der Absätze 2 und 4 oder des Artikels 11 Ab-
 
-Absatz 2 entscheidet, der Einfuhr einer Chemikalie nicht oder nur unter bestimmten
+satz 2 entscheidet, der Einfuhr einer Chemikalie nicht oder nur unter bestimmten
 Bedingungen zuzustimmen, muss – sofern sie dies nicht bereits getan hat – gleichzeitig Folgendes verbieten oder es denselben Bedingungen unterwerfen:
 a.
 
@@ -491,9 +483,7 @@ berät und unterstützt einführende Vertragsparteien auf Ersuchen und soweit
 angemessen bei Folgendem:
 1. bei der Beschaffung weiterer Informationen, um ihnen zu helfen, Massnahmen nach Artikel 10 Absatz 4 und Artikel 11 Absatz 2 Buchstabe c
 zu ergreifen;
-2. bei der Stärkung ihrer Kapazitäten und Fähigkeiten in Bezug auf ein
-sicheres Management von Chemikalien während deren gesamter
-Lebensdauer.
+2. bei der Stärkung ihrer Kapazitäten und Fähigkeiten in Bezug auf ein sicheres Management von Chemikalien während deren gesamter Lebensdauer.
 
 2 Jede Vertragspartei stellt sicher, dass eine in Anlage III aufgenommene Chemikalie
 
@@ -602,8 +592,7 @@ etwaiger Vorschriften der einführenden Vertragspartei kann jede
 Vertragspartei vorschreiben, dass für die in ihrem Hoheitsgebiet umwelt- oder
 gesundheitsbezogenen Kennzeichnungsvorschriften unterliegenden Chemikalien bei
 der Ausfuhr Kennzeichnungsvorschriften gelten, die unter Berücksichtigung der
-einschlägigen internationalen Normen gewährleisten, dass ausreichende Informationen über Risiken und/oder Gefahren für die menschliche Gesundheit oder die
-Umwelt zur Verfügung stehen.
+einschlägigen internationalen Normen gewährleisten, dass ausreichende Informationen über Risiken und/oder Gefahren für die menschliche Gesundheit oder die Umwelt zur Verfügung stehen.
 
 4 Für diejenigen der in Absatz 2 genannten Chemikalien, die als Arbeitsstoffe ver-
 
@@ -698,8 +687,7 @@ die Unterstützung von Initiativen der Industrie zur Förderung der Chemikaliens
 
 c.
 
-die Förderung freiwilliger Vereinbarungen unter Berücksichtigung der
-Bestimmungen des Artikels 16.
+die Förderung freiwilliger Vereinbarungen unter Berücksichtigung der Bestimmungen des Artikels 16.
 
 2 Jede Vertragspartei stellt im Rahmen des Möglichen sicher, dass die Öffentlichkeit
 
@@ -783,8 +771,7 @@ lienprüfungsausschuss zu bezeichnendes Nebenorgan ein, das die diesem Ausschuss
 auf Grund des Übereinkommens zugewiesenen Aufgaben wahrnimmt. Dabei
 a.
 
-werden die Mitglieder des Chemikalienprüfungsausschusses von der Konferenz der Vertragsparteien ernannt. Der Ausschuss besteht aus einer begrenzten Anzahl von Fachleuten für Chemikalien-Management, die von den
-Regierungen benannt werden. Die Ausschussmitglieder werden auf der
+werden die Mitglieder des Chemikalienprüfungsausschusses von der Konferenz der Vertragsparteien ernannt. Der Ausschuss besteht aus einer begrenzten Anzahl von Fachleuten für Chemikalien-Management, die von den Regierungen benannt werden. Die Ausschussmitglieder werden auf der
 Grundlage einer ausgewogenen geografischen Verteilung ernannt, wobei
 13
 
@@ -800,10 +787,7 @@ entscheidet die Konferenz der Vertragsparteien über das Mandat, die Organisatio
 c.
 
 bemüht sich der Ausschuss nach Kräften um eine Einigung durch Konsens
-über seine Empfehlungen. Sind alle Bemühungen um einen Konsens
-erschöpft und wird keine Einigung erzielt, so wird als letztes Mittel die
-Empfehlung mit Zweidrittelmehrheit der anwesenden und abstimmenden
-Mitglieder beschlossen.
+über seine Empfehlungen. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes Mittel die Empfehlung mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder beschlossen.
 
 7 Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale Atom-
 
@@ -1157,8 +1141,7 @@ Verwendung oder Verwendungen der Chemikalie;
 
 g.
 
-die physikalisch-chemischen, toxikologischen und ökotoxikologischen
-Eigenschaften.
+die physikalisch-chemischen, toxikologischen und ökotoxikologischen Eigenschaften.
 
 2. Unmittelbar geltende Rechtsvorschriften
 a.
@@ -1170,9 +1153,8 @@ Angaben, die unmittelbar geltende Rechtsvorschriften betreffen:
 2. Verweis auf das Rechtsdokument;
 3. Zeitpunkt des Inkrafttretens der unmittelbar geltenden Rechtsvorschriften;
 4. Angaben darüber, ob die unmittelbar geltenden Rechtsvorschriften auf
-der Grundlage einer Beurteilung der Risiken und der Gefährlichkeit
-erlassen wurden, und wenn ja, Angabe von Einzelheiten über eine solche Beurteilung, einschliesslich eines Verweises auf die einschlägigen
-Unterlagen;
+der Grundlage einer Beurteilung der Risiken und der Gefährlichkeit erlassen wurden, und wenn ja, Angabe von Einzelheiten über eine solche
+Beurteilung, einschliesslich eines Verweises auf die einschlägigen Unterlagen;
 5. Begründung der unmittelbar geltenden Rechtsvorschriften, die für die
 menschliche Gesundheit, einschliesslich der Gesundheit von Verbrauchern und Arbeitnehmern, oder die Umwelt von Belang sind;
 6. Zusammenfassender Überblick über die von der Chemikalie für die
@@ -1199,8 +1181,7 @@ d.
 
 andere zweckdienliche Informationen, wozu folgende gehören können:
 1. eine Einschätzung der sozioökonomischen Auswirkungen der unmittelbar geltenden Rechtsvorschriften;
-2. gegebenenfalls Informationen über Alternativen und deren relative
-Risiken, zum Beispiel
+2. gegebenenfalls Informationen über Alternativen und deren relative Risiken, zum Beispiel
 – integrierte Pflanzenschutzstrategien,
 – industrielle Verfahren und Prozesse, einschliesslich saubererer
 Technologien.
@@ -1227,8 +1208,7 @@ der menschlichen Gesundheit oder der Umwelt erlassen worden sind;
 
 b.
 
-feststellen, dass die unmittelbar geltenden Rechtsvorschriften auf Grund
-einer Risikobewertung erlassen worden sind. Diese Bewertung muss sich auf
+feststellen, dass die unmittelbar geltenden Rechtsvorschriften auf Grund einer Risikobewertung erlassen worden sind. Diese Bewertung muss sich auf
 eine Überprüfung der wissenschaftlichen Daten unter Berücksichtigung der
 Gegebenheiten bei der fraglichen Vertragspartei stützen. Zu diesem Zweck
 haben die vorgelegten Unterlagen zu belegen, dass
@@ -1338,8 +1318,7 @@ Handhabung oder den Anwender betreffen;
 
 c.
 
-Informationen über Vorfälle im Zusammenhang mit der Formulierung in
-anderen Staaten;
+Informationen über Vorfälle im Zusammenhang mit der Formulierung in anderen Staaten;
 
 d.
 
@@ -1376,13 +1355,11 @@ befindet.
 Teil 3:
 Kriterien für die Aufnahme sehr gefährlicher Pflanzenschutz- und
 Schädlingsbekämpfungsmittel-Formulierungen in Anlage III
-Bei der Prüfung der vom Sekretariat übermittelten Vorschläge nach Artikel 6
-Absatz 5 hat der Chemikalienprüfungsausschuss Folgendes zu berücksichtigen:
+Bei der Prüfung der vom Sekretariat übermittelten Vorschläge nach Artikel 6 Absatz 5 hat der Chemikalienprüfungsausschuss Folgendes zu berücksichtigen:
 a.
 
 die Zuverlässigkeit der Nachweise dafür, dass die gemeldeten Vorfälle durch
-die Verwendung der Formulierung nach allgemein gebräuchlichen oder
-anerkannten Methoden verursacht worden sind;
+die Verwendung der Formulierung nach allgemein gebräuchlichen oder anerkannten Methoden verursacht worden sind;
 
 b.
 
@@ -1425,9 +1402,8 @@ voraussichtlicher Zeitpunkt der Ausfuhr an die einführende Vertragspartei;
 c.
 
 Bezeichnung der verbotenen oder strengen Beschränkungen unterliegenden
-Chemikalie und Zusammenfassung der in Anlage I aufgeführten Informationen, die dem Sekretariat nach Artikel 5 vorzulegen sind. Ist in einem
-Gemisch oder einer Zubereitung mehr als eine Chemikalie enthalten, so
-müssen diese Informationen für jede Chemikalie vorgelegt werden;
+Chemikalie und Zusammenfassung der in Anlage I aufgeführten Informationen, die dem Sekretariat nach Artikel 5 vorzulegen sind. Ist in einem Gemisch oder einer Zubereitung mehr als eine Chemikalie enthalten, so müssen
+diese Informationen für jede Chemikalie vorgelegt werden;
 
 d.
 
@@ -1477,8 +1453,7 @@ Vertragspartei ist durch die Klageschrift sowie durch die sachdienlichen Unterla
 im Sinne von Absatz 1 zu ergänzen. Das Sekretariat leitet die auf diesem Weg
 erhaltenen Informationen an alle Vertragsparteien des Übereinkommens weiter.
 Art. 2
-1. Bei Streitigkeiten zwischen zwei Vertragsparteien wird ein Schiedsgericht
-bestellt. Das Schiedsgericht besteht aus drei Mitgliedern.
+1. Bei Streitigkeiten zwischen zwei Vertragsparteien wird ein Schiedsgericht bestellt. Das Schiedsgericht besteht aus drei Mitgliedern.
 2. Jede an der Streitigkeit beteiligte Vertragspartei bestellt einen Schiedsrichter, und
 die beiden so bestellten Schiedsrichter ernennen einvernehmlich den dritten Schiedsrichter zum Vorsitzenden des Gerichts. Dieser darf nicht Staatsangehöriger einer der
 Streitparteien sein, nicht seinen ständigen Aufenthalt im Hoheitsgebiet einer dieser
@@ -1503,10 +1478,9 @@ Landwirtschaft
 Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
 Art. 3
 1. Hat eine der Streitparteien nicht binnen zwei Monaten, nachdem die Gegenpartei
-die Notifikation über das Schiedsverfahren erhalten hat, einen Schiedsrichter
-bestellt, so kann die andere Partei den Generalsekretär der Vereinten Nationen
-davon in Kenntnis setzen, der die Ernennung binnen einer weiteren Frist von zwei
-Monaten vornimmt.
+die Notifikation über das Schiedsverfahren erhalten hat, einen Schiedsrichter bestellt, so kann die andere Partei den Generalsekretär der Vereinten Nationen davon
+in Kenntnis setzen, der die Ernennung binnen einer weiteren Frist von zwei Monaten
+vornimmt.
 2. Ist der Vorsitzende des Schiedsgerichts nicht binnen zwei Monaten nach der
 Bestellung des zweiten Schiedsrichters ernannt, so ernennt der Generalsekretär der
 Vereinten Nationen auf Ersuchen einer der Parteien den Vorsitzenden binnen einer
@@ -1520,8 +1494,7 @@ Art. 6
 Auf Ersuchen einer der Streitparteien kann das Schiedsgericht dringende einstweilige Schutzmassnahmen empfehlen.
 Art. 7
 Die Streitparteien erleichtern die Arbeit des Schiedsgerichts und werden insbesondere mit allen ihnen zur Verfügung stehenden Mitteln:
-(a) dem Schiedsgericht alle sachdienlichen Dokumente vorlegen, Auskünfte
-erteilen und Erleichterungen einräumen; und
+(a) dem Schiedsgericht alle sachdienlichen Dokumente vorlegen, Auskünfte erteilen und Erleichterungen einräumen; und
 (b) dem Schiedsgericht die Möglichkeit geben, soweit nötig Zeugen oder Sachverständige zu laden und ihre Aussagen einzuholen.
 Art. 8
 Die Streitparteien und Schiedsrichter sind verpflichtet, vertrauliche Informationen,
@@ -1560,9 +1533,8 @@ Art. 14
 Das Schiedsgericht fällt seinen Schiedsspruch binnen fünf Monaten nach dem Zeitpunkt, in dem es gebildet wurde; hält es jedoch eine Verlängerung dieser Frist für
 notwendig, so darf diese fünf Monate nicht überschreiten.
 Art. 15
-Der Schiedsspruch des Schiedsgerichts hat sich auf den Streitgegenstand zu
-beschränken und ist mit einer Begründung zu versehen. Die Namen der Mitglieder
-des Schiedsgerichts sowie das Datum, an dem der Schiedsspruch gefällt wurde, sind
+Der Schiedsspruch des Schiedsgerichts hat sich auf den Streitgegenstand zu beschränken und ist mit einer Begründung zu versehen. Die Namen der Mitglieder des
+Schiedsgerichts sowie das Datum, an dem der Schiedsspruch gefällt wurde, sind
 anzugeben. Jedes Mitglied des Schiedsgerichts kann dem Schiedsspruch eine eigene
 oder abweichende Stellungnahme beifügen.
 
@@ -1637,7 +1609,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Landwirtschaft
 
-Geltungsbereich am 30. November 20055
+Geltungsbereich am 8. November 20065
 Vertragsstaaten
 
 Ratifikation
@@ -1665,10 +1637,13 @@ Cook-Inseln
 Côte d’Ivoire
 Dänemarka
 Deutschland
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
 Eritrea
+Estland*
 Europäische Gemeinschaft
 (EG/EU/EWG)*
 Finnland
@@ -1682,9 +1657,6 @@ Indien
 Iran
 Irland
 Italien
-Jamaika
-Japan
-Jordanien
 
 7. Februar
 2003 B
@@ -1722,12 +1694,17 @@ Jordanien
 2004
 11. Januar
 2001
+30. Dezember 2005 B
+24. März
+2006 B
 10. November 2004 B
 4. Mai
 2004
 8. September 1999
 10. März
 2005 B
+13. Juni
+2006 B
 
 24. Februar
 2004
@@ -1765,6 +1742,10 @@ Jordanien
 2004
 24. Februar
 2004
+30. März
+2006
+22. Juni
+2006
 8. Februar
 2005
 2. August
@@ -1773,6 +1754,7 @@ Jordanien
 2004
 8. Juni
 2005
+11. September 2006
 
 20. Dezember 2002
 4. Juni
@@ -1794,12 +1776,6 @@ Jordanien
 2005 B
 27. August
 2002
-20. August
-2002 B
-15. Juni
-2004
-22. Juli
-2002 B
 
 24. Februar
 2004
@@ -1822,11 +1798,6 @@ Jordanien
 8. September 2005
 24. Februar
 2004
-24. Februar
-2004
-13. September 2004
-24. Februar
-2004
 
 5
 
@@ -1846,14 +1817,21 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jamaika
+Japan
+Jemen
+Jordanien
 Kamerun
 Kanada
+Kap Verde
 Katar
 Kenia
 Kirgisistan
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
+Kuwait
 Lettland
 Liberia
 Libyen
@@ -1862,6 +1840,7 @@ Litauen
 Luxemburg
 Madagaskar
 Malaysia
+Malediven
 Mali
 Marshallinseln
 Mauretanien
@@ -1872,6 +1851,7 @@ Mongolei
 Namibia
 Neuseelandb
 Niederlandec
+Niger
 Nigeria
 Norwegen*
 Oman
@@ -1880,33 +1860,38 @@ Pakistan
 Panama
 Paraguay
 Peru
+Philippinen
 Polen
-Portugal
-Ruanda
-Rumänien
-Samoa
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Singapur
-Slowenien
 
+20. August
+2002 B
+15. Juni
+2004
+4. Februar
+2006 B
+22. Juli
+2002 B
 20. Mai
 2002
 26. August
 2002 B
+1. März
+2006 B
 10. Dezember 2004 B
 3. Februar
 2005
 25. Mai
 2000
+13. Juli
+2006
 23. März
 2005
 6. Februar
 2004 B
 11. August
 2003
+12. Mai
+2006
 23. April
 2003 B
 22. September 2004 B
@@ -1920,6 +1905,8 @@ Slowenien
 2002
 22. September 2004
 4. September 2002 B
+17. Oktober
+2006 B
 5. Juni
 2003
 27. Januar
@@ -1939,6 +1926,8 @@ Slowenien
 23. September 2003
 20. April
 2000
+16. Februar
+2006 B
 28. Juni
 2001 B
 25. Oktober
@@ -1954,41 +1943,39 @@ Slowenien
 18. August
 2003
 14. September 2005
+31. Juli
+2006
 14. September 2005 B
-16. Februar
-2005
-7. Januar
-2004
-2. September 2003 B
-30. Mai
-2002 B
-7. September 2000 B
-10. Oktober
-2003
-10. Januar
-2002
-20. Juli
-2001
-24. Mai
-2005 B
-17. November 1999
 
 24. Februar
 2004
+13. September 2004
+5. Mai
+2006
 24. Februar
 2004
+24. Februar
+2004
+24. Februar
+2004
+30. Mai
+2006
 10. März
 2005
 4. Mai
 2005
 24. Februar
 2004
+11. Oktober
+2006
 21. Juni
 2005
 6. Mai
 2004
 24. Februar
 2004
+10. August
+2006
 24. Februar
 2004
 21. Dezember 2004
@@ -2002,6 +1989,8 @@ Slowenien
 21. Dezember 2004
 24. Februar
 2004
+15. Januar
+2007
 24. Februar
 2004
 24. Februar
@@ -2020,6 +2009,8 @@ Slowenien
 2004
 24. Februar
 2004
+17. Mai
+2006
 24. Februar
 2004
 24. Februar
@@ -2035,27 +2026,9 @@ Slowenien
 24. Februar
 2004
 13. Dezember 2005
+29. Oktober
+2006
 13. Dezember 2005
-17. Mai
-2005
-6. April
-2004
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-24. Februar
-2004
-22. August
-2005
-24. Februar
-2004
 33
 
 0.916.21
@@ -2069,7 +2042,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Portugal
+Ruanda
+Rumänien
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Singapur
+Slowenien
 Spanien
+Sri Lanka
 Südafrika
 Sudan
 Suriname
@@ -2087,8 +2071,27 @@ Vereinigte Arabische Emirate
 Vereinigtes Königreich
 Zypern
 
+16. Februar
+2005
+7. Januar
+2004
+2. September 2003 B
+30. Mai
+2002 B
+7. September 2000 B
+10. Oktober
+2003
+10. Januar
+2002
+20. Juli
+2001
+24. Mai
+2005 B
+17. November 1999
 2. März
 2004
+19. Januar
+2006 B
 4. September 2002 B
 17. Februar
 2005 B
@@ -2117,8 +2120,30 @@ Zypern
 2004
 17. Dezember 2004
 
+17. Mai
+2005
+6. April
+2004
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+24. Februar
+2004
+22. August
+2005
+24. Februar
+2004
 31. Mai
 2004
+19. April
+2006
 24. Februar
 2004
 18. Mai
