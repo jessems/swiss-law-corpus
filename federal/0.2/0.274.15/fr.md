@@ -4,8 +4,8 @@ sr: "0.274.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910"
 title: "Convention du 20 juin 1956 sur le recouvrement des aliments à l'étranger"
 lang: "fr"
-version: "2003-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20031212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20031212-fr-pdf-a.pdf"
+version: "2006-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1910_1910_1910/20061108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1910_1910_1910-20061108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 19751
 Instrument d’adhésion déposé par la Suisse le 5 octobre 1977
 Entrée en vigueur pour la Suisse le 4 novembre 1977
 
-(Etat le 18 mai 2004)
+(Etat le 3 janvier 2007)
 
 Préambule
 Considérant l’urgence de la solution du problème humanitaire qui se pose pour les
@@ -371,7 +371,7 @@ tenir des copies certifiées conformes à tous les Etats visés à l’article 1
 
 Procédure civile
 
-Champ d’application de la convention le 12 décembre 2003
+Champ d’application le 8 novembre 20063
 Etats parties
 
 Ratification
@@ -402,7 +402,7 @@ Equateur
 Espagne
 Estonie
 Finlande
-France
+France*
 Guadeloupe
 Guyana (française)
 Martinique
@@ -417,9 +417,6 @@ Hongrie
 Irlande
 Israël*
 Italie
-Kazakhstan
-Luxembourg
-Macédoine
 
 10 septembre
 20 juillet
@@ -459,9 +456,8 @@ Macédoine
 26 octobre
 4 avril
 28 juillet
-28 mars
-1er novembre
-10 mars
+
+3
 
 8
 
@@ -505,9 +501,6 @@ Entrée en vigueur
 1995 A
 1957
 1958
-2000 A
-1971 A
-1994 S
 
 10 octobre
 19 août
@@ -547,9 +540,9 @@ Entrée en vigueur
 25 novembre
 25 mai
 27 août
-27 avril
-1er décembre
-17 septembre
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 1969
 1959
@@ -589,9 +582,6 @@ Entrée en vigueur
 1995
 1957
 1958
-2000
-1971
-1991
 
 0.274.15
 
@@ -604,14 +594,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kazakhstan
+Kirghizistan
+Libéria
+Luxembourg
+Macédoine
 Maroc
 Mexique
+Moldova*
 Monaco
+Monténégro
 Niger
 Norvège
-Nouvelle-Zélande*
+Nouvelle-Zélandea
 Pakistan
 Pays-Bas*
+Antilles néerlandaises*
 Philippines
 Pologne**
 Portugal
@@ -622,25 +620,31 @@ Royaume-Uni* **
 Ile de Man
 Jersey
 Saint-Siège
-Serbie-et-Monténégro
+Serbie
+Seychelles*
 Slovaquie**
 Slovénie
 Sri Lanka
 Suède*
 Suisse
 Suriname
-Tunisie*
-Turquie
-Uruguay
 
+28 mars
+27 mai
+16 septembre
+1er novembre
+10 mars
 18 mars
 23 juillet
+24 juillet
 28 juin
+23 octobre
 15 février
 25 octobre
 26 février
 14 juillet
 31 juillet
+12 août
 21 mars
 13 octobre
 25 janvier
@@ -652,29 +656,32 @@ Uruguay
 30 juillet
 5 octobre
 12 mars
+1er novembre
 28 mai
 6 juillet
 7 août
 1er octobre
 5 octobre
 12 octobre
-16 octobre
-2 juin
-18 septembre
-
-*
-**
 
 Entrée en vigueur
 
+2000 A
+2004 A
+2005 A
+1971 A
+1994 S
 1957 A
 1992
+2006 A
 1961
+2006 S
 1965 A
 1957 A
 1986 A
 1959 A
 1962
+1969
 1968
 1960 A
 1965 A
@@ -686,24 +693,30 @@ Entrée en vigueur
 2003
 1964
 2001 S
+2004 A
 1993 S
 1992 S
 1958
 1958
 1977 A
 1979 A
-1968 A
-1971 A
-1995 A
 
+27 avril
+26 juin
+16 octobre
+1er décembre
+17 septembre
 25 mai
 22 août
+23 août
 28 juillet
+3 juin
 17 mars
 24 novembre
 28 mars
 13 août
 30 août
+12 août
 20 avril
 12 novembre
 24 février
@@ -715,24 +728,30 @@ Entrée en vigueur
 30 juillet
 4 novembre
 27 avril
+1er décembre
 1er janvier
 25 juin
 6 septembre
 31 octobre
 4 novembre
 11 novembre
-15 novembre
-2 juillet
-18 octobre
 
+2000
+2004
+2005
+1971
+1991
 1957
 1992
+2006
 1961
+2006
 1965
 1957
 1986
 1959
 1962
+1969
 1968
 1960
 1965
@@ -744,26 +763,65 @@ Entrée en vigueur
 2003
 1964
 1992
+2004
 1993
 1991
 1958
 1958
 1977
 1979
-1968
-1971
-1995
-
-Réserves et déclarations
-Objections
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 9
 
 0.274.15
 
+Procédure civile
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Tunisie*
+Turquie
+Ukraine
+Uruguay
+
+16 octobre
+2 juin
+19 septembre
+18 septembre
+
+*
+**
+
+a
+
 10
 
-Procédure civile
+Entrée en vigueur
+
+1968 A
+1971 A
+2006 A
+1995 A
+
+15 novembre
+2 juillet
+19 octobre
+18 octobre
+
+1968
+1971
+2006
+1995
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+La convention n’est pas applicable aux Iles Cook, à Nioué et à Tokelau.
