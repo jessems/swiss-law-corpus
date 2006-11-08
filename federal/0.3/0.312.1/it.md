@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2005-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20050923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20050923-it-pdf-a.pdf"
+version: "2006-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20061109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20061109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 22 giugno 20012
 Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
 Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 15 novembre 2005)
+(Stato 3 gennaio 2007)
 
 Preambolo
 Gli Stati Parti del presente Statuto,
@@ -4588,7 +4588,7 @@ Fatto a Roma, il diciassette luglio millenovecentonovantotto.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 23 settembre 2005
+Campo d’applicazione il 9 novembre 20065
 Stati partecipanti
 
 Ratifica
@@ -4614,28 +4614,26 @@ Burkina Faso
 Burundi
 Cambogia
 Canada
+Ciad
 Cipro*
 Colombia*
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)*
 Corea (Sud)
 Costa Rica
 Croazia*
-Danimarca* a
+Danimarca*
 Groenlandia
+Isole Faeröer
 Dominica
+Dominicana Repubblica
 Ecuador
 Estonia*
 Figi
 Finlandia* **
 Francia*
 Gabon
-Gambia*
-Georgia*
-Germania* **
-Ghana
-Gibuti
-Giordania*
 
 10 febbraio
 31 gennaio
@@ -4657,8 +4655,10 @@ Giordania*
 21 settembre
 11 aprile
 7 luglio
+1° novembre
 7 marzo
 5 agosto
+18 agosto
 3 maggio
 11 aprile
 13 novembre
@@ -4666,19 +4666,17 @@ Giordania*
 21 maggio
 21 giugno
 17 novembre
+20 novembre
 12 febbraio
+12 maggio
 5 febbraio
 30 gennaio
 29 novembre
 29 dicembre
 9 giugno
 20 settembre
-28 giugno
-5 settembre
-11 dicembre
-20 dicembre
-5 novembre
-11 aprile
+
+5
 
 74
 
@@ -4704,8 +4702,10 @@ Entrata in vigore
 2004
 2002
 2000
+2006
 2002
 2002
+2006
 2004
 2002
 2002
@@ -4713,19 +4713,15 @@ Entrata in vigore
 2001
 2001
 2004
+2006
 2001 A
+2005
 2002
 2002
 1999
 2000
 2000
 2000
-2002
-2003
-2000
-1999
-2002
-2002
 
 1° maggio
 1° maggio
@@ -4747,7 +4743,9 @@ Entrata in vigore
 1° dicembre
 1° luglio
 1° luglio
+1° gennaio
 1° luglio
+1° novembre
 1° novembre
 1° agosto
 1° luglio
@@ -4756,18 +4754,14 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° ottobre
+20 novembre
+1° luglio
+1° agosto
 1° luglio
 1° luglio
 1° luglio
 1° luglio
 1° luglio
-1° luglio
-1° luglio
-1° settembre
-1° dicembre
-1° luglio
-1° luglio
-1° febbraio
 1° luglio
 
 2003
@@ -4790,8 +4784,10 @@ Entrata in vigore
 2004
 2002
 2002
+2007
 2002
 2002
+2006
 2004
 2002
 2003
@@ -4799,19 +4795,18 @@ Entrata in vigore
 2002
 2002
 2004
+2006
+2002
+2005
 2002
 2002
 2002
 2002
 2002
 2002
-2002
-2002
-2003
-2002
-2002
-2003
-2002
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.312.1
 
@@ -4822,6 +4817,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Gambia*
+Georgia*
+Germania* **
+Ghana
+Gibuti
+Giordania*
 Grecia*
 Guinea
 Guyana
@@ -4842,13 +4843,15 @@ Malawi
 Mali*
 Malta*
 Maurizio
+Messico*
 Mongolia
+Montenegro
 Namibia*
 Nauru
 Niger
 Nigeria
 Norvegia*
-Nuova Zelanda* b
+Nuova Zelanda* a
 Paesi Bassi* **
 Antille olandesi
 Aruba
@@ -4859,15 +4862,13 @@ Polonia*
 Portogallo*
 Regno Unito*
 Rep. Centrafricana
-Repubblica Dominicana
-Romania*
-Saint Vincent e Grenadine
-Samoa*
-San Marino
-Senegal
-Serbia e Montenegro
-Sierra Leone*
 
+28 giugno
+5 settembre
+11 dicembre
+20 dicembre
+5 novembre
+11 aprile
 15 maggio
 14 luglio
 24 settembre
@@ -4888,7 +4889,9 @@ Sierra Leone*
 16 agosto
 29 novembre
 5 marzo
+28 ottobre
 11 aprile
+23 ottobre
 25 giugno
 12 novembre
 11 aprile
@@ -4905,19 +4908,17 @@ Sierra Leone*
 5 febbraio
 4 ottobre
 3 ottobre
-12 maggio
-11 aprile
-3 dicembre
-16 settembre
-13 maggio
-2 febbraio
-6 settembre
-15 settembre
 
 Entrata in vigore
 
 2002
 2003
+2000
+1999
+2002
+2002
+2002
+2003
 2004
 2002
 2002
@@ -4936,32 +4937,32 @@ Entrata in vigore
 2000
 2002
 2002
-2002
-2002
-2001
-2002
-2001
-2000
-2000
-2001
-2001
-2001
-2002
-2001
-2001
-2001
-2002
-2001
-2001
 2005
 2002
-2002 A
+2006 S
 2002
-1999
-1999
+2001
+2002
 2001
 2000
+2000
+2001
+2001
+2001
+2002
+2001
+2001
+2001
+2002
+2001
+2001
 
+1° settembre
+1° dicembre
+1° luglio
+1° luglio
+1° febbraio
+1° luglio
 1° agosto
 1° ottobre
 1° dicembre
@@ -4982,7 +4983,9 @@ Entrata in vigore
 1° luglio
 1° febbraio
 1° luglio
+1° gennaio
 1° luglio
+3 giugno
 1° settembre
 1° luglio
 1° luglio
@@ -4999,17 +5002,15 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
-1° agosto
-1° luglio
-1° marzo
-1° dicembre
-1° luglio
-1° luglio
-1° luglio
-1° luglio
 
 2002
 2003
+2002
+2002
+2003
+2002
+2002
+2003
 2004
 2002
 2002
@@ -5028,6 +5029,9 @@ Entrata in vigore
 2002
 2003
 2002
+2006
+2002
+2006
 2002
 2002
 2002
@@ -5039,15 +5043,6 @@ Entrata in vigore
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2005
-2002
-2003
 2002
 2002
 2002
@@ -5064,8 +5059,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Romania*
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Samoa*
+San Marino
+Senegal
+Serbia*
+Sierra Leone*
 Slovacchia*
-Slovenia
+Slovenia*
 Spagna*
 Sudafrica
 Svezia* **
@@ -5080,6 +5083,14 @@ Uruguay*
 Venezuela
 Zambia
 
+11 aprile
+22 agosto
+3 dicembre
+16 settembre
+13 maggio
+2 febbraio
+6 settembre
+15 settembre
 11 aprile
 31 dicembre
 24 ottobre
@@ -5100,12 +5111,19 @@ Zambia
 **
 
 a
-b
 
 76
 
 Entrata in vigore
 
+2002
+2006 A
+2002 A
+2002
+1999
+1999
+2001
+2000
 2002
 2001
 2000
@@ -5123,6 +5141,14 @@ Entrata in vigore
 2002
 
 1° luglio
+1° novembre
+1° marzo
+1° dicembre
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
 1° luglio
 1° luglio
 1° luglio
@@ -5139,6 +5165,14 @@ Entrata in vigore
 1° febbraio
 
 2002
+2006
+2003
+2002
+2002
+2002
+2002
+2002
+2002
 2002
 2002
 2002
@@ -5154,14 +5188,13 @@ Entrata in vigore
 2002
 2003
 
-Riserve e dichiarazioni, vedi qui appresso.
-Obiezioni, vedi qui appresso.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione di quelle
+della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
+dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
-Lo Statuto non s’applica alle Isole Feröer.
 La presente ratifica si applicherà ai Tokélau soltanto qualora il Governo della Nuova
 Zelanda avrà depositato presso il depositario una dichiarazione al loro riguardo.
 
@@ -5170,7 +5203,7 @@ Statuto di Roma della Corte penale internazionale
 0.312.1
 
 Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
-Svizzera5
+Svizzera6
 Le richieste di cooperazione presentate dalla Corte in virtù dell’articolo 87 paragrafo 1 comma a) dello Statuto devono essere trasmesse al Servizio centrale di cooperazione con la Corte presso l’Ufficio federale di giustizia.
 Le lingue ufficiali, ai sensi dell’articolo 87 paragrafo 2 dello Statuto, sono il tedesco,
 il francese e l’italiano.
@@ -5181,14 +5214,14 @@ del Regolamento di procedura e di prova della Corte concernente l’autoincrimin
 lingua che quest’ultima comprende.
 
 Dichiarazione in virtù dell’articolo 103 paragrafo 1
-Svizzera6
+Svizzera7
 Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di
 essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà
 inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale
 in Svizzera.
 
-5
 6
+7
 
 Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
 Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)

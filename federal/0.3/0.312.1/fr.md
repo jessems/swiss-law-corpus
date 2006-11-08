@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2005-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20050923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20050923-fr-pdf-a.pdf"
+version: "2006-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20061109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20061109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 15 novembre 2005)
+(Etat le 3 janvier 2007)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -208,9 +208,8 @@ h)
 
 persécution de tout groupe ou de toute collectivité identifiable pour des motifs d’ordre politique, racial, national, ethnique, culturel, religieux ou sexiste
 au sens du par. 3, ou en fonction d’autres critères universellement reconnus
-comme inadmissibles en droit international, en corrélation avec tout acte
-visé dans le présent paragraphe ou tout crime relevant de la compétence de
-la Cour;
+comme inadmissibles en droit international, en corrélation avec tout acte visé dans le présent paragraphe ou tout crime relevant de la compétence de la
+Cour;
 
 i)
 
@@ -223,8 +222,7 @@ crime d’apartheid;
 k)
 
 autres actes inhumains de caractère analogue causant intentionnellement de
-grandes souffrances ou des atteintes graves à l’intégrité physique ou à la
-santé physique ou mentale.
+grandes souffrances ou des atteintes graves à l’intégrité physique ou à la santé physique ou mentale.
 
 2. Aux fins du par. 1:
 
@@ -309,8 +307,7 @@ l’un quelconque des actes ci-après lorsqu’ils visent des personnes ou des
 biens protégés par les dispositions des Conventions de Genève:
 i)
 l’homicide intentionnel;
-ii) la torture ou les traitements inhumains, y compris les expériences
-biologiques;
+ii) la torture ou les traitements inhumains, y compris les expériences biologiques;
 iii) le fait de causer intentionnellement de grandes souffrances ou de porter gravement atteinte à l’intégrité physique ou à la santé;
 iv) la destruction et l’appropriation de biens, non justifiées par des nécessités militaires et exécutées sur une grande échelle de façon illicite et
 arbitraire;
@@ -397,8 +394,7 @@ guerre de nature à causer des maux superflus ou des souffrances inutiles ou à 
 des conflits armés, à condition que ces armes, projectiles, matières et
 méthodes de guerre fassent l’objet d’une interdiction générale et qu’ils
 soient inscrits dans une annexe au présent Statut, par voie d’amendement adopté selon les dispositions des art. 121 et 123;
-xxi) les atteintes à la dignité de la personne, notamment les traitements
-humiliants et dégradants;
+xxi) les atteintes à la dignité de la personne, notamment les traitements humiliants et dégradants;
 xxii) le viol, l’esclavage sexuel, la prostitution forcée, la grossesse forcée,
 telle que définie à l’art. 7, par. 2, al. f), la stérilisation forcée ou toute
 autre forme de violence sexuelle constituant une infraction grave aux
@@ -429,8 +425,7 @@ toute autre cause:
 i)
 les atteintes à la vie et à l’intégrité corporelle, notamment le meurtre
 sous toutes ses formes, les mutilations, les traitements cruels et la torture;
-ii) les atteintes à la dignité de la personne, notamment les traitements
-humiliants et dégradants;
+ii) les atteintes à la dignité de la personne, notamment les traitements humiliants et dégradants;
 iii) les prises d’otages;
 iv) les condamnations prononcées et les exécutions effectuées sans un jugement préalable, rendu par un tribunal régulièrement constitué, assorti des garanties judiciaires généralement reconnues comme indispensables;
 
@@ -483,9 +478,8 @@ x)
 le fait de déclarer qu’il ne sera pas fait de quartier;
 xi) le fait de soumettre des personnes d’une autre partie au conflit tombées
 en son pouvoir à des mutilations ou à des expériences médicales ou
-scientifiques quelles qu’elles soient qui ne sont ni motivées par un
-traitement médical, dentaire ou hospitalier, ni effectuées dans l’intérêt
-de ces personnes, et qui entraînent la mort de celles-ci ou mettent sérieusement en danger leur santé;
+scientifiques quelles qu’elles soient qui ne sont ni motivées par un traitement médical, dentaire ou hospitalier, ni effectuées dans l’intérêt de
+ces personnes, et qui entraînent la mort de celles-ci ou mettent sérieusement en danger leur santé;
 xii) le fait de détruire ou de saisir les biens d’un adversaire, sauf si ces destructions ou saisies sont impérieusement commandées par les nécessités du conflit;
 f)
 
@@ -910,8 +904,7 @@ Cour pénale internationale - Statut de Rome
 a)
 
 elle commet un tel crime, que ce soit individuellement, conjointement avec
-une autre personne ou par l’intermédiaire d’une autre personne, que cette
-autre personne soit ou non pénalement responsable;
+une autre personne ou par l’intermédiaire d’une autre personne, que cette autre personne soit ou non pénalement responsable;
 
 b)
 
@@ -1134,8 +1127,7 @@ la Présidence;
 
 b)
 
-une Section des appels, une Section de première instance et une Section
-préliminaire;
+une Section des appels, une Section de première instance et une Section préliminaire;
 
 c)
 
@@ -1196,8 +1188,7 @@ Quand la proposition d’augmenter le nombre des juges a été adoptée et
 est devenue effective conformément aux al. b) et c), sous-al. i), la Présidence peut proposer à tout moment par la suite, si le travail de la Cour
 le justifie, de réduire le nombre des juges, mais pas en deçà du nombre
 fixé au par. 1. La proposition est examinée selon la procédure établie
-aux al. a) et b). Si elle est adoptée, le nombre des juges diminue progressivement à mesure que le mandat des juges en exercice vient à
-expiration, et ainsi jusqu’à ce que le nombre prévu soit atteint.
+aux al. a) et b). Si elle est adoptée, le nombre des juges diminue progressivement à mesure que le mandat des juges en exercice vient à expiration, et ainsi jusqu’à ce que le nombre prévu soit atteint.
 
 3. a)
 
@@ -1268,8 +1259,7 @@ proportion entre les juges élus sur l’une et l’autre listes.
 
 Les juges sont élus au scrutin secret lors d’une réunion de l’Assemblée des
 Etats Parties convoquée à cet effet en vertu de l’art. 112. Sous réserve du
-par. 7, sont élus les 18 candidats ayant obtenu le nombre de voix le plus
-élevé et la majorité des deux tiers des Etats Parties présents et votants.
+par. 7, sont élus les 18 candidats ayant obtenu le nombre de voix le plus élevé et la majorité des deux tiers des Etats Parties présents et votants.
 
 b)
 
@@ -1433,8 +1423,7 @@ de preuve.
 Un juge ne peut participer au règlement d’aucune affaire dans laquelle son
 impartialité pourrait raisonnablement être mise en doute pour un motif quelconque. Un juge est récusé pour une affaire conformément au présent paragraphe notamment s’il est intervenu auparavant, à quelque titre que ce soit,
 dans cette affaire devant la Cour ou dans une affaire pénale connexe au niveau national dans laquelle la personne faisant l’objet de l’enquête ou des
-poursuites était impliquée. Un juge peut aussi être récusé pour les autres
-motifs prévus par le Règlement de procédure et de preuve.
+poursuites était impliquée. Un juge peut aussi être récusé pour les autres motifs prévus par le Règlement de procédure et de preuve.
 
 b)
 
@@ -1797,10 +1786,8 @@ b)
 
 prend les mesures propres à assurer l’efficacité des enquêtes et des poursuites visant des crimes relevant de la compétence de la Cour. Ce faisant, il a
 égard aux intérêts et à la situation personnelle des victimes et des témoins, y
-compris leur âge, leur sexe, tel que défini à l’art. 7, par. 3, et leur état de
-santé; il tient également compte de la nature du crime, en particulier lorsque
-celui-ci comporte des violences sexuelles, des violences à caractère sexiste
-ou des violences contre des enfants; et
+compris leur âge, leur sexe, tel que défini à l’art. 7, par. 3, et leur état de santé; il tient également compte de la nature du crime, en particulier lorsque celui-ci comporte des violences sexuelles, des violences à caractère sexiste ou
+des violences contre des enfants; et
 
 c)
 
@@ -1829,8 +1816,7 @@ recueillir et examiner des éléments de preuve;
 
 b)
 
-convoquer et interroger des personnes faisant l’objet d’une enquête, des
-victimes et des témoins;
+convoquer et interroger des personnes faisant l’objet d’une enquête, des victimes et des témoins;
 
 c)
 
@@ -2100,8 +2086,7 @@ le nom de la personne visée et tous autres éléments utiles d’identification
 
 b)
 
-une référence précise au crime relevant de la compétence de la Cour qui
-justifie l’arrestation; et
+une référence précise au crime relevant de la compétence de la Cour qui justifie l’arrestation; et
 
 c)
 
@@ -2673,8 +2658,7 @@ pouvant excéder cinq années, ou une amende prévue dans le Règlement de proc�
 
 Les Etats Parties étendent les dispositions de leur droit pénal qui répriment
 les atteintes à l’intégrité de leurs procédures d’enquête ou de leur système
-judiciaire aux atteintes à l’administration de la justice en vertu du présent
-article commises sur leur territoire, ou par l’un de leurs ressortissants.
+judiciaire aux atteintes à l’administration de la justice en vertu du présent article commises sur leur territoire, ou par l’un de leurs ressortissants.
 
 b)
 
@@ -3146,8 +3130,7 @@ Art. 87
 Demandes de coopération: dispositions générales
 La Cour est habilitée à adresser des demandes de coopération aux Etats Parties. Ces demandes sont transmises par la voie diplomatique ou toute autre
 voie appropriée que chaque Etat Partie choisit au moment de la ratification,
-de l’acceptation ou de l’approbation du présent Statut ou de l’adhésion à
-celui-ci.
+de l’acceptation ou de l’approbation du présent Statut ou de l’adhésion à celui-ci.
 Toute modification ultérieure du choix de la voie de transmission est faite
 par chaque Etat Partie conformément au Règlement de procédure et de
 preuve.
@@ -3173,23 +3156,23 @@ bien-être physique ou psychologique des victimes, des témoins potentiels et de
 membres de leur famille.
 5. a)
 
-54
-
 La Cour peut inviter tout Etat non partie au présent Statut à prêter son assistance au titre du présent chapitre sur la base d’un arrangement ad hoc ou
 d’un accord conclu avec cet Etat ou sur toute autre base appropriée.
 
-Cour pénale internationale - Statut de Rome
-
 b)
-
-0.312.1
 
 Si, ayant conclu avec la Cour un arrangement ad hoc ou un accord, un Etat
 non partie au présent Statut n’apporte pas l’assistance qui lui est demandée
+
+54
+
+Cour pénale internationale - Statut de Rome
+
+0.312.1
+
 en vertu de cet arrangement ou de cet accord, la Cour peut en informer
 l’Assemblée des Etats Parties, ou le Conseil de sécurité lorsque c’est celui-ci
 qui l’a saisie.
-
 6. La Cour peut demander des renseignements ou des documents à toute organisation intergouvernementale. Elle peut également solliciter d’autres formes de coopération et d’assistance dont elle est convenue avec une organisation intergouvernementale et qui sont conformes aux compétences ou au mandat de celle-ci.
 7. Si un Etat Partie n’accède pas à une demande de coopération de la Cour contrairement à ce que prévoit le présent Statut, et l’empêche ainsi d’exercer les fonctions
 et les pouvoirs que lui confère le présent Statut, la Cour peut en prendre acte et en
@@ -3230,6 +3213,7 @@ iii) le mandat d’arrêt et de remise.
 c)
 
 La personne transportée reste détenue pendant le transit.
+
 55
 
 0.312.1
@@ -4314,7 +4298,7 @@ En foi de quoi, les soussignés, à ce dûment autorisés par leur gouvernement 
 Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
 (Suivent les signatures)
 
-Champ d'application le 23 septembre 2005
+Champ d’application le 9 novembre 20064
 Etats parties
 
 Ratification
@@ -4344,13 +4328,10 @@ Cambodge
 Canada
 Chypre*
 Colombie*
+Comores
 Congo (Brazzaville)
 Congo (Kinshasa) *
 Corée (Sud)
-Costa Rica
-Croatie*
-Danemark* a
-Groenland
 
 10 février
 27 novembre
@@ -4376,13 +4357,12 @@ Groenland
 7 juillet
 7 mars
 5 août
+18 août
 3 mai
 11 avril
 13 novembre
-7 juin
-21 mai
-21 juin
-17 novembre
+
+4
 
 74
 
@@ -4412,13 +4392,10 @@ Entrée en vigueur
 2000
 2002
 2002
+2006
 2004
 2002
 2002
-2001
-2001
-2001
-2004
 
 1er mai
 2003
@@ -4463,20 +4440,16 @@ Entrée en vigueur
 1er juillet
 2002
 1er novembre 2002
+1er novembre 2006
 1er août
 2004
 1er juillet
 2002
 1er février
 2003
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er octobre
-2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.312.1
 
@@ -4487,6 +4460,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Costa Rica
+Croatie*
+Danemark*
+Iles Féroé
+Groenland
 Djibouti
 Dominique
 Equateur
@@ -4521,17 +4499,18 @@ Malawi
 Mali*
 Malte*
 Maurice
+Mexique*
 Mongolie
+Monténégro
 Namibie*
 Nauru
 Niger
-Nigéria
-Norvège*
-Nouvelle-Zélande* b
-Ouganda
-Panama*
-Paraguay
 
+7 juin
+21 mai
+21 juin
+20 novembre
+17 novembre
 5 novembre
 12 février
 5 février
@@ -4566,19 +4545,20 @@ Paraguay
 16 août
 29 novembre
 5 mars
+28 octobre
 11 avril
+23 octobre
 25 juin
 12 novembre
 11 avril
-27 septembre
-16 février
-7 septembre
-14 juin
-21 mars
-14 mai
 
 Entrée en vigueur
 
+2001
+2001
+2001
+2006
+2004
 2002
 2001 A
 2002
@@ -4613,23 +4593,24 @@ Entrée en vigueur
 2000
 2002
 2002
+2005
 2002
-2002
-2001
-2002
-2001
-2000
-2000
-2002
+2006 S
 2002
 2001
+2002
 
+1er juillet
+2002
+2002
+1er juillet
+1er juillet
+2002
+20 novembre 2006
+1er octobre
+2004
 1er février
 2003
-2002
-1er juillet
-1er juillet
-2002
 1er juillet
 2002
 2002
@@ -4642,19 +4623,19 @@ Entrée en vigueur
 1er juillet
 1er juillet
 2002
+1er juillet
+2002
+2002
+1er juillet
 1er septembre 2002
 1er décembre 2003
-1er juillet
 2002
+1er juillet
 1er août
 2002
 1er octobre 2003
 1er décembre 2004
 1er septembre 2002
-2002
-1er juillet
-1er juillet
-2002
 1er juillet
 2002
 2002
@@ -4663,8 +4644,12 @@ Entrée en vigueur
 2002
 1er juillet
 2002
-2005
+1er juillet
+2002
+1er juillet
+2002
 1er juin
+2005
 1er juillet
 2002
 1er septembre 2002
@@ -4680,29 +4665,21 @@ Entrée en vigueur
 1er décembre 2002
 1er juillet
 2002
-1er février
 2003
+1er février
 1er juillet
 2002
+1er janvier
+2006
 1er juillet
 2002
-1er septembre 2002
-1er juillet
-2002
-2002
-1er juillet
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
+3 juin
+2006
 1er septembre 2002
 1er juillet
 2002
 1er juillet
 2002
-
 75
 
 0.312.1
@@ -4714,6 +4691,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nigéria
+Norvège*
+Nouvelle-Zélande* a
+Ouganda
+Panama*
+Paraguay
 Pays-Bas* **
 Antilles néerlandaises
 Aruba
@@ -4724,24 +4707,32 @@ République centrafricaine
 République dominicaine
 Roumanie*
 Royaume-Uni*
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Samoa*
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Sierra Leone*
 Slovaquie*
-Slovénie
+Slovénie*
 Suède* **
 Suisse*
 Tadjikistan
 Tanzanie
+Tchad
 Timor-Leste*
 Trinité-et-Tobago
 Uruguay*
 Venezuela
 Zambie
 
+27 septembre
+16 février
+7 septembre
+14 juin
+21 mars
+14 mai
 17 juillet
 17 juillet
 17 juillet
@@ -4752,6 +4743,7 @@ Zambie
 12 mai
 11 avril
 4 octobre
+22 août
 13 mai
 3 décembre
 16 septembre
@@ -4764,17 +4756,28 @@ Zambie
 12 octobre
 5 mai
 20 août
+1er novembre
 6 septembre
 6 avril
 28 juin
 7 juin
 13 novembre
 
-* Réserves et déclarations.
-** Objections.
+*
+**
+
+a
+
+76
 
 Entrée en vigueur
 
+2001
+2000
+2000
+2002
+2002
+2001
 2001
 2001
 2001
@@ -4785,6 +4788,7 @@ Entrée en vigueur
 2005
 2002
 2001
+2006 A
 1999
 2002 A
 2002
@@ -4797,12 +4801,24 @@ Entrée en vigueur
 2001
 2000
 2002
+2006
 2002 A
 1999
 2002
 2000
 2002
 
+1er juillet
+2002
+2002
+1er juillet
+1er juillet
+2002
+1er septembre 2002
+2002
+1er juillet
+1er juillet
+2002
 1er juillet
 2002
 2002
@@ -4823,13 +4839,12 @@ Entrée en vigueur
 2002
 1er juillet
 2002
-2002
+1er novembre 2006
 1er juillet
+2002
 1er mars
 2003
 1er décembre 2002
-2002
-1er juillet
 1er juillet
 2002
 1er juillet
@@ -4840,11 +4855,15 @@ Entrée en vigueur
 2002
 1er juillet
 2002
+1er juillet
 2002
 1er juillet
+2002
 1er juillet
 2002
 1er novembre 2002
+1er janvier
+2007
 1er décembre 2002
 1er juillet
 2002
@@ -4854,23 +4873,22 @@ Entrée en vigueur
 1er février
 2003
 
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
-du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+Réserves et déclarations.
+Objections.
+Les réserves et déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-a Le Statut ne s'applique pas aux îles Féroé.
-b La présente ratification ne s'appliquera aux Tokélaou que lorsque le Gouvernement
+La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite
-d'une consultation appropriée avec ce territoire.
-
-76
+d’une consultation appropriée avec ce territoire.
 
 Cour pénale internationale - Statut de Rome
 
 0.312.1
 
 Réserves et déclarations
-Suisse4
+Suisse5
 Déclarations en vertu des par. 1 et 2 de l’art. 87
 Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1, al. a)
 du Statut sont transmises au Service central de coopération avec la Cour de l’Office
@@ -4882,7 +4900,7 @@ Déclarations en vertu de l’art. 103, par. 1
 Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
 charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
 
-4
+5
 
 Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
 
