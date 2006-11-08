@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2005-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20050923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20050923-de-pdf-a.pdf"
+version: "2006-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20061109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20061109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 15. November 2005)
+(Stand am 3. Januar 2007)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -4569,13 +4569,13 @@ Geschehen zu Rom am 17. Juli 1998.
 
 Römer Statut des Internationalen Strafgerichtshofs
 
-Geltungsbereich am 23. September 2005
+Geltungsbereich am 9. November 200659
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Albanien*
@@ -4595,7 +4595,8 @@ Bulgarien
 Burkina Faso
 Burundi
 Costa Rica
-Dänemark* a
+Dänemark*
+Färöer
 Grönland
 Deutschland* **
 Dominica
@@ -4616,10 +4617,6 @@ Guyana
 Honduras*
 Irland
 Island*
-Italien*
-Jordanien*
-Kambodscha
-Kanada
 
 10. Februar
 2003 B
@@ -4656,6 +4653,7 @@ Kanada
 2001
 21. Juni
 2001
+20. November 2006
 17. November 2004
 11. Dezember 2000
 12. Februar
@@ -4686,14 +4684,6 @@ Kanada
 11. April
 2002
 25. Mai
-2000
-26. Juli
-1999
-11. April
-2002
-11. April
-2002
-7. Juli
 2000
 
 1. Mai
@@ -4730,6 +4720,7 @@ Kanada
 2002
 1. Juli
 2002
+20. November 2006
 1. Oktober 2004
 1. Juli
 2002
@@ -4764,14 +4755,12 @@ Kanada
 2002
 1. Juli
 2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
+
+59
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 81
 
 0.312.1
@@ -4783,10 +4772,15 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Italien*
+Jordanien*
+Kambodscha
+Kanada
 Kenia
 Kolumbien*
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)*
 Korea (Süd-)
@@ -4803,10 +4797,12 @@ Malta*
 Marshallinseln*
 Mauritius
 Mazedonien*
+Mexiko*
 Mongolei
+Montenegro
 Namibia*
 Nauru
-Neuseeland* b
+Neuseeland* a
 Niederlande* **
 Aruba
 Niederländische Antillen
@@ -4823,18 +4819,21 @@ Rumänien*
 St. Vincent und die Grenadinen
 Sambia
 Samoa*
-San Marino
-Schweden* **
-Schweiz*
-Senegal
-Serbien und Montenegro
-Sierra Leone*
-Slowakei*
 
+26. Juli
+1999
+11. April
+2002
+11. April
+2002
+7. Juli
+2000
 15. März
 2005
 5. August
 2002
+18. August
+2006
 3. Mai
 2004
 11. April
@@ -4860,8 +4859,12 @@ Slowakei*
 2002
 6. März
 2002
+28. Oktober
+2005
 11. April
 2002
+23. Oktober
+2006 N
 25. Juni
 2002
 12. November 2001
@@ -4891,22 +4894,19 @@ Slowakei*
 3. Dezember 2002 B
 13. November 2002
 16. September 2002
-13. Mai
-1999
-28. Juni
-2001
-12. Oktober
-2001
-2. Februar
-1999
-6. September 2001
-15. September 2000
-11. April
-2002
 
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
 1. Juni
 2005
 1. November 2002
+1. November 2006
 1. August
 2004
 1. Juli
@@ -4936,8 +4936,12 @@ Slowakei*
 2002
 1. Juli
 2002
+1. Januar
+2006
 1. Juli
 2002
+3. Juni
+2006
 1. September 2002
 1. Juli
 2002
@@ -4974,20 +4978,6 @@ Slowakei*
 1. Februar
 2003
 1. Dezember 2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
 
 82
 
@@ -5000,15 +4990,24 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Slowenien
+San Marino
+Schweden* **
+Schweiz*
+Senegal
+Serbien
+Sierra Leone*
+Slowakei*
+Slowenien*
 Spanien*
+St. Kitts und Nevis
 Südafrika
 Tadschikistan
 Tansania
 Timor-Leste*
 Trinidad und Tobago
+Tschad
 Uganda
 Ungarn*
 Uruguay*
@@ -5017,9 +5016,23 @@ Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern*
 
+13. Mai
+1999
+28. Juni
+2001
+12. Oktober
+2001
+2. Februar
+1999
+6. September 2001
+15. September 2000
+11. April
+2002
 31. Dezember 2001
 24. Oktober
 2000
+22. August
+2006 B
 27. November 2000
 5. Mai
 2000
@@ -5028,6 +5041,7 @@ Zypern*
 6. September 2002 B
 6. April
 1999
+1. November 2006
 14. Juni
 2002
 30. November 2001
@@ -5050,10 +5064,27 @@ Zypern*
 2002
 1. Juli
 2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. November 2006
+1. Juli
+2002
+1. Juli
+2002
 1. November 2002
 1. Dezember 2002
 1. Juli
 2002
+1. Januar
+2007
 1. September 2002
 1. Juli
 2002
@@ -5071,7 +5102,6 @@ Zypern*
 **
 
 a
-b
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
@@ -5079,23 +5109,18 @@ Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentl
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
 Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Statut gilt nicht für die Färöer-Inseln.
 Diese Ratifikation wird erst auf Tokelau angewandt, wenn die neuseeländische Regierung
 eine entsprechende Erklärung beim Depositar hinterlegt hat.
 
 Erklärungen auf Grund des Artikels 87 Absätze 1 und 2
-Schweiz59
+Schweiz60
 Die Ersuchen des Gerichtshofs nach Artikel 87 Absatz 1 Buchstabe a des Statuts
 sind der Zentralstelle für die Zusammenarbeit mit dem Gerichtshof im Bundesamt
 für Justiz zu übermitteln.
 Die Amtssprachen im Sinne von Artikel 87 Absatz 2 des Statuts sind die deutsche,
 die französische und die italienische Sprache.
-Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstücke
-der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
-Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
-muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
 
-59
+60
 
 Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
 
@@ -5105,13 +5130,18 @@ Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstücke
+der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
+Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
+muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
+
 Erklärungen auf Grund des Artikels 103 Absatz 1
-Schweiz60
+Schweiz61
 Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der
 Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger
 sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
 
-60
+61
 
 84
 
