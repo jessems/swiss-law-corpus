@@ -1,63 +1,334 @@
 ---
 jurisdiction: "TG"
 number: "552.5"
-title: "Verwaltungsvereinbarung über die Kosten interkantonaler Polizeieinsätze"
+title: "Vereinbarung über die interkantonalen Polizeieinsätze"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/87383/de"
+version: "2006-11-09"
+source: "https://www.lexfind.ch/tolv/237321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17730"
 format: "pdf"
 ---
 
 552.5
 
-Verwaltungsvereinbarung über die Kosten
-interkantonaler Polizeieinsätze 1)
-vom 5. April 1979 2)
+Vereinbarung über die interkantonalen Polizeieinsätze
+(IKAPOL)
+vom 6. April 2006 (Stand 9. November 2006)
 
-Die Regierungen der Kantone schliessen folgende Verwaltungsvereinbarung ab: 1)
-Art. 1 1)
-1 Bei interkantonalen Polizeieinsätzen gemäss Artikel 52 der Bundesverfassung 3) stehen den Kantonen, die Polizeikräfte zur Verfügung stellen,
-folgende Entschädigungen zu:
-a. für jeden eingesetzten Polizeibeamten eine Tagespauschale von
-Fr. 400.–; angebrochene Tage werden voll verrechnet;
-b. für die Benützung von Motorfahrzeugen Kilometerpauschalen von
-Fr. –.50/km für Personenwagen und Fr. 1.–/km für Last- und
-Geländewagen.
-2 Die Entschädigungen gemäss Absatz 1 werden automatisch der Teuerung angepasst, sobald der Landesindex der Konsumentenpreise eine
-Abweichung von 5 Punkten seit in Kraft treten dieser Bestimmung aufweist.
+Die Regierungen der Kantone schliessen,
+in Ausführung von Art. 57 der Bundesverfassung1)
+folgende Verwaltungsvereinbarung ab:
+
+1. Allgemeine Bestimmungen, Grundsätze
+Art. 1
+Gegenstand
+1 Diese Vereinbarung regelt die Zuständigkeiten, Organisation und Abgeltungen bei
+IKAPOL-Einsätzen.
 Art. 2
-Zusätzlich zu den Entschädigungen gemäss Artikel 1 können in Rechnung
-gestellt werden die Kosten:
-a. für Verpflegung und Unterkunft der Polizeibeamten;
-b. für Materialverbrauch und Reparaturen.
+Zweck
+1 Diese Vereinbarung bezweckt gestraffte, rationelle Verfahren, die Vermeidung von
+Doppelspurigkeiten und eine einheitliche, angemessene und vom Solidaritätsgedanken geprägte Entschädigung für IKAPOL-Einsätze sowie eine einfache, einheitliche
+Berichts-, Budget- und Rechnungsstellungsstruktur.
+Art. 3
+Definition
+1 Ein IKAPOL-Einsatz im Sinne dieser Vereinbarung liegt vor, wenn ein Kanton ein
+Ereignis oder einen Anlass polizeilich trotz Unterstützung durch Nachbarkantone,
+durch Konkordatspartner oder bilateral durch einzelne andere Polizeikorps nicht bewältigen kann und deshalb auf zusätzliche Polizeikräfte angewiesen ist.
+Art. 4
+Grundsätze
+1 Bei der Organisation, Durchführung und Abgeltung von IKAPOL-Einsätzen gelten
+folgende Grundsätze:
+a)
+Die Ablauforganisation und Entscheidungsprozesse tragen der Polizeihoheit
+der Kantone Rechnung.
+b)
+Die IKAPOL-Einsätze werden nach einheitlichen Verfahren und Rechtsgrundlagen abgewickelt und nach Dringlichkeit differenziert.
+1)
 
-1) Fassung gemäss B der Konferenz der Kantonalen Justiz- und Polizeidirektorin-
+SR 101
 
-nen und -direktoren vom 4. November 1999, in Kraft gesetzt auf den 1. Januar
-2001.
-2) Beitritt Kanton TG gemäss RRB vom 12. April 1983. Der Vereinbarung sind
-
-folgende Kantone beigetreten (Stand 1. Januar 1984): LU, UR, SZ, OW, NW,
-GL, ZG, FR, SO, BL, SH, AR, AI, SG, GR, AG, TI, VD, NE, GE.
-3) SR 101
-
-3/2002
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 552.5
+c)
 
-Kosten interkantonaler Polizeieinsätze – Verwaltungsvereinbarung
+d)
 
-Art. 3
-1 Der Beitritt zu dieser Vereinbarung ist beim Eidgenössischen Justiz- und
-Polizeidepartement zu erklären.
-2 Jeder Kanton kann unter Einhaltung einer dreimonatigen Kündigungsfrist auf das Ende eines Kalenderjahres beim Eidgenössischen Justiz- und
-Polizeidepartement den Rücktritt von der Vereinbarung erklären.
-Art. 4
-Die Vereinbarung tritt in Kraft, wenn ihr zwölf Kantone beigetreten sind.
+e)
+f)
+g)
+h)
+
+i)
+j)
+k)
+
+IKAPOL
+
+Bei jedem IKAPOL-Einsatz bestimmt die Arbeitsgruppe Gesamtschweizerische interkantonale Polizeizusammenarbeit (AG GIP), welches Organ über
+die Zuweisung und den Einsatzort der für dieses Ereignis bereitgestellten, aber
+nicht dem Kommandanten des Einsatzkantons unterstellten Kräfte (Polizei,
+Armee, Grenzwachtkorps) entscheidet.
+Die Arbeitsgruppe Operationen der Konferenz der kantonalen Polizeikommandanten der Schweiz (AG OP) teilt die benötigten Polizeimittel prozentual
+auf die Konkordate und die Kantone Zürich (inklusive Stadt Zürich) und Tessin auf. Die Konkordate entscheiden intern über die Aufteilung der benötigten
+Kräfte auf ihre Mitglieder.
+IKAPOL-Einsätze sind zeitlich zu begrenzen.
+Personal- und versicherungsrechtlich bleiben die Einsatzkräfte ihrem Stammkorps unterstellt.
+Der Einsatzkanton ist dafür besorgt, dass die einzelnen Polizeikräfte ungefähr
+gleich lang im Einsatz stehen.
+Bevor ein IKAPOL-Einsatz beantragt wird, hat der Standortkanton bei planbaren Ereignissen mit dem Auftraggeber bzw. dem Veranstalter die finanzielle
+Abgeltung verbindlich über ein Kostendach, eine Pauschale oder gemäss den
+effektiven Aufwendungen zu regeln.
+Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet, ausser der Bund erklärt den Anlass zu einem ausserordentlichen Ereignis.
+Bei Einsätzen zugunsten des Bundes, die mit Kräften innerhalb des Konkordats bewältigt werden können, stellt der Standortkanton dem Bund die Ansätze in Rechnung, die innerhalb des Konkordats gelten.
+Der Standortkanton stellt seine Polizeikräfte nicht in Rechnung. Vorbehalten
+bleibt die Abgeltung des Bundes bei ausserordentlichen Ereignissen gestützt
+auf Art. 4 der BWIS-Abgeltungsverordnung.
+
+2. Organisation, Zuständigkeiten, Ablauf
+Art. 5
+Gremien
+1 Für die Organisation und Durchführung von IKAPOL-Einsätzen sind folgende
+Gremien massgebend:
+a)
+Arbeitsgruppe gesamtschweizerische interkantonale Polizeizusammenarbeit
+bei besonderen Ereignissen (AG GIP);
+b)
+Arbeitsgruppe Operationen der KKPKS (AG OP);
+c)
+Interkantonaler Koordinationsstab (IKKS).
 
 2
 
-3/2002
+IKAPOL
+
+552.5
+
+Art. 6
+AG GIP
+1 Die AG GIP koordiniert bei der Bewältigung besonderer Ereignisse die notwendigen inerkantonalen politischen Schritte unter Berücksichtigung der gegebenen Zuständigkeiten.
+Sie hat insbesondere die folgenden Aufgaben:
+a)
+politische Lagebeurteilung auf der Basis der Beurteilung der AG OP;
+b)
+Beschlussfassung zu den Anträgen der AG OP;
+c)
+Festlegung des organisatorischen Zeitplans;
+d)
+Erlass von Richtlinien für die Informationsführung;
+e)
+Klärung von Finanzierungsfragen für den Einsatz;
+f)
+Veranlassung der Auswertung des Einsatzes;
+g)
+Entscheid aufgrund der Anträge der AG OP, ob die Voraussetzungen für einen
+IKAPOL-Einsatz erfüllt sind und ob es sich um einen privaten Anlass oder
+einen Anlass im öffentlichen Interesse handelt; Auslösen des IKAPOL-Einsatzes;
+h)
+Antragsstellung an den Bund um materielle und/oder personelle Unterstützung
+aufgrund der eigenen Lageanalyse;
+i)
+Einladung an die Kantone, Unterstützung zu leisten;
+j)
+Kenntnisnahme des Einsatzberichts, welchen sie spätestens sechs Monate
+nach Abschluss eines Einsatzes erhält.
+2 Unter dem Vorsitz des Präsidenten der Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD) gehören der AG GIP die folgenden Funktionen und Organe
+an:
+a)
+die Vorsitzenden der vier schweizerischen Polizeikonkordate;
+b)
+ein bis zwei Vertreter des Bundes;
+c)
+Regierungsmitglied(er) der vom Ereignis betroffenen Kantone;
+d)
+Polizeikommandant(en) der betroffenen kantonalen Polizeikorps;
+e)
+Zuständige Regierungsmitglieder der Kantone Zürich und Tessin und der
+Stadt Zürich;
+f)
+Präsident der KKPKS.
+. Je nach Lage können weitere Vertreter und Experten beigezogen werden.
+Art. 7
+AG OP
+1 Die AG OP ist beratendes, antragsstellendes, koordinierendes und unterstützendes
+Organ für die Bewältigung von Grossereignissen.
+Sie hat weder Weisungsrecht noch operative Führugsverantwortung.
+Sie hat insbesondere die folgenden ereignisbezogenen Aufgaben:
+a)
+Lagebeurteilung aus operativer Sicht;
+b)
+Definition der erforderlichen personellen und materiellen Mittel;
+c)
+Koordination der Bereitstellung diese Mittel;
+
+3
+
+552.5
+
+IKAPOL
+
+d)
+e)
+
+Erarbeitung der Grundlagen für die zu beantragenden politischen Entscheide;
+Prüfung der Gesuche der Konkordate und der Kantone Zürich und Tessin um
+IKAPOL-Einsätze;
+f)
+Bereitstellung der Entscheidgrundlagen;
+g)
+allfällige Rückweisung der Gesuche zur Ergänzung;
+h)
+Antragsstellung an die AG GIP bezüglich benötigte Kräfte und Vorgehen;
+i)
+Unterstützung des einsatzführenden Korps beim Erstellen des Operationsplans;
+j)
+Definition der Zusammensetzung und Führung des IKKS;
+k)
+Sicherstellung des dauernden Informationsaustausches mit dem Einsatzkanton
+oder den Einsatzkantonen;
+l)
+Orientierung der Mitglieder der der KKPKS sowie im Bedarfsfall des Präsidenten KKJPD über die Ergebnisse ihrer Aktivitäten.
+2 Unter dem Vorsitz des Präsidenten der KKPKS gehören der AG OP die folgenden
+Funktionen und Organe an:
+a)
+Die polizeilichen Konkordatspräsidenten der vier Konkordate;
+b)
+Vertreter des Bundesamtes für Polizei (fedpol);
+c)
+Kommandant/en des/der betroffenen Polizeikorps;
+d)
+Polizeikommandanten der Kantone Zürich und Tessin sowie der Stadt Zürich.
+.
+Je nach Lage kann die AG OP mit Vertretern weiterer Organisationen wie
+Grenzwachtkorps, VBS etc. sowie mit Kommandanten weiterer städtischer
+Polizeikorps ergänzt werden.
+Art. 8
+IKKS
+1 Der IKKS entscheidet über den Einsatz derjenigen Kräfte des Bundes, der Kantone
+und der Städte, die nicht dem jeweiligen Einsatzkanton angehören oder von diesem
+freigestellt werden können. Grundsätzlich ist der IKKS dem Kommandanten des
+einsatzführenden Kantons zu unterstellen. Sind mehrere Kantone vom Einsatz
+betroffen, so wird seine Unterstellung im Einzelfall auf Antrag der AG OP durch die
+AG GIP bestimmt. Die AG GIP unterstellt den IKKS entweder einem der einsatzführenden Kantone oder aber der AG OP, wobei diesfalls die AG OP während des
+Einsatzes tatsächlich verfügbar sein muss, um die entsprechenden Entscheide fällen
+zu können.
+2 die KKPKS erlässt für den IKKS eine Musterstabsordnung.
+3 Der Standardstabsorganisation gehören im Normalfall an:
+a)
+der Stabschef;
+b)
+ein bis zwei Führungsgehilfen;
+c)
+je ein Vertreter der Polizeikonkordate;
+d)
+je ein Vertreter der Korps der Kantone Zürich und Tessin sowie der Stadt Zü rich;
+e)
+ein Vertreter des Bundes.
+
+4
+
+IKAPOL
+
+552.5
+
+.
+
+Nach Bedarf wird der Stab mit Vertretern weitere Organisationen wie Armee,
+Grenzwachtkorps, SBB etc. ergänzt.
+4 Der Stabschef IKKS wird auf Antrag der Einsatzleitung durch die AG OP bestimmt. Die weiteren Stabsangehörigen werden durch ihre Korps bzw. Organisationen bestimmt.
+Art. 9
+Abläufe
+1 Sobald ein planbares oder unvorhergesehenes Grossereignis bekannt wird, orientiert der in erster Linie betroffene Kanton des Präsidenten der KKPKS, unter dessen
+Leitung die AG OP zusammentritt. Die Kantone regeln selber, wer innerhalb des
+Kantons und wann mit dem Antrag für einen IKAPOL-Einsatz an das Konkordat gelangt.
+2 Das Konkordat prüft den Antrag und beurteilt den beauftragten Kräfteeinsatz.
+Kommt es dabei zum Schluss, dass die Kräfte innerhalb des Konkordats selber und
+trotz bilateraler Unterstützung durch andere Korps nicht ausreichen, stellt es Antrag
+an die AG OP.
+3 Bei nichtvorhersehbaren Grossereignissen wie beispielsweise Katastrophen grossen
+Ausmasses, die mehrere Kantone betreffen, bildet sich aus der AG GIP und der AG
+OP der polizeiliche Krisenstab, der sich zu einer sofortigen Lagebeurteilung und Beschlussfassung trifft. Dieser polizeiliche Kristenstab bildet den Ansprechpartner für
+die kantonale und die nationale Katastrophenorganisation.
+
+3. Finanzielles
+Art. 10 Entschädigung für IKAPOL-Einsätze
+1 IKAPOL-Einsätze werden den Kantonen, die Polizeikräfte zur Verfügung stellen,
+mit Fr. 600 pro Einsatzkraft und 24 Stunden, beginnend ab Abreise im Stammkorps
+und endend bei Ankunft im Stammkorps, entschädigt. Die Art des Dienstes – Einsatz, Bereitschaft, Ruhe – spielt keine Rolle. Es gilt der angebrochene Tag.
+2 Zugunsten des IKAPOL-Einsatzkantons auf Pikett gesetzte Einsatzkräfte im
+Stammkorps, die innerhalb von 24 Stunden im Einsatzraum eintreffen müssen, werden pro angebrochenen Tag mit Fr. 200 pro Einsatzkraft entschädigt. Vorbereitungen inklusive die einsatzorientierte Ausbildung vor einem Einsatz werden nicht verrechnet.
+3 Hilfeleistungen von Konkordaten unter sich und bilaterale Unterstützung für Ereignisse, die direkt oder indirekt mit dem IKAPOL-Einsatz-Ereignis zusammenhängen,
+sind von diesen Konkordaten bzw. Kantonen zu tragen.
+
+5
+
+552.5
+
+IKAPOL
+
+Art. 11 Private Anlässe
+1 Bei IKAPOL-Einsätzen zugunsten privater Anlässe werden die Ansätze gemäss
+dem Gebührentarif des die Einsatzkräfte entsendenden Kantons verrechnet.
+2 Für die vom Bund als ausserordentliches Ereignis gestützt auf Art. 4 der BWISAbgeltungsverordnung deklarierten Anlässe gelten die IKAPOL-Ansätze.
+Art. 12 Territorialprinzip
+1 Für die IKAPOL-Einsätze ist derjenige Kanton kostenpflichtig, auf dessen Territorium die IKAPOL-Kräfte eingesetzt oder zu seinen Gunsten auf Reserve gestellt
+werden.
+2 Beginnt ein IKAPOL-Einsatz im einen Kanton und endet in einem andern, so trägt
+derjenige Kanton die Kosten, in dem der Einsatz begonnen hat.
+Art. 13 Übrige Aufwendungen, Spesen
+1 Transport- und Fahrzeugkosten werden nach den Ansätzen des zu unterstützenden
+Kantons verrechnet, welcher auch Unterkunft und Verpflegung übernimmt. Materialkosten können verrechnet werden.
+
+4. Schlussbestimmungen
+Art. 14 Inkrafttreten
+1 Diese Vereinbarung tritt in Kraft, sobald alle Kantone ihren Beitritt erklärt haben 1).
+2 Der Beitritt ist der KKJPD mitzuteilen. Diese teilt das Inkrafttreten dem Bund mit.
+Art. 15 Änderungen
+1 Auf Antrag eines Kantons leitet die KKJPD umgehend eine Teil- oder Totalrevision der Vereinbarung ein.
+2 Die Änderung tritt in Kraft, sobald ihr alle Kantone zugestimmt haben.
+Art. 16 Geltungsdauer, Kündigung
+1 Die Vereinbarung gilt unbefristet.
+2 Sie kann mit einer Frist von zwei Jahren auf das Ende jeden Jahres durch Mittei lung an die KKJPD gekündigt werden, frühestens auf das Ende des 10. Jahres seit
+Inkrafttreten.
+3 Die Kündigung eines Kantons beendet die Vereinbarung.
+1)
+
+6
+
+Die Plenarversammlung der KKJPD stellte am 9. November 2006 das Zustandekommen der
+IKAPOL-Vereinbarung fest. Inkrafttreten am 9. November 2006.
+
+IKAPOL
+
+552.5
+
+Art. 17 Aufhebung der geltenden Verwaltungsvereinbarung
+1 Mit Inkrafttreten dieser Vereinbarung wird die geltende Verwaltungsvereinbarung
+vom 5. April 1979 über die Kosten interkantonaler Polizeieinsätze gemäss Art. 16
+der Bundesverfassung aufgehoben.
+
+7
+
+552.5
+
+IKAPOL
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+
+8
+
+Beschluss
+06.04.2006
+
+Inkrafttreten
+09.11.2006
+
+Änderung
+Erstfassung
+
+Amtsblatt
+02/2007
