@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "783.200"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2002-12-22"
-source: "https://www.lexfind.ch/tolv/14049/de"
+version: "2006-11-12"
+source: "https://www.lexfind.ch/tolv/14054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3394"
 format: "pdf"
 ---
@@ -52,29 +52,29 @@ SG 730.100.
 2)
 
 1
-1. 1. 2003 63
+1. 1. 2007 75
 
 783.200
 
 Gewässerschutz
 
 2. Einleitung und Versickerung von Abwasser
-§ 4. Eine Bewilligung des Amtes für Umwelt und Energie ist erforderlich für die Einleitung von Abwasser in ein Gewässer sowie für die
+§ 4.4a) Eine Bewilligung des Amtes für Umwelt und Energie ist erforderlich für die Einleitung von Abwasser in ein Gewässer sowie für die
 Versickerung von Abwasser.
 2
 Die Bewilligung für die Einleitung bzw. die Versickerung von Abwasser wird erteilt, wenn die Anforderungen des eidgenössischen und kantonalen Rechts erfüllt sind.
 3
-Das Amt für Umwelt und Energie erstellt einen Leitfaden über die
-Versickerung von Abwasser.
+Das Amt für Umwelt und Energie erstellt eine Richtlinie über die
+Entsorgung von Regenwasser.
 4
-Die Gemeinden sind zuständig für die Bewilligung von Versickerungen von nicht verschmutztem Abwasser:
-a) in der Bauzone,
-b) in der Grundwasserschutzzone S3 bis zu einer entwässerten Fläche
-von 500 m2.
+Die Gemeinden sind zuständig für die Bewilligung von Versickerungen von nicht verschmutztem Abwasser auf Gemeindegebiet.
 5
-Die Gemeinden unterbreiten dem Amt für Umwelt und Energie Versickerungsbegehren von Industrie- und Gewerbebetrieben in der
-Grundwasserschutzzone S3 zur Beurteilung. Sie liefern ihm die nötigen
-Angaben zur Führung des Versickerungskatasters.
+Die Gemeinden unterbreiten dem Amt für Umwelt und Energie folgende Versickerungsbegehren in der Grundwasserschutzzone S3 zur
+Stellungnahme:
+a) von Industrie- und Gewerbebetrieben,
+b) von Bauten und Anlagen mit einer zu entwässernden Fläche von
+mehr als 500 m2.
+Sie liefern ihm die nötigen Angaben zur Führung des Versickerungskatasters.
 3. Bauliche Massnahmen in und an Gewässern
 § 5. Eingriffe in den Untergrund, die das Grundwasser beeinträchtigen können, sowie andere bauliche Massnahmen in und an ober- und
 unterirdischen Gewässern, für welche keine Bewilligung nötig ist, müssen dem Amt für Umwelt und Energie vorgängig gemeldet werden.
@@ -90,7 +90,12 @@ Das Amt für Umwelt und Energie sorgt in Zusammenarbeit mit den
 Die aus Eingriffen in den Untergrund gewonnenen geologischhydrogeologischen Kenntnisse sind dem Amt für Umwelt und Energie
 zur Verfügung zu stellen.
 
+4a)
+
 2
+
+§ 4 Abs. 3–5 in der Fassung des RRB vom 7. 11. 2006 (wirksam seit 12. 11.
+2006).
 
 Kantonale Gewässerschutzverordnung
 
@@ -135,7 +140,7 @@ Für Anlagen, die nach der Bau- und Planungsverordnung nicht bewilligungspflicht
 4
 Mit der Ausführung der Anlagen und mit der Ableitung von verschmutztem Abwasser darf erst begonnen werden, wenn die Kanalisationsbewilligung vollstreckbar ist.
 3
-1. 1. 2003 63
+1. 1. 2007 75
 
 783.200
 
@@ -212,14 +217,14 @@ Abwasseranlagen dürfen erst in Betrieb genommen werden, wenn
 sie von der zuständigen Stelle abgenommen sind.
 6. Unterhaltspflicht
 § 19. Der Inhaber bzw. die Inhaberin einer Abwasseranlage ist verpflichtet, diese sachgemäss zu warten und zu unterhalten.
+2
 Die zuständige Stelle kann von den Inhabern bzw. den Inhaberinnen
 den Nachweis verlangen, dass ihre Abwasseranlagen den Anforderungen entsprechen.
 3
 Ungenügend unterhaltene oder schadhafte Abwasseranlagen müssen instandgestellt werden.
-2
 
 5
-1. 1. 2003 63
+1. 1. 2007 75
 
 783.200
 
@@ -308,7 +313,7 @@ c) Allmendflächen.
 § 26 in der Fassung des RRB vom 17. 12. 2002 (wirksam seit 22. 12. 2002).
 
 7
-1. 1. 2003 63
+1. 1. 2007 75
 
 783.200
 
@@ -345,11 +350,17 @@ Versickerung im Rahmen von § 4.
 4
 Sie erheben verursachergerechte Gebühren zur Finanzierung ihrer
 Abwasseranlagen.
+5
+Es besteht ein Vertrag mit der Gemeinde Bettingen, der gewisse Vollzugsaufgaben und Dienstleistungen beinhaltet, die das Amt für Umwelt und Energie im Auftrag der Gemeinde wahrnimmt.5a)
 3. Rheinschifffahrtsdirektion
 § 31. Die Rheinschifffahrtsdirektion überwacht die Ableitung von
 Abwässern aus Schiffen.
 
+5a)
+
 8
+
+§ 30 Abs. 5 beigefügt durch RRB vom 7. 11. 2006 (wirksam seit 12. 11. 2006).
 
 Kantonale Gewässerschutzverordnung
 
@@ -392,7 +403,7 @@ Bei der Ersatzvornahme kann die Behörde auf die Androhung und
 die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzug ist.
 
 9
-1. 1. 2003 63
+1. 1. 2007 75
 
 783.200
 
@@ -441,8 +452,7 @@ a) Standort der Anlage;
 b) verwendete Chemikalien und angewandte Produktionsprozesse;
 c) Art und Menge der Abwässer, die vorbehandelt werden müssen;
 d) zur Vorbehandlung eingesetzte Verfahrenstechnik.
-3. Mit dem Kanalisationsbegehren müssen folgende Pläne eingereicht
-werden:
+3. Mit dem Kanalisationsbegehren müssen folgende Pläne eingereicht werden:
 a) ein Situationsplan der Anlage mit Sektion und Parzellennummer,
 den Grenzen der Liegenschaft, deren genauer Lage zur Strasse
 und den benachbarten Liegenschaften, sämtlichen vorhandenen
@@ -453,13 +463,15 @@ c) alle Grundriss- und Schnittpläne im Massstab 1:100 und speziell
 der Hauptschnitt des Gebäudes mit einem Längenprofil des
 Hauptstranges bis zum Anschluss an die öffentliche Kanalisation;
 d) ein Schemaplan der Abwasserinstallation.
-4. Für kleinere Neuanlagen und Umbauten können Pläne im Massstab
-1:50 eingereicht werden.
+4. Für kleinere Neuanlagen und Umbauten können Pläne im Massstab 1:50 eingereicht werden.
 5. Sämtliche Pläne müssen den Massstab, den Strassennamen, die
-Hausnummer sowie die Unterschriften des Eigentümers und der verantwortlichen Fachperson enthalten.
-6. Die Richtigkeit des Situationsplanes und die zur Berechnung der Kanalisationsbeiträge massgebenden Grundstücksflächen müssen vom
-Grundbuch- und Vermessungsamt beglaubigt sein. Ausserdem muss
-bei Neubauten eine Bestätigung des Baulinienbüros über die Richtigkeit der Hausnummer und über allfällig geplante Strassenverbreiterungen vorliegen.
+Hausnummer sowie die Unterschriften des Eigentümers und der
+verantwortlichen Fachperson enthalten.
+6. Die Richtigkeit des Situationsplanes und die zur Berechnung der
+Kanalisationsbeiträge massgebenden Grundstücksflächen müssen
+vom Grundbuch- und Vermessungsamt beglaubigt sein. Ausserdem muss bei Neubauten eine Bestätigung des Baulinienbüros
+über die Richtigkeit der Hausnummer und über allfällig geplante
+Strassenverbreiterungen vorliegen.
 
 11
-1. 1. 2003 63
+1. 1. 2007 75
