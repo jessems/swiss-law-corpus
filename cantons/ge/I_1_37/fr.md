@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2006-03-11"
-source: "https://www.lexfind.ch/tolv/175835/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/175837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
 
 Loi sur l'aide aux entreprises
+(LAE)
 
 I 1 37
 
@@ -81,8 +82,8 @@ et tout autre document utile et délie en tant que de besoin l'établissement pr
 liquidité ou le financement de l'entreprise, ainsi que les rapports de propriété du capital.
 Art. 12 Sanctions
 1 En cas de refus de renseigner, d'infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d'aide, la fondation dénonce le cas au
-département de l'économie et de la santé, qui peut infliger à l'entreprise ou à ses dirigeants pris individuellement une amende administrative d'un montant maximal de 50 000 F ou toute
-autre sanction jugée nécessaire.
+département de l'économie et de la santé,(1) qui peut infliger à l'entreprise ou à ses dirigeants pris individuellement une amende administrative d'un montant maximal de 50 000 F ou
+toute autre sanction jugée nécessaire.
 2 Les articles 212 à 216 du code de procédure pénale s'appliquent.
 Art. 13 Voies de recours
 1 La fondation statue sur l'attribution de l'aide financière, sur sa nature et sur son montant. Ces décisions ne peuvent faire l'objet d'aucun recours.
@@ -90,8 +91,8 @@ Art. 13 Voies de recours
 
 Titre III Financement
 Art. 14 Cautionnements et garantie de l'Etat
-1 La totalité des engagements actifs, pris sous forme de caution, de la fondation, ne peut excéder 75 000 000 F.
 
+1 La totalité des engagements actifs, pris sous forme de caution, de la fondation, ne peut excéder 75 000 000 F.
 2 Les engagements actifs visés à l'alinéa 1 sont garantis par l'Etat à concurrence du même montant et sont inscrits en pied de bilan de l'Etat.
 3 Cette garantie fait l'objet d'une rémunération inscrite chaque année dans la loi établissant le budget administratif de l'Etat.
 4 Lors du bouclement annuel, l'Etat fait figurer au passif de son bilan une dette équivalent à la provision pour pertes sur cautionnement inscrite dans les comptes de la fondation.
@@ -112,7 +113,7 @@ Titre IV Dispositions finales et transitoires
 Art. 17 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 18 Compétence
-Le département de l'économie et de la santé est chargé de la mise en œuvre de la présente loi.
+Le département de l'économie et de la santé (1) est chargé de la mise en œuvre de la présente loi.
 Art. 19 Clause d'évaluation
 1 La présente loi fait l'objet d'une évaluation quatre ans après son entrée en vigueur.
 2 L'évaluation est menée par un expert externe à l'administration et mandaté par le Conseil d'Etat.
@@ -129,10 +130,17 @@ I 1 37
 
 L sur l'aide aux entreprises
 
-Modification : néant
-
 Date d'adoption
-01.12.2005
 
 Entrée en vigueur
+
+01.12.2005
+
 11.03.2006
+
+14.11.2006
+
+14.11.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (12, 18)
