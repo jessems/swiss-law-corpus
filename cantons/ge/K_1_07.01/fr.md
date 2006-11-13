@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 07.01"
 title: "Règlement d'application de la loi sur les centres d'action sociale et de santé"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/171751/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/171754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31066"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur les centres
 d'action sociale et de santé
+(RCASS)
 
 K 1 07.01
 
@@ -22,10 +23,10 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi sur les centres d'action sociale et de santé, du 21 septembre 2001,
 arrête :
 Art. 1 Autorités compétentes
-1 Le département de l'économie et de la santé (ci-après : le département) est chargé de l'application de la loi.
+1 Le département de l'économie et de la santé (1) (ci-après : le département) est chargé de l'application de la loi.
 2 A cet effet, il constitue, conformément à l'article 8 de la loi, une direction générale des centres d'action sociale et de santé (ci-après : la direction générale), qui travaille en
 collaboration avec :
-a) la commission cantonale des centres d'action sociale et de santé (ci-après : la commission);
+a) la commission cantonale des centres d'action sociale et de santé (ci‑après : la commission);
 b) les institutions et services qui offrent des prestations dans les centres (ci-après : les institutions et services prestataires), soit :
 - l'Hospice général;
 - la Fondation des services d'aide et des soins à domicile;
@@ -109,10 +110,17 @@ K 1 07.01
 
 R d'application de la loi sur les centres d'action sociale et de santé
 
-Modification : néant
-
 Date d'adoption
-31.10.2001
 
 Entrée en vigueur
+
+31.10.2001
+
 01.01.2002
+
+14.11.2006
+
+14.11.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
