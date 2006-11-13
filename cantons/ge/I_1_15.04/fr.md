@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 15.04"
 title: "Règlement sur le service de métrologie de l'office cantonal de l'inspection du commerce"
 lang: "fr"
-version: "2002-02-14"
-source: "https://www.lexfind.ch/tolv/176095/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/176096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31477"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ arrête :
 Art. 1 Généralités
 Le canton forme un seul arrondissement de vérification des poids et mesures, dirigé par un fonctionnaire assermenté, qui doit avoir subi avec succès un cours d'introduction fédéral.
 Art. 2 (1) Surveillance
-Le service de métrologie (ci-après : le service) est rattaché à l'office cantonal de l'inspection du commerce, dépendant du département de l'économie et de la santé.
+Le service de métrologie (ci-après : le service) est rattaché à l'office cantonal de l'inspection du commerce, dépendant du département de l'économie et de la santé. (2)
 Art. 3 Attributions
 1 Les attributions du service sont fixées et définies par les lois, ordonnances et règlements relatifs à la surveillance et au contrôle des poids et mesures en usage dans le commerce. (1)
-2 Toutefois, l'inspectorat des denrées alimentaires faisant partie du service du chimiste cantonal du département de l'économie et de la santé constitue le bureau de vérification de
+2 Toutefois, l'inspectorat des denrées alimentaires faisant partie du service du chimiste cantonal du département de l'économie et de la santé (2) constitue le bureau de vérification de
 métrologie pour les denrées alimentaires suivantes :
 a) pain de toute espèce;
 b) beurre en plaque;
@@ -65,6 +65,15 @@ Entrée en vigueur
 
 14.02.2002
 
+14.11.2006
+
+14.11.2006
+
 Modifications :
-1. n. : (d. : 3°-4°cons.4°-5°cons.) 3°cons.;
+
+1. n. : (d. : 3°-4°cons.
+4°-5°cons.) 3°cons.;
 n.t. : intitulé du règlement, 2°cons., 2, 3/1, 5
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 3)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
