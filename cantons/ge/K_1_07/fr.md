@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 07"
 title: "Loi sur les centres d'action sociale et de santé"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/177234/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/177237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31584"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ c) l'action sociale communautaire de proximité.
 4 L'action sociale individuelle est, en priorité, assurée par le personnel de l'Hospice général.
 5 L'action sociale communautaire de proximité est, en priorité, assurée par le personnel des communes.
 6 Les administrateurs des centres et le personnel des services d'accueil font partie du personnel de l'Etat de Genève. Ils sont placés sous l'autorité du département de l'économie et de
-la santé qui les choisit et qui est responsable de leurs activités.
+la santé(2) qui les choisit et qui est responsable de leurs activités.
 
 Chapitre II Compétences de l'Etat et des communes
 Art. 4 Compétences cantonales
@@ -53,7 +53,7 @@ b) veille à l'organisation par secteur des centres d'action sociale et de sant�
 c) contribue, par des subventions cantonales annuelles, à assurer le bon fonctionnement des services privés d'utilité publique.
 2 Après avoir pris le préavis de la commission cantonale des centres d'action sociale et de santé, le Conseil d'Etat approuve les documents et directives relatifs à la mise en œuvre de
 la présente loi.
-3 Ces documents et directives, élaborés et tenus à jour par le département de l'économie et de la santé, portent notamment sur les domaines suivants :
+3 Ces documents et directives, élaborés et tenus à jour par le département de l'économie et de la santé, (2) portent notamment sur les domaines suivants :
 a) complémentarité et coordination de l'action des services publics et privés;
 b) sectorisation géographique de l'aide sociale et de l'aide et des soins à domicile;
 c) planification financière;
@@ -89,12 +89,12 @@ personnel au conseil d'administration des Hôpitaux universitaires de Genève;
 e) 1 membre désigné par la Fédération genevoise des assureurs-maladie;
 f) 1 membre désigné par l'Association des médecins du canton de Genève;
 g) 1 représentant des services privés d'action sociale.
-3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé ou son représentant.
+3 La commission est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé (2) ou son représentant.
 4 La commission est nommée par le Conseil d'Etat pour une durée de quatre ans. Son mandat commence le 1 er mars de l'année qui suit celle du renouvellement du Grand Conseil et
 du Conseil d'Etat.
 5 La commission élit un bureau, chargé des affaires courantes, formé, outre le président, d'un vice-président, d'un secrétaire et d'un membre. Elle peut créer des groupes de travail,
 ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix consultative.
-6 Le secrétariat de la commission est assuré par le département de l'économie et de la santé.
+6 Le secrétariat de la commission est assuré par le département de l'économie et de la santé. (2)
 Art. 7 Compétences de la commission
 La commission :
 a) assiste le Conseil d'Etat dans l'élaboration et la mise en oeuvre de la politique d'action sociale et de l'aide et des soins à domicile;
@@ -104,7 +104,7 @@ d) s'assure du respect des conditions mises à l'octroi de subventions aux servi
 
 e) propose toute mesure utile à l'amélioration et au développement de l'action sociale et de l'aide et des soins à domicile.
 Art. 8 Direction
-Nommée par le Conseil d'Etat, la direction générale des centres d'action sociale et de santé dépend du département de l'économie et de la santé. Elle :
+Nommée par le Conseil d'Etat, la direction générale des centres d'action sociale et de santé dépend du département de l'économie et de la santé. (2) Elle :
 a) applique les décisions prises par le Conseil d'Etat et la commission cantonale;
 b) organise par secteur les centres d'action sociale et de santé;
 c) est responsable de l'activité des administrateurs et du personnel des services d'accueil des centres d'action sociale et de santé.
@@ -146,8 +146,11 @@ Entrée en vigueur
 01.01.2002
 
 17.12.2004
+14.11.2006
 
 01.01.2005
+14.11.2006
 
-Modification :
+Modifications :
 1. n.t. : 4/5
+2. n.t. : rectification selon 7C/1, B 2 05 (3, 4, 6, 8)
