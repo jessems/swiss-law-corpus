@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l'économie et de l'emploi"
 lang: "fr"
-version: "2006-03-11"
-source: "https://www.lexfind.ch/tolv/173250/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/173254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
 
 Loi en faveur du développement de l'économie et
 de l'emploi
+(LDévEco)
 
 I 1 36
 
@@ -56,8 +57,8 @@ Chapitre II Organisation administrative
 Art. 5 (3) Office de la promotion économique
 Missions générales
 
-1 L'office de la promotion économique (ci-après : l'office), rattaché au département de l'économie et de la santé, met en œuvre les orientations arrêtées par le Conseil d'Etat en vertu de
-l'article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises.
+1 L'office de la promotion économique (ci-après : l'office), rattaché au département de l'économie et de la santé, (4) met en œuvre les orientations arrêtées par le Conseil d'Etat en vertu
+de l'article 4 de la présente loi et veille à la cohérence des conditions-cadre appliquées aux entreprises.
 2 L'office promeut l'économie genevoise à l'intérieur et à l'extérieur du canton et développe la diversité de son tissu économique en tenant compte des impératifs liés au développement
 durable, notamment en :
 a) favorisant la création de nouvelles entreprises dans le canton;
@@ -93,8 +94,8 @@ c) 7 experts concernés par la problématique du développement économique dont
 personnes en fonction des objets qu'il aborde.
 Périodicité
 
-5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d'Etat chargé du département l'économie et de la santé ou du suppléant qu'il
-désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d'un ordre du jour qu'ils proposent.
+5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d'Etat chargé du département de l'économie et de la santé (4) ou du suppléant
+qu'il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d'un ordre du jour qu'ils proposent.
 Art. 7 Information
 1 Chaque année, le Conseil d'Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l'évolution globale de l'économie du canton;
@@ -103,6 +104,7 @@ c) la mise en œuvre des mesures prévues par la présente loi.
 2 Ce rapport contient en annexe les rapports d'activité de chaque organisme d'aide aux entreprises subventionné par l'Etat.
 3 Une fois par législature, le Conseil d'Etat confie à l'Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
 concertation avec le conseil.
+
 4 Le Conseil d'Etat prend les mesures propices à assurer les bases statistiques nécessaires à l'évaluation de la promotion économique.
 
 Chapitre III(3) Aides aux entreprises
@@ -111,8 +113,7 @@ Art. 8 (3) Missions de l'office
 privée, financière ou non.
 2 L'office effectue une première analyse des dossiers d'entreprise et des projets qui lui sont soumis puis les adresse aux organismes d'aide compétents.
 3 L'office favorise le suivi des dossiers pour lesquels il est intervenu auprès des organismes compétents et s'assure d'une bonne coordination des aides.
-Art. 9 (3)
-Art. 10(3)
+[Art. 9, 10](3)
 
 Chapitre IV Autres mesures
 Art. 11 Allégements fiscaux
@@ -136,7 +137,7 @@ exprimés par les entreprises.
 Art. 15 Aides fédérales
 L'Etat sollicite les aides fédérales en matière de promotion économique, de recherche et de développement et les coordonne avec les mesures prévues par la présente loi.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 16 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 17 Entrée en vigueur
@@ -161,12 +162,15 @@ Entrée en vigueur
 28.02.2003
 02.12.2004
 01.12.2005
+14.11.2006
 
 08.05.2003
 01.03.2005
 11.03.2006
+14.11.2006
 
 Modifications :
 1. n.t. : 9
 2. n. : 5/2e
-3. n.t. :5, chap. III, 8; a. :9, 10
+3. n.t. : 5, chap. III, 8; a. : 9, 10
+4. n.t. : rectification selon 7C/1, B 2 05 (5, 6)
