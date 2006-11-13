@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures de fermeture des magasins"
 lang: "fr"
-version: "2002-12-01"
-source: "https://www.lexfind.ch/tolv/169571/fr"
+version: "2006-11-14"
+source: "https://www.lexfind.ch/tolv/169572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Section 1(7) Champ d'application, autorité compétente et définitions
 Art. 1 Champ d'application
 La présente loi s'applique à tous les magasins sis sur le territoire du canton de Genève.
 Art. 2 Autorité compétente
-Le département de l'économie et de la santé (ci-après : département) est chargé de l'application de la présente loi.
+Le département de l'économie et de la santé (13) (ci-après : département) est chargé de l'application de la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -86,7 +86,7 @@ la seule clientèle de l'hôtel;
 Défilés de mode et nouveaux modèles
 
 b) les magasins qui désirent organiser des défilés de mode ou des présentations de nouveaux modèles, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes;
-Inaugurations - Anniversaires
+Inaugurations – Anniversaires
 
 c) les magasins qui procèdent à une inauguration ou fêtent un anniversaire, à la condition qu'il ne soit pratiqué ni vente ni prise de commandes;
 Librairies
@@ -112,7 +112,7 @@ possibilité de terminer le travail à 19 h.
 Art. 11 Boulangeries, pâtisseries et confiseries
 Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu'à 19 h.
 Art. 12(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé.
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé. (13)
 Art. 13(12)
 
 Section 3(9) Fermeture retardée
@@ -139,7 +139,7 @@ professionnelles intéressées.
 
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé.
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d'un statut spécial et sont placées sous la surveillance du département de l'économie et de la santé. (13)
 Art. 20(7) Magasins sis dans le voisinage d'un établissement hospitalier
 L'obligation de fermeture le dimanche et les jours fériés légaux n'est pas imposée entre 10 h et 15 h 30 aux magasins de fleurs sis aux abords immédiats d'un établissement hospitalier.
 Art. 21 Magasins de fleurs
@@ -174,8 +174,8 @@ fermeture de manière que cette indication soit clairement visible de l'extérie
 Art. 29(7) Obligation de renseigner
 L'exploitant du magasin est tenu de fournir au département tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin
 peut être exigée.
-Art. 30 Contrôle
 
+Art. 30 Contrôle
 Tout exploitant, gérant ou mandataire responsable d'un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l'exécution de la présente loi et de
 son règlement, au département ou aux agents désignés par lui à cet effet.
 Art. 31 Collaboration
@@ -250,12 +250,17 @@ Entrée en vigueur
 01.01.2000
 01.12.2002
 
+14.11.2006
+
+14.11.2006
+
 Modifications :
 1. n.t. : 33
 2. n.t. : 33
 3. n.t. : dénomination du département (2)
 4. n. : 14/2, 18/2
-5. n. : (d. : 4/f-g4/g-h) 4/f, 31A;
+5. n. : (d. : 4/f-g
+4/g-h) 4/f, 31A;
 n.t. : 4/e, 8/1, 12, 14, 16, 18-19, 22/2, 24
 6. n.t. : 4/e
 7. n. : section 1 du chap. I, 3A-3B,
@@ -270,3 +275,6 @@ n.t. : 9/1, section 3 du chap. II, 14, 15
 12. n. : 6;
 n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18;
 a. : 13
+13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
