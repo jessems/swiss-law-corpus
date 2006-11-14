@@ -4,8 +4,8 @@ sr: "951.931"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922"
 title: "Ordonnance du 10 juin 1996 sur l'aide en faveur des zones économiques en redéploiement"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1922_1922_1922-20050201-fr-pdf-a.pdf"
+version: "2006-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922/20061115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1922_1922_1922-20061115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en redéploiement
 
 951.931
 
-du 10 juin 1996 (Etat le 21 décembre 2004)
+du 10 juin 1996 (Etat le 7 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3 et 10 de l’arrêté fédéral du 6 octobre 1995 en faveur des zones
@@ -83,10 +83,10 @@ Crédit
 
 Conditions d’octroi de l’aide fédérale
 
-1 Les cautionnements, les contributions au service de l’intérêt et les allégements fis-
+1 Les cautionnements et les allégements fiscaux sont accordés aux entreprises indus-
 
-caux sont accordés aux entreprises industrielles et aux entreprises de services matériellement et économiquement proches de la production (entreprises de services proches de la production) à la condition que le projet permette dans l’entreprise, chez
-ses fournisseurs ou chez ses partenaires:5
+trielles et aux entreprises de services proches de la production à la condition que le
+projet permette dans l’entreprise, chez ses fournisseurs ou chez ses partenaires: 5
 a.
 
 de créer de nouveaux emplois, ou
@@ -97,58 +97,45 @@ de maintenir des emplois existants en les adaptant aux exigences nouvelles.
 
 2 Pour bénéficier de l’aide fédérale, les entreprises de services proches de la produc-
 
-tion doivent faire la preuve d’un haut degré d’innovation, d’une valeur ajoutée élevée et d’un marché qui s’étend au-delà de la zone.
+tion doivent faire la preuve d’un haut degré d’innovation, d’une valeur ajoutée
+élevée et d’un marché qui s’étend au-delà de la zone.
 3 Les projets de rationalisation tendant exclusivement à réduire le nombre d’emplois
 ne peuvent faire l’objet d’une aide fédérale.
 
 4 Les aides financières interentreprises sont accordées aux institutions ou pour des
 
 projets qui contribuent à la création et au développement des entreprises ou qui permettent d’accroître leur compétitivité.6
-Art. 4
+Cautionnements
 
-Cautionnements et contributions au service de l’intérêt
+Art. 47
+1 Les
 
-1 Les cautionnements et les contributions au service de l’intérêt ne sont accordés que
+cautionnements ne sont accordés que pour des crédits d’investissement à
+moyen et long terme nécessaires à l’exécution d’un projet. Entrent notamment en
+ligne de compte les crédits pour l’acquisition de machines, d’installations, d’outillage, d’appareils, de brevets, de licences et d’immeubles, ainsi que les crédits de
+construction.
 
-pour des crédits d’investissement à moyen et long terme nécessaires à l’exécution
-d’un projet. Entrent notamment en ligne de compte les crédits pour l’acquisition de
-machines, d’installations, d’outillage, d’appareils, de brevets, de licences et d’immeubles, ainsi que les crédits de construction.
-2 Les cautionnements et les contributions au service de l’intérêt sont accordés pour
-
-un tiers au plus du coût total du projet.
-3 Les contributions au service de l’intérêt ne sont accordées qu’aux projets qui pré-
-
-sentent un degré d’innovation élevé et qui revêtent une importance particulière pour
-le redéploiement de la zone économique. Les contributions au service de l’intérêt
-sont attribuées sur des crédits s’élevant à 5 millions de francs au plus.
-4 Sont comprises dans le coût total, outre les dépenses d’investissements, les autres
+2 Les cautionnements sont accordés pour un tiers au plus du coût total du projet.
+3 Sont comprises dans le coût total, outre les dépenses d’investissements, les autres
 
 dépenses concernant directement le projet, telles que les frais de personnel et de
 matériel. Ne sont pas pris en compte les frais d’exploitation afférents à la production
-ultérieure à la série initiale.7
-
-5
-6
-7
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5113).
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
-
-Zones économiques en redéploiement. Aide
-
+ultérieure à la série initiale.
 Art. 4a8
-
-951.931
 
 Allégements fiscaux
 
 1 L’importance d’un projet pour l’économie régionale donnant droit à un allégement
 
 fiscal se détermine notamment en fonction des critères suivants:
+
+5
+6
+7
+8
+
+2
+
 a.
 
 le nombre d’emplois créés dans la zone économique en redéploiement;
@@ -156,6 +143,16 @@ le nombre d’emplois créés dans la zone économique en redéploiement;
 b.
 
 l’ampleur des investissements planifiés dans la zone économique en redéploiement;
+
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4305).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4305).
+Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5113).
+
+Zones économiques en redéploiement. Aide
+
+951.931
 
 c.
 
@@ -183,38 +180,23 @@ Aides financières interentreprises
 
 œuvre de projets interentreprises. Elles ne peuvent en principe être utilisées pour les
 investissements et les frais de construction.
-2 Les projets doivent profiter à un grand nombre d’entreprises. Ceux dont les promo-
+2 Les
 
-teurs et les effets attendus dépassent la zone ou la région sont prioritaires.
+projets doivent profiter à un grand nombre d’entreprises. Ceux dont les
+promoteurs et les effets attendus dépassent la zone ou la région sont prioritaires.
+
 3 Aucune aide financière interentreprises n’est accordée pour des projets qui ressor-
 
 tent des tâches normales des cantons ou des communes.
 4 Les contributions non financières des cantons sont prises en compte à hauteur de
 
-50 % dans la participation cantonale à condition qu’elles soient chiffrables avec précision.10
-5 Les aides financières interentreprises peuvent également être accordées à des ins-
-
-titutions et pour des projets qui déploient leur activité ou leurs effets dans des
+50 % dans la participation cantonale à condition qu’elles soient chiffrables avec
+précision.10
+5 Les aides financières interentreprises peuvent également être accordées à des
+institutions et pour des projets qui déploient leur activité ou leurs effets dans des
 régions particulièrement touchées par les répercussions régionales négatives de la
 libéralisation dans le domaine des infrastructures. Ces régions sont mentionnées en
 annexe.
-
-8
-9
-10
-
-Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5113).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5113).
-
-3
-
-951.931
-
-Crédit
-
 6 Les contributions financières d’institutions de droit public sont assimilées aux
 
 contributions financières cantonales; les subventions fédérales ne sont pas prises en
@@ -223,10 +205,29 @@ Art. 6
 
 Requêtes
 
-1 Seront joints à la requête, adressée au canton concerné en vue d’obtenir les cau-
+1 Sont joints à la requête, adressée au canton concerné en vue d’obtenir les caution-
 
-tionnements, les contributions au service de l’intérêt ou les allégements fiscaux, tous
-les documents nécessaires à l’octroi du crédit par la banque et, de plus:
+nements ou les allégements fiscaux, tous les documents nécessaires à l’octroi du
+crédit par la banque et, de plus: 12
+
+9
+10
+11
+12
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5113).
+Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5113).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4305).
+
+3
+
+951.931
+
+Crédit
+
 a.
 
 la preuve, par le requérant, que le projet en question remplit les conditions
@@ -245,30 +246,21 @@ les contrats ou les engagements de la banque concernant l’octroi des crédits.
 2 Si elle porte uniquement sur un allégement fiscal, la requête comprendra un plan
 
 d’affaires accompagné d’une évaluation effectuée par une banque ou par un expert
-indépendant.12
+indépendant.13
 Art. 7
 
 Proposition du canton
 
 1 Si le canton approuve la requête en tout ou partie, il transmet le dossier complet au
 
-Secrétariat d’Etat à l’économie13 en y joignant ses décisions et propositions.
+Secrétariat d’Etat à l’économie14 en y joignant ses décisions et propositions.
 2 En cas de demande d’allégement fiscal, le canton:
-
-11
-12
-13
-
-14
-15
-
-4
 
 a.
 
 confirme au Secrétariat d’Etat à l’économie sa décision conformément à
 l’art. 23, al. 3, de la loi fédérale du 14 décembre 1990 sur l’harmonisation
-des impôts directs des cantons et des communes (LHID)14;
+des impôts directs des cantons et des communes (LHID)15;
 
 b.
 
@@ -278,28 +270,15 @@ l’appréciation de la requête selon l’art. 4a, al. 1, et
 c.
 
 s’assure que le plan d’affaires selon l’art. 6, al. 2, comprend une estimation
-des économies d’impôt réalisables.15
+des économies d’impôt réalisables.16
 
-Introduit par le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5113).
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 29 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
-tout le présent texte.
-RS 642.14
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033). Nouvelle teneur selon
-le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005 (RO 2004 5113).
-
-Zones économiques en redéploiement. Aide
-
-Art. 8
-
-951.931
+Art. 817
 
 Décision du département
 
 Le département peut approuver la requête en tout ou partie. Il peut assortir l’octroi
-des cautionnements, des contributions au service de l’intérêt et des allégements fiscaux de conditions et charges propres à assurer le bon déroulement du projet.
+des cautionnements et des allégements fiscaux de conditions et charges propres à
+assurer le bon déroulement du projet.
 Art. 9
 
 Surveillance
@@ -309,31 +288,49 @@ Surveillance
 de l’aide fédérale.
 2 Le canton informe annuellement le Secrétariat d’Etat à l’économie du montant des
 
-bénéfices nets imposables pour lesquels il n’a pas prélevé l’impôt fédéral direct.16
-Art. 9a17
+bénéfices nets imposables pour lesquels il n’a pas prélevé l’impôt fédéral direct.18
 
-Versement des contributions au service de l’intérêt
+13
+14
 
-1 Les contributions au service de l’intérêt sont versées sous la forme d’une contri-
+15
+16
+17
+18
 
-bution unique et forfaitaire si le crédit ne dépasse pas 400 000 francs.
-2 Si le crédit dépasse 400 000 francs, les contributions sont versées par tranches
+4
 
-annuelles.
-3 A moins que les contrats n’en disposent autrement, ces principes s’appliquent aux
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 29 de l’O du 17 nov. 1999, en vigueur
+depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
+tout le présent texte.
+RS 642.14
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033). Nouvelle teneur selon
+le ch. I de l’O du 24 nov. 2004, en vigueur depuis le 1er fév. 2005 (RO 2004 5113).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006 (RO 2006 4305).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
 
-décisions prises avant le 1er juillet 2001.
+Zones économiques en redéploiement. Aide
+
+Art. 9a19
+
+951.931
+
+Disposition transitoire
+
+Si les contributions au service de l’intérêt sont versées par tranches annuelles selon
+l’ancien droit, la part de la Confédération peut être versée sous la forme d’une
+contribution unique et forfaitaire.
 Art. 10
 
 Entrée en vigueur et durée de validité
 
 La présente ordonnance entre en vigueur le 1er juillet 1996 et a effet jusqu’à l’expiration de la validité de l’arrêté fédéral.
 
-16
-17
+19
 
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033). Nouvelle teneur selon le
+ch. I de l’O du 18 oct. 2006 (RO 2006 4305).
 
 5
 
@@ -341,13 +338,13 @@ Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2001 3033).
 
 Crédit
 
-Annexe18
+Annexe20
 (art. 5, al. 5)
 Les régions particulièrement touchées par les répercussions régionales négatives de
 la libéralisation dans le domaine des infrastructures sont:
 
-18
-19
+20
+21
 
 6
 
@@ -358,7 +355,7 @@ Valais et du Jura,
 
 –
 
-les régions de montagne19 des cantons de Fribourg et de Neuchâtel
+les régions de montagne21 des cantons de Fribourg et de Neuchâtel
 
 –
 
