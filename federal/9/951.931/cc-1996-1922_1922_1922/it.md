@@ -4,8 +4,8 @@ sr: "951.931"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922"
 title: "Ordinanza del 10 giugno 1996 sull'aiuto in favore delle zone di rilancio economico"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1922_1922_1922-20050201-it-pdf-a.pdf"
+version: "2006-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1922_1922_1922/20061115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1922_1922_1922-20061115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’aiuto in favore delle zone di rilancio economico
 
 951.931
 
-del 10 giugno 1996 (Stato 21 dicembre 2004)
+del 10 giugno 1996 (Stato 7 novembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3 e 10 del decreto federale del 6 ottobre 19951 in favore
@@ -81,12 +81,10 @@ Credito
 
 Condizioni per la concessione dell’aiuto federale
 
-1 Le fideiussioni, i contributi al servizio dell’interesse e le agevolazioni fiscali sono
+1 Le fideiussioni e le agevolazioni fiscali sono concesse solo per progetti di imprese
 
-concessi solo per progetti di imprese industriali o di imprese di prestazione di servizi
-materialmente ed economicamente affini alla produzione (imprese di prestazione di
-servizi affini alla produzione) che consentono all’impresa stessa o ai suoi fornitori o
-partner di:5
+industriali e di imprese di prestazione di servizi affini alla produzione che consentono
+all’impresa stessa o ai suoi fornitori o partner di:5
 a.
 
 creare nuovi impieghi; o
@@ -106,28 +104,21 @@ numero di impieghi non possono essere oggetto di un aiuto federale.
 
 buiscono a istituire o a sviluppare imprese o che permettono di potenziare la loro
 competitività.6
-Art. 4
+Fideiussioni
 
-Fideiussioni e contributi al servizio dell’interesse
+Art. 47
 
-1 Le fideiussioni e i contributi al servizio dell’interesse sono concessi solo per i crediti
+1 Le fideiussioni sono concesse solo per i crediti d’investimento a medio e lungo
 
-d’investimento a medio e lungo termine necessari per l’esecuzione di un progetto, in
-particolare per l’acquisto di macchine, impianti, apparecchi, brevetti, licenze e
-immobili, come pure per i crediti di costruzione.
-2 Le fideiussioni e i contributi al servizio dell’interesse sono concessi al massimo per
+termine necessari per l’esecuzione di un progetto, in particolare per l’acquisto di
+macchine, impianti, apparecchi, brevetti, licenze e immobili, come pure per i crediti di
+costruzione.
+2 Le fideiussioni sono concesse al massimo per un terzo del costo totale di un progetto.
+3 Sono comprese nei costi globali, oltre alle spese d’investimento, le altre spese
 
-un terzo del costo totale di un progetto.
-3 I contributi al servizio dell’interesse sono concessi solo per progetti che dimostrano
-
-un elevato grado d’innovazione e che rivestono un’importanza particolare per il
-rilancio economico della zona. I contributi al servizio dell’interesse sono concessi su
-crediti di 5 milioni di franchi al massimo.
-4 Sono comprese nei costi globali, oltre alle spese d’investimento, le altre spese con-
-
-cernenti direttamente il progetto, come le spese per il personale e il materiale. Non
+concernenti direttamente il progetto, come le spese per il personale e il materiale. Non
 sono considerate, per il calcolo dei costi globali, le spese di gestione relative alla
-produzione successiva alla serie iniziale.7
+produzione successiva alla serie iniziale.
 Art. 4a8
 
 Agevolazioni fiscali
@@ -136,22 +127,13 @@ Agevolazioni fiscali
 
 la concessione di agevolazioni fiscali, è valutata segnatamente in base ai criteri
 seguenti:
+
 5
 6
 7
 8
 
 2
-
-Nuovo testo giusta il n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005
-(RU 2004 5113).
-Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001 (RU 2001 3033).
-Introdotto dal n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005 (RU 2004 5113).
-
-Zone di rilancio economico. Aiuto
-
-951.931
 
 a.
 
@@ -169,6 +151,15 @@ d.
 
 collaborazione con istituti di ricerca e di formazione che abbiano un legame
 diretto con il progetto pianificato.
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4305).
+Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4305).
+Introdotto dal n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005 (RU 2004 5113).
+
+Zone di rilancio economico. Aiuto
+
+951.931
 
 2 Se il richiedente è un’impresa di prestazione di servizi affine alla produzione e i suoi
 
@@ -204,24 +195,15 @@ Art. 6
 
 Domande
 
-1 Alle domande, da presentare al Cantone interessato per ottenere le fideiussioni, i
+1 Alle domande da presentare al Cantone interessato per ottenere le fideiussioni o le
 
-contributi al servizio dell’interesse o le agevolazioni fiscali, devono essere allegati i
-documenti necessari per la concessione di un credito da parte della banca come pure:
+agevolazioni fiscali, devono essere allegati i documenti necessari per la concessione
+di un credito da parte della banca come pure:12
+
 9
 10
 11
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001 (RU 2001 3033).
-Nuovo testo giusta il n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005
-(RU 2004 5113).
-Introdotto dal n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005 (RU 2004 5113).
-
-3
-
-951.931
-
-Credito
+12
 
 a.
 
@@ -236,59 +218,78 @@ della situazione finanziaria del suo promotore;
 c.
 
 i contratti o le garanzie della banca concernenti la concessione del credito.
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001 (RU 2001 3033).
+Nuovo testo giusta il n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005
+(RU 2004 5113).
+Introdotto dal n. I dell’O del 24 nov. 2001, in vigore dal 1° feb. 2005 (RU 2004 5113).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4305).
+
+3
+
+951.931
+
+Credito
 
 2 Se riguarda esclusivamente un’agevolazione fiscale, la domanda deve contenere un
 
 piano aziendale corredato da una valutazione svolta da una banca o da un perito
-indipendente.12
+indipendente.13
 Art. 7
 
 Proposta del Cantone
 
 1 Se il Cantone approva completamente o in parte la domanda, trasmette tutta la
 
-documentazione al Segretariato di Stato dell’economia (Seco)13, allegando le sue
+documentazione al Segretariato di Stato dell’economia (SECO)14, allegando le sue
 decisioni e proposte.
 2 In caso di domanda di agevolazione fiscale, il Cantone:
 
 a.
 
-conferma al Seco la conformità della sua decisione con l’articolo 23 capoverso 3 della legge federale del 14 dicembre 199014 sull’armonizzazione delle
+conferma al SECO la conformità della sua decisione con l’articolo 23 capoverso 3 della legge federale del 14 dicembre 199015 sull’armonizzazione delle
 imposte dirette dei Cantoni e dei Comuni (LAID);
 
 b.
 
-fornisce al Seco le informazioni necessarie alla valutazione della domanda
+fornisce al SECO le informazioni necessarie alla valutazione della domanda
 secondo l’articolo 4a capoverso 1, e
 
 c.
 
 si assicura che il piano aziendale di cui all’articolo 6 capoverso 2 comprenda
-una stima del risparmio fiscale realizzabile.15
+una stima del risparmio fiscale realizzabile.16
 
-Art. 8
+Art. 817
 
 Decisione del Dipartimento
 
 Il Dipartimento può approvare la domanda completamente o in parte. Può subordinare
-la concessione delle fideiussioni, dei contributi al servizio dell’interesse e delle
-agevolazioni fiscali a condizioni e oneri intese a garantire il buon funzionamento
-dell’esecuzione del progetto.
+la concessione delle fideiussioni e delle agevolazioni fiscali a condizioni e oneri intesi
+a garantire il buon funzionamento del progetto.
 Art. 9
 
 Sorveglianza
 
-1 Il Seco sorveglia l’utilizzazione dell’aiuto federale concesso.
-2 Il Cantone comunica annualmente al Seco l’importo degli utili netti imponibili per i
+1 Il SECO sorveglia l’utilizzazione dell’aiuto federale concesso.
+2 Il Cantone comunica annualmente al SECO l’importo degli utili netti imponibili per
+i quali non è stata riscossa l’imposta federale diretta.18
 
-quali non è stata riscossa l’imposta federale diretta.16
+Art. 9a19
 
-12
+Disciplinamento transitorio
+
+Per i contributi al servizio dell’interesse erogati in rate annuali secondo il diritto
+previgente, la quota federale può essere versata sotto forma di contributo unico e
+forfettario.
+
 13
-
 14
+
 15
 16
+17
+18
+19
 
 4
 
@@ -299,35 +300,21 @@ testo.
 RS 642.14
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033). Nuovo testo giusta il n. I dell’O
 del 24 nov. 2001, in vigore dal 1° feb. 2005 (RU 2004 5113).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006 (RU 2006 4305).
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033).
+Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033). Nuovo testo giusta il n. I dell’O
+del 18 ott. 2006 (RU 2006 4305).
 
 Zone di rilancio economico. Aiuto
 
-Art. 9a17
+Art. 10
 
 951.931
-
-Pagamento dei contributi al servizio dell’interesse
-
-1 I contributi al servizio dell’interesse sono versati sotto forma di contributo unico e
-
-forfettario se il credito non supera l’importo di 400 000 franchi.
-2 Se il credito supera l’importo di 400 000 franchi, la prestazione è versata in rate
-
-annuali.
-3 Per quanto i contratti non dispongano altrimenti, queste disposizioni sono applicabili
-
-anche alle decisioni adottate prima del 1° luglio 2001.
-Art. 10
 
 Entrata in vigore e durata di validità
 
 La presente ordinanza entra in vigore il 1° luglio 1996 e ha effetto sino alla scadenza
 del decreto federale.
-
-17
-
-Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033).
 
 5
 
@@ -335,13 +322,13 @@ Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2001 3033).
 
 Credito
 
-Allegato18
+Allegato20
 (art. 5 cpv. 5)
 Le regioni particolarmente colpite dalle ripercussioni negative della liberalizzazione
 nell’ambito delle infrastrutture sono:
 
-18
-19
+20
+21
 
 6
 
@@ -351,7 +338,7 @@ i Cantoni di Uri, Soletta, Ticino, Grigioni, San Gallo, Vallese e Giura,
 
 –
 
-le regioni montane19 dei Cantoni di Friburgo e Neuchâtel,
+le regioni montane21 dei Cantoni di Friburgo e Neuchâtel,
 
 –
 
