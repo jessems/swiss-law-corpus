@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2004-05-27"
-source: "https://www.lexfind.ch/tolv/172236/fr"
+version: "2006-11-16"
+source: "https://www.lexfind.ch/tolv/172237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -26,14 +26,14 @@ arrête :
 
 Chapitre I Organe d'exécution
 Section 1 Autorité compétente
-Art. 1 (11) Département des constructions et des technologies de l'information
-Le département des constructions et des technologies de l'information (ci-après : département) est chargé de l'application de la loi sur la protection des monuments, de la nature et des
-sites, du 4 juin 1976 (ci-après : loi), sous réserve des attributions conférées :(12)
-a) au département du territoire; (12)
+Art. 1 (11) Département des constructions et des technologies de l'information (17)
+Le département des constructions et des technologies de l'information (17) (ci-après : département) est chargé de l'application de la loi sur la protection des monuments, de la nature et
+des sites, du 4 juin 1976 (ci-après : loi), sous réserve des attributions conférées :(12)
+a) au département du territoire; (17)
 b) aux personnes chargées de tâches spéciales,
 par le présent règlement.
-Art. 2 Département du territoire
-Le département du territoire est chargé de l'application : (12)
+Art. 2 Département du territoire(17)
+Le département du territoire (17) est chargé de l'application : (12)
 a) des dispositions édictées par le Conseil d'Etat, en exécution de l'article 36 de la loi, concernant :
 1° les arbres, boqueteaux ou haies vives (al. 2, lettre a);
 2° la modification ou la suppression d'étangs, de marais, ruisseaux et anciens lits de cours d'eau (al. 2, lettre b, 2 e partie);
@@ -99,7 +99,6 @@ Art. 8 Rapport annuel
 La commission établit chaque année, à l'intention du Conseil d'Etat, un rapport sur son activité durant l'exercice écoulé.
 
 Section 3 Tâches spéciales
-
 Art. 9 Archéologue cantonal
 1 Le Conseil d'Etat désigne la personne qui exerce la fonction et porte le titre d'archéologue cantonal. Il est membre de droit de la commission. Le service d'archéologie relève de sa
 responsabilité.(8)
@@ -115,13 +114,13 @@ Art. 10 Historien des monuments
 2 Il a principalement pour mission :
 a) d'établir, en procédant spécialement à des recherches, une documentation scientifique sur des immeubles et meubles présentant un intérêt historique;
 b) de collaborer, avec le département, à la constitution et au classement des archives et de la documentation.
-Art. 11 Conservateur des monuments
-1 Le Conseil d'Etat désigne la personne qui exerce la fonction et porte le titre de conservateur des monuments. Le conservateur est membre de droit de la commission. (13)
-2 Il a principalement pour mission :
-a) de contrôler régulièrement le bon état de conservation des immeubles et meubles classés;
-b) de surveiller les travaux concernant les immeubles et meubles classés, ou recensés en valeur de classement; (13)
-c) d'ordonner, en application de l'article 5 de la loi, à titre provisionnel, les mesures conservatoires nécessaires pour assurer la protection des immeubles présentant un intérêt
-historique, artistique, scientifique ou éducatif.(6)
+Art. 11 Conservateur des monuments (18)
+1 Le directeur du patrimoine et des sites exerce la fonction et porte le titre de conservateur des monuments. En cette qualité, il est membre de droit de la commission.
+2 Le conservateur des monuments a principalement pour mission de :
+a) contrôler régulièrement le bon état de conservation des immeubles et meubles classés;
+b) surveiller les travaux concernant les immeubles et meubles classés, ou recensés en valeur de classement;
+c) ordonner, en application de l'article 5 de la loi, à titre provisionnel, les mesures conservatoires nécessaires pour assurer la protection des immeubles présentant un intérêt
+historique, artistique, scientifique ou éducatif.
 Art. 12 Mesures conservatoires
 1 Les mesures conservatoires ordonnées, à titre provisionnel, en application des articles 5 ou 32 de la loi, font l'objet d'un rapport au département dans le plus bref délai.
 2 Sur préavis de la commission, le département statue sans tarder sur le maintien ou la levée des mesures ordonnées.
@@ -177,8 +176,8 @@ Art. 23(1) Arrêté
 2 Le refus de classement est pareillement notifié aux parties et publié dans la Feuille d'avis officielle.
 Art. 24 Travaux
 1 L'exécution de travaux sur un immeuble ou meuble classé est subordonnée à l'autorisation du Conseil d'Etat. Le département peut cependant autoriser des travaux d'importance
-secondaire qui, sans modifier l'aspect de l'immeuble ou du meuble, sont nécessaires à sa conservation.
 
+secondaire qui, sans modifier l'aspect de l'immeuble ou du meuble, sont nécessaires à sa conservation.
 2 Une requête doit être adressée à cet effet au département, accompagnée d'un descriptif indiquant de manière suffisamment précise la nature et l'importance des travaux projetés. Le
 cas échéant, elle mentionne l'autorisation de construire requise.
 3 D'office ou à sa demande, le requérant est convoqué par le département pour commenter son projet en présence d'un ou plusieurs membres délégués de la commission.
@@ -207,7 +206,7 @@ naturelles.
 
 Section 5 Plan de site
 Art. 31 Département
-1 La procédure d'adoption d'un plan de site est conduite par le département, à l'exception des cas où le département du territoire est compétent à teneur de l'article 2, lettre b. (12)
+1 La procédure d'adoption d'un plan de site est conduite par le département, à l'exception des cas où le département du territoire (17) est compétent à teneur de l'article 2, lettre b. (12)
 2 Lorsque le périmètre englobe à la fois des terrains compris dans la cinquième zone agricole ou la zone des bois et forêts et dans une autre zone, le département dirige la procédure.
 3 Dans tous les cas, les 2 départements se consultent réciproquement.
 Art. 32 Enquête publique
@@ -261,8 +260,8 @@ Art. 39 Compte rendu
 Les opérations concernant ce fonds figurent chaque année au rapport de gestion du Conseil d'Etat.
 
 Section 6A (15) Subvention à la restauration de bâtiments à vocation d'habitation
-Art. 39A(15) Affectation
 
+Art. 39A(15) Affectation
 Le crédit ouvert au titre de subvention cantonale est mis à la disposition du département pour encourager la restauration et/ou la réhabilitation de bâtiments à vocation d'habitation
 dignes d'intérêt au sens de l'article 42C de la loi.
 Art. 39B(15) Commission d'attribution
@@ -316,7 +315,7 @@ Intitulé
 
 L 4 05.01
 
-R général d'exécution de la loi sur la protection des monuments, de la nature et des sites
+R général d’exécution de la loi sur la protection des monuments, de la nature et des sites
 
 Date d'adoption
 
@@ -362,11 +361,15 @@ Entrée en vigueur
 21.08.2001
 20.11.2002
 19.05.2004
+28.02.2006
+08.11.2006
 
 01.07.2001
 01.09.2001
 28.11.2002
 27.05.2004
+28.02.2006
+16.11.2006
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -375,7 +378,8 @@ Modifications :
 4. n.t. : dénomination du département (1/a,
 2 phr. 1, 31/1)
 5. n.t. : 3/1
-6. n. : 5/3, ( d. : 11/2b11/2c) 11/2b;
+6. n. : 5/3, ( d. : 11/2b
+11/2c) 11/2b;
 n.t. : 5/2n, 6/1
 7. n. : 26A
 8. n. : 11/3; n.t. : 9/1, 11/1
@@ -389,3 +393,7 @@ a. : 5/2f, 5/2i phr. 2, 20/2
 14. n. : 2/d
 15. n. : section 6A du chap. II, 39A-39F
 16. n. : 38A; n.t. : 39D/4
+17. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 31)
+18. n.t. : 11
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
