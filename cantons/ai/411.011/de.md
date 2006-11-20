@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2006-08-14"
-source: "https://www.lexfind.ch/tolv/187561/de"
+version: "2006-11-21"
+source: "https://www.lexfind.ch/tolv/187562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -42,10 +42,9 @@ Art. 2
 1
 
 Für die Lehrkräfte gelten nach Kategorie und Stufen unterteilte Besoldungsskalen.
-Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die
-Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier
-Arbeitszeit sowie die Verhältnisse in den übrigen, namentlich in den benachbarten
-Kantonen, berücksichtigt.
+Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit
+sowie die Verhältnisse in den übrigen, namentlich in den benachbarten Kantonen,
+berücksichtigt.
 2
 
 Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
@@ -53,7 +52,7 @@ Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachho
 
 Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
 
-1 Mit Revisionen vom 16. Mai 2006 und 14. August 2006.
+1 Mit Revisionen vom 16. Mai 2006, 14. August 2006 und 21. November 2006.
 2 Ingress abgeändert durch StKB vom 14. August 2006.
 
 Besoldung
@@ -473,7 +472,8 @@ Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülerges
 Schulbehörden und den schulischen Diensten;
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
-Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
+Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in
+Arbeitsgruppen;
 Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach der
 Unterrichtszeit;
 Die durch das Schulamt organisierte, obligatorische Weiterbildung.
@@ -530,14 +530,15 @@ Praktikumsleitung
 Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf hiezu der
 vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigungen.
 C. Pensionierung
-Art. 27
+Art. 272
 
 Ordentlicher
 Übertritt
 
-Der ordentliche Übertritt in den Ruhestand erfolgt auf das Ende des Schulsemesters, in dem die Lehrkraft das 65. Altersjahr erreicht.
+Der ordentliche Übertritt in den Ruhestand erfolgt auf das Ende des Schulsemesters, in dem die Lehrkraft das AHV-Alter erreicht.
 
 1 Eingefügt durch StKB vom 16. Mai 2006
+2 Abgeändert durch StKB vom 21. November 2006.
 
 Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 9
