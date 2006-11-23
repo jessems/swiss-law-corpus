@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2006-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20060629/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20060629-fr-pdf-a.pdf"
+version: "2006-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20061124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20061124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 11 juillet 2006)
+du 28 juin 2006 (Etat le 28 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -38,7 +38,8 @@ visées par le gel des avoirs ou de mettre à leur disposition, directement ou i
 
 consulté les offices compétents du Département fédéral des affaires étrangères et du
 Département fédéral des finances, autoriser des versements prélevés sur des comptes
-bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.
+bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de
+rigueur.
 Art. 2
 
 Définitions
@@ -89,11 +90,12 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées dans l’annexe 2.
-2 L’Office fédéral des migrations (ODM) peut accorder des exceptions pour des mo-
+2 L’Office fédéral des migrations (ODM) peut accorder des exceptions pour des
 
-tifs humanitaires avérés, lorsque la personne se déplace pour assister à des réunions
-d’organismes internationaux, à des conférences internationales ou pour mener un
-dialogue politique concernant le Bélarus ou si la protection d’intérêts suisses l’exige.
+motifs humanitaires avérés, lorsque la personne se déplace pour assister à des
+réunions d’organismes internationaux, à des conférences internationales ou pour
+mener un dialogue politique concernant le Bélarus ou si la protection d’intérêts
+suisses l’exige.
 
 Section 2
 
@@ -144,9 +146,9 @@ LEmb.
 viole les dispositions de l’art. 5 est puni conformément à l’art. 10
 
 LEmb.
-3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut or-
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
 
-donner des saisies ou des confiscations.
+ordonner des saisies ou des confiscations.
 
 Section 3
 
@@ -157,19 +159,42 @@ La présente ordonnance entre en vigueur le 29 juin 2006.
 
 3
 
-Праляскоўскi Алег
+ПЕТКЕВИЧ
+Наталья
+Владимировна
+РУБИНОВ
+Анатолий
+Николаевич
+ПРОЛЕСКОВСКИЙ 1.10.1963
+Олег Витольдович
+
+Пяткевіч
+Наталля
+Уладзіміраўна
+
+Рубiнаў
+Анатоль
+Мікалаевіч
+
+Праляскоўскi
+Алег
 Вiтольдавiч
 
-Радзькоў Аляксандр
-Міхайлавіч
-
-Proleskovsky Oleg Vitoldovich
-(Pralaskouski Aleh Vitoldavich)
-
-Radkov Aleksandr Mikhailovich
-(Radzkou Alaksandr Mikhailavich)
-
 4
+
+2
+
+НЕВЫГЛАС
+Геннадий
+Николаевич
+
+Невыглас
+Генадзь
+Мікалаевіч
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 21 nov. 2006 (RO 2006 4677).
+
+15.4.1939
 
 24.10.1972
 
@@ -177,68 +202,51 @@ Radkov Aleksandr Mikhailovich
 
 30.8.1954
 
+ЛУКАШЕНКО
+Александр
+Григорьевич
+
+Лукашенка
+Аляксандр
+Рыгоравiч
+
 DATE DE
 NAISSANCE
 
-РАДЬКОВ
-Александр
-Михайлович
-
-ПРОЛЕСКОВСКИЙ
-Олег Витольдович
-
-1.7.1951
-
-1.10.1963
-
-РУБИНОВ Анатолий 15.4.1939
-Николаевич
-
-Рубiнаў Анатоль
-Мікалаевіч
-
-Rubinov Anatoly Nikolaevich
-(Rubinau Anatol Mikalaevich)
-
-Petkevich Natalya Vladimirovna
-(Piatkevich Natallia Uladzimirauna)
-
-Nevyglas Gennady Nikolaevich
-(Nievyhlas Hienadz Mikalaevich)
-
-Лукашенка
-ЛУКАШЕНКО
-Аляксандр Рыгоравiч Александр
-Григорьевич
-Невыглас Генадзь
-НЕВЫГЛАС
-Мікалаевіч
-Геннадий
-Николаевич
-Пяткевіч Наталля
-ПЕТКЕВИЧ Наталья
-Уладзіміраўна
-Владимировна
-
-Lukashenko Aleksandr Grigorievich
-(Lukashenka Alaksandr Ryhoravich)
+Lukashenko Aleksandr
+Grigorievich
+(Lukashenka Alaksandr
+Ryhoravich)
+Nevyglas Gennady
+Nikolaevich
+(Nievyhlas Hienadz
+Mikalaevich)
+Petkevich Natalya
+Vladimirovna
+(Piatkevich Natallia
+Uladzimirauna)
+Rubinov Anatoly
+Nikolaevich
+(Rubinau Anatol
+Mikalaevich)
+Proleskovsky Oleg
+Vitoldovich
+(Pralaskouski Aleh
+Vitoldavich)
 
 NOM
 (transcription russe)
 
 NOM
-(transcription biélorusse)
+(transcription
+biélorusse)
 
 NOM
 (transcription anglaise)
 
-Zagorsk (Russie, aujourd’hui Serguiev Posad)
-Votnja,
-district de Bykhov,
-région de Moguilev
-Вотня Быховского
-района Могилевской
-области
+Zagorsk (Russie,
+aujourd’hui
+Serguiev Posad)
 
 Moguilev
 
@@ -248,24 +256,35 @@ Parahonsk,
 district de Pinsk
 
 Kopys,
-région de Vitebsk
+région de
+Vitebsk
 
-LIEU DE NAISSANCE
+LIEU DE
+NAISSANCE
 
-Annexe 1
+ADRESSE
+
+NUMERO DE
+PASSEPORT
+
+Annexe 12
 (art. 1, al. 1)
 
 946.231.116.9
 
+Chef adjoint responsable
+des médias et de
+l’idéologie, administration
+de la présidence
+Assistant et chef du
+principal département
+idéologique,
+administration de la
+présidence
+
 Chef adjoint de
 l’administration de la
 présidence
-Chef adjoint responsable
-des médias et de l’idéologie,
-administration de la présidence
-Assistant et chef du principal
-département idéologique, administration de la présidence
-Ministre de l’éducation
 
 Chef de l’administration
 de la présidence
@@ -278,215 +297,320 @@ Personnes physiques, entreprises et entités soumises aux mesures de coercition 
 
 Commerce extérieur
 
-Русакевіч Уладзімір
-Васільевіч
-
-Галаванаў Віктар
-Рыгоравіч
-Зімоўскі Аляксандр
+Зімоўскі
+Аляксандр
 Леанідавіч
-
-Канаплёў Уладзiмiр
-Мiкалаевiч
-
-Чаргiнец Мiкалай
-Iванавiч
-
-Касцян Сяргей
-Iванавiч
-
-Орда Мiхаiл
-Сяргеевiч
-
-Rusakevich Vladimir Vasilyevich
-(Rusakevich Uladzimir Vasilievich)
-
-Golovanov Viktor Grigoryevich
-(Halavanau Viktar Ryhoravich)
-Zimovsky Alexander Leonidovich
-(Zimouski Alaksandr Lieanidavich)
-
-Konoplyev Vladimir Nikolaevich
-(Kanapliou Uladzimir Mikalaevich)
-
-Cherginets Nikolai Ivanovich
-(Charhiniets Mikalai Ivanavich)
-
-Kostyan Sergei Ivanovich
-(Kastsian Siarhiei Ivanavich)
-
-Orda Mikhail Sergeevich
-(Orda Mikhail Siarhieevich)
 
 5
 
+Канаплёў
+Уладзiмiр
+Мiкалаевiч
+
+ЗИМОВСКИЙ
+Александр
+Леонидович
+
+Галаванаў
+Віктар
+Рыгоравіч
+
+Golovanov Viktor
+Grigoryevich
+(Halavanau Viktar
+Ryhoravich)
+Zimovsky Alexander
+Leonidovich
+(Zimouski Alaksandr
+Lieanidavich)
+
+Konoplyev Vladimir
+Nikolaevich
+(Kanapliou Uladzimir
+Mikalaevich)
+
+ГОЛОВАНОВ
+1952
+Виктор Григорьевич
+
+Русакевіч
+Уладзімір
+Васільевіч
+
+КОНОПЛЕВ
+Владимир
+Николаевич
+
+РУСАКЕВИЧ
+Владимир
+Васильевич
+
+3.1.1954
+
+10.1.1961
+
+13.9.1947
+
+1.7.1951
+
+Rusakevich Vladimir
+Vasilyevich
+(Rusakevich Uladzimir
+Vasilievich)
+
+РАДЬКОВ
+Александр
+Михайлович
+
+Радзькоў
+Аляксандр
+Міхайлавіч
+
+DATE DE
+NAISSANCE
+
+Radkov Aleksandr
+Mikhailovich
+(Radzkou Alaksandr
+Mikhailavich)
+
 NOM
-(transcription biélorusse)
+(transcription russe)
+
+NOM
+(transcription
+biélorusse)
 
 NOM
 (transcription anglaise)
 
 Mesures à l'encontre du Bélarus
 
-3.1.1954
-
-ОРДА Михаил
-Сергеевич
-
-КОСТЯН Сергей
-Иванович
-
-28.9.1966
-
-15.1.1941
-
-Oussokhi,
-district de Klitchev,
-région de Moguilev
-Усохи Кличевского
-района Могилевской
-области
-Diatlovo,
-région de Grodno
-Дятлово Гродненской
-области
-
 Akoulintsy,
-région de Moguilev
+région de
+Moguilev
 д. Акулинцы
-Могилевского района
-Minsk
+Могилевского
+района
 
 Allemagne
 
-10.1.1961
-
-1952
-
+Votnja,
+district de
+Bykhov,
+région de
+Moguilev
+Вотня
+Быховского
+района
+Могилевской
+области
 Vygonochtchi,
 région de Brest
-Выгонощи, Брестская
+Выгонощи,
+Брестская
 область
 Borissov
 
-LIEU DE NAISSANCE
-
-13.9.1947
-
-DATE DE
+LIEU DE
 NAISSANCE
 
-ЧЕРГИНЕЦ Николай 17.10.1937
-Иванович
+ADRESSE
 
-КОНОПЛЕВ
-Владимир
-Николаевич
+NUMERO DE
+PASSEPORT
 
-ГОЛОВАНОВ
-Виктор Григорьевич
-ЗИМОВСКИЙ
-Александр
-Леонидович
-
-РУСАКЕВИЧ
-Владимир
-Васильевич
-
-NOM
-(transcription russe)
-
-Membre de la chambre haute;
-président de l’Union de
-la jeunesse de la République
-de Bélarus (BRSM)
-
-Président de la commission
-des affaires étrangères
-de la chambre haute
-Président de la commission
-des affaires étrangères
-de la chambre basse
-
-Membre de la chambre haute
-du Parlement; chef de
-la société nationale publique
-de radio et télédiffusion
-Président de la chambre basse
-du Parlement
+Membre de la chambre
+haute du Parlement; chef
+de la société nationale
+publique de radio et
+télédiffusion
+Président de la chambre
+basse du Parlement
 
 Ministre de la justice
 
 Ministre de l’information
 
+Ministre de l’éducation
+
 FONCTION
 
 946.231.116.9
 
-Лазавік Мікалай
+Чаргiнец
+Мiкалай
+Iванавiч
+
+Cherginets Nikolai
+Ivanovich
+(Charhiniets Mikalai
+Ivanavich)
+Kostyan Sergei Ivanovich
+(Kastsian Siarhiei
+Ivanavich)
+
+Орда Мiхаiл
+Сяргеевiч
+
+Лазавік
+Мікалай
 Іванавіч
 
-Мiклашэвiч Пётр
-Пятровiч
+Orda Mikhail Sergeevich
+(Orda Mikhail
+Siarhieevich)
 
-Слiжэўскi Алег
-Леанiдавiч
-
-Харытон Аляксандр
-
-Смiрноў Яўген
-Аляксандравiч
-
-Равуцкая Надзея
-Залаўна
-Трубнiкаў Мiкалай
-Аляксеевiч
-
-Lozovik Nikolai Ivanovich
-(Lazavik Mikalai Ivanavich)
-
-Miklashevich Petr Petrovich
-(Miklashevich Piotr Piatrovich)
-
-Slizhevsky Oleg Leonidovich
-(Slizheuski Aleh Leanidavich)
-
-Khariton Aleksandr
-(Kharyton Alaksandr)
-
-Smirnov Evgeny Aleksandrovich
-(Smirnou Yauhien Alaksandravich)
-
-Reutskaya Nadezhda Zalovna
-(Ravutskaya Nadzieja Zalauna)
-Trubnikov Nikolai Alekseevich
-(Trubnikau Mikalai Alakseevich)
+Lozovik Nikolai
+Ivanovich
+(Lazavik Mikalai
+Ivanavich)
 
 6
 
+ЧЕРГИНЕЦ
+Николай Иванович
+
 NOM
-(transcription biélorusse)
+(transcription russe)
+
+ЛОЗОВИК Николай
+Иванович
+
+ОРДА Михаил
+Сергеевич
+
+Касцян Сяргей КОСТЯН Сергей
+Iванавiч
+Иванович
+
+NOM
+(transcription
+biélorusse)
 
 NOM
 (transcription anglaise)
 
 Commerce extérieur
 
-1954
-
 18.1.1951
+
+28.9.1966
+
+15.1.1941
+
+17.10.1937
 
 DATE DE
 NAISSANCE
 
+Oussokhi,
+district de
+Klitchev, région
+de Moguilev
+Усохи
+Кличевского
+района
+Могилевской
+области
+Diatlovo,
+région de
+Grodno
+Дятлово
+Гродненской
+области
+Neviniani,
+district de
+Vileika, région
+de Minsk
+Невиняны
+Вилейского
+района
+Минской
+области
+
+Minsk
+
+LIEU DE
+NAISSANCE
+
+ADRESSE
+
+NUMERO DE
+PASSEPORT
+
+Secrétaire de la
+commission électorale
+centrale
+
+Membre de la chambre
+haute; président de
+l’Union de la jeunesse de
+la République de Bélarus
+(BRSM)
+
+Président de la
+commission des affaires
+étrangères de la chambre
+haute
+Président de la
+commission des affaires
+étrangères de la chambre
+basse
+
+FONCTION
+
+946.231.116.9
+
+Харытон
+Аляксандр
+
+Смiрноў
 CМИРНОВ
-15.3.1949
+Яўген
 Евгений
-Александрович
-РЕУТСКАЯ Надежда
-Заловна
+Аляксандравiч Александрович
+
+Khariton Aleksandr
+(Kharyton Alaksandr)
+
+Smirnov Evgeny
+Aleksandrovich
+(Smirnou Yauhien
+Alaksandravich)
+Reutskaya Nadezhda
+Zalovna
+(Ravutskaya Nadzieja
+Zalauna)
+Trubnikov Nikolai
+Alekseevich
+(Trubnikau Mikalai
+Alakseevich)
+
+7
+
+Слiжэўскi
+Алег
+Леанiдавiч
+
+Slizhevsky Oleg
+Leonidovich
+(Slizheuski Aleh
+Leanidavich)
+
+РЕУТСКАЯ
+Надежда Заловна
 ТРУБНИКОВ
-Николай Алексеевич
+Николай
+Алексеевич
+
+Равуцкая
+Надзея
+Залаўна
+
+Трубнiкаў
+Мiкалай
+Аляксеевiч
 
 ХАРИТОН
 Александр
@@ -494,135 +618,162 @@ CМИРНОВ
 СЛИЖЕВСКИЙ
 Олег Леонидович
 
-МИКЛАШЕВИ Петр
-Петрович
+МИКЛАШЕВИ
+Петр Петрович
 
-ЛОЗОВИК Николай
-Иванович
+Мiклашэвiч
+Пётр Пятровiч
+
+Miklashevich Petr
+Petrovich
+(Miklashevich Piotr
+Piatrovich)
 
 NOM
 (transcription russe)
 
-Région de Riazan, Russland
-
-Neviniani,
-district de Vileika, région de Minsk
-Невиняны Вилейского
-района Минской
-области
-Kossouta,
-région de Minsk
-Косута Минской
-области
-
-LIEU DE NAISSANCE
-
-Juge du district de Moscou
-de Minsk
-Juge du district de Partizanski
-de Minsk
-
-Chef de la division des
-organisations sociales, des
-partis et des organisations non
-gouvernementales, ministère
-de la justice
-Conseiller de la division des
-organisations sociales, des
-partis et des organisations non
-gouvernementales, ministère
-de la justice
-Premier adjoint du président
-de la Cour économique
-
-Procureur général
-
-Secrétaire de la commission
-électorale centrale
-
-FONCTION
-
-946.231.116.9
-
-Купрыянаў Мiкалай
-Мiхайлавiч
-
-Сухарэнка Сцяпан
-Мікалаевіч
-
-Дземянцей Васiль
-Iванавіч
-Козiк Леанiд
-Пятровiч
-Каляда Аляксандр
-Мiхайлавiч
-
-Мiхасёў Уладзiмiр
-Iльiч
-
-Лучына Леанiд
-Аляксандравiч
-
-Карпенка Iгар
-Васiльевiч
-
-Kupriyanov Nikolai Mikhailovich
-(Kupryianau Mikalai Mikhailavich)
-
-Sukhorenko Stepan Nikolaevich
-(Sukharenka Stsiapan Mikalaevich)
-
-Dementei Vasily Ivanovich
-(Dzemiantsiei Vasil Ivanavich)
-Kozik Leonid Petrovich
-(Kozik Leanid Piatrovich)
-Koleda Alexandr Mikhailovich
-(Kalada Alaksandr Mikhailavich)
-
-Mikhasev Vladimir Ilyich
-(Mikhasiou Uladzimir Iliich)
-
-Luchina Leonid Aleksandrovich
-
-Karpenko Igor Vasilievich
-(Karpenka Ihar Vasilievich)
-
-7
-
 NOM
-(transcription biélorusse)
+(transcription
+biélorusse)
 
 NOM
 (transcription anglaise)
 
 Mesures à l'encontre du Bélarus
 
-КАРПЕНКО Игорь
-Васильевич
+15.3.1949
 
-ЛУЧИНА Леонид
-Александрович
+1954
 
+DATE DE
+NAISSANCE
+
+Région de
+Riazan, Russland
+
+Kossouta,
+région de Minsk
+Косута
+Минской
+области
+
+LIEU DE
+NAISSANCE
+
+ADRESSE
+
+NUMERO DE
+PASSEPORT
+
+Juge du district de
+Partizanski de Minsk
+
+Juge du district de
+Moscou de Minsk
+
+Chef de la division des
+organisations sociales, des
+partis et des organisations
+non gouvernementales,
+ministère de la justice
+Conseiller de la division
+des organisations sociales,
+des partis et des
+organisations non
+gouvernementales,
+ministère de la justice
+Premier adjoint du
+président de la Cour
+économique
+
+Procureur général
+
+FONCTION
+
+946.231.116.9
+
+8
+
+КОЗИК Леонид
+Петрович
+КОЛЕДА
+Александр
+Михайлович
 МИХАСЕВ
 Владимир Ильич
 
+Козiк Леанiд
+Пятровiч
+Каляда
+Аляксандр
+Мiхайлавiч
+
+Мiхасёў
+Уладзiмiр
+Iльiч
+Лучына
+Леанiд
+Аляксандравiч
+ЛУЧИНА Леонид
+Александрович
+
 ДЕМЕНТЕЙ
 Василий Иванович
-КОЗИК Леонид
-Петрович
-КОЛЕДА Александр
-Михайлович
+
+Дземянцей
+Васiль
+Iванавіч
+
+СУХОРЕНКО
+Степан Николаевич
+
+Сухарэнка
+Сцяпан
+Мікалаевіч
+
+Dementei Vasily
+Ivanovich
+(Dzemiantsiei Vasil
+Ivanavich)
+Kozik Leonid Petrovich
+(Kozik Leanid Piatrovich)
+Koleda Alexandr Mikhailovich
+(Kalada Alaksandr
+Mikhailavich)
+Mikhasev Vladimir Ilyich
+(Mikhasiou Uladzimir
+Iliich)
+Luchina Leonid
+Aleksandrovich
 
 КУПРИЯНОВ
 Николай
 Михайлович
-СУХОРЕНКО
-Степан Николаевич
+
+Купрыянаў
+Мiкалай
+Мiхайлавiч
+
+Kupriyanov Nikolai
+Mikhailovich
+(Kupryianau Mikalai
+Mikhailavich)
+Sukhorenko Stepan
+Nikolaevich
+(Sukharenka Stsiapan
+Mikalaevich)
 
 NOM
 (transcription russe)
 
-28.4.1964
+NOM
+(transcription
+biélorusse)
+
+NOM
+(transcription anglaise)
+
+Commerce extérieur
 
 18.11.1947
 
@@ -633,39 +784,41 @@ NOM
 DATE DE
 NAISSANCE
 
-Novokouznetsk, région
-de Kemerovo, Russie
-Новокузнецк
-Кемеровской области,
-Россия
-
 Région de Minsk
 
 Borissov
 
 Zdouditchi,
-district de Svetlogorsk,
+district de
+Svetlogorsk,
 région de Gomel
-Здудичи Светлогорского района
-Гомельской области
+Здудичи
+Светлогорского
+района
+Гомельской
+области
 
-LIEU DE NAISSANCE
+LIEU DE
+NAISSANCE
 
-Premier adjoint du président
-du KGB
-Chef de la fédération des syndicats
-Président de la commission
-électorale centrale de la région
-de Brest
-Président de la commission
-électorale centrale de la région
-de Gomel
-Président de la commission
-électorale centrale de la région
-de Grodno
-Président de la commission
-électorale centrale de la ville
-de Minsk
+ADRESSE
+
+NUMERO DE
+PASSEPORT
+
+Chef de la fédération des
+syndicats
+Président de la
+commission électorale
+centrale de la région de
+Brest
+Président de la commission électorale centrale de
+la région de Gomel
+Président de la commission électorale centrale de
+la région de Grodno
+
+Premier adjoint du
+président du KGB
 
 Président du KGB
 
@@ -675,111 +828,272 @@ FONCTION
 
 946.231.116.9
 
-Курловiч Уладзiмiр
-Анатольевiч
-
-Мяцелiца Мiкалай
-Цiмафеевiч
-
-Пiшчулёнак Мiхаiл
-Васiльевiч
-
-Kurlovich Vladimir Anatolievich
-(Kurlovich Uladzimir Anatolievich)
-
-Metelitsa Nikolai Timofeevich
-(Miatsielitsa Mikalai Tsimafeevich)
-
-Pishchulenok Mikhail Vasilievich
-(Pishchulenak Mikhail Vasilievich)
-
-8
-
-5.3.1962
-
-Podobed Yuri Nikolaevich
-
-Vitebsk
-
-1966
-
-Sloutsk,
-région de Minsk
-Sloutsk,
-région de Minsk
-
-Région de Grodno
-
-LIEU DE NAISSANCE
-
-26.5.1958
-
-DATE DE
-NAISSANCE
-
-1956
-29.1.1953
-
-КУРЛОВИЧ
-Владимир
-Анатольевич
 МЕТЕЛИЦА
 Николай
 Тимофеевич
 ПИЩУЛЕНОК
 Михаил Васильевич
 
+Мяцелiца
+Мiкалай
+Цiмафеевiч
+
+Пiшчулёнак
+Мiхаiл
+Васiльевiч
+
+9
+
+КУРЛОВИЧ
+Владимир
+Анатольевич
+
+Курловiч
+Уладзiмiр
+Анатольевiч
+
+Kurlovich Vladimir
+Anatolievich
+(Kurlovich Uladzimir
+Anatolievich)
+Metelitsa Nikolai
+Timofeevich
+(Miatsielitsa Mikalai
+Tsimafeevich)
+Pishchulenok Mikhail
+Vasilievich
+(Pishchulenak Mikhail
+Vasilievich)
+Sheyman (Sheiman),
+Victor Vladimirovich
+Pavlichenko
+(Pavliuchenko),
+Dmitri (Dmitry)
+Valeriyevich
+Naumov, Vladimir
+Vladimïrovich
+Yermoshina Lydia
+Mihajlovna
+
+КАРПЕНКО Игорь
+Васильевич
+
+Карпенка Iгар
+Васiльевiч
+
+Karpenko Igor
+Vasilievich
+(Karpenka Ihar
+Vasilievich)
+
 NOM
 (transcription russe)
 
-Naumov, Vladimir Vladimïrovich
-Yermoshina Lydia Mihajlovna
-
-Sheyman (Sheiman),
-Victor Vladimirovich
-Pavlichenko (Pavliuchenko),
-Dmitri (Dmitry) Valeriyevich
+NOM
+(transcription
+biélorusse)
 
 NOM
-(transcription biélorusse)
+(transcription anglaise)
+
+Mesures à l'encontre du Bélarus
+
+29.1.1953
+
+1956
+
+1966
+
+26.5.1958
+
+28.4.1964
+
+DATE DE
+NAISSANCE
+
+Sloutsk,
+région de Minsk
+
+Région de
+Grodno
+Vitebsk
+
+Novokouznetsk,
+région de
+Kemerovo,
+Russie
+Новокузнецк
+Кемеровской
+области, Россия
+
+LIEU DE
+NAISSANCE
+
+ADRESSE
+
+NUMERO DE
+PASSEPORT
+
+Présidente de la Commission électorale centrale
+
+Président de la
+commission électorale
+centrale de la région de
+Minsk
+Président de la
+commission électorale
+centrale de la région de
+Moguilev
+Président de la
+commission électorale
+centrale de la région de
+Vitebsk
+Secrétaire d’Etat au
+Conseil de sécurité
+Chef du groupe spécial
+d’intervention du
+ministère de l’intérieur
+(SOBR)
+Ministre de l’intérieur
+
+Président de la
+commission électorale
+centrale de la ville de
+Minsk
+
+FONCTION
+
+946.231.116.9
+
+10
+
+Migun Andrei Arkadevich Мігун Андрэй
+Аркадзевiч
+
+Ясіновіч
+Леанід
+Станіслававіч
+
+Yasinovich Leonid
+Stanislavovic
+МИГУН Андрей
+Аркадевич
+
+ЯСИНОВИЧ
+Леонид
+Станиславович
+
+Бортнік
+БОРТНИК Сергей
+Сяргей
+Александрович
+Аляксандравiч
+
+Bortnik Sergei
+Aleksandrovich
+
+РЫБАКОВ Алексей
+
+NOM
+(transcription russe)
+
+Рыбакоў
+Аляксей
+
+NOM
+(transcription
+biélorusse)
+
+Rybakov Alexei
+
+Podobed Yuri
+Nikolaevich
 
 NOM
 (transcription anglaise)
 
 Commerce extérieur
 
-Président de la commission
-électorale centrale de la région
-de Minsk
-Président de la commission
-électorale centrale de la région
-de Moguilev
-Président de la commission
-électorale centrale de la région
+5.2.1978
+
+26.11.1961
+
+28.5.1953
+
+5.3.1962
+
+DATE DE
+NAISSANCE
+
+Minsk
+
+Buchany, région
 de Vitebsk
-Secrétaire d’Etat au Conseil
-de sécurité
-Chef du groupe spécial
-d’intervention du ministère de
-l’intérieur (SOBR)
-Ministre de l’intérieur
-Présidente de la Commission
-électorale centrale
-Lieutenant-colonel de la milice, unité chargée des missions spéciales (OMON), ministère des affaires
-intérieures
+
+Minsk
+
+Sloutsk,
+région de Minsk
+
+LIEU DE
+NAISSANCE
+
+Oul. Goretskovo Maksima 53-16,
+Minsk
+
+Oul. Gorovtsa
+4-104, Minsk
+
+Oul. Essenina
+31-1-104,
+Minsk
+Oul. Sourganovo 80-263,
+Minsk
+
+ADRESSE
+
+MP1313262
+
+MP0515811
+
+MP0469554
+
+NUMERO DE
+PASSEPORT
+
+Procureur
+
+Juge au tribunal du
+district Tsentralny de
+Minsk
+
+Procureur
+
+Juge au tribunal du
+district Moscou de Minsk
+
+Lieutenant-colonel de la
+milice, unité chargée des
+missions spéciales
+(OMON), ministère des
+affaires intérieures
 
 FONCTION
 
 946.231.116.9
 
-Annexe 2
+Annexe 23
 (art. 3, al. 1)
 
 946.231.116.9
 
-9
+11
 
-L'interdiction d'entrée et de transit frappe toutes les personnes mentionnées dans l'annexe 1 ainsi qu'Yury (Yurij) Leonidovich Sivakov, né le
+3
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 21 nov. 2006 (RO 2006 4677).
+
+L’interdiction d’entrée et de transit frappe toutes les personnes mentionnées dans l’annexe 1 ainsi qu’Yury (Yurij) Leonidovich Sivakov, né le
 5.8.1946 dans la région de Sakhaline (Russie), ancien ministre du tourisme et des sports.
 
 Personnes soumises à l’interdiction d’entrée en Suisse et de transit par la Suisse
@@ -788,6 +1102,6 @@ Mesures à l'encontre du Bélarus
 
 946.231.116.9
 
-10
+12
 
 Commerce extérieur
