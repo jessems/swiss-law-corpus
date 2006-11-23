@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2006-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20060629/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20060629-de-pdf-a.pdf"
+version: "2006-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20061124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20061124-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.116.9
 
-vom 28. Juni 2006 (Stand am 11. Juli 2006)
+vom 28. Juni 2006 (Stand am 28. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -141,74 +141,45 @@ Diese Verordnung tritt am 29. Juni 2006 in Kraft.
 
 3
 
-Anhang 1
+Anhang 12
 (Art. 1 Abs. 1)
 
 946.231.116.9
 
-Радзькоў Аляксандр
-Міхайлавіч
+ПЕТКЕВИЧ
+Наталья
+Владимировна
+РУБИНОВ
+Анатолий
+Николаевич
+ПРОЛЕСКОВСКИЙ 1.10.1963
+Олег Витольдович
 
-Radkov Aleksandr Mikhailovich
-(Radzkou Alaksandr Mikhailavich)
+Пяткевіч
+Наталля
+Уладзіміраўна
+
+Рубiнаў
+Анатоль
+Мікалаевіч
+
+Праляскоўскi
+Алег
+Вiтольдавiч
 
 4
 
-РАДЬКОВ
-Александр
-Михайлович
+2
 
-ПРОЛЕСКОВСКИЙ
-Олег Витольдович
-
-Праляскоўскi Алег
-Вiтольдавiч
-
-Proleskovsky Oleg Vitoldovich
-(Pralaskouski Aleh Vitoldavich)
-
-Petkevich Natalya Vladimirovna
-(Piatkevich Natallia Uladzimirauna)
-Rubinov Anatoly Nikolaevich
-(Rubinau Anatol Mikalaevich)
-
-Nevyglas Gennady Nikolaevich
-(Nievyhlas Hienadz Mikalaevich)
-
-Лукашенка
-ЛУКАШЕНКО
-Аляксандр Рыгоравiч Александр
-Григорьевич
-Невыглас Генадзь
 НЕВЫГЛАС
-Мікалаевіч
 Геннадий
 Николаевич
-Пяткевіч Наталля
-ПЕТКЕВИЧ Наталья
-Уладзіміраўна
-Владимировна
-Рубiнаў Анатоль
-РУБИНОВ Анатолий
+
+Невыглас
+Генадзь
 Мікалаевіч
-Николаевич
 
-Lukashenko Aleksandr Grigorievich
-(Lukashenka Alaksandr Ryhoravich)
-
-NAME
-(Russische Schreibweise)
-
-NAME
-(Belarussische
-Schreibweise)
-
-NAME
-(Englische Schreibweise)
-
-1.7.1951
-
-1.10.1963
+Fassung gemäss Ziff. I der V des EVD vom 21. Nov. 2006 (AS 2006 4677).
 
 15.4.1939
 
@@ -218,7 +189,77 @@ NAME
 
 30.8.1954
 
+ЛУКАШЕНКО
+Александр
+Григорьевич
+
+Лукашенка
+Аляксандр
+Рыгоравiч
+
 GEBURTSDATUM
+
+Lukashenko Aleksandr
+Grigorievich
+(Lukashenka Alaksandr
+Ryhoravich)
+Nevyglas Gennady
+Nikolaevich
+(Nievyhlas Hienadz
+Mikalaevich)
+Petkevich Natalya
+Vladimirovna
+(Piatkevich Natallia
+Uladzimirauna)
+Rubinov Anatoly
+Nikolaevich
+(Rubinau Anatol
+Mikalaevich)
+Proleskovsky Oleg
+Vitoldovich
+(Pralaskouski Aleh
+Vitoldavich)
+
+NAME
+(Russische Schreibweise)
+
+NAME
+(Belarussische
+Schreibweise)
+
+NAME
+(Englische Schreibweise)
+
+Sagorsk (Russland, jetzt
+Sergijew Posad)
+
+Mogilew
+
+Minsk
+
+Parahonsk,
+Distrikt Pinsk
+
+Kopys, Verwaltungsbezirk
+Witebsk
+
+GEBURTSORT
+
+ADRESSE
+
+NUMMER
+DES
+REISEPASSES
+
+Stellvertretender Leiter
+der Abteilung Medien und
+Ideologie in der Präsidialadministration
+Berater und Leiter der
+Hauptabteilung Ideologie
+in der Präsidialadministration
+
+Stellvertretende Leiterin
+der Präsidialadministration
 
 Leiter der Präsidialadministration
 
@@ -226,76 +267,86 @@ Präsident
 
 FUNKTION
 
-Stellvertretende Leiterin der
-Präsidialadministration
-Mogilew
-Stellvertretender Leiter der
-Abteilung Medien und
-Ideologie in der Präsidialadministration
-Sagorsk (Russland, jetzt Berater und Leiter der HauptSergijew Posad)
-abteilung Ideologie in der
-Präsidialadministration
-Votnja, Distrikt
-Minister für Bildung
-Bychow, Verwaltungsbezirk Mogilew
-Вотня Быховского
-района Могилевской
-области
-
-Minsk
-
-Parahonsk, Distrikt
-Pinsk
-
-Kopys, Verwaltungsbezirk Witebsk
-
-GEBURTSORT
-
 Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Massnahmen nach Artikel 1 richten
 
 Aussenhandel
 
-Русакевіч Уладзімір
-Васільевіч
+ЗИМОВСКИЙ
+Александр
+Леонидович
+КОНОПЛЕВ
+Владимир
+Николаевич
 
-Галаванаў Віктар
+Галаванаў
+Віктар
 Рыгоравіч
-Зімоўскі Аляксандр
+
+Зімоўскі
+Аляксандр
 Леанідавіч
 
-Канаплёў Уладзiмiр
+Канаплёў
+Уладзiмiр
 Мiкалаевiч
 
-Чаргiнец Мiкалай
-Iванавiч
-
-Касцян Сяргей
-Iванавiч
-
-Орда Мiхаiл
-Сяргеевiч
-
-Rusakevich Vladimir Vasilyevich
-(Rusakevich Uladzimir Vasilievich)
-
-Golovanov Viktor Grigoryevich
-(Halavanau Viktar Ryhoravich)
-Zimovsky Alexander Leonidovich
-(Zimouski Alaksandr Lieanidavich)
-
-Konoplyev Vladimir Nikolaevich
-(Kanapliou Uladzimir Mikalaevich)
-
-Cherginets Nikolai Ivanovich
-(Charhiniets Mikalai Ivanavich)
-
-Kostyan Sergei Ivanovich
-(Kastsian Siarhiei Ivanavich)
-
-Orda Mikhail Sergeevich
-(Orda Mikhail Siarhieevich)
+Golovanov Viktor
+Grigoryevich
+(Halavanau Viktar
+Ryhoravich)
+Zimovsky Alexander
+Leonidovich
+(Zimouski Alaksandr
+Lieanidavich)
+Konoplyev Vladimir
+Nikolaevich
+(Kanapliou Uladzimir
+Mikalaevich)
 
 5
+
+ГОЛОВАНОВ
+1952
+Виктор Григорьевич
+
+Русакевіч
+Уладзімір
+Васільевіч
+
+РУСАКЕВИЧ
+Владимир
+Васильевич
+
+3.1.1954
+
+10.1.1961
+
+13.9.1947
+
+1.7.1951
+
+Rusakevich Vladimir
+Vasilyevich
+(Rusakevich Uladzimir
+Vasilievich)
+
+РАДЬКОВ
+Александр
+Михайлович
+
+Радзькоў
+Аляксандр
+Міхайлавіч
+
+GEBURTSDATUM
+
+Radkov Aleksandr
+Mikhailovich
+(Radzkou Alaksandr
+Mikhailavich)
+
+NAME
+(Russische Schreibweise)
 
 NAME
 (Belarussische
@@ -306,139 +357,98 @@ NAME
 
 Massnahmen gegenüber Belarus
 
-3.1.1954
-
-ОРДА Михаил
-Сергеевич
-
-КОСТЯН Сергей
-Иванович
-
-28.9.1966
-
-15.1.1941
-
-Usochi, Distrikt Klitschew, Verwaltungsbezirk Mogilew
-Усохи Кличевского
-района Могилевской
-области
-Diatlowo, Verwaltungsbezirk Grodno
-Дятлово Гродненской
-области
-
-Akulintsy, Verwaltungsbezirk Mogilew
+Akulintsy,
+Verwaltungsbezirk Mogilew
 д. Акулинцы
-Могилевского района
-Minsk
+Могилевского
+района
 
 Deutschland
 
-10.1.1961
-
-1952
-
+Votnja, Distrikt
+Bychow, Verwaltungsbezirk
+Mogilew
+Вотня
+Быховского
+района
+Могилевской
+области
 Wygonoschtschi,
-Verwaltungsbezirk
-Brest
-Выгонощи, Брестская
+Verwaltungsbezirk Brest
+Выгонощи,
+Брестская
 область
 Borisow
 
 GEBURTSORT
 
-13.9.1947
+ADRESSE
 
-GEBURTSDATUM
+NUMMER
+DES
+REISEPASSES
 
-ЧЕРГИНЕЦ Николай 17.10.1937
-Иванович
-
-КОНОПЛЕВ
-Владимир
-Николаевич
-
-ГОЛОВАНОВ
-Виктор Григорьевич
-ЗИМОВСКИЙ
-Александр
-Леонидович
-
-РУСАКЕВИЧ
-Владимир
-Васильевич
-
-NAME
-(Russische Schreibweise)
-
-Mitglied des Oberhauses;
-Vorsitzender der Union der
-republikanischen Jugend in
-Belarus (BRSM)
-
-Vorsitzender des Ausschusses
-für auswärtige Angelegenheiten des Oberhauses
-Vorsitzender des Ausschusses
-für auswärtige Angelegenheiten des Unterhauses
-
-Mitglied des Oberhauses des
-Parlaments; Leiter der
+Mitglied des Oberhauses
+des Parlaments; Leiter der
 staatlichen Rundfunk- und
 Fernsehanstalt
-Vorsitzender des Unterhauses
-des Parlaments
+Vorsitzender des Unterhauses des Parlaments
 
 Minister für Justiz
 
 Minister für Information
 
+Minister für Bildung
+
 FUNKTION
 
 946.231.116.9
 
-Лазавік Мікалай
+Чаргiнец
+Мiкалай
+Iванавiч
+
+Cherginets Nikolai
+Ivanovich
+(Charhiniets Mikalai
+Ivanavich)
+Kostyan Sergei Ivanovich
+(Kastsian Siarhiei
+Ivanavich)
+
+Орда Мiхаiл
+Сяргеевiч
+
+Лазавік
+Мікалай
 Іванавіч
 
-Мiклашэвiч Пётр
-Пятровiч
+Orda Mikhail Sergeevich
+(Orda Mikhail
+Siarhieevich)
 
-Слiжэўскi Алег
-Леанiдавiч
-
-Харытон Аляксандр
-
-Смiрноў Яўген
-Аляксандравiч
-
-Равуцкая Надзея
-Залаўна
-Трубнiкаў Мiкалай
-Аляксеевiч
-Купрыянаў Мiкалай
-Мiхайлавiч
-
-Lozovik Nikolai Ivanovich
-(Lazavik Mikalai Ivanavich)
-
-Miklashevich Petr Petrovich
-(Miklashevich Piotr Piatrovich)
-
-Slizhevsky Oleg Leonidovich
-(Slizheuski Aleh Leanidavich)
-
-Khariton Aleksandr
-(Kharyton Alaksandr)
-
-Smirnov Evgeny Aleksandrovich
-(Smirnou Yauhien Alaksandravich)
-
-Reutskaya Nadezhda Zalovna
-(Ravutskaya Nadzieja Zalauna)
-Trubnikov Nikolai Alekseevich
-(Trubnikau Mikalai Alakseevich)
-Kupriyanov Nikolai Mikhailovich
-(Kupryianau Mikalai Mikhailavich)
+Lozovik Nikolai
+Ivanovich
+(Lazavik Mikalai
+Ivanavich)
 
 6
+
+ЧЕРГИНЕЦ
+Николай Иванович
+
+NAME
+(Russische Schreibweise)
+
+ЛОЗОВИК Николай
+Иванович
+
+ОРДА Михаил
+Сергеевич
+
+Касцян Сяргей КОСТЯН Сергей
+Iванавiч
+Иванович
 
 NAME
 (Belarussische
@@ -449,23 +459,117 @@ NAME
 
 Aussenhandel
 
-1954
-
 18.1.1951
+
+28.9.1966
+
+15.1.1941
+
+17.10.1937
 
 GEBURTSDATUM
 
+Usochi, Distrikt
+Klitschew,
+Verwaltungsbezirk Mogilew
+Усохи
+Кличевского
+района
+Могилевской
+области
+Diatlowo,
+Verwaltungsbezirk Grodno
+Дятлово
+Гродненской
+области
+Newinjany,
+Distrikt Wileika,
+Verwaltungsbezirk Minsk
+Невиняны
+Вилейского
+района
+Минской
+области
+
+Minsk
+
+GEBURTSORT
+
+ADRESSE
+
+NUMMER
+DES
+REISEPASSES
+
+Stellvertretender Vorsitzender der Zentralen
+Wahlkommission
+
+Mitglied des Oberhauses;
+Vorsitzender der Union
+der republikanischen
+Jugend in Belarus
+(BRSM)
+
+Vorsitzender des Ausschusses für auswärtige
+Angelegenheiten des
+Oberhauses
+Vorsitzender des Ausschusses für auswärtige
+Angelegenheiten des
+Unterhauses
+
+FUNKTION
+
+946.231.116.9
+
+Харытон
+Аляксандр
+
+Смiрноў
 CМИРНОВ
-15.3.1949
+Яўген
 Евгений
-Александрович
-РЕУТСКАЯ Надежда
-Заловна
+Аляксандравiч Александрович
+
+Khariton Aleksandr
+(Kharyton Alaksandr)
+
+Smirnov Evgeny
+Aleksandrovich
+(Smirnou Yauhien
+Alaksandravich)
+Reutskaya Nadezhda
+Zalovna
+(Ravutskaya Nadzieja
+Zalauna)
+Trubnikov Nikolai
+Alekseevich
+(Trubnikau Mikalai
+Alakseevich)
+
+7
+
+Слiжэўскi
+Алег
+Леанiдавiч
+
+Slizhevsky Oleg
+Leonidovich
+(Slizheuski Aleh
+Leanidavich)
+
+РЕУТСКАЯ
+Надежда Заловна
 ТРУБНИКОВ
-Николай Алексеевич
-КУПРИЯНОВ
 Николай
-Михайлович
+Алексеевич
+
+Равуцкая
+Надзея
+Залаўна
+
+Трубнiкаў
+Мiкалай
+Аляксеевiч
 
 ХАРИТОН
 Александр
@@ -473,98 +577,19 @@ CМИРНОВ
 СЛИЖЕВСКИЙ
 Олег Леонидович
 
-МИКЛАШЕВИ Петр
-Петрович
+МИКЛАШЕВИ
+Петр Петрович
 
-ЛОЗОВИК Николай
-Иванович
+Мiклашэвiч
+Пётр Пятровiч
+
+Miklashevich Petr
+Petrovich
+(Miklashevich Piotr
+Piatrovich)
 
 NAME
 (Russische Schreibweise)
-
-Verwaltungsbezirk
-Riasan, Russland
-
-Newinjany, Distrikt
-Wileika, Verwaltungsbezirk Minsk
-Невиняны Вилейского
-района Минской
-области
-Kosuta, Verwaltungsbezirk Minsk
-Косута Минской
-области
-
-GEBURTSORT
-
-Leiter der Abteilung soziale
-Organisationen, Parteien und
-Nichtregierungsorganisationen
-im Justizministerium
-Berater der Abteilung soziale
-Organisationen, Parteien und
-Nichtregierungsorganisationen
-im Justizministerium
-erster Stellvertreter des
-Präsidenten des Wirtschaftsgerichts
-Richterin im Minsker Distrikt
-Moskau
-Richter im Minsker Distrikt
-Partisanskij
-Stellvertretender Generalstaatsanwalt
-
-Generalstaatsanwalt
-
-Stellvertretender Vorsitzender
-der Zentralen Wahlkommission
-
-FUNKTION
-
-946.231.116.9
-
-Сухарэнка Сцяпан
-Мікалаевіч
-
-Дземянцей Васiль
-Iванавіч
-Козiк Леанiд
-Пятровiч
-Каляда Аляксандр
-Мiхайлавiч
-
-Мiхасёў Уладзiмiр
-Iльiч
-
-Лучына Леанiд
-Аляксандравiч
-
-Карпенка Iгар
-Васiльевiч
-
-Курловiч Уладзiмiр
-Анатольевiч
-
-Sukhorenko Stepan Nikolaevich
-(Sukharenka Stsiapan Mikalaevich)
-
-Dementei Vasily Ivanovich
-(Dzemiantsiei Vasil Ivanavich)
-Kozik Leonid Petrovich
-(Kozik Leanid Piatrovich)
-Koleda Alexandr Mikhailovich
-(Kalada Alaksandr Mikhailavich)
-
-Mikhasev Vladimir Ilyich
-(Mikhasiou Uladzimir Iliich)
-
-Luchina Leonid Aleksandrovich
-
-Karpenko Igor Vasilievich
-(Karpenka Ihar Vasilievich)
-
-Kurlovich Vladimir Anatolievich
-(Kurlovich Uladzimir Anatolievich)
-
-7
 
 NAME
 (Belarussische
@@ -575,134 +600,120 @@ NAME
 
 Massnahmen gegenüber Belarus
 
-КУРЛОВИЧ
-Владимир
-Анатольевич
+15.3.1949
 
-КАРПЕНКО Игорь
-Васильевич
+1954
 
-ЛУЧИНА Леонид
-Александрович
+GEBURTSDATUM
 
+Verwaltungsbezirk Riasan,
+Russland
+
+Kosuta, Verwaltungsbezirk
+Minsk
+Косута
+Минской
+области
+
+GEBURTSORT
+
+ADRESSE
+
+NUMMER
+DES
+REISEPASSES
+
+Richter im Minsker
+Distrikt Partisanskij
+
+Richterin im Minsker
+Distrikt Moskau
+
+Leiter der Abteilung
+soziale Organisationen,
+Parteien und Nichtregierungsorganisationen
+im Justizministerium
+Berater der Abteilung
+soziale Organisationen,
+Parteien und Nichtregierungsorganisationen
+im Justizministerium
+erster Stellvertreter des
+Präsidenten des Wirtschaftsgerichts
+
+Generalstaatsanwalt
+
+FUNKTION
+
+946.231.116.9
+
+КОЗИК Леонид
+Петрович
+КОЛЕДА
+Александр
+Михайлович
 МИХАСЕВ
 Владимир Ильич
 
+Дземянцей
+Васiль
+Iванавіч
+
+Козiк Леанiд
+Пятровiч
+Каляда
+Аляксандр
+Мiхайлавiч
+
+Мiхасёў
+Уладзiмiр
+Iльiч
+
+Dementei Vasily
+Ivanovich
+(Dzemiantsiei Vasil
+Ivanavich)
+Kozik Leonid Petrovich
+(Kozik Leanid Piatrovich)
+Koleda Alexandr
+Mikhailovich
+(Kalada Alaksandr
+Mikhailavich)
+Mikhasev Vladimir Ilyich
+(Mikhasiou Uladzimir
+Iliich)
+
+8
+
 ДЕМЕНТЕЙ
 Василий Иванович
-КОЗИК Леонид
-Петрович
-КОЛЕДА Александр
-Михайлович
+
+Сухарэнка
+Сцяпан
+Мікалаевіч
+
+Sukhorenko Stepan
+Nikolaevich
+(Sukharenka Stsiapan
+Mikalaevich)
 
 СУХОРЕНКО
 Степан Николаевич
 
-NAME
-(Russische Schreibweise)
-
-28.4.1964
-
-18.11.1947
-
-13.7.1948
-
-27.1.1957
-
-GEBURTSDATUM
-
-Vorsitzender des KGB
-
-FUNKTION
-
-Erster stellvertretender
-Vorsitzender des KGB
-Borisow
-Leiter des Gewerkschaftsbundes
-Vorsitzender des zentralen
-Wahlausschusses des
-Verwaltungsbezirks Brest
-Vorsitzender des zentralen
-Wahlausschusses des
-Verwaltungsbezirks Gomel
-Verwaltungsbezirk
-Vorsitzender des zentralen
-Minsk
-Wahlausschusses des
-Verwaltungsbezirks Grodno
-Nowokusnetsk, Verwal- Vorsitzender des zentralen
-tungsbezirk Kemerowo, Wahlausschusses der Stadt
-Russland
-Minsk
-Новокузнецк
-Кемеровской области,
-Россия
-Vorsitzender des zentralen
-Wahlausschusses des
-Verwaltungsbezirks Minsk
-
-Sduditsche, Distrikt
-Swetlogorsk, Verwaltungsbezirk Gomel
-Здудичи Светлогорского района
-Гомельской области
-
-GEBURTSORT
-
-946.231.116.9
-
-Мяцелiца Мiкалай
-Цiмафеевiч
-
-Пiшчулёнак Мiхаiл
-Васiльевiч
-
-Metelitsa Nikolai Timofeevich
-(Miatsielitsa Mikalai Tsimafeevich)
-
-Pishchulenok Mikhail Vasilievich
-(Pishchulenak Mikhail Vasilievich)
-
-8
-
-5.3.1962
-
-Podobed Yuri Nikolaevich
-
-Witebsk
-
-1966
-
-Slutsk, Region Minsk
-
-Slutsk, Region Minsk
-
-Gebiet Grodno
-
-GEBURTSORT
-
-26.5.1958
-
-GEBURTSDATUM
-
-1956
-29.1.1953
-
-МЕТЕЛИЦА
+КУПРИЯНОВ
 Николай
-Тимофеевич
-ПИЩУЛЕНОК
-Михаил Васильевич
+Михайлович
+
+Купрыянаў
+Мiкалай
+Мiхайлавiч
+
+Kupriyanov Nikolai
+Mikhailovich
+(Kupryianau Mikalai
+Mikhailavich)
 
 NAME
 (Russische Schreibweise)
-
-Naumov, Vladimir Vladimïrovich
-Yermoshina Lydia Mihajlovna
-
-Sheyman (Sheiman),
-Victor Vladimirovich
-Pavlichenko (Pavliuchenko),
-Dmitri (Dmitry) Valeriyevich
 
 NAME
 (Belarussische
@@ -713,33 +724,310 @@ NAME
 
 Aussenhandel
 
-Vorsitzender des zentralen
-Wahlausschusses des
-Verwaltungsbezirks Mogilew
-Vorsitzender des zentralen
-Wahlausschusses des
-Verwaltungsbezirks Witebsk
-Staatssekretär des Sicherheitsrates
-Leiter der Spezialeinsatzkräfte
-des Innenministeriums
-(SOBR)
-Innenminister
-Vorsitzende der Zentralen
-Wahlkommission
-Oberstleutnant der Miliz,
-Einheit für besondere Zwecke
-(OMON), Innenministerium
+13.7.1948
+
+27.1.1957
+
+GEBURTSDATUM
+
+Borisow
+
+Sduditsche,
+Distrikt Swetlogorsk, Verwaltungsbezirk
+Gomel
+Здудичи
+Светлогорского
+района
+Гомельской
+области
+
+GEBURTSORT
+
+ADRESSE
+
+NUMMER
+DES
+REISEPASSES
+
+Leiter des Gewerkschaftsbundes
+Vorsitzender des
+zentralen Wahlausschusses des
+Verwaltungsbezirks Brest
+Vorsitzender des
+zentralen Wahlausschusses des Verwaltungsbezirks Gomel
+
+Erster stellvertretender
+Vorsitzender des KGB
+
+Vorsitzender des KGB
+
+Stellvertretender Generalstaatsanwalt
 
 FUNKTION
 
 946.231.116.9
 
-Anhang 2
+МЕТЕЛИЦА
+Николай
+Тимофеевич
+ПИЩУЛЕНОК
+Михаил Васильевич
+
+Курловiч
+Уладзiмiр
+Анатольевiч
+
+Мяцелiца
+Мiкалай
+Цiмафеевiч
+
+Пiшчулёнак
+Мiхаiл
+Васiльевiч
+
+Kurlovich Vladimir
+Anatolievich
+(Kurlovich Uladzimir
+Anatolievich)
+Metelitsa Nikolai
+Timofeevich
+(Miatsielitsa Mikalai
+Tsimafeevich)
+Pishchulenok Mikhail
+Vasilievich
+(Pishchulenak Mikhail
+Vasilievich)
+Sheyman (Sheiman),
+Victor Vladimirovich
+
+9
+
+КУРЛОВИЧ
+Владимир
+Анатольевич
+
+Карпенка Iгар
+Васiльевiч
+
+Karpenko Igor
+Vasilievich
+(Karpenka Ihar
+Vasilievich)
+
+КАРПЕНКО Игорь
+Васильевич
+
+Лучына
+ЛУЧИНА Леонид
+Леанiд
+Александрович
+Аляксандравiч
+
+Luchina Leonid
+Aleksandrovich
+
+NAME
+(Russische Schreibweise)
+
+NAME
+(Belarussische
+Schreibweise)
+
+NAME
+(Englische Schreibweise)
+
+Massnahmen gegenüber Belarus
+
+26.5.1958
+
+28.4.1964
+
+18.11.1947
+
+GEBURTSDATUM
+
+Gebiet Grodno
+
+Nowokusnetsk,
+Verwaltungsbezirk Kemerowo, Russland
+Новокузнецк
+Кемеровской
+области, Россия
+
+Verwaltungsbezirk Minsk
+
+GEBURTSORT
+
+ADRESSE
+
+NUMMER
+DES
+REISEPASSES
+
+Vorsitzender des
+zentralen Wahlausschusses des Verwaltungsbezirks Minsk
+Vorsitzender des
+zentralen Wahlausschusses des Verwaltungsbezirks Mogilew
+Vorsitzender des
+zentralen Wahlausschusses des Verwaltungsbezirks Witebsk
+Staatssekretär des Sicherheitsrates
+
+Vorsitzender des
+zentralen Wahlausschusses des Verwaltungsbezirks Grodno
+Vorsitzender des
+zentralen Wahlausschusses der Stadt
+Minsk
+
+FUNKTION
+
+946.231.116.9
+
+10
+
+Migun Andrei Arkadevich Мігун Андрэй
+Аркадзевiч
+
+Ясіновіч
+Леанід
+Станіслававіч
+
+Yasinovich Leonid
+Stanislavovic
+
+МИГУН Андрей
+Аркадевич
+
+ЯСИНОВИЧ
+Леонид
+Станиславович
+
+Бортнік
+БОРТНИК Сергей
+Сяргей
+Александрович
+Аляксандравiч
+
+Bortnik Sergei
+Aleksandrovich
+
+РЫБАКОВ Алексей
+
+NAME
+(Russische Schreibweise)
+
+Рыбакоў
+Аляксей
+
+NAME
+(Belarussische
+Schreibweise)
+
+Rybakov Alexei
+
+Pavlichenko
+(Pavliuchenko),
+Dmitri (Dmitry)
+Valeriyevich
+Naumov, Vladimir
+Vladimïrovich
+Yermoshina Lydia
+Mihajlovna
+Podobed Yuri
+Nikolaevich
+
+NAME
+(Englische Schreibweise)
+
+Aussenhandel
+
+Ul. Jesenina
+31-1-104,
+Minsk
+
+Leiter der Spezialeinsatzkräfte des Innenministeriums (SOBR)
+
+FUNKTION
+
+5.2.1978
+
+26.11.1961
+
+28.5.1953
+
+5.3.1962
+
+MP1313262
+
+Ul. Goretskovo Maksima
+53-16, Minsk
+Minsk
+
+MP0515811
+
+Ul. Surganovo MP0469554
+80-263,
+Minsk
+
+Buchany, Ver- Ul. Gorovtsa
+waltungsbezirk
+4-104, Minsk
+Witebsk
+
+Minsk
+
+Staatsanwalt
+
+Richter beim Bezirksgericht Minsk Zentralny
+
+Staatsanwalt
+
+Richter beim Bezirksgericht Minsk
+Moskowsky
+
+Vorsitzende der Zentralen
+Wahlkommission
+Oberstleutnant der Miliz,
+Einheit für besondere
+Zwecke (OMON),
+Innenministerium
+
+NUMMER
+DES
+REISEPASSES
+
+29.1.1953
+
+Slutsk, Region
+Minsk
+Slutsk, Region
+Minsk
+
+ADRESSE
+
+Innenminister
+
+Witebsk
+
+GEBURTSORT
+
+1956
+
+1966
+
+GEBURTSDATUM
+
+946.231.116.9
+
+Anhang 23
 (Art. 3 Abs. 1)
 
 946.231.116.9
 
-9
+11
+
+3
+
+Fassung gemäss Ziff. I der V des EVD vom 21. Nov. 2006 (AS 2006 4677).
 
 Das Ein- und Durchreiseverbot gilt für sämtliche in Anhang 1 aufgeführten Personen, ferner für Yury (Yurij) Leonidovich Sivakov, geboren am
 5.8.1946 in der Region Sachalin (Russland), ehemaliger Minister für Tourismus und Sport.
@@ -750,6 +1038,6 @@ Massnahmen gegenüber Belarus
 
 946.231.116.9
 
-10
+12
 
 Aussenhandel
