@@ -1,250 +1,244 @@
 ---
 jurisdiction: "NE"
 number: "916.322.1"
-title: "Convention intercantonale sur le service d'inspection et de consultation en matière d'économie laitière Fribourg et Neuchâtel"
+title: "Convention intercantonale de mise en œuvre en matière de consultation en économie laitière"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/60694/fr"
+version: "2006-11-27"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.322.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11487"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.322.1
-21
-juin
-1996
+25 septembre 2006
 
-Convention intercantonale
-sur le service d'inspection et de consultation en
-matière d'économie laitière Fribourg et Neuchâtel
-(SICL-FR-NE)
+Convention intercantonale de mise en œuvre en matière de consultation en économie laitière
 
-Le Canton de Fribourg et la République et Canton de Neuchâtel,
-vu l'ordonnance du 18 octobre 19951) concernant l'assurance de qualité dans
-l'économie laitière (OR-AQL);
-vu l'ordonnance du 24 janvier 19962) sur le contrôle de la qualité et le paiement
-à la qualité du lait commercialité (OPQ);
-vu les autres ordonnances fédérales concernant l'assurance de la qualité et le
-contrôle de la qualité dans l'économie laitière;
-vu les directives de la Centrale fédérale SICL,
-conviennent de ce qui suit:
+[^1]
 
-But et parties
-signataires
+La Direction de l’économie publique du canton de Berne, EOA, par son Office de l’agriculture et de la nature et,
 
-Article premier 1Le Canton de Fribourg et la République et Canton de
-Neuchâtel (ci-après les parties signataires) s'associent par la présente
-convention pour assurer en commun les tâches et les compétences du service
-d'inspection et de consultation en matière d'économie laitière Fribourg et
-Neuchâtel, SICL-FR-NE (ci-après: SICL). Elle règle leur collaboration.
-2
+la Direction des institutions, de l’agriculture et des forêts du canton de Fribourg, DIAF, par l’Institut agricole de l’état de Fribourg, à Grangeneuve, IAG,
 
-Les parties signataires veillent à l'harmonisation de leur législation cantonale
-dans le domaine de l'inspection et de la consultation en matière d'économie
-laitière.
-Droit applicable
+(ci-après les partenaires)
 
-Art. 2 1Le SICL accomplit ses tâches, agit selon ses compétences et assure
-ses prestations en vertu:
-a) du droit fédéral applicable en la matière;
-b) des mandats confiés par les parties signataires;
-c) des dispositions prises par la Commission de surveillance du SICL (ciaprès: commission SICL).
-2
+**vu**
 
-En exécution de la présente convention, les droits et les obligations des
-parties signataires se déterminent selon la société simple au sens de l'article
-530 du code des obligations, sous réserve de la présente convention.
-3
+l’Ordonnance du 23 novembre 2005 sur la qualité du lait (OQL)[^2] ;
 
-Dans l'exécution des tâches du SICL, le droit cantonal applicable se
-détermine d'après le lieu de la production de lait et des produits laitiers soumis
-aux activités du SICL. Le statut du personnel du SICL est soumis au droit
-cantonal de l'autorité qui a nommé l'argent du SICL.
+les lois cantonales y relatives ;
 
-FO 1996 No 47
-1)
-RS 916.351.0
-2)
-RS 916.351.2
+la convention de base conclue les 16 novembre et 15 décembre 2005 entre les cantons de Berne et de Fribourg ;
 
-1
+**considérant**
 
-916.322.1
-Champ
-d'application
+que les partenaires, suite notamment aux modifications de la législation fédérale en matière d’assurance qualité en économie laitière ont conclu la convention de base précitée ;
 
-Art. 3 1La présente convention est applicable pour le territoire cantonal
-fribourgeois et pour le territoire couvert par la Fédération laitière neuchâteloise.
-2
+qu’ils considèrent les dispositions de la convention de base suffisamment précises concernant la collaboration entre les laboratoires de Zollikofen et de Grangeneuve ;
 
-Toute extension est subordonnée à l'accord des parties signataires.
+que la convention de mise en œuvre peut se limiter à la collaboration convenue portant sur la consultation, la formation continue et aux analyses d’assurance qualité dans les domaines de la production et de la transformation laitières, au sens de l’article 13 de l’OQL ;
 
-3
+que les partenaires, désirant promouvoir la collaboration intercantonale dans les domaines mentionnés, saluent le principe du renforcement de leur action par d’autres cantons et qu’ils répondront à des démarches respectives ;
 
-Le chef SICL peut conclure avec des SICL partenaires des arrangements
-particuliers pour des cas touchant les régions limitrophes et qui sont de minime
-importance.
-Commission de
-surveillance du
-SICL, composition
+**conviennent :**
 
-Art. 4 1La Commission de surveillance du SICL (ci-après: commission SICL),
-rattachée administrativement à l'institut agricole de l'Etat de Fribourg, est
-composée de dix-huit membres comme suit:
-1. pour le Canton de Fribourg:
-a) représentants de l'Etat:
-– le conseiller d'Etat directeur responsable de l'agriculture, délégué de la
-partie signataire fribourgeoise;
-– le vétérinaire cantonal;
-– le chimiste cantonal;
-– le directeur de l'institut agricole de l'Etat de Fribourg;
-b) représentants des fédérations laitières:
-– le représentant de la Fédération des sociétés fribourgeoises de laiterie,
-FSFL;
-– le représentant du Milchverband Bern, MVB;
-– le représentant de la Fédération laitière vaudoise-fribourgeoise, FLVF;
-c) représentants des associations de fromagers:
-– les deux représentants de la Société des laitiers fribourgeois, SLF;
-– le représentant du Freiburgischer Käserverein, FKV;
-d) représentants des industries:
-– le représentant de Conserves Estavayer S.A., CESA;
-– le représentant de Crémo S.A.;
-– le représentant de Nestlé S.A.;
-2. pour la République et canton de Neuchâtel:
-a) représentants de l'Etat:
-– le chef du service de l'économie agricole, délégué de la partie signataire
-neuchâteloise;
-– le vétérinaire cantonal;
-b) représentant de la fédération laitière:
-– le représentant de la Fédération laitière neuchâteloise, FLN;
-c) représentant des fromagers:
-– un représentant;
-d) représentant des industries:
-– le représentant de Toni Neuchâtel S.A.
+###### Article premier Société, associés et but
 
-2
+<sup>1</sup> Sous le nom de « CASEi », il est constitué une société simple de durée indéterminées au sens des articles 530ss du Code des Obligations[^3]. Ses associés sont les partenaires définis ci-dessus, représentés par leurs unités administratives cantonales respectives, en charge de la promotion de la qualité du lait et des produits laitiers.
 
-916.322.1
-2
+<sup>2</sup> Elle a pour but la mise en œuvre des dispositions de la convention de base précitée se rapportant à la consultation, à la formation continue et aux analyses de l’assurance qualité dans les domaines de la production et de la transformation laitières.
 
-La présidence et la vice-présidence de la commission SICL sont assumées
-par les délégués des parties signataires. Ils sont nommés par les parties
-signataires.
-3
+<sup>3</sup> La CASEi est placée sous la haute surveillance des gouvernements des partenaires.
 
-Chaque partie signataire nomme ses représentants conformément à son droit
-cantonal qui règle aussi leur statut. L'indemnisation est effectuée sur la base
-du tarif appliqué par l'Etat de Fribourg.
-4
+###### Art. 2 Unités techniques et administratives
 
-Les fédérations laitières sont représentées par le président ou par un membre
-du conseil d'administration. Leur directeur est aussi invité aux séances de la
-commission SICL et y participe avec voix consultative.
-Commission SICL, Art. 5 1La commission SICL représente le SICL et assume les tâches et les
-tâches et
-compétences qui lui sont attribuées par le droit fédéral et par le droit cantonal
-compétences,
-des parties signataires. Elle prend ses décisions à la majorité des membres
-bureau
+<sup>1</sup> Les unités techniques et administratives de CASEi sont installées à l’Institut agricole de Fribourg, à Grangeneuve.
 
-présents et représentés et à l'unanimité de son président et de son viceprésident. Ses frais sont à la charge du SICL.
-2
+<sup>2</sup> Ce dernier assume la gestion du personnel, la facturation et la comptabilité de CASEi et prend à sa charge leurs coûts et la location des locaux à l’usage commun des partenaires.
 
-Elle se réunit aussi souvent que nécessaire sur invitation écrite du président
-et arrête en particulier le budget, les tarifs, ainsi que le rapport d'activité
-annuel, les comptes et la répartition des charges après avoir pris l'avis des
-vérificateurs de comptes mandatés par elle.
-3
+###### Art. 3 Antennes cantonales
 
-Elle peut déléguer des compétences à son bureau formé par sept de ses
-membres comme suit:
-– le président;
-– le vice-président;
-– le directeur de l'institut agricole de l'Etat de Fribourg;
-– un représentant des fédérations laitières, pour le Canton de Fribourg;
-– le représentant de la fédération laitière, pour la République et Canton de
-Neuchâtel;
-– un représentant des associations de fromagers;
-– un représentant des industries.
-4
+<sup>1</sup> Chaque partenaire de CASEi dispose d’une antenne regroupant le personnel qui lui est affecté pour les activités de CASEi et décide, sous réserve des compétences de la cheffe ou du chef de CASEi, de l’organisation de son activité sur son territoire cantonal.
 
-Le bureau prend ses décisions par analogie aux dispositions valables pour la
-commission SICL.
-5
+<sup>2</sup> Les collaboratrices et collaborateurs respectifs sont rattachés à l’unité administratives dont dépend l’antenne.
 
-La commission SICL ou son bureau peuvent déléguer certaines de leurs
-tâches et de leurs compétences au chef SICL.
-Personnel
+<sup>3</sup> Selon les besoins des activités de CASEi, le personnel d’un partenaire peut être appelé à œuvrer au profit de l’autre partenaire requérant. Dans ce cas, la responsabilité civile :
 
-Art. 6 La commission SICL arrête l'organigramme du SICL selon les
-exigences fédérales et ses propres décisions ainsi que selon le cadre
-budgétaire alloué. Elle préavise à l'attention des autorités de nomination des
-parties signataires les propositions d'engagement de personnel émises par le
-chef SICL, qui assure la recherche, la sélection et la conduite du personnel
-SICL.
+- a) envers les bénéficiaires et les autres tiers se détermine selon le droit cantonal du partenaire requérant ;
+- b) du personnel se détermine selon le droit cantonal du partenaire qui le met à disposition au profit du partenaire requérant.
 
-Analyses
+Le cas échéant, des procédures selon la LP[^4] en faveur de CASEi sont introduites et suivies par l’antenne du canton dans lequel le débiteur a son siège.
 
-Art. 7 Les analyses en exécution de cette convention sont confiées:
-a) à l'unité de la station laitière du Laboratoire agro-alimentaire fribourgeaois;
-b) au laboratoire de l'antenne neuchâteloise en ce qui concerne les analyses
-rapides;
+###### Art. 4 Analyses
 
-3
+<sup>1</sup> Chaque partenaire veille à ce que les analyses liées à l’assurance de la qualité du lait soient confiées au Laboratoire agroalimentaire de l’Institut agricole de l’état de Fribourg, à Grangeneuve (LAAF).
 
-916.322.1
-c) au Laboratoire vétérinaire cantonal neuchâtelois en ce qui concerne les
-analyses microbiologiques d'échantillons de lait de mammite prélevées sur
-le territoire couvert par la Fédération Laitière Neuchâteloise.
-Financement
+<sup>2</sup> La CASEi et le LAAF collaborent à l’organisation des transports des échantillons et la transmission des résultats.
 
-Art. 8 1Le financement du SICL est assuré par les dispositions du droit
-fédéral en la matière, subsidiairement par les décisions de la commission
-SICL.
-2
+<sup>3</sup> Le LAAF facture directement ses prestations aux bénéficiaires.
 
-La part des parties signataires est supportée par chacune au prorata:
+###### Art. 5 Conseil de gestion
 
-a) de la quantité de lait produite sur leur territoire couvert par la présente
-convention en ce qui concerne les frais de l'inspection;
-b) du nombre des fromageries de leur territoire couvert par la présente
-convention en ce qui concerne les frais de la consultation fromagère;
-c) de la quantité de lait commercial par fédération laitière pour le rayon du
-SICL en ce qui concerne la consultation en production laitière;
-d) des exploitations d'alpage en ce qui concerne les frais de consultation de la
-production fromagère d'alpage;
-e) du nombre de producteurs de lait de leur territoire couvert par la présente
-convention en ce qui concerne les frais du paiement à la qualité (PQ).
-Durée et résiliation Art. 9
+<sup>1</sup> Le Conseil de gestion est composé d’un membre désigné par chaque partenaire ainsi que de quatre représentants des organisations faîtières de bénéficiaires des prestations de CASEi définis par convention, dont au moins un siège est assuré aux productrices et producteurs ainsi qu’aux utilisatrices et utilisateurs de lait.
 
-1
+<sup>2</sup> Il est présidé à tour de rôle pour une période de deux ans par l’un des partenaires.
 
-La présente convention est conclue pour une première période
-contractuelle de trois ans, soit du 1er janvier 1997 au 31 décembre 1999. Elle
-peut être reconduite tacitement pour une nouvelle période contractuelle de
-trois ans.
+<sup>3</sup> Il siège, sur convocation de son président, au moins deux fois par an, en vue de l’approbation du budget et des comptes annuels.
 
-2
+<sup>4</sup> à titre exceptionnel, chaque membre peut également demander la convocation du Conseil de gestion.
 
-La présente convention peut être résiliée par chaque partie signataire:
+<sup>5</sup> Le Conseil de gestion prend ses décisions à la majorité simple de ses membres présents. En cas d’égalité de voix la présidence départage. La validité des décisions du conseil de gestion est subordonnée à l’accord des partenaires.
 
-a) pour la fin d'une période contractuelle ou
-b) pour la fin d'une année civile, si l'exécution de cette convention lui devient
-intolérable pour cause de justes motifs
-en communiquant, par écrit, sa décision au président de la commission SICL
-et en observant un délai de résiliation de douze mois.
-Entrée en vigueur
+###### Art. 6 Attributions du Conseil de gestion
 
-Art. 10
-2
+<sup>1</sup> Le Conseil de gestion a les attributions suivantes :
 
-1
+- a) il exerce la conduite stratégique des activités de CASEi et prend en compte les avis et les propositions exprimés par les bénéficiaires des prestations de CASEi au sens de l’article 8 ;
+- b) il prépare les éventuelles conventions de collaboration avec d’autres cantons intéressés ;
+- c) il désigne sa présidente ou son président ainsi que sa vice-présidente ou vice-président ;
+- d) il approuve à l’intention des autorités compétentes respectives des partenaires la planification générale des activités et leur financement ainsi que les budgets et les comptes annuels accompagnés respectivement d’un programme d’activités et d’un rapport d’activités ;
+- e) il propose à l’autorité d’engagement, en principe le directeur ou la directrice de l’IAG, la désignation de la cheffe ou le chef de CASEi ;
+- f) il approuve le cahier des charges des collaboratrices et collaborateurs et l’organisation des activités ;
+- g) il veille à harmoniser les conditions de rémunération et les charges sociales des collaboratrices et des collaborateurs ;
+- h) il approuve les contrats-type relatifs aux différentes prestations de service ;
+- i) il prépare l’assemblée consultative annuelle et y participe avec voix consultative.
 
-La présente convention entre en vigueur le 1er janvier 1997.
+<sup>2</sup> Il œuvre selon le droit public et privé applicables et assume les compétences, qui ne sont pas expressément réservés à d’autres organes, autorités ou tiers.
 
-En vue de la mise en place du SICL au sens de la présente convention, les
-parties signataires peuvent convenir de mesures préparatoires préalables, en
-particulier en ce qui concerne l'accréditation, la mise en place de l'inspection et
-de l'analyse pour le paiement à la qualité des laits neuchâtelois par CESA.
+###### Art. 7 Gestion
 
-4
+<sup>1</sup> La gestion de CASEi est confiée à la cheffe ou au chef CASEi.
+
+<sup>2</sup> La cheffe ou le chef CASEi soutient le conseil de gestion et :
+
+- a) veille à l’organisation, à l’harmonisation et à l’exécution des activités de CASEi ;
+- b) établit à l’intention du Conseil de gestion la planification générale des activités et leur financement ainsi que le budget et les comptes annuels et les rapports y relatifs ;
+- c) signe les contrats de prestations de service ;
+- d) organise la formation des collaboratrices et des collaborateurs ;
+- e) préavise l’engagement des collaboratrices et des collaborateurs ;
+- f) elle renseigne régulièrement la présidente ou le président du Conseil de gestion sur le déroulement des activités*.*
+
+###### Art. 8 Assemblée consultative
+
+<sup>1</sup> Les organisations faîtières des bénéficiaires des prestations CASEi, collaborant avec celui-ci par convention, sont représentées à l’assemblée consultative avec deux personnes au maximum (en règle général la présidente ou le président et la vice-présidente ou le vice-président ou sa directrice ou son directeur ou sa ou son secrétaire).
+
+<sup>2</sup> Le Conseil de gestion définit la représentation des bénéficiaires des prestations de CASEi ne disposant pas d’organisation faîtière au sens de l’alinéa 1.
+
+<sup>3</sup> L’assemblée consultative, convoquée chaque année par le conseil de gestion et présidée par la président ou le président de celui-ci :
+
+- a) prend acte du rapport d’activité de CASEi ;
+- b) prend connaissance des comptes et du budget de CASEi ;
+- c) préavise, par rapport à la participation financière des bénéficiaires, les principes de calcul des tarifs et les critères de participation applicables aux contrats collectifs et individuels de CASEi ;
+- d) peut introduire des propositions d’améliorations des activités de CASEi.
+
+<sup>4</sup> Les préavis selon alinéa 3, lettres *c* et *d* sont soumis au vote. Chaque représentante ou représentant au sens de l’alinéa 1 et 2 participant à l’assemblée consultative dispose d’une voix. Pour être approuvés les avis et propositions doivent être adoptés par la majorité simple des voix exprimées.
+
+###### Art. 9 Financement
+
+<sup>1</sup> Le financement de CASEi est assuré, sur la base d’un budget annuel, à raison de 70% par les bénéficiaires des prestations de CASEi, déduction faite des subventions acquises et des recettes issues de prestations particulières, telles que TVA encaissée, prestations d’enseignement et contrôles divers.
+
+<sup>2</sup> Le solde des coûts à charge des cantons, est réparti comme suit :
+
+- a) les coûts sont subdivisés en :
+  - montant à charge de la consultation en production laitière : 30% ;
+  - montant à charge de la consultation fromagère : 70%.
+- b) les montants afférents à ces prestations sont répartis entre les partenaires selon les modalités suivantes :
+  - selon le nombre des producteurs de lait pour le montant affecté à la consultation en production laitière ;
+  - selon le nombre de fromageries pour le montant affecté à la consultation fromagère.
+
+<sup>3</sup> La participation des bénéficiaires des prestations de CASEi est définie contractuellement.
+
+<sup>4</sup> Comptabilité et comptes de CASEi sont soumis au contrôle par l’Inspection des finances du canton de Fribourg.
+
+<sup>5</sup> Les cantons et les organisations respectives prennent en charge l’indemnisation des personnes qui les représentent.
+
+###### Art. 10 Recettes et dépenses
+
+<sup>1</sup> La totalité des recettes ainsi que des dépenses de fonctionnement liées aux activités communes sont respectivement enregistrées, facturées, perçues et payées par l’IAG.
+
+<sup>2</sup> Les autres dépenses de fonctionnement admises (dépenses en personnel, charges sociales, de bureau, informatiques, etc.) sont avancées par les partenaires respectifs.
+
+<sup>3</sup> Les opérations comptables font l’objet d’un décompte entre partenaires au plus tard à mi-janvier de chaque année.
+
+###### Art. 11 Dépenses d’investissement
+
+<sup>1</sup> Les investissements nécessaires à l’exécution des tâches communes de CASEi sont pris en charge par l’IAG. Leur amortissement au taux usuel de l’état de Fribourg est imputé aux partenaires, dans les comptes annuels.
+
+<sup>2</sup> En cas de résiliation de la convention de base, l’IAG rembourse aux partenaires la valeur résiduelle des investissements effectués, selon les modalités de financement prévues à l’article 9, alinéa 2, lettre *b*.
+
+###### Art. 12 Dispositions finales
+
+<sup>1</sup> La présente convention entre en vigueur au 1<sup>er</sup> janvier 2007, sous réserve qu’une majorité des bénéficiaires des prestations de CASEi potentiels, représentés par leurs organisations faîtières, aient signé à cette date un contrat de collaboration avec la CASEi.
+
+<sup>2</sup> Les stations cantonales actuelles des cantons de Berne et de Fribourg sont chargées, d’exécuter les travaux préparatifs nécessaires à l’entrée en vigueur.
+
+<sup>3</sup> La résiliation de la présente convention est soumise aux mêmes conditions que la convention de base.
+
+**ANNEXE 1**
+
+25 octobre 2006[^5]
+
+Convention d’adhésion de la République et du Canton de Neuchâtel à la convention intercantonale de mise en œuvre en matière de consultation en économie laitière[^6]
+
+[^7]
+
+La Direction de l’économie publique du canton de Berne, EOA, par son Office de l’agriculture et de la nature, OAN,
+
+la Direction des institutions, de l’agriculture et des forêts du canton de Fribourg, DIAF, par l’Institut agricole de l’état de Fribourg, à Grangeneuve, IAG,
+
+et
+
+le Département de l’économie de la République et du Canton de Neuchâtel, DEC, par son service de l’économie agricole, SEA,
+
+(ci-après les partenaires)
+
+**vu**
+
+l’ordonnance du 23 novembre 2005 sur la qualité du lait (OQL)[^8] ;
+
+les lois cantonales y relatives ;
+
+la déclaration d’intention du 30 juin 2005 des cantons de Berne et Fribourg, et son annexe, la convention de base conclue le 15 décembre 2005 par ces deux cantons ;
+
+la convention de mise en œuvre précitée
+
+**conviennent**
+
+###### Article premier Partenaires et qualité d’associé
+
+<sup>1</sup> Sur la base de la convention de mise en œuvre précitée (ci-après : la convention), les partenaires des cantons de Berne et de Fribourg élargissent la qualité d’associé de CASEi à la République et du Canton de Neuchâtel, qui en accepte de saisir les droits et obligations comme nouveau partenaire à la convention.
+
+<sup>2</sup> L’adhésion du nouveau partenaire devient effective par la signature de son représentant.
+
+###### Art. 2 Antenne cantonale neuchâteloise
+
+Pour l’exercice en territoire neuchâtelois des activités relevant de la convention, le canton de Neuchâtel met à disposition une antenne cantonale à Cernier, au sens de l’article 3 de la convention. Cette antenne dispose actuellement d’un collaborateur, rattaché au service de l’économie agricole, d’un bureau et d’un laboratoire pour les analyses de routine.
+
+**ANNEXE 2**
+
+25 octobre 2006[^9]
+
+Approbation de la convention d’adhésion de la République et du Canton de Neuchâtel à la convention intercantonale de mise en œuvre du 25 septembre 2006 en matière de consultation en économie laitière[^10]
+
+[^11]
+
+**vu**
+
+les besoins et les dispositions propres de chaque canton ;
+
+l’article 1, alinéa 3 de la convention intercantonale de mise en oeuvre du 25 septembre 2006 en matière de consultation en économie ;
+
+###### Article unique
+
+La convention d’adhésion du 25 octobre 2006 en matière de consultation en économie laitière est approuvée par le conseiller d’état, directeur de l’économie publique du canton de Berne, le conseiller d’état, directeur des institutions, de l’agriculture et des forêts du canton de Fribourg ainsi que le conseiller d’état, chef du département de l’économie du canton de Neuchâtel.
+
+[^1]: Non publiée dans la FO
+[^2]: RS 916.351.0, entrée en vigueur le 1<sup>er</sup> janvier 2007 (RO 2005 5567)
+[^3]: RS 320
+[^4]: RS 281.1
+[^5]: date de l’apposition de la première signature
+[^6]: Convention d’adhésion signée par le Canton de Berne, le 17 novembre 2006, le Canton de Fribourg, le 25 octobre 2006 et le Canton de Neuchâtel, le 27 novembre 2006
+[^7]:
+[^8]: RS 916.351.0, entrée en vigueur le 1<sup>er</sup> janvier 2007 (RO 2005 5567)
+[^9]: Date de l’apposition de la première signature
+[^10]: Convention d’adhésion signée par le Canton de Berne, le 20 novembre 2006, le Canton de Fribourg, le 9 novembre 2006 et le Canton de Neuchâtel, le 4 décembre 2006
+[^11]:
