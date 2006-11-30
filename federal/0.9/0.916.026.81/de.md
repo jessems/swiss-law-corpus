@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20060101-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 6. Juni 2006)
+(Stand am 1. Dezember 2006)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -7057,22 +7057,85 @@ Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung best
 89 L 0676: Richtlinie 89/676/EWG des Rates vom 21. Dezember 1989 (ABl.
 L 398 vom 30.12.1989, S. 18).
 
+9. Für alle Einfuhren von Weinbauerzeugnissen mit Ursprung in der Schweiz in die
+Gemeinschaft ist das nachstehende Begleitpapier vorzulegen. Dieses Begleitpapier
+ersetzt das Dokument VI1 gemäss der Verordnung (EG) Nr. 883/2001 der Kommission vom 24. April 2001 mit Durchführungsbestimmungen der Verordnung (EG) Nr.
+1493/1999 des Rates hinsichtlich der Handelsregelung für Erzeugnisse des Weinsektors mit Drittländern.37
+
+37
+
+ABI, L 128 vom 10.5.2001, S. 1.
+
 119
 
 0.916.026.81
 
 Landwirtschaft
 
-Rechtsakte, die die Parteien zur Kenntnis nehmen
-Die Parteien nehmen den Inhalt der folgenden Rechtsakte zur Kenntnis:
+Begleitpapier38 für die Beförderung von Weinbauerzeugnissen mit Ursprung
+in der Schweiz39
+1. Versender (Name und Anschrift):
+
+2. Bezugsnummer:
+4. Zuständige schweizerische Behörde des
+Versandortes
+(Bezeichnung und Anschrift):
+
+3. Empfänger (Name und Anschrift):
+6. Versanddatum:
+
+5. Beförderer und andere Angaben zur
+Beförderung:
+
+7. Lieferort:
+
+8. Bezeichnung des Erzeugnisses:
+
+9. Menge:
+
+10. Zusätzliche Angaben:
+
+11. Los (Nummer):
+
+12. Bescheinigung (für bestimmte Weine):
+13. Angaben bei Ausfuhren von Offenwein:
+Vorhandener Alkoholgehalt:
+Behandlungen:
+14. Kontrollvermerk des zuständigen
+EU-Behörde:
+
+15. Firma des Unterzeichners
+(mit Telefonnummer):
+16. Name des Unterzeichners:
+17. Ort, Datum:
+18. Unterschrift:
+
+38
+
+39
 
 120
+
+Gemäss Anhang 7 Anlage 1 Buchstabe B Nummer 9 des Abkommens vom 21. Juni 1999
+zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft
+über den Handel mit landwirtschaftlichen Erzeugnissen
+Für die Ausstellung dieses Dokuments gilt als Weinbauzone das gesamte Hoheitsgebiet
+der Schweizerischen Eidgenossenschaft»
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 2
 
+Rechtsakte, die die Parteien zur Kenntnis nehmen
+Die Parteien nehmen den Inhalt der folgenden Rechtsakte zur Kenntnis:
+
+121
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 2
 Geschützte Namen gemäss Artikel 6
 
 A. Geschützte Namen von Weinbauerzeugnissen mit Ursprung
@@ -7082,7 +7145,7 @@ I. Besondere traditionelle Begriffe der Gemeinschaft
 
 Folgende Begriffe, die in Artikel 1 der Verordnung (EWG) Nr. 823/87 des
 Rates zur Festlegung besonderer Vorschriften für Qualitätsweine bestimmter
-Anbaugebiete37, zuletzt geändert durch die Verordnung (EG) Nr. 1426/9638,
+Anbaugebiete40, zuletzt geändert durch die Verordnung (EG) Nr. 1426/9641,
 genannt sind:
 (i) der Begriff «Qualitätswein bestimmter Anbaugebiete», einschliesslich
 seiner Abkürzung «Qualitätswein b. A.», sowie die entsprechenden
@@ -7098,31 +7161,34 @@ Gemeinschaft, und der Begriff «Sekt bestimmter Anbaugebiete» oder
 
 Folgende Begriffe, die in der Verordnung (EWG) Nr. 4252/88 des Rates
 über die Herstellung und Vermarktung von in der Gemeinschaft erzeugten
-Likörweinen39, zuletzt geändert durch die Verordnung (EG) Nr. 1629/98 des
-Rates40, genannt sind:
+Likörweinen42, zuletzt geändert durch die Verordnung (EG) Nr. 1629/98 des
+Rates43, genannt sind:
 – «οινοζ ϕυσικοζ γλυκυζ»
 – «vino generoso»
 – «vino generoso de licor»
 – «vinho generoso»
 – «vino dulce natural»
 
-37
-38
-39
 40
+41
+42
+43
+
+122
 
 ABl. L 84 vom 27.3.1987, S. 59.
 ABl. L 184 vom 24.7.1996. S.1.
 ABl. L 373 vom 31.12.1988, S. 59.
 ABl. L 210 vom 28.7.1998, S. 11.
 
-121
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 –
 –
 –
 1.3
+
+0.916.026.81
 
 «vino dolce naturale»
 «vinho dolce natural»
@@ -7192,11 +7258,11 @@ Saale-Unstrut
 Sachsen
 Württemberg
 
-122
+123
+
+0.916.026.81
 
 Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.2
 
@@ -7205,8 +7271,6 @@ Namen der Bereiche, Gemeinden oder Ortsteile
 1.2.1
 
 Bestimmtes Anbaugebiet Ahr
-
-0.916.026.81
 
 (a) Bereich:
 Bereich Walporzheim/Ahrtal
@@ -7280,9 +7344,11 @@ Bensheim
 
 Bensheim-Auerbach
 Bensheim-Schönberg
-123
 
-0.916.026.81
+124
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Dietzenbach
 Erbach
 Gross-Umstadt
@@ -7290,7 +7356,7 @@ Hambach
 Heppenheim
 1.2.3
 
-Landwirtschaft
+0.916.026.81
 
 Klein-Umstadt
 Rossdorf
@@ -7375,11 +7441,9 @@ Nassau
 Neurath
 Niederburg
 Niederdollendorf
+125
 
-124
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Niederhammerstein
 Niederheimbach
 Nochern
@@ -7397,7 +7461,7 @@ Rheinbrohl
 Rheindiebach
 1.2.4
 
-0.916.026.81
+Landwirtschaft
 
 Rhens
 Rhöndorf
@@ -7446,6 +7510,7 @@ Altärchen
 Altenberg
 Annaberg
 Apotheke
+126
 
 Römerlay
 Rosenhang
@@ -7463,9 +7528,9 @@ Brauneberg
 Braunfels
 Brüderberg
 Bruderschaft
-125
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Burg Warsberg
 Burgberg
 Burglay
@@ -7513,9 +7578,8 @@ Honigberg
 Hubertusberg
 Hubertuslay
 Johannisbrünnchen
-126
 
-Landwirtschaft
+0.916.026.81
 
 Juffer
 Kapellchen
@@ -7564,9 +7628,9 @@ Paulinsberg
 Paulinslay
 Pfirsichgarten
 Quiriniusberg
+127
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Rathausberg
 Rausch
 Rochusfels
@@ -7614,8 +7678,9 @@ Cochem
 Cond
 Detzem
 Dhron
+128
 
-0.916.026.81
+Landwirtschaft
 
 Schlemmertröpfchen
 Schloss Thorner Kupp
@@ -7663,9 +7728,9 @@ Godendorf
 Gondorf
 Graach
 Grewenich
-127
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Güls
 Hamm
 Hatzenport
@@ -7713,9 +7778,8 @@ Löf
 Longen
 Longuich
 Lorenzhof
-128
 
-Landwirtschaft
+0.916.026.81
 
 Lörsch
 Lösnich
@@ -7764,9 +7828,9 @@ Perl
 Piesport
 Platten
 Pölich
+129
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Poltersdorf
 Pommern
 Portz
@@ -7797,7 +7861,7 @@ Staadt
 Starkenburg
 1.2.5
 
-0.916.026.81
+Landwirtschaft
 
 Tarforst
 Tawern
@@ -7846,13 +7910,14 @@ Sonnenborn
 Abtei
 Alte Römerstrasse
 Altenberg
+130
 
 Altenburg
 Apostelberg
 Backöfchen
-129
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Becherbrunnen
 Berg
 Bergborn
@@ -7900,9 +7965,8 @@ Bingerbrück
 Bockenau
 Boos
 Bosenheim
-130
 
-Landwirtschaft
+0.916.026.81
 
 Löhrer Berg
 Lump
@@ -7950,9 +8014,9 @@ Desloch
 Dorsheim
 Duchroth
 Ebernburg
+131
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Eckenroth
 Feilbingert
 Gaugrehweiler
@@ -7989,7 +8053,7 @@ Oberhausen
 Obermoschel
 1.2.6
 
-0.916.026.81
+Landwirtschaft
 
 Oberndorf
 Oberstreit
@@ -8036,15 +8100,16 @@ Deutelsberg
 Erntebringer
 Gottesthal
 
+132
+
 Heiligenstock
 Honigberg
 Mehrhölzchen
 Steil
 Steinmacher
 
-131
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 (c) Einzellagen:
 Dachsberg
 Doosberg
@@ -8082,7 +8147,7 @@ Mainz-Kostheim
 Martinsthal
 1.2.7
 
-Landwirtschaft
+0.916.026.81
 
 Langenstück
 Lenchen
@@ -8128,15 +8193,14 @@ Abtey
 Adelberg
 Auflangen
 Bergkloster
-132
 
 Burg Rodenstein
 Domblick
 Domherr
 Gotteshilfe
+133
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Güldenmorgen
 Gutes Domtal
 Kaiserpfalz
@@ -8184,8 +8248,9 @@ Goldberg
 Goldenes Horn
 Goldgrube
 Goldpfad
+134
 
-0.916.026.81
+Landwirtschaft
 
 Rehbach
 Rheinblick
@@ -8233,9 +8298,9 @@ Kehr
 Kieselberg
 Kirchberg
 Kirchenstück
-133
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Kirchgärtchen
 Kirchplatte
 Klausenberg
@@ -8283,9 +8348,8 @@ Rheinhöhe
 Ritterberg
 Römerberg
 Römersteg
-134
 
-Landwirtschaft
+0.916.026.81
 
 Rosenberg
 Rosengarten
@@ -8334,9 +8398,9 @@ Vogelsang
 Wartberg
 Wingertstor
 Wissberg
+135
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Zechberg
 (d) Gemeinden oder Ortsteile:
 Abenheim
@@ -8383,8 +8447,9 @@ Ensheim
 Eppelsheim
 Erbes-Büdesheim
 Esselborn
+136
 
-0.916.026.81
+Landwirtschaft
 
 Zellerweg am schwarzen
 Herrgott
@@ -8432,9 +8497,9 @@ Horchheim
 Horrweiler
 Ingelheim
 Jugenheim
-135
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Kempten
 Kettenheim
 Klein-Winterheim
@@ -8472,7 +8537,7 @@ Oppenheim
 Osthofen
 1.2.8
 
-Landwirtschaft
+0.916.026.81
 
 Partenheim
 Pfaffen-Schwabenheim
@@ -8522,7 +8587,6 @@ Grafenstück
 Guttenberg
 Herrlich
 Hochmess
-136
 
 Hofstück
 Höllenpfad
@@ -8530,9 +8594,9 @@ Honigsäckel
 Kloster
 Liebfrauenberg
 Kobnert
+137
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Königsgarten
 Mandelhöhe
 Mariengarten
@@ -8580,8 +8644,9 @@ Heiligenberg
 Held
 Herrenberg
 Herrenmorgen
+138
 
-0.916.026.81
+Landwirtschaft
 
 Schloss Ludwigshöhe
 Schnepfenpflug vom Zellertal
@@ -8627,9 +8692,9 @@ Nonnenstück
 Nussbien
 Nussriegel
 Oberschloss
-137
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Ölgassel
 Oschelskopf
 Osterberg
@@ -8677,9 +8742,8 @@ Bolanden
 Bornheim
 Bubenheim
 Burrweiler
-138
 
-Landwirtschaft
+0.916.026.81
 
 Schlossberg
 Schlossgarten
@@ -8727,9 +8791,9 @@ Freisbach
 Friedelsheim
 Gauersheim
 Geinsheim
+139
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Gerolsheim
 Gimmeldingen
 Gleisweiler
@@ -8777,8 +8841,9 @@ Weinstrasse
 Kirchheimbolanden
 Kirrweiler
 Kleinfischlingen
+140
 
-0.916.026.81
+Landwirtschaft
 
 Kleinkarlbach
 Kleinniedesheim
@@ -8827,9 +8892,9 @@ Pleisweiler
 Pleisweiler-Oberhofen
 Queichheim
 Ranschbach
-139
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Rechtenbach
 Rhodt
 Rittersheim
@@ -8849,7 +8914,7 @@ Speyerdorf
 St. Johann
 1.2.9
 
-Landwirtschaft
+0.916.026.81
 
 St. Martin
 Steinfeld
@@ -8897,7 +8962,6 @@ Burg Hoheneck
 Centgrafenberg
 Cyriakusberg
 Dabug
-140
 
 Ölspiel
 Ravensburg
@@ -8919,8 +8983,11 @@ Fürstenberg
 Glatzen
 Harstell
 Heiligenberg
+141
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
+
+Landwirtschaft
 
 Heroldsberg
 Herrgottsweg
@@ -9019,11 +9086,10 @@ Dampfach
 Dettelbach
 Dietersheim
 
-0.916.026.81
+142
 
-141
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 Dingolshausen
 Donnersdorf
 Dorfprozelten
@@ -9070,9 +9136,8 @@ Grossheubach
 Grosslangheim
 Grossostheim
 Grosswallstadt
-142
 
-Landwirtschaft
+0.916.026.81
 
 Güntersleben
 Haidt
@@ -9121,9 +9186,9 @@ Knetzgau
 Köhler
 Kolitzheim
 Königsberg in Bayern
+143
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Krassolzheim
 Krautheim
 Kreuzwertheim
@@ -9171,8 +9236,9 @@ Oberntief
 Oberschleichach
 Oberschwappach
 Oberschwarzach
+144
 
-0.916.026.81
+Landwirtschaft
 
 Obervolkach
 Ochsenfurt
@@ -9221,9 +9287,9 @@ Sommerau
 Sommerhausen
 Staffelbach
 Stammheim
-143
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Steigerwald
 Steinbach
 Stetten
@@ -9256,7 +9322,7 @@ Vögnitz
 Volkach
 Waigolshausen
 
-Landwirtschaft
+0.916.026.81
 
 Waigolsheim
 Walddachsbach
@@ -9304,7 +9370,6 @@ Kocherberg
 Kopf
 Lindauer Seegarten
 Lindelberg
-144
 
 Salzberg
 Schalkstein
@@ -9313,13 +9378,13 @@ Sonnenbühl
 Stautenberg
 Stromberg
 Tauberberg
+145
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Wartbühl
 Weinsteige
 
-0.916.026.81
+Landwirtschaft
 
 Wunnenstein
 
@@ -9414,9 +9479,11 @@ Baach
 Bad Mergentheim
 Bad Friedrichshall
 Bad Cannstatt
-145
 
-0.916.026.81
+146
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Beihingen
 Beilstein
 Beinstein
@@ -9464,9 +9531,8 @@ Ernsbach
 Eschelbach
 Eschenau
 Esslingen
-146
 
-Landwirtschaft
+0.916.026.81
 
 Fellbach
 Feuerbach
@@ -9515,9 +9581,9 @@ Höpfigheim
 Horkheim
 Horrheim
 Hösslinsülz
+147
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Illingen
 Ilsfeld
 Ingelfingen
@@ -9565,8 +9631,9 @@ Mühlacker
 Mühlhausen an der Enz
 Mülhausen
 Mundelsheim
+148
 
-0.916.026.81
+Landwirtschaft
 
 Münster
 Murr
@@ -9615,9 +9682,9 @@ Rosswag
 Rotenberg
 Rottenburg
 Sachsenheim
-147
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Schluchtern
 Schnait
 Schöntal
@@ -9648,7 +9715,7 @@ Unterheinriet
 Unterjesingen
 Untersteinbach
 
-Landwirtschaft
+0.916.026.81
 
 Untertürkheim
 Vaihingen
@@ -9697,7 +9764,6 @@ Burg Neuenfels
 Burg Zähringen
 Fürsteneck
 Hohenberg
-148
 
 Lorettoberg
 Mannaberg
@@ -9705,9 +9771,9 @@ Rittersberg
 Schloss Rodeck
 Schutterlindenberg
 Stiftsberg
+149
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Stiftsberg
 Tauberklinge
 Tauberklinge
@@ -9755,7 +9821,9 @@ Klepberg
 Kochberg
 Kreuzhalde
 
-0.916.026.81
+150
+
+Landwirtschaft
 
 Vogtei Rötteln
 Vulkanfelsen
@@ -9803,9 +9871,9 @@ Sternenberg
 Teufelsburg
 Ulrichsberg
 Weingarten
-149
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Weinhecke
 Winklerberg
 (d) Gemeinden oder Ortsteile:
@@ -9853,9 +9921,8 @@ Broggingen
 Bruchsal
 Buchholz
 Buggingen
-150
 
-Landwirtschaft
+0.916.026.81
 
 Wolfhag
 
@@ -9903,9 +9970,9 @@ Feuerbach
 Fischingen
 Flehingen
 Freiburg
+151
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Friesenheim
 Gailingen
 Gemmingen
@@ -9953,8 +10020,9 @@ Ihringen
 Immenstaad
 Impfingen
 Istein
+152
 
-0.916.026.81
+Landwirtschaft
 
 Jechtingen
 Jöhlingen
@@ -10003,9 +10071,9 @@ Malsch
 Mauchen
 Meersburg
 Mengen
-151
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Menzingen
 Merdingen
 Merzhausen
@@ -10053,9 +10121,8 @@ Oberschüpf
 Obertsrot
 Oberuhldingen
 Oberweier
-152
 
-Landwirtschaft
+0.916.026.81
 
 Odenheim
 Ödsbach
@@ -10104,9 +10171,9 @@ Sinzheim
 Söllingen
 Stadelhofen
 Staufen
+153
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Steinbach
 Steinenstadt
 Steinsfurt
@@ -10135,8 +10202,26 @@ Unterschüpf
 Varnhalt
 Wagenstadt
 Waldangelloch
+(e) Andere Namen:
+Affental/Affentaler
+Badisch Rotgold
+Ehrentrudis
+1.2.12 Bestimmtes Anbaugebiet Saale-Unstrut
+(a) Bereiche:
+Bereich Schloss Neuenburg
+Bereich Thüringen
+(b) Grosslagen:
+Blütengrund
+Göttersitz
+Kelterberg
+Schweigenberg
+(c) Einzellagen:
+Hahnenberg
+Mühlberg
+Rappental
+154
 
-0.916.026.81
+Landwirtschaft
 
 Waldulm
 Wallburg
@@ -10166,26 +10251,8 @@ Zeutern
 Zungweier
 Zunzingen
 
-(e) Andere Namen:
-Affental/Affentaler
-Badisch Rotgold
-Ehrentrudis
-1.2.12 Bestimmtes Anbaugebiet Saale-Unstrut
-(a) Bereiche:
-Bereich Schloss Neuenburg
-Bereich Thüringen
-(b) Grosslagen:
-Blütengrund
-Göttersitz
-Kelterberg
-Schweigenberg
-(c) Einzellagen:
-Hahnenberg
-Mühlberg
-Rappental
-153
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 (d) Gemeinden oder Ortsteile:
 Bad Sulza
 Bad Kösen
@@ -10208,7 +10275,7 @@ Kirchscheidungen
 Klosterhäseler
 Langenbogen
 
-Landwirtschaft
+0.916.026.81
 
 Laucha
 Löbaschütz
@@ -10251,10 +10318,6 @@ Meissen
 Merbitz
 Ostritz
 Pesterwitz
-1.2.14 Andere Namen
-Liebfraumilch
-Liebfrauenmilch
-154
 
 Pillnitz
 Proschwitz
@@ -10263,11 +10326,14 @@ Schlieben
 Seusslitz
 Weinböhla
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-2
+1.2.14 Andere Namen
+Liebfraumilch
+Liebfrauenmilch
+155
 
 0.916.026.81
+
+2
 
 Tafelweine mit geographischer Angabe
 
@@ -10309,11 +10375,13 @@ Trockenbeerenauslese
 Weissherbst
 Winzersekt
 
-155
-
-0.916.026.81
+156
 
 Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 II. Weine mit Ursprung in der Französischen Republik
 A. Geographische Angaben
@@ -10358,11 +10426,6 @@ Lagenamen:
 – Kitterlé
 – Mambourg
 – Mandelberg
-1.1.1.2 Vins délimités de qualité supérieure
-Côtes de Toul
-Moselle
-
-156
 
 – Marckrain
 – Moenchberg
@@ -10391,11 +10454,17 @@ Moselle
 – Zinnkoepflé
 – Zotzenberg
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+1.1.1.2 Vins délimités de qualité supérieure
+Côtes de Toul
+Moselle
+
+157
+
+0.916.026.81
 
 1.1.2
 
-0.916.026.81
+Landwirtschaft
 
 Champagne
 
@@ -10445,6 +10514,7 @@ Gemeindenamen:
 – Romanèche
 – Saint-Amour-Bellevue
 – Saint-Etienne-des-Ouillères
+158
 
 – Saint-Etienne-la-Varenne
 – Saint-Julien
@@ -10481,9 +10551,9 @@ auch ergänzt durch:
 – Côte Saint-Jacques
 – En Montre-Cul
 – La Chapelle Notre-Dame
-157
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Le Chapitre
 – Montrecul
 – Montre-cul
@@ -10531,9 +10601,8 @@ oder eine der folgendenen Angaben:
 – Vaux Ragons
 – Vaucoupin
 – Vosgros
-158
 
-Landwirtschaft
+0.916.026.81
 
 – Vaugiraut
 – Les Fourneaux
@@ -10582,9 +10651,9 @@ Griotte-Chambertin
 Juliénas
 La Grande Rue
 Ladoix
+159
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Ladoix Côte de Beaune
 Latricières-Chambertin
 Mâcon
@@ -10631,8 +10700,9 @@ Mâcon, ergänzt durch den Gemeindenamen:
 – Uchizy
 – Vergisson
 – Verzé
+160
 
-0.916.026.81
+Landwirtschaft
 
 – Vinzelles
 – Viré
@@ -10681,9 +10751,9 @@ Gemeindenamen:
 – Maligny
 – Poilly-sur-Serein
 – Préhy
-159
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Saint-Cyr-les-Colons
 – Villy
 – Viviers
@@ -10702,7 +10772,7 @@ Ruchottes-Chambertin
 Rully
 Saint-Amour
 
-Landwirtschaft
+0.916.026.81
 
 Saint-Aubin
 Saint-Aubin Côte de Beaune
@@ -10768,20 +10838,19 @@ Bugey, ergänzt durch den Namen des
 Gewächses:
 – Anglefort
 
-160
-
 – Arbignieu
 – Cerdon
 – Chanay
 – Lagnieu
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+161
 
+0.916.026.81
 – Machuraz
 – Manicle
 1.1.5
 
-0.916.026.81
+Landwirtschaft
 
 – Montagnieu
 – Virieu-le-Grand
@@ -10855,6 +10924,7 @@ Corse, auch ergänztdurch:
 – Calvi
 – Coteaux du Cap-Corse
 – Figari
+162
 
 – Sartène
 – Porto Vecchio
@@ -10865,13 +10935,12 @@ Côtes de Provence
 Palette
 Patrimonio
 Provence
-161
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.1.7
 
-Landwirtschaft
+0.916.026.81
 
 Languedoc-Roussillon
 
@@ -10950,15 +11019,14 @@ Béarn
 Béarn-Bellocq
 Bergerac
 Buzet
-162
 
 Cahors
 Côtes de Bergerac
 Côtes de Duras
 Côtes du Frontonnais
+163
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Côtes du Frontonnais Fronton
 Côtes du FrontonnaisVillaudric
 Côtes du Marmandais
@@ -10969,7 +11037,7 @@ Gaillac Premières Côtes
 Haut-Montravel
 Irouléguy
 
-0.916.026.81
+Landwirtschaft
 
 Jurançon
 Madiran
@@ -11024,6 +11092,7 @@ Lussac Saint-Emilion
 Margaux
 Médoc
 Montagne Saint-Emilion
+164
 
 Moulis
 Moulis-en-Médoc
@@ -11053,9 +11122,9 @@ ergänzt durch den Gemeindenamen:
 – Gabarnac
 – Haux
 – Latresne
-163
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Langoiran
 – Laroque
 – Le Tourne
@@ -11072,7 +11141,7 @@ ergänzt durch den Gemeindenamen:
 – Saint-Maixant
 1.1.10
 
-Landwirtschaft
+0.916.026.81
 
 – Semens
 – Tabanac
@@ -11120,8 +11189,6 @@ Loire
 Ménétou Salon, auch ergänzt durch
 den Gemeindenamen:
 
-164
-
 – Aubinges
 – Menetou-Salon
 – Morogues
@@ -11151,13 +11218,14 @@ Savennières-Coulée-de-Serrant
 Savennières-Roche-aux-Moines
 Touraine
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+165
 
+0.916.026.81
 Touraine Azay-le-Rideau
 Touraine Amboise
 Touraine Mesland
 
-0.916.026.81
+Landwirtschaft
 
 Val de Loire
 Vouvray
@@ -11218,6 +11286,7 @@ Vin de pays de Bigorre
 Vin de pays des Bouches du Rhône
 Vin de pays du Bourbonnais
 Vin de pays de Cassan
+166
 
 Vin de pays Catalans
 Vin de pays de Caux
@@ -11240,9 +11309,9 @@ Vin de pays du comté de Grignan
 Vin de pays du comté tolosan
 Vin de pays des comtés rhodaniens
 Vin de pays de Corrèze
-165
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Vin de pays de la Côte Vermeille
 Vin de pays des coteaux charitois
 Vin de pays des coteaux d’Enserune
@@ -11290,9 +11359,8 @@ Vin de pays des côtes de Pérignan
 Vin de pays des côtes de Prouilhe
 Vin de pays des côtes de Thau
 Vin de pays des côtes de Thongue
-166
 
-Landwirtschaft
+0.916.026.81
 
 Vin de pays des côtes du Brian
 Vin de pays des côtes de Ceressou
@@ -11341,9 +11409,9 @@ Vin de pays du jardin de la France
 Vin de pays du jardin de la France
 «Pays de Retz»
 Vin de pays des Landes
+167
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Vin de pays de Loire-Atlantique
 Vin de pays du Loir et Cher
 Vin de pays du Loiret
@@ -11373,7 +11441,24 @@ Blanche
 Vin de pays de Saône et Loire
 Vin de pays de la Sarthe
 
-0.916.026.81
+B. Traditionelle Begriffe
+1er cru
+Premier cru
+1er cru classé
+Premier cru classé
+1er grand cru classé
+Premier grand cru classé
+2è cru classé
+Deuxième cru classé
+Appellation contrôlée/A.C.
+Appellation d’origine/A.O.
+Appellation d’origine contrôlée/A.O.C.
+Clos
+Cru
+Cru artisan
+168
+
+Landwirtschaft
 
 Vin de pays de Seine et Marne
 Vin de pays du Tarn
@@ -11405,26 +11490,9 @@ Vin de pays de la Vienne
 Vin de pays de la Vistrenque
 Vin de pays de l’Yonne
 
-B. Traditionelle Begriffe
-1er cru
-Premier cru
-1er cru classé
-Premier cru classé
-1er grand cru classé
-Premier grand cru classé
-2è cru classé
-Deuxième cru classé
-Appellation contrôlée/A.C.
-Appellation d’origine/A.O.
-Appellation d’origine contrôlée/A.O.C.
-Clos
-Cru
-Cru artisan
-167
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Cru bourgeois
 Cru classé
@@ -11476,7 +11544,6 @@ Lanzarote
 Madrid
 Malaga
 Mancha
-168
 
 Manzanilla-Sanlúcar de Barrameda
 Méntrida
@@ -11505,7 +11572,9 @@ Valle de la Orotava
 Ycoden-Daute-Isora
 Yecla
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+169
+
+0.916.026.81
 
 1.2
 
@@ -11538,7 +11607,7 @@ Orrius
 Premià de Dalt
 1.2.3
 
-0.916.026.81
+Landwirtschaft
 
 Premià de Mar
 Roca del vallès
@@ -11602,48 +11671,14 @@ Sagra
 Sanet y Negrals
 Senija
 
-169
+170
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Setla y Mirarrosa
 Teulada
 Tormos
 1.2.4
-
-Pau
-Pedret i Marsà
-Perelada
-Pont de Molins
-Port-Bou
-Port de la Selva
-Rabós
-Roses
-Riumors
-Sant Climent de Sescebes
-Selva de Mar
-Terrades
-Vilafant
-Vilajuïga
-Vilamaniscle
-Vilanant
-Viure
-
-Bestimmtes Anbaugebiet Bierzo
-
-Arganza
-Bembibre
-Borrenes
-Cabañas Raras
-Cacabelos
-Camponaraya
-Carracedelo
-Carucedo
-Castropodame
-Congosto
-Corullón
-Cubillos del Sil
-
-170
 
 Higueruela
 Hoya Gonzalo
@@ -11685,7 +11720,40 @@ Chinchilla de Monte-Aragón
 Corral-Rubio
 1.2.5
 
-Landwirtschaft
+0.916.026.81
+
+Pau
+Pedret i Marsà
+Perelada
+Pont de Molins
+Port-Bou
+Port de la Selva
+Rabós
+Roses
+Riumors
+Sant Climent de Sescebes
+Selva de Mar
+Terrades
+Vilafant
+Vilajuïga
+Vilamaniscle
+Vilanant
+Viure
+
+Bestimmtes Anbaugebiet Bierzo
+
+Arganza
+Bembibre
+Borrenes
+Cabañas Raras
+Cacabelos
+Camponaraya
+Carracedelo
+Carucedo
+Castropodame
+Congosto
+Corullón
+Cubillos del Sil
 
 Fresnedo
 Molinaseca
@@ -11699,11 +11767,13 @@ Vega de Espinareda
 Villadecanes
 Villafranca del Bierzo
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+171
+
+0.916.026.81
 
 1.2.7
 
-0.916.026.81
+Landwirtschaft
 
 Bestimmtes Anbaugebiet Binissalem-Mallorca
 
@@ -11781,6 +11851,8 @@ Bisimbre
 Borja
 Bulbuente
 
+172
+
 Bureta
 Buste
 Fuendejalón
@@ -11790,11 +11862,9 @@ Pozuelo de Aragón
 Tabuenca
 Vera de Moncayo
 
-171
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.2.11 Bestimmtes Anbaugebiet Cariñena
 Aguarón
@@ -11877,11 +11947,11 @@ Bereich Artesa
 Alòs de Balaguer
 Artesa de Segre
 
-172
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+173
 
 0.916.026.81
+
+Landwirtschaft
 
 Foradada
 Penelles
@@ -11963,11 +12033,11 @@ Aia
 Getaria
 Zarautz
 
-173
+174
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.2.18 Bestimmtes Anbaugebiet El Hierro
 Frontera
@@ -12026,7 +12096,6 @@ Canillas de Albaida
 Canillas del Aceituno
 Casabermeja
 Casares
-174
 
 Colmenar
 Cómares
@@ -12048,9 +12117,9 @@ Periana
 Rincón de la Victoria
 Riogordo
 Salares
+175
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Sayalonga
 Sedella
 Sierra de Yeguas
@@ -12058,7 +12127,7 @@ Torrox
 Totalán
 Velez-Málaga
 
-0.916.026.81
+Landwirtschaft
 
 Villanueva del Trabuco
 Villanueva de Tapia
@@ -12106,6 +12175,7 @@ Carrizosa
 Casas de Fernando Alonso
 Casas de Haro
 Casas de los Pinos
+176
 
 Casas de Benitez
 Casas de Guijarro
@@ -12146,9 +12216,9 @@ Malagon
 Manzanares
 Manzaneque
 Marjaliza
-175
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Mascaraque
 Membrilla
 Mesas
@@ -12196,9 +12266,8 @@ Rozalén del Monte
 Saelices
 San Clemente
 Santa Cruz de la Zarza
-176
 
-Landwirtschaft
+0.916.026.81
 
 Santa Maria de los Llanos
 Santa Cruz de los Cañamos
@@ -12247,9 +12316,9 @@ Villar de la Encina
 Villar de Cañas
 Villarejo de Fuentes
 Villares del Saz
+177
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Villarrobledo
 Villarrubia de Santiago
 Villarrubia de los Ojos
@@ -12257,7 +12326,7 @@ Villarrubio
 Villarta de San Juan
 Villasequilla de Yepes
 
-0.916.026.81
+Landwirtschaft
 
 Villatobas
 Villaverde y Pasaconsol
@@ -12329,6 +12398,8 @@ Fernán-Nuñez
 Lucena
 Montalbán
 
+178
+
 Montemayor
 Montilla
 Monturque
@@ -12338,11 +12409,9 @@ Puente Genil
 Rambla
 Santaella
 
-177
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.2.26 Bestimmtes Anbaugebiet Navarra
 (a) Bereich Ribera Baja
@@ -12435,11 +12504,9 @@ Mañeru
 Mendigorria
 Muruzábal
 Obanos
+179
 
-178
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Orisoain
 Oloriz
 Puente la Reina
@@ -12455,7 +12522,7 @@ Gallipienzo
 Javier
 Leache
 
-0.916.026.81
+Landwirtschaft
 
 Tirapu
 Ucar
@@ -12501,6 +12568,8 @@ Llorenç del Penedès
 Martorell
 Mascefa
 
+180
+
 Mediona
 Montmell
 Olèrdola
@@ -12531,14 +12600,13 @@ Subirats
 Torrelavid
 Torrelles de Foix
 
-179
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 Vallirana
 Vendrell, El
 Vilafranca del Penedès
 
-Landwirtschaft
+0.916.026.81
 
 Vilanova i la Geltrú
 Viloví
@@ -12607,7 +12675,6 @@ Anguix
 Aranda de Duero
 Baños de Valdearados
 Berlangas de Roa
-180
 
 Boada de Roa
 Bocos de Duero
@@ -12617,9 +12684,9 @@ Campillo de Aranda
 Canalejas de Peñafiel
 Castillejo de Robledo
 Castrillo de la Vega
+181
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Castrillo de Duero
 Cueva de Roa
 Curiel de Duero
@@ -12657,7 +12724,7 @@ Peñafiel
 Peñaranda de Duero
 Pesquera de Duero
 
-0.916.026.81
+Landwirtschaft
 
 Piñel de Abajo
 Piñel de Arriba
@@ -12698,6 +12765,8 @@ Zazuar
 1.2.32 Bestimmtes Anbaugebiet Rioja
 a)
 
+182
+
 Bereich Rioja Alavena
 Baños de Ebro
 Barriobusto
@@ -12715,18 +12784,16 @@ Moreda de Alava
 Navaridas
 Oyón
 Salinillas de Buradon
-181
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Samaniego
 Villanueva de Alava
 b)
 
 c)
 
-182
-
-Landwirtschaft
+0.916.026.81
 
 Yécora
 
@@ -12821,9 +12888,9 @@ Alfaro
 Andosilla
 Aras
 Arnedo
+183
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Arrúbal
 Ausejo
 Autol
@@ -12843,7 +12910,7 @@ Igea
 Lagunilla del Jubera
 Leza del Rio Leza
 
-0.916.026.81
+Landwirtschaft
 
 Mendavia
 Molinos de Ocón
@@ -12892,6 +12959,7 @@ Hornillos
 Juarros de Voltoya
 Llano de Olmedo
 Llomoviejo
+184
 
 Madrigal de las Altas Torres
 Matapozuelos
@@ -12920,9 +12988,9 @@ San Cristobal de la Vega
 Santuiste de San Juan Bautista
 Salvador de Zapardiel
 San Pablo de la Moraleja
-183
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Seca
 Serrada
 Siete Iglesias de Travancos
@@ -12933,7 +13001,7 @@ Torrecilla de la Abadesa
 Torecilla del Valle
 Tolocirio
 
-Landwirtschaft
+0.916.026.81
 
 Valdestillas
 Velascalvaro
@@ -13003,8 +13071,6 @@ Tegueste
 1.2.36 Bestimmtes Anbaugebiet Tarragona
 a)
 
-184
-
 Bereich Campo de Tarragona
 Alcover
 Aleixar
@@ -13017,9 +13083,9 @@ Argentera
 Ascó
 Benisanet
 Borges del Camp
+185
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Botarell
 Bràfim
 Cabra del Camp
@@ -13058,7 +13124,7 @@ Capçanes
 Figuera
 Guiamets, Els, Marçà
 
-0.916.026.81
+Landwirtschaft
 
 Pobla de Montornès
 Pobla de Mafumet
@@ -13111,19 +13177,20 @@ Vilalba dels Arcs
 Argujillo
 Bóveda de Toro
 Morales de Toro
+186
 
 Pego
 Peleagonzalo
 Piñero
-185
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 San Román de Hornija
 San Miguel de la Ribera
 Sanzoles
 Toro
 
-Landwirtschaft
+0.916.026.81
 
 Valdefinjas
 Venialbo
@@ -13171,8 +13238,6 @@ a)
 
 b)
 
-186
-
 Bereich Alto Turia
 Alpuente
 Aras de Alpuente
@@ -13213,13 +13278,15 @@ Turís
 Villamarxant
 Villar del Arzobispo
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+187
+
+0.916.026.81
 
 c)
 
 d)
 
-0.916.026.81
+Landwirtschaft
 
 Bereich Moscatel de Valencia
 Catadau
@@ -13280,6 +13347,8 @@ Los Realejos
 1.2.45 Bestimmtes Anbaugebiet Vinos de Madrid
 a)
 
+188
+
 Bereich Arganda
 Ambite
 Aranjuez
@@ -13300,15 +13369,14 @@ Perales de Tajuña
 Pezuela de las Torres
 Pozuelo del Rey
 Tielmes
-187
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 b)
 
 c)
 
-Landwirtschaft
+0.916.026.81
 
 Titulcia
 Valdaracete
@@ -13385,7 +13453,6 @@ Gálvez
 La Gomera
 Gran Canaria-El Monte
 Manchuela
-188
 
 Matanegra
 Medina del Campo
@@ -13400,13 +13467,13 @@ Sierra de Alcaraz
 Tierra de Barros
 Tierra del Vino de Zamora
 Tierra Baja de Aragón
+189
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Valdejalón
 Valdevimbre-Los Oteros
 
-0.916.026.81
+Landwirtschaft
 
 Valle del Cinca
 Valle del Miño-Ourense
@@ -13461,9 +13528,12 @@ Namen der bestimmten Anbaugebiete
 Σαντορινη (Santorin)
 Δαϕνες (Dafnes)
 Ροδος (Rhodos)
-189
+190
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Ναουσα (Naoussa)
 Κεϕαλληνιας (Kephallonia)
 Ραψανη (Rapsani)
@@ -13518,14 +13588,9 @@ Tafelweine
 Τοπικος οινος Πλαγιες Βερτισκου (Vertiskos)
 Ηρακλειωτικος τοπικος οινος (Heraklion)
 Λασιθιωτικος τοπικος οινος (Lasithi)
-190
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+191
 
 0.916.026.81
-
 Πελοποννησιακος τοπικος οινος (Peloponnes)
 Μεσσηνιακος τοπικος οινος (Messenien)
 Μακεδονικος τοπικος οινος (Makedonien)
@@ -13573,11 +13638,13 @@ Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 Τοπικος οινος Θαψανων (Thapsanon)
 Σιατιστινος τοπικος οινος (Siatistia)
 Τοπικος οινος Ριτσωνας Αυλιδος (Ritsona Avlidos)
-191
-
-0.916.026.81
+192
 
 Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 Τοπικος οινος Λετρινων (Letrina)
 Τοπικος οινος Τεγεας (Tegea)
@@ -13625,14 +13692,14 @@ Albana di Romagna
 Asti
 Barbaresco
 Barolo
-192
 
 Brachetto d’Acqui
 Brunello di Montalcino
 Carmignano
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+193
 
+0.916.026.81
 Chianti/Chianti Classico, auch
 ergänzt durch die geographische
 Angabe:
@@ -13647,6 +13714,8 @@ Cortese di Gavi
 Franciacorta
 Gattinara
 Gavi
+
+Landwirtschaft
 
 Ghemme
 Montefalco Sagrantino
@@ -13691,7 +13760,15 @@ Colline novaresi
 Colline saluzzesi
 1.2.2
 
-0.916.026.81
+Aosta-Tal
+
+Arnad-Montjovet
+Chambave
+Nus
+Donnas
+La Salle
+
+194
 
 Coste della Sesia
 Diano d’Alba
@@ -13712,23 +13789,13 @@ Sizzano
 Valsusa
 Verduno
 
-Aosta-Tal
-
-Arnad-Montjovet
-Chambave
-Nus
-Donnas
-La Salle
-
 Enfer d’Arvier
 Morgex
 Torrette
 Valle d’Aosta
 Vallée d’Aoste
 
-193
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.2.3
 
@@ -13742,6 +13809,35 @@ Garda Colli Mantovani
 Lugana
 Mantovano
 1.2.4
+
+Oltrepò Pavese
+Riviera del Garda Bresciano
+San Colombano al Lambro
+San Martino Della Battaglia
+Terre di Franciacorta
+Valcalepio
+
+Trentino – Alto Adige (Trient – Südtirol)
+
+Alto Adige
+Bozner Leiten
+Bressanone
+Brixner
+Buggrafler
+Burgraviato
+Caldaro
+Casteller
+Colli di Bolzano
+Eisacktaler
+Etschtaler
+Gries
+Kalterer
+Kalterersee
+Lago di Caldaro
+Meraner Hügel
+1.2.5
+
+0.916.026.81
 
 Meranese di collina
 Santa Maddalena
@@ -13777,37 +13873,6 @@ Conegliano
 Conegliano Valdobbiadene
 Conegliano Valdobbiadene Cartizze
 
-194
-
-Oltrepò Pavese
-Riviera del Garda Bresciano
-San Colombano al Lambro
-San Martino Della Battaglia
-Terre di Franciacorta
-Valcalepio
-
-Trentino – Alto Adige (Trient – Südtirol)
-
-Alto Adige
-Bozner Leiten
-Bressanone
-Brixner
-Buggrafler
-Burgraviato
-Caldaro
-Casteller
-Colli di Bolzano
-Eisacktaler
-Etschtaler
-Gries
-Kalterer
-Kalterersee
-Lago di Caldaro
-Meraner Hügel
-1.2.5
-
-Landwirtschaft
-
 Custoza
 Etschtaler
 Gambellara
@@ -13824,7 +13889,9 @@ Valdobbiadene
 Valpantena
 Valpolicella
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+195
+
+0.916.026.81
 
 1.2.6
 
@@ -13838,6 +13905,36 @@ Colli Orientali del Friuli Rosazzo
 Collio
 Collio Goriziano
 1.2.7
+
+Colli di Parma
+Colli di Rimini
+Colli di Scandiano e Canossa
+Colli Piacentini
+Colli Piacentini Monterosso
+Colli Piacentini Val d’Arda
+Colli Piacentini Val Nure
+Colli Piacentini Val Trebbia
+Reggiano
+Reno
+Romagna
+Santa Croce
+Sorbara
+
+Toskana
+
+Barco Reale di Carmignano
+Bolgheri
+Bolgheri Sassicaia
+Candia dei Colli Apuani
+Carmignano
+Chianti
+Chianti classico
+Colli Apuani
+Colli dell’Etruria Centrale
+Colli di Luni
+Colline Lucchesi
+Costa dell’«Argentario»
+196
 
 Finale
 Finalese
@@ -13880,36 +13977,7 @@ Colline di Levanto
 Dolceacqua
 1.2.8
 
-0.916.026.81
-
-Colli di Parma
-Colli di Rimini
-Colli di Scandiano e Canossa
-Colli Piacentini
-Colli Piacentini Monterosso
-Colli Piacentini Val d’Arda
-Colli Piacentini Val Nure
-Colli Piacentini Val Trebbia
-Reggiano
-Reno
-Romagna
-Santa Croce
-Sorbara
-
-Toskana
-
-Barco Reale di Carmignano
-Bolgheri
-Bolgheri Sassicaia
-Candia dei Colli Apuani
-Carmignano
-Chianti
-Chianti classico
-Colli Apuani
-Colli dell’Etruria Centrale
-Colli di Luni
-Colline Lucchesi
-Costa dell’«Argentario»
+Landwirtschaft
 
 Elba
 Empolese
@@ -13923,9 +13991,9 @@ Parrina
 Pisano di San Torpè
 Pitigliano
 Pomino
-195
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 San Gimignano
 San Torpè
 Sant’Antimo
@@ -13933,7 +14001,7 @@ Scansano
 Val d’Arbia
 Val di Cornia
 
-Landwirtschaft
+0.916.026.81
 
 Val di Cornia Campiglia Marittima
 Val di Cornia Piombino
@@ -13986,13 +14054,6 @@ Colli lanuvini
 Colli etruschi viterbesi
 Cori
 Frascati
-1.2.13 Abruzzen
-Abruzzo
-Abruzzo Colline teramane
-Controguerra
-Molise
-
-196
 
 Genazzano
 Gradoli
@@ -14007,9 +14068,17 @@ Velletri
 Vignanello
 Zagarolo
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+1.2.13 Abruzzen
+Abruzzo
+Abruzzo Colline teramane
+Controguerra
+Molise
+
+197
 
 0.916.026.81
+
+Landwirtschaft
 
 1.2.14 Molise
 Biferno
@@ -14081,6 +14150,8 @@ Donnici
 Lamezia
 Melissa
 
+198
+
 Pollino
 San Vito di Luzzi
 Sant’Anna di Isola Capo Rizzuto
@@ -14088,11 +14159,9 @@ Savuto
 Scavigna
 Verbicaro
 
-197
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.2.19 Sizilien
 Alcamo
@@ -14176,15 +14245,14 @@ Arghilla
 Calabria
 Condoleo
 Costa Viola
-198
 
 Esaro
 Lipuda
 Locride
 Palizzi
+199
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Pellaro
 Scilla
 Val di Neto
@@ -14216,7 +14284,7 @@ Epomeo
 Irpinia
 2.6
 
-0.916.026.81
+Landwirtschaft
 
 Ravenna
 Rubicone
@@ -14257,6 +14325,11 @@ Collina del Milanese
 Montenetto di Brescia
 Mantova
 2.11
+Marche
+
+200
+
+Marken
 
 Pavia
 Quistello
@@ -14265,17 +14338,11 @@ Sabbioneta
 Sebino
 Terrazze Retiche di Sondrio
 
-Marken
-
-Marche
-
-199
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 2.12
 
-Landwirtschaft
+0.916.026.81
 
 Molise
 
@@ -14353,17 +14420,17 @@ Allerona
 Bettona
 Cannara
 
-200
-
 Narni
 Spello
 Umbria
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+201
+
+0.916.026.81
 
 2.19
 
-0.916.026.81
+Landwirtschaft
 
 Venetien
 
@@ -14411,11 +14478,11 @@ Vin Santo Occhio di Pernice
 Vin Santo
 Vino nobile
 
-201
+202
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 VI. Weine mit Ursprung im Grossherzogtum Luxemburg
 A. Geographische Angaben
@@ -14488,14 +14555,13 @@ Namen der bestimmten Anbaugebiete
 Alcobaça
 Alenquer
 Almeirim
-202
 
 Arruda
 Bairrada
 Biscoitos
+203
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Borba
 Bucelas
 Carcavelos
@@ -14532,7 +14598,7 @@ Castendo
 Serra da Estrela
 1.2.3
 
-0.916.026.81
+Landwirtschaft
 
 Moura
 Óbidos
@@ -14584,18 +14650,17 @@ Amarante
 Basto
 Braga
 Lima
+204
 
 Monção
 Penafiel
 Vinho Verde
 
-203
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.2.7
 
-Landwirtschaft
+0.916.026.81
 
 Andere
 
@@ -14649,13 +14714,13 @@ Qualitätsweine bestimmter Anbaugebiete
 English Vineyards
 Welsh Vineyards
 
-204
+205
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
 
 2
 
-0.916.026.81
+Landwirtschaft
 
 Tafelweine mit geographischer Angabe
 
@@ -14703,27 +14768,24 @@ Kamptal
 Kremstal
 1.2.3
 
-Thermenregion
-Traisental
-Wachau
-Weinviertel
-
 Steiermark
 
 Süd-Oststeiermark
 Südsteiermark
 Weststeiermark
 1.2.4
+Wien
+
+206
 
 Wien
 
-Wien
+Thermenregion
+Traisental
+Wachau
+Weinviertel
 
-205
-
-0.916.026.81
-
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.3
 
@@ -14733,6 +14795,8 @@ Einzellagen
 1.3.1
 
 Bestimmtes Anbaugebiet Neusiedlersee
+
+0.916.026.81
 
 (a) Grosslage:
 Kaisergarten
@@ -14773,8 +14837,6 @@ Jois
 Kittsee
 Mönchhof
 
-206
-
 Kurzbürg
 Ladisberg
 Lange Salzberg
@@ -14809,11 +14871,13 @@ Weiden am See
 Winden am See
 Zurndorf
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+207
+
+0.916.026.81
 
 1.3.2
 
-0.916.026.81
+Landwirtschaft
 
 Bestimmtes Anbaugebiet Neusiedlersee-Hügelland
 
@@ -14902,9 +14966,11 @@ Rohrbach
 Rust
 St. Georgen
 St. Margarethen
-207
 
-0.916.026.81
+208
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Schattendorf
 Schützengebirge
 Siegendorf
@@ -14915,7 +14981,7 @@ Stöttera
 Stotzing
 1.3.3
 
-Landwirtschaft
+0.916.026.81
 
 Trausdorf/Wulka
 Walbersdorf
@@ -14993,11 +15059,11 @@ Bestimmtes Anbaugebiet Südburgenland
 (a) Grosslagen:
 Pinkatal
 Rechnitzer Geschriebenstein
-208
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+209
 
 0.916.026.81
+
+Landwirtschaft
 
 (b) Rieden, Fluren, Einzellagen:
 Gotscher
@@ -15046,6 +15112,8 @@ Kroatisch Ehrensdorf
 Krobotek
 Krottendorf bei Güssing
 
+210
+
 Krottendorf bei Neuhaus am
 Klausenbach
 Kukmirn
@@ -15086,16 +15154,19 @@ Tudersdorf
 Unterbildein
 Urbersdorf
 Weichselbaum
-209
 
-0.916.026.81
-
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Weiden bei Rechnitz
 Welgersdorf
 Windisch Minihof
 1.3.5
+
+0.916.026.81
+
+Winten
+Woppendorf
+Zuberbach
 
 Bestimmtes Anbaugebiet Thermenregion
 
@@ -15139,11 +15210,6 @@ Enzesfeld
 Frohsdorf
 Gainfarn
 Gamingerhof
-210
-
-Winten
-Woppendorf
-Zuberbach
 
 Tattendorfer Steinhölle
 (Stahölln)
@@ -15183,9 +15249,9 @@ Matzendorf
 Matzendorf-Hölles
 Mitterberg
 Mödling
+211
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Möllersdorf
 Münchendorf
 Obereggendorf
@@ -15207,7 +15273,7 @@ Steinabrückl
 Steinfelden
 1.3.6
 
-0.916.026.81
+Landwirtschaft
 
 Tattendorf
 Teesdorf
@@ -15256,6 +15322,7 @@ Pellingen
 Aigen
 Angern
 Brunn im Felde
+212
 
 Pfaffenberg
 Pfennigberg
@@ -15277,9 +15344,9 @@ Zehetnerin
 Dross
 Egelsee
 Eggendorf
-211
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Furth
 Gedersdorf
 Gneixendorf
@@ -15299,7 +15366,7 @@ Oberrohrendorf
 Palt
 1.3.7
 
-Landwirtschaft
+0.916.026.81
 
 Paudorf
 Priel
@@ -15347,7 +15414,6 @@ Gobelsburg
 Grunddorf
 Hadersdorf am Kamp
 Hadersdorf-Kammern
-212
 
 Loiser Berg
 Obritzberg
@@ -15372,9 +15438,9 @@ Oberreith
 Plank/Kamp
 Peith
 Rothgraben
+213
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Schiltern
 Schönberg am Kamp
 Schönbergneustift
@@ -15383,7 +15449,7 @@ Stiefern
 Strass im Strassertale
 1.3.8
 
-0.916.026.81
+Landwirtschaft
 
 Thürneustift
 Unterreith
@@ -15431,6 +15497,7 @@ Dietersdorf
 Ebersdorf
 Egelsee
 Einsiedl
+214
 
 Kühgraben
 Leben
@@ -15464,9 +15531,9 @@ Grossriedenthal
 Grossweikersdorf
 Grosswiesendorf
 Gugging
-213
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Hasendorf
 Henzing
 Hintersdorf
@@ -15497,7 +15564,7 @@ Pixendorf
 Plankenberg
 1.3.9
 
-Landwirtschaft
+0.916.026.81
 
 Pöding
 Reidling
@@ -15546,8 +15613,6 @@ In der Wiegn’n
 In der Leithen
 Kellerberg
 
-214
-
 Kölbing
 Kreit
 Kufferner Steinried
@@ -15562,7 +15627,9 @@ Wiegen
 Zachling
 Zwirch
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+215
+
+0.916.026.81
 
 (c) Gemeinden oder Ortsteile:
 Absdorf
@@ -15598,7 +15665,7 @@ Mitterndorf
 Neusiedl
 Neustift
 
-0.916.026.81
+Landwirtschaft
 
 Nussdorf ob derTraisen
 Oberndorf am Gebirge
@@ -15644,6 +15711,7 @@ Gabler
 Golden
 Haidäcker
 Hausweinäcker
+216
 
 Hausweingärten
 Hexenberg
@@ -15653,9 +15721,9 @@ Lange Weingärten
 Mitterberg
 Mühlbachacker
 Mühlweg
-215
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Rosenberg
 Spitzerberg
 Steinriegl
@@ -15684,7 +15752,7 @@ Hollern
 Hundsheim
 Mannersdorf/Leithagebirge
 
-Landwirtschaft
+0.916.026.81
 
 Tilhofen
 Ungerberg
@@ -15731,7 +15799,6 @@ Mitterweg
 (c) Gemeinden oder Ortsteile:
 Aggsbach
 Aggsbach-Markt
-216
 
 Neubergen
 Niederpoigen
@@ -15746,9 +15813,9 @@ Tranthal
 
 Baumgarten
 Bergern/Dunkelsteinerwald
+217
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Dürnstein
 Eggendorf
 Elsarn am Jauerling
@@ -15767,7 +15834,7 @@ Mühldorf
 Oberarnsdorf
 Oberbergern
 
-0.916.026.81
+Landwirtschaft
 
 Oberloiben
 Rossatz-Rührsdorf
@@ -15815,6 +15882,7 @@ Bogenrain
 Bruch
 Bürsting
 Detzenberg
+218
 
 Die alte Haider
 Ekartsberg
@@ -15837,9 +15905,9 @@ Haad
 Haidberg
 Haiden
 Haspelberg
-217
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Hausberg
 Hauseingärten
 Hausrucker
@@ -15887,9 +15955,8 @@ Lichtenberg
 Liessen
 Lindau
 Lissen
-218
 
-Landwirtschaft
+0.916.026.81
 
 Martal
 Maxendorf
@@ -15938,9 +16005,9 @@ Sonnleiten
 Steinberg
 Steinbergen
 Steinhübel
+219
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Steinperz
 Stöckeln
 Stolleiten
@@ -15988,8 +16055,9 @@ Burgschleinitz
 Burgschleinitz-Kühnring
 Deinzendorf
 Diepolz
+220
 
-0.916.026.81
+Landwirtschaft
 
 Weintalried
 Weisser Berg
@@ -16037,9 +16105,9 @@ Fallbach
 Föllim
 Frättingsdorf
 Frauendorf/Schmida
-219
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Friebritz
 Füllersdorf
 Furth
@@ -16087,9 +16155,8 @@ Grübern
 Grund
 Gumping
 Guntersdorf
-220
 
-Landwirtschaft
+0.916.026.81
 
 Guttenbrunn
 Hadres
@@ -16138,9 +16205,9 @@ Kammersdorf
 Karnabrunn
 Kattau
 Katzelsdorf
+221
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Kettlasbrunn
 Ketzelsdorf
 Kiblitz
@@ -16188,8 +16255,9 @@ Loosdorf
 Magersdorf
 Maigen
 Mailberg
+222
 
-0.916.026.81
+Landwirtschaft
 
 Maisbirbaum
 Maissau
@@ -16238,9 +16306,9 @@ Oberfellabrunn
 Obergänserndorf
 Obergrabern
 Obergrub
-221
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Oberhautzental
 Oberkreuzstetten
 Obermallebarn
@@ -16288,9 +16356,8 @@ Platt
 Pleissling
 Porrau
 Pottenhofen
-222
 
-Landwirtschaft
+0.916.026.81
 
 Poysbrunn
 Poysdorf
@@ -16339,9 +16406,9 @@ Schönborn
 Schöngrabern
 Schönkirchen
 Schönkirchen-Reyersdorf
+223
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Schrattenberg
 Schrattenthal
 Schrick
@@ -16389,8 +16456,9 @@ Ulrichskirchen
 Ulrichskirchen-Schleinbach
 Ungerndorf
 Unterdürnbach
+224
 
-0.916.026.81
+Landwirtschaft
 
 Untergrub
 Unterhautzental
@@ -16438,14 +16506,14 @@ Würnitz
 Zellerndorf
 Zemling
 Ziersdorf
-223
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Zissersdorf
 Zistersdorf
 Zlabern
 
-Landwirtschaft
+0.916.026.81
 
 Zogelsdorf
 Zwentendorf
@@ -16493,7 +16561,6 @@ Fötschach
 Gamlitz
 Gauitsch
 Glanz
-224
 
 Nussberg
 Obegg
@@ -16531,9 +16598,9 @@ Kitzeck im Sausal
 Kogelberg
 Kranach
 Kranachberg
+225
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Labitschberg
 Lang
 Langaberg
@@ -16567,8 +16634,19 @@ Remschnigg
 Rettenbach
 Rettenberg
 Retznei
+1.3.14 Bestimmtes Anbaugebiet Weststeiermark
+(a) Grosslagen:
+–
+(b) Rieden, Fluren, Einzellagen:
+Burgegg
+Dittenberg
+Guntschenberg
+Hochgrail
+St. Ulrich i. Gr.
 
-0.916.026.81
+226
+
+Landwirtschaft
 
 Sausal
 Sausal-Kerschegg
@@ -16604,19 +16682,8 @@ Wildon
 Wolfsberg/Schw.
 Zieregg
 
-1.3.14 Bestimmtes Anbaugebiet Weststeiermark
-(a) Grosslagen:
-–
-(b) Rieden, Fluren, Einzellagen:
-Burgegg
-Dittenberg
-Guntschenberg
-Hochgrail
-St. Ulrich i. Gr.
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-225
-
-0.916.026.81
 (c) Gemeinden oder Ortsteile:
 Aibl
 Bad Gams
@@ -16637,7 +16704,7 @@ Marhof
 Mooskirchen
 Pitschgau
 
-Landwirtschaft
+0.916.026.81
 
 Preding
 Schwanberg
@@ -16706,11 +16773,9 @@ Bad Gleichenberg
 Bairisch Kölldorf
 Baumgarten bei Gnas
 Bierbaum am Auersbach
+227
 
-226
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Bierbaum
 Breitenfeld/Rittschein
 Buch-Geiseldorf
@@ -16758,8 +16823,9 @@ Goritz
 Gosdorf
 Gossendorf
 Grabersdorf
+228
 
-0.916.026.81
+Landwirtschaft
 
 Grasdorf
 Greinbach
@@ -16807,9 +16873,9 @@ Kaag
 Kaibing
 Kainbach
 Lalch
-227
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Kapfenstein
 Karbach
 Kirchberg an der Raab
@@ -16857,9 +16923,8 @@ Nägelsdorf
 Nestelbach im Ilztal
 Neudau
 Neudorf
-228
 
-Landwirtschaft
+0.916.026.81
 
 Neusetz
 Neustift
@@ -16907,9 +16972,9 @@ Reith bei Hartmannsdorf
 Rettenbach
 Riegersburg
 Ring
+229
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Risola
 Rittschein
 Rohr an der Raab
@@ -16956,7 +17021,9 @@ Straden
 Strass
 Stubenberg
 
-0.916.026.81
+230
+
+Landwirtschaft
 
 Sulz bei Gleisdorf
 Sulzbach
@@ -16999,11 +17066,9 @@ Zelting
 Zerlach
 Ziegenberg
 
-229
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.3.16 Bestimmtes Anbaugebiet Wien
 (a) Grosslagen:
@@ -17072,9 +17137,7 @@ Unter Sievering
 Bregenz
 Röthis
 
-230
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+231
 
 0.916.026.81
 
@@ -17116,11 +17179,13 @@ Strohwein
 Sturm
 Trockenbeerenauslese
 
-231
-
-0.916.026.81
+232
 
 Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 B. Geschützte Namen von Weinbauerzeugnissen mit Ursprung
 in der Schweiz
@@ -17174,8 +17239,6 @@ Küsnacht
 Kilchberg
 Männedorf
 
-232
-
 Meilen
 – Appenhalde
 – Chorherren
@@ -17189,11 +17252,13 @@ Uetikon am See
 Wädenswil
 Zollikon
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+233
+
+0.916.026.81
 
 1.1.2
 
-0.916.026.81
+Landwirtschaft
 
 Limmattal
 
@@ -17219,20 +17284,6 @@ Hüntwangen
 Kloten
 Lufingen
 1.1.4
-
-Niederhasli
-Niederwenigen
-Nürensdorf
-Oberembrach
-Otelfingen
-Rafz
-Regensberg
-Regensdorf
-Steinmaur
-Wasterkingen
-Wil
-Winkel
-Weiach
 
 Weinland
 
@@ -17260,6 +17311,21 @@ Hettlingen
 Humlikon
 – Klosterberg
 
+234
+
+Niederhasli
+Niederwenigen
+Nürensdorf
+Oberembrach
+Otelfingen
+Rafz
+Regensberg
+Regensdorf
+Steinmaur
+Wasterkingen
+Wil
+Winkel
+Weiach
 Kleinandelfingen
 – Schiterberg
 Marthalen
@@ -17284,9 +17350,7 @@ Wiesendangen
 Wildensbuch
 Winterthur-Wülflingen
 
-233
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.2
 
@@ -17322,7 +17386,7 @@ Gelfingen
 Heidegg
 1.4
 
-Landwirtschaft
+0.916.026.81
 
 Hitzkirch
 Hohenrain
@@ -17363,14 +17427,14 @@ Vully
 – Praz
 – Sugiez
 
-234
-
 – Môtier
 – Mur
 Cheyres
 Font
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+235
+
+0.916.026.81
 
 1.9
 
@@ -17391,7 +17455,7 @@ Itingen
 Liestal
 1.10
 
-0.916.026.81
+Landwirtschaft
 
 Maisprach
 Muttenz
@@ -17436,6 +17500,17 @@ Rüdlingen
 Schaffhausen
 1.13
 
+Appenzell Innerrhoden
+
+Oberegg
+1.14
+
+Appenzell Ausserrhoden
+
+Lutzenberg
+
+236
+
 Hofstetten
 Rodersdorf
 Witterswil
@@ -17453,18 +17528,7 @@ Thayngen
 Trasadingen
 Wilchingen
 
-Appenzell Innerrhoden
-
-Oberegg
-1.14
-
-Appenzell Ausserrhoden
-
-Lutzenberg
-
-235
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 1.15
 
@@ -17491,31 +17555,6 @@ Heerbrugg
 Jona
 Marbach
 1.16
-
-Maienfeld
-– St. Luzisteig
-Malans
-Mesolcina
-Monticello
-Roveredo
-San Vittore
-Verdabbio
-Zizers
-
-Aargau
-
-Auenstein
-Baden
-Bergdietikon
-– Herrenberg
-Biberstein
-Birmenstorf
-Böttstein
-Bözen
-Bremgarten
-– Stadtreben
-Döttingen
-236
 
 Mels
 Oberriet
@@ -17552,7 +17591,31 @@ Jenins
 Leggia
 1.17
 
-Landwirtschaft
+0.916.026.81
+
+Maienfeld
+– St. Luzisteig
+Malans
+Mesolcina
+Monticello
+Roveredo
+San Vittore
+Verdabbio
+Zizers
+
+Aargau
+
+Auenstein
+Baden
+Bergdietikon
+– Herrenberg
+Biberstein
+Birmenstorf
+Böttstein
+Bözen
+Bremgarten
+– Stadtreben
+Döttingen
 
 Egliswil
 Elfingen
@@ -17565,9 +17628,9 @@ Gansingen
 Gebensdorf
 Gipf-Oberfrick
 Habsburg
+237
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Effingen
 Hornussen
 – Stiftshalde
@@ -17599,7 +17662,7 @@ Rüfnach
 – Rütiberg
 1.18
 
-0.916.026.81
+Landwirtschaft
 
 Herznach
 Schaffisheim
@@ -17648,6 +17711,7 @@ Niederneuenforn
 – Trottenhalde
 – Landvogt
 – Chrachenfels
+238
 
 Nussbaumen
 – St.Anna-Oelenberg
@@ -17664,11 +17728,10 @@ Uesslingen
 – Steigässli
 Warth
 – Karthause Ittingen
-237
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 1.18.2 Produktionszone II
 Amlikon
@@ -17719,6 +17782,16 @@ Gnosca
 Gorduno
 Gudo
 Lumino
+
+Medeglia
+Moleno
+Monte Carasso
+Pianezzo
+Preonzo
+Robasacco
+Sanantonino
+Sementina
+
 1.19.2 Blenio
 Corzoneso
 Dongio
@@ -17732,20 +17805,11 @@ Giornico
 Personico
 Pollegio
 
-238
-
-Medeglia
-Moleno
-Monte Carasso
-Pianezzo
-Preonzo
-Robasacco
-Sanantonino
-Sementina
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+239
 
 0.916.026.81
+
+Landwirtschaft
 
 1.19.4 Locarno
 Ascona
@@ -17812,6 +17876,7 @@ Caslano
 Cimo
 Comano
 Croglio
+240
 
 Cureggia
 Cureglia
@@ -17840,9 +17905,9 @@ Muzzano
 Neggio
 Novaggio
 Origlio
-239
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Pambio-Noranco
 Paradiso
 Pazallo
@@ -17856,7 +17921,7 @@ Rovio
 Sala Capriasca
 Savosa
 
-Landwirtschaft
+0.916.026.81
 
 Sessa
 Sorengo
@@ -17929,15 +17994,14 @@ Aigle
 Belmont– sur-Lausanne
 Bex
 Blonay
-240
 
 Calamin
 Chardonne
 – Cure d’Attalens
 Chexbres
+241
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Corbeyrier
 Corseaux
 Corsier-sur-Vevey
@@ -17955,7 +18019,7 @@ Montreux
 Ollon
 Paudex
 
-0.916.026.81
+Landwirtschaft
 
 Puidoux
 Pully
@@ -18004,6 +18068,7 @@ Denges
 Duillier
 Dully
 Echandens
+242
 
 Echichens
 Ecublens
@@ -18034,9 +18099,9 @@ Perroy
 Prangins
 Préverenges
 Prilly
-241
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Reverolle
 Rolle
 Romanel-sur-Morges
@@ -18049,7 +18114,7 @@ Tannay
 Tartegnin
 Tolochenaz
 
-Landwirtschaft
+0.916.026.81
 
 Trélex
 Vaux-sur-Morges
@@ -18130,11 +18195,9 @@ Chamoson
 – Ravanay
 – Saint-Pierre-de-Clage
 Charrat
+243
 
-242
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
+0.916.026.81
 Chermignon
 – Ollon
 Chippis
@@ -18182,8 +18245,9 @@ Muzot
 Nax
 Nendaz
 Niedergesteln
+244
 
-0.916.026.81
+Landwirtschaft
 
 Port-Valais
 – Les Evouettes
@@ -18232,9 +18296,9 @@ Troistorrents
 Turtmann/Tourtemagne
 Varen/Varone
 Venthône
-243
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 – Anchette
 – Darnonaz
 Vernayaz
@@ -18244,6 +18308,32 @@ Vétroz
 – Magnot
 Veyras
 1.22
+
+– Bernune
+Vex
+Vionnaz
+Visp/Viège
+Visperterminen
+Vollèges
+Vouvry
+Zeneggen
+
+Neuchâtel
+
+Auvernier
+Bevaix
+Bôle
+Boudry
+Colombier
+Corcelles
+Cormondrèche
+Cornaux
+Cortaillod
+Cressier
+Fresens
+1.23
+
+0.916.026.81
 
 Gorgier
 Hauterive
@@ -18281,34 +18371,6 @@ Dardagny
 – Essertines
 Genthod
 
-244
-
-– Bernune
-Vex
-Vionnaz
-Visp/Viège
-Visperterminen
-Vollèges
-Vouvry
-Zeneggen
-
-Neuchâtel
-
-Auvernier
-Bevaix
-Bôle
-Boudry
-Colombier
-Corcelles
-Cormondrèche
-Cornaux
-Cortaillod
-Cressier
-Fresens
-1.23
-
-Landwirtschaft
-
 Gy
 Hermance
 Jussy
@@ -18331,11 +18393,11 @@ Vandoeuvres
 Vernier
 Veyrier
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-1.24
+245
 
 0.916.026.81
+
+1.24
 
 Jura
 
@@ -18372,12 +18434,13 @@ Vinatura
 VITI
 Winzerwy
 
-245
-
-0.916.026.81
+246
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 Anlage 3
 
 Anlage betreffend Artikel 6 und 25
@@ -18475,11 +18538,11 @@ Vin doux naturel
 
 Weissherbst.
 
-246
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+247
 
 0.916.026.81
+
+Landwirtschaft
 
 Nach Anhang I der Verordnung (EWG) Nr. 3201/90 dürfen die Namen «Auslese»,
 «Beerliwein» und «Spätlese» jedoch bei der Vermarktung in der Gemeinschaft
@@ -18512,12 +18575,11 @@ f)
 
 die sich im Bordvorrat internationaler Transportmittel befinden.
 
-247
+248
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anhang 8
 
 Über die gegenseitige Anerkennung und den Schutz
@@ -18534,7 +18596,7 @@ Spirituosen, die folgendermassen definiert sind:
 geändert durch die Akte über die Bedingungen für den Beitritt der Republik Österreich, der Republik Finnland und des Königreichs Schweden,
 – für die Schweiz in Kapitel 39 der Lebensmittelverordnung, zuletzt geändert am 7. Dezember 1998 (RO 1999 303),
 und die der Position 2208 des Internationalen Übereinkommens über das
-Harmonisierte System zur Bezeichnung und Codierung der Waren angehören41;
+Harmonisierte System zur Bezeichnung und Codierung der Waren angehören44;
 
 b)
 
@@ -18552,9 +18614,7 @@ Art. 3
 Im Sinne dieses Anhangs sind
 a)
 
-41
-
-248
+44
 
 «Spirituose mit Ursprung in» gefolgt vom Namen einer der Parteien: eine in
 den Anlagen 1 und 2 aufgeführte Spirituose, die im Gebiet der genannten
@@ -18562,9 +18622,11 @@ Partei hergestellt wurde;
 
 SR 0.632.11
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+249
 
 0.916.026.81
+
+Landwirtschaft
 
 b)
 
@@ -18614,11 +18676,11 @@ Bezeichnung «Grappa» ersetzt werden.
 Art. 5
 1. In der Schweiz gilt für die geschützten Bezeichnungen der Gemeinschaft folgendes:
 
-249
+250
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Gemeinschaft
 verwendet werden und
@@ -18629,7 +18691,7 @@ Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Schweiz verw
 sie sind ausschliesslich den Spirituosen und aromatisierten Getränken mit Ursprung
 in der Schweiz vorbehalten, auf welche sie sich beziehen.
 3. Unbeschadet der Artikel 22 und 23 des Abkommens über handelsbezogene
-Aspekte der Rechte des geistigen Eigentums, die in Anhang 1C des Übereinkommens zur Errichtung der Welthandelsorganisation42 (im folgenden TRIPS genannt)
+Aspekte der Rechte des geistigen Eigentums, die in Anhang 1C des Übereinkommens zur Errichtung der Welthandelsorganisation45 (im folgenden TRIPS genannt)
 aufgeführt sind, treffen die Parteien gemäss diesem Anhang alle erforderlichen
 Massnahmen, um den gegenseitigen Schutz der Bezeichnungen gemäss Artikel 4 zu
 gewährleisten, die für Spirituosen oder aromatisierte Getränke mit Ursprung im
@@ -18650,15 +18712,15 @@ Bedingungen für die Unterscheidung zwischen den betreffenden gleichlautenden
 Bezeichnungen fest, wobei zu berücksichtigen ist, dass die betreffenden Erzeuger
 gleich zu behandeln sind und die Verbraucher nicht irregeführt werden dürfen.
 
-42
-
-250
+45
 
 SR 0.632.20
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+251
 
 0.916.026.81
+
+Landwirtschaft
 
 Art. 8
 Dieser Anhang darf in keiner Weise das Recht einer Person beeinträchtigen, im
@@ -18698,11 +18760,11 @@ aa) sie werden im persönlichen Gepäck von Reisenden für ihren Privatverbrauch
 bb) sie werden zwischen Privatpersonen für ihren Privatverbrauch versandt;
 cc) sie gehören zum Umzugsgut oder zum Erbe von Privatpersonen;
 
-251
+252
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 dd) sie werden für wissenschaftliche oder technische Versuchszwecke bis
 höchstens 1 hl eingeführt;
@@ -18751,11 +18813,11 @@ Art. 16
 1. Ist eine Partei der Auffassung, dass die andere Partei einer Verpflichtung aus
 diesem Anhang nicht nachgekommen ist, so finden Konsultationen zwischen den
 Parteien statt.
-252
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+253
 
 0.916.026.81
+
+Landwirtschaft
 
 2. Die Partei, die die Konsultationen beantragt, übermittelt der anderen Partei alle
 Angaben, die für die eingehende Prüfung des betreffenden Falls erforderlich sind.
@@ -18790,12 +18852,11 @@ bezeichnet oder aufgemacht sind, deren Bezeichnung oder Aufmachung jedoch nach
 einer Änderung dieses Abkommens dessen Bestimmungen nicht mehr entspricht, bis
 zur Erschöpfung der Bestände in den Verkehr gebracht werden.
 
-253
+254
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 1
 
 Geschützte Bezeichnungen für Spirituosen mit Ursprung
@@ -18838,12 +18899,9 @@ Cognac
 – Bons Bois.)
 Fine Bordeaux
 Armagnac
-254
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+255
 
 0.916.026.81
-
 Bas-Armagnac
 Haut-Armagnac
 Ténarèse
@@ -18889,9 +18947,14 @@ Marc de Savoie
 Marc d’Auvergne
 Eau-de-vie de marc originaire des Coteaux de la Loire
 Eau-de-vie de marc des Côtes du Rhône
-255
+256
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Eau-de-vie de marc originaire de Provence
 Eau-de-vie de marc originaire du Languedoc
 Marc d’Alsace Gewürztraminer
@@ -18938,14 +19001,9 @@ Südtiroler Aprikot oder Südtiroler
 Marille/Aprikot dell’Alto Adige oder Marille dell’Alto Adige
 Südtiroler Kirsch/Kirsch dell’Alto Adige
 Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
-256
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+257
 
 0.916.026.81
-
 Südtiroler Obstler/Obstler dell’Alto Adige
 Südtiroler Gravensteiner/Gravensteiner dell’Alto Adige
 Südtiroler Golden Delicious/Golden Delicious dell’Alto Adige
@@ -18988,9 +19046,14 @@ Genziana trentina ou del Trentino
 Pacharán
 Pacharán navarro
 
-257
+258
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 11. Spirituosen aus Wacholder
 Ostfriesischer Korngenever
 Genièvre Flandres Artois
@@ -19034,14 +19097,9 @@ Mariazeller Magenlikör
 Mariazeller Jagasaftl
 Puchheimer Bitter
 Puchheimer Schlossgeist
-258
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+259
 
 0.916.026.81
-
 Steinfelder Magenbitter
 Wachauer Marillenlikör
 Jägertee, Jagertee, Jagatee
@@ -19054,12 +19112,13 @@ Svensk Punsch/Swedish Punch
 Svensk Vodka/Swedish Vodka
 Suomalainen Vodka/Finsk Vodka/Vodka of Finland
 
-259
-
-0.916.026.81
+260
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 Anlage 2
 
 Geschützte Bezeichnungen für Spirituosen mit Ursprung
@@ -19104,12 +19163,9 @@ Kirsch suisse
 Luzerner Kirsch
 Luzerner Zwetschgenwasser
 Mirabelle d’Ajoie
-260
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+261
 
 0.916.026.81
-
 Mirabelle du Valais
 Poire d’Ajoie
 Poire d’Orange de la Baroche
@@ -19149,14 +19205,6 @@ Gotthard Kräuterbrand
 Luzerner Chrüter (Kräuterbrand)
 Walliser Chrüter (Kräuterbrand)
 
-261
-
-0.916.026.81
-Sonstige
-Lie du Mandement
-Lie de Dôle du Valais
-Lie du Valais
-
 262
 
 Landwirtschaft
@@ -19164,6 +19212,18 @@ Landwirtschaft
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
+Sonstige
+Lie du Mandement
+Lie de Dôle du Valais
+Lie du Valais
+
+263
+
+0.916.026.81
+
+Landwirtschaft
+
 Anlage 3
 
 Geschützte Bezeichnungen für aromatisierte Getränke
@@ -19175,24 +19235,24 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-263
+264
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 4
 
 Geschützte Bezeichnungen für aromatisierte Getränke
 mit Ursprung in der Schweiz
 Keine
 
-264
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+265
 
 0.916.026.81
-Anhang 943
+
+Landwirtschaft
+
+Anhang 946
 
 Landwirtschaftliche Erzeugnisse und Lebensmittel
 aus ökologischem Landbau
@@ -19230,17 +19290,18 @@ Die Parteien treffen nach ihren einschlägigen internen Verfahren die erforderli
 Massnahmen, damit die Erzeugnisse gemäss Artikel 2, sofern sie den in Anlage 1
 genannten Rechts- und Verwaltungsvorschriften der jeweils anderen Partei entsprechen, eingeführt und in den Verkehr gebracht werden können.
 
-43
+46
+
+266
 
 Bereinigt gemäss Art. 1 des Beschlusses Nr. 4/2005 des Gemischte Ausschuss für
 Landwirtschaft vom 19. Dez. 2005 (AS 2006 2165).
 
-265
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
 Art. 5
 
-Landwirtschaft
+0.916.026.81
 
 Etikettierung
 
@@ -19298,14 +19359,13 @@ fallenden Rechts- und Verwaltungsvorschriften der Parteien. Sie ist insbesondere
 dafür zuständig,
 –
 
-266
-
 die Gleichwertigkeit der Rechts- und Verwaltungsvorschriften der Parteien
 im Hinblick auf ihre Aufnahme in Anlage 1 zu prüfen;
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+267
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -19330,12 +19390,11 @@ kann die Partei, die um die Konsultation ersucht oder die Massnahmen gemäss
 Absatz 1 erlassen hat, geeignete vorläufige Massnahmen treffen, um die Anwendung
 dieses Anhangs zu gewährleisten.
 
-267
+268
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 1
 
 Verzeichnis der Rechtsvorschriften gemäss Artikel 3,
@@ -19368,11 +19427,11 @@ Kriterien für diese Ausnahmeregelung (ABl. L 206 vom 15.8.2003, S. 17).
 Geltende schweizerische Rechtsvorschriften
 Verordnung vom 22. September 1997 über die biologische Landwirtschaft und die
 Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (BioVerordnung), zuletzt geändert am 10. November 2004 (AS 2004 4891)
-268
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+269
 
 0.916.026.81
+
+Landwirtschaft
 
 Verordnung des Eidgenössischen Volkswirtschaftsdepartements vom 22. September
 1997 über die biologische Landwirtschaft, zuletzt geändert am 10. November 2004
@@ -19383,23 +19442,23 @@ Schweizerische Erzeugnisse, deren Bestandteile im Zuge der Umstellung auf den
 Erzeugnisse aus der schweizerischen Ziegenhaltung, wenn die Tiere unter die Ausnahmeregelung gemäß Artikel 39d der Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel
 (SR 910.18) fallen.
 
-269
+270
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 2
 
 Durchführungsvorschriften
 Die Etikettierungsvorschriften der einführenden Partei gelten für die Etikettierung
 von Futtermitteln aus ökologischem Landbau.
 
-270
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+271
 
 0.916.026.81
+
+Landwirtschaft
+
 Anhang 10
 
 Anerkennung der Kontrolle der Konformität
@@ -19449,14 +19508,14 @@ Kontrollbescheinigung
 (1) «Kontrollbescheinigung» im Sinne dieses Anhangs ist
 –
 
+272
+
 die vorgesehene Bescheinigung in Anhang I der Verordnung (EWG)
 Nr. 2251/92;
 
-271
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -19502,11 +19561,11 @@ Partei alle für eine eingehende Prüfung des betreffenden Falles erforderlichen
 Schweiz oder – im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft –
 mit Ursprung in der Gemeinschaft festgestellt, dass sie den geltenden Normen nicht
 entsprechen, und im Falle einer Verzögerung die Betrugsbekämpfungsmassnahmen
-272
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+273
 
 0.916.026.81
+
+Landwirtschaft
 
 unwirksam werden oder Wettbewerbsverzerrungen entstehen könnten, so können
 ohne vorherige Konsultationen vorläufige Schutzmassnahmen ergriffen werden,
@@ -19526,22 +19585,19 @@ Verwaltungsvorschriften der Parteien in den unter diesen Anhang fallenden Bereic
 (2) Insbesondere unterbreitet sie Vorschläge zur Anpassung und Überarbeitung der
 Anlage zu diesem Anhang und legt sie dem Unterausschuss vor.
 
-273
+274
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anlage44
+Anlage47
 
 Schweizerische Kontrollstellen, die zur Ausstellung
 der in Anhang 10 Artikel 3 vorgesehenen Kontrollbescheinigung
 zugelasssen sind
 1.
 
-44
-
-274
+47
 
 Qualiservice
 Kapellenstrasse 5
@@ -19550,9 +19606,12 @@ CH-3011 Bern
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Auschusses vom 18. März 2004
 (AS 2004 5235).
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+275
 
 0.916.026.81
+
+Landwirtschaft
+
 Anhang 11
 
 Veterinärhygienische und tierzüchterische Massnahmen
@@ -19588,11 +19647,11 @@ Durchführungsbestimmungen zu diesen Vorschriften sind in Anlage 3 aufgeführt.
 Die Anwendung dieser Rechtsvorschriften unterliegt den besonderen Bedingungen
 derselben Anlage.
 
-275
+276
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Art. 5
 Die Parteien kommen überein, dass der Tierzuchtbereich den Rechtsvorschriften
@@ -19615,7 +19674,7 @@ Art. 8
 Multilaterale Verpflichtungen
 
 Die Bestimmungen dieses Titels berühren nicht die Rechte und Pflichten, die sich
-für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen45 ergeben.
+für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen48 ergeben.
 Art. 9
 
 Geltungsbereich
@@ -19627,17 +19686,16 @@ für die veterinärhygienischen Massnahmen in Bezug auf Lebensmittelzusatzstoffe
 (alle Zusatzstoffe und Farbstoffe, Verarbeitungshilfen und Essenzen), die Bestrahlung, Schadstoffe (äussere physikalische Schadstoffe und Tierarzneimittelrückstände), aus Verpackungsmaterialien austretende chemische Stoffe, unzulässige chemische Substanzen (unzulässige Lebensmittelzusatzstoffe, Verarbeitungshilfen, gesetzlich verbotene Tierarzneimittel usw.) und die Etikettierung von Lebensmitteln,
 Futtermitteln und Arzneimittelvormischungen.
 
-45
-
-276
+48
 
 SR 0.632.20 Anhang 1 A.4
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Art. 10
+277
 
 0.916.026.81
+Art. 10
+
+Landwirtschaft
 
 Definitionen
 
@@ -19699,12 +19757,13 @@ Massnahmen in den Bereichen bzw. Teilbereichen der tierischen Erzeugung, auf
 Rechtsvorschriften, auf Überwachungs- und Kontrollregelungen bzw. -teilregelungen oder auf spezifische Rechtsvorschriften und Anforderungen auf dem Gebiet der
 Überwachung und/oder Hygiene.
 
-277
+278
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 Art. 13
 
-Landwirtschaft
+0.916.026.81
 
 Feststellung der Gleichwertigkeit
 
@@ -19761,9 +19820,11 @@ b)
 
 im Falle der nicht als gleichwertig anerkannten Massnahmen: den Bedingungen gemäss Anlage 10 Teil B;
 
-278
+279
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+0.916.026.81
+
+Landwirtschaft
 
 c)
 
@@ -19774,8 +19835,6 @@ d)
 im Falle der Kontrollgebühren: Anlage 10 Teil D.
 
 Art. 16
-
-0.916.026.81
 
 Überprüfung
 
@@ -19833,11 +19892,11 @@ der Verbrauchergesundheit getroffen wurden, hinausgehen, sowie über jede
 Änderung ihrer Seuchenverhütungspolitik, einschliesslich ihrer Impfpolitik.
 
 3. Die Unterrichtung gemäss Absatz 2 erfolgt schriftlich an die in Anlage 11 genannten Verbindungsstellen.
-279
+280
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Besteht die Gefahr, dass die Gesundheit von Mensch und Tier ernsthaft und
 unmittelbar bedroht wird, kann die betroffene Partei die Verbindungsstelle gemäss
@@ -19877,11 +19936,11 @@ Daten, mit denen sie ihre Auffassung bzw. ihre Ansprüche begründen, den zustä
 4. Die Verbindungsstellen für diesen Informationsaustausch sind in Anlage 11
 angegeben.
 
-280
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+281
 
 0.916.026.81
+
+Landwirtschaft
 
 Titel III
 Allgemeine Bestimmungen
@@ -19921,11 +19980,11 @@ entsprechend unterrichtet.
 Behörden. Nach Prüfung der Lage übernimmt die Schweiz die beschlossenen
 Schutzmassnahmen, es sei denn, sie hält die Massnahmen für ungerechtfertigt. In
 
-281
+282
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 diesem Falle finden die Bestimmungen gemäss Absatz 1 dieses Artikels Anwendung.
 4. Beschliesst die Schweiz, hinsichtlich eines Drittlands Schutzmassnahmen zu
@@ -19934,12 +19993,13 @@ unverzüglich in Kraft zu setzen, treten die zuständigen Dienststellen der Komm
 finden. Gegebenenfalls kann auf Antrag einer der Parteien der Gemischte Ausschuss
 befasst werden.
 
-282
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+283
 
 0.916.026.81
-Anlage 146
+
+Landwirtschaft
+
+Anlage 149
 
 Seuchenbekämpfung/Seuchenmeldung
 I. Maul- und Klauenseuche
@@ -19948,59 +20008,72 @@ Europäische Gemeinschaft
 
 Schweiz
 
-1. Richtlinie 2003/85/EG des Rates
-vom 29. September 2003 über
-Massnahmen der Gemeinschaft zur
-Bekämpfung der Maul- und Klauenseuche, zur Aufhebung der Richtlinien 85/511/EWG sowie der Entscheidungen 89/531/EWG und
+Richtlinie 2003/85/EG des Rates vom
+29. September 2003 über Massnahmen
+der Gemeinschaft zur Bekämpfung der
+Maul- und Klauenseuche, zur Aufhebung der Richtlinie 85/511/EWG sowie
+der Entscheidungen 89/531/EWG und
 91/665/EWG und zur Änderung der
 Richtlinie 92/46/EWG (ABl. L 306
-vom 22.11.2003, S. 1)
+vom 22.11.2003, S. 1) geändert durch
+die Entscheidung 2005/615/EG der
+Kommission vom 16. August 2005 zur
+Änderung von Anhang XI der Richtlinie 2003/85/ EG des Rates hinsichtlich nationaler Laboratorien in
+bestimmten Mitgliedstaaten.
 
-1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-2003 (SR 916.40), insbesondere die
-Artikel 1, 1a, 9a (Massnahme zur
-Bekämpfung hochansteckender
-Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
+1. Tierseuchengesetz (TSG) vom
+1. Juli 1966, zuletzt geändert am
+23. Juni 2004 (SR 916.40),
+insbesondere die Artikel 1, 1a, 9a
+(Massnahme zur Bekämpfung hochansteckender Seuchen, Ziele der
+Tierseuchenbekämpfung) und 57
+(Ausführungsvorschriften
+technischer Art, internationale
+Zusammenarbeit)
 2. Tierseuchenverordnung vom
-27. Juni 1995 (TSV), zuletzt geändert am 23. Juni 2004 (SR 916.401),
-insbesondere die Artikel 2 (hochansteckende Seuchen), 49 (Umgang
-mit tierpathogenen Mikroorganismen), 73 und 74 (Reinigung und
-Desinfektion), 77 bis 98 (gemeinsame Bestimmungen betreffend
-hochansteckende Seuchen), 99 bis
-103 (besondere Bestimmungen
+27. Juni 1995 (TSV), zuletzt
+geändert am 23. November 2005
+(SR 916.401), insbesondere die
+Artikel 2 (hochansteckende
+Seuchen), 49 (Umgang mit tierpathogenen Mikroorganismen),
+73 und 74 (Reinigung und
+Desinfektion), 77–98 (gemeinsame
+Bestimmungen betreffend hochansteckende Seuchen), 99–103
+(besondere Bestimmungen
 betreffend die Maul- und Klauenseuche)
 3. Organisationsverordnung vom
 14. Juni 1999 für das Eidgenössische
 Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
+geändert am 10. März 2006
 (SR 172.216.1), insbesondere
 Artikel 8 (Referenzlaboratorium,
 Registrierung, Kontrolle und Bereitstellung von Impfstoff gegen die
 Maul- und Klauenseuche)
 
-46
+49
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
-vom 9. Dez. 2004 (AS 2006 675).
+284
 
-283
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
+vom 1. Dez. 2006 (AS 2007 4221).
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-Landwirtschaft
-
 B. Besondere Durchführungsbestimmungen
-1. Grundsätzlich teilen sich die Kommission und das Bundesamt für Veterinärwesen gegenseitig mit, wenn sie eine Notimpfung durchzuführen beabsichtigen. In
-äussersten Dringlichkeitsfällen werden der Beschluss über die Durchführung der
-Notimpfung und die einschlägigen Durchführungsvorschriften mitgeteilt. In jedem
-Falle finden im Rahmen des Gemischten Veterinärausschusses umgehend Beratungen statt.
+1. Die Kommission und das Bundesamt für Veterinärwesen teilen einander mit,
+wenn sie eine Notimpfung durchzuführen beabsichtigen. In äussersten Dringlichkeitsfällen werden der Beschluss über die Durchführung der Notimpfung und die
+einschlägigen Durchführungsvorschriften mitgeteilt. In jedem Falle finden im Rahmen des Gemischten Veterinärausschusses umgehend Beratungen statt.
 2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-3. Das Institute for Animal Health Pirbright Laboratory in England wird zum gemeinsamen Referenzlaboratorium zur Identifizierung des Maul- und Klauenseuchevirus ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
-dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
-Aufgaben dieses Laboratoriums sind in Anhang XVI der Richtlinie 2003/85/EG
-festgelegt.
+Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
+des Bundesamtes für Veterinärwesen veröffentlicht wird.
+3. Das Institute for Animal Health Pirbright Laboratory, Ash Road, Pirbright,
+Woking, Surrey GU24 ONF, Vereinigtes Königreich, wird zum gemeinsamen
+Referenzlaboratorium zur Identifizierung des Maul- und Klauenseuchevirus
+benannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser
+Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben
+dieses Laboratoriums sind in Anhang XVI der Richtlinie 2003/85/EG festgelegt.
 
 II. Klassische Schweinepest
 A. Rechtsvorschriften
@@ -20014,88 +20087,164 @@ der Gemeinschaft zur Bekämpfung der
 klassischen Schweinepest (ABl. L 316
 vom 1.12.2001, S. 5), zuletzt geändert
 durch die Akte über die Bedingungen
-des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland,
-der Republik Litauen, der Republik
+des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, der Republik
 Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und
 der Slowakischen Republik und die
 Anpassungen der die Europäische
-Union begründenden Verträge – Anhang II: Liste nach Artikel 20 der
-Beitrittsakte – 6. Landwirtschaft –
-B. Veterinär- und Pflanzenschutzrecht
-– I. Veterinärrecht (ABl. L 236 vom
+Union begründenden Verträge –
+Anhang II: Liste nach Artikel 20 der
+Beitrittsakte – 6. Landwirtschaft – B.
+Veterinär- und Pflanzenschutzrecht – I.
+Veterinärrecht (ABl. L 236 vom
 23.9.2003, S. 381)
 
 1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-2003 (SR 916.40), insbesondere die
+(TSG), zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
 Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender
 Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
-
-284
-
-2. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 2 (hochansteckende Seuchen), 40 bis 47
+2. Tierseuchenverordnung (TSV) vom
+27. Juni 1995, zuletzt geändert am
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 2 (hochansteckende Seuchen), 40–47
 (Entsorgung und Verwertung von
 Abfällen), 49 (Umgang mit tierpathogenen Mikroorganismen),
-73 und 74 (Reinigung und Desinfektion), 77 bis 98 (gemeinsame
-Bestimmungen betreffend hochansteckende Seuchen), 116 bis 121
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-Europäische Gemeinschaft
+73 und 74 (Reinigung und
+Desinfektion), 77–98 (gemeinsame
+Bestimmungen betreffend hochansteckende Seuchen), 116–121
+(Feststellung der Schweinepest
+285
 
 0.916.026.81
 
+Europäische Gemeinschaft
+
+Landwirtschaft
+
 Schweiz
 
-(Feststellung der Schweinepest bei
-der Schlachtung, besondere Massnahmen zur Bekämpfung der
+bei der Schlachtung, besondere
+Massnahmen zur Bekämpfung der
 Schweinepest)
 3. Organisationsverordnung vom
 14. Juni 1999 für das Eidgenössische
 Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
+geändert am 10. März 2006
 (SR 172.216.1), insbesondere
 Artikel 8 (Referenzlaboratorium)
-4. Verordnung vom 23. Juni 2004
-über die Entsorgung von tierischen
-Nebenprodukten (VTNP)
+4. Verordnung vom 23. Juni 2004 über
+die Entsorgung von tierischen
+Nebenprodukten (VTNP), zuletzt
+geändert am 22. Juni 2005
 (SR 916.441.22)
 
 B. Besondere Durchführungsbestimmungen
-1. Die Kommission und das Bundesamt für Veterinärwesen teilen sich gegenseitig
-mit, wenn sie eine Notimpfung durchzuführen beabsichtigen. Im Rahmen des Gemischten Veterinärausschusses finden umgehend entsprechende Beratungen statt.
+1. Die Kommission und das Bundesamt für Veterinärwesen teilen einander mit,
+wenn sie eine Notimpfung durchzuführen beabsichtigen. Im Rahmen des Gemischten Veterinärausschusses finden umgehend entsprechende Beratungen statt.
 2. Gemäss Artikel 117 Absatz 5 der Tierseuchenverordnung erlässt das Bundesamt
 für Veterinärwesen erforderlichenfalls technische Vorschriften für die Kennzeichnung und Behandlung von Fleisch aus den Schutz- und Überwachungszonen.
 3. Gemäss Artikel 121 der Tierseuchenverordnung verpflichtet sich die Schweiz,
-einen Plan zur Tilgung der Klassischen Schweinepest bei freilebenden Wildschweinen gemäss den Artikeln 15 und 16 der Richtlinie 2001/89/EG durchzuführen. Im
+einen Plan zur Tilgung der Klassischen Schweinepest bei frei lebenden Wildschweinen gemäss den Artikeln 15 und 16 der Richtlinie 2001/89/EG durchzuführen. Im
 Rahmen des Gemischten Veterinärausschusses finden umgehend entsprechende
 Beratungen statt.
 4. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-5. Insbesondere auf der Grundlage des Artikels 21 der Richtlinie 2001/89/EG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
+des Bundesamtes für Veterinärwesen veröffentlicht wird.
+5. Die Kontrollen vor Ort insbesondere gemäss Artikel 21 der Richtlinie
+2001/89/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 6. Gemäss Artikel 89 Absatz 2 der Tierseuchenverordnung erlässt das Bundesamt
 für Veterinärwesen erforderlichenfalls technische Vorschriften für die serologische
 Kontrolle von Schweinebeständen in den Schutz- und Überwachungszonen gemäss
-Kapitel IV des Anhangs der Richtlinie 2002/106/EG (ABl. L 39 vom 9.2.2002,
+Kapitel IV des Anhangs der Entscheidung 2002/106/EG (ABl. L 39 vom 9.2.2002,
 S. 71).
+7. Das Institut für Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17,
+D-30559 Hannover, wird zum gemeinsamen Referenzlaboratorium für Klassische
+286
 
-285
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Schweinepest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
+dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang IV der Richtlinie 2001/89/EG festgelegt.
+
+III. Afrikanische Schweinepest
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 2002/60/EG des Rates vom
+27. Juni 2002 zur Festlegung von
+besonderen Vorschriften für die
+Bekämpfung der Afrikanischen
+Schweinepest sowie zur Änderungen
+der Richtlinie 92/119/EWG hinsichtlich
+der Teschener Krankheit und der Afrikanischen Schweinepest (ABl. L 192
+vom 20.7.2002, S. 27), zuletzt geändert
+durch die Akte über die Bedingungen
+des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, der Republik
+Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und
+der Slowakischen Republik und die
+Anpassungen der die Europäische
+Union begründenden Verträge –
+Anhang II: Liste nach Artikel 20 der
+Beitrittsakte – 6. Landwirtschaft –
+B. Veterinär- und Pflanzenschutzrecht – I. Veterinärrecht (ABl. L 236
+vom 23.9.2003, S. 381)
+
+1. Tierseuchengesetz vom 1. Juli 1966
+(TSG), zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
+Artikel 1, 1a, 9a (Massnahme zur
+Bekämpfung hochansteckender
+Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
+2. Tierseuchenverordnung (TSV) vom
+27. Juni 1995, zuletzt geändert am
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 2 (hochansteckende Seuchen), 40–47
+(Entsorgung und Verwertung von
+Abfällen), 49 (Umgang mit tierpathogenen Mikroorganismen), 73
+und 74 (Reinigung und Desinfektion), 77–98 (gemeinsame Bestimmungen betreffend hochansteckende
+Seuchen), 116–121 (Feststellung der
+Schweinepest bei der Schlachtung,
+besondere Massnahmen zur Bekämpfung der Schweinepest)
+3. Organisationsverordnung vom
+14. Juni 1999 für das Eidgenössische
+Volkswirtschaftsdepartement, zuletzt
+geändert am 10. März 2006
+(SR 172.216.1), insbesondere
+Artikel 8 (Referenzlaboratorium)
+4. Verordnung vom 23. Juni 2004 über
+die Entsorgung von tierischen
+Nebenprodukten (VTNP), zuletzt
+geändert am 22. Juni 2005
+(SR 916.441.22)
+287
 
 0.916.026.81
 
 Landwirtschaft
 
-7. Das Institut für Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17,
-D-30559 Hannover, wird zum gemeinsamen Referenzlaboratorium für Klassische
+B. Besondere Durchführungsbestimmungen
+1. Das Centro de Investigación en Sanidad Animal, 28130 Valdeolmos, Madrid,
+Spanien, wird zum gemeinschaftlichen Referenzlaboratorium für Klassische
 Schweinepest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
-dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
-Aufgaben dieses Laboratoriums sind in Anhang IV der Richtlinie 2001/89/EG festgelegt.
+dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang V der Richtlinie 2002/60/EG festgelegt.
+2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
+Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
+des Bundesamtes für Veterinärwesen veröffentlicht wird.
+3. Gemäss Artikel 89 Absatz 2 der Tierseuchenverordnung erlässt das Bundesamt
+für Veterinärwesen erforderlichenfalls technische Vorschriften für die Methoden zur
+Diagnose der afrikanischen Schweinepest im Einklang mit der Entscheidung
+2003/422/EG (ABl. L 143 vom 11.6.2003, S. 3571).
+4. Die Kontrollen vor Ort insbesondere gemäss Artikel 20 der Richtlinie
+2002/60/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-III. Pferdepest
+IV. Pferdepest
 A. Rechtsvorschriften
 Europäische Gemeinschaft
 
@@ -20104,286 +20253,323 @@ Schweiz
 Richtlinie 92/35/EWG des Rates vom
 29. April 1992 zur Festlegung von
 Kontrollregeln und Massnahmen zur
-Bekämpfung der Pferdepest (ABl. L
-157 vom 10.6.1992, S. 19), zuletzt
-geändert durch die Akte über die Bedingungen des Beitritts der
-Tschechischen Republik, der Republik
-Estland, der Republik Zypern, der
-Republik Lettland, der Republik
-Litauen, der Republik Ungarn, der
-Republik Malta, der Republik Polen,
-der Republik Slowenien und der
-Slowakischen Republik und die
-Anpassungen der die Europäische
-Union begründenden Verträge –
-Anhang II: Liste nach Artikel 20 der
-Beitrittsakte – 6. Landwirtschaft –
-B. Veterinär- und Pflanzenschutzrecht
-– I. Veterinärrecht (ABl. L 236 vom
-23.9.2003, S. 381)
+Bekämpfung der Pferdepest
+(ABl. L 157 vom 10.6.1992, S. 19),
+zuletzt geändert durch die Verordnung
+(EG) Nr. 806/2003 des Rates vom
+14. April 2003 zur Anpassung der
+Bestimmungen über die Ausschüsse zur
+Unterstützung der Kommission bei der
+Ausübung von deren Durchführungsbefugnissen, die in nach dem Konsultationsverfahren (qualifizierte Mehrheit) erlassenen Rechtsakten des Rates
+vorgesehen sind, an den Beschluss
+1999/468/EG (ABl. L 122 vom
+16.5.2003, S. 1)
 
-1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-2003 (SR 916.40), insbesondere die
-Artikel 1, 1a, 9a (Massnahme zur
-Bekämpfung hochansteckender
-Seuchen, Ziele der Tierseuchen) und
-57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
-2. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 2 (hochansteckende Seuchen), 49 (Umgang
-mit tierpathogenen Mikroorganismen), 73 und 74 (Reinigung und
-Desinfektion), 77 bis 98 (gemeinsame Bestimmungen betreffend
-hochansteckende Seuchen), 112 bis
-115 (besondere Massnahmen zur
-Bekämpfung der Pferdepest)
-3. Organisationsverordnung vom
-14. Juni 1999 für das Eidgenössische
-Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
-(SR 172.216.1), insbesondere
-Artikel 8 (Referenzlaboratorium)
-
-B. Besondere Durchführungsbestimmungen
-1. Im Falle eines aussergewöhnlich schwerwiegenden Seuchenausbruchs in der
-Schweiz tritt der Gemischte Veterinärausschuss zusammen, um die Lage zu prüfen.
-286
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-Die zuständigen Behörden der Schweiz verpflichten sich, die auf der Grundlage der
-Ergebnisse dieser Prüfung erforderlichen Massnahmen zu treffen.
-2. Das Laboratorio de Sanidad y Producción Animal, Ministerio de Agricultura,
-Pesca y Alimentación, 28110 Algete, Madrid, Spanien, wird zum gemeinsamen
-Referenzlaboratorium für Pferdepest ernannt. Die Schweiz trägt die Kosten, die ihr
-im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge angelastet werden
-können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang III der
-Richtlinie 92/35/EWG festgelegt.
-3. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 92/35/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-4. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-
-IV. Geflügelpest
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-1. Tierseuchengesetz vom 1. Juli 1966
-Richtlinie 92/40/EWG des Rates vom
-(TSG), zuletzt geändert am 20. Juni
-19. Mai 1992 mit Gemeinschaftsmass2003 (SR 916.40), insbesondere die
-nahmen zur Bekämpfung der GeflügelArtikel 1, 1a, 9a (Massnahme zur
-pest (ABl. L 167 vom 22.6.1992, S. 1),
-Bekämpfung hochansteckender
-zuletzt geändert durch die Akte über die
-Seuchen, Ziele der TierseuchenBedingungen des Beitritts der
-bekämpfung) und 57 (AusführungsTschechischen Republik, der Republik
-vorschriften technischer Art, interEstland, der Republik Zypern, der
-nationale Zusammenarbeit)
-Republik Lettland, der Republik
-Litauen, der Republik Ungarn, der
-2. Tierseuchenverordnung vom 27. Juni
-Republik Malta, der Republik Polen,
-1995 (TSV), zuletzt geändert am
-der Republik Slowenien und der
-23. Juni 2004 (SR 916.401), insSlowakischen Republik und die
-besondere die Artikel 2 (hochAnpassungen der die Europäische
-ansteckende Seuchen), 49 (Umgang
-Union begründenden Verträge –
-mit tierpathogenen MikroorganisAnhang II: Liste nach Artikel 20 der
-men), 73 und 74 (Reinigung und
-Beitrittsakte – 6. Landwirtschaft –
-Desinfektion), 77 bis 98 (gemeinB. Veterinär- und Pflanzenschutzrecht
-same Bestimmungen betreffend
-– I. Veterinärrecht (ABl. L 236 vom
-hochansteckende Seuchen), 122 bis
-23.9.2003, S. 381)
-125 (besondere Massnahmen zur
-Bekämpfung der Geflügelpest)
-
-287
-
-0.916.026.81
-
-Europäische Gemeinschaft
-
-Landwirtschaft
-
-Schweiz
-
-3. Organisationsverordnung vom
-14. Juni 1999 für das Eidgenössische
-Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
-(SR 172.216.1), insbesondere
-Artikel 8 (Referenzlaboratorium)
-
-B. Besondere Durchführungsbestimmungen
-1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
-Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für Geflügelpest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser
-Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang V der Richtlinie 92/40/EWG festgelegt.
-2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-3. Insbesondere auf der Grundlage des Artikels 18 der Richtlinie 92/40/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-
-V. Newcastlekrankheit
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 92/66/EWG des Rates vom
-14. Juli 1992 über Gemeinschaftsmassnahmen zur Bekämpfung der Newcastlekrankheit (ABl. L 260 vom
-5.9.1992, S. 1), zuletzt geändert durch
-die Akte über die Bedingungen des
-Beitritts der Tschechischen Republik,
-der Republik Estland, der Republik
-Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der
-Slowakischen Republik und die Anpassungen der die Europäische Union
-begründenden Verträge – Anhang II:
-
-1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-2003 (SR 916.40), insbesondere die
+1. Tierseuchengesetz (TSG) vom 1. Juli
+1966, zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
 Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender
 Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
 
 288
 
-2. Tierseuchenverordnung vom
-27. Juni 1995 (TSV), zuletzt geändert am 23. Juni 2004 (SR 916.401),
-insbesondere die Artikel 2 (hochansteckende Seuchen), 40 bis 47 (Ent-
+2. Tierseuchenverordnung (TSV) vom
+27. Juni 1995, zuletzt geändert am
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 2 (hochansteckende Seuchen), 49 (Umgang
+mit tierpathogenen Mikroorganismen), 73 und 74 (Reinigung und
+Desinfektion), 77–98 (gemeinsame
+Bestimmungen betreffend hochansteckende Seuchen), 112–115
+(besondere Massnahmen zur
+Bekämpfung der Pferdepest)
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 Europäische Gemeinschaft
 
-Liste nach Artikel 20 der Beitrittsakte –
-6. Landwirtschaft –
-B. Veterinär- und Pflanzenschutzrecht
-– I. Veterinärrecht (ABl. L 236 vom
-23.9.2003, S. 381)
-
 0.916.026.81
 
 Schweiz
 
-sorgung und Verwertung von
-Abfällen), 49 (Umgang mit tierpathogenen Mikroorganismen), 73
-und 74 (Reinigung und Desinfektion), 77 bis 98 (gemeinsame
-Bestimmungen betreffend hochansteckende Seuchen), 122 bis 125
-(besondere Massnahmen zur Bekämpfung der Newcastlekrankheit)
 3. Organisationsverordnung vom
 14. Juni 1999 für das Eidgenössische
 Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
+geändert am 10. März 2006
 (SR 172.216.1), insbesondere
 Artikel 8 (Referenzlaboratorium)
-4. Weisung (Richtlinie technischer Art)
-vom 20. Juni 1989 über die Bekämpfung der Paramyxovirose der Tauben
-(Bull. Bundesamt für Veterinärwesen
-90 (13), S. 113 (Impfung usw.)
-5. Verordnung vom 23. Juni 2004
-über die Entsorgung von tierischen
-Nebenprodukten (VTNP)
-(SR 916.441.22)
 
 B. Besondere Durchführungsbestimmungen
-1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
-Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für die
-Newcastle-Krankheit ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der
-sich aus dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang V der Richtlinie
-92/66/EWG festgelegt.
-2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-3. Die Informationen gemäss Artikel 17 und 19 der Richtlinie 92/66/EWG fallen in
-den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-4. Insbesondere auf der Grundlage des Artikels 22 der Richtlinie 92/66/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+1. Im Falle eines aussergewöhnlich schwerwiegenden Seuchenausbruchs in der
+Schweiz tritt der Gemischte Veterinärausschuss zusammen, um die Lage zu prüfen.
+Die zuständigen Behörden der Schweiz verpflichten sich, die auf der Grundlage der
+Ergebnisse dieser Prüfung erforderlichen Massnahmen zu treffen.
+2. Das Laboratorio de Sanidady Producción Animal, Ministerio de Agricultura,
+Pescay Alimentación, 28110 Algete, Madrid, Spanien, wird zum gemeinsamen
+Referenzlaboratorium für Pferdepest ernannt. Die Schweiz trägt die Kosten, die ihr
+im Rahmen der sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind.
+Funktionen und Aufgaben dieses Laboratoriums sind in Anhang III der Richtlinie
+92/35/EWG festgelegt.
+3. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
+92/35/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+4. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über einen
+Interventionsplan zur Bekämpfung der einzelnen Seuchen, der auf der Website des
+Bundesamtes für Veterinärwesen veröffentlicht wird.
+
 289
 
 0.916.026.81
 
 Landwirtschaft
 
-VI. Fischseuchen
+V. Geflügelpest
 A. Rechtsvorschriften
 Europäische Gemeinschaft
 
 Schweiz
 
-Richtlinie 93/53/EWG des Rates vom
-24. Juni 1993 zur Festlegung von
-Mindestmassnahmen der Gemeinschaft
-zur Bekämpfung bestimmter Fischseuchen (ABl. L 175 vom 19.7.1993,
-S. 23), zuletzt geändert durch die Akte
-über die Bedingungen des Beitritts der
-Tschechischen Republik, der Republik
-Estland, der Republik Zypern, der
-Republik Lettland, der Republik
-Litauen, der Republik Ungarn, der
-Republik Malta, der Republik Polen,
-der Republik Slowenien und der
-Slowakischen Republik und die
-Anpassungen der die Europäische
-Union begründenden Verträge –
-Anhang II: Liste nach Artikel 20 der
-Beitrittsakte – 6. Landwirtschaft –
-B. Veterinär- und Pflanzenschutzrecht
-– I. Veterinärrecht (ABl. L 236 vom
-23.9.2003, S. 381)
+1. Richtlinie 92/40/EWG des Rates
+vom 19. Mai 1992 mit Gemeinschaftsmassnahmen zur Bekämpfung
+der Geflügelpest (ABl. L 167 vom
+22.6.1992, S. 1), zuletzt geändert
+durch die Verordnung (EG)
+Nr. 806/2003 des Rates vom
+14. April 2003 zur Anpassung der
+Bestimmungen über die Ausschüsse
+zur Unterstützung der Kommission
+bei der Ausübung von deren Durchführungsbefugnissen, die in nach
+dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen
+Rechtsakten des Rates vorgesehen
+sind, an den Beschluss 1999/468/EG
+(ABl. L 122 vom 16.5.2003, S. 1)
 
-1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-2003 (SR 916.40), insbesondere die
-Artikel 1, 1a, 10 (Massnahme zur
+1. Tierseuchengesetz (TSG) vom 1. Juli
+1966, zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
+Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender
 Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
+
+2. Richtlinie 2005/94/EG des Rates
+vom 20. Dezember 2005 mit
+Gemeinschaftsmassnahmen zur
+Bekämpfung der Aviären Influenza
+und zur Aufhebung der Richtlinie
+92/40/EWG (ABl. L 10 vom
+14.1.2006, S. 16)
+
 2. Tierseuchenverordnung vom 27. Juni
 1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 3 und 4 (aufgelistete Seuchen), 61 (Verpflichtungen
-der Pächter von Fischereirechten und
-der Organe der Fischaufsicht), 62 bis
-76 (allgemeine Bekämpfungsmassnahmen), 275 bis 290 (besondere
-Massnahmen zur Bekämpfung von
-Fischseuchen, Untersuchungslaboratorium)
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 2 (hochansteckende Seuchen), 49 (Umgang
+mit tierpathogenen Mikroorganismen), 73 und 74 (Reinigung und
+Desinfektion), 77–98 (gemeinsame
+Bestimmungen betreffend hochansteckende Seuchen), 122–125
+(besondere Massnahmen zur
+Bekämpfung der Geflügelpest)
+3. Organisationsverordnung vom
+14. Juni 1999 für das Eidgenössische
+Volkswirtschaftsdepartement, zuletzt
+geändert am 10. März 2006
+(SR 172.216.1), insbesondere
+Artikel 8 (Referenzlaboratorium)
 
 B. Besondere Durchführungsbestimmungen
-1. Lachse sind in der Schweiz nicht heimisch, und die Lachszucht ist zurzeit nicht
-zugelassen. Die infektiöse Anämie der Lachse gilt in der Schweiz gemäss einer
-Änderung der Tierseuchenverordnung (TSV) vom 28. März 2001 (AS 2001 1337)
-als auszurottende Seuche. Die Lage wird vom Gemischten Veterinärausschuss ein
-Jahr nach dem Inkrafttreten dieses Anhangs überprüft.
-2. In der Schweiz werden zurzeit keine Plattaustern gezüchtet. Für den Fall des
-Auftretens der Bonamiose oder der Marteilliose verpflichtet sich das Bundesamt für
-Veterinärwesen, auf der Grundlage des Artikels 57 des Tierseuchengesetzes und
-nach Massgabe der einschlägigen Rechtsvorschriften der Gemeinschaft die erforderlichen Dringlichkeitsmassnahmen zu treffen.
-3. Die Informationen gemäss Artikel 7 der Richtlinie 93/53/EWG werden dem
-Gemischten Veterinärausschuss mitgeteilt.
-4. Das Statens Veterinaere Serumlaboratorium, Landbrugsministeriet, Hangövej 2,
-8200 Aarhus, Dänemark, wird zum gemeinsamen Referenzlaboratorium für Fischseuchen ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
+1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
+Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für Geflügelpest ernannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser
+Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben
+dieses Laboratoriums sind in Anhang V der Richtlinie 92/40/EWG und in Anhang
+VII der Richtlinie 2005/94/EG festgelegt.
+2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
+Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
+des Bundesamtes für Veterinärwesen veröffentlicht wird.
+
 290
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-dieser Ernennung ergebenden Vorgänge angelastet werden können. Funktionen und
-Aufgaben dieses Laboratoriums sind in Anhang C der Richtlinie 93/53/EWG festgelegt.
-5. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-6. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 93/53/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+3. Die Kontrollen vor Ort, insbesondere gemäss Artikel 18 der Richtlinie
+92/40/EWG, Artikel 60 der Richtlinie 2005/94/ EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-VII. Bovine Spongiforme Enzephalopathie (BSE)
+VI. Newcastle-Krankheit
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Tierseuchengesetz (TSG) vom 1. Juli
+Richtlinie 92/66/EWG des Rates vom
+1966, zuletzt geändert am 23. Juni
+14. Juli 1992 über Gemeinschaftsmass2004 (SR 916.40), insbesondere die
+nahmen zur Bekämpfung der Newcastle
+Artikel 1, 1a, 9a (Massnahme zur
+Krankheit (ABl. L 260 vom 5.9.1992,
+Bekämpfung hochansteckender
+S. 1), zuletzt geändert durch die VerSeuchen, Ziele der Tierseuchenordnung (EG) Nr. 806/2003 des Rates
+bekämpfung) und 57 (Ausführungsvom 14. April 2003 zur Anpassung der
+vorschriften technischer Art, interBestimmungen über die Ausschüsse zur
+nationale Zusammenarbeit)
+Unterstützung der Kommission bei der
+Ausübung von deren Durchführungsbe- 2. Tierseuchenverordnung vom 27. Juni
+fugnissen, die in nach dem Konsultati1995 (TSV), zuletzt geändert am
+onsverfahren (qualifizierte Mehrheit)
+23. November 2005 (SR 916.401),
+erlassenen Rechtsakten des Rates
+insbesondere die Artikel 2 (hochvorgesehen sind, an den Beschluss
+ansteckende Seuchen), 40–47
+1999/468/EG (ABl. L 122 vom
+(Entsorgung und Verwertung von
+16.5.2003, S. 1)
+Abfällen), 49 (Umgang mit tierpathogenen Mikroorganismen),
+73 und 74 (Reinigung und Desinfektion), 77–98 (gemeinsame Bestimmungen betreffend hochansteckende
+Seuchen), 122–125 (besondere
+Massnahmen zur Bekämpfung der
+Newcastle-Krankheit)
+3. Organisationsverordnung vom
+14. Juni 1999 für das Eidgenössische
+Volkswirtschaftsdepartement, zuletzt
+geändert am 10. März 2006
+(SR 172.216.1), insbesondere
+Artikel 8 (Referenzlaboratorium)
+4. Weisung (Richtlinie technischer Art)
+vom 20. Juni 1989 über die Bekämpfung der Paramyxovirose der Tauben
+(Bull. Bundesamt für Veterinärwesen
+90 (13), S. 113 [Impfung usw.])
+
+291
+
+0.916.026.81
+
+Europäische Gemeinschaft
+
+Landwirtschaft
+
+Schweiz
+
+5. Verordnung vom 23. Juni 2004 über
+die Entsorgung von tierischen
+Nebenprodukten (VTNP), zuletzt
+geändert am 22. Juni 2005
+(SR 916.441.22)
+
+B. Besondere Durchführungsbestimmungen
+1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
+Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für die
+Newcastle-Krankheit benannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der
+sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und
+Aufgaben dieses Laboratoriums sind in Anhang V der Richtlinie 92/66/EWG festgelegt.
+2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
+Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
+des Bundesamtes für Veterinärwesen veröffentlicht wird.
+3. Die Informationen gemäss Artikel 17 und 19 der Richtlinie 92/66/EWG fallen in
+den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+4. Die Kontrollen vor Ort insbesondere gemäss Artikel 22 der Richtlinie
+92/66/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+
+VII. Fisch- und Weichtierkrankheiten
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Tierseuchengesetz vom 1. Juli 1966
+1. Richtlinie 93/53/EWG des Rates
+(TSG), zuletzt geändert am 23. Juni
+vom 24. Juni 1993 zur Festlegung
+2004 (SR 916.40), insbesondere die
+von Mindestmassnahmen der
+Artikel 1, 1a, 10 (Massnahme zur
+Gemeinschaft zur Bekämpfung
+Bekämpfung hochansteckender
+bestimmter Fischseuchen (ABl.
+Seuchen, Ziele der TierseuchenL 175 vom 19.7.1993, S. 23), zuletzt
+bekämpfung) und 57 (Ausführungsgeändert durch die Akte über die
+vorschriften technischer Art, internaBedingungen des Beitritts der Tschetionale Zusammenarbeit)
+chischen Republik, der Republik Estland, der Republik Zypern, der
+2. Tierseuchenverordnung (TSV) vom
+Republik Lettland, der Republik
+27. Juni 1995, zuletzt geändert am
+Litauen, der Republik Ungarn, der
+23. November 2005 (SR 916.401),
+Republik Malta, der Republik Polen,
+insbesondere die Artikel 3 und 4
+292
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Europäische Gemeinschaft
+
+der Republik Slowenien und der
+Slowakischen Republik und die
+Anpassungen der die Europäische
+Union begründenden Verträge –
+Anhang II: Liste nach Artikel 20 der
+Beitrittsakte – 6. Landwirtschaft –
+B. Veterinär- und Pflanzenschutzrecht – I. Veterinärrecht (ABl. L 236
+vom 23.9.2003, S. 381)
+
+0.916.026.81
+
+Schweiz
+
+(aufgelistete Seuchen), 61 (Verpflichtungen der Pächter von
+Fischereirechten und der Organe der
+Fischaufsicht), 62–76 (allgemeine
+Bekämpfungsmassnahmen),
+275–290 (besondere Massnahmen
+zur Bekämpfung von Fischseuchen,
+Untersuchungslaboratorium)
+
+2. Richtlinie 95/70/EG des Rates vom
+22. Dezember 1995 zur Festlegung
+von Mindestmassnahmen der
+Gemeinschaft zur Bekämpfung
+bestimmter Muschel¬krankheiten
+(ABl. L 332 vom 30.12.1995, S. 33),
+zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des
+Rates vom 14. April 2003 zur Anpassung der Bestimmungen über die
+Ausschüsse zur Unterstützung der
+Kommission bei der Ausübung von
+deren Durchführungsbefugnissen, die
+in nach em Konsultationsverfahren
+(qualifizier te Mehrheit) erlassenen
+Rechtsakten des Rates vorgesehen
+sind, an den Beschluss 1999/468/EG
+(ABl. L 122 vom 16.5.2003, S. 1)
+
+B. Besondere Durchführungsbestimmungen
+1 Lachse sind in der Schweiz nicht heimisch, und die Lachszucht ist zurzeit nicht
+zugelassen. Die infektiöse Anämie der Lachse gilt in der Schweiz gemäss der Tierseuchenverordnung als auszurottende Seuche.
+2. In der Schweiz werden zurzeit keine Plattaustern gezüchtet. Für den Fall des
+Auftretens der Bonamiose oder der Marteilliose verpflichtet sich das Bundesamt für
+Veterinärwesen, gemäss Artikel 57 des Tierseuchengesetzes und nach Massgabe der
+einschlägigen Rechtsvorschriften der Gemeinschaft die erforderlichen Dringlichkeitsmassnahmen zu treffen.
+3. Die Informationen gemäss Artikel 7 der Richtlinie 93/53/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+4. Das Statens Veterinaere Serumlaboratorium, Landbrugsministeriet, Hangövej 2,
+8200 Aarhus, Dänemark, wird zum gemeinsamen Referenzlaboratorium für Fischseuchen benannt. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus
+293
+
+0.916.026.81
+
+Landwirtschaft
+
+dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang C der Richtlinie 93/53/EWG festgelegt.
+5. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über einen
+Interventionsplan zur Bekämpfung der einzelnen Seuchen, der auf der Website des
+Bundesamtes für Veterinärwesen veröffentlicht wird.
+6. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
+93/53/EWG, Artikel 8 der Richtlinie 95/70/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+7. Die Informationen gemäss Artikel 5 der Richtlinie 95/70/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+8. Das Laboratoire IFREMER, BP 133, 17390 La Tremblade, Frankreich, wird zum
+gemeinschaftlichen Referenzlaboratorium für Muschelkrankheiten benannt. Die
+Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang B der Richtlinie 95/70/EWG festgelegt.
+
+VIII. Transmissible spongiforme Enzephalopathien
 A. Rechtsvorschriften
 Europäische Gemeinschaft
 
@@ -20396,253 +20582,512 @@ Verhütung, Kontrolle und Tilgung
 bestimmter transmissibler spongiformer
 Enzephalopathien (ABl. L 147 vom
 31.5.2001, S. 1), zuletzt geändert durch
-die Verordnung (EG) Nr. 876/2004 der
-Kommission vom 29. April 2004 zur
-Änderung des Anhangs VIII der Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates
-hinsichtlich des Handels mit Zuchtschafen und -ziegen (ABl. L 162 vom
-30.4.2004, S. 52)
+die Verordnung (EG) Nr. 688/2006 der
+Kommission vom 4. Mai 2006 zur
+Änderung der Anhänge III und XI der
+Verordnung (EG) Nr. 999/2001 des
+Europäischen Parlaments und des Rates
+hinsichtlich der Überwachung transmissibler spongiformer Enzephalopathien und spezifizier ten Risikomaterials von Rindern in Schweden
+(ABl. L 120 vom 5.5.2006, S. 10)
 
 1. Tierschutzverordnung vom 27. Mai
 1981 (TSchV), zuletzt geändert am
-27. Juni 2001 (SR 455.1), insbesondere Artikel 64 f (Betäubungsverfahren)
+12. April 2006 (SR 455.1), insbesondere Artikel 64f (Betäubungsverfahren)
 2. Verordnung vom 20. April 1988 über
 die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
-(SR 916.443.11), insbesondere die
-Artikel 3 (Bundesamt für Veterinärwesen), 25 bis 58 (Einfuhr) und 64
-bis 77 (Ausfuhr)
-3. Verordnung (1/90) vom 13. Juni
-1990 über ein vorübergehendes Einfuhrverbot für Wiederkäuer sowie
-für Erzeugnisse aus solchen Tieren
-aus Grossbritannien (SR 916.443.39)
-4. Bundesgesetz über Lebensmittel
-vom 9. Oktober 1992 (LMG), zuletzt
-geändert am 21. März 2003
-(SR 817.0), insbesondere die
-Artikel 24 (Inspektion und Probenerhebung), 40 (Lebensmittelkontrolle)
-
-291
-
-0.916.026.81
-
-Europäische Gemeinschaft
-
-Landwirtschaft
-
-Schweiz
-
-5. Fleischhygieneverordnung vom
-1. März 1995 (FHyV) (AS 1995
-1666), zuletzt geändert am 23. Juni
-2004 (AS 2004 3079), insbesondere
-die Artikel 31 bis 33 (Schlachttieruntersuchung), 48 (Aufgaben der
-Fleischinspektorinnen und Fleischinspektoren) und 49 bis 54 (Aufgaben
-der Fleischkontrolleurinnen und
-Fleischkontrolleure)
-6. Lebensmittelverordnung vom
-1. März 1995 (LMV) (AS 1995
-1491), zuletzt geändert am 23. Juni
-2004 (AS 2004 3065), insbesondere
-Artikel 122 (ungeeignete Tierkörperteile)
-7. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere Artikel 6 (Begriffe und Abkürzungen), 36 (Patent), 61
-(Meldepflicht), 130 (Überwachung
-des schweizerischen Tierbestandes),
-175 bis 185 (transmissible spongiforme Enzephalopathien), 297 (Vollzug im Inland), 301 (Aufgaben des
-Kantonstierarztes), 303 (Aus- und
-Weiterbildung für amtliche Tierärzte) und 312 (diagnostische
-Laboratorien)
-8. Futtermittelbuch-Verordnung vom
-10. Juni 1999 (FMBV), zuletzt geändert am 15. Dezember 2003
-(SR 916.307.1), insbesondere
-Artikel 28 (Transport von Futtermitteln für Nutztiere), Anhang 1
-Teil 9 (Erzeugnisse von Landtieren)
-Teil 10 (Fische, andere Meerestiere,
-ihre Erzeugnisse und Nebenprodukte) und Anhang 4 (Liste der
-verbotenen Stoffe)
-
-292
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-B. Besondere Durchführungsbestimmungen
-1. Die Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
-Surrey KT15 3NB, Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für bovine spongiforme Enzephalopathie (BSE) ernannt. Die Schweiz trägt
-die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge
-angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in
-Anhang X Kapitel B der Verordnung (EG) Nr. 999/2001 festgelegt.
-2. Gemäss Artikel 57 des Tierseuchengesetzes verfügt die Schweiz über eine Notfalldokumentation zur Durchführung von BSE-Bekämpfungsmassnahmen.
-3. Gemäss Artikel 12 der Verordnung (EG) Nr. 999/2001 werden in den Mitgliedstaaten der Gemeinschaft alle TSE-verdächtigen Tiere bis zum Vorliegen der Ergebnisse einer von der zuständigen Behörde durchgeführten klinischen und epidemiologischen Untersuchung unter eine amtliche Verbringungssperre gestellt oder zum
-Zwecke der Laboruntersuchung unter amtlicher Überwachung getötet.
-Gemäss Artikel 177 der Tierseuchenverordnung untersagt die Schweiz die Schlachtung von Tieren, bei denen Verdacht auf bovine spongiforme Enzephalopathie
-besteht. Die verdächtigen Tiere müssen unblutig getötet und direkt verbrannt werden. Das Gehirn muss im schweizerischen BSE-Referenzlaboratorium untersucht
-werden.
-Gemäss Artikel 10 der Tierseuchenverordnung werden Rinder in der Schweiz dauerhaft gekennzeichnet, so dass die Zurückverfolgung zum Muttertier und zum Herkunftsbestand möglich ist und festgestellt werden kann, dass sie nicht von BSEverdächtigen oder BSE-erkrankten Kühen abstammen.
-Gemäss Artikel 178 und 179 der Tierseuchenverordnung werden in der Schweiz von
-BSE befallene Tiere sowie ihre Nachkommen getötet. Seit dem 1. Juli 1999 werden
-die Tiere nach Geburtsjahrgängen getötet (vom 14. Dezember 1996 bis 30. Juni
-1999 wurden die Bestände getötet).
-4. Gemäss Artikel 7 der Verordnung (EG) Nr. 999/2001 untersagen die Mitgliedstaaten der Gemeinschaft die Verfütterung von verarbeiteten tierischen Proteinen an
-Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden. In den Mitgliedstaaten der Gemeinschaft gilt ein absolutes Verbot der Verfütterung von tierischen Proteinen an Wiederkäuer.
-Gemäss Artikel 183 der Tierseuchenverordnung gilt in der Schweiz ein absolutes
-Verbot der Verwendung tierischer Proteine in der Ernährung von Zuchttieren, das
-am 1. Januar 2001 in Kraft getreten ist.
-5. Gemäss Artikel 6 und Anhang III Kapitel A der Verordnung (EG) Nr. 999/2001
-führen die Mitgliedstaaten der Gemeinschaft jährlich ein BSE-Überwachungsprogramm durch. Zu diesem Programm gehört ein BSE-Schnelltest bei allen mehr
-als 24 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb verendet sind
-oder bei der Schlachttieruntersuchung für krank befunden wurden, und bei allen
-mehr als 30 Monate alten Rindern, die zum Verzehr geschlachtet werden.
-Die von der Schweiz verwendeten BSE-Tests sind in Anhang X Kapitel C der Verordnung (EG) 999/2001 aufgeführt.
-293
-
-0.916.026.81
-
-Landwirtschaft
-
-Gemäss Artikel 175a der Tierseuchenverordnung führt die Schweiz obligatorisch bei
-allen mehr als 30 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb
-verendet sind oder bei der Schlachttieruntersuchung für krank befunden wurden,
-sowie an einer Stichprobe von mehr als 30 Monate alten Rindern, die zum Verzehr
-geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteilnehmer ein freiwilliges Programm zur Überwachung von mehr als 20 Monate alten
-Rindern durch, die zum Verzehr geschlachtet werden.
-6. Die Informationen gemäss Artikel 6 und Anhang III Kapitel B sowie Anhang IV
-(3.II) der Verordnung (EG) Nr. 999/2001 werden dem Gemischten Veterinärausschuss mitgeteilt.
-7. Insbesondere auf der Grundlage des Artikels 21 der Verordnung (EG)
-Nr. 999/2001 und des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor
-Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-
-C. Zusätzliche Informationen
-1. Gemäss der Verordnung vom 20. November 2002 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Abfällen im Jahre 2003
-(AS 2002 4325) zahlt die Schweiz seit dem 1. Januar 2003 den Betrieben und
-Schlachthöfen, in denen die Rinder geboren bzw. geschlachtet wurden, einen finanziellen Zuschuss, wenn sie die in den geltenden Rechtsvorschriften vorgesehenen
-Verfahren für die Meldung von Tierverbringungen einhalten.
-2. Gemäss Artikel 8 und Anhang XI Nummer 1 der Verordnung (EG) Nr. 999/2001
-entfernen und beseitigen die Mitgliedstaaten der Gemeinschaft spezifizierte Risikomaterialien. Als spezifiziertes Risikomaterial gilt insbesondere die Wirbelsäule von
-über 12 Monate alten Rindern.
-Gemäss den Artikeln 181 und 182 der Tierseuchenverordnung und Artikel 122 der
-Lebensmittelverordnung dürfen spezifizierte Risikomaterialien in der Schweiz nicht
-in die Lebens- oder Futtermittelkette gelangen. Als spezifiziertes Risikomaterial gilt
-insbesondere die Wirbelsäule von über 30 Monate alten Rindern.
-3. Mit der Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des
-Rates wurden die in den Mitgliedstaaten der Gemeinschaft geltenden Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte
-festgelegt.
-Gemäss Artikel 13 der Verordnung über die Entsorgung von tierischen Nebenprodukten werden in der Schweiz tierische Nebenprodukte der Kategorie 1, einschliesslich spezifizierten Risikomaterials und im Betrieb verendeter Tiere, verbrannt.
+(SR 916.443.11)
+3. Bundesgesetz über Lebensmittel und
+Gebrauchsgegenstände vom
+9. Oktober 1992 (LMG), zuletzt
+geändert am 16. Dezember 2005
+(SR 817.0), insbesondere Artikel 24
+(Inspektion und Probenerhebung)
+und 40 (Lebensmittelkontrolle)
+4. Verordnung des EDI vom
+23. November 2005 über Lebensmittel tierischer Herkunft
+(SR 817.022.108), insbesondere
+Artikel 4 und 7 (ungeeignete Tierkörperteile)
 
 294
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
-0.916.026.81
-
-VIII. Andere Tierseuchen
-A. Rechtsvorschriften
 Europäische Gemeinschaft
+
+0.916.026.81
 
 Schweiz
 
-Richtlinie 92/119/EWG des Rates vom 1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-17. Dezember 1992 mit allgemeinen
-2003 (SR 916.40), insbesondere die
-Gemeinschaftsmassnahmen zur BeArtikel 1, 1a, 9a (Massnahme zur
-kämpfung bestimmter Tierseuchen
-Bekämpfung hochansteckender
-sowie besonderen Massnahmen bezügSeuchen, Ziele der Tierseuchenlich der vesikulären Schweinekrankheit
-bekämpfung) und 57 (Ausführungs(ABl. L 62 vom 15.3.1993, S. 69),
-vorschriften technischer Art, interzuletzt geändert durch die Akte über die
-nationale Zusammenarbeit)
-Bedingungen des Beitritts der
-Tschechischen Republik, der Republik
-2. Tierseuchenverordnung vom 27. Juni
-Estland, der Republik Zypern, der
+5. Tierseuchenverordnung vom 27. Juni
 1995 (TSV), zuletzt geändert am
-Republik Lettland, der Republik
-23. Juni 2004 (SR 916.401), insLitauen, der Republik Ungarn, der
-besondere die Artikel 2 (hochRepublik Malta, der Republik Polen,
-ansteckende Seuchen), 49 (Umgang
-der Republik Slowenien und der
-mit tierpathogenen MikroorganisSlowakischen Republik und die
-men), 73 und 74 (Reinigung und
-Anpassungen der die Europäische
-Desinfektion), 77 bis 98 (gemeinUnion begründenden Verträge –
-same Bestimmungen betreffend
-Anhang II: Liste nach Artikel 20 der
-hochansteckende Seuchen), 103 bis
-Beitrittsakte – 6. Landwirtschaft –
-105 (besondere Massnahmen zur
-B. Veterinär- und Pflanzenschutzrecht
-Bekämpfung der Vesikulärkrankheit
-– I. Veterinärrecht (ABl. L 236 vom
-der Schweine)
-23.9.2003, S. 381)
-3. Organisationsverordnung vom
-14. Juni 1999 für das Eidgenössische
-Volkswirtschaftsdepartement, zuletzt
-geändert am 5. Dezember 2003
-(SR 172.216.1), insbesondere
-Artikel 8 (Referenzlaboratorium)
+23. November 2005 (SR 916.401),
+insbesondere Artikel 6 (Begriffe und
+Abkürzungen), 36 (Patent), 61 (Meldepflicht), 130 (Überwachung des
+schweizerischen Tierbestandes),
+175–181 (transmissible spongiforme
+Enzephalopathien), 297 (Vollzug im
+Inland), 301 (Aufgaben des Kantonstierarztes), 303 (Aus- und Weiterbildung für amtliche Tierärzte)
+und 312 (diagnostische Laboratorien)
+6. Futtermittelbuch-Verordnung vom
+10. Juni 1999 (FMBV), zuletzt geändert am 23. November 2005
+(SR 916.307.1), insbesondere
+Artikel 28 (Transport von Futtermitteln für Nutztiere), Anhang 1 Teil 9
+(Erzeugnisse von Landtieren) Teil 10
+(Fische, andere Meerestiere, ihre
+Erzeugnisse und Nebenprodukte)
+und Anhang 4 (Liste der verbotenen
+Stoffe)
+7. Verordnung vom 23. Juni 2004
+über die Entsorgung von tierischen
+Nebenprodukten (VTNP), zuletzt
+geändert am 22. Juni 2005
+(SR 916.441.22)
 
 B. Besondere Durchführungsbestimmungen
-1. Die Informationen gemäss Artikel 6 der Richtlinie 92/119/EWG werden dem
-Gemischten Veterinärausschuss mitgeteilt.
-2. Das AFR Institute for Animal Health, Pirbright Laboratory, Ash Road, Pirbright,
-Woking, Surrey GU24 0NF, Vereinigtes Königreich, wird zum gemeinsamen Referenzlaboratorium für die Vesikuläre Schweinekrankheit ernannt. Die Schweiz trägt
-die Kosten, die ihr im Rahmen der sich aus dieser Ernennung ergebenden Vorgänge
-angelastet werden können. Funktionen und Aufgaben dieses Laboratoriums sind in
-Anhang III der Richtlinie 92/119/EWG festgelegt.
-
-295
+1. Die Veterinary Laboratories Agency, Woodham Lane New Haw, Addlestone,
+Surrey KT15 3NB, Vereinigtes Königreich, wird zum gemeinschaftlichen Referenzlaboratorium für transmissible spongiforme Enzephalopathien (TSE) benannt. Die
+Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang X Kapitel B der Verordnung (EG) Nr. 999/2001 festgelegt.
+2. Gemäss Artikel 57 des Tierseuchengesetzes verfügt die Schweiz über eine Notfalldokumentation zur Durchführung von TSE-Bekämpfungsmassnahmen.
+3. Gemäss Artikel 12 der Verordnung (EG) Nr. 999/2001 werden in den Mitgliedstaaten der Gemeinschaft alle TSE-verdächtigen Tiere bis zum Vorliegen der Ergeb295
 
 0.916.026.81
 
 Landwirtschaft
 
-3. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
-Notfalldokumentation zur Bekämpfung der einzelnen Seuchen. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
-4. Insbesondere auf der Grundlage des Artikels 22 der Richtlinie 92/119/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+nisse einer von der zuständigen Behörde durchgeführten klinischen und epidemiologischen Untersuchung unter eine amtliche Verbringungssperre gestellt oder zum
+Zwecke der Laboruntersuchung unter amtlicher Überwachung getötet.
+Gemäss den Artikeln 179b und 180a der Tierseuchenverordnung untersagt die
+Schweiz die Schlachtung von Tieren, bei denen Verdacht auf eine transmissible
+spongiforme Enzephalopathie besteht. Die verdächtigen Tiere müssen unblutig
+getötet und direkt verbrannt werden; das Gehirn muss im schweizerischen TSEReferenzlaboratorium untersucht werden.
+Gemäss Artikel 10 der Tierseuchenverordnung werden Rinder in der Schweiz dauerhaft gekennzeichnet, so dass die Zurückverfolgung zum Muttertier und zum Herkunftsbestand möglich ist und festgestellt werden kann, dass sie nicht von BSEverdächtigen oder an BSE-erkrankten Kühen abstammen.
+Gemäss Artikel 179c der Tierseuchenverordnung werden in der Schweiz von BSE
+befallene Tiere sowie die Nachkommen von an BSE erkrankten Kühen, die in den
+zwei Jahren vor der Diagnose geboren wurden, getötet. Seit dem 1. Juli 1999 werden
+die Tiere nach Geburtsjahrgängen getötet (vom 14. Dezember 1996 bis 30. Juni
+1999 wurden die Bestände getötet).
+4. Gemäss Artikel 180b der Tierseuchenverordnung werden in der Schweiz alle an
+der Traberkrankeit erkrankten Tiere, die Muttertiere, die von erkrankten Tieren
+direkt abstammenden Tiere sowie alle übrigen Schafe und Ziegen des Bestandes
+getötet, mit Ausnahme von:
+–
 
-IX. Seuchenmeldung
-A. Rechtsvorschriften
-Europäische Gemeinschaft
+Schafen mit mindestens einem ARR-Allel und keinem VRQ-Allel und
 
-Schweiz
+–
 
-Richtlinie 82/894/EWG des Rates vom 1. Tierseuchengesetz vom 1. Juli 1966
-(TSG), zuletzt geändert am 20. Juni
-21. Dezember 1982 über die Mitteilung
-2003 (SR 916.40), insbesondere die
-von Viehseuchen in der Gemeinschaft
-Artikel 11 (Melde- und Anzeige(ABl. L 378 vom 31.12.1982, S. 58),
-pflicht) und 57 (Ausführungsvorzuletzt geändert durch die Entscheidung
-schriften technischer Art, inter2004/216/EG der Kommission vom
-nationale Zusammenarbeit)
-1. März 2004 zur Änderung der Richtlinie 82/894/EWG des Rates über die
-2. Tierseuchenverordnung vom 27. Juni
-Mitteilung von Viehseuchen in der
-1995 (TSV), zuletzt geändert am
-Gemeinschaft zur Aufnahme bestimm23. Juni 2004 (SR 916.401), inster Pferdekrankheiten und bestimmter
-besondere die Artikel 2 bis 5 (aufBienenkrankheiten in die Liste der
-gelistete Seuchen), 59 bis 65 und 291
-anzeigepflichtigen Krankheiten
-(Meldepflicht, Berichterstattung),
-(ABl. L 67 vom 5.3.2004, S. 27)
-292 bis 299 (Aufsicht, Ausführung,
-Amtshilfe)
+Tieren unter zwei Jahren, die ausschliesslich zur Schlachtung bestimmt sind.
+Der Kopf und die Organe des Bauchraums dieser Tiere werden gemäss der
+Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP)
+vernichtet.
 
-B. Besondere Durchführungsbestimmungen
-In Zusammenarbeit mit dem Bundesamt für Veterinärwesen beteiligt die Kommission die Schweiz nach Massgabe der Richtlinie 82/894/EWG am Tierseuchenmeldesystem.
+Bei seltenen Rassen kann ausnahmsweise davon abgewichen werden, den ganzen
+Bestand zu töten. Der Bestand wird in diesem Fall zwei Jahre lang unter amtstierärztliche Überwachung gestellt; während dieser Zeit werden die Tiere des Bestands
+zweimal jährlich klinisch untersucht. Werden in diesem Zeitraum Tiere getötet, wird
+ihr Kopf mit den Mandeln im Referenzlaboratorium auf TSE untersucht.
+Diese Massnahmen werden anhand der Ergebnisse der tiergesundheitlichen Überwachung überprüft. Vor allem wird der Überwachungszeitraum bei Auftreten eines
+neuen Krankheitsfalls im Bestand verlängert.
+Bei Bestätigung der BSE bei einem Schaf oder einer Ziege verpflichtet sich die
+Schweiz, die Massnahmen nach Anhang VII der Verordnung (EG) Nr. 999/2001
+anzuwenden.
+5. Gemäss Artikel 7 der Verordnung (EG) Nr. 999/2001 untersagen die Mitgliedstaaten der Gemeinschaft die Verfütterung von verarbeiteten tierischen Proteinen an
+Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet
+werden. In den Mitgliedstaaten der Gemeinschaft gilt ein absolutes Verbot der
+Verfütterung von tierischen Proteinen an Wiederkäuer.
 
 296
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 247
+
+Gemäss Artikel 18 der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) gilt in der Schweiz ein absolutes Verbot der Verwendung tierischer
+Proteine in der Ernährung von Zuchttieren, das am 1. Januar 2001 in Kraft getreten
+ist.
+6. Gemäss Artikel 6 und Anhang III Kapitel A der Verordnung (EG) Nr. 999/2001
+führen die Mitgliedstaaten der Gemeinschaft jährlich ein BSE-Überwachungsprogramm durch. Zu diesem Programm gehört ein BSE-Schnelltest bei allen mehr
+als 24 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb verendet sind
+oder bei der Schlachttieruntersuchung für krank befunden wurden, und bei allen
+mehr als 30 Monate alten Rindern, die zum Verzehr geschlachtet werden.
+Die von der Schweiz verwendeten BSE-Tests sind in Anhang X Kapitel C der Verordnung (EG) 999/2001 aufgeführt.
+Gemäss Artikel 179 der Tierseuchenverordnung führt die Schweiz obligatorisch bei
+allen mehr als 30 Monate alten Rindern, die notgeschlachtet wurden, im Betrieb
+verendet sind oder bei der Schlachttieruntersuchung für krank befunden wurden,
+sowie an einer Stichprobe von mehr als 30 Monate alten Rindern, die zum Verzehr
+geschlachtet wurden, einen BSE-Schnelltest durch. Ausserdem führen die Marktteilnehmer ein freiwilliges Programm zur Überwachung von mehr als 20 Monate alten
+Rindern durch, die zum Verzehr geschlachtet werden.
+7. Gemäss Artikel 6 und Anhang III Kapitel A der Verordnung (EG) Nr. 999/2001
+führen die Mitgliedstaaten der Gemeinschaft jährlich ein Programm zur Überwachung der Traberkrankheit durch.
+Gemäss Artikel 177 der Tierseuchenverordnung hat die Schweiz ein Programm zur
+Überwachung der TSE bei mehr als 12 Monate alten Schafen und Ziegen durchgeführt. Alle Tiere, die notgeschlachtet wurden, im Betrieb verendet sind oder bei der
+Schlachttieruntersuchung für krank befunden wurden sowie alle zum Verzehr
+geschlachteten Tiere wurden im Zeitraum Juni 2004 bis Juli 2005 untersucht. Da
+sämtliche Proben BSE-negativ getestet wurden, werden die klinisch verdächtigen
+Tiere sowie alle Tiere, die notgeschlachtet wurden oder im Betrieb verendet sind,
+fortgesetzt durch die Entnahme von Stichproben überwacht.
+Die Anerkennung der Übereinstimmung der Rechtsvorschriften im Bereich der TSEÜberwachung bei Schafen und Ziegen wird vom Gemeinsamen Veterinärausschuss
+erneut geprüft.
+8. Die Informationen gemäss Artikel 6 und Anhang III Kapitel B sowie Anhang IV
+(3.III) der Verordnung (EG) Nr. 999/2001 werden dem Gemischten Veterinärausschuss mitgeteilt.
+9. Die Kontrollen vor Ort insbesondere gemäss Artikel 21 der Verordnung (EG)
+Nr. 999/2001 und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+
+297
+
+0.916.026.81
+
+Landwirtschaft
+
+C. Zusätzliche Informationen
+1. Gemäss der Verordnung vom 20. November 2002 über die Ausrichtung von
+Beiträgen an die Kosten der Entsorgung von tierischen Abfällen im Jahre 2003
+(SR 916.406) zahlt die Schweiz seit dem 1. Januar 2003 den Betrieben und
+Schlachthöfen, in denen die Rinder geboren bzw. geschlachtet wurden, einen finanziellen Zuschuss, wenn sie die in den geltenden Rechtsvorschriften vorgesehenen
+Verfahren für die Meldung von Tierverbringungen einhalten.
+2. Gemäss Artikel 8 und Anhang XI Nummer 1 der Verordnung (EG) Nr. 999/2001
+entfernen und beseitigen die Mitgliedstaaten der Gemeinschaft spezifiziertes Risikomaterial (SRM).
+Als spezifiziertes Risikomaterial bei Rindern gelten der Schädel ohne Unterkiefer,
+aber einschliesslich Hirn und Augen, und das Rückenmark von über 12 Monate alten
+Rindern, Wirbelsäule ohne Schwanzwirbel, Dorn- und Querfortsätze der Hals-,
+Brust- und Lendenwirbel und Crista sacralis mediana sowie Kreuzbeinflügel, aber
+einschliesslich der Spinalganglien von über 24 Monate alten Rindern, Tonsillen
+sowie Darm von Duodenum bis Rektum und Mesenterium von Rindern aller Altersklassen.
+Als spezifiziertes Risikomaterial bei Schafen und Ziegen gelten Schädel, einschliesslich Gehirn und Augen, Tonsillen und Rückenmark von Schafen und Ziegen,
+die über 12 Monate alt sind oder bei denen ein bleibender Schneidezahn das Zahnfleisch durchbrochen hat, sowie Milz und Ileum von Schafen und Ziegen aller
+Altersklassen.
+Gemäss Artikel 179d der Tierseuchenverordnung und Artikel 4 der Verordnung über
+Lebensmittel tierischer Herkunft dürfen spezifizierte Risikomaterialien in der
+Schweiz nicht in die Lebens- oder Futtermittelkette gelangen. Als spezifiziertes
+Risikomaterial gelten bei Rindern insbesondere die Wirbelsäule von über 30 Monate
+alten Tieren und Tonsillen sowie Darm von Duodenum bis Rektum und Mesenterium von Tieren aller Altersklassen.
+Gemäss Artikel 180c der Tierseuchenverordnung und Artikel 4 der Verordnung über
+Lebensmittel tierischer Herkunft dürfen spezifizierte Risikomaterialien in der
+Schweiz nicht in die Lebens- oder Futtermittelkette gelangen. Als spezifiziertes
+Risikomaterial gelten bei Schafen und Ziegen insbesondere das nicht aus der Schädelhöhle entfernte Gehirn, das Rückenmark mit Dura mater sowie Tonsillen von
+Tieren, die über 12 Monate alt sind oder bei denen ein bleibender Schneidezahn das
+Zahnfleisch durchbrochen hat, sowie Milz und Ileum von Tieren aller Altersklassen.
+3. Mit der Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des
+Rates wurden die in den Mitgliedstaaten der Gemeinschaft geltenden Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte
+festgelegt.
+Gemäss Artikel 13 der Verordnung über die Entsorgung von tierischen Nebenprodukten werden in der Schweiz tierische Nebenprodukte der Kategorie 1, einschliesslich spezifizierten Risikomaterials und im Betrieb verendeter Tiere, verbrannt.
+
+298
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+IX. Blauzungenkrankheit
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 2000/75/EG des Rates vom
+20. November 2000 mit besonderen
+Bestimmungen für Massnahmen zur
+Bekämpfung und Tilgung der Blauzungenkrankheit
+
+1. Tierseuchengesetz vom 1. Juli 1966
+(TSG), zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
+Artikel 1, 1a, 9a (Massnahme zur
+Bekämpfung hochansteckender
+Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
+2. Tierseuchenverordnung vom 27. Juni
+1995 (TSV), zuletzt geändert am
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 2 (hochansteckende Seuchen), 73 und 74
+(Reinigung und Desinfektion), 77–98
+(gemeinsame Bestimmungen betreffend hochansteckende Seuchen),
+126–127 (andere hochansteckende
+Seuchen)
+3. Organisationsverordnung vom
+14. Juni 1999 für das Eidgenössische
+Volkswirtschaftsdepartement, zuletzt
+geändert am 10. März 2006
+(SR 172.216.1), insbesondere
+Artikel 8 (Referenzlaboratorium)
+
+B. Besondere Durchführungsbestimmungen
+1. Das Institute for Animal Health Pirbright Laboratory, Ash Road, Pirbright,
+Woking, Surrey GU24 ONF, Vereinigtes Königreich, wird zum gemeinschaftlichen
+Referenzlaboratorium für die Blauzungenkrankheit ernannt. Die Schweiz trägt die
+Kosten, die ihr im Rahmen der sich aus dieser Benennung ergebenden Vorgänge
+zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang
+II, Kapitel B der Richtlinie 2000/75/EG festgelegt.
+2. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
+Notfalldokumentation, die auf der Website des Bundesamtes für Veterinärwesen
+veröffentlicht wird.
+
+299
+
+0.916.026.81
+
+Landwirtschaft
+
+3. Die Kontrollen vor Ort insbesondere gemäss Artikel 17 der Richtlinie
+2000/75/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+
+X. Zoonosen
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Verordnung (EG) Nr. 2160/2003 des
+Europäischen Parlaments und des
+Rates vom 17. November 2003 zur
+Bekämpfung von Salmonellen und
+bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern (ABl. L 325 vom
+12.12.2003, S. 1).
+
+1. Tierseuchengesetz (TSG) vom 1. Juli
+1966, zuletzt geändert am 23. Juni
+2004 (SR 916.40)
+
+2. Richtlinie 2003/99/EG des Europäischen Parlaments und des Rates vom
+17. November 2003 zur Überwachung von Zoonosen und Zoonoseerregern und zur Änderung der
+Entscheidung 90/424/EWG des
+Rates sowie zur Aufhebung der
+Richtlinie 92/117/ EWG des Rates
+(ABl. L 325 vom 12.12.2003, S. 31)
+
+2. Tierseuchenverordnung (TSV) vom
+27. Juni 1995, zuletzt geändert am
+23. November 2005 (SR 916.401)
+3. Bundesgesetz vom 9. Oktober 1992
+über Lebensmittel und Gebrauchsgegenstände (LMG), zuletzt geändert
+am 16. Dezember 2005 (SR 817.0)
+4. Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom
+23. November 2005 (SR 817.02)
+5. Hygieneverordnung des EDI vom
+23. November 2005 (HyV)
+(SR 817.024.1)
+6. Bundesgesetz vom 18. Dezember
+1970 über die Bekämpfung übertragbarer Krankheiten des Menschen
+(Epidemiengesetz), zuletzt geändert
+am 21. März 2001 (SR 818.101)
+7. Verordnung vom 13. Januar 1999
+über die Meldung übertragbarer
+Krankheiten des Menschen (MeldeVerordnung), zuletzt geändert am
+15. Dezember 2003 (SR 818.141.1)
+
+300
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+B. Besondere Durchführungsbestimmungen
+1. Gemeinschaftliche Referenzlaboratorien:
+–
+
+Gemeinschaftliches Referenzlabor für Nachweise und Untersuchungen der
+Zoonosen (Salmonellen):
+Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+3720 BA Bilthoven
+Niederlande
+
+–
+
+Gemeinschaftliches Referenzlabor für die Überwachung mariner Biotoxine:
+Agencia Española de Seguridad Alimentaria (AESA):
+E-36200 Vigo
+Spanien
+
+–
+
+Gemeinschaftliches Referenzlabor für die Überwachung viraler und bakterieller Muschelkontamination
+The laboratory of the Centre for Environment, Fisheries and Aquaculture
+Science (CEFAS)
+Weymouth
+Dorset DT4 8UB
+Vereinigtes Königreich
+
+–
+
+Gemeinschaftliches Referenzlabor für Listeria monocytogenes:
+AFSSA – Laboratoire d’études et de recherches sur la qualité des aliments et
+sur les procédés agroalimentaires (LERQAP)
+F-94700 Maisons-Alfort
+Frankreich
+
+–
+
+Gemeinschaftliches Referenzlabor für coagulasepositive Staphylokokken,
+einschliesslich Staphylococcus aureus:
+AFSSA – Laboratoire d’études et de recherches sur la qualité des aliments et
+sur les procédés agroalimentaires (LERQAP)
+F-94700 Maisons-Alfort
+Frankreich
+
+–
+
+Gemeinschaftliches Referenzlabor für Escherichia coli einschliesslich Verotoxin bildendes E. Coli (VTEC):
+Istituto Superiore di Sanità (ISS)
+I-00161 Rom
+Italien
+
+–
+
+Gemeinschaftliches Referenzlabor für Campylobacter:
+Statens Veterinärmedicinska Anstalt (SVA)
+S-751 89 Uppsala
+Schweden
+
+301
+
+0.916.026.81
+–
+
+Landwirtschaft
+
+Gemeinschaftliches Referenzlabor für Parasiten (insbesondere Trichinen,
+Echinococcus und Anisakis):
+Istituto Superiore di Sanità (ISS)
+I-00161 Rom
+Italien
+
+–
+
+Gemeinschaftliches Referenzlaboratorium für antimikrobielle Resistenz:
+Danmarks Fødevareforskning (DFVF)
+DK-1790 Kopenhagen V
+Dänemark
+
+2. Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus diesen Benennungen ergebenden Vorgänge zuzurechnen sind. Für die Zuständigkeiten und Aufgaben
+dieser Laboratorien gilt die Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004, S. 1).
+3. Die Schweiz übermittelt der Kommission jährlich Ende Mai einen Bericht über
+die Entwicklung und die Quellen von Zoonosen und Zoonoseerregern sowie die
+Resistenz gegen antimikrobielle Mittel, zusammen mit den Daten, die gemäss den
+Artikeln 4, 7 und 8 der Richtlinie 2003/99/EG im zurückliegenden Jahr erhoben
+wurden. Dieser Bericht enthält auch die Angaben gemäss Artikel 3 Absatz 2 Buchstabe b der Verordnung (EG) Nr. 2160/2003. Der Bericht wird von der Kommission
+an die Europäische Behörde für Lebensmittelsicherheit übermittelt, im Hinblick auf
+die Veröffentlichung eines zusammenfassenden Berichts über die Entwicklung und
+die Ursachen von Zoonosen, die Zoonoseerreger und die Antibiotikaresistenz in der
+Gemeinschaft.
+
+XI. Andere Tierseuchen
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 92/119/EWG des Rates vom
+17. Dezember 1992 mit allgemeinen
+Gemeinschaftsmassnahmen zur
+Bekämpfung bestimmter Tierseuchen
+sowie besonderen Massnahmen bezüglich der vesikulären Schweinekrankheit
+(ABl. L 62 vom 15.3.1993, S. 69),
+zuletzt geändert durch die Verordnung
+(EG) Nr. 806/2003 des Rates vom
+14. April 2003 zur Anpassung der
+Bestimmungen über die Ausschüsse zur
+Unterstützung der Kommission bei der
+Ausübung von deren Durchführungs-
+
+1. Tierseuchengesetz (TSG) vom 1. Juli
+1966, zuletzt geändert am 23. Juni
+2004 (SR 916.40), insbesondere die
+Artikel 1, 1a, 9a (Massnahme zur
+Bekämpfung hochansteckender Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art,
+internationale Zusammenarbeit)
+
+302
+
+2. Tierseuchenverordnung (TSV) vom
+27. Juni 1995, zuletzt geändert am
+23. November 2005 (SR 916.401),
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Europäische Gemeinschaft
+
+befugnissen, die in nach dem Konsultationsverfahren (qualifizierte Mehrheit)
+erlassenen Rechtsakten des Rates
+vorgesehen sind, an den Beschluss
+1999/468/EG (ABl. L 122 vom
+16.5.2003, S. 1)
+
+0.916.026.81
+
+Schweiz
+
+insbesondere die Artikel 2 (hochansteckende Seuchen), 49 (Umgang
+mit tierpathogenen Mikroorganismen), 73 und 74 (Reinigung und
+Desinfektion), 77–98 (gemeinsame
+Bestimmungen betreffend hochansteckende Seuchen), 103–105
+(besondere Massnahmen zur
+Bekämpfung der Vesikulärkrankheit
+der Schweine)
+3. Organisationsverordnung vom
+14. Juni 1999 für das Eidgenössische
+Volkswirtschaftsdepartement, zuletzt
+geändert am 10. März 2006
+(SR 172.216.1), insbesondere
+Artikel 8 (Referenzlaboratorium)
+
+B. Besondere Durchführungsbestimmungen
+1. Die Informationen gemäss Artikel 6 der Richtlinie 92/119/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+2. Das Institute for Animal Health Pirbright Laboratory, Ash Road, Pirbright,
+Woking, Surrey GU24 ONF, Vereinigtes Königreich, wird zum gemeinsamen
+Referenzlaboratorium für die vesikuläre Schweinekrankheit benannt. Die Schweiz
+trägt die Kosten, die ihr im Rahmen der sich aus dieser Benennung ergebenden
+Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in
+Anhang III der Richtlinie 92/119/EWG festgelegt.
+3. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
+Notfalldokumentation. Diese Dokumentation ist Gegenstand der technischen Ausführungsvorschrift Nr. 95/65 des Bundesamtes für Veterinärwesen.
+4. Die Kontrollen vor Ort insbesondere gemäss Artikel 22 der Richtlinie
+92/119/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des GemischtenVeterinärausschusses.
+
+303
+
+0.916.026.81
+
+Landwirtschaft
+
+XII. Seuchenmeldung
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 82/894/EWG des Rates vom 1. Tierseuchengesetz (TSG) vom 1. Juli
+1966, zuletzt geändert am 23. Juni
+21. Dezember 1982 über die Mitteilung
+2004 (SR 916.40), insbesondere die
+von Viehseuchen in der Gemeinschaft
+Artikel 11 (Melde und Anzeige(ABl. L 378 vom 31.12.1982, S. 58),
+pflicht) und 57 (Ausführungsvorzuletzt geändert durch die Entscheidung
+schriften technischer Art, internatio2004/216/EG der Kommission zur
+nale Zusammenarbeit)
+Änderung der Richtlinie 82/894/EWG
+des Rates über die Mitteilung von
+2. Tierseuchenverordnung (TSV) vom
+Viehseuchen in der Gemeinschaft zur
+27. Juni 1995, zuletzt geändert am
+Aufnahme bestimmter Pferdekrankhei23. November 2005 (SR 916.401),
+ten und bestimmter Bienenkrankheiten
+insbesondere die Artikel 2–5 (aufgein die Liste der anzeigepflichtigen
+listete Seuchen), 59–65 und 291
+Krankheiten (ABl. L 67 vom 5.3.2004,
+(Meldepflicht, Berichterstattung),
+S. 27)
+292–299 (Aufsicht, Ausführung,
+Amtshilfe)
+
+B. Besondere Durchführungsbestimmungen
+In Zusammenarbeit mit dem Bundesamt für Veterinärwesen beteiligt die Kommission die Schweiz nach Massgabe der Richtlinie 82/894/EWG am Tierseuchenmeldesystem.
+
+304
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 250
 
 Tiergesundheit: Handel und Vermarktung
 I. Rinder und Schweine
@@ -20651,85 +21096,84 @@ Europäische Gemeinschaft
 
 Schweiz
 
-Richtlinie 64/432/EWG des Rates vom
-26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr
-mit Rindern und Schweinen (ABl. 121
-vom 29.7.1964, S. 1977/64), zuletzt
-geändert durch die Verordnung (EG)
-Nr. 21/2004 des Rates vom
-17. Dezember 2003 zur Einführung
-eines Systems zur Kennzeichnung und
-Registrierung von Schafen und Ziegen
-und zur Änderung der Verordnung
-(EG) Nr. 1782/2003 sowie der Richtlinien 92/102/EWG und 64/432/EWG
-(ABl. L 5 vom 9.1.2004, S. 8)
-
-1. Tierseuchenverordnung vom
-27. Juni 1995 (TSV), zuletzt geändert am 23. Juni 2004 (SR 916.401),
-insbesondere die Artikel 27 bis 31
-(Viehmärkte, Viehausstellungen),
-34 bis 37 (Viehhandel), 73 und 74
-(Reinigung und Desinfektion), 116
-bis 121 (Afrikanische Schweinepest), 135 bis 141 (Aujeszkysche
-Krankheit), 150 bis 157 (Rinderbrucellose), 158 bis 165 (Tuberkulose), 166 bis 169 (Enzootische
-Rinderleukose), 170 bis 174
-(IBR/IPV), 175 bis 195 (Spongiforme Enzephalopathien), 186 bis
-189 (Deckinfektionen der Rinder),
-207 bis 211 (Schweinebrucellose),
-297 (Anerkennung von Viehmärkten, Sammelstellen, Entsorgungsbetrieben)
-2. Verordnung vom 20. April 1988
-über die Ein-, Durch- und Ausfuhr
-von Tieren und Tierprodukten
-(EDAV), zuletzt geändert am
-23. Juni 2004 (SR 916.443.11)
+Richtlinie 64/432/EWG des Rates vom 1. Tierseuchenverordnung vom 27. Juni
+1995, zuletzt geändert am
+26. Juni 1964 zur Regelung viehseu23. November 2005 (TSV, SR
+chenrechtlicher Fragen beim innerge916.401), insbesondere die Artikel
+meinschaftlichen Handelsverkehr mit
+27–31 (Viehmärkte, ViehausstellunRindern und Schweinen (ABl. 121 vom
+gen), 34–37 (Viehhandel), 73 und 74
+29.7.1964, S. 1977/64), zuletzt geändert
+(Reinigung und Desinfektion),
+durch die Verordnung (EG) Nr. 1/2005
+116–121 (Afrikanische Schweinedes Rates vom 22. Dezember 2004 über
+pest), 135–141 (Aujeszkysche
+den Schutz von Tieren beim Transport
+Krankheit), 150–157 (Rinderbrucelund damit zusammenhängenden Vorlose), 158–165 (Tuberkulose),
+gängen sowie zur Änderung der Richt166–169 (Enzootische Rinderlinien 64/432/EWG und 93/119/EG
+leukose), 170–174 (IBR/IPV),
+und der Verordnung (EG) Nr. 1255/97
+175–195 (Spongiforme Enzephalo(ABl. L 3 vom 5.1.2005, S. 1)
+pathien), 186–189 (Deckinfektionen
+der Rinder), 207–211 (Schweinebrucellose), 297 (Anerkennung von
+Viehmärkten, Sammelstellen, Entsorgungsbetrieben)
+2. Verordnung vom 20. April 1988 über
+die Ein-, Durch- und Ausfuhr von
+Tieren und Tierprodukten (EDAV),
+(SR 916.443.11)
 
 B. Besondere Durchführungsbestimmungen
-1. Gemäss Artikel 297 Absatz 1 der Tierseuchenverordnung erkennt das Bundesamt
+1. Nach Artikel 297 Absatz 1 der Tierseuchenverordnung erkennt das Bundesamt
 für Veterinärwesen Sammelstellen im Sinne des Artikels 2 der Richtlinie
 64/432/EWG an. Für die Zwecke dieses Anhangs erstellt die Schweiz gemäss den
 Bestimmungen der Artikel 11, 12 und 13 der Richtlinie 64/432/EWG ein Verzeichnis ihrer zugelassenen Sammelstellen, Transporteure und Händler.
-47
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
-vom 9. Dez. 2004 (AS 2006 675).
+50
 
-297
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
+vom 1. Dez. 2006 (AS 2007 4221).
+
+305
 
 0.916.026.81
 
 Landwirtschaft
 
-2. Die Informationen gemäss Artikel 11 Absatz 3 der Richtlinie 64/432/EWG werden dem Gemischten Veterinärausschuss mitgeteilt.
-3. Zum Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs A Teil II Nummer 7 der Richtlinie 64/432/EWG hinsichtlich der
-Rinderbrucellose erfüllt. Zur Aufrechterhaltung des Status der amtlich anerkannten
-Brucellosefreiheit des nationalen Rinderbestands verpflichtet sich die Schweiz, folgende Anforderungen zu erfüllen:
+2. Die Informationen gemäss Artikel 11 Absatz 3 der Richtlinie 64/432/EWG
+werden dem Gemischten Veterinärausschuss mitgeteilt.
+3. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz
+die Anforderungen des Anhangs A Teil II Nummer 7 der Richtlinie 64/432/EWG
+hinsichtlich der Rinderbrucellose erfüllt. Zur Aufrechterhaltung des Status der
+amtlich anerkannten Brucellosefreiheit des nationalen Rinderbestands verpflichtet
+sich die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
 Jedes brucelloseverdächtige Rind ist den zuständigen Behörden zu melden
 und amtlich auf Brucellose zu untersuchen. Diese Untersuchungen umfassen
-zumindest zwei Komplementbindungstests sowie eine mikrobiologische Untersuchung geeigneter Proben in Abortfällen;
+zumindest zwei Komplementbindungstests sowie eine mikrobiologische
+Untersuchung geeigneter Proben in Abortfällen;
 
 b)
 
 während des Verdachtszeitraums, der fortbesteht, bis die Untersuchungen
-gemäss Buchstabe a) negative Befunde erbringen, wird der Status der amtlich anerkannten Brucellosefreiheit bei Beständen mit einem oder mehreren
-seuchenverdächtigen Rindern ausgesetzt.
+gemäss Buchstabe a negative Befunde erbringen, wird der Status der amtlich
+anerkannten Brucellosefreiheit bei Beständen mit einem oder mehreren seuchenverdächtigen Rindern ausgesetzt.
 
 Dem Gemischten Veterinärausschuss werden genaue Informationen über die positiven Bestände und ein Bericht über die epidemiologische Entwicklung übermittelt.
-Erfüllt die Schweiz eine der Anforderungen gemäss Anhang A Teil II Nummer 7
+Erfüllt die Schweiz eine der Anforderungen des Anhangs A Teil II Nummer 7
 Unterabsatz 1 der Richtlinie 64/432/EWG nicht mehr, so unterrichtet das Bundesamt
-für Veterinärwesen unverzüglich die Kommission. Der Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
-4. Zum Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs A Teil I Nummer 4 der Richtlinie 64/432/EWG hinsichtlich der
+für Veterinärwesen unverzüglich die Kommission. Der Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Artikels.
+4. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs A Teil I Nummer 4 der Richtlinie 64/432/EWG hinsichtlich der
 Rindertuberkulose erfüllt. Zur Aufrechterhaltung des Status der amtlich anerkannten
 Tuberkulosefreiheit des nationalen Rinderbestands verpflichtet sich die Schweiz,
 folgende Anforderungen zu erfüllen:
 a)
 
-jedes Rind kann mit Hilfe eines Kennzeichnungssystems zum Herkunftsbestand zurückverfolgt werden;
+Jedes Rind kann mit Hilfe eines Kennzeichnungssystems zum Herkunftsbestand zurückverfolgt werden;
 
 b)
 
-Schlachtkörper werden von einem amtlichen Tierarzt einer Fleischuntersuchung unterzogen;
+alle Schlachtkörper werden von einem amtlichen Tierarzt einer Fleischuntersuchung unterzogen;
 
 c)
 
@@ -20737,9 +21181,10 @@ jeder Tuberkuloseverdacht bei einem lebenden, verendeten oder geschlachteten Tie
 
 d)
 
-in jedem Falle veranlassen die zuständigen Behörden die erforderlichen Untersuchungen zur Abklärung des Verdachts und ermitteln die Herkunfts- und
-Transitbestände. Werden bei der Autopsie oder bei der Schlachtung tuberkuloseverdächtige Läsionen festgestellt, so senden die zuständigen Behörden
-geeignetes Probematerial zur Laboruntersuchung ein;
+in jedem Falle veranlassen die zuständigen Behörden die erforderlichen
+Untersuchungen zur Klärung des Verdachts und ermitteln die Herkunftsund Transitbestände. Werden bei der Autopsie oder bei der Schlachtung
+tuberkuloseverdächtige Läsionen festgestellt, so senden die zuständigen
+Behörden geeignetes Probematerial zur Laboruntersuchung ein;
 
 e)
 
@@ -20748,7 +21193,7 @@ Transitbestände tuberkuloseverdächtiger Rinder wird so lange ausgesetzt,
 bis durch die klinischen Untersuchungen oder Laboruntersuchungen oder
 Tuberkulinproben nachgewiesen wird, dass keine Rindertuberkulose vorliegt;
 
-298
+306
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20756,34 +21201,35 @@ Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 f)
 
-wird der Tuberkuloseverdacht durch die klinischen Untersuchungen oder
-Laboruntersuchungen oder Tuberkulinproben bestätigt, so wird der Status
-der amtlich anerkannten Tuberkulosefreiheit der Herkunfts- und Transitbestände entzogen;
+wird ein Tuberkuloseverdacht durch Tuberkulinproben, klinische Untersuchungen oder Laboruntersuchungen bestätigt, so wird der Status der amtlich anerkannten Tuberkulosefreiheit der Herkunfts- und Transitbestände
+aufgehoben;
 
 g)
 
 der Status der amtlich anerkannten Tuberkulosefreiheit kann nur erlangt
-werden, sofern alle als infiziert geltenden Tiere des Bestands eliminiert und
-die Räumlichkeiten und Ausrüstungen des betreffenden Betriebs desinfiziert
-wurden und alle über sechs Wochen alten verbleibenden Tiere auf mindestens zwei amtliche intrakutane Tuberkulinproben im Sinne des Anhangs B
-der Richtlinie 64/432/EWG negativ reagiert haben, wobei die erste Tuberkulinprobe frühestens sechs Monate, nachdem das infizierte Tier den Bestand
-verlassen hat, und die zweite Probe frühestens sechs Monate nach der ersten
-Probe durchgeführt wurde.
+werden, sofern alle als infiziert geltenden Tiere aus dem Bestand entfernt
+und die Räumlichkeiten und Ausrüstungen des betreffenden Betriebs desinfiziert wurden sowie alle über sechs Wochen alten verbleibenden Tiere auf
+mindestens zwei amtliche intrakutane Tuberkulinproben im Sinne des
+Anhangs B der Richtlinie 64/432/EWG negativ reagiert haben, wobei die
+erste Tuberkulinprobe frühestens sechs Monate, nachdem das infizierte Tier
+den Bestand verlassen hat, und die zweite Probe frühestens sechs Monate
+nach der ersten Probe durchgeführt wurde.
 
-Dem Gemischten Veterinärausschuss werden genaue Informationen über die infizierten Bestände und ein Bericht über die epidemiologische Entwicklung übermittelt. Erfüllt die Schweiz eine der Anforderungen gemäss Anhang A Teil I Nummer 4
+Dem Gemischten Veterinärausschuss werden genaue Informationen über die infizierten Bestände und ein Bericht über die epidemiologische Entwicklung übermittelt. Erfüllt die Schweiz eine der Anforderungen des Anhangs A Teil I Nummer 4
 Unterabsatz 1 der Richtlinie 64/432/EWG nicht mehr, so unterrichtet das Bundesamt
 für Veterinärwesen unverzüglich die Kommission. Der Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
-5. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen gemäss Anhang D Kapitel I Abschnitt F der Richtlinie 64/432/EWG hinsichtlich der enzootischen Rinderleukose erfüllt. Zur Aufrechterhaltung des Status
-der amtlich anerkannten Leukosefreiheit des nationalen Rinderbestands verpflichtet
-sich die Schweiz, folgende Anforderungen zu erfüllen:
+5. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Anhangs D Kapitel I Abschnitt F der Richtlinie 64/432/EWG hinsichtlich der enzootischen Rinderleukose erfüllt. Zur Aufrechterhaltung des Status der
+amtlich anerkannten Leukosefreiheit des nationalen Rinderbestands verpflichtet sich
+die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
-Der nationale Rinderbestand wird im Rahmen von Stichprobenuntersuchungen überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit einer Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände
-festgestellt werden kann;
+Der nationale Bestand wird im Rahmen von Stichprobenuntersuchungen
+überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit einer
+Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände festgestellt werden kann;
 
 b)
 
-Schlachtkörper werden von einem amtlichen Tierarzt einer Fleischuntersuchung unterzogen;
+alle Schlachtkörper werden von einem amtlichen Tierarzt einer Fleischuntersuchung unterzogen;
 
 c)
 
@@ -20791,28 +21237,32 @@ jeder bei einer klinischen Untersuchung, einer Autopsie oder einer Fleischunters
 
 d)
 
-bei Verdacht oder Bestätigung der enzootischen Rinderleukose wird der Status der amtlich anerkannten Leukosefreiheit des betreffenden Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
+bei Verdacht auf oder bei Bestätigung der enzootische(n) Rinderleukose
+wird der Status der amtlich anerkannten Leukosefreiheit des betreffenden
+Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
 
 e)
 
-die Bestandssperre wird aufgehoben, wenn die verbleibenden Tiere nach Eliminierung der infizierten Tiere und ggf. ihrer Kälber im Abstand von mindestens 90 Tagen mit Negativbefund zwei serologischen Untersuchungen
+die Bestandssperre wird aufgehoben, wenn die verbleibenden Tiere nach
+Entfernung der infizierten Tiere und ggf. ihrer Kälber im Abstand von mindestens 90 Tagen mit Negativbefund zwei serologischen Untersuchungen
 unterzogen wurden.
 
 Wird bei 0,2 % des nationalen Bestands enzootische Rinderleukose festgestellt, so
 unterrichtet das Bundesamt für Veterinärwesen unverzüglich die Kommission. Der
 Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
-299
+307
 
 0.916.026.81
 
 Landwirtschaft
 
-6. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei ist von Infektiöser Boviner Rhinotracheitis. Zur Aufrechterhaltung dieses
+6. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei von Infektiöser Boviner Rhinotracheitis ist. Zur Aufrechterhaltung dieses
 Status verpflichtet sich die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
-Der nationale Rinderbestand wird im Rahmen von Stichprobenuntersuchungen überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit einer Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände
-festgestellt werden kann;
+Der nationale Bestand wird im Rahmen von Stichprobenuntersuchungen
+überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit einer
+Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände festgestellt werden kann;
 
 b)
 
@@ -20820,51 +21270,59 @@ b)
 
 c)
 
-jeder Verdacht auf Infektiöse Rhinotracheitis wird den zuständigen Behörden gemeldet, und seuchenverdächtige Tiere werden amtlich virologisch oder serologisch auf Rhinotracheitis untersucht;
+jeder Verdacht auf Infektiöse Rhinotracheitis wird den zuständigen Behörden gemeldet, und seuchenverdächtige Tiere werden amtlich virologisch
+oder serologisch auf Rhinotracheitis untersucht;
 
 d)
 
-bei Verdacht oder Bestätigung der Infektiösen Rhinotracheitis wird der Status der amtlich anerkannten Seuchenfreiheit des betreffenden Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
+bei Verdacht auf oder bei Bestätigung der Infektiöse(n) Rhinotracheitis wird
+der Status der amtlich anerkannten Seuchenfreiheit des betreffenden
+Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
 
 e)
 
-die Bestandssperre wird aufgehoben, wenn die verbleibenden Tiere frühestens 30 Tage nach Eliminierung der infizierten Tiere mit Negativbefund serologisch untersucht wurden.
+die Bestandssperre wird aufgehoben, wenn die verbleibenden Tiere frühestens 30 Tage nach Entfernung der infizierten Tiere mit Negativbefund serologisch untersucht wurden.
 
-Aufgrund der Anerkennung des Seuchenfreiheitsstatus der Schweiz gelten die Bestimmungen der Entscheidung 2004/558/EG (ABl. L 249 vom 23.7.2004, S. 20)
+Aufgrund der Anerkennung des Seuchenfreiheitsstatus der Schweiz gelten die
+Bestimmungen der Entscheidung 2004/558/EG (ABl. L 249 vom 23.7.2004, S. 20)
 sinngemäss.
 Das Bundesamt für Veterinärwesen unterrichtet die Kommission unverzüglich über
 jede Änderung der Bedingungen, die zur Anerkennung des Status geführt haben. Der
 Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
-7. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei ist von der Aujeszkyschen Krankheit. Zur Aufrechterhaltung dieses Status
+7. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei von der Aujeszkyschen Krankheit ist. Zur Aufrechterhaltung dieses Status
 verpflichtet sich die Schweiz, folgende Anforderungen zu erfüllen:
 a)
 
-Der nationale Schweinebestand wird im Rahmen von Stichprobenuntersuchungen überwacht. Der Umfang der Stichprobe wird so festgelegt, dass
-mit einer Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände festgestellt werden kann;
+Der nationale Bestand wird im Rahmen von Stichprobenuntersuchungen
+überwacht. Der Umfang der Stichprobe wird so festgelegt, dass mit einer
+Nachweissicherheit von 99 % eine Befallsrate von 0,2 % der Bestände festgestellt werden kann;
 
 b)
 
 jeder Verdacht auf Aujeszkysche Krankheit wird den zuständigen Behörden
-gemeldet, und seuchenverdächtige Tiere werden amtlich virologisch oder serologisch auf Aujeszkysche Krankheit untersucht;
+gemeldet, und seuchenverdächtige Tiere werden amtlich virologisch oder
+serologisch auf Aujeszkysche Krankheit untersucht;
 
 c)
 
-bei Verdacht oder Bestätigung der Aujeszkyschen Krankheit wird der Status
-der amtlich anerkannten Seuchenfreiheit des betreffenden Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
+bei Verdacht auf oder bei Bestätigung der Aujeszkysche(n) Krankheit wird
+der Status der amtlich anerkannten Seuchenfreiheit des betreffenden
+Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
 
 d)
 
-die Bestandssperre wird aufgehoben, wenn alle Zuchttiere und eine repräsentative Anzahl Masttiere nach Eliminierung der infizierten Tiere mit Negativbefund im Abstand von mindestens 21 Tagen mit Negativbefund serologisch untersucht wurden.
+die Bestandssperre wird aufgehoben, wenn alle Zuchttiere und eine repräsentative Anzahl Masttiere nach Entfernung der infizierten Tiere mit Negativbefund im Abstand von mindestens 21 Tagen mit Negativbefund serologisch untersucht wurden.
 
-300
+308
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-Aufgrund der Anerkennung des Seuchenfreiheitsstatus der Schweiz gelten die Bestimmungen der Entscheidung 2001/618/EG (ABl. L 215 vom 9.8.2001, S. 48),
-zuletzt geändert durch die Entscheidung 2004/320/EG (ABl. L 102 vom 7.4.2004,
-S. 75), sinngemäss.
+Aufgrund der Anerkennung des Seuchenfreiheitsstatus der Schweiz gelten die
+Bestimmungen der Entscheidung 2001/618/EG (ABl. L 215 vom 9.8.2001, S. 48),
+zuletzt geändert durch die Entscheidung 2005/768/EG (ABl. L 290 vom 4.11.2005,
+S. 27), sinngemäss.
 Das Bundesamt für Veterinärwesen unterrichtet die Kommission unverzüglich über
 jede Änderung der Bedingungen, die zur Anerkennung des Status geführt haben. Der
 Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
@@ -20872,32 +21330,35 @@ Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegen
 Gastroenteritis der Schweine (TGE) und des porcinen respiratorischen und reproduktiven Syndroms (PRRS) wird vom Gemischten Veterinärausschuss umgehend
 geprüft. Die Kommission unterrichtet das Bundesamt für Veterinärwesen über die
 Ergebnisse dieser Prüfung.
-9. Zuständig für die amtliche Tuberkulinkontrolle im Sinne von Anhang B Nummer 4 der Richtlinie 64/432/EWG in der Schweiz ist das Institut für Veterinärbakteriologie der Universität Bern.
-10. Zuständig für die amtliche Antigenkontrolle (Brucellose) im Sinne von Anhang C Abschnitt A Nummer 4 der Richtlinie 64/432/EWG in der Schweiz ist das
-Institut für Veterinärbakteriologie der Universität Bern.
+9. Zuständig für die amtliche Tuberkulinkontrolle im Sinne von Anhang B Nummer
+4 der Richtlinie 64/432/EWG in der Schweiz ist das Institut für Veterinärbakteriologie der Universität Bern.
+10. Zuständig für die amtliche Antigenkontrolle (Brucellose) im Sinne von Anhang
+C Abschnitt A Nummer 4 der Richtlinie 64/432/EWG in der Schweiz ist das Institut
+für Veterinärbakteriologie der Universität Bern.
 11. Rinder- und Schweinesendungen im Handel zwischen den Mitgliedstaaten der
-Gemeinschaft und der Schweiz führen Veterinärbescheinigungen nach den Mustern
-in Anlage F der Richtlinie 64/432/EWG mit. Dabei sind folgende Anpassungen
-vorzunehmen:
+Gemeinschaft und der Schweiz müssen Veterinärbescheinigungen nachden Mustern
+in Anhang F der Richtlinie 64/432/EWG mitführen. Dabei sind folgende Anpassungen vorzunehmen:
 in Muster 1:
+–
 –
 
 Abschnitt C der Bescheinigung wird wie folgt angepasst:
-– unter Nummer 4 über die zusätzlichen Garantien werden die Gedankenstriche wie folgt ergänzt:
-‹– in Bezug auf (Seuche): Infektiöse Bovine Rhinotracheitis,
+unter Nummer 4 über die zusätzlichen Garantien werden die Gedankenstriche wie folgt ergänzt:
+‹– in Bezug auf (Seuche): Infektiöse Bovine Rhinotracheitis
 – gemäss der Entscheidung 2004/558/EG der Kommission, welche
-sinngemäss anzuwenden ist;›
+sinngemäss anzuwenden ist;›;
 
 in Muster 2:
 –
+–
 
 Abschnitt C der Bescheinigung wird wie folgt angepasst:
-– unter Nummer 4 über die zusätzlichen Garantien werden die Gedankenstriche wie folgt ergänzt:
+unter Nummer 4 über die zusätzlichen Garantien werden die Gedankenstriche wie folgt ergänzt:
 ‹– in Bezug auf (Seuche): Aujeszkysche Krankheit
 – gemäss der Entscheidung 2001/618/EG der Kommission, welche
-sinngemäss anzuwenden ist;›
+sinngemäss anzuwenden ist;›;
 
-301
+309
 
 0.916.026.81
 
@@ -20905,14 +21366,12 @@ Landwirtschaft
 
 12. Für die Zwecke des vorliegenden Anhangs müssen die Rinder im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz von einer zusätzlichen
 Veterinärbescheinigung begleitet sein, die folgende Erklärung enthält:
-‹–
-
-Es handelt sich um Rinder, die
-– mit Hilfe eines dauerhaften Kennzeichnungssystems identifiziert werden, mit dem das Muttertier oder der Herkunftsbestand ermittelt und
-festgestellt werden kann, dass die Tiere nicht von BSE-verdächtigen
-oder an BSE erkrankten Kühen abstammen, die in den zwei Jahren vor
-der Diagnose geboren wurden;
-– nicht aus Beständen stammen, die wegen eines BSE-Verdachtfalls untersucht werden;
+‹– Es handelt sich um Rinder, die
+– mit Hilfe eines dauerhaften Kennzeichnungssystems identifiziert
+werden, mit dem das Muttertier oder der Herkunftsbestand ermittelt und festgestellt werden kann, dass die Tiere nicht von BSEverdächtigen oder an BSE erkrankten Kühen abstammen, die in
+den zwei Jahren vor der Diagnose geboren wurden;
+– nicht aus Beständen stammen, die wegen eines BSE-Verdachtfalls
+untersucht werden;
 – nach dem 1. Juni 2001 geboren wurden.›
 
 II. Schafe und Ziegen
@@ -20925,30 +21384,30 @@ Richtlinie 91/68/EWG des Rates vom
 28. Januar 1991 zur Regelung tierseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit
 Schafen und Ziegen (ABl. L 46 vom
 19.2.1991, S. 19), zuletzt geändert
-durch die Entscheidung 2004/554/EG
-der Kommission vom 9. Juli 2004 zur
-Änderung von Anhang E der Richtlinie
-91/68/EWG des Rates und Anhang I
-der Entscheidung 79/542/EWG hinsichtlich der Aktualisierung der Veterinärbescheinigungen für Schafe und
-Ziegen (ABl. L 248 vom 22.7.2004,
-S. 1)
+durch die Entscheidung 2005/932/EG
+der Kommission vom 21. Dezember
+2005 zur Änderung von Anhang E der
+Richtlinie 91/68/EWG des Rates hinsichtlich der Aktualisierung des Musters der Gesundheitsbescheinigungen
+für Schafe und Ziegen (ABl. L 340
+vom 23.12.2005)
 
 1. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 27 bis 31 (Viehmärkte, Viehausstellungen), 34 bis
-37 (Viehhandel), 73 und 74 (Reinigung und Desinfektion), 142 bis 149
-(Tollwut), 158 bis 165 (Tuberkulose), 166 bis 169 (Traberkrankheit),
-190 bis 195 (Schaf- und Ziegenbrucellose), 196 bis 199 (Infektiöse
-Agalaktie), 200 bis 203 (Caprine
-Arthritis-Enzephalitis), 233 bis 235
-(Widderbrucellose), 297 (Anerkennung von Viehmärkten, Sammelstellen, Entsorgungsbetrieben)
+1995, zuletzt geändert am
+23. November 2005 (TSV,
+SR 916.401), insbesondere die
+Artikel 27–31 (Viehmärkte, Viehausstellungen), 34–37 (Viehhandel),
+73 und 74 (Reinigung und Desinfektion), 142–149 (Tollwut), 158–165
+(Tuberkulose), 166–169 (Traberkrankheit), 190–195 (Schaf- und
+Ziegenbrucellose),
+196–199 (Infektiöse Agalaktie),
+200–203 (Caprine ArthritisEnzephalitis), 233–235 (Widderbrucellose), 297 (Anerkennung von
+Viehmärkten, Sammelstellen, Entsorgungsbetrieben)
 2. Verordnung vom 20. April 1988 über
 die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
 (SR 916.443.11)
 
-302
+310
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -20957,16 +21416,17 @@ Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 B. Besondere Durchführungsbestimmungen
 1. Die Informationen gemäss Artikel 3 Absatz 2 Unterabsatz 2 der Richtlinie
 91/68/EWG werden dem Gemischten Veterinärausschuss mitgeteilt.
-2. Insbesondere auf der Grundlage des Artikels 11 der Richtlinie 91/68/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-3. Zum Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei ist von Schaf- und Ziegenbrucellose. Zur Aufrechterhaltung dieses Status
+2. Die Kontrollen vor Ort insbesondere gemäss Artikel 11 der Richtlinie
+91/68/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+3. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei von Schaf- und Ziegenbrucellose ist. Zur Aufrechterhaltung dieses Status
 verpflichtet sich die Schweiz, die in Anhang A Kapitel I Ziffer II Nummer 2 der
 Richtlinie 91/68/EWG vorgesehenen Massnahmen zu treffen.
 Die Schweiz unterrichtet den Gemischten Veterinärausschuss über jeden Ausbruch
 oder Wiederausbruch der Schaf- und Ziegenbrucellose, damit je nach Seuchenlage
 geeignete Massnahmen getroffen werden können.
-4. Schaf- und Ziegensendungen im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz führen Veterinärbescheinigungen nach den Mustern in
-Anhang E der Richtlinie 91/68/EWG mit.
+4. Schaf- und Ziegensendungen im Handel zwischen den Mitgliedstaaten der
+Gemeinschaft und der Schweiz müssen Veterinärbescheinigungen nach den Mustern
+in Anhang E der Richtlinie 91/68/EWG mit führen.
 
 III. Equiden
 A. Rechtsvorschriften
@@ -20980,372 +21440,6 @@ Verbringen von Equiden und für ihre
 Einfuhr aus Drittländern (ABl. L 224
 vom 18.8.1990, S. 42), zuletzt geändert
 durch die Richtlinie 2004/68/EG des
-Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für die
-Einfuhr und die Durchfuhr bestimmter
-lebender Huftiere in bzw. durch die
-Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und 92/65/EWG
-und zur Aufhebung der Richtlinie
-72/462/EWG (ABl. L 139 vom
-30.4.2004, S. 320)
-
-1. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 112 bis 115
-(Pferdepest), 204 bis 206 (Beschälseuche, Enzephalomyelitis, Infektiöse Anämie, Rotz), 240 bis 244
-(Ansteckende Pferdemetritis)
-2. Verordnung vom 20. April 1988 über
-die Ein-, Durch- und Ausfuhr von
-Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
-(SR 916.443.11)
-
-303
-
-0.916.026.81
-
-Landwirtschaft
-
-B. Besondere Durchführungsbestimmungen
-1. Die Informationen gemäss Artikel 3 der Richtlinie 90/426/EWG werden dem
-Gemischten Veterinärausschuss mitgeteilt.
-2. Die Informationen gemäss Artikel 6 der Richtlinie 90/426/EWG werden dem
-Gemischten Veterinärausschuss mitgeteilt.
-3. Insbesondere auf der Grundlage des Artikels 10 der Richtlinie 90/426/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-4. Die Bestimmungen der Anhänge B und C der Richtlinie 90/426/EWG gelten
-sinngemäss für die Schweiz.
-
-IV. Geflügel und Bruteier
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 90/539/EWG des Rates vom
-15. Oktober 1990 über die tierseuchenrechtlichen Bedingungen für den innergemeinschaftlichen Handel mit
-Geflügel und Bruteiern für ihre Einfuhr
-aus Drittländern (ABl. L 303 vom
-31.10.1990, S. 6), zuletzt geändert
-durch die Akte über die Bedingungen
-des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien
-und der Slowakischen Republik und
-die Anpassungen der die Europäische
-Union begründenden Verträge –
-Anhang II: Liste nach Artikel 20 der
-Beitrittsakte – 6. Landwirtschaft –
-B. Veterinär- und Pflanzenschutzrecht
-– I. Veterinärrecht (ABl. L 236 vom
-23.9.2003, S. 381)
-
-1. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 25 (Transportmittel), 122 bis 125 (Klassische
-Geflügelpest und Newcastlekrankheit), 255 bis 261 (SalmonellaEnteritidis), 262 bis 265 (Infektiöse
-Laryngotracheitis der Hühner)
-
-304
-
-2. Verordnung vom 20. April 1988 über
-die Ein-, Durch- und Ausfuhr von
-Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
-(SR 916.443.11), insbesondere
-Artikel 64a (Anerkennung als Ausfuhrbetrieb)
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-B. Besondere Durchführungsbestimmungen
-1. Gemäss Artikel 3 der Richtlinie 90/539/EWG unterbreitet die Schweiz dem
-Gemischten Veterinärausschuss einen Plan, in dem die Massnahmen für die Zulassung von Betrieben festgelegt sind.
-2. Im Sinne des Artikels 4 der Richtlinie 90/539/EWG ist das nationale Referenzlabor für die Schweiz das Institut für Veterinärbakteriologie der Universität Bern.
-3. Die Haltungsbedingung gemäss Artikel 7 Absatz 1 erster Gedankenstrich der
-Richtlinie 90/539/EWG gilt sinngemäss für die Schweiz.
-4. Für den Versand von Bruteiern in die Gemeinschaft verpflichten sich die schweizerischen Behörden, die Kennzeichnungsvorschriften der Verordnung (EWG)
-Nr. 1868/77 der Kommission einzuhalten. Für die Schweiz wird das Kürzel ‹CH›
-verwendet.
-5. Die Haltungsbedingung gemäss Artikel 9 Buchstabe a) der Richtlinie 90/539/
-EWG gilt sinngemäss für die Schweiz.
-6. Die Haltungsbedingung gemäss Artikel 10 Buchstabe a) der Richtlinie 90/539/
-EWG gilt sinngemäss für die Schweiz.
-7. Die Haltungsbedingung gemäss Artikel 11 Absatz 2 erster Gedankenstrich der
-Richtlinie 90/539/EWG gilt sinngemäss für die Schweiz.
-8. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen gemäss Artikel 12 Absatz 2 der Richtlinie 90/539/EWG hinsichtlich der
-Newcastlekrankheit erfüllt und entsprechend den Status der ‹Nichtimpfung› besitzt.
-Das Bundesamt für Veterinärwesen unterrichtet die Kommission unverzüglich über
-jede Änderung der Bedingungen, die zur Anerkennung des Status geführt haben. Der
-Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
-9. In Artikel 15 gilt jeder Bezug auf den Namen des Mitgliedstaats sinngemäss für
-die Schweiz.
-10. Sendungen von Geflügel und Bruteiern im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz führen Gesundheitsbescheinigungen nach
-den Mustern in Anhang IV der Richtlinie 90/539/EWG mit.
-11. Für Sendungen aus der Schweiz nach Finnland oder Schweden verpflichten sich
-die schweizerischen Behörden, die gemeinschaftsrechtlich vorgesehenen Garantien
-in Bezug auf Salmonellosen beizubringen.
-
-305
-
-0.916.026.81
-
-Landwirtschaft
-
-V. Tiere und Erzeugnisse der Aquakultur
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 91/67/EWG des Rates vom
-28. Januar 1991 betreffend die tierseuchenrechtlichen Vorschriften für die
-Vermarktung von Tieren und anderen
-Erzeugnissen der Aquakultur
-(ABl. L 46 vom 19.2.1991, S. 1),
-zuletzt geändert durch die Verordnung
-(EG) Nr. 806/2003 des Rates vom
-14. April 2003 zur Anpassung der
-Bestimmungen über die Ausschüsse zur
-Unterstützung der Kommission bei der
-Ausübung von deren Durchführungsbefugnissen, die in nach dem Konsultationsverfahren (qualifizierte Mehrheit)
-erlassenen Rechtsakten des Rates
-vorgesehen sind, an den Beschluss
-1999/468/EG (ABl. L 122 vom
-16.5.2003, S. 1)
-
-1. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 275 bis 290
-(Fischseuchen und Krebspest),
-297 (Anerkennung von Betrieben,
-Gebieten und Laboratorien)
-2. Verordnung vom 20. April 1988 über
-die Ein-, Durch- und Ausfuhr von
-Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
-(SR 916.443.11), insbesondere
-Artikel 64a (Anerkennung als Ausfuhrbetrieb)
-
-B. Besondere Durchführungsbestimmungen
-1. Die Informationen gemäss Artikel 4 der Richtlinie 91/67/EWG werden dem
-Gemischten Veterinärausschuss mitgeteilt.
-2. Die etwaige Anwendung der Artikel 5, 6 und 10 der Richtlinie 91/67/EWG auf
-die Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-3. Die etwaige Anwendung der Artikel 12 und 13 der Richtlinie 91/67/EWG auf die
-Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-4. Zur Anwendung des Artikels 15 der Richtlinie 91/67/EWG verpflichten sich die
-schweizerischen Behörden, die Probenahmepläne und die Diagnoseverfahren vorschriftsmässig festzulegen.
-5. Insbesondere auf der Grundlage des Artikels 17 der Richtlinie 91/67/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-6. a)
-
-306
-
-Die Transportbescheinigung für die Vermarktung von lebenden Fischen,
-Eiern und Gameten aus einem zugelassenen Gebiet ist in Anhang E Kapitel 1 der Richtlinie 91/67/EWG festgelegt.
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-b)
-
-Die Transportbescheinigung für die Vermarktung von lebenden Fischen, Eiern und Gameten aus einem zugelassenen Zuchtbetrieb ist in Anhang E Kapitel 2 der Richtlinie 91/67/EWG festgelegt.
-
-c)
-
-Die Transportbescheinigung für die Vermarktung von Weichtieren aus einem zugelassenen Küstengebiet ist in Anhang E Kapitel 3 der Richtlinie
-91/67/EWG festgelegt.
-
-d)
-
-Die Transportbescheinigung für die Vermarktung von Weichtieren aus einem zugelassenen Zuchtbetrieb ist in Anhang E Kapitel 4 der Richtlinie
-91/67/EWG festgelegt.
-
-e)
-
-Die Transportbescheinigung für die Vermarktung von aus Zuchtbetrieben
-stammenden Fischen, Weichtieren oder Krebstieren, ihren Eiern und Gameten, die nicht zu den für IHN, VHS, Bonamiose bzw. Marteilliose empfänglichen Arten gehören, ist in Anhang I der Entscheidung 2003/390/EG der
-Kommission festgelegt.
-
-f)
-
-Die Transportbescheinigung für die Vermarktung von frei lebenden Fischen,
-Weichtieren oder Krebstieren, ihren Eiern und Gameten ist in Anhang I der
-Entscheidung 2003/390/EG der Kommission festgelegt.
-
-VI. Rinderembryonen
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 89/556/EWG des Rates vom 1. Tierseuchenverordnung vom 27. Juni
-1995 (TSV), zuletzt geändert am
-25. September 1989 über viehseuchen23. Juni 2004 (SR 916.401), insrechtliche Fragen beim innergemeinbesondere die Artikel 56 bis 58
-schaftlichen Handel mit Embryonen
-(Embryotransfer)
-von Hausrindern und ihrer Einfuhr aus
-Drittländern (ABl. L 302 vom
-2. Verordnung vom 20. April 1988 über
-19.10.1989, S. 1), zuletzt geändert
-die Ein-, Durch- und Ausfuhr von
-durch die Verordnung (EG)
-Tieren und Tierprodukten (EDAV),
-Nr. 806/2003 des Rates vom 14. April
-zuletzt geändert am 23. Juni 2004
-2003 zur Anpassung der Bestimmungen
-(SR 916.443.11), insbesondere die
-über die Ausschüsse zur Unterstützung
-Artikel 64a und 76 (Anerkennung
-der Kommission bei der Ausübung von
-als Ausfuhrbetrieb)
-deren Durchführungsbefugnissen, die in
-nach dem Konsultationsverfahren
-(qualifizierte Mehrheit) erlassenen
-Rechtsakten des Rates vorgesehen sind,
-an den Beschluss 1999/468/EG
-(ABl. L 122 vom 16.5.2003, S. 1)
-
-307
-
-0.916.026.81
-
-Landwirtschaft
-
-B. Besondere Durchführungsbestimmungen
-1. Insbesondere auf der Grundlage des Artikels 15 der Richtlinie 89/556/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-2. a)
-
-Sendungen von Rinderembryonen im Handel zwischen den Mitgliedstaaten
-der Europäischen Gemeinschaft und der Schweiz führen Gesundheitsbescheinigungen nach dem Muster in Anhang C der Richtlinie 89/556/EWG
-mit.
-
-b)
-
-Für Rinderembryonen im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz dürfen keine besonderen Durchführungsbestimmungen in Bezug auf bovine spongiforme Enzephalopathie gelten.
-
-VII. Rindersperma
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-1. Tierseuchenverordnung vom 27. Juni
-Richtlinie 88/407/EWG vom 14. Juni
-1995 (TSV), zuletzt geändert am
-1988 zur Festlegung der tierseuchen23. Juni 2004 (SR 916.401), insrechtlichen Anforderungen an den
-besondere die Artikel 51 bis 55
-innergemeinschaftlichen Handelsver(Künstliche Besamung)
-kehr mit gefrorenem Samen von
-Rindern und an dessen Einfuhr
-2. Verordnung vom 20. April 1988 über
-(ABl. L 194 vom 22.7.1988, S. 10),
-die Ein-, Durch- und Ausfuhr von
-zuletzt geändert durch die Entscheidung
-Tieren und Tierprodukten (EDAV),
-2004/101/EG der Kommission vom
-zuletzt geändert am 23. Juni 2004
-6. Januar 2004 zur Änderung von
-(SR 916.443.11), insbesondere die
-Anhang D der Richtlinie 88/407/EWG
-Artikel 64a und 76 (Anerkennung als
-des Rates hinsichtlich der GesundheitsAusfuhrbetriebe)
-bescheinigungen im innergemeinschaftlichen Handel mit Samen von Rindern
-(ABl. L 30 vom 4.2.2004, S. 15)
-
-B. Besondere Durchführungsbestimmungen
-1. Hinsichtlich der Anwendung des Artikels 4 Absatz 2 der Richtlinie 88/407/EWG
-wird zur Kenntnis genommen, dass sich in allen schweizerischen Besamungsstationen ausschliesslich Tiere befinden, die mit Negativbefund einem Serumneutralisationstest oder ELISA-Test unterzogen wurden.
-2. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 88/407/EWG werden
-dem Gemischten Veterinärausschuss mitgeteilt.
-
-308
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-3. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 88/407/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-4. a)
-
-Sendungen von Rindersperma im Handel zwischen den Mitgliedstaaten der
-Europäischen Gemeinschaft und der Schweiz führen Gesundheitsbescheinigungen nach dem Muster in Anhang D der Richtlinie 88/407/EWG mit.
-
-b)
-
-Für Rindersperma im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz dürfen keine besonderen Durchführungsbestimmungen in Bezug auf bovine spongiforme Enzephalopathie gelten.
-
-VIII. Schweinesperma
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 90/429/EWG des Rates
-vom 26. Juni 1990 zur Festlegung der
-tierseuchenrechtlichen Anforderungen
-an den innergemeinschaftlichen
-Handelsverkehr mit Samen von
-Schweinen und an dessen Einfuhr
-(ABl. L 224 vom 18.8.1990, S. 62),
-zuletzt geändert durch die Verordnung
-(EG) Nr. 806/2003 des Rates vom
-14. April 2003 zur Anpassung der
-Bestimmungen über die Ausschüsse
-zur Unterstützung der Kommission bei
-der Ausübung von deren Durchführungsbefugnissen, die in nach dem
-Konsultationsverfahren (qualifizierte
-Mehrheit) erlassenen Rechtsakten des
-Rates vorgesehen sind, an den
-Beschluss 1999/468/EG (ABl. L 122
-vom 16.5.2003, S. 1)
-
-1. Tierseuchenverordnung vom
-27. Juni 1995 (TSV), zuletzt geändert am 23. Juni 2004 (SR 916.401),
-insbesondere die Artikel 51 bis 55
-(Künstliche Besamung)
-2. Verordnung vom 20. April 1988
-über die Ein-, Durch- und Ausfuhr
-von Tieren und Tierprodukten
-(EDAV), zuletzt geändert am
-23. Juni 2004 (SR 916.443.11), insbesondere die Artikel 64a und 76
-(Anerkennung als Ausfuhrbetriebe)
-
-309
-
-0.916.026.81
-
-Landwirtschaft
-
-B. Besondere Durchführungsbestimmungen
-1. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 90/429/EWG werden
-dem Gemischten Veterinärausschuss mitgeteilt.
-2. Insbesondere auf der Grundlage des Artikels 16 der Richtlinie 90/429/EWG und
-des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-3. Sendungen von Schweinesperma im Handel zwischen den Mitgliedstaaten der
-Europäischen Gemeinschaft und der Schweiz führen Gesundheitsbescheinigungen
-nach dem Muster in Anhang D der Richtlinie 90/429/EWG mit.
-
-IX. Andere Tierarten
-A. Rechtsvorschriften
-Europäische Gemeinschaft
-
-Schweiz
-
-Richtlinie 92/65/EWG des Rates vom
-13. Juli 1992 über die tierseuchenrechtlichen Bedingungen für den Handel mit
-Tieren, Samen, Eizellen und Embryonen in der Gemeinschaft sowie für ihre
-Einfuhr in die Gemeinschaft, soweit sie
-diesbezüglich nicht den spezifischen
-Gemeinschaftsregelungen nach Anhang
-A Abschnitt I der Richtlinie
-90/425/EWG unterliegen (ABl. L 268
-vom 14.9.1991, S. 54), zuletzt geändert
-durch die Richtlinie 2004/68/EG des
 Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für
 die Einfuhr und die Durchfuhr
 bestimmter lebender Huftiere in bzw.
@@ -21357,20 +21451,373 @@ vom 30.4.2004, S. 320)
 
 1. Tierseuchenverordnung vom 27. Juni
 1995 (TSV), zuletzt geändert am
-23. Juni 2004 (SR 916.401), insbesondere die Artikel 51 bis 55
-(Künstliche Besamung), 56 bis 58
-(Embryotransfer)
-
-310
-
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 112–115
+(Pferdepest), 204–206 (Beschälseuche, Enzephalomyelitis, Infektiöse
+Anämie, Rotz), 240–244 (Ansteckende Pferdemetritis)
 2. Verordnung vom 20. April 1988 über
 die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten (EDAV),
-zuletzt geändert am 23. Juni 2004
-(SR 916.443.11), insbesondere die
-Artikel 25 bis 30 (Einfuhr von Hunden, Katzen und anderen Tieren),
-64 (Ausfuhrbedingungen), 64a und
-76 (Anerkennung der Besamungsstationen und Embryoentnahmeeinheiten als Ausfuhrbetriebe)
+(SR 916.443.11)
+
+311
+
+0.916.026.81
+
+Landwirtschaft
+
+B. Besondere Durchführungsbestimmungen
+1. Die Informationen gemäss Artikel 3 der Richtlinie 90/426/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+2. Die Informationen gemäss Artikel 6 der Richtlinie 90/426/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+3. Die Kontrollen vor Ort insbesondere gemäss Artikel 10 der Richtlinie
+90/426/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+4. Die Bestimmungen der Anhänge B und C der Richtlinie 90/426/EWG gelten
+sinngemäss für die Schweiz.
+
+IV. Geflügel und Bruteier
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 90/539/EWG des Rates vom 1. Tierseuchenverordnung vom 27. Juni
+1995 (TSV), zuletzt geändert am
+15. Oktober 1990 über die tierseuchen23. November 2005 (SR 916.401),
+rechtlichen Bedingungen für den innerinsbesondere die Artikel 25 (Transgemeinschaftlichen Handel mit Geflüportmittel), 122–125 (Klassische
+gel und Bruteiern für ihre Einfuhr aus
+Geflügelpest und NewcastleDrittländern (ABl. L 303 vom
+Krankheit), 255–261 (Salmonella
+31.10.1990, S. 6), zuletzt geändert
+Enteritidis), 262–265 (Infektiöse
+durch die Verordnung (EG) Nr.
+Laryngotracheitis der Hühner)
+806/2003 des Rates vom 14. April 2003
+zur Anpassung der Bestimmungen über 2. Verordnung vom 20. April 1988 über
+die Ausschüsse zur Unterstützung der
+die Ein-, Durch- und Ausfuhr von
+Kommission bei der Ausübung von
+Tieren und Tierprodukten (EDAV),
+deren Durchführungsbefugnissen, die in
+(SR 916.443.11)
+nach dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen
+Rechtsakten des Rates vorgesehen sind,
+an den Beschluss 1999/468/EG
+(ABl. L 122 vom 16.5.2003, S. 1)
+
+B. Besondere Durchführungsbestimmungen
+1. Gemäss Artikel 3 der Richtlinie 90/539/EWG unterbreitet die Schweiz dem
+Gemischten Veterinärausschuss einen Plan, in dem die Massnahmen für die Zulassung von Betrieben festgelegt sind.
+2. Das nationale Referenzlabor für die Schweiz im Sinne des Artikels 4 der Richtlinie 90/539/EWG ist das Institut für Veterinärbakteriologie der Universität Bern.
+312
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+3. Die Haltungsbedingung gemäss Artikel 7 Absatz 1 erster Gedankenstrich der
+Richtlinie 90/539/EWG gilt sinngemäss für die Schweiz.
+4. Für den Versand von Bruteiern in die Gemeinschaft verpflichten sich die schweizerischen Behörden, die Kennzeichnungsvorschriften der Verordnung (EWG)
+Nr. 1868/77 der Kommission einzuhalten. Für die Schweiz wird das Kürzel «CH»
+verwendet.
+5. Die Haltungsbedingung gemäss Artikel 9 Buchstabe a der Richtlinie 90/539/
+EWG gilt sinngemäss für die Schweiz.
+6. Die Haltungsbedingung gemäss Artikel 10 Buchstabe a der Richtlinie 90/539/
+EWG gilt sinngemäss für die Schweiz.
+7. Die Haltungsbedingung gemäss Artikel 11 Absatz 2 erster Gedankenstrich der
+Richtlinie 90/539/EWG gilt sinngemäss für die Schweiz.
+8. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz die Anforderungen des Artikels 12 Absatz 2 der Richtlinie 90/539/EWG hinsichtlich der Newcastle-Krankheit erfüllt und entsprechend den Status der «Nichtimpfung» besitzt.
+Das Bundesamt für Veterinärwesen unterrichtet die Kommission unverzüglich über
+jede Änderung der Bedingungen, die zur Anerkennung des Status geführt haben. Der
+Gemischte Veterinärausschuss überprüft alsdann die Bestimmungen des vorliegenden Absatzes.
+9. In Artikel 15 der Richtlinie 90/539/EWG gilt jeder Bezug auf den Namen des
+Mitgliedstaats sinngemäss für die Schweiz.
+10. Sendungen von Geflügel und Bruteiern im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen nach
+den Mustern in Anhang IV der Richtlinie 90/539/EWG mit führen.
+11. Für Sendungen aus der Schweiz nach Finnland oder Schweden verpflichten sich
+die schweizerischen Behörden, die gemeinschaftsrechtlich vorgesehenen Garantien
+in Bezug auf Salmonellosen zu leisten.
+
+V. Tiere und Erzeugnisse der Aquakultur
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Tierseuchenverordnung vom 27. Juni
+Richtlinie 91/67/EWG des Rates vom
+1995 (TSV), zuletzt geändert am
+28. Januar 1991 betreffend die tierseu23. November 2005 (SR 916.401),
+chenrechtlichen Vorschriften für die
+insbesondere die Artikel 275–290
+Vermarktung von Tieren und anderen
+(Fischseuchen und Krebspest) und
+Erzeugnissen der Aquakultur (ABl.
+297 (Anerkennung von Betrieben,
+L 46 vom 19.2.1991, S. 1), zuletzt
+Gebieten und Laboratorien)
+geändert durch die Verordnung (EG)
+Nr. 806/2003 des Rates vom 14. April
+2. Verordnung vom 20. April 1988 über
+2003 zur Anpassung der Bestimmungen
+die Ein-, Durch- und Ausfuhr von
+über die Ausschüsse zur Unterstützung
+313
+
+0.916.026.81
+
+Europäische Gemeinschaft
+
+der Kommission bei der Ausübung von
+deren Durchführungsbefugnissen, die in
+nach dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen
+Rechtsakten des Rates vorgesehen sind,
+an den Beschluss 1999/468/EG
+(ABl. L 122 vom 16.5.2003, S. 1).
+
+Landwirtschaft
+
+Schweiz
+
+Tieren und Tierprodukten (EDAV),
+(SR 916.443.11)
+
+B. Besondere Durchführungsbestimmungen
+1. Die Informationen gemäss Artikel 4 der Richtlinie 91/67/EWG werden dem
+Gemischten Veterinärausschuss mitgeteilt.
+2. Die etwaige Anwendung der Artikel 5, 6 und 10 der Richtlinie 91/67/EWG auf
+die Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+3. Die etwaige Anwendung der Artikel 12 und 13 der Richtlinie 91/67/EWG auf die
+Schweiz fällt in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+4. Zur Anwendung des Artikels 15 der Richtlinie 91/67/EWG verpflichten sich die
+schweizerischen Behörden, die Probenahmepläne und die Diagnoseverfahren vorschriftsmässig festzulegen.
+5. Die Kontrollen vor Ort insbesondere gemäss Artikel 17 der Richtlinie
+91/67/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+6. a)
+
+Die Transportbescheinigung für die Vermarktung von lebenden Fischen,
+Eiern und Gameten aus einem zugelassenen Gebiet ist in Anhang E Kapitel 1 der Richtlinie 91/67/EWG festgelegt.
+
+b)
+
+Die Transportbescheinigung für die Vermarktung von lebenden Fischen,
+Eiern und Gameten aus einem zugelassenen Zuchtbetrieb ist in Anhang E
+Kapitel 2 der Richtlinie 91/67/EWG festgelegt.
+
+c)
+
+Die Transportbescheinigung für die Vermarktung von Weichtieren aus
+einem zugelassenen Küstengebiet ist in Anhang E Kapitel 3 der Richtlinie
+91/67/EWG festgelegt.
+
+d)
+
+Die Transportbescheinigung für die Vermarktung von Weichtieren aus
+einem zugelassenen Zuchtbetrieb ist in Anhang E Kapitel 4 der Richtlinie
+91/67/EWG festgelegt.
+
+e)
+
+Die Transportbescheinigung für die Vermarktung von Fischen, Weichtieren
+oder Krebstieren aus Zuchtbetrieben, ihren Eiern und Gameten, die nicht zu
+den für IHN, VHS, Bonamiose bzw. Marteilliose empfänglichen Arten
+gehören, ist in Anhang I der Entscheidung 2003/390/EG der Kommission
+festgelegt.
+
+314
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+f)
+
+0.916.026.81
+
+Die Transportbescheinigung für die Vermarktung von frei lebenden Fischen,
+Weichtieren oder Krebstieren, ihren Eiern und Gameten ist in Anhang I der
+Entscheidung 2003/390/EG der Kommission festgelegt.
+
+VI. Rinderembryonen
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 89/556/EWG des Rates vom
+25. September 1989 über viehseuchenrechtliche Fragen beim innergemeinschaftlichen Handel mit Embryonen
+von Hausrindern und ihrer Einfuhr aus
+Drittländern (ABl. L 302 vom
+19.10.1989, S. 1), zuletzt geändert
+durch die Entscheidung 2006/60/EG
+der Kommission vom 2. Februar 2006
+zur Änderung von Anhang C der Richtlinie 89/556/EWG hinsichtlich des
+Musters der Tiergesundheitsbescheinigung für den innergemeinschaftlichen
+Handel mit Embryonen von Hausrindern (ABl. L 31 vom 3.2.2006, S. 24)
+
+1. Tierseuchenverordnung vom 27. Juni
+1995 (TSV) zuletzt geändert am
+23. November 2005 (SR 916.401),
+insbesondere die Artikel 56–58
+(Embryotransfer)
+2. Verordnung vom 20. April 1988 über
+die Ein-, Durch- und Ausfuhr von
+Tieren und Tierprodukten (EDAV),
+(SR 916.443.11)
+
+B. Besondere Durchführungsbestimmungen
+1. Die Kontrollen vor Ort insbesondere gemäss Artikel 15 der Richtlinie
+89/556/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+2. Sendungen von Rinderembryonen im Handel zwischen den Mitgliedstaaten der
+Europäischen Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen
+nach dem Muster in Anhang C der Richtlinie 89/556/EWG mitführen.
+
+315
+
+0.916.026.81
+
+Landwirtschaft
+
+VII. Rindersperma
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Tierseuchenverordnung vom 27. Juni
+Richtlinie 88/407/EWG vom 14. Juni
+1995 (TSV), zuletzt geändert am
+1988 zur Festlegung der tierseuchen23. November 2005 (SR 916.401),
+rechtlichen Anforderungen an den
+insbesondere die Artikel 51–55
+innergemeinschaftlichen Handelsver(Künstliche Besamung)
+kehr mit gefrorenem Samen von Rindern und an dessen Einfuhr (ABl. L 194 2. Verordnung vom 20. April 1988 über
+die Ein-, Durch- und Ausfuhr von
+vom 22.7.1988, S. 10), zuletzt geändert
+Tieren und Tierprodukten (EDAV),
+durch die Entscheidung 2006/16/EG
+(SR 916.443.11)
+vom 5. Januar 2006 zur Änderung von
+Anhang B der Richtlinie 88/407/EWG
+des Rates und von Anhang II der Entscheidung 2004/639/EG über die Einfuhrbedingungen für Rindersperma
+(ABl. L 11 vom 17.1.2006, S. 21)
+
+B. Besondere Durchführungsbestimmungen
+1. Für die Zwecke der Anwendung des Artikels 4 Absatz 2 der Richtlinie
+88/407/EWG wird zur Kenntnis genommen, dass sich in allen schweizerischen
+Besamungsstationen ausschliesslich Tiere befinden, die mit Negativbefund einem
+Serum-Neutralisationstest oder ELISA-Test unterzogen wurden.
+2. Die Informationen gemäss Artikel 5 Absatz 2 der Richtlinie 88/407/EWG werden
+dem Gemischten Veterinärausschuss mitgeteilt.
+3. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
+88/407/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+4. Sendungen von Rindersperma im Handel zwischen den Mitgliedstaaten der
+Europäischen Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen
+nach dem Muster in Anhang D der Richtlinie 88/407/EWG mit führen.
+
+316
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+VIII. Schweinesperma
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Richtlinie 90/429/EWG des Rates vom 1. Tierseuchenverordnung vom 27. Juni
+1995 (TSV), zuletzt geändert am
+26. Juni 1990 zur Festlegung der tier23. November 2005 (SR 916.401),
+seuchenrechtlichen Anforderungen an
+insbesondere die Artikel 51–55
+den innergemeinschaftlichen Handels(Künstliche Besamung)
+verkehr mit Samen von Schweinen und
+an dessen Einfuhr (ABl. L 224 vom
+2. Verordnung vom 20. April 1988 über
+18.8.1990, S. 62), zuletzt geändert
+die Ein-, Durch- und Ausfuhr von
+durch die Verordnung (EG) Nr.
+Tieren und Tierprodukten (EDAV),
+806/2003 des Rates vom 14. April 2003
+(SR 916.443.11)
+zur Anpassung der Bestimmungen über
+die Ausschüsse zur Unterstützung der
+Kommission bei der Ausübung von
+deren Durchführungsbefugnissen, die in
+nach dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen
+Rechtsakten des Rates vorgesehen sind,
+an den Beschluss 1999/468/EG
+(ABl. L 122 vom 16.5.2003, S. 1)
+
+B. Besondere Durchführungsbestimmungen
+1. Die Informationengemäss Artikel 5 Absatz 2 der Richtlinie 90/429/EWG werdendem Gemischten Veterinärausschuss mitgeteilt.
+2. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
+90/429/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+3. Sendungen von Schweinesperma im Handel zwischen den Mitgliedstaaten der
+Europäischen Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen
+nachdem Muster in Anhang D der Richtlinie 90/429/EWG mit führen.
+
+317
+
+0.916.026.81
+
+Landwirtschaft
+
+IX. Andere Tierarten
+A. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Tierseuchenverordnung vom 27. Juni
+1. Richtlinie 92/65/EWG des Rates
+1995 (TSV), zuletzt geändert am
+vom 13. Juli 1992 über die tierseu23. November 2005 (SR 916.401),
+chenrechtlichen Bedingungen für den
+insbesondere die Artikel 51–55
+Handel mit Tieren, Samen, Eizellen
+(Künstliche Besamung), 56–58
+und Embryonen in der Gemeinschaft
+(Embryotransfer)
+sowie für ihre Einfuhr in die
+Gemeinschaft, soweit sie diesbezüg- 2. Verordnung vom 20. April 1988 über
+lich nicht den spezifischen Gemeindie Ein-, Durch- und Ausfuhr von
+schaftsregelungen nach Anhang A
+Tieren und Tierprodukten (EDAV),
+Abschnitt I der Richtlinie 90/425/
+(SR 916.443.11)
+EWG unterliegen (ABl. L 268 vom
+14.9.1992, S. 54), zuletzt geändert
+durch die Richtlinie 2004/68/EG des
+Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für
+die Einfuhr und die Durchfuhr
+bestimmter lebender Huftiere in bzw.
+durch die Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG
+und 92/65/EWG und zur Aufhebung
+der Richtlinie 72/462/EWG
+(ABl. L 139 vom 30.4.2004, S. 320)
+2. Verordnung (EG) Nr. 998/2003 des
+Europäischen Parlaments und des
+Rates vom 26. Mai 2003 über die
+Veterinärbedingungen für die
+Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur
+Änderung der Richtlinie 92/65/EWG
+des Rates (ABl. L 146 vom
+13.6.2003, S. 1), zuletzt geändert
+durch die Verordnung (EG)
+Nr. 590/2006 der Kommission vom
+12. April 2006 zur Änderung von
+Anhang II der Verordnung (EG)
+Nr. 998/2003 des Europäischen Parlaments und des Rates hinsichtlich
+der Liste von Ländern und Gebieten
+(ABl. L 104 vom 13.4.2006, S. 8)
+
+318
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -21378,23 +21825,24 @@ Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 B. Besondere Durchführungsbestimmungen
 1. Für die Zwecke dieses Anhangs regelt dieser Abschnitt den Handel mit lebenden
-Tieren, die nicht unter die Ziffern I–V fallen, sowie den Handel mit Sperma, Eizellen und Embryonen dieser Tiere, soweit diese Erzeugnisse nicht unter die Ziffern VI
-bis VIII fallen.
+Tieren, die nicht unter die Ziffern I–V fallen, sowie den Handel mit Sperma,
+Eizellen und Embryonen dieser Tiere, soweit diese Erzeugnisse nicht unter die
+Ziffern VI–VIII fallen.
 2. Die Europäische Gemeinschaft und die Schweiz verpflichten sich, dass der
 Handel mit den unter Nummer 1 genannten lebenden Tieren, ihrem Sperma, ihren
 Eizellen und Embryonen nicht aus anderen tierseuchenrechtlichen Gründen als
 denen, die sich aus der Anwendung dieses Anhangs und insbesondere im Zuge der
 etwaigen Schutzmassnahmen gemäss Artikel 20 ergeben, verboten oder beschränkt
 wird.
-3. Sendungen von Huftieren anderer als der unter Ziffer I, II und III genannten
-Arten im Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und
-der Schweiz führen Gesundheitsbescheinigungen gemäss Anhang E Teil 1 der
-Richtlinie 92/65/EWG mit.
-4. Sendungen von Hasentieren im Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz führen Gesundheitsbescheinigungen gemäss Anhang E Teil 1 der Richtlinie 92/65/EWG, gegebenenfalls ergänzt durch den
-Bestätigungsvermerk gemäss Artikel 9 Absatz 2 Unterabsatz 2 der Richtlinie
-92/65/EWG, mit.
-Dieser Vermerk kann von den schweizerischen Behörden geändert werden, um den
-Anforderungen des Artikels 9 der Richtlinie 92/65/EWG insgesamt nachzukommen.
+3. Sendungen von Huftieren im Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz – ausser den Tieren gemäss den Ziffern I, II
+und III – müssen Gesundheitsbescheinigungen gemäss Anhang E Teil 1 der Richtlinie 92/65/EWG, ergänzt durch den Bestätigungsvermerk gemäss Artikel 6 Absatz
+A Unterabsatz 1 Buchstabe e der Richtlinie 92/65/EWG, mitführen.
+4. Sendungen von Hasentieren im Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen
+gemäss Anhang E Teil 1 der Richtlinie 92/65/EWG, gegebenenfalls ergänzt durch
+den Bestätigungsvermerk gemäss Artikel 9 Absatz 2 Unterabsatz 2 der Richtlinie
+92/65/EWG, mitführen.
+Dieser Vermerk kann von den schweizerischen Behörden geändert werden, um die
+Anforderungen des Artikels 9 der Richtlinie 92/65/EWG insgesamt darin aufzunehmen.
 5. Die Informationen gemäss Artikel 9 Absatz 2 Unterabsatz 4 der Richtlinie
 92/65/EWG werden dem Gemischten Veterinärausschuss mitgeteilt.
 6. a)
@@ -21412,154 +21860,181 @@ Absatz 2 der Richtlinie 92/65/EWG.
 
 c)
 
-Sendungen von Hunden und Katzen aus der Schweiz in das Vereinigte Königreich, nach Irland, Malta und Schweden, unterliegen den Bestimmungen
-des Artikels 10 Absatz 3 der Richtlinie 92/65/EWG.
+Sendungen von Hunden und Katzen aus der Schweiz in das Vereinigte
+Königreich, nach Irland, Malta und Schweden unterliegen den Bestimmungen des Artikels 10 Absatz 3 der Richtlinie 92/65/EWG.
 
-d)
-
-Es gilt das Kennzeichnungssystem gemäss der Verordnung (EG)
-Nr. 998/2003 des Europäischen Parlaments und des Rates vom 26. Mai 2003
-(ABl. L 146 vom 13.6.2003, S. 1), zuletzt geändert durch die Entscheidung
-2004/557/EG der Kommission vom 2. Juli 2004 (ABl. L 249 vom
-23.7.2004, S. 18). Es ist der in der Entscheidung 2003/803/EG der Kommission (ABl. L 312 vom 27.11.2003, S. 1) vorgesehene Ausweis zu verwenden.
-
-311
+319
 
 0.916.026.81
+d)
 
 Landwirtschaft
+
+Für die Kennzeichnung gilt die Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom 26. Mai 2003 (ABl. L 146 vom
+13.6.2003, S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 590/2006
+der Kommission vom 12. April 2006 (ABl. L 104 vom 13.4.2006, S. 8). Es
+ist der Ausweis gemäss der Entscheidung 2003/803/EG der Kommission
+(ABl. L 312 vom 27.11.2003, S. 1) zu verwenden. Die Gültigkeit der Tollwutimpfung bzw. der Auffrischungsimpfung wird nach den Empfehlungen
+des Herstellungslabors anerkannt, wie dies in Artikel 5 der Verordnung (EG)
+Nr. 998/2003 und der Entscheidung 2005/91/EG der Kommission (ABl.
+L 31 vom 4.2.2005, S. 61) vorgesehen ist.
 
 7. Sendungen von Sperma, Eizellen und Embryonen von Schafen und Ziegen im
 Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und der
-Schweiz führen Veterinärbescheinigungen gemäss der Entscheidung 95/388/EG mit.
+Schweiz müssen Veterinärbescheinigungen gemäss der Entscheidung 95/388/EG,
+zuletzt geändert durch die Entscheidung 2005/43/EG der Kommission vom
+30. Dezember 2004 (ABl. L 20 vom 22.1.2005, S. 34), mitführen.
 8. Sendungen von Equidensperma im Handel zwischen den Mitgliedstaaten der
-Europäischen Gemeinschaft und der Schweiz führen Veterinärbescheinigungen
-gemäss der Entscheidung 95/307/EG mit.
+Europäischen Gemeinschaft und der Schweiz müssen Veterinärbescheinigungen
+gemäss der Entscheidung 95/307/EG mitführen.
 9. Sendungen von Eizellen und Embryonen von Equiden im Handel zwischen den
-Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz führen Veterinärbescheinigungen gemäss der Entscheidung 95/294/EG mit.
+Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz müssen Veterinärbescheinigungen gemäss der Entscheidung 95/294/EG mitführen.
 10. Sendungen von Eizellen und Embryonen von Schweinen im Handel zwischen
-den Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz führen Bescheinigungen gemäss der Entscheidung 95/483/EG mit.
-11. Die Informationen gemäss Artikel 24 Absatz 2 der Richtlinie 92/65/EWG
+den Mitgliedstaaten der Europäischen Gemeinschaft und der Schweiz müssen
+Bescheinigungen gemäss der Entscheidung 95/483/EG mitführen.
+11. Sendungen von Bienenvölkern (Bienenstöcke oder Königinnen mit Arbeiterinnen) im Handel zwischen den Mitgliedstaaten der Europäischen Gemeinschaft und
+der Schweiz müssen Gesundheitsbescheinigungen gemäss Anhang E Teil 2 der
+Richtlinie 92/65/EWG mitführen.
+12. Sendungen von Tieren, Sperma, Embryonen und Eizellen, die aus gemäss
+Anhang C der Richtlinie 92/65/EWG zugelassenen Einrichtungen, Instituten oder
+Zentren stammen, im Handel zwischen den Mitgliedstaaten der Europäischen
+Gemeinschaft und der Schweiz müssen Gesundheitsbescheinigungen gemäss
+Anhang E Teil 3 der Richtlinie 92/65/EWG mitführen.
+13. Die Informationen gemäss Artikel 24 Absatz 2 der Richtlinie 92/65/EWG
 werden dem Gemischten Veterinärausschuss mitgeteilt.
-12. Für den Handel mit den lebenden Tieren gemäss Nummer 1 zwischen der Europäischen Gemeinschaft und der Schweiz gelten sinngemäss die Bescheinigungen
-gemäss Anhang E Teile 2 und 3 der Richtlinie 92/65/EWG.
-13. Den Tieren im Sinne des Artikels 2 Buchstabe b) der Richtlinie 92/65/EG, die in
-einer zugelassenen Einrichtung unter Quarantäne gestellt wurden und Gegenstand
-des Handels zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz sind,
-müssen Gesundheitsbescheinigungen gemäss den in der Richtlinie 92/65/EG vorgesehenen Mustern beigefügt sein.
 
-312
+320
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-Anlage 348
+Anlage 351
 
-Einfuhr lebender Tiere und bestimmter tierischer Erzeugnisse
+Einfuhr lebender Tiere und deren Sperma, Eier und Embryonen
 aus Drittländern
 I. Europäische Gemeinschaft – Rechtsvorschriften
-A. Rinder, Schweine, Schafe und Ziegen
-Richtlinie 72/462/EWG des Rates vom 12. Dezember 1972 zur Regelung tierseuchenrechtlicher und gesundheitlicher Fragen bei der Einfuhr von Rindern, Schweinen, Schafen und Ziegen, von frischem Fleisch oder von Fleischerzeugnissen aus
-Drittländern (ABl. L 302 vom 31.12.1972, S. 28), zuletzt geändert durch die Richtlinie 2004/68/EG des Rates (ABl. L 139 vom 30.4.2004, S. 320).
+A. Huftiere mit Ausnahme von Equiden
+Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter lebender Huftiere in
+bzw. durch die Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und
+92/65/EWG und zur Aufhebung der Richtlinie 72/462/EWG (ABl. L 139 vom
+30.4.2004, S. 320).
+
 B. Equiden
 Richtlinie 90/426/EWG des Rates vom 26. Juni 1990 zur Festlegung der tierseuchenrechtlichen Vorschriften für das Verbringen von Equiden und für ihre Einfuhr
 aus Drittländern (ABl. L 224 vom 18.8.1990, S. 42), zuletzt geändert durch die
-Richtlinie 2004/68/EG des Rates (ABl. L 139 vom 30.4.2004, S. 320).
+Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter lebender Huftiere in
+bzw. durch die Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und
+92/65/EWG und zur Aufhebung der Richtlinie 72/462/EWG (ABl. L 139 vom
+30.4.2004, S. 320).
+
 C. Geflügel und Bruteier
-Richtlinie 90/539/EG des Rates vom 15. Oktober 1990 über die tierseuchenrechtlichen Bedingungen für den innergemeinschaftlichen Handel mit Geflügel und
+Richtlinie 90/539/EWG des Rates vom 15. Oktober 1990 über die tierseuchenrechtlichen Bedingungen für den innergemeinschaftlichen Handel mit Geflügel und
 Bruteiern für ihre Einfuhr aus Drittländern (ABl. L 303 vom 31.10.1990, S. 6),
-zuletzt geändert durch die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland,
-der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge (ABl. L 236 vom 23.9.2003,
-S. 381).
-D. Tiere der Aquakultur
-Richtlinie 91/67/EWG des Rates vom 28. Januar 1991 betreffend die tierseuchenrechtlichen Vorschriften für die Vermarktung von Tieren und anderen Erzeugnissen
-der Aquakultur (ABl. L 46 vom 19.2.1991, S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates (ABl. L 122 vom 16.5.2003, S. 1).
-E. Muscheln
-Richtlinie 91/492/EWG des Rates vom 15. Juli 1991 zur Festlegung von Hygienevorschriften für die Erzeugung und Vermarktung lebender Muscheln (ABl. L 268
-vom 24.9.1991, S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des
-Rates (ABl. L 122 vom 16.5.2003, S. 1).
-48
+zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates vom 14. April
+2003 zur Anpassung der Bestimmungen über die Ausschüsse zur Unterstützung der
+Kommission bei der Ausübung von deren Durchführungsbefugnissen, die in nach
+dem Konsultationsverfahren (qualifizierte Mehrheit) erlassenen Rechtsakten des
+Rates vorgesehen sind, an den Beschluss 1999/468/EG (ABl. L 122 vom 16.5.2003,
+S. 1).
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
-vom 9. Dez. 2004 (AS 2006 675).
+51
 
-313
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
+vom 1. Dez. 2006 (AS 2007 4221).
+
+321
 
 0.916.026.81
 
 Landwirtschaft
 
-F. Rinderembryonen
-Richtlinie 89/556/EWG des Rates vom 25. September 1989 über viehseuchenrechtliche Fragen beim innergemeinschaftlichen Handel mit Embryonen von Hausrindern
-und bei ihrer Einfuhr aus Drittländern (ABl. L 302 vom 19.10.1989, S. 1), zuletzt
-geändert durch die Verordnung (EG) Nr. 806/2003 des Rates (ABl. L 122 vom
-16.5.2003, S. 1).
-G. Rindersperma
-Richtlinie 88/407/EWG des Rates vom 14. Juni 1988 zur Festlegung der tierseuchenrechtlichen Anforderungen an den innergemeinschaftlichen Handelsverkehr mit
-gefrorenem Samen von Rindern und an dessen Einfuhr (ABl. L 194 vom 22.7.1988,
-S. 10), zuletzt geändert durch die Entscheidung 2004/101/EG der Kommission (ABl.
-L 30 vom 4.2.2004, S. 15).
-H. Schweinesperma
+D. Tiere der Aquakultur
+Richtlinie 91/67/EWG des Rates vom 28. Januar 1991 betreffend die tierseuchenrechtlichen Vorschriften für die Vermarktung von Tieren und anderen Erzeugnissen
+der Aquakultur (ABl. L 46 vom 19.2.1991, S.1), zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates vom 14. April 2003 zur Anpassung der Bestimmungen über die Ausschüsse zur Unterstützung der Kommission bei der Ausübung
+von deren Durchführungsbefugnissen, die in nach dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen Rechtsakten des Rates vorgesehen sind, an den
+Beschluss 1999/468/EG (ABl. L 122 vom 16.5.2003, S. 1).
+
+E. Rinderembryonen
+Richtlinie 89/556/EWG vom 25. September 1989 über viehseuchenrechtliche Fragen
+beim innergemeinschaftlichen Handel mit Embryonen von Hausrindern und ihrer
+Einfuhr aus Drittländern (ABl. L 302 vom 19.10.1989, S. 1), zuletzt geändert durch
+die Entscheidung 2006/60/EG der Kommission vom 2. Februar 2006 zur Änderung
+von Anhang C der Richtlinie 89/556/EWG des Rates hinsichtlich des Musters der
+Tiergesundheitsbescheinigung für den innergemeinschaftlichen Handel mit Embryonen von Hausrindern (ABl. L 31 vom 3.2.2006, S. 24).
+
+F. Rindersperma
+Richtlinie 88/407/EWG vom 14. Juni 1988 zur Festlegung der tierseuchenrechtlichen Anforderungen an den innergemeinschaftlichen Handelsverkehr mit gefrorenem Samen von Rindern und an dessen Einfuhr (ABl. L 194 vom 22.7.1988, S. 10),
+zuletzt geändert durch die Entscheidung 2006/16/EG vom 5. Januar 2006 zur Änderung von Anhang B der Richtlinie 88/407/EWG des Rates und von Anhang II der
+Entscheidung 2004/639/EG über die Einfuhrbedingungen für Rindersperma (ABl.
+L 11 vom 17.1.2006, S. 21).
+
+G. Schweinesperma
 Richtlinie 90/429/EWG des Rates vom 26. Juni 1990 zur Festlegung der tierseuchenrechtlichen Anforderungen an den innergemeinschaftlichen Handelsverkehr mit
 Samen von Schweinen und an dessen Einfuhr (ABl. L 224 vom 18.8.1990, S. 62),
-zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates (ABl. L 122
-vom 16.5.2003, S. 1).
-I. Andere lebende Tiere im Sinne der Sammelrichtlinie
-Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die tierseuchenrechtlichen
-Bedingungen für den Handel mit Tieren, Samen, Eizellen und Embryonen in der
-Gemeinschaft sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich
-nicht den spezifischen Gemeinschaftsregelungen nach Anhang A Abschnitt I der
-Richtlinie 90/425/EWG unterliegen (ABl. L 268 vom 14.9.1992, S. 54), zuletzt
-geändert durch die Richtlinie 2004/68/EG des Rates (ABl. L 139 vom 30.4.2004,
-S. 320).
+zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates vom 14. April
+2003 zur Anpassung der Bestimmungen über die Ausschüsse zur Unterstützung der
+Kommission bei der Ausübung von deren Durchführungsbefugnissen, die in nach
+dem Konsultationsverfahren (qualifizierte Mehrheit) erlassenen Rechtsakten des
+Rates vorgesehen sind, an den Beschluss 1999/468/EG (ABl. L 122 vom 16.5.2003,
+S. 1).
 
-II. Schweiz – Rechtsvorschriften
-Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und
-Tierprodukten (EDAV), zuletzt geändert am 23. Juni 2004 (SR 916.443.11).
-Für die Zwecke dieses Anhangs wird der Zoo Zürich für die Schweiz als zugelassenes Zentrum gemäss den Bestimmungen des Anhangs C der Richtlinie 92/65/EWG
-anerkannt.
-
-314
+322
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-III. Durchführungsvorschriften
-Im Allgemeinen wendet das Bundesamt für Veterinärwesen die unter Ziffer I dieser
-Anlage aufgelisteten Rechtsvorschriften an. Es kann jedoch strengere Massnahmen
-festlegen und zusätzliche Garantien verlangen. In diesem Falle und unbeschadet der
-Tatsache, dass diese Massnahmen unverzüglich durchgeführt werden können, tritt
-der Gemischte Veterinärausschuss zusammen, um über geeignete Massnahmen zur
-Klärung der Lage zu beraten. Sofern das Bundesamt für Veterinärwesen weniger
-strenge Massnahmen durchzuführen beabsichtigt, unterrichtet es die zuständigen
-Kommissionsdienststellen entsprechend. In diesem Falle tritt der Gemischte Veterinärausschuss zusammen, um über geeignete Massnahmen zur Klärung der Lage zu
-beraten. Die schweizerischen Behörden führen die geplanten Massnahmen nicht
-durch, solange die Lage nicht geklärt ist.
+H. Andere lebende Tiere
+1. Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die tierseuchenrechtlichen Bedingungen für den Handel mit Tieren, Samen, Eizellen und Embryonen in
+der Gemeinschaft sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen nach Anhang A Abschnitt I
+der Richtlinie 90/425/EWG unterliegen (ABl. L 268 vom 14.9.1991, S. 54), zuletzt
+geändert durch die Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur Festlegung der Veterinärbedingungen für die Einfuhr und die Durchfuhr bestimmter
+lebender Huftiere in bzw. durch die Gemeinschaft, zur Änderung der Richtlinien
+90/426/EWG und 92/65/EWG und zur Aufhebung der Richtlinie 72/462/EWG (ABl.
+L 139 vom 30.4.2004, S. 320).
+2. Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
+26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates
+(ABl. L 146 vom 13.6.2003, S. 1), zuletzt geändert durch die Verordnung (EG)
+Nr. 590/2006 der Kommission vom 12. April 2006 zur Änderung von Anhang II der
+Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates hinsichtlich der Liste von Ländern und Gebieten (ABl. L 4 vom 13.4.2006, S. 8).
 
-315
+II. Schweiz – Rechtsvorschriften
+Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und
+Tierprodukten (EDAV), (SR 916.443.11).
+Für die Zwecke dieses Anhangs wird der Zoo Zürich für die Schweiz als zugelassenes Zentrum gemäss den Bestimmungen des Anhangs C der Richtlinie 92/65/EWG
+anerkannt.
+
+III. Durchführungsvorschriften
+Das Bundesamt für Veterinärwesen wendet die unter Ziffer I dieser Anlage genannten Einfuhrbedingungen an. Es kann jedoch strengere Massnahmen festlegen und
+zusätzliche Garantien verlangen. Der Gemischte Veterinärausschuss tritt zusammen,
+um über geeignete Massnahmen zur Klärung der Lage zu beraten.
+
+323
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 449
+Anlage 452
 
-Tierzucht, einschliesslich Einfuhr von Zuchtmaterial
-aus Drittländern
+Tierzucht, einschliesslich Einfuhr aus Drittländern
 I. Europäische Gemeinschaft – Rechtsvorschriften
 A. Rinder
 Richtlinie 77/504/EWG des Rates vom 25. Juli 1977 über reinrassige Zuchtrinder
-(ABl. L 206 vom 12.8.1977, S. 8), zuletzt geändert durch die Verordnung (EG) Nr.
-807/2003 des Rates (ABl. L 122 vom 16.5.2003, S. 36).
+(ABl. L 206 vom 12.8.1977, S. 8), zuletzt geändert durch die Verordnung (EG)
+Nr. 807/2003 des Rates (ABl. L 122 vom 16.5.2003, S. 36).
+
 B. Schweine
 Richtlinie 88/661/EWG vom 19. Dezember 1988 über die tierzüchterischen Normen
 für Zuchtschweine (ABl. L 382 vom 31.12.1988, S. 36), zuletzt geändert durch die
 Verordnung (EG) Nr. 806/2003 des Rates (ABl. L 122 vom 16.5.2003, S. 1).
+
 C. Schafe und Ziegen
 Richtlinie 89/361/EWG des Rates vom 30. Mai 1989 über reinrassige Zuchtschafe
 und -ziegen (ABl. L 153 vom 6.6.1989, S. 30).
+
 D. Equiden
 a)
 
@@ -21575,39 +22050,40 @@ pferdesportlichen Veranstaltungen (ABl. L 224 vom 18.8.1990, S. 60).
 E. Reinrassige Zuchttiere
 Richtlinie 91/174/EWG des Rates vom 25. März 1991 über züchterische und genealogische Bedingungen für die Vermarktung reinrassiger Tiere und zur Änderung der
 Richtlinien 77/504/EWG und 90/425/EWG (ABl. L 85 vom 5.4.1991, S. 37).
-F. Einfuhr aus Drittländern
-Richtlinie 94/28/EG des Rates vom 23. Juni 1994 über die grundsätzlichen tierzüchterischen und genealogischen Bedingungen für die Einfuhr von Tieren, Sperma,
-Eizellen und Embryonen aus Drittländern und zur Änderung der Richtlinie
-77/504/EWG über reinrassige Zuchtrinder (ABl. L 178 vom 12.7.1994, S. 66).
 
-49
+52
 
-316
+324
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
-vom 9. Dez. 2004 (AS 2006 675).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
+vom 1. Dez. 2006 (AS 2007 4221).
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
+F. Einfuhr aus Drittländern
+Richtlinie 94/28/EG des Rates vom 23. Juni 1994 über die grundsätzlichen tierzüchterischen und genealogischen Bedingungen für die Einfuhr von Tieren, Sperma,
+Eizellen und Embryonen aus Drittländern und zur Änderung der Richtlinie
+77/504/EWG über reinrassige Zuchtrinder (ABl. L 178 vom 12.7.1994, S. 66).
+
 II. Schweiz – Rechtsvorschriften
-Verordnung vom 7. Dezember 1998 über die Tierzucht, zuletzt geändert am 26. November 2003 (SR 916.310).
+Verordnung vom 7. Dezember 1998 über die Tierzucht, zuletzt geändert am
+23. November 2005 (SR 916.310)
 
 III. Durchführungsvorschriften
 Unbeschadet der in den Anlagen 5 und 6 aufgeführten Vorschriften für Tierzuchtkontrollen verpflichten sich die schweizerischen Behörden, dafür Sorge zu tragen,
 dass die Schweiz bei ihren Einfuhren die Bestimmungen der Richtlinie 94/28/EG
 des Rates einhält.
-Bei Handelskonflikten wird auf Antrag einer der beiden Parteien der Gemischte
-Veterinärausschuss befasst.
+Bei Handelsschwierigkeiten wird auf Antrag einer der beiden Parteien der Gemischte Veterinärausschuss befasst.
 
-317
+325
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 550
+Anlage 553
 
 Kontrollen und Kontrollgebühren
 Kapitel 1
@@ -21640,18 +22116,19 @@ fest.
 II. Handelsvorschriften für Equiden
 Die Kontrollen im Handel zwischen der Europäischen Gemeinschaft und der
 Schweiz unterliegen den Vorschriften der Richtlinie 90/425/EWG des Rates vom
-26. Juni 1990 zur Regelung der veterinärrechtlichen und tierzüchterischen Kontrollen im innergemeinschaftlichen Handel mit lebenden Tieren und Erzeugnissen im
-50
+26. Juni 1990 zur Regelung der veterinärrechtlichen und tierzüchterischen Kontrol53
 
-318
+326
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
-vom 9. Dez. 2004 (AS 2006 675).
+vom 9. Dez. 2004 (AS 2006 675). Bereinigt gemäss Art. 2 des Beschlusses Nr. 1/2006
+des Gemischten Veterniärausschusses vom 1. Dez. 2006 (AS 2007 4221).
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
+len im innergemeinschaftlichen Handel mit lebenden Tieren und Erzeugnissen im
 Hinblick auf den Binnenmarkt (ABl. L 224 vom 18.8.1990, S. 29), zuletzt geändert
 durch die Richtlinie 2002/33/EG des Europäischen Parlaments und des Rates (ABl.
 L 315 vom 19.11.2002, S. 14).
@@ -21700,13 +22177,13 @@ Kanton Glarus
 Kanton Zug
 Kanton Freiburg
 Kanton Solothurn
-Kanton Basel-Stadt
-319
+327
 
 0.916.026.81
 
 Landwirtschaft
 
+Kanton Basel-Stadt
 Kanton Basel-Landschaft
 Kanton Schaffhausen
 Kanton Appenzell Ausserrhoden
@@ -21749,20 +22226,20 @@ erfüllen.
 6. Der Tierhalter muss:
 a)
 
+328
+
 schriftlich erklären, dass er ebenso wie jeder andere Tierhalter in einem Mitgliedstaat oder der Schweiz alle Massnahmen, die in Anwendung der Vorschriften dieses Anhangs getroffen werden, sowie alle anderen auf lokaler
 Ebene eingeführten Massnahmen anerkennt und berücksichtigt;
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 
 b)
 
 die in Anwendung dieses Anhangs anfallenden Kontrollkosten übernehmen;
 
-320
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
 c)
-
-0.916.026.81
 
 die von den amtlichen Stellen des Versandlandes oder des Bestimmungslandes vorgeschriebenen zollamtlichen oder tierärztlichen Kontrollen in jeder
 erdenklichen Weise unterstützen.
@@ -21824,11 +22301,11 @@ und der Schweiz vorgesehenen Gebühren nur einmal je Kalenderjahr erhoben.
 11. Muster der Gesundheitsbescheinigung für den Grenzweidegang oder den Tagesweidegang von Rindern und für ihre Rückkehr vom Grenzweidegang (normale
 oder verfrühte Rückkehr):
 
-321
+329
 
 0.916.026.81
 
-322
+330
 
 Landwirtschaft
 
@@ -21891,7 +22368,7 @@ transportfähig im Sinne der Richtlinie 91/628/EWG (5).
 A.9. Datum des Auftriebs (6): ................
 A.10. Voraussichtliches Datum des Abtriebs: ................
 
-323
+331
 
 0.916.026.81
 
@@ -21946,13 +22423,13 @@ Datum:.......................................................
 Unterschrift: ..............................................
 Stempel
 
-324
+332
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
 
-325
+333
 
 0.916.026.81
 
@@ -21985,7 +22462,7 @@ Dokumentenprüfung vor. Sie können in Verdachtsfällen andere erforderliche Kon
 B. Bei lebenden Tieren aus der Schweiz, die durch das Hoheitsgebiet der Gemeinschaft durchzuführen sind, nehmen die Gemeinschaftsbehörden lediglich eine Dokumentenprüfung vor. Sie können in Verdachtsfällen andere erforderliche Kontrollen durchführen. Die schweizerischen Behörden gewährleisten, dass diese Tiere
 von einer von den Behörden des ersten Bestimmungsdrittlands ausgestellten Rückübernahmebescheinigung begleitet sind.
 
-326
+334
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22060,7 +22537,7 @@ Strasse
 
 Bahn
 
-327
+335
 
 0.916.026.81
 
@@ -22128,7 +22605,7 @@ Richtlinie 91/496/EWG des Rates vom 15. Juli 1991 zur Festlegung von Grundregeln
 über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und
 der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge (ABl. L 236 vom 23.9.2003, S. 381).
 
-328
+336
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22169,7 +22646,7 @@ B. Besondere Durchführungsbestimmungen
 Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG fällt in den
 Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-329
+337
 
 0.916.026.81
 
@@ -22227,7 +22704,7 @@ vom 23.9.2003, S. 381)
 (AS 1999 2622), zuletzt geändert am
 20. November 2002 (AS 2002 4321)
 
-330
+338
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
@@ -22279,7 +22756,7 @@ Tieren und Tierprodukten (EDAV),
 zuletzt geändert am 23. Juni 2004
 (SR 916.443.11)
 
-331
+339
 
 0.916.026.81
 
@@ -22311,7 +22788,9 @@ Die Bestimmungen des Kapitels 1 Abschnitt VI und des Kapitels 2 dieser Anlage
 gelten sinngemäss.
 
 V. Gebühren
-A. Für die Kontrolle von lebenden Tieren aus Ländern, die nicht unter diesen Anhang fallen, verpflichten sich die schweizerischen Behörden, zumindest die in Anhang C Kapitel 2 der Richtlinie 96/43/EG vorgesehenen Gebühren zu erheben.
+A. Für die Kontrolle von lebenden Tieren aus Ländern, die nicht unter diesen Anhang fallen, verpflichten sich die schweizerischen Behörden, zumindest die in Kapitel VI der Verordnung (EG) Nr. 882/2004 vorgesehenen Gebühren für amtliche
+Kontrollen zu erheben, und zwar zu den Mindestsätzen, die im Anhang V jener
+Verordnung vorgesehen sind.
 B. Für lebende Tiere aus der Gemeinschaft oder aus der Schweiz, die zur Einfuhr in
 die Gemeinschaft oder die Schweiz bestimmt sind, werden folgende Gebühren
 erhoben:
@@ -22328,15 +22807,15 @@ Schlachttiere, die für den Baseler Schlachthof bestimmt sind,
 
 Tiere, die für das Zollausschlussgebiet von Livigno bestimmt sind,
 
-–
-
-Tiere, die für den Kanton Graubünden bestimmt sind,
-
-332
+340
 
 Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
+–
+
+Tiere, die für den Kanton Graubünden bestimmt sind,
 
 –
 
@@ -22369,58 +22848,33 @@ und demselben Transportmittel befördert wurde, von ein und demselben Versender
 verschickt wurde, aus ein und demselben Ausfuhrland bzw. Ausfuhrgebiet stammt
 und ein und dieselbe Bestimmung hat.
 
-333
-
-334
-
-52
-
-Im Rahmen dieser Anlage sowie angesichts der
-Entwicklung der Gemeinschaftsvorschriften in
-diesem Bereich (Durchführungsvorschriften) und
-der Gemeinschaftsvorschriften zur Kontrolle der
-Einfuhren aus Drittländern verpflichten sich die
-Schweizer Behörden, ihre Rechtsvorschriften
-anzupassen und zum Zwecke des Handels gleichwertige Vorschriften festzulegen. Die Schweizer
-Behörden haben in diesem Sinne Verordnungsentwürfe erarbeitet und in Konsultation gegeben.
-Die Vorschriften dieser Anlage werden im
-Gemischten Veterinärausschuss gemäss Kapitel III
-
-Sonderbedingungen
-
-Anlage 651
-
-Landwirtschaft
-
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses vom 9. Dez. 2004 (AS 2006 675). Bereinigt gemäss Art. 1 des
-Beschlusses Nr. 1/2005 des Gemischten Veterinärausschusses vom 21. Dez. 2005 (AS 2006 2077).
-Die Gleichwertigkeit der schweizerischen Hygienevorschriften für alle anderen zum Verzehr bestimmten tierischen Erzeugnisse als Kuhmilch und Kuhmilcherzeugnisse wird im Gemischten Veterinärausschuss hinsichtlich ihrer Anerkennung zu Handelszwecken nicht später als ein Jahr nach dem Inkrafttreten dieses
-Beschlusses überprüft (siehe Art. 2 des Beschlusses Nr. 1/2005 des Gemischten Veterinärausschusses vom 21. Dez. 2005 - AS 2006 2077).
-
-Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegen- ja
-stände (Lebensmittelgesetz), zuletzt geändert am 18. Juni 2004 (SR 817.0)
-mit Sonderbedingungen
-Tierschutzverordnung vom 27. Mai 1981 (TSchV), zuletzt geändert am
-27. Juni 2001 (SR 455.1)
-Verordnung vom 1. März 1995 über die Ausbildung der Kontrollorgane für
-die Fleischhygiene (VAFHy) (SR 817.191.54)
-Tierseuchenverordnung vom 27. Juni 1995 (TSV), zuletzt geändert am
-18. August 2004 (SR 916.401)
-Verordnung vom 23. November 2005 über die Primärproduktion
-(SR 916.020)
-
-51
+341
 
 Schweizer Normen
 
-Verordnungen
-(EG)
-Nr. 852/2004
-Nr. 853/2004
-Nr. 854/2004
-Nr. 882/2004
+342
 
-Gleichwertigkeit
+54
+
+Richtlinie 2002/99/EG
+
+Haus-Einhufer
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)1
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses vom 1. Dez. 2006 (AS 2007 4221).
+
+Verordnung (EG) Nr. 999/20011
+
+Richtlinie 64/432/EWG
+
+Haus-Huftiere
+
+1. Frischfleisch, auch Hackfleisch/Faschiertes, Fleischzubereitungen, Fleischerzeugnisse, nicht verarbeitete und ausgelassene Fette
+
+Tiergesundheit:
 
 EG-Normen
 
@@ -22428,227 +22882,661 @@ Handelsbedingungen
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 
-Kapitel 1
+Die Bestimmungen der Verordnung (EG) Nr. 853/2004 finden sinngemäss Anwendung.
+
+Zum Verzehr bestimmte tierische Erzeugnisse
+
+Kapitel I
 Sektoren, in denen die Gleichwertigkeit der Rechtsvorschriften beiderseitig anerkannt wird
-Erzeugnisse: Zum Verzehr bestimmte tierische Erzeugnisse52
 
 Tierische Erzeugnisse
 
-0.916.026.81
+Landwirtschaft
 
-335
+ja1
 
-Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) (SR 817.190)
-Lebensmittel- und Gebrauchsgegenständeverordnung vom
-23. November 2005 (LGV) (SR 817.02)
-Verordnung des EDI vom 23. November 2005 über den Vollzug
-der Lebensmittelgesetzgebung (SR 817.025.21)
-Verordnung des EVD vom 23. November 2005 über die Hygiene bei der
-Primärproduktion (SR 916.020.1)
-Hygieneverordnung des EDI vom 23. November 2005 (SR 817.024.1)
-Verordnung des EVD vom 23. November 2005 über die Hygiene beim
-Schlachten (VHyS) (SR 817.190.1)
-Verordnung des EDI vom 23. November 2005 über Lebensmittel tierischer
-Herkunft (V-LtH) (SR 817.022.108)
+Gleichwertigkeit
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
-
-der Anlage nicht später als ein Jahr nach dem
-Inkrafttreten dieser Änderung hinsichtlich der
-Anerkennung der Gleichwertigkeit aller anderen
-tierischen Erzeugnisse für den menschlichen
-Verzehr als Kuhmilch und Kuhmilcherzeugnisse
-überprüft.
-Solange die entsprechende Änderung dieser Anlage
-nicht erfolgt ist, fallen alle anderen tierischen
-Erzeugnisse als Kuhmilch und Kuhmilcherzeugnisse und nicht zum Verzehr bestimmte
-tierische Nebenprodukte, einschliesslich nicht zum
-Verzehr bestimmte Kuhmilch und Kuhmilcherzeugnisse, weiterhin in den Geltungsbereich von
-Kapitel II dieser Anlage.
+Anlage 654
 
 0.916.026.81
 
-Verordnungen
-(EG)
-Nr. 852/2004
-Nr. 853/2004
-Nr. 854/2004
-Nr. 882/2004
+Richtlinie 2002/99/EG
 
-Tiergesundheit
-− Rinder
+Hasentiere
 
-336
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
 
-Richtlinie
-64/432/EWG
+Richtlinie 2002/99/EG
 
-Tiergesundheit
-− Rinder
+Verordnung (EG) Nr. 999/2001
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Schweizer Normen
+
+343
+
+Geflügel
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Richtlinie 92/118/EWG
+
+Richtlinie 2002/99/EG
+
+4. Geflügelfrischfleisch, Fleischzubereitungen, Fleischerzeugnisse, Fette und ausgelassene Fette
+
+Jagdfederwild
+
+Andere
+Landsäugetiere
+
+Wild lebende
+Huftiere Hasentiere
+
+3. Wildfleisch, Fleischzubereitungen, Fleischerzeugnisse
+
+Richtlinie 92/118/EWG
+
+Zuchtlaufvögel
+
+Andere als die unter Richtlinie 64/432/EWG
+Punkt 1 genannten Richtlinie 92/118/EWG
+zur Zucht gehaltenen
+Richtlinie 2002/99/EG
+Landsäugetiere
+Verordnung (EG) Nr. 999/2001
+
+2. Zuchtwildfleisch, Fleischzubereitungen, Fleischerzeugnisse
 
 EG-Normen
 
 Handelsbedingungen
 
-Ja
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 ja
 
-Lebensmittel- und Gebrauchsgegenständeverordnung
-vom 23. November 2005 (LGV) (SR 817.02)
-Verordnung vom 23. November 2005 über
-die Qualitätssicherung und Qualitätskontrolle in der
-Milchwirtschaft (Milchqualitätsverordnung, MQV)
-(SR 916.351.0)
-Verordnung des EDI vom 23. November 2005
-über Lebensmittel tierischer Herkunft (V-LtH)
-(SR 817.022.108)
-Hygieneverordnung des EDI vom 23. November 2005
-(SR 817.024.1)
-Verordnung des EVD vom 23. November 2005
-über die Hygiene bei der Milchproduktion (VHyMP)
-(SR 916.351.021.1)
+ja
 
-Landwirtschaft
-
-Für den menschlichen Verzehr bestimmte Kuhmilch und
-Kuhmilcherzeugnisse, die zwischen den Mitgliedstaaten
-der Gemeinschaft und der Schweiz gehandelt werden,
-verkehren ausschliesslich unter denselben Bedingungen
-wie Kuhmilch und Kuhmilcherzeugnisse für den
-menschlichen Verzehr, die zwischen den Mitgliedstaaten
-der Gemeinschaft gehandelt werden.
-Die Schweizer Vorschriften und insbesondere die
-Verfahrensvorschriften für die Wärmebehandlung von
-Milch und Milcherzeugnissen und ihre Auswirkungen auf
-die Etikettierung gelten nicht für Erzeugnisse, die in
-einem Mitgliedstaat der Europäischen Union rechtmässig
-hergestellt und/oder vermarktet werden oder die in einem
-Unterzeichnerstaat des Europäischen Freihandelsabkommens (EFTA), der Vertragspartner des
-Abkommens über den Europäischen Wirtschaftsraums
-ist, rechtmässig hergestellt werden.
-Die Schweiz erstellt ein Verzeichnis zugelassener
-Betriebe im Sinne von Artikel 31 (Eintragung/Zulassung
-von Betrieben) der Verordnung (EG) Nr. 882/2004.
-
-Gleichwertigkeit Sonderbedingungen
-
-Tierseuchenverordnung vom 27. Juni 1995 (TSV),
-zuletzt geändert am 23. Juni 2004 (SR 916.401),
-insbesondere die Artikel 47, 61, 65, 101, 155, 163,
-169, 173, 177, 224 und 295.
-
-Schweizer Normen
-
-Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
-
-Kuhmilch und Kuhmilcherzeugnisse
-
-0.916.026.81
-
-0.916.026.81
-
-Fleischhygieneverordnung vom 1. März 1995
-(FHyV) (AS 1995 1666), zuletzt geändert am
-23. Juni 2004 (AS 2004 3079)
-Tierseuchenverordnung vom 27. Juni 1995
-(TSV), zuletzt geändert am 23. Juni 2004
-(SR 916.401)
-Verordnung vom 20. April 1988 über die
-Ein-, Durch- und Ausfuhr von Tieren und
-Tierprodukten (EDAV), zuletzt geändert am
-23. Juni 2004 (SR 916.443.11), insbesondere
-die Artikel 51, 64a, 76 und 77 (Anerkennung
-als Ausfuhrbetriebe, Bedingungen für die Einund Ausfuhr von tierischen Nebenprodukten)
-Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten
-(VTNP) (SR 916.441.22)
-
-Verordnung (EG) Nr. 1774/2002 des
-Europäischen Parlaments und des Rates vom
-3. Oktober 2002 mit Hygienevorschriften für
-nicht für den menschlichen Verzehr bestimmte
-tierische Nebenprodukte (ABl. L 273 vom
-10.10.2002, S. 1), zuletzt geändert durch die
-Verordnung (EG) Nr. 780/2004 der
-Kommission vom 26. April 2004 betreffend
-Übergangsregelungen gemäss der Verordnung
-(EG) Nr. 1774/2002 des Europäischen
-Parlaments und des Rates hinsichtlich der
-Einfuhr und Durchfuhr bestimmter Produkte
-aus Drittländern (ABl. L 123 vom 27.4.2004,
-S. 64)
-
-337
-
-Schweizer Normen
-
-EG-Normen
-
-Handelsbedingungen
-
-Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+ja
 
 ja
 
 Gleichwertigkeit
 
-Die Schweiz wendet bei ihren Einfuhren
-gemäss Artikel 29 der Verordnung (EG)
-Nr. 1774/2002 die gleichen Bestimmungen an
-wie in den Anhängen VII, VIII, X
-(Bescheinigungen) und XI (Länder) an.
-Der Handel mit Material der Kategorien 1 und
-2 ist untersagt, ausser für bestimmte technische
-Verwendungszwecke gemäss der Verordnung
-(EG) Nr. 1774/2002 (mit der Verordnung (EG)
-Nr. 878/2004 der Kommission festgelegte
-Übergangsbestimmungen).
-Material der Kategorie 3 im Handel zwischen
-den Mitgliedstaaten der Gemeinschaft und der
-Schweiz müssen gemäss den Artikeln 7 und 8
-der Verordnung (EG) Nr. 1774/2002 die in
-Anhang II Kapitel III vorgesehenen Handelspapiere und Veterinärbescheinigungen
-beigefügt sein.
-Die Schweiz erstellt gemäss Kapitel III der
-Verordnung (EG) Nr. 1774/2002 die Liste ihrer
-entsprechenden Betriebe.
+0.916.026.81
 
+EG-Normen
+
+Handelsbedingungen
+
+Richtlinie 92/118/EWG
+
+Richtlinie 2002/99/EG
+
+Schafe und Ziegen
+
+Schweine
+
+344
+
+Richtlinie 2002/99/EG
+
+Andere zur Zucht
+gehaltenen oder
+wild lebende
+Landsäugetiere
+
+Geflügel, Laufvögel
+und Wildgeflügel
+
+Richtlinie 92/118/EWG
+
+Haus-Einhufer
+
+Verordnung (EG) Nr. 999/20011
+
+Richtlinie 64/432/EWG
+
+Haus-Huftiere
+
+6. Knochen und Knochenerzeugnisse
+
+Verordnung (EG) Nr. 999/20011
+
+Richtlinie 64/432/EWG
+
+Rinder
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)1
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)1
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Schweizer Normen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+5. Mägen, Blasen und Därme
+
+Landwirtschaft
+
+ja1
+
+ja1
+
+Gleichwertigkeit
+
+0.916.026.81
+
+Richtlinie 2002/99/EG
+
+Andere zur Zucht
+gehaltenen oder
+wild lebende
+Landsäugetiere
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)1
+
+Verordnung (EG) Nr. 999/20011
+
+345
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)1
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Schweizer Normen
+
+Richtlinie 2002/99/EG
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Richtlinie 64/432/EWG
+
+Richtlinie 2002/99/EG
+
+9. Milch und Milcherzeugnisse
+
+8. Gelatine und Kollagen
+
+Geflügel, Laufvögel
+und Wildgeflügel
+
+Richtlinie 92/118/EWG
+
+Haus-Einhufer
+
+Verordnung (EG) Nr. 999/20011
+
+Richtlinie 64/432/EWG
+
+Haus-Huftiere
+
+7. Verarbeitete tierische Proteine, Blut und Blutprodukte
+
+EG-Normen
+
+Handelsbedingungen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+ja
+
+ja1
+
+ja1
+
+Gleichwertigkeit
+
+0.916.026.81
+
+EG-Normen
+
+Handelsbedingungen
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Richtlinie 2002/99/EG
+
+346
+
+12. Honig
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Richtlinie 93/53/EWG
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+Richtlinie 92/118/EWG
+
+Richtlinie 2002/99/EG
+
+Richtlinie 2002/99/EG
+
+Richtlinie 95/70/EG
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Richtlinie 91/67/EWG
+
+11. Fischereierzeugnisse, Muscheln, Stachelhäuter, Manteltiere und Meeresschnecken
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Richtlinie 90/539/EWG
+
+Schweizer Normen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+10. Eier und Eierzeugnisse
+
+Landwirtschaft
+
+ja
+
+ja
+
+ja
+
+Gleichwertigkeit
+
+0.916.026.81
+
+347
+
+1
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
+
+ja
+
+Gleichwertigkeit
+
+0.916.026.81
+
+Die Anerkennung der Übereinstimmung der Rechtsvorschriften im Bereich der TSE-Überwachung bei Schafen und Ziegen wird vom Gemeinsamen Veterinärausschuss erneut geprüft.
+
+Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
+
+Richtlinie 2002/99/EG
+
+Schweizer Normen
+
+Richtlinie 92/118/EWG
+
+13. Schnecken und Froschschenkel
+
+EG-Normen
+
+Handelsbedingungen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+348
+
+Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments
+und des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum mensch-
+
+Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments
+und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139
+vom 30.4.2004, S. 55)
+
+Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments
+und des Rates vom 29. April 2004 über Lebensmittelhygiene
+(ABl. L 139 vom 30.4.2004, S. 1)
+
+Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
+und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1),
+zuletzt geändert durch die Verordnung (EG) Nr. 688/2006 der
+Kommission vom 4. Mai 2006 zur Änderung der Anhänge III
+und XI der Verordnung (EG) Nr. 999/2001 des Europäischen
+Parlaments und des Rates hinsichtlich der Überwachung transmissibler spongiformer Enzephalopathien und spezifizierten
+Risikomaterials von Rindern in Schweden (ABl. L 120 vom
+5.5.2006, S. 10)
+
+Öffentliche Gesundheit
+
+EG-Normen
+
+Handelsbedingungen
+
+Verordnung des EDI vom 23. November 2005 über den Vollzug
+der Lebensmittelgesetzgebung (SR 817.025.21)
+
+Lebensmittel– und Gebrauchsgegenständeverordnung (LGV)
+vom 23. November 2005 (SR 817.02)
+
+Verordnung vom 23. November 2005 über das Schlachten und
+die Fleischkontrolle (VSFK) (SR 817.190)
+
+Verordnung vom 23. November 2005 über die Primärproduktion
+(VPrP) (SR 916.020)
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV), zuletzt geändert am 23.11.05 (SR 916.401)
+
+Verordnung vom 1. März 1995 über die Ausbildung der
+Kontrollorgane für die Fleischhygiene (VAFHy), zuletzt
+geändert am 23. November 2005 (SR 817.191.54)
+
+Tierschutzverordnung vom 27. Mai 1981 (TSchV), zuletzt
+geändert am 12. April 2006 (SR 455.1)
+
+Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und
+Gebrauchsgegenstände (Lebensmittelgesetz, LMG), zuletzt
+geändert am 16. Dezember 2005 (SR 817.0)
+
+Schweizer Normen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Landwirtschaft
+
+Ja, mit
 Sonderbedingungen
 
-Erzeugnisse: Nicht zum Verzehr bestimmte tierische Nebenprodukte, einschliesslich nicht zum Verzehr bestimmter Kuhmilch und
-Kuhmilcherzeugnisse
+Gleichwertigkeit
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abkommen mit der EG
+0.916.026.81
+
+Hygieneverordnung des EDI vom 23. November 2005 (HyV)
+(SR 817.024.1)
+
+Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments
+und des Rates vom 29. April 2004 überamtliche Kontrollen zur
+Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004, S. 1)
+
+349
+
+Verordnung (EG) Nr. 2074/2005 der Kommission vom
+5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des
+Europäischen Parlaments und des Rates fallende Erzeugnisse
+und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des
+Europäischen Parlaments und des Rates vorgesehenen amtlichen
+Kontrollen, zur Abweichung von der Verordnung (EG)
+Nr. 852/2004 des Europäischen Parlaments und des Rates und
+zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG)
+Nr. 854/2004 (ABl. L 338 vom 22.12.2005, S. 27)
+
+Verordnung (EG) Nr. 2073/2005 der Kommission vom
+15. November 2005 über mikrobiologische Kriterien für Lebensmittel (Text von Bedeutung für den EWR) (ABl. L 338 vom
+22.12.2005, S. 1)
+
+Verordnung des EVD vom 23. November 2005 über die Hygiene
+bei der Primärproduktion (VHyPrP) (SR 916.020.1)
+
+lichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs
+(ABl. L 139 vom 30.4.2004, S. 206)
+
+Verordnung des EDI vom 23. November 2005 über Lebensmittel
+tierischer Herkunft (SR 817.022.108)
+
+Verordnung des EVD vom 23. November 2005 über die Hygiene
+beim Schlachten (VHyS) (SR 817.190.1)
+
+Schweizer Normen
+
+EG-Normen
+
+Handelsbedingungen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Gleichwertigkeit
+
+0.916.026.81
+
+350
+
+Verordnung (EG) Nr. 2075/2005 der Kommission vom
+5. Dezember 2005 mit spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen (ABl. L 338 vom
+22.12.2005, S. 60)
+
+EG-Normen
+
+Handelsbedingungen
+Schweizer Normen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Landwirtschaft
+
+Gleichwertigkeit
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Sonderbedingungen
+(1) Für den menschlichen Verzehr bestimmte tierische Erzeugnisse, die zwischen
+den Mitgliedstaaten der Gemeinschaft und der Schweiz gehandelt werden, verkehren
+ausschliesslich unter denselben Bedingungen wie tierische Erzeugnisse für den
+menschlichen Verzehr, die zwischen den Mitgliedstaaten der Gemeinschaft gehandelt werden. Diesen Produkten müssen gegebenenfalls die Gesundheitsbescheinigungen beigefügt sein, die für den Handel zwischen den Mitgliedstaaten der
+Gemeinschaft vorgeschrieben oder in diesem Anhang festgelegt und im System
+TRACES verfügbar sind.
+(2) Die Schweiz erstellt ein Verzeichnis zugelassener Betriebe im Sinne von Artikel 31 (Eintragung/Zulassung von Betrieben) der Verordnung (EG) Nr. 882/2004.
+(3) Die Schweiz wendet bei Einfuhren die gleichen Bestimmungen an wie diejenigen, die in der Gemeinschaft gelten.
+(4) Die Schweizer Behörden können keinen Gebrauch von der Ausnahme für die
+Untersuchung auf Trichinen machen, die in Artikel 3 Absatz 2 der Verordnung (EG)
+Nr. 2075/2005 vorgesehen ist. Wollen sie dies dennoch tun, teilen die Schweizer
+Behörden der Kommission schriftlich mit, in welchen Regionen das Trichinenrisiko
+bei Hausschweinen offiziell vernachlässigbar gering ist. Die Mitgliedstaaten der
+Gemeinschaft können innerhalb von drei Monaten ab dem Eingang einer solchen
+Notifizierung der Kommission eine schriftliche Stellungnahme übermitteln. Erheben
+die Kommission und die Mitgliedstaaten keine Einwände, so wird die Region als
+Region mit vernachlässigbarem Trichinenrisiko anerkannt und Hausschweine aus
+dieser Region sind von der Untersuchung auf Trichinen zum Zeitpunkt der Schlachtung ausgenommen. Artikel 3 Absatz 3 der Verordnung (EG) Nr. 2075/2005 gilt
+sinngemäss.
+(5) Bei der Trichinenuntersuchung verwendet die Schweiz die in Anhang I Kapitel I
+und II der Verordnung (EG) Nr. 2075/2005 beschriebenen Nachweismethoden. Die
+in Anhang I Kapitel III der Verordnung (EG) Nr. 2075/2005 beschriebene Trichinoskopiemethode findet keine Anwendung.
+(6) Die Schweizer Behördenkönnen bei Schlachtkörpern oder Fleisch von Hausschweinen, die zur Mast und Schlachtung in kleinen Schlachtbetrieben gehalten
+werden, von der Trichinenuntersuchung absehen.
+Diese Bestimmung gilt bis zum 31. Dezember 2009.
+Gemäss Artikel 8 Paragraph 3a der Verordnung des EVD vom 23. November 2005
+über die Hygiene beim Schlachten (SR 817.190.1) und der Verordnung des EDI
+vom 23. November 2005 über Lebensmittel tierischer Herkunft (SR 817.022.108)
+sind die Schlachtkörper oder das Fleisch von Hausschweinen, die zur Mast und
+Schlachtung gehalten werden, sowie die von ihnen stammenden Fleischzubereitungen, Fleischerzeugnisse und verarbeiteten Fleischerzeugnisse mit dem besonderen
+Genusstauglichkeitskennzeichen zu versehen, das dem Muster in Anhang 9 Paragraph 2 der Verordnung des EVD vom 23. November 2005 über die Hygiene beim
+Schlachten (SR 817.190.1) genügt. Diese Produkte dürfen gemäss den Artikeln 9a
+und 14a der Verordnung des EDI vom 23. November 2005 über Lebensmittel tieri-
+
+351
 
 0.916.026.81
 
 Landwirtschaft
 
+scher Herkunft (SR 817.022.108) nicht in den Handel zwischen den Mitgliedstaaten
+der Gemeinschaft und der Schweiz gelangen.
+(7) Schlachtkörper oder Fleisch von Hausschweinen, die zur Mast und Schlachtung
+gehalten werden, und wofür folgende Herkunft nachgewiesen werden kann:
+–
+
+aus einem Betrieb, der von der zuständigen Behörde der Mitgliedstaaten der
+Gemeinschaft als trichinenfrei anerkannt wurde;
+
+–
+
+aus Regionen, in denen das Trichinenrisiko bei Hausschweinen amtlich als
+vernachlässigbar anerkannt ist;
+
+und wofür gemäss Artikel 3 der Verordnung (EG) Nr. 2075/2005 keine Trichinenuntersuchung durchgeführt wurde, können unter denselben Bedingungen zwischen
+den Mitgliedstaaten der Gemeinschaft und der Schweiz gehandelt werden, wie sie
+für den Handel zwischen den Mitgliedstaaten der Gemeinschaft gelten.
+(8) Nach Artikel 2 der Hygieneverordnung (SR 817.024.1) können die zuständigen
+Schweizer Behörden in besonderen Fällen Anpassungen an die Artikel 8, 10 und 14
+der Hygieneverordnung (SR 817.024.1) vorsehen:
+a)
+
+um den Bedürfnissen von Betrieben in Bergregionen zu entsprechen, die im
+Anhang des Bundesgesetzes vom 21. März 1997 über Investitionshilfe für
+Berggebiete verzeichnet sind.
+Die zuständigen Schweizer Behörden verpflichten sich, der Kommission
+diese Änderungen schriftlich zu melden. Diese Meldung umfasst:
+– eine ausführliche Darstellung der Bestimmungen, die nach Auffassung
+der zuständigen Schweizer Behörden geändert werden müssen und eine
+Beschreibung der Art der geplanten Änderung;
+– eine Beschreibung der betreffenden Lebensmittel und Unternehmen;
+– eine Erläuterung der Gründe für die Anpassung (gegebenenfalls mit
+einer Zusammenfassung der durchgeführten Risikoanalyse und der
+Angabe aller Massnahmen, mit denen sichergestellt wird, dass die
+Anpassung nicht die Ziele der Hygieneverordnung (SR 817.024.1)
+gefährdet,
+– etwaige andere massgebliche Informationen.
+Die Kommission und die Mitgliedstaaten verfügen über eine Frist von drei
+Monaten ab dem Empfang der Meldung, um schriftliche Bemerkungen zu
+übermitteln. Erforderlichenfalls tritt der Gemischte Veterinärausschuss
+zusammen;
+
+b)
+
+um der Herstellung von Lebensmitteln gerecht zu werden, die traditionelle
+Merkmale aufweisen.
+Die zuständigen Schweizer Behörden verpflichten sich, der Kommission
+diese Änderungen spätestens zwölf Monate nach der Gewährung der Ausnahmen einzeln oder gesammelt schriftlich zu melden. Jede Meldung
+umfasst:
+
+352
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+–
+–
+–
+
+0.916.026.81
+
+eine Kurzbeschreibung der geänderten Vorschriften;
+eine Beschreibung der betreffenden Lebensmittel und Unternehmen
+und
+etwaige andere massgebliche Informationen.
+
+(9) Die Kommission unterrichtet die Schweiz über die Ausnahmen und Änderungen, die in den Mitgliedstaaten der Gemeinschaft gemäss Artikel 13 der Verordnung
+(EG) Nr. 852/2004, Artikel 10 der Verordnung (EG) Nr. 852/2003, Artikel 13 der
+Verordnung (EG) Nr. 854/2003 und Artikel 7 der Verordnung (EG) Nr. 2074/2005
+angewandt werden.
+(10) Bis die Rechtsvorschriften der Gemeinschaft und der Schweiz im Hinblick auf
+spezifiziertes Risikomaterial angeglichen sind, verpflichtet sich die Schweiz, im
+Wege interner technischer Weisung dafür zu sorgen, dass keine Schlachtkörper von
+weniger als 24 Monate alten Rindern mit Spinalknochen oder daraus hergestellte
+Produkte in den Handel mit den Mitgliedstaaten der Gemeinschaft gelangen.
+
+353
+
+354
+
+Verordnung vom 23. November 2005 über das Schlachten
+und die Fleischkontrolle (VSFK) (SR 817.190)
+
+Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
+und des Rates vom 3. Oktober 2002 mit Hygienevorschriften für
+nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. L 273 vom 10.10.2002, S. 1), zuletzt geändert
+durch die Verordnung (EG) Nr. 208/2006 der Kommission vom
+7. Februar 2006 zur Änderung der Anhänge VI und VIII der
+Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments
+und des Rates hinsichtlich der Verarbeitungsstandards für Biogas- und Kompostieranlagen sowie der Bestimmungen über
+Gülle (ABl. L 36 vom 8.2.2006, S. 25).
+
+Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP), zuletzt geändert am
+22. Juni 2005 (SR 916.441.22)
+
+Verordnung vom 20. April 1988 über die Ein-, Durch- und
+Ausfuhr von Tieren und Tierprodukten (EDAV)
+
+Tierseuchenverordnung vom 27. Juni 1995 (TSV), zuletzt
+geändert am 23. November 2005 (SR 916.401)
+
+Verordnung des EVD vom 23. November 2005 über die
+Hygiene beim Schlachten (VHyS) (SR 817.190.1)
+
+Schweizer Normen
+
+EG-Normen
+
+Handelsbedingungen
+
+Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
+
+Nicht zum Verzehr bestimmte tierische Nebenprodukte
+
+Landwirtschaft
+
+ja
+
+Gleichwertigkeit
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+Sonderbedingungen
+Die Schweiz wendet bei ihren Einfuhrengemäss Artikel 29 der Verordnung (EG)
+Nr. 1774/2002 die gleichen Bestimmungen an wie in den Anhängen VII, VIII, X
+(Bescheinigungen) und XI (Länder).
+Der Handel mit Material der Kategorien 1 und 2 ist untersagt, ausser für bestimmte
+technische Verwendungszwecke gemäss der Verordnung (EG) Nr. 1774/2002 (mit
+der Verordnung (EG) Nr. 878/2004 der Kommission festgelegte Übergangsbestimmungen).
+Material der Kategorie 3 im Handel zwischen den Mitgliedstaaten der Gemeinschaft
+und der Schweiz müssen gemäss den Artikeln 7 und 8 der Verordnung (EG)
+Nr. 1774/2002 die in Anhang II Kapitel III vorgesehenen Handelspapiere und Veterinärbescheinigungen beigefügt sein.
+Die Schweiz erstellt gemäss Kapitel III der Verordnung (EG) Nr. 1774/2002 ein
+Verzeichnis der entsprechenden Betriebe.
+
 Kapitel II
-Nicht unter Kapitel 1 fallende Sektoren
+Nicht unter Kapitel I fallende Sektoren
 I. Gemeinschaftsausfuhren in die Schweiz
-Diese Ausfuhren unterliegen den Vorschriften für den innergemeinschaftlichen Handel. Die zuständigen Behörden bescheinigen jedoch in jedem Fall, dass die Ausfuhrbedingungen erfüllt sind. Diese Bescheinigung liegt der Ausfuhrsendung bei.
+Diese Ausfuhren unterliegen den Vorschriften für den innergemeinschaftlichen
+Handel. Die zuständigen Behörden bescheinigen jedoch in jedem Fall, dass die
+Ausfuhrbedingungen erfüllt sind. Diese Bescheinigung liegt der Ausfuhrsendung
+bei.
 Erforderlichenfalls werden die Bescheinigungsmuster im Gemischten Veterinärausschuss geprüft.
 
 II. Schweizer Ausfuhren in die Gemeinschaft
 Diese Ausfuhren erfolgen nach den einschlägigen Gemeinschaftsvorschriften. Die
 entsprechenden Bescheinigungsmuster werden im Gemischten Veterinärausschuss
 geprüft.
-Bis zur Festlegung dieser Muster gelten die derzeit erforderlichen Bescheinigungen.
+Bis zur Festlegung dieser Mustergelten die derzeit vorgeschriebenen Bescheinigungen.
 
 Kapitel III
 Übergang eines Sektors von Kapitel II zu Kapitel I
 Sobald die Schweiz Vorschriften erlassen hat, die nach Auffassung der Schweiz den
-Gemeinschaftsvorschriften gleichwertig sind, wird die Frage des Übergangs von
-Kapitel II zu Kapitel I vom Gemischten Veterinärausschuss geprüft. Kapitel I dieser
-Anlage wird umgehend geändert, um den Ergebnissen dieser Prüfung Rechnung zu
-tragen.
-
-338
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+Gemeinschaftsvorschriftengleichwertig sind, wird diese Frage vom Gemischten
+Veterinärausschuss geprüft. Kapitel I dieser Anlage wird umgehend geändert, um
+den Ergebnissen dieser Prüfung Rechnung zu tragen.
+355
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 7
 
 Zuständige Behörden
@@ -22685,22 +23573,22 @@ der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich v
 die Europäische Kommission ist zuständig für die allgemeine Koordinierung, die Kontrollen/Prüfungen, die Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung
 der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
 
-339
+356
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 8
 
 Anpassung an regionale Bedingungen
 Keine
 
-340
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+357
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 9
 
 Leitlinien für die Prüfverfahren
@@ -22770,13 +23658,13 @@ sollen, muss nicht im Voraus festgelegt werden;
 vorbehaltlich der Bestimmungen über die Informationsfreiheit unterliegt der
 Prüfer der Geheimhaltungspflicht; Interessenskonflikte sind zu vermeiden;
 
-341
+358
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 2.7
 
-Landwirtschaft
+0.916.026.81
 
 Einhaltung der Vorschriften für Hygiene und Sicherheit am Arbeitsplatz
 sowie Wahrung der Rechte des Unternehmers.
@@ -22826,11 +23714,11 @@ Rechnung zu tragen ist, die für die betreffenden Tiere oder Erzeugnisse von
 Belang sind. Diese Massnahme kann auch eine Prüfung der einschlägigen
 Kontroll- und Bescheinigungsregister und -unterlagen beinhalten.
 
-342
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+359
 
 0.916.026.81
+
+Landwirtschaft
 
 4.3
 
@@ -22881,79 +23769,347 @@ sollten möglichst klar und präzise formuliert sein, um Missverständisse zu
 vermeiden.
 Die geprüfte Stelle erstellt einen Aktionsplan, einschliesslich Zeitplan, zur
 Behebung der beanstandeten Mängel.
-343
 
-0.916.026.81
+360
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 7
 
-Landwirtschaft
+0.916.026.81
 
 Bericht
 Ein Entwurf des Prüfungsberichts wird der geprüften Stelle so bald wie
 möglich übermittelt. Diese wird gebeten, innerhalb eines Monats zu dem
 Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufgenommen.
 
-344
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-Anlage 10
-
-Grenzkontrollen und Kontrollgebühren
-A. Grenzkontrollen in Sektoren, in denen die Geichwertigkeit der
-Rechtsvorschriften gegenseitig anerkannt wird
-Art der Grenzkontrolle
-
-Kontrollsatz
-
-1. Dokumentenprüfung
-
-100 %
-
-2. Beschau
-– Milch und Milcherzeugnisse
-– tierische Abfälle
-
-1%
-1%
-
-B. Grenzkontrollen in nicht unter Abschnitt A fallenden Sektoren
-Art der Grenzkontrolle
-
-Kontrollsatz
-
-1. Dokumentenprüfung
-
-100 %
-
-2. Beschau
-
-max. 10 %
-
-C. Besondere Massnahmen
-1. Es wird Kenntnis genommen von Anhang 3 der Empfehlung Nr. 1/94 des Gemischten Ausschusses EG/Schweiz zu bestimmten veterinärrechtlichen Kontrollen
-und Formalitäten für Erzeugnisse tierischen Ursprungs und lebende Tiere. Die Frage
-wird so bald wie möglich im Gemischten Veterinärausschuss neu geprüft.
-2. Die Frage des französisch-schweizerischen Handels mit Fischereierzeugnissen
-aus dem Genfer See und des deutsch-schweizerischen Handels mit Fischereierzeugnissen aus dem Bodensee wird so bald wie möglich im Gemischten Veterinärausschuss geprüft.
-D. Kontrollgebühren
-1. In Sektoren, in denen die Gleichwertigkeit der Rechtsvorschriften gegenseitig
-anerkannt wird, werden folgende Gebühren erhoben:
-1,5 EUR/t, jedoch mindestens 30 EUR und höchstens 350 EUR je Partie.
-2. In allen anderen Sektoren werden folgende Gebühren erhoben:
-3,5 EUR/t, jedoch mindestens 30 EUR und höchstens 350 EUR je Partie.
-Die Bestimmungen dieses Abschnitts werden ein Jahr nach dem Inkrafttreten dieses
-Anhangs im Gemischten Veterinärausschuss geprüft.
-
-345
+361
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 1153
+Anlage 1055
+
+Grenzkontrollen und Kontrollgebühren
+Kapitel I
+A. Grenzkontrollen in Sektoren, in denen die Gleichwertigkeit der
+Rechtsvorschriften gegenseitig anerkannt wird
+Art der Grenzkontrolle
+
+1.
+2.
+
+Dokumentenprüfung
+Warenkontrollen
+
+Kontrollsatz
+
+100 %
+1%
+
+B. Grenzkontrollen in nicht unter Abschnitt A fallenden Sektoren
+Art der Grenzkontrolle
+
+1.
+2.
+
+Dokumentenprüfung
+Warenkontrollen
+
+Kontrollsatz
+
+100 %
+max. 10 %
+
+C. Besondere Massnahmen
+Der Anhang 3 der Empfehlung Nr. 1/94 des Gemischten Ausschusses EWGSchweiz über bestimmte Kontrollen und tiermedizinische Formalitäten bei Erzeugnissen tierischen Ursprungs und lebenden Tieren wird zur Kenntnis genommen. Die
+Frage wird zum nächstmöglichen Zeitpunkt im Gemischten Veterinärausschuss
+erneut geprüft.
+
+D. Kontrollgebühren
+1. In Sektoren, in denen die Gleichwertigkeit der Rechtsvorschriften gegenseitig
+anerkannt wird, werden folgende Gebühren erhoben:
+1,50 EUR/t, jedoch mindestens 30 EUR und höchstens 350 EUR je Partie.
+2. In allen anderen Sektoren werden folgende Gebühren erhoben:
+3,50 EUR/t, jedoch mindestens 30 EUR und höchstens 350 EUR je Partie.
+
+55
+
+362
+
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
+vom 1. Dez. 2006 (AS 2007 4221).
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+E. Vorschriften für tierische Erzeugnisse bei Durchfuhr
+durch das Hoheitsgebiet der Gemeinschaft oder der Schweiz
+1. Die tierischen Erzeugnisse aus der Schweiz, die über das Hoheitsgebiet der
+Europäischen Union befördert werden müssen, unterliegenden unter den Punkten A
+bzw. B genannten Kontrollen. Artikel 11 Punkt 2 c, d und e der Richtlinie 97/78/EG
+gilt nicht für die Erzeugnisse, bei denen die Gleichwertigkeit der Rechtsvorschriften
+gegenseitig anerkannt wird und die wieder aus dem Gebiet der Gemeinschaft ausgeführt werden, sofern es bei den Veterinärkontrollen gemäss der vorstehenden Ziffer A keine Beanstandungen gibt.
+2. Die tierischen Erzeugnisse aus der Europäischen Union, die über das Hoheitsgebiet der Schweiz befördert werden müssen, unterliegen den unter den Ziffern A
+bzw. B genannten Kontrollen.
+
+F. System TRACES
+1. Rechtsvorschriften
+Europäische Gemeinschaft
+
+Schweiz
+
+Entscheidung 2004/292/EG der Kommission zur Einführung des TRACESSystems und zur Änderung der Entscheidung 92/486/EWG (ABl. L 94
+vom 31.3.2004, S. 63), zuletzt geändert
+durch die Entscheidung 2005/ 515/EG
+der Kommission vom 14. Juli 2005 zur
+Änderung der Entscheidung
+2004/292/EG zur Einführung des
+TRACES-Systems und zur Änderung
+der Entscheidung 92/486/EWG
+(ABl. L 187 vom 19.7.2005, S. 29)
+
+Verordnung vom 20. April 1988 über
+die Ein-, Durch- und Ausfuhr von
+Tieren und Tierprodukten (EDAV),
+(SR 916.443.11)
+
+2. Besondere Durchführungsbestimmungen
+In Zusammenarbeit mit dem Bundesamt für Veterinärwesen bezieht die Kommission
+die Schweiz gemäss der Entscheidung 2004/292/EG der Kommission in das System
+TRACES ein.
+Artikel 3 der Entscheidung 2004/222/EG über die Erfassung der Gemeinsamen
+Veterinärdokumente für die Einfuhr im rechnergestützten System TRACES gilt
+nicht für die Erzeugnisse, bei denen die Gleichwertigkeit der Rechtsvorschriften
+gegenseitig anerkannt wird, mit Ausnahme derjenigen, die nach den Verfahren des
+Artikels 8, des Artikels 12 Absatz 4 und des Artikels 13 der Richtlinie 97/78/EG
+eingelassen werden und derjenigen, denen nach der Grenzkontrolle der Eingang
+verweigert wurde.
+363
+
+0.916.026.81
+
+Landwirtschaft
+
+Tierische Erzeugnisse in von beiden Seiten als gleichwertig anerkannten Sektoren,
+die zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz gehandelt
+werden, verkehren ausschliesslich unter denselben Bedingungen wie Erzeugnisse,
+die zwischen den Mitgliedstaaten der Gemeinschaft gehandelt werden. Diesen
+Erzeugnissen müssen gegebenenfalls die Gesundheitsbescheinigungen beigefügt
+sein, die für den Handel zwischen den Mitgliedstaaten der Gemeinschaft vorgeschrieben oder in diesem Anhang festgelegt und im System TRACES verfügbar
+sind.
+Der Gemischte Veterinärausschuss legt erforderlichenfalls Übergangsbestimmungen
+fest.
+
+Kapitel II
+Kontrollen bei Einfuhren aus Drittländern
+1. Rechtsvorschriften
+Die Kontrollen bei Einfuhren aus Drittländern werden nach den folgenden Bestimmungen durchgeführt:
+Europäische Gemeinschaft
+
+Schweiz
+
+1. Verordnung (EG) Nr. 136/2004 der
+Kommission vom 22. Januar 2004
+mit Verfahren für die Veterinärkontrollen von aus Drittländern eingeführten Erzeugnissen an den Grenzkontrollstellen der Gemeinschaft
+(ABl. L 21 vom 28.1.2004, S. 11)
+
+1. Verordnung vom 20. April 1988 über
+die Ein-, Durch- und Ausfuhr von
+Tieren und Tierprodukten (EDAV),
+(SR 916.443.11)
+
+2. Verordnung (EG) Nr. 745/2004 der
+Kommission vom 16. April 2004 mit
+Einfuhrvorschriften für Lebensmittel
+tierischen Ursprungs zum persönlichen Verbrauch (ABl. L 122 vom
+26.4.2004, S. 1)
+3. Verordnung (EG) Nr. 854/2004 des
+Europäischen Parlaments und des
+Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die
+amtliche Überwachung von zum
+menschlichen Verzehr bestimmten
+Erzeugnissen tierischen Ursprungs
+(ABl. L 139 vom 30.4.2004, S. 206)
+4. Verordnung (EG) Nr. 882/2004 des
+Europäischen Parlaments und des
+Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung
+364
+
+2. Bundesgesetz über Lebensmittel vom
+9. Oktober 1992 (LMG), zuletzt geändert am 18. Juni 2004 (SR 817.0)
+3. Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom
+23. November 2005 (SR 817.02)
+4. Verordnung vom 23. November
+2005 über den Vollzug der Lebensmittelgesetzgebung (SR 817.025.21)
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+Europäische Gemeinschaft
+
+0.916.026.81
+
+Schweiz
+
+der Einhaltung des Lebensmittelund Futtermittelrechts sowie der
+Bestimmungen über Tiergesundheit
+und Tierschutz (ABl. L 165 vom
+30.4.2004, S. 1)
+5. Richtlinie 97/78/EG des Rates vom
+18. Dezember 1997 zur Festlegung
+von Grundregeln für die Veterinärkontrollen von aus Drittländern in
+die Gemeinschaft eingeführten
+Erzeugnissen (ABl. L 24 vom
+30.1.1998, S. 9), zuletzt geändert
+durch die Verordnung (EG) Nr.
+882/2004 des Europäischen Parlaments und des Rates vom 29. April
+2004 über amtliche Kontrollen zur
+Überprüfung der Einhaltung des
+Lebensmittel- und Futtermittelrechts
+sowie der Bestimmungen über Tiergesundheit und Tierschutz
+(ABl. L 165 vom 30.4.2004, S. 1)
+6. Richtlinie 2002/99/EG des Rates
+vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen
+Vorschriften für das Herstellen, die
+Verarbeitung, den Vertrieb und die
+Einfuhr von Lebensmitteln tierischen
+Ursprungs (ABl. L 18 vom
+23.1.2003, S. 11)
+2. Durchführungsvorschriften
+Für die Zwecke der Durchführung des Artikels 6 der Richtlinie 97/78/EG sind
+folgende Grenzkontrollstellen zuständig: Flughafen Basel-Mülhausen, Flughafen
+Ferney-Voltaire/Genf und Flughafen Zürich. Spätere Änderungen fallen in den
+Zuständigkeitsbereich des Gemischten Veterinärausschusses.
+Die Kontrollen vor Ort insbesondere gemäss Artikel 23 der Richtlinie 97/78/EG und
+Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des
+Gemischten Veterinärausschusses.
+Die besondere Situation der Grenzkontrollstellen Flughafen Basel-Mülhausen und
+Flughafen Ferney-Voltaire/Genf wird vom Gemischten Veterinärausschuss spätestens ein Jahr nach Inkrafttreten dieser Anlage geprüft.
+
+365
+
+0.916.026.81
+
+Landwirtschaft
+
+Zur Durchführung der Richtlinie 97/78/CE bezieht die Kommission in Zusammenarbeit mit dem Bundesamt für Veterinärwesen die Schweiz gemäss der Entscheidung 2004/292/EG der Kommission in das System TRACES ein.
+Im Rahmen der Tätigkeiten gemäss der Richtlinie 97/78/EG erheben die Schweizer
+Behörden die Gebühren oder Abgaben für die amtlichen Kontrollen nach Kapitel VI
+der Verordnung (EG) Nr. 882/2004 in Höhe der in deren Anhang V vorgesehenen
+Mindestsätze.
+
+Kapitel III
+Bedingungen für die Einfuhr tierischer Erzeugnisse aus Drittländern
+1. Europäische Gemeinschaft – Rechtsvorschriften
+A. Vorschriften im Bereich der öffentlichen Gesundheit
+1. Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen
+hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und
+86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125
+vom 23.5.1996, S. 10), zuletzt geändert durch die Verordnung (EG) Nr. 882/2004
+des Europäischen Parlaments und des Rates vom 29. April 2004 über amtliche
+Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts
+sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom
+30.4.2004, S. 1).
+2. Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom
+22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter
+transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1),
+zuletzt geändert durch die Verordnung (EG) Nr. 688/2006 der Kommission vom
+4. Mai 2006 zur Änderung der Anhänge III und XI der Verordnung (EG)
+Nr. 999/2001 des Europäischen Parlaments und des Rates hinsichtlich der Überwachung transmissibler spongiformer Enzephalopathien und spezifizierten Risikomaterials von Rindern in Schweden (ABl. L 120 vom 5.5.2006, S. 10)
+3. Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates
+vom 17. November 2003 zur Bekämpfung von Salmonellen und bestimmten anderen
+durch Lebensmittel übertragbaren Zoonoseerregern (ABl. L 325 vom 12.12.2003,
+S. 1).
+4. Richtlinie 2004/41/EG des Europäischen Parlaments und des Rates vom 21. April
+2004 zur Aufhebung bestimmter Richtlinien über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das Inverkehrbringen von bestimmten, zum
+menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur
+Änderung der Richtlinien 89/662/EWG und 92/118/EWG des Rates und der Entscheidung 95/408/ EG des Rates (ABl. L 157 vom 30.4.2004, S. 33).
+5. Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen
+Ursprungs (ABl. L 139 vom 30.4.2004), zuletzt geändert durch die Verordnung
+366
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+
+(EG) Nr. 2076/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von
+Übergangsregelungen für die Durchführung der Verordnungen (EG) Nr. 853/2004,
+(EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des
+Rates sowie zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG)
+Nr. 854/2004 (ABl. L 338 vom 22.12.2005, S. 83).
+6. Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen
+Ursprungs (ABl. L 139 vom 30.4.2004), zuletzt geändert durch die Verordnung
+(EG) Nr. 2076/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von
+Übergangsregelungen für die Durchführung der Verordnungen (EG) Nr. 853/2004,
+(EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des
+Rates sowie zur Änderung der Verordnungen (EG)Nr. 853/2004 und (EG)
+Nr. 854/2004 (ABl. L 338 vom 22.12.2005, S. 83).
+B. Vorschriften im Bereich der Tiergesundheit
+1. Richtlinie 91/67/EWG des Rates vom 28. Januar 1991 betreffend die tierseuchenrechtlichen Vorschriften für die Vermarktung von Tieren und anderen Erzeugnissen
+der Aquakultur (ABl. L 46 vom 19.2.1991, S.1), zuletzt geändert durch die Verordnung (EG) Nr. 806/2003 des Rates vom 14. April 2003 zur Anpassung der Bestimmungen über die Ausschüsse zur Unterstützung der Kommission bei der Ausübung
+von deren Durchführungsbefugnissen, die in nach dem Konsultationsverfahren
+(qualifizierte Mehrheit) erlassenen Rechtsakten des Rates vorgesehen sind, anden
+Beschluss 1999/468/EG (ABl. L 122 vom 16.5.2003, S.1).
+2. Richtlinie 93/53/EWG des Rates vom 24. Juni 1993 zur Festlegung von Mindestmassnahmen der Gemeinschaft zur Bekämpfung bestimmter Fischseuchen (ABl.
+L 175 vom 19.7.1993, S. 23), zuletzt geändert durch die Akte über die Bedingungen
+des Beitritts der Tschechischen Republik, der Republik Estland, der Republik
+Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der
+Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen
+Republik und die Anpassungen der die Europäische Union begründenden Verträge –
+Anhang II: Liste nach Artikel 20 der Beitrittsakte – 6. Landwirtschaft – B. Veterinär- und Pflanzenschutzrecht – I. Veterinärrecht (ABl. L 236 vom 23.9.2003,
+S. 381)
+3. Richtlinie 92/118/EWG des Rates vom 17. Dezember 1992 über die tierseuchenrechtlichen und gesundheitlichen Bedingungen für den Handel mit Erzeugnissen
+tierischen Ursprungs in der Gemeinschaft sowie für ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht den spezifischen Gemeinschaftsregelungen
+nach Anhang A Kapitel I der Richtlinie 89/662/EWG und – in Bezug auf Krankheitserreger – der Richtlinie 90/425/ EWG unterliegen (ABl. L 62 vom 15.3.1993,
+S. 49), zuletzt geändert durch die Richtlinie 2004/41/EG des Europäischen Parlaments und des Rates vom 21. April 2004 zur Aufhebung bestimmter Richtlinien
+über Lebensmittelhygiene und Hygienevorschriften für die Herstellung und das
+Inverkehrbringen von bestimmten, zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs sowie zur Änderung der Richtlinien 89/662/EWG und
+
+367
+
+0.916.026.81
+
+Landwirtschaft
+
+92/118/EWG des Rates und der Entscheidung 95/408/EG des Rates (ABl. L 157
+vom 30.4.2004, S. 33).
+4. Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates vom
+22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter
+transmissibler spongiformer Enzephalopathien (ABl. L 147 vom 31.5.2001, S. 1),
+zuletzt geändert durch die Verordnung (EG) Nr. 688/2006 der Kommission vom
+4. Mai 2006 zur Änderung der Anhänge III und XI der Verordnung (EG)
+Nr. 999/2001 des Europäischen Parlaments und des Rates hinsichtlich der Überwachung transmissibler spongiformer Enzephalopathien und spezifizierten Risikomaterials von Rindern in Schweden (ABl. L 120 vom 5.5.2006, S. 10)
+5. Verordnung (EG) Nr. 1774/2002 des Europäischen Parlaments und des Rates
+vom 3. Oktober 2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. L 273 vom 10.10.2002, S. 1), zuletzt
+geändert durch die Verordnung (EG) Nr. 208/2006 der Kommission vom 7. Februar
+2006 zur Änderung der Anhänge VI und VIII der Verordnung (EG) Nr. 1774/2002
+des Europäischen Parlaments und des Rates hinsichtlich der Verarbeitungsstandards
+für Biogas- und Kompostieranlagen sowie der Bestimmungen über Gülle (ABl. L 36
+vom 8.2.2006, S. 25).
+6. Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von
+tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. L 18 vom
+23.1.2003, S. 11)
+2. Schweiz – Rechtsvorschriften
+Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und
+Tierprodukten (EDAV)
+3. Durchführungsvorschriften
+Das Bundesamt für Veterinärwesen wendet die unter Kapitel 3 Ziffer 1 dieser Anlage genannten Einfuhrbedingungen an. Es kann jedoch strengere Massnahmen festlegen und zusätzliche Garantien verlangen. Der Gemischte Veterinärausschuss tritt
+zusammen, um über geeignete Massnahmen zur Klärung der Lage zu beraten.
+
+Kapitel IV
+Schlussbestimmungen
+Die Bestimmungen dieser Anlage werden spätestens ein Jahr nach ihrem Inkrafttreten im Gemischten Veterinärausschuss überprüft.»
+
+368
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
+Anlage 1156
 
 Verbindungsstellen
 Für die Europäische Gemeinschaft
@@ -22990,16 +24146,16 @@ Schwarzenburgstrasse 161
 CH-3097 Liebefeld-Bern
 Telefon: (41-31) 323 81 03
 Telefax: (41-31) 323 82 27
-53
-
-346
+56
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Gemischten Veterniärausschusses
 vom 9. Dez. 2004 (AS 2006 675).
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+369
 
 0.916.026.81
+
+Landwirtschaft
 
 Schlussakte
 
@@ -23034,11 +24190,11 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-347
+370
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
@@ -23054,11 +24210,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-348
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+371
 
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinsame Erklärung
 zu den Bilateralen Abkommen zwischen den Mitgliedstaaten
@@ -23092,11 +24248,11 @@ Im Gegenzug wird die Schweiz im selben Zeitraum ihre Zugeständnisse von
 aufrechterhalten.
 Es gelten die Ursprungsregeln der nichtpräferentiellen Regelung.
 
-349
+372
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Gemeinsame Erklärung zur Verwaltung der Zollkontingente
 für den Fleischsektor durch die Schweiz
@@ -23133,21 +24289,20 @@ Anhang 4 schrittweise umgesetzt und alsbald auf möglichst viele in Anlage A die
 Erklärung aufgeführte Pflanzen, Pflanzenerzeugnisse und andere Gegenstände
 angewandt wird.
 
-350
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
-
-0.916.026.81
-
-Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
-Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
-
-351
+373
 
 0.916.026.81
 
 Landwirtschaft
 
+Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
+Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
+
+374
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 Anlage A
 
 Pflanzen, Pflanzenerzeugnisse und andere Gegenstände,
@@ -23166,7 +24321,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L54
+Prunus L57
 1.2
 
 Teile von Pflanzen, ausgenommen Früchte und Samen, jedoch
@@ -23194,15 +24349,15 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-54
-
-352
+57
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+375
 
 0.916.026.81
+
+Landwirtschaft
 
 2
 
@@ -23253,12 +24408,13 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-353
+376
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 2.3
 
-Landwirtschaft
+0.916.026.81
 
 Pflanzen, bewurzelt oder mit anhaftendem oder beigefügtem
 Kultursubstrat
@@ -23317,12 +24473,11 @@ Citrus L.
 Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
-
-354
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+377
 
 0.916.026.81
+
+Landwirtschaft
 
 Palma
 Poncirus Raf.
@@ -23380,12 +24535,13 @@ Populus L.
 Prunus L. (mit Ursprung in aussereuropäischen Ländern)
 Quercus L.
 
-355
+378
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
 7
 
-Landwirtschaft
+0.916.026.81
 
 Früchte (mit Ursprung in aussereuropäischen Ländern)
 
@@ -23448,11 +24604,11 @@ ex 4401 21
 4401 30
 ex 4430 20
 
-356
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+379
 
 0.916.026.81
+
+Landwirtschaft
 
 KN-Kode
 
@@ -23528,12 +24684,11 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-357
+380
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage B
 
 Rechtsvorschriften
@@ -23596,11 +24751,11 @@ Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
 Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
 Richtlinie 77/93/EWG des Rates vorzusehen
 
-358
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+381
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -23656,11 +24811,11 @@ vom 29. November 1996
 Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
 bakteriellen Ringfäule der Kartoffel
 
-359
+382
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -23702,11 +24857,12 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-360
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+383
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage C
 
 Für die Ausstellung des Pflanzenpasses zuständige
@@ -23752,9 +24908,12 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-361
+384
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
+
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
 Direction générale de l’Alimentation
 Sous-direction de la Protection des végétaux
@@ -23797,14 +24956,9 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-362
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+385
 
 0.916.026.81
-
 Department of Agriculture, Food and Forestry
 Plant Protection Service
 Agriculture House (7 West), Kildare Street
@@ -23819,12 +24973,13 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-363
-
-0.916.026.81
+386
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+
+0.916.026.81
 Anlage D
 
 Gebiete gemäss Artikel 4 und für sie geltende besondere
@@ -23876,11 +25031,11 @@ Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken
 
 Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 
-364
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+387
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -23929,11 +25084,11 @@ zu diesem Zweck die technischen Hemmnisse im Handel mit diesen Getränken zu
 beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
-365
+388
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 die Bezeichnung und die Aufmachung von Spirituosen und aromatisierten weinhaltigen Getränken entsprechend anzupassen.
 Sobald die Schweiz Rechtsvorschriften erlassen hat, die von beiden Parteien als den
@@ -23968,11 +25123,11 @@ mit lebenden Tieren und tierischen Erzeugnissen
 Um eine geeignete Lösung zu finden, verfolgt die Kommission in Zusammenarbeit
 mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
-diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels366
-
-Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
+diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels389
 
 0.916.026.81
+
+Landwirtschaft
 
 organisation keine Verfahren gegen die Gemeinschaft oder ihre Mitgliedstaaten
 einzuleiten.
@@ -24010,11 +25165,11 @@ Bezug auf den Schutz der Konsumenten vor Täuschung, den Tierschutz, den Schutz
 von Marken sowie den Schutz vor unlauterem Wettbewerb verfügt.
 Die Schweiz erklärt, dass die bestehenden Rechtsvorschriften in einer Weise angewandt werden, die eine angemessene und objektive Information des Konsumenten
 sicherstellt, um zu gewährleisten, dass Geflügel mit Ursprung in der Schweiz und
-367
+390
+
+Handel mit landwirtschaftlichen Erzeugnissen - Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander
 stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von
@@ -24044,10 +25199,16 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens55 konsultieren.
+Artikels 100 des EWR-Abkommens58 konsultieren.
 
-55
-
-368
+58
 
 BBl 1992 IV 668
+
+391
+
+0.916.026.81
+
+392
+
+Landwirtschaft
