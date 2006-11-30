@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Verordnung vom 4. Oktober 1999 über den Flugdienst beim Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (Flugdienstordnung, FDO)"
 short: "FDO"
 lang: "de"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20030201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20030201-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,11 @@ Verordnung
 über den Flugdienst beim Eidgenössischen Departement
 für Umwelt, Verkehr, Energie und Kommunikation
 (Flugdienstordnung, FDO)
-vom 4. Oktober 1999 (Stand am 4. Februar 2003)
+vom 4. Oktober 1999 (Stand am 28. November 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 4 Absatz 2 und 18 Absatz 2 des Bundespersonalgesetzes
-vom 24. März 20001,2
+gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes vom 24. März 20001,2
 verordnet:
-
 Art. 1
 
 Gegenstand
@@ -32,9 +30,9 @@ Art. 2
 
 Flugdiensteinteilung
 
-1 Mitarbeiterinnen und Mitarbeiter des BAZL und BFU werden in den Flugdienst
+1 Mitarbeiterinnen und Mitarbeiter des BAZL und BFU werden in den Flugdienst zur
 
-zur Durchführung von Dienstflügen eingeteilt, sofern sie:
+Durchführung von Dienstflügen eingeteilt, sofern sie:
 a.
 
 zur Erfüllung ihrer Aufgabe eine fliegerische Tätigkeit ausüben oder über
@@ -80,12 +78,11 @@ AS 1999 3016
 1
 SR 172.220.1
 2
-Fassung gemäss Ziff. I der V vom 15. Jan. 2003 (AS 2003 239).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006 (AS 2006 4653).
 
 1
 
 172.217.2
-
 Art. 4
 
 Bundeskanzlei und eidgenössische Departemente
@@ -105,13 +102,15 @@ Rückerstattung der Ausbildungskosten
 Mitarbeiterinnen und Mitarbeiter, deren Dienstverhältnis auf eigenes Begehren oder
 aus eigenem Verschulden aufgelöst wird, haben die Ausbildungskosten nach den für
 die Allgemeine Bundesverwaltung gültigen Regelungen zurückzuerstatten.
-Art. 6
+Art. 63
 
-Auflösung des Dienstverhältnisses
+Auflösung des Arbeitsverhältnisses
 
-Müssen Pilotinnen oder Piloten, deren fliegerische Tätigkeit überwiegend in
-Dienstflügen nach Artikel 3 Buchstaben a und b besteht, aus fliegermedizinischen
-Gründen aus dem Flugdienst ausscheiden und können ihnen keine zumutbaren anderen Aufgaben übertragen werden, kommt Artikel 38 ff der Verordnung vom 24. August 19943 über die Pensionskasse des Bundes zur Anwendung.
+Müssen Pilotinnen oder Piloten, deren fliegerische Tätigkeit überwiegend in Dienstflügen nach Artikel 3 Buchstaben a und b besteht, aus fliegermedizinischen Gründen
+aus dem Flugdienst ausscheiden und können ihnen keine zumutbaren anderen Aufgaben übertragen werden, so kommen die Artikel 45 ff. der Verordnung vom
+25. April 20014 über die Versicherung im Kernplan der Pensionskasse des Bundes
+sowie die Artikel 40 ff. der Verordnung vom 25. April 20015 über die Versicherung
+im Ergänzungsplan der Pensionskasse des Bundes zur Anwendung.
 Art. 7
 
 Vergütungen und Übernahme von Kosten
@@ -133,36 +132,42 @@ BFU übertragen werden.
 2 BAZL und BFU sorgen mit einer Mehrjahresplanung für einen zeitgemässen und
 
 bedarfsgerechten Luftfahrzeugpark.
-3 Für vorübergehend nicht gedeckte Bedürfnisse können das BAZL und das BFU
+3 Für vorübergehend nicht gedeckte Bedürfnisse können das BAZL und das BFU das
 
-das benötigte Flugmaterial von Dritten mieten.
+benötigte Flugmaterial von Dritten mieten.
+
+3
+4
+5
+
+2
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006 (AS 2006 4653).
+SR 172.222.034.1
+SR 172.222.034.2
+
+Flugdienstordnung
+
 Art. 9
+
+172.217.2
 
 Flugdienstreglement
 
 BAZL und BFU erlassen ein gemeinsames Flugdienstreglement. Dieses regelt die
-Flugdienstorganisation, den Flugbetrieb, den Einsatz der Mittel, die Voraussetzungen zum Mitführen von Fluggästen, die Zuteilung von Aus- und Weiterbildungskrediten und die Flugdienstkontrollen.
-3
-
-2
-
-SR 172.222.1
-
-Flugdienstordnung
-
+Flugdienstorganisation, den Flugbetrieb, den Einsatz der Mittel, die Voraussetzungen
+zum Mitführen von Fluggästen, die Zuteilung von Aus- und Weiterbildungskrediten
+und die Flugdienstkontrollen.
 Art. 10
-
-172.217.2
 
 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 19. Mai 19714 über den Flugdienst beim Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement wird aufgehoben.
+Der Bundesratsbeschluss vom 19. Mai 19716 über den Flugdienst beim Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement wird aufgehoben.
 Art. 11
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 2. Dezember 19915 über die Leistungen bei vorzeitigem
-Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen wird wie folgt
+Die Verordnung vom 2. Dezember 19917 über die Leistungen bei vorzeitigem Altersrücktritt von Bediensteten in besonderen Dienstverhältnissen wird wie folgt
 geändert:
 Art. 1 Bst. g
 ...
@@ -172,8 +177,8 @@ Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Oktober 1999 in Kraft.
 
-4
-5
+6
+7
 
 In der AS nicht veröffentlicht.
 SR 510.24. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
