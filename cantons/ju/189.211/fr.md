@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "189.211"
 title: "Ordonnance sur le stage et les examens de notaire"
 lang: "fr"
-version: "1984-07-01"
-source: "https://www.lexfind.ch/tolv/49588/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/49590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9366"
 format: "pdf"
 ---
@@ -24,10 +24,11 @@ Admission au
 stage
 
 Article premier 1 Le candidat qui réunit les conditions prévues à l'article
-5 de la loi sur le notariat et qui est en possession d'une licence en droit
-décernée par une université suisse, doit, avant de commencer son stage,
-présenter une requête au Tribunal cantonal avec toutes les pièces à
-l'appui. Ce dernier délivre l'autorisation de commencer le stage.
+5 de la loi sur le notariat1) et qui est en possession d'une licence ou d'une
+maîtrise en droit décernée par une université suisse, doit, avant de
+commencer son stage, présenter une requête au Tribunal cantonal avec
+toutes les pièces à l'appui. Ce dernier délivre l'autorisation de
+commencer le stage.6)
 2
 
 Durée
@@ -58,15 +59,14 @@ notamment des actes notariés.
 
 Le notaire stagiaire, titulaire d'un brevet d'avocat, ne peut pas plaider.
 
-3
-
-Les us et coutumes des notaires s'appliquent également aux notaires
-stagiaires.
-
 1
 
 189.211
 
+3
+
+Les us et coutumes des notaires s'appliquent également aux notaires
+stagiaires.
 4
 
 Certificat de
@@ -125,14 +125,15 @@ des examens, l'une au printemps et l'autre en automne.
 
 Chaque session est annoncée officiellement à deux reprises dans le
 Journal officiel, six semaines au moins à l'avance.
-Procédure
-
-Art. 8 La commission se réunit en séance plénière, à huis clos, pour
-statuer sur les résultats d'ensemble.
 
 2
 
 189.211
+
+Procédure
+
+Art. 8 La commission se réunit en séance plénière, à huis clos, pour
+statuer sur les résultats d'ensemble.
 
 Demande
 d'admission
@@ -166,7 +167,7 @@ des examens
 
 Art. 11 La première partie des examens a pour objet :
 Epreuves écrites :
-− rédaction d'une consultation ou d'un jugement en matière pénale,
+rédaction d'une consultation ou d'un jugement en matière pénale,
 administrative ou civile.
 Epreuves orales :
 Les épreuves orales portent sur les branches suivantes :
@@ -191,21 +192,20 @@ jurassien
 
 Les candidats au notariat qui sont déjà titulaires d'un brevet d'avocat
 jurassien sont d'office dispensés de la première partie des examens.
-Deuxième partie
-des examens
-
-Art. 12 La deuxième partie des examens a pour objet :
-Epreuves écrites :
-− rédaction de deux actes notariés.
 
 3
 
 189.211
 
+Deuxième partie
+des examens
+
+Art. 12 La deuxième partie des examens a pour objet :
+Epreuves écrites :
+rédaction de deux actes notariés.
 Epreuves orales :
 Les épreuves orales portent sur les branches suivantes :
-Durée
-de
+Durée de
 l'interrogation
 1.
 2.
@@ -215,6 +215,7 @@ l'interrogation
 5.
 6.
 7.
+
 Publicité et durée
 des épreuves
 
@@ -266,6 +267,11 @@ et si aucune note inférieure à 2 n'a été attribuée.
 Le candidat qui n'a pas obtenu à l'épreuve écrite du premier examen la
 note 3 au moins ne peut se présenter aux épreuves orales. Il est réputé
 avoir échoué.3)
+
+4
+
+189.211
+
 5
 
 Le candidat qui n'a pas obtenu aux épreuves écrites du deuxième
@@ -276,11 +282,6 @@ Echec
 
 Art. 15 1 Le candidat qui n'est pas reçu peut se présenter à nouveau à la
 session suivante.
-
-4
-
-189.211
-
 2
 
 Certificat des
@@ -326,17 +327,17 @@ et qui étaient en période de stage au 1er janvier 1979 seront admis à se
 présenter aux examens de notaire dans le Canton s'ils remplissent les
 conditions du règlement bernois sur les examens de notaire du 16
 septembre 1958.
+
+5
+
+189.211
+
 2
 
 L'examen devra être subi dans les cinq ans dès le 1er janvier 1979 et
 portera sur les matières prévues à l'article 14 du règlement bernois sur
 les examens de notaire du 16 septembre 1958. Tout ce qui est droit
 cantonal concerne le droit jurassien.
-
-5
-
-189.211
-
 Entrée en
 vigueur
 
@@ -356,15 +357,16 @@ Le chancelier : Joseph Boinay
 4)
 
 5)
+6)
 
 RSJU 189.11
 RSJU 173.11
 Nouvelle teneur selon le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le
-er
-1 juillet 1984
-er
-Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1 juillet
+1er juillet 1984
+Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1er juillet
 1984
 20 janvier 1982
+Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur depuis
+le 1er décembre 2006
 
 6
