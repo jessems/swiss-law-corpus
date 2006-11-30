@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.200"
 title: "Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit"
 lang: "de"
-version: "2003-12-23"
-source: "https://www.lexfind.ch/tolv/19430/de"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/19433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4506"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ a) jährliche ordentliche und allfällige ausserordentliche Zuweisungen aus allg
 b)
 c) allfällige besondere Zuwendungen.
 2
-Dem Fonds werden zu Lasten der allgemeinen Staatsmittel jährlich
-8 Mio. Franken zugewiesen.
+Dem Fonds werden zulasten der allgemeinen Staatsmittel jährlich
+CHF 7'000'000 zugewiesen.
 Verwendung des Fonds
 § 4. Die Mittel des Fonds werden im Sinne von § 1 verwendet, insbesondere für:
 a) Beiträge an Aus- und Weiterbildung sowie Umschulung;
@@ -46,13 +46,14 @@ Anhörung der Finanzkommission.2)
 
 1)
 
-§ 3: Abs. 1, Einleitungssatz, und Abs. 2 in der Fassung des GRB vom 3. 12. 2003
-(wirksam seit 23. 12. 2003); Abs. 1 lit. b aufgehoben durch denselben GRB.
+§ 3: Abs. 1, Einleitungssatz in der Fassung des GRB vom 3. 12. 2003 (wirksam
+seit 23. 12. 2003); Abs. 1 lit. b aufgehoben durch denselben GRB; Abs. 2 in der
+Fassung von Abschn. II des GRB vom 29. 6. 2006 (wirksam seit 1. 12. 2006; Ratschlag Nr. 05.1980.01, Kommissionsbericht Nr. 05.1980.02).
 2)
 § 4 Abs. 2 in der Fassung des GRB vom 3. 12. 2003 (wirksam seit 23. 12. 2003).
 
 1
-1. 1. 2004 66
+1. 1. 2007 75
 
 835.200
 
@@ -66,17 +67,22 @@ erforderliche Ausführungsverordnung.
 2
 Die Zuweisung von 8 Mio. Franken erfolgt erstmals per Rechnung
 2004.
+Übergangsbestimmung zur Änderung vom 29. Juni 2006
+§ 6a.4) Die Zuweisung von CHF 7'000'000 erfolgt erstmals per Rechnung 2006.
 Aufhebung bisherigen Rechts
 § 7. Das Gesetz betreffend den Krisenfonds vom 8. November 1951
 wird aufgehoben.
 Inkrafttreten
 § 8. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit.4)
+Der Regierungsrat bestimmt den Zeitpunkt der Wirksamkeit.5)
 
 3)
+
+§ 6 in der Fassung des GRB vom 3. 12. 2003 (wirksam seit 23. 12. 2003).
+§ 6a eingefügt durch Abschn. II des GRB vom 29. 6. 2006 (wirksam seit 1. 12.
+2006; Ratschlag Nr. 05.1980.01, Kommissionsbericht Nr. 05.1980.02).
+5)
+Wirksam seit 21. 1. 1996.
 4)
 
 2
-
-§ 6 in der Fassung des GRB vom 3. 12. 2003 (wirksam seit 23. 12. 2003).
-Wirksam seit 21. 1. 1996.
