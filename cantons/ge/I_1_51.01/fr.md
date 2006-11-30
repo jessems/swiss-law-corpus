@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 51.01"
 title: "Règlement sur la vente du sel"
 lang: "fr"
-version: "1975-01-01"
-source: "https://www.lexfind.ch/tolv/177085/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/177086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31568"
 format: "pdf"
 ---
@@ -181,39 +181,38 @@ i) sel « Réosal » en boîtes
 
 —(3)
 
-3 Le département de l'économie et de la santé (ci-après : département) peut accorder des remises pour livraisons par wagons de 15 tonnes. Il est seul juge des conditions et des cas
-dans lesquels il peut autoriser la livraison du sel à l'état pur pour les usages industriels.
+3 Le département de l'économie et de la santé, soit pour lui l'office cantonal de l'inspection du commerce (ci-après : l'office), peut accorder des remises pour livraisons par wagons de
+15 tonnes. Il est seul juge des conditions et des cas dans lesquels il peut autoriser la livraison du sel à l'état pur pour les usages industriels. (8)
 Art. 3 Conditions de livraison
 La régie se charge, sur demande spéciale, de faire livrer le sel au domicile des débitants et acheteurs, par commande de 50 kg minimum. Les frais de transport sont à la charge des
 débitants et acheteurs suivant les tarifs usuels des entreprises de transports.
 Art. 4 Services publics et établissements d'assistance
-1 Le département est autorisé à livrer du sel à un prix réduit aux établissements officiels d'assistance et administrations cantonales et communales.
-2 En outre, le département peut mettre au bénéfice de cette même disposition d'autres établissements et sociétés ayant la personnalité civile, qui poursuivent un but d'utilité publique,
-philanthropique ou de charité.
+1 L'office est autorisé à livrer du sel à un prix réduit aux établissements officiels d'assistance et administrations cantonales et communales. (8)
+2 En outre, l'office peut mettre au bénéfice de cette même disposition d'autres établissements et sociétés ayant la personnalité civile, qui poursuivent un but d'utilité publique,
+philanthropique ou de charité.(8)
 3 Il statue, par décision motivée, dans chaque cas particulier qui lui est soumis.
 Art. 5 Emploi des sels
 
 1 Tous les sels livrés à des prix spéciaux ne peuvent être revendus par l'acheteur, qui doit les utiliser uniquement pour les besoins de son entreprise ou de son établissement.
-2 En cas d'infraction à cette disposition, le département peut, en ce qui concerne les débitants, leur retirer l'autorisation de tenir un débit de sel et, en ce qui concerne les particuliers et
-les sociétés, supprimer les prix spéciaux, sans préjudice des pénalités plus fortes qui peuvent être prévues par les lois et règlements.
+2 En cas d'infraction à cette disposition, l'office peut, en ce qui concerne les débitants, leur retirer l'autorisation de tenir un débit de sel et, en ce qui concerne les particuliers et les
+sociétés, supprimer les prix spéciaux, sans préjudice des pénalités plus fortes qui peuvent être prévues par les lois et règlements.(8)
 3 Les débits de sel sont, en outre, soumis aux prescriptions du règlement spécial les concernant.
 Art. 6 Importation directe
-1 Le département peut autoriser l'importation de sels spéciaux, non livrables par la Société des salines suisses du Rhin réunies, ainsi que des produits à forte teneur de chlorure de
-sodium.
+1 L'office peut autoriser l'importation de sels spéciaux, non livrables par la Société des salines suisses du Rhin réunies, ainsi que des produits à forte teneur de chlorure de sodium. (8)
 2 Ces importations sont assujetties à un droit de régale maximum de 30 F par 100 kg.
-Art. 7 Revente en Suisse
-Tous les sels achetés à la régie, ainsi que les sels et produits à base de chlorure de sodium, importés avec l'autorisation du département ne peuvent être revendus sur le territoire
-d'autres cantons sans l'autorisation de ces derniers.
+Art. 7 (8) Revente en Suisse
+Tous les sels achetés à la régie, ainsi que les sels et produits à base de chlorure de sodium, importés avec l'autorisation de l'office ne peuvent être revendus sur le territoire d'autres
+cantons sans l'autorisation de ces derniers.
 Art. 8 Exportation
 1 Il est interdit d'exporter les sels.
 2 Suivant les articles 1 et 2 de la déclaration échangée le 25 mars 1861, entre le Conseil fédéral suisse et le gouvernement français, au sujet du transit et du commerce des sels, il est
-interdit de faire passer en transit sur le territoire genevois des sels à destination de l'étranger sans l'autorisation du département.
+interdit de faire passer en transit sur le territoire genevois des sels à destination de l'étranger sans l'autorisation de l'office.(8)
 3 Les délinquants sont poursuivis conformément aux articles 3 à 5 de la loi.
 
 Chapitre II Dispositions applicables aux débitants
-Art. 9 Engagement
-Les débitants de sel doivent prendre l'engagement écrit de se conformer strictement aux articles 1 à 6 de la loi ainsi qu'aux règlements du Conseil d'Etat ou du département en matière
-de vente du sel.
+Art. 9 (8) Engagement
+Les débitants de sel doivent prendre l'engagement écrit de se conformer strictement aux articles 1 à 6 de la loi ainsi qu'aux règlements du Conseil d'Etat ou de l'office en matière de
+vente du sel.
 Art. 10 Prix de vente
 Les débitants doivent vendre le sel au prix fixé par le tarif officiel.
 Art. 11 Stockage
@@ -224,21 +223,21 @@ Il est interdit, sous n'importe quel prétexte, achat à crédit excepté, de re
 Art. 13 Quittance et transport
 1 Le débitant doit exiger quittance du receveur de la régie pour chaque approvisionnement. Cette quittance doit toujours accompagner le chargement jusqu'à sa destination.
 2 Les agents de l'autorité ont le droit de se faire présenter la quittance, soit durant le parcours sur les routes, soit au domicile du débitant.
-Art. 14 Contrôle
-Les débitants doivent conserver soigneusement toutes les quittances du receveur et les produire au département toutes les fois qu'ils en sont requis.
+Art. 14(8) Contrôle
+Les débitants doivent conserver soigneusement toutes les quittances du receveur et les produire à l'office toutes les fois qu'ils en sont requis.
 Art. 15 Revendeurs non autorisés, tiers
 Il est interdit aux débitants de faire prendre du sel à leur nom pour des tiers ou d'en remettre à des revendeurs non autorisés.
 Art. 16 Rapports et contraventions
-1 Les débitants sont tenus de faire rapport au département de tout ce qu'ils connaissent concernant des ventes de sel par des personnes non autorisées ou des actes de contrebande.
+1 Les débitants sont tenus de faire rapport à l'office de tout ce qu'ils connaissent concernant des ventes de sel par des personnes non autorisées ou des actes de contrebande. (8)
 2 Ils doivent faire constater immédiatement les contraventions par les maires, adjoints, gendarmes ou agents de police, afin qu'il soit procédé à l'exécution de l'article 3 de la loi. Les
 débitants convaincus de n'avoir pas rempli cette obligation sont passibles du retrait de leur autorisation de vente du sel, conformément à l'article 18 ci-dessous.
 Art. 17 Autorisation
-1 L'autorisation accordée par le département de vendre du sel est personnelle et non transmissible. En cas de cessation de commerce, de remise ou de renonciation à la vente du sel,
-le débitant est tenu d'en aviser immédiatement la régie.
+1 L'autorisation accordée par l'office de vendre du sel est personnelle et non transmissible. En cas de cessation de commerce, de remise ou de renonciation à la vente du sel, le
+débitant est tenu d'en aviser immédiatement la régie. (8)
 2 L'autorisation de vendre du sel est délivrée contre paiement d'un émolument de 30 F. (2)
-Art. 18 Durée de l'autorisation
-L'administration ne garantit aucun terme pour les autorisations qu'elle accorde aux débitants. Elle peut retirer immédiatement l'autorisation aux débitants qui sont l'objet de plaintes ou
-qui ne se conforment pas aux lois, règlements et arrêtés, sans préjudice des autres peines.
+Art. 18(8) Durée de l'autorisation
+L'office ne garantit aucun terme pour les autorisations qu'il accorde aux débitants. Il peut retirer immédiatement l'autorisation aux débitants qui sont l'objet de plaintes ou qui ne se
+conforment pas aux lois, règlements et arrêtés, sans préjudice des autres peines.
 Art. 19 Clause abrogatoire
 Les règlements des 8 décembre 1956 sur la vente des sels, et 22 décembre 1956 pour les débitants de sel, sont abrogés.
 Art. 20 Entrée en vigueur
@@ -272,9 +271,13 @@ Entrée en vigueur
 
 05.06.1974
 09.12.1974
+28.02.2006
+22.11.2006
 
 01.07.1974
 01.01.1975
+28.02.2006
+01.12.2006
 
 Modifications :
 1. n.t. : 1
@@ -284,3 +287,7 @@ Modifications :
 (2/3 phr. 1)
 5. n.t. : 1/d, 1/h
 6. n.t. : 1
+7. n.t. : rectification selon 7C/1, B 2 05 (2)
+8. n.t. : 2/3, 4/1, 4/2, 5/2, 6/1, 7, 8/2, 9, 14, 16/1, 17/1, 18
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
