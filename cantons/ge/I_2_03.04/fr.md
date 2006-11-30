@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l'installation et l'exploitation d'appareils distributeurs automatiques de marchandises"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170709/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/170710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -20,10 +20,9 @@ du 1 er juillet 1958
 (Entrée en vigueur : 13 juillet 1958)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923; (4)
-vu la loi sur les constructions et les installations diverses, du 14 avril 1988; (5)
-vu la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987; (6)
-vu l'article 37, chiffres 7, 8, 10, 26 et 28, de la loi pénale genevoise, du 20 septembre 1941,
+vu la loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923;
+vu la loi sur les constructions et les installations diverses, du 14 avril 1988;
+vu la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, (11)
 arrête :
 
 Chapitre I Dispositions générales
@@ -31,20 +30,21 @@ Art. 1 Autorisation de construire
 1 Lorsque l'installation d'un appareil nécessite la transformation ou la création d'un local ou d'un emplacement, l'autorisation du département des constructions et des technologies de
 l'information(10) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
-Art. 2 Autorisation de vente
-Les marchandises ne peuvent être mises en vente sans l'accord du chimiste cantonal, du vétérinaire cantonal ou de toute autre autorité compétente.
-Art. 3 Vente interdite
-La vente des denrées alimentaires, notamment des boissons, contenant de l'alcool, des viandes et préparations de viande, des médicaments, appareils médicaux et articles sanitaires,
-est notamment interdite.
+Art. 2 (11) Autorisation de vente et obligation d'annonce
+1 L'installation et l'exploitation d'appareils distributeurs automatiques de marchandises sont soumises à l'autorisation du département de l'économie et de la santé, soit pour lui l'office
+cantonal de l'inspection du commerce (ci-après : l'office).
+2 Lorsqu'il s'agit de denrées alimentaires, l'exploitant est tenu d'annoncer son activité au chimiste cantonal.
+Art. 3 (11) Vente interdite
+La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
 Art. 4 Hygiène
 Les appareils doivent être maintenus propres et constamment en bon état.
 Art. 5 Police des denrées alimentaires
 Les marchandises distribuées doivent être conformes aux lois et règlements relatifs à la police des denrées alimentaires.
 Art. 5A (3) Tranquillité publique
 1 L'exploitation des appareils peut être interdite lorsqu'elle trouble la tranquillité publique et le repos des habitants.
-2 Le département de l'économie et de la santé (10) est compétent pour ordonner cette mesure.
+2 L'office est compétent pour ordonner cette mesure. (11)
 Art. 6 Contrôles
-1 Les fonctionnaires compétents peuvent en tout temps contrôler les appareils et prélever des échantillons.
+1 Les services compétents peuvent en tout temps contrôler les appareils et prélever des échantillons. (11)
 2 Le règlement du 24 octobre 1952 relatif au contrôle des appareils automatiques est applicable aux distributeurs de marchandises.
 Art. 7 Taxes
 Pour chaque appareil, il est perçu une taxe de patente et, le cas échéant, une redevance pour empiétement sur la voie publique.
@@ -91,7 +91,7 @@ Intitulé
 
 I 2 03.04
 
-R concernant l'installation et l'exploitation d'appareils distributeurs automatiques de
+R concernant l’installation et l’exploitation d’appareils distributeurs automatiques de
 marchandises
 
 Date d'adoption
@@ -112,6 +112,7 @@ Entrée en vigueur
 13.02.1991
 22.12.1993
 30.05.2006
+22.11.2006
 
 07.05.1961
 24.09.1966
@@ -123,6 +124,7 @@ Entrée en vigueur
 21.02.1991
 01.01.1994
 30.05.2006
+01.12.2006
 
 Modifications :
 1. n.t. : 2°cons.
@@ -134,4 +136,7 @@ Modifications :
 7. a. : 13
 8. n. : 10/6
 9. n.t. : dénomination du département (1/1, 5A/2)
-10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 5A)
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 5A)
+11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
