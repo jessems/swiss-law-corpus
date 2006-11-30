@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.61"
 title: "Ordonnance fixant le tarif des honoraires d'avocat"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/46879/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/46881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8812"
 format: "pdf"
 ---
@@ -31,7 +31,6 @@ la profession d'avocat1).
 
 Les prescriptions contraires du droit fédéral et du droit cantonal sont
 réservées.
-
 Terminologie
 
 Art. 2 Les termes désignant des personnes s'appliquent indifféremment aux
@@ -61,6 +60,7 @@ La note d'honoraires mentionne les honoraires, les débours, les vacations et
 la taxe sur la valeur ajoutée (TVA). Elle est justifiée par une liste des
 opérations donnant lieu à rémunération et par l'indication du temps que
 l'avocat a consacré à celles-ci.
+
 1
 
 188.61
@@ -76,10 +76,9 @@ réservés.
 Montants
 
 Art. 7 1 Le tarif horaire est le suivant :
-a) pour l'activité d'un avocat indépendant : 230 francs;
-b) pour l'activité d'un collaborateur de l'étude titulaire du brevet d'avocat :
-170 francs;
-c) pour l'activité d'un avocat stagiaire : 100 francs.
+a) pour l'activité d'un avocat indépendant et d'un collaborateur de l'étude
+titulaire du brevet d'avocat : 250 francs;
+b) pour l'activité d'un avocat stagiaire : 100 francs.5)
 2
 
 Temps
@@ -90,18 +89,17 @@ La taxe sur la valeur ajoutée (TVA) est comptée en sus.
 Art. 8 1 Pour déterminer le temps nécessaire aux besoins de la cause,
 l'autorité compétente prend notamment en considération les éléments
 suivants :
-− la nature de la cause;
-− l'importance de la cause, notamment, cas échéant, sa valeur litigieuse
+la nature de la cause;
+l'importance de la cause, notamment, cas échéant, sa valeur litigieuse
 déterminée conformément à l'article 12;
-− la difficulté en fait et en droit;
-− la responsabilité que l'avocat a assumée;
-− le travail de l'avocat;
-− le contenu de la note d'honoraires, si celle-ci est produite.
+la difficulté en fait et en droit;
+la responsabilité que l'avocat a assumée;
+le travail de l'avocat;
+le contenu de la note d'honoraires, si celle-ci est produite.
 2
 
 Elle tient compte des démarches entreprises pour obtenir l’assistance
 judiciaire gratuite.
-
 SECTION 2 : Avocat commis d'office et assistance judiciaire gratuite
 Rémunération
 
@@ -117,6 +115,7 @@ selon le tarif horaire.
 2
 
 188.61
+
 3
 
 Il peut également exiger de l'Etat les indemnités auxquelles il a droit selon
@@ -124,7 +123,6 @@ les alinéas qui précèdent, lorsque la partie qu’il représente gagne son pr
 et que l’encaissement de la créance vis-à-vis de la partie adverse ne peut être
 obtenu ou que des démarches à cet effet ne semblent pas présenter de
 chance de succès.
-
 SECTION 3 : Honoraires dus par la partie qui succombe à la partie
 adverse
 En général
@@ -150,7 +148,6 @@ Lorsque des prétentions indépendantes sont soulevées par le défendeur,
 qu'il s'agisse de demande reconventionnelle ou de compensation, la valeur
 litigieuse, pour le calcul des honoraires, se détermine par l'addition des deux
 prétentions faisant l'objet du litige.
-
 c) Honoraires
 
 Art. 13 1 L'autorité compétente qui fixe les honoraires dus par la partie qui
@@ -204,14 +201,14 @@ L'autorité compétente peut majorer de 75 % au maximum le montant des
 honoraires, calculé selon l'alinéa 1, dans les affaires causant un travail
 extraordinaire ou prenant beaucoup de temps, notamment dans les cas
 suivants :
-− lorsque les moyens de preuve sont difficiles ou longs à recueillir ou à
+lorsque les moyens de preuve sont difficiles ou longs à recueillir ou à
 ordonner;
-− lorsque les dossiers sont exceptionnellement volumineux ou la
+lorsque les dossiers sont exceptionnellement volumineux ou la
 correspondance très étendue;
-− lorsqu’une partie importante du dossier ou de l’échange de correspondance
+lorsqu’une partie importante du dossier ou de l’échange de correspondance
 se déroule dans une autre langue que la langue judiciaire;
-− lorsque les conditions de fait et de droit sont particulièrement compliquées;
-− et dans les procès exigeant essentiellement des calculs ou comportant des
+lorsque les conditions de fait et de droit sont particulièrement compliquées;
+et dans les procès exigeant essentiellement des calculs ou comportant des
 examens de comptabilité et d’autres causes analogues.
 CHAPITRE 3 : Débours et vacations
 Principe
@@ -290,15 +287,20 @@ Le chancelier : Sigismond Jacquod
 5
 
 188.61
+
 1)
 2)
 3)
 4)
+
+5)
 
 RSJU 188.11
 RSJU 271.1
 RSJU 175.1
 Voir l'ordonnance concernant le remboursement des dépenses des magistrats,
 fonctionnaires et employés de la République et Canton du Jura (RSJU 173.461)
+Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur depuis le 1er
+décembre 2006
 
 6
