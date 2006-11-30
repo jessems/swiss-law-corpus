@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/103641/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/103645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 RÈGLEMENT
 fixant les émoluments en matière administrative
 (RE-Adm)
-du 8 janvier 2001 (état: 01.11.2006)
+du 8 janvier 2001 (état: 01.12.2006)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
@@ -683,43 +683,54 @@ Fr. 40.-
 
 Département de la formation et de la jeunesse
 
-Art. 2 6, 9, 19
+Art. 2 6, 9, 19, 23
 1
 
 Le Département de la formation et de la jeunesse perçoit les émoluments suivants:
 
-1. Direction d'un établissement privé
+1.
+
+Direction d'un établissement privé
 
 Fr. 230.-
 
-2. Autorisation d'enseigner
+2.
+
+Autorisation d'enseigner
 
 Fr. 50.-
 
-3. Lorsqu'un directeur transfère son établissement
+3.
+
+Lorsqu'un directeur transfère son établissement
 dans une autre localité
 
 Fr. 110.-
 
-4. Etablissement de duplicata
+4.
+
+Etablissement de duplicata
 
 Fr. 25.-
 
-5. Etablissement d'attestation qu'une école privée est
+5.
+
+Etablissement d'attestation qu'une école privée est
 autorisée par le Département de la formation et de
 la jeunesse
 
 Fr. 25.-
 
 172.55.1
+6.
 
 R. émoluments en matière administrative
 
-6. a) autorisation d'ouverture ou d'agrandissement
+a) autorisation d'ouverture ou d'agrandissement
 d'établissements et pensions pour mineurs
-(autorisation nominative pour une durée de dix
-ans)
-Fr. 50.b) renouvellement pour dix ans de l'autorisation
+(autorisation nominative pour une durée de
+dix ans)
+b) renouvellement pour dix ans de l'autorisation
 prévue sous lettre a
 
 à Fr. 3500.-
@@ -743,27 +754,78 @@ Fr. 80.-
 
 à Fr. 1000.-
 
-e) inscription préalable à une demande d'autorisation d'ouverture d'un établissement pour mineurs
+e) inscription préalable à une demande d'autorisation d'ouverture d'un établissement pour
+mineurs
 Fr. 50.-
 
 à Fr. 500.-
 
 f)
 
-frais de chancellerie pour rensei-gnements divers, liste d'établissements, homes, colonies,
-jardins d'enfants, etc.
-Fr. 20.-
+frais de chancellerie pour rensei-gnements
+divers, liste d'établissements, homes, colonies, jardins d'enfants, etc.
 
-7. Examen d'une demande d'équivalence de titre pour
-l'enseignement dans les écoles publiques
+7.
+
+Examen d'une demande d'équivalence de titre
+pour l'enseignement dans les écoles publiques
+
+8.
+
+Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce
+(art. 20, al. 3 LProMin B et art. 23 RLProMin C)
+
+9.
+
+Fr. 50.-
+
+Fr. 20.-
 
 à Fr. 100.Fr. 200.-
 
-8. Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce (art.
-20, al. 3 LProMin B et art. 23 RLProMin C)
-Fr. 100.- à Fr. 1000.9. Mesures prises en application du mandat de curatelle de surveillance des relations personnelles (art.
-22, al. 3 LProMin et art. 26 RLProMin)
+Fr. 100.- à Fr. 1000.-
+
+Mesures prises en application du mandat de curatelle de surveillance des relations personnelles
+(art. 22, al. 3 LProMin et art. 26 RLProMin)
 Fr. 500.- à Fr. 1500.-
+
+10. Fixation de l'âge d'admission à une repré-sentation cinématographique (avec visionnage du film)
+
+Fr. 200.-
+
+11. Dérogation à l'âge d'admission à une représentation cinématographique dans le cadre scolaire,
+parascolaire ou éducatif, ou lors d'une manifestation, pour une avant-première ou pour la diffusion
+de films anciens (sur documentation) :
+a) un titre
+
+Fr. 30.-
+
+b) de deux à vingt titres
+
+Fr. 50.-
+
+c) de vingt-et-un à cent titres
+
+Fr. 150.-
+
+172.55.1
+
+Administration : procédure et émoluments
+
+d) dès 101 titres
+
+de
+Fr.200.- à Fr.500.-
+
+12. Détermination de l'âge de location et de vente
+d'un vidéogramme ou d'un logiciel de loisirs
+
+Fr. 50.-
+
+13. Décision sur opposition en matière de fixation de
+l'âge d'admission à une représentation cinématographique
+
+Fr. 400.-
 
 Chapitre III
 
@@ -773,10 +835,6 @@ Art. 3 1, 2, 10, 20
 1
 
 Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
-
-172.55.1
-
-Administration : procédure et émoluments
 
 A.
 
@@ -849,6 +907,14 @@ Fr. 75.-
 
 à Fr. 1500.-
 
+172.55.1
+
+R. émoluments en matière administrative
+
+B.
+
+Décisions, déclarations et autorisations délivrées par le département
+
 8.
 
 Rectification d'actes de l'état civil lorsque l'erreur
@@ -891,13 +957,6 @@ déboursés)
 
 Fr. 15.-
 
-172.55.1
-B.
-
-R. émoluments en matière administrative
-
-Décisions, déclarations et autorisations délivrées par le département
-
 14. Opérations de contrôle des habitants effectuées
 par la gendarmerie (art. 23 LCH C )
 a)
@@ -918,15 +977,23 @@ c)
 
 renseignements au public
 
-Fr. 6.Fr. 12.Fr. 6.-
-
-à Fr. 20.-
-
 15. ...
 16. ...
 17. ...
 18. ...
 19. Légalisation :
+
+Fr. 6.Fr. 12.Fr. 6.-
+
+à Fr. 20.-
+
+172.55.1
+
+Administration : procédure et émoluments
+
+B.
+
+Décisions, déclarations et autorisations délivrées par le département
 a)
 
 actes de naissance, de mariage, de décès, de
@@ -954,19 +1021,11 @@ b)
 
 modification de l'inscription
 
-25. Naturalisation ordinaire
-
 Fr. 25.-
 
 à Fr. 65.Fr. 20.-
 
-172.55.1
-
-Administration : procédure et émoluments
-
-B.
-
-Décisions, déclarations et autorisations délivrées par le département
+25. Naturalisation ordinaire
 a)
 
 Dossier individuel
@@ -1015,6 +1074,12 @@ Dossier individuel
 
 Fr. 100.- à Fr. 200.-
 
+172.55.1
+B.
+
+R. émoluments en matière administrative
+
+Décisions, déclarations et autorisations délivrées par le département
 b)
 
 Dossier de famille (couple avec ou sans enfant, un parent avec un enfant ou plus)
@@ -1045,13 +1110,6 @@ Fr. 105.- à Fr. 635.-
 Fr. 25.-
 
 à Fr. 50.-
-
-172.55.1
-B.
-
-R. émoluments en matière administrative
-
-Décisions, déclarations et autorisations délivrées par le département
 
 34. Décision statuant sur les plans d'aménagement du
 territoire et sur les autres documents de référence
@@ -1087,6 +1145,12 @@ Fr. 240.-
 3. médecin consultant uniquement
 
 Fr. 240.-
+
+Administration : procédure et émoluments
+
+2.
+
+172.55.1
 
 4. médecin pratiquant des assistances
 opératoires uniquement
@@ -1144,14 +1208,6 @@ i)
 podologue
 
 Fr. 160.-
-
-Administration : procédure et émoluments
-
-2.
-
-3.
-
-172.55.1
 
 j)
 
@@ -1213,13 +1269,17 @@ d'intérêt public, le 50% de la taxe)
 
 Fr. 160.-
 
-b)
-
 autorisation pour un médecin, un médecindentiste de se faire remplacer
 
 Fr. 50.-
 
+b)
+
+172.55.1
 c)
+3.
+
+R. émoluments en matière administrative
 
 autorisation pour un pharmacien de se faire
 remplacer par un pharmacien assistant
@@ -1253,14 +1313,12 @@ nouvelle pharmacie (pour 10 ans)
 
 Fr. 700.-
 
-172.55.1
-
-R. émoluments en matière administrative
-
 e)
 
 pharmacie, renouvellement ou changement
 de pharmacien responsable (pour 10 ans)
+
+Fr. 345.-
 
 f)
 
@@ -1310,10 +1368,6 @@ Fr. 160.-
 m) organisation de soins à domicile (pour 5
 ans)
 
-4.
-
-Fr. 345.-
-
 Fr. 125.- à Fr. 2000.-
 
 n)
@@ -1327,6 +1381,12 @@ o)
 home non médicalisé (autorisation nominative pour une durée de 5 ans)
 
 Fr. 100.par lit
+
+172.55.1
+
+Administration : procédure et émoluments
+
+4.
 
 Dépôts de médicaments
 - changement de dépositaire ou de déposant
@@ -1365,12 +1425,6 @@ c)
 
 Autorisation d'exploiter une entreprise de pompes funèbres (pour 10 ans)
 
-Fr. 565.- à Fr. 3900.-
-
-172.55.1
-
-Administration : procédure et émoluments
-
 8.
 
 Autorisation d'exhumer
@@ -1386,6 +1440,8 @@ Fr. 40.-
 
 10. Déplacement du personnel (en relation avec le
 chiffre 9)
+
+Fr. 565.- à Fr. 3900.-
 
 1 journée
 
@@ -1425,6 +1481,10 @@ Fr. 40.-
 à
 
 Fr. 1900.-
+
+172.55.1
+
+R. émoluments en matière administrative
 
 2.
 
@@ -1474,15 +1534,12 @@ sous pression
 7.
 
 Permis de travail continu, de nuit et du dimanche
-a) 7 jours
 
 Fr. 350.-
 
+a) 7 jours
+
 Fr. 40.-
-
-172.55.1
-
-R. émoluments en matière administrative
 
 b) d'une durée maximale de 3 mois
 
@@ -1548,21 +1605,24 @@ changement d'employeur
 
 Fr. 100.-
 
-17.
-
-Artistes (musicien, artiste de variété, etc...)
-
-Fr. 120.-
-
-18.
-
-Séjours de courte durée (maximum 12 mois)
-
 Fr. 20.-
 
 à
 
 Fr. 200.-
+
+Administration : procédure et émoluments
+
+17.
+
+Artistes (musicien, artiste de variété, etc...)
+
+18.
+
+Séjours de courte durée (maximum 12 mois)
+
+172.55.1
+Fr. 120.-
 
 a) 4 mois
 
@@ -1605,10 +1665,6 @@ Fr. 200.-
 Décision négative
 
 Fr. 80.-
-
-172.55.1
-
-Administration : procédure et émoluments
 
 23a Sommation en cas de non-respect des prescriptions du droit des étrangers
 
@@ -1668,7 +1724,10 @@ Autorisation de transhumer
 
 Fr. 100.-
 
+172.55.1
 30.
+
+R. émoluments en matière administrative
 
 Visite supplémentaire en cas de non-conformité
 en matière de trafic des animaux, de protection
@@ -1687,9 +1746,7 @@ Fr. 50.-
 
 32.
 
-Autorisation de commerce et de détention professionnelle d'animaux exotiques ou sauvages
-
-Fr. 100.- à
+Autorisation de commerce et de détention professionnelle d'animaux exotiques ou sauvages Fr. 100.- à
 
 Fr. 500.-
 
@@ -1720,10 +1777,6 @@ b) Idem, mais autorisation valable une année
 Fr. 100.- à
 
 Fr. 500.-
-
-172.55.1
-
-R. émoluments en matière administrative
 
 35.
 
@@ -1762,6 +1815,9 @@ Fr. 600.-
 
 c) Contrôle des conditions d'exploitation d'un
 abattoir, en cas de non-conformité
+
+Fr. 250.-
+
 38.
 
 Envoi particulier de documentation
@@ -1784,21 +1840,24 @@ Fr. 100.-
 
 40.
 
-41.
+Décision sur recours jugé téméraire au sens de
+l'article 103, alinéa 4, de la loi fédérale sur l'assurance-chômage du 25 juin 1982 C
 
-42.
-2
-
-Fr. 250.Fr. 20.-
+Fr. 20.-
 
 Fr. 50.-
 
 à
 
-Décision sur recours jugé téméraire au sens de
-l'article 103, alinéa 4, de la loi fédérale sur l'assurance-chômage du 25 juin 1982 C
-
 Fr. 100.-
+
+172.55.1
+
+Administration : procédure et émoluments
+
+41.
+
+42.
 
 Requête fondée sur la loi concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de
 logements à d'autres fins que l'habitation
@@ -1824,13 +1883,11 @@ Fr. 40.-
 
 Fr. 240.-
 
+2
+
 Pour toute demande relative à l'octroi d'autorisations visant à l'engagement de
 main-d'oeuvre étrangère un émolument allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service
 compétent se heurte à des difficultés particulières.
-
-172.55.1
-
-Administration : procédure et émoluments
 
 Chapitre VI
 
@@ -1892,15 +1949,21 @@ bois (selon durée des travaux)
 
 Fr. 60.-
 
+Fr. 60.-
+
+à
+
+Fr. 150.-
+
+172.55.1
+
+R. émoluments en matière administrative
+
 7.
 
 Autorisation pour l'introduction d'eaux claires
 de bâtiments et/ou provenant d'installation
 d'épuration dans un collecteur de routes cantonales (convention à bien plaire)
-
-fixe de Fr. 60.- plus, par
-année, 0,30°/oo de la taxe
-incendie du bâtiment à l'indice du jour
 
 8.
 
@@ -1910,16 +1973,15 @@ Permis de fouilles
 
 a)
 
+fixe de Fr. 60.- plus, par
+année, 0,30°/oo de la taxe
+incendie du bâtiment à l'indice du jour
+fixe de Fr. 210.-
+
 Permis pour conduites d'eau, de gaz,
 d'égouts et diverses
 
-Fr. 60.-
-
-à
-
-Fr. 150.-
-
-fixe de Fr. 210.fixe de Fr. 210.-
+fixe de Fr. 210.-
 
 b) par m :
 - en longueur
@@ -1934,11 +1996,6 @@ réduction de 50 % sur 9b pour les communes
 ou sociétés justifiant d'une participation communale d'au moins 50 % et exonération totale
 pour les conduites d'électricité destinées à
 l'éclairage public
-
-172.55.1
-
-R. émoluments en matière administrative
-
 10. Idem en pousse-tube (exonéré de la taxe au
 m²)
 11. Permis de dépôt
@@ -1987,6 +2044,10 @@ chariots de travail (dameuses de pistes)
 
 Fr. 120.-
 
+172.55.1
+
+Administration : procédure et émoluments
+
 b) luges à moteurs (motoneiges)
 
 Fr. 150.-
@@ -2020,17 +2081,13 @@ Fr. 120.- par heure et fraction d'heure
 
 Fr. 200.- à
 
-Fr. 1400.-
-
-172.55.1
-
-Administration : procédure et émoluments
-
 19. Examen préalable de projet d'aménagements
 sur routes cantonales et sur routes communales pour des bénéficiaires privés
 
 Fr. 160.- à Fr. 3'000.- (selon le temps consacré et la
 complexité du dossier)
+
+Fr. 1400.-
 
 20. Mise à l'enquête publique des projets sur rou- Fr. 500.- à Fr. 20'000.- (setes cantonales, hors traversée de localité, pour lon le temps consacré et la
 des bénéficiaires privés
@@ -2066,11 +2123,13 @@ Fr. 145.-
 
 Fr. 100.- à
 
-Fr. 10 000.-
-
 4. Attestations fournies à la demande des contribuables et des mandataires
 
-Fr. 100.-
+Fr. 10 000.Fr. 100.-
+
+172.55.1
+
+R. émoluments en matière administrative
 
 5. Frais occasionnés par le contrôle des comptes
 effectués par l'autorité fiscale au sens de l'article
@@ -2099,14 +2158,6 @@ b) Mise sous surveillance, modification de statuts, liquidations partielle ou to
 Fr. 300.- à
 
 Fr. 3000.-
-
-8. En matière de surveillance des fondations:
-a) Emolument annuel de surveillance (en
-fonction de la fortune)
-
-172.55.1
-
-R. émoluments en matière administrative
 
 c) Examen de règlement, de modification de
 règlement, de contrats et de plans de répartition
@@ -2145,13 +2196,21 @@ Fr. 50.-
 
 Fr. 500.-
 
+8. En matière de surveillance des fondations:
+a) Emolument annuel de surveillance (en
+fonction de la fortune)
+
 Mesures propres à éliminer les insuffisances constatées
 
 h) Frais de rappel et de sommation
 
-Chapitre VIII
-
 Fr. 200.-
+
+172.55.1
+
+Administration : procédure et émoluments
+
+Chapitre VIII
 
 Dispositions en matière de contentieux administratif
 
@@ -2177,15 +2236,11 @@ d'Etat il est mis à la charge du recourant débouté un
 émolument de
 2
 
-L'article 13 ci-dessous est réservé.
-
 Fr. 100.- à
 
 Fr. 2750.-
 
-172.55.1
-
-Administration : procédure et émoluments
+L'article 13 ci-dessous est réservé.
 
 Chapitre IX
 
@@ -2199,6 +2254,8 @@ ou de préavis en relation avec la construction, la démolition, la reconstructi
 transformation ou le changement de destination
 d'un bâtiment, d'un terrain, d'une installation ou
 d'un équipement
+...
+...
 
 Fr. 120.- à
 
@@ -2207,8 +2264,10 @@ Fr.10000.-
 (selon le temps consacré
 et la complexité du dossier)
 
-...
-...
+172.55.1
+
+R. émoluments en matière administrative
+
 Frais de gestion du dossier et de publication par la
 Centrale des autorisations en matière d'autorisations
 de construire (CAMAC) en relation avec la construction, la démolition, la reconstruction, l'agrandissement, la transformation ou le changement de
@@ -2223,17 +2282,13 @@ Art. 11
 
 Il peut être perçu pour toute autre décision, autorisation, déclaration ou attestation non spécialement
 prévue dans le présent règlement, un émolument de Fr. 20.- à
-2
 
 Fr. 1860.-
 
+2
+
 Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés
 spéciaux.
-
-172.55.1
-
-R. émoluments en matière administrative
-
 Art. 11a 20
 1
 
@@ -2259,6 +2314,10 @@ institutions et des relations extérieures
 
 Fr. 250.- à Fr. 5000.-
 
+172.55.1
+
+Administration : procédure et émoluments
+
 Art. 12
 1
 
@@ -2279,13 +2338,8 @@ Outre les émoluments ci-dessus, les différents frais spéciaux, notamment de r
 Art. 14
 
 1
-
 Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais spéciaux et débours, qui peuvent être perçus
 en application du présent règlement.
-
-Administration : procédure et émoluments
-
-172.55.1
 
 Art. 15
 1
@@ -2298,9 +2352,9 @@ de l'Etat de Vaud.
 
 Art. 16
 1
-
 La dispense de payer tout ou partie des émoluments, frais spéciaux et débours prévus par le présent règlement peut être accordée dans les cas d'indigence dûment
 constatés.
+
 Art. 17
 1
 
