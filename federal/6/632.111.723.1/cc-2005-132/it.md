@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061001-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 17 ottobre 2006)
+del 27 gennaio 2005 (Stato 19 dicembre 2006)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -189,8 +189,8 @@ BUT
 316.05
 655.65
 
-Aggiornato dal n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255) e dal 28 set. 2006
-(RU 2006 4131).
+Aggiornato dai n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), dal 28 set. 2006
+(RU 2006 4131) e del 30 nov. 2006 (RU 2006 5351).
 RS 632.10 all.
 N. 1 dell’allegato all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i
 latticini e le prescrizioni relative all’importazione di latte intero in polvere
@@ -410,7 +410,6 @@ ex
 4021
 4029
 6010
-6021
 ex
 
 4
@@ -448,7 +447,6 @@ verso altri Paesi
 0
 0
 0
-0
 
 215.15
 82.95a
@@ -461,22 +459,21 @@ verso altri Paesi
 59.20
 59.20
 28.80
-41.41c
-41.41c
-41.21c
+36.36c
+36.36c
+36.18c
 14.65c, d
 18.89c
 0c
-12.43c
+10.89c
 61.61c
-15.15c
-34.54c
-9.90c
+13.33c
+30.36c
+9.35c
 61.61c
 53.55c
-34.54c
+30.36c
 18.89c
-53.55c
 
 632.111.723.1
 
@@ -488,6 +485,7 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
+6021
 6028
 9019
 9022
@@ -517,18 +515,20 @@ gli Stati membri dell’UE
 0
 0
 0
+0
 
 Per le esportazioni
 verso altri Paesi
 
+53.55c
 11.00c
-41.41c
-24.14c
-15.15c
+36.36c
+21.21c
+13.33c
 18.89c
 53.55c
-28.38c
-15.51c
+24.97c
+13.64c
 11.00c
 11.00c
 53.55c
@@ -543,14 +543,17 @@ b
 c
 d
 
-Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
+Per la fabbricazione di prodotti della voce di tariffa 2103.9000
 L’aliquota dei contributi all’esportazione corrisponde alla
 differenza di prezzi Svizzera – UE per farina di grano tenero
-giusta la verifica dei prezzi dell’UFA (periodo di verifica:
-da aprile a giugno 2006).
+giusta la verifica dei prezzi dell’UFA (periodo di verifica: da
+aprile a giugno 2006).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo
+
+1.05
+
 15.95
 
 5
