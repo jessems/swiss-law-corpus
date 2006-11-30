@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061101-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 31. Oktober 2006)
+vom 7. Dezember 1998 (Stand am 12. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -737,7 +737,8 @@ Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anh
 zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
 26. Okt. 2004 zwischen der Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539),
 Ziff. I der V vom 1. März 2006 (AS 2006 889), Ziff. I der V des EVD vom 14. Sept. 2006
-(AS 2006 3863) und Ziff. I der V des BLW vom 23. Okt. 2006 (AS 2006 4229).
+(AS 2006 3863), Ziff. I der V des BLW vom 23. Okt. 2006 (AS 2006 4229) sowie Ziff. I
+der V des EVD vom 27. Nov. 2006 (AS 2006 5177).
 
 12
 
@@ -3536,25 +3537,25 @@ je 100 kg brutto
 [1]
 (Fr.)
 
-41.00
-41.00
+36.00
+36.00
 18.70
 18.70
-41.00
-11.30
+36.00
+9.90
 61.00
-15.00
-31.40
-9.00
+13.20
+27.60
+8.50
 61.00
-31.40
-41.00
-23.90
-15.00
+27.60
+36.00
+21.00
+13.20
 18.70
 18.70
-25.80
-14.10
+22.70
+12.40
 10.00
 10.00
 

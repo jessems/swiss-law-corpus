@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061101-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 31 ottobre 2006)
+del 7 dicembre 1998 (Stato 12 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -739,7 +739,6 @@ Testo complementare
 
 [1] In corsivo e grassetto le aliquote di dazio
 che divergono dalla tariffa generale
-
 39
 
 12
@@ -756,7 +755,8 @@ concernente la modifica della tariffa doganale allegata alla L sulla tariffa del
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
 i prodotti agricoli trasformati (RU 2005 503), dal n. II cpv. 1 dell’O del 23 nov. 2005 (RU
 2005 5539), dal n. I dell’O del 1° mar. 2006 (RU 2006 889), dai n. I delle O del DFE del
-14 set. 2006 (RU 2006 3863) e dall'O dell’UFAG del 23 ott. 2006 (RU 2006 4229).
+14 set. 2006 (RU 2006 3863), dell’UFAG del 23 ott. 2006 (RU 2006 4229) e del DFE del
+27 nov. 2006 (RU 2006 5177).
 
 Importazione di prodotti agricoli
 
@@ -3594,6 +3594,7 @@ Voce di tariffa
 9033
 9034
 9038
+[1]
 
 Aliquota di
 Testo complementare
@@ -3602,25 +3603,25 @@ per 100 kg lordi
 [1]
 (Fr.)
 
-41.00
-41.00
+36.00
+36.00
 18.70
 18.70
-41.00
-11.30
+36.00
+9.90
 61.00
-15.00
-31.40
-9.00
+13.20
+27.60
+8.50
 61.00
-31.40
-41.00
-23.90
-15.00
+27.60
+36.00
+21.00
+13.20
 18.70
 18.70
-25.80
-14.10
+22.70
+12.40
 10.00
 10.00
 
@@ -3639,7 +3640,7 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 
-[1] In corsivo e grassetto le aliquote di dazio che divergono
+In corsivo e grassetto le aliquote di dazio che divergono
 dalla tariffa generale
 
 18. Disciplinamento del mercato: vino, succo d’uva e mosto

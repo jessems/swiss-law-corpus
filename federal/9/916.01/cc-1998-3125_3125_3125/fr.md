@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061101-fr-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20061201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 31
+du 7 décembre 1998 (Etat le 12
 
-octobre 2006)
+décembre 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -785,8 +785,8 @@ modification du tarif des douanes annexé à la loi sur le tarif des douanes ain
 d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE
 sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du 23 nov.
 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. I de l’O du
-DFE du 14 sept. 2006 (RO 2006 3863) et le ch. I de l’O de l’OFAG du 23 oct. 2006
-(RO 2006 4229).
+DFE du 14 sept. 2006 (RO 2006 3863), le ch. I de l’O de l’OFAG du 23 oct. 2006
+(RO 2006 4229) et le ch. I de l'O du DFE du 27 nov. 2006 (RO 2006 5177).
 
 13
 
@@ -3658,6 +3658,9 @@ Numéro du tarif
 9033
 9034
 9038
+[1]
+
+30
 
 Droit de
 Texte complémentaire
@@ -3666,25 +3669,25 @@ douane par
 [1]
 (Fr.)
 
-41.00
-41.00
+36.00
+36.00
 18.70
 18.70
-41.00
-11.30
+36.00
+9.90
 61.00
-15.00
-31.40
-9.00
+13.20
+27.60
+8.50
 61.00
-31.40
-41.00
-23.90
-15.00
+27.60
+36.00
+21.00
+13.20
 18.70
 18.70
-25.80
-14.10
+22.70
+12.40
 10.00
 10.00
 
@@ -3703,10 +3706,8 @@ Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 
-[1] Les droits de douane qui s’écartent du tarif général sont
+Les droits de douane qui s’écartent du tarif général sont
 imprimés en caractères italiques gras.
-
-30
 
 916.01
 
