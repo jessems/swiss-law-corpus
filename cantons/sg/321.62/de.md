@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.62"
 title: "Taxordnung der kantonalen Psychiatrischen Dienste und der Geriatrischen Klinik am Bürgerspital St.Gallen"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/74290/de"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/74292/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14708"
 format: "pdf"
 ---
@@ -56,26 +56,27 @@ Fürstentum Liechtenstein8 und Schweizerbürger mit steuerlichem Wohnsitz im
 Ausland;
 c) Personen mit steuerlichem Wohnsitz im Ausland.
 2. Ausnahmen
-Art. 5.
-1
-Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen sind gleichgestellt
-Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen:
-a) die bei einem Krankenversicherer nach Art. 2 Abs. 1 Bst. a dieses Erlasses
-aufgrund öffentlich-rechtlicher Vorschriften9 pflichtversichert sind;
-b) die einer unaufschiebbaren Behandlung bedürfen und deren Kosten von einer
-st.gallischen politischen Gemeinde als Notfallgemeinde übernommen werden.
+Art. 5.9
+1 Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen gleichgestellt sind
+Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen, die einer
+unaufschiebbaren Behandlung bedürfen und deren Kosten von einer st.gallischen
+politischen Gemeinde als Notfallgemeinde übernommen werden.
 b) stationäre, teilstationäre und ambulante Patientinnen und Patienten
 Art. 6.
-1 Als stationäre Patientin oder stationärer Patient gilt:
+1
+Als stationäre Patientin oder stationärer Patient gilt:
 a) wer sich länger als 24 Stunden in der Psychiatrischen oder Geriatrischen Klinik
 aufhält;
 b) wer vor Ablauf von 24 Stunden Aufenthalt in der Psychiatrischen oder
-
 Geriatrischen Klinik stirbt;
 c) wer vor Ablauf von 24 Stunden Aufenthalt in eine andere stationäre Einrichtung
+
 verlegt wird.
-2 Als teilstationäre Patientin oder teilstationärer Patient gilt, wer in einer Tagesoder Nachtklinik behandelt wird.
-3 Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und
+2 Als teilstationäre Patientin oder teilstationärer Patient gilt, wer in einer Tages-
+
+oder Nachtklinik behandelt wird.
+3
+Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und
 Patienten.
 
 c) Privatpatientinnen und Privatpatienten
@@ -89,8 +90,7 @@ in einem Einzel- oder in einem Zweibettzimmer untergebracht, wenn nicht
 betriebliche Gründe die Unterbringung in einem Mehrbettzimmer erfordern.
 d) Hotelkomfort oder Arztwahl
 Art. 8.
-1
-Patientinnen und Patienten der Allgemeinen Abteilung können in der
+1 Patientinnen und Patienten der Allgemeinen Abteilung können in der
 Geriatrischen Klinik im Rahmen der betrieblichen Möglichkeiten gegen Aufpreis:
 a) in einem Einzel- oder Zweibettzimmer untergebracht werden;
 b) die Behandlung durch eine Chefärztin oder einen Chefarzt, eine leitende Ärztin
@@ -143,30 +143,30 @@ wird. Für Suchtpatientinnen und -patienten erfolgt die Mitteilung vor Ablauf vo
 Patientinnen und Patienten vor Ablauf von 60 Tagen und für gerontopsychiatrische
 Patientinnen und Patienten vor Ablauf von 90 Tagen Aufenthalt.
 b) Vorschuss
-
 Art. 12.
-1 Selbstzahlerinnen und Selbstzahler leisten den von der Verwaltung der
+1
+Selbstzahlerinnen und Selbstzahler leisten den von der Verwaltung der
+
 kantonalen Psychiatrischen Dienste oder der Geriatrischen Klinik festgesetzten
 Kostenvorschuss, der die voraussichtlichen Kosten deckt.
-2
-Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag geleistet.
+2 Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag geleistet.
+
 Ambulante Patientinnen und Patienten
 Art. 13.
-1
-Ambulante Patientinnen und Patienten bringen auf Verlangen der Verwaltung der
+1 Ambulante Patientinnen und Patienten bringen auf Verlangen der Verwaltung der
 kantonalen Psychiatrischen Dienste oder der Geriatrischen Klinik eine
 Kostengutsprache bei.
 
 III. Stationäre Patientinnen und Patienten
 Grundsatz
 Art. 14.
-1
-Für stationäre Patientinnen und Patienten erheben die Psychiatrische und die
+1 Für stationäre Patientinnen und Patienten erheben die Psychiatrische und die
 Geriatrische Klinik Tagestaxen und Taxen für besondere Leistungen.
 2
 Die Taxen werden nach den im Anhang zu dieser Taxordnung festgesetzten
 Ansätzen erhoben.
-3 Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
+3
+Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
 St.Gallen wird der einweisenden Behörde des Urteilskantons die Differenz nach
 Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März
 199410 in Rechnung gestellt.
@@ -175,24 +175,24 @@ a) Ein- und Austritt sowie interne Verlegung
 Art. 15.
 1
 Für den Ein- und den Austrittstag wird die volle Tagestaxe entrichtet.
-2 Bei interner Verlegung wird am Verlegungstag die Tagestaxe der aufnehmenden
+2
+Bei interner Verlegung wird am Verlegungstag die Tagestaxe der aufnehmenden
 Abteilung entrichtet.
 b) Urlaub
 Art. 16.
-1 Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein Urlaub
+1
+Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein Urlaub
 bewilligt, wird für den Tag des Weggangs und für den Tag der Rückkehr die volle
 Tagestaxe erhoben.
 Taxen für besondere Leistungen
 a) Allgemeine Abteilung
 1. Vergütung durch Versicherer
 Art. 17.
-1
-Medikamente, die beim Austritt abgegeben werden, und in Auftrag gegebene
+1 Medikamente, die beim Austritt abgegeben werden, und in Auftrag gegebene
 Zeugnisse, Berichte und Gutachten werden zusätzlich in Rechnung gestellt.
 2. Vergütung durch Patientin oder Patient
 Art. 18.
-1
-Die Patientin oder der Patient trägt die Kosten für:
+1 Die Patientin oder der Patient trägt die Kosten für:
 a) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen,
 Toilettengegenständen und dergleichen;
 b) Aufwendungen bei Urlaub oder Flucht;
@@ -205,7 +205,8 @@ Verlegungstransporte in andere Spitäler und Kliniken, Transporte privater Natur
 und Beförderung privater Begleitpersonen;
 f) Hilfsmittel und andere Utensilien, die beim Austritt abgegeben werden;
 g) besondere Leistungen im Todesfall.
-2 Patientinnen und Patienten, die eine Hilflosenentschädigung nach dem
+2
+Patientinnen und Patienten, die eine Hilflosenentschädigung nach dem
 Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember
 194611 oder nach dem Bundesgesetz über die Invalidenversicherung vom 19. Juni
 195912 erhalten, wird diese Entschädigung zusätzlich in Rechnung gestellt.
@@ -216,13 +217,14 @@ In der Privatabteilung werden in Rechnung gestellt:
 a) Zuschlag für freie Arztwahl;
 b) Hotelleriezuschlag für Einzel- oder Zweibettzimmer;
 c) Zuschlag für sonstige Leistungen;
-
 d) Zuschlag für Investitionskosten;
 e) Zuschlag für ungedeckte Betriebskosten bei krankenversicherten Patientinnen
+
 und Patienten aus dem Kanton St.Gallen.
-2 Patientinnen und Patienten der Allgemeinen Abteilung, die in die Privatabteilung
+Patientinnen und Patienten der Allgemeinen Abteilung, die in die Privatabteilung
 übertreten, haben nur für die Zeit des Aufenthaltes in der Privatabteilung die
 Zuschläge nach Abs. 1 dieser Bestimmung zu entrichten.
+2
 
 IV. Teilstationäre Patientinnen und Patienten
 Grundsatz
@@ -272,6 +274,11 @@ Nr.
 Allgemeinpsychiatrie Psychotherapie/ Gerontopsychiatrie Sucht
 (inkl. Geronto akut) Psychosomatik (Reha)
 Fr.
+Fr.
+Fr.
+Fr.
+
+101.1
 
 Personen mit
 steuerlichem Wohnsitz
@@ -290,12 +297,9 @@ in einem anderen
 Kanton oder im
 Fürstentum
 Liechtenstein
-
-Fr.
-
-Fr.
-
-Fr.
+101.2115 übrige
+411.Sozialversicherer (UV,
+IV, MV, SUVA)
 
 224.60
 
@@ -315,12 +319,6 @@ Fr.
 
 457.-
 
-101.1
-
-101.2115 übrige
-411.Sozialversicherer (UV,
-IV, MV, SUVA)
-
 411.-
 
 411.-
@@ -328,6 +326,29 @@ IV, MV, SUVA)
 411.-
 
 101.22
+
+Krankenversicherer, 528.Behörden, private
+Fürsorgeeinrichtungen,
+übrige Garanten und
+Selbstzahler
+
+101.3
+
+Personen mit
+steuerlichem Wohnsitz
+im Ausland
+Personen aus den
+528.deutschen
+Bundesländern BadenWürttemberg und
+Bayern und dem
+österreichischen
+Bundesland Vorarlberg
+übrige Personen
+554.-
+
+101.31
+
+101.32
 
 543.-
 
@@ -346,28 +367,6 @@ IV, MV, SUVA)
 386.-
 
 532.-
-
-101.3
-
-101.31
-
-101.32
-
-Krankenversicherer, 528.Behörden, private
-Fürsorgeeinrichtungen,
-übrige Garanten und
-Selbstzahler
-Personen mit
-steuerlichem Wohnsitz
-im Ausland
-Personen aus den
-528.deutschen
-Bundesländern BadenWürttemberg und
-Bayern und dem
-österreichischen
-Bundesland Vorarlberg
-übrige Personen
-554.-
 
 102 Taxen für besondere Leistungen
 102.1 Leistungen nach Art. 17
@@ -457,14 +456,11 @@ Allgemeinen Abteilung
 112.11 im Einzelzimmer (Grundpauschale)
 112.12 im Zweibettzimmer (Grundpauschale)
 112.13 Zuschlag für Zimmer mit WC
-
-90.50.15.-
-
 112.14 Zuschlag für Zimmer mit Bad oder Dusche
-
-15.-
-
 112.2 Aufpreis für freie Arztwahl
+
+90.50.15.15.-
+
 112.21 Honorare für ärztliche Leistungen
 Zusätzlicher Hotelkomfort kann nicht mit freier
 Arztwahl kombiniert werden.
@@ -555,16 +551,11 @@ Selbstkosten
 
 20Kantonale Psychiatrische Dienste
 20.1 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen (Krankenversicherer,
-Behörden und private Fürsorgeeinrichtungen)
+120.Behörden und private Fürsorgeeinrichtungen)
 (davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
 20.2 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen (andere Garanten und
-Selbstzahler)
+240.Selbstzahler)
 (davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
-
-120.-
-
-240.-
-
 20.3 Personen mit steuerlichem Wohnsitz in einem anderen Kanton oder im Fürstentum 300.Liechtenstein (Krankenversicherer, Behörden, private Fürsorgeeinrichtungen, übrige
 Garanten und Selbstzahler)
 (davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
@@ -659,14 +650,15 @@ in der Schweiz
 Fr. 1.10
 
 35Logopädische Leistungen
-
 35.1 Krankenversicherer für gemäss Vertrag zwischen H+ Die Spitäler der
 Personen mit
 Schweiz, santésuisse, der
 steuerlichem Wohnsitz Medizinaltarifkommission UVG, der
 im Kanton St.Gallen Invalidenversicherung und dem Bundesamt für
 Militärversicherung zum Taxpunktwert von
-Fr. 1.35.2 Krankenversicherer für gemäss Vertrag zwischen H+ Die Spitäler der
+Fr. 1.-
+
+35.2 Krankenversicherer für gemäss Vertrag zwischen H+ Die Spitäler der
 andere Personen sowie Schweiz, santésuisse, der
 übrige Garanten und Medizinaltarifkommission UVG, der
 Selbstzahler
@@ -723,7 +715,8 @@ Sozialversicherung abzüglich 10 Prozent
 1 In Vollzug ab 1. Juli 2003. Geändert durch Nachtrag vom 6. Januar 2004, nGS
 39-13; II. Nachtrag vom 28. September 2004, nGS 39-112; III. Nachtrag vom
 22. Februar 2005, nGS 40-41; IV. Nachtrag vom 16. August 2005, nGS 40-71; V.
-Nachtrag vom 22. August 2006, nGS 41-72.
+Nachtrag vom 22. August 2006, nGS 41-72; VI. Nachtrag vom 21. November
+2006, nGS 42-10.
 2 sGS 311.1.
 3 SR 832.10.
 4 SR 832.20.
@@ -733,8 +726,7 @@ Nachtrag vom 22. August 2006, nGS 41-72.
 8 Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus dem
 Fürstentum Liechtenstein in den st.gallischen Heil- und Pflegeanstalten
 St.Pirminsberg und Wil, sGS 322.51.
-9 Art. 1 ff. des EG zur Bundesgesetzgebung über die Krankenversicherung vom
-9. November 1995, sGS 331.11.
+9 Fassung gemäss VI. Nachtrag.
 10 SR 832.10.
 11 SR 831.10.
 12 SR 831.20.
