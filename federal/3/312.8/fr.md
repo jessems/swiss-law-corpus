@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Loi fédérale du 20 juin 2003 sur l'investigation secrète (LFIS)"
 short: "LFIS"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20050101-fr-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’investigation secrète
 312.8
 
 (LFIS)
-du 20 juin 2003 (Etat le 23 mars 2004)
+du 20 juin 2003 (Etat le 19 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123 de la Constitution1,
@@ -85,12 +85,28 @@ ou les recherches n’auraient aucune chance d’aboutir ou seraient excessiveme
 2 L’investigation secrète peut être ordonnée aux fins de poursuivre les infractions
 
 visées par:
-a3. les art. 111, 112, 122, 138 à 140, 143, al. 1, 144, al. 3, 144bis, ch. 1, al. 2, 2,
-al. 2, 146, al. 1 et 2, 147, al. 1 et 2, 148, 156, 157, ch. 2, 160, 183 à 185, 187,
-188, 191, 192, 195, 196, 197, ch. 3, 221, al. 1 et 2, 223, ch. 1, 224, 226 à
-228, 231 à 234, 237, ch. 1, 238, al. 1, 240, al. 1, 241, al. 1, 242, 244, al. 2,
-251, 260bis, 260ter, 264 à 266, 271, 272, ch. 2, 273, 274, ch. 1, al. 2, 277,
-ch. 1, 305bis, ch. 2, 310, 322ter, 322quater, 322septies du code pénal4;
+a.3 les art. 111, 112, 122, 138 à 140, 143, al. 1, 144, al. 3, 144bis, ch. 1, al. 2, et
+ch. 2, al. 2, 146, al. 1 et 2, 147, al. 1 et 2, 148, 156, 157, ch. 2, 160, 182 à
+185, 187, 188, 191, 192, 195, 197, ch. 3, 221, al. 1 et 2, 223, ch. 1, 224, 226
+à 228, 231 à 234, 237, ch. 1, 238, al. 1, 240, al. 1, 241, al. 1, 242, 244, al. 2,
+251, 260bis, 260ter, 264 à 266, 271, 272, ch. 2, 273, 274. ch. 1, al. 2, 277,
+ch. 1, 305bis, ch. 2, 310, 322ter, 322quater et 322septies du code pénal4;
+
+3
+
+4
+5
+6
+7
+
+8
+9
+10
+11
+12
+
+2
+
 b.
 
 les art. 86, 86a, 103, ch. 1, 106, al. 1 et 2, 108 à 113, 115, 116, 121, 130 à
@@ -109,7 +125,7 @@ les art. 29 et 32 de la loi du 23 décembre 1959 sur l’énergie atomique7;
 
 e.
 
-l’art. 19, ch. 18, 2e phrase et ch. 28, l’art. 20, ch. 1, 2e phrase, de la loi du
+l’art. 19, ch. 18, 2e phrase et ch. 29, l’art. 20, ch. 1, 2e phrase, de la loi du
 3 octobre 1951 sur les stupéfiants9;
 
 f.
@@ -125,36 +141,17 @@ h.
 
 l’art. 23, al. 2 de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers12.
 
-Art. 5
-
-Désignation
-
-1 Le commandant d’un corps de police chargé de tâches de police judiciaire peut,
-
-moyennant son consentement, désigner une personne comme agent infiltré si des
-actes punissables visés à l’art. 4 doivent être élucidés.
-3
-
-4
-5
-6
-7
-8
-9
-10
-11
-12
-
-2
-
-A l’entrée en vigueur de la LF du 21 mars 2003 concernant la modification du code pénal
-et de la LF sur la surveillance de la correspondance par poste et télécommunication
-(Financement du terrorisme) (FF 2003 2532), l’art. 260quinquies sera ajouté à
-l’énumération de la let. a.
+Nouvelle teneur selon l'art. 2 ch. 2 de l'AF du 24 mars 2006 portant approbation et mise
+en oeuvre du Protocole facultatif du 25 mai 2000 se rapportant à la Convention relative
+aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants, en vigueur depuis le 1er déc. 2006
+(RO 2006 5437 5440; FF 2005 2639).
 RS 311.0
 RS 321.0
 RS 514.51
-RS 732.0
+[RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933
+art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719
+annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie nucléaire
+(RS 732.1)
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
 RS 812.121
 RS 946.202
@@ -163,8 +160,16 @@ RS 142.20
 
 Investigation secrète - LF
 
+Art. 5
+
 312.8
 
+Désignation
+
+1 Le commandant d’un corps de police chargé de tâches de police judiciaire peut,
+
+moyennant son consentement, désigner une personne comme agent infiltré si des
+actes punissables visés à l’art. 4 doivent être élucidés.
 2 Il peut désigner comme agent infiltré:
 
 a.
@@ -231,16 +236,18 @@ pour les autorités cantonales: à l’autorité judiciaire désignée par le ca
 
 indiquant brièvement les motifs. Elle peut autoriser la désignation à titre provisoire
 ou sous condition, demander que le dossier soit complété ou exiger d’autres éclaircissements.
-3 L’autorisation est accordée pour un an au plus. Avant l’échéance de l’autorisation,
-le commandement de la police fait un rapport sur le déroulement de l’investigation
-secrète et demande si nécessaire une prolongation de l’autorisation.
 
 3
 
 312.8
-Art. 9
 
 Procédure pénale fédérale
+
+3 L’autorisation est accordée pour un an au plus. Avant l’échéance de l’autorisation,
+le commandement de la police fait un rapport sur le déroulement de l’investigation
+secrète et demande si nécessaire une prolongation de l’autorisation.
+
+Art. 9
 
 Droits et obligations
 
@@ -301,14 +308,14 @@ b.
 elle dirige et soutient l’agent infiltré pendant toute la durée de l’intervention
 et évalue constamment les risques;
 
+Investigation secrète - LF
+
+312.8
+
 c.
 
 elle fixe par écrit les éventuels rapports donnés oralement et tient le dossier
 conformément à l’art. 9, al. 2;
-
-Investigation secrète - LF
-
-312.8
 
 d.
 
@@ -363,6 +370,12 @@ dement de la police met en lieu sûr les titres qui ont servi à l’attester.
 veille, si nécessaire, à ce qu’un soutien adéquat lui soit apporté après coup. Il en va
 de même pour les tiers impliqués dans l’enquête.
 
+5
+
+312.8
+
+Procédure pénale fédérale
+
 Section 2
 
 Intervention dans le cadre d’une procédure pénale
@@ -380,12 +393,6 @@ le procureur général de la Confédération et les juges d’instruction fédé
 b.
 
 les autorités cantonales compétentes de poursuite pénale.
-
-5
-
-312.8
-
-Procédure pénale fédérale
 
 Art. 15
 
@@ -433,6 +440,16 @@ sous condition, demander que le dossier soit complété ou exiger d’autres éc
 3 L’autorisation est accordée pour un an au plus. Avant l’échéance de l’autorisation,
 l’autorité qui a ordonné l’investigation fait un rapport sur le déroulement de
 l’investigation secrète et demande si nécessaire une prolongation de l’autorisation.
+13
+
+6
+
+RS 812.121
+
+Investigation secrète - LF
+
+312.8
+
 4 Lorsque l’intervention d’un agent infiltré étranger est ordonnée, l’autorité chargée
 
 de l’autoriser examine si les conditions prévues à l’art. 5 relatives à la désignation
@@ -443,17 +460,7 @@ dossier tous les documents y relatifs. Les informations recueillies au cours de
 l’investigation secrète ne peuvent être utilisées ni pour d’autres enquêtes ni à charge
 d’un accusé.
 
-13
-
-6
-
-RS 812.121
-
-Investigation secrète - LF
-
 Art. 19
-
-312.8
 
 Fin de l’investigation secrète
 
@@ -499,6 +506,13 @@ commis par des personnes qui ne figurent pas dans l’autorisation ordonnant
 l’investigation secrète, les informations recueillies peuvent être utilisées pour autant
 qu’une investigation secrète puisse également être ordonnée contre la personne
 soupçonnée.
+
+7
+
+312.8
+
+Procédure pénale fédérale
+
 4 La personne de contact rapporte les faits énumérés aux al. 2 et 3 à l’autorité qui a
 
 ordonné l’investigation secrète; les faits visés à l’al. 3 sont en même temps rapportés
@@ -507,13 +521,7 @@ ordonné l’investigation secrète; les faits visés à l’al. 3 sont en même
 
 née à tout acte d’enquête reconnaissable, afin de ne pas compromettre l’investigation
 secrète.
-
-7
-
-312.8
 Art. 22
-
-Procédure pénale fédérale
 
 Communication
 
@@ -564,6 +572,8 @@ il peut interroger lui-même l’agent infiltré.
 discrétion.
 4 Les mesures de protection suivantes peuvent notamment être ordonnées:
 
+8
+
 a.
 
 la modification de l’apparence et de la voix de l’agent infiltré;
@@ -581,13 +591,13 @@ d.
 l’exclusion de l’accusé, si la confrontation devait constituer une menace
 considérable pour l’agent infiltré.
 
+Investigation secrète - LF
+
+312.8
+
 5 Les mêmes mesures sont prises si nécessaire en faveur de tiers ayant collaboré à
 
 l’investigation secrète.
-
-8
-
-Investigation secrète - LF
 
 Section 3
 
@@ -596,8 +606,6 @@ Dispositions finales
 Art. 24
 
 Modification du droit en vigueur
-
-312.8
 
 Les textes législatifs ci-après sont modifiés comme suit:
 1. Code pénal14
