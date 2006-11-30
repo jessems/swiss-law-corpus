@@ -4,8 +4,8 @@ sr: "0.748.127.192.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/258"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (mit Anhang und Schlussakte)"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20060101-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/258/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-258-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 25. April 2006)
+(Stand am 27. Dezember 2006)
 
 Die Schweizerische Eidgenossenschaft, nachstehend «Schweiz» genannt,
 die Europäische Gemeinschaft, nachstehend «Gemeinschaft» genannt,
@@ -655,18 +655,19 @@ Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen
 Abschnitt G (Luftverkehr) Nummer 1 der Akte über den Beitritt der Tschechischen
 Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
 Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
-der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
-die Europäische Union begründenden Verträge sind anwendbar)
-
 9
 
 Bereinigt durch Art. 1–3 des Beschlusses Nr. 1/2004 des Luftverkehrsausschusses
 Gemeinschaft/Schweiz vom 6. April 2004 (AS 2004 2895), Art. 1–2 der Beschlüsse
-Nr. 3/2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 22. April 2004
-(AS 2004 2899) sowie Nr. 1/2005 des Luftverkehrsausschusses Gemeinschaft/Schweiz
-vom 12. Juli 2005 (AS 2005 4767) und Art. 1–3 des Beschlusses Nr. 2/2005 des
-Luftverkehrsausschusses Gemeinschaft/Schweiz vom 25. Nov. 2005, in Kraft seit
-1. Jan. 2006 (AS 2006 1413).
+Nr. 3/2004 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 22. April 2004 (AS
+2004 2899) sowie Nr. 1/2005 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom
+12. Juli 2005 (AS 2005 4767), Art. 1–3 des Beschlusses Nr. 2/2005 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 25. Nov. 2005 (AS 2006 1413), des Beschlusses Nr.
+2/2006 des Luftverkehrsausschusses Gemeinschaft/Schweiz vom 18. Okt. 2006 (AS 2006
+5967), Art. 1 des Beschlusses Nr. 3/2006 des Luftverkehrsausschusses Gemeinschaft/
+Schweiz vom 27. Okt. 2006 (AS 2006 5971), Art. 1-4 des Beschlusses Nr. 1/2006 des
+Luftverkehrsausschusses Gemeinschaft/Schweiz vom 18. Okt. 2006 (AS 2006 5987) und
+Art. 1 des Beschlusses Nr. 4/2006 des Luftverkehrsausschusses Gemeinschaft/Schweiz
+vom 27. Okt. 2006, in Kraft seit 1. Dez. 2006 (AS 2006 5991).
 
 15
 
@@ -674,6 +675,8 @@ Luftverkehrsausschusses Gemeinschaft/Schweiz vom 25. Nov. 2005, in Kraft seit
 
 Luftfahrt
 
+der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
+die Europäische Union begründenden Verträge sind anwendbar)
 Nr. 2409/92
 Verordnung des Rates vom 23. Juli 1992 über Flugpreise und Luftfrachtraten.
 (Art. 1–11)
@@ -705,8 +708,6 @@ Regions Airline Association (ERA) und der International Air Carrier Association
 (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation
 für das fliegende Personal der Zivilluftfahrt.
 Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
-Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
-ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
 
 16
 
@@ -714,6 +715,8 @@ Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+Die Schweiz wendet die Richtlinie nach einer Übergangsfrist an, die genauso lang
+ist wie die Umsetzungsfrist, die in der Richtlinie für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
 Nr. 93/104
 Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung, geändert durch die Richtlinie 2000/34/EG vom 22. Juni 2000.
 Die Bestimmungen der Richtlinie sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
@@ -756,12 +759,21 @@ Erlaubnissen für Luftfahrtpersonal zur Ausübung von Tätigkeiten in der Zivill
 Nr. 95/93
 Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft.
 (Art. 1–12)
+Nr. 793/2004
+Verordnung (EG) Nr. 793/2004 des Europäischen Parlaments und des Rates vom
+21. April 2004 zur Änderung der Verordnung (EWG) Nr. 95/93 des Rates über
+gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft
+(Art. 1, 2)
 Nr. 96/67
 Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft.
 (Art. 1–9, 11–23, 25)
 Nr. 2027/97
 Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen.
 (Art. 1–8)
+Nr. 889/2002
+Verordnung (EG) Nr. 889/2002 des Europäischen Parlaments und des Rates vom 13.
+Mai 2002 zur Änderung der Verordnung (EG) Nr. 2027/97 des Rates über die Haftung von Luftfahrtunternehmen bei Unfällen
+(Art. 1, 2)
 
 2. Wettbewerbsregeln
 Verweise in den folgenden Rechtsakten auf Artikel 81 und 82 EG-Vertrag sind als
@@ -771,6 +783,12 @@ Verordnung des Rates vom 6. Februar 1962: Erste Durchführungsverordnung zu den
 Artikeln 81 und 82 des EWG-Vertrags in der durch Verordnung Nr. 59, Verordnung
 Nr. 118/63/EWG, Verordnung (EWG) Nr. 2822/71 geänderten und ergänzten Fassung und durch Verordnung (EG) Nr. 1216/1999 des Rates vom 10. Juni 1999.
 (Art. 1–9, 10 Abs. 1–2, Art. 11–14, 15 Abs. 1–2, 4–6, Art. 16 Abs. 1–2, Art. 17–24)
+18
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
 Nr. 141/62
 Verordnung des Rates vom 26. November 1962 über die Nichtanwendung der
 Verordnung Nr. 17 des Rates auf den Verkehr, geändert durch die Verordnungen
@@ -781,13 +799,6 @@ Verordnung der Kommission vom 21. Dezember 1994 über die Form, den Inhalt
 und die anderen Einzelheiten der Anträge und Anmeldungen nach der Verordnung
 Nr. 17 des Rates.
 (Art. 1–5)
-
-18
-
-Luftverkehr - Abk. mit der EG
-
-0.748.127.192.68
-
 Nr. 99/63
 Verordnung der Kommission vom 25. Juli 1963 über die Anhörung nach Artikel 19
 Absätze 1 und 2 der Verordnung Nr. 17 des Rates.
@@ -808,6 +819,12 @@ Nr. 3652/93*
 Verordnung der Kommission vom 22. Dezember 1993 zur Anwendung vom Artikel 81 Absatz 3 des Vertrages auf bestimmte Gruppen von Vereinbarungen zwischen Unternehmen über computergesteuerte Buchungssysteme für den Luftverkehr.
 * Abgelaufen, aber bis zur Annahme einer neuen Regelung von Bedeutung zur Politikausrichtung
 
+19
+
+0.748.127.192.68
+
+Luftfahrt
+
 Nr. 1617/93
 Verordnung der Kommission vom 25. Juni 1993 zur Anwendung von Artikel 81
 Absatz 3 EWG-Vertrag auf Gruppen von Vereinbarungen, Beschlüssen und aufeinander abgestimmten Verhaltensweisen betreffend die gemeinsame Planung und
@@ -818,15 +835,8 @@ Nr. 1083/99 der Kommission vom 26. Mai 1999, durch die Verordnung (EG)
 Nr. 1324/2001 der Kommission vom 29. Juni 2001 und durch die Verordnung (EG)
 Nr. 1105/2002 der Kommission vom 25. Juni 2002 (Art. 1–7).
 Die Bestimmungen der Verordnung sind für die Zwecke des Abkommens mit folgender Anpassung zu verstehen:
-19
-
-0.748.127.192.68
-
-Luftfahrt
-
 Die Schweiz wendet die Verordnung nach einer Übergangsfrist an, die genauso lang
-ist wie die Umsetzungsfrist, die in der Verordnung für die Mitgliedstaaten der
-Gemeinschaft festgelegt wurde.
+ist wie die Umsetzungsfrist, die in der Verordnung für die Mitgliedstaaten der Gemeinschaft festgelegt wurde.
 Nr. 4261/88
 Verordnung der Kommission vom 16. Dezember 1988 über die Beschwerden,
 Anträge sowie über die Anhörung gemäss der Verordnung (EWG) Nr. 3975/87 des
@@ -849,61 +859,188 @@ Richtlinie der Kommission vom 25. Juni 1980 über die Transparenz der finanziell
 Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen,
 geändert durch die Richtlinie 85/413 der Kommission vom 24. Juli 1985 (Art. 1–3).
 (Art. 1–9)
-Nr. 447/98
-Verordnung der Kommission vom 1. März 1998 über die Anmeldungen, über die
-Fristen sowie über die Anhörung nach der Verordnung (EWG) Nr. 4064/89 des
-Rates über die Kontrolle von Unternehmenszusammenschlüssen.
-Nr. 2842/98
-Verordnung der Kommission vom 22. Dezember 1998 über die Anhörung in
-bestimmten Verfahren nach Artikel 85 und 86 EG-Vertrag.
-Nr. 2843/98
-Verordnung der Kommission vom 22. Dezember 1998 über die Form, den Inhalt
-und die anderen Einzelheiten der Anträge und Anmeldungen nach den Verordnungen (EWG) Nr. 1017/68, (EWG) Nr. 4056/86 und (EWG) Nr. 3975/87 des Rates
-über die Anwendung der Wettbewerbsregeln auf den Bereich Verkehr.
+
 20
 
 Luftverkehr - Abk. mit der EG
 
 0.748.127.192.68
 
+Nr. 447/98
+Verordnung der Kommission vom 1. März 1998 über die Anmeldungen, über die
+Fristen sowie über die Anhörung nach der Verordnung (EWG) Nr. 4064/89 des
+Rates über die Kontrolle von Unternehmenszusammenschlüssen.
+Nr. 2842/98
+Verordnung der Kommission vom 22. Dezember 1998 über die Anhörung in bestimmten Verfahren nach Artikel 85 und 86 EG-Vertrag.
+Nr. 2843/98
+Verordnung der Kommission vom 22. Dezember 1998 über die Form, den Inhalt
+und die anderen Einzelheiten der Anträge und Anmeldungen nach den Verordnungen (EWG) Nr. 1017/68, (EWG) Nr. 4056/86 und (EWG) Nr. 3975/87 des Rates
+über die Anwendung der Wettbewerbsregeln auf den Bereich Verkehr.
+
 3. Technische Harmonisierung
 Nr. 3922/91
 Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
 Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
 (Art. 1–3, 4 Abs. 2, Art. 5–11, 13)
-Nr. 93/65
-Richtlinie des Rates vom 19. Juli 1993 über die Aufstellung und Anwendung kompatibler technischer Spezifikationen für die Beschaffung von Ausrüstungen und
-Systemen für das Flugverkehrsmanagement.
-(Art. 1–5, 7–10)
-(Der Anhang sollte ergänzt werden und Swisscontrol sowie alle anderen Schweizer
-Organisationen gemäss Art. 5 beinhalten.)
-(Die Änderungen in Anhang I aufgrund von Anhang II Kapitel 8 (Verkehrspolitik)
-Abschnitt G (Luftverkehr) Nummer 2 der Akte über den Beitritt der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
-der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
-die Europäische Union begründenden Verträge sind anwendbar)
-Nr. 97/15
-Richtlinie der Kommission vom 25. März 1997 zur Übernahme von EurocontrolNormen und zur Änderung der Richtlinie 93/65/EWG des Rates über die Aufstellung und Anwendung kompatibler technischer Spezifikationen für die Beschaffung
-von Ausrüstungen und Systemen für das Flugverkehrsmanagement.
-(Art. 1–4, 6)
 
 4. Flugsicherheit
-Nr. 94/56/EC
+Nr. 94/56
 Richtlinie des Rates vom 21. November 1994 über Grundsätze für die Untersuchung
 von Unfällen und Störungen in der Zivilluftfahrt.
 (Art. 1–13)
-Nr. 36/2004
-Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates vom 21. April
-2004 über die Sicherheit von Luftfahrzeugen aus Drittstaaten, die Flughäfen in der
-Gemeinschaft anfliegen.
-(Artikel 1 bis 9 und 11 bis 14)
+Nr. 1592/2002
+Verordnung des europäischen Parlaments und des Rates vom 15. Juli 2002 zur
+Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
+Europäischen Agentur für Flugsicherheit10 (nachstehend: ‹die Verordnung›).
+Die Agentur verfügt auch in der Schweiz über die ihr durch die Verordnung zugewiesenen Zuständigkeiten.
+Die Kommission verfügt auch in der Schweiz über die ihr aufgrund von Artikel 10
+Absätze 2, 4 und 6, Artikel 16 Absatz 4, Artikel 29 Absatz 3 Buchstabe i, Artikel 31
+Absatz 3, Artikel 32 Absatz 5 und Artikel 53 Absatz 4 der Verordnung zugewiesenen Zuständigkeiten.
+
+10
+
+ABl. L 240 vom 7.9.2002, S. 1.
 
 21
 
 0.748.127.192.68
 
 Luftfahrt
+
+Unbeschadet der horizontalen Anpassung gemäss dem ersten Gedankenstrich des
+Anhangs des Abkommens zwischen der Europäischen Gemeinschaft und der
+Schweizerischen Eidgenossenschaft über den Luftverkehr gelten die Verweise auf
+die «Mitgliedstaaten» in Artikel 54 der Verordnung oder in den Bestimmungen des
+Beschlusses 1999/468/EG in dieser Bestimmung nicht für die Schweiz.
+Die Verordnung ist nicht so auszulegen, dass der EASA die Zuständigkeit übertragen wird, im Rahmen internationaler Übereinkünfte für andere Zwecke im Namen
+der Schweiz zu handeln als zur Unterstützung bei der ihr aus solchen Übereinkünften erwachsenden Verpflichtungen.
+Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgenden
+Anpassungen zu verstehen:
+a) Artikel 9 wird wie folgt geändert:
+(i)
+
+In Absatz 1 werden nach den Worten ‹der Gemeinschaft› die Worte ‹oder
+der Schweiz› eingefügt;
+
+(ii) In Absatz 2 Buchstabe a werden nach den Worten ‹die Gemeinschaft› die
+Worte ‹oder die Schweiz› eingefügt;
+(iii) Absatz 2 Buchstaben b und c werden gestrichen;
+(iv) Der folgende Absatz 3 wird eingefügt:
+«(3) Verhandelt die Gemeinschaft mit einem Drittland über den Abschluss
+eines Abkommens, in dem bestimmt wird, dass ein Mitgliedstaat oder die
+Agentur Bescheinigungen auf der Grundlage der von der Luftfahrtbehörde
+des betreffenden Drittlandes ausgestellten Bescheinigungen ausstellen können, bemüht sie sich darum, für die Schweiz ein Angebot für ein ähnliches
+Abkommen mit dem betreffenden Drittland zu erreichen.
+Die Schweiz bemüht sich ihrerseits darum, mit Drittländern Abkommen zu
+schliessen, die denen der Gemeinschaft entsprechen.»
+b) Dem Artikel 20 wird folgender Absatz angefügt:
+«(4) Abweichend von Artikel 12 Absatz 2 Buchstabe a der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften können
+schweizerische Staatsangehörige, die im Besitz ihrer vollen staatsbürgerlichen
+Rechte sind, vom Exekutivdirektor der Agentur auf Vertragsbasis eingestellt werden.»
+c) Dem Artikel 21 wird folgender Absatz angefügt:
+«Die Schweiz wendet auf die Agentur das Protokoll über die Vorrechte und Befreiungen der Europäischen Gemeinschaften an, das diesem Anhang als Anhang A
+angefügt ist, gemäss der Anlage zu Anhang A.»
+d) In Artikel 28 wird am Ende von Absatz 2 Folgendes angefügt:
+«Die Schweiz beteiligt sich in vollem Umfang am Verwaltungsrat und hat dort die
+gleichen Rechte und Pflichten wie EU-Mitgliedstaaten mit Ausnahme des Stimmrechts.»
+22
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+e) Dem Artikel 48 wird folgender Absatz angefügt:
+«(8) Die Schweiz leistet den in Absatz 1 Buchstabe a genannten finanziellen Beitrag
+auf der Grundlage folgender Formel:
+S (0.2/100) + S [1 – (a+b) 0.2/100] c/C
+Dabei ist:
+S = der Teil des Haushalts der Agentur, der nicht durch die in Absatz 1 Buchstaben b und c genannten Gebühren und Entgelte abgedeckt ist.
+a = die Zahl der assoziierten Staaten
+b = die Zahl der EU-Mitgliedstaaten
+c = der Beitrag der Schweiz zum ICAO-Haushalt
+C = der Gesamtbeitrag der EU –Mitgliedstaaten und der assoziierten Staaten zum
+ICAO-Haushalt.›
+f) Dem Artikel 50 wird folgender Absatz angefügt:
+«Die Bestimmungen für die Finanzkontrolle in der Schweiz im Hinblick auf die
+Teilnehmer an den Aktivitäten der Agentur durch die Gemeinschaft sind in Anhang
+B dieses Anhangs niedergelegt.»
+g) Anhang II der Verordnung wird auf folgende Luftfahrzeuge als Produkte im
+Sinne von Artikel 2 Absatz 3 Buchstabe a Ziffer ii der Verordnung (EG)
+Nr. 1702/2003 der Kommission vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie
+für die Zulassung von Entwicklungs- und Herstellungsbetrieben11 ausgedehnt:
+A/c - [HB IDJ] – Typ CL600-2B19
+A/c - [HB-IGM] – Typ Gulfstream G-V-SP
+A/c - [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – Typ Gulfstream
+G-V
+A/c - [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – Typ Gulfstream G-IV
+A/c - [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – Typ MD 900»
+Nr. 1643/2003
+Verordnung des Europäischen Parlaments und des Rates vom 22. Juli 2003 zur
+Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
+Europäischen Agentur für Flugsicherheit12
+Nr. 1701/2003
+Verordnung der Kommission vom 24. September 2003 zur Anpassung von Artikel 6
+der Verordnung (EG) Nr. 1592/2002 des Europäischen Parlaments und des Rates zur
+11
+12
+
+ABl. L 243 vom 27.9.2003, S. 6.
+ABl. L 245 vom 29.9.2003, S. 7.
+
+23
+
+0.748.127.192.68
+
+Luftfahrt
+
+Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer
+Europäischen Agentur für Flugsicherheit13
+Nr. 1702/2003
+Verordnung (EG) Nr. 1702/2003 der Kommission vom 24. September 2003 zur
+Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeitsund Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und
+Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
+Der Wortlaut der Verordnung ist für die Zwecke des Abkommens mit folgender
+Anpassung zu verstehen:
+Artikel 2 wird wie folgt geändert:
+In den Absätzen 3, 4, 6, 8, 10, 11, 13 und 14 wird die Datumsangabe ‹28. September
+2003› durch den Wortlaut ‹Tag des Inkrafttretens des Beschlusses des Luftverkehrsausschusses Gemeinschaft/Schweiz, die Verordnung 1592/2002 in den Anhang
+des Abkommens einzubeziehen›, ersetzt.
+Nr. 2042/2003
+Verordnung (EG) Nr. 2042/2003 der Kommission vom 20. November 2003 über die
+Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen
+Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für
+Organisationen und Personen, die diese Tätigkeiten ausführen.
+Nr. 381/2005
+Verordnung (EG) Nr. 381/2005 der Kommission vom 7. März 2005 zur Änderung
+der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge
+und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von
+Entwicklungs- und Herstellungsbetrieben.
+Nr. 488/2005
+Verordnung (EG) Nr. 488/2005 der Kommission vom 21. März 2005 über die von
+der Europäischen Agentur für Flugsicherheit erhobenen Gebühren und Entgelte.
+Nr. 36/2004
+Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates vom 21. April
+2004 über die Sicherheit von Luftfahrzeugen aus Drittstaaten, die Flughäfen in der
+Gemeinschaft anfliegen.
+(Artikel 1 bis 9 und 11 bis 14)
+13
+
+24
+
+ABl. L 243 vom 27.9.2003, S. 5.
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+Nr. 104/2004
+Verordnung der Kommission vom 22. Januar 2004 zur Festlegung von Vorschriften
+für Organisation und Besetzung der Beschwerdekammer der Europäischen Agentur
+für Flugsicherheit14
+Nr. 2003/42
+Richtlinie 2003/42/EG des Europäischen Parlaments und des Rates vom 13. Juni
+2003 über die Meldung von Ereignissen in der Zivilluftfahrt
+(Art. 1–12)
 
 5. Luftsicherheit
 Nr. 2320/2002
@@ -926,15 +1063,619 @@ Bereich der Zivilluftfahrt.
 Nr. 1138/2004
 Verordnung (EG) der Kommission vom 21. Juni 2004 zur Festlegung einer gemeinsamen Definition der sensiblen Teile der Sicherheitsbereiche auf Flughäfen.
 
-6. Sonstiges
+14
+
+ABl. L 16 vom 23.1.2004, S. 20.
+
+25
+
+0.748.127.192.68
+
+Luftfahrt
+
+Nr. 781/2005
+Verordnung (EG) Nr. 781/2005 der Kommission vom 24. Mai 2005 zur Änderung
+der Verordnung (EG) Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit.
+(Art. 1, 2)
+Nr. 857/2005
+Verordnung (EG) Nr. 857/2005 der Kommission vom 6. Juni 2005 zur Änderung
+der Verordnung (EG) Nr. 622/2003 zur Festlegung von Massnahmen für die Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit.
+(Art. 1, 2)
+
+6. Flugverkehrsmanagement
+Nr. 549/2004
+Verordnung (EG) Nr. 549/2004 des Europäischen Parlaments und des Rates vom
+10. März 2004 zur Festlegung des Rahmens für die Schaffung eines einheitlichen
+europäischen Luftraums (‹Rahmenverordnung›).
+Die Kommission verfügt in der Schweiz über die ihr nach Artikel 6, Artikel 8 Absatz 1, Artikel 10, Artikel 11 und Artikel 12 verliehenen Befugnisse.
+Unbeschadet der horizontalen Anpassungen gemäss dem ersten Spiegelstrich des
+Anhangs des Abkommens zwischen der Europäischen Gemeinschaft und der
+Schweizerischen Eidgenossenschaft über den Luftverkehr sind Bezugnahmen auf
+‹Mitgliedstaaten› in Artikel 5 der Verordnung 549/2004 oder in den Bestimmungen
+des Beschlusses 1999/468/EG, der in dieser Bestimmung genannt wird, nicht so zu
+verstehen, dass sie auf die Schweiz Anwendung finden.
+Nr. 550/2004
+Verordnung (EG) Nr. 550/2004 des Europäischen Parlaments und des Rates vom
+10. März 2004 über die Erbringung von Flugsicherungsdiensten im einheitlichen
+europäischen Luftraum (‹Flugsicherungsdienste-Verordnung›).
+Die Kommission verfügt gegenüber der Schweiz über die ihr nach Artikel 16, der
+wie folgt geändert wird, verliehenen Befugnisse.
+Der Text der Verordnung ist für die Zwecke des Abkommens mit folgenden Anpassungen zu lesen:
+a)
+
+Artikel 3 wird wie folgt geändert:
+
+In Absatz 2 werden die Wörter ‹und der Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+b)
+
+Artikel 7 wird wie folgt geändert:
+
+In Absatz 1 und Absatz 6 werden die Wörter ‹und der Schweiz› nach den Wörtern
+‹der Gemeinschaft› eingefügt.
+c)
+26
+
+Artikel 8 wird wie folgt geändert:
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+In Absatz 1 werden die Wörter ‹und der Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+d)
+
+Artikel 10 wird wie folgt geändert:
+
+In Absatz 1 werden die Wörter ‹und der Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+e)
+
+Artikel 16 Absatz 3 erhält folgende Fassung:
+
+‹(3) Die Kommission richtet ihre Entscheidung an die Mitgliedstaaten und unterrichtet den Dienstleister hiervon, soweit er rechtlich betroffen ist›.
+Nr. 551/2004
+Verordnung (EG) Nr. 551/2004 des Europäischen Parlaments und des Rates vom
+10. März 2004 über die Ordnung und Nutzung des Luftraums im einheitlichen
+europäischen Luftraum (‹Luftraum-Verordnung›).
+Die Kommission verfügt in der Schweiz über die ihr nach Artikel 2, Artikel 3 Absatz 5 und Artikel 10 verliehenen Befugnisse.
+Nr. 552/2004
+Verordnung (EG) Nr. 552/2004 des Europäischen Parlaments und des Rates vom
+10. März 2004 über die Interoperabilität des europäischen Flugverkehrsmanagementnetzes (‹Interoperabilitäts-Verordnung›).
+Die Kommission verfügt in der Schweiz über die ihr nach Artikel 4, Artikel 7 und
+Artikel 10 Absatz 3 verliehenen Befugnisse.
+Der Text der Verordnung ist für die Zwecke des Abkommens mit folgenden Anpassungen zu lesen:
+a)
+
+Artikel 5 wird wie folgt geändert:
+
+In Absatz 2 werden die Wörter ‹oder der Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+b)
+
+Artikel 7 wird wie folgt geändert:
+
+In Absatz 4 werden die Wörter ‹oder der Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+c)
+
+Anhang III wird wie folgt geändert:
+
+In Abschnitt 3, zweiter und letzter Spiegelstrich, werden die Wörter ‹oder der
+Schweiz› nach den Wörtern ‹der Gemeinschaft› eingefügt.
+Nr. 2096/2005
+Verordnung (EG) Nr. 2096/2005 der Kommission vom 20. Dezember 2005 zur
+Festlegung gemeinsamer Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten.
+Die Kommission verfügt in der Schweiz über die ihr nach Artikel 9 verliehenen
+Befugnisse.
+
+27
+
+0.748.127.192.68
+
+Luftfahrt
+
+Nr. 2150/2005
+Verordnung (EG) Nr. 2150/2005 der Kommission vom 23. Dezember 2005 über
+gemeinsame Regeln für die flexible Luftraumnutzung.
+
+7. Sonstiges
 Nr. 90/314
 Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen.
 (Art. 1–10)
 Nr. 93/13
 Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen.
 (Art. 1–11)
+Nr. 261/2004
+Verordnung (EG) Nr. 261/2004 des Europäischen Parlaments und des Rates vom
+11. Februar 2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung
+oder grosser Verspätung von Flügen.
+(Art. 1–18)
+Nr. 2003/96
+Richtlinie 2003/96 des Rates vom 27. Oktober 2003 zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen
+und elektrischem Strom.
+(Art. 14 Abs. 1 Bst. b und Abs. 2)
 
-22
+28
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+Anhang A
+
+Protokoll über die Vorrechte und Befreiungen
+der Europäischen Gemeinschaften
+Die hohen Vertragsparteien,
+in der Erwägung, dass die Europäischen Gemeinschaften und die Europäische Investitionsbank nach Artikel 28 des Vertrags zur Einsetzung eines gemeinsamen Rates
+und einer gemeinsamen Kommission der Europäischen Gemeinschaften diese Gemeinschaften und die Europäische Investitionsbank im Hoheitsgebiet der Mitgliedstaaten die zur Erfüllung ihrer Aufgabe erforderlichen Vorrechte und Befreiungen
+geniessen,
+sind über folgende Bestimmungen übereingekommen, die diesem Vertrag beigefügt
+sind:
+
+Kapitel I
+Vermögensgegenstände, Liegenschaften, Guthaben und Geschäfte
+der Europäischen Gemeinschaften
+Art. 1
+Die Räumlichkeiten und Gebäude der Gemeinschaften sind unverletzlich. Sie dürfen
+nicht durchsucht, beschlagnahmt, eingezogen oder enteignet werden.
+Die Vermögensgegenstände und Guthaben der Gemeinschaften dürfen ohne Ermächtigung des Gerichtshofes nicht Gegenstand von Zwangsmassnahmen der Verwaltungsbehörden oder Gerichte sein.
+Art. 2
+Die Archive der Gemeinschaften sind unverletzlich.
+Art. 3
+Die Gemeinschaften, ihre Guthaben, Einkünfte und sonstigen Vermögensgegenstände sind von jeder direkten Steuer befreit.
+Die Regierungen der Mitgliedstaaten treffen in allen Fällen, in denen es ihnen möglich ist, geeignete Massnahmen für den Erlass oder die Erstattung des Betrages der
+indirekten Steuern und Verkaufsabgaben, die in den Preisen für bewegliche oder
+unbewegliche Güter inbegriffen sind, wenn die Gemeinschaften für ihren Dienstbedarf grössere Einkäufe tätigen, bei denen derartige Steuern und Abgaben im Preis
+enthalten sind. Die Durchführung dieser Massnahmen darf jedoch den Wettbewerb
+innerhalb der Gemeinschaften nicht verfälschen.
+Von den Abgaben, die lediglich die Vergütung für Leistungen gemeinnütziger
+Versorgungsbetriebe darstellen, wird keine Befreiung gewährt.
+29
+
+0.748.127.192.68
+
+Luftfahrt
+
+Art. 4
+Die Gemeinschaften sind von allen Zöllen sowie Ein- und Ausfuhrverboten und
+-beschränkungen bezüglich der zu ihrem Dienstgebrauch bestimmten Gegenstände
+befreit; die in dieser Weise eingeführten Gegenstände dürfen im Hoheitsgebiet des
+Staates, in das sie eingeführt worden sind, weder entgeltlich noch unentgeltlich
+veräussert werden, es sei denn zu Bedingungen, welche die Regierung dieses Staates
+genehmigt.
+Den Gemeinschaften steht ferner für ihre Veröffentlichungen Befreiung von Zöllen
+sowie Ein- und Ausfuhrverboten und -beschränkungen zu.
+Art. 5
+Die Europäische Gemeinschaft für Kohle und Stahl darf Devisen aller Art und
+Konten in jeder beliebigen Währung besitzen.
+
+Kapitel II
+Nachrichtenübermittlung und Ausweise
+Art. 6
+Den Organen der Gemeinschaften steht für ihre amtliche Nachrichtenübermittlung
+und die Übermittlung aller ihrer Schriftstücke im Hoheitsgebiet jedes Mitgliedstaats
+die gleiche Behandlung wie den diplomatischen Vertretungen zu.
+Der amtliche Schriftverkehr und die sonstige amtliche Nachrichtenübermittlung der
+Organe der Gemeinschaften unterliegen nicht der Zensur.
+Art. 7
+1. Die Präsidenten der Organe der Gemeinschaften können den Mitgliedern und
+Bediensteten dieser Organe Ausweise ausstellen, deren Form vom Rat bestimmt
+wird und die von den Behörden der Mitgliedstaaten als gültige Reiseausweise anerkannt werden. Diese Ausweise werden den Beamten und sonstigen Bediensteten
+nach Massgabe des Statuts der Beamten und der Beschäftigungsbedingungen für die
+sonstigen Bediensteten der Gemeinschaften ausgestellt.
+Die Kommission kann Abkommen zur Anerkennung dieser Ausweise als im Hoheitsgebiet dritter Länder gültige Reiseausweise schliessen.
+2. Artikel 6 des Protokolls über die Vorrechte und Immunitäten der Europäischen
+Gemeinschaft für Kohle und Stahl findet jedoch weiterhin Anwendung auf diejenigen Mitglieder und Bediensteten der Organe, die bei Inkrafttreten dieses Vertrags im
+Besitz des in dem genannten Artikel vorgesehenen Ausweises sind, und zwar bis zur
+Anwendung von Absatz 1.
+
+30
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+Kapitel III
+Mitglieder des Europäischen Parlaments
+Art. 8
+Die Reise der Mitglieder des Europäischen Parlaments zum und vom Tagungsort des
+Europäischen Parlaments unterliegt keinen verwaltungsmässigen oder sonstigen
+Beschränkungen.
+Die Mitglieder des Europäischen Parlaments erhalten bei der Zollabfertigung und
+Devisenkontrolle:
+a)
+
+seitens ihrer eigenen Regierung dieselben Erleichterungen wie hohe Beamte,
+die sich in offiziellem Auftrag vorübergehend ins Ausland begeben;
+
+b)
+
+seitens der Regierungen der anderen Mitgliedstaaten dieselben Erleichterungen wie ausländische Regierungsvertreter mit vorübergehendem offiziellem
+Auftrag.
+
+Art. 9
+Wegen einer in Ausübung ihres Amtes erfolgten Äusserung oder Abstimmung
+dürfen Mitglieder des Europäischen Parlaments weder in ein Ermittlungsverfahren
+verwickelt noch festgenommen oder verfolgt werden.
+Art. 10
+Während der Dauer der Sitzungsperiode des Europäischen Parlaments:
+a)
+
+steht seinen Mitgliedern im Hoheitsgebiet ihres eigenen Staates die den Parlamentsmitgliedern zuerkannte Unverletzlichkeit zu,
+
+b)
+
+können seine Mitglieder im Hoheitsgebiet jedes anderen Mitgliedstaats weder festgehalten noch gerichtlich verfolgt werden.
+
+Die Unverletzlichkeit besteht auch während der Reise zum und vom Tagungsort des
+Europäischen Parlaments.
+Bei Ergreifung auf frischer Tat kann die Unverletzlichkeit nicht geltend gemacht
+werden; sie steht auch nicht der Befugnis des Europäischen Parlaments entgegen,
+die Unverletzlichkeit eines seiner Mitglieder aufzuheben.
+
+31
+
+0.748.127.192.68
+
+Luftfahrt
+
+Kapitel IV
+Vertreter der Mitgliedstaaten, die an den Arbeiten der Organe
+der Europäischen Gemeinschaften teilnehmen
+Art. 11
+Den Vertretern der Mitgliedstaaten, die an den Arbeiten der Organe der Gemeinschaften teilnehmen, sowie ihren Beratern und Sachverständigen stehen während der
+Ausübung ihrer Tätigkeit und auf der Reise zum und vom Tagungsort die üblichen
+Vorrechte, Befreiungen und Erleichterungen zu.
+Dies gilt auch für die Mitglieder der beratenden Organe der Gemeinschaften.
+
+Kapitel V
+Beamte und sonstige Bedienstete der Europäischen Gemeinschaften
+Art. 12
+Den Beamten und sonstigen Bediensteten der Gemeinschaften stehen im Hoheitsgebiet jedes Mitgliedstaats ohne Rücksicht auf ihre Staatsangehörigkeit folgende
+Vorrechte und Befreiungen zu:
+
+32
+
+a)
+
+Befreiung von der Gerichtsbarkeit bezüglich der von ihnen in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen
+und schriftlichen Äusserungen, jedoch vorbehaltlich der Anwendung der Bestimmungen der Verträge über die Vorschriften betreffend die Haftung der
+Beamten und sonstigen Bediensteten gegenüber den Gemeinschaften und
+über die Zuständigkeit des Gerichtshofes für Streitsachen zwischen den Gemeinschaften und ihren Beamten sowie sonstigen Bediensteten. Diese Befreiung gilt auch nach Beendigung ihrer Amtstätigkeit;
+
+b)
+
+Befreiung von Einwanderungsbeschränkungen und von der Meldepflicht für
+Ausländer; das Gleiche gilt für ihre Ehegatten und die von ihnen unterhaltenen Familienmitglieder;
+
+c)
+
+die den Beamten der internationalen Organisationen üblicherweise gewährten Erleichterungen auf dem Gebiet der Vorschriften des Währungs- und
+Devisenrechts;
+
+d)
+
+das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände bei Antritt ihres Dienstes in das in Frage stehende Land zollfrei
+einzuführen und bei Beendigung ihrer Amtstätigkeit in diesem Land ihre
+Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände zollfrei
+wieder auszuführen, vorbehaltlich der Bedingungen, welche die Regierung
+des Landes, in dem dieses Recht ausgeübt wird, in dem einen und anderen
+Fall für erforderlich erachtet;
+
+e)
+
+das Recht, das zu ihrem eigenen Gebrauch bestimmte Kraftfahrzeug, sofern
+es im Land ihres letzten ständigen Aufenthalts oder in dem Land, dem sie
+angehören, zu den auf dem Binnenmarkt dieses Landes geltenden Bedin-
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+gungen erworben worden ist, zollfrei einzuführen und es zollfrei wieder auszuführen, vorbehaltlich der Bedingungen, welche die Regierung des in Frage
+stehenden Landes in dem einen und anderen Fall für erforderlich erachtet.
+Art. 13
+Von den Gehältern, Löhnen und anderen Bezügen, welche die Gemeinschaften ihren
+Beamten und sonstigen Bediensteten zahlen, wird zugunsten der Gemeinschaften
+eine Steuer gemäss den Bestimmungen und dem Verfahren erhoben, die vom Rat
+auf Vorschlag der Kommission festgelegt werden.
+Die Beamten und sonstigen Bediensteten sind von innerstaatlichen Steuern auf die
+von den Gemeinschaften gezahlten Gehälter, Löhne und Bezüge befreit.
+Art. 14
+Die Beamten und sonstigen Bediensteten der Gemeinschaften, die sich lediglich zur
+Ausübung einer Amtstätigkeit im Dienst der Gemeinschaften im Hoheitsgebiet eines
+anderen Mitgliedstaats als des Staates niederlassen, in dem sie zur Zeit des Dienstantritts bei den Gemeinschaften ihren steuerlichen Wohnsitz haben, werden in den
+beiden genannten Staaten für die Erhebung der Einkommen-, Vermögen- und Erbschaftsteuer sowie für die Anwendung der zur Vermeidung der Doppelbesteuerung
+zwischen den Mitgliedstaaten der Gemeinschaften geschlossenen Abkommen so
+behandelt, als hätten sie ihren früheren Wohnsitz beibehalten, sofern sich dieser in
+einem Mitgliedstaat der Gemeinschaften befindet. Dies gilt auch für den Ehegatten,
+soweit dieser keine eigene Berufstätigkeit ausübt, sowie für die Kinder, die unter der
+Aufsicht der in diesem Artikel bezeichneten Personen stehen und von ihnen unterhalten werden.
+Das im Hoheitsgebiet des Aufenthaltsstaats befindliche bewegliche Vermögen der in
+Absatz 1 bezeichneten Personen ist in diesem Staat von der Erbschaftsteuer befreit;
+für die Veranlagung dieser Steuer wird es vorbehaltlich der Rechte dritter Länder
+und der etwaigen Anwendung internationaler Abkommen über die Doppelbesteuerung als in dem Staat des steuerlichen Wohnsitzes befindlich betrachtet.
+Ein lediglich zur Ausübung einer Amtstätigkeit im Dienste anderer internationaler
+Organisationen begründeter Wohnsitz bleibt bei der Anwendung dieses Artikels
+unberücksichtigt.
+Art. 15
+Der Rat legt auf Vorschlag der Kommission durch einstimmigen Beschluss das
+System der Sozialleistungen für die Beamten und sonstigen Bediensteten der Gemeinschaften fest.
+
+33
+
+0.748.127.192.68
+
+Luftfahrt
+
+Art. 16
+Der Rat bestimmt auf Vorschlag der Kommission und nach Anhörung der anderen
+betroffenen Organe die Gruppen von Beamten und sonstigen Bediensteten der
+Gemeinschaften, auf welche die Artikel 12, 13 Absatz 2 und Artikel 14 ganz oder
+teilweise Anwendung finden.
+Namen, Dienstrang und -stellung sowie Anschrift der Beamten und sonstigen Bediensteten dieser Gruppen werden den Regierungen der Mitgliedstaaten in regelmässigen Zeitabständen mitgeteilt.
+
+Kapitel VI
+Vorrechte und Befreiungen der Vertretungen dritter Länder,
+die bei den Europäischen Gemeinschaften beglaubigt sind
+Art. 17
+Der Mitgliedstaat, in dessen Hoheitsgebiet sich der Sitz der Gemeinschaften befindet, gewährt den bei den Gemeinschaften beglaubigten Vertretungen dritter Länder
+die üblichen diplomatischen Vorrechte und Befreiungen.
+
+Kapitel VII
+Allgemeine Bestimmungen
+Art. 18
+Die Vorrechte, Befreiungen und Erleichterungen werden den Beamten und sonstigen
+Bediensteten der Gemeinschaften ausschliesslich im Interesse der Gemeinschaften
+gewährt.
+Jedes Organ der Gemeinschaften hat die Befreiung eines Beamten oder sonstigen
+Bediensteten in allen Fällen aufzuheben, in denen dies nach seiner Auffassung den
+Interessen der Gemeinschaften nicht zuwiderläuft.
+Art. 19
+Bei der Anwendung dieses Protokolls handeln die Organe der Gemeinschaften und
+die verantwortlichen Behörden der beteiligten Mitgliedstaaten im gegenseitigen
+Einvernehmen.
+Art. 20
+Die Artikel 12−15 und 18 finden auf die Mitglieder der Kommission Anwendung.
+
+34
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+Art. 21
+Die Artikel 12−15 und 18 finden auf die Richter, die Generalanwälte, den Kanzler
+und die Hilfsberichterstatter des Gerichtshofes Anwendung; die Bestimmungen des
+Artikels 3 der Protokolle über die Satzung des Gerichtshofes betreffend die Befreiung der Richter und Generalanwälte von der Gerichtsbarkeit bleiben hiervon unberührt.
+Art. 22
+Dieses Protokoll gilt auch für die Europäische Investitionsbank, die Mitglieder ihrer
+Organe, ihr Personal und die Vertreter der Mitgliedstaaten, die an ihren Arbeiten
+teilnehmen; die Bestimmungen des Protokolls über die Satzung der Bank bleiben
+hiervon unberührt.
+Die Europäische Investitionsbank ist ausserdem von allen Steuern und sonstigen
+Abgaben anlässlich der Erhöhungen ihres Kapitals sowie von den verschiedenen
+Förmlichkeiten befreit, die hiermit in dem Staat, in dem sie ihren Sitz hat, verbunden
+sind. Desgleichen werden bei ihrer etwaigen Auflösung und Liquidation keine
+Abgaben erhoben. Ferner unterliegt die Tätigkeit der Bank und ihrer Organe, soweit
+sie nach Massgabe der Satzung ausgeübt wird, nicht der Umsatzsteuer.
+Art. 23
+Dieses Protokoll gilt auch für die Europäische Zentralbank, die Mitglieder ihrer
+Beschlussorgane und ihre Bediensteten; die Bestimmungen des Protokolls über die
+Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank bleiben hiervon unberührt.
+Die Europäische Zentralbank ist ausserdem von allen Steuern und sonstigen Abgaben anlässlich der Erhöhungen ihres Kapitals sowie von den verschiedenen Förmlichkeiten befreit, die hiermit in dem Staat, in dem sie ihren Sitz hat, verbunden sind.
+Ferner unterliegt die Tätigkeit der Bank und ihrer Beschlussorgane, soweit sie nach
+Massgabe der Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank ausgeübt wird, nicht der Umsatzsteuer.
+Die vorstehenden Bestimmungen gelten auch für das Europäische Währungsinstitut.
+Bei seiner Auflösung oder Liquidation werden keine Abgaben erhoben.
+Zu Urkund dessen haben die unterzeichneten Bevollmächtigten ihre Unterschriften
+unter dieses Protokoll gesetzt.
+Geschehen zu Brüssel am achten April neunzehnhundertfünfundsechzig.
+(Es folgen die Unterschriften)
+
+35
+
+0.748.127.192.68
+
+Luftfahrt
+
+Anlage zum Anhang A
+
+Verfahren für die Anwendung des Protokolls über die Vorrechte und
+Befreiungen de Europäischen Gemeinschaften in der Schweiz
+1. Ausweitung der Anwendung auf die Schweiz
+Alle Verweise auf die Mitgliedstaaten im Protokoll über die Vorrechte und Befreiungen der Europäischen Gemeinschaften (nachstehend «Protokoll» genannt) sind so
+verstehen, dass auch die Schweiz einbezogen ist, sofern nicht in den nachstehenden
+Bestimmungen etwas anderes festgelegt ist.
+2. Befreiung der Agentur von den indirekten Steuern
+(einschliesslich Mehrwertsteuer)
+Aus der Schweiz ausgeführte Güter und Dienstleistungen unterliegen nicht der
+schweizerischen Mehrwertsteuer. Für Güter und Dienstleistungen, die der Agentur
+in der Schweiz für ihren Dienstbedarf geliefert werden, wird die Mehrwertsteuer
+gemäss Artikel 3 Absatz 2 des Protokolls erstattet. Eine Mehrwertsteuerbefreiung
+wird gewährt, wenn der tatsächliche Ankaufspreis der in der Rechnung oder einem
+gleichwertigen Dokument aufgeführten Güter und Dienstleistungen mindestens
+100 Schweizer Franken beträgt (einschliesslich Steuern).
+Zur Erstattung der Mehrwertsteuer sind der Eidgenössischen Steuerverwaltung,
+Hauptabteilung Mehrwertsteuer, die entsprechenden schweizerischen Formulare
+vorzulegen. Die Anträge werden grundsätzlich innerhalb von drei Monaten ab
+Einreichung des Erstattungsantrags und Vorlage der erforderlichen Belege bearbeitet.
+3. Verfahren für die Anwendung der Bestimmungen in Bezug auf
+das Personal der Agentur
+In Bezug auf Artikel 13 Absatz 2 des Protokolls befreit die Schweiz nach den
+Grundsätzen ihres innerstaatlichen Rechts die Beamten und sonstigen Bediensteten
+der Agentur im Sinne des Artikels 2 der Verordnung (Euratom, EGKS, EWG)
+Nr. 549/69 des Rates15 die einer gemeinschaftsinternen Steuer zugunsten der Gemeinschaft unterliegen, von den Bundes-, Kanton- und Gemeindesteuern auf die von
+der Gemeinschaft gezahlten Gehälter, Löhne und anderen Bezüge.
+Für die Zwecke der Anwendung des Artikels 14 des Protokolls gilt die Schweiz
+nicht als Mitgliedstaat im Sinne von Ziffer 1 dieser Anlage.
+
+15
+
+36
+
+Verordnung (Euratom, EGKS, EWG) Nr. 549/69 des Rates vom 25. März 1969 zur
+Bestimmung der Gruppen von Beamten und sonstigen Bediensteten der Europäischen
+Gemeinschaften, auf welche die Art. 12, 13 Abs. 2 und Art. 14 des Protokolls über die
+Vorrechte und Befreiungen der Gemeinschaften Anwendung finden (ABl. L 74 vom
+27.3.1969, S. 1). Verordnung zuletzt geändert durch die Verordnung Nr. 1749/2002 (ABl.
+L 264 vom 2.10.2002, S. 13).
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+Die Beamten und sonstigen Bediensteten der Agentur sowie ihre Familienmitglieder, die dem Sozialversicherungssystem für die Beamten und. sonstigen Bediensteten der Gemeinschaft angeschlossen sind, sind nicht verpflichtet, sich am Sozialversicherungssystem der Schweiz beteiligen.
+Für alle Fragen im Zusammenhang mit den Beziehungen zwischen der Agentur oder
+der Kommission und ihrem Personal hinsichtlich der Anwendung der Verordnung
+(Euratom, EGKS, EWG) Nr. 259/68 des Rates16 und der übrigen Bestimmungen des
+Gemeinschaftsrechts zur Festlegung der Arbeitsbedingungen ist ausschliesslich der
+Gerichtshof der Europäischen Gemeinschaften zuständig.
+
+16
+
+Verordnung (EWG, Euratom, EGKS) Nr. 259/68 des Rates vom 29. Febr. 1968 zur
+Festlegung des Statuts der Beamten der Europäischen Gemeinschaften und der
+Beschäftigungsbedingungen für die sonstigen Bediensteten dieser Gemeinschaften sowie
+zur Einführung von Sondermassnahmen, die vorübergehend auf die Beamten der
+Kommission anwendbar sind (ABl. L 56 vom 4.3.1968, S. 1). Verordnung zuletzt
+geändert durch die Verordnung (EG, Euratom) Nr. 2104/2005 (ABl. L 337 vom
+22.12.2005, S. 7).
+
+37
+
+0.748.127.192.68
+
+Luftfahrt
+
+Anhang B
+
+Finanzkontrolle in Bezug auf die schweizerischen Teilnehmer an
+Aktivitäten der Europäischen Agentur für Flugsicherheit
+Art. 1
+
+Direkte Kommunikation
+
+Die Agentur und die Kommission stehen in direkter Verbindung mit allen in der
+Schweiz ansässigen Personen oder Einrichtungen, die an Aktivitäten der Agentur als
+Vertragnehmer, Teilnehmer an einem Programm der Agentur, aus Mitteln der Agentur oder der Gemeinschaft bezahlte Person oder als Subunternehmer teilnehmen.
+Diese Personen können der Kommission und der Agentur direkt alle Informationen
+und einschlägigen Unterlagen übermitteln, die sie ihr gemäss den Rechtsakten, auf
+die sich dieser Beschluss bezieht, und den in Anwendung derselben geschlossenen
+Verträge oder Vereinbarungen zu liefern haben.
+Art. 2
+
+Rechnungsprüfungen
+
+1. Gemäss der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates vom 25. Juni
+2002 über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen
+Gemeinschaften17 und der vom Verwaltungsrat der Agentur am 23. Dezember
+2002 verabschiedeten Haushaltsordnung, gemäss der Verordnung (EG, Euratom)
+Nr. 2343/2002 der Kommission vom 23. Dezember 2002 betreffend die Rahmenfinanzregelung für Einrichtungen gemäss Artikel 185 der Verordnung (EG, Euratom)
+Nr. 1605/2002 des Rates über die Haushaltsordnung für den Gesamthaushaltsplan
+der Europäischen Gemeinschaften18 sowie den übrigen Rechtsvorschriften, auf die
+sich dieser Beschluss bezieht, können die mit den in der Schweiz ansässigen Begünstigten geschlossenen Verträge oder Vereinbarungen sowie die mit ihnen gemeinsam gefassten Beschlüsse vorsehen, dass Bedienstete der Agentur und der
+Kommission oder andere von ihnen beauftragte Personen jederzeit wissenschaftliche, finanzielle, technische oder sonstige Prüfungen bei den Begünstigten oder
+ihren Subunternehmern durchführen können.
+2. Bedienstete der Agentur und der Kommission oder andere von der Agentur und
+der Kommission beauftragte Personen erhalten in angemessenem Umfang Zugang
+zu Einrichtungen, Arbeiten und Unterlagen und zu allen Informationen —auch in
+elektronischer Form—, die zur Durchführung solcher Prüfungen erforderlich sind.
+Dieses Zugangsrecht wird in den Verträgen oder Vereinbarungen zur Anwendung
+der in diesem Beschluss genannten Instrumente ausdrücklich festgelegt.
+3. Der Rechnungshof der Europäischen Gemeinschaften verfügt über dieselben
+Rechte wie die Kommission.
+4. Die Prüfungen können noch bis zu fünf Jahre nach Ablauf dieses Beschlusses
+oder nach Massgabe der jeweiligen Verträge oder Vereinbarungen und der gefassten
+Beschlüsse stattfinden.
+17
+18
+
+38
+
+ABl. L 248 vom 16.9.2002, S. 1.
+ABl. L 357 vom 31.12.2002, S. 72.
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
+
+5. Die schweizerische Bundesfinanzkontrolle wird von den auf schweizerischem
+Hoheitsgebiet durchgeführten Prüfungen zuvor unterrichtet. Diese Unterrichtung ist
+keine rechtliche Bedingung für die Durchführung dieser Prüfungen.
+Art. 3
+
+Kontrollen an Ort und Stelle
+
+1. Im Rahmen dieses Beschlusses ist die Kommission (OLAF) berechtigt, auf
+schweizerischem Hoheitsgebiet Kontrollen an Ort und Stelle nach Massgabe der
+Verordnung (EG, Euratom) Nr. 2185/96 des Rates vom 11. November 1996 betreffend die Kontrollen und Überprüfungen vor Ort durch die Kommission zum Schutz
+der finanziellen Interessen der Europäischen Gemeinschaften vor Betrug und anderen Unregelmässigkeiten19 durchzuführen.
+2. Die Vorbereitung und Durchführung Kontrollen an Ort und Stelle durch die
+Kommission erfolgt in enger Zusammenarbeit mit der schweizerischen Bundesfinanzkontrolle oder mit den anderen zuständigen, von der schweizerischen Bundesfinanzkontrolle bestimmten Behörden vor, die zu gegebener Zeit über den Gegenstand, den Zweck und die Rechtsgrundlage der Kontrollen unterrichtet werden, so
+dass sie die notwendige Unterstützung gewähren können. Zu diesem Zweck können
+die Bediensteten der zuständigen schweizerischen Behörden an den Kontrollen an
+Ort und Stelle teilnehmen.
+3. Auf Wunsch der betreffenden schweizerischen Behörden können die Kontrollen
+an Ort und Stelle gemeinsam von der Kommission und ihnen durchgeführt werden.
+4. Sollten sich die Teilnehmer des Programms einer Kontrolle oder einer Überprüfung an Ort und Stelle widersetzen, leisten die schweizerischen Behörden den Kontrolleuren der Kommission gemäss den nationalen Bestimmungen die notwendige
+Hilfe, damit diese ihre Kontrollaufgaben an Ort und Stelle durchführen können.
+5. Die Kommission teilt der schweizerischen Bundesfinanzkontrolle so schnell wie
+möglich alle Tatsachen und jeden Verdacht im Zusammenhang mit einer Unregelmässigkeit mit, von der sie bei der Kontrolle an Ort und Stelle Kenntnis erhalten hat.
+Die Kommission hat die genannte Behörde in jedem Fall über das Ergebnis dieser
+Kontrollen zu unterrichten.
+Art. 4
+
+Information und Konsultation
+
+1. Zur ordnungsgemässen Anwendung dieses Anhangs tauschen die zuständigen
+Behörden der Schweiz und der Gemeinschaft regelmässig Informationen aus und
+treten auf Wunsch einer der Vertragsparteien zu Konsultationen zusammen.
+2. Die schweizerischen Behörden informieren die Kommission unverzüglich über
+alle Tatsachen, von denen sie Kenntnis erhalten haben und die eine Unregelmässigkeit im Zusammenhang mit dem Abschluss und der Durchführung der Verträge oder
+Vereinbarungen vermuten lassen, die in Anwendung der Rechtsakte geschlossen
+wurden, auf die sich dieser Abschluss bezieht.
+
+19
+
+ABl. L 292 vom 15.11.1996, S. 2.
+
+39
+
+0.748.127.192.68
+Art. 5
+
+Luftfahrt
+
+Vertraulichkeit
+
+Die aufgrund dieses Anhangs übermittelten oder erhaltenen Informationen unterliegen, unabhängig von ihrer Form, dem Amtsgeheimnis und geniessen den Schutz, der
+vergleichbaren Informationen nach schweizerischem Recht und nach den entsprechenden Vorschriften für die Organe der Gemeinschaft zukommt. Diese Informationen dürfen nur an Personen weitergegeben werden, die in den Organe der Gemeinschaft, den Mitgliedstaaten oder der Schweiz aufgrund ihrer Funktion davon
+Kenntnis erhalten müssen, und zu keinem anderen Zweck als zur Gewährleistung
+eines wirksamen Schutzes der finanziellen Interessen der Vertragsparteien verwendet werden.
+Art. 6
+
+Verwaltungsrechtliche Massnahmen und Sanktionen
+
+Unbeschadet der Anwendung des schweizerischen Strafrechts können die Agentur
+oder die Kommission gemäss der Verordnung (EG, Euratom) Nr. 1605/2002 und
+Nr. 2342/2002 sowie der Verordnung (EG, Euratom) Nr. 2988/95 des Rates vom
+18. Dezember 1995 über den Schutz der finanziellen Interessen der Europäischen
+Gemeinschaften20 zu administrativen Massnahmen und Sanktionen greifen.
+Art. 7
+
+Einforderung und Vollstreckung
+
+Die Entscheidungen, welche die Agentur oder die Kommission innerhalb des Geltungsbereichs dieses Beschlusses treffen und die eine Zahlung auferlegen, sind in
+der Schweiz vollstreckbare Titel; dies gilt nicht gegenüber Staaten.
+Die Vollstreckungsklausel wird nach einer Prüfung, die sich lediglich auf die Echtheit des Titels erstrecken darf, von der Behörde erteilt, welche die schweizerische
+Regierung zu diesem Zweck bestimmt und der Agentur oder der Kommission benennt. Die Zwangsvollstreckung erfolgt nach den Vorschriften des schweizerischen
+Prozessrechts. Die Rechtmässigkeit der Vollstreckungsentscheidung unterliegt der
+Prüfung des Gerichtshofs der Europäischen Gemeinschaften.
+Die Urteile, die der Gerichtshof der Europäischen Gemeinschaften aufgrund einer
+Schiedsklausel fällt, sind unter den gleichen Bedingungen vollstreckbare Titel.
+
+20
+
+40
+
+ABl. L 312 vom 23.12.1995, S. 1.
 
 0.748.127.192.68
 
@@ -969,24 +1710,24 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-Gemeinsame Erklärung
-über die Abkommen mit Drittländern
-Die Vertragsparteien kommen überein, dass es wünschenswert ist, die notwendigen
-Schritte zu unternehmen, um eine Kohärenz zwischen ihren beiderseitigen Luftverkehrsbeziehungen und darüber hinausgehenden anderen Luftverkehrsabkommen auf
-der Grundlage derselben Prinzipien zu gewährleisten.
-
-23
+41
 
 0.748.127.192.68
 
 Luftfahrt
 
 Gemeinsame Erklärung
+über die Abkommen mit Drittländern
+Die Vertragsparteien kommen überein, dass es wünschenswert ist, die notwendigen
+Schritte zu unternehmen, um eine Kohärenz zwischen ihren beiderseitigen Luftverkehrsbeziehungen und darüber hinausgehenden anderen Luftverkehrsabkommen auf
+der Grundlage derselben Prinzipien zu gewährleisten.
+
+Gemeinsame Erklärung
 über künftige zusätzliche Verhandlungen
 Die Schweizerische Eidgenossenschaft und die Europäische Gemeinschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 210 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 221 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -1013,7 +1754,19 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
-EWR-Abkommen11 konsultieren.
+EWR-Abkommen22 konsultieren.
+
+21
+22
+
+42
+
+SR 0.632.401.2
+BBl 1992 IV 668
+
+Luftverkehr - Abk. mit der EG
+
+0.748.127.192.68
 
 Erklärung der Schweiz
 zu einer etwaigen Änderung des Statuts des EuGH
@@ -1022,10 +1775,11 @@ Die schweizerische Regierung bringt ihren Wunsch zum Ausdruck, dass bei einer
 dürfen, die Vertragsparteien ähnlicher Abkommen wie des vorliegenden sind, ermöglicht wird, beim Gerichtshof der Europäischen Gemeinschaften aufzutreten,
 auch für schweizerische Anwälte, die bei schweizerischen Gerichten zugelassen
 sind, die Möglichkeit geschaffen wird, beim Gerichtshof der Europäischen Gemeinschaften in Angelegenheiten aufzutreten, die dem Gerichtshof nach diesem Abkommen vorgelegt werden.
-10
-11
 
-24
+43
 
-SR 0.632.401.2
-BBl 1992 IV 668
+0.748.127.192.68
+
+44
+
+Luftfahrt
