@@ -1,378 +1,149 @@
 ---
 jurisdiction: "VD"
 number: "443.11.1"
-title: "RÈGLEMENT d'application de la loi du 27 novembre 1963 sur le cinéma"
+title: "RÈGLEMENT d'application de la loi du 27 juin 2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs"
 lang: "fr"
-version: "1982-09-03"
-source: "https://www.lexfind.ch/tolv/126651/fr"
+version: "2006-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/443.11.1?id=38867492-18bf-4a18-baa9-7d8f81e407fd"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22649"
-format: "pdf"
+format: "portal-html"
 ---
 
-443.11.1
 RÈGLEMENT
-d'application de la loi du 27 novembre 1963 sur le cinéma
-(RLCin)
-du 3 septembre 1982 (état: 01.04.2004)
+
+d'application de la loi du 27 juin 2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs
+
+(RLCVL)
+
+du 29 novembre 2006
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 27 novembre 1963 sur le cinéma A
-vu le préavis du Département de la justice, de la police et des affaires militaires B
+vu la loi du 27 juin 2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs[^1]
+
+vu le préavis du Département de la formation et de la jeunesse
+
 arrête
 
-Chapitre I
+# Titre I Organisation de l'organe cantonal de contrôle des films
 
-Attributions
+###### Art. 1 Organe cantonal de contrôle des films (OCCF) – a) désignation
 
-Art. 1
-1
+<sup>1</sup> Le département désigne les membres de l'Organe cantonal de contrôle des films (ci-après : l'OCCF) parmi les personnes qui ont un contact régulier, familial ou professionnel, avec des enfants et qui sont intéressées par les questions liées à la protection de la jeunesse et à l'éducation aux médias.
 
-Sous réserve des attributions communales sont compétents les services suivants:
--
+<sup>2</sup> Les membres de l'OCCF sont rétribués par des indemnités de séance, dont le montant est déterminé par le département.
 
-au Département de l'instruction publique et des cultes A (désigné ci-après:
-Département IPC), le secrétariat général du département,
+###### Art. 2 b) président
 
--
+<sup>1</sup> Le département désigne le président de l'OCCF.
 
-au Département de la justice, de la police et des affaires militaires B (désigné ci-après: Département JPAM), le Service de la police administrative en ce qui concerne les chapitres II, III et IV, le secrétariat général pour
-les autres matières,
+###### Art. 3 c) secrétariat
 
--
+<sup>1</sup> Le département assure le secrétariat de l'OCCF.
 
-au Département de la prévoyance sociale et des assurances C (désigné ciaprès: Département PSA), l'Etablissement cantonal d'assurance contre
-l'incendie et les éléments naturels.
+###### Art. 4 d) mode de fonctionnement
 
-Chapitre II
+<sup>1</sup> Les films soumis à l'OCCF sont présentés en séance privée au jour, à l'heure et au lieu fixés par le président d'entente avec l'exploitant intéressé.
 
-Demande d'ouverture ou de transformation d'une
-entreprise de projection de films (art. 5 à 11 de la
-loi) A
+<sup>2</sup> Les films sont visionnés en présence d'au moins quatre membres de l'OCCF. Le président désigne les membres convoqués à la séance.
 
-Art. 2
-1
+<sup>3</sup> Les membres de l'OCCF qui ont visionné le film délibèrent et statuent, en principe séance tenante, sous la responsabilité du président ou de la personne que ce dernier a désignée à cet effet (membre rapporteur).
 
-La demande d'autorisation d'ouverture ou de transformation d'une entreprise de
-projection de films doit être adressée en trois exemplaires au Département JPAM A.
+<sup>4</sup> L'OCCF statue à la majorité des voix. En cas d'égalité des voix, la voix du président ou, en son absence, celle du membre rapporteur est prépondérante.
 
-443.11.1
+<sup>5</sup> Les délibérations de l'OCCF sont secrètes. Les membres de l'OCCF sont tenus au secret de fonction.
 
-R. d'applic. LCin
+###### Art. 5 e) procédure d'opposition
 
-Art. 3
-1
+<sup>1</sup> En cas d'opposition au sens de l'article 19 de la loi[^1] , l'OCCF visionne le film en présence de l'ensemble de ses membres, sous réserve de circonstances particulières.
 
-La demande d'ouverture doit contenir tous les renseignements utiles sur la nouvelle entreprise. Elle indique notamment le mode de financement de l'entreprise et
-par qui ce financement est assuré, l'identité de la personne qui aura les pouvoirs de
-signer les contrats de location de films et de faire les programmes des représentations cinématographiques, ainsi que la participation de cette personne ou de tiers
-au capital de l'entreprise.
-2
+<sup>2</sup> L'article 4 s'applique pour le surplus.
 
-S'il s'agit d'une entreprise de cinéma permanent, la demande indique, en outre,
-l'emplacement et la capacité de la future salle et doit être accompagnée d'un plan
-de situation à l'échelle et des plans des locaux, établis en trois exemplaires par un
-architecte reconnu par l'Etat.
-Art. 4
-1
+###### Art. 6 f) libre accès aux représentations cinématographiques
 
-La demande de transformation indique notamment l'identité de la personne qui
-aura les pouvoirs de signer les contrats de location de films et de faire les programmes des représentations cinématographiques, ainsi que toutes modifications de la
-participation au capital. Elle est accompagnée, le cas échéant, d'un plan de situation à l'échelle et des plans des transformations, établis en trois exemplaires par un
-architecte reconnu par l'Etat.
-Art. 5
-1
+<sup>1</sup> Les membres de l'OCCF ainsi que les collaborateurs du département spécialement désignés par celui-ci ont libre accès à toutes les représentations cinématographiques données dans le canton, moyennant présentation d'une carte de légitimation délivrée par le département.
 
-La municipalité ne peut pas délivrer le permis de construire tant que le Département JPAM A n'a pas donné l'autorisation de procéder aux travaux.
-Art. 6
+<sup>2</sup> Ce droit s'étend à toute manifestation dont le programme prévoit la projection d'un film au moins.
 
-1
+# Titre II Age d'admission a des représentations cinématographiques
 
-La municipalité veille à ce que seuls les travaux autorisés soient exécutés. Une
-fois les travaux terminés, elle adresse un rapport au Département JPAM A constatant que les exigences de l'hygiène et de la sécurité pour le public et le personnel
-sont respectées.
-2
+###### Art. 7 Ages d'admission
 
-Le Département JPAM sollicite alors du Département PSA B un rapport constatant que les mesures destinées à la prévention des incendies sont respectées.
-Art. 7
-1
+<sup>1</sup> L'OCCF fixe l'âge d'admission à une représentation cinématographique en fonction, notamment, des critères suivants :
 
-L'émolument de décision est fixé dans les limites de Fr. 100.- à Fr. 1 000.-.
+- a. intérêt culturel ou thématique du film;
+- b. aspects éducatifs du film et réflexions suscitées par celui-ci;
+- c. violence;
+- d. angoisse et terreur;
+- e. représentation de la sexualité;
+- f. déformation tendancieuse de la réalité ou risque de manipulation;
+- g. représentation d'outrage, de mépris, de dénigrement, de vulgarité;
+- h. risque d'exemplarité négative ou de fascination;
+- i. relations psychologiques;
+- j. effets physiologiques dus à la longueur du film, à la puissance de la bande sonore, au montage ou à des effets stroboscopiques notamment.
 
-Chapitre III
+<sup>2</sup> Il détermine l'âge d'admission selon les seuils suivants :
 
-Patente de cinéma permanent (art. 12 à 26 de la loi) A
+- a. autorisé à tous les publics (mentions « sans limite d'âge » ou « 0»);
+- b. 7 ans révolus;
+- c. 10 ans révolus;
+- d. 12 ans révolus;
+- e. 14 ans révolus;
+- f. 16 ans révolus.
 
-Art. 8
-1
+<sup>3</sup> L'OCCF peut fixer l'âge d'admission à 18 ans révolus dans les cas prévus à l'article 7, alinéa 2 de la loi[^1] .
 
-La demande de patente de cinéma permanent est adressée à la municipalité de la
-commune où le cinéma est ou sera exploité.
+###### Art. 8 Ages suggérés
 
-2
+<sup>1</sup> L'âge suggéré indique l'âge à partir duquel, en règle générale, le spectateur pourra vraiment prendre plaisir à la vision du film.
 
-Cette demande doit indiquer:
+<sup>2</sup> Il est indiqué en fonction des seuils des âges d'admission.
 
-443.11.1
+<sup>3</sup> L'OCCF peut publier les fiches techniques synthétisant le résultat de ses délibérations.
 
-Cinéma
+###### Art. 9 Décisions rendues par des autorités d'autres cantons
 
-a.
-l'identité complète du requérant et son domicile;
-b.
-l'enseigne du cinéma.
-3
-Le requérant joint à sa demande:
-1.
-2.
-3.
-4.
-5.
-6.
-
-7.
-
-un bref curriculum vitae;
-une déclaration délivrée par la justice de paix, constatant qu'il n'est pas
-interdit;
-un extrait de son casier judiciaire vaudois, ou, s'il est étranger au canton,
-un extrait du casier judiciaire central suisse;
-s'il n'est pas Suisse, une autorisation d'établissement ou, à ce défaut, une
-autorisation lui permettant d'exercer l'activité motivant la demande de patente;
-une déclaration par laquelle il certifie n'être débiteur d'aucun acte de défaut de biens, total ou partiel, délivré ensuite de faillite ou de poursuites
-demeurées infructueuses;
-s'il doit exploiter le cinéma:
-a. pour le compte d'une société, un extrait de l'inscription au registre
-du commerce, ainsi qu'une déclaration par laquelle elle lui confère
-le pouvoir de diriger ou de gérer le cinéma;
-b. pour le compte d'une personne qui est déjà au bénéfice d'une patente
-pour un cinéma du canton, une déclaration écrite par laquelle cette
-personne lui confère le pouvoir de diriger ou de gérer le cinéma;
-une pièce établissant qu'il est propriétaire de l'immeuble dans lequel est
-installé le cinéma ou, à ce défaut, qu'il est autorisé par le propriétaire de
-cet immeuble à y exploiter un cinéma.
+<sup>1</sup> Les décisions rendues par l'autorité compétente d'un canton avec lequel le département a conclu une convention relative à la reconnaissance réciproque des décisions en matière de fixation des âges d'admission à des représentations cinématographiques sont assimilées à des décisions de l'OCCF.
 
-Art. 9
-1
+# Titre III Publicité
 
-En recevant la demande de patente, la municipalité vérifie si les pièces énumérées
-à l'article précédent ont été produites et si les indications données par le requérant
-sont exactes.
-2
+###### Art. 10 Publicité
 
-Elle joint au dossier un rapport de renseignements portant notamment sur les antécédents, la conduite et la situation financière du requérant.
-3
+<sup>1</sup> Les films publicitaires mentionnés à l'article 12 de la loi[^1] ne peuvent être présentés lors de représentations ouvertes aux personnes âgées de moins de 16 ans que si les conditions cumulatives suivantes sont remplies :
 
-La municipalité consigne ensuite son préavis sur la demande de patente et transmet le tout au préfet en indiquant expressément:
+- a. l'âge d'admission à la représentation cinématographique est de 16 ans révolus;
+- b. la séance débute à 20 heures au plus tôt.
 
-a.
-si le requérant satisfait aux exigences légales (art. 18 de la loi) A;
-b.
-si les locaux répondent aux exigences légales (art. 19 de la loi).
-4
-Tout préavis négatif doit être motivé.
-Art. 10
-1
+<sup>2</sup> Le président de l'OCCF peut autoriser une dérogation pour une représentation cinématographique donnée dans le cadre d'une manifestation, si des circonstances particulières le justifient. Cette dérogation s'applique uniquement à la séance considérée.
 
-Après avoir vérifié si le dossier est complet, le préfet le transmet au Département
-JPAM A avec son préavis, motivé s'il est négatif.
+# Titre IV Vidéogrammes et logiciels de loisirs
 
-443.11.1
+###### Art. 11 Age de location et de vente
 
-R. d'applic. LCin
+<sup>1</sup> Lorsque le contenu principal d'un vidéogramme a été présenté dans un cinéma du canton depuis moins de 25 ans, l'âge de location et de vente est l'âge d'admission correspondant au film considéré.
 
-Art. 11
-1
+<sup>2</sup> Dans les autres cas, le vendeur détermine un âge de location et de vente cohérent par rapport aux films du même genre. Il se fonde à cet effet sur la documentation et sur les indications générales fournies par l'OCCF.
 
-Lorsqu'il prend une décision en application des chapitres II et III de la loi A, le Département JPAM B en informe le préfet, la municipalité et le ou les intéressés.
-Art. 12
-1
+<sup>3</sup> Dans tous les cas, l'âge de location et de vente doit être fixé en fonction de l'ensemble du contenu du vidéogramme, y compris les bonus éventuels. Si les circonstances le justifient, l'OCCF peut procéder d'office.
 
-L'émolument prévu à l'article 20 de la loi A est fixé dans les limites de Fr. 10.- à
-Fr. 50.-.
-Art. 13
-1
+###### Art. 12 Contrôle de l'âge
 
-Les taxes cantonales et communales de patente sont payables d'avance, par trimestre. Les taxes d'une patente prise en cours de trimestre sont payables pour le
-trimestre entier.
+<sup>1</sup> Lorsque le vidéogramme peut être obtenu au moyen d'un distributeur automatique ou sur commande, le vendeur s'assure par des moyens techniques et organisationnels que la personne qui requiert une prestation de sa part ait atteint l'âge de location et de vente.
 
-2
+###### Art. 13 Logiciels de loisirs
 
-Les bordereaux de taxe, les prononcés sur recours et les listes de frais de recouvrement ont force exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite A, dès qu'ils sont devenus définitifs. Il en est de même
-des bordereaux provisoires émis sur la base des éléments déclarés.
-3
+<sup>1</sup> Le vendeur d'un logiciel de loisirs s'assure que la personne qui requiert une prestation de sa part ait atteint l'âge déterminé en fonction du système européen de classification par catégorie d'âge des logiciels de loisirs PEGI (« Pan European Game Information »).
 
-Si les taxes de patente ne sont pas acquittées à l'avance, le receveur adresse dans
-les dix jours une sommation au titulaire de la patente, le cas échéant, à la société
-dont celui-ci est le directeur ou le gérant, avec avis qu'il sera dénoncé pour contravention à la loi s'il ne paie pas sa patente dans les huit jours dès la sommation.
+<sup>2</sup> Si l'âge correspondant ne peut pas être déterminé en fonction de ce système, le vendeur détermine un âge cohérent par rapport aux logiciels du même genre. Il se fonde à cet effet sur la documentation et sur les indications générales fournies par l'OCCF.
 
-4
+<sup>3</sup> L'article 12 s'applique pour le surplus.
 
-A défaut du paiement dans ce délai, le receveur signale le cas au préfet qui prononce sur la contravention commise (art. 67 al. 3 de la loi) et impartit à l'intéressé
-un dernier délai de six jours. Si les taxes sont encore impayées à l'expiration de ce
-délai, le préfet en informe le Département JPAM B qui procède conformément à
-l'article 24, chiffre 3 de la loi.
+###### Art. 14 Abrogation du droit antérieur
 
-Chapitre IV
+<sup>1</sup> Le règlement du 3 septembre 1982 d'application de la loi du 27 novembre 1963 sur le cinéma est abrogé.
 
-Patente de cinéma non permanent (art. 27 à 33 de la
-loi) A
+###### Art. 15 Entrée en vigueur
 
-Art. 14
-1
+<sup>1</sup> Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui entre en vigueur le 1er décembre 2006.
 
-La demande de patente de cinéma non permanent est adressée au Département
-JPAM A. Cette demande doit indiquer:
-a.
-b.
-
-l'identité complète du requérant et son domicile;
-le lieu et le nombre des représentations prévues.
-
-Art. 15
-1
-
-Lorsqu'il accorde une patente de cinéma non permanent, le Département JPAM A
-l'adresse directement au requérant qui doit en payer la taxe immédiatement et soumettre la patente au visa communal avant chaque représentation.
-2
-
-L'émolument de visa est fixé à Fr. 2.-.
-
-443.11.1
-
-Cinéma
-
-Art. 16
-1
-
-L'émolument prévu à l'article 32 de la loi A est fixé dans les limites de Fr. 10.- à
-Fr. 50.-.
-
-Chapitre V
-
-Commissions (art. 8 et 57 de la loi) A
-
-Art. 17
-1
-
-Les films soumis à la Commission cantonale de contrôle des films ou à sa délégation sont présentés en séance privée au jour, à l'heure et au lieu fixés par le Département IPC A avec l'exploitant intéressé.
-Art. 18
-1
-
-Les membres de la Commission cantonale du cinéma, de la Commission cantonale de contrôle des films et les experts reçoivent les indemnités prévues par l'arrêté du Conseil d'Etat sur les commissions A.
-
-Chapitre VI
-
-Inspections (art. 63 et 64 de la loi) A
-
-Art. 19
-1
-
-Les inspections périodiques ont pour objet principal le contrôle des mesures techniques imposées lors de l'octroi de l'autorisation accordée par le Département
-JPAM A en application de l'article 6 de la loi B. Elles portent également sur l'état des
-locaux et des installations, les conditions d'hygiène et de sécurité pour le public et
-le personnel, les mesures de prévention et de lutte contre l'incendie.
-2
-
-Sous réserve de l'alinéa 3 ci-dessous, l'initiative de ces inspections appartient au
-Département PSA C, lequel intervient également à la demande du Département
-JPAM.
-3
-
-La municipalité doit procéder elle-même à tous les contrôles que les exigences de
-l'hygiène et de la sécurité rendent nécessaires.
-Art. 20
-
-1
-
-Il est interdit de présenter des films au nitrate de cellulose sauf autorisation spéciale du Département JPAM A.
-
-Chapitre VII
-
-Opérateurs de cinéma (art. 65 de la loi) A
-
-Art. 21
-1
-
-Pour pouvoir exercer l'activité d'opérateur de cinéma dans le canton, il faut:
-a.
-
-être titulaire du certificat de capacité professionnelle délivré en application de la convention du 1er avril 1957 réglant la formation professionnelle des opérateurs de cinéma A;
-
-443.11.1
-b.
-
-c.
-
-R. d'applic. LCin
-
-ou être titulaire du certificat fédéral de capacité professionnelle dans l'une
-des branches de l'électricité ou de la mécanique, avoir fait un stage pratique de trois mois comportant trente séances au moins dans la cabine d'un
-cinéma permanent, et avoir subi avec succès les épreuves relatives à la sécurité et à la pratique du métier organisées par les associations professionnelles intéressées;
-ou avoir une formation reconnue équivalente par la Commission professionnelle paritaire des cinémas.
-
-Art. 22
-1
-
-La municipalité doit s'assurer que les opérateurs de cinéma ou les responsables
-d'installations automatiques ou semi-automatiques de projection de films remplissent les conditions fixées à l'article précédent. Si tel n'est pas le cas, elle invite le
-titulaire de la patente à régulariser la situation et en informe le Département
-JPAM A.
-
-Art. 23
-1
-
-Le candidat opérateur doit être assisté en permanence, pendant la durée de son
-stage, par l'opérateur chargé de sa formation.
-
-Chapitre VIII
-
-Divers
-
-Art. 24
-1
-
-La réception de projections analogues au cinéma dans un local accessible au public est assimilée à une représentation cinématographique. Elle est assujettie à la
-loi sur le cinéma A, conformément à son article 71.
-
-Art. 25
-1
-
-Sont reconnues comme pièces officielles (art. 38 de la loi) A;
-a.
-b.
-c.
-d.
-
-la carte d'identité (pour les Suisses);
-le passeport national (suisse ou étranger);
-le permis d'établissement ou de séjour pour les étrangers;
-le permis de conduire ou d'élève conducteur délivré par une autorité suisse.
-2
-Le Département JPAM B peut admettre d'autres pièces officielles.
-Art. 26
-1
-
-L'indication de l'âge minimum d'admission fixé par l'autorité (art. 36, 37 et 45 de
-la loi) A doit être libellée comme suit:
-2
-
-«Interdit aux moins de 16 ans (ou 18 ans) révolus».
-
-Cinéma
-3
-
-443.11.1
-
-Toute autre mention n'est pas admise.
-
-Art. 27
-1
-
-Le règlement du 14 décembre 1963 d'exécution de la loi du 27 novembre 1963
-sur le cinéma est abrogé.
-Art. 28
-
-1
-
-Les Départements JPAM, IPC et PSA A sont chargés de l'exécution du présent règlement qui entre immédiatement en vigueur.
+[^1]: Loi du 27.06.2006 sur le cinéma, les vidéogrammes et les logiciels de loisirs (BLV 443.11)
