@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria"
 lang: "fr"
-version: "2006-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20060425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20060425-fr-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ instituant des mesures à l’encontre du Libéria
 
 946.231.16
 
-du 19 janvier 2005 (Etat le 25 avril 2006)
+du 19 janvier 2005 (Etat le 28 novembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-vu les résolutions 1521 (2003), 1532 (2004) et 1579 (2004)2 du Conseil de sécurité
-des Nations Unies,
+vu les résolutions 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006) et
+1689 (2006)2 du Conseil de sécurité des Nations Unies,3
 arrête:
 
 Section 1
@@ -42,9 +42,8 @@ fourniture, la vente et le courtage de conseils techniques et de moyens
 d’assistance ou d’entraînement liés à la fourniture, à la production, à l’entretien et à
 l’utilisation des biens visés par l’al. 1 sont interdits.
 
-3 Le
+3 Le Secrétariat d’Etat à l’économie (SECO) peut, après consultation des offices
 
-Secrétariat d’Etat à l’économie (seco) peut, après consultation des offices
 compétents du Département fédéral des affaires étrangères (DFAE), autoriser des
 exceptions aux interdictions prévues aux al. 1 et 2:
 a.
@@ -52,10 +51,8 @@ a.
 pour des fournitures destinées exclusivement à la Mission des Nations Unies
 au Libéria (MINUL);
 
-b.
-
-pour des fournitures destinées exclusivement à appuyer des programmes internationaux de formation des forces armées et des forces de police libériennes;
-
+b.4 pour des fournitures destinées exclusivement aux membres des forces de
+police et de sécurité du Gouvernement libérien qui ont été contrôlés et formés depuis le début de la MINUL en octobre 2003;
 c.
 
 pour la fourniture de matériel militaire non létal destiné exclusivement à un
@@ -65,7 +62,13 @@ RO 2005 313
 1
 RS 946.231
 2
-www.un.org (Documentation/Maps/Security Council/Resolutions)
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) et
+S/RES/1689 (2006); accessibles sur le site de l’ONU à l’adresse:
+www.un.org/french/documents/scres.htm
+3
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+4
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
 
 1
 
@@ -78,9 +81,9 @@ pour la fourniture de vêtements de protection (p.ex. des gilets pare-balles)
 pour l’usage du personnel des Nations Unies, des représentants des médias
 et des agents humanitaires;
 
-4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
+4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
 
-loi fédérale du 13 décembre 1996 sur le matériel de guerre4 sont réservées.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -92,7 +95,7 @@ sonnes, entreprises et entités citées à l’annexe 1 sont gelés.
 
 gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des
 avoirs ou des ressources économiques.
-3 Le seco peut, exceptionnellement, après avoir consulté les offices compétents du
+3 Le SECO peut, exceptionnellement, après avoir consulté les offices compétents du
 
 DFAE et du Département fédéral des finances, autoriser des versements prélevés sur
 des comptes bloqués, des transferts de biens en capital gelés et le déblocage de
@@ -104,8 +107,8 @@ Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-3
-4
+5
+6
 
 2
 
@@ -113,11 +116,14 @@ a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
-paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
-options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
-ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-de contrats ou autres engagements financiers; les accréditifs, les connaissements, les contrats d’assurance, les documents de titrisation de parts à des
-fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+paiement, les dépôts, les créances et reconnaissances de dette, les titres et
+titres de dette, les certificats de titres, les obligations, les titres de créances,
+les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+les crédits, les droits à des compensations, les cautions, les garanties
+d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
 
 b.
 
@@ -129,34 +135,26 @@ c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
+d.
+
+gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
+que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+
 RS 946.202
 RS 514.51
 
 Mesures à l'encontre du Libéria
 
-d.
+Art. 4
 
 946.231.16
-
-gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
-que ce soit, y compris par leur vente, leur location ou leur hypothèque.
-
-Art. 4
 
 Interdiction d’importation et de transit de diamants bruts
 
 L’importation, le transit, la mise en entrepôts douaniers et la sortie d’entrepôts
 douaniers de diamants bruts provenant directement ou indirectement du Libéria,
 indépendamment de leur pays d’origine, sont interdits.
-Art. 5
-
-Interdiction d’importation de bois rond et de bois d’œuvre
-
-1 L’importation de bois rond et de bois d’œuvre originaires du Libéria est interdite.
-2 L’interdiction s’applique aux marchandises des numéros 4401 à 4421, 4701 à
-
-4705, 9401.6100, 9401.6900, 9403.3000 à 9403.6000, et 9406.0010 du tarif des
-douanes5.
+Art. 57
 Art. 6
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
@@ -177,15 +175,14 @@ Art. 7
 
 Contrôle et exécution
 
-1 Le seco surveille l’exécution des mesures de coercition selon les art. 1, 2, 4 et 5.
+1 Le SECO surveille l’exécution des mesures de coercition au sens des art. 1, 2 et 4.8
 2 L’Office fédéral des migrations surveille l’exécution de l’interdiction d’entrée et
 
 de transit selon l’art. 6.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-4 Sur instruction du seco, les autorités compétentes prennent les mesures nécessaires
-pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre
-foncier ou la saisie ou la mise sous scellé des biens de luxe.
+4 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessai-
 
+res pour le gel des ressources économiques, p.ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 8
 
 Déclaration obligatoire
@@ -193,17 +190,7 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au seco.
-5
-
-RS 632.10 annexe
-
-3
-
-946.231.16
-
-Commerce extérieur
-
+coup du gel selon l’art. 2, al. 1, doivent le déclarer sans délai au SECO.
 2 Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
@@ -211,13 +198,29 @@ Art. 9
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 2, 4, 5 ou 6 est puni conformément à
+1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
 
-l’art. 9 LEmb.
+l’art. 9 LEmb.9
+
+7
+8
+9
+
+Abrogé par le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2006 (RO 2006 4687).
+
+3
+
+946.231.16
+
+Commerce extérieur
+
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
-
 LEmb.
-3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
+3 Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
+
+ordonner des saisies ou des confiscations.
 
 Section 3
 
@@ -227,7 +230,7 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria6 est
+L’ordonnance du 27 juin 2001 instituant des mesures à l’encontre du Libéria10 est
 abrogée.
 Art. 11
 
@@ -235,15 +238,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2005.
 
-6
+10
 
 4
 
 [RO 2001 1686, 2002 3964, 2003 2185 2186]
-
-7
-
-Cyril
 
 Viktor
 Anatoljevitch
@@ -251,12 +250,13 @@ Anatoljevitch
 Charles R.
 Richard Ammar
 
-ALLEN
-
 BOUT
 
 BRIGHT
 CHICHAKLI
+
+5
+
 Ammar M. Chichakli
 
 BUTT,
@@ -283,6 +283,12 @@ BIRTH/PLACE OF
 BIRTH
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 11 avril 2006 (RO 2006 1331).
+
+Cyril
+
+ALLEN
+
+11
 
 FIRST NAME
 
@@ -327,9 +333,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-5
-
-Annexe 17
+Annexe 111
 (art. 2, al. 1)
 
 946.231.16
@@ -353,7 +357,7 @@ COOPER
 
 DUNBAR
 
-946.231.16
+Commerce extérieur
 
 Mamadee
 KAMARA
@@ -413,7 +417,9 @@ Group of Companies.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+7
 
 14 DEC 1947 in
 Odessa, USSR
@@ -483,7 +489,6 @@ LAST NAME
 Mesures à l'encontre du Libéria
 
 Forged German Passports:
-5280007248D
 
 Bolivian Passport: 65118
 
@@ -523,15 +528,13 @@ Information and Tourism.
 
 DESIGNATION/JUSTIFICATION
 
-7
-
 946.231.16
 
 8
 
 LAST NAME
 
-946.231.16
+Commerce extérieur
 
 FIRST NAME
 
@@ -552,6 +555,14 @@ Vladimir Abramovich
 
 ALIAS
 
+(14 DEC 1947)
+
+(10 JUL NK)
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
 Israeli Passports:
 6019832
 valid 06/11/94-05/11/99
@@ -566,19 +577,16 @@ Greek Passport: no details
 18106739D
 (MININ)
 
-(10 JUL NK)
-(14 DEC 1947)
+5280007248D
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
-DATE OF
-BIRTH/PLACE OF
-BIRTH
-
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+9
 
 FIRST NAME
 
@@ -625,8 +633,6 @@ Nationality: Lebanon
 d’Ivoire}
 {(18 OCT
 1963)}
-
-Liberian Diplomatic Passport:
 
 Togolese Diplomatic Passport:
 004296/00409/00 valid
@@ -691,21 +697,15 @@ Taylor.
 
 DESIGNATION/JUSTIFICATION
 
-9
-
 946.231.16
 
 Emmanuel (II)
 
 Edwin M., Jr.
 
-Agnes Reeves
-
 SHAW
 
 SNOWE
-
-TAYLOR
 
 10
 
@@ -713,13 +713,9 @@ FIRST NAME
 
 LAST NAME
 
-946.231.16
-
-REEVES-TAYLOR
+Commerce extérieur
 
 ALIAS
-
-27 SEP 1965
 
 26 JUL 1946
 (26 JUL 1956)
@@ -727,8 +723,6 @@ ALIAS
 DATE OF
 BIRTH/PLACE OF
 BIRTH
-
-Nationality: Liberia
 
 Nationality: Liberia
 OR/0056672-01
@@ -739,6 +733,7 @@ D/001217
 Ivorian Passport: no details
 available
 
+Liberian Diplomatic Passport:
 000275
 valid 11/01/98-10/01/00
 2nd Liberian Diplomatic Passport: 002414
@@ -759,12 +754,12 @@ Managing Director of the
 Liberian Petroleum and
 Refining Corporation
 (LPRC).
-Former Liberian Permanent
-Representative to the Inter-
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+Agnes Reeves
 
 Charles
 «Chuckie»
@@ -777,21 +772,20 @@ Jewel Howard
 
 TAYLOR
 
-Tupee Enid
+TAYLOR
 
 Benoni
 
-Benjamin D.
+UREY
+
+11
+
+Tupee Enid
 
 TAYLOR
 (HOWARD
 TAYLOR)
 TAYLOR
-
-UREY
-
-YEATEN
-(YEATON)
 
 TAYLOR
 
@@ -803,11 +797,9 @@ Mesures à l'encontre du Libéria
 
 Chuckie
 
+REEVES-TAYLOR
+
 ALIAS
-
-(29 FEB 1969)
-
-28 FEB 1969
 
 17 DEC 1960
 (17 DEC 1962)
@@ -818,6 +810,8 @@ ALIAS
 01 SEP 1947
 (28 JAN 1948)
 
+27 SEP 1965
+
 DATE OF
 BIRTH/PLACE OF
 BIRTH
@@ -827,11 +821,6 @@ D-00148399
 Commissioner of Maritime
 Affairs Passport:
 D/002356
-Liberian Diplomatic Passport:
-D00123299
-valid 10/02/99-09/02/01
-DOB: 29 FEB 1969
-POB: Tiaplay, Nimba County
 
 Liberian Diplomatic Passport:
 D/002216
@@ -839,15 +828,10 @@ D/002216
 D/003835-04
 valid 04/6/04-03/6/06
 
+Nationality: Liberia
+
 PASSPORT/IDENTIFYING
 INFORMATION
-
-11
-
-Former head of the Special
-Security Unit in Liberia.
-Ex-Director, Special Security
-Services.
 
 Ex-Commissioner of Maritime Affairs of Liberia.
 He was the direct superior of
@@ -860,7 +844,8 @@ Senator, Liberian Senate.
 Spouse of former Liberian
 President Charles Taylor.
 
-national Maritime Organization. Former Senior Member
+Former Liberian Permanent
+Representative to the International Maritime Organization. Former Senior Member
 of the Liberian Government.
 Ex-wife of former Liberian
 President Charles Taylor.
@@ -873,6 +858,47 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
+Benjamin D.
+
+YEATEN
+(YEATON)
+
+12
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
+
+ALIAS
+
+(29 FEB 1969)
+
+28 FEB 1969
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
+
+Liberian Diplomatic Passport:
+D00123299
+valid 10/02/99-09/02/01
+DOB: 29 FEB 1969
+POB: Tiaplay, Nimba County
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Former head of the Special
+Security Unit in Liberia.
+Ex-Director, Special Security
+Services.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
 Air Bas
 Air Bass
 Airbas Transportation, Inc.
@@ -880,7 +906,7 @@ Aviabas
 
 AIRBAS TRANSPORTATION FZE
 
-12
+13
 
 Air Zori
 Air Zori, Ltd.
@@ -926,13 +952,14 @@ ADDRESS
 
 Entreprises et entités visées par les mesures prévues à l’art. 2
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 Airbas is a commercial charter company which is run by Viktor and
 Sergei Bout. Sergei Bout has power of
 attorney for all transactions. According to a UN report, payments for
 Airbas are made to the accounts of
 Irbis,
+a Viktor Bout company.
 
 Company set up by Sanjivan Ruprah
 Air Cess is the only firm in Viktor
@@ -955,9 +982,7 @@ majority shareholder.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
-
-Democratic Republic of the Congo
+946.231.16
 
 P.O. Box 2760, Bangui, Central
 African Republic
@@ -965,10 +990,15 @@ c/o Transavia Travel Agency, P.O.
 Box 3962, Sharjah, UAE
 P.O. Box 2190, Ajman, UAE
 Kigali, Rwanda
-
-BUSINESS AIR SERVICES
+Ras-al-Khaimah, UAE
 
 CENTRAFRICAN AIRLINES
+
+14
+
+Democratic Republic of the Congo
+
+BUSINESS AIR SERVICES
 
 Centrafricain Airlines
 Central African Airways
@@ -989,9 +1019,7 @@ ATC, Ltd
 
 COMPANY NAME
 
-Mesures à l'encontre du Libéria
-
-13
+Commerce extérieur
 
 According to the UN, ATC, Ltd. is a
 Viktor Bout-controlled firm and is a
@@ -1023,8 +1051,6 @@ signs the contracts for sale and
 purchase of aircraft, as well as leasing
 documents, for the company.
 
-a Viktor Bout company.
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
@@ -1034,7 +1060,7 @@ Gulf Motor Sales
 CONTINUE PROFESSIONAL
 EDUCATION, INC.
 
-14
+15
 
 DAYTONA POOLS, INC.
 
@@ -1054,7 +1080,7 @@ DEVELOPMENT FUND
 
 COMPANY NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 225 Syracuse Place, Richardson,
 Texas 75081, USA
@@ -1071,8 +1097,6 @@ P.O. Box 850431, Richardson, Texas
 75085, USA
 P.O. Box 932 – C20, Ajman, UAE
 Equatorial Guinea
-
-Ras-al-Khaimah, UAE
 
 ADDRESS
 
@@ -1101,6 +1125,8 @@ Chichakli’s accounting firm.
 Daytona Pools was incorporated by
 Gloria Chichakli, wife of Richard
 Chichakli. However, a few years later,
+the company’s annual fillings indicated that Richard Chichakli was the
+President, and Gloria Chichakli was
 
 The Central Africa Development Fund
 is a non-profit entity located at the
@@ -1109,17 +1135,19 @@ Richard Chichakli’s accounting firm.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
-
-811 S. Central Expressway, Suite 210,
-Richardson, Texas 75080, USA
+946.231.16
 
 UL Furmanova 65, Office 317,
 Almaty, Khazakhstan 48004
 
-IB OF AMERICA HOLDINGS, INC.
-
 IRBIS AIR COMPANY
+
+16
+
+811 S. Central Expressway, Suite 210,
+Richardson, Texas 75080, USA
+
+IB OF AMERICA HOLDINGS, INC.
 
 State House, Banjul, Gambia
 
@@ -1140,12 +1168,8 @@ DHH ENTERPRISES, INC.
 
 COMPANY NAME
 
-Mesures à l'encontre du Libéria
+Commerce extérieur
 
-15
-
-the company’s annual fillings indicated that Richard Chichakli was the
-President, and Gloria Chichakli was
 Vice-President. The company is
 located at the same address in
 Richardson, Texas as Richard
@@ -1176,12 +1200,13 @@ in 2000 reported «it can be considered
 that Irbis forms an Eastern European
 office for Viktor Bout.» Press reports
 further indicated that the company is
+owned by Viktor Bout.
 
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-16
+17
 
 Okapi Air
 
@@ -1207,7 +1232,7 @@ MOLDTRANSAVIA SRL
 
 COMPANY NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 This company is owned and managed
 by an admitted employee of Viktor
@@ -1235,11 +1260,11 @@ aviation firms that Viktor Bout
 registered in Uganda and the Civil
 Aviation Authority.
 
-owned by Viktor Bout.
-
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+18
 
 SAN AIR GENERAL TRADING FZE San Air General Trading, LLC
 
@@ -1275,9 +1300,7 @@ ALIAS
 
 COMPANY NAME
 
-Mesures à l'encontre du Libéria
-
-17
+Commerce extérieur
 
 Texas State corporate records show
 Richard Chichakli, Viktor Bout’s
@@ -1310,7 +1333,6 @@ The General Manager of San Air is
 Serguei Denissenko. In addition, the
 UN has identified Richard Chichakli
 as the Chief Financial Officer for San
-Air General Trading in the UAE, and
 
 DESIGNATION/JUSTIFICATION
 
@@ -1322,7 +1344,7 @@ Richardson, Texas 75080, USA
 TRANS AVIATION GLOBAL
 GROUP, INC.
 
-18
+19
 
 P.O. Box 398, Suite 52 and 553
 Monrovia House, 26 Main Street,
@@ -1342,8 +1364,9 @@ AIRLINES
 
 COMPANY NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
+Air General Trading in the UAE, and
 Richard Chichakli has admitted in
 media interviews that he «set (San
 Air) up for Viktor (Bout).» As such,
@@ -1371,7 +1394,9 @@ Richard Chichakli’s accounting firm.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+20
 
 P.O. Box 399, 26 Main Street, Gibraltar, UK
 
@@ -1401,9 +1426,7 @@ ALIAS
 
 COMPANY NAME
 
-Mesures à l'encontre du Libéria
-
-19
+Commerce extérieur
 
 According to a Belgian arrest warrant
 filed with Interpol in February 2002,
@@ -1431,9 +1454,9 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-20
+21
 
-8
+12
 
 29 AUG 1948
 29 March 1959
@@ -1495,6 +1518,7 @@ SSN: 405 41 5342 or
 Address:
 225 Syracuse Place,
 Richardson, Texas 75081,
+USA
 
 21N0532664
 29N0006765
@@ -1506,7 +1530,7 @@ IDENTIFYING INFORMATION
 
 Personnes visées par l’interdiction d’entrée en Suisse et de transit par la Suisse
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 Former Minister of Finance.
 A Syrian-born US citizen who
@@ -1515,6 +1539,8 @@ of Viktor Bout for about a
 decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
+Senior positions with several
+Bout-controlled companies. A
 
 Businessman.
 
@@ -1523,20 +1549,22 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Annexe 28
+Annexe 212
 (art. 6, al. 1)
 
-Commerce extérieur
-
-FIRST NAME
+946.231.16
 
 M. Moussa
 
-LAST NAME
-
 CISSE
 
-Mesures à l'encontre du Libéria
+22
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
 
 Mamadee
 KAMARA
@@ -1552,6 +1580,25 @@ ALIAS
 DATE OF
 BIRTH/PLACE OF
 BIRTH
+
+certified public accountant and
+certified fraud examiner with
+more than 12 years of
+experience. Richard Chichakli is
+an officer of San Air General
+Trading.
+Former Chief of Presidential
+Protocol. Chairman of
+Mohammad Group of
+Companies.
+
+811 South Central
+Expressway
+Suite 210 Richardson,
+Texas 75080, USA
+
+Liberian Diplomatic
+Passport: D/000953-98
 
 Liberian Diplomatic
 Passport: 001546
@@ -1572,28 +1619,6 @@ County
 Liberian Diplomatic
 Passport:
 D001548-99
-
-Senior positions with several
-Bout-controlled companies. A
-certified public accountant and
-certified fraud examiner with
-
-USA
-811 South Central
-Expressway
-Suite 210 Richardson,
-Texas 75080, USA
-
-21
-
-more than 12 years of
-experience. Richard Chichakli is
-an officer of San Air General
-Trading.
-Former Chief of Presidential
-Protocol. Chairman of
-Mohammad Group of
-Companies.
 
 DESIGNATION/JUSTIFICATION
 
@@ -1625,9 +1650,17 @@ DENNIS
 
 Wesseh
 
+Gerard
+
+Gabriel
+
 DENNIS
 
-22
+DESNOES
+
+DOE
+
+23
 
 «Sumo»
 
@@ -1639,7 +1672,7 @@ FIRST NAME
 
 LAST NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 General Mark-1
 
@@ -1650,6 +1683,10 @@ GALLEY
 ’Coco’ DENNIS
 
 ALIAS
+
+16 JUL 1941
+in Saint George
+Fléchard, France
 
 21 DEC 1953
 
@@ -1666,6 +1703,10 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
+Diplomatic Passport of
+Burkina Faso: D1004883
+issued on 03/10/2002
+
 POB: Gbondoi, Bong
 County
 Nationality:
@@ -1675,9 +1716,6 @@ Liberian Official Passport:
 000086
 valid 09/10/97-08/10/99
 DOB: 15 MAR 1941
-
-Liberian Diplomatic
-Passport: D/000953-98
 
 PASSPORT/
 IDENTIFYING INFORMATION
@@ -1698,13 +1736,8 @@ Maritime Organization.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
 
-FIRST NAME
-
-Gerard
-
-Gabriel
 Adolphus Saye
 (General)
 Montgomery
@@ -1722,11 +1755,8 @@ Khalid
 Talal
 Kai
 
-LAST NAME
+Martin
 
-DESNOES
-
-DOE
 DOLO
 
 DOLO
@@ -1744,7 +1774,15 @@ ELDINE
 ELDINE
 FARLEY
 
-Mesures à l'encontre du Libéria
+GEORGE
+
+24
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
 
 White Flower
 B-50
@@ -1763,10 +1801,6 @@ ALIAS
 
 20 DEC 1972
 
-16 JUL 1941
-in Saint George
-Fléchard, France
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
@@ -1777,14 +1811,8 @@ Liberia
 Nationality:
 Liberia
 
-Diplomatic Passport of
-Burkina Faso: D1004883
-issued on 03/10/2002
-
 PASSPORT/
 IDENTIFYING INFORMATION
-
-23
 
 Suspended Speaker of the
 National Transitional Legislative
@@ -1802,6 +1830,8 @@ former Commanding «General»
 in Buchanan and Inspector
 General in the Ministry of
 Commerce and Industry.
+Ambassador of Liberia to the
+Federal Republic of Nigeria.
 
 Former Minister of Lands,
 Mines, and Energy.
@@ -1815,14 +1845,10 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Martin
-
 Myrtle
 
 Reginald B.
 (Senior)
-
-GEORGE
 
 GIBSON
 
@@ -1850,7 +1876,7 @@ KLEILAT
 KOFFI
 (KOFI)
 
-24
+25
 
 Baba
 
@@ -1867,7 +1893,7 @@ FIRST NAME
 
 LAST NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 Momoh GIBBA
 
@@ -1919,8 +1945,6 @@ ex-President Taylor.
 
 Former LURD «General».
 
-Ambassador of Liberia to the
-Federal Republic of Nigeria.
 Ex-Senator. Advisor to former
 Liberian President Charles
 Taylor.
@@ -1929,7 +1953,9 @@ Information and Tourism.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
+
+26
 
 KERLER, Vladamir (Vladimir)
 Abramovich
@@ -2004,12 +2030,10 @@ FIRST NAME
 
 LAST NAME
 
-Mesures à l'encontre du Libéria
+Commerce extérieur
 
 Owner of Exotic Tropical
 Timber Enterprises.
-
-25
 
 Owner of Hotel Africa and
 President of the Oriental Timber
@@ -2019,7 +2043,7 @@ DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-26
+27
 
 John T.
 
@@ -2078,7 +2102,7 @@ FIRST NAME
 
 LAST NAME
 
-946.231.16
+Mesures à l'encontre du Libéria
 
 AC251295, KC024178
 (Ukrainian)
@@ -2106,9 +2130,7 @@ Charles Taylor.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
-
-FIRST NAME
+946.231.16
 
 Simon
 
@@ -2117,8 +2139,6 @@ Sanjivan
 Mohamed
 Ahmad
 
-LAST NAME
-
 ROSENBLUM
 
 RUPRAH
@@ -2126,7 +2146,13 @@ RUPRAH
 SALAME
 (SALAMI)
 
-Mesures à l'encontre du Libéria
+28
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
 
 Moustapha A
 SALAMI
@@ -2157,12 +2183,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01-19/06/03
-Name: Ameri AL JAWAD
-DOB: 18 OCT 1963
-
 Liberian Diplomatic
 Passport: 000275
 valid 11/01/98-10/01/00
@@ -2186,8 +2206,6 @@ D-002081-00
 
 PASSPORT/
 IDENTIFYING INFORMATION
-
-27
 
 Businessman.
 Former Deputy Commissioner of
@@ -2213,27 +2231,19 @@ Edwin M., Jr.
 
 Agnes Reeves
 
-Charles
-«Chuckie»
-(Junior)
-
 SHAW
 
 SNOWE
 
 TAYLOR
 
-TAYLOR
-
-28
+29
 
 FIRST NAME
 
 LAST NAME
 
-946.231.16
-
-Chuckie
+Mesures à l'encontre du Libéria
 
 REEVESTAYLOR
 
@@ -2259,6 +2269,11 @@ Passport: D/001217
 Ivorian Passport: no details
 available
 
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
+DOB: 18 OCT 1963
 POB: Ganta, Nimba
 County
 
@@ -2278,61 +2293,46 @@ Representative to the International Maritime Organization.
 Former Senior Member of the
 Liberian Government. Ex-wife
 of former Liberian President
-Charles Taylor.
-Adviser and son of former
-Liberian President Charles
-Taylor.
 
 DESIGNATION/JUSTIFICATION
 
-Commerce extérieur
+946.231.16
 
-22 JUN 1957
+Charles
+«Chuckie»
+(Junior)
+Charles Ghankay
+(Charles
+MacArthur)
+D. Benjamin (Jr.)
 
-Ex-Commissioner of Maritime
-Affairs of Liberia. He was the
-direct superior of Mr. Ruprah.
+Jewel Howard
 
-Benoni
+Tupee Enid
 
-UREY
+TAYLOR
 
-Liberian Diplomatic
-Passport: #D00353
-Liberian Diplomatic
-Passport:
-D-00148399
-Commissioner of Maritime
-Affairs Passport:
-D/002356
+TAYLOR
 
-Ex-wife of former Liberian
-President Charles Taylor.
+(HOWARD TAYLOR)
+TAYLOR
+
+30
 
 (Joachim)
 
-Liberian Diplomatic
-Passport: D/002216
-
 (TOUAH)
 
-17 DEC 1960
-(17 DEC 1962)
-
-D/003835-04
-valid 04/6/04-03/6/06
+Liberian Diplomatic
+Passport: #D00353
 
 Former deputy of Benjamin
 Yeaten.
 Former Assistent Director of
 Special Security Service.
 
-(HOWARD TAYLOR)
-TAYLOR
-
-17 JAN 1963
-
-29
+Ex-wife of former Liberian
+President Charles Taylor.
 
 Director of Passports and Visas
 at the Ministry of Foreign
@@ -2344,13 +2344,20 @@ Charles Taylor.
 
 Former President of Liberia.
 
+Charles Taylor.
+Adviser and son of former
+Liberian President Charles
+Taylor.
+
 DESIGNATION/JUSTIFICATION
 
 Joseph
 
-Tupee Enid
+Liberian Diplomatic
+Passport: D/002216
 
-TAYLOR
+D/003835-04
+valid 04/6/04-03/6/06
 
 Nationality:
 Liberia
@@ -2361,9 +2368,10 @@ IDENTIFYING INFORMATION
 Serbian national, director of the
 society «TEMEX», Belgrade.
 
-Jewel Howard
+17 DEC 1960
+(17 DEC 1962)
 
-TAYLOR
+17 JAN 1963
 
 01 SEP 1947
 (28 JAN 1948)
@@ -2374,12 +2382,7 @@ BIRTH
 
 Slobodan
 
-Charles Ghankay
-(Charles
-MacArthur)
-D. Benjamin (Jr.)
-
-TAYLOR
+Chuckie
 
 ALIAS
 
@@ -2389,24 +2392,32 @@ TESIC
 (TEZIC)
 TUAH
 
+TAYLOR
+
+TAYLOR
+
+FIRST NAME
+
+LAST NAME
+
+Commerce extérieur
+
+Benoni
+
+Benjamin D.
+
+UREY
+
+YEATEN
+(YEATON)
+
+31
+
 FIRST NAME
 
 LAST NAME
 
 Mesures à l'encontre du Libéria
-
-Benjamin D.
-
-YEATEN
-(YEATON)
-
-30
-
-FIRST NAME
-
-LAST NAME
-
-946.231.16
 
 ALIAS
 
@@ -2414,10 +2425,18 @@ ALIAS
 
 28 FEB 1969
 
+22 JUN 1957
+
 DATE OF
 BIRTH/PLACE OF
 BIRTH
 
+Liberian Diplomatic
+Passport:
+D-00148399
+Commissioner of Maritime
+Affairs Passport:
+D/002356
 Liberian Diplomatic
 Passport:
 D00123299
@@ -2433,6 +2452,16 @@ Former head of the Special
 Security Unit in Liberia. ExDirector, Special Security
 Services.
 
+Ex-Commissioner of Maritime
+Affairs of Liberia. He was the
+direct superior of Mr. Ruprah.
+
 DESIGNATION/JUSTIFICATION
 
+946.231.16
+
+32
+
 Commerce extérieur
+
+946.231.16

@@ -4,20 +4,20 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2006-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20060425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20060425-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.16
 Ordinanza
 che istituisce provvedimenti nei confronti della Liberia
-del 19 gennaio 2005 (Stato 25 aprile 2006)
+del 19 gennaio 2005 (Stato 28 novembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
-in esecuzione delle risoluzioni 1521 (2003), 1532 (2004) e 1579 (2004)2
-del Consiglio di sicurezza delle Nazioni Unite,
+in esecuzione delle risoluzioni 1521 (2003), 1532 (2004), 1579 (2004), 1683 (2006) e
+1689 (2006)2 del Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
@@ -35,48 +35,52 @@ pezzi di ricambio.
 assistenza o di istruzione connesse con la fornitura, la produzione, la manutenzione e
 l’utilizzazione del materiale d’armamento di cui al capoverso 1 a destinazione della
 Liberia.
-3 Il Segretariato di Stato dell’economia (Seco) può, d’intesa con i competenti uffici
+3 La Segreteria di Stato dell’economia (SECO)4 può, d’intesa con i competenti uffici
+
 del Dipartimento federale degli affari esteri (DFAE), accordare deroghe ai divieti di
 cui ai capoversi 1 e 2 per:
-
 a.
 
 l’utilizzazione esclusiva da parte della missione delle Nazioni Unite in Liberia
 (UNMIL);
 
-b.
-
-l’utilizzazione esclusiva nell’ambito di programmi internazionali di istruzione
-per le forze armate e la polizia della Liberia;
-
+b.5 l’utilizzazione esclusiva da parte delle forze di sicurezza e di polizia del
+governo liberiano, controllate e formate dall’inizio del mandato della MINUL
+nell’ottobre del 2003;
 c.
 
 la fornitura di materiale militare non letale esclusivamente destinato a scopi
 umanitari o di protezione;
 
+RU 2005 313
+1
+RS 946.231
+2
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) e
+S/RES/1689 (2006); consultabili sul seguente sito ONU:
+www.un.org/documents/scres.htm
+3
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+4
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
+5
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+
+946.231.16
 d.
+
+Commercio con l’estero
 
 la fornitura di indumenti di protezione (ad es. giubbotti antiproiettile) destinati
 all’utilizzazione individuale da parte del personale delle Nazioni Unite, di
 rappresentanti dei media e del personale umanitario.
 
-4 Sono fatte salve le disposizioni della legge del 13 dicembre 19963 sul controllo dei
-beni a duplice impiego e della legge del 13 dicembre 19964 sul materiale bellico.
+4 Sono fatte salve le disposizioni della legge del 13 dicembre 19966 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19967 sul materiale bellico.
 
-RU 2005 313
-1
-RS 946.231
-2
-www.un.org (Documentation, Maps/Security Council/Resolutions)
-3
-RS 946.202
-4
-RS 514.51
-
-946.231.16
 Art. 2
-
-Commercio con l’estero
 
 Blocco degli averi e delle risorse economiche
 
@@ -88,13 +92,19 @@ fisiche, delle imprese e delle organizzazioni menzionate nell’allegato 1 sono 
 sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 
-finanze, il Seco può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
+finanze, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche
 bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
 Art. 3
 
 Definizioni
 
 Nella presente ordinanza si intende per:
+
+6
+7
+
+2
+
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
@@ -121,29 +131,20 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
+RS 946.202
+RS 514.51
+
+Provvedimenti nei confronti della Liberia
+
 Art. 4
+
+946.231.16
 
 Divieto di importazione e di transito di diamanti grezzi
 
 Sono vietati l’importazione e il transito, nonché il magazzinaggio in depositi doganali
 o l’uscita da depositi doganali di diamanti grezzi provenienti direttamente o indirettamente dalla Liberia, a prescindere dal loro Paese d’origine.
-Art. 5
-
-Divieto d’importazione di legname rotondo e prodotti del legno
-
-1 L’importazione di legname rotondo e di prodotti del legno originari della Liberia è
-
-vietata.
-
-2
-
-Provvedimenti nei confronti della Liberia
-
-946.231.16
-
-2 Il divieto di importazione si applica alle merci delle voci 4401–4421, 4701–4705,
-
-9401.6100, 9401.6900, 9403.3000–9403.6000 e 9406.0010 della tariffa doganale5.
+Art. 58
 Art. 6
 
 Divieto di entrata e di transito
@@ -161,25 +162,25 @@ Art. 7
 
 Controllo ed esecuzione
 
-1 Il Seco sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2, 4 e 5.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 2 e 4.9
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di
 
 transito di cui all’articolo 6.
 3 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-4 Su indicazione del Seco, le autorità competenti adottano i provvedimenti necessari
+4 Su
 
-al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di
-un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di
-lusso.
+indicazione della SECO, le autorità competenti adottano i provvedimenti
+necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
+fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento
+di beni di lusso.
 Art. 8
 
 Dichiarazioni obbligatorie
 
 1 Le persone e le istituzioni che detengono o amministrano averi, oppure sono a
 
-conoscenza di risorse economiche, presumibilmente rientranti nel campo
-d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio
-al Seco.
+conoscenza di risorse economiche, presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1, li dichiarano senza indugio alla
+SECO.
 2 Le dichiarazioni indicano i nomi dei beneficiari, l’oggetto e il valore degli averi e
 
 delle risorse economiche bloccati.
@@ -187,21 +188,16 @@ Art. 9
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 2, 4, 5 o 6 della presente ordinanza è punito confor-
+1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
 
-memente all’articolo 9 LEmb.
-2 Chiunque
+mente all’articolo 9 LEmb.10
+8
+9
+10
 
-viola l’articolo 8 della presente ordinanza è punito conformemente
-all’articolo 10 LEmb.
-
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dal Seco;
-
-esso può ordinare sequestri e confische.
-
-5
-
-RS 632.10, Allegato
+Abrogato dal n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
+Nuovo testo giusta il n. I dell’O del 15 nov. 2006 (RU 2006 4687).
 
 3
 
@@ -209,12 +205,21 @@ RS 632.10, Allegato
 
 Commercio con l’estero
 
+2 Chiunque
+
+viola l’articolo 8 della presente ordinanza è punito conformemente
+all’articolo 10 LEmb.
+
+3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
+
+SECO; esso può ordinare sequestri e confische.
+
 Sezione 3: Disposizioni finali
 Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 giugno 2001 6 che istituisce provvedimenti nei confronti della
+L’ordinanza del 27 giugno 200111 che istituisce provvedimenti nei confronti della
 Liberia è abrogata.
 Art. 11
 
@@ -222,17 +227,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2005.
 
-6
+11
 
 4
 
 [RU 2001 1686, 2002 3964, 2003 2185 2186]
-
-5
-
-7
-
-Cyril
 
 Viktor
 Anatoljevitch
@@ -240,12 +239,13 @@ Anatoljevitch
 Charles R.
 Richard Ammar
 
-ALLEN
-
 BOUT
 
 BRIGHT
 CHICHAKLI
+
+5
+
 Ammar M. Chichakli
 
 BUTT,
@@ -271,7 +271,13 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Nuovo testo giusta il n. I dell’O del DFE dell'11 apr. 2006 (RU 2006 1331).
+Nuovo testo giusta il n. I dell’O del DFE dell’11 apr. 2006 (RU 2006 1331).
+
+Cyril
+
+ALLEN
+
+12
 
 FIRST NAME
 
@@ -318,7 +324,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-Allegato 17
+Allegato 112
 (art. 2 cpv. 1)
 
 946.231.16
@@ -538,11 +544,6 @@ Vladimir Abramovich
 
 ALIAS
 
-18106739D
-(MININ)
-
-(14 DEC 1947)
-
 Israeli Passports:
 6019832
 valid 06/11/94-05/11/99
@@ -554,13 +555,17 @@ Russian Passport: KI0861177
 
 Greek Passport: no details
 
+18106739D
+(MININ)
+
 Forged German Passports:
 5280007248D
 
+(10 JUL NK)
+(14 DEC 1947)
+
 PASSPORT/IDENTIFYING
 INFORMATION
-
-(10 JUL NK)
 
 DATE OF
 BIRTH/PLACE OF
@@ -744,11 +749,10 @@ DESIGNATION/JUSTIFICATION
 
 Commercio con l’estero
 
-Agnes Reeves
+11
 
-Charles
-«Chuckie»
-(Junior)
+Benoni
+
 Charles
 Ghankay
 (Charles
@@ -757,21 +761,21 @@ Jewel Howard
 
 TAYLOR
 
-TAYLOR
-
-Benoni
-
 UREY
 
-11
+Charles «Chuckie» (Junior)
+
+TAYLOR
 
 Tupee Enid
+
+Agnes Reeves
+
+TAYLOR
 
 TAYLOR
 (HOWARD
 TAYLOR)
-TAYLOR
-
 TAYLOR
 
 FIRST NAME
@@ -958,8 +962,8 @@ According to NGO reporting, Viktor
 Bout transferred daily operational
 control of Air Cess to his brother,
 Sergei Bout, some time during the
-1990s. This entity can thus be considered to be owned or controlled by either
-Viktor Bout and/or Sergei Bout.
+1990s. This entity can thus be considered to be owned or controlled by
+either Viktor Bout and/or Sergei Bout.
 Sergei Bout controls Air Zory as the
 majority shareholder.
 
@@ -1084,9 +1088,8 @@ or controlled by Richard Chichakli.
 Richardson, Texas 75080, USA
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer. The company is
-located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+located at the same address in Richardson, Texas as Richard Chichakli’s
+accounting firm.
 225 Syracuse Place, Richardson, Texas Daytona Pools was incorporated by
 75081, USA
 Gloria Chichakli, wife of Richard
@@ -1139,9 +1142,8 @@ COMPANY NAME
 946.231.16
 
 Vice-President. The company is
-located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+located at the same address in Richardson, Texas as Richard Chichakli’s
+accounting firm.
 Corporate registration documents list
 Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, as CEO, Director,
@@ -1284,8 +1286,7 @@ Richard Chichakli, Viktor Bout’s Chief
 Financial Officer, is listed on corporate
 documents as the sole director and
 president of this company. The company is located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+Richardson, Texas as Richard Chichakli’s accounting firm.
 According to a local corporate
 registry, Sergei Bout is the sole owner
 and CEO of Rockman, Ltd.,
@@ -1413,9 +1414,9 @@ a major shareholder in one of Viktor
 Bout’s companies, Centrafrican
 Airlines. When Viktor Bout registered
 Centrafrican Airlines in 1998, the three
-principal shareholders were Westbound, Southbound, and ATC Ltd., all
-of Gibraltar. Accordingly, Westbound
-is indirectly controlled by Viktor Bout.
+principal shareholders were Westbound, Southbound, and ATC Ltd.,
+all of Gibraltar. Accordingly, Westbound is indirectly controlled by
+Viktor Bout.
 
 Transavia Network is one of Viktor
 Bout’s oldest companies (it first
@@ -1427,7 +1428,7 @@ Commercio con l’estero
 
 21
 
-8
+13
 
 29 AUG 1948
 29 March 1959
@@ -1445,7 +1446,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-Nuovo testo giusta il n. I dell’O del DFE dell'11 apr. 2006 (RU 2006 1331).
+Nuovo testo giusta il n. I dell’O del DFE dell’11 apr. 2006 (RU 2006 1331).
 
 Ammar M.
 Chichakli
@@ -1490,7 +1491,6 @@ Address:
 225 Syracuse Place,
 Richardson, Texas 75081,
 USA
-811 South Central
 
 21N0532664
 29N0006765
@@ -1512,7 +1512,7 @@ decade. The UN identified
 Richard Chichakli as Viktor
 Bout’s Chief Financial Manager.
 Senior positions with several
-Bout-controlled companies. A
+Bout-controlled companies.
 
 Businessman.
 
@@ -1521,7 +1521,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Allegato 28
+Allegato 213
 (art. 6 cpv. 1)
 
 946.231.16
@@ -1553,7 +1553,7 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-certified public accountant and
+A certified public accountant and
 certified fraud examiner with
 more than 12 years of
 experience. Richard Chichakli is
@@ -1564,6 +1564,7 @@ Protocol. Chairman of
 Mohammad Group of
 Companies.
 
+811 South Central
 Expressway
 Suite 210 Richardson,
 Texas 75080, USA
@@ -2023,8 +2024,7 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship:
-Ukrainian
+Citizenship: Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
@@ -2155,11 +2155,6 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
-2nd Liberian Diplomatic
-Passport: 002414
-valid 20/06/01-19/06/03
-Name: Ameri AL JAWAD
-
 Liberian Diplomatic
 Passport: 000275
 valid 11/01/98-10/01/00
@@ -2247,6 +2242,10 @@ Passport: D/001217
 Ivorian Passport: no details
 available
 
+2nd Liberian Diplomatic
+Passport: 002414
+valid 20/06/01-19/06/03
+Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
 
