@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177220/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/177221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -31,22 +31,22 @@ l'association;
 d) les appels de fonds effectués soit au moyen de listes de souscriptions déposées dans des établissements ouverts au public, soit au moyen de souscriptions ouvertes dans les
 journaux ou publications, soit par l'envoi de chèques postaux.
 Art. 3 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l'économie et de la santé (7) (ci-après : le département).
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l'économie et de la santé, soit pour lui l'office cantonal de l'inspection du commerce (ciaprès : l'office).(8)
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d'utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4 Requête
-1 Toute demande doit être adressée au département (7) un mois au moins avant l'ouverture de la collecte. Elle doit indiquer :
+1 Toute demande écrite doit être adressée à l'office un mois au moins avant l'ouverture de la collecte. Elle doit indiquer : (8)
 a) l'oeuvre bénéficiaire qui doit avoir son siège ou un établissement stable dans le canton depuis 3 ans au moins; (5)
-b) le nom d'une personne physique désignée comme responsable, domiciliée effectivement et régulièrement sur le canton depuis 3 ans au moins;
+b) le nom et le domicile sur le canton d'une personne physique désignée comme responsable; (8)
 c) la destination de la collecte;
-d) le nom et le domicile de l'exploitant responsable;
+d) le nom et le domicile de l'exploitant le cas échéant; (8)
 e) le nom de tous les collecteurs;
 f) le territoire et la catégorie de personnes auxquels la collecte est restreinte;
 g) sa durée et l'époque prévue;
 h) le plan de la collecte, son budget et le projet de répartition des fonds recueillis;
 i) les comptes rendus financiers de l'oeuvre pour l'année précédente, notamment le détail des recettes et des dépenses.
-2 La requête est signée du bénéficiaire et de l'exploitant.
-3 Le département (7) peut exiger tous autres renseignements qu'il juge utiles.
+2 La requête est signée du bénéficiaire, du responsable, et le cas échéant de l'exploitant. (8)
+3 L'office peut exiger tous autres renseignements qu'il juge utiles. (8)
 Art. 5 Refus et retrait
 1 L'autorisation peut être refusée, notamment :
 a) si le but de bienfaisance et d'intérêt public n'est pas évident;
@@ -60,53 +60,47 @@ prises en considération;
 g) si, eu égard aux circonstances, il n'apparaît pas opportun d'augmenter le nombre des collectes.
 2 L'autorisation est retirée lorsque des faits, qui en auraient empêché l'octroi, surviennent ou se révèlent postérieurement ou lorsque les conditions fixées ne sont pas observées.
 Art. 6 Octroi
-1 Le département (7) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
+1 L'office accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire. (8)
 2 En règle générale, la durée d'une collecte restreinte est de quinze jours; elle est d'un mois au plus pour les autres collectes.
 3 Les collectes ne doivent être effectuées que les jours ouvrables de 8 h à 12 h et de 14 h à 19 h.
 Art. 7 Publicité
 Les autorisations sont publiées dans la Feuille d'avis officielle, accompagnées du plan de la collecte ainsi que des conditions fixées.
 Art. 8 Reddition des comptes
-1 Dans le délai fixé par le département (7), l'exploitant remet les carnets officiels au département (7) en vue de contrôle et d'annulation, ainsi qu'un compte rendu financier complet et un
-rapport sur l'exécution de la collecte.
+1 Dans le délai fixé par l'office, le responsable remet les carnets officiels à l'office en vue de contrôle et d'annulation, ainsi qu'un compte rendu financier complet et un rapport sur
+l'exécution de la collecte. (8)
 2 La production de tous documents justificatifs peut être exigée.
 3 Un émolument de 1% est perçu pour l'Etat sur la somme globale recueillie.
 4 Les résultats de la collecte et le montant des frais sont publiés dans la Feuille d'avis officielle.
 Art. 9 Vente d'insignes
-1 L'offre sur la voie publique ou à domicile d'insignes (1) ou d'objets analogues est soumise à l'autorisation préalable du département. (7)
+1 L'offre sur la voie publique ou à domicile d'insignes ou d'objets analogues est soumise à l'autorisation préalable de l'office. (8)
 2 Cette autorisation n'est accordée qu'aux oeuvres poursuivant un but de bienfaisance ou d'utilité publique.
 3 Une vente d'insignes(2) ne peut pas être organisée par une oeuvre la même année qu'une collecte.
 4 Les dispositions des articles 4 (à l'exception de la lettre e), 5, 7, 8 et 11 sont applicables.
 Art. 10 Autorisation
-1 Le département (7) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
+1 L'office accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire. (8)
 2 En règle générale, l'autorisation est limitée à deux jours au maximum.
 Art. 11 Exploitant
-1 Celui qui veut professionnellement se livrer à titre onéreux et pour le compte d'autrui à l'exploitation de collectes doit obtenir, au préalable, une autorisation du département. (7)
+1 Celui qui veut professionnellement se livrer à titre onéreux et pour le compte d'autrui à l'exploitation de collectes doit obtenir, au préalable, une autorisation de l'office. (8)
 2 L'autorisation est accordée aux personnes majeures jouissant de leurs droits civiques, justifiant par des documents officiels d'une bonne réputation et offrant les garanties financières
 suffisantes.
-3 Les étrangers au canton doivent être au bénéfice d'un permis d'établissement justifiant d'un domicile régulier sur le canton depuis trois ans au moins.
+3 L'exploitant doit justifier le domicile sur le canton. (8)
 4 L'autorisation est personnelle et non transmissible.
 5 Elle est retirée si les faits qui en auraient empêché l'octroi surviennent ou se révèlent postérieurement, si l'intéressé fait l'objet de plaintes à l'occasion d'une collecte ou s'il n'en
 observe pas les conditions.
-Art. 12(1) Collecteurs
-1 Celui qui veut être engagé comme collecteur doit être au bénéfice d'une autorisation du département. (7)
-2 L'autorisation est accordée aux personnes domiciliées sur le canton et jouissant d'une bonne réputation. Elle est personnelle et non transmissible et doit être présentée à toute
-réquisition.
-3 Le prix de la carte de collecteur est fixé à 1 F et sa validité à cinq ans. Elle peut être retirée en tout temps.
-4 Le collecteur doit être muni d'un carnet officiel.
+Art. 12(8)
 Art. 13 Concours d'enfants
-
-1 Celui qui désire faire appel, pour une vente d'insignes ou d'objets analogues, (2) au concours d'enfants en âge de scolarité obligatoire, doit en obtenir l'autorisation du département de
-l'instruction publique. La participation de fillettes n'est pas autorisée.
+1 Celui qui désire faire appel, pour une vente d'insignes ou d'objets analogues, au concours d'enfants en âge de scolarité obligatoire, doit en obtenir l'autorisation du département de
+l'instruction publique.(8)
 2 Les modalités de la vente doivent être approuvées par le département de l'instruction publique.
+
 3 Il est interdit de s'adresser directement aux maîtres et maîtresses ou aux directeurs des écoles pour le recrutement de jeunes vendeurs.
-4 Les exploitants doivent s'engager à surveiller effectivement les jeunes vendeurs. En particulier, ils doivent veiller à ce que ces enfants leur versent intégralement les sommes qu'ils ont
-encaissées et ne pénètrent ni dans les établissements publics, ni chez des particuliers.
+4 Les responsables doivent s'engager à surveiller effectivement les jeunes vendeurs. En particulier, ils doivent veiller à ce que ces enfants leur versent intégralement les sommes qu'ils
+ont encaissées et ne pénètrent ni dans les établissements publics, ni chez les particuliers. (8)
 5 Les élèves soumis à la scolarité obligatoire ne peuvent pas participer à des ventes de ce genre pendant les heures de classe.
 6 Toute infraction(2) aux prescriptions du présent article entraîne, outre l'application des sanctions prévues à l'article 15, l'interdiction de faire appel au concours d'enfants pour une
 vente ultérieure.
-Art. 14(4) Recours
-1 Sous réserve de l'alinéa 2 ci-après, les décisions prises en application du présent règlement peuvent faire l'objet d'un recours au Conseil d'Etat.
-2 Le recours doit cependant être adressé au Tribunal administratif lorsque la décision attaquée porte sur la notion d'utilité publique et de bienfaisance.
+Art. 14(8) Recours
+Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours.
 Art. 15 Sanctions
 Indépendamment des sanctions administratives prévues par le présent règlement, les contrevenants sont passibles des peines de police, sans préjudice de plus fortes peines en cas de
 crime ou de délit.
@@ -141,12 +135,14 @@ Entrée en vigueur
 07.11.1990
 22.12.1993
 30.05.2006
+22.11.2006
 
 29.04.1969
 21.06.1971
 15.11.1990
 01.01.1994
 30.05.2006
+01.12.2006
 
 Modifications :
 1. n.t. : 12
@@ -156,4 +152,8 @@ Création du RSG
 4. n.t. : 14
 5. n.t. : 4/1a
 6. n.t. : dénomination du département (3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 12/1
-7. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (3, 4, 6, 8, 9, 10, 11, 12)
+7. n.t. : rectification selon 7C/1, B 2 05 (3, 4, 6, 8, 9, 10, 11, 12)
+8. n.t. : 3/1, 4/1 phr. 1, 4/1b, 4/1d, 4/2-3, 6/1, 8/1, 9/1, 10/1, 11/1, 11/3, 13/1, 13/4, 14;
+a. : 12
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
