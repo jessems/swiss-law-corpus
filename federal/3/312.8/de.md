@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung (BVE)"
 short: "BVE"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20050101-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 312.8
 
 (BVE)
-vom 20. Juni 2003 (Stand am 23. März 2004)
+vom 20. Juni 2003 (Stand am 19. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 123 der Bundesverfassung1,
@@ -83,10 +83,11 @@ Bundesstrafprozess
 führten Straftaten eingesetzt werden:
 a.3 Artikel 111; 112; 122; 138–140; 143 Absatz 1; 144 Absatz 3; 144bis Ziffer 1
 Absatz 2 und Ziffer 2 Absatz 2; 146 Absätze 1 und 2; 147 Absätze 1 und 2;
-148; 156; 157 Ziffer 2; 160; 183–185; 187; 188; 191; 192; 195; 196; 197
-Ziffer 3; 221 Absätze 1 und 2; 223 Ziffer 1; 224; 226–228; 231–234; 237 Ziffer 1; 238 Absatz 1; 240 Absatz 1; 241 Absatz 1; 242; 244 Absatz 2; 251;
-260bis; 260ter; 264–266; 271; 272 Ziffer 2; 273; 274 Ziffer 1 Absatz 2; 277
-Ziffer 1; 305bis Ziffer 2; 310; 322ter; 322quater; 322septies des Strafgesetzbuches4;
+148; 156; 157 Ziffer 2; 160; 182–185; 187; 188; 191; 192; 195; 197 Ziffer 3;
+221 Absätze 1 und 2; 223 Ziffer 1; 224; 226–228; 231–234; 237 Ziffer 1;
+238 Absatz 1; 240 Absatz 1; 241 Absatz 1; 242; 244 Absatz 2; 251; 260bis;
+260ter; 264–266; 271; 272 Ziffer 2; 273; 274 Ziffer 1 Absatz 2; 277 Ziffer 1;
+305bis Ziffer 2; 310; 322ter; 322quater; 322septies des Strafgesetzbuches4;
 b.
 
 Artikel 86; 86a; 103 Ziffer 1; 106 Absätze 1 und 2; 108–113; 115; 116; 121;
@@ -128,13 +129,13 @@ Ernennung
 
 lichen Aufgaben kann eine Person mit deren Zustimmung zur Ermittlerin oder zum
 Ermittler ernennen, wenn strafbare Handlungen nach Artikel 4 abzuklären sind.
-
 3
 
 4
 5
 6
 7
+
 8
 9
 10
@@ -143,13 +144,16 @@ Ermittler ernennen, wenn strafbare Handlungen nach Artikel 4 abzuklären sind.
 
 2
 
-Bei Inkrafttreten des BG vom 21. März 2003 (BBl 2003 2847) über die Änd. des StGB
-und des BG betreffend die Überwachung des Post- und Fernmeldeverkehrs (Finanzierung
-des Terrorismus) wird die Aufzählung im Bst. a durch Art. 260quinquies ergänzt.
+Fassung gemäss Art. 2 Ziff. 2 des BB vom 24. März 2006 über die Genehmigung und die
+Umsetzung des Fakultativprotokolls vom 25. Mai 2000 zum Übereink. über die Rechte
+des Kindes, betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie, in Kraft seit 1. Dez. 2006 (AS 2006 5437 5440; BBl 2005 2807).
 SR 311.0
 SR 321.0
 SR 514.51
-SR 732.0
+[AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
+Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4.
+AS 2004 4719 Anhang Ziff. I 1]. Siehe heute das Kernenergiegesetz vom 21. März 2003
+(SR 732.1).
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 812.121
 SR 946.202

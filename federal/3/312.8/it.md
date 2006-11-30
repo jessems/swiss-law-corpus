@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/177"
 title: "Legge federale del 20 giugno 2003 sull'inchiesta mascherata (LFIM)"
 short: "LFIM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20050101-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/177/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-177-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’inchiesta mascherata
 312.8
 
 (LFIM)
-del 20 giugno 2003 (Stato 23 marzo 2004)
+del 20 giugno 2003 (Stato 19 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 della Costituzione federale1;
@@ -82,10 +82,11 @@ Procedura penale federale
 ti disposizioni:
 a3. articoli 111, 112, 122, 138–140, 143 capoverso 1, 144 capoverso 3, 144bis
 numero 1 secondo comma e numero 2 secondo comma, 146 capoversi 1 e 2,
-147 capoversi 1 e 2, 148, 156, 157 numero 2, 160, 183–185, 187, 188, 191,
-192, 195, 196, 197 numero 3, 221 capoversi 1 e 2, 223 numero 1, 224, 226–
-228, 231–234, 237 numero 1, 238 capoverso 1, 240 capoverso 1, 241 capoverso 1, 242, 244 capoverso 2, 251, 260bis, 260ter, 264–266, 271, 272 numero 2, 273, 274 numero 1 secondo comma, 277 numero 1, 305bis numero 2,
-310, 322ter, 322quater e 322septies del Codice penale4;
+147 capoversi 1 e 2, 148, 156, 157 numero 2, 160, 182–185, 187, 188, 191,
+192, 195, 197 numero 3, 221 capoversi 1 e 2, 223 numero 1, 224, 226–228,
+231–234, 237 numero 1, 238 capoverso 1, 240 capoverso 1, 241 capoverso 1, 242, 244 capoverso 2, 251, 260bis, 260ter, 264–266, 271, 272 numero 2,
+273, 274 numero 1 secondo comma, 277 numero 1, 305bis numero 2, 310,
+322ter, 322quater e 322septies del Codice penale4;
 
 3
 
@@ -93,6 +94,7 @@ numero 1 secondo comma e numero 2 secondo comma, 146 capoversi 1 e 2,
 5
 6
 7
+
 8
 9
 10
@@ -135,16 +137,16 @@ h.
 
 articolo 23 capoverso 2 della legge federale del 26 marzo 193112 concernente la dimora e il domicilio degli stranieri.
 
-Con l’entrata in vigore della LF del 21 mar. 2003 che modifica il CP e la L sulla
-sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
-(Finanziamento del terrorismo, FF 2003 2475), l’elenco della lett. a sarà completato con
-l’art. 260quinquies.
+Nuovo testo giusta l'art. 2 n. 2 del DF del 24 mar. 2006 che approva e traspone nel diritto
+svizzero il Prot. facoltativo del 25 mag. 2000 alla Conv. sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia, in vigore dal
+1° dic. 2006 (RU 2006 5437 5440; FF 2005 2513).
 RS 311.0
 RS 321.0
 RS 514.51
-RS 732.0
-Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL;
-RS 171.10).
+[RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n.
+1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1]. Vedi
+ora la LF del 21 marzo 2003 sull'energia nucleare (RS 732.1).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParL RS 171.10).
 RS 812.121
 RS 946.202
 RS 211.221.31
@@ -299,8 +301,7 @@ costantemente i rischi;
 
 c.
 
-registra per scritto eventuali rapporti forniti oralmente e gestisce gli atti
-conformemente all’articolo 9 capoverso 2;
+registra per scritto eventuali rapporti forniti oralmente e gestisce gli atti conformemente all’articolo 9 capoverso 2;
 
 Inchiesta mascherata - LF
 
@@ -570,18 +571,19 @@ considerevole per l’agente infiltrato.
 
 rato all’inchiesta.
 
-8
-
-Inchiesta mascherata - LF
-
-312.8
-
 Sezione 3: Disposizioni finali
 Art. 24
 
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
+
+8
+
+Inchiesta mascherata - LF
+
+312.8
+
 1. Codice penale14
 Art. 317bis
 ...
