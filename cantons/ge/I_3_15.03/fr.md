@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d'exécution de la loi fédérale sur les loteries et les paris professionnels"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174008/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/174009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -36,17 +36,18 @@ b) les concours de tous genres auxquels ne peuvent participer que les personnes 
 prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l'acquisition, la nature ou la valeur du prix promis en échange
 d'un versement ou lors de la conclusion d'un contrat dépendent pour une large part du hasard.
-Art. 2 Requête
-1 L'autorisation doit être demandée par écrit au département de l'économie et de la santé (11) (ci-après : le département) La requête doit indiquer :
-a) le nom du ou des organisateurs responsables;
-b) le but auquel est affecté le produit de l'entreprise;
+Art. 2 (12) Requête
+1 L'autorisation doit être demandée par écrit au département de l'économie et de la santé, soit pour lui l'office cantonal de l'inspection du commerce (ci-après l'office). La requête doit
+indiquer :
+le nom du ou des organisateurs responsables;
+le but auquel est affecté le produit de l'entreprise;
 c) le plan détaillé de celle-ci comprenant notamment le nombre total et le prix des billets, le nombre total et la valeur des lots, la valeur du lot le plus élevé, ainsi que des
 indications précises sur l'organisation et le tirage;
 d) la durée de l'exploitation.
-2 Le département (11) peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des
-lots et l'expertise de ceux-ci aux frais des organisateurs.
-Art. 3
-L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans l'autorisation du département. (11)
+2 L'office peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des lots et
+l'expertise de ceux-ci aux frais des organisateurs.
+Art. 3 (12) Exigence de l'autorisation cantonale
+L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans l'autorisation de l'office.
 Art. 4 Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l'exclusion de toutes opérations à caractère commercial ou professionnel :
 a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l'occasion d'une réunion récréative, lorsque l'émission et le tirage des billets, ainsi que la
@@ -68,9 +69,9 @@ d) lorsque les conditions d'une précédente autorisation n'ont pas été observ
 e) lorsque le requérant a déjà obtenu une autorisation plusieurs années de suite; s'il bénéficie régulièrement d'une subvention des pouvoirs publics ou d'une allocation prise sur le
 produit d'autres loteries ou d'opérations analogues, ou encore s'il procède régulièrement à un appel au public par le moyen d'une collecte à domicile, d'une vente sur la voie
 publique ou d'un appel par l'envoi de chèques postaux ou de lettres.
-Art. 7 Autorisation retirée
-L'autorisation peut être retirée si, postérieurement à sa délivrance, le département (11) apprend qu'il existe à la charge des organisateurs des faits qui, s'ils avaient été connus en temps
-utile, leur auraient fait refuser cette autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le département ne sont pas observées.
+Art. 7 (12) Autorisation retirée
+L'autorisation peut être retirée si, postérieurement à sa délivrance, l'office apprend qu'il existe à la charge des organisateurs des faits qui, s'ils avaient été connus en temps utile, leur
+auraient fait refuser cette autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par l'office ne sont pas observées.
 Art. 8 (4)
 Art. 9 Billet-prime
 Il est interdit à quiconque, et notamment à tout commerçant, de remettre à sa clientèle, à titre de prime ou de toute autre manière analogue, des billets ou fractions de billets d'une
@@ -82,21 +83,23 @@ b) la vente et l'étalage des billets sur la voie publique. Toutefois cette dern
 Art. 11(9) Tombolas
 1 Tout organisateur de tombola dite notamment « roue de bonne fortune », « margotton », « bobino » est tenu d'annoncer préalablement au public le numéro de la série qui va être
 tirée.
-2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent être présentées au moins 15 jours à l'avance au département, service des
-autorisations et patentes.(11) Ne sont admissibles que les enveloppes vides, non transparentes, d'un format et d'une couleur identiques.
-3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du département, (11) la date de la manifestation et le prix.
+2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent être présentées au moins 15 jours à l'avance à l'office. Ne sont
+admissibles que les enveloppes vides, non transparentes, d'un format et d'une couleur identiques. (12)
+3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel de l'office, la date de la manifestation et le prix. (12)
 4 L'offre ou la vente d'enveloppes ouvertes ou mal fermées est interdite.
-Art. 12(9) Emolument
-Pour une autorisation de tombola ou de loterie, il est perçu d'avance un émolument de 1% de la valeur d'émission, avec minimum de 30 F.
+Art. 12(12) Emolument
+1 Pour une autorisation de tombola ou de loterie, il est perçu un émolument de 1% de la valeur d'émission, avec un minimum de 100 F.
+2 Un émolument de 50 F est demandé lors du contrôle par l'office des enveloppes destinées à l'organisation de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes,
+au sens de l'article 11, alinéa 2, du présent règlement.
 Art. 13 Tirage, publication
-1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le département (11) et avec le concours d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un
-rapport toutes les opérations du tirage.
+1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par l'office et avec le concours d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un rapport
+toutes les opérations du tirage.(12)
 2 Le résultat de ce dernier doit être publié dans la Feuille d'avis officielle, dans un délai maximum de 15 jours.
+
 3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l'oeuvre à laquelle est destinée la loterie, s'ils ne sont pas réclamés dans un délai de 6 mois.
 4 Un émolument de 25 F à 50 F par heure ou fraction d'heure est perçu lorsque le tirage est effectué après 24 heures. (6)
-Art. 14 Comptes
-
-Le ou les organisateurs responsables doivent adresser au département (11) un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
+Art. 14(12) Comptes
+Le ou les organisateurs responsables doivent adresser à l'office un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
 
 Chapitre II(4) Lotos
 Art. 15(4) Lotos
@@ -108,7 +111,7 @@ b) les associations au sens des articles 60 à 79 du code civil constituées dep
 2° aucune autorisation n'est accordée pendant le mois de décembre,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l'agglomération où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le département, (11)
+5° seules peuvent être utilisées les séries de cartons fournies par l'office. (12)
 6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d'épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
 
@@ -119,10 +122,10 @@ Art. 17 Appareils de jeu
 L'installation et l'exploitation d'appareils de vente ou de jeu, dont les prix dépendent pour une large part du hasard, sont interdites.
 
 Chapitre IV(4) Commerce professionnel des valeurs à lots et emprunts à primes
-Art. 18
-Nul ne peut, en dehors des cas prévus à l'article 38 de l'ordonnance du Conseil fédéral du 27 mai 1924, se livrer au commerce professionnel des valeurs à lots, sans une autorisation du
-Conseil d'Etat.
-Art. 19
+Art. 18(12) Autorisation de l'office (nouvelle teneur et nouvelle note)
+Nul ne peut, en dehors des cas prévus à l'article 38 de l'ordonnance du Conseil fédéral du 27 mai 1924, se livrer au commerce professionnel des valeurs à lots, sans une autorisation de
+l'office.
+Art. 19 Conditions(12)
 1 L'autorisation n'est accordée, après enquête, que lorsque les conditions suivantes sont remplies :
 a) le requérant doit être établi dans le canton et être inscrit au registre du commerce. Il doit, en outre, justifier d'un capital propre suffisant à assurer l'exploitation normale de
 l'entreprise;
@@ -131,26 +134,25 @@ présenter des garanties suffisantes pour l'exploitation régulière d'un commer
 c) l'autorisation peut en outre être subordonnée au dépôt de sûretés appropriées.
 2 L'autorisation est personnelle et non transmissible.
 3 Les aides ou agents du titulaire de l'autorisation doivent être au bénéfice d'une autorisation spéciale.
-Art. 20
-L'autorisation peut être retirée par le Conseil d'Etat si le titulaire se rend coupable de violations réitérées des prescriptions fédérales et cantonales sur le commerce des valeurs à lots.
-Elle devient caduque et doit être retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 ci-dessus.
-Art. 21
+Art. 20(12) Retrait de l'autorisation
+L'autorisation peut être retirée par l'office si le titulaire se rend coupable de violations réitérées des prescriptions fédérales et cantonales sur le commerce des valeurs à lots. Elle devient
+caduque et doit être retirée dès le moment où il cesse de remplir les conditions fixées à l'article 19 ci-dessus.
+Art. 21 Surveillance des emprunts à prime (12)
 Le département des finances (10) est chargé, dans les limites fixées par la loi fédérale (art. 17 à 27), de la surveillance des emprunts à primes.
 
 Chapitre V(4) Paris professionnels
-Art. 22
+Art. 22 Interdiction(12)
 Les paris professionnels ainsi que la négociation et la conclusion professionnelles de paris au totalisateur sont interdits.
 
 Chapitre VI(4) Dispositions finales(1)
-Art. 22A(4) Recours
-1 Sous réserve de l'alinéa 2 ci-après, les décisions prises par le département, en application du présent règlement, peuvent faire l'objet d'un recours au Conseil d'Etat.
-2 Le recours doit cependant être adressé au Tribunal administratif lorsque la décision attaquée porte sur la définition de la loterie (tombola) ou sur la notion d'utilité publique.
-Art. 23
+Art. 22A(12) Recours
+Les décisions prises en application du présent règlement, peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours.
+Art. 23 Dispositions pénales (12)
 1 Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de crimes ou délits, les contrevenants au présent règlement sont passibles
 des peines de police.
 2 Celles-ci sont applicables aux personnes qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle exercé par l'autorité compétente, soit en refusant de donner à
 celle-ci les renseignements nécessaires à l'application de la loi et de ses règlements d'exécution, soit en lui donnant des renseignements inexacts.
-Art. 24
+Art. 24 Entrée en vigueur (12)
 1 Le présent règlement entre immédiatement en vigueur.
 2 Sont abrogées toutes dispositions contraires au présent règlement et notamment le règlement d'exécution de la loi fédérale sur les loteries et paris professionnels, du 9 septembre
 1924, avec toutes ses modifications ultérieures.
@@ -161,7 +163,7 @@ Intitulé
 
 I 3 15.03
 
-R d'exécution de la loi fédérale sur les loteries et les paris professionnels
+R d’exécution de la loi fédérale sur les loteries et les paris professionnels
 
 Date d'adoption
 
@@ -198,8 +200,10 @@ Entrée en vigueur
 01.01.1994
 
 30.05.2006
+22.11.2006
 
 30.05.2006
+01.12.2006
 
 Modifications :
 1. n.t. : chap. V
@@ -217,4 +221,7 @@ a. : 8
 9. n.t. : 11-12
 10. n.t. : dénomination du département
 (2/1 phr. 1, 2/2, 3, 7, 11/2-3, 13/1, 14, 15/1b 5°, 21)
-11. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 3, 7, 11, 13, 14, 15)
+11. n.t. : rectification selon 7C/1, B 2 05 (2, 3, 7, 11, 13, 14, 15)
+12. n.t. : 2, 3, 7, 11/2, 11/3, 12, 13/1, 14, 15/1b 5°, 18, 19 (note), 20, 21 (note), 22 (note), 22A, 23 (note), 24 (note)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
