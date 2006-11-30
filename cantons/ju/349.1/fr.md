@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "349.1"
-title: "Arrêté portant adhésion de la République et Canton du Jura au concordat du 22 octobre 1984 sur l’exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin"
+title: "Arrêté portant adhésion de la République et Canton du Jura au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes)"
 lang: "fr"
-version: "1986-04-15"
-source: "https://www.lexfind.ch/tolv/48631/fr"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/48634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9178"
 format: "pdf"
 ---
@@ -13,71 +13,73 @@ format: "pdf"
 
 Arrêté
 portant adhésion de la République et Canton du Jura au
-concordat du 22 octobre 1984 sur l’exécution des peines
-et mesures concernant les adultes et les jeunes adultes
-dans les cantons romands et du Tessin
-du 23 janvier 1986
-
+concordat sur l'exécution des peines privatives de liberté et
+des mesures concernant les adultes et les jeunes adultes
+dans les cantons latins (concordat latin sur la détention
+pénale des adultes)
+du 25 octobre 2006
 Le Parlement de la République et Canton du Jura,
-vu les articles 4 et 84, lettre b, de la Constitution cantonale1),
+vu l'article 84, lettre b, de la Constitution cantonale1),
+vu l'article premier, alinéa 1, de la loi du 20 décembre 1979 sur l'approbation
+des traités, concordats et autres conventions2),
 arrête :
-Article premier La République et Canton du Jura adhère au concordat
-du 22 octobre 1984 sur l'exécution des peines et mesures concernant les
-adultes et les jeunes adultes dans les cantons romands et du Tessin2),
-approuvé par le Conseil fédéral le 3 juin 1985.
-Art. 2 L'exécution de cet arrêté est confiée au Département de la Justice
-et de l'Intérieur.
-Art. 3 L'arrêté du 11 septembre 1980 portant adhésion de la République
-et Canton du Jura au concordat du 2 septembre 1966 sur l'exécution des
-peines et mesures concernant les adultes dans les cantons romands est
-abrogé.
-Art. 4 Le Gouvernement fixe l'entrée en vigueur3) du présent arrêté.
-Delémont, le 23 janvier 1986
 
+Article premier La République et Canton du Jura adhère au concordat du
+10 avril 2006 sur l'exécution des peines privatives de liberté et des mesures
+concernant les adultes et les jeunes adultes dans les cantons latins
+(concordat latin sur la détention pénale des adultes).
+Art. 2 L'exécution de cet arrêté est confiée au Département de la Justice.
+Art. 3 L'arrêté du Parlement du 23 janvier 1986 portant adhésion de la
+République et Canton du Jura au concordat du 22 octobre 1984 sur
+l'exécution des peines et mesures concernant les adultes et les jeunes
+adultes dans les cantons romands et du Tessin est abrogé.
+Art. 4 Le Gouvernement fixe l'entrée en vigueur3) du présent arrêté.
+Delémont, le 25 octobre 2006
 AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Marie Ory
-Le secrétaire : Jean-Claude Montavon
+Le président : Charles Juillard
+Le vice-chancelier : Jean-Claude Montavon
 
 1
 
 349.1
 
 Annexe
-Concordat sur l’exécution des peines et mesures
-concernant les adultes et les jeunes adultes dans les
-cantons romands et du Tessin
-du 22 octobre 1984
+Concordat sur l'exécution des peines privatives de liberté et
+des mesures concernant les adultes et les jeunes adultes
+dans les cantons latins (Concordat latin sur la détention
+pénale des adultes)
+du 10 avril 2006
 
-Approuvé par le Conseil fédéral le 3 juin 1985
-
-Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura, ainsi
-que le canton du Tessin,
-vu les articles 374, 382 et 383 du Code pénal suisse (CP)4),
-considérant la nécessité d'harmoniser et d'améliorer l'exécution des
-peines et mesures,
-conviennent du présent concordat sur l'exécution des peines et mesures
-concernant les adultes et les jeunes adultes dans les cantons romands et
-du Tessin (ci-après : "le concordat").
+Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève, Jura, ainsi que le
+canton du Tessin,
+vu les articles 372 et 377 à 380 du Code pénal suisse4),
+vu les articles 5 et 8 de la Convention du 9 mars 2001 relative à la
+négociation, à la ratification, à l'exécution et à la modification des conventions
+intercantonales et des traités des cantons avec l'étranger5),
+considérant :
+la nécessité de mettre à disposition des autorités compétentes des cantons
+partenaires les nouvelles structures et les établissements appropriés pour
+l'exécution des peines privatives de liberté et des mesures,
+le besoin d'harmoniser les conditions d'exécution des jugements pénaux et
+des décisions y relatives, dans un esprit de collaboration intercantonale et
+interconcordataire, dans le respect également du droit international,
+la volonté de poursuivre et de développer la collaboration intercantonale dans
+un but de qualité, d'économie et de protection de la collectivité publique,
+conviennent du présent concordat sur l'exécution des peines privatives de
+liberté et des mesures concernant les adultes et les jeunes adultes dans les
+cantons latins (ci-après : "le concordat").
 
 CHAPITRE PREMIER : Champ d'application
 Principes
 
-Article premier L'exécution des peines et mesures prononcées contre
-des adultes ou des jeunes adultes est régie par le concordat :
-a) si elle incombe à un canton signataire et
-b) si elle a lieu dans un établissement concordataire.
-
-Exceptions
-
-Art. 2 1 L'exécution des peines inférieures à trois mois et celle des
-peines d'emprisonnement à subir sous la forme des arrêts répressifs ou
-de la semi-détention ne sont pas réglées par le concordat.
-2
-
-Il en va de même pour l'exécution des mesures prises à l'égard des
-anormaux mentaux non dangereux et des alcooliques.
-
+Article premier Le concordat régit :
+a) L'exécution des peines privatives de liberté, des mesures thérapeutiques
+institutionnelles et de l'internement (ci-après : "les mesures");
+b) l'exécution anticipée de la peine ou de la mesure, sous réserve des
+compétences des autorités judiciaires;
+si elles incombent à un canton partenaire et si elles ont lieu dans un
+établissement concordataire.
 2
 
 349.1
@@ -85,515 +87,640 @@ anormaux mentaux non dangereux et des alcooliques.
 CHAPITRE II : Organes du concordat
 Organes
 
-Art. 3 Les organes du concordat sont :
-a) la Conférence des autorités cantonales compétentes en matière
-pénitentiaire (ci-après : "la Conférence");
-b) le secrétariat de la Conférence;
+Art. 2 Les organes du concordat sont :
+a) la Conférence latine des autorités cantonales compétentes en matière
+d'exécution des peines et des mesures;
+b) le Secrétariat de la Conférence;
 c) la Commission concordataire;
-d) la Commission romande des patronages.
+d) la Commission de probation.
 
-A) Conférence
-romande des
+Conférence
+latine des
 autorités
 cantonales
 compétentes en
 matière
-pénitentiaire.
-I. Attributions
+d'exécution des
+peines et des
+mesures
 
-Art. 4 1 La Conférence romande des autorités cantonales compétentes
-en matière pénitentiaire est l'organe supérieur du concordat.
+Art. 3 1 La Conférence se compose d'une personne représentant chacun des
+cantons romands. Chaque gouvernement cantonal désigne un membre de
+l'exécutif cantonal pour l'y représenter et agir en son nom.
 2
 
-La Conférence élabore, dans les domaines où elle le juge nécessaire,
-des règlements d'application du concordat. Ces règlements sont adoptés
-par les cantons concordataires selon les règles qui leur sont propres.
+Un membre de l'exécutif du canton du Tessin prend part aux séances avec
+voix consultative.
 3
 
-Elle adopte, dans les domaines où elle le juge nécessaire, des
-directives à l'intention des cantons concordataires en vue d'harmoniser
-l'exécution des peines et mesures.
-4
+Les membres de la Conférence peuvent se faire assister des personnes en
+charge de l'exécution des peines et des mesures.
+Attributions
 
-Elle prend les décisions que le concordat met dans sa compétence.
-
-5
-
-Elle surveille l'application et l'interprétation du concordat. Elle veille,
+Art. 4 La Conférence latine des autorités cantonales compétentes en matière
+d'exécution des peines et des mesures (ci-après : "la Conférence") est
+l'organe supérieur du concordat. La Conférence a les attributions suivantes :
+a) elle prend les décisions que le concordat met dans sa compétence;
+b) elle élabore, dans les domaines où elle le juge nécessaire, des règlements
+d'application du concordat. Ces règlements sont adoptés par les cantons
+partenaires selon les règles qui leur sont propres;
+c) elle adopte, dans les domaines où elle le juge nécessaire, des directives et
+des recommandations à l'intention des cantons partenaires en vue
+d'harmoniser l'exécution :
+des peines privatives de liberté et des mesures; il en est de même pour
+l'exécution anticipée de la peine ou de la mesure relevant du concordat;
+les compétences des autorités judiciaires sont réservées;
+de toutes les formes dérogatoires des peines privatives de liberté;
+d) elle surveille l'application et l'interprétation du concordat. Elle veille,
 notamment, à ce que les règlements des établissements concordataires
-ne contiennent rien de contraire au concordat et à ses dispositions
-d'application.
-6
-
-Elle peut proposer aux cantons concordataires la création de nouveaux
-établissements ou leur adresser des recommandations concernant des
-améliorations à apporter au régime de l'exécution des peines et mesures.
-7
-
-Elle peut, avec l'accord du gouvernement du canton intéressé, modifier
-l'affectation d'un établissement concordataire si les circonstances le
-justifient.
-8
-
-Elle est compétente pour passer convention avec un canton non
-concordataire pour le placement de certaines catégories de détenus.
-9
-
-Elle encourage la formation professionnelle et le perfectionnement du
-personnel des établissements.
+ne contiennent rien de contraire au concordat ni à ses dispositions
+d'application;
 
 3
 
 349.1
+e) elle peut proposer aux cantons partenaires la création de nouvelles
+structures ou la gestion de certains établissements par des exploitants
+privés à des conditions déterminées (art. 379 CP4)). Au besoin, elle
+adresse aux cantons partenaires des recommandations concernant des
+améliorations ou des adaptations à apporter notamment au régime de
+l'exécution des peines privatives de liberté et des mesures. Il en est de
+même pour l'exécution anticipée de la peine ou de la mesure; les
+compétences des autorités judiciaires sont réservées;
+f) elle propose au gouvernement du canton intéressé de modifier l'affectation
+d'un établissement concordataire, respectivement d'une section;
+g) elle est compétente pour passer convention avec un canton non partenaire
+pour le placement de certaines catégories de personnes détenues;
+h) elle entretient des relations avec la Confédération, les deux autres
+concordats pénitentiaires et les cantons non partenaires;
+i) elle assure les relations nécessaires avec d'autres organes institutionnels,
+des tiers intéressés et les médias;
+j) elle favorise et soutient la formation initiale, la formation continue et le
+perfectionnement professionnel du personnel chargé de l'application des
+peines et des mesures relevant du présent concordat;
+k) elle arrête dans un règlement la liste des établissements destinés à
+l'exécution des peines et des mesures relevant du présent concordat et les
+règles minima.
+Organisation
 
-II. Composition
-
-Art. 5 1 La Conférence se compose d'un représentant de chacun des
-cantons romands. Chaque gouvernement cantonal désigne un conseiller
-d'Etat pour l'y représenter et agir en son nom.
+Art. 5 1 La Conférence désigne un de ses membres pour la présider.
 2
 
-Un représentant du canton du Tessin prend part aux séances avec voix
-consultative.
+Elle constitue un secrétariat dont les frais sont supportés en commun par les
+cantons partenaires. Elle fixe la contribution de chaque canton.
+
 3
 
-Les membres de la Conférence peuvent se faire assister de leurs
-collaborateurs chargés de l'exécution des peines et mesures.
-III. Organisation
+Elle se réunit aussi souvent que nécessaire, mais au moins une fois par an
+ou lorsqu'un des membres de la Conférence en fait la demande.
 
-Art. 6 1 La Conférence désigne son président.
-2
-
-Elle constitue un secrétariat dont les frais sont supportés en commun
-par les cantons concordataires. Elle fixe la contribution de chaque
-canton.
-3
-
-Elle se réunit au moins une fois par an et lorsqu'un canton
-concordataire en fait la demande.
 4
 
-B) Secrétariat de
-la Conférence
+Secrétariat de la
+Conférence
 
-Elle fixe son mode de procéder.
+Elle fixe son mode de fonctionnement.
 
-Art. 7 1 La Conférence désigne son secrétaire.
+Art. 6 1 La Conférence désigne une personne en qualité de secrétaire de la
+Conférence.
 2
 
-Le secrétaire prépare les séances de la Conférence, lui soumet des
-propositions et tient les procès-verbaux.
+Cette personne prépare les séances de la Conférence, tient les procèsverbaux et assure le bon fonctionnement du secrétariat.
+
 3
 
-Il veille à l'exécution des décisions de la Conférence et exécute les
-travaux dont elle le charge.
-C) Commission
+Elle veille à l'exécution des décisions de la Conférence et, selon les cas, à
+leur publication et à leur diffusion. Elle exécute les travaux dont elle a la
+charge.
+
+4
+
+349.1
+
+4
+
+Elle soumet des propositions à la Conférence, sous réserve des articles 8 et
+10 du présent concordat.
+5
+
+Elle veille à la promotion de la collaboration intercantonale et des relations
+avec les organes institutionnels.
+Commission
 concordataire
-I. Composition
 
-Art. 8 1 La Commission concordataire est composée de personnes
-chargées de l'exécution des peines et mesures des cantons
-concordataires, désignées par leur chef de département.
+Art. 7 1 La Commission concordataire est composée de personnes chargées
+de l'exécution des peines et des mesures des cantons partenaires, désignées
+par leur chef de département.
 2
 
-Elle est présidée par le secrétaire de la Conférence.
-
+Elle est présidée par la personne qui assume la fonction de secrétaire de la
+Conférence.
 3
 
-Un représentant de la Commission romande des patronages, désigné
-par celle-ci, assiste aux séances avec voix consultative.
+Une personne représentant la Commission de probation, désignée par celleci, prend part aux séances avec voix consultative.
 4
 
-II. Attributions
+Attributions
 
-La commission fixe son mode de procéder.
+La commission s'organise et fixe son mode de fonctionnement.
 
-Art. 9 La Commission concordataire a pour tâches :
+Art. 8 La Commission concordataire a pour attributions :
 a) d'étudier les questions qui lui sont soumises par la Conférence, le
 secrétariat de celle-ci ou l'un de ses propres membres;
+b) de soumettre à la Conférence, par l'intermédiaire de la personne qui
+préside la commission, toutes propositions utiles à l'application ou à
+l'adaptation du concordat;
+c) de promouvoir la coordination et l'harmonisation de la pratique, en
+particulier en matière d'exécution des peines et des mesures dans les
+cantons partenaires.
 
-4
+Commission de
+probation
 
-349.1
-b) de soumettre à la Conférence, par l'intermédiaire de son président,
-toutes propositions utiles à l'application du concordat.
-D) Commission
-romande des
-patronages
-I. Composition
-
-Art. 10 1 La Commission romande des patronages est composée des
-directeurs des patronages des cantons concordataires. Son président est
-désigné par la Conférence
+Art. 9 1 La Commission de probation est composée des personnes dirigeant
+des services ou des offices de probation des cantons partenaires. La
+personne qui préside la Commission de probation est désignée par la
+Conférence.
 2
 
-Un représentant de la Commission concordataire, désigné par celle-ci,
-assiste aux séances avec voix consultative.
+Une personne représentant la Commission concordataire, désignée par
+celle-ci, prend part aux séances avec voix consultative.
 3
 
-II. Attributions
+Attributions
 
-La Commission fixe son mode de procéder.
+La commission s'organise et fixe son mode de fonctionnement.
 
-Art. 11 La Commission romande des patronages a pour tâches :
-a) de coordonner et harmoniser la pratique des patronages des cantons
-concordataires;
-b) de procéder à toutes les études demandées par la Conférence ou
-son secrétaire;
-c) de soumettre à la Conférence, par l'intermédiaire du secrétaire de
-celle-ci, toutes les propositions qu'elle juge opportunes.
-CHAPITRE III : Etablissements concordataires
-
-Etablissements
-destinés aux
-hommes
-
-Art. 12 Pour l'exécution des peines et mesures prononcées a l'égard
-des hommes, les cantons romands disposent ou disposeront des
-établissements mentionnés ci-après :
-1. Pour les détenus primaires : les Etablissements de Bellechasse et la
-Colonie pénitentiaire de Crêtelongue.
-A titre exceptionnel et pour de justes motifs, des délinquants
-primaires peuvent être placés dans un établissement pour détenus
-récidivistes.
-2. Pour les détenus récidivistes : les Etablissements de la plaine de
-l'Orbe.
-A titre exceptionnel et pour de justes motifs, des délinquants
-récidivistes peuvent être placés dans un établissement pour détenus
-primaires.
-3. Pour les délinquants d'habitude : les Etablissements de la plaine de
-l’Orbe.
-4. Pour les condamnés bénéficiant du régime de fin de peine :
-a) des sections ouvertes dans les Etablissements de Bellechasse, de
-Crêtelongue et de la plaine de l'Orbe;
-b) des sections de semi-liberté dans les établissements désignés par
-décisions de la Conférence avec l'accord du gouvernement du canton
-où l'établissement a son siège.
-
+Art. 10 La Commission de probation a pour attributions :
+a) de coordonner et harmoniser la pratique de la probation des cantons
+partenaires;
 5
 
 349.1
+b) d'assurer en particulier le transfert de l'exécution d'un jugement prescrivant
+une assistance de probation;
+c) de procéder à toutes les études demandées par la Conférence ou la
+personne désignée comme secrétaire de celle-ci;
+d) de soumettre à la Conférence, par l'intermédiaire de la personne désignée
+comme secrétaire de celle-ci, toutes les propositions qu'elle juge
+opportunes.
+CHAPITRE III : Etablissements concordataires
+Engagement des
+cantons
 
-5. Pour les toxicomanes internés et les toxicomanes condamnés à une
-peine et qui, au cours de leur détention, apparaissent motivés pour
-suivre un traitement : des établissements aménagés et administrés
-par une fondation, avec la participation et l'appui financier des
-cantons concordataires.
-6. Pour les délinquants anormaux dangereux et pour les détenus qui se
-révèlent mentalement anormaux en cours d'exécution : des sections
-de la prison de Champ-Dollon.
-7. Pour les détenus primaires ou récidivistes et les délinquants
-d'habitude nécessitant une approche particulière : le centre
-d'observation et de traitement aux Etablissements de la plaine de
-l'Orbe.
-8. Pour les détenus et internés qui doivent faire l'objet d'une intervention
-médicale : le quartier cellulaire de l'Hôpital cantonal de Genève, si
-des mesures de sécurité sont nécessaires.
-9. Pour les détenus et internés devant recevoir des soins médicaux
-exigeant leur placement dans une infirmerie : l'infirmerie cellulaire de
-la prison de La Chaux-de-Fonds, si des mesures de sécurité sont
-nécessaires.
-10. Pour les jeunes adultes placés dans une maison d'éducation au
-travail :
-a) l'établissement de Pramont pour la phase en régime fermé;
-b) un établissement dépendant du canton de Genève, un autre
-dépendant du canton de Neuchâtel et l'établissement de Pramont,
-pour la phase de semi-liberté.
-Etablissements
-destinés aux
-femmes
+1
+Art. 11
+Sous réserve de l'octroi des crédits nécessaires par les
+gouvernements et les parlements des cantons partenaires concernés, ainsi
+que des subventions fédérales, les cantons partenaires s'engagent selon la
+planification de la Conférence, en vertu du présent concordat, à mettre à
+disposition les structures et les établissements prévus par le droit fédéral et à
+les doter des moyens et du personnel nécessaires.
+2
 
-Art. 13 Pour l'exécution des peines et mesures prononcées à l'égard
-des femmes, les cantons romands disposent ou disposeront des
-établissements mentionnés ci-après :
-1. Pour les détenues, primaires et récidivistes, et pour les délinquantes
-d'habitude : un établissement dépendant du canton de Vaud.
-2. Pour les condamnées bénéficiant du régime de fin de peine :
-a) une section ouverte dans un établissement dépendant du canton de
-Vaud;
-b) une section ouverte et de semi-liberté dans un établissement
-dépendant du canton de Genève;
-c) d'autres établissements désignés par décisionsde la Conférence avec
-l'accord du gouvernement du canton où ils ont leur siège.
-3. Pour les toxicomanes internées et les toxicomanes condamnées à
-une peine, et qui, au cours de leur détention, apparaissent motivées
-pour suivre un traitement : des établissements aménagés et
-administrés par une fondation, avec la participation et l'appui financier
-des cantons concordataires.
-4. Pour les détenues et internées qui doivent faire l'objet d'une
-intervention médicale : le quartier cellulaire de l'Hôpital cantonal de
-Genève, si des mesures de sécurité sont nécessaires.
+La Conférence veille à ce que les études et travaux concernant la création
+de nouveaux établissements soient conduits avec célérité.
 
-6
+Exigences pour
+les
+établissements
 
-349.1
+Art. 12 La Conférence édicte des recommandations en matière de sécurité,
+d'encadrement, d'assistance, de formation et de travail au sein des différents
+types d'établissements ou sections d'établissements affectés à l'exécution des
+peines privatives de liberté et des mesures.
 
-5. Pour les jeunes adultes placées dans une maison d'éducation au
-travail : un établissement dépendant du canton de Genève.
-CHAPITRE IV : Placement et admission des condamnés
+Séparation des
+sexes
+
+Art. 13 1 Pour l'exécution des peines privatives de liberté et des mesures, les
+hommes et les femmes sont placés dans des établissements distincts ou des
+sections d'établissements distinctes.
+2
+
+La Conférence peut prévoir des exceptions, notamment pour l'exécution des
+mesures et pour les formes d'exécution dérogatoires.
+
+CHAPITRE IV : Placement et admission des personnes détenues
 Placement
 
 1
 Art. 14
-Les cantons romands s'engagent à placer dans les
-établissements concordataires prévus à cette fin les catégories de
-détenus et internés (ci-après : "les détenus") auxquels s'applique le
+Les cantons partenaires s'engagent à placer dans les
+établissements ou les sections d'établissements reconnus par la Conférence
+les personnes détenues et internées auxquelles s'applique le présent
 concordat.
 2
 
-Le placement ou le transfert d'un détenu dans un établissement non
-concordataire, qu'il soit ou non situé dans l'un des cantons parties au
-concordat, demeure réservé dans des circonstances particulières,
-notamment pour des motifs de sécurité ou de discipline.
+La Conférence fixe dans un règlement les conditions auxquelles un canton
+peut ne pas placer dans les établissements précités une personne détenue
+condamnée à une peine de courte durée.
+6
+
+349.1
+
+3
+
+Le placement ou le transfert d'une personne détenue dans un établissement
+non concordataire, qu'il soit ou non situé dans l'un des cantons partenaires,
+demeure réservé dans des circonstances particulières, notamment pour des
+motifs de prise en charge, de sécurité, de discipline ou d'effectif des
+personnes détenues, sous réserve des compétences des autorités judiciaires.
 Admission
 
-Art. 15 1 Les cantons disposant d'établissements concordataires
-s'engagent à y admettre les détenus des cantons signataires.
+1
+Art. 15
+Les cantons disposant d'établissements ou de sections
+d'établissements concordataires s'engagent à y admettre les personnes
+détenues des cantons partenaires.
 2
 
 Dans la mesure où les établissements disposent d'un nombre de places
-suffisant, ils peuvent y admettre :
-a) des détenus en exécution de peine anticipée et
-b) à titre exceptionnel, des détenus de la catégorie qui leur est dévolue
-en provenance de cantons non concordataires.
-Détention
-préventive de
-jeunes adultes
-
-Art. 16 Des détenus en détention préventive auxquels l'article 100bis CP
-paraît applicable peuvent être placés par le magistrat compétent, aux fins
-d'observation, dans la maison d'éducation au travail de Pramont ou, s'il
-s'agit de femmes, dans la maison prévue à l'article 13, chiffre 5.
-
+suffisant, ils peuvent y admettre les personnes en détention avant jugement
+ou détenues en exécution anticipée de peine ou de mesure; les compétences
+des autorités judiciaires sont réservées.
 Procédure
 
-Art. 17 1 Le canton chargé de l'exécution du jugement ou de la décision
-(canton de jugement) procède selon sa libre appréciation au placement
-du condamné dans l'établissement approprié, sur la base des indications
-contenues dans le jugement.
+Art. 16 1 Les autorités compétentes désignées par le canton auxquelles
+incombe l'exécution du jugement ou de la décision (ci-après : "canton de
+jugement ou celui dont la personne détenue dépend") procèdent selon leur
+libre appréciation au placement de la personne concernée dans
+l'établissement ou la section d'établissement approprié.
 2
 
-Sous réserve que la procédure cantonale le permette, le jugement
-motivé et l'extrait du casier judiciaire sont transmis à la direction de
-l'établissement, ainsi que, le cas échéant, le rapport psychiatrique établi
-en cours d’enquête.
+Elles se fondent sur les indications contenues dans le jugement ou la
+décision, ainsi que sur les différents éléments qui lui sont fournis ou qu'elle
+requiert suivant les cas auprès d'une commission, d'une personne désignée
+comme expert ou de l'autorité judiciaire.
 3
 
-Si, en cours d'exécution, la direction de l'établissement estime qu'un
-détenu doit être transféré, elle adresse une demande à l'autorité
-compétente du canton de jugement.
+Sous réserve que la procédure cantonale le permette, le jugement motivé et
+l'extrait du casier judiciaire sont transmis à la direction de l'établissement,
+ainsi que, le cas échéant, l'expertise psychiatrique ou tout autre avis.
+4
+
+Si, en cours d'exécution, la direction de l'établissement est de l'avis que la
+personne détenue doit être transférée, elle adresse une demande à l'autorité
+compétente du canton de jugement ou de celui dont la personne détenue
+dépend.
+5
+
+Demeure réservé le droit cantonal pour les transferts consécutifs à une
+modification de la condamnation après jugement.
 
 7
 
 349.1
 
-CHAPITRE V : Exécution des peines et mesures dans les
+CHAPITRE V : Exécution
+des
+peines
+et
 établissements concordataires
 Compétences
 
-Art. 18 1 Le canton de jugement exerce, à moins qu’il ne les ait
-expressément déléguées à un autre canton, toutes les compétences
-légales relatives à l'exécution de la peine ou de la mesure.
+mesures
+
+dans
+
+les
+
+Art. 17 1 Le canton de jugement exerce, à moins qu'il ne les ait expressément
+déléguées à un autre canton, toutes les compétences légales relatives à
+l'exécution de la peine ou de la mesure.
 2
 
 Il statue notamment sur :
 
 a) la libération définitive ou conditionnelle;
-b) le régime de fin de peine;
-c) les congés;
+b) le travail externe et le logement externe;
+c) les congés et les différentes autorisations de sortie;
 d) l'interruption d'une peine ou d'une mesure;
-e) la suppression d'une mesure;
-f) la réintégration;
-g) le renvoi de l'exécution d'une peine ou d'une mesure;
-h) le transfert dans un autre établissement.
+e) la suppression, respectivement la levée d'une mesure;
+f) la renonciation à faire exécuter une peine ou une mesure;
+g) la réintégration;
+h) le renvoi de l'exécution d'une peine ou d'une mesure;
+i) le transfert dans un autre établissement.
 3
 
-Il est également compétent en matière de patronage, s'il n'a pas
-délégué celui-ci à l'autorité du canton dans lequel le détenu se rendra
-après sa libération.
-4
+Il est également compétent en matière d'assistance de probation et
+d'assistance sociale, s'il n'a pas délégué celles-ci à l'autorité du canton dans
+lequel la personne détenue se rendra après sa libération.
 
-Demeurent réservées, pour les cantons qui y ont adhéré, les
-dispositions du concordat concernant les frais d'exécution des peines et
-mesures.
-Régime
-progressif
+Plan d'exécution
+de la peine et de
+la mesure
 
-Art. 19 Les peines et mesures sont exécutées selon un régime
-progressif dont la Conférence détermine les modalités.
+Art. 18 1 Dans le but de développer le comportement social de la personne
+détenue, tout en protégeant la collectivité publique, un plan d'exécution de la
+peine et un plan de traitement pour l'exécution de la mesure sont établis, sous
+réserve des dispositions sur l'internement à vie.
+2
+
+La Conférence fixe les conditions et les modalités d'application.
+
+3
+
+Sont réservées la compétence, la procédure et la responsabilité des cantons
+en matière de plan d'exécution de la peine et de la mesure.
 
 Statut des
-détenus
+personnes
+détenues
 
-Art. 20 Les détenus placés dans un établissement concordataire sont
-soumis aux prescriptions légales et réglementaires du canton où
-l'établissement a son siège, notamment en matière disciplinaire,
+Art. 19
+Les personnes détenues placées dans un établissement
+concordataire sont soumises aux prescriptions légales et réglementaires du
+canton où l'établissement a son siège, notamment en matière disciplinaire.
 
 Visite des
 établissements
 
-Art. 21 Les autorités compétentes des cantons signataires ont la faculté
-de visiter les établissements concordataires.
-
-Rapports et
-préavis
-
-Art. 22 1 Les établissements concordataires font immédiatement rapport
-au canton de jugement en cas d'échec d'un congé, d'évasion, de maladie
-grave, d'accident ou de décès d'un détenu.
-2
-
-Ils préavisent notamment au sujet de la libération conditionnelle, du
-régime de fin de peine, des congés et de l'interruption de la peine.
+Art. 20 Les autorités compétentes des cantons partenaires ont la faculté de
+visiter les établissements concordataires.
 
 8
 
 349.1
 
-3
+Rapports et
+préavis
 
-Ils répondent à toute demande de renseignement adressée par les
-cantons de jugement au sujet des détenus placés sous leur autorité.
-Assistance
-
-Art. 23
-Les établissements concordataires assurent l'assistance
-médicale et sociale des détenus; ils favorisent l'assistance spirituelle.
-
-Formation
-professionnelle
-
-Art. 24 Les cantons concordataires organisent, selon les possibilités,
-dans les établissements placés sous leur autorité, des cours
-professionnels et de perfectionnement destinés à contribuer à la
-rééducation des détenus et à préparer leur retour à la liberté.
-
-Frais médicaux
-
-Art. 25 Sous réserve de leur prise en charge par le détenu, les frais
-médicaux sont supportés :
-a) par le canton de jugement en cas de maladie;
-b) par le canton où l'établissement a son siège en cas d'accident;
-c) par le canton de jugement et celui où l'établissement a son siège,
-selon une clé de répartition fixée par la Conférence, en cas de
-traitement dentaire.
-
-Prix de pension
-
-Art. 26 1 Sous réserve, pour les cantons qui y ont adhéré, des règles
-fixées par le concordat concernant les frais d'exécution des peines et
-mesures, le canton de jugement est responsable du paiement des frais
-de pension des détenus.
+Art. 21 1 Les établissements concordataires font rapport au canton de
+jugement, au canton siège de l’établissement ou à celui dont dépend la
+personne détenue, dans les meilleurs délais, en cas d'échec d'un congé,
+d'évasion, de maladie ou d'accident grave, ou de décès d'une personne
+détenue.
 2
 
-Les prix de pension dans les établissements concordataires sont fixés
-par la Conférence, qui tient compte de leur destination et des charges qui
-en résultent, ainsi que des conditions de leur exploitation.
-Part du détenu
-au produit de
-son travail
+Ils préavisent notamment au sujet des congés, du travail externe et du
+logement externe, de la libération conditionnelle et de l'interruption de la peine
+privative de liberté ou de la mesure.
+3
 
-Art. 27 Les détenus placés dans les établissements concordataires
-reçoivent une part du produit de leur travail. Les cantons s'engagent à en
-fixer le montant conformément aux décisions de la Conférence.
-CHAPITRE VI : Adhésion partielle du canton du Tessin
+Ils répondent à toute demande de renseignement adressée par les cantons
+de jugement ou ceux dont dépend la personne détenue au sujet des
+personnes détenues placées sous leur autorité.
+Assistance
 
-Placement des
-détenus tessinois
-dans les
-établissements
-concordataires
+Art. 22 Les cantons du siège de l'établissement assurent l'assistance sociale,
+médicale et spirituelle, dans les établissements.
 
-Art. 28 Les cantons romands reçoivent les détenus que le canton du
-Tessin demande à placer :
-a) dans les établissements destinés aux détenus primaires ou
-récidivistes ainsi qu'aux délinquants d'habitude, si la peine est d'une
-année au moins et pour autant que le condamné n'ait pas de liens
-avec le canton du Tessin;
-b) dans les établissements destinés à l'éducation au travail;
-c) dans les établissements destinés à recevoir des détenus anormaux
-dangereux.
+Travail, formation
+et
+perfectionnement
+
+Art. 23 1 Les cantons partenaires prévoient des possibilités de travail pour les
+personnes détenues et d'acquisition d'une formation ou de perfectionnement
+pour favoriser leur développement et leur comportement social.
+2
+
+Ils tiennent compte des besoins, des circonstances, des possibilités des
+établissements et de la protection de la collectivité publique.
+Frais médicaux
+
+Art. 24 1 Le droit fédéral règle la prise en charge des coûts des prestations
+dont bénéficie la personne détenue soumise à ce droit (actuellement LAMal).
+2
+
+La prise en charge des primes de l'assurance obligatoire des soins, de la
+franchise, de la quote-part des coûts dépassant la franchise et de la
+contribution aux coûts d'hospitalisation est arrêtée par la législation du canton
+dans lequel la personne détenue était régulièrement établie au moment de
+son arrestation et de son jugement.
+3
+
+La prise en charge des coûts des prestations des personnes détenues non
+soumises au droit fédéral (actuellement LAMal) est supportée par le canton
+de jugement ou celui dont la personne détenue dépend.
+4
+
+La personne détenue prend en charge les coûts des prestations dont elle a
+bénéficié, lorsque sa situation de fortune ou le produit de son travail le
+permet.
 
 9
 
 349.1
 
-Placement de
-détenus romands
-dans les
-établissements
-tessinois
+5
 
-Art. 29 Le canton du Tessin reçoit en régime de fin de peine les détenus
-de langue italienne placés par les cantons romands.
+Sous cette réserve, les frais médicaux sont supportés :
 
-CHAPITRE VII : Dispositions finales et transitoires
-Contentieux
-concordataire
+a) par le canton de jugement ou celui dont dépend la personne détenue en
+cas de maladie;
+b) par le canton du siège de l'établissement de détention en cas d'accident.
+6
 
-Art. 30
-Tout litige entre cantons concordataires ou organes
-subordonnés du concordat est tranché par la Conférence en instance
-unique.
+Les frais liés au traitement mais non couverts par le droit fédéral constituent
+des frais d'exécution de la peine ou de la mesure.
+Frais dentaires
 
-Entrée en
-vigueur
-
-Art. 31 1 Le concordat entrera en vigueur, après avoir été approuvé par
-le Conseil fédéral et les autorités compétentes de tous les cantons
-concordataires, à la date que fixera la Conférence.
+Art. 25 1 Sous réserve de leur prise en charge par la personne détenue, les
+frais dentaires qui ne sont pas à la charge de l'assurance obligatoire des soins
+sont supportés par le canton de jugement ou celui dont dépend la personne
+détenue dans la mesure où ils sont strictement nécessaires sur le plan
+médical.
 2
 
-Dès cette date, le concordat sur l'exécution des peines et mesures
-concernant les adultes dans les cantons romands, approuvé par le
-Conseil fédéral le 2 septembre 1966, est abrogé,
-3
+La Conférence fixe la part des frais que la personne détenue doit prendre en
+charge.
 
-La Conférence veille à ce que les études et travaux concernant la
-création de nouveaux établissements soient conduits avec la célérité
-désirable.
-Droit transitoire
+Placement
+thérapeutique
+institutionnel
 
-Art. 32 1 L'exécution des peines et mesures en cours au moment de
-l'entrée en vigueur est régie par le présent concordat sauf si l'ancien droit
-est plus favorable au détenu.
+Art. 26 La prise en charge des frais médicaux en cas de placement dans un
+établissement thérapeutique est réglée conformément à l'article 28.
+
+Risques
+d'accident
+professionnel et
+non
+professionnel et
+de maladie
+professionnelle
+
+Art. 27 1 Lorsque la personne détenue est placée dans l'établissement, le
+canton du siège de l'établissement assure la personne détenue contre ces
+risques et supporte les conséquences financières de ces risques. La
+Conférence fixe les conditions et les modalités de cette prise en charge.
 2
 
-Pour le surplus la Conférence prend les dispositions nécessaires pour
-la période transitoire.
-Conventions
-contraires
+L'autorité compétente qui place une personne détenue contre rémunération
+dans le cadre du travail externe informe l'employeur qu'il doit assurer la
+personne détenue contre les risques d'accident professionnel et non
+professionnel et de maladie professionnelle.
 
-Art. 33 Les cantons concordataires s'abstiennent de conclure des
-conventions contraires au concordat.
+Prix de pension
 
-Résiliation
-
-Art. 34 1 Chacun des cantons concordataires a la faculté de dénoncer le
-concordat pour la fin d'une année civile, en observant un délai de
-résiliation de cinq ans.
+Art. 28 1 Le canton de jugement ou celui dont dépend la personne détenue
+est responsable du paiement des frais de pension de cette dernière.
 2
 
-La déclaration de résiliation doit être adressée par le gouvernement
-cantonal au président de la Conférence.
-Ainsi adopté par la Conférence des chefs des Départements de justice et
-police de la Suisse romande et du Tessin le 22 octobre 1984.
+Les prix de pension dans les établissements concordataires sont fixés par la
+Conférence, qui tient compte notamment :
+a) des types d'établissements ou de sections d'établissements;
+b) des exigences que ces derniers doivent remplir;
+c) des conditions de leur exploitation;
+d) du montant que la personne détenue est appelée à payer au titre de
+participation aux frais d'exécution.
 
 10
 
 349.1
 
-Par décision du 6 avril 1987, le présent concordat entre en vigueur le 1er janvier
-1989.
+Rémunération,
+indemnité et
+participation aux
+frais d'exécution
 
-1)
+1
+Art. 29
+Les personnes détenues placées dans les établissements
+concordataires reçoivent une rémunération nette pour leur travail ou une
+indemnité équitable en cas de participation à des mesures de formation de
+base et de formation continue.
+2
 
-RSJU 101
-RS 343.3
-3)
-15 avril 1986
-4)
-RS 311.0
-2)
+La Conférence fixe les conditions, les modalités et les montants de la
+rémunération, de l'indemnité et de la participation de la personne détenue aux
+frais d'exécution.
+CHAPITRE VI : Adhésion partielle du canton du Tessin
+Placement des
+personnes
+détenues dans
+les cantons
+partenaires par
+les autorités
+tessinoises
+
+Art. 30 Les cantons romands reçoivent les personnes détenues que le
+canton du Tessin demande à placer :
+
+Placement des
+personnes
+détenues dans le
+canton du Tessin
+par les autorités
+des cantons
+romands
+
+Art. 31 Le canton du Tessin reçoit prioritairement les personnes détenues
+des cantons partenaires dans la mesure de ses possibilités.
+
+a) dans les établissements ouverts disposant d'une section fermée ou les
+établissements fermés disposant d'une section ouverte, si la peine est
+d'une année au moins;
+b) dans les établissements destinés à l'exécution des mesures applicables
+aux jeunes adultes;
+c) dans les établissements destinés à recevoir des personnes détenues
+dangereuses souffrant d'une maladie mentale.
+
+CHAPITRE VII : Dispositions finales et transitoires
+Contentieux
+concordataire
+
+Art. 32 1 Tout litige entre cantons partenaires ou organes subordonnés du
+concordat est tranché par la Conférence en instance unique.
+2
+
+La loi fédérale du 20 décembre 1968 sur la procédure administrative6) est
+applicable.
+Contrôle
+parlementaire
+coordonné
+
+Art. 33 1 Le contrôle parlementaire coordonné est institué conformément à
+l'article 8 de la Convention du 9 mars 2001 relative à la négociation, à la
+ratification, à l'exécution et à la modification des conventions intercantonales
+et des traités des cantons avec l'étranger5) (ci-après : "la Convention").
 
 11
+
+349.1
+
+2
+
+La Commission interparlementaire est composée de trois membres par
+canton, désignés par le parlement de chaque canton.
+
+3
+
+L'article 8 de la Convention indique le mandat et les modalités de
+fonctionnement de cette commission interparlementaire.
+
+Entrée en
+vigueur
+
+Art. 34 1 Le concordat entre en vigueur, après avoir été approuvé par les
+autorités compétentes de tous les cantons partenaires, à la date que fixera la
+Conférence7).
+2
+
+Dès cette date, le concordat du 22 octobre 1984 sur l'exécution des peines
+et des mesures concernant les adultes et les jeunes adultes dans les cantons
+romands et du Tessin, approuvé par le Conseil fédéral le 3 juin 1985 et sa
+législation d'application sont abrogés, à l'exception du règlement du
+10 décembre 1987 concernant la fondation pour toxicomanes internés et
+condamnés.
+
+Droit transitoire
+
+Art. 35 1 L'exécution des peines privatives de liberté et des mesures en cours
+au moment de l'entrée en vigueur est régie par le présent concordat sauf si
+l'ancien droit est plus favorable à la personne détenue.
+2
+
+Pour le surplus, la Conférence prend les dispositions nécessaires pour la
+période transitoire.
+
+3
+
+Les règlements, décisions, recommandations et directives prévus par le
+concordat du 22 octobre 1984 sur l'exécution des peines et des mesures
+concernant les adultes et les jeunes adultes dans les cantons romands et du
+Tessin demeurent en force, dans la mesure où leurs dispositions ne
+contreviennent pas aux règles susmentionnées, jusqu'à l'entrée en vigueur de
+celles qui seront édictées en application du présent concordat.
+
+Conventions
+contraires
+
+Art. 36 Les cantons partenaires s'abstiennent de conclure des conventions
+contraires au concordat.
+
+Résiliation
+
+Art. 37 1 Chacun des cantons partenaires a la faculté de dénoncer le
+concordat pour la fin d'une année civile, en observant un délai de résiliation
+de cinq ans.
+2
+
+La déclaration de résiliation doit être adressée par le gouvernement cantonal
+au membre qui préside la Conférence.
+
+12
+
+349.1
+
+Ainsi adopté par la Conférence latine des chefs des Départements de justice
+et police le 10 avril 2006, à Lausanne
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+RSJU 101
+RSJU 111.1
+1er décembre 2006
+RS 311.0
+RSJU 111.190
+RS 172.021
+Le concordat n'est pas encore en vigueur
+
+13
