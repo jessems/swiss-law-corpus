@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061101-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 21 novembre 2006)
+del 20 settembre 1999 (Stato 19 dicembre 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -167,8 +167,9 @@ del 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 200
 del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 2006
 (RU 2006 1431), del 31 mag. 2006 (RU 2006 2405), del 14 giu. 2006 (RU 2006 2407),
 del 30 giu. 2006 (RU 2006 2859), del 31 lug. 2006 (RU 2006 3245), del 12 set. 2006
-(RU 2006 3923), del 28 set. 2006 (RU 2006 4129) e del 31 ott. 2006 (RU 2006 4543).
-RS 632.10 all.
+(RU 2006 3923), del 28 set. 2006 (RU 2006 4129), del 31 ott. 2006 (RU 2006 4543) e del
+30 nov. 2006 (RU 2006 5349).
+RS 632.10, All.
 
 631.146.31
 
@@ -1865,28 +1866,27 @@ minestra gulasch
 
 ––.10
 
-per la fabbricazione di
-mannite, sorbite,
+per la fabbricazione
+di mannite, sorbite,
 dei loro esteri e di acido
 gluconico
 per la raffinazione
 
-21.58
+22.29
 
 per usi tecnici
 
-5.63
+4.94
 
 utilizzato come sostanza
 nutritiva per i batteri
 nell’ambito della
-fabbricazione di
-prodotti farmaceutici
+fabbricazione di prodotti farmaceutici
 per la fabbricazione di
 corn flakes e prodotti
 simili
 
-––.80
+––.70
 
 per l’ulteriore
 lavorazione industriale
@@ -1897,7 +1897,7 @@ lavorazione industriale
 
 3.—
 
-36.08
+31.68
 
 6.—
 
@@ -2197,9 +2197,8 @@ Preparazioni foraggere senza valore
 90 89
 Indicare nella dichiarazione per
 l’importazione il nome del prodotto
-secondo il permesso della stazione
-federale di ricerche per la produzione
-animale e lattiere8.
+secondo il permesso della Stazione
+federale di ricerca Agroscope LiebefeldPoisieux ALP8.
 2903.
 Cloroformio (triclorometano)
 13 00 tecnico

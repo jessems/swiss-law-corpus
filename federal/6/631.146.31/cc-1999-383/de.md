@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061101-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 21. November 2006)
+vom 20. September 1999 (Stand am 19. Dezember 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -167,7 +167,7 @@ Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom 31. März 2006 (
 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006 (AS 2006 2405),
 vom 14. Juni 2006 (AS 2006 2407), vom 30. Juni 2006 (AS 2006 2859), vom 31. Juli
 2006 (AS 2006 3245), vom 12. Sept. 2006 (AS 2006 3923), vom 28. Sept. 2006 (AS 2006
-4129) und vom 31. Okt. 2006 (AS 2006 4543).
+4129), vom 31. Okt. 2006 (AS 2006 4543) und vom 30. Nov. 2006 (AS 2006 5349).
 SR 632.10 Anhang
 
 631.146.31
@@ -1826,16 +1826,16 @@ zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-21.58
+22.29
 
 zur Raffinierung
 
-36.08
+31.68
 
 zu technischen
 Zwecken
 
-5.63
+4.94
 
 als Nährstoff für
 Bakterien bei der
@@ -1844,7 +1844,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.80
+––.70
 
 zur industriellen
 Weiterverarbeitung
@@ -2136,8 +2136,7 @@ Tierfutterzubereitungen ohne Futterwert
 90 82
 90 89 In der Einfuhrdeklaration ist der
 Produktename gemäss Bewilligung der
-Eidg. Forschungsanstalt für Nutztiere
-und Milchwirtschaft9 anzugeben.
+Forschungsanstalt Agroscope LiebefeldPosieux ALP9 anzugeben.
 
 2903.
 
