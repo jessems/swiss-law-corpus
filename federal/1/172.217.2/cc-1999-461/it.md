@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Ordinanza del 4 ottobre 1999 concernente il servizio di volo presso il Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Ordinanza sul servizio di volo, OSVo)"
 short: "OSVo"
 lang: "it"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20030201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20030201-it-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20061201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-461-20061201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,19 +18,18 @@ dei trasporti, dell’energia e delle comunicazioni
 172.217.2
 
 (Ordinanza sul servizio di volo, OSVo)
-del 4 ottobre 1999 (Stato 4 febbraio 2003)
+del 4 ottobre 1999 (Stato 28 novembre 2006)
 
 Il Consiglio federale svizzero,
-visti gli articoli 4 capoverso 2 e 18 capoverso 2 della legge del 24 marzo 20001 sul
-personale federale,2
+visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001
+sul personale federale,2
 ordina:
-
 Art. 1
 
 Oggetto
 
-La presente ordinanza disciplina il servizio di volo presso l’Ufficio federale dell’aviazione civile (UFAC) e presso l’Ufficio d’inchiesta sugli infortuni aeronautici
-(UIIA).
+La presente ordinanza disciplina il servizio di volo presso l’Ufficio federale
+dell’aviazione civile (UFAC) e presso l’Ufficio d’inchiesta sugli infortuni aeronautici (UIIA).
 Art. 2
 
 Assegnazione al servizio di volo
@@ -78,12 +77,11 @@ RU 1999 3016
 1
 RS 172.220.1
 2
-Nuovo testo giusta il n. I dell’O del 15 gen. 2003 (RU 2003 239).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006 (RU 2006 4653).
 
 1
 
 172.217.2
-
 d.
 
 Art. 4
@@ -95,9 +93,9 @@ mantenere o a migliorare il livello di formazione richiesto per svolgere
 l’attività professionale.
 Formazione e perfezionamento professionali
 
-1 L’UFAC è autorizzato a conferire ai propri istruttori di volo il compito di formare
+1 L’UFAC è autorizzato a conferire ai propri istruttori di volo il compito di formare e
 
-e perfezionare il proprio personale e quello dell’UIIA.
+perfezionare il proprio personale e quello dell’UIIA.
 2 La formazione e il perfezionamento dei collaboratori avvengono in funzione delle
 
 esigenze richieste per adempiere i compiti.
@@ -107,14 +105,16 @@ Rimborso delle spese di formazione
 
 I collaboratori che sciolgono il rapporto di servizio di propria iniziativa o che sono
 licenziati per loro colpa sono tenuti a rimborsare le spese di formazione, conformemente alle norme vigenti nell’Amministrazione generale della Confederazione.
-Art. 6
+Art. 63
 
 Scioglimento del rapporto di servizio
 
 Se piloti la cui principale attività aeronautica consiste nell’effettuare voli di servizio
 giusta l’articolo 3 lettere a e b devono abbandonare il servizio di volo per motivi
 medico-aeronautici e non è possibile affidare loro un altro compito ragionevolmente
-esigibile, si applicano gli articoli 38 segg. dell’ordinanza del 24 agosto 19943 concernente la Cassa pensioni della Confederazione.
+esigibile, si applicano gli articoli 45 segg. dell’ordinanza del 25 aprile 20014 concernente l’assicurazione nel piano di base della Cassa pensioni della Confederazione e
+gli articoli 40 segg. dell’ordinanza del 25 aprile 20015 concernente l’assicurazione
+nel piano complementare della Cassa pensioni della Confederazione.
 Art. 7
 
 Indennità e assunzione dei costi
@@ -134,39 +134,46 @@ Materiale aeronautico
 
 zio. La responsabilità dell’esercente incombe all’UFAC; per taluni aeromobili, essa
 può essere conferita all’UIIA.
-2 L’UFAC e l’UIIA allestiscono un piano pluriennale affinché la flotta degli aeromobili resti moderna e conforme alle necessità.
-3 L’UFAC e l’UIIA possono locare presso terzi il materiale aeronautico di cui non
-dispongono al momento.
+2 L’UFAC e l’UIIA allestiscono un piano pluriennale affinché la flotta degli aero-
 
+mobili resti moderna e conforme alle necessità.
 3
+4
+5
 
 2
 
-RS 172.222.1
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006 (RU 2006 4653).
+RS 172.222.034.1
+RS 172.222.034.2
 
 Ordinanza sul servizio di volo
 
-Art. 9
-
 172.217.2
+
+3 L’UFAC e l’UIIA possono locare presso terzi il materiale aeronautico di cui non
+
+dispongono al momento.
+Art. 9
 
 Regolamento relativo al servizio di volo
 
-L’UFAC e l’UIIA emanano un regolamento comune relativo al servizio di volo. Tale
-regolamento disciplina l’organizzazione del servizio, le operazioni di volo, l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione di
-crediti destinati alla formazione e al perfezionamento, nonché i controlli del servizio
-di volo.
+L’UFAC e l’UIIA emanano un regolamento comune relativo al servizio di volo.
+Tale regolamento disciplina l’organizzazione del servizio, le operazioni di volo,
+l’impiego dei mezzi, le condizioni per prendere a bordo passeggeri, l’assegnazione
+di crediti destinati alla formazione e al perfezionamento, nonché i controlli del
+servizio di volo.
 Art. 10
 
 Diritto previgente: abrogazione
 
-Il decreto del Consiglio federale del 19 maggio 19714 sul servizio di volo presso il
+Il decreto del Consiglio federale del 19 maggio 19716 sul servizio di volo presso il
 Dipartimento federale dei trasporti, delle comunicazioni e dell’energia è abrogato.
 Art. 11
 
 Modifica del diritto vigente
 
-L’ordinanza del 2 dicembre 19915 sulle prestazioni in caso di pensionamento anticipato di dipendenti in speciali rapporti di servizio è modificata come segue:
+L’ordinanza del 2 dicembre 19917 sulle prestazioni in caso di pensionamento anticipato di dipendenti in speciali rapporti di servizio è modificata come segue:
 Art. 1 lett. g
 ...
 Art. 12
@@ -175,11 +182,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore retroattivamente il 1° ottobre 1999.
 
-4
-5
+6
+7
 
 Non pubblicato nella RU.
-RS 510.24. La modificazione qui appresso è inserita nell’O menzionata.
+RS 510.24. La modifica qui appresso è inserita nell’O menzionata.
 
 3
 
