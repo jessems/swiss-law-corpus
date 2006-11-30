@@ -1,37 +1,50 @@
 ---
 jurisdiction: "SZ"
 number: "542.210"
-title: "Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
+title: "Kantonale Verordnung über die Lotterien und Wetten"
 lang: "de"
-version: "1998-10-01"
-source: "https://www.lexfind.ch/tolv/83782/de"
+version: "2006-12-01"
+source: "https://www.lexfind.ch/tolv/83783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16966"
 format: "pdf"
 ---
 
 542.210
-Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und
-1
-die gewerbsmässigen Wetten
+Kantonale Verordnung über die Lotterien und Wetten
+
+1 2
+
 (Vom 8. April 1998)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf das Bundesgesetz betreffend Lotterien und die gewerbsmässigen
-2
+
 3
-Wetten und auf § 40 Bst. e der Kantonsverfassung, auf Antrag des Regierungsrates,
+
+gestützt auf das Bundesgesetz betreffend Lotterien und gewerbsmässige Wet4
+ten und die Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und gesamtschweizerisch durch5
+geführten Lotterien und Wetten sowie auf § 40 Bst. e der Kantonsverfassung,
 
 beschliesst:
+
 I. Allgemeines
 §1
 
+6
+
 Zweck und Geltungsbereich
 
-Diese Verordnung regelt die nach dem Bundesgesetz den Kantonen vorbehaltenen Lotterieveranstaltungen, nämlich:
+1
+
+Diese Verordnung regelt die folgenden, nach dem Bundesgesetz den Kantonen
+vorbehaltenen Lotterieveranstaltungen:
 a) die Lotterien nach kantonalem Recht;
-b) die Lotterien nach eidgenössischem Recht;
+b) die Kleinlotterien nach eidgenössischem Recht;
 c) den Handel mit Prämienlosen;
 d) die gewerbsmässigen Wetten.
+2
+Sie regelt überdies den Vollzug der interkantonalen Vereinbarung über die
+Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal und
+gesamtschweizerisch durchgeführten Lotterien und Wetten.
 §2
 
 Verbot von Spielen
@@ -40,8 +53,11 @@ Karten-, Würfel-, Hasard-, Roulette und ähnliche Spiele sind verboten, wenn si
 mit Einsätzen gespielt werden, die das Gewinnen und Verlieren erheblicher
 Beträge in verhältnismässig kurzer Zeit ermöglichen, wodurch das Spiel den
 Unterhaltungscharakter verliert.
-II. Bewilligungspflicht
+
+II. Lotteriegesetz
 §3
+
+7
 
 1. Lotterien nach kantonalem Recht
 a) Begriff
@@ -53,6 +69,11 @@ Unterhaltungsanlass veranstaltet werden, deren Gewinne nicht in Geldbeträgen
 bestehen und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen (Art. 2 Lotteriegesetz).
 2
 Lottoveranstaltungen gelten als Unterhaltungsanlass.
+SRSZ 1.2.2007
+
+1
+
+542.210
 §4
 
 b) Bewilligungsvoraussetzungen
@@ -60,17 +81,10 @@ b) Bewilligungsvoraussetzungen
 1
 
 Wer eine Lotterie nach kantonalem Recht durchführen will, bedarf einer Bewilligung.
-
-SRSZ 31.1.2000
-
-1
-
-542.210
 2
-
 Die Bewilligung wird nur erteilt, wenn:
-a) der Veranstalter ein Verein oder eine Gesellschaft mit Sitz im Kanton Schwyz
-ist;
+a) der Veranstalter ein Verein oder eine Gesellschaft mit Sitz im Kanton
+Schwyz ist;
 b) die Gewinnsumme mindestens 50 Prozent der Los- bzw. Kartenverkaufssumme beträgt.
 3
 Die Kaufpreise der einzelnen Lose bzw. Karten werden vom zuständigen Departement festgesetzt.
@@ -85,8 +99,7 @@ d) Form und Inhalt des Gesuches
 
 1
 
-Das Gesuch um Bewilligung einer Lotterie ist auf amtlichem Formular rechtzeitig vor dem Unterhaltungsanlass dem zuständigen Departement mit folgenden
-Angaben einzureichen:
+Das Gesuch um Bewilligung einer Lotterie ist auf amtlichem Formular rechtzeitig vor dem Unterhaltungsanlass dem zuständigen Departement mit folgenden Angaben einzureichen:
 a) Name und Sitz der veranstaltenden Organisation, ihre Statuten sowie ihres
 verantwortlichen Vertreters;
 b) Anzahl der Lose bei Tombolen;
@@ -111,10 +124,13 @@ b) beim Lotto Art und Wert der pro Gang abgegebenen Gewinne;
 c) Höhe des Lotterieertrages.
 §8
 
-2. Lotterie nach eidgenössischem Recht
+8
 
-Wer eine Lotterie nach eidgenössischem Recht, die gemeinnützigen oder wohltätigen Zwecken dient, durchführen will, bedarf einer Bewilligung des zuständigen
-Departementes.
+2. Kleinlotterien nach eidgenössischem Recht
+
+Wer eine Kleinlotterie nach eidgenössischem Recht, die gemeinnützigen oder
+wohltätigen Zwecken dient, durchführen will, bedarf einer Bewilligung des
+zuständigen Departementes.
 2
 
 542.210
@@ -128,6 +144,8 @@ Departementes.
 III. Abgaben
 § 10
 
+9
+
 Abgaben
 
 1
@@ -137,17 +155,65 @@ a) für Lottos
 5% der Einsatzsumme
 b) für Tombolas
 5% der Lossumme
-c) für Lotterien nach eidgenössischem Recht
-5% der Lossumme
-d) für den Handel mit Prämienlosen
+c) für den Handel mit Prämienlosen
 5% des Umsatzes
-e) für Wetten
+d) für Wetten
 5% der Wetteinsätze.
 2
 Die Lottos und Tombolas unterstehen der Abgabepflicht ab einer Einsatz- bzw.
 Lossumme von Fr. 5001.-.
-IV. Strafen und Massnahmen
+3
+Für Kleinlotterien nach eidgenössischem Recht werden Gebühren nach der
+kantonalen Gebührenordnung erhoben.
+IV. Interkantonale Vereinbarung
 § 11
+
+11
+
+10
+
+Zuständigkeiten
+
+1
+
+Dem Regierungsrat obliegt die Verteilung der Mittel aus dem Lotteriefonds und
+die Verwendung der Abgaben zur Prävention und Spielsuchtbekämpfung.
+2
+Die Verwaltung des Lotteriefonds sowie die Erteilung der Durchführungsbewilligungen obliegen den vom Regierungsrat bezeichneten Departementen.
+§ 12
+
+12
+
+Mittelverwendung
+
+1
+
+Aus Mitteln des Lotteriefonds können Beiträge an Projekte mit wohltätigen,
+gemeinnützigen, kulturellen oder sportlichen Zwecken ausgerichtet werden, für
+deren Unterstützung keine gesetzliche Verpflichtung besteht.
+2
+Mit Lotteriemitteln können namentlich unterstützt werden:
+a) Projekte der Not- und Aufbauhilfe im Kanton, in der Schweiz und im Ausland;
+b) Organisationen und Projekte mit karitativer oder sozialer Zielsetzung;
+c) Kulturträger sowie kulturelle Veranstaltungen und Projekte;
+d) Organisationen und Projekte, die der Pflege und Erhaltung des kulturellen
+oder historischen Erbes sowie des Landschafts- und Ortsbildes im Kanton
+dienen;
+e) Sportorganisationen, Sportveranstaltungen und Sporteinrichtungen im Kanton.
+3
+Mit der Zusicherung eines Betrags kann dessen Empfänger verpflichtet werden, dem zuständigen Departement über die Verwendung und Wirkung der
+Mittel Bericht zu erstatten.
+SRSZ 1.2.2007
+
+3
+
+542.210
+V. Strafen und Massnahmen
+§ 13
+
+14
+
+13
 
 Strafandrohung und Massnahmen
 
@@ -156,18 +222,23 @@ Strafandrohung und Massnahmen
 Wer ohne Bewilligung eine Lotterie nach kantonalem Recht oder gewerbsmässige Wetten durchführt oder durchführen lässt, wer Auflagen einer Bewilligung
 missachtet, wird mit Busse bestraft.
 2
-Ausserdem kann das zuständige Departement dem Veranstalter die Bewilligung
-für Lotterien und für gewerbsmässige Wetten während einem bis fünf Jahren
-verweigern. In leichten Fällen kann eine Verwarnung verfügt werden.
-V. Schlussbestimmungen
-§ 12
+Ausserdem kann das zuständige Departement dem Veranstalter die Bewilligung für Lotterien und für gewerbsmässige Wetten während einem bis fünf
+Jahren verweigern. In leichten Fällen kann eine Verwarnung verfügt werden.
+VI. Schlussbestimmungen
+§ 14
+
+16
+
+15
 
 Aufhebung eines Erlasses
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
-4
+17
 Wetten vom 29. Juni 1926 aufgehoben.
-§ 13
+§ 15
+
+18
 
 Referendum, Inkrafttreten
 
@@ -178,23 +249,61 @@ Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzessammlung aufgenommen.
 3
-5
+19
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-SRSZ 31.1.2000
 
+1
+2
 3
+4
+5
+6
+7
+8
+
+GS 19-301 mit Änderung vom 14. Dezember 2005 (GS 21-48).
+Erlasstitel in der Fassung vom 14. Dezember 2005.
+Ingress in der Fassung vom 14. Dezember 2006.
+SR 935.51.
+SRSZ 100.000.
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 14. Dezember 2006.
+Fassung vom 14. Dezember 2005.
+Fassung vom 14. Dezember 2005.
+
+9
+
+Abs. 1 Bst. c aufgehoben am 14. Dezember 2005; die bisherigen Bst. d und e werden zu Bst. c
+und d. Abs. 3 neu eingefügt am 14. Dezember 2005.
+10
+Neu eingefügt am 14. Dezember 2005.
+11
+12
+13
+14
+15
+16
+17
+
+4
+
+Neu eingefügt am 14. Dezember 2005.
+Neu eingefügt am 14. Dezember 2005.
+Fassung vom 14. Dezember 2005; bisheriger Titel IV. wird zu V.
+Fassung vom 14. Dezember 2005; bisheriger § 11 wird zu § 13.
+Fassung vom 14. Dezember 2005; bisheriger Titel V. wird zu VI.
+Fassung vom 14. Dezember 2005; bisheriger § 12 wird zu § 14.
+GS 10-247.
 
 542.210
-1
+18
 
-Abl 1998 523.
-SR 935.51.
-3
-SRSZ 100.000.
-4
-GS 10-247.
+Fassung vom 14. Dezember 2005; bisheriger § 13 wird zu § 15.
+
+19
+
+In Kraft getreten am 1. Oktober 1998 (Abl 1998 860); Änderung vom 14. Dezember 2005 am
+1. Dezember 2006 (Abl 2006 2043).
+
+SRSZ 1.2.2007
+
 5
-1. Oktober 1998 (Abl 1998 860).
-2
-
-4
