@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2006-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061001-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 17. Oktober 2006)
+vom 27. Januar 2005 (Stand am 19. Dezember 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -179,8 +179,8 @@ EU
 67.00
 209.00
 
-Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255) und vom
-28. Sept. 2006 (AS 2006 4131).
+Bereinigt gemäss Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), vom
+28. Sept. 2006 (AS 2006 4131) und vom 30. Nov. 2006 (AS 2006 5351).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -454,25 +454,25 @@ nach anderen Ländern
 59.20
 59.20
 28.80
-41.41c
-41.41c
-41.21c
+36.36c
+36.36c
+36.18c
 14.65c, d
 18.89c
 0c
-12.43c
+10.89c
 61.61c
-15.15c
-34.54c
-9.90c
+13.33c
+30.36c
+9.35c
 61.61c
 53.55c
-34.54c
+30.36c
 18.89c
 53.55c
 11.00c
-41.41c
-24.14c
+36.36c
+21.21c
 
 632.111.723.1
 
@@ -511,11 +511,11 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-15.15c
+13.33c
 18.89c
 53.55c
-28.38c
-15.51c
+24.97c
+13.64c
 11.00c
 11.00c
 53.55c
@@ -536,8 +536,7 @@ Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz
 Schweiz – EU für Weichweizenmehl gemäss Preiserhebung
 des BLW (Erhebungsperiode April bis Juni 2006).
 Für Waren, die zu einem reduzierten Zollansatz eingeführt
-worden sind, entspricht der Ausfuhrbeitragsansatz dem
-reduzierten Zollansatz.
+worden sind, entspricht der Ausfuhrbeitragsansatz dem reduzierten Zollansatz.
 In Sirupform
 
 1.05
