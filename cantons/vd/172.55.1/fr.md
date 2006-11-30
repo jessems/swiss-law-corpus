@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fc4fee1a-6c12-42ad-8550-7e40ab7498fe/html"
+version: "2006-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a55df701-54f6-4561-8b8b-a96dbb879835/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -157,6 +157,14 @@ arrête
 | 7. | Examen d'une demande d'équivalence de titre pour l'enseignement dans les écoles publiques |  |  |  | Fr. 200.- |
 | 8. | Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce (art. 20, al. 3 LProMin <sup>[^6]</sup> et art. 23 RLProMin <sup>[^7]</sup> ) |  | Fr. 100.- | à | Fr. 1000.- |
 | 9. | Mesures prises en application du mandat de curatelle de surveillance des relations personnelles (art. 22, al. 3 LProMin et art. 26 RLProMin) |  | Fr. 500.- | à | Fr. 1500.- |
+| 10. | Fixation de l'âge d'admission à une repré-sentation cinématographique (avec visionnage du film) |  |  |  | Fr. 200.- |
+| 11. | Dérogation à l'âge d'admission à une représentation cinématographique dans le cadre scolaire, parascolaire ou éducatif, ou lors d'une manifestation, pour une avant-première ou pour la diffusion de films anciens (sur documentation) : |  |  |  |  |
+|  | a) | un titre |  |  | Fr. 30.- |
+|  | b) | de deux à vingt titres |  |  | Fr. 50.- |
+|  | c) | de vingt-et-un à cent titres |  |  | Fr. 150.- |
+|  | d) | dès 101 titres | de Fr.200.- | à | Fr.500.- |
+| 12. | Détermination de l'âge de location et de vente d'un vidéogramme ou d'un logiciel de loisirs |  |  |  | Fr. 50.- |
+| 13. | Décision sur opposition en matière de fixation de l'âge d'admission à une représentation cinématographique |  |  |  | Fr. 400.- |
 
 # Chapitre III Département des institutions et des relations extérieures[^8]
 
