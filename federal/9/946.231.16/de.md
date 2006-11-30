@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia"
 lang: "de"
-version: "2006-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20060425/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20060425-de-pdf-a.pdf"
+version: "2006-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20061201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20061201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,12 @@ Verordnung
 
 946.231.16
 
-vom 19. Januar 2005 (Stand am 25. April 2006)
+vom 19. Januar 2005 (Stand am 28. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolutionen 1521 (2003), 1532 (2004) und 1579 (2004)2 des
-Sicherheitsrates der Vereinten Nationen,
+in Ausführung der Resolutionen 1521 (2003), 1532 (2004), 1579 (2004),
+1683 (2006) und 1689 (2006)2 des Sicherheitsrats der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
@@ -34,48 +34,51 @@ einschliesslich Waffen und Munition, Militärfahrzeuge und -ausrüstung, paramil
 
 oder Ausbildung an Liberia im Zusammenhang mit der Lieferung, der Herstellung,
 dem Unterhalt oder der Verwendung von Rüstungsgütern nach Absatz 1 sind verboten.
-3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+3 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-(EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:4
 a.
 
 zur ausschliesslichen Verwendung durch die Mission der Vereinten Nationen in Liberia (UNMIL);
 
-b.
-
-zur ausschliesslichen Verwendung im Rahmen von internationalen Ausbildungsprogrammen für die Streitkräfte und die Polizei Liberias;
-
+b.5 zur ausschliesslichen Verwendung durch Angehörige der Polizei- und
+Sicherheitskräfte der Regierung Liberias, die seit Mandatsbeginn der
+UNMIL im Oktober 2003 überprüft und ausgebildet worden sind;
 c.
 
 für die Lieferung nichtletalen militärischen Geräts, das ausschliesslich für
 humanitäre oder Schutzzwecke bestimmt ist;
 
+AS 2005 313
+1
+SR 946.231
+2
+S/RES/1521 (2003), S/RES/1532 (2004), S/RES/1579 (2004), S/RES/1683 (2006) und
+S/RES/1689 (2006); abrufbar unter folgender Internet-Adresse der UNO:
+www.un.org/documents/scres.htm
+3
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+4
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+5
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+
+1
+
+946.231.16
 d.
+
+Aussenhandel
 
 für die Lieferung von Schutzkleidung (z.B. kugelsichere Westen) zur persönlichen Verwendung durch Personal der Vereinten Nationen, Medienvertreter und humanitäres Personal.
 
 4 Vorbehalten
 
 bleiben die Bestimmungen des Güterkontrollgesetzes vom
-13. Dezember 19963 und des Kriegsmaterialgesetzes vom 13. Dezember 19964.
+13. Dezember 19966 und des Kriegsmaterialgesetzes vom 13. Dezember 19967.
 
-AS 2005 313
-1
-SR 946.231
-2
-www.un.org (Documentation, Maps/Security Council/Resolutions)
-3
-SR 946.202
-4
-SR 514.51
-
-1
-
-946.231.16
 Art. 2
-
-Aussenhandel
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
@@ -87,14 +90,22 @@ befinden, sind gesperrt.
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
-3 Ausnahmsweise kann das seco nach Rücksprache mit den zuständigen Stellen des
+3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
+des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
+Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter
+wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
 Art. 3
 
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
+
+6
+7
+
+2
+
 a.
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
@@ -116,36 +127,26 @@ wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
+SR 946.202
+SR 514.51
+
+Massnahmen gegenüber Liberia
+
 d.
+
+Art. 4
+
+946.231.16
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
-
-Art. 4
-
 Ein- und Durchfuhrverbot für Rohdiamanten
 
 Die Ein- und Durchfuhr sowie die Ein- und Auslagerung in und aus Zolllagern von
 Rohdiamanten, die, unabhängig von deren Ursprung, direkt oder indirekt aus Liberia
 stammen, sind verboten.
-
-2
-
-Massnahmen gegenüber Liberia
-
-Art. 5
-
-946.231.16
-
-Einfuhrverbot für Rundhölzer und Holzprodukte
-
-1 Die Einfuhr von Rundhölzern und Holzprodukten mit Ursprung in Liberia ist
-
-verboten.
-2 Das Einfuhrverbot gilt für Waren der Zolltarifnummern5 4401–4421, 4701–4705,
-
-9401.6100, 9401.6900, 9403.3000–9403.6000 und 9406.0010.
+Art. 58
 Art. 6
 
 Ein- und Durchreiseverbot
@@ -163,17 +164,17 @@ Art. 7
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1 und
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 2
 
-2 sowie 4 und 5.
+und 4.9
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreisever-
 
 bots nach Artikel 6.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-4 Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
-wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung
-von Luxusgütern.
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
+Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 8
 
 Meldepflichten
@@ -181,54 +182,51 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 2 Absatz 1 fallen, müssen dies dem seco unverzüglich melden.
+nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
-Art. 9
 
-Strafbestimmungen
+8
+9
 
-1 Wer gegen Artikel 1, 2, 4, 5 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.
-2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
-
-5
-
-SR 632.10 Anhang
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
 
 3
 
 946.231.16
+Art. 9
 
 Aussenhandel
 
-3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom seco verfolgt und beur-
+Strafbestimmungen
 
-teilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.10
+2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
+
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 3. Abschnitt: Schlussbestimmungen
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 27. Juni 20016 über Massnahmen gegenüber Liberia wird aufgehoben.
+Die Verordnung vom 27. Juni 200111 über Massnahmen gegenüber Liberia wird aufgehoben.
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
-6
+10
+11
 
 4
 
+Fassung gemäss Ziff. I der V vom 15. Nov. 2006 (AS 2006 4687).
 [AS 2001 1686, 2002 3964, 2003 2185 2186]
-
-5
-
-7
-
-Cyril
 
 Viktor
 Anatoljevitch
@@ -236,12 +234,13 @@ Anatoljevitch
 Charles R.
 Richard Ammar
 
-ALLEN
-
 BOUT
 
 BRIGHT
 CHICHAKLI
+
+5
+
 Ammar M. Chichakli
 
 BUTT,
@@ -268,6 +267,12 @@ BIRTH/PLACE OF
 BIRTH
 
 Fassung gemäss Ziff. I der V des EVD vom 11. April 2006 (AS 2006 1331).
+
+Cyril
+
+ALLEN
+
+12
 
 FIRST NAME
 
@@ -312,7 +317,7 @@ Businessman.
 
 DESIGNATION/JUSTIFICATION
 
-Anhang 17
+Anhang 112
 (Art. 2 Abs. 1)
 
 946.231.16
@@ -403,12 +408,24 @@ DESIGNATION/JUSTIFICATION
 14 DEC 1947 in
 Odessa, USSR
 
+Reginald B.
+(Senior)
+Baba
+
+Joseph Wong
+
 Ali
 
 Gus
 
 Leonid
 Yukhimovich
+
+GOODRIDGE
+(GOODRICH)
+JOBE
+
+KIIA TAI
 
 KLEILAT
 
@@ -421,72 +438,21 @@ BLAVSTEIN,
 BLYUVSHTEIN,
 BLYAFSHTEIN,
 BLUVSHTEIN,
+BLYUFSHTEIN
 
 10 JULY 1970
 in Beirut
 15 SEPT 1942
 
-Joseph Wong
-
-KIIA TAI
-
-Nationality: The Gambia
-
-(18 OCT 1946)
-
-Bolivian Passport: 65118
-
-Nationality: Israel
-
-Nationality: Lebanon
-
-Owner of Exotic Tropical
-Timber Enterprises.
-
-Owner of Hotel Africa and
-President of the Oriental
-Timber Company.
-
-Former Director of the
-Gambia New Millenium Air
-Company. Former member
-of Parliament of the Gambia.
-In prison in the Gambia.
-Executive of the Oriental
-Timber Company.
-Businessman.
-
-11 NOV 1952
-1959
-
-Reginald B.
-(Senior)
-Baba
-
-GOODRIDGE
-(GOODRICH)
-JOBE
-
-Ambassador of Liberia to the
-Federal Republic of Nigeria.
-
-DESIGNATION/JUSTIFICATION
-
-Ex-Senator. Advisor to
-former Liberian
-President Charles
-Taylor.
-Former Minister for Culture,
-Information and Tourism.
-
 Myrtle
 
 GIBSON
 
-PASSPORT/IDENTIFYING
-INFORMATION
+(18 OCT 1946)
 
-946.231.16
+1959
+
+11 NOV 1952
 
 03 NOV 1952
 
@@ -506,6 +472,48 @@ LAST NAME
 
 Massnahmen gegenüber Liberia
 
+Forged German Passports:
+
+Bolivian Passport: 65118
+
+Nationality: Israel
+
+Nationality: Lebanon
+
+Nationality: The Gambia
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Owner of Exotic Tropical
+Timber Enterprises.
+
+Owner of Hotel Africa and
+President of the Oriental
+Timber Company.
+
+Former Director of the
+Gambia New Millenium Air
+Company. Former member
+of Parliament of the Gambia.
+In prison in the Gambia.
+Executive of the Oriental
+Timber Company.
+Businessman.
+
+Ambassador of Liberia to the
+Federal Republic of Nigeria.
+Ex-Senator. Advisor to
+former Liberian
+President Charles
+Taylor.
+Former Minister for Culture,
+Information and Tourism.
+
+DESIGNATION/JUSTIFICATION
+
+946.231.16
+
 8
 
 LAST NAME
@@ -513,6 +521,9 @@ LAST NAME
 Aussenhandel
 
 FIRST NAME
+
+OSOLS, Igor
+(DOB: 14 DEC 1947)
 
 BRESLAN, Wulf
 (DOB: 10 JUL NK)
@@ -526,17 +537,7 @@ POPILOVESKI
 Vladimir Abramovich
 (DOB: 18 OCT 1946)
 
-BLYUFSHTEIN
-
 ALIAS
-
-(14 DEC 1947)
-
-(10 JUL NK)
-
-DATE OF
-BIRTH/PLACE OF
-BIRTH
 
 Israeli Passports:
 6019832
@@ -549,13 +550,19 @@ Russian Passport: KI0861177
 
 Greek Passport: no details
 
-Forged German Passports:
 5280007248D
 18106739D
 (MININ)
 
+(10 JUL NK)
+(14 DEC 1947)
+
 PASSPORT/IDENTIFYING
 INFORMATION
+
+DATE OF
+BIRTH/PLACE OF
+BIRTH
 
 DESIGNATION/JUSTIFICATION
 
@@ -599,9 +606,6 @@ Samir NASR
 
 NAIDO, Valerii
 
-OSOLS, Igor
-(DOB: 14 DEC 1947)
-
 ALIAS
 
 Nationality: Lebanon
@@ -613,6 +617,8 @@ d’Ivoire}
 1963)}
 
 Togolese Diplomatic Passport:
+004296/00409/00 valid
+21/08/02-23/08/07
 
 Ordinary Lebanese Passport:
 1622263
@@ -642,6 +648,8 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
+Advisor to former
+President Charles Taylor.
 A former pilot for Viktor
 Bout and one of the directors
 of Air Pass (Pietersburg
@@ -655,7 +663,8 @@ Viktor Bout organized to
 incorporate two of his firms:
 Centrafrican Airlines and
 San Air General Trading.
-Businessman. Former Deputy Commissioner of the
+Businessman. Former
+Deputy Commissioner of the
 Bureau of Maritime Affairs.
 Owner, Mohamed and
 Company Logging
@@ -665,9 +674,9 @@ President Charles Taylor.
 Ambassador Plenipotentiary
 to Chairman G. Bryant of
 Liberia since 2003, having
-
-Advisor to former
-President Charles Taylor.
+previously held the same
+post under former President
+Taylor.
 
 DESIGNATION/JUSTIFICATION
 
@@ -675,7 +684,11 @@ DESIGNATION/JUSTIFICATION
 
 Emmanuel (II)
 
+Edwin M., Jr.
+
 SHAW
+
+SNOWE
 
 10
 
@@ -694,6 +707,9 @@ DATE OF
 BIRTH/PLACE OF
 BIRTH
 
+Nationality: Liberia
+OR/0056672-01
+
 Liberian Diplomatic Passport:
 D/001217
 
@@ -706,33 +722,32 @@ Name: Ameri AL JAWAD
 DOB: 18 OCT 1963
 POB: Ganta, Nimba County
 
-Director of Lonestar Airways. Associated with Lone
-Star Communications
-Cooperation. Former economic adviser to exPresident Taylor.
-
-previously held the same
-post under former President
-Taylor.
-
-004296/00409/00 valid
-21/08/02-23/08/07
-
 Liberian Diplomatic Passport:
 000275
 valid 11/01/98-10/01/00
 
-DESIGNATION/JUSTIFICATION
-
 PASSPORT/IDENTIFYING
 INFORMATION
 
+Director of Lonestar Airways. Associated with Lone
+Star Communications
+Cooperation. Former economic adviser to ex-President
+Taylor.
+Representative, Liberian
+House of Representatives.
+Managing Director of the
+Liberian Petroleum and
+Refining Corporation
+(LPRC).
+
+DESIGNATION/JUSTIFICATION
+
 946.231.16
 
-Agnes Reeves
+11
 
-Charles
-«Chuckie»
-(Junior)
+Benoni
+
 Charles
 Ghankay
 (Charles
@@ -741,21 +756,21 @@ Jewel Howard
 
 TAYLOR
 
-TAYLOR
+UREY
 
-11
+Charles «Chuckie» (Junior)
 
-TAYLOR
-(HOWARD
-TAYLOR)
 TAYLOR
 
 Tupee Enid
 
-Edwin M., Jr.
+Agnes Reeves
 
-SNOWE
+TAYLOR
 
+TAYLOR
+(HOWARD
+TAYLOR)
 TAYLOR
 
 FIRST NAME
@@ -772,6 +787,7 @@ ALIAS
 
 17 DEC 1960
 (17 DEC 1962)
+22 JUN 1957
 
 17 JAN 1963
 
@@ -785,6 +801,12 @@ BIRTH/PLACE OF
 BIRTH
 
 Liberian Diplomatic Passport:
+D-00148399
+Commissioner of Maritime
+Affairs Passport:
+D/002356
+
+Liberian Diplomatic Passport:
 D/002216
 
 D/003835-04
@@ -792,11 +814,12 @@ valid 04/6/04-03/6/06
 
 Nationality: Liberia
 
-Nationality: Liberia
-OR/0056672-01
-
 PASSPORT/IDENTIFYING
 INFORMATION
+
+Ex-Commissioner of Maritime Affairs of Liberia.
+He was the direct superior of
+Mr. Ruprah.
 
 Ex-wife of former Liberian
 President Charles Taylor.
@@ -815,22 +838,11 @@ Liberian President Charles
 Taylor.
 Former President of Liberia.
 
-Representative, Liberian
-House of Representatives.
-Managing Director of the
-Liberian Petroleum and
-Refining Corporation
-(LPRC).
-
 DESIGNATION/JUSTIFICATION
 
 946.231.16
 
-Benoni
-
 Benjamin D.
-
-UREY
 
 YEATEN
 (YEATON)
@@ -849,8 +861,6 @@ ALIAS
 
 28 FEB 1969
 
-22 JUN 1957
-
 DATE OF
 BIRTH/PLACE OF
 BIRTH
@@ -861,12 +871,6 @@ valid 10/02/99-09/02/01
 DOB: 29 FEB 1969
 POB: Tiaplay, Nimba County
 
-Liberian Diplomatic Passport:
-D-00148399
-Commissioner of Maritime
-Affairs Passport:
-D/002356
-
 PASSPORT/IDENTIFYING
 INFORMATION
 
@@ -874,10 +878,6 @@ Former head of the Special
 Security Unit in Liberia.
 Ex-Director, Special Security
 Services.
-
-Ex-Commissioner of Maritime Affairs of Liberia.
-He was the direct superior of
-Mr. Ruprah.
 
 DESIGNATION/JUSTIFICATION
 
@@ -936,8 +936,8 @@ ADDRESS
 
 946.231.16
 
-Airbas is a commercial charter company which is run by Viktor and
-Sergei Bout. Sergei Bout has power of
+Airbas is a commercial charter company which is run by Viktor and Sergei
+Bout. Sergei Bout has power of
 attorney for all transactions. According
 to a UN report, payments for Airbas
 are made to the accounts of Irbis,
@@ -953,12 +953,10 @@ to form Air Pass. Air Cess had 90
 percent ownership of this joint venture. Records show that Viktor Bout
 owned 90 percent of the shares of Air
 Pass. According to NGO reporting,
-Viktor Bout transferred daily operational control of Air Cess to his
-brother, Sergei Bout, some time during
-the 1990s. This entity can thus be
-considered to be owned or controlled
-by either Viktor Bout and/or Sergei
-Bout.
+Viktor Bout transferred daily operational control of Air Cess to his brother,
+Sergei Bout, some time during the
+1990s. This entity can thus be considered to be owned or controlled by either
+Viktor Bout and/or Sergei Bout.
 Sergei Bout controls Air Zory as the
 majority shareholder.
 
@@ -1102,8 +1100,7 @@ The president of this company is
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer. The company
 is located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+Richardson, Texas as Richard Chichakli’s accounting firm.
 Daytona Pools was incorporated by
 Gloria Chichakli, wife of Richard
 Chichakli. However, a few years later,
@@ -1153,9 +1150,7 @@ COMPANY NAME
 Aussenhandel
 
 Vice-President. The company is
-located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+located at the same address in Richardson, Texas as Richard Chichakli’s accounting firm.
 Corporate registration documents list
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, as CEO,
@@ -1226,10 +1221,9 @@ insured by a Viktor Bout company,
 San Air General Trading. As such,
 Moldstransavia is indirectly controlled
 by Viktor Bout.
-According to a local cooperate registry, Sergei Bout is the sole owner and
-CEO of Nordic, Ltd., incorporated in
-Bulgaria. According to a commercial
-database report, Sergei Bout holds
+According to a local cooperate registry, Sergei Bout is the sole owner
+and CEO of Nordic, Ltd., incorporated
+in Bulgaria. According to a commercial database report, Sergei Bout holds
 100 % of the voting capital of the
 company.
 According to UN reporting, Odessa
@@ -1291,9 +1285,7 @@ Chief Financial Officer, as the sole
 director of this firm. Richard Chichakli
 identified himself in a 2004 filling as
 the firm’s president. The company is
-located at the same address in
-Richardson, Texas as Richard
-Chichakli’s accounting firm.
+located at the same address in Richardson, Texas as Richard Chichakli’s accounting firm.
 Richard Chichakli, Viktor Bout’s
 Chief Financial Officer, is listed on
 corporate documents as the sole
@@ -1371,7 +1363,8 @@ Southbound, Ltd. is a major shareholder in one of Viktor Bout’s
 companies, Centrafrican Airlines.
 Documents filed when Viktor Bout
 registered Centrafrican Airlines
-indicated that Viktor Bout also controlled Southbound.
+indicated that Viktor Bout also
+controlled Southbound.
 Richard Chichakli is listed as the
 president and director of this company.
 The company is located at the same
@@ -1442,7 +1435,7 @@ DESIGNATION/JUSTIFICATION
 
 21
 
-8
+13
 
 29 AUG 1948
 29 March 1959
@@ -1535,7 +1528,7 @@ Patriotic Party.
 
 DESIGNATION/JUSTIFICATION
 
-Anhang 28
+Anhang 213
 (Art. 6 Abs. 1)
 
 946.231.16
@@ -2038,8 +2031,7 @@ Samih
 Victoria
 
 10 August 1957
-Citizenship:
-Ukrainian
+Citizenship: Ukrainian
 c/o CET Aviation,
 P.O. Box 932-20C,
 Ajman, UAE
@@ -2262,8 +2254,7 @@ Ivorian Passport: no details
 available
 
 DOB: 18 OCT 1963
-POB: Ganta, Nimba
-County
+POB: Ganta, Nimba County
 
 PASSPORT/
 IDENTIFYING INFORMATION
