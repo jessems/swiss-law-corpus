@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2005-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20051015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20051015-it-pdf-a.pdf"
+version: "2006-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20061205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20061205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul commercio internazionale di diamanti grezzi
 946.231.11
 
 (Ordinanza sui diamanti)
-del 29 novembre 2002 (Stato 11 ottobre 2005)
+del 29 novembre 2002 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi;
@@ -86,9 +86,9 @@ RS 632.10, Allegato
 
 Commercio con l’estero
 
-2 Le autorità doganali notificano le irregolarità al Segretariato di Stato dell’economia
-(Seco).
+2 Le autorità doganali notificano le irregolarità alla Segreteria di stato dell’economia
 
+(SECO)4.
 Art. 4
 1
 
@@ -123,10 +123,10 @@ b.
 
 i diamanti grezzi sono stati forniti in Svizzera da un partecipante.
 
-3 Le autorità doganali notificano le irregolarità al Seco.
-4 I certificati svizzeri sono ottenibili presso il Seco contro pagamento di una tassa di
-50 franchi.
+3 Le autorità doganali notificano le irregolarità alla SECO.
+4 I certificati svizzeri sono ottenibili presso la SECO contro pagamento di una tassa
 
+di 50 franchi.
 Art. 5
 
 Importazioni ed esportazioni temporanee
@@ -150,11 +150,17 @@ Uffici doganali competenti
 1 I diamanti grezzi possono essere sdoganati soltanto presso gli uffici doganali degli
 
 aeroporti di Basilea, Ginevra e Zurigo.
-2 D’intesa con il Seco la Direzione generale delle dogane può dichiarare competenti
+2 D’intesa con la SECO la Direzione generale delle dogane può dichiarare compe-
 
-per lo sdoganamento altri uffici doganali.
+tenti per lo sdoganamento altri uffici doganali.
+
+4
 
 2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
+modifica è stato tenuto conto in tutto il presente testo.
 
 946.231.11
 
@@ -171,7 +177,7 @@ Art. 10
 
 Controlli
 
-1 Il Seco esegue i controlli. Può ordinare sequestri o confische.
+1 La SECO esegue i controlli. Può ordinare sequestri o confische.
 2I
 
 controlli al confine sono di competenza dell’Amministrazione federale delle
@@ -183,7 +189,7 @@ Disposizioni penali
 1 Chi viola gli articoli 3–7 è punito secondo l’articolo 9 della legge sugli embarghi.
 2 Chi viola l’articolo 9 è punito secondo l’articolo 10 della legge sugli embarghi.
 3 Le infrazioni di cui agli articoli 9 e 10 della legge sugli embarghi sono perseguite e
-giudicate dal Seco.
+giudicate dalla SECO.
 4 Sono salvi gli articoli 11 capoverso 2 e 14 capoverso 2 della legge sugli embarghi.
 
 Art. 12
@@ -191,11 +197,11 @@ Art. 12
 Diritto vigente: modifica
 
 Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 25 novembre 19984 che istituisce misure nei confronti
+1. Ordinanza del 25 novembre 19985 che istituisce misure nei confronti
 dell’UNITA
 Art. 5
 ...
-2. Ordinanza dell’8 dicembre 19975 che istituisce misure nei confronti
+2. Ordinanza dell’8 dicembre 19976 che istituisce misure nei confronti
 della Sierra Leone
 Art. 2a
 ...
@@ -210,8 +216,8 @@ Art. 14
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2003.
-4
 5
+6
 
 [RU 1999 151, 2000 187 art. 21 n. 14, 2001 3583, 2002 1947 3957. RU 2003 133]
 RS 946.209. Questo art. è ora abrogato.
@@ -222,13 +228,14 @@ RS 946.209. Questo art. è ora abrogato.
 
 Commercio con l’estero
 
-Allegato6
+Allegato7
 (art. 2 lett. b)
 
 Elenco dei partecipanti
 Angola
 Armenia
 Australia
+Bangladesh
 Belarus
 Botswana
 Brasile
@@ -254,6 +261,7 @@ Malaysia
 Mauritius
 Namibia
 Norvegia
+Nuova Zelanda
 Repubblica del Centrafrica
 Repubblica democratica del Congo
 Repubblica di Corea
@@ -275,7 +283,7 @@ Zimbabwe
 
 Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
-6
+7
 
 4
 
@@ -283,4 +291,5 @@ Nuovo testo giusta il n. 1 dell’O del DFE del 20 mag. 2003 (RU 2003 1200). Agg
 dal n. I delle O del DFE del 28 ago. 2003 (RU 2003 3260), del 22 set. 2003 (RU 2003
 3493), del 20 ott. 2003 (RU 2003 3771), del 13 nov. 2003 (RU 2003 4075), del
 4 mag. 2004 (RU 2004 2415), del 30 giu. 2004 (RU 2004 3387), del 13 lug. 2004
-(RU 2004 3449), del 15 ago. 2005 (RU 2005 4389) e del 28 set. 2005 (RU 2005 4699).
+(RU 2004 3449), del 15 ago. 2005 (RU 2005 4389), del 28 set. 2005 (RU 2005 4699) e
+del 28 nov. 2006 (RU 2006 4865).

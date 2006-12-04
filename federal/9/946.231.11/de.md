@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2005-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20051015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20051015-de-pdf-a.pdf"
+version: "2006-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20061205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20061205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den internationalen Handel mit Rohdiamanten
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 11. Oktober 2005)
+vom 29. November 2002 (Stand am 5. Dezember 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -67,7 +67,7 @@ c.
 
 klar ersichtlich ist, dass das Zertifikat zur Sendung gehört.
 
-2 Unregelmässigkeiten werden von den Zollbehörden dem seco gemeldet.
+2 Unregelmässigkeiten werden von den Zollbehörden dem SECO gemeldet.
 
 AS 2002 4357
 1
@@ -115,10 +115,10 @@ b.
 
 die Rohdiamanten von einem Teilnehmer in die Schweiz geliefert wurden.
 
-3 Unregelmässigkeiten werden von den Zollbehörden dem seco gemeldet.
-4 Schweizerische Zertifikate können gegen eine Gebühr von 50 Franken beim seco
-
+3 Unregelmässigkeiten werden von den Zollbehörden dem SECO gemeldet.
+4 Schweizerische Zertifikate können gegen eine Gebühr von 50 Franken beim SECO
 bezogen werden.
+
 Art. 5
 
 Vorübergehende Ein- und Ausfuhr
@@ -145,9 +145,9 @@ Zuständige Zollämter
 Rohdiamanten dürfen nur bei den Flughafen-Zollämtern Basel, Genf und
 Zürich abgefertigt werden.
 
-2 Die Oberzolldirektion kann im Einvernehmen mit dem seco weitere Zollämter zur
+2 Die Oberzolldirektion kann im Einvernehmen mit dem SECO weitere Zollämter
 
-Abfertigung von Rohdiamanten zuständig erklären.
+zur Abfertigung von Rohdiamanten zuständig erklären.
 Art. 9
 
 Aufbewahrung von Unterlagen
@@ -165,7 +165,7 @@ Art. 10
 
 Kontrollen
 
-1 Das seco führt die Kontrollen durch. Es kann Beschlagnahmungen oder Einzie-
+1 Das SECO führt die Kontrollen durch. Es kann Beschlagnahmungen oder Einzie-
 
 hungen anordnen.
 2 Die Kontrollen an der Grenze obliegen der Eidgenössischen Zollverwaltung.
@@ -182,14 +182,12 @@ Embargogesetzes bestraft.
 gegen Artikel 9 dieser Verordnung verstösst, wird nach Artikel 10 des
 Embargogesetzes bestraft.
 
-3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+3 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt.
-4 Vorbehalten
+4 Vorbehalten bleiben die Artikel 11 Absatz 2 und 14 Absatz 2 des Embargogeset-
 
-bleiben die Artikel 11 Absatz 2 und 14 Absatz 2 des Embargo-
-
-gesetzes.
+zes.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -234,6 +232,7 @@ Liste der Teilnehmer
 Angola
 Armenien
 Australien
+Bangladesch
 Belarus
 Botswana
 Brasilien
@@ -258,6 +257,7 @@ Libanon
 Malaysia
 Mauritius
 Namibia
+Neuseeland
 Norwegen
 Republik Korea
 Rumänien
@@ -288,4 +288,5 @@ Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
 gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 (AS 2003 3493), 20. Okt. 2003 (AS 2003 3771), 13. Nov. 2003 (AS 2003 4075),
 4. Mai 2004 (AS 2004 2415), 30. Juni 2004 (AS 2004 3387), 13. Juli 2004
-(AS 2004 3449), 15. Aug. 2005 (AS 2005 4389) und 28. Sept. 2005 (AS 2005 4699).
+(AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699) und
+28. Nov. 2006 (AS 2006 4865).
