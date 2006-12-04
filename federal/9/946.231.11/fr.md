@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2005-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20051015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20051015-fr-pdf-a.pdf"
+version: "2006-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20061205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20061205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 11 octobre 2005)
+du 29 novembre 2002 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -66,7 +66,7 @@ c.
 
 s’il est clairement reconnaissable que le certificat appartient à l’envoi.
 
-2 Les autorités douanières informent le Secrétariat d’Etat à l’économie (seco) de
+2 Les autorités douanières informent le Secrétariat d’Etat à l’économie (SECO) de
 
 toute irrégularité.
 RO 2002 4357
@@ -116,10 +116,10 @@ b.
 
 si les diamants bruts ont été envoyés en Suisse par un participant.
 
-3 Les autorités douanières informent le seco de toute irrégularité.
-4 Les certificats suisses peuvent être retirés auprès du seco contre un émolument de
+3 Les autorités douanières informent le SECO de toute irrégularité.
+4 Les certificats suisses peuvent être retirés auprès du SECO contre un émolument
 
-50 francs.
+de 50 francs.
 Art. 5
 
 Importation et exportation temporaires
@@ -144,7 +144,7 @@ Bureaux de douane compétents
 1 Les diamants bruts ne peuvent être dédouanés qu’aux bureaux de douane des aéro-
 
 ports de Bâle, de Genève et de Zurich.
-2 La Direction générale des douanes peut, en accord avec le seco, déclarer des bu-
+2 La Direction générale des douanes peut, en accord avec le SECO, déclarer des bu-
 
 reaux de douane supplémentaires compétents pour le dédouanement des diamants
 bruts.
@@ -166,7 +166,9 @@ Art. 10
 
 Contrôles
 
-1 Le seco effectue les contrôles. Il peut ordonner des séquestres et des confiscations.
+1 Le SECO effectue les contrôles. Il peut ordonner des séquestres et des confisca-
+
+tions.
 2 Les contrôles à la frontière incombent à l’Administration fédérale des douanes.
 
 Art. 11
@@ -179,7 +181,7 @@ l’art. 9 de la loi sur les embargos.
 2 Quiconque aura violé les dispositions de l’art. 9 sera puni conformément à l’art. 10
 
 de la loi sur les embargos.
-3 Le seco poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les em-
+3 Le SECO poursuit et juge les infractions visées aux art. 9 et 10 de la loi sur les em-
 
 bargos.
 4 Les art. 11, al. 2, et 14, al. 2, de la loi sur les embargos sont réservés.
@@ -228,6 +230,7 @@ Afrique du Sud
 Angola
 Arménie
 Australie
+Bangladesh
 Bélarus
 Botswana
 Brésil
@@ -255,6 +258,7 @@ Malaisie
 Maurice
 Namibie
 Norvège
+Nouvelle-Zélande
 République centrafricaine
 République démocratique du Congo
 Roumanie
@@ -281,4 +285,5 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mi
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
 du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
-(RO 2004 3449), du 15 août 2005 (RO 2005 4389) et du 28 sept. 2005 (RO 2005 4699).
+(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699) et
+du 28 nov. 2006 (RO 2006 4865).
