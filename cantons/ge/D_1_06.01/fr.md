@@ -3,66 +3,73 @@ jurisdiction: "GE"
 number: "D 1 06.01"
 title: "Règlement d'application de la loi sur le financement de la solidarité internationale"
 lang: "fr"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/169500/fr"
+version: "2006-12-07"
+source: "https://www.lexfind.ch/tolv/169504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30860"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur le
 financement de la solidarité internationale
+(RFSI)
 
 D 1 06.01
 
 Tableau historique
 du 19 juin 2002
-(Entrée en vigueur :1 er juillet 2002)
+(Entrée en vigueur : 1 er juillet 2002)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Buts
 Le présent règlement a pour buts :
-a) de définir les axes directeurs de l'action menée par l'Etat dans le cadre de l'exécution de la loi sur le financement de la solidarité internationale, du 5 octobre 2001 (ci-après :
+a) de définir les axes directeurs de l'action menée par l'Etat dans le cadre de l'exécution de la loi sur le financement de la solidarité internationale, du 4 octobre 2001 (ci-après : la
 loi);
 b) de fixer les critères et les modalités d'octroi de subventions aux projets d'organismes œuvrant dans le domaine de la solidarité internationale;
 c) de déterminer les autorités compétentes pour l'exécution de la loi et en préciser les missions.
 Art. 2 Axes directeurs
-1 L'Etat vise, par son action, à contribuer à la promotion de la paix, à la lutte contre la pauvreté dans les pays les moins favorisés et à réduire les phénomènes d'inégalités socioéconomiques, de discrimination, d'exclusion et de violation des droits humains, de dégradation de l'environnement et de gaspillage des ressources naturelles de par le monde dans la
-perspective d'un développement durable.
+1 L'Etat vise, par son action, à contribuer à la promotion de la paix, à la lutte contre la pauvreté dans les pays en développement ou émergents ainsi qu'à réduire les phénomènes
+d'inégalités socio-économiques, de discrimination, d'exclusion et de violation des droits humains, de dégradation de l'environnement et de gaspillage des ressources naturelles dans la
+perspective d'un développement durable.(1)
 2 Il veille dans ses interventions au respect de l'indépendance et de l'autonomie des populations concernées. A cette fin, les projets soutenus ne doivent pas se limiter à un simple
 transfert de fonds ou de compétences techniques, mais doivent générer un courant d'échange durable entre partenaires.
-3 L'Etat s'efforce enfin de sensibiliser la population du canton aux problématiques des pays en développement et encourage les initiatives citoyennes en faveur de la solidarité
+3 L’Etat s'efforce enfin de sensibiliser la population du canton aux problématiques des pays en développement et encourage les initiatives citoyennes en faveur de la solidarité
 internationale.
-Art. 3 Champ d'application
-1 L'action de l'Etat s'exerce principalement dans les domaines d'activités suivants en faveur de projets et actions promouvant la solidarité internationale :
+Art. 3 Champ d’application
+1 L'action de l'Etat s'exerce principalement dans les domaines d'activités suivants en faveur de projets et actions promouvant la solidarité internationale, selon les axes directeurs
+définis à l'article 2 : (1)
 a) coopération au développement selon les principes édictés dans le cadre de l'Agenda 21;
 b) aide humanitaire (aide d'urgence, reconstruction et réhabilitation d'infrastructures, lutte contre les épidémies, les famines et les conséquences de conflits armés);
 c) coopération décentralisée, en collaboration avec des collectivités locales de pays en développement;
 d) actions ou manifestations internationales sur territoire genevois s'inscrivant dans les domaines d'excellence de la Genève internationale;
 e) aide aux missions des pays les moins avancés auprès des institutions internationales établies à Genève.
-2 Elle prend en général la forme d'un soutien financier, conformément aux dispositions du chapitre II.
-Art. 4 Autorité compétente
-1 Le département de l'économie, de l'emploi et des affaires extérieures (ci-après : département) est chargé de l'exécution de la loi et du présent règlement.
-2 Il peut déléguer certaines tâches à la direction des affaires extérieures.
-3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département de
-l'aménagement, de l'équipement et du logement.
+f) protection de la vie et des droits humains (promotion de la paix, bonne gouvernance, renforcement de la démocratie, prévention des conflits); (1)
+g) coopération au développement économique et commercial (partenariat public-privé (PPP) selon les critères définis dans le cadre de l'Agenda 21 cantonal). (1)
+2 Elle prend en général la forme d’un soutien financier, conformément aux dispositions du chapitre II.
+Art. 4 (1) Autorité compétente
+1 Le département des institutions (ci-après : département) est chargé de l'exécution de la loi et du présent règlement.
+2 Il peut déléguer certaines tâches au service de la solidarité internationale.
+3 Pour les projets visés par l'article 3, alinéa 1, lettres d et e, le département coordonne ses interventions respectivement avec celles de la chancellerie d'Etat et du département des
+constructions et des technologies de l'information.
 
 Chapitre II Subventions
 Art. 5 Principes
-1 Dans la limite des ressources disponibles, l'Etat soutient financièrement des projets conformes au cadre défini par les articles 2 et 3.
+1 Dans la limite des ressources disponibles, l’Etat soutient financièrement des projets conformes au cadre défini par les articles 2 et 3.
 2 Les projets ne doivent pas être liés à des activités de prosélytisme politique ou religieux et ne pas être en contradiction avec la politique conduite en faveur de la Genève
 internationale.
 3 Les contributions de l'Etat constituent, en règle générale, des apports complémentaires à celles d'autres donateurs. Elles s'inscrivent dans une approche globale cohérente de tous les
 contributeurs engagés dans un même pays ou une même région.
-4 Aucun financement rétroactif des dépenses n'est octroyé.
+4 A l'exception des frais directement liés aux projets, les frais de fonctionnement des entités requérantes ne sont pas financés dans le cadre de la solidarité internationale. L'article 8,
+alinéa 4, est réservé. (1)
+5 Aucun financement rétroactif des dépenses n'est octroyé. (1)
 Art. 6 Réserve
-La loi et le présent règlement ne confèrent aucun droit à l'obtention d'une subvention ou d'une quelconque autre prestation de l'Etat.
+La loi et le présent règlement ne confèrent aucun droit à l’obtention d’une subvention ou d’une quelconque autre prestation de l’Etat.
 Art. 7 Porteur de projets
 1 L'Etat accorde son aide à des projets soutenus, en règle générale, par des entités publiques ou privées à but non lucratif du canton de Genève qui apportent leur savoir-faire, leur
 engagement et leur expérience.
-2 Le porteur du projet doit agir en partenariat avec un ou des organismes locaux du pays d'intervention dont il se porte garant en ce qui concerne la bonne exécution du projet et
+2 Le porteur du projet doit agir en partenariat avec un ou des organismes locaux du pays d’intervention dont il se porte garant en ce qui concerne la bonne exécution du projet et
 l'utilisation rigoureuse des fonds alloués.
 3 Il doit, en principe, répondre aux conditions cumulatives suivantes :
 a) justifier d'une activité régulière dans le canton de Genève;
@@ -73,11 +80,11 @@ e) appliquer une politique transparente quant à ses sources de financement.
 4 Le département peut poser des conditions complémentaires.
 Art. 8 Fédération genevoise de coopération
 1 La Fédération genevoise de coopération (FGC) est reconnue comme un interlocuteur privilégié de l'Etat de Genève.
-2 Une subvention annuelle lui est octroyée pour ses propres projets et ceux de ses partenaires, sur la base d'un contrat de prestations avalisé par le Conseil d'Etat après préavis de la
-commission consultative prévue à l'article 11.
+2 Une subvention annuelle lui est octroyée pour ses propres projets et ceux de ses partenaires, sur la base d'un contrat de partenariat avalisé par le Conseil d'Etat après préavis de la
+commission consultative prévue à l'article 11.(1)
 3 La Fédération genevoise de coopération est tenue de gérer en toute transparence le montant alloué et de veiller au respect des principes contenus dans le présent règlement. Elle
-rend compte de façon détaillée au département de l'utilisation des fonds perçus.
-4 Le Conseil d'Etat peut, sur le même principe, conclure des contrats de prestations avec d'autres entités ayant des activités comparables.
+rend compte de façon détaillée au département de l’utilisation des fonds perçus.
+4 Le Conseil d’Etat peut, sur le même principe, conclure des contrats de partenariat ou des conventions avec d’autres entités œuvrant dans les domaines cités à l'article 3. (1)
 5 La subvention annuelle est versée par tranches, en fonction des besoins.
 
 Chapitre III Procédure
@@ -85,20 +92,22 @@ Art. 9 Dépôt du dossier
 1 Le requérant remet au département toutes pièces permettant de déterminer si les conditions fixées dans le présent règlement sont réunies.
 2 Chaque dossier déposé doit notamment contenir :
 a) le descriptif et les buts de l'organisme qui présente le projet;
-b) la liste des membres du comité ou de l'organe correspondant de l'organisme qui dépose la demande;
-c) pour le dernier exercice, les comptes de l'organisme, le rapport d'activité et celui de l'organe de contrôle, ainsi que, le cas échéant, le procès-verbal de la dernière assemblée
+b) la liste des membres du comité ou de l’organe correspondant de l'organisme qui dépose la demande;
+c) pour le dernier exercice, les comptes de l’organisme, le rapport d’activité et celui de l’organe de contrôle, ainsi que, le cas échéant, le procès-verbal de la dernière assemblée
 générale ordinaire portant approbation des comptes;
+
 d) le descriptif du projet (nom du projet, pays d'intervention, contexte, but, moyens nécessaires, durée de réalisation, partenaire local, indicateurs et modalités de suivi);
 e) le budget détaillé en francs suisses et en devises locales;
 f) l'indication des contributions d'autres bailleurs de fonds et celles de l'organisme bénéficiaire.
+3 Toute unité administrative de l'Etat, qui souhaite solliciter l'octroi d'une subvention dans le cadre de la solidarité internationale, doit soumettre une proposition de projet à l'examen
+préalable du service de la solidarité internationale avant le dépôt formel du dossier. (1)
 Art. 10 Instruction et décision
 1 Le département instruit les demandes reçues. Il peut solliciter du requérant tout renseignement ou pièce complémentaires ainsi que faire examiner le projet présenté par un expert
 indépendant.
 2 Sur la base de son examen, le département est habilité à octroyer toute subvention inférieure ou égale à 60 000 F.
-
-3 Les dossiers portant sur un montant supérieur sont soumis au préavis de la commission consultative visée à l'article 11 ou de la commission interdépartementale sur la Genève
-internationale (CIGI) pour les projets et actions visés à l'article 3, alinéa 1, lettre d. Ils sont ensuite transmis au Conseil d'Etat pour décision.
-4 Les décisions du Conseil d'Etat ou du département portant sur l'octroi, la quotité ou le refus d'une subvention ou d'une quelconque prestation sont définitives et ne sont pas
+3 Les dossiers portant sur un montant supérieur sont soumis au préavis de la commission consultative visée à l’article 11 ou du groupe interdépartemental aux affaires internationales
+(GIAI) pour les projets et actions visés à l'article 3, alinéa 1, lettre d. Ils sont ensuite transmis au Conseil d’Etat pour décision.(1)
+4 Les décisions du Conseil d’Etat ou du département portant sur l’octroi, la quotité ou le refus d’une subvention ou d’une quelconque prestation sont définitives et ne sont pas
 susceptibles de recours. Elles peuvent être assorties de charges ou de conditions.
 Art. 11 Commission consultative
 Missions
@@ -112,12 +121,12 @@ Composition
 
 2 La commission est composée comme suit :
 a) 1 représentant du département, en qualité de président;
-b) 1 représentant du département de l'action sociale et de la santé;
+b) 1 représentant du département de l'économie et de la santé;
 c) 1 représentant du département de l'instruction publique;
-d) 1 représentant du département de l'intérieur, de l'agriculture et de l'environnement;
-e) 1 représentant du département de l'aménagement, de l'équipement et du logement;
+d) 1 représentant du département du territoire;
+e) 1 représentant du département des constructions et des technologies de l'information;
 f) 1 représentant de la chancellerie d'Etat;
-g) 4 experts reconnus pour leur compétence technique en matière de coopération au développement.
+g) 4 experts reconnus pour leur compétence technique en matière de coopération au développement. (1)
 3 Les membres de la commission sont désignés pour une durée de 4 ans par le Conseil d'Etat. Ils sont rééligibles.
 4 Le secrétariat de la commission est assuré par le département.
 Art. 12 Utilisation des fonds
@@ -170,6 +179,10 @@ Art. 21 Dispositions transitoires
 1 Pour les années 2003, 2004 et 2005, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année par un extrait de procès-verbal le montant total, en pourcentage du budget de
 fonctionnement courant de l'Etat, hors imputations internes, consacré à la solidarité internationale.
 2 En dérogation à l'article 11, alinéa 3, le premier mandat des membres de la commission consultative prend fin le 28 février 2006.
+Modification du 29 novembre 2006
+
+3 Pour les années 2006, 2007 et 2008, et en dérogation à l'article 19, le Conseil d'Etat fixe chaque année le montant total, en pourcentage du budget de fonctionnement courant
+de l'Etat (hors imputations internes, subventions redistribuées, CR autofinancés et autres) consacré à la solidarité internationale.(1)
 
 RSG
 
@@ -179,12 +192,18 @@ D 1 06.01
 
 R d'application de la loi sur le financement de la solidarité internationale
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-19.06.2002
 
 Entrée en vigueur
+
+19.06.2002
+
 01.07.2002
+
+29.11.2006
+
+07.12.2006
+
+Modifications :
+1. n. : 3/1f, 3/1g, 5/5, 9/3, 21/3;
+n.t. : 2/1, 3/1 phr. 1, 4, 5/4, 8/2, 8/4, 10/3, 11/2
