@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "216.51"
 title: "Kantonsratsbeschluss betreffend Bildung einer Kommission für die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "2003-03-08"
-source: "https://www.lexfind.ch/tolv/103457/de"
+version: "2006-12-08"
+source: "https://www.lexfind.ch/tolv/103462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19942"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Im Kanton besteht eine neunköpfige Fachkommission für die Gleichstellung von F
 2
 Der Regierungsrat wählt die Kommissionsmitglieder jeweils auf Amtsdauer.
 3
-Der Regierungsrat bestimmt das Präsidium. Im übrigen konstituiert sich
+Der Regierungsrat bestimmt das Präsidium. Im Übrigen konstituiert sich
 die Kommission selbst.
 §2
 Zusammensetzung
@@ -41,7 +41,7 @@ GS 26, 273
 BGS 111.1
 
 1
-1. 4. 2003 - 22
+2. A. – 1. 1. 2007 – 0
 
 216.51
 §3
@@ -55,7 +55,7 @@ Mann;
 b) sie erteilt Teilaufträge zur Förderung der Gleichstellung an geeignete bestehende Institutionen im Rahmen ihres Budgets;
 c) sie nimmt Stellung zu Gleichstellungsfragen und unterbreitet Vorschläge
 zur Beseitigung von Ungleichheiten;
-d) sie nimmt im Rahmen von Vernehmlassungsverfahren Stellung zu kantonalen Rechtsetzungsvorhaben in bezug auf die Gleichstellung;
+d) sie nimmt im Rahmen von Vernehmlassungsverfahren Stellung zu kantonalen Rechtsetzungsvorhaben in Bezug auf die Gleichstellung;
 e) sie leistet im Rahmen ihrer Aufgaben Öffentlichkeitsarbeit und führt eine
 Dokumentation;
 f) sie erfüllt weitere Aufgaben gemäss Auftrag des Regierungsrates.
@@ -63,7 +63,7 @@ f) sie erfüllt weitere Aufgaben gemäss Auftrag des Regierungsrates.
 Die Kommission erstattet dem Regierungsrat jährlich Bericht.
 §4
 Finanzierung
-Der Regierungsrat kann einen Beitrag von höchstens Fr. 100000.– gewähren.
+Der Regierungsrat kann einen Beitrag von höchstens Fr. 100 000.– gewähren.
 §5
 Organisation
 1
@@ -74,10 +74,10 @@ Der Regierungsrat regelt die Zusammenarbeit der Kommission mit der
 kantonalen Verwaltung.
 § 61)
 Geltungsdauer
-Dieser Beschluss gilt bis zum 31. Dezember 2006.
+Dieser Beschluss gilt bis zum 31. Dezember 2010.
 
 1)
 
 2
 
-Fassung gemäss Änderung vom 19. Dez. 2002 (GS 27, 651); in Kraft am 8. März 2003.
+Fassung gemäss Änderung vom 30. Nov. 2006 (GS 28, 877); in Kraft am 8. Dez 2006.
