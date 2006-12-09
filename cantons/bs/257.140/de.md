@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.140"
 title: "Verordnung über das Informatiksystem der Staatsanwaltschaft"
 lang: "de"
-version: "2005-12-22"
-source: "https://www.lexfind.ch/tolv/19827/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/19833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4582"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ SG 257.100.
 SG 510.100.
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 257.140
 
@@ -63,8 +63,9 @@ c) Geburtsdatum und Geburtsort
 d) Heimatort(e) und Staatsangehörigkeit(en), Ausländerstatus
 e) Geschlecht
 f) Ausweis und Sprache
-g) Zivilstand und Namen, Vornamen, Ledigennamen und Sprache
-der Ehegattin oder des Ehegatten
+g)2a) Zivilstand und Namen, Vornamen, Ledigennamen und Sprache
+der Ehegattin oder eingetragenen Partnerin oder des Ehegatten
+oder eingetragenen Partners
 h) Wohn- oder Aufenthaltsort, Privat- und Geschäftsadresse
 i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail und
 Pager
@@ -88,7 +89,12 @@ d) Angaben aus dem Handelsregister
 e) Personenverbindungen
 f) Personenfahndung.
 
+2a)
+
 2
+
+§ 4 Abs. 3 lit. g in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12.
+2006).
 
 Informatiksystem der Staatsanwaltschaft.V
 
@@ -125,7 +131,7 @@ e) Verbindung zu Akten, Grund- und Falldaten
 f) Erledigungsart und Erledigungsgrund.
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 257.140
 
@@ -189,7 +195,7 @@ erstellten DNA-Profile gelten die Löschfristen des eidgenössischen
 DNA-Profil-Gesetzes vom 20. Juni 2003.
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
 
 257.140
 
@@ -259,4 +265,4 @@ Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3)
 Wirksam seit 22. 12. 2005.
 
 7
-1. 1. 2006 72
+1. 1. 2007 75
