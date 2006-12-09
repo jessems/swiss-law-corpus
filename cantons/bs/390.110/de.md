@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2000-11-28"
-source: "https://www.lexfind.ch/tolv/12587/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/12593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ h) die Führung des Bestattungsregisters.
 SG 390.100.
 
 1
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -109,10 +109,13 @@ Das Institut für Rechtsmedizin ordnet in allen ihm von den Ärztinnen oder Ärz
 ihm notwendig erscheinenden Massnahmen an.
 5
 Die Ärztin oder der Arzt darf keine Todesbescheinigung ausstellen,
-wenn es sich bei dem Toten bzw. der Toten um ihren Verlobten bzw.
-seine Verlobte oder Ehegatten, um Blutsverwandte in gerader Linie,
-Geschwister, Halbgeschwister oder deren Ehegatten sowie um Personen handelt, die zu ihr bzw. ihm im Mündel- oder Adoptionsverhältnis
-stehen.
+wenn es sich bei dem Toten bzw. der Toten handelt um
+– ihren Verlobten bzw. seine Verlobte, Ehegatten, ihre eingetragene
+Partnerin oder seinen eingetragenen Partner, die in faktischer Lebensgemeinschaft lebende Person,
+– Blutsverwandte in gerader Linie, Geschwister, Halbgeschwister oder
+deren Ehegatten, eingetragene Partnerin oder eingetragenen Partner oder in faktischer Lebensgemeinschaft lebende Person sowie
+– Personen, die zu ihr bzw. ihm im Mündel- oder Adoptionsverhältnis
+stehen.1a)
 
 iii. die anmeldung der todesfälle
 Anmeldeverfahren
@@ -132,20 +135,25 @@ getragen wird.
 Die zur Anzeige des Todes verpflichtete Person hat insbesondere
 über nachfolgende Fragen verbindliche Erklärungen abzugeben, soweit keine Erklärung der verstorbenen Person über Anordnung und
 Durchführung der Bestattung gemäss § 20 des Bestattungsgesetzes vorliegt;
+
+1a)
+
+§ 6 Abs. 5 in der Fassung von Abschn. II. des RRB vom 11. 7. 2006 (Änderung
+der Kant. Zivilstandsverordnung, wirksam seit 10. 12. 2006, SG 212.100).
+
+3
+1. 1. 2007 75
+
+390.110
+
+Bestattungen
+
 a) welche Bestattungsart (Erdbestattung oder Kremation) gewünscht wird;
 b) ob ein unentgeltlicher Sarg beansprucht wird;
 c) ob ein unentgeltliches Leichenhemd beansprucht wird;
 d) ob und wo die Leiche aufgebahrt und besichtigt werden darf, unter
 der Voraussetzung, dass eine Besichtigung aus sanitarischen oder
 ästhetischen Gründen möglich ist;
-
-3
-1. 10. 2001 59
-
-390.110
-
-Bestattungen
-
 e) ob eine öffentliche oder eine stille Bestattung gewünscht wird und
 nach welcher Art diese gewünscht wird;
 f) ob mit der Bestattung eine Trauerfeier verbunden werden soll;
@@ -235,7 +243,7 @@ Kopfkissen und die Decke müssen aus einem leicht abbaubaren natürlichen Rohsto
 Die Einsargung darf erst nach erfolgter ärztlicher Leichenschau vorgenommen werden; sie erfolgt bei Abgabe eines unentgeltlichen Sarges zu Lasten des Staates.
 
 5
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -247,7 +255,7 @@ Aufbahrung in Sterbehaus
 § 13. Die Überführung einer verstorbenen Person auf einen baselstädtischen Friedhof oder an einen geeigneten Aufbahrungsort soll in
 der Regel möglichst umgehend und auf direktem Wege erfolgen.
 2
-Eine verstorbene Person kann mit Bewilligung des Gesundheitsamtes1a) bis zur Bestattung zu Hause aufgebahrt werden. Die Bewilligung darf nur für nicht-infektiöse Leichen und für eine Dauer von
+Eine verstorbene Person kann mit Bewilligung des Gesundheitsamtes1b) bis zur Bestattung zu Hause aufgebahrt werden. Die Bewilligung darf nur für nicht-infektiöse Leichen und für eine Dauer von
 höchstens 72 Stunden erteilt werden und nur wenn die Aufbahrung keinen Anlass zu hygienischen Bedenken gibt.
 3
 Die Überführung der Leiche nach dem betreffenden Friedhof muss
@@ -276,12 +284,11 @@ Ausfuhr von Leichen in andere Kantone
 Wird die Leiche zur Kremation aus dem Kanton ausgeführt, bedarf
 es einer Bescheinigung des Institutes für Rechtsmedizin, dass gegen die
 Einäscherung der Leiche im Hinblick auf die Strafverfolgung keine Bedenken bestehen.
-1a)
+1b)
 
 6
 
-§ 13: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss
-RRB vom 28. 11. 2000.
+§ 13: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
 
 Friedhofordnung
 
@@ -322,7 +329,7 @@ b) eine Bestattungsgebühr für die Kosten der Aufbahrung der eingesargten Leich
 oder ihrer Einäscherung nebst der Beisetzung der Urne;
 
 7
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -408,7 +415,7 @@ Die Bestattung soll in der Regel innert längstens 72 Stunden nach
 eingetretenem Tode stattfinden, wobei allfällige Anordnungen der verstorbenen Person zu berücksichtigen sind.
 
 9
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -502,7 +509,7 @@ Jedes Reihengrab soll für die Besorgung zugänglich sein. Ebenso soll
 bei jedem Reihengrab ein Grabmal aufgestellt werden können.
 
 11
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -511,13 +518,12 @@ Bestattungen
 Unentgeltliche Gräber bei Kremationen
 § 31. Für die Beisetzung von Urnen werden Urnenreihengräber zur
 Verfügung gestellt.
+2
 Urnen können auch in einem bereits belegten Reihengrab beigesetzt
 werden. Dadurch wird die Ruhefrist des Grabes nicht verlängert.
 3
 Urnen können auch in einem Gemeinschaftsgrab beigesetzt werden,
 sofern von der verstorbenen Person oder deren Angehörigen keine anderslautenden Verfügungen getroffen worden sind.
-2
-
 Zuteilung der unentgeltlichen Gräber
 § 32. Die Zuteilung der unentgeltlichen Beisetzungsstätten auf den
 einzelnen jeweils in Benützung stehenden Abteilungen des Friedhofes
@@ -584,7 +590,7 @@ Zur Beisetzung einer auswärts verstorbenen Person, die keinen Anspruch auf unen
 erfolgt.
 
 13
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -663,7 +669,7 @@ fallen ohne Entschädigungsanspruch an die Abteilung Stadtgärtnerei
 und Friedhöfe bzw. an die Landgemeinde Riehen oder Bettingen zurück.
 
 15
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -766,7 +772,7 @@ Form einer Figur oder Plastik aufgestellt, besteht die Möglichkeit, als
 Schriftträger eine separate Liegeplatte zu verwenden.
 
 17
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -877,7 +883,7 @@ Bei allen anfallenden Arbeiten auf den Gräbern sind Beschädigungen benachbarte
 gärtnerischen Gesamtanlage zu vermeiden.
 
 19
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -971,7 +977,7 @@ Während der Dauer einer Beisetzung sind die Arbeiten auf den benachbarten Gräb
 2
 
 21
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -1050,7 +1056,7 @@ in den allgemeinen Anlagen sowie das Wegnehmen von Topfpflanzen
 oder anderen beweglichen Gegenständen ist verboten.
 
 23
-1. 10. 2001 59
+1. 1. 2007 75
 
 390.110
 
@@ -1116,4 +1122,4 @@ Diese Verordnung ist zu publizieren; sie wird sofort wirksam.2)
 Wirksam seit 8. 4. 1999.
 
 25
-1. 10. 2001 59
+1. 1. 2007 75
