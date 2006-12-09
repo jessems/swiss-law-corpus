@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.410"
 title: "Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/18560/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/18565/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4337"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ die Feriendauer im Verhältnis der Arbeitszeit zu bemessen. Die Feriendauer ist 
 halbe Tage aufzurunden.
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 162.410
 
@@ -53,6 +53,7 @@ Staatspersonal: Dienstverhältnis
 Zeitpunkt und Aufteilung der Ferien
 § 6. Die Ferien sind in der Regel im Verlauf des betreffenden Jahres
 zu beziehen; wenigstens zwei Wochen müssen zusammenhängen.
+2
 Die vorgesetzte Stelle bestimmt den Zeitpunkt der Ferien und nimmt
 dabei auf die Wünsche der Mitarbeiterinnen und Mitarbeiter soweit
 Rücksicht, als dies mit den Interessen des Betriebes vereinbar ist.
@@ -61,8 +62,6 @@ Bezieht eine Mitarbeiterin oder ein Mitarbeiter die Ferien nicht bis
 spätestens Ende Juni des Folgejahres, hat die vorgesetzte Stelle mit der
 betroffenen Mitarbeiterin bzw. mit dem betroffenen Mitarbeiter eine
 Absprache über den Bezug der Ferien zu treffen. Kommt keine Einigung zustande, sind die Ferien zuzuteilen.
-2
-
 Verjährung von Ferien
 § 7. Nicht bezogene Ferien verjähren nach fünf Jahren.
 Ersatz bei Krankheit oder Unfall in den Ferien
@@ -90,11 +89,10 @@ Ferien- und UrlaubsV
 Kürzung der Ferien bei Urlaub
 § 11. Die Gewährung von bezahltem Urlaub hat keine Kürzung der
 Ferien zur Folge.
+2
 Unbezahlter Urlaub bis zu einem Monat hat keinen Einfluss auf den
 Ferienanspruch. Dauert der unbezahlte Urlaub länger als einen Monat,
 so werden die Ferien im Verhältnis des Urlaubes zum vollen Jahr gekürzt.
-2
-
 Finanzielle Abgeltung bei Beendigung des Arbeitsverhältnisses
 § 12. Eine finanzielle Abgeltung von Ferien ist nur dann zulässig,
 wenn die Ferien bis zur Beendigung des Arbeitsverhältnisses nicht bezogen werden können.
@@ -117,7 +115,7 @@ Bezahlter Urlaub für obligatorische Dienstleistungen
 § 15. Für Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienstleistungen im gesetzlich vorgeschriebenen Umfang wird bezahlter Urlaub gewährt.
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 162.410
 
@@ -162,10 +160,12 @@ Ferien- und UrlaubsV
 162.410
 
 Bezahlter Urlaub für persönliche Angelegenheiten
-§ 18. Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen,
-haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten Urlaub in folgendem Umfang:
-1. Heirat der Mitarbeiterin bzw. des Mitarbeiters . 2 Arbeitstage
-2. Heirat von nahen Angehörigen . . . . . . . . . . . . . . 1 Arbeitstag
+§ 18.1) Für persönliche Angelegenheiten, die auf die Arbeitszeit fallen, haben Mitarbeiterinnen und Mitarbeiter Anspruch auf bezahlten
+Urlaub in folgendem Umfang:
+1. Heirat oder Eintragung der Partnerschaft der
+Mitarbeiterin bzw. des Mitarbeiters . . . . . . . . . . . 2 Arbeitstage
+2. Heirat oder Eintragung der Partnerschaft von
+nahen Angehörigen . . . . . . . . . . . . . . . . . . . . . . . . 1 Arbeitstag
 3. Geburt des Kindes der Partnerin sowie der Aufnahme eines Kindes im Hinblick auf eine spätere
 Adoption . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 Arbeitstage
 Der Bezug dieser fünf Arbeitstage hat innert drei Monaten zu erfolgen.
@@ -186,17 +186,23 @@ bei grösserer Entfernung . . . . . . . . . . . . . . . . . . . bis 1 Arbeitstag
 ein Gericht als Zeugin, Zeuge, Auskunftsperson oder Expertin,
 Experte
 2
-Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt wohnenden Personen sowie die Lebenspartnerin bzw.
-der Lebenspartner, die Kinder, die Eltern, die Geschwister, die Stiefkinder, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder
-der Lebenspartnerin bzw. des Lebenspartners.
+Als nahe Angehörige im Sinne dieser Verordnung gelten alle im gleichen Haushalt wohnenden Personen sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner und die
+Person, mit welcher eine faktische Lebensgemeinschaft geführt wird,
+die Kinder, die Eltern, die Geschwister, Stiefeltern und Stiefgeschwister sowie die Eltern und Kinder der Ehegattin bzw. des Ehegatten, der
+eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher eine faktische Lebensgemeinschaft geführt wird.
 Objektive Arbeitsverhinderung
 § 19. Kein bezahlter Urlaub wird gewährt, wenn eine Mitarbeiterin
 oder ein Mitarbeiter aus einem Grund, der nicht in den persönlichen
 Verhältnissen der Mitarbeiterin oder des Mitarbeiters liegt, oder
 wegen höherer Gewalt an der Arbeitsleistung verhindert ist.
 
+1)
+
+§ 18 Abs. 1 Ziff. 1 und 2 sowie Abs. 2 in der Fassung des RRB vom 11. 7. 2006
+(wirksam seit 10. 12. 2006).
+
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 162.410
 
