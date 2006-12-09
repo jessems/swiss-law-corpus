@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.100"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2005-05-19"
-source: "https://www.lexfind.ch/tolv/19042/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/19047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4424"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ Zivilstandsverordnung
 Kantonale Zivilstandsverordnung
 
 Inhalt
+
 I. Teil: Behörden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 3
@@ -51,10 +52,12 @@ B. Aufgaben des Zivilstandsamtes . . . . . . . . . . . . . . . . . . . . . . . .
 2. Belege . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Verkehr mit anderen Aufsichtsbehörden . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Trauungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+5. Eingetragene Partnerschaften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 5
 5
 5
+6
 6
 6
 
@@ -64,7 +67,7 @@ C. Innerkantonale Mitteilungen . . . . . . . . . . . . . . . . . . . . . . . . .
 
 D. Veröffentlichungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
+7
 
 IV. Teil: Mitwirkung anderer Behörden . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -83,7 +86,7 @@ V. Teil: Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . .
 leer
 
 1
-1. 10. 2005 71
+1. 1. 2007 75
 
 Zivilstandsverordnung
 
@@ -119,7 +122,7 @@ SG 211.100.
 2)
 
 3
-1. 10. 2005 71
+1. 1. 2007 75
 
 212.100
 
@@ -201,7 +204,7 @@ Entscheidungen und Urkunden (Art. 23 ZStV).
 Belege.
 
 5
-1. 10. 2005 71
+1. 1. 2007 75
 
 212.100
 
@@ -221,6 +224,9 @@ In Riehen und Bettingen können sich lediglich Brautpaare trauen
 lassen, von denen wenigstens ein Teil Wohnsitz in der Gemeinde hat
 oder deren Bürgerrecht besitzt. Auf Gesuch hin kann das Zivilstandsamt, im Einvernehmen mit der entsprechenden Gemeindeverwaltung,
 Ausnahmen bewilligen.
+5. Eingetragene Partnerschaften4)
+§ 11a.4) Die Beurkundung der eingetragenen Partnerschaft erfolgt
+analog den Bestimmungen über die Trauungen gemäss § 11.
 
 c. innerkantonale mitteilungen
 § 12. Das Zivilstandsamt erlässt ausser der im 2. Abschnitt, Art. 49 ff.
@@ -232,6 +238,17 @@ das Erbschaftsamt;
 2. Bürgerlisten betreffend Gemeindebürgerinnen oder Gemeindebürger auf Verlangen an die Bürgergemeinden von Basel, Riehen
 und Bettingen.
 
+4)
+
+6
+
+5. Titel und § 11a eingefügt durch RRB vom 11. 7. 2006 (wirksam seit 10. 12.
+2006).
+
+Zivilstandsverordnung
+
+212.100
+
 d. veröffentlichungen
 § 13. Die Geburten (mit Ausnahme der Totgeburten) und die Todesfälle, die Kantonseinwohnerinnen und Kantonseinwohner betreffen,
 werden regelmässig im Kantonsblatt veröffentlicht.
@@ -239,12 +256,6 @@ werden regelmässig im Kantonsblatt veröffentlicht.
 Nicht veröffentlicht wird
 1. auf Verlangen eines Elternteils: die Geburt;
 2. auf Verlangen eines nächsten Angehörigen: der Todesfall.
-
-6
-
-Zivilstandsverordnung
-
-212.100
 
 IV. Teil: Mitwirkung anderer Behörden
 1. Gefälschte Dokumente
@@ -265,20 +276,20 @@ Vorname ermittelt wird.
 
 V. Teil: Schlussbestimmungen
 § 16. Diese Verordnung ist zu publizieren; sie wird mit Ausnahme
-von § 8 Abs. 2 mit der Genehmigung durch den Bund wirksam.4) § 8
+von § 8 Abs. 2 mit der Genehmigung durch den Bund wirksam.5) § 8
 Abs. 2 (Gerichts- und Verwaltungsentscheide) wird gemäss Art. 100
 Abs. 3 ZStV gleichzeitig mit den Art. 22 und Art. 43 Abs. 1–3 ZStV
-wirksam.5)
+wirksam.6)
 2
 Mit Wirksamkeit dieser Verordnung werden folgende Erlasse aufgehoben:
 – Kantonale Zivilstandsverordnung vom 5. Dezember 1977,
 – Verordnung über den Heimatschein vom 23. Juni 1981.
 
-4)
 5)
+6)
 
 Wirksam seit 19. 5. 2005.
 Wirksam seit 1. 7. 2005.
 
 7
-1. 10. 2005 71
+1. 1. 2007 75
