@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "292.400"
 title: "Verordnung über den Notariatstarif"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/15152/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/15153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3588"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004).
 2)
 
 1
-1. 10. 2004 68
+1. 1. 2007 75
 
 292.400
 
@@ -111,10 +111,11 @@ Errichtung durch lebzeitiges Geschäft und Änderung:
 Fr. 400.– bis Fr. 2000.–;
 bei Errichtung vom Mehrbetrag über Fr. 500 000.–
 zusätzlich 0,15%.
-2. Ehevertrag:
+2. Ehe- und Vermögensvertrag:
 Abschluss und Abänderung:
 Fr. 400.– bis Fr. 2000.–.
-Aufhebung: Fr. 400.– bis Fr. 1000.–.
+Aufhebung:
+Fr. 400.– bis Fr. 1000.–.
 3. Inventar über Vermögenswerte von Ehegatten (ZGB 195a):
 Vom Wert der inventarisierten Fahrnis und Guthaben
 bis Fr. 100 000.– 0,5%,
@@ -146,10 +147,11 @@ Wie Ziff. 3.
 
 6)
 
-§ 11: Titel sowie Ziff. 33 und 34 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004); Ziff. 13, 17 und 28 lit. b und 31 geändert durch denselben RRB.
+§ 11: Titel sowie Ziff. 33 und 34 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 7. 2004, publiziert am 25. 9. 2004); Ziff. 13, 17 und 28 lit. b und 31 geändert durch denselben RRB; Ziff. 2 in der Fassung des RRB vom 11. 7. 2006
+(wirksam seit 10. 12. 2006).
 
 3
-1. 10. 2004 68
+1. 1. 2007 75
 
 292.400
 
@@ -242,7 +244,7 @@ Bestellung, Änderung:
 Wie Ziff. 28 a) und b) hienach.
 
 5
-1. 10. 2004 68
+1. 1. 2007 75
 
 292.400
 
@@ -345,7 +347,7 @@ f) Andere Generalversammlungsprotokolle:
 Fr. 500.– bis Fr. 2000.–.
 
 7
-1. 10. 2004 68
+1. 1. 2007 75
 
 292.400
 
@@ -424,7 +426,7 @@ dgl.): gemäss Zeitaufwand und Bedeutung,
 mindestens Fr. 200.–;
 für Schiffs- und Luftfahrzeugverschreibungen gelten die Taxen gemäss Ziff. 17 und 28 als Richtgrössen.
 9
-1. 10. 2004 68
+1. 1. 2007 75
 
 292.400
 
