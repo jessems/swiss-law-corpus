@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2006-06-04"
-source: "https://www.lexfind.ch/tolv/16785/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/16791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -119,7 +119,7 @@ Systematischen Gesetzessammlung
 
 III
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 leere Seite
 
@@ -205,7 +205,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 
 V
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -358,7 +358,7 @@ Seite
 
 VII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -494,7 +494,7 @@ Seite
 
 IX
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -663,7 +663,7 @@ Titel gekürzt.
 
 XI
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -836,7 +836,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -948,6 +948,8 @@ Nr.
 
 176
 
+177
+
 730.150
 Seite
 
@@ -985,6 +987,10 @@ eines Linienplans für das Areal Lerchenstrasse (Parzelle
 1760 in Sektion 4 des Grundbuchs Basel) im Bereich Ecke
 Lerchenstrasse und Unterer Batterieweg.
 Vom 30. Mai 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+GRB betreffend Zonenänderung und Festsetzung eines
+Bebauungsplans im Geviert zwischen Aeschenvorstadt,
+Henric Petri-Strasse, Elisabethenstrasse und Sternengasse.
+Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 159
 161
@@ -1002,9 +1008,11 @@ Vom 30. Mai 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 184
 
+186
+
 XV
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 leer
 
@@ -1016,6 +1024,8 @@ Alphabetisches Register
 Basel
 Aeschengraben / St. Jakobs-Strasse / Nauenstrasse / Gartenstrasse / Parkweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Aeschenplatz / Pax-Areal / St. Alban-Anlage / Malzgasse . . . . .
+Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse /
+Sternengasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Alemannengasse / Fischerweg / Grenzacherstrasse / Burgweg .
 Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / HirzbrunnenPromenade / Wittlingerstrasse / Rankstrasse . . . . . . . . . . . . . .
 Allmendstrasse / Grenzacherstrasse / Landauerstrasse . . . . . . .
@@ -1041,12 +1051,12 @@ Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse
 / Münchensteinerstrasse / Gleisareal . . . . . . . . . . . . . . . . . . . .
 Bahnhof SBB Süd (Areal, Gundeldingen) / Margarethenstrasse
 / Güterstrasse / Solothurnerstrasse / Meret OppenheimStrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Bahnhof St. Johann / Voltastrasse . . . . . . . . . . . . . . . . . . . . . . . . .
 
 Nr.
 
 119
 136
+177
 142
 97a
 54
@@ -1066,16 +1076,16 @@ Nr.
 128
 135
 160
-165
 
 XVII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
 Hochbauten
 
+Bahnhof St. Johann / Voltastrasse . . . . . . . . . . . . . . . . . . . . . . . . .
 Bank für Internationalen Zahlungsausgleich (BIZ) / Nauenstrasse / Gartenstrasse / Heumattstrasse . . . . . . . . . . . . . . . . . .
 Bäumlihofareal / Kleinriehen-Promenade / Bäumlihofstrasse .
 Bäumlihofstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1113,6 +1123,7 @@ XVIII
 
 Nr.
 
+165
 108
 123
 24
@@ -1207,7 +1218,7 @@ Nr.
 
 XIX
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -1217,6 +1228,8 @@ Elisabethenanlage / Küchengasse / Binningerstrasse / Steinentorberg / Nauenstra
 Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse /
 Innere Margarethenstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Elisabethenstrasse / Klosterberg . . . . . . . . . . . . . . . . . . . . . . . . . .
+Elisabethenstrasse / Sternengasse / Aeschenvorstadt / Henric
+Petri-Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg / Schlachthof (Altes Areal) / Stadtgärtnerei
 (Altes Areal) / Elsässerstrasse / Rheinufer . . . . . . . . . . . . . . . .
 Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein / Wasserstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1246,15 +1259,14 @@ Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2
 Fasanenstrasse / Schoren (Areal) / Schorenweg . . . . . . . . . . . . .
 Feldbergstrasse / Sperrstrasse / Maulbeerstrasse / Schweizer
 Mustermesse (Areal) / Riehenring / Erlenstrasse / Isteinerstrasse / Schönaustrasse / Bleichestrasse / Mattenstrasse . . . .
-Feldschlösschen-Areal ( neu: Falkensteinerpark) / Falkensteinerstrasse / Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fischerweg / Grenzacherstrasse / Burgweg / Alemannengasse .
 
 XX
 
 Nr.
-130
 
+130
 31
+177
 114
 81
 114
@@ -1272,11 +1284,11 @@ Nr.
 132
 106
 133
-164
-142
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
+Feldschlösschen-Areal ( neu: Falkensteinerpark) / Falkensteinerstrasse / Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fischerweg / Grenzacherstrasse / Burgweg / Alemannengasse .
 Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes Luzernerring / Lachenstrasse . . . . . . . . . . . . . . . . . . . . . . . .
 Flughafenstrasse / Friedrich Miescher-Strasse / Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) / Milchsuppe
 (Areal) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1316,8 +1328,9 @@ Gellertstrasse / St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee
 730.150
 Nr.
 
+164
+142
 53
-
 145
 174
 53
@@ -1344,7 +1357,7 @@ Nr.
 
 XXI
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -1422,6 +1435,8 @@ Schanzenstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 5)
 Hegenheimerstrasse / Missionsstrasse: Südwestliche Seite /
 Socinstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Henric Petri-Strasse / Elisabethenstrasse / Sternengasse /
+Aeschenvorstadt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Henric Petri-Strasse / Kirschgartenstrasse . . . . . . . . . . . . . . . . . .
 Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade / Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse . . . . . . . . . . .
 Heumattstrasse / Bank für Internationalen Zahlungsausgleich
@@ -1448,10 +1463,7 @@ Im Burgfelderhof / Psychiatrische Universitätsklinik (Areal) /
 Milchsuppe (Areal) / Flughafenstrasse / Friedrich MiescherStrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse . . . . . . . . . . . . . . . . . . . . .
 Im Spitzacker / Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Giornicostrasse / Seltisbergerstrasse . . . . . . . .
-Im Spitzacker / Seltisbergerstrasse / Seltisbergerweglein / Zur
-Gempenfluh / Vorderer Jakobsberg (Gebiet) / Birseckstrasse
-/ Birseckweglein / Hofweglein / Bürenfluhstrasse / Emil
-Angst-Strasse / Giornicostrasse / Hochwaldstrasse . . . . . . . . .
+
 5)
 
 730.150
@@ -1459,6 +1471,7 @@ Nr.
 
 107
 52
+177
 63
 97a
 108
@@ -1479,19 +1492,20 @@ Nr.
 96
 94
 
-149
-
 Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 XXIII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
 Hochbauten
-Nr.
 
+Im Spitzacker / Seltisbergerstrasse / Seltisbergerweglein / Zur
+Gempenfluh / Vorderer Jakobsberg (Gebiet) / Birseckstrasse
+/ Birseckweglein / Hofweglein / Bürenfluhstrasse / Emil
+Angst-Strasse / Giornicostrasse / Hochwaldstrasse . . . . . . . . .
 Im Wasenboden / Flughafenstrasse / Neudorfstrasse (Areal) . .
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse /
 Binningerstrasse / Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB
@@ -1525,13 +1539,15 @@ Korrektionsplan Grossbasel: Ermächtigung des Regierungsrates / Grossbasel Korre
 Küchengasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Küchengasse / Binningerstrasse / Steinentorberg / Nauenstrasse
 / Heumattstrasse / Gartenstrasse / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse / Innere Margarethenstrasse / Elisabethenanlage . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lachenstrasse / Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring . . . . . . . . . . . . . . . . . . . . . . . .
 6)
 
 Siehe Fussnote 5.
 
 XXIV
 
+Nr.
+
+149
 174
 
 130
@@ -1558,14 +1574,10 @@ XXIV
 147
 
 130
-53
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
-730.150
-
-Nr.
-
+Lachenstrasse / Flughafenstrasse / Friedmattweglein / Milchsuppenfeld, vorderes / Luzernerring . . . . . . . . . . . . . . . . . . . . . . . .
 Landauerstrasse / Allmendstrasse / Grenzacherstrasse . . . . . . .
 Lange Gasse / Engelgasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Lange Gasse / Gartenstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1603,6 +1615,10 @@ Maulbeerstrasse / Schweizer Mustermesse (Areal) / Riehenring
 Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstrasse / Güterstrasse / Solothurnerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Messe Basel (Areal Messeturm) / Messeplatz / Riehenring / Riehenstrasse / Rosentalstrasse / Mattenstrasse . . . . . . . . . . . . . .
 
+730.150
+Nr.
+
+53
 54
 134
 62
@@ -1629,10 +1645,9 @@ Messe Basel (Areal Messeturm) / Messeplatz / Riehenring / Riehenstrasse / Rosent
 133
 160
 157
-
 XXV
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -1679,7 +1694,6 @@ XXVI
 Nr.
 
 157
-
 145
 53
 14
@@ -1777,7 +1791,7 @@ Nr.
 Siehe Fussnote 5.
 XXVII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -1819,7 +1833,9 @@ Schorenweg / Fasanenstrasse / Schoren (Areal) . . . . . . . . . . . . . .
 Schwarzpark (Areal) / Gellertstrasse / Autobahn-Osttangente /
 St. Alban-Teich-Promenade / Redingstrasse . . . . . . . . . . . . . .
 Schwarzwaldallee (westliche Seite) / Rosentalstrasse / Maulbeerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse /
+Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2
+(Breitebrücken) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 8)
 
 Siehe Fussnote 5.
@@ -1852,12 +1868,10 @@ Nr.
 106
 151
 64
+132
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabetisches Register Basel
 
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse /
-Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2
-(Breitebrücken) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Schweizer Mustermesse (Areal) / Riehenring / Erlenstrasse /
 Isteinerstrasse / Schönaustrasse / Bleichestrasse / Mattenstrasse / Feldbergstrasse / Sperrstrasse / Maulbeerstrasse . . . .
 Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse / Gartenstrasse (Südostseite) / Engelgasse / St. Jakobs-Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1891,13 +1905,15 @@ St. Alban-Anlage / Malzgasse / Aeschenplatz / Pax-Areal . . . . .
 St. Alban-Anlage (Südseite) / Hardstrasse / Sevogelstrasse . . . .
 St. Alban-Graben / Dufourstrasse / St. Alban-Vorstadt . . . . . . .
 St. Alban-Rheinweg / Mühlegraben / Weidengasse / St. AlbanTal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
+St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
+Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
+St. Alban-Teich / Sevogelstrasse / Hardstrasse . . . . . . . . . . . . .
 9)
 
 730.150
 Nr.
 
-132
 133
 104
 94
@@ -1919,20 +1935,18 @@ Nr.
 38
 33
 49
+132
+18
 
 Siehe Fussnote 5.
 XXIX
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
 Hochbauten
 
-St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) /
-Schwarzwaldbrücke / Breite-Zentrum (Areal) / Zürcherstrasse / Farnsburgerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-St. Alban-Ring / Gellert / Zürcherstrasse / Lehenmattstrasse /
-St. Alban-Teich / Sevogelstrasse / Hardstrasse . . . . . . . . . . . . .
 St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee / Eisenbahnlinie (Liestalerstrasse) / Gellertstrasse . . . . . . . . . . . . . . . . . . .
 St. Alban-Ring / Grosspeter (Areal) / Grosspeterstrasse / Münchensteinerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1962,13 +1976,15 @@ Stadionstrasse / Gellertstrasse / Redingstrasse / Lehenmattstrasse . . . . . . .
 Stadtgärtnerei (Altes Areal) / Elsässerstrasse / Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg / Schlachthof (Altes Areal) . . . . . . . . . . . . . . .
 Stadttheater Basel / Theaterstrasse . . . . . . . . . . . . . . . . . . . . . . . .
 Stänzlergasse / Birsig-Parkplatz / Theaterstrasse . . . . . . . . . . . . .
+Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Steinenbachgässlein / Steinenvorstadt . . . . . . . . . . . . . . . . . . . . .
+Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbachgässlein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse . .
 
 XXX
 
 Nr.
 
-132
-18
 57
 168
 49
@@ -1991,13 +2007,13 @@ Nr.
 114
 98a
 139
+84
+47
+84
+118
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Basel
 
-Steinenbachgässlein / Steinenmühlesteg (östlich) / Kohlenberggasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Steinenbachgässlein / Steinenvorstadt . . . . . . . . . . . . . . . . . . . . .
-Steinenmühlesteg (östlich) / Kohlenberggasse / Steinenbachgässlein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Steinenring / Bundesplatz (Südseite) / Neubadstrasse / Bundesstrasse / Paulusgasse (Westseite) / Arnold Böcklin-Strasse . .
 Steinentorberg / Nauenstrasse / Heumattstrasse / Gartenstrasse
 / Centralbahnstrasse / Bahnhof SBB (Areal) / Viaduktstrasse /
 Innere Margarethenstrasse / Elisabethenanlage / Küchengasse / Binningerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2006,6 +2022,7 @@ Markthalle (Areal) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Steinentorstrasse / Klosterberg / altes Ganthaus . . . . . . . . . . . . .
 Steinentorstrasse / Wallstrasse / Bollwerk-Promenade . . . . . . . .
 Steinenvorstadt / Steinenbachgässlein . . . . . . . . . . . . . . . . . . . . .
+Sternengasse / Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Stückfärberei (Industrieareal) / Hochbergerstrasse / Badenstrasse / Neuhausstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Tellstrasse / Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse . . . . . . . . . . . . . . . . . . . . . .
 Theaterstrasse / Stadttheater Basel . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2032,21 +2049,21 @@ Vorderer Jakobsberg (Gebiet) / Birseckstrasse / Birseckweglein
 / Hofweglein / Bürenfluhstrasse / Emil Angst-Strasse / Giornicostrasse / Hochwaldstrasse / Im Spitzacker / Seltisbergerstrasse / Seltisbergerweglein / Zur Gempenfluh . . . . . . . . . . . .
 Waldighoferstrasse / Theodor Herzl-Strasse / Burgfelderstrasse
 Wallstrasse / Bollwerk-Promenade / Steinentorstrasse . . . . . . . .
+Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
+Alemannengasse / Fischerweg . . . . . . . . . . . . . . . . . . . . . . . . . .
+Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
 10)
 
 730.150
 Nr.
-
-84
-47
-84
-118
 
 130
 173
 156
 44
 47
+177
 175
 144
 98a
@@ -2066,19 +2083,18 @@ Nr.
 149
 140
 44
+142
+81
 
 Siehe Fussnote 5.
 XXXI
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
 Hochbauten
 
-Warteck (ehemalige Brauerei) / Grenzacherstrasse / Burgweg /
-Alemannengasse / Fischerweg . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wasserstrasse / Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Weidengasse / St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Weidengasse / St. Alban-Teich / Zürcherstrasse (Sägeberg) . . . .
 Wettsteinallee / Rührbergerstrasse . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2102,8 +2118,6 @@ XXXII
 
 Nr.
 
-142
-81
 49
 68
 150
@@ -2119,7 +2133,12 @@ Nr.
 
 Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Bettingen
 
+730.150
+
 Bettingen
+
+Nr.
+
 Baiergasse / Mennweg / Hauptstrasse . . . . . . . . . . . . . . . . . . . . . .
 Baiergasse (südlich) / Wyhlenweg / Fünfeichenweg / Lenzenweg
 Biräckerweg / Lenzenweg / Buchweg / Buchholzweg / Rainweg
@@ -2151,9 +2170,6 @@ Totenweg / Fünfeichenweg (Areal) / Chrischonarain . . . . . . . . .
 Vormbergweg / Hinterm Linsberg / Linsbergweg (nordwestliche
 Seite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
-
-730.150
-Nr.
 
 75
 66
@@ -2187,7 +2203,7 @@ Nr.
 
 XXXIII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -2302,7 +2318,7 @@ Nr.
 
 XXXV
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -2415,7 +2431,7 @@ Nr.
 
 XXXVII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -2536,7 +2552,7 @@ Nr.
 
 XXXIX
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -2651,7 +2667,7 @@ Nr.
 
 XLI
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -2753,7 +2769,7 @@ Nr.
 
 XLIII
 
-1. 10. 2006 74
+1. 1. 2007 75
 
 Spezielle Bauvorschriften
 
@@ -2899,7 +2915,6 @@ Gundeldingerrain
 GRB vom 1. März 1945
 1
 2
-
 Der Grosse Rat setzt ferner gemäss § 8 des Hochbautengesetzes für
 das durch den Bebauungsplan Nr. 4336 des Amtes für Kantons- und
 Stadtplanung 1:1000 vom 12. Dezember 1942 erschlossene Gebiet die
@@ -2914,6 +2929,7 @@ c) zwischen den Punkten A, B, C kein Bauteil irgendwelcher Art die
 Höhenkote 350 m ü/Meer überschreiten.
 2. Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.1)
+
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 1)
@@ -3900,7 +3916,9 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 Ingress: Diese Bestimmung ist aufgehoben. Massgebend ist jetzt das G über
 den Natur- und Landschaftsschutz vom 25. 1. 1995 (SG 789.100).
 2)
-§ 2 Abs. 1: Das hier zitierte Verzeichnis kann im Bedarfsfall auf dem Baulinien34büro eingesehen werden.
+§ 2 Abs. 1: Das hier zitierte Verzeichnis kann im Bedarfsfall auf dem Baulinienbüro eingesehen werden.
+
+34
 
 Spezielle Bauvorschriften
 
@@ -3934,9 +3952,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 20. 8. 1990).
 
 35
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4024,9 +4040,7 @@ vom 30. 3. 1972 beziehen (CG 50, 1972–1974, S. 149).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 37
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4088,9 +4102,7 @@ KtBl 1987 I 425).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 39
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4152,9 +4164,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 41
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4220,9 +4230,7 @@ Ziff. 2 lit. d neu eingefügt durch GRB vom 11. 2. 1988.
 2)
 
 43
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4279,9 +4287,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 45
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4358,9 +4364,7 @@ Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 47
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4431,9 +4435,7 @@ Das Bauinspektorat kann ausnahmsweise nach Anhörung des Vermessungsamtes eine �
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 49
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4510,13 +4512,11 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 § 12 eingefügt durch V vom 26. 4. 1969.
 
 51
-1. 5. 1998
-
-49
-
-Spezielle Bauvorschriften
+1. 5. 2005 70
 
 730.150
+
+Hochbauten
 
 83
 Basel
@@ -4538,9 +4538,9 @@ In der Fassung von § 53 Ziff. 34 B des Organisationsgesetzes vom 22. 4. 1976.
 
 52
 
-730.150
+Spezielle Bauvorschriften
 
-Hochbauten
+730.150
 
 84
 Basel
@@ -4563,9 +4563,7 @@ Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 53
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4655,9 +4653,7 @@ Ziff. 3 lit. f eingefügt durch GRB vom 21. 12. 1972.
 Ziff. 3 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 55
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4674,7 +4670,8 @@ sichtbaren Wände unterhalb des Erdgeschossfussbodens an keiner Stelle die Höhe
 c) Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen Bebauung nicht beeinträchtigt wird.4)
 4) 5)
-5. Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet werden folgende spezielle Bauvorschriften erlassen:
+5.
+Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet werden folgende spezielle Bauvorschriften erlassen:
 a) Die Wandhöhen der Bauten dürfen bei eingeschossiger Bauweise
 höchstens 4,5 m, bei zweigeschossiger Bauweise höchstens 6,5 m,
 die Firsthöhen bei eingeschossiger Bauweise höchstens 9,0 m, bei
@@ -4739,9 +4736,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 57
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4828,9 +4823,7 @@ Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit «Nr. 91 neu» bezeichn
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 59
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4902,9 +4895,7 @@ KtBl 1987 I 425).
 Ziff. 3 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 61
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -4968,9 +4959,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 63
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -5022,9 +5011,7 @@ Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 1990).
 
 65
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -5089,9 +5076,7 @@ Ziff. 2 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 Abs. 2 redaktionell ergänzt.
 
 67
-1. 5. 1998
-
-49
+1. 5. 2005 70
 
 730.150
 
@@ -5121,31 +5106,6 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abschn. I Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 68
-
-Spezielle Bauvorschriften
-
-730.150
-
-98a
-Basel
-Stadttheater Basel / Theaterstrasse
-GRB vom 11. Mai 1967
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission,
-1.
-2.
-erklärt:
-3. gestützt auf § 8 des Hochbautengesetzes1), den Plan Nr. 9150 des
-Amtes für Kantons- und Stadtplanung vom 31. Mai 1966 für die
-Überbauung verbindlich. Die blau schraffierten Flächen sind öffentlich zugänglich. Das zuständige Departement wird ermächtigt, Abweichungen von diesem Plan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.2)
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
-69
-1. 5. 1998
-1)
-
-49
-
-Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz
 
 Spezielle Bauvorschriften
 
@@ -7441,7 +7401,7 @@ SG 730.100.
 Wirksam seit 7. 6. 1998.
 
 139
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7512,7 +7472,7 @@ Ziff. 2.6 zu Ziff. 2.7.
 Wirksam seit 3. 2. 2000.
 
 141
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7578,7 +7538,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird nach Eintritt der Rechtskraft wirksam.2)
 
 143
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7653,7 +7613,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7727,7 +7687,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7792,7 +7752,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7882,7 +7842,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -7939,7 +7899,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8004,7 +7964,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8082,7 +8042,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8141,7 +8101,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8207,7 +8167,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8295,7 +8255,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8362,7 +8322,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8420,7 +8380,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8496,7 +8456,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8563,7 +8523,7 @@ und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 
 171
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8634,7 +8594,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8708,7 +8668,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8762,7 +8722,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8815,7 +8775,7 @@ unterliegt dem fakultativen Referendum.2)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8876,7 +8836,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -8957,7 +8917,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 10. 2006 74
+1. 1. 2007 75
 
 730.150
 
@@ -9015,4 +8975,46 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 10. 2006 74
+1. 1. 2007 75
+
+730.150
+
+Hochbauten
+
+177
+Basel
+Aeschenvorstadt, Henric Petri-Strasse, Elisabethenstrasse,
+Sternengasse
+GRB vom 25. Oktober 2006
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in
+den Ratschlag des Regierungsrates Nr. 06.0564.01 vom 25. April 2006
+sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+06.0564.02 vom 19. September 2006, gestützt auf § 105 des Bau- und
+Planungsgesetzes vom 17. November 19991), beschliesst:
+I. Zonenänderung
+Der Zonenänderungsplan Nr. 13'164 des Hochbau- und Planungsamts vom 13. Juli 2006 wird als verbindlich erklärt.
+II. Festsetzung eines Bebauungsplans
+1. Der Bebauungsplan Nr. 13'165 des Hochbau- und Planungsamts
+vom 13. Juli 2006 wird als verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1 Der Bebauungsplan umfasst zwei bebaubare Bereiche: einen äusseren und einen inneren Baubereich. Im inneren Baubereich wird die
+Ausnutzungsziffer auf 3.0 beschränkt.
+2.2 Nutzungsverlagerungen vom äusseren in den inneren Baubereich
+sind nicht gestattet.
+3. Das zuständige Departement kann ausnahmsweise Abweichungen
+von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption
+nicht beeinträchtigt wird.
+III.
+IV.
+V. Publikation
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er
+unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam.2)
+
+1)
+2)
+
+SG 730.100.
+Wirksam seit 10. 12. 2006.
+
+186
