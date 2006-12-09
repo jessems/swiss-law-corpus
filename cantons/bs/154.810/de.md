@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.810"
 title: "Verordnung über die Gerichtsgebühren"
 lang: "de"
-version: "2005-03-10"
-source: "https://www.lexfind.ch/tolv/13007/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/13009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3203"
 format: "pdf"
 ---
@@ -89,7 +89,6 @@ bis
 mindestens Fr. 50 000.–
 
 4
-
 Werden Prozesse anstatt im mündlichen Verfahren im schriftlichen
 durchgeführt, so ist die Gebühr bis zu einem Drittel zu erhöhen; wird
 ein Prozess statt im schriftlichen im mündlichen Verfahren durchgeführt, so ist die ordentliche Gebühr bis zu einem Drittel zu ermässigen.
@@ -99,12 +98,11 @@ ein Prozess statt im schriftlichen im mündlichen Verfahren durchgeführt, so is
 
 SG 154.800.
 § 1 in der Fassung des RRB vom 16. 11. 1982 (wirksam seit 28. 11. 1982). Abs. 3
-in der Fassung des RRB vom 8. 8. 2000 (wirksam seit 13. 8. 2000). Prozessgebühren in Abs. 5 zum Teil erhöht durch RRB vom 19. 10. 1993 (wirksam seit
-24. 10. 1993). Die neuen Ansätze gelten auch für die zur Zeit des Inkrafttretens
-dieses RRB bereits hängigen Verfahren und Geschäfte.
+in der Fassung des RRB vom 8. 8. 2000 (wirksam seit 13. 8. 2000); Abs. 5 in der
+Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
 1
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
@@ -112,11 +110,13 @@ Gerichte / Staatsanwaltschaft
 
 5
 
-Bei unbestimmtem Streitwert beträgt die Prozessgebühr Fr. 100.– bis
-250 000.–. Im Scheidungsprozess beträgt die Prozessgebühr in der
-Regel 1/3 des monatlichen Nettolohnes (inklusive auf den Monat umgerechnete Jahreszulagen) des alleinverdienenden Ehegatten bzw. ¼ der
-monatlichen Nettolöhne beider Ehegatten, falls dieser Betrag höher ist
-als 1/3 des Monatslohnes des mehrverdienenden Ehegatten. Bei Vermögen von über Fr. 120 000.– wird ein Zuschlag von 2,5 bis 5‰ des Nettovermögens berechnet.
+Bei unbestimmtem Streitwert beträgt die Prozessgebühr CHF 100 bis
+250'000. Im Scheidungsprozess beträgt die Prozessgebühr in der Regel
+1
+/3 des monatlichen Nettolohnes (inklusive auf den Monat umgerechnete Jahreszulagen) des alleinverdienenden Ehegatten oder eingetragenen Partners bzw. 1/4 der monatlichen Nettolöhne beider Ehegatten
+oder beider eingetragener Partner, falls dieser Betrag höher ist als 1/3
+des Monatslohnes des mehrverdienenden Ehegatten oder eingetragenen Partners. Bei Vermögen von über CHF 120'000 wird ein Zuschlag
+von 2,5 bis 5‰ des Nettovermögens berechnet.
 6
 Der Streitwert bestimmt sich nach den ziffernmässigen Begehren der
 Klage und der Widerklage und bei einem Begehren, das nicht ziffernmässig bestimmt ist, nach dem Ermessen des Richters.
@@ -195,7 +195,7 @@ vom 19. 10. 1993 (wirksam seit 24. 10. 1993).
 vom 19. 10. 1993 (wirksam seit 24. 10. 1993).
 
 3
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
@@ -210,10 +210,10 @@ h) Vermittlungsverfahren
 
 § 8.9) Wo keine Prozessgebühr erhoben wird, gelten für bestimmte
 Verrichtungen die folgenden Gebühren:
-1. Entscheide über vorsorgliche Verfügungen Fr.
-einschliesslich Bewilligungen von Verboten,
+1. Entscheide über vorsorgliche Verfügungen ein- Fr.
+schliesslich Bewilligungen von Verboten,
 Sequestrationen, Sperrungen, Verfügungsbeschränkungen jeder Art sowie Massnahmen des
-Zivilgerichtspräsidenten in Ehesachen ausserhalb eines Prozesses . . . . . . . . . . . . . . . . . . . . . . . 100.– bis 20 000.–
+Zivilgerichtspräsidenten ausserhalb eines Prozesses in Ehesachen oder betreffend eingetragener Partnerschaften . . . . . . . . . . . . . . . . . . . . . . . 100.– bis 20 000.–
 Für die Aufhebung dieser Massnahmen die
 Hälfte.
 2. Entscheid über die Anordnung einer vorsorglichen Expertise ausserhalb eines Prozesses . . . . 100.– bis 20 000.–
@@ -236,11 +236,12 @@ Inkrafttretens dieses RRB bereits hängigen Verfahren und Geschäfte.
 § 7a (eingefügt durch RRB vom 8. 11. 1983) aufgehoben durch RRB vom 8. 8.
 2000 (wirksam seit 13. 8. 2000).
 9)
-§ 8: Ziff. 1–5, 16 und 19 in der Fassung des RRB vom 8. 8. 2000 (wirksam seit
-13. 8. 2000); Ziff. 6–12, 14, 15, 17, 18 und 20–25 in der Fassung des RRB vom
-19. 10. 1993 (wirksam seit 24. 10. 1993); die neuen Ansätze gelten auch für die
-zur Zeit des Inkrafttretens dieses RRB bereits hängigen Verfahren und Geschäfte; Ziff. 13 in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 10. 3.
-2005, publiziert am 16. 3. 2005).
+§ 8: Ziff. 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006);
+Ziff. 2–5, 16 und 19 in der Fassung des RRB vom 8. 8. 2000 (wirksam seit 13. 8.
+2000); Ziff. 6–12, 14, 15, 17, 18 und 20–25 in der Fassung des RRB vom 19. 10.
+1993 (wirksam seit 24. 10. 1993); die neuen Ansätze gelten auch für die zur Zeit
+des Inkrafttretens dieses RRB bereits hängigen Verfahren und Geschäfte;
+Ziff. 13 in der Fassung des RRB vom 22. 2. 2005 (wirksam seit 10. 3. 2005, publiziert am 16. 3. 2005).
 
 4
 
@@ -284,7 +285,7 @@ und 256 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
 Vollzug der Räumung . . . . . . . . . . . . . . . . . . . . . 100.–
 
 5
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
@@ -359,75 +360,41 @@ die neuen Ansätze gelten auch für die zur Zeit des Inkrafttretens dieses RRB
 bereits hängigen Verfahren und Geschäfte. Abs. 2–4 in der Fassung des RRB
 vom 16. 11. 1982 (wirksam seit 28. 11. 1982).
 
-154.810
-
 Gerichtsgebühren: V
 
+154.810
+
 komplizierte Erbgangs- und Teilungsbeurkundungen, insbesondere mit Liegenschaften, und
-Verschollenheitsgesuche . . . . . . . . . . . . . . . . . .
+Verschollenheitsgesuche . . . . . . . . . . . . . . . . . . 100.– bis 1000.–
 komplizierte Erbenermittlungen, je halbe
-Stunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-5. Protokoll der Erbantritts- und Ausschlagerklärungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-6. Publikationen zur Erbenausmittlung (Erbenruf) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Stunde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25.–
+5. Protokoll der Erbantritts- und Ausschlagerklärungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.– bis 100.–
+6. Publikationen zur Erbenausmittlung (Erbenruf) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30.– bis 300.–
 7. Registrierung und Bescheinigung der Hinterlegung einer letztwilligen Verfügung oder eines
-Erbvertrages . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-8. Wiederaushändigung einer hinterlegten letztwilligen Verfügung oder eines Erbvertrages . . .
+Erbvertrages . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30.–
+8. Wiederaushändigung einer hinterlegten letztwilligen Verfügung oder eines Erbvertrages . . . 10.–
 9. Entgegennahme einer von den Zeugen in
 Schrift verfassten mündlichen letztwilligen Verfügung und der darauf bezüglichen Erklärung
 der Zeugen; Protokollierung einer solchen letztwilligen Verfügung und der Zeugenerklärungen
-........................................
-10. Eröffnung einer letztwilligen Verfügung (inbegriffen Eröffnungsbescheinigung) nach Massgabe des Vermögens, über welches verfügt wird
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50.– bis 300.–
+10. Eröffnung einer letztwilligen Verfügung (inbegriffen Eröffnungsbescheinigung) nach Massgabe des Vermögens, über welches verfügt wird 50.– bis 300.–
 11. Öffentliche Anzeige der erfolgten Eröffnung
-einer letztwilligen Verfügung . . . . . . . . . . . . . . .
+einer letztwilligen Verfügung . . . . . . . . . . . . . . . 20.– bis 50.–
 12. Öffnung und Weiterleitung von letztwilligen
-Verfügungen auswärtiger Erblasser . . . . . . . . .
+Verfügungen auswärtiger Erblasser . . . . . . . . . 20.– bis 300.–
 13. Eintragung einer letztwilligen Verfügung in das
-Testamentenprotokoll, für die angefangene Folioseite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-14. Abschriften und Auszüge von Inventaren, letztwilligen Verfügungen, Teilungen und Abrechnungen, für die angefangene Seite . . . . . . . . . . .
-15. Photokopie pro Seite . . . . . . . . . . . . . . . . . . . . . .
-16. Requisitionen: Auftragserteilung an oder Erledigung für auswärtige Behörden . . . . . . . . . . . .
-17. Ansetzung von Fristen und Fristverlängerungen
+Testamentenprotokoll, für die angefangene Folioseite . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.–
+14. Abschriften und Auszüge von Inventaren, letztwilligen Verfügungen, Teilungen und Abrechnungen, für die angefangene Seite . . . . . . . . . . . 3.–
+15. Photokopie pro Seite . . . . . . . . . . . . . . . . . . . . . . 1.50
+16. Requisitionen: Auftragserteilung an oder Erledigung für auswärtige Behörden . . . . . . . . . . . . 50.– bis 300.–
+17. Ansetzung von Fristen und Fristverlängerungen 20.– bis 50.–
 Die Ansetzung einer Frist ist nicht zu berechnen, wenn sie bei einer Massnahme erfolgt, für
 die ein besonderer Gebührensatz besteht.
 18. Siegelung einer Erbschaft, Anordnung anderweitiger Sicherungsmassnahmen, Entscheidung
-über Fortführung eines Geschäftes . . . . . . . . . .
-
-100.– bis 1000.–
-25.–
-20.– bis
-
-100.–
-
-30.– bis
-
-300.–
-
-30.–
-10.–
-
-50.– bis 300.–
-50.– bis 300.–
-20.– bis
-
-50.–
-
-20.– bis
-
-300.–
-
-7.–
-3.–
-1.50
-50.– bis
-20.– bis
-
-300.–
-50.–
-
-50.– bis 1000.–
+über Fortführung eines Geschäftes . . . . . . . . . . 50.– bis 1000.–
 
 7
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
@@ -489,8 +456,7 @@ einer Teilung:
 vom Wert des Erbteils . . . . . . . . . . . . . . . . . . . . . ½ bis 3%
 24. Behandlung eines Gesuchs um Bestellung eines
 Vertreters der Erbengemeinschaft . . . . . . . . . . 100.– bis 1000.–
-25. Entgegennahme und Protokollierung der Erklärung von Ehegatten über Wechsel des Güterstandes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.– bis
-50.–
+25. Entgegennahme und Protokollierung der Erklärung von Ehegatten über Wechsel des Güterstandes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.– bis 50.–
 2
 In tatsächlich oder rechtlich verwickelten und in sonst ungewöhnlich
 zeitaufwendigen Fällen können die Gebühren des Erbschaftsamtes mit
@@ -521,7 +487,7 @@ in aussergewöhnlichen Fällen bis . . . . . . . . . . . . 10 000.–
 (wirksam seit 13. 8. 2000).
 
 9
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
@@ -665,7 +631,7 @@ vom 1. 6. 2004 (wirksam seit 10. 3. 2005, publiziert am 16. 3. 2005); Abs. 2 in 
 Fassung des RRB vom 25. 6. 1985 (wirksam seit 30. 6. 1985).
 
 11
-1. 5. 2005 70
+1. 1. 2007 75
 
 154.810
 
