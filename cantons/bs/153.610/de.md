@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.610"
 title: "Verordnung über die Registraturen und das Archivieren"
 lang: "de"
-version: "1998-11-01"
-source: "https://www.lexfind.ch/tolv/18160/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/18161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4247"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ Ablieferungsverzeichnis . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 9
 
 1
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -136,7 +136,7 @@ Aufwand und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 11
 12
 12
-12
+13
 13
 13
 13
@@ -145,7 +145,7 @@ Aufwand und Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 VI. Aufhebung bestehenden Rechts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-13
+14
 
 2
 
@@ -182,7 +182,7 @@ die bestehenden Rechtsgrundlagen oder die Verträge mit solchen Personen und Ins
 SG 153.600.
 
 3
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -248,7 +248,7 @@ b) Die Verlässlichkeit und Authentizität angebotener Unterlagen,
 insbesondere solcher aus elektronischen Systemen, ist mit angemessenen organisatorischen und technischen Vorkehrungen sicherzustellen.
 
 5
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -329,13 +329,12 @@ Projektierung und Bewertung
 Planung neuer Systeme bei.
 2
 Zur Erfüllung seiner Aufgaben hat das Staatsarchiv Zugang zu allen
-Systemen, deren Daten auf ihre Archivwürdigkeit geprüft werden
-müssen, vor allem aber zu den betreffenden Projekt-, System- und Anwendungsdokumentationen.
+Systemen, deren Daten auf ihre Archivwürdigkeit geprüft werden müssen, vor allem aber zu den betreffenden Projekt-, System- und Anwendungsdokumentationen.
 3
 Wird festgestellt, dass ein geplantes System archivrelevante Unterlagen erzeugt, ist das Staatsarchiv in angemessener Form am entsprechenden Projekt zu beteiligen.
 
 7
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -403,7 +402,7 @@ Staatsarchivs sie zulassen,
 b) keine schutzwürdigen öffentlichen und privaten Interessen einschliesslich der Urheberrechte beeinträchtigt werden.
 
 9
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -492,7 +491,7 @@ a) dadurch keine schützenswerten öffentlichen und privaten Interessen beeintr�
 b) die Teilung nur geringen betrieblichen Aufwand erfordert.
 
 11
-1. 1. 1999 51
+1. 1. 2007 75
 
 153.610
 
@@ -529,18 +528,25 @@ der Unterlagen offensichtlich keine Interessen mehr beeinträchtigt
 werden, deren Schutz das medizinische Berufsgeheimnis dient.
 6
 Als Angehörige im Sinn des Archivgesetzes gelten Ehepartnerinnen
-und Ehepartner, Lebenspartnerinnen und Lebenspartner sowie nach
-deren Tod die urteilsfähigen direkten Nachkommen und, falls keine direkten Nachkommen da sind, die Eltern sowie die urteilsfähigen Geschwister.
-Anhören der abliefernden Stelle
-§ 36. Das abliefernde Organ, welches vom Staatsarchiv vor der Verkürzung von Schutzfristen angehört wird, erhält dadurch nicht das
-Recht, sein ehemaliges Archivgut wieder zu benützen, wenn dieses
-Personendaten enthält (§ 12 Abs. 1 Satz 1 Archivgesetz).
+und Ehepartner, eingetragene Partnerinnen und eingetragene Partner,
+Personen, die eine faktische Lebensgemeinschaft führen, sowie nach
+deren Tod die urteilsfähigen direkten Nachkommen und, falls keine
+direkten Nachkommen da sind, die Eltern sowie die urteilsfähigen
+Geschwister.2)
+
+2)
+
+§ 35 Abs. 6 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
 12
 
 Registratur- und Archivierungsverordnung
 
 153.610
+
+Anhören der abliefernden Stelle
+§ 36. Das abliefernde Organ, welches vom Staatsarchiv vor der Verkürzung von Schutzfristen angehört wird, erhält dadurch nicht das
+Recht, sein ehemaliges Archivgut wieder zu benützen, wenn dieses Personendaten enthält (§ 12 Abs. 1 Satz 1 Archivgesetz).
 
 3. Benützung durch öffentliche Organe
 Privilegierter Zugriff
@@ -550,8 +556,8 @@ auch ausserhalb des Staatsarchivs benützen.
 Dabei gelten folgende Bedingungen:
 a) Die Unterlagen müssen so gut erhalten, geordnet und verzeichnet
 sein, dass eine Schädigung des Archivguts und der Verlust von Teilen des Archivguts ausgeschlossen ist.
-b) Die Benützung der Unterlagen durch die Öffentlichkeit muss
-während der Zeit der Ausleihe in angemessener Weise gewährleistet sein.
+b) Die Benützung der Unterlagen durch die Öffentlichkeit muss während der Zeit der Ausleihe in angemessener Weise gewährleistet
+sein.
 c) Die Ausleihe ist zeitlich beschränkt.
 
 4. Rechte der betroffenen Person
@@ -573,6 +579,13 @@ dadurch keine schutzwürdigen Interessen Dritter und keine schutzwürdigen öffe
 Betroffene Personen erhalten bei Einschränkung oder Verweigerung
 der Auskunft oder Einsicht auf Antrag eine Verfügung.
 
+13
+1. 1. 2007 75
+
+153.610
+
+Regierung und Verwaltung
+
 vi. aufhebung bestehenden rechts
 § 40. Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit
 dem Gesetz über das Archivwesen (Archivgesetz) vom 11. September
@@ -581,5 +594,4 @@ dem Gesetz über das Archivwesen (Archivgesetz) vom 11. September
 Das Reglement betreffend die Registraturen der öffentlichen Verwaltung und die Ablieferungen an das Staatsarchiv vom 26. Januar 1956
 wird aufgehoben.
 
-13
-1. 1. 1999 51
+14
