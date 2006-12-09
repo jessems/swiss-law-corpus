@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "330.110"
 title: "Verordnung zum Spitalgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/9990/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/9995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2760"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ SG 330.100.
 1a)
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 330.110
 
@@ -135,7 +135,7 @@ RRB vom 31. 8. 2004.
 der V über die Berufsschulen im Gesundheitswesen, wirksam seiit 1. 1. 1998).
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 330.110
 
@@ -223,7 +223,7 @@ gegen ein nichtstaatliches Spital, ist vorerst dessen Direktion um einen
 Entscheid anzugehen. Im Streitfalle entscheidet der Zivilrichter.
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 330.110
 
@@ -232,14 +232,12 @@ Spitäler / Sanitätsdienst
 Psychisch kranke Personen
 § 18.3) Die Rechtsstellung psychisch kranker Patientinnen und Patienten ist im Gesetz über Behandlung und Einweisung psychisch kranker Personen (Psychiatriegesetz) vom 18. September 1996 geregelt.
 Angehörige
-§ 19. Als Angehörige im Sinne der §§ 12 und 13 des Spitalgesetzes,
-denen das Recht zur Einsprache im Falle von Organtransplantationen
-und Obduktionen zusteht, gelten:
+§ 19.3a) Als Angehörige im Sinne des Spitalgesetzes gelten:
 – der im gleichen Haushalt oder vorübergehend auswärts lebende
-Ehegatte;
+Ehegatte oder eingetragene Partner;
 – jeder urteilsfähige, mindestens 18 Jahre alte direkte Nachkomme des
 Verstorbenen;
-– der Vater und die Mutter des Verstorbenen;
+– der Vater oder die Mutter des Verstorbenen;
 – die Geschwister, falls keine der vorgenannten Angehörigen vorhanden sind.
 Besucher
 § 20. Jeder Patient hat das Recht, Besucher zu empfangen.
@@ -260,10 +258,11 @@ die Spitalordnung, insbesondere über die Rechte und Pflichten des Patienten und
 
 3)
 
-6
+§ 18 in der Fassung von § 10 der Psychiatrieverordnung vom 8. 4. 1997 (wirksam seit 1. 5. 1997, SG 323.110).
+3a)
+§ 19 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
-§ 18 in der Fassung von § 10 der Psychiatrieverordnung vom 8. 4. 1997 (wirksam
-seit 1. 5. 1997, SG 323.110).
+6
 
 Spitalgesetz: V
 
@@ -289,4 +288,4 @@ Inkrafttreten
 Wirksam seit 13. 5. 1982.
 
 7
-1. 1. 2005 69
+1. 1. 2007 75
