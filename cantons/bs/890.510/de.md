@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.510"
 title: "Verordnung zum Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern sowie an Bezüger von Alters- und Invalidenrenten"
 lang: "de"
-version: "2004-07-11"
-source: "https://www.lexfind.ch/tolv/11816/de"
+version: "2006-12-10"
+source: "https://www.lexfind.ch/tolv/11818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3028"
 format: "pdf"
 ---
@@ -97,7 +97,7 @@ Anhang: Berechnungstabelle . . . . . . . . . . . . . . . . . . . . . . . . . . .
 9
 
 1
-1. 10. 2004 68
+1. 1. 2005 75
 
 leer
 
@@ -145,15 +145,15 @@ AHV-/IV-Rentnerinnen und -Rentner können Mietzinsbeiträge gemäss Mietbeitrags
 SG 890.500.
 
 3
-1. 10. 2004 68
+1. 1. 2005 75
 
 890.510
 
 Fürsorge / Sozialbeiträge
 
 Niederlassungsbewilligung
-§ 5. Besitzt ein Ehepartner das Schweizerische Bürgerrecht, ist für
-den anderen Ehepartner keine Niederlassungsbewilligung nötig.
+§ 5.1a) Besitzt ein Ehepartner oder eine in eingetragener Partnerschaft lebende Person das Schweizerische Bürgerrecht, ist für den anderen Ehepartner oder für die andere in eingetragener Partnerschaft
+lebende Person keine Niederlassungsbewilligung nötig.
 Belegung bei Anspruchsbeginn
 § 6. In Wohnungen mit mehr als zwei Zimmern besteht ein Anspruch, wenn sie von Haushalten mit mindestens einem Kind bewohnt
 sind und die Zahl der Zimmer diejenige der Mitglieder des Haushaltes
@@ -183,8 +183,11 @@ Massgeblich ist das laufende Einkommen, aufgerechnet auf ein Jahr.
 Erzielbares Einkommen
 § 9. Bei freiwilliger Einschränkung der Erwerbstätigkeit oder bei
 freiwilligem Lohnverzicht wird das Einkommen auf ein bei voller Erwerbstätigkeit erzielbares Einkommen aufgerechnet.
+1a)
 
 4
+
+§ 5 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
 890.510
 
@@ -246,7 +249,7 @@ Fr. 9 600.–
 Fr. 20 400.–
 
 5
-1. 10. 2004 68
+1. 1. 2005 75
 
 890.510
 
@@ -333,7 +336,7 @@ Kantonseinwohner vom 10. Dezember 1970.
 § 20 in der Fassung des RRB vom 6. 7. 2004 (wirksam seit 11. 7. 2004).
 
 7
-1. 10. 2004 68
+1. 1. 2005 75
 
 890.510
 
@@ -356,7 +359,7 @@ tab
 
 Publiziert am 14. 1. 1995.
 
-1. 10. 2004 68
+1. 1. 2005 75
 
 Anrechenbares
 Jahreseinkommen
