@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "2005-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20051211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20051211-it-pdf-a.pdf"
+version: "2006-12-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20061210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20061210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 13 settembre 2005)
+del 7 giugno 1999 (Stato 5 dicembre 2006)
 
 L’Ufficio federale dei trasporti (Ufficio federale),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
@@ -39,13 +39,10 @@ e le ore 6 (tariffa bassa),
 circolanti su tratte elettrificate, fatta eccezione per le corse di prova, le
 corse con veicoli d’epoca e per i treni di servizio dei gestori dell’infrastruttura;
 
-b.
-
-la parte relativa alla manutenzione commisurata alle prestazioni, calcolata
-nel modo seguente:
+b.2 la parte relativa alla manutenzione commisurata alle prestazioni del binario,
+calcolata nel modo seguente:
 1. 0,2 ct./tkmL per le ferrovie dotate di sovrastruttura leggera,
 2. 0,25 ct./tkmL per tutte le altre ferrovie;
-
 c.
 
 la parte per le spese del personale assegnato alla circolazione, ammontante a
@@ -56,18 +53,13 @@ d.
 la parte dei costi relativa a ogni arrivo e a ogni partenza nelle stazioni nodali,
 calcolata nel modo seguente:
 1. fr. 5.– nelle grandi stazioni nodali,
-2. fr. 3.– nelle altre stazioni nodali.2
-
-2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
-
-corrente continua qualora sia attestata la differenza dei costi.
+2. fr. 3.– nelle altre stazioni nodali;
 
 RU 2000 1037
 1
 RS 742.122
 2
-Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell’art. 4a (RU 2002 196).
+Nuovo testo giusta il n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
 
 1
 
@@ -75,6 +67,12 @@ salva la riserva dell’art. 4a (RU 2002 196).
 
 Ferrovie
 
+e.3 la parte relativa alla manutenzione commisurata alle prestazioni degli
+impianti elettrici, che ammonta a 13 ct. per treno/km e che non si applica ai
+treni a trazione termica.4
+2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
+
+corrente continua qualora sia attestata la differenza dei costi.
 3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve
 
 garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
@@ -84,7 +82,7 @@ Per i treni che circolano più volte con la stessa composizione e agli stessi or
 sufficiente procedere a misurazioni di riferimento durante il servizio normale. In
 mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
 di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
-tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.3
+tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.5
 Art. 2
 
 Stazioni nodali
@@ -126,6 +124,22 @@ prestazioni complementari di smistamento si effettuano 24 ore su 24.
 3 Si considera come orario di servizio consueto su una data tratta il periodo di tempo
 
 compreso tra il primo e l’ultimo treno passeggeri riportato nell’orario ufficiale. Da
+3
+4
+5
+
+2
+
+Introdotta n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
+salva la riserva dell’art. 4a (RU 2002 196).
+Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002, fatta
+salva la riserva dell’art. 4a (RU 2002 196).
+
+Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
+
+742.122.4
+
 lunedì a venerdì le tratte atte al traffico merci devono essere aperte di norma dalle
 4.00. Il servizio viene effettuato 24 ore su 24 sulle tratte elencate nell’allegato 3.
 Art. 4
@@ -133,10 +147,6 @@ Art. 4
 Pubblicazione
 
 1 Le pubblicazioni prescritte dall’articolo 10 capoverso 1 lettera d OARF:
-
-3
-
-2
 
 a.
 
@@ -146,14 +156,7 @@ b.
 
 presso l’Ufficio federale; e
 
-Nuovo testo giusta il n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell’art. 4a (RU 2002 196).
-
-Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
-
 c.
-
-742.122.4
 
 a richiesta degli interessati, devono essere loro inviate o messe a disposizione su un sito Internet da parte dell’impresa.
 
@@ -161,13 +164,13 @@ a richiesta degli interessati, devono essere loro inviate o messe a disposizione
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
 
 gestore dell’infrastruttura.
-Art. 4a4
+Art. 4a6
 
 Disposizioni transitorie della modifica del 9 ottobre 2001
 
 La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
 traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del
-18 dicembre 19955 sulle indennità, dal 1° gennaio 2003.
+18 dicembre 19957 sulle indennità, dal 1° gennaio 2003.
 Art. 5
 
 Entrata in vigore
@@ -175,8 +178,8 @@ Entrata in vigore
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 1° gennaio 1999.
 
-4
-5
+6
+7
 
 Introdotto dal n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2002 196).
@@ -188,7 +191,7 @@ RS 742.101.1
 
 Ferrovie
 
-Allegato 16
+Allegato 18
 (art. 2 cpv. 3)
 Si considerano grandi stazioni nodali ai sensi dell’articolo 2 capoverso 2:
 Scartamento normale:
@@ -255,7 +258,7 @@ Martigny (N)
 Morges (N)
 Payerne
 Pfäffikon SZ
-6
+8
 
 4
 
@@ -291,14 +294,14 @@ Landquart (S)
 Luzern (S)
 Samedan (S)
 
-Nuovo testo giusta il n. I dell'O dell’UFT del 19 ago. 2005, in vigore dall'11 dic. 2005
+Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall’11 dic. 2005
 (RU 2005 4521).
 
 742.122.4
 
 Disposizioni esecutive dell’ordinanza sull’accesso alla rete ferroviaria
 
-Allegato 27
+Allegato 29
 (art. 3 cpv. 1)
 Si considerano stazioni di smistamento:
 Basel RB
@@ -310,9 +313,9 @@ RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
 Olten RB (compreso l’impianto di smistamento di Däniken)
 Rotkreuz
 
-7
+9
 
-Nuovo testo giusta il n. I dell'O dell’UFT del 19 ago. 2005, in vigore dall'11 dic. 2005
+Nuovo testo giusta il n. I dell’O dell’UFT del 19 ago. 2005, in vigore dall’11 dic. 2005
 (RU 2005 4521).
 
 5
@@ -321,7 +324,7 @@ Nuovo testo giusta il n. I dell'O dell’UFT del 19 ago. 2005, in vigore dall'11
 
 Ferrovie
 
-Allegato 38
+Allegato 310
 (art. 3 cpv. 3)
 Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
 La Plaine (frontiera) – Lausanne Triage – Biel/Bienne – Olten – Othmarsingen –
@@ -333,9 +336,9 @@ Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – C
 (frontiera)
 Giubiasco – Pino (frontiera)
 
-8
+10
 
 6
 
-Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002 fatta
-salva la riserva dell’art. 4a (RU 2002 196).
+Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002,
+fatta salva la riserva dell’art. 4a (RU 2002 196).
