@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "112.13"
 title: "Verordnung über die Kommission für Integrationsfragen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/13475/de"
+version: "2006-12-12"
+source: "https://www.lexfind.ch/tolv/13476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3260"
 format: "pdf"
 ---
@@ -70,10 +70,9 @@ Für die Durchführung der jährlichen Foren steht der Kommission für Integrati
 Aufhebung bisherigen Rechts
 Die Verordnung vom 11. April 2000 2 des Forums für Integrationsfragen wird
 aufgehoben.
-§6
+§ 63
 In-Kraft-Treten
-Diese Verordnung tritt am 1. Januar 2006 in Kraft. Die Verordnung ist befristet bis
-zum Inkrafttreten des Integrationsgesetzes bzw. dessen Ausführungsbestimmungen, längstens aber bis 31. Juli 2007.
+Diese Verordnung tritt am 1. Januar 2007 in Kraft und ist befristet bis zum Inkrafttreten des Integrationsgesetzes bzw. dessen Ausführungsbestimmungen, längstens aber bis 31. Dezember 2007.
 
 §3
 Organisation
@@ -82,12 +81,14 @@ Die Kommission für Integrationsfragen besteht aus sieben bis neun vom Regie1
 
 GS 28.436, SGS 140
 
-76 - 1.1.2006
+78 - 1.1.2007
 
 1
 2
+3
 
 GS 35.65, SGS 158.12
 GS 33.1199, SGS 112.13
+Fassung vom 12. Dezember 2006 (GS 35.1080), in Kraft seit 12. Dezember 2006.
 
-76 - 1.1.2006
+78 - 1.1.2007
