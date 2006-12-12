@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2003-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20030119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20030119-it-pdf-a.pdf"
+version: "2006-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 28 ottobre 2003)
+(Stato 13 dicembre 2006)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -48,7 +48,7 @@ Hanno convenuto quanto segue:
 
 RU 1980 1072; FF 1979 III 603
 1
-Dal testo originale inglese.
+Traduzione dal testo originale inglese.
 2
 Art. 1 del DF del 4 mar. 1980 (RU 1980 1071)
 
@@ -119,7 +119,7 @@ già s’interessano al mantenimento e allo sviluppo dell’industria baleniera,
 anche ai prodotti di questa, i Governi contraenti, per evitare doppioni, si consulteranno, nei due anni a decorrere dall’entrata in vigore della presente Convenzione,
 onde decidere se non convenga integrare la Commissione in una delle suddette
 istituzioni specializzate.
-7. Frattando, il Governo del Regno Unito di Gran Bretagna e d’Irlanda del Nord, di
+7. Trattando, il Governo del Regno Unito di Gran Bretagna e d’Irlanda del Nord, di
 concerto con gli altri Governi contraenti, prenderà le necessarie disposizioni per
 convocare una prima volta la Commissione e farà procedere alle consultazioni, di
 cui al paragrafo 6 qui innanzi.
@@ -187,7 +187,7 @@ massimo delle catture autorizzate durante una data stagione);
 
 f)
 
-il genere e le caratteristiche degli’attrezzi, apparecchi e strumenti utilizzabili;
+il genere e le caratteristiche degli attrezzi, apparecchi e strumenti utilizzabili;
 
 g)
 
@@ -242,12 +242,11 @@ questo termine suppletivo di novanta giorni, dopo di che
 c)
 
 la modificazione entrerà in vigore nei confronti dei Governi contraenti che
-non avranno sollevato obiezioni, mentre, nei confronti di un Governo
-sollevante obiezione, essa entrerà in vigore solamente dopo il ritiro di
-questa. La Commissione dovrà notificare immediatamente tutte le obiezioni
-e tutte le revoche d’obiezioni ai Governi contraenti, ciascuno di questi
-essendo tenuto a confermare la ricezione delle notificazioni relative alle
-modificazioni, obiezioni o revoche d’obiezioni.
+non avranno sollevato obiezioni, mentre, nei confronti di un Governo sollevante obiezione, essa entrerà in vigore solamente dopo il ritiro di questa. La
+Commissione dovrà notificare immediatamente tutte le obiezioni e tutte le
+revoche d’obiezioni ai Governi contraenti, ciascuno di questi essendo tenuto
+a confermare la ricezione delle notificazioni relative alle modificazioni,
+obiezioni o revoche d’obiezioni.
 
 4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
 4
@@ -263,7 +262,8 @@ balene e la caccia alla balena, sia gli obiettivi e gli scopi della presente Con
 Art. VII
 I Governi contraenti dovranno vigilare affinché le notificazioni e i dati statistici o
 altri, richiesti dalla presente Convenzione, vengano trasmessi senza indugio
-al-l’Ufficio internazionale di statistica delle balene a Sandefjord, in Norvegia, oppure a qualsiasi altro organismo designato dalla Commissione, nelle forme e nei modi
+all’Ufficio internazionale di statistica delle balene a Sandefjord, in Norvegia, oppure
+a qualsiasi altro organismo designato dalla Commissione, nelle forme e nei modi
 stabiliti dalla medesima.
 Art. VIII
 1. Nonostante qualsiasi disposizione contraria della presente Convenzione, ogni
@@ -369,57 +369,50 @@ all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3
 
 Regolamentazione della caccia alla balena – Conv. internaz.
 
-Campo di applicazione della convenzione il 29 luglio 2003
+Campo d'applicazione il 13 dicembre 20067
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
 Antigua e Barbuda
-Argentina
-Australia
+Argentina**
+Australia**
 Austria
 Benin
-Brasile
-Cile
-Cina
+Brasile**
+Cile* **
+Cina*
 Hong Kong
 Corea (Sud)
 Costa Rica
 Danimarca
 Dominica
 Finlandia
-Francia
+Francia**
 Gabon
-Germania
+Germania**
 Giappone
 Grenada
 Guinea
 India
 Irlanda
-Islanda
+Islanda*
+Italia**
 Kenya
 Marocco
-Messico
-Monaco
+Mauritania
+Messico**
+Monaco**
 Mongolia
-Norvegia
-Nuova Zelanda
+Norvegia**
+Nuova Zelanda**
 Oman
-Paesi Bassi
+Paesi Bassi**
 Antille olandesi
 Aruba
 Palau
 Panama
-Perù
-Portogallo
-Regno Unito
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
 
 21 luglio
 18 maggio
@@ -428,31 +421,7 @@ Saint Vincent e Grenadine
 26 aprile
 4 gennaio
 6 luglio
-
-1982 A
-1960
-1947
-1994 A
-2002 A
-1974 A
-1979
-
-21 luglio
-18 maggio
-10 novembre
-20 maggio
-26 aprile
-4 gennaio
-6 luglio
-
-1982
-1960
-1948
-1994
-2002
-1974
-1979
-
+24 settembre
 3 giugno
 29 dicembre
 24 luglio
@@ -468,8 +437,10 @@ Saint Vincent e Grenadine
 9 marzo
 2 gennaio
 10 ottobre
+12 febbraio
 2 dicembre
 12 febbraio
+23 dicembre
 30 giugno
 15 marzo
 16 maggio
@@ -481,14 +452,19 @@ Saint Vincent e Grenadine
 9 gennaio
 8 maggio
 12 giugno
-18 giugno
-14 maggio
-17 giugno
-11 settembre
-24 giugno
-29 giugno
-22 luglio
 
+7
+
+Entrata in vigore
+
+1982 A
+1960
+1947
+1994 A
+2002 A
+1974 A
+1979
+1980 A
 1997
 1978 A
 1981 A
@@ -504,8 +480,10 @@ Saint Vincent e Grenadine
 1981 A
 1985 A
 2002 A
+1998 A
 1981 A
 2001 A
+2003 A
 1949 A
 1982 A
 2002
@@ -517,14 +495,15 @@ Saint Vincent e Grenadine
 1986
 2002
 2001
-1979
-2002
-1947
-1948
-1992 A
-1981 A
-1981 A
 
+21 luglio
+18 maggio
+10 novembre
+20 maggio
+26 aprile
+4 gennaio
+6 luglio
+24 settembre
 1° luglio
 29 dicembre
 24 luglio
@@ -540,8 +519,10 @@ Saint Vincent e Grenadine
 9 marzo
 2 gennaio
 10 ottobre
+12 febbraio
 2 dicembre
 12 febbraio
+23 dicembre
 30 giugno
 15 marzo
 16 maggio
@@ -553,14 +534,15 @@ Saint Vincent e Grenadine
 1° gennaio
 8 maggio
 12 giugno
-18 giugno
-14 maggio
-10 novembre
-10 novembre
-24 giugno
-29 giugno
-22 luglio
 
+1982
+1960
+1948
+1994
+2002
+1974
+1979
+1980
 1997
 1978
 1981
@@ -576,8 +558,10 @@ Saint Vincent e Grenadine
 1981
 1985
 2002
+1998
 1981
 2001
+2003
 1949
 1982
 2002
@@ -589,13 +573,10 @@ Saint Vincent e Grenadine
 1986
 2002
 2001
-1979
-2002
-1948
-1948
-1992
-1981
-1981
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv/index_t.html).
+
 9
 
 0.922.74
@@ -607,15 +588,29 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Perù* **
+Portogallo
+Regno Unito* **
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
 Salomone, Isole
-San Marino
+San Marino**
 Senegal
-Spagna
-Stati Uniti
+Spagna**
+Stati Uniti**
 Sudafrica
-Svezia
+Svezia**
 Svizzera
 
+18 giugno
+14 maggio
+17 giugno
+11 settembre
+24 giugno
+29 giugno
+22 luglio
 10 maggio
 16 aprile
 15 luglio
@@ -625,8 +620,20 @@ Svizzera
 15 giugno
 29 maggio
 
+*
+**
+
+10
+
 Entrata in vigore
 
+1979
+2002
+1947
+1948
+1992 A
+1981 A
+1981 A
 1993 A
 2002 A
 1982 A
@@ -636,6 +643,13 @@ Entrata in vigore
 1979 A
 1980 A
 
+18 giugno
+14 maggio
+10 novembre
+10 novembre
+24 giugno
+29 giugno
+22 luglio
 10 maggio
 16 aprile
 15 luglio
@@ -645,6 +659,13 @@ Entrata in vigore
 15 giugno
 29 maggio
 
+1979
+2002
+1948
+1948
+1992
+1981
+1981
 1993
 2002
 1982
@@ -654,8 +675,8 @@ Entrata in vigore
 1979
 1980
 
-Le riserve, dichiarazione e obiezione non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul Sito Internet del US Treaties:
-http://www.state.gov/s/l/c8455.htm od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-10
+Riserve ed obiezioni.
+Dichiarazione.
+Le riserve, dichiarazione ed obiezione, non sono pubblicate nella RU. I testi si possono
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.

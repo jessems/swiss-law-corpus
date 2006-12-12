@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2003-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20030119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20030119-fr-pdf-a.pdf"
+version: "2006-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 28 octobre 2003)
+(Etat le 13 décembre 2006)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
@@ -54,7 +54,6 @@ Chasse
 Ayant décidé de conclure une convention destinée à assurer la conservation appropriée des peuplements baleiniers et voulant ainsi donner à l’industrie baleinière la
 possibilité de se développer d’une manière méthodique,
 Sont convenus des dispositions suivantes:
-
 Art. I
 1. La présente Convention comprend l’annexe jointe, qui en fait partie intégrante.
 Toutes mentions de la «Convention» viseront également ladite annexe, soit dans sa
@@ -305,13 +304,14 @@ signataires et adhérents.
 4. Lorsque six Gouvernements signataires au moins, y compris ceux des Pays-Bas,
 de la Norvège, de l’Union des Républiques socialistes soviétiques, du Royaume-Uni
 de Grande-Bretagne et d’Irlande du Nord et des Etats-Unis d’Amérique, auront déposé leurs instruments de ratification, la présente Convention entrera en vigueur à
-l’égard de ces Gouvernements, et, pour chacun des Gouvernements qui la ratifiera
+
 6
 
 Réglementation de la chasse à la baleine – Conv. internat.
 
 0.922.74
 
+l’égard de ces Gouvernements, et, pour chacun des Gouvernements qui la ratifiera
 ou y adhérera par la suite, elle entrera en vigueur à la date du dépôt de l’instrument
 de ratification ou de la réception de la notification d’adhésion.
 5. Les dispositions de l’annexe ne seront pas applicables avant le 1er juillet 1948.
@@ -350,149 +350,127 @@ Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le p
 recueil. On peut en obtenir le texte original anglais auprès de l’Office vétérinaire fédéral,
 3000 Berne 6. (Voir RO 1980 1072, 1982 168, 2003 3831).
 
-0.922.74
-
 Réglementation de la chasse à la baleine – Conv. internat.
 
-Champ d’application dela convention le 29 juillet 2003
+0.922.74
+
+Champ d'application le 13 décembre 20066
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Afrique du Sud
-Allemagne*
+Allemagne**
 Antigua-et-Barbuda
-Argentine
-Australie
+Argentine**
+Australie**
 Autriche
 Bénin
-Brésil
-Chili*
+Brésil**
+Chili**
 Chine
-Hong Kong
+Hong Kong*
 Corée (Sud)
 Costa Rica
 Danemark
 Dominique
-Espagne
-Etats-Unis
+Espagne**
+Etats-Unis**
 Finlande
-France
+France**
 Gabon
 Grenade
 Guinée
 Inde
 Irlande
 Islande*
+Italie**
 Japon
 Kenya
 Maroc
-Mexique
-Monaco
+Mauritanie
+Mexique**
+Monaco**
 Mongolie
-Norvège
-Nouvelle-Zélande
+Norvège**
+Nouvelle-Zélande**
 Oman
 Palaos
 Panama
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pérou*
-Portugal
-Royaume-Uni
-Russie
 
 5 mai
+1948
 2 juillet
+1982 A
 21 juillet
+1982 A
 18 mai
-1er décembre
-20 mai
-26 avril
-4 janvier
-6 juillet
-24 septembre
-3 juin
-29 décembre
-24 juillet
-23 mai
-18 juin
-6 juillet
-18 juillet
-23 février
-3 décembre
-8 mai
-7 avril
-21 juin
-9 mars
-2 janvier
-10 octobre
-21 avril
-2 décembre
-12 février
-30 juin
-15 mars
-16 mai
-3 mars
-15 juin
-15 juillet
-8 mai
-12 juin
-14 juin
-14 juin
-9 janvier
-18 juin
-14 mai
-17 juin
-11 septembre
-
-Entrée en vigueur
-
-1948
-1982 A
-1982 A
 1960
-1947
+1er décembre 1947
+20 mai
 1994 A
+26 avril
 2002 A
+4 janvier
 1974 A
+6 juillet
 1979
-1980 A
+24 septembre 1980
+3 juin
 1997
-1978 A
+29 décembre 1978 A
+24 juillet
 1981 A
+23 mai
 1950
+18 juin
 1992 A
+6 juillet
 1979 A
+18 juillet
 1947
+23 février
 1983 A
-1948
+3 décembre 1948
+8 mai
 2002
+7 avril
 1993 A
+21 juin
 2000 A
+9 mars
 1981 A
+2 janvier
 1985 A
+10 octobre
 2002 A
+12 février
+1998
+21 avril
 1951 A
-1981 A
+2 décembre 1981 A
+12 février
 2001 A
+23 décembre 2003 A
+30 juin
 1949 A
+15 mars
 1982 A
+16 mai
 2002
+3 mars
 1948
+15 juin
 1976 A
+15 juillet
 1980 A
+8 mai
 2002
+12 juin
 2001
-1977 A
-1977 A
-1986
-1979
-2002
-1947
-1948
 
 10 novembre
 2 juillet
@@ -519,9 +497,11 @@ Entrée en vigueur
 9 mars
 2 janvier
 10 octobre
+12 février
 21 avril
 2 décembre
 12 février
+23 décembre
 30 juin
 15 mars
 16 mai
@@ -530,13 +510,8 @@ Entrée en vigueur
 15 juillet
 8 mai
 12 juin
-14 juin
-14 juin
-1er janvier
-18 juin
-14 mai
-10 novembre
-10 novembre
+
+6
 
 1948
 1982
@@ -563,9 +538,11 @@ Entrée en vigueur
 1981
 1985
 2002
+1998
 1951
 1981
 2001
+2003
 1949
 1982
 2002
@@ -574,13 +551,10 @@ Entrée en vigueur
 1980
 2002
 2001
-1977
-1977
-1986
-1979
-2002
-1948
-1948
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html.)
+
 9
 
 0.922.74
@@ -592,62 +566,95 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pays-Bas**
+Antilles néerlandaises
+Aruba
+Pérou* **
+Portugal
+Royaume-Uni* **
+Russie
 Saint-Kitts-et-Nevis
 Sainte-Lucie
-Saint-Marin*
+Saint-Marin**
 Saint-Vincent-et-les Grenadines
 Salomon, Iles
 Sénégal
-Suède
+Suède**
 Suisse
 
+14 juin
+14 juin
+9 janvier
+18 juin
+14 mai
+17 juin
+11 septembre
 24 juin
 29 juin
 16 avril
-
-1992 A
-1981 A
-2002 A
-
-24 juin
-29 juin
-16 avril
-
-1992
-1981
-2002
-
 22 juillet
 10 mai
 15 juillet
 15 juin
 29 mai
 
+*
+**
+
+10
+
+Entrée en vigueur
+
+1977 A
+1977 A
+1986
+1979
+2002
+1947
+1948
+1992 A
+1981 A
+2002 A
 1981 A
 1993 A
 1982 A
 1979 A
 1980 A
 
+14 juin
+14 juin
+1er janvier
+18 juin
+14 mai
+10 novembre
+10 novembre
+24 juin
+29 juin
+16 avril
 22 juillet
 10 mai
 15 juillet
 15 juin
 29 mai
 
+1977
+1977
+1986
+1979
+2002
+1948
+1948
+1992
+1981
+2002
 1981
 1993
 1982
 1979
 1980
 
-*
-
-10
-
-Entrée en vigueur
-
+Réserves et déclarations.
+Objections
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
-pourront être consultés à l’adresse du site Internet de US Treaties:
-http://www.state.gov/s/l/c8455.htm ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+pourront être obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
