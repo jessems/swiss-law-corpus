@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.08"
 title: "Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/52960/fr"
+version: "2006-12-13"
+source: "https://www.lexfind.ch/tolv/52962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9961"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le placement des disponibilités des fonds
 qui appartiennent à l'Etat ou qui sont gérés par l'Etat
 
 Etat au
-24 mai 2006
+13 décembre 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -62,30 +62,30 @@ RSN 152.551
 1
 
 601.08
-Art. 4 En rétribution de ses services, l'Etat perçoit des frais de gérance
-représentant:
-a) pour les fonds gérés: 3% du revenu annuel net de leur fortune;
-b) pour la Caisse de pensions de l'Etat:
-–
-–
-–
+Art. 43) 1En rétribution de ses services, l'Etat perçoit des frais de gérance
+représentant 3% du revenu annuel net de la fortune des fonds gérés.
+2
 
-1.250.000 francs pour l'administration générale;
-360.000 francs pour la gestion de la fortune mobilière;
-980.000 francs pour la gérance des immeubles.
-
+Pour l'administration de la Caisse de pensions de l'Etat et la gestion de sa
+fortune mobilière et immobilière, il perçoit une indemnité annuelle calculée en
+fonction des frais effectifs des entités gérantes et qui est inscrite dans le
+budget annuel de l'Etat.
 Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2004. Il abroge et
 remplace l'arrêté concernant le placement des disponibilités des fonds qui
-appartiennent à l'Etat ou qui sont gérés par l'Etat, du 8 décembre 19993).
-Art. 6 Le présent arrêté sera revu périodiquement.
-Art. 74) Le Département de la justice, de la sécurité et des finances est
+appartiennent à l'Etat ou qui sont gérés par l'Etat, du 8 décembre 19994).
+Art. 65)
+Art. 76) Le Département de la justice, de la sécurité et des finances est
 chargé de l'application du présent arrêté qui sera publié dans la Feuille
 officielle.
 
 3)
 4)
+5)
+6)
 
 2
 
+Teneur selon A du 13 décembre 2006 (FO 2006 N° 96)
 FO 1999 N° 97
+Abrogé par A du 13 décembre 2006 (FO 2006 N° 96)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
