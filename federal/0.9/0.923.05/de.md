@@ -4,14 +4,15 @@ sr: "0.923.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/996_1023_1013"
 title: "Übereinkommen vom 29. April 1958 über die Fischerei und die Erhaltung der biologischen Reichtümer der Hohen See"
 lang: "de"
-version: "2001-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/996_1023_1013/20011204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-996_1023_1013-20011204-de-pdf-a.pdf"
+version: "2006-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/996_1023_1013/20061213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-996_1023_1013-20061213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.923.05
+
 Übereinkommen über die Fischerei und
 die Erhaltung der biologischen Reichtümer der Hohen See
 Abgeschlossen in Genf am 29. April 1958
@@ -19,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Mai 1966
 In Kraft getreten für die Schweiz am 17. Juni 1966
 
-(Stand am 20. August 2002)
+(Stand am 13. Dezember 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass die Entwicklung moderner Verfahren zur Ausbeutung der
@@ -31,7 +32,6 @@ Reichtümer der Hohen See zusammenhängen, eindeutig eine Lösung erfordert, die
 soweit irgend möglich – auf dem gemeinsamen Vorgehen aller beteiligten Staaten
 im Wege internationaler Zusammenarbeit beruht,
 haben folgendes vereinbart:
-
 Art. 1
 1. Alle Staaten können für ihre Staatsangehörigen das Recht in Anspruch nehmen,
 Fischerei auf Hoher See zu betreiben; dies gilt vorbehaltlich
@@ -52,8 +52,7 @@ der Bestimmungen der folgenden Artikel über die Erhaltung der biologischen Reic
 Staaten hinsichtlich seiner Staatsangehörigen die erforderlichen Massnahmen zur
 Erhaltung der biologischen Reichtümer der Hohen See zu treffen.
 Art. 2
-Im Sinne dieses Übereinkommens bezeichnet der Ausdruck «Erhaltung der biologischen Reichtümer der Hohen See» die Gesamtheit der Massnahmen, die unter Aufrechterhaltung einer möglichst reichlichen laufenden Versorgung mit Nahrungsmitteln und sonstigen Erzeugnissen aus dem Meer den optimalen dauernden Ertrag er-
-
+Im Sinne dieses Übereinkommens bezeichnet der Ausdruck «Erhaltung der biologischen Reichtümer der Hohen See» die Gesamtheit der Massnahmen, die unter Aufrechterhaltung einer möglichst reichlichen laufenden Versorgung mit Nahrungsmitteln und sonstigen Erzeugnissen aus dem Meer den optimalen dauernden Ertrag
 AS 1966 996; BBl 1965 II 1
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -66,26 +65,29 @@ Art. 1 Abs. 1 Bst. c des BB vom 14. Dez. 1965 (AS 1966 973).
 
 Fischerei
 
-möglichen. Die Programme zur Erhaltung dieser Reichtümer sind so zu gestalten,
+ermöglichen. Die Programme zur Erhaltung dieser Reichtümer sind so zu gestalten,
 dass sie in erster Linie der menschlichen Ernährung dienen.
 Art. 3
 Ein Staat, dessen Staatsangehörige den Fang einer oder mehrerer Bestände an Fischen oder sonstigen biologischen Meeresreichtümer in einer Zone der Hohen See
 betreiben, in der Staatsangehörige anderer Staaten nicht fischen, trifft nötigenfalls in
 bezug auf seine Staatsangehörigen Massnahmen zur Erhaltung der in Frage kommenden Reichtümer.
 Art. 4
-1. Betreiben Staatsangehörige von zwei oder mehr Staaten den Fang desselben Bestandes oder derselben Bestände an Fischen oder sonstigen biologischen Meeresreichtümer in einer oder mehreren Zonen der Hohen See, so nehmen diese Staaten
+1. Betreiben Staatsangehörige von zwei oder mehr Staaten den Fang desselben
+Bestandes oder derselben Bestände an Fischen oder sonstigen biologischen Meeresreichtümer in einer oder mehreren Zonen der Hohen See, so nehmen diese Staaten
 auf Ersuchen eines von ihnen Verhandlungen auf, um in bezug auf ihre Staatsangehörigen in gegenseitigem Einvernehmen die erforderlichen Massnahmen zur Erhaltung der in Frage kommenden Reichtümer zu treffen.
 2. Gelangen die beteiligten Staaten binnen zwölf Monaten nicht zu einem Einvernehmen, so kann jede Partei das in Artikel 9 vorgesehene Verfahren einleiten.
 Art. 5
 1. Sind Massnahmen nach Artikel 3 oder 4 getroffen worden und nehmen Staatsangehörige anderer Staaten den Fang desselben Bestandes oder derselben Bestände an
-Fischen oder sonstigen biologischen Meeresreichtümer in einer oder mehreren Zonen der Hohen See auf, so wenden diese anderen Staaten die betreffenden Massnahmen, die weder rechtlich noch tatsächlich diskriminierend sein dürfen, auf ihre
+Fischen oder sonstigen biologischen Meeresreichtümer in einer oder mehreren
+Zonen der Hohen See auf, so wenden diese anderen Staaten die betreffenden Massnahmen, die weder rechtlich noch tatsächlich diskriminierend sein dürfen, auf ihre
 Staatsangehörigen spätestens sieben Monate nach dem Tage an, an welchem dem
 Generaldirektor der Ernährungs- und Landwirtschaftsorganisation der Vereinten
 Nationen die Massnahmen notifiziert worden sind. Der Generaldirektor notifiziert
 sie allen Staaten, die darum ersuchen und in jedem Fall jenen Staaten, welche von
 dem Lande bezeichnet werden, das sie angewendet hat.
 2. Nehmen diese anderen Staaten die getroffenen Massnahmen nicht an und kann
-binnen zwölf Monaten ein Einvernehmen nicht erzielt werden, so kann jede beteiligte Partei das in Artikel 9 vorgesehene Verfahren einleiten. Vorbehaltlich des Artikels 10 Absatz 2 bleiben die getroffenen Massnahmen verbindlich, solange die Sonderkommission nicht entschieden hat.
+binnen zwölf Monaten ein Einvernehmen nicht erzielt werden, so kann jede beteiligte Partei das in Artikel 9 vorgesehene Verfahren einleiten. Vorbehaltlich des Artikels
+10 Absatz 2 bleiben die getroffenen Massnahmen verbindlich, solange die Sonderkommission nicht entschieden hat.
 Art. 6
 1. Jeder Küstenstaat hat ein besonderes Interesse daran, die Ergiebigkeit der biologischen Meeresreichtümer in jeder an sein Küstenmeer grenzenden Zone der Hohen
 See zu erhalten.
@@ -98,8 +100,8 @@ Erhaltung der biologischen Reichtümer der Hohen See – Übereink.
 
 Hohen See in dieser Zone bezwecken, auch wenn seine Staatsangehörigen dort keine
 Fischerei betreiben.
-3. Jeder Staat, dessen Staatsangehörige in einer an das Küstenmeer eines Küstenstaates grenzenden Zone der Hohen See Fischerei betreiben, nimmt auf Ersuchen
-des Küstenstaates mit diesem Verhandlungen auf, um in seinem Einvernehmen die
+3. Jeder Staat, dessen Staatsangehörige in einer an das Küstenmeer eines Küstenstaates grenzenden Zone der Hohen See Fischerei betreiben, nimmt auf Ersuchen des
+Küstenstaates mit diesem Verhandlungen auf, um in seinem Einvernehmen die
 erforderlichen Massnahmen zur Erhaltung der biologischen Reichtümer in dieser
 Zone der Hohen See zu treffen.
 4. Ein Staat, dessen Staatsangehörige in einer an das Küstenmeer eines Küstenstaates grenzenden Zone der Hohen See Fischerei betreiben, kann in dieser Zone
@@ -108,12 +110,12 @@ entgegenstehen; er kann jedoch mit dem Küstenstaat Verhandlungen aufnehmen, um
 in seinem Einvernehmen die erforderlichen Massnahmen zur Erhaltung der biologischen Reichtümer in dieser Zone der Hohen See zu treffen.
 5. Gelangen die beteiligten Staaten binnen zwölf Monaten nicht zu einem Einvernehmen über die Erhaltungsmassnahmen, so kann jede Partei das in Artikel 9 vorgesehene Verfahren einleiten.
 Art. 7
-1. Im Hinblick auf Artikel 6 Absatz 1 kann jeder Küstenstaat zur Erhaltung der Ergiebigkeit der biologischen Meeresreichtümer von sich aus geeignete Massnahmen
-zur Erhaltung jedes Bestandes an Fischen oder sonstigen Meeresreichtümer in jeder
-an sein Küstenmeer grenzenden Zone der Hohen See treffen, wenn diesbezügliche
-Verhandlungen mit den anderen beteiligten Staaten binnen sechs Monaten nicht zu
-einem Einvernehmen geführt haben.
-2. Die von dem Küstenstaat gemäss Absatz 1 getroffenen Massnahmen gelten gegenüber anderen Staaten nur unter der Voraussetzung,
+1. Im Hinblick auf Artikel 6 Absatz 1 kann jeder Küstenstaat zur Erhaltung der
+Ergiebigkeit der biologischen Meeresreichtümer von sich aus geeignete Massnahmen zur Erhaltung jedes Bestandes an Fischen oder sonstigen Meeresreichtümer in
+jeder an sein Küstenmeer grenzenden Zone der Hohen See treffen, wenn diesbezügliche Verhandlungen mit den anderen beteiligten Staaten binnen sechs Monaten
+nicht zu einem Einvernehmen geführt haben.
+2. Die von dem Küstenstaat gemäss Absatz 1 getroffenen Massnahmen gelten
+gegenüber anderen Staaten nur unter der Voraussetzung,
 a.
 
 dass die vorhandenen Kenntnisse über die Fischerei die Anwendung von Erhaltungsmassnahmen dringend erforderlich machen;
@@ -147,20 +149,25 @@ Art. 8
 1. Hat ein Staat ein besonderes Interesse an der Erhaltung der biologischen Reichtümer in einer nicht an seine Küsten grenzenden Zone der Hohen See, auch wenn
 seine Staatsangehörigen dort keine Fischerei betreiben, so kann er den oder die
 Staaten, deren Staatsangehörige dort Fischerei betreiben, ersuchen, die erforderlichen Erhaltungsmassnahmen gemäss Artikel 3 oder 4 zu treffen; hierbei gibt er die
-wissenschaftlichen Gründe an, die nach seinem Dafürhalten diese Massnahmen erforderlich machen, und legt das besondere Interesse dar, das er in dieser Angelegenheit hat.
+wissenschaftlichen Gründe an, die nach seinem Dafürhalten diese Massnahmen
+erforderlich machen, und legt das besondere Interesse dar, das er in dieser Angelegenheit hat.
 2. Wird binnen zwölf Monaten ein Einvernehmen nicht erzielt, so kann dieser Staat
 das in Artikel 9 vorgesehene Verfahren einleiten.
 Art. 9
 1. Entsteht zwischen Staaten auf Grund der Artikel 4, 5, 6, 7 und 8 ein Streit, so
-wird er auf Antrag einer der Parteien einer aus fünf Mitgliedern bestehenden Sonderkommission zur Beilegung unterbreitet, sofern die Parteien nicht übereinkommen, gemäss Artikel 33 der Charta der Vereinten Nationen durch ein anderes Verfahren zur friedlichen Beilegung eine Lösung anzustreben.
+wird er auf Antrag einer der Parteien einer aus fünf Mitgliedern bestehenden Sonderkommission zur Beilegung unterbreitet, sofern die Parteien nicht übereinkommen, gemäss Artikel 33 der Charta der Vereinten Nationen4 durch ein anderes Verfahren zur friedlichen Beilegung eine Lösung anzustreben.
 2. Die Mitglieder der Kommission, deren eines zum Vorsitzenden bestimmt wird,
 werden binnen drei Monaten, nachdem die Beilegung des Streites auf Grund dieses
 Artikels beantragt worden ist, von den am Streit beteiligten Staaten in gegenseitigem
-Einvernehmen ernannt. Kommt ein solches Einvernehmen nicht zustande, so ernennt auf Antrag eines am Streit beteiligten Staates der Generalsekretär der Vereinten Nationen binnen weiteren drei Monaten in Konsultation mit den am Streit beteiligten Staaten, dem Präsidenten des Internationalen Gerichtshofs und dem Generaldirektor der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen
-hochqualifizierte Persönlichkeiten als Mitglieder; diese müssen Angehörige von am
-Streit beteiligten Staaten und – je nach der Art des beizulegenden Streites – Fachleute in Rechts-, Verwaltungs- oder wissenschaftlichen Fragen der Fischerei sein.
-Jede nach dieser Ernennung frei werdende Stelle wird in der für die ursprüngliche
-Ernennung vorgesehenen Weise neu besetzt.
+Einvernehmen ernannt. Kommt ein solches Einvernehmen nicht zustande, so ernennt
+auf Antrag eines am Streit beteiligten Staates der Generalsekretär der Vereinten
+Nationen binnen weiteren drei Monaten in Konsultation mit den am Streit beteiligten
+Staaten, dem Präsidenten des Internationalen Gerichtshofs und dem Generaldirektor
+der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen hochqualifizierte Persönlichkeiten als Mitglieder; diese müssen Angehörige von am Streit
+beteiligten Staaten und – je nach der Art des beizulegenden Streites – Fachleute in
+Rechts-, Verwaltungs- oder wissenschaftlichen Fragen der Fischerei sein. Jede nach
+dieser Ernennung frei werdende Stelle wird in der für die ursprüngliche Ernennung
+vorgesehenen Weise neu besetzt.
 3. Ist ein Staat an einem in diesen Artikeln vorgesehenen Verfahren beteiligt, so hat
 er das Recht, in die Sonderkommission einen seiner Angehörigen zu entsenden;
 dieser ist berechtigt, unter den gleichen Bedingungen wie die Mitglieder der Kommission uneingeschränkt an dem Verfahren teilzunehmen; er besitzt jedoch kein
@@ -168,10 +175,12 @@ Stimmrecht und darf sich an der Abfassung des Entscheides der Kommission nicht
 beteiligen.
 
 3
+4
 
 4
 
 SR 0.747.305.11
+SR 0.120
 
 Erhaltung der biologischen Reichtümer der Hohen See – Übereink.
 
@@ -212,9 +221,12 @@ bei einem Streit auf Grund des Artikels 7 wird die Anwendung der Massnahmen nur
 dann ausgesetzt, wenn der Kommission auf Grund von Unterlagen glaubhaft gemacht wird, dass die Anwendung dieser Massnahmen nicht dringend erforderlich ist.
 Art. 11
 Die Entscheide der Sonderkommission sind für die beteiligten Staaten verbindlich;
-Artikel 94 Absatz 2 der Charta der Vereinten Nationen findet Anwendung. Sind dem
-Entscheid Empfehlungen beigefügt, so sind diese in grösstmöglichstem Umfang zu
-berücksichtigen.
+Artikel 94 Absatz 2 der Charta der Vereinten Nationen5 findet Anwendung. Sind
+dem Entscheid Empfehlungen beigefügt, so sind diese in grösstmöglichstem Umfang
+zu berücksichtigen.
+5
+
+SR 0.120
 
 5
 
@@ -224,7 +236,8 @@ Fischerei
 
 Art. 12
 1. Ändert sich die sachliche Grundlage eines Entscheides der Sonderkommission
-infolge wesentlicher Änderungen in dem oder den Beständen an Fischen oder sonstigen biologischen Meeresreichtümern oder infolge von Änderungen in den Fangmethoden, so kann jeder beteiligte Staat die anderen Staaten ersuchen, Verhandlungen mit dem Ziel aufzunehmen, die Erhaltungsmassnahmen in gegenseitigem Einvernehmen soweit erforderlich zu ändern.
+infolge wesentlicher Änderungen in dem oder den Beständen an Fischen oder sonstigen biologischen Meeresreichtümern oder infolge von Änderungen in den Fangmethoden, so kann jeder beteiligte Staat die anderen Staaten ersuchen, Verhandlungen
+mit dem Ziel aufzunehmen, die Erhaltungsmassnahmen in gegenseitigem Einvernehmen soweit erforderlich zu ändern.
 2. Kommt innerhalb einer angemessenen Frist ein Einvernehmen nicht zustande, so
 kann jeder beteiligte Staat erneut das in Artikel 9 vorgesehene Verfahren in Anspruch nehmen, sofern seit der ersten Entscheidung mindestens zwei Jahre verstrichen sind.
 Art. 13
@@ -234,7 +247,8 @@ werden, wenn seine Staatsangehörigen diese Fischerei seit langem betreiben; Ang
 wie die Staatsangehörigen des erstgenannten Staates beteiligen können. Dies gilt
 nicht für Zonen, in denen diese Fischerei auf Grund langjährigen Brauchs ausschliesslich von Staatsangehörigen des erstgenannten Staates betrieben worden ist.
 Die allgemeine Rechtsstellung dieser Zonen als Hohe See wird durch diese Regelung nicht berührt.
-2. In diesem Artikel bezeichnet der Ausdruck «Fischerei mit im Meeresgrund befestigten Geräten» das Fischen mit Geräten, die an Ort und Stelle im Meeresgrund
+2. In diesem Artikel bezeichnet der Ausdruck «Fischerei mit im Meeresgrund
+befestigten Geräten» das Fischen mit Geräten, die an Ort und Stelle im Meeresgrund
 verankert sind und dort zum ständigen Betrieb belassen oder, falls sie entfernt werden, in jeder Fangperiode an derselben Stelle wieder angebracht werden.
 Art. 14
 In den Artikeln 1, 2, 3, 4, 5, 6 und 8 bezeichnet der Ausdruck «Staatsangehörige»
@@ -264,9 +278,11 @@ Art. 18
 Übereinkommen am dreissigsten Tage nach Hinterlegung seiner Ratifikations- oder
 Beitrittsurkunde in Kraft.
 Art. 19
-1. Jeder Staat kann bei der Unterzeichnung der Ratifizierung oder dem Beitritt Vorbehalte zu den Artikeln dieses Übereinkommens machen; ausgenommen sind die
+1. Jeder Staat kann bei der Unterzeichnung der Ratifizierung oder dem Beitritt
+Vorbehalte zu den Artikeln dieses Übereinkommens machen; ausgenommen sind die
 Artikel 6, 7, 9, 10, 11 und 12.
-2. Jeder Vertragsstaat, der einen Vorbehalt gemäss Absatz 1 gemacht hat, kann diesen jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete
+2. Jeder Vertragsstaat, der einen Vorbehalt gemäss Absatz 1 gemacht hat, kann
+diesen jederzeit durch eine an den Generalsekretär der Vereinten Nationen gerichtete
 diesbezügliche Mitteilung zurückziehen.
 Art. 20
 1. Nach Ablauf von fünf Jahren, vom Tage des Inkrafttretens dieses Übereinkommens an gerechnet, kann jede Vertragspartei durch eine an den Generalsekretär gerichtete schriftliche Notifikation jederzeit einen Antrag auf Revision
@@ -300,9 +316,12 @@ Fischerei
 
 Art. 22
 Das Original dieses Übereinkommens, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
-Generalsekretär der Vereinten Nationen hinterlegt, der jedem der in Artikel 15 bezeichneten Staaten eine beglaubigte Abschrift übermittelt.
-Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig bevollmächtigten Unterzeichneten dieses Übereinkommen mit ihrer Unterschrift versehen.
+Generalsekretär der Vereinten Nationen hinterlegt, der jedem der in Artikel 15
+bezeichneten Staaten eine beglaubigte Abschrift übermittelt.
+Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig bevollmächtigten
+Unterzeichneten dieses Übereinkommen mit ihrer Unterschrift versehen.
 Geschehen zu Genf, am neunundzwanzigsten April neunzehnhundertachtundfünfzig.
+(Es folgen die Unterschriften)
 
 8
 
@@ -310,7 +329,7 @@ Geschehen zu Genf, am neunundzwanzigsten April neunzehnhundertachtundfünfzig.
 
 Erhaltung der biologischen Reichtümer der Hohen See – Übereink.
 
-Geltungsbereich des Übereinkommens am 4. Dezember 2001
+Geltungsbereich des Übereinkommens am 13. Dezember 20066
 Vertragsstaaten
 
 Ratifikation
@@ -323,37 +342,36 @@ Bosnien und Herzegowina
 Burkina Faso
 Dänemark*
 Dominikanische Republik
-Fidschi
+Fidschi*
 Finnland
 Frankreich
 Haiti
-Jamaika
-Jugoslawien
+Jamaika*
 Kambodscha
 Kenia
 Kolumbien
-Lesotho
+Lesotho*
 Madagaskar
 Malawi
 Malaysia
-Mauritius
+Mauritius*
 Mexiko
+Montenegro
 Niederlande*
-Aruba
-Nigeria
+Nigeria*
 Portugal
-Salomon-Inseln
+Salomon-Inseln*
 Schweiz
-Sierra Leone
+Serbien
+Sierra Leone*
 Spanien*
 Südafrika
 Thailand
-Tonga
-Trinidad und Tobago
+Tonga*
+Trinidad und Tobago*
 Uganda
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich*
 
 14. Mai
 6. Januar
@@ -366,7 +384,6 @@ Vereinigtes Königreich*
 18. September
 29. März
 16. April
-12. März
 18. März
 20. Juni
 3. Januar
@@ -376,12 +393,13 @@ Vereinigtes Königreich*
 21. Dezember
 5. Oktober
 2. August
+23. Oktober
 18. Februar
-01. Januar
 26. Juni
 8. Januar
 3. September
 18. Mai
+12. März
 13. März
 25. Februar
 9. April
@@ -391,11 +409,10 @@ Vereinigtes Königreich*
 14. September
 10. Juli
 12. April
-14. März
 
-*
+6
 
-In-Kraft-Treten
+Inkrafttreten
 
 1963
 1972 B
@@ -408,7 +425,6 @@ In-Kraft-Treten
 1970
 1960
 1964
-2001 N
 1960 B
 1969 B
 1963
@@ -418,12 +434,13 @@ In-Kraft-Treten
 1960 B
 1970
 1966 B
+2006 N
 1966
-1986
 1961
 1963
 1981
 1966
+2001 N
 1962
 1971 B
 1963 B
@@ -433,7 +450,6 @@ In-Kraft-Treten
 1964 B
 1963
 1961
-1960
 
 20. März
 5. Februar
@@ -446,7 +462,6 @@ In-Kraft-Treten
 18. Oktober
 20. März
 20. März
-27. April
 20. März
 20. Juli
 20. März
@@ -456,18 +471,18 @@ In-Kraft-Treten
 20. März
 12. März
 1. September
+3. Juni
 20. März
-01. Januar
 20. März
 20. März
 7. Juli
 17. Juni
+27. April
 20. März
 27. März
 20. März
 1. August
 4. Juni
-20. März
 20. März
 20. März
 20. März
@@ -484,7 +499,6 @@ In-Kraft-Treten
 1970
 1966
 1966
-1992
 1966
 1969
 1966
@@ -494,12 +508,13 @@ In-Kraft-Treten
 1966
 1968
 1966
+2006
 1966
-1986
 1966
 1966
 1978
 1966
+1992
 1966
 1971
 1966
@@ -509,9 +524,9 @@ In-Kraft-Treten
 1966
 1966
 1966
-1966
 
-Vorbehalte und Erklärungen siehe hiernach.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv/index_t.html).
 
 9
 
@@ -519,28 +534,28 @@ Vorbehalte und Erklärungen siehe hiernach.
 
 Fischerei
 
-Vorbehalte und Erklärungen
-Dänemark
-Dänemark betrachtet sich nicht als gebunden durch den letzten Satz von Artikel 2
-des Übereinkommens.
-Grossbritannien
-Die Ratifikation dieses Übereinkommens im Namen des Vereinigten Königreichs
-gilt nicht für die Staaten des persischen Golfs, die unter britischer Schutzherrschaft
-stehen.
-Niederlande
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen
-Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Die
-Änderungen vom 1. Januar 1986 betreffen nur die internen verfassungsrechtlichen
-Beziehungen innerhalb des Königreichs der Niederlande
-Spanien
-Der Beitritt Spaniens darf nicht so ausgelegt werden, als würden irgendwelche
-andere Rechte oder Verhältnisse im Meeresraum von Gibraltar als die, welche in
-Artikel 10 des Vertrages von Utrecht vom 13. Juli 1713 zwischen der spanischen
-und britischen Krone geregelt wurden, anerkannt werden.
-Vereinigte Staaten
-Diese Ratifikation darf nicht als Beeinträchtigung der Anwendung des Prinzips der
-Erhaltung ausgelegt werden, wie es in Absatz I Teil A des Dokuments A/CONF.13/
-C.3/L.69, vom 8. April 1958, das in den Akten der Konferenz der Vereinten Nationen über das Seerecht in Genf vom 24. Februar bis am 27. April 1958 festgelegt
-wird.
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vereinigtes Königreich*
+
+14. März
+
+*
 
 10
+
+Inkrafttreten
+
+1960
+
+20. März
+
+1966
+
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
