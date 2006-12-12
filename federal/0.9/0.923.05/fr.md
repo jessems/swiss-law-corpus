@@ -4,8 +4,8 @@ sr: "0.923.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/996_1023_1013"
 title: "Convention internationale du 29 avril 1958 sur la pêche et la conservation des ressources biologiques de la haute mer"
 lang: "fr"
-version: "2001-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/996_1023_1013/20011204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-996_1023_1013-20011204-fr-pdf-a.pdf"
+version: "2006-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/996_1023_1013/20061213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-996_1023_1013-20061213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,16 +20,16 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19651
 Instrument de ratification déposé pour la Suisse le 18 mai 1966
 Entrée en vigueur pour la Suisse le 17 juin 1966
 
-(Etat le 20 août 2002)
+(Etat le 13 décembre 2006)
 
 Les Etats parties à la présente Convention,
-Considérant que le développement de la technique moderne en matière d’exploitation des ressources biologiques de la mer, en augmentant les possibilités humaines
-de satisfaire aux besoins d’une population mondiale croissante, expose certaines de
-ces ressources au risque d’exploitation excessive,
-Considérant aussi que de la nature des problèmes que pose à l’heure actuelle la conservation des ressources biologiques de la haute mer découle la nécessité évidente de
+considérant que le développement de la technique moderne en matière d’exploitation
+des ressources biologiques de la mer, en augmentant les possibilités humaines de
+satisfaire aux besoins d’une population mondiale croissante, expose certaines de ces
+ressources au risque d’exploitation excessive,
+considérant aussi que de la nature des problèmes que pose à l’heure actuelle la conservation des ressources biologiques de la haute mer découle la nécessité évidente de
 résoudre, chaque fois que c’est possible, ces problèmes par voie de coopération internationale, grâce à l’action concertée de tous les Etats intéressés,
-Sont convenus des dispositions suivantes:
-
+sont convenus des dispositions suivantes:
 Art. 1
 1. Tous les Etats ont droit à ce que leurs nationaux exercent la pêche en haute mer,
 sous réserve a. de leurs obligations conventionnelles, b. des intérêts et des droits des
@@ -44,7 +44,7 @@ denrées alimentaires pour la consommation humaine.
 
 RO 1966 1023, FF 1965 II 1
 1
-Art. 1er al. 1 let. c de l’AF du 14 déc. 1965 (RO 1966 999)
+Art. 1 al. 1 let. c de l’AF du 14 déc. 1965 (RO 1966 999)
 
 1
 
@@ -87,7 +87,7 @@ riverain, des négociations en vue de prendre, d’un commun accord, les mesures
 
 2
 
-La conservation des ressources biologiques de la haute mer
+Conservation des ressources biologiques de la haute mer
 
 0.923.05
 
@@ -112,16 +112,16 @@ abouti à un accord dans un délai de six mois.
 ne peuvent avoir effet à l’égard des autres Etats que:
 a.
 
-S’il est urgent d’appliquer des mesures de conservation, compte tenu de
-l’état des connaissances concernant la pêcherie;
+s’il est urgent d’appliquer des mesures de conservation, compte tenu de l’état
+des connaissances concernant la pêcherie;
 
 b.
 
-Si elles sont fondées sur des conclusions scientifiques appropriées;
+si elles sont fondées sur des conclusions scientifiques appropriées;
 
 c.
 
-Si elles n’ont pas dans leur forme ou quant au fond d’effet discriminatoire à
+si elles n’ont pas dans leur forme ou quant au fond d’effet discriminatoire à
 l’encontre des pêcheurs étrangers.
 
 3. Ces mesures resteront en vigueur en attendant le règlement, conformément aux
@@ -152,7 +152,7 @@ Art. 9
 1. Tout différend qui pourra surgir entre Etats dans les cas visés aux articles 4, 5, 6,
 7 et 8 est, à la demande de l’une des parties, soumis pour règlement à une commission spéciale composée de cinq membres, à moins que les parties ne conviennent
 d’en rechercher la solution par un autre mode de règlement pacifique, conformément
-à l'article 33 de la Charte des Nations Unies.
+à l'article 33 de la Charte des Nations Unies3.
 2. Les membres de la commission, dont l’un est chargé des fonctions de président,
 sont nommés d’un commun accord par les Etats parties au différend, dans un délai
 de trois mois à partir de la demande de règlement du différend sur la base des dispositions du présent article. A défaut d’accord, ils sont, à la requête de tout Etat partie
@@ -176,36 +176,43 @@ ce délai d’une durée qui ne saurait excéder trois mois.
 règlement de ce dernier.
 7. Les décisions de la commission sont prises à la majorité.
 
+3
+
 4
 
-La conservation des ressources biologiques de la haute mer
+RS 0.120
+
+Conservation des ressources biologiques de la haute mer
 
 0.923.05
 
 Art. 10
-1. Dans les différends naissant de l’application de l’article 7, la commission spéciale applique les critères énoncés au paragraphe 2 dudit article. Dans les conflits
-ayant trait à l’application des articles 4, 5, 6 et 8, la commission applique les critères
+1. Dans les différends naissant de l’application de l’article 7, la commission spéciale
+applique les critères énoncés au paragraphe 2 dudit article. Dans les conflits ayant
+trait à l’application des articles 4, 5, 6 et 8, la commission applique les critères
 suivants, selon les questions qui font l’objet du différend:
 a.
 
-Dans les différends ayant trait à l’application des articles 4, 5 et 6, la commission doit avoir la preuve:
-(i) Que les données scientifiques font apparaître la nécessité de mesures de
+dans les différends ayant trait à l’application des articles 4, 5 et 6, la commission doit avoir la preuve:
+(i) que les données scientifiques font apparaître la nécessité de mesures de
 conservation,
-(ii) Que les mesures particulières prises se fondent sur les données scientifiques et sont pratiquement réalisables, et
-(iii) Que les mesures en question n’établissent pas de discrimination, de
-droit ou de fait, à l’encontre des pêcheurs d’autres Etats;
+(ii) que les mesures particulières prises se fondent sur les données scientifiques et sont pratiquement réalisables, et
+(iii) que les mesures en question n’établissent pas de discrimination, de droit
+ou de fait, à l’encontre des pêcheurs d’autres Etats;
 
 b.
 
-Dans tous les conflits ayant trait à l’application de l’article 8, la commission
+dans tous les conflits ayant trait à l’application de l’article 8, la commission
 doit établir, soit que des données scientifiques prouvent la nécessité de mesures de conservation, soit que le programme de mesures de conservation répond aux besoins.
 
-2. La commission spéciale peut décider que les mesures qui font l’objet du différend ne seront pas appliquées tant qu’elle n’aura pas rendu sa décision, sous réserve
-que, lorsqu’il s’agit de différends relatifs à l’article 7, l’application des mesures ne
-sera suspendue que s’il apparaît à la commission, sur la base de présomptions appuyées par des preuves, que cette application ne s’impose pas d’urgence.
+2. La commission spéciale peut décider que les mesures qui font l’objet du différend
+ne seront pas appliquées tant qu’elle n’aura pas rendu sa décision, sous réserve que,
+lorsqu’il s’agit de différends relatifs à l’article 7, l’application des mesures ne sera
+suspendue que s’il apparaît à la commission, sur la base de présomptions appuyées
+par des preuves, que cette application ne s’impose pas d’urgence.
 Art. 11
 Les décisions de la commission spéciale sont obligatoires pour les Etats en cause, et
-les dispositions du paragraphe 2 de l'article 94 de la Charte des Nations Unies sont
+les dispositions du paragraphe 2 de l'article 94 de la Charte des Nations Unies4 sont
 applicables à ces décisions. Au cas où des recommandations y ont été jointes, celles-ci doivent recevoir la plus grande attention.
 Art. 12
 1. Si les données de fait sur lesquelles a été fondée la décision de la commission
@@ -216,6 +223,10 @@ peut demander aux autres Etats d’engager des négociations afin que les modifi
 2. Si aucun accord ne peut être réalisé dans un délai raisonnable, chacun des Etats
 intéressés peut recourir de nouveau à la procédure prévue à l’article 9, à condition
 que deux années au moins se soient écoulées depuis la première décision.
+
+4
+
+RS 0.120
 
 5
 
@@ -252,16 +263,15 @@ Art. 18
 1. La présente Convention entrera en vigueur le trentième jour qui suivra la date du
 dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du
 vingt-deuxième instrument de ratification ou d’adhésion.
-2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification ou d’adhésion, la Convention en-
-
+2. Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt
+du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera
 6
 
-La conservation des ressources biologiques de la haute mer
+Conservation des ressources biologiques de la haute mer
 
 0.923.05
 
-trera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de
-ratification ou d’adhésion.
+en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
 Art. 19
 1. Au moment de la signature, de la ratification ou de l’adhésion, tout Etat pourra
 formuler des réserves aux articles de la Convention autres que les articles 6, 7, 9, 10,
@@ -269,8 +279,9 @@ formuler des réserves aux articles de la Convention autres que les articles 6, 
 2. Tout Etat contractant ayant formulé des réserves conformément au paragraphe
 précédent pourra à tout moment les retirer par une communication à cet effet adressée au Secrétaire général de l’Organisation des Nations Unies.
 Art. 20
-1. Après expiration d’une période de cinq ans à partir de la date à laquelle la présente Convention entrera en vigueur, une demande de revision de la Convention
-peut être formulée en tout temps, par toute partie contractante, par voie de notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
+1. Après expiration d’une période de cinq ans à partir de la date à laquelle la présente Convention entrera en vigueur, une demande de revision de la Convention peut
+être formulée en tout temps, par toute partie contractante, par voie de notification
+écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
 2. L’Assemblée générale de l’Organisation des Nations Unies statue sur les mesures
 à prendre, le cas échéant, au sujet de cette demande.
 Art. 21
@@ -278,42 +289,43 @@ Le Secrétaire général de l’Organisation des Nations Unies notifie à tous l
 Membres de l’Organisation des Nations Unies et aux autres Etats visés à l’article 15:
 a.
 
-Les signatures apposées à la présente Convention et le dépôt des instruments
-de ratification ou d’adhésion, conformément aux article 15, 16 et 17;
+les signatures apposées à la présente Convention et le dépôt des instruments
+de ratification ou d’adhésion, conformément aux articles 15, 16 et 17;
 
 b.
 
-La date à laquelle la présente Convention entrera en vigueur, conformément
-à l’article 18;
+la date à laquelle la présente Convention entrera en vigueur, conformément à
+l’article 18;
 
 c.
 
-Les demandes de revision présentées conformément à l’article 20;
+les demandes de revision présentées conformément à l’article 20;
 
 d.
 
-Les réserves à la présente Convention présentées conformément à l’article 19.
+les réserves à la présente Convention présentées conformément à l’article 19.
 
 Art. 22
 L’original de la présente Convention, dont les textes anglais, chinois, espagnol,
 français et russe font également foi, sera déposé auprès du Secrétaire général de
 l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous
 les Etats visés à l’article 15.
-En foi de quoi les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
+En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention.
 Fait à Genève, le vingt-neuf avril mil neuf cent cinquante-huit.
-
+(Suivent les signatures)
 7
 
 0.923.05
 
 Pêche
 
-Champ d’application de l’accord le 4 décembre 2001
+Champ d'application le 13 décembre 20065
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afrique du Sud
 Australie
@@ -325,33 +337,30 @@ Colombie
 Danemark*
 Espagne*
 Etats-Unis*
-Fidji
+Fidji *
 Finlande
 France
 Haïti
-Jamaïque
+Jamaïque*
 Kenya
-Lesotho
+Lesotho*
 Madagascar
 Malaisie
 Malawi
-Maurice
+Maurice*
 Mexique
-Nigéria
+Monténégro
+Nigéria*
 Ouganda
-Pays-Bas*
-Aruba
+Pays-Bas
 Portugal
-Royaume-Uni*
 République dominicaine
-Salomon, Iles
-Sierra Leone
+Royaume-Uni*
+Salomon, Iles*
+Serbie
+Sierra Leone*
 Suisse
 Thaïlande
-Tonga
-Trinité-et-Tobago
-Venezuela
-Yougoslavie
 
 9 avril
 14 mai
@@ -375,27 +384,22 @@ Yougoslavie
 3 novembre
 5 octobre
 2 août
+23 octobre
 26 juin
 14 septembre
 18 février
-1er janvier
 8 janvier
-14 mars
 11 août
+14 mars
 3 septembre
+13 mars
 13 mars
 18 mai
 2 juillet
-29 juin
-11 avril
-10 juillet
-12 mars
 
-*
+5
 
 8
-
-Réserves et déclarations, voir ci-après.
 
 Entrée en vigueur
 
@@ -421,122 +425,130 @@ Entrée en vigueur
 1965 A
 1970
 1966 A
+2006 S
 1961
 1964 A
 1966
-1986
 1963
-1960
 1964
+1960
 1981
+2001 S
 1962
 1966
 1968
-1971
-1966
-1963
-2001 S
 
 20 mars
+1966
 20 mars
+1966
 5 février
-6 mars
-20 mars
-20 mars
-20 mars
-26 octobre
-27 mars
-20 mars
-10 octobre
-20 mars
-18 octobre
-20 mars
-20 mars
-20 juillet
-4 octobre
-20 mars
-20 mars
-20 mars
-12 mars
-1er septembre
-20 mars
-20 mars
-20 mars
-1er janvier
-20 mars
-20 mars
-20 mars
-7 juillet
-20 mars
-17 juin
-1er août
-4 juin
-20 mars
-20 mars
-27 avril
-
-1966
-1966
 1972
+6 mars
 1992
+20 mars
 1966
+20 mars
 1966
+20 mars
 1966
+26 octobre
 1968
+27 mars
 1971
+20 mars
 1966
+10 octobre
 1970
+20 mars
 1966
+18 octobre
 1970
+20 mars
 1966
+20 mars
 1966
+20 juillet
 1969
+4 octobre
 1966
+20 mars
 1966
+20 mars
 1966
+20 mars
 1966
+12 mars
 1968
+1er septembre 1966
+3 juin
+2006
+20 mars
 1966
+20 mars
 1966
+20 mars
 1966
+20 mars
 1966
-1986
+20 mars
 1966
+20 mars
 1966
-1966
+7 juillet
 1978
-1966
-1966
-1968
-1970
-1966
-1966
+27 avril
 1992
+20 mars
+1966
+17 juin
+1966
+1er août
+1968
 
-La conservation des ressources biologiques de la haute mer
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html).
 
 0.923.05
 
-Réserves et déclarations
-Danemark
-Le Danemark ne se considère pas comme lié par la dernière phrase de l’article 2 de
-la convention.
-Espagne
-L’adhésion de l’Espagne ne peut être interprétée comme une reconnaissance de
-droits ou de situations quelconques concernant les espaces maritimes de Gibraltar
-qui ne sont pas visés à l’article 10 du Traité d’Utrecht conclu le 13 juillet 1713 entre
-les Couronnes d’Espagne et de Grande-Bretagne.
-Etats-Unis
-Cette ratification ne devra pas être interprétée comme portant atteinte à la faculté
-d’appliquer le principe d’abstention, tel qu’il est défini au paragraphe 1 de la section
-A du document A/CONF. 13/C. 3/L. 69, du 8 avril 1958, qui figure dans les Actes
-de la Conférence des Nations Unies sur le droit de la mer tenue à Genève du 24 février au 27 avril 1958.
-Pays-Bas
-Au 1er janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, acquérait son autonomie interne au sein du Royaume des Pays-Bas. Les changements
-du 1er janvier 1986 ne concernent qu’une modification des relations constitutionnelles interne au sein du Royaume
-Royaume-Uni
-La ratification de cette convention au nom du Royaume-Uni ne vaut pas pour les
-Etats du golfe Persique qui jouissent de la protection britannique.
+Conservation des ressources biologiques de la haute mer
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Tonga*
+Trinité-et-Tobago*
+Venezuela
+
+29 juin
+11 avril
+10 juillet
+
+*
+
+Entrée en vigueur
+
+1971
+1966
+1963
+
+4 juin
+20 mars
+20 mars
+
+1970
+1966
+1966
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 
 9
 
