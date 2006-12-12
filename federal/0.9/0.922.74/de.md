@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2003-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20030119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20030119-de-pdf-a.pdf"
+version: "2006-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20061213/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20061213-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19802
 Beitritt der Schweiz notifiziert am 29. Mai 1980
 In Kraft getreten für die Schweiz am 29. Mai 1980
 
-(Stand am 28. Oktober 2003)
+(Stand am 13. Dezember 2006)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 in Anerkennung des Interesses, das die Nationen der Welt daran haben, den kommenden Generationen den grossen natürlichen Reichtum zu erhalten, den die Walbestände darstellen;
@@ -83,8 +83,8 @@ werden;
 Art. III
 1. Die vertragschliessenden Regierungen vereinbaren, eine Internationale Walfangkommission einzusetzen, bestehend aus je einem Mitglied jeder vertragschliessenden Regierung. Jedes Mitglied hat eine Stimme und kann von einem oder mehreren
 Sachverständigen und Beratern begleitet sein.
-2. Die Kommission wählt aus ihrer Mitte einen Präsidenten und einen Vizepräsidenten; sie gibt sich selbst eine Verfahrensordnung. Kommissionsentscheide werden
-mit einfacher Mehrheit der Stimmenden gefällt, ausgenommen Entscheidungen nach
+2. Die Kommission wählt aus ihrer Mitte einen Präsidenten und einen Vizepräsidenten; sie gibt sich selbst eine Verfahrensordnung. Kommissionsentscheide werden mit
+einfacher Mehrheit der Stimmenden gefällt, ausgenommen Entscheidungen nach
 Artikel V, welche die Dreiviertelsmehrheit der Stimmenden erfordern. Die Verfahrensordnung kann Entscheide vorsehen, die nicht an den Kommissionssitzungen
 gefällt werden.
 3. Die Kommission ernennt ihren eigenen Sekretär und ihr Personal.
@@ -345,55 +345,52 @@ Originaltext ist beim Bundesamt für Veterinärwesen, 3000 Bern 6, erhältlich (
 
 Regelung des Walfangs – Internat. Übereink.
 
-Geltungsbereich des Übereinkommens am 29. Juli 2003
+Geltungsbereich des Übereinkommens am 13. Dezember 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Antigua und Barbuda
-Argentinien
-Australien
+Argentinien**
+Australien**
 Benin
-Brasilien
-Chile*
-China
+Brasilien**
+Chile* **
+China*
 Hongkong
 Costa Rica
 Dänemark
-Deutschland*
+Deutschland**
 Dominica
 Finnland
-Frankreich
+Frankreich**
 Gabun
 Grenada
 Guinea
 Indien
 Irland
 Island*
+Italien**
 Japan
 Kenia
 Korea (Süd-)
 Marokko
-Mexiko
-Monaco
+Mauretanien
+Mexiko**
+Monaco**
 Mongolei
-Neuseeland
-Niederlande*
+Neuseeland**
+Niederlande**
 Aruba
 Niederländische Antillen
-Norwegen
+Norwegen**
 Oman
 Österreich
 Palau
 Panama
-Peru*
+Peru* **
 Portugal
-Russland
-Salomoninseln
-San Marino**
-Schweden
-Schweiz
 
 21. Juli
 18. Mai
@@ -415,10 +412,12 @@ Schweiz
 9. März
 2. Januar
 10. Oktober
+12. Februar
 21. April
 2. Dezember
 29. Dezember
 12. Februar
+23. Dezember
 30. Juni
 15. März
 16. Mai
@@ -433,11 +432,8 @@ Schweiz
 12. Juni
 18. Juni
 14. Mai
-11. September
-10. Mai
-16. April
-15. Juni
-29. Mai
+
+6
 
 In-Kraft-Treten
 
@@ -461,10 +457,12 @@ In-Kraft-Treten
 1981 B
 1985 B
 2002 B
+1998 B
 1951 B
 1981 B
 1978 B
 2001 B
+2003 B
 1949 B
 1982 B
 2002
@@ -479,11 +477,6 @@ In-Kraft-Treten
 2001
 1979
 2002
-1948
-1993 B
-2002 B
-1979 B
-1980 B
 
 21. Juli
 18. Mai
@@ -505,10 +498,12 @@ In-Kraft-Treten
 9. März
 2. Januar
 10. Oktober
+12. Februar
 21. April
 2. Dezember
 29. Dezember
 12. Februar
+23. Dezember
 30. Juni
 15. März
 16. Mai
@@ -523,11 +518,6 @@ In-Kraft-Treten
 12. Juni
 18. Juni
 14. Mai
-10. November
-10. Mai
-16. April
-15. Juni
-29. Mai
 
 1982
 1960
@@ -549,10 +539,12 @@ In-Kraft-Treten
 1981
 1985
 2002
+2002
 1951
 1981
 1978
 2001
+2003
 1949
 1982
 2002
@@ -567,11 +559,10 @@ In-Kraft-Treten
 2001
 1979
 2002
-1948
-1993
-2002
-1979
-1980
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv/index_t.html).
+
 9
 
 0.922.74
@@ -583,9 +574,19 @@ Jagd
 Ratifikation
 Beitritt (B)
 
+Russland
+11. September
+Salomoninseln
+10. Mai
+16. April
+San Marino**
+Schweden**
+15. Juni
+Schweiz
+29. Mai
 Senegal
 15. Juli
-Spanien
+Spanien**
 6. Juli
 St. Kitts und Nevis
 24. Juni
@@ -594,13 +595,20 @@ St. Lucia
 St. Vincent und die Grenadinen 22. Juli
 Südafrika
 5. Mai
-Vereinigtes Königreich
+Vereinigtes Königreich* **
 17. Juni
-Vereinigte Staaten
+Vereinigte Staaten**
 18. Juli
+* Vorbehalte und Erklärungen siehe hiernach.
+** Einwendungen siehe hiernach.
 
 In-Kraft-Treten
 
+1948
+1993 B
+2002 B
+1979 B
+1980 B
 1982 B
 1979 B
 1992 B
@@ -610,6 +618,11 @@ In-Kraft-Treten
 1947
 1947
 
+10. November
+10. Mai
+16. April
+15. Juni
+29. Mai
 15. Juli
 6. Juli
 24. Juni
@@ -619,6 +632,11 @@ In-Kraft-Treten
 10. November
 10. November
 
+1948
+1993
+2002
+1979
+1980
 1982
 1979
 1992
@@ -628,12 +646,8 @@ In-Kraft-Treten
 1948
 1948
 
-* Vorbehalte und Erklärungen siehe hiernach.
-** Einwendungen siehe hiernach.
-
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-englischen Texte können auf der Internet-Seite der US Treaties:
-http://www.state.gov/s/l/c8455.htm eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 
 10
