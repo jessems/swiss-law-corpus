@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.500"
 title: "Verordnung über Gebühren im Bestattungswesen"
 lang: "de"
-version: "2004-12-19"
-source: "https://www.lexfind.ch/tolv/12281/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/12282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3084"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ SG 390.100.
 SG 153.800.
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 390.500
 
@@ -71,21 +71,31 @@ den von ihnen ermächtigten nachgeordneten Verwaltungseinheiten
 festgesetzt.
 2
 Gegen Gebührenverfügungen nachgeordneter Verwaltungseinheiten kann bei der zuständigen Amtsleitung Einsprache erhoben werden.
-5. Fälligkeit, Verzugszins
-§ 6. Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
+5. Fälligkeit, Verzugszins, Mahngebühren
+§ 6.3) Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von fünf Prozent erhoben werden.
 3
-Für die erste Mahnung kann eine Gebühr von Fr. 30.– erhoben werden, für jede weitere Mahnung eine Gebühr von Fr. 50.–.
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3) Die
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.4) Die
 Gebührenordnung zur Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 8. September 1987 ist aufgehoben.
 
 3)
 
-2
-
+§ 6: Titel sowie Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit
+14. 12. 2006); Abs. 4 beigefügt durch denselben RRB.
+4)
 Wirksam seit 19. 12. 2004.
+
+2
 
 390.500
 
@@ -162,7 +172,7 @@ Fr. 115.–
 Fr. 115.–
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 390.500
 
@@ -261,7 +271,7 @@ Fr. 2353.–
 Fr. 2353.–
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 390.500
 
@@ -293,7 +303,6 @@ Abt. 12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 h) Gottesacker Wolf
 Kategorie A . . . . . . . . . . . . . . . . . . . . . . . .
 Kategorie B . . . . . . . . . . . . . . . . . . . . . . . . .
-2
 
 Fr. 54.–
 Fr. 69.–
@@ -339,6 +348,7 @@ Fr. 173.–
 Fr. 484.–
 Fr. 416.–
 
+2
 Das Entgelt für den Unterhalt und die Bepflanzung besonderer
 Grabstätten wird aufgrund der Grabausmasse im Einzelfall berechnet
 und vertraglich festgelegt.
@@ -390,4 +400,4 @@ und beträgt im Minimum Fr. 12.– und im Maximum Fr. 40.– pro Quadratmeter un
 Grünflächenanteils.
 
 7
-1. 1. 2005 69
+1. 1. 2007 75
