@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "561.150"
 title: "Verordnung über die Durchführung von Lottoveranstaltungen im Kanton Basel-Stadt"
 lang: "de"
-version: "1989-07-30"
-source: "https://www.lexfind.ch/tolv/18666/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/18669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4357"
 format: "pdf"
 ---
@@ -47,9 +47,7 @@ SG 561.100.
 2)
 
 1
-1. 5. 1998
-
-49
+1. 10. 2008 80
 
 561.150
 
@@ -97,7 +95,7 @@ entrichten oder Sicherstellung zu leisten.
 § 2 Abs. 1: Siehe Fussnote 3.
 § 3: Siehe Fussnote 3.
 § 3 Abs. 1: Die Kantonale Fleischschauverordnung ist aufgehoben. Massgebend ist jetzt die VV zum BG über Lebensmittel und Gebrauchsgegenstände
-vom 12. 3. 1996 (SG 351.100).
+vom 8. 7. 2008 (SG 351.100).
 7)
 § 4 Abs. 4: Siehe Fussnote 3.
 5)
@@ -116,6 +114,9 @@ der Veranstalter eine vollständige Abrechnung mit den amtlichen Abrechnungsform
 Wird die Gebühr nach erfolgter Mahnung innert zehn Tagen nicht
 bezahlt, so wird dem Veranstalter in den darauffolgenden zwei Jahren
 keine Bewilligung mehr erteilt.
+3
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz8).
 Durchführung von Lottoveranstaltungen
 § 7. Die Durchführung von Lottoveranstaltungen ist nur in der Zeit
 vom 1. Oktober bis 31. März gestattet, und zwar innerhalb der gesetzlichen Öffnungszeiten der Wirtschaften. An den Weihnachtstagen, an
@@ -137,23 +138,30 @@ Ankündigung einer Lottoveranstaltung
 Lärmimmissionen
 § 9. Durch den Veranstalter und den Wirt sind geeignete Massnahmen zu treffen, um Lärmimmissionen vor, während und nach dem Anlass in einem zumutbaren Rahmen zu halten. Bei Eingang berechtigter
 Klagen können weitere Bewilligungen verweigert werden.
-Strafbestimmungen
-§ 10. Die für die Durchführung verantwortlichen Funktionäre, welche die Bestimmungen des Bundesgesetzes vom 8. Juni 1923 betreffend
-die Lotterien und die gewerbsmässigen Wetten und die Vorschriften
-dieses Reglements oder allfällige weitere Bewilligungsauflagen verletzen, werden, gestützt auf Art. 292 StGB, mit Haft oder Busse bestraft.
+
+8)
+
+§ 6 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 3
-1. 5. 1998
-
-49
+1. 10. 2008 80
 
 561.150
 
 Lotterien / Kollekten
 
+Strafbestimmungen
+§ 10. Die für die Durchführung verantwortlichen Funktionäre, welche die Bestimmungen des Bundesgesetzes vom 8. Juni 1923 betreffend
+die Lotterien und die gewerbsmässigen Wetten und die Vorschriften
+dieses Reglements oder allfällige weitere Bewilligungsauflagen verletzen, werden, gestützt auf Art. 292 StGB, mit Haft oder Busse bestraft.
 Zuständige Behörde
-§ 11. Der Vollzug dieser Verordnung obliegt dem Polizei- und Militärdepartement.
+§ 11. Der Vollzug dieser Verordnung obliegt dem Sicherheitsdepartement9).
 Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
 Wirksamkeit.
 
+9)
+
 4
+
+§ 11: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
+14. 9. 2004 (wirksam seit 1. 1. 2005).
