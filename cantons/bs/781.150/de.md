@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "781.150"
 title: "Verordnung über die Gebühren des Lufthygieneamtes beider Basel"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/16757/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/16760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3874"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Abs. 3, 5 und 6 in der Fassung des RRB vom 1. 2. 2000 (wirksam seit 6. 2. 2000).
 3)
 
 1
-1. 10. 2004 68
+1. 1. 2007 75
 
 781.150
 
@@ -111,12 +111,18 @@ Lufthygieneamt beider Basel: Gebührenverordnung
 781.150
 
 Zahlungsfrist, Verzugszins, Mahngebühren
-§ 3. Die Zahlungsfrist beträgt 30 Tage nach Zustellung der Rechnung, auch wenn die Gebühren erst später festgesetzt werden.
+§ 3.6) Die Zahlungsfrist beträgt 30 Tage nach Zustellung der Rechnung, auch wenn die Gebühren erst später festgesetzt werden.
 2
-Bei verspäteter Zahlung ist ein Verzugszins zu entrichten. Die Höhe
-richtet sich nach dem für Steuerschulden geltenden Zinssatz.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
 3
-Die Mahngebühr beträgt je Fr. 40.– für die erste und die zweite Mahnung.6)
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je CHF 40
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . CHF 50
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 Andere Tarife
 § 4.7) Die Gebühren für die Bekanntgabe von Daten richten sich nach
 dem Gebührentarif des Kantons Basel-Landschaft.
@@ -128,10 +134,11 @@ der zusätzliche Aufwand gemäss § 2 Abs. 1 in Rechnung gestellt werden.
 Diese Verordnung ist zu publizieren; sie wird am 1. März 1996 wirksam.
 
 6)
-7)
 
-§ 3 Abs. 3 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 10. 2004).
+§ 3: Abs. 2 und 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006); Abs. 4 beige,fügt durch denselben RRB.
+7)
 § 4 in der Fassung des RRB vom 21. 9. 2004 (wirksam seit 1. 10. 2004).
 
 3
-1. 10. 2004 68
+1. 1. 2007 75
