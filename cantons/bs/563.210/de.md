@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.210"
 title: "Verordnung zum Taxigesetz"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/17765/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/17767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4123"
 format: "pdf"
 ---
@@ -23,14 +23,13 @@ Vollzugsbehörden
 § 1. Die Verkehrsabteilung der Kantonspolizei wird mit dem Vollzug
 des Taxigesetzes (TG) und dessen Ausführungsbestimmungen beauftragt, soweit nicht ausdrücklich eine andere Behörde bestimmt wird.
 2
-Das Polizei- und Militärdepartement stellt dem Regierungsrat Anträge bezüglich der Mitglieder Taxifachkommission gemäss § 14 TG
-und erlässt die Tarifordnung gemäss § 16 TG sowie das Prüfungsreglement gemäss § 12 Abs. 1 TG.
+Das Sicherheitsdepartement2) stellt dem Regierungsrat Anträge bezüglich der Mitglieder Taxifachkommission gemäss § 14 TG und erlässt
+die Tarifordnung gemäss § 16 TG sowie das Prüfungsreglement gemäss
+§ 12 Abs. 1 TG.
 Rekursinstanz
 § 2. Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
-kann an das Polizei- und Militärdepartement rekurriert werden. Im
-übrigen gelten die Bestimmungen von § 41ff. des Gesetzes betreffend
-die Organisation des Regierungsrates und der Verwaltung des Kantons
-Basel- Stadt vom 22. April 1976.
+kann an das Sicherheitsdepartement3) rekurriert werden. Im übrigen
+gelten die Bestimmungen von § 41ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt vom 22. April 1976.
 Taxifachkommission
 § 3. Die Taxifachkommission ist beschlussfähig, wenn wenigstens
 vier Mitglieder oder Ersatzmitglieder anwesend sind. Für Beschlüsse,
@@ -48,11 +47,15 @@ Taxifachkommission wenigstens alle sechs Monate einmal.
 1)
 
 SG 563.200.
+§ 1 Abs. 2: Umbenennung «Polizei- und Militärdepartement des Kantons
+Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
+RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
+3)
+§ 2: Siehe Fussnote 2.
+2)
 
 1
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 563.210
 
@@ -69,8 +72,8 @@ Gesamthöhe eines Viertels des durch den Taxibetrieb voraussichtlich
 erzielbaren Jahresumsatzes offen sind.
 3
 Die Zusicherung einer Bewilligungserteilung gemäss § 10 Abs. 2 des
-Gesetzes ist in der Regel auf sechs Monate zu befristen. Können die
-Bewilligungsvoraussetzungen nicht innerhalb dieser Frist erfüllt werden, so ist die Bewilligung zu verweigern.
+Gesetzes ist in der Regel auf sechs Monate zu befristen. Können die Bewilligungsvoraussetzungen nicht innerhalb dieser Frist erfüllt werden,
+so ist die Bewilligung zu verweigern.
 Personelle Gültigkeit
 § 5. Die Taxihalterbewilligung ist persönlich und nicht übertragbar.
 Die Verkehrsabteilung kann einer Bewilligungsübertragung ausnahmsweise zustimmen, insbesondere wenn der Taxibetrieb von einem
@@ -120,7 +123,7 @@ Anforderungen
 Zur Erfüllung ihrer Aufgabe muss eine Einsatzzentrale
 a) über insgesamt mindestens zwanzig eigene oder angeschlossene
 Fahrzeuge verfügen;
-b) sicherstellen, dass jederzeit genügend Taxis im Einsatz sind;2)
+b) sicherstellen, dass jederzeit genügend Taxis im Einsatz sind;4)
 c) bei weniger als fünfzig Fahrzeugen Personaleinsatzpläne führen;
 d) über eine Sprech- oder Datenfunkanlage verfügen, die es ermöglicht, Fahraufträge unverzüglich an die im Einsatz stehenden Taxis
 weiter zu leiten. Die Behörde kann andere, gleichwertige technische Kommunikationsmittel bewilligen.
@@ -132,14 +135,12 @@ baselstädtische Taxigewerbe als massgeblich bezeichneten Gesamtarbeitsvertrag v
 mindestens gleichwertigen, in Basel geltenden Gesamtarbeitsvertrag
 als Verbandsfirma oder als Nebenvertragskontrahentin.
 
-2)
+4)
 
 § 9 Abs. 2 lit. b redaktionell berichtigt.
 
 3
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 563.210
 
@@ -179,16 +180,20 @@ Die Prüfung kann von Fachleuten sowohl aus der Verwaltung als auch
 aus dem Gewerbe abgenommen werden.
 4
 Die weiteren Einzelheiten betreffend Prüfungsanforderungen sowie
-die Durchführung der Prüfung werden in einem vom Polizei- und Militärdepartement zu erlassenden Prüfungsreglement geregelt.
-Erscheinungsbild der Chauffeusen und Chauffeure
-§ 14. Chauffeusen und Chauffeure verrichten den Fahrdienst ordentlich gekleidet und bemühen sich ganz allgemein um ein sauberes Erscheinungsbild.
+die Durchführung der Prüfung werden in einem vom Sicherheitsdepartement5) zu erlassenden Prüfungsreglement geregelt.
+
+5)
 
 4
+
+§ 13 Abs. 4: Siehe Fussnote 2.
 
 Taxiverordnung
 
 563.210
 
+Erscheinungsbild der Chauffeusen und Chauffeure
+§ 14. Chauffeusen und Chauffeure verrichten den Fahrdienst ordentlich gekleidet und bemühen sich ganz allgemein um ein sauberes Erscheinungsbild.
 Namensschild
 § 15. Chauffeusen und Chauffeure im Fahrdienst haben ein behördlich genehmigtes, gut lesbares Namensschild zu tragen, das wenigstens
 folgende Angaben enthält:
@@ -218,19 +223,18 @@ Unzulässige Kundenanwerbung
 § 18. Das Publikum darf nicht durch Zurufe oder auf ähnliche Weise
 angelockt werden. Ebenso ist das «Wischen», das nur der Kundenanwerbung dienende Befahren der Strassen ohne bestimmtes Fahrziel,
 verboten.
-Anderweitige Fahrzeugverwendung
-§ 19. Wird ein Taxi für andere als Taxifahrten, zum Beispiel Privatfahrten, verwendet, so ist das Dachtransparent entweder zu entfernen
-oder zuzudecken. Bei vorübergehender Nichtverwendung, wie bei
-Ruhe- und Essenspausen, ist das Taxi durch ein Schild «Ausser Betrieb» deutlich zu kennzeichnen.
 
 5
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 563.210
 
 Dienstleistungsgewerbe
+
+Anderweitige Fahrzeugverwendung
+§ 19. Wird ein Taxi für andere als Taxifahrten, zum Beispiel Privatfahrten, verwendet, so ist das Dachtransparent entweder zu entfernen
+oder zuzudecken. Bei vorübergehender Nichtverwendung, wie bei
+Ruhe- und Essenspausen, ist das Taxi durch ein Schild «Ausser Betrieb» deutlich zu kennzeichnen.
 
 vii. taxifahrzeuge
 Allgemeine Anforderungen
@@ -253,6 +257,13 @@ Beginn der Dämmerung ist dieses zum Angebot von Fahrten zu beleuchten. Die Bele
 Das Dachtransparent ist von maisgelber Farbe, die beleuchtete Fläche misst in der Projektion nach vorne und nach hinten je 5,5 dm2
 ±1 dm2 und hat neben der von der Behörde abzugebenden amtlichen
 Bewilligungsnummer ausschliesslich das in schwarzen, 8 bis 10 cm grossen lateinischen Lettern geschriebene Wort «TAXI» zu enthalten.
+
+6
+
+Taxiverordnung
+
+563.210
+
 Taxiuhr
 § 23. Jedes Taxi ist mit einer elektrischen oder elektronischen Taxiuhr auszurüsten.
 2
@@ -263,13 +274,8 @@ Sowohl Halterinnen und Halter als auch Chauffeusen und Chauffeure von Taxis habe
 Ausser den in Abs. 2 genannten Betrieben ist es verboten, die Taxiuhr
 zu öffnen oder auf den Mechanismus anderweitig einzuwirken.
 4
-Weitere Einzelheiten werden in der vom Polizei- und Militärdepartement erlassenen Tarifordnung geregelt.
-
-6
-
-Taxiverordnung
-
-563.210
+Weitere Einzelheiten werden in der vom Sicherheitsdepartement6)
+erlassenen Tarifordnung geregelt.
 
 viii. gebühren
 Für Taxihalterbewilligungen
@@ -288,12 +294,27 @@ Für Gesellschaftswagenbewilligungen
 a) Gesellschaftswagen mit bis zu 15 Sitzplätzen
 Fr. 225.–
 b) Gesellschaftswagen mit mehr als 15 Sitzplätzen Fr. 450.–
+
+6)
+
+§ 23 Abs. 4: Siehe Fussnote 2.
+
+7
+1. 1. 2007 75
+
+563.210
+
+Dienstleistungsgewerbe
+
 Gebührenerhebung
 § 27. Die Gebühren für die Taxihalter- und Gesellschaftswagenbewilligungen sind für ein Kalenderjahr im voraus zu entrichten; wird der
 Betrieb vor dem 1. Juli aufgegeben oder nach dem 30. Juni aufgenommen, so ist nur die Hälfte der Gebühr zu entrichten.
 2
 Die Gebühren und deren Erhebung für eidgenössisch oder kantonal
 konzessionierte Gesellschaftswagen werden im Rahmen des Konzessionsverfahrens geregelt.
+3
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz7).
 
 ix. übergangs- und schlussbestimmungen
 Übergangsbestimmungen
@@ -304,16 +325,6 @@ Kanton Basel-Stadt vom 30. Juni 1972 behandelt.
 Taxichauffeusen und -chauffeure, die schon vor der Wirksamkeit dieser Verordnung diesen Beruf ausgeübt haben, aber nicht von Gesetzes
 wegen vom Absolvieren der Taxichauffeurprüfung befreit sind, haben
 diese innert einem Jahr abzulegen.
-
-7
-1. 5. 1998
-
-49
-
-563.210
-
-Dienstleistungsgewerbe
-
 Aufhebung bisherigen Rechts
 § 29. Die Verordnung vom 9. April 1973 zum Gesetz betreffend den
 Betrieb von Taxis und Gesellschaftswagen im Kanton Basel-Stadt vom
@@ -322,4 +333,8 @@ das Taxiwesen vom 13. Februar 1973 werden aufgehoben.
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 1997
 wirksam.
 
+7)
+
 8
+
+§ 27 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
