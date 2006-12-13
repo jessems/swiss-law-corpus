@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.160"
 title: "Verordnung über Abfallgebühren"
 lang: "de"
-version: "2005-12-04"
-source: "https://www.lexfind.ch/tolv/17841/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/17845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ durch denselben RRB wurde der bisherige § 5 zu § 6.
 3)
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 786.160
 
@@ -176,7 +176,7 @@ Die Kriterien für die Einordnung in die Tarifstufe III oder IV werden zusammen 
 das Zulassungsverfahren einfliessen. (Fussnote ist Bestandteil des Erlasses.)
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 786.160
 
@@ -223,22 +223,25 @@ Abfallgebühren: V
 786.160
 
 v. mahngebühren16)
-§ 8.16) Das Tiefbauamt ist berechtigt, für nicht rechtzeitig bezahlte
-Rechnungen Mahngebühren und Umtriebsgebühren für Inkassomassnahmen zu erheben.
+§ 8.16) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+3
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
 Diese betragen:
-a) Erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-gratis
-b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . . je Fr. 20.–
-c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . .
-Fr. 50.–
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
-Vorbehalten bleibt die Einforderung von Verzugszinsen und weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
 
 16)
 
 Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
-2003).
+2003); § 8 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
