@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.910"
 title: "Verordnung zum Allmendgebührengesetz"
 lang: "de"
-version: "2005-08-28"
-source: "https://www.lexfind.ch/tolv/17037/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/17039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3924"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ die Gebühren für Verkäufe um 50% erhöht.
 SG 724.900.
 
 1
-1. 10. 2005 71
+1. 1. 2007 75
 
 724.910
 
@@ -148,23 +148,25 @@ Baudepartement anerkannten Honoraransätze für Ingenieur- und Architekturauftr�
 das Entgelt durch Verfügung fest.
 
 3
-1. 10. 2005 71
+1. 1. 2007 75
 
 724.910
 
 Allmend
 
-f. mahngebühren2)
-§ 9.2) Das Tiefbauamt ist berechtigt, für nicht rechtzeitig bezahlte
-Rechnungen Mahngebühren und Umtriebsgebühren für Inkassomassnahmen zu erheben.
+f. verzugszins, mahngebühren2)
+§ 9.2) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+3
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
 Diese betragen:
-a) Erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-gratis
-b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . . je Fr. 20.–
-c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . .
-Fr. 50.–
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
-Vorbehalten bleibt die Einforderung von Verzugszinsen und weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 
 g. kautionen3)
 § 10.3) Bei Anlässen können Kautionen zur Sicherstellung von Schadenersatzansprüchen, Aufwendungen für Reinigungen und dergleichen verlangt werden. Die Kautionen müssen vor Beginn der Veranstaltung geleistet werden.
@@ -174,7 +176,9 @@ Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Ver
 2)
 
 Abschn. F mit § 9 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
-2003); dadurch wurde der bisherige Abschn. F mit § 9 zu Abschn. G mit § 10.
+2003); dadurch wurde der bisherige Abschn. F mit § 9 zu Abschn. G mit § 10;
+Titel sowie § 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
 3)
 Abschn. G und § 10: Siehe Fussnote 2.
 
