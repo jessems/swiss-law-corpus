@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.700"
 title: "Verordnung über die Gebühren des Amtes für Umwelt und Energie"
 lang: "de"
-version: "2002-01-27"
-source: "https://www.lexfind.ch/tolv/14096/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/14100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3397"
 format: "pdf"
 ---
@@ -47,28 +47,38 @@ Für Arbeiten zwischen 20 Uhr und 6 Uhr sowie an Samstagen, Sonnund Feiertagen w
 SG 153.800.
 
 1
-1. 5. 2002 61
+1. 1. 2007 75
 
 780.700
 
 Umweltschutz
 
-6. Fälligkeit, Verzugszins
-§ 6. Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
+6. Fälligkeit, Verzugszins, Mahngebühren 2)
+§ 6.2) Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
 3
-Für die erste Mahnung kann eine Gebühr von Fr. 30.– erhoben werden, für jede weitere Mahnung eine Gebühr von Fr. 50.–.
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.2) Die
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3) Die
 Verordnung über die Gebühren des Gewässerschutzamtes vom 29. Mai
 1996 ist aufgehoben.
 
 2)
 
-2
-
+§ 6: Titel sowie Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit
+14. 12. 2006); Abs. 4 beigrfügt durch denselben RRB.
+3)
 Wirksam seit 27. 1. 2002.
+
+2
 
 Gebühren des AUE: V
 
@@ -99,7 +109,7 @@ Umweltverträglichkeitsberichts (einschliesslich Voruntersuchung
 mit Pflichtenheft und andere Eingaben) nach Zeitaufwand berechnet und von der verfahrensleitenden Behörde erhoben.
 
 3
-1. 5. 2002 61
+1. 1. 2007 75
 
 780.700
 
@@ -192,7 +202,7 @@ c) Bewilligung von besonders lärmintensiven Arbeiten.
 Gewährung von Erleichterungen beträgt je nach Aufwand: . . . . . . . . . . . . . Fr. 100.– bis Fr. 1000.–
 
 5
-1. 5. 2002 61
+1. 1. 2007 75
 
 780.700
 
@@ -262,7 +272,7 @@ erhoben.
 Die Gebühr für die Benutzung von öffentlichen Tax-WCs und selbstreinigenden WC-Kabinen beträgt: . . . . . . . Fr. –.50
 
 7
-1. 5. 2002 61
+1. 1. 2007 75
 
 780.700
 
@@ -350,4 +360,4 @@ Kranwagen und Spezialfahrzeuge . Fr. 1.15 pro km
 – Transport, Montage/Demontage . . nach Aufwand
 
 9
-1. 5. 2002 61
+1. 1. 2007 75
