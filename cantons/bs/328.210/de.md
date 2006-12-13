@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "328.210"
 title: "Verordnung zum Gesetz betreffend die öffentliche Zahnpflege"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/14385/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/14389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3447"
 format: "pdf"
 ---
@@ -44,16 +44,19 @@ gesetzlichen Auftrages, insbesondere in der Tarifgestaltung, frei.
 SG 328.200.
 
 1
-1. 1. 2002 60
+1. 1. 2007 75
 
 328.210
 
 Zahnhygiene
 
 Kommission für Zahnpflege
-§ 3. Die vom Regierungsrat auf seine Amtsdauer gewählte Kommission steht dem Sanitätsdepartement für Fragen der öffentlichen Zahnpflege zur Verfügung. Sie ist namentlich bei der Erarbeitung von gesetzlichen Bestimmungen betreffend die öffentliche Zahnpflege anzuhören. Sie hat weiter zur Aufgabe, Wünsche und Anregungen zur Optimierung der sozialen Zahnpflege zuhanden der Klinikdirektion und
-des Sanitätsdepartementes zu formulieren und entsprechend Antrag
-zu stellen.
+§ 3. Die vom Regierungsrat auf seine Amtsdauer gewählte Kommission steht dem Gesundheitsdepartement2) für Fragen der öffentlichen
+Zahnpflege zur Verfügung. Sie ist namentlich bei der Erarbeitung von
+gesetzlichen Bestimmungen betreffend die öffentliche Zahnpflege anzuhören. Sie hat weiter zur Aufgabe, Wünsche und Anregungen zur
+Optimierung der sozialen Zahnpflege zuhanden der Klinikdirektion
+und des Gesundheitsdepartementes2) zu formulieren und entsprechend
+Antrag zu stellen.
 2
 Die Kommission setzt sich zusammen aus je zwei Vertreterinnen
 oder Vertretern der Basler Zahnärzteschaft, der Basler Schulen und
@@ -70,7 +73,12 @@ in Verträgen mit Drittzahlern nicht andere Taxen vereinbart sind.
 Die Rechnungsstellung erfolgt für Kantonseinwohnerinnen und -einwohner und für Kinder, die oder deren Eltern beziehungsweise Erziehungsberechtigten in der Stadt Basel wohnen, zum jeweils geltenden
 UVG-Taxpunktwert.
 
+2)
+
 2
+
+§ 3: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
+(wirksam seit 1. 7. 2005).
 
 Zahnpflege: V
 
@@ -121,7 +129,7 @@ Für die Gewährung von Reduktionen ist vor Behandlungsbeginn der
 Nachweis der entsprechenden Gruppenzugehörigkeit zu erbringen.
 
 3
-1. 1. 2002 60
+1. 1. 2007 75
 
 328.210
 
@@ -175,14 +183,8 @@ stellen.
 2
 Die Direktion ist berechtigt, Anzahlungen zu verlangen.
 3
-Sie ist berechtigt, für nicht rechtzeitig bezahlte Rechnungen Mahngebühren und Umtriebsgebühren für Inkassomassnahmen zu erheben.
-Diese betragen:
-a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
-b) Mahngebühr bei zweiter Mahnung . . . . . . . . . . . . . . . . . Fr. 10.–
-c) Mahngebühr bei dritter Mahnung . . . . . . . . . . . . . . . . . . Fr. 30.–
-d) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
-Vorbehalten bleibt die Einforderung weiterer Gebühren und Zinsen
-im Zusammenhang mit Betreibungsverfahren.
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz.3)
 Härtefälle
 § 11. Der Direktorin oder dem Direktor steht das Recht zu, in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlass zu gewähren.
 2
@@ -200,8 +202,12 @@ Zähne im neunten Altersjahr;
 d) Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
 e) zwei Bissflügelaufnahmen bis zur Schulentlassung.
 
+3)
+
+§ 10 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+
 5
-1. 1. 2002 60
+1. 1. 2007 75
 
 328.210
 
@@ -264,11 +270,11 @@ Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung)
 vom 1. Februar 1994 aufgehoben
 2
 Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit der Änderung des Zahnpflegegesetzes vom 5. Dezember 2001 am 1. Januar
-2002 wirksam.2)
+2002 wirksam.4)
 
-2)
+4)
 
 Publiziert am 26. 1. 2002.
 
 7
-1. 1. 2002 60
+1. 1. 2007 75
