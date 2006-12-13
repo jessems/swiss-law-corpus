@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "912.510"
 title: "Verordnung zum Gesetz über die Fischerei im Kanton Basel-Stadt"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/10298/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/10302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2798"
 format: "pdf"
 ---
@@ -22,10 +22,9 @@ beschliesst:
 Die Verordnung zum Gesetz über die Fischerei im Kanton BaselStadt (Fischereiverordnung) vom 1. März 1994 wird total revidiert:
 
 i. aufsichtsorgane
-Polizei- und Militärdepartement
+Sicherheitsdepartement5)
 § 1. Die Aufsicht über die Fischerei im Kanton Basel-Stadt obliegt
-dem Polizei- und Militärdepartement, das diese Aufgabe im Sinn von
-§ 2 delegiert.
+dem Sicherheitsdepartement5), das diese Aufgabe im Sinn von § 2 delegiert.
 Fischereiaufsicht
 § 2. Die unmittelbare Aufsicht über die Fischerei übt die Fischereiaufsicht aus.
 2
@@ -36,12 +35,6 @@ Mit der Aufsicht über die Fischerei sind ausserdem die Kantonspolizei sowie das
 Beizug der Fischereiberechtigten
 § 3. Zur Abklärung grundsätzlicher Fischereifragen zieht die Fischereiaufsicht Beauftragte der Fischereiberechtigten zu.
 
-ii. fischereirecht
-Systeme
-§ 4. Die Verleihung der Fischereirechte erfolgt im Kanton BaselStadt nach folgenden Systemen:
-– für den Rhein: Patentsystem;
-– für die Wiese und ihre Nebenkanäle sowie für die Birs: Pachtsystem.
-
 1)
 
 Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 9. 5. 2003.
@@ -50,15 +43,24 @@ SR 923.0.
 SR 923.01.
 4)
 SG 912.500.
+5)
+§ 1 und Titel: Umbenennung «Polizei- und Militärdepartement des Kantons
+Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch
+RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 2)
 
 1
-1. 5. 2003 64
+1. 1. 2007 75
 
 912.510
 
 Jagd und Fischerei
 
+ii. fischereirecht
+Systeme
+§ 4. Die Verleihung der Fischereirechte erfolgt im Kanton BaselStadt nach folgenden Systemen:
+– für den Rhein: Patentsystem;
+– für die Wiese und ihre Nebenkanäle sowie für die Birs: Pachtsystem.
 Fischerprüfung/Fischerkarten
 § 5. Den Fischfang im Kanton Basel-Stadt darf nur ausüben, wer eine
 entsprechende amtliche Fischerkarte besitzt und die Fischerprüfung
@@ -66,7 +68,7 @@ bestanden hat. Die Fischereiaufsicht kann Ausnahmebewilligungen erteilen. Person
 haben, sind von der Fischerprüfung befreit.
 2
 Die Fischerprüfung im Kanton Basel-Stadt wird von der Fischereiaufsicht abgenommen, die in Absprache mit den Fischereiberechtigten
-die Prüfungsmodalitäten in einem Reglement festlegt. Die Prüfungsgebühren werden durch das Polizei- und Militärdepartement festgelegt.
+die Prüfungsmodalitäten in einem Reglement festlegt. Die Prüfungsgebühren werden durch das Sicherheitsdepartement6) festgelegt.
 3
 Für die Anerkennung ausserkantonaler und ausländischer Fischerprüfungen ist die Fischereiaufsicht zuständig.
 4
@@ -90,6 +92,17 @@ und im Umkreis von 30 m davon mit Angel, Handbären, Reusen.
 Die Karte berechtigt ebenfalls zur Angelfischerei im Rhein, Stadtbann, vom Ufer aus. Inhaberinnen und Inhaber der Fischerkarte II
 können Besitzerinnen und Besitzern von Fischerkarten IV bis VI
 den Fischfang im Umkreis ihres Galgens erlauben.
+
+6)
+
+2
+
+§ 5 Abs. 2: Siehe Fussnote 5.
+
+Fischereiverordnung
+
+912.510
+
 d) Die drei nachgenannten Fischerkarten IV, V und VI berechtigen
 zur Angelfischerei im Rhein im Stadtbann vom Ufer aus, mit Ausnahme des linken Rheinufers zwischen Birsmündung und Eisenbahnbrücke sowie im Gebiet des Rheinhafens und der Schonstrecken.
 e) Fischerkarte IV, mit der Setzangel, Löffel, Spinner, künstlicher
@@ -97,13 +110,6 @@ Fliege, fliegender Angel mit natürlichem oder künstlichem Köder.
 f) Fischerkarte V, für Jugendliche ab dem 8. bis zum zurückgelegten
 14. Altersjahr, mit der fliegenden Angel und einem Haken; das
 Setzen ist verboten.
-
-2
-
-Fischereiverordnung
-
-912.510
-
 g) Fischerkarte VI (Tageskarte Rhein), mit Setzangel, Löffel, Spinner, künstlicher Fliege, fliegender Angel mit natürlichem oder
 künstlichem Köder
 h) Fischerkarte VII (Tageskarte), berechtigt zum Fischen in Wiese
@@ -130,9 +136,20 @@ durch den jeweiligen Pachtvertrag geregelt.
 Für die Wiese und die Birs im Stadtbann Basel dürfen höchstens je
 45 Fischerkarten ausgegeben werden.
 Verfahren
-§ 9. Das Polizei- und Militärdepartement bietet die Pacht vorerst zu
-einer vom Regierungsrat festgelegten Pauschale dem Kantonalen Fischerei-Verband Basel-Stadt oder allfälligen Rechtsnachfolgenden an.
-Schlägt der Verband die Pacht aus, kommen die Pachtgewässer zum öffentlichen Angebot.
+§ 9. Das Sicherheitsdepartement7) bietet die Pacht vorerst zu einer
+vom Regierungsrat festgelegten Pauschale dem Kantonalen FischereiVerband Basel-Stadt oder allfälligen Rechtsnachfolgenden an. Schlägt
+der Verband die Pacht aus, kommen die Pachtgewässer zum öffentlichen Angebot.
+
+7)
+
+§ 9: Siehe Fussnote 5.
+
+3
+1. 1. 2007 75
+
+912.510
+
+Jagd und Fischerei
 
 iv. ausübung der fischerei
 Allgemeines
@@ -140,14 +157,6 @@ Allgemeines
 2
 Vorbehalten bleiben Vereinbarungen in den Pachtverträgen bezüglich der Wiese und der Birs, soweit sie zwingendes Bundesrecht und
 kantonales Recht berücksichtigen.
-
-3
-1. 5. 2003 64
-
-912.510
-
-Jagd und Fischerei
-
 Ausweispflicht
 § 11. Jede Fischerin und jeder Fischer hat ihre bzw. seine Fischerkarte
 sowie einen amtlichen Ausweis beim Fischen auf sich zu tragen und den
@@ -179,7 +188,6 @@ Reusen
 § 14. Reusen sind an der Wasseroberfläche zu markieren und dürfen
 nicht länger als 24 Stunden im Wasser belassen werden (gilt nur für die
 Fischerkarte II).
-
 4
 
 912.510
@@ -223,7 +231,6 @@ Mindestmass
 Ist der Normalbestand des Aals wieder erreicht, kann sein Mindestmass, nach
 Absprache mit den Fischereiberechtigten, bis auf 50 cm erhöht werden.
 2
-
 Das Mindestmass der vorbezeichneten Fische bezieht sich auf die
 Länge, gemessen von der Kopfspitze bis zu den Spitzen der natürlich
 ausgebreiteten Schwanzflosse.
@@ -246,6 +253,7 @@ Strömer, Schneider, Bitterling, Groppe, Moderlieschen, Bachneunauge, Steinbeiss
 7
 Für nicht einheimische Krebsarten, insbesondere für den Amerikanischen Flusskrebs und für den Kamberkrebs, gelten während des ganzen
 Jahres in allen Gewässern weder Mindestmasse noch Schonzeiten.
+
 Nachtfischverbot
 § 16. Jegliche Nachtfischerei ist verboten. Als Nacht gilt die Zeit zwischen 23.00 bis 05.00 Uhr während der Sommerzeit und 22.00 bis
 06.00Uhr während der Winterzeit.
@@ -253,7 +261,7 @@ Nachtfischverbot
 Die Fischereiaufsicht kann Ausnahmen bewilligen.
 
 5
-1. 5. 2003 64
+1. 1. 2007 75
 
 912.510
 
@@ -337,7 +345,7 @@ Beitrag an die Bewirtschaftung
 die Verwendung dieses Betrages entscheidet die Fischereiaufsicht.
 
 7
-1. 5. 2003 64
+1. 1. 2007 75
 
 912.510
 
@@ -350,6 +358,8 @@ Gefischt werden darf nur mit der Setzangel oder mit der fliegenden
 Angel.
 3
 Die Fischereiaufsicht erhebt eine Gebühr von Fr. 10.– pro Tag und Fischerin bzw. Fischer.
+Verzugszins und Mahngebühren 8)
+§ 27a.8) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
 vi. besondere bestimmungen
 Galgen und Wehre
@@ -375,8 +385,12 @@ Gesuche für technische Eingriffe sind beim Tiefbauamt Basel-Stadt
 Die Fischereiaufsicht teilt ihren Entscheid samt Begründung der Bewilligungsinstanz schriftlich mit.
 4
 Das Bewilligungsverfahren bei technischen Eingriffen am Weilmühleteich in Riehen richtet sich nach Gemeinderecht.
+8)
 
 8
+
+§ 27a samt Titel eingefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
 
 Fischereiverordnung
 
@@ -398,8 +412,7 @@ vii. strafbestimmungen
 2
 Die Strafbestimmungen des Bundesgesetzes über die Fischerei bleiben vorbehalten.
 3
-Bei Zuwiderhandlungen im Sinn von Abs. 1 kann das Polizei- und Militärdepartement die Ausübung der Fischerei für eine Dauer bis zu fünf
-Jahren verbieten.
+Bei Zuwiderhandlungen im Sinn von Abs. 1 kann das Sicherheitsdepartement9) die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
 Rechtsmittel
 § 33. Gegen Verfügungen der Fischereiaufsicht kann an das Polizeiund Militärdepartement rekurriert werden. Im übrigen gelten die Bestimmungen von §§ 41ff. des Gesetzes betreffend die Organisation des
 Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
@@ -408,13 +421,15 @@ Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
 viii. schlussbestimmungen
 Diese Verordnung ist zu publizieren; sie wird unter Vorbehalt der
 Genehmigung durch das Eidgenössische Departement für Umwelt,
-Verkehr, Energie und Kommunikation per 1. Januar 2003 wirksam.5)
+Verkehr, Energie und Kommunikation per 1. Januar 2003 wirksam.10)
 Auf den gleichen Zeitpunkt hin wird die Verordnung zum Gesetz über
 die Fischerei im Kanton Basel-Stadt vom 1. März 1994 aufgehoben.
 
-5)
+9)
+10)
 
+§ 32 Abs. 3: Siehe Fussnote 5.
 Publiziert am 26. 3. 2003.
 
 9
-1. 5. 2003 64
+1. 1. 2007 75
