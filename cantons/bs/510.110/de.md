@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.110"
 title: "Verordnung betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2005-12-04"
-source: "https://www.lexfind.ch/tolv/180662/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/180665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32082"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Für Pikettdienstleistende können weitere Auflagen festgelegt werden.
 SG 510.100.
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 510.110
 
@@ -122,7 +122,7 @@ Publikation
 § 13. Kann die berechtigte Person nicht erreicht werden, wird die Abholungsaufforderung mit Androhung der Verwertungsfolge im Kantonsblatt publiziert.
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 510.110
 
@@ -190,8 +190,7 @@ iv. kostenersatz
 Gebühren und Aufwendungsersatz3)
 § 18.3) Die Kantonspolizei erhebt in der Regel die folgenden polizeilichen Gebühren:
 1. Abgabe von Adressen von Inhaberinnen oder Inhabern polizeilicher Bewilligungen: Fr. 1.– pro Adresse, mindestens aber Fr. 30.–;
-2. Mahnung bei nicht fristgerechter Bezahlung von Gebühren:
-Fr. 20.–;
+2. Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 3. – Bewilligungen für Filmvorführungen ausserhalb der ständigen
 Kinos: Fr. 30.– bis 400.–, je nach Aufwand;
 – Tagesmiete von Messeständen, Messetischen und sonstigem
@@ -208,23 +207,24 @@ nach Aufwand;
 Abs. 5 PolG): Fr. 300.– bis 500.–, je nach Aufwand;
 – Abklärung der Handlungsfähigkeit und des Leumunds (§ 63
 Abs. 1 PolG): pro Person Fr. 20.–;
-4. Erstellen des Alarmdispositives (§ 67 Abs. 2 Ziff. 4 PolG): Fr. 200.–
-bis 500.–, je nach Aufwand;
 
 3)
 
 § 18: Titel, Einleitungssatz, Abs. 1 Ziff. 7 und Abs. 3 in der Fassung des RRB
-vom 3. 8. 1999 (wirksam seit 8. 8. 1999); Abs. 1 Ziff. 8 (eingefügt durch RRB
+vom 3. 8. 1999 (wirksam seit 8. 8. 1999); Abs. 1 Ziff. 2 in der Fassung des RRB
+vom 5. 12. 2006 (wirksam seit 14. 12. 2006); Abs. 1 Ziff. 8 (eingefügt durch RRB
 vom 20. 11. 2001) in der Fassung des RRB vom 22. 11. 2005 (wirksam seit 4. 12.
 2005).
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
 
 510.110
 
 Polizei
 
+4. Erstellen des Alarmdispositives (§ 67 Abs. 2 Ziff. 4 PolG): Fr. 200.–
+bis 500.–, je nach Aufwand;
 5. Polizeiliche Einsätze, die durch einen Fehlalarm oder durch Missbrauch von öffentlichen Alarmeinrichtungen oder durch eigenes
 grobes Verschulden verursacht worden sind: Fr. 200.– bis 500.–;
 6. Beanspruchung polizeilicher Übermittlungseinrichtungen (Funk,
@@ -298,4 +298,4 @@ RRB vom 14. 9. 2004 (wirksam seit 1. 1. 2005).
 § 20: § 9 infolge staatsrechtlicher Beschwerde gleichzeitig mit § 33 des Polizeigesetzes auf den 1. 7. 1999 wirksam erklärt.
 
 7
-1. 1. 2006 72
+1. 1. 2007 75
