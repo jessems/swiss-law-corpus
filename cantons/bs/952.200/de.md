@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/16517/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/16518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -17,43 +17,46 @@ Verordnung über den Strassenverkehr
 Vom 7. Dezember 1964
 Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 19581) und
 gestützt auf § 2 des Polizeistrafgesetzes für den Kanton Basel-Stadt
-vom 23. September 18721a), in der Fassung vom 12. Dezember 1941,
+vom 23. September 18722), in der Fassung vom 12. Dezember 1941,
 sowie gestützt auf das Gesetz über die Verwaltungsgebühren vom
-31. März 19212), erlässt folgende Verordnung über den Strassenverkehr:
+31. März 19213), erlässt folgende Verordnung über den Strassenverkehr:
 
 I. Zuständigkeit
 Aufsicht und Vollzug
-§ 1. Das Sicherheitsdepartement2a) ist zuständig zur Aufsicht über
-den Strassenverkehr und für den Vollzug der entsprechenden Vorschriften, soweit im folgenden nichts anderes bestimmt wird.
+§ 1. Das Sicherheitsdepartement4) ist zuständig zur Aufsicht über den
+Strassenverkehr und für den Vollzug der entsprechenden Vorschriften,
+soweit im folgenden nichts anderes bestimmt wird.
 Die Verkehrsabteilung der Kantonspolizei
-§ 2. Das Sicherheitsdepartement2b) kann den Vollzug von Bestimmungen über den Strassenverkehr der Verkehrsabteilung der Kantonspolizei übertragen.
+§ 2. Das Sicherheitsdepartement5) kann den Vollzug von Bestimmungen über den Strassenverkehr der Verkehrsabteilung der Kantonspolizei übertragen.
 Erlass von Verkehrsanordnungen
 § 3. Die im Bundesgesetz über den Strassenverkehr vom 19. Dezember 1958 in Art. 3 vorgesehenen Fahrverbote, Verkehrsbeschränkungen, Verkehrsanordnungen und Massnahmen, durch welche örtlich
 oder zeitlich begrenzte Regelungen des Strassenverkehrs getroffen
 werden, erlässt für das Stadtgebiet und für die Kantonsstrassen in den
-Landgemeinden das Sicherheitsdepartement2c). In den Landgemeinden
+Landgemeinden das Sicherheitsdepartement6). In den Landgemeinden
 ist für die Gemeindestrassen die Gemeinde zu solchen Anordnungen
-befugt; sie bedürfen der Genehmigung des Sicherheitsdepartements.2c)
+befugt; sie bedürfen der Genehmigung des Sicherheitsdepartements.6)
 
 1)
 
 Titel jetzt: Strassenverkehrsgesetz (SVG, SR 741.01).
-Das Polizeistrafgesetz von 1872 ist aufgehoben; eine – der alten Regelung
-nicht mehr entsprechende – Bestimmung über das Verordnungsrecht des RR
-findet sich in § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978.
-2)
+Das Polizeistrafgesetz von 1872 ist aufgehoben; eine – der alten Regelung nicht
+mehr entsprechende – Bestimmung über das Verordnungsrecht des RR findet
+sich in § 2 des Kantonalen Übertretungsstrafgesetzes vom 15. 6. 1978.
+3)
 Jetzt gilt das G über die Verwaltungsgebühren vom 9. 3. 1972.
-2a)
-§§ 1, 2, 3 Abs. 1, 4, 6, 9, 10, 15 Abs. 1, 18, 20 Abs. 1, 36 Abs. 2 sowie Ziff. IV: Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom 14. 9. 2004
+4)
+§§ 1, 2, 3 Abs. 1, 4, 6, 9, 10, 15 Abs. 1, 18, 20 Abs. 1, 36 Abs. 2 sowie Ziff. IV:
+Umbenennung «Polizei- und Militärdepartement des Kantons Basel-Stadt» in
+«Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom 14. 9. 2004
 (wirksam seit 1. 1. 2005).
-2b)
-§ 2: Siehe Fussnote 2a.
-2c)
-§ 3 Abs. 1 in der Fassung des RRB vom 9. 1. 1996 (wirksam seit 1. 1. 1996, publiziert am 17. 1. 1996). Siehe auch Fussnote 2a.
-1a)
+5)
+§ 2: Siehe Fussnote 4.
+6)
+§ 3 Abs. 1 in der Fassung des RRB vom 9. 1. 1996 (wirksam seit 1. 1. 1996, publiziert am 17. 1. 1996). Siehe auch Fussnote 4.
+2)
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -75,7 +78,7 @@ In Bettingen: Hauptstrasse Chrischonarain Hohe Strasse
 Polizeiliche Bewilligungen
 § 4. Für die Erteilung von polizeilichen Bewilligungen, die sich auf
 den Strassenverkehr beziehen und von allgemeiner Art oder längerer
-Dauer sind, ist für das ganze Kantonsgebiet das Sicherheitsdepartement2d) unter dem Vorbehalt der Vorschriften über die Aufsicht und die
+Dauer sind, ist für das ganze Kantonsgebiet das Sicherheitsdepartement7) unter dem Vorbehalt der Vorschriften über die Aufsicht und die
 Benützung der Allmend zuständig.
 Polizeiliche Anordnungen
 § 5. Zu kurzfristigen polizeilichen Anordnungen im Strassenverkehr
@@ -86,28 +89,28 @@ für die Strassenbenützer verständliche Zeichen gibt.
 Die Angehörigen des Polizeikorps sind befugt, in Ausnahmefällen
 von den Verkehrsregeln abweichende Anordnungen zu treffen, falls
 Verkehrsabwicklung oder Verkehrssicherheit dies erfordern (SVG
-Art. 27, SSV Art. 483)).
+Art. 27, SSV Art. 488)).
 Allmendbewilligungen
-§ 6. Die Bewilligungen zur vorübergehenden Benützung der Allmend gemäss § 14 des Allmendgesetzes und § 133 des Polizeistrafgesetzes4) werden vom Baudepartement erteilt (§ 19 Ziff. 9 des G betreffend
-die Organisation des Baudepartementes5)), soweit nicht Vorschriften
-über die Märkte und Messen das Sicherheitsdepartement5a) als zuständig bezeichnen. Die Organe des Baudepartementes haben, bevor sie
+§ 6. Die Bewilligungen zur vorübergehenden Benützung der Allmend gemäss § 14 des Allmendgesetzes und § 133 des Polizeistrafgesetzes9) werden vom Baudepartement erteilt (§ 19 Ziff. 9 des G betreffend
+die Organisation des Baudepartementes10)), soweit nicht Vorschriften
+über die Märkte und Messen das Sicherheitsdepartement11) als zuständig bezeichnen. Die Organe des Baudepartementes haben, bevor sie
 Bewilligungen erteilen, welche eine Beeinträchtigung des Strassenverkehrs bewirken können, die Zustimmung der Verkehrsabteilung der
 Kantonspolizei einzuholen. Die Zustimmung kann für gewisse Fälle
 allgemein erteilt werden.
 
-2d)
+7)
 
-§ 4: Siehe Fussnote 2a.
+§ 4: Siehe Fussnote 4.
 Jetzt: Art. 67 der Signalisationsverordnung vom 5. 9. 1979.
 § 6: Das Polizeistrafgesetz ist aufgehoben; siehe jetzt § 56 des Kantonalen
 Übertretungsstrafgesetzes vom 15. 6. 1978.
-5)
+10)
 § 6: Dieses G ist aufgehoben worden durch das Organisationsgesetz vom 22. 4.
 1976 (§ 53 Ziff. 4).
-5a)
-§ 6: Siehe Fussnote 2a.
-3)
-4)
+11)
+§ 6: Siehe Fussnote 4.
+8)
+9)
 
 2
 
@@ -124,36 +127,36 @@ Ausführung dieser Einrichtungen, mit Ausnahme der Lichtsignalanlagen, besorgt d
 2
 Mobile Einrichtungen zur Signalisation und Abschrankung dürfen
 im Bereiche öffentlicher Strassen nur verwendet werden, wenn sie die
-Anschrift des Eigentümers tragen.6)
+Anschrift des Eigentümers tragen.12)
 3
 Die Verkehrsabteilung der Kantonspolizei hat die Aufsicht über die
-Verkehrseinrichtungen (SSV Art. 787)).
+Verkehrseinrichtungen (SSV Art. 7813)).
 4
-Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Verkehrsabteilung der Kantonspolizei anzuhören (SSV Art. 82 Abs. 28)).
+Bei der Planung für den Neubau oder Ausbau von Strassen, die Verkehrsmassnahmen nach sich ziehen, ist die Verkehrsabteilung der Kantonspolizei anzuhören (SSV Art. 82 Abs. 214)).
 Anordnung der Blutprobe
 § 8. Offiziere, Kommissäre und Wachtmeister des Polizeikorps sind
 ermächtigt, bei Anzeichen von Angetrunkenheit die Blutprobe an
 Fahrzeugführern und an Unfällen beteiligten Strassenbenützern anzuordnen (SVG Art. 55).
 Rekurs an den Regierungsrat
-§ 9.9) Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
-kann an das Sicherheitsdepartement9a) rekurriert werden. Im übrigen
+§ 9.15) Gegen Entscheide der Verkehrsabteilung der Kantonspolizei
+kann an das Sicherheitsdepartement16) rekurriert werden. Im übrigen
 gelten die Bestimmungen von § 41ff. des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt vom 22. April 1976.
 
-6)
+12)
 
 § 7 Abs. 2 eingefügt durch V vom 19. 12. 1972; dadurch wurden die bisherigen
 Abs. 2 und 3 zu Abs. 3 und 4.
 Jetzt: Art. 105 der Signalisationsverordnung vom 5. 9. 1979.
-8)
+14)
 Jetzt: Art. 107 Abs. 6 der Signalisationsverordnung vom 5. 9. 1979.
-9)
+15)
 § 9 in der Fassung der V vom 20. 9. 1977.
-9a)
-§ 9: Siehe Fussnote 2a.
-7)
+16)
+§ 9: Siehe Fussnote 4.
+13)
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -162,11 +165,11 @@ Strassenverkehr
 II. Strassenverkehrsvorschriften
 vorschriften für das parkieren von transportmitteln
 Parkieren
-§ 10. Das Sicherheitsdepartement9b) kann unter dem Vorbehalt der
+§ 10. Das Sicherheitsdepartement17) kann unter dem Vorbehalt der
 Bestimmungen über die Benützung der Allmend Vorschriften für das
 Parkieren mit Parkuhren, mit Parkscheiben und dergleichen erlassen.
 Parkieren in besonderen Fällen
-§ 11.10) Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (VRV Art. 20), kann durch die Verkehrsabteilung der Kantonspolizei erteilt werden. Das Abstellen für länger als 3 Tage bedarf
+§ 11.18) Die Bewilligung, Motorfahrzeuge und Anhänger ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen kurzfristig abzustellen (VRV Art. 20), kann durch die Verkehrsabteilung der Kantonspolizei erteilt werden. Das Abstellen für länger als 3 Tage bedarf
 einer Bewilligung des Baudepartements.
 2
 Das Parkieren von Motorfahrzeugen mit mehr als 1200 kg Nutzlast
@@ -186,12 +189,12 @@ durch die Polizeiorgane wegzuschaffen und unterzubringen; dem Halter ist die erf
 2
 Für die Wegschaffung und Unterbringung ist eine Gebühr zu erheben.
 
-9b)
-10)
+17)
+18)
 
 4
 
-§ 10: Siehe Fussnote 2a.
+§ 10: Siehe Fussnote 4.
 § 11 erhielt durch V vom 19. 12. 1972 eine neue Fassung; Abs. 2 wurde durch V
 vom 10. 12. 1974 erneut abgeändert.
 
@@ -209,10 +212,10 @@ können, ist das Fahrzeug wegzuschleppen.
 
 vorschriften in bezug auf besondere strassenbenützer
 Umzüge
-§ 15.11) Zur Durchführung von öffentlichen Umzügen mit mehr als
+§ 15.19) Zur Durchführung von öffentlichen Umzügen mit mehr als
 60 Zugteilnehmern oder mit einer Zuglänge von über 30 m und zur Abhaltung anderer Veranstaltungen (Versammlungen, Kundgebungen
 usw.) auf öffentlichen Strassen und Plätzen bedarf es einer Bewilligung
-des Sicherheitsdepartements11a). Vorbehalten bleibt § 23 Abs. 2 dieser
+des Sicherheitsdepartements20). Vorbehalten bleibt § 23 Abs. 2 dieser
 Verordnung.
 2
 Gesuche sind, abgesehen von unvorhergesehenen Fällen, mindestens eine Woche vor der Veranstaltung unter Angabe der Zeit, des
@@ -235,14 +238,14 @@ Die Bewilligung für nichtmotor- oder radsportliche Veranstaltungen
 kann vom Nachweis einer Haftpflichtversicherung abhängig gemacht
 werden.
 
-11)
-11a)
+19)
+20)
 
 § 15 Abs. 1 und 2 in der Fassung der V vom 19. 12. 1972.
-§ 15 Abs. 1: Siehe Fussnote 2a.
+§ 15 Abs. 1: Siehe Fussnote 4.
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -254,7 +257,7 @@ Reklamewagen
 Für diese Bewilligungen ist eine Gebühr zu erheben.
 Hausierwagen
 § 18. Das Umherfahren und Aufstellen von Hausierwagen kann für
-gewisse Strassen durch das Sicherheitsdepartement11b) verboten werden.
+gewisse Strassen durch das Sicherheitsdepartement21) verboten werden.
 
 vorschriften für fussgänger
 Störung des Verkehrs durch Fussgänger
@@ -263,32 +266,31 @@ Allmend verboten. Die Polizeiorgane können Veranstaltungen und
 Ankündigungen, welche Ansammlungen hervorrufen, verbieten.
 Umhertragen von Reklametafeln und Verteilen von Drucksachen
 § 20. Das Umhertragen von Reklametafeln und dergleichen auf Allmend bedarf einer Bewilligung. Sie ist mit den nötigen Auflagen zu verbinden und wird gegen Entrichten einer Gebühr von der Abteilung
-Administrative Dienste des Sicherheitsdepartements11c) im Einvernehmen mit der Verkehrsabteilung der Kantonspolizei erteilt.11d)
+Administrative Dienste des Sicherheitsdepartements22) im Einvernehmen mit der Verkehrsabteilung der Kantonspolizei erteilt.23)
 2
 Das Verteilen von Drucksachen auf Allmend ist verboten; ausgenommen hiervon sind Drucksachen, mit denen ausschliesslich gemeinnützige, wohltätige, wissenschaftliche, politische oder religiöse Zwecke
 verfolgt werden.
 3
-Das Anstecken von Drucksachen an Fahrzeugen bedarf einer Bewilligung der Verkehrsabteilung der Kantonspolizei.12)
+Das Anstecken von Drucksachen an Fahrzeugen bedarf einer Bewilligung der Verkehrsabteilung der Kantonspolizei.24)
 Reservate für Fussgänger
 § 21. Es ist verboten, auf Trottoiren, Schutzinseln, Schutzzonen,
 Fusswegen, Promenaden zu reiten, zu fahren oder Vieh zu treiben.
 2
 Müssen aus zwingenden Gründen Trottoirs, Schutzinseln oder
 Schutzzonen beansprucht werden, so dass Fussgänger die Fahrbahn begehen müssen, sind zu ihrem Schutze entsprechende Massnahmen zu
-treffen.13)
-11b)
+treffen.25)
+21)
 
-§ 18: Siehe Fussnote 2a.
-§ 20 Abs. 1: Siehe Fussnote 2a.
+§ 18: Siehe Fussnote 4.
+§ 20 Abs. 1: Siehe Fussnote 4.
 § 20 Abs. 1 in der Fassung des RRB vom 15. 10. 1985 (wirksam seit 24. 10.
 1985).
-12)
+24)
 § 20 Abs. 3 in der Fassung der V vom 19. 12. 1972.
-13)
+25)
 § 21 Abs. 2 in der Fassung der V vom 19. 12. 1972.
-
-11c)
-11d)
+22)
+23)
 
 6
 
@@ -301,7 +303,7 @@ Strassenverkehr: V
 Fahrzeugen nur dann überquert und zu diesem Zwecke Auffahrten und
 Überfahrten angelegt werden, wenn der Verkehr durch die Überquerung nicht gehindert, gestört oder gefährdet wird (§ 44 Abs. 2 des G
 über die Anlegung und Korrektion von Strassen vom 14. Januar
-193713a)). Radfahrer haben bei jedem Überqueren abzusteigen.
+193726)). Radfahrer haben bei jedem Überqueren abzusteigen.
 2
 Unzulässig sind Trottoirüberfahrten zu Tankstellen, Servicestationen, Garagen und anderen verkehrsintensiven Betrieben, deren Lage
 und Gestaltung den verkehrstechnischen Anforderungen nicht entsprechen; namentlich dürfen derartige Überfahrten nicht im Bereiche
@@ -332,12 +334,12 @@ müssen mit einer deutlichen und unverwischbaren Aufschrift versehen
 sein, die den Namen und den Wohnort des Halters angibt. Hat der Eigentümer oder Halter mehrere derartige Fahrzeuge im Betrieb, so sind
 sie überdies fortlaufend zu numerieren.
 
-13a)
+26)
 
 § 22 Abs. 1: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
 
 7
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -391,7 +393,7 @@ III. Fahrräder und gleichgestellte Fahrzeuge
 VVV Art. 37)
 Gültigkeit und Erneuerung der Kennzeichen
 § 32. Die Kennzeichen sind vom 1. Januar bis 31. Mai des folgenden
-Jahres gültig (VVV Art. 34).14)
+Jahres gültig (VVV Art. 34).27)
 2
 Für die jährliche Erneuerung der Kennzeichen und Ausweise ist eine
 Gebühr zu erheben; Nichtprivatversicherte haben überdies eine Prämie für die Kollektivhaftpflichtversicherung zu entrichten.
@@ -399,7 +401,7 @@ Ausserkantonale Kennzeichen und Ausweise
 § 33. Die Kennzeichen und Ausweise von ausserkantonalen Haltern,
 die in Basel Wohnsitz oder Aufenthalt nehmen, gelten bis zum Ablauf
 ihrer Gültigkeit (SVG Art. 105 Abs. 3).
-§ 34.15)
+§ 34.28)
 Befestigung der Kennzeichen
 § 35. Die Kennzeichen sind wie folgt anzubringen:
 1. An Velos und Motorfahrrädern senkrecht und von hinten gut
@@ -411,29 +413,29 @@ Versicherung
 § 36. Die im Kanton Basel-Stadt wohnhaften Halter müssen den
 Nachweis erbringen, dass sie bei einer anerkannten Versicherungsgesellschaft eine Haftpflichtversicherung gemäss SVG Art. 70 abgeschlossen haben.
 2
-Das Sicherheitsdepartement15a) ist ermächtigt, eine Kollektivhaftpflichtversicherung gemäss VVV Art. 35 für Radfahrer abzuschliessen,
+Das Sicherheitsdepartement29) ist ermächtigt, eine Kollektivhaftpflichtversicherung gemäss VVV Art. 35 für Radfahrer abzuschliessen,
 die ihre Versicherungspflicht nicht anderweitig erfüllen.
 Ersatz verlorener Kennzeichen und Ausweise
 § 37. Bei Verlust von Kennzeichen müssen neue gelöst werden. Verlorengegangene Ausweise werden kostenlos ersetzt.
 
-14)
+27)
 
 § 32 Abs. 1 in der Fassung der V vom 19. 12. 1972.
 § 34 gestrichen durch RRB vom 18. 12. 1984 (wirksam seit 1. 1. 1985).
-15a)
-§ 36 Abs. 2: Siehe Fussnote 2a.
-15)
+29)
+§ 36 Abs. 2: Siehe Fussnote 4.
+28)
 
 9
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
 Strassenverkehr
 
 IV. Gebühren
-Das Sicherheitsdepartement15b) erhebt folgende Gebühren:
-§ 38.16)
+Das Sicherheitsdepartement30) erhebt folgende Gebühren:
+§ 38.31)
 A. Fahrzeugausweise
 1. Alle Fahrzeugkategorien . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Ersatzfahrzeugausweise: . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -478,8 +480,8 @@ C. Lernfahrausweise
 5. Ärztliche, psychologische und andere Untersuchungen
 gehen zu Lasten des Ausweisbewerbers oder -inhabers.
 
-15b)
-16)
+30)
+31)
 
 10
 
@@ -488,7 +490,7 @@ gehen zu Lasten des Ausweisbewerbers oder -inhabers.
 40.–
 30.–
 
-Ziff. IV: Siehe Fussnote 2a.
+Ziff. IV: Siehe Fussnote 4.
 §§ 38 und 39 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4. 2003,
 publiziert am 16. 8. 2003).
 
@@ -507,9 +509,9 @@ Ergänzungen) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 25.–
 20.–
 
-17)
+32)
 
-§ 39.17)
+§ 39.32)
 
 Einzelbewilligung
 
@@ -595,15 +597,15 @@ b) Beim Überschreiten der zulässigen Achslast gemäss Art. 67 Abs. 3 VRV, pro 
 lit. a genannten Gewichtsgebühr.
 c) Dauerbewilligungen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und Arbeitsmaschinentransporte
 auf Sachentransportanhängern . . . . . . . .
-17)
+32)
 
 10facher Betrag der
 Einzelbewilligung
 
-§ 39: Siehe Fussnote 16.
+§ 39: Siehe Fussnote 31.
 
 11
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -711,7 +713,7 @@ Nachprüfung gemäss Art. 33 VTS) . . .
 50.–
 
 13
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -739,43 +741,39 @@ VVV und Art. 6 SDR pro Beförderungseinheit oder Anhänger . . . . . . . . . . .
 50.– bis 300.–
 12. Bewilligungs-Duplikate und -Änderungen . .
 20.–
-§ 40.18)
+§ 40.33)
 A. Besondere administrative Gebühren
 1. Zuschläge beim Zahlungsverkehr:
 a) für Bank- oder Postüberweisungen
 – Inland (manuelle Anweisung) . . . . . . . . . .
 – Ausland . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Mahngebühren . . . . . . . . . . . . . . . . . . . . . . . .
-2. a) Anordnung der polizeilichen Zustellung
-einer Verfügung oder des Kontrollschildereinzugs (ohne besonderen Aufwand) . . . . . .
-b) Einleitung des Fahrzeugausweis- und Schilderentzugsverfahrens wegen Versicherungskündigung (Art. 68 Abs. 2 SVG) . . . . . . . . . .
-c) Einleitung der Ausschreibung im polizeilichen Fahndungsregister wegen Versicherungskündigung, Nichtvorführung, Nichtbezahlung der Motorfahrzeugsteuer . . . . . . . .
-d) Einleitung eines Betreibungsverfahrens . . .
+b) Bezüglich Verzugszins und Mahngebühren
+gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
 
-18)
+33)
 
 14
 
 6.–
 15.–
-30.–
-100.–
-50.–
 
-50.–
-50.–
-
-§ 40: Lit. A Ziff. 1–8 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4.
-2003, publiziert am 16. 8. 2003); lit. A Ziff. 9, 10 und 11c in der Fassung des
-RRB vom 26. 10. 2004 (wirksam seit 31. 10. 2004; lit. A Ziff. 11a, 11b, 12 und 13
-in der Fassung des RRB vom 16. 12. 1997 (wirksam seit 1. 1. 1998); lit. A Ziff. 14
-in der Fassung des RRB vom 15. 12. 1992 (wirksam seit 1. 1. 1993); lit. B in der
-Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in der Fassung des vorerwähnten RRB vom 16. 12. 1997.
+§ 40: Lit. A Ziff. 1 lit. a sowie Ziff. 2–8 in der Fassung des RRB vom 12. 8. 2003
+(wirksam seit 1. 4. 2003, publiziert am 16. 8. 2003); lit. A Ziff. 1 lit. b in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006); lit. A Ziff. 9, 10 und
+11c in der Fassung des RRB vom 26. 10. 2004 (wirksam seit 31. 10. 2004; lit. A
+Ziff. 11a, 11b, 12 und 13 in der Fassung des RRB vom 16. 12. 1997 (wirksam seit
+1. 1. 1998); lit. A Ziff. 14 in der Fassung des RRB vom 15. 12. 1992 (wirksam seit
+1. 1. 1993); lit. B in der Fassung des erstgenannten RRB vom 12. 8. 2003; lit. C in
+der Fassung des vorerwähnten RRB vom 16. 12. 1997.
 
 952.200
 
 Strassenverkehr: V
 
+2. a) Anordnung der polizeilichen Zustellung
+einer Verfügung oder des Kontrollschildereinzugs (ohne besonderen Aufwand) . . . . . .
+b) Einleitung des Fahrzeugausweis- und Schilderentzugsverfahrens wegen Versicherungskündigung (Art. 68 Abs. 2 SVG) . . . . . . . . . .
+c) Einleitung der Ausschreibung im polizeilichen Fahndungsregister wegen Versicherungskündigung, Nichtvorführung, Nichtbezahlung der Motorfahrzeugsteuer . . . . . . . .
+d) Einleitung eines Betreibungsverfahrens . . .
 3. Hinterlegte Kontrollschilder:
 a) Wiedereinlösung, pro Schild . . . . . . . . . . . . . . .
 b) Verlängerung der Hinterlegungsfrist . . . . . . . .
@@ -804,14 +802,12 @@ d) betreffend Fahrräder oder Motorfahrräder . . .
 a) bis 20 Seiten, pro Seite . . . . . . . . . . . . . . . . . . . .
 b) bei mehr als 20 Seiten wird die Gebühr nach
 dem Ansatz gemäss § 39 Ziff. 7 lit. c erhoben.
-9. Überführen, Abschleppen und Sicherstellen von
-Fahrzeugen:
-a) Überführen von Fahrzeugen:
-aa) Fahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-ab) Motorfahrräder . . . . . . . . . . . . . . . . . . . . . .
-ac) Kleinmotorräder und Motorräder . . . . . . .
-ad) Motorwagen . . . . . . . . . . . . . . . . . . . . . . . . .
 
+100.–
+50.–
+
+50.–
+50.–
 20.–
 30.–
 
@@ -831,60 +827,83 @@ ad) Motorwagen . . . . . . . . . . . . . . . . . . . . . . . . .
 2.– bis 20.–
 2.–
 
-35.–
-80.–
-150.–
-150.–
-
 15
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
-
-Strassenverkehr
-
+9. Überführen, Abschleppen und Sicherstellen von
+Fahrzeugen:
+a) Überführen von Fahrzeugen:
+aa) Fahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+ab) Motorfahrräder . . . . . . . . . . . . . . . . . . . . . .
+ac) Kleinmotorräder und Motorräder . . . . . . .
+ad) Motorwagen . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Abschleppen und Sicherstellen von Motorwagen und Anhängern
 effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung
 c) Ausrücken des Abschleppwagens
 effektive Kosten der Abschleppfirma nach Aufwand gemäss Rechnungsstellung
-d) Blockieren eines Fahrzeugs mit Sheriff-Klammer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 150.–
+d) Blockieren eines Fahrzeugs mit Sheriff-Klammer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 e) Polizeilicher Verwaltungsaufwand beim Überführen, Abschleppen und Sicherstellen von
-Fahrzeugen nach lit. a ac) und ad), b, c und d . . 120.–
+Fahrzeugen nach lit. a ac) und ad), b, c und d . .
 10. Standgebühr für polizeilich weggeschaffte Fahrzeuge pro Tag:
 a) Fahrräder und Motorfahrräder . . . . . . . . . . . . .
-3.–
 b) Motorräder bis und mit 125 ccm . . . . . . . . . . . .
-6.–
-c) Motorräder mit mehr als 125 ccm . . . . . . . . . . . 10.–
-d) Motorwagen und Anhänger . . . . . . . . . . . . . . . . 15.–
-e) Lieferwagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20.–
-f) übrige Motorwagen . . . . . . . . . . . . . . . . . . . . . . . nach
-Aufwand
+c) Motorräder mit mehr als 125 ccm . . . . . . . . . . .
+d) Motorwagen und Anhänger . . . . . . . . . . . . . . . .
+e) Lieferwagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+f) übrige Motorwagen . . . . . . . . . . . . . . . . . . . . . . .
 11. Polizeiliche Prüfungs- und Verwertungsgebühren:
-a) Prüfung von Motorfahrrädern, pro Stunde . . . 120.–
+a) Prüfung von Motorfahrrädern, pro Stunde . . .
 b) Prüfung von Motorrädern, Motorwagen und
-Anhängern, pro Stunde . . . . . . . . . . . . . . . . . . . 150.–
+Anhängern, pro Stunde . . . . . . . . . . . . . . . . . . .
 c) Verwertungsgebühr
 (Verwaltungsaufwand)
 für:
-– Fahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25.–
-– Motorfahrräder . . . . . . . . . . . . . . . . . . . . . . . . 35.–
-– Motorräder bis und mit 125 ccm . . . . . . . . . . 50.–
-– Motorräder mit mehr als 125 ccm . . . . . . . . . 100.–
-– Motorwagen und Anhänger . . . . . . . . . . . . . 200.–
+– Fahrräder . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+– Motorfahrräder . . . . . . . . . . . . . . . . . . . . . . . .
+– Motorräder bis und mit 125 ccm . . . . . . . . . .
+– Motorräder mit mehr als 125 ccm . . . . . . . . .
+– Motorwagen und Anhänger . . . . . . . . . . . . .
 zuzüglich die effektiven Kosten der Verschrottungsfirma gemäss Rechnungsstellung.
 12. Kurzfristige Signalisation für private Zwecke:
 a) Bewilligung für ein temporäres Signal . . . . . . .
-5.–
 b) Aufstellen und Abräumen der mobilen Signale
-durch die Polizei . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
-c) Ganzjährliche, leihweise Abgabe, pro Signal . . 250.–
+durch die Polizei . . . . . . . . . . . . . . . . . . . . . . . . .
+c) Ganzjährliche, leihweise Abgabe, pro Signal . .
 13. Übrige Dienstleistungen nach Aufwand gemäss
 § 39 Ziff. 7.
 14. Kontrollschilder für Fahrzeuge werden leihweise
 zu den Selbstkosten abgegeben.
 
 16
+
+Strassenverkehr
+
+35.–
+80.–
+150.–
+150.–
+
+150.–
+120.–
+3.–
+6.–
+10.–
+15.–
+20.–
+nach
+Aufwand
+120.–
+150.–
+25.–
+35.–
+50.–
+100.–
+200.–
+
+5.–
+50.–
+250.–
 
 952.200
 
@@ -940,7 +959,7 @@ ab 200.–
 60.–
 
 17
-1. 1. 2005 69
+1. 1. 2007 75
 
 952.200
 
@@ -955,7 +974,7 @@ e) von Versicherungsgesellschaften können den
 Ansätzen gemäss lit. a–d approximativ entsprechende Jahrespauschalen erhoben werden.
 11. Spruchgebühr für Verfügungen gemäss §§ 21 und
 132 StPO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 100.–
-§ 40a.19)
+§ 40a.34)
 Parkierungsgebühren
 1. Ist auf öffentlichen Strassen und Plätzen das Parkieren generell oder zu gewissen Zeiten nur gegen
 Entrichtung einer Gebühr erlaubt, so beträgt diese
@@ -974,7 +993,7 @@ und Parkierungsinfrastruktur):
 a) mit Transport . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) ohne Transport . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19)
+34)
 
 18
 
@@ -993,9 +1012,9 @@ Strassenverkehr: V
 
 V. Straf- und Schlussbestimmungen
 Strafbestimmungen
-§ 41.20) Zuwiderhandlungen gegen die Vorschriften dieser Verordnung werden nach den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches, des Bundesgesetzes über den Strassenverkehr und des Polizeistrafgesetzes21) geahndet.
+§ 41.35) Zuwiderhandlungen gegen die Vorschriften dieser Verordnung werden nach den einschlägigen Bestimmungen des Schweizerischen Strafgesetzbuches, des Bundesgesetzes über den Strassenverkehr und des Polizeistrafgesetzes36) geahndet.
 Schlussbestimmungen
-§ 42.22) Durch diese Verordnung werden aufgehoben:
+§ 42.37) Durch diese Verordnung werden aufgehoben:
 – die Verordnung über den Strassenverkehr vom 17. September 1929,
 mit Ausnahme der §§ 173–183,
 – die Verordnung vom 28. Dezember 1932 betreffend die Ausführung
@@ -1008,13 +1027,13 @@ dem geltenden Strassenverkehrsrecht widersprechen.
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 1965 in
 Wirksamkeit.
 
-20)
+35)
 
 §§ 41 und 42 entsprechen den §§ 39 und 40 des ursprünglichen Textes; die Paragraphenverschiebung wurde herbeigeführt durch V vom 19. 12. 1972.
 Anstelle des aufgehobenen Polizeistrafgesetzes von 1872 gilt jetzt das Kantonale Übertretungsstrafgesetz vom 15. 6. 1978.
-22)
-§ 42: Siehe Fussnote 20.
-21)
+37)
+§ 42: Siehe Fussnote 35.
+36)
 
 19
-1. 1. 2005 69
+1. 1. 2007 75
