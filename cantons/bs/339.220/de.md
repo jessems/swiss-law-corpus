@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "339.220"
 title: "Verordnung über die von der Sanität Basel zu erhebenden Gebühren"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/10557/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/10562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2843"
 format: "pdf"
 ---
@@ -26,7 +26,8 @@ Insbesondere gehen dieser Gebührenverordnung vor:
 – Für die Versicherten nach dem Bundesgesetz über die Krankenversicherung (KVG): Der jeweils gültige Tarifvertrag mit santésuisse
 Basel.2)
 – Für die Versicherten gemäss dem Bundesgesetz über die Unfallversicherung (UVG), der Militärversicherung (MV) und der Invalidenversicherung (IV): Der jeweils gültige Tarifvertrag mit der Medizinaltarifkommission (MTK).3)
-Diese Verträge können beim Sanitätsdepartement3a) eingesehen werden.
+Diese Verträge können beim Gesundheitsdepartement3a) eingesehen
+werden.
 3
 Besondere Bestimmungen des Regierungsrates betreffend die Pauschalabgeltung der Leistungen der Sanität bei Grossanlässen gehen
 dieser Verordnung vor.
@@ -45,11 +46,12 @@ Vertrag zwischen santésuisse und Sanität Basel vom 2./8. 12. 2003 (Genehmigung
 3)
 Vertrag mit der Medizinaltarifkommission (MTK) vom 13./8./10./17. 8. 1999.
 3a)
-§ 1 Abs. 2: Überführung des Sanitätsdienstes per 1. 1. 2005 vom Sanitätsdepartement zum Sicherheitsdepartement durch RRB vom 10. 8. 2004.
+§ 1 Abs. 2: Überführung des Sanitätsdienstes per 1. 1. 2005 vom Sanitätsdepartement (resp. Gesundheitsdepartement) zum Sicherheitsdepartement durch
+RRB vom 10. 8. 2004.
 2)
 
 1
-1. 1. 2005 69
+1. 1. 2007 75
 
 339.220
 
@@ -181,7 +183,7 @@ jeder weitere km, je km . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2.50
 
 3
-1. 1. 2005 69
+1. 1. 2007 75
 
 339.220
 
@@ -195,8 +197,8 @@ Gebühr CHF
 
 8
 Fehlfahrten
-8.1 Bei missbräuchlicher Alarmierung der Sanität werden
 nach
+8.1 Bei missbräuchlicher Alarmierung der Sanität werden
 Aufwand
 die effektiven Kosten verrechnet
 8.2 Die Minimaltaxe beträgt . . . . . . . . . . . . . . . . . . . . . . . . . . 600.––
@@ -266,6 +268,9 @@ zur Zahlung fällig.
 4
 Bei Personen, die nicht den schweizerischen Sozialversicherungen
 unterstehen oder der Wohnsitz im Ausland liegt, kann ein angemessener Kostenvorschuss verlangt werden.
+5
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz.6)
 Schlussbestimmungen
 § 8. Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003
 wirksam.
@@ -273,8 +278,10 @@ wirksam.
 Sie ersetzt die Verordnung über die von der Sanität Basel-Stadt zu erhebenden Gebühren vom 22. Juni 1999.
 
 5)
+6)
 
 § 6 Abs. 2: Siehe Fussnote 3a.
+§ 7 Abs. 5 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 5
-1. 1. 2005 69
+1. 1. 2007 75
