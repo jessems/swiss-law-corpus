@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "695.110"
 title: "Verordnung zum Gebäudeversicherungsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19103/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/19106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4432"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ geändert durch V vom 10. 6. 1980.
 2)
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 695.110
 
@@ -136,7 +136,7 @@ der Fassung desselben RRB.
 8)
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 695.110
 
@@ -170,8 +170,9 @@ Entsprechend § 13 des Gesetzes erfolgen bei Handänderungen keine
 Prämienaufteilungen durch die Gebäudeversicherung.
 Prämienzahlung
 § 17.12) Die Prämienrechnungen sind innert 30 Tagen seit Rechnungsstellung zu bezahlen. Nach dieser Frist sind die säumigen Eigentümer
-zu mahnen. Die Gebäudeversicherung verlangt einen Verzugszins von
-5% seit Ablauf der Mahnfrist.
+zu mahnen. Nach der ersten, gebührenfreien Mahnung wird pro Mahnung eine Mahngebühr von CHF 40 erhoben; für weitere Inkassomassnahmen eine Umtriebsgebühr von CHF 50. Die Gebäudeversicherung
+verlangt einen Verzugszins von 5% ab Ablauf der Zahlungsfrist gemäss
+Rechnung.
 
 11)
 12)
@@ -179,7 +180,7 @@ zu mahnen. Die Gebäudeversicherung verlangt einen Verzugszins von
 4
 
 § 16 in der Fassung des RRB vom 11. 12. 1990 (wirksam seit 1. 1. 1991).
-§ 17 geändert durch RRB vom 13. 9. 2005 (wirksam seit 1. 1. 2006).
+§ 17 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
 
 Gebäudeversicherungsgesetz: V
 
@@ -219,7 +220,7 @@ wenn der Schadenplatz ordnungsgemäss geräumt ist.
 § 18: Promillesatz erhöht durch RRB vom 25. 11. 1997 (wirksam seit 1. 1. 1998).
 
 5
-1. 1. 2006 72
+1. 1. 2007 75
 
 695.110
 
@@ -279,4 +280,4 @@ Inkrafttreten
 den 1. Januar 1974 in Wirksamkeit.
 
 7
-1. 1. 2006 72
+1. 1. 2007 75
