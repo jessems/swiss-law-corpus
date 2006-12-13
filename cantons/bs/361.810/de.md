@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "361.810"
 title: "Verordnung zum Viehversicherungsgesetz"
 lang: "de"
-version: "1988-12-18"
-source: "https://www.lexfind.ch/tolv/19516/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/19520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4522"
 format: "pdf"
 ---
@@ -36,32 +36,33 @@ Kompetenzen
 Gesetzes);
 5. der Antragsentwurf für die Festsetzung der Prämien (§ 15 des Gesetzes);
 6. Entwürfe zu Verordnungen, Reglementen und allgemeinen Weisungen;
-7. Rekurse an das Sanitätsdepartement:
+7. Rekurse an das Gesundheitsdepartement1a):
 a) gegen die Nichtaufnahme eines Tieres in die Versicherung;
 b) gegen die Verfügung zur Abschlachtung eines versicherten Tieres;
 c) gegen die Festsetzung von Schatzungswerten (§ 12 des Gesetzes) oder von Entschädigungen oder gegen Verfügungen, wenn
 das geltend gemachte Interesse Fr. 400.– überschreitet.
 Sonstige Angelegenheiten
 § 4. Auf Antrag des Präsidenten oder eines Mitgliedes kann die Kommission sonstige Angelegenheiten, die die Versicherung betreffen, behandeln.
-
 1)
+1a)
 
 SG 361.800.
+§ 3 Ziff. 7: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
+«Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6.
+2005 (wirksam seit 1. 7. 2005).
 
 1
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 361.810
 
 Veterinäramt / Tierseuchenbekämpfung / Viehversicherung
 
 Beschlüsse
-§ 5. Die Beschlüsse der Kommission haben den Charakter von Empfehlungen zuhanden des Sanitätsdepartements.
+§ 5. Die Beschlüsse der Kommission haben den Charakter von Empfehlungen zuhanden des Gesundheitsdepartements1b).
 Protokoll
 § 6. Der Präsident der Kommission bezeichnet den Protokollführer.
-Eine Kopie des Protokolls ist jeweilen dem Sanitätsdepartement zuzustellen.
+Eine Kopie des Protokolls ist jeweilen dem Gesundheitsdepartements1c) zuzustellen.
 Sitzungsgelder
 § 7.2) Die Mitglieder der Kommission beziehen je ein Sitzungsgeld
 von Fr. 60.– pro Sitzung.
@@ -85,12 +86,17 @@ Versicherungsbüchlein
 § 11. Eintragungen oder Änderungen in den Büchlein dürfen nur von
 der Kassenverwaltung vorgenommen werden.
 
+1b)
+
+§ 5: Siehe Fussnote 1a.
+§ 6: Siehe Fussnote 1a.
 2)
-
-2
-
 § 7 in der Fassung des RRB vom 30. 3. 1993 (wirksam seit 1. 1. 1993, publiziert
 am 3. 4. 1993).
+
+1c)
+
+2
 
 Viehversicherungsgesetz: V
 
@@ -115,8 +121,7 @@ der Versicherung angemeldet sind; vorbehalten bleiben die in § 15 dieser Verord
 Aufnahmeverfügung
 § 14. Über die Aufnahme oder Nichtaufnahme in die Viehversicherungskasse entscheidet der Kassenverwalter.
 2
-Die Verfügung wird dem Viehbesitzer durch die Eintragung im Versicherungsbüchlein mitgeteilt. Die Gründe für die Ablehnung einer
-Aufnahme sind dem Viehbesitzer schriftlich bekanntzugeben.
+Die Verfügung wird dem Viehbesitzer durch die Eintragung im Versicherungsbüchlein mitgeteilt. Die Gründe für die Ablehnung einer Aufnahme sind dem Viehbesitzer schriftlich bekanntzugeben.
 Nichtaufnahme
 § 15. Von der Aufnahme in die Versicherung ausgeschlossen sind die
 Tiere im Sinne von § 3 Abs. 2 des Gesetzes; als krank gelten auch Tiere,
@@ -128,9 +133,7 @@ welche Anzeichen aufweisen von:
 – sonstigen Fehlern und Mängel, welche die Lebens- oder Nutzungsdauer eines Tieres beeinträchtigen können.
 
 3
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 361.810
 
@@ -200,9 +203,7 @@ der Sömmerung an einen Standort ausserhalb des Kantons verbracht,
 so bleibt das Tier während der Dauer der Sömmerung versichert.
 
 5
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 361.810
 
@@ -280,9 +281,7 @@ der Schatzungskommission je eine Vergütung von Fr. 60.– pro Schatzungssitzung
 am 3. 4. 1993).
 
 7
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 361.810
 
@@ -353,20 +352,19 @@ Rekursrecht nicht.
 
 xi. prämien
 Festsetzung
-§ 42. Die Viehversicherungskommission beantragt dem Sanitätsdepartement zuhanden des Regierungsrates nach der Genehmigung des
-Rechnungsabschlusses des Vorjahres die Prämienansätze für das laufende Rechnungsjahr. Die Prämienansätze sind jeweils im Kantonsblatt zu publizieren.
-
+§ 42. Die Viehversicherungskommission beantragt dem Gesundheitsdepartement6a) zuhanden des Regierungsrates nach der Genehmigung des Rechnungsabschlusses des Vorjahres die Prämienansätze für
+das laufende Rechnungsjahr. Die Prämienansätze sind jeweils im Kantonsblatt zu publizieren.
 5)
 
 § 38 Abs. 2 eingefügt durch RRB vom 29. 4. 1975; dadurch wurde der bisherige
 Abs. 2 zu Abs. 3.
 6)
 § 40 ergänzt durch RRB vom 9. 6. 1981.
+6a)
+§ 42: Siehe Fussnote 1a.
 
 9
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 361.810
 
@@ -393,18 +391,30 @@ Rechnung über die Prämien für die zu Beginn jedes Quartals versicherten Tiere
 2
 Für die im Verlauf des Quartals zugekauften oder neu unter die Versicherungspflicht fallenden Tiere stellt die Kassenverwaltung im darauffolgenden Quartal rückwirkend Rechnung.
 3
-Die Viehbesitzer haben die Prämien innert Monatsfrist zu bezahlen.
-Für allfällig erforderliche Mahnungen wird eine Gebühr von Fr. 5.– erhoben.
+Die Viehbesitzer haben die Prämien innert 30 Tagen zu bezahlen.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben
+werden.
+4
+Für nicht rechtzeitig bezahlte Prämien können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+5
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 Rückerstattung, Erlass
 § 46. Eine Rückerstattung bezahlter oder der Erlass geschuldeter
 Prämien erfolgt nicht.
-
 7)
 
-§§ 43–45 in der Fassung des RRB vom 13. 12. 1988 (wirksam seit 18. 12. 1988).
+§§ 43 und 44 in der Fassung des RRB vom 13. 12. 1988 (wirksam seit 18. 12.
+1988).
 § 44: Siehe Fussnote 7.
 9)
-§ 45: Siehe Fussnote 7.
+§ 45 Abs. 1 und 2 in der Fassung des RRB vom 13. 12. 1988 (wirksam seit 18. 12.
+1988); Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006); Abs. 4 und 5 beigefügt durch vorerwähnten RRB vom 5. 12. 2006.
 8)
 
 10
@@ -440,6 +450,4 @@ Auf den gleichen Zeitpunkt wird die Verordnung zum Viehversicherungsgesetz vom 1
 § 47 in der Fassung des RRB vom 29. 4. 1975.
 
 11
-1. 5. 1998
-
-49
+1. 1. 2007 75
