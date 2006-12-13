@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "590.200"
 title: "Verordnung über die von der Feuerwehr zu erhebenden Gebühren"
 lang: "de"
-version: "2005-12-25"
-source: "https://www.lexfind.ch/tolv/11207/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/11208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2941"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ SG 590.100.
 2)
 
 1
-1. 1. 2006 72
+1. 1. 2007 75
 
 590.200
 
@@ -131,7 +131,7 @@ h) Feuersicherheitswachen
 Berechnung gemäss Ziff. 2 lit. a und b.
 
 3
-1. 1. 2006 72
+1. 1. 2007 75
 
 590.200
 
@@ -155,7 +155,8 @@ Erlen;
 – Hilfeleistungen bei aussergewöhnlichen Schadenereignissen in
 Frankreich und in Deutschland (Grenzregion), mit Ausnahme der
 Materialkosten.
-§ 2. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.7)
+§ 1c.7) Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
+§ 2. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.8)
 Sie ersetzt die Verordnung über die von der Feuerwehr zu erhebenden
 Gebühren vom 9. Juni 1992.
 
@@ -164,6 +165,8 @@ Gebühren vom 9. Juni 1992.
 §§ 1a und 1b beigefügt durch RRB vom 20. 12. 2005 (wirksam seit 25. 12. 2005).
 § 1b: Siehe Fussnote 5.
 7)
+§ 1c eingefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+8)
 Wirksam seit 9. 5. 2002.
 6)
 
