@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/11786/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/11788/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -165,7 +165,7 @@ seit 1. 1. 2000); Ziff. 4, 5 und 6 in der Fassung des RRB vom 17. 10. 1995 (wirk
 11)
 
 3
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -313,7 +313,7 @@ aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam
 § 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
 
 5
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -381,14 +381,13 @@ Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 
 14)
 
-15)
-
-6
-
 § 38 Abschn. III in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
 1992).
+15)
 § 38 Abschn. IV in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
 1992).
+
+6
 
 Einführungsgesetz zum ZGB: V
 
@@ -424,7 +423,7 @@ Titel in der Fassung der V vom 22. 12. 1980.
 17)
 
 7
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -466,10 +465,12 @@ Bei Gesamthandsverhältnissen ist der Wert der internen Beteiligung massgebend.
 19)
 
 Abschn. B mit § 49 aufgehoben durch RRB vom 21. 2. 1912.
-Abschn. C mit § 50 und § 51 in der Fassung des RRB vom 7. 1. 2003 (wirksam
-seit 19. 1. 2003).
+Abschn. C mit § 50 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
+2003).
 21)
-§ 51: Siehe Fussnote 20.
+§ 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
+2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
 20)
 
 8
@@ -510,7 +511,7 @@ Sonderrechtsänderung: Fr. 100.–.
 Aufhebung des Stockwerkeigentums: Fr. 200.–.
 
 9
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -567,11 +568,15 @@ i) Die Kosten für Porti, Verpackung und andere Auslagen sind hinzuzurechnen.
 8. Gebührenermässigung und Gebührenerlass
 Eine Gebühr kann vom Grundbuch- und Vermessungsamt aus wichtigen Gründen ganz oder teilweise erlassen werden.
 9. Gebührenerhebung und Zahlungsfristen
-Die Gebühr kann vor oder nach der gebührenpflichtigen Verrichtung erhoben werden. Die Zahlungsfrist für die Gebühr beträgt
-30 Tage ab Rechnungsstellung. Nach Ablauf der Zahlungsfrist kann ein
-Verzugszins von 5% erhoben werden.
-Für die erste Mahnung kann eine Gebühr von Fr. 30.– und für jede
-weitere eine Gebühr von Fr. 50.– erhoben werden.
+Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf der
+Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 § 51a.22)
 
 22)
@@ -579,7 +584,7 @@ weitere eine Gebühr von Fr. 50.– erhoben werden.
 § 51a aufgehoben durch RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992).
 
 11
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -636,13 +641,14 @@ Die Grundgebühr pro Auftrag beträgt Fr. 83.–.
 Die Gebühr für die Abgabe von Plan- und Rasterdatenauszügen sowie
 Auswertungen der amtlichen Vermessung, des Leitungskatasters sowie
 weiterer Geodaten richtet sich nach unten stehenden Tarifen.
-
 23)
 
 12
 
 Abschn. E sowie § 52 Ziff. 7 in der Fassung des RRB vom 7. 1. 2003 (wirksam
-seit 19. 1. 2003); Ziff. 1–6 in der Fassung des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1. 2006, publiziert am 13. 5. 2006).
+seit 19. 1. 2003); Ziff. 1–6 in der Fassung des Beschlusses des Justizdepartementes vom 19. 4. 2006 (wirksam seit 1. 1. 2006, publiziert am 13. 5. 2006);
+Ziff. 10 samt Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
+2006).
 
 Einführungsgesetz zum ZGB: V
 
@@ -689,7 +695,7 @@ der kantonalen Urheberrechte und für die bewilligte Auflage
 wird ein Zuschlag von höchstens 100% der auf Grund des Bundestarifes ermittelten Gebühr erhoben.
 
 13
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -772,7 +778,7 @@ Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
 infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
@@ -870,16 +876,22 @@ der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils gel
 auf und kann dort eingesehen werden.
 
 17
-1. 5. 2006 73
+1. 1. 2007 75
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
 10. Zahlungsfristen
-Die Zahlungsfrist für die Gebühren beträgt 30 Tage ab Rechnungsstellung. Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
-Für die erste Mahnung kann eine Gebühr von Fr. 30.– erhoben werden,
-für jede weitere Mahnung eine Gebühr von Fr. 50.–.
+Die Zahlungsfrist von Gebühren beträgt 30 Tage. Nach Ablauf der
+Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und
+Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a) erste Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . gratis
+b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
+c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 
 V. Obligationenrecht
 Viehwährschaft
