@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/12022/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/12023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Steuerverordnung
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-
 Inhalt
+
 1. Teil:
 Die Einkommens- und die Vermögenssteuer der natürlichen Personen . . .
 
@@ -34,16 +34,13 @@ I. Steuerliche Zugehörigkeit . . . . . . . . . . . . . . . . . . . . . . . . . 
 7
 7
 
-II. Ehegatten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Rechtliche und tatsächliche Trennung der Ehe . . . . . . . . . . . . . . . . . . . . . .
+II. Ehegatten und eingetragene Partnerinnen und Partner . . . . . . . . . . . . . .
+1. Rechtliche und tatsächliche Trennung der Ehe und eingetragenen
+Partnerschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Getrennter Wohnsitz der Ehegatten bei ungetrennter Ehe . . . . . . . . . . . .
 3. Haftung der Ehegatten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Einkommen und Vermögen minderjähriger Kinder . . . . . . . . . . . . . . . . .
 
-8
-8
-8
-8
 8
 
 III. Besteuerung nach dem Aufwand . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -113,10 +110,13 @@ k) Gelegentlicher Nebenerwerb . . . . . . . . . . . . . . . . . . . . . . . . . 
 16
 16
 
-1
-1. 1. 2006
+8
+8
+8
+9
 
-72
+1
+1. 1. 2007 75
 
 640.110
 
@@ -309,9 +309,7 @@ in der Schweiz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 40
 
 3
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -511,7 +509,7 @@ II. Steuerzahlung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 2. Verrechnungssteuer, Steuerrückbehalt USA, pauschale Steueranrechnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Zahlungserleichterungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer . . . . . . . . . . . . . . . .
-a) Mahngebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Mahn- und Inkassogebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Gebühren für Fristerstreckungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 57
@@ -523,9 +521,7 @@ b) Gebühren für Fristerstreckungen . . . . . . . . . . . . . . . . . . . . . .
 58
 
 5
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -609,21 +605,23 @@ bleiben vorbehalten.
 SG 640.100.
 
 7
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
 Allgemeine Steuern
 
-ii. ehegatten
-1. Rechtliche und tatsächliche Trennung der Ehe
+ii. ehegatten und eingetragene partnerinnen und partner1a)
+1. Rechtliche und tatsächliche Trennung der Ehe und eingetragenen Partnerschaft1a)
 § 3. Eine Ehe gilt als rechtlich getrennt, wenn sie gerichtlich getrennt
 oder geschieden ist.
 2
 Eine Ehe gilt als tatsächlich getrennt, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den Ehegatten keine Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt besteht und eine allfällige
 Unterstützung des einen Ehegatten durch den anderen nur in ziffernmässig bestimmten oder bestimmbaren Beträgen geleistet wird.
+3
+Diese und alle weiteren Bestimmungen dieser Verordnung über die
+Ehegatten gelten sinngemäss für die eingetragenen Partnerinnen und
+Partner.
 2. Getrennter Wohnsitz der Ehegatten bei ungetrennter Ehe
 § 4. Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe,
 hat jedoch nur ein Ehegatte seinen steuerrechtlichen Wohnsitz im Kanton, während der andere Ehegatte in einem anderen Kanton wohnt, so
@@ -649,16 +647,21 @@ Eine anteilmässige Aufteilung der Gesamtsteuer (Steuerteilung)
 wird auf Antrag oder bei Zahlungsunfähigkeit eines Ehegatten mittels
 Verfügung vorgenommen. Die Aufteilung findet erst nach Rechtskräftigwerden der die Gesamtsteuer festsetzenden Veranlagung statt. Sie
 ist nur zulässig für nicht oder nicht vollständig bezahlte Steuerforderungen.
-4. Einkommen und Vermögen minderjähriger Kinder
-§ 6. Für die Zuteilung des mit dem Einkommen und Vermögen der
-Eltern gemeinsam steuerbaren Kindereinkommens und -vermögens
-gilt § 41 Abs. 1 analog.
+
+1a)
 
 8
+
+§ 3: Untertitel II. sowie Titel 1 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006); Abs. 3 beigefügt durch denselben RRB.
 
 Steuerverordnung
 
 640.110
+
+4. Einkommen und Vermögen minderjähriger Kinder
+§ 6. Für die Zuteilung des mit dem Einkommen und Vermögen der
+Eltern gemeinsam steuerbaren Kindereinkommens und -vermögens
+gilt § 41 Abs. 1 analog.
 
 iii. besteuerung nach dem aufwand
 § 7. Bei der Festlegung des dem Aufwand entsprechenden Einkommens findet die Verordnung über die Besteuerung nach dem Aufwand
@@ -693,9 +696,7 @@ Die mit der Diensttätigkeit im Zusammenhang stehenden Gewinnungskosten können 
 Franken abgezogen werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
 9
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -722,9 +723,9 @@ Bei Personengesellschaften, die ein Unternehmen betreiben, bilden
 die Vermögenswerte, die zivilrechtlich zum Eigentum oder Vermögen
 der Gesellschaft gehören, stets Geschäftsvermögen.
 3. Unternehmensumstrukturierungen
-§ 11.1a)
+§ 11.1b)
 
-1a)
+1b)
 
 10
 
@@ -766,9 +767,7 @@ Veräusserungen, bei denen die wirtschaftliche Verfügungsgewalt direkt oder ind
 beweglichem Vermögen.
 
 11
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -846,7 +845,7 @@ angefallenen beruflichen Auslagen der steuerpflichtigen Person übersteigen und 
 3
 Spesenvergütungen sind im Lohnausweis zu bescheinigen.
 c) Berufsunkostenpauschalen
-§ 21.1b) Anstelle der nachzuweisenden effektiven Berufsunkosten
+§ 21.1c) Anstelle der nachzuweisenden effektiven Berufsunkosten
 können folgende Pauschalbeträge abgezogen werden:
 a) eine Pauschale von 600 Franken für die Fahrten zwischen Wohnund Arbeitsstätte;
 b) eine Pauschale für die Mehrkosten der auswärtigen Verpflegung;
@@ -857,15 +856,13 @@ c) eine Pauschale von 900 Franken für alle übrigen Berufsunkosten.
 2
 Ist die steuerpflichtige Person nur während eines Teils der Steuerperiode erwerbstätig, so sind die Pauschalbeträge verhältnismässig zu
 kürzen.
-1b)
+1c)
 
 § 21 Abs. 1 lit. a und c in der Fassung des RRB vom 12. 10. 2004 (wirksam seit
 1. 1. 2005).
 
 13
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -968,9 +965,7 @@ an den steuerlichen Wohnsitz sowie die Fahrkosten zwischen auswärtiger Unterkun
 § 25 Abs. 5 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
 
 15
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1056,9 +1051,7 @@ Grundstücken des Geschäftsvermögens richtet sich die zeitliche Zuteilung der 
 Wechsel der Methode ist zulässig, soweit sachliche Gründe dafür bestehen.
 
 17
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1124,9 +1117,7 @@ Art. 5 bis 8 der Verordnung des Schweizerischen Bundesrates vom 24. August
 Nutzung erneuerbarer Energien, SR 642.116.1.
 
 19
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1152,23 +1143,30 @@ Unterhaltsbeiträge an den rechtlich oder tatsächlich getrennt lebenden Ehegatt
 sondern in einem Gesamtbetrag zusammengefasst sind, werden wie
 folgt aufgeteilt:
 Anzahl Kinder
+
 Anteil Ehegatte
+
 Anteil Kinder
+
 1
-2/3
-1/3
 2
-1/2
-1/2
 3
-2/5
-3/5
 4 und mehr
-1/3
+
 2/3
+1/2
+2/5
+1/3
+
+1/3
+1/2
+3/5
+2/3
+
 3
 Kapitalabfindungen, die der Abgeltung von Unterhaltsansprüchen
 dienen, sind nicht abziehbar.
+
 c) Krankheitskosten
 § 40. Als Krankheits-, Unfall- und Invaliditätskosten im Sinne von
 § 33 lit. a StG gelten die Aufwendungen für Massnahmen zur Erhaltung
@@ -1225,19 +1223,21 @@ dessen notwendigen Unterhalt zur Hauptsache bestreitet.
 2
 Der Abzug für alleinstehende Eltern erwerbsunfähiger oder in Ausbildung stehender volljähriger Kinder steht jenem Elternteil zu, der mit
 dem Kind alleine lebt und dessen notwendigen Unterhalt zur Hauptsache bestreitet.
-3
-Der Abzug steht Personen, die im Konkubinat oder in anderen Formen häuslicher Gemeinschaft zusammen mit Erwachsenen leben,
-nicht zu.
-21
-1. 1. 2006
 
-72
+21
+1. 1. 2007 75
 
 640.110
 
 Allgemeine Steuern
 
+3
+
+Der Abzug steht Personen, die eine faktische Lebensgemeinschaft
+führen oder in anderen Formen häuslicher Gemeinschaft leben, nicht
+zu.4a)
 3. Abzug für alleinstehende Rentner und Rentnerinnen
+
 § 43. Der Rentnerabzug steht unverheirateten, geschiedenen, getrenntlebenden oder verwitweten Personen zu, die das Alter für den
 Bezug der ordentlichen AHV-Rente erreicht haben.
 2
@@ -1266,7 +1266,11 @@ Angehörige der häuslichen Gemeinschaft.
 5
 Bestand, Höhe und Notwendigkeit der Auslagen sind von der steuerpflichtigen Person mit geeigneten Belegen nachzuweisen.
 
+4a)
+
 22
+
+§ 42 Abs. 3 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12. 2006).
 
 Steuerverordnung
 
@@ -1308,9 +1312,7 @@ Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und
 buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie umgerechnet.
 
 23
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1407,12 +1409,13 @@ des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundst
 1425);
 – für die Steuerperiode 2005 wird der Kapitalisierungssatz zur Bestimmung
 des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 18. 10. 2005, KtBl 2005 II
-1542).
+1542);
+– für die Steuerperiode 2006 wird der Kapitalisierungssatz zur Bestimmung
+des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 26. 9. 2006, KtBl 2006 II
+1409).
 
 25
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1506,9 +1509,7 @@ Noch nicht fällige Steuerschulden sind nicht abziehbar.
 § 55, Titel: Siehe Fussnote 8.
 
 27
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1570,9 +1571,7 @@ Massgebend sind die Vorschriften des Bundesgesetzes über die berufliche Alters-
 § 61 Abs. 3 beigefügt durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 29
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1639,9 +1638,7 @@ handelsrechtlicher Grundsätze der Erfolgsrechnung als Aufwand belastet worden s
 § 66: Siehe Fussnote 11b.
 
 31
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1701,9 +1698,7 @@ verrichtet wird.
 2003).
 
 33
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1784,9 +1779,7 @@ Schweiz erwirtschafteten Umsätze wie auch der damit verbundene
 Aufwand nicht mehr als 20 Prozent des gesamten Umsatzes bzw. Aufwands der steuerpflichtigen Gesellschaft ausmachen.
 
 35
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1846,9 +1839,7 @@ Bestimmend für das Verhältniskapital ist das gesamte steuerbare
 Eigenkapital zu Beginn der Steuerperiode.
 
 37
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -1929,9 +1920,7 @@ Scheidung oder Trennung vorzunehmen und wird an die ordentlich veranlagte Einkom
 In allen Fällen bleibt § 119 vorbehalten.
 
 39
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2002,9 +1991,7 @@ ist anteilmässig zu bewilligen.
 § 87 Abs. 3 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 41
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2082,9 +2069,7 @@ mehrere Grundstückgewinne erzielt worden sind, zunächst mit den in
 diesem Jahr zuerst entstandenen Gewinnen verrechnet.
 
 43
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2167,9 +2152,7 @@ in der eine Scheidung oder eine Trennung erfolgte, werden den Ehegatten im folge
 § 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
 
 45
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2266,9 +2249,7 @@ innert eines Jahres seit Abgabe der vollständig ausgefüllten Steuererklärung 
 § 110 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
 47
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2363,9 +2344,7 @@ Tarif des für die Besteuerung zuständigen Kantons erheben und sie direkt diese
 17a)
 
 49
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2461,9 +2440,7 @@ im Sinne von § 76 mittels einer gemäss Weisungen der Steuerverwaltung aufgegli
 § 121, Titel: Siehe Fussnote 16.
 
 51
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2548,9 +2525,7 @@ Die Kommissionssekretäre und Kommissionssekretärinnen haben in
 den Verhandlungen beratende Stimme.
 
 53
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2628,9 +2603,7 @@ sie verpflichtet, dem Kanton die Verfahrens- und Anwaltskosten zu
 vergüten.
 
 55
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2659,12 +2632,12 @@ periodischen Steuern (Grundstückgewinn-, Erbschafts- und Schenkungssteuer) frü
 22)
 
 § 137 Abs. 1: Der Satz für den Zinsausgleich ist wie folgt festgelegt worden:
-– für das Kalenderjahr 2004 bei den natürlichen und juristischen Personen auf
-1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 14. 10. 2003, KtBl 2003 II 1465);
 – für das Kalenderjahr 2005 bei den natürlichen und juristischen Personen auf
 1,5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 19. 10. 2004, KtBl 2004 II 1457);
 – für das Kalenderjahr 2006 bei den natürlichen und juristischen Personen auf
-1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 10. 2005, KtBl 2005 II 1542).
+1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 18. 10. 2005, KtBl 2005 II 1542);
+– für das Kalenderjahr 2007 bei den natürlichen und juristischen Personen auf
+1% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 26. 9. 2006, KtBl 2006 II 1409).
 23)
 § 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12.
 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam seit 1. 1.
@@ -2712,20 +2685,22 @@ Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich
 und begründet einzureichen.
 
 57
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
 Allgemeine Steuern
 
 4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer
-a) Mahngebühren
-§ 144. Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern,
-Zinsen, Bussen oder Gebühren nicht auf den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese Erinnerung ist gebührenfrei.
+a) Mahn- und Inkassogebühren23a)
+§ 144.23a) Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern, Zinsen, Bussen oder Gebühren nicht auf den vorgeschriebenen
+Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert.
+Diese Erinnerung ist gebührenfrei.
 2
-Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben.23a)
+Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben.
+3
+Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung eingeleitet werden, erhebt die Steuerverwaltung für ihre Inkassomassnahmen eine Umtriebsgebühr von
+50 Franken.
 b) Gebühren für Fristerstreckungen
 § 145.24) Für Gesuche um Erstreckung der Frist für die Zahlung der
 Steuer wird eine Fristerstreckungsgebühr von 40 Franken erhoben.
@@ -2744,7 +2719,25 @@ iii. steuererlass
 1. Erlassgegenstand und Erlassgründe
 § 146. Gegenstand eines Erlassgesuches können Steuern, Zinsen,
 Bussen, Gebühren oder Verfahrenskosten sein. Diese müssen rechtskräftig festgesetzt und dürfen grundsätzlich noch nicht bezahlt sein.
+
+23a)
+
+§ 144: Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006);
+Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006);
+Abs. 3 beigefügt durch den vorerwähnten RRB vom 5. 12. 2006.
+24)
+§ 145: Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1.
+2006); Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit
+31. 12. 2001).
+
+58
+
+Steuerverordnung
+
+640.110
+
 2
+
 Eine Notlage liegt vor, wenn der ganze geschuldete Betrag in einem
 Missverhältnis zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der
 Lebenshaltungskosten auf das Existenzminimum in absehbarer Zeit
@@ -2752,23 +2745,7 @@ nicht vollumfänglich beglichen werden kann. In jedem Fall liegt eine
 Notlage vor bei Einkommens- und Vermögenslosigkeit oder wenn die
 öffentliche Hand für die Lebenshaltungskosten der steuerpflichtigen
 Person und deren Familie aufkommen muss.
-
-23a)
-24)
-
-58
-
-§ 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 145: Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1.
-2006); Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31.
-12. 2001).
-
-Steuerverordnung
-
-640.110
-
 3
-
 Von einem vollständigen oder teilweisen Erlass kann insbesondere
 abgesehen werden, wenn:
 a) die steuerpflichtige Person ihre Pflichten im Veranlagungsverfahren ernstlich verletzt hat;
@@ -2794,9 +2771,7 @@ Der Erlassentscheid wird der gesuchstellenden Person schriftlich
 mitgeteilt. Er kann eine kurze Begründung enthalten. Gegen einen Erlassentscheid ist kein Rechtsmittel möglich.
 
 59
-1. 1. 2006
-
-72
+1. 1. 2007 75
 
 640.110
 
@@ -2869,6 +2844,4 @@ Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 Titel 9. Teil: Siehe Fussnote 28.
 
 61
-1. 1. 2006
-
-72
+1. 1. 2007 75
