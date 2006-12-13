@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "331.300"
 title: "Grossratsbeschluss betreffend Genehmigung des Staatsvertrages zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das Universitäts-Kinderspital beider Basel (Kinderspitalvertrag)"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18796/de"
+version: "2006-12-14"
+source: "https://www.lexfind.ch/tolv/18797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4381"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Trägerkantone sind die Kantone Basel-Stadt und Basel-Landschaft.
 Das Universitäts-Kinderspital beider Basel hat Sitz in Liestal.
 
 1
-1. 1. 2003 63
+1. 1. 2007 75
 
 331.300
 
@@ -125,7 +125,7 @@ o) Er ist um frühzeitige und umfassende Information der Trägerkantone besorgt.
 § 6 Abs. 2 lit. a: Das hier zitierte Spitalstatut vom 23. 11. 1998 kann beim Sanitätsdepartement oder beim Kinderspitalrat bezogen werden.
 
 3
-1. 1. 2003 63
+1. 1. 2007 75
 
 331.300
 
@@ -206,7 +206,7 @@ Bei der Bemessung der Tarife und Taxen ist auf die Behandlungsund Betriebskosten
 die Bestimmungen des Sozialversicherungsrechts des Bundes zur Tarifgestaltung.
 
 5
-1. 1. 2003 63
+1. 1. 2007 75
 
 331.300
 
@@ -270,6 +270,41 @@ allen kantonalen und kommunalen Steuern befreit.
 Oberaufsicht der Trägerkantone5)
 § 19.5) Das verfassungsmässige Oberaufsichtsrecht der Parlamente
 der Trägerkantone über das Universitätskinderspital bleibt gewährleistet.
+Interparlamentarische Geschäftsprüfungskommission
+§ 19a.6) Die Trägerkantone setzen eine interparlamentarische Geschäftsprüfungskommission ein.
+2
+Die interparlamentarische Geschäftsprüfungskommission ist gemeinsames Organ der Oberaufsicht der Trägerkantone.
+3
+Das Parlament jedes Trägerkantons wählt für die Dauer der jeweiligen kantonalen Legislaturperiode sieben Parlamentsmitglieder in die
+interparlamentarische Geschäftsprüfungskommission.
+4
+Die interparlamentarische Geschäftsprüfungskommission konstituiert sich selbst.
+5
+Sie hat folgende Aufgaben und Befugnisse:
+a) Sie prüft den Vollzug des Staatsvertrages und erstattet den Parlamenten Bericht;
+b) Sie prüft die Berichterstattung zum Leistungsauftrag und nimmt
+den Geschäftsbericht und den Revisionsbericht zur Kenntnis;
+c) Sie lässt sich vom Kinderspitalrat im Rahmen ihrer Zuständigkeiten rechtzeitig und umfassend informieren;
+
+5)
+6)
+
+§ 19 samt Titel: Siehe Fussnote 1.
+§ 19a eingefügt durch Beschluss der Regierungen der Kantone Basel-Stadt und
+Basel-Landschaft vom 4. 7. 2006 (wirksam seit 14. 12. 2006).
+
+7
+1. 1. 2007 75
+
+331.300
+
+Staatliche Spitäler
+
+d) Sie kann die Regierungen ersuchen, den Parlamenten der Trägerkantone Änderungen dieses Vertrages oder besondere oberaufsichtsrechtliche Massnahmen zu beantragen;
+e) Sie kann den Finanzkontrollen der Trägerkantone Aufträge erteilen.
+6
+Die Parlamente der Trägerkantone können ihr im Rahmen des Oberaufsichtsrechts gemeinsam weitere Zuständigkeiten und Kompetenzen
+übertragen.
 Haftung
 § 20. Die Haftung des Universitäts-Kinderspitals, seiner Organe
 sowie seiner Mitarbeiterinnen und Mitarbeiter richtet sich sinngemäss
@@ -282,18 +317,6 @@ Die Verfahrensleitung obliegt der Volkswirtschafts- und Sanitätsdirektion des K
 3
 Verfügungen und Entscheide des Kinderspitalrates können beim
 Verwaltungsgericht des Kantons Basel-Landschaft angefochten werden. Das Verfahren richtet sich nach den Vorschriften des basellandschaftlichen Verwaltungsprozessrechts.
-
-5)
-
-§ 19 samt Titel: Siehe Fussnote 1.
-
-7
-1. 1. 2003 63
-
-331.300
-
-Staatliche Spitäler
-
 Streitigkeiten
 § 22. Streitigkeiten zwischen den Trägerkantonen aus diesem Vertrag
 sollen möglichst unter Ausschluss des Rechtsweges beigelegt werden.
@@ -302,6 +325,13 @@ Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bes
 3
 Jede Partei bezeichnet im Streitfall eine Richterin oder einen Richter, die zusammen eine Vorsitzende oder einen Vorsitzenden bestimmen. Können sie sich nicht einigen, so wird die oder der Vorsitzende
 von der Präsidentin oder dem Präsidenten des Schweizerischen Bundesgerichts bestimmt.
+
+8
+
+Kinderspitalvertrag mit BL
+
+331.300
+
 Übergangsbestimmungen
 § 23. Auf den Zeitpunkt des Wirksamwerdens dieses Vertrages übertragen die Trägerkantone sämtliche bislang dem Betrieb des Basler
 Kinderspitals und der Kinderklinik am Kantonsspital Bruderholz dienenden Gerätschaften und übrigen Mobilien dem Universitäts-Kinderspital. Es werden keine Entschädigungen verrechnet. Ausgenommen
@@ -315,18 +345,19 @@ Auf den Zeitpunkt des Wirksamwerdens dieses Vertrages wird eine
 von den Regierungen der Trägerkantone zu genehmigende Eröffnungsbilanz für das Universitäts-Kinderspital erstellt. Diese gibt unter
 anderem Auskunft über die dem Universitäts-Kinderspital zur Verfügung stehenden Betriebsmittel, einschliesslich allfällig zu übertragender Debitoren und Kreditoren.
 
-8
-
-Kinderspitalvertrag mit BL
+9
+1. 1. 2007 75
 
 331.300
+
+Staatliche Spitäler
 
 Schlussbestimmungen
 § 24. Dieser Vertrag bedarf der Genehmigung durch die Parlamente
 der Trägerkantone.
 2
 Er wird gleichzeitig mit dem Wirksamwerden der Änderung vom
-3. Juni 1998 des Spitalgesetzes des Kantons Basel-Stadt und der Änderung vom 11. Juni 1998 des Spitalgesetzes des Kantons Basel-Landschaft wirksam.6)
+3. Juni 1998 des Spitalgesetzes des Kantons Basel-Stadt und der Änderung vom 11. Juni 1998 des Spitalgesetzes des Kantons Basel-Landschaft wirksam.7)
 3
 Er kann von jedem Kanton unter Einhaltung einer Kündigungsfrist
 von drei Jahren auf Ende eines Kalenderjahres, frühestens aber auf den
@@ -353,9 +384,8 @@ Der Landschreiber: Walter Mundschin
 Vom Landrat des Kantons Basel-Landschaft genehmigt am 11. Juni
 1998.
 
-6)
+7)
 
 Wirksam seit 1. 1. 1999.
 
-9
-1. 1. 2003 63
+10
