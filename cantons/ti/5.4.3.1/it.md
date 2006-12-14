@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.4.3.1"
 title: "Legge sul promovimento e il coordinamento delle colonie di vacanza"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/109629/it"
+version: "2006-12-15"
+source: "https://www.lexfind.ch/tolv/109631/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20571"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ Scopo della legge
 Art. 1
 pianificazione cantonale in materia:
 a) la costruzione, l’ammodernamento e l’ampliamento delle colonie di vacanza riconosciute;
-b) il finanziamento delle spese di esercizio delle colonie di vacanza riconosciute;
-c) il ﬁnanziamento delle spese per soggiorni di vacanza promossi da enti pubblici e privati in conformità
-delle disposizioni di questa legge;
+b) il ﬁnanziamento delle spese di esercizio delle colonie di vacanza per i soggiorni di vacanza riconosciuti
+promossi da enti pubblici e privati;1)
+c) …2)
 d) la formazione e il perfezionamento del personale.
 2I sussidi sono concessi secondo le direttive del Consiglio di Stato.
 Riconoscimento di colonie di vacanza
@@ -36,21 +36,19 @@ Riconoscimento di colonie di vacanza
 Art. 2
 condizioni:
 a) accolgono minorenni domiciliati nel Cantone senza discriminazioni di qualsiasi natura;
-b) dispongono di personale direttivo, educativo e di cura in numero suﬃciente avente i requisiti morali e
-professionali richiesti dall’attività svolta dalla colonia;
+b)
+dispongono di personale direttivo e educativo in numero suﬃciente avente i requisiti morali e
+professionali richiesti dall’attività svolta dalla colonia;3)
 c) dispongono di locali e attrezzature idonei;
-d) rispettano le direttive della pianificazione cantonale.
+d) …4)
 2Per le colonie di vacanza di nuova creazione la domanda di riconoscimento deve essere preventivamente
 presentata al Dipartimento competente.
-3Contro le decisioni del Dipartimento è data facoltà di ricorso al Consiglio di Stato.
-Colonie di vacanza gestite da terzi
-1Le condizioni stabilite dalla presente legge sono applicabili per la concessione di sussidi
+3 5)
+…
 Art. 3
-giornalieri (art. 6 e 7) per minorenni affidati a una colonia gestita da terzi.
-2Il soggiorno dovrà tuttavia essere organizzato da un ente riconosciuto che ne assuma la responsabilità e vi
-deleghi un numero adeguato di propri monitori.
-3Il Consiglio di Stato può ﬁssare ulteriori condizioni, in particolare per quanto attiene al numero dei
-partecipanti, nel decreto di concessione del sussidio.
+
+…6)
+
 Sussidi:
 a) per le colonie montane
 Art. 4
@@ -67,19 +65,21 @@ educative e logistiche tali da poter essere messe a disposizione di scuole pubbl
 oppure se rivestono, per utilizzazione o specializzazione, un carattere di particolare interesse pubblico.
 4I sussidi sono concessi dal Consiglio di Stato per un importo sino a fr. 100’000.- e dal Gran Consiglio per
 un importo superiore.
-
 b) per le colonie al mare
 1Per l’acquisto del terreno e sulla spesa preventiva per la costruzione, l’ampliamento e
 Art. 5
 l’ammodernamento delle colonie di vacanza al mare riconosciute il Cantone versa un contributo annuo sino
 al 3% del capitale investito per un periodo di 20 anni.
-2Viene pure concesso un sussidio sino ad un massimo del 50% per l’acquisto delle attrezzature e
+
+2Viene
+
+pure concesso un sussidio sino ad un massimo del 50% per l’acquisto delle attrezzature e
 dell’arredamento.
 3I sussidi sono deliberati dal Consiglio di Stato per un importo sino a fr. 6’000.- l’anno e dal Gran Consiglio
 per importi superiori.
 c) per l’esercizio
 1
-Art. 61)2)
+Art. 67)8)
 Per garantire un regolare esercizio e un eﬃciente funzionamento alle colonie di vacanza
 riconosciute dallo Stato, il Consiglio di Stato può concedere alle stesse un contributo ﬁsso stabilito a
 preventivo per giornata ponderata e ospite minorenne.
@@ -91,25 +91,26 @@ proporzionalmente.
 d) per i soggiorni di vacanza
 per minorenni bisognosi di cure
 1
-Art. 73)4)
+Art. 79)10)
 Il Consiglio di Stato può concedere un contributo ﬁsso per giornata ponderata e ospite,
 comunque non superiore al 60% dei costi per giornata di presenza, per i soggiorni di vacanza per minorenni
-bisognosi di particolare cura organizzati da enti riconosciuti dallo Stato in conformità di direttive speciali.
+bisognosi di particolare cura organizzati da enti riconosciuti dallo Stato in conformità con i dispositivi
+disciplinati dal Regolamento di applicazione.11)
 2
 In caso di numero di giornate/ospite eﬀettivo inferiore a quanto preventivato, il contributo sarà ridotto
 proporzionalmente.
 e) per la formazione e
 il perfezionamento del personale
-aa) In generale5)
-Art. 86)
+aa) In generale12)
+Art. 813)
 Il Consiglio di Stato può partecipare al ﬁnanziamento delle spese di formazione e di
 perfezionamento del personale delle colonie di vacanza mediante la concessione di sussidi agli enti gestori
 di tali attività oppure concedendo assegni di studio e prestiti alle persone che frequentano questi corsi
 secondo i criteri stabiliti dal regolamento di applicazione.
 bb) Enti e scuole
 1
-Art. 8a7)8) Il finanziamento degli enti che offrono corsi di formazione e di perfezionamento è assicurato da
-tutte le entrate d’esercizio e dal contributo globale dello Stato.
+Art. 8a14)15) Il ﬁnanziamento degli enti che oﬀrono corsi di formazione e di perfezionamento è assicurato
+da tutte le entrate d’esercizio e dal contributo globale dello Stato.
 2
 Il contributo globale è calcolato annualmente dal Consiglio di Stato sulla base dei compiti attribuiti all’ente
 sussidiato mediante contratto di prestazione e sulla base della relativa attività.
@@ -132,11 +133,13 @@ Commissione - Requisiti delle domande di sussidiamento
 Commissione per le colonie di vacanza
 1Il Consiglio di Stato nomina ogni quadriennio una Commissione per le colonie di vacanza.
 Art. 11
-2La Commissione è organo consultivo del Dipartimento competente: in particolare essa è chiamata a dare il
-suo avviso su ogni questione riguardante il coordinamento e il sussidiamento delle colonie di vacanza.
+2
+La Commissione è organo consultivo del Dipartimento competente: in particolare può essere chiamata a
+dare il suo avviso su ogni questione riguardante il coordinamento e il sussidiamento delle colonie di
+vacanza.16)
 3Le competenze e il funzionamento della Commissione sono ulteriormente precisati dal regolamento di
-
 applicazione della legge.
+
 Requisiti delle domande di sussidiamento
 Art. 12
 Il regolamento di applicazione della legge stabilisce i termini di presentazione delle domande di
@@ -157,7 +160,7 @@ competente.
 statistico.
 Art. 15
 
-…9)
+…17)
 
 Altri obblighi:
 a) in generale
@@ -200,17 +203,12 @@ d) o alle condizioni particolari fissate in base ad essa;
 quando le colonie di vacanza riconosciute vengono destinate ad altro scopo o alienate.
 2Contro la decisione che ordina la restituzione dei sussidi l’interessato può ricorrere al Tribunale
 amministrativo.
-
 3È riservata l’azione penale.
 
-Norme transitorie: riconoscimento; sussidio
-per l’esercizio e le attrezzature
 Art. 21
-Il riconoscimento della colonia ed i sussidi per l’esercizio di cui all’art. 6, e per l’acquisto delle
-attrezzature e dell’arredamento di cui all’art. 4 Capitoloverso 1, lettera a), sono concessi alle colonie di
-vacanza esistenti che rispondono alle condizioni di cui all’art. 2 lettere a) e b) a decorrere dall’entrata in
-vigore di questa legge e per un periodo di cinque anni consecutivi, ritenuto che entro siﬀatto termine esse
-debbano adeguarsi anche ai requisiti posti dall’art. 2 lettera c).
+
+…18)
+
 Norme di applicazione
 Art. 22
 Il Consiglio di Stato stabilisce le norme di applicazione della legge; esso designa il Dipartimento
@@ -222,7 +220,7 @@ Gli art. 10, 15 bis, 15 ter, 15 quater, 15 quinquies della legge per la protezio
 dell’infanzia, della fanciullezza e dell’adolescenza del 15 gennaio 1963 sono abrogati.
 2
 L’art. 16 della legge per la protezione della maternità, dell’infanzia, della fanciullezza e dell’adolescenza del
-15 gennaio 1963 è abrogato e sostituito dal seguente:10)
+15 gennaio 1963 è abrogato e sostituito dal seguente:19)
 Entrata in vigore
 Art. 24
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
@@ -233,31 +231,31 @@ Pubblicata nel BU 1974, 149.
 Note:
 1)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 2)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Lett. abrogata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 3)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 4)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Lett. abrogata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 5)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Cpv. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 6)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
 
 7)
 
-Art. introdotto dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
 
 8)
 
@@ -265,8 +263,44 @@ Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 9)
 
-Art. abrogato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
 
 10)
+
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+
+11)
+
+Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
+
+12)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+
+13)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+
+14)
+
+Art. introdotto dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+
+15)
+
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+
+16)
+
+Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
+
+17)
+
+Art. abrogato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 256.
+
+18)
+
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 514.
+
+19)
 
 La modifica qui appressa è inserita nella L menzionata.
