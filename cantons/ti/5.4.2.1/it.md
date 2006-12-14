@@ -1,106 +1,101 @@
 ---
 jurisdiction: "TI"
 number: "5.4.2.1"
-title: "Legge che promuove la ginnastica e lo sport"
+title: "Legge sull’educazione fisica e lo sport"
 lang: "it"
-version: "1982-03-31"
-source: "https://www.lexfind.ch/tolv/121753/it"
+version: "2006-12-15"
+source: "https://www.lexfind.ch/tolv/121778/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21997"
 format: "pdf"
 ---
 
 5.4.2.1
 Legge
-che promuove la ginnastica e lo sport
-(del 13 settembre 1976)
+sull’educazione fisica e lo sport
+(del 16 ottobre 2006)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-vista la legge federale che promuove la ginnastica e lo sport del 17 marzo 1972 e le relative ordinanze di
-applicazione;
-visto il messaggio 12 marzo 1976 n. 2134 del Consiglio di Stato,
-d e c r e t a :
-I. Principi
-Scopo e compiti
-1Lo Stato promuove l’ educazione ﬁsica secondo quanto prescritto dalla legislazione federale
+DELLA REPUBBLICA E CANTONE TICINO
+visti:
+la Legge federale che promuove la ginnastica e lo sport del 17 marzo 1972 e le relative
+ordinanze di applicazione;
+il messaggio 5 luglio 2005 n. 5675 del Consiglio di Stato;
+il rapporto 4 ottobre 2006 n. 5675 R della Commissione della legislazione,
+decreta:
+Scopo, obiettivi e compiti
+1Lo Stato promuove l’educazione fisica e lo sport a favore dello sviluppo dei giovani,
 Art. 1
-sulla materia e dalle norme di attuazione contenute nella presente legge.
-2Esso interviene direttamente nei settori di sua competenza e, indirettamente, sostenendo, animando e
-coordinando le attività sportive.
-II. Interventi dello Stato
+nell’interesse della salute pubblica e delle attitudini fisiche generali della popolazione, secondo
+quanto prescritto dalla legislazione federale e dalle norme di attuazione della presente legge.
+2Esso interviene direttamente nei settori di sua competenza e, indirettamente, sostenendo,
+animando e coordinando le attività sportive.
 Educazione fisica nella scuola
 a) insegnamento obbligatorio
 Art. 2
-Le scuole nelle quali l’ insegnamento della ginnastica e dello sport è obbligatorio in virtù degli
-artt. 2 cpv. 2 e 3 della legge federale sono:
-scuole obbligatorie;
-scuole secondarie;
-scuole medie superiori;
-scuole professionali;
-scuole e corsi per apprendisti, entro i termini fissati dalla legislazione federale.
+Le scuole nelle quali l’insegnamento dell’educazione fisica è obbligatorio in virtù
+dell’art. 2 cpv. 1 e 2 e dell’art. 3 della Legge federale sono:
+le scuole elementari e le scuole medie;
+le scuole medie superiori;
+le scuole professionali secondarie.
 b) sport scolastico facoltativo
-1Lo Stato anima e coordina lo sport scolastico facoltativo giusta l’ art. 4 della legge federale ed
 Art. 3
-assume gli oneri che ne derivano.
-2La metà delle indennità pagate ai monitori è assunta dal Cantone. Il Consiglio di Stato ne ﬁssa l’
-ammontare.
-Gioventù e sport
-1Il movimento Gioventù e Sport ha lo scopo di perfezionare l’ allenamento sportivo dei giovani, di
+Lo Stato promuove e sostiene lo sport scolastico facoltativo nei modi previsti dalla
+legislazione federale e cantonale.
+Gioventù e Sport
+1Il Consiglio di Stato organizza, per il tramite del Dipartimento competente, l’attività di
 Art. 4
-entrambi i sessi, tra il quattordicesimo e il ventesimo anno di età, nonché di educarli a un modo di vita sano.
-2La partecipazione è facoltativa.
-3Il Consiglio di Stato organizza l’ attività di Gioventù e Sport in conformità della legislazione federale.
-4Il Consiglio di Stato conclude un’ assicurazione RC.
-Debili e anziani
+Gioventù e Sport in conformità alla legislazione federale.
+2Il Consiglio di Stato conclude un’assicurazione sulla responsabilità civile.
+Disabili e anziani
 Art. 5
-Il Cantone promuove e coordina l’ educazione ﬁsica particolare per i debili ﬁsici e mentali e per
-gli anziani.
+Lo Stato promuove e collabora con gli enti preposti all’organizzazione delle attività
+sportive a favore dei disabili e degli anziani.
 Impianti sportivi
-1Lo Stato coordina la realizzazione degli impianti sportivi su tutto il territorio del Cantone.
-Art. 61)
-2Lo Stato e i Comuni mettono gli impianti a disposizione delle organizzazioni che si occupano di sport per la
-gioventù e per gli adulti, compatibilmente con le esigenze scolastiche.
-3Lo Stato e i Comuni possono chiedere alle organizzazioni il pagamento di una tassa d’ uso.
+1Il Cantone allestisce ed aggiorna un inventario degli impianti sportivi esistenti sul
+Art. 6
+territorio cantonale.
+2Il Cantone e i comuni mettono a disposizione di utenti e di organizzazioni che si occupano di
+sport, gli impianti sportivi compatibilmente con le esigenze scolastiche.
+3Il Cantone e i comuni possono chiedere agli utenti il pagamento di una tassa d’uso.
 Sussidi cantonali
-1Lo Stato concede sussidi per gli impianti riconosciuti dalla Confederazione in conformità dell’
+1Il Cantone concede sussidi per gli impianti sportivi scolastici dei comuni e dei consorzi
 Art. 7
-art. 12 cpv. 2 della legge federale.
+conformemente alla legislazione federale e cantonale.
+2Il tipo di impianti sussidiabili e l’ammontare degli aiuti finanziari è stabilito da uno specifico
+regolamento.
+Fondo Sport-toto
+1Il Fondo Sport-toto è alimentato:
+Art. 8
+dai proventi delle lotterie e delle scommesse sportive nazionali e intercantonali e
+dalle relative tasse sulle giocate,
 
-2La misura minima del sussidio è il 10% del costo riconosciuto, la misura massima è il 30%.
-3Lo Stato emana le prescrizioni necessarie aﬃnché tali impianti siano accessibili al movimento Gioventù e
+1
 
-Sport e alle organizzazioni che si occupano dello sport per la gioventù e gli adulti.
-III. Norme organizzative
-Vigilanza
-Art. 82)
-La vigilanza sull’ applicazione delle norme federali in materia di educazione e di sport e la
-competenza per stabilire le eventuali tasse di cui all’ art. 6, limitatamente agli impianti di proprietà dello
-Stato, spettano al Consiglio di Stato.
-Commissione cantonale per lo sport
-1Il Consiglio di Stato designa una Commissione cantonale per lo sport nella quale sono
+versati annualmente al Cantone dalla Società Sport-toto e dalla Società Lotteria intercantonale.
+2Il Consiglio di Stato, attingendo al Fondo Sport-toto e nei limiti della disponibilità del medesimo,
+concede sussidi in conformità allo specifico regolamento.
+Gruppo di coordinamento
+Sport
 Art. 9
-equamente rappresentate anche le discipline sportive.
-2Essa ha compiti consultivi per i problemi inerenti all’ educazione fisica e allo sport.
-Servizio cantonale dell’ educazione fisica e dello sport
+Il Cantone, per il tramite del Dipartimento competente, istituisce un gruppo per il
+coordinamento di tutto quanto concerne le competenze dello Stato in materia di sport. La
+composizione del gruppo è definita dal Dipartimento competente.
+Vigilanza
 Art. 10
-È istituito il servizio cantonale dell’ educazione ﬁsica e dello sport al quale compete l’ attuazione
-delle misure necessarie per promuovere l’ educazione fisica e lo sport.
+La vigilanza sull’applicazione delle norme federali in materia di educazione fisica e di
+sport e la competenza per stabilire le eventuali tasse di cui all’art. 6, limitatamente agli impianti di
+proprietà dello Stato, spettano al Consiglio di Stato.
 Entrata in vigore
-1Trascorsi i termini per l’ esercizio del diritto di referendum, la presente legge è pubblicata nel
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 11
-Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l’ entrata in vigore. 3)
+pubblicata sul Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in
+1
+vigore.
+2La legge che promuove la ginnastica e lo sport del 13 settembre 1976 è abrogata.
 
-Pubblicata nel BU 1977, 123.
+Pubblicata nel BU 2006, 523.
 
-Note:
-1)
+1
 
-Art. modificato il 31.3.1982 - BU 1982, 100.
+Entrata in vigore: 15.12.2006 - BU 2006, 523.
 
-2)
-
-Art. modificato il 31.3.1982 - BU 1982, 100.
-
-3)
-
-Messa in vigore a contare dal 1° giugno 1977.
+2
