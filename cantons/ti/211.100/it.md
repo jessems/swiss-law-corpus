@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/103599/it"
+version: "2006-12-15"
+source: "https://www.lexfind.ch/tolv/103607/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -304,16 +304,18 @@ L’uﬃciale delle esecuzioni e dei fallimenti tiene il registro delle riserve 
 mobili (715) e quello del pignoramento del bestiame (885).
 B. Atti pubblici ed autenticazioni
 (Art. 55 Tit. fin. CCS)
-I Atti pubblici
+1. Atti pubblici
+I. In genere
 Art. 19
 Gli istrumenti, i brevetti e gli inventari notarili sono atti pubblici.
-Sono pure atti pubblici i contratti di vendita e di permuta di beni immobili stesi da un segretario comunale a
-norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 1000.94)
+Sono pure atti pubblici i contratti di vendita e permuta di beni immobili stesi da un segretario comunale a
+norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 2000.--.94)
 2 Istromento
 Art. 20
-La forma del pubblico istromento, quale è prevista dalla legge notarile vigente, è mantenuta
-generalmente come forma dell’atto pubblico.
 
+La forma del pubblico istromento, quale è prevista dalla legge notarile vigente, è mantenuta
+
+generalmente come forma dell’atto pubblico.
 3 Brevetto
 a) Forma
 Art. 2195)
@@ -373,8 +375,8 @@ all’albo comunale, a norma di speciali regolamenti.
 CAPITOLO SECONDO
 Del diritto delle persone
 A. Godimento dei diritti civici
-Rinvio
 
+Rinvio
 Art. 30
 pubblico.
 
@@ -437,9 +439,9 @@ l’indicazione di un termine entro il quale gli interessati possono rispondere.
 C. Persone giuridiche di diritto pubblico
 (Art. 59 CCS)
 I Enti comunitativi
+
 Art. 35
 I patriziati, i vicinati e le degagne, le parrocchie e le fondazioni ecclesiastiche hanno la
-
 personalità giuridica e l’esercizio dei diritti civili in conformità della relativa legislazione particolare.
 Le “bogge” per l’esercizio dell’alpeggiatura hanno la personalità giuridica in quanto i rispettivi regolamenti
 conferiscano loro un fine e degli organi particolari, e siano approvati dal Consiglio di Stato.
@@ -491,8 +493,8 @@ Art. 39125) L’organizzazione e la procedura in materia di tutele e curatele è
 2. Procedura
 Art. 39a126) L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
 discernimento, la persona o l'autorità che ha chiesto la misura e assunte le informazioni del caso, se
-ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale; uguale
 
+ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale; uguale
 competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
 II. Misure provvisionali e spese
 Art. 39b127) 1L'autorità di vigilanza sulle tutele e curatele può adottare d'uﬃcio o a istanza di parte le misure
@@ -1871,8 +1873,8 @@ R provvisorio - BU 1999, 358).
 Art. modiﬁcato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modiﬁca:
 BU 1988, 125.
 94)
-Cpv. modiﬁcato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217; precedente modiﬁca:
-BU 1963, 3.
+Cpv. modiﬁcato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti
+modifiche: BU 1963, 3; BU 1985, 217.
 95)
 
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
