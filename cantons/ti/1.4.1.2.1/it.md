@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "1.4.1.2.1"
 title: "Regolamento d'applicazione della Legge per lo stato di necessità"
 lang: "it"
-version: "2004-04-02"
-source: "https://www.lexfind.ch/tolv/108376/it"
+version: "2006-12-15"
+source: "https://www.lexfind.ch/tolv/108378/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20430"
 format: "pdf"
 ---
@@ -42,13 +42,13 @@ NOC
 a) Composizione
 1
 Art. 4
-Il Capo del NOC è il comandante della polizia cantonale, che è nel contempo il sostituto del
+Il Capo del NOC è il Comandante della Polizia cantonale, che è nel contempo il sostituto del
 Capo dello SMC.
-Il NOC si compone di un nucleo di comando presso la Centrale operativa della polizia cantonale, di uno SM
-mobile della polizia cantonale e dei responsabili dei servizi al fronte: l’uﬃciale di picchetto dei pompieri del
-centro di soccorso interessato, l’uﬃciale sanitario del servizio ambulanze interessato, il capo intervento del
-Dispositivo sanitario per incidenti maggiori, il membro di picchetto della sezione dell’esercizio e della
-manutenzione (strade) e il responsabile dell’Organizzazione regionale della PCi interessata.
+Il NOC si compone di un nucleo di comando presso la Centrale operativa della Polizia cantonale, di uno SM
+mobile della Polizia cantonale e dei responsabili dei servizi al fronte: l’uﬃciale di picchetto dei pompieri del
+Centro di soccorso interessato, l’uﬃciale sanitario del servizio ambulanze interessato, il Capo intervento del
+Dispositivo sanitario per incidenti maggiori, il membro di picchetto dell’Area dell’esercizio e della
+manutenzione (strade) e il responsabile dell’Organizzazione regionale della PCi interessata.3)
 2
 Il capo del NOC designa un Capo intervento; per principio viene prescelto il responsabile in loco del
 servizio più coinvolto nell’evento.
@@ -89,7 +89,7 @@ alla requisizione, nei limiti di legge.
 b) Coordinamento dei servizi
 1
 Art. 8
-La Sezione cura i preparativi, gli aspetti organizzativi ed amministrativi di carattere generale. 3)
+La Sezione cura i preparativi, gli aspetti organizzativi ed amministrativi di carattere generale. 4)
 2Nell’ambito dell’organizzazione di condotta il Dipartimento, tramite il Servizio della difesa integrata,
 collabora con gli altri Dipartimenti, i servizi cantonali, le organizzazioni di soccorso e gli enti esterni,
 assicurandone il coordinamento.
@@ -163,5 +163,9 @@ Nota marginale modificata dal R 30.3.2004; in vigore dal 2.4.2004 - BU 2004, 165
 Cpv. modificato dal R 30.3.2004; in vigore dal 2.4.2004 - BU 2004, 165.
 
 3)
+
+Cpv. modificato dal R 12.12.2006; in vigore dal 15.12.2006 - BU 2006, 543.
+
+4)
 
 Cpv. modificato dal R 30.3.2004; in vigore dal 2.4.2004 - BU 2004, 165.
