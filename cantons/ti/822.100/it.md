@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "822.100"
 title: "Legge d’applicazione della legge federale sugli stupefacenti del 3 ottobre 1951"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/112753/it"
+version: "2006-12-15"
+source: "https://www.lexfind.ch/tolv/112755/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20883"
 format: "pdf"
 ---
@@ -177,69 +177,60 @@ dell’UTR.
 Capitolo III26)
 Obblighi, controlli
 A. Stabilimenti ospedalieri
-LST art. 18 cpv. 1 OST art. 46 e 53 27)
+LST art. 18 cpv. 127)
 1
 Art. 1228)
-Gli stabilimenti ospedalieri e gli istituti di cura devono tenere gli stupefacenti separati dalle altre
-merci, sotto chiave, in locali approvati dall’autorità.
+…
 2
-Detti stabilimenti e istituti devono tenere una contabilità aggiornata del loro movimento di stupefacenti
-corredata dalle ordinazioni sottoscritte dai medici.
+…
 3
-Tale documentazione è da conservare per almeno 10 anni.
+…
 4
-Detti stabilimenti ed istituti devono notiﬁcare entro il 31 marzo di ogni anno al Dipartimento la scorta di
-stupefacenti al 31 dicembre.
-B. Ricette OST art. 3929)
-1
-Art. 1330)
-La ricetta che prescrive stupefacenti deve indicare:
-a) il nome, l’indirizzo e la firma autografa del medico;
-b) il nome, il cognome, l’anno di nascita e l’indirizzo del malato;
-c) la data della compilazione della ricetta;
-d)
-le istruzioni sull’uso e, nel caso di trattamento di tossicomani, sul modo di consegna e di
-somministrazione giornaliera da parte del farmacista.
-2
-La ricetta che prescrive stupefacenti è valida 3 mesi. Nel caso di trattamento di tossicomani la validità è
-limitata a 6 settimane.
-C. Farmacisti OST art. 52 e 55 lett. c) 31)
+Gli stabilimenti ospedalieri e gli istituti di cura devono notiﬁcare entro il 31 marzo di ogni anno al
+Dipartimento la scorta di stupefacenti al 31 dicembre.
+B. Ricette29)
+Art. 13
+
+…30)
+
+C. Farmacisti31)
 1
 Art. 1432)
 I farmacisti sono tenuti a segnalare al Medico cantonale ogni abuso di stupefacenti di cui
 venissero a conoscenza.
 2
-I gerenti responsabili delle farmacie pubbliche sono tenute a conservare per almeno 10 anni i bollettini di
-fornitura, le ricette e le ordinazioni di stupefacenti di medici, dentisti e veterinari.
+…
 3
-Dette ordinazioni e ricette, datate e recanti il timbro della farmacia, devono essere inviate mensilmente per
-esame al Farmacista cantonale assieme ai bollettini di fornitura entro la prima decade del mese successivo.
+Le ordinazioni e le ricette, datate e recanti il timbro della farmacia, devono essere inviate ogni 6 mesi per
+esame al Farmacista cantonale entro la prima decade del semestre successivo.
 D. Messa al sicuro, vendita o distruzione
-LST art. 33 e 8 cpv. 4
-OST art. 17 cpv. 133)
+LST art. 33 e 8 cpv. 433)
 Art. 1534)
 Gli stupefacenti conﬁscati o altrimenti pervenuti allo Stato, ove non debbano essere inviati
-
 all’Uﬃcio federale della sanità pubblica (in seguito detto Uﬃcio federale), devono essere consegnati al
-Farmacista cantonale, il quale provvede a metterli al sicuro, alla loro vendita o distruzione conformemente
-all’art. 33 LST.
+Farmacista cantonale, il quale provvede a metterli al sicuro, alla loro vendita o, ove non possono essere
+altrimenti utilizzati, alla loro trasformazione o distruzione.
 Capitolo IV35)
+Autorizzazioni
 Autorizzazioni
 A. Permessi
 I. di coltivazione, fabbricazione e commercio
-LST art. 4 cpv. 1 OST art. 4, 5 e 6
+LST art. 4 cpv. 136)
 1
-Art. 1636)
+
+1
+
+Art. 1637)
 Le richieste dei permessi di cui all’art. 4, cpv. 1 LST, vanno presentate al Dipartimento nei
 modi e nelle forme prescritte dagli art. 4, rispettivamente 5 e 6 OST.
-II. a mediatori OST art. 737)
+II. a mediatori38)
 2
 Il Dipartimento, ove ritenga fondata la richiesta e suﬃcientemente documentata un’adeguata esperienza
 professionale del mediatore, può accordargli un permesso limitato alla trasmissione di oﬀerte e di campioni
 a’ termini dell’art. 7 OST.
 III. a professionisti con esercizio limitato
-LST art. 9 cpv. 2a38)
-Art. 1739)
+LST art. 9 cpv. 2a39)
+Art. 1740)
 I medici, dentisti, veterinari e i gerenti responsabili di una farmacia pubblica od ospedaliera
 ammessi all’esercizio limitato della professione a norma della legge sulla promozione della salute e il
 coordinamento sanitario, sono autorizzati, sentito l’avviso dell’Uﬃcio federale della sanità, a procurarsi,
@@ -247,27 +238,26 @@ detenere, usare e dispensare stupefacenti, sotto la loro responsabilità e nei l
 regolamentare della professione.
 IV.
 1. a stabilimenti ospedalieri
-LST art. 14 cpv. 1 OST art. 9, 14 cpv. 1 lett. b) e 15
+LST art. 14 cpv. 141)
 1
-Art. 1840)
+Art. 1842)
 Le richieste dei permessi di cui all’art. 14, cpv. 1 LST, vanno presentate al Dipartimento nei
 modi e nelle forme prescritti dall’art. 9 OST.
 2
 Le domande di rinnovo di questi permessi devono essere inviate al Dipartimento entro il 30 novembre
 precedente la loro scadenza.
+2. a istituti di cura stranieri o d’altri Cantoni
+LST art. 9 cpv. 543)
 3
 Venendo meno una delle condizioni che hanno giustiﬁcato la concessione del permesso, il Dipartimento, in
 seguito a notifica del detentore o d’ufficio, ne decreta la revoca.
-2. a istituti di cura stranieri o d’altri Cantoni
-LST art. 9 cpv. 541)
 4
 Gli stabilimenti ospedalieri e gli istituti di cura stranieri o di altri Cantoni sono assimilati agli istituti di cura a’
 sensi della legislazione sanitaria cantonale.
 V. ad istituti scientifici
-LST art. 14 cpv. 2
-OST art. 10, 14 cpv. 1 lett. b) e 15 42)
+LST art. 14 cpv. 244)
 1
-Art. 1943)
+Art. 1945)
 Le richieste dei permessi di cui all’art. 14, cpv. 2 LST, vanno presentate al Dipartimento nei
 modi e nelle forme prescritti dall’art. 10 OST.
 2
@@ -277,48 +267,52 @@ precedente la loro scadenza.
 Venendo a mancare una delle condizioni che hanno giustiﬁcato la concessione del permesso, il
 Dipartimento, in seguito a notifica del detentore o d’ufficio, ne decreta la revoca.
 B. Custodia di colture e scorte
-LST art. 4 e 14 cpv. 1 e 2
-OST art. 4, 5, 6, 9, 10 e 17 44)
-Art. 2045)
+LST art. 4 e 14 cpv. 1 e 246)
+Art. 2047)
 In caso di estinzione, annullamento o revoca dei permessi concessi a fabbriche, ditte
 commerciali e persone, stabilimenti ospedalieri ed istituti di cura, istituti scientiﬁci ai sensi degli art. 4 e 14
 LST, eventuali colture di piante da alcaloidi o canapa, come pure eventuali scorte di stupefacenti sono
 affidate alla custodia del Farmacista cantonale, che provvede in conformità con l’art. 15.
 C. Autorizzazioni speciali
-LST art. 15a cpv. 546)
+LST art. 15a cpv. 548)
 1
-Art. 2147)
+Art. 2149)
 Autorizzazioni speciali a’ sensi dell’art. 15a, cpv. 5 LST, sono accordate dal Dipartimento a
-
 medici operanti in stabilimenti ospedalieri riconosciuti dal Cantone per il trattamento dei tossicomani ivi
 ricoverati.
 2
 Il Consiglio di Stato può ammettere e disciplinare la prescrizione, la consegna e la somministrazione di
-determinati stupefacenti anche per il trattamento ambulatoriale di tossicomani.48)
+determinati stupefacenti anche per il trattamento ambulatoriale di tossicomani.50)
 D. Istituzione e gestione di servizi e
-centri residenziali e ambulatoriali49)
+centri residenziali e ambulatoriali51)
 1
-Art. 2250)51) Per l’apertura di servizi ambulatoriali e di centri residenziali situati nel Cantone che si
+Art. 2252)53) Per l’apertura di servizi ambulatoriali e di centri residenziali situati nel Cantone che si
 occupano di persone con problemi legati all’uso di stupefacenti, ai sensi dell’art. 8 lett. b) della presente
 legge, è necessaria l’autorizzazione del Consiglio di Stato.
 2
 Per ottenere tale autorizzazione il servizio deve dimostrare
-a) l’idoneità igienico sanitaria delle proprie strutture;
-b) l’irreprensibilità del responsabile e degli operatori;
-c) la propria solvibilità;
-d) un’adeguata formazione degli operatori nel campo socio-psico-pedagogico, rispettivamente sanitario,
+
+a)
+b)
+c)
+d)
+
+l’idoneità igienico sanitaria delle proprie strutture;
+l’irreprensibilità del responsabile e degli operatori;
+la propria solvibilità;
+un’adeguata formazione degli operatori nel campo socio-psico-pedagogico, rispettivamente sanitario,
 segnatamente riferita al trattamento dei tossicodipendenti.
 3
 Il Consiglio di Stato può revocare l’autorizzazione in caso di mancata osservanza del cpv. 2.
-E. Autorizzazione sperimentale52)
-Art. 2353) Il Consiglio di Stato può autorizzare servizi ambulatoriali e centri residenziali che sperimentano
+E. Autorizzazione sperimentale54)
+Art. 2355) Il Consiglio di Stato può autorizzare servizi ambulatoriali e centri residenziali che sperimentano
 nuove metodologie, purché garantiscano affidabilità nella conduzione dell’intervento.
-Capitolo V54)
+Capitolo V56)
 Sussidiamento
 A. In generale
-I. Sussidiamento55)
+I. Sussidiamento57)
 1
-Art. 2456)
+Art. 2458)
 Vengono concessi sussidi unicamente per provvedimenti riconosciuti dal Consiglio di Stato ai
 sensi del capitolo II.
 2
@@ -326,50 +320,50 @@ Il sussidiamento può essere concesso, escluse le sperimentazioni, unicamente pe
 soddisfano i requisiti stabiliti dalla legge e dal regolamento d’applicazione.
 3
 Le decisioni del Consiglio di Stato relative alla concessione di sussidi sono definitive.
-II. Spese computabili 57)
-Art. 2558)59) Nei casi in cui il sussidio è concesso secondo gli art. 30, 31 e 33, il Consiglio di Stato stabilisce
+II. Spese computabili 59)
+Art. 2560)61) Nei casi in cui il sussidio è concesso secondo gli art. 30, 31 e 33, il Consiglio di Stato stabilisce
 le spese computabili per il calcolo del sussidio e la base del loro accertamento.
-III. Verifica dei bilanci 60)
+III. Verifica dei bilanci 62)
 1
-Art. 2661)62) Il Consiglio di Stato approva i conti preventivi degli istituti sussidiati secondo gli art. 30, 31 e
+Art. 2663)64) Il Consiglio di Stato approva i conti preventivi degli istituti sussidiati secondo gli art. 30, 31 e
 33, ordina le opportune modifiche e dà le necessarie istruzioni di ordine contabile e statistico.
 2
 I conti d’esercizio ed i bilanci patrimoniali degli istituti sussidiati secondo gli art. 30, 31 e 33, devono essere
 sottoposti all’approvazione del Consiglio di Stato entro il 31 marzo di ogni anno.
-IV. Approvazione di tariffe e rette 63)
-Art. 2764)
+IV. Approvazione di tariffe e rette 65)
+Art. 2766)
 I servizi e i centri riconosciuti ai ﬁni del sussidiamento e situati nel Cantone, soggiacciono
 all’obbligo dell’approvazione preventiva di tariffe e rette da parte del Consiglio di Stato.
-V. Ipoteca legale65)
+V. Ipoteca legale67)
 1
-Art. 2866)
+Art. 2868)
 A garanzia della restituzione dei sussidi alle spese di investimento, lo Stato può chiedere
 l’iscrizione di un’ipoteca legale giusta l’art. 836 CCS.
 2
 L’ipoteca ha una durata di 20 anni, dal momento della concessione del sussidio e deve essere iscritta a
 registro fondiario; il suo grado è determinato dalla data dell’iscrizione.
-VI. Legge sussidi67)
-Art. 2968)
+VI. Legge sussidi69)
+Art. 2970)
 Per quanto non disciplinato dalla presente legge sono applicabili le norme della legge sui
 sussidi cantonali.
 B. Entità dei sussidi
-I. Prevenzione LST art. 15a cpv. 169)
-
-Art. 3070)
+I. Prevenzione LST art. 15a cpv. 171)
+Art. 3072)
 Per la realizzazione di progetti di prevenzione secondo l’art. 8 lett. a), lo Stato può concedere
 un sussidio sino ad un massimo del 75% della spesa preventivata.
 II. Presa a carico LST art. 15a cpv. 2
 1. spese d’investimento di servizi
-e centri ambulatoriali e residenziali71)
-Art. 3172)
+e centri ambulatoriali e residenziali73)
+Art. 3174)
 Lo Stato può concedere sussidi ﬁno ad un massimo del 60% della spesa preventivata per
 l’acquisto di terreni ed immobili, la costruzione, l’ampliamento, l’ammodernamento, l’arredamento e
 l’acquisto di attrezzature da parte di servizi e centri sia ambulatoriali sia residenziali per la presa a carico
 (cura e reintegrazione) di persone con problemi legati all’uso di stupefacenti.
+
 2. spese d’esercizio di servizi e
-centri ambulatoriali73)
+centri ambulatoriali75)
 1
-Art. 3274)75) Il ﬁnanziamento delle spese di esercizio dei servizi e centri ambulatoriali è assicurato da tutte
+Art. 3276)77) Il ﬁnanziamento delle spese di esercizio dei servizi e centri ambulatoriali è assicurato da tutte
 le entrate d’esercizio e dal contributo globale dello Stato.
 2
 Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti mediante contratto di
@@ -382,17 +376,17 @@ Il contributo globale non può superare il 75% dei costi di gestione.
 5
 Le spese d’esercizio di servizi e centri residenziali non vengono sussidiate.
 III. Documentazione, ricerca, formazione
-del personale e sperimentazione76)
-Art. 3377) Per la documentazione, la ricerca, la formazione del personale, la valutazione e la gestione di
+del personale e sperimentazione78)
+Art. 3379) Per la documentazione, la ricerca, la formazione del personale, la valutazione e la gestione di
 programmi sperimentali nell’ambito delle tossicomanie, lo Stato concede un sussidio sino ad un massimo
 del 75% della spesa preventivata.
-Capitolo VI78)79)
+Capitolo VI80)81)
 Assunzione delle spese
 Assunzione delle spese di singole persone
 con problemi legati all’uso di stupefacenti
-a) Principio80)
+a) Principio82)
 1
-Art. 3481)
+Art. 3483)
 Le domande tese alla garanzia di pagamento e/o all’assunzione da parte dello Stato delle
 spese di presa a carico derivanti dalla cura, dal trattamento e/o dal collocamento di persone con problemi
 legati all’uso di stupefacenti in centri residenziali (art. 9 cpv. 2), corredate da un piano terapeutico e di
@@ -405,9 +399,9 @@ solo se il centro è riconosciuto e nella misura in cui la retta è approvata.
 3
 L’entità dell’assunzione è commisurata alle esigenze educative e le possibilità di rimborso del richiedente e
 di regresso verso i familiari, nel limite degli obblighi di assistenza tra parenti secondo l’art. 328 CCS.
-b) Condizioni82)
+b) Condizioni84)
 1
-Art. 3583)
+Art. 3585)
 Per poter essere riconosciuto ai sensi dell’art. 34, un centro residenziale deve soddisfare in
 particolare i seguenti requisiti:
 a) essere in possesso dell’autorizzazione di cui all’art. 22 se è situato sul territorio cantonale;
@@ -424,84 +418,77 @@ e) disporre di personale in possesso delle qualifiche previste dal regolamento;
 f) disporre di basi finanziarie solide;
 g) far approvare da parte del Consiglio di Stato le tariﬀe e le rette a carico delle persone collocate a spese
 del Cantone;
-
 h) sottoporsi ai controlli di qualità disposti dall’Autorità.
 2
 Il Consiglio di Stato può assumere le spese di cui all’art. 34 della presente legge, anche per trattamenti e
 collocamenti in centri che sperimentano nuove metodologie, purché garantiscano aﬃdabilità nella
 conduzione dell’intervento.
-c) Modalità di versamento84)
+c) Modalità di versamento86)
 1
-Art. 3685)
+Art. 3687)
 Di regola l’importo assunto viene versato direttamente al centro ospitante.
 2
 Gli importi percepiti indebitamente devono essere restituiti. Valgono per analogia le norme della legge sui
 sussidi cantonali concernenti la restituzione di sussidi e la relativa prescrizione.
-Capitolo VII86)
+Capitolo VII88)
+
 Disposizioni penali e di polizia
-A. Reati LST art. 28 cpv. 1 87)
+A. Reati LST art. 28 cpv. 1 89)
 1
-Art. 3788)
+Art. 3790)
 Tutti i reati previsti agli art. da 19 a 28 LST sono perseguiti dall’Autorità giudiziaria.
 2
 L’Autorità giudiziaria competente ordina parimenti i provvedimenti di cura e di reintegrazione ritenuti
 necessari. Nei casi previsti dall’art. 19a cpv. 3 LST, designa il medico responsabile del trattamento o
 dell’assistenza prescritti.
-B. Altre contravvenzioni 89)
-Art. 3890)
+B. Altre contravvenzioni 91)
+Art. 3892)
 Le contravvenzioni a questa legge ed alle sue disposizioni esecutive, che non siano
 perseguibili in base all’articolo precedente oppure in base all’art. 21 della legge sui sussidi cantonali,
 segnatamente la violazione di decisioni singole o di termini ﬁssati dall’Autorità amministrativa, sono punite
 con la multa sino a fr. 5000.--.
-C. Facoltà d’indagine91)
-Art. 3992)
+C. Facoltà d’indagine93)
+Art. 3994)
 I funzionari del Dipartimento e le persone cui è aﬃdata l’esecuzione o la vigilanza
 sull’esecuzione di questa legge, possono eﬀettuare in qualsiasi momento ispezioni o procedere ad ogni
 indagine allo scopo di veriﬁcare la corretta esecuzione della legislazione federale e cantonale in materia di
 stupefacenti. Essi hanno a tale scopo libero accesso ai locali, depositi e luoghi in cui si svolgono attività
 sottoposte a vigilanza.
-D. Sequestri93)
-Art. 4094)
+D. Sequestri95)
+Art. 4096)
 I funzionari del Dipartimento e le persone cui è aﬃdata l’esecuzione o la vigilanza
 sull’esecuzione di questa legge, possono ordinare il sequestro provvisorio o porre sotto sigillo prodotti
 stupefacenti o ritenuti tali, qualora essi siano impiegati in modo non conforme alla legislazione vigente.
 E. Confisca
-LST art. 33 e 8 cpv. 4
-OST art. 17 cpv. 2 e 61 95)
+LST art. 33 e 8 cpv. 497)
 1
-Art. 4196)
-Gli stupefacenti impiegati per commettere reati previsti agli art. da 19 a 28 LST o altre
-contravvenzioni a questa legge e sequestrati ai sensi dell’art. 40 sono confiscati e devoluti allo Stato.
+Art. 4198)
+…
 2
-Ove non possono essere altrimenti utilizzati, gli stupefacenti conﬁscati devono essere trasformati o distrutti
-a cura del Farmacista cantonale secondo l’art. 15.
+…
 3
-Il ricavato della vendita degli stupefacenti conﬁscati, con riserva dell’art. 61 OST, è devoluto allo Stato e
-destinato alla lotta contro la diffusione delle tossicomanie. A tale proposito è istituito uno speciale fondo.
-F. Comunicazione LST art. 28 cpv. 297)
+Il ricavato della vendita degli stupefacenti conﬁscati, avvenuta in applicazione dell’art. 15, è devoluto allo
+Stato e destinato alla lotta contro la diﬀusione delle tossicomanie. A tale proposito è istituito uno speciale
+fondo.
+F. Comunicazione LST art. 28 cpv. 299)
 1
-Art. 4298)
-Dell’avvio d’ogni procedimento penale in materia dev’essere data tempestiva comunicazione
+Art. 42100) Dell’avvio d’ogni procedimento penale in materia dev’essere data tempestiva comunicazione
 al Ministero pubblico della Confederazione.
 2
 Tutte le decisioni penali ed amministrative, in applicazione della LST e di questa legge, cresciute in
 giudicato, devono essere comunicate al Ministero pubblico della Confederazione ed al Dipartimento.
-Capitolo VIII99)
+Capitolo VIII101)
 Procedura
 Autorità di ricorso
 1
-Art. 43100) Salvo diversa disposizione, contro le decisioni del Dipartimento è dato ricorso al Consiglio di
+Art. 43102) Salvo diversa disposizione, contro le decisioni del Dipartimento è dato ricorso al Consiglio di
 Stato; contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 2
-
-2
-
 La procedura è quella prevista dalla legge di procedura per le cause amministrative.
-Capitolo IX101)
+Capitolo IX103)
 Norme transitorie e finali
-
 Norme abrogative
-Art. 44102) Sono abrogate le disposizioni seguenti:
+Art. 44104) Sono abrogate le disposizioni seguenti:
 a) l’art. 83 della legge sanitaria 18 novembre 1954;
 b)
 il decreto 21 agosto 1968 d’applicazione della legge federale del 3 ottobre 1951 sui prodotti
@@ -510,9 +497,10 @@ c)
 il decreto esecutivo 22 febbraio 1974 concernente le tasse per il rilascio dei permessi e delle
 autorizzazioni per preparare, fare commercio, detenere e usare stupefacenti.
 Entrata in vigore LST art. 34 cpv. 2
-Art. 45103) Trascorsi i termini per l’esercizio del diritto di referendum ed ottenuta l’approvazione del
-Consiglio federale104), questa legge è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi. Il
-Consiglio di Stato fissa la data dell’entrata in vigore105).
+
+Art. 45105) Trascorsi i termini per l’esercizio del diritto di referendum ed ottenuta l’approvazione del
+Consiglio federale106), questa legge è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi. Il
+Consiglio di Stato fissa la data dell’entrata in vigore107).
 
 N.B. Norma transitoria
 BU 1999, 265 (9 marzo 1999)
@@ -627,153 +615,141 @@ Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 27)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 28)
-
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520; precedente
+modifica: BU 1999, 259.
 29)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 30)
-
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520; precedente modiﬁca:
+BU 1999, 259.
 31)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 32)
-
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520; precedente
+modifica: BU 1999, 259.
 33)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 34)
-
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520; precedente
+modifica: BU 1999, 259.
 35)
 
 Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 36)
-
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 37)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 38)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 39)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 40)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 41)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520.
 
 42)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 43)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 44)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 45)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 46)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
 47)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 48)
 
-Cpv. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 374.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 49)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 50)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Cpv. modificato dalla L 9.6.1997; in vigore dal 22.7.1997 - BU 1997, 374.
 
 51)
 
-Norma transitoria: vedi BU 1999, 265; testo completo nota a fine legge.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 52)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 53)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Norma transitoria: vedi BU 1999, 265; testo completo nota a fine legge.
 
 54)
-legge.
+
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+
 55)
+
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+
+56)
+legge.
+57)
 
 Norma transitoria degli articoli del capitolo V; vedi BU 1999, 265; testo completo nota a ﬁne
 
 Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
-56)
+58)
 Art. modiﬁcato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259; precedente modiﬁca:
 BU 1988, 279 e 280.
-57)
-
-Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
-58)
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modiﬁca:
-BU 1999, 259.
 59)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 60)
+Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modiﬁca:
+BU 1999, 259.
+61)
+
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+
+62)
 
 Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
-61)
+63)
 Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modiﬁca:
 BU 1999, 259.
-62)
-
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-
-63)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
 64)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 65)
 
@@ -809,39 +785,40 @@ Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 73)
 
-Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 74)
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modiﬁca:
-BU 1999, 259.
+
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+
 75)
 
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
+Nota marginale modificata dalla L 9.3.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 76)
-
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 262; precedente modiﬁca:
+BU 1999, 259.
 
 77)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
 
 78)
 
-Titolo del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 79)
-legge.
 
-Norma transitoria degli articoli del capitolo VI; vedi BU 1999, 265; testo completo nota a ﬁne
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 80)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Titolo del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 81)
+legge.
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Norma transitoria degli articoli del capitolo VI; vedi BU 1999, 265; testo completo nota a ﬁne
 
 82)
 
@@ -861,15 +838,15 @@ Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 86)
 
-Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 87)
 
-Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 88)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 89)
 
@@ -885,7 +862,7 @@ Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 2
 
 92)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 93)
 
@@ -893,7 +870,7 @@ Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 2
 
 94)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 95)
 
@@ -901,40 +878,46 @@ Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 2
 
 96)
 
-Art. modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 97)
+Nota marginale modiﬁcata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520;
+precedente modifica: BU 1999, 259.
+98)
+Art. modiﬁcato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 520; precedente
+modifica: BU 1999, 259.
+99)
 
 Nota marginale modificata dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
-98)
-
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
-99)
-
-Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
-
 100)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 101)
 
-Capitolo introdotto dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero del capitolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 102)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 103)
 
-Numero dell' articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+Capitolo introdotto dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 104)
 
-Approvazione federale: 2.6.1978 - BU 1978, 152.
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
 
 105)
+
+Numero dell'articolo modificato dalla L 3.9.1999; in vigore dal 1.11.1999 - BU 1999, 259.
+
+106)
+
+Approvazione federale: 2.6.1978 - BU 1978, 152.
+
+107)
 
 Entrata in vigore: 1.10.1978 - BU 1978, 152.
