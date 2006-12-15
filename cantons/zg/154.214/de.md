@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Reglement über die Arbeitszeit"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/109378/de"
+version: "2006-12-16"
+source: "https://www.lexfind.ch/tolv/109381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Fassung gemäss § 16 R Jahresarbeitszeit vom 29. Nov. 2005 (GS 28, 549); in Kra
 2)
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 154.214
 2
@@ -58,19 +58,16 @@ Unter der gleichen Voraussetzung kann bei einem gesetzlichen Ferienanspruch von 
 vollendeten 20. Altersjahr und Lehrlingen, die wöchentliche Normalarbeitszeit um eine Stunde verkürzt werden. Zum Ausgleich werden die Ferien im
 betreffenden Jahr um eine Woche reduziert.
 4
-Die wahlweise Verlängerung oder Verkürzung der wöchentlichen Normalarbeitszeit gilt jeweils für ein Kalenderjahr und ist den Vorgesetzten sowie
-dem Personalamt bis Ende Oktober des Vorjahres anzuzeigen.
+Die wahlweise Verlängerung oder Verkürzung der wöchentlichen Normalarbeitszeit gilt jeweils für ein Kalenderjahr und ist den Vorgesetzten bis
+Ende Oktober des Vorjahres anzuzeigen.1)
 
 §3
 Tägliche Normalarbeitszeit
 1
-Die tägliche Normalarbeitszeit beträgt
-a) bei der 42-Stunden-Woche acht Stunden 24 Minuten (8,4 Stunden), am
-Vortag eines Feiertages sechs Stunden 54 Minuten (6,9 Stunden);
-b) bei der 43-Stunden-Woche acht Stunden 36 Minuten (8,6 Stunden), am
-Vortag eines Feiertages sieben Stunden sechs Minuten (7,1 Stunden);
-c) bei der 41-Stunden-Woche acht Stunden 12 Minuten (8,2 Stunden), am
-Vortag eines Feiertages sechs Stunden 42 Minuten (6,7 Stunden).
+Die tägliche Normalarbeitszeit beträgt1)
+a) bei der 42-Stunden-Woche acht Stunden 24 Minuten (8,4 Stunden);
+b) bei der 43-Stunden-Woche acht Stunden 36 Minuten (8,6 Stunden);
+c) bei der 41-Stunden-Woche acht Stunden 12 Minuten (8,2 Stunden).
 2
 Bei Teilzeitbeschäftigung reduziert sich die tägliche Normalarbeitszeit
 entsprechend dem Beschäftigungsgrad.
@@ -85,19 +82,24 @@ flexibel gestaltet werden (Gleitzeit).
 2
 Ungeachtet der gleitenden Arbeitszeit ist die Auskunfts- und Dienstleistungsbereitschaft der Verwaltung während der Bürozeiten sicherzustellen.
 Die Büros sind geöffnet von 08.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis
-17.00 Uhr, montags bis 18.00 Uhr. Am Vortag eines Feiertages sind sie bis
-16.00 Uhr geöffnet. Im Interesse des Publikums können die Direktionen andere Öffnungszeiten festlegen.
+17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die
+Direktionen andere Öffnungszeiten festlegen.1)
+
+1)
+
 2
 
+Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
+
 154.214
-§5
+§ 51)
 Blockzeit
-Die Blockzeit dauert von 08.45 Uhr bis 11.30 Uhr und von 14.00 Uhr bis
-16.15 Uhr.
-§6
+Die Blockzeit dauert von 09.00 Uhr bis 11.00 Uhr und von 14.00 Uhr bis
+16.00 Uhr.
+§ 61)
 Gleitzeit
-Die Gleitzeit dauert von 06.30 Uhr bis 08.45 Uhr, 11.30 Uhr bis 14.00 Uhr
-und 16.15 Uhr bis 19.00 Uhr.
+Die Gleitzeit dauert von 06.00 Uhr bis 09.00 Uhr, 11.00 Uhr bis 14.00 Uhr
+und 16.00 Uhr bis 20.00 Uhr.
 §7
 Sollzeit
 1
@@ -116,9 +118,9 @@ Der Gleitzeitsaldo ist die positive oder negative Differenz zwischen der
 Sollzeit und der Istzeit eines Monats.
 2
 Von einem Monat auf den nächsten kann ein positiver Gleitzeitsaldo von
-höchstens 30 Stunden übertragen werden.
+höchstens 60 Stunden übertragen werden.1)
 3
-Der negative Gleitzeitsaldo darf 15 Stunden nicht übersteigen.
+Der negative Gleitzeitsaldo darf 20 Stunden nicht übersteigen.1)
 4
 Bei Teilzeitbeschäftigung reduziert sich die Zahl der übertragbaren
 Stunden entsprechend dem Beschäftigungsgrad.
@@ -126,16 +128,20 @@ Stunden entsprechend dem Beschäftigungsgrad.
 Gleitzeitsaldo bei Auflösung des Arbeitsverhältnisses
 Vor der Auflösung des Arbeitsverhältnisses ist ein positiver oder negativer
 Gleitzeitsaldo abzutragen. Ein positiver Gleitzeitsaldo am Austrittstag verfällt. Ein negativer Gleitzeitsaldo am Austrittstag führt zu einer entsprechenden Gehaltsreduktion.
+1)
+
+Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
+
 3
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 154.214
 § 11
 Kompensation
 1
 Von einem positiven Gleitzeitsaldo können pro Kalenderjahr insgesamt
-höchstens zehn, zusammenhängend in einem Monat jedoch höchstens drei
-Arbeitstage durch Freizeit kompensiert werden.
+höchstens zwölf, zusammenhängend in einem Monat jedoch höchstens vier
+Arbeitstage durch Freizeit kompensiert werden.1)
 2
 Die Kompensation ist nur nach Massgabe der betrieblichen Bedürfnisse
 gestattet und bedarf der Zustimmung der Leiterinnen und Leiter der Ämter
@@ -166,7 +172,11 @@ Kompensation und Vergütung
 1
 Bei Kompensation von Überstundenarbeit wird ein Zeitzuschlag, bei
 Vergütung bis und mit 19. Gehaltsklasse ein Geldzuschlag gewährt, sofern die
+1)
+
 4
+
+Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 154.214
 Überstundenarbeit nicht während der Gleitzeit geleistet werden kann. Der
@@ -178,16 +188,14 @@ b) 50 Prozent bei Überstundenarbeit zwischen Samstag 19.00 Uhr und dem
 Beginn der Gleitzeit des nächsten Arbeitstages sowie an Feiertagen zwischen dem Ende der Gleitzeit des Vortages und dem Beginn der Gleitzeit
 des nächsten Arbeitstages.
 2
-Bei Teilzeitarbeit beträgt der Zuschlag zur Überstundenarbeit während
-der gemäss individuellem Arbeitsverhältnis ganz oder teilweise arbeitsfreien
-Werktage 25 Prozent.
+Teilzeitbeschäftigten werden – ausser bei angeordneter Samstags-,
+Sonntags- oder Feiertagsarbeit – die Zuschläge von 25 bzw. 50 Prozent ausschliesslich für die ein volles Pensum überschreitenden Stunden gewährt.1)
 3
 Der Berechnung der stundenweisen Vergütung werden das Jahresgehalt
 einschliesslich 13. Monatsgehalt und Treue- und Erfahrungszulage sowie ein
 Total von 2184 Jahresarbeitsstunden zugrundegelegt.
 4
 Ab der 20. Gehaltsklasse besteht kein Anspruch auf finanzielle Abgeltung von Überstundenarbeit.
-
 V. Arbeitspausen
 § 14
 Mittagspause
@@ -203,8 +211,12 @@ VI. Absenzen
 Verhinderung an der Arbeitsleistung, Ferien und Urlaub
 Verhinderungen an der Arbeitsleistung durch Krankheit, Unfall, Mutterschaftsurlaub, obligatorische Dienstleistung sowie Ferien und Urlaub werden
 als Normalarbeitszeit angerechnet.
+1)
+
+Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
+
 5
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 154.214
 § 17
@@ -220,21 +232,20 @@ sind bis zu zwei Stunden am Tag nur ausnahmsweise und beim Vorliegen besonderer 
 Die ausfallende Arbeitszeit ist nachzuholen.
 
 VII. Arbeitsfreie Tage und Halbtage
-§ 18
+§ 181)
 Zusätzliche arbeitsfreie Tage
 1
 Neben Samstagen und Sonntagen sowie den gesetzlichen Feiertagen
-sind arbeitsfreie Tage und Halbtage:
+sind arbeitsfreie Tage:
 a) Berchtoldstag (2. Januar)
 b) Ostermontag
 c) Pfingstmontag
-d) 24. Dezember (Nachmittag)
+d) 24. Dezember
 e) Stephanstag (26. Dezember)
-f) 31. Dezember (Nachmittag)
+f) 31. Dezember
 2
 Vorbehalten bleiben besondere Arbeitszeitregelungen im Hinblick auf
-bewegliche Feiertage, insbesondere Weihnachten und Neujahr (Vor- oder
-Nachleistung von Arbeitszeit).
+bewegliche Feiertage.
 
 VIII. Vollzug
 § 19
@@ -243,7 +254,11 @@ Unter Vorbehalt der Zuständigkeit der Direktionen sind die Leiterinnen
 und Leiter der Ämter und Abteilungen im Rahmen ihrer Führungsaufgaben
 für die Einhaltung der Bestimmungen dieses Reglements verantwortlich. Das
 Personalamt kann stichprobenweise Kontrollen durchführen.
+1)
+
 6
+
+Fassung gemäss Änderung vom 19. Sept. 2006 (GS 28, 879); in Kraft am 16. Dez. 2006.
 
 154.214
 IX. Schlussbestimmungen
@@ -264,4 +279,4 @@ GS 20, 733
 nicht in GS
 
 7
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
