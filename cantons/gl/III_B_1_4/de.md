@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/32864/de"
+version: "2006-12-19"
+source: "https://www.lexfind.ch/tolv/32865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6732"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ durch Personen im Ausland aufgehoben.
 
 ** Aufgehoben LG 3. Mai 1987
 
-7. 5. 2006 –30/31
+1. 7. 2007–32
 
 3
 
@@ -151,22 +151,25 @@ Anhang
 Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des
 Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen:
 Elm
-Engi
-Schwanden
-Filzbach
-Matt
 Braunwald
 Schwändi
+Matt
+Luchsingen
+Filzbach
+Engi
+Schwanden
 Änderungen des Vollziehungsgesetzes:
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 240)
 Art. 5 Abs. 2, 9 Abs. (1, 2) und 3 (n), 10, 11 Abs. 2 (+) in Kraft ab
 1. Oktober 1987 (Genehm. BR 17. November 1987)
-RR 7. Febr. 2006 (SBE 9. Bd. Heft 6 S. 000)
-Anhang in Kraft ab sofort
+RR 7. Febr. 2006 (SBE 9. Bd. Heft 6 S. 279)
+(Anhang) in Kraft ab sofort
 LG 7. Mai 2006
-(SBE 9. Bd. Heft 6 S. 000)
+(SBE 10. Bd. Heft 1 S. 31)
 Art. 1 Abs. 1, 3 Abs. 2, 5 Abs. 1 und 3, 6, 8, 9 Sachüberschrift, Abs. 1
 und 2 in Kraft ab sofort (RVO)
+RR 19. Dez. 2006 (SBE 10. Bd. Heft 3 S. 158)
+Anhang in Kraft ab sofort
 
 4
