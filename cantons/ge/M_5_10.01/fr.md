@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d'application de la loi sur les forêts"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/175165/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/175166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -141,6 +141,10 @@ Art. 25 Feux
 1 Les feux nécessaires à l'entretien de la forêt et des milieux naturels sont placés sous le contrôle du service.
 2 Dans tous les cas, l'initiateur du feu doit prendre toutes les précautions utiles pour en garder la maîtrise.
 3 En cas de sécheresse, le service peut interdire tous feux en forêt.
+4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+tous feux en plein air est prononcée par arrêté du département.(5)
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l'utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -170,11 +174,11 @@ aéroportuaire), ou d'exigences importantes du point de vue de la protection de 
 de plans sectoriels forestiers.
 2 La prise en compte des particularités de gestion de ces objets, les étapes de réalisation et leur périodicité, sont consignés dans ces plans.
 3 Les mesures prescrites doivent avoir reçu l'accord écrit des propriétaires.
+
 Art. 30 Plans de gestion forestiers
 1 Les plans de gestion forestiers, élaborés conformément aux directives du service, fixent :
 a) les objectifs à moyen terme, dans le cadre des buts assignés par le plan directeur, en tenant compte des données issues du dernier inventaire forestier établi au niveau
 cantonal, ainsi que du concept des réserves en forêt;
-
 b) les programmes d'aménagement en matière de dessertes et d'équipements récréatifs;
 c) les surfaces affectées à la régénération des massifs, en particulier à celles des chênaies;
 d) le programme des travaux sylvicoles.
@@ -257,7 +261,6 @@ forestier.
 Section 3 Indemnités
 Art. 45 Principes
 Lorsque le canton prescrit des mesures en vertu des articles 25, 42 et 43 de la loi, les propriétaires forestiers ont droit à des indemnités couvrant le 50% des frais engagés.
-
 Art. 46 Prestations du service
 1 Lorsque des travaux présentent un intérêt didactique pour la formation professionnelle des apprentis forestiers-bûcherons, le service peut les effectuer, sans frais pour les
 propriétaires, dans la mesure de ses disponibilités.
@@ -287,14 +290,19 @@ Entrée en vigueur
 06.12.200447
 28.02.200651
 30.05.200652
+13.12.200655
 
 01.07.2001
 14.12.2004
 28.02.2006
 30.05.2006
+21.12.2006
 
 Modifications :
 1. n.t. : 40/2
 2. n.t. : 21/2
-3. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 16)
+3. n.t. : rectification selon 7C/1, B 2 05 (1, 16)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+5. n. : 25/4
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
