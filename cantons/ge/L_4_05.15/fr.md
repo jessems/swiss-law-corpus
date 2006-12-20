@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.15"
 title: "Règlement applicable à certains sites protégés et aux réserves naturelles"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/172224/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/172225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31123"
 format: "pdf"
 ---
@@ -59,6 +59,10 @@ Art. 12 Feux
 1 Les feux sont interdits, à l'exception de ceux qui sont nécessaires aux travaux sylvicoles et agricoles.
 2 Le brûlage des herbes sèches n'est pas admis, sauf s'il est nécessaire à l'entretien des réserves naturelles ou des abords immédiats des constructions.
 3 Le département peut autoriser des feux dans des foyers appropriés.
+4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+tous feux en plein air est prononcée par arrêté du département.(6)
 Art. 13 Plantations
 Seules sont admises les plantations d'arbres et d'arbustes d'espèces indigènes appartenant à l'association végétale locale.
 Art. 14 Tranquillité
@@ -87,7 +91,6 @@ naturelle dont ils assument la gestion.
 
 Chapitre IV Mesures, sanctions et recours
 Art. 19 Sanctions
-
 Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des ordres de l'autorité compétente.
 Art. 20 Voies de recours
 Les articles 62 et 63 de la loi sont applicables aux décisions de l'autorité compétente prises en application du présent règlement.
@@ -120,16 +123,21 @@ Entrée en vigueur
 27.10.1999
 28.02.2006
 30.05.2006
+13.12.2006
 
 30.12.1989
 01.01.1994
 04.11.1999
 28.02.2006
 30.05.2006
+21.12.2006
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n.t. : dénomination du département (1)
 3. n. : 2A; n.t. : 2/1
-4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+6. n. : 12/4
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
