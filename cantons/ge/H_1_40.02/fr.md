@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d'application de l'ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171326/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/171329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de l'ordonnance fédérale
 sur les concessions pour le transport des
 voyageurs
+(RaOFCT)
 
 H 1 40.02
 
@@ -84,53 +85,50 @@ la navigation intérieure.
 2 Les véhicules automobiles ou les bateaux utilisés sont expertisés et contrôlés par le service des automobiles et de la navigation.
 3 Lorsque la sécurité du trafic ou d'autres motifs importants le justifient, le service des automobiles et de la navigation peut ordonner que les véhicules automobiles et les bateaux
 utilisés soient transformés ou pourvus d'équipements complémentaires.
-Art. 9 Emoluments
+Art. 9 (2) Emoluments
 Le département perçoit les émoluments suivants pour :
 a)
 
 l'octroi d'une autorisation
 
-500 F
-
 b)
 
 le renouvellement d'une autorisation
-
-350 F
 
 c)
 
 la modification d'une autorisation du fait d'une extension de ligne
 
-500 F
-
 d)
 
 la modification d'une autorisation autre que celle prévue sous lettre c
 
-250 F
+600 F
 
 e)
 
 le transfert d'une autorisation
 
-250 F
+600 F
 
 f)
 
 l'octroi d'une autorisation pour les services de remplacement qui ne concernent qu'une partie de l'offre
 
-250 F
+600 F
 
 Art. 10 Poursuite pénale
 La poursuite des infractions à la régale du transport des personnes est de la compétence de la Confédération.
+
+1 000 F
+800 F
+1 000 F
 
 Chapitre II Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
 Le règlement d'application de l'ordonnance fédérale sur les concessions de transport par automobiles, du 20 mai 1998, est abrogé.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er octobre 2001.
-
 Art. 13 Dispositions transitoires
 1 Les autorisations existantes pour le transport des personnes par automobiles demeurent en vigueur. Les dispositions du présent règlement s'appliquent à leur transfert, à leur
 modification et à leur retrait.
@@ -156,10 +154,11 @@ Entrée en vigueur
 01.10.2001
 
 28.02.2006
+13.12.2006
 
 28.02.2006
+21.12.2006
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 9
