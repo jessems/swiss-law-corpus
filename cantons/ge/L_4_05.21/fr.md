@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.21"
 title: "Règlement relatif à la protection et à la surveillance de la région du Moulin-de-Vert"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/169843/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/169844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30887"
 format: "pdf"
 ---
@@ -40,6 +40,10 @@ i) de lâcher ou d'introduire des animaux et des plantes, de laisser courir les 
 j) de passer avec des chevaux en dehors des cheminements réservés;
 k) de troubler le calme.
 3 La pénétration à l'intérieur de la réserve naturelle est interdite.
+4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+tous feux en plein air est prononcée par arrêté du département.(7)
 Art. 3 Exceptions
 1 Demeurent toutefois autorisées :
 a) la pêche dans l'ancien lit du Rhône, à la condition que le pêcheur ne pénètre pas dans l'eau et n'utilise pas d'embarcations;
@@ -77,6 +81,7 @@ Entrée en vigueur
 27.10.1999
 28.02.2006
 30.05.2006
+13.12.2006
 
 08.08.1974
 30.12.1989
@@ -84,11 +89,15 @@ Entrée en vigueur
 04.11.1999
 28.02.2006
 30.05.2006
+21.12.2006
 
 Modifications :
 1. a. : 3/1b
 2. n.t. : dénomination du département (1/2)
 3. n.t. : dénomination du département (1/2)
 4. n.t. : 3/1c, 3/2, 4-5
-5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1c)
+7. n. : 2/4
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
