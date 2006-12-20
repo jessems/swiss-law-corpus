@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20060401-fr-pdf-a.pdf"
+version: "2006-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20061221/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20061221-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.10
 
 (LAMal)
-du 18 mars 1994 (Etat le 28 mars 2006)
+du 18 mars 1994 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1,2
@@ -903,7 +903,7 @@ effectués ou prescrits par un médecin.
 58
 59
 
-Voir toutefois la disp. trans., à la fin du présent texte.
+Voir toutefois les disp. trans. mod. 20.12.2006, à la fin du présent texte.
 Introduite par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2305 2311; FF 1999 727).
 
@@ -3562,14 +3562,9 @@ de celle-ci.
 
 vigueur de la présente modification. Lorsqu’il ne peut édicter à temps les dispositions définitives pour l’art. 65, le gouvernement cantonal peut arrêter une réglementation provisoire.
 
-Disposition transitoire196
-En dérogation à l’art. 25, al. 2, let. a, les tarifs-cadre fixés par le département en
-vertu de l’art. 104a ne peuvent pas être dépassés jusqu’à l’entrée en vigueur de la
-nouvelle réglementation relative à la prise en charge des coûts des prestations de
-soins à domicile, sous forme ambulatoire ou dans un établissement médico-social.
-Sont réservés les tarifs et les conventions tarifaires qui ont déjà dépassé les tarifscadre au 1er janvier 2004. Ces tarifs sont limités au niveau du tarif valable au
-1er janvier 2004. Demeurent réservées les adaptations au renchérissement, prévues
-par le département, selon l’indice suisse des prix à la consommation.
+Disposition transitoire du 8 octobre 2004196
+...
+
 192
 193
 194
@@ -3583,8 +3578,8 @@ Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er juille
 Art. 1 de l’O du 12 avril 1995 (RS 832.101)
 Art. 1 de l’O du 12 avril 1995 (RS 832.101)
 RO 2000 2305 ; FF 1999 727
-Introduite par le I de la LF du 8 oct. 2004, en vigueur du 1er janv. 2005 au 31 déc. 2006
-(RO 2004 4375; FF 2004 4019).
+Introduite par le I de la LF du 8 oct. 2004 (RO 2004 4375; FF 2004 4019). Abrogée par le
+ch. I de la LF du 20 déc. 2006 (Tarif des soins) (RO 2006 5767; FF 2006 7159 7167).
 
 Loi fédérale
 
@@ -3596,9 +3591,25 @@ Les cantons mettent en place le système de réduction des primes pour les enfan
 les jeunes adultes en formation prévu à l’art. 65, al. 1bis, dans un délai d’une année à
 compter de l’entrée en vigueur de la présente modification.
 
+Dispositions transitoires de la modification du 20 décembre 2006198
+1 En dérogation à l’art. 25, al. 2, let. a, les tarifs-cadre fixés par le département en
+vertu de l’art. 104a ne peuvent pas être dépassés jusqu’à l’entrée en vigueur de la
+nouvelle réglementation relative à la prise en charge des coûts des prestations de
+soins à domicile, sous forme ambulatoire ou dans un établissement médico-social.
+Sont réservés les tarifs et les conventions tarifaires qui ont déjà dépassé les tarifscadre au 1er janvier 2004. Ces tarifs sont limités au niveau du tarif valable au
+1er janvier 2004. Sont réservées les adaptations au renchérissement, prévues par le
+département, selon l’indice suisse des prix à la consommation.
+2 Les
+
+tarifs sont adaptés chaque année au renchérissement, la première fois le
+1er janvier 2007.
+
 197
+198
 
 RO 2005 3587; FF 2004 4089
+Introduites par le ch. I de la LF du 20 déc. 2006 (Tarif des soins), en vigueur jusqu'au
+31 déc. 2008 (RO 2006 5767; FF 2006 7159 7167).
 
 53
 
@@ -3609,9 +3620,9 @@ Assurance-maladie
 Annexe
 
 Abrogation et modification de lois fédérales
-1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie198
+1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie199
 est abrogée.
-2. La loi du 23 juin 1978 sur la surveillance des assurances199
+2. La loi du 23 juin 1978 sur la surveillance des assurances200
 est modifiée comme suit:
 Art. 4, al. 1, let. f et g
 ...
@@ -3620,22 +3631,22 @@ Abrogé
 Art. 47, al. 2 à 4
 ...
 
-3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance200
+3. La loi fédérale du 2 avril 1908 sur le contrat d’assurance201
 est modifiée comme suit:
 Art. 100, al. 2
 ...
 Art. 101, al. 1, ch. 2
 ...
 
-198
+199
 
 [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
 1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
 1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-199 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+200 [RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
 ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe ch. 28,
 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269 annexe ch. I 3].
-200 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+201 RS 221.229.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 54
 
@@ -3643,34 +3654,34 @@ Loi fédérale
 
 832.10
 
-4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents201
+4. La loi fédérale du 20 mars 1981 sur l’assurance-accidents202
 est modifiée comme suit:
 Art. 68, al. 1, let. c
 ...
 
 5. La loi fédérale du 19 mars 1965 sur les prestations complémentaires
-à l’assurance-vieillesse, survivants et invalidité202 est modifiée
+à l’assurance-vieillesse, survivants et invalidité203 est modifiée
 comme suit:
-Art. 3, al 4, let. d, et al. 4bis203
+Art. 3, al 4, let. d, et al. 4bis204
 ...
-Disposition transitoire204
+Disposition transitoire205
 ...
 
 6. La loi fédérale du 24 juin 1977 sur la compétence en matière
-d’assistance des personnes dans le besoin205 (LAS) est modifiée
+d’assistance des personnes dans le besoin206 (LAS) est modifiée
 comme suit:
 Art. 3, al. 2, let. b
 ...
 
-201
 202
 203
 204
 205
+206
 
 RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 831.30
-Cet art. a actuellement une nouvelle teneur.
+Cet article a actuellement une nouvelle teneur.
 Cette disposition a été abrogée.
 RS 851.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
