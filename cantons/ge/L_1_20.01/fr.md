@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2006-04-13"
-source: "https://www.lexfind.ch/tolv/173835/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/173836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -117,8 +117,8 @@ Art. 16 Principes
 1 Les communes sont tenues de collecter, de transporter et d'éliminer les déchets ménagers conformément au plan cantonal de gestion des déchets.
 2 Elles organisent des infrastructures et la logistique des collectes sélectives des déchets ménagers de manière à couvrir l'ensemble du territoire communal et à desservir toute la
 population. Elles peuvent également procéder à des collectes spéciales au porte-à-porte pour les déchets encombrants ou compostables ou d'autres déchets collectés séparément. (11)
-3 Elles assurent la propreté des voies publiques ainsi que des parcs publics. Elles installent à cet effet des corbeilles à déchets en nombre suffisant - notamment dans les zones
-commerçantes - et les vident régulièrement, y compris durant les fins de semaine et les jours fériés. Elles installent également des distributeurs de sacs poubelles pour déjections
+3 Elles assurent la propreté des voies publiques ainsi que des parcs publics. Elles installent à cet effet des corbeilles à déchets en nombre suffisant – notamment dans les zones
+commerçantes – et les vident régulièrement, y compris durant les fins de semaine et les jours fériés. Elles installent également des distributeurs de sacs poubelles pour déjections
 canines en nombre suffisant et les approvisionnent régulièrement. Elles enlèvent systématiquement les déchets encombrants.(11)
 4 Les communes sont chargées de l'information nécessaire auprès de la population.
 Art. 17 Règlements communaux
@@ -160,16 +160,20 @@ Art. 23A(10) Plantes exotiques envahissantes
 1 L'incinération de plantes exotiques envahissantes figurant sur la liste noire établie par la Commission suisse pour la conservation des plantes sauvages est autorisée pour autant qu'il
 n'en résulte pas d'immissions excessives, ni de danger pour la circulation routière et que les directives du département en la matière soient respectées.
 2 Les plantes exotiques envahissantes ne doivent pas être compostées.
+3 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+toute incinération en plein air de déchets est prononcée par arrêté du département. (16)
 Art. 24 Filières d'élimination
 1 Les communes sont tenues de livrer les déchets organiques aux installations désignées par le plan cantonal de gestion des déchets pour valorisation.
 2 Elles sont tenues d'acheminer les déchets incinérables à l'usine des Cheneviers.
 3 Les appareils électriques et électroniques abandonnés sur la voie publique et collectés par les communes sont acheminés à l'atelier genevois de déconstruction.
 4 Les autres déchets sont acheminés aux installations et preneurs dûment autorisés par le département.
+
 Art. 25 Heures d'ouverture des installations
 Les heures d'ouverture des installations d'élimination des déchets ménagers font l'objet de publications périodiques dans la Feuille d'avis officielle, par les soins du département.
 
 Chapitre III Déchets industriels
-
 Art. 26 Valorisation
 1 Dans la mesure du possible, les entreprises, les industries, les commerces et les administrations mettent en place la récupération sélective de leurs déchets, en particulier du papier,
 du carton, du bois naturel et du verre au sein de leur entreprise.
@@ -203,6 +207,10 @@ a) pour des raisons phytosanitaires, l'incinération de ceps de vignes ou de pla
 b) l'incinération de souches avec racines d'arbres fruitiers;
 c) les déchets secs naturels, pour autant qu'il s'agisse d'une quantité de moins de 3 m 3 .(6)
 3 Dans la mesure du possible, le bois naturel non contaminé est valorisé sous forme de bois de chauffage.
+4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+toute incinération en plein air de déchets est prononcée par arrêté du département. (16)
 Art. 30 Compostage
 1 Les agriculteurs peuvent composter les déchets provenant de leur exploitation ou d'autres exploitations agricoles dans le respect des normes applicables en matière de protection de
 l'environnement.(10)
@@ -243,13 +251,13 @@ chimique. Ils sont définis dans l'ordonnance fédérale sur les mouvements de d
 2 En raison de leurs caractéristiques, les déchets sont éliminés par des preneurs dûment autorisés.
 3 Chaque transport de déchets spéciaux doit être accompagné du document de suivi délivré par l'Office fédéral de l'environnement, des forêts et du paysage. (6)
 4 Le département peut demander aux détenteurs de déchets spéciaux la récupération sélective de ceux-ci en vue de valorisation. (6)
+
 5 Les explosifs civils ou militaires, tels que cartouches et autres munitions, doivent être remis à la police pour élimination. (6)
 Art. 36 Autorisation
 1 Seul le titulaire d'une autorisation de preneur ou d'exploiter est en droit de recevoir des déchets spéciaux.
 2 Les demandes d'autorisation sont adressées au département sur formule ad hoc, en 5 exemplaires.
 Art. 37 Piles et accumulateurs
 1 Les piles et accumulateurs usés doivent être remis à un point de vente ou un point de collecte ou un centre de collecte clairement indiqué comme tel.
-
 2 Quiconque vend des piles ou des accumulateurs est tenu de mettre à la disposition de ses clients un conteneur pour la collecte de piles et des accumulateurs usagés qui doit être
 placé à un endroit bien visible et accessible.
 3 Les conteneurs à piles situés dans un point de collecte non surveillé doivent être fermés.
@@ -265,7 +273,6 @@ les installations de compostage traitant plus de 100 tonnes de déchets organiqu
 d) les composts de jardiniers, paysagistes et pépiniéristes dont le volume d'activité par entreprise excède un ou plusieurs andains d'une surface totale de 30 m 2 au sol. (12)
 2 Les dispositions fédérales relatives aux autorisations concernant les décharges contrôlées sont réservées. Les décharges contrôlées pour matériaux inertes sont en outre soumises à
 la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, et son règlement d'application, du 19 avril 2000.(2)
-
 Art. 39 Demande préalable d'exploiter
 1 La demande préalable d'exploiter mentionnée à l'article 19, alinéa 2, de la loi doit être adressée au département, en 5 exemplaires, sur formule officielle et doit contenir les éléments
 suivants :
@@ -335,7 +342,6 @@ Art. 47 Principe
 Tout mouvement transfrontière de déchets est soumis à une autorisation de l'autorité compétente du pays preneur et à celle de l'autorité compétente du pays exportateur.
 Art. 48(7) Exportation de déchets de chantier
 Les déchets de chantier, y compris les matériaux d'excavation non pollués, peuvent être exportés en France sur un site autorisé au titre de la réglementation des installations classées,
-
 moyennant l'autorisation prévue par le règlement CEE n° 259/93 du 1er février 1993 concernant la surveillance et le contrôle des transferts de déchets à l'entrée et à la sortie de la
 Communauté européenne et sa communication au département par le requérant.
 Art. 49 Accords internationaux
@@ -396,19 +402,16 @@ Chapitre II(8) Emoluments
 Art. 55(8) Tarif
 1 Le département perçoit les émoluments suivants :
 a) 200 F pour l'enregistrement d'une demande préalable et 300 F pour celui d'une demande définitive;
-b) de 500 à 3 000 F, selon la complexité du dossier, pour la délivrance de l'autorisation d'exploiter;
+b) de 1 000 à 12 000 F, selon la complexité du dossier, pour la délivrance de l'autorisation d'exploiter; (16)
 c) de 200 à 500 F à titre d'émolument complémentaire lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires;
-d) 20 F pour le contrôle de la conformité de la déclaration et le traitement du document de suivi tel que mentionné dans l'ordonnance sur les mouvements de déchets spéciaux,
-du 12 novembre 1986;
-e) minimum 50 F pour les livraisons de déchets industriels spéciaux qui ne remplissent pas les conditions fixées dans l'ordonnance sur les mouvements des déchets spéciaux,
-du 12 novembre 1986;
-f) en cas de travaux d'office :
-- 300 F pour l'établissement d'un constat,
-- 150 F/h pour l'intervention d'un directeur de service,
-- 135 F/h pour l'intervention d'un inspecteur cantonal,
-- 115 F/h pour l'intervention d'un ingénieur,
-- 95 F/h pour l'intervention d'un inspecteur,
-- 80 F/h pour les travaux de secrétariat.
+d) de 200 à 5 000 F, selon la complexité du contrôle, pour le contrôle d'une installation d'élimination des déchets au bénéfice d'une autorisation d'exploiter; (16)
+e) en cas de travaux d'office :
+– 300 F pour l'établissement d'un constat,
+– 150 F/h pour l'intervention d'un directeur de service,
+– 135 F/h pour l'intervention d'un inspecteur cantonal,
+– 115 F/h pour l'intervention d'un ingénieur,
+– 95 F/h pour l'intervention d'un inspecteur,
+– 80 F/h pour les travaux de secrétariat.(16)
 2 L'émolument peut être réduit à titre exceptionnel jusqu'à 50% pour les projets d'intérêts général.
 Art. 56(8)
 Art. 57 Perception
@@ -418,7 +421,6 @@ Titre VII Contrôles et sanctions
 Art. 58 Contrôle
 1 Les agents chargés de l'application de la loi et du présent règlement peuvent procéder en tout temps à des contrôles des installations ou activités liées à l'élimination des déchets et
 doivent signaler les infractions à la loi ou au règlement.
-
 2 Les intéressés, propriétaires, mandataires ou détenteurs, sont tenus de laisser procéder aux contrôles. Ils doivent donner toutes facilités aux fonctionnaires chargés de l'application
 de la loi ou du règlement pour l'exercice de leur mandat et leur fournir les renseignements utiles.
 Art. 59 Frais
@@ -649,6 +651,18 @@ leur déversement dans les fosses de stockage"
 
 0
 
+Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou
+organismes(13)
+50
+
+Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage) (13)
+
+nc
+
+Taxe additive pour livraison non conforme
+Déchets spéciaux
+Catégorie 1 : Déchets inorganiques avec métaux dissous
+
 1013 Acides avec du magnésium
 
 224
@@ -672,18 +686,6 @@ leur déversement dans les fosses de stockage"
 224
 
 0
-
-Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou
-organismes(13)
-50
-
-Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage) (13)
-
-nc
-
-Taxe additive pour livraison non conforme
-Déchets spéciaux
-Catégorie 1 : Déchets inorganiques avec métaux dissous
 
 1020 Eaux résiduaires, bains et boues, alcalins non chromiques et non cyanurés
 
@@ -1454,29 +1456,18 @@ et 2241)
 
 0
 
-1111
-
-0
-
-1111
-
-0
-
-Catégorie 5 : Déchets et boues de fabrication, de préparation et du traitement des matériaux (métaux, verre, notamment)
-
-Catégorie 6 : Déchets d'usinage ou de traitements mécaniques ou thermiques
-
-Catégorie 7 : Déchets de cuisson, fusion, incinération
-
-Catégorie 8 : Déchets de synthèses et autres procédés de la chimie organique
-
-Catégorie 9 : Déchets inorganiques de traitements chimiques, liquides ou boueux - Voir également la catégorie 1
-
-Catégorie 10 : Déchets inorganiques solides de traitements chimiques
-
-Catégorie 11 : Déchets de l'épuration des eaux usées et du traitement de l'eau
 2810 Boues d'hydroxydes métalliques déshydratées
+
+1111
+
+0
+
 2811 Boues d'hydroxydes métalliques, solides, sans cyanure, ni chrome VI
+
+1111
+
+0
+
 2820 Boues d'hydroxydes métalliques, non déshydratées
 
 1111
@@ -1551,6 +1542,22 @@ codes 2840, 2850 et 3060 à 3063) pour autant qu'ils ne proviennent pas de la pr
 
 0
 
+Catégorie 5 : Déchets et boues de fabrication, de préparation et du traitement des matériaux (métaux, verre, notamment)
+
+Catégorie 6 : Déchets d'usinage ou de traitements mécaniques ou thermiques
+
+Catégorie 7 : Déchets de cuisson, fusion, incinération
+
+Catégorie 8 : Déchets de synthèses et autres procédés de la chimie organique
+
+Catégorie 9 : Déchets inorganiques de traitements chimiques, liquides ou boueux – Voir également la catégorie 1
+
+Catégorie 10 : Déchets inorganiques solides de traitements chimiques
+
+Catégorie 11 : Déchets de l'épuration des eaux usées et du traitement de l'eau
+
+Catégorie 12 : Matériaux et appareils souillés
+
 3030 Absorbants et adsorbants souillés, uniquement de produits inorganiques, par exemple filtres et matériaux de filtration (sauf les matériaux appartenant
 aux codes 2840 et 2850)
 
@@ -1564,8 +1571,6 @@ aux codes 2840 et 2850)
 
 0
 
-Catégorie 12 : Matériaux et appareils souillés
-
 3041 Terre souillée par des produits pétroliers
 
 447
@@ -1578,12 +1583,13 @@ Catégorie 12 : Matériaux et appareils souillés
 
 0
 
+3050 Emballages et récipients souillés ayant contenu des déchets spéciaux, à moins qu'ils ne servent une nouvelle fois au transport de déchets de même
+nature
+
 807
 
 0
 
-3050 Emballages et récipients souillés ayant contenu des déchets spéciaux, à moins qu'ils ne servent une nouvelle fois au transport de déchets de même
-nature
 3051 Emballages et récipients souillés, mais vides, ayant contenu des toxiques appartenant à la classe de toxicité 1 ou 2 (selon la loi et les ordonnances
 fédérales sur les toxiques)
 
@@ -1931,6 +1937,18 @@ Réfractaire de four
 
 100
 
+Déchets d'usinage ou de traitements mécaniques ou thermiques (catégorie 6 - ODS)
+1850d Déchets contenant des fibres d'amiante, libres ou volatiles
+Déchets inorganiques de traitement chimiques, liquides ou boueux (catégorie 9 - ODS)
+2460d Autres solutions salines (sauf les déchets appartenant aux codes 2440 à 2450)
+Déchets de l'épuration des eaux usées et du traitement de l'eau (catégorie 11 - ODS)
+2840d Déchets de décantation, filtration et centrifugation (sauf les déchets appartenant aux codes 1500, 2450, 2810 à 2821, 3020, 3030)
+Matériaux et appareils souillés (catégorie 12 - ODS)
+
+Déchets de l'entretien des voies publiques (Catégorie 14 - ODS)
+9100 Boues de curage des dépotoirs de routes
+Déchets organiques
+
 105 Déchets divers compostables
 
 173
@@ -1955,18 +1973,6 @@ Réfractaire de four
 
 200
 
-Déchets d'usinage ou de traitements mécaniques ou thermiques (catégorie 6 - ODS)
-1850d Déchets contenant des fibres d'amiante, libres ou volatiles
-Déchets inorganiques de traitement chimiques, liquides ou boueux (catégorie 9 - ODS)
-2460d Autres solutions salines (sauf les déchets appartenant aux codes 2440 à 2450)
-Déchets de l'épuration des eaux usées et du traitement de l'eau (catégorie 11 - ODS)
-2840d Déchets de décantation, filtration et centrifugation (sauf les déchets appartenant aux codes 1500, 2450, 2810 à 2821, 3020, 3030)
-Matériaux et appareils souillés (catégorie 12 - ODS)
-
-Déchets de l'entretien des voies publiques (Catégorie 14 - ODS)
-9100 Boues de curage des dépotoirs de routes
-Déchets organiques
-
 109 Feuilles mortes
 
 173
@@ -1983,7 +1989,7 @@ nc
 
 0
 
-50.- /m³
+50.– /m³
 
 0
 
@@ -2022,7 +2028,7 @@ Intitulé
 
 L 1 20.01
 
-R d'application de la loi sur la gestion des déchets
+R d’application de la loi sur la gestion des déchets
 
 Date d'adoption
 
@@ -2072,9 +2078,11 @@ Entrée en vigueur
 
 28.02.2006
 05.04.2006
+13.12.2006
 
 28.02.2006
 13.04.2006
+21.12.2006
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -2112,5 +2120,11 @@ n.t. : 16 (note), 16/2, 21/4
 12. n. : 27A, 38/1d
 13. n. : annexe lettre a légende et code 50;
 n.t. : annexe lettre a légende avant codes 40 et 41, codes 3211 et 3211b
-14. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
+14. n.t. : rectification selon 7C/1, B 2 05 (2)
 15. a. : 51/4
+16. n. : 23A/3, 29/4;
+n.t. : 55/1b, 55/1d;
+a. : 55/1e (d. : 55/1f
+55/1e)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
