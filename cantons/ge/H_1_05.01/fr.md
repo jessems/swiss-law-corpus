@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/170911/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/170912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -91,12 +91,12 @@ c) de 17 h à 19 h 30.
 2 Le département peut, pour des raisons sérieuses, modifier en tout ou partie le régime des heures de pointe
 pour une durée n'excédant pas 6 mois. La décision est publiée dans la Feuille d'avis officielle.
 
-Art. 7 Signalisation pour des tiers
-Le département perçoit un émolument de 50 à 250 F pour les frais de procédure relatifs aux décisions prises
-en application de l'article 8 de la loi.
+Art. 7(14) Signalisation pour des tiers
+Le département perçoit un émolument de 400 F pour les frais de procédure relatifs aux décisions prises en
+application de l'article 8 de la loi.
 Chapitre IIA(6) Zones de parcage
-
 Art. 7A(12) Secteurs
+
 1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage
 des véhicules automobiles sur la voie publique, au moins du lundi au vendredi et de 9 h à 17 h, à l'exception
 des voitures automobiles des résidents ou identifiées par un macaron multizones.
@@ -155,6 +155,7 @@ Art. 8 Enlèvement de véhicules
 durée de parcage n'est pas limitée, peuvent être enlevés sur ordre de la police et mis à disposition de leur
 détenteur dans un garage, à l'échéance du délai imparti par la signalisation provisoire placée à cet effet. Ce
 délai est d'au moins 3 jours, dimanches et jours fériés non compris.
+
 2 Les frais d'enlèvement et de garde des véhicules enlevés sur ordre de la police, ainsi que les émoluments
 
 d'intervention de police et de mise en fourrière et les droits de garde sont à la charge de leur détenteur.(1)
@@ -236,8 +237,8 @@ routière. La commune de site a qualité pour recourir.
 
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
-1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 
+1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 2 La complicité est punissable.
 
 Chapitre VII Dispositions finales et transitoires
@@ -353,11 +354,17 @@ n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
 
 06.04.2006
 
-13. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 3, 7B)
+13. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 7B)
 
 30.05.2006
 
 30.05.2006
+
+14. n.t. : 7
+
+13.12.2006
+
+21.12.2006
 
 RSG
 
@@ -365,7 +372,7 @@ H 1 05.01
 
 Intitulé
 
-R d'exécution de la loi d'application de la législation
+R d’exécution de la loi d’application de la législation
 fédérale sur la circulation routière
 
 Modifications :
