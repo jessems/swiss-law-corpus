@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/173066/fr"
+version: "2006-12-21"
+source: "https://www.lexfind.ch/tolv/173067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -148,6 +148,20 @@ mesures les immissions dans le territoire touché.
 Art. 18 Mesures contre les immissions excessives dues au trafic
 S'il est établi ou à prévoir que des véhicules ou des infrastructures destinées au transports provoquent des immissions excessives, le service cantonal de protection de l'air élabore un
 plan de mesures au sens des articles 31 et suivants de l'ordonnance.
+Art. 18A(3) Mesure d'interdiction temporaire des feux en plein air
+1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire de
+tous feux en plein air est prononcée par arrêté du département en charge de la protection de l'environnement.
+2 Le service cantonal de la protection de l'air est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
+Art. 18B(3) Mesure d'interdiction d'utiliser des machines de chantier non équipées de filtre à particules
+1 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 150 microgrammes par mètre cube en
+moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air et qu'une situation
+météorologique stable est prévue pour les trois prochains jours ou que ce seuil a été dépassé sur le territoire d'au moins deux autres cantons romands, une interdiction temporaire
+d'utiliser des machines de chantier non équipées de filtre à particules sur l'ensemble des chantiers du canton est prononcée par arrêté du département en charge de la protection de
+l'environnement.
+2 Sont concernées les machines de chantier dont la puissance est supérieure ou égale à 37 kW.
+3 Le service cantonal de la protection de l'air est compétent pour contrôler le respect de l'interdiction, sous réserve des compétences spécifiques dévolues à d'autres services.
 
 Chapitre IV Plan de mesures
 Art. 19 Elaboration du plan de mesures de la protection de l'air
@@ -170,6 +184,7 @@ Art. 21 Suivi du plan de mesures
 1 Par suivi du plan de mesures, on entend la surveillance de la mise en oeuvre et de l'exécution des plans de mesures par les autorités cantonales et communales compétentes, ainsi
 que la coordination des mesures du canton avec celles de la Confédération, des cantons voisins et des régions frontalières.
 2 Le service cantonal de protection de l'air est en charge de la coordination du suivi du plan de mesures. Il assure la présidence de la commission de suivi.
+
 3 Les départements et services de l'administration cantonale ainsi que les établissements de droit public chargés de l'exécution (art. 32, al. 1, lettre g, OPair) fournissent annuellement
 au service cantonal de protection de l'air les bilans de la mise en oeuvre des mesures dont ils ont la charge.
 4 Le service cantonal de protection de l'air prépare à l'intention du Conseil d'Etat :
@@ -183,7 +198,6 @@ Chapitre V Procédures administratives
 Section 1 Mesures administratives et sanctions
 Art. 23 Mesures administratives
 1 Les autorités compétentes notifient aux intéressés les mesures nécessaires à l'application de la législation fédérale et du présent règlement.
-
 2 Elles fixent un délai pour leur exécution, à moins qu'elles n'invoquent un danger imminent.
 Art. 24 Travaux d'office
 1 En cas d'urgence, et afin d'assurer la mise en oeuvre du présent règlement et la législation fédérale dont il émane, les autorités compétentes peuvent entreprendre d'office les
@@ -240,10 +254,15 @@ Entrée en vigueur
 
 30.05.2006
 22.08.2006
+13.12.2006
 
 30.05.2006
 01.09.2006
+21.12.2006
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
 2. n.t. : 22
+3. n. : 18A, 18B
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
