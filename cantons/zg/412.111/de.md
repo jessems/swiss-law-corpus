@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Vollziehungsverordnung zum Schulgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/112074/de"
+version: "2006-12-23"
+source: "https://www.lexfind.ch/tolv/112075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -38,10 +38,8 @@ Separate Verordnungen bestehen zudem für die Organisation der kantonalen Schule
 GS 24, 55
 GS 412.11
 
-200 / 04-0172 / 2.2004
-
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 §2
@@ -110,7 +108,8 @@ Für die Schülerinnen und Schüler der einzelnen Stufen beträgt das
 wöchentliche Pflichtpensum maximal:
 a) Kindergarten:
 17 Stunden
-b) Primarstufe:3)
+3)
+b) Primarstufe:
 1. Schuljahr
 171⁄4 Stunden
 2. Schuljahr
@@ -123,17 +122,13 @@ b) Primarstufe:3)
 213⁄4 Stunden
 6. Schuljahr
 213⁄4 Stunden
-2)
-c) Sekundarstufe I:
+c) Sekundarstufe I:2)
 7. Schuljahr
 261⁄4 Stunden
 8. Schuljahr
 261⁄4 Stunden
 9. Schuljahr
 261⁄4 Stunden
-2
-Im Kindergarten haben die Gemeinden am Vormittag vor Beginn des
-eigentlichen Unterrichts eine Auffangzeit von 15 Minuten anzubieten. Die
 Fassung gemäss Änderung vom 11. Juli 1995 (GS 25, 147); in Kraft am 1. Aug. 1995 (Abs. 1 lit. c in Kraft
 am 1. Aug. 1996).
 2)
@@ -143,14 +138,18 @@ Fassung gemäss Änderung vom 28. Sept. 2004 (GS 28, 189); in Kraft am 1. Aug. 2
 1)
 
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
+2
+Im Kindergarten haben die Gemeinden am Vormittag vor Beginn des
+eigentlichen Unterrichts eine Auffangzeit von 15 Minuten anzubieten. Die
 Auffangzeit ist ein fakultatives Angebot für das Kind; sie ermöglicht ein individuelles Eintreffen sowie selbstständige Tätigkeiten und eine gezielte Förderung des einzelnen Kindes durch die Kindergärtnerin.
 3
 Ab dem 2. Schuljahr kommen zum Pflichtpensum noch 3⁄4 – 11⁄2 Stunden,
 vom 7. bis 9. Schuljahr noch 3⁄4 Stunden Religionsunterricht hinzu, die von
 den anerkannten Kirchen erteilt werden.
+
 §7
 Klassengrössen
 1
@@ -174,13 +173,7 @@ kann die Gemeinde pro Niveaufach Kurse mit drei unterschiedlichen Leistungsanfor
 3
 Für die Bildung der Niveaukurse gelten die Klassengrössen gemäss § 12
 des Schulgesetzes.
-§8
-Schulversuche
-1
-Sofern aus einem Schulversuch, der vom Kanton veranlasst wird, Mehrkosten für eine Gemeinde entstehen, hat der Kanton diese zu tragen.
-2
-Wenn eine Gemeinde mit Bewilligung des Regierungsrates einen Schulversuch durchführt, kann sich der Kanton an den Kosten beteiligen, sofern der
-Versuch im kantonalen Interesse liegt.
+
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 Fassung gemäss Änderung vom 11. Juli 1995 (GS 25, 147); in Kraft am 1. Aug. 1995.
 3)
@@ -191,6 +184,13 @@ Fassung gemäss Änderung vom 31. Aug. 1999 (GS 26, 391); in Kraft am 1. Aug. 20
 4
 
 412.111
+§8
+Schulversuche
+1
+Sofern aus einem Schulversuch, der vom Kanton veranlasst wird, Mehrkosten für eine Gemeinde entstehen, hat der Kanton diese zu tragen.
+2
+Wenn eine Gemeinde mit Bewilligung des Regierungsrates einen Schulversuch durchführt, kann sich der Kanton an den Kosten beteiligen, sofern der
+Versuch im kantonalen Interesse liegt.
 3
 Das Gesuch um Bewilligung eines Schulversuches muss Angaben enthalten über:
 a) die Zielsetzung und die Dauer des Versuchs;
@@ -207,6 +207,7 @@ Der Einkauf, die Lagerung und Verteilung der vom Erziehungsrat beschlossenen Leh
 2
 Die Gemeinden haben eine Lehrmittelverwaltung einzurichten, welche
 die Lehrmittel beim kantonalen Lehrmitteldepot für die gemeindlichen Schulen bestellt, abholt und verteilt.
+
 § 10
 Elternbeiträge
 1
@@ -218,18 +219,19 @@ c) Kosten für die Mittagsverpflegung und Betreuungsangebote;
 d) Schulbus;
 e) zusätzliche Schulangebote gemäss § 19 des Schulgesetzes;
 f) Schulzahnarzt-Dienst gemäss § 43 Abs. 1 des Schulgesetzes.
+5
+2. A. – 1. 1. 2007 – 0
+
+412.111
 2
 Die Anschaffung des persönlichen Schul- und Gebrauchsmaterials ist
 Sache der Eltern.
 3
 Nach Absprache mit den Eltern können für die Herstellung von Gegenständen mit bleibendem Wert Beiträge erhoben werden.
+
 § 11
 Sonderschulkonzept
 Das Sonderschulkonzept wird in einem separaten Regierungsratsbeschluss geregelt.
-5
-1. 8. 2005 - 29
-
-412.111
 3. Abschnitt
 
 Gemeindliche Schuldienste
@@ -254,6 +256,13 @@ b) er überwacht den Gesundheitszustand aller Schüler und untersucht zu diesem 
 die übrigen Schüler im 4. und 9. Schuljahr. Das Untersuchungsergebnis ist
 in die ärztliche Schülerkarte einzutragen. Die Gemeinden regeln deren
 Aufbewahrung. Beim Schulaustritt ist die Karte auf Verlangen dem gesetzlichen Vertreter zuzustellen oder zu vernichten;
+1)
+
+6
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+
+412.111
 c) er orientiert die Eltern über festgestellte Mängel oder Krankheiten, die
 eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
 d) in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen
@@ -262,13 +271,6 @@ e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der G
 2
 Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen
 Schulbehörde und dem Kantonsarzt zuhanden des Erziehungsrates einen Tätigkeitsbericht.
-1)
-
-6
-
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-
-412.111
 § 14
 Privatschulen
 1
@@ -290,42 +292,29 @@ Dieser umfasst:
 a) einen jährlichen Untersuch
 b) die konservierende Behandlung
 c) die Behandlung beitragsberechtigter kieferorthopädischer Fälle.
-Das Resultat der Untersuchung wird in das vom Kanton abgegebene Kontrollheft eingetragen.
-3
-Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion
-erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen
-Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung jener Fälle entscheidet, die von einem Allgemeinpraktiker zur Behandlung vorgeschlagen werden.
-§ 162)
-Finanzielles
-1
-Für die Berechnung der Leistungen der Zahnärzte ist der Tarif für die
-Schulzahnpflege der Schweizerischen Zahnärztegesellschaft (SSO) massgebend.
-2
-Die Kosten des Untersuchs, der Zahnreinigung und der Zahnfluoridierung tragen die Gemeinden.
 1)
 2)
 
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
-Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201); in Kraft am 22. Sept. 2001.
+Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201) und 19. Dez. 2006; in Kraft am 22. Sept. 2001,
+resp. 23. Dez. 2006.
 
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 3
-Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle
-bis längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
-4
-Der jährliche Kantonsbeitrag an die gemeindlichen Aufwendungen für
-den Schulzahnarzt-Dienst gemäss § 43 Abs. 2 Bst. a des Schulgesetzes beträgt
-pauschal Fr. 50.– pro Schüler gemäss kantonaler Schülerstatistik des vorangegangenen Jahres.
+Die Direktion für Bildung und Kultur sowie die Gesundheitsdirektion
+erlassen Bestimmungen über die Beitragsberechtigung von kieferorthopädischen Fällen. Sie beauftragen auf Vorschlag der Zahnärztegesellschaft einen
+Kieferorthopäden SSO als Begutachter, der über die Beitragsberechtigung jener Fälle entscheidet, die von einem Allgemeinpraktiker zur Behandlung vorgeschlagen werden.
 
-§ 171)
-Vollzug
-1
-Die Gemeinden regeln die Einzelheiten des Vollzugs in Berücksichtigung der §§ 15 und 16 dieses Erlasses in einem Reglement.
-2
-Das Reglement ist von der Direktion für Bildung und Kultur zu genehmigen.
+§ 161)
+Finanzielles
+Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen
+Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen
+bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis
+längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
+§ 172)
 
 4. Abschnitt
 
@@ -344,10 +333,12 @@ d) die Information von Eltern, Lehrpersonen, Fachstellen und Schulbehörden übe
 e) die Zusammenarbeit mit Schuldiensten und weiteren Fachstellen;
 f) die Mitarbeit in schulischen und pädagogischen Kommissionen.
 1)
+2)
 
 8
 
-Fassung gemäss Änderung vom 18. Sept. 2001 (GS 27, 201); in Kraft am 22. Sept. 2001.
+Fassung gemäss Änderung vom 19. Dez. 2006 (GS 28,949); in Kraft am 23. Dez. 2006.
+Aufgehoben durch Änderung vom 19. Dez. 20066 (GS 28, 949); in Kraft am 23. Dez. 2006.
 
 412.111
 2
@@ -392,7 +383,7 @@ die Zahnpflegemassnahmen an den Schulen.
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 9
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 § 21
@@ -478,7 +469,7 @@ a) eine gründliche berufliche Standort-Bestimmung vorzunehmen;
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 11
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 b) neue Gedanken und Ideen kennen zu lernen und deren Tauglichkeit für die
@@ -563,7 +554,7 @@ Fassung gemäss § 5 Bst. c) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1.
 Fassung gemäss Änderung vom 9. Juli 2002 (GS 27, 439); in Kraft am 20. Juli 2002.
 
 13
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 4
@@ -654,7 +645,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191)
 Fassung gemäss Änderung vom 25. Juni 2002 (GS 27, 393); in Kraft am 1. Jan. 2003
 
 15
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 412.111
 § 371)
@@ -726,4 +717,4 @@ GS 21, 151
 2)
 
 17
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
