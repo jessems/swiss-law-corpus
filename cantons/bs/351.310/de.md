@@ -3,107 +3,78 @@ jurisdiction: "BS"
 number: "351.310"
 title: "Verordnung betreffend Gebühren des Kantonalen Laboratoriums im administrativen Bereich"
 lang: "de"
-version: "2001-08-19"
-source: "https://www.lexfind.ch/tolv/16145/de"
+version: "2006-12-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/351.310/versions/3391/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3757"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kantonales Laboratorium: Gebührenverordnung
-
 351.310
 
-Verordnung betreffend Gebühren
-des Kantonalen Laboratoriums im administrativen Bereich
-Vom 15. Juni 1993
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Art. 39 und
-45 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände
-(Lebensmittelgesetz, LMG) vom 9. Oktober 19921) und gestützt auf die
-§§ 4 und 5 des Gesetzes über die Verwaltungsgebühren vom 9. März
-19722), beschliesst:3)
-§ 1.4) Für Leistungen des Kantonalen Laboratoriums, die nicht im
-Gebührentarif für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz5) enthalten sind, werden folgende Gebühren erhoben:
-1. Für einfache Tätigkeiten (Abklärungen, Bestätigungen usw.) pro ¼ Stunde . . . . . . . . . . . . . . . . . . . . Fr. 30.––
-2. Je Seite eines Untersuchungsberichtes, Schreibgebühr . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.––
-3. Photokopien, pro Blatt . . . . . . . . . . . . . . . . . . . . . . . Fr. ––.50
-4. Ausfertigung von Exportzertifikaten:
-a) Grundpreis für 1 Produkt und einfache Ausfertigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 80.––
-b) Zuschlag für jedes weitere Produkt auf dem gleichen Zertifikat . . . . . . . . . . . . . . . . . . . . . . . . . . . 10% vom
-Grundpreis
-c) Zuschlag für jedes weitere Doppel des gleichen
-Zertifikats (2fach usw.) . . . . . . . . . . . . . . . . . . . . 10% vom
-Grundpreis
-5. Beglaubigung von Erklärungen von Lieferantinnen
-und Lieferanten
-(1fach) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 80.––
-Für jede weitere Unterschrift . . . . . . . . . . . . . . . . . . Fr. 8.––
-6. Begutachtung von Warendeklarationen, Etiketten
-(inkl. Bericht) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 60.––
-7. Kontrollgebühr für von Privaten gesammelte Pilze,
-pro Partie bzw. Kilo . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 1.––
+Verordnung betreffend Gebühren des Kantonalen Laboratoriums im administrativen Bereich
 
-1)
+Vom 15. Juni 1993 (Stand 24. Dezember 2006)
 
-SR 817.0.
-SG 153.800.
-Ingress in der Fassung des RRB vom 12. 3. 1996 (wirksam seit 21. 3. 1996).
-4)
-§ 1: Ziff. 1, 2 und 6 in der Fassung des RRB vom 14. 8. 2001 (wirksam seit 19. 8.
-2001); Ziff. 7 und 8 aufgehoben durch denselben RRB; dadurch wurden die bisherigen Ziff. 9–12 zu Ziff. 7–10; Ziff. 7 (ursprünglich Ziff. 9) in der Fassung des
-RRB vom 12. 3. 1996 (wirksam seit 21. 3. 1996); Ziff. 8–10 (ursprünglich Ziff.
-10–12) sowie Abs. 2 beigefügt durch RRB vom 14. 2. 1995 (wirksam seit 19. 2.
-1995); Ziff. 11 beigefügt durch den vorgenannten RRB vom 14. 8. 2001.
-5)
-RRB vom 26. 9. 1989 (SG 351.300).
-2)
-3)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 10. 2001
+gestützt auf Art. 39 und 45 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) vom 9. Oktober 1992[^1] und gestützt auf die §§ 4 und 5 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972[^2], \*
 
-59
+beschliesst:
 
-351.310
+###### § 1 \*
 
-Lebensmittelpolizei
+<sup>1</sup> Für Leistungen des Kantonalen Laboratoriums, die nicht im Gebührentarif für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz[^3] enthalten sind, werden folgende Gebühren erhoben:
 
-8. Bewilligungen zum Verkehr mit Giften (Art. 31ff.
-und 77 der eidg. Giftverordnung6)):
-Bewilligung A Betriebe . . . . . . . . . . . . . . . . . . . . . Fr. 300.––
-Apotheken, Ärztinnen und Ärzte Fr. 200.––
-Bewilligung B Betriebe . . . . . . . . . . . . . . . . . . . . . Fr. 300.––
-Drogerien . . . . . . . . . . . . . . . . . . . . Fr. 200.––
-Bewilligung C Betriebe . . . . . . . . . . . . . . . . . . . . . Fr. 250.––
-Bewilligung D . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 250.––
-Bewilligung E . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 100.––
-Mutationen in bestehenden Bewilligungen A bis
-E . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.––
-Giftbücher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 70.––
-Mutationen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 40.––
-Verlängerungen . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.––
-Giftscheine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 5.––
-9. Besondere Kontrollen (Art. 78 der eidg. Giftverordnung) . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 200.– bis Fr. 600.–
-10. Fachbewilligungen für die Verwendung von Holzschutzmitteln und Pflanzenbehandlungsmitteln
-und den Umgang mit Kältemitteln (Art. 45 Abs. 3
-StoV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.––
-11. Mahngebühr (nach erfolgloser zweiter Mahnung
-zur Bezahlung einer Rechnung) . . . . . . . . . . . . . . . . Fr. 30.––
-2
-Zuzüglich zu den Gebühren gemäss Abs. 1 wird auf Leistungen, die
-der Mehrwertsteuer unterliegen, ein entsprechender Zuschlag erhoben.
-6)
+- 1. Für einfache Tätigkeiten (Abklärungen, Bestätigungen usw.) pro ¼ Stunde
+- 2. Je Seite eines Untersuchungsberichtes, Schreibgebühr
+- 3. Photokopien, pro Blatt
+- 4. Ausfertigung von Exportzertifikaten:
+  -  Grundpreis für 1 Produkt und einfache Ausfertigung
+  -  Zuschlag für jedes weitere Produkt auf dem gleichen Zertifikat
+  -  Zuschlag für jedes weitere Doppel des gleichen Zertifikats (2fach usw.)
+- 5. Beglaubigung von Erklärungen von Lieferantinnen und Lieferanten (1fach)[^4]
+  -  für jede weitere Unterschrift
+- 6. Begutachtung von Warendeklarationen, Etiketten (inkl. Bericht)
+- 7. Kontrollgebühr für von Privaten gesammelte Pilze, pro Partie bzw. Kilo
+- 8. ...
+- 9. ...
+- 10. ...
+- 11. Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen in § 14 b der Verordnung zum Verwaltungsgebührengesetz
 
-§ 2.7) Nicht namentlich aufgeführte Laborleistungen aus Privataufträgen werden kostendeckend und nach Aufwand verrechnet. Expertisenaufträge werden zu Fr. 250.– pro Stunde in Rechnung gestellt.
-2
-Diese Leistungen unterliegen der Mehrwertsteuer.
-§ 3. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.8)
+<sup>2</sup> Zuzüglich zu den Gebühren gemäss Abs. 1 wird auf Leistungen, die der Mehrwertsteuer unterliegen, ein entsprechender Zuschlag erhoben.
 
-6)
+###### § 2 \*
 
-SR 814.801.
-§ 2 in der Fassung des RRB vom 14. 8. 2001 (wirksam seit 19. 8. 2001).
-8)
-Wirksam seit 20. 6. 1993.
-7)
+<sup>1</sup> Nicht namentlich aufgeführte Laborleistungen aus Privataufträgen werden kostendeckend und nach Aufwand verrechnet. Expertisenaufträge werden zu CHF 250 pro Stunde in Rechnung gestellt.
 
-2
+<sup>2</sup> Diese Leistungen unterliegen der Mehrwertsteuer.
+
+###### § 3
+
+<sup>1</sup> Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^5]
+
+KB 19.06.1993
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.06.1993 | 20.06.1993 | Erlass | Erstfassung | KB 19.06.1993 |
+| 12.03.1996 | 21.03.1996 | Ingress | geändert | - |
+| 14.08.2001 | 19.08.2001 | § 2 | totalrevidiert | - |
+| 05.12.2006 | 14.12.2006 | § 1 | totalrevidiert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.06.1993 | 20.06.1993 | Erstfassung | KB 19.06.1993 |
+| Ingress | 12.03.1996 | 21.03.1996 | geändert | - |
+| § 1 | 05.12.2006 | 14.12.2006 | totalrevidiert | - |
+| § 2 | 14.08.2001 | 19.08.2001 | totalrevidiert | - |
+
+[^1]: SR 817.0.
+[^2]: SG 153.800.
+[^3]: § 1: Dieser Gebührentarif ist aufgehoben. Massgeblich ist jetzt gemäss § 10 der Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände vom 8. 7. 2008 (SG 351.100) der vom Verband der Kantonschemiker der Schweiz erlassene Gebührentarif. Dieser Tarif wird hier nicht abgedruckt. Er kann beim Kantonalen Laboratorium eingsehen werden.
+[^4]: Softwarebedingte, redaktionelle Einfügung von Gleiderungsziffern oder -buchstaben.
+[^5]: Wirksam seit 20. 6. 1993.
