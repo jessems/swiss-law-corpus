@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2006-10-12"
-source: "https://www.lexfind.ch/tolv/177096/fr"
+version: "2006-12-30"
+source: "https://www.lexfind.ch/tolv/177099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
 
 Règlement concernant le concordat sur les
 entreprises de sécurité
+(RCES)
 
 I 2 14.01
 
@@ -65,7 +66,7 @@ a) faire passer les examens portant sur la connaissance de la profession d'agent
 du concordat);
 b) examiner les candidats conformément aux dispositions prévues par la commission concordataire.
 
-Chapitre II
+Chapitre II(1)
 Art. 6 (1)
 
 Chapitre III Procédure d'autorisation
@@ -73,14 +74,27 @@ Art. 7 (3) Requêtes
 Les demandes d'autorisation d'exploiter (art. 8 du concordat), d'engager du personnel (art. 9 du concordat), d'exercer (art. 10 du concordat) et d'utiliser un chien (art. 10A du
 concordat), ainsi que les demandes d'autorisation limitées dans le temps (art. 12, al. 2, du concordat) doivent être adressées au service des armes, explosifs et autorisations, au moyen
 de la formule prévue à cet effet et accompagnées des pièces indiquées.
-Art. 8 (1)
-Art. 9 (1)
+Art. 8 (4) Cessation d'activité
+1 L'annonce de la cessation d'activité d'une personne au sein d'une entreprise de sécurité doit être faite au moyen de la formule prévue à cet effet et elle entraîne automatiquement la
+caducité des autorisations relatives à cette personne.
+2 S'il s'agit du responsable d'une entreprise qui désire continuer son activité, celle-ci doit déposer immédiatement une demande d'autorisation d'exploiter pour un nouveau responsable.
+A défaut, toutes les autorisations délivrées à cette entreprise deviennent caduques.
+3 Dans les cas où des autorisations deviennent caduques, l'entreprise a l'obligation de restituer immédiatement au service des armes, explosifs et autorisations les cartes de
+légitimation. Il en va de même des permis de port d'armes.
+4 Le présent article est aussi applicable lorsque la cessation d'activité survient par l'expiration d'une autorisation ou suite à un retrait ou à une suspension d'autorisation.
+Art. 9 (4) Perte, vol, détérioration ou destruction de la carte de légitimation
+1 La perte, le vol, la détérioration ou la destruction de la carte de légitimation sont annoncés sans délai au service des armes, explosifs et autorisations au moyen de la formule
+officielle.
+2 Le titulaire de la carte de légitimation doit en outre avoir préalablement saisi, au for de l'événement, les organes compétents pour traiter la perte, le vol, la détérioration ou la
+destruction de la carte.
+3 Les frais d'établissement d'une nouvelle carte de légitimation sont à la charge de l'entreprise.
 Art. 10 Examen pour les chefs d'entreprises et de succursales
 1 L'examen est organisé par le service selon les besoins, en principe au moins une fois par année.
 2 Le responsable de l'entreprise de sécurité ou le chef de succursale doit être inscrit à l'examen par l'entreprise de sécurité au moyen de la formule d'inscription adéquate.
 3 Le contenu, le barème et les conditions de réussite de l'examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
 4 En cas d'échec, le candidat peut recourir contre le résultat de l'épreuve auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté,
 l'établissement arbitraire d'un fait étant assimilé à une violation du droit.
+
 Art. 11(1)
 Art. 12 Traitement des données concernant les personnes soumises au concordat
 1 Le service des armes, explosifs et autorisations tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d'une autorisation délivrée par le canton. (3)
@@ -148,7 +162,7 @@ duplicata d'une carte de légitimation
 2 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments prévus à l'alinéa 1 dès le dépôt de la requête et à différer l'examen de celle-ci en cas de nonpaiement.(3)
 3 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 Le règlement d'exécution de la loi sur la profession d'agent de sécurité privé, du 10 juillet 1985, est abrogé.
 Art. 15 Entrée en vigueur
@@ -176,15 +190,16 @@ Entrée en vigueur
 
 30.05.2006
 04.10.2006
+20.12.2006
 
 30.05.2006
 12.10.2006
+30.12.2006
 
 Modifications :
 1. n. : 2/2d, 3/e;
 n.t. : 1°-3°cons., 2/2b, 3/a, 4, 7, 13/1;
-a. : 6, 8-9, 11
+a. : chap. II, 6, 8-9, 11
 2. n.t. : rectification selon 7C/1, B 2 05 (2)
 3. n.t. : 2/2, 4, 7, 12/1, 13/1-2; a. : 3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n. : 8, 9
