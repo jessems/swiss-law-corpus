@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.910"
 title: "Submissionsdekret"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/2655/de"
+version: "2006-12-31"
+source: "https://www.lexfind.ch/tolv/2656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/869"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ tenden, insbesondere durch die Bestimmung der technischen Spezifikationen und de
 4) SR 0.172.052.68
 5) Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
 
-(AGS 2005 S. 1. Januar 2006).
+(AGS 2005 S. 652).
 
 1
 
@@ -92,12 +92,12 @@ Vergabestellen
 Diesem Dekret unterstehen als Vergabestellen:
 a) der Kanton und seine Anstalten;
 b) 1) Gemeinden, deren Anstalten und Gemeindeverbände;
-1) Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 1. Januar 2006
+1) Fassung gemäss Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
 
-(AGS 2005 S. 31. Dezember 2005).
-2) Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 1. Januar 2006
+(AGS 2005 S. 652).
+2) Eingefügt durch Dekret vom 18. Oktober 2005, in Kraft seit 31. Dezember 2005
 
-(AGS 2005 S. 31. Dezember 2005).
+(AGS 2005 S. 652).
 3) SAR 271.100
 
 2
