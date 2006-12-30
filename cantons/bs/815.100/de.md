@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend die Tagesbetreuung von Kindern"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/11008/de"
+version: "2006-12-31"
+source: "https://www.lexfind.ch/tolv/11013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "pdf"
 ---
@@ -16,12 +16,14 @@ Tagesbetreuung: G
 Gesetz betreffend die Tagesbetreuung von Kindern
 (Tagesbetreuungsgesetz)
 Vom 17. September 2003
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 11 der Verfassung des Kantons Basel-Stadt vom 2. Dezember 18891), beschliesst
-auf Antrag der Bildungs- und Kulturkommission folgendes Gesetz:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 11 Abs. 2
+lit. a der Verfassung des Kantons Basel-Stadt vom 23. März 20051), auf
+Antrag des Regierungsrates, beschliesst folgendes Gesetz:2)
 
 I. Allgemeine Bestimmungen
 Gegenstand
-§ 1. Dieses Gesetz regelt und fördert die familienergänzende Tagesbetreuung von Kindern, mit dem Ziel, ein ausreichendes und vielfältiges Netz an Betreuungsangeboten sicherzustellen.
+§ 1. Dieses Gesetz regelt und fördert die familienergänzende Tagesbetreuung von Kindern. Es gewährleistet den Eltern ein ausreichendes
+und vielfältiges Netz an Betreuungsangeboten.3)
 2
 Kanton, Gemeinden, Arbeitgeberinnen und Arbeitgeber fördern die
 Tagesbetreuung durch eigene Angebote, durch die Zusprache finanzieller Mittel oder auf andere Art.
@@ -41,25 +43,35 @@ Die Aufgabenteilung zwischen den Gemeinwesen erfolgt auf vertraglicher Basis. F�
 1)
 
 SG 111.100.
+Ingress in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006;
+Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+3)
+§ 1 Abs. 1 in der Fassung des GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006;
+Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02).
+2)
 
 1
-1. 1. 2004 66
+1. 1. 2007 75
 
 815.100
 
 Kinderbetreuung
 
 Angebot
-§ 4. Das zuständige Departement plant unter Einbezug der Landgemeinden das Angebot der Tagesbetreuung.
+§ 4.4) Das zuständige Departement plant unter Einbezug der Landgemeinden das Angebot der Tagesbetreuung.
 2
+Das Angebot ist so zu planen, dass Eltern bei rechtzeitiger Meldung
+und nach Vorhandensein der notwendigen Unterlagen in der Regel innert drei Monaten nach dem gewünschten Termin ein Angebot für
+einen Tagesbetreuungsplatz unterbreitet werden kann.
+3
 Zum Angebot der Tagesbetreuung gehören insbesondere:
 – Tages- und Halbtagesheime,
 – Tagesfamilien,
 – Tagesschulen,
 – Mittagstische und Nachmittagshorte.
-3
-Das Angebot verteilt sich auf die Quartiere der Stadt und der Landgemeinden. Die Öffnungszeiten sind bedürfnisgerecht ausgestaltet.
 4
+Das Angebot verteilt sich auf die Quartiere der Stadt und der Landgemeinden. Die Öffnungszeiten sind bedürfnisgerecht ausgestaltet.
+5
 Ausser den Tagesschulen wird das Angebot in der Regel von privaten
 Trägerschaften geführt.
 
@@ -75,6 +87,18 @@ Wohnsitz haben.
 § 6. Beiträge an subventionierte Trägerschaften und nicht subventionierte Institutionen werden für Kinder bis 14 Jahre gewährt.
 2
 Beiträge können ausnahmsweise bis maximal zum Ende der obligatorischen Schulzeit gewährt werden.
+
+4)
+
+2
+
+§ 4: Abs. 2 eingefügt durch GRB vom 15. 11. 2006 (wirksam seit 31. 12. 2006;
+Ratschlag Nr. 05.0699.01, Kommissionsbericht Nr. 05.0699.02); dadurch wurden die bisherigen Abs. 2–4 zu Abs. 3–5.
+
+Tagesbetreuung: G
+
+815.100
+
 Subventionen an Trägerschaften
 § 7. Beiträge können Trägerschaften in der Form von Subventionen
 zugesprochen werden, wenn:
@@ -88,13 +112,6 @@ Anforderungen insbesondere im Bereich der Integration, Sprachförderung und der 
 3
 Zur Förderung des Berufsnachwuchses bilden insbesondere grössere
 subventionierte Betriebe entsprechende Berufsleute aus.
-
-2
-
-Tagesbetreuung: G
-
-815.100
-
 § 8. Mit den Subventionen vergütet der Kanton den Trägerschaften
 die anrechenbaren Tageskosten abzüglich der Elternbeiträge. Die Tageskosten berechnen sich auf Grund einer Mindestbelegung und setzen
 sich aus den vereinbarten Personal-, Sach- und Liegenschaftskosten zusammen.
@@ -119,17 +136,18 @@ Die Höhe der ergänzenden Beiträge richtet sich nach den Einkommens- und Verm�
 Elternbeiträgen maximal 75% der durchschnittlichen Tageskosten subventionierter Tagesbetreuungsplätze.
 3
 Die ergänzenden Beiträge werden direkt der betreffenden Institution ausgerichtet.
-Beiträge an die Betreuung in der Familie
-§ 10. Betreuen Eltern, die aus finanziellen Gründen auf eine ausserhäusliche Erwerbstätigkeit angewiesen wären, ihre noch nicht schulpflichtigen Kinder selber, können ihnen auf Antrag hin Beiträge gewährt werden.
-2
-Die Höhe der Direktunterstützung richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie entspricht höchstens dem Betrag, der für die Betreuung an einem nicht subventionierten Tagesbetreuungsplatz aufgewendet werden müsste.
 
 3
-1. 1. 2004 66
+1. 1. 2007 75
 
 815.100
 
 Kinderbetreuung
+
+Beiträge an die Betreuung in der Familie
+§ 10. Betreuen Eltern, die aus finanziellen Gründen auf eine ausserhäusliche Erwerbstätigkeit angewiesen wären, ihre noch nicht schulpflichtigen Kinder selber, können ihnen auf Antrag hin Beiträge gewährt werden.
+2
+Die Höhe der Direktunterstützung richtet sich nach den Einkommens- und Vermögensverhältnissen. Sie entspricht höchstens dem Betrag, der für die Betreuung an einem nicht subventionierten Tagesbetreuungsplatz aufgewendet werden müsste.
 
 2. finanzierung durch die eltern
 
@@ -154,6 +172,12 @@ bei der Vermittlung eines geeigneten Betreuungsangebotes behilflich.
 2
 Das zuständige Departement kann diese Aufgaben delegieren.
 
+4
+
+Tagesbetreuung: G
+
+815.100
+
 IV. Bewilligung und Aufsicht
 § 14. Die Betreuung von Kindern ausserhalb des Elternhauses unterliegt unter bestimmten Voraussetzungen der Bewilligung und Aufsicht
 des zuständigen Departements. Die Voraussetzungen werden in der
@@ -161,12 +185,6 @@ Verordnung näher ausgeführt.
 2
 Das zuständige Departement kann das Erteilen der Bewilligung
 einer geeigneten Institution übertragen.
-
-4
-
-Tagesbetreuung: G
-
-815.100
 
 V. Datenschutz
 Datenbearbeitung
@@ -196,16 +214,22 @@ gemäss den Bestimmungen des Gemeindegesetzes und des Gesetzes
 betreffend die Organisation des Regierungsrates und der Verwaltung
 an den Regierungsrat rekurriert werden.
 
+5
+1. 1. 2007 75
+
+815.100
+
+Kinderbetreuung
+
 VII. Übergangs- und Schlussbestimmungen
 Übergangsbestimmungen
 § 18. Aktuelle Subventionsverhältnisse können bis zu deren zeitlichem Ablauf bestehen bleiben.
 Inkrafttreten
 § 19. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
-Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.2)
+Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit.5)
 
-2)
+5)
+
+6
 
 Wirksam seit 1. 1. 2004.
-
-5
-1. 1. 2004 66
