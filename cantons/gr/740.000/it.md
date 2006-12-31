@@ -1,20 +1,21 @@
 ---
 jurisdiction: "GR"
 number: "740.000"
-title: "Gesetz über die Jagd und den Wildschutz im Kanton Graubünden"
+title: "Kantonales Jagdgesetz"
 lang: "it"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/42823/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42825/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
 
-740.000 Legge sulla caccia e la protezione della selvaggina nel Cantone dei Grigioni (Legge sulla caccia) 1
+740.000 Legge cantonale sulla caccia (LCC) 1
 accettata dal Popolo il 4 giugno 1989
+Disposizioni generali 2
+
 I.
 Art.
 
-Diritti e compiti del Cantone
 1
 
 Regalia della caccia
@@ -49,9 +50,17 @@ ridurre a limiti sopportabili i danni a foreste e colture causati dalla selvaggi
 
 d)
 
-effettuare un'adeguata gestione venatoria degli effettivi della selvaggina tramite la caccia grigione basata sul
+effettuare un'adeguata gestione venatoria degli effettivi della selvaggina tramite la caccia grigionese basata sul
 sistema della licenza.
 
+Art.
+
+2a 3
+
+Parità dei sessi
+
+Le designazioni di persone, funzioni e professioni contenute nella presente legge si riferiscono ad entrambi i sessi, per
+quanto non risulti altrimenti dal senso della legge.
 II.
 
 Sistema e tipi di caccia
@@ -64,12 +73,15 @@ Sistema di caccia
 
 Il diritto di caccia si basa sul sistema della licenza.
 Art.
+1
 
 4
 
 Tipi di caccia
 
-1 Si distinguono i seguenti tipi di caccia: caccia alta, caccia bassa, caccia d'agguato e caccia con le trappole.
+4 Si distinguono i seguenti tipi di caccia: caccia alta, caccia allo stambecco, caccia bassa, caccia d'agguato e caccia
+
+con le trappole.
 2 Nell'interesse di una caccia conforme alle specie, per adeguare gli effettivi alla resistenza del biotopo e per limitare i
 
 danni causati dalla selvaggina i singoli tipi di caccia possono essere suddivisi.
@@ -86,11 +98,11 @@ Diritto di caccia
 
 a)
 
-ha compiuto 20 anni ed è capace di discernimento;
+5 nel corso dell'anno civile compie 19 anni ed è capace di discernimento;
 
 b)
 
-comprova di aver superato l'esame grigione d'idoneità;
+comprova di aver superato l'esame grigionese d'idoneità;
 
 c)
 
@@ -100,6 +112,15 @@ d)
 
 non dà motivo di esclusione dal diritto di caccia o di rifiuto della licenza.
 
+3 Per potersi iscrivere alla caccia allo stambecco il cacciatore interessato deve aver esercitato la caccia alta grigionese
+
+per almeno cinque anni. Per il resto si applica per analogia l'articolo 11 capoverso 5 della presente legge.
+4 La licenza di caccia alta, allo stambecco o di caccia bassa autorizza il cacciatore interessato anche all'esercizio della
+
+caccia d'agguato e con le trappole. I cacciatori che non sono in possesso di una licenza di caccia alta, allo stambecco o
+
+di caccia bassa, possono esercitare la caccia d'agguato e con le trappole soltanto se hanno richiesto ed ottenuto una
+relativa autorizzazione.
 Art.
 
 6
@@ -107,70 +128,54 @@ Art.
 Campo di validità
 
 1 La licenza di caccia è personale e non trasferibile. Essa vale unicamente per la caccia ivi indicata.
-2 Chi è autorizzato a cacciare può esercitare contemporaneamente un solo tipo di caccia. La caccia d'agguato e con le
+2
 
-trappole può essere esercitata da coloro che sono in possesso di una licenza di caccia alta o bassa.
+6 Chi è autorizzato a cacciare può esercitare contemporaneamente un solo tipo di caccia.
+
 3 La licenza di caccia per principio autorizza a cacciare in tutto il Cantone.
 
 Art.
 
-7
+7 7
 
-Rifiuto della licenza
+Motivi di rifiuto
 
-1 La licenza di caccia deve essere negata a chi:
+1 La consegna della licenza di caccia viene negata alle persone che:
 
 a)
 
-ha percepito senza restituirle prestazioni assistenziali pubbliche in denaro per sé o per i familiari a suo carico a
-norma di legge, se responsabile di tale situazione;
+non hanno adempiuto ai propri obblighi di mantenimento e di assistenza stabiliti per legge o dall'autorità;
 
 b)
 
-non ha adempito i suoi obblighi di mantenimento e di assistenza stabiliti a norma di legge o dalle autorità;
+nonostante diffida non hanno pagato le imposte sul reddito e sulla sostanza dovute, la cui tassazione è cresciuta in
+giudicato, oppure la tassa d'esenzione dall'obbligo militare;
 
 c)
 
-malgrado diffida non ha pagato al momento della loro scadenza le imposte tassate ed esecutorie sul reddito e sulla
-sostanza oppure non ha versato la tassa d'esenzione dal servizio militare;
+si trovano in esecuzione di pena o di misura stazionaria;
 
 d)
 
-non ha riscattato attestati di carenza di beni emessi nei suoi confronti negli ultimi tre anni;
+sono poste sotto tutela, a meno che il tutore non abbia espresso il suo consenso;
 
 e)
 
-contro il quale è stata promossa una procedura di fallimento sospesa negli ultimi tre anni per mancanza di massa
-fallimentare;
+non hanno pagato multe, spese, tasse o risarcimenti sostitutivi del valore, che sono stati pronunciati per violazioni
+della legislazione sulla caccia commesse nel Cantone, o che sono dovuti al Cantone conformemente alla
+legislazione federale o cantonale sulla caccia;
 
 f)
 
-si trova in esecuzione di pena o di misura stazionaria;
+non possono detenere, acquistare o portare un'arma in seguito ad una decisione giudiziaria o di un'autorità emessa
+in base alla legislazione sulle armi, o la cui arma è stata sequestrata;
 
 g)
 
-è stato liberato condizionalmente dall'esecuzione di pena;
+sono state escluse dall'esercizio della caccia dal dipartimento competente, poiché costituiscono una minaccia per la
+sicurezza pubblica.
 
-h)
-
-è stato punito per maltrattamento intenzionale di animali;
-
-i)
-
-non ha pagato multe, spese, tasse, indennità e risarcimenti sostitutivi del valore per contravvenzioni di caccia
-commesse nel Cantone dei Grigioni, passati in giudicato e scaduti;
-
-k)
-
-è stato sospeso dal diritto di caccia dal dipartimento competente perché compromette la sicurezza pubblica;
-
-l)
-
-è posto sotto tutela, a meno che il tutore non abbia espresso il suo consenso.
-
-2 I motivi di rifiuto di cui alle lettere a) - f), i), k) ed l) sussistono fino alla loro eliminazione.
-3 Il motivo di rifiuto di cui alla lettera g) sussiste fino a quando dura la pena fissata dal giudice.
-4 Per il motivo di rifiuto di cui alla lettera h) il dipartimento competente fissa un termine da 2 a 10 anni.
+2 I motivi di rifiuto di cui al capoverso 1 della presente disposizione sussistono fino alla loro eliminazione.
 
 Art.
 
@@ -190,16 +195,16 @@ Specie cacciabili
 
 a)
 
-nella caccia alta:
-il cervo nobile, il capriolo, il camoscio, la marmotta, la volpe e il tasso
+8 nella caccia alta:
 
+il cervo nobile, il capriolo, il camoscio, il cinghiale, la marmotta, la volpe e il tasso;
 b)
 
 nella caccia bassa:
 la lepre comune e la lepre variabile (bianca), la volpe, il tasso, la martora e la faina, il gatto domestico
 inselvatichito, il fagiano di monte, la pernice bianca, il colombaccio, la tortora dal collare orientale, il piccione
 domestico inselvatichito, il corvo imperiale, la cornacchia nera, la cornacchia grigia, la gazza, la ghiandaia, la
-folaga, il cormorano e il germano reale
+folaga, il cormorano e il germano reale;
 
 c)
 
@@ -209,6 +214,13 @@ la volpe, il tasso, la martora e la faina, il gatto domestico inselvatichito.
 2 Il Governo può estendere o limitare l'elenco delle specie cacciabili. Esso stabilisce nelle prescrizioni per l'esercizio della
 
 caccia quali animali possono essere abbattuti. Esso regola la protezione delle madri e degli animali giovani.
+Art.
+
+9a 9
+
+Specie protette
+
+Gli effettivi di selvaggina protetta possono essere regolati conformemente al diritto federale.
 Art.
 
 10
@@ -227,19 +239,27 @@ Periodi di caccia, piani di abbattimento
 1 Il Governo fissa i tempi di caccia nei periodi giusta il capoverso 2, di modo che i piani di abbattimento possano essere
 
 realizzati entro un periodo quanto mai breve. Si deve tener conto del periodo degli accoppiamenti.
-2 I periodi di caccia devono essere fissati entro le seguenti date:
+2
+
+10 I periodi di caccia devono essere fissati entro le seguenti date:
 
 a)
 
 caccia alta:
-dal 9 settembre al 30 settembre. Se il 9 settembre cade di domenica, la caccia alta inizia già l'8 settembre;
+nel mese di settembre, complessivamente al massimo 21 giorni con la possibilità di un'interruzione della caccia
+per la durata di almeno tre giorni consecutivi;
 
 b)
+
+caccia allo stambecco:
+dal 1° al 31 ottobre;
+
+c)
 
 caccia bassa:
 dal 1° ottobre al 30 novembre; per il fagiano di monte e la pernice bianca soltanto a partire dal 16 ottobre;
 
-c)
+d)
 
 caccia d'agguato e con le trappole:
 dal 1° ottobre fino alla fine di febbraio; per i tassi soltanto fino al 15 gennaio, per le martore e le faine soltanto fino
@@ -248,21 +268,25 @@ al 15 febbraio.
 3 Le zone di protezione devono essere fissate e la caccia deve essere regolata di modo che i piani di abbattimento
 
 vengano realizzati possibilmente entro le date di cui al capoverso 2.
-4 Se in vaste parti del Cantone i piani di abbattimento non vengono realizzati entro i periodi di caccia di cui al capoverso
+4
 
-2, il Governo può prolungare la caccia oppure farla proseguire dopo un'interruzione.
-5 Se in alcune parti del Cantone i piani di abbattimento non vengono realizzati entro i periodi di caccia di cui al capoverso
+11 Se i piani di abbattimento non vengono realizzati entro i periodi di cui al capoverso 2, il Governo può disporre caccie
 
-2, il Governo deve disporre cacce speciali per regolare gli effettivi. Il Gran Consiglio disciplina nell'ordinanza
-d'esecuzione i criteri determinanti per l'autorizzazione della caccia speciale.
+speciali per regolare gli effettivi di selvaggina fino al massimo al 20 dicembre.
+5
+
+12 Il Governo emana le disposizioni necessarie per eseguire le caccie speciali. A seconda del numero di capi da
+
+abbattere e della grandezza della zona di caccia esso può limitare la validità della licenza di caccia a determinate zone.
+Esso può anche limitare il numero delle licenze di caccia.
+12 13
+
 Art.
-
-12
 
 Giorni di protezione
 
-Nel giorno della Festa federale di preghiera e in quello cantonale di ringraziamento per il raccolto nonché dal 24 al 26
-dicembre compreso è vietato qualsiasi esercizio della caccia.
+Nel giorno della Festa federale di preghiera e in quello cantonale di ringraziamento per il raccolto (terza domenica di
+ottobre), nonché dal 24 al 26 dicembre compreso è vietato qualsiasi esercizio della caccia.
 Art.
 
 13
@@ -273,10 +297,9 @@ Armi da caccia
 
 a)
 
-per la caccia alta:
-fucili a una sola canna senza magazzino, calibro minimo 10,2 mm. La canna a pallini dei fucili combinati quali la
-parallela combinata, la sovrapposta combinata o la parallela sovrapposta a tre canne deve essere piombata;
+14 per la caccia alta e allo stambecco:
 
+fucili ad un solo colpo senza magazzino, calibro minimo 10,2 mm;
 b)
 
 per la caccia bassa e d'agguato:
@@ -292,9 +315,23 @@ secondo necessità e decisione del Governo l'arma usata per la caccia alta e bas
 3 Le armi usate per la caccia devono funzionare in modo ineccepibile, avere un sistema di sicurezza nonché essere
 
 controllate e iscritte nel libretto di licenza di caccia.
-4 Le armi da caccia possono essere provate soltanto nei luoghi e alle date designati dai comuni nonché dopo aver
+4 ... 15
 
-stipulato l'assicurazione obbligatoria di responsabilità civile per cacciatori giusta l'articolo 5.
+Art.
+
+13a 16
+
+Tiro d'aggiustamento di armi da caccia
+
+1 Prima dell'inizio della caccia il cacciatore deve esercitare la sua precisione di tiro ed aggiustare il tiro della propria arma
+
+da caccia. Il Governo può disporre che il cacciatore fornisca la prova dell'adempimento dell'obbligo di tiro.
+2 Il tiro d'aggiustamento deve avvenire in un poligono di tiro da caccia indicato dai comuni o in un altro impianto di tiro
+
+autorizzato dalle autorità competenti.
+3 Per poter esercitare il tiro d'aggiustamento il cacciatore interessato deve aver stipulato un'assicurazione di
+
+responsabilità civile conformemente all'articolo 5 capoverso 2 lettera c della presente legge.
 Art.
 
 14
@@ -307,6 +344,19 @@ con accessori.
 2 Esso regola inoltre l'impiego dei cani da caccia nonché dei mezzi di trasporto e di altri mezzi ausiliari. La caccia alla
 
 selvaggina acquatica può essere esercitata soltanto con un cane che ha superato l'apposito esame.
+3
+
+17 Contro il risultato di esami d'idoneità può essere presentato ricorso all'ufficio competente entro dieci giorni dalla
+
+comunicazione. In caso di impugnazione il Dipartimento decide in via definitiva.
+Art.
+
+14a 18
+
+Cacciatori portatori di handicap
+
+Per i cacciatori portatori di handicap il Governo può emanare delle regolamentazioni d'eccezione per accedere alla zona
+di caccia.
 Art.
 
 15
@@ -325,7 +375,6 @@ guardiano della selvaggina o guardacaccia per il controllo. Qualsiasi manomissio
 vietata.
 4 La selvaggina abbattuta deve essere trattata in osservanza delle regole sull'igiene della carne e utilizzata regolarmente.
 5 Sono vietate la caccia in gruppi di oltre quattro cacciatori nonché le battute rumorose.
-
 6 Se un cacciatore durante la caccia mette in pericolo la sicurezza pubblica, la Polizia cantonale, i guardiani della
 
 selvaggina e i guardacaccia cantonali possono ritirare la licenza di caccia all'atto di constatare la fattispecie. In tal caso
@@ -368,11 +417,12 @@ Il Governo emana le prescrizioni sul controllo degli abbattimenti. Esso stabilis
 sussiste l'obbligo di presentazione.
 Art.
 
-19
+19 19
 
-Prescrizioni per l'esercizio della caccia
+Esercizio della caccia
 
-Il Governo emana le prescrizioni dettagliate per l'esercizio della caccia.
+Nella misura in cui la presente legge non disponga altrimenti, il Governo disciplina l'esercizio della caccia ed emana le
+disposizioni necessarie.
 IV.
 Art.
 
@@ -387,6 +437,7 @@ strutturati in modo naturale.
 2 Si devono censire gli effettivi, sorvegliarne lo sviluppo nonché rilevare il loro influsso sulle colture agricole, sul bosco,
 
 sui pascoli e su altre specie di animali.
+
 3 In base a detti rilevamenti vengono allestiti i piani di abbattimento che fissano le quote da prelevare dagli effettivi.
 4 Il Governo può fissare il contingente di abbattimento spettante a ogni cacciatore. Nel calcolare il contingente esso può
 
@@ -394,17 +445,21 @@ tener conto delle diverse situazioni per regione e specie di selvaggina.
 5 Il Gran Consiglio stabilisce i principi della pianificazione venatoria.
 
 V.
-
-Tasse
-
 Art.
 
-21
+Tasse
+21 20
 
-Tasse di licenza
+Provento della regalìa della caccia
 
-1 La regalìa della caccia dovrà fruttare un adeguato provento netto.
-2
+Il provento dalle tasse di licenza e di abbattimento, nonché da altre entrate di caccia, deve coprire almeno le spese
+generate dalla caccia.
+Art.
+
+21a 21 Tasse per la licenza
+1. Caccia alta, bassa e speciale, caccia d'agguato e con le trappole
+
+1 La tassa per la licenza di caccia alta e bassa ammonta a:
 
 1.
 
@@ -412,98 +467,128 @@ Tasse di licenza
 
 3.
 
-2 La tassa per la licenza ammonta a:
-
-Per gli svizzeri e gli stranieri domiciliati e residenti nel Cantone:
+Per i cittadini svizzeri e gli stranieri con permesso di domicilio che sono domiciliati
+nel Cantone dei Grigioni da almeno tre mesi consecutivi:
 a)
 
 caccia alta
 
-fr. 676.–
+Fr. 669.–
 
 b)
 
 caccia bassa
 
-fr. 272.–
+Fr. 269.–
 
-Per gli svizzeri e gli stranieri domiciliati non residenti nel Cantone che possono provare una precedente dimora nel
-Cantone di almeno 10 anni:
+Per i cittadini svizzeri e gli stranieri con permesso di domicilio che non sono
+domiciliati nel Cantone, che però sono stati domiciliati in passato per
+almeno dieci anni nel Cantone dei Grigioni:
 a)
 
-caccia alta
+caccia alta minimo
 
-fr. 2 019.–
+Fr. 1 300.– e massimo Fr. 2 000.–
 
 b)
 
-caccia bassa
+caccia bassa minimo
 
-fr. 810.–
+Fr. 500.– e massimo Fr. 800.–
 
-Per gli altri cittadini svizzeri e gli stranieri domiciliati non residenti nel Cantone:
+Per altri cittadini svizzeri e per stranieri con permesso di domicilio che non sono
+domiciliati nel Cantone:
 a)
-
-caccia alta
-
-fr. 3 366.–
-
 b)
+
 4.
 
-5.
+b)
+
+Fr. 800.– e massimo Fr. 1 500.–
+
+caccia alta minimo
+caccia bassa minimo
+
+Fr. 4 000.– e massimo Fr. 6 000.–
+Fr. 1 500.– e massimo Fr. 2 500.–
+
+Per altri stranieri:
+a)
+b)
 
 6.
 
-caccia bassa
+caccia bassa minimo
 
-fr. 1 347.–
+Fr. 2 000.– e massimo Fr. 3 500.–
 
 Per stranieri con dimora nel Cantone:
 a)
 
-caccia alta
+5.
 
-fr. 5 380.–
+caccia alta minimo
 
-b)
+caccia alta minimo
+caccia bassa minimo
 
-caccia bassa
-
-fr. 2 154.–
-
-Per gli altri stranieri:
-a)
-
-caccia alta
-
-fr. 13 450.–
-
-b)
-
-caccia bassa
-
-fr. 6 726.–
+Fr. 8 000.– e massimo Fr. 13 000.–
+Fr. 6 000.– e massimo Fr. 8 000.–
 
 Per l'impiego di un cane da caccia:
 a)
 b)
 
-svizzeri e stranieri domiciliati e residenti nel
-Cantone
+cittadini svizzeri e stranieri con permesso di domicilio
+che sono domiciliati nel Cantone
+Fr. 135.–
+cittadini svizzeri e stranieri domiciliati fuori Cantone
 
-fr. 136.–
+Fr. 402.–
 
-per tutti gli altri autorizzati alla caccia
+2 Per l'esercizio della caccia speciale il cacciatore deve versare una tassa di licenza compresa fra 50 franchi e 200
 
-fr. 406.–
+franchi, nonché una tassa di abbattimento aggiuntiva per ogni ungulato abbattuto. La tassa di abbattimento deve essere
+proporzionata al valore dell'animale abbattuto.
+3 Per l'esercizio della caccia d'agguato e con le trappole il cacciatore deve versare una tassa di licenza di al massimo 50
 
-3 Il Governo può adeguare periodicamente le tasse alla mutata situazione economica.
-4 Per la caccia speciale il cacciatore deve versare una tassa base compresa fra 50 franchi e 200 franchi e una tassa di
+franchi, qualora egli non abbia acquistato nell'anno in questione una licenza di caccia alta, allo stambecco o di caccia
+bassa.
+Art.
 
-abbattimento suppletiva per la selvaggina ad unghia fessa. Questa deve essere proporzionata al valore dell'animale
-abbattuto. La tassa di abbattimento viene stabilita dal Governo nelle prescrizioni per l'esercizio della caccia.
-5 Non si riscuotono tasse per l'esercizio della caccia d'agguato e con le trappole.
+21b 22
+
+2. Caccia allo stambecco
+
+1 Per l'esercizio della caccia allo stambecco il cacciatore deve versare una tassa di licenza compresa fra 100 franchi e
+
+200 franchi, nonché una tassa di abbattimento.
+2 La tassa di abbattimento ammonta per una femmina e per maschi da uno fino a tre anni al massimo a 200 franchi, per
+
+maschi di quattro e cinque anni al massimo a 400 franchi e per maschi di sei e più anni al massimo a 700 franchi.
+Art.
+
+21c 23
+
+3. Determinazione e adeguamento delle tasse
+
+1 Le tasse di licenza e di abbattimento di cui all'articolo 21a capoverso 1 numeri 2-5, all'articolo 21a capoversi 2 e 3 e
+
+all'articolo 21b della presente legge vengono fissate dal Governo.
+2 Il Governo può adeguare al rincaro le tasse di licenza e di abbattimento rispettivamente i margini delle tasse stabiliti di
+
+cui all'articolo 21a e all'articolo 21b della presente legge.
+Art.
+
+21d 24
+
+Spese per prestazioni di servizio
+
+1 Per prestazioni di servizio dell'ufficio competente a favore di terzi può essere preteso un indennizzo dal committente,
+
+dal beneficiario o dal responsabile.
+2 L'indennizzo è commisurato al dispendio di tempo e alle spese materiali.
 
 VI.
 Art.
@@ -525,7 +610,7 @@ Misure per la cura della selvaggina
 
 Esse sono intese principalmente a creare, conservare e migliorare spazi vitali adatti alla selvaggina e a completare le
 condizioni di pastura in vista di tempi di carenza di nutrimento.
-2 Dopo aver consultato gli ambienti interessati il Governo emana un regolamento per la cura della selvaggina 3 ,
+2 Dopo aver consultato gli ambienti interessati il Governo emana un regolamento per la cura della selvaggina 25 ,
 
 stabilendovi le apposite misure, l'attività e l'uso dei mezzi necessari; quest'ultimi vengono annualmente messi a
 disposizione dal Cantone.
@@ -564,11 +649,12 @@ Protezione contro i disturbi
 1 La selvaggina deve essere protetta contro i disturbi. Il Governo emana relative disposizioni, segnatamente per quanto
 
 attiene all'eliminazione dei cani randagi e dei gatti inselvatichiti nonché alla ricerca di corna deposte.
-2 Se i disturbi arrecati alle zone di passaggio della selvaggina oltrepassano la misura usuale del luogo pregiudicando la
+2
 
-vita e la salute della selvaggina, i comuni possono limitare nel tempo e nel luogo il diritto d'accesso alle stesse. Nel
-decidere si deve tener conto degli interessi opposti.
+26 Se i disturbi arrecati alle zone di passaggio della selvaggina oltrepassano la misura usuale del luogo, pregiudicando
 
+la vita e la salute della selvaggina, i comuni possono limitare nel tempo e nel luogo il diritto d'accesso alle stesse, se lo
+scopo della presente legge lo giustifica. Nel decidere si deve tener conto degli interessi opposti.
 Art.
 
 28
@@ -607,16 +693,17 @@ eccessivi al bosco e alle colture agricole.
 quale costituisce il fondamento per uno sfruttamento duraturo.
 Art.
 
-30
+30 27
 
 Autodifesa
 
 1 Per proteggere gli animali domestici, gli immobili e le colture agricole i proprietari di fondi e gli affittuari possono
 
-eliminare senza speciale autorizzazione determinati animali che arrecano danni. È consentito trasferire tale diritto a terzi.
-2 Il Consiglio federale designa le specie protette e il Gran Consiglio quelle cacciabili, contro le quali si possono adottare
+catturare o abbattere senza speciale autorizzazione singoli animali che arrecano danni. È consentito trasferire tale diritto
+a cacciatori autorizzati.
+2 Animali catturati o abbattuti devono essere notificati immediatamente all'ufficio competente.
+3 Il Governo designa le specie animali contro le quali si possono adottare misure di autodifesa.
 
-misure di autodifesa.
 Art.
 
 31
@@ -624,8 +711,15 @@ Art.
 Misure preventive
 
 1 Il Cantone versa sussidi alle spese per le misure intese a prevenire i danni della selvaggina.
-2 L'Ispettorato della caccia 4 dispone l'allontanamento di singoli animali che arrecano danni.
+2
 
+28 Per prevenire danni causati dalla selvaggina, l'ufficio competente può disporre in ogni momento l'abbattimento di
+
+animali cacciabili e viventi allo stato selvatico.
+3 Nella misura in cui il diritto federale non disponga altrimenti, il dipartimento competente rilascia l'autorizzazione per
+
+l'abbattimento di animali protetti che arrecano danni considerevoli. Il dipartimento può delegare parzialmente o
+totalmente tali competenze all'ufficio competente.
 Art.
 
 32
@@ -638,7 +732,7 @@ reddito. Non vengono risarciti i danni insignificanti.
 2 I danni causati dalla selvaggina e dagli stambecchi cacciabili alle rigenerazioni naturali e alle piantagioni nei boschi
 
 vengono equamente risarciti sotto forma di contributi del Cantone a misure necessarie a garantire le funzioni del bosco.
-3 La Confederazione e il Cantone risarciscono nei limiti della legislazione federale 5 i danni causati dalla selvaggina
+3 La Confederazione e il Cantone risarciscono nei limiti della legislazione federale 29 i danni causati dalla selvaggina
 
 protetta.
 4 Il risarcimento o il contributo non viene corrisposto o viene decurtato, se il danneggiato non ha adottato le misure
@@ -650,7 +744,7 @@ Art.
 
 Ordinanza d'esecuzione
 
-Il Gran Consiglio regola nell'ordinanza d'esecuzione 6 l'obbligo di contributo e di risarcimento relativo alla prevenzione e
+Il Gran Consiglio regola nell'ordinanza d'esecuzione 30 l'obbligo di contributo e di risarcimento relativo alla prevenzione e
 all'indennizzo dei danni della selvaggina.
 VIII.
 
@@ -675,27 +769,36 @@ promuove quelli dei cacciatori.
 
 Art.
 
-36
+36 31
 
-Esame di idoneità
+Esame d’idoneità
+1. Principio
 
-1 Viene ammesso all'esame di idoneità chi:
+1 Le persone che nel corso dell'anno civile compiono almeno 18 anni, hanno prestato la cura della selvaggina prescritta,
 
-a)
+non sono state condannate negli ultimi tre anni con sentenza definitiva per maltrattamento intenzionale di animali e
+contro le quali non sussistono motivi di rifiuto di cui all'articolo 7 della presente legge, possono iscriversi all'esame di
+idoneità.
+2 Il Governo emana le disposizioni necessarie per lo svolgimento dell'esame di idoneità e determina quali requisiti
 
-nell'anno d'iscrizione compie almeno 19 anni;
+debbano essere soddisfatti dai candidati per il superamento dell'esame.
+3 Esso stabilisce una tassa d'esame di al massimo 300 franchi.
+3
 
-b)
+32 Contro il risultato di esami d'idoneità può essere presentato ricorso all'ufficio competente entro dieci giorni dalla
 
-adempie gli altri presupposti per il rilascio della licenza;
+comunicazione. In caso di impugnazione il Dipartimento decide in via definitiva.
+Art.
 
-c)
+36a 33
 
-ha prestato la cura della selvaggina prevista dal Governo.
+2. Eccezioni
 
-2 Il Governo emana delle disposizioni sui requisiti e sullo svolgimento dell'esame di idoneità. 7 Esso fissa la tassa
+1 I cacciatori che hanno superato in Svizzera o all'estero un esame di tiro da caccia equivalente a quello del Cantone dei
 
-d'esame.
+Grigioni, possono essere esonerati dall'esame sulle armi e di tiro.
+2 La relativa comprova deve essere fornita dal cacciatore interessato.
+
 Art.
 
 37
@@ -739,18 +842,17 @@ Art.
 
 41
 
-Ispettorato della caccia 8
+Ufficio competente
 
-L'Ispettorato della caccia è il Servizio competente per la caccia.
+L'ufficio competente 34 è il Servizio competente per la caccia.
 Art.
 
-42
+42 35
 
 Guardiani della selvaggina
 
 I guardiani della selvaggina esercitano funzioni inerenti soprattutto alla cura della selvaggina nonché alla pianificazione e
-alla polizia della caccia. Essi sono subordinati all'Ispettorato della caccia 9 coadiuvandolo nell'adempimento dei suoi
-compiti.
+alla polizia della caccia. Essi sono subordinati all'ufficio competente coadiuvandolo nell'adempimento dei suoi compiti.
 Art.
 
 43
@@ -761,49 +863,41 @@ I guardacaccia operano secondo le direttive e il controllo dei guardiani della s
 nell'adempimento dei loro compiti.
 Art.
 
-44
+44 36
 
-Polizia della caccia
+Organi di vigilanza
 
-1 Sono tenuti d'ufficio a esercitare le funzioni di polizia della caccia:
+1 La vigilanza sulla caccia viene esercitata:
 
-1.
+a)
 
-l'ispettore della caccia;
+dal capo dell'ufficio competente;
 
-2.
+b)
 
-i guardiani della selvaggina;
+dai guardiani della selvaggina e dai guardapesca principali;
 
-3.
+c)
 
-i guardacaccia cantonali;
+dai guardacaccia e guardapesca cantonali;
 
-4.
+d)
 
-la Polizia cantonale;
+dalla Polizia cantonale;
 
-5.
+e)
 
-i guardapesca cantonali;
+dai guardiani del Parco nazionale;
 
-6.
+f)
 
-gli organi forestali del Cantone e dei comuni;
+dalle guardie di confine federali, per quanto autorizzate.
 
-7.
+2 Il capo dell'ufficio competente, i guardiani della selvaggina e i guardapesca principali, i guardacaccia e i guardapesca, i
 
-i guardiani del Parco nazionale;
-
-8.
-
-le guardie svizzere di confine, nella misura in cui vi siano autorizzate in via di servizio;
-
-9.
-
-i guardacaccia volontari.
-
-2 Il Governo regola i compiti e le competenze degli organi di sorveglianza in un'istruzione di servizio 10 .
+guardiani del Parco nazionale e le guardie di confine sono organi delle autorità d'azione penale. In caso di azioni penali
+in relazione alla caccia e alla pesca essi hanno gli stessi diritti e doveri della Polizia cantonale.
+3 Il Governo disciplina i compiti e le competenze degli organi di vigilanza sulla caccia.
 
 Art.
 
@@ -813,7 +907,7 @@ Obbligo d'informazione
 
 Chi è in possesso di selvaggina, di trofei o di cacciagione, ne ha venduto o accettato come tassidermista, è tenuto a dare
 informazioni veritiere alle autorità competenti sulla loro provenienza. Resta riservato il diritto di non deporre ai sensi
-dell'articolo 90 LGP. 11
+dell'articolo 90 LGP. 37
 Art.
 
 46
@@ -822,13 +916,13 @@ Art.
 2 Chi trova un trofeo ne può disporre, purché abbia notificato regolarmente la selvaggina perita a un guardiano della
 
 selvaggina o a un guardacaccia.
-3 In casi motivati l'Ispettorato della caccia 12 consente di tenere la selvaggina perita a colui che l'ha trovata.
+3 38 In casi motivati l'ufficio competente consente di tenere la selvaggina perita a colui che l'ha trovata.
 
 X.
 Art.
 
 Disposizioni penali
-47 13
+47 39
 
 Contravvenzioni al diritto cantonale
 
@@ -838,10 +932,10 @@ quest’ultima, viene punito con una multa fino a 20'000 franchi, per quanto la 
 diritto federale. Sono passibili di pene anche il tentativo e la complicità.
 2 Qualora il diritto federale o la presente legge non dispongano altrimenti, la procedura si conforma alla legge cantonale
 
-sulla giustizia penale 14 .
+sulla giustizia penale 40 .
 Art.
 
-47a 15 Procedura di multa disciplinare
+47a 41 Procedura di multa disciplinare
 1. Principio
 
 1 Contravvenzioni possono essere punite in una procedura semplificata con multe disciplinari, se si tratta di fattispecie
@@ -860,40 +954,43 @@ multe disciplinari, determina l’importo delle multe, definisce gli organi di v
 multe disciplinari e stabilisce i loro obblighi.
 Art.
 
-47b 16
+47b 42
 
 2. Eccezioni
 
 1 La procedura di multa disciplinare è esclusa:
 
-a. in caso di infrazioni tramite le quali l’autore ha messo in pericolo persone oppure ha provocato un incidente di
+a)
+
+in caso di infrazioni tramite le quali l’autore ha messo in pericolo persone oppure ha provocato un incidente di
 caccia o un danno materiale;
-b. in caso di infrazioni che non sono state osservate o constatate direttamente da un organo di vigilanza sulla caccia
+
+b)
+
+in caso di infrazioni che non sono state osservate o constatate direttamente da un organo di vigilanza sulla caccia
 autorizzato;
-c.
+
+c)
 
 in caso di violazioni ai sensi della legislazione federale sulla caccia;
 
-d.
+d)
 
 se all’autore è contestata anche un’altra infrazione che non è contemplata nell’elenco delle multe;
 
-e.
+e)
 
 se l’autore si oppone alla procedura di multa disciplinare.
 
 2 Se l’autore, con una o più contravvenzioni, commette più infrazioni per cui sono comminate multe disciplinari, le multe
 
 sono cumulate ed è inflitta una multa complessiva. Se la multa complessiva così calcolata supera l’importo di 500
-
 franchi, invece della procedura di multa disciplinare si applica a tutte le infrazioni la procedura penale ordinaria ai sensi
-della legge cantonale sulla giustizia penale 17 .
+della legge cantonale sulla giustizia penale 43 .
 3 Se l’autore si oppone alla procedura di multa disciplinare per una delle infrazioni imputategli, la procedura penale
 
 ordinaria si applica a tutte le infrazioni.
-47c 18
-
-Art.
+Art. 47c 44
 
 3. Effetto giuridico
 
@@ -902,9 +999,7 @@ Art.
 3 Se, su domanda della parte lesa o dell’autore, un’autorità giudiziaria accerta che vi è stata violazione dell’articolo 47b
 
 della presente legge, essa annulla la multa disciplinare e applica la procedura penale ordinaria.
-47d 19
-
-Art.
+Art. 47d 45
 
 4. Registro
 
@@ -913,44 +1008,42 @@ Art.
 in un registro cantonale.
 2 I dati devono essere cancellati entro cinque anni dalla loro iscrizione.
 
-Art.
+48 46
 
-48
+Art.
 
 Pena accessoria
 
-1 Il giudice deve revocare il diritto di caccia per un minimo di un anno e un massimo di dieci anni:
+1 Il diritto di caccia viene revocato dal giudice in base al diritto cantonale per un minimo di un anno e un massimo di dieci
 
+anni, se il titolare del diritto:
 a)
 
-nei casi previsti dalla legislazione federale;
+quale autore, istigatore o complice ha maltrattato intenzionalmente animali, ha abbandonato sul posto selvaggina
+oppure ha modificato selvaggina a scopo di inganno;
 
 b)
 
-se l'autore o il complice abbandona sul posto selvaggina abbattuta oppure la manomette a scopo di inganno;
+ha ottenuto la licenza di caccia in modo fraudolento;
 
 c)
 
-se l'autore ha ottenuto la licenza di caccia con la frode;
+ha contravvenuto intenzionalmente in modo grave al diritto sulla caccia.
 
-d)
-
-se l'autore viene punito per grave violazione intenzionale del diritto della caccia.
-
-2 La revoca del diritto di caccia giusta il capoverso 1 lettere b), c) e d) è limitata al Cantone.
+2 La revoca del diritto di caccia giusta il capoverso 1 della presente disposizione è limitata al Cantone.
 
 Art.
 
-49 20
+49 47
 
 Art.
 
-50 21
+50 48
 
 Mancata consegna dell’elenco degli abbattimenti
 
-La mancata consegna o la consegna tardiva dell’elenco degli abbattimenti vengono punite dall’Ispettorato della caccia
-con una multa fino a 200 franchi secondo le disposizioni sulla procedura penale dinanzi ad autorità amministrative.
+La mancata consegna o la consegna tardiva dell’elenco degli abbattimenti vengono punite dall'ufficio competente con
+una multa fino a 200 franchi secondo le disposizioni sulla procedura penale dinanzi ad autorità amministrative.
 Art.
 
 51
@@ -963,10 +1056,10 @@ Selvaggina abbattuta illegalmente
 abbattimenti.
 2
 
-22 Il cacciatore colpevole può venire obbligato ad acquistare l’animale senza testa al prezzo per la cacciagione fissato
+49 Il cacciatore colpevole può venire obbligato ad acquistare l’animale senza testa al prezzo per la cacciagione fissato
 
 dal Governo.
-52 23
+52 50
 
 Art.
 
@@ -978,135 +1071,290 @@ Cantone. Il valore da rimborsare per le singole specie di selvaggina viene stabi
 2 L’autorità penale che giudica l’abbattimento illegale, deve al contempo anche decidere in merito al valore da
 
 rimborsare.
-3 … 24
+3 … 51
 
 XI.
-Art.
 
 Disposizioni finali e transitorie
+
+Art.
+
 53
 
 Entrata in vigore, abrogazioni
 
-1 Il Governo fissa la data dell'entrata in vigore della presente legge. 25
+1 Il Governo fissa la data dell'entrata in vigore della presente legge. 52
 2 A tal data sono abrogate la legge sulla caccia e la protezione della selvaggina e degli uccelli nel Cantone dei Grigioni
 
-del 4 novembre 1962, riveduta in parte il 14 ottobre 1973 26 , nonché le disposizioni di tutti gli altri atti legislativi in
-
+del 4 novembre 1962, riveduta in parte il 14 ottobre 1973 53 , nonché le disposizioni di tutti gli altri atti legislativi in
 contraddizione con la presente legge.
 Art.
 
-54 27
+54 54
 
+Art.
+
+55 55
+
+Modifica del diritto previgente
+
+La legge cantonale sulla pesca del 26 novembre 2000 56 viene modificata come segue:
+Sostituzione di un’espressione
+Negli articoli 19 capoverso 1, 21, 28 capoversi 1 e 2, 32 capoversi 1 e 2 (anche marginale), 35 capoverso 1 e 36b
+l'espressione "Ispettorato della pesca" viene sostituita con "ufficio competente".
+Nell'articolo 33 capoverso 1 lettera a e capoverso 2 l'espressione "Ispettore della pesca" viene sostituita con "capo
+dell'ufficio competente".
 Note finali
 1
 
-M 20 giu. 1988, 81; PGC 1988/89, 175 (1a lettura), 695 (2a lettura)
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 2
 
-Tasse adeguate in base all'art. 21 cpv. 3 della legge cant. sulla caccia con DG del 2 mag. 2006; dichiarate in vigore per il
-1o giu. 2006
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 3
 
-CSC 740.300
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore il
+1° gen. 2007 con DG del 16 ott. 2006
 
 4
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 5
 
-RS 922
+Testo capoverso 2, lett. a e introduzione dei capoversi 3 e 4 giusta decisione popolare del 24 sett. 2006; M del 29 ago.
+2005, 1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 6
 
-CSC 740.010
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 7
 
-CSC 740.100
+Testo dei capoversi 1 e 2, nonché abrogazione dei capoversi 3 e 4 giusta decisione popolare del 24 sett. 2006; M del 29
+ago. 2005, 1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 8
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 9
 
-Ora Ufficio per la caccia e la pesca
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore il
+1° gen. 2007 con DG del 16 ott. 2006
 
 10
 
-CSC 740.400
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 11
 
-CSC 350.000
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 12
 
-Ora Ufficio per la caccia e la pesca
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 13
 
-Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 14
 
-CSC 350.000
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 15
 
-Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Abrogazione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
 
 16
 
-Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
 
 17
 
-CSC 350.000
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414; entrata in vigore
+il 1° gen. 2007
 
 18
 
-Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
 
 19
 
-Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 20
 
-Abrogazione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
 
 21
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+22
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+23
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+24
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+25
+
+CSC 740.300
+
+26
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+27
+
+Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta decisione popolare del 24 set. 2006; M del 29
+ago. 2005, 1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+
+28
+
+Testo del capoverso 2 e introduzione del capoverso 3 giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005,
+1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+
+29
+
+RS 922
+
+30
+
+CSC 740.010
+
+31
+
+Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta decisione popolare del 24 set. 2006; M del 29
+ago. 2005, 1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+
+32
+
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414; entrata in vigore
+il 1° gen. 2007
+
+33
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+34
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+35
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+36
+
+Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta decisione popolare del 24 set. 2006; M del 29
+ago. 2005, 1235, PGC 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+
+37
+
+CSC 350.000
+
+38
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+39
 
 Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
 finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
 
-22
+40
+
+CSC 350.000
+
+41
 
 Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
 finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
 
-23
+42
 
-Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
-finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
+Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
 
-24
+43
+
+CSC 350.000
+
+44
+
+Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+45
+
+Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+46
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+47
 
 Abrogazione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
 finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
 
-25
+48
+
+Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posto in vigore il 1°
+gen. 2007 con DG del 16 ott. 2006
+
+49
+
+Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+50
+
+Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+51
+
+Abrogazione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
+finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+52
 
 Il Governo ha regolato l'entrata in vigore come segue:
 1. La legge del 4 giu. 1989 sulla caccia e la protezione della selvaggina viene dichiarata in vigore per il 1° apr. 1990,
@@ -1116,11 +1364,20 @@ A tal data vengono abrogati gli art. 4, 17 lett. b), c), d), e) e l) nonché gli
 protezione della selvaggina e degli uccelli nel Cantone dei Grigioni del 4 nov. 1962, parzialmente riveduta il 14 ott.
 1973.
 
-26
+53
 
 AGS 1963, 257; AGS 1974, 439; AGS 1986, 1626
 
-27
+54
 
 Abrogazione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle prestazioni per il risanamento delle
 finanze cantonali del 13 gen. 2004, 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago. 2004
+
+55
+
+Introduzione giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posta in vigore
+il 1° gen. 2007 con DG del 16 ott. 2006
+
+56
+
+CSC 760.100
