@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.11.4"
 title: "RÈGLEMENT sur le régime intérieur et le statut des personnes incarcérées dans la prison de La Tuilière"
 lang: "fr"
-version: "1992-06-12"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/18c6e692-4990-4774-b11e-44c1fa7d0975/html"
+version: "2007-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d142b7c0-da4e-41ce-b988-0b8abec7c042/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22580"
 format: "portal-html"
 ---
@@ -35,6 +35,12 @@ arrête
 
 <sup>1</sup> La prison de La Tuilière (ci-après: l'établissement) est placée sous l'autorité du Département de la justice, de la police et des affaires militaires (ci-après: le département).
 
+###### Art. 1a Champ d'application[^3]
+
+<sup>1</sup> Le présent règlement ne s'applique qu'aux détenus avant jugement.
+
+<sup>2</sup> Le statut des condamnés détenus à la prison de la Tuilière est fixé par le règlement du 24 janvier 2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables[^4] .
+
 ###### Art. 2
 
 <sup>1</sup> Le département prescrit les mesures relatives à l'organisation intérieure et à l'administration de l'établissement.
@@ -47,11 +53,11 @@ arrête
 
 <sup>1</sup> Le chef du Service pénitentiaire est le supérieur hiérarchique du directeur. Les relations entre le département et l'établissement sont assurées par son intermédiaire.
 
-###### Art. 5 Surveillance[^3]
+###### Art. 5 Surveillance[^5]
 
-<sup>1</sup> La surveillance de l'établissement est exercée par le département et par le Conseil de surveillance dont la composition, la nomination, les compétences et les tâches sont arrêtées par le Conseil d'Etat[^4] .
+<sup>1</sup> La surveillance de l'établissement est exercée par le département et par le Conseil de surveillance dont la composition, la nomination, les compétences et les tâches sont arrêtées par le Conseil d'Etat[^6] .
 
-###### Art. 6[^5]
+###### Art. 6[^7]
 
 <sup>1</sup> L'établissement ne peut être visité qu'avec l'autorisation du département et par des personnes justifiant d'un intérêt légitime.
 
@@ -70,36 +76,36 @@ arrête
 
 <sup>2</sup> Il peut recevoir à titre exceptionnel d'autres condamnées si leur état l'exige.
 
-###### Art. 8 Magistrats ou autorités compétentes[^6]
+###### Art. 8 Magistrats ou autorités compétentes[^8]
 
 <sup>1</sup> Les personnes détenues préventivement (ci-après : les prévenus) dépendent d'un magistrat qui peut être :
 
 - 1. le juge instructeur pendant l'enquête et jusqu'au moment où le président du tribunal est saisi ;
 - 2. le président du tribunal dès qu'il a reçu le dossier de la cause (art. 311, al. 2, CPP ) ;
 - 3. le président de la Cour de cassation pénale dès qu'il est saisi du recours (art. 434 CPP) ;
-- 4. le juge d'instruction fédéral ou le président de la juridiction fédérale (art. 29, al. 2, de la procédure pénale fédérale[^7] ) ;
+- 4. le juge d'instruction fédéral ou le président de la juridiction fédérale (art. 29, al. 2, de la procédure pénale fédérale[^9] ) ;
 - 5. le juge d'instruction militaire ou le grand juge du tribunal militaire.
 
-###### Art. 9[^8]
+###### Art. 9[^10]
 
 <sup>1</sup> Lorsque le prévenu ne dépend d'aucun des magistrats cités à l'article précédent, les dispositions nécessaires sont prises par le département.
 
-###### Art. 10[^9]
+###### Art. 10[^11]
 
 <sup>1</sup> Les femmes condamnées (ci-après: les condamnées) dépendent des autorités de placement.
 
-###### Art. 11 Transferts[^10]
+###### Art. 11 Transferts[^12]
 
 <sup>1</sup> Lorsque les circonstances l'exigent, il peut être procédé au transfert d'un détenu dans un autre établissement de détention. Le transfert est ordonné d'entente avec le directeur:
 
 - pour les condamnées: par les autorités de placement;
 - pour les prévenus: par le magistrat dont il dépend.
 
-###### Art. 12[^11]
+###### Art. 12[^13]
 
 <sup>1</sup> Lorsqu'un prévenu demande d'être transféré dans un établissement pénitentiaire, l'article 66 CPP est applicable.
 
-# Chapitre II Du régime applicable aux détenus[^12]
+# Chapitre II Du régime applicable aux détenus[^14]
 
 ## Section I Ecrou
 
@@ -607,7 +613,7 @@ arrête
 
 ###### Art. 106 Semi-détention
 
-<sup>1</sup> Le régime des condamnées qui exécutent leur peine sous la forme de la semi-détention est fixé par le règlement concernant l'exécution des peines par journées séparées et sous la forme de semi-détention du 6 juin 1986[^13] .
+<sup>1</sup> Le régime des condamnées qui exécutent leur peine sous la forme de la semi-détention est fixé par le règlement concernant l'exécution des peines par journées séparées et sous la forme de semi-détention du 6 juin 1986[^15] .
 
 <sup>2</sup> Le présent règlement s'applique à titre supplétif.
 
@@ -637,16 +643,17 @@ arrête
 
 [^1]: Loi du 18.09.1973 sur l'exécution des condamnations pénales et de la détention préventive (BLV 340.01)
 [^2]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
-[^3]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 5; entrée en vigueur au 18.03.2008)
-[^4]: Voir règlement du 12.06.1992 sur l'organisation et le personnel de la prison de La Tuilière (BLV 340.11.5)
-[^5]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 6; entrée en vigueur au 18.03.2008)
-[^6]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 8; entrée en vigueur au 18.03.2008)
-[^7]: Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
-[^8]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 9; entrée en vigueur au 18.03.2008)
-[^9]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 10; entrée en vigueur au 18.03.2008)
-[^10]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 11; entrée en vigueur au 18.03.2008)
-[^11]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 12; entrée en vigueur au 18.03.2008)
-[^12]: Historique: Modif. 2 du 16.01.2008 (Abrogation ; entrée en vigueur au 18.03.2008)
-[^13]: Règlement du 06.06.1986 concernant l'exécution des peines par journées séparées et sous la forme de semi-détention ( BLV 340.01.4). Abrogé par règlement sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
-[^14]: Règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
-[^15]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 24.01.2007 (Introduction Art. 1a; entrée en vigueur au 01.01.2007)
+[^4]: Règlement du 24.01.2007 sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
+[^5]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 5; entrée en vigueur au 18.03.2008)
+[^6]: Voir règlement du 12.06.1992 sur l'organisation et le personnel de la prison de La Tuilière (BLV 340.11.5)
+[^7]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 6; entrée en vigueur au 18.03.2008)
+[^8]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 8; entrée en vigueur au 18.03.2008)
+[^9]: Loi fédérale du 15.06.1934 sur la procédure pénale (RS 312.0)
+[^10]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 9; entrée en vigueur au 18.03.2008)
+[^11]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 10; entrée en vigueur au 18.03.2008)
+[^12]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 11; entrée en vigueur au 18.03.2008)
+[^13]: Historique: Modif. 2 du 16.01.2008 (Abrogation Art. 12; entrée en vigueur au 18.03.2008)
+[^14]: Historique: Modif. 2 du 16.01.2008 (Abrogation ; entrée en vigueur au 18.03.2008)
+[^15]: Règlement du 06.06.1986 concernant l'exécution des peines par journées séparées et sous la forme de semi-détention ( BLV 340.01.4). Abrogé par règlement sur le statut des condamnés exécutant une peine privative de liberté et les régimes de détention applicables (BLV 340.01.1)
+[^16]: Voir l'organigramme de l'Etat de Vaud
