@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/180860/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/180863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -176,11 +176,11 @@ auf einem Parzellenplan festzuhalten.
 2 Die Einhaltung der Bewirtschaftungsauflagen wird zusammen mit der Überprüfung des ökologischen
 Leistungsnachweises kontrolliert. Im Einzelfall können weitergehende Kontrollen durchgeführt werden.
 
-Förderung von Schleppschlauchverteilern 16
+Förderung von Schleppschlauchverteilern 18
 
 2a.
 
-Grundsatz 16
+Grundsatz 18
 
 § 9a
 
@@ -188,7 +188,7 @@ Der Kanton fördert mit Beiträgen die gemeinsame Anschaffung von Schleppschlauc
 geruchsarmen Hofdüngereinsatz.
 § 9b
 
-Voraussetzungen 16
+Voraussetzungen 18
 
 Ein Beitrag wird ausgerichtet, wenn:
 1.
@@ -206,7 +206,7 @@ der Schleppschlauchverteiler gemeinsam angeschafft wird.
 
 § 9c
 
-Beitrag 16
+Beitrag 18
 
 1 Der Beitrag je Schleppschlauchverteiler beträgt Fr. 6000.–.
 2 Beiträge werden bei erstmaliger Anschaffung ausgerichtet. Ersatzanschaffungen werden nicht unterstützt.
@@ -215,7 +215,7 @@ werden.
 
 § 9d
 
-Auflage und Kontrolle 16
+Auflage und Kontrolle 18
 
 1 Die Voraussetzungen gemäss § 9b müssen während mindestens fünf Jahren nach der Gewährung des Beitrages
 erfüllt werden.
@@ -223,7 +223,7 @@ erfüllt werden.
 
 § 9e
 
-Rückerstattung von Beiträgen 16
+Rückerstattung von Beiträgen 18
 
 Werden die Auflagen nicht eingehalten, sind die ausbezahlten Beiträge ganz oder teilweise zurückzuerstatten.
 3.
@@ -285,8 +285,8 @@ Höhe der Beiträge
 Die Beiträge betragen:
 1.
 
-je Hektare ökologischer Ausgleichsfläche und Jahr für
-die biologische Qualität
+je Hektare ökologischer Ausgleichsfläche und
+Jahr für die biologische Qualität
 
 Fr.
 
@@ -294,8 +294,8 @@ Fr.
 
 2.
 
-je Hektare ökologischer Ausgleichsfläche und Jahr für
-die Vernetzung
+je Hektare ökologischer Ausgleichsfläche und
+Jahr für die Vernetzung
 
 Fr.
 
@@ -391,14 +391,26 @@ unterstützten Projektes umgesetzt wird, kann mit einem Beitrag unterstützt wer
 werden, ist der Kantonsbeitrag entsprechend herabzusetzen.
 5 Die Beiträge können zusätzlich zu Investitionshilfen an Strukturverbesserungen gewährt werden.
 
+§ 23a
+
+Sicherung der Milchqualität 20
+
+1 Die Kantonstierärztin oder der Kantonstierarzt ist zuständig für die Kontrolle der Tierhaltungen und der Tiere gemäss
+
+Art. 12 der Milchqualitätsverordnung (MQV) 16 und verfügt die Milchliefersperre gemäss Art. 14 MQV 16 .
+
+2 Das Landwirtschaftsamt ist zuständig für die Durchführung der Kontrollen insbesondere gemäss Art. 2-5 und Art. 11-
+
+25 der Verordnung des EVD über die Hygiene bei der Milchproduktion (VhyMP) 17 .
 II.
-§ 24
 
 SOZIALE BEGLEITMASSNAHMEN
+
+§ 24
+
 Betriebshilfe
 
 Für die Beurteilung der wirtschaftlichen Tragbarkeit sowie für die Auflagen sind die Bestimmungen von § 32-34
-
 anwendbar.
 § 25
 
@@ -506,7 +518,6 @@ Kosten für die Benützung öffentlicher Verkehrsmittel.
 
 Die Beiträge sind zurückzuerstatten, wenn das verpachtete Land wieder selber bewirtschaftet wird. Die
 Rückerstattungspflicht entfällt bei einer Betriebsaufnahme nach 15 Jahren seit der Betriebsaufgabe.
-
 III.
 § 32
 
@@ -548,8 +559,8 @@ Investitionskrediten einzuhalten.
 Veröffentlichung der Projekte
 
 Das Landwirtschaftsamt macht Projekte für Bodenverbesserungen und landwirtschaftliche Gebäude im Amtsblatt unter
-Hinweis auf die Einsprachemöglichkeit bekannt und legt die Projekte während 30 Tagen beim
-Landwirtschaftsamt öffentlich auf.
+Hinweis auf die Einsprachemöglichkeit bekannt und legt die Projekte während 30 Tagen beim Landwirtschaftsamt
+öffentlich auf.
 § 36
 
 Vertragliche Landumlegungen
@@ -584,6 +595,7 @@ Verteilung der Kosten;
 6.
 
 Anmeldung des neuen Bestandes im Grundbuch.
+
 3 Der Vertrag bedarf der Genehmigung der zuständigen Direktion.
 4 Der neue Bestand tritt mit der Eintragung ins Grundbuch aufgrund des genehmigten Vertrages in Kraft.
 
@@ -593,14 +605,11 @@ BERUFSBILDUNG UND BERATUNG
 
 § 37 -39
 
-... 17
+... 19
+
+... 20
 
 § 40
-
-Milchwirtschaftlicher Beratungsdienst
-
-Der milchwirtschaftliche Beratungsdienst wird dem milchwirtschaftlichen Inspektions- und Beratungsdienst der
-Zentralschweiz 12 übertragen.
 V.
 
 ORGANISATION UND VERFAHREN
@@ -719,8 +728,20 @@ A 1965, 813
 
 16
 
-Fassung gemäss Regierungsratsbeschluss vom 15. Februar 2005, A 2005, 311; in Kraft seit 1. März 2005
+SR 916.351.0
 
 17
 
+916.351.021.1
+
+18
+
+Fassung gemäss Regierungsratsbeschluss vom 15. Februar 2005, A 2005, 311; in Kraft seit 1. März 2005
+
+19
+
 Fassung gemäss Regierungsratsbeschluss vom 11. Juli 2006, A 2006, 1220; in Kraft seit 1. August 2006
+
+20
+
+Fassung gemäss Regierungsratsbeschluss vom 11. Juli 2006, A 2006, 1218; in Kraft seit 1. Januar 2007
