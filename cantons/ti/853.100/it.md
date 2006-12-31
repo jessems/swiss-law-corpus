@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della Legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2006-07-04"
-source: "https://www.lexfind.ch/tolv/117925/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/117936/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -235,32 +235,33 @@ Definizioni
 A. Famiglia
 1Costituiscono famiglia:
 Art. 25
-a) i coniugi con o senza figli;
+a) i coniugi, partner registrati con o senza figli; 4)
 b) i celibi o le nubili con figli conviventi fino alla fine dell’anno in cui quest’ultimi compiono 18 anni;
-c) il vedovo, la vedova, il divorziato, la divorziata, nonchè il coniuge separato per sentenza giudiziaria o di
-fatto, con figli conviventi fino alla fine dell’anno in cui quest’ultimi compiono 18 anni.
+c) il vedovo, la vedova, il divorziato, la divorziata, l’ex partner registrato, nonché il coniuge separato per
+sentenza giudiziaria o di fatto, con ﬁgli conviventi ﬁno alla ﬁne dell’anno in cui quest’ultimi compiono 18
+anni;5)
 2Per il concetto di figlio valgono i principi di cui all’art. 27.
 B. Persona sola
 1È considerata persona sola:
 Art. 26
 a) il celibe o la nubile d’età superiore a 18 anni, nonchè il celibe o la nubile di età inferiore che esercitano
 un’attività lucrativa e i cui genitori sono domiciliati fuori del Cantone;
-b) il vedovo, la vedova, il divorziato, la divorziata, nonchè il coniuge separato per sentenza giudiziaria o di
-fatto, senza figli conviventi.
+b) il vedovo, la vedova, il divorziato, la divorziata, l’ex partner registrato, nonché il coniuge separato per
+sentenza giudiziaria o di fatto, senza figli conviventi.6)
 2Per il concetto di figlio si richiamano i principi di cui all’art. 27.
 C. Figlio
 Art. 27
 Ai ﬁni dell’applicazione della regolamentazione sul sussidio nell’assicurazione sociale contro le
 malattie, è considerato ﬁglio la persona che ha lo statuto giuridico di ﬁglio o di aﬃliato ai sensi del Codice
 civile svizzero, fino alla fine dell’anno in cui compie 18 anni.
-CAPITOLO II
 
+CAPITOLO II
 Diritto al sussidio
 SEZIONE I
 Procedura
 Istanza di sussidio
 1
-Art. 284)
+Art. 287)
 Riservato l’art. 40, il sussidio è corrisposto tramite presentazione di un’istanza scritta.
 2
 Per gli assicurati tassati in via ordinaria, l’istanza è presentata entro la ﬁne dell’anno che precede l’anno di
@@ -277,34 +278,33 @@ b) le famiglie, il cui reddito determinante non supera fr. 32’000.--.
 B. Reddito determinante
 Art. 30
 Di regola il reddito determinante risulta dalla somma arrotondata al mille franchi superiore:
-a) del reddito imponibile desunto dalla tassazione ordinaria o intermedia del biennio stabilito dal Consiglio
-di Stato, oppure dalla tassazione intermedia più recente e relativa all’anno di competenza;
-b)
-di un quindicesimo della sostanza imponibile desunta dalla tassazione ordinaria o intermedia del
-biennio stabilito dal Consiglio di Stato, oppure dalla tassazione intermedia più recente e relativa
-all’anno di competenza, per la parte eccedente l’importo di fr. 150’000.-- per le persone sole e fr.
-200’000.-- per le famiglie.
+a) del reddito imponibile desunto del periodo fiscale stabilito dal Consiglio di Stato; 8)
+b) di un quindicesimo della sostanza imponibile desunta del periodo ﬁscale stabilito dal Consiglio di Stato
+per la parte eccedente l’importo di fr. 150'000.-- per le persone sole e fr. 200'000.-- per le famiglie.9)
 C. Accertamento del reddito determinante
 Art. 31
 Il regolamento stabilisce le modalità per l’accertamento del reddito determinante:
 a) delle persone soggette all’imposta cantonale solo per una parte del loro reddito o della loro sostanza;
 b) delle persone soggette all’imposta alla fonte;
-c) delle persone sole con reddito imponibile nullo o reddito lordo annuo inferiore a fr. 6000.-- secondo il
-biennio fiscale determinante, che esercitano un’attività lucrativa;
+c) delle persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione applicabile
+inferiore a fr. 6000.--, che esercitano un’attività lucrativa;10)
 d) in altri casi particolari.
 D. Reddito di riferimento
-1Per stabilire il diritto al sussidio, il reddito determinante delle persone sole con reddito imponibile
+1
 Art. 32
-nullo o reddito lordo annuo inferiore a fr. 6000.-- in base ai dati ﬁscali applicabili, è quello della persona o
-della famiglia da cui dipendono per il loro sostentamento.
-2È dato diritto al sussidio se il reddito di riferimento non supera fr. 50’000.--.
-3Il regolamento determina i criteri di applicazione del sussidio e disciplina i casi particolari.
-E. Premio riconosciuto5)
+Per stabilire il diritto al sussidio, il reddito determinante delle persone sole con reddito imponibile
+nullo o totale dei redditi registrati nella tassazione applicabile inferiore a fr. 6000.--, è quello della persona o
+della famiglia da cui dipendono per il loro sostentamento.11)
+2
+È dato diritto al sussidio se il reddito di riferimento non supera fr. 50'000.--.
+3
+Il regolamento determina i criteri di applicazione del sussidio e disciplina i casi particolari.
+E. Premio riconosciuto12)
 1
 Art. 33
 Al ﬁne del calcolo della riduzione di premio, il Consiglio di Stato determina per ogni assicuratore
 il premio riconosciuto per gli assicurati adulti di età superiore a 25 anni, per gli assicurati di età compresa tra
-18 e 25 anni e per gli assicurati fino all’età di 18 anni.6)
+18 e 25 anni e per gli assicurati fino all’età di 18 anni.13)
 2Il premio riconosciuto è deﬁnito a partire dai premi dell’assicurazione obbligatoria delle cure medicosanitarie nella situazione di franchigia ordinaria, approvati dal Consiglio federale per ogni singolo
 assicuratore e per il relativo anno di competenza giusta l’art. 61 cpv. 4 LAMal.
 3Il premio riconosciuto considera un’equa proporzione tra il premio assicurativo obbligatorio delle cure
@@ -364,7 +364,7 @@ CAPITOLO III
 Importi di sussidio
 SEZIONE I
 Norme generali
-A. Calcolo7)
+A. Calcolo14)
 1Il sussidio è pari alla differenza tra la quota media cantonale ponderata, o il premio riconosciuto
 Art. 38
 dell’assicuratore se è inferiore, e la quota minima a carico dell’assicurato.
@@ -374,10 +374,10 @@ fr. 100.-- per il primo figlio.
 3
 Per i giovani adulti in formazione di età compresa tra 18 e 25 anni, la riduzione di premio non può essere
 inferiore al 50% del premio riconosciuto ai sensi di legge, o al 50% della quota media cantonale ponderata
-per questa categoria di assicurati se il premio riconosciuto supera la medesima.8)
+per questa categoria di assicurati se il premio riconosciuto supera la medesima.15)
 B. Procedura
 1
-Art. 399)
+Art. 3916)
 Di regola l’importo di riduzione del premio è versato all’assicuratore malattie. In casi particolari
 può tuttavia essere versato direttamente all’assicurato.
 2
@@ -393,27 +393,18 @@ Art. 40
 I beneﬁciari di prestazioni complementari AVS/AI sono esentati dal presentare l’istanza di
 sussidio.
 B. Premio lordo
-1Il premio lordo dell’assicurazione obbligatoria delle cure medico-sanitarie degli assicurati
+1
 Art. 41
+Il premio lordo dell’assicurazione obbligatoria delle cure medico-sanitarie degli assicurati
 beneficiari di prestazioni complementari AVS/AI è corrisposto direttamente dal Cantone agli assicuratori.
-2L’importo complessivo del premio lordo degli assicurati beneﬁciari di prestazioni complementari AVS/AI è
-ﬁnanziato in parte dai sussidi nell’assicurazione sociale contro le malattie e in parte attraverso l’Ordinanza
-relativa all’aumento dei limiti di reddito a seguito dell’introduzione di una riduzione di premi nella LAMal, del
-13 settembre 1995.
-C. Parte a carico del sussidio
-nell’assicurazione malattie
-1L’ammontare dell’importo globale di cui all’art. 41 cpv. 2 a carico dell’assicurazione sociale
-Art. 42
-contro le malattie è determinato, di regola, in base all’importo di sussidio destinato ad assicurati con il
-medesimo reddito disponibile rispetto alle persone beneficiarie di PC AVS/AI.
-2Gli importi di cui al cpv. 1 sono definiti nella forma forfetaria.
-D. Aumento dei limiti di reddito PC
-1L’aumento dei limiti di reddito per i beneﬁciari di PC AVS/AI è deﬁnito ai sensi dell’Ordinanza di
-Art. 43
-cui all’art. 41 cpv. 2.
-2Restano riservate le disposizioni della legge cantonale concernente le prestazioni complementari
-all’assicurazione federale per la vecchiaia, i superstiti e l’invalidità in materia di deﬁnizione dei limiti di
-reddito nel quadro delle PC AVS/AI.
+2
+L’ammontare dell’importo del premio lordo degli assicurati beneﬁciari di prestazione complementare
+AVS/AI a carico della riduzione dei premi nell’assicurazione malattie è determinato in applicazione
+dell’Ordinanza federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e
+l’invalidità.17)
+3
+Gli importi sono definiti nella forma forfettaria. 18)
+Art. 42-43 …19)
 CAPITOLO IV
 Sussidi per l’esonero dei figli
 SEZIONE I
@@ -442,14 +433,11 @@ Il Consiglio di Stato fa impartire agli assicuratori le disposizioni relative:
 a) all’esonero dei figli;
 b) alla presentazione delle statistiche relative all’esonero dei figli.
 Sezione II
-Ammontare della riduzione di premio per figli 10)
+Ammontare della riduzione di premio per figli 20)
 Importi
-Art. 4811)
-
 1
-
+Art. 4821)
 Per i primi ﬁgli di cui all’art. 45, i primi e i secondi ﬁgli di cui all’art. 46, l’ammontare della
-
 riduzione di premio corrisponde al 50% del premio riconosciuto ai sensi della presente legge, tuttavia ﬁno a
 un massimo del 50% della quota media cantonale ponderata per minorenni.
 2
@@ -460,7 +448,9 @@ CAPITOLO V
 Adeguamento delle basi di calcolo
 Basi di calcolo
 Art. 49
+
 Ritenuti i limiti ﬁssati dalla presente legge, il Consiglio di Stato determina ogni anno le basi di
+
 calcolo del sussidio, e in particolare:
 a) il periodo fiscale determinante per l’accertamento del reddito e della sostanza imponibili;
 b) i premi riconosciuti per il calcolo dei sussidi nei confronti di ogni singolo assicuratore;
@@ -488,7 +478,7 @@ Comuni e dal Cantone.
 ottiene dividendo l’onere complessivo, relativamente all’anno di computo, per il numero degli abitanti
 residenti nel Cantone al 31 dicembre e moltiplicando il quoziente per il numero degli abitanti del Comune.
 II. In particolare
-Art. 5112)
+Art. 5122)
 La partecipazione annua del singolo Comune agli oneri derivanti dall’applicazione della
 presente legge, della legge sul servizio medico nelle regioni di montagna, della legge concernente le
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, del decreto legislativo
@@ -511,19 +501,18 @@ dall’anno in cui tale diritto si verifica.
 2Costituisce eccezione l’applicazione del sussidio retroattivo nell’ambito delle procedure di revisione delle
 prestazioni complementari AVS/AI.
 B. Domanda di sussidio
-
 1Il sussidio retroattivo è oggetto di richiesta scritta da parte dell’assicurato all’istanza designata
 Art. 54
 dal Consiglio di Stato.
 2Tale richiesta deve specificare le motivazioni del ritardo.
 3È riservato l’art. 53 cpv. 2, dove il sussidio viene applicato d’ufficio.
-
 C. Decisioni in merito alla domanda di sussidio
 1Il Consiglio di Stato fa decidere nel merito delle domande di sussidio retroattivo.
 Art. 55
 2Le stesse sono accolte solo se suffragate da motivazioni particolari e fondate.
 3La negligenza nell’inoltro dell’istanza di sussidio nei termini stabiliti dal regolamento non è considerata
 motivo valido per il riconoscimento del sussidio nella forma retroattiva.
+
 D. Diritto previgente
 1I sussidi retroattivi rispetto all’entrata in vigore della presente legge sono calcolati secondo il
 Art. 56
@@ -545,7 +534,7 @@ Restituzione di sussidi e condono
 A. Restituzione dei sussidi indebitamente
 percepiti e condono
 1
-Art. 5913)
+Art. 5923)
 Le riduzioni di premio indebitamente percepite devono essere restituite dal beneﬁciario
 all’assicuratore presso il quale egli è aﬃliato, oppure all’Amministrazione cantonale nel caso di pagamenti
 diretti all’assicurato giusta l’art. 39 cpv. 1 seconda frase, o nei casi di perdita della PC AVS/AI.
@@ -567,25 +556,25 @@ Art. 62
 2Il conteggio di cui al cpv. 1 si riferisce ad un anno civile.
 TITOLO V
 Pianificazione
-A. Scopo e oggetto14)
-Art. 6315)
+A. Scopo e oggetto24)
+Art. 6325)
 La pianiﬁcazione, ai sensi della legislazione federale in materia di assicurazione malattia,
 deﬁnisce il fabbisogno della popolazione nel settore sociosanitario e delle cure e promuove un utilizzo
 razionale e parsimonioso delle risorse.
-
-B. Elaborazione16)
-Art. 6417)
+B. Elaborazione26)
+Art. 6427)
 Il Consiglio di Stato elabora la pianiﬁcazione in collaborazione con la Commissione della
 pianiﬁcazione sanitaria, nella quale sono rappresentati tutti gli ambienti interessati, consultando le
 Conferenze regionali della sanità, nelle quali sono rappresentati tutti gli ambienti interessati di ogni regione.
-C. Competenze del Gran Consiglio 18)
-Art. 6519)
+C. Competenze del Gran Consiglio 28)
+Art. 6529)
 Il Consiglio di Stato trasmette con un messaggio la pianiﬁcazione al Gran Consiglio, il quale
 sulla base di un rapporto commissionale la approva o la respinge o la modiﬁca sentito il parere scritto del
 Consiglio di Stato e della Commissione della gestione e delle finanze.
-D. Revisione20)
+
+D. Revisione30)
 1
-Art. 6621)
+Art. 6631)
 La revisione della pianiﬁcazione avviene secondo la periodicità richiesta dalla legislazione
 federale applicando la medesima procedura prevista per l’adozione.
 2
@@ -633,25 +622,26 @@ stipulano convenzioni concernenti le norme intese a garantire la qualità delle 
 2Le norme di cui al cpv. 1 possono essere incluse nelle convenzioni tariffali.
 3Se stipulate in modo separato, le convenzioni relative alla garanzia di qualità concernenti il Cantone Ticino
 sono approvate dal Consiglio di Stato.
-
 L’atto di approvazione è pubblicato nel Bollettino ufficiale.
 TITOLO VII
 Disposizioni varie
 A. Ricoveri ospedalieri fuori Cantone
 1
-Art. 7222)
+Art. 7232)
 Il Consiglio di Stato:
 a) stipula con gli ospedali situati fuori Cantone le convenzioni relative alla determinazione della tariﬀa a
 carico del Cantone Ticino in virtù dell’art. 41 cpv. 3 LAMal;
 b)
 designa l’istanza deputata a veriﬁcare se sono adempiuti i requisiti per l’assunzione da parte del
 Cantone dei costi di cui all’art. 41 cpv. 3 LAMal in caso di ricovero ospedaliero o di trattamento
+
 ambulatoriale fuori Cantone.
-2
 L’istanza di cui al cpv. 1 lett. b) rilascia inoltre le garanzie ﬁnanziarie giusta l’art. 41 cpv. 3 LAMal ai sensi
 dei disposti vigenti.
 3
 Il regolamento definisce i criteri che disciplinano la materia di cui ai cpv. 1 e 2.
+2
+
 B. Profarmacia
 Art. 73
 Per la dispensazione e la vendita al pubblico dei medicamenti fanno stato i disposti della Legge
@@ -676,7 +666,7 @@ Tribunale cantonale delle assicurazioni.
 assicurazioni.
 C. Altre contestazioni
 1
-Art. 7623)
+Art. 7633)
 Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo all’organo
 amministrativo che le ha emesse entro 30 giorni dalla notiﬁcazione. È applicabile la Legge di procedura per
 le cause amministrative.
@@ -699,8 +689,7 @@ ciascuno degli assicuratori e dei fornitori di prestazioni.
 Le convenzioni tariﬀali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura conciliativa,
-entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.24)
-
+entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.34)
 CAPITOLO III
 Sentenze dei Tribunali
 Trasmissione
@@ -710,6 +699,7 @@ quadro del diritto federale in materia di assicurazione sociale contro le malatt
 legge, sono trasmesse al Consiglio di Stato nel rispetto dell’art. 84 LAMal.
 TITOLO IX
 Disposizioni penali
+
 A. Contravvenzioni
 1Può essere punito con una multa da fr. 50.-- a fr. 500.-- chiunque:
 Art. 79
@@ -759,7 +749,6 @@ b) il Decreto legislativo concernente le vie di diritto in caso di ospedalizzazi
 C. Entrata in vigore
 Art. 86
 Trascorsi i termini per l’esercizio del referendum, la presente legge, unitamente al suo allegato di
-
 modiﬁca di altre leggi, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino
 ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
 
@@ -780,83 +769,124 @@ Cpv. modificato dalla L 1.12.1998; in vigore dal 12.2.1999 - BU 1999, 41.
 
 4)
 
-Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 51.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 
 5)
 
-Nota marginale modificata dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 
 6)
 
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Lett. modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 
 7)
 
-Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 51.
 
 8)
 
-Cpv. introdotto dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Lett. modificata dalla L 29.1.2007; in vigore dal 1.1.2007 - BU 2007, 110.
 
 9)
 
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Lett. modificata dalla L 29.1.2007; in vigore dal 1.1.2007 - BU 2007, 110.
 
 10)
 
-Titolo modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Lett. modificata dalla L 29.1.2007; in vigore dal 1.1.2007 - BU 2007, 110.
 
 11)
 
-Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Cpv. modificato dalla L 29.1.2007; in vigore dal 1.1.2007 - BU 2007, 110.
 
 12)
 
-Art. modificato dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 420.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 13)
 
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 14)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 15)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Cpv. introdotto dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 16)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 17)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Cpv. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 48.
 
 18)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Cpv. introdotto dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 48.
 
 19)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. abrogati dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 48.
 
 20)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Titolo modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 21)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 22)
 
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Art. modificato dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 420.
 
 23)
+
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+
+24)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+25)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+26)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+27)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+28)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+29)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+30)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+31)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+32)
+
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+
+33)
 Art. modiﬁcato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203; precedente modiﬁca:
 BU 1999, 41.
-24)
+
+34)
 
 Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
