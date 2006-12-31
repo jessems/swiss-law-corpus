@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "213.32"
 title: "Loi sur les mesures d'assistance et la privation de liberté"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/46318/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/46319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8668"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ But
 
 Article premier 1 La présente loi a pour but de régler l'application des
 dispositions fédérales concernant la privation de liberté à des fins d'assistance
-(art. 397a et suivants CC).
+(art. 397a et suivants CC1)).
 2
 
 Elle fixe en outre les conditions dans lesquelles peuvent être ordonnées des
@@ -81,6 +81,7 @@ légère est suffisante.
 
 L'autorité s'assure la collaboration des proches et des services publics et
 privés qui se sont occupés de la personne en cause.
+
 Ouverture
 d'office de la
 procédure
@@ -100,6 +101,7 @@ professionnel.
 
 Toute personne ou organisation a le droit de signaler à l'autorité compétente
 les cas nécessitant des mesures au sens de la présente loi.
+
 3
 
 Demeure réservée l'obligation de dénoncer de tels cas prévue par des
@@ -111,11 +113,13 @@ Art. 10 1 L'autorité établit les faits d'office.
 
 Elle entend l'intéressé en personne, pour autant que son état le permette;
 les déclarations sont consignées dans un procès-verbal.
+
 3
 
 L'autorité demande, en règle générale, des renseignements et rapports aux
 proches ainsi qu'aux services publics et privés qui se sont occupés de
 l'intéressé.
+
 Mandat
 d'amener
 
@@ -240,10 +244,12 @@ comportement et à lui enjoindre de s'amender.
 
 L'intéressé est rendu attentif au fait que d'autres mesures plus sévères
 pourront être ordonnées s'il ne tient pas compte de l'avertissement.
+
 4
 
 En règle générale, l'avertissement est donné verbalement et inscrit dans un
 procès-verbal contresigné par la personne à laquelle il s'adresse.
+
 Interdiction de
 l'alcool et des
 auberges
@@ -449,10 +455,12 @@ La décision de privation de liberté provisoire peut être notifiée et motivé
 oralement; l'intéressé doit cependant être informé par écrit de son droit de
 recourir; la décision est confirmée par écrit dans les quarante-huit heures; au
 surplus, l'article 14 est applicable.
+
 4
 
 Les alinéas 1 à 3 ci-dessus sont applicables par analogie lorsque la décision
 est prise par un médecin (art. 35).
+
 2. Transmission
 du dossier
 
@@ -470,6 +478,7 @@ provisoire.
 
 Si la décision n'est pas rendue dans ce délai, la décision de privation de
 liberté provisoire devient caduque.
+
 3. Maintien
 provisoire en
 établissement
@@ -555,13 +564,13 @@ transmet sans délai la demande à l'autorité compétente, avec son préavis.
 
 Les demandes de libération adressées à une autorité ou à un service
 incompétents sont transmises sans délai aux autorités compétentes.
-4
-
-Les demandes de libération sont traitées rapidement.
 
 9
 
 213.32
+4
+
+Les demandes de libération sont traitées rapidement.
 
 Procédure
 
@@ -587,6 +596,7 @@ ambulatoire ou d'observer d'autres règles de conduite.
 
 Le cas échéant, l'autorité compétente pour prononcer la libération fait
 ordonner les mesures tutélaires qui s'imposent.
+
 3. Mesures
 contraignantes
 
@@ -619,6 +629,10 @@ Art. 56 Les décisions portant sur des mesures préalables ou postérieures
 fondées sur les dispositions des chapitres II et IV peuvent, dans les dix jours,
 faire l'objet d'un recours auprès du Département de la Justice.
 
+10
+
+213.32
+
 2. Recours à la
 Cour
 administrative
@@ -627,10 +641,6 @@ Art. 57 Les décisions du Département de la Justice portant sur des mesures
 préalables ou postérieures rendues en première instance ou sur recours
 peuvent être attaquées dans les dix jours auprès de la Cour administrative du
 Tribunal cantonal.
-
-10
-
-213.32
 
 3. Qualité pour
 recourir
@@ -687,6 +697,11 @@ d'office ou sur requête.
 Si l'état de l'intéressé le requiert, l'autorité de recours peut en tout temps
 retirer l'effet suspensif accordé conformément à l'alinéa 1 ou prendre d'autres
 mesures provisionnelles.
+
+11
+
+213.32
+
 Pouvoir
 d'examen et
 de décision
@@ -701,11 +716,6 @@ La décision ne peut être réformée au détriment de la personne en cause.
 
 L'autorité de recours peut toutefois décider que la privation de liberté sera
 subie dans un autre établissement.
-
-11
-
-213.32
-
 Juge unique
 
 Art. 65a6) Le président de la Cour administrative statue seul sur les
@@ -730,6 +740,7 @@ privés.
 
 Les mineurs sont placés dans des établissements spéciaux ou des divisions
 particulières.
+
 Règlement des
 établissements
 
@@ -748,10 +759,15 @@ pour effet d'aider la personne en cause à retrouver son indépendance.
 
 La direction de l'établissement administre à la personne placée le traitement
 qu'elle juge adéquat.
+
 Congés
 
 Art. 70 La direction de l'établissement détermine librement si la personne
 placée peut bénéficier de congés.
+
+12
+
+213.32
 
 Réintégration
 
@@ -769,9 +785,6 @@ police
 Art. 72 En cas de nécessité, l'exécution d'une mesure de privation de liberté
 à des fins d'assistance peut être exécutée avec l'aide de la police.
 
-12
-
-213.32
 Surveillance des
 établissements
 
@@ -811,8 +824,12 @@ administratives ou tutélaires d'autres cantons à placer des personnes dans les
 établissements sis sur territoire jurassien pour autant que ceux-ci soient
 capables de les recevoir et que les frais inhérents au placement soient
 garantis.
-CHAPITRE VII : Frais
 
+13
+
+213.32
+
+CHAPITRE VII : Frais
 Emoluments
 
 Art. 76 La procédure devant les autorités administratives ou judiciaires est
@@ -830,10 +847,6 @@ Art. 78 Lorsqu'une personne engage une procédure de recours de manière
 téméraire, elle pourra être condamnée au paiement de l'émolument qui serait
 perçu pour une affaire ordinaire ainsi qu'aux débours.
 
-13
-
-213.32
-
 Frais d'exécution
 des mesures et
 frais accessoires
@@ -848,10 +861,12 @@ Sont notamment considérés comme frais d'exécution la pension due à
 l'établissement, les frais de traitement, les dépenses faites par l'assistant dans
 l'accomplissement de son mandat et, le cas échéant, l'indemnité équitable qui
 lui est allouée pour son travail par la collectivité tenue à l'aide sociale.
+
 3
 
 Sont réputés frais accessoires les frais médico-pharmaceutiques, les frais de
 transport et les primes d'assurances.
+
 Droit
 
 Art. 80 1 Pour les frais mentionnés à l'article 79, la collectivité tenue à l'aide
@@ -863,45 +878,45 @@ tenues à remboursement selon la législation sur les œuvres sociales.
 
 Ce droit de recours est exercé conformément aux dispositions de la
 législation sur les œuvres sociales.
+
 CHAPITRE VIII : Responsabilité
 Compétence du
 juge civil
 
 Art. 81 Le juge civil statue sur les prétentions à des indemnités fondées sur
 l'article 429a du Code civil suisse.
-CHAPITRE IX : Dispositions pénales
 
+14
+
+213.32
+
+CHAPITRE IX : Dispositions pénales
 Infraction à
 l'interdiction de
 l'alcool et des
 auberges
 
-Art. 82 Quiconque enfreint l'interdiction de l'alcool ou des auberges
-prononcée en vertu de l'article 24 est passible des arrêts ou de l'amende.
+Art. 8214) Quiconque enfreint l'interdiction de l'alcool ou des auberges
+prononcée en vertu de l'article 24 est passible de l'amende.
 
 Incitation à la
 consommation
 abusive d'alcool
 
-Art. 83 Quiconque incite à la consommation abusive d'alcool des personnes
-sous le coup d'une mesure prévue par la présente loi est passible des arrêts
-ou de l'amende; demeurent réservées les dispositions pénales de la loi sur les
+Art. 8314) Quiconque incite à la consommation abusive d'alcool des
+personnes sous le coup d'une mesure prévue par la présente loi est passible
+de l'amende; demeurent réservées les dispositions pénales de la loi sur les
 auberges7).
 
 Incitation au
 non-respect
 des mesures
 
-Art. 84 Quiconque incite une personne à ne pas respecter une mesure prise
-envers elle sur la base de la présente loi est passible des arrêts ou de
-l'amende.
-
-14
-
-213.32
-
+Art. 8414) Quiconque incite une personne à ne pas respecter une mesure
+prise envers elle sur la base de la présente loi est passible de l'amende.
 CHAPITRE X : Dispositions transitoires et finales
 SECTION 1 : Dispositions transitoires
+
 Procédures
 pendantes et
 mesures en
@@ -936,6 +951,10 @@ légales
 Art. 88 La présente loi abroge toutes les dispositions contraires, en particulier
 la loi du 26 octobre 1978 sur les mesures éducatives et de placement8).
 
+15
+
+213.32
+
 Modification des
 dispositions
 légales
@@ -956,9 +975,7 @@ Le décret d'organisation du Gouvernement et de l'administration cantonale
 du 6 décembre 197811) est modifié comme il suit :
 Art. 19, lettre e quater
 …12)
-15
 
-213.32
 Exécution
 
 Art. 90 Le Gouvernement exécute la présente loi.
@@ -974,6 +991,10 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Martin Oeuvray
 Le secrétaire : Jean-Claude Montavon
 
+16
+
+213.32
+
 1)
 
 RS 210
@@ -988,8 +1009,7 @@ l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1
 RSJU 175.1
 6)
 Introduit par le ch. III de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
-er
-réforme de la justice, en vigueur depuis le 1 janvier 2001
+réforme de la justice, en vigueur depuis le 1er janvier 2001
 7)
 RSJU 935.11
 8)
@@ -1004,6 +1024,9 @@ RSJU 172.111
 Texte inséré dans ledit décret
 13)
 15 janvier 1986
+14)
+Nouvelle teneur selon le ch. lX de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 2)
 
-16
+17
