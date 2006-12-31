@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.1"
 title: "Gesetz über die kantonalen und kommunalen Behörden"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/67962/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/67966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13249"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ Unvereinbarkeit
 
 1 Unvereinbarkeit der Amtspflichten besteht in den in Art. 41 der Kantonsverfassung sowie in Art. 36 des
 Gerichtsgesetzes 2 genannten Fällen.
-2 Vollamtliche kantonale Beamte gemäss Art. 1 und 2 des Beamten-gesetzes 5 dürfen nicht dem Regierungsrat und
+2 Vollamtliche kantonale Beamte gemäss Art. 1 und 2 des Beamtengesetzes 5 dürfen nicht dem Regierungsrat und
 
 vollamtliche kommunale Beamte weder dem Regierungsrat noch dem administrativen Rat der betreffenden Gemeinde
 angehören; Art. 89 Abs. 2 der Kantonsverfassung bleibt vorbehalten.
@@ -97,7 +97,7 @@ Amtszwang
 übernehmen, soweit es sich um ein Nebenamt handelt.
 2 Sofern ein Behördenmitglied die Wahl angenommen oder die neue Amtsdauer angetreten hat, ist es unter Vorbehalt
 von Art. 6 verpflichtet, das übertragene Amt während der ganzen Amtsdauer auszuüben. Für die Genehmigung des
-vorzeitigen Rücktritts ist die Wahlbehörde zu-ständig; für die Genehmigung des vorzeitigen Rücktritts von Mitgliedern des
+vorzeitigen Rücktritts ist die Wahlbehörde zuständig; für die Genehmigung des vorzeitigen Rücktritts von Mitgliedern des
 Landrates, des Regierungsrates, der Abordnung in den Ständerat, des Obergerichts, des Kantonsgerichts oder des
 Verwaltungsgerichts ist der Landrat zuständig. 9
 
@@ -177,19 +177,19 @@ Bussen festzusetzen:
 
 1.
 
-für die Mitgliedschaft in einer Behörde, die durch eine kantonale Instanz besetzt wird, Fr. 1000.- bis Fr. 5000.-;
+für die Mitgliedschaft in einer Behörde, die durch eine kantonale Instanz besetzt wird, Fr. 1000.– bis Fr. 5000.–;
 
 2.
 
-für die Mitgliedschaft in einer Kommission, die durch eine kantonale Instanz besetzt wird, Fr. 200.- bis Fr. 1000.-;
+für die Mitgliedschaft in einer Kommission, die durch eine kantonale Instanz besetzt wird, Fr. 200.– bis Fr. 1000.–;
 
 3.
 
-für die Mitgliedschaft in einer Behörde, die durch eine kommunale Instanz besetzt wird, Fr. 500.- bis Fr. 2500.-;
+für die Mitgliedschaft in einer Behörde, die durch eine kommunale Instanz besetzt wird, Fr. 500.– bis Fr. 2500.–;
 
 4.
 
-für die Mitgliedschaft in einer Kommission, die durch eine kommunale Instanz besetzt wird, Fr. 100.- bis Fr. 500.-.
+für die Mitgliedschaft in einer Kommission, die durch eine kommunale Instanz besetzt wird, Fr. 100.– bis Fr. 500.–.
 13
 2 Die Bussen fallen in die Staatskasse beziehungsweise in die betreffende Gemeindekasse.
 
@@ -567,7 +567,7 @@ mündlicher oder schriftlicher Verweis;
 
 2.
 
-Busse bis zu Fr. 1000.-;
+Busse bis zu Fr. 1000.–;
 
 3.
 
@@ -655,12 +655,12 @@ erfolgter Zustellung beim Verwaltungsgericht angefochten werden.
 
 Art. 38f
 
-g) Verfolgungsverjährung 12
+g) Verfolgungsverjährung 17
 
-1 Disziplinarverfahren verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände eine
+1 Disziplinartatbestände verjähren zwei Jahre nach ihrer Begehung; wo das Strafrecht für bestimmte Tatbestände eine
 längere Verjährungsfrist vorsieht, gilt diese auch für das Disziplinarrecht.
-2 Während der Dauer eines Disziplinarverfahrens sowie einer straf-rechtlichen Untersuchung ruht die disziplinarische
-Verjährung; Art. 71 und 72 des Schweizerischen Strafgesetzbuches sind sinngemäss anwendbar.
+2 Während der Dauer eines Disziplinarverfahrens sowie einer strafrechtlichen Untersuchung ruht die disziplinarische
+Verjährung; Art. 98 StGB 18 ist anwendbar.
 
 2.
 
@@ -792,3 +792,11 @@ NG 161.3
 16
 
 Fassung gemäss Landratsbeschluss vom 5. Mai 2004, A 2004, 807, 1270; in Kraft seit 1. Juli 2004
+
+17
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+18
+
+SR 311.0
