@@ -3,30 +3,55 @@ jurisdiction: "LU"
 number: "768"
 title: "Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen"
 lang: "de"
-version: "1977-01-01"
-source: "https://www.lexfind.ch/tolv/59545/de"
+version: "2007-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/768/versions/2485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11271"
-format: "pdf"
+format: "lexwork"
 ---
 
-Beschluss
-über Sicherheitsmassnahmen auf zugefrorenen Seen
-vom 31. Januar 1963 *
+768
+
+Beschluss<br>über Sicherheitsmassnahmen auf zugefrorenen Seen
+
+vom 31.01.1963 (Stand 01.01.2007)
+
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 65 des Organisationsgesetzes 1,
+
+gestützt auf § 65 des Organisationsgesetzes[^1],
 
 beschliesst:
 
-1. Die Gemeindebehörden, in deren Gebiet sich Seen befinden, sind verpflichtet, beim Zufrieren und Auftauen die Tragfähigkeit des Eises
-kontrollieren zu lassen und das Betreten und Befahren des Eises gegebenenfalls zu verbieten. Sie machen die Öffentlichkeit in geeigneter Form
-auf die Verhältnisse und auf getroffene Massnahmen aufmerksam. Für Unfälle haben sie den Rettungsdienst vorzubereiten.
-2. Das Befahren von zugefrorenen Seen mit Motorfahrzeugen und Tierfuhrwerken ist untersagt.
-3. Widerhandlungen gegen Ziff. 2 oder gegen Anordnungen der Gemeindebehörden auf Grund von Ziff. 1 dieses Beschlusses werden gemäss
-§ 8 des Einführungsgesetzes zum StGB 2 mit Haft oder mit Busse bestraft.
-4. Dieser Beschluss tritt sofort in Kraft und ist zu veröffentlichen.
+###### § 1
 
-Luzern, 31. Januar 1963
+<sup>1</sup> Die Gemeindebehörden, in deren Gebiet sich Seen befinden, sind verpflichtet, beim Zufrieren und Auftauen die Tragfähigkeit des Eises kontrollieren zu lassen und das Betreten und Befahren des Eises gegebenenfalls zu verbieten. Sie machen die Öffentlichkeit in geeigneter Form auf die Verhältnisse und auf getroffene Massnahmen aufmerksam. Für Unfälle haben sie den Rettungsdienst vorzubereiten.
 
-Im Namen des Regierungsrates
-Der Schultheiss: Kurzmeyer
-Der Staatsschreiber: Düring
+###### § 2
+
+<sup>1</sup> Das Befahren von zugefrorenen Seen mit Motorfahrzeugen und Tierfuhrwerken ist untersagt.
+
+###### § 3
+
+<sup>1</sup> Widerhandlungen gegen Ziff. 2 oder gegen Anordnungen der Gemeindebehörden auf Grund von Ziff. 1 dieses Beschlusses werden gemäss § 8 des Einführungsgesetzes zum StGB[^2] mit Busse bestraft. \*
+
+###### § 4
+
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ist zu veröffentlichen.
+
+V XVI 608
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 31.01.1963 | 31.01.1963 | Erstfassung | V XVI 608 |
+| § 3 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | G 2006 451 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 31.01.1963 | 31.01.1963 | Erlass | Erstfassung | V XVI 608 |
+| 12.12.2006 | 01.01.2007 | § 3 Abs. 1 | geändert | G 2006 451 |
+
+[^1]: SRL Nr. 20
+[^2]: G XII 290. Aufgehoben durch das Übertretungsstrafgesetz vom 14. September 1976 (SRL Nr. 300).
