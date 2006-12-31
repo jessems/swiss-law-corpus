@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.4"
 title: "Loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/60645/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/60647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11478"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ février
 Loi
 sur l'harmonisation et la coordination
 des prestations sociales (LHaCoPS)
+
+Etat au
+1er janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 34 de la Constitution de la République et Canton de Neuchâtel, du
@@ -50,26 +53,29 @@ pour le calcul du revenu déterminant unifié.
 
 Composition
 
-Art. 3
+Art. 32)
 
 1
 
 L'unité économique de référence comprend, en règle générale:
 
 a) le-la titulaire du droit;
-b) le-la conjoint-e ou le-la partenaire enregistré-e;
-c) le-la partenaire qui partage le domicile du-de la titulaire du droit;
-d) les parents, lorsque le-la titulaire du droit est mineur-e ou en première
+b) le-la conjoint-e;
+c) le-la partenaire enregistré-e au sens de la loi fédérale ou cantonale sur le
+partenariat;
+d) le-la partenaire qui partage le domicile du-de la titulaire du droit;
+e) les parents, lorsque le-la titulaire du droit est mineur-e ou en première
 formation;
-e) les enfants mineurs ou en première formation.
-
 FO 2005 No 19
 1)
 RSN 101
+2)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
 1
 
 831.4
+f) les enfants mineurs ou en première formation.
 2
 
 Le Conseil d'Etat détermine les autres personnes composant l'unité
