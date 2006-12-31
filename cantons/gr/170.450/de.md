@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49709/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -159,7 +159,7 @@ Sparbeiträge
 
 17,0
 
-50–54
+50-54
 
 19,0
 
@@ -336,7 +336,7 @@ Art.
 
 16
 
-Waisenrenten / Kinderrenten
+Waisenrenten/ Kinderrenten
 1. Allgemeines
 
 1 Die Kinder von verstorbenen Versicherten haben Anspruch auf Waisenrenten. Pflegekinder erhalten diese nur, wenn
@@ -624,50 +624,8 @@ Die in Artikel 8 Absatz 2 erwähnten Umwandlungssätze werden durch die Verwaltu
 bis 2009 schrittweise, jeweils auf Beginn eines Jahres, an die technischen Grundlagen angepasst.
 Art.
 
-30
+30 7
 
-Anpassung Personalrecht
-
-In Abweichung zu den Artikeln 33 und 34 der Verordnung über das Arbeitsverhältnis der Mitarbeitenden des Kantons
-Graubünden (Personalverordnung, PV) vom 27. September 1989 7 wird was folgt geregelt:
-Art. 33
-
-Lohnzahlung während Krankheit
-
-1 Während nachgewiesener Arbeitsunfähigkeit zufolge Krankheit wird der Lohn in der Regel bis 24 Monate
-
-ausgerichtet, wenn das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate
-eingegangen worden ist.
-2 Die Regierung
-
-a)
-
-kann die Lohnzahlung nach dem 12. Monat der Arbeitsunfähigkeit auf 90 Prozent reduzieren;
-
-b)
-
-entscheidet über die Weiterführung der internen oder den Abschluss einer externen KrankentaggeldVersicherung und über die Aufteilung der Prämien;
-
-c)
-
-regelt die Lohnzahlung während Erholungsurlauben;
-
-d)
-
-regelt die Lohnzahlung während selbstverschuldeter Arbeitsunfähigkeit.
-
-3 Der Beitritt zur Krankentaggeld-Versicherung ist obligatorisch.
-
-Art. 34
-
-Lohnzahlung während der Schwangerschaft und nach der Niederkunft
-
-1 Während der Zeit, für die der Arbeitgeber eine Mutterschaftsentschädigung gemäss Bundesgesetz erhält, beträgt
-
-die Lohnzahlung 90 Prozent.
-2 Die zwei Wochen vor dem prognostizierten Geburtstermin können als bezahlten Schwangerschaftsurlaub bezogen
-
-werden.
 Art.
 
 31
@@ -685,7 +643,7 @@ GRP 2005/2006, 128
 
 2
 
-110.100
+BR 110.100
 
 3
 
@@ -706,7 +664,7 @@ KA 2001, 413
 
 7
 
-BR 170.400
+Aufgehoben gemäss Art. 71, Ziff. 4 Personalgesetz; BR 170.400; am 1. Januar 2007 in Kraft getreten.
 
 8
 

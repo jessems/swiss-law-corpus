@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "rm"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49709/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49712/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Commembranza
 
 Gruppa da las persunas assicuradas
 
-1 En la cassa ston vegnir assicuradas ed assicurads obligatoriamain:
+1 En la cassa ston vegnir assicuradas ed assicurads obligatoricamain:
 
 a)
 
@@ -69,9 +69,9 @@ e)
 las selviculturas ed ils selviculturs da revier che lavuran per vischnancas grischunas u per autras corporaziuns da
 dretg public, fin a la finanziaziun restanta.
 
-2 Dretgiras districtualas e purtaders da scolina renconuschids dal chantun pon assicurar facultativamain lur
+2 Dretgiras districtualas sco er instituziuns ch'èn responsablas per la scolina e ch'èn renconuschidas dal chantun pon
 
-collavuraturas e lur collavuraturs tar la cassa.
+assicurar facultativamain lur collavuraturas e lur collavuraturs tar la cassa.
 3 Autras collavuraturas ed auters collavuraturs da corporaziuns da dretg public sco er collavuraturas e collavuraturs
 
 d'instituziuns da dretg privat che adempleschan oravant tut incumbensas publicas po la cumissiun administrativa recepir
@@ -91,7 +91,7 @@ quel mument che la prolungaziun è vegnida concludida;
 
 b)
 
-collavuraturas e collavuraturs che lavuran en plazza accessoria e ch'èn gia assicurads obligatoriamain per
+collavuraturas e collavuraturs che lavuran en plazza accessorica e ch'èn gia assicurads obligatoricamain per
 in'activitad da gudogn principala u che han in'activitad da gudogn independenta en la professiun principala;
 
 c)
@@ -161,7 +161,7 @@ contribuziuns da spargn
 
 17,0
 
-50-54
+50–54
 
 19,0
 
@@ -202,7 +202,7 @@ tariffas da conversiun tenor la basa tecnica renconuschida.
 
 las prestaziuns conassicuradas vegnan reducidas correspundentamain. La quota dal chapital giavischada u ina
 revocaziun sto vegnir dumandada almain in onn avant la vegliadetgna da pensiunament. Dumondas da persunas
-maridadas basegnan il consentiment en scrit dal conjugal.
+maridadas basegnan il consentiment en scrit da la conjugala u dal conjugal.
 Art.
 
 9
@@ -212,13 +212,13 @@ Prestaziuns d'invaliditad
 
 1 Il dretg d'ina renta d'invaliditad han persunas ch'èn invalidas per almain 40 pertschient en il senn da l'assicuranza
 
-federala d'invaliditad (AI) e che eran assicuradas tar la cassa il mument che l'incapacitad da lavurar ha cumenzà, la
-quala ha chaschunà l'invaliditad.
+federala d'invaliditad (AI) e che eran assicuradas tar la cassa il mument che l'incapacitad da lavurar, la quala ha
+chaschunà l'invaliditad, ha cumenzà.
 2 La renta d'invaliditad annuala importa – temporarmain fin a la cumplenida dal 65avel onn da vegliadetgna – 60
 
 pertschient dal salari assicurà. Suenter vegn ella remplazzada da la renta da vegliadetgna. Durant la durada da
 l'invaliditad vegn augmentà vinavant il dabun da spargn cun il tschains e senza ch'i stoppian vegnir pajadas las
-contribuziuns fin a la cumplenida dal 65avel onn da vegliadetgna.
+contribuziuns, e quai fin a la cumplenida dal 65avel onn da vegliadetgna.
 3 Persunas parzialmain invalidas han il dretg d'ina prestaziun che correspunda a lur grad d'invaliditad, sche lur grad
 
 d'invaliditad importa almain 40 pertschient.
@@ -242,12 +242,12 @@ Art.
 Renta per conjugals
 1. en general
 
-1 En cas da mort da la persuna assicurada ha il conjugal survivent il dretg d'ina renta per conjugals, sch'el è – il mument
+1 En cas da mort da la persuna assicurada ha la conugala surviventa u il conjugal survivent il dretg d'ina renta per
 
-da la mort:
+conjugals, sch'ella u sch'el è – il mument da la mort:
 a)
 
-responsabel per il mantegniment d'in u da plirs uffants; u
+responsabla respectivamain responsabel per il mantegniment d'in u da plirs uffants; u
 
 b)
 
@@ -255,11 +255,11 @@ ha cumplenì il 40avel onn da vegliadetgna e sche la lètg ha durà almain tschi
 
 c)
 
-è almain mez invalid.
+è almain mez invalida respectivamain invalid.
 
-2 Sch'il conjugal survivent n'ademplescha naginas da questas premissas, exista in dretg d'ina indemnisaziun unica en
+2 Sche la conjugala surviventa u sch'il conjugal survivent n'ademplescha naginas da questas premissas, exista in dretg
 
-l'autezza dal traidubel import annual da la renta per conjugals.
+d'ina indemnisaziun unica en l'autezza dal traidubel import annual da la renta per conjugals.
 Art.
 
 12
@@ -272,36 +272,39 @@ conjugals 60 pertschient da la renta d'invaliditad assicurada. Ella vegn pajada 
 cumplenì il 65avel onn da vegliadetgna. Suenter importa ella 60 pertschient da la renta da vegliadetgna assicurada.
 2 Per calcular la renta da vegliadetgna assicurada vegn il dabun da spargn da la persuna morta augmentà vinavant cun il
 
-tschains senza ch'i stoppian vegnir pajadas las contribuziuns fin a la cumplenida dal 65avel onn da vegliadetgna.
+tschains senza ch'i stoppian vegnir pajadas las contribuziuns, e quai fin a la cumplenida dal 65avel onn da vegliadetgna.
 3 En cas da mort d'ina titulara u d'in titular d'ina renta da vegliadetgna importa la renta per conjugals 60 pertschient da la
 
 renta da vegliadetgna currenta.
-4 Sch'il conjugal è per passa 10 onns pli giuven che la persuna assicurada morta, vegn la renta per conjugals reducida
+4 Sche la conjugala u sch'il conjugal è per passa 10 onns pli giuvna respectivamain pli giuven che la persuna assicurada
 
-per 2 pertschient da ses import per mintga onn cumplain che surpassa la differenza da 10 onns.
+morta, vegn la renta per conjugals reducida per 2 pertschient da ses import per mintga onn cumplain che surpassa la
+differenza da 10 onns.
 Art.
 
 13
 
 Prestaziuns a la partenaria divorziada u al partenari divorzià
 
-1 Sche la lètg ha dura almain 10 onns, ha il conjugal divorzià il medem dretg sco il conjugal vaiv.
-2 Las prestaziuns na dastgan betg surpassar il donn da proveditur ch'il conjugal divorzià ha subì tras la mort da la
+1 Sche la lètg ha dura almain 10 onns, ha la conjugala divorziada respectivamain il conjugal divorzià il medem dretg sco
 
-persuna assicurada. Prestaziuns d'assicuranza d'auters purtaders d'assicuranzas en il senn da l'artitgel 18 vegnan er
-resguardadas.
+la conjugala vaiva respectivamain sco il conjugal vaiv.
+2 Las prestaziuns na dastgan betg surpassar il donn da proveditura u da proveditur che la conjugala divorziada u ch'il
+
+conjugal divorzià ha subì tras la mort da la persuna assicurada. Prestaziuns d'assicuranza d'autras assicuranzas en il
+senn da l'artitgel 18 vegnan er resguardadas.
 Art.
 
 14
 
 Renta per la partenaria da vita u per il partenari da vita
 
-1 La partenaria da vita surviventa u il partenari da vita survivent ha ils medems dretgs sco il conjugal vaiv, sche las
+1 La partenaria da vita surviventa u il partenari da vita survivent ha ils medems dretgs sco la conjugala vaiva u sco il
 
-suandantas premissas èn ademplidas en moda cumulativa:
+conjugal vaiv, sche las suandantas premissas èn ademplidas en moda cumulativa:
 a)
 
-domadus partenaris n'èn betg maridads ed i n'exista nagina relaziun da parentella tranter els;
+omadus partenaris n'èn betg maridads ed i n'exista naginas relaziuns da parentella tranter els;
 
 b)
 
@@ -314,9 +317,9 @@ la persuna assicurada morta sto avair sustegnì considerablamain la partenaria d
 
 d)
 
-la decleranza concernent il sustegn vicendaivel è vegnida inoltrada en scrit e cumprovadamain durant la vita da
+la decleranza concernent il sustegn vicendaivel è vegnida inoltrada en scrit e cumprovadamain durant la vita dad
+omadus partenaris.
 
-domadus partenaris.
 2 Per benefiziar ina partenaria u in partenari da la medema schlattaina sto il partenadi esser registrà.
 3 La renta per la partenaria u per il partenari importa 75 pertschient da la renta per conjugals. Prestaziuns per
 
@@ -336,7 +339,7 @@ partenari da vita
 
 scadenza dal pajament dal salari tenor il contract da lavur u da las prestaziuns da vegliadetgna u d'invaliditad da la
 cassa e scada cun la mort u cun la maridaglia.
-2 Sch'il dretg scada pervi d'ina maridaglia, exista in dretg d'ina indemnisaziun unica en l'autezza da l'import annual da la
+2 Sch'il dretg scada pervia d'ina maridaglia, exista in dretg d'ina indemnisaziun unica en l'autezza da l'import annual da la
 
 renta per conjugals respectivamain da la renta per la partenaria da vita u per il partenari da vita.
 Art.
@@ -363,10 +366,10 @@ Art.
 
 2. cumenzament e fin dal dretg
 
-1 Il dretg d'ina renta per orfens cumenza suenter la scadenza dal pajament dal salari tenor il contract da lavur u da las
+1 Il dretg d'ina renta per orfens cumenza suenter la scadenza dal pajament dal salari tenor il contract da lavur ubain da
 
-prestaziuns da vegliadetgna u d'invaliditad da la cassa. El scada cun la mort da l'orfna u da l'orfen, cun l'adopziun u cun
-la cumplenida dal 18avel onn da vegliadetgna.
+las prestaziuns da vegliadetgna u d'invaliditad da la cassa. El scada cun la mort da l'orfna u da l'orfen, cun l'adopziun u
+cun la cumplenida dal 18avel onn da vegliadetgna.
 2 Orfnas, orfens ed uffants en scolaziun sco er orfnas, orfens ed uffants ch'èn invalids per almain dus terzs survegnan
 
 questa renta fin a la cumplenida dal 25avel onn da vegliadetgna.
@@ -380,7 +383,7 @@ Imputaziun d'autras prestaziuns d'assicuranza
 
 a)
 
-da la AVS, da la AI, da l'assicuranza obligatoria cunter accidents (AA), da l'assicuranza militara (AMil),
+da la AVS, da la AI, da l'assicuranza obligatorica cunter accidents (AA), da l'assicuranza militara (AMil),
 d'assicuranzas socialas da l'exteriur,
 
 b)
@@ -389,22 +392,22 @@ d'ina autra assicuranza, per la quala patrunas e patruns pajan cumplainamain u p
 
 c)
 
-da la responsabladad da las patrunas u dals patruns u da terzas persunas,
+da la responsabladad da las patrunas u dals patruns ubain da terzas persunas,
 
 vegnan reducidas las prestaziuns da la cassa uschia, che tut ils pajaments cuntanschan ensemen maximalmain 100
 pertschient dal salari brut per l'invaliditad u per la vegliadetgna e maximalmain 80 pertschient dal salari brut per las
 surviventas e per ils survivents.
 2 A persunas che retschaivan prestaziuns d'invaliditad vegnan messas a quint las entradas da gudogn e las entradas
 
-substitutivas che vegnan cuntanschidas vinavant u che pon pretendablamain vegnir cuntanschidas.
+substitutivas che vegnan cuntanschidas vinavant u che pon pretendiblamain vegnir cuntanschidas.
 3 Prestaziuns da vegliadetgna vegnan reducidas mo, sch'ellas crodan ensemen cun prestaziuns chaschunadas
 
 d'accidents.
 4 Sco salari brut vala l'ultim salari annual cun ils supplements socials, il qual è vegnì adattà a la chareschia.
+
 5 Prestaziuns da satisfacziun, indemnisaziuns a persunas dependentas d'agid ed indemnisaziuns d'integritad na vegnan
 
 betg messas a quint.
-
 Art.
 
 19
@@ -415,9 +418,9 @@ Perdita dal dretg da prestaziuns da l'assicuranza
 
 retira u refusescha ina prestaziun, perquai che la persuna cun dretg d'ina prestaziun ha chaschunà la mort u l'invaliditad
 tras greva culpa u sch'ella s'oppona ad ina mesira d'integraziun.
-2 Ella na cumpensescha betg refusas u reducziuns da prestaziuns da la AA u da la AMil, sche l'invaliditad u la mort è
+2 Ella na cumpensescha betg refusas u reducziuns da prestaziuns da la AA u da la AMil, sche l'invaliditad u sche la mort
 
-vegnida chaschunada culpaivlamain.
+è vegnida chaschunada culpaivlamain.
 Art.
 
 20
@@ -452,8 +455,8 @@ medem mument da la cassa.
 
 4 Suenter che la finanziaziun restanta è succedida, sa drizzan ils dretgs proporziunals da meds libers, da retenziuns e da
 
-reservas da fluctuaziun sco er l'imputaziun da deficits tecnics d'assicuranza tenor ils princips da l'artitgel 27 g e h OPP
-2 4.
+reservas da fluctuaziun sco er l'imputaziun da deficits tecnics d'assicuranza tenor ils princips dals artitgels 27g e 27h
+OPP 2 4 .
 5 La cumissiun administrativa relascha in reglament per far ina liquidaziun parziala.
 
 V.
@@ -500,7 +503,7 @@ la banca chantunala grischuna
 3 Las vischnancas e la banca chantunala grischuna han in dretg da proposta.
 4 Per l'elecziun da las tschintg represchentantas respectivamain dals tschintg represchentants dal persunal exista
 
-obligatoriamain il suandant dretg da proposta:
+obligatoricamain il suandant dretg da proposta:
 a)
 
 associaziuns da persunal dal persunal chantunal
@@ -623,7 +626,7 @@ Art.
 
 Possess actual
 
-1 Las rentas fundamentalas resultadas tenor il dretg vertent na vegnan betg midadas.
+1 Las rentas fundamentalas ch'èn resultadas tenor il dretg vertent na vegnan betg midadas.
 2 Cun las bunificaziuns supplementaras per mantegnair il possess actual, las qualas eran vegnidas introducidas il 1. da
 
 schaner 2001 6 a chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun, vegn cuntinuà.
@@ -634,47 +637,10 @@ Art.
 Adattaziun da tariffas da conversiun
 
 La cumissiun administrativa adatta las tariffas da conversiun menziunadas en l'artitgel 8 alinea 2 ils onns 2006 fin 2009
-
 pass per pass a la basa tecnica, e quai mintgamai per il cumenzament da l'onn.
 Art.
 
-30
-
-Adattaziun dal dretg da persunal
-
-En divergenza tar ils artitgels 33 e 34 da l'ordinaziun davart la relaziun da lavur da las collavuraturas e dals collavuraturs
-dal chantun Grischun (ordinaziun dal persunal, OP) dals 27 da settember 1989 7 vegn reglà quai che suonda:
-Art. 33 Pajament dal salari en cas da malsogna
-1 Durant ina inabilitad da lavurar cumprovada pervi da malsogna vegn pajà il salari per regla durant 24 mais, sche la
-
-relaziun da lavur ha durà dapli che trais mais u sch'ella è vegnida surpigliada per dapli che trais mais.
-2 La regenza:
-
-a)
-
-po reducir il pajament dal salari a 90 pertschient suenter il 12avel mais da l'incapacitad da lavurar;
-
-b)
-
-decida davart la cuntinuaziun da l'assicuranza interna da diaria per persunas malsaunas u davart la
-conclusiun d'ina assicuranza externa da diaria per persunas malsaunas e davart la repartiziun da las
-premias;
-
-c)
-
-regla il pajament dal salari durant congedis da recreaziun;
-
-d)
-
-regla il pajament dal salari durant l'inabilitad da lavurar per atgna culpa.
-
-3 La participaziun a l'assicuranza da diaria per persunas malsaunas è obligatoria.
-
-Art. 34 Pajament dal salari durant la gravidanza e suenter la pagliola
-1 Durant il temp che la patruna u ch'il patrun survegn ina indemnisaziun en cas d'ina maternitad tenor la lescha
-
-federala, importa il pajament dal salari 90 pertschient.
-2 Las duas emnas avant il termin da naschientscha prognostitgà pon vegnir retratgas sco congedi da gravidanza pajà.
+30 7
 
 Art.
 
@@ -714,7 +680,7 @@ collecziun uffiziala da leschas, FUC 2001, 413
 
 7
 
-DG 170.400
+abolì tenor l'art. 71 cifra 4 da la lescha dal persunal, DG 170.400; entrà en vigur il 1. da schaner 2007
 
 8
 

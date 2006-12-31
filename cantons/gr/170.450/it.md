@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Kantonale Pensionskasse Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/49709/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49712/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -161,7 +161,7 @@ Contributi di risparmio
 
 17,0
 
-50–54
+50-54
 
 19,0
 
@@ -217,8 +217,8 @@ portato all'invalidità.
 2 La rendita d'invalidità annua ammonta, temporaneamente fino al compimento del 65° anno di età, al 60 percento dello
 
 stipendio assicurato. In seguito essa viene sostituita dalla rendita di vecchiaia. Durante il persistere dell'invalidità l'avere
-a risparmio, interessi compresi, continua ad essere alimentato, senza pagamento di contributi, fino al compimento del
 
+a risparmio, interessi compresi, continua ad essere alimentato, senza pagamento di contributi, fino al compimento del
 65° anno di età.
 3 La persona parzialmente invalida ha diritto ad una rendita corrispondente al suo grado d'invalidità, qualora il grado
 
@@ -325,9 +325,7 @@ superstiti di altre assicurazioni sociali e gli alimenti da procedure di divorzi
 4 Il diritto ad una rendita per il convivente deve essere fatto valere per iscritto entro tre mesi dalla morte della persona
 
 assicurata deceduta.
-Art.
-
-15
+Art. 15
 
 Inizio e fine del diritto alla pensione vedovile e alla rendita per il convivente
 
@@ -338,9 +336,7 @@ con il decesso o con il matrimonio.
 2 Se il diritto si estingue in seguito a matrimonio, sussiste il diritto ad un'indennità unica per un ammontare pari all'importo
 
 annuo della pensione vedovile rispettivamente della rendita per il convivente.
-Art.
-
-16
+Art. 16
 
 Rendita per orfani/rendita per figli
 1. In generale
@@ -494,9 +490,7 @@ Banca cantonale grigione
 
 a)
 
-le associazioni del personale dei collaboratori cantonali
-
-3 membri
+le associazioni del personale dei collaboratori cantonali 3 membri
 
 b)
 
@@ -630,46 +624,8 @@ Negli anni 2006-2009 la Commissione amministrativa adegua gradualmente all'inizi
 indicati nell'articolo 8 capoverso 2 alle basi tecniche.
 Art.
 
-30
+30 6
 
-Adeguamento del diritto del personale
-
-In deroga agli articoli 33 e 34 dell'ordinanza sul rapporto di lavoro dei collaboratori del Cantone dei Grigioni (Ordinanza
-sul personale, OP) del 27 settembre 1989 6 viene stabilito quanto segue:
-Art. 33
-Versamento dello stipendio in caso di malattia
-1 Per la durata della comprovata inabilità al lavoro causa malattia di regola lo stipendio viene corrisposto fino a 24
-
-mesi, se il rapporto di lavoro è durato più di tre mesi o se è stato contratto per più di tre mesi.
-2 Il Governo
-
-a)
-
-può ridurre il versamento dello stipendio al 90 percento, dopo il dodicesimo mese di inabilità al lavoro;
-
-b)
-
-decide sul mantenimento dell'assicurazione d'indennità giornaliera di malattia interna o sulla stipulazione di
-
-un'assicurazione d'indennità giornaliera di malattia esterna e sulla ripartizione dei premi;
-c)
-
-disciplina il versamento dello stipendio durante i congedi per convalescenza;
-
-d)
-
-disciplina il versamento dello stipendio in caso di inabilità al lavoro di cui il collaboratore ha colpa.
-
-3 L'adesione all'assicurazione d'indennità giornaliera di malattia è obbligatoria.
-
-Art. 34
-Versamento dello stipendio durante la gravidanza e dopo il parto
-1 Durante il periodo in cui il datore di lavoro riceve un'indennità in caso di maternità secondo la legge federale, il
-
-versamento dello stipendio ammonta al 90 percento.
-2 Per le due settimane prima del termine previsto per il parto la collaboratrice può beneficiare di un congedo di
-
-gravidanza pagato.
 Art.
 
 31
@@ -699,8 +655,8 @@ RS 831.40
 5
 
 Cfr. la modifica dell'ordinanza d'esecuzione sulla previdenza professionale del 1° dicembre 1993, art. 45 nella
-Collezione ufficiale delle leggi cantonali, FUC 2001, 413
 
+Collezione ufficiale delle leggi cantonali, FUC 2001, 413
 6
 
-CSC 170.400
+Abrogazione giusta art. 71 n. 4 della legge sul personale, CSC 170.400; entrata in vigore il 1° gen. 2007
