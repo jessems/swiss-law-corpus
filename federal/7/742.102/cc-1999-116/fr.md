@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordonnance du 25 novembre 1998 sur les émoluments pour les transports publics (OEmol-TP)"
 short: "OEmol-TP"
 lang: "fr"
-version: "2001-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20010401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20010401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,15 @@ de l’Office fédéral des transports1
 742.102
 
 (Ordonnance sur les émoluments de l’OFT, OseOFT)
-du 25 novembre 1998 (Etat le 1er mai 2001)
+du 25 novembre 1998 (Etat le 9 janvier 2007)
 
 Le Conseil fédéral suisse,
 vu l’art. 94 de la loi fédérale du 20 décembre 1957 sur les chemins de fer2 (LCdF);
 vu l’art. 56, al. 1, de la loi fédérale du 3 octobre 1975 sur la navigation intérieure3;
 vu l’art. 5, al. 3, de la loi fédérale du 25 septembre 1917 concernant la constitution
 de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises4;
-vu l'art. 21 de la loi fédérale du 18 juin 1993 sur le transport de voyageurs et les entreprises de transport par route5;
+vu l’art. 21 de la loi fédérale du 18 juin 1993 sur le transport de voyageurs et les
+entreprises de transport par route5;
 vu l’art. 48 de la loi fédérale du 7 octobre 1983 sur la protection de
 l’environnement6;
 vu l’article 4 de la loi fédérale du 4 octobre 1974 instituant des mesures destinées à
@@ -44,12 +45,9 @@ a.
 
 les émoluments requis pour les prestations de services et les décisions de
 l’autorité administrative, de concession et de surveillance, dans les domaines
-des chemins de fer, des automobiles, des trolleybus, de la navigation, des funiculaires, des téléphériques, des ascenseurs, des funiluges et des moyens de
-transport similaires;
-
-b.
-
-les émoluments requis pour les prestations de services et les décisions relatives à l’exécution des traités internationaux sur les transports routiers de personnes et de marchandises;
+des chemins de fer, des automobiles, des trolleybus, de la navigation, des
+funiculaires, des téléphériques, des ascenseurs, des funiluges et des moyens
+de transport similaires;
 
 RO 1999 754
 1
@@ -75,9 +73,13 @@ Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 
 742.102
 
-c.
-
 Chemins de fer
+
+b.
+
+les émoluments requis pour les prestations de services et les décisions relatives à l’exécution des traités internationaux sur les transports routiers de personnes et de marchandises;
+
+c.
 
 les taxes annuelles de surveillance et de régale dans les domaines énumérés à
 la let. a.
@@ -86,10 +88,12 @@ Art. 2
 
 Régime des émoluments
 
-1 Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens de l’art.
+1 Est tenu d’acquitter un émolument celui qui sollicite une prestation au sens de
 
-1. Les débours sont calculés à part, mais, en règle générale, exigés avec les émoluments.
+l’art. 1. Les débours sont calculés à part, mais, en règle générale, exigés avec les
+émoluments.
 2 Si l’émolument requis pour une prestation est à la charge de plusieurs personnes,
+
 celles-ci en répondent solidairement.
 3 Des tiers peuvent également être tenus de s’acquitter d’un émolument proportionné
 
@@ -99,8 +103,11 @@ Art. 3
 Exemption d’émoluments et de taxes10
 
 1 Les autorités et les institutions de la Confédération sont exemptes d’émoluments
+
 lorsqu’elles sollicitent une prestation en leur faveur.
-2 Les autorités des cantons et des communes sont exonérées d’émolument lorsqu’elles sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à
+2 Les autorités des cantons et des communes sont exonérées d’émolument lors-
+
+qu’elles sollicitent une prestation en leur faveur. Elles sont néanmoins soumises à
 émolument lorsqu’elles requièrent une concession ou une autorisation fédérale ou
 lorsqu’elles donnent lieu à une prestation en qualité de titulaires d’une telle concession ou autorisation.
 3 ...11
@@ -116,7 +123,6 @@ a.14 émoluments de concession ou d’autorisation: l’émolument pour l’exam
 des demandes d’octroi, de renouvellement, de modification ou de transfert
 d’une concession ou d’une autorisation, ainsi que pour l’extension des délais
 fixés dans une concession ou une autorisation;
-b.
 
 10
 11
@@ -126,34 +132,35 @@ b.
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Abrogé par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
+b.
+
+742.102
+
 émoluments de surveillance:
 1. l’émolument d’approbation de plans: l’émolument pour l’examen et
 l’approbation de plans et de modifications de plans de constructions et
 d’installations, y compris les équipements et dispositifs électriques, des
-entreprises de transport concessionnaires, de même que pour
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Abrogé par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-
-Emoluments de l’OFT
-
-742.102
-
-l’homologation d’éléments de construction, d’installations, de véhicules
-ou de parties de ceux-ci,
-2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la réception, l’octroi et la modification de l’autorisation d’exploiter des
-constructions, des installations et des véhicules, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires; de même que pour l’autorisation d’exploiter des véhicules
-transformés ou repris d’autres entreprises,
+entreprises de transport concessionnaires, de même que pour l’homologation d’éléments de construction, d’installations, de véhicules ou de
+parties de ceux-ci,
+2. l’émolument d’autorisation d’exploiter: l’émolument pour l’essai, la
+réception, l’octroi et la modification de l’autorisation d’exploiter des
+constructions, des installations et des véhicules, y compris les équipements et dispositifs électriques, des entreprises de transport concessionnaires; de même que pour l’autorisation d’exploiter des véhicules transformés ou repris d’autres entreprises,
 3. ...15
-4. 16 l’émolument pour les contrôles des véhicules: l’émolument pour les
+4.16 l’émolument pour les contrôles des véhicules: l’émolument pour les
 contrôles, contrôles subséquents et inspections, effectués régulièrement,
-de nature technique ou portant sur l’exploitation des véhicules des entreprises concessionnaires d’automobiles et de trolleybus;
+de nature technique ou portant sur l’exploitation des véhicules des
+entreprises concessionnaires d’automobiles et de trolleybus;
+
 c.17 émoluments administratifs particuliers: les autres émoluments pour les procédures administratives ainsi que pour les autres prestations de services et
-décisions dans le domaine des concessions, de l’approbation, de la surveillance ou d’autres activités administratives, notamment les réclamations
-écrites faisant suite aux anomalies constatées lors d’audits, les examens, les
+décisions dans le domaine des concessions, de l’approbation, de la surveillance ou d’autres activités administratives, notamment les réclamations écrites faisant suite aux anomalies constatées lors d’audits, les examens, les
 expertises, les enquêtes sur les accidents, les conseils d’une certaine envergure et la consultation des dossiers;
 d.18 taxe annuelle de surveillance: la taxe forfaitaire perçue chaque année pour
 les contrôles et audits de nature technique ou portant sur l’exploitation de
@@ -162,7 +169,25 @@ que pour la révision des prescriptions d’exploitation des entreprises ferrovi
 la communication de renseignements;
 e.19 la taxe de régale: la taxe pour le droit de transport octroyé, renouvelé ou
 étendu par une concession ou une autorisation.
+
+15
+16
+17
+18
+19
+
+Abrogé par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Introduite par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Introduite par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+3
+
+742.102
 Art. 5
+
+Chemins de fer
 
 Débours
 
@@ -170,28 +195,8 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 notamment:
 a.
 
-15
-16
-17
-18
-19
-20
-
 les honoraires au sens de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des
 commissions extraparlementaires20;
-
-Abrogé par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Introduite par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Introduite par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-RS 172.311
-
-3
-
-742.102
-
-Chemins de fer
 
 b.
 
@@ -219,11 +224,13 @@ Art. 6
 
 Calcul des émoluments et des taxes21
 
-1 Les émoluments sont calculés d’après les taux fixés à cet effet. S’il existe un barème, l’émolument se calcule, en principe, en fonction du temps consacré.
+1 Les émoluments sont calculés d’après les taux fixés à cet effet. S’il existe un
+
+barème, l’émolument se calcule, en principe, en fonction du temps consacré.
 2 La taxe de régale est calculée pour toute la durée de validité du droit de transport
+
 concédé, sur la base des taux annuels fixés. Pour une durée inférieure ou égale à six
 mois, il est perçu la moitié du taux annuel, pour plus de six mois, le taux entier.22
-
 Art. 7
 
 Emoluments selon le temps consacré
@@ -237,8 +244,24 @@ Supplément d’émolument
 
 Des suppléments, jusqu’à concurrence de 50 % de l’émolument, peuvent être perçus
 pour les prestations qui exigent un travail administratif extraordinaire, ou qui sont
-effectuées sur demande ou en raison d’une faute de l’assujetti, d’urgence ou en dehors des heures normales de travail.
+effectuées sur demande ou en raison d’une faute de l’assujetti, d’urgence ou en
+dehors des heures normales de travail.
+
+20
+21
+22
+
+4
+
+RS 172.311
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
 Art. 9
+
+742.102
 
 Réduction ou remise d’émoluments et de taxes23
 
@@ -249,27 +272,10 @@ d’importantes raisons le justifient ou si le travail exigé est négligeable.2
 
 concernant l’octroi, la modification ou le transfert de la concession, si elle en est à
 l’origine et qu’elle y ait un intérêt important.25
-3 En règle générale, il n’est pas perçu d’émolument pour l’approbation d’actes cantonaux, pour l’octroi de prestations financières ainsi que pour le traitement des affaires liées au personnel de la Confédération.
+3 En règle générale, il n’est pas perçu d’émolument pour l’approbation d’actes can-
 
-21
-22
-23
-24
-25
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-Emoluments de l’OFT
-
+tonaux, pour l’octroi de prestations financières ainsi que pour le traitement des affaires liées au personnel de la Confédération.
 Art. 10
-
-742.102
 
 Devis
 
@@ -277,12 +283,13 @@ Devis
 
 vraisemblablement à acquitter, ou il en obtient un devis écrit.26
 2 L’assujetti peut également être informé par écrit des émoluments, taxes et débours
+
 qu’il aura vraisemblablement à acquitter, notamment lorsqu’il sollicite pour la première fois une prestation onéreuse ou occasionnant des débours très élevés ou lorsqu’il forme une demande d’emblée dépourvue de toute chance de succès.27
 3 Ces communications sont gratuites.
 
-Perception des émoluments et des taxes28
-
 Art. 11
+
+Perception des émoluments et des taxes28
 
 1 L’office fédéral perçoit les émoluments en principe sitôt la prestation fournie.
 2 Une avance peut être exigée pour les émoluments ou taxes si elle est justifiée par
@@ -290,13 +297,41 @@ Art. 11
 des circonstances particulières, notamment lorsqu’il s’agit d’un assujetti domicilié à
 l’étranger ou en demeure pour le paiement d’émoluments ou de taxes. La prestation
 n’est pas effectuée aussi longtemps que l’avance n’a pas été versée. Les nouvelles
-demandes ne sont pas traitées aussi longtemps que les anciens émoluments de concession et d’autorisation ne sont pas payés.29
-3 La taxe annuelle de surveillance est perçue pour l’année en cours jusqu’au 30
-juin.30
-4 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre rem-
+demandes ne sont pas traitées aussi longtemps que les anciens émoluments de
+concession et d’autorisation ne sont pas payés.29
+3 La
 
-boursement.
+taxe annuelle de surveillance est perçue pour l’année en cours jusqu’au
+30 juin.30
+
+4 Les émoluments jusqu’à concurrence de 200 francs peuvent être perçus contre
+
+remboursement.
+
+23
+24
+25
+26
+27
+28
+29
+30
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+5
+
+742.102
 Art. 1231
+
+Chemins de fer
 
 Remboursement des émoluments et des taxes
 
@@ -320,31 +355,10 @@ entièrement, lorsqu’il n’est pas donné suite à la demande parce que la Co
 
 l’expiration de sa durée de validité, la taxe de régale est, sur demande, restituée de
 façon proportionnée.
-
-26
-27
-28
-29
-30
-31
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-5
-
-742.102
-
-Chemins de fer
-
 3 Aucun émolument ou taxe n’est remboursé lorsque la concession ou l’autorisation
+
 est retirée ou annulée en raison d’infraction à leurs dispositions ou aux prescriptions
 légales.
-
 Art. 1332
 
 Décision sur les émoluments et les taxes
@@ -356,12 +370,6 @@ le mode et le délai de paie-
 
 ment.
 Art. 1433
-
-Voies de droit
-
-La décision sur les émoluments et les taxes est sujette à recours dans les 30 jours à
-compter de sa notification. Les dispositions de la procédure administrative fédérale
-sont applicables.
 Art. 15
 
 Echéance
@@ -384,7 +392,27 @@ Prescription
 
 1 La créance d’émolument ou de taxe se prescrit par cinq ans dès l’échéance.
 2 La prescription est interrompue par tout acte administratif faisant valoir la créance
+
 à l’égard de l’assujetti.
+31
+32
+33
+
+34
+35
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Abrogé par le ch. II 66 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+(RO 2006 4705).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
+742.102
 
 Section 2
 
@@ -397,14 +425,6 @@ la concession unique, la concession pour les transports à câbles et la
 concession pour les transports de voyageurs au moyen de trolleybus
 
 L’émolument de base se monte pour:
-
-32
-33
-34
-35
-36
-
-6
 
 Francs
 
@@ -426,17 +446,7 @@ le transfert d’une concession
 
 500
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-Emoluments de l’OFT
-
 d.
-
-742.102
 
 la prolongation de délais fixés dans une concession
 
@@ -456,12 +466,14 @@ a.
 
 l’octroi et l’extension d’une concession
 
+2000
+
 b.
 
-le renouvellement ou la modification d’une concession ou d’une auto- 1000
-risation
+le renouvellement ou la modification d’une concession ou d’une
+autorisation
 
-2000
+1000
 
 c.
 
@@ -477,13 +489,18 @@ tarifs de lignes déjà concédées
 500
 
 L’émolument peut être calculé en fonction du temps consacré dans les cas nécessitant un travail administratif extraordinaire.
-Taxes de régale37
-
 Art. 19
+
+Taxes de régale37
 
 La taxe de régale est perçue pour l’octroi, l’extension et le renouvellement d’une
 concession ou d’une autorisation lorsque celle-ci autorise le transport régulier de
 voyageurs. Elle s’élève par année de validité de la concession ou de l’autorisation:38
+
+36
+37
+38
+
 a.
 
 pour les transports à câbles, y compris les funiculaires, à 20 francs pour une
@@ -498,6 +515,15 @@ c.
 
 pour tous les autres moyens de transport, à quatre francs pour une capacité
 de dix places assises.
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+7
+
+742.102
+
+Chemins de fer
 
 Section 3
 
@@ -510,36 +536,23 @@ Emoluments pour l’accès au réseau selon l’ordonnance du
 
 L’émolument est compris entre 800 et 3000 francs pour l’octroi de l’autorisation
 d’accéder au réseau et entre 500 et 2000 francs pour le renouvellement de cette autorisation. L’émolument pour le retrait est fixé en fonction des frais.
-
-37
-38
-39
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-RS 742.122
-
-7
-
-742.102
-
-Chemins de fer
+Art. 21
 
 Emoluments pour le certificat de sécurité selon l’OARF40
 
-Art. 21
-
 1 L’émolument pour la délivrance d’un certificat de sécurité selon l’article 7 OARF
+
 est compris entre 300 et 5000 francs. Il se calcule de manière dégressive en fonction
 de la longueur du tronçon pour lequel le certificat est demandé, ainsi que de la complexité et de l’urgence de l’examen.
 2 L’émolument pour le renouvellement du certificat de sécurité se monte à la moitié
+
 du montant demandé pour l’octroi, mais à 300 francs au moins.
 3 L’émolument pour l’annulation est calculé en fonction du temps consacré.
 
 Art. 2241
 
 Emoluments pour l’admission de conducteurs et de véhicules
-moteurs et pour la formation d'experts d'examen
+moteurs et pour la formation d’experts d’examen
 
 1 Les conducteurs de véhicules moteurs acquittent les émoluments suivants:
 Francs
@@ -566,6 +579,7 @@ modification ou renouvellement du permis
 
 émoluments pour les mesures administratives se calculent en fonction du
 temps consacré.
+
 3 Une participation équitable aux frais est demandée pour la formation d’experts
 
 d’examen organisée par l’office fédéral ou à sa demande.
@@ -577,33 +591,33 @@ Emolument d’approbation de plans
 
 500 et 30 000 francs. Il est calculé en fonction du temps consacré, du genre et de
 l’urgence de la procédure ainsi que du nombre et de la complexité des oppositions.
-2 L’émolument pour la détermination de zones réservées et d’alignements est compris entre 700 et 20 000 francs.
+2 L’émolument pour la détermination de zones réservées et d’alignements est com-
+
+pris entre 700 et 20 000 francs.
+
+39
+40
+41
+
+8
+
+RS 742.122
+RS 742.122
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
+742.102
+
 3 L’émolument d’approbation de plans peut être perçu simultanément avec celui
+
 concernant l’autorisation d’exploiter.
-4Aucune indemnité n’est allouée aux parties dans les procédures d’approbation des
+4 Aucune indemnité n’est allouée aux parties dans les procédures d’approbation des
 
 plans simplifiées et ordinaires. Font exception à cette règle les procédures ordinaires
 concernant des demandes qui nécessitent des expropriations. Dans de tels cas,
 l’indemnité est régie par l’art. 115 de la loi fédérale du 20 juin 1930 sur
 l’expropriation42.43
-
-40
-41
-42
-43
-
-8
-
-RS 742.122
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-RS 711
-Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
-des plans des installations ferroviaires (RS 742.142.1).
-
-742.102
-
-Emoluments de l’OFT
-
 Art. 2444
 
 Emolument d’autorisation d’exploiter
@@ -612,7 +626,7 @@ L’émolument d’autorisation d’exploiter est calculé en fonction du temps 
 Art. 25
 
 Emoluments pour les approbations de véhicules, d’installations
-et de dérogations aux prescriptions d'exploitation45
+et de dérogations aux prescriptions d’exploitation45
 
 1 L’émolument d’examen et d’approbation des cahiers des charges, des croquis de
 
@@ -624,8 +638,8 @@ calculé en fonction du temps investi, mais s’élève à 400 francs au moins.4
 pour l’homologation de série selon l’art. 7 de l’ordonnance du
 23 novembre 1983 sur les chemins de fer48 est calculé en fonction du temps consacré.
 4 L’émolument pour l’approbation d’une prescription d’exploitation dérogeant aux
-prescriptions générales est calculé en fonction du temps consacré.49
 
+prescriptions générales est calculé en fonction du temps consacré.49
 Art. 2650
 
 Taxe annuelle de surveillance
@@ -634,6 +648,36 @@ Taxe annuelle de surveillance
 
 pour couvrir les coûts généraux de surveillance non couverts par les recettes
 d’émolument.
+
+42
+43
+44
+45
+46
+47
+48
+49
+50
+
+RS 711
+Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
+des plans des installations ferroviaires (RS 742.142.1).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
+des plans des installations ferroviaires (RS 742.142.1).
+Abrogé par l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation des plans
+des installations ferroviaires (RS 742.142.1).
+RS 742.141.1
+Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+9
+
+742.102
+
+Chemins de fer
+
 2 La taxe est calculée en fonction de la longueur du réseau de la manière suivante:
 Longueur du réseau en km
 
@@ -650,9 +694,9 @@ par kilomètre supplémentaire
 
 2 700
 
+270 Franken
 dès
 
-270 francs
 10 km: 180 francs
 
 21–40
@@ -690,34 +734,11 @@ dès 160 km: 35 francs
 
 dès 1600 km: 23 francs
 
-44
-45
-46
-47
-48
-49
-50
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation
-des plans des installations ferroviaires (RS 742.142.1).
-Abrogé par l’art. 10 ch. 2 de l’O du 2 fév. 2000 sur la procédure d’approbation des plans
-des installations ferroviaires (RS 742.142.1).
-RS 742.141.1
-Introduit par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-
-9
-
-742.102
-
-Chemins de fer
-
 3 La taxe minimale s’élève à 1800 francs et peut être réduite jusqu’à 600 francs si
 
 elle est disproportionnée par rapport au travail nécessité pour la surveillance.
 4 Les communautés d’exploitation collaborant de manière soutenue dans le secteur
+
 opérationnel acquittent la taxe complète pour le chemin de fer au plus long réseau, et
 50 % de la taxe pour chaque autre chemin de fer. Les groupes d’entreprises qui ont
 une direction commune acquittent la taxe complète pour le chemin de fer au plus
@@ -728,8 +749,11 @@ Section 4
 Automobiles
 
 Art. 27
-L’émolument pour le contrôle des véhicules qu’une entreprise titulaire d’une conFrancs
-cession utilise pour le transport public, s’élève pour:
+L’émolument pour le contrôle des véhicules qu’une entreprise titulaire d’une concession utilise pour le transport public, s’élève pour:
+Francs
+
+10
+
 a.
 
 une voiture automobile légère, un minibus:
@@ -738,7 +762,7 @@ une voiture automobile légère, un minibus:
 
 b.
 
-un autobus:
+une voiture automobile légère, un minibus:
 
 140
 
@@ -759,6 +783,10 @@ e.
 une remorque pour le transport de marchandises:
 
 70
+
+742.102
+
+Emoluments de l'OFT
 
 Art. 27a51
 
@@ -807,25 +835,14 @@ Art. 2952
 Emolument d’autorisation d’exploiter
 
 L’émolument est calculé en fonction du temps consacré.
-51
-52
-
-10
-
-Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-Emoluments de l’OFT
-
 Art. 30
-
-742.102
 
 Emolument de contrôle
 
 1 L’émolument du contrôle des véhicules, sans le contrôle des dispositifs électriques,
 
 s’élève pour:
+
 Francs
 
 a.
@@ -869,6 +886,20 @@ une remorque pour le transport de personnes:
 
 3 ...53
 
+51
+52
+53
+
+Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Abrogé par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+11
+
+742.102
+
+Chemins de fer
+
 Section 6
 
 Navigation
@@ -879,7 +910,9 @@ Emoluments d’approbation de plans pour la navigation
 
 1 L’émolument d’approbation de plans est compris entre 500 et 30 000 francs.
 2 Pour les bateaux neufs ou transformés, l’émolument pour l’approbation de plans et
+
 la délivrance des autorisations d’exploiter se calcule comme suit:
+
 Francs
 
 a.
@@ -912,41 +945,28 @@ délivrance de l’autorisation d’exploiter
 
 250
 
-3 L’émolument pour l’approbation des plans de transformation, la réception des travaux de transformation et les révisions se calcule en fonction du temps consacré.
-4 L’émolument pour l’annulation d’une autorisation d’exploiter se calcule en fonction du temps consacré.
+3 L’émolument pour l’approbation des plans de transformation, la réception des
 
+travaux de transformation et les révisions se calcule en fonction du temps consacré.
+4 L’émolument pour l’annulation d’une autorisation d’exploiter se calcule en fonc-
+
+tion du temps consacré.
 Art. 3255
 
 Emoluments d’autorisation d’exploiter
 
 L’émolument pour l’autorisation d’exploiter des chantiers navals et des installations
 de débarquement se calcule en fonction du temps consacré.
-
-53
-54
-55
-
-Abrogé par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-
-11
-
-742.102
-
 Art. 3356
-
-Chemins de fer
 
 Taxe annuelle de surveillance
 
-1 La taxe annuelle
+1 La taxe annuelle de surveillance comprend une taxe de base et un supplément. Elle
 
-de surveillance comprend une taxe de base et un supplément.
-Elle s’élève à 500 francs au moins.
+s’élève à 500 francs au moins.
 2 La taxe de base s’élève à 400 francs par bateau, à 600 francs par bac-autos et le
-supplément par passager admis à 1 franc.
 
+supplément par passager admis à 1 franc.
 Art. 34
 
 Emoluments administratifs particuliers
@@ -955,28 +975,41 @@ Emoluments administratifs particuliers
 
 mesures administratives à l’encontre des conducteurs de bateau se calculent en
 fonction du temps consacré.
-2 Pour
-
-les vérifications de la production des moteurs de bateau homologués,
+2 Pour les vérifications de la production des moteurs de bateau homologués,
 l’émolument se calcule en fonction du temps consacré.
 
+54
+55
+56
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
+742.102
+
 3 L’émolument pour la procédure de constatation des bateaux de sport, des bateaux
+
 de sport inachevés ou des éléments de construction non conformes aux prescriptions
 se calcule en fonction du temps consacré.57
 
-Section 7
+Section 758
 
-Téléphériques, funiculaires, ascenseurs et funiluges
+Installations à câbles
 
 Art. 35
-1 L’émolument d’approbation de plans est compris entre 500 et 30 000 francs.
-2 L’émolument d’autorisation d’exploiter se calcule en fonction du temps
-consacré.58
-3 La taxe annuelle de surveillance est calculée par section. Elle s’élève à 700 francs
-pour la première section d’une société. Elle se réduit de 50 francs pour chaque section supplémentaire, jusqu’à concurrence d’un montant minimal de 350 francs par
-section pour la huitième section et toutes celles qui la suivent.59
-4 Par section au sens de l’al. 3, on entend la plus petite partie d’une installation de
-transport à câbles qui peut être exploitée de manière autonome du point de vue technique.
+L’OFT perçoit, dans le domaine des installations à câbles, des émoluments en fonction du temps consacré pour:
+a.
+
+les décisions;
+
+b.
+
+les prestations.
 
 Section 8
 
@@ -984,28 +1017,17 @@ Autres moyens de transport
 
 Art. 36
 1 Des émoluments sont également perçus pour les prestations relatives aux moyens
+
 de transport qui nécessitent une concession ou une autorisation de la Confédération
-et qui ne sont pas expressément mentionnés dans le champ d’application de la pré56
-57
-58
-59
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-Emoluments de l’OFT
-
-742.102
-
-sente ordonnance. Cela concerne en particulier les gyrobus, les véhicules à chenilles
+et qui ne sont pas expressément mentionnés dans le champ d’application de la présente ordonnance. Cela concerne en particulier les gyrobus, les véhicules à chenilles
 ou les installations de transport similaires aux funiculaires, téléphériques, ascenseurs
 et funiluges, mues ou portées par câbles.
-2 Pour les émoluments, les dispositions correspondantes de l’ordonnance sont appliquées par analogie suivant le type de concession ou d’autorisation.
-3 Dans des cas particuliers, le montant de l’émolument peut être réduit de façon proportionnée.
+2 Pour les émoluments, les dispositions correspondantes de l’ordonnance sont appli-
+
+quées par analogie suivant le type de concession ou d’autorisation.
+3 Dans des cas particuliers, le montant de l’émolument peut être réduit de façon pro-
+
+portionnée.
 
 Section 9
 
@@ -1013,18 +1035,33 @@ Emoluments administratifs particuliers
 
 Art. 37
 
-Autorisations de transport ou autres droits de transport découlant des
-traités internationaux
+Autorisations de transport ou autres droits de transport découlant
+des traités internationaux
 
-1 En matière d’exécution de traités internationaux sur les transports routiers internationaux de personnes et de marchandises, des émoluments sont perçus pour l’octroi,
-la modification et le contrôle des autorisations ou des autres droits de transport.
+1 En matière d’exécution de traités internationaux sur les transports routiers inter-
+
+nationaux de personnes et de marchandises, des émoluments sont perçus pour
+l’octroi, la modification et le contrôle des autorisations ou des autres droits de transport.
 2 Les émoluments sont calculés en fonction de la durée de validité et de l’étendue
+
 territoriale de l’autorisation ou des autres droits de transport ainsi que du nombre de
+57
+58
+
+Introduit par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon l’art. 71 ch. 1 de l’O du 21 déc. 2006 sur les installations à câbles
+(RS 743.011).
+
+13
+
+742.102
+
+Chemins de fer
+
 courses qui peuvent être effectuées. L’émolument concernant une autorisation ou un
 autre droit de transport pour une course aller et retour s’élève à 70 francs au plus,
 celui pour un nombre illimité de courses pendant une année civile ne dépasse pas
 1000 francs.
-
 Art. 38
 
 Cahiers de courses
@@ -1046,9 +1083,9 @@ Protection de l’environnement
 ciales prévues par la législation fédérale sur la protection de l’environnement, est
 compris entre 500 et 10 000 francs.
 2 Si une prestation spéciale relative à des nuisances à l’environnement causées par la
+
 construction et l’exploitation d’une entreprise de transport est effectuée sur requête
 d’un tiers, l’émolument est perçu comme suit:
-
 a.
 
 en cas d’atteintes inadmissibles, l’émolument est à la charge de l’entreprise
@@ -1058,13 +1095,7 @@ b.
 
 en cas d’atteintes admissibles, l’émolument est à la charge du requérant.
 
-13
-
-742.102
-
 Art. 41
-
-Chemins de fer
 
 Approbations
 
@@ -1072,21 +1103,38 @@ Approbations
 
 compris entre 100 et 2000 francs
 2 L’émolument pour l’approbation selon l’art. 6, al. 2, de l’ordonnance du 26 juin
-1991 sur la procédure d’approbation des projets d’installations à courant fort60 est
-compris entre 100 et 2000 francs.
 
-Art. 4261
+1991 sur la procédure d’approbation des projets d’installations à courant fort59 est
+compris entre 100 et 2000 francs.
+Art. 4260
 
 Contrôle des comptes
 
 Pour le contrôle et l’approbation des comptes et des bilans selon l’art. 70 LCdF, les
 émoluments se calculent en fonction du temps consacré.
-Art. 4362
 
-Litiges selon l'art. 40 LCdF
+59
+
+60
+
+14
+
+[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch.
+3, 1999 704 ch. II 19 754 annexe ch. 2. RO 2000 734]. Voir actuellement l’O du
+2 fév. 2000 sur la procédure d’approbation des plans des installations électriques
+(RS 734.25).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+
+Emoluments de l'OFT
+
+Art. 4361
+
+742.102
+
+Litiges selon l’art. 40 LCdF
 
 Dans les litiges visés à l’art. 40 LCdF, les frais et l’obligation de verser des indemnités sont régis par l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative63.
+procédure administrative62.
 Art. 44
 
 Voies de raccordement
@@ -1096,58 +1144,58 @@ Voies de raccordement
 dû par le raccordé pour l’octroi de l’accord concernant le plan
 d’affectation ou l’autorisation de construire des voies de raccordement est compris
 entre 300 et 5000 francs.
-2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’approbation des
-prescriptions de service est compris entre 300 et 5000 francs.
 
-Art. 4564
+2 L’émolument pour la délivrance de l’autorisation d’exploiter et l’approbation des
+
+prescriptions de service est compris entre 300 et 5000 francs.
+Art. 4563
 Art. 46
 
 Constitution de gages et liquidation forcée des entreprises de
 chemins de fer, de trolleybus et de navigation soumises à concession
 
 1 Pour l’autorisation de constituer un gage et son inscription au registre des gages, il
+
 est perçu un émolument compris entre 200 et 5000 francs. Lors de l’extension d’une
 ligne déjà grevée, l’émolument n’est perçu qu’en fonction de la fraction qui correspond au nouveau tronçon par rapport à la longueur totale de la ligne mise en gage.
-2 Pour le timbrage des titres, il est perçu un émolument compris entre 200 et 1500
-francs.
+2 Pour
 
-60
+le timbrage des titres, il est perçu un émolument compris entre 200 et
+1500 francs.
+
+3 Pour toute nouvelle inscription au registre des gages, notamment pour un changement de rang, de créancier ou de la nature de la créance, en cas de conversion des
+titres ou de radiation du gage, il est perçu un émolument compris entre 200 et
+5000 francs.
+4 Pour des extraits du registre des gages, des légalisations et des prestations analo-
+
+gues, il est perçu un émolument compris entre 100 et 300 francs.
+Art. 4764
+
+Audits, expertises, études et conseils d’une certaine envergure
+
+Pour les réclamations écrites faisant suite aux anomalies constatées lors d’audits, les
+expertises, les études et les conseils d’une certaine envergure, les émoluments sont
+perçus en fonction du temps consacré. L’ampleur et l’importance de la prestation, les
+connaissances nécessaires, ainsi que l’intérêt, les avantages, le montant déjà versé au
+titre de la taxe annuelle de surveillance et la situation financière de l’assujetti sont
+aussi pris en considération.
 
 61
 62
 63
 64
 
-14
-
-[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
-ch. 3, 1999 704 ch. II 19 754 annexe ch. 2. RO 2000 734]. Voir actuellement l’O du
-2 fév. 2000 sur la procédure d’approbation des plans des installations électriques
-(RS 734.25).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
-Nouvelle teneur selon le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 RS 172.041.0
-Abrogé par le ch. I de l'O du 16 mars 2001 (RO 2001 1081).
+Abrogé par le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
+Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
 
-Emoluments de l’OFT
+15
 
 742.102
-
-3 Pour toute nouvelle inscription au registre des gages, notamment pour un changement de rang, de créancier ou de la nature de la créance, en cas de conversion des
-titres ou de radiation du gage, il est perçu un émolument compris entre 200 et 5000
-francs.
-4 Pour des extraits du registre des gages, des légalisations et des prestations analogues, il est perçu un émolument compris entre 100 et 300 francs.
-
-Art. 4765
-
-Audits, expertises, études et conseils d’une certaine envergure
-
-Pour les réclamations écrites faisant suite aux anomalies constatées lors d’audits, les
-expertises, les études et les conseils d’une certaine envergure, les émoluments sont
-perçus en fonction du temps consacré. L’ampleur et l’importance de la prestation,
-les connaissances nécessaires, ainsi que l’intérêt, les avantages, le montant déjà versé au titre de la taxe annuelle de surveillance et la situation financière de l’assujetti
-sont aussi pris en considération.
 Art. 48
+
+Chemins de fer
 
 Fixation d’un délai en cas d’inobservation de prescriptions
 et d’injonctions
@@ -1186,76 +1234,78 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-65
+16
 
-Nouvelle teneur selon le ch. I de l’O du 16 mars 2001 (RO 2001 1081).
-
-15
+Emoluments de l'OFT
 
 742.102
-
-Chemins de fer
-
 Annexe
 
 Abrogation et modification du droit en vigueur
-1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT66 est abrogée.
-2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort67 est modifiée comme suit:
+1. L’ordonnance du 1er juillet 1987 sur les émoluments de l’OFT65
+est abrogée.
+2. L’ordonnance du 26 juin 1991 sur la procédure d’approbation des
+projets d’installations à courant fort66 est modifiée comme suit:
 Art. 32, let. a
 ...
-3. Le règlement du 11 janvier 1918 concernant l’organisation et la tenue du registre
-des gages sur les entreprises de chemins de fer et de navigation68 est modifié comme
-suit:
+
+3. Le règlement du 11 janvier 1918 concernant l’organisation et
+la tenue du registre des gages sur les entreprises de chemins de fer et
+de navigation67 est modifié comme suit:
 Art. 18
 ...
-4. L’ordonnance du 8 novembre 1978 sur l’octroi de concessions aux téléphériques69 est modifiée comme suit:
+
+4. L’ordonnance du 8 novembre 1978 sur l’octroi de concessions aux
+téléphériques68 est modifiée comme suit:
 Art. 14
 ...
-5. L’ordonnance du 10 mars 1986 sur les installations de transport à câbles70:
-Art. 5, al. 4
-...
 
+65
 66
 67
 68
-69
-70
 
-16
-
-[RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art.
-55 al. 3]
-[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe
-ch. 3, 1999 704 ch. II 19. RO 2000 734]
+[RO 1987 1052, 1992 573 art. 25 al. 3, 1993 1375 art. 7 2599, 1996 146 ch. I 3 470 art. 55
+al. 3]
+[RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4,
+1998 54 annexe ch. 3, 1999 704 ch. II 19. RO 2000 734]
 RS 742.211.1. La modification mentionnée ci-dessous est insérée dans ledit règlement.
-RS 743.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 743.12. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Emoluments de l’OFT
-
-742.102
-
-6. L’ordonnance du 6 juillet 1951 sur les trolleybus71 est modifiée comme suit:
-Dbis.
-...
-Art. 25a
-...
-7. L’ordonnance du 13 décembre 1993 sur les prescriptions relatives aux gaz
-d’échappement des moteurs de bateaux dans les eaux suisses72 est modifiée comme
-suit:
-14.2
-...
-
-71
-72
-
-RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 747.201.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+[RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50,
+1999 704 ch. II 25 754 annexe ch. 4. RO 2007 39 art. 70 let. b]
 
 17
 
 742.102
 
+Chemins de fer
+
+5. L’ordonnance du 10 mars 1986 sur les installations de transport
+à câbles69:
+Art. 5, al. 4
+...
+
+6. L’ordonnance du 6 juillet 1951 sur les trolleybus70 est modifiée
+comme suit:
+Dbis.
+...
+Art. 25a
+...
+
+7. L’ordonnance du 13 décembre 1993 sur les prescriptions relatives
+aux gaz d’échappement des moteurs de bateaux dans les eaux suisses71
+est modifiée comme suit:
+14.2
+...
+
+69
+
+70
+71
+
 18
 
-Chemins de fer
+[RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6, 1999
+754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957. RO 2007 39 art. 70
+let. a]
+RS 744.211. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+RS 747.201.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
