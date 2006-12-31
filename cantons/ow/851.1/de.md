@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/65228/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "pdf"
 ---
@@ -29,7 +29,6 @@ Organisation und Zuständigkeit
 
 Kanton und Einwohnergemeinden arbeiten beim Vollzug der Aufgaben aus
 dem KVG zusammen.
-
 2
 
 Soweit eine Aufgabe in diesem Gesetz nicht ausdrücklich
@@ -41,19 +40,23 @@ den
 
 Die Einwohnergemeinden sind für den Vollzug der Versicherungspflicht
 zuständig. Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der Krankenversicherung.
-Art. 2
+Art. 24
 
-Anspruch und Finanzierung der Prämienverbilligung4
+Anspruch auf Prämienverbilligung und Finanzierung
 
 1
 
 Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen
 Durchschnittsprämien der obligatorischen Krankenpflegegrundversicherung
-7,0 Prozent des anrechenbaren Einkommens übersteigen.5
-
+7,25 Prozent des anrechenbaren Einkommens übersteigen.
 2
+Bei Kindern und jungen Erwachsenen in Ausbildung mit einem
+anrechenbaren Einkommen bis Fr. 50 000.– darf die Prämienverbilligung
+50 Prozent der kantonalen Durchschnittsprämie nicht unterschreiten
+(Mindestanspruch).
+3
 
-Die Leistung nach Art. 66 Abs. 4 KVG6 wird vom Kanton getragen.7
+Die Leistung nach Art. 66 Abs. 4 KVG5 wird vom Kanton getragen.
 
 II. Versicherungspflicht
 Art. 3
@@ -61,11 +64,9 @@ Art. 3
 Auskunftspflicht der Versicherungspflichtigen
 
 1
-
 Versicherungspflichtige Personen haben der Einwohnergemeinde ihres
 Wohnortes jederzeit Auskunft zu geben, bei welchem Versicherer sie
 versichert sind.
-
 2
 
 Diese Auskunftspflicht gilt auch für die gesetzlichen Vertreter und bei
@@ -92,17 +93,14 @@ Zuständige Gerichtsbehörden
 Kantonales Versicherungsgericht im Regelungsbereich der obligatorischen
 Krankenpflegeversicherung und der freiwilligen Taggeldversicherung ist das
 Verwaltungsgericht.
-
 2
 
-Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG8
+Für Streitigkeiten aus Zusatzversicherungen gemäss Art. 12 Abs. 2 KVG6
 sind die Zivilgerichte zuständig. Es kommt das beschleunigte Verfahren zur
 Anwendung.
 3
-
 Das Schiedsgericht ist gemäss Art. 64 Abs. 3 des Gesetzes über die
-Gerichtsorganisation9 und Art. 89 Abs. 4 KVG10 zusammenzusetzen.
-
+Gerichtsorganisation7 und Art. 89 Abs. 4 KVG8 zusammenzusetzen.
 4
 
 Der Rechtsschutz bei der Prämienverbilligung richtet sich nach kantonalem
@@ -115,8 +113,8 @@ Strafen
 
 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
 Gesetzes oder der Vollzugsverordnung sowie darauf abgestützte
-Verfügungen werden mit Haft oder Busse bestraft. Strafbar macht sich
-insbesondere, wer:
+Verfügungen werden mit Busse bestraft. Strafbar macht sich insbesondere,
+wer:9
 a. Auskunfts-, Mitwirkungs- und Meldepflichten verletzt,
 b. Leistungen durch unwahre oder unrichtige Angaben erwirkt.
 
@@ -132,7 +130,7 @@ Art. 8
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.11 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.10 Es unterliegt
 dem fakultativen Referendum.
 
 1
@@ -141,36 +139,35 @@ dem fakultativen Referendum.
 3
 4
 5
-6
-7
 
-LB XXV, 182; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit
-1. Januar 2000 (LB XXV, 406), Nachtrag vom 26. Januar 2001, in Kraft seit 1. Januar
-2001 (ABl 2001, 119), das Gesetz über die Aufgabenteilung zwischen Kanton und
+LB XXV, 182; geändert durch Nachtrag vom 16. Dezember 1999, in Kraft seit 1. Januar
+2000 (LB XXV, 406), Nachtrag vom 26. Januar 2001, in Kraft seit 1. Januar 2001
+(ABl 2001, 119), das Gesetz über die Aufgabenteilung zwischen Kanton und
 Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
 (ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), Nachtrag
 vom 21. Februar 2003, in Kraft rückwirkend seit 1. Januar 2003 (ABl 2003, 219),
-Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1523), und
+Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar 2004 (ABl 2003, 1523),
 Nachtrag vom 28. Januar 2005, in Kraft rückwirkend seit 1. Januar 2005 (ABl 2005,
-162)
+162), das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit
+1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), und Nachtrag vom 26. Januar 2007,
+in Kraft rückwirkend seit 1. Januar 2007 (ABl 2007, 137)
 SR 832.10
 GDB 101
-Geändert durch Nachtrag vom 16. Dezember 1999
-Geändert durch Nachtrag vom 28. Januar 2005
+Fassung gemäss Nachtrag vom 26. Januar 2007
 SR 832.10
-Geändert durch Art. 9 des Gesetzes über die Aufgabenteilung zwischen Kanton und
-Gemeinden (Finanzpaket) vom 20. September 2001
 
 Einführungsgesetz zum Krankenversicherungsgesetz
 
+6
+7
 8
 9
 10
-11
+
+851.1
 
 SR 832.10
 GDB 134.1
 SR 832.10
+Einleitungssatz geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 15.)
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
-
-851.1
