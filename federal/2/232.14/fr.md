@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Loi fédérale du 25 juin 1954 sur les brevets d'invention (Loi sur les brevets, LBI)"
 short: "LBI"
 lang: "fr"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20050301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20050301-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les brevets d’invention
 232.14
 
 (Loi sur les brevets, LBI)1
-du 25 juin 1954 (Etat le 15 février 2005)
+du 25 juin 1954 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64 et 64bis de la constitution2,3
@@ -50,8 +50,8 @@ Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1e
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 122 et 123 de
 la Constitution du 18 avril 1999 (RS 101).
 3
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors, en
-vigueur depuis le 1er janv. 2001 (RS 272).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
 4
 FF 1950 I 933
 5
@@ -251,33 +251,14 @@ nouvelle de
 substances
 connues
 
-16
-17
-18
-19
-
-4
-
 Les substances ou compositions qui, en tant que telles, sont comprises
 dans l’état de la technique ou font l’objet d’un droit antérieur, mais ne
 répondent pas à ces conditions quant à leur utilisation pour la mise en
 oeuvre d’une méthode de traitement chirurgical ou thérapeutique ou
 d’une méthode de diagnostic (art. 2, let. b), sont réputées nouvelles
 dans la mesure où elles ne sont destinées qu’à une telle utilisation.
-
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-RS 0.945.11
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-
-Brevets d’invention - LF
-
-232.14
-
 Art. 8
+
 F. Effets du
 brevet
 
@@ -287,6 +268,29 @@ professionnellement.
 2 Outre l’emploi et l’exécution de l’invention, l’utilisation comprend
 
 notamment la mise en vente, la vente, la mise en circulation et l’importation à ces fins.20
+
+16
+17
+18
+19
+20
+
+4
+
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+RS 0.945.11
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
+
+Brevets d’invention - LF
+
+232.14
+
 3 Si l’invention se rapporte à un procédé, les effets du brevet s’éten-
 
 dent aux produits directs du procédé.
@@ -330,23 +334,6 @@ demande de brevet ou du brevet auxquels se réfère la mention.
 2 Celui qui accuse des tiers de porter atteinte à ses droits ou qui les met
 
 en garde d’y porter atteinte devra, sur demande, donner le même renseignement.
-
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
-Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-5
-
-232.14
-
-Propriété industrielle
-
 Art. 1323
 J. Domicile
 à l’étranger
@@ -358,6 +345,23 @@ représente devant les autorités administratives et devant le juge.
 2 Les dispositions réglant l’exercice de la profession d’avocat sont
 
 réservées.
+
+21
+22
+23
+
+Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis
+le 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+
+5
+
+232.14
+
+Propriété industrielle
+
 Art. 14
 K. Durée du
 brevet
@@ -388,24 +392,36 @@ lorsqu’une annuité échue n’est pas payée en temps utile.26
 Art. 1628
 L. Réserve
 
-23
-24
-25
-26
-27
-28
-29
-
-6
-
 Les ressortissants suisses requérants ou titulaires de brevet peuvent
 invoquer les dispositions du texte, liant la Suisse, de la convention de
 Paris du 20 mars 1883 pour la protection de la propriété industrielle29,
 lorsque ces dispositions sont plus favorables que celles de la présente
 loi.
 
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis
-le 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Chapitre 2: Droit de priorité
+Art. 17
+A. Conditions et
+effets de la
+priorité30
+
+24
+25
+26
+27
+28
+29
+30
+31
+
+6
+
+1 Lorsqu’une invention est l’objet d’un dépôt régulier d’une demande
+
+de brevet d’invention, de modèle d’utilité ou de certificat d’inventeur,
+et que ce dépôt a lieu ou produit ses effets dans l’un des pays parties à
+la convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle31 autre que la Suisse, il donne naissance à un droit
+de priorité conformément à l’art. 4 de la convention. Ce droit peut être
+
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
@@ -415,23 +431,14 @@ Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 RS 0.232.01/.04
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+RS 0.232.01/.04
 
 Brevets d’invention - LF
 
 232.14
 
-Chapitre 2: Droit de priorité
-Art. 17
-A. Conditions et
-effets de la
-priorité30
-
-1 Lorsqu’une invention est l’objet d’un dépôt régulier d’une demande
-
-de brevet d’invention, de modèle d’utilité ou de certificat d’inventeur,
-et que ce dépôt a lieu ou produit ses effets dans l’un des pays parties à
-1a convention de Paris du 20 mars 1883 pour la protection de la propriété industrielle31 autre que la Suisse, il donne naissance à un droit
-de priorité conformément à l’art. 4 de la convention. Ce droit peut être
 revendiqué en Suisse pour la même invention dans les douze mois à
 dater du premier dépôt.32
 1bis Le premier dépôt dans un pays qui accorde la réciprocité à la
@@ -453,44 +460,11 @@ revendiquer le
 droit de
 priorité36
 
-30
-31
-32
-33
-34
-35
-36
-37
-38
-
 1 ...37
 2 Peut revendiquer le droit de priorité le premier déposant ou celui qui
 
 a acquis le droit appartenant au premier déposant de présenter une
 demande de brevet en Suisse pour la même invention.38
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-RS 0.232.01/.04
-Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 2879 2887; FF 1993 III 666).
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 2879 2887: FF 1993 III 666).
-Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-7
-
-232.14
-
-Propriété industrielle
-
 3 Si le premier dépôt, le dépôt en Suisse ou les deux ont été faits par
 
 une personne qui n’avait pas droit à la délivrance du brevet, l’ayant
@@ -504,6 +478,40 @@ une déclaration et un document de priorité.
 2 Le droit à la priorité s’éteint si les délais et les formalités fixés dans
 
 l’ordonnance ne sont pas observés.
+
+32
+33
+34
+35
+36
+37
+38
+39
+40
+
+Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 2879 2887; FF 1993 III 666).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 2879 2887: FF 1993 III 666).
+Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997: FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+
+7
+
+232.14
+
+Propriété industrielle
+
 Art. 20
 D. Fardeau de la
 preuve en cas de
@@ -527,28 +535,6 @@ la mesure où l’étendue de la protection conférée par les deux brevets
 est la même.
 Art. 21 à 2343
 
-39
-40
-41
-42
-43
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 2879 2887: FF 1993 III 666).
-Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
-
-232.14
-
-Brevets d’invention - LF
-
 Chapitre 3: Modifications touchant à l’existence du brevet
 Art. 2444
 A. Renonciation
@@ -569,15 +555,33 @@ une ou plusieurs revendications qui en dépendent ou
 
 c.
 
-de limiter une revendication indépendante d’une autre
-manière; dans ce cas, la revendication limitée doit se rapporter
-à la même invention et définir une forme d’exécution qui est
+de limiter une revendication indépendante d’une autre manière; dans ce cas, la revendication limitée doit se rapporter à
+la même invention et définir une forme d’exécution qui est
 prévue dans le fascicule du brevet publié et dans la version de
 la demande de brevet qui a déterminé sa date de dépôt.
 
 2 Une requête formulée conformément à la let. c ne pourra être admise
 qu’une fois pour le même brevet et ne sera plus recevable au terme de
 quatre ans à compter de la délivrance du brevet.
+
+41
+42
+43
+44
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 2879 2887: FF 1993 III 666).
+Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+
+Brevets d’invention - LF
+
+232.14
 
 Art. 2545
 II. Constitution
@@ -597,21 +601,6 @@ recevront comme date de dépôt celle du brevet initial.
 l’Institut impartit au titulaire du brevet un délai pour demander la
 constitution de nouveaux brevets conformément à l’al. 2; passé ce
 délai, une telle requête ne sera plus admise.
-
-44
-45
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-9
-
-232.14
-
-Propriété industrielle
-
 Art. 26
 B. Action en
 nullité
@@ -630,6 +619,38 @@ de brevet dans la version qui a déterminé sa date de dépôt;
 6.52 lorsque le titulaire du brevet n’est ni l’inventeur, ni son ayant
 cause et qu’il n’avait pas droit non plus, à un autre titre, à la
 délivrance du brevet.
+
+45
+46
+47
+48
+49
+50
+51
+52
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+
+9
+
+232.14
+
+Propriété industrielle
+
 2 Lorsqu’un brevet a été délivré avec reconnaissance d’une priorité et
 
 que la demande de brevet dont la priorité est revendiquée n’a pas
@@ -648,37 +669,6 @@ lité, le juge limitera le brevet en conséquence.
 nouvelle qu’il entend donner à la revendication; il pourra en outre
 demander l’avis de l’Institut.
 3 L’art. 25 est applicable par analogie.
-
-46
-47
-48
-49
-50
-51
-52
-53
-
-10
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-Brevets d’invention - LF
-
-232.14
 
 Art. 28
 III. Qualité pour
@@ -709,6 +699,23 @@ dans l’intervalle à des tiers tombent; ceux-ci auront toutefois droit à
 l’octroi d’une licence non exclusive lorsqu’ils auront déjà, de bonne
 foi, utilisé l’invention professionnellement en Suisse ou s’ils ont fait
 des préparatifs particuliers à cette fin.55
+
+53
+54
+55
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
+Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 5 oct. 2001 sur les designs,
+en vigueur depuis le 1er juillet 2002 (RS 232.12).
+
+Brevets d’invention - LF
+
+232.14
+
 4 Toutes demandes en dommages-intérêts sont réservées.
 5 Les dispositions correspondantes de l’art. 40b sont applicables.56
 
@@ -722,25 +729,6 @@ tes les revendications, le juge ordonne la cession de la demande de
 brevet ou du brevet, en éliminant les revendications pour lesquelles le
 demandeur n’a pas établi son droit.57
 2 En ce cas, l’art. 25 est applicable par analogie.
-
-54
-55
-56
-57
-
-Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
-Nouvelle teneur selon le ch. II 4 de l’annexe à la loi du 5 oct. 2001 sur les designs,
-en vigueur depuis le 1er juillet 2002 (RS 232.12).
-Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
-(RO 1995 2606 2609; FF 1994 IV 995)
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-
-11
-
-232.14
-
-Propriété industrielle
 
 Art. 31
 III. Délai pour
@@ -779,6 +767,28 @@ cependant, de façon indépendante, disposer de sa part et intenter
 action pour violation du brevet.
 2bis Le transfert de la demande de brevet et du brevet qui découle d’un
 acte juridique n’est valable que sous la forme écrite.60
+
+56
+57
+58
+59
+60
+
+Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
+(RO 1995 2606 2609; FF 1994 IV 995)
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Selon la nouvelle terminologie «Fascicule du brevet».
+RS 711
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+
+11
+
+232.14
+
+Propriété industrielle
+
 3 Le transfert du brevet s’opère indépendamment de son inscription au
 
 registre des brevets; à défaut d’inscription, les actions prévues par la
@@ -791,25 +801,9 @@ Art. 34
 D. Octroi de
 licences
 
-58
-59
-60
-
-12
-
 1 Le requérant ou le titulaire du brevet peuvent autoriser des tiers à
 
 utiliser l’invention (octroi de licences).
-
-Selon la nouvelle terminologie «Fascicule du brevet».
-RS 711
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-
-Brevets d’invention - LF
-
-232.14
-
 2 Lorsque la demande de brevet ou le brevet appartiennent à plusieurs,
 
 une licence ne peut être accordée sans le consentement de tous les
@@ -839,12 +833,26 @@ Art. 3662
 B. Inventions
 dépendantes
 
+61
+62
+
+12
+
 1 Si l’invention faisant l’objet d’un brevet ne peut être utilisée sans
 
 violer un brevet antérieur, le titulaire du brevet plus récent a droit à
 l’octroi d’une licence non exclusive dans la mesure nécessaire à l’exploitation de son invention, lorsque cette invention, par rapport à celle
-qui fait l’objet du premier brevet, présente un progrès technique
-important d’un intérêt économique considérable.
+
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
+
+Brevets d’invention - LF
+
+232.14
+
+qui fait l’objet du premier brevet, présente un progrès technique important d’un intérêt économique considérable.
 2 La licence pour l’utilisation de l’invention faisant l’objet du premier
 
 brevet ne peut être cédée que conjointement avec le second brevet.
@@ -852,21 +860,6 @@ brevet ne peut être cédée que conjointement avec le second brevet.
 
 dition que le titulaire du second brevet lui accorde à son tour une
 licence pour l’utilisation de son
-
-61
-62
-
-Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
-1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
-
-13
-
-232.14
-
-Propriété industrielle
-
 Art. 37
 C. Exploitation
 de l’invention en
@@ -907,18 +900,10 @@ déjà à compter de la délivrance du brevet, l’action en déchéance faute
 d’exploitation de l’invention dans le pays, cette action sera admise en
 lieu et place de l’action en octroi de licence aux conditions énoncées à
 l’art. 37 pour l’octroi de la licence.66
-Art. 39
-III. Exceptions
-
 63
 64
 65
 66
-
-14
-
-Le Conseil fédéral peut déclarer les art. 37 et 38 inapplicables à
-l’égard des ressortissants des pays qui accordent la réciprocité.
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
@@ -928,11 +913,19 @@ Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-Brevets d’invention - LF
+13
 
 232.14
 
+Propriété industrielle
+
+Art. 39
+III. Exceptions
+
+Le Conseil fédéral peut déclarer les art. 37 et 38 inapplicables à
+l’égard des ressortissants des pays qui accordent la réciprocité.
 Art. 40
+
 D. Licence dans
 l’intérêt public
 
@@ -978,17 +971,13 @@ marché intérieur.
 
 ces qui ont justifié son octroi cessent d’exister et qu’il soit vraisemblable qu’elles ne se reproduiront pas. La protection adéquate des intérêts
 légitimes de l’ayant droit est réservée.
-6 Le titulaire du brevet a droit à une rémunération adéquate. Celle-ci
-
-sera déterminée compte tenu du cas d’espèce et de la valeur économique de la licence.
-7 Le juge décide de l’octroi et du retrait de la licence, de l’étendue et
-
-de la durée de celle-ci et de la rémunération à verser.
 
 67
 68
 69
 70
+
+14
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -998,11 +987,16 @@ Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juill
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
 (RO 1995 2606 2609; FF 1994 IV 995)
 
-15
+Brevets d’invention - LF
 
 232.14
 
-Propriété industrielle
+6 Le titulaire du brevet a droit à une rémunération adéquate. Celle-ci
+
+sera déterminée compte tenu du cas d’espèce et de la valeur économique de la licence.
+7 Le juge décide de l’octroi et du retrait de la licence, de l’étendue et
+
+de la durée de celle-ci et de la rémunération à verser.
 
 Chapitre 6: Taxes71
 Art. 4172
@@ -1018,19 +1012,13 @@ la procédure
 
 1 Lorsque le requérant ou le titulaire du brevet n’a pas observé un délai
 
-prescrit par la législation ou imparti par l’Institut, il peut déposer
-auprès de cet Institut une requête écrite de poursuite de la procédure.
+prescrit par la législation ou impartit par l’Institut, il peut déposer
+auprès de cet Institut une requête de poursuite de la procédure.77
 2 Il doit présenter cette requête dans les deux mois à compter du
 
 moment où il a eu connaissance de l’inobservation du délai, mais au
 plus tard dans les six mois à compter de l’expiration du délai non
 observé. En outre, pendant ces délais, il doit exécuter intégralement
-l’acte omis, compléter s’il y a lieu la demande de brevet et payer la
-taxe de poursuite de la procédure.
-3 L’admission de la requête de poursuite de la procédure a pour effet
-
-de rétablir la situation qui eût résulté de l’accomplissement de l’acte
-en temps utile. L’art. 48 est réservé.
 
 71
 72
@@ -1039,8 +1027,7 @@ en temps utile. L’art. 48 est réservé.
 74
 75
 76
-
-16
+77
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -1054,11 +1041,21 @@ Anciennement avant l’art. 47. Nouvelle teneur selon le ch. I de la LF du 3 fé
 en vigueur depuis le 1er sept. 1995 (RO 1995 2879 2887; FF 1993 III 666).
 Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887: FF 1993 III 666).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+15
 
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
 
+l’acte omis, compléter s’il y a lieu la demande de brevet et payer la
+taxe de poursuite de la procédure.
+3 L’admission de la requête de poursuite de la procédure a pour effet
+
+de rétablir la situation qui eût résulté de l’accomplissement de l’acte
+en temps utile. L’art. 48 est réservé.
 4 La poursuite de la procédure est exclue lorsque les délais suivants
 
 n’ont pas été observés:
@@ -1107,7 +1104,7 @@ exclut la poursuite de la procédure.
 Art. 47
 B Réintégration
 en l’état
-antérieur77
+antérieur78
 
 1 Lorsque le requérant ou le titulaire du brevet rendent vraisemblable
 
@@ -1126,33 +1123,32 @@ omis devait être accompli; en même temps, l’acte omis doit être exécuté.
 
 eût résulté de l’accomplissement de l’acte en temps utile; l’art. 48 est
 réservé.
+78
 
-77
+16
 
 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887; FF 1993 III 666).
 
-17
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 Art. 48
 1 Le brevet ne peut pas être opposé à celui qui, durant les périodes
 C. Réserve en
-faveur des tiers78
+faveur des tiers79
 
 indiquées ci-après, a de bonne foi utilisé l’invention professionnellement en Suisse ou y a fait à cette fin des préparatifs spéciaux:
 a.
 
 entre le dernier jour du délai prévu pour le paiement d’une
-annuité (...79) et le jour où a été présentée une requête de poursuite de la procédure (art. 46a) ou une demande de réintégration (art. 47);
+annuité (...80) et le jour où a été présentée une requête de poursuite de la procédure (art. 46a) ou une demande de réintégration (art. 47);
 
 b.
 
 entre le dernier jour du délai de priorité (art. 17, al. 1) et le
-jour où la demande de brevet a été déposée.80
+jour où la demande de brevet a été déposée.81
 
 2 Le droit ainsi acquis par un tiers est régi par l’art. 35, al. 2.
 3 Celui qui revendique un droit fondé sur l’al. 1, let. a, versera au
@@ -1176,11 +1172,9 @@ demande de brevet auprès de l’Institut.
 
 2 La demande doit contenir:
 
-78
 79
 80
-
-18
+81
 
 a.
 
@@ -1201,9 +1195,11 @@ tâches de l’Institut fédéral de la Propriété intellectuelle (RS 172.010.3
 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887; FF 1993 III 666).
 
+17
+
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
 
 d.
 
@@ -1211,20 +1207,20 @@ les dessins auxquels se réfèrent la description ou les revendications;
 
 e.
 
-un abrégé.81
+un abrégé.82
 
-3 ...82
+3 ...83
 
 Art. 50
 B. Exposé
-de l’invention83
+de l’invention84
 
 1 L’invention doit être exposée, dans la demande de brevet, de façon
 
-telle qu’un homme de métier puisse l’exécuter.84
-2 ...85
+telle qu’un homme de métier puisse l’exécuter.85
+2 ...86
 
-Art. 5186
+Art. 5187
 C. Revendications
 I. Portée
 
@@ -1234,7 +1230,7 @@ I. Portée
 par le brevet.
 3 La description et les dessins servent à interpréter les revendications.
 
-Art. 5287
+Art. 5288
 II. Revendications indépendantes
 
 1 Chaque revendication indépendante ne pourra définir qu’une seule
@@ -1262,13 +1258,15 @@ l’utilisation d’un produit.
 qu’elles définissent une pluralité d’inventions liées entre elles de telle
 sorte qu’elles ne forment qu’un seul concept inventif général.
 
-81
 82
 83
 84
 85
 86
 87
+88
+
+18
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -1284,18 +1282,16 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-19
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Art. 53 et 5488
-Art. 5589
+Art. 53 et 5489
+Art. 5590
 III. Revendications dépendantes
 
 Les formes spéciales d’exécution de l’invention définie par une revendication indépendante peuvent faire l’objet de revendications dépendantes.
-Art. 55b90
+Art. 55b91
 
 D. Abrégé
 
@@ -1307,11 +1303,11 @@ I. En général
 
 1 Sera considéré comme date de dépôt le jour où la dernière des pièces
 
-exigées par l’art. 49, al. 2, let. a à d, aura été déposée.91
+exigées par l’art. 49, al. 2, let. a à d, aura été déposée.92
 2 Pour les envois postaux le moment déterminant sera celui où ils
 
-auront été remis à La Poste Suisse à l’adresse de l’Institut.92
-Art. 5793
+auront été remis à La Poste Suisse à l’adresse de l’Institut.93
+Art. 5794
 II. En cas de
 scission de la
 demande
@@ -1339,14 +1335,12 @@ demande antérieure dans sa version initiale.
 demande antérieure, mais pas au-delà de celui d’une version ultérieure, la demande scindée recevra comme date de dépôt le jour où
 cette version a été déposée.
 
-88
 89
 90
 91
 92
 93
-
-20
+94
 
 Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
@@ -1360,46 +1354,47 @@ de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-Brevets d’invention - LF
+19
 
 232.14
+
+Propriété industrielle
 
 Art. 58
 III. En cas de
 modification des
 pièces
-techniques94
+techniques95
 
 1 Tant que la procédure d’examen n’a pas pris fin, le requérant peut
 
-modifier les pièces techniques.95
+modifier les pièces techniques.96
 2 Est considéré comme date de dépôt le jour où ont été déposées des
 
 pièces dans lesquelles l’invention revendiquée est exposée, lorsque
 l’objet de la demande modifiée va au-delà du contenu des pièces initialement déposées; en pareil cas, la date de dépôt initiale perd tout
-effet légal.96
-3 ...97
+effet légal.97
+3 ...98
 
 Chapitre 2: Examen de la demande de brevet
 Art. 59
 A. Objet de
-l’examen98
+l’examen99
 
 1 Si l’objet d’une demande de brevet n’est pas ou n’est que partielle-
 
 ment conforme aux art. 1, 1a et 2, l’Institut en informe le requérant en
-lui en indiquant les raisons et lui impartit un délai pour répondre.99
+lui en indiquant les raisons et lui impartit un délai pour répondre.100
 2 Si la demande de brevet ne répond pas à d’autres prescriptions de la
 
 présente loi ou de l’ordonnance, l’Institut impartit au requérant un
-délai pour en corriger les défauts.100
-3 ...101
+délai pour en corriger les défauts.101
+3 ...102
 4 L’Institut n’examine pas si l’invention est nouvelle ni si elle découle
 
-d’une manière évidente de l’état de la technique.102
-5 et 6 ...103
+d’une manière évidente de l’état de la technique.103
+5 et 6 ...104
 
-94
 95
 96
 97
@@ -1409,6 +1404,9 @@ d’une manière évidente de l’état de la technique.102
 101
 102
 103
+104
+
+20
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -1428,20 +1426,18 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
 
-21
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Art. 59a104
+Art. 59a105
 B. Fin de
 l’examen
 
 1 Si les conditions de la délivrance du brevet sont remplies, l’Institut
 
 communique au requérant que la procédure d’examen a pris fin.
-2 ...105
+2 ...106
 3 L’Institut rejette la demande si:
 
 a.
@@ -1450,10 +1446,10 @@ elle n’est pas retirée, bien qu’un brevet ne puisse pas être délivré pou
 
 b.
 
-les défauts signalés conformément à l’art.59, al. 2 ne sont pas
+les défauts signalés conformément à l’art. 59, al. 2 ne sont pas
 corrigés.
 
-Art. 59b106
+Art. 59b107
 C. Ajournement
 de la délivrance
 
@@ -1465,29 +1461,23 @@ la procédure d’examen a pris fin (art. 59a, al. 1).
 
 public exige que l’invention soit tenue secrète. Le Conseil fédéral fixe
 les conditions de la prolongation et en règle la procédure.
-Art. 59c107
-D. Voies de
-recours
+Art. 59c108
 
-Les décisions de l’Institut en matière de brevets peuvent faire l’objet
-d’un recours devant la commission de recours en matière de propriété
-intellectuelle (commission de recours).
-Art. 59d108
+D. ...
 
+Art. 59d109
 E. Réserve de
 l’examen
 préalable
 
-104
 105
 106
 107
-
 108
 
-22
+109
 
-Les dispositions des art.59, 59a et 59b ne sont pas applicables aux
+Les dispositions des art. 59, 59a et 59b ne sont pas applicables aux
 demandes soumises à l’examen préalable (art. 87 ss).
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
@@ -1496,27 +1486,29 @@ Abrogé par le ch. 4 de l’annexe à la LF du 24 mars 1995 sur le statut et les
 l’Institut fédéral de la Propriété intellectuelle (RS 172.010.31).
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle
-teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis 1er janv. 1994
-(RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Abrogé par
+le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec
+effet au 1er janv. 2007 (RS 173.32).
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
+21
+
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
 
 Chapitre 3:
 Registre des brevets; publications faites par l’Institut;
-communication électronique avec les autorités109
+communication électronique avec les autorités110
 Art. 60
 A. Registre des
 brevets
 
-1 L’Institut délivre le brevet en l’inscrivant au registre des brevets.110
+1 L’Institut délivre le brevet en l’inscrivant au registre des brevets.111
 1bis Le registre des brevets contient notamment les indications suivantes: le numéro du brevet, les symboles de la classification, le titre de
 l’invention, la date de dépôt, les nom et domicile du titulaire du brevet
-et, le cas échéant, les indications de priorité, les nom et domicile d’affaires du mandataire, le nom de l’inventeur.111
+et, le cas échéant, les indications de priorité, les nom et domicile d’affaires du mandataire, le nom de l’inventeur.112
 2 Il y inscrit en outre toutes les modifications concernant l’existence
 
 du brevet ou le droit au brevet.
@@ -1532,10 +1524,18 @@ brevet et les
 brevets
 enregistrés
 
-1 L’Institut publie:112
+110
+111
+112
+113
+114
 
-1.113 l’enregistrement du brevet au registre des brevets, avec les
-indications mentionnées à l’art.60, al.1bis;
+22
+
+1 L’Institut publie:113
+
+1.114 l’enregistrement du brevet au registre des brevets, avec les
+indications mentionnées à l’art. 60, al. 1bis;
 2.
 
 la radiation du brevet au registre des brevets;
@@ -1544,16 +1544,6 @@ la radiation du brevet au registre des brevets;
 
 les modifications inscrites au registre, concernant l’existence
 du brevet et le droit au brevet.
-
-2 Lorsqu’il s’agit de demandes de brevet soumises à l’examen préala-
-
-ble (art. 87 et s.), l’Institut publie en outre:
-
-109
-110
-111
-112
-113
 
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 19 déc. 2003 sur la signature
 électronique, en vigueur depuis le 1er janv. 2005 (RS 943.03).
@@ -1566,12 +1556,13 @@ Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-23
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
+2 Lorsqu’il s’agit de demandes de brevet soumises à l’examen préala-
+
+ble (art. 87 ss), l’Institut publie en outre:
 1.
 
 la demande de brevet avec les indications mentionnées à
@@ -1579,16 +1570,16 @@ l’art. 99, al. 1;
 
 2.
 
-le retrait ou le rejet de la demande de brevet déjà publiée.114
+le retrait ou le rejet de la demande de brevet déjà publiée.115
 
-3 L’Institut détermine l’organe de publication.115
+3 L’Institut détermine l’organe de publication.116
 
 Art. 62
 II. Ajournement
 de la publication
 
 Lorsque la Confédération acquiert des droits sur un brevet, la publication de l’inscription faite au registre peut, à la demande du département compétent, être renvoyée pour un temps indéterminé.
-Art. 63116
+Art. 63117
 
 III. Fascicule du
 brevet
@@ -1597,18 +1588,18 @@ préalable
 
 1 L’Institut fait paraître un fascicule pour chaque brevet délivré sans
 
-examen préalable (art. 87 et s.).
+examen préalable (art. 87 ss).
 2 Le fascicule contient la description, les revendications, l’abrégé et, le
 
 cas échéant, les dessins, ainsi que les indications inscrites dans le
 registre (art. 60 al. 1bis.)
-Art. 63a117
+Art. 63a118
 b. Avec examen
 préalable
 
 1 Lorsqu’il s’agit de demandes de brevet soumises à l’examen préala-
 
-ble (art. 87 et s.), l’Institut fait paraître un fascicule pour chaque
+ble (art. 87 ss), l’Institut fait paraître un fascicule pour chaque
 demande de brevet publiée et un fascicule pour chaque brevet délivré.
 2 Ces
 
@@ -1623,39 +1614,39 @@ cule de la demande, il peut être limité aux indications concernant le
 brevet (art. 60, al. 1bis) et renvoyer simplement au fascicule de la
 demande.
 
-114
+115
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-115 Introduit par le ch. I de la LF du 9 oct. 1998 (RO 1999 1363; FF 1998 1346). Nouvelle
+116 Introduit par le ch. I de la LF du 9 oct. 1998 (RO 1999 1363; FF 1998 1346). Nouvelle
 teneur selon le ch. II 4 de l’annexe à la loi du 5 oct. 2001 sur les designs, en vigueur
 depuis le 1er juillet 2002 (RS 232.12).
-116 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+117 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-117 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+118 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-24
+23
 
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
 
 Art. 64
 C. Document du
 brevet
 
-1 Dès que l’exposé d’invention118 est prêt à être publié, l’Institut établit le document du brevet119.
+1 Dès que l’exposé d’invention119 est prêt à être publié, l’Institut établit le document du brevet120.
 2 Ce document se compose de l’attestation que les conditions requises
 
 par la loi pour obtenir le brevet ont été remplies, et d’un exemplaire de
-l’exposé d’invention120.
+l’exposé d’invention121.
 Art. 65
 D. Conservation
 du dossier
 
 L’Institut conserve le dossier du brevet, en original ou en copie, jusqu’à l’expiration de cinq ans à compter de la déchéance du brevet.
-Art. 65a121
+Art. 65a122
 
 1 Le Conseil fédéral peut autoriser l’Institut à réglementer les commuE. Communication électronique
 avec les autorités nications par voie électronique dans le cadre des dispositions généra-
@@ -1684,10 +1675,12 @@ la responsabilité
 Est passible de poursuites civiles et pénales, conformément aux dispositions ci-après:
 a.
 
-118
 119
 120
 121
+122
+
+24
 
 celui qui utilise illicitement l’invention brevetée. L’imitation
 est considérée comme une utilisation;
@@ -1698,11 +1691,9 @@ Selon la nouvelle terminologie «Fascicule du brevet».
 Introduit par le ch. 6 de l’annexe à la loi du 19 déc. 2003 sur la signature électronique,
 en vigueur depuis le 1er janv. 2005 (RS 943.03).
 
-25
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 b.
 
@@ -1751,27 +1742,27 @@ d’installations
 1 En cas de condamnation, le juge peut ordonner la confiscation et la
 
 réalisation ou la destruction des produits fabriqués illicitement ou des
-instruments, de l’outillage et des autres moyens destinés principalement à leur fabrication.122
+instruments, de l’outillage et des autres moyens destinés principalement à leur fabrication.123
 2 Le produit net de la vente servira d’abord à payer l’amende, puis les
 frais d’enquête et les frais judiciaires, et enfin à régler la créance,
 définitivement fixée, de la partie adverse en dommages-intérêts et en
 couverture de ses frais de procès; l’excédent reviendra à l’ancien propriétaire des objets vendus.
 3 Même en cas d’acquittement ou de rejet de l’action, il peut ordonner
 
-la destruction des instruments, de l’outillage et des autres moyens destinés principalement à la violation du brevet.123
+la destruction des instruments, de l’outillage et des autres moyens destinés principalement à la violation du brevet.124
 
-122
+123
 
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
-123 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
+124 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
 
-26
-
-Brevets d’invention - LF
+25
 
 232.14
+
+Propriété industrielle
 
 Art. 70
 E. Publication du 1 Le juge peut autoriser la partie qui a obtenu gain de cause à publier
@@ -1782,7 +1773,7 @@ moment de la publication.
 
 2 En matière pénale (art. 81 et 82), la publication du jugement est
 
-réglée par l’art. 61 du code pénal suisse124.
+réglée par l’art. 61 du code pénal suisse125.
 Art. 71
 F. Interdiction
 d’échelonner les
@@ -1809,8 +1800,8 @@ mentionnés à l’art. 66 peut demander la cessation de cet acte ou la
 suppression de l’état de fait qui en résulte.
 2 Lorsqu’il s’agit de demandes de brevet soumises à l’examen préala-
 
-ble (art. 87 et s.), le requérant a le droit d’ester en justice dès la publication de la demande de brevet s’il fournit des sûretés équitables à la
-partie adverse; l’art. 80 (responsabilité) est applicable par analogie.125
+ble (art. 87 ss), le requérant a le droit d’ester en justice dès la publication de la demande de brevet s’il fournit des sûretés équitables à la
+partie adverse; l’art. 80 (responsabilité) est applicable par analogie.126
 Art. 73
 B. Action en
 dommagesintérêts
@@ -1818,36 +1809,36 @@ dommagesintérêts
 1 Celui
 
 qui, soit intentionnellement, soit par négligence ou imprudence, commet l’un des actes mentionnés à l’art. 66 est tenu selon les
-dispositions du code des obligations126 de réparer le dommage causé.
+dispositions du code des obligations127 de réparer le dommage causé.
 
 2 S’il n’est pas en mesure d’indiquer par avance le montant du dom-
 
 mage qu’il a subi, le lésé peut demander au juge de fixer l’indemnité
 selon sa libre appréciation, au vu des preuves intervenues pour déterminer l’étendue du dommage.
 
-124
 125
+126
 
-RS 311.0
+RS 311.0. Actuellement "l'art. 68".
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-126 RS 220
+127 RS 220
 
-27
+26
 
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 3 L’action en dommages-intérêts ne peut être intentée qu’une fois le
 
 brevet délivré, mais le défendeur peut alors être tenu de réparer le
 dommage causé depuis le moment où il a eu connaissance du contenu
 de la demande de brevet.
-4 Lorsqu’il s’agit de brevets délivrés après examen préalable (art. 87 et
+4 Lorsqu’il s’agit de brevets délivrés après examen préalable (art. 87
 
-s.), il est possible, dans tous les cas, de demander réparation du dommage causé par le défendeur depuis la publication de la demande de
-brevet.127
+ss), il est possible, dans tous les cas, de demander réparation du dommage causé par le défendeur depuis la publication de la demande de
+brevet.128
 Art. 74
 C. Action en
 constatation
@@ -1869,7 +1860,7 @@ l’art. 66;
 que le demandeur n’a commis aucun des actes mentionnés à
 l’art. 66;
 
-4.128 qu’un brevet déterminé ne peut être opposé au demandeur en
+4.129 qu’un brevet déterminé ne peut être opposé au demandeur en
 application d’une disposition légale;
 5.
 
@@ -1882,40 +1873,38 @@ pas;
 que le demandeur est l’auteur de l’invention faisant l’objet
 d’une demande de brevet ou d’un brevet déterminé;
 
-7.129 qu’un brevet déterminé est tombé en déchéance parce qu’il
+7.130 qu’un brevet déterminé est tombé en déchéance parce qu’il
 viole l’interdiction de cumuler la protection.
 D. ...
 
-Art. 75130
-Art. 76
+Art. 75131
 
+128
+
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+129 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+130 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+131 Abrogé par le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+
+27
+
+232.14
+
+Propriété industrielle
+
+Art. 76
 E. Juridiction
 cantonale unique
-
-127
 
 1 Les cantons désignent pour l’ensemble de leur territoire un tribunal
 
 chargé de connaître en instance cantonale unique des actions civiles
 prévues par la présente loi.
+2 ...132
 
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-128 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-129 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-130 Abrogé par le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-28
-
-Brevets d’invention - LF
-
-232.14
-
-2 Le recours au Tribunal fédéral est recevable sans égard à la valeur
-
-litigieuse.
 Art. 77
 F. Mesures
 provisionnelles
@@ -1942,13 +1931,13 @@ réparable et que peuvent seules prévenir des mesures provisionnelles.
 
 partie adverse. Des mesures d’urgence pourront cependant être prises
 au préalable lorsqu’il y a péril en la demeure. La partie adverse doit
-alors être avisée immédiatement après l’exécution des mesures.131
+alors être avisée immédiatement après l’exécution des mesures.133
 4 L’autorité, en même temps qu’elle admet la requête, impartira au
 
 requérant un délai de 30 jours au plus pour intenter action, en l’avisant
 que les mesures ordonnées deviendront caduques s’il n’agit pas dans
-ce délai.132
-Art. 78133
+ce délai.134
+Art. 78135
 
 II. ...
 
@@ -1957,31 +1946,32 @@ III. Sûretés
 
 1 Le requérant sera tenu, en règle générale, de fournir des sûretés suf-
 
-fisantes134.
-2 L’autorité compétente pourra refuser les mesures provisionnelles ou
+fisantes136.
 
-révoquer, en tout ou en partie, celles qu’elle aurait ordonnées si la partie adverse fournit au requérant des sûretés suffisantes135.
-
-131
 132
 133
 134
 135
+136
 
+28
+
+Abrogé par le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
 Nouvelle teneur selon le ch. I de la LF du 16 déc. 1994, en vigueur depuis le
 1er juillet 1995 (RO 1995 2606 2609; FF 1994 IV 995).
 Abrogé par le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
 Selon la nouvelle terminologie «sûretés équitables».
-Selon la nouvelle terminologie «sûretés équitables».
 
-29
+Brevets d’invention - LF
 
 232.14
 
-Propriété industrielle
+2 L’autorité compétente pourra refuser les mesures provisionnelles ou
 
+révoquer, en tout ou en partie, celles qu’elle aurait ordonnées si la partie adverse fournit au requérant des sûretés suffisantes137.
 Art. 80
 IV. Responsabilité du
 requérant
@@ -1991,7 +1981,7 @@ requérant
 reposait pas sur une prétention de droit matériel, le requérant devra
 réparer le dommage causé à la partie adverse par la mesure qui aura
 été prise; le mode ainsi que l’étendue de la réparation seront fixés par
-le juge, conformément à l’art. 43 du code des obligations136.
+le juge, conformément à l’art. 43 du code des obligations138.
 2 L’action en dommages-intérêts se prescrit par un an à compter du
 
 moment où les mesures provisionnelles sont tombées.
@@ -2002,7 +1992,7 @@ pas intentée; l’autorité peut fixer à la partie adverse un délai convenabl
 les sûretés seront rendues au requérant.
 
 Chapitre 3:
-Dispositions spéciales à la protection de droit pénal
+Dispositions spéciales à la protection de droit pénal139
 Art. 81
 A. Dispositions
 pénales
@@ -2011,7 +2001,7 @@ brevet
 
 1 Celui qui, intentionnellement, aura commis l’un des actes mention-
 
-nés à l’art. 66 sera, sur plainte du lésé, puni de l’emprisonnement jusqu’à une année ou de l’amende jusqu’à 100 000 francs.137
+nés à l’art. 66 sera, sur plainte du lésé, puni de l’emprisonnement jusqu’à une année ou de l’amende jusqu’à 100 000 francs.140
 2 Le droit de porter plainte se prescrit par six mois à compter du jour
 où le lésé a connu l’auteur de l’infraction.
 
@@ -2026,29 +2016,33 @@ ou marchandises sont protégés par la présente loi sera puni de
 l’amende jusqu’à 2000 francs.
 2 Le juge pourra ordonner la publication du jugement.
 
+137
+138
+139
+
+Selon la nouvelle terminologie «sûretés équitables».
+RS 220
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+140 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
+(RO 1995 2879 2887; FF 1993 III 666).
+
+29
+
+232.14
+
+Propriété industrielle
+
 Art. 83
 B. Application
 des dispositions
 générales du CP
 
-136
-137
-
-Les dispositions générales du code pénal suisse138 sont applicables en
+Les dispositions générales du code pénal suisse141 sont applicables en
 tant que la présente loi n’en dispose pas autrement.
-
-RS 220
-Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
-(RO 1995 2879 2887; FF 1993 III 666).
-138 RS 311.0
-
-30
-
-Brevets d’invention - LF
-
-232.14
-
 Art. 84
+
 C. For
 
 1 L’autorité compétente pour la poursuite et le jugement d’une infrac-
@@ -2086,31 +2080,33 @@ tendant à faire constater que le brevet existe à bon droit, en l’avertissant
 
 pendue jusqu’à ce que l’action ait fait l’objet d’une décision définitive;
 entre-temps la prescription sera suspendue.
-3 ...139
+3 ...142
 
-139
+141
+142
 
+30
+
+RS 311.0
 Abrogé par le ch. 11 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
-
-31
 
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Titre quatrième: Examen préalable140
-Chapitre premier: Champ d’application et organes141
+Titre quatrième: Examen préalable143
+Chapitre premier: Champ d’application et organes144
 Art. 87
 A. Champ
 d’application
 de l’examen
-préalable142
+préalable145
 
-1 ...143
+1 ...146
 2 Sont soumises à l’examen préalable les demandes de brevet déposées
 
 jusqu’à la fin du mois qui suit l’entrée en vigueur de la modification
-du 3 février 1995144 de la présente loi et ayant pour objet:145
+du 3 février 1995147 de la présente loi et ayant pour objet:148
 a.
 
 des inventions de produits obtenus par l’application de procédés non purement mécaniques pour le perfectionnement de
@@ -2120,24 +2116,21 @@ l’industrie textile, et
 
 b.
 
-des inventions présentant des caractères les destinant spécifiquement au domaine de la technique de la mesure du temps.146
+des inventions présentant des caractères les destinant spécifiquement au domaine de la technique de la mesure du temps.149
 
-3 et 4 ...147
+3 et 4 ...150
 5 Le requérant peut former opposition devant l’examinateur contre la
 
-décision de celui-ci prononçant que la demande est soumise à l’examen préalable ou qu’elle ne l’est pas; le recours devant la commission
-de recours est ouvert contre la décision sur opposition.148
-Art. 88149
+décision de celui-ci prononçant que la demande est soumise à
+l’examen préalable ou qu’elle ne l’est pas.151
+Art. 88152
 B. Organes
 
 1 Pour l’exécution des tâches imposées par l’examen préalable, l’Insti-
 
 tut comprend des examinateurs et des divisions d’opposition.
-2 ...150
+2 ...153
 
-140
-141
-142
 143
 144
 145
@@ -2146,8 +2139,9 @@ tut comprend des examinateurs et des divisions d’opposition.
 148
 149
 150
-
-32
+151
+152
+153
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2162,27 +2156,29 @@ Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogé par le ch. 10 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461).
 
-Brevets d’invention - LF
+31
 
 232.14
 
+Propriété industrielle
+
 Art. 89
-C. Examinateurs151
+C. Examinateurs154
 
 1 Les examinateurs examinent les demandes de brevet dans la mesure
 
 où leur contenu est déterminant; ils décident, dans tous les cas où il
-n’y a pas de procédure d’opposition, si le brevet doit être délivré.152
+n’y a pas de procédure d’opposition, si le brevet doit être délivré.155
 2 Chaque examinateur est seul à exercer ces fonctions; il possédera
 
 une formation technique.
-3 ...153
+3 ...156
 
 Art. 90
 D. Divisions
@@ -2190,15 +2186,15 @@ d’opposition
 
 1 Les divisions d’opposition statuent sur les oppositions; elles pren-
 
-nent la décision relative à la délivrance du brevet.154
+nent la décision relative à la délivrance du brevet.157
 2 Elles comprennent des juristes et des techniciens.
 3 Elles doivent, pour prendre leurs décisions, se composer de trois
 
 membres, y compris l’examinateur.
-4 ...155
+4 ...158
 
-Art. 91 à 94156
-Art. 95157
+Art. 91 à 94159
+Art. 95160
 
 Chapitre 2: Examen de la demande de brevet
 Art. 96
@@ -2210,18 +2206,20 @@ I. En général
 2 Si l’examinateur estime que l’invention ne peut pas être brevetée
 
 selon les art. 1, 1a et 2, il en informe le requérant en lui en indiquant
-les raisons et lui impartit un délai pour répondre.158
+les raisons et lui impartit un délai pour répondre.161
 3 Si l’examinateur estime que la demande ne répond pas à d’autres
 prescriptions de la loi ou du règlement d’exécution, il impartit au
 déposant un délai pour en corriger les défauts.
-151
-152
-153
 154
 155
 156
 157
 158
+159
+160
+161
+
+32
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2236,16 +2234,14 @@ Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-33
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 4 L’examinateur ne vérifie pas si l’invention est également nouvelle au
 
-sens de l’art. 7a.159
-Art. 97160
+sens de l’art. 7a.162
+Art. 97163
 II. Rejet de la
 demande
 
@@ -2262,21 +2258,21 @@ corrigés, ou
 
 c.
 
-...161
+...164
 
 Art. 98
 B. Publication
-I. Conditions162
+I. Conditions165
 
 1 Lorsque aucune des raisons mentionnées à l’art. 96, al. 2, ne paraît
 
 s’opposer à la délivrance du brevet et qu’en outre la demande de
 brevet répond aux autres prescriptions de la présente loi et de l’ordonnance, l’examinateur communique au requérant que la procédure
-d’examen a pris fin.163
-2 ...164
-3 ...165
+d’examen a pris fin.166
+2 ...167
+3 ...168
 
-Art. 99166
+Art. 99169
 II. Forme
 
 1 La demande de brevet est publiée avec notamment les indications
@@ -2285,16 +2281,14 @@ suivantes: le numéro de la demande de brevet, les symboles de la classification
 du requérant et, le cas échéant, les indications de priorité, les nom et
 domicile d’affaires du mandataire, le nom de l’inventeur.
 
-159
-160
-161
 162
 163
 164
 165
 166
-
-34
+167
+168
+169
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2312,16 +2306,18 @@ Abrogé par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 
-Brevets d’invention - LF
+33
 
 232.14
+
+Propriété industrielle
 
 2 Durant le délai d’opposition, la demande est exposée à l’Institut pour
 
 que chacun puisse en prendre connaissance; elle est accompagnée du
 rapport sur l’état de la technique et, le cas échéant, du document de
 priorité.
-Art. 100167
+Art. 100170
 III. Ajournement
 
 1 Si le requérant le demande, la publication peut être ajournée de six
@@ -2330,7 +2326,7 @@ mois au plus à compter de la communication indiquant que la procédure d’exam
 2 Une prolongation au-delà de six mois est admise tant que l’intérêt
 
 public exige que l’invention soit tenue secrète. Le Conseil fédéral fixe
-les conditions de la prolongation et en règle la procédure.168
+les conditions de la prolongation et en règle la procédure.171
 Art. 101
 C. Opposition
 
@@ -2342,21 +2338,23 @@ C. Opposition
 vetable (art. 1 et 1a) ou qu’elle est exclue du brevet (art. 2). L’opposition excipant du manque de nouveauté en raison de l’existence d’un
 droit antérieur (art. 7a) peut être faite même si le brevet issu de la
 demande jouissant d’un dépôt ou d’une priorité antérieurs n’a pas
-encore été délivré.169
+encore été délivré.172
 3 L’opposition doit être faite par écrit. Les faits invoqués et les moyens
 
-de preuve seront indiqués d’une manière complète. Si la division d’opposition le demande, les moyens de preuve seront présentés.170
+de preuve seront indiqués d’une manière complète. Si la division d’opposition le demande, les moyens de preuve seront présentés.173
 4 Si l’opposition ne répond pas au présent article ou à l’ordonnance,
 
-l’opposant peut être exclu de la procédure.171
-Art. 102 et 103172
+l’opposant peut être exclu de la procédure.174
+Art. 102 et 103175
 
-167
-168
-169
 170
 171
 172
+173
+174
+175
+
+34
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2370,13 +2368,11 @@ Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv.
 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogés par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1).
 
-35
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Art. 104173
+Art. 104176
 D. Frais engagés
 pour déterminer
 l’état de fait
@@ -2389,33 +2385,29 @@ Art. 105
 
 E. Modification
 des pièces
-techniques174
+techniques177
 
 1 Une fois que la procédure d’examen a pris fin (art. 98), des modifi-
 
-cations ne pourront être apportées aux pièces techniques que si la procédure d’opposition ou de recours les justifie.175
-2 ...176
+cations ne pourront être apportées aux pièces techniques que si la procédure d’opposition ou de recours les justifie.178
+2 ...179
 3 Est réservé le report de la date du dépôt de la demande, conformé-
 
 ment à l’art. 58.
-Art. 106177
+Art. 106180
 F. Voie de
 recours
 I. Instance de
 recours
 
-1 Les décisions des examinateurs et des divisions d’opposition peuvent
+Les décisions des examinateurs et des divisions d’opposition peuvent
+faire l’objet d’un recours devant le Tribunal administratif fédéral.
+Art. 106a181
 
-faire l’objet d’un recours devant la commission de recours.
-2 Les décisions de la commission de recours en matière de propriété
-
-intellectuelle prises dans le cadre de l’examen préalable officiel sont
-définitives.
-Art. 106a178
 II. Qualité pour
 recourir
 
-1 A qualité pour recourir aux chambres de recours:179
+1 A qualité pour recourir:182
 
 a.
 
@@ -2430,15 +2422,14 @@ al. 4).
 2 L’opposant n’a qualité pour recourir que dans la mesure où il a été
 
 admis comme partie dans la procédure d’opposition.
-173
-174
-175
+
 176
 177
 178
 179
-
-36
+180
+181
+182
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2448,23 +2439,25 @@ Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
 1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
 Abrogé par le ch. 4 de l’annexe à la LF du 24 mars 1995 sur le statut et les tâches de
 l’Institut fédéral de la Propriété intellectuelle (RS 172.010.31).
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
-Brevets d’invention - LF
+35
 
 232.14
 
-Art. 107 et 108180
+Propriété industrielle
+
+Art. 107 et 108183
 
 Titre cinquième:
-Demandes de brevet européen et brevets européens181
-Chapitre premier: Droit applicable182
-Art. 109183
+Demandes de brevet européen et brevets européens184
+Chapitre premier: Droit applicable185
+Art. 109186
 1 Le présent titre s’applique aux demandes de brevet européen et aux
 Champ d’application de la loi;
 brevets européens qui produisent effet en Suisse.
@@ -2473,7 +2466,7 @@ convention sur le
 brevet européen 2 Les autres dispositions de la présente loi sont applicables, à moins
 
 que la convention du 5 octobre 1973 sur la délivrance de brevets
-européens (convention sur le brevet européen)184 ou le présent titre
+européens (convention sur le brevet européen)187 ou le présent titre
 n’en disposent autrement.
 3 Le texte de la convention sur le brevet européen qui lie la Suisse
 
@@ -2481,17 +2474,19 @@ l’emporte sur la présente loi.
 
 Chapitre 2:
 Effets de la demande de brevet européen
-et du brevet européen185
-Art. 110186
+et du brevet européen188
+Art. 110189
 A. Principe
 
-180
-181
-182
 183
 184
 185
 186
+187
+188
+189
+
+36
 
 La demande de brevet européen à laquelle une date de dépôt a été
 attribuée et le brevet européen produisent en Suisse les mêmes effets
@@ -2511,13 +2506,11 @@ Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-37
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Art. 111187
+Art. 111190
 B. Protection
 provisoire
 conférée par la
@@ -2533,7 +2526,7 @@ rêts, du dommage causé par le défendeur depuis le moment où celui-ci
 a eu connaissance du contenu de la demande de brevet européen, mais
 au plus tard depuis le jour de la publication de la demande par l’Office
 européen des brevets.
-Art. 112188
+Art. 112191
 C. Réserve
 concernant les
 traductions
@@ -2553,9 +2546,10 @@ b.
 
 l’a rendue accessible au public par l’entremise de l’Institut.
 
-Art. 113189
+Art. 113192
 II. Pour les
-brevets européens
+brevets
+européens
 
 1 Si le brevet européen n’est pas publié dans une langue officielle
 
@@ -2565,9 +2559,6 @@ traduction du fascicule du brevet dans une langue officielle suisse.
 
 traduction du fascicule du brevet n’est pas présentée dans les trois
 mois à dater de la publication:
-
-187
-
 a.
 
 au Bulletin européen des brevets, de la mention de la délivrance du brevet;
@@ -2576,24 +2567,26 @@ b.
 
 de la mention de la décision concernant l’opposition, lorsqu’au
 cours de la procédure d’opposition le brevet a été maintenu
-sous sa forme modifiée.190
+sous sa forme modifiée.193
+
+190
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-188 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+191 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-189 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+192 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-190 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
+193 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887; FF 1993 III 666).
 
-38
-
-Brevets d’invention - LF
+37
 
 232.14
 
-Art. 114191
+Propriété industrielle
+
+Art. 114194
 III. Revision des
 traductions
 
@@ -2602,7 +2595,7 @@ traductions
 
 au public, par l’entremise de l’Institut, ou remise au défendeur dans le
 cas de l’art. 112.
-Art. 115192
+Art. 115195
 D. Langues
 faisant foi
 I. Langue de la
@@ -2611,7 +2604,7 @@ procédure
 En ce qui concerne l’étendue de la protection conférée par la demande
 de brevet européen ou par le brevet européen, le texte dans la langue
 de la procédure devant l’Office européen des brevets fait foi.
-Art. 116193
+Art. 116196
 
 II. Langue de la
 traduction; droit
@@ -2630,18 +2623,20 @@ opposé à celui qui, de bonne foi, utilisait auparavant l’invention professio
 spéciaux.
 3 Ce droit d’utilisation est régi par l’art. 35, al. 2.
 
-Chapitre 3: Administration du brevet européen194
-Art. 117195
+Chapitre 3: Administration du brevet européen197
+Art. 117198
 A. Registre
 suisse des
 brevets
 européens
 
-191
-192
-193
 194
 195
+196
+197
+198
+
+38
 
 Dès que la délivrance du brevet européen a été mentionnée dans le
 Bulletin européen des brevets, l’Institut l’inscrit dans le registre suisse
@@ -2658,20 +2653,18 @@ Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-39
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
-Art. 118196
+Art. 118199
 B. Publications
 
 L’Institut publie les inscriptions portées au registre suisse des brevets
 européens.
 Art. 119
 ...
-Art. 120197
+Art. 120200
 
 D. Représentation
 
@@ -2682,8 +2675,8 @@ représentation devant les instances spéciales de l’Office européen des
 brevets (art. 143 de la convention sur le brevet européen).
 
 Chapitre 4:
-Transformation de la demande de brevet européen198
-Art. 121199
+Transformation de la demande de brevet européen201
+Art. 121202
 A. Causes de la
 transformation
 
@@ -2713,24 +2706,24 @@ retirée quant à ses effets en Suisse.
 lorsque le brevet européen est révoqué pour le motif indiqué à l’al. 1,
 let. c.
 
-196
+199
 
 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-197 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+200 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-198 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+201 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-199 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+202 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-40
-
-Brevets d’invention - LF
+39
 
 232.14
 
-Art. 122200
+Propriété industrielle
+
+Art. 122203
 B. Effets
 juridiques
 
@@ -2746,7 +2739,7 @@ sont réputées avoir été présentées en même temps à l’Institut.
 
 droits attachés à la demande de brevet européen demeurent
 acquis.
-Art. 123201
+Art. 123204
 
 C. Traduction
 
@@ -2754,7 +2747,7 @@ Si la langue dans laquelle le texte initial de la demande de brevet
 européen est rédigé n’est pas une langue officielle suisse, l’Institut
 impartit au requérant un délai pour en présenter une traduction dans
 une langue officielle suisse.
-Art. 124202
+Art. 124205
 
 1 Sous réserve de l’art. 137, al. 1, de la convention sur le brevet euroD. Réserve en
 faveur de la
@@ -2767,19 +2760,21 @@ que la protection conférée par le brevet s’en trouve étendue.
 
 Chapitre 5:
 Dispositions concernant la protection de droit civil
-et de droit pénal203
-Art. 125204
+et de droit pénal206
+Art. 125207
 A. Interdiction
 de cumuler la
 protection
 I. Primauté du
 brevet européen
 
-200
-201
-202
 203
 204
+205
+206
+207
+
+40
 
 1 Dans la mesure où, pour la même invention, un brevet suisse et un
 
@@ -2797,11 +2792,9 @@ Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-41
-
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 a.
 
@@ -2815,21 +2808,21 @@ en vigueur du brevet européen.
 
 2 L’art. 27 est applicable par analogie.
 
-Art. 126205
+Art. 126208
 II. Primauté du
 brevet issu de la
 transformation
 
 1 Dans la mesure où, pour la même invention, un brevet issu d’une
 
-demande de brevet suisse ou internationale (art. 131 et s.) et un brevet
+demande de brevet suisse ou internationale (art. 131 ss) et un brevet
 issu d’une demande de brevet européen transformée ont été délivrés au
 même inventeur ou à son ayant cause avec la même date de dépôt ou
 de priorité, le brevet cité en premier lieu ne porte plus effet dès la date
 à laquelle a été délivré le brevet issu de la demande de brevet européen transformée.
 2 L’art. 27 est applicable par analogie.
 
-Art. 127206
+Art. 127209
 B. Règles de
 procédure
 I. Limitation de
@@ -2839,7 +2832,7 @@ partielle
 La requête concernant une renonciation partielle au brevet européen
 ne sera pas recevable aussi longtemps qu’une opposition à ce brevet
 peut être formée devant l’Office européen des brevets ou qu’une décision définitive n’a pas encore été prise au sujet de l’opposition.
-Art. 128207
+Art. 128210
 
 II. Suspension de
 la procédure
@@ -2850,31 +2843,31 @@ Le juge peut suspendre la procédure, et notamment différer le jugement, lorsqu
 l’une des parties au litige apporte la preuve qu’une opposition peut
 encore être formée devant l’Office européen des brevets ou qu’une
 décision définitive n’a pas encore été prise au sujet de l’opposition.
-Art. 129208
+Art. 129211
 
 b. Procédure
 pénale
-
-205
 
 1 Si dans le cas prévu à l’art. 86, l’inculpé soulève l’exception de la
 nullité du brevet européen, le juge peut lui impartir, en tant qu’une
 opposition à ce brevet peut encore être formée devant l’Office européen des brevets ou qu’une intervention dans la procédure d’opposi-
 
+208
+
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-206 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+209 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-207 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+210 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
-208 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+211 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
 
-42
-
-Brevets d’invention - LF
+41
 
 232.14
+
+Propriété industrielle
 
 tion est encore possible, un délai convenable pour former opposition
 ou pour intervenir dans la procédure d’opposition.
@@ -2882,16 +2875,16 @@ ou pour intervenir dans la procédure d’opposition.
 
 Chapitre 6:
 Commissions rogatoires émanant de l’Office européen
-des brevets209
-Art. 130210
+des brevets212
+Art. 130213
 Autorité de
 transmission
 
 L’Institut reçoit les commissions rogatoires émanant de l’Office européen des brevets et les transmet à l’autorité compétente.
 
-Titre sixième: Demandes internationales de brevet211
-Chapitre premier: Droit applicable212
-Art. 131213
+Titre sixième: Demandes internationales de brevet214
+Chapitre premier: Droit applicable215
+Art. 131216
 Champ
 d’application de
 la loi; relation
@@ -2901,8 +2894,8 @@ coopération
 1 Le présent titre s’applique aux demandes internationales de brevet au
 
 sens du traité de coopération en matière de brevets, du 19 juin 1970
-(traité de coopération)214, pour lesquelles l’Institut agit en tant
-qu’office récepteur, office désigné ou office élu.215
+(traité de coopération)217, pour lesquelles l’Institut agit en tant
+qu’office récepteur, office désigné ou office élu.218
 2 Les autres dispositions de la présente loi sont applicables, à moins
 
 que le traité de coopération ou le présent titre n’en dispose autrement.
@@ -2910,13 +2903,15 @@ que le traité de coopération ou le présent titre n’en dispose autrement.
 
 présente loi.
 
-209
-210
-211
 212
 213
 214
 215
+216
+217
+218
+
+42
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026; FF 1976 II 1).
@@ -2932,20 +2927,18 @@ RS 0.232.141.1
 Nouvelle teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887; FF 1993 III 666).
 
-43
+Brevets d’invention - LF
 
 232.14
 
-Propriété industrielle
-
-Chapitre 2: Demandes déposées en Suisse216
-Art. 132217
+Chapitre 2: Demandes déposées en Suisse219
+Art. 132220
 A. Office
 récepteur
 
 L’Institut agit en tant qu’office récepteur au sens de l’art. 2 du traité de
 coopération pour les demandes internationales émanant de ressortissants suisses ou de personnes qui ont leur siège social ou leur domicile en Suisse.
-Art. 133218
+Art. 133221
 
 B. Procédure
 
@@ -2958,8 +2951,8 @@ récepteur.
 internationale donne lieu au paiement d’une taxe de transmission perçue par l’Institut.
 3 L’art. 13 n’est pas applicable.
 
-Chapitre 3: Demandes désignant la Suisse; office élu219
-Art. 134220
+Chapitre 3: Demandes désignant la Suisse; office élu222
+Art. 134223
 A. Office
 désigné et office
 élu
@@ -2968,22 +2961,20 @@ L’Institut est office désigné et office élu au sens de l’art. 2 du trait�
 coopération, pour les demandes internationales requérant la protection
 de l’invention en Suisse, si celles-ci n’ont pas l’effet d’une demande
 de brevet européen.
-Art. 135221
+Art. 135224
 
 B. Effets de la
 demande internationale
 I. Principe
 
-216
-217
-218
 219
-
 220
-
 221
+222
 
-44
+223
+
+224
 
 Si une date de dépôt lui a été accordée, la demande internationale,
 pour laquelle l’Institut agit en tant qu’office désigné, produit en Suisse
@@ -3005,25 +2996,27 @@ teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026, 1978 550; FF 1976 II 1).
 
+43
+
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
 
-Art. 136222
+Art. 136225
 II. Droit de
 priorité
 
 Même si la première demande a été déposée en Suisse ou seulement
 pour la Suisse, le droit de priorité selon l’art. 17 peut être revendiqué
 pour une demande internationale.
-Art. 137223
+Art. 137226
 
 III. Protection
 provisoire
 
 Les art. 111 et 112 de la présente loi s’appliquent par analogie aux
 demandes internationales publiées selon l’art. 21 du traité de coopération, pour lesquelles l’Institut est office désigné.
-Art. 138224
+Art. 138227
 
 C. Conditions de
 forme;
@@ -3046,13 +3039,13 @@ présenter une traduction dans une langue officielle suisse, si la
 demande internationale n’est pas rédigée dans une telle langue.
 
 2 Si la Suisse est élue avant l’expiration du 19e mois à compter de la
-
 date de dépôt ou de priorité et que l’Institut est office élu, le délai est
 de 30 mois à compter de la date de dépôt ou de priorité. Dans ce cas,
 la troisième annuité échoit le dernier jour du mois au cours duquel ce
 délai expire, pour autant que ce jour soit postérieur à la date prévue à
 l’art. 42, al. 1 et 2.
-Art. 139225
+
+Art. 139228
 D. Rapport de
 recherche
 
@@ -3066,27 +3059,27 @@ la demande selon l’art. 96, al. 2, la taxe de recherche sera payée pour
 l’établissement d’un rapport complémentaire sur l’état de la technique;
 la taxe fait l’objet d’une restitution ou d’une remise au requérant aux
 
-222
+225
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026, 1978 550; FF 1976 II 1).
-223 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+226 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026, 1978 550; FF 1976 II 1).
-224 Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle
+227 Introduit par le ch. I de la LF du 17 déc. 1976 (RO 1977 1997; FF 1976 II 1). Nouvelle
 teneur selon le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 2879 2887; FF 1993 III 666).
-225 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
+228 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026, 1978 550; FF 1976 II 1).
 
-45
+44
 
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
 conditions prescrites dans l’ordonnance, lorsqu’il a lui-même présenté
 un tel rapport en temps utile.
-Art. 140226
+Art. 140229
 E. Interdiction
 de cumuler la
 protection
@@ -3100,12 +3093,12 @@ brevet issu de la demande internationale ou que la priorité de la
 demande internationale le soit pour le brevet issu de la demande nationale.
 2 L’art. 27 est applicable par analogie.
 
-Titre septième:227
-Certificats complémentaires de protection228
+Titre septième:230
+Certificats complémentaires de protection231
 Chapitre premier:
 Certificats complémentaires de protection pour les
-médicaments229
-Art. 140a230
+médicaments232
+Art. 140a233
 A. Principe
 
 1 L’Institut délivre, sur demande, des certificats complémentaires de
@@ -3118,24 +3111,17 @@ ou les compositions de principes actifs.
 Art. 140b
 B. Conditions
 
-226
-227
-228
-229
-230
-
-46
-
 1 Le certificat est délivré si, au moment de la demande:
 
 a.
 
+229
+230
+231
+232
+233
+
 le produit en tant que tel, un procédé de fabrication de ce produit ou son utilisation sont protégés par un brevet;
-
-b.
-
-le produit a obtenu une autorisation officielle de mise sur le
-marché en tant que médicament en Suisse.
 
 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er juin 1978
 (RO 1977 1997 2026, 1978 550; FF 1976 II 1).
@@ -3148,9 +3134,16 @@ Tit. introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er ma
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1363 1366; FF 1998 1346).
 
+45
+
 232.14
 
-Brevets d’invention - LF
+Propriété industrielle
+
+b.
+
+le produit a obtenu une autorisation officielle de mise sur le
+marché en tant que médicament en Suisse.
 
 2 Le certificat est délivré sur la base de la première autorisation.
 
@@ -3158,12 +3151,12 @@ Art. 140c
 C. Droit
 
 1 Le droit au certificat appartient au titulaire du brevet.
-2 Un seul certificat est délivré pour chaque produit.231
+2 Un seul certificat est délivré pour chaque produit.234
 3 Toutefois, si plusieurs demandes émanant de plusieurs titulaires de
 
 brevets différents portant sur le même produit sont pendantes, et si
 aucun certificat n’a encore été délivré, chaque titulaire peut obtenir un
-certificat.232
+certificat.235
 Art. 140d
 D. Objet de la
 protection et
@@ -3195,6 +3188,8 @@ F. Délai pour le
 dépôt de la
 demande
 
+234
+
 1 La demande de certificat doit être déposée:
 
 a.
@@ -3208,33 +3203,31 @@ b.
 dans un délai de six mois à compter de la délivrance du brevet,
 si elle a lieu après l’octroi de la première autorisation.
 
-2 Si ces délais ne sont pas respectés, l’Institut déclare la demande irre-
-
-cevable.
-231
-
 Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1363 1366; FF 1998 1346).
-232 Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
+235 Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1363 1366; FF 1998 1346).
 
-47
+46
 
 232.14
 
-Propriété industrielle
+Brevets d’invention - LF
 
+2 Si ces délais ne sont pas respectés, l’Institut déclare la demande irre-
+
+cevable.
 Art. 140g
 G. Délivrance
 du certificat
 
 L’Institut délivre le certificat en l’inscrivant au registre des brevets.
-Art. 140h
 
 H. Taxes
 
 1 Le certificat donne lieu au paiement d’une taxe de dépôt et d’annui-
 
+Art. 140h
 tés.
 2 Les annuités doivent être payées à l’avance et en une fois pour la
 
@@ -3282,16 +3275,23 @@ K. Nullité
 
 1 Le certificat est nul si:
 
-a.233 il a été délivré en violation des art. 140b, 140c, al. 2, 146, al. 1,
+a.236 il a été délivré en violation des art. 140b, 140c, al. 2, 146, al. 1,
 ou 147, al. 1;
 b.
 
-233
-
-48
+236
 
 le brevet s’éteint avant l’expiration de sa durée maximale
 (art. 15);
+
+Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
+(RO 1999 1363 1366; FF 1998 1346).
+
+47
+
+232.14
+
+Propriété industrielle
 
 c.
 
@@ -3301,13 +3301,6 @@ d.
 
 le brevet est limité de telle sorte que ses revendications ne
 couvrent plus le produit pour lequel le certificat a été délivré;
-
-Nouvelle teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
-(RO 1999 1363 1366; FF 1998 1346).
-
-232.14
-
-Brevets d’invention - LF
 
 e.
 
@@ -3339,7 +3332,7 @@ applicable
 Les dispositions des titres premier, deuxième, troisième et cinquième
 de la présente loi s’appliquent par analogie, dans la mesure où les dispositions relatives aux certificats ne prévoient rien.
 
-Chapitre 2:234
+Chapitre 2:237
 Certificats complémentaires de protection pour les
 produits phytosanitaires
 Art. 140n
@@ -3349,36 +3342,31 @@ protection (certificats) pour des principes actifs ou des compositions
 de principes actifs d’un produit phytosanitaire.
 2 Les art. 140a, al. 2 à 140m sont applicables par analogie.
 
-Titre final: Dispositions finales et transitoires235
-Art. 141236
+237
+
+48
+
+Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
+(RO 1999 1363 1366; FF 1998 1346).
+
+232.14
+
+Brevets d’invention - LF
+
+Titre final: Dispositions finales et transitoires238
+Art. 141239
 A. Mesures
 d’exécution
 
 1 Le Conseil fédéral prend les mesures nécessaires à l’exécution de la
 
 présente loi.
+2 Il peut en particulier édicter des dispositions sur l’institution des
 
-234
-
-Introduit par le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
-(RO 1999 1363 1366; FF 1998 1346).
-235 Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
-1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
-236 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-
-49
-
-232.14
-
-Propriété industrielle
-
-2 Il peut en particulier édicter des prescriptions sur l’institution des
-examinateurs, des divisions d’opposition et des chambres de recours,
-sur la répartition des affaires entre eux et sur la procédure à suivre
-devant eux, ainsi que sur les délais et les taxes.
-
-Art. 142237
+examinateurs et des divisions d’opposition, sur la répartition des
+affaires entre eux et sur la procédure à suivre devant eux, ainsi que sur
+les délais et les taxes.240
+Art. 142241
 B. Passage de
 l’ancien au
 nouveau droit
@@ -3411,11 +3399,17 @@ présente loi.
 
 dure au plus jusqu’à l’expiration de vingt ans à compter de la date de
 dépôt du premier brevet principal.
-Art. 143238
+Art. 143242
 II. Demandes de
 brevet
 a. Principe et
 exceptions
+
+238
+239
+240
+241
+242
 
 1 Les demandes de brevet pendantes le jour de l’entrée en vigueur de
 
@@ -3432,6 +3426,23 @@ b.
 
 la priorité dérivée d’une exposition;
 
+Nouvelle teneur selon le ch. I de la LF du 17 déc. 1976, en vigueur depuis le
+1er janv. 1978 (RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
+(RO 1977 1997 2026; FF 1976 II 1).
+
+49
+
+232.14
+
+Propriété industrielle
+
 c.
 
 la brevetabilité, si les conditions dont elle dépend sont plus
@@ -3445,26 +3456,12 @@ les revendications pour des procédés de fabrication de substances chimiques et
 
 la présente loi ne donnent pas lieu au paiement de la taxe de recherche
 et de la taxe d’examen.
-
-237
-
-Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-238 Introduit par le ch. I de la LF du 17 déc. 1976, en vigueur depuis le 1er janv. 1978
-(RO 1977 1997 2026; FF 1976 II 1).
-
-50
-
-Brevets d’invention - LF
-
-232.14
-
 4 Le droit de priorité selon l’art. 17, al. 1ter, peut aussi être revendiqué
 si, au moment de l’entrée en vigueur de la modification du 3 février
-1995239 de la présente loi, la première demande de brevet n’est plus
-pendante.240
+1995243 de la présente loi, la première demande de brevet n’est plus
+pendante.244
 
-Art. 144241
+Art. 144245
 b. Inventions
 jusqu’alors
 exclues
@@ -3477,12 +3474,12 @@ entrée en vigueur.
 2 La date de dépôt ou de priorité initiale demeure toutefois détermi-
 
 nante pour fixer le rang au sens de l’art. 7a.
-Art. 145242
+Art. 145246
 III. Responsabilité civile
 
 La responsabilité civile est réglée par les dispositions en vigueur lors
 de l’accomplissement de l’acte.
-Art. 146243
+Art. 146247
 
 C. Certificats
 complémentaires
@@ -3493,25 +3490,22 @@ I. Autorisation
 avant l’entrée en
 vigueur
 
+243
+244
+245
+246
+247
+
+248
+
+50
+
 1 Un certificat complémentaire de protection peut être délivré pour
 
 tout produit qui, au moment de l’entrée en vigueur de la modification
-du 9 octobre 1998244 de la présente loi, est protégé par un brevet et
+du 9 octobre 1998248 de la présente loi, est protégé par un brevet et
 pour lequel l’autorisation de mise sur le marché visée à l’art. 140b a
 été octroyée après le 1er janvier 1985.
-2 La demande de certificat doit être déposée dans les six mois qui sui-
-
-vent l’entrée en vigueur de la modification du 9 octobre 1998 de la
-présente loi. Si le délai n’est pas respecté, l’Institut déclare la demande
-irrecevable.
-
-239
-240
-241
-242
-243
-
-244
 
 RO 1995 2879
 Introduit par le ch. I de la LF du 3 fév. 1995, en vigueur depuis le 1er sept. 1995
@@ -3525,13 +3519,16 @@ teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1363 1366; FF 1998 1346).
 RO 1999 1363; FF 1998 1346.
 
-51
+Brevets d’invention - LF
 
 232.14
 
-Propriété industrielle
+2 La demande de certificat doit être déposée dans les six mois qui sui-
 
-Art. 147245
+vent l’entrée en vigueur de la modification du 9 octobre 1998 de la
+présente loi. Si le délai n’est pas respecté, l’Institut déclare la demande
+irrecevable.
+Art. 147249
 II. Brevets
 arrivés à
 expiration
@@ -3539,10 +3536,11 @@ expiration
 1 Des certificats sont également délivrés sur la base de brevets qui ont
 
 expiré au terme de leur durée maximale, entre le 8 février 1997 et
-l’entrée en vigueur de la modification du 9 octobre 1998246 de la présente loi.
+l’entrée en vigueur de la modification du 9 octobre 1998250 de la présente loi.
 2 La durée de protection du certificat est calculée d’après l’art. 140e;
 
-ses effets ne commencent qu’au moment de la publication de la demande de certificat.
+ses effets ne commencent qu’au moment de la publication de la
+demande de certificat.
 3 La demande doit être déposée dans les deux mois qui suivent l’entrée
 
 en vigueur de la modification du 9 octobre 1998 de la présente loi. Si
@@ -3550,17 +3548,23 @@ le délai n’est pas respecté, l’Institut déclare la demande irrecevable.
 4 L’art. 48, al. 1, 2 et 4, s’applique par analogie à la période qui
 
 s’écoule entre l’expiration du brevet et la publication de la demande.
-Date de l’entrée en vigueur: 1er janvier 1956247
+Date de l’entrée en vigueur: 1er janvier 1956251
 Art. 89 al. 2, 90 al. 2 et 3, 91 al. 2 et 3, 96 al. 1 et 3, 101 al. 1, 105 al. 3:
-1er octobre 1959248
+1er octobre 1959252
 
-245
+249
 
 Introduit par le ch. I de la LF du 3 fév. 1995 (RO 1995 2879: FF 1993 III 666). Nouvelle
 teneur selon le ch. I de la LF du 9 oct. 1998, en vigueur depuis le 1er mai 1999
 (RO 1999 1363 1366; FF 1998 1346).
-246 RO 1999 1363; FF 1998 1346.
-247 ACF du 18 oct. 1955 (RO 1955 929)
-248 ACF du 8 sept. 1959 (RO 1959 891)
+250 RO 1999 1363; FF 1998 1346.
+251 ACF du 18 oct. 1955 (RO 1955 929)
+252 ACF du 8 sept. 1959 (RO 1959 891)
+
+51
+
+232.14
 
 52
+
+Propriété industrielle
