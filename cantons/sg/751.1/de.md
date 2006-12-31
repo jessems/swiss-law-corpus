@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "751.1"
 title: "Gesetz über die Gewässernutzung"
 lang: "de"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/80674/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/80678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16332"
 format: "pdf"
 ---
@@ -581,26 +581,25 @@ Art. 47. 107
 3. Streitigkeiten zwischen Beliehenen und anderen Nutzungsberechtigten.
 c) Verwaltungsgericht
 Art. 47bis.108
-1
-Das Verwaltungsgericht entscheidet ferner in Streitigkeiten zwischen Staat
+1 109
+
+2 Das Verwaltungsgericht entscheidet ferner in Streitigkeiten zwischen Staat
 
 und Beliehenen aus dem Verleihungsverhältnis.
 
 Übertretungen
 a) Strafen
-Art. 48.
-1 Mit Busse wird bestraft: 109
+Art. 48.110
+1 Mit Busse bis Fr. 20 000.- wird bestraft:
 1. wer die Einholung einer Bewilligung nach Art. 9, 10 und 14 oder einer
 Verleihung nach Art. 13 unterlässt;
 2. wer sich über die an eine Bewilligung oder Verleihung geknüpften
 Bedingungen oder Auflagen hinwegsetzt;
 3. wer beim Bau oder Betrieb von Wassernutzungsanlagen eine Verfügung
 der zuständigen Behörde missachtet.
-2 In schweren Fällen kann ausserdem mit Haft bestraft werden.
 b) Verwaltungsmassnahmen
 Art. 49.
-1
-Unabhängig von einem Strafverfahren kann die Regierung 110 den Fehlbaren
+1 Unabhängig von einem Strafverfahren kann die Regierung 111 den Fehlbaren
 zur Beseitigung der Anlage, zur Herstellung des früheren oder des
 vorgeschriebenen Zustandes und zur Nachzahlung der hinterzogenen
 Gebühren und Wasserzinse anhalten.
@@ -611,8 +610,7 @@ Art. 50.
 wohlerworbenen Rechte auf alle bestehenden Wassernutzungen Anwendung.
 b) ohne Verleihung anerkannte Anlagen
 Art. 51.
-1
-Die folgenden Nutzungsanlagen werden ohne Verleihungsurkunde
+1 Die folgenden Nutzungsanlagen werden ohne Verleihungsurkunde
 anerkannt:
 1. die vor 1860 geschaffenen Nutzungsanlagen in dem Umfang und in der
 Nutzungsart, wie sie am 1. Januar 1894 bestanden haben, sie unterliegen
@@ -620,49 +618,52 @@ der Wasserzinspflicht nicht;
 2. die zwischen 1860 und 1894 ohne Verleihung geschaffenen
 Nutzungsanlagen in dem Umfang und in der Nutzungsart, wie sie am 1.
 Januar 1894 bestanden haben; der nach den Vorschriften dieses
-Gesetzes111 berechnete Wasserzins wird um einen Drittel herabgesetzt;
+Gesetzes112 berechnete Wasserzins wird um einen Drittel herabgesetzt;
 3. die vor dem 4. Oktober 1948 ohne Verleihung geschaffenen
 Nutzungsanlagen an öffentlichen Grundwassern in dem Umfang und in der
 Nutzungsart, wie sie am 4. Oktober 1948 bestanden haben; sie unterliegen
 der Wasserzinspflicht nicht;
-4. die beim Inkrafttreten dieses Gesetzes 112 bestehenden Nutzungsanlagen an
+4. die beim Inkrafttreten dieses Gesetzes 113 bestehenden Nutzungsanlagen an
 öffentlichen Quellen in ihrem bisherigen Umfang und in ihrer bisherigen
 Nutzungsart; sie unterliegen der Wasserzinspflicht nicht.
 c) Anpassung der Wasserzinse
 Art. 52.
-1 Die Vorschriften dieses Gesetzes 113 über die Wasserzinse finden auf die vor
-Eintritt ihrer Rechtsgültigkeit114 erteilten Verleihungen Anwendung, sofern
+1 Die Vorschriften dieses Gesetzes 114 über die Wasserzinse finden auf die vor
+Eintritt ihrer Rechtsgültigkeit115 erteilten Verleihungen Anwendung, sofern
 die Fassung der Verleihungsurkunde dies zulässt, namentlich wenn darin die
-zukünftige Gesetzgebung vorbehalten wurde.115
-2 116
-...
-Vorschriften der Regierung117
+zukünftige Gesetzgebung vorbehalten wurde.116
+2 ...117
+Vorschriften der Regierung118
 Art. 53.
-1 Die Regierung 118 erlässt die für den Vollzug der Bundesgesetzgebung und
-des vorliegenden Gesetzes erforderlichen Vollzugsvorschriften119.
-2 Sie120 kann Vorschriften über den Schutz der Heil- und Mineralquellen
-jeder Grösse aufstellen.121
-3 Die Regierung 122 kann im Rahmen der eidgenössischen und kantonalen
+1
+Die Regierung 119 erlässt die für den Vollzug der Bundesgesetzgebung und
+des vorliegenden Gesetzes erforderlichen Vollzugsvorschriften120.
+2
+Sie121 kann Vorschriften über den Schutz der Heil- und Mineralquellen
+jeder Grösse aufstellen.122
+3 Die Regierung 123 kann im Rahmen der eidgenössischen und kantonalen
 Gesetzgebung mit andern Kantonen und Staaten Vereinbarungen über die
-Gewässernutzung abschliessen.123
-4 Sie124 kann durch Vereinbarungen mit andern Kantonen und Staaten die
+Gewässernutzung abschliessen.124
+4
+Sie125 kann durch Vereinbarungen mit andern Kantonen und Staaten die
 Voraussetzungen für Bau und Betrieb gemeinschaftlicher
-Wasserversorgungen schaffen.125
+Wasserversorgungen schaffen.126
 Aufhebung bisherigen Rechtes
 Art. 54.
-1 Es werden aufgehoben:
+1
+Es werden aufgehoben:
 
-1. das Gesetz über Benützung von Gewässern vom 1. Januar 1894 126,
+1. das Gesetz über Benützung von Gewässern vom 1. Januar 1894 127,
 2. das Nachtragsgesetz betreffend die Wasserzinse, die Konzessions- und die
-Wasserrechtskatastergebühren vom 1. Januar 1906127,
+Wasserrechtskatastergebühren vom 1. Januar 1906128,
 3. das Gesetz betreffend das Eigentumsrecht des Staates an den Seeufern
-vom 13. August 1846128,
+vom 13. August 1846129,
 4. vom Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911/22. Juni 1942129:
+1911/22. Juni 1942130:
 a) Art. 159 bis 162,
 b) in Art. 8 die Worte «ZGB 705, EG 159, 162 (Bewilligung zur Fortleitung
 von Quellen und Grundwasser)»,
-5. Art. 123 des Gesetzes über das Strassenwesen vom 17. März 1930 130.
+5. Art. 123 des Gesetzes über das Strassenwesen vom 17. März 1930 131.
 
 Vollzugsbeginn
 Art. 55.
@@ -678,7 +679,9 @@ Gewässerschutzgesetz vom 2. Dezember 1973, nGS 9, 737 (sGS 752.1); II.
 NG vom 1. Dezember 1977, nGS 12-85; Art. 34 EnG, nGS 25-60 (sGS
 741.1); Abschnitt II Ziff. 24 des III. NG zum VRP, nGS 31-27 (sGS 951.1);
 III. NG vom 9. November 1995, nGS 31-89; Art. 58 GschVG, nGS 32-22
-(sGS 752.2); Art. 12 VKoG vom 18. Juni 1998, nGS 34-12 (sGS 731.2).
+(sGS 752.2); Art. 12 VKoG vom 18. Juni 1998, nGS 34-12 (sGS 731.2);
+Abschnitt II Ziff. 18 des III. Nachtrags zum StP vom 21. November 2006,
+nGS 42-30 (sGS 962.1).
 2 Fassung gemäss III. NG.
 3 ABl 1959, 301.
 4 sGS 111.1.
@@ -720,9 +723,9 @@ SR 210.
 27 BG über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz)
 vom 22. Dezember 1916, SR 721.80.
 28 Eingefügt durch GschVG.
+
 29 Geändert durch III. NG zum VRP.
 30 Baudepartement; siehe Art. 25 lit. d GeschR, sGS 141.3.
-
 31 Art. 60 des BG über die Nutzbarmachung der Wasserkräfte
 (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 32 Art. 60 Abs. 3 des BG über die Nutzbarmachung der Wasserkräfte
@@ -792,9 +795,9 @@ Berechnung der Wasserzinse (Wasserzinsverordnung) vom 12. Februar 1918,
 SR 721.831.
 77 Geändert durch III. NG zum VRP.
 78 Fassung gemäss II. NG.
+
 79 Art. 10 der VV zum G über die Gewässernutzung, sGS 751.11.
 80 Fassung gemäss II. NG.
-
 81 Geändert durch III. NG zum VRP.
 82 Fassung gemäss II. NG.
 83 Geändert durch III. NG zum VRP.
@@ -829,36 +832,35 @@ Gewässernutzung, sGS 751.11.
 (Wasserrechtsgesetz) vom 22. Dezember 1916, SR 721.80.
 106 Geändert durch III. NG zum VRP.
 107 Fassung gemäss Art. 123 VRP.
-108 Eingefügt durch Art. 123 VRP; Abs. 1 aufgehoben durch III. NG zum
-VRP.
-109 Das Strafverfahren richtet sich nach Art. 244 ff. StP (Verfahren vor den
-Gemeindebehörden), sGS 962.1.
-110 Fassung gemäss III. NG.
-111 Art. 36 bis 37.
-112 5. Dezember 1960.
-113 Art. 36 bis 39.
-114 5. Dezember 1960.
-115 Fassung gemäss NG; vgl. Art. 19 der VV zum G über die
+108 Eingefügt durch Art. 123 VRP.
+109 Abs. 1 aufgehoben durch III. NG zum VRP.
+110 Geändert durch III. Nachtrag zum StP.
+111 Fassung gemäss III. NG.
+112 Art. 36 bis 37.
+113 5. Dezember 1960.
+114 Art. 36 bis 39.
+115 5. Dezember 1960.
+116 Fassung gemäss NG; vgl. Art. 19 der VV zum G über die
 Gewässernutzung, sGS 751.11.
-116 Abs. 2 und 3 aufgehoben durch II. NG.
-117 Fassung gemäss III. NG.
+117 Abs. 2 und 3 aufgehoben durch II. NG.
 118 Fassung gemäss III. NG.
-119 VV zum G über die Gewässernutzung, sGS 751.11. Siehe ferner V über
+119 Fassung gemäss III. NG.
+120 VV zum G über die Gewässernutzung, sGS 751.11. Siehe ferner V über
 den Materialbezug aus öffentlichen Gewässern, sGS 751.13. Vgl. auch das
 Kreisschreiben des Bau- und des Justizdepartementes über die grundbuchliche
 Behandlung wasserrechtlicher Fragen vom 16. September 1958, ABl 1958,
 655.
-120 Fassung gemäss III. NG.
-121 Art. 702 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+121 Fassung gemäss III. NG.
+122 Art. 702 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210; Art. 21 der VV zum G über die Gewässernutzung, sGS 751.11.
-122 Fassung gemäss III. NG.
-123 Eingefügt durch Art. 53 des EG zum eidgenössischen
+123 Fassung gemäss III. NG.
+124 Eingefügt durch Art. 53 des EG zum eidgenössischen
 Gewässerschutzgesetz.
-124 Fassung gemäss III. NG.
-125 Eingefügt durch Art. 53 des EG zum eidgenössischen
+125 Fassung gemäss III. NG.
+126 Eingefügt durch Art. 53 des EG zum eidgenössischen
 Gewässerschutzgesetz.
-126 bGS 3, 523.
-127 bGS 3, 531.
-128 bGS 3, 545.
-129 bGS 5, 3 (sGS 911.1).
-130 bGS 3, 383 (sGS 732.1).
+127 bGS 3, 523.
+128 bGS 3, 531.
+129 bGS 3, 545.
+130 bGS 5, 3 (sGS 911.1).
+131 bGS 3, 383 (sGS 732.1).
