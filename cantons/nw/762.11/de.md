@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "762.11"
 title: "Vollzugsverordnung zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/63954/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12225"
 format: "pdf"
 ---
@@ -150,9 +150,9 @@ III.
 § 11
 
 FINANZIERUNG
-Beitragssatz 8
+Beitragssatz 9
 
-Der Beitrag an die kantonale Familienausgleichskasse beträgt 1.75 Prozent des AHV-pflichtigen Einkommens.
+Der Beitrag an die kantonale Familienausgleichskasse beträgt 1.60 Prozent des AHV-pflichtigen Einkommens.
 § 12
 
 Lastenausgleich
@@ -307,3 +307,7 @@ NG 165.113
 8
 
 Fassung gemäss Regierungsratsbeschluss vom 9. November 2004, A 2004, 1922; in Kraft seit dem 1. Januar 2005
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 14. November 2006, A 2006, 1973; in Kraft seit 1. Januar 2007
