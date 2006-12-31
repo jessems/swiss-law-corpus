@@ -4,8 +4,8 @@ sr: "0.275.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436"
 title: "Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (mit Prot. und Erkl.)"
 lang: "de"
-version: "2005-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20050629/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20050629-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2436_2436_2436/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2436_2436_2436-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,12 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19901
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Oktober 1991
 In Kraft getreten für die Schweiz am 1. Januar 1992
 
-(Stand am 2. August 2005)
+(Stand am 1. Januar 2007)
 
 Präambel
 Die hohen Vertragsparteien dieses Übereinkommensin dem Bestreben, in ihren Hoheitsgebieten den Rechtsschutz der dort ansässigen
 Personen zu verstärken,
-in der Erwägung, dass es zu diesem Zweck geboten ist, die internationale Zuständigkeit ihrer Gerichte festzulegen, die Anerkennung von Entscheidungen zu
-erleichtern und ein beschleunigtes Verfahren einzuführen, um die Vollstreckung von
-Entscheidungen, öffentlichen Urkunden und gerichtlichen Vergleichen sicherzustellen,
+in der Erwägung, dass es zu diesem Zweck geboten ist, die internationale Zuständigkeit ihrer Gerichte festzulegen, die Anerkennung von Entscheidungen zu erleichtern und ein beschleunigtes Verfahren einzuführen, um die Vollstreckung von Entscheidungen, öffentlichen Urkunden und gerichtlichen Vergleichen sicherzustellen,
 im Bewusstsein der zwischen ihnen bestehenden Bindungen, die im wirtschaftlichen
 Bereich durch die Freihandelsabkommen zwischen der Europäischen Wirtschaftsgemeinschaft und den Mitgliedstaaten der Europäischen Freihandelsassoziation
 bestätigt worden sind,
@@ -37,8 +35,7 @@ unter Berücksichtigung des Brüsseler Übereinkommens vom 27. September 1968
 Erweiterungen der Europäischen Gemeinschaften geschlossenen Beitrittsübereinkommen,
 in der Überzeugung, dass die Ausdehnung der Grundsätze des genannten Übereinkommens auf die Vertragsstaaten des vorliegenden Übereinkommens die rechtliche
 und wirtschaftliche Zusammenarbeit in Europa verstärken wird,
-in dem Wunsch, eine möglichst einheitliche Auslegung des Übereinkommens
-sicherzustellen –
+in dem Wunsch, eine möglichst einheitliche Auslegung des Übereinkommens sicherzustellen –
 haben in diesem Sinne beschlossen, dieses Übereinkommen zu schliessen, und
 sind wie folgt übereingekommen:
 
@@ -182,8 +179,7 @@ in Schweden: Kapitel 10 Artikel 3 Satz 1 der Prozessordnung (Rättegångsbalken)
 
 –
 
-im Vereinigten Königreich: Vorschriften, nach denen die Zuständigkeit
-begründet wird durch
+im Vereinigten Königreich: Vorschriften, nach denen die Zuständigkeit begründet wird durch
 a) die Zustellung eines das Verfahren einleitenden Schriftstücks an den
 Beklagten während dessen vorübergehender Anwesenheit im Vereinigten Königreich,
 b) das Vorhandensein von Vermögenswerten des Beklagten im Vereinigten Königreich oder
@@ -217,10 +213,9 @@ in einem anderen Vertragsstaat verklagt werden,
 1.
 
 wenn ein Vertrag oder Ansprüche aus einem Vertrag den Gegenstand des
-Verfahrens bilden, vor dem Gericht des Ortes, an dem die Verpflichtung
-erfüllt worden ist oder zu erfüllen wäre; wenn ein individueller Arbeitsvertrag oder Ansprüche aus einem individuellen Arbeitsvertrag den Gegenstand
-des Verfahrens bilden, vor dem Gericht des Ortes, an dem der Arbeitnehmer
-gewöhnlich seine Arbeit verrichtet; verrichtet der Arbeitnehmer seine Arbeit
+Verfahrens bilden, vor dem Gericht des Ortes, an dem die Verpflichtung erfüllt worden ist oder zu erfüllen wäre; wenn ein individueller Arbeitsvertrag
+oder Ansprüche aus einem individuellen Arbeitsvertrag den Gegenstand des
+Verfahrens bilden, vor dem Gericht des Ortes, an dem der Arbeitnehmer gewöhnlich seine Arbeit verrichtet; verrichtet der Arbeitnehmer seine Arbeit
 gewöhnlich nicht in ein und demselben Staat, vor dem Gericht des Ortes, an
 dem sich die Niederlassung befindet, die den Arbeitnehmer eingestellt hat;
 
@@ -230,8 +225,7 @@ wenn es sich um eine Unterhaltssache handelt, vor dem Gericht des Ortes, an
 dem der Unterhaltsberechtigte seinen Wohnsitz oder seinen gewöhnlichen
 Aufenthalt hat, oder im Falle einer Unterhaltssache, über die im Zusammenhang mit einem Verfahren in Bezug auf den Personenstand zu entscheiden
 ist, vor dem nach seinem Recht für dieses Verfahren zuständigen Gericht, es
-sei denn, diese Zuständigkeit beruht lediglich auf der Staatsangehörigkeit
-einer der Parteien;
+sei denn, diese Zuständigkeit beruht lediglich auf der Staatsangehörigkeit einer der Parteien;
 
 3.
 
@@ -259,11 +253,9 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 
 6.
 
-wenn sie in ihrer Eigenschaft als Begründer, «trustee» oder Begünstigter
-eines «trust» in Anspruch genommen wird, der aufgrund eines Gesetzes oder
+wenn sie in ihrer Eigenschaft als Begründer, «trustee» oder Begünstigter eines «trust» in Anspruch genommen wird, der aufgrund eines Gesetzes oder
 durch schriftlich vorgenommenes oder schriftlich bestätigtes Rechtsgeschäft
-errichtet worden ist, vor den Gerichten des Vertragsstaats, in dessen
-Hoheitsgebiet der «trust» seinen Sitz hat;
+errichtet worden ist, vor den Gerichten des Vertragsstaats, in dessen Hoheitsgebiet der «trust» seinen Sitz hat;
 
 7.
 
@@ -289,8 +281,7 @@ dessen Bezirk einer der Beklagten seinen Wohnsitz hat;
 2.
 
 wenn es sich um eine Klage auf Gewährleistung oder um eine Interventionsklage handelt, vor dem Gericht des Hauptprozesses, es sei denn, dass diese
-Klage nur erhoben worden ist, um diese Person dem für sie zuständigen
-Gericht zu entziehen;
+Klage nur erhoben worden ist, um diese Person dem für sie zuständigen Gericht zu entziehen;
 
 3.
 
@@ -378,8 +369,7 @@ wenn die Vereinbarung nach der Entstehung der Streitigkeit getroffen wird;
 
 2.
 
-wenn sie dem Versicherungsnehmer, Versicherten oder Begünstigten die
-Befugnis einräumt, andere als die in diesem Abschnitt angeführten Gerichte
+wenn sie dem Versicherungsnehmer, Versicherten oder Begünstigten die Befugnis einräumt, andere als die in diesem Abschnitt angeführten Gerichte
 anzurufen;
 
 3.
@@ -394,8 +384,7 @@ schädigende Ereignis im Ausland eingetreten ist, es sei denn, dass eine solche 
 wenn sie von einem Versicherungsnehmer abgeschlossen ist, der seinen
 Wohnsitz nicht in einem Vertragsstaat hat, ausgenommen soweit sie eine
 Versicherung, zu deren Abschluss eine gesetzliche Verpflichtung besteht,
-oder die Versicherung von unbeweglichen Sachen in einem Vertragsstaat
-betrifft, oder
+oder die Versicherung von unbeweglichen Sachen in einem Vertragsstaat betrifft, oder
 
 5.
 
@@ -433,8 +422,7 @@ Sinne der Nummer 1 Buchstabe b verursacht werden;
 
 3.
 
-finanzielle Verluste im Zusammenhang mit der Verwendung oder dem
-Betrieb von Seeschiffen, Anlagen oder Luftfahrzeugen gemäss Nummer 1
+finanzielle Verluste im Zusammenhang mit der Verwendung oder dem Betrieb von Seeschiffen, Anlagen oder Luftfahrzeugen gemäss Nummer 1
 Buchstabe a, insbesondere Fracht- oder Charterverlust;
 
 4.
@@ -518,13 +506,11 @@ a)
 b)
 
 für Klagen, welche dingliche Rechte an unbeweglichen Sachen sowie
-die Miete oder Pacht von unbeweglichen Sachen zum Gegenstand
-haben, die Gerichte des Vertragsstaats, in dem die unbewegliche Sache
+die Miete oder Pacht von unbeweglichen Sachen zum Gegenstand haben, die Gerichte des Vertragsstaats, in dem die unbewegliche Sache
 belegen ist,
 für Klagen betreffend die Miete oder Pacht unbeweglicher Sachen zum
 vorübergehenden privaten Gebrauch für höchstens sechs aufeinander
-folgende Monate sind jedoch auch die Gerichte des Vertragsstaats
-zuständig, in dem der Beklagte seinen Wohnsitz hat, sofern es sich bei
+folgende Monate sind jedoch auch die Gerichte des Vertragsstaats zuständig, in dem der Beklagte seinen Wohnsitz hat, sofern es sich bei
 dem Mieter oder Pächter um eine natürliche Person handelt und weder
 die eine noch die andere Partei ihren Wohnsitz in dem Vertragsstaat
 hat, in dem die unbewegliche Sache belegen ist;
@@ -615,7 +601,7 @@ Das Gericht hat die Entscheidung so lange auszusetzen, bis festgestellt ist, das
 dem Beklagten möglich war, das den Rechtsstreit einleitende Schriftstück oder ein
 gleichwertiges Schriftstück so rechtzeitig zu empfangen, dass er sich verteidigen
 konnte, oder dass alle hierzu erforderlichen Massnahmen getroffen worden sind.
-An die Stelle des vorstehenden Absatzes tritt Artikel 15 des Haager Übereinkommens vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen, wenn das den Rechtsstreit einleitende Schriftstück gemäss dem erwähnten übereinkommen zu übermitteln war.
+An die Stelle des vorstehenden Absatzes tritt Artikel 15 des Haager Übereinkommens vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen, wenn das den Rechtsstreit einleitende Schriftstück gemäss dem erwähnten Übereinkommen zu übermitteln war.
 
 11
 
@@ -626,10 +612,8 @@ Zivilrechtspflege
 8. Abschnitt:
 Rechtshängigkeit und im Zusammenhang stehende Verfahren
 Art. 21
-Werden bei Gerichten verschiedener Vertragsstaaten Klagen wegen desselben
-Anspruchs zwischen denselben Parteien anhängig gemacht, so setzt das später
-angerufene Gericht das Verfahren von Amts wegen aus, bis die Zuständigkeit des
-zuerst angerufenen Gerichts feststeht.
+Werden bei Gerichten verschiedener Vertragsstaaten Klagen wegen desselben Anspruchs zwischen denselben Parteien anhängig gemacht, so setzt das später angerufene Gericht das Verfahren von Amts wegen aus, bis die Zuständigkeit des zuerst
+angerufenen Gerichts feststeht.
 Sobald die Zuständigkeit des zuerst angerufenen Gerichts feststeht, erklärt sich das
 später angerufene Gericht zugunsten dieses Gerichts für unzuständig.
 Art. 22
@@ -637,8 +621,7 @@ Werden bei Gerichten verschiedener Vertragsstaaten Klagen, die im Zusammenhang
 stehen, erhoben, so kann das später angerufene Gericht das Verfahren aussetzen,
 solange beide Klagen im ersten Rechtszug anhängig sind.
 Das später angerufene Gericht kann sich auf Antrag einer Partei auch für unzuständig erklären, wenn die Verbindung im Zusammenhang stehender Verfahren nach
-seinem Recht zulässig ist und das zuerst angerufene Gericht für beide Klagen
-zuständig ist.
+seinem Recht zulässig ist und das zuerst angerufene Gericht für beide Klagen zuständig ist.
 Klagen stehen im Sinne dieses Artikels im Zusammenhang, wenn zwischen ihnen
 eine so enge Beziehung gegeben ist, dass eine gemeinsame Verhandlung und Entscheidung geboten erscheint, um zu vermeiden, dass in getrennten Verfahren widersprechende Entscheidungen ergehen könnten.
 Art. 23
@@ -701,10 +684,9 @@ wird, ergangen ist;
 
 wenn das Gericht des Ursprungsstaats bei seiner Entscheidung hinsichtlich
 einer Vorfrage, die den Personenstand, die Rechts- und Handlungsfähigkeit
-sowie die gesetzliche Vertretung einer natürlichen Person, die ehelichen
-Güterstände oder das Gebiet des Erbrechts einschliesslich des Testamentsrechts betrifft, sich in Widerspruch zu einer Vorschrift des internationalen
-Privatrechts des Staates, in dem die Anerkennung geltend gemacht wird,
-gesetzt hat, es sei denn, dass die Entscheidung nicht zu einem anderen
+sowie die gesetzliche Vertretung einer natürlichen Person, die ehelichen Güterstände oder das Gebiet des Erbrechts einschliesslich des Testamentsrechts
+betrifft, sich in Widerspruch zu einer Vorschrift des internationalen Privatrechts des Staates, in dem die Anerkennung geltend gemacht wird, gesetzt
+hat, es sei denn, dass die Entscheidung nicht zu einem anderen Ergebnis ge-
 
 13
 
@@ -712,7 +694,8 @@ gesetzt hat, es sei denn, dass die Entscheidung nicht zu einem anderen
 
 Zivilrechtspflege
 
-Ergebnis geführt hätte, wenn die Vorschriften des internationalen Privatrechts dieses Staates angewandt worden wären;
+führt hätte, wenn die Vorschriften des internationalen Privatrechts dieses
+Staates angewandt worden wären;
 5.
 
 wenn die Entscheidung mit einer früheren Entscheidung unvereinbar ist, die
@@ -826,8 +809,7 @@ in Portugal an das «Tribunal Judicial de Círculo»;
 in der Schweiz:
 a) für Entscheidungen, die zu einer Geldleistung verpflichten, an den
 Rechtsöffnungsrichter/juge de la mainlevée/giudice competente a pronunciare sul rigetto dell’opposizione im Rahmen des Rechtsöffnungsverfahrens nach den Artikeln 80 und 81 des Bundesgesetzes über
-Schuldbetreibung und Konkurs3 /loi fédérale sur la poursuite pour
-dettes et la faillite/legge federale sulla esecuzione e sul fallimento,
+Schuldbetreibung und Konkurs3 /loi fédérale sur la poursuite pour dettes et la faillite/legge federale sulla esecuzione e sul fallimento,
 SR 281.1
 
 15
@@ -866,8 +848,8 @@ Gericht zuständig, in dessen Bezirk die Zwangsvollstreckung durchgeführt werde
 soll.
 Art. 33
 Für die Stellung des Antrags ist das Recht des Vollstreckungsstaats massgebend.
-Der Antragsteller hat im Bezirk des angerufenen Gerichts ein Wahldomizil zu
-begründen. Ist das Wahldomizil im Recht des Vollstreckungsstaats nicht vorgesehen, so hat der Antragsteller einen Zustellungsbevollmächtigten zu benennen.
+Der Antragsteller hat im Bezirk des angerufenen Gerichts ein Wahldomizil zu begründen. Ist das Wahldomizil im Recht des Vollstreckungsstaats nicht vorgesehen,
+so hat der Antragsteller einen Zustellungsbevollmächtigten zu benennen.
 Dem Antrag sind die in den Artikeln 46 und 47 angeführten Urkunden beizufügen.
 Art. 34
 Das mit dem Antrag befasste Gericht erlässt seine Entscheidung unverzüglich, ohne
@@ -995,7 +977,7 @@ Niederlanden: die Kassationsbeschwerde;
 
 –
 
-in Dänemark: ein Verfahren vor dem «øjesteret» mit Zustimmung des Justizministers;
+in Dänemark: ein Verfahren vor dem «højesteret» mit Zustimmung des Justizministers;
 
 –
 
@@ -1164,7 +1146,7 @@ Niederlanden: die Kassationsbeschwerde;
 
 –
 
-in Dänemark: ein Verfahren vor dem «øjesteret» mit Zustimmung des Justizministers;
+in Dänemark: ein Verfahren vor dem «højesteret» mit Zustimmung des Justizministers;
 
 –
 
@@ -1212,9 +1194,8 @@ im Vereinigten Königreich: ein einziger auf Rechtsfragen beschränkter
 Rechtsbehelf.
 
 Art. 42
-Ist durch die ausländische Entscheidung über mehrere mit der Klage geltend
-gemachte Ansprüche erkannt und kann die Entscheidung nicht im vollen Umfang
-zur Zwangsvollstreckung zugelassen werden, so lässt das Gericht sie für einen oder
+Ist durch die ausländische Entscheidung über mehrere mit der Klage geltend gemachte Ansprüche erkannt und kann die Entscheidung nicht im vollen Umfang zur
+Zwangsvollstreckung zugelassen werden, so lässt das Gericht sie für einen oder
 mehrere dieser Ansprüche zu.
 Der Antragsteller kann beantragen, dass die Zwangsvollstreckung nur für einen Teil
 des Gegenstands der Verurteilung zugelassen wird.
@@ -1268,8 +1249,7 @@ des Ursprungsstaats vollstreckbar ist und dass sie zugestellt worden ist;
 
 2.
 
-gegebenenfalls eine Urkunde, durch die nachgewiesen wird, dass der
-Antragsteller Prozesskostenhilfe im Ursprungsstaat erhält.
+gegebenenfalls eine Urkunde, durch die nachgewiesen wird, dass der Antragsteller Prozesskostenhilfe im Ursprungsstaat erhält.
 
 21
 
@@ -1278,10 +1258,10 @@ Antragsteller Prozesskostenhilfe im Ursprungsstaat erhält.
 Zivilrechtspflege
 
 Art. 48
-Werden die in Artikel 46 Nummer 2 und in Artikel 47 Nummer 2 angeführten
-Urkunden nicht vorgelegt, so kann das Gericht eine Frist bestimmen, innerhalb
-deren die Urkunden vorzulegen sind, oder sich mit gleichwertigen Urkunden begnügen oder von der Vorlage der Urkunden befreien, wenn es eine weitere Klärung
-nicht für erforderlich hält.
+Werden die in Artikel 46 Nummer 2 und in Artikel 47 Nummer 2 angeführten Urkunden nicht vorgelegt, so kann das Gericht eine Frist bestimmen, innerhalb deren
+die Urkunden vorzulegen sind, oder sich mit gleichwertigen Urkunden begnügen
+oder von der Vorlage der Urkunden befreien, wenn es eine weitere Klärung nicht für
+erforderlich hält.
 Auf Verlangen des Gerichts ist eine Übersetzung der Urkunden vorzulegen; die
 Übersetzung ist von einer hierzu in einem der Vertragsstaaten befugten Person zu
 beglaubigen.
@@ -1307,8 +1287,7 @@ dem Staat, in dem sie errichtet wurden, vollstreckbar sind, werden in dem Vollst
 Titel V:
 Allgemeine Vorschriften
 Art. 52
-Ist zu entscheiden, ob eine Partei im Hoheitsgebiet des Vertragsstaats, dessen
-Gerichte angerufen sind, einen Wohnsitz hat, so wendet das Gericht sein Recht an.
+Ist zu entscheiden, ob eine Partei im Hoheitsgebiet des Vertragsstaats, dessen Gerichte angerufen sind, einen Wohnsitz hat, so wendet das Gericht sein Recht an.
 
 22
 
@@ -1329,7 +1308,7 @@ an.
 Titel VI:
 Übergangsvorschriften
 Art. 54
-Die Vorschriften dieses Übereinkommens sind nur auf solche Klagen und öffentlichen Urkunden anzuwenden, die erhoben oder aufgenommen worden sind, nachdem dieses übereinkommen im Ursprungsstaat und, wenn die Anerkennung oder
+Die Vorschriften dieses Übereinkommens sind nur auf solche Klagen und öffentlichen Urkunden anzuwenden, die erhoben oder aufgenommen worden sind, nachdem dieses Übereinkommen im Ursprungsstaat und, wenn die Anerkennung oder
 Vollstreckung einer Entscheidung oder Urkunde geltend gemacht wird, im ersuchten
 Staat in Kraft getreten ist.
 Entscheidungen, die nach dem Inkrafttreten dieses Übereinkommens zwischen dem
@@ -1356,7 +1335,7 @@ Staaten nicht mehr angewandt, zu dem für diese Staaten das in Brüssel am 10. M
 
 Zivilrechtspflege
 
-19524 unterzeichnete Internationale übereinkommen zur Vereinheitlichung von
+19524 unterzeichnete Internationale Übereinkommen zur Vereinheitlichung von
 Regeln über den Arrest in Seeschiffe in Kraft tritt.
 
 4
@@ -1382,14 +1361,15 @@ Personen an Bord eines der Schiffe entweder durch die Ausführung oder Nichtausf
 von Vorschriften zugefügt hat;
 e) wenn die Seeforderung auf Hilfeleistung oder Bergung beruht oder
 f) wenn die Seeforderung durch eine Schiffshypothek oder ein sonstiges
-vertragliches Pfandrecht an dem Schiff gesichert ist, das mit Arrest
-belegt wurde.
+vertragliches Pfandrecht an dem Schiff gesichert ist, das mit Arrest belegt wurde.
 
 2.
 
-Ein Gläubiger kann sowohl das Schiff, auf das sich die Seeforderung
-bezieht, als auch jedes andere Schiff, das demjenigen gehört, der im Zeitpunkt des Entstehens der Seeforderung Eigentümer jenes Schiffes war, mit
-Arrest belegen lassen. Jedoch kann nur das Schiff, auf das sich die Seeforderung bezieht, wegen einer der in Nummer 5 Buchstaben o, p oder q aufgeführten Ansprüche und Rechte mit Arrest belegt werden.
+Ein Gläubiger kann sowohl das Schiff, auf das sich die Seeforderung bezieht, als auch jedes andere Schiff, das demjenigen gehört, der im Zeitpunkt
+des Entstehens der Seeforderung Eigentümer jenes Schiffes war, mit Arrest
+belegen lassen. Jedoch kann nur das Schiff, auf das sich die Seeforderung
+bezieht, wegen einer der in Nummer 5 Buchstaben o, p oder q aufgeführten
+Ansprüche und Rechte mit Arrest belegt werden.
 
 3.
 
@@ -1400,10 +1380,8 @@ Schiffe gelten als demselben Eigentümer gehörend, wenn alle Eigentumsanteile d
 Ist bei der Überlassung des Gebrauchs eines Schiffes die Schiffsführung dem
 Ausrüster unterstellt und schuldet dieser allein eine dieses Schiff betreffende
 Seeforderung, so kann der Gläubiger dieses Schiff oder jedes andere dem
-Ausrüster gehörende Schiff mit Arrest belegen lassen; jedoch kann kein
-anderes Schiff des Schiffseigners aufgrund derselben Seeforderung mit
-Arrest belegt werden. Entsprechendes gilt in allen Fällen, in denen eine
-andere Person als der Schiffseigner Schuldner einer Seeforderung ist.
+Ausrüster gehörende Schiff mit Arrest belegen lassen; jedoch kann kein anderes Schiff des Schiffseigners aufgrund derselben Seeforderung mit Arrest
+belegt werden. Entsprechendes gilt in allen Fällen, in denen eine andere Person als der Schiffseigner Schuldner einer Seeforderung ist.
 
 SR 0.747.323.1
 
@@ -1422,8 +1400,7 @@ die auf den Betrieb eines Schiffes zurückgehen;
 c) Bergung und Hilfeleistung;
 d) nach Massgabe einer Chartepartie oder auf andere Weise abgeschlossene Nutzungs- oder Mietverträge über ein Schiff;
 e) nach Massgabe einer Chartepartie oder eines Konnossements oder auf
-andere Weise abgeschlossene Verträge über die Beförderung von
-Gütern mit einem Schiff;
+andere Weise abgeschlossene Verträge über die Beförderung von Gütern mit einem Schiff;
 f) Verlust oder Beschädigung von zu Schiff beförderten Gütern einschliesslich des Gepäcks;
 g) grosse Haverei;
 h) Bodmerei;
@@ -1443,8 +1420,7 @@ Schiff.
 
 6.
 
-In Dänemark ist als «Arrest» für die in Nummer 5 Buchstaben o und p
-genannten Seeforderungen der «forbud» anzusehen, soweit hinsichtlich einer
+In Dänemark ist als «Arrest» für die in Nummer 5 Buchstaben o und p genannten Seeforderungen der «forbud» anzusehen, soweit hinsichtlich einer
 solchen Seeforderung nur ein «forbud» nach den §§ 646 bis 653 der Zivilprozessordnung (lov om rettens pleje) zulässig ist.
 
 7.
@@ -1463,12 +1439,12 @@ Zivilrechtspflege
 Titel VII:
 Verhältnis zum Brüsseler Übereinkommen und zu anderen Abkommen
 Art. 54b
-(1) Dieses übereinkommen lässt die Anwendung des am 27. September 1968 in
+(1) Dieses Übereinkommen lässt die Anwendung des am 27. September 1968 in
 Brüssel unterzeichneten Übereinkommens über die gerichtliche Zuständigkeit und
 die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen und des
 am 3. Juni 1971 in Luxemburg unterzeichneten Protokolls über die Auslegung des
 genannten Übereinkommens durch den Gerichtshof in der Fassung der Übereinkommen, mit denen die neuen Mitgliedstaaten der Europäischen Gemeinschaften
-jenem Übereinkommen und dessen Protokoll beigetreten sind, durch die Mitgliedstaaten der Europäischen Gemeinschaften unberührt. Das genannte übereinkommen
+jenem Übereinkommen und dessen Protokoll beigetreten sind, durch die Mitgliedstaaten der Europäischen Gemeinschaften unberührt. Das genannte Übereinkommen
 und dessen Protokoll zusammen werden nachstehend als «Brüsseler Übereinkommen» bezeichnet.
 (2) Dieses Übereinkommen wird jedoch in jedem Fall angewandt
 a)
@@ -1484,9 +1460,7 @@ der Artikel 21 und 22, wenn Verfahren in einem den Europäischen Gemeinschaften 
 
 c)
 
-in Fragen der Anerkennung und Vollstreckung, wenn entweder der
-Ursprungsstaat oder der ersuchte Staat nicht Mitglied der Europäischen
-Gemeinschaften ist.
+in Fragen der Anerkennung und Vollstreckung, wenn entweder der Ursprungsstaat oder der ersuchte Staat nicht Mitglied der Europäischen Gemeinschaften ist.
 
 (3) Ausser aus den in Titel III vorgesehenen Gründen kann die Anerkennung oder
 Vollstreckung versagt werden, wenn sich der der Entscheidung zugrunde liegende
@@ -1513,8 +1487,7 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 –
 
 das am 15. Juni 18695 in Paris unterzeichnete französisch-schweizerische
-Abkommen über die gerichtliche Zuständigkeit und die Vollstreckung
-gerichtlicher Urteile in Zivilsachen;
+Abkommen über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Urteile in Zivilsachen;
 
 –
 
@@ -1524,12 +1497,11 @@ Urteile und Entscheidungen in Zivil- und Handelssachen;
 –
 
 das am 2. November 19297 in Bern unterzeichnete deutsch-schweizerische
-Abkommen über die gegenseitige Anerkennung und Vollstreckung von
-gerichtlichen Entscheidungen und Schiedssprüchen;
+Abkommen über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen;
 
 –
 
-das am 16. März 1932 in Kopenhagen unterzeichnete übereinkommen zwischen Dänemark, Finnland, Island, Norwegen und Schweden über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen;
+das am 16. März 1932 in Kopenhagen unterzeichnete Übereinkommen zwischen Dänemark, Finnland, Island, Norwegen und Schweden über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen;
 
 –
 
@@ -1544,13 +1516,11 @@ gerichtlichen Entscheidungen und Schiedssprüchen;
 –
 
 das am 25. Oktober 1957 in Wien unterzeichnete belgisch-österreichische
-Abkommen über die gegenseitige Anerkennung und Vollstreckung von
-gerichtlichen Entscheidungen und öffentlichen Urkunden betreffend Unterhaltsverpflichtungen;
+Abkommen über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und öffentlichen Urkunden betreffend Unterhaltsverpflichtungen;
 
 –
 
-das am 29. April 195910 in Bern unterzeichnete belgisch-schweizerische
-Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen;
+das am 29. April 195910 in Bern unterzeichnete belgisch-schweizerische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen;
 
 –
 
@@ -1559,10 +1529,8 @@ Entscheidungen, Vergleichen und öffentlichen Urkunden in Zivil- und Handelssach
 
 –
 
-das am 16. Juni 1959 in Wien unterzeichnete belgisch-österreichische
-Abkommen über die gegenseitige Anerkennung und Vollstreckung von
-gerichtlichen Entscheidungen, Schiedssprüchen und öffentlichen Urkunden
-auf dem Gebiet des Zivil- und Handelsrechtes;
+das am 16. Juni 1959 in Wien unterzeichnete belgisch-österreichische Abkommen über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen, Schiedssprüchen und öffentlichen Urkunden auf dem
+Gebiet des Zivil- und Handelsrechtes;
 
 –
 
@@ -1586,8 +1554,7 @@ Zivilrechtspflege
 
 –
 
-das am 12. Juni 1961 in London unterzeichnete britisch-norwegische
-Abkommen über die gegenseitige Anerkennung und Vollstreckung gerichtlicher Entscheidungen in Zivilsachen;
+das am 12. Juni 1961 in London unterzeichnete britisch-norwegische Abkommen über die gegenseitige Anerkennung und Vollstreckung gerichtlicher Entscheidungen in Zivilsachen;
 
 –
 
@@ -1602,21 +1569,18 @@ dem Gebiet des Zivil- und Handelsrechts;
 
 –
 
-das am 15. Juli 1966 in Wien unterzeichnete französisch-österreichische
-Abkommen über die Anerkennung und die Vollstreckung von gerichtlichen
+das am 15. Juli 1966 in Wien unterzeichnete französisch-österreichische Abkommen über die Anerkennung und die Vollstreckung von gerichtlichen
 Entscheidungen und öffentlichen Urkunden auf dem Gebiet des Zivil- und
 Handelsrechtes;
 
 –
 
 das am 29. Juli 1971 in Luxemburg unterzeichnete luxemburgischösterreichische Abkommen über die Anerkennung und die Vollstreckung
-von gerichtlichen Entscheidungen und öffentlichen Urkunden auf dem
-Gebiet des Zivil- und Handelsrechtes;
+von gerichtlichen Entscheidungen und öffentlichen Urkunden auf dem Gebiet des Zivil- und Handelsrechtes;
 
 –
 
-das am 16. November 1971 in Rom unterzeichnete italienisch-österreichische Abkommen über die Anerkennung und Vollstreckung von
-gerichtlichen Entscheidungen in Zivil- und Handelssachen, von gerichtlichen
+das am 16. November 1971 in Rom unterzeichnete italienisch-österreichische Abkommen über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen in Zivil- und Handelssachen, von gerichtlichen
 Vergleichen und von Notariatsakten;
 
 –
@@ -1665,12 +1629,9 @@ sind.
 Art. 57
 (1) Dieses Übereinkommen lässt Übereinkommen unberührt, denen die Vertragsstaaten angehören oder angehören werden und die für besondere Rechtsgebiete die
 gerichtliche Zuständigkeit, die Anerkennung oder die Vollstreckung von Entscheidungen regeln.
-(2) Dieses übereinkommen schliesst nicht aus, dass ein Gericht eines Vertragsstaats,
-der Vertragspartei eines Übereinkommens nach Absatz 1 ist, seine Zuständigkeit auf
-ein solches übereinkommen stützt, und zwar auch dann, wenn der Beklagte seinen
-Wohnsitz in dem Hoheitsgebiet eines Vertragsstaats hat, der nicht Vertragspartei
-eines solchen Übereinkommens ist. In jedem Fall wendet dieses Gericht Artikel 20
-an.
+(2) Dieses Übereinkommen schliesst nicht aus, dass ein Gericht eines Vertragsstaats, der Vertragspartei eines Übereinkommens nach Absatz 1 ist, seine Zuständigkeit auf ein solches Übereinkommen stützt, und zwar auch dann, wenn der Beklagte
+seinen Wohnsitz in dem Hoheitsgebiet eines Vertragsstaats hat, der nicht Vertragspartei eines solchen Übereinkommens ist. In jedem Fall wendet dieses Gericht
+Artikel 20 an.
 (3) Entscheidungen, die in einem Vertragsstaat von einem Gericht erlassen worden
 sind, das seine Zuständigkeit auf ein in Absatz 1 bezeichnetes Übereinkommen
 gestützt hat, werden in den anderen Vertragsstaaten nach Titel III anerkannt und
@@ -1721,8 +1682,7 @@ der Europäischen Freihandelsassoziation sind;
 
 b)
 
-die Staaten, die nach diesem Zeitpunkt Mitglieder der Europäischen
-Gemeinschaften oder der Europäischen Freihandelsassoziation werden;
+die Staaten, die nach diesem Zeitpunkt Mitglieder der Europäischen Gemeinschaften oder der Europäischen Freihandelsassoziation werden;
 
 c)
 
@@ -1736,7 +1696,7 @@ Die Ratifikationsurkunden werden beim Schweizerischen Bundesrat hinterlegt.
 (3) Das Übereinkommen tritt am ersten Tag des dritten Monats in Kraft, der auf den
 Tag folgt, an dem zwei Staaten, von denen einer Mitglied der Europäischen Gemeinschaften und der andere Mitglied der Europäischen Freihandelsassoziation ist, ihre
 Ratifikationsurkunden hinterlegt haben.
-(4) Für jeden anderen Unterzeichnerstaat tritt das übereinkommen am ersten Tag
+(4) Für jeden anderen Unterzeichnerstaat tritt das Übereinkommen am ersten Tag
 des dritten Monats in Kraft, der auf die Hinterlegung seiner Ratifikationsurkunde
 folgt.
 30
@@ -1771,7 +1731,7 @@ Anwendung der Artikel 3, 32, 37, 40, 41 und 55 dieses Übereinkommens erforderli
 das Protokoll Nr. 1 festgelegten Erklärungen abzugeben.
 Art. 64
 (1) Dieses Übereinkommen wird zunächst für die Dauer von fünf Jahren geschlossen, gerechnet von seinem Inkrafttreten nach Artikel 61 Absatz 3; dies gilt auch für
-die Staaten, die das übereinkommen später ratifizieren oder ihm später beitreten.
+die Staaten, die das Übereinkommen später ratifizieren oder ihm später beitreten.
 (2) Nach Ablauf des anfänglichen Zeitraums von fünf Jahren verlängert sich das
 Übereinkommen stillschweigend um jeweils ein Jahr.
 (3) Nach Ablauf des anfänglichen Zeitraums von fünf Jahren kann jeder Vertragsstaat das Übereinkommen jederzeit durch eine an den Schweizerischen Bundesrat
@@ -1850,7 +1810,7 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 0.275.11
 
 Zu Urkund dessen haben die unterzeichneten Bevollmächtigten ihre Unterschrift
-unter dieses übereinkommen gesetzt.
+unter dieses Übereinkommen gesetzt.
 Geschehen zu Lugano am sechzehnten September neunzehnhundertachtundachtzig.
 (Es folgen die Unterschriften)
 
@@ -1883,8 +1843,7 @@ auf Artikel 5 Nummer 1 des Übereinkommens stützt;
 b)
 
 der Beklagte zum Zeitpunkt der Einleitung des Verfahrens seinen Wohnsitz
-in der Schweiz hatte; im Sinne dieses Artikels hat eine Gesellschaft oder
-juristische Person ihren Sitz in der Schweiz, wenn ihr statutarischer Sitz und
+in der Schweiz hatte; im Sinne dieses Artikels hat eine Gesellschaft oder juristische Person ihren Sitz in der Schweiz, wenn ihr statutarischer Sitz und
 der tatsächliche Mittelpunkt ihrer Tätigkeit in der Schweiz liegen und
 
 c)
@@ -1911,8 +1870,7 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 zurückgezogen werden.
 Art. Ib
 Jeder Vertragsstaat kann sich durch eine bei der Hinterlegung seiner Ratifikationsoder Beitrittsurkunde abgegebene Erklärung unbeschadet der Bestimmungen des
-Artikels 28 das Recht vorbehalten, in anderen Vertragsstaaten ergangene Entscheidungen nicht anzuerkennen und zu vollstrecken, wenn die Zuständigkeit des
-Gerichts des Ursprungstaats nach Artikel 16 Nummer 1 Buchstabe b ausschliesslich
+Artikels 28 das Recht vorbehalten, in anderen Vertragsstaaten ergangene Entscheidungen nicht anzuerkennen und zu vollstrecken, wenn die Zuständigkeit des Gerichts des Ursprungstaats nach Artikel 16 Nummer 1 Buchstabe b ausschliesslich
 dadurch begründet ist, dass der Beklagte seinen Wohnsitz in dem Ursprungsstaat hat
 und die unbewegliche Sache in dem Hoheitsgebiet des Staates belegen ist, der den
 Vorbehalt angebracht hat.
@@ -2019,7 +1977,7 @@ Protokoll Nr. 2
 
 Präambel
 Die hohen Vertragsparteien gestützt auf Artikel 65 dieses Übereinkommens,
-in Anbetracht der sachlichen Verknüpfung zwischen diesem übereinkommen und
+in Anbetracht der sachlichen Verknüpfung zwischen diesem Übereinkommen und
 dem Brüsseler Übereinkommen,
 in der Erwägung, dass dem Gerichtshof der Europäischen Gemeinschaften durch das
 Protokoll vom 3. Juni 1971 die Zuständigkeit zur Entscheidung über die Auslegung
@@ -2052,9 +2010,8 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 
 0.275.11
 
-schen Gemeinschaften sowie anderer besonders wichtiger, rechtskräftig
-gewordener Entscheidungen, die in Anwendung dieses Übereinkommens
-oder des Brüsseler Übereinkommens ergangen sind, an eine Zentralstelle;
+schen Gemeinschaften sowie anderer besonders wichtiger, rechtskräftig gewordener Entscheidungen, die in Anwendung dieses Übereinkommens oder
+des Brüsseler Übereinkommens ergangen sind, an eine Zentralstelle;
 –
 
 die Klassifizierung dieser Entscheidungen durch die Zentralstelle, erforderlichenfalls einschliesslich der Erstellung und Veröffentlichung von Übersetzungen und Zusammenfassungen;
@@ -2099,7 +2056,7 @@ sind wie folgt übereingekommen:
 1. Für die Zwecke dieses Übereinkommens werden die Bestimmungen, die für
 besondere Rechtsgebiete die gerichtliche Zuständigkeit, die Anerkennung oder die
 Vollstreckung von Entscheidungen regeln und in Rechtsakten der Organe der Europäischen Gemeinschaften enthalten sind oder künftig darin enthalten sein werden,
-ebenso behandelt wie die in Artikel 57 Absatz 1 bezeichneten übereinkommen.
+ebenso behandelt wie die in Artikel 57 Absatz 1 bezeichneten Übereinkommen.
 2. Ist ein Vertragsstaat der Auffassung, dass eine Bestimmung eines Rechtsaktes der
 Organe der Europäischen Gemeinschaften mit dem Übereinkommen nicht vereinbar
 ist, so fassen die Vertragsstaaten unbeschadet der Anwendung des in Protokoll Nr. 2
@@ -2124,7 +2081,7 @@ in Anbetracht der gegenüber den Mitgliedstaaten der Europäischen Freihandelsas
 in dem Bestreben, die Einheit des mit dem Übereinkommen geschaffenen Rechtssystems nicht zu beeinträchtigen,
 dass sie alles in ihrer Macht Stehende tun werden, um sicherzustellen, dass bei der
 Ausarbeitung gemeinschaftlicher Rechtsakte im Sinne der Nummer 1 des Protokolls
-Nr. 3 über die Anwendung von Artikel 57 die in dem übereinkommen niedergelegten Vorschriften über die gerichtliche Zuständigkeit sowie die Anerkennung und
+Nr. 3 über die Anwendung von Artikel 57 die in dem Übereinkommen niedergelegten Vorschriften über die gerichtliche Zuständigkeit sowie die Anerkennung und
 Vollstreckung von Entscheidungen beachtet werden.
 Zu Urkund dessen haben die Unterzeichneten ihre Unterschrift unter diese Erklärung
 gesetzt.
@@ -2143,8 +2100,7 @@ die Mitglieder der Europäischen Gemeinschaften sind
 Bei der Unterzeichnung des am 16. September 1988 in Lugano geschlossenen Übereinkommens über gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher
 Entscheidungen in Zivil- und Handelssachen erklären
 die Vertreter der Regierungen der Mitgliedstaaten der Europäischen Gemeinschaften.
-dass sie es für angezeigt halten, dass der Gerichtshof der Europäischen Gemeinschaften bei der Auslegung des Brüsseler Übereinkommens den Grundsätzen gebührend Rechnung trägt, die sich aus der Rechtsprechung zum Luganer übereinkommen
-ergeben.
+dass sie es für angezeigt halten, dass der Gerichtshof der Europäischen Gemeinschaften bei der Auslegung des Brüsseler Übereinkommens den Grundsätzen gebührend Rechnung trägt, die sich aus der Rechtsprechung zum Luganer Übereinkommen ergeben.
 Zu Urkund dessen haben die Unterzeichneten ihre Unterschrift unter diese Erklärung
 gesetzt.
 Geschehen zu Lugano am sechzehnten September neunzehnhundertachtundachtzig.
@@ -2164,10 +2120,8 @@ Entscheidungen in Zivil- und Handelssachen erklären
 die Vertreter der Regierungen der Mitgliedstaaten der Europäischen Freihandelsassoziation,
 dass sie es für angezeigt halten, dass ihre Gerichte bei der Auslegung des Luganer
 Übereinkommens den Grundsätzen gebührend Rechnung tragen, die sich aus der
-Rechtsprechung des Gerichtshofes der Europäischen Gemeinschaften und der
-Gerichte der Mitgliedstaaten der Europäischen Gemeinschaften zu denjenigen
-Bestimmungen des Brüsseler Übereinkommens ergeben, die in ihrem wesentlichen
-Gehalt in das Luganer übereinkommen übernommen worden sind.
+Rechtsprechung des Gerichtshofes der Europäischen Gemeinschaften und der Gerichte der Mitgliedstaaten der Europäischen Gemeinschaften zu denjenigen Bestimmungen des Brüsseler Übereinkommens ergeben, die in ihrem wesentlichen Gehalt
+in das Luganer Übereinkommen übernommen worden sind.
 Zu Urkund dessen haben die Unterzeichneten ihre Unterschrift unter diese Erklärung
 gesetzt.
 Geschehen zu Lugano am sechzehnten September neunzehnhundertachtundachtzig.
@@ -2181,6 +2135,11 @@ Zivilrechtspflege
 
 Geltungsbereich am 29. Juni 2005
 Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
 
 Belgien
 Dänemark*
@@ -2202,10 +2161,6 @@ Schweiz*
 Spanien
 Vereinigtes Königreich*
 Gibraltar
-*
-
-Ratifikation
-Beitritt (B)
 
 31. Juli
 1997
@@ -2241,8 +2196,6 @@ Beitritt (B)
 31. Juli
 1998
 
-In-Kraft-Treten
-
 1. Oktober
 1997
 1. März
@@ -2256,8 +2209,7 @@ In-Kraft-Treten
 1. September 1997
 1. Dezember 1993
 1. Dezember 1995
-1. Dezember
-1992
+1. Dezember 1992
 1. Februar
 1992
 1. Januar
@@ -2278,6 +2230,8 @@ In-Kraft-Treten
 1992
 1. Oktober
 1998
+
+*
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -2302,7 +2256,7 @@ auf Artikel 5 Nummer 1 des Übereinkommens stützt;
 b)
 
 der Beklagte zum Zeitpunkt der Einleitung des Verfahrens seinen Wohnsitz
-in der Schweiz hatte; im Sinne dieses Artikels hat eine Gesellschaft oder
+in der Schweiz hatte; im Sinne dieses Artikels hat eine Gesellschaft oder ju-
 
 Art. 1 Abs. 3 des BB vom 14. Dez. 1990 (AS 1991 2435)
 
@@ -2310,7 +2264,7 @@ Gerichtliche Zuständigkeit. Vollstreckung gerichtlicher Entscheidungen
 
 0.275.11
 
-juristische Person ihren Sitz in der Schweiz, wenn ihr statutarischer Sitz und
+ristische Person ihren Sitz in der Schweiz, wenn ihr statutarischer Sitz und
 der tatsächliche Mittelpunkt ihrer Tätigkeit in der Schweiz liegen und
 c)
 
@@ -2319,6 +2273,17 @@ diesem Absatz vorgesehenen Erklärung verzichtet hat.
 
 Die Schweizerische Eidgenossenschaft behält sich das in Artikel IV Absatz 2 des
 Protokolls Nr. 1 vorgesehene Recht vor, für die Zustellung von Schriftstücken zwischen gerichtlichen Amtspersonen von und nach der Schweiz die Einhaltung abweichender Formen zu verlangen.
+Am 12. Dezember 2006 erklärt die Schweiz, dass die in Artikel 37 Absatz 2 und
+Artikel 41 genannten zuständigen Behörden geändert wurden:15
+Artikel 37 Absatz 2
+«– in der Schweiz: eine Beschwerde beim Bundesgericht/Tribunal fédéral/Tribunale federale;»
+Artikel 41
+«– in der Schweiz: eine Beschwerde beim Bundesgericht/Tribunal fédéral/Tribunale federale;»
+Diese Änderung ist am 1. Januar 2007 wirksam geworden.
+
+15
+
+AS 2007 1339
 
 45
 
