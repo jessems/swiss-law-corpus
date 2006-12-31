@@ -3,18 +3,18 @@ jurisdiction: "SH"
 number: "412.100"
 title: "Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/73346/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73349/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14507"
 format: "pdf"
 ---
 
 Einführungsgesetz
 zum Berufsbildungsgesetz
-vom 28. März 1983
+vom 8. Mai 2006
 
-Der Grosse Rat des Kantons Schaffhausen,
-in Ausführung von Art. 65 Abs. 2 des Bundesgesetzes über die Berufsbildung (BBG) vom 19. April 1978 1) ,
+Der Kantonsrat Schaffhausen,
+gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung (BBG) vom 13. Dezember 2002,
 beschliesst als Gesetz:
 
 I.
@@ -22,12 +22,22 @@ I.
 Geltungsbereich
 
 Art. 1
-Berufsberatung, berufliche Vor-, Aus- und Weiterbildung
-1 Das Gesetz regelt die Berufsberatung, die berufliche Vor-, Aus- und Weiterbildung sowie die interkantonale Zusammenarbeit im Rahmen des
-Bundesgesetzes über die Berufsbildung vom 19. April 1978. 1)
-2 Der Regierungsrat kann den Geltungsbereich des Gesetzes oder bestimmter Gesetzesteile auf Berufe ausdehnen, die dem Berufsbildungsgesetz
+Geltungsbereich
+1 Das Gesetz dient dem Vollzug des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002 und regelt für sämtliche Berufsbereiche
 
-nicht unterstellt sind, und die erforderlichen Ausführungsbestimmungen erlassen.
+ausserhalb der Hochschulen:
+a) die berufliche Grundbildung, einschliesslich der Berufsmaturität;
+b) die höhere Berufsbildung;
+c) die Weiterbildung;
+d) die Qualifikationsverfahren;
+e) die Bildung von Bildungsverantwortlichen;
+f)
+
+die Zuständigkeit und die Grundsätze der Berufs-, Studien- und Laufbahnberatung.
+
+2 Der Regierungsrat kann den Geltungsbereich dieses Gesetzes oder bestimmter Gesetzesteile auf Bereiche ausdehnen, die dem
+
+Berufsbildungsgesetz nicht unterstellt sind, und die erforderlichen Ausführungsbestimmungen erlassen.
 
 II.
 
@@ -35,65 +45,56 @@ Zuständige Behörden
 
 Art. 2
 Regierungsrat
+1 Der Regierungsrat übt die Oberaufsicht aus über den Vollzug der eidgenössischen und kantonalen Vorschriften über die Berufsbildung.
+2 Er unterstützt in Zusammenarbeit mit den Organisationen der Arbeitswelt und den Berufsfachschulen die Berufsentwicklung.
+3 Der Regierungsrat wählt auf Antrag des Berufsbildungsrates die kantonalen Aufsichtskommissionen und gewährleistet eine angemessene
 
-Der Regierungsrat übt die Oberaufsicht aus über den Vollzug der eidgenössischen und kantonalen Vorschriften über die Berufsbildung.
+Vertretung aller beteiligten Bildungspartner.
+4 Er kann im Geltungsbereich dieses Gesetzes sowie im Fachhochschulbereich mit anderen Kantonen oder Schulträgern über die Trägerschaft,
+
+die Zusammenarbeit, den Besuch von Schulen, die Schulgeldbeiträge und die Leistungen an die Betriebskosten Vereinbarungen abschliessen.
+
 Art. 3
 Berufsbildungsrat
-1 Der Berufsbildungsrat beaufsichtigt den Vollzug. Er fördert und koordiniert das Berufsbildungswesen und erlässt in diesem Bereich
+1 Der Berufsbildungsrat berät das Erziehungsdepartement in allen strategischen Fragen der Berufsbildung, der Weiterbildung sowie der Berufs-,
 
-Ausführungsbestimmungen. Soweit diese finanzielle Folgen haben, hat er sie dem Regierungsrat zur Genehmigung zu unterbreiten.
+Studien- und Laufbahnberatung. Er kann dem Erziehungsdepartement Anträge stellen.
 2 Der Berufsbildungsrat wird vom Regierungsrat auf Amtsdauer gewählt.
-3 Er besteht aus 2) :
+3 Er besteht aus:
 
-a)
-b)
-c)
-d)
-e)
-f)
+a) dem Vorsteher bzw. der Vorsteherin des Erziehungsdepartements als Vorsitzender bzw. Vorsitzende;
+b) sechs Vertretern bzw. Vertreterinnen der Organisationen der Arbeitswelt;
+c) einem Vertreter bzw. einer Vertreterin der kantonalen Berufsfachschulen oder höheren Fachschulen;
+d) einem Vertreter bzw. einer Vertreterin des Berufsbildungsamtes.
+4 Der Berufsbildungsrat kann Geschäfte einem Arbeitsausschuss übertragen. Er kann weitere Fachleute und Vertreter der Lernenden mit
 
-dem Vorsteher des Erziehungsdepartementes als Vorsitzendem;
-drei Vertretern der Arbeitgeber;
-drei Vertretern der Arbeitnehmer;
-einem Vertreter der Landwirtschaft;
-dem Schulleiter einer Berufsschule;
-einem Berufsschullehrer.
+beratender Stimme für die Behandlung einzelner Geschäfte beiziehen.
+5 Der Berufsbildungsrat wählt die kantonalen Prüfungskommissionen sowie die kantonale Berufsmaturitätskommission. Er gewährt den
 
-4 An den Sitzungen des Berufsbildungsamt nimmt zudem mit beratender Stimme der Vorsteher des Amtes für Berufsbildung teil. Das
-
-Sekretariat wird vom Amt für Berufsbildung geführt.
-5 Der Berufsbildungsrat kann Geschäfte, die nicht von grundsätzlicher Bedeutung sind, einem Arbeitsausschuss übertragen. Er kann weitere
-
-Fachleute und Vertreter der Lehrlinge mit beratender Stimme für die Behandlung einzelner Geschäfte beiziehen.
+Organisationen der Arbeitswelt eine angemessene Vertretung.
 Art. 4
-Erziehungs-departement 3)
+Erziehungsdepartement
+1 Der unmittelbare Vollzug obliegt dem Erziehungsdepartement, soweit Gesetz oder Verordnung nichts anderes bestimmen.
 
-Der unmittelbare Vollzug obliegt dem Erziehungsdepartement 3) , soweit Gesetz oder Verordnung nichts anderes bestimmen. Das
-Erziehungsdepartement 3) ist auch zuständig für Verfügungen, welche die Gesetzgebung dem Entscheid der Kantone überlässt und für die nicht
+2 Das Erziehungsdepartement ist zuständig für Verfügungen, welche die Gesetzgebung dem Entscheid der Kantone überlässt und für die nicht
+
 ausdrücklich eine andere Behörde zuständig ist.
+3 Zur Erfüllung der Vollzugsaufgaben führt das Erziehungsdepartement ein Berufsbildungsamt.
+
 Art. 5
-Zuständigkeits-bereiche
+Zuständigkeitsbereiche
 
 Der Regierungsrat bestimmt durch Verordnung die Einzelheiten für den Vollzug und bezeichnet die Aufgabenbereiche des Regierungsrates, des
-Berufsbildungsrates, des Erziehungsdepartementes 3) , des Amtes für Berufsbildung, der Aufsichts- und der Prüfungskommissionen.
+Berufsbildungsrates, der Aufsichtskommissionen, des Erziehungsdepartements und des Berufsbildungsamtes.
 
 III.
-Art. 6
 
 Berufsberatung
 
-Allgemeine Berufsberatung
+Art. 6
+Berufs-, Studien- und Laufbahnberatung
 
-Die kantonale Zentralstelle für Berufsberatung sorgt als Abteilung des Amtes für Berufsbildung für die sachkundige Durchführung der
-allgemeinen Berufsberatung (Schul-, Berufs- und Laufbahnberatung).
-Art. 7
-Akademische Berufsberatung
-
-Das Erziehungsdepartement 3) führt eine Informations- und Beratungsstelle für die Studienwahl.
-Art. 8
-Weiterbildung der Berufsberater
-
-Die Berufsberater haben sich fachlich weiterzubilden. Das Nähere bestimmt das Erziehungsdepartement 3) .
+Die zuständige Abteilung des Berufsbildungsamtes sorgt für die sachkundige Durchführung der Berufs-, Studien- und Laufbahnberatung.
 
 IV.
 
@@ -101,344 +102,418 @@ Berufliche Grundausbildung
 
 1.
 
-Berufslehre
+Vorbereitung auf die berufliche Grundbildung
+
+Art. 7
+Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
+1 Der Kanton sorgt für ein bedarfsgerechtes Angebot an Möglichkeiten zur Vorbereitung auf die berufliche Grundbildung für Personen mit
+
+individuellen Bildungsdefiziten am Ende der obligatorischen Schulzeit.
+2 Er kann selbst Lehrgänge zur Vorbereitung auf die berufliche Grundbildung anbieten.
+3 Das Erziehungsdepartement kann den Abschluss von Lehrgängen zur Vorbereitung auf die berufliche Grundbildung mit einem kantonalen
+
+Ausweis zertifizieren.
+
+2.
+
+Berufliche Grundbildung
 
 a)
 
 Allgemeine Vorschriften
 
+Art. 8
+Ausbildungsplätze
+
+Das Berufsbildungsamt sorgt in Zusammenarbeit mit den Organisationen der Arbeitswelt für ein ausreichendes und bedarfsgerechtes Angebot an
+Ausbildungsplätzen im Bereich der beruflichen Grundbildung.
 Art. 9
 Aufsicht
 
-Das Erziehungsdepartement 3) sorgt für eine wirksame Aufsicht über die Lehrverhältnisse, die Einführungskurse, die Berufsschulen, die
-Lehrwerkstätten, die interkantonalen Fachkurse sowie die privaten Fachschulen, soweit diese auf die Lehrabschlussprüfung vorbereiten.
+Der Kanton sorgt für eine wirksame Aufsicht über die Lehrverhältnisse, die überbetrieblichen Kurse, die Berufsfachschulen, die
+Lehrwerkstätten, die interkantonalen Fachkurse sowie die privaten Fachschulen, soweit diese auf Qualifikationsverfahren vorbereiten.
 Art. 10
 Koordination
 
-Die Lehrerbetriebe, die Berufsschulen sowie die Organisatoren der Einführungskurse sind zur Zusammenarbeit und Koordination verpflichtet.
+Die Bildungspartner sind zur Zusammenarbeit und Koordination verpflichtet.
 Art. 11
-Lehrmeisterkurse
-1 Das Erziehungsdepartement 3) führt in Zusammenarbeit mit den Berufsverbänden Ausbildungskurse und Weiterbildungskurse für Lehrmeister
+Kurse für Berufsbildende
+1 Das Erziehungsdepartement regelt die Durchführung von obligatorischen Ausbildungskursen für Berufsbildende der beruflichen Praxis.
+2 Es kann die Organisationen der Arbeitswelt bei der Durchführung von Weiterbildungskursen für Berufsbildende unterstützen.
 
-durch.
-2 Das Erziehungsdepartement 3) kann mit Zustimmung des Berufsbildungsrates die Durchführung dieser Kurse Berufsverbänden übertragen,
-
-sofern diese Gewähr für eine einwandfreie Durchführung bieten und einen Teil der Kurskosten übernehmen.
 Art. 12
-Einführungskurse für Lehrlinge
+Überbetriebliche Kurse für Lernende
+1 Überbetriebliche Kurse ergänzen die Bildung in beruflicher Praxis und die schulische Bildung.
+2 Das Berufsbildungsamt sorgt unter Mitwirkung der Organisationen der Arbeitswelt für ein ausreichendes Angebot an überbetrieblichen Kursen
 
-Besteht kein Berufsverband im Sinne von Art. 16 BBG 4), so kann das Erziehungsdepartement 3) die Durchführung der Einführungskurse für
-Lehrlinge in Zusammenarbeit mit den interessierten Organisationen und den betroffenen Lehrmeistern selbst übernehmen oder an diese
-übertragen.
+und vergleichbaren dritten Lernorten.
+
+3 Besteht keine Organisation der Arbeitswelt, so kann das Erziehungsdepartement die Durchführung der überbetrieblichen Kurse für Lernende in
+
+Zusammenarbeit mit den interessierten Organisationen und den betroffenen Berufsbildnern selbst übernehmen oder interkantonale Lösungen
+anstreben.
+4 Sofern nicht eine schweizerische Aufsichtskommission hierfür zuständig ist, genehmigt in der Regel das Berufsbildungsamt das
+
+Kursreglement lokaler Kurskommissionen.
 Art. 13
-Lehrwerkstätten für Behinderte
-Der Kantonsrat 18) kann die Führung von Lehrwerkstätten für die berufliche Ausbildung von Behinderten beschliessen und die entsprechenden
+Andere Institutionen
 
-Kredite bewilligen.
+Der Regierungsrat beschliesst über die Führung von Lehrwerkstätten, Handelsmittelschulen oder anderen zu diesem Zweck anerkannten
+Institutionen für die Bildung in beruflicher Praxis.
 Art. 14
-Kranken- und Unfallversiche-rung
+Qualitätsentwicklung
+1 Das Erziehungsdepartement regelt die Methoden zur Qualitätssicherung und -entwicklung im Bereich der beruflichen Grundbildung.
+2 Die Qualitätsentwicklung erfolgt in der Regel nach den Grundsätzen, die unter den Kantonen sowie zwischen dem Bund und den Kantonen
 
-Lehrlinge müssen gegen die Folgen von Unfall und Krankheit versichert sein. Die minimalen Versicherungsleistungen setzt der
-Berufsbildungsrat fest, soweit sie nicht durch Bundesrecht oder eine andere kantonale Gesetzgebung festgelegt sind. Die Übernahme der
-Prämien für die Kranken- und Nichtberufsunfallversicherung ist im Lehrvertrag zu regeln.
-
+vereinbart werden.
 b)
 
-Lehrverhältnis
+Ausbildungsverhältnis
 
 Art. 15
-Ausbildungs-bewilligung
+Bildungsbewilligung
+1 Berufsbildende der beruflichen Praxis, die in einem Beruf Lernende ausbilden wollen, haben vorgängig den Nachweis über die
 
-Ein Lehrmeister, der in einem Beruf erstmals Lehrlinge ausbilden will, hat vorgängig den Nachweis über die Voraussetzungen für die
-Ausbildung von Lehrlingen gemäss Art. 10 Abs. 1 BBG zu erbringen und dem Erziehungsdepartement 3) ein diesbezügliches Gesuch einzurei
-chen. Die Genehmigung des Lehrvertrages im Einzelfall bleibt vorbehalten.
+Voraussetzungen für die Ausbildung von Lernenden zu erbringen und dem Berufsbildungsamt ein entsprechendes Gesuch einzureichen. Jenes
+ist zuständig für die Erteilung der Bildungsbewilligung.
+2 Berufsbildende der beruflichen Praxis unterstehen der Aufsicht des Berufsbildungsamtes.
 
 c)
 
 Beruflicher Unterricht
 
 Art. 16
-Schulträger
-1 Der Kanton sorgt für den beruflichen Unterricht der Lehrlinge durch die Führung eigener Berufsschulen, soweit er diese nicht Gemeinden,
+Berufsfachschulen
 
-Berufsverbänden, Betrieben oder gemeinnützigen Organisationen überträgt.
-2 Der Kantonsrat 18) beschliesst über eine allfällige Übertragung des beruflichen Unterrichts.
-3 Für die Zuteilung von Lehrlingen an ausserkantonale Berufsschulen ist das Erziehungsdepartement 3) zuständig.
-
+Der Regierungsrat sorgt mit der Führung von Berufsfachschulen für ein bedarfsgerechtes Angebot an beruflichem Unterricht.
 Art. 17
-Aufsichts-kommissionen/ Berufsschul-inspektoren
-1 Für jede Berufsschule wird durch den Schulträger eine Aufsichtskommission bestellt, in der er selbst, die Arbeitgeber, die Arbeitnehmer, die
+Zulassung
+1 Zur Berufsfachschule zugelassen werden Lernende mit Lehrort im Kanton Schaffhausen oder solche, deren Zulassung durch interkantonale
 
-Schulleiter und die Lehrerschaft vertreten sein müssen. Ist der Kanton nicht Schulträger, so ist ihm eine Vertretung einzuräumen.
-2 Führt ein Schulträger mehr als eine Berufsschule, so kann für diese Schulen eine gemeinsame Aufsichtskommission eingesetzt werden.
-3 Der Regierungsrat wählt die Aufsichtskommissionen, wenn der Kanton Schulträger ist.
-4 Der Regierungsrat bezeichnet die Berufsschulinspektoren.
+Vereinbarung geregelt ist.
+2 Alle übrigen Lernenden können zur Berufsfachschule im Rahmen der verfügbaren Plätze zugelassen werden.
+3 In der Regel werden Berufe mit mindestens zehn Lernenden pro Lehrjahr im Kanton und solche mit im Mehrjahresdurchschnitt weniger als
+
+zehn ausserkantonal beschult.
+4 Das Berufsbildungsamt legt den Ort des beruflichen Unterrichts fest und koordiniert diesen bei Bedarf in einer interkantonalen Vereinbarung.
 
 Art. 18
-Schulordnung
-1 Für die Berufsschulen erlassen die zuständigen Aufsichtskommissionen eine Schulordnung, welche Bestimmungen über die Organisation, die
+Aufsichtskommissionen
 
-Schulleitung, die Verwaltung, die Lehrerschaft, den Schulbetrieb und das Mitspracherecht der Schüler in Schulfragen enthalten muss.
-2 Die Schulordnungen sind dem Erziehungsdepartement 3) zur Genehmigung zu unterbreiten.
-
+Die Aufsichtskommissionen üben Aufsichtsfunktionen über die Schulen aus und sind Bindeglied zwischen der Berufsfachschule, der
+Arbeitswelt und der Gesellschaft.
 Art. 19
-Berufsmittel-schule, Freifächer, Stützkurse
-1 Bei Bedarf sind Berufsmittelschulen zu führen. Diese unterstehen der Trägerschaft jener Berufsschulen, denen sie angegliedert sind.
-2 Der Regierungsrat entscheidet über die Führung von Berufsmittelschulen und erlässt ergänzende Vorschriften über die Organisation und den
+Schulleitungen
+1 Jeder Berufsfachschule steht eine Schulleitung vor.
+2 In Zusammenarbeit mit den zuständigen Aufsichtskommissionen erlassen die Schulleitungen Leitbilder und regeln den ordnungsgemässen
 
-Besuch der Berufsmittelschulen.
-3 Das Erziehungsdepartement 3) erlässt Richtlinien über die Erteilung von Freifächern und die Führung von Stützkursen.
-4 Der Besuch der Berufsmittelschule, der Freifächer und der Stützkurse ist für die Lehrlinge unentgeltlich.
-
+Schulbetrieb durch den Erlass von Schulordnungen. Das Mitsprachrecht der Lehrenden und der Lernenden ist gewährleistet.
 Art. 20
-Stoffpläne und Stundenpläne
+Berufsmaturitätsschulen
+1 Bei Bedarf sind Berufsmaturitätsschulen zu führen. Diese unterstehen der Trägerschaft jener Berufsfachschulen, denen sie angegliedert sind.
+2 Der Regierungsrat entscheidet über die Führung von Berufsmaturitätsschulen und legt das Angebot an Fachrichtungen fest.
+3 Die kantonale Berufsmaturitätskommission erlässt ergänzende Vorschriften über die Organisation und den Besuch der Berufsmaturitätsschulen
 
-Die Berufsschulen erstellen aufgrund der vom Bund erlassenen Lehrpläne für jeden Beruf einen Stoffplan und für jedes Semester einen
-Stundenplan. Die Stoff- und die Stundenpläne bedürfen der Genehmigung durch die zuständige Aufsichtskommission.
+und ist für die Koordination des Aufnahmeverfahrens und der Abschlussprüfungen zuständig.
 Art. 21
+Freifächer, Stützkurse
+
+Die Berufsfachschulen sorgen für ein bedarfsgerechtes Angebot an Freifächern und Stützkursen.
+Art. 22
+Semester- und Stundenpläne
+
+Die Berufsfachschulen erstellen aufgrund der vom Bund erlassenen Lehrpläne für jeden Beruf Schullehrpläne und für jedes Semester
+Stundenpläne. Sie berücksichtigen die Bedürfnisse der Bildungspartner.
+Art. 23
 Dauer des Schuljahres
 
-Das Schuljahr umfasst 40 Unterrichtswochen.
-Art. 22
-Schulversuche
-
-Der Regierungsrat kann zur Verbesserung des Berufsbildungswesens im Rahmen der Bundesvorschriften und im Einvernehmen mit dem
-Bundesamt für Industrie, Gewerbe und Arbeit zeitlich befristete Schulversuche durchführen lassen.
-Art. 23
-Dienst- und Besoldungs-verhältnisse
-1 Für die Schulleiter, die Lehrerschaft und das übrige Personal der Berufsschulen gelten die Bestimmungen des Personalgesetzes 5) und die
-kantonalen Bestimmungen über die Besoldung 17) , wenn der Kanton Schulträger ist und keine besonderen Vorschriften bestehen.
-2 Die gleichen Bestimmungen bilden die Berechnungsgrundlagen für die Beitragsleistungen der öffentlichen Hand, wenn der Kanton nicht
-
-Schulträger ist.
+Das Schuljahr umfasst in der Regel 40 Unterrichtswochen.
 Art. 24
-Anstellung 17) , Weiterbildung, Altersentlastung, Anstellungsbe-dingungen, neue Stellen für hauptamtliche Lehrer
-1 Der Regierungsrat kann besondere Vorschriften über die Anstellung 17) , die Weiterbildung, die Altersentlastung sowie über weitere
+Schulentwicklungsprojekte
 
-Anstellungsbedingungen der Schulleiter und der Lehrerschaft erlassen. Er genehmigt die Schaffung neuer Stellen für hauptamtliche
-Berufsschullehrer.
-2 Diese Bestimmungen gelten für alle Berufsschulen unabhängig von der Trägerschaft.
-
+Das Erziehungsdepartement kann zur Verbesserung des Berufsbildungswesens im Rahmen der Bundesvorschriften und im Einvernehmen mit
+dem zuständigen Bundesamt zeitlich befristete Schulentwicklungsprojekte durchführen lassen.
 Art. 25
+Anstellungsbedingungen
+
+Für die Schulleiterinnen bzw. Schulleiter und die Lehrpersonen der kantonalen Berufsfachschulen gelten die Bestimmungen des
+Personalgesetzes, der Personalverordnung, der Berufsschullehrerverordnung sowie der Lohnverordnung.
+Art. 26
 Schulärztlicher Dienst
 
-Der Regierungsrat regelt die Organisation des schulärztlichen Dienstes. 16)
-
+Das Erziehungsdepartement regelt die Organisation des schulärztlichen Dienstes.
 d)
 
-Zwischen- und Lehrabschlussprüfungen
-
-Art. 26
-Prüfungs-kommissionen, Durchführung der Prüfungen
-1 Der Berufsbildungsrat wählt Prüfungskommissionen, in denen die Arbeitgeber, die Arbeitnehmer und die Berufsschulen angemessen vertreten
-
-sein müssen.
-2 Die Prüfungskommissionen überwachen die ordnungsgemässe Vorbereitung und Durchführung der Zwischen- und Lehrabschlussprüfungen
-
-und erlassen die dazu notwendigen Vorschriften.
-
-2.
-
-Anlehre
+Qualifikationsverfahren
 
 Art. 27
-Allgemeines
+Prüfungskommissionen; Durchführung der Qualifikationsverfahren
+1 Der Berufsbildungsrat legt die Aufgaben der Prüfungskommissionen in einem Organisationsreglement fest.
+2 Die Prüfungskommissionen überwachen die ordnungsgemässe Vorbereitung und Durchführung der ihr zugewiesenen Qualifikationsverfahren
 
-Die Bestimmungen dieses Gesetzes über die Berufslehre gelten sinngemäss auch für die Anlehre.
-Art. 28
-Genehmigung der Ausbildungs-grundlage
-
-Die Ausbildungsprogramme der Betriebe und die Lehrpläne der Berufsschulen bedürfen der Genehmigung durch das Erziehungsdepartement 3) .
-Art. 29
-Erreichen des Ausbildungs-zieles/Ausweis
-Das Erziehungsdepartement 3) setzt vor Ausstellung des Anlehrausweises entsprechende Fachexperten ein, die beurteilen, ob das
-
-Ausbildungsziel erreicht wurde.
+und erlassen die dazu notwendigen Vorschriften.
+3 Das Berufsbildungsamt regelt das Verfahren für die Anerkennung und Validierung von nicht formal erworbener Bildung.
 
 V.
 
-Berufliche Weiterbildung
+Höhere Berufsbildung
 
-Art. 30 7)
-Grundsatz
+Art. 28
+Vorbereitungskurse auf eidgenössische Berufsprüfungen oder höhere Fachprüfungen
+1 Das Erziehungsdepartement unterstützt die Bemühungen der zuständigen Organisationen der Arbeitswelt und der Bildungsanbieter für ein
 
-Der Kanton fördert die berufliche Weiterbildung und die Umschulung im Rahmen des Bundesrechts.
-Art. 31
-Trägerschaft/ Technikerschule
-1 Der Kanton kann eigene Schulen oder Kurse für die berufliche Weiterbildung führen oder Gemeinden, Berufsverbände, Betriebe oder andere
+bedarfsgerechtes Ausbildungsangebot.
+2 Es kann veranlassen, dass Vorbereitungskurse auf den Abschluss einer höheren Berufsbildung angeboten werden.
 
-Institutionen zur Führung ermächtigen.
-2 Der Kanton führt eine Technikerschule im Sinne von Art. 58 BBG 4) . Durch Beschluss des Kantonsrates 18) kann diese ganz oder
-
-vorübergehend aufgehoben werden.
+Art. 29
+Höhere Fachschulen
+1 Der Kanton kann eigene höhere Fachschulen führen.
+2 Die allgemeinen Bestimmungen für die Berufsfachschulen gelten sinngemäss.
 
 VI.
 
-Interkantonale Zusammenarbeit
+Weiterbildung
 
-Art. 32
-Interkantonale Zusammenarbeit
-
-Der Regierungsrat fördert und regelt die interkantonale Zusammenarbeit im Berufsbildungswesen.
+Art. 30
+Grundsatz
+1 Das Erziehungsdepartement unterstützt die Bemühungen der Bildungspartner für ein bedarfsgerechtes Weiterbildungsangebot.
+2 Es fördert die Qualitätssicherung und koordiniert insbesondere die berufsorientierte Weiterbildung.
 
 VII.
 
-Finanzierung
+Übertragung auf private Anbieter
+
+Art. 31
+Grundsatz
+1 Aufgaben dieses Gesetzes können mittels Leistungsvereinbarung auf private Anbieter übertragen werden. Die Leistungsvereinbarungen
+
+bedürfen der Genehmigung durch den Regierungsrat.
+
+2 Zuständig für die Übertragung der Führung von Berufsfachschulen im Sinne von Artikel 16 und höheren Fachschulen im Sinne von Artikel 29
+
+auf private Anbieter ist der Regierungsrat.
+3 Das Erziehungsdepartement beschliesst die Übertragung der übrigen Angebote auf private Anbieter.
+
+Art. 32
+Leistungsvereinbarung
+1 Beim Abschluss der Leistungsvereinbarung mit privaten Anbietern ist auf eine Gleichbehandlung aller Anbieter zu achten. Diese müssen
+
+Gewähr für die Führung einer Kosten- und Erlösrechnung und für die Erfüllung der gesetzlichen Bestimmungen und Qualitätsvorgaben bieten.
+2 Die Leistungsvereinbarungen regeln die zu erbringenden Leistungsangebote, die damit verbundenen Qualitätsvorgaben, Standards und
+
+finanziellen Mittel, die Verantwortlichkeiten sowie die Kontrolle durch das Erziehungsdepartement.
+
+VIII.
+
+Interkantonale Zusammenarbeit
 
 Art. 33
-Berufsberatung, Aufsicht, Prüfungen und Weiterbildung
-1 Der Kanton trägt nach Abzug allfälliger Bundesbeiträge sowie weiterer Einnahmen die Kosten für die Berufsberatung, den schulärztlichen
+Interkantonale Zusammenarbeit
 
-Dienst, die Aufsicht über die Lehrverhältnisse, das Prüfungswesen sowie für Weiterbildungseinrichtungen oder -kurse im Sinne von Art. 31
-dieses Gesetzes.
-2 An Weiterbildungseinrichtungen, die nicht durch den Kanton geführt werden, haben die Träger dieser Einrichtungen angemessene
-
-Eigenleistungen zu erbringen. Der Regierungsrat setzt diese fest.
-
+Für den Vollzug des Bundesrechts wird in all jenen Bereichen eine interkantonale Koordination angestrebt, wo dies die Zielerreichung fördert
+oder gar erst ermöglicht.
 Art. 34
-Beruflicher Unterricht 16)
-1 Der Kanton trägt nach Abzug allfälliger Bundesbeiträge sowie weiterer Einnahmen die anerkannten, nicht anderweitig gedeckten
+Interkantonaler Schulbesuch
+1 Das Berufsbildungsamt kann den Besuch eines ausserkantonalen Bildungsangebots bewilligen und die Kosten dafür ganz oder teilweise
 
-Betriebskosten der Berufsschulen, seiner Lehrwerkstätten, der durch ihn selbst durchgeführten Lehrmeisterkurse und der interkantonalen
-Fachkurse. 16)
-2 An Berufsschulen und Lehrwerkstätten, die nicht durch den Kanton geführt werden, haben die Träger dieser Einrichtungen angemessene
+übernehmen.
+2 Die zuständige Stelle bewilligt ausserkantonalen Lernenden und Grenzgängern den Besuch eines Bildungsangebotes im Rahmen der
 
-Eigenleistungen zu erbringen. Der Regierungsrat setzt diese fest.
-Art. 35
-Bauten
-1 Für kantonseigene Bauten kommt nach Abzug des Bundesbeitrages der Kanton auf.
-2 An nicht-kantonseigene Bauten kann der Kanton nach Abzug des Bundesbeitrages einen Staatsbeitrag bis zu 50 % der verbleibenden Kosten
-
-gewähren, wenn der Bedürfnisnachweis für den Vollzug dieses Gesetzes erbracht ist.
-3 Ist der Kanton Schulträger einer Berufsschule, so kann er bestehende Berufsschulbauten erwerben.
-4 Die Kredite sind auf dem ordentlichen Weg einzuholen.
-
-Art. 36
-Mietweise Übernahme von Berufsschul-bauten
-
-Die für die mietweise Übernahme bestehender Berufsschulbauten erforderlichen Kredite kann der Kantonsrat 18) beschliessen.
-Art. 37
-Übrige Veranstaltungen und Einrichtungen
-
-An die übrigen Veranstaltungen und Einrichtungen des Berufsbildungswesens werden Beiträge ausgerichtet. Diese richten sich in der Regel
-nach der Höhe der Bundesbeiträge.
-Art. 38
-Ausbildungs-beiträge
-
-Der Kanton gewährt, soweit notwendig, Ausbildungsbeiträge (Stipendien und Studiendarlehen). Das Nähere wird durch Dekret des Kantonsrates
-18) geregelt. 8)
-Art. 39
-Beiträge für den Besuch ausserkantonaler Ausbildungs-gänge
-1 Der Kanton kann Gesuchstellern, die einen im Kanton nicht angebotenen Ausbildungsgang im Geltungsbereich dieses Gesetzes absolvieren,
-
-Beiträge an das Schulgeld ausrichten.
-2 Die Beiträge sind so zu bemessen, dass die Absolventen ausserkantonaler Bildungseinrichtungen nicht besser gestellt werden als solche
-
-innerkantonaler Institutionen.
-3 Der Regierungsrat erlässt Vorschriften über die Anspruchsberechtigung und bestimmt die beitragsberechtigten Ausbildungsgänge sowie die
-
-Höhe der Beiträge.
-Art. 39a 9)
-1 Der Kanton richtet auf Gesuch hin Lehrlingen und Anlehrlingen für unentgeltliche leitende, betreuende oder beratende Tätigkeit im Rahmen
-ausserschulischer Jugendarbeit gemäss Art. 329e OR 10) eine Verdienstausfallentschädigung in der Höhe der Erwerbsausfallentschädigung für
-
-ledige Rekruten aus.
-2 Die Entschädigung wird grundsätzlich dem Gesuchsteller ausgerichtet. Richtet jedoch der Lehrbetrieb dem Lehrling oder Anlehrling für die
-
-Zeit des Jugendurlaubes den Lohn aus, so kommt die Entschädigung dem Lehrbetrieb zu, soweit sie die Lohnzahlung nicht übersteigt.
-3 Der Regierungsrat erlässt Vorschriften über die Anspruchsberechtigung, unter Berücksichtigung von Art. 2 des Bundesgesetzes über die
-Förderung der ausserschulischen Jugendarbeit (JFG) 11) .
-
-Art. 40
-Beitragsverein-barungen mit anderen Kantonen
-
-Der Regierungsrat kann mit anderen Kantonen über den Besuch von Schulen im Geltungsbereich dieses Gesetzes und die Leistung an die
-Betriebskosten Vereinbarungen abschliessen.
-
-VIII. Landwirtschaftliches Bildungszentrum
-Art. 41 7)
-Land- und hauswirtschaftliches Bildungszentrum
-
-Der Kanton führt für die land- und hauswirtschaftliche Berufsbildung ein Bildungszentrum. Das Nähere wird durch die Verordnung des
-Regierungsrates 12) geregelt.
+verfügbaren Plätze.
 
 IX.
 
-Rechtspflege
+Finanzierung
 
-Art. 42 7)
-Verfahren
+1.
 
-Das Rechtsmittelverfahren richtet sich unter Vorbehalt der Bestimmungen des Bundesrechts nach den Vorschriften des Gesetzes über den
-Rechtsschutz in Verwaltungssachen 13) .
+Grundsatz
+
+Art. 35
+Grundsatz, Bemessungsgrundlage
+1 Der Kanton trägt nach Abzug allfälliger Bundesbeiträge sowie weiterer Einnahmen die Kosten für das Leistungsangebot nach diesem Gesetz,
+
+soweit nachfolgend nicht abweichende Regelungen getroffen werden.
+2 Die Finanzierung richtet sich nach den Kosten, die sich bei einer ordnungsgemässen, effizienten und wirkungsvollen Durchführung der
+
+Leistung ergeben. Sie kann in Form von Pauschalen erfolgen.
+
+2.
+
+Finanzierung einzelner Leistungen
+
+Art. 36
+Ausbildung von Berufsbildenden
+1 Der Kanton leistet den Anbietenden Beiträge an die Ausbildung von Berufsbildenden.
+2 Die Beiträge betragen mindestens 30 Prozent der ausgewiesenen Kosten.
+
+Art. 37
+Überbetriebliche Kurse
+1 Der Kanton leistet den Anbietenden Beiträge an die Durchführung überbetrieblicher Kurse.
+2 Die Beiträge betragen einschliesslich der Bundesbeiträge mindestens 50, höchstens jedoch 75 Prozent der ausgewiesenen Kosten.
+
+Art. 38
+Qualifikationsverfahren
+1 Der Kanton leistet den Anbietenden Beiträge an die Durchführung von Qualifikationsverfahren.
+2 Die Beiträge decken höchstens die ausgewiesenen Kosten.
+
+Art. 39
+Höhere Berufsbildung
+1 Der Kanton leistet den Anbietenden Beiträge an Angebote der höheren Berufsbildung.
+2 Die Beiträge an Anbietende des Kantons decken höchstens die ausgewiesenen Kosten.
+3 An ausserkantonale Angebote werden Beiträge gemäss interkantonalen Vereinbarungen geleistet. Ist der Schul- bzw. Kursort nicht durch die
+
+interkantonale Vereinbarung bestimmt, legt das Berufsbildungsamt diesen in Absprache mit den Studierenden fest.
+Art. 40
+
+Weiterbildung
+1 Weiterbildungsangebote sind kostendeckend zu führen.
+2 Der Kanton kann besondere Angebote und Massnahmen fördern und die Anbietenden mit Beiträgen unterstützen.
+
+Art. 41
+Weitere Bildungsbestrebungen
+
+Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Lehrstellenförderung, Massnahmen zur Bildungs- und Qualitätsentwicklung
+und die Information und Dokumentation fördern und die Anbietenden mit Beiträgen unterstützen.
+Art. 42
+Interkantonale Projekte
+
+Der Kanton kann Beiträge an Organisationen und Projekte für die interkantonale Koordination leisten.
 Art. 43
-Frist
-1 Die Rechtsmittelfrist beträgt auf kantonaler Ebene 20 Tage.
-2 Die anordnende Behörde kann bei besonderer Dringlichkeit die Rekursfrist bis auf 48 Stunden abkürzen. 7)
+Bauten
+1 Der Kanton kann an nichtkantonseigene Bauten Beiträge leisten, wenn der Bedürfnisnachweis für den Vollzug dieses Gesetzes erbracht ist.
+2 Die Beiträge betragen höchstens 50 Prozent der Kosten.
+
+3.
+
+Schulgelder und Gebühren
 
 Art. 44
-Instanzen
-1 Verfügungen des Erziehungsdepartementes 3) und des Amtes für Berufsbildung können durch Rekurs beim Regierungsrat angefochten
+Anwendungsbereich
 
-werden.
-2 Verfügungen und Entscheide der Aufsichts- und Prüfungskommissionen können durch Rekurs an den Berufsbildungsrat weitergezogen
-
-werden, der als letzte kantonale Verwaltungsinstanz entscheidet.
-3 Vorbehalten bleibt die Beschwerdemöglichkeit an den Bundesrat bzw. das Bundesgericht gemäss Art. 68 lit. d und e BBG 12) oder durch
-
-Verwaltungsgerichtsbeschwerde an das Obergericht.
+Die nachfolgenden Bestimmungen gelten für Leistungen von kantonalen sowie in der Regel von privaten Anbietern, mit welchen eine
+Leistungsvereinbarung abgeschlossen wurde.
 Art. 45
-Strafverfolgung
+Wohnort
+1 Als Wohnort im Sinne der nachfolgenden Bestimmungen gilt unter Vorbehalt von Abs. 2 der zivilrechtliche Wohnsitz des derzeitigen bzw. des
 
-Zur Untersuchung und Beurteilung von Widerhandlungen im Sinne von Art. 70 bis 72 BBG 1) ist das Departement des Innern 3) zuständig.
+letzten Inhabers der elterlichen Sorge.
+2 Lernende bzw. Studierende haben ihren Wohnort im Kanton Schaffhausen, wenn sie vor Beginn der betreffenden Ausbildung während
+
+mindestens zweier Jahre ununterbrochen im Kanton wohnhaft waren.
+Art. 46
+Berufsberatung
+1 Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist unentgeltlich für Schüler und Schülerinnen, Jugendliche und Erwachsene,
+
+die im Kanton wohnhaft sind.
+2 Die Dienstleistungen der Berufs-, Studien- und Laufbahnberatung können durch ein erweitertes, kostenpflichtiges Angebot ergänzt werden.
+
+Die zuständige Stelle des Erziehungsdepartements kann in Härtefällen auf Gesuch hin die Kosten ganz oder teilweise erlassen.
+Art. 47
+Lehrgänge zur Vorbereitung auf die berufliche Grundbildung
+1 Kein Schulgeld wird erhoben von Lernenden mit Wohnort im Kanton.
+2 Für Lernende mit ausserkantonalem Wohnort wird ein Schulgeld in der Höhe von Fr. 140.- bis Fr. 800.- pro Semesterlektion in Rechnung
+
+gestellt.
+3 Über Ausnahmen entscheidet das Berufsbildungsamt.
+4 Für nichtberufsspezifisches, allgemeines Schulmaterial wird von allen Lernenden eine Gebühr in der Höhe von Fr. 200.- bis Fr. 1'000.- pro
+
+Schuljahr erhoben. Die zuständige Stelle des Erziehungsdepartements kann in Härtefällen auf Gesuch hin die Gebühr ganz oder teilweise
+erlassen.
+Art. 48
+Berufliche Grundbildung
+1 Der Besuch der Berufsfachschule und des Berufsmaturitätsunterrichts ist unentgeltlich für Lernende und Repetierende innerhalb der
+
+beruflichen Grundbildung mit Lehrort im Kanton.
+2 Der Besuch von Lehrwerkstätten, Handelsmittelschulen sowie des Berufsmaturitätsunterrichts nach Abschluss einer beruflichen Grundbildung
+
+ist für Lernende mit Wohnort im Kanton unentgeltlich.
+3 Für die übrigen Lernenden wird ein Schulgeld in der Höhe von Fr. 140.- bis Fr. 800.- pro Semesterlektion in Rechnung gestellt.
+4 Für nichtberufsspezifisches, allgemeines Schulmaterial kann eine Gebühr von Fr. 200.- bis Fr. 1'000.- pro Lehrjahr erhoben werden.
+5 Die zuständige Stelle des Erziehungsdepartements kann in finanziellen Härtefällen auf Gesuch hin die Gebühren und die Schulgelder ganz
+
+oder teilweise erlassen.
+
+Art. 49
+Qualifikationsverfahren
+1 Innerhalb der beruflichen Grundbildungen sind Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen
+
+Berufsattests und des eidgenössischen Berufsmaturitätszeugnisses gebührenfrei.
+2 Materialkosten und Raummieten aus Qualifikationsverfahren für Lernende innerhalb eines Bildungsverhältnisses sowie die Kosten des
+
+Qualifikationsverfahrens für Lernende ausserhalb eines Bildungsverhältnisses werden in Rechnung gestellt. Das Erziehungsdepartement legt die
+Höhe der berufsspezifischen Prüfungspauschalen fest. In Härtefällen kann auf Gesuch hin die Gebühr ganz oder teilweise erlassen werden.
+Art. 50
+Höhere Berufsbildung
+1 Für Angebote der höheren Berufsbildung wird von Studierenden mit Wohnort im Kanton ein Studiengeldbeitrag bis Fr. 5'000.-- pro Semester
+
+erhoben.
+2 Von ausserkantonalen Studierenden wird ein volles Studiengeld erhoben.
+3 Der Regierungsrat regelt die Gebühren für Aufnahme- und Prüfungsverfahren in der höheren Berufsbildung an kantonalen Schulen durch
+
+Verordnung. In Härtefällen kann auf Gesuch hin die Gebühr ganz oder teilweise erlassen werden.
+
+4.
+
+Entschädigungen
+
+Art. 51
+Der Regierungsrat regelt durch Verordnung die Entschädigung für die kantonalen Kommissionen im Bereich der Berufsbildung.
 
 X.
 
+Rechtspflege
+
+Art. 52
+Verfahren
+
+Das Rechtsmittelverfahren richtet sich unter Vorbehalt der Bestimmungen des Bundesrechts nach den Vorschriften des Gesetzes über den
+Rechtsschutz in Verwaltungssachen.
+Art. 53
+Frist
+1 Die Rechtsmittelfrist beträgt auf kantonaler Ebene 20 Tage.
+2 Die anordnende Behörde kann bei besonderer Dringlichkeit die Rekursfrist bis auf 48 Stunden abkürzen.
+
+Art. 54
+Instanzen
+1 Entscheide des Berufsbildungsamtes sind beim Erziehungsdepartement und solche des Erziehungsdepartements beim Regierungsrat mit
+
+Rekurs anfechtbar.
+2 Entscheide der Aufsichts- und Prüfungskommissionen können durch Rekurs an den Berufsbildungsrat weitergezogen werden, der als letzte
+
+kantonale Verwaltungsinstanz entscheidet.
+3 Vorbehalten bleibt die Beschwerdemöglichkeit an den Bundesrat bzw. das Bundesgericht gemäss Art. 61 BBG oder durch
+
+Verwaltungsgerichtsbeschwerde an das Obergericht.
+Art. 55
+Strafverfolgung
+
+Die Untersuchung und Beurteilung von Widerhandlungen im Sinne von Art. 62 bis 64 BBG obliegt dem Erziehungsdepartement bzw. den
+jeweils zuständigen Strafverfolgungsorganen.
+
+XI.
+
 Übergangs- und Schlussbestimmungen
 
-Art. 46
-Trägerschaft bestehender Berufsschulen
-1 Die Trägerschaft der im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Berufsschulen verbleibt bei den bisherigen Schulträgern.
-2 Beschliesst der Kantonsrat 18) die Übernahme der Trägerschaft einer solchen Berufsschule durch den Kanton, müssen gleichzeitig die
+Art. 56
+Übergangsbestimmung
 
-erforderlichen Schulräume sichergestellt sein.
-Art. 47
-Inkrafttreten, Aufhebung bisherigen Rechts
-1 Dieses Gesetz wird nach Annahme durch das Volk vom Regierungsrat in Kraft gesetzt 14) . Es ist im Amtsblatt zu veröffentlichen 15) und in
+Betreffend die Finanzierung der einzelnen Leistungen nach Art. 36 bis 43 des vorliegenden Gesetzes gelten bis zur Umsetzung der
+diesbezüglichen bundesrechtlichen Vorschriften die vor dem In-Kraft-Treten dieses Gesetzes geltenden Abrechnungsmodalitäten weiter.
+Art. 57
+In-Kraft-Treten, Aufhebung bisherigen Rechts
+1 Dieses Gesetz untersteht der Volksabstimmung.
+2 Der Regierungsrat bestimmt das In-Kraft-Treten 1).
+3 Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
 
-die kantonale Gesetzessammlung aufzunehmen.
-2 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
+4 Mit dem In-Kraft-Treten dieses Gesetzes werden aufgehoben:
 
-a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 20. September 1963 (Berfsbildungsgesetz) (Einführungsgesetz zum
-Berufsbildungsgesetz) vom 11. Dezember 1967;
-b) das Dekret über das Beitragswesen in der Berufsbildung vom 11. Dezember 1967;
-c) das Dekret über die Technikerschule für Berufstätige vom 22. April 1974;
-d) Art. 98 des Schulgesetzes vom 27. April 1981.
+a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 19. April 1978 (Berufsbildungsgesetz) (Einführungsgesetz zum
+Berufsbildungsgesetz) vom 28. März 1983 (SHR 412.100);
+b) Beschluss des Grossen Rates betreffend die Führung einer Höheren Kaufmännischen Gesamtschule (HKG) durch die Handelsschule des
+Kaufmännischen Vereins Schaffhausen vom 15. Januar 1996 (SHR 412.130).
 
 Fussnoten:
-Amtsblatt 1983, S. 727
-1) SR 412.10.
-2) Fassung von Abs. 3 gemäss G vom 1. November 1993, in Kraft getreten am 1.
-März 1994 (Amtsblatt 1993, S. 1185, 1994, S. 236).
-3) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1. Januar
-1987 (Amtsblatt 1986, S. 1043).
-4) SR 412.10.
-5) SHR 180.100.
-7) Fassung gemäss G vom 1. November 1993, in Kraft getreten am 1. März 1994
-(Amtsblatt 1993, S. 1185; 1994, S. 236).
-8) SHR 416.010.
-9) Fassung gemäss G vom 15 Juni 1992, in Kraft getreten am 1. Januar 1993
-(Amtsblatt 1992, S. 1265).
-
-10) SR 220.
-11) SR 446.
-12) SHR 412.101.
-13) SHR 172.200.
-14) In Kraft getreten am 1. April 1984.
-15) Amtsblatt 1983, S. 727.
-16) Fassung gemäss G vom 12. Januar 2004, in Kraft getreten am 1. August 2004
-(Amtsblatt 2004, S. 55, S. 595).
-17) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005
-(Amtsblatt 2004, S. 1825, S. 1875).
-18) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
-(Amtsblatt 2004, S. 707, S. 1263).
+Amtsblatt 2006, S. 1423
+1) In Kraft getreten am 1. Januar 2007 (Amtsblatt 2006, S. 1422).
+2) Amtsblatt 2006, S. 1423.
