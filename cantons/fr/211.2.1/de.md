@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/18646/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -108,10 +108,14 @@ von Gerichts- und Verwaltungsentscheiden, Zivilstandssachen mit
 Auslandbezug sowie Einbürgerungen betrifft.
 2. Gebietsmässige Organisation
 Art. 8
+
 Amtskreise
+
 1 Das Kantonsgebiet wird in Zivilstandskreise eingeteilt.
 2 Der Staatsrat legt die Zivilstandskreise fest und bestimmt für jeden Kreis
+
 den Amtssitz des Zivilstandsamtes.
+
 Art. 9
 Ernennung von Zivilstandsbeamtinnen und Zivilstandsbeamten
 1 Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
@@ -139,6 +143,7 @@ Zivilstandsgesetz
 
 Prüfung für den eidgenössischen Fachausweis für Zivilstandsbeamtinnen
 und -beamte abzulegen.
+
 3. Zivilstandsämter
 Art. 11
 Leitung
@@ -146,16 +151,18 @@ Eine Zivilstandsbeamtin oder ein Zivilstandsbeamter des Amtskreises, für
 den sie oder er ernannt wurde, wird mit der administrativen Leitung des
 Zivilstandsamtes beauftragt.
 Art. 12
-Trauungslokale
-1 Trauungen finden grundsätzlich im Trauungslokal des betroffenen
-Zivilstandsamtes statt.
-2 Die Trauungen können auch in anderen Trauungslokalen, die auf den
-Vorschlag einer Gemeinde hin vom Amt zuvor gutgeheissen worden sind,
-stattfinden. Für die Kosten dieser Trauungslokale kommen deren
-Eigentümer auf. Diese können von den Brautleuten eine Benützungsgebühr
-erheben.
-3 Die Trauungen können unter den im Ausführungsreglement festgelegten
-Bedingungen an einem anderen Ort als in einem Trauungslokal stattfinden.
+Lokale für Trauungen und die Eintragung von Partnerschaften
+1 Trauungen und Eintragungen von Partnerschaften finden grundsätzlich
+im Lokal des gewählten Zivilstandsamtes statt.
+2 Trauungen und Eintragungen von Partnerschaften können auch in
+anderen offiziellen Lokalen, die auf den Vorschlag einer Gemeinde hin
+vom Amt zuvor gutgeheissen worden sind, stattfinden. Für die Kosten
+dieser Lokale kommen deren Eigentümer auf. Diese können von den
+Brautleuten oder den einzutragenden Partnerinnen oder Partnern eine
+Benutzungsgebühr erheben.
+3 Trauungen und Eintragungen von Partnerschaften können unter den im
+Ausführungsreglement festgelegten Bedingungen an einem anderen Ort als
+in einem offiziellen Lokal stattfinden.
 3. KAPITEL
 Personal
 1. Im Allgemeinen
@@ -197,6 +204,7 @@ Disziplinarmassnahmen können nur nach einer Untersuchung
 ausgesprochen werden, die innerhalb von 6 Monaten nach Entdeckung des
 Vergehens eröffnet worden sein muss.
 2 Die Untersuchung wird von der Direktion eröffnet und geführt.
+
 Art. 17
 b) Eröffnung der Untersuchung
 Die Eröffnung der Disziplinaruntersuchung wird der betroffenen Person
@@ -316,7 +324,8 @@ Zivilstandsgesetz
 
 Art. 28
 Trauungszeiten
-1 Der Staatsrat legt die Zeiten für die Trauungen fest.
+1 Der Staatsrat legt die Zeiten für die Trauungen und die Eintragung von
+Partnerschaften fest.
 2 Er berücksichtigt dabei die Erwartungen der Bevölkerung.
 Art. 29
 Fälle mit Auslandbezug
@@ -346,17 +355,18 @@ Zuständige Behörde und Verfahren
 1 Das Verwaltungsgericht ist zuständig für die Beurteilung von
 Haftpflichtansprüchen nach Artikel 46 ZGB.
 2 Bei diesen Forderungen wird das Klageverfahren angewendet.
-Art. 34
-Rückgriff
-Der Rückgriff des Staates auf die Person, die den Schaden verschuldet hat,
-richtet sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer
-Amtsträger.
+
 8
 
 Zivilstandsgesetz
 
 211.2.1
 
+Art. 34
+Rückgriff
+Der Rückgriff des Staates auf die Person, die den Schaden verschuldet hat,
+richtet sich nach dem Gesetz über die Haftung der Gemeinwesen und ihrer
+Amtsträger.
 6. KAPITEL
 Verfahren
 1. Verwaltungsverfahren
@@ -391,18 +401,20 @@ d) dem für Einbürgerungen zuständigen Amt 3): die Zivilstandsachen von
 Personen, die ein Einbürgerungsgesuch eingereicht haben;
 e) der Einwohnerkontrolle der betreffenden Gemeinde: jede ihnen
 mitgeteilte oder von ihnen eingeschriebene Zivilstandssache.
-2 Haben Zivilstandsbeamtinnen oder -beamte Kenntnis davon, dass die
-verstorbene Person Erbinnen oder Erben gerader Linie oder der Seitenlinie
-hinterlässt, so merken sie dies in den Fällen nach den Buchstaben b und c
-in der Mitteilung an.
-1) Heute: Amt für Bevölkerung und Migration.
-2) Heute: Amt für Erbschafts- und Schenkungssteuern.
 
 9
 
 211.2.1
 
 Zivilstandsgesetz
+2
+
+Haben Zivilstandsbeamtinnen oder -beamte Kenntnis davon, dass die
+verstorbene Person Erbinnen oder Erben gerader Linie oder der Seitenlinie
+hinterlässt, so merken sie dies in den Fällen nach den Buchstaben b und c
+in der Mitteilung an.
+1) Heute: Amt für Bevölkerung und Migration.
+2) Heute: Amt für Erbschafts- und Schenkungssteuern.
 3) Heute: Amt für Zivilstandswesen und Einbürgerungen.
 
 2. Zivilverfahren
@@ -440,7 +452,6 @@ Direktion verpflichtet, für die Einleitung des Strafverfahrens zu sorgen.
 Zeugnis zu verweigern.
 4 Die Verletzung dieser Pflichten wird mit den Sanktionen nach Artikel
 143 der Strafprozessordnung vom 14. November 1996 bestraft.
-
 10
 
 Zivilstandsgesetz
