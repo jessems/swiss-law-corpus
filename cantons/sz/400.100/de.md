@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/83548/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/83549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -781,7 +781,7 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 
 ###### § 92[^41] 3. Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen dieses Gesetz oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften der Verordnung über den Strafprozess im Kanton Schwyz mit Haft oder Busse bis Fr. 50 000.- bestraft. Ausserdem sind widerrechtliche Gewinne nach den Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
+<sup>1</sup> Widerhandlungen gegen dieses Gesetz oder gegen die gestützt darauf erlassenen Vorschriften des Kantons und der Gemeinden werden nach den Vorschriften der Verordnung über den Strafprozess im Kanton Schwyz mit Busse bis Fr. 50 000.- bestraft. Ausserdem sind widerrechtliche Gewinne nach den Bestimmungen des Schweizerischen Strafgesetzbuches einzuziehen.
 
 <sup>2</sup> Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt nach sechs Jahren ein.
 
@@ -855,7 +855,7 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 
 <sup>4</sup> Die beim Inkrafttreten dieser Änderung bei den zuständigen Departementen hängigen Genehmigungsverfahren für Ausnahmen von kantonalen Bauvorschriften sind durch die Departemente zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (ABI 1995 590); vom 6. März 1996 (mit Verordnung über die amtliche Vermessung, Abl 1996 386); vom 8. Mai 1996 (Abl 1996 1405), vom 16. September 1998 (Abl 1998 1332) und vom 15. September 1999 (mit Strassenverordnung, Abl 1999 1408).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k).
 [^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderung vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 16. September 1998.
@@ -895,7 +895,7 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 [^38]: Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 [^39]: SRSZ 173.111.
 [^40]: Bisherige Bst. a und b am 8. Mai 1996 aufgehoben; Bst. c, d und e wurden zu a, b und c.
-[^41]: Abs. 1, 2 (neu) und 3 (neu) in der Fassung vom 8. Mai 1996.
+[^41]: Abs. 2 (neu) und 3 (neu) in der Fassung vom 8. Mai 1996 sowie Abs. 1 in der Fassung vom 15. Februar 2006.
 [^42]: Abs. 1 und 2 in der Fassung vom 8. Mai 1996.
 [^43]: GS 16-59.
 [^44]: SRSZ 390.300.
@@ -903,4 +903,4 @@ Der Regierungsrat ist mit dem Vollzug beauftragt. Er erlässt die erforderlichen
 [^46]: SRSZ 761.110.
 [^47]: SRSZ 454.110.
 [^48]: SRSZ 442.110.
-[^49]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332) und vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76).
+[^49]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090)..
