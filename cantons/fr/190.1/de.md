@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.1"
 title: "Gesetz über die Beziehungen zwischen den Kirchen und dem Staat"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/26595/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/26599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5798"
 format: "pdf"
 ---
@@ -42,6 +42,7 @@ b) Kirchliche Körperschaften
 1 Die anerkannten Kirchen organisieren sich als kirchliche Körperschaften
 auf der Ebene der Pfarrei (Kirchgemeinde) und wenn nötig auf regionaler
 und kantonaler Ebene gemäss Kirchenstatut.
+
 1
 
 Beziehungen zwischen den Kirchen und dem Staat – G
@@ -53,6 +54,7 @@ Beziehungen zwischen den Kirchen und dem Staat – G
 Die Pfarreien (Kirchgemeinden) und die anderen kirchlichen
 Körperschaften sind öffentlich-rechtliche Körperschaften, die mit
 Rechtspersönlichkeit ausgestattet sind.
+
 Art. 4
 c) Juristische Personen des Kirchenrechts
 Das Bistum Lausanne, Genf und Freiburg, das Domkapitel St. Niklaus, das
@@ -67,7 +69,6 @@ Beziehungen zwischen den anerkannten Kirchen und dem Staat sind die
 Spezialgesetzgebung oder Vereinbarungen massgebend.
 2. KAPITEL
 Organisation der kirchlichen Körperschaften
-
 Art. 6
 Autonomie
 Die kirchlichen Körperschaften sind gegenüber dem Staat und den
@@ -175,19 +176,20 @@ b) die juristischen Personen, die einen religiösen Zweck verfolgen.
 Kantonssteuern vorgesehen sind oder angeordnet werden.
 Art. 14
 Interkonfessionelle Steuerverteilung
-1 Gehören Ehegatten nicht der Konfession derselben anerkannten Kirche an
-oder gehört nur ein Ehegatte der Konfession einer solchen Kirche an, so
-wird das Besteuerungsrecht halbiert. Sind in der Familie Kinder
-vorhanden, so wird das Besteuerungsrecht in drei Teile geteilt; das letzte
-Drittel wird entsprechend der Konfession der Kinder aufgeteilt.
+1 Gehören Ehegatten oder eingetragene Partner nicht der Konfession
+derselben anerkannten Kirche an oder gehört nur einer von ihnen der
+Konfession einer solchen Kirche an, so wird das Besteuerungsrecht
+halbiert. Sind Kinder vorhanden, so wird das Besteuerungsrecht in drei
+Teile geteilt; das letzte Drittel wird entsprechend der Konfession der
+Kinder aufgeteilt.
 2 Das Recht zur Besteuerung der juristischen Personen wird im Verhältnis
-der Zahl der römisch-katholischen Einwohner zur Zahl der evangelischreformierten Einwohner aufgeteilt, die in der Sitzgemeinde der juristischen
-4
+der Zahl der römisch-katholischen Einwohner zur Zahl der evangelisch4
 
 Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+reformierten Einwohner aufgeteilt, die in der Sitzgemeinde der juristischen
 Person wohnen. Massgebend sind die Bevölkerungszahlen der letzten
 eidgenössischen Volkszählung.
 Art. 15
@@ -205,16 +207,12 @@ Personen als auch die juristischen Personen besteuert werden; in diesem
 Fall müssen Einkommen und Vermögen, bzw. Gewinn und Kapital
 besteuert werden.
 Art. 16
-
 Steuerfuss
-
 1 Der Steuerfuss der Kirchensteuern ist in Prozenten der entsprechenden
-
 einfachen Kantonssteuer festgesetzt.
 2 Der maximale Steuerfuss beträgt:
 a) 20 % der einfachen Kantonssteuer für die natürlichen Personen;
 b) 10 % der einfachen Kantonssteuer für die juristischen Personen.
-
 Art. 17
 Berechnung
 1
@@ -226,15 +224,16 @@ kostenlos zur Verfügung.
 2 Im Übrigen sind die Bestimmungen des Gesetzes über die direkten
 Kantonssteuern betreffend die Steuerveranlagung sowie den Steuerbezug
 und die Steuersicherung sinngemäss anwendbar.
-Art. 17a Bezug
-1 Die von den natürlichen Personen geschuldeten Kirchensteuern können
-auf Grund einer Vereinbarung mit den interessierten Pfarreien
+
 5
 
 Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+Art. 17a Bezug
+1 Die von den natürlichen Personen geschuldeten Kirchensteuern können
+auf Grund einer Vereinbarung mit den interessierten Pfarreien
 (Kirchgemeinden) vom Staat oder von einer Gemeinde bezogen werden.
 Der Bezug der Steuern umfasst auch die Behandlung der Streitfälle.
 2 Die von den juristischen Personen geschuldete Steuer wird mittels einer
@@ -270,7 +269,6 @@ Die Pfarreien (Kirchgemeinden) leisten Beiträge an die Finanzierung:
 a) der überpfarreilichen Aufgaben der römisch-katholischen Kirche im
 Kanton sowie des freiburgischen Anteils an den diözesanen und
 interdiözesanen Verwaltungsaufgaben;
-b) der kantonalen Aufgaben der evangelisch-reformierten Kirche.
 
 6
 
@@ -278,6 +276,7 @@ Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+b) der kantonalen Aufgaben der evangelisch-reformierten Kirche.
 Art. 20
 Finanzausgleich
 Die anerkannten Kirchen gewährleisten durch eine von den Pfarreien
@@ -316,16 +315,16 @@ Gefängnissen, die Seelsorge auszuüben.
 2 Die Ausübung der Seelsorge und die Vergütung werden vertraglich
 geregelt.
 
-Art. 24
-Administrative Zusammenarbeit
-1 Der Staat und die Gemeinden wirken bei der Erstellung des
-Mitgliederregisters der kirchlichen Körperschaften unentgeltlich mit. Sie
 7
 
 Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+Art. 24
+Administrative Zusammenarbeit
+1 Der Staat und die Gemeinden wirken bei der Erstellung des
+Mitgliederregisters der kirchlichen Körperschaften unentgeltlich mit. Sie
 liefern den kirchlichen Körperschaften namentlich die Daten über die
 Konfessionszugehörigkeit der betroffenen Personen.
 2 Unter den zwischen den betroffenen Parteien vereinbarten Bedingungen
@@ -360,15 +359,16 @@ Privatrechts Vorrechte im Sinne von Artikel 29 gewähren, wenn die
 Gemeinschaft:
 a) sich auf eine in der Schweiz überlieferte religiöse Bewegung oder auf
 eine solche von weltweiter Bedeutung beruft, und
-b) dem Ökumenischen Rat der Kirchen angehört oder seit dreissig Jahren
-im Kanton zugegen ist, und
-c) im Kanton mindestens hundert Mitglieder zählt, und
+
 8
 
 Beziehungen zwischen den Kirchen und dem Staat – G
 
 190.1
 
+b) dem Ökumenischen Rat der Kirchen angehört oder seit dreissig Jahren
+im Kanton zugegen ist, und
+c) im Kanton mindestens hundert Mitglieder zählt, und
 d) in Form eines Vereins mit Sitz und Kultusstätte im Kanton organisiert
 ist, und
 e) die Grundsätze der schweizerischen Rechtsordnung respektiert.
@@ -503,6 +503,7 @@ Ist die Revision innerhalb von fünf Jahren seit Inkrafttreten des 6.
 Kapitels dieses Gesetzes nicht beendet oder wird die revidierte Verfassung
 in der kirchlichen Volksabstimmung verworfen, so wird ein zweites
 Revisionsverfahren für eine Dauer von drei Jahren eröffnet.
+
 7. KAPITEL
 Schlussbestimmungen
 Art. 38
@@ -585,3 +586,9 @@ seiner ständigen Ordnung der bisherigen Gesetzgebung unterstellt.
 1998 (StRB 16.12.1997).
 
 13
+
+Beziehungen zwischen den Kirchen und dem Staat – G
+
+190.1
+
+14
