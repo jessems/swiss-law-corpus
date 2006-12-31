@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.0
 
 (Legge sulle banche, LBCR)1
-dell’8 novembre 1934 (Stato 6 dicembre 2005)
+dell’8 novembre 1934 (Stato 27 dicembre 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter, 64 e 64bis della Costituzione federale2;
@@ -65,7 +65,7 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 5
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 
 1
@@ -124,7 +124,7 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -179,11 +179,11 @@ Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 199
 (RU 1995 246 252; FF 1993 I 609).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 
 3
@@ -228,18 +228,18 @@ Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609). Nuovo testo giusta il n. I della LF del 22 apr. 1999,
 in vigore dal 1° ott. 1999 (RU 1999 2405 2407; FF 1998 3007 ). Vedi anche le disp. fin.
-di questa modificazione alla fine del presente testo.
+di questa modifica alla fine del presente testo.
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 in vigore dal 1° gen. 2006 (RS 961.01).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -356,7 +356,7 @@ in vigore dal 1° gen. 2006 (RS 961.01).
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 in vigore dal 1° gen. 2006 (RS 961.01).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -422,7 +422,7 @@ Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 2109 2110; FF 1994 IV 923). Nuovo testo giusta il n. II 6 dell’all. alla LF del
 17 dic. 2004 sulla sorveglianza degli assicuratori, in vigore dal 1° gen. 2006 (RS 961.01).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
@@ -483,7 +483,7 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° gen. 2005 (RS 951.11).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -516,7 +516,6 @@ Art. 4quinquies 51
 
 toposte alla vigilanza da parte di un’autorità di sorveglianza sulle banche o sui mercati finanziari, le informazioni e i documenti non accessibili al pubblico e necessari
 alla vigilanza su base consolidata, alle seguenti condizioni:
-a.
 
 44
 45
@@ -527,17 +526,14 @@ a.
 50
 51
 
-le informazioni sono utilizzate unicamente a scopi di controllo interno o di
-vigilanza diretta sulle banche o su altri mediatori finanziari sottoposti al
-regime d’autorizzazione52;
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
@@ -550,6 +546,12 @@ Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 952.0
 
 Credito
+
+a.
+
+le informazioni sono utilizzate unicamente a scopi di controllo interno o di
+vigilanza diretta sulle banche o su altri mediatori finanziari sottoposti al
+regime d’autorizzazione52;
 
 b.
 
@@ -598,7 +600,7 @@ casi debba inoltre essere allestito un conto di gruppo.55
 
 10
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Nuovo testo giusta il n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
@@ -606,7 +608,7 @@ Nuovo testo giusta il n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 199
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -727,7 +729,7 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta l’art. 17 n. 2 disp. fin. e trans. tit. XXIV - XXXIII CO, in vigore dal
 1° lug. 1937 (RS 220 in fine).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -778,7 +780,7 @@ Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto
 1° lug. 2004 (RS 221.301).
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227 1307; FF 1991 III 1).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
@@ -835,7 +837,7 @@ con questo genere di attività, come operazioni di controllo, di liquidazione, d
 
 14
 
-Vedi anche le disp. fin. della modificazione del 18 mar. 1994 (RU 1995 246) alla fine del
+Vedi anche le disp. fin. della modifica del 18 mar. 1994 (RU 1995 246) alla fine del
 presente testo.
 Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
@@ -843,7 +845,7 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -936,9 +938,7 @@ legge e vigila sull’osservanza delle prescrizioni legali.
 documenti che le occorrono per l’adempimento del proprio compito; essa ha facoltà
 di chiedere rapporti ai revisori, segnatamente il rapporto di revisione d’una banca, e
 di ordinare revisioni straordinarie.
-3 La Commissione delle banche è autorizzata a trasmettere alle altre autorità svizzere
 
-di vigilanza sui mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.92
 84
 85
 86
@@ -957,7 +957,7 @@ mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 Nuovo testo giusta l’art. 47 della LF del 25 mar. 1995 sulle borse e il commercio di valori
 mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+modifica è stato tenuto conto in tutto il presente testo.
 RU 1971 1960
 Abrogato dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004
 (RU 2004 2767; FF 2002 7175).
@@ -966,10 +966,13 @@ mobiliari, in vigore dal 1° feb. 1997 (RS 954.1).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
+3 La Commissione delle banche è autorizzata a trasmettere alle altre autorità svizzere
+
+di vigilanza sui mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.92
 4 Essa collabora con la Banca nazionale alla vigilanza sui sistemi di pagamento e sui
 
 sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
@@ -1000,11 +1003,6 @@ Art. 23quater 97
 
 rire in una banca una fattispecie rilevante per il diritto di vigilanza o di attuarvi
 misure relative al diritto di vigilanza da essa ordinate (incaricato dell’inchiesta).
-2 Nella
-
-decisione di nomina, la Commissione delle banche definisce i compiti
-dell’incaricato dell’inchiesta. Stabilisce in che misura questi possa operare al posto
-degli organi della banca.
 
 92
 93
@@ -1019,7 +1017,7 @@ Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° mag. 2004 (RS 951.11).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC).
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
@@ -1031,6 +1029,12 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
 952.0
 
 Credito
+
+2 Nella
+
+decisione di nomina, la Commissione delle banche definisce i compiti
+dell’incaricato dell’inchiesta. Stabilisce in che misura questi possa operare al posto
+degli organi della banca.
 
 3 La
 
@@ -1071,13 +1075,6 @@ b.
 
 siano vincolate dal segreto d’ufficio o dal segreto professionale; e
 
-c.
-
-queste informazioni non vengano trasmesse a autorità competenti e a organismi incaricati di compiti di vigilanza nell’interesse pubblico senza il consenso della Commissione delle banche o in virtù di un’autorizzazione generale fondata su un trattato internazionale. La trasmissione di informazioni
-alle autorità penali non è ammessa quando l’assistenza giudiziaria in materia
-penale è esclusa. La Commissione delle banche decide d’intesa con l’Ufficio
-federale di giustizia101.
-
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 99
@@ -1085,14 +1082,19 @@ Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
 (RU 2004 2767 2776; FF 2002 7175).
 100 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
 (RU 1995 246 252; FF 1993 I 609).
-101 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 18
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
+
+c.
 
 952.0
+
+queste informazioni non vengano trasmesse a autorità competenti e a organismi incaricati di compiti di vigilanza nell’interesse pubblico senza il consenso della Commissione delle banche o in virtù di un’autorizzazione generale fondata su un trattato internazionale. La trasmissione di informazioni
+alle autorità penali non è ammessa quando l’assistenza giudiziaria in materia
+penale è esclusa. La Commissione delle banche decide d’intesa con l’Ufficio
+federale di giustizia101.
 
 3 La legge federale del 20 dicembre 1968102 sulla procedura amministrativa è appli-
 
@@ -1141,6 +1143,20 @@ b.
 
 rilevi, limiti e sorvegli debitamente i rischi connessi alla sua attività;
 
+101
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+102 RS 172.021
+103 Introdotto dal n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
+(RU 1999 2405 2407; FF 1998 3007).
+
+19
+
+952.0
+
+Credito
+
 c.
 
 sia diretto da persone che garantiscono un’attività irreprensibile;
@@ -1158,19 +1174,6 @@ adempia in modo corretto gli obblighi di riferire alle autorità di vigilanza.
 lanza sulle banche o sui mercati finanziari intendono accedere a informazioni legate
 direttamente o indirettamente alle operazioni relative all’amministrazione di beni o
 ai depositi di singoli clienti di una banca, la Commissione delle banche rileva essa
-102
-103
-
-RS 172.021
-Introdotto dal n. I della LF del 22 apr. 1999, in vigore dal 1° ott. 1999
-(RU 1999 2405 2407; FF 1998 3007).
-
-19
-
-952.0
-
-Credito
-
 stessa le informazioni e le trasmette alle autorità richiedenti. La procedura è retta
 dalla legge federale del 20 dicembre 1968104 sulla procedura amministrativa.
 5 La Commissione delle banche può accompagnare le autorità estere di vigilanza
@@ -1212,15 +1215,20 @@ nell’anno precedente. È stabilita secondo determinati criteri come il totale 
 5
 
 Il Consiglio federale disciplina i particolari; stabilisce segnatamente:
+a.
 
 104
 105
 
 20
 
-a.
-
 le aliquote degli emolumenti;
+
+RS 172.021
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+
+Banche e casse di risparmio – LF
 
 b.
 
@@ -1230,26 +1238,24 @@ c.
 
 l’ammontare della tassa di base.
 
-RS 172.021
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-
-Banche e casse di risparmio - LF
-
 952.0
 
 Art. 24106
-1 Contro le decisioni della Commissione delle banche è ammesso il ricorso di diritto
-amministrativo al Tribunale federale, in conformità del titolo quinto della legge
-federale del 16 dicembre 1943107 sull’organizzazione giudiziaria.
+1 La procedura di ricorso è retta dalle disposizioni generali della procedura federale.
+
+La Commissione delle banche è legittimata a ricorrere contro le decisioni del Tribunale amministrativo federale.107
 2 Nelle procedure previste nei capi undicesimo e dodicesimo della presente legge
 
 i creditori e i proprietari di una banca possono interporre ricorso solo contro
 l’omologazione del piano di risanamento e contro atti di realizzazione. In queste
 procedure è escluso il ricorso secondo l’articolo 17 della legge federale
 dell’11 aprile 1889108 sulla esecuzione e sul fallimento (LEF).109
+3I
 
-Capo undicesimo:110 Misure in caso di rischio d’insolvenza
+ricorsi ai sensi del capoverso 2 non hanno effetto sospensivo. Il giudice
+dell’istruzione può, su domanda, accordare l’effetto sospensivo.110
+
+Capo undicesimo:111 Misure in caso di rischio d’insolvenza
 Art. 25
 
 Condizioni
@@ -1274,10 +1280,37 @@ la liquidazione della banca (fallimento della banca) conformemente agli articoli
 2 Le misure di protezione possono essere ordinate indipendentemente o in relazione
 
 a un risanamento o a una liquidazione.
-3 Le disposizioni concernenti la procedura concordataria (art. 293–336 LEF111), la
+3 Le disposizioni concernenti la procedura concordataria (art. 293–336 LEF112), la
 
-moratoria nel diritto della società anonima (art. 725–725a del CO112) e l’avviso al
+moratoria nel diritto della società anonima (art. 725–725a del CO113) e l’avviso al
 giudice (art. 729b cpv. 2 del CO) non sono applicabili alle banche.
+106
+107
+108
+109
+110
+
+111
+
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+Nuovo testo giusta il n. 145 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 281.1
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+Introdotto dal n. I 16 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle
+disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+
+21
+
+952.0
+
+Credito
+
 Art. 26
 
 Misure di protezione
@@ -1285,15 +1318,6 @@ Misure di protezione
 1 La Commissione delle banche può decidere misure di protezione; in particolare
 
 può:
-
-106
-107
-108
-109
-110
-111
-112
-
 a.
 
 impartire istruzioni agli organi della banca;
@@ -1301,23 +1325,6 @@ impartire istruzioni agli organi della banca;
 b.
 
 designare un incaricato dell’inchiesta conformemente all’articolo 23quater;
-
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-RS 173.110
-RS 281.1
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-RS 281.1
-RS 220
-
-21
-
-952.0
-
-Credito
 
 c.
 
@@ -1348,7 +1355,7 @@ concedere una moratoria e una proroga delle scadenze, tranne che per i crediti c
 se è necessario per attuarle o per proteggere terzi.
 3 Se la Commissione delle banche non decide altrimenti circa il corso degli interessi,
 
-una moratoria ha gli effetti previsti nell’articolo 297 LEF113.
+una moratoria ha gli effetti previsti nell’articolo 297 LEF114.
 Art. 27
 
 Protezione del sistema
@@ -1375,6 +1382,21 @@ Incaricato del risanamento e direzione durante la procedura
 
 incaricare una persona di risanare la banca (incaricato del risanamento). Essa ne
 definisce i compiti.
+
+112
+113
+114
+
+22
+
+RS 281.1
+RS 220
+RS 281.1
+
+Banche e casse di risparmio – LF
+
+952.0
+
 2 La Commissione delle banche regola la direzione della banca per tutta la durata
 
 della procedura di risanamento.
@@ -1385,17 +1407,6 @@ Piano di risanamento
 1 L’incaricato del risanamento elabora un piano di risanamento che tuteli al meglio
 
 gli interessi dei creditori e dei proprietari.
-
-113
-
-22
-
-RS 281.1
-
-Banche e casse di risparmio - LF
-
-952.0
-
 2 Se prevede un’ingerenza nei diritti dei creditori o dei proprietari, il piano di risa-
 
 namento viene reso noto dall’incaricato del risanamento ai creditori e proprietari
@@ -1411,7 +1422,7 @@ Rifiuto del piano di risanamento
 
 Se creditori che rappresentano più della metà dell’ammontare complessivo dei
 crediti allibrati che rientrano nella terza classe secondo l’articolo 219 capoverso 4
-LEF114 rifiutano il piano di risanamento entro il termine di notifica delle obiezioni,
+LEF115 rifiutano il piano di risanamento entro il termine di notifica delle obiezioni,
 la Commissione delle banche ordina la liquidazione conformemente agli articoli 33–37g.
 Art. 31
 
@@ -1446,20 +1457,12 @@ Esercizio di pretese
 1 Non appena la Commissione delle banche ha omologato il piano di risanamento, la
 
 banca ha il diritto di domandare la revocazione di negozi giuridici conformemente
-agli articoli 285–292 LEF115.
+agli articoli 285–292 LEF116.
 2 Se il piano di risanamento esclude per la banca il diritto di domandare la revoca-
 
 zione di negozi giuridici conformemente al capoverso 1, tale revocazione può essere
-chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi
-diritti.
-3 Per il calcolo dei termini conformemente agli articoli 286–288 LEF è determinante
-
-il momento dell’omologazione del piano di risanamento. Se la Commissione della
-banche ha precedentemente deciso una misura di protezione conformemente
-all’articolo 26 capoverso 1 lettere e–h, fa stato il momento dell’emanazione di
-questa decisione.
-114
 115
+116
 
 RS 281.1
 RS 281.1
@@ -1470,9 +1473,17 @@ RS 281.1
 
 Credito
 
+chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi
+diritti.
+3 Per il calcolo dei termini conformemente agli articoli 286–288 LEF è determinante
+
+il momento dell’omologazione del piano di risanamento. Se la Commissione della
+banche ha precedentemente deciso una misura di protezione conformemente
+all’articolo 26 capoverso 1 lettere e–h, fa stato il momento dell’emanazione di
+questa decisione.
 4 Per l’esercizio di pretese fondate sulla responsabilità conformemente all’articolo 39, i capoversi 1 e 2 si applicano per analogia.
 
-Capo dodicesimo:116
+Capo dodicesimo:117
 Liquidazione di banche insolventi (fallimento di banche)
 Art. 33
 
@@ -1494,7 +1505,7 @@ Effetti e svolgimento
 
 1 L’ordine di liquidazione ha gli effetti di una dichiarazione di fallimento secondo gli
 
-articoli 197–220 LEF117.
+articoli 197–220 LEF118.
 2 Fatte salve le disposizioni seguenti, la liquidazione deve essere effettuata confor-
 
 memente agli articoli 221–270 LEF.
@@ -1508,7 +1519,20 @@ Assemblea dei creditori e comitato dei creditori
 2 La Commissione delle banche può designare un comitato di creditori. Ne stabilisce
 
 i compiti.
+
+117
+
+Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
+1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
+118 RS 281.1
+
+24
+
+Banche e casse di risparmio – LF
+
 Art. 36
+
+952.0
 
 Trattamento dei crediti; graduatoria
 
@@ -1517,20 +1541,7 @@ Trattamento dei crediti; graduatoria
 
 visione della graduatoria; al riguardo deve essere salvaguardato nella misura del
 possibile il segreto professionale secondo l’articolo 47.
-
-116
-
-Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
-1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
-117 RS 281.1
-
-24
-
-Banche e casse di risparmio - LF
-
 Art. 37
-
-952.0
 
 Impegni assunti con le misure di protezione
 
@@ -1554,7 +1565,7 @@ Depositi privilegiati
 1 I depositi che non sono al portatore, comprese le obbligazioni di cassa, depositati
 
 presso una banca a nome del depositante, sono collocati, sino all’importo massimo
-di 30 000 franchi per creditore, nella seconda classe secondo l’articolo 219 capoverso 4 LEF118.
+di 30 000 franchi per creditore, nella seconda classe secondo l’articolo 219 capoverso 4 LEF119.
 2 I depositi presso imprese che operano in qualità di banche senza autorizzazione da
 
 parte della Commissione delle banche non sono privilegiati.
@@ -1579,20 +1590,22 @@ confronti di costui.
 
 che i valori depositati appartengano ai clienti depositanti; essi sono quindi defalcati
 dalla massa conformemente al capoverso 1.
-3 Il liquidatore della banca deve adempiere nei confronti di un terzo depositario gli
-obblighi relativi al deposito e quelli derivanti da operazioni giusta l’articolo 16
-numero 3.
 
-118
+119
 
 RS 281.1
 
 25
 
 952.0
-Art. 37e
 
 Credito
+
+3 Il liquidatore della banca deve adempiere nei confronti di un terzo depositario gli
+obblighi relativi al deposito e quelli derivanti da operazioni giusta l’articolo 16
+numero 3.
+
+Art. 37e
 
 Ripartizione e chiusura della procedura
 
@@ -1631,9 +1644,9 @@ cilio all’estero.
 4 Per
 
 il rimanente si applicano gli articoli 166–175 della legge federale del
-18 dicembre 1987119 sul diritto internazionale privato.
+18 dicembre 1987120 sul diritto internazionale privato.
 
-Capo tredicesimo:120 Garanzia dei depositi
+Capo tredicesimo:121 Garanzia dei depositi
 Art. 37h
 
 Principio
@@ -1643,9 +1656,8 @@ Principio
 colo 37b presso le succursali svizzere. Le banche che possiedono tali depositi sono
 obbligate ad aderire a tal fine all’autodisciplina delle banche.
 2 L’autodisciplina deve essere approvata dalla Commissione delle banche.
-
-119
 120
+121
 
 26
 
@@ -1653,7 +1665,7 @@ RS 291
 Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
 1° lug. 2004 (RU 2004 2767 2776; FF 2002 7175).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -1688,37 +1700,37 @@ Cessione legale
 
 I responsabili della garanzia di cui all’articolo 37h, stabiliti nell’ambito dell’autodisciplina, subentrano nei diritti dei depositanti per l’ammontare dei loro pagamenti.
 
-Capo quattordicesimo: Responsabilità e disposizioni penali
+Capo quattordicesimo: Responsabilità e disposizioni penali122
 Art. 38
-1 ...121
-2 Per i banchieri privati la responsabilità civile è retta dal CO122.
+1 ...123
+2 Per i banchieri privati la responsabilità civile è retta dal CO124.
 3 Per le altre banche si applicano le disposizioni degli articoli 39 a 45.
 
-Art. 39123
+Art. 39125
 1 La responsabilità dei fondatori di una banca, degli organi di gestione, direzione
 generale, vigilanza e controllo come pure dei liquidatori e degli uffici di revisione
 nominati dalla banca è retta dalle disposizioni del diritto della società anonima
-(art. 752–760 del CO124).
+(art. 752–760 del CO126).
 2 Lo stesso vale per:
 
 a.
+122
+
+123
+124
+125
+126
 
 gli incaricati delle inchieste, gli incaricati del risanamento e i liquidatori
 designati dalla Commissione delle banche;
-
-b.
-
-gli uffici di revisione incaricati di una revisione straordinaria dalla Commissione delle banche.
-
-121
-122
-123
-
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459).
 Abrogato dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1999 3007).
 RS 220
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
 (RU 2004 2767 2776; FF 2002 7175).
-124 RS 220
+RS 220
 
 27
 
@@ -1726,8 +1738,12 @@ Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
 
 Credito
 
-Art. 40 a 45125
-Art. 46126
+b.
+
+gli uffici di revisione incaricati di una revisione straordinaria dalla Commissione delle banche.
+
+Art. 40 a 45127
+Art. 46128
 1 Chiunque intenzionalmente:
 
 a.
@@ -1754,18 +1770,27 @@ e.
 fa una pubblicità fallace o insistente ostentando la sede svizzera della banca
 o istituzioni svizzere;
 
-f.127 accetta indebitamente depositi del pubblico o depositi a risparmio;
+f.129 accetta indebitamente depositi del pubblico o depositi a risparmio;
+
+127
+128
+129
+130
+131
+
+28
+
 g.
 
 impegna i valori ricevuti in pegno o li dà a riporto, contrariamente all’articolo 17;
 
 h.
 
-...;128
+...;130
 
 i.
 
-dà informazioni false alla Commissione delle banche o all’ufficio di revisione;129
+dà informazioni false alla Commissione delle banche o all’ufficio di revisione;131
 
 k.
 
@@ -1775,21 +1800,6 @@ rapporto di revisione, indicazioni false, dissimula fatti importanti, omette
 d’ingiungere alla banca sottoposta a revisione l’avvertimento prescritto dalla
 legge o non allestisce il rapporto che deve presentare alla Commissione delle
 banche;
-
-l.
-
-non tiene regolarmente i libri della banca o non conserva conformemente alle prescrizioni i libri e i documenti giustificativi;
-
-è punito con la detenzione fino a sei mesi o con la multa fino a 50000 franchi.
-2 Se il colpevole ha agito per negligenza, la pena è della multa fino a 30000 franchi.
-
-125
-126
-127
-128
-129
-
-28
 
 Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004
 (RU 2004 2767 2776; FF 2002 7175).
@@ -1802,12 +1812,20 @@ in vigore dal 1° mag. 2004 (RS 951.11).
 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
 in vigore dal 1° mag. 2004 (RS 951.11).
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
+
+l.
 
 952.0
 
-Art. 47130
-1.131 Chiunque rivela un segreto, che gli è confidato o di cui ha notizia nella sua
+non tiene regolarmente i libri della banca o non conserva conformemente
+alle prescrizioni i libri e i documenti giustificativi;
+
+è punito con la detenzione fino a sei mesi o con la multa fino a 50000 franchi.
+2 Se il colpevole ha agito per negligenza, la pena è della multa fino a 30000 franchi.
+
+Art. 47132
+1.133 Chiunque rivela un segreto, che gli è confidato o di cui ha notizia nella sua
 qualità di membro di un organo, impiegato, mandatario o liquidatore di una banca,
 incaricato di un’inchiesta o incaricato del risanamento dalla Commissione delle
 banche, membro di un organo o impiegato di un ufficio di revisione riconosciuto,
@@ -1818,11 +1836,11 @@ ovvero tenta di indurre a siffatta violazione del segreto professionale,
 funzione o dell’esercizio della professione.
 4. Restano riservate le disposizioni delle legislazioni federali e cantonali
 sull’obbligo di dare informazioni all’autorità o di testimoniare in giudizio.
-Art. 48132
+Art. 48134
 Chiunque, in mala fede, danneggia o compromette il credito d’una banca o delle
 Centrali d’emissione di obbligazioni fondiarie asserendo o divulgando cose non vere
 è punito, su querela di parte, con la detenzione o la multa.
-Art. 49133
+Art. 49135
 1 Chiunque, intenzionalmente:
 
 a.
@@ -1839,75 +1857,70 @@ c.
 
 non adempie i propri obblighi verso l’ufficio di revisione;
 
+132
+
+Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+133 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767 2776; FF 2002 7175).
+134 Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
+135 Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 809 825 art. 1; FF 1970 I 885).
+
+29
+
+952.0
+
+Credito
+
 d.
 
 non ottempera a un’ingiunzione della Commissione delle banche intesa a
 ripristinare l’ordine legale o a sopprimere le irregolarità;
 
-e.134 omette di dare alla Commissione delle banche le debite informazioni;
-
-130
-131
-132
-133
-134
-
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767 2776; FF 2002 7175).
-Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 809 825 art. 1; FF 1970 I 885).
-Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
-in vigore dal 1° mag. 2004 (RS 951.11).
-
-29
-
-952.0
+e.136 omette di dare alla Commissione delle banche le debite informazioni;
 f.
-
-Credito
 
 rimborsa quote dei soci contrariamente alle disposizioni dell’articolo 12;
 è punito con l’arresto o la multa fino a 20000 franchi.
 
 2 Se il colpevole ha agito per negligenza, la pena è della multa fino a 10000 franchi.
 
-Art. 50135
+Art. 50137
 Chiunque, nonostante diffida con comminatoria della pena prevista nel presente
 articolo, disattende una norma della presente legge o di una pertinente ordinanza o
 una decisione ufficiale presa in virtù di norme siffatte, è punito con una multa disciplinare fino a 5000 franchi.
-Art. 50bis 136
-Le disposizioni speciali della legge federale del 22 marzo 1974137 sul diritto penale
+Art. 50bis 138
+Le disposizioni speciali della legge federale del 22 marzo 1974139 sul diritto penale
 amministrativo (art. 14 a 18) sono applicabili.
-Art. 51138
+Art. 51140
 1 Alle infrazioni contemplate negli articoli 47 e 48 si applicano le disposizioni gene-
 
-rali del Codice penale svizzero139.
-2 Alle infrazioni contemplate negli articoli 46, 49, 50 e 50bis si applicano le disposizioni generali della legge federale del 22 marzo 1974140 sul diritto penale amministrativo (art. 2 a 13).
+rali del Codice penale svizzero141.
+2 Alle infrazioni contemplate negli articoli 46, 49, 50 e 50bis si applicano le disposizioni generali della legge federale del 22 marzo 1974142 sul diritto penale amministrativo (art. 2 a 13).
 3 L’azione penale per le contravvenzioni si prescrive in cinque anni. In caso d’inter-
 
 ruzione della prescrizione, il termine della stessa non può essere prolungato di più
 della metà.
-Art. 51bis 141
+Art. 51bis 143
 1 Il procedimento e il giudizio per le azioni punibili in conformità degli articoli 47 e
 
 48 incombono ai Cantoni.
-2 Le infrazioni contemplate negli articoli 46, 49, 50 e 50bis sono perseguite e giudi-
 
-cate dal Dipartimento federale delle finanze, secondo le norme procedurali della
-legge federale del 22 marzo 1974142 sul diritto penale amministrativo.
-
-135
 136
 137
 138
 139
 140
 141
+142
+143
 
+30
+
+Nuovo testo giusta il n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale,
+in vigore dal 1° mag. 2004 (RS 951.11).
 Nuovo testo giusta il n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 Introdotto dal n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
 RS 313.0
@@ -1916,45 +1929,49 @@ RS 311.0
 RS 313.0
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
 giusta il n. 22 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-142 RS 313.0
 
-30
-
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
+2 Le infrazioni contemplate negli articoli 46, 49, 50 e 50bis sono perseguite e giudi-
+
+cate dal Dipartimento federale delle finanze, secondo le norme procedurali della
+legge federale del 22 marzo 1974144 sul diritto penale amministrativo.
+
 Capo quindicesimo: Disposizioni transitorie e finali
-Art. 52143
+Art. 52145
 Art. 53
 1 Con l’entrata in vigore della presente legge sono abrogati:
 
-a.144 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
+a.146 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
 titolo professionale, delle cartevalori, come anche le disposizioni concernenti
 la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
 materia d’interesse;
 b.
 
-l’articolo 57 del titolo finale del Codice civile svizzero145.
+l’articolo 57 del titolo finale del Codice civile svizzero147.
 
 2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
 
 cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
 articoli 15 e 16.
-Art. 54146
-Art. 55147
+Art. 54148
+Art. 55149
 Art. 56
 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore ed emana
 le disposizioni necessarie per la sua esecuzione.
-Data dell’entrata in vigore: 1° marzo 1935148
+Data dell’entrata in vigore: 1° marzo 1935150
 
-143
 144
 145
 146
 147
 148
+149
+150
 
+RS 313.0
 Disp. trans. priva d’oggetto.
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227 1307; FF 1991 III 1).
@@ -1969,24 +1986,24 @@ DCF del 26 feb. 1935 (RU 51 151).
 
 Credito
 
-Disposizioni finali della modificazione del 21 marzo 1971149
+Disposizioni finali della modifica del 21 marzo 1971151
 1 Le banche e le società finanziarie fondate prima dell’entrata in vigore della presen-
 
-te legge150 non devono sollecitare una nuova autorizzazione per continuare l’attività.
+te legge152 non devono sollecitare una nuova autorizzazione per continuare l’attività.
 2 Le società finanziarie che d’ora in poi soggiacciono alla presente legge devono
 
 notificarsi alla Commissione delle banche entro tre mesi a contare dall’entrata in
 vigore della legge.
 3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
 
-trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c151, altrimenti
+trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c153, altrimenti
 l’autorizzazione può essere revocata.
 4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
 
 credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
 speciali.
 
-Disposizioni finali della modificazione del 18 marzo 1994152
+Disposizioni finali della modifica del 18 marzo 1994154
 1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
 
 ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
@@ -2006,25 +2023,25 @@ no soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e d
 4 capoverso 2bis.
 4 Entro tre anni dall’entrata in vigore della presente modificazione, i Cantoni devono
 
-garantire l’osservanza delle disposizioni dell’articolo 3a153 capoverso 1 e
+garantire l’osservanza delle disposizioni dell’articolo 3a155 capoverso 1 e
 dell’articolo 18 capoverso 1. Ove la vigilanza ai sensi dell’articolo 3a capoverso 2
 fosse trasferita alla Commissione delle banche prima dello spirare di questo termine,
 la condizione posta dall’articolo 18 capoverso 1 deve essere soddisfatta al momento
 del trasferimento.
 
-149
-150
+151
+152
 
 RU 1971 809; FF 1970 I 885
 Questa legge è entrata in vigore il 1° luglio 1971 (art. 1 del DCF del 24 giugno 1971 –
 RU 1971 825).
-151 Questa disposizione è abrogata.
-152 RU 1995 246; FF 1993 I 609
-153 Oggi, questo articolo ha un nuovo testo.
+153 Questa disposizione è abrogata.
+154 RU 1995 246; FF 1993 I 609
+155 Oggi, questo articolo ha un nuovo testo.
 
 32
 
-Banche e casse di risparmio - LF
+Banche e casse di risparmio – LF
 
 952.0
 
@@ -2042,7 +2059,7 @@ nizzate secondo il diritto svizzero devono annunciare alla Commissione delle ban
 tutte le filiali, succursali, agenzie ed uffici di rappresentanza che hanno istituito
 all’estero.
 
-Disposizioni finali della modificazione del 22 aprile 1999154
+Disposizioni finali della modifica del 22 aprile 1999156
 1 Le banche cantonali già sottoposte integralmente alla vigilanza della Commissione
 
 delle banche al momento dell’entrata in vigore della presente legge sono considerate
@@ -2056,7 +2073,7 @@ l’assenso del Cantone.
 assimilata alla partecipazione del Cantone secondo l’articolo 3a purché questi non
 riduca la sua partecipazione.
 
-Disposizioni finali della modificazione del 3 ottobre 2003155
+Disposizioni finali della modifica del 3 ottobre 2003157
 1 Entro un anno dall’entrata in vigore della presente modifica, l’autodisciplina deve
 
 essere presentata alla Commissione delle banche per approvazione.
@@ -2065,8 +2082,8 @@ essere presentata alla Commissione delle banche per approvazione.
 trata in vigore della presente modifica, per la liquidazione così come per la moratoria
 per le banche o la moratoria concordataria è determinante il diritto anteriore.
 
-154
-155
+156
+157
 
 RU 1999 2405; FF 1998 3007
 RU 2004 2767; FF 2002 7175
@@ -2077,7 +2094,7 @@ RU 2004 2767; FF 2002 7175
 
 Credito
 
-Disposizioni finali della modificazione del 17 dicembre 2004156
+Disposizioni finali della modifica del 17 dicembre 2004158
 1 Chiunque gestisce effettivamente a partire dalla Svizzera un gruppo finanziario o
 
 un conglomerato finanziario senza gestire una banca in Svizzera deve annunciarsi
@@ -2090,7 +2107,7 @@ nuove prescrizioni entro due anni dall’entrata in vigore della presente modifi
 
 motivata.
 
-156
+158
 
 34
 

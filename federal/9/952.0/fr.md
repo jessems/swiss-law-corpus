@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)"
 short: "LB"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.0
 
 (Loi sur les banques, LB)1
-du 8 novembre 1934 (Etat le 6 décembre 2005)
+du 8 novembre 1934 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, 64 et 64bis de la constitution2,
@@ -128,7 +128,7 @@ Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 246 252; FF 1993 I 757).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -250,7 +250,7 @@ des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
 des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -366,7 +366,7 @@ des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 Introduit par le ch. II 6 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
 des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -497,7 +497,7 @@ Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
 nationale, en vigueur depuis le 1er janv. 2005 (RS 951.11).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -617,7 +617,7 @@ Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
 1er fév. 1995 (RO 1995 246 252; FF 1993 I 757).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -741,7 +741,7 @@ Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 Nouvelle teneur selon l’art. 17 ch. 2 disp. fin. et trans. tit. XXIV à XXXIII CO,
 en vigueur depuis le 1er juillet 1937 (RS 220 in fine).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -762,7 +762,7 @@ des fins de publicité.62
 2 et 3 ...63
 
 Art. 1664
-Sont réputées valeurs déposées selon l’art. 37b:65
+Sont réputées valeurs déposées selon l’art. 37d:65
 1.
 
 les choses mobilières et les titres déposés par les clients;
@@ -862,7 +862,7 @@ Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -980,7 +980,7 @@ en vigueur depuis le 1er fév. 1997 (RS 954.1).
 Introduit par le ch. I de la LF du 11 mars 1971, en vigueur depuis le 1er juillet 1971
 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -1105,7 +1105,7 @@ Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet
 Introduit par le ch. I de la LF du 18 mars 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 246 252; FF 1993 I 757).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -1245,7 +1245,7 @@ RS 172.021
 Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
 (RO 2004 2767 2776; FF 2002 7476).
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 952.0
 
@@ -1265,16 +1265,20 @@ c.
 le montant de la taxe de base.
 
 Art. 2496
-1 Les décisions de la Commission des banques peuvent être déférées par la voie du
+1 La procédure de recours est régie par les dispositions générales de la procédure
 
-recours de droit administratif au Tribunal fédéral, en vertu du titre cinquième de la
-loi fédérale d’organisation judiciaire du 16 décembre 194397.
+fédérale. La commission des banques est habilitée à recourir contre des décisions du
+Tribunal administratif fédéral.97
 2 Dans les procédures visées aux chap. XI et XII, les créanciers et les propriétaires
 
 d’une banque ne peuvent recourir que contre l’homologation du plan d’assainissement et les opérations de réalisation. Les recours au sens de l’art. 17 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)98 sont exclus dans
 ces procédures.99
+3 Le recours devant le Tribunal administratif fédéral n’a pas d’effet suspensif dans
 
-Chapitre XI100 Mesures en cas de risque d’insolvabilité
+les cas visés à l’al. 2. Le juge instructeur peut restituer l’effet suspensif sur requête
+d’une partie.100
+
+Chapitre XI101 Mesures en cas de risque d’insolvabilité
 Art. 25
 
 Conditions
@@ -1295,29 +1299,22 @@ c.
 
 la liquidation de la banque (faillite bancaire) selon les art. 33 à 37g.
 
-2 Les mesures protectrices peuvent être ordonnées isolément ou conjointement à une
-
-procédure d’assainissement ou de liquidation.
-3 Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP101), à
-
-l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO102) ainsi qu’à
-l’obligation d’aviser le juge (art. 729b, al. 2, CO) ne s’appliquent pas aux banques.
-
 96
 
 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
 97
-RS 173.110
+Nouvelle teneur selon le ch. 145 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 98
 RS 281.1
 99
 Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2004
 (RO 2004 2767 2776; FF 2002 7476).
-100 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
+100 Introduit par le ch. I 16 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
+d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+101 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-101 RS 281.1
-102 RS 220
 
 21
 
@@ -1325,6 +1322,13 @@ Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet
 
 Crédit
 
+2 Les mesures protectrices peuvent être ordonnées isolément ou conjointement à une
+
+procédure d’assainissement ou de liquidation.
+3 Les dispositions relatives à la procédure concordataire (art. 293 à 336 LP102), à
+
+l’ajournement de la faillite des sociétés anonymes (art. 725 et 725a CO103) ainsi qu’à
+l’obligation d’aviser le juge (art. 729b, al. 2, CO) ne s’appliquent pas aux banques.
 Art. 26
 
 Mesures protectrices
@@ -1348,7 +1352,7 @@ fonctions;
 
 d.
 
-révoquer l’organe de révision au sens de la présente loi ou l’organe de révision institué par le CO103;
+révoquer l’organe de révision au sens de la présente loi ou l’organe de révision institué par le CO104;
 
 e.
 
@@ -1371,7 +1375,7 @@ des centrales d’émission de lettres de gage.
 2 Elle fait publier ces mesures de manière appropriée lorsque la publication est
 
 nécessaire à l’exécution des mesures ou à la protection de tiers.
-3 Le sursis déploie les effets prévus à l’art. 297 LP104, dans la mesure où la Commis-
+3 Le sursis déploie les effets prévus à l’art. 297 LP105, dans la mesure où la Commis-
 
 sion des banques n’en décide pas autrement pour ce qui est du cours des intérêts.
 Art. 27
@@ -1388,24 +1392,28 @@ moment précis de leur entrée en vigueur.
 système avant que la Commission des banques prenne des mesures, ou avant le
 moment où l’exploitant du système a eu ou aurait dû avoir connaissance de ces
 mesures, ne peuvent être révoqués que si les règles du système le permettent.
+
+102
+103
+104
+105
+
+22
+
+RS 281.1
+RS 220
+RS 220
+RS 281.1
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 3 Les mesures prévues à l’art. 26, al. 1, let. f à h, ne portent pas atteinte à la validité
 
 juridique des accords conclus préalablement en matière de compensation ou de réalisation de gré à gré de sûretés, lorsque ces dernières se composent de titres ou
 d’autres instruments financiers négociés sur un marché représentatif.
-
-103
-104
-
-22
-
-RS 220
-RS 281.1
-
-Banques et caisses d'épargne – LF
-
 Art. 28
-
-952.0
 
 Délégué à l’assainissement et gestion de la banque pendant
 la procédure
@@ -1438,7 +1446,7 @@ Refus du plan d’assainissement
 
 Si, dans le délai de notification des objections, des créanciers représentant selon les
 livres de la banque plus de la moitié des créances colloquées en troisième classe
-selon l’art. 219, al. 4, LP105, refusent le plan d’assainissement, la Commission des
+selon l’art. 219, al. 4, LP106, refusent le plan d’assainissement, la Commission des
 banques ordonne la liquidation en vertu des art. 33 à 37g.
 Art. 31
 
@@ -1446,7 +1454,7 @@ Homologation du plan d’assainissement
 
 La Commission des banques homologue le plan d’assainissement notamment s’il:
 
-105
+106
 
 a.
 
@@ -1465,26 +1473,27 @@ d.
 
 tient compte de la priorité des intérêts des créanciers sur ceux des propriétaires, ainsi que de l’ordre de collocation des créanciers;
 
-e.
-
-garantit qu’après l’assainissement les conditions requises pour l’obtention
-d’une autorisation et les autres prescriptions légales seront respectées.
-
 RS 281.1
 
 23
 
 952.0
-Art. 32
 
 Crédit
+
+e.
+
+garantit qu’après l’assainissement les conditions requises pour l’obtention
+d’une autorisation et les autres prescriptions légales seront respectées.
+
+Art. 32
 
 Prétentions
 
 1 Une fois que la Commission des banques a homologué le plan d’assainissement, la
 
 banque est autorisée à demander la révocation d’actes juridiques conformément aux
-art. 285 à 292 LP106.
+art. 285 à 292 LP107.
 2 Si le plan d’assainissement exclut pour la banque le droit de demander la révoca-
 
 tion d’actes juridiques prévue à l’al. 1, chaque créancier est habilité à demander une
@@ -1499,7 +1508,7 @@ la mesure a été décidée est déterminant.
 
 au sens de l’art. 39.
 
-Chapitre XII107 Liquidation de banques insolvables (faillite bancaire)
+Chapitre XII108 Liquidation de banques insolvables (faillite bancaire)
 Art. 33
 
 Ordre de liquidation et nomination des liquidateurs
@@ -1522,25 +1531,24 @@ Effets et procédure
 
 1 La décision de liquidation déploie les effets de l’ouverture de la faillite au sens des
 
-art. 197 à 220 LP108.
+art. 197 à 220 LP109.
 2 Sous réserve des dispositions qui suivent, la liquidation est effectuée selon les
 
 règles prescrites aux art. 221 à 270 LP.
 3 La Commission des banques peut prendre des décisions et des mesures dérogeant à
 
 ces règles.
-
-106
 107
+108
 
 RS 281.1
 Anciennement avant art. 29. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003,
 en vigueur depuis le 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-108 RS 281.1
+109 RS 281.1
 
 24
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
 Art. 35
 
@@ -1588,7 +1596,7 @@ Dépôts privilégiés
 1 Les dépôts qui ne sont pas libellés au porteur, y compris les obligations de caisse
 
 déposées auprès de la banque au nom du déposant, sont attribués, jusqu’à un montant maximal de 30 000 francs par créancier, à la deuxième classe au sens de
-l’art. 219, al. 4, LP109.
+l’art. 219, al. 4, LP110.
 2 Les dépôts auprès d’entreprises exerçant les activités d’une banque sans avoir reçu
 
 d’autorisation de la part de la Commission des banques ne jouissent d’aucun privilège.
@@ -1600,7 +1608,7 @@ Adaptation à la dévaluation de la monnaie
 
 Le Conseil fédéral peut adapter les montants figurant aux art. 37a et 37b à la dévaluation de la monnaie.
 
-109
+110
 
 RS 281.1
 
@@ -1662,17 +1670,17 @@ l’Etat où la banque a son siège effectif.
 inclus dans l’état de collocation.
 4 Au surplus, les art. 166 à 175 de la loi fédérale du 18 décembre 1987 sur le droit
 
-international privé110 sont applicables.
+international privé111 sont applicables.
 
-110
+111
 
 26
 
 RS 291
 
-Banques et caisses d'épargne – LF
+Banques et caisses d’épargne – LF
 
-Chapitre XIII111
+Chapitre XIII112
 Art. 37h
 
 952.0
@@ -1718,18 +1726,10 @@ Cession légale
 
 Les organismes de garantie au sens de l’art. 37h mis sur pied dans le cadre du système d’autorégulation sont subrogés dans les droits des déposants à raison du montant de leurs versements.
 
-Chapitre XIV Responsabilité et dispositions pénales
-Art. 38
-1 ...112
-2 La responsabilité civile des banquiers privés est régie par le CO113.
-3 Pour les autres banques, les dispositions des art. 39 à 45 sont applicables.
-
-111
+112
 
 Anciennement avant art. 36. Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003,
 en vigueur depuis le 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-112 Abrogé par le ch. I de la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349).
-113 RS 220
 
 27
 
@@ -1737,12 +1737,18 @@ en vigueur depuis le 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
 
 Crédit
 
-Art. 39114
+Chapitre XIV Responsabilité et dispositions pénales113
+Art. 38
+1 ...114
+2 La responsabilité civile des banquiers privés est régie par le CO115.
+3 Pour les autres banques, les dispositions des art. 39 à 45 sont applicables.
+
+Art. 39116
 1 La responsabilité des fondateurs d’une banque, celle des organes chargés de la
 
 gestion, de la direction générale, de la surveillance et du contrôle de la banque et
 celle des liquidateurs et des organes de révision nommés par la banque, sont régies
-par les dispositions du droit de la société anonyme (art. 752 à 760 CO115).
+par les dispositions du droit de la société anonyme (art. 752 à 760 CO117).
 2 Ces dispositions s’appliquent également:
 
 a.
@@ -1754,9 +1760,20 @@ b.
 
 aux organes de révision auxquels la Commission des banques a confié l’exécution d’une révision extraordinaire.
 
-Art. 40 à 45116
-Art. 46117
+Art. 40 à 45118
+Art. 46119
 1 Celui qui, intentionnellement:
+
+113
+
+114
+115
+116
+117
+118
+119
+
+28
 
 a.
 
@@ -1772,6 +1789,23 @@ c.
 
 aura enfreint les conditions mises à l’autorisation;
 
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+Abrogé par le ch. I de la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349).
+RS 220
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
+1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+RS 220
+Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juillet 2004
+(RO 2004 2767 2776; FF 2002 7476).
+Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 d.
 
 aura indûment utilisé, dans sa raison sociale, dans la désignation du but
@@ -1783,17 +1817,7 @@ e.
 aura fait une publicité trompeuse ou se sera prévalu du siège suisse de la
 banque ou d’institutions suisses pour faire une publicité abusive;
 
-f.118 aura indûment accepté des dépôts du public ou des dépôts d’épargne;
-
-114
-115
-116
-117
-118
-119
-
-28
-
+f.120 aura indûment accepté des dépôts du public ou des dépôts d’épargne;
 g.
 
 aura constitué un nouveau droit de gage sur nantissement ou placé ce gage
@@ -1801,25 +1825,9 @@ en report, contrairement aux dispositions de l’art. 17;
 
 h.
 
-...119
+...121
 
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-RS 220
-Abrogés par le ch. I de la LF du 3 oct. 2003, avec effet au 1er juillet 2004
-(RO 2004 2767 2776; FF 2002 7476).
-Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
-1er fév. 1995 (RO 1995 246 252; FF 1993 I 757).
-Abrogée par le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
-avec effet au 1er mai 2004 (RS 951.11).
-
-Banques et caisses d'épargne – LF
-
-952.0
-
-i.120 aura donné de faux renseignements à la Commission des banques ou à
+i.122 aura donné de faux renseignements à la Commission des banques ou à
 l’organe de révision;
 k.
 
@@ -1838,29 +1846,29 @@ sera puni de l’emprisonnement pour six mois au plus ou de l’amende jusqu’�
 2 Si le délinquant a agi par négligence, la peine sera l’amende jusqu’à concurrence
 
 de 30 000 francs.
-Art. 47121
-1.122 Celui qui en sa qualité de membre d’un organe, d’employé, de mandataire ou
+Art. 47123
+1.124 Celui qui en sa qualité de membre d’un organe, d’employé, de mandataire ou
 de liquidateur de la banque, de chargé d’enquête ou de délégué à l’assainissement
 nommé par la Commission des banques, ou encore de membre d’un organe ou
 d’employé d’une institution de révision agréée, aura révélé un secret à lui confié ou
 dont il avait eu connaissance à raison de sa charge ou de son emploi,
 celui qui aura incité autrui à violer le secret professionnel,
-sera puni de l’emprisonnement pour six mois au plus ou d’une amende de 50 000
-francs au plus.
-2. Si le délinquant a agi par négligence, la peine sera l’amende jusqu’à concurrence
-de 30 000 francs.
-3. La violation du secret demeure punissable alors même que la charge ou l’emploi
-a pris fin ou que le détenteur du secret n’exerce plus sa profession.
-4. Sont réservées les dispositions de la législation fédérale et cantonale statuant
-l’obligation de renseigner l’autorité et de témoigner en justice.
 
 120
+121
+122
+123
+124
 
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994, en vigueur depuis le
+1er fév. 1995 (RO 1995 246 252; FF 1993 I 757).
+Abrogée par le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
+avec effet au 1er mai 2004 (RS 951.11).
 Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
 nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
-121 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
 1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-122 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
 
 29
@@ -1869,12 +1877,20 @@ nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
 
 Crédit
 
-Art. 48123
+sera puni de l’emprisonnement pour six mois au plus ou d’une amende de 50 000
+francs au plus.
+2. Si le délinquant a agi par négligence, la peine sera l’amende jusqu’à concurrence
+de 30 000 francs.
+3. La violation du secret demeure punissable alors même que la charge ou l’emploi
+a pris fin ou que le détenteur du secret n’exerce plus sa profession.
+4. Sont réservées les dispositions de la législation fédérale et cantonale statuant
+l’obligation de renseigner l’autorité et de témoigner en justice.
+Art. 48125
 Celui qui, en produisant ou en répandant des allégations qu’il savait fausses, aura
 porté atteinte au crédit d’une banque ou des centrales d’émission de lettres de gage,
 ou encore l’aura compromis, sera puni, sur plainte, de l’emprisonnement ou de
 l’amende.
-Art. 49124
+Art. 49126
 1 Celui qui, intentionnellement:
 
 a.
@@ -1896,7 +1912,7 @@ d.
 
 n’aura pas obtempéré à une injonction de la Commission des banques l’invitant à rétablir l’ordre légal et à supprimer les irrégularités;
 
-e.125 aura omis de fournir à la Commission des banques les informations qu’il
+e.127 aura omis de fournir à la Commission des banques les informations qu’il
 était tenu de lui communiquer;
 f.
 
@@ -1906,68 +1922,49 @@ sera puni des arrêts ou de l’amende jusqu’à concurrence de 20 000 francs.
 2 Si l’auteur a agi par négligence, la peine sera l’amende jusqu’à concurrence de
 
 10 000 francs.
-Art. 50126
+
+125
+
+Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
+nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
+126 Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
+1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
+127 Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
+nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
+
+30
+
+Banques et caisses d’épargne – LF
+
+952.0
+
+Art. 50128
 Celui qui, en dépit d’un avertissement et bien qu’il ait été menacé de la peine prévue
 au présent article, ne se conforme pas à une disposition de la présente loi ou d’une
 ordonnance d’exécution de cette loi ou à une décision officielle fondée sur une telle
 disposition sera puni d’une amende d’ordre de 5000 francs au plus.
-Art. 50bis 127
-Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif128 (art. 14 à 18) sont applicables.
-123
-124
-125
-126
-127
-
-30
-
-Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
-nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
-Nouvelle teneur selon le ch. I de la LF du 11 mars 1971, en vigueur depuis le
-1er juillet 1971 (RO 1971 808 825 art. 1; FF 1970 I 1157).
-Nouvelle teneur selon le ch. II 5 de l’annexe à la loi du 3 oct. 2003 sur la Banque
-nationale, en vigueur depuis le 1er mai 2004 (RS 951.11).
-Nouvelle teneur selon le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-Introduit par le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-Banques et caisses d'épargne – LF
-
-952.0
-
-Art. 51129
-1 Les dispositions générales du code pénal suisse130 sont applicables aux infractions
+Art. 50bis 129
+Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif130 (art. 14 à 18) sont applicables.
+Art. 51131
+1 Les dispositions générales du code pénal suisse132 sont applicables aux infractions
 
 réprimées par les art. 47 et 48.
 2 Les dispositions générales de la loi fédérale du 22 mars 1974 sur le droit pénal
 
-administratif131 (art. 2 à 13) sont applicables aux infractions réprimées par les
+administratif133 (art. 2 à 13) sont applicables aux infractions réprimées par les
 art. 46, 49 50 et 50bis.
 3 En matière de contraventions, l’action pénale se prescrit par cinq ans. En cas
 
 d’interruption, elle sera en tout cas prescrite lorsque le délai ordinaire sera dépassé
 de moitié.
-Art. 51bis 132
+Art. 51bis 134
 1 Il appartient aux cantons de poursuivre et de juger les infractions réprimées par les
 
 art. 47 et 48.
 2 Le Département fédéral des finances est l’autorité administrative compétente pour
 
 poursuivre et juger les infractions réprimées par les art. 46, 49, 50 et 50bis selon la
-procédure prévue par la loi fédérale du 22 mars 1974 sur le droit pénal administratif133.
-
-Chapitre XV Dispositions transitoires et finales
-Art. 52134
-Art. 53
-1 A l’entrée en vigueur de la présente loi sont abrogés:
-
-a.135 les dispositions cantonales sur les banques, à l’exception toutefois de celles
-qui visent les banques cantonales, de celles qui régissent le commerce, à titre
-professionnel, des papiers-valeurs et de celles qui règlent la surveillance de
-l’application des prescriptions de droit cantonal contre les abus en matière
-d’intérêts;
-b.
+procédure prévue par la loi fédérale du 22 mars 1974 sur le droit pénal administratif135.
 
 128
 129
@@ -1977,10 +1974,11 @@ b.
 133
 134
 135
-136
 
-l’art. 57 du tit. fin. du code civil suisse136.
-
+Nouvelle teneur selon le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+Introduit par le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
 RS 313.0
 Nouvelle teneur selon le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1989,10 +1987,6 @@ RS 313.0
 Introduit par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157). Nouvelle
 teneur selon le ch. 22 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
 RS 313.0
-Disp. trans. sans objet.
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
-le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
-RS 210
 
 31
 
@@ -2000,21 +1994,62 @@ RS 210
 
 Crédit
 
+Chapitre XV Dispositions transitoires et finales
+Art. 52136
+Art. 53
+1 A l’entrée en vigueur de la présente loi sont abrogés:
+
+a.137 les dispositions cantonales sur les banques, à l’exception toutefois de celles
+qui visent les banques cantonales, de celles qui régissent le commerce, à titre
+professionnel, des papiers-valeurs et de celles qui règlent la surveillance de
+l’application des prescriptions de droit cantonal contre les abus en matière
+d’intérêts;
+b.
+
+l’art. 57 du tit. fin. du code civil suisse138.
+
 2 Les dispositions cantonales sur le privilège légal en faveur des dépôts d’épargne
 
 cessent leur effet si elles n’ont pas été remplacées, dans les trois ans à partir de
 l’entrée en vigueur de la présente loi, par de nouvelles dispositions conformes aux
 art. 15 et 16.
-Art. 54137
-Art. 55138
+Art. 54139
+Art. 55140
 Art. 56
 Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente loi et édictera
 les prescriptions nécessaires à son exécution.
-Date de l’entrée en vigueur: 1er mars 1935139
+Date de l’entrée en vigueur: 1er mars 1935141
 
-Dispositions finales de la modification du 11 mars 1971140
-1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi141 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
+Dispositions finales de la modification du 11 mars 1971142
+1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi143 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
 leur activité.
+
+136
+137
+138
+139
+140
+141
+142
+143
+
+32
+
+Disp. trans. sans objet.
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
+le 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+RS 210
+Abrogé par le ch. 17 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+Abrogé par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157).
+ACF du 26 fév. 1935 (RO 51 141)
+RO 1971 808; FF 1970 I 1157
+Cette loi est entrée en vigueur le 1er juillet 1971 (art. 1 de l’ACF du 24 juin 1971 –
+RO 1971 825).
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 2 Les sociétés financières qui sont désormais soumises à la présente loi s’annonce-
 
 ront à la Commission fédérale des banques dans les trois mois qui suivent son entrée
@@ -2022,37 +2057,17 @@ en vigueur.
 3 Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans
 
 qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2,
-let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c142. A défaut, l’autorisation peut
+let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c144. A défaut, l’autorisation peut
 leur être retirée.
 4 A l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses
 
 de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions
 particulières.
 
-137
-138
-139
-140
-141
-
-Abrogé par le ch. 17 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
-Abrogé par le ch. I de la LF du 11 mars 1971 (RO 1971 808; FF 1970 I 1157).
-ACF du 26 fév. 1935 (RO 51 141)
-RO 1971 808; FF 1970 I 1157
-Cette loi est entrée en vigueur le 1er juillet 1971 (art. 1 de l’ACF du 24 juin 1971 –
-RO 1971 825).
-142 Cette disposition est abrogée.
-
-32
-
-Banques et caisses d'épargne – LF
-
-952.0
-
-Dispositions finales de la modification du 18 mars 1994143
+Dispositions finales de la modification du 18 mars 1994145
 1 Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la
 
-modification du 18 mars 1994144 de la présente loi, détiennent des dépôts du public
+modification du 18 mars 1994146 de la présente loi, détiennent des dépôts du public
 de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux
 ans dès l’entrée en vigueur de la présente modification. La Commission des banques
 peut, le cas échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le justifient.
@@ -2066,13 +2081,30 @@ vigueur de la présente modification.
 let. cbis et d, et de l’art. 4, al. 2bis.
 4 Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modifi-
 
-cation, les cantons doivent assurer le respect des dispositions de l’art. 3a145, al. 1, et
+cation, les cantons doivent assurer le respect des dispositions de l’art. 3a147, al. 1, et
 de l’art. 18, al. 1. Lorsque la surveillance au sens de l’art. 3a, al. 2, est transférée à la
 Commission des banques avant l’expiration de ce délai, la condition requise à
 l’art. 18, al. 1 doit être remplie au moment du transfert.
 5 Toute personne physique ou morale qui détient dans une banque une participation
 
 qualifiée au sens de l’art. 3, al. 2, let. cbis, doit communiquer celle-ci à la Commission des banques dans un délai d’une année qui suit l’entrée en vigueur de la présente modification.
+
+144
+145
+146
+147
+
+Cette disposition est abrogée.
+RO 1995 246; FF 1993 I 757
+RO 1995 246
+Cet article a actuellement une nouvelle teneur.
+
+33
+
+952.0
+
+Crédit
+
 6 Les banques sont tenues de procéder à la communication annuelle conformément à
 
 l’art. 3, al. 6, la première fois une année au plus tard après l’entrée en vigueur de la
@@ -2082,28 +2114,11 @@ présente modification.
 compter de l’entrée en vigueur de la présente modification, communiquer à la Commission des banques toutes les filiales, succursales, agences et représentations
 qu’elles ont créées à l’étranger.
 
-Dispositions finales de la modification du 22 avril 1999146
+Dispositions finales de la modification du 22 avril 1999148
 1 Les banques cantonales qui étaient entièrement soumises à la surveillance de la
 
 Commission des banques au moment de l’entrée en vigueur de la présente loi sont
 considérées comme ayant obtenu l’autorisation conformément à l’art. 3.
-
-143
-144
-145
-146
-
-RO 1995 246; FF 1993 I 757
-RO 1995 246
-Cet article a actuellement une nouvelle teneur.
-RO 1999 2405; FF 1998 3349
-
-33
-
-952.0
-
-Crédit
-
 2 En ce qui concerne la banque cantonale de Zoug, le canton n’est pas soumis à
 
 l’obligation de détenir plus d’un tiers des voix prévue à l’art. 3a, pour autant que le
@@ -2113,7 +2128,7 @@ décisions importantes ne puissent en aucun cas être prises sans l’accord du 
 
 assimilée à la participation du canton au sens de l’art. 3a, pour autant que la participation existante du canton ne soit pas réduite.
 
-Dispositions finales de la modification du 3 octobre 2003147
+Dispositions finales de la modification du 3 octobre 2003149
 1 Le système d’autorégulation est soumis à l’approbation de la Commission des ban-
 
 ques dans l’année qui suit l’entrée en vigueur de la présente modification.
@@ -2121,11 +2136,26 @@ ques dans l’année qui suit l’entrée en vigueur de la présente modificatio
 
 vigueur de cette modification, la liquidation, le sursis bancaire ou le sursis concordataire sont régis par l’ancien droit.
 
-Dispositions finales de la modification du 17 décembre 2004148
+Dispositions finales de la modification du 17 décembre 2004150
 1 Quiconque dirige de fait depuis la Suisse, sans détenir une banque en Suisse, un
 
 groupe financier ou un conglomérat financier, doit s’annoncer auprès de la Commission des banques dans les trois mois à compter de l’entrée en vigueur de la présente
 modification.
+
+148
+149
+150
+
+34
+
+RO 1999 2405; FF 1998 3349
+RO 2004 2767; FF 2002 7476
+RO 2005 5269; FF 2003 3353
+
+Banques et caisses d’épargne – LF
+
+952.0
+
 2 Les
 
 groupes financiers et les conglomérats financiers existants sont tenus de
@@ -2136,10 +2166,10 @@ en vigueur de la présente modification.
 
 ques peut prolonger celui-ci.
 
-147
-148
+35
 
-34
+952.0
 
-RO 2004 2767; FF 2002 7476
-RO 2005 5269; FF 2003 3353
+36
+
+Crédit
