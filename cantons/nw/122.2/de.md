@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "122.2"
 title: "Einführungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/68325/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/68326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13329"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ Kantonspolizei
 2 Die Kantonspolizei führt im Auftrag der Fremdenpolizei oder des Verwaltungsgerichtspräsidiums Abklärungen sowie
 Durchsuchungen im Sinne von Art. 14 Abs. 3 und 4 ANAG durch. Sie vollzieht die von der Fremdenpolizei verfügten
 Verhaftungen und Ausschaffungen.
-3 Die Kantonspolizei kann bei Haftverfahren von der Fremdenpolizei zu Sicherzeitszwecken und zur Unterstützung
+3 Die Kantonspolizei kann bei Haftverfahren von der Fremdenpolizei zu Sicherheitszwecken und zur Unterstützung
 beigezogen werden.
 4 Die Kantonspolizei meldet der Fremdenpolizei alle Tatsachen, die den fremdenpolizeilichen Vorschriften
 zuwiderlaufen; sie stellt insbesondere die einschlägigen Polizeirapporte der Fremdenpolizei zu.
@@ -169,7 +169,7 @@ Die Abmeldung bei der Fremdenpolizei bei Aufgabe des Wohnsitzes im Kanton hat sp
 zu erfolgen.
 § 10
 
-Meldepflicht der Zivilstandsämter und der Straf-behörden
+Meldepflicht der Zivilstandsämter und der Strafbehörden
 
 1 Die Meldepflicht an die Fremdenpolizei im Zivilstandswesen richtet sich nach der Einführungsgesetzgebung zum
 Zivilgesetzbuch. Die für die Eintragung notwendigen Belege können auf Verlangen an die kantonale Fremdenpolizei in
@@ -293,9 +293,9 @@ Haftvollzug
 1 Beim Vollzug der Vorbereitungs- und Ausschaffungshaft ist die Menschenwürde der inhaftierten Person zu wahren.
 2 Die Persönlichkeitsrechte der inhaftierten Person dürfen nur soweit beschränkt werden, als es der Zweck der Haft
 und die Aufrechterhaltung des Betriebes der Haftanstalt erfordern.
-3 Die Haft wird nach Art. 13d ANAG und sinngemäss nach den Vorschriften der kantonalen Gefängnisverordnung 8
-vollzogen.
+3 Die Haft wird nach Art. 13d ANAG 2 und sinngemäss nach den Vorschriften des kantonalen Gefängnisgesetzes
 
+vollzogen. 13
 § 21
 
 2. Rechte der inhaftierten Person
@@ -447,3 +447,7 @@ A 1952, 811
 12
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2003, A 2003, 825, 1221; in Kraft seit 1. Oktober 2003
+
+13
+
+Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1745, A 2007, 5; in Kraft seit 1. Januar 2007
