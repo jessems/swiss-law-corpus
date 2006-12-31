@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128324/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/128334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ réunir les voix de trois membres au moins. L'abstention n'est pas admise.
 4 En cas de catastrophe ou en situation d'urgence [Teneur du 24. 6. 2004] , les décisions sont arrêtées
 
 conformément à la loi sur les secours en cas de catastrophe et la défense générale [Abrogée; actuellement
-L du 24. 6. 2004 sur la protection de la population et sur la protection civile ((LCPPCi); RSB 521.1].
+L cantonale du 24. 6. 2004 sur la protection de la population et sur la protection civile ((LCPPCi); RSB 521.1].
 Art. 6
 Récusation
 1 Les dispositions de la loi sur le personnel [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB
@@ -620,8 +620,9 @@ frères et sœurs,
 
 c
 
-époux, époux divorcés, beaux-parents et beaux-enfants, parents par alliance en ligne collatérale
-au 2e degré.
+époux, époux divorcés, partenaires enregistrés, personnes dont le partenariat enregistré a été
+dissous, personnes menant de fait une vie de couple, beaux-parents et beaux-enfants, parents
+par alliance en ligne collatérale au 2e degré. [Teneur du 8. 9. 2005]
 
 2 De même, les personnes dont les liens de parenté ou d'alliance sont définis au 1er alinéa ne peuvent
 
@@ -643,8 +644,8 @@ Représentants et représentantes du canton
 1 Au sein d'organes de personnes morales et de commissions de surveillance, les intérêts du canton sont
 
 sauvegardés par des représentants ou représentantes spécialement désignés, dans la mesure où la
-législation le prévoit ou que le Conseil-exécutif en décide ainsi dans les cas dûment motivés. En règle
 
+législation le prévoit ou que le Conseil-exécutif en décide ainsi dans les cas dûment motivés. En règle
 générale, il n'y a pas de représentation particulière au sein des institutions subventionnées.
 2 Les représentants et représentantes du canton s'emploient à faire prévaloir l'efficacité dans
 
@@ -717,8 +718,8 @@ h
 l’assurance-qualité des activités de l’administration. [Introduite le 26. 3. 2002]
 
 Art. 51
-Rapport avec la législation antérieure
 
+Rapport avec la législation antérieure
 1 Les dispositions de la présente loi et ses dispositions d'exécution dans lesquelles des tâches sont
 
 attribuées aux Directions, à la Chancellerie d'Etat, aux offices et aux unités administratives qui leur sont
@@ -732,8 +733,9 @@ administratives, et les dispositions de la présente loi et ses dispositions d'e
 Art. 52
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. loi du 5 novembre 1992 sur le statut général de la fonction publique [RSB 153.01] (loi sur le
-personnel)
+1. loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel) [RSB
+153.01]
+
 2. loi du 7 février 1990 sur la création, le plafonnement et la gestion des postes de l'administration
 [RSB 153.02]
 
@@ -768,6 +770,7 @@ transports et de l'énergie,
 Art. 54
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
+
 2 L'entrée en vigueur peut avoir lieu de manière échelonnée.
 
 Berne, 20 juin 1995
@@ -800,7 +803,7 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 4. Commune municipale de Bleienbach,
 5. Commune municipale de Busswil bei Melchnau,
 6. Commune municipale de Gondiswil,
-7. Commune municipale de Gutenburg,
+7. ... [Abrogé le 8. 8. 2006]
 8. Commune municipale de Kleindietwil,
 9. Commune municipale de Langenthal,
 10. Commune municipale de Leimiswil,
@@ -819,6 +822,7 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 23. Commune municipale d'Untersteckholz,
 24. Commune municipale d'Ursenbach,
 25. Commune municipale de Wynau.
+
 3. District germanophone de Berne, ayant pour chef-lieu Bern:
 1. Commune municipale de Bern,
 2. Commune municipale de Bolligen,
@@ -1220,14 +1224,14 @@ Commune municipale de Kaufdorf,
 3. Commune municipale de Buchholterberg,
 4. Commune municipale d'Eriz,
 5. Commune municipale de Fahrni,
-6. Commune municipale de Forst,
+6. Commune municipale de Forst-Längenbühl, [Teneur du 8. 8. 2006]
 7. Commune municipale de Heiligenschwendi,
 8. Commune municipale de Heimberg,
 9. Commune municipale de Hilterfingen,
 10. Commune municipale de Höfen,
 11. Commune municipale de Homberg,
 12. Commune municipale de Horrenbach–Buchen,
-13. Commune municipale de Längenbühl,
+13. ... [Abrogé le 8. 8. 2006]
 14. Commune municipale d'Oberhofen am Thunersee,
 15. Commune municipale d'Oberlangenegg,
 16. Commune municipale de Pohlern,
@@ -1243,6 +1247,7 @@ Commune municipale de Kaufdorf,
 26. Commune municipale de Wachseldorn,
 27. Commune municipale de Zwieselberg.
 Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
+
 25. District germanophone de Trachselwald, ayant pour chef-lieu Trachselwald:
 1. Commune municipale d'Affoltern im Emmental,
 2. Commune municipale de Dürrenroth,
@@ -1297,8 +1302,8 @@ ROB 01–54; en vigueur dès le 1. 10. 2001
 ROB 02–5; en vigueur dès le 25. 2. 2002
 17.2.2003 AGC
 ROB 03–32; en vigueur dès le 1. 5. 2003
-14.4.2003 L
 
+14.4.2003 L
 ROB 03–121; L sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
@@ -1338,3 +1343,12 @@ ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 
 14.6.2005 L
 ROB 05–142 (art. 61); L sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP); en vigueur dès le 1. 1. 2006
+8.9.2005 L
+ROB 06–39; L concernant l'adaptation de lois à la législation fédérale sur le partenariat enregistré entre
+personnes du même sexe; en vigueur dès le 1. 1. 2007
+8.8.2006 AGC
+ROB 06–98; AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil en une
+commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
+8.8.2006 AGC
+ROB 06–99; AGC concernant la fusion des communes municipales de Forst et de Längenbühl en une
+commune municipale du nom de Forst-Längenbühl; en vigueur dès le 1. 1. 2007

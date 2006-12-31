@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/128324/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/128334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -117,7 +117,7 @@ oder seine Stimme doppelt.
 4 Die Beschlussfassung bei Katastrophen und in Notlagen [Fassung vom 24. 6. 2004] richtet sich nach dem
 
 Gesetz über die Katastrophenhilfe und Gesamtverteidigung [Aufgehoben, jetzt Kantonales
-Bevölkerungsschutz- und Zivilschutzgesetz vom 24. 6. 2004, BSG 521.1, BSG 521.1].
+Bevölkerungsschutz- und Zivilschutzgesetz vom 24. 6. 2004, BSG 521.1].
 Art. 6
 Ausstand
 1 Die Vorschriften des Personalgesetzes [BSG 153.01] und des Gesetzes über die
@@ -278,7 +278,7 @@ Art. 22 [Fassung vom 26. 3. 2002]
 Leistungsvereinbarungen
 1 Die Direktionen und die Staatskanzlei führen die ihnen unterstellten Ämter und gleichgestellte
 
-Organisationseinheiten grundsätzlich mit Leistungsvereinbarungen, welche insbesondere die Definition der
+Organisationseinheiten grundsätzlich mit Leistungsvereinbarungen, welche insbesonder die Definition der
 Produkte und den Saldo der Produkte festlegen.
 2 Der Regierungsrat regelt Inhalt und Periodizität der Leistungsvereinbarung durch Verordnung.
 
@@ -616,7 +616,9 @@ Geschwister,
 
 c
 
-Ehegatten, Schwäger, Schwiegereltern und Schwiegerkinder, geschiedene Ehegatten.
+Ehegatten, eingetragene Partnerinnen oder Partner, Personen in faktischer Lebensgemeinschaft,
+Schwägerin, Schwager, Schwiegereltern und Schwiegerkinder, geschiedene Ehegatten und
+Personen aus aufgelöster eingetragener Partnerschaft. [Fassung vom 8. 9. 2005]
 
 2 Ebensowenig dürfen die in Absatz 1 genannten Personen gleichzeitig Stellen in der kantonalen
 
@@ -642,6 +644,7 @@ der Regel keine besondere Vertretung.
 2 Die Vertreterinnen oder Vertreter setzen sich für eine wirksame Aufgabenerfüllung, die Einhaltung der
 
 gesetzlichen Vorschriften sowie für eine sparsame und wirtschaftliche Betriebsführung ein.
+
 3 Sie werden durch den Regierungsrat gewählt. Er kann diese Befugnis an die Direktionen oder die
 
 Staatskanzlei übertragen.
@@ -716,6 +719,7 @@ Verhältnis zum bisherigen Recht
 Organisationseinheiten sowie Bezeichnungen dieser Organisationseinheiten nach diesem Gesetz und
 seinen Ausführungsbestimmungen gehen abweichenden Aufgabenzuteilungen und Bezeichnungen nach
 anderen im Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Erlassen vor.
+
 2 Der Regierungsrat bringt innert zweier Jahre seit dem Inkrafttreten des Gesetzes durch Verordnung die
 
 Aufgabenzuteilungen und Bezeichnungen von Organisationseinheiten in Gesetzen, Dekreten,
@@ -764,8 +768,8 @@ Der Präsident: Emmenegger
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3233 vom 29. November 1995:
 Inkraftsetzung auf den 1. Januar 1996. Artikel 53 Ziffer 15 OrG tritt erst auf den 1. Januar 1997 in Kraft.
-Anhang I
 
+Anhang I
 zu Artikel 38 Organisationsgesetz
 Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgende Gemeinden:
 1. Deutschsprachiger Amtsbezirk Aarberg mit Hauptort Aarberg:
@@ -781,6 +785,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 10. Einwohnergemeinde Rapperswil (BE),
 11. Einwohnergemeinde Schüpfen,
 12. Einwohnergemeinde Seedorf (BE).
+
 2. Deutschsprachiger Amtsbezirk Aarwangen mit Hauptort Aarwangen:
 1. Einwohnergemeinde Aarwangen,
 2. Einwohnergemeinde Auswil,
@@ -788,7 +793,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 4. Einwohnergemeinde Bleienbach,
 5. Einwohnergemeinde Busswil bei Melchnau,
 6. Einwohnergemeinde Gondiswil,
-7. Einwohnergemeinde Gutenburg,
+7. ... [Aufgehoben am 8. 8. 2006]
 8. Einwohnergemeinde Kleindietwil,
 9. Einwohnergemeinde Langenthal,
 10. Einwohnergemeinde Leimiswil,
@@ -807,7 +812,6 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 23. Einwohnergemeinde Untersteckholz,
 24. Einwohnergemeinde Ursenbach,
 25. Einwohnergemeinde Wynau.
-
 3. Deutschsprachiger Amtsbezirk Bern mit Hauptort Bern:
 1. Einwohnergemeinde Bern,
 2. Einwohnergemeinde Bolligen,
@@ -822,6 +826,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 11. Einwohnergemeinde Vechigen,
 12. Einwohnergemeinde Wohlen bei Bern,
 13. Einwohnergemeinde Zollikofen.
+
 4. Zweisprachiger Amtsbezirk Biel mit Hauptort Biel/Bienne: [Fassung vom 15. 12. 2004]
 1. Einwohnergemeinde Biel/Bienne [Fassung vom 15. 12. 2004] ,
 2. Einwohnergemeinde Leubringen.
@@ -928,7 +933,6 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 25. Einwohnergemeinde Zauggenried,
 26. Einwohnergemeinde Zielebach,
 27. Einwohnergemeinde Zuzwil (BE).
-
 10. Deutschsprachiger Amtsbezirk Frutigen mit Hauptort Frutigen:
 1. Einwohnergemeinde Adelboden, [Fassung vom 17. 2. 2003]
 2. Gemischte Gemeinde Aeschi bei Spiez,
@@ -1207,14 +1211,14 @@ Einwohnergemeinde Kaufdorf,
 3. Einwohnergemeinde Buchholterberg,
 4. Einwohnergemeinde Eriz,
 5. Einwohnergemeinde Fahrni,
-6. Einwohnergemeinde Forst,
+6. Einwohnergemeinde Forst-Längenbühl, [Fassung vom 8. 8. 2006]
 7. Einwohnergemeinde Heiligenschwendi,
 8. Einwohnergemeinde Heimberg,
 9. Einwohnergemeinde Hilterfingen,
 10. Einwohnergemeinde Höfen,
 11. Einwohnergemeinde Homberg,
 12. Einwohnergemeinde Horrenbach-Buchen,
-13. Einwohnergemeinde Längenbühl,
+13. ... [Aufgehoben am 8. 8. 2006]
 14. Einwohnergemeinde Oberhofen am Thunersee,
 15. Einwohnergemeinde Oberlangenegg,
 16. Einwohnergemeinde Pohlern,
@@ -1285,8 +1289,8 @@ BAG 01–54, in Kraft am 1. 10. 2001
 BAG 02–5, in Kraft am 25. 2. 2002
 17.2.2003 GRB
 BAG 03–32, in Kraft am 1. 5. 2003
-26.6.2003 G
 
+26.6.2003 G
 BAG 03–111, in Kraft am 1. 1. 2004
 26.6.2003 G
 betreffend die Einführung des Schweizerischen Strafgesetzbuches, BAG 03–112 (II), in Kraft am 1. 1.
@@ -1312,3 +1316,9 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 14.6.2005 G
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–142 (Art. 61), in Kraft am 1. 1.
 2006
+8.9.2005 G
+BAG 06–39, in Kraft am 1. 1. 2007
+8.8.2006 GRB
+BAG 06–98, in Kraft am 1. 1. 2007
+8.8.2006 GRB
+BAG 06–99, in Kraft am 1. 1. 2007
