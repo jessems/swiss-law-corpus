@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.10"
 title: "Loi sur la protection des eaux"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/56096/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/56098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10565"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ octobre
 Loi
 sur la protection des eaux (LCPE)
 
-Etat en
-janvier 2001
+Etat au
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédéral sur la protection des eaux contre la pollution, du 8 octobre
@@ -510,8 +511,8 @@ Dispositions pénales, transitoires et finales
 Dispositions
 pénales
 
-Art. 38 1Toute infraction aux dispositions de la présente loi ou de ses
-mesures d'exécution est passible des arrêts ou de l'amende.
+Art. 386) 1Toute infraction aux dispositions de la présente loi ou de ses
+mesures d'exécution est passible de l'amende.
 2
 
 La poursuite à lieu conformément aux dispositions du code de procédure
@@ -529,7 +530,7 @@ périmètres de protection.
 Abrogation
 
 Art. 40 La loi sur la protection des eaux contre la pollution, du 24 mars
-19586), est abrogée.
+19587), est abrogée.
 
 Exécution
 
@@ -548,13 +549,15 @@ immédiate.
 Loi approuvée par le Conseil fédéral le 14 mai 1985.
 
 6)
+7)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RLN II 696
 
 7
 
 805.10
-Disposition transitoire à la modification du 23 juin 19997)
+Disposition transitoire à la modification du 23 juin 19998)
 1
 
 Si à cette date une commune n'a pas édicté un arrêté instituant une taxe
@@ -566,7 +569,7 @@ sanction du Conseil d'Etat.
 A défaut, le Conseil d'Etat édictera un arrêté qui restera applicable jusqu'à
 l'entrée en vigueur d'un nouvel arrêté communal en bonne et due forme.
 
-7)
+8)
 
 8
 
