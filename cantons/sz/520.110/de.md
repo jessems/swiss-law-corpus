@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/82878/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/82880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf-layout"
 ---
@@ -21,7 +21,7 @@ beschliesst:
 
 # I. Allgemeines
 
-###### § 1 Auftrag und Aufgaben
+###### § 1 und Aufgaben Auftrag
 
 <sup>1</sup> Die Kantonspolizei sorgt für die Aufrechterhaltung von Sicherheit und Ordnung. Sie trägt durch Information, Beratung und andere geeignete Massnahmen zur Verhütung von Straftaten und Unfällen bei.
 
@@ -116,7 +116,7 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 
-###### § 14 Erkennungsdienstliche Massnahmen
+###### § 14[^4] Erkennungsdienstliche Massnahmen
 
 <sup>1</sup> Erkennungsdienstliche Massnahmen sind insbesondere:
 
@@ -129,7 +129,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 <sup>2</sup> Die Kantonspolizei kann solche Massnahmen vornehmen:
 
 - a) wenn die Feststellung der Identität auf andere Weise nicht oder nur unter erheblichen Schwierigkeiten möglich ist;
-- b) an Personen, die zu einer Zuchthaus- oder unbedingten Gefängnisstrafe verurteilt sind oder gegen die eine freiheitsentziehende, sichernde Massnahme gemäss Strafgesetzbuch verhängt worden ist;
+- b) an Personen, die zu einer unbedingten Freiheitsstrafe verurteilt sind oder gegen die eine freiheitsentziehende Massnahme gemäss Strafgesetzbuch verhängt worden ist;
 - c) an Personen, die wegen des Verdachts eines Verbrechens oder Vergehens festgenommen oder verhaftet werden;
 - d) an Personen, die sich in Auslieferungshaft befinden, gerichtlich oder administrativ des Landes verwiesen sind oder gegen die eine Einreisesperre besteht;
 - e) auf Anordnung einer richterlichen Behörde oder der Fremdenpolizei;
@@ -167,7 +167,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Die Durchsuchung von Sachen wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 
-###### § 17[^4] Polizeigewahrsam
+###### § 17[^5] Polizeigewahrsam
 
 <sup>1</sup> Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 
@@ -288,7 +288,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 ###### § 31 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^5] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^6] aufgehoben.
 
 ###### § 32 Referendum; Inkrafttreten
 
@@ -296,11 +296,12 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Poliz
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^6]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: GS19-572 mit Änderung vom 16. Oktober 2002 (Strafrechtspflegeerlasse, Abl 2002 1756)
+[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296) und vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h).
 [^2]: SRSZ 100.000.
 [^3]: SRSZ 140.410.
-[^4]: Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^5]: GS 14-720.
-[^6]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderung vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059).
+[^4]: Abs. 2 Bst. b in der Fassung vom 15. Februar 2006.
+[^5]: Abs. 3 in der Fassung vom 16. Oktober 2002.
+[^6]: GS 14-720.
+[^7]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
