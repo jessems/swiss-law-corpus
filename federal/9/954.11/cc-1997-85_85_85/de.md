@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/85_85_85"
 title: "Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV)"
 short: "BEHV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/85_85_85/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-85_85_85-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 954.11
 
 (Börsenverordnung, BEHV)
-vom 2. Dezember 1996 (Stand am 1. November 2005)
+vom 2. Dezember 1996 (Stand am 7. November 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 24. März 19951 über die Börsen
@@ -122,8 +122,7 @@ Händlerkategorien
 fristig mit Effekten handeln.
 2 Emissionshäuser sind Effektenhändler, die gewerbsmässig Effekten, die von Dritt-
 
-personen ausgegeben worden sind, fest oder in Kommission übernehmen und
-öffentlich auf dem Primärmarkt anbieten.
+personen ausgegeben worden sind, fest oder in Kommission übernehmen und öffentlich auf dem Primärmarkt anbieten.
 3 Derivathäuser sind Effektenhändler, die gewerbsmässig selbst Derivate schaffen,
 
 die sie für eigene oder fremde Rechnung öffentlich auf dem Primärmarkt anbieten.
@@ -183,7 +182,7 @@ Vereinheitlichung und Eignung zum massenweisen Handel
 (Art. 2 Bst. a BEHG)
 
 Wertpapiere, Wertrechte und Derivate, die in gleicher Struktur und Stückelung
-öffentlich angeboten oder bei mehr als 20 Kunden plaziert werden, gelten als vereinheitlichte und zum massenweisen Handel geeignete Effekten, sofern sie nicht für
+öffentlich angeboten oder bei mehr als 20 Kunden platziert werden, gelten als vereinheitlichte und zum massenweisen Handel geeignete Effekten, sofern sie nicht für
 einzelne Gegenparteien besonders geschaffen werden.
 Art. 5
 
@@ -528,9 +527,10 @@ einem Ort Wohnsitz haben, wo sie die Geschäftsführung tatsächlich und verantw
 7
 
 954.11
-Art. 22
 
 Kredit
+
+Art. 22
 
 Mindestkapital und Sicherheitsleistung
 (Art. 10 Abs. 2 Bst. b und Abs. 3 BEHG)
@@ -568,8 +568,9 @@ Bankgarantie oder einer Bareinlage auf einem Sperrkonto bei einer Bank.
 5 In begründeten Einzelfällen kann die Bankenkommission einen anderen Mindest-
 
 ansatz festlegen.
-6 Für Banken gelten die Bestimmungen der Bankenverordnung vom 17. Mai 19726.
+6 Für Banken gelten die Bestimmungen der Eigenmittelverordnung vom 29. Sep-
 
+tember 20066.7
 Art. 23
 
 Angaben über die verantwortlichen Mitarbeiterinnen und Mitarbeiter
@@ -580,26 +581,30 @@ und die massgebend Beteiligten
 
 antwortlichen Mitarbeiterinnen und Mitarbeiter und über die massgebend Beteiligten
 machen. Das Gesuch enthält insbesondere:
-a.
 
 5
 6
+7
 
 8
+
+Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
+(AS 2004 2781).
+SR 952.03
+Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
+in Kraft seit 1. Jan. 2007 (SR 952.03).
+
+Börsenverordnung
+
+954.11
+
+a.
 
 bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, massgebende Beteiligungen an anderen Gesellschaften und hängige Gerichts- und
 Verwaltungsverfahren sowie einen unterzeichneten Lebenslauf, Referenzen
 und einen Strafregisterauszug;
 
-Fassung gemäss Ziff. I der V vom 31. März 2004, in Kraft seit 1. Juli 2004
-(AS 2004 2781).
-SR 952.02
-
-Börsenverordnung
-
 b.
-
-954.11
 
 bei Gesellschaften: die Statuten oder Gesellschaftsverträge, einen Auszug
 aus dem Handelsregister oder eine entsprechende Bestätigung, einen
@@ -664,17 +669,15 @@ c.
 
 die Aufgabe oder jede wesentliche Änderung der Geschäftstätigkeit der
 Tochtergesellschaft, der Zweigniederlassung oder der Vertretung im Ausland;
-
-d.
-
-für die Tochtergesellschaft, die Zweigniederlassung oder die Vertretung im
-Ausland den Wechsel der Revisionsstelle oder der zuständigen ausländischen Aufsichtsbehörde.
-
 9
 
 954.11
+d.
 
 Kredit
+
+für die Tochtergesellschaft, die Zweigniederlassung oder die Vertretung im
+Ausland den Wechsel der Revisionsstelle oder der zuständigen ausländischen Aufsichtsbehörde.
 
 2 Ein Wechsel der verantwortlichen Mitarbeiterinnen und Mitarbeiter muss nur der
 
@@ -691,7 +694,7 @@ Risikoüberwachung
 
 Liquiditäts- und Imagerisiken sowie operationelle und rechtliche Risiken erfassen,
 begrenzen und überwachen.
-2 Die Geschäftsführung stellt in bezug auf die mit Risiko verbundenen Geschäfte
+2 Die Geschäftsführung stellt in Bezug auf die mit Risiko verbundenen Geschäfte
 
 alle Unterlagen zusammen, die für die Beschlussfassung und die Überwachung
 erforderlich sind. Diese Unterlagen müssen auch der Revisionsstelle erlauben, sich
@@ -727,8 +730,6 @@ aussetzungen nach Absatz 1 erfüllen, sobald er davon Kenntnis erhält.
 Effektenhändler reicht der Bankenkommission innert 60 Tagen nach
 Abschluss des Geschäftsjahres eine Aufstellung der an ihm massgebend Beteiligten
 ein. Die Aufstellung enthält Angaben über die Identität und die Beteiligungsquote
-aller am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen
-gegenüber dem Vorjahr.
 
 10
 
@@ -736,19 +737,21 @@ Börsenverordnung
 
 954.11
 
+aller am Abschlusstag massgebend Beteiligten sowie allfällige Veränderungen
+gegenüber dem Vorjahr.
 5 Die Meldungen nach den Absätzen 3 und 4 enthalten zusätzlich die Angaben und
 Unterlagen nach Absatz 2 und Artikel 23 Absatz 1, soweit die Bankenkommission
 darüber nicht bereits aufgrund einer früheren Meldung verfügt.
 
 3. Abschnitt:
 Eigenmittel-, Risikoverteilungs- und Rechnungslegungsvorschriften
-Art. 29
+Art. 298
 
-Eigenmittel, Risikoverteilung und Rechnungslegung7
-(Art. 12–14 und Art. 16 BEHG)
+Eigenmittel, Risikoverteilung und Rechnungslegung
 
-1 Die Bestimmungen der Bankenverordnung vom 17. Mai 19728 über die Eigenmittel (Art. 11 ff.), die Risikoverteilung (Art. 21 ff.) und die Jahresrechnung
-(Art. 23 ff.) gelten auch für Effektenhändler.
+1 Die Bestimmungen der Eigenmittelverordnung vom 29. September 20069 sowie
+
+die Bestimmungen der Bankenverordnung vom 17. Mai 197210 über die Jahresrechnung (Art. 23 ff.) gelten auch für Effektenhändler.
 2 In begründeten Einzelfällen kann die Bankenkommission ausnahmsweise:
 
 a.
@@ -757,38 +760,35 @@ Erleichterungen gewähren;
 
 b.
 
-Verschärfungen in bezug auf die Eigenmittel- und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13b der Bankenverordnung vom
-17. Mai 1972 in kürzeren zeitlichen Abständen erstellt.
+Verschärfungen in Bezug auf die Eigenmittel und die Risikoverteilungsvorschriften anordnen, insbesondere kann sie verlangen, dass der Effektenhändler Eigenmittelausweise nach Artikel 13 der Eigenmittelverordnung vom
+29. September 2006 in kürzeren zeitlichen Abständen erstellt.
 
-3 Bei nicht dem Bankengesetz vom 8. November 19349 unterstellten Effektenhändlern müssen die eigenen Mittel bloss mindestens einen Viertel der jährlichen Vollkosten betragen, wenn:
+3 Bei nicht dem Bankengesetz vom 8. November 193411 unterstellten Effektenhänd-
 
+lern müssen die Eigenmittel mindestens einen Viertel der jährlichen Vollkosten
+betragen, wenn:
 a.
 
-die Anforderungen nach Artikel 12 der Bankenverordnung vom 17. Mai
-1972 geringer sind; und
+die Anforderungen nach Artikel 33 der Eigenmittelverordnung vom 29. September 2006 geringer sind; und
 
 b.
 
-das Kernkapital nach Artikel 11a der Bankenverordnung vom 17. Mai 1972
-10 Millionen Franken nicht erreicht.10
+das Kernkapital nach Artikel 18 der Eigenmittelverordnung vom 29. September 2006 10 Millionen Franken nicht erreicht.
 
 4 Als Vollkosten gelten die Aufwendungen, die in der Erfolgsrechnung des letzten
 
-Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung ausgewiesen sind.11
+Jahresabschlusses unter den Positionen 1.5.1 (Personalaufwand), 1.5.2 (Sachaufwand), 2.2 (Abschreibungen auf dem Anlagevermögen) und 2.3 (Wertberichtigungen, Rückstellungen und Verluste) nach Artikel 25a Absatz 1 der Bankenverordnung vom 17. Mai 1972 ausgewiesen sind.
 
-7
 8
 9
 10
 11
 
-Eingefügt durch Ziff. III der V vom 30. Sept. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 4849).
+Fassung gemäss Anhang 7 Ziff. 2 der Eigenmittelverordnung vom 29. Sept. 2006,
+in Kraft seit 1. Jan. 2007 (SR 952.03).
+SR 952.03
 SR 952.02
 SR 952.0
-Eingefügt durch Ziff. II der V vom 8. Dez. 1997 (AS 1998 16). Fassung gemäss Ziff. I der
-V vom 27. Okt. 1999, in Kraft seit 31. Dez. 1999 (AS 1999 3670).
-Eingefügt durch Ziff. II der V vom 8. Dez. 1997 (AS 1998 16).
 
 11
 
@@ -800,9 +800,9 @@ Kredit
 Einlagensicherung
 (Art. 17, Art. 19 und 36a BEHG)
 
-1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Bankenge-
+1 Für Effektenhändler, die Zusatzliquidität nach Artikel 37h Absatz 3 des Banken-
 
-setzes vom 8. November 193413 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197214.
+gesetzes vom 8. November 193413 sicherzustellen haben, gilt Artikel 19 der Bankenverordnung vom 17. Mai 197214.
 2 Die Revisionsstelle prüft im Rahmen ihrer Revisionstätigkeit, ob die notwendige
 
 Zusatzliquidität vorhanden ist, und hält das Prüfergebnis in ihrem Revisionsbericht
@@ -1443,7 +1443,7 @@ von ausländischen Personen mit massgebenden Beteiligungen schliessen lassen.
 
 5 Für ausländisch beherrschte Banken gelten ausschliesslich die Vorschriften des
 
-Bankengesetz vom 8. November 193415.
+Bankengesetzes vom 8. November 193415.
 
 7. Kapitel: Schlussbestimmungen
 Art. 57
@@ -1550,8 +1550,7 @@ Gesetzes auf keines der öffentlichen Kaufangebote anwendbar.
 Gesetzes kann auch verlangen, wer die von einem Anbieter gestützt auf ein öffentliches Angebot erworbenen Beteiligungspapiere einer Gesellschaft übernommen hat
 und über mehr als 98 Prozent der Stimmrechte dieser Gesellschaft verfügt.
 11 Wird die Kraftloserklärung der restlichen Beteiligungspapiere nach Artikel 54 des
-Gesetzes verlangt, so sind die Artikel 54 und 55 dieser Verordnung ebenfalls
-anwendbar.
+Gesetzes verlangt, so sind die Artikel 54 und 55 dieser Verordnung ebenfalls anwendbar.
 
 Art. 59
 
