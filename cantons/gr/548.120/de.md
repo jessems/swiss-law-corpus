@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "548.120"
 title: "Ausführungsbestimmungen zum Gesetz über die Familienzulagen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/44279/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/44283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8226"
 format: "pdf"
 ---
@@ -12,9 +12,11 @@ format: "pdf"
 548.120 Ausführungsbestimmungen zum Gesetz über die Familienzulagen (ABzKFZG)
 Von der Regierung erlassen am 1. Juni 2004
 I.
-Art.
 
 Allgemeine Bestimmungen
+
+Art.
+
 1
 
 Unterstellte Personen
@@ -27,9 +29,11 @@ die Alters- und Hinterlassenenversicherung (AHVG) 1 .
 
 überwiegend aus dem Ertrag der selbstständigen Erwerbstätigkeit bestreitet.
 II.
-Art.
 
 Familienzulagen
+
+Art.
+
 2
 
 Familienzulagen für erwerbsunfähige Kinder
@@ -82,20 +86,21 @@ der Wiederaufnahme der Arbeit Anspruch auf die volle Familienzulage.
 Versicherung abgegolten, so dauert der Anspruch auf Kinderzulagen so lange, wie Lohn bezahlt werden müsste, wenn
 keine Abgeltung erfolgte.
 Art.
+1
 
 5
 
 Zulagenansätze
 
-1 Der Mindestansatz der Kinderzulage beträgt je Monat:
+2 Der Mindestansatz der Kinderzulage beträgt je Monat:
 
 a)
 
-185 Franken für Kinder bis zur Vollendung des 16. Altersjahres;
+195 Franken für Kinder bis zur Vollendung des 16. Altersjahres;
 
 b)
 
-210 Franken für Kinder nach Vollendung des 16. Altersjahres.
+220 Franken für Kinder nach Vollendung des 16. Altersjahres.
 
 2 Die Familienausgleichskasse des Kantons Graubünden richtet den Mindestansatz aus.
 
@@ -120,11 +125,11 @@ b)
 
 c)
 
-2 50 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied zwischen 50 und 75 Prozent beträgt;
+3 50 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied zwischen 50 und 75 Prozent beträgt;
 
 d)
 
-3 25 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied mehr als 75 Prozent beträgt.
+4 25 Prozent des gesetzlichen Mindestansatzes, wenn der Unterschied mehr als 75 Prozent beträgt.
 
 3 Die Sozialversicherungsanstalt des Kantons Graubünden (SVAG) veröffentlicht jährlich eine Zusammenstellung der
 
@@ -243,9 +248,11 @@ von 1.80 Prozent des AHV-beitragspflichtigen Einkommens der Arbeitnehmenden.
 2 Die bezugsberechtigten Selbstständigerwerbenden leisten einen Beitrag von 2.4 Prozent des AHV-beitragspflichtigen
 
 Einkommens.
-3 Die Familienausgleichskassen für Arbeitnehmende leisten einen Beitrag von 0.10 Prozent der von ihren Mitgliedern im
+3
 
-Kanton Graubünden ausgerichteten AHV-beitragspflichtigen Lohnsumme an die Zulagen für die
+5 Die Familienausgleichskassen für Arbeitnehmende leisten einen Beitrag von 0.08 Prozent der von ihren Mitgliedern
+
+im Kanton Graubünden ausgerichteten AHV-beitragspflichtigen Lohnsumme an die Zulagen für die
 Selbstständigerwerbenden.
 Art.
 
@@ -302,7 +309,9 @@ Verzugszinsen auf Beiträgen.
 
 2 Die Bewertung der Aktiven und Passiven richtet sich nach den für die AHV-Ausgleichskassen geltenden Richtlinien.
 3 Die privaten Familienausgleichskassen liefern der SVAG die von dieser einverlangten Auskünfte und Unterlagen.
-4 Die Ausgleichsabgabe beträgt 0.04 Prozent der beitragspflichtigen Lohnsummen.
+4
+
+6 Die Ausgleichsabgabe beträgt 0.02 Prozent der beitragspflichtigen Lohnsummen.
 
 V.
 Art.
@@ -312,14 +321,14 @@ Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsbestimmungen zum Gesetz über die Familienzulagen vom 21. Mai 2002 4 werden aufgehoben.
+Die Ausführungsbestimmungen zum Gesetz über die Familienzulagen vom 21. Mai 2002 7 werden aufgehoben.
 Art.
 
 19
 
 In-Kraft-Treten
 
-Diese Ausführungsbestimmungen treten zusammen mit dem Gesetz über die Familienzulagen in Kraft 5 .
+Diese Ausführungsbestimmungen treten zusammen mit dem Gesetz über die Familienzulagen in Kraft 8 .
 Endnoten
 
 1
@@ -328,16 +337,28 @@ SR 831.10
 
 2
 
-Fassung gemäss RB vom 23. November 2004
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten.
 
 3
 
-Einfügung gemäs RB vom 23. November 2004
+Fassung gemäss RB vom 23. November 2004
 
 4
 
-AGS 2002, KA 2002_3866 und Änderung AGS 2003, KA 2003_3848
+Einfügung gemäss RB vom 23. November 2004
 
 5
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten
+
+6
+
+Fassung gemäss RB vom 7. November 2006; am 1. Januar 2007 in Kraft getreten
+
+7
+
+AGS 2002, KA 2002_3866 und Änderung AGS 2003, KA 2003_3848
+
+8
 
 Mit RB vom 1. Juni 2004 auf den 1. Januar 2005 in Kraft gesetzt.
