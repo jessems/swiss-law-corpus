@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "650.200"
 title: "Stempelgesetz"
 lang: "de"
-version: "1983-10-30"
-source: "https://www.lexfind.ch/tolv/11399/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/11401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2968"
 format: "pdf"
 ---
@@ -33,8 +33,7 @@ Der Stempel beträgt Fr. 1.– für jedes Blatt bis zur Grösse des einfachen Fo
 (ganzer Bogen).
 § 3.3) Einem Stempel nach dem Betrag der im Schriftstück enthaltenen Schuldsumme unterliegen durch Pfandrechte auf Grundstücken
 im Kanton Basel-Stadt gesicherte Schuldverschreibungen sowie im
-Kanton Basel-Stadt zu registrierende Schiffsverschreibungen und
-Luftfahrzeugverschreibungen über Fr. 1000.– und mehr.
+Kanton Basel-Stadt zu registrierende Schiffsverschreibungen und Luftfahrzeugverschreibungen über Fr. 1000.– und mehr.
 2
 Der Stempel beträgt Fr. 1.50 bei einem Betrag von Fr. 1000.– und für
 jedes weitere Tausend oder dessen Bruchteil Fr. 1.50 mehr.
@@ -57,9 +56,7 @@ weist daher keinen Ingress auf.
 1983). Dadurch wurde Abs. 4 (Fassung vom 17. 12. 1942) zu Abs. 3.
 
 1
-1. 5. 1998
-
-49
+1. 1. 2007 75
 
 650.200
 
@@ -69,8 +66,9 @@ Spezielle Steuern und Abgaben
 
 Bei Änderung in der Person des Schuldners ist der Stempel nach dem
 Betrag neu zu entrichten; ausgenommen sind der Eintritt von Kindern
-an Stelle der Eltern sowie der Eintritt des überlebenden Ehegatten an
-Stelle des verstorbenen und der Erben an Stelle des Erblassers: dagegen gelten in diesen Fällen die Vorschriften über den Formatstempel.4)
+an Stelle der Eltern sowie der Eintritt des überlebenden Ehegatten
+oder eingetragenen Partners an Stelle des verstorbenen und der Erben
+an Stelle des Erblassers: dagegen gelten in diesen Fällen die Vorschriften über den Formatstempel.4)
 4
 Das Eintreten einer neuen Firma an Stelle einer alten gilt als Änderung in der Person des Schuldners insoweit, als die neue Firma nicht aus
 bisherigen Inhabern besteht.
@@ -93,14 +91,13 @@ Für das Verfahren gelten sinngemäss die Vorschriften des Steuergesetzes.
 
 4)
 
-§ 4 Abs. 3 in der Fassung des G vom 17. 12. 1942.
+§ 4 Abs. 3 in der Fassung von Abschn. II., 12., des GRB vom 18. 10. 2006 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.1156.01).
 § 5 Abs. 1 in der Fassung des GRB vom 15. 9. 1983 (wirksam seit 30. 10. 1983).
+6)
 § 5 Abs. 3 eingefügt durch GRB vom 15. 9. 1983 (wirksam seit 30. 10. 1983).
 7)
 § 6 in seiner ursprünglichen Fassung gestrichen durch G vom 3. 3. 1938. Neue
 Fassung eingefügt durch § 53 Ziff. 20 des Organisationsgesetzes vom 22. 4.
-1976.
 5)
-6)
 
 2
