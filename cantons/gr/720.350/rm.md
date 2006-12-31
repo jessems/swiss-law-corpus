@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "720.350"
-title: "Gesetz über den interkommunalen Finanzausgleich"
+title: "Gesetz über den interkommunalen Finanzausgleich --> 730.200"
 lang: "rm"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/42928/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42931/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8058"
 format: "pdf"
 ---
@@ -130,7 +130,7 @@ Calculaziun da la taglia
 1 La taglia supplementara vegn incassada en pertschients da la taglia chantunala simpla.
 2 Las persunas giuridicas suttamessas a la taglia tenor l’artitgel 5 litera d ston manar ina contabilitad separada per lur
 
-activitads interprendentas, ch’è decisiva per fixar la tariffa. Sche pliras interpresas vegnan manadas, succeda la
+activitads interprendentas, ch è decisiva per fixar la tariffa. Sche pliras interpresas vegnan manadas, succeda la
 calculaziun da la taglia tenor la tariffa totala.
 3 Las disposizuns da la lescha chantunala da taglias vegnan applitgadas analogamain.
 
@@ -173,7 +173,7 @@ Pe da taglia communal imputabel
 1 Decisiv è il pe da taglia communal valaivel a la fin da la perioda fiscala. Las vischnancas èn obligadas da communitgar
 
 lur pe da taglia per l’onn proxim fin ils 31 da december da l’onn current a l’administraziun chantunala da taglia.
-2 Sch’il pe da taglia para d’esser memia aut perquai ch’i vegnan finanziadas las incumbensas che n’èn betg chaussa da
+2 Sch’il pe da taglia para d’esser memia aut perquai ch’i vegnan finanziadas las incumbensas che n èn betg chaussa da
 
 las vischnancas, perquai ch’i vegn fatg diever a moda nunsuffizienta da funtaunas da finanziaziun, perquai ch’ina
 finanziaziun tras il chaschunader manca u sin fundament da la situaziun finanziala, po la regenza ordinar in pe da taglia
@@ -199,7 +199,7 @@ Art.
 
 Surpli taglia supplementara
 
-1 La part da la taglia supplementara che n’è betg vegnida bunifitgada a las vischnancas vegn attribuida al fond.
+1 La part da la taglia supplementara che n è betg vegnida bunifitgada a las vischnancas vegn attribuida al fond.
 2 Sche las quotas fiscalas communalas surpassan la taglia supplementara, vegn la contribuziun necessaria prendida or
 
 dal fond.
@@ -225,7 +225,7 @@ Art.
 
 Procedura
 
-1 Las quotas fiscalas vegnan communitgadas a la vischnanca en quints periodics. Sche la vischnanca n’è betg d’accord
+1 Las quotas fiscalas vegnan communitgadas a la vischnanca en quints periodics. Sche la vischnanca n è betg d’accord
 
 cun il quint, po ella pretender entaifer 30 dis ina disposiziun formala.
 2 Sch’ina vischnanca pretenda quotas fiscalas sa basond sin l’artitgel 5 litera d, sto ella far valair ses dretg entaifer in onn
@@ -242,18 +242,18 @@ APPLICAZIUN DALS MEDS FINANZIALS
 
 Art.
 
-15
+15 13
 
 Princip
 
-1 Ils meds che stattan a disposiziun per la gulivaziun da finanzas ston vegnir applitgads per contribuziuns a vischnancas
+1 Ils meds che stattan a disposiziun per la gulivaziun da finanzas ston vegnir applitgads per contribuziuns da gulivaziun a
 
-deblas da finanzas.
-2 Ils meds vegnan applitgads en moda graduada:
+vischnancas deblas da finanzas e per contribuziuns per promover fusiuns da vischnancas.
+2 Las contribuziuns da gulivaziun a vischnancas vegnan impundidas:
 
 a)
 
-per la gulivaziun da la forza fiscala
+per la gulivaziun da la forza fiscala;
 
 b)
 
@@ -261,7 +261,11 @@ per contribuziuns ad ovras publicas
 
 c)
 
-per la gulivaziun da basegns spezials
+per la gulivaziun dal basegn spezial.
+
+14 Davart la garanzia respectivamain davart la refusa da contribuziuns, per las qualas i n'exista nagin dretg legal,
+decida la regenza definitivamain.
+3
 
 Art.
 
@@ -272,24 +276,37 @@ Gulivaziun da la forza fiscala
 1 Vischnancas deblas da finanzas cun ina forza fiscala relativa sut la media chantunala survegnan contribuziuns or dal
 
 fond per approximar lur capacitad finanziala a la media.
-2 La gulivaziun da la forza fiscala relativa po vegnir graduada tenor las gruppas da forza finanziala e tenor il dumber
+15 La gulivaziun da la forza fiscala relativa succeda pass per pass cun ina contribuziun da basa e cun ina contribuziun
+sut il titel da la dotaziun minimala.
+2
 
-d’abitants.
-3 Il dretg da contribuziuns han vischnancas che applitgeschan in pe da taglia d’almain 120 pertschient da la taglia
+3
 
-chantunala simpla sco er quellas ch’incassan las ulteriuras taglias e taxas tenor tariffas adequatas.
-4 Il cussegl grond fixescha l’autezza e la graduaziun da la gulivaziun. El po colliar il dretg cun ulteriuras cundiziuns.
+16 En in emprim pass gulivescha la contribuziun da basa la forza fiscala relativa mancanta, e quai en ina dimensiun
 
+minimala.
+4
+
+17 En in segund pass vegn la forza fiscala relativa gulivada supplementarmain cun la dotaziun minimala. Il dretg da
+
+contribuziun per quai han las vischnancas da las gruppas da forza finanziala quatter e tschintg cun in pe da taglia da
+minimalmain 120 pertschient da la taglia chantunala simpla. La dotaziun minimala po vegnir limitada e reducida sin basa
+dal dumber d'abitants.
+5
+
+18 Il cussegl grond fixescha las dimensiuns per gulivar la forza fiscala relativa sco er il dumber d'abitants per limitar e
+
+per reducir la dotaziun minimala. El po colliar ils dretgs ad ulteriuras cundiziuns.
 Art.
-1
 
 17
 
 Forza fiscala
 
-13 La forza fiscala resulta dal retgav da la taglia sin l’entrada e sin la facultad da las persunas natiralas e da la taglia sin
-
+19 La forza fiscala resulta dal retgav da la taglia sin l’entrada e sin la facultad da las persunas natiralas e da la taglia sin
 il gudogn e sin il chapital da las persunas giuridicas tenor la tariffa chantunala sco er dals tschains nets d’aua.
+1
+
 2 La forza fiscala relativa correspunda a la forza fiscala per mintga abitant da la vischnanca.
 3 La media chantunala correspunda a la forza fiscala relativa da tut las vischnancas.
 
@@ -305,6 +322,7 @@ d’investiziun necessarias e quai malgrà las atgnas presaziuns imputablas ed i
 2 Il dretg da contribuziuns han vischnancas ch’applitgeschan in pe da taglia d’almain 120 pertschient da la taglia
 
 chantunala simpla e che fan diever da las ulteriuras funtaunas da finanziaziun en moda minimala sco ch’ella vegn fixada
+
 da la regenza.
 3 La regenza examinescha sin dumonda, sch’ina vischnanca ha il dretg da contribuziun per ovras publicas. Ella po fixar
 
@@ -314,16 +332,25 @@ ulteriuras cundiziuns e pretensiuns e restrenscher il dretg da contribuziun sin 
 l’autezza da las contribuziuns e da la resalva persunala.
 Art.
 
+20 Gulivaziun dal basegn spezial
+
 19
 
-Gulivaziun da la forza fiscala
+1 Sin dumonda po la regenza pajar ulteriuras contribuziuns a vischnancas deblas da finanzas che n'èn betg en il cas da
 
-1 La regenza po pajar sin dumonda ulteriuras contribuziuns a vischnancas deblas da finanzas che n’èn betg en il cas da
+mantegnair en equiliber lur finanzas or d'atgnas forzas, malgrà ch'ellas retiran in'eventuala gulivaziun da la forza fiscala
+e malgrà ch'ellas survegnan contribuziuns per ovras publicas.
+2 ... 21
 
-mantegnair en equiliber lur finanzas or d’atgnas forzas, malgrà ch’ellas retiran in’eventuala gulivaziun da la forza fiscala
-e contribuziuns per ovras publicas.
-2 Talas contribuziuns pon er vegnir pajadas per promover fusiuns da vischnancas e la collavuraziun intercommunala.
-3 La regenza designescha las vischnancas cun dretg da contribuziuns e fixescha las cundiziuns.
+Art.
+
+19a 22
+
+Contribuziuns per promover fusiuns da vischnancas
+
+1 Vischnancas che fusiuneschan survegnan contribuziuns da promoziun.
+2 Talas contribuziuns pon er vegnir pajadas a projects ed a studis.
+3 La regenza fixescha ils criteris e l'import da las contribuziuns da promoziun.
 
 Art.
 
@@ -338,13 +365,13 @@ II.
 Art.
 
 Gulivaziun indirecta da finanzas
-21
+21 23
 
-Gruppas da forza finanziala
+Gruppa da forza finanziala
 
 Las vischnancas vegnan classifitgadas tenor lur forza finanziala en differentas gruppas da forza finanziala che vegnan
 fixadas dal cussegl grond. La regenza reparta las vischnancas mintga dus onns en las singulas gruppas da forza
-finanziala.
+finanziala. Cunter la decisiun da regenza n'èn admissibels nagins meds legals chantunals ordinaris.
 Art.
 
 22
@@ -355,7 +382,7 @@ Per eruir la forza finanziala vegnan resguardads ils suandants dumbers directivs
 a)
 
 la forza fiscala che resulta dal retgav
-14 da la taglia sin l’entrada e sin la facultad da las persunas natiralas e da la taglia sin il gudogn e sin il
+24 da la taglia sin l’entrada e sin la facultad da las persunas natiralas e da la taglia sin il gudogn e sin il
 
 aa)
 
@@ -366,7 +393,7 @@ dals tschains nets d’aua per 25 pertschient;
 
 cc)
 
-15 da las prestaziuns da cumpensaziun per perditas or da l’utilisaziun da la forza idraulica per 25
+25 da las prestaziuns da cumpensaziun per perditas or da l’utilisaziun da la forza idraulica per 25
 
 pertschient.
 b)
@@ -375,7 +402,7 @@ la grevezza fiscala en cumparegliaziun cun il pe da taglia communal en pertschie
 
 c)
 
-16 il basegn finanzial che vegn deducì da
+26 il basegn finanzial che vegn deducì da
 
 Art.
 
@@ -391,21 +418,24 @@ cc)
 
 la surfatscha.
 
-23
+23 27
 
 Excepziuns
 
-La regenza po reparter ina vischnanca en in’autra gruppa en divergenza da las disposiziuns precedentas, sche relaziuns
-spezialas u sche sia situaziun finanziala generala pretenda quai.
+La regenza po reparter ina vischnanca en in'autra gruppa en divergenza da las disposiziuns precedentas, sche relaziuns
+spezialas u sche sia situaziun finanziala generala pretenda quai. Cunter la decisiun da regenza n'èn admissibels nagins
+meds legals chantunals ordinaris.
 III.
-Art.
 
 Disposiziuns transitorias e finalas
+
+Art.
+
 24
 
 Execuziun
 
-Il cussegl grond relscha in’ordinaziun executiva. 17
+Il cussegl grond relscha in’ordinaziun executiva. 28
 Art.
 
 25
@@ -417,11 +447,11 @@ lescha, l’object da cumpensaziun è però vegnì cumprà pir suenter che quest
 questa lescha.
 Art.
 
-26 18
+26 29
 
 Art.
 
-27 19
+27 30
 
 Art.
 
@@ -429,9 +459,8 @@ Art.
 
 Entrada en vigur
 
-Questa lescha entra en vigur il 1. da schaner 1994. Ella remplazza la lescha dals 12 da mars 1967. 20
+Questa lescha entra en vigur il 1. da schaner 1994. Ella remplazza la lescha dals 12 da mars 1967. 31
 annotaziun finala
-
 1
 
 M dals 16 da november 1992, 663; PCG 1992/93, 859
@@ -480,34 +509,54 @@ versiun tenor la decisiun dal pievel dals 7 da favrer 1999; vesair A tar l’art
 
 DG 720.000
 
-13
+19
 
 versiun tenor art.184 al. 2 da la lescha da taglia, DG 720.000
 
-14
+21
+
+abolì tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da settember 2005, 997; mess en vigur cun
+CR dals 23 da matg 2006 per il 1. da schaner 2007
+
+22
+
+integraziun tenor CCG dals 7 da december 2005; PCG 2005/2006, 749; M dals 6 da settember 2005, 997; mess en vigur
+cun CR dals 23 da matg 2006 per il 1. da schaner 2007
+
+23
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3321; entrà en vigur il
+1. da schaner 2007
+
+24
 
 versiun tenor art. 184 al. 2 da la lescha da taglia DG 720.000
 
-15
+25
 
 integraziun tenor la decisiun dal pievel dals 7 da favrer 1999; vesair A tar l’art. 3
 
-16
+26
 
 versiun tenor la decisiun dal pievel dals 7 da favrer 1999; vesair A tar l’art. 3
 
-17
+27
+
+versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA); CUL 2006, FUC 3322; entrà en vigur il
+1. da schaner 2007
+
+28
 
 DG 720.360
 
-18
+29
 
 abolì tenor la decisiun dal pievel dals 7 da favrer 1999; vesair A tar l’art. 3
 
-19
+30
 
 abolì tenor la decisiun dal pievel dals 7 da favrer 1999; vesair A tar l’art. 3
 
-20
+31
 
 CUL 1967, 314 e midadas tenor register da materias dal cudescha da dretg grischun

@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "720.350"
-title: "Gesetz über den interkommunalen Finanzausgleich"
+title: "Gesetz über den interkommunalen Finanzausgleich --> 730.200"
 lang: "de"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/42928/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8058"
 format: "pdf"
 ---
@@ -116,7 +116,7 @@ b)
 
 c)
 
-.... 9
+... 9
 
 d)
 
@@ -185,7 +185,7 @@ Art.
 
 10
 
-Ersatz-beschaffung
+Ersatzbeschaffung
 
 1 Werden nach Inkrafttreten dieses Gesetzes durch eine interkommunale Ersatzbeschaffung stille Reserven in eine
 
@@ -239,17 +239,19 @@ gleichgestellt.
 4 Der Gemeinde wird Einsicht in die Steuerakten gewährt.
 
 2.
-Art.
 
 MITTELVERWENDUNG
-15
+
+Art.
+
+15 13
 
 Grundsatz
 
-1 Die für den Finanzausgleich zur Verfügung stehenden Mittel sind für Beiträge an finanzschwache Gemeinden zu
+1 Die für den Finanzausgleich zur Verfügung stehenden Mittel sind für Ausgleichsbeiträge an finanzschwache
 
-verwenden.
-2 Die Mittel werden stufenweise eingesetzt:
+Gemeinden und für Beiträge zur Förderung von Gemeindezusammenschlüssen zu verwenden.
+2 Die Ausgleichsbeiträge an Gemeinden werden eingesetzt:
 
 a)
 
@@ -263,6 +265,11 @@ c)
 
 für den Sonderbedarfsausgleich
 
+3
+
+14 Über die Zusicherung beziehungsweise Verweigerung von Beiträgen, auf die kein gesetzlicher Anspruch besteht,
+
+entscheidet die Regierung endgültig.
 Art.
 
 16
@@ -272,21 +279,34 @@ Steuerkraftausgleich
 1 Finanzschwache Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Mittel erhalten Beiträge aus dem
 
 Fonds, um ihre Leistungsfähigkeit dem Durchschnitt anzunähern.
-2 Der Ausgleich der relativen Steuerkraft kann nach Finanzkraftgruppen und Einwohnerzahl abgestuft werden.
-3 Beitragsberechtigt sind Gemeinden, die einen Steuerfuss von mindestens 120 Prozent der einfachen Kantonssteuer
+2
 
-anwenden sowie die übrigen Steuern und Gebühren zu angemessenen Ansätzen erheben.
-4 Der Grosse Rat bestimmt Höhe und Abstufung des Ausgleichs. Er kann die Berechtigung an weitere Bedingungen
+15 Der Ausgleich der relativen Steuerkraft erfolgt stufenweise mit einem Sockelbeitrag und einem Beitrag unter dem
 
-knüpfen.
+Titel Mindestausstattung.
+3
+
+16 In einer ersten Stufe gleicht der Sockelbeitrag die fehlende relative Steuerkraft in einem minimalen Umfang aus.
+
+4
+
+17 In einer zweiten Stufe wird die relative Steuerkraft mit der Mindestausstattung zusätzlich ausgeglichen.
+
+Beitragsberechtigt dafür sind Gemeinden der Finanzkraftgruppen vier und fünf mit einem Steuerfuss von mindestens 120
+Prozent der einfachen Kantonssteuer. Die Mindestausstattung kann aufgrund der Einwohnerzahl begrenzt und gekürzt
+werden.
+5
+
+18 Der Grosse Rat bestimmt die Bandbreiten für den Ausgleich der relativen Steuerkraft sowie die Einwohnerzahl für
+
+die Begrenzung und Kürzung der Mindestausstattung. Er kann die Berechtigung an weitere Bedingungen knüpfen.
 Art.
-1
 
 17
 
 Steuerkraft
 
-13 Die Steuerkraft ergibt sich aus dem Ertrag der Einkommens- und Vermögenssteuer der natürlichen Personen und
+1 19 Die Steuerkraft ergibt sich aus dem Ertrag der Einkommens- und Vermögenssteuer der natürlichen Personen und
 
 der Gewinn- und Kapitalsteuer der juristischen Personen zum kantonalen Ansatz sowie der Netto-Wasserzinsen.
 2 Die relative Steuerkraft entspricht der Steuerkraft je Einwohner der Gemeinde.
@@ -304,6 +324,7 @@ zumutbarer Eigenleistungen und eines allfälligen Steuerkraftausgleichs, nicht d
 2 Beitragsberechtigt sind Gemeinden, die einen Steuerfuss von mindestens 120 Prozent der einfachen Kantonssteuer
 
 anwenden und die übrigen Finanzierungsquellen in einem von der Regierung festzusetzenden Mindestmass
+
 ausschöpfen.
 3 Die Regierung prüft auf Gesuch hin, ob eine Gemeinde Anspruch auf Beiträge an öffentliche Werke hat. Sie kann
 
@@ -313,18 +334,25 @@ weitere Bedingungen und Auflagen festlegen und die Anspruchsberechtigung auf ein
 Höhe der Beiträge und des Selbstbehaltes fest.
 Art.
 
-19
+20 Sonderbedarfsausgleich
 
-Steuerkraftausgleich
+19
 
 1 Die Regierung kann auf Gesuch hin an finanzschwache Gemeinden, die ihren Finanzhaushalt trotz eines allfälligen
 
 Steuerkraftausgleichs und Beiträgen an öffentliche Werke aus eigener Kraft nicht im Gleichgewicht halten können,
 weitere Beiträge ausrichten.
-2 Solche Beiträge können auch zur Förderung von Gemeindevereinigungen und der interkommunalen Zusammenarbeit
+2 … 21
 
-ausgerichtet werden.
-3 Die Regierung bezeichnet die beitragsberechtigten Gemeinden und legt die Bedingungen fest.
+Art.
+
+19a 22
+
+Beiträge zur Förderung von Gemeindezusammenschlüssen
+
+1 Gemeinden, welche sich zusammenschliessen, erhalten Förderbeiträge.
+2 Solche Beiträge können auch an Projekte und Studien ausgerichtet werden.
+3 Die Regierung legt die Kriterien und die Höhe der Förderbeiträge fest.
 
 Art.
 
@@ -336,34 +364,36 @@ Auszahlung der Beiträge
 2 Die Regierung regelt die Einzelheiten.
 
 II.
-
-Indirekter Finanzausgleich
-
 Art.
 
-21
+Indirekter Finanzausgleich
+21 23
 
 Finanzkraftgruppen
 
 Die Gemeinden werden nach ihrer Finanzkraft in verschiedene Finanzkraftgruppen eingeteilt, die der Grosse Rat
-bestimmt. Die Regierung teilt alle zwei Jahre die Gemeinden den einzelnen Finanzkraftgruppen zu.
+bestimmt. Die Regierung teilt alle zwei Jahre die Gemeinden den einzelnen Finanzkraftgruppen zu. Gegen den
+Entscheid der Regierung ist kein ordentliches kantonales Rechtsmittel zulässig.
 Art.
 
 22
 
-Berechnungs-grundlagen
+Berechnungsgrundlagen
 
 Für die Ermittlung der Finanzkraft werden folgende Masszahlen berücksichtigt:
 a)
 
 die Steuerkraft, die sich ergibt aus dem Ertrag
-14 der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und Kapitalsteuer
+24 der Einkommens- und Vermögenssteuer der natürlichen Personen und der Gewinn- und Kapitalsteuer
 
 aa)
 
 der juristischen Personen zum kantonalen Ansatz;
 
 b)
+c) 26
+
+Art.
 
 bb)
 
@@ -371,14 +401,10 @@ der Netto-Wasserzinsen zu 25 Prozent;
 
 cc)
 
-15 der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung zu 25 Prozent;
+25 der Abgeltungsleistungen für Einbussen der Wasserkraftnutzung zu 25 Prozent;
 
 die Steuerbelastung gemessen am Gemeindesteuerfuss in Prozenten der einfachen Kantonssteuer;
-
-c) 16
-
 der Finanzbedarf, der sich ableitet aus
-
 aa)
 
 einem Grundbedarf;
@@ -391,14 +417,13 @@ cc)
 
 der Fläche.
 
-Art.
-
-23
+23 27
 
 Ausnahmen
 
 Die Regierung kann in Abweichung der vorstehenden Bestimmungen eine Gemeinde einer anderen Gruppe zuweisen,
-wenn besondere Verhältnisse oder ihre allgemeine finanzielle Lage dies erfordern.
+wenn besondere Verhältnisse oder ihre allgemeine finanzielle Lage dies erfordern. Gegen den Entscheid der Regierung
+ist kein ordentliches kantonales Rechtsmittel zulässig.
 III.
 Art.
 
@@ -407,22 +432,22 @@ Art.
 
 Vollzug
 
-Der Grosse Rat erlässt eine Vollziehungsverordnung. 17
+Der Grosse Rat erlässt eine Vollziehungsverordnung. 28
 Art.
 
 25
 
-Ersatz-beschaffung
+Ersatzbeschaffung
 
 Wurde bei einer Ersatzbeschaffung das Anlageobjekt vor Inkrafttreten dieses Gesetzes veräussert, das Ersatzobjekt
 jedoch erst nach Inkrafttreten des Gesetzes beschafft, findet dieses Gesetz Anwendung.
 Art.
 
-26 18
+26 29
 
 Art.
 
-27 19
+27 30
 
 Art.
 
@@ -430,9 +455,8 @@ Art.
 
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Januar 1994 in Kraft. Es ersetzt das Gesetz vom 12. März 1967. 20
+Dieses Gesetz tritt am 1. Januar 1994 in Kraft. Es ersetzt das Gesetz vom 12. März 1967. 31
 Endnoten
-
 1
 
 B vom 16. November 1992, 663; GRP 1992/93, 859
@@ -483,32 +507,87 @@ BR 720.000
 
 13
 
-Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
+Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23. Mai
+2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 14
 
-Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
+Einfügung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar
+2007 in Kraft getreten.
 
 15
 
-Einfügung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23. Mai
+2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 16
 
-Fassung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23. Mai
+2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 17
 
-BR 720.360
+Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23. Mai
+2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 18
 
-Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+Einfügung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23.
+Mai 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 
 19
 
-Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
 
 20
+
+Fassung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23. Mai
+2006 auf den 1. Januar 2007 in Kraft gesetzt.
+
+21
+
+Aufgehoben gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23.
+Mai 2006 auf den 1. Januar 2007 in Kraft gesetzt
+
+22
+
+Einfügung gemäss GRB vom 7. Dezember 2005; GRP 2005/2006, 749; B vom 6. September 2005, 997; mit RB vom 23.
+Mai 2006 auf den 1. Januar 2007 in Kraft gesetzt
+
+23
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3321, am 1. Januar 2007
+in Kraft getreten.
+
+24
+
+Fassung gemäss Art. 184 Abs. 2 Steuergesetz, BR 720.000
+
+25
+
+Einfügung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+
+26
+
+Fassung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+
+27
+
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3322, am 1. Januar 2007
+in Kraft getreten.
+
+28
+
+BR 720.360
+
+29
+
+Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+
+30
+
+Aufhebung gemäss Volksbeschluss vom 7. Februar 1999; siehe FN zu Art. 3
+
+31
 
 AGS 1967, 314 und Änderungen gemäss Sachwortregister Bündner Rechtsbuch
