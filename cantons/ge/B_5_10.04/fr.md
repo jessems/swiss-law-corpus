@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/173780/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/173781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -194,33 +194,34 @@ h) le 31 décembre.
 2 Les membres du corps enseignant ont congé le 1 er mai.
 Art. 29 Congés spéciaux
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
-a) mariage
+a) mariage ou partenariat enregistré
 
-1 semaine avec traitement plein
+1 semaine avec traitement plein (5)
 
-b) mariage d'un enfant, d'un frère, d'une soeur, d'un beau-frère, d'une belle-soeur, d'un enfant du conjoint
-Dans les autres cas d'invitation à un mariage, une retenue de la moitié du traitement est opérée;
-
-1 jour
-
+b) mariage ou partenariat enregistré d'un enfant, d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur, d'un enfant du conjoint ou 1 jour (5)
+partenaire enregistréDans les autres cas d'invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié du
+traitement est opérée
 c) naissance d'un enfant
 
 1 semaine
 
-d) décès du conjoint, du père, de la mère, d'un enfant
+d) dècès du conjoint, du partenaire enregistré, du père, de la mère, d'un enfant
 
-1 semaine
+1 semaine (5)
 
 e) décès d'un ascendant ou d'un descendant au 2 e degré
 
 3 jours
 
-f) décès d'un ascendant ou d'un descendant au 1 er degré du conjoint
+f) décès d'un ascendant ou d'un descendant au 1 er degré du conjoint ou du partenaire enregistré
 
-2 jours
+2 jours (5)
 
-g) décès d'un ascendant ou d'un descendant au 2 e degré du conjoint, d'un oncle, d'une tante, d'un neveu, d'une 1 jour
-nièce
+g) décès d'un ascendant ou descendant au 2 e degré du conjoint ou du partenaire enregistré, d'un oncle, d'une tante, d'un neveu,
+
+1 jour (5)
+
+d'une nièce
 h) décès d'un frère, d'une soeur, d'un beau-frère, d'une belle-soeur, d'un gendre, d'une bru
 
 2 jours
@@ -229,12 +230,17 @@ i) décès d'autres personnes : temps nécessaire pour assister aux obsèques
 
 ½ jour à 1 jour
 
-j) maladie grave de père, mère, conjoint, enfant ou d'une personne, en faveur de laquelle l'intéressé remplit une 3 semaines par année, moyennant certificat médical dès le 1 er jour
-obligation d'entretien, et qui fait ménage commun avec lui
-(sauf pour les enfants jusqu'à 6 ans)
+j) maladie grave de père, mère, conjoint ou partenaire enregistré, enfant ou d'une personne en faveur de laquelle le membre du
+personnel remplit une obligation d'entretien, et qui fait ménage commun avec lui
+
+3 semaines par année moyennant certificat
+médical dès le 1er jour (sauf pour les enfants
+jusqu'à 6 ans)
+
 ou lorsque ces personnes ne font pas ménage commun avec l'intéressé
 
-2 semaines par année, avec retenue d'un quart du traitement
+2 semaines par année, avec retenue d'un quart
+du traitement(5)
 
 k) déménagement
 
@@ -242,8 +248,8 @@ k) déménagement
 
 l) titres universitaires
 
-2 semaines avec traitement plein; la 3 e semaine, retenue d'un quart
-du traitement;
+2 semaines avec traitement plein; la 3 e
+semaine, retenue d'un quart du traitement;
 
 1° Lorsqu'il s'agit d'examens passés en vue d'un titre exigé, un congé peut être obtenu sans retenue de traitement pendant 2 semaines; la 3 e semaine de congé entraîne une
 retenue d'un quart de traitement; à partir de la 4e semaine, le traitement est supprimé. Lorsque la maîtresse ou le maître scinde ses examens, les différents congés pris dans le
@@ -364,8 +370,8 @@ un autre ordre d'enseignement que celui pour lequel il a été nommé ou, le cas
 
 Chapitre II Mise au concours des fonctions permanentes
 Art. 50 Enseignement primaire
-1 Dans l'enseignement primaire, lorsqu'un poste est vacant, le département ouvre pendant 2 semaines au moins une inscription entre les membres du corps enseignant. Si aucune
 
+1 Dans l'enseignement primaire, lorsqu'un poste est vacant, le département ouvre pendant 2 semaines au moins une inscription entre les membres du corps enseignant. Si aucune
 candidature n'est enregistrée, le département peut désigner d'office le titulaire.
 2 Une commission nommée par le département lui présente un préavis motivé sur les candidates et candidats. Elle comprend :
 a) la directrice ou le directeur de l'enseignement primaire, qui la préside;
@@ -455,8 +461,8 @@ Civile et pénale
 dispositions des articles 56 à 58, sans préjudice de la décision de l'autorité judiciaire civile ou pénale saisie.
 
 Chapitre VI Fin des rapports de service
-Art. 60 Démission
 
+Art. 60 Démission
 Le fonctionnaire peut résilier les rapports de service sous préavis donné 6 mois à l'avance pour la fin d'une année scolaire.
 Art. 61 Mise à la retraite
 1 La limite d'âge est fixée :
@@ -541,7 +547,6 @@ La lettre d'engagement de la chargée ou du chargé d'enseignement ne limite pas
 cas échéant, un autre ordre d'enseignement que celui pour lequel il a été engagé.
 
 Chapitre II Traitement, absence pour cause de maladie et d'accident
-
 Art. 72 Principe
 Le traitement est fixé par la loi sur le traitement.
 Art. 73 Absence pour cause de maladie ou d'accident
@@ -628,8 +633,8 @@ Art. 81 Enseignement primaire
 2 La commission paritaire de la formation délibère et se prononce sur les questions concernant la formation initiale du personnel enseignant; toute question importante traitée entre
 l'enseignement primaire et la section des sciences de l'éducation de l'université de Genève fait l'objet d'une concertation préalable entre la direction générale de l'enseignement
 primaire et l'association professionnelle représentative du personnel enseignant.
-3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
 
+3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
 Art. 82 Enseignement secondaire
 1 Les buts, l'orientation, les principes généraux ainsi que la coordination des modalités financières et d'organisation de la formation professionnelle initiale et du perfectionnement
 professionnel des maîtresses et maîtres sont étudiés paritairement dans le cadre de la commission définie aux articles 121 à 125.
@@ -715,8 +720,8 @@ leur engagement n'implique pas la nécessité de leur confier le même nombre d'
 a) si l'activité exercée par la maîtresse ou le maître en formation est supprimée;
 b) si la maîtresse ou le maître en formation cesse de remplir les conditions d'engagement.
 3 Dans les cas cités à l'alinéa 2 le non-renouvellement de l'engagement entraîne la fin de la formation. Dans ces cas, l'avis doit en être donné par lettre remise en main propre ou par
-lettre recommandée, au plus tard le 15 mai pour le début de l'année scolaire suivante.(1)
 
+lettre recommandée, au plus tard le 15 mai pour le début de l'année scolaire suivante.(1)
 4 La fin des rapports de service en cas d'interruption définitive de la formation notamment en tenant compte des prestations jugées insuffisantes ou inadéquates à la fin de l'année
 scolaire, est régie par le chapitre V du règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l'enseignement secondaire, du 30 août 2000,
 sous réserve de l'alinéa 5. (1)
@@ -887,8 +892,8 @@ indications relatives à sa rémunération.
 
 Chapitre II Rémunération, absences
 Art. 116 Rémunération
-La rémunération de la remplaçante ou du remplaçant est fixée à la journée ou à l'heure. Toutefois, lorsque le remplacement porte sur une période dépassant 3 mois, la rémunération
 
+La rémunération de la remplaçante ou du remplaçant est fixée à la journée ou à l'heure. Toutefois, lorsque le remplacement porte sur une période dépassant 3 mois, la rémunération
 est fixée sur une base mensuelle.
 Art. 117 Absences
 1 En cas d'absence pour cause de maladie ou d'accident, attestée par certificat médical, ou pour cause de service obligatoire, seul la remplaçante ou le remplaçant faisant l'objet d'une
@@ -975,22 +980,24 @@ R fixant le statut des membres du corps enseignant
 11.05.2005
 18.05.2005
 23.11.2005
+01.11.2006
 
 01.07.2005
 26.05.2005
 01.01.2006
+01.01.2007
 
 a. ad 28/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
 
 1. n. : (d. : 94/4
+94/5) 94/4;
 n.t. : 94/3;
 a. : 94/2c
 2. n.t. : 30/2a
 3. n.t. : 1/2
 4. a. : 38, 118
-
-94/5) 94/4;
+5. n.t. : 29/1a, 29/1b, 29/1d, 29/1f, 29/1g, 29/1j
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
