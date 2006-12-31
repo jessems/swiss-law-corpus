@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/43981/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43984/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -195,7 +195,7 @@ Art.
 
 10
 
-Interrogatorio, convocazione e mandato di accompagnamento
+Interrogatorio, convocazione e mandato di accompagna-mento
 
 1 La Polizia cantonale può interrogare persone nell’ambito dei propri compiti di polizia. Nel fare questo deve rendere
 
@@ -373,9 +373,11 @@ b)
 
 in casi fondati può prolungare l’allontanamento fino ad un massimo di 30 giorni.
 
-3 Per la procedura si applicano per analogia le disposizioni degli articoli da 61 a 63 della legge d’introduzione al Codice
+3
 
-civile svizzero 4 . La presidenza del tribunale distrettuale decide in via definitiva.
+4 Per la procedura si applicano per analogia le disposizioni degli articoli da 61 a 63 della legge d’introduzione al Codice
+
+civile svizzero 5 . L'impugnazione si conforma all'articolo 12 della legge d'introduzione.
 Art.
 
 17
@@ -502,11 +504,9 @@ cantonale una domanda d’approvazione dell’intervento nella sfera segreta.
 
 nella circolazione stradale, nella misura in cui vi sia il pericolo concreto che vengano commessi reati.
 IV.
-
-Coercizione di polizia
-
 Art.
 
+Coercizione di polizia
 23
 
 Coercizione diretta
@@ -581,7 +581,7 @@ Informazione
 1 La Polizia cantonale informa il pubblico riguardo ad avvenimenti di interesse pubblico, qualora non vi si oppongano
 
 interessi superiori.
-2 L’informazione riguardo a procedure penali si conforma alla legge sulla giustizia penale 5 e alla legislazione federale.
+2 L’informazione riguardo a procedure penali si conforma alla legge sulla giustizia penale 6 e alla legislazione federale.
 
 VI.
 Art.
@@ -653,7 +653,7 @@ Art.
 
 Diritto del personale
 
-1 Nella misura in cui la presente legge e le relative disposizioni esecutive 6 non contengano disposizioni particolari, per le
+1 Nella misura in cui la presente legge e le relative disposizioni esecutive 7 non contengano disposizioni particolari, per le
 
 e gli agenti di polizia vale il diritto cantonale relativo al personale.
 2 Per le e gli agenti di polizia vi è un obbligo di residenza e di trasferimento. Il Governo disciplina i dettagli e le eccezioni.
@@ -726,50 +726,35 @@ Art.
 Modifica del diritto previgente
 
 Le seguenti leggi vengono modificate come segue:
-Legge sui comuni del Cantone dei Grigioni del 28 aprile 1974 7
+Legge sui comuni del Cantone dei Grigioni del 28 aprile 1974 8
 
 1.
-Art.
 
-4 lett. f
-
+Art. 4 lett. f
 la polizia comunale, come ad esempio il mantenimento della quiete, dell'ordine e della sicurezza pubblici, la polizia
 sanitaria; la polizia stradale locale, delle costruzioni e del fuoco, la polizia dell'industria, del commercio e degli
 esercizi pubblici;
-Art.
-
-4a
-
-Utilizzo del suolo pubblico
-
+Art. 4a Utilizzo del suolo pubblico
 1 Manifestazioni su suolo pubblico necessitano di un’autorizzazione del comune competente.
 2 Se ci si deve attendere un intervento della polizia, i comuni sono tenuti a conferire con la Polizia cantonale prima del
 
 rilascio di un'autorizzazione.
 3 L'autorizzazione può essere vincolata a condizioni.
 
-Art.
-
-101 cpv. 2
-
+Art. 101 cpv. 2
 2 In particolare possono essere messi a disposizione dei comuni gli organi cantonali di polizia.
 
-Legge sulla giustizia penale (LGP) dell'8 giugno 1958 8
+Legge sulla giustizia penale (LGP) dell'8 giugno 1958 9
 
 2.
-Art.
 
-69 cpv. 1
-
+Art. 69 cpv. 1
 1 Per le persone attive nell’ambito della giustizia penale vi è un obbligo di denuncia per tutte le azioni punibili di cui
 
-vengono a conoscenza nella loro attività d’ufficio, per altre autorità e collaboratrici e collaboratori cantonali se ciò
-è prescritto in altri atti normativi. Non vi è però obbligo di denuncia per persone che possono avvalersi del diritto di
-non deporre, ai sensi dell’articolo 90.
-Art.
-
-71 cpv. 2 e 3
-
+vengono a conoscenza nella loro attività d’ufficio, per altre autorità e collaboratrici e collaboratori cantonali se
+ciò è prescritto in altri atti normativi. Non vi è però obbligo di denuncia per persone che possono avvalersi del
+diritto di non deporre, ai sensi dell’articolo 90.
+Art. 71 cpv. 2 e 3
 2 Nella misura in cui la presente legge non contenga disposizioni proprie, le disposizioni sulle misure di polizia giusta
 
 gli articoli 9 segg. della Legge sulla polizia trovano applicazione per analogia all’attività della Polizia cantonale
@@ -790,7 +775,7 @@ Art.
 
 Disposizioni esecutive
 
-Il Governo emana le necessarie disposizioni esecutive 9 .
+Il Governo emana le necessarie disposizioni esecutive 10 .
 Art.
 
 40
@@ -798,7 +783,7 @@ Art.
 Referendum ed entrata in vigore
 
 1 La presente legge è soggetta a referendum facoltativo.
-2 Il Governo stabilisce l'entrata in vigore della presente legge 10 .
+2 Il Governo stabilisce l'entrata in vigore della presente legge 11 .
 
 Note finali
 2
@@ -811,28 +796,33 @@ CSC 350.000
 
 4
 
-CSC 210.100
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3412; entrato in vigore il 1° gen.
+2007
 
 5
 
-CSC 350.000
+CSC 210.100
 
 6
 
-CSC 613.100
+CSC 350.000
 
 7
 
-CSC 175.050
+CSC 613.100
 
 8
 
-CSC 350.000
+CSC 175.050
 
 9
 
-CSC 613.100
+CSC 350.000
 
 10
+
+CSC 613.100
+
+11
 
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° lug. 2005 con DG del 21 giu. 2005.

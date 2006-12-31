@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/43981/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/43984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -387,9 +387,11 @@ b)
 
 kann in begründeten Fällen die Wegweisung bis maximal 30 Tage verlängern.
 
-3 Für das Verfahren sind die Bestimmungen von Artikel 61 bis 63 des Einführungsgesetzes zum Zivilgesetzbuch 4
+3
 
-sinngemäss anwendbar. Das Bezirksgerichtspräsidium entscheidet endgültig.
+4 Für das Verfahren sind die Bestimmungen von Artikel 61 bis 63 des Einführungsgesetzes zum Zivilgesetzbuch 5
+
+sinngemäss anwendbar. Der Weiterzug richtet sich nach Artikel 12 des Einführungsgesetzes.
 Art.
 
 17
@@ -595,7 +597,7 @@ Information
 1 Die Kantonspolizei informiert die Öffentlichkeit über Ereignisse, die von öffentlichem Interesse sind, soweit keine
 
 übergeordneten Interessen entgegenstehen.
-2 Die Information über Strafverfahren richtet sich nach der Strafprozessordnung 5 und der Bundesgesetzgebung.
+2 Die Information über Strafverfahren richtet sich nach der Strafprozessordnung 6 und der Bundesgesetzgebung.
 
 VI.
 Art.
@@ -668,7 +670,7 @@ Art.
 
 Personalrecht
 
-1 Soweit dieses Gesetz und die dazugehörigen Ausführungsbestimmungen 6 keine besonderen Bestimmungen
+1 Soweit dieses Gesetz und die dazugehörigen Ausführungsbestimmungen 7 keine besonderen Bestimmungen
 
 enthalten, gilt für Polizistinnen und Polizisten das kantonale Personalrecht.
 2 Für Polizistinnen und Polizisten besteht eine Wohnsitz- und Versetzungspflicht. Die Regierung regelt die Einzelheiten
@@ -736,61 +738,47 @@ geleistet haben, den Schaden, den sie bei der Hilfeleistung erleiden.
 3 Der Kanton und die Gemeinden nehmen Rückgriff auf Dritte, die für den Schaden haften.
 
 X.
-Art.
 
 Schlussbestimmungen
+
+Art.
+
 37
 
 Änderung bisherigen Rechts
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 1.
-Art.
 
-Gemeindegesetz des Kantons Graubünden vom 28. April 1974 7
-4 lit. f
-
-die Gemeindepolizei, wie die Sorge für Ruhe, Ordnung und Sicherheit; die Gesundheitspolizei; die Strassen-, Bau- und
-Feuerpolizei; die Gewerbe- und Wirtschaftspolizei;
-Art.
-
-4a
-
-Benützung des öffentlichen Grundes
-
+Gemeindegesetz des Kantons Graubünden vom 28. April 1974 8
+Art. 4 lit. f
+die Gemeindepolizei, wie die Sorge für Ruhe, Ordnung und Sicherheit; die Gesundheitspolizei; die Strassen-, Bauund Feuerpolizei; die Gewerbe- und Wirtschaftspolizei;
+Art. 4a Benützung des öffentlichen Grundes
 1 Kundgebungen auf öffentlichem Grund bedürfen einer Bewilligung der zuständigen Gemeinde.
-2 Die Gemeinden sind verpflichtet, vor Erteilung einer Bewilligung mit der Kantonspolizei Rücksprache zu nehmen, wenn
+2 Die Gemeinden sind verpflichtet, vor Erteilung einer Bewilligung mit der Kantonspolizei Rücksprache zu nehmen,
 
-ein polizeilicher Einsatz zu erwarten ist.
+wenn ein polizeilicher Einsatz zu erwarten ist.
 
 3 Die Bewilligung kann mit Bedingungen und Auflagen versehen werden.
 
-Art.
-
-101 Abs. 2
-
+Art. 101 Abs. 2
 2 Insbesondere können den Gemeinden die kantonalen Polizeiorgane zur Verfügung gestellt werden.
 
-Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 8
+Gesetz über die Strafrechtspflege (StPO) vom 8. Juni 1958 9
 
 2.
-Art.
 
-69 Abs. 1
+Art. 69 Abs. 1
+1 Für die in der Strafrechtspflege tätigen Personen besteht eine Anzeigepflicht für alle strafbaren Handlungen, von
 
-1 Für die in der Strafrechtspflege tätigen Personen besteht eine Anzeigepflicht für alle strafbaren Handlungen, von denen
+denen sie in ihrer amtlichen Stellung Kenntnis erhalten, für sonstige Behörden und kantonale Mitarbeiterinnen und
+Mitarbeiter, soweit sie in anderen Erlassen vorgeschrieben ist. Die Anzeigepflicht entfällt jedoch für Personen, die
+sich gemäss Artikel 90 auf das Zeugnisverweigerungsrecht berufen können.
+Art. 71 Abs. 2 und 3
+2 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die Bestimmungen über die polizeilichen
 
-sie in ihrer amtlichen Stellung Kenntnis erhalten, für sonstige Behörden und kantonale Mitarbeiterinnen und Mitarbeiter,
-soweit sie in anderen Erlassen vorgeschrieben ist. Die Anzeigepflicht entfällt jedoch für Personen, die sich gemäss
-Artikel 90 auf das Zeugnisverweigerungsrecht berufen können.
-Art.
-
-71 Abs. 2 und 3
-
-2 Soweit dieses Gesetz keine eigenen Vorschriften enthält, finden die Bestimmungen über die polizeilichen Massnahmen
-
-gemäss Artikel 9ff. des Polizeigesetzes sinngemäss auf die Tätigkeit der Kantonspolizei in der Strafrechtspflege
-Anwendung.
+Massnahmen gemäss Artikel 9ff. des Polizeigesetzes sinngemäss auf die Tätigkeit der Kantonspolizei in der
+Strafrechtspflege Anwendung.
 3 Bisheriger Absatz 2
 
 Art.
@@ -807,7 +795,7 @@ Art.
 
 Ausführungsbestimmungen
 
-Die Regierung erlässt die notwendigen Ausführungsbestimmungen 9 .
+Die Regierung erlässt die notwendigen Ausführungsbestimmungen 10 .
 Art.
 
 40
@@ -815,7 +803,7 @@ Art.
 Referendum und In-Kraft-Treten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 10 dieses Gesetzes.
+2 Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens 11 dieses Gesetzes.
 
 Endnoten
 1
@@ -832,29 +820,34 @@ BR 350.000
 
 4
 
-BR 210.100
+Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege (VRG), AGS 2006, KA 3319, am 1. Januar 2007
+in Kraft getreten.
 
 5
 
-BR 350.000
+BR 210.100
 
 6
 
-BR 613.100
+BR 350.000
 
 7
 
-BR 175.050
+BR 613.100
 
 8
 
-BR 350.000
+BR 175.050
 
 9
 
-BR 613.100
+BR 350.000
 
 10
+
+BR 613.100
+
+11
 
 Die Referendumsfrist ist am 26. Januar 2005 unbenutzt abgelaufen; Mit RB vom 21. Juni 2005 auf den 1. Juli 2005 in
 Kraft gesetzt.
