@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "451.101"
 title: "Verordnung über den Naturschutz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/73490/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/73491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14543"
 format: "pdf"
 ---
@@ -32,7 +32,8 @@ und durch andere geeignete Massnahmen anzustreben.
 3 Die Vorschriften über Jagd und Vogelschutz sowie die Fischereigesetzgebung bleiben vorbehalten.
 
 § 2
-II. Allgemeine Schutzbestimmungen
+II.
+Allgemeine Schutzbestimmungen
 1. Biotope und Reservate
 a) Erhaltung und Pflege
 
@@ -94,9 +95,7 @@ Naturhistorischen Museum überwiesen werden sollen.
 
 Ergreifung der notwendigen Schutzmassnahmen vorschlägt.
 § 9 13)
-III.
-
-Bewilligungspflicht
+III. Bewilligungspflicht
 
 1. Sammeln zu Erwerbszwecken
 
@@ -205,9 +204,8 @@ b) lebend oder tot, einschliesslich der Eier, Larven, Puppen und Nester mitzufü
 2 Vorbehalten bleiben Bewilligungen nach § 10 und § 10a. 7)
 
 § 13
-II. Besondere
-
-Schutzbestimmungen
+II.
+Besondere Schutzbestimmungen
 1. Hunde im Wald
 
 1 Im Wald und in dessen unmittelbarer Nähe sind Hunde bei Fuss zu halten.
@@ -230,7 +228,6 @@ Das Zerstören von Ameisenhaufen im Walde ist verboten.
 1 Das Planungs- und Naturschutzamt vermittelt Pflegestellen für die Heilung freilebender kranker und verletzter Tiere sowie für verlassene
 
 Jungtiere. 13)
-
 2 Verletzte jagdbare Tiere sind dem örtlichen Jagdpächter zu melden.
 
 § 17
@@ -254,7 +251,8 @@ feilgeboten, verkauft oder gekauft werden.
 Pflanzstellen sind zu registrieren. 13)
 
 § 19
-II. Besondere Bestimmungen
+II.
+Besondere Bestimmungen
 1. Bäume und Hecken
 
 1 Wildwachsende Hecken und Strauchgruppen sowie markante Bäume und Baumgruppen sind geschützt und dürfen nur mit Bewilligung des
@@ -281,7 +279,9 @@ I. Baudepartement
 
 Der Vollzug dieser Verordnung obliegt dem Baudepartement 2).
 § 23
-II. Kantonale Natur- und Heimatschutzkommission
+II.
+
+Kantonale Natur- und Heimatschutzkommission
 
 1 Der kantonalen Natur- und Heimatschutzkommission sind alle Fragen aus dem Gebiet des Naturschutzes, die ein spezielles Fachwissen
 
@@ -309,7 +309,7 @@ V. Straf- und Schlussbestimmungen
 I. Widerhandlungen
 1. Bestrafung
 
-1 Widerhandlungen gegen diese Verordnung werden von der zuständigen kantonalen Behörde 2) mit Haft oder Busse bis zu 5'000 Fr. bestraft.
+1 Widerhandlungen gegen diese Verordnung werden von der zuständigen kantonalen Behörde mit Busse bis zu Fr. 5'000.-- bestraft. 14)
 2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 3 Die Bestrafung nach Bundesrecht bei Verletzung eidgenössischer Vorschriften und darauf gestützter Verfügungen bleibt vorbehalten.
 
@@ -328,9 +328,9 @@ Versteck geeigneter Behälter vorzeigen zu lassen.
 
 setzen.
 § 29
-II. Inkrafttreten, Aufhebung bisherigen Rechts
-
+Inkrafttreten, Aufhebung bisherigen Rechts
 1 Diese Verordnung tritt am 1. April 1979 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 8) und in die kantonale Gesetzessammlung
+II.
 
 aufzunehmen.
 2 Mit dem Inkrafttreten werden die Verordnung des Regierungsrates des Kantons Schaffhausen über Naturschutz vom 21. Mai 1946 und der
@@ -773,7 +773,7 @@ Gattung Rosa
 
 -
 
-alle Wildrosen(Sammeln von
+alle Wildrosen (Sammeln von
 Hagebutten gestattet)
 
 Sorbus domestica
@@ -912,3 +912,5 @@ Natur- und Heimatschutz vom 27. Dezember 1966 (SR 451.1).
 12) Vgl. Art. 23 der Vollziehungsverordnung zum Bundesgesetz über den Naturund Heimatschutz vom 27. Dezember 1966 (SR 451.1).
 13) Fassung gemäss RRB vom 17. Dezember 2002, in Kraft getreten am 1. Januar
 2003 (Amtsblatt 2002, S. 2015).
+14) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1851).
