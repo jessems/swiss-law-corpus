@@ -4,8 +4,8 @@ sr: "935.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/751_751_751"
 title: "Legge federale del 10 ottobre 1997 che promuove l'innovazione e la collaborazione nel turismo"
 lang: "it"
-version: "2003-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20031101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20031101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/751_751_751/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-751_751_751-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel turismo1
 
 935.22
 
-del 10 ottobre 1997 (Stato 28 ottobre 2003)
+del 10 ottobre 1997 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 31bis capoversi 2 e 3 lettera c della Costituzione federale2;
@@ -23,7 +23,6 @@ visto il rapporto del Consiglio federale del 29 maggio 19963 sulla politica dell
 Confederazione in materia di turismo;
 visto il messaggio del Consiglio federale del 9 dicembre 19964,
 decreta:
-
 Art. 15
 
 Oggetto
@@ -75,9 +74,9 @@ Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° nov. 2003
 
 935.22
 
-Art. 3
-
 Industria
+
+Art. 3
 
 Oneri e condizioni
 
@@ -85,8 +84,7 @@ Oneri e condizioni
 
 a.
 
-contribuiscono a rafforzare la competitività della Svizzera quale Paese
-turistico;
+contribuiscono a rafforzare la competitività della Svizzera quale Paese turistico;
 
 b.
 
@@ -95,8 +93,7 @@ l’ambiente e assicurano possibilità d’impiego attrattive; e
 
 c.
 
-hanno carattere di modello o danno impulsi importanti all’innovazione
-turistica in una regione.
+hanno carattere di modello o danno impulsi importanti all’innovazione turistica in una regione.
 
 2 I progetti devono inoltre essere:
 
@@ -112,9 +109,9 @@ Art. 4
 
 Ammontare e modalità degli aiuti finanziari
 
-1 La Confederazione può attribuire aiuti finanziari corrispondenti al massimo al 50
+1 La Confederazione può attribuire aiuti finanziari corrispondenti al massimo al
 
-per cento del costo complessivo di un progetto. Gli aiuti finanziari sono attribuiti
+50 per cento del costo complessivo di un progetto. Gli aiuti finanziari sono attribuiti
 sotto forma di contributi forfettari.
 1bis Per progetti ai sensi dell’articolo 2 lettera e, la Confederazione può assumere il
 costo complessivo.7
@@ -127,19 +124,22 @@ Procedura
 
 1 Le domande di aiuto finanziario devono essere inviate al Segretariato di Stato
 
-dell’economia (Ufficio federale).8 Per l’esame delle domande può rivolgersi a
-esperti.
-2 L’Ufficio federale decide, d’intesa con gli altri Uffici federali, in merito all’attribuzione degli aiuti finanziari.
+dell’economia (SECO).8 Per l’esame delle domande può rivolgersi a esperti.
+2 Il SECO9 decide, d’intesa con gli altri Uffici federali, in merito all’attribuzione
 
+degli aiuti finanziari.
 Art. 6
 
 Informazione, scambio di conoscenze e valutazione
 
-L’Ufficio federale9 provvede agli scambi d’informazioni e di conoscenze sui progetti nonché alla valutazione dei progetti stessi.
+Il SECO provvede agli scambi d’informazioni e di conoscenze sui progetti nonché
+alla valutazione dei progetti stessi.
+Art. 710
 
 7
 8
 9
+10
 
 2
 
@@ -147,19 +147,16 @@ Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3747 3748; FF 2002 6379).
 Nuovo testo del per. giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3747 3748; FF 2002 6379).
-Ora: Segretariato di Stato dell’economia (Seco).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta modifica è
+stato tenuto conto in tutto il presente testo.
+Abrogato dal n. 131 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RS 173.32).
 
 Promozione dell’innovazione e della collaborazione nel turismo – LF
 
-Art. 7
+Art. 8
 
 935.22
-
-Protezione giuridica
-
-Le decisioni dell’Ufficio federale10 competente possono essere impugnate mediante
-ricorso presso la commissione di ricorso del Dipartimento federale dell’economia.
-Art. 8
 
 Finanziamento
 
@@ -173,30 +170,31 @@ Esecuzione
 
 che beneficiano di un aiuto e sui loro effetti.
 2 Emana le disposizioni d’esecuzione.
-3 Il Dipartimento federale dell’economia è incaricato dell’esecuzione del presente decre-
+3 Il Dipartimento federale dell’economia11 è incaricato dell’esecuzione del presente
+decreto12.
 
-to.
 Art. 10
 
 Referendum, durata di validità ed entrata in vigore
 
-1 Il
+1 Il presente decreto13, di obbligatorietà generale, sottostà al referendum facoltati-
 
-presente decreto11, di obbligatorietà generale, sottostà al referendum
-facoltativo.12
-2 Ha una durata di dieci anni a partire dall’entrata in vigore.13
+vo.14
+2 Ha una durata di dieci anni a partire dall’entrata in vigore.15
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore il 2 febbraio 199814
+Data dell’entrata in vigore il 2 febbraio 199816
 
-10
 11
 12
 13
 14
+15
+16
 
-Ora: Seco.
-Ora: legge federale (art. 163 cpv. 1 Cost.; RS 101)
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Ora: LF (art. 163 cpv. 1 Cost.; RS 101)
+Ora: LF (art. 163 cpv. 1 Cost.; RS 101)
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3747 3748; FF 2002 6379).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° nov. 2003
