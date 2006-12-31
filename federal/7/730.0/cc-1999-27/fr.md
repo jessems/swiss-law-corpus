@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/27"
 title: "Loi du 26 juin 1998 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20050101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/27/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-27-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Loi sur l’énergie
 730.0
 
 (LEne)
-du 26 juin 1998 (Etat le 30 novembre 2004)
+du 26 juin 1998 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24septies et 24octies de la constitution fédérale1;
+vu les art. 24septies et 24octies de la constitution1,
 vu le message du Conseil fédéral du 21 août 19962,
 arrête:
 
@@ -166,7 +166,7 @@ Loi
 3 Un approvisionnement compatible avec les impératifs de l’environnement implique
 
 une utilisation mesurée des ressources naturelles, le recours aux énergies renouvelables et la prévention des effets gênants ou nuisibles pour l’homme et l’environnement.
-Art. 5bis5
+Art. 5bis 5
 
 Marquage distinctif de l’électricité
 
@@ -411,9 +411,9 @@ de chaleur (art. 13), la Confédération peut allouer aux cantons un montant glo
 annuel. Elle ne soutient des projets isolés dans ce domaine qu’à titre exceptionnel.
 2 Des montants globaux sont accordés aux cantons qui ont mis sur pied leurs propres
 
-programmes d’encouragement des mesures favorisant l’utilisation économe et rationnelle de l’énergie ainsi que le recours aux agents renouvelables et la récupération
-des rejets de chaleur. Au moins 50 % du montant global accordé à un canton donné
-sont réservés à la promotion de mesures prises par des particuliers.
+programmes d’encouragement des mesures favorisant l’utilisation économe et
+rationnelle de l’énergie ainsi que le recours aux agents renouvelables et la récupération des rejets de chaleur. Au moins 50 % du montant global accordé à un canton
+donné sont réservés à la promotion de mesures prises par des particuliers.
 
 6
 
@@ -479,7 +479,8 @@ mettre en œuvre des instruments économiques (art. 8, al. 4);
 
 e.
 
-convenir de programmes visant à promouvoir l’utilisation économe et rationnelle de l’énergie ainsi que le recours aux énergies indigènes renouvelables, et de la réalisation de ces programmes;
+convenir de programmes visant à promouvoir l’utilisation économe et
+rationnelle de l’énergie ainsi que le recours aux énergies indigènes renouvelables, et de la réalisation de ces programmes;
 
 f.
 
@@ -606,14 +607,13 @@ Art. 25
 
 Voies de recours
 
-1 La procédure et les voies de recours sont régies par la loi fédérale du 20 décembre
+1 La procédure et les voies de recours sont régies par les dispositions générales de la
 
-1968 sur la procédure administrative7 et par la loi fédérale d’organisation judiciaire
-du 16 décembre 19438.
+procédure fédérale.7
 2 Les litiges portant sur le décompte des frais de chauffage et d’eau chaude (art. 9,
+
 al. 3) relèvent des tribunaux civils. Dans les litiges entre bailleurs et locataires, la
 procédure de contestation est régie par le droit du bail.
-
 Art. 26
 
 Recours des autorités
@@ -633,10 +633,9 @@ chaleur, les cantons peuvent procéder à des expropriations ou déléguer ce dr
 tiers.
 
 7
-8
 
-RS 172.021
-RS 173.110
+Nouvelle teneur selon le ch. 69 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 9
 
@@ -647,7 +646,7 @@ Energie
 2 Les
 
 cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur
-l’expropriation9. Ils prévoient que:
+l’expropriation8. Ils prévoient que:
 a.
 
 le gouvernement cantonal tranche les points litigieux qui n’ont pas été réglés
@@ -663,7 +662,7 @@ cantons, le droit fédéral en matière d’expropriation est applicable.
 
 Chapitre 7
 
-Disposition pénale
+Disposition pénale9
 
 Art. 28
 1 Sera puni de l’emprisonnement ou d’une amende de 40 000 francs au plus qui-
@@ -693,7 +692,9 @@ prévue dans le présent art.
 mément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif12.
 L’autorité compétente est l’office.
 
+8
 9
+
 10
 11
 12
@@ -701,6 +702,9 @@ L’autorité compétente est l’office.
 10
 
 RS 711
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie
 nucléaire, en vigueur depuis le 1er janv. 2005 (RS 732.1).
 Introduite par le ch. II 6 de l’annexe à la loi du 21 mars 2003 sur l’énergie nucléaire,
