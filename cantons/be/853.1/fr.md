@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "853.1"
 title: "Gesetz über die Erhaltung von Wohnraum"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/103109/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/103117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19917"
 format: "pdf"
 ---
@@ -52,19 +52,27 @@ b Délivrance du permis
 1 Le permis peut être délivré, notamment:
 
 a
-b
-c
-d
-e
 
 lorsque le propriétaire veut, sur le terrain, agrandir son entreprise commerciale, sa fabrique ou
 une autre entreprise dirigée par lui ou en ériger une nouvelle en propre;
+
+b
+
 lorsque la construction d'un nouveau bâtiment permet de mettre à disposition un nombre
 sensiblement plus élevé de logements à des prix ou à des loyers avantageux;
+
+c
+
 lorsque la construction d'un nouveau bâtiment permet avant tout de mettre à disposition des
 logements pour les personnes âgées ou invalides ou pour les familles;
+
+d
+
 lorsque la majeure partie des logements d'une maison à démolir ne répondent plus, en ce qui
 concerne les locaux et les conditions d'hygiène, à des exigences même modestes;
+
+e
+
 lorsque les rénovations nécessaires des logements occasionneraient des dépenses excessives
 au propriétaire, à moins que l'entretien du bâtiment ait été manifestement négligé pour en obtenir
 la démolition;
@@ -78,14 +86,20 @@ Art. 6
 c Exceptions
 Un permis n'est pas nécessaire:
 a
-b
-c
-d
 
 lorsque la démolition a été ordonnée par l'autorité de police locale en matière de constructions;
+
+b
+
 lorsque les logements ont été contestés par l'autorité pour des raisons de salubrité;
+
+c
+
 lorsque la démolition est indispensable pour l'exécution d'une construction routière selon une
 décision exécutoire, ou la construction d'une installation à des fins d'intérêt public;
+
+d
+
 lorsqu'il s'agit de démolir une maison à une famille habitée par celle qui en est propriétaire.
 
 Art. 7
@@ -98,7 +112,7 @@ Art. 8
 b Plainte
 Le propriétaire, les locataires et la Direction de l'économie publique peuvent porter plainte devant le préfet
 contre la décision rendue par l'autorité communale, conformément aux prescriptions de la loi sur les
-communes [RSB 170.11] .
+communes [RSB 170.11].
 Art. 9
 c Recours
 1 La décision du préfet sera notifiée aux intéressés et à la Direction cantonale de l'économie publique. Elle
@@ -114,9 +128,9 @@ Infractions
 
 décisions arrêtées sur la base de ces actes législatifs seront punies d'une amende jusqu'à concurrence de
 20 000 francs.
-2 Dans les cas particulièrement graves comme aussi en cas de récidive, l'amende peut être portée jusqu'à
+2 Dans les cas graves comme aussi en cas de récidive, l’amende peut être portée à 50 000 francs au
 
-50 000 francs et cumulée avec les arrêts.
+plus. [Teneur du 14. 12. 2004]
 3 Les personnes morales, les sociétés en nom collectif et les sociétés en commandite ainsi que les
 
 entreprises à raison individuelle répondent solidairement des amendes infligées et des frais imposés à
@@ -125,8 +139,9 @@ Art. 11
 Rétablissement de l'état conforme à la loi; exécution par substitution
 La suspension de travaux exécutés en violation des dispositions et le rétablissement de l'état conforme à
 la loi sont régis par les prescriptions de la loi sur les constructions [Abrogée par L du 9. 6. 1985 sur les
-constructions; RSB 721.0] (art. 61, 62, 1 er et 3 e al., et 63 LC).
+constructions; RSB 721.0](art. 61, 62, 1er et 3e al., et 63 LC).
 Art. 12
+
 Délai imparti pour la démolition
 1 Le permis de démolir ou de transformer cesse d'être valable si la démolition ou la transformation n'a pas
 
@@ -147,6 +162,10 @@ Au nom du Grand Conseil,
 le président: Gerber
 le chancelier p. s.: Rentsch
 Appendice
-9. 9. 1975 L BL 1975160; en vigueur dès le 1. 1. 1976
-Modification
-16. 3. 1998 L ROB 98-57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
+9.9.1975 L
+BL 1975160; en vigueur dès le 1. 1. 1976
+Modifications
+16.3.1998 L
+ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
+14.12.2004 L
+ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
