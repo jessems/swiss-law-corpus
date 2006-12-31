@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/118"
 title: "Bundesgesetz vom 18. Dezember 1998 über Glücksspiele und Spielbanken (Spielbankengesetz, SBG)"
 short: "SBG"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20000401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.52
 
 (Spielbankengesetz, SBG)
-vom 18. Dezember 1998 (Stand am 21. März 2000)
+vom 18. Dezember 1998 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 35 der Bundesverfassung1,
@@ -28,11 +28,13 @@ Art. 1
 
 Gegenstand
 
-1 Dieses Gesetz regelt das Glücksspiel um Geld oder andere geldwerte Vorteile so-
+1 Dieses Gesetz regelt das Glücksspiel um Geld oder andere geldwerte Vorteile
 
-wie die Konzessionierung, den Betrieb und die Besteuerung der Spielbanken.
-2 Vorbehalten bleiben die Vorschriften des Bundesgesetzes vom 8. Juni 19233 betreffend die Lotterien und die gewerbsmässigen Wetten.
+sowie die Konzessionierung, den Betrieb und die Besteuerung der Spielbanken.
+2 Vorbehalten
 
+bleiben die Vorschriften des Bundesgesetzes vom 8. Juni 19233
+betreffend die Lotterien und die gewerbsmässigen Wetten.
 Art. 2
 
 Zweck
@@ -68,22 +70,22 @@ SR 935.51
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 2. Kapitel: Spiele
 Art. 3
 
 Begriffe und Abgrenzung
 
-1 Glücksspiele sind Spiele, bei denen gegen Leistung eines Einsatzes ein Geldge-
+1 Glücksspiele sind Spiele, bei denen gegen Leistung eines Einsatzes ein Geld-
 
-winn oder ein anderer geldwerter Vorteil in Aussicht steht, der ganz oder überwiegend vom Zufall abhängt.
-2 Glücksspielautomaten sind Geräte, die ein Glücksspiel anbieten, das im Wesentli-
+gewinn oder ein anderer geldwerter Vorteil in Aussicht steht, der ganz oder überwiegend vom Zufall abhängt.
+2 Glücksspielautomaten sind Geräte, die ein Glücksspiel anbieten, das im Wesent-
 
-chen automatisch abläuft.
-3 Geschicklichkeitsspielautomaten sind Geräte, die ein Geschicklichkeitsspiel
+lichen automatisch abläuft.
+3 Geschicklichkeitsspielautomaten sind Geräte, die ein Geschicklichkeitsspiel anbie-
 
-anbieten, das im Wesentlichen automatisch abläuft und dessen Gewinn von der Geschicklichkeit des Spielers abhängt.
+ten, das im Wesentlichen automatisch abläuft und dessen Gewinn von der Geschicklichkeit des Spielers abhängt.
 4 Der Bundesrat erlässt nach Anhören der Kantone Vorschriften über die Abgren-
 
 zung zwischen Glücks- und Geschicklichkeitsspielen.
@@ -93,8 +95,8 @@ Angebot von Glücksspielen
 
 1 Glücksspiele dürfen nur in konzessionierten Spielbanken angeboten werden.
 2 Der Bundesrat legt durch Verordnung fest, welche Spiele die Spielbanken anbieten
-dürfen. Dabei berücksichtigt er die international gebräuchlichen Angebote.
 
+dürfen. Dabei berücksichtigt er die international gebräuchlichen Angebote.
 Art. 5
 
 Telekommunikationsmittel
@@ -125,23 +127,23 @@ Die Spielbank ist eine Unternehmung, die gewerbsmässig Gelegenheit zum Glückss
 
 2
 
-935.52
-
 Spielbankengesetz
 
 Art. 8
+
+935.52
 
 Kategorien
 
 1 Grand Casinos bieten Tischspiele und das Spiel an Glücksspielautomaten an. Sie
 
-dürfen die Spiele innerhalb der Spielbank und unter der Spielbanken vernetzen, insbesondere zur Bildung von Jackpots (Konzession A).
+dürfen die Spiele innerhalb der Spielbank und unter den Spielbanken vernetzen, insbesondere zur Bildung von Jackpots (Konzession A).
 2 Kursäle
 
 können, sofern sie die übrigen Voraussetzungen dieses Gesetzes
-(Art. 10 ff.) erfüllen, höchstens drei Tischspiele sowie das Spiel an Glücksspielautomaten mit geringerem Verlust- und Gewinnpotential anbieten (Konzession B). Der
-Bundesrat regelt, ob und wieweit die Vernetzung der Spiele innerhalb eines Kursaals
-zulässig ist.
+(Art. 10 ff.) erfüllen, höchstens drei Tischspiele sowie das Spiel an Glücksspielautomaten mit geringerem Verlust- und Gewinnpotential anbieten (Konzession B).
+Der Bundesrat regelt, ob und wieweit die Vernetzung der Spiele innerhalb eines
+Kursaals zulässig ist.
 Art. 9
 
 Standorte
@@ -154,11 +156,11 @@ Art. 10
 
 Standort- und Betriebskonzession
 
-1 Für die Errichtung einer Spielbank
+1 Für
 
-an einem bestimmten Ort braucht es eine
-
+die Errichtung einer Spielbank an einem bestimmten Ort braucht es eine
 Standortkonzession.
+
 2 Für den Betrieb braucht es eine Betriebskonzession.
 
 Art. 11
@@ -191,19 +193,18 @@ a.
 die Gesuchstellerin und die wichtigsten Geschäftspartnerinnen und Geschäftspartner sowie die an ihnen wirtschaftlich Berechtigten sowie die Inhaberinnen und Inhaber von Anteilen und die an ihnen wirtschaftlich Berechtigten über genügend Eigenmittel verfügen, einen guten Ruf geniessen
 und Gewähr für eine einwandfreie Geschäftstätigkeit bieten;
 
-b.
-
-die Gesuchstellerin und die Inhaberinnen und Inhaber von Anteilen und, auf
-Verlangen der Eidgenössischen Spielbankenkommission (Kommission), die
-
 3
 
 935.52
+b.
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
+die Gesuchstellerin und die Inhaberinnen und Inhaber von Anteilen und, auf
+Verlangen der Eidgenössischen Spielbankenkommission (Kommission), die
 wichtigsten Geschäftspartnerinnen und Geschäftspartner die rechtmässige
 Herkunft der zur Verfügung stehenden Geldmittel nachgewiesen haben.
+
 2 Die Konzession legt die Bedingungen und Auflagen fest.
 
 Art. 13
@@ -243,8 +244,9 @@ d.
 die Massnahmen darlegt, wie die Voraussetzungen für die ordnungsgemässe
 Veranlagung der Spielbankenabgabe geschaffen werden.
 
-3 Sind Standort- und Betriebskonzessionärin nicht identisch, so bedarf es für die Erteilung der Betriebskonzession der Zustimmung der Standortkonzessionärin.
+3 Sind Standort- und Betriebskonzessionärin nicht identisch, so bedarf es für die
 
+Erteilung der Betriebskonzession der Zustimmung der Standortkonzessionärin.
 Art. 14
 
 Sicherheitskonzept und Sozialkonzept
@@ -254,7 +256,9 @@ Sicherheitskonzept und Sozialkonzept
 Sicherheitskonzept muss dargelegt werden, mit welchen Massnahmen die
 Spielbank den sicheren Spielbetrieb sowie die Bekämpfung der Kriminalität und der
 Geldwäscherei gewährleisten will.
+
 2 Im Sozialkonzept muss dargelegt werden, mit welchen Massnahmen die Spielbank
+
 den sozial schädlichen Auswirkungen des Spiels vorbeugen oder diese beheben will.
 3 Der Bundesrat legt die Anforderungen an die Konzepte fest.
 
@@ -262,9 +266,7 @@ Art. 15
 
 Verfahren
 
-1 Konzessionsgesuche sind der Kommission zuhanden
-
-des Bundesrates einzurei-
+1 Konzessionsgesuche sind der Kommission zuhanden des Bundesrates einzurei-
 
 chen.
 2 Die Kommission veranlasst die Veröffentlichung der Gesuche im Bundesblatt und
@@ -346,10 +348,11 @@ b.
 
 die Konzession zu rechtswidrigen Zwecken benutzt.
 
-3 In leichten Fällen kann sie die Konzession suspendieren, einschränken oder mit zu-
+3 In leichten Fällen kann sie die Konzession suspendieren, einschränken oder mit
 
-sätzlichen Bedingungen und Auflagen versehen.
+zusätzlichen Bedingungen und Auflagen versehen.
 4 Ist die Konzessionärin eine Aktiengesellschaft oder eine Genossenschaft und wird
+
 ihr die Konzession entzogen, so kann die Kommission deren Auflösung anordnen;
 sie bezeichnet den Liquidator und überwacht seine Tätigkeit.
 
@@ -357,7 +360,7 @@ sie bezeichnet den Liquidator und überwacht seine Tätigkeit.
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 3. Abschnitt: Betrieb
 Art. 20
@@ -428,9 +431,9 @@ Art. 22
 
 Spielsperre
 
-1 Die Spielbank sperrt Personen vom Spielbetrieb aus, von denen sie auf Grund ei-
+1 Die Spielbank sperrt Personen vom Spielbetrieb aus, von denen sie auf Grund
 
-gener Wahrnehmungen in der Spielbank oder auf Grund Meldungen Dritter weiss
+eigener Wahrnehmungen in der Spielbank oder auf Grund Meldungen Dritter weiss
 oder annehmen muss, dass sie:
 a.
 
@@ -455,12 +458,12 @@ Spielbankengesetz
 
 935.52
 
-3 Die Spielsperre muss aufgehoben werden, sobald der Grund dafür nicht mehr be-
+3 Die Spielsperre muss aufgehoben werden, sobald der Grund dafür nicht mehr
 
-steht.
-4 Die Spielerinnen und Spieler können selbst bei der Spielbank eine Spielsperre be-
+besteht.
+4 Die Spielerinnen und Spieler können selbst bei der Spielbank eine Spielsperre
 
-antragen.
+beantragen.
 5 Die Spielbank trägt die Spielsperren in ein Register ein und teilt den anderen
 
 Spielbanken in der Schweiz die Identität der gesperrten Personen mit. Nach Aufhebung der Spielsperre sind die Daten unverzüglich zu löschen.
@@ -517,15 +520,16 @@ Person vergewissern, die den Check ausstellt. Sie registriert den Vorgang.
 3 Die Kommission legt fest, ab welcher Höhe die Gewinnauszahlungen und die
 
 Rückzahlungen per Check vorgenommen werden müssen.
-4 Die Spielbank kann die Gewinne in Form eines Depots zur Verfügung der Spielerinnen und Spieler halten. Sie darf die Depotguthaben nicht verzinsen.
+4 Die Spielbank kann die Gewinne in Form eines Depots zur Verfügung der Spiele-
+
+rinnen und Spieler halten. Sie darf die Depotguthaben nicht verzinsen.
 
 7
 
 935.52
-
 Art. 29
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 Trinkgelder
 
@@ -541,15 +545,18 @@ Art. 30
 Geschäftsbericht
 
 Die Spielbank legt der Kommission jedes Jahr einen Geschäftsbericht vor. Darin
-legt sie insbesondere dar, wie sie das Sicherheitskonzept und das Sozialkonzept umsetzt.
+legt sie insbesondere dar, wie sie das Sicherheitskonzept und das Sozialkonzept
+umsetzt.
 Art. 31
 
 Zutritts- und Einsichtsrecht
 
-1 Die Spielbank muss der Kommission jederzeit Zutritt zu ihren Einrichtungen ge-
+1 Die
 
-währen und die Anschlüsse für Online-Verbindungen nach Artikel 48 Absatz 3
+Spielbank muss der Kommission jederzeit Zutritt zu ihren Einrichtungen
+gewähren und die Anschlüsse für Online-Verbindungen nach Artikel 48 Absatz 3
 Buchstabe d gewährleisten.
+
 2 Sie muss den Strafverfolgungsbehörden jederzeit Einsicht in das Register über die
 
 Spielsperre gewähren.
@@ -593,7 +600,7 @@ der Spieler oder die Spielerin vor dem Verlassen der Spielbank ausdrücklich
 verlangt hat, dass der Spielgewinn registriert wird.
 
 SR 955.0
-Berichtigt von der Redaktionskommission der BVers (Art. 33 GVG - SR 171.11).
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1962 773].
 
 Spielbankengesetz
 
@@ -604,9 +611,8 @@ Art. 36
 
 Anwendbares Recht
 
-Für die Jahresrechnung und den Geschäftsbericht einer Spielbank gelten, unabhängig von der Rechtsform des Unternehmens, die Vorschriften des Obligationenrechts5
-über die Aktiengesellschaften und die Bestimmungen des vorliegenden Gesetzes.
-Der Bundesrat kann Ausnahmen vorsehen.
+Für die Jahresrechnung und den Geschäftsbericht einer Spielbank gelten, unabhängig von der Rechtsform des Unternehmens, die Vorschriften des Obligationenrechts5 über die Aktiengesellschaften und die Bestimmungen des vorliegenden
+Gesetzes. Der Bundesrat kann Ausnahmen vorsehen.
 Art. 37
 
 Revisionsstelle
@@ -623,7 +629,8 @@ Art. 38
 
 Auskunftspflicht
 
-Die Spielbank gewährt der Revisionsstelle vollständige Einsicht in Bücher und Belege und erteilt ihr alle erforderlichen Auskünfte.
+Die Spielbank gewährt der Revisionsstelle vollständige Einsicht in Bücher und
+Belege und erteilt ihr alle erforderlichen Auskünfte.
 Art. 39
 
 Anzeigepflicht
@@ -639,16 +646,15 @@ Art. 40
 Grundsatz
 
 1 Der Bund erhebt auf den Bruttospielerträgen eine Abgabe (Spielbankenabgabe).
-2 Der Bruttospielertrag ist die Differenz zwischen den Spieleinsätzen und den ausbe-
+2 Der Bruttospielertrag ist die Differenz zwischen den Spieleinsätzen und den aus-
 
-zahlten Spielgewinnen.
+bezahlten Spielgewinnen.
 Art. 41
 
 Abgabesätze
 
-1 Der Bundesrat legt den Abgabesatz so fest,
+1 Der Bundesrat legt den Abgabesatz so fest, dass nach betriebswirtschaftlichen
 
-dass nach betriebswirtschaftlichen
 Grundsätzen geführte Spielbanken eine angemessene Rendite auf dem investierten
 Kapital erzielen können.
 5
@@ -661,18 +667,18 @@ SR 220
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 2 Er kann für beide Kategorien von Spielbanken unterschiedliche Abgabesätze fest-
 
 legen und diese progressiv gestalten.
 3 Der Abgabesatz beträgt mindestens 40 und höchstens 80 Prozent.
 4 Der Abgabesatz kann während den ersten vier Betriebsjahren einer Spielbank bis
+
 auf 20 Prozent reduziert werden. Bei der Festlegung berücksichtigt der Bundesrat
 die wirtschaftlichen Rahmenbedingungen der einzelnen Spielbank. Eine Reduktion
 muss jährlich in Würdigung aller Umstände für die einzelnen oder für mehrere
 Spielbanken zusammen neu festgelegt werden.
-
 Art. 42
 
 Abgabeermässigungen
@@ -680,9 +686,7 @@ Abgabeermässigungen
 1 Der Bundesrat kann für Kursäle den nach Artikel 41 festgelegten Abgabesatz um
 
 höchstens einen Viertel reduzieren, sofern die Erträge der Spielbank in wesentlichem Umfang für öffentliche Interessen der Region, namentlich zur Förderung kultureller Tätigkeiten, oder für gemeinnützige Zwecke verwendet werden.
-2 Ist die Standortregion des Kursaales wirtschaftlich von ausgeprägt saisonalem Tou-
-
-rismus abhängig, so kann der Bundesrat den Abgabesatz höchstens um einen Drittel
+2 Ist die Standortregion des Kursaales wirtschaftlich von ausgeprägt saisonalem Tourismus abhängig, so kann der Bundesrat den Abgabesatz höchstens um einen Drittel
 reduzieren.
 3 Bei Kumulation der beiden Reduktionsgründe kann er den Abgabesatz höchstens
 
@@ -724,9 +728,7 @@ Spielbankengesetz
 
 935.52
 
-2 Hat die Spielbank die der Spielbankenabgabe unterliegenden Beträge in ihrer Steu-
-
-ererklärung vollständig und genau angegeben und waren der Kommission die für die
+2 Hat die Spielbank die der Spielbankenabgabe unterliegenden Beträge in ihrer Steuererklärung vollständig und genau angegeben und waren der Kommission die für die
 Bewertung der einzelnen Bestandteile erforderlichen Grundlagen bekannt, so kann
 keine Nachsteuer erhoben werden.
 3 Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach Ablauf
@@ -734,8 +736,8 @@ keine Nachsteuer erhoben werden.
 der Steuerperiode, für die eine Veranlagung zu Unrecht unterblieben oder eine
 rechtskräftige Veranlagung unvollständig ist.
 4 Die Eröffnung der Strafverfolgung nach den Artikeln 55 und 56 gilt zugleich als
-
-Einleitung des Nachsteuerverfahrens. Das Recht, eine Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
+Einleitung des Nachsteuerverfahrens. Das Recht, eine Nachsteuer festzusetzen,
+erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
 
 4. Kapitel: Eidgenössische Spielbankenkommission
 Art. 46
@@ -791,7 +793,7 @@ SR 955.0
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 3 Sie kann zur Erfüllung ihrer Aufgaben:
 
@@ -811,14 +813,18 @@ der Revisionsstelle besondere Aufträge erteilen;
 d.
 
 Online-Verbindungen zum Monitoring der EDV-Anlagen der Spielbanken
-herstellen.
+herstellen;
 
+e.8 gegen die Entscheide des Bundesverwaltungsgerichts in Anwendung dieses
+Gesetzes und seiner Ausführungserlasse Beschwerde beim Bundesgericht
+erheben.
 Art. 49
 
 Zusammenarbeit mit Behörden
 
 Die Kommission sowie die Verwaltungs- und die Strafverfolgungsbehörden der
-Kantone und des Bundes unterstützen sich gegenseitig und erteilen einander die erforderlichen Auskünfte.
+Kantone und des Bundes unterstützen sich gegenseitig und erteilen einander die
+erforderlichen Auskünfte.
 Art. 50
 
 Massnahmen
@@ -855,6 +861,17 @@ eine rechtskräftige Verfügung, so wird sie mit einem Betrag bis zur dreifachen
 des durch den Verstoss erzielten Gewinnes belastet. Liegt kein Gewinn vor oder
 kann er nicht festgestellt oder geschätzt werden, so beträgt die Belastung bis zu
 20 Prozent des Bruttospielertrages im letzten Geschäftsjahr.
+8
+
+12
+
+Eingefügt durch Ziff. I 15 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
+
+Spielbankengesetz
+
+935.52
+
 2 Verstösse werden vom Sekretariat untersucht und von der Kommission beurteilt.
 
 Art. 52
@@ -864,13 +881,6 @@ Jahresbericht und Statistik
 1 Die Kommission erstattet dem Bundesrat einmal jährlich Bericht über ihre Tätig-
 
 keit. Sie veröffentlicht den Bericht.
-
-12
-
-Spielbankengesetz
-
-935.52
-
 2 Sie veröffentlicht ganz oder auszugsweise die Jahresabschlüsse, die Bilanzen und
 
 Informationen der Spielbanken in einer generellen Statistik.
@@ -878,9 +888,9 @@ Art. 53
 
 Gebühren
 
-1 Die Kommission erhebt bei den Spielbanken Gebühren, welche die Aufsichtsko-
+1 Die Kommission erhebt bei den Spielbanken Gebühren, welche die Aufsichts-
 
-sten decken.
+kosten decken.
 2 Das zuständige Departement setzt auf Antrag der Kommission die Gebühren jedes
 
 Jahr nach Massgabe der Aufsichtskosten des Vorjahres fest.
@@ -888,19 +898,21 @@ Jahr nach Massgabe der Aufsichtskosten des Vorjahres fest.
 
 Vorschüsse verlangen.
 
-5. Kapitel: Rechtsschutz
+5. Kapitel:9 ...
 Art. 54
-Gegen Verfügungen der Kommission kann bei der für Spielbanken zuständigen
-Rekurskommission Beschwerde erhoben werden.
 
-6. Kapitel: Strafbestimmungen
+6. Kapitel: Strafbestimmungen10
 Art. 55
 
 Vergehen
 
-1 Mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 1 Million Franken wird be-
+1 Mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 1 Million Franken wird
 
-straft, wer vorsätzlich:
+bestraft, wer vorsätzlich:
+
+9
+10
+
 a.
 
 eine Spielbank errichtet, betreibt, dazu Raum gibt oder Spieleinrichtungen
@@ -918,16 +930,22 @@ d.
 
 die Spielbankenabgabe hinterzieht.
 
-2 In schweren Fällen ist die Strafe Zuchthaus bis zu fünf Jahren oder Gefängnis nicht
-
-unter einem Jahr. Damit kann zusätzlich eine Busse bis zu 2 Millionen Franken verbunden werden.
-3 Wer fahrlässig handelt, wird mit Busse bis zu 500 000 Franken bestraft.
+Aufgehoben durch Anhang Ziff. 133 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
+von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
 
 13
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
+
+2 In schweren Fällen ist die Strafe Zuchthaus bis zu fünf Jahren oder Gefängnis nicht
+
+unter einem Jahr. Damit kann zusätzlich eine Busse bis zu 2 Millionen Franken verbunden werden.
+3 Wer fahrlässig handelt, wird mit Busse bis zu 500 000 Franken bestraft.
 
 Art. 56
 
@@ -981,11 +999,9 @@ Art. 57
 
 Verhältnis zum Verwaltungsstrafrecht
 
-1 Das Verwaltungsstrafrechtsgesetz8 ist anwendbar. Verfolgende Behörde
+1 Das Verwaltungsstrafrechtsgesetz vom 22. März 197411 ist anwendbar. Verfolgen-
 
-ist das
-
-Sekretariat, urteilende Behörde die Kommission.
+de Behörde ist das Sekretariat, urteilende Behörde die Kommission.
 2 Die Übertretung verjährt nach fünf Jahren.
 
 7. Kapitel: Schlussbestimmungen
@@ -994,14 +1010,8 @@ Art. 58
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 59
 
-Verfahren zur Erteilung der ersten Konzessionen
-
-Der Bundesrat erlässt Vorschriften im Hinblick auf das Verfahren zur Erteilung der
-ersten Konzessionen.
-
-8
+11
 
 14
 
@@ -1009,9 +1019,15 @@ SR 313.0
 
 Spielbankengesetz
 
-Art. 60
+Art. 59
 
 935.52
+
+Verfahren zur Erteilung der ersten Konzessionen
+
+Der Bundesrat erlässt Vorschriften im Hinblick auf das Verfahren zur Erteilung der
+ersten Konzessionen.
+Art. 60
 
 Weiterbetrieb bisheriger Geschicklichkeitsspielautomaten
 
@@ -1020,6 +1036,7 @@ Weiterbetrieb bisheriger Geschicklichkeitsspielautomaten
 der bisherigen Praxis homologierte Geschicklichkeitsspielautomaten, die
 nach der neuen Gesetzgebung als Glücksspielautomaten gelten, dürfen nur noch in
 Grands Casinos und Kursälen betrieben werden.
+
 2 Die Kantone können während einer Übergangsfrist von fünf Jahren nach Inkraft-
 
 treten dieses Gesetzes in Restaurants und anderen Lokalen den Weiterbetrieb von je
@@ -1036,14 +1053,15 @@ Art. 61
 Boulespielbewilligung verfügen, erhalten mit dem Inkrafttreten dieses Gesetzes eine
 provisorische Konzession B zur Weiterführung ihres bisherigen Spielangebotes. Aus
 einer solchen Konzession können keinerlei wohlerworbene Rechte abgeleitet werden.
-2 Die Kursäle nach Absatz 1, welche ihren Betrieb weiterführen möchten, haben in-
+2 Die Kursäle nach Absatz 1, welche ihren Betrieb weiterführen möchten, haben
 
-nert einem Jahr nach Inkrafttreten dieses Gesetzes das Gesuch um Erteilung einer
+innert einem Jahr nach Inkrafttreten dieses Gesetzes das Gesuch um Erteilung einer
 ordentlichen B-Konzession zu stellen. Ihre provisorische Konzession gilt bis zum
 behördlichen Entscheid über ihr Gesuch.
 3 Die Kursäle gemäss Absatz 1, welche kein Gesuch für die Erteilung einer B-Kon-
 
-zession stellen, können ihre provisorische B-Konzession längstens ein Jahr nach Inkrafttreten dieses Gesetzes behalten.
+zession stellen, können ihre provisorische B-Konzession längstens ein Jahr nach
+Inkrafttreten dieses Gesetzes behalten.
 Art. 62
 
 Referendum und Inkrafttreten
@@ -1051,48 +1069,48 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 20009
-Art. 46 und 47: 1. Mai 199910
+Datum des Inkrafttretens: 1. April 200012
+Art. 46 und 47: 1. Mai 199913
 
-9
-10
+12
+13
 
-BRB vom 23 Feb. 2000 (AS 2000 692)
-Nicht veröffentlichter BRB vom 28. April 1999
+BRB vom 23 Febr. 2000 (AS 2000 692).
+Nicht veröffentlichter BRB vom 28. April 1999.
 
 15
 
 935.52
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe
 
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 Aufhebung bisherigen Rechts
-Das Bundesgesetz vom 5. Oktober 192911 über die Spielbanken sowie die Verordnung vom 1. März 192912 über den Spielbetrieb in Kursälen werden aufgehoben.
+Das Bundesgesetz vom 5. Oktober 192914 über die Spielbanken sowie die Verordnung vom 1. März 192915 über den Spielbetrieb in Kursälen werden aufgehoben.
 
 Änderung bisherigen Rechts
-1. Das AHV-Gesetz vom 20. Dezember 194613 wird wie folgt geändert:
+1. Das AHV-Gesetz vom 20. Dezember 194616 wird wie folgt geändert:
 Art. 103 Abs. 1
 ...
-2. Das Bundesgesetz vom 14. Dezember 199014 über die direkte Bundessteuer wird
-wie folgt geändert:
+
+2. Das Bundesgesetz vom 14. Dezember 199017 über die direkte
+Bundessteuer wird wie folgt geändert:
 Art. 24 Bst. i
 ...
-3. Das Bundesgesetz vom 14. Dezember 199015 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden wird wie folgt geändert:
+
+3. Das Bundesgesetz vom 14. Dezember 199018 über die
+Harmonisierung der direkten Steuern der Kantone und Gemeinden
+wird wie folgt geändert:
 Art. 7 Abs. 4 Bst. l
 ...
-4. Das Geldwäschereigesetz vom 10. Oktober 199716 wird wie folgt geändert:
-Art. 2 Abs. 2 Bst. e
-...
 
-11
-12
-13
 14
 15
 16
+17
+18
 
 16
 
@@ -1101,18 +1119,24 @@ Art. 2 Abs. 2 Bst. e
 SR 831.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 642.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 955.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Spielbankengesetz
 
 935.52
 
-5. Das Obligationenrecht17 wird wie folgt geändert:
+4. Das Geldwäschereigesetz vom 10. Oktober 199719
+wird wie folgt geändert:
+Art. 2 Abs. 2 Bst. e
+...
+
+5. Das Obligationenrecht20 wird wie folgt geändert:
 Art. 515a
 ...
 
-17
+19
+20
 
+SR 955.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 17
@@ -1121,4 +1145,4 @@ SR 220. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 18
 
-Industrie und Gewerbe
+Dienstleistungsgewerbe

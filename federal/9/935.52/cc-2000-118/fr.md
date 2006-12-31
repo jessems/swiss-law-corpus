@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/118"
 title: "Loi fédérale du 18 décembre 1998 sur les jeux de hasard et les maisons de jeu (Loi sur les maisons de jeu, LMJ)"
 short: "LMJ"
 lang: "fr"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20000401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20000401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/118/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-118-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur les jeux de hasard et les maisons de jeu
 935.52
 
 (Loi sur les maisons de jeu, LMJ)
-du 18 décembre 1998 (Etat le 21 mars 2000)
+du 18 décembre 1998 (Etat le 27 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 35 de la constitution fédérale1;
+vu l’art. 35 de la constitution1,
 vu le message du Conseil fédéral du 26 février 19972,
 arrête:
 
@@ -35,8 +35,8 @@ Objet
 
 en argent ou d’obtenir un autre avantage matériel et l’octroi de concessions aux maisons de jeu, ainsi que l’exploitation et l’imposition de ces établissements.
 2 La présente loi ne s’applique pas aux loteries et aux paris professionnels, ceux-ci
-étant régis par la loi fédérale du 8 juin 19233 les concernant.
 
+étant régis par la loi fédérale du 8 juin 19233 les concernant.
 Art. 2
 
 Buts
@@ -62,8 +62,8 @@ procure des recettes à la Confédération et aux cantons.
 
 RO 2000 677
 1
-[RS 1 3; RO 1959 234]. A la disposition mentionnée correspond actuellement l'art. 106 de
-la Cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1959 234]. A la disposition mentionnée correspond actuellement l’art. 106
+de la Constitution du 18 avril 1999 (RS 101).
 2
 FF 1997 III 137
 3
@@ -73,7 +73,7 @@ RS 935.51
 
 935.52
 
-Industrie
+Services
 
 Chapitre 2
 
@@ -85,10 +85,13 @@ Définitions
 
 1 Les jeux de hasard sont des jeux qui offrent, moyennant une mise, la chance de
 
-réaliser un gain en argent ou d’obtenir un autre avantage matériel, cette chance dépendant uniquement ou essentiellement du hasard.
+réaliser un gain en argent ou d’obtenir un autre avantage matériel, cette chance
+dépendant uniquement ou essentiellement du hasard.
 2 Les appareils à sous servant aux jeux de hasard sont des appareils qui proposent un
+
 jeu de hasard dont le déroulement est en grande partie automatique.
 3 Les appareils à sous servant aux jeux d’adresse sont des appareils qui proposent un
+
 jeu d’adresse dont le déroulement est en grande partie automatique, la chance de
 réaliser un gain dépendant de l’adresse du joueur.
 4 Le Conseil fédéral édicte, après consultation des cantons, des dispositions sur la
@@ -119,9 +122,13 @@ Prescriptions techniques relatives au jeu
 
 jeux et aux appareils à sous servant aux jeux de hasard. Il réglemente en particulier
 l’examen, l’évaluation de la conformité et l’homologation.
-2 Pour les appareils à sous servant aux jeux de hasard, il définit en particulier différentes catégories en fonction de la mise maximale et des possibilités de gain et de
+2 Pour les appareils à sous servant aux jeux de hasard, il définit en particulier diffé-
+
+rentes catégories en fonction de la mise maximale et des possibilités de gain et de
 perte.
-3 Lors de l’élaboration des prescriptions techniques relatives au jeu, le Conseil fédéral respecte la souveraineté des cantons en matière d’appareils à sous servant aux
+3 Lors de l’élaboration des prescriptions techniques relatives au jeu, le Conseil fédé-
+
+ral respecte la souveraineté des cantons en matière d’appareils à sous servant aux
 jeux d’adresse.
 
 2
@@ -152,9 +159,10 @@ jeux de hasard. Ils sont habilités à établir une connexion entre les jeux à 
 de l’établissement et avec d’autres maisons de jeu, notamment afin de former des
 jackpots (concession A).
 2 Les casinos peuvent, pour autant qu’ils remplissent les autres conditions fixées par
-la présente loi (art. 10 ss), proposer au plus trois jeux de table ainsi que des appareils
-à sous servant aux jeux de hasard présentant un potentiel de perte ou de gain moindre (concession B). Le Conseil fédéral détermine si et dans quelle mesure la connexion entre les jeux est autorisée dans un casino.
 
+la présente loi (art. 10 ss), proposer au plus trois jeux de table ainsi que des appareils
+à sous servant aux jeux de hasard présentant un potentiel de perte ou de gain moindre (concession B). Le Conseil fédéral détermine si et dans quelle mesure la
+connexion entre les jeux est autorisée dans un casino.
 Art. 9
 
 Lieux d’implantation
@@ -174,8 +182,8 @@ Concession d’implantation et concession d’exploitation
 
 sion d’implantation.
 2 L’exploitation d’une maison de jeu est subordonnée à l’obtention d’une concession
-d’exploitation.
 
+d’exploitation.
 Art. 11
 
 Concessionnaire
@@ -192,17 +200,14 @@ actions nominatives et dont le conseil d’administration est composé exclusive
 
 c.
 
-à des sociétés coopératives régies par le droit suisse dont le conseil
-d’administration est composé exclusivement de membres domiciliés en
-Suisse.
+à des sociétés coopératives régies par le droit suisse dont le conseil d’administration est composé exclusivement de membres domiciliés en Suisse.
 
 3
 
 935.52
-
 Art. 12
 
-Industrie
+Services
 
 Conditions générales
 
@@ -260,19 +265,21 @@ d.
 
 le requérant expose les mesures qu’il entend prendre pour permettre la taxation correcte de la maison de jeu.
 
-3 Lorsque les titulaires de la concession d’implantation et de la concession
-d’exploitation sont distincts, l’octroi de la concession d’exploitation est subordonné
-à l’accord du titulaire de la concession d’implantation.
+3 Lorsque les titulaires de la concession d’implantation et de la concession d’exploi-
 
+tation sont distincts, l’octroi de la concession d’exploitation est subordonné à
+l’accord du titulaire de la concession d’implantation.
 Art. 14
 
 Programme de mesures de sécurité et programme
 de mesures sociales
 
 1 Dans le programme de mesures de sécurité, le requérant définit les mesures qu’il
+
 entend prendre pour assurer la sécurité de l’exploitation des jeux et pour lutter contre
 la criminalité et le blanchiment d’argent.
 2 Dans le programme de mesures sociales, il définit les mesures qu’il entend prendre
+
 pour prévenir les conséquences socialement dommageables du jeu ou y remédier.
 
 4
@@ -282,8 +289,8 @@ Loi sur les maisons de jeu
 935.52
 
 3 Le Conseil fédéral définit les exigences auxquelles le programme de mesures de
-sécurité et le programme de mesures sociales doivent satisfaire.
 
+sécurité et le programme de mesures sociales doivent satisfaire.
 Art. 15
 
 Procédure
@@ -294,12 +301,12 @@ met au Conseil fédéral.
 2 La commission publie les demandes de concession dans la Feuille fédérale et dans
 
 la feuille officielle du canton.
-3 Elle instruit la procédure de manière expéditive et procède en particulier aux con-
+3 Elle instruit la procédure de manière expéditive et procède en particulier aux
 
-sultations nécessaires.
+consultations nécessaires.
 4 Elle soumet une proposition au département compétent, qui la transmet au Conseil
-fédéral.
 
+fédéral.
 Art. 16
 
 Décision
@@ -318,8 +325,9 @@ Durée de validité et non-transmissibilité
 
 constances particulières le justifient, le Conseil fédéral peut prévoir une durée supérieure ou inférieure.
 2 La concession peut être prolongée ou renouvelée.
-3 La concession n’est pas transmissible. Tout acte juridique contraire à cette interdiction ou qui vise à la contourner est nul.
+3 La concession n’est pas transmissible. Tout acte juridique contraire à cette inter-
 
+diction ou qui vise à la contourner est nul.
 Art. 18
 
 Obligation de communiquer
@@ -339,9 +347,9 @@ Art. 19
 
 Retrait, restriction, suspension
 
-1 La commission retire la concession lorsque certaines des conditions essentielles qui
+1 La commission retire la concession lorsque certaines des conditions essentielles
 
-étaient attachées à son attribution ne sont plus remplies ou si le concessionnaire:
+qui étaient attachées à son attribution ne sont plus remplies ou si le concessionnaire:
 a.
 
 a obtenu la concession en donnant des indications incomplètes ou inexactes;
@@ -349,19 +357,18 @@ a obtenu la concession en donnant des indications incomplètes ou inexactes;
 b.
 
 n’a pas commencé l’exploitation dans le délai fixé par la concession;
-
 5
 
 935.52
-
 c.
 
-Industrie
+Services
 
 cesse intentionnellement l’exploitation pendant une durée relativement longue.
 
-2 Elle retire également la concession si le concessionnaire ou une des personnes auxquelles il a confié la gestion de la maison de jeu:
+2 Elle retire également la concession si le concessionnaire ou une des personnes aux-
 
+quelles il a confié la gestion de la maison de jeu:
 a.
 
 contrevient de manière grave ou répétée à la présente loi, à ses dispositions
@@ -425,8 +432,7 @@ les membres de la commission et de son secrétariat;
 
 d.
 
-les employés des maisons de jeu qui sont directement intéressés à
-l’exploitation des jeux;
+les employés des maisons de jeu qui sont directement intéressés à l’exploitation des jeux;
 
 e.
 
@@ -464,7 +470,8 @@ sur la base des constatations qu’elle a faites elle-même dans son établissem
 la base d’informations provenant de tiers:
 a.
 
-qu’elles sont insolvables ou qu’elles ne remplissent pas leurs obligations financières;
+qu’elles sont insolvables ou qu’elles ne remplissent pas leurs obligations
+fnancières;
 
 b.
 
@@ -477,8 +484,10 @@ qu’elles sont susceptibles de perturber le déroulement des jeux.
 2 L’exclusion, motivée, doit être communiquée par écrit à la personne concernée.
 3 L’exclusion doit être levée dès que la cause a pris fin.
 4 Un joueur peut demander lui-même à être exclu des jeux.
-5 La maison de jeu tient un registre des exclusions et communique aux autres maisons de jeu de Suisse l’identité des personnes exclues. Elle détruit ces données immédiatement après que l’exclusion a été levée.
+5 La maison de jeu tient un registre des exclusions et communique aux autres mai-
 
+sons de jeu de Suisse l’identité des personnes exclues. Elle détruit ces données
+immédiatement après que l’exclusion a été levée.
 Art. 23
 
 Restrictions d’accès
@@ -513,8 +522,8 @@ Mise maximale
 
 1 Le Conseil fédéral réglemente les mises maximales pour chaque type de jeu.
 2 Il tient compte ce faisant des normes en vigueur dans d’autres pays et prend en
-considération les dangers inhérents au jeu considéré.
 
+considération les dangers inhérents au jeu considéré.
 Art. 27
 
 Prêts et avances
@@ -523,21 +532,22 @@ Les maisons de jeu ne peuvent accorder ni prêts ni avances.
 7
 
 935.52
-
 Art. 28
 
-Industrie
+Services
 
 Moyens de paiement et dépôts
 
 1 Les maisons de jeu ne peuvent ni accepter ni émettre de chèques au porteur.
 2 Elles peuvent accepter les chèques émis à l’ordre de leur établissement et doivent
+
 s’assurer de l’identité du tireur du chèque lorsque ce dernier leur est remis. La transaction doit être enregistrée.
 3 La commission fixe le montant à partir duquel les gains ou les remboursements
-doivent être payés par chèque.
-4 Les maisons de jeu peuvent conserver les gains de leurs clients sous forme de dé-
 
-pôts qu’elles tiennent à la disposition de ces derniers. Elles ne peuvent pas rémunérer par un intérêt les avoirs qu’elles ont en dépôt.
+doivent être payés par chèque.
+4 Les maisons de jeu peuvent conserver les gains de leurs clients sous forme de
+
+dépôts qu’elles tiennent à la disposition de ces derniers. Elles ne peuvent pas rémunérer par un intérêt les avoirs qu’elles ont en dépôt.
 Art. 29
 
 Pourboires
@@ -546,8 +556,8 @@ Pourboires
 
 récipients prévus à cet effet (tronc).
 2 Seul le personnel de service, notamment le personnel des restaurants, les chasseurs
-et les portiers, peuvent accepter les pourboires ou autres dons versés à titre individuel.
 
+et les portiers, peuvent accepter les pourboires ou autres dons versés à titre individuel.
 Art. 30
 
 Rapport de gestion
@@ -646,10 +656,9 @@ RS 220
 9
 
 935.52
-
 Art. 39
 
-Industrie
+Services
 
 Obligation de dénoncer
 
@@ -680,13 +689,14 @@ Taux de l’impôt
 gérées selon les principes d’une saine gestion obtiennent un rendement approprié sur
 le capital investi.
 2 Il peut appliquer un taux différent aux deux catégories de maisons de jeu; ces taux
+
 peuvent être progressifs.
 3 Les taux de l’impôt sont de 40 % au minimum et de 80 % au maximum.
 4 Pendant les quatre premières années d’exploitation de la maison de jeu, le Conseil
+
 fédéral peut abaisser le taux de l’impôt jusqu’à 20 %. Il fixe ce taux en tenant
 compte de la situation économique de chaque maison de jeu. Le taux est fixé tous les
 ans, pour une ou plusieurs maisons de jeu, en fonction des éléments pertinents.
-
 Art. 42
 
 Allégements fiscaux
@@ -717,8 +727,9 @@ Loi sur les maisons de jeu
 
 935.52
 
-2 La réduction correspond à l’impôt prélevé par le canton, mais ne doit pas représenter plus de 40 % du total de l’impôt sur les maisons de jeu revenant à la Confédération sur le produit brut des jeux.
+2 La réduction correspond à l’impôt prélevé par le canton, mais ne doit pas repré-
 
+senter plus de 40 % du total de l’impôt sur les maisons de jeu revenant à la Confédération sur le produit brut des jeux.
 Art. 44
 
 Taxation et perception
@@ -735,12 +746,16 @@ Supplément d’impôt et impôt répressif
 
 1 S’il s’avère, sur la base de faits ou de moyens de preuve que la commission igno-
 
-rait, qu’une taxation fait défaut ou qu’une taxation exécutoire a été effectuée de manière incomplète, les montants non perçus, majorés des intérêts, sont versés à titre de
-supplément d’impôt. Si un délit ou un crime est à l’origine de l’insuffisance de
+rait, qu’une taxation fait défaut ou qu’une taxation exécutoire a été effectuée de
+manière incomplète, les montants non perçus, majorés des intérêts, sont versés à titre
+de supplément d’impôt. Si un délit ou un crime est à l’origine de l’insuffisance de
 l’imposition, un impôt répressif représentant cinq fois au plus le montant du supplément d’impôt est perçu en plus.
-2 Si la maison de jeu a indiqué correctement les montants imposables dans sa déclaration d’impôt et que la commission ait eu connaissance des bases nécessaires à
+2 Si la maison de jeu a indiqué correctement les montants imposables dans sa décla-
+
+ration d’impôt et que la commission ait eu connaissance des bases nécessaires à
 l’évaluation des différents éléments, il n’est pas perçu de supplément d’impôt.
 3 Le droit d’engager une procédure de perception d’un supplément d’impôt s’éteint
+
 dix ans après l’expiration de la période fiscale pour laquelle la taxation a fait défaut
 ou pour laquelle la taxation exécutoire a été effectuée de manière incomplète.
 4 L’ouverture de la poursuite pénale visée aux art. 55 et 56 marque le début de la
@@ -769,7 +784,7 @@ des jeux ou d’une entreprise proche.
 
 935.52
 
-Industrie
+Services
 
 Art. 47
 
@@ -790,8 +805,8 @@ Tâches
 sitions légales soient respectées et prend les décisions nécessaires à l’application de
 la loi.
 2 Outre les attributions que lui confère la présente loi, elle a notamment les tâches
-suivantes:
 
+suivantes:
 a.
 
 contrôler la gestion et l’exploitation des maisons de jeu;
@@ -824,8 +839,9 @@ confier des mandats spéciaux à l’organe de révision;
 
 d.
 
-instaurer des liaisons en ligne permettant le contrôle des installations informatiques des maisons de jeu.
+instaurer des liaisons en ligne permettant le contrôle des installations informatiques des maisons de jeu;
 
+e.8 recourir devant le Tribunal fédéral contre les décisions rendues par le Tribunal administratif fédéral en application de la présente loi et de ses dispositions d’exécution.
 Art. 49
 
 Collaboration avec les autorités
@@ -833,33 +849,35 @@ Collaboration avec les autorités
 La commission ainsi que les autorités administratives et les autorités de poursuite
 pénale des cantons et de la Confédération se prêtent mutuellement assistance et
 échangent les informations nécessaires.
+
+7
+8
+
+12
+
+RS 955.0
+Introduite par le ch. I 15 de l'O de l'Ass. féd. du 20 déc. 2006 concernant l'adaptation
+d'actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+
+Loi sur les maisons de jeu
+
 Art. 50
+
+935.52
 
 Mesures
 
 1 En cas d’infractions à la présente loi ou d’irrégularités, la commission ordonne les
 
-mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de
-l’irrégularité.
-2 Elle peut prendre des mesures provisionnelles, notamment suspendre la concession,
-pendant la durée de l’enquête.
+mesures nécessaires au rétablissement de l’ordre légal ou à la suppression de l’irrégularité.
+2 Elle
 
-7
+peut prendre des mesures provisionnelles, notamment suspendre la concession, pendant la durée de l’enquête.
 
-12
+3 Si la situation l’exige, le secrétariat peut intervenir dans l’exploitation d’une maison de jeu; il en informe sans délai la commission.
+4 Si une de ses décisions exécutoires n’est pas respectée en dépit d’une mise en
+demeure, la commission peut:
 
-RS 955.0
-
-Loi sur les maisons de jeu
-
-935.52
-
-3 Si la situation l’exige, le secrétariat peut intervenir dans l’exploitation d’une mai-
-
-son de jeu; il en informe sans délai la commission.
-4 Si une de ses décisions exécutoires n’est pas respectée en dépit d’une mise en de-
-
-meure, la commission peut:
 a.
 
 exécuter d’office, aux frais de la maison de jeu, les mesures qu’elle avait
@@ -875,7 +893,8 @@ Sanction administrative
 
 1 Le titulaire de la concession d’implantation ou de la concession d’exploitation qui
 
-a contrevenu à son profit à la concession ou à une décision ayant force de chose jugée est tenu au paiement d’un montant pouvant aller jusqu’au triple du gain réalisé
+a contrevenu à son profit à la concession ou à une décision ayant force de chose
+jugée est tenu au paiement d’un montant pouvant aller jusqu’au triple du gain réalisé
 du fait de cette violation. Si aucun gain n’a été réalisé ou que le gain ne peut être
 calculé ou évalué, le montant à payer peut aller jusqu’à 20 % du produit brut des
 jeux réalisé au cours du dernier exercice.
@@ -888,8 +907,9 @@ Rapport annuel et statistique
 1 La commission soumet son rapport d’activité une fois par an au Conseil fédéral.
 
 Elle publie ce rapport.
-2 Elle publie tout ou partie des comptes annuels ainsi que les bilans et d’autres informations concernant les maisons de jeu sous la forme d’une statistique générale.
+2 Elle publie tout ou partie des comptes annuels ainsi que les bilans et d’autres
 
+informations concernant les maisons de jeu sous la forme d’une statistique générale.
 Art. 53
 
 Emoluments
@@ -904,22 +924,18 @@ proposition de la commission et sur la base des frais de surveillance de l’ann
 
 frais encourus. Elle peut exiger des avances.
 
-Chapitre 5
-
-Voies de droit
-
-Art. 54
-Un recours peut être formé contre les décisions de la commission auprès de la commission de recours.
-
 13
 
 935.52
 
-Industrie
+Services
+
+Chapitre 5 9 ...
+Art. 54
 
 Chapitre 6
 
-Dispositions pénales
+Dispositions pénales10
 
 Art. 55
 
@@ -935,7 +951,8 @@ des installations à cette fin;
 
 b.
 
-aura indûment obtenu une concession ou une autorisation par de fausses informations ou de toute autre manière;
+aura indûment obtenu une concession ou une autorisation par de fausses
+informations ou de toute autre manière;
 
 c.
 
@@ -952,13 +969,16 @@ les cas graves, la peine sera la réclusion pendant cinq ans au plus ou
 l’emprisonnement pendant un an au moins. Cette peine pourra être assortie d’une
 amende de 2 millions de francs au plus.
 3 Celui qui aura agi par négligence sera puni d’une amende de 500 000 francs au
-plus.
 
+plus.
 Art. 56
 
 Contraventions
 
 1 Sera puni des arrêts ou d’une amende de 500 000 francs au plus celui qui:
+
+9
+10
 
 14
 
@@ -978,6 +998,16 @@ c.
 aura installé, en vue de les exploiter, des systèmes de jeux ou des appareils à
 sous servant au jeu de hasard qui n’ont pas fait l’objet d’un examen, d’une
 évaluation de la conformité ou d’une homologation;
+
+Abrogé par le ch. 133 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
+
+Loi sur les maisons de jeu
+
+935.52
 
 d.
 
@@ -999,10 +1029,6 @@ g.
 aura autorisé à jouer une personne frappée d’une interdiction de jeu en vertu
 de l’art. 21;
 
-Loi sur les maisons de jeu
-
-935.52
-
 h.
 
 aura informé les personnes concernées ou des tiers d’une communication
@@ -1015,15 +1041,15 @@ aura occasionné, par de fausses indications ou de toute autre manière, la
 taxation erronée d’une maison de jeu.
 
 2 Celui qui aura agi par négligence sera puni d’une amende de 250 000 francs au
-plus.
 
+plus.
 Art. 57
 
 Relation avec le droit pénal administratif
 
-1 La loi fédérale sur le droit pénal administratif8 est applicable. L’autorité de pour-
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif11 est applicable.
 
-suite est le secrétariat; l’autorité de jugement est la commission.
+L’autorité de poursuite est le secrétariat; l’autorité de jugement est la commission.
 2 La poursuite des infractions se prescrit par cinq ans.
 
 Chapitre 7
@@ -1046,11 +1072,22 @@ Art. 60
 Délai d’exploitation des appareils à sous destinés à des jeux
 d’adresse déjà exploités
 
-1 Les appareils à sous servant à des jeux d’adresse homologués d’après la pratique en
+1 Les appareils à sous servant à des jeux d’adresse homologués d’après la pratique
 
-vigueur qui sont considérés comme des appareils servant à des jeux de hasard au
+en vigueur qui sont considérés comme des appareils servant à des jeux de hasard au
 sens de la nouvelle législation ne pourront désormais plus être exploités que dans les
 grands casinos et les casinos.
+
+11
+
+RS 313.0
+
+15
+
+935.52
+
+Services
+
 2 En dehors des établissements précités, les cantons pourront autoriser, dans un délai
 
 de cinq ans à compter de l’entrée en vigueur de la présente loi, la continuation de
@@ -1060,34 +1097,23 @@ restaurants et autres locaux pour autant que ces appareils aient été mis en ex
 
 au sens de la présente loi pourront encore être exploités dans les restaurants et autres
 locaux.
-
-8
-
-RS 313.0
-
-15
-
-935.52
-
 Art. 61
-
-Industrie
 
 Concessions provisoires
 
-1 Les
+1 Les kursaals titulaires d’une autorisation cantonale d’exploitation du jeu de la
 
-kursaals titulaires d’une autorisation cantonale d’exploitation du jeu de la
 boule dûment approuvée par le Conseil fédéral sont mis au bénéfice d’une concession provisoire de type B leur permettant de poursuivre l’exploitation des jeux qu’ils
 offraient auparavant. Cette concession ne crée aucun droit acquis.
-2 Les kursaals mentionnés à l’al. 1 qui désirent poursuivre leur exploitation sont te-
+2 Les kursaals mentionnés à l’al. 1 qui désirent poursuivre leur exploitation sont
 
-nus de déposer une demande de concession B dans le délai d’un an à compter de
+tenus de déposer une demande de concession B dans le délai d’un an à compter de
 l’entrée en vigueur de la présente loi. Leur concession provisoire est valable jusqu’à
 ce que l’autorité ait rendu une décision relative à la demande de concession définitive.
 3 Lorsqu’aucune demande de concession de type B n’est déposée dans le délai prévu
-à l’al. 2, la concession provisoire s’éteint après un an à compter de l’entrée en vigueur de la présente loi.
 
+à l’al. 2, la concession provisoire s’éteint après un an à compter de l’entrée en
+vigueur de la présente loi.
 Art. 62
 
 Référendum et entrée en vigueur
@@ -1095,71 +1121,75 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er avril 20009
-Art. 46 et 47: 1er mai 199910
+Date de l’entrée en vigueur: 1er avril 200012
+Art. 46 et 47: 1er mai 199913
 
-9
-10
+12
+13
 
 16
 
 ACF du 23 fév. 2000 (RO 2000 692)
 ACF du 28 avril 1999 (non publié).
 
-Loi sur les maisons de jeu
-
 935.52
+
+Loi sur les maisons de jeu
 
 Annexe
 
 Abrogation et modification du droit en vigueur
 Abrogation du droit en vigueur
-La loi fédérale du 5 octobre 1929 sur les maisons de jeu11 et l’ordonnance du
-1er mars 1929 concernant l’exploitation des jeux dans les kursaals12 sont abrogées.
+La loi fédérale du 5 octobre 1929 sur les maisons de jeu14 et l’ordonnance du
+1er mars 1929 concernant l’exploitation des jeux dans les kursaals15 sont abrogées.
 
 Modification du droit en vigueur
-1. La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants13 est
-modifiée comme suit:
+1. La loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
+survivants16 est modifiée comme suit:
 Art. 103, al. 1
 ...
-2. La loi fédérale du 14 décembre 1990 sur l’impôt fédéral14 direct est modifiée
-comme suit:
+
+2. La loi fédérale du 14 décembre 1990 sur l’impôt fédéral17 direct
+est modifiée comme suit:
 Art. 24, let. i
 ...
-3. La loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts directs des
-cantons et des communes15 est modifiée comme suit:
+
+3. La loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
+directs des cantons et des communes18 est modifiée comme suit:
 Art. 7, al. 4, let. l
 ...
-4. La loi du 10 octobre 1997 sur le blanchiment d’argent16 est modifiée comme suit:
-Art. 2, al. 2, let. e
-...
 
-11
-12
-13
 14
 15
 16
+17
+18
 
 [RS 10 270]
 [RS 10 273; RO 1959 236, 1972 1615, 1977 1463]
-RS 831.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 831.10
 RS 642.11. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 642.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 955.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 
 17
 
 935.52
 
-5. Le code des obligations17 est modifié comme suit:
+4. La loi du 10 octobre 1997 sur le blanchiment d’argent19
+est modifiée comme suit:
+Art. 2, al. 2, let. e
+...
+
+5. Le code des obligations20 est modifié comme suit:
 Art. 515a
 ...
 
-17
+19
+20
 
 18
 
+RS 955.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 220. La modification mentionnée ci-dessous est insérée dans ledit code.
 
-Industrie
+Services
