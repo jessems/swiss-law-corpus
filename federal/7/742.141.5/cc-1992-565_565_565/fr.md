@@ -4,8 +4,8 @@ sr: "742.141.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/565_565_565"
 title: "Loi fédérale du 5 octobre 1990 sur les voies de raccordement ferroviaires"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20010101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/565_565_565/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-565_565_565-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ sur les voies de raccordement ferroviaires
 
 742.141.5
 
-du 5 octobre 1990 (Etat le 3 octobre 2000)
+du 5 octobre 1990 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les articles 22ter, 26 et 64 de la constitution fédérale1;2
+vu les art. 22ter, 26 et 64 de la constitution fédérale1;2
 vu le message du Conseil fédéral du 14 novembre 19883,
 arrête:
 
-Section 1:
+Section 1
 
 Dispositions générales
 
@@ -53,12 +53,13 @@ raccordé: le titulaire d’un droit réel sur une voie de raccordement;
 
 b.
 
-raccordé aval: le raccordé dont la voie de raccordement se situe entre le réseau du chemin de fer ou une voie-mère et la voie d’un raccordé amont;
+raccordé aval: le raccordé dont la voie de raccordement se situe entre le
+réseau du chemin de fer ou une voie-mère et la voie d’un raccordé amont;
 
 c.
 
-raccordé amont: le raccordé qui doit emprunter la voie de raccordement
-d’un raccordé aval pour aboutir au réseau du chemin de fer ou à une voiemère;
+raccordé amont: le raccordé qui doit emprunter la voie de raccordement d’un
+raccordé aval pour aboutir au réseau du chemin de fer ou à une voie-mère;
 
 d.
 
@@ -75,23 +76,26 @@ f.
 voies de raccordement: les voies-mères, les voies de liaison et les voies de
 chargement;
 
+g.
+
+voies-mères: les voies qui desservent plusieurs voies de liaison à partir du
+réseau du chemin de fer;
+
 RO 1992 565
 1
 [RS 1 3; RO 1969 1265]. Aux dispositions mentionnées correspondent actuellement les
 art. 26, 36, 87 et 122 de la cst. du 18 avril 1999 (RS 101).
 2
-Nouvelle teneur selon le ch. 19 de l'annexe à la loi du 24 mars 2000 sur les fors, en
-vigueur depuis le 1er janv. 2001 (RS 272).
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
 3
 FF 1988 III 1374
 
 1
 
+742.141.5
+
 Chemins de fer
-
-g.
-
-voies-mères: les voies qui desservent plusieurs voies de liaison à partir du réseau du chemin de fer;
 
 h.
 
@@ -118,7 +122,8 @@ Art. 3
 Obligation de consentir au raccordement
 
 Lorsqu’un besoin est établi, le chemin de fer est tenu de consentir à un raccordement
-à son réseau à condition que cela n’entrave pas l’exploitation et la sécurité du chemin de fer, ni ne compromet son extension future, et lorsqu’un besoin est établi. Le
+à son réseau à condition que cela n’entrave pas l’exploitation et la sécurité du chemin
+de fer, ni ne compromet son extension future, et lorsqu’un besoin est établi. Le
 raccordement sera consenti à des conditions qui soient proportionnées.
 Art. 4
 
@@ -130,13 +135,14 @@ de personnes différentes.
 2 Le droit d’établir une voie de raccordement et d’en utiliser une peut être inscrit
 
 comme servitude au registre foncier.
-3 Si le droit d’établir ou d’utiliser une voie de raccordement est constitué en ser-
+3 Si le droit d’établir ou d’utiliser une voie de raccordement est constitué en servitude
 
-vitude et que le propriétaire grevé n’est pas lui-même raccordé, le titulaire de la servitude est présumé être le propriétaire de la voie de raccordement.
+et que le propriétaire grevé n’est pas lui-même raccordé, le titulaire de la servitude
+est présumé être le propriétaire de la voie de raccordement.
 4 Lorsque plusieurs personnes sont propriétaires d’une voie de raccordement, elles le
 
-sont en tant que co-propriétaires à parts égales, à moins de convention ou de décision judiciaire contraires, et sous réserve des cas de propriété commune en vertu de
-la loi.
+sont en tant que co-propriétaires à parts égales, à moins de convention ou de décision
+judiciaire contraires, et sous réserve des cas de propriété commune en vertu de la loi.
 Art. 5
 
 Desserte
@@ -147,7 +153,7 @@ mesures d’aménagement du territoire, que les zones industrielles et artisanal
 desservies par des voies de raccordement.
 2 Si le plan d’affectation existant doit être complété à cette fin, l’autorité cantonale
 chargée d’établir les zones réservées (art. 27 de la LF du 22 juin 1979 sur
-l’aménagement du territoire4 arrête le tracé des voies de raccordement.
+l’aménagement du territoire4) arrête le tracé des voies de raccordement.
 
 4
 
@@ -157,7 +163,9 @@ RS 700
 
 Voies de raccordement ferroviaires – LF
 
-Section 2:
+742.141.5
+
+Section 2
 Rapports entre le chemin de fer, les raccordés et les co-utilisateurs
 Art. 6
 
@@ -174,8 +182,8 @@ point de raccordement, du point de remise et des équipements importants. Le pla
 doit en outre contenir les informations nécessaires sur le régime de propriété et sur
 les droits réels ou personnels en rapport avec la voie.
 3 Le chemin de fer remet au raccordé les prescriptions d’exploitation et de sécurité
-nécessaires au plus tard au moment de la signature du contrat.
 
+nécessaires au plus tard au moment de la signature du contrat.
 Art. 7
 
 Contrat entre le chemin de fer et les co-utilisateurs
@@ -223,9 +231,12 @@ amont et à l’utilisation de sa voie de raccordement par le chemin de fer et d
 
 3
 
+742.141.5
+
 Chemins de fer
 
 2 Si les circonstances le justifient et que l’on peut raisonnablement l’exiger, les voies
+
 de raccordement doivent être construites de manière telle que des raccordements
 amont restent possibles.
 3 Le raccordé aval doit adapter sa voie de raccordement pour permettre le passage du
@@ -250,12 +261,12 @@ de l’adaptation et de l’aménagement d’installations du chemin de fer qui 
 exigés par la construction, l’aménagement et l’exploitation de la voie de raccordement; le chemin de fer participe à la couverture de ces frais pour autant
 qu’il tire avantage de ces travaux.
 
-2 La Confédération peut participer à la couverture des frais de construction
+2 La Confédération peut participer à la couverture des frais de construction con-
 
-conformément aux articles 18 et 19 de la loi fédérale du 22 mars 19855 concernant
+formément aux art. 18 et 19 de la loi fédérale du 22 mars 19855 concernant
 l’utilisation du produit des droits d’entrée sur les carburants.
 
-Section 3:
+Section 3
 
 Construction et exploitation
 
@@ -288,6 +299,8 @@ Voies de raccordement ferroviaires – LF
 
 Art. 13
 
+742.141.5
+
 Croisement d’une voie de raccordement avec des routes et d’autres
 installations
 
@@ -310,9 +323,9 @@ d’exploitation; au besoin, il exige des adaptations ou des mesures complément
 
 utilisateurs en matière d’exploitation. Il contrôle à intervalles réguliers si ce personnel respecte les prescriptions d’exploitation et de sécurité ferroviaires.
 4 Lorsqu’un raccordé compromet ou lèse en matière d’exploitation et de sécurité les
+
 intérêts du chemin de fer, d’un autre raccordé ou d’un co-utilisateur, l’autorité de
 surveillance ordonne les mesures nécessaires.
-
 Art. 15
 
 Adaptation et enlèvement d’installations de raccordement
@@ -335,15 +348,16 @@ la voie de raccordement n’est plus exploitée depuis cinq ans et ne paraît pa
 devoir l’être à nouveau dans un proche avenir.
 
 2 Le raccordé participe à la couverture des frais pour autant qu’il tire avantage des
+
 mesures prises par le chemin de fer.
 
-Section 4:
+Section 4
 
 Expropriation
 
 Art. 16
 1 L’exercice du droit d’expropriation (art. 1er de la LF du du 20 juin 1930 sur
-l’expropriation7 pour les voies de raccordement découle de l’approbation du plan
+l’expropriation7) pour les voies de raccordement découle de l’approbation du plan
 d’affectation (art. 5).
 
 7
@@ -352,17 +366,19 @@ RS 711
 
 5
 
+742.141.5
+
 Chemins de fer
 
 2 Le droit d’expropriation est exercé par la collectivité chargée d’établir le plan
+
 d’affectation. Celle-ci peut céder son droit d’expropriation à un raccordé, moyennant
 une déclaration écrite.
 3 La procédure d’expropriation se limite au traitement des prétentions communiquées
-
-(art. 30, 1er al., let. c, de la LF sur l’expropriation). Les oppositions à l’expropriation
+(art. 30, al. 1, let. c, de la LF sur l’expropriation). Les oppositions à l’expropriation
 sont exclues, de même que les demandes qui tendent à une modification des plans.
 
-Section 5:
+Section 5
 
 Procédure
 
@@ -373,15 +389,14 @@ Autorité de surveillance
 1 Les Chemins de fer fédéraux suisses sont l’autorité de surveillance pour les voies
 
 de raccordement à leur réseau. Pour toutes les autres voies de raccordement, la surveillance est exercée par l’Office fédéral des transports.
-2 Si les Chemins de fer fédéraux ne peuvent
-
-s’entendre avec les tiers intéressés,
+2 Si les Chemins de fer fédéraux ne peuvent s’entendre avec les tiers intéressés,
 
 l’Office fédéral des transports tranche.
 3 L’autorité de surveillance peut exiger, en tout temps, que des modifications ou des
+
 adaptations soient apportées au contrat, aux plans ou aux prescriptions de service.8
-Elle peut contrôler, en tout temps, la construction, l’exploitation et la maintenance
-de la voie de raccordement et ordonner les mesures nécessaires.
+Elle peut contrôler, en tout temps, la construction, l’exploitation et la maintenance de
+la voie de raccordement et ordonner les mesures nécessaires.
 4 Le chemin de fer et le raccordé doivent mettre gratuitement à la disposition de
 
 l’autorité de surveillance le personnel et le matériel nécessaires, et lui fournir tout
@@ -395,15 +410,15 @@ Approbation des plans et des prescriptions de service
 satisfaire aux exigences de la loi fédérale du 20 décembre 19579 sur les chemins de
 fer et avoir obtenu l’approbation de l’autorité de surveillance.
 2 Les prescriptions de service relatives aux voies de raccordement sont soumises à
-l’autorité de surveillance.10
 
+l’autorité de surveillance.10
 Art. 19
 
 Rapport avec la procédure cantonale d’autorisation de construire
 
 1 Aucune autorisation de construire cantonale n’est nécessaire pour établir une voie
 
-de raccordement dès que le plan d’affectation visé à l’article 5 est passé en force.
+de raccordement dès que le plan d’affectation visé à l’art. 5 est passé en force.
 
 8
 
@@ -413,18 +428,20 @@ de raccordement dès que le plan d’affectation visé à l’article 5 est pass
 6
 
 Nouvelle teneur selon le ch. I 13 dela LF du 24 mars 1995 sur les mesures
-d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365; FF 1995
-I 85).
+d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365;
+FF 1995 I 85).
 RS 742.101
 Nouvelle teneur selon le ch. I 13 dela LF du 24 mars 1995 sur les mesures
-d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365; FF 1995
-I 85).
+d’assainissement 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 3517 5365;
+FF 1995 I 85).
 
 Voies de raccordement ferroviaires – LF
 
-2 La procédure d’autorisation de construire prévue à l’article 18a de la loi fédérale
+742.141.5
 
-du 20 décembre 195711 sur les chemins de fer est réservée.
+2 La procédure d’autorisation de construire prévue à l’art. 18a de la loi fédérale du
+20 décembre 195711 sur les chemins de fer est réservée.
+
 Art. 20
 
 Autorisation d’exploiter
@@ -462,15 +479,14 @@ e.
 l’adaptation et l’enlèvement de la voie de raccordement.
 
 2 La procédure est régie par les dispositions générales de la procédure fédérale.
+3 Sauf dispositions contraires de la présente loi, la procédure d’expropriation est
 
-3 Sauf dispositions contraires de la présente loi, la procédure d’expropriation est régie par les dispositions de la loi fédérale du 20 juin 1930 sur l’expropriation13. Si
-l’approbation du plan d’affectation entraîne des oppositions contre l’expropriation,
-la décision est sujette à un recours de droit administratif devant le Tribunal fédéral.
+régie par les dispositions de la loi fédérale du 20 juin 1930 sur l’expropriation13. ...14
 4 Le juge civil tranche les litiges entre le chemin de fer, les raccordés et les co-
 
-utilisateurs.14
+utilisateurs.15
 
-Section 6:
+Section 6
 
 Dispositions finales et transitoires
 
@@ -484,41 +500,45 @@ Le Conseil fédéral est chargé de l’exécution.
 12
 13
 14
+15
 
 RS 742.101
 RS 742.101
 RS 711
-Nouvelle teneur selon le ch. 19 de l'annexe à la loi du 24 mars 2000 sur les fors, en
-vigueur depuis le 1er janv. 2001 (RS 272).
+Phrase abrogée par le ch. 76 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 19 de l’annexe à la loi du 24 mars 2000 sur les fors,
+en vigueur depuis le 1er janv. 2001 (RS 272).
 
 7
 
-Chemins de fer
-
+742.141.5
 Art. 23
+
+Chemins de fer
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 décembre 187415 concernant les questions de droit relatives
-aux voies de raccordement entre le réseau des chemins de fer suisses et des établissements industriels est abrogée.
+La loi fédérale du 19 décembre 187416 concernant les questions de droit relatives aux
+voies de raccordement entre le réseau des chemins de fer suisses et des établissements industriels est abrogée.
 Art. 24
 
 Disposition transitoire
 
-Les contrats existants qui ont trait à des questions de droit relatives aux voies de raccordement doivent être adaptés dans les cinq ans qui suivent l’entrée en vigueur de la
-présente loi.
+Les contrats existants qui ont trait à des questions de droit relatives aux voies de
+raccordement doivent être adaptés dans les cinq ans qui suivent l’entrée en vigueur
+de la présente loi.
 Art. 25
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
-
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199216
+Date de l’entrée en vigueur: 15 mars 199217
 
-15
 16
+17
 
 8
 
