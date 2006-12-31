@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/97043/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/97044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 -1-
 
 Gesetz
-betreffend die Besoldung der Beamten und
-Angestellten des Staates Wallis
+betreffend die Besoldung der Beamten und Angestellten des Staates Wallis
 vom 12. November 1982
+______________________________________________________________
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 41, Ziffer 4 und 42 der Kantonsverfassung;
@@ -38,7 +38,7 @@ Der Beamte hat Anspruch auf eine Besoldung. Diese wird, ausgenommen
 der dreizehnte Monatslohn, am Monatsende ausbezahlt und setzt sich zusammen aus:
 1. Grundbesoldung
 2. Individuelle Erhöhung aufgrund der Leistung
-3. Dreizehnter Monatslohn
+3. Dreizehnter M onatslohn
 4. Leistungsprämie
 5. Familienzulagen
 6. Spesenentschädigung und andere Zulagen.
@@ -263,12 +263,8 @@ Besoldungsabzüge
 Das Finanzdepartement verfügt nach Anhören des betreffenden Beamten die
 gebotenen Besoldungsabzüge, sofern dieser den Vorschriften betreffend das
 Melden der Ferien, des Aussendienstes, der Krankheit oder des Militärdienstes nicht nachkommt.
-Art. 17
-Besoldungsanspruch für Rentenbezüger bei Stellvertretung
-Der Bezüger einer Rente der Vorsorgekasse für das Personal des Staates Wallis, der zu einer Stellvertretung herangezogen wird, hat Anspruch auf die der
-betreffenden Funktion entsprechenden Besoldung.
-Vorbehalten bleiben die Bestimmungen der Vorsorgekasse für das Personal
-des Staates Wallis.
+Art. 175
+Aufgehoben
 Art. 18
 Beginn und Ende des Besoldungsanspruchs
 Der Anspruch auf Besoldung beginnt mit dem Tag des Dienstantritts und endet mit dem Tag der Auflösung des Dienstverhältnisses.
@@ -288,12 +284,12 @@ Die Lohnbestandteile mit Ausnahme der Familienzulagen und der Entschädigungen w
 der Konsumentenpreise des vorherigen Monats Dezember der Teuerung angepasst.
 2
 Sofern es die Finanzlage des Staates erfordert, kann der Staatsrat beschliessen, die Teuerungszulage ausnahmsweise ganz oder teilweise nicht auszubezahlen.
-
-172.4
--73
-
+3
 Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation des Staates ohne Kompensation ganz oder teilweise nachgeholt
 werden.
+
+172.4
+-7-
 
 3. Kapitel: Sozialzulagen
 Art. 204
@@ -334,15 +330,15 @@ der aufgrund seiner Tätigkeit zu solchen Diensten verpflichtet werden kann.
 2
 Zulagen werden jedoch nur unter Voraussetzung gewährt, dass die besonderen Umstände wie Erschwernisse und Belastungen von vorübergehender Natur nicht in der Grundbesoldung bereits berücksichtigt sind.
 
-172.4
--8-
-
 5. Kapitel: Arbeitszeit
 Art. 27
 Arbeitszeit
 Die wöchentliche Arbeitszeit beträgt 43¾ Stunden. Der Staatsrat ist befugt,
 diese Arbeitszeit bis auf 42 Stunden pro Woche herabzusetzen, insoweit es die
-allgemeine Wirtschaftslage und die kantonalen Finanzen erlauben, sowie unter Vorbehalt der Bewilligung der entsprechenden Kredite durch den Grossen
+allgemeine Wirtschaftslage und die kantonalen Finanzen erlauben, sowie un-
+
+172.4
+-8ter Vorbehalt der Bewilligung der entsprechenden Kredite durch den Grossen
 Rat, für die hieraus resultierenden Personaleinheiten.
 Art. 27bis4 Herabsetzung des Beschäftigungsgrades
 1
@@ -381,10 +377,7 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden alle diesem widersprechenden
 kantonalen Bestimmungen aufgehoben, insbesondere jene des Reglementes
-vom 19. April 1968 betreffend das Dienstverhältnis der Beamten, Angestellten und Arbeiter des Staates Wallis, mit all seinen Änderungen und Ausfüh-
-
-172.4
--9rungsbestimmungen, sowie das Reglement vom 19. Mai 1976 betreffend die
+vom 19. April 1968 betreffend das Dienstverhältnis der Beamten, Angestellten und Arbeiter des Staates Wallis, mit all seinen Änderungen und Ausführungsbestimmungen, sowie das Reglement vom 19. Mai 1976 betreffend die
 Besoldung der Beamten.
 2
 Das Gesetz vom 11. Mai 1983 betreffend das Dienstverhältnis der Beamten
@@ -392,7 +385,9 @@ und Angestellten des Staates Wallis wird wie folgt abgeändert:
 Art. 9
 Die wöchentliche Arbeitszeit wird durch das Gesetz festgelegt. Der Beamte
 hat die im Anstellungsbeschluss festgesetzte Arbeitszeit einzuhalten.
-Art. 23 Abs. 2
+
+172.4
+-9Art. 23 Abs. 2
 Das Gesetz bestimmt das Minimum und das Maximum der Grundbesoldung
 im Rahmen einer Besoldungstabelle und erlässt die Bestimmungen betreffend
 die personenbezogenen Lohnbestandteile sowie der Familien-, Teuerungsund anderen Zulagen.
@@ -411,7 +406,6 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den
 12. November 1982.
 Der Präsident des Grossen Rates: A. Arlettaz
 Die Schriftführer: A. Burrin, P. Amherd
-
 Titel und Änderungen
 G betreffend die Besoldung der Beamten und
 Angestellten des Staates Wallis vom 12. Nove mber 1982
@@ -427,6 +421,8 @@ Angestellten des Staates Wallis vom 12. Nove mber 1982
 Änderung vom 20. Juni 1995: n.W.: Art. 1 bis 3, 8,
 9, 10, 21, 29, 30, 32; n.: Art. 7bis, 18bis, 19bis,
 27bis, 30bis; a.: Art. 4, 9bis, 20, 22 bis 24
+5
+Änderung vom 12. Oktober 2006: a.: Art. 17
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Publikation
@@ -442,17 +438,14 @@ GS/VS 1988, 103
 1.1.1989
 
 GS/VS 1990, 58
-GS/VS 1993, 38
 
 1.9.1990
-1.1.1994
 
-GS/VS 1995, 36
+GS/VS 1993, 38 1.1.1994
+GS/VS 1995, 36 1.1.19961.1.1999
+Abl. Nr. 43/2006
 
-1.1.19961.1.1999
-
-172.4
-- 10 Beilage 1
+Beilage 1
 Besoldungstabelle der kantonalen Verwaltung
 Jahresbesoldung Index 118,4 Punkte (Stand am 1.1.1990)
 Klassen Minimum Maximum
@@ -462,88 +455,103 @@ Klassen Minimum Maximum
 92 528.– 129 539.–
 1c
 90 715.– 127 001.–
-1d
-88 936.– 124 510.–
+
+1.1.2007
+
+172.4
+- 10 1d
 1
-87 192.– 122 069.–
 2
-84 324.– 118 054.–
 3
-81 551.– 114 171.–
 4
-78 871.– 110 419.–
 5
-76 277.– 106 788.–
 6
-73 769.– 103 277.–
 7
-71 343.–
-99 880.–
 8
-68 998.–
-96 597.–
 9
-66 729.–
-93 421.–
 10
-63 611.–
-89 055.–
 10,5
-62 125.–
-86 975.–
 11
-60 640.–
-84 896.–
 12
-57 808.–
-80 931.–
 12,5
-56 457.–
-79 040.–
 13
-55 107.–
-77 150.–
 13,5
-53 820.–
-75 348.–
 14
-52 533.–
-73 546.–
 15
-50 079.–
-70 111.–
 16
-47 739.–
-66 835.–
 17
-45 510.–
-63 714.–
 18
-43 384.–
-60 738.–
 19
-41 357.–
-57 900.–
 20
-39 425.–
-55 195.–
 21
-37 584.–
-52 618.–
 22
-35 828.–
-50 159.–
 23
-34 154.–
-47 816.–
 24
-32 559.–
-45 583.–
 25
-31 039.–
-43 455.–
 26
-29 5089.– 41 425.–
+
+88 936.–
+87 192.–
+84 324.–
+81 551.–
+78 871.–
+76 277.–
+73 769.–
+71 343.–
+68 998.–
+66 729.–
+63 611.–
+62 125.–
+60 640.–
+57 808.–
+56 457.–
+55 107.–
+53 820.–
+52 533.–
+50 079.–
+47 739.–
+45 510.–
+43 384.–
+41 357.–
+39 425.–
+37 584.–
+35 828.–
+34 154.–
+32 559.–
+31 039.–
+29 5089.–
+
+124 510.–
+122 069.–
+118 054.–
+114 171.–
+110 419.–
+106 788.–
+103 277.–
+99 880.–
+96 597.–
+93 421.–
+89 055.–
+86 975.–
+84 896.–
+80 931.–
+79 040.–
+77 150.–
+75 348.–
+73 546.–
+70 111.–
+66 835.–
+63 714.–
+60 738.–
+57 900.–
+55 195.–
+52 618.–
+50 159.–
+47 816.–
+45 583.–
+43 455.–
+41 425.–
+
 Beilage 2
 Familienzulagen
 Index: 135,7 Punkte (Stand am 1.1.1993)
@@ -551,8 +559,6 @@ Art. 21
 Monatliche Kinderzulage*
 – erstes und zweites Kind Fr. 200.– pro Kind
 – ab dem dritten Kind Fr. 80.– zusätzlich.
-
-172.4
-- 11 Zusätzliche monatliche Zulage für die berufliche Ausbildung Fr. 80.–
+Zusätzliche monatliche Zulage für die berufliche Ausbildung Fr. 80.–
 Geburtszulage* Fr. 1300.–.
 *Vorbehalten bleiben die periodischen Anpassungen gemäss der einschlägigen kantonalen Gesetzgebung.
