@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/61079/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/61081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11554"
 format: "pdf"
 ---
@@ -542,7 +542,10 @@ Die Leistung der Abgabe berechtigt nicht zur weiteren Verletzung der Gewässersc
 
 Die Abgaben sind zweckgebunden für den Gewässerschutz zu verwenden.
 
-§ 34a 10 Pfandrecht
+§ 34a 10
+
+Pfandrecht
+
 Für die Abgaben und Gebühren gemäss den §§ 31 ff. besteht an den betreffenden Grundstücken ein den
 übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar
 für die Baukostenbeiträge für die Dauer von zehn Jahren und für jährlich wiederkehrende Gebühren für die
@@ -581,7 +584,7 @@ Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantona
 
 Strafen
 
-Mit Haft oder Busse bis zu 20000 Franken wird bestraft, wer
+Mit Busse bis zu 20000 Franken wird bestraft, wer 12a
 
 a.
 
@@ -676,3 +679,100 @@ Luzern, 27. Januar 1997
 Im Namen des Grossen Rates
 Der Präsident: Josef Wermelinger
 Der Staatsschreiber: Viktor Baumeler
+
+* K 1997 294 und G 1997 297; Abkürzung EGGSchG
+1 SR 814.20
+2 GR 1996 404
+3 SR 814.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+4 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+5 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+6 Aufgehoben durch Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+7 SRL Nr. 200
+8 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
+2001 1).
+9 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+10 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
+2001 1).
+11 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G
+2001 1).
+12 SRL Nr. 730
+12a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G
+2006 277).
+13 SRL Nr. 40
+14 G XVIII 455 (SRL Nr. 702 alt)
+15 Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz zum Bundesgesetz über den
+Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben,
+der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die
+Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+16 SRL Nr. 200
+17 SRL Nr. 700a
+18 SRL Nr. 769
+19 SRL Nr. 760
+20 SRL Nr. 770
+21 G XVIII 455 (SRL Nr. 702)
+22 Die Referendumsfrist lief am 2. April 1997 unbenützt ab (K 1997 1081).
+23 Der Regierungsrat hat am 23. September 1997 beschlossen, das Gesetz auf den 1. Januar 1998 in Kraft zu setzen (K 1997 2613).
+
+Tabelle der Änderungen des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (G 1997 297)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+1.
+
+EG zum Schwei- 20. 11. 00
+zerischen Zivilgesetzbuch
+Wassernutzungs- 20. 1. 03
+und Wasserversorgungsgesetz
+Strafprozess11. 9. 06
+ordnung, Änderung
+
+2.
+
+3.
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+K 2000 2916
+
+G 2001 1
+
+§§ 18, 36
+§ 34a
+
+geändert
+eingefügt
+
+K 2003 177
+
+G 2003 163
+
+§8
+§§ 5, 7, 25
+
+aufgehoben
+geändert
+
+K 2006 2147
+
+G 2006 277
+
+§ 38
+
+geändert
+
+1
