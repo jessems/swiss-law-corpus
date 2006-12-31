@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/42/287_307_409"
 title: "Loi fédérale du 1<sup>er</sup> octobre 1925 sur les douanes (LD)"
 short: "LD"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20050801-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/287_307_409/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-287_307_409-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ sur les douanes
 
 631.0
 
-du 1er octobre 1925 (Etat le 7 juin 2005)
+du 1er octobre 1925 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 28 à 30 et 34ter de la constitution1;2
+vu les art. 28 à 30 et 34ter de la constitution1,2
 vu le message du Conseil fédéral du 4 janvier 19243,
 arrête:
 
@@ -49,7 +49,7 @@ réservé.
 RO 42 307 et RS 6 469
 1
 [RS 1 3; RO 1958 800, 1962 1858]. Aux dispositions mentionnées correspondent
-actuellement les art. 101 et 133 de la constitution du 18 avril 1999 (RS 101).
+actuellement les art. 101 et 133 de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. VI 6 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
@@ -137,9 +137,9 @@ ainsi que des autres prescriptions fédérales qui exigent le concours de l’Ad
 
 2 Le Conseil fédéral édicte les prescriptions concernant les documents d’origine des
 
-marchandises et les dispositions pénales; il lui est loisible de prévoir des peines
+marchandises et les dispositions pénales6; il lui est loisible de prévoir des peines
 d’emprisonnement pour réprimer la falsification des certificats d’origine et les autres
-infractions semblables.6
+infractions semblables.7
 
 2. Dérogations
 Art. 8
@@ -155,8 +155,13 @@ douanes (abonnement douanier).
 5
 6
 
+7
+
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 
@@ -180,7 +185,7 @@ personnes.
 
 interdits, les personnes atteintes de maladies mentales et les faibles d’esprit placés
 sous son autorité.
-4 ...7
+4 ...8
 
 IV. Assujettissement aux droits de douane
 1. Définition
@@ -203,7 +208,7 @@ sement est reporté au moment où elle a passé la frontière. Lorsque la date d
 ne peut pas être établie avec certitude, la marchandise est réputée avoir franchi la
 ligne des douanes le jour où la contravention a été constatée.
 
-7
+8
 
 4
 
@@ -215,7 +220,7 @@ Loi fédérale sur les douanes
 
 3. Assujettissement conditionnel
 Art. 12
-L’assujettissement aux droits de douane s’applique également aux marchandise
+L’assujettissement aux droits de douane s’applique également aux marchandises
 munies d’un acquit-à-caution ou d’un passavant. L’obligation d’acquitter les droits
 de douane et les droits de monopole cesse toutefois de déployer ses effets lorsque
 l’acquit-à-caution ou le passavant est déchargé dans les conditions prescrites par la
@@ -242,14 +247,14 @@ Sont admis en franchise des droits d’entrée, sous réserve de l’art. 19 et 
 1.
 
 les marchandises ou quantités de marchandises désignées comme exemptes
-de droits dans la loi fédérale du 10 octobre 1902 sur le tarif des douanes8,
+de droits dans la loi fédérale du 10 octobre 1902 sur le tarif des douanes9,
 dans les tarifs des douanes ou dans les traités internationaux;
 
-2.9 les marchandises en petites quantités, d’une valeur minime ou dont le montant des droits de douane est insignifiant;
+2.10 les marchandises en petites quantités, d’une valeur minime ou dont le montant des droits de douane est insignifiant;
 3.
 
-8
 9
+10
 
 les monnaies ayant cours légal en Suisse, le papier-monnaie, les papiersvaleurs, les documents écrits de tout genre; les manuscrits et les épreuves
 d’imprimerie; les billets d’entreprises étrangères de transports publics;
@@ -265,10 +270,10 @@ suisses, en vigueur depuis le 1er janv. 1960 [RO 1959 1397].
 
 Régime général
 
-4.10 les marchandises destinées à l’usage officiel des missions diplomatiques, des
+4.11 les marchandises destinées à l’usage officiel des missions diplomatiques, des
 postes consulaires et des missions spéciales, des organisations intergouvernementales et des bureaux internationaux établis en Suisse et avec lesquels un accord a été passé, ou des missions permanentes auprès de telles
 organisations;
-5.11 les marchandises destinées à l’usage personnel de chefs d’Etats étrangers en
+5.12 les marchandises destinées à l’usage personnel de chefs d’Etats étrangers en
 séjour en Suisse et, en tant qu’ils ne sont pas citoyens suisses, de représentants diplomatiques, fonctionnaires consulaires, représentants de l’Etat
 d’envoi en mission spéciale et membres du personnel diplomatique d’une
 telle mission, fonctionnaires dirigeants et fonctionnaires supérieurs des
@@ -291,18 +296,18 @@ les limites fixées par les règlements;
 
 les outils, ustensiles et instruments usagés que des artisans ou artistes domiciliés à l’étranger emportent avec eux pour l’exercice de leur profession pendant un séjour temporaire en Suisse et qui demeurent en leur possession;
 
-8.12 les objets usagés (effets de déménagement) que l’immigrant importe pour
+8.13 les objets usagés (effets de déménagement) que l’immigrant importe pour
 continuer de les utiliser personnellement;
-9.13 les trousseaux et cadeaux de mariage destinés à un usage durable dans le
+9.14 les trousseaux et cadeaux de mariage destinés à un usage durable dans le
 ménage, importés par des personnes qui, en raison de leur mariage, transfèrent leur domicile en Suisse, à la condition que le conjoint y soit domicilié
 ou y séjourne en permanence. Le Conseil fédéral peut aussi accorder
 l’importation en franchise pour le mobilier de couples dont le mariage a eu
 lieu peu avant le transfert de domicile;
 
-10
 11
 12
 13
+14
 
 6
 
@@ -319,10 +324,10 @@ Loi fédérale sur les douanes
 
 631.0
 
-10.14 les objets usagés qui sont échus aux héritiers légaux ou institués et aux légataires d’une personne dont le dernier domicile était à l’étranger, à la condition que les bénéficiaires soient domiciliés en Suisse. Le Conseil fédéral peut
+10.15 les objets usagés qui sont échus aux héritiers légaux ou institués et aux légataires d’une personne dont le dernier domicile était à l’étranger, à la condition que les bénéficiaires soient domiciliés en Suisse. Le Conseil fédéral peut
 accorder la franchise également pour des objets qu’une personne cède de son
 vivant à un héritier à titre d’avancement d’hoirie;
-11.15 les objets provenant de l’étranger, donnés à des indigents ou des victimes de
+11.16 les objets provenant de l’étranger, donnés à des indigents ou des victimes de
 catastrophes, ou à des institutions de bienfaisance en faveur de telles personnes; les véhicules à moteur pour invalides qui en ont besoin par suite de
 leur infirmité;
 12. les cercueils contenant des cadavres et les urnes contenant les cendres de
@@ -330,7 +335,7 @@ cadavres incinérés, y compris les ornements funéraires, ainsi que les couronn
 en Suisse;
 13. les échantillons sans valeur marchande (à l’exception des comestibles, boissons et tabacs); les cartes d’échantillons et les échantillons en coupons ou
 spécimens sans valeur;
-14.16 les objets d’art et de collection destinés à des expositions ouvertes au public
+14.17 les objets d’art et de collection destinés à des expositions ouvertes au public
 ou à être exposés en public, les objets destinés à l’enseignement et à la
 recherche dans les établissements d’instruction publics ou d’utilité publique,
 les instruments et appareils destinés à l’examen et au traitement des patients
@@ -350,9 +355,9 @@ l’étranger et qui sont retournés vides à l’expéditeur;
 par les habitants de la zone limitrophe suisse pour cultiver des biens-fonds
 dans la zone limitrophe étrangère;
 
-14
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
@@ -392,7 +397,7 @@ Sous réserve de l’art. 19 et des mesures de contrôle prévues pour les passa
 moyennant observation des conditions prescrites, la franchise des droits d’entrée et
 des droits de monopole est accordée pour:
 
-17
+18
 
 8
 
@@ -407,7 +412,7 @@ les animaux de bât et de selle sortis de la circulation intérieure libre, les 
 du mécanisme et les pièces de rechange nécessaires, qui ont transporté des
 personnes ou des marchandises de l’autre côté de la frontière et rentrent en
 Suisse. Des facilités plus étendues pourront être accordées par le règlement
-d’exécution17.
+d’exécution18.
 
 3.
 
@@ -439,7 +444,7 @@ les autres marchandises qui, conformément à l’art. 47, sont importées pour
 usage temporaire en Suisse ou après usage temporaire à l’étranger.
 
 6. Marchandises bénéficiant d’allégements
-Art. 1618
+Art. 1619
 
 a. Marchandises en retour
 
@@ -461,7 +466,7 @@ le droit d’entrée peut, aux mêmes conditions, être remboursé intégralemen
 partiellement.
 4 Les règlements édicteront les prescriptions de détail.
 
-Art. 1719
+Art. 1720
 
 b. Trafic de perfectionnement et de réparation
 
@@ -475,8 +480,8 @@ ou de réparation.
 des marchandises importées lorsque des marchandises suisses en même quantité, de
 même qualité et dans le même état sont exportées en tant que produits ouvrés ou
 transformés.
-18
 19
+20
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
@@ -524,10 +529,10 @@ Si l’application des facilités prévues aux art. 14 à 18 donne lieu à des a
 Etat étranger n’use pas de réciprocité, le Conseil fédéral peut les restreindre à titre
 temporaire ou définitif, ou les abroger.
 
-8. ...
-Art. 2020
+8.21 ...
+Art. 20
 
-20
+21
 
 10
 
@@ -545,7 +550,7 @@ a. Tarif des douanes
 
 1 Les droits de douane applicables à l’entrée et à la sortie sont déterminés par le tarif
 
-des douanes21.
+des douanes22.
 2 Sauf disposition contraire du tarif, la perception des droits est régie par les taux et
 
 les bases de calcul en vigueur le jour où commence l’assujettissement aux droits de
@@ -557,8 +562,8 @@ b. Classement
 1 Les marchandises non dénommées au tarif sont assimilées par le Conseil fédéral,
 
 d’office ou sur demande, aux articles les plus analogues du tarif. Le Conseil fédéral
-ne peut pas déléguer cette compétence. La commission des recours est liée par les
-décisions du Conseil fédéral.
+ne peut pas déléguer cette compétence. Le Tribunal administratif fédéral est lié par
+les décisions du Conseil fédéral.23
 2 Les assimilations doivent être publiées.
 3 La Direction générale des douanes a le droit, sans préjudice des assimilations pro-
 
@@ -588,13 +593,13 @@ vérification douanière.
 colis ne peut pas être ouvert ou que le déclarant s’y oppose, la marchandise peut être
 taxée au taux le plus élevé, à moins que le bureau de douane ne refuse purement et
 simplement le mode de dédouanement demandé.
-3 Si la demande de dédouanement désigne la marchandise d’une manière insuffisante
 
-ou équivoque, la marchandise peut être taxée au taux le plus élevé que comporte sa
-nature. L’art. 34, al. 3, demeure réservé.
-21
+22
+23
 
 RS 632.10 annexe
+Nouvelle teneur de la phrase selon le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 11
 
@@ -602,6 +607,10 @@ RS 632.10 annexe
 
 Régime général
 
+3 Si la demande de dédouanement désigne la marchandise d’une manière insuffisante
+
+ou équivoque, la marchandise peut être taxée au taux le plus élevé que comporte sa
+nature. L’art. 34, al. 3, demeure réservé.
 4 Si des marchandises de nature différente, passibles de droits différents, sont embal-
 
 lées dans un seul et même colis, et si les indications sur la proportion de chacune
@@ -640,7 +649,7 @@ b. Pour l’exécution d’autres prescriptions
 vues par ces dernières.
 2 Toutes les marchandises qui franchissent la ligne des douanes sont passibles du
 
-droit de statistique prévu par la loi fédérale du 10 octobre 1902 sur le tarif des douanes22.
+droit de statistique prévu par la loi fédérale du 10 octobre 1902 sur le tarif des douanes24.
 
 VI. Police de la frontière
 Art. 27
@@ -652,10 +661,7 @@ frontière et à l’intérieur du pays.
 
 des douanes. Dans les endroits où le territoire suisse borde une eau frontière, il est
 interdit, sauf autorisation du Conseil fédéral, d’élever à moins de 2 m de la rive soit
-des clôtures entravant sensiblement l’exercice de la surveillance à la frontière, soit
-des bâtiments.
-
-22
+24
 
 12
 
@@ -666,6 +672,8 @@ Loi fédérale sur les douanes
 
 631.0
 
+des clôtures entravant sensiblement l’exercice de la surveillance à la frontière, soit
+des bâtiments.
 3 Le Conseil fédéral édictera en outre des prescriptions sur les constructions édifiées
 
 à la frontière.
@@ -710,13 +718,13 @@ Régime général
 Les prescriptions concernant le trafic par chemin de fer sont applicables à
 toutes les entreprises de transport par terre qui sont au bénéfice d’une concession;
 dans le trafic postal:
-à l’expéditeur ou, s’il est en défaut, à La Poste Suisse23.
+à l’expéditeur ou, s’il est en défaut, à La Poste Suisse25.
 
 2. Annonce et présentation de la marchandise
 Art. 30
 1 Sous réserve des dérogations prévues par la présente loi ou par le règlement d’exé-
 
-cution24, la personne assujettie au contrôle est tenue, sans quitter la route douanière
+cution26, la personne assujettie au contrôle est tenue, sans quitter la route douanière
 et sans s’arrêter en chemin, de conduire au bureau de douane le plus proche et d’y
 faire placer sous contrôle, sans en modifier ni l’état ni l’emballage, toute marchandise entrée par la ligne des douanes.
 2 Le conducteur de la marchandise doit, sans attendre d’y être invité, s’arrêter aux
@@ -744,8 +752,8 @@ genre de dédouanement demandé.
 gnés pour la vérification, de les faire porter à la salle de visite et de prendre les
 mesures nécessaires pour en permettre la vérification et en assurer l’enlèvement.
 
-23
-24
+25
+26
 
 14
 
@@ -763,7 +771,7 @@ Loi fédérale sur les douanes
 tenues de justifier de leurs bonnes moeurs et de leurs aptitudes. Si le déclarant a
 cessé de jouir d’une bonne réputation ou n’a plus les aptitudes exigées, ou s’il a été
 condamné à plusieurs reprises pour des infractions douanières commises intentionnellement ou par négligence, la Direction générale des douanes décide si et pour
-quelle durée l’exercice de la profession doit lui être interdit.25
+quelle durée l’exercice de la profession doit lui être interdit.27
 
 4. Droits de la personne assujettie au contrôle
 Art. 32
@@ -785,7 +793,7 @@ Art. 33
 organes compétents pour procéder au dédouanement sont les bureaux de
 douane.
 
-2 Le règlement d’exécution26 détermine les attributions des différents bureaux et le
+2 Le règlement d’exécution28 détermine les attributions des différents bureaux et le
 
 lieu des opérations de dédouanement; il fixe les heures pendant lesquelles les
 bureaux sont tenus de faire ces opérations, ainsi que la procédure.
@@ -793,8 +801,8 @@ bureaux sont tenus de faire ces opérations, ainsi que la procédure.
 
 tionnellement, elles peuvent avoir lieu ailleurs, aux conditions qui seront déterminées par les règlements.
 
-25
-26
+27
+28
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -814,8 +822,7 @@ a. Compétence, apurement de la déclaration
 
 1 Après avoir reçu la demande de dédouanement, le bureau de douane examine s’il
 
-est compétent pour y donner suite. S’il ne s’estime pas compétent, il écarte la
-demande et il invite le requérant soit à conduire la marchandise au bureau de douane
+est compétent pour y donner suite. S’il ne s’estime pas compétent, il écarte la demande et il invite le requérant soit à conduire la marchandise au bureau de douane
 compétent le plus proche, soit à lui faire repasser la ligne des douanes, soit à renoncer à l’exportation de la marchandise.
 2 Lorsque le bureau de douane s’estime compétent, il examine si la déclaration est
 exacte et complète dans la forme et si elle concorde avec les papiers d’accompagnement.
@@ -869,18 +876,19 @@ Loi fédérale sur les douanes
 
 3bis Si, lors de la vérification, sont découverts des armes, des éléments essentiels
 d’armes, des accessoires d’armes, des munitions et des éléments de munitions (art. 4
-de la loi du 20 juin 1997 sur les armes27) sujets selon toute vraisemblance à confiscation, ces objets seront saisis provisoirement et transmis aux autorités compétentes
+de la loi du 20 juin 1997 sur les armes29) sujets selon toute vraisemblance à confiscation, ces objets seront saisis provisoirement et transmis aux autorités compétentes
 pour la poursuite pénale (art. 36 de la loi du 20 juin 1997 sur les armes). Le séquestre ne pourra être confirmé que par les autorités de poursuite pénale compétentes. Le
-recours contre les mesures prises par l’Administration des douanes est exclu.28
+recours contre les mesures prises par l’Administration des douanes est exclu.30
 4 Si, lors de la vérification, des objets sont découverts, qui comportent des représen-
 
 tations punissables de scènes pornographiques ou d’actes de violence (art. 135 et
-197, ch 3 CP29) et qui, pour cette raison, sont selon toute vraisemblance sujets au séquestre, ils seront saisis provisoirement et transmis au ministère public du canton
+197, ch. 3 CP31) et qui, pour cette raison, sont selon toute vraisemblance sujets au
+séquestre, ils seront saisis provisoirement et transmis au ministère public du canton
 dans lequel le destinataire de l’envoi a son domicile ou son siège ou au ministère
 public du for. Les films pour lesquels il existe une autorisation d’importation ne sont
 pas soumis à cette mesure provisoire. Le séquestre ne pourra être confirmé que par
 les autorités de poursuite pénale compétentes en vertu du droit cantonal de procédure. Le recours contre des mesures prises par l’Administration des douanes est
-exclu.30
+exclu.32
 5 Les personnes qui franchissent la ligne des douanes et qui sont suspectes de porter
 sur elles des marchandises prohibées ou passibles de droits peuvent être soumises à
 une visite corporelle. Un règlement du Conseil fédéral édictera les prescriptions
@@ -907,10 +915,10 @@ obligations.
 nées ont été remplies. Il ne peut auparavant être disposé des marchandises placées
 sous contrôle qu’avec l’autorisation expresse du bureau de douane.
 
-27
-28
 29
 30
+31
+32
 
 RS 514.54
 Introduit par l’art. 41 al. 2 de la loi du 20 juin 1997 sur les armes, dans le teneur du
@@ -982,26 +990,26 @@ temps que la marchandise intacte et, le cas échéant, munie de la fermeture dou
 intacte. Si l’acquit-à-caution n’est pas déchargé, les redevances garanties sont passées définitivement aux recettes. Si, pour des motifs dignes d’intérêt, l’acquit-à-caution n’a pas été déchargé lors de l’exportation de la marchandise, la décharge peut
 être autorisée après coup lorsqu’elle est demandée dans les soixante jours à compter
 de l’expiration du délai de validité de l’acquit-à-caution et que la réexportation ainsi
-que l’identité de la marchandise sont dûment établies.31
-3 Le règlement d’exécution32 précisera les conditions du dédouanement avec acquit-
+que l’identité de la marchandise sont dûment établies.33
+3 Le règlement d’exécution34 précisera les conditions du dédouanement avec acquit-
 
 à-caution.
 
 3. Trafic d’entrepôt
-Art. 4233
+Art. 4235
 
 a. Entreposage sans paiement de droits de douane
 
 1 Pour l’entreposage de marchandises non acquittées à l’importation, le Département
 
-fédéral des finances34 peut autoriser les administrations de chemin de fer et les
+fédéral des finances36 peut autoriser les administrations de chemin de fer et les
 sociétés d’entrepôt à créer des entrepôts douaniers (districts francs et entrepôts fédéraux) s’ils répondent à un besoin économique général, notamment lorsque les marchandises sont destinées à la réexportation ou que leur affectation est encore incertaine. L’autorisation peut être assortie de charges et subordonnée à des prestations
 financières.
 
-31
-32
 33
 34
+35
+36
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
@@ -1048,7 +1056,7 @@ c. Entrée en entrepôt
 trict franc doivent être annoncées pour l’entreposage au bureau de douane compétent.
 2 Il est délivré à l’entrepositaire, suivant le mode d’exploitation de l’entrepôt, un certificat d’entrepôt ou un document analogue. Les certificats d’entrepôt peuvent être
 cédés ou endossés; avis est donné à la douane de la cession ou de l’endossement.
-3 Le règlement d’exécution35 édictera les prescriptions sur la surveillance des entre-
+3 Le règlement d’exécution37 édictera les prescriptions sur la surveillance des entre-
 
 pôts et fixera les conditions auxquelles il est permis de déballer et de réemballer les
 marchandises, de les fractionner, de les trier, de les manipuler.
@@ -1064,7 +1072,7 @@ ans au plus.
 3 La mutation d’entrepôt n’interrompt pas les délais.
 4 Dans les districts francs, la durée de l’entrepôt est illimitée.
 
-35
+37
 
 20
 
@@ -1105,7 +1113,7 @@ par un nouveau dédouanement intérimaire (moyennant acquittement provisoire des
 districts francs ou des entrepôts fédéraux d’après les quantités constatées lors de leur
 sortie d’entrepôt, pour celles qui sortent d’entrepôts privés d’après les quantités
 constatées à l’entrée en entrepôt.
-Art. 46a36
+Art. 46a38
 
 f. Entrepôts douaniers ouverts
 
@@ -1122,7 +1130,7 @@ autorisation de la Direction générale des douanes. Le Conseil fédéral fixe l
 lité matières dans la forme agréée par les autorités douanières. La Direction générale
 des douanes peut exiger que l’entrepositaire fournisse une sûreté pour les marchandises entreposées.
 
-36
+38
 
 Introduit par le ch. I de la LF du 16 déc. 1994, en vigueur depuis le 1er juillet 1995
 (RO 1995 1816 1817; FF 1994 IV 995).
@@ -1163,7 +1171,7 @@ prescriptions et dans le délai fixé par les règlements et si elle n’est pas
 officiellement par la douane. Si, pour des motifs dignes d’intérêt, la décharge du passavant n’a pas eu lieu lors de la réexportation ou de la réimportation de la marchandise, elle peut être autorisée après coup, lorsque la demande est formulée dans les
 soixante jours à compter de l’expiration du délai de validité du passavant et que la
 réexportation ou la réimportation ainsi que l’identité de la marchandise sont dûment
-établies.37
+établies.39
 
 V. Trafics spéciaux
 1. Trafic des voyageurs
@@ -1174,7 +1182,7 @@ n’accompagnent ni ne portent sur elles des marchandises destinées au commerce
 peuvent demander en tout temps à remplir les formalités douanières aux bureaux de
 douane frontières ou aux postes de surveillance.
 
-37
+39
 
 22
 
@@ -1200,11 +1208,11 @@ douanière ou d’autres prescriptions. Il peut notamment fixer des taux forfait
 comprenant plusieurs redevances, renoncer à la perception de certaines redevances,
 fixer une limite franche pour certaines ou pour toutes les redevances et autoriser des
 dédouanements intérimaires sans document douanier ni garantie du paiement des
-redevances.38
+redevances.40
 4 Les règlements prescriront le traitement applicable aux chevaux et autres animaux
 
 montés ou attelés, ainsi qu’aux voitures, traîneaux, vélocipèdes, automobiles et
-aéronefs.39
+aéronefs.41
 
 2. Trafic des entreprises de transport par terre
 a. Obligations de l’entreprise
@@ -1212,7 +1220,7 @@ Art. 49
 1 Les Chemins de fer fédéraux et les entreprises concessionnaires qui transportent
 
 par voie de terre des voyageurs ou des marchandises à travers la ligne des douanes
-sont tenus, conformément aux prescriptions du Conseil fédéral, de mettre gratuitement40 à la disposition de la douane dans les gares frontières les établissements et les
+sont tenus, conformément aux prescriptions du Conseil fédéral, de mettre gratuitement42 à la disposition de la douane dans les gares frontières les établissements et les
 locaux nécessaires à son service ainsi qu’au dépôt provisoire des marchandises, avec
 les installations pour le chauffage, l’éclairage et l’eau et les installations de pesage.
 L’aménagement intérieur est à la charge de la douane.
@@ -1226,9 +1234,9 @@ tions ci-dessus sont également applicables aux bureaux de douane suisses instal
 dans les gares de raccordement sur territoire étranger, en tant que les entreprises de
 transport intéressées sont soumises à la législation fédérale.
 
-38
-39
 40
+41
+42
 
 Nouvelle teneur selon le ch. I de la LF du 23 sept. 1955, en vigueur depuis le
 1er avril 1956 (RO 1956 635 636; FF 1955 II 158).
@@ -1363,19 +1371,19 @@ l’intérêt du commerce, accorder des facilités pour certains genres de trafi
 2 La Poste Suisse place sous contrôle douanier tous les envois postaux étrangers à
 
 destination de la Suisse, en remettant sans retard au bureau de douane compétent les
-déclarations en douane établies par les expéditeurs ainsi que les papiers d’accompagnement.41
+déclarations en douane établies par les expéditeurs ainsi que les papiers d’accompagnement.43
 3 Au surplus, les opérations douanières exécutées dans le trafic postal sont réglées
 
 d’entente entre La Poste Suisse et l’Administration des douanes, par l’ordonnance
-douanière du 2 février 1972 réglant le trafic postal42.43
+douanière du 2 février 1972 réglant le trafic postal44.45
 4 Le transport des voyageurs par la Poste Suisse est soumis aux mêmes prescriptions
 
-douanières que le transport par chemin de fer.44
+douanières que le transport par chemin de fer.46
 
-41
-42
 43
 44
+45
+46
 
 26
 
@@ -1482,7 +1490,7 @@ Loi fédérale sur les douanes
 631.0
 
 4. Prescription
-Art. 6445
+Art. 6447
 Les droits de douane et autres droits se prescrivent par un an à compter de l’acceptation formelle de la déclaration en douane. En cas de dédouanement intérimaire, la
 prescription court dès que cesse la validité du titre de dédouanement intérimaire. La
 prescription est interrompue par toute action exercée contre le redevable pour le
@@ -1512,7 +1520,7 @@ soit par le remboursement total ou partiel de la somme consignée, soit par l’
 
 gérance des consignations.
 
-45
+47
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1545,7 +1553,7 @@ lorsqu’il est accordé des facilités de paiement;
 dans tous les autres cas, à moins que la consignation d’espèces ne soit
 expressément prescrite.
 
-2 Le règlement d’exécution46 édictera les prescriptions de détail.
+2 Le règlement d’exécution48 édictera les prescriptions de détail.
 
 Art. 68
 
@@ -1560,7 +1568,7 @@ commerciales suisses reconnus solvables pour le montant du cautionnement.
 plus d’une personne.
 3 Les rapports de droit entre le débiteur principal et la caution ainsi qu’entre les cau-
 
-tions sont régis par le code des obligations47. Les rapports du débiteur principal et de
+tions sont régis par le code des obligations49. Les rapports du débiteur principal et de
 ses cautions avec la Confédération sont régis par la présente loi.
 4 En cas de faillite du débiteur, la caution est recevable à intervenir dans la faillite
 pour le montant de la créance, si la douane y renonce. Dans ce cas, la douane lui
@@ -1579,8 +1587,8 @@ cc. Forme et contenu
 
 L’acte de cautionnement doit énoncer la somme maximum garantie par les cautions.
 
-46
-47
+48
+49
 
 30
 
@@ -1593,7 +1601,7 @@ Loi fédérale sur les douanes
 631.0
 
 2 Sauf disposition contraire de l’acte de cautionnement, la caution est tenue, solidairement avec le débiteur, de toutes les créances pour droits de douane et autres droits,
-de même que pour les amendes, frais et intérêts qui sont en relation avec les engagements garantis.48
+de même que pour les amendes, frais et intérêts qui sont en relation avec les engagements garantis.50
 3 La caution ne peut pas faire valoir d’autres exceptions que le débiteur lui-même.
 
 Tout titre exécutoire qui peut être produit contre le débiteur déploie également ses
@@ -1626,7 +1634,8 @@ Art. 72
 1 La douane peut, en place de la consignation d’espèces ou du cautionnement, accep-
 
 ter en dépôt des papiers-valeurs, conformément aux prescriptions édictées par la
-Direction générale des douanes. Lors de la liquidation des droits garantis par les titres, il est prélevé un intérêt dont le taux est fixé par les règlements.
+Direction générale des douanes. Lors de la liquidation des droits garantis par les
+titres, il est prélevé un intérêt dont le taux est fixé par les règlements.
 2 Si la dette n’est pas payée à l’échéance, les titres déposés sont réalisés comme un
 
 gage douanier.
@@ -1634,7 +1643,7 @@ gage douanier.
 
 tion d’espèces, soit un cautionnement.
 
-48
+50
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1645,8 +1654,8 @@ Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er ja
 
 Régime général
 
-VIII. Accords49
-Art. 72a50
+VIII. Accords51
+Art. 72a52
 Pour simplifier le traitement douanier, la Direction générale des douanes peut passer
 des accords avec certains assujettis sur la détermination des redevances perçues par
 l’Administration des douanes et sur les opérations douanières. De tels accords ne
@@ -1654,9 +1663,9 @@ sont admis que s’il n’en résulte pas une diminution des redevances ni une a
 sérieuse aux rapports de concurrence.
 
 Chapitre III Infractions aux prescriptions douanières
-I. Infractions douanières51
+I. Infractions douanières53
 1. Enumération
-Art. 7352
+Art. 7354
 Sont réputées infractions douanières la contravention douanière, le trafic prohibé, le
 recel douanier et le détournement du gage douanier.
 
@@ -1665,10 +1674,10 @@ a. Faits constitutifs
 Art. 74
 Se rend coupable de contravention douanière:
 
-49
-50
 51
 52
+53
+54
 
 32
 
@@ -1720,7 +1729,7 @@ celui qui fraude ou compromet les droits en déclarant inexactement des marchand
 celui qui déclare, pour une marchandise passible de droits, un poids inférieur
 de plus de 3 pour cent au poids réel;
 
-8.53 celui qui fraude ou compromet les droits en donnant d’autres indications
+8.55 celui qui fraude ou compromet les droits en donnant d’autres indications
 inexactes ou en faisant un usage abusif de documents douaniers, de papiers
 d’identité, de marques douanières ou d’autres marques véritables, faux ou
 falsifiés;
@@ -1740,15 +1749,15 @@ droits en recourant à des actes ou moyens illicites;
 13. celui qui fraude les droits en substituant d’autres marchandises à celles
 dédouanées avec acquit-à-caution, certificat d’entrepôt, passavant ou sur
 simple inscription, ou en altérant la nature des marchandises sans autorisation formelle;
-14.54 celui qui réclame indûment le bénéfice des facilités accordées dans le trafic
+14.56 celui qui réclame indûment le bénéfice des facilités accordées dans le trafic
 frontière en vue d’importer ou d’exporter en franchise des marchandises passibles de droits;
-15.55 celui qui dans un ordre de dédouanement, indique une position tarifaire
+15.57 celui qui dans un ordre de dédouanement, indique une position tarifaire
 inexacte ou désigne la marchandise selon une telle position et provoque ainsi
 une déclaration inexacte d’une marchandise passible de droits;
 
-53
-54
 55
+56
+57
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1763,11 +1772,11 @@ Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er ja
 
 Régime général
 
-16.56 celui qui, à son propre avantage ou à celui d’un tiers, soustrait les droits
-d’une manière autre que celles qui sont indiquées ci-dessus ou procure à luimême ou à un tiers un avantage illicite ou empêche ou cherche à empêcher57
+16.58 celui qui, à son propre avantage ou à celui d’un tiers, soustrait les droits
+d’une manière autre que celles qui sont indiquées ci-dessus ou procure à luimême ou à un tiers un avantage illicite ou empêche ou cherche à empêcher59
 que le droit ne soit déterminé conformément à la loi.
 
-b. Pénalités
+b. Pénalités60
 Art. 75
 1 Les contraventions douanières sont punies de l’amende jusqu’à concurrence de
 
@@ -1777,17 +1786,21 @@ déterminé exactement, il est fixé par évaluation.
 
 moitié. L’amende peut en outre être cumulée avec l’emprisonnement jusqu’à six
 mois au plus.
-3 La contravention douanière commise par négligence est punissable.58
+3 La contravention douanière commise par négligence est punissable.61
 
-3. Trafic prohibé
+3. Trafic prohibé62
 a. Faits constitutifs
-Art. 7659
+Art. 7663
 Se rend coupable de trafic prohibé celui qui enfreint des prohibitions ou des restrictions d’entrée, de sortie ou de transit ou en compromet l’exécution:
 
-56
-57
 58
 59
+60
+
+61
+62
+
+63
 
 34
 
@@ -1801,15 +1814,19 @@ d’exportation ou de transit;
 
 en employant sans autorisation à un usage autre que l’usage déclaré ou en
 introduisant dans la circulation libre ou en disposant de toute autre manière,
-à l’encontre d’une prohibition ou d’une restriction, des marchandises prohibées ou frappées de restrictions faisant l’objet d’un dédouanement intérimaire ou se trouvant sous contrôle douanier ou dédouanées sous réserve
-d’emploi ou emmagasinées dans des entrepôts douaniers;
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 Dans le texte allemand «gefährdet oder verhindert» et dans le texte italien «impedisce o
 pregiudica».
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
+A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
+selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 
@@ -1817,6 +1834,8 @@ Loi fédérale sur les douanes
 
 631.0
 
+à l’encontre d’une prohibition ou d’une restriction, des marchandises prohibées ou frappées de restrictions faisant l’objet d’un dédouanement intérimaire ou se trouvant sous contrôle douanier ou dédouanées sous réserve
+d’emploi ou emmagasinées dans des entrepôts douaniers;
 3.
 
 en livrant ou en procurant ou en déposant à proximité de la frontière des
@@ -1836,15 +1855,15 @@ b. Pénalités
 Art. 77
 1 Lorsque des prescriptions spéciales sont édictées, le trafic prohibé est poursuivi et
 
-puni selon les dispositions pénales et de procédure de ces prescriptions.60
+puni selon les dispositions pénales et de procédure de ces prescriptions.64
 2 Lorsque les prescriptions spéciales ne prévoient pas de pénalités, le trafic prohibé
 
 est puni de l’amende jusqu’à concurrence du sextuple de la valeur des marchandises.
-Cette valeur est calculée au cours du marché intérieur lors de la découverte de l’infraction. Si ce cours est inconnu, la valeur est fixée par experts.61
+Cette valeur est calculée au cours du marché intérieur lors de la découverte de l’infraction. Si ce cours est inconnu, la valeur est fixée par experts.65
 3 En cas de circonstances aggravantes, le maximum de l’amende est augmenté de
 
 moitié. L’amende peut en outre être cumulée avec l’emprisonnement jusqu’à un an.
-4 Le trafic prohibé commis par négligence est punissable.62
+4 Le trafic prohibé commis par négligence est punissable.66
 
 4. Recel douanier
 Art. 78
@@ -1856,10 +1875,9 @@ de payer les droits ou importées en violation des prohibitions.
 2 Les pénalités prévues pour les contraventions douanières et le trafic prohibé sont
 
 également applicables au recel douanier.
-
-60
-61
-62
+64
+65
+66
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1880,31 +1898,25 @@ Art. 79
 
 d’une décision exécutoire, la détruit ou en dispose sans autorisation de la douane, se
 rend coupable de détournement de gage. Il est passible de l’amende jusqu’au quadruple de la valeur de la marchandise calculée au cours du marché intérieur, ou des
-arrêts.63
+arrêts.67
 2 Les créances de la douane demeurent réservées.
 
 6. Dispositions pénales communes
-a. Droit applicable; tentative64
-Art. 8065
+a. Droit applicable; tentative68
+Art. 8069
 1 Le titre deuxième de la loi fédérale du 22 mars 1974 sur le droit pénal administra-
 
-tif66 (art. 2 ss) est applicable.
+tif70 (art. 2 ss) est applicable.
 2 La tentative d’une infraction douanière est punissable.
 
-b. ...
-Art. 8167
+b.71 ...
+Art. 81
 
-c. Circonstances aggravantes
-Art. 82
-Est considéré comme circonstance aggravante le fait:
-1.68 d’embaucher plusieurs personnes pour commettre une infraction douanière;
-
-63
-64
-65
-66
 67
 68
+69
+70
+71
 
 36
 
@@ -1915,15 +1927,17 @@ Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er ja
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 RS 313.0
-Abrogé par le ch. 7 de l’annexe au DPA (RS 313.0).
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
+Abrogée par le ch. 7 de l’annexe au DPA (RS 313.0).
 
 Loi fédérale sur les douanes
 
 631.0
 
-2.69 de commettre des infractions douanières professionnellement ou habituellement ou après avoir pris des mesures pour se garantir contre les conséquences pénales;
+c. Circonstances aggravantes
+Art. 82
+Est considéré comme circonstance aggravante le fait:
+1.72 d’embaucher plusieurs personnes pour commettre une infraction douanière;
+2.73 de commettre des infractions douanières professionnellement ou habituellement ou après avoir pris des mesures pour se garantir contre les conséquences pénales;
 3.
 
 de se munir d’armes ou d’instruments dangereux, de se servir de chiens afin
@@ -1937,38 +1951,27 @@ de commettre un délit douanier, étant fonctionnaire ou employé fédéral.
 
 5.
 
-...70
+...74
 
-d. Prescription de l’action pénale71
-Art. 8372
+d. Prescription de l’action pénale75
+Art. 8376
 La prescription de l’action pénale fixée à l’art. 11, al. 2, de la loi fédérale du 22 mars
-1974 sur le droit pénal administratif73 est également applicable pour le trafic prohibé
+1974 sur le droit pénal administratif77 est également applicable pour le trafic prohibé
 et le recel douanier.
-Art. 8474
+Art. 8478
 
-e. Concours d’infractions
-Art. 8575
-1 Si une infraction constitue à la fois une contravention douanière et un acte de trafic
-
-prohibé, la peine encourue est celle qui est prévue pour le délit le plus grave; elle
-sera augmentée de façon appropriée.
-2 Si une infraction constitue à la fois une contravention douanière, ou une contra-
-
-vention douanière et un acte de trafic prohibé (al. 1), et un délit selon l’art. 14 de la
-loi fédérale du 22 mars 1974 sur le droit pénal administratif76 , seule cette dernière
-disposition est applicable.
-
-69
-70
-71
 72
 73
 74
 75
 76
+77
+78
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
 Abrogé par le ch. 7 de l’annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -1976,9 +1979,6 @@ Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er ja
 (RS 313.0).
 RS 313.0
 Abrogé par le ch. 7 de l’annexe au DPA (RS 313.0).
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 313.0
 
 37
 
@@ -1986,17 +1986,29 @@ RS 313.0
 
 Régime général
 
+e. Concours d’infractions
+Art. 8579
+1 Si une infraction constitue à la fois une contravention douanière et un acte de trafic
+
+prohibé, la peine encourue est celle qui est prévue pour le délit le plus grave; elle
+sera augmentée de façon appropriée.
+2 Si une infraction constitue à la fois une contravention douanière, ou une contra-
+
+vention douanière et un acte de trafic prohibé (al. 1), et un délit selon l’art. 14 de la
+loi fédérale du 22 mars 1974 sur le droit pénal administratif80 , seule cette dernière
+disposition est applicable.
+
 f. Conditions de lieu
-Art. 8677
+Art. 8681
 Les infractions douanières commises dans le domaine d’un bureau de douane suisse
 de l’étranger sont réputées commises dans la commune suisse la plus proche.
 
-7. Poursuite pénale et exécution des peines78
-a. Droit applicable; autorité compétente79
-Art. 8780
+7. Poursuite pénale et exécution des peines82
+a. Droit applicable; autorité compétente83
+Art. 8784
 1 La poursuite pénale est régie par la loi fédérale du 22 mars 1974 sur le droit pénal
 
-administratif81. L’administration chargée de la poursuite et de l’exécution au sens de
+administratif85. L’administration chargée de la poursuite et de l’exécution au sens de
 cette loi est l’Administration des douanes.
 2 La Direction générale des douanes décerne les mandats de répression et rend les
 
@@ -2005,22 +2017,19 @@ revision de procédures pénales ainsi que sur les indemnités et le droit de re
 contre un tiers au sens des art. 99 à 102 de la loi fédérale du 22 mars 1974 sur le
 droit pénal administratif. Le Département fédéral des finances peut déléguer ces
 attributions par échelons aux directions d’arrondissement et aux bureaux de douane.
-
-b. Perquisition dans les locaux des chemins de fer et de la poste82
-Art. 8883
-Les locaux des chemins de fer et de La Poste Suisse peuvent être soumis à une perquisition. Lors de perquisitions dans des locaux postaux, le secret postal doit être
-observé de la même façon que pour les envois soumis au contrôle douanier.
-
-77
-78
 79
 80
 81
 82
 83
+84
+85
 
 38
 
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 313.0
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
@@ -2030,14 +2039,15 @@ Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er ja
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 RS 313.0
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-Nouvelle teneur selon le ch. 13 de l’appendice à la loi du 30 avril 1997 sur l’organisation
-de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 
 Loi fédérale sur les douanes
 
 631.0
+
+b. Perquisition dans les locaux des chemins de fer et de la poste86
+Art. 8887
+Les locaux des chemins de fer et de La Poste Suisse peuvent être soumis à une perquisition. Lors de perquisitions dans des locaux postaux, le secret postal doit être
+observé de la même façon que pour les envois soumis au contrôle douanier.
 
 c. Interrogatoire et visite préliminaires
 Art. 89
@@ -2045,11 +2055,11 @@ Art. 89
 
 ler les personnes suspectes de fraude qu’ils rencontrent à proximité de la frontière,
 notamment sur le domaine de La Poste Suisse, des Chemins de fer fédéraux et des
-compagnies concessionnaires de transport et de les soumettre à une visite préliminaire. Ce droit de visite s’applique également aux bagages, marchandises et véhicules accompagnés par une personne suspecte.84
+compagnies concessionnaires de transport et de les soumettre à une visite préliminaire. Ce droit de visite s’applique également aux bagages, marchandises et véhicules accompagnés par une personne suspecte.88
 2 Si la personne résiste, l’agent peut procéder à une arrestation provisoire conformé-
 
-ment à l’art. 51 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif85 et
-séquestrer les objets et véhicules qu’elle accompagne.86
+ment à l’art. 51 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif89 et
+séquestrer les objets et véhicules qu’elle accompagne.90
 3 Si un délinquant prend la fuite ou cherche à faire disparaître les traces du délit, les
 
 agents peuvent pénétrer dans les propriétés et habitations voisines de la frontière et
@@ -2061,23 +2071,24 @@ constatation des faits.
 5 Lorsque les agents de la douane se servent, pour les besoins du service, de bateaux
 
 ou d’autres véhicules à proximité de la frontière, ils sont, en cas de nécessité, dispensés d’observer les règlements sur la circulation.
-Art. 90 à 9787
+Art. 90 à 9791
 
-8. ...
-Art. 98 à 10088
-
-84
-85
 86
 87
 88
+89
+90
+91
 
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+Nouvelle teneur selon le ch. 13 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 Nouvelle teneur selon le ch. 13 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
 RS 313.0
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
-Abrogés par le ch. 7 de l’annexe au DPA (RS 313.0).
 Abrogés par le ch. 7 de l’annexe au DPA (RS 313.0).
 
 39
@@ -2086,8 +2097,11 @@ Abrogés par le ch. 7 de l’annexe au DPA (RS 313.0).
 
 Régime général
 
-9. Paiement du droit89
-Art. 10190
+8.92 ...
+Art. 98 à 100
+
+9.93 Paiement du droit
+Art. 101
 En cas de trafic prohibé, la douane perçoit le droit dont les marchandises seraient
 passibles si le trafic était libre. Si les marchandises sont détruites ou refoulées par
 ordre de l’autorité, le droit payé est remboursé.
@@ -2101,11 +2115,11 @@ ces objets sont, sous réserve d’autres prescriptions de droit fédéral, prov
 séquestrés en garantie des droits, amendes et frais; il en est donné avis à la police. Il
 sera procédé de la même façon pour les marchandises importées en franchise sous
 engagement de réexportation qui auront été abandonnées dans le territoire douanier
-suisse sans que le droit de douane ait été payé.91
+suisse sans que le droit de douane ait été payé.94
 2 Si des objets de ce genre tombent entre les mains de la police ou d’une entreprise
 
 de transport concessionnaire ou appartenant à la Confédération, ils doivent être
-déposés au bureau de douane le plus proche pour y être mis sous séquestre conformément à l’art. 121.92
+déposés au bureau de douane le plus proche pour y être mis sous séquestre conformément à l’art. 121.95
 3 Les objets sujets à une prompte dépréciation ou d’un entretien coûteux peuvent être
 immédiatement vendus.
 4 Dans chaque cas, le propriétaire légitime doit être informé du séquestre par la
@@ -2115,20 +2129,17 @@ dans le canton. Il sera informé de plus qu’il peut attaquer le séquestre par
 recours dans les délais légaux à courir dès la publication. La marchandise ou le produit de la vente lui est remis, sauf disposition contraire d’autres lois, s’il prouve que
 la marchandise a été importée avec autorisation et a acquitté régulièrement les droits
 ou qu’elle a été importée à son insu et contre sa volonté. Si la marchandise est
-remise au propriétaire, celui-ci devra payer, le cas échéant, les droits de douane dus
-sur la marchandise et rembourser les frais de séquestre, de publication et de vente.
 
-89
-90
-91
 92
+93
+94
+95
 
 40
 
+Abrogé par le ch. 7 de l’annexe au DPA (RS 313.0).
 Anciennement avant l’art. 99. Nouvelle teneur selon le ch. 7 de l’annexe au DPA,
 en vigueur depuis le 1er janv. 1975 (RS 313.0).
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
@@ -2138,14 +2149,16 @@ Loi fédérale sur les douanes
 
 631.0
 
+remise au propriétaire, celui-ci devra payer, le cas échéant, les droits de douane dus
+sur la marchandise et rembourser les frais de séquestre, de publication et de vente.
 5 Les dispositions de droit civil concernant les choses trouvées demeurent réservées.
 
 Si l’objet a été vendu, il est prélevé sur le produit de la vente, après paiement des
 droits dus, la somme nécessaire à rembourser de ses frais celui qui l’a trouvé et à lui
 allouer une gratification équitable.
 
-11. Emploi des amendes, etc.93
-Art. 10394
+11. Emploi des amendes, etc.96
+Art. 10397
 1 Les amendes, les versements en argent imposés au titre de mesure spéciale, les
 
 cadeaux et autres avantages confisqués, ainsi que le produit des objets confisqués,
@@ -2163,8 +2176,8 @@ douanes.
 
 tion et l’administration de cette caisse.
 
-II. Inobservation de prescriptions d’ordre95
-Art. 10496
+II. Inobservation de prescriptions d’ordre98
+Art. 10499
 1 Celui qui, intentionnellement ou par négligence, et sans que son acte présente le
 
 caractère d’une infraction douanière, contrevient à une disposition de la législation
@@ -2178,10 +2191,10 @@ ou aux consignes douanières apposées en cas de besoin sous forme de signaux ou
 tableaux encourt une amende pouvant atteindre 500 francs. La menace de la peine
 prévue au présent article n’est pas nécessaire.
 
-93
-94
-95
 96
+97
+98
+99
 
 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
 (RS 313.0).
@@ -2203,94 +2216,75 @@ Régime général
 tions des prescriptions d’ordre.
 4 Le renvoi du contrevenant devant le juge pour infraction à l’art. 285 ou 286 du
 
-code pénal suisse97 est réservé.
-Art. 105 à 10898
+code pénal suisse100 est réservé.
+Art. 105 à 108101
 
 Chapitre IV Recours
-Art. 10999
+Art. 109102
 
 Autorité et procédure de recours
 
 1 Sont autorités de recours:
 
-97
-98
-99
-100
-101
-102
-103
-
-42
-
 a.
 
 la direction d’arrondissement pour les décisions des bureaux de douane;
 
-b.
+b.103 la Direction générale des douanes pour les décisions prises en première instance par les directions d’arrondissement;
+c.104 le Tribunal administratif fédéral et le Tribunal fédéral conformément à la loi
+du 17 juin 2005 sur le Tribunal administratif fédéral105 et à la loi du 17 juin
+2005 sur le Tribunal fédéral106.
+d. et e. ...107
+f.108 la commission de recours en matière de produits chimiques pour les décisions des bureaux de douane concernant les substances dangereuses pour
+l’environnement au sens de la loi du 7 octobre 1983 sur la protection de
+l’environnement109 (art. 26 à 29).
+2 Le délai de recours en première instance contre un dédouanement est de 60 jours et
 
-la Direction générale des douanes pour les décisions en première instance ou
-les décisions sur recours des directions d’arrondissement;
+il court dès le dédouanement.110
 
-c.
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
 
-la Commission des recours en matière de douanes pour les décisions de première instance ou les décisions sur recours de la Direction générale des
-douanes concernant:100
-1. la détermination des droits de douane, y compris l’assujettissement au
-paiement des droits, l’exemption des droits, l’allégement douanier et le
-dédouanement intérimaire;
-2. le classement tarifaire à des fins autres que la perception des droits de
-douane;
-3. le droit de statistique;
-4.101 les redevances sur le trafic des poids lourds et pour l’utilisation des routes nationales;
-5.102 la remise des droits (art. 127) et la remise de l’impôt sur l’importation
-(art. 84 de la loi du 2 sept. 1999 sur la TVA103);
-
-d.
-
-le Département fédéral des finances pour les décisions en première instance
-de la Direction générale des douanes qui ne sont pas sujettes à recours à la
-Commission de recours en matière de douanes, et pour les décisions sur
-recours de la Direction générale des douanes qui ne sont sujettes ni à recours
+42
 
 RS 311.0
 Abrogés par le ch. 7 de l’annexe au DPA (RS 313.0).
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
-Nouvelle teneur selon le ch. 25 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Introduit par le ch. 25 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Introduit par l’art. 92 de la loi du 2 sept. 1999 sur la TVA, en vigueur depuis le
-1er janv. 2001 (RS 641.20).
-RS 641.20
+Nouvelle teneur selon le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 173.32
+RS 173.110
+Abrogées par le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Introduite par le ch. II 1 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques,
+en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
+RS 814.01
+Nouvelle teneur selon le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 Loi fédérale sur les douanes
 
 631.0
 
-à la Commission de recours en matière de douanes ni à recours de droit
-administratif au Tribunal fédéral;
-e.
+3 L’Administration des douanes est représentée par la Direction générale des doua-
 
-le Tribunal fédéral pour les décisions sur recours de la Direction générale
-des douanes, de la Commission de recours en matière de douanes et du
-Département fédéral des finances, qui sont sujettes à recours de droit administratif au Tribunal fédéral;
-
-f.104 la commission de recours en matière de produits chimiques pour les décisions des bureaux de douane concernant les substances dangereuses pour
-l’environnement au sens de la loi du 7 octobre 1983 sur la protection de
-l’environnement105 (art. 26 à 29).
-2 Le délai de recours en première instance contre un dédouanement est de soixante
-
-jours et il court dès le dédouanement.
-3 Au surplus, la procédure de recours est régie par les art. 44 ss de la loi fédérale du
-
-20 décembre 1968 sur la procédure administrative106 et 97 ss de la loi fédérale
-d’organisation judiciaire du 16 décembre 1943107.
+nes dans les procédures devant le Tribunal administratif fédéral et le Tribunal fédéral.111
 4 Les décisions prises en matière de procédure pénale peuvent être attaquées selon
 
-les dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif108.109
-Art. 110 à 116110
+les dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif112.113
+Art. 110 à 116114
 
 Chapitre V Recouvrement des droits et sûretés
 I. Recouvrement
@@ -2300,41 +2294,40 @@ Art. 117
 
 autres droits, frais et intérêts à recouvrer par la douane en vertu de la présente loi
 sont exigibles dès qu’ils ont été liquidés. Demeurent réservées les dispositions concernant l’effet suspensif des recours.
-2 et 3 ...111
+2 et 3 ...115
 
-104
-105
-106
-107
-108
-109
-110
+2. Mode de recouvrement
+Art. 118116
+Si les droits dus sont garantis par un gage douanier en mains de l’administration ou
+séquestré par elle, le recouvrement est régi par l’art. 122 et par la procédure instituée
+par l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes117. Il en est de
+même de la réalisation des papiers-valeurs déposés. Dans tous les autres cas,
+notamment lorsque les droits dus ne sont pas couverts par la réalisation du gage, il y
+a lieu de procéder à la poursuite pour dettes.
+
 111
+112
+113
+114
+115
+116
+117
 
-Introduite par le ch. II 1 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques,
-en vigueur depuis le 1er août 2005 (RS 813.1; RO 2005 2293).
-RS 814.01
-RS 172.021
-RS 173.110
+Nouvelle teneur selon le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 RS 313.0
 Introduit par le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975 (RS 313.0).
 Abrogés par le ch. I de la LF du 6 oct. 1972 (RO 1973 644; FF 1972 II 219).
 Abrogés par le ch. 7 de l’annexe au DPA (RS 313.0).
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+RS 631.01
 
 43
 
 631.0
 
 Régime général
-
-2. Mode de recouvrement
-Art. 118112
-Si les droits dus sont garantis par un gage douanier en mains de l’administration ou
-séquestré par elle, le recouvrement est régi par l’art. 122 et par la procédure instituée
-par l’ordonnance du 10 juillet 1926 relative à la loi sur les douanes113. Il en est de
-même de la réalisation des papiers-valeurs déposés. Dans tous les autres cas,
-notamment lorsque les droits dus ne sont pas couverts par la réalisation du gage, il y
-a lieu de procéder à la poursuite pour dettes.
 
 3. Dispositions spéciales sur la poursuite pour dettes
 Art. 119
@@ -2348,7 +2341,7 @@ revendications découlant du droit de gage.
 
 tions de la douane et qui sont exécutoires en conformité de la présente loi sont
 assimilés à des jugements exécutoires dans le sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite114.
+11 avril 1889 sur la poursuite pour dettes et la faillite118.
 3 Une créance de la douane reconnue exigible conformément à la présente loi doit
 
 être admise par le juge, même si elle est contestée au cours de la procédure dans la
@@ -2360,30 +2353,14 @@ Art. 120
 1 La Confédération a un droit de gage légal sur les marchandises soumises aux obli-
 
 gations douanières ainsi que sur les objets ayant servi à une infraction que les agents
-de la douane sont chargés de poursuivre115 (gage douanier).
-
-112
-
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-113 RS 631.01
-114 RS 281.1
-115 Dans le texte allemand «bei deren Handhabung die Zollverwaltung mitwirkt» et dans le
-texte italien «alla cui esecuzione gli agenti doganali devono cooperare».
-
-44
-
-Loi fédérale sur les douanes
-
-631.0
-
+de la douane sont chargés de poursuivre119 (gage douanier).
 2 Les créances garanties par le gage douanier sont colloquées dans l’ordre suivant:
 
 1.
 
 droits de douane et intérêts;
 
-2.116 amendes, créances de remplacement et frais;
+2.120 amendes, créances de remplacement et frais;
 3.
 
 taxes perçues pour l’application de prescriptions douanières et droits de statistique;
@@ -2392,11 +2369,28 @@ taxes perçues pour l’application de prescriptions douanières et droits de st
 
 frais et taxes en matière de procédure douanière et de recours;
 
-5.117 amendes prononcées pour inobservation de prescriptions d’ordre;
+5.121 amendes prononcées pour inobservation de prescriptions d’ordre;
 6.
+
+118
+119
 
 droits, taxes, amendes et frais à percevoir par la douane en exécution de
 prescriptions concernant d’autres administrations.
+
+RS 281.1
+Dans le texte allemand «bei deren Handhabung die Zollverwaltung mitwirkt» et dans le
+texte italien «alla cui esecuzione gli agenti doganali devono cooperare».
+120 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+121 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+44
+
+Loi fédérale sur les douanes
+
+631.0
 
 3 Le droit de gage douanier prend naissance de plein droit en même temps que
 
@@ -2421,22 +2415,8 @@ Art. 122
 
 garantie par le gage, il peut former opposition à la réalisation, a condition de prouver
 que l’objet du droit de gage a été utilisé sans sa faute pour commettre une infraction
-
-116
-
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-117 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-45
-
-631.0
-
-Régime général
-
 ou que, lorsqu’il en a acquis la propriété ou le droit d’en devenir propriétaire, il
-ignorait que les droits de douane n’étaient pas payés.118
+ignorait que les droits de douane n’étaient pas payés.122
 3 L’opposition a lieu par la voie du recours.
 
 III. Réquisition de sûretés
@@ -2449,36 +2429,32 @@ tout temps des sûretés de toute personne assujettie au paiement des droits, en
 que la créance n’est pas garantie par un gage douanier, ou que ce gage ne peut être
 réalisé, ou qu’il est apparemment insuffisant pour couvrir le montant de la créance.
 La décision de la direction d’arrondissement est immédiatement exécutoire; elle est
+122
+
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+
+45
+
+631.0
+
+Régime général
+
 assimilée à un jugement dans le sens de l’art. 80 de la loi fédérale du 11 avril 1889
-sur la poursuite pour dettes et la faillite119.
+sur la poursuite pour dettes et la faillite123.
 2 La sûreté peut être fournie sous forme de consignation d’espèces ou de papiers-
 
 valeurs ou sous forme de cautionnement.
-3 La réquisition peut être attaquée par la voie du recours.120
+3 La réquisition peut être attaquée par la voie du recours.124
 
 2. Cas de séquestre
 Art. 124
 1 La réquisition de sûretés constitue un cas de séquestre dans le sens de l’art. 271 de
 
-la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite121.
+la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite125.
 2 L’action en mainlevée du séquestre prévue par l’art. 279 de la loi fédérale du
 
 11 avril 1889 sur la poursuite pour dettes et la faillite n’est pas recevable.
-
-118
-
-Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-119 RS 281.1
-120 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-121 RS 281.1
-
-46
-
-Loi fédérale sur les douanes
-
-631.0
 
 IV. Remboursement de droits et suppléments de droits
 1. Remboursement d’office ou sur demande
@@ -2498,6 +2474,20 @@ Art. 126
 
 douane dus à teneur de la loi ou d’autres droits dont le recouvrement est confié au
 service des douanes n’ont pas été liquidés ou ont été liquidés trop bas, ou si un remboursement a été fixé trop haut, la direction de l’arrondissement peut réclamer la différence au redevable dans le délai d’une année à compter de l’admission de la marchandise ou de la liquidation des droits.
+123
+124
+
+RS 281.1
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+125 RS 281.1
+
+46
+
+Loi fédérale sur les douanes
+
+631.0
+
 2 La demande de supplément est notifiée au redevable par lettre recommandée. Elle
 
 peut être attaquée par la voie du recours prévu pour les contestations relatives à la
@@ -2518,12 +2508,6 @@ lorsqu’une marchandise dédouanée définitivement ou provisoirement à l’im
 ou par force majeure ou est, sur l’ordre de l’autorité, en tout ou en partie,
 détruite ou refoulée;
 
-47
-
-631.0
-
-Régime général
-
 2.
 
 lorsqu’une marchandise dédouanée avec acquit-à-caution ou avec passavant
@@ -2538,16 +2522,29 @@ ou d’une autorité fédérale, cantonale ou communale;
 lorsqu’une demande de supplément imposerait au redevable une charge qui,
 en raison de circonstances spéciales, serait contraire à l’équité;
 
-4.122 dans d’autres cas, lorsque, du fait de circonstances extraordinaires ne touchant pas la détermination des redevances, la perception aurait un caractère
+4.126 dans d’autres cas, lorsque, du fait de circonstances extraordinaires ne touchant pas la détermination des redevances, la perception aurait un caractère
 particulièrement rigoureux.
 2 La
 
 remise des droits est accordée par la Direction générale des douanes sur
 demande écrite accompagnée des pièces justificatives. Le délai pour présenter la
 demande est d’une année à compter de la fixation des redevances; le délai court dès
-l’expiration de la durée de validité d’un dédouanement intérimaire.123
+l’expiration de la durée de validité d’un dédouanement intérimaire.127
 
-Chapitre VI Organisation124
+126
+
+Introduit par le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
+(RO 1973 644 649; FF 1972 II 219).
+127 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
+(RO 1973 644 649; FF 1972 II 219).
+
+47
+
+631.0
+
+Régime général
+
+Chapitre VI Organisation128
 I. Autorités douanières
 1. Conseil fédéral
 Art. 128
@@ -2562,22 +2559,6 @@ Art. 129
 2 Le Département fédéral des finances soumet au Conseil fédéral les propositions et
 
 les préavis relatifs aux questions douanières relevant de cette autorité et assure l’exécution des décisions.
-
-122
-
-Introduit par le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
-(RO 1973 644 649; FF 1972 II 219).
-123 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
-(RO 1973 644 649; FF 1972 II 219).
-124 Voir aussi l’O du 11 déc. 2000 sur l’organisation du Département fédéral des finances
-(RS 172.215.1).
-
-48
-
-Loi fédérale sur les douanes
-
-631.0
-
 3 Il prend les mesures dont il est chargé en vertu de la présente loi ou d’autres pres-
 
 criptions et il surveille la gestion de l’Administration des douanes.
@@ -2610,6 +2591,17 @@ douane.
 
 organes sont réglés par la législation fédérale.
 
+128
+
+48
+
+Voir aussi l’O du 11 déc. 2000 sur l’organisation du Département fédéral des finances
+(RS 172.215.1).
+
+Loi fédérale sur les douanes
+
+631.0
+
 b. Direction générale des douanes
 Art. 131
 1 La Direction générale des douanes est l’organe directeur de la douane.
@@ -2625,24 +2617,13 @@ sections un chef de section.
 ment des services de la Direction générale.
 
 c. Arrondissements de douane
-Art. 132125
+Art. 132129
 
 aa. Répartition
 
 Le Conseil fédéral divise le territoire de la Confédération en arrondissements et fixe
 le lieu du siège des directions d’arrondissement.
-125
-
-Nouvelle teneur selon le ch. I 3 de la LF du 18 mars 1994 sur les mesures
-d’assainissement 1993, en vigueur depuis le 1er juin 1995 [RO 1994 1634 1639;
-FF 1993 IV 301].
-
-49
-
-631.0
 Art. 133
-
-Régime général
 
 bb. Organisation
 
@@ -2668,7 +2649,19 @@ autant que possible des besoins du commerce et du trafic.
 Les bureaux de douane créés à l’étranger en application de conventions internationales sont assimilés aux bureaux frontières.
 3 Des bureaux de douane peuvent être créés à l’intérieur du pays pour répondre à des
 
-intérêts économiques d’ordre général. Leur création peut être subordonnée à la condition que la commune ou les cercles intéressés contribuent par une subvention
+intérêts économiques d’ordre général. Leur création peut être subordonnée à la con129
+
+Nouvelle teneur selon le ch. I 3 de la LF du 18 mars 1994 sur les mesures
+d’assainissement 1993, en vigueur depuis le 1er juin 1995 [RO 1994 1634 1639;
+FF 1993 IV 301].
+
+49
+
+631.0
+
+Régime général
+
+dition que la commune ou les cercles intéressés contribuent par une subvention
 annuelle aux dépenses du service. Le montant de cette subvention est fixé dans chaque cas par la Direction générale des douanes.
 Art. 135
 
@@ -2681,19 +2674,8 @@ Art. 136
 cc. Compétence de la direction générale
 
 La Direction générale des douanes procède, dans les limites de la loi et du règlement
-d’exécution126, à la création ou à la suppression des bureaux de douane et édicte des
+d’exécution130, à la création ou à la suppression des bureaux de douane et édicte des
 prescriptions sur leurs attributions et leur classement.
-
-126
-
-50
-
-RS 631.01. Actuellement «ordonnance du 10 juillet 1926 relative à la loi sur les douanes
-(OLD)».
-
-Loi fédérale sur les douanes
-
-631.0
 
 e. Corps des gardes-frontière
 Art. 137
@@ -2702,13 +2684,13 @@ aa. Organisation
 
 1 Le corps des gardes-frontière surveille la frontière et assure la police des douanes.
 
-Il est organisé militairement et soumis au droit pénal127 et à la juridiction militaires.
+Il est organisé militairement et soumis au droit pénal131 et à la juridiction militaires.
 2 Le commandement supérieur du corps des gardes-frontière est exercé par la Direc-
 
 tion générale des douanes.
 3 A chaque direction d’arrondissement sont attribués un commandant du corps des
 
-gardes-frontière ainsi que le nombre nécessaire d’officiers, de sous-officiers, d’appointés et de gardes.128
+gardes-frontière ainsi que le nombre nécessaire d’officiers, de sous-officiers, d’appointés et de gardes.132
 4 Le commandant des gardes-frontière est sous les ordres immédiats du directeur
 
 d’arrondissement. Il est responsable du service de la troupe et de l’organisation de la
@@ -2721,7 +2703,22 @@ générale des douanes.
 6 La Direction générale des douanes édictera un règlement spécial sur l’organisation
 
 et le service du corps des gardes-frontière.
+
+130
+
+RS 631.01. Actuellement «ordonnance du 10 juillet 1926 relative à la loi sur les douanes
+(OLD)».
+131 RS 321.0
+132 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
+(RO 1973 644 649; FF 1972 II 219).
+
+50
+
+Loi fédérale sur les douanes
+
 Art. 138
+
+631.0
 
 bb. Attributions spéciales
 
@@ -2733,23 +2730,7 @@ des enclos contigus, sous réserve d’indemnité au propriétaire pour dommage 
 2 En cas de poursuite d’infractions douanières, le personnel du corps des gardes-
 
 frontière a les droits prévus à l’art. 89 de la présente loi ainsi qu’aux art. 48 et 51 de
-la loi fédérale du 22 mars 1974 sur le droit pénal administratif129.130
-
-127
-128
-
-RS 321.0
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
-(RO 1973 644 649; FF 1972 II 219).
-129 RS 313.0
-130 Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-51
-
-631.0
-
-Régime général
+la loi fédérale du 22 mars 1974 sur le droit pénal administratif133.134
 
 II. Concours
 1. Agents fédéraux
@@ -2759,10 +2740,10 @@ Art. 139
 douanières doivent être secondés par les agents des autres administrations fédérales.
 Ceux-ci leur signaleront sans retard, en leur communiquant tous les moyens de
 preuve, les infractions qu’ils constateront dans l’exercice de leurs fonctions.
-2 L’ordonnance du 10 juillet 1926 relative à la loi sur les douanes131 peut imposer à
+2 L’ordonnance du 10 juillet 1926 relative à la loi sur les douanes135 peut imposer à
 
 cet égard des obligations spéciales au personnel de La Poste Suisse et des Chemins
-de fer fédéraux.132
+de fer fédéraux.136
 3 Les fonctionnaires et employés fédéraux qui, par omission coupable, n’exécutent
 
 pas les obligations prévues dans le présent article, commettent une violation des
@@ -2773,31 +2754,26 @@ Art. 140
 Les agents de la police des cantons, districts, cercles et communes sont tenus de
 dénoncer aux autorités douanières toutes les infractions douanières qu’ils découvrent dans l’exercice de leurs fonctions et de seconder ces autorités dans la constatation des faits et la poursuite des coupables.
 
-III. Commission des recours
-Art. 141133
-1 Le Conseil fédéral crée la Commission des recours en matière de douane. Celle-ci
+133
+134
 
-est indépendante de l’administration.
-2 Il en règle l’organisation et en nomme les membres. Ceux-ci ne doivent pas faire
-
-partie de l’administration fédérale.
-
-131
-132
-
-RS 631.01
-Nouvelle teneur selon le ch. 13 de l’appendice à la loi du 30 avril 1997 sur l’organisation
+RS 313.0
+Nouvelle teneur selon le ch. 7 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RS 313.0).
+135 RS 631.01
+136 Nouvelle teneur selon le ch. 13 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RS 783.1).
-133 Nouvelle teneur selon le ch. II 5 de la LF du 24 juin 1977 (9e revision de l’AVS),
-en vigueur depuis le 1er mai 1978 (RO 1978 391 418; FF 1976 III 1).
 
-52
-
-Loi fédérale sur les douanes
+51
 
 631.0
 
-IV.134 Protection des données
+Régime général
+
+III.137 ...
+Art. 141
+
+IV.138 Protection des données
 Art. 141a
 
 Traitement des données
@@ -2862,7 +2838,22 @@ données, pour autant que d’autres actes législatifs le prévoient. Elle util
 
 sont tenues de fournir à l’Administration des douanes les renseignements nécessaires
 à l’exécution des lois qu’elle doit appliquer.
+
+137
+
+Abrogé par le ch. 50 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+138 Introduit par le ch. VI 6 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+
+52
+
+Loi fédérale sur les douanes
+
 Art. 141c
+
+631.0
 
 Communication de données à des autorités suisses
 
@@ -2873,18 +2864,6 @@ nécessaire à l’exécution des lois que ces autorités doivent appliquer.
 2 Peuvent en particulier être communiquées les données et connexions de données
 
 suivantes:
-134
-
-Introduit par le ch. VI 6 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-53
-
-631.0
-
-Régime général
-
 a.
 
 indications sur l’identité de personnes physiques et morales;
@@ -2941,7 +2920,17 @@ accordé à des autorités étrangères et internationales est régi par des acc
 
 3 Les données personnelles visées aux al. 1 et 2 ne doivent pas être transmises à des
 tiers sans l’assentiment de l’Administration des douanes. L’art. 6, al. 1, de la loi
-fédérale du 19 juin 1992 sur la protection des données135 est réservé.
+fédérale du 19 juin 1992 sur la protection des données139 est réservé.
+
+139
+
+RS 235.1
+
+53
+
+631.0
+
+Régime général
 
 Art. 141f
 
@@ -2953,16 +2942,6 @@ de vues ou de relevé afin de déceler le franchissement illégal de la frontiè
 dangers pour la sécurité à la frontière.
 2 Le Conseil fédéral fixe les modalités d’application.
 
-135
-
-54
-
-RS 235.1
-
-Loi fédérale sur les douanes
-
-631.0
-
 Chapitre VII Dispositions finales et transitoires
 I. Mise en vigueur et exécution
 Art. 142
@@ -2972,10 +2951,10 @@ Art. 142
 déroulement rapide et fluide du trafic le demande, mais aussi eu égard à des exigences impérieuses en vue de l’organisation judicieuse du travail des conducteurs de
 la marchandise, des importateurs et des destinataires, prévoir des simplifications
 dans les opérations douanières en tant qu’il n’en résulte pas une diminution des
-redevances.136
+redevances.140
 3 Il édicte les prescriptions nécessaires à l’exécution des traités internationaux, déci-
 
-sions et recommandations concernant la matière régie par la présente loi.137
+sions et recommandations concernant la matière régie par la présente loi.141
 
 II. Abrogation de prescriptions législatives
 Art. 143
@@ -2984,28 +2963,24 @@ Art. 143
 son entrée en vigueur.
 2 Sont notamment abrogés:
 
-136
-137
-138
-139
 140
 141
 142
+143
+144
+
+54
 
 1.
 
-la loi fédérale du 28 juin 1893 sur les douanes138, à l’exception des art. 46 à
+la loi fédérale du 28 juin 1893 sur les douanes142, à l’exception des art. 46 à
 53, qui demeurent applicables jusqu’à l’entrée en vigueur de dispositions
-réglant la matière à nouveau139;
+réglant la matière à nouveau143;
 
 2.
 
 les art. 2, al. 2, 7, 9 à 12 et 15 à 17 de la loi fédérale du 10 octobre 1902 sur
-le tarif des douanes140;
-
-3.
-
-la loi fédérale du 4 novembre 1910 concernant l’organisation de l’Administration des douanes141, à l’exception des art. 7 à 11, qui demeurent applicables jusqu’à l’entrée en vigueur de dispositions réglant la matière à nouveau142;
+le tarif des douanes144;
 
 Nouvelle teneur selon le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 1973
 (RO 1973 644 649; FF 1972 II 219).
@@ -3015,30 +2990,37 @@ Introduit par le ch. I de la LF du 6 oct. 1972, en vigueur depuis le 1er juin 19
 Ces articles ont également été abrogés depuis lors par l’art. 80 al. 2 de la LF du
 30 juin 1927 sur le statut des fonctionnaires (RS 1 459).
 [RS 6 705. RO 1959 1397 art. 12 al. 2]
+
+Loi fédérale sur les douanes
+
+631.0
+
+3.
+
+la loi fédérale du 4 novembre 1910 concernant l’organisation de l’Administration des douanes145, à l’exception des art. 7 à 11, qui demeurent applicables jusqu’à l’entrée en vigueur de dispositions réglant la matière à nouveau146;
+
+4.
+
+l’art. 4 de l’arrêté fédéral du 18 février 1921 concernant la restriction des
+importations147.
+
+Art. 144148
+Date de l’entrée en vigueur: 1er octobre 1926149
+
+145
+146
+
 [RO 27 99]
 Ces articles ont également été abrogés depuis lors par l’art. 80 al. 2 de la LF du
 30 juin 1927 sur le statut des fonctionnaires (RS 1 459).
+147 [RO 37 130 731, 38 438, 39 117 537, 40 484]
+148 Disp. trans. sans objet.
+149 ACF du 10 juillet 1926 (RO 42 361)
 
 55
 
 631.0
 
-Régime général
-
-4.
-
-l’art. 4 de l’arrêté fédéral du 18 février 1921 concernant la restriction des
-importations143.
-
-Art. 144144
-Date de l’entrée en vigueur: 1er octobre 1926145
-
-143
-144
-145
-
 56
 
-[RO 37 130 731, 38 438, 39 117 537, 40 484]
-Disp. trans. sans objet.
-ACF du 10 juillet 1926 (RO 42 361)
+Régime général
