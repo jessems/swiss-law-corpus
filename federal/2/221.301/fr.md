@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/320"
 title: "Loi fédérale du 3 octobre 2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (Loi sur la fusion, LFus)"
 short: "LFus"
 lang: "fr"
-version: "2004-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20040701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20040701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/320/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-320-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-221.301
 Loi fédérale
 sur la fusion, la scission, la transformation
 et le transfert de patrimoine
+
+221.301
+
 (Loi sur la fusion, LFus)
-du 3 octobre 2003 (Etat le 1er juin 2004)
+du 3 octobre 2003 (Etat le 19 décembre 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 122, al. 1, de la Constitution1,
@@ -48,17 +50,9 @@ Art. 2
 Définitions
 
 Au sens de la présente loi, on entend par:
-a.
-
-sujets: les sociétés, les fondations, les entreprises individuelles inscrites au
-registre du commerce et les instituts de droit public;
-
-b.
-
-sociétés: les sociétés de capitaux, les sociétés en nom collectif, les sociétés
-en commandite, les associations et les sociétés coopératives, pour autant
-qu’elles ne soient pas considérées comme des institutions de prévoyance au
-sens de la let. i;
+a.4 sujets: les sociétés, les fondations, les entreprises individuelles inscrites au
+registre du commerce, les sociétés en commandite de placement collectif, les
+sociétés d’investissement à capital variable et les instituts de droit public;
 
 RO 2004 2617
 1
@@ -67,12 +61,26 @@ RS 101
 FF 2000 3995
 3
 RS 251
+4
+Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
 
 1
 
 221.301
 
+5
+
+2
+
 Dispositions complémentaires et d'exécution du CO
+
+b.
+
+sociétés: les sociétés de capitaux, les sociétés en nom collectif, les sociétés
+en commandite, les associations et les sociétés coopératives, pour autant
+qu’elles ne soient pas considérées comme des institutions de prévoyance au
+sens de la let. i;
 
 c.
 
@@ -118,8 +126,14 @@ coopérative, pour autant qu’elle soit compétente en vertu des statuts;
 i.
 
 institutions de prévoyance: les institutions qui sont soumises à la surveillance prévue aux art. 61 et suivants de la loi fédérale du 25 juin 1982 sur la
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP)4 et qui
+prévoyance professionnelle vieillesse, survivants et invalidité (LPP)5 et qui
 jouissent de la personnalité juridique.
+
+RS 831.40
+
+221.301
+
+Loi sur la fusion
 
 Chapitre 2
 Section 1
@@ -144,16 +158,6 @@ de leur réunion en une nouvelle société (fusion par combinaison).
 2 La fusion entraîne la dissolution de la société transférante et sa radiation du registre
 
 du commerce.
-4
-
-2
-
-RS 831.40
-
-221.301
-
-Loi sur la fusion
-
 Art. 4
 
 Fusions autorisées
@@ -232,8 +236,12 @@ c.
 
 en tant que sociétés reprenantes, avec des sociétés coopératives sans capital
 social.
+3
 
+221.301
 Art. 5
+
+Dispositions complémentaires et d'exécution du CO
 
 Fusion d’une société en liquidation
 
@@ -251,12 +259,6 @@ Fusion de sociétés en cas de perte en capital ou de surendettement
 1 Une société dont la moitié de la somme du capital-actions ou du capital social et
 
 des réserves légales n’est plus couverte, ou qui est surendettée, ne peut fusionner
-3
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
-
 avec une autre société que si cette dernière dispose de fonds propres librement disponibles équivalant au montant du découvert et, le cas échéant, du surendettement.
 Cette exigence ne s’applique pas dans la mesure où des créanciers des sociétés participant à la fusion acceptent que leur créance soit placée à un rang inférieur à celui de
 toutes les autres créances.
@@ -297,6 +299,12 @@ spéciaux attachés aux parts sociales ou aux droits de sociétariat.
 
 jouissance de la société transférante, ou racheter leurs bons de jouissance à leur
 valeur réelle au moment de la conclusion du contrat de fusion.
+4
+
+221.301
+
+Loi sur la fusion
+
 Art. 8
 
 Dédommagement
@@ -307,12 +315,6 @@ ciés peuvent choisir entre les parts sociales ou les droits de sociétariat et 
 2 Les sociétés qui fusionnent peuvent également prévoir dans le contrat de fusion
 
 que seul un dédommagement sera versé.
-
-4
-
-221.301
-
-Loi sur la fusion
 
 Section 3
 
@@ -326,14 +328,14 @@ Augmentation de capital en cas de fusion par absorption
 
 dans la mesure où le maintien des droits des associés de la société transférante
 l’exige.
-2 Les dispositions du code des obligations (CO)5 concernant les apports en nature
+2 Les dispositions du code des obligations (CO)6 concernant les apports en nature
 ainsi que l’art. 651, al. 2, du CO ne s’appliquent pas aux fusions.
 
 Art. 10
 
 Fondation d’une nouvelle société en cas de fusion par combinaison
 
-Les dispositions du code civil (CC)6 et du CO7 concernant la fondation d’une société
+Les dispositions du code civil (CC)7 et du CO8 concernant la fondation d’une société
 s’appliquent à la fondation d’une nouvelle société dans le cadre d’une fusion par
 combinaison. Les dispositions concernant le nombre des fondateurs de sociétés de
 capitaux ainsi que les dispositions concernant les apports en nature ne sont pas
@@ -350,6 +352,11 @@ depuis la clôture du dernier bilan.
 2 L’établissement du bilan intermédiaire est régi par les dispositions et les principes
 
 relatifs aux comptes annuels. Les dispositions suivantes sont réservées:
+
+6
+7
+8
+
 a.
 
 il n’est pas nécessaire de procéder à un nouvel inventaire réel;
@@ -360,6 +367,16 @@ les évaluations figurant au dernier bilan ne sont modifiées qu’en fonction d
 mouvements d’écritures; les amortissements, les corrections de valeur et les
 provisions intérimaires ainsi que les changements importants de la valeur
 n’apparaissant pas dans les écritures doivent cependant être pris en considération.
+
+RS 220
+RS 210
+RS 220
+
+5
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
 
 Section 4
 
@@ -375,20 +392,7 @@ nistration des sociétés qui fusionnent.
 2 Il doit revêtir la forme écrite et doit être approuvé par les assemblées générales ou,
 
 à défaut, par les associés des sociétés qui fusionnent (art. 18).
-5
-6
-7
-
-RS 220
-RS 210
-RS 220
-
-5
-
-221.301
 Art. 13
-
-Dispositions complémentaires et d'exécution du CO
 
 Contenu du contrat de fusion
 
@@ -461,6 +465,10 @@ b.
 
 le contrat de fusion;
 
+221.301
+
+Loi sur la fusion
+
 c.
 
 le rapport d’échange des parts sociales et, le cas échéant, le montant de la
@@ -476,10 +484,6 @@ sociétariat;
 e.
 
 les particularités lors de l’évaluation des parts sociales eu égard à la détermination du rapport d’échange;
-
-221.301
-
-Loi sur la fusion
 
 f.
 
@@ -540,6 +544,12 @@ b.
 
 si le rapport d’échange des parts sociales ou le dédommagement est soutenable;
 
+7
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
+
 c.
 
 selon quelle méthode le rapport d’échange a été déterminé et pour quelles
@@ -555,12 +565,7 @@ e.
 à quelles particularités, lors de l’évaluation des parts sociales eu égard à la
 détermination du rapport d’échange, il a fallu veiller.
 
-7
-
-221.301
 Art. 16
-
-Dispositions complémentaires et d'exécution du CO
 
 Droit de consultation
 
@@ -610,6 +615,12 @@ qui fusionnent examinent si le contrat de fusion doit être modifié ou s’il y
 renoncer à la fusion; le cas échéant, ils retirent la proposition d’approbation du
 contrat de fusion. Dans le cas contraire, ils présentent à l’assemblée générale les raisons pour lesquelles le contrat de fusion ne doit pas être adapté.
 
+8
+
+221.301
+
+Loi sur la fusion
+
 Section 5
 
 Décision de fusion et inscription au registre du commerce
@@ -623,16 +634,10 @@ Décision de fusion
 supérieur de direction ou d’administration soumet le contrat de fusion à l’approbation de l’assemblée générale. Les majorités suivantes sont requises:
 a.
 
-8
-
 pour les sociétés anonymes et les sociétés en commandite par actions, les
 deux tiers au moins des voix attribuées aux actions représentées à
 l’assemblée générale et la majorité absolue des valeurs nominales des
 actions représentées;
-
-221.301
-
-Loi sur la fusion
 
 b.
 
@@ -676,7 +681,13 @@ qui disposent d’un droit de vote.
 la société transférante et si, en vertu de dispositions légales ou statutaires, une autre
 majorité que celle prévue pour la décision de fusion est requise pour la modification
 de ce but, l’approbation de la décision de fusion doit satisfaire à ces deux majorités.
+
+9
+
+221.301
 Art. 19
+
+Dispositions complémentaires et d'exécution du CO
 
 Droit de sortie en cas de fusion d’associations
 
@@ -692,12 +703,7 @@ Acte authentique
 1 La décision de fusion fait l’objet d’un acte authentique.
 2 La présente disposition ne s’applique pas à la fusion entre associations.
 
-9
-
-221.301
 Art. 21
-
-Dispositions complémentaires et d'exécution du CO
 
 Inscription au registre du commerce
 
@@ -708,7 +714,7 @@ la fusion au registre du commerce.
 2 Si la société reprenante doit augmenter son capital en raison de la fusion, les statuts
 
 modifiés et les constatations requises quant à l’augmentation du capital (art. 652g
-CO8) sont également soumis à l’office du registre du commerce.
+CO9) sont également soumis à l’office du registre du commerce.
 3 La société transférante est radiée du registre du commerce par l’inscription de la
 
 fusion.
@@ -722,7 +728,7 @@ Effets juridiques
 1 La fusion déploie ses effets dès son inscription au registre du commerce. A cette
 
 date, l’ensemble des actifs et passifs de la société transférante sont transférés de par
-la loi à la société reprenante. L’art. 34 de la loi du 6 octobre 1995 sur les cartels9 est
+la loi à la société reprenante. L’art. 34 de la loi du 6 octobre 1995 sur les cartels10 est
 réservé.
 2 La fusion d’associations qui ne sont pas inscrites au registre du commerce déploie
 ses effets une fois la décision de fusion prise par l’ensemble des associations.
@@ -739,8 +745,20 @@ Conditions
 
 a.
 
+9
+10
+
+10
+
 si la société de capitaux reprenante détient l’ensemble des parts sociales
 conférant droit de vote de la société de capitaux transférante;
+
+RS 220
+RS 251
+
+221.301
+
+Loi sur la fusion
 
 b.
 
@@ -752,12 +770,6 @@ de vote des sociétés de capitaux qui fusionnent.
 
 des parts sociales conférant droit de vote de la société de capitaux transférante, la
 fusion peut avoir lieu à des conditions simplifiées:
-
-8
-9
-
-10
-
 a.
 
 si les titulaires de parts minoritaires se voient offrir, outre des parts sociales
@@ -768,13 +780,6 @@ b.
 
 s’il ne résulte pas de la fusion une obligation de faire des versements supplémentaires, une obligation de fournir d’autres prestations personnelles ou une
 responsabilité personnelle pour les titulaires de parts minoritaires.
-
-RS 220
-RS 251
-
-221.301
-
-Loi sur la fusion
 
 Art. 24
 
@@ -818,7 +823,12 @@ compromet pas l’exécution de la créance.
 4 La société tenue de fournir des sûretés peut, en lieu et place, exécuter la créance
 
 dans la mesure où il n’en résulte aucun dommage pour les autres créanciers.
+11
+
+221.301
 Art. 26
+
+Dispositions complémentaires et d'exécution du CO
 
 Responsabilité personnelle des associés
 
@@ -833,17 +843,10 @@ la date à laquelle la fusion déploie ses effets. Si la créance ne devient exi
 qu’après la publication de la décision de fusion, la prescription court dès l’exigibilité. La limitation de la responsabilité personnelle ne s’applique pas aux associés qui
 assument également une responsabilité personnelle pour les dettes de la société
 reprenante.
-
-11
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
-
 3 Pour les emprunts par obligations et les autres titres d’obligation émis publique-
 
 ment, la responsabilité subsiste jusqu’à leur remboursement, à moins que le prospectus n’en dispose autrement. Sont réservées les dispositions concernant la communauté des créanciers dans les emprunts par obligations au sens des art. 1157 et
-suivants CO10.
+suivants CO11.
 Art. 27
 
 Transfert des rapports de travail, garantie et responsabilité
@@ -851,7 +854,7 @@ personnelle
 
 1 Le transfert des rapports de travail à la société reprenante est régi par l’art. 333
 
-CO11.
+CO12.
 2 Les travailleurs des sociétés qui fusionnent peuvent, conformément à l’art. 25, exi-
 
 ger la garantie des créances résultant du contrat de travail qui deviennent exigibles
@@ -866,20 +869,13 @@ Consultation de la représentation des travailleurs
 
 1 La consultation de la représentation des travailleurs est régie, tant pour la société
 
-transférante que pour la société reprenante, par l’art. 333a CO12.
+transférante que pour la société reprenante, par l’art. 333a CO13.
 2 La consultation a lieu avant la décision prévue à l’art. 18. L’organe supérieur de
 direction ou d’administration informe l’assemblée générale du résultat de la consultation lors de la décision.
-3 Si les dispositions des al. 1 et 2 ne sont pas respectées, la représentation des tra-
 
-vailleurs peut exiger du juge qu’il interdise l’inscription de la fusion au registre du
-commerce.
-4 La présente disposition s’applique également aux sociétés reprenantes dont le siège
-
-est à l’étranger.
-
-10
 11
 12
+13
 
 12
 
@@ -890,6 +886,14 @@ RS 220
 221.301
 
 Loi sur la fusion
+
+3 Si les dispositions des al. 1 et 2 ne sont pas respectées, la représentation des tra-
+
+vailleurs peut exiger du juge qu’il interdise l’inscription de la fusion au registre du
+commerce.
+4 La présente disposition s’applique également aux sociétés reprenantes dont le siège
+
+est à l’étranger.
 
 Chapitre 3
 Section 1
@@ -943,6 +947,12 @@ des parts sociales ou des droits de sociétariat de certaines ou de l’ensemble
 des sociétés participant à la scission qui ne soient pas proportionnels à leur
 participation antérieure (scission asymétrique).
 
+13
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
+
 Section 3
 Réduction de capital, augmentation de capital, fondation et bilan
 intermédiaire
@@ -951,31 +961,22 @@ Art. 32
 Réduction de capital en cas de séparation
 
 Si la société transférante réduit son capital en raison de la séparation, les art. 733,
-734, 788, al. 2, et 874, al. 2, CO13 ne sont pas applicables.
-13
-
-RS 220
-
-13
-
-221.301
+734, 788, al. 2, et 874, al. 2, CO14 ne sont pas applicables.
 Art. 33
-
-Dispositions complémentaires et d'exécution du CO
 
 Augmentation de capital
 
 1 La société reprenante augmente son capital dans la mesure où le maintien des
 
 droits des associés de la société transférante l’exige.
-2 Les dispositions du CO14 concernant les apports en nature ainsi que l’art. 651,
+2 Les dispositions du CO15 concernant les apports en nature ainsi que l’art. 651,
 
 al. 2, CO ne s’appliquent pas aux scissions.
 Art. 34
 
 Fondation d’une nouvelle société
 
-Les dispositions du CO15 concernant la fondation d’une société s’appliquent à la
+Les dispositions du CO16 concernant la fondation d’une société s’appliquent à la
 fondation d’une nouvelle société lors d’une scission. Les dispositions concernant le
 nombre des fondateurs de sociétés de capitaux et les apports en nature ne sont pas
 applicables.
@@ -991,6 +992,13 @@ importantes sont intervenues dans leur patrimoine depuis la clôture du dernier 
 2 L’établissement du bilan intermédiaire est régi par les dispositions et les principes
 
 relatifs aux comptes annuels. Les dispositions suivantes sont réservées:
+
+14
+15
+16
+
+14
+
 a.
 
 il n’est pas nécessaire de procéder à un nouvel inventaire réel;
@@ -1001,6 +1009,14 @@ les évaluations figurant au dernier bilan ne sont modifiées qu’en fonction d
 mouvements d’écritures; les amortissements, les corrections de valeur et les
 provisions intérimaires ainsi que les changements importants de la valeur
 n’apparaissant pas dans les écritures sont cependant pris en considération.
+
+RS 220
+RS 220
+RS 220
+
+221.301
+
+Loi sur la fusion
 
 Section 4
 Contrat de scission, projet de scission, rapport de scission
@@ -1019,18 +1035,6 @@ des sociétés qui vont être constituées, l’organe supérieur de direction o
 3 Le contrat ou le projet de scission revêt la forme écrite et est soumis à l’appro-
 
 bation de l’assemblée générale (art. 43).
-14
-15
-
-14
-
-RS 220
-RS 220
-
-221.301
-
-Loi sur la fusion
-
 Art. 37
 
 Contenu du contrat ou du projet de scission
@@ -1088,6 +1092,13 @@ Valeurs patrimoniales non attribuées
 1 Les objets du patrimoine actif qui ne peuvent être attribués sur la base du contrat
 
 ou du projet de scission:
+
+15
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
+
 a.
 
 appartiennent, en cas de division, en copropriété à l’ensemble des sociétés
@@ -1113,12 +1124,6 @@ le rapport en commun.
 2 Les petites et moyennes entreprises peuvent renoncer à l’établissement d’un rap-
 
 port de scission moyennant l’approbation de tous les associés.
-15
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
-
 3 Le rapport explique et justifie du point de vue juridique et économique:
 
 a.
@@ -1168,6 +1173,13 @@ ainsi que du rapport de scission
 
 L’art. 15 s’applique par analogie à la vérification du contrat ou du projet de scission
 ainsi que du rapport de scission.
+
+16
+
+221.301
+
+Loi sur la fusion
+
 Art. 41
 
 Droit de consultation
@@ -1198,13 +1210,6 @@ tion prévue à l’al. 1 moyennant l’approbation de tous les associés.
 3 Les associés peuvent exiger des sociétés participant à la scission des copies des
 
 documents énumérés à l’al. 1. Celles-ci sont mises à leur disposition gratuitement.
-
-16
-
-221.301
-
-Loi sur la fusion
-
 4 Chacune des sociétés participant à la scission annonce la possibilité d’exercer le
 
 droit de consultation par une publication dans la Feuille officielle suisse du commerce.
@@ -1238,6 +1243,12 @@ Acte authentique
 
 La décision de scission fait l’objet d’un acte authentique.
 
+17
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
+
 Section 6
 
 Protection des créanciers et des travailleurs
@@ -1262,13 +1273,7 @@ compromet pas l’exécution de la créance.
 3 La société tenue de fournir des sûretés peut, en lieu et place, exécuter la créance
 
 dans la mesure où il n’en résulte aucun dommage pour les autres créanciers.
-
-17
-
-221.301
 Art. 47
-
-Dispositions complémentaires et d'exécution du CO
 
 Responsabilité subsidiaire des sociétés participant à la scission
 
@@ -1311,7 +1316,18 @@ Art. 49
 Transfert des rapports de travail, garantie et responsabilité
 personnelle
 
-1 Le transfert des rapports de travail est régi par l’art. 333 CO16.
+1 Le transfert des rapports de travail est régi par l’art. 333 CO17.
+
+17
+
+18
+
+RS 220
+
+221.301
+
+Loi sur la fusion
+
 2 Les travailleurs des sociétés participant à la scission peuvent, conformément à
 l’art. 46, exiger la garantie des créances résultant du contrat de travail qui deviennent
 exigibles jusqu’à la date à laquelle les rapports de travail pourraient normalement
@@ -1323,16 +1339,6 @@ Art. 50
 Consultation de la représentation des travailleurs
 
 L’art. 28 s’applique à la consultation de la représentation des travailleurs.
-
-16
-
-18
-
-RS 220
-
-221.301
-
-Loi sur la fusion
 
 Section 7
 
@@ -1357,7 +1363,7 @@ Effets juridiques
 
 La scission déploie ses effets dès son inscription au registre du commerce. A cette
 date, l’ensemble des actifs et passifs énumérés dans l’inventaire sont transférés de
-par la loi aux sociétés reprenantes. L’art. 34 de la loi du 6 octobre 1995 sur les cartels17 est réservé.
+par la loi aux sociétés reprenantes. L’art. 34 de la loi du 6 octobre 1995 sur les cartels18 est réservé.
 
 Chapitre 4
 Section 1
@@ -1376,6 +1382,8 @@ Transformations autorisées
 
 1 Une société de capitaux peut se transformer:
 
+18
+
 a.
 
 en une société de capitaux de forme juridique différente;
@@ -1383,6 +1391,14 @@ en une société de capitaux de forme juridique différente;
 b.
 
 en une société coopérative.
+
+RS 251
+
+19
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
 
 2 Une société en nom collectif peut se transformer:
 
@@ -1400,8 +1416,6 @@ en une société en commandite.
 
 3 Une société en commandite peut se transformer:
 
-17
-
 a.
 
 en une société de capitaux;
@@ -1413,14 +1427,6 @@ en une société coopérative;
 c.
 
 en une société en nom collectif.
-
-RS 251
-
-19
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
 
 4 Une société coopérative peut se transformer:
 
@@ -1466,10 +1472,20 @@ commanditaires.
 
 3 La continuation des affaires d’une société en nom collectif ou en commandite sous
 
-la forme d’une entreprise individuelle au sens de l’art. 579 CO18 est réservée.
+la forme d’une entreprise individuelle au sens de l’art. 579 CO19 est réservée.
 4 Les dispositions du présent chapitre ne s’appliquent pas à la transformation prévue
 
 par le présent article.
+
+19
+
+20
+
+RS 220
+
+221.301
+
+Loi sur la fusion
 
 Section 2
 
@@ -1492,17 +1508,6 @@ de vote aux titulaires de parts sociales sans droit de vote.
 
 associés titulaires de droits spéciaux attachés aux parts sociales ou aux droits de
 sociétariat.
-
-18
-
-20
-
-RS 220
-
-221.301
-
-Loi sur la fusion
-
 5 La société attribue des droits équivalents aux titulaires de bons de jouissance, ou
 
 rachète leurs bons de jouissance à leur valeur réelle au moment de l’établissement du
@@ -1516,7 +1521,7 @@ Art. 57
 
 Dispositions concernant la fondation
 
-En cas de transformation, les dispositions du CC19 et du CO20 concernant la fondation d’une société correspondante sont applicables. Les dispositions concernant le
+En cas de transformation, les dispositions du CC20 et du CO21 concernant la fondation d’une société correspondante sont applicables. Les dispositions concernant le
 nombre des fondateurs de sociétés de capitaux et les apports en nature ne sont pas
 applicables.
 Art. 58
@@ -1531,6 +1536,10 @@ dernier bilan.
 2 L’établissement du bilan intermédiaire est régi par les dispositions et les principes
 
 relatifs aux comptes annuels. Les dispositions suivantes sont réservées:
+
+20
+21
+
 a.
 
 il n’est pas nécessaire de procéder à un nouvel inventaire réel;
@@ -1541,6 +1550,15 @@ les évaluations figurant au dernier bilan ne sont modifiées qu’en fonction d
 mouvements d’écritures; les amortissements, les corrections de valeur et les
 provisions intérimaires ainsi que les changements importants de la valeur
 n’apparaissant pas dans les écritures sont cependant pris en considération.
+
+RS 210
+RS 220
+
+21
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
 
 Section 4
 Projet de transformation, rapport de transformation et vérification
@@ -1554,19 +1572,7 @@ mation.
 2 Le projet de transformation revêt la forme écrite et est soumis à l’approbation de
 
 l’assemblée générale ou, à défaut, des associés, conformément à l’art. 64.
-
-19
-20
-
-RS 210
-RS 220
-
-21
-
-221.301
 Art. 60
-
-Dispositions complémentaires et d'exécution du CO
 
 Contenu du projet de transformation
 
@@ -1597,6 +1603,8 @@ transformation.
 port de transformation moyennant l’approbation de tous les associés.
 3 Le rapport explique et justifie du point de vue juridique et économique:
 
+22
+
 a.
 
 le but et les conséquences de la transformation;
@@ -1624,6 +1632,10 @@ f.
 les obligations qui peuvent être imposées aux associés dans la nouvelle
 forme juridique.
 
+221.301
+
+Loi sur la fusion
+
 Art. 62
 
 Vérification du projet de transformation et du rapport
@@ -1640,13 +1652,6 @@ l’approbation de tous les associés.
 4 Le réviseur vérifie si les conditions de la transformation sont remplies, en particu-
 
 lier si le statut juridique des associés sera maintenu après la transformation.
-
-22
-
-221.301
-
-Loi sur la fusion
-
 Art. 63
 
 Droit de consultation
@@ -1699,6 +1704,11 @@ générale et la majorité absolue des valeurs nominales des actions représent�
 d’autres prestations personnelles est introduite suite à la transformation de la
 société en une société à responsabilité limitée, l’approbation des actionnaires
 concernés par celle-ci;
+23
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
 
 b.
 
@@ -1719,11 +1729,6 @@ e.
 
 pour les associations, au moins trois quarts des membres présents à
 l’assemblée générale.
-23
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
 
 2 Pour les sociétés en nom collectif et les sociétés en commandite, le projet de trans-
 
@@ -1762,17 +1767,20 @@ Transfert de patrimoine
 Dispositions générales
 
 Art. 69
-1 Les sociétés et entreprises individuelles inscrites au registre du commerce peuvent
+1 Les sociétés et entreprises individuelles inscrites au registre du commerce, les
 
-transférer tout ou partie de leur patrimoine avec actifs et passifs à un autre sujet de
-droit privé. Le chapitre 3 s’applique si les associés de la société transférante reçoivent des parts sociales ou des droits de sociétariat de la société reprenante.
-2 Les dispositions légales et statutaires concernant la protection du capital et la liquidation sont réservées.
-
+sociétés en commandite de placement collectif et les sociétés d’investissement à
+capital variable peuvent transférer tout ou partie de leur patrimoine avec actifs et
 24
 
 221.301
 
 Loi sur la fusion
+
+passifs à un autre sujet de droit privé. 22 Le chapitre 3 s’applique si les associés de la
+société transférante reçoivent des parts sociales ou des droits de sociétariat de la
+société reprenante.
+2 Les dispositions légales et statutaires concernant la protection du capital et la liquidation sont réservées.
 
 Section 2
 
@@ -1830,7 +1838,18 @@ Objets du patrimoine actif non attribués
 Les objets du patrimoine actif ainsi que les créances et les droits immatériels qui ne
 peuvent être attribués sur la base de l’inventaire demeurent au sein du sujet transférant.
 
+22
+
+Nouvelle teneur selon le ch. II 1 de l'annexe à la loi du 23 juin 2006 sur les placements
+collectifs, en vigueur depuis le 1er janv. 2007 (RS 951.31).
+
+25
+
+221.301
+
 Section 3
+
+Dispositions complémentaires et d'exécution du CO
 
 Inscription au registre du commerce et effets juridiques
 
@@ -1842,18 +1861,9 @@ l’inscription du transfert de patrimoine au registre du commerce.
 
 commerce. A cette date, l’ensemble des actifs et passifs énumérés dans l’inventaire
 sont transférés de par la loi au sujet reprenant. L’art. 34 de la loi du 6 octobre 1995
-sur les cartels21 est réservé.
-21
-
-RS 251
-
-25
-
-221.301
+sur les cartels23 est réservé.
 
 Section 4
-
-Dispositions complémentaires et d'exécution du CO
 
 Information des associés
 
@@ -1907,8 +1917,16 @@ cette publication, le délai de prescription court à compter de l’exigibilit�
 3 Les sujets participant au transfert de patrimoine garantissent les créances:
 
 a.
+23
+
+26
 
 si la responsabilité solidaire s’éteint avant la fin du délai de trois ans;
+RS 251
+
+221.301
+
+Loi sur la fusion
 
 b.
 
@@ -1919,18 +1937,11 @@ constitue pas une protection suffisante.
 
 tés peuvent, en lieu et place, exécuter la créance dans la mesure où il n’en résulte
 aucun dommage pour les autres créanciers.
-
-26
-
-221.301
-
-Loi sur la fusion
-
 Art. 76
 
 Transfert des rapports de travail et responsabilité solidaire
 
-1 Le transfert des rapports de travail au sujet reprenant est régi par l’art. 333 CO22.
+1 Le transfert des rapports de travail au sujet reprenant est régi par l’art. 333 CO24.
 2 L’art. 75 s’applique à l’ensemble des dettes résultant du contrat de travail qui
 
 deviennent exigibles jusqu’à la date à laquelle les rapports de travail pourraient normalement prendre fin ou prendront fin si le travailleur s’oppose au transfert.
@@ -1940,7 +1951,7 @@ Consultation de la représentation des travailleurs
 
 1 La consultation de la représentation des travailleurs est régie, tant pour le sujet
 
-transférant que pour le sujet reprenant, par l’art. 333a CO23.
+transférant que pour le sujet reprenant, par l’art. 333a CO25.
 2 Si les dispositions de l’al. 1 ne sont pas respectées, la représentation des travail-
 
 leurs peut exiger du juge qu’il interdise l’inscription du transfert de patrimoine au
@@ -1961,7 +1972,7 @@ Principe
 1 Les fondations peuvent fusionner entre elles.
 2 La fusion n’est autorisée que si elle est objectivement justifiée et, en particulier, si
 
-elle favorise le maintien et la réalisation du but de la fondation. Les éventuelles prétentions juridiques des destinataires des fondations participantes doivent être maintenues. L’art. 86 CC24 est applicable si une modification du but est nécessaire en vue
+elle favorise le maintien et la réalisation du but de la fondation. Les éventuelles prétentions juridiques des destinataires des fondations participantes doivent être maintenues. L’art. 86 CC26 est applicable si une modification du but est nécessaire en vue
 de la fusion.
 Art. 79
 
@@ -1972,9 +1983,19 @@ Contrat de fusion
 fusionnent.
 2 Le contrat contient:
 
-22
-23
 24
+25
+26
+
+RS 220
+RS 220
+RS 210
+
+27
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
 
 a.
 
@@ -1985,16 +2006,7 @@ b.
 
 des indications sur le statut, au sein de la fondation reprenante, des destinataires ayant des prétentions juridiques;
 
-RS 220
-RS 220
-RS 210
-
-27
-
-221.301
 c.
-
-Dispositions complémentaires et d'exécution du CO
 
 la date à partir de laquelle les actes de la fondation transférante sont considérés comme accomplis pour le compte de la fondation reprenante.
 
@@ -2132,7 +2144,7 @@ Principe
 2 La fusion d’institutions de prévoyance n’est autorisée que si le but de prévoyance
 
 ainsi que les droits et les prétentions des assurés sont maintenus.
-3 Les dispositions du droit des fondations (art. 80 ss CC25) et la LPP26 sont réser-
+3 Les dispositions du droit des fondations (art. 80 ss CC27) et la LPP28 sont réser-
 
 vées.
 Art. 89
@@ -2166,8 +2178,8 @@ prévoyance reprenante.
 
 3 Le contrat de fusion revêt la forme écrite.
 
-25
-26
+27
+28
 
 30
 
@@ -2407,7 +2419,7 @@ Droits de mutation
 Art. 103
 La perception de droits de mutation cantonaux ou communaux est exclue en cas de
 restructuration au sens des art. 8, al. 3, et 24, al. 3 et 3quater, de la loi fédérale du
-14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes27. Les émoluments couvrant les frais occasionnés sont réservés.
+14 décembre 1990 sur l’harmonisation des impôts directs des cantons et des communes29. Les émoluments couvrant les frais occasionnés sont réservés.
 
 Section 3
 
@@ -2421,7 +2433,7 @@ auprès de l’office du registre foncier, l’inscription de l’ensemble des m
 qui résultent de la fusion, de la scission ou de la transformation dans le délai de trois
 mois à compter de la date à laquelle ces opérations déploient leurs effets.
 
-27
+29
 
 34
 
@@ -2477,6 +2489,12 @@ demandeur.
 sociétariat n’a pas d’effet sur la validité de la décision de fusion, de scission ou de
 transformation.
 
+35
+
+221.301
+
+Dispositions complémentaires et d'exécution du CO
+
 Section 5
 Annulabilité des décisions de fusion, de scission, de transformation ou
 de transfert de patrimoine par les associés
@@ -2487,12 +2505,6 @@ Principe
 1 Si les dispositions de la présente loi ne sont pas respectées, les associés des sujets
 
 participants qui n’ont pas approuvé la décision de fusion, de scission ou de transformation peuvent l’attaquer en justice dans le délai de deux mois à compter de la
-35
-
-221.301
-
-Dispositions complémentaires et d'exécution du CO
-
 publication dans la Feuille officielle suisse du commerce. Si la publication n’est pas
 requise, le délai court à compter de la date de la décision.
 2 Les associés peuvent également attaquer la décision si elle a été prise par l’organe
@@ -2523,12 +2535,22 @@ intentionnellement ou par négligence à leurs devoirs. La responsabilité des f
 
 ou de la transformation répondent envers les sujets, de même qu’envers chaque
 associé et chaque créancier, du dommage qu’ils leur causent en manquant intentionnellement ou par négligence à leurs devoirs.
-3 Les art. 756, 759 et 760 CO28 sont applicables. En cas de faillite d’une société de
+3 Les art. 756, 759 et 760 CO30 sont applicables. En cas de faillite d’une société de
 capitaux ou d’une société coopérative, les art. 757, 764, al. 2, 827 et 920 CO sont
 applicables par analogie.
 4 La responsabilité des personnes qui agissent pour le compte d’un institut de droit
 
 public est régie par le droit public.
+
+30
+
+36
+
+RS 220
+
+221.301
+
+Loi sur la fusion
 
 Chapitre 10 Dispositions finales
 Art. 109
@@ -2543,16 +2565,6 @@ Disposition transitoire
 La présente loi s’applique aux fusions, aux scissions, aux transformations et aux
 transferts de patrimoine dont l’inscription au registre du commerce est requise après
 son entrée en vigueur.
-28
-
-36
-
-RS 220
-
-221.301
-
-Loi sur la fusion
-
 Art. 111
 
 Référendum et entrée en vigueur
@@ -2565,9 +2577,9 @@ tions de la présente loi.
 Date de l’entrée en vigueur:
 Art. 103:
 
-29
+31
 
-1er juillet 200429
+1er juillet 200431
 1er juillet 2009
 
 ACF du 21 avril 2004 (RO 2004 2653).
@@ -2584,11 +2596,11 @@ Annexe
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 4 octobre 1991 sur le droit foncier rural30
+1. Loi fédérale du 4 octobre 1991 sur le droit foncier rural32
 Art. 62, let. g
 ...
 
-2. Code des obligations31
+2. Code des obligations33
 Art. 181, al. 2 et 4
 ...
 Art. 182
@@ -2604,8 +2616,8 @@ Abrogés
 Art. 770, al. 3
 Abrogé
 
-30
-31
+32
+33
 
 38
 
@@ -2632,16 +2644,16 @@ Dispositions finales et transitoires des titres vingt-quatrième
 Art. 4
 Abrogé
 
-3. Loi du 24 mars 2000 sur les fors32
+3. Loi du 24 mars 2000 sur les fors34
 Art. 29a
 ...
 
-4. Loi fédérale du 18 décembre 1987 sur le droit international privé33
+4. Loi fédérale du 18 décembre 1987 sur le droit international privé35
 Art. 161, titre marginal
 ...
 
-32
-33
+34
+35
 
 RS 272. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 291. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2665,19 +2677,19 @@ Art. 164a à 164b
 Art. 165, titre marginal
 ...
 
-5. Code pénal34
+5. Code pénal36
 Art. 326ter
 ...
 
-6. Loi fédérale du 27 juin 1973 sur les droits de timbre35
+6. Loi fédérale du 27 juin 1973 sur les droits de timbre37
 Art. 6, al. 1, let. abis
 Ne concerne que le texte allemand
 Art. 9, al. 1, let. e
 ...
 Art. 14, al. 1, let. b, i et j
 ...
-34
-35
+36
+37
 
 40
 
@@ -2688,7 +2700,7 @@ Loi sur la fusion
 
 221.301
 
-7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct36
+7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct38
 Art. 19, titre et al. 1 et 2
 ...
 Art. 61
@@ -2697,7 +2709,7 @@ Art. 64, al. 1bis
 ...
 
 8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes37
+directs des cantons et des communes39
 Art. 8, al. 3 et 3bis
 ...
 Art. 12, al. 4, let. a
@@ -2707,13 +2719,13 @@ Art. 24, al. 3, 3ter, 3quater, 3quinquies et 4bis
 Art. 72e
 ...
 
-9. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé38
+9. Loi fédérale du 13 octobre 1965 sur l’impôt anticipé40
 Art. 5, al. 1, let. a
 ...
 
-36
-37
 38
+39
+40
 
 RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 RS 642.14. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
@@ -2726,26 +2738,29 @@ RS 642.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
 Dispositions complémentaires et d'exécution du CO
 
 10. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité39
+vieillesse, survivants et invalidité41
 Art. 62, al. 3
 ...
 
-11. Loi du 8 novembre 1934 sur les banques40
+11. Loi du 8 novembre 1934 sur les banques42
 Art. 14
 Abrogé
 
-12. Loi du 23 juin 1978 sur la surveillance des assurances41
+12. Loi du 23 juin 1978 sur la surveillance des assurances43
 Art. 9a
 ...
 Art. 42, al. 1, let. a, ch. 1
 ...
 
-39
-40
 41
+42
+43
 
 42
 
 RS 831.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 952.0
-RS 961.01. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+[RO 1978 1836, 1988 414, 1992 288 annexe ch. 66 733 disp. fin. art. 7 ch. 3 2363 annexe
+ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe
+ch. 28, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12. RO 2005 5269
+annexe ch. I 3]
