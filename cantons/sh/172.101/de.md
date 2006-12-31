@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/71457/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -169,7 +169,7 @@ Tourismus
 Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
 
 f) Justizverwaltung (inkl. Staatsanwaltschaft)
-g) Strafvollzug 5)
+g) Justizvollzug 20)
 h) Gefängnis 5)
 i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Vormundschaft, Erbschaft und Ehevermittlung
 j) Gemeindewesen, soweit nicht andere Departemente zuständig sind
@@ -334,3 +334,6 @@ Januar 2006 (Amtsblatt 2005, S. 1785).
 2006 (Amtsblatt 2005, S. 1785).
 19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
 2006 (Amtsblatt 2006, S. 86).
+
+20) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1. Januar
+2007 (Amtsblatt 2006, S. 1851).
