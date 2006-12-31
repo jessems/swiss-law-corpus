@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI)"
 short: "LMI"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le marché intérieur
 943.02
 
 (LMI)
-du 6 octobre 1995 (Etat le 20 juin 2006)
+du 6 octobre 1995 (Etat le 1er janvier 2007)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 94 et 951 de la Constitution2,3
@@ -29,7 +29,6 @@ But et objet
 
 Art. 1
 1 La présente loi garantit à toute personne ayant son siège ou son établissement en
-
 Suisse l’accès libre et non discriminatoire au marché afin qu’elle puisse exercer une
 activité lucrative sur tout le territoire suisse.
 2 Elle vise en particulier à:
@@ -54,27 +53,6 @@ renforcer la cohésion économique de la Suisse.
 
 lienne ayant pour but un gain.5
 
-RO 1996 1738
-1
-Les al. 1 et 2, 2e phrase, de cette disposition correspondent aux art. 31bis, al. 2, et 33,
-al. 2, de la constitution du 29 mai 1874 [RS 1 3].
-2
-RS 101
-3
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2363 2366; FF 2005 421).
-4
-FF 1995 I 1193
-5
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2363 2366; FF 2005 421).
-
-1
-
-943.02
-
-Commerce
-
 Section 2
 
 Principes de la liberté d’accès au marché
@@ -86,6 +64,27 @@ Liberté d’accès au marché
 1 Toute personne a le droit d’offrir des marchandises, des services et des prestations
 
 de travail sur tout le territoire suisse pour autant que l’exercice de l’activité lucrative
+RO 1996 1738
+1
+Les al. 1 et 2, 2e phrase, de cette disp. correspondent aux art. 31bis, al. 2, et 33, al. 2, de la
+Cst. du 29 mai 1874 [RS 1 3].
+2
+RS 101
+3
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+4
+FF 1995 I 1193
+5
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+
+1
+
+943.02
+
+Exercice du commerce
+
 en question soit licite dans le canton ou la commune où elle a son siège ou son établissement.
 2 La Confédération, les cantons, les communes et les autres organes assumant des
 
@@ -114,27 +113,6 @@ Elle peut exiger de l’autorité cantonale que la décision lui soit communiqu�
 
 entreprises privées doit faire l’objet d’un appel d’offres et ne peut discriminer des
 personnes ayant leur établissement ou leur siège en Suisse.9
-
-6
-7
-8
-9
-
-2
-
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-
-943.02
-
-Marché intérieur
-
 Art. 310
 
 Restrictions à la liberté d’accès au marché
@@ -143,6 +121,15 @@ Restrictions à la liberté d’accès au marché
 
 trictions doivent prendre la forme de charges ou de conditions et ne sont autorisées
 que si elles:
+
+6
+7
+8
+9
+10
+
+2
+
 a.
 
 s’appliquent de la même façon aux offreurs locaux;
@@ -154,6 +141,20 @@ sont indispensables à la préservation d’intérêts publics prépondérants;
 c.
 
 répondent au principe de la proportionnalité.
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+
+Marché intérieur. LF
+
+943.02
 
 2 Les restrictions ne répondent pas au principe de la proportionnalité lorsque:
 
@@ -190,35 +191,14 @@ Reconnaissance des certificats de capacité
 
 d’exercer une activité lucrative sont valables sur tout le territoire suisse pour autant
 qu’ils ne fassent pas l’objet de restrictions au sens de l’art. 3.
-2 ...11
+2 …11
 3 Si le certificat de capacité ne répond que partiellement aux exigences en vigueur au
 
 lieu de destination, l’intéressé peut apporter la preuve qu’il a acquis les connaissances requises d’une autre manière dans le cadre d’une formation ou d’une activité
 pratique.
-3bis La reconnaissance de certificats de capacité pour les activités lucratives couver-
-
-tes par l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la
+3bis La reconnaissance de certificats de capacité pour les activités lucratives couvertes par l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la
 Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
 des personnes12 est régie par cet accord.13
-10
-11
-12
-13
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2363 2366; FF 2005 421).
-Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-RS 0.142.112.681
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-
-3
-
-943.02
-
-Commerce
-
 4 Lorsque les cantons prévoient la reconnaissance mutuelle des certificats de capaci-
 
 té dans un accord intercantonal, les dispositions de ce dernier l’emportent sur la présente loi.
@@ -230,6 +210,22 @@ Marchés publics
 
 des tâches cantonales ou communales sont régis par le droit cantonal ou intercantonal. Ces prescriptions, et les décisions fondées sur elles, ne doivent pas discriminer
 les personnes ayant leur siège ou leur établissement en Suisse d’une manière contraire à l’art. 3.
+11
+12
+13
+
+Abrogé par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006 (RO 2006 2363
+2366; FF 2005 421).
+RS 0.142.112.681
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+
+3
+
+943.02
+
+Exercice du commerce
+
 2 Les cantons, les communes et les autres organes assumant des tâches cantonales et
 
 communales veillent à ce que les projets de marchés publics de grande importance
@@ -254,20 +250,9 @@ accorde la réciprocité.
 
 Section 314
 
-...
+…
 
 Art. 7
-
-14
-
-4
-
-Abrogée par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-
-943.02
-
-Marché intérieur
 
 Section 4
 
@@ -291,7 +276,21 @@ concernées.
 
 la bonne exécution de l’art. 4, al. 3bis, et peut formuler des recommandations à cet
 effet.15
+14
+15
+
+4
+
+Abrogée par le ch. I de la LF du 16 déc. 2005, avec effet au 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+
+Marché intérieur. LF
+
 Art. 8a16
+
+943.02
 
 Entraide administrative
 
@@ -308,11 +307,11 @@ Violation de l’obligation de renseigner
 
 1 Quiconque ne remplit pas son obligation de renseigner aux termes de l’art. 8b ou
 
-ne le fait qu’en partie est puni d’une amende de 10 000 francs au plus.
+ne le fait qu’en partie est puni de l’amende.19
 2 La Commission de la concurrence poursuit et juge les violations de l’obligation de
 
 renseigner conformément aux procédures prévues par la loi fédérale du 22 mars
-197419 sur le droit pénal administratif.
+197420 sur le droit pénal administratif.
 Art. 9
 
 Voies de droit
@@ -320,42 +319,49 @@ Voies de droit
 1 Les restrictions à la liberté d’accès au marché, en particulier en matière de marchés
 
 publics, doivent faire l’objet de décisions sujettes à recours.
-15
+2 Le droit cantonal prévoit au moins une voie de recours devant une autorité indé-
+
+pendante de l’administration.21
+2bis La Commission de la concurrence peut, pour faire constater qu’une décision restreint indûment l’accès au marché, déposer un recours.22
+3 Si, en matière de marchés publics, un recours est fondé et qu’un contrat a déjà été
+
+passé avec le soumissionnaire, l’instance de recours se borne à constater dans quelle
+mesure la décision contestée viole le droit déterminant.23
+4 Pour les décisions rendues par des organes de la Confédération, les dispositions
+
+générales de la procédure administrative fédérale sont applicables.
+
 16
 17
 18
 19
+20
+21
+22
+23
 
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
 (RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
 (RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
 (RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
+Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 313.0
+Nouvelle teneur selon le ch. 138 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RS 173.32).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
+Nouvelle teneur selon le ch. 138 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 5
 
 943.02
-
-Commerce
-
-2 Le droit cantonal prévoit au moins une voie de recours devant une autorité indé-
-
-pendante de l’administration.20
-2bis La Commission de la concurrence peut, pour faire constater qu’une décision res-
-
-treint indûment l’accès au marché, déposer un recours.21
-3 Si, en matière de marchés publics, un recours est fondé et qu’un contrat a déjà été
-
-passé avec le soumissionnaire, l’instance de recours se borne à constater dans quelle
-mesure la décision contestée viole le droit applicable.22
-4 Pour les décisions rendues par des organes de la Confédération, les dispositions
-
-générales de la procédure administrative fédérale sont applicables.
 Art. 10
+
+Exercice du commerce
 
 Expertises et audition de la Commission de la concurrence
 
@@ -364,15 +370,13 @@ Expertises et audition de la Commission de la concurrence
 présente loi à l’intention des autorités administratives fédérales, cantonales et communales ainsi que des autorités judiciaires.
 2 Elle peut être entendue dans la procédure devant le Tribunal fédéral.
 
-Art. 10a23
+Art. 10a24
 
 Publication de recommandations, d’expertises,
 de décisions et de jugements
 
 1 La Commission de la concurrence peut publier ses recommandations et expertises.
-2 Les autorités et tribunaux transmettent spontanément à la Commission de la concur-
-
-rence une version complète des décisions et des jugements rendus en application de
+2 Les autorités et tribunaux transmettent spontanément à la Commission de la concurrence une version complète des décisions et des jugements rendus en application de
 la présente loi. La Commission de la concurrence rassemble ces décisions et jugements et peut les publier périodiquement.
 
 Section 5
@@ -388,28 +392,8 @@ Adaptations de prescriptions légales
 cantons, les communes et les autres organes assumant des tâches publiques adaptent
 leurs prescriptions à celles de la présente loi et édictent les dispositions d’organisation nécessaires.
 2 Pour ce faire, ils peuvent demander des recommandations à la Commission de la
+
 concurrence et à d’autres services de la Confédération.
-
-20
-21
-22
-23
-
-6
-
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le
-1er juillet 2006 (RO 2006 2363 2366; FF 2005 421).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
-(RO 2006 2363 2366; FF 2005 421).
-
-943.02
-
-Marché intérieur
-
 Art. 12
 
 Référendum et entrée en vigueur
@@ -417,19 +401,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199624
-Art. 9 al. 1: 1er juillet 199825
+Date de l’entrée en vigueur: 1er juillet 199625
+Art. 9 al. 1: 1er juillet 199826
 
 24
 25
+26
 
+6
+
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
+(RO 2006 2363 2366; FF 2005 421).
 ACF du 17 juin 1996 (RO 1996 1742).
 ACF du 17 juin 1996 (RO 1996 1742).
-
-7
-
-943.02
-
-8
-
-Commerce
