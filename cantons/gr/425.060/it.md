@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
 lang: "it"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/47271/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47275/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -279,37 +279,45 @@ Art.
 
 1
 
-Discipline d'esame
-Scuole medie di diploma e di commercio
+Discipline d'esame Scuole medie di diploma e di commercio
 
 35 Le discipline per l'esame d'ammissione nella prima classe della scuola media di diploma e scuola media di
 
 commercio corrispondono alle discipline per l'esame d'ammissione in terza classe del liceo.
-36 Per l'ammissione alla seconda o terza classe trovano applicazione per analogia le disposizioni sugli esami
-d’ammissione alle classi superiori del liceo.
 2
 
+36 Per l'ammissione alla seconda o terza classe trovano applicazione per analogia le disposizioni sugli esami
+
+d’ammissione alle classi superiori del liceo.
 Art.
+1
 
 13 37
 
 Basi di valutazione e valutazione
 
-1 L'insegnante di classe della scuola elementare o della scuola secondaria frequentata per ultima rilascia alle allieve e
+38 L'insegnante di classe della scuola elementare o della scuola secondaria frequentata per ultima rilascia a chi si è
 
-agli allievi iscritti agli esami d'ammissione un voto di passaggio arrotondato a mezzi voti, sulla base della valutazione
-complessiva dei voti determinanti per la promozione della pagella del primo semestre.
-2 Ogni materia d'esame dà una nota relativa alla materia d'esame precisa di un quarto di voto;
+iscritto agli esami d'ammissione un voto di passaggio arrotondato a mezzi voti, sulla base dei voti della pagella del primo
+semestre. Per le allieve e gli allievi di scuola elementare esso si basa sulla valutazione complessiva dei voti determinanti
+per la promozione, per le allieve e gli allievi di scuola secondaria sui voti dei settori inglese, uomo e ambiente con le
+materie scienze naturali, geografia, storia, civica ed economia, nonché per le attività espressive con le materie
+educazione figurativa, canto e musica, educazione fisica.
+39 Ogni materia d'esame dà un voto relativo alla materia d'esame arrotondato al quarto di voto. Per gli esami di
+ammissione alla prima classe del liceo, gli esami in rumantsch e tudestg rispettivamente in italiano e tedesco danno un
+unico voto.
+2
+
 3 La media dell'esame è calcolata quale media non arrotondata relativa alle note nelle materie d'esame e alla nota di
 
 passaggio premesso che esista una nota di passaggio.
 Art.
 
-13a 38
+13a 40
 
 Art.
 
-14 39
+14 41
 
 Riuscita dell'esame d'ammissione
 
@@ -324,22 +332,22 @@ e le divergenze fra i voti delle materie d'esame e il voto 4 non comportano più
 scuola media di loro scelta.
 Art.
 
-14a 40
+14a 42
 
 Art.
 
-15 41
+15 43
 
 IV.
-Art.
 
 Disposizioni finali
-16 42
+16 44
+
+Art.
 
 Esecuzione
 
 L'esecuzione compete all’Ufficio.
-
 Art.
 
 17
@@ -348,7 +356,7 @@ Modifiche
 
 1 Le seguenti ordinanze del Governo vengono modificate come segue:
 
-Ordinanza concernente la Scuola media di commercio della Scuola cantonale grigione dell'8 dicembre 1992 43 :
+Ordinanza concernente la Scuola media di commercio della Scuola cantonale grigione dell'8 dicembre 1992 45 :
 
 1.
 
@@ -357,7 +365,7 @@ abrogati.
 2.
 
 Ordinanza sulla gestione a termine e a titolo sperimentale di una Scuola media cantonale di diploma presso la
-Scuola cantonale grigione del 23 dicembre 1985 44 :
+Scuola cantonale grigione del 23 dicembre 1985 46 :
 Art. 4 fino 6
 abrogati.
 
@@ -365,7 +373,7 @@ abrogati.
 
 Art.
 
-18 45
+18 47
 
 Note finali
 1
@@ -518,11 +526,11 @@ Testo giusta DG del 14 nov. 2000
 
 38
 
-Abrogazione giusta DG del 2 mag. 2006; posta in vigore retroattivamente al 1° mar. 2006
+Testo giusta DG del 4 dic. 2006; entra in vigore il 1° gen. 2007
 
 39
 
-Testo giusta DG del 14 nov. 2000
+Testo giusta DG del 4 dic. 2006; entra in vigore il 1° gen. 2007
 
 40
 
@@ -530,20 +538,28 @@ Abrogazione giusta DG del 2 mag. 2006; posta in vigore retroattivamente al 1° m
 
 41
 
-Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 15 ago. 2004
+Testo giusta DG del 14 nov. 2000
 
 42
 
-Testo giusta DG del 25 nov. 2003; entra in vigore il 1° dic. 2003
+Abrogazione giusta DG del 2 mag. 2006; posta in vigore retroattivamente al 1° mar. 2006
 
 43
 
-CSC 425.130
+Abrogazione giusta DG del 10 ago. 2004; entra in vigore il 15 ago. 2004
 
 44
 
-Abrogazione giusta art. 15 ordinanza governativa sulla scuola media di diploma nel Cantone dei Grigioni, CSC425.100
+Testo giusta DG del 25 nov. 2003; entra in vigore il 1° dic. 2003
 
 45
+
+CSC 425.130
+
+46
+
+Abrogazione giusta art. 15 ordinanza governativa sulla scuola media di diploma nel Cantone dei Grigioni, CSC425.100
+
+47
 
 Abrogazione giusta DG del 2 mag. 2006; posta in vigore retroattivamente al 1° mar. 2006

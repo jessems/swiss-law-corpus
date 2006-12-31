@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über die Aufnahmeprüfungen an den Bündner Mittelschulen"
 lang: "rm"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/47271/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/47275/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ inferiur);
 
 2.
 
-... 5
+…5
 
 3.
 
@@ -70,7 +70,7 @@ gimnasi;
 professiunala u en la scola media commerziala.
 2
 
-7 Sin dumonda po l'uffizi permetter excepziunalmain l'admissiun a l'examen senza quintar ina nota d'admissiun sche la
+7 Sin dumonda po l'uffizi permetter excepziunalmain l'admissiun a l'examen senza quintar ina nota d'admissiun, sche la
 
 frequentaziun da la scola secundara manca.
 3
@@ -112,13 +112,13 @@ commerziala, sche la scolara u sch'il scolar è promovì en la quarta classa dal
 
 13 en cas da la midada da la quarta classa dal gimnasi a la segunda classa d'ina scola media professiunala, sche
 
-la scolara u il scolar è promovì en la tschintgavla classa dal gimnasi;
+la scolara u sch'il scolar è promovì en la tschintgavla classa dal gimnasi;
 6.
 
 14 en cas da la midada en la tschintgavla classa dal gimnasi suenter avair cuntanschì il diplom d'ina scola media
 
 professiunala u commerziala, dentant sto il rom prioritar vegnir elegì tenor il diplom correspundent.
-2 Per l'admissiun da scolaras e scolars senza domicil en il chantun Grischun pon las scolas medias privatas relaschar
+2 Per l'admissiun da scolaras e da scolars senza domicil en il chantun Grischun pon las scolas medias privatas relaschar
 
 atgnas regulaziuns.
 3
@@ -130,11 +130,11 @@ Art.
 
 4a 16
 
-Necessitad d'annunzia da mutaziuns
+Necessitad d'annunziar mutaziuns
 
-1 Entradas e sortidas novas da scolaras e scolars grischuns ston vegnir annunziadas a l'uffizi tras la scola admettenta
+1 Entradas e sortidas novas da scolaras e da scolars grischuns ston vegnir annunziadas a l'uffizi tras la scola admettenta
 
-entaifer 10 dis dapi l'entrada u la sortida.
+entaifer 10 dis dapi l'entrada u dapi la sortida.
 2 La data d'entrada u da sortida è decisiva per la calculaziun da la contribuziun chantunala pro rata temporis. Sche
 
 l'annunzia da l'entrada succeda memia tard, vegn la contribuziun chantunala calculada ed indemnisada per il temp
@@ -159,9 +159,9 @@ d'examen per il gimnasi, per la scola media commerziala e professiunala sco er p
 
 scola media commerziala e professiunala sco er al gimnasi inferiur ed è responsabla per l'observaziun da la procedura
 d'examinaziun.
-3 Per la cumissiun d'examen valan las disposiziuns da l'ordinaziun davart ils collavuraturs en uffizi accessoric dal
+3 Per la cumissiun d'examen valan las disposiziuns da l'ordinaziun davart las collavuraturas ed ils collavuraturs en uffizi
 
-chantun Grischun 19 .
+accessoric dal chantun Grischun 19 .
 Art.
 1
 
@@ -178,8 +178,8 @@ scolas medias privatas e da l'uffizi.
 
 dumondas d'examen, fixescha la scala da notas e da puncts, organisescha la controlla posteriura e fa la glista da tut las
 candidatas e da tut ils candidats.
-Ella prenda las decisiuns d'admissiun e communitgescha quellas a las candidatas ed als candidats. La gruppa directiva
-è obligada da rapportar al departament.
+Ella prenda las decisiuns d'admissiun e communitgescha quellas a las candidatas ed als candidats. La gruppa
+directiva è obligada da rapportar al departament.
 3 La gruppa directiva dispona da la cumpetenza da relaschar directivas envers las gruppas d'examen.
 
 Art.
@@ -201,9 +201,9 @@ d'instrucziun da la scola chantunala grischuna, da duas persunas d'instrucziun d
 persunas d'instrucziun da la scola primara.
 3
 
-24 Las gruppas d'examen elavuran las dumondas cun indicaziuns da correctura e tabellas da valitaziun, evalueschan
+24 Las gruppas d'examen elavuran las dumondas cun indicaziuns da correctura e cun tabellas da valitaziun,
 
-ils resultats da l'examen e rapportan per mauns da la gruppa directiva.
+evalueschan ils resultats da l'examen e rapportan per mauns da la gruppa directiva.
 Art.
 
 8 25
@@ -257,7 +257,7 @@ en rumantsch, tudestg, matematica/Mathematik;
 
 2.
 
-... 31
+… 31
 
 3.
 
@@ -272,7 +272,7 @@ dal lieu da scola elegian tranter in examen en l'emprima lingua Deutsch, italian
 ulteriuras excepziuns.
 3
 
-34 Per l'admissiun a la quarta u tschintgavla classa vegn examinà en ils roms emprima lingua, terza lingua,
+34 Per l'admissiun a la quarta u a la tschintgavla classa vegn examinà en ils roms emprima lingua, terza lingua,
 
 matematica, rom prioritar e rom cumplementar.
 Art.
@@ -283,38 +283,48 @@ Art.
 
 12
 
-Roms d'examen per la
-36 scola media professiunala e commerziala
-
-37 Ils roms per l'examen d'admissiun a l'emprima classa da la scola media professiunala e commerziala correspundan
-a quels per l'examen d'admissiun a la terza classa dal gimnasi.
 1
 
-38 Per l'admissiun a la segunda u terza classa vegnan applitgadas las disposiziuns davart ils examens d'admissiun en
-las classas superiuras dal gimnasi confurm al senn.
+Roms d'examen per la 36 scola media professiunala e commerziala
+
+37 Ils roms per l'examen d'admissiun a l'emprima classa da la scola media professiunala e commerziala correspundan
+
+a quels per l'examen d'admissiun a la terza classa dal gimnasi.
+38 Per l'admissiun a la segunda u a la terza classa vegnan applitgadas las disposiziuns davart ils examens d'admissiun
+en las classas superiuras dal gimnasi confurm al senn.
 2
 
 Art.
+1
 
 13 39
 
 Basa da valitaziun e valitaziun
 
-1 La persuna d'instrucziun da la classa primara u secundara frequentada sco ultima dat a las scolaras ed als scolars
+40 La persuna d'instrucziun da la classa primara u secundara ch'è vegnida frequentada sco ultima dat a las scolaras ed
 
-annunziads per l'examen d'admissiun ina nota d'admissiun arrundada sin mesas notas che sa basa sin la valitaziun
-cumplessiva da las notas da l'attestat per l'emprim semester cun in effect sin la promoziun.
-2 Mintga rom d'examen furnischa ina nota da rom d'examen cun in'exactadad d'in quart nota.
+als scolars ch'èn annunziads per l'examen d'admissiun ina nota d'admissiun arrundada sin mesas notas che sa basa sin
+las notas ch'èn vegnidas cuntanschidas en l'attestat da l'emprim semester. Per las scolaras primaras e per ils scolars
+primars sa basa quella nota d'admissiun sin la valitaziun cumplessiva da las notas che han in effect sin la promoziun, per
+las scolaras secundaras e per ils scolars secundars sin las notas dals secturs spezials englais, uman ed ambient cun ils
+roms instrucziun da la natira, geografia, istorgia, instrucziun civica ed economica, sco er per il sectur music cun ils roms
+furmar creativ, chant e musica, educaziun sportiva.
+2
+
+41 Mintga rom d'examen furnescha ina nota da rom d'examen cun in'exactadad d'in quart nota. Tar l'examen
+
+d'admissiun en l'emprima classa dal gimnasi dattan ils examens en rumantsch e tudestg respectivamain en italiano e
+tedesco mintgamai ina unica nota da rom d'examen.
 3 La media da l'examen vegn calculada sco media betg arrundada or da las notas dals roms d'examen e da la nota
 
 d'admissiun, sch'igl exista ina nota d'admissiun.
 Art.
 
-13a 40
+13a 42
 
 Art.
 
-14 41
+14 43
 
 Examen d'admissiun reussì
 
@@ -325,21 +335,22 @@ cumpensadas dublamain tras notas sur quatter.
 
 nota 4.00 e sche las divergenzas da las notas dals roms d'examen da la nota quatter n'importan betg dapli che 1.50
 puncts vers engiu.
+
 3 L'examen d'admissiun reussì ad ina partiziun da scola media autorisescha las scolaras ed ils scolars d'entrar en la
 
 scola media tenor giavisch.
 Art.
 
-14a 42
+14a 44
 
 Art.
 
-15 43
+15 45
 
 IV.
 
 Disposiziuns finalas
-16 44
+16 46
 
 Art.
 
@@ -354,24 +365,24 @@ Midada dal dretg vertent, entrada en vigur
 
 1 Las suandantas ordinaziuns da la regenza vegnan midadas sco suonda:
 
-ordinaziun davart la scola media commerziala da la scola chantunala grischuna dals 8 da december 1992 45 :
+ordinaziun davart la scola media commerziala da la scola chantunala grischuna dals 8 da december 1992 47 :
 
 1.
 
 Art. 3 e 4
-abolì
+abolids
 2.
 
 ordinaziun per manar ina scola media da diplom chantunala a la scola chantunala grischuna per in temp limità
-d'emprova dals 23 da december 1985 46 :
+d'emprova dals 23 da december 1985 48 :
 Art. 4 fin 6
-abolì
+abolids
 
 2 Questa ordinaziun entra en vigur il 1. d'october 1999.
 
 Art.
 
-18 47
+18 49
 
 annotaziun finala
 1
@@ -532,11 +543,11 @@ versiun tenor CR dals 14 da november 2000
 
 40
 
-abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
+versiun tenor CR dals 4 da december 2006; entra en vigur il 1. da schaner 2007
 
 41
 
-versiun tenor CR dals 14 da november 2000
+versiun tenor CR dals 4 da december 2006; entra en vigur il 1. da schaner 2007
 
 42
 
@@ -544,20 +555,28 @@ abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da 
 
 43
 
-abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
+versiun tenor CR dals 14 da november 2000
 
 44
 
-versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
+abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
 
 45
 
-DG 425.130
+abolì tenor CR dals 10 d'avust 2004; entra en vigur ils 15 d'avust 2004
 
 46
 
-abolì tenor l'art. 15 da l'OR davart la scola media da diplom en il chantun Grischun, DG 425.140
+versiun tenor CR dals 25 da november 2003; entra en vigur il 1. da december 2003
 
 47
+
+DG 425.130
+
+48
+
+abolì tenor l'art. 15 da l'OR davart la scola media da diplom en il chantun Grischun, DG 425.140
+
+49
 
 abolì tenor CR dals 2 da matg 2006; mess en vigur retroactivamain per il 1. da mars 2006
