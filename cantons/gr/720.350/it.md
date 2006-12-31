@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "720.350"
-title: "Gesetz über den interkommunalen Finanzausgleich"
+title: "Gesetz über den interkommunalen Finanzausgleich --> 730.200"
 lang: "it"
-version: "1999-02-07"
-source: "https://www.lexfind.ch/tolv/42928/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42931/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8058"
 format: "pdf"
 ---
@@ -240,30 +240,34 @@ imposte. 13
 2.
 
 IMPIEGO DEI MEZZI
+15 14
 
 Art.
 
-15
-
 Principio
 
-1 I mezzi a disposizione per il conguaglio finanziario devono essere impiegati per contributi a favore di comuni a debole
+1 I mezzi a disposizione per il conguaglio finanziario devono essere impiegati per contributi di conguaglio a favore di
 
-capacità finanziaria.
-2 I mezzi vengono impiegati gradualmente:
+comuni a debole capacità finanziaria e per contributi destinati alla promozione di aggregazioni di comuni.
+2 I contributi di conguaglio a favore di comuni vengono impiegati:
 
 a)
 
-per il conguaglio della capacità fiscale;
+per il conguaglio della capacità fiscale
 
 b)
 
-per contributi a opere pubbliche;
+per contributi a opere pubbliche
 
 c)
 
-per il conguaglio del fabbisogno straordinario.
+per il conguaglio del fabbisogno straordinario
 
+3
+
+15 Il Governo decide in via definitiva sulla garanzia rispettivamente sul rifiuto di contributi ai quali non esiste un diritto
+
+legale.
 Art.
 
 16
@@ -273,13 +277,26 @@ Conguaglio della capacità fiscale
 1 I comuni a debole capacità finanziaria con una capacità fiscale relativa inferiore alla media cantonale ricevono contributi
 
 dal fondo, per avvicinare alla media la loro efficienza.
-2 Il conguaglio della capacità fiscale relativa può essere graduato secondo i gruppi di capacità finanziaria e il numero
+2
 
-degli abitanti. Hanno diritto a contributo i comuni che applicano un tasso d'imposta pari almeno al 120 percento
-dell'imposta cantonale semplice e che riscuotono le rimanenti imposte e tasse adottando aliquote adeguate.
-3 Il Gran Consiglio stabilisce l'ammontare e la graduazione del conguaglio. Esso può vincolare a ulteriori condizioni il
+16 Il conguaglio della capacità fiscale relativa avviene gradualmente con un contributo base e un contributo sotto il titolo
 
-diritto a conguaglio.
+di dotazione minima.
+3
+
+17 In una prima fase il contributo base compensa in misura minima la mancata capacità fiscale relativa.
+
+4
+
+18 In una seconda fase la capacità fiscale relativa viene ulteriormente compensata con la dotazione minima. Hanno
+
+diritto a contributo i comuni dei gruppi di capacità finanziaria quattro e cinque con un tasso d'imposta di almeno il 120
+percento dell'imposta cantonale semplice. La dotazione minima può essere limitata e ridotta sulla base del numero di
+abitanti.
+19 Il Gran Consiglio stabilisce i limiti per il conguaglio della capacità fiscale relativa, nonché il numero di abitanti per la
+limitazione e la riduzione della dotazione minima. Esso può vincolare a ulteriori condizioni il diritto a conguaglio.
+5
+
 Art.
 1
 
@@ -287,7 +304,7 @@ Art.
 
 Capacità fiscale
 
-14 La capacità fiscale risulta dal gettito delle imposte sul reddito e sulla sostanza delle persone fisiche e delle imposte
+20 La capacità fiscale risulta dal gettito delle imposte sul reddito e sulla sostanza delle persone fisiche e delle imposte
 
 sull'utile e sul capitale delle persone giuridiche sulla base del tasso cantonale e dei canoni d'acqua netti.
 2 La capacità fiscale relativa corrisponde alla capacità fiscale di ciascun abitante del comune.
@@ -307,6 +324,7 @@ fiscale.
 
 cantonale semplice e sfruttano le rimanenti fonti di finanziamento in una minima misura da stabilirsi da parte del
 Governo.
+
 3 Su richiesta il Governo esamina se un comune ha diritto a contributi per le opere pubbliche. Esso può determinare altre
 
 condizioni e oneri e limitare il diritto a contributi per singole opere.
@@ -315,19 +333,25 @@ condizioni e oneri e limitare il diritto a contributi per singole opere.
 l'ammontare dei contributi e della franchigia.
 Art.
 
-19
+21 Conguaglio del fabbisogno straordinario
 
-Conguaglio del fabbisogno straordinario
+19
 
 1 Il Governo su richiesta può concedere ulteriori contributi a comuni a debole capacità finanziaria, i quali da soli non
 
 possono mantenere in equilibrio la propria gestione finanziaria, nonostante un eventuale conguaglio della capacità
-
 fiscale e contributi a opere pubbliche.
-2 Simili contributi possono essere concessi anche per promuovere la fusione di comuni e la collaborazione
+2 … 22
 
-intercomunale.
-3 Il Governo designa i comuni aventi diritto a contributi e stabilisce le condizioni.
+Art.
+
+19a 23
+
+Contributi per la promozione di aggregazioni di comuni
+
+1 I comuni che si aggregano ricevono contributi promozionali.
+2 Tali contributi possono venire versati anche a progetti e studi.
+3 Il Governo stabilisce i criteri e l'ammontare dei contributi promozionali.
 
 Art.
 
@@ -339,17 +363,16 @@ Versamento dei contributi
 2 Il Governo disciplina i particolari.
 
 II.
-
-Conguaglio finanziario indiretto
-
 Art.
 
-21
+Conguaglio finanziario indiretto
+21 24
 
 Gruppi di capacità finanziaria
 
 I comuni vengono suddivisi secondo la loro capacità finanziaria in diversi gruppi fissati dal Gran Consiglio. Ogni due anni
-il Governo assegna i comuni ai singoli gruppi di capacità finanziaria.
+il Governo assegna i comuni ai singoli gruppi di capacità finanziaria. Contro la decisione del Governo non è ammesso
+alcun rimedio giuridico cantonale ordinario.
 Art.
 
 22
@@ -362,9 +385,9 @@ a)
 della capacità fiscale risultante dal gettito
 aa)
 
-15 delle imposte sul reddito e sulla sostanza delle persone fisiche e delle imposte sull'utile e sul capitale
-
+25 delle imposte sul reddito e sulla sostanza delle persone fisiche e delle imposte sull'utile e sul capitale
 delle persone giuridiche sulla base del tasso cantonale;
+
 bb)
 
 dei canoni d'acqua netti sulla base del 25 percento;
@@ -379,7 +402,7 @@ dell'onere fiscale calcolato sulla base del tasso comunale d'imposta in percentu
 
 c)
 
-16 del fabbisogno finanziario che scaturisce
+26 del fabbisogno finanziario che scaturisce
 
 Art.
 
@@ -395,23 +418,23 @@ cc)
 
 dalla superficie.
 
-23
+23 27
 
 Esecuzioni
 
 In deroga alle disposizioni di cui sopra il Governo può assegnare un comune a un altro gruppo, se condizioni particolari
-oppure la sua situazione finanziaria generale lo richiedono.
+oppure la sua situazione finanziaria generale lo richiedono. Contro la decisione del Governo non è ammesso alcun
+rimedio giuridico cantonale ordinario.
 III.
-
-Disposizioni transitorie e finali
-
 Art.
 
+Disposizioni transitorie e finali
 24
 
 Esecuzione
 
-Il Gran Consiglio emana un'ordinanza d'esecuzione. 17
+Il Gran Consiglio emana un'ordinanza d'esecuzione. 28
+
 Art.
 
 25
@@ -422,11 +445,11 @@ Se in caso di una sostituzione di beni l'oggetto d'investimento è stato alienat
 legge e l'oggetto sostitutivo acquistato tuttavia solo dopo l'entrata in vigore della legge, viene applicata la presente legge.
 Art.
 
-26 18
+26 29
 
 Art.
 
-27 19
+27 30
 
 Art.
 
@@ -434,11 +457,11 @@ Art.
 
 Entrata in vigore
 
-La presente legge entra in vigore il 1o gennaio 1994. Essa sostituisce la legge del 12 marzo 1967. 20
+La presente legge entra in vigore il 1o gennaio 1994. Essa sostituisce la legge del 12 marzo 1967. 31
 Note finali
 1
 
-M 16 nov. 1992; 663; PGC 1992/93, 859
+M del 16 nov. 1992; 663; PGC 1992/93, 859
 
 2
 
@@ -454,7 +477,7 @@ Ultima frase giusta l'art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
 
 5
 
-Testo giusta l'art. 184 cpv. 2 della legge sulle imposte, CSC 720.000; entra in vigore il 1° gen. 2001.
+Testo giusta l'art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
 
 6
 
@@ -466,11 +489,11 @@ Testo giusta decreto popolare del 7 feb. 1999; M dell'11 ago. 1998, 139; PGC 199
 
 8
 
-Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000; entra in vigore il 1° gen. 2001.
+Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
 
 9
 
-Abrogato giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000; entra in vigore il 1° gen. 2001.
+Abrogato giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
 
 10
 
@@ -490,28 +513,83 @@ CSC 720.000
 
 14
 
-Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000; entra in vigore il 1° gen. 2001.
+Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posto in vigore il 1° gen. 2007 con DG del
+23 mag. 2006
 
 15
 
-Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000; entra in vigore il 1° gen. 2001.
+Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414, entrata in vigore
+il 1° gennaio 2007
 
 16
 
-Testo giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posto in vigore il 1° gen. 2007 con DG del
+23 mag. 2006
 
 17
 
-CSC 720.360
+Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posto in vigore il 1° gen. 2007 con DG del
+23 mag. 2006
 
 18
 
-Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posto in vigore il 1° gen. 2007 con DG del
+23 mag. 2006
 
 19
 
-Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+Introduzione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posta in vigore il 1° gen. 2007 con
+DG del 23 mag. 2006
 
 20
+
+Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
+
+21
+
+Testo giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posto in vigore il 1° gen. 2007 con DG del
+23 mag. 2006
+
+22
+
+Abrogazione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posta in vigore il 1° gen. 2007 con
+DG del 23 mag. 2006
+
+23
+
+Introduzione giusta DGC del 7 dic. 2005; PGC 2005/2006, 749; M del 6 set. 2005, 997; posta in vigore il 1° gen. 2007 con
+DG del 23 mag. 2006.
+
+24
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414, entrato in vigore il 1°
+gennaio 2007
+
+25
+
+Testo giusta l’art. 184 cpv. 2 della legge sulle imposte, CSC 720.000
+
+26
+
+Testo giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+
+27
+
+Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS 2006, FUC 3414, entrato in vigore il 1°
+gennaio 2007
+
+28
+
+CSC 720.360
+
+29
+
+Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+
+30
+
+Abrogato giusta decreto popolare del 7 feb. 1999; vedi nota all'art. 3
+
+31
 
 RC 1967, 314 e modifiche giusta l'indice alfabetico della CSC
