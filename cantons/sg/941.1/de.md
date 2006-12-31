@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2006-01-24"
-source: "https://www.lexfind.ch/tolv/71232/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "pdf"
 ---
@@ -608,7 +608,7 @@ werden.
 Öffentlichkeit der Verhandlungen
 a) Anwendungsbereich
 Art. 60.59
-1 Verhandlungen vor dem Richter sind öffentlich. 60
+1 Verhandlungen vor dem Richter sind öffentlich.
 2
 Die Öffentlichkeit ist ausgeschlossen:
 a) wenn ohne Verhandlung aufgrund schriftlicher Eingaben entschieden
@@ -617,62 +617,61 @@ b) vor dem Vermittler und vor der Schlichtungsstelle;
 c) in Prozessen aus Ehe-, Verwandtschafts- und Vormundschaftsrecht;
 cbis) vor dem Haftrichter;
 cter) bei Sexualdelikten auf Antrag des Opfers;
-d) in der Jugendstrafrechtspflege;
+d) in der Jugendstrafrechtspflege. Vorbehalten bleibt Art. 39 Abs. 2 des
+Bundesgesetzes über das Jugendstrafrecht60;
 e) wenn ein überwiegendes öffentliches Interesse oder schutzwürdige
 Privatinteressen es erfordern.
-3
-Der Gerichtspräsident kann im Fall des Ausschlusses der Öffentlichkeit
+3 Der Gerichtspräsident kann im Fall des Ausschlusses der Öffentlichkeit
 einzelne Personen zulassen, wenn ein begründetes Interesse geltend gemacht
 wird und aus ihrer Anwesenheit keine Nachteile erwachsen.
 b) Beschränkung
 Art. 61.
-1
-Zuhörer werden zu den öffentlichen Verhandlungen zugelassen, soweit Platz
+1 Zuhörer werden zu den öffentlichen Verhandlungen zugelassen, soweit Platz
 vorhanden ist.
-2 Personen unter 18 Jahren kann der Zutritt verweigert werden.
-3
-Bild- und Tonaufnahmen sind nur für Gerichtszwecke gestattet. 61
+2
+Personen unter 18 Jahren kann der Zutritt verweigert werden.
+3 Bild- und Tonaufnahmen sind nur für Gerichtszwecke gestattet. 61
 c) Presse
 Art. 62.
-1 Der Gerichtspräsident kann der Presse besondere Plätze zuweisen.
-2
-Er kann Gerichtsberichterstattern62 Akteneinsicht gewähren.
-3 Er kann Gerichtsberichterstatter 63 zu nichtöffentlichen Verhandlungen
+1
+Der Gerichtspräsident kann der Presse besondere Plätze zuweisen.
+2 Er kann Gerichtsberichterstattern 62 Akteneinsicht gewähren.
+3
+Er kann Gerichtsberichterstatter 63 zu nichtöffentlichen Verhandlungen
 zulassen, wenn öffentliche und schutzwürdige private Interessen nicht
 beeinträchtigt werden.
 Veröffentlichung
 Art. 63.
-1 Der Richter kann Entscheide von allgemeinem Interesse in geeigneter Weise
+1
+Der Richter kann Entscheide von allgemeinem Interesse in geeigneter Weise
 bekanntgeben.
-2
-Die kantonalen Gerichte veröffentlichen amtlich Entscheide von
+2 Die kantonalen Gerichte veröffentlichen amtlich Entscheide von
 grundsätzlicher Bedeutung.64
-3
-Die Namen der Beteiligten werden in der Regel nicht erwähnt.
+3 Die Namen der Beteiligten werden in der Regel nicht erwähnt.
 
 II. Geschäftsordnung
 Geschäftsleitung
 a) im allgemeinen
 Art. 64.
 1 Der Präsident leitet die Geschäfte des Gerichtes.
-2 Spricht eine Kammer Recht, so stehen die Befugnisse des Präsidenten dem
+2
+Spricht eine Kammer Recht, so stehen die Befugnisse des Präsidenten dem
 Vorsitzenden zu.
-3 Ist der Präsident verhindert und kein Stellvertreter verfügbar, so wird er
+3
+Ist der Präsident verhindert und kein Stellvertreter verfügbar, so wird er
 durch den amtsältesten Richter, wenn notwendig durch einen Ersatzrichter,
 vertreten.65
 b) Übertragung von Befugnissen
+
 Art. 65.
-
 1
-
 Der Präsident kann während des Verfahrens seine Befugnisse einem
 Gerichtsmitglied übertragen.
-2 Er leitet Haupt- und Schlussverhandlung selbst.
-
+2
+Er leitet Haupt- und Schlussverhandlung selbst.
 Präsidialverfügung
 Art. 66.
-1
-Der Präsident kann verfügen über:
+1 Der Präsident kann verfügen über:
 a) Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige
 Eingaben;
 b) Abschreibung eines Verfahrens, wenn kein Urteil und kein
@@ -688,26 +687,27 @@ tätig, so kann ein Kanzleivorstand bezeichnet werden;
 b) hat im Gericht beratende Stimme mit Antragsrecht, führt Protokolle und
 verfasst die Entscheide;
 c) wirkt auf Verlangen des Präsidenten in Einzelrichterfällen mit.
-2
-Er steht unter der unmittelbaren Aufsicht des Gerichtspräsidenten.
+2 Er steht unter der unmittelbaren Aufsicht des Gerichtspräsidenten.
 Gerichtspolizei
 a) Vorkehren
 Art. 68.
-1 Der Präsident sorgt für den ungestörten Gang der Verhandlungen. Er kann
+1
+Der Präsident sorgt für den ungestörten Gang der Verhandlungen. Er kann
 Dritte und im Fall grober oder wiederholter Ordnungsstörungen auch
 Beteiligte oder ihre Vertreter aus der Verhandlung wegweisen.
-2 Erscheint die Sicherheit von Personen oder Sachen gefährdet, so veranlasst
+2
+Erscheint die Sicherheit von Personen oder Sachen gefährdet, so veranlasst
 er polizeilichen Schutz und wenn nötig die Durchsuchung von Personen und
 Sachen.66
 b) Ordnungsstrafe
 Art. 69.
-1 Wer als Beteiligter, Vertreter eines Beteiligten oder Dritter in einem
+1
+Wer als Beteiligter, Vertreter eines Beteiligten oder Dritter in einem
 Verfahren gesetzliche Vorschriften, Anordnungen des Richters oder den
 durch die gute Sitte gebotenen Anstand schuldhaft verletzt oder mutwillig den
 Geschäftsgang stört, kann vom Richter mit Verweis oder mit Ordnungsbusse
 bis zu Fr. 1000.- bestraft werden.
-2
-Der Richter widerruft oder mildert die Ordnungsstrafe, soweit sie sich
+2 Der Richter widerruft oder mildert die Ordnungsstrafe, soweit sie sich
 nachträglich als ungerechtfertigt erweist.
 
 III. Eingaben
@@ -715,18 +715,16 @@ Zahl der Exemplare
 Art. 70.
 1 Eingaben sollen in der erforderlichen Zahl eingereicht werden, damit
 Gericht und Beteiligte je ein Exemplar erhalten.
-2
-Fehlende Exemplare können von der Gerichtskanzlei zulasten des Einlegers
+2 Fehlende Exemplare können von der Gerichtskanzlei zulasten des Einlegers
 erstellt werden.
 Beschränkung auf das Wesentliche
 Art. 71.
-1 Begehren und Begründung sind auf das Wesentliche zu beschränken.
-2
-Der Gerichtspräsident kann weitschweifige oder Sitte und Anstand
+1
+Begehren und Begründung sind auf das Wesentliche zu beschränken.
+2 Der Gerichtspräsident kann weitschweifige oder Sitte und Anstand
 verletzende Eingaben zurückweisen und Nichtbehandlung androhen für den
 Fall, dass die Mängel nicht innert gesetzter Frist behoben werden.
-3
-Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsstrafe.
+3 Vorbehalten bleibt die Auflage von Kosten oder einer Ordnungsstrafe.
 Unzuständiger Richter
 Art. 72.
 1 Eingaben an einen unzuständigen Richter werden der zuständigen Behörde
@@ -735,13 +733,14 @@ Art. 72.
 Zivilprozessen.
 
 IV. Eröffnung von Mitteilungen und Entscheiden
-Art der Eröffnung
 
+Art der Eröffnung
 Art. 73.
 1
 Vorladungen, Entscheide und andere Mitteilungen des Richters werden in
 der Regel durch die Post, wenn notwendig durch die Polizei68, zugestellt.
-2 Ist der Aufenthaltsort des Empfängers unbekannt, so wird die Mitteilung,
+2
+Ist der Aufenthaltsort des Empfängers unbekannt, so wird die Mitteilung,
 von Entscheiden der Rechtsspruch, im kantonalen Amtsblatt veröffentlicht.
 Der Richter kann zusätzlich eine andere Art der Veröffentlichung anordnen.
 Die Veröffentlichung ist auch zulässig, wenn die Zahl der Empfänger sehr
@@ -761,11 +760,13 @@ zuhanden der übrigen oder auf Begehren Einzelzustellung verfügen.
 Unterzeichnung
 Art. 75.
 1 Präsident und Gerichtsschreiber unterzeichnen die Entscheide des Gerichtes.
-2 Ist der Präsident oder der Gerichtsschreiber verhindert, so unterzeichnet
+2
+Ist der Präsident oder der Gerichtsschreiber verhindert, so unterzeichnet
 stellvertretend ein Richter, der beim Entscheid mitgewirkt hat.
 Rechtsmittelbelehrung
 Art. 76.
-1 Richterlichen Entscheiden ist eine Belehrung über das zulässige
+1
+Richterlichen Entscheiden ist eine Belehrung über das zulässige
 Rechtsmittel und dessen Formerfordernisse beizufügen. Auf die Möglichkeit
 der Revision, der Rechtsverweigerungsbeschwerde, der Erläuterung oder der
 Berichtigung sowie der staatsrechtlichen Beschwerde an das Bundesgericht
@@ -782,7 +783,8 @@ Art. 77.
 anderes bestimmt.
 b) richterliche Fristen und Vorladungen
 Art. 78.
-1 Der Richter kann von ihm gesetzte Fristen erstrecken und
+1
+Der Richter kann von ihm gesetzte Fristen erstrecken und
 Vorladungstermine verschieben, wenn er vor dem Fristablauf oder vor dem
 Verhandlungstermin darum ersucht wird.70
 2 Er hält die Verwirkungsfolge in der Fristansetzung oder in der Vorladung
@@ -796,13 +798,13 @@ Interessen der Beteiligten und Dritter.
 Vorladungen
 a) Form
 Art. 80.
-1
-Die Vorladung bezeichnet ihren Zweck.
-2 Sie zeigt an, ob persönliches Erscheinen gefordert wird.
+1 Die Vorladung bezeichnet ihren Zweck.
+2
+Sie zeigt an, ob persönliches Erscheinen gefordert wird.
 b) Ausbleiben
 Art. 81.
-1
-Wer auf Vorladung hin innert einer halben Stunde nach der festgesetzten
+
+1 Wer auf Vorladung hin innert einer halben Stunde nach der festgesetzten
 
 Zeit unentschuldigt nicht erscheint oder die Beteiligung an der Verhandlung
 ablehnt, kann als ausgeblieben betrachtet werden.
@@ -810,12 +812,13 @@ ablehnt, kann als ausgeblieben betrachtet werden.
 Fristen
 a) Beginn
 Art. 82.
-1 Die Frist beginnt am Tag, der ihrer schriftlichen Eröffnung folgt.
-2
-Im Fall der Veröffentlichung gilt deren Datum als Zeitpunkt der Eröffnung.
+1
+Die Frist beginnt am Tag, der ihrer schriftlichen Eröffnung folgt.
+2 Im Fall der Veröffentlichung gilt deren Datum als Zeitpunkt der Eröffnung.
 b) Berechnung
 Art. 83.
-1 Wird eine Frist nach Monaten bemessen, so endet sie am Tag, der durch
+1
+Wird eine Frist nach Monaten bemessen, so endet sie am Tag, der durch
 seine Zahl dem Tag der Fristeröffnung entspricht, oder, wenn der Tag fehlt,
 am letzten Tag des Monats.
 c) Ende
@@ -840,19 +843,18 @@ leichtes Verschulden trifft oder wenn der Verfahrensgegner zustimmt.
 ergangen ist.
 b) Zuständigkeit
 Art. 86.
-1 Über die Wiederherstellung entscheidet der Richter, bei dem der
+1
+Über die Wiederherstellung entscheidet der Richter, bei dem der
 Vorladungstermin oder die Frist versäumt wurde.
 c) Gesuch
 Art. 87.
 1 Das Gesuch ist innert zehn Tagen, nachdem das Hindernis weggefallen oder
 der Versäumnisentscheid eröffnet worden ist, schriftlich einzureichen.
-2
-Wurde die Vorladung, die Frist oder der Versäumnisentscheid
+2 Wurde die Vorladung, die Frist oder der Versäumnisentscheid
 veröffentlicht, so kann die Wiederherstellung nicht mehr verlangt werden,
 wenn seit der Veröffentlichung zwei Monate verstrichen sind. Diese
 Einschränkung gilt nicht für Strafurteile.
-3
-Im Gesuch sind die Wiederherstellungsgründe darzulegen und Beweismittel
+3 Im Gesuch sind die Wiederherstellungsgründe darzulegen und Beweismittel
 zu nennen.
 d) Entscheid
 Art. 88.
@@ -869,11 +871,12 @@ b) der Entscheid über die Wiederherstellung einer Rechtsmittelfrist nach den
 Vorschriften, die für den Entscheid über das Rechtsmittel gelten.
 2 Für andere Entscheide bleiben die Vorschriften über die
 Rechtsverweigerungsbeschwerde vorbehalten. 72
+
 Gerichtsferien
 a) Dauer
-
 Art. 90.
-1 Die Gerichtsferien dauern:
+1
+Die Gerichtsferien dauern:
 a) vom 15. Juli bis 15. August;
 b) vom 18. Dezember bis 2. Januar;
 c) je sieben Tage vor und nach Ostersonntag.
@@ -894,15 +897,13 @@ e) vor dem Haftrichter;
 f) in Fällen, die der Gerichtspräsident dringlich erklärt;
 g) im Beschwerdeverfahren nach dem Einführungsgesetz zur Gesetzgebung
 über das öffentliche Beschaffungswesen.
-2
-Den Beteiligten wird angezeigt, wenn eine Frist trotz Gerichtsferien läuft.
+2 Den Beteiligten wird angezeigt, wenn eine Frist trotz Gerichtsferien läuft.
 
 VI. Erläuterung und Berichtigung von Entscheiden
 Erläuterung
 a) Voraussetzung
 Art. 93.
-1
-Ist der Rechtsspruch unklar, unvollständig oder widersprüchlich, so erläutert
+1 Ist der Rechtsspruch unklar, unvollständig oder widersprüchlich, so erläutert
 ihn der Richter auf Antrag oder von Amtes wegen.
 b) Verfahren
 Art. 94.
@@ -913,9 +914,11 @@ Gesuch nicht offensichtlich unbegründet ist.
 3 Der Richter entscheidet ohne Verhandlung.
 c) Weiterzug
 Art. 95.
-1 Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel
+1
+Die Ablehnung der Erläuterung kann mit dem gleichen Rechtsmittel
 weitergezogen werden wie der Entscheid, dessen Erläuterung beantragt wird.
-2 Entspricht der Richter dem Gesuch, so eröffnet er den Entscheid neu.
+2
+Entspricht der Richter dem Gesuch, so eröffnet er den Entscheid neu.
 Berichtigung
 Art. 96.
 1 Offenkundige Versehen eines Entscheides, wie Schreibfehler,
@@ -935,16 +938,18 @@ d) der Handelsrichter;
 e) der Richter und der Ersatzrichter des Verwaltungsgerichtes.
 b) Verordnung
 Art. 98.
+
 1
+
 Die Regierung 76 erlässt durch Verordnung Vorschriften über:
 a) Organisation der Arbeitsgerichte77, der Schlichtungsstellen 78, der
-
 Verwaltungsrekurskommission79 und des Versicherungsgerichtes80;
 b) Gebühren und andere Gerichtskosten 81;
 c) Entschädigungen der nebenamtlichen Richter 82;
 d) Entschädigungsansätze für Zeugen, Auskunftspersonen, Sachverständige
 und andere am Prozess mitwirkende Dritte83.
-2 Das Kantonsgericht und das Verwaltungsgericht sind für ihren
+2
+Das Kantonsgericht und das Verwaltungsgericht sind für ihren
 Zuständigkeits- und Aufsichtsbereich anzuhören.
 3 Vorbehalten bleiben die Befugnisse des Grossen Rates zur Festsetzung von
 Stellenplan und Voranschlag.
@@ -955,9 +960,11 @@ Art. 99.
 Organisation und Geschäftsgang der Gerichte84. Es kann durch Reglement
 oder durch Weisung Ausnahmen vom Amtsgeheimnis85, die Zulassung von
 Gerichtsberichterstattern86 sowie die Bekanntgabe von Entscheiden 87 regeln.
-2 Es regelt im Rahmen von Stellenplan und Voranschlag die Anstellung von
+2
+Es regelt im Rahmen von Stellenplan und Voranschlag die Anstellung von
 Auditoren zur beruflichen Ausbildung.
-3 Dem Verwaltungsgericht stehen diese Befugnisse für seinen Zuständigkeitsund Aufsichtsbereich zu.
+3
+Dem Verwaltungsgericht stehen diese Befugnisse für seinen Zuständigkeitsund Aufsichtsbereich zu.
 Änderung bisherigen Rechts
 a) Disziplinargesetz
 Art. 100.
@@ -973,7 +980,8 @@ Das Gesetz über die Verhütung und Bekämpfung des Alkoholmissbrauchs
 vom 18. Juni 196889 wird wie folgt geändert:
 
 Art. 22 Abs. 2.
-1 Vorbehalten bleiben die Vorschriften des Gesetzes über die
+1
+Vorbehalten bleiben die Vorschriften des Gesetzes über die
 Verwaltungsrechtspflege90 über die Anfechtung der
 fürsorgerischen Freiheitsentziehung.
 c) G betreffend das kantonale Einigungsamt
@@ -997,9 +1005,9 @@ Das Einführungsgesetz zum Bundesgesetz über die Erhaltung des bäuerlichen
 Grundbesitzes vom 22. Dezember 195294 wird wie folgt geändert:
 
 Die Überschrift nach Art. 13 wird ersetzt durch «V. Sperrfrist».
+
 Art. 14 sowie 15 Abs. 1 Ziff. 2 und 3 und Abs. 2 werden
 aufgehoben.
-
 e) EG zum Schweizerischen Zivilgesetzbuch
 Art. 104.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
@@ -1007,7 +1015,8 @@ Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
 e) Rechtsschutz
 
 Art. 75 f.
-1 Die fürsorgerische Freiheitsentziehung kann mit öffentlichrechtlicher Klage bei der Verwaltungsrekurskommission
+1
+Die fürsorgerische Freiheitsentziehung kann mit öffentlichrechtlicher Klage bei der Verwaltungsrekurskommission
 angefochten werden.
 f) G über die Verwaltungsrechtspflege
 Art. 105.
@@ -1016,14 +1025,12 @@ folgt geändert:
 Zeitbestimmungen
 
 Art. 30.
-1
-Die Zeitbestimmungen des Gerichtsgesetzes 97 gelten
+1 Die Zeitbestimmungen des Gerichtsgesetzes 97 gelten
 sachgemäss. Die Gerichtsferien gelten im Verfahren vor den
 Verwaltungsbehörden nicht.
 Art. 33 bis 39 werden aufgehoben.
 Art. 41 lit. b Ziff. 1.
-1
-Bei der Verwaltungsrekurskommission können mit Rekurs
+1 Bei der Verwaltungsrekurskommission können mit Rekurs
 angefochten werden:
 b)Landwirtschaft:
 1.Verfügungen und Einspracheentscheide der für den Vollzug
@@ -1058,12 +1065,11 @@ b)Bestellung eines Rechtsbeistandes.
 Verfahren
 
 Art. 71c (neu).
-1
-Die Klage vor der Verwaltungsrekurskommission muss keine
+
+1 Die Klage vor der Verwaltungsrekurskommission muss keine
+
 Begründung enthalten.
-
 2 Der Präsident veranlasst unverzüglich eine richterliche
-
 Einvernahme.
 3 Die Parteien erhalten Gelegenheit, von der
 Verwaltungsrekurskommission angehört zu werden und sich zur
@@ -1085,8 +1091,7 @@ Art. 97bis (neu).
 werden amtliche Kosten erhoben, wenn sich der Betroffene in
 günstigen wirtschaftlichen Verhältnissen befindet.
 Art. 99 Abs. 3.
-1
-Im Verfahren vor der Verwaltungsrekurskommission, dem
+1 Im Verfahren vor der Verwaltungsrekurskommission, dem
 Versicherungsgericht und dem Verwaltungsgericht werden die
 Gesuche vom Gerichtspräsidenten behandelt.
 g) G über die Zivilrechtspflege
@@ -1122,10 +1127,11 @@ geändert:107
 III. Ergänzendes Recht
 
 Art. 3.
-1 Für Organisation und allgemeines Verfahrensrecht der
+1
+Für Organisation und allgemeines Verfahrensrecht der
+
 Gerichte gelten die Vorschriften des Gerichtsgesetzes108.
 2 Die Vorschriften des Gerichtsgesetzes 109 über
-
 Ordnungsstrafen, Eingaben, Eröffnung von Mitteilungen und
 Entscheiden, Zeitbestimmungen und Gebühren werden im
 Untersuchungs-, im Beschwerde- und im Jugendstrafverfahren
@@ -1134,7 +1140,8 @@ angewendet. Die Gerichtsferien gelten nur für Einsprachen
 gegen provisorische Bussenverfügungen, Strafbescheide und
 Überweisungsverfügungen sowie für Berufungen in der
 Jugendstrafrechtspflege.
-3 Die Gemeindebehörden wenden das Gesetz über die
+3
+Die Gemeindebehörden wenden das Gesetz über die
 Verwaltungsrechtspflege110 als ergänzendes Recht sachgemäss
 an.
 
@@ -1144,14 +1151,16 @@ Art. 15 Abs. 1.
 von sieben Richtern beurteilt, wenn eine Zuchthausstrafe von
 mehr als zehn Jahren in Betracht kommt.
 Art. 15 Abs. 3.
-1 Als zweite Instanz entscheidet die Strafkammer in einer
+1
+Als zweite Instanz entscheidet die Strafkammer in einer
 Besetzung von drei Richtern.
 Art. 18 Abs. 2 erster Satz.
 1 Er kann ausnahmsweise einen ausserordentlichen
 Untersuchungsrichter bestellen und bestimmt den
 ausserordentlichen Stellvertreter eines Staatsanwaltes.
 Art. 41 Ingress.
-1 Wer Befugnisse von Untersuchungsrichter, Staatsanwalt oder
+1
+Wer Befugnisse von Untersuchungsrichter, Staatsanwalt oder
 Protokollführer ausübt, hat von Amtes wegen in den Ausstand
 zu treten:
 Art. 41 Abs. 2 (neu).
@@ -1170,13 +1179,13 @@ Art. 48bis (neu).
 1 Die Anklagekammer regelt durch Reglement oder Weisung die
 Herausgabe von Strafakten sowie die Erteilung von Auskünften
 über ein Strafverfahren.
-2 Der Staatsanwalt entscheidet im Einzelfall, soweit nichts
+2
+Der Staatsanwalt entscheidet im Einzelfall, soweit nichts
 anderes bestimmt ist.
 4bis. Amtliche Akten und Auskünfte
 
 Art. 59bis (neu).
-1
-Soweit die Gesetzgebung nichts anderes vorsieht:
+1 Soweit die Gesetzgebung nichts anderes vorsieht:
 a)bedürfen Behördemitglieder und Beamte für die Herausgabe
 amtlicher Akten oder für die Erteilung von Auskünften über
 Wahrnehmungen aus ihrer Amtstätigkeit der Zustimmung der
@@ -1188,9 +1197,9 @@ c)darf die Zustimmung nur verweigert werden, soweit
 insbesondere der Vertrauensschutz, gegenüber den Interessen
 der Strafrechtspflege überwiegen.
 Art. 69 Abs. 1 Ziff. 3, Art. 149, 151, 169 Abs. 2 erster Satz, Art.
+
 171 Abs. 3, Art. 173, 174, 179 Abs. 3, Art. 193 Abs. 3, Art. 195
 bis 197 und 201 Abs. 2 werden aufgehoben.
-
 In Art. 205 Abs. 1 wird das Wort «Rekurskommission» ersetzt
 durch «Strafkammer».
 Art. 280, 292 und 302bis werden aufgehoben.
@@ -1234,7 +1243,8 @@ Art. 114.
 2 Die Anklagekammer, die Verwaltungsrekurskommission und das
 Versicherungsgericht werden auf 1. Juli 1988 für eine Amtsdauer von fünf
 Jahren gewählt.
-3 Für Bestand und Wahl der Vermittler gilt dieses Gesetz ab Beginn der
+3
+Für Bestand und Wahl der Vermittler gilt dieses Gesetz ab Beginn der
 Amtsdauer 1989 bis 1992 der Gemeindebehörden. Die Schlichtungsstellen
 werden erstmals auf den 1. Juli 1988 nach diesem Gesetz gewählt, und zwar
 auf eine verkürzte Amtsdauer bis 30. Juni 1991.
@@ -1251,14 +1261,15 @@ Schuldbetreibung und Konkurs vom 7. November 1996, nGS 31-140 (sGS
 vom 1. April 1999, nGS 34-55 (sGS 961.2); Abschnitt II Ziff. 8 des NG zum
 StVG vom 1. Juli 1999, nGS 35-15 (sGS 140.1); Art. 345 StP vom 1. Juli
 1999, nGS 35-34 (sGS 962.1); II. NG vom 4. April 2002, nGS 37-51;
+
 Abschnitt II Ziff. 1 des III. Nachtrags zum ZPG vom 7. November 2002, nGS
 37-101 (sGS 961.2); III. Nachtrag vom 7. November 2002, nGS 38-54; Art. 4
-
 des G über die Amtsdauer vom 8. Januar 2004, nGS 39-1 (sGS 117.1); Art. 8
 des G über die Vereinigung der politischen Gemeinden Nesslau und
 Krummenau vom 29. Juni 2004, nGS 39-68 (sGS 151.31); Art. 8 des G über
 die Vereinigung der politischen Gemeinden Rapperswil und Jona vom
-24. Januar 2006, nGS 41-24 (sGS 151.32).
+24. Januar 2006, nGS 41-24 (sGS 151.32); Abschnitt II Ziff. 22 des III.
+Nachtrags zum StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1986, 861.
 3 ABl 1986, 1944.
 4 nGS 25-61 (sGS 111.1).
@@ -1322,12 +1333,11 @@ Rapperswil und Jona.
 55 Fassung gemäss III. Nachtrag.
 56 Fassung gemäss III. Nachtrag.
 57 Vorbehalten bleiben Vorschriften zwischenstaatlicher Vereinbarungen,
+
 die Eingaben in einer anderen Sprache zulassen.
 58 Vgl. Art. 98 ff. StP, sGS 962.1; Art. 113 ff. ZPG, sGS 961.2.
-59 Geändert durch StP.
-
-60 Art. 6 der Konvention zum Schutze der Menschenrechte und
-Grundfreiheiten vom 4. November 1950, SR 0.101.
+59 Geändert durch III. Nachtrag zum StP.
+60 SR 311.1.
 61 Vgl. GO, sGS 941.21.
 62 Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
 63 Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
