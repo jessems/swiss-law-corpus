@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.11"
 title: "Verordnung über die Verkehrsabgaben für Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/128062/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/128069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22843"
 format: "pdf"
 ---
@@ -29,8 +29,7 @@ des Strassenverkehrsrechtes des Bundes massgebend.
 2 Das Gewicht von Austauschbrücken, Wechselmulden, Wechselsilos und Wechselcontainern usw. zählt nicht zum Leergewicht, ausser
 wenn das dafür besonders eingerichtete Fahrzeug ohne sie keinen
 vernünftigen Verwendungszweck hätte.
-3 Bei den überschweren Ausnahmefahrzeugen wird das Gesamtgewicht bis zum Höchstgewicht berücksichtigt, das zur Inverkehrsetzung
-der betreffenden Fahrzeugart ohne Sonderbewilligung festgesetzt ist.
+3 Bei den überschweren Ausnahmefahrzeugen wird das Gesamtgewicht bis zum Höchstgewicht berücksichtigt, das zur Inverkehrsetzung der betreffenden Fahrzeugart ohne Sonderbewilligung festgesetzt ist.
 § 2. 1 Verkehrsabgaben, die gemäss dieser Verordnung pauschal Pauschalerhoben werden, sind feste Jahresbeträge, die auch bei kürzerer abgabe,
 Inverkehrsetzung des Fahrzeuges je Kalenderjahr zu erheben und Kleinbeträge
 nicht unterteilbar sind.
@@ -38,15 +37,18 @@ nicht unterteilbar sind.
 3 Forderungen bis Fr. 6 werden nicht in Rechnung gestellt; Guthaben bis Fr. 6 werden nicht zurückerstattet.4
 § 3.6 1 Es werden nur reflektierende Kontrollschilder abgegeben. Kontrollschilder
 2 Das Strassenverkehrsamt gibt bestimmte, aufgrund der abgelaufenen Reservationsfrist frei gewordene Kontrollschilder dem Meistbietenden ab.
-3 Unter Personen, die in direkter Linie verwandt sind, sowie unter
-Geschwistern und Ehegatten können Kontrollschilder abgetreten werden. Dabei gilt der ordentliche Gebührensatz.
-1. 7. 06 - 53
+
+1. 1. 07 - 55
 
 1
 
 741.11
 
 Verkehrsabgabenverordnung
+
+3 Kontrollschilder können abgetreten werden unter Personen, die
+in direkter Linie verwandt sind, unter Geschwistern, Ehegatten, eingetragenen Partnerinnen oder Partnern sowie unter Personen, die in
+faktischer Lebensgemeinschaft leben. Es gilt der ordentliche Gebührenansatz.9
 
 II. Ergänzende Abgabentarife
 Besondere
@@ -61,12 +63,16 @@ b. Sattelschlepper bis 3500 kg Gesamtgewicht Fr. 562.50
 c. Sattelschlepper über 3500 kg Gesamtgewicht Fr. 1625.—
 d. leichte Sattelmotorfahrzeuge
 Fr. 562.50
-zuzüglich der Abgabe gemäss Nutzlasttarif für den
-Anhänger
+zuzüglich der
+Abgabe gemäss
+Nutzlasttarif für
+den Anhänger
 e. schwere Sattelmotorfahrzeuge
 Fr. 1625.—
-zuzüglich der Abgabe gemäss Nutzlasttarif für den
-Anhänger
+zuzüglich der
+Abgabe gemäss
+Nutzlasttarif für
+den Anhänger
 f. gewerbliche Arbeitsmaschinen bis 3500 kg
 Gesamtgewicht
 Fr. 187.50
@@ -90,19 +96,30 @@ Motorrädern
 Verkehrsabgabe:
 a. Motorräder mit Seitenwagen
 Fr. 62.50
-Zuschlag zum gesetzlichen Abgabetarif für das Motorrad
-b. dreirädrige Motorräder
-Fr. 62.50
-Zuschlag zum gesetzlichen Abgabetarif für ein entsprechendes Motorrad
-c. Kleinmotorräder
-Fr. 22.50
-d. Motorfahrräder
-Fr. 12.50 pauschal
+Zuschlag zum
+gesetzlichen
+Abgabetarif für
+das Motorrad
+
 2
 
 Verkehrsabgabenverordnung
 
 741.11
+
+b. dreirädrige Motorräder
+
+Fr. 62.50
+Zuschlag zum
+gesetzlichen
+Abgabetarif für
+ein entsprechendes
+Motorrad
+Fr. 22.50
+Fr. 12.50 pauschal
+
+c. Kleinmotorräder
+d. Motorfahrräder
 
 § 6.5 Für besondere Arten von Fahrzeugen mit elektrischem und Fahrzeuge mit
 alternativem motorischem Antrieb ist die Hälfte der Verkehrsabgabe verschiedenen
@@ -133,22 +150,30 @@ Fr. 12.50
 § 9. Anhänger an Arbeitskarren, Motorkarren und Motorfahr- Abgabefreie
 Anhänger
 rädern sind abgabefrei.
-§ 10. Für Ausnahmefahrzeuge wird die Verkehrsabgabe nach den AusnahmeAnsätzen für die betreffende Fahrzeugkategorie oder Bewilligungsart fahrzeuge
-erhoben. Für die notwendige Sonderbewilligung ist eine zusätzliche
-Verkehrsabgabe zu entrichten, die von der Sicherheitsdirektion8 nach
-dem Ausmass der Inanspruchnahme der Strassen festgesetzt wird.
-§ 11. Für Fahrzeuge mit auswechselbarem Aufbau oder andern Fahrzeuge mit
-Einrichtungen zu wechselweiser Verwendung in verschiedenen Ab- wechselbarem
-gabestufen oder -klassen ist die Verkehrsabgabe nach dem Ansatz der Aufbau
-höheren Stufe oder Klasse zu entrichten.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
 741.11
 
 Verkehrsabgabenverordnung
+
+Ausnahmefahrzeuge
+
+§ 10. Für Ausnahmefahrzeuge wird die Verkehrsabgabe nach den
+Ansätzen für die betreffende Fahrzeugkategorie oder Bewilligungsart
+erhoben. Für die notwendige Sonderbewilligung ist eine zusätzliche
+Verkehrsabgabe zu entrichten, die von der Sicherheitsdirektion8 nach
+dem Ausmass der Inanspruchnahme der Strassen festgesetzt wird.
+
+Fahrzeuge mit
+wechselbarem
+Aufbau
+
+§ 11. Für Fahrzeuge mit auswechselbarem Aufbau oder andern
+Einrichtungen zu wechselweiser Verwendung in verschiedenen Abgabestufen oder -klassen ist die Verkehrsabgabe nach dem Ansatz der
+höheren Stufe oder Klasse zu entrichten.
 
 Händlerschilder
 
@@ -201,17 +226,20 @@ Fr. 6.20
 e. Anhänger
 Fr. 6.20
 
-Ersatzfahrzeuge
+4
 
-§ 15. Für Ersatzfahrzeuge ist neben der Verwaltungsgebühr, die
+Verkehrsabgabenverordnung
+
+741.11
+
+§ 15. Für Ersatzfahrzeuge ist neben der Verwaltungsgebühr, die Ersatzfahrzeuge
 für die schriftliche Bewilligung erhoben wird, keine zusätzliche Verkehrsabgabe zu entrichten.
-
-Landwirtschaftliche Motorfahrzeuge
-a. Allgemein
-
-§ 16. Für landwirtschaftliche Motorfahrzeuge beträgt die jährliche Verkehrsabgabe:
+§ 16. Für landwirtschaftliche Motorfahrzeuge beträgt die jähr- Landwirtschaftliche Motorfahrliche Verkehrsabgabe:
+zeuge
 a. Traktoren und Motorkarren
-bis 2000 cm3 Hubraum
+a. Allgemein
+3
+bis 2000 cm Hubraum
 Fr. 50.—
 über 2000 cm3 Hubraum
 Fr. 100.—
@@ -219,24 +247,16 @@ b. Kombinationsfahrzeuge
 Fr. 50.—
 c. Arbeitskarren
 Fr. 25.—
-
-4
-
-741.11
-
-Verkehrsabgabenverordnung
-
 d. Ausnahme-Arbeitskarren
-
+Fr. 31.20
+einschliesslich
+Abgabe für
+Sonderbewilligung
 e. Motoreinachser mit Anhänger
+Fr. 25.—
 f.3
 g. landwirtschaftliche Ausnahme-Anhänger
-
-Fr. 31.20
-einschliesslich Abgabe für Sonderbewilligung
-Fr. 25.—
 abgabefrei
-
 § 17. Für Kollektiv-Fahrzeugausweise für landwirtschaftliche Mo- b. Händlerschilder
 torfahrzeuge beträgt die jährliche Verkehrsabgabe:
 a. in Verbindung mit Händlerschildern
@@ -255,18 +275,7 @@ von Motorfahrzeugen und Anhängern kann die Sicherheitsdirektion8 Entwicklungen
 die Verkehrsabgaben durch vorläufige Anordnungen abweichend von
 dieser Verordnung festsetzen.
 
-III. Ermässigung und Erlass
-§ 22. 1 Für Fahrzeuge, die neben der Verwendung im fahrplan- Fahrzeuge mit
-mässigen öffentlichen Linienverkehr teilweise auch in anderer Art nur teilweiser
-im
-verwendet werden, wird die Verkehrsabgabe entsprechend dem Anteil Verwendung
-öffentlichen
-der Fahrleistung im fahrplanmässigen öffentlichen Linienverkehr er- Linienverkehr
-mässigt.
-2 Der Halter solcher Fahrzeuge ist verpflichtet, über die Fahrleistungen in den beiden Betriebsarten Buch zu führen. Er hat auf Verlangen darüber Auskunft zu erteilen und die Aufzeichnungen vorzulegen.
-3 Bei voraussichtlich gleichbleibenden Verhältnissen wird für jedes
-einzelne Fahrzeug oder für den gesamten Betrieb des Halters eine pauschale Ermässigung festgesetzt, die jederzeit überprüft und, auch rückwirkend, geändert werden kann, wenn sie sich nicht mehr als gerechtfertigt erweist.
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
 
@@ -274,6 +283,19 @@ einzelne Fahrzeug oder für den gesamten Betrieb des Halters eine pauschale Erm�
 
 Verkehrsabgabenverordnung
 
+III. Ermässigung und Erlass
+Fahrzeuge mit
+nur teilweiser
+Verwendung im
+öffentlichen
+Linienverkehr
+
+§ 22. 1 Für Fahrzeuge, die neben der Verwendung im fahrplanmässigen öffentlichen Linienverkehr teilweise auch in anderer Art
+verwendet werden, wird die Verkehrsabgabe entsprechend dem Anteil
+der Fahrleistung im fahrplanmässigen öffentlichen Linienverkehr ermässigt.
+2 Der Halter solcher Fahrzeuge ist verpflichtet, über die Fahrleistungen in den beiden Betriebsarten Buch zu führen. Er hat auf Verlangen darüber Auskunft zu erteilen und die Aufzeichnungen vorzulegen.
+3 Bei voraussichtlich gleichbleibenden Verhältnissen wird für jedes
+einzelne Fahrzeug oder für den gesamten Betrieb des Halters eine pauschale Ermässigung festgesetzt, die jederzeit überprüft und, auch rückwirkend, geändert werden kann, wenn sie sich nicht mehr als gerechtfertigt erweist.
 4 Bei nicht überblickbaren Verhältnissen kann vorläufig die Entrichtung der vollen Verkehrsabgabe angeordnet und am Ende des
 Kalenderjahres, gestützt auf die eingereichten Unterlagen, ihre Ermässigung verfügt werden. Die zu viel bezahlten Abgabebeträge
 werden zurückerstattet.
@@ -309,30 +331,23 @@ Fahrzeuge
 § 26. 1 Für alle andern Fahrzeuge des Kantons und der Gemeinden wird bei ausschliesslich dienstlicher Verwendung die Verkehrsabgabe auf die Hälfte ermässigt.
 2 Werden solche Fahrzeuge auch für nichtdienstliche Zwecke verwendet, so ist für sie die volle Verkehrsabgabe zu entrichten.
 
-Fahrzeuge zum
-Transport von
-Behinderten
-
-§ 27. 1 Personen, die wegen ihres Gebrechens zur Fortbewegung
-auf die Benützung eines Motorfahrzeuges angewiesen sind, wird die
-Verkehrsabgabe auf Gesuch hin erlassen.5
-2 Die gleiche Vergünstigung wird gewährt, wenn Familienangehörige oder andere nahestehende Personen ein Motorfahrzeug halten,
-um einen solchen Gebrechlichen zu betreuen.
-3 Wird das Motorfahrzeug des Gebrechlichen oder seines Betreuers
-auch für andere Fahrten benützt, wird die Verkehrsabgabe angemessen ermässigt.
-4 . . .3
-
-Konsularfahrzeuge
-
-§ 28. Fahrzeuge der Konsulate und der hohen Konsularbeamten
-ausländischer Nationalität sind im Rahmen der internationalen Verpflichtungen und Gepflogenheiten abgabefrei.
-
 6
 
 Verkehrsabgabenverordnung
 
 741.11
 
+§ 27. 1 Personen, die wegen ihres Gebrechens zur Fortbewegung Fahrzeuge zum
+auf die Benützung eines Motorfahrzeuges angewiesen sind, wird die Transport von
+Behinderten
+Verkehrsabgabe auf Gesuch hin erlassen.5
+2 Die gleiche Vergünstigung wird gewährt, wenn Familienangehörige oder andere nahestehende Personen ein Motorfahrzeug halten,
+um einen solchen Gebrechlichen zu betreuen.
+3 Wird das Motorfahrzeug des Gebrechlichen oder seines Betreuers
+auch für andere Fahrten benützt, wird die Verkehrsabgabe angemessen ermässigt.
+4 . . .3
+§ 28. Fahrzeuge der Konsulate und der hohen Konsularbeamten Konsularausländischer Nationalität sind im Rahmen der internationalen Ver- fahrzeuge
+pflichtungen und Gepflogenheiten abgabefrei.
 § 29. Die Fahrzeuge des Bundes sind abgabefrei. Für Fahrzeuge Bundesdes Bundespersonals, die überwiegend dienstlich mit Fahrzeugausweis fahrzeuge
 und Kontrollschildern des Bundes, daneben jedoch zeitweise auch ausserdienstlich mit Fahrzeugausweis und Kontrollschildern des Kantons
 verwendet werden, kann die Verkehrsabgabe ermässigt werden.
@@ -352,27 +367,37 @@ rend in einem Betrag zu bezahlen.
 und Ende des Kalenderjahres, bezahlt werden, wenn der Jahresbetrag
 unter Berücksichtigung von Zuschlägen und Ermässigungen Fr. 62.50
 übersteigt. Für jede Ratenzahlung ist ein Zuschlag von Fr. 8 zu entrichten.5
-§ 32. 1 Die gewünschte Zahlungsart ist bei der Einlösung des Fahr- Zahlungsart
-zeuges auf dem Anmeldeformular zu beantragen. Eine Änderung der
-Zahlungsart kann nur innerhalb der Zahlungsfrist für die jährlich wiederkehrende ordentliche Rechnungsstellung berücksichtigt werden.
-2 Bei einem Kontrollschilderbezug nach dem 31. Mai werden die
-beantragten halbjährlichen Zahlungsperioden erst im folgenden Jahr
-wirksam.
-§ 33. Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die Beendigung der
-Verkehrsabgabe noch für den Tag zu entrichten, an dem er die Kont- Abgabepflicht
-rollschilder zurückgibt.
-§ 34.5 Bei vorzeitiger Rückgabe der Kontrollschilder wird dem Vorzeitige
-Halter die Verkehrsabgabe für diejenigen Tage, an denen das Fahrzeug Schilderrückgabe
-nicht mehr im Verkehr steht, zurückerstattet.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 7
 
 741.11
-Verjährung
 
 Verkehrsabgabenverordnung
+
+Zahlungsart
+
+§ 32. 1 Die gewünschte Zahlungsart ist bei der Einlösung des Fahrzeuges auf dem Anmeldeformular zu beantragen. Eine Änderung der
+Zahlungsart kann nur innerhalb der Zahlungsfrist für die jährlich wiederkehrende ordentliche Rechnungsstellung berücksichtigt werden.
+2 Bei einem Kontrollschilderbezug nach dem 31. Mai werden die
+beantragten halbjährlichen Zahlungsperioden erst im folgenden Jahr
+wirksam.
+
+Beendigung der
+Abgabepflicht
+
+§ 33. Setzt der Halter sein Fahrzeug ausser Verkehr, so hat er die
+Verkehrsabgabe noch für den Tag zu entrichten, an dem er die Kontrollschilder zurückgibt.
+
+Vorzeitige
+Schilderrückgabe
+
+§ 34.5 Bei vorzeitiger Rückgabe der Kontrollschilder wird dem
+Halter die Verkehrsabgabe für diejenigen Tage, an denen das Fahrzeug
+nicht mehr im Verkehr steht, zurückerstattet.
+
+Verjährung
 
 § 35. 1 Ansprüche auf Nachzahlung oder Rückerstattung von
 Verkehrsabgaben sind verjährt, wenn sie nicht innert fünf Jahren seit
@@ -400,27 +425,21 @@ b. International
 § 37. 1 Für Fahrzeuge, deren Standort vom Ausland in den Kanton Zürich verlegt wird, ist die Verkehrsabgabe vom Bezug der
 Kontrollschilder an, spätestens jedoch vom Zeitpunkt an zu entrichten,
 in welchem der Halter bundesrechtlich zum Bezug des schweizerischen Fahrzeugausweises mit schweizerischen Kontrollschildern verpflichtet ist.
-2 Für Fahrzeuge, deren Standort vom Kanton Zürich ins Ausland
-verlegt wird, ist die Verkehrsabgabe bis zur Rückgabe der schweizerischen Kontrollschilder zu entrichten. Vorbehalten bleiben die Sondervorschriften für provisorisch immatrikulierte Fahrzeuge.
-
-Halterwechsel
-
-§ 38. Für Fahrzeuge, deren Halter wechselt, hat der neue Halter
-die Verkehrsabgabe von jenem Tag an zu entrichten, an welchem er die
-Kontrollschilder bezieht.
-
-Fahrzeugwechsel
-
-§ 39. Der Halter, der sein Fahrzeug ausser Verkehr setzt und am
-gleichen Tag unter der gleichen Kontrollschildnummer ein anderes
-Fahrzeug in den Verkehr setzt, hat für das neu eingelöste Fahrzeug ab
-diesem Tag die Verkehrsabgabe zu entrichten.
-
 8
 
 Verkehrsabgabenverordnung
 
 741.11
+
+2 Für Fahrzeuge, deren Standort vom Kanton Zürich ins Ausland
+verlegt wird, ist die Verkehrsabgabe bis zur Rückgabe der schweizerischen Kontrollschilder zu entrichten. Vorbehalten bleiben die Sondervorschriften für provisorisch immatrikulierte Fahrzeuge.
+
+§ 38. Für Fahrzeuge, deren Halter wechselt, hat der neue Halter Halterwechsel
+die Verkehrsabgabe von jenem Tag an zu entrichten, an welchem er die
+Kontrollschilder bezieht.
+§ 39. Der Halter, der sein Fahrzeug ausser Verkehr setzt und am Fahrzeuggleichen Tag unter der gleichen Kontrollschildnummer ein anderes wechsel
+Fahrzeug in den Verkehr setzt, hat für das neu eingelöste Fahrzeug ab
+diesem Tag die Verkehrsabgabe zu entrichten.
 
 Va. Zuständigkeit bei der Erteilung von Lernfahrausweisen7
 § 39 a.7 Das Gesuch für die erstmalige Erteilung des Lernfahraus- Zuständigkeit
@@ -444,15 +463,25 @@ LS 741.1.
 1. Januar 1991.
 4 Eingefügt durch RRB vom 5. Dezember 1990 (OS 51, 322). In Kraft seit
 1. Januar 1991.
-5 Fassung gemäss RRB vom 5. Dezember 1990 (OS 51, 322). In Kraft seit
+2
+
+1. 1. 07 - 55
+
+9
+
+741.11
+5
+
+Verkehrsabgabenverordnung
+
+Fassung gemäss RRB vom 5. Dezember 1990 (OS 51, 322). In Kraft seit
 1. Januar 1991.
 6 Fassung gemäss RRB vom 15. Februar 1995 (OS 53, 66).
 7 Eingefügt durch RRB vom 5. März 2003 (OS 58, 32). In Kraft seit 1. April
 2003.
 8 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-2
+9 Fassung gemäss RRB vom 29. November 2006 (OS 61, 490; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 
-1. 7. 06 - 53
-
-9
+10
