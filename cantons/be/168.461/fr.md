@@ -3,97 +3,137 @@ jurisdiction: "BE"
 number: "168.461"
 title: "Verordnung über die Gebühren der Anwaltskammer"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/123183/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/123193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22176"
 format: "pdf"
 ---
 
 168.461
-8 mai 1996
+25 octobre 2006
 
 Ordonnance
 sur les émoluments de la Chambre des avocats
+(OEmoCA)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 25 de la loi du 6 février 1984 sur les avocats [RSB 168.11] (LA) et les articles 36 ss de la loi du
-10 novembre 1987 sur les finances (LF)[Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des
-prestations (LFP); RSB 620.0] ,
+vu l’article 20, alinéa 1 de la loi du 28 mars 2006 sur les avocats et les avocates (LA) [RSB 168.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-Article premier
-1 La Chambre des avocats du canton de Berne perçoit les émoluments forfaitaires fixés ci-après pour ses
 
-activités et le travail de chancellerie qui en découle.
-2 L'émolument forfaitaire comprend les charges administratives habituelles nécessaires à ces prestations.
-3 Les frais de l'administration des preuves, tels qu'honoraires d'experts et d'interprètes, indemnités
+Art. 1
+Emoluments forfaitaires
+1 La Chambre des avocats du canton de Berne perçoit des émoluments forfaitaires pour ses activités.
+2 Les émoluments forfaitaires comprennent les charges administratives habituelles, telles que frais de
 
-versées aux témoins, etc., ne sont pas inclus.
+personnel, de locaux, de matériel, des appareils, ainsi que les frais postaux et téléphoniques.
+3 Des émoluments supplémentaires peuvent être perçus pour des recherches, des avis de droit ou
+
+d’autres activités particulières.
 Art. 2
 Système de points
-1 Les émoluments de la présente ordonnance sont en principe fixés en nombre de points.
-2 La valeur du point est de 1 franc.
-3 Pour obtenir le montant de l'émolument exprimé en francs, on multiplie le nombre de points par la valeur
+1 Les émoluments sont exprimés en nombre de points
+2 La valeur du point est établie à l’article 4, alinéa 2 de l’ordonnance du 22 février 1995 fixant les
 
-du point.
+émoluments de l’administration cantonale (ordonnance sur les émoluments, OEmo) [RSB 154.21].
+3 Pour obtenir le montant de l’émolument exprimé en francs, le nombre de points est multiplié par la
+
+valeur du point.
 Art. 3
-Adaptation périodique
-Le Conseil-exécutif procède au réexamen et à l'adaptation périodiques des émoluments.
-Art. 4
-Fixation des émoluments
-1 Les émoluments sont fixés selon le barème suivant:
-
+Barème
+Les émoluments pour les différentes opérations sont fixés selon le barème suivant:
 Points
 a
 
-en procédure disciplinaire (art. 31 à 37, 43 et 44 LA [RSB 168.11] ), de
-
-150 à
-6000
+Inscription au registre des
+100 à 500
+avocats et des avocates ou au
+tableau des avocats et des
+avocates des Etats membres de
+l’UE ou de l’AELE
 
 b
 
-en cas de fixation des honoraires (art. 38 à 40 LA),
+Radiation de l’inscription au
+registre des avocats et des
+avocates ou au tableau des
+avocats et des avocates des
+Etats membres de l’UE ou de
+l’AELE
+1. dans le cas normal
 
-50 à
-1000
-150 à
-6000
+1000 à 5000
 
-–
-–
+2. en cas de radiation à la
+demande de l’avocat ou de
+l’avocate
 
-si la note d'honoraires est inférieure à 5000 francs, de
-si la note d'honoraires est de 5000 francs ou plus, de
+100 à 200
+
+3. en cas de radiation pour cause gratuit
+de décès
 
 c
 
-en procédure de libération du secret professionnel (art. 41 LA), de
-
-75 à
-600
+Dans les cas concernés par
+500 à 5000
+l’article 35, alinéa 1 LA, ainsi que
+lors de non-lieu dans le cadre
+d’une procédure disciplinaire
 
 d
 
-dans les procédures relatives à l'inscription au registre cantonal des avocats et des 100 à
+Renonciation à ouvrir une
+procédure disciplinaire
 
-[Introduite avocates ou au tableau public des avocats et des avocates des Etats membres de 500
-le 29. 8. l'Union européenne ou à la radiation d'une telle inscription
-2001]
-2 Dans les procédures non exclusivement écrites, le montant maximal peut être majoré de 50 pour cent.
+e
 
+Procédure de libération du secret 500 à 2500
+professionnel
+
+f
+
+Procédure de retrait du droit de 200 à 1000
+représenter des tiers en justice à
+un ou une stagiaire (art. 8, al. 5
+LA)
+
+g
+
+Etablissement d’un extrait du
+registre ou d’une attestation (y
+compris dans une langue
+étrangère).
+
+200 à 1000
+
+50 à 200
+
+Art. 4
+Cas particuliers
+1 Pour les affaires exigeant un nombre considérable d’heures de travail, un émolument forfaitaire pouvant
+
+représenter au plus le double du montant maximal peut être perçu.
+2 Si une procédure s’avère sans objet ou si elle est retirée, il est possible de renoncer à percevoir tout ou
+
+partie de l’émolument forfaitaire.
 Art. 5
-Abrogation d'un acte législatif
-
-Le règlement du 28 novembre 1984 sur les émoluments de la Chambre des avocats est abrogé.
+Droit subsidiaire
+Si la présente ordonnance ne contient pas de disposition spécifique à une certaine situation, l’ordonnance
+sur les émoluments est applicable.
 Art. 6
+Disposition transitoire
+La réglementation des émoluments prévue par l’ancien droit s’applique aux procédures en suspens
+devant la Chambre des avocats au moment de l’entrée en vigueur de la présente ordonnance.
+Art. 7
+Abrogation d’un acte législatif
+L’ordonnance du 8 mai 1996 sur les émoluments de la Chambre des avocats (RSB 168.461) est abrogée.
+Art. 8
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er juillet 1996.
-Berne, 8 mai 1996
+La présente ordonnance entre en vigueur en même temps que la loi sur les avocats et les avocates.
+Berne, le 25 octobre 2006
 Au nom du Conseil-exécutif,
-la présidente: Schaer
+le président: Luginbühl
 le chancelier: Nuspliger
 Appendice
-8. 5. 1996 O ROB 96–36; en vigueur dès le 1. 7. 1996
-Modificaion
-29. 8. 2001 Oi ROB 01–62 (art. 14); O portant introduction de la loi fédérale sur la libre circulation des
-avocats (OiLLCA); en vigueur dès le 1. 6. 2002
+25.10.2006 O
+ROB 06–120; en vigueur dès le 1. 1. 2007
