@@ -4,8 +4,8 @@ sr: "672.933.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807"
 title: "Ordinanza del 15 giugno 1998 concernente la convenzione svizzero-americana di doppia imposizione"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20050101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1807_1807_1807/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1807_1807_1807-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di doppia imposizione
 
 672.933.61
 
-del 15 giugno 1998 (Stato 11 gennaio 2005)
+del 15 giugno 1998 (Stato 5 dicembre 2006)
 
 Il Consiglio federale svizzero,
 visto il decreto federale del 22 giugno 19511 concernente l’esecuzione delle convenzioni internazionali conchiuse dalla Confederazione per evitare i casi di doppia imposizione;
@@ -140,7 +140,7 @@ cento i dividendi versati a una società americana se, nella procedura di dichia
 
 2
 
-Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 23).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 23).
 
 Conv. svizzero-americana
 
@@ -196,56 +196,27 @@ controllo dell’Amministrazione federale delle contribuzioni dimostra un abuso 
 procedura di dichiarazione, l’imposta preventiva e un eventuale interesse di mora
 devono essere riscossi posticipatamente. Se la riscossione posticipata è contestata,
 l’Amministrazione federale delle contribuzioni emana una decisione.
-Art. 5
+Art. 56
 
 Rimedi giuridici
 
-1 Le decisioni dell’Amministrazione federale delle contribuzioni ai sensi degli articoli
-
-3 capoverso 4 e 4 capoverso 4 possono essere impugnate mediante reclamo, nei 30
-giorni successivi alla loro notificazione.6
-
+I ricorsi contro le decisioni dell’Amministrazione federale delle contribuzioni ai sensi
+degli articoli 3 capoverso 4 e 4 capoverso 4 sono retti dalle disposizioni generali
+concernenti l’organizzazione giudiziaria.
 5
 6
 
-Introdotto dal n. I dell'O del 22 dic. 2004 (RU 2005 23).
-Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 23).
+Introdotto dal n. I dell’O del 22 dic. 2004 (RU 2005 23).
+Nuovo testo giusta il n. II 53 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 
 3
 
 672.933.61
+Art. 6
 
 Doppia imposizione
-
-2 Il reclamo, redatto in una delle lingue nazionali o in inglese, deve essere presentato
-
-all’Amministrazione federale delle contribuzioni; esso deve contenere le conclusioni,
-i motivi, l’indicazione dei mezzi di prova e la firma del reclamante o del suo rappresentante. Il rappresentante deve presentare una procura scritta. I mezzi di prova
-devono essere indicati nel testo del reclamo e a esso allegati.
-3 Se il reclamo è stato interposto in modo valido, l’Amministrazione federale delle
-
-contribuzioni esamina la decisione senza essere vincolata alle conclusioni contenute
-nel reclamo.
-4 La decisione su reclamo viene notificata con la motivazione e i rimedi giuridici.
-5 Le decisioni su reclamo dell’Amministrazione federale delle contribuzioni possono
-
-essere impugnate nei 30 giorni successivi alla loro notificazione mediante ricorso
-indirizzato alla Commissione federale di ricorso in materia di contribuzioni, conformemente agli articoli 44 e seguenti della legge del 20 dicembre 1968 7 sulla
-procedura amministrativa.
-6 Le decisioni su ricorso della Commissione federale di ricorso in materia di contri-
-
-buzioni possono essere impugnate nei 30 giorni successivi alla loro notificazione
-mediante ricorso di diritto amministrativo al Tribunale federale svizzero, conformemente agli articoli 97 e seguenti della legge federale del 16 dicembre 19438 sull’organizzazione giudiziaria (OG). Anche l’Amministrazione federale delle contribuzioni
-ha diritto di ricorrere (art. 103 lett. b OG).
-7 I termini di cui ai capoversi 1, 5 e 6 sono considerati come osservati se prima del loro
-
-spirare il gravame perviene all’ufficio competente o è stato consegnato al suo indirizzo alle poste svizzere o a una rappresentanza diplomatica o consolare svizzera
-all’estero.
-8 I ricorsi alla Commissione federale di ricorso in materia di contribuzioni e i ricorsi di
-
-diritto amministrativo al Tribunale federale svizzero devono essere redatti in una delle
-lingue nazionali o accompagnati da una traduzione in una di queste lingue.
-Art. 6
 
 Ricupero dell’imposta per mezzo degli Stati Uniti
 
@@ -257,18 +228,6 @@ secondo l’articolo 3 paragrafo 1 lettera f (ii) della convenzione, di sua prop
 conformemente all’articolo 26 paragrafo 2 della convenzione, l’ammontare che deve
 essere restituito e lo trasferisce all’Amministrazione federale delle contribuzioni.
 
-7
-8
-
-4
-
-RS 172.021
-RS 173.110
-
-Conv. svizzero-americana
-
-672.933.61
-
 Capo 2: Imposte alla fonte su altri redditi di fonte svizzera
 Art. 7
 
@@ -276,7 +235,7 @@ Riscossione dell’imposta
 
 Le imposte che devono essere riscosse alla fonte sui redditi da attività lucrativa e sulle
 prestazioni di previdenza secondo gli articoli 91–93 e 95–97 della legge federale del
-14 dicembre 19909 sull’imposta federale diretta (LIFD) vengono riscosse anche se il
+14 dicembre 19907 sull’imposta federale diretta (LIFD) vengono riscosse anche se il
 beneficiario ha il suo domicilio negli Stati Uniti. Sono eccettuate:
 a.
 
@@ -302,43 +261,41 @@ Rimborso dell’imposta
 
 1 Il beneficiario residente degli Stati Uniti conformemente alle prescrizioni dell’arti-
 
-colo 4 della convenzione ha diritto al rimborso dell’imposta trattenuta alla fonte:10
+colo 4 della convenzione ha diritto al rimborso dell’imposta trattenuta alla fonte:8
 a.
 
-per le imposte trattenute sui proventi dell’attività svolta come artista o sportivo conformemente all’articolo 92 LIFD 11 , se prova che i proventi lordi
+per le imposte trattenute sui proventi dell’attività svolta come artista o sportivo conformemente all’articolo 92 LIFD 9 , se prova che i proventi lordi
 dell’anno fiscale in questione non superano globalmente 10’000 dollari americani o il controvalore in franchi svizzeri;
 
-b.12 per le imposte trattenute sulle prestazioni in capitale provenienti da istituzioni
+b.10 per le imposte trattenute sulle prestazioni in capitale provenienti da istituzioni
 di diritto privato della previdenza professionale o da forme riconosciute di
+7
+8
+9
+10
+
+4
+
+RS 642.11
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+RS 642.11
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+
+Conv. svizzero-americana
+
+672.933.61
+
 previdenza individuale vincolata (art. 96 LIFD), se prova che le competenti
 autorità fiscali degli Stati Uniti sono a conoscenza della prestazione in capitale;
-c.13 per le imposte trattenute sulle prestazioni in capitale provenienti da istituzioni
+c.11 per le imposte trattenute sulle prestazioni in capitale provenienti da istituzioni
 di diritto pubblico della previdenza professionale (art. 95 LIFD), se possiede
 la cittadinanza americana e prova che le competenti autorità fiscali degli Stati
 Uniti sono a conoscenza della prestazione in capitale.
 2 Il rimborso delle imposte riscosse alla fonte sui redditi di cui al capoverso 1 lettera a
 può essere domandato al più presto dopo lo spirare dell’anno civile nel corso del quale
 i redditi sono stati realizzati. La domanda di rimborso deve essere presentata
-9
-10
-11
-12
-13
-
-RS 642.11
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-RS 642.11
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
-
-5
-
-672.933.61
-
-Doppia imposizione
-
 all’Amministrazione delle contribuzioni del Cantone che ha prelevato le imposte alla
 fonte, prima della scadenza del quinto anno civile successivo a quello nel corso del
 quale i redditi sono scaduti. Se il termine non viene osservato, il diritto è perento.
@@ -346,7 +303,7 @@ quale i redditi sono scaduti. Se il termine non viene osservato, il diritto è p
 
 b e c deve essere richiesto all’Amministrazione delle contribuzioni del Cantone che ha
 prelevato le imposte alla fonte, entro un termine di tre anni dalla scadenza dei redditi.
-Se il termine non viene osservato, il diritto è perento.14
+Se il termine non viene osservato, il diritto è perento.12
 4 Il capoverso 2 dell’articolo 3 si applica per analogia al calcolo delle scadenze di cui
 
 ai capoversi 2 e 3 del presente articolo.
@@ -355,7 +312,7 @@ ai capoversi 2 e 3 del presente articolo.
 alla fonte.
 
 Capo 3: Imposte degli Stati Uniti riscosse alla fonte
-Art. 915
+Art. 913
 
 Sgravio in base alla convenzione in caso di riscossione diretta
 di redditi
@@ -366,10 +323,9 @@ beneficiare della convenzione sulla base dell’articolo 22 della stessa, ha dir
 caso di riscossione diretta di redditi provenienti dagli Stati Uniti, ai seguenti sgravi
 sull’imposta alla fonte americana:
 
-14
-15
-
-6
+11
+12
+13
 
 a.
 
@@ -381,6 +337,18 @@ b.
 25 per cento dell’ammontare lordo dei dividendi di una società americana che
 prova all’autorità competente degli Stati Uniti secondo l’articolo 3 paragrafo
 1 lettera f (ii) della convenzione, che le condizioni di cui all’articolo 10 paragrafo 2 lettera a della convenzione sono soddisfatte;
+
+Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+
+5
+
+672.933.61
+
+Doppia imposizione
 
 c.
 
@@ -405,15 +373,6 @@ cui all’articolo 11 paragrafo 6 della convenzione;
 g.
 
 30 per cento dell’ammontare lordo di diritti di licenze.
-
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-
-Conv. svizzero-americana
-
-672.933.61
 
 2 La persona fisica residente di Svizzera conformemente all’articolo 4 della conven-
 
@@ -456,7 +415,13 @@ a tale scopo.
 3 L’articolo 5 è applicabile per analogia ai reclami e ai ricorsi inoltrati contro queste
 decisioni.
 
-Art. 1116
+6
+
+Conv. svizzero-americana
+
+Art. 1114
+
+672.933.61
 
 Trattenuta supplementare d’imposta in caso di riscossione
 di dividendi e interessi americani per il tramite di istituti
@@ -474,17 +439,6 @@ ed, entro 30 giorni dalla fine del trimestre nel corso del quale l’accredito �
 effettuato, far pervenire questa trattenuta, in franchi svizzeri, contemporaneamente a
 un avviso su modulo 182, all’Amministrazione federale delle contribuzioni (sul conto
 30-4120-3).
-16
-
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-
-7
-
-672.933.61
-
-Doppia imposizione
-
 2 Chiunque, in qualità di «Qualified Intermediary», riceve in Svizzera da debitori ame-
 
 ricani o da loro uffici di pagamento, per conto di terzi, interessi americani per il loro
@@ -515,22 +469,28 @@ supplementare d’imposta bonifica i dividendi o gli interessi americani al bene
 effettivo prima di questa data, la conversione deve essere fatta sulla base del corso
 medio della domanda e dell’offerta all’ultimo giorno lavorativo prima della ricezione
 del dividendo americano o dell’interesse americano.
+14
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+
+7
+
+672.933.61
+
+Doppia imposizione
+
 6 Un interesse di mora è dovuto, senza diffida, sugli importi d’imposta esigibili dopo i
 
 termini di scadenza di cui ai capoversi 1 e 2. Il tasso d’interesse è identico a quello
 applicabile all’imposta preventiva.
-Art. 1217
+Art. 1215
 
 Conteggio della trattenuta supplementare d’imposta
 
 1 La persona tenuta a fare la trattenuta supplementare d’imposta deve rilasciare al
 
 beneficiario del dividendo o dell’interesse così diminuito un conteggio datato contenente le indicazioni seguenti:
-
-17
-
-8
-
 a.
 
 i nomi della persona che rilascia e del beneficiario che riceve il conteggio;
@@ -544,12 +504,6 @@ c.
 
 per i dividendi, il numero e il genere delle azioni; per gli interessi, il genere e
 l’ammontare del credito;
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-
-Conv. svizzero-americana
-
-672.933.61
 
 d.
 
@@ -587,8 +541,22 @@ decisioni.
 
 gato questo obbligo a un’altra persona conformemente all’articolo 11 capoverso 3
 deve vigilare affinché il suo ufficio di revisione esterno informi annualmente l’Amministrazione federale delle contribuzioni sull’osservanza delle prescrizioni della
-presente ordinanza concernenti il conteggio e il versamento della trattenuta supplementare d’imposta.18
+presente ordinanza concernenti il conteggio e il versamento della trattenuta supplementare d’imposta.16
+
+15
+16
+
+8
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
+
+Conv. svizzero-americana
+
 Art. 14
+
+672.933.61
 
 Rimborso o computo della trattenuta supplementare d’imposta
 
@@ -596,10 +564,6 @@ Rimborso o computo della trattenuta supplementare d’imposta
 
 trattenuta supplementare d’imposta in virtù dell’articolo 11, può domandare il
 rimborso o il computo in franchi svizzeri (art. 12 cpv. 1 lett. e) se:
-
-18
-19
-
 a.
 
 al momento della scadenza del reddito imposto essa possedeva il diritto di
@@ -612,21 +576,11 @@ secondo l’articolo 4 della convenzione;
 
 c.
 
-prova di aver diritto a beneficiare della convenzione conformemente all’articolo 22 della stessa.19
-
-Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-
-9
-
-672.933.61
-
-Doppia imposizione
+prova di aver diritto a beneficiare della convenzione conformemente all’articolo 22 della stessa.17
 
 1bis Il rimborso della trattenuta supplementare d’imposta in franchi svizzeri (art. 12
 cpv. 1 lett. e) può essere richiesto anche da persone residenti all’estero, se i loro redditi
-sono stati erroneamente diminuiti della trattenuta supplementare d’imposta.20
+sono stati erroneamente diminuiti della trattenuta supplementare d’imposta.18
 2 Non hanno diritto al rimborso o al computo ai sensi della convenzione e della pre-
 
 sente ordinanza:
@@ -653,17 +607,35 @@ b.
 non contabilizza in modo regolare come redditi i dividendi o gli interessi
 americani diminuiti della trattenuta supplementare d’imposta conformemente
 all’articolo 11 (persone giuridiche, società commerciali senza personalità
-giuridica e imprese straniere con stabile organizzazione all’interno del Paese).21
+giuridica e imprese straniere con stabile organizzazione all’interno del Paese).19
 
 3 Gli ammontari rimborsati o computati non fruttano alcun interesse.
 
-Art. 1522
+Art. 1520
 
 Esercizio del diritto alla trattenuta supplementare d’imposta
 
 1 La persona che ha diritto in virtù dell’articolo 14 al rimborso o al computo della
 
 trattenuta supplementare d’imposta, deve far valere il suo diritto utilizzando un
+17
+18
+19
+20
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
+Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+
+9
+
+672.933.61
+
+Doppia imposizione
+
 modulo speciale e producendo gli originali dei conteggi che le sono stati rilasciati in
 conformità dell’articolo 12 capoverso 1:
 a.
@@ -685,38 +657,23 @@ qualora venga presentato un conteggio generale del medesimo valore.
 
 estingue se non viene esercitato nei tre anni successivi allo spirare dell’anno civile in
 cui sono scaduti i dividendi o gli interessi americani.
-20
-21
-22
-
-10
-
-Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
-Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-
-Conv. svizzero-americana
-
 Art. 16
-
-672.933.61
 
 Rimborso o computo della trattenuta supplementare d’imposta
 domandati a torto
 
 1 Se una trattenuta supplementare d’imposta fatta in virtù dell’articolo 11 è stata
 
-rimborsata o computata a torto, il suo ammontare deve essere restituito all’Amministrazione federale delle contribuzioni (conto 30-4120-3).23
+rimborsata o computata a torto, il suo ammontare deve essere restituito all’Amministrazione federale delle contribuzioni (conto 30-4120-3).21
 2 Il ricupero incombe all’ufficio che ha deciso a torto il rimborso o il computo.
 
 Art. 17
 
 Diritto applicabile
 
-I capi secondo e terzo della LIP24 sono applicabili per analogia ad eccezione degli
+I capi secondo e terzo della LIP22 sono applicabili per analogia ad eccezione degli
 articoli 23, 24 capoversi 3 e 4, 25, 27 e 28.
-Art. 1825
+Art. 1823
 
 Regolamento dei conti fra la Confederazione e i Cantoni
 
@@ -725,10 +682,28 @@ Regolamento dei conti fra la Confederazione e i Cantoni
 d’imposta ammonta al 10 per cento.
 2 La ripartizione dell’aliquota spettante ai Cantoni è effettuata conformemente all’ar-
 
-ticolo 2 capoverso 2 LIP26.
+ticolo 2 capoverso 2 LIP24.
 3 La ripartizione fra il Cantone e i Comuni è di competenza del Cantone interessato.
 
-Capo 4:27 Scambio di informazioni in generale
+21
+22
+23
+24
+
+10
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+RS 642.21
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+RS 642.21
+
+Conv. svizzero-americana
+
+672.933.61
+
+Capo 4:25 Scambio di informazioni in generale
 Art. 19
 
 Informazioni provenienti dagli Stati Uniti
@@ -737,37 +712,14 @@ L’Amministrazione federale delle contribuzioni utilizza, all’attenzione dell
 fiscali cantonali, le informazioni che le sono trasmesse dalle competenti autorità
 americane in merito a dividendi, interessi, diritti di licenze, pensioni e rendite vitalizie
 private che sono stati versati dall’America a beneficiari svizzeri.
-Art. 2028
+Art. 2026
 
 Domande di rimborso e dichiarazioni di dividendi
 
 L’Amministrazione federale delle contribuzioni può trasmettere alla competente
 autorità americana i duplicati dei moduli 108 e delle domande di rimborso
 dell’imposta preventiva che le hanno fatto pervenire i beneficiari americani di dividendi e interessi svizzeri.
-
-23
-24
-25
-26
-27
-28
-
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-RS 642.21
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-RS 642.21
-Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2998).
-Nuovo testo giusta il n. I dell'O del 22 dic. 2004 (RU 2005 23).
-
-11
-
-672.933.61
 Art. 20a
-
-Doppia imposizione
 
 Applicazione della convenzione
 
@@ -795,7 +747,20 @@ competente autorità americana oppure non risponde entro 30 giorni, l’Amminist
 
 delle contribuzioni sono disciplinati nell’articolo 5.
 
-Capo 4a:29 Scambio di informazioni in caso di sospetto di frode fiscale
+25
+26
+
+Nuovo testo giusta il n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2998).
+Nuovo testo giusta il n. I dell’O del 22 dic. 2004 (RU 2005 23).
+
+11
+
+672.933.61
+
+Doppia imposizione
+
+Capo 4a:27 Scambio di informazioni in caso di sospetto di frode fiscale
 Art. 20c
 
 Esame preliminare delle richieste americane
@@ -821,18 +786,7 @@ richiesta non deve essere comunicato al detentore delle informazioni
 federale delle contribuzioni chiede contemporaneamente al
 detentore delle informazioni di trasmetterle le informazioni e d’invitare la persona
 interessata a designare in Svizzera un mandatario autorizzato a ricevere le notificazioni.
-
-29
-
-12
-
-Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
-
-Conv. svizzero-americana
-
 Art. 20d
-
-672.933.61
 
 Ottenimento delle informazioni
 
@@ -858,6 +812,16 @@ federale delle contribuzioni notifica parimenti alla persona
 interessata, che ha designato un mandatario svizzero autorizzato a ricevere le notificazioni, la decisione indirizzata al detentore delle informazioni nonché copia della
 richiesta della competente autorità americana, a meno che nella richiesta non venga
 espressamente chiesta la segretezza.
+
+27
+
+12
+
+Introdotto dal n. I dell’O del 1° nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2998).
+
+Conv. svizzero-americana
+
+672.933.61
 
 2 Se la persona interessata non ha designato un mandatario autorizzato a ricevere le
 
@@ -894,12 +858,6 @@ forma scritta o su supporti di immagini o di dati nonché alla perquisizione dom
 2 Le misure coercitive devono essere ordinate dal direttore dell’Amministrazione
 
 federale delle contribuzioni o dal suo sostituto. Esse devono essere eseguite da funzionari particolarmente istruiti a tale scopo e possono essere sequestrati soltanto
-13
-
-672.933.61
-
-Doppia imposizione
-
 oggetti, documenti e atti che potrebbero essere importanti in relazione con la richiesta
 di scambio di informazioni.
 3 In caso di pericolo imminente e se una misura non può essere ordinata tempesti-
@@ -920,8 +878,18 @@ trovino gli oggetti, i documenti e gli atti che sono in relazione con la richies
 scambio di informazioni.
 2 L’esecuzione della perquisizione è disciplinata nell’articolo 49 della legge federale
 
-del 22 marzo 197430 sul diritto penale amministrativo.
+del 22 marzo 197428 sul diritto penale amministrativo.
+
+28
+
+RS 313.0
+
+13
+
+672.933.61
 Art. 20h
+
+Doppia imposizione
 
 Sequestro di oggetti, documenti e atti
 
@@ -951,18 +919,7 @@ americana.
 
 documenti e atti vengono procurati conformemente agli articoli 20d e seguenti e
 trasmessi con decisione finale.
-
-30
-
-14
-
-RS 313.0
-
-Conv. svizzero-americana
-
 Art. 20j
-
-672.933.61
 
 Chiusura della procedura
 
@@ -984,13 +941,27 @@ Art. 20k
 
 Rimedi giuridici
 
-1 La decisione finale dell’Amministrazione federale delle contribuzioni relativa alla
+1 Il ricorso contro la decisione finale dell’Amministrazione federale delle contribu-
 
-trasmissione delle informazioni può essere impugnata con ricorso di diritto amministrativo al Tribunale federale svizzero.
+zioni relativa alla trasmissione delle informazioni è retto dalle disposizioni generali
+concernenti l’organizzazione giudiziaria.29
+
+29
+
+14
+
+Nuovo testo giusta il n. II 53 dell'O dell'8 nov. 2006 concernente l’adeguamento di
+ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
+federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+
+Conv. svizzero-americana
+
+672.933.61
+
 2 Anche il detentore delle informazioni è autorizzato al ricorso, per quanto faccia
 
 valere interessi propri.
-3 Il ricorso di diritto amministrativo ha effetto sospensivo.
+3 ...30
 4 Ogni decisione anteriore alla decisione finale, compresa quella relativa a misure
 
 coercitive, è immediatamente esecutiva e può essere impugnata solo congiuntamente
@@ -1017,21 +988,16 @@ ottiene un rimborso o un computo ingiustificato di una trattenuta d’imposta.
 2 Conformemente all’articolo 62 LIP è punito chiunque, intenzionalmente o per
 
 negligenza, senza che sia data la fattispecie del capoverso 1:
-a.
+
+30
 
 31
+
+a.
 
 nella procedura di riscossione di una trattenuta d’imposta, non soddisfa
 all’obbligo di consegnare ricapitolazioni e conteggi, di dare informazioni e di
 produrre documenti giustificativi;
-
-RS 642.21
-
-15
-
-672.933.61
-
-Doppia imposizione
 
 b.
 
@@ -1061,7 +1027,17 @@ g.
 intralcia, impedisce o rende impossibile l’esecuzione normale di una verifica
 contabile o di altri controlli ufficiali;
 
+Abrogato dal n. II 53 dell'O dell'8 nov. 2006 concernente l’adeguamento di ordinanze
+del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+RS 642.21
+
+15
+
+672.933.61
 h.
+
+Doppia imposizione
 
 non dà seguito alle ingiunzioni concernenti il versamento o trasferimento di
 imposte alla fonte o di trattenute d’imposta.
