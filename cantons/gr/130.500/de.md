@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.500"
 title: "Vollziehungsverordnung zur Verordnung des Bundesrates vom 22. Dezember 1980 über den Heimatschein"
 lang: "de"
-version: "2003-09-02"
-source: "https://www.lexfind.ch/tolv/50460/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9536"
 format: "pdf"
 ---
@@ -21,9 +21,11 @@ Ausstellung
 1 Der Heimatschein wird vom Zivilstandsbeamten des Bürgerortes ausgestellt und ist mit dessen Unterschrift zu
 
 versehen.
-2 An neu ins Kantonsbürgerrecht aufgenommene Personen dürfen Heimatscheine erst ausgestellt werden, nachdem die
+2
 
-Einbürgerung vom Justiz- und Polizeidepartement dem Zivilstandsamt des neuen Bürgerortes schriftlich mitgeteilt ist.
+2 An neu ins Kantonsbürgerrecht aufgenommene Personen dürfen Heimatscheine erst ausgestellt werden, nachdem
+
+die Einbürgerung vom Departement dem Zivilstandsamt des neuen Bürgerortes schriftlich mitgeteilt ist.
 3 Heimatscheine, welche aus irgendeinem Grund ihre Gültigkeit verloren haben, sind unverzüglich dem Zivilstandsamt
 
 des Heimatortes zurückzugeben.
@@ -36,8 +38,8 @@ Art.
 
 Beglaubigung, Kontrolle
 
-1 ... 2
-2 3 Das Zivilstandsamt hat über die ausgestellten Heimatscheine ein fortlaufendes Verzeichnis zu führen. Überdies ist die
+1 ... 3
+2 4 Das Zivilstandsamt hat über die ausgestellten Heimatscheine ein fortlaufendes Verzeichnis zu führen. Überdies ist die
 
 Aushändigung eines Heimatscheines im Familienregister in der Rubrik «Blatt der Eltern beziehungsweise der
 Nachfolge» mit Angabe der Nummer (zum Beispiel H 86), beziehungsweise im elektronischen Standesregister an der
@@ -50,7 +52,7 @@ Hinterlegung
 
 1 Der Heimatschein ist bei der Niederlassungsgemeinde zu hinterlegen (Art. 9 der grossrätlichen Verordnung über
 
-Aufenthalt und Niederlassung der Schweizerbürger). 4
+Aufenthalt und Niederlassung der Schweizerbürger). 5
 2 Bei der Aufgabe der Niederlassung darf die Rückgabe des Heimatscheins in keinem Fall von der Bezahlung
 
 ausstehender Steuern oder anderer Guthaben der Gemeinde oder des Kantons abhängig gemacht werden, mit
@@ -58,17 +60,17 @@ Ausnahme der Gebühren für die Ausweisschriften.
 3 Heimatscheine, welche aus irgendeinem Grunde vom Inhaber bei Aufgabe der Niederlassung nicht bezogen werden,
 
 sind dem Zivilstandsamt des Bürgerortes zu überweisen.
-4 5
-
 Art.
+
+4 6
 
 Verlust
 
 Bei Verlust eines Heimatscheines darf eine neue Urkunde erst nach schriftlicher Erklärung des Titulars, wonach er
 keinen Heimatschein mehr besitze, ausgestellt werden.
-5 6
-
 Art.
+
+5 7
 
 Gebühren
 
@@ -78,19 +80,19 @@ a)
 
 für die Ausstellung des Heimatscheines:
 
-Fr. 20.–;
-
 b)
 
-…7
+…8
 
 c)
 
-für Mitteilungen bei Mehrfachbürgerrecht: je
+für Mitteilungen bei Mehrfachbürgerrecht:
 
-Fr. 5.–.
+Fr. 20.–;
 
-2 … 8
+je Fr. 5.–.
+
+2 … 9
 
 Art.
 
@@ -100,7 +102,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1981 in Kraft und ersetzt alle ihr widersprechenden Vorschriften und Erlasse,
 insbesondere die Regierungsverordnung über die Ausstellung, Rückgabe und Ungültigerklärung von Heimatscheinen
-vom 23. Februar 1940. 9
+vom 23. Februar 1940. 10
 Endnoten
 1
 
@@ -108,32 +110,36 @@ SR 143.12
 
 2
 
-Aufgehoben gemäss RB vom 19. Mai 1998
+Fassung gemäss Anhang 2 RVOV; AGS 2006, KA 4280; am 1. Januar 2007 in Kraft getreten
 
 3
 
-Fassung gemäss RB vom 2. September 2003
+Aufgehoben gemäss RB vom 19. Mai 1998
 
 4
 
-Diese Verordnung wurde in der Zwischenzeit aufgehoben; siehe nunmehr BR 130.200
+Fassung gemäss RB vom 2. September 2003
 
 5
 
-Fassung gemäss RB vom 2. September 2003
+Diese Verordnung wurde in der Zwischenzeit aufgehoben; siehe nunmehr BR 130.200
 
 6
 
-Fassung gemäss RB vom 12. März 2002
+Fassung gemäss RB vom 2. September 2003
 
 7
 
-Aufgehoben gemäss RB vom 2. September 2003
+Fassung gemäss RB vom 12. März 2002
 
 8
 
 Aufgehoben gemäss RB vom 2. September 2003
 
 9
+
+Aufgehoben gemäss RB vom 2. September 2003
+
+10
 
 aRB 40 und Änderungen gemäss Register

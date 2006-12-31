@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.500"
 title: "Vollziehungsverordnung zur Verordnung des Bundesrates vom 22. Dezember 1980 über den Heimatschein"
 lang: "rm"
-version: "2003-09-02"
-source: "https://www.lexfind.ch/tolv/50460/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/50462/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9536"
 format: "pdf"
 ---
@@ -19,24 +19,28 @@ Art.
 Emissiun
 
 1 Il scrit d'origin vegn emess da l'uffizial da stadi civil dal lieu da burgais e sto vegnir segnà cun sia suttascripziun.
-2 A persunas che han acquistà da nov il dretg da burgais chantunal dastgan novs scrits d'origin pir vegnir emess, suenter
+2
 
-che la natiralisaziun è vegnida communitgada en scrit dal departament da giustia e polizia a l'uffizi da stadi civil dal nov
-lieu da burgais.
-3 Scrits d'origin che han pers lur valaivladad pervi d'in motiv u l'auter, ston vegnir restituids immediatamain a l'uffizi da
+2 A persunas che han acquistà da nov il dretg da burgais chantunal dastgan novs scrits d'origin vegnir emess pir,
+
+suenter che la natiralisaziun è vegnida communitgada en scrit dal departament a l'uffizi da stadi civil dal nov lieu da
+burgais.
+3 Scrits d'origin che han pers lur valaivladad pervia d'in motiv u l'auter, ston vegnir restituids immediatamain a l'uffizi da
 
 stadi civil dal lieu d'origin.
 4 Per remplazzar scrits d'origin donnegiads u che n'èn uschiglio betg pli duvrabels dastga ina nova emissiun succeder
 
-mo encunter restituziun dal vegl document.
+mo cunter restituziun dal vegl document.
 Art.
 
 2
 
 Legalisaziun, controlla
 
-1 ... 2
-2 3 L'uffizi da stadi civil sto manar in register successiv davart ils scrits d'origin emess. Ultra da quai sto vegnir notada la
+1 ... 3
+2
+
+4 L'uffizi da stadi civil sto manar in register successiv davart ils scrits d'origin emess. Ultra da quai sto vegnir notada la
 
 consegna d'in scrit d'origin en il register da famiglia en la rubrica «fegl dals geniturs respectivamain da la successiun»
 cun inditgar il numer (per exempel H 86), respectivamain en il register dal stadi civil electronic en il lieu previs per quai.
@@ -48,25 +52,25 @@ Deposit
 
 1 Il scrit d'origin sto vegnir deponì tar la vischnanca da domicil (art. 9 da l'ordinaziun dal cussegl grond davart la dimora
 
-ed il domicil dals burgais svizzers). 4
+ed il domicil dals burgais svizzers 5 ).
 2 En cas d'ina midada da domicil na dastga la restituziun dal scrit d'origin en nagin cas vegnir fatga dependenta dal
 
-pajament da taglias u auters dabuns da la vischnanca u dal chantun che ston anc vegnir pajads, cun excepziun da las
+pajament da taglias u d'auters dabuns da la vischnanca u dal chantun che ston anc vegnir pajads, cun excepziun da las
 taxas per ils documents d'identitad.
-3 Scrits d'origin che na vegnan betg retratgs dal possessur pervi d'in motiv u l'auter tar la midada da domicil, ston vegnir
+3 Scrits d'origin che na vegnan betg retratgs dal possessur pervia d'in motiv u l'auter tar la midada da domicil, ston vegnir
 
 tramess a l'uffizi da stadi civil dal lieu da burgais.
 Art.
 
-4 5
+4 6
 
 Perdita
 
-En cas da perdita d'in scrit d'origin dastga ina nov document vegnir emess pir suenter ch'il possessur ha declerà en scrit
-ch'el na possedia betg pli in scrit d'origin.
+En cas ch'in scrit d'origin va a perder, dastga ina nov document vegnir emess pir suenter ch'il possessur ha declerà en
+scrit ch'el na possedia betg pli in scrit d'origin.
 Art.
 
-5 6
+5 7
 
 Taxas
 
@@ -78,7 +82,7 @@ per emetter il scrit d'origin:
 
 b)
 
-... 7
+... 8
 
 c)
 
@@ -89,7 +93,7 @@ fr. 20.–;
 
 fr. 5.–.
 
-2 ... 8
+2 ... 9
 
 Art.
 
@@ -99,7 +103,7 @@ Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. da fanadur 1981 e remplazza tut las prescripziuns e tut ils relaschs che stattan en
 cuntradicziun cun ella, spezialmain l'ordinaziun da la regenza davart l'emissiun, la restituziun e la decleranza da
-nunvalaivladad da scrits d'origin dals 23 da favrer 1940. 9
+nunvalaivladad da scrits d'origin dals 23 da favrer 1940 10 .
 annotaziun finala
 1
 
@@ -107,32 +111,36 @@ CS 143.12
 
 2
 
-abolì tenor CR dals 19 da matg 1998
+versiun tenor l'agiunta 2 da la OORA; CUL 2006, FUC 4280; entrà en vigur il 1. da schaner 2007
 
 3
 
-versiun tenor CR dals 2 da settember 2003
+abolì tenor CR dals 19 da matg 1998
 
 4
 
-questa ordinaziun è vegnida abolida en il fratemp; vesair ussa DG 130.200
+versiun tenor CR dals 2 da settember 2003
 
 5
 
-versiun tenor CR dals 2 da settember 2003
+questa ordinaziun è vegnida abolida en il fratemp; vesair ussa DG 130.200
 
 6
 
-versiun tenor CR dals 12 da mars 2002
+versiun tenor CR dals 2 da settember 2003
 
 7
 
-abolì tenor CR dals 2 da settember 2003
+versiun tenor CR dals 12 da mars 2002
 
 8
 
 abolì tenor CR dals 2 da settember 2003
 
 9
+
+abolì tenor CR dals 2 da settember 2003
+
+10
 
 vDG 40 e midadas tenor register
