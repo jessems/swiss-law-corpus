@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/66774/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/66776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -364,8 +364,6 @@ benerledigung/ Problemlösung
 2: Arbeitsausführung nach bekannten (Berufs-)Regeln
 3: Arbeitsausführung nach umfangreichen,
 vielfältigen Grundlagen bzw. Regeln
-4: Einzelfälle werden im Rahmen von groben
-Richtlinien und Usanzen selbständig bearbeitet
 
 AB über die Stellenbewertung und Entlöhnung
 
@@ -464,7 +462,7 @@ Jahr
 
 19
 
-3 280
+3 310
 
 2,5%
 
@@ -474,7 +472,7 @@ Jahr
 
 1,5%
 
-5 248
+5 296
 
 2
 
@@ -482,7 +480,7 @@ Jahr
 
 19
 
-3 610
+3 640
 
 2,5%
 
@@ -492,7 +490,7 @@ Jahr
 
 1,5%
 
-5 776
+5 824
 
 3
 
@@ -500,7 +498,7 @@ Jahr
 
 20
 
-3 970
+4 000
 
 3,0%
 
@@ -510,7 +508,7 @@ Jahr
 
 1,0%
 
-6 352
+6 400
 
 4
 
@@ -644,7 +642,7 @@ Jahr
 
 28
 
-8 510
+8 570
 
 4,0%
 
@@ -654,7 +652,7 @@ Jahr
 
 0,0%
 
-13 616
+13 712
 
 12
 
@@ -662,7 +660,7 @@ Jahr
 
 28
 
-9 360
+9 430
 
 4,0%
 
@@ -672,7 +670,7 @@ Jahr
 
 0,0%
 
-14 976
+15 088
 
 Funktionsstufen für Lehrkräfte der kantonalen Schulen
 Funktionsstufe
@@ -694,7 +692,7 @@ Jahr
 
 25
 
-6 770
+6 840
 
 3,5%
 
@@ -704,7 +702,7 @@ Jahr
 
 0,5%
 
-10 223
+10 328
 
 14
 
@@ -712,7 +710,7 @@ Jahr
 
 28
 
-7 110
+7 180
 
 3,5%
 
@@ -722,7 +720,7 @@ Jahr
 
 0,5%
 
-10 736
+10 842
 
 Anhang C:12
 Beispiel Lohnentwicklungsmatrix
@@ -876,8 +874,9 @@ LB XXV, 94; geändert durch Nachtrag vom 2. November 1999, in Kraft seit 1. Janu
 (ABl 2000, 1438), Nachtrag vom 10. Dezember 2002, in Kraft seit 1. Januar 2003
 (ABl 2002, 1534/1562), Nachtrag vom 18. März 2003, in Kraft rückwirkend seit
 1. Januar 2003 (ABl 2003, 334), Nachtrag vom 7. September 2004, in Kraft seit
-1. Januar 2005 (ABl 2004, 1125), und Nachtrag vom 31. August 2005, in Kraft seit
-1. Januar 2006 (ABl 2005, 1091)
+1. Januar 2005 (ABl 2004, 1125), Nachtrag vom 31. August 2005, in Kraft seit
+1. Januar 2006 (ABl 2005, 1091), und Nachtrag vom 5. September 2006, in Kraft seit
+1. Januar 2007 (ABl 2006, 1319)
 GDB 141.11
 Fassung gemäss Nachtrag vom 18. März 2003
 Geändert durch Nachtrag vom 10. Dezember 2002
@@ -887,6 +886,6 @@ Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 12. Dezember 2000
 Geändert durch Nachtrag vom 2. November 1999
 GDB 130.1
-Fassung von Anhang B gemäss Nachtrag vom 31. August 2005
+Fassung von Anhang B gemäss Nachtrag vom 5. September 2006
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
 Fassung von Anhang D gemäss Nachtrag vom 7. September 2004
