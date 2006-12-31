@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/237"
 title: "Legge federale del 22 giugno 2001 sulla cooperazione con la Corte penale internazionale (LCPI)"
 short: "LCPI"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20040401-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/237/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-237-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cooperazione con la Corte penale internazionale
 351.6
 
 (LCPI)
-del 22 giugno 2001 (Stato 22 luglio 2003)
+del 22 giugno 2001 (Stato 13 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 capoverso 1 della Costituzione federale1;
@@ -402,7 +402,7 @@ Principio
 risulta che il reato è di competenza della Corte.
 2 Se la Corte esamina un’eccezione in ordine alla propria competenza secondo gli
 
-articoli 17-19 dello Statuto13, l’Ufficio centrale può soprassedere all’esecuzione
+articoli 17–19 dello Statuto13, l’Ufficio centrale può soprassedere all’esecuzione
 della richiesta sino a quando la Corte non abbia deciso.
 3 Se un cittadino svizzero è consegnato alla Corte, l’Ufficio centrale le chiede che
 
@@ -551,9 +551,8 @@ consegna e sui motivi di tali obiezioni; il patrocinatore può partecipare a que
 audizione.
 4 L’ordine di arresto in vista di consegna può essere impugnato mediante ricorso
 
-dinanzi al Tribunale penale federale entro dieci giorni dalla notificazione scritta.16
-Gli articoli 214 e seguenti della legge federale del 15 giugno 193417 sulla procedura
-penale si applicano per analogia.
+dinanzi al Tribunale penale federale entro dieci giorni dalla notificazione scritta.16 Il
+ricorso non ha effetto sospensivo, salvo disposizione contraria della Corte dei reclami penali o del suo presidente.17
 Art. 20
 
 Carcerazione in vista di consegna
@@ -566,8 +565,9 @@ procedura.
 revocata in qualsiasi fase della procedura. La persona perseguita può presentare in
 ogni momento una domanda di scarcerazione. Prima di decidere, l’Ufficio centrale
 ne informa la Corte e tiene pienamente conto delle sue raccomandazioni. La decisione dell’Ufficio centrale può essere impugnata mediante ricorso dinanzi al Tribunale
-penale federale entro dieci giorni dalla notificazione scritta.18 Gli articoli 214 e
-seguenti della legge federale del 15 giugno 193419 sulla procedura penale si applicano per analogia.
+penale federale entro dieci giorni dalla notificazione scritta.18 Il ricorso non ha
+effetto sospensivo, salvo disposizione contraria della Corte dei reclami penali o del
+suo presidente.19
 3 Se la persona perseguita si trova già in carcere preventivo o espiatorio, l’ordine di
 
 arresto in vista di consegna comporta, fatte salve altre istruzioni della Corte, gli
@@ -591,10 +591,12 @@ qualsiasi agevolazione delle condizioni di carcerazione è subordinata al consen
 
 Nuovo testo giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-RS 312.0
+Nuovo testo del per. giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Nuovo testo del per. giusta il n. 14 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale
 federale, in vigore dal 1° apr. 2004 (RS 173.71).
-RS 312.0
+Nuovo testo del per. giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 Cooperazione con la Corte penale internazionale
 
@@ -618,9 +620,7 @@ dall’inizio della carcerazione in vista di consegna.
 
 mente, la scarcerazione di cui al capoverso 1 non pregiudica l’arresto ulteriore e la
 consegna della persona perseguita.
-4 Per il rimanente, alla scarcerazione si applicano gli articoli 53-60 della legge fede-
-
-rale del 15 giugno 193420 sulla procedura penale.
+4 Per il rimanente, alla scarcerazione si applicano gli articoli 53–60 della legge federale del 15 giugno 193420 sulla procedura penale.
 
 Sezione 3: Decisione di consegna
 Art. 22
@@ -758,7 +758,7 @@ Principio
 a sostegno risulta che il reato è di competenza della Corte.
 2 Se la Corte esamina un’eccezione in ordine alla propria competenza secondo gli
 
-articoli 17-19 dello Statuto21, l’Ufficio centrale può differire l’esecuzione della
+articoli 17–19 dello Statuto21, l’Ufficio centrale può differire l’esecuzione della
 richiesta sino alla decisione della Corte; rimane salva la facoltà di ordinare o mantenere misure cautelari.
 Art. 30
 
@@ -793,7 +793,8 @@ il trasferimento temporaneo di carcerati secondo l’articolo 39;
 
 f.
 
-l’esame di località o di siti, compresi l’esumazione e l’esame di cadaveri sepolti in fosse comuni;
+l’esame di località o di siti, compresi l’esumazione e l’esame di cadaveri
+sepolti in fosse comuni;
 
 g.
 
@@ -854,7 +855,8 @@ fisico e psichico delle vittime, di potenziali testimoni e dei loro familiari;
 
 d.
 
-le persone che partecipano al procedimento dinanzi alla Corte possono essere autorizzate ad assistere all’esecuzione della richiesta e a consultare gli atti.
+le persone che partecipano al procedimento dinanzi alla Corte possono essere autorizzate ad assistere all’esecuzione della richiesta e a consultare gli
+atti.
 
 Art. 33
 
@@ -933,7 +935,7 @@ il diritto di essere assistita da un patrocinatore di sua scelta o, se ne è spr
 
 d.
 
-il diritt di essere interrogata in presenza del suo patrocinatore, sempreché
+il diritto di essere interrogata in presenza del suo patrocinatore, sempreché
 non abbia rinunciato volontariamente al diritto di essere assistita.
 
 2 Prima dell’interrogatorio, la persona deve essere informata dei suoi diritti secondo
@@ -1127,9 +1129,9 @@ Decisione di entrata nel merito ed esecuzione
 decisione non impugnabile di entrata nel merito. Designa l’autorità federale o il
 Cantone competente per l’esecuzione e ordina gli atti ammissibili nell’ambito della
 cooperazione.
-2 Qualora l’esecuzione immediata dovesse nuocere al corretto svolgimento di in-
+2 Qualora l’esecuzione immediata dovesse nuocere al corretto svolgimento di inchie-
 
-chieste o di un perseguimento penale in corso in Svizzera nell’ambito di una causa
+ste o di un perseguimento penale in corso in Svizzera nell’ambito di una causa
 diversa da quella cui si riferisce la richiesta, l’Ufficio centrale può rinviare l’esecuzione per un lasso di tempo stabilito d’intesa con la Corte.
 Art. 44
 
@@ -1216,12 +1218,12 @@ centrale emana una decisione motivata concernente la concessione e la portata de
 cooperazione.
 
 Sezione 4: Rimedi giuridici
-Art. 49
+Art. 4928
 
-Ricorso di diritto amministrativo
+Ricorso al Tribunale penale federale
 
-La decisione di chiusura dell’Ufficio centrale può essere impugnata mediante ricorso
-di diritto amministrativo dinanzi al Tribunale federale.
+La decisione di chiusura dell’Ufficio centrale può essere impugnata con ricorso alla
+Corte dei reclami penali del Tribunale penale federale.
 Art. 50
 
 Legittimazione a ricorrere
@@ -1229,6 +1231,7 @@ Legittimazione a ricorrere
 È legittimata a ricorrere qualsiasi persona:
 
 27
+28
 
 a.
 
@@ -1248,21 +1251,22 @@ che non può far valere i propri diritti dinanzi alla Corte o dalla quale non si
 può ragionevolmente esigere che lo faccia.
 
 RS 311.0
+Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
 
 17
 
 351.6
+Art. 51
 
 Assistenza giudiziaria
-
-Art. 51
 
 Motivi e termine di ricorso
 
 1 Il ricorrente può far valere la violazione del diritto federale, compreso l’eccesso o
 
 l’abuso del potere di apprezzamento.
-2 Se il ricorrente invoca motivi che, secondo le disposizioni dello Statuto28, possono
+2 Se il ricorrente invoca motivi che, secondo le disposizioni dello Statuto29, possono
 
 essere valutati soltanto dalla Corte, l’Ufficio centrale le trasmette l’atto di ricorso,
 sempreché essa non abbia già deciso.
@@ -1277,11 +1281,12 @@ Art. 52
 Effetto sospensivo
 
 1 I ricorsi hanno effetto sospensivo.
-2 In caso d’urgenza ai sensi dell’articolo 99 paragrafo 2 dello Statuto29, l’Ufficio
-centrale può chiedere al Tribunale federale di togliere l’effetto sospensivo.
-3 Se toglie l’effetto sospensivo, il Tribunale federale può subordinare la sua deci-
+2 In caso d’urgenza ai sensi dell’articolo 99 paragrafo 2 dello Statuto30, l’Ufficio
+centrale può chiedere al Tribunale penale federale e al Tribunale federale di togliere
+l’effetto sospensivo.31
+3 Se tolgono l’effetto sospensivo, il Tribunale penale federale e il Tribunale federale
 
-sione alla condizione di cui all’articolo 93 paragrafo 8 capoverso b dello Statuto.
+possono subordinare la loro decisione alla condizione di cui all’articolo 93 paragrafo 8 capoverso b dello Statuto.32
 
 Capitolo 5: Esecuzione delle sanzioni pronunciate dalla Corte
 Sezione 1: Decisioni penali
@@ -1303,7 +1308,26 @@ dimora abitualmente in Svizzera.
 2 Le pene pecuniarie inflitte dalla Corte possono essere eseguite anche se il condan-
 
 nato dimora abitualmente all’estero, sempreché disponga di beni in Svizzera.
+
+29
+30
+31
+32
+
+18
+
+RS 0.312.1
+RS 0.312.1
+Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+Nuovo testo giusta il n. 32 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RS 173.32).
+
+Cooperazione con la Corte penale internazionale
+
 Art. 54
+
+351.6
 
 Decisione sulla richiesta di assunzione dell’esecuzione di una pena
 detentiva
@@ -1313,19 +1337,7 @@ l’assunzione dell’esecuzione.
 2 Se accoglie la richiesta, ne informa la Corte e le trasmette tutte le informazioni
 
 essenziali sull’esecuzione della pena.
-28
-29
-
-18
-
-RS 0.312.1
-RS 0.312.1
-
-Cooperazione con la Corte penale internazionale
-
 Art. 55
-
-351.6
 
 Esecuzione della pena detentiva
 
@@ -1354,7 +1366,7 @@ Spese
 
 1 Le spese di trasporto e le spese di cui all’articolo 100 paragrafo 1 capoversi c–e
 
-dello Statuto30 sono a carico della Corte.
+dello Statuto33 sono a carico della Corte.
 2 La Confederazione assume le altre spese di esecuzione delle pene. Ai fini del cal-
 
 colo delle spese di carcerazione sono determinanti le tariffe pattuite tra la Corte e lo
@@ -1365,10 +1377,9 @@ Sezione 2: Ordinanze di confisca
 Art. 58
 L’articolo 41 si applica per analogia all’esecuzione delle ordinanze di confisca se la
 Corte si è già pronunciata sull’impiego degli oggetti o dei beni conformemente agli
-articoli 75 o 79 dello Statuto31 e chiede alla Svizzera di procedere all’esecuzione.
-
-30
-31
+articoli 75 o 79 dello Statuto34 e chiede alla Svizzera di procedere all’esecuzione.
+33
+34
 
 RS 0.312.1
 RS 0.312.1
@@ -1385,13 +1396,13 @@ Art. 59
 Modifica del diritto vigente
 
 Gli atti normativi seguenti sono modificati come segue:
-1. Legge federale del 20 marzo 198132 sull’assistenza internazionale in materia
+1. Legge federale del 20 marzo 198135 sull’assistenza internazionale in materia
 penale
 Ingresso
 ...
 Art. 1 cpv. 1, frase introduttiva
 ...
-2. Decreto federale del 21 dicembre 1995 33 concernente la cooperazione con i
+2. Decreto federale del 21 dicembre 1995 36 concernente la cooperazione con i
 tribunali internazionali incaricati del perseguimento penale delle violazioni
 gravi del diritto internazionale umanitario
 Ingresso
@@ -1405,14 +1416,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 200234
+Data dell’entrata in vigore: 1° luglio 200237
 
-32
-33
-34
+35
+36
+37
 
 20
 
-RS 351.1. Le modificazioni qui appresso sono inserite nella LF menzionata.
-RS 351.20. Le modificazioni qui appresso sono inserite nella LF menzionata.
+RS 351.1. Le modifiche qui appresso sono inserite nella LF menzionata.
+RS 351.20. Le modifiche qui appresso sono inserite nel DF menzionato.
 DCF del 4 feb. 2002 (RU 2002 1512).
