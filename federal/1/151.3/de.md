@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/667"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG)"
 short: "BehiG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20050101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/667/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-667-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.3
 
 (Behindertengleichstellungsgesetz, BehiG)
-vom 13. Dezember 2002 (Stand am 22. Dezember 2003)
+vom 13. Dezember 2002 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 8 Absatz 4, 87, 92 Absatz 1 und 112 Absatz 6
@@ -76,8 +76,7 @@ insbesondere vor, wenn:
 
 a.
 
-die Verwendung behindertenspezifischer Hilfsmittel oder der Beizug
-notwendiger persönlicher Assistenz erschwert werden;
+die Verwendung behindertenspezifischer Hilfsmittel oder der Beizug notwendiger persönlicher Assistenz erschwert werden;
 
 b.
 
@@ -249,7 +248,8 @@ die sich auf eine grosse Zahl Behinderter auswirken, geltend machen.
 
 a.
 
-bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von Artikel 6;
+bei Zivilverfahren zur Feststellung einer Diskriminierung im Sinne von
+Artikel 6;
 
 b.
 
@@ -306,8 +306,7 @@ Unentgeltlichkeit des Verfahrens
 auferlegt werden.
 3 Für das Verfahren vor dem Bundesgericht richten sich die Gerichtskosten nach
 
-dem Bundesgesetz vom 16. Dezember 194318 über die Organisation der Bundesrechtspflege. Die Gerichtsgebühr beträgt 200–1000 Franken und wird nicht nach
-dem Streitwert bemessen.
+dem Bundesgerichtsgesetz vom 17. Juni 200518.19
 
 3. Abschnitt: Verhältnismässigkeit
 Art. 11
@@ -336,10 +335,13 @@ Rechnung. Die Entschädigung beträgt höchstens 5000 Franken.
 16
 17
 18
+19
 
 SR 784.10
 SR 784.40
 SR 173.110
+Fassung gemäss Anhang Ziff. 5 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
 
 5
 
@@ -379,7 +381,7 @@ Gesetzes erforderlichen Massnahmen.
 2 Absatz 1
 
 gilt für Arbeitgeber nach Artikel 3 des Bundespersonalgesetzes vom
-24. März 200019.
+24. März 200020.
 
 Art. 14
 
@@ -396,7 +398,7 @@ nötigen technischen Vorschriften. Er kann technische Normen privater Organisati
 
 a.
 
-19
+20
 
 6
 
@@ -588,11 +590,11 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:20
+Datum des Inkrafttretens:21
 Anhang Ziff. 2 und 3: 1. Jan. 2005
 alle übrigen Bestimmungen: 1. Jan. 2004
 
-20
+21
 
 BRB vom 25. Juni 2003 (AS 2003 4496)
 
@@ -608,30 +610,30 @@ Anhang
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Bundesstatistikgesetz vom 9. Oktober 199221
+1. Bundesstatistikgesetz vom 9. Oktober 199222
 Art. 3 Abs. 2 Bst. d
 ...
 
-2. Bundesgesetz vom 14. Dezember 199022 über die direkte
+2. Bundesgesetz vom 14. Dezember 199023 über die direkte
 Bundessteuer
 Art. 33 Abs. 1 Bst. h und hbis
 ...
 
-3. Bundesgesetz vom 14. Dezember 199023 über die Harmonisierung
+3. Bundesgesetz vom 14. Dezember 199024 über die Harmonisierung
 der direkten Steuern der Kantone und Gemeinden
 Art. 9 Abs. 2 Bst. h und hbis
 ...
 
-4. Strassenverkehrsgesetz vom 19. Dezember 195824
+4. Strassenverkehrsgesetz vom 19. Dezember 195825
 Art. 3 Abs. 4, erster Satz
 ...
 Art. 8 Abs. 2, zweiter Satz
 ...
 
-21
 22
 23
 24
+25
 
 10
 
@@ -644,7 +646,7 @@ Behindertengleichstellungsgesetz
 
 151.3
 
-5. Fernmeldegesetz vom 30. April 199725
+5. Fernmeldegesetz vom 30. April 199726
 Art. 16 Abs. 1 Bst. e und Abs. 1bis
 e.
 
@@ -652,7 +654,7 @@ Aufgehoben
 
 ...
 
-25
+26
 
 SR 784.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
