@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20040401-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les cartels et autres restrictions à la concurrence
 251
 
 (Loi sur les cartels, LCart)
-du 6 octobre 1995 (Etat le 23 mars 2004)
+du 6 octobre 1995 (Etat le 13 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27, al. 1, 961, 97, al. 2, et 1222 de la Constitution3,4
@@ -93,7 +93,7 @@ soumises à la présente loi.7
 3 Les procédures prévues par la présente loi en vue de l’appréciation des restrictions
 
 à la concurrence priment les procédures prévues par la loi fédérale du 20 décembre
-19858 concernant la surveillance des prix, sauf décision contraire prise d’un commun accord par la Commission de la concurrence et le Surveillant des prix.
+1985 concernant la surveillance des prix8, sauf décision contraire prise d’un commun accord par la Commission de la concurrence et le Surveillant des prix.
 Art. 4
 
 Définitions
@@ -129,7 +129,7 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1e
 
 251
 
-Cartels - LF
+Cartels – LF
 
 Chapitre 2
 Section 1
@@ -278,7 +278,7 @@ Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril
 
 251
 
-Cartels - LF
+Cartels – LF
 
 Section 2
 
@@ -288,10 +288,11 @@ Art. 9
 
 Notification des opérations de concentration
 
-1 Les opérations de concentration d’entreprises doivent être notifiées avant leur réali-
+1 Les
 
-sation à la Commission de la concurrence lorsque, dans le dernier exercice précédant
-la concentration:
+opérations de concentration d’entreprises doivent être notifiées avant leur
+réalisation à la Commission de la concurrence lorsque, dans le dernier exercice
+précédant la concentration:
 a.
 
 les entreprises participantes ont réalisé ensemble un chiffre d’affaires minimum de 2 milliards de francs ou un chiffre d’affaires en Suisse d’au moins
@@ -308,9 +309,7 @@ Suisse un chiffre d’affaires minimum de 100 millions de francs.
 montant total des primes brutes annuelles; pour les banques et les autres intermédiaires financiers soumis aux dispositions de la loi fédérale du 8 novembre 1934 sur les
 banques et les caisses d’épargne13 relatives à l’établissement des comptes, il est tenu
 compte du produit brut.14
-4 Nonobstant les al. 1 à 3, la notification est obligatoire lorsque, au terme d’une pro-
-
-cédure engagée en vertu de la présente loi, une décision passée en force établit
+4 Nonobstant les al. 1 à 3, la notification est obligatoire lorsque, au terme d’une procédure engagée en vertu de la présente loi, une décision passée en force établit
 qu’une entreprise participante occupe en Suisse une position dominante sur un marché, et lorsque la concentration concerne soit ce marché, soit un marché voisin ou
 situé en amont ou en aval.
 5 L’Assemblée fédérale peut, par voie d’arrêté de portée générale non soumis au
@@ -423,7 +422,7 @@ RS 220
 
 251
 
-Cartels - LF
+Cartels – LF
 
 Art. 13
 
@@ -460,9 +459,9 @@ Appréciation du caractère licite d’une restriction à la concurrence
 
 d’une procédure civile, l’affaire est transmise pour avis à la Commission de la concurrence.
 2 Lorsqu’une restriction à la concurrence en soi illicite est présentée comme étant
-
 nécessaire à la sauvegarde d’intérêts publics prépondérants, la question est transmise
 au Conseil fédéral, qui statue.
+
 Art. 16
 
 Sauvegarde des secrets d’affaires
@@ -561,7 +560,7 @@ Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 251
 
-Cartels - LF
+Cartels – LF
 
 Art. 22
 
@@ -685,8 +684,8 @@ prendre ou sur l’approbation de l’accord amiable.
 sition du secrétariat. La commission peut procéder à des auditions et charger le
 secrétariat de prendre des mesures supplémentaires pour les besoins de l’enquête.
 3 Si l’état de fait ou la situation juridique se sont modifiés de manière importante, la
-commission peut, sur proposition du secrétariat ou des intéressés, révoquer ou modifier sa décision.
 
+commission peut, sur proposition du secrétariat ou des intéressés, révoquer ou modifier sa décision.
 Art. 31
 
 Autorisation exceptionnelle
@@ -695,20 +694,19 @@ Autorisation exceptionnelle
 
 d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours
 au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le
-délai pour interjeter recours auprès de la Commission de recours pour les questions
 
 10
 
 251
 
-Cartels - LF
+Cartels – LF
 
-de concurrence ne commence à courir qu’après la notification de la décision du
-Conseil fédéral.
+délai pour former un recours devant le Tribunal administratif fédéral ne commence à
+courir qu’après la notification de la décision du Conseil fédéral.23
 2 La demande d’autorisation exceptionnelle du Conseil fédéral peut également être
 
-présentée dans les 30 jours à compter de l’entrée en force d’une décision de la Commission de recours pour les questions de concurrence ou de la décision du Tribunal
-fédéral à la suite d’un recours de droit administratif.
+présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal
+administratif fédéral ou du Tribunal fédéral.24
 3 L’autorisation exceptionnelle est de durée limitée et peut être assortie de conditions
 et de charges.
 4 Le
@@ -740,8 +738,8 @@ Procédure d’examen
 
 1 Si la commission décide de procéder à un examen, le secrétariat publie le contenu
 
-essentiel de la notification de la concentration et indique le délai dans lequel des tiers
-peuvent communiquer leur avis sur la concentration notifiée.
+essentiel de la notification de la concentration et indique le délai dans lequel des
+tiers peuvent communiquer leur avis sur la concentration notifiée.
 2 La commission décide, au début de l’examen, si la concentration peut être provisoirement réalisée à titre exceptionnel ou si elle reste suspendue.
 3 La commission doit achever l’examen dans les quatre mois, à moins d’en être
 
@@ -754,15 +752,23 @@ Les effets de droit civil d’une concentration soumise à l’obligation de not
 suspendus, sous réserve de l’écoulement du délai selon l’art. 32, al. 1, et de
 l’autorisation de réalisation provisoire. Faute de décision de la commission dans le
 délai imparti à l’art. 33, al. 3, la concentration est réputée autorisée, à moins que la
-commission constate dans une décision qu’elle a été empêchée de conduire l’examen
-pour des causes imputables aux entreprises participantes.
+23
+24
+
+Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
 
 11
 
 251
-Art. 35
 
 Cartels
+
+commission constate dans une décision qu’elle a été empêchée de conduire l’examen
+pour des causes imputables aux entreprises participantes.
+Art. 35
 
 Violation de l’obligation de notifier
 
@@ -777,12 +783,12 @@ Procédure d’autorisation exceptionnelle
 1 Si la commission a interdit la concentration, les entreprises participantes peuvent
 
 présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle
-demande est présentée, le délai pour interjeter recours auprès de la Commission de
-recours pour les questions de concurrence ne commence à courir qu’après la notification de la décision du Conseil fédéral.
+demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil
+fédéral.25
 2 La demande d’autorisation exceptionnelle du Conseil fédéral peut également être
 
-présentée dans les 30 jours à compter de l’entrée en force de la décision de la Commission de recours pour les questions de concurrence ou de la décision du Tribunal
-fédéral à la suite d’un recours de droit administratif.
+présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal
+administratif fédéral ou du Tribunal fédéral.26
 3 Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la
 
 réception de la demande.
@@ -804,6 +810,12 @@ quel délai les entreprises participantes devront les mettre en œuvre.
 4 Si la commission ne reçoit pas les propositions demandées ou qu’elle les rejette,
 
 elle peut décider:
+
+25
+26
+
+12
+
 a.
 
 la séparation des entreprises ou des actifs regroupés;
@@ -815,6 +827,14 @@ la cessation des effets du contrôle;
 c.
 
 d’autres mesures à même de rétablir une concurrence efficace.
+Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le
+Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+
+251
+
+Cartels – LF
 
 Art. 38
 
@@ -823,9 +843,6 @@ Révocation et révision
 1 La commission peut rapporter une autorisation ou décider l’examen d’une concen-
 
 tration malgré l’écoulement du délai de l’art. 32, al. 1, lorsque:
-
-12
-
 a.
 
 les entreprises participantes ont fourni des indications inexactes;
@@ -833,10 +850,6 @@ les entreprises participantes ont fourni des indications inexactes;
 b.
 
 l’autorisation a été obtenue frauduleusement;
-
-251
-
-Cartels - LF
 
 c.
 
@@ -855,7 +868,7 @@ Art. 39
 
 Principe
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative23 est applicable
+La loi fédérale du 20 décembre 1968 sur la procédure administrative27 est applicable
 aux procédures, dans la mesure où il n’y est pas dérogé dans les dispositions qui suivent.
 Art. 40
 
@@ -864,33 +877,27 @@ Obligation de renseigner
 Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de
 fournir aux autorités en matière de concurrence tous les renseignements utiles et de
 produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative24
+administrative28
 Art. 41
 
 Entraide administrative
 
-Les services de la Confédération et des cantons sont tenus de coopérer aux recherches des autorités en matière de concurrence et de mettre à leur disposition les pièces
-nécessaires.
-Art. 4225
+Les services de la Confédération et des cantons sont tenus de coopérer aux recherches des autorités en matière de concurrence et de mettre à leur disposition les pièces nécessaires.
+Art. 4229
 Mesures d’enquête
 1 Les autorités en matière de concurrence peuvent entendre des tiers comme témoins
-et contraindre les parties à l’enquête à faire des dépositions. L’art. 64 de la loi fédérale de procédure civile fédérale du 4 décembre 194726 est applicable par analogie.
+et contraindre les parties à l’enquête à faire des dépositions. L’art. 64 de la loi fédérale de procédure civile fédérale du 4 décembre 194730 est applicable par analogie.
 2 Les autorités en matière de concurrence peuvent ordonner des perquisitions et saisir des pièces à conviction. Les art. 45 à 50 de la loi fédérale du 22 mars 1974 sur le
-droit pénal administratif27 sont applicables par analogie à ces mesures de contrainte.
-Les perquisitions et saisies sont ordonnées, sur demande du secrétariat, par un membre de la présidence.
-
-23
-24
-25
-26
 27
+28
+29
+30
 
 RS 172.021
 RS 172.021
 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128).
 RS 273
-RS 313.0
 
 13
 
@@ -898,14 +905,17 @@ RS 313.0
 
 Cartels
 
+droit pénal administratif31 sont applicables par analogie à ces mesures de contrainte.
+Les perquisitions et saisies sont ordonnées, sur demande du secrétariat, par un membre de la présidence.
 Enquêtes lors de procédures engagées au titre de l’accord
 sur le transport aérien entre la Suisse et la CE
-1 La commission est l’autorité suisse qui collabore avec les institutions de la Communauté européenne selon l’art. 11 de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien29.
+1 La commission est l’autorité suisse qui collabore avec les institutions de la Communauté européenne selon l’art. 11 de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien33.
 2 Si, lors d’une procédure engagée selon l’art. 11 de cet accord, une entreprise
 s’oppose à la vérification, des mesures d’enquête au sens de l’art. 42 peuvent être
 engagées à la demande de la Commission de la Communauté européenne; l’art. 44
 est applicable.
-Art. 42a28
+
+Art. 42a32
 
 Art. 43
 
@@ -933,36 +943,33 @@ les organisations d’importance nationale ou régionale qui se consacrent statu
 2 Le secrétariat peut exiger que les groupes de plus de cinq participants à l’enquête,
 
 ayant des intérêts identiques, désignent un représentant commun lorsque, à défaut,
-l’enquête s’en trouverait compliquée à l’excès. Il peut si nécessaire limiter la participation à une audition; les droits des parties découlant de la loi fédérale du 20 décembre 1968 sur la procédure administrative30 sont réservés.
+l’enquête s’en trouverait compliquée à l’excès. Il peut si nécessaire limiter la participation à une audition; les droits des parties découlant de la loi fédérale du 20 décembre 1968 sur la procédure administrative34 sont réservés.
 3 Les al. 1 et 2 sont applicables par analogie à la procédure d’octroi par le Conseil
 
 fédéral de l’autorisation exceptionnelle d’une restriction illicite à la concurrence
 (art. 8).
-4 Dans la procédure d’examen des concentrations d’entreprises, seules les entreprises
+4 Dans la procédure d’examen des concentrations d’entreprises, seules les entrepri-
 
-participantes ont qualité de parties.
-Art. 4431
-Recours
-Les décisions de la commission ou de son secrétariat ainsi que les mesures de contrainte visées à l’art. 42, al. 2, peuvent faire l’objet d’un recours à la Commission de
-recours pour les questions de concurrence.
+ses participantes ont qualité de parties.
 
-28
-29
-30
 31
+32
+33
+34
 
 14
 
+RS 313.0
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1385 1390; FF 2002 1911 5128).
 RS 0.748.127.192.68
 RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er avril 2004 (RO 2004 1385 1390; FF 2002 1911 5128).
 
 251
 
-Cartels - LF
+Cartels – LF
+
+Art. 4435
 
 Section 5
 Autres tâches et compétences des autorités en matière de concurrence
@@ -985,10 +992,10 @@ ment en matière de droit économique, qui sont à même d’influencer la concu
 Il détermine s’ils n’ont pas pour effet d’introduire des distorsions ou des restrictions
 excessives de celle-ci.
 2 Dans la procédure de consultation, la commission se détermine sur les projets
+
 d’actes normatifs de la Confédération qui limitent ou influencent de quelque manière
 la concurrence. Elle peut émettre des préavis sur les projets d’actes normatifs de
 droit cantonal.
-
 Art. 47
 
 Avis
@@ -997,7 +1004,7 @@ Avis
 
 principe touchant la concurrence. Dans des cas d’importance mineure, elle peut
 charger le secrétariat de cette tâche.
-2 ...32
+2 ...36
 
 Art. 48
 
@@ -1005,18 +1012,20 @@ Publication de décisions et de jugements
 
 1 Les autorités en matière de concurrence peuvent publier leurs décisions.
 2 Les tribunaux doivent transmettre au secrétariat, sans en être requis, une version
+
 complète des jugements qu’ils ont rendus en vertu de la présente loi. Le secrétariat
 rassemble ces jugements et peut les publier périodiquement.
-
 Art. 49
 
 Devoir d’informer
 
 1 Le secrétariat et la commission informent le public de leurs activités.
 2 La commission établit à l’intention du Conseil fédéral un rapport annuel d’activité.
+35
+36
 
-32
-
+Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Abrogé par le ch. I de la LF du 20 juin 2003, avec effet au 1er avril 2004
 (RO 2004 1385 1390; FF 2002 1911 5128).
 
@@ -1028,14 +1037,11 @@ Cartels
 
 Section 6
 
-Sanctions administratives33
+Sanctions administratives37
 
-Art. 49a34
-
+Art. 49a38
 Sanction en cas de restrictions illicites à la concurrence
-
 1 L’entreprise qui participe à un accord illicite aux termes de l’art. 5, al. 3 et 4, ou
-
 qui se livre à des pratiques illicites aux termes de l’art. 7, est tenue au paiement d’un
 montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours
 des trois derniers exercices. L’art. 9, al. 3, est applicable par analogie. Le montant
@@ -1050,7 +1056,7 @@ a.
 l’entreprise annonce la restriction à la concurrence avant que celle-ci ne
 déploie ses effets; toutefois une sanction peut tout de même être prise si,
 dans un délai de cinq mois à compter de l’annonce, l’ouverture d’une procédure au sens des art. 26 à 30 est communiquée à l’entreprise et que celle-ci
-maintient la restriction35;
+maintient la restriction39;
 
 b.
 
@@ -1062,8 +1068,8 @@ c.
 le Conseil fédéral a autorisé une restriction à la concurrence en vertu de
 l’art. 8.
 
-Art. 5036
 Inobservation d’accords amiables et de décisions administratives
+Art. 5040
 L’entreprise qui contrevient à son profit à un accord amiable, à une décision exécutoire prononcée par les autorités en matière de concurrence ou à une décision rendue
 par une instance de recours est tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires réalisé en Suisse au cours des trois derniers exercices. L’art. 9, al. 3, est applicable par analogie. Le profit présumé résultant des pratiques illicites de l’entreprise est dûment pris en compte pour le calcul de ce montant.
 Art. 51
@@ -1074,12 +1080,11 @@ Cas d’inobservation liés à une concentration d’entreprises
 
 elle aurait dû faire l’objet ou n’aura pas observé l’interdiction provisoire de réaliser
 la concentration, ou aura contrevenu à une charge dont a été assortie l’autorisation,
-aura réalisé une concentration qui a été interdite ou n’aura pas mis en œuvre une
-33
-34
+37
+38
 
-35
-36
+39
+40
 
 16
 
@@ -1093,8 +1098,9 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 
 251
 
-Cartels - LF
+Cartels – LF
 
+aura réalisé une concentration qui a été interdite ou n’aura pas mis en œuvre une
 mesure destinée à rétablir une concurrence efficace, sera tenue au paiement d’un
 montant de 1 million de francs au plus.
 2 En cas de récidive concernant une charge dont a été assortie l’autorisation, l’entre-
@@ -1110,16 +1116,14 @@ documents, ou ne l’aura fait qu’en partie, sera tenue au paiement d’un mon
 100 000 francs au plus.
 Art. 53
 
-Procédure et voies de droit
+Procédure41
 
 1 Les cas d’inobservation sont instruits par le secrétariat, d’entente avec un membre
 
 de la présidence. La commission statue.
-2 Les décisions de la commission peuvent faire l’objet d’un recours à la Commission
+2 ...42
 
-de recours pour les questions de concurrence.
-
-Section 737
+Section 743
 
 Emoluments
 
@@ -1143,8 +1147,14 @@ les avis et autres services.
 tion. Il peut déterminer les procédures et prestations non soumises aux émoluments,
 notamment lorsque la procédure est classée sans suite.
 
-37
+41
+42
+43
 
+Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1385 1390; FF 2002 1911 5128).
 
@@ -1180,15 +1190,15 @@ Prescription
 
 1 L’action pénale se prescrit par cinq ans pour les violations d’accords amiables et de
 
-décisions administratives (art. 54). Elle est en tout cas prescrite lorsque, du fait d’une
-interruption, ce délai est dépassé de moitié.
+décisions administratives (art. 54). Elle est en tout cas prescrite lorsque, du fait
+d’une interruption, ce délai est dépassé de moitié.
 2 Elle se prescrit par deux ans pour les autres infractions (art. 55).
 
 Art. 57
 
 Procédure et voies de droit
 
-1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif38 est applicable à la
+1 La loi fédérale du 22 mars 1974 sur le droit pénal administratif44 est applicable à la
 
 poursuite et au jugement des infractions.
 2 L’autorité de poursuite est le secrétariat, d’entente avec un membre de la prési-
@@ -1205,13 +1215,13 @@ Etablissement des faits
 
 1 Lorsqu’une partie à un accord international fait valoir qu’une restriction à la con-
 
-currence est incompatible avec l’accord, le département peut charger le secrétariat de
-procéder à une enquête préalable.
+currence est incompatible avec l’accord, le département peut charger le secrétariat
+de procéder à une enquête préalable.
 2 Sur proposition du secrétariat, le département décide de la suite à donner à l’af-
 
 faire. Il entend auparavant les intéressés.
 
-38
+44
 
 18
 
@@ -1219,7 +1229,7 @@ RS 313.0
 
 251
 
-Cartels - LF
+Cartels – LF
 
 Art. 59
 
@@ -1236,7 +1246,7 @@ national menace de prendre des mesures à l’encontre de la Suisse, le départe
 peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les
 mesures nécessaires à la suppression de la restriction à la concurrence.
 
-Chapitre 6a39
+Chapitre 6a45
 
 Evaluation
 
@@ -1259,7 +1269,7 @@ Art. 61
 
 Abrogation du droit en vigueur
 
-La loi du 20 décembre 198540 sur les cartels et organisations analogues est abrogée.
+La loi du 20 décembre 198546 sur les cartels et organisations analogues est abrogée.
 Art. 62
 
 Dispositions transitoires
@@ -1275,8 +1285,8 @@ concurrence ne pourra être introduite qu’à l’expiration d’un délai de s
 compter de l’entrée en vigueur de la loi, à moins que les destinataires potentiels
 d’une décision n’aient demandé qu’il soit procédé plus tôt à une enquête. L’enquête
 préalable peut être menée en tout temps.
-39
-40
+45
+46
 
 Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004
 (RO 2004 1385 1390; FF 2002 1911 5128).
@@ -1290,7 +1300,7 @@ Cartels
 
 3 Les décisions en force et les recommandations acceptées en vertu de la loi fédérale
 
-du 20 décembre 198541 sur les cartels et organisations analogues continuent à être
+du 20 décembre 198547 sur les cartels et organisations analogues continuent à être
 régies par l’ancien droit, y compris en ce qui concerne les sanctions.
 Art. 63
 
@@ -1299,17 +1309,17 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199642
-Art. 18 à 25: 1er février 199643
+Date de l’entrée en vigueur: 1er juillet 199648
+Art. 18 à 25: 1er février 199649
 
-Dispositions finales de la modification du 20 juin 200344
+Dispositions finales de la modification du 20 juin 200350
 Aucune sanction prévue à l’art. 49a n’est prise lorsqu’une restriction à la concurrence est annoncée ou supprimée dans l’année qui suit l’entrée en vigueur de cette
 disposition.
 
-41
-42
-43
-44
+47
+48
+49
+50
 
 20
 
@@ -1318,43 +1328,43 @@ O du 17 juin 1996 (RO 1996 1805)
 ACF du 26 janv. 1996 (RO 1996 562)
 RO 2004 1385; FF 2002 1911 5128
 
-Cartels - LF
+Cartels – LF
 
 251
 Annexe
 
 Modification du droit en vigueur
-1. Loi fédérale sur l’organisation de l’administration45
+1. Loi fédérale du 19 septembre 1978 sur l’organisation de
+l’administration51
 Art. 58, al. 1, let. D
 ...
 
-2. Loi fédérale sur la procédure administrative46
+2. Loi fédérale du 20 décembre 1968 sur la procédure administrative52
 Art. 14, al. 1, let. d et al. 2
 ...
 
-3. Loi fédérale du 20 décembre 198547 concernant la surveillance
-des prix
+3. Loi fédérale du 20 décembre 1985 concernant la surveillance
+des prix53
 Art. 5, al. 2, 3 et 4 ainsi que section 7 (titre)
 ...
 Art. 2
 ...
-Art. 6, première phrase
+Art. 6, 1re phrase
 ...
-Art. 14, 1er al., première phrase
+Art. 14, al. 1, 1re phrase
 ...
 Art. 15, al. 1
 ...
+51
 
-45
-
-46
-47
+52
+53
 
 [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
-RS 172.021. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
+1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
+appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1,
+1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
+RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 942.20. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
 21
@@ -1362,9 +1372,9 @@ RS 942.20. Les modifications mentionnées ci-dessous sont insérées dans ladite
 251
 Art. 16
 ...
-Art. 17, première phrase
+Art. 17, 1re phrase
 ...
-Art. 20, première phrase
+Art. 20, 1re phrase
 ...
 
 22

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20040401-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Wettbewerbsbeschränkungen
 251
 
 (Kartellgesetz, KG)
-vom 6. Oktober 1995 (Stand am 23. März 2004)
+vom 6. Oktober 1995 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 27 Absatz 1, 961, 97 Absatz 2 und 1222
@@ -584,8 +584,8 @@ Ausstand von Kommissionsmitgliedern
 
 1 Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Aus-
 
-standsgrund nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember
-196821 vorliegt.
+standsgrund nach Artikel 10 des Bundesgesetzes vom 20. Dezember 196821 über das
+Verwaltungsverfahren (Verwaltungsverfahrensgesetz) vorliegt.
 2 Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel
 
 nicht gegeben, wenn ein Mitglied der Wettbewerbskommission einen übergeordneten Verband vertritt.
@@ -722,11 +722,12 @@ Ausnahmsweise Zulassung
 
 die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden
 öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die
-Frist für die Einreichung einer Beschwerde an die Rekurskommission für Wettbewerbsfragen erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.
+Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit
+der Eröffnung des Entscheides des Bundesrates zu laufen.23
 
 2 Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch inner-
 
-halb von 30 Tagen seit Eintritt der Rechtskraft eines Entscheides der Rekurskommission für Wettbewerbsfragen oder des Bundesgerichts aufgrund einer Verwaltungsgerichtsbeschwerde gestellt werden.
+halb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.24
 3 Die Zulassung ist zeitlich zu beschränken; sie kann mit Bedingungen und Auflagen
 
 verbunden werden.
@@ -748,6 +749,21 @@ so kann der Zusammenschluss ohne Vorbehalt vollzogen werden.
 2 Die beteiligten Unternehmen dürfen den Zusammenschluss innerhalb eines Monats
 
 seit der Meldung des Vorhabens nicht vollziehen, es sei denn, die Wettbewerbskommission habe dies auf Antrag dieser Unternehmen aus wichtigen Gründen bewilligt.
+
+23
+24
+
+Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+11
+
+251
+
+Kartelle
+
 Art. 33
 
 Prüfungsverfahren
@@ -756,13 +772,6 @@ Prüfungsverfahren
 
 öffentlicht das Sekretariat den wesentlichen Inhalt der Meldung des Zusammenschlusses und gibt die Frist bekannt, innerhalb welcher Dritte zum gemeldeten
 Zusammenschluss Stellung nehmen können.
-
-11
-
-251
-
-Kartelle
-
 2 Zu Beginn der Prüfung entscheidet die Wettbewerbskommission, ob der Zusam-
 
 menschluss ausnahmsweise vorläufig vollzogen werden kann oder aufgeschoben
@@ -794,14 +803,28 @@ Verfahren der Ausnahmegenehmigung
 
 1 Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die
 
-beteiligten Unternehmen innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde an die Rekurskommission für Wettbewerbsfragen erst mit
-der Eröffnung des Entscheides des Bundesrates zu laufen.
+beteiligten Unternehmen innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des
+Entscheides des Bundesrats zu laufen.25
 2 Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch inner-
 
-halb von 30 Tagen seit Eintritt der Rechtskraft eines Entscheides der Rekurskommission für Wettbewerbsfragen oder des Bundesgerichts aufgrund einer Verwaltungsgerichtsbeschwerde gestellt werden.
+halb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.26
 3 Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten
 
 seit Eingang des Antrages.
+25
+26
+
+12
+
+Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+
+251
+
+Kartellgesetz
+
 Art. 37
 
 Wiederherstellung wirksamen Wettbewerbs
@@ -811,13 +834,6 @@ Wiederherstellung wirksamen Wettbewerbs
 menschluss untersagt und für den Zusammenschluss keine ausnahmsweise Zulassung beantragt oder erteilt, so sind die beteiligten Unternehmen verpflichtet, die
 Massnahmen durchzuführen, die zur Wiederherstellung wirksamen Wettbewerbs
 erforderlich sind.
-
-12
-
-251
-
-Kartellgesetz
-
 2 Die Wettbewerbskommission kann die beteiligten Unternehmen auffordern, ver-
 
 bindliche Vorschläge darüber zu machen, wie wirksamer Wettbewerb wiederhergestellt wird. Sie setzt dafür eine Frist fest.
@@ -869,20 +885,11 @@ Art. 39
 
 Grundsatz
 
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom
-20. Dezember 196823 anwendbar, soweit dieses Gesetz nicht davon abweicht.
-Art. 40
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes27
+anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
-Auskunftspflicht
+27
 
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren
-Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden
-vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16
-des Verwaltungsverfahrensgesetzes vom 20. Dezember 196824.
-23
-24
-
-SR 172.021
 SR 172.021
 
 13
@@ -891,6 +898,14 @@ SR 172.021
 
 Kartelle
 
+Art. 40
+
+Auskunftspflicht
+
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren
+Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden
+vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16
+des Verwaltungsverfahrensgesetzes28.
 Art. 41
 
 Amtshilfe
@@ -898,21 +913,21 @@ Amtshilfe
 Amtsstellen des Bundes und der Kantone sind verpflichtet, an Abklärungen der
 Wettbewerbsbehörden mitzuwirken und die notwendigen Unterlagen zur Verfügung
 zu stellen.
-Art. 4225
+Art. 4229
 
 Untersuchungsmassnahmen
 
 1 Die Wettbewerbsbehörden können Dritte als Zeugen einvernehmen und die von
 
 einer Untersuchung Betroffenen zur Beweisaussage verpflichten. Artikel 64 des
-Bundesgesetzes vom 4. Dezember 194726 über den Bundeszivilprozess ist sinngemäss anwendbar.
+Bundesgesetzes vom 4. Dezember 194730 über den Bundeszivilprozess ist sinngemäss anwendbar.
 2 Die Wettbewerbsbehörden können Hausdurchsuchungen anordnen und Beweis-
 
 gegenstände sicherstellen. Für diese Zwangsmassnahmen sind die Artikel 45–50 des
-Bundesgesetzes vom 22. März 197427 über das Verwaltungsstrafrecht sinngemäss
+Bundesgesetzes vom 22. März 197431 über das Verwaltungsstrafrecht sinngemäss
 anwendbar. Hausdurchsuchungen und Beschlagnahmen werden auf Grund eines
 Antrages des Sekretariats von einem Mitglied des Präsidiums angeordnet.
-Art. 42a28
+Art. 42a32
 
 Untersuchungen in Verfahren nach dem Luftverkehrsabkommen
 Schweiz–EG
@@ -920,40 +935,22 @@ Schweiz–EG
 1 Die Wettbewerbskommission ist die schweizerische Behörde, die für die Zusam-
 
 menarbeit mit den Organen der Europäischen Gemeinschaft nach Artikel 11 des
-Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 199929 über den Luftverkehr zuständig ist.
+Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft vom 21. Juni 199933 über den Luftverkehr zuständig ist.
 2 Widersetzt sich ein Unternehmen in einem auf Artikel 11 des Abkommens gestütz-
 
 ten Verfahren der Nachprüfung, so können auf Ersuchen der Kommission der Europäischen Gemeinschaft Untersuchungsmassnahmen nach Artikel 42 vorgenommen
 werden; Artikel 44 ist anwendbar.
-Art. 43
 
-Beteiligung Dritter an der Untersuchung
-
-1 Ihre
-
-Beteiligung an der Untersuchung einer Wettbewerbsbeschränkung können
-anmelden:
-
-25
-26
-27
 28
 29
+30
+31
+32
+33
 
 14
 
-a.
-
-Personen, die aufgrund der Wettbewerbsbeschränkung in der Aufnahme
-oder in der Ausübung des Wettbewerbs behindert sind;
-
-b.
-
-Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der
-wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch
-Mitglieder des Verbands oder eines Unterverbands an der Untersuchung
-beteiligen können;
-
+SR 172.021
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1385 1390; BBl 2002 2022 5506).
 SR 273
@@ -966,6 +963,26 @@ SR 0.748.127.192.68
 
 Kartellgesetz
 
+Art. 43
+
+Beteiligung Dritter an der Untersuchung
+
+1 Ihre
+
+Beteiligung an der Untersuchung einer Wettbewerbsbeschränkung können
+anmelden:
+a.
+
+Personen, die aufgrund der Wettbewerbsbeschränkung in der Aufnahme
+oder in der Ausübung des Wettbewerbs behindert sind;
+
+b.
+
+Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der
+wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch
+Mitglieder des Verbands oder eines Unterverbands an der Untersuchung
+beteiligen können;
+
 c.
 
 Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
@@ -974,7 +991,7 @@ Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäs
 
 Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die
 Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem
-Verwaltungsverfahrensgesetz vom 20. Dezember 196830.
+Verwaltungsverfahrensgesetz34.
 3 Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen
 
 Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat
@@ -982,12 +999,7 @@ Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat
 4 Im Verfahren der Prüfung von Unternehmenszusammenschlüssen haben nur die
 
 beteiligten Unternehmen Parteirechte.
-Art. 4431
-
-Beschwerde an die Rekurskommission
-
-Gegen Verfügungen der Wettbewerbskommission oder ihres Sekretariates sowie
-gegen Zwangsmassnahmen nach Artikel 42 Absatz 2 kann bei der Rekurskommission für Wettbewerbsfragen Beschwerde erhoben werden.
+Art. 4435
 
 5. Abschnitt:
 Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden
@@ -999,6 +1011,20 @@ Empfehlungen an Behörden
 2 Sie kann den Behörden Empfehlungen zur Förderung von wirksamem Wettbewerb
 
 unterbreiten, insbesondere hinsichtlich der Schaffung und Handhabung wirtschaftsrechtlicher Vorschriften.
+
+34
+35
+
+SR 172.021
+Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+
+15
+
+251
+
+Kartelle
+
 Art. 46
 
 Stellungnahmen
@@ -1011,20 +1037,6 @@ Es prüft diese auf Wettbewerbsverfälschungen oder übermässige Wettbewerbsbes
 
 Entwürfen von rechtsetzenden Erlassen des Bundes, die den Wettbewerb beschränken oder auf andere Weise beeinflussen. Sie kann zu kantonalen rechtsetzenden
 Erlassesentwürfen Stellung nehmen.
-
-30
-31
-
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
-
-15
-
-251
-
-Kartelle
-
 Art. 47
 
 Gutachten
@@ -1033,7 +1045,7 @@ Gutachten
 
 bewerbsfragen von grundsätzlicher Bedeutung. Sie kann das Sekretariat in Fällen
 von untergeordneter Bedeutung beauftragen, an ihrer Stelle Gutachten zu erstatten.
-2 ...32
+2 ...36
 
 Art. 48
 
@@ -1055,8 +1067,8 @@ Informationspflichten
 
 bericht.
 
-6. Abschnitt: Verwaltungssanktionen33
-Art. 49a34
+6. Abschnitt: Verwaltungssanktionen37
+Art. 49a38
 
 Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 
@@ -1065,22 +1077,12 @@ Sanktion bei unzulässigen Wettbewerbsbeschränkungen
 4 beteiligt ist oder sich nach Artikel 7 unzulässig verhält, wird mit einem Betrag bis
 zu 10 Prozent des in den letzten drei Geschäftsjahren in der Schweiz erzielten
 Umsatzes belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar. Der Betrag bemisst
-sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
-2 Wenn
-
-das Unternehmen an der Aufdeckung und der Beseitigung der Wettbewerbsbeschränkung mitwirkt, kann auf eine Belastung ganz oder teilweise verzichtet werden.
-
-3 Die Belastung entfällt, wenn:
-
-a.
-
-32
-33
-34
+36
+37
+38
 
 16
 
-das Unternehmen die Wettbewerbsbeschränkung meldet, bevor diese Wirkung entfaltet. Wird dem Unternehmen innert fünf Monaten nach der Meldung die Eröffnung eines Verfahrens nach den Artikeln 26–30 mitgeteilt und
 Aufgehoben durch Ziff. I des BG vom 20. Juni 2003, mit Wirkung seit 1. April 2004
 (AS 2004 1385 1390; BBl 2002 2022 5506).
 Ursprünglich vor Art. 50.
@@ -1092,8 +1094,19 @@ Erlasses.
 
 Kartellgesetz
 
+sich nach der Dauer und der Schwere des unzulässigen Verhaltens. Der mutmassliche Gewinn, den das Unternehmen dadurch erzielt hat, ist angemessen zu berücksichtigen.
+2 Wenn
+
+das Unternehmen an der Aufdeckung und der Beseitigung der Wettbewerbsbeschränkung mitwirkt, kann auf eine Belastung ganz oder teilweise verzichtet werden.
+
+3 Die Belastung entfällt, wenn:
+
+a.
+
+das Unternehmen die Wettbewerbsbeschränkung meldet, bevor diese Wirkung entfaltet. Wird dem Unternehmen innert fünf Monaten nach der Meldung die Eröffnung eines Verfahrens nach den Artikeln 26–30 mitgeteilt und
 hält es danach an der Wettbewerbsbeschränkung fest, entfällt die Belastung
 nicht;
+
 b.
 
 die Wettbewerbsbeschränkung bei Eröffnung der Untersuchung länger als
@@ -1103,7 +1116,7 @@ c.
 
 der Bundesrat eine Wettbewerbsbeschränkung nach Artikel 8 zugelassen hat.
 
-Art. 5035
+Art. 5039
 
 Verstösse gegen einvernehmliche Regelungen und
 behördliche Anordnungen
@@ -1127,26 +1140,8 @@ wird mit einem Betrag bis zu einer Million Franken belastet.
 
 Unternehmen mit einem Betrag bis zu 10 Prozent des auf die Schweiz entfallenden
 Gesamtumsatzes der beteiligten Unternehmen belastet. Artikel 9 Absatz 3 ist sinngemäss anwendbar.
-Art. 52
 
-Andere Verstösse
-
-Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von
-Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000
-Franken belastet.
-Art. 53
-
-Verfahren und Rechtsmittel
-
-1 Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Prä-
-
-sidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
-2 Entscheide
-
-der Wettbewerbskommission unterliegen der Beschwerde an die
-Rekurskommission für Wettbewerbsfragen.
-
-35
+39
 
 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
 (AS 2004 1385 1390; BBl 2002 2022 5506).
@@ -1157,7 +1152,23 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
 
 Kartelle
 
-7. Abschnitt:36 Gebühren
+Art. 52
+
+Andere Verstösse
+
+Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von
+Urkunden nicht oder nicht richtig erfüllt, wird mit einem Betrag bis zu 100 000
+Franken belastet.
+Art. 53
+
+Verfahren40
+
+1 Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Prä-
+
+sidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
+2 ...41
+
+7. Abschnitt:42 Gebühren
 Art. 53a
 1 Die Wettbewerbsbehörden erheben Gebühren für:
 
@@ -1189,6 +1200,24 @@ behördliche Anordnungen
 
 Wer vorsätzlich einer einvernehmlichen Regelung, einer rechtskräftigen Verfügung
 der Wettbewerbsbehörden oder einem Entscheid der Rechtsmittelinstanzen zuwiderhandelt, wird mit Busse bis zu 100 000 Franken bestraft.
+
+40
+41
+42
+
+18
+
+Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+in Kraft seit 1. Jan. 2007 (SR 173.32).
+Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1385 1390; BBl 2002 2022 5506).
+
+251
+
+Kartellgesetz
+
 Art. 55
 
 Andere Widerhandlungen
@@ -1207,25 +1236,13 @@ kann durch Unterbrechung um nicht mehr als die Hälfte hinausgeschoben werden.
 
 Strafverfolgung für andere Widerhandlungen (Art. 55) verjährt nach zwei
 Jahren.
-
-36
-
-18
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
-
-251
-
-Kartellgesetz
-
 Art. 57
 
 Verfahren und Rechtsmittel
 
 1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
 
-gesetz über das Verwaltungsstrafrecht vom 22. März 197437.
+gesetz über das Verwaltungsstrafrecht vom 22. März 197443.
 2 Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des
 
 Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
@@ -1252,10 +1269,22 @@ Angelegenheiten den Beteiligten eine einvernehmliche Regelung über die Beseitig
 2 Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der
 
 Schweiz von der Vertragspartei Schutzmassnahmen, so kann das Departement im
-Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung
+Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenhei-
+
+43
+
+SR 313.0
+
+19
+
+251
+
+Kartelle
+
+ten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung
 erforderlich sind.
 
-6a. Kapitel:38 Evaluation
+6a. Kapitel:44 Evaluation
 Art. 59a
 1 Der Bundesrat sorgt für die Evaluation der Wirksamkeit der Massnahmen und des
 
@@ -1264,19 +1293,6 @@ Vollzugs dieses Gesetzes.
 
 nach Inkrafttreten dieser Bestimmung, dem Parlament Bericht und unterbreitet
 Vorschläge für das weitere Vorgehen.
-
-37
-38
-
-SR 313.0
-Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
-(AS 2004 1385 1390; BBl 2002 2022 5506).
-
-19
-
-251
-
-Kartelle
 
 7. Kapitel: Schlussbestimmungen
 Art. 60
@@ -1288,7 +1304,7 @@ Art. 61
 
 Aufhebung bisherigen Rechts
 
-Das Kartellgesetz vom 20. Dezember 198539 wird aufgehoben.
+Das Kartellgesetz vom 20. Dezember 198545 wird aufgehoben.
 Art. 62
 
 Übergangsbestimmungen
@@ -1303,7 +1319,7 @@ frühestens sechs Monate nach Inkrafttreten des Gesetzes eingeleitet werden, es 
 denn, mögliche Verfügungsadressaten verlangten eine frühere Untersuchung. Vorabklärungen sind jederzeit möglich.
 3 Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartell-
 
-gesetz vom 20. Dezember 198540 unterstehen auch bezüglich der Sanktionen dem
+gesetz vom 20. Dezember 198546 unterstehen auch bezüglich der Sanktionen dem
 bisherigen Recht.
 Art. 63
 
@@ -1311,47 +1327,57 @@ Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Schlussbestimmung zur Änderung vom 20. Juni 200341
-Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser
-Bestimmung.
-Datum des Inkrafttretens:
-Artikel 18-25 am 1. Februar 199642
-alle übrigen Bestimmungen am 1. Juli 199643
-
-39
-40
-41
-42
-43
+44
+45
+46
 
 20
 
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004
+(AS 2004 1385 1390; BBl 2002 2022 5506).
 [AS 1986 874, 1992 288 Anhang Ziff. 12]
 [AS 1986 874, 1992 288 Anhang Ziff. 12]
+
+Kartellgesetz
+
+251
+
+Schlussbestimmung zur Änderung vom 20. Juni 200347
+Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49a gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser
+Bestimmung.
+Datum des Inkrafttretens:
+Artikel 18-25 am 1. Februar 199648
+alle übrigen Bestimmungen am 1. Juli 199649
+
+47
+48
+49
+
 AS 2004 1385; BBl 2002 2022 5506
 BRB vom 24. Jan. 1996 (AS 1996 562)
 V vom 17. Juni 1996 (AS 1996 1805)
 
+21
+
 251
 
-Kartellgesetz
+Kartelle
 
 Anhang
 
 Änderung von Bundesgesetzen
-1. Verwaltungsorganisationsgesetz44
+1. Verwaltungsorganisationsgesetz vom 19. September 197850
 Art. 58 Abs. 1 Bst. D
 D. Administrativ zugeordnete Ämter und Dienste
 Der Bundeskanzlei und den Departementen sind folgende Ämter und Dienste administrativ zugeordnet:
 Einfügen:
 ...
 
-2. Verwaltungsverfahrensgesetz vom 20. Dezember 196845
+2. Verwaltungsverfahrensgesetz51
 Art. 14 Abs. 1 Bst. d und Abs. 2
 ...
 
-3. Preisüberwachungsgesetz vom 20. Dezember 198546
+3. Preisüberwachungsgesetz vom 20. Dezember 198552
 In den Art. 5 Abs. 2, 3 und 4 und 16 Abs. 1 sowie im Gliederungstitel zum
 7. Abschnitt wird der Begriff «Kartellkommission» durch den Begriff ... ersetzt.
 Art. 2
@@ -1360,22 +1386,25 @@ Art. 6 erster Satz
 ...
 Art. 14 Abs. 1 erster Satz
 ...
-44
+50
 
-45
-46
+51
+52
+
+22
 
 [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1.
 AS 1997 2022 Art. 63]
-SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 
-21
+Kartellgesetz
 
 251
+
 Art. 15 Abs. 1
 ...
 Art. 16
@@ -1385,6 +1414,10 @@ Art. 17 erster Satz
 Art. 20 erster Halbsatz
 ...
 
-22
+23
+
+251
+
+24
 
 Kartelle
