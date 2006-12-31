@@ -1,92 +1,100 @@
 ---
 jurisdiction: "FR"
 number: "340.32"
-title: "Beschluss betreffend die beratende Kommission für die bedingte Strafentlassung"
+title: "Verordnung über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/20344/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/20345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4677"
 format: "pdf"
 ---
 
 340.32
-Arrêté
-du 27 janvier 1975
+Ordonnance
+du 12 décembre 2006
 
 concernant la Commission consultative de libération
-conditionnelle
+conditionnelle et d’examen de la dangerosité
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 38, 42 à 45 et 100ter du code pénal du 21 décembre 1937 ;
-Vu le concordat sur l’exécution des peines et mesures concernant les
-adultes dans les cantons romands, approuvé par le Conseil fédéral le 2
-septembre 1966 ;
-Vu les articles 16 et 24 de la loi du 9 mai 1974 d’application du code
-pénal ;
-Vu l’article 64 du code de procédure pénale du 11 mai 1927 ;
-Vu la loi du 13 mai 1942 sur l’internement administratif d’individus
-compromettant la santé et la sécurité publiques ;
-Vu la loi du 24 mai 1961 fixant la procédure pour les recours
-administratifs ;
-Sur la proposition de la Direction de l’agriculture, de la police et des
-affaires militaires,
+Vu les articles 62d, 64b, 86 et 75a du code pénal suisse du 21 décembre
+1937, dans sa teneur selon les modifications du 13 décembre 2002 et du
+24 mars 2006 (CP) ;
+Vu l’article 2 de la loi du 6 octobre 2006 d’application du code pénal
+(LACP) ;
+Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-1 La Commission consultative de libération conditionnelle (ci-après : la
-Commission) est nommée par le Conseil d’Etat pour une période de 4 ans.
-2 Elle relève de la Direction de la sécurité et de la justice (ci-après : la
-Direction).
+En général
+1 Une Commission consultative de libération conditionnelle et d’examen
+de la dangerosité (ci-après : la Commission) est instituée. Ses membres et
+les membres suppléants sont nommés par le Conseil d’Etat pour une
+période de quatre ans.
+2 La Commission relève de la Direction de la sécurité et de la justice.
 Art. 2
+Composition
 1 La Commission est composée :
-a) d’un juge cantonal, qui la préside ;
-b) du procureur général, qui peut déléguer un substitut ;
+a) d’un ou d'une juge cantonal-e, qui la préside ;
+b) du procureur ou de la procureure général-e, qui peut déléguer un
+substitut ou une substitute ;
+c) d’un président ou d'une présidente de tribunal d’arrondissement ;
+d) du directeur ou de la directrice des Etablissements de Bellechasse, qui
+peut déléguer un adjoint ou une adjointe ;
+e) du ou de la chef-fe du Service de probation, qui peut déléguer un
+adjoint ou une adjointe ;
 1
 
-Commission consultative de libération conditionnelle – A
+Libération conditionnelle, Commission consultative – O
 
 340.32
 
-c) d’un président de tribunal d’arrondissement ;
-d) du directeur des Etablissements de Bellechasse, qui peut déléguer un
-adjoint ;
-e) du chef du Service de l’exécution des peines ;
-f) du chef du Service de probation, qui peut déléguer un adjoint ;
-g) d’un médecin, de préférence psychiatre, qui peut se faire remplacer par
-un suppléant ;
-h) d’un psychologue, qui peut se faire remplacer par un suppléant.
-2 Le secrétariat est assumé par le Service de l’exécution des peines.
+f) d’un ou d'une médecin psychiatre, qui dispose d’une suppléance ;
+g) d’un ou d'une psychologue-psychothérapeute, qui dispose d’une
+suppléance.
+2 Elle peut constituer une sous-commission pour l’examen de la
+dangerosité de la personne condamnée dans le cas prévu à l’article 3 al. 2.
+3 Le ou la chef-fe du Service de l’application des sanctions pénales assiste
+aux séances avec voix consultative.
+4 Le secrétariat est assuré par le Service de l’application des sanctions
+pénales.
 Art. 3
-1 La Commission donne son avis à la Direction :
-a) lorsqu’une peine de plus d’une année ou une mesure prise en
-application du code pénal peut donner lieu à une libération
-conditionnelle ou à une libération à l’essai.
-b) sur l’octroi ou le refus de sursis à l’expulsion au moment d’une
-libération conditionnelle (art. 55 al. 2 CP) ;
-c) sur la révocation de la libération conditionnelle ou de la libération à
-l’essai (art. 38 ch. 4, art. 45 ch. 3 et art. 100ter CP) dans les cas pour
-lesquels elle a été appelée à donner son avis.
-2 La Direction peut demander l’avis de la Commission pour d’autres cas.
+Tâches
+1 La Commission donne son avis au Service de l’application des sanctions
+pénales :
+a) avant que celui-ci ne décide de la libération conditionnelle de la
+personne condamnée à une peine (art. 86 CP) de plus de deux ans, à
+une mesure thérapeutique institutionnelle (art. 62 al. 1 et 62d CP) ou à
+l’internement (art. 64a al. 1 et 64b CP) ;
+b) avant que celui-ci ne décide de la levée d’une mesure thérapeutique
+institutionnelle (art. 62c al. 1 et 62d CP).
+2 Elle apprécie le caractère dangereux de la personne condamnée lorsqu’il
+est question d’un placement dans un établissement d’exécution des peines
+ouvert ou de l’octroi d’allégements dans l’exécution (art. 75a al. 1 CP).
 Art. 4
-...
-Art. 5
-1 La Commission se réunit en règle générale une fois par trimestre.
-2 La Commission, ou une délégation de celle-ci, entend le détenu dans les
-cas prévus par la loi. Dans les autres cas, l’intéressé est entendu si la
-Commission l’estime opportun.
+Fonctionnement
+1 La Commission se réunit autant de fois que nécessaire, mais au moins
+une fois par trimestre.
+2 La Commission, ou une délégation de celle-ci, entend les personnes
+condamnées si elle l’estime opportun.
 3 Les membres de la Commission ont le droit de visiter et d’interroger,
-dans les établissements, les condamnés dont le cas est à l’examen.
+dans les établissements et les prisons, les personnes condamnées dont le
+cas est à l’examen.
 4 La Commission prend ses décisions en séance. Toutefois, en cas
 d’urgence, elle peut se prononcer par voie de circulation.
+Art. 5
+Abrogation
+L’arrêté du 27 janvier 1975 concernant la Commission consultative de
+libération conditionnelle (RSF 340.32) est abrogé.
 
 2
 
-Commission consultative de libération conditionnelle – A
+Libération conditionnelle, Commission consultative – O
 
 340.32
 
 Art. 6
-Le présent arrêté entre en vigueur le 1er février 1975. Il sera publié dans la
-Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 3
