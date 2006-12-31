@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/542/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "pdf"
 ---
@@ -1280,7 +1280,7 @@ Gesundheitsgesetz
 § 66
 1
 Vorsätzliche oder fahrlässige Übertretungen dieses Gesetzes oder seiner StrafVollzugserlasse und der gestützt darauf ergangenen Verfügungen werden bestimmungen
-mit Haft oder Busse bestraft. Beide Strafen können miteinander verbunden werden.
+mit Busse bestraft. 1)
 2
 Als Übertretungen gelten insbesondere:
 a) die Ausübung eines medizinischen oder anderen Berufes der
@@ -1291,9 +1291,9 @@ c) die Missachtung gesundheitlicher Vorschriften.
 3
 Besondere Strafbestimmungen bleiben vorbehalten.
 4
-Für geringfügige Übertretungen kann das Gesundheitsdepartement 1)
+Für geringfügige Übertretungen kann das Gesundheitsdepartement 2)
 Verwarnungen oder Geldbussen bis zu Fr. 500.– aussprechen. Die Hälfte
-der Busse fällt an die anzeigende Gemeinde. 2)
+der Busse fällt an die anzeigende Gemeinde. 3)
 § 67
 Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben Gültigkeit
 erteilter
@@ -1310,19 +1310,20 @@ Für die Ausübung der bewilligten Tätigkeit gelten die Bestimmungen
 dieses Gesetzes.
 1
 
-§ 67a 3)
+§ 67a 4)
 1
 Bereits bestehende Organisationen und Betriebe im Sinne von § 40a, Übergangs§ 40b und § 40d haben innert 2 Jahren nach Inkrafttreten dieser Änderung bestimmungen
 für die §§ 39a
-dafür zu sorgen, dass sie die Voraussetzungen der Bewilligungserteilung und 40a–40d
-erfüllen.
-1) Heute: Departement Gesundheit und Soziales
-2) Fassung
+und 40a–40d
+1) Fassung gemäss Ziffer I./7. der Übergangsverordnung über die Umsetzung der
 
-gemäss § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
+neuen Bundesgestzgebung im Strafrecht und Strafprozessrecht vom 22.
+November 2006, in Kraft seit 1. Januar 2007 (AGS 2006 S. 329).
+2) Heute: Departement Gesundheit und Soziales
+3) Fassung gemäss § 3 Ziff. 8 des Gesetzes I zur Aufgabenteilung zwischen
 Kanton und Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003
 (AGS 2002 S. 388).
-3) Eingefügt durch Ziff. II des Einführungsgesetzes zum Bundesgesetz über die
+4) Eingefügt durch Ziff. II des Einführungsgesetzes zum Bundesgesetz über die
 Krankenversicherung (EG KVG) vom 31. August 1999, in Kraft seit 1. Januar
 2000 (AGS 1999 S. 393).
 
@@ -1332,9 +1333,11 @@ Krankenversicherung (EG KVG) vom 31. August 1999, in Kraft seit 1. Januar
 
 Gesundheitsgesetz
 
+dafür zu sorgen, dass sie die Voraussetzungen der Bewilligungserteilung
+erfüllen.
+2
 Die gestützt auf den aufgehobenen § 37 lit. f an Leiter von Laboratorien
 erteilten Bewilligungen bleiben gültig und werden neu auf das Laboratorium ausgestellt.
-2
 
 Änderung
 bisherigen Rechts
