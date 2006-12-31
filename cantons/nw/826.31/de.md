@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "826.31"
 title: "Vollzugsverordnung zum Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2005-04-15"
-source: "https://www.lexfind.ch/tolv/63731/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/63732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12168"
 format: "pdf"
 ---
@@ -18,9 +18,9 @@ gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 10, 12, 17 
 beschliesst:
 § 1
 
-Amt für Justiz
+Amt für Justiz 8
 
-1 Das Amt für Justiz hat folgende Aufgaben:
+1 Das Amt für Justiz hat insbesondere folgende Aufgaben:
 
 1.
 
@@ -32,26 +32,38 @@ die Veranlagung und den Bezug der Hundesteuer;
 
 3.
 
-alle Massnahmen und Entscheide zu treffen, die nicht ausdrücklich einer anderen Instanz zugewiesen sind.
-2 Es ist die Meldestelle gemäss Art. 5 Hundegesetz für Angriffe und Bedrohungen durch Hunde.
-3 In Fachfragen konsultiert es die Kantonstierärztin beziehungsweise den Kantonstierarzt.
+die Unterbringung und Pflege streunender Hunde.
+
+2 In Fachfragen und bei Verfügungen gemäss Art. 9 Abs. 2 des Hundegesetzes konsultiert es die Kantonstierärztin
+oder den Kantonstierarzt.
 
 § 2
 
-Kantonstierärztin, Kantonstierarzt
+Kantonstierärztin, Kantonstierarzt 8
 
-Die Kantonstierärztin beziehungsweise der Kantonstierarzt ist zuständig für:
+1 Die Kantonstierärztin oder der Kantonstierarzt ist die Meldestelle für Angriffe und Bedrohungen durch Hunde gemäss
+Art. 5 des Hundegesetzes sowie Art. 34a und 34b der eidgenössischen Tierschutzverordnung 9 .
+2 Sie oder er ist insbesondere zuständig für:
+
 1.
 
-die Erteilung und den Entzug der Bewilligung zur gewerbsmässigen Zucht (Art. 10 Hundegesetz);
+die Anordnung von Massnahmen (Art. 6 Hundegesetz);
 
 2.
 
-die Abklärung bei Verdacht einer auf Aggressivität zielenden Zucht von Hunden (Art. 11 Hundegesetz);
+die Erteilung und den Entzug der Bewilligung zur gewerbsmässigen Zucht (Art. 10 Hundegesetz);
 
 3.
 
-die Anordnung tierärztlicher Kontrollen (Art. 13 Hundegesetz).
+die Abklärung bei Verdacht einer auf Aggressivität zielenden Zucht von Hunden (Art. 11 Hundegesetz);
+
+4.
+
+die Anordnung tierärztlicher Kontrollen (Art. 13 Hundegesetz);
+
+5.
+
+alle Massnahmen und Entscheide zu treffen, die nicht ausdrücklich einer anderen Instanz zugewiesen sind.
 
 § 3
 
@@ -93,6 +105,7 @@ Steuerverwendung
 1. Anteil von Kanton und Gemeinden
 
 1 Die Hundesteuer ist je zur Hälfte für die Aufwendungen der Gemeinden und des Kantons zu verwenden.
+
 2 Der Anteil der Gemeinden wird zu einem Drittel nach der Anzahl Hunde und zu zwei Dritteln nach der Anzahl
 eingerichteter Hundekotsammler und Hundetoiletten aufgeteilt. Hundetoiletten werden mit einem Faktor 3 gewichtet.
 
@@ -164,3 +177,11 @@ SR 916.401
 7
 
 Fassung gemäss Regierungsratsbeschluss vom 5. April 2005, A 2005, 548; in Kraft seit 15. April 2005
+
+8
+
+Fassung gemäss Regierungsratsbeschluss vom 5. Dezember 2006, A 2006, 2101; in Kraft seit 1. Januar 2007
+
+9
+
+SR 455.1
