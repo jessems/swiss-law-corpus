@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.110"
 title: "Enteignungsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2000-03-28"
-source: "https://www.lexfind.ch/tolv/42112/rm"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42115/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7972"
 format: "pdf"
 ---
@@ -39,31 +39,34 @@ Art.
 
 2. procedura scursanida
 
-Sch'i sa tracta da cas simpels en il senn da l'artitgel 16 alinea 1 da la lescha, po – cun il consentiment dals proprietaris
-dals bains immobigliars pertutgads – vegnir renunzià a la procedura d'exposiziun.
+Sch'i sa tracta da cas simpels en il senn da l'artitgel 16 alinea 1 da la lescha, po – cun il consentiment da las
+proprietarias e dals proprietaris dals bains immobigliars pertutgads – vegnir renunzià a la procedura d'exposiziun.
 Art.
 
 3a 7
 
 Autras ovras
 
-1 Tar projects che na reguardan betg las vias fa il departament in avis persunal als proprietaris dals bains immobigliars
+1 Tar projects che na reguardan betg las vias fa il departament in avis persunal a las proprietarias ed als proprietaris dals
 
-pertutgads. L'avis orientescha davart il project e davart ils dretgs che pon vegnir pretendids.
-2 Ils proprietars da bains immobigliars pon far entaifer 20 dis protesta cunter il project sco er cunter l'expropriaziun.
+bains immobigliars pertutgads. L'avis orientescha davart il project e davart ils dretgs che pon vegnir pretendids.
+8 Las proprietarias ed ils proprietaris da bains immobigliars pon far entaifer 30 dis protesta cunter il project sco er
+cunter l'expropriaziun.
+2
+
 3 L'instanza cumpetenta tracta las protestas, approvescha il project e decida davart l'applicaziun dal dretg
 
 d'expropriaziun.
 Art.
-1
 
 4
 
 Emprova da reconciliaziun, effect da cunvegnas amicablas
 
-8 Suenter l'approvaziun dal project fan il departament u las persunas da confidenza autorisadas ina tractativa da
-
+9 Suenter l'approvaziun dal project fan il departament u las persunas da confidenza autorisadas ina tractativa da
 reconciliaziun.
+1
+
 2 Las cunvegnas amicablas ston vegnir fatgas en scrit e sche necessari inscrittas en il register funsil. Ellas han l'effect
 
 d'ina decisiun d'expropriaziun cun vigur legala. Ellas èn liantas er per las persunas autorisadas per il pegn immobigliar,
@@ -71,7 +74,7 @@ per la grevezza funsila e per la giudida, premess ch'ellas èn vegnidas communit
 sch'i na vegn betg pretendì entaifer 10 dis da far ina procedura da stimaziun.
 Art.
 
-5 9
+5 10
 
 Transferiment a la cumissiun d'expropriaziun
 
@@ -84,7 +87,7 @@ EXPROPRIAZIUN PER AUTRAS OVRAS
 
 Art.
 
-6 10
+6 11
 
 Introducziun da la procedura
 
@@ -98,15 +101,13 @@ Art.
 
 Dumonda per la concessiun dal dretg d'expropriaziun
 
-11 Sch'ina cunvegna sin via amicabla na po betg vegnir cuntanschida u po vegnir cuntanschida mo per part, sto
+12 Sch'ina cunvegna sin via amicabla na po betg vegnir cuntanschida u po vegnir cuntanschida mo per part, sto
 
-l'expropriant inoltrar al departament la dumonda per conceder il dretg d'expropriaziun.
-2
-
-12 A la dumonda ston vegnir agiuntads ina curta descripziun da l'ovra projectada e da ses intent, il plan d'expropriaziun
-
+l'exproprianta u l'expropriant inoltrar al departament la dumonda per conceder il dretg d'expropriaziun.
+13 A la dumonda ston vegnir agiuntads ina curta descripziun da l'ovra projectada e da ses intent, il plan d'expropriaziun
 e la tabella d'acquist da terren en dus exemplars sco er in extract dal protocol davart il conclus da construcziun e davart
 il conclus concernent la realisaziun da la procedura d'expropriaziun.
+2
 
 Art.
 1
@@ -115,25 +116,25 @@ Art.
 
 Correspundenza
 
-13 La dumonda per conceder il dretg d'expropriaziun sto vegnir communitgada als pertutgads tras il departament fixond
+14 La dumonda per conceder il dretg d'expropriaziun sto vegnir communitgada a las pertutgadas ed als pertutgads tras
 
-in termin adequat per ina eventuala posiziun.
-2 Ina replica ed ina dublica vegnan ordinadas mo excepziunalmain.
+il departament fixond in termin adequat per ina eventuala posiziun.
+2 Ina replica ed ina duplica vegnan ordinadas mo excepziunalmain.
 
-9 14
+9 15
 
 Art.
 1
 
 Decisiun
 
-15 Il departament fa las retschertgas necessarias e decida davart la concessiun e la dimensiun dal dretg
+16 Il departament fa las retschertgas necessarias e decida davart la concessiun e la dimensiun dal dretg
 
 d'expropriaziun.
 2 La decisiun sto vegnir communitgada en scrit a las partidas.
-3 Ils custs van en mintga cas a donn e cust dal petent.
+3 Ils custs van en mintga cas a donn e cust da la petenta u dal petent.
 
-10 16
+10 17
 
 Art.
 
@@ -169,14 +170,14 @@ Tractativa
 
 las motivar a bucca. La cumissiun po er pretender che las propostas e las motivaziuns vegnian fatgas en scrit e fixar per
 quai in curt termin.
-2 Tar questa tractativa pon er vegnir fatgas eventualas dumondas d'extensiun. En quest connex po l'exproprià pretender
+2 Tar quest tractativa pon er vegnir formuladas eventualas dumondas d'extensiun. En quest connex po l'expropriada u
 
-da laschar stimar er il rest.
+l'exproprià pretender da laschar stimar er il rest.
 Art.
 
 13
 
-Tractativa da reconciliaziun
+Emprova da reconciliaziun
 
 1 Suenter la tractativa duai la cumissiun empruar anc ina giada da cuntanscher ina cunvegna sin via amicabla. Las
 
@@ -218,7 +219,7 @@ Decisiun
 
 1
 
-17 La decisiun sto per regla vegnir communitgada a las partidas en scrit ed en moda recumandada entaifer 14 dis dapi
+18 La decisiun sto per regla vegnir communitgada a las partidas en scrit ed en moda recumandada entaifer 14 dis dapi
 
 la davosa tractativa.
 2 La decisiun cumpiglia:
@@ -233,7 +234,7 @@ la designaziun exacta da l'object che vegn exproprià,
 
 c)
 
-la designaziun da las partidas e lur propostas,
+la designaziun da las partidas e da lur propostas,
 
 d)
 
@@ -249,7 +250,7 @@ l'indicaziun dals meds legals,
 
 g)
 
-la suttascripziun dal president da la cumissiun che cooperescha ed eventualmain da l'actuar,
+la suttascripziun da la presidenta u dal president da la cumissiun che cooperescha ed eventualmain da l'actuar,
 
 h)
 
@@ -266,7 +267,7 @@ Pretensiuns posteriuras
 a)
 
 ina persuna autorisada cumprova ch'i na saja betg stà pussaivel ad ella u a ses represchentant da far valair ses
-dretgs pervi d'impediments, per ils quals el n'è betg la culpa;
+dretgs pervia d'impediments, per ils quals el n'è betg la culpa;
 
 b)
 
@@ -276,53 +277,51 @@ fa diever d'in dretg cunter il plan exponì;
 c)
 
 sch'in donn che n'é betg stà previsibel u che n'è betg stà previsibel en ina tala dimensiun il mument da exposiziun
-dals plans sa preschenta per l'exproprià pir cun construir u cun eriger l'ovra.
+dals plans sa preschenta per l'exproprietada u per l'exproprià pir cun construir u cun eriger l'ovra.
 
 2
 
-18 Dal rest valan las pretensiuns d'indemnisaziun per perdidas, sch'ellas n'èn betg vegnidas fatgas valair tar il
+19 Dal rest valan las pretensiuns d'indemnisaziun per perdidas, sch'ellas n'èn betg vegnidas fatgas valair tar la
 
-president da la cumissiun d'expropriaziun entaifer 6 mais dapi che la persuna autorisada è vegnida fatga a savair da
-l'existenza, da la revendicaziun u dal donn. En cas da la litera a cumenza il termin suenter ch'il motiv che impediva
-l'annunzia è scrudà.
+presidenta u tar il president da la cumissiun d'expropriaziun entaifer 6 mais dapi che la persuna autorisada è vegnida
+fatga a savair da l'existenza, da la revendicaziun u dal donn. En cas da la litera a cumenza il termin suenter ch'il motiv
+che impediva l'annunzia è scrudà.
 III.
 
-Expropriaziun materiala 19
-18 20
+Expropriaziun materiala 20
+18 21
 
 Art.
 1
 
 Expropriaziun materiala
 
-21 Dumondas d'indemnisaziun pervi da causals sumegliants a l'expropriaziun (expropriaziun materiala) ston vegnir
+22 Dumondas d'indemnisaziun pervia da causals sumegliants a l'expropriaziun (expropriaziun materiala) ston vegnir
 
-inoltradas al president da la cumissiun cumpetent. Il president fa ina procedura da consultaziun.
-2 Sch'i n'exista nagina reglementaziun legala, surannescha il dretg dal proprietari da bains immobigliars entaifer tschintg
+inoltradas la presidenta u al president da la cumissiun cumpetent. La presidenta u il president fa ina procedura da
+consultaziun.
+2 Sch'i n'exista nagina reglementaziun legala, surannescha il dretg da la proprietaria u dal proprietari da bains
 
-onns dapi l'entrada en vigur da la restricziun da la proprietad.
-19 22
+immobigliars entaifer tschintg onns dapi l'entrada en vigur da la restricziun da la proprietad.
+19 23
 
 Art.
 
 Dumondas d'expropriaziun posteriuras
 
 L'artitgel 18 vala confurm al senn tar pretensiuns d'indemnisaziun posteriuras, sch'i n'è betg vegnida fatga ina procedura
-d'expropriaziun u sch'ina tala n'è betg vegnida fatga cunter quel che pretenda talas indemnisaziuns.
+d'expropriaziun u sch'ina tala n'è betg vegnida fatga cunter quella u cunter quel che pretenda talas indemnisaziuns.
 IV.
 
 Differentas disposiziuns
 
 Art.
-1
 
 20
 
 Termins
 
-23 Per calcular ils termins èn applitgablas las disposiziun da la lescha davart la procedura en fatgs administrativs e
-
-constituziunals 24 .
+1 ... 24
 2 ... 25
 
 Art.
@@ -332,29 +331,29 @@ Art.
 
 Indemnisaziun da las cumissiuns
 
-27 L'indemnisaziun dal president, dals commembers da la cumissiun d'expropriaziun sco er dals actuars da la
+27 L'indemnisaziun da la presidenta u dal president, dals commembers da la cumissiun d'expropriaziun sco er da las
 
-cumissiun vegn fixada da la regenza. 28
-2 ... 29 L'indemnisaziun dals actuars da la cumissiun d'expropriaziun vegn fixada da la cumissiun pertutganta en
+actuaras e dals actuars da la cumissiun vegn fixada da la regenza. 28
+2 ... 29 L'indemnisaziun da las actuaras u dals actuars da la cumissiun d'expropriaziun vegn fixada da la cumissiun
 
-enclegientscha cun il departament da finanzas.
+pertutganta en enclegientscha cun il departament da finanzas.
 Art.
 
 22 30
 
-1 Ils custs da la procedura da l'emprima instanza tar expropriaziuns formalas van a quint da l'expropriant. En cas
+1 Ils custs da la procedura da l'emprima instanza tar expropriaziuns formalas van a quint da l'exproprianta u da
 
-motivads po quel er vegnir obligà da pajar ina indemnisaziun extrauffiziala.
+l'expropriant. En cas motivads po quella u quel er vegnir obligà da pajar ina indemnisaziun extrauffiziala.
 2 Davart la repartiziun dals custs tar proceduras tenor ils artitgels 18 e 19 decida la cumissiun d'expropriaziun tenor liber
 
-appreziar. Per regla ston ils custs vegnir imponids a la part perdenta.
+appreziar. Per regla ston ils custs vegnir adossads a la partida perdenta.
 Art.
 
 23 31
 
 Entrada en vigur
 
-Questa ordinaziun entra en vigur il medem mument sco la lescha. 32 .
+Questa ordinaziun entra en vigur ensemen cun la lescha. 32
 annotaziun finala
 1
 
@@ -386,7 +385,8 @@ versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 8
 
-versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
+versiun tenor ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5021; entrà en vigur il 1. da schaner 2007
 
 9
 
@@ -402,20 +402,20 @@ versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 12
 
-versiun tenor la revisiun tras l'art. 1 cifra 18 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
-CEDU ed a l'art. 98a OG; CUL 1995, 3421
+versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 13
 
-versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
+versiun tenor la revisiun tras l'art. 1 cifra 18 OCG davart l'adattaziun da relaschs dal cussegl grond a l'art. 6 cifra 1
+CEDU ed a l'art. 98a OG; CUL 1995, 3421
 
 14
 
-versiun tenor l'ordinaziun d'adattaziun; vesair A tar l'art. 7
+versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 15
 
-versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
+versiun tenor l'ordinaziun d'adattaziun; vesair A tar l'art. 7
 
 16
 
@@ -431,33 +431,34 @@ versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 19
 
-art. oriunds 18–23 sut il titel III. Procedura da recurs, ed art 26 al. 3 abolids tras l'art. 1 cifra 9 OCG davart l'adattaziun
-da relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur 1978;
-M dals 31 d'october 1977, 190; PCG 1978/79, 189
+versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 20
 
-art. oriunds 18–23 sut il titel III. Procedura da recurs, ed art 26 al. 3 abolids tras l'art. 1 cifra 9 OCG davart l'adattaziun
-da relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur 1978;
-M dals 31 d'october 1977, 190; PCG 1978/79, 189
+oriundamain art. 18–23 sut il titel III., procedura da recurs, e art 26 al. 3 abolì tras l'art. 1 cifra 9 OCG davart l'adattaziun
+dals relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur
+1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189
 
 21
 
-versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
+oriundamain art. 18–23 sut il titel III., procedura da recurs, e art 26 al. 3 abolì tras l'art. 1 cifra 9 OCG davart l'adattaziun
+dals relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur
+1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189
 
 22
 
-art. oriunds 18–23 sut il titel III. Procedura da recurs, ed art 26 al. 3 abolids tras l'art. 1 cifra 9 OCG davart l'adattaziun
-da relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur 1978;
-M dals 31 d'october 1977, 190; PCG 1978/79,189
+versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 23
 
-versiun tenor CCG dals 28 da mars 2000; vesair A tar il titel
+oriundamain art. 18–23 sut il titel III., procedura da recurs, e art 26 al. 3 abolì tras l'art. 1 cifra 9 OCG davart l'adattaziun
+dals relaschs dal cussegl grond a la LPAC, CUL 1967, 358; novs art. 18 e 19 integrads tras CCG dals 2 da zercladur
+1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189
 
 24
 
-DG 370.500
+abolì tenor l'ordinaziun davart l'aboliziun e la midada d'ordinaziuns dal cussegl grond en connex cun il relasch da la
+lescha davart la giurisdicziun administrativa; CUL 2006, FUC 2006_5021; entrà en vigur il 1. da schaner 2007
 
 25
 
@@ -465,9 +466,9 @@ aboliziun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 26
 
-tras CCG dals 2 da zercladur 1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189 èn vegnids midads sut il titel IV.
-Differentas disposiziuns, ils artitgels vertents 24 e 25 tar ils art. 20 e 21 sco er l'art. 27 tar l'art. 23 e l'art. vertent 26 è
-vegnÎ formulà da nov tar l'art. 22.
+tras CCG dals 2 da zercladur 1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189 èn vegnidas concludidas sut il
+titel IV. differentas disposiziuns, ils art. 24 e 25 da fin qua èn ussa art. 20 e 21, l'art. 27 da fin qua è ussa art. 23 ed l'art.
+26 da fin qua è vegnì fatg nov e correspunda ussa a l'artitgel 22.
 
 27
 
@@ -483,9 +484,9 @@ aboliziun tenor CCG dals 28 da mars 2000; vesair A tar il titel
 
 30
 
-tras CCG dals 2 da zercladur 1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189 èn vegnids midads sut il titel IV.
-Differentas disposiziuns, ils artitgels vertents 24 e 25 tar ils art. 20 e 21 sco er l'art. 27 tar l'art. 23 e l'art. vertent 26 è
-vegnÎ formulà da nov tar l'art. 22.
+tras CCG dals 2 da zercladur 1978; M dals 31 d'october 1977, 190; PCG 1978/79, 189 èn vegnidas concludidas sut il
+titel IV. differentas disposiziuns, ils art. 24 e 25 da fin qua èn ussa art. 20 e 21, l'art. 27 da fin qua è ussa art. 23 ed l'art.
+26 da fin qua è vegnì fatg nov e correspunda ussa a l'artitgel 22.
 
 31
 

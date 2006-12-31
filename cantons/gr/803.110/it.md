@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.110"
 title: "Enteignungsverordnung des Kantons Graubünden"
 lang: "it"
-version: "2000-03-28"
-source: "https://www.lexfind.ch/tolv/42112/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42115/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7972"
 format: "pdf"
 ---
@@ -50,13 +50,17 @@ Altre opere
 1 Per i progetti che non concernono le costruzioni stradali, il Dipartimento invia un avviso personale ai proprietari dei
 
 fondi interessati per orientarli in merito al progetto e ai diritti da rivendicare.
-2 I proprietari dei fondi possono presentare entro 20 giorni opposizione contro il progetto nonché contro l'espropriazione.
+2
+
+7 I proprietari dei fondi possono presentare entro 30 giorni opposizione contro il progetto nonché contro
+
+l'espropriazione.
 3 L'istanza competente disbriga le opposizioni, approva il progetto e decide circa la rivendicazione del diritto
 
 d'espropriazione.
 Art.
 
-4 7
+4 8
 
 Tentativo di conciliazione, effetti degli accordi bonari
 
@@ -67,7 +71,7 @@ anche i titolari di diritti di pegno immobiliare, di oneri fondiari e di usufrut
 rappresentante del Cantone e non hanno richiesto entro dieci giorni l'esecuzione della procedura di stima.
 Art.
 
-5 8
+5 9
 
 Rinvio alla commissione d'espropriazione
 
@@ -78,14 +82,16 @@ d'espropriazione competente con la domanda di esecuzione della procedura di stim
 Art.
 
 ESPROPRIAZIONE A FAVORE DI ALTRE OPERE
-6 9
+6 10
 
 Inizio della procedura
 
-Per l'espropriazione a favore di altre opere si applicano analogamente gli articoli 2 fino 4.
+1 Per l'espropriazione a favore di altre opere si applicano analogamente gli articoli 2 fino 4.
+2 L'espropriante deve impegnarsi seriamente per ottenere una conciliazione.
+
 Art.
 
-7 10
+7 11
 
 Domanda di conferimento del diritto d'espropriazione
 
@@ -98,19 +104,18 @@ la tabella dei fondi in doppio esemplare nonché un estratto del verbale sul dec
 concernente l'esecuzione dell'espropriazione.
 Art.
 
-8 11
+8 12
 
 Scambio di scritti
 
 1 La domanda di conferimento del diritto di espropriazione va comunicata all'interessato per opera del Dipartimento
 
 fissando un termine appropriato per un'eventuale presa di posizione.
-
 2 Solo eccezionalmente si concedono la replica e la duplica.
 
 Art.
 
-9 12
+9 13
 
 Decisione
 
@@ -122,7 +127,7 @@ estensione.
 
 Art.
 
-10 13
+10 14
 
 Fine della procedura
 
@@ -194,7 +199,7 @@ prove, prender visione dei pubblici registri, citare testimoni ed esperti.
 
 Art.
 
-16 14
+16 15
 
 Decisione
 
@@ -232,10 +237,9 @@ la firma del presidente della commissione ed eventualmente dell'attuario,
 h)
 
 la data della notificazione.
+17 16
 
 Art.
-
-17 15
 
 Pretese posteriori
 
@@ -261,12 +265,12 @@ non prevedibile in tutta la sua estensione al tempo del deposito dei piani.
 commissione d'espropriazione entro 6 mesi da quando l'avente diritto sapeva della loro esistenza, dell'espropriazione o
 del danneggiamento. Nel caso relativo alla lettera a, il termine comincia a decorrere dalla cessazione del motivo che
 impediva l'annuncio.
-Espropriazione materiale 16
-
 III.
-Art.
 
-18 17
+Espropriazione materiale 17
+18 18
+
+Art.
 
 Espropriazione materiale
 
@@ -276,9 +280,9 @@ al presidente della commissione competente. Il presidente esegue una procedura d
 2 Ove non ci sia una speciale regolamentazione giuridica, il diritto del proprietario fondiario si prescrive in cinque anni
 
 dall'entrata in vigore della restrizione del diritto di proprietà.
-Art.
+19 19
 
-19 18
+Art.
 
 Istanze di espropriazione susseguente
 
@@ -290,15 +294,16 @@ Disposizioni diverse
 
 Art.
 
-20 19
+20
 
 Termini
 
-Per il calcolo dei termini sono applicabili le disposizioni della legge sulla procedura nelle pratiche amministrative e
-costituzionali. 20
+1 … 20
+2 … 21
+
 Art.
 
-21 21
+21 22
 
 Retribuzione delle commissioni
 
@@ -306,7 +311,7 @@ La retribuzione del presidente e dei membri della commissione d'espropriazione n
 fissata dal Governo.
 Art.
 
-22 22
+22 23
 
 Spese
 
@@ -318,11 +323,11 @@ giustificati può anche esser obbligato a versare ripetibili.
 commissione d'espropriazione. Di regola esse saranno addebitate alla parte soccombente.
 Art.
 
-23 23
+23 24
 
 Entrata in vigore
 
-Questa ordinanza entra in vigore contemporaneamente alla legge. 24
+Questa ordinanza entra in vigore contemporaneamente alla legge. 25
 Note finali
 1
 
@@ -350,11 +355,12 @@ Testo giusta DGC del 28 mar. 2000; M 14 dic. 1999, 413; PGC 1999/2000, 939
 
 7
 
-Testo giusta DGC del 28 mar. 2000; M 14 dic. 1999, 413; PGC 1999/2000, 939
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5021; entrato in vigore il 1° gen. 2007
 
 8
 
-Testo giusta DGC del 28 mar. 2000; vedi nota all'art. 1
+Testo giusta DGC del 28 mar. 2000; M 14 dic. 1999, 413; PGC 1999/2000, 939
 
 9
 
@@ -386,35 +392,36 @@ Testo giusta DGC del 28 mar. 2000; vedi nota all'art. 1
 
 16
 
+Testo giusta DGC del 28 mar. 2000; vedi nota all'art. 1
+
+17
+
 Gli originari art. 18-23, compresi sotto il titolo «III. Procedura di ricorso», e l'art. 26 cpv. 3 vennero abrogati dall'art. 1
 cifra 9 ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 358. I
 nuovi art. 18 e 19 vennero inseriti giusta DGC 2 giu. 1978; M 31 ott. 1977, 190; PGC 1978/79, 189. Sotto il titolo «IV.
 Disposizione diverse» secondo lo stesso DGC gli art. 24, 25 e 27 sono divenuti gli art. 20, 21 e 23, mentre l'art. 22, che
 sostituisce l'originario art. 26, è stato nuovamente formulato
 
-17
-
-Testo giusta DC del 28 mar. 2000; vedi nota all'art. 1
-
 18
 
-Vedi nota iniziale all'art. 18
+Testo giusta DC del 28 mar. 2000; vedi nota all'art. 1
 
 19
 
-Testo giusta DC del 28 mar. 2000; vedi nota all'art. 1
+Vedi nota iniziale all'art. 18
 
 20
 
-Vedi CSC 370.500
+Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5021; entrata in vigore il 1° gen. 2007
 
 21
 
-Testo giusta DC del 28 mar. 2000; vedi nota all'art. 1
+Abrogazione giusta DGC del 28 mar. 2000; vedi nota al titolo
 
 22
 
-Vedi nota iniziale all'art. 18
+Testo giusta DC del 28 mar. 2000; vedi nota all'art. 1
 
 23
 
@@ -422,5 +429,9 @@ Vedi nota iniziale all'art. 18
 
 24
 
-Entrata in vigore il 1o gen. 1959 giusta DG 30 dic. 1958; revisione del 2 giu. 1978 entrata in vigore il 1o gen 1979 giusta
+Vedi nota iniziale all'art. 18
+
+25
+
+Entrata in vigore il 1o gen. 1959 giusta DG 30 dic. 1958; revisione del 2 giu. 1978 entrata in vigore il 1o gen. 1979 giusta
 DG 30 ott. 1978

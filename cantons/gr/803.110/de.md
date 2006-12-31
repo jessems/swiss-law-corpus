@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "803.110"
 title: "Enteignungsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2000-03-28"
-source: "https://www.lexfind.ch/tolv/42112/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7972"
 format: "pdf"
 ---
@@ -50,20 +50,23 @@ Andere Werke
 1 Bei nicht strassenbaulichen Vorhaben macht das Departement an die betroffenen Grundeigentümer eine persönliche
 
 Anzeige, die über das Projekt und die zu beanspruchenden Rechte orientiert.
-2 Die Grundeigentümer können innert 20 Tagen Einsprache gegen das Projekt sowie gegen die Enteignung erheben.
+2
+
+8 Die Grundeigentümer können innert 30 Tagen Einsprache gegen das Projekt sowie gegen die Enteignung erheben.
+
 3 Die zuständige Instanz behandelt die Einsprachen, genehmigt das Projekt und befindet über die Inanspruchnahme des
 
 Enteignungsrechtes.
 Art.
-1
 
 4
 
 Einigungsversuch, Wirkung gütlicher Vereinbarungen
 
-8 Nach der Projektgenehmigung führen das Departement oder bevollmächtigte Vertrauensleute eine
-
+9 Nach der Projektgenehmigung führen das Departement oder bevollmächtigte Vertrauensleute eine
 Einigungsverhandlung durch.
+1
+
 2 Gütliche Vereinbarungen sind schriftlich abzufassen und wenn nötig im Grundbuch einzutragen. Ihnen kommt die
 
 Wirkung eines rechtskräftigen Enteignungsentscheides zu. Sie sind auch für die Grundpfand-, Grundlast- und
@@ -71,7 +74,7 @@ Nutzniessungsberechtigten verbindlich, sofern sie ihnen durch den Vertreter des 
 sind und nicht innert zehn Tagen die Durchführung des Schätzungsverfahrens verlangt wird.
 Art.
 
-5 9
+5 10
 
 Überweisung an die Enteignungskommission
 
@@ -84,7 +87,7 @@ ENTEIGNUNG FÜR ANDERE WERKE
 
 Art.
 
-6 10
+6 11
 
 Einleitung des Verfahrens
 
@@ -98,12 +101,12 @@ Art.
 
 Gesuch um Erteilung des Enteignungsrechtes
 
-11 Kann eine gütliche Vereinbarung nicht oder nur teilweise erzielt werden, so hat der Enteigner beim Departement das
+12 Kann eine gütliche Vereinbarung nicht oder nur teilweise erzielt werden, so hat der Enteigner beim Departement das
 
 Gesuch um Erteilung des Enteignungsrechts einzureichen.
 2
 
-12 Dem Gesuch sind eine kurze Beschreibung des projektierten Werkes und seines Zweckes, der Enteignungsplan
+13 Dem Gesuch sind eine kurze Beschreibung des projektierten Werkes und seines Zweckes, der Enteignungsplan
 
 und die Grunderwerbstabelle im Doppel sowie ein Protokollauszug über den Baubeschluss und über den Beschluss
 betreffend die Durchführung des Enteignungsverfahrens beizulegen.
@@ -115,7 +118,7 @@ Art.
 
 Schriftenwechsel
 
-13 Das Gesuch um Erteilung des Enteignungsrechtes ist den Betroffenen durch das Departement mitzuteilen unter
+14 Das Gesuch um Erteilung des Enteignungsrechtes ist den Betroffenen durch das Departement mitzuteilen unter
 
 Ansetzung einer angemessenen Frist für eine allfällige Stellungnahme.
 2 Replik und Duplik werden nur ausnahmsweise angeordnet.
@@ -123,11 +126,11 @@ Ansetzung einer angemessenen Frist für eine allfällige Stellungnahme.
 Art.
 1
 
-9 14
+9 15
 
 Entscheid
 
-15 Das Departement nimmt die nötigen Erhebungen vor und entscheidet über die Erteilung und den Umfang des
+16 Das Departement nimmt die nötigen Erhebungen vor und entscheidet über die Erteilung und den Umfang des
 
 Enteignungsrechtes.
 2 Der Entscheid ist den Parteien schriftlich mitzuteilen.
@@ -135,7 +138,7 @@ Enteignungsrechtes.
 
 Art.
 
-10 16
+10 17
 
 Abschluss des Vorverfahrens
 
@@ -218,7 +221,7 @@ Art.
 
 Entscheid
 
-17 Der Entscheid ist in der Regel innert 14 Tagen seit der letzten Verhandlung den Parteien schriftlich und
+18 Der Entscheid ist in der Regel innert 14 Tagen seit der letzten Verhandlung den Parteien schriftlich und
 
 eingeschrieben zu eröffnen.
 2 Der Entscheid enthält:
@@ -279,7 +282,7 @@ c)
 eine im Zeitpunkt der Planauflage nicht oder nicht nach ihrem Umfang vorauszusehende Schädigung des
 Enteigneten sich erst beim Bau oder nach Erstellung des Werkes einstellt.
 
-18 Im übrigen gelten die Entschädigungsforderungen als verwirkt, wenn sie nicht innert 6 Monaten, seitdem der
+19 Im übrigen gelten die Entschädigungsforderungen als verwirkt, wenn sie nicht innert 6 Monaten, seitdem der
 Berechtigte vom Bestande, von der Inanspruchnahme oder von der Schädigung Kenntnis erhalten hat, beim Präsidenten
 der Enteignungskommission geltend gemacht worden sind. Im Falle der Litera a beginnt die Frist mit dem Wegfall des
 Grundes, der die Anmeldung hinderte.
@@ -287,21 +290,21 @@ Grundes, der die Anmeldung hinderte.
 
 III.
 
-Materielle Enteignung 19
-18 20
+Materielle Enteignung 20
+18 21
 
 Art.
 
 Materielle Enteignung
 
-21 Entschädigungsbegehren wegen enteignungsähnlicher Tatbestände (materielle Enteignung) sind dem zuständigen
+22 Entschädigungsbegehren wegen enteignungsähnlicher Tatbestände (materielle Enteignung) sind dem zuständigen
 Kommissionspräsidenten einzureichen. Der Präsident führt ein Vernehmlassungsverfahren durch.
 1
 
 2 Sofern keine besondere gesetzliche Regelung besteht, verjährt der Anspruch des Grundeigentümers in fünf Jahren seit
 
 Inkrafttreten der Eigentumsbeschränkung.
-19 22
+19 23
 
 Art.
 
@@ -314,15 +317,12 @@ IV.
 Verschiedene Bestimmungen
 
 Art.
-1
 
 20
 
 Fristen
 
-23 Für die Berechnung der Fristen sind die Bestimmungen des Gesetzes über das Verfahren in Verwaltungs- und
-
-Verfassungssachen 24 anwendbar.
+1 … 24
 2 ... 25
 
 Art.
@@ -335,10 +335,12 @@ Entschädigung der Kommissionen
 27 Die Entschädigung des Präsidenten, der Mitglieder der Enteignungskommission sowie von Aktuaren der
 
 Kommissionen wird von der Regierung festgesetzt. 28
+
 29 Die Entschädigung von Aktuaren der Enteignungskommissionen wird von der betreffenden Kommission im
-Einvernehmen mit dem Finanzdepartement bestimmt.
+
 2 ...
 
+Einvernehmen mit dem Finanzdepartement bestimmt.
 Art.
 
 22 30
@@ -387,7 +389,8 @@ Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 8
 
-Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
+Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit
+dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5021; am 1. Januar 2007 in Kraft getreten.
 
 9
 
@@ -403,20 +406,20 @@ Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 12
 
-Fassung gemäss Revision durch Art. 1 Ziff. 18 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
-und Art. 98a OG; AGS 1995, 3421
+Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 13
 
-Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
+Fassung gemäss Revision durch Art. 1 Ziff. 18 GrV über die Anpassung grossrätlicher Erlasse an Art. 6 Ziff. 1 EMRK
+und Art. 98a OG; AGS 1995, 3421
 
 14
 
-Fassung gemäss Anpassungsverordnung; siehe FN zu Art. 7
+Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 15
 
-Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
+Fassung gemäss Anpassungsverordnung; siehe FN zu Art. 7
 
 16
 
@@ -432,9 +435,7 @@ Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 19
 
-Ursprüngliche Art. 18–23 unter dem Titel III., Rekursverfahren, und Art. 26 Abs. 3 aufgehoben durch Art. 1 Ziff. 9 GrV
-über die Anpassung grossrätlicher Erlasse an das VVG, AGS 1967, 358; neue Art. 18 und 19 eingefügt durch GRB vom
-2. Juni 1978; B vom 31. Oktober 1977, 190; GRP 1978/79, 189
+Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
 
 20
 
@@ -444,21 +445,24 @@ Ursprüngliche Art. 18–23 unter dem Titel III., Rekursverfahren, und Art. 26 A
 
 21
 
-Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
+Ursprüngliche Art. 18–23 unter dem Titel III., Rekursverfahren, und Art. 26 Abs. 3 aufgehoben durch Art. 1 Ziff. 9 GrV
+über die Anpassung grossrätlicher Erlasse an das VVG, AGS 1967, 358; neue Art. 18 und 19 eingefügt durch GRB vom
+2. Juni 1978; B vom 31. Oktober 1977, 190; GRP 1978/79, 189
 
 22
+
+Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
+
+23
 
 Ursprüngliche Art. 18–23 unter dem Titel III., Rekursverfahren, und Art. 26 Abs. 3 aufgehoben durch Art. 1 Ziff. 9 GrV
 über die Anpassung grossrätlicher Erlasse an das VVG, AGS 1967, 358; neue Art. 18 und 19 eingefügt durch GRB vom
 2. Juni 1978; B vom 31. Oktober 1977, 190; GRP 1978/79, 189
 
-23
-
-Fassung gemäss GRB vom 28. März 2000; siehe FN zum Titel
-
 24
 
-BR 370.500
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang
+mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5021; am 1. Januar 2007 in Kraft getreten.
 
 25
 
