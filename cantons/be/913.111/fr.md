@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100924/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -127,11 +127,11 @@ Commission cantonale des améliorations foncières
 1 Le président ou la présidente et le vice-président ou la vice-présidente président la Commission des
 
 améliorations foncières en tant qu'autorité de décision.
-2 Les personnes exerçant la présidence ou la vice-présidence doivent disposer d'une formation juridique
+2 Les personnes exerçant la présidence ou la vice-présidence doivent disposer d’une formation juridique
 
-complète les habilitant à exercer la profession d'avocat, d'avocate ou de notaire dans le canton de Berne.
-Les autres membres de la commission sont des experts et expertes en matière agricole, forestière ou de
-génie rural.
+complète les habilitant à être inscrites à un registre cantonal des avocats et des avocates ou au registre
+des notaires du canton de Berne. Les autres membres de la commission sont des experts ou expertes en
+matière agricole, forestière ou de génie rural. [Teneur du 25. 10. 2006]
 3 Outre le président ou la présidente, au moins deux membres ainsi que le ou la secrétaire assistent aux
 
 séances de la commission.
@@ -718,3 +718,6 @@ ROB 99–20; en vigueur dès le 1. 1. 1999
 26.10.2005 O
 ROB 05–129 (II.); O sur l’organisation et les tâches de la Direction des travaux publics, des transports et
 de l’énergie (O d’organisation TTE, OO TTE); en vigueur dès le 1. 1. 2006
+25.10.2006 O
+ROB 06–122; O sur l'adaptation d'ordonnances aux nouvelles législations sur les avocats et les avocates;
+en vigueur dès le 1. 1. 2007

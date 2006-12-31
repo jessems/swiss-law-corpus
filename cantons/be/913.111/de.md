@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100924/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/100936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 Verordnung
 über das Verfahren bei Boden- und Waldverbesserungen (VBWV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 33 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 [BSG 910.1] (KLwG),
-Artikel 17 des Kantonalen Waldgesetzes vom 5. Mai 1997 [BSG 921.11] (KWaG) und Artikel 34 des
-Gesetzes vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen [BSG 913.1]
-(VBWG),
+gestützt auf Artikel 33 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG [BSG 910.1]),
+Artikel 17 des Kantonalen Waldgesetzes vom 5. Mai 1997 (KWaG [BSG 921.11]) und Artikel 34 des
+Gesetzes vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG [BSG
+913.1]),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 1. Allgemeine Bestimmungen
@@ -127,11 +127,11 @@ Kantonale Bodenverbesserungskommission
 1 Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident sitzen der
 
 Bodenverbesserungskommission als Spruchbehörde vor.
-2 Die Personen, welche das Präsidium oder das Vizepräsidium innehaben, müssen über eine
+2 Die Personen, die das Präsidium oder das Vizepräsidium innehaben, müssen über eine abgeschlossene
 
-abgeschlossene juristische Ausbildung verfügen, die zur Erteilung der Berufsausübungsbewilligung als
-Anwältin oder Anwalt beziehungsweise Notarin oder Notar im Kanton Bern berechtigt. Die übrigen
-Mitglieder der Kommission sind land-, forstwirtschaftliche oder kulturtechnische Sachverständige.
+juristische Ausbildung verfügen, die zur Eintragung in ein kantonales Anwaltsregister oder in das
+Notariatsregister des Kantons Bern berechtigt. Die übrigen Mitglieder der Kommission sind
+landwirtschaftliche, forstwirtschaftliche oder kulturtechnische Sachverständige. [Fassung vom 25. 10. 2006]
 3 An den Kommissionssitzungen nehmen neben der oder dem Vorsitzenden mindestens zwei Mitglieder
 
 sowie die Sekretärin oder der Sekretär teil.
@@ -722,3 +722,5 @@ BAG 99–20, in Kraft am 1. 1. 1999
 26.10.2005 V
 über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 05–129 (II.), in
 Kraft am 1. 1. 2006
+25.10.2006 V
+BAG 06–122, in Kraft am 1. 1. 2007
