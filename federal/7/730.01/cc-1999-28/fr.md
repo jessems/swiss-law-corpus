@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordonnance du 7 décembre 1998 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2006-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20060701-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur l’énergie
 730.01
 
 (OEne)
-du 7 décembre 1998 (Etat le 27 juin 2006)
+du 7 décembre 1998 (Etat le 12 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, de la loi du 26 juin 1998 sur l’énergie (loi, LEne)1,
@@ -493,11 +493,11 @@ a.
 11
 12
 
-les émissions de CO2 pour les automobiles et la présence ou non d'un filtre à
+les émissions de CO2 pour les automobiles et la présence ou non d’un filtre à
 particules pour le carburant diesel;
 Abrogé par le ch. I de l’O du 10 nov. 2004, avec effet au 1er janv. 2005
 (RO 2004 4709).
-Nouvelle teneur selon le ch. I de l'O du 9 juin 2006 (RO 2006 2411).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
 
 7
 
@@ -899,7 +899,7 @@ mesures exigées pour la commercialisation des installations, des véhicules et 
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 9 juin 2006 (RO 2006 2411).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
 
 730.01
 
@@ -1066,21 +1066,12 @@ documents nécessaires à cette analyse.
 
 Chapitre 6
 
-Emoluments et disposition pénale
+Dispositions pénales21
 
-Art. 27
+Art. 2722
+Art. 2823
 
-Emoluments
-
-1 Pour les décisions relatives aux mesures liées aux contrôles subséquents (art. 22),
-
-l’office prélève un émolument calculé selon le temps investi et le degré de difficulté
-(100–130 fr./h).21
-2 Les dépenses (frais, photocopies, etc.) sont facturées en sus.
-
-Art. 2822
-
-Disposition pénale
+...24
 
 Conformément à l’art. 28 de la loi, sera puni quiconque aura, intentionnellement ou
 par négligence:
@@ -1088,25 +1079,31 @@ a.
 
 mis en circulation de façon illicite des installations et des appareils (art. 10);
 
-b.23 négligé d’indiquer ou indiqué de façon illicite (art. 11):
+b.25 négligé d’indiquer ou indiqué de façon illicite (art. 11):
 1. pour les installations, les véhicules et les appareils, la consommation
 d’énergie,
 2. pour les automobiles, en sus du ch. 1, les émissions de CO2 et les données concernant le filtre à particules pour le carburant diesel,
 3. pour les appareils mentionnés à l’art. 11, al. 1, let. b à d, en sus du ch. 1,
 les effets qui y sont mentionnés;
-c.24 négligé de remplir l’obligation de marquage (art. 1a);
-d.25 négligé de remplir l’obligation d’information (art. 1b).
+c.26 négligé de remplir l’obligation de marquage (art. 1a);
+d.27 négligé de remplir l’obligation d’information (art. 1b).
 
 21
 22
 23
 24
 25
+26
+27
 
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
+Nouvelle teneur selon le ch. 2 de l'annexe 2 à l'O du 22 nov. 2006 sur les émoluments de
+l'OFEN, en vigueur depuis le 1er janv. 2007 (RS 730.05).
+Abrogé par le ch. 2 de l'annexe 2 à l'O du 22 nov. 2006 sur les émoluments de l'OFEN,
+avec effet au 1er janv. 2007 (RS 730.05).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Nouvelle teneur selon le ch. I de l'O du 9 juin 2006 (RO 2006 2411).
+Abrogé par le ch. 2 de l'annexe 2 à l'O du 22 nov. 2006 sur les émoluments de l'OFEN,
+avec effet au 1er janv. 2007 (RS 730.05).
+Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
 Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4709).
 Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
@@ -1142,12 +1139,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 22 janvier 1992 sur l’énergie26;
+l’ordonnance du 22 janvier 1992 sur l’énergie28;
 
 b.
 
 l’ordonnance du 18 décembre 1995 sur la réduction de la consommation
-spécifique de carburant des automobiles27.
+spécifique de carburant des automobiles29.
 
 Art. 31
 
@@ -1158,8 +1155,8 @@ Entrée en vigueur
 1999.
 2 L’art. 17 entre en vigueur le 1er janvier 2000.
 
-26
-27
+28
+29
 
 16
 
@@ -1170,7 +1167,7 @@ Entrée en vigueur
 
 Ordonnance
 
-Appendice 1.128
+Appendice 1.130
 (art. 7, al. 1, 10, al. 1 à 4, 11, al. 1 et 3, 21a, al. 1, let. c)
 
 Exigences applicables à la commercialisation des chauffe-eau,
@@ -1256,13 +1253,13 @@ admissible
 
 a
 
-28
+30
 
 Pour les capacités intermédiaires, procéder à une interpolation linéaire.
 La contenance réelle ne doit pas être de plus de 5 % inférieure à la capacité
 nominale.
 
-Mis à jour selon le ch. II al. 1 de l'O du 9 juin 2006 (RO 2006 2411).
+Mis à jour selon le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2411).
 
 17
 
@@ -1344,12 +1341,12 @@ e. fait en sorte que les données dignes de protection restent secrètes.
 
 Disposition transitoire
 Les installations et appareils commercialisés avant l’entrée en vigueur de la
-présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie29.
+présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie31.
 L’art. 10, al. 2, ne s’applique pas aux installations et appareils mentionnés au
 ch. 1.1 pour lesquels a été délivrée une admission conforme à l’ordonnance
 du 22 janvier 1992 sur l’énergie.
 
-29
+31
 
 [RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
 
@@ -1359,7 +1356,7 @@ du 22 janvier 1992 sur l’énergie.
 
 Energie
 
-Appendice 1.2 30
+Appendice 1.2 32
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences applicables à la commercialisation des réfrigérateurs,
@@ -1385,7 +1382,7 @@ pas dans le champ d’application du présent appendice.
 Exigences applicables à la mise dans le commerce
 Les conditions de mise dans le commerce correspondent à la directive
 96/57/CE du Parlement européen et du Conseil, du 3 septembre 1996,
-concernant les exigences en matière de rendement énergétique des réfrigérateurs, congélateurs et appareils combinés électriques à usage ménager31.
+concernant les exigences en matière de rendement énergétique des réfrigérateurs, congélateurs et appareils combinés électriques à usage ménager33.
 
 3.
 
@@ -1400,15 +1397,15 @@ a. le nom et l’adresse du producteur ou de son représentant domicilié en
 Suisse;
 b. une description de l’appareil;
 
-30
+32
 
-31
+33
 
 20
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le
 ch. I al. 1 de l’O du 19 nov. 2003 (RO 2003 4747), le ch. II al. 1 de l’O du 10 nov. 2004
-(RO 2004 4709) et le ch. II al. 1 de l'O du 9 juin 2006 (RO 2006 2411).
+(RO 2004 4709) et le ch. II al. 1 de l’O du 9 juin 2006 (RO 2006 2411).
 JO L 236 du 18/09/1996, p. 36
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
 sur les émoluments des publications (RS 172.041.11)
@@ -1462,12 +1459,12 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits32; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits34; et
 b. la directive 94/2/CE de la Commission, du 21 janvier 1994, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des réfrigérateurs,
 
-32
+34
 
 JO L 297 du 13/10/1992, p. 16
 
@@ -1477,7 +1474,7 @@ JO L 297 du 13/10/1992, p. 16
 
 Energie
 
-des congélateurs et des appareils combinés électriques à usage ménager33 dans la version de la directive 2003/66/CE.
+des congélateurs et des appareils combinés électriques à usage ménager35 dans la version de la directive 2003/66/CE.
 7.2
 
 8.
@@ -1489,7 +1486,7 @@ Disposition transitoire
 Les appareils non conformes au présent appendice doivent être retirés du
 marché le 31 décembre 2002 au plus tard.
 
-33
+35
 
 22
 
@@ -1503,9 +1500,9 @@ Mühlebachstr. 54, 8008 Zurich.
 Ordonnance
 
 730.01
-Appendice 2.134
+Appendice 2.136
 
-34
+36
 
 Abrogé par le ch. II al. 1 de l’O du 4 sept. 2002 (RO 2002 3005).
 
@@ -1515,9 +1512,9 @@ Abrogé par le ch. II al. 1 de l’O du 4 sept. 2002 (RO 2002 3005).
 
 Energie
 
-Appendices 2.2 et 2.335
+Appendices 2.2 et 2.337
 
-35
+37
 
 24
 
@@ -1527,7 +1524,7 @@ Abrogés par le ch. II al. 2 de l’O du 7 déc. 2001 (RO 2002 181).
 
 Ordonnance
 
-Appendice 3.136
+Appendice 3.138
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie et
@@ -1559,12 +1556,12 @@ Les indications relatives à la consommation d’énergie, à l’efficacité de
 lavage et à l’effet d’essorage ainsi que le marquage sont conformes à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits37; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits39; et
 b. la directive 95/12/CE de la Commission, du 23 mai 1995, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des machines à
-laver le linge domestiques38, modifiée par la directive 96/89/CE de la
-Commission du 17 décembre 199639.
+laver le linge domestiques40, modifiée par la directive 96/89/CE de la
+Commission du 17 décembre 199641.
 
 2.2
 
@@ -1573,14 +1570,14 @@ veiller à ce que l’étiquette énergétique figure sur les modèles d’expos
 desdits appareils, sur l’emballage et sur les documents de vente (prospectus,
 mode d’emploi, etc.).
 
-36
-
-37
 38
+
 39
+40
+41
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le ch. I
-al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l'O du 9 juin 2006
+al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l’O du 9 juin 2006
 (RO 2006 2411).
 JO L 297 du 13/10/1992, p. 16
 JO L 136 du 21/06/1995, p. 1
@@ -1614,7 +1611,7 @@ marché le 31 décembre 2002 au plus tard.
 
 Ordonnance
 
-Appendice 3.240
+Appendice 3.242
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie des
@@ -1642,11 +1639,11 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits41; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits43; et
 b. la directive 95/13/CE de la Commission, du 23 mai 1995, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des sèche-linge
-électriques à tambour42.
+électriques à tambour44.
 
 2.2
 
@@ -1660,9 +1657,9 @@ mode d’emploi, etc.).
 Procédure d’expertise énergétique
 La consommation d’énergie et d’autres caractéristiques des appareils énumérés au ch. 1 sont mesurées selon la norme européenne EN 61121.
 
-40
-41
 42
+43
+44
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le ch. I
 al. 1 de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4747).
@@ -1692,7 +1689,7 @@ marché le 31 décembre 2002 au plus tard.
 
 Ordonnance
 
-Appendice 3.343
+Appendice 3.345
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie des lampes
@@ -1733,10 +1730,10 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits44; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits46; et
 
-43
-44
+45
+46
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le ch. I
 al. 1 de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4747).
@@ -1761,7 +1758,7 @@ b.
 
 la directive 98/11/CE de la Commission, du 27 janvier 1998, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
-concerne l’indication de la consommation d’énergie des lampes domestiques45.
+concerne l’indication de la consommation d’énergie des lampes domestiques47.
 
 Quiconque met en circulation des lampes domestiques doit veiller à ce que
 l’étiquette énergétique figure sur les modèles d’exposition desdits appareils,
@@ -1777,7 +1774,7 @@ Disposition transitoire
 Les lampes domestiques non conformes au présent appendice devront être
 retirées du marché le 31 décembre 2002 au plus tard.
 
-45
+47
 
 30
 
@@ -1792,7 +1789,7 @@ Mühlebachstr. 54, 8008 Zurich.
 
 Ordonnance
 
-Appendice 3.446
+Appendice 3.448
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie et
@@ -1820,12 +1817,12 @@ Indications et marquage
 Les indications relatives à la consommation d’énergie et aux effets de nettoyage et de séchage ainsi que le marquage sont conformes à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits47; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits49; et
 b. la directive 97/17/CE de la Commission, du 16 avril 1997, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des lave-vaisselle
-domestiques48, modifiée par la directive 1999/9/CE de la Commission
-du 26 février 199949.
+domestiques50, modifiée par la directive 1999/9/CE de la Commission
+du 26 février 199951.
 
 2.2
 
@@ -1833,14 +1830,14 @@ Quiconque met en circulation des lave-vaisselle domestiques doit veiller à ce
 que l’étiquette énergétique figure sur les modèles d’exposition desdits appareils, sur l’emballage et sur les documents de vente (prospectus, mode
 d’emploi, etc.).
 
-46
-
-47
 48
+
 49
+50
+51
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le ch. I
-al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l'O du 9 juin 2006
+al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l’O du 9 juin 2006
 (RO 2006 2411).
 JO L 297 du 13/10/1992, p. 16
 JO L 118 du 07/05/1997, p. 1
@@ -1874,7 +1871,7 @@ marché le 31 décembre 2002 au plus tard.
 
 Ordonnance
 
-Appendice 3.550
+Appendice 3.552
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie et
@@ -1904,11 +1901,11 @@ Les indications relatives à la consommation d’énergie et à l’efficacité 
 lavage ainsi que le marquage sont conformes à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits51; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits53; et
 b. la directive 96/60/CE de la Commission, du 19 septembre 1996, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des machines
-lavantes-séchantes domestiques combinées52.
+lavantes-séchantes domestiques combinées54.
 
 2.2
 
@@ -1917,10 +1914,10 @@ combinées doit veiller à ce que l’étiquette énergétique figure sur les mo
 d’exposition desdits appareils, sur l’emballage et sur les documents de vente
 (prospectus, mode d’emploi, etc.).
 
-50
-
-51
 52
+
+53
+54
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon le
 ch. I al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l’O du 9 juin 2006
@@ -1956,7 +1953,7 @@ marché le 31 décembre 2002 au plus tard.
 
 Ordonnance
 
-Appendice 3.653
+Appendice 3.655
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
 Indications relatives à consommation de carburant et
@@ -2000,10 +1997,10 @@ effectives et de la quote-part ayant une incidence sur le climat.
 2.1.2.1 La quote-part de biocarburant incorporée à ce moment-là dans le mélange
 doit être indiquée conformément aux figures 2 à 4 et 6 à 8. Les émissions de
 CO2 et leur valeur moyenne doivent être indiquées en grammes par kilomètre.
-53
+55
 
 Introduit par le ch. II al. 2 de l’O du 4 sept. 2002 (RO 2002 3005). Nouvelle teneur selon
-le ch. II al. 2 de l'O du 9 juin 2006 (RO 2006 2411).
+le ch. II al. 2 de l’O du 9 juin 2006 (RO 2006 2411).
 
 35
 
@@ -2054,7 +2051,7 @@ mF:
 
 poids à vide du véhicule selon l’art. 7, al. 1, de
 l’ordonnance du 19 juin 1995 concernant les exigences
-techniques requises pour les véhicules routiers (OETV)54
+techniques requises pour les véhicules routiers (OETV)56
 en kg
 
 La réception par type du modèle correspondant est déterminante pour les
@@ -2067,7 +2064,7 @@ versions/variantes de modèles du même type de boîte à vitesses apparaissant
 sur le certificat de type. La densité utilisée pour convertir les litres (diesel,
 essence) ou m3 (gaz naturel CNG) en kilogrammes est de:
 
-54
+56
 
 36
 
@@ -2082,9 +2079,9 @@ Ordonnance
 –
 2.2.3
 
-745 kg/m3 pour l’essence55;
-829 kg/m3 pour le diesel56;
-0,654 kg/m3 pour le gaz naturel CNG57.
+745 kg/m3 pour l’essence57;
+829 kg/m3 pour le diesel58;
+0,654 kg/m3 pour le gaz naturel CNG59.
 
 Les véhicules sont répartis en fonction de leur indice dans l’une des sept
 catégories d’efficacité A, B, C, D, E, F ou G, conformément aux conditions
@@ -2143,9 +2140,9 @@ Le département délimite les catégories d’efficacité énergétique. Il les 
 données. Les nouvelles catégories d’efficacité énergétique sont communiquées par le département d’ici au 31 janvier de l’année suivante. Elles
 entrent en vigueur le 1er juillet.
 
-55
-56
 57
+58
+59
 
 Mesure effectuée en 1998 par le Laboratoire fédéral d’essai des matériaux et de
 recherches pour le compte de l’Office fédéral de l’énergie
@@ -2271,7 +2268,7 @@ La présentation doit être conforme au ch. 6.3.
 
 Procédure d’expertise énergétique
 
-La consommation de carburant et les émissions de CO2 des automobiles sont mesurées conformément à l’art. 97, al. 5 OETV58.
+La consommation de carburant et les émissions de CO2 des automobiles sont mesurées conformément à l’art. 97, al. 5 OETV60.
 
 5
 5.1
@@ -2305,7 +2302,7 @@ première décimale;
 e. émissions de CO2 en grammes par kilomètre;
 f. catégorie d’efficacité énergétique.
 
-58
+60
 
 RS 741.41
 
@@ -3108,7 +3105,7 @@ x g/km (moyenne de tous les modèles neufs: y g/km)».
 
 Energie
 
-Appendice 3.759
+Appendice 3.761
 (art. 7, al. 1 et 2, et 11, al. 1 et 2)
 
 Indications relatives à la consommation d’énergie
@@ -3139,7 +3136,7 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie et le marquage sont indiqués conformément à:
 a. la directive 92/75/CEE du Conseil, du 22 septembre 1992, concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits60, et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits62, et
 b. la directive 2002/40/CE de la Commission, du 8 mai 2002, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des fours électriques à usage domestique
@@ -3151,8 +3148,8 @@ l’étiquette énergétique figure sur les modèles d’exposition desdits appa
 sur l’emballage et sur les documents de vente (prospectus, mode d’emploi,
 etc.).
 
-59
-60
+61
+62
 
 50
 
@@ -3181,7 +3178,7 @@ marché le 30 juin 2004 au plus tard.
 
 Energie
 
-Appendice 3.861
+Appendice 3.863
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
 Indication de la consommation d’énergie des climatiseurs
@@ -3210,9 +3207,9 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément :
 a. à la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits62, et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits64, et
 b. à la directive 2002/31/CE de la Commission du 22 mars 2002 sur
-l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation63.
+l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation65.
 
 2.2
 
@@ -3227,13 +3224,13 @@ Procédure d’expertise énergétique
 La consommation d’énergie et les autres propriétés des appareils mentionnés au
 ch. 1 sont mesurées conformément à la norme européenne NE 14511.
 
-61
-62
 63
+64
+65
 
 52
 
-Introduit par le ch. II al. 3 de l'O du 9 juin 2006 (RO 2006 2411).
+Introduit par le ch. II al. 3 de l’O du 9 juin 2006 (RO 2006 2411).
 JOCE L 297 du 13.10.1992, p. 16
 JOCE. L 86 du 3.04.2002, p. 26
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
@@ -3259,7 +3256,7 @@ retirés du marché d’ici au 31 décembre 2006.
 
 Energie
 
-Appendice 464
+Appendice 466
 (art. 1c)
 
 Exigences concernant la comptabilité électrique et
@@ -3303,7 +3300,7 @@ Agents énergétiques non vérifiables
 a
 b
 
-64
+66
 
 54
 
@@ -3361,7 +3358,7 @@ Le marquage à l’intention des consommateurs finaux est effectué au moins
 une fois par année civile, sur la facture d’électricité qui leur est envoyée ou
 en annexe. Des publications supplémentaires sont autorisées.
 
-2.265
+2.267
 
 Les entreprises soumises à l’obligation de marquage sont tenues d’informer
 les consommateurs finaux même lorsque la facture d’électricité est fournie
@@ -3383,7 +3380,7 @@ d’autres informations telles que les produits électriques livrés à certaine
 catégories de clients (exemple: figure 3), pour autant que le tableau reste
 compréhensible et lisible.
 
-65
+67
 
 RO 2005 4421
 
