@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "175.1"
 title: "Loi de procédure et de juridiction administrative et constitutionnelle"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/49780/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/49781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9408"
 format: "pdf"
 ---
@@ -37,10 +37,9 @@ Décision
 Art. 2 1 Sont considérées comme des décisions au sens de l'article premier,
 les mesures prises par les autorités dans des cas d'espèce, fondées sur le
 droit public fédéral, intercantonal, cantonal et communal et ayant pour objet :
-a) de créer, de modifier ou d'annuler des droits ou des obligations;
-b) de constater l'existence, l'inexistence ou l'étendue de droits ou
-d'obligations;
-c) de rejeter ou de déclarer irrecevables des demandes tendant à créer,
+de créer, de modifier ou d'annuler des droits ou des obligations;
+de constater l'existence, l'inexistence ou l'étendue de droits ou d'obligations;
+de rejeter ou de déclarer irrecevables des demandes tendant à créer,
 modifier, annuler ou constater des droits ou obligations.
 2
 
@@ -51,6 +50,7 @@ matière de revision et d'interprétation et les décisions en matière d'exécu
 1
 
 175.1
+
 3
 
 Lorsqu'une autorité refuse sans raison de statuer ou tarde à se prononcer,
@@ -96,6 +96,7 @@ Art. 5 1 La juridiction constitutionnelle ressortit à la Cour constitutionnelle
 
 Elle s'exerce en outre sous la forme du contrôle préalable prévu à l'article
 71.
+
 Inapplicabilité
 
 Art. 6 Le présent Code n'est pas applicable :
@@ -165,16 +166,19 @@ procédure.
 3
 
 175.1
+
 3
 
 L'autorité donne connaissance à l'appelé en cause des allégués et
 conclusions des parties et lui impartit un délai pour se déterminer à leur sujet
 et faire valoir ses propres moyens. De même, les parties sont invitées à se
 prononcer sur les allégués et conclusions de l'appelé en cause.
+
 4
 
 La décision est opposable à l'appelé en cause, que celui-ci ait pris part ou
 non à la procédure, le cas échéant avec suite de frais et dépens.
+
 Jonction
 
 Art. 12 L'autorité peut, d'office ou sur requête, joindre en une même
@@ -216,6 +220,7 @@ mandataire doit avoir le plein exercice des droits civils.
 
 L'autorité peut exiger du mandataire qu'il justifie de ses pouvoirs par une
 procuration écrite.
+
 3
 
 Tant que la partie ne révoque pas la procuration, l'autorité adresse ses
@@ -240,7 +245,6 @@ administrative.23)
 Les collectivités et autres personnes publiques peuvent aussi se faire
 représenter et assister par des membres de leurs autorités ou organes, voire
 par un fonctionnaire dûment mandaté.
-
 Droit à
 l'assistance
 judiciaire
@@ -293,8 +297,8 @@ l'égard de la partie adverse, de tiers ou d'autorités sont interdits et partan
 2
 
 L'autorité peut infliger au contrevenant une réprimande ou une amende
-disciplinaire jusqu'à 200 francs. Ce montant peut être doublé dans les cas
-graves ou en cas de récidive.
+disciplinaire jusqu'à 1 000 francs.26)
+
 CHAPITRE III : Principes de l'activité administrative
 Légalité
 
@@ -358,7 +362,6 @@ se rendre compte immédiatement de leur inexactitude ou de celle de ses
 propres déductions et s'est fondé sur elles pour prendre des dispositions qu'il
 ne saurait modifier sans subir un préjudice important, et que la législation n'a
 pas changé dans l'intervalle.
-
 3
 
 Si l'intérêt public s'oppose à la solution énoncée à l'alinéa 2, une réparation
@@ -371,7 +374,6 @@ peut sortir ses effets à une date antérieure à celle de son émission.
 
 Le contrôle de la validité des prescriptions légales visées à l'alinéa 1 est
 réservé.
-
 Diligence
 
 Art. 28 L'autorité examine et règle les affaires avec soin et célérité. Elle
@@ -404,7 +406,6 @@ Art. 31 1 L'autorité examine d'office si elle est compétente.
 
 Si elle décline sa compétence, elle transmet sans retard l'affaire à l'autorité
 compétente et en avise les parties. L'article 45, alinéa 2, est réservé.
-
 3
 
 L'autorité qui tient sa compétence pour douteuse procède sans retard à un
@@ -421,6 +422,7 @@ L'autorité qui se tient pour incompétente prend une décision d'irrecevabilit�
 si une partie prétend qu'elle est compétente. La décision relative à la
 compétence est sujette à recours (art. 119) selon les voies de droit prescrites
 aux articles 33 à 37.
+
 Conflits entre
 autorités
 administratives
@@ -454,6 +456,7 @@ défaut d'entente, la Cour constitutionnelle statue.
 Les conflits de compétence entre le Gouvernement statuant en première
 instance ou sur recours et la Cour administrative sont tranchés par la Cour
 constitutionnelle.
+
 Conflits avec la
 justice civile ou
 pénale
@@ -465,6 +468,7 @@ constitutionnelle.
 8
 
 175.1
+
 2
 
 Lorsqu'un tel conflit se produit avec une autorité administrative inférieure ou
@@ -472,7 +476,6 @@ avec une instance inférieure de la juridiction administrative, l'affaire est
 transmise pour décision, le cas échéant jusqu'au Gouvernement,
 respectivement à la Cour administrative. Si le conflit subsiste, la Cour
 constitutionnelle statue.
-
 Conflits relatifs à
 la compétence
 de la Cour
@@ -495,36 +498,46 @@ Motifs
 
 Art. 39 1 Sur sa requête ou celle d'une partie, une personne appelée à
 préparer ou à rendre une décision doit être récusée :
-a) si l'une des qualités légales pour exercer son activité lui fait défaut;
-b) si elle a un intérêt personnel dans l'affaire;
-c) si elle est parente d'une partie en ligne directe, ou jusqu'au quatrième
+a)
+si l'une des qualités légales pour exercer son activité lui fait défaut;
+b)
+si elle a un intérêt personnel dans l'affaire;
+c)25) si elle est parente d'une partie en ligne directe, ou jusqu'au quatrième
 degré inclusivement en ligne collatérale, ou lui est alliée en ligne directe,
-ou jusqu'au troisième degré inclusivement en ligne collatérale, ou si elle lui
-est unie par mariage, fiançailles, adoption ou par des liens nourriciers;
-d) si elle représente ou assiste une partie ou a agi dans la même affaire pour
-une partie;
-e) si elle a été entendue comme témoin ou comme expert dans l'affaire;
-f) si l'un de ses parents ou alliés en ligne directe, ou jusqu'au second degré
-inclusivement en ligne collatérale, a figuré dans l'affaire comme
+ou jusqu'au troisième degré inclusivement en ligne collatérale, ou si elle
+lui est liée par mariage, partenariat enregistré, fiançailles, adoption ou
+par des liens nourriciers;
+d)
+si elle représente ou assiste une partie ou a agi dans la même affaire
+pour une partie;
+e)
+si elle a été entendue comme témoin ou comme expert dans l'affaire;
+f)
+si l'un de ses parents ou alliés en ligne directe, ou jusqu'au second
+degré inclusivement en ligne collatérale, a figuré dans l'affaire comme
 mandataire ou représentant légal, ou s'il y intervient comme tel;
-g) si elle-même ou l'un de ses parents en ligne directe, ou jusqu'au second
+g)
+si elle-même ou l'un de ses parents en ligne directe, ou jusqu'au second
 degré inclusivement en ligne collatérale, est en procès civil, pénal ou
 administratif avec l'une des parties;
-h) s'il existe des circonstances de nature à faire suspecter son impartialité.
+h)
+s'il existe des circonstances de nature à faire suspecter son impartialité.
 2
 
-La dissolution du mariage ne fait point cesser le motif de récusation pour
-cause d'alliance.
+La dissolution du mariage ou du partenariat enregistré ne fait point cesser le
+motif de récusation pour cause d'alliance.25)
 
 9
 
 175.1
+
 3
 
 Les membres du Gouvernement ou d'un exécutif communal n'ont pas à se
 récuser dans les affaires non contentieuses concernant des personnes
 morales et autres organismes à l'administration desquels ils appartiennent en
 leur qualité officielle.
+
 4
 
 Les prescriptions relatives à l'instruction et au jugement d'un recours ou
@@ -541,13 +554,13 @@ parties peuvent encore exercer leur droit de récusation.
 Les parties qui entendent user d'un tel droit sont tenues d'en faire la
 demande motivée à l'autorité compétente, dès que le cas de récusation s'est
 produit ou qu'elles en ont eu connaissance.
+
 3
 
 Les parties qui ont tardé à présenter leur demande peuvent être tenues de
 payer les frais qui en sont résultés, si elles étaient de mauvaise foi ou ont
 commis une négligence grave. Demeurent réservées les dispositions relatives
 à la responsabilité des agents de l'Etat.
-
 4
 
 La personne dont la récusation est demandée est entendue par l'autorité
@@ -619,7 +632,6 @@ des obligations6) (art. 76 et 77) s'appliquent par analogie.
 
 Lorsque le délai échoit un samedi, un dimanche ou un autre jour légalement
 férié, son terme est reporté au premier jour ouvrable qui suit.
-
 Observation
 
 Art. 45 1 Le délai est réputé observé lorsque l'écrit est remis à l'autorité ou, à
@@ -639,7 +651,6 @@ incompétente.
 Lorsque l'autorité mentionne par erreur un délai plus long que le délai légal,
 la partie ne subit aucun préjudice si elle a observé de bonne foi le délai
 indiqué.
-
 Inobservation
 
 Art. 46
@@ -655,12 +666,10 @@ Art. 47 1 Le délai légal ne peut être abrégé ou prolongé que si la loi le 
 
 Le délai imparti par l'autorité peut être prolongé pour des motifs suffisants, si
 la partie en fait la demande motivée avant l'expiration.
-
 3
 
 En cas de prolongation, le nouveau délai court à partir du premier jour qui
 suit l'expiration du précédent délai.
-
 Restitution
 
 Art. 48 1 Le délai peut être restitué lorsque la partie ou son mandataire fait
@@ -673,6 +682,7 @@ La demande motivée de restitution doit être présentée dans les dix jours à
 compter de celui où l'empêchement a cessé. Dans ce même délai, le
 requérant doit accomplir l'acte omis. Sur requête, un délai supplémentaire lui
 est accordé pour compléter sa demande, si des motifs suffisants le justifient.
+
 CHAPITRE IV : Déroulement et formes de la procédure
 Début de la
 procédure
@@ -694,6 +704,7 @@ Art. 50 1 L'autorité appelée à prendre une décision instruit en principe ell
 12
 
 175.1
+
 2
 
 Les autorités collégiales peuvent confier cette tâche à l'un de leurs
@@ -701,7 +712,6 @@ membres. Au besoin, elles peuvent en charger un service subordonné ou un
 fonctionnaire; les autres autorités administratives ont également cette faculté.
 L'organe ainsi désigné dirige la procédure jusqu'à la délibération. L'article 139
 est réservé.
-
 3
 
 Dans des cas spéciaux, le Gouvernement et les chefs de département
@@ -724,7 +734,6 @@ mesures prises; celles-ci lui sont imputées.
 
 La décision peut faire séparément l'objet d'un recours conformément à
 l'article 119.
-
 4
 
 Pour le surplus, les articles 327 et suivants du Code de procédure civile
@@ -815,6 +824,7 @@ la poste, si nécessaire sous pli recommandé.
 14
 
 175.1
+
 2
 
 Les communications peuvent être publiées dans le Journal officiel ou dans
@@ -868,10 +878,12 @@ pièces utiles en leur possession.
 15
 
 175.1
+
 2
 
 Les tiers sont dispensés de cette obligation lorsque les pièces se rapportent
 à des faits sur lesquels il pourraient refuser de témoigner.
+
 Entraide
 administrative
 
@@ -909,6 +921,7 @@ critères énoncés à l'alinéa 2 sont applicables. Les prescriptions spéciale
 réservées. L'instance civile ou pénale à laquelle la production de pièces ou
 d'informations a été refusée peut recourir contre cette décision selon les voies
 de la juridiction administrative.
+
 6
 
 Sous réserve de prescriptions spéciales, le Département de la Justice7)
@@ -1004,6 +1017,7 @@ gêne, sans motif légitime, l'administration des preuves.
 
 Sont également réservées les dispositions du Code de procédure civile
 relatives à la réparation du préjudice causé de ce fait à une partie.
+
 Libre
 appréciation des
 preuves
@@ -1013,6 +1027,7 @@ Art. 68 1 L'autorité apprécie les preuves selon sa libre conviction.
 
 Elle se détermine aussi sur la valeur probante des faits avoués ou non
 contestés par les parties.
+
 Droit subsidiaire
 
 Art. 69 Pour le surplus, les dispositions du Code de procédure civile sont
@@ -1034,7 +1049,6 @@ légales susceptibles d'être appliquées au cas d'espèce.
 Elle n'est pas liée par les normes contraires au droit fédéral, ainsi qu'à la
 Constitution cantonale ou à d'autres actes législatifs cantonaux de rang
 supérieur.
-
 3
 
 Toutefois, les autorités administratives inférieures ne peuvent, sur leur
@@ -1044,6 +1058,7 @@ sont manifestement irrégulières.
 18
 
 175.1
+
 4
 
 L'autorité prend si possible l'avis de l'instance qui a édicté la norme
@@ -1064,7 +1079,6 @@ soit prise.
 
 Sauf prescription légale contraire, elles ne peuvent prétendre à une audition
 verbale.
-
 3
 
 Une conversation informelle ou par téléphone ne satisfait pas aux exigences
@@ -1096,16 +1110,19 @@ paraissent décisifs.
 19
 
 175.1
+
 3
 
 Si l'administration de preuves entraîne des frais relativement élevés,
 l'autorité peut la subordonner à la condition que la partie avance dans le délai
 qui lui est imparti les frais pouvant être exigés d'elle. L'article 232, alinéa 1,
 est réservé.
+
 4
 
 L'autorité invite au besoin les parties à préciser, rectifier ou compléter leurs
 moyens.
+
 Participation à
 l'administration
 des preuves
@@ -1122,6 +1139,7 @@ En ce cas, l'article 81 s'applique.
 
 Lorsque l'urgence ou la nature de l'affaire l'exige, la visite des lieux peut se
 faire en l'absence des parties.
+
 4
 
 Avant de remettre leur mission aux experts, l'autorité peut accorder aux
@@ -1159,6 +1177,7 @@ dossier qui paraissent pertinentes pour le règlement de l'affaire.
 20
 
 175.1
+
 2
 
 L'autorité établit un bordereau complet des pièces du dossier.
@@ -1168,12 +1187,10 @@ L'autorité établit un bordereau complet des pièces du dossier.
 La consultation a lieu au siège de l'autorité appelée à statuer ou à celui
 d'une autorité désignée par elle. Des exceptions peuvent être consenties à
 cette règle.
-
 4
 
 L'autorité appelée à statuer peut percevoir un émolument pour la
 consultation des pièces d'une affaire liquidée.
-
 Exceptions
 
 Art. 80 1 L'autorité ne peut refuser la consultation des pièces du dossier que
@@ -1212,7 +1229,6 @@ cette violation.
 
 La réparation incombe à la collectivité publique dont l'organe a violé le droit
 d'être entendu.
-
 CHAPITRE VIII : Décision
 Examen des
 conditions de
@@ -1242,6 +1258,7 @@ sur le fond.
 Si une requête ne satisfait pas aux exigences légales de forme et que ce
 vice est remédiable, l'autorité invite le requérant à corriger les irrégularités
 commises dans un délai raisonnable.
+
 Examen du fond
 
 Art. 84 Statuant sur le fond, l'autorité examine les conditions de la régularité
@@ -1253,11 +1270,6 @@ Contenu de la
 décision
 
 Art. 85 La décision comporte les indications suivantes :
-
-Motivation et
-indication des
-voies de droit
-
 a) la désignation de l'autorité qui a statué; s'il s'agit d'un jugement, le nom
 des juges qui l'ont rendu;
 b) le nom des parties et de leurs représentants;
@@ -1266,6 +1278,11 @@ d) le dispositif, avec le montant des frais de procédure et des dépens;
 e) les délais et voies de droit;
 f) la date de la décision;
 g) la signature.
+
+Motivation et
+indication des
+voies de droit
+
 Art. 86 1 La décision est motivée de façon suffisante en fait et en droit.
 2
 
@@ -1276,6 +1293,7 @@ parties.
 
 L'autorité peut renoncer à ces exigences si elle fait entièrement droit aux
 conclusions des parties et si aucune d'elles ne réclame de motivation.
+
 Notification
 
 Art. 87 1 L'autorité notifie sa décision aux parties par écrit, si nécessaire sous
@@ -1284,13 +1302,13 @@ pli recommandé ou par un agent public ou d'une autre manière.
 22
 
 175.1
+
 2
 
 Si la nature de l'affaire ou les circonstances l'exigent, la décision est notifiée
 verbalement. Elle est confirmée par écrit, si une partie le requiert dans les
 cinq jours; en ce cas, le délai pour utiliser une voie de droit ne commence à
 courir qu'à partir de la confirmation écrite.
-
 3
 
 Même si l'autorité les notifie sous forme de lettre, les décisions doivent être
@@ -1305,7 +1323,6 @@ faire par publication dans le Journal officiel ou dans un autre organe officiel.
 Cette forme de notification est également autorisée lorsque l'affaire met en
 cause un grand nombre de parties. En ce cas, une notification personnelle
 sera toutefois adressée à celles qui ont pris part à la procédure.
-
 Notification
 irrégulière
 
@@ -1339,6 +1356,7 @@ décision modifiée ou révoquée.
 
 La partie qui n'obtient pas réparation devant l'autorité administrative peut
 faire valoir ses droits par la voie de l'action de droit administratif.
+
 23
 
 175.1
@@ -1355,6 +1373,7 @@ des faits ou des moyens de preuve importants qu'il ne connaissait pas lors de
 la première décision, ou dont il ne pouvait se prévaloir à cette époque, ou si
 les circonstances se sont modifiées dans une mesure notable depuis la
 première décision.
+
 3
 
 Procédure de
@@ -1373,6 +1392,7 @@ y a un intérêt digne de protection.
 
 Aucun désavantage ne peut résulter pour la partie du fait qu'elle a agi en se
 fondant de bonne foi sur une décision de constatation.
+
 Dénonciation
 
 Art. 93 1 Chacun peut dénoncer en tout temps à l'autorité hiérarchique
@@ -1448,7 +1468,6 @@ L'opposition est motivée et comporte les éventuelles offres de preuve.
 
 Pour le surplus, les dispositions relatives à la présentation des recours sont
 applicables par analogie (art. 126 à 131 et 135).
-
 Effet suspensif
 
 Art. 99 1 L'opposition a effet suspensif.
@@ -1456,18 +1475,21 @@ Art. 99 1 L'opposition a effet suspensif.
 25
 
 175.1
+
 2
 
 Sauf si elle porte sur une prestation pécuniaire, la décision peut prévoir
 qu'une opposition éventuelle n'aura pas d'effet suspensif. L'autorité de
 recours compétente pour connaître le fond, ou son président s'il s'agit d'un
 collège, peut le restituer sur demande. Elle statue sans délai.
+
 3
 
 Si l'effet suspensif est arbitrairement retiré ou la demande de restitution
 arbitrairement rejetée ou tardivement admise, la collectivité, l'établissement ou
 la personne au nom desquels l'autorité a statué répond du préjudice qui en
 résulte.
+
 Intérêt de tiers
 
 Art. 100 Si, en procédure d'opposition, l'annulation ou la modification d'une
@@ -1490,7 +1512,6 @@ du rang le plus élevé dans le service.
 Si la décision attaquée émane d'un collège, la nouvelle décision est prise
 par celui-ci sur la base d'une proposition élaborée par l'un de ses membres
 qui n'a pas participé à l'instruction de l'affaire en première instance.
-
 Délai pour
 statuer
 
@@ -1566,7 +1587,6 @@ mesures qu'elles pourraient prendre leur paraissent douteuses.
 
 Les autorités d'exécution disposent au besoin de la police communale et
 cantonale.
-
 6
 
 Caractère
@@ -1600,20 +1620,28 @@ dès qu'elles sont passées en force.
 
 Les dispositions du concordat sur l'entraide judiciaire pour l'exécution des
 prétentions de droit public sont réservées.
+
 Autres moyens
 de contrainte
 
 Art. 111 1 Pour exécuter d'autres décisions, l'autorité recourt aux mesures
 suivantes :
-a) l'exécution, aux frais de l'obligé, par l'autorité ou par un tiers mandaté par
-elle; ces frais sont fixés par une décision spéciale;
-b) l'exécution directe contre la personne de l'obligé ou ses biens;
-c) la privation d'avantages administratifs et autres contraintes ou sanctions
+a)
+b)
+c)
+d)
+e)26)
+
+l'exécution, aux frais de l'obligé, par l'autorité ou par un tiers mandaté
+par elle; ces frais sont fixés par une décision spéciale;
+l'exécution directe contre la personne de l'obligé ou ses biens;
+la privation d'avantages administratifs et autres contraintes ou sanctions
 administratives prévues par la loi;
-d) la poursuite pénale, dans la mesure où une loi spéciale le prévoit;
-e) si aucune autre disposition pénale n'est applicable, la poursuite pénale
-pour insoumission à une décision signifiée sous la menace des peines
-d'arrêts ou d'amende prévues à l'article 292 du Code pénal suisse9).
+la poursuite pénale, dans la mesure où une loi spéciale le prévoit;
+si aucune autre disposition pénale n'est applicable, la poursuite pénale
+pour insoumission à une décision signifiée sous la menace d'une peine
+d'amende prévue à l'article 292 du Code pénal suisse9).
+
 2
 
 Avant de recourir à un moyen de contrainte, l'autorité en menace l'obligé et
@@ -1680,7 +1708,6 @@ instances ordinaires de la juridiction administrative.
 
 Le recours administratif est le recours ouvert auprès des instances spéciales
 de la juridiction administrative.
-
 Objet
 
 Art. 118 Peuvent être l'objet d'un recours :
@@ -1726,18 +1753,16 @@ Qualité pour
 recourir
 
 Art. 120 A qualité pour recourir :
+a) quiconque est atteint par la décision attaquée et a un intérêt digne de
+protection à ce qu'elle soit annulée ou modifiée;
+b) toute autre personne, organisation ou autorité lorsque la loi ou le décret le
+prévoit.
 
 Délais
 
 Art. 121 1 Le recours est déposé dans les trente jours, ou, s'il s'agit d'une
 décision incidente ou d'exécution, dans les dix jours dès la notification de la
 décision.
-
-a) quiconque est atteint par la décision attaquée et a un intérêt digne de
-protection à ce qu'elle soit annulée ou modifiée;
-b) toute autre personne, organisation ou autorité lorsque la loi ou le décret le
-prévoit.
-
 2
 
 Les délais spéciaux prévus par le droit cantonal et par le droit fédéral sont
@@ -1774,7 +1799,6 @@ indiqués à l'article 122, lettres a et b, ainsi que l'inopportunité.
 L'inopportunité ne peut être invoquée lorsqu'il s'agit d'affaires entrant dans la
 sphère de l'autonomie des communes et d'autres collectivités ou
 établissements de droit public.
-
 Motifs de recours
 en matière
 d'exécution
@@ -1794,7 +1818,6 @@ tarde à se prononcer.
 
 Si l'autorité saisie admet le recours, elle renvoie l'affaire à l'autorité de
 décision en lui donnant des instructions impératives.
-
 3
 
 Mémoire de
@@ -1933,7 +1956,6 @@ déroulent à huis clos s'il s'agit d'affaires fiscales. Ces instances peuvent e
 outre, dans chaque cas particulier ou dans un domaine déterminé, prononcer
 le huis clos si un intérêt public ou privé important l'exige. Cette mesure ne
 touche ni les parties, ni leurs mandataires.2)
-
 Experts
 
 Art. 137 Si la nature de l'affaire le requiert, l'autorité de recours peut faire appel
@@ -1971,13 +1993,13 @@ statuant en première instance, sur opposition ou sur recours.
 Si cette personne est membre d'une autorité administrative collégiale, elle a
 cependant voix consultative lors de la délibération de l'affaire par cette
 autorité; elle se retire lors du vote.
+
 3
 
 Les recours adressés au Gouvernement sont instruits par le Service
 juridique du Département de la Justice ou, lorsque la décision attaquée
 émane de ce département, par un autre organe désigné par le
 Gouvernement.
-
 Retrait du
 recours
 
@@ -2028,7 +2050,6 @@ Sont réservées les dispositions contraires du droit cantonal et fédéral.
 
 Dans le recours administratif, le pouvoir de décision de l'autorité de recours
 est défini conformément à l'article 104.
-
 Décision
 
 Art. 144 1 Dans la mesure où elle admet le recours, l'autorité annule la
@@ -2081,6 +2102,7 @@ déterminer à leur sujet.
 Si le demandeur ouvre action sans avoir procédé conformément à l'alinéa 1,
 ou si le défendeur ne se détermine pas en temps utile, l'autorité pourra en
 tenir compte dans la fixation des frais.
+
 35
 
 175.1
@@ -2237,12 +2259,13 @@ contre :
 a)
 b)
 c)12)
+
 d)
+
 e)
 f)
 g)
 h)
-
 Irrecevabilité
 selon la nature
 des décisions
@@ -2277,6 +2300,7 @@ c) les décisions sur la révocation ou la modification de décisions contre
 lesquelles le recours de droit administratif n'est pas ouvert, sauf les
 décisions sur la modification ou la révocation de décisions attributives
 d'avantages;
+
 38
 
 175.1
@@ -2378,6 +2402,7 @@ prescriptions légales spéciales, statuent sur recours administratif.
 
 Sont également réservés les cas dans lesquels les parties peuvent, suivant
 prescriptions légales spéciales, déférer leurs litiges à une juridiction arbitrale.
+
 3
 
 Les instances visées aux alinéas 1 et 2 se prononcent, sauf prescriptions
@@ -2547,7 +2572,6 @@ mise en vigueur, ni, le cas échéant, soumise au vote populaire. Si une
 nouvelle lecture est décidée, la loi est considérée comme rapportée et la
 procédure législative est reprise en l'état. Dans le cas contraire, l'alinéa 1
 s'applique.
-
 CHAPITRE II : Le contrôle de la validité des décrets et des autres actes
 législatifs
 Principe
@@ -2600,7 +2624,6 @@ dès leur publication selon la voie officielle prescrite.
 
 Si l'acte en cause est soumis à l'approbation d'une autorité supérieure, le
 délai ne court pas avant l'octroi de cette approbation.
-
 Procédure
 
 Art. 195 Les articles 180 à 184 et 186 sont applicables par analogie.
@@ -2781,12 +2804,10 @@ une demande manifestement irrecevable ou manifestement mal fondée.
 Sinon, la requête est communiquée à la partie adverse qui est invitée à y
 répondre dans un délai suffisant et à produire son dossier. Un échange
 ultérieur d'écritures ou des débats n'ont lieu qu'exceptionnellement.
-
 5
 
 Si la recevabilité de la requête dépend de la constatation de faits contestés,
 l'autorité ordonne la procédure probatoire nécessaire.
-
 Décision
 
 Art. 212 1 Lorsque l'autorité admet le motif de revision allégué, elle annule la
@@ -2860,7 +2881,6 @@ juridiction administrative.
 D'autres parties peuvent également être tenues de fournir une avance
 destinée à couvrir les frais relatifs à l'administration des preuves qu'elles
 demandent.
-
 3
 
 L'autorité peut renoncer à exiger l'avance de frais si des circonstances
@@ -2875,7 +2895,6 @@ particulières le justifient.
 Si l'avance n'est pas effectuée dans le délai imparti, l'autorité n'entre pas en
 matière sur le recours ou l'action; elle peut renoncer à effectuer l'acte
 d'instruction pour lequel l'avance était demandée.
-
 Frais dans les
 procédures
 administratives
@@ -2883,31 +2902,27 @@ de première
 instance et
 d'opposition
 
-Art. 218 1 Les frais de procédure sont supportés par celui qui requiert un acte
-administratif pour s'assurer un service ou un avantage, ou le provoque par
-son attitude.
-
 Frais dans
 les autres
 procédures
 
-Art. 219 1 En cas de recours ou d'action de droit administratif, les frais de
-procédure sont mis, en règle générale, à charge de la partie qui succombe.
-L'article 223 est réservé.
-
+Art. 218 1 Les frais de procédure sont supportés par celui qui requiert un acte
+administratif pour s'assurer un service ou un avantage, ou le provoque par
+son attitude.
 2
 
 Des frais de procédure ne sont mis à la charge de l'opposant que s'il a violé
 des règles de procédure, ou si son opposition a un caractère téméraire ou
 abusif.
-
+Art. 219 1 En cas de recours ou d'action de droit administratif, les frais de
+procédure sont mis, en règle générale, à charge de la partie qui succombe.
+L'article 223 est réservé.
 2
 
 Lorsque la partie qui succombe pouvait de bonne foi se croire fondée à
 recourir, à interjeter action ou à prendre des conclusions dans une procédure,
 l'autorité peut, selon les circonstances, l'exempter du paiement des frais ou
 les réduire.
-
 3
 
 Des frais de procédure ne peuvent être mis à charge de la partie qui obtient
@@ -2934,7 +2949,6 @@ entièrement satisfaction.
 
 Cette répartition s'opère après déduction des frais occasionnés par les
 collectivités et organismes exemptés conformément à l'article 223.
-
 3
 
 En règle générale, les parties qui ont procédé conjointement en qualité de
@@ -2953,6 +2967,7 @@ l'autorité peut exiger le remboursement de ses débours.
 
 La même règle peut être appliquée au cas où l'assujetti renonce après coup
 à la prestation obtenue.
+
 Remise
 
 Art. 222 1 Les frais de procédure peuvent, sur demande, être remis
@@ -3023,7 +3038,6 @@ Lorsque la partie qui succombe pouvait de bonne foi se croire fondée à
 recourir, à interjeter action ou à prendre des conclusions dans une procédure,
 l'autorité peut, selon les circonstances, compenser les dépens totalement ou
 partiellement.
-
 3
 
 Les alinéas 1 et 2 s'appliquent à la procédure de revision.
@@ -3080,6 +3094,7 @@ sauf en matière de contentieux électoral.
 
 Des frais de procédure peuvent toutefois être mis à la charge de l'auteur
 d'un procès téméraire ou abusif.
+
 Frais et dépens
 de la personne
 admise au
@@ -3103,6 +3118,7 @@ Dans la mesure où les frais et dépens de la partie admise au bénéfice de
 l'assistance judiciaire sont mis à la charge de la partie adverse, les frais sont
 perçus par l'autorité et les dépens encaissés, sous réserve d'éventuel
 règlement interne avec son client, par le mandataire d'office.
+
 4
 
 Dans la mesure où la partie adverse n'est pas condamnée aux frais et
@@ -3136,13 +3152,13 @@ frais de procédure et des dépens dus par les parties.
 52
 
 175.1
+
 2
 
 Si seule cette partie de la décision ou du jugement est contestée, elle peut
 être attaquée séparément auprès de l'autorité de recours compétente sur le
 fond. La même voie s'applique aux décisions fixant les frais et dépens
 lorsqu'une procédure devient sans objet (art. 221 et 228).
-
 Renvoi
 
 Art. 235 1 Pour le surplus, les dispositions de la loi sur les émoluments et
@@ -3208,6 +3224,7 @@ Les délais institués par le présent Code s'appliquent aux procédures visées
 au présent article, sous réserve de délais plus longs prévus par le droit
 bernois. Ils sont computés à partir de la date à laquelle ils auraient commencé
 à courir selon le droit bernois.
+
 6
 
 Pour les oppositions (réclamations) et recours dont le délai est échu avant la
@@ -3224,12 +3241,14 @@ et pourvoient au règlement des procédures administratives pendantes; elles
 appliquent le droit bernois dans la mesure où les oppositions (réclamations)
 ou recours invoquent la violation du droit de procédure bernois par les
 autorités bernoises.
+
 8
 
 Les règles posées à l'alinéa 7 s'appliquent aux procédures concernant les
 oppositions (réclamations) ou recours formés contre des décisions ou
 jugements des autorités bernoises non en force à la date indiquée à l'alinéa 1,
 et déposés après cette date devant les autorités jurassiennes.
+
 9
 
 Des avances, sûretés et frais ne peuvent être réclamés par les autorités
@@ -3257,7 +3276,6 @@ Les dossiers concernant des procédures administratives contentieuses sont
 remis, sauf instructions contraires du président de la Cour administrative, au
 greffe du Tribunal cantonal qui les fait parvenir aux instances compétentes,
 selon le droit jurassien, avec indication de la date de réception.
-
 3
 
 Lorsque la correspondance entre autorités bernoises et autorités jurassiennes
@@ -3288,25 +3306,30 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-55
-
-175.1
 1)
+2)
+
+3)
+4)
+5)
+6)
 
 RSJU 101
 Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000 modifiant les actes législatifs
 liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001. Les termes "juge
 administratif de district" ont été remplacés par ceux de "juge administratif" dans toute la
 présente loi
-3)
 RSJU 471.1
-4)
 RSJU 271.1
-5)
 RSJU 188.11
-6)
 RS 220
+
+55
+
+175.1
+
 7)
+
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
 172.111). Il a été tenu compte de cette modification dans tout le présent Code.
@@ -3353,7 +3376,13 @@ Nouvelle teneur selon l'art. 44 de la loi du 3 septembre 2003 concernant la prof
 d'avocat (RSJU 188.11), en vigueur depuis le 1er janvier 2004
 24)
 Abrogée par le ch. l de la loi du 3 septembre 2003, en vigueur depuis le 1er janvier 2004
-2)
+25)
+Nouvelle teneur selon le ch. Vlll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+26)
+Nouvelle teneur selon le ch. lV de la loi du 22 novembre 2006 modifiant les actes législatifs
+liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
 
 56
 
@@ -3361,6 +3390,7 @@ Abrogée par le ch. l de la loi du 3 septembre 2003, en vigueur depuis le 1er ja
 
 INDEX ALPHABETIQUE
 (Les chiffres renvoient aux articles du Code)
+
 ABROGATION 240
 ACTE LEGISLATIF
 - contrôle de la validité 190 à 197
@@ -3392,6 +3422,7 @@ AUTORITES
 - de la juridiction administrative 4
 - de récusation 41
 - d'exécution 108
+
 57
 
 175.1
@@ -3668,11 +3699,8 @@ droits constitutionnels 178, lettre e
 DROIT FISCAL (particularités de procédure) 107, 136, al. 3, 174 à 176
 - irrecevabilité du recours contre les décisions sur l'octroi ou le refus d'un sursis
 ou la remise d'impôt 162, lettre c
-DROIT DES FONCTIONNAIRES
+DROIT DES FONCTIONNAIRES 6, lettre c, 138, al. 2 et 3, 147, lettre a, 153,
 al. 2, 161, lettre a, 163, lettre c
-
-6, lettre c, 138, al. 2 et 3, 147, lettre a, 153,
-
 DROITS POLITIQUES 95, lettre e, 202 à 204
 ECHANGE D'ECRITURES 135, 157, 211, al. 4
 ECHANGE DE VUES (en cas de conflit de compétence) 31, 206
@@ -4324,7 +4352,7 @@ Juge unique ....................................................................
 Pouvoir d'examen ...................................................................................................... 156
 Dispositions complémentaires ................................................................................... 157
 CHAPITRE II : Instances ordinaires de la juridiction administrative
-SECTION 1 : Le juge administratif et la Cour administrative statuant sur recours de
+SECTION 1 :Le juge administratif et la Cour administrative statuant sur recours de
 droit administratif
 Compétence générale du juge administratif .............................................................. 158
 Compétences d'attribution du juge administratif ........................................................ 159
@@ -4334,8 +4362,8 @@ Irrecevabilité selon l'objet des décisions ...................................
 Irrecevabilité selon les domaines juridiques .............................................................. 163
 Irrecevabilité selon la nature des décisions ............................................................... 164
 Subsidiarité ................................................................................................................ 165
-SECTION 2 : Le juge administratif et la Cour administrative statuant sur action de
-droit administratif
+SECTION 2 :Le juge administratif et la Cour administrative statuant sur action de droit
+administratif
 L'action devant le juge administratif .......................................................................... 166
 L'action devant la Cour administrative ....................................................................... 167
 Subsidiarité ................................................................................................................ 168
