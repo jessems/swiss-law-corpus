@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/181019/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/181020/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ B.
 § 7
 
 Einkommenssteuer
-Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
+Bewertung der Naturaleinkünfte von Unselbstständig-erwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
 der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -166,23 +166,7 @@ Prozent, kann die verbleibende Beteiligung als Geschäftsvermögen beibehalten w
 
 Umstrukturierungen
 
-1 Als erfolgsneutrale Umstrukturierungen gelten insbesondere:
-
-1.
-
-die Umwandlung eines Personenunternehmens in eine juristische Person oder in ein anderes
-Personenunternehmen;
-
-2.
-
-der Zusammenschluss durch Übertragung sämtlicher Aktiven und Passiven in ein anderes Personenunternehmen
-oder in eine juristische Person;
-
-3.
-
-die Spaltung eines Personenunternehmens durch Übertragung eines in sich geschlossenen Teilbetriebs auf ein
-anderes Personenunternehmen oder eine juristische Person.
-
+1 ... 19
 2 Bei einer Überführung eines Personenunternehmens in eine Holdinggesellschaft oder Verwaltungsgesellschaft
 werden die stillen Reserven im Zeitpunkt des Übergangs festgehalten. Die steuerpflichtige Person hat zu diesem Zweck
 eine Steuerbilanz zu erstellen.
@@ -260,8 +244,8 @@ zur üblichen Zeit zu Hause eingenommen werden können.
 Wohnsitz nicht möglich ist oder nicht zugemutet werden kann, können für die notwendigen Mehrkosten für die Unterkunft
 den Pauschalaufwand gemäss dem Anhang abziehen.
 2 Kann die steuerpflichtige Person höhere tatsächliche Kosten nachweisen, kann sie diese abziehen. Als Unterkunft
-
 abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
+
 § 19
 
 4. übrige Berufskosten
@@ -270,8 +254,8 @@ abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 2 ... 15
 3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der
 Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV) 4 ist
-sinngemäss anwendbar.
 
+sinngemäss anwendbar.
 § 20
 
 5. nebenberufliche Behördentätigkeit
@@ -283,10 +267,12 @@ Rechnung getragen. Die Pauschale richtet sich nach dem Anhang.
 Korporationsgesetzgebung 14 . 15
 § 21
 
-6. unselbstständige Nebenerwerbstätigkeit
+6. unselbständige Nebenerwerbstätigkeit
 
-1 Die Pauschalen für gelegentliche unselbstständige Nebenerwerbstätigkeit richten sich nach dem Anhang.
-2 Der Nachweis höherer notwendiger Kosten bleibt vorbehalten.
+1 Den Aufwendungen für eine unselbständige Nebenerwerbstätigkeit wird mit einem Pauschalabzug Rechnung
+
+getragen. Die Pauschale richtet sich nach dem Anhang. 19
+2 ... 19
 
 § 22
 
@@ -494,7 +480,7 @@ Schuldzinsen
 
 1 Bei der Festsetzung des steuerbaren Einkommens entspricht der höchstens zulässige Schuldzinsenabzug den
 steuerbaren Erträgen aus Privatvermögen gemäss Art. 23 und 24 des Steuergesetzes zuzüglich eines Grundbetrages
-von Fr. 50000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
+von Fr. 50 000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, als auch für die übrigen steuerpflichtigen Personen.
 2 Die Erträge aus beweglichem und unbeweglichem Vermögen gemäss Art. 23 und 24 des Steuergesetzes im Sinne
 von Abs. 1 bemessen sich im Umfang der gesamten steuerbaren Einkünfte vor Abzug der darauf entfallenden
@@ -504,8 +490,8 @@ Hinsicht wird dabei für sämtliche Vermögenserträge auf deren Fälligkeit abg
 steuerbaren wie des satzbestimmenden Einkommens. Dabei fallen für die Festsetzung des satzbestimmenden
 Einkommens auch die Erträge aus Grundstücken ausserhalb des Kantons in die Berechnung des höchstens zulässigen
 Schuldzinsenabzuges. Für die Steuerausscheidung werden die so ermittelten höchstens zulässigen Schuldzinsen
-
 proportional nach der Belegenheit der Aktiven verteilt.
+
 § 35
 
 Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten 18
@@ -513,6 +499,7 @@ Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten 18
 1 Abzugsfähig sind nur diejenigen Kosten, die von der steuerpflichtigen Person selbst getragen werden. Als solche
 gelten diejenigen Kosten, die der steuerpflichtigen Person nach Abzug aller Leistungen insbesondere öffentlicher,
 beruflicher oder privater Versicherungen und Institutionen zur Zahlung verbleiben.
+
 2 Die von der steuerpflichtigen Person für sich oder für eine von ihr unterhaltene Person geltend gemachten krankheits, unfall- und behinderungsbedingten Kosten sind durch ärztliche Bescheinigungen, Rechnungen oder andere Belege
 nachzuweisen.
 3 Anstelle des Abzuges der effektiven Mehrkosten kann bei einer ärztlich angeordneten, lebensnotwendigen Diät eine
@@ -576,7 +563,6 @@ Wertpapiere der Eidgenössischen Steuerverwaltung. Die Umstände des Einzelfalle
 angemessen zu berücksichtigen.
 2 Wenn die bewertende Behörde über die Verhältnisse einer Gesellschaft aufgrund der ihr zur Verfügung stehenden
 Unterlagen nicht genügend orientiert ist, kann sie die Bewertung mit der Geschäftsleitung, einem Mitglied des
-
 Verwaltungsrates oder einer beauftragten Person besprechen. Die Bewertung kann dem Veranlagungsentscheid
 beigefügt werden.
 3 Die Steuerwerte der Alptitel werden durch den Regierungsrat festgelegt. 17
@@ -633,6 +619,7 @@ angewendet werden.
 b) landwirtschaftliche Grundstücke
 
 1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der Anleitung für die
+
 Schätzung des landwirtschaftlichen Ertragswertes 8 .
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
@@ -670,6 +657,7 @@ Bemessung des Einkommens
 Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate
 umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden
 auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten
+
 Einkommen zusammengezählt. Art. 41 und 42 des Steuergesetzes bleiben vorbehalten.
 § 47
 
@@ -743,7 +731,6 @@ Strafsteuer Anwendung.
 Steuererleichterungen
 
 Steuererleichterungen können nur Unternehmen gewährt werden, die der ordentlichen Besteuerung unterliegen. Im
-
 Übrigen findet § 6 sinngemäss Anwendung.
 § 53
 
@@ -754,32 +741,16 @@ Auf Rücklagen für Forschungs- und Entwicklungsprojekte findet § 26 sinngemäs
 
 Umstrukturierungen
 
-1 Als erfolgsneutrale Umstrukturierungen gelten insbesondere:
-
-1.
-
-die Übertragung sämtlicher Aktiven und Passiven einer juristischen Person auf eine andere juristische Person oder
-ein Personenunternehmen;
-
-2.
-
-die Übertragung eines in sich geschlossenen Teilbetriebs auf eine andere juristische Person oder ein
-Personenunternehmen.
-
-2 Entsteht durch die Übernahme von Aktiven und Passiven einer Kapitalgesellschaft oder Genossenschaft, deren
-Beteiligungsrechte der übernehmenden juristischen Person gehören, ein Buchverlust, kann dieser steuerlich nur im
-handelsrechtlich zulässigen Abschreibungsumfang abgezogen werden.
-3 Ein Fusionsgewinn gilt als Beteiligungsertrag, soweit die Gestehungskosten den Gewinnsteuerwert übersteigen.
-4 Werden bei einer Umstrukturierung binnen 5 Jahren vor oder nach erfolgter Übertragung Anteilsrechte einer an der
-Umstrukturierung beteiligten Kapitalgesellschaft oder Genossenschaft veräussert, besteht die Vermutung, die Aufteilung
-stelle eine Liquidations- oder Veräusserungsmassnahme dar.
+1 ... 19
+2 ... 19
+3 ... 19
+4 ... 19
 5 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
 6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
 im Zeitpunkt der Realisierung noch vorhanden sind.
-7 Bei der Umstrukturierung einer juristischen Person bleibt die Besteuerung der offenen und stillen Reserven bei den
-Anteilsinhabern vorbehalten.
+7 ... 19
 
 § 55
 
@@ -822,8 +793,8 @@ Niederlassungsbewilligung nicht besitzen, ab dem Folgemonat dem Steuerabzug an d
 3 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen
 Besteuerung oder umgekehrt unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart, bezüglich dieses
 Einkommens, dieselben Folgen wie wenn eine steuerpflichtige Person ihren Wohnsitz ins Ausland verlegt oder in der
-
 Schweiz einen Wohnsitz begründet.
+
 § 59
 
 Steuertarife
@@ -869,7 +840,7 @@ bereits im Quellensteuertarif berücksichtigt wurden.
 
 Nachträgliche ordentliche Veranlagung
 
-1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120000.– im
+1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120 000.– im
 Kalenderjahr übersteigen. Bereits bezogene Quellensteuern werden angerechnet.
 2 Unterliegen beide Ehegatten der Quellenbesteuerung, erfolgt nur dann eine nachträgliche ordentliche Veranlagung,
 wenn ein Ehegatte für sich allein die Voraussetzungen gemäss Abs. 1 erfüllt. Erfüllt ein Ehegatte die Voraussetzungen
@@ -878,17 +849,21 @@ gemäss Abs. 1, werden beide Ehegatten nachträglich ordentlich veranlagt.
 Quelle verzichtet werden.
 
 B.
-§ 63
 
 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+
+§ 63
+
 Pauschalabzug für Gewinnungskosten von Künstlerinnen und Künstlern, Sportlerinnen und Sportlern
 sowie Referentinnen und Referenten
 
 Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der Bruttoeinkünfte.
 C.
-§ 64
 
 Gemeinsame Bestimmungen bezüglich der Erhebung der Quellensteuer
+
+§ 64
+
 Abrechnungsperiode
 
 1 Die Abrechnungsperiode beträgt:
@@ -913,7 +888,6 @@ Bezugsprovision
 
 Die Bezugsprovision beträgt 4 Prozent. Sie kann von der Schuldnerin oder vom Schuldner der steuerbaren Leistung bei
 der Einzahlung direkt abgezogen werden.
-
 § 65a
 
 Meldepflicht der Arbeitgeberinnen und Arbeitgeber 13
@@ -936,8 +910,8 @@ binnen dreier Jahre seit deren Fälligkeit ein entsprechendes Gesuch einreicht;
 2.
 
 nachweist, dass die Kapitalleistung gegenüber der zuständigen Steuerbehörde des Wohnsitzstaates deklariert
-wurde.
 
+wurde.
 § 67
 
 2. Verzicht auf Steuerabzug
@@ -995,7 +969,6 @@ Stiftungen
 besonderen Zweck und zur Errichtung einer Stiftung mit der Erbschafts- beziehungsweise Schenkungssteuer zu
 erfassen. Sie unterliegen in der Regel als sogenannte übrige Fälle einem Steuersatz von 15 Prozent (vgl. Art. 164 Abs. 1
 Ziff. 4 des Steuergesetzes).
-
 2 Unter der Voraussetzung, dass die Widmung eines Vermögens beziehungsweise die Zuwendung an eine Stiftung
 ausschliesslich und unwiderruflich zugunsten einer genau umschriebenen Personengruppe erfolgt, kann bei der
 Festlegung des Steuersatzes auf das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter
@@ -1030,12 +1003,19 @@ Veranlagungsrichtlinien erlassen und verbindliche Anordnungen für den Einzelfal
 2 Die unmittelbare fachliche Aufsicht wird durch die kantonale Steuerverwalterin oder den kantonalen Steuerverwalter
 beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 
+§ 74a
+
+Zusätzliche Schätzerinnen und Schätzer 19
+
+Die vom Regierungsrat als Schätzerinnen und Schätzer zusätzlich ernannten Personen sind für die Schatzungen
+gemäss Art. 172 Abs. 2 Ziff. 1-5 des Steuergesetzes zuständig. Sie führen auch den für die amtliche Güterschatzung in
+der Regel erforderlichen vorgängigen Augenschein durch.
 § 75
 
 Verwaltungskosten
 
-1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren dem
-Gesamtsteuerertrag des Kantons und der Gemeinden belastet.
+1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem
+Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
 1.
@@ -1101,16 +1081,15 @@ Feststellung des Steuerdomizils
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
 C.
-
-Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
-
 § 78
 
+Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
 Steuererklärung bei unbeschränkter Steuerpflicht
 
 Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den
 Einkommens- und Vermögensteilen, für die sie im Kanton steuerpflichtig sind, auch die Einkommens- und
 Vermögensteile anzugeben, die sie in andern Kantonen oder im Ausland erzielt haben beziehungsweise besitzen.
+
 § 79
 
 Steuererklärung bei beschränkter Steuerpflicht
@@ -1145,7 +1124,7 @@ Bemessung der Steuerfaktoren
 
 1 Für das steuerbare Einkommen beziehungsweise den steuerbaren Reingewinn werden Restbeträge unter Fr. 100.–
 nicht berücksichtigt.
-2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1000.– nicht
+2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1 000.– nicht
 berücksichtigt.
 
 D.
@@ -1291,14 +1270,12 @@ dritte Verletzung von Verfahrenspflichten: 20 Prozent des mutmasslichen Steuerbe
 4.
 
 bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemessen zu erhöhen, bis der
-Höchstbetrag von Fr. 10000.– erreicht ist.
+Höchstbetrag von Fr. 10 000.– erreicht ist.
 
 VIII.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
 § 89
 
+ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 Beteiligungen im gewillkürten Geschäftsvermögen
 
 Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser Verordnung erworben wurden, können nicht zum
@@ -1319,7 +1296,7 @@ Anwendung.
 
 Verzinsung
 
-Die Berechnung von Verzugs–, Rückerstattungs- oder Vergütungszinsen für Veranlagungsperioden bis zum Jahre 2000
+Die Berechnung von Verzugs-, Rückerstattungs- oder Vergütungszinsen für Veranlagungsperioden bis zum Jahre 2000
 richtet sich nach den bisher geltenden Ansätzen.
 § 93
 
@@ -1411,3 +1388,7 @@ Fassung gemäss Regierungsratsbeschluss vom 15. Februar 2005, A 2005, 309; in Kr
 18
 
 Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2005, A 2005, 1909; in Kraft seit 1. Januar 2006
+
+19
+
+Fassung gemäss Regierungsratsbeschluss vom 31. Oktober 2006, A 2006, 1894; in Kraft seit 1. Januar 2007
