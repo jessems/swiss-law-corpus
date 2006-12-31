@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/18336/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/18337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -31,14 +31,12 @@ Brandgefahr und andere durch Naturgewalten verursachte Schäden.
 Schäden sowie diejenigen zur Brandbekämpfung.
 Art. 2
 Zwingende Geltung
-Den Privateigentümern ist ein Abweichen von den Vorschriften des
+1 Den Privateigentümern ist ein Abweichen von den Vorschriften des
 vorliegenden Gesetzes, insbesondere von den Bauvorschriften, nur
 gestattet, soweit dies im Gesetz ausdrücklich zugestanden ist.
 2 Die zuständige Behörde ist ermächtigt, im Rahmen des Gesetzes und der
 Ausführungsverordnung und zu den darin vorgesehenen Bedingungen
 Abweichungen zu gestatten.
-1
-
 Art. 3
 Ausführungsorgane
 Mit der Ausführung des Gesetzes sind beauftragt:
@@ -59,7 +57,7 @@ c)
 d)
 e)
 
-Heute : Sicherheits- und Justizdirektion.
+Heute: Sicherheits- und Justizdirektion.
 
 der Oberamtmann;
 der Gemeinderat;
@@ -192,8 +190,8 @@ Feuerpolizei – G
 
 731.0.1
 
-Anlagen und Einrichtungen, insbesondere über deren Art, Bestimmung und
-Grösse.
+Anlagen und Einrichtungen, insbesondere über deren Art, Bestimmung
+und Grösse.
 2 Sie setzt insbesondere die Anforderungen fest bezüglich:
 a) der Lage und der Zugänglichkeit der Bauten;
 b) der Baustoffe, der Bauteile und der Tragwerke;
@@ -258,11 +256,13 @@ gesetzliches Grundpfandrecht, ohne Grundbucheintrag, im Vorrang
 gegenüber allen eingetragenen Grundpfandverpflichtungen sichergestellt.
 Art. 26
 Allgemeine Schutzvorrichtungen
-1 Der Staatsrat kann einer Gemeinde oder andern öffentlich-rechtlichen
+Der Staatsrat kann einer Gemeinde oder andern öffentlich-rechtlichen
 Körperschaften die Ausführung von besonderen Schutzvorrichtungen wie
 Stützmauern, Stauwehren, Dämmen, Kanalisationen usw. gegen
 Elementarschäden vorschreiben.
 2 Er verteilt die Kosten.
+1
+
 4. KAPITEL
 Reinigung der Kamine
 Art. 27
@@ -281,6 +281,7 @@ Feuerpolizei – G
 
 ihres Hauses oder ihrer Wohnung reinigen zu lassen, selbst wenn sie
 behaupten, die Reinigung persönlich vorgenommen zu haben.
+
 Art. 28
 Kaminfegerkreise
 1 Das Kantonsgebiet wird für die Erteilung der Kaminfegerkonzessionen in
@@ -385,19 +386,22 @@ Haftpflichtversicherung
 1 Der Kaminfegermeister muss sich und sein Personal gegen alle Folgen
 
 der Haftpflicht aus der Ausführung ihrer Arbeit versichern.
+
 2 Die Höhe der Versicherungssumme wird in der Ausführungsverordnung
+
 festgelegt.
 3 Der Kaminfegermeister händigt der Gebäudeversicherung eine Kopie des
 Versicherungsvertrages aus.
+
 Art. 32
 Kaminfegertarif
 1 Der Staatsrat legt den Kaminfegertarif nach Einsicht in die
 Stellungnahme der Gebäudeversicherung fest. Der Kaminfeger-Verband
 des Kantons Freiburg wird angehört.
 2 Gegen die Rechnungen für den Kaminreinigungsdienst kann innert 20
-Tagen beim Kaminfegermeister Einsprache erhoben werden. Der Entscheid
-des Kaminfegermeisters kann mit Beschwerde an den Oberamtmann
-angefochten werden.
+Tagen beim Kaminfegermeister Einsprache erhoben werden. Der
+Entscheid des Kaminfegermeisters kann mit Beschwerde an den
+Oberamtmann angefochten werden.
 Art. 32a Aufsicht über die Kaminfeger und Administrativmassnahmen
 1 Die Gebäudeversicherung übt die Aufsicht über die Tätigkeit der
 Kaminfeger aus.
@@ -422,6 +426,7 @@ Arbeit auf Kosten des Kaminfegers von einem Dritten ausführen lassen.
 auszusprechen oder die Konzession zu entziehen.
 5. KAPITEL
 Feuerbekämpfungsdienst
+
 Art. 33
 Organisation
 Jede Gemeinde hat auf ihre Kosten einen Feuerbekämpfungsdienst
@@ -476,9 +481,13 @@ Sie beschaffen und unterhalten ihre Wasserreserven und
 Wasserbezugsstellen entsprechend den zu schützenden Objekten. Zudem
 sind von den Gemeinden die erforderlichen Massnahmen zu ergreifen, um
 den Feuerlöschdienst auf dem ganzen Gemeindegebiet sicherzustellen.
+
 Art. 38
+
 Spezialmassnahmen in Risikobetrieben
+
 1 Die Ausführungsverordnung legt die Massnahmen fest, die Inhaber von
+
 Risikobetrieben im personellen Bereich zur Gewährleistung ausreichender
 Brandsicherheit zu treffen haben, wenn Brandgefahren, Personenbelegung
 oder Grösse des Betriebes es erfordern.
@@ -626,15 +635,18 @@ Strafbestimmungen
 Art. 50
 Widerhandlungen
 1
-Widerhandlungen gegen das vorliegende Gesetz und die
-Ausführungsbestimmungen werden mit Bussen von 20 bis 2000 Franken
-geahndet.
-2 Wer den Feuerwehrdienst verweigert, wird mit einer Busse von 20 bis
+Widerhandlungen
+gegen
+dieses
+Gesetz
+und
+die
+Ausführungsbestimmungen werden mit einer Busse von 50 bis 2000
+Franken bestraft.
+2 Wer den Feuerwehrdienst verweigert, wird mit einer Busse von 50 bis
 500 Franken bestraft.
 3 Anstifter und Mittäter machen sich wie ein Täter strafbar.
-4 Bei Widerhandlungen durch eine juristische Person oder eine Kollektivoder Kommanditgesellschaft werden die Strafmassnahmen auf die
-Personen angewendet, die für dieselben gehandelt haben oder hätten
-handeln sollen.
+4…
 Art. 51
 Verfahren
 Die Busse wird vom Oberamtmann gemäss der Strafprozessordnung
@@ -660,21 +672,23 @@ a) Bauarbeiten
 Art. 54a b) Kaminfegerkreise
 1 Die Kaminfegermeister, die bei Inkrafttreten des Gesetzes vom
 2. Dezember 2003 zur Änderung von verschiedenen Bestimmungen im
-
+Bereich der Feuerpolizei (Kaminfegerdienst) und der Gebäudeversicherung
+bereits Inhaber eines Patentes sind oder denen ein Kreis zugeteilt ist,
+werden als Konzessionsinhaber im Sinne von Artikel 29 betrachtet.
 14
 
 Feuerpolizei – G
 
 731.0.1
 
-Bereich der Feuerpolizei (Kaminfegerdienst) und der Gebäudeversicherung
-bereits Inhaber eines Patentes sind oder denen ein Kreis zugeteilt ist,
-werden als Konzessionsinhaber im Sinne von Artikel 29 betrachtet.
-2 Der Staatsrat legt innerhalb eines Jahres seit dem Inkrafttreten des
+2
+
+Der Staatsrat legt innerhalb eines Jahres seit dem Inkrafttreten des
 Gesetzes vom 2. Dezember 2003 zur Änderung von verschiedenen
 Bestimmungen im Bereich der Feuerpolizei (Kaminfegerdienst) und der
 Gebäudeversicherung die Anzahl und die Ausdehnung der
 Kaminfegerkreise nach Artikel 28 fest.
+
 Art. 55
 Inkrafttreten
 Der Staatsrat ist mit der Ausführung dieses Gesetzes beauftragt; er setzt es
