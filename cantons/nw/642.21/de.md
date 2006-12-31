@@ -1,26 +1,29 @@
 ---
 jurisdiction: "NW"
 number: "642.21"
-title: "Einheitstarif für Normalkunden (EWN-Tarif N 2003)"
+title: "Einheitstarif für Normalkunden (Preis N 2003)"
 lang: "de"
-version: "2003-03-13"
-source: "https://www.lexfind.ch/tolv/64938/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/64941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12555"
 format: "pdf"
 ---
 
-642.21 Einheitstarif für Normalkunden (EWN-Tarif N 2003)
-vom 13. März 2003 1
+642.21 Einheitspreis für Normalkunden (Preis N 2003)
+vom 24. November 2006 1
+Der Verwaltungsrat,
+gestützt auf Art. 6 Abs. 3 sowie Art. 12a Abs. 2 Ziffer 3 und 7 des EWN-Gesetzes 2 ,
+beschliesst:
 1.
 
 Anwendung
 
-1 Der vorliegende Tarif wird angewendet für alle Kunden, die bis 175 000 kWh pro Jahr und pro Zähler im Hochtarif
+1 Der vorliegende Preis wird angewendet für alle Kunden, die bis 175 000 KWh pro Jahr und pro Zähler im Hochtarif
 beziehen. Er gilt auch für Kunden, die Strom zur Nutzung von Umweltwärme mittels Wärmepumpen einsetzen und dabei
 mehr als 175 000 kWh pro Jahr im Hochtarif beziehen.
-2 Bei extremen Leistungsbezügen mit niedriger Benützungsdauer kann das EWN den Tarif für Grosskunden
+2 Bei extremen Leistungsbezügen mit niedriger Benützungsdauer kann das EWN den Preis für Grosskunden
 anwenden, auch wenn weniger als 175 000 kWh pro Jahr im Hochtarif bezogen werden.
-3 Für Landwirtschaftsbetriebe mit Heubelüftungsanlagen besteht ein besonderer Tarif.
+3 Für Landwirtschaftsbetriebe mit Heubelüftungsanlagen besteht ein besonderer Preis.
 
 2.
 
@@ -60,65 +63,64 @@ Stromverrechnung
 
 Einfachtarifmessung
 
+17.5 Rp./kWh
+
 -
 
 Doppeltarifmessung
 
-17.5 Rp/kWh
-Hochtarif
+Hochtarif 17.5 Rp./kWh
+Niedertarif 9.0 Rp./kWh
 
-17.5 Rp/kWh
-
-Niedertarif
-
-9.0 Rp/kWh
-
+- Zur Abdeckung der Bereitstellungs- und Administrationskosten wird
+ein Grundpreis von Fr. 10.50 pro Monat verrechnet
 -
 
-Zur Abdeckung der Bereitstellungs- und Administrationskosten
-wird ein Grundpreis von Fr. 10.50 pro Monat verrechnet.
-
--
-
-Der Blindstromüberbezug wird mit 4.0 Rp/kVarh verrechnet.
+Der Blindstromüberbezug wird mit 4.0 Rp./kVarh verrechnet.
 2 Das EWN kann auf diese Preise oder einzelne Preiselemente generelle Rabatte gewähren.
 
 6.
 
 Allgemeine Bestimmungen
+1 Der Bezug von Energie begründet, gemäss EWN-Reglement über die allgemeinen Bedingungen für die Netznutzung
 
-1 Der Bezug von Energie begründet, gemäss Reglement über die Abgabe elektrischer Energie des EWN,
-stillschweigend einen Liefervertrag.
+und die Abgabe elektrischer Energie vom 24.11.2006 3 , stillschweigend einen Liefervertrag.
+
 2 Die rechtliche Grundlage für die Festlegung der Preise bildet das EWN-Gesetz (rev. 1.9.2002).
 
 7.
 
 Besondere Bestimmungen
-1 Bei leerstehenden Wohnungen und Objekten hat der Gebäudeeigentümer für den Grundpreis und für allfälligen
 
+1 Bei leerstehenden Wohnungen und Objekten hat der Gebäudeeigentümer für den Grundpreis und für allfälligen
 Stromverbrauch aufzukommen.
 2 Das EWN ist berechtigt, den Strombezug in Kleinwohnungen und in Ferienwohnungen dem Hauseigentümer zu
 verrechnen.
 3 Wird während eines Monats kein Strom verbraucht, so wird nur der Grundpreis verrechnet. Als Monat im Sinne
-dieses Tarifs gilt der Kalendermonat. Angebrochene Monate für die Verrechnung des Grundpreises werden als ganze
-Monate verrechnet.
+dieser Preisstruktur gilt der Kalendermonat. Angebrochene Monate für die Verrechnung des Grundpreises werden als
+ganze Monate verrechnet.
 4 Für jeden Kunden ist eine separate Messeinrichtung einzubauen. Sammelmessungen für verschiedene Kunden sind
 nicht gestattet.
 5 Die Mahngebühr pro Stromrechnung wird für die zweite und jede weitere Mahnung verrechnet.
-6 Die Strompreise gemäss Ziffer 5 werden mit dem jeweils gültigen Mehrwertsteuersatz (momentan 7.6%) belastet.
-7 Falls der Strom während der Geltungsdauer dieses Tarifs mit einer besonderen Abgabe oder Steuer (z. B.
-Energieabgabe) belastet wird, ist das EWN berechtigt, diese dem Kunden zu verrechnen.
+6 Die Strompreise gemäss Ziffer 5 werden mit dem jeweils gültigen Mehrwertsteuersatz belastet.
+7 Falls der Strom mit einer besonderen hoheitlichen Abgabe oder Steuer (z. B. Energieabgabe) belastet wird, ist das
+EWN berechtigt, diese dem Kunden zu verrechnen.
 
 8.
 
 Gültigkeit
-1 Dieser Tarif tritt mit der Zählerablesung am Ende des Winterhalbjahres 2003 in Kraft.
-2 Mit dem Inkrafttreten dieses Tarifs wird der bisherige Tarif N 94 ausser Kraft gesetzt.
 
-Oberdorf, 13. März 2003
+Dieser Einheitspreis für Normalkunden tritt per 1. Januar 2007 anstelle des bisherigen Einheitstarifes für Normalkunden
+in Kraft.
 Endnoten
 1
 
-A 2003, 353
+A 2007, 415
 
-Der Verwaltungsrat EWN
+2
+
+NG 642.1
+
+3
+
+NG 642.12
