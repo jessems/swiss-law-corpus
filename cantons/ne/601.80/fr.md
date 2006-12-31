@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54836/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/54838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2007
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -250,20 +251,38 @@ budgétaire.
 L'enveloppe budgétaire doit être liée à un mandat de prestations définissant
 clairement les objectifs à atteindre et prévoyant les dispositions financières à
 prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
-Obligation de
-collaborer et de
-renseigner
+Compensation des Art. 16a3)
+aides financières
 
-Art. 17 1L'obligation de renseigner et de collaborer, selon l'article 28 de la loi,
-ne donne pas lieu à indemnisation.
+1
+
+Avant tout versement d’une aide financière, l’autorité compétente
+informe le service financier de l’octroi de la subvention.
+3)
+
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
 
 3
 
 601.80
 2
 
+Le service financier compense l’aide financière avec les dettes échues dues à
+l’Etat et informe l’autorité compétente du montant compensé.
+3
+
+Le service financier élabore les directives nécessaires à la mise en œuvre de
+la compensation.
+Obligation de
+collaborer et de
+renseigner
+
+Art. 17 1L'obligation de renseigner et de collaborer, selon l'article 28 de la loi,
+ne donne pas lieu à indemnisation.
+2
+
 Le traitement des données personnelles est régi par la loi cantonale sur la
-protection de la personnalité, du 14 décembre 19823).
+protection de la personnalité, du 14 décembre 19824).
 3
 
 L'autorité compétente ne peut exiger, de la part des personnes soumises à
@@ -298,8 +317,6 @@ et publication
 
 Art. 21
 
-1
-
 Le présent règlement entre en vigueur immédiatement.
 
 2
@@ -307,8 +324,10 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+4)
 
 4
+
+1
 
 RSN 150.30
