@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/76206/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/76208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -1949,25 +1949,22 @@ Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter
 Ansetzung einer angemessenen Frist angedroht werden.
 
 Strafbestimmung
-Art. 132.
+Art. 132.289
 1
-Mit Haft oder Busse wird bestraft, wer:
+Mit Busse bis Fr. 30 000.- wird bestraft, wer vorsätzlich oder fahrlässig:
 a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten
 oder Anlagen erstellt, verändert oder abbricht;
-b)289 ohne Bewilligung der zuständigen Behörde von bewilligten Projekten
+b) ohne Bewilligung der zuständigen Behörde von bewilligten Projekten
 abweicht oder Bedingungen und Auflagen von Baubewilligungen verletzt;
 c) gegen Schutzverordnungen oder öffentlich-rechtliche
 Eigentumsbeschränkungen, die im Interesse des Natur- und
 Heimatschutzes erlassen oder verfügt wurden, verstösst.
-2
-Strafbar sind die vorsätzliche und die fahrlässige Übertretung.
 
 ACHTER TEIL: SCHLUSSBESTIMMUNGEN
 Aufhebung und Änderung bisherigen Rechts
 a) Organisationsgesetz
 Art. 133.
-1
-Art. 54 des Gesetzes über die Organisation und die Verwaltung der
+1 Art. 54 des Gesetzes über die Organisation und die Verwaltung der
 Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947290
 wird aufgehoben.
 b) Strassengesetz
@@ -1997,8 +1994,7 @@ d) Art. 124bis wird wie folgt geändert:
 1. Vorschriften
 
 Art. 124bis.
-1
-Der Regierungsrat kann Verordnungsvorschriften erlassen zur
+1 Der Regierungsrat kann Verordnungsvorschriften erlassen zur
 Sicherung von Naturkörpern, Altertümern und wertvollen
 Kunstgegenständen und zu ihrer Erhaltung im Kanton sowie
 zum Schutze wildlebender Tiere und wildwachsender Pflanzen.»
@@ -2011,6 +2007,7 @@ In den Angelegenheiten, die gemäss Art. 124bis dieses
 Gesetzes geregelt werden, stehen die Rechtsmittel auch den
 Vereinigungen zu, die sich in ideeller Weise dem Natur- und
 Heimatschutz widmen.
+f)Art. 149 bis 158 werden aufgehoben.
 
 f)Art. 149 bis 158 werden aufgehoben.
 
@@ -2029,45 +2026,45 @@ Art. 138.299
 
 g) GRB über Massnahmen zur Förderung des Wohnungsbaues
 Art. 139.
-1 Art. 1 des Grossratsbeschlusses über Massnahmen zur Förderung des
+1
+Art. 1 des Grossratsbeschlusses über Massnahmen zur Förderung des
 Wohnungsbaues vom 16. April 1967300 wird aufgehoben.
 Kommunale Vorschriften und Pläne
 a) Pflicht zum Erlass
 Art. 140.
-1 Politische Gemeinden, die noch über kein Baureglement mit Zonenplan
+1
+Politische Gemeinden, die noch über kein Baureglement mit Zonenplan
 verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen
 Departement301 zur Genehmigung vorzulegen.
-2 Die Regierung 302 kann auf Gesuch hin diese Frist verlängern.
+2
+Die Regierung 302 kann auf Gesuch hin diese Frist verlängern.
 b) Anpassung
 Art. 141.
-1
-Mit dem Vollzugsbeginn dieses Gesetzes werden widersprechende
+1 Mit dem Vollzugsbeginn dieses Gesetzes werden widersprechende
 Bestimmungen von Baureglementen aufgehoben. An ihre Stelle treten die
 entsprechenden Bestimmungen dieses Gesetzes. Bestehende Baureglemente
 sind innert längstens fünf Jahren anzupassen.
-2
-Die vor Vollzugsbeginn dieses Gesetzes genehmigten Zonen- und
+2 Die vor Vollzugsbeginn dieses Gesetzes genehmigten Zonen- und
 Überbauungspläne mit den dazugehörenden Vorschriften bleiben in Kraft. Sie
 sind innert längstens fünf Jahren anzupassen. Die Regierung303 kann auf
 Gesuch hin die Frist verlängern. Grundeigentümer, denen durch die
 Nichtanpassung unzumutbare Nachteile erwachsen, können beim
 Gemeinderat das Begehren um Anpassung stellen.
-3 ...304
+3 304
+...
 Vollzugsvorschriften und interkantonale Vereinbarungen
 Art. 142.
-1 Die Regierung 305 erlässt die zum Vollzug dieses Gesetzes erforderlichen
+1
+Die Regierung 305 erlässt die zum Vollzug dieses Gesetzes erforderlichen
 Vorschriften.306
-2
-Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die
+2 Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die
 Vorschriften eines von der Regierung307 zu erlassenden
 Normalbaureglementes.
-3
-Die Regierung 308 kann mit andern Kantonen und Staaten Vereinbarungen
+3 Die Regierung 308 kann mit andern Kantonen und Staaten Vereinbarungen
 über die Durchführung gemeinsamer Raumplanungen abschliessen.
 Vollzugsbeginn
 Art. 143.
-1
-Die Regierung 309 bestimmt, wann dieses Gesetz in Vollzug tritt.
+1 Die Regierung 309 bestimmt, wann dieses Gesetz in Vollzug tritt.
 
 Schlussbestimmungen des Nachtragsgesetzes vom 6. Januar 1983310
 III.
@@ -2120,7 +2117,8 @@ August 1993, nGS 28-99; Abschnitt II Ziff. 19 des III. NG zum VRP, nGS
 6. November 1997, nGS 32-105; V. NG vom 18. Juni 1998, nGS 33-114; Art.
 11 VKoG vom 18. Juni 1998, nGS 34-12 (sGS 731.2); Abschnitt II Ziff. 13
 des NG zum GG vom 1. Juni 2000, nGS 35-49 (sGS 151.2); VI. NG vom
-8. November 2001, nGS 36-89.
+8. November 2001, nGS 36-89; Abschnitt II Ziff. 15 des III. Nachtrags zum
+StP vom 21. November 2006, nGS 42-30 (sGS 962.1).
 2 ABl 1970, 1273.
 3 Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai
 1874, SR 101.
@@ -2141,8 +2139,8 @@ sowie eidgV über den Natur- und Heimatschutz vom 16. Januar 1991, SR
 15 Fassung gemäss NG.
 16 Fassung gemäss NG.
 17 Fassung gemäss III. NG.
-18 Art. 105 ff. dieses G.
 
+18 Art. 105 ff. dieses G.
 19 Eingefügt durch III. NG.
 20 Eingefügt durch NG.
 21 Eingefügt durch NG.
@@ -2214,8 +2212,8 @@ SR 700.
 80 Fassung gemäss NG.
 81 Fassung gemäss III. NG.
 82 Fassung gemäss NG.
-83 V über die kantonale Raumplanung, sGS 731.11.
 
+83 V über die kantonale Raumplanung, sGS 731.11.
 84 Fassung gemäss III. NG.
 85 BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR
 700.
@@ -2287,8 +2285,8 @@ Allgemeinverbindlicherklärung von Feuerschutzvorschriften, sGS 871.14.
 143 Abs. 3 aufgehoben durch NG.
 144 Eingefügt durch NG.
 145 Fassung gemäss III. NG.
-146 Fassung gemäss NG.
 
+146 Fassung gemäss NG.
 147 Eingefügt durch NG.
 148 Baudepartement; Art. 25 lit. b GeschR, sGS 141.3.
 149 Eingefügt durch NG.
@@ -2360,8 +2358,8 @@ Bundesrechtspflege vom 16. Dezember 1943, SR 173.110.
 725.11; Art. 13 des BG über die baulichen Massnahmen im Zivilschutz
 (Schutzbautengesetz) vom 4. Oktober 1963, SR 520.2, in Verbindung mit Art.
 4 des EG zur Bundesgesetzgebung über den Zivilschutz, sGS 413.1; Art. 4
-FvG, sGS 554.1; Art. 15 ff. FSG, sGS 871.1.
 
+FvG, sGS 554.1; Art. 15 ff. FSG, sGS 871.1.
 204 Geändert durch EntG.
 205 Geändert durch VKoG.
 206 sGS 731.2.
@@ -2433,8 +2431,8 @@ Dezember 1907, SR 210.
 257 Geändert durch NG zum GG.
 258 Art. 9 GG, sGS 151.2.
 259 Geändert durch NG zum GG.
-260 Eingefügt durch NG.
 
+260 Eingefügt durch NG.
 261 Eingefügt durch NG.
 262 Eingefügt durch NG.
 263 Fassung gemäss NG.
@@ -2464,7 +2462,7 @@ Dezember 1907, SR 210.
 286 Geändert durch NG zum GG.
 287 Vgl. Art. 105 VRP, sGS 951.1.
 288 Geändert durch NG zum GG.
-289 Fassung gemäss NG.
+289 Geändert durch III. Nachtrag zum StP.
 290 sGS 151.1.
 291 Überholt durch Art. 120 lit. a StrG, sGS 732.1.
 292 Überholt durch Art. 71 EntG, sGS 735.1.
