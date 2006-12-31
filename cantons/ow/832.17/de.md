@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.17"
 title: "VEREINBARUNG zwischen dem Kanton Obwalden einerseits und dem Inselspital Bern anderseits über die Hospitalisation von KVG-Patienten mit Wohnsitz im Kanton Obwalden mit medizinisch begründeter Indikation (gemäss Artikel 41 Absatz 3 des Krankenversicherungsgesetzes KVG)."
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/65294/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/65295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12634"
 format: "pdf"
 ---
@@ -169,10 +169,10 @@ ANHANG 11
 zur Vereinbarung zwischen dem
 
 Kanton Obwalden
-einerseits und dem
+einerseits und der
 
-Inselspital Bern
-anderseits betreffend
+Inselspitalstiftung Bern (Insel)
+betreffend
 
 Klassifikation und Vergütung
 1.
@@ -187,8 +187,7 @@ Spital selbst oder von Dritten in seinem Auftrag geleistet wird.
 
 2
 
-Aufenthalte von Patienten in der akuten Neurorehabilitation werden mit einer fachspezifischen
-Fallpauschale abgerechnet.
+Aufenthalte von Patienten in der akuten Neurorehabilitation werden mit einer fachbereichsspezifischen Fallpauschale abgerechnet.
 
 3
 
@@ -203,46 +202,69 @@ Der für die Rechnungsstellung massgebliche Wert ist die Baserate. Der verrechen
 Kostenanteil eines Patienten (APDRG-Pauschale) ergibt sich aus Baserate x Kostengewicht
 APDRG des Falles.
 
-Baserates und fachbereichsspezifische Fallpauschale (Neurorehabilitation) Inselspital
+Baserates und fachbereichsspezifische Fallpauschale (Neurorehabilitation) Insel
+3.1 Baserates
+Baserate Insel (Art. 41 Abs. 3 KVG)
+pro Kostengewicht 1.0 der CW-Version 5.1,
+Grouper 1.6, CHOP-Version 8
+CHF 6'545.--
+
+Baserate Insel (Art. 41 Abs. 1 KVG) *
+pro Kostengewicht 1.0 der CW-Version 5.1,
+Grouper 1.6, CHOP-Version 8
+CHF 10'886.--
+
+3.2 Akute Neurorehabilitation (NREH) Insel
 1
 
-Es gelten folgende Baserates
-Baserate Inselspital (KVG Art. 41.3)
-pro Kostengewicht 1.0 der CW-Version
-5.1/Grouper 1.6, CHOP-Version 8
-CHF 6'159.--
+1
+
+Eintritte in die NREH können nur aus vorgelagerten Behandlungen anderer Kliniken der Insel
+erfolgen. Die Behandlungs-Programme der Neurorehabilitation umfassen fixe Therapiezyklen
+(Tage), weshalb nur Kostengutsprachen im Umfang des Gesuchs möglich sind.
+Weiterführende externe Rehabilitationsaufenthalte fallen nicht unter die vorliegende
+Pauschale.
+
+Erneuerter Anhang 1 vom 28. September 2006 gemäss Nachtrag zum RRB vom 5. Dezember 2006 (GDB 832.172)
+
+* Fälle ohne medizinische Gründe für ausserkantonale Hospitalisation (P3 Versicherte, allgemeine Abteilung ganze
+Schweiz), Preise zur Information
+1
 
 2
 
-Abgeltung akute Neurorehabilitation Inselspital
-
-Fachbereichsspezifische Fallpauschale
-(KVG Art. 41.3)
-CHF 35'241.-1
-
-Baserate Inselspital (KVG Art. 41.1) *
-pro Kostengewicht 1.0 der CW-Version
-5.1/Grouper 1.6, CHOP-Version 8
-CHF 11'105.--
-
-Fachbereichsspezifische Fallpauschale
-(KVG Art. 41.1) *
-CHF 60'674.--
-
-Fassung von Anhang 1 gemäss Nachtrag vom 13. Dezember 2005 (GDB 832.172)
-
-* Fälle ohne medizinische Gründe für ausserkantonale Hospitalisation (P3-Versicherte, allgemeine Abteilung ganze
-Schweiz), Preise zur Information
-Anhang 1
-
-1
+Rehospitalisationen in die Neurorehabilitation
+Spitalentlassung gelten nicht als neuer Fall.
 
 3
 
-4.
+Die Neurorehabilitation wird durch folgende Fallbereichspauschale abgegolten:
 
-Die Tarife für 2006 (gültig ab 1.1.2006) wurden berechnet und ausgehandelt basierend auf
-dem geprüften Rechnungsabschluss (Kostenrechnung 2004) und bilden das Verhandlungsergebnis mit santésuisse (OKP-Bereich) ab.
+Fachbereichsspezifische Fallpauschale
+(Art. 41 Abs. 3 KVG)
+CHF 38'536.--
+
+innerhalb
+
+von
+
+7
+
+Tagen
+
+nach
+
+einer
+
+Fachbereichsspezifische Fallpauschale
+(Art. 41 Abs. 1 KVG K) *
+CHF 72'137.--
+
+Die Tarife für 2007 (gültig ab 1.1.2007) wurden auf dem geprüften Rechnungsabschluss
+(Kostenrechnung 2005) berechnet und ausgehandelt und bilden das Verhandlungsergebnis mit
+santésuisse (OKP-Bereich) ab.
+
+4.
 
 Regeln zur Kostenverrechnung nach APDRG1)
 Definitionen:
@@ -296,28 +318,29 @@ Dauer länger als HTP2 (LOS > HTP2)
 {[CW + (CW / ALOS) * (HTP2 - HTP1) * (2.43 - ((HTP2 - HTP1) / HTP1))] +
 [(CW / ALOS) * (LOS - HTP2) * O.7]} * Baserate = fakturierter Betrag
 
-5.
-
-Umfang der APDRG- und Neurorehabilitations-Pauschalen
-1
-
 1)
 
-In den Pauschalen sind alle Leistungen während des Spitalaufenthaltes abgegolten, welche
-gemäss Art. 49 Abs. 1 KVG eine Pflichtleistung darstellen. Dazu gehören auch die OutcomeMessungen Qualität. Inbegriffen sind ebenfalls die Sekundär-Krankentransporte gemäss
-Weisungen der Gesundheits- und Fürsorgedirektion des Kantons Bern.
-
-Gemäss Regeln TAR APDRG 2004 Version 02b vom 08.09.2003.
+Gemäss Regeln TAR APDRG 2006 und Fakturierungsregeln Version 2006
 
 Anhang 1
 
 2
+
+5.
 
 6.
 
 7.
 
 8.
+
+9.
+
+Umfang der APDRG- und Neurorehabilitations-Pauschalen
+1
+
+In den Pauschalen sind alle Leistungen während des Spitalaufenthaltes abgegolten, welche
+gemäss Art. 49 Abs. 1 KVG eine Pflichtleistung darstellen. Dazu gehören auch die OutcomeMessungen Qualität.
 
 2
 
@@ -327,16 +350,15 @@ auch Art. 26 KLV).
 3
 
 Für Transplantationen, für die der Schweizerische Verband für Gemeinschaftsaufgaben der
-Krankenversicherer (SVK) mit dem Inselspital besondere Fallpreispauschalen vereinbart hat,
-dürfen nur diese verrechnet werden. Die APDRG Nummern 103, 302, 480, 795, 804, 805, 904,
-905 und 906 sind daher nicht fakturierbar.
+Krankenversicherer (SVK) mit der Insel besondere Fallpreispauschalen vereinbart hat, dürfen
+nur diese verrechnet werden. Die APDRG Nummern 103, 302, 480, 795, 804, 805, 904, 905
+und 906 sind daher nicht fakturierbar.
 
 Rehospitalisationen nach TAR APDRG
 1
 
 Jede Rehospitalisation, die später als 24 Stunden nach Austritt erfolgt, wird als neuer Fall
-betrachtet und zwar unabhängig davon, ob die Rehospitalisierung im selben Spital oder einem
-andern erfolgt.
+betrachtet und zwar unabhängig davon, ob sie im selben Spital oder einem andern erfolgt.
 
 2
 
@@ -359,31 +381,21 @@ Leistungen nach ihrem Tarif.
 2
 
 Die Kosten für ambulante oder teilstationäre externe Behandlungen mit Rückverlegung sind
-vom auftraggebenden Spital zu tragen und fallen unter die APDRG-Pauschale.
+vom auftraggebenden Spital zu tragen.
 
-Reporting
-1
+3
 
-Während der Vertragsdauer erfolgt das Reporting trimesterweise. Die Auswertungen werden
-den Versicherern jeweils spätestens zwei Monate nach Zwischenabschluss zugestellt.
+Der zuständige Arzt der Insel entscheidet über den Zeitpunkt der Entlassung der behandelten
+Person und gegebenenfalls über den Zeitpunkt ihrer Rückführung in ein Spital ihres
+Wohnkantons. Er beachtet dabei soweit wie möglich allfällige Bedingungen und Vorbehalte der
+ärztlichen Dienststelle des Wohnkantons der behandelten Person, welche die
+Kostengutsprache erteilt hat.
 
-2
+4
 
-Das Spital stellt santésuisse Bern folgende Reporting-Daten zur Verfügung:
-•
-•
-•
-•
-•
-
-9.
-
-Admin BfS Statistik (nur jährlich)
-Case-Mix Tabelle (nach Fachbereichen)
-Statistik mit den Inliers (Fälle, Tage, Ø ALOS, CMI) pro APDRG und Spitalklasse
-Statistik mit den Low- und High-Outliers 1 und 2 (Fälle, Tage, Ø ALOS, CMI) pro APDRG
-und Spitalklasse
-Wiedereintritte (1 bis 7 Tage, über 7 Tage jeweils pro DRG).
+Im Falle der Rückführung in ein Spital des Wohnkantons gehen die Transportkosten auf
+Rechnung des empfangenden Spitals. Ein solcher Transport muss von diesem bestellt und
+organisiert werden, es sei denn, es beauftrage damit ausdrücklich die Insel.
 
 Codiergrundlagen
 1
@@ -396,13 +408,21 @@ APDRG CW-Version 5.1/Gruoper 1.6/CHOP-Version 8.
 Im gegenseitigen Einvernehmen können aus triftigen Gründen Änderungen der CW-Version
 (inkl. Anpassung von CHOP-Version und Grouper) vorgenommen werden.
 
+Bericht über die Codierrevision und Weiterentwicklung der Codierpraxis
+
 Anhang 1
 
 3
 
+1
+
+Der jährliche Revisionsbericht im Zusammenhang mit der Verwendung des Patientenklassifikationssystems (APDRG) und die Stellungnahme des Inselspitals werden den
+Kantonen zu ihrer Information zugestellt. Weitergehende Reports sind nicht Gegenstand
+dieser Vereinbarung.
+
 10. Inkraftsetzung
-Dieser Anhang tritt per 1.1.2006 in Kraft und gilt für die Rechnungsstellung der Austritte ab
-1.1.2006 mit Gültigkeit bis 31.12.2006.
+Dieser Anhang tritt per 01.01.2007 in Kraft und gilt für die Rechnungsstellung der Austritte ab
+01.01.2007 mit Gültigkeit bis 31.12.2007.
 
 Anhang 1
 
