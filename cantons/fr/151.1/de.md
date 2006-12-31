@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "151.1"
 title: "Gesetz über die Organisation des Verwaltungsgerichts"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23210/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5285"
 format: "pdf"
 ---
@@ -81,16 +81,17 @@ Art. 7
 Wählbarkeit
 1 Jeder stimmfähige Bürger, der das 25. Altersjahr vollendet hat, kann in
 das Verwaltungsgericht gewählt werden.
-2 Verwandte und Verschwägerte im Sinne von Artikel 33 der
-Staatsverfassung können nicht gleichzeitig dem Verwaltungsgericht
+2 Die Unvereinbarkeiten werden durch Artikel 87 Abs. 1 der Verfassung
+des Kantons Freiburg vom 16. Mai 2004 und durch Artikel 12 Abs. 1 des
 2
 
 Organisation des Verwaltungsgerichts – G
 
 151.1
 
-angehören. Das Mitglied des Gerichts, das eine Schwägerschaft in einem
-unvereinbaren Grade begründet, verzichtet damit auf sein Amt.
+Gesetzes über die Gerichtsorganisation geregelt. Das Mitglied des
+Gerichts, das eine Schwägerschaft in einem unvereinbaren Grade
+begründet, verzichtet damit auf sein Amt.
 Art. 8
 
 Unvereinbarkeit
@@ -127,14 +128,16 @@ Pensionen wie die Richter des Kantonsgerichts.
 2 Die übrigen Mitglieder des Gerichts erhalten für ihre Teilnahme an den
 Sitzungen und für die Vorbereitung der Sitzungen Entschädigungen
 gemäss einem vom Staatsrat festgesetzten Tarif.
-3 Die Reiseentschädigungen der Mitglieder des Gerichts werden ebenfalls
-vom Staatsrat festgesetzt.
+
 3
 
 Organisation des Verwaltungsgerichts – G
 
 151.1
 
+3 Die Reiseentschädigungen der Mitglieder des Gerichts werden ebenfalls
+
+vom Staatsrat festgesetzt.
 Art. 13
 Präsident und Vizepräsident
 1 Der Präsident des Verwaltungsgerichts wird vom Grossen Rat auf ein
@@ -158,20 +161,22 @@ Gesetzgebung über das Staatspersonal unterstellt.
 3. Kapitel
 Tätigkeitsweise des Gerichts
 Art. 15
+
 Verwaltungsgerichtshöfe
+
 1 Die Verwaltungsgerichtshöfe tagen mit drei Richtern.
-2 Das Verwaltungsgericht bezeichnet die Präsidenten sowie die übrigen
+2
+
+Das Verwaltungsgericht bezeichnet die Präsidenten sowie die übrigen
 Richter der Gerichtshöfe und deren Stellvertreter. Die Stellvertreter
 können unter den Richtern der andern Gerichtshöfe und unter den
 Ersatzrichtern des Gerichts ausgewählt werden.
+
 Art. 16
 Steuergerichtshof und Sozialversicherungsgerichtshof
 1 Der Steuergerichtshof tagt mit dem Präsidenten und vier Beisitzern; der
 Sozialversicherungsgerichtshof tagt mit dem Präsidenten und zwei
 Beisitzern.
-2 Das Verwaltungsgericht bezeichnet für beide Gerichtshöfe je einen
-stellvertretenden Präsidenten. Dieser kann unter den Beisitzern des
-Gerichtshofes oder unter den Richtern des Gerichts ausgewählt werden.
 
 4
 
@@ -179,8 +184,12 @@ Organisation des Verwaltungsgerichts – G
 
 151.1
 
-3 Am Steuer- und Sozialversicherungsgerichtshof erfüllen die Präsidenten
+2
 
+Das Verwaltungsgericht bezeichnet für beide Gerichtshöfe je einen
+stellvertretenden Präsidenten. Dieser kann unter den Beisitzern des
+Gerichtshofes oder unter den Richtern des Gerichts ausgewählt werden.
+3 Am Steuer- und Sozialversicherungsgerichtshof erfüllen die Präsidenten
 und die Gerichtsschreiber die Aufgabe von Berichterstattern.
 Ausnahmsweise kann diese Aufgabe einem Beisitzer übertragen werden.
 Art. 17
@@ -215,8 +224,7 @@ Ausstand
 vom Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von
 Amtes wegen oder auf Antrag hin in den Ausstand treten.
 2 Ein Gerichtsschreiber darf an einem Gerichtshof nicht tätig sein, wenn er
-mit einem Mitglied dieses Gerichtshofes in einem in Artikel 33 der
-Staatsverfassung vorgesehenen Grade verwandt oder verschwägert ist.
+mit einem Mitglied dieses Gerichtshofes durch eine Beziehung nach
 
 5
 
@@ -224,6 +232,8 @@ Organisation des Verwaltungsgerichts – G
 
 151.1
 
+Artikel 12 Abs. 1 des Gesetzes über die Gerichtsorganisation verbunden
+ist.
 Art. 21
 Einheitliche Rechtsprechung
 1 Das Verwaltungsgericht sorgt für eine einheitliche Rechtsprechung der
@@ -243,11 +253,13 @@ Gerichtshöfe und die Grundsatzentscheide des Gesamtgerichts.
 Schlussbestimmungen
 Art. 23
 Reglement des Gerichts
-1 Das Verwaltungsgericht bestimmt in einem vom Gesamtgericht
+Das Verwaltungsgericht bestimmt in einem vom Gesamtgericht
 erlassenen Reglement seine Organisation und die Art und Weise seiner
 Tätigkeit.
 2 Das Reglement kann gewisse Aufgaben einer Verwaltungskommission,
 dem Präsidenten oder andern Mitgliedern des Gerichts übertragen.
+1
+
 Art. 24
 
 Anpassung der kantonalen Gesetzgebung
@@ -259,42 +271,36 @@ vorgenommen.
 2 Das erforderliche Übergangsrecht wird ebenfalls in diesem Gesetz und in
 diesem Beschluss geregelt.
 
+6
+
+Organisation des Verwaltungsgerichts – G
+
+151.1
+
 Art. 25
 b) Aufgehobene Behörden
 1 Die folgenden Rekurskommissionen werden aufgehoben und ihre
 Zuständigkeit gemäss den Bestimmungen des Anpassungsgesetzes und des
 Anpassungsbeschlusses auf das Verwaltungsgericht übertragen:
-6
-
-Organisation des Verwaltungsgerichts – G
-
-1.
-2.
-3.
-4.
-5.
-
-Rekurskommission in Strassenverkehrssachen;
-Rekurskommission in Gebäudeversicherungssachen;
-Rekurskommission für Viehhandelspatente;
-Rekurskommission für Investitionskredite in der Landwirtschaft;
-Rekurskommission
+1. Rekurskommission in Strassenverkehrssachen;
+2. Rekurskommission in Gebäudeversicherungssachen;
+3. Rekurskommission für Viehhandelspatente;
+4. Rekurskommission für Investitionskredite in der Landwirtschaft;
+5. Rekurskommission
 des
-milchwirtschaftlichen
-KontrollBeratungsdienstes;
+milchwirtschaftlichen Kontroll- und
+Beratungsdienstes;
 6. Rekurskommission in Sachen Berufsregister;
 7. Rekurskommission in Sachen Arbeitslosenversicherung;
 8. Rekurskommission für Sozialversicherungen;
 9. Steuerrekurskommission.
 2 Dasselbe gilt für die Versicherungskammer des Kantonsgerichts.
-
-151.1
-
-und
-
 Art. 26
+
 c) Weiterbestehende Kommissionen
+
 1 Die Rekurskommission der Universität, die Rekurskommission für neue
+
 Parzellarvermessungen und die Enteignungskommission werden
 beibehalten und der Aufsicht des Verwaltungsgerichts unterstellt.
 2 Die Zuständigkeiten der Schlichtungskommission für Meliorationen, der
@@ -313,7 +319,7 @@ Art. 27
 Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Das Gesetz
 tritt gleichzeitig mit dem Gesetz über die Verwaltungsrechtspflege sowie
-dem Anpassungsgesetz und dem Anpassungsbeschluss in Kraft. 1
+dem Anpassungsgesetz und dem Anpassungsbeschluss in Kraft. 1)
 1) Datum des Inkrafttretens: 1. Januar 1992 (StRB 30.12.1991).
 
 7

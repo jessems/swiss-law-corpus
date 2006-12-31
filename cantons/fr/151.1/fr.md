@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "151.1"
 title: "Gesetz über die Organisation des Verwaltungsgerichts"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23210/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/23211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5285"
 format: "pdf"
 ---
@@ -62,8 +62,11 @@ s’appliquent par analogie.
 CHAPITRE 2
 Composition du Tribunal
 Art. 5
+
 Membres
+
 1 Le Tribunal administratif est composé de :
+
 a) sept juges ;
 b) quatre assesseurs auprès de la cour fiscale et deux assesseurs auprès de
 la cour des assurances sociales ;
@@ -82,16 +85,17 @@ Art. 7
 Eligibilité
 1 Est éligible au Tribunal administratif tout citoyen actif âgé de 25 ans
 révolus.
-2 Les parents et alliés au sens de l’article 33 de la Constitution cantonale ne
-peuvent être membres en même temps du Tribunal. Si une alliance se
+2 Les incompatibilités sont régies par l’article 87 al. 1 de la Constitution du
+canton de Fribourg du 16 mai 2004 et par l’article 12 al. 1 de la loi
 2
 
 Organisation du Tribunal administratif – L
 
 151.1
 
-forme à l’un des degrés prohibés, le membre du Tribunal qui l’a contractée
-est considéré comme démissionnaire.
+d’organisation judiciaire. Si une alliance se forme à l’un des degrés
+prohibés, le membre du Tribunal qui l’a contractée est considéré comme
+démissionnaire.
 Art. 8
 
 Incompatibilités
@@ -202,12 +206,16 @@ disciplinaires. Dans les autres affaires, la voix du président est
 prépondérante en cas d’égalité.
 4 Les décisions des cours ne peuvent pas être prises par voie de circulation.
 Art. 20
+
 Récusation
+
 1 Les membres et les greffiers du Tribunal doivent se récuser, d’office ou
+
 sur requête, dans les cas prévus par le code de procédure administrative.
-2 Un greffier ne peut fonctionner dans une cour dont un membre est
-apparenté ou allié avec lui à l’un des degrés prévus par l’article 33 de la
-Constitution cantonale.
+2 Un greffier ne peut fonctionner dans une cour dont un membre est lié à
+
+lui par un des liens prévus à l’article 12 al. 1 de la loi d’organisation
+judiciaire.
 Art. 21
 Unité de la jurisprudence
 1 Le Tribunal administratif veille à assurer l’unité de la jurisprudence entre
@@ -234,10 +242,12 @@ CHAPITRE 4
 Dispositions finales
 Art. 23
 Règlement du Tribunal
-1 Le Tribunal administratif détermine, dans un règlement arrêté par le
+Le Tribunal administratif détermine, dans un règlement arrêté par le
 tribunal plénier, son organisation interne et son mode de fonctionnement.
 2 Le règlement peut déléguer certaines tâches à une commission
 administrative, au président ou à d’autres membres du Tribunal.
+1
+
 Art. 24
 
 Adaptation de la législation cantonale
@@ -247,6 +257,7 @@ par l’institution du Tribunal administratif sont opérées par une loi et un
 arrêté d’adaptation.
 2 Le droit transitoire nécessaire est également réglé par cette loi et cet
 arrêté.
+
 Art. 25
 b) Autorités supprimées
 1 Les commissions de recours suivantes sont supprimées et leurs
