@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.101"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/58759/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/58760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11108"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur les eaux
 
 Etat au
-31 mai 2005
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -230,7 +231,6 @@ du lit d'un cours d'eau de l'Etat sont soumis à une autorisation du départemen
 qui a la faculté de prescrire des conditions et des charges.
 
 4)
-
 5)
 
 Teneur selon L du 24 mars 1958 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
@@ -312,9 +312,7 @@ légales.
 
 6)
 7)
-
 8)
-
 9)
 
 4
@@ -534,12 +532,20 @@ renouvellement de celle-ci, à moins que les intérêts généraux ne s'y oppose
 
 Lors du renouvellement, le Conseil d'Etat a la faculté de modifier l'acte de
 concession au vu des circonstances.
+1
+
 Incessibilité et
 caducité
 
 Art. 39
 
-1
+Contenu de la
+concession
+
+Art. 4014) 1L'acte de concession du Conseil d'Etat doit notamment contenir le
+nom et le domicile ou le siège du concessionnaire, la quantité et l'usage de
+l'eau accordée, la durée et les moyens du prélèvement, le mode de la
+restitution après usage, ainsi que le montant des taxes et redevances.
 
 La concession est incessible.
 
@@ -548,13 +554,7 @@ La concession est incessible.
 Sauf disposition contraire de l'acte de concession, elle devient caduque de
 plein droit si les ouvrages de dérivation ou de pompage ne sont pas
 commencés dans les douze mois et poursuivis sans interruptions notables.
-Contenu de la
-concession
 
-Art. 4014) 1L'acte de concession du Conseil d'Etat doit notamment contenir le
-nom et le domicile ou le siège du concessionnaire, la quantité et l'usage de
-l'eau accordée, la durée et les moyens du prélèvement, le mode de la
-restitution après usage, ainsi que le montant des taxes et redevances.
 2
 
 Autant que possible, l'acte de concession du département a le même contenu,
@@ -1176,20 +1176,20 @@ a) infractions
 générales à la
 loi
 
-Art. 85 A moins qu'elles ne soient réprimées par la législation fédérale ou par
-d'autres textes du droit cantonal, les infractions aux dispositions de fond de la
-loi et de ses règlements sont passibles des arrêts ou de l'amende et les
-dispositions générales du code pénal neuchâtelois sont applicables.
+Art. 8558) A moins qu'elles ne soient réprimées par la législation fédérale ou
+par d'autres textes du droit cantonal, les infractions aux dispositions de fond de
+la loi et de ses règlements sont passibles de l'amende et les dispositions
+générales du code pénal neuchâtelois sont applicables.
 
 b) infraction
 spéciale de
 l'atteinte aux
 ouvrages
 
-Art. 86 Quiconque, même par négligence, touche sans droit aux ouvrages,
+Art. 8659) Quiconque, même par négligence, touche sans droit aux ouvrages,
 installations et machines entrant dans les prévisions de la loi et de ses
-règlements, est puni des arrêts ou de l'amende, sauf peine plus sévère
-disposée par le droit fédéral.
+règlements, est puni de l'amende, sauf peine plus sévère disposée par le droit
+fédéral.
 
 Rétablissement de Art. 87 1Le Conseil d'Etat a toujours la faculté de faire rétablir l'état antérieur
 l'état antérieur et
@@ -1201,7 +1201,7 @@ De plus, il peut faire cesser immédiatement une concession dont les clauses
 
 ont été gravement enfreintes.
 
-CHAPITRE 858)
+CHAPITRE 860)
 Dispositions transitoires et finales
 Concessions
 Art. 88 1Jusqu'à leur expiration ou à leur transfert, les concessions
@@ -1246,7 +1246,11 @@ Loi promulguée par le Conseil d'Etat le 12 mai 1953.
 
 58)
 
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+60)
 Numérotation modifiée par L du 24 mars 1958
+59)
 
 15
 
@@ -1452,7 +1456,6 @@ Obligations des propriétaires d'immeubles .....................................
 73
 74
 75
-
 17
 
 731.101
