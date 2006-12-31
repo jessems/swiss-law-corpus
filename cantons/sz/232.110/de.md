@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "232.110"
 title: "Zivilprozessordnung"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/84096/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/84099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17028"
 format: "pdf-layout"
 ---
@@ -783,11 +783,11 @@ Wer als Zeuge in Frage kommt, kann von den Verhandlungen ausgeschlossen werden.
 
 Das Gericht kann den Gegenstand der Einvernahme in der Zeugenvorladung kurz umschreiben und dem Zeugen aufgeben, bestimmte Urkunden und Gegenstände zur Verhandlung mitzubringen.
 
-###### § 135 Säumnisfolgen
+###### § 135[^29] Säumnisfolgen
 
-<sup>1</sup> Bleibt der Zeuge der Einvernahme fern, ohne dass er sich innert Frist genügend zu entschuldigen vermag, so hat er die dadurch verursachten Kosten und Entschädigungen zu tragen. Überdies kann er mit Ordnungsbusse und Haft bestraft und polizeilich vorgeführt werden.
+<sup>1</sup> Bleibt der Zeuge der Einvernahme fern, ohne dass er sich innert Frist genügend zu entschuldigen vermag, so hat er die dadurch verursachten Kosten und Entschädigungen zu tragen. Überdies kann er mit Ordnungsbusse bestraft und polizeilich vorgeführt werden.
 
-<sup>2</sup> Verweigert der Zeuge unbefugt die Aussage, so wird er nach ergangener Androhung vom erkennenden Gericht mit Busse bis 500 Franken oder mit Haft bis zu zehn Tagen bestraft. Wenn er die Weigerung fortsetzt, wird er dem Strafrichter zur Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehalten.
+<sup>2</sup> Verweigert der Zeuge unbefugt die Aussage, so wird er nach ergangener Androhung vom erkennenden Gericht mit Busse bis Fr. 500.-- oder mit Freiheitsentzug bis zu zehn Tagen bestraft. Wenn er die Weigerung fortsetzt, wird er dem Strafrichter zur Bestrafung wegen Ungehorsams überwiesen. Die zivilrechtliche Schadenersatzpflicht des Zeugen gegenüber dem Beweisführer bleibt vorbehal
 
 ###### § 136 Form der Einvernahme: – a) Ermahnung
 
@@ -956,7 +956,7 @@ Vorfragen und Einreden werden in der Regel durch den Endentscheid erledigt. Wenn
 
 <sup>3</sup> Wird im Rechtsmittelverfahren ein prozessleitender Entscheid aufgehoben, so werden die auf ihm beruhenden späteren Entscheide von Amtes wegen aufgehoben.
 
-###### § 164[^29] b) Materielle Rechtskraft
+###### § 164[^30] b) Materielle Rechtskraft
 
 <sup>1</sup> Die Anordnungen und Feststellungen im Dispositiv eines Urteils binden die Gerichte in einem späteren Prozess zwischen den gleichen Parteien oder ihren Nachfolgern in die beurteilten Rechte oder Pflichten.
 
@@ -1000,7 +1000,7 @@ Bleibt der Beklagte ohne genügende Entschuldigung der Verhandlung fern, oder be
 
 <sup>2</sup> Der Richter kann Fristen ansetzen, um Beweise beizubringen.
 
-###### § 172[^30] Verfahren auf einseitiges Vorbringen
+###### § 172[^31] Verfahren auf einseitiges Vorbringen
 
 <sup>1</sup> Ist nach der Natur des Begehrens eine beklagte Partei nicht vorhanden oder nicht anzuhören, so entscheidet der Richter auf einseitiges Vorbringen. Er stellt den Sachverhalt von Amtes wegen fest. Eine Überweisung ins ordentliche Verfahren erfolgt nicht.
 
@@ -1008,7 +1008,7 @@ Bleibt der Beklagte ohne genügende Entschuldigung der Verhandlung fern, oder be
 
 <sup>3</sup> Der Gesuchsteller trägt in der Regel die Gerichtskosten.
 
-###### § 173[^31] Eheschutzverfahren
+###### § 173[^32] Eheschutzverfahren
 
 <sup>1</sup> Im Eheschutzverfahren sind die erheblichen Tatsachen glaubhaft zu machen.
 
@@ -1032,7 +1032,7 @@ Können bei Geschäften aufgrund des Zivilgesetzbuches oder des Obligationenrech
 
 ## B. Befehlsverfahren
 
-###### § 176[^32] Zulässigkeit
+###### § 176[^33] Zulässigkeit
 
 Das Befehlsverfahren vor dem Einzelrichter im summarischen Verfahren ist zulässig:
 
@@ -1040,7 +1040,7 @@ Das Befehlsverfahren vor dem Einzelrichter im summarischen Verfahren ist zuläss
 - 2. zur schnellen Handhabung klaren Rechtes bei nicht streitigen oder sofort beweisbaren tatsächlichen Verhältnissen;
 - 3. Zur Abwehr eines drohenden, nicht leicht wieder gutzumachenden Nachteils, besonders durch Veränderung des bestehenden Zustandes, falls diese Voraussetzung glaubhaft gemacht wird und der Prozess an diesem Gericht noch nicht rechtshängig ist.
 
-###### § 177[^33] Anordnungen
+###### § 177[^34] Anordnungen
 
 Die Verfügungen im Befehlsverfahren können bestehen:
 
@@ -1057,7 +1057,7 @@ Die Verfügungen im Befehlsverfahren können bestehen:
 
 <sup>3</sup> Wird Einsprache erhoben, so fällt die provisorische Verfügung dahin, sofern der Richter nichts Gegenteiliges anordnet, und es wird zur Verhandlung vorgeladen.
 
-###### § 179[^34] Allgemeine Verbote
+###### § 179[^35] Allgemeine Verbote
 
 <sup>1</sup> Verbote, welche sich gegen einen unbestimmten Personenkreis richten, besonders solche zum Schutz des Grundeigentümers, werden erlassen, wenn der Kläger sein Recht und die Störung glaubhaft macht. Der Richter kann dem zuständigen Gemeinderat Gelegenheit geben, öffentliche Interessen geltend zu machen, die dem Verbot entgegenstehen.
 
@@ -1113,13 +1113,13 @@ Die Vorschriften des ordentlichen Verfahrens gelten auch für das beschleunigte 
 
 # V. Schiedsgerichte
 
-###### § 189[^35] Zuständigkeit bei internationaler Schiedsgerichtsbarkeit
+###### § 189[^36] Zuständigkeit bei internationaler Schiedsgerichtsbarkeit
 
 <sup>1</sup> Der Einzelrichter ist staatlicher Richter im Sinne der Art. 176 ff. des Bundesgesetzes über das Internationale Privatrecht.
 
 <sup>2</sup> Das Kantonsgericht ist Beschwerdeinstanz im Sinne von Art. 191 Abs. 2 des Bundesgesetzes über das Internationale Privatrecht.
 
-###### § 189a[^36] Schiedsgerichtsverfahren
+###### § 189a[^37] Schiedsgerichtsverfahren
 
 Für das Verfahren vor Schiedsgericht sind unter Vorbehalt der Bestimmungen des Bundesgesetzes über das Internationale Privatrecht das Konkordat über die Schiedsgerichtsbarkeit und die VolIzugsvorschriften massgebend.
 
@@ -1127,7 +1127,7 @@ Für das Verfahren vor Schiedsgericht sind unter Vorbehalt der Bestimmungen des 
 
 ## A. Berufung
 
-###### § 190[^37] Zulässigkeit
+###### § 190[^38] Zulässigkeit
 
 Die Berufung ist zulässig gegen Vor-, Teil- und Endurteile:
 
@@ -1138,7 +1138,7 @@ Die Berufung ist zulässig gegen Vor-, Teil- und Endurteile:
 
 Die Berufung hemmt Rechtskraft und Vollstreckbarkeit des Urteils im Umfang der Berufungsanträge.
 
-###### § 192[^38] Berufungserklärung
+###### § 192[^39] Berufungserklärung
 
 <sup>1</sup> Die Berufung mit den Berufungsanträgen ist innert 20 Tagen von der schriftlichen Mitteilung des begründeten Entscheides an bei der ersten Instanz schriftlich zu erklären.
 
@@ -1152,7 +1152,7 @@ Innert zehn Tagen nach dem Eingang der Berufungserklärung stellt die erste Inst
 
 Ist die Berufung verspätet oder nicht zulässig, so tritt die Berufungsinstanz ohne weiteres Verfahren auf die Berufung nicht ein.
 
-###### § 195[^39] Berufungsschrift
+###### § 195[^40] Berufungsschrift
 
 <sup>1</sup> Die Berufungsinstanz setzt dem Berufungskläger unter Hinweis auf das beschränkte Novenrecht Frist an, um die Berufungsanträge zu begründen.
 
@@ -1160,13 +1160,13 @@ Ist die Berufung verspätet oder nicht zulässig, so tritt die Berufungsinstanz 
 
 <sup>3</sup> Erweist sich die Berufung sofort als unbegründet, wird über sie ohne weiteres Verfahren entschieden.
 
-###### § 196[^40] Berufungsantwort
+###### § 196[^41] Berufungsantwort
 
 <sup>1</sup> Dem Berufungsbeklagten wird die Berufungsschrift zugestellt und Frist zu einer schriftlichen Antwort angesetzt. Es wird dabei auf die Möglichkeit der Anschlussberufung und auf das beschränkte Novenrecht hingewiesen.
 
 <sup>2</sup> Reicht der Berufungsbeklagte die Antwort nicht fristgerecht ein, so wird ihm eine Nachfrist angesetzt mit der Androhung, dass bei erneuter Säumnis die Berufungsantwort sowie Replik und Duplik entfallen. Die Durchführung des Beweisverfahrens bleibt vorbehalten.
 
-###### § 197[^41] Anschlussberufung
+###### § 197[^42] Anschlussberufung
 
 <sup>1</sup> Mit der Berufungsantwort kann Anschlussberufung erklärt werden. Für die Stellung und Begründung der Anträge sowie für ihre Beantwortung gelten entsprechend die Bestimmungen für die Hauptberufung.
 
@@ -1174,15 +1174,15 @@ Ist die Berufung verspätet oder nicht zulässig, so tritt die Berufungsinstanz 
 
 <sup>3</sup> Wird die Hauptberufung vor Schluss der Berufungsverhandlung oder des Schriftenwechsels zurückgezogen, oder wird darauf nicht eingetreten, so fällt die Anschlussberufung dahin.
 
-###### § 198[^42] Beschränktes Novenrecht
+###### § 198[^43] Beschränktes Novenrecht
 
 In der Berufungsbegründung und der Berufungsantwort können die Parteien neue Tatsachenbehauptungen, Bestreitungen und Einreden erheben und neue Beweismittel bezeichnen, sofern die Voraussetzungen gemäss § 104 Ziffern 2 bis 5 vorliegen.
 
-###### § 199[^43] Ehesachen
+###### § 199[^44] Ehesachen
 
 Im Prozess über Ungültigkeit, Scheidung oder Trennung der Ehe bleiben die bundesrechtlichen Bestimmungen über das Rechtsmittelverfahren vorbehalten.
 
-###### § 200[^44] Berufungsverhandlung
+###### § 200[^45] Berufungsverhandlung
 
 <sup>1</sup> Nach Ablauf der Frist zur Berufungs- oder Anschlussberufungsantwort werden die Parteien zur mündlichen Verhandlung vorgeladen, sofern nicht das schriftliche Verfahren angeordnet wird. Die Parteien können auf Replik und Duplik verzichten.
 
@@ -1200,11 +1200,11 @@ Im Prozess über Ungültigkeit, Scheidung oder Trennung der Ehe bleiben die bund
 
 ###### § 202 Berufungsentscheide
 
-Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentscheid. Statt dessen kann sie ausnahmsweise das erstinstanzliche Urteil aufheben und den Prozess zur Durchführung eines Beweisverfahrens, nötigenfalls auch zur Wiederholung und Ergänzung des Hauptverfahrens und zur Neubeurteilung an die erste Instanz zurückweisen.
+Die Berufungsinstanz fällt im Rahmen der Berufungsanträge einen neuen Endentscheid. Stattdessen kann sie ausnahmsweise das erstinstanzliche Urteil aufheben und den Prozess zur Durchführung eines Beweisverfahrens, nötigenfalls auch zur Wiederholung und Ergänzung des Hauptverfahrens und zur Neubeurteilung an die erste Instanz zurückweisen.
 
 ## B. Rekurs
 
-###### § 203[^45] Zulässigkeit: – a) Im ordentlichen Verfahren
+###### § 203[^46] Zulässigkeit: – a) Im ordentlichen Verfahren
 
 Im ordentlichen und beschleunigten Verfahren ist der Rekurs zulässig bei einem Streitwert von wenigstens Fr. 8000.-- oder wenn der Streitwert nach der Natur der Sache nicht geschätzt werden kann gegen:
 
@@ -1213,7 +1213,7 @@ Im ordentlichen und beschleunigten Verfahren ist der Rekurs zulässig bei einem 
 - 3. Urteile, die nur in Bezug auf die Kosten- und Entschädigungsfolgen angefochten werden;
 - 4. prozessleitende Entscheide, mit welchen eine Unzuständigkeitseinrede verworfen, die unentgeltliche Prozessführung verweigert oder ein Verfahren eingestellt wird, oder welche Prozess- oder Arrestkautionen oder vorsorgliche Massnahmen betreffen.
 
-###### § 204[^46] b) im summarischen Verfahren
+###### § 204[^47] b) im summarischen Verfahren
 
 <sup>1</sup> Im summarischen Verfahren ist der Rekurs nur gegen Erledigungsverfügungen zulässig und vorbehältlich abweichenden Bundesrechts nur, wenn der Streitwert wenigstens Fr. 8000.-- beträgt oder unbestimmbar ist.
 
@@ -1233,13 +1233,13 @@ Drittpersonen, wie Zeugen, Sachverständige, Besitzer von Urkunden und ausgeschl
 
 Der Rekurs hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides im Umfang der Rekursanträge. Die Rekursinstanz kann die aufschiebende Wirkung entziehen oder ihre Fortdauer von einer Sicherheitsleistung abhängig machen.
 
-###### § 208[^47] Frist und Form des Rekurses
+###### § 208[^48] Frist und Form des Rekurses
 
 <sup>1</sup> Der Rekurs ist unter Vorbehalt abweichenden Bundesrechts innert 20 Tagen seit der schriftlichen Mitteilung des Entscheides der ersten Instanz schriftlich einzureichen. Sie kann in dringlichen Fällen die Rekursfrist auf drei Tage abkürzen. Die Rekurseingabe ist samt den Akten und allfälligen Gegenbemerkungen unverzüglich an die Rekursinstanz weiterzuleiten, unter Mitteilung an die andern Parteien.
 
 <sup>2</sup> In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Genügt die Rekursschrift diesen Anforderungen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter der Androhung, dass sonst auf den Rekurs nicht eingetreten werde.
 
-###### § 209[^48] Rekursantwort
+###### § 209[^49] Rekursantwort
 
 Erweist sich der Rekurs nicht sofort als unzulässig oder unbegründet, wird er der Gegenpartei zur Beantwortung innert anzusetzender Frist zugestellt, oder die Parteien werden zur Rekursverhandlung geladen.
 
@@ -1284,7 +1284,7 @@ Gegen Entscheide, die der Berufung oder dem Rekurs unterliegen, ist die Nichtigk
 
 Die Nichtigkeitsbeschwerde hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides nicht, sofern die Kassationsinstanz nichts anderes anordnet. Die Erteilung der aufschiebenden Wirkung kann von einer Sicherheitsleistung abhängig gemacht werden.
 
-###### § 217[^49] Frist
+###### § 217[^50] Frist
 
 Die Nichtigkeitsbeschwerde ist innert 20 Tagen seit der schriftlichen Mitteilung des Entscheides oder, wenn diese entfällt, seit der mündlichen Eröffnung bei der Kassationsinstanz zu erheben.
 
@@ -1359,7 +1359,7 @@ Vollstreckbar sind rechtskräftige Entscheide. Vorbehalten bleiben besondere Ano
 
 Vorsorgliche Massnahmen, welche von Gerichten anderer Kantone oder von inländischen Schiedsgerichten angeordnet worden sind, werden vollstreckt, soweit sie nach schwyzerischem Recht zulässig sind.
 
-###### § 230[^50] c) Ausländische Entscheide
+###### § 230[^51] c) Ausländische Entscheide
 
 <sup>1</sup> Anerkennung und Vollstreckung ausländischer Entscheide richten sich nach Bundesrecht.
 
@@ -1414,21 +1414,21 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 # VIII. Übergangs- und Schlussbestimmungen
 
-###### § 238[^51]
+###### § 238[^52]
 
-###### § 239[^52]
+###### § 239[^53]
 
-###### § 240[^53]
+###### § 240[^54]
 
-###### § 241[^54]
+###### § 241[^55]
 
-###### § 242[^55]
+###### § 242[^56]
 
 ###### § 243 Anpassung durch den Regierungsrat
 
 Der Regierungsrat ist beauftragt, die von ihm erlassenen Verordnungen den Vorschriften dieser Verordnung anzupassen.
 
-###### § 244[^56] Übergangsbestimmungen
+###### § 244[^57] Übergangsbestimmungen
 
 <sup>1</sup> Die bei Inkrafttreten dieser Verordnung rechtshängigen Verfahren sind nach den Vorschriften der bisherigen Zivilprozessordnung zu Ende zuführen.
 
@@ -1436,7 +1436,7 @@ Der Regierungsrat ist beauftragt, die von ihm erlassenen Verordnungen den Vorsch
 
 <sup>3</sup> Für Verfügungen und Entscheide, welche nach Inkrafttreten dieser Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-###### § 244a[^57] Übergangsbestimmung zur Änderung vom 27. November 2003
+###### § 244a[^58] Übergangsbestimmung zur Änderung vom 27. November 2003
 
 Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richten sich Zuständigkeit und Zulässigkeit des Rechtsmittels nach der bisherigen Zivilprozessordnung. Im Übrigen findet nach Inkrafttreten der revidierten Verordnung neues Recht Anwendung
 
@@ -1446,13 +1446,13 @@ Für die beim Inkrafttreten der revidierten Verordnung hängigen Verfahren richt
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^58]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^59]
 
 ## Übergangsbestimmung zur Änderung vom 17. März 1988
 
 Die beim Inkrafttreten dieser Verordnung hängigen Verfahren sind nach den Vorschriften der bisherigen Zivilprozessordnung zu Ende zu führen.
 
-[^1]: GS 16-563 mit Änderungen vom 17. März 1988 (GS 17-777), vom 27. Oktober 1993 (GS 18-360), vom 8. Mai 1996 (GS 19-118), vom 4. September 1996 (GS 19-151), vom 27. Oktober 1999 (GS 19-447), vom 22. November 2000 (GS 19-645), vom 29. Mai 2002 (AnwV; Abl 2002 923) und vom 27. November 2003 (Abl 2003 1933).
+[^1]: GS 16-563 mit Änderungen vom 17. März 1988 (GS 17-777), vom 27. Oktober 1993 (GS 18-360), vom 8. Mai 1996 (GS 19-118), vom 4. September 1996 (GS 19-151), vom 27. Oktober 1999 (GS 19-447), vom 22. November 2000 (GS 19-645), vom 29. Mai 2002 (AnwV; GS 20-224), vom 27. November 2003 (GS 20-441) und vom 15. Februar 2006 (Rechtspflegeerlasse; GS 21-61c.)
 [^2]: SRSZ 100.000.
 [^3]: Fassung vom 22. November 2000.
 [^4]: Fassung vom 22. November 2000.
@@ -1480,33 +1480,34 @@ Die beim Inkrafttreten dieser Verordnung hängigen Verfahren sind nach den Vorsc
 [^26]: Abs. 3 in der Fassung vom 27. November 2003.
 [^27]: Abs. 1 in der Fassung vom 27. Oktober 1999.
 [^28]: Abs. 2 in der Fassung vom 29. Mai 2002.
-[^29]: Abs. 3 und 4 am 27. Oktober 1993 aufgehoben.
-[^30]: Abs. 2 aufgehoben am 22. November 2000.
-[^31]: Fassung vom 17. März 1988.
-[^32]: Ziff. 2 in der Fassung vom 4. September 1996 und Ziff. 3 in der Fassung vom 22. November 2000.
-[^33]: Ziffer 4 neu eingefügt am 17. März 1988.
-[^34]: Abs. 3 in der Fassung vom 17. März 1988.
-[^35]: Fassung vom 27. Oktober 1993.
-[^36]: Neu eingefügt am 27. Oktober 1993.
-[^37]: Ziffern 1 und 2 in der Fassung vom 27. November 2003.
-[^38]: Abs. 1 in der Fassung vom 17. März 1988 und Abs. 2 in der Fassung vom 27. November 2003.
-[^39]: Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 3 neu eingefügt am 27. November 2003.
-[^40]: Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
-[^41]: Abs. 2 (neu) in der Fassung vom 17. März 1988, der bisherige Abs. 2 wird zu Abs. 3.
-[^42]: Fassung vom 27. November 2003.
-[^43]: Fassung vom 27. Oktober 1999.
-[^44]: Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 4 neu eingefügt am 27. November 2003.
-[^45]: Fassung vom 27. November 2003.
+[^29]: Fassung vom 15. Februar 2006.
+[^30]: Abs. 3 und 4 am 27. Oktober 1993 aufgehoben.
+[^31]: Abs. 2 aufgehoben am 22. November 2000.
+[^32]: Fassung vom 17. März 1988.
+[^33]: Ziff. 2 in der Fassung vom 4. September 1996 und Ziff. 3 in der Fassung vom 22. November 2000.
+[^34]: Ziffer 4 neu eingefügt am 17. März 1988.
+[^35]: Abs. 3 in der Fassung vom 17. März 1988.
+[^36]: Fassung vom 27. Oktober 1993.
+[^37]: Neu eingefügt am 27. Oktober 1993.
+[^38]: Ziffern 1 und 2 in der Fassung vom 27. November 2003.
+[^39]: Abs. 1 in der Fassung vom 17. März 1988 und Abs. 2 in der Fassung vom 27. November 2003.
+[^40]: Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 3 neu eingefügt am 27. November 2003.
+[^41]: Abs. 1 und 2 (neu) in der Fassung vom 17. März 1988.
+[^42]: Abs. 2 (neu) in der Fassung vom 17. März 1988, der bisherige Abs. 2 wird zu Abs. 3.
+[^43]: Fassung vom 27. November 2003.
+[^44]: Fassung vom 27. Oktober 1999.
+[^45]: Abs. 1 und 2 in der Fassung vom 17. März 1988 und Abs. 4 neu eingefügt am 27. November 2003.
 [^46]: Fassung vom 27. November 2003.
 [^47]: Fassung vom 27. November 2003.
 [^48]: Fassung vom 27. November 2003.
-[^49]: Fassung vom 17. März 1988.
-[^50]: Fassung vom 27. Oktober 1993.
-[^51]: Aufgehoben am 17. März 1988.
+[^49]: Fassung vom 27. November 2003.
+[^50]: Fassung vom 17. März 1988.
+[^51]: Fassung vom 27. Oktober 1993.
 [^52]: Aufgehoben am 17. März 1988.
 [^53]: Aufgehoben am 17. März 1988.
 [^54]: Aufgehoben am 17. März 1988.
 [^55]: Aufgehoben am 17. März 1988.
-[^56]: Abs. 2 aufgehoben am 17. März 1988.
-[^57]: Neu eingefügt am 27. November 2003.
-[^58]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 17. März 1988 am 1. Februar 1989 (GS 17-781), vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 22. November 2000 am 1. Januar 2001 (Abl 2001 91), vom 29. Mai 2002 am 1. September 2002 (Abl 2002 923) und vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42).
+[^56]: Aufgehoben am 17. März 1988.
+[^57]: Abs. 2 aufgehoben am 17. März 1988.
+[^58]: Neu eingefügt am 27. November 2003.
+[^59]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 17. März 1988 am 1. Februar 1989 (GS 17-781), vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 4. September 1996 am 1. Januar 1997 (Abl 1996 1571), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 22. November 2000 am 1. Januar 2001 (Abl 2001 91), vom 29. Mai 2002 am 1. September 2002 (Abl 2002 923), vom 27. November 2003 am 1. Februar 2004 (Abl 2004 42) und vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090).
