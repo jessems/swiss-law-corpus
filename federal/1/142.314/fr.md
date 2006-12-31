@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2006-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20060529-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 23 mai 2006)
+du 11 août 1999 (Etat le 5 décembre 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (loi),
@@ -29,7 +29,7 @@ Traitement des données personnelles
 1 L’Office fédéral des migrations3 (office fédéral) exploite les systèmes d’infor-
 
 mation suivants dans le cadre de l’exécution de ses tâches légales:
-a. et b ... 4
+a. et b ...4
 c.
 
 l’administration des prêts;
@@ -66,9 +66,8 @@ la banque de données LINGUA.
 
 sur les pays d’origine des requérants d’asile. Elle ne comprend aucune donnée sensible ou profil de la personnalité. Si un document ne provenant pas d’une source
 publique contient des noms de personnes, il est rendu anonyme avant d’être saisi
-dans la banque de données. Tous les collaborateurs de l’office fédéral et de la Commission suisse de recours en matière d’asile (CRA) ont accès aux données. L’office
-fédéral peut rendre accessibles, par une procédure d’appel, les informations contenues dans Artis:
-
+dans la banque de données. Tous les collaborateurs de l’office fédéral et le Tribunal
+administratif fédéral ont accès aux données.8 L’office fédéral peut rendre accessibles, par une procédure d’appel, les informations contenues dans Artis:
 RO 1999 2351
 1
 RS 142.31
@@ -76,9 +75,9 @@ RS 142.31
 Les renvois en dessous des titres médians portent sur les articles de la loi.
 3
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles.
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 4
-Abrogées par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 5
 Abrogée par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
@@ -86,6 +85,10 @@ Abrogée par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
 Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
 7
 Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
+8
+Nouvelle teneur de la phrase selon le ch. II 6 de l’O du 8 nov. 2006 portant adaptation
+d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur
+depuis le 1er janv. 2007 (RO 2006 4705).
 
 142.314
 
@@ -102,7 +105,7 @@ sur les pays d’origine des requérants d’asile pour accomplir leur travail;
 
 c.
 
-aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.8
+aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.9
 
 3 L’administration des prêts recense les prêts accordés aux réfugiés reconnus. Les
 
@@ -122,7 +125,7 @@ fédéral spécialisés dans l’analyse de documents judiciaires ont accès aux
 d’assistance fournies par les cantons ou sur leur mandat. Les collaborateurs de
 l’office fédéral chargés du remboursement des prestations d’assistance aux cantons
 ont accès aux données.
-7 ...9
+7 ...10
 8 La banque de données sur les cas médicaux contient l’exposé des faits et les déci-
 
 sions relatives aux cas médicaux. Elle permet la mise en place d’une procédure uniforme pour le traitement des cas médicaux. Les collaborateurs de l’office fédéral
@@ -130,17 +133,17 @@ chargés des cas médicaux ont accès aux données.
 9 La banque de données «Aide au retour individuelle» contient le décompte des
 
 sommes versées aux requérants au titre de l’aide au retour individuelle. Ont accès à
-cette banque de données les collaborateurs de l’office fédéral chargés de la surveillance en matière d’aide au retour individuelle et de son évaluation.10
+cette banque de données les collaborateurs de l’office fédéral chargés de la surveillance en matière d’aide au retour individuelle et de son évaluation.11
 10 La banque de données LINGUA renferme les noms des experts et des requérants
 d’asile pour lesquels une expertise de provenance LINGUA a été établie. Le contenu
 de l’expertise ne figure pas dans la banque de données. Ont accès à cette banque de
 données tous les collaborateurs de l’office fédéral travaillant au sein de l’unité
-LINGUA.11
+LINGUA.12
 
-8
 9
 10
 11
+12
 
 2
 
@@ -221,7 +224,7 @@ Droit de cité. Etablissement. Séjour
 (INTERPOL) concordent avec celles enregistrées par l’office fédéral, ce dernier
 décide, en vertu de l’art. 97, al. 1, de la loi, s’il est licite de transmettre les résultats à
 des autorités étrangères.
-Art. 6 à 812
+Art. 6 à 813
 Art. 9
 
 Communication dans des cas particuliers
@@ -245,7 +248,7 @@ l’objectif défini en la matière par la loi.
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 1113
+Art. 1114
 Art. 12
 
 Sécurité des données
@@ -254,29 +257,30 @@ Sécurité des données
 
 conformément aux dispositions sur la protection des données pour prévenir la perte,
 la falsification, la destruction et le traitement non autorisé des données.
-2 ... 14
-3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
+2 ...15
 
-s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
-effacer sans autorisation.
-12
 13
 14
+15
 
 4
 
-Abrogés par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 142.314
 
 O 3 sur l'asile
 
-4 et 5 ... 15
+3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
+
+s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
+effacer sans autorisation.
+4 et 5 ...16
 
 Art. 13
 
@@ -287,7 +291,7 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 ... 16
+1 ... 17
 2 L’office fédéral peut communiquer aux autorités, aux universités et à leurs instituts
 
 ainsi qu’à des organisations privées des données personnelles à des fins relevant de
@@ -301,12 +305,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-15
 16
+17
 
-Abrogés par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
-Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 5
@@ -315,13 +319,13 @@ d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 1
 
 Droit de cité. Etablissement. Séjour
 
-Annexes 1 et 217
+Annexes 1 et 218
 
-17
+18
 
 6
 
-Abrogées par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système
 d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 142.314
@@ -331,7 +335,7 @@ O 3 sur l'asile
 Annexe 3
 
 Modification du droit en vigueur
-L’ordonnance AUPER du 18 novembre 199218 est modifiée
+L’ordonnance AUPER du 18 novembre 199219 est modifiée
 comme il suit:
 Préambule
 ...
@@ -354,7 +358,7 @@ Abrogés
 Art. 18
 ...
 
-18
+19
 
 RS 142.315. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
