@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20050601-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur le droit international privé
 291
 
 (LDIP)
-du 18 décembre 1987 (Etat le 3 mai 2005)
+du 18 décembre 1987 (Etat le 18 avril 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1,
 vu l’art. 64 de la constitution2,
-vu le message du Conseil fédéral du 10 novembre 19823, 4
+vu le message du Conseil fédéral du 10 novembre 19823,4
 arrête:
 
 Chapitre 1
@@ -381,12 +381,12 @@ et réfugiés
 
 1 Une personne est réputée apatride lorsqu’elle est reconnue comme
 
-telle en vertu de la convention de New York du 28 septembre 19546
-relative au statut des apatrides ou lorsque les relations de cette personne avec son Etat national sont rompues au point que sa situation
+telle en vertu de la convention de New York du 28 septembre 1954
+relative au statut des apatrides6 ou lorsque les relations de cette personne avec son Etat national sont rompues au point que sa situation
 équivaut à celle d’un apatride.
 2 Une personne est réputée réfugiée lorsqu’elle est reconnue comme
 
-telle en vertu de la loi du 5 octobre 19797 sur l’asile.
+telle en vertu de la loi du 5 octobre 1979 sur l’asile7.
 3 Lorsque la présente loi s’applique aux apatrides et aux réfugiés, le
 
 domicile remplace la nationalité.
@@ -420,7 +420,7 @@ s’il n’y a pas de motif de refus au sens de l’art. 27.
 RS 0.142.40
 [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1
 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262
-art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31)
+art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31).
 
 291
 
@@ -711,7 +711,9 @@ suisse.
 Loi fédérale
 
 Art. 45
-III. Mariage célébré à l’étranger
+III. Mariage
+célébré
+à l’étranger
 
 1 Un mariage valablement célébré à l’étranger est reconnu en Suisse.
 2 Si la fiancée ou le fiancé sont suisses ou si tous deux ont leur domi-
@@ -720,7 +722,12 @@ cile en Suisse, le mariage célébré à l’étranger est reconnu, à moins
 qu’ils ne l’aient célébré à l’étranger dans l’intention manifeste d’éluder
 les dispositions sur l’annulation du mariage prévues par le droit
 suisse.8
-Art. 45a9
+3 Un
+
+mariage valablement célébré à l’étranger entre personnes du
+même sexe est reconnu en Suisse en tant que partenariat enregistré.9
+
+Art. 45a10
 IV. Majorité
 
 Les mineurs domiciliés en Suisse accèdent à la majorité par la célébration d’un mariage en Suisse ou par la reconnaissance d’un mariage
@@ -754,19 +761,18 @@ II. Droit
 applicable
 1. Principe
 
+8
+9
+10
+
 1 Les effets du mariage sont régis par le droit de l’Etat dans lequel les
 
 époux sont domiciliés.
-2 Lorsque les époux ne sont pas domiciliés dans le même Etat, les
-
-effets du mariage sont régis par le droit de l’Etat du domicile avec
-lequel la cause présente le lien le plus étroit.
-
-8
-9
 
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le
 1er janv. 2000 (RO 1999 1118 1142; FF 1996 I 1).
+Introduit par le ch. 17 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
 Introduit par le ch. II 2 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996
 (RO 1995 1126 1132; FF 1993 I 1093).
 
@@ -776,6 +782,10 @@ Introduit par le ch. II 2 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv
 
 Droit international privé
 
+2 Lorsque les époux ne sont pas domiciliés dans le même Etat, les
+
+effets du mariage sont régis par le droit de l’Etat du domicile avec
+lequel la cause présente le lien le plus étroit.
 3 Lorsque les autorités judiciaires ou administratives suisses du lieu
 
 d’origine sont compétentes en vertu de l’art. 47, elles appliquent le
@@ -785,7 +795,7 @@ Art. 49
 alimentaire
 
 L’obligation alimentaire entre époux est régie par la convention de La
-Haye du 2 octobre 197310 sur la loi applicable aux obligations alimentaires.
+Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires11.
 Art. 50
 
 III. Décisions
@@ -831,7 +841,7 @@ applicable
 de droit
 a. Principe
 
-10
+11
 
 12
 
@@ -839,8 +849,6 @@ a. Principe
 2 Les époux peuvent choisir le droit de l’Etat dans lequel ils sont tous
 
 deux domiciliés ou seront domiciliés après la célébration du mariage,
-ou le droit d’un Etat dont l’un d’eux a la nationalité. L’art. 23, al. 2,
-n’est pas applicable.
 
 RS 0.211.213.01
 
@@ -848,6 +856,8 @@ RS 0.211.213.01
 
 Loi fédérale
 
+ou le droit d’un Etat dont l’un d’eux a la nationalité. L’art. 23, al. 2,
+n’est pas applicable.
 Art. 53
 b. Modalités
 
@@ -907,22 +917,21 @@ Le contrat de mariage est valable quant à la forme s’il satisfait aux
 conditions du droit applicable au fond ou du droit du lieu où l’acte a
 été passé.
 
-4. Rapports
-juridiques avec
-les tiers
-
-1 Les effets du régime matrimonial sur un rapport juridique entre un
-
-Art. 57
-époux et un tiers sont régis par le droit de l’Etat dans lequel cet époux
-était domicilié au moment où ce rapport a pris naissance.
-
 13
 
 291
 
 Droit international privé
 
+Art. 57
+4. Rapports
+juridiques avec
+les tiers
+
+1 Les effets du régime matrimonial sur un rapport juridique entre un
+
+époux et un tiers sont régis par le droit de l’Etat dans lequel cet époux
+était domicilié au moment où ce rapport a pris naissance.
 2 Toutefois, ces effets sont régis par le droit applicable au régime
 
 matrimonial si le tiers connaissait ou devait connaître ce droit au
@@ -971,6 +980,8 @@ Art. 59
 I. Compétence
 1. Principe
 
+14
+
 Sont compétents pour connaître d’une action en divorce ou en séparation de corps:
 a.
 
@@ -981,24 +992,23 @@ b.
 les tribunaux suisses du domicile de l’époux demandeur, si
 celui-ci réside en Suisse depuis une année ou est suisse.
 
+291
+
+Loi fédérale
+
 Art. 60
 2. For d’origine
-
-14
 
 Lorsque les époux ne sont pas domiciliés en Suisse et que l’un d’eux
 est suisse, les tribunaux du lieu d’origine sont compétents pour connaître d’une action en divorce ou en séparation de corps, si l’action ne
 peut être intentée au domicile de l’un des époux ou si l’on ne peut raisonnablement exiger qu’elle le soit.
 
-291
-
-Loi fédérale
-
-Art. 61
 II. Droit
 applicable
 
 1 Le divorce et la séparation de corps sont régis par le droit suisse.
+
+Art. 61
 2 Toutefois, lorsque les époux ont une nationalité étrangère commune
 
 et qu’un seul est domicilié en Suisse, leur droit national commun est
@@ -1041,6 +1051,13 @@ effets accessoires du divorce ou de la séparation de corps. Sont réservées le
 l’obligation alimentaire entre époux (art. 49), au régime matrimonial
 (art. 52 à 57), aux effets de la filiation (art. 82 et 83) et à la protection
 des mineurs (art. 85).
+
+15
+
+291
+
+Droit international privé
+
 Art. 64
 V. Complément
 ou modification
@@ -1052,13 +1069,7 @@ complément ou en modification d’un jugement de divorce ou de séparation de c
 en vertu des art. 59 ou 60. Sont réservées les dispositions de la présente loi sur la protection des mineurs (art. 85).
 2 L’action en complément ou en modification du divorce ou de la sépa-
 
-ration de corps est régie par le droit applicable au divorce ou à la séparation de corps. Sont réservées les dispositions de la présente loi relati15
-
-291
-
-Droit international privé
-
-ves au nom (art. 37 à 40), à l’obligation alimentaire entre époux
+ration de corps est régie par le droit applicable au divorce ou à la séparation de corps. Sont réservées les dispositions de la présente loi relatives au nom (art. 37 à 40), à l’obligation alimentaire entre époux
 (art. 49), au régime matrimonial (art. 52 à 57), aux effets de la filiation
 (art. 82 et 83) et à la protection des mineurs (art. 85).
 Art. 65
@@ -1088,6 +1099,66 @@ c.
 
 lorsque l’époux défendeur a expressément consenti à la reconnaissance de la décision en Suisse.
 
+Chapitre 3a12
+
+Partenariat enregistré
+
+Art. 65a
+I. Application du
+chap. 3
+
+12
+
+16
+
+Les dispositions du chap. 3 s’appliquent par analogie au partenariat
+enregistré, à l’exception des art. 43, al. 2, et 44, al. 2.
+
+Introduit par le ch. 17 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
+depuis le 1er janv. 2007 (RS 211.231).
+
+291
+
+Loi fédérale
+
+Art. 65b
+II. For en cas
+de dissolution
+du partenariat
+enregistré
+
+Lorsque les partenaires ne sont pas domiciliés en Suisse et qu’aucun
+d’eux n’est Suisse, les tribunaux suisses du lieu d’enregistrement sont
+compétents pour connaître des actions ou des requêtes relatives à la
+dissolution du partenariat enregistré, si l’action ne peut être intentée ou
+la requête déposée devant le tribunal du domicile de l’un des partenaires, ou si l’on ne peut raisonnablement exiger qu’elles le soient.
+
+III. Droit
+applicable
+
+1 Lorsque le droit applicable en vertu du chap. 3 ne connaît pas de dis-
+
+Art. 65c
+positions applicables au partenariat enregistré, le droit suisse est applicable, sous réserve de l’art. 49.
+2 En sus des droits désignés par l’art. 52, al. 2, les partenaires peuvent
+
+choisir le droit de l’Etat dans lequel le partenariat a été enregistré.
+Art. 65d
+IV. Décisions ou
+mesures de l’Etat
+d’enregistrement
+
+Les décisions ou mesures étrangères sont reconnues en Suisse:
+a.
+
+lorsqu’elles ont été rendues dans l’Etat dans lequel le partenariat a été enregistré, et
+
+b.
+
+si l’action ne pouvait être intentée ou la requête déposée dans
+un Etat étranger dont la compétence est reconnue en Suisse
+selon les dispositions du chap. 3, ou si l’on ne pouvait raisonnablement exiger qu’elles le soient.
+
 Chapitre 4
 Section 1
 
@@ -1105,8 +1176,6 @@ Art. 67
 
 2. For d’origine
 
-16
-
 Lorsque les parents ne sont pas domiciliés en Suisse et que l’enfant n’y
 a pas de résidence habituelle, les tribunaux du lieu d’origine suisse de
 l’un des parents sont compétents pour connaître d’une action relative à
@@ -1114,9 +1183,11 @@ la constatation ou à la contestation de la filiation, si l’action ne peut
 être intentée, ni au domicile de l’un des parents, ni à la résidence habituelle de l’enfant, ou si l’on ne peut raisonnablement exiger qu’elle le
 soit.
 
+17
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 68
 II. Droit
@@ -1124,7 +1195,6 @@ applicable
 1. Principe
 
 1 L’établissement, la constatation et la contestation de la filiation sont
-
 régis par le droit de l’Etat de la résidence habituelle de l’enfant.
 2 Toutefois, si aucun des parents n’est domicilié dans l’Etat de la rési-
 
@@ -1179,15 +1249,16 @@ Art. 72
 II. Droit
 applicable
 
+18
+
 1 La reconnaissance en Suisse peut être faite conformément au droit de
 
 l’Etat de la résidence habituelle de l’enfant, au droit de son Etat national, au droit du domicile ou au droit de l’Etat national de la mère ou du
 père. La date de la reconnaissance est déterminante.
-17
 
 291
 
-Droit international privé
+Loi fédérale
 
 2 La forme de la reconnaissance en Suisse est régie par le droit suisse.
 3 La contestation de la reconnaissance est régie par le droit suisse.
@@ -1249,11 +1320,11 @@ droit suisse.
 du domicile ou dans l’Etat national de l’adoptant ou des époux adoptants et qu’il en résulterait un grave préjudice pour l’enfant, l’autorité
 tient compte en outre des conditions posées par le droit de l’Etat en
 
-18
+19
 
 291
 
-Loi fédérale
+Droit international privé
 
 question. Si, malgré cela, la reconnaissance ne paraît pas assurée,
 l’adoption ne doit pas être prononcée.
@@ -1305,6 +1376,8 @@ Art. 81
 3. Prétentions
 de tiers
 
+20
+
 Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents
 pour connaître:
 a.
@@ -1315,11 +1388,9 @@ b.
 
 des demandes de la mère en prestations d’entretien et en remboursement des dépenses occasionnées par la naissance.
 
-19
-
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 82
 II. Droit
@@ -1342,7 +1413,7 @@ alimentaire
 
 1 L’obligation alimentaire entre parents et enfant est régie par la con-
 
-vention de La Haye du 2 octobre 197311 sur la loi applicable aux obligations alimentaires.
+vention de La Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires13.
 2 Dans la mesure où les droits à l’entretien de la mère et le rembour-
 
 sement des dépenses occasionnées par la naissance ne sont pas réglés
@@ -1367,23 +1438,22 @@ Tutelle et autres mesures protectrices
 Art. 85
 1 En matière de protection des mineurs, la compétence des autorités
 
-judiciaires ou administratives suisses, la loi applicable et la reconnaissance des décisions ou mesures étrangères sont régies par la convention de La Haye du 5 octobre 196112 concernant la compétence des
-autorités et la loi applicable en matière de protection des mineurs.
+judiciaires ou administratives suisses, la loi applicable et la reconnaissance des décisions ou mesures étrangères sont régies par la convention de La Haye du 5 octobre 1961 concernant la compétence des autorités et la loi applicable en matière de protection des mineurs14.
 2 La convention s’applique par analogie aux personnes qui sont majeu-
 
 res ou qui sont mineures au sens du seul droit suisse ou aux personnes
 qui n’ont pas leur résidence habituelle dans un Etat contractant.
-11
-12
-
-20
+13
+14
 
 RS 0.211.213.01
 RS 0.211.231.01
 
+21
+
 291
 
-Loi fédérale
+Droit international privé
 
 3 Les
 
@@ -1437,14 +1507,14 @@ Art. 89
 4. Mesures
 conservatoires
 
+22
+
 Si le défunt avait son dernier domicile à l’étranger et laisse des biens
 en Suisse, les autorités suisses du lieu de situation de ces biens prennent les mesures nécessaires à la protection provisionnelle de ceux-ci.
 
-21
-
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 90
 II. Droit
@@ -1482,7 +1552,8 @@ Art. 92
 1 Le droit applicable à la succession détermine en quoi consiste la suc3. Domaine du
 statut successoral
 cession, qui est appelé à succéder, pour quelle part et qui répond des
-et de la liquidation
+et de la
+liquidation
 dettes successorales, quelles institutions de droit successoral peuvent
 
 être invoquées, quelles mesures peuvent être ordonnées et à quelles
@@ -1495,8 +1566,8 @@ Art. 93
 
 1 La validité des testaments est régie quant à la forme par la conven-
 
-tion de La Haye du 5 octobre 196113 sur les conflits de lois en matière
-de forme des dispositions testamentaires.
+tion de La Haye du 5 octobre 1961 sur les conflits de lois en matière
+de forme des dispositions testamentaires15.
 2 Cette convention s’applique par analogie à la forme d’autres disposi-
 
 tions pour cause de mort.
@@ -1504,9 +1575,7 @@ Art. 94
 5. Capacité de
 disposer
 
-13
-
-22
+15
 
 Une personne peut disposer pour cause de mort si, au moment de disposer, elle en a la capacité en vertu du droit de l’Etat de son domicile
 ou de sa résidence habituelle, ou en vertu du droit de l’un de ses Etats
@@ -1514,9 +1583,11 @@ nationaux.
 
 RS 0.211.312.1
 
+23
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 95
 6. Pactes successoraux et autres
@@ -1586,22 +1657,23 @@ Art. 98
 la résidence habituelle du défendeur sont compétents pour connaître
 des actions réelles mobilières.
 
-23
+24
 
 291
 
-Droit international privé
+Loi fédérale
 
 2 Si le défendeur n’a ni domicile ni résidence habituelle en Suisse, les
 
 tribunaux suisses du lieu de situation des biens sont compétents.
-Art. 98a14
+Art. 98a16
 3. Biens culturels
 
 Le tribunal du domicile ou du siège du défendeur ou le tribunal du lieu
 où se trouve le bien culturel est compétent pour connaître des actions
 en retour au sens de l’art. 9 de la loi du 20 juin 2003 sur le transfert des
-biens culturels15.
+biens culturels17.
+Art. 99
 
 II. Droit
 applicable
@@ -1609,7 +1681,6 @@ applicable
 
 1 Les droits réels immobiliers sont régis par le droit du lieu de situation
 
-Art. 99
 de l’immeuble.
 2 Les
 
@@ -1650,18 +1721,18 @@ exigences du droit suisse, cette réserve de propriété conserve néanmoins sa 
 3 Le tiers de bonne foi ne pourra se voir opposer l’existence de pareille
 
 réserve de propriété constituée à l’étranger.
-14
-15
-
-24
+16
+17
 
 Introduit par l’art. 32 ch. 3 de la loi du 20 juin 2003 sur le transfert des biens culturels,
 en vigueur depuis le 1er juin 2005 (RS 444.1).
 RS 444.1
 
+25
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 103
 d. Réserve de
@@ -1671,13 +1742,13 @@ l’exportation
 
 La réserve de propriété constituée sur une chose mobilière destinée à
 l’exportation est régie par le droit de l’Etat de destination.
+Art. 104
 
 e. Election de
 droit
 
 1 Les parties peuvent soumettre l’acquisition et la perte de droits réels
 
-Art. 104
 mobiliers au droit de l’Etat d’expédition ou de destination ou au droit
 qui régit l’acte juridique de base.
 2 L’élection de droit n’est pas opposable aux tiers.
@@ -1732,13 +1803,15 @@ III. Décisions
 1 Les décisions étrangères en matière de droits réels immobiliers sont
 
 Art. 108
+
+26
+
 reconnues en Suisse lorsqu’elles ont été rendues dans l’Etat dans
 lequel le bien est situé ou lorsqu’elles sont reconnues dans cet Etat.
-25
 
 291
 
-Droit international privé
+Loi fédérale
 
 2 Les décisions étrangères en matière de droits réels mobiliers sont
 
@@ -1799,15 +1872,15 @@ Art. 111
 III. Décisions
 étrangères
 
-26
-
 1 Les décisions étrangères relatives à la violation de droits de propriété
 
 intellectuelle sont reconnues en Suisse:
 
+27
+
 291
 
-Loi fédérale
+Droit international privé
 
 a.
 
@@ -1869,11 +1942,11 @@ du fournisseur.
 
 cile ou de sa résidence habituelle.
 
-27
+28
 
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 115
 4. Contrats
@@ -1888,7 +1961,7 @@ for de son domicile ou de sa résidence habituelle en Suisse.
 3 Les tribunaux suisses du lieu dans lequel un travailleur en prove-
 
 nance de l’étranger est détaché, pour une période limitée et pour y exécuter tout ou partie de sa prestation de travail, sont également compétents pour connaître des actions relatives aux conditions de travail et
-de salaire devant s’appliquer à cette prestation.16
+de salaire devant s’appliquer à cette prestation.18
 Art. 116
 II. Droit
 applicable
@@ -1920,9 +1993,7 @@ contrat est conclu dans l’exercice d’une activité professionnelle ou
 commerciale, son établissement.
 3 Par prestation caractéristique, on entend notamment:
 
-16
-
-28
+18
 
 a.
 
@@ -1950,19 +2021,21 @@ garantie ou de cautionnement.
 Introduit par le ch. 1 de l’annexe à la loi du 8 oct. 1999 sur les travailleurs détachés,
 en vigueur depuis le 1er juin 2004 (RS 823.20).
 
-Loi fédérale
+29
 
 291
 
+Droit international privé
+
+Art. 118
 2. En particulier
 a. Vente
 mobilière
 
 1 Les ventes mobilières sont régies par la convention de La Haye du
 
-Art. 118
-15 juin 195517 sur la loi applicable aux ventes à caractère international
-d’objets mobiliers corporels.
+15 juin 1955 sur la loi applicable aux ventes à caractère international
+d’objets mobiliers corporels19.
 2 L’art. 120 est réservé.
 
 Art. 119
@@ -2016,15 +2089,15 @@ Etats, le contrat de travail est régi par le droit de l’Etat de l’établiss
 3 Les parties peuvent soumettre le contrat de travail au droit de l’Etat
 
 dans lequel le travailleur a sa résidence habituelle ou dans lequel l’employeur a son établissement, son domicile ou sa résidence habituelle.
-17
+19
+
+30
 
 RS 0.221.211.4
 
-29
-
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 122
 e. Contrats
@@ -2033,6 +2106,7 @@ de propriété
 intellectuelle
 
 1 Les contrats portant sur la propriété intellectuelle sont régis par le
+
 droit de l’Etat dans lequel celui qui transfert ou concède le droit de
 propriété intellectuelle a sa résidence habituelle.
 2 L’élection de droit est admise.
@@ -2086,11 +2160,11 @@ et le tiers contractant sont régies par le droit de l’Etat de l’établissem
 n’est pas reconnaissable pour le tiers contractant, par le droit de l’Etat
 dans lequel le représentant déploie son activité prépondérante dans le
 cas d’espèce.
-30
+31
 
 291
 
-Loi fédérale
+Droit international privé
 
 3 Lorsque le représentant est lié au représenté par un contrat de travail
 
@@ -2145,17 +2219,17 @@ mêmes motifs juridiques, l’action peut être intentée contre tous devant
 le même juge compétent; le juge saisi en premier lieu a la compétence
 exclusive.
 
-31
+32
+
+Loi fédérale
 
 291
 
-Droit international privé
-
-Art. 130
 2. En particulier
 
 1 Les tribunaux suisses du lieu où l’événement dommageable s’est pro-
 
+Art. 130
 duit sont compétents pour connaître des actions relatives aux dommages causés par une installation nucléaire ou le transport de substances
 nucléaires.
 2 Lorsque ce lieu ne peut pas être déterminé, l’action peut être portée:
@@ -2175,7 +2249,7 @@ est domicilié ou a élu domicile.
 
 fichier peuvent être intentées devant les tribunaux mentionnés à
 l’art. 129 ou devant les tribunaux suisses du lieu où le fichier est géré
-ou utilisé.18
+ou utilisé.20
 Art. 131
 3. Action directe
 contre l’assureur
@@ -2212,16 +2286,16 @@ un autre Etat, le droit de cet Etat est applicable si l’auteur devait prévoir
 
 rapport juridique existant entre auteur et lésé, les prétentions fondées
 sur cet acte sont régies par le droit applicable à ce rapport juridique.
-18
-
-32
+20
 
 Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données,
 en vigueur depuis le 1er juillet 1993 (RS 235.1).
 
+33
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 134
 2. En particulier
@@ -2230,7 +2304,7 @@ de la circulation
 routière
 
 Les prétentions résultant d’accidents de la circulation routière sont
-régies par la convention de La Haye du 4 mai 197119 sur la loi applicable en matière d’accidents de la circulation routière.
+régies par la convention de La Haye du 4 mai 1971 sur la loi applicable en matière d’accidents de la circulation routière21.
 Art. 135
 
 b. Responsabilité 1 Les prétentions fondées sur un défaut ou une description défectueuse
@@ -2278,15 +2352,15 @@ par le droit de l’Etat sur le marché duquel l’entrave produit directement s
 régies par le droit étranger, on ne peut, en Suisse, accorder d’autres
 indemnités que celles qui seraient allouées pour une entrave à la concurrence en vertu du droit suisse.
 
-19
+21
+
+34
 
 RS 0.741.31
 
-33
-
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 138
 e. Immissions
@@ -2295,13 +2369,13 @@ Les prétentions résultant des immissions dommageables provenant
 d’un immeuble sont régies, au choix du lésé, par le droit de l’Etat dans
 lequel l’immeuble est situé ou par le droit de l’Etat dans lequel le
 résultat s’est produit.
-Art. 139
 
 f. Atteinte à la
 personnalité
 
 1 Les prétentions fondées sur une atteinte à la personnalité par les
 
+Art. 139
 médias, notamment par la voie de la presse, de la radio, de la télévision
 ou de tout autre moyen public d’information, sont régies, au choix du
 lésé:
@@ -2326,7 +2400,7 @@ paru ou l’émission a été diffusée.
 3 L’al. 1 s’applique également aux atteintes à la personnalité résultant
 
 du traitement de données personnelles ainsi qu’aux entraves mises à
-l’exercice du droit d’accès aux données personnelles.20
+l’exercice du droit d’accès aux données personnelles.22
 Art. 140
 3. Règles
 spéciales
@@ -2340,9 +2414,7 @@ Art. 141
 b. Action directe
 contre l’assureur
 
-20
-
-34
+22
 
 Le lésé peut diriger l’action directement contre l’assureur du responsable si le droit applicable à l’acte illicite ou le droit applicable au
 contrat d’assurance le prévoit.
@@ -2350,16 +2422,18 @@ contrat d’assurance le prévoit.
 Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données,
 en vigueur depuis le 1er juillet 1993 (RS 235.1).
 
-Loi fédérale
+35
 
 291
 
+Droit international privé
+
+Art. 142
 4. Domaine du
 droit applicable
 
 1 Le droit applicable à l’acte illicite détermine notamment la capacité
 
-Art. 142
 délictuelle, les conditions et l’étendue de la responsabilité, ainsi que la
 personne du responsable.
 2 Les règles de sécurité et de comportement en vigueur au lieu de
@@ -2421,11 +2495,11 @@ au contrat de cession.
 cessionnaire sont régies par le droit applicable au rapport juridique à la
 base de la cession.
 
-35
+36
 
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 146
 2. Cession légale
@@ -2482,14 +2556,14 @@ lorsqu’elles ont été rendues dans l’Etat de la résidence habituelle du d�
 
 a.
 
-36
-
 lorsque la décision porte sur une obligation contractuelle,
 qu’elle a été rendue dans l’Etat de l’exécution et que le défendeur n’était pas domicilié en Suisse;
 
+37
+
 291
 
-Loi fédérale
+Droit international privé
 
 b.
 
@@ -2546,11 +2620,11 @@ connaître des actions contre un sociétaire ou une autre personne responsable e
 3 Nonobstant une élection de for, les tribunaux suisses du lieu d’émission publique sont en outre compétents lorsque l’action en responsabilité est intentée pour cause d’émission de titres de participation et
 d’emprunts.
 
-37
+38
 
 291
 
-Droit international privé
+Loi fédérale
 
 Art. 152
 2. Responsabilité
@@ -2576,7 +2650,6 @@ de protection
 Les mesures destinées à protéger les biens sis en Suisse de sociétés qui
 ont leur siège à l’étranger ressortissent aux autorités judiciaires ou
 administratives suisses du lieu de situation des biens à protéger.
-Art. 154
 
 III. Droit
 applicable
@@ -2584,6 +2657,7 @@ applicable
 
 1 Les sociétés sont régies par le droit de l’Etat en vertu duquel elles
 
+Art. 154
 sont organisées si elles répondent aux conditions de publicité ou d’enregistrement prescrites par ce droit ou, dans le cas où ces prescriptions
 n’existent pas, si elles se sont organisées selon le droit de cet Etat.
 2 La société qui ne remplit pas ces conditions est régie par le droit de
@@ -2592,8 +2666,6 @@ l’Etat dans lequel elle est administrée en fait.
 Art. 155
 2. Domaine du
 droit applicable
-
-38
 
 Sous réserve des art. 156 à 161, le droit applicable à la société régit
 notamment:
@@ -2636,9 +2708,11 @@ i.
 le pouvoir de représentation des personnes agissant pour la
 société, conformément à son organisation.
 
+39
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 156
 IV. Rattachements spéciaux
@@ -2654,13 +2728,13 @@ d’emprunts au moyen de prospectus, circulaires ou autres publications
 analogues, sont régies soit par le droit applicable à la société, soit par
 le droit de l’Etat d’émission.
 
+Art. 157
 2. Protection du
 nom et de la
 raison sociale
 
 1 La protection du nom et de la raison sociale des sociétés inscrites au
 
-Art. 157
 registre suisse du commerce contre les atteintes portées en Suisse est
 régie par le droit suisse.
 2 A défaut d’inscription au registre suisse du commerce, la protection
@@ -2700,13 +2774,12 @@ domiciliée en Suisse et être inscrite au registre du commerce.
 
 toire au registre du commerce.
 
-39
+40
+
+Loi fédérale
 
 291
 
-Droit international privé
-
-Art. 161
 VI. Transfert,
 fusion, scission
 et transfert de
@@ -2715,10 +2788,11 @@ patrimoine
 d’une société
 de l’étranger en
 Suisse
-a. Principe21
+a. Principe23
 
 1 Si le droit étranger qui la régit le permet, une société étrangère peut,
 
+Art. 161
 sans procéder à une liquidation ni à une nouvelle fondation, se soumettre au droit suisse. Elle doit satisfaire aux conditions fixées par le
 droit étranger et pouvoir s’adapter à l’une des formes d’organisation
 du droit suisse.
@@ -2728,7 +2802,7 @@ même si les conditions fixées par le droit étranger ne sont pas réunies,
 notamment si des intérêts suisses importants sont en jeu.
 Art. 162
 b. Moment
-déterminant22
+déterminant24
 
 1 Une société tenue, en vertu du droit suisse, de se faire inscrire au
 
@@ -2743,8 +2817,8 @@ d’organisation du droit suisse.
 3 Avant de se faire inscrire, une société de capitaux est tenue de prou-
 
 ver, en produisant un rapport délivré par un réviseur particulièrement
-qualifié au sens de l’art. 727b CO23, que son capital est couvert conformément au droit suisse.24
-Art. 16325
+qualifié au sens de l’art. 727b CO25, que son capital est couvert conformément au droit suisse.26
+Art. 16327
 2. Transfert
 d’une société de
 la Suisse à
@@ -2758,16 +2832,14 @@ vertu du droit étranger.
 2 Les créanciers doivent être sommés de produire leurs créances par un
 
 appel public les informant du changement projeté de statut juridique.
-L’art. 46 de la loi du 3 octobre 2003 sur la fusion26 s’applique par
+L’art. 46 de la loi du 3 octobre 2003 sur la fusion28 s’applique par
 analogie.
-21
-22
 23
 24
 25
 26
-
-40
+27
+28
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
 depuis le 1er juillet 2004 (RS 221.301).
@@ -2780,15 +2852,17 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusi
 depuis le 1er juillet 2004 (RS 221.301).
 RS 221.301
 
+41
+
 291
 
-Loi fédérale
+Droit international privé
 
 3 Sont réservées les dispositions relatives aux mesures conservatoires
 
 en cas de conflits internationaux au sens de l’art. 61 de la loi fédérale
-du 8 octobre 1982 sur l’approvisionnement du pays27.
-Art. 163a28
+du 8 octobre 1982 sur l’approvisionnement du pays29.
+Art. 163a30
 3. Fusion
 a. Fusion de
 l’étranger vers
@@ -2801,7 +2875,7 @@ suisse (combinaison par immigration) si le droit applicable à la société
 étrangère l’autorise et si les conditions fixées par ce droit sont réunies.
 2 Pour le reste, la fusion est régie par le droit suisse.
 
-Art. 163b29
+Art. 163b31
 b. Fusion de la
 Suisse vers
 l’étranger
@@ -2825,19 +2899,21 @@ applicables à la société transférante.
 3 Les créanciers sont sommés de produire leurs créances par un appel
 
 public en Suisse les informant de la fusion projetée. L’art. 46 de la loi
-du 3 octobre 2003 sur la fusion30 s’applique par analogie.
+du 3 octobre 2003 sur la fusion32 s’applique par analogie.
 4 Pour le reste, la fusion est régie par le droit applicable à la société
 
 étrangère reprenante.
-Art. 163c31
+Art. 163c33
 c. Contrat
 de fusion
 
-27
-28
 29
 30
 31
+32
+33
+
+42
 
 1 Le contrat de fusion doit respecter les dispositions impératives des
 
@@ -2853,11 +2929,9 @@ RS 221.301
 Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
 1er juillet 2004 (RS 221.301).
 
-41
-
 291
 
-Droit international privé
+Loi fédérale
 
 2 Pour le reste, le contrat de fusion est régi par le droit choisi par les
 
@@ -2865,7 +2939,7 @@ parties. A défaut d’élection de droit, le contrat de fusion est régi par le
 droit de l’Etat avec lequel il présente les liens les plus étroits. Ces liens
 sont présumés exister avec l’Etat dont l’ordre juridique régit la société
 reprenante.
-Art. 163d32
+Art. 163d34
 4. Scission et
 transfert de
 patrimoine
@@ -2882,7 +2956,7 @@ droit applicable à la société qui se scinde ou qui transfère son patrimoine 
 
 au contrat de scission si les conditions fixées à l’art. 163c, al. 2, sont
 réunies. Ces règles valent par analogie pour le contrat de transfert.
-Art. 16433
+Art. 16435
 5. Dispositions
 communes
 a. Radiation du
@@ -2893,7 +2967,7 @@ commerce
 
 radiée que si le rapport d’un réviseur particulièrement qualifié atteste
 que les créanciers ont obtenu des sûretés ou ont été désintéressés
-conformément à l’art. 46 de la loi du 3 octobre 2003 sur la fusion34 ou
+conformément à l’art. 46 de la loi du 3 octobre 2003 sur la fusion36 ou
 encore qu’ils consentent à la radiation.
 2 Lorsqu’une
 
@@ -2902,11 +2976,9 @@ s’unit à elle pour fonder une nouvelle société étrangère ou qu’une
 société suisse se scinde au profit de sociétés étrangères, il convient en
 outre:
 
-32
-33
 34
-
-42
+35
+36
 
 a.
 
@@ -2926,11 +2998,13 @@ Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusi
 depuis le 1er juillet 2004 (RS 221.301).
 RS 221.301
 
+43
+
 291
 
-Loi fédérale
+Droit international privé
 
-Art. 164a35
+Art. 164a37
 b. Lieu de la
 poursuite et for
 
@@ -2940,13 +3014,13 @@ société étrangère reprend une société suisse, qu’elle
 s’unit à elle pour fonder une nouvelle société étrangère ou qu’une
 société suisse se scinde au profit de sociétés étrangères, l’action
 demandant l’examen des parts sociales ou des droits de sociétariat
-conformément à l’art. 105 de la loi du 3 octobre 2003 sur la fusion36
+conformément à l’art. 105 de la loi du 3 octobre 2003 sur la fusion38
 peut également être introduite au siège suisse du sujet transférant.
 2 Le lieu de la poursuite et le for en Suisse subsistent aussi longtemps
 
 que les créanciers ou les titulaires de parts n’ont pas été désintéressés
 ou que leurs créances n’ont pas été garanties.
-Art. 164b37
+Art. 164b39
 c. Transfert,
 fusion, scission
 et transfert de
@@ -2959,7 +3033,7 @@ sont valables en vertu des ordres juridiques concernés.
 Art. 165
 
 VII. Décisions
-étrangères38
+étrangères40
 
 1 Les décisions étrangères relatives à une prétention relevant du droit
 
@@ -2982,10 +3056,12 @@ Suisse, lorsqu’elles ont été rendues dans l’Etat dans lequel l’émission
 publique de titres de participation ou d’emprunts a été faite et que le
 défendeur n’était pas domicilié en Suisse.
 
-35
-36
 37
 38
+39
+40
+
+44
 
 Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le
 1er juillet 2004 (RS 221.301).
@@ -2995,11 +3071,9 @@ Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en v
 Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
 depuis le 1er juillet 2004 (RS 221.301).
 
-43
-
 291
 
-Droit international privé
+Loi fédérale
 
 Chapitre 11 Faillite et concordat
 Art. 166
@@ -3025,7 +3099,7 @@ rendue.
 2 Si le débiteur a une succursale en Suisse, la procédure prévue à
 
 l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite39 est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
+dettes et la faillite41 est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
 Art. 167
 II. Procédure
 1. Compétence
@@ -3049,7 +3123,7 @@ conservatoires
 Dès le dépôt de la requête en reconnaissance de la décision de faillite
 rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165
 et 170 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et
-la faillite40.
+la faillite42.
 Art. 169
 
 3. Publication
@@ -3063,20 +3137,20 @@ publiée.
 
 lites, au conservateur du registre foncier, au préposé au registre du
 commerce du lieu de situation des biens et, le cas échéant, à l’Institut
-fédéral de la Propriété intellectuelle41. Il en va de même de la clôture
-39
-40
+fédéral de la Propriété intellectuelle43. Il en va de même de la clôture
 41
-
-44
+42
+43
 
 RS 281.1
 RS 281.1
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
+45
+
 291
 
-Loi fédérale
+Droit international privé
 
 et de la suspension de la procédure de faillite ainsi que de la révocation
 de la faillite.
@@ -3099,7 +3173,7 @@ Art. 171
 révocatoire
 
 L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite42. Elle peut
+du 11 avril 1889 sur la poursuite pour dettes et la faillite44. Elle peut
 également être intentée par l’administration de la faillite étrangère ou
 par l’un des créanciers qui en ont le droit.
 
@@ -3111,13 +3185,13 @@ Art. 172
 a.
 
 les créanciers gagistes désignés à l’art. 219 de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite43 et
+du 11 avril 1889 sur la poursuite pour dettes et la faillite45 et
 
-b.44 les créanciers non-gagistes privilégiés qui ont leur domicile en
+b.46 les créanciers non-gagistes privilégiés qui ont leur domicile en
 Suisse.
 2 Seuls les créanciers mentionnés à l’al. 1 peuvent intenter l’action en
 
-contestation de l’état de collocation prévue à l’art. 250 de la loi fédérale sur la poursuite pour dettes et la faillite.
+contestation de l’état de collocation prévue à l’art. 250 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
 3 Lorsqu’un créancier a déjà été partiellement désintéressé dans une
 
 procédure étrangère liée à la faillite, le montant qu’il a obtenu est
@@ -3135,20 +3209,20 @@ de collocation
 2 Ce solde ne peut être remis qu’après reconnaissance de l’état de col-
 
 location étranger.
-42
-43
 44
+45
+46
+
+46
 
 RS 281.1
 RS 281.1
 Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 
-45
-
 291
 
-Droit international privé
+Loi fédérale
 
 3 Le tribunal suisse compétent pour la reconnaissance de la décision de
 
@@ -3163,9 +3237,9 @@ collocation
 
 1 Lorsque l’état de collocation étranger ne peut pas être reconnu, le
 
-solde est réparti entre les créanciers de la troisième classe45, selon
+solde est réparti entre les créanciers de la troisième classe47, selon
 l’art. 219, al. 4, de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite46, s’ils sont domiciliés en Suisse.
+dettes et la faillite48, s’ils sont domiciliés en Suisse.
 2 Il en va de même lorsque l’état de collocation n’est pas déposé aux
 
 fins de reconnaissance dans le délai fixé par le juge.
@@ -3191,24 +3265,23 @@ parties n’avait, au moment de la conclusion de la convention d’arbitrage, ni
 2 Les dispositions du présent chapitre ne s’appliquent pas lorsque les
 
 parties ont exclu par écrit son application et qu’elles sont convenues
-d’appliquer exclusivement les règles de la procédure cantonale en
-matière d’arbitrage.
+d’appliquer exclusivement les règles de la procédure cantonale en matière d’arbitrage.
 3 Les parties en cause ou l’institution d’arbitrage désignée par elles ou,
 
 à défaut, les arbitres déterminent le siège du tribunal arbitral.
 
-45
-46
-
-46
+47
+48
 
 Nouvelle classe selon le ch. 22 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
 RS 281.1
 
+47
+
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 177
 II. Arbitrabilité
@@ -3255,6 +3328,8 @@ Art. 180
 2. Récusation
 des arbitres
 
+48
+
 1 Un arbitre peut être récusé:
 
 a.
@@ -3272,11 +3347,9 @@ c.
 lorsque les circonstances permettent de douter légitimement de
 son indépendance.
 
-47
-
 291
 
-Droit international privé
+Loi fédérale
 
 2 Une partie ne peut récuser un arbitre qu’elle a nommé ou qu’elle a
 
@@ -3315,10 +3388,12 @@ provisionnelles
 et mesures
 conservatoires
 
-1 Sauf convention contraire, le tribunal arbitral peut ordonner des me-
+1 Sauf
 
-sures provisionnelles ou des mesures conservatoires à la demande
+convention contraire, le tribunal arbitral peut ordonner des
+mesures provisionnelles ou des mesures conservatoires à la demande
 d’une partie.
+
 2 Si la partie concernée ne s’y soumet pas volontairement, le tribunal
 
 arbitral peut requérir le concours du juge compétent. Celui-ci applique
@@ -3335,11 +3410,11 @@ Art. 184
 tration de la preuve, le tribunal arbitral, ou les parties d’entente avec
 lui, peuvent requérir le concours du juge du siège du tribunal arbitral;
 ce juge applique son propre droit.
-48
+49
 
 291
 
-Loi fédérale
+Droit international privé
 
 Art. 185
 4. Autres cas du
@@ -3392,6 +3467,8 @@ définitif.
 Recours
 1. Principe
 
+50
+
 1 La sentence est définitive dès sa communication.
 2 Elle ne peut être attaquée que:
 
@@ -3410,11 +3487,9 @@ lorsque le tribunal arbitral a statué au-delà des demandes dont
 il était saisi ou lorsqu’il a omis de se prononcer sur un des
 chefs de la demande;
 
-49
-
 291
 
-Droit international privé
+Loi fédérale
 
 d.
 
@@ -3429,24 +3504,19 @@ lorsque la sentence est incompatible avec l’ordre public.
 
 l’al. 2, let. a et b, est ouvert; le délai court dès la communication de la
 décision.
-Art. 191
+Art. 19149
 2. Autorité de
 recours
 
-1 Le cours n’est ouvert que devant le Tribunal fédéral. La procédure
+Le recours n’est ouvert que devant le Tribunal fédéral. La procédure
+est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral50.
 
-est régie par les dispositions de la loi fédérale d’organisation judiciaire
-du 16 décembre 194347 relatives au recours de droit public.
-2 Toutefois, les parties peuvent convenir qu’en lieu et place du Tribu-
-
-nal fédéral, ce soit le juge du siège du tribunal arbitral qui statue définitivement. Les cantons désignent à cette fin une autorité cantonale
-unique.
-Art. 192
 X. Renonciation
 au recours
 
 1 Si deux parties n’ont ni domicile, ni résidence habituelle, ni établis-
 
+Art. 192
 sement en Suisse, elles peuvent, par une déclaration expresse dans la
 convention d’arbitrage ou un accord écrit ultérieur, exclure tout
 recours contre les sentences du tribunal arbitral; elles peuvent aussi
@@ -3455,8 +3525,8 @@ l’art. 190, al. 2.
 2 Lorsque les parties ont exclu tout recours contre les sentences et que
 
 celles-ci doivent être exécutées en Suisse, la convention de New York
-du 10 juin 195848 pour la reconnaissance et l’exécution des sentences
-arbitrales étrangères s’applique par analogie.
+du 10 juin 1958 pour la reconnaissance et l’exécution des sentences
+arbitrales étrangères51 s’applique par analogie.
 Art. 193
 XI. Dépôt et
 certificat de
@@ -3472,27 +3542,31 @@ est exécutoire.
 
 été rendue conformément aux dispositions de la présente loi; un tel
 certificat vaut dépôt.
-
-47
-48
-
-50
-
-RS 173.110
-RS 0.277.12
-
-291
-
-Loi fédérale
-
 Art. 194
 XII. Sentences
 arbitrales
 étrangères
 
+49
+50
+51
+52
+
 La reconnaissance et l’exécution des sentences arbitrales étrangères
-sont régies par la convention de New York du 10 juin 195849 pour la
-reconnaissance et l’exécution des sentences arbitrales étrangères.
+sont régies par la convention de New York du 10 juin 1958 pour la
+reconnaissance et l’exécution des sentences arbitrales étrangères52.
+
+Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
+en vigueur depuis le 1er janv. 2007 (RS 173.110).
+RS 173.110
+RS 0.277.12
+RS 0.277.12
+
+51
+
+291
+
+Droit international privé
 
 Chapitre 13 Dispositions finales
 Section 1
@@ -3533,17 +3607,6 @@ tés judiciaires ou administratives suisses avant l’entrée en vigueur de
 la présente loi, peuvent à nouveau être introduites après son entrée en
 vigueur, si la compétence d’une autorité suisse est dorénavant établie
 par la nouvelle loi et si la prétention litigieuse peut encore être invoquée.
-
-49
-
-RS 0.277.12
-
-51
-
-291
-
-Droit international privé
-
 Art. 198
 2. Droit
 applicable
@@ -3555,8 +3618,14 @@ Art. 199
 3. Reconnaissance et
 exécution
 
+52
+
 Les requêtes en reconnaissance ou en exécution d’une décision étrangère qui étaient pendantes lors de l’entrée en vigueur de la présente loi
 sont régies par celle-ci en ce qui concerne les conditions de la reconnaissance et de l’exécution.
+
+291
+
+Loi fédérale
 
 Section 3
 
@@ -3566,69 +3635,64 @@ Art. 200
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 198950
+Date de l’entrée en vigueur: 1er janvier 198953
 
-50
-
-52
+53
 
 ACF du 27 oct. 1988 (RO 1988 1827)
 
+53
+
 291
 
-Loi fédérale
+Droit international privé
 
 Annexe
 
 Abrogation et modification du droit en vigueur
 I. Abrogation du droit en vigueur
 Sont abrogées dès l’entrée en vigueur de la présente loi:
-a.
 
-la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour51;
-
-b.
-
-l’art. 418b, al. 2, du code des obligations52;
-
-c.
-
-l’art. 14 des dispositions finales et transitoires du code des obligations53;
-
-d.
-
-l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière54;
-
-e.
-
-l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des
-marques de fabrique et de commerce, des indications de provenance et des
-mentions de récompenses industrielles55;
-
-f.
-
-l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles
-industriels56;
-
-g.
-
-l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales57.
-
-II. Modifications du droit en vigueur
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194358:
-Art. 43, titre marginal et al. 1
-...
-Art. 43a
-...
-
-51
-52
-53
 54
 55
 56
 57
 58
+59
+60
+
+54
+
+a.
+
+la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour54;
+
+b.
+
+l’art. 418b, al. 2, du code des obligations55;
+
+c.
+
+l’art. 14 des dispositions finales et transitoires du code des obligations56;
+
+d.
+
+l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière57;
+
+e.
+
+l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des
+marques de fabrique et de commerce, des indications de provenance et des
+mentions de récompenses industrielles58;
+
+f.
+
+l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles
+industriels59;
+
+g.
+
+l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales60.
 
 [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
 RS 220
@@ -3638,14 +3702,17 @@ RS 741.01
 [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe
 ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
 RS 232.16
-RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
 
-53
+Loi fédérale
 
 291
 
-Droit international privé
-
+II. Modifications du droit en vigueur
+1. Loi fédérale d’organisation judiciaire du 16 décembre 194361
+Art. 43, titre marginal et al. 1
+...
+Art. 43a
+...
 Art. 48, al 1bis
 ...
 Art. 49
@@ -3654,30 +3721,49 @@ Art. 50, al. 1bis
 ...
 Art. 55, al. 1, let. c
 ...
-Art. 60, al. 1, let c59
+Art. 60, al. 1, let c
 ...
-Art. 61, al. 160
+Art. 61, al. 1
 ...
+
+61
+
+[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
+1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
+1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
+art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1989 504 art. 33 let. a,
+1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227
+annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498
+annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033
+annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505
+ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2,
+2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7
+3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe
+ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1].
+
+55
+
+291
+
+Droit international privé
+
 Art. 68 al. 1 et 1bis
 ...
 Art. 85, let. c
 ...
 
-2. Loi fédérale du 25 juin 1954 sur les brevets d’invention61:
+2. Loi fédérale du 25 juin 1954 sur les brevets d’invention62
 Art. 75, al. 1, let. b
 ...
 
-3. Loi fédérale de procédure civile fédérale du 4 décembre 194762:
+3. Loi fédérale de procédure civile fédérale du 4 décembre 194763
 Art. 2, al. 2
 ...
-59
-60
-61
+
 62
+63
 
-54
+56
 
-Cet article est abrogé.
-Cet article est abrogé.
 RS 232.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
 RS 273. La modification mentionnée ci-dessous est insérée dans ladite loi.
