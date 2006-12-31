@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.20"
 title: "Loi concernant la répartition de la part du canton au produit de l'impôt fédéral direct"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/57468/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/57470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10880"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ au produit de l'impôt fédéral direct (LRIFD)
 
 Etat au
 er
-1 janvier 2006
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
@@ -55,7 +55,6 @@ Elle entre en vigueur avec effet au 1er janvier 1996.
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Loi promulguée par le Conseil d'Etat le 23 août 1995.
 FO 1995 No 51
 1)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 24 janvier 2006 (FO 2006 N° 9) avec
@@ -74,14 +73,32 @@ RLN III 818
 1
 
 637.20
+Loi promulguée par le Conseil d'Etat le 23 août 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
 Disposition transitoire à la modification du 24 janvier 20067)
 Pour l'année 2006, l'attribution prévue à l'article premier, lettre c, n'est pas
 effectuée. Elle est prélevée sur le fonds d'aide aux communes.
 
+Modification temporaire selon la loi du 6 décembre 20068)
+Article premier 1L'attribution au fonds d'aide aux communes de 3% du
+produit net, frais déduits, de la part du canton à l'impôt fédéral direct prévu à
+l'article premier, lettre b, de la présente loi, est suspendue durant l'année 2007.
+2
+
+Le montant correspondant est attribué à l'Etat.
+
+Art. 2 1L'attribution au fonds d'aide aux communes de 3% du produit net, frais
+déduits, de la part du canton à l'impôt fédéral direct prévu à l'article premier,
+lettre b, de la présente loi, est réduite à 2% durant l'année 2008.
+2
+
+Le montant correspondant au pour-cent restant est attribué à l'Etat.
+
 7)
+8)
 
 2
 
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+FO 2006 N° 95
