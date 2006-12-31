@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "865.1"
 title: "Gesetz betreffend die Heiligung der Sonn- und Feiertage"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/21959/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5014"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ auf den Antrag des Staatsrates,
 
 beschliesst:
 Art. 1
-Die religiösen Feiertage, auf welche sich die Bestimmungen gegenwärtigen
-Gesetzes beziehen, sind ausser den Sonntagen:
+Die religiösen Feiertage, auf welche sich die Bestimmungen
+gegenwärtigen Gesetzes beziehen, sind ausser den Sonntagen:
 a) im katholischen Kantonsteil: Beschneidung, Christi Himmelfahrt,
 Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis
 und Weihnachten, endlich in jeder Pfarrgemeinde die Kirchweihe
@@ -49,7 +49,7 @@ Art. 2
 Werkstätten, in den Triebwerken und Fabriken die gewöhnliche Arbeit zu
 verrichten sowie ein Handwerk auf eine in die Augen fallende oder
 lärmende Weise auszuüben;
-2 …
+2…
 3 Von diesen Bestimmungen sind ausgenommen:
 a) …
 b) der Dienst der Brief- und Fahrposten, Boten und öffentlichen Wagen
@@ -67,14 +67,7 @@ Art. 3
 …
 Art. 4
 Die Widerhandlungen gegen die Bestimmungen dieses Gesetzes werden
-mit Busse von 20 bis 50 Franken geahndet, unbeschadet der Erlegung des
-Höchstbetrages
-der
-im
-vorangehenden
-Artikel
-vorgesehenen
-Höchstgebühren.
+mit Busse von 50 bis 100 Franken geahndet.
 Art. 5
 Das Dekret vom 23. November 1849 sowie die Artikel 421 und 422 des
 Strafgesetzbuches werden aufgehoben und durch gegenwärtiges Gesetz
