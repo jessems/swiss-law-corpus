@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler des Kantons Freiburg"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/19165/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ Liste des hôpitaux du canton de Fribourg
 Hôpitaux de soins somatiques aigus avec prise en charge
 spécialisée
 
-1.1 Hôpital cantonal de Bertigny, à Fribourg
+1.1 Réseau hospitalier fribourgeois (RHF), site de Fribourg
 1.1.1 Support juridique :
 
 établissement autonome de droit public
@@ -329,10 +329,10 @@ Liste des hôpitaux du canton de Fribourg – O
 
 Hôpitaux de soins somatiques aigus avec prise en charge de base
 
-2.1 Hôpital du Sud fribourgeois, à Riaz, Billens et Châtel-Saint-Denis : site de Riaz
+2.1 Réseau hospitalier fribourgeois (RHF), site de Riaz
 2.1.1 Support juridique :
 
-société simple conclue entre associations de communes
+établissement autonome de droit public
 
 2.1.2 Statut, financement :
 
@@ -395,10 +395,10 @@ Urgences
 
 Liste des hôpitaux du canton de Fribourg – O
 
-2.2 Hôpital du district de la Singine, à Tafers
+2.2 Réseau hospitalier fribourgeois (RHF), site de Tafers
 2.2.1 Support juridique :
 
-association de communes
+établissement autonome de droit public
 
 2.2.2 Statut, financement :
 
@@ -453,10 +453,10 @@ Antalgie
 
 Liste des hôpitaux du canton de Fribourg – O
 
-2.3 Hôpital du district du Lac, à Meyriez
+2.3 Réseau hospitalier fribourgeois (RHF), site de Meyriez
 2.3.1 Support juridique :
 
-association de communes
+établissement autonome de droit public
 
 2.3.2 Statut, financement :
 
@@ -647,7 +647,7 @@ le CHUV, à Lausanne.
 
 Liste des hôpitaux du canton de Fribourg – O
 
-2.6 Clinique Garcia, à Fribourg
+2.6 Clinique Générale Garcia – Sainte-Anne SA, à Fribourg
 2.6.1 Support juridique :
 
 société anonyme
@@ -669,20 +669,22 @@ pneumologie, gastro-entérologie, rhumatologie, oncologie médicale et pédiatri
 Chirurgie
 
 Prestations dans les domaines de la chirurgie orthopédique et générale.
+La chirurgie générale inclut la plus grande partie de la chirurgie de l’estomac, la
+chirurgie des parties molles du tronc et des membres, la chirurgie vasculaire veineuse, la
+chirurgie des accidents et le traitement des traumatismes, l’ORL et la neurochirurgie.
 
 2.6.4 Lits annuels
 moyens autorisés
 85
 
 2.6.5 Remarques
-La clinique
-Garcia exploite
-un hôpital sur
-deux sites.
+La Clinique
+Générale
+Garcia – SainteAnne SA
+exploite un
+hôpital sur deux
+sites.
 
-La chirurgie générale inclut la plus grande partie de la chirurgie de l’estomac, la
-chirurgie des parties molles du tronc et des membres, la chirurgie vasculaire veineuse, la
-chirurgie des accidents et le traitement des traumatismes, l’ORL et la neurochirurgie.
 En cas de nécessité, l’éventail des prestations s’étend à des domaines tels que :
 ophtalmologie, urologie et pédiatrie.
 Gynécologie
@@ -792,10 +794,10 @@ Antalgie
 Liste des hôpitaux du canton de Fribourg – O
 
 3. Centres de soins et de réadaptation (CSR)
-3.1 Hôpital du Sud fribourgeois, à Riaz, Billens et Châtel-Saint-Denis : site de Billens
+3.1 Réseau hospitalier fribourgeois (RHF), site de Billens
 3.1.1 Support juridique :
 
-société simple conclue entre associations de communes
+établissement autonome de droit public
 
 3.1.2 Statut, financement :
 
@@ -810,12 +812,11 @@ Médecine interne
 
 Médecine interne pour patient-e-s
 en phase stable de la maladie
+Médecine gériatrique
 
 3.1.4 Lits annuels
 moyens autorisés
 35
-
-Médecine gériatrique
 
 3.1.5 Remarques
 Le mandat de prestations et le nombre
@@ -826,26 +827,22 @@ d’alcoologie.
 Médecine physique, rééducation et réadaptation
 simple
 
-3.2 Hôpital du Sud fribourgeois, à Riaz, Billens et Châtel-Saint-Denis : site de Châtel-Saint-Denis
+14
+
+822.0.21
+
+Liste des hôpitaux du canton de Fribourg – O
+
+3.2 Réseau hospitalier fribourgeois (RHF), site de Châtel-Saint-Denis
 3.2.1 Support juridique :
 
-société simple conclue entre associations de communes
+établissement autonome de droit public
 
 3.2.2 Statut, financement :
 
 public, subventionné par les pouvoirs publics
 
 3.2.3 Mandats de prestations
-
-3.2.4 Lits annuels
-
-3.2.5 Remarques
-
-14
-
-822.0.21
-
-Liste des hôpitaux du canton de Fribourg – O
 a) Spécialités
 
 b) Sous-spécialités
@@ -855,7 +852,11 @@ Médecine interne
 Médecine interne pour patient-e-s
 en phase stable de la maladie
 
+3.2.4 Lits annuels
 moyens autorisés
+
+3.2.5 Remarques
+
 45
 
 Médecine gériatrique
@@ -863,6 +864,12 @@ Médecine physique, rééducation et réadaptation
 simple
 Soins palliatifs et traitement de la douleur
 Rééducation respiratoire
+
+15
+
+822.0.21
+
+Liste des hôpitaux du canton de Fribourg – O
 
 3.3 Hôpital intercantonal de la Broye, à Payerne et Estavayer-le-Lac : site d’Estavayer-le-Lac
 3.3.1 Support juridique :
@@ -883,6 +890,9 @@ Médecine interne
 Médecine interne pour patient-e-s
 en phase stable de la maladie
 
+Médecine physique, rééducation et réadaptation
+simple
+
 3.1.4 Lits annuels
 moyens autorisés
 22
@@ -890,25 +900,22 @@ moyens autorisés
 3.1.5 Remarques
 Conformément à la convention du 5
 février 1998 entre les cantons de
-
-15
-
-822.0.21
-
-Liste des hôpitaux du canton de Fribourg – O
-Médecine physique, rééducation et réadaptation
-simple
-
 Fribourg et Vaud relative à l’Hôpital
 intercantonal de la Broye, à Estavayerle-Lac et Payerne, le site d’Estavayerle-Lac compte au total 43 ± 3 lits. Le
 nombre de lits figurant sous 3.3.4 ne
 concerne que les patient-e-s
 fribourgeois.
 
-3.4 Hôpital du district du Lac, à Meyriez
+16
+
+822.0.21
+
+Liste des hôpitaux du canton de Fribourg – O
+
+3.4 Réseau hospitalier fribourgeois (RHF), site de Meyriez
 3.4.1 Support juridique :
 
-association de communes
+établissement autonome de droit public
 
 3.4.2 Statut, financement :
 
@@ -943,7 +950,7 @@ répartition de ces lits sera adaptée
 après la mise en œuvre des nouvelles
 missions.
 
-16
+17
 
 822.0.21
 
@@ -961,7 +968,6 @@ public, subventionné par les pouvoirs publics
 
 4.1.3 Mandats de prestations
 a) Spécialités
-Psychiatrie
 
 b) Sous-spécialités
 
@@ -970,23 +976,25 @@ moyens autorisés
 
 4.1.5 Remarques
 
+Psychiatrie
+Psychiatrie des enfants et des adolescent-e-s
+
 190
 
-Psychiatrie des enfants et des adolescent-e-s
 Psychogériatrie
 Toxicodépendance
 Alcoologie
 
-17
+18
 
 822.0.21
 
 Liste des hôpitaux du canton de Fribourg – O
 
-4.2 Hôpital du district du Lac, à Meyriez
+4.2 Réseau hospitalier fribourgeois (RHF), site de Meyriez
 4.2.1 Support juridique :
 
-association de communes
+établissement autonome de droit public
 
 4.2.2 Statut, financement :
 
@@ -1012,4 +1020,4 @@ psychogériatrie est fixé à 25. La répartition de
 ces lits sera adaptée après la mise en œuvre
 des nouvelles missions.
 
-18
+19

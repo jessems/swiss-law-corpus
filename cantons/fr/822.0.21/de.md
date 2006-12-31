@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.21"
 title: "Verordnung über die Liste der Spitäler des Kantons Freiburg"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/19165/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/19169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
@@ -134,12 +134,16 @@ Liste der Spitäler des Kantons Freiburg
 
 Akutpflegespitäler mit spezialisierter Versorgung
 
-1.1 Kantonsspital Bertigny, Freiburg
+1.1 Freiburger Spitalnetz (FSN), Standort Freiburg
 1.1.1 Rechtsform:
 
 selbständige öffentlich-rechtliche Anstalt
 
 1.1.2 Stellung, Finanzierung:
+
+öffentlich, subventioniert von der Freiburger öffentlichen
+Hand
+
 1.1.3 Leistungsaufträge
 a) Spezialitäten
 
@@ -150,35 +154,27 @@ Innere Medizin
 allgemeine Innere
 Medizin
 
-öffentlich, subventioniert
-öffentlichen Hand
-1.1.4 Bewilligte
-Betten im
-Jahresdurchschnitt
+1.1.4 Bewilligte Betten
+im Jahresdurchschnitt
 333
 
 Kardiologie
+Pneumologie
+Gastroenterologie
+Nephrologie
 
 dazu
-
-Pneumologie
-
 Intensivpflege:
-
-Gastroenterologie
-
 12
 
-Nephrologie
 Neurologie
+Angiologie
 
 dazu
 
-Angiologie
 Dermatologie
 
-Überwachungspfleg
-e:
+Überwachungspflege:
 
 Onkologie
 
@@ -187,21 +183,14 @@ Onkologie
 Infektiologie
 Hämatologie
 
-von
-
-der
-
-Freiburger
-
 1.1.5 Hinweise
-
 Das Spital ist das
 Referenzspital des
 Kantons für alle
 spezialisierten
-Leistungen, die in den
-übrigen Spitälern nicht
-erteilt werden.
+Leistungen, die in
+den übrigen Spitälern
+nicht erteilt werden.
 Es stellt auch die
 spitalmedizinische
 Grundversorgung für
@@ -232,41 +221,37 @@ pädiatrische Chirurgie
 thorakale Chirurgie
 Gefässchirurgie
 Handchirurgie
-plastische, rekonstruktive
-und ästhetische Chirurgie
+plastische,
+rekonstruktive und
+ästhetische Chirurgie
 
 Pädiatrie
 
 allgemeine Pädiatrie
 pädiatrische
 Gastroenterologie
-Neonatologie (Neugeborene
-ab der 33.
-Schwangerschaftswoche)
 
 822.0.21
-
 Die
-Intensivpflegeabteilun
-g ist von der
-Schweizerischen
+Intensivpflegeabteilung ist
+von der Schweizerischen
 Gesellschaft für
 Intensivmedizin (SGI)
 anerkannt.
 Das Spital behandelt
-Patientinnen und
-Patienten der
-Kategorien 1A, 1B, 2
-und 3 nach den
-Direktiven für die
-Anerkennung der
-Intensivpflegeabteilun
-gen durch die SGI
-(sehr schwere,
-schwere und mässige
-Pflegearbeitsbelastun
-g).
+Patientinnen und Patienten
+der Kategorien 1A, 1B, 2
+und 3 nach den Direktiven
+für die Anerkennung der
+Intensivpflegeabteilungen
+durch die SGI (sehr
+schwere, schwere und
+mässige
+Pflegearbeitsbelastung).
 
+Neonatologie
+(Neugeborene ab der 33.
+Schwangerschaftswoche)
 pädiatrische
 Überwachungspflege
 Gynäkologie
@@ -275,15 +260,22 @@ Geburtshilfe
 
 Gynäkologie
 Geburtshilfe
-Vorgeburtliche Diagnose
+Vorgeburtliche
+Diagnose
 Psychosomatik
 Senologie
-Gynäkologische Urologie
+Gynäkologische
+Urologie
 Kolposkopie / LaserZentrum
 Onkologie
 
-Ophtalmologi
-e
+5
+
+Liste der Spitäler des Kantons Freiburg – V
+
+822.0.21
+
+Ophtalmologie
 Oto-RhinoLaryngologie
 
 allgemeine Hals-NasenOhren-Behandlungen
@@ -292,28 +284,20 @@ Gesichtschirurgie
 Kieferchirurgie
 Zahnchirurgie
 
-5
-
-Liste der Spitäler des Kantons Freiburg – V
-
 Radiologie
-
-822.0.21
 
 allgemeine Radiologie
 Nuklearmedizin
 Radioonkologie
 
-Anästhesiologi
-e und
-Reanimation
+Anästhesiologie
+und Reanimation
 
 Anästhesiologie und
 Reanimation
 Antalgie
 
-Überwachungs
-pflege
+Überwachungspflege
 Intensivpflege
 Notfälle und
 pädiatrische
@@ -324,14 +308,11 @@ Medizin und
 Rehabilitation
 für Patienten in
 akuter und
-subakuter
-Phase
-Neurorehabilita
-tion für
+subakuter Phase
+Neurorehabilitation für
 Patienten in
 akuter und
-subakuter
-Phase
+subakuter Phase
 LiaisonPsychiatrie
 
 6
@@ -339,15 +320,14 @@ LiaisonPsychiatrie
 822.0.21
 
 Liste der Spitäler des Kantons Freiburg – V
-
 2
 
 Akutpflegespitäler mit Grundversorgung
 
-2.1 Spital des Freiburger Südens, in Riaz, Billens und Châtel-Saint-Denis: Standort Riaz
+2.1 Freiburger Spitalnetz (FSN), Standort Riaz
 2.1.1 Trägerschaft:
 
-Einfache Gesellschaft abgeschlossen zwischen Gemeindeverbänden
+selbständige öffentlich-rechtliche Anstalt
 
 2.1.2 Stellung, Finanzierung:
 
@@ -360,15 +340,16 @@ b) Subspezialitäten
 
 Innere Medizin
 
-Leistungen auf den Gebieten allgemeine Innere Medizin, Kardiologie, Pneumologie,
-Gastroenterologie, Nephrologie, Rheumatologie, medizinische Onkologie.
+Leistungen auf den Gebieten allgemeine Innere Medizin, Kardiologie,
+Pneumologie, Gastroenterologie, Nephrologie, Rheumatologie, medizinische
+Onkologie.
 
 Chirurgie
 
 Leistungen auf den Gebieten der orthopädischen und allgemeinen Chirurgie.
 Die allgemeine Chirurgie umfasst den Grossteil der Bauchchirurgie, die
-Weichteilchirurgie des Rumpfes und der Gliedmassen, die venöse Gefässchirurgie, die
-Unfallchirurgie und die Schockbehandlung.
+Weichteilchirurgie des Rumpfes und der Gliedmassen, die venöse Gefässchirurgie,
+die Unfallchirurgie und die Schockbehandlung.
 
 2.1.4 Bewilligte Betten im
 Jahresdurchschnitt
@@ -377,36 +358,35 @@ Jahresdurchschnitt
 Hinweise
 
 92
-
 dazu
 Überwachungspflege:
 6
 
-Das Leistungsspektrum umfasst auch die ORL, die Ophtalmologie und die Urologie.
+Das Leistungsspektrum umfasst auch die ORL, die Ophtalmologie und die
+Urologie.
 Gynäkologie
 
-Das Leistungsspektrum beschränkt sich auf die Behandlung häufiger Krankheiten und
-Unfälle.
+Das Leistungsspektrum beschränkt sich auf die Behandlung häufiger Krankheiten
+und Unfälle.
 
 Geburtshilfe
 
-Das Leistungsspektrum umfasst die Betreuung der schwangeren Frau mit normalem
-geburtshilflichem Risiko und deren Entbindung einschliesslich der Betreuung im
-Wochenbett.
+Das Leistungsspektrum umfasst die Betreuung der schwangeren Frau mit
+normalem geburtshilflichem Risiko und deren Entbindung einschliesslich der
+Betreuung im Wochenbett.
 
 Pädiatrie
 
 Pädiatrische Basisbetreuung
 
 Radiologie
-Anästhesiologie
-und Reanimation
+Anästhesiologie und
+Reanimation
 
 Anästhesiologie und Reanimation
 Antalgie
 
-Überwachungspfle
-ge
+Überwachungspflege
 Notfälle
 
 7
@@ -415,10 +395,10 @@ Notfälle
 
 Liste der Spitäler des Kantons Freiburg – V
 
-2.2 Spital des Sensebezirks, in Tafers
+2.2 Freiburger Spitalnetz (FSN), Standort Tafers
 2.2.1 Trägerschaft:
 
-Gemeindeverband
+selbständige öffentlich-rechtliche Anstalt
 
 2.2.2 Stellung, Finanzierung:
 
@@ -473,10 +453,10 @@ Antalgie
 
 Liste der Spitäler des Kantons Freiburg – V
 
-2.3 Spital des Seebezirks, in Meyriez
+2.3 Freiburger Spitalnetz (FSN), Standort Meyriez
 2.3.1 Trägerschaft:
 
-Gemeindeverband
+selbständige öffentlich-rechtliche Anstalt
 
 2.3.2 Stellung, Finanzierung:
 
@@ -495,8 +475,17 @@ Rheumatologie, medizinische Onkologie und Pädiatrie.
 
 Chirurgie
 
+Leistungen auf den Gebieten der orthopädischen und
+allgemeinen Chirurgie.
+Die allgemeine Chirurgie umfasst den Grossteil der
+Bauchchirurgie, die Weichteilchirurgie des Rumpfes und der
+Gliedmassen, die venöse Gefässchirurgie, die Unfallchirurgie
+und die Schockbehandlung.
 Wenn nötig wird das Leistungsspektrum auf Gebiete wie
 ORL, Ophtalmologie, Urologie und Pädiatrie ausgeweitet.
+
+Gynäkologie
+
 Das Leistungsspektrum beschränkt sich auf die Behandlung
 häufiger Krankheiten und Unfälle.
 
@@ -504,26 +493,15 @@ Radiologie
 Anästhesiologie und
 Reanimation
 
-49
-bis zur Umsetzung
-der neuen Aufträge
-
-Leistungen auf den Gebieten der orthopädischen und
-allgemeinen Chirurgie.
-Die allgemeine Chirurgie umfasst den Grossteil der
-Bauchchirurgie, die Weichteilchirurgie des Rumpfes und der
-Gliedmassen, die venöse Gefässchirurgie, die Unfallchirurgie
-und die Schockbehandlung.
-
-Gynäkologie
+Anästhesiologie und Reanimation
+Antalgie
 
 2.3.4 Bewilligte
 Betten im
 Jahresdurchschnitt
-
-Anästhesiologie und Reanimation
-Antalgie
-
+49
+bis zur Umsetzung
+der neuen Aufträge
 25
 ab der Umsetzung
 der neuen Aufträge
@@ -556,7 +534,6 @@ Feiertagen und an Wochenenden.
 822.0.21
 
 Liste der Spitäler des Kantons Freiburg – V
-
 2.4 Interkantonales Spital der Broyeregion, in Payerne und Estavayer-le-Lac: Standort Payerne
 2.4.1 Trägerschaft:
 
@@ -603,40 +580,36 @@ Betreuung im Wochenbett.
 
 Radiologie
 
-2.4.4 Bewilligte
-Betten im
-Jahresdurchschnitt
+2.4.4 Bewilligte Betten
+im Jahresdurchschnitt
 38
-
 dazu Intensiv- und
-Überwachungspflege
-:
+Überwachungspflege:
 3
 
 2.4.5 Hinweise
-
-Gemäss der Vereinbarung vom 5. Februar
-1998 zwischen den Kantonen Freiburg
-und Waadt über das Interkantonale Spital
-der Broyeregion in Estavayer-le-Lac und
-Payerne zählt der Standort Payerne
-insgesamt 100 ± 5 Betten und 6 Betten
-für Intensiv- und Überwachungspflege.
-Die unter 2.4.4 aufgeführte Bettenzahl
-betrifft nur die Freiburger Patientinnen
-und Patienten.
+Gemäss der Vereinbarung vom 5.
+Februar 1998 zwischen den Kantonen
+Freiburg und Waadt über das
+Interkantonale Spital der Broyeregion
+in Estavayer-le-Lac und Payerne zählt
+der Standort Payerne insgesamt 100 ± 5
+Betten und 6 Betten für Intensiv- und
+Überwachungspflege. Die unter 2.4.4
+aufgeführte Bettenzahl betrifft nur die
+Freiburger Patientinnen und Patienten.
 Das Spital verfügt insgesamt über
 maximal 6 Betten für Intensiv- und
-Überwachungspflege (kumuliert), um der
-waadtländischen Definition eines
+Überwachungspflege (kumuliert), um
+der waadtländischen Definition eines
 Zonenspitals zu entsprechen. Die
 Intensivpflegestation ist nicht von der
 Schweizerischen Gesellschaft für
 Intensivmedizin (SGI) anerkannt. Das
 Spital behandelt Patientinnen und
-Patienten der Kategorien 2 und 3 gemäss
-der SGI-Klassifikation (mittlere und
-mässige Pflegearbeitsbelastung).
+Patienten der Kategorien 2 und 3
+gemäss der SGI-Klassifikation (mittlere
+und mässige Pflegearbeitsbelastung).
 
 10
 
@@ -677,7 +650,7 @@ CHUV in Lausanne.
 
 Liste der Spitäler des Kantons Freiburg – V
 
-2.6 Klinik Garcia, Freiburg
+2.6 Clinique Générale Garcia – Sainte-Anne SA, in Freiburg
 2.6.1 Trägerschaft:
 
 Aktiengesellschaft
@@ -709,15 +682,19 @@ Wenn nötig wird das Leistungsspektrum auf Gebiete wie
 Ophtalmologie, Urologie und Pädiatrie erweitert.
 
 Gynäkologie
+Geburtshilfe
 
 Das Leistungsspektrum beschränkt sich auf die Behandlung
 häufiger Krankheiten und Unfälle.
-
-Geburtshilfe
-
 Das Leistungsspektrum umfasst die Betreuung der schwangeren
 Frau mit normalem geburtshilflichem Risiko und deren
 Entbindung einschliesslich der Betreuung im Wochenbett.
+
+Radiologie
+Anästhesiologie
+und Reanimation
+
+Anästhesiologie und Reanimation
 
 2.6.4 Bewilligte
 Betten im
@@ -726,14 +703,9 @@ Jahresdurchschnitt
 
 2.6.5 Hinweise
 
-Die Klinik Garcia führt ein Spital an 2
+Die Clinique Générale Garcia – SainteAnne SA führt ein Spital an 2
 Standorten.
 
-Radiologie
-Anästhesiologie
-und Reanimation
-
-Anästhesiologie und Reanimation
 Antalgie
 
 12
@@ -790,10 +762,9 @@ Ophtalmologie
 2.7.4 Bewilligte
 Betten im
 Jahresdurchschnitt
+52
 
 2.7.5 Hinweise
-
-52
 
 Die stationäre
 Behandlung von
@@ -817,26 +788,32 @@ Extrakorporale Lithotripsie
 
 13
 
-822.0.21
-
 Liste der Spitäler des Kantons Freiburg – V
+
+822.0.21
 
 Lumbalgiebehandlung
 Radiologie
 Anästhesiologie und
 Reanimation
 
-3
-
 Anästhesiologie und Reanimation
 Antalgie
 
+14
+
+822.0.21
+
+Liste der Spitäler des Kantons Freiburg – V
+
+3
+
 Behandlungs- und Rehabilitationszentren (BRZ)
 
-3.1 Spital des Freiburger Südens, in Riaz, Billens und Châtel-Saint-Denis: Standort Billens
+3.1 Freiburger Spitalnetz (FSN), Standort Billens
 3.1.1 Trägerschaft:
 
-Einfache Gesellschaft abgeschlossen zwischen Gemeindeverbänden
+selbständige öffentlich-rechtliche Anstalt
 
 3.1.2 Stellung, Finanzierung:
 
@@ -859,7 +836,6 @@ Jahresdurchschnitt
 35
 
 3.1.5 Hinweise
-
 Der Leistungsauftrag und die Zahl
 der bewilligten Betten werden ab der
 Einführung der neuen Abteilung für
@@ -868,16 +844,16 @@ Alkoholkranke angepasst.
 Physikalische Medizin und einfache
 Rehabilitation
 
-14
+15
 
 822.0.21
 
 Liste der Spitäler des Kantons Freiburg – V
 
-3.2 Spital des Freiburger Südens in Riaz, Billens und Châtel-Saint-Denis: Standort Châtel-Saint-Denis
+3.2 Freiburger Spitalnetz (FSN), Standort Châtel-Saint-Denis
 3.2.1 Trägerschaft:
 
-Einfache Gesellschaft abgeschlossen zwischen Gemeindeverbänden
+selbständige öffentlich-rechtliche Anstalt
 
 3.2.2 Stellung, Finanzierung:
 
@@ -907,7 +883,7 @@ Rehabilitation
 Palliative Pflege und Schmerzbehandlung
 Respiratorische Rehabilitation
 
-15
+16
 
 822.0.21
 
@@ -952,16 +928,16 @@ Betten. Die unter 3.3.4 aufgeführte Bettenzahl
 betrifft nur die Freiburger Patientinnen und
 Patienten.
 
-16
+17
 
 822.0.21
 
 Liste der Spitäler des Kantons Freiburg – V
 
-3.4 Spital des Seebezirks, in Meyriez
+3.4 Freiburger Spitalnetz (FSN), Standort Meyriez
 3.4.1 Trägerschaft:
 
-Gemeindeverband
+selbständige öffentlich-rechtliche Anstalt
 
 3.4.2 Stellung, Finanzierung:
 
@@ -999,7 +975,7 @@ angepasst.
 
 Geriatrie
 
-17
+18
 
 822.0.21
 
@@ -1028,18 +1004,25 @@ Jahresdurchschnitt
 
 4.1.5 Hinweise
 
-190
-
 Psychiatrie
 Kinder- und Jugend-Psychiatrie
+
+190
+
 Alterspsychiatrie
 Suchtmittelabhängigkeit
 Alkoholkrankheit
 
-4.2 Spital des Seebezirks, in Meyriez
+19
+
+822.0.21
+
+Liste der Spitäler des Kantons Freiburg – V
+
+4.2 Freiburger Spitalnetz (FSN), Standort Meyriez
 4.2.1 Trägerschaft:
 
-Gemeindeverband
+selbständige öffentlich-rechtliche Anstalt
 
 4.2.2 Stellung, Finanzierung:
 
@@ -1058,17 +1041,10 @@ ab der Umsetzung der
 neuen Aufträge
 
 4.2.5 Hinweise
-
 Die Gesamtbettenzahl für das Behandlungs- und
 Rehabilitationszentrum und das Zentrum für
 Alterspsychiatrie ist auf 25 festgesetzt. Die
 Verteilung dieser Betten wird nach der
 Einführung der neuen Aufträge angepasst.
 
-18
-
-Liste der Spitäler des Kantons Freiburg – V
-
-822.0.21
-
-19
+20
