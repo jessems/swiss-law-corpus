@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gesetz über das Gemeindewesen"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/126145/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/126150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ zugeteilt werden soll.
 der Gemeindeeinteilung oder wird durch sie die Zahl der Gemeinden
 vermehrt, so erfolgt sie durch Gesetz.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 1
 
@@ -137,7 +137,7 @@ dahin zurückkehren und dieses Entscheidungsrecht innerhalb Jahresfrist vom Tage
 2 Auswärts wohnende Bürger, deren Bürgergemeinde gänzlich unter andere Gemeinden aufgeteilt wird, haben das Recht, zu erklären,
 welcher dieser Gemeinden sie angehören wollen. Machen sie von
 diesem Recht keinen Gebrauch, so entscheidet der Regierungsrat.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 3
 
@@ -234,7 +234,7 @@ aufheben. Ebenso sind die Oberbehörden befugt, ihre Genehmigung
 zu widerrufen, sofern sich Übelstände zeigen, insbesondere wenn die
 Zivilgemeinden die ihnen übertragenen Aufgaben nicht in angemessener Weise erfüllen oder wenn sie ungebührlich belastet werden.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 5
 
@@ -330,7 +330,7 @@ dem Gemeinderat zurückgegeben werden.
 wenn die Zurückhaltung der Ausweisschriften bundesrechtlich zulässig
 oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 7
 
@@ -415,7 +415,7 @@ anderen schweizerischen Gemeinde niederlassen, einen Heimatschein der Schriften
 aus. Wer ausserhalb der Niederlassungsgemeinde Aufenthalt nimmt,
 erhält von dieser einen Heimatausweis.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 9
 
@@ -506,7 +506,7 @@ Akten sind den Stimmberechtigten zwei Wochen vor der Versammlung zur Einsicht au
 2 Die Gemeindeversammlung soll zeitlich so angesetzt werden,
 dass der Besuch dem grössten Teil der Stimmberechtigten möglich ist
 und dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 11
 
@@ -600,7 +600,7 @@ Antrag verbleibt. Über diesen wird gemäss Absatz 4 abgestimmt.
 4 Ein Antrag gilt als angenommen, wenn er mehr zustimmende als
 ablehnende Stimmen auf sich vereinigt.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 13
 
@@ -701,7 +701,7 @@ den Antrag mündlich in der Versammlung.
 4 Die Gemeindevorsteherschaft kann der Versammlung einen Gegenvorschlag in der Form des ausgearbeiteten Entwurfes unterbreiten.
 5 Der Initiant oder die Mehrheit der Mitglieder des Initiativkomitees können die Initiative bis zum Beschluss der Gemeindeversammlung über das Initiativbegehren zurückziehen.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 15
 
@@ -790,7 +790,7 @@ Gemeindebeamten in ihre Aufgaben eingeführt werden.
 oder seines Vertreters, des neuen Beamten und eines Vertreters der
 Gemeindevorsteherschaft. Erfolgt ein Wechsel im Amt des Gemeindeschreibers oder des leitenden Beamten für den Gemeindehaushalt,
 wirkt auch ein Vertreter des Bezirksrats mit.26
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 17
 
@@ -888,7 +888,7 @@ besondere Protokolle führen.26
 Sitzung und über die in der Zwischenzeit getroffenen Präsidialverfügungen und Zirkularbeschlüsse zum Zwecke der Genehmigung verlesen oder aufgelegt.
 3 . . .23
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 19
 
@@ -983,7 +983,7 @@ miteinander vereinigt, so wird nur eine Schulpflege gewählt.
 3 Wo die Schulgemeinde mit der politischen Gemeinde verschmolzen ist, bestellt die politische Gemeinde eine Schulpflege, der ein vom
 Gemeinderat bezeichnetes Mitglied des Gemeinderates von Amtes
 wegen angehören muss.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 21
 
@@ -1067,7 +1067,7 @@ wohner zählen, können durch die Gemeindeordnung im Rahmen der Gemeinden
 folgenden Bestimmungen die Gemeindeversammlung aufheben und
 deren Befugnisse einem Grossen Gemeinderat übertragen, soweit sie
 nicht den Stimmberechtigten vorbehalten bleiben.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 23
 
@@ -1169,7 +1169,7 @@ a. die Abstimmung über eine Grundsatzfrage, die für die Behörden Abstimmungsg
 verbindlich sind,
 b. die zusätzliche Abstimmung über einzelne Punkte einer Vorlage,
 c. die zusätzliche Abstimmung über eine Variante zu einzelnen Punkten der Vorlage,
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 25
 
@@ -1254,7 +1254,7 @@ Prüfung der Rechnung und des Geschäftsberichtes.
 § 106.26 Die Verhandlungen des Grossen Gemeinderates sind III. Öffentöffentlich, und die Beschlüsse werden öffentlich bekanntgemacht. Aus lichkeit
 wichtigen Gründen kann die Öffentlichkeit der Verhandlungen aufgehoben werden.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 27
 
@@ -1348,7 +1348,7 @@ Bezirksschulpflege zu richten.
 § 115.19 Die Anträge der Fürsorgebehörde, welche der Grosse D. FürsorgeGemeinderat zu behandeln hat, gehen an den Gemeinderat, der sie mit behörde
 seinem Antrag weiterleitet.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 29
 
@@ -1436,7 +1436,7 @@ Referendums, und durch die Gemeindebehörden bewilligt werden.
 2 Die §§ 24−26 und 28 des Finanzhaushaltsgesetzes11 finden sinngemäss Anwendung.
 § 120.26 1 Übersteigt eine Ausgabe den bewilligten Betrag, ohne C. Kreditüberdass sich dies notwendig aus der Sache ergibt, ist eine Ergänzung der schreitung
 Bewilligung einzuholen.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 31
 
@@ -1530,7 +1530,7 @@ tenrahmen gegliedert. Die Gemeinden können den Voranschlag überdies gemäss de
 wenn der Ausfall durch Eigenkapital oder durch Vorfinanzierungen
 gedeckt ist.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 33
 
@@ -1616,7 +1616,7 @@ Direktion48 Kenntnis zu geben.
 2 Bei Wahrnehmung pflichtwidrigen oder saumseligen Verhaltens
 hat der Bezirksrat über die fehlbaren Behördemitglieder oder Gemeindebeamten Ordnungsstrafen zu verhängen und nötigenfalls gegen sie Strafanzeige zu erstatten.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 35
 
@@ -1708,7 +1708,7 @@ Folge haben oder wenn sie Rücksichten der Billigkeit in ungebührlicher Weise v
 3 Im Übrigen richtet sich die Beschwerde nach den Bestimmungen
 des zweiten Abschnittes des Verwaltungsrechtspflegegesetzes6.
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 37
 
@@ -1800,7 +1800,7 @@ das Aufsichtsrecht über die in Betracht kommenden Schulen eingeräumt werden so
 erproben, sind die Gemeinden ermächtigt, in der Gemeindeordnung Verwaltungsführung
 für befristete Versuchsprojekte Kompetenzzuweisungen vorzunehmen, die von den Bestimmungen des vierten und fünften Titels des
 Gemeindegesetzes abweichen.
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 39
 
@@ -1824,7 +1824,8 @@ Gemeindegesetz
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2006
+Stand 1. Januar 2007
+
 Die politischen Gemeinden14
 
 Bezirk Zürich
@@ -1891,7 +1892,7 @@ Bubikon
 Dürnten
 Fischenthal
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 41
 
@@ -2060,7 +2061,7 @@ Aussersihl
 Enge
 Fraumünster
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 Friesenberg
 Hard
@@ -2244,7 +2245,7 @@ Berg a. I.
 Buch a. I.
 Dorf
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 45
 
@@ -2393,7 +2394,7 @@ Küsnacht-Erlenbach42 Zollikon
 Die christkatholische Kirchgemeinde Zürich
 umfassend den ganzen Kanton
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 47
 
@@ -2488,10 +2489,8 @@ Gemeinde verbundene vereinigte
 Schulgemeinden
 
 Bezirk Meilen
-Herrliberg
 Hombrechtikon
 Küsnacht
-Männedorf
 Meilen
 Stäfa
 Zumikon
@@ -2500,6 +2499,15 @@ Erlenbach
 Oetwil a. S.
 Uetikon a. S.
 Zollikon
+Herrliberg
+Männedorf
+
+Bezirk Hinwil
+Gossau
+Hinwil
+Rüti
+Wald
+Wetzikon
 
 Gossau
 Hinwil
@@ -2510,6 +2518,8 @@ WetzikonSeegräben
 Bubikon
 Fischenthal
 Grüningen
+
+Seegräben
 
 Bäretswil
 Dürnten
@@ -2524,22 +2534,15 @@ Fällanden
 Maur
 Volketswil
 
-Bezirk Hinwil
-Gossau
-Hinwil
-Rüti
-Seegräben
-Wald
-Wetzikon
-Bezirk Uster
-
-1. 10. 06 - 54
-
 Dübendorf
 Uster
 
 Mönchaltorf
 WangenBrüttisellen
+
+Bezirk Uster
+
+1. 4. 07 - 56
 
 49
 
@@ -2555,12 +2558,9 @@ Schulgemeinden
 (Primar- und
 Oberstufenschule)
 
-Weisslingen
 Wila
 
-Fehraltorf
 Hittnau
-Lindau
 Sternenberg
 
 Mit der politischen
@@ -2572,19 +2572,20 @@ Gemeinde verbundene vereinigte
 Schulgemeinden
 
 Bezirk Pfäffikon
-Weisslingen
 Wila
 Wildberg
 
 Bauma
 IllnauEffretikon
 Kyburg
+Lindau
 Pfäffikon
 Russikon
+Fehraltorf
+Weisslingen
 
 Bezirk Winterthur
 Dägerlen
-Dinhard
 Elgg
 Ellikon a. d. Th.
 Elsau
@@ -2608,6 +2609,7 @@ Altikon
 Bertschikon
 Hagenbuch
 Seuzach
+Dinhard
 
 Brütten
 Dättlikon
@@ -2633,7 +2635,9 @@ Gemeinde
 verbundene Primarschulgemeinden
 
 Feuerthalen
+Stammertal
 
+Henggart
 Rheinau
 Thalheim a. d. Th.
 
@@ -2650,23 +2654,18 @@ Trüllikon
 Dorf
 Ossingen
 Flaach
-Stammheim
-Flurlingen
 Uhwiesen
-Henggart
+Flurlingen
 Humlikon
 Kleinandelfingen
 LaufenUhwiesen
 Marthalen
-Oberstammheim
 Ossingen
 Trüllikon
 Truttikon
-Unterstammheim
 Volken
-Waltalingen
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 51
 
@@ -2696,20 +2695,21 @@ Schulgemeinden
 
 Bülach
 Embrach
-Wil
 
-Bassersdorf
 Dietlikon
 Eglisau
 Glattfelden
 Nürensdorf
 RorbasFreiensteinTeufen
+Unteres
+Rafzerfeld
 Wallisellen
 
 Embrach
 Bülach
 Lufingen
 
+Bassersdorf
 Kloten
 Opfikon
 Rafz
@@ -2718,10 +2718,7 @@ Bezirk Bülach
 Bachenbülach
 Hochfelden
 Höri
-Hüntwangen
 Oberembrach
-Wasterkingen
-Wil
 Winkel
 
 Bezirk Dielsdorf
@@ -2738,9 +2735,8 @@ Regensdorf
 Neerach
 RümlangNiederglatt
 Oberglatt
-Niederhasli
-Stadel
 Oberglatt
+Stadel
 Regensberg
 Regensdorf
 Rümlang
@@ -2755,6 +2751,7 @@ Weiach
 Dällikon
 Niederweningen
 Otelfingen
+Niederhasli
 
 131.1
 
@@ -2776,6 +2773,15 @@ Mit der politischen
 Gemeinde verbundene vereinigte
 Schulgemeinden
 
+Uitikon
+Urdorf
+
+Weiningen
+
+Dietikon
+Schlieren
+Oberengstringen
+
 Bezirk Dietikon
 Aesch
 BirmensdorfBirmensdorf
@@ -2783,16 +2789,8 @@ Aesch
 OetwilWeiningen
 Geroldswil
 Unterengstringen
-Weiningen
 
-1. 10. 06 - 54
-
-Oberengstringen
-Uitikon
-Urdorf
-
-Dietikon
-Schlieren
+1. 4. 07 - 56
 
 53
 
@@ -2812,7 +2810,7 @@ Bauma, Neschwil
 Bezirk Winterthur
 Wiesendangen
 Bezirk Andelfingen
-Gräslikon, Guntalingen, Rudolfingen, Trüllikon, Wildensbuch
+Guntalingen, Rudolfingen, Trüllikon, Wildensbuch
 Bezirk Bülach
 Breite-Hakab, Oberwil
 Bezirk Dielsdorf
@@ -2880,7 +2878,7 @@ seit 1. Januar 1991 (OS 51, 350).
 51, 851). In Kraft seit 1. Juli 1992 (OS 52, 23).
 10
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 55
 
@@ -2950,6 +2948,6 @@ seit 1. April 2005 (OS 60, 67).
 61 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219; LS 412.100.1).
 
-1. 10. 06 - 54
+1. 4. 07 - 56
 
 57
