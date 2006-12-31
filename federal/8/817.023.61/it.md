@@ -4,8 +4,8 @@ sr: "817.023.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/812"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i generatori aerosol"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20060101-it-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20070101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente i generatori aerosol
 
 817.023.61
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 12 dicembre 2006)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5 e 45 capoverso 2 dell’ordinanza
@@ -279,14 +279,14 @@ scoperte o corpi incandescenti,
 Generatori aerosol
 
 2.
-3.
+3.2
 e.
 
 817.023.61
 
 «Conservare al riparo da qualsiasi fonte di combustione – Non fumare»,
 e
-«Conservare fuori dalla portata dei bambini»;
+«Tenere lontano dalla portata dei bambini»;
 
 qualora necessario, le modalità di impiego.
 
@@ -296,7 +296,7 @@ dell’allegato 1, le indicazioni secondo il capoverso 1 devono essere completat
 a.
 
 il simbolo di pericolo che richiama l’infiammabilità delle sostanze e la corrispondente indicazione secondo l’allegato 1 numero 1.1 dell’ordinanza del
-18 marzo 20052 sui prodotti chimici (OpChim);
+18 marzo 20053 sui prodotti chimici (OpChim);
 
 b.
 
@@ -338,9 +338,13 @@ Controllo
 
 responsabile del rispetto dei requisiti della presente ordinanza.
 2 I generatori aerosol vanno esaminati secondo i metodi di cui all’allegato 5.
-
 2
 
+3
+
+Nuovo testo giusta il n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5127). I generatori aerosol possono essere consegnati ai consumatori secondo il
+diritto anteriore ancora fino al 31 dic. 2008 (n. II di detta modifica).
 RS 813.11
 
 5
@@ -364,20 +368,20 @@ Per il trasporto e l’immagazzinamento dei generatori aerosol si applicano le s
 prescrizioni:
 a.
 
-la convenzione del 9 maggio 19803 sul trasporto ferroviario internazionale
+la convenzione del 9 maggio 19804 sul trasporto ferroviario internazionale
 (COTIF);
 
 b.
 
-la legge federale del 4 ottobre 19854 sui trasporti;
+la legge federale del 4 ottobre 19855 sui trasporti;
 
 c.
 
-la legge federale del 19 dicembre 19585 sulla circolazione stradale;
+la legge federale del 19 dicembre 19586 sulla circolazione stradale;
 
 d.
 
-l’accordo europeo del 30 settembre 19576 relativo al trasporto internazionale
+l’accordo europeo del 30 settembre 19577 relativo al trasporto internazionale
 su strada delle merci pericolose (ADR);
 
 e.
@@ -395,13 +399,13 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFI del 26 giugno 19957 concernente i generatori aerosol è abrogata.
+L’ordinanza del DFI del 26 giugno 19958 concernente i generatori aerosol è abrogata.
 
-3
 4
 5
 6
 7
+8
 
 6
 
@@ -479,9 +483,9 @@ Per condizioni di prova si intendono le pressioni di prova e di rottura esercita
 Componenti infiammabili
 Le componenti infiammabili sono sostanze estremamente infiammabili,
 facilmente infiammabili o infiammabili ai sensi dell’articolo 4 lettere c–e
-OpChim8.
+OpChim9.
 
-8
+9
 
 8
 

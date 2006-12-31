@@ -4,8 +4,8 @@ sr: "817.023.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/812"
 title: "Verordnung des EDI vom 23. November 2005 über Aerosolpackungen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20060101-de-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20070101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.023.61
 
-vom 23. November 2005 (Stand am 27. Dezember 2005)
+vom 23. November 2005 (Stand am 12. Dezember 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5 und 45 Absatz 2 der Lebensmittel- und
@@ -65,7 +65,9 @@ Bau und Ausrüstung
 
 korrosionsbeständig sein.
 2 Es darf keine nachteilig wirkenden Bestandteile an den Inhalt abgeben.
+3 Die mechanische Widerstandsfähigkeit der Druckgaspackung darf durch die Wir-
 
+kung der Füllung auch bei langandauernder Lagerung nicht beeinträchtigt werden.
 AS 2005 6507
 1
 SR 817.02
@@ -76,9 +78,6 @@ SR 817.02
 
 Lebensmittel und Gebrauchsgegenstände
 
-3 Die mechanische Widerstandsfähigkeit der Druckgaspackung darf durch die Wir-
-
-kung der Füllung auch bei langandauernder Lagerung nicht beeinträchtigt werden.
 4 Das Ventil muss:
 
 a.
@@ -143,16 +142,17 @@ b.
 Glasbehälter, die mit gelösten Gasen gefüllt sind, dürfen bei 50 °C keinem
 Druck von mehr als 8 bar ausgesetzt werden.
 
-Druckgaspackungen
-
 c.
+
+Glasbehälter, die mit verflüssigten Gasen oder mit Gemischen von verflüssigten Gasen gefüllt sind, dürfen bei 20 °C keinen höheren als den in
+Anhang 2 aufgeführten Drücken ausgesetzt werden.
+
+Druckgaspackungen
 
 Art. 6
 
 817.023.61
 
-Glasbehälter, die mit verflüssigten Gasen oder mit Gemischen von verflüssigten Gasen gefüllt sind, dürfen bei 20 °C keinen höheren als den in
-Anhang 2 aufgeführten Drücken ausgesetzt werden.
 Ungeschützte Glasbehälter
 
 1 In ungeschützte Glasbehälter dürfen nur verflüssigte oder unter Druck gelöste Gase
@@ -206,15 +206,15 @@ Volumen der flüssigen Phase
 1 Bei 50 °C darf das Volumen der flüssigen Phase nicht mehr als 87 Prozent des
 
 Nettofassungsvolumens einnehmen.
+2 Bei Behältern mit konkavem Boden, der vor dem Bersten konvex verformt wird,
+
+kann das Volumen der flüssigen Phase bei 50 °C 95 Prozent des Nettofassungsvolumens betragen.
 
 3
 
 817.023.61
 
 Lebensmittel und Gebrauchsgegenstände
-
-2 Bei Behältern mit konkavem Boden, der vor dem Bersten konvex verformt wird,
-kann das Volumen der flüssigen Phase bei 50 °C 95 Prozent des Nettofassungsvolumens betragen.
 
 5. Abschnitt: Druckgaspackungen mit Kunststoffbehältern
 Art. 11
@@ -266,18 +266,18 @@ c.
 der Hinweis: «Behälter steht unter Druck. Vor Sonnenbestrahlung und Temperaturen über 50 °C schützen. Auch nach Gebrauch nicht gewaltsam öffnen
 oder verbrennen»;
 
-Druckgaspackungen
-
-817.023.61
-
 d.
 
 wenn brennbare Stoffe enthalten sind, folgende weitere Angaben:
 1. «Nicht gegen Flamme oder auf glühenden Gegenstand sprühen», sofern
 der Inhalt der Druckgaspackung nicht für offene Flammen oder glühende Gegenstände bestimmt ist,
 2. «Von Zündquellen fernhalten – Nicht rauchen», und
-3. «Ausser Reichweite von Kindern aufbewahren»;
 
+Druckgaspackungen
+
+817.023.61
+
+3.2 «Darf nicht in die Hände von Kindern gelangen.»;
 e.
 
 sofern erforderlich eine Gebrauchsanweisung.
@@ -289,7 +289,7 @@ a.
 
 das auf die leichte Entzündlichkeit der Stoffe hinweisende Gefahrensymbol
 und die entsprechende Gefahrenbezeichnung nach Anhang 1 Ziffer 1.1 der
-Chemikalienverordnung vom 18. März 20052 (ChemV);
+Chemikalienverordnung vom 18. März 20053 (ChemV);
 
 b.
 
@@ -323,16 +323,6 @@ Druckgaspackungen, die für spezielle Anwendungszwecke bestimmt und den
 Anforderungen dieser Verordnung nicht entsprechen, bedürfen der Genehmigung
 durch die kantonale Vollzugsbehörde.
 
-2
-
-SR 813.11
-
-5
-
-817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
 9. Abschnitt: Kontrolle sowie Transport und Lagerung
 Art. 16
 
@@ -342,6 +332,21 @@ Kontrolle
 
 oder die Importeurin der fertigen Druckgaspackung in der Schweiz verantwortlich.
 2 Druckgaspackungen sind gemäss den Methoden nach Anhang 5 zu prüfen.
+
+2
+
+3
+
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 5127). Diese Druckgaspackungen dürfen noch bis zum 31. Dez. 2008 nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
+SR 813.11
+
+5
+
+817.023.61
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Ist die Person nach Absatz 1 nicht in der Lage, die vorgeschriebenen Prüfungen
 
 selber durchzuführen, so muss sie diese durch ein amtliches Laboratorium der
@@ -356,19 +361,19 @@ Transport und Lagerung
 Für den Transport und die Lagerung von Druckgaspackungen gelten folgende Vorschriften:
 a.
 
-das Übereinkommen vom 9. Mai 19803 über den internationalen Eisenbahnverkehr (COTIF);
+das Übereinkommen vom 9. Mai 19804 über den internationalen Eisenbahnverkehr (COTIF);
 
 b.
 
-das Transportgesetz vom 4. Oktober 19854;
+das Transportgesetz vom 4. Oktober 19855;
 
 c.
 
-das Strassenverkehrsgesetz vom 19. Dezember 19585;
+das Strassenverkehrsgesetz vom 19. Dezember 19586;
 
 d.
 
-das Europäische Übereinkommen vom 30. September 19576 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR);
+das Europäische Übereinkommen vom 30. September 19577 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR);
 
 e.
 
@@ -379,10 +384,23 @@ Art. 18
 Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
 Schweiz an.
 
-3
+11. Abschnitt: Schlussbestimmungen
+Art. 19
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung des EDI vom 26. Juni 19958 über Druckgaspackungen wird aufgehoben.
+Art. 20
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2006 in Kraft.
+
 4
 5
 6
+7
+8
 
 6
 
@@ -390,33 +408,11 @@ SR 0.742.403.1
 SR 742.40
 SR 741.01
 SR 0.741.621
+[AS 1995 3434, 2002 836, 2005 3389 Ziff. II 5]
 
 Druckgaspackungen
 
 817.023.61
-
-11. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung des EDI vom 26. Juni 19957 über Druckgaspackungen wird aufgehoben.
-Art. 20
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-
-7
-
-[AS 1995 3434, 2002 836, 2005 3389 Ziff. II 5]
-
-7
-
-817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 1
 (Art. 2 und 14 Abs. 2)
 
@@ -467,17 +463,18 @@ Prüf- und Berstdrücke.
 8
 
 Brennbare Bestandteile
-Brennbare Bestandteile sind Stoffe, welche im Sinne von Artikel 4 Buchstaben c–e ChemV8 hochentzündlich, leichtentzündlich oder entzündlich sind.
+Brennbare Bestandteile sind Stoffe, welche im Sinne von Artikel 4 Buchstaben c–e ChemV9 hochentzündlich, leichtentzündlich oder entzündlich sind.
 
-8
-
-8
+9
 
 SR 813.11
 
-Druckgaspackungen
+7
 
 817.023.61
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 2
 (Art. 5 Abs. 6 Bst. c)
 
@@ -528,12 +525,11 @@ mehr als 160–220 ml
 
 1,8 bar
 
-9
+8
+
+Druckgaspackungen
 
 817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
-
 Anhang 3
 (Art. 6 Abs. 5 Bst. b)
 
@@ -575,13 +571,14 @@ mehr als 70–150 ml
 
 1
 
-10
-
 bar
 
-Druckgaspackungen
+9
 
 817.023.61
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 4
 (Art. 12 Abs. 2)
 
@@ -693,11 +690,11 @@ Dimethylether CH3OCH3 (DME)
 
 Difluorethan CH3CHF2 und (CH2F)2 (Treibmittel HFA 152a)
 
-11
+10
+
+Druckgaspackungen
 
 817.023.61
-
-Lebensmittel und Gebrauchsgegenstände
 
 3.11
 
@@ -714,11 +711,12 @@ Druckgaspackung beim Versprühen nicht mit dem menschlichen Körper
 oder das Treibgas bei Mehrkammer-Druckgaspackungen nicht mit dem
 übrigen Inhalt in Kontakt kommt.
 
-12
-
-Druckgaspackungen
+11
 
 817.023.61
+
+Lebensmittel und Gebrauchsgegenstände
+
 Anhang 5
 (Art. 16 Abs. 2)
 
@@ -780,6 +778,12 @@ Undichtigkeit aufweist, ist auszuscheiden.
 4.3
 
 Anstelle der Wasserbadprüfung können auch gleichwertige andere Prüfsysteme angewendet werden, wenn sie dieselben Resultate liefern.
+
+12
+
+Druckgaspackungen
+
+817.023.61
 
 13
 

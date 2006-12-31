@@ -4,8 +4,8 @@ sr: "817.023.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/812"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les générateurs d'aérosols"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20060101-fr-pdf-a.pdf"
+version: "2007-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/812/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-812-20070101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les générateurs d’aérosols
 
 817.023.61
 
-du 23 novembre 2005 (Etat le 27 décembre 2005)
+du 23 novembre 2005 (Etat le 12 décembre 2006)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, et 45, al. 2, de l’ordonnance du 23 novembre 2005 sur
@@ -298,14 +298,11 @@ que le générateur d’aérosol ait été prévu à cet effet,
 
 Générateurs d’aérosols
 
-2.
-3.
-e.
-
 817.023.61
 
-«Conserver à l’écart de toute source d’ignition. Ne pas fumer», et
-«Conserver hors de la portée des enfants»;
+2. «Conserver à l’écart de toute source d’ignition. Ne pas fumer», et
+3.2 «Conserver hors de portée des enfants»;
+e.
 
 si nécessaire: le mode d’emploi.
 
@@ -315,7 +312,7 @@ l’annexe 1, ch. 8, les indications prévues à l’al. 1 doivent être complé
 a.
 
 le symbole de danger F ainsi que l’indication de danger «facilement inflammable» conformément à l’annexe 1, ch. 1.1, de l’ordonnance du 18 mars
-2005 sur les produits chimiques (OChim)2;
+2005 sur les produits chimiques (OChim)3;
 
 b.
 
@@ -347,7 +344,8 @@ Générateurs d’aérosols destinés à un usage spécial
 
 Art. 15
 Les générateurs d’aérosols qui sont destinés à un usage spécial et qui ne satisfont pas
-aux prescriptions de la présente ordonnance doivent être autorisés par l’autorité cantonale d’exécution.
+aux prescriptions de la présente ordonnance doivent être autorisés par l’autorité
+cantonale d’exécution.
 
 Section 9
 
@@ -361,12 +359,14 @@ Contrôle
 
 d’aérosol prêt à l’emploi est responsable du respect des prescriptions de la présente
 ordonnance.
-2 Les générateurs d’aérosols doivent être contrôlés selon les méthodes d’essai spéci-
-
-fiées à l’annexe 5.
 
 2
 
+3
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
+1er janv. 2007 (RO 2006 5127). Ces générateurs d’aérosols peuvent encore être remis aux
+consommateurs selon l’ancien droit jusqu’au 31 déc. 2008 (ch. II de ladite modification).
 RS 813.11
 
 5
@@ -375,6 +375,9 @@ RS 813.11
 
 Denrées alimentaires et divers objets usuels
 
+2 Les générateurs d’aérosols doivent être contrôlés selon les méthodes d’essai spéci-
+
+fiées à l’annexe 5.
 3 Lorsque la personne visée à l’al. 1 n’est pas en mesure d’effectuer elle-même les
 
 tests, elle doit les confier à un laboratoire officiel de contrôle des denrées alimentaires, à l’Inspection fédérale des matières dangereuses (IFMD) ou à une tierce personne reconnue par l’IFMD.
@@ -388,20 +391,20 @@ Le transport et le stockage des générateurs d’aérosols sont soumis aux pres
 suivantes:
 a.
 
-la convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)3;
+la convention du 9 mai 1980 relative aux transports internationaux ferroviaires (COTIF)4;
 
 b.
 
-la loi fédérale du 4 octobre 1985 sur les transports publics4;
+la loi fédérale du 4 octobre 1985 sur les transports publics5;
 
 c.
 
-la loi fédérale du 19 décembre 1958 sur la circulation routière5;
+la loi fédérale du 19 décembre 1958 sur la circulation routière6;
 
 d.
 
 l’accord européen du 30 septembre 1957 relatif au transport international des
-marchandises dangereuses par route (ADR)6;
+marchandises dangereuses par route (ADR)7;
 
 e.
 
@@ -422,18 +425,18 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFI du 26 juin 1995 sur les générateurs d’aérosols7 est abrogée.
+L’ordonnance du DFI du 26 juin 1995 sur les générateurs d’aérosols8 est abrogée.
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-3
 4
 5
 6
 7
+8
 
 6
 
@@ -497,9 +500,9 @@ Par conditions d’essai, on entend les pressions d’épreuve et de rupture exe
 
 Composants combustibles
 Par composants combustibles, on entend les substances réputées «extrêmement inflammables», «facilement inflammables» ou «inflammables» au sens
-de l’art. 4, let. c à e, OChim8.
+de l’art. 4, let. c à e, OChim9.
 
-8
+9
 
 RS 813.11
 
