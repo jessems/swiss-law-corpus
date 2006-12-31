@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.1.11"
 title: "Reglement des Staatsarchivs"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/21548/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4915"
 format: "pdf"
 ---
@@ -106,8 +106,11 @@ privés prépondérants.
 3 La législation spéciale est réservée, notamment en matière de
 consultation.
 Art. 6
+
 b) Délais spéciaux
+
 1 Sont accessibles au public, à l’expiration d’un délai de cent ans :
+
 a) les documents de nature fiscale ;
 b) les documents de nature judiciaire et les dossiers de police ;
 c) les actes notariés.
@@ -155,11 +158,8 @@ Les documents de l’administration qui ne présentent plus d’utilité
 immédiate doivent être constitués en dossier de préarchives et conservés
 par les organes, services et établissements dans des lieux adéquats.
 Art. 11
-
 b) Plan de classement
-
 1 Les documents sont préarchivés selon un plan de classement établi par
-
 chaque organe, service ou établissement.
 2 Les Archives peuvent demander copie des plans de classement et de leurs
 modifications.
@@ -230,8 +230,8 @@ Archives de l'Etat – R
 a) l’original des actes et conventions passés entre l’Etat et des tiers, à
 verser par la Chancellerie d’Etat, le Secrétariat du Grand Conseil ou les
 Directions concernées ;
-b) les procès-verbaux des commissions permanentes et spéciales du Grand
-Conseil, à verser par le Secrétariat du Grand Conseil ;
+b) les procès-verbaux des commissions du Grand Conseil, à verser par le
+Secrétariat du Grand Conseil ;
 c) les publications diffusées par les Directions du Conseil d’Etat, à verser
 par les Directions concernées.
 Art. 16
@@ -239,8 +239,8 @@ Directives
 1 La Direction émet des directives sur le préarchivage et le versement des
 documents aux Archives.
 2 Le Tribunal cantonal émet des directives concernant les organes du
-pouvoir judiciaire. Le Tribunal administratif en fait de même s’agissant des
-autorités de la juridiction administrative placées sous sa surveillance.
+pouvoir judiciaire. Le Tribunal administratif en fait de même s’agissant
+des autorités de la juridiction administrative placées sous sa surveillance.
 3 Les Archives contribuent à l’élaboration des directives.
 CHAPITRE QUATRIÈME
 Archives communales et paroissiales

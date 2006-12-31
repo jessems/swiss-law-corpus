@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.1.11"
 title: "Reglement des Staatsarchivs"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/21548/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/21550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4915"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ f) zum Entwurf des Voranschlags, zur Rechnung und zum
 Tätigkeitsbericht der Institution.
 Art. 4
 c) Sitzungen
-Die Kommission tagt mindestens zweimal pro Jahr und sooft es der
+1 Die Kommission tagt mindestens zweimal pro Jahr und sooft es der
 Präsident für nötig erachtet. Sie muss einberufen werden, wenn die
 Direktion oder drei Mitglieder dies verlangen.
 2 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -81,7 +81,6 @@ Mitglieder. Der Präsident ist stimmberechtigt; bei Stimmengleichheit hat er
 den Stichentscheid. Es wird eine geheime Abstimmung durchgeführt, wenn
 ein Mitglied dies verlangt.
 4 Über die Beratungen der Kommission wird Protokoll geführt.
-1
 
 2
 
@@ -126,6 +125,7 @@ Bedingungen für die Konsultation
 1 Die der Öffentlichkeit zugänglichen Dokumente des Archivs können im
 
 Lesesaal eingesehen werden.
+
 2 Ist keine unmittelbare Konsultation möglich, insbesondere aus Gründen
 
 des Kulturgüterschutzes, so muss das Archiv eine Kopie zur Verfügung
@@ -144,11 +144,8 @@ Staatsarchiv – R
 Aufbewahrung, Vorarchivierung und Ablieferung
 von Dokumenten
 Art. 9
-
 Aufbewahrung von Dokumenten
-
 1 Sämtliche Organe, Dienststellen und Anstalten des Staates müssen die
-
 Dokumente in ihrem Besitz nach den Richtlinien gemäss Artikel 16 dieses
 Reglementes aufbewahren. Ausgenommen sind jene Dokumente, die in
 zweifacher Ausgabe vorhanden sind oder die als Informationsquelle oder
@@ -234,6 +231,7 @@ Staatsarchiv – R
 
 ein Exemplar des Amtlichen Tagblatts der Sitzungen des Grossen Rates
 des Kantons Freiburg ab.
+
 Art. 15
 c) Wichtige Dokumente
 Ein Exemplar der folgenden Dokumente ist dem Archiv bei der
@@ -241,13 +239,13 @@ Herstellung abzuliefern:
 a) das Original der Verträge und Abkommen zwischen dem Staat und
 Dritten, abzugeben durch die Staatskanzlei, das Sekretariat des Grossen
 Rates oder die betroffenen Direktionen;
-b) die Protokolle der ständigen und besonderen Kommissionen des
-Grossen Rates, abzugeben durch das Sekretariat des Grossen Rates;
+b) die Protokolle der Kommissionen des Grossen Rates, abzugeben durch
+das Sekretariat des Grossen Rates;
 c) die von den Direktionen des Staatsrats herausgegebenen Publikationen,
 abzugeben durch die betroffenen Direktionen.
 Art. 16
 Richtlinien
-Die Direktion erlässt Richtlinien über die Vorarchivierung und die
+1 Die Direktion erlässt Richtlinien über die Vorarchivierung und die
 Ablieferung von Dokumenten an das Archiv.
 2 Das Kantonsgericht erlässt Richtlinien für die Organe der richterlichen
 Gewalt.
@@ -259,8 +257,6 @@ für
 die
 Verwaltungsjustizbehörden, die ihm unterstellt sind.
 3 Das Archiv beteiligt sich an der Ausarbeitung der Richtlinien.
-1
-
 4. KAPITEL
 Archive von Gemeinden und Pfarreien (Kirchgemeinden)
 Art. 17
