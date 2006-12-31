@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "121.1"
 title: "Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechtes"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71506/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/71510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14149"
 format: "pdf"
 ---
@@ -125,46 +125,24 @@ Ortsgemeinde regeln.
 b) Einbürgerungstaxe
 1. Erhebung
 Art. 10.25
-1 Die politische Gemeinde kann eine Einbürgerungstaxe erheben. Sie macht
-die Einbürgerung von keiner weiteren geldwerten Leistung abhängig.
-2
-Sie wendet die Bestimmungen dieses Erlasses über die kantonale
-Einbürgerungstaxe sachgemäss an, soweit sie die Einbürgerungstaxe nicht in
-einem Reglement festgelegt hat und sofern kein von einer bei Vollzugsbeginn
-der Verfassung des Kantons St.Gallen vom 10. Juni 200126 bestehenden
-Ortsgemeinde erlassenes Reglement existiert.
-3 Legt sie die Einbürgerungstaxe in einem Reglement fest, ordnet sie
-Grundtaxe und Zuschläge nach den Bestimmungen dieses Erlasses über die
-kantonale Einbürgerungstaxe. Sie kann die Ansätze herabsetzen oder
-höchstens verdoppeln.
 2. Aufteilung
-Art. 10bis.27
-1
-Die Ortsgemeinde erhält einen Drittel, die politische Gemeinde zwei Drittel
-der Einbürgerungstaxe.
-
-2 Die Ortsgemeinde erhält zwei Drittel der Einbürgerungstaxe, wenn sie
-
-Unterstützungsleistungen für ihre Bürger erbringt.
-
+Art. 10bis.26
 c) Wohnsitzdauer
-Art. 10ter.28
-1
-Die politische Gemeinde erlässt ein Reglement, wenn sie die Einbürgerung
+Art. 10ter.27
+1 Die politische Gemeinde erlässt ein Reglement, wenn sie die Einbürgerung
 von der Wohnsitzdauer in der Gemeinde abhängig macht.
 2
 Erlässt die politische Gemeinde kein Reglement, gelten die
 Einbürgerungsreglemente der bei Vollzugsbeginn der Verfassung des
-Kantons St.Gallen vom 10. Juni 200129 bestehenden Ortsgemeinden. Wo
+Kantons St.Gallen vom 10. Juni 200128 bestehenden Ortsgemeinden. Wo
 keine Ortsgemeinde besteht, gelten die gesetzlichen Bestimmungen über die
 Wohnsitzdauer.
 d) Einbürgerungsantrag
-Art. 10quater.30
-1
-Der Einbürgerungsrat stellt dem für die Erteilung des Gemeinde- und
+Art. 10quater.29
+1 Der Einbürgerungsrat stellt dem für die Erteilung des Gemeinde- und
+
 Ortsbürgerrechts zuständigen Organ der Gemeinde Antrag.
-2
-Das Gutachten des Einbürgerungsrates enthält:
+2 Das Gutachten des Einbürgerungsrates enthält:
 a) Vorname und Name sowie Geburtsdatum und Geburtsort des Bewerbers
 sowie der in die Einbürgerung einbezogenen Personen;
 b) Staatsangehörigkeit;
@@ -177,15 +155,17 @@ Der Einbürgerungsrat kann im Gutachten Ausführungen zu Zivilstand,
 Religion und familiären Verhältnissen, zu besuchten Schulen und absolvierten
 Ausbildungen sowie zur Berufstätigkeit und zum beruflichen Lebenslauf
 machen oder dem zuständigen Organ darüber Auskunft erteilen.
+
 Kantonsbürgerrecht
 a) Verfahren
-Art. 11.31
-1 Gesuche um Erteilung des Kantonsbürgerrechts sind dem zuständigen
-Departement32 einzureichen, nachdem das Gemeindebürgerrecht erteilt
+Art. 11.30
+1
+Gesuche um Erteilung des Kantonsbürgerrechts sind dem zuständigen
+Departement31 einzureichen, nachdem das Gemeindebürgerrecht erteilt
 worden ist.
 2
 Über die Erteilung des Kantonsbürgerrechts beschliesst die Regierung.
-b) Einbürgerungstaxe
+b) Einbürgerungstaxe32
 1. Grundsatz
 Art. 12. 33
 1
@@ -196,8 +176,7 @@ höchstens Fr. 20 000.-.
 Die Einbürgerungstaxe setzt sich zusammen aus:
 a) der Grundtaxe von Fr. 300.-;
 b) Zuschlägen auf steuerbarem Einkommen und Vermögen.
-3
-Der Unmündige, dem das Kantonsbürgerrecht selbständig erteilt wird,
+3 Der Unmündige, dem das Kantonsbürgerrecht selbständig erteilt wird,
 entrichtet die Grundtaxe.
 2. Zuschläge
 Art. 12bis.34
@@ -208,9 +187,8 @@ a) für je Fr. 1000.- steuerbares Einkommen soweit dieses Fr. 20 000.- Fr.
 übersteigt
 50.b) für je Fr. 1000.- steuerbares Vermögen, soweit dieses Fr. 20 000.- Fr.
 übersteigt
-10.2
+10.2 Sie betragen bei Verheirateten:
 
-Sie betragen bei Verheirateten:
 1. für je Fr. 2000.- steuerbares Einkommen, soweit dieses Fr. 40 000.- Fr.
 übersteigt
 50.2. für je Fr. 2000.- steuerbares Vermögen, soweit dieses Fr. 40 000.- Fr.
@@ -223,13 +201,12 @@ Art. 12ter. 35
 Die Zuschläge werden halbiert, wenn der Bewerber:
 a) mehr als zehn Jahre im Kanton wohnt;
 b) in der Schweiz geboren und aufgewachsen ist;
-
 c) sich gleichzeitig mit dem Ehegatten einbürgert;
 d) einen Elternteil hat, der Schweizer Bürger ist oder war.
-
 c) Gebühr
 Art. 12quater.36
-1 Das Einbürgerungsverfahren ist gebührenpflichtig.
+1
+Das Einbürgerungsverfahren ist gebührenpflichtig.
 2 Die Regierung regelt die Ansätze durch Verordnung.
 Bearbeitung von Personendaten
 Art. 12quinquies. 37
@@ -241,21 +218,23 @@ Erlass Personendaten bearbeiten.
 Sie können bei den zuständigen Stellen von Kanton und Gemeinde sowie bei
 Dritten die für die Erstellung des Persönlichkeitsprofils notwendigen
 Auskünfte einholen sowie besonders geschützte Daten bearbeiten, namentlich
+
 über:
 a) Religion und weltanschauliche Ansichten;
 b) politische Tätigkeiten;
 c) Erfüllung von familienrechtlichen Unterhaltspflichten;
-d) Massnahmen der Sozialhilfe und der Arbeitslosenversicherung;
+d) Massnahmen der Sozialhilfe;
 e) Betreibungs- und Konkursverfahren;
 f) Steuerrückstände und Steuerstrafen;
-g) sozialversicherungsrechtliche Beitrags- und Prämienrückstände;
-h) strafrechtliche sowie administrative Verfahren und Massnahmen.
+g) strafrechtliche sowie administrative Verfahren und Massnahmen.
+
 Rechtswirksamkeit
 Art. 13.38
 1
 Die Erteilung des Kantons- und des Gemeindebürgerrechts an
 Nichtkantonsbürger wird mit dem Beschluss der Regierung rechtswirksam.
-2 Die Erteilung eines weiteren Gemeindebürgerrechts an einen Kantonsbürger
+2
+Die Erteilung eines weiteren Gemeindebürgerrechts an einen Kantonsbürger
 wird mit dem Beschluss der politischen Gemeinde rechtswirksam.
 Rechte und Pflichten des Eingebürgerten
 Art. 14.
@@ -297,7 +276,6 @@ a) Ausdrücklicher Verzicht
 Art. 18.46
 1
 Ein Kantonsbürger, der unter Beibehaltung eines andern
-
 Kantonsbürgerrechtes auf das st.gallische Kantons- und Gemeindebürgerrecht
 verzichten will, kann vom zuständigen Departement47 schriftlich die
 Entlassung verlangen.48
@@ -305,9 +283,9 @@ Entlassung verlangen.48
 Ein Kantonsbürger, der unter Beibehaltung eines st.gallischen
 Gemeindebürgerrechtes auf das Bürgerrecht einer Gemeinde verzichten will,
 kann von der politischen Gemeinde schriftlich die Entlassung verlangen.
-3 Der Verlust des Bürgerrechtes tritt mit der Zustellung der
+3
+Der Verlust des Bürgerrechtes tritt mit der Zustellung der
 Entlassungsurkunde ein.
-
 b) Stillschweigender Verzicht
 Art. 19. 49
 1
@@ -317,17 +295,20 @@ Art. 20.
 1
 In die Entlassung aus dem Kantons- und Gemeindebürgerrecht werden die
 unter der elterlichen Gewalt des Verzichtenden stehenden Unmündigen
+
 einbezogen, Unmündige ab erfülltem sechzehnten Altersjahr, wenn sie
 schriftlich zustimmen. Unmündige unter der elterlichen Gewalt beider Eltern
 behalten das Kantons- und Gemeindebürgerrecht, solange ein Elternteil dieses
 besitzt.51
-2 Bevormundete können nur mit Zustimmung des Vormundes und der
+2
+Bevormundete können nur mit Zustimmung des Vormundes und der
 vormundschaftlichen Behörden aus dem Kantons- und Gemeindebürgerrecht
 entlassen werden. 52
 3
 Unmündige können mit Zustimmung des gesetzlichen Vertreters selbständig
 aus dem Kantons- und Gemeindebürgerrecht entlassen werden. Bei
 verheirateten Eltern ist die Zustimmung beider Elternteile erforderlich.53
+
 Entzug
 Art. 21.
 1
@@ -341,15 +322,15 @@ Art. 22. 56
 1
 Über den Bestand eines Kantons- oder Gemeindebürgerrechtes entscheidet
 im Zweifels- oder Streitfalle das zuständige Departement.
-2
-Es ist befugt, im Namen des Kantons gegen Entscheide des eidgenössischen
+2 Es ist befugt, im Namen des Kantons gegen Entscheide des eidgenössischen
 Justiz- und Polizeidepartementes in Bürgerrechtsangelegenheiten Beschwerde
 zu erheben.
 
 V. Schlussbestimmungen
 Übergangsbestimmung
 Art. 23.
-1 Auf alle Einbürgerungen, welche die Bürgerschaft der Ortsgemeinde vor
+1
+Auf alle Einbürgerungen, welche die Bürgerschaft der Ortsgemeinde vor
 dem Vollzugsbeginn dieses Gesetzes beschlossen hat, wird das bisherige
 Recht angewendet.
 2 57
@@ -393,7 +374,8 @@ nGS 27-75; Abschnitt II Ziff. 1 des III. NG zum VRP vom 9. November
 1. Juni 2000, nGS 35-49 (sGS 151.2); V über die Zuständigkeit für
 Einbürgerungen vom 19. März 2002, nGS 37-75 (sGS 121.12); Abschnitt I
 der V über das Einbürgerungsverfahren vom 4. Januar 2005, nGS 40-1 (sGS
-121.12).
+121.12); Abschnitt I der V über das Einbürgerungsverfahren vom
+19. Dezember 2006, nGS 42-1 (sGS 121.12).
 2 ABl 1955, 111.
 3 sGS 111.1.
 4 Art. 1 ff. des BG über Erwerb und Verlust des Schweizer Bürgerrechts
@@ -421,14 +403,17 @@ vom 29. September 1952, SR 141.0.
 22 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
 23 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
 24 Eingefügt durch V über das Einbürgerungsverfahren, sGS 121.12.
-25 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-26 sGS 111.1.
+25 Überholt durch das BG über Erwerb und Verlust des Schweizer
+Bürgerrechts vom 3. Oktober 2003, AS 2005 5233 (SR 141.0).
+26 Überholt durch das BG über Erwerb und Verlust des Schweizer
+Bürgerrechts vom 3. Oktober 2003, AS 2005 5233 (SR 141.0).
 27 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-28 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-29 sGS 111.1.
-30 Eingefügt durch V über das Einbügerungsverfahren, sGS 121.12.
-31 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
-32 Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
+28 sGS 111.1.
+29 Eingefügt durch V über das Einbügerungsverfahren, sGS 121.12.
+30 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
+31 Departement des Innern; Art. 22 Bst. g GeschR, sGS 141.3.
+32 Überholt durch das BG über Erwerb und Verlust des Schweizer
+Bürgerrechts vom 3. Oktober 2003, AS 2005 5233 (SR 141.0).
 33 Fassung gemäss II. NG.
 34 Eingefügt durch II. NG.
 35 Eingefügt durch II. NG.
@@ -437,7 +422,6 @@ vom 29. September 1952, SR 141.0.
 38 Geändert durch V über das Einbürgerungsverfahren, sGS 121.12.
 39 Art. 18 ff. des BG über Erwerb und Verlust des Schweizer Bürgerrechts
 vom 29. September 1952, SR 141.0.
-
 40 Art. 26 ff. des BG über Erwerb und Verlust des Schweizer Bürgerrechts
 vom 29. September 1952, SR 141.0.
 41 Geändert durch III. NG zum VRP.
@@ -451,6 +435,7 @@ vom 29. September 1952, SR 141.0.
 47 Departement für Inneres und Militär; Art. 22 lit. f GeschR, sGS 141.3.
 48 Art. 7 der Vollzugsverordnung zum Bürgerrechtsgesetz vom
 17. Dezember 1955, nGS 14-36 (sGS 121.11).
+
 49 Aufgehoben durch II. NG.
 50 Fassung gemäss II. NG.
 51 Fassung gemäss II. NG.
