@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120"
 title: "Loi sur la viticulture"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/59937/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/59939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11349"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la viticulture (LVit)
 
 Etat au
-31 mai 2005
+er
+1 janvier 2007
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -155,7 +156,6 @@ IV.Clôtures
 
 Art. 10 1En dérogation aux dispositions des articles 8 et 9, tout immeuble bâti
 jouxtant une vigne assujettie à la présente loi doit être pourvu, aux frais de son
-
 4)
 5)
 
@@ -524,10 +524,10 @@ Les ressources de l'office des vins de Neuchâtel sont constituées
 a) une subvention annuelle du fonds viticole, déterminée par le Conseil d'Etat;
 b) la rémunération des mandats confiés à l'office par des particuliers;
 c) les intérêts du capital;
-d) les recettes diverses;
+d) les recettes diverses.
 2
 
-Les comptes de l'office sont vérifiées par l'inspection des finances de l'Etat.
+Les comptes de l'office sont vérifiés par le contrôle cantonal des finances.
 
 3
 
@@ -561,7 +561,7 @@ Pour remplir cette tâche, le département en question dispose:
 23)
 
 RLN II 539
-Teneur selon L du 17 octobre 1983 (RLN X 47)
+Teneur selon L du 17 octobre 1983 (RLN X 47) et L du 3 octobre 2006 (FO 2006 N° 79)
 25)
 Teneur selon L du 17 octobre 1983 (RLN X 47)
 26)
@@ -618,8 +618,8 @@ Aussi longtemps que la plantation illicite subsistera, une nouvelle amende
 plus élevée sera fixée chaque année.
 4
 Toute autre infraction aux dispositions de la présente loi et à ses mesures
-d'exécution est passible des arrêts ou de l'amende, si le fait n'est pas réprimé
-plus sévèrement par une autre disposition légale.
+d'exécution est passible de l'amende, si le fait n'est pas réprimé plus
+sévèrement par une autre disposition légale.
 5
 Sont réservées les sanctions civiles et administratives prévues par le droit
 fédéral ou cantonal.
@@ -637,7 +637,7 @@ dispositions légales antérieures.
 Teneur selon L du 17 octobre 1983 (RLN X 47)
 Abrogés par L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996
 30)
-Teneur selon L du 17 octobre 1983 (RLN X 47)
+Teneur selon L du 17 octobre 1983 (RLN X 47) et L du 31 octobre 2006 (FO 2006 N° 85)
 29)
 
 8
