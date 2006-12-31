@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.12"
 title: "Règlement fixant le statut des membres du corps enseignant du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/172628/fr"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/172629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31162"
 format: "pdf"
 ---
@@ -232,20 +232,13 @@ g) le 31 décembre.
 2 Les membres du corps enseignant ont congé le 1 er mai et le 1 er août.
 Art. 33 Congés spéciaux
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
-a)
+a) mariage ou partenariat enregistré
 
-mariage
+5 jours avec traitement plein (13)
 
-5 jours avec traitement plein
-
-b)
-
-mariage d'un enfant, d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur, d'un enfant du
-conjoint
-
-1 jour
-
-Dans les autres cas d'invitation à un mariage, une retenue de la moitié du traitement est opérée;
+b) mariage ou partenariat enregistré d'un enfant, d'un frère, d'une sœur, d'un beau-frère, d'une belle-sœur, d'un enfant du conjoint 1 jour (13)
+ou partenaire enregistréDans les autres cas d'invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié
+du traitement est opérée
 c)
 
 naissance d'un enfant
@@ -254,9 +247,10 @@ naissance d'un enfant
 
 d)
 
-décès du conjoint, du père, de la mère, d'un enfant
+dècès du conjoint, du partenaire enregistré, du père, de la mère, d'un enfant
 
-5 jours consécutifs, jours fériés compris
+5 jours consécutifs, jours fériés
+compris(13)
 
 e)
 
@@ -266,15 +260,15 @@ décès d'un ascendant ou d'un descendant au 2 e degré
 
 f)
 
-décès d'un ascendant ou d'un descendant au 1 er degré du conjoint
+décès d'un ascendant ou d'un descendant au 1 er degré du conjoint ou du partenaire enregistré
 
-2 jours
+2 jours (13)
 
 g)
 
-décès d'un ascendant ou d'un descendant au 2 e degré du conjoint
+décès d'un ascendant ou descendant au 2 e degré du conjoint ou du partenaire enregistré
 
-1 jour
+1 jour (13)
 
 h)
 
@@ -294,19 +288,21 @@ décès d'autres personnes : temps nécessaire pour assister aux obsèques
 
 ½ jour à 1 jour
 
-k) maladie grave de père, mère, conjoint, enfant ou d'une personne, en faveur de laquelle l'intéressé remplit
-une obligation d'entretien, et qui fait ménage commun avec lui
-ou lorsque ces personnes ne font pas ménage commun avec le membre du personnel
-l) déménagement
+k) maladie grave de père, mère, conjoint ou partenaire enregistré, enfant ou d'une personne en faveur de laquelle le membre du 3 semaines par année, moyennant certificat
+personnel remplit une obligation d'entretien, et qui fait ménage commun avec lui
+médical dès le 1er jour (sauf pour les enfants
+jusqu'à 6 ans)
+ou
 
-3 semaines par année, moyennant certificat médical dès le 1 er
-jour (sauf pour les enfants jusqu'à 6 ans)
-2 semaines par année, avec retenue d'un quart du traitement (7)
+lorsque ces personnes ne font pas ménage commun avec l'intéressé
+l) déménagement
+m) examens en vue d'obtenir un diplôme professionnel supérieur ou un titre universitaire non nécessaire à la carrière du maître :
+
+2 semaines par année, avec retenue d'un quart
+du traitement(13)
 2 jours
 
-m) examens en vue d'obtenir un diplôme professionnel supérieur ou un titre universitaire non nécessaire à la carrière du maître :
 1° examen passé à une session :
-
 10 jours avec traitement plein; la 3 e semaine retenue d'un quart de traitement,
 2° lorsque les examens sont répartis sur plusieurs sessions, les congés sont accordés à raison de 2 jours par examen, jusqu'à concurrence du maximum annuel prévu cidessus;
 n) un congé sans retenue de traitement est accordé pour assister aux séances convoquées par l'autorité scolaire, politique ou judiciaire concernant un tiers. (6)
@@ -384,6 +380,7 @@ aux magistrats et aux membres du personnel de l'Etat en cas d'accidents, du 21 d
 
 Chapitre IV(6) Résiliation en temps inopportun
 Art. 37G(6) Résiliation en temps inopportun
+
 Les articles 336c et 336d du code des obligations sont applicables par analogie.
 
 Titre II Dispositions relatives aux fonctionnaires
@@ -461,8 +458,8 @@ enquête administrative qu'il confie à un ou plusieurs magistrats ou fonctionna
 4 Le dossier de l'enquête administrative, ainsi que la sanction proposée, sont communiqués au fonctionnaire.
 5 Une sanction prononcée par le Conseil d'Etat fait l'objet d'un arrêté motivé notifié à l'intéressé.
 Art. 55(8) Suspension provisoire pour enquête
-La suspension provisoire pour enquête est régie par l'article 130A de la loi sur l'instruction publique, du 6 novembre 1940.
 
+La suspension provisoire pour enquête est régie par l'article 130A de la loi sur l'instruction publique, du 6 novembre 1940.
 Art. 56 Autorité disciplinaire administrative, civile et pénale
 1 Lorsque les faits reprochés à un fonctionnaire relèvent également d'une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un fonctionnaire peuvent faire l'objet d'une action civile ou pénale, l'autorité disciplinaire administrative applique, dans les meilleurs délais, les
@@ -544,8 +541,8 @@ h) l'affiliation à une caisse de prévoyance.
 Art. 68 Remise de pièces
 Chaque suppléant reçoit, au moment de son engagement :
 a) un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du personnel enseignant ainsi que les prestations sociales;
-b) un exemplaire du cahier des charges des enseignants;
 
+b) un exemplaire du cahier des charges des enseignants;
 c) un exemplaire des statuts de la CIA;
 d) tout autre document pouvant lui être utile pour l'accomplissement de sa tâche.
 
@@ -706,7 +703,6 @@ Art. 96 Autorité de recours
 Les litiges éventuels pouvant naître entre un vacataire ou un remplaçant et l'Etat sont de la compétence des Tribunaux des prud'hommes.
 
 Titre V Commission paritaire
-
 Art. 97 Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 98 Compétences
@@ -791,10 +787,12 @@ R fixant le statut des membres du corps enseignant du centre de formation profes
 11.05.2005
 18.05.2005
 23.11.2005
+01.11.2006
 
 01.07.2005
 26.05.2005
 01.01.2006
+01.01.2007
 
 a. ad 32/1e : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -808,10 +806,14 @@ Modifications :
 n.t. : 9B, 16, 19, 33/1n, 34/1-4, 37/2-5, 42, 47, 73, 92, 93;
 a. : 9C, 43, 48, chap. IV du titre II (49-51), 62, 72, 74, chap. IV du titre III (75-77), 94
 7. n. : 34/7; n.t. : 33/1c, 33/1k, 34/2, 34/6
-8. n. : 80A, ( d. : 81/2-381/3-4) 81/2;
+8. n. : 80A, ( d. : 81/2-3
+81/3-4) 81/2;
 n.t. : 54-55, 61, 63, 79, 80, 86
 9. n.t. : 7/3, 38-39, 42, 71;
 a. : 40/1a, 66/1b
 10. n.t. : 34/2a
 11. n.t. : intitulé du règlement, 1, 6/2, 10/3
 12. a. : 37E, 93
+13. n.t. : 33/1a, 33/1b, 33/1d, 33/1f, 33/1g, 33/1k
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
