@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/119650/de"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/119652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 1
 
@@ -133,11 +133,11 @@ net sein.
 
 C. Wirtschaftliche Hilfe
 I. Art und Umfang
-§ 16. 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen Mit- Eigene Mittel
-tel des Hilfesuchenden für seinen Lebensunterhalt und den seiner des Hilfesuchenden
+§ 16.12 1 Wirtschaftliche Hilfe wird gewährt, wenn die eigenen Eigene Mittel
+Mittel des Hilfesuchenden für seinen Lebensunterhalt und den seiner des Hilfesuchenden
 Familienangehörigen nicht ausreichen.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 3
 
@@ -145,11 +145,12 @@ Familienangehörigen nicht ausreichen.
 
 Verordnung zum Sozialhilfegesetz
 
-2 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen des Hilfesuchenden sowie seines nicht von ihm getrennt lebenden
-Ehegatten. Von der Verwendung des Vermögens kann abgesehen werden, soweit dadurch für den Hilfesuchenden und seine Angehörigen
+2 Zu den eigenen Mitteln gehören alle Einkünfte und das Vermögen
+a. der hilfesuchenden Person,
+b. des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners dieser Person, sofern sie nicht getrennt leben.
+3 Von der Verwendung des Vermögens kann abgesehen werden,
+soweit dadurch für die hilfesuchende Person und ihre Angehörigen
 eine Härte entstünde.
-3 Leben berufstätige Kinder oder andere Personen im Haushalt des
-Hilfesuchenden, wird ein angemessenes Entgelt für die ihnen erbrachten Leistungen einbezogen.
 
 Soziales
 Existenzminimum
@@ -238,7 +239,7 @@ gewährt.
 Personen, klärt sie von sich aus ab, ob wirtschaftliche Hilfe notwendig
 ist. Die Hilfe darf jedoch nicht aufgezwungen werden.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 5
 
@@ -330,7 +331,7 @@ der Gründe schriftlich mit.
 2 Das gleiche gilt sinngemäss für Abweisungsbeschluss und
 Beschwerde nach Art. 34 des Bundesgesetzes6.
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 7
 
@@ -441,7 +442,7 @@ LS 131.1.
 3 Heute: Gesetz über die Bezirksverwaltung vom 10. März 1985 (LS 173.1).
 2
 
-1. 7. 06 - 53
+1. 1. 07 - 55
 
 9
 
@@ -461,6 +462,8 @@ LS 851.1.
 2005.
 11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
+In Kraft seit 1. Januar 2007.
 5
 
 10
