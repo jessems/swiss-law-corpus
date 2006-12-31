@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "720.360"
-title: "Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich"
+title: "Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich --> 730.210"
 lang: "it"
-version: "1999-06-13"
-source: "https://www.lexfind.ch/tolv/42907/it"
+version: "2007-01-01"
+source: "https://www.lexfind.ch/tolv/42913/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8054"
 format: "pdf"
 ---
@@ -27,59 +27,93 @@ Accredito al comune
 
 Le quote fiscali spettanti al comune vengono accreditate allo stesso dopo l'incasso dei pagamenti in conteggi periodici,
 almeno quattro volte all'anno.
-Art.
+2 3
 
-2
+Art.
 
 Addebito al comune
 
-Se in base alla tassazione definitiva, a una procedura di gravame o di riesame oppure ad altri motivi devono essere
-rimborsate quote fiscali già accreditate al comune, queste verranno addebitate al comune nei conteggi periodici.
+Se in base alla tassazione definitiva, a una procedura di ricorso, di revoca o di revisione oppure ad altri motivi devono
+essere rimborsate quote fiscali già accreditate al comune, queste verranno addebitate al comune nei conteggi periodici.
 
 2.
 
 IMPIEGO DEI MEZZI
+3 4
 
 Art.
-
-3 3
 
 Principio
 
 I mezzi a disposizione per il conguaglio finanziario devono di regola essere impiegati almeno nella misura del 50
 percento per il conguaglio della capacità fiscale.
+4 5
+
 Art.
 
-4 4
-
 Conguaglio della capacità fiscale
-a) graduazione e ammontare
+a) Limiti e limitazione
 
-1 La capacità fiscale relativa viene conguagliata per i primi 300 abitanti.
-2 La capacità fiscale relativa viene conguagliata per i comuni del gruppo di capacità finanziaria quattro e cinque fino ad
+1 I limiti per il conguaglio della capacità fiscale relativa si collocano per il contributo base tra il 55 e il 60 percento e per la
 
-una percentuale compresa tra il 75 e il 100 percento della media cantonale.
-3 Il Governo stabilisce ogni anno l'aliquota di conguaglio.
-4 Per comuni che si aggregano, il Governo può eliminare il limite del numero di abitanti per il conguaglio della capacità
+dotazione minima tra il 75 e il 100 percento della media cantonale.
+2 La dotazione minima viene concessa per i primi 300 abitanti.
+3 Il Governo stabilisce ogni anno le aliquote di conguaglio.
+4 ... 6
 
-fiscale durante un periodo di transizione.
+Art.
+
+4a 7
+
+b) Riduzione
+
+Per i comuni con meno di 300 abitanti la dotazione minima viene ridotta:
+a)
+
+di tre sesti se hanno fino a 99 abitanti;
+
+b)
+
+di due sesti se hanno tra 100 e 199 abitanti;
+
+c)
+
+di un sesto se hanno tra 200 e 299 abitanti;
+
+Art.
+
+4b 8
+
+c) Disposizione transitoria
+
+1 Per comuni che si aggregano viene parzialmente soppressa la limitazione del numero di abitanti per la dotazione
+
+minima durante un periodo transitorio di 15 anni.
+2 Il numero di abitanti determinante per il calcolo della dotazione minima durante il periodo transitorio corrisponde alla
+
+somma del numero di abitanti di ogni comune precedente, arrotondato al centinaio superiore rispettivamente arrotondato
+per difetto a 300, al massimo tuttavia al numero complessivo di abitanti dei comuni aggregati.
 Art.
 
 5
 
-b) determinazione dei contributi
+d) Determinazione dei contributi
 
 1 La capacità fiscale relativa di tutti i comuni viene determinata ogni due anni contemporaneamente alla capacità
 
 finanziaria sulla scorta delle medesime basi statistiche.
 2
 
-5 Per il calcolo del contributo viene determinata la differenza tra la capacità fiscale relativa determinante per il
+9 Per il calcolo del contributo base viene determinata la differenza tra la capacità fiscale relativa determinante per la
 
-conguaglio giusta l'art. 4 e la capacità fiscale relativa propria e moltiplicata per il numero degli abitanti del comune. Per
-comuni con più di 300 abitanti la differenza viene moltiplicata per 300.
-3 ... 6
+prima fase del conguaglio e la capacità fiscale relativa del comune e moltiplicata per il numero di abitanti del comune.
+3
 
+10 Per la determinazione della dotazione minima viene determinata la differenza non coperta dal contributo base tra la
+
+capacità fiscale relativa determinante per la seconda fase del conguaglio e la capacità fiscale relativa del comune e
+
+moltiplicata per il numero di abitanti del comune, al massimo per 300.
 Art.
 
 6
@@ -121,11 +155,11 @@ i costi che superano i parametri usuali
 
 Art.
 
-8
+8 11
 
 c) franchigia
 
-All'atto di determinare i costi computabili viene dedotta una franchigia di 400 franchi per abitante.
+All'atto di determinare i costi computabili viene dedotta una franchigia di 100 000 franchi per opera.
 Art.
 
 9
@@ -162,10 +196,10 @@ della media riferita ai tassi d'imposta comunali in percento dell'imposta canton
 
 3
 
-7 Per l'onere fiscale e il fabbisogno finanziario devono essere impiegati gli indici con i loro valori inversi (inversione del
+12 Per l'onere fiscale e il fabbisogno finanziario devono essere impiegati gli indici con i loro valori inversi (inversione del
 
 segno matematico per le divergenze da 100); la divergenza del valore medio 100 viene duplicata per il dato indicativo
-"onere fiscale" e dimezzata per il dato indicativo "fabbisogno finanziario".
+«onere fiscale» e dimezzata per il dato indicativo «fabbisogno finanziario».
 4 L'indice globale della capacità finanziaria è la media aritmetica risultante dai tre dati indicativi.
 
 Art.
@@ -175,7 +209,7 @@ Art.
 
 Fabbisogno finanziario
 
-8 Il fabbisogno finanziario si compone di un fabbisogno base, un fabbisogno in base al numero di allievi e un
+13 Il fabbisogno finanziario si compone di un fabbisogno base, un fabbisogno in base al numero di allievi e un
 
 fabbisogno in base alla superficie nella proporzione di 30, 60 e 10.
 2 Quale fabbisogno base vengono stabiliti 50 000 franchi per ciascun comune e in più 100 franchi per ciascun abitante.
@@ -215,13 +249,13 @@ Art.
 
 Basi statistiche
 
-9 Per determinare i singoli dati indicativi servono le seguenti basi statistiche:
+14 Per determinare i singoli dati indicativi servono le seguenti basi statistiche:
 
 a)
 
 l'ultima statistica federale disponibile del numero annuale della popolazione (ESPOP);
 
-b) 10
+b) 15
 
 le imposte sul reddito e la sostanza delle persone fisiche e le imposte sull'utile e sul capitale delle persone
 giuridiche al tasso cantonale, risultanti dai dati disponibili degli ultimi due anni inclusi i supplementi. In queste sono
@@ -260,10 +294,10 @@ Art.
 
 Disposizioni di attuazione
 
-Il Governo emana le necessarie disposizioni di attuazione. 11
+Il Governo emana le necessarie disposizioni di attuazione. 16
 Art.
 
-15 12
+15 17
 
 Art.
 
@@ -271,8 +305,8 @@ Art.
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore unitamente alla legge sul conguaglio finanziario del 26 settembre 1993 13 e
-sostituisce l'ordinanza d'esecuzione del 22 febbraio 1972. 14
+La presente ordinanza entra in vigore unitamente alla legge sul conguaglio finanziario del 26 settembre 1993 18 e
+sostituisce l'ordinanza d'esecuzione del 22 febbraio 1972. 19
 Note finali
 1
 
@@ -280,52 +314,80 @@ CSC 720.350
 
 2
 
-M 16 nov. 1992, 663; PGC 1992/93, 859
+M del 16 nov. 1992, 663; PGC 1992/93, 859
 
 3
 
-Testo giusta del 28 nov. 2000; M del 22 agosto 2000, 429
+Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del Gran Consiglio in relazione
+all'emanazione della legge sulla giustizia amministrativa; AGS 2006, FUC 2006_5020; entrato in vigore il 1° gen. 2007
 
 4
 
-Testo giusta del 28 nov. 2000; vedi nota all'art. 3
+Testo giusta DGC del 28 nov. 2000; M del 22 agosto 2000, 429
 
 5
 
-Testo giusta del 28 nov. 2000; vedi nota all'art. 3
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore contemporaneamente alla
+revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 6
 
-Abrogato giusta DGC del 28 nov. 2000; vedi nota all'art. 3
+Abrogazione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore
+contemporaneamente alla revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 7
 
-Testo giusta DGC del 25 nov. 1998; M dell'11 ago. 1998, 139; PGC 1998/99, 382
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore
+contemporaneamente alla revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 8
 
-Testo giusta DGC del 25 nov. 1998; vedi nota all'art. 10
+Introduzione giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore
+contemporaneamente alla revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 9
 
-Testo giusta DGC del 25 nov. 1998; vedi nota all'art. 10
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore contemporaneamente alla
+revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 10
 
-Testo giusta art. 46a cpv. 1 Ordinanza d'esecuzione della LIG, CSC 720.010
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore contemporaneamente alla
+revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 11
 
-CSC 720.370
+Testo giusta DGC del 7 dic. 2005; M del 6 set. 2005, 997; PGC 2005/2006, 749; entra in vigore contemporaneamente alla
+revisione parziale della legge sul conguaglio finanziario intercomunale il 1° gen. 2007
 
 12
 
-Abrogato giusta DGC del 28 nov. 2000; vedi nota all'art. 3
+Testo giusta DGC del 25 nov. 1998; M dell'11 ago. 1998, 139; PGC 1998/99, 382
 
 13
 
-CSC 720.350
+Testo giusta DGC del 25 nov. 1998; vedi nota all'art. 10
 
 14
+
+Testo giusta DGC del 25 nov. 1998; vedi nota all'art. 10
+
+15
+
+Testo giusta art. 46a cpv. 1 Ordinanza d'esecuzione della LIG, CSC 720.010
+
+16
+
+CSC 720.370
+
+17
+
+Abrogato giusta DGC del 28 nov. 2000; vedi nota all'art. 3
+
+18
+
+CSC 720.350
+
+19
 
 RC 1972, 144
